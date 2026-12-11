@@ -131,54 +131,28 @@
   "source_region_conflicts": [
     {
       "side": "China-Native",
+      "kind": "suffix",
+      "value": "qq.com",
+      "conflicting_international": "wetv.qq.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "tencent",
+        "line": 26,
+        "raw": "qq.com",
+        "label": "tencent"
+      }
+    },
+    {
+      "side": "China-Native",
       "kind": "exact",
-      "value": "account-cn.alibabacloud.com",
+      "value": "api.alibabacloud.com",
       "conflicting_international": "alibabacloud.com",
       "action": "held; no broadened or invented replacement",
       "source": {
         "source": "alibabacloud",
-        "line": 11,
-        "raw": "full:account-cn.alibabacloud.com @cn",
+        "line": 12,
+        "raw": "full:api.alibabacloud.com @cn",
         "label": "alibabacloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "xiaomi.com",
-      "conflicting_international": "global.market.xiaomi.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "xiaomi",
-        "line": 18,
-        "raw": "xiaomi.com",
-        "label": "xiaomi"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "larksuitecdn.com",
-      "conflicting_international": "larksuitecdn.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "lark-global",
-        "line": 25,
-        "raw": "larksuitecdn.com  # 京ICP备16045432号-45 Larksuite",
-        "label": "lark-global"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "cdn20.com",
-      "conflicting_international": "licdn.cn.cdn20.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "wangsu",
-        "line": 3,
-        "raw": "cdn20.com",
-        "label": "wangsu"
       }
     },
     {
@@ -197,183 +171,27 @@
     {
       "side": "China-Native",
       "kind": "suffix",
-      "value": "chinamobile.com",
-      "conflicting_international": "speedtestbb.hk.chinamobile.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "chinamobile",
-        "line": 3,
-        "raw": "chinamobile.com",
-        "label": "chinamobile"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "larkvc.com",
-      "conflicting_international": "larkvc.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "lark-global",
-        "line": 29,
-        "raw": "larkvc.com  # 京ICP备16045432号-31 飞书会议",
-        "label": "lark-global"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "exact",
-      "value": "status.alibabacloud.com",
-      "conflicting_international": "alibabacloud.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "alibabacloud",
-        "line": 14,
-        "raw": "full:status.alibabacloud.com @cn",
-        "label": "alibabacloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "mi.com",
-      "conflicting_international": "c.mi.com",
+      "value": "xiaomi.com",
+      "conflicting_international": "global.market.xiaomi.com",
       "action": "held; no broadened or invented replacement",
       "source": {
         "source": "xiaomi",
-        "line": 9,
-        "raw": "mi.com",
+        "line": 18,
+        "raw": "xiaomi.com",
         "label": "xiaomi"
       }
     },
     {
       "side": "China-Native",
       "kind": "suffix",
-      "value": "tripcdn.com",
-      "conflicting_international": "aw-p.tripcdn.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "ctrip",
-        "line": 42,
-        "raw": "tripcdn.com",
-        "label": "ctrip"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "qq.com",
-      "conflicting_international": "wetv.qq.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "tencent",
-        "line": 26,
-        "raw": "qq.com",
-        "label": "tencent"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "exact",
-      "value": "cn.alibabacloud.com",
-      "conflicting_international": "alibabacloud.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "alibabacloud",
-        "line": 13,
-        "raw": "full:cn.alibabacloud.com @cn",
-        "label": "alibabacloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "larksuiteimg.com",
-      "conflicting_international": "larksuiteimg.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "lark-global",
-        "line": 28,
-        "raw": "larksuiteimg.com  # 京ICP备16045432号-61 飞书图片API",
-        "label": "lark-global"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "oneplus.com",
-      "conflicting_international": "community.oneplus.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "oneplus",
-        "line": 1,
-        "raw": "oneplus.com",
-        "label": "oneplus"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "weibo.com",
-      "conflicting_international": "my.weibo.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "sina",
-        "line": 25,
-        "raw": "weibo.com",
-        "label": "sina"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "myqcloud.com",
-      "conflicting_international": "na-ashburn.myqcloud.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "qcloud",
-        "line": 71,
-        "raw": "myqcloud.com",
-        "label": "qcloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "tencentcos.com",
-      "conflicting_international": "eu-frankfurt.tencentcos.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "qcloud",
-        "line": 162,
-        "raw": "tencentcos.com",
-        "label": "qcloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
       "value": "myhuaweicloud.com",
-      "conflicting_international": "ap-southeast-202.myhuaweicloud.com",
+      "conflicting_international": "us-east-1.myhuaweicloud.com",
       "action": "held; no broadened or invented replacement",
       "source": {
         "source": "huaweicloud",
         "line": 86,
         "raw": "myhuaweicloud.com",
         "label": "huaweicloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "tencentcos.cn",
-      "conflicting_international": "ap-seoul.tencentcos.cn",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "qcloud",
-        "line": 161,
-        "raw": "tencentcos.cn",
-        "label": "qcloud"
       }
     },
     {
@@ -392,8 +210,151 @@
     {
       "side": "China-Native",
       "kind": "suffix",
+      "value": "chinamobile.com",
+      "conflicting_international": "speedtest.hk.chinamobile.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "chinamobile",
+        "line": 3,
+        "raw": "chinamobile.com",
+        "label": "chinamobile"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "larksuiteimg.com",
+      "conflicting_international": "larksuiteimg.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "lark-global",
+        "line": 28,
+        "raw": "larksuiteimg.com  # 京ICP备16045432号-61 飞书图片API",
+        "label": "lark-global"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "mi.com",
+      "conflicting_international": "c.mi.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "xiaomi",
+        "line": 9,
+        "raw": "mi.com",
+        "label": "xiaomi"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "exact",
+      "value": "status.alibabacloud.com",
+      "conflicting_international": "alibabacloud.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "alibabacloud",
+        "line": 14,
+        "raw": "full:status.alibabacloud.com @cn",
+        "label": "alibabacloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "cdn20.com",
+      "conflicting_international": "licdn.cn.cdn20.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "wangsu",
+        "line": 3,
+        "raw": "cdn20.com",
+        "label": "wangsu"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "tencentcos.cn",
+      "conflicting_international": "eu-frankfurt.tencentcos.cn",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "qcloud",
+        "line": 161,
+        "raw": "tencentcos.cn",
+        "label": "qcloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "weibo.com",
+      "conflicting_international": "th.weibo.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "sina",
+        "line": 25,
+        "raw": "weibo.com",
+        "label": "sina"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "exact",
+      "value": "cn.alibabacloud.com",
+      "conflicting_international": "alibabacloud.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "alibabacloud",
+        "line": 13,
+        "raw": "full:cn.alibabacloud.com @cn",
+        "label": "alibabacloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "oneplus.com",
+      "conflicting_international": "community.oneplus.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "oneplus",
+        "line": 1,
+        "raw": "oneplus.com",
+        "label": "oneplus"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "myqcloud.com",
+      "conflicting_international": "ap-jakarta.myqcloud.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "qcloud",
+        "line": 71,
+        "raw": "myqcloud.com",
+        "label": "qcloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "tripcdn.com",
+      "conflicting_international": "ak-s-cw.tripcdn.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "ctrip",
+        "line": 42,
+        "raw": "tripcdn.com",
+        "label": "ctrip"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
       "value": "tencentcos.com.cn",
-      "conflicting_international": "ap-hongkong.tencentcos.com.cn",
+      "conflicting_international": "ap-tokyo.tencentcos.com.cn",
       "action": "held; no broadened or invented replacement",
       "source": {
         "source": "qcloud",
@@ -405,14 +366,53 @@
     {
       "side": "China-Native",
       "kind": "exact",
-      "value": "api.alibabacloud.com",
+      "value": "account-cn.alibabacloud.com",
       "conflicting_international": "alibabacloud.com",
       "action": "held; no broadened or invented replacement",
       "source": {
         "source": "alibabacloud",
-        "line": 12,
-        "raw": "full:api.alibabacloud.com @cn",
+        "line": 11,
+        "raw": "full:account-cn.alibabacloud.com @cn",
         "label": "alibabacloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "larkvc.com",
+      "conflicting_international": "larkvc.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "lark-global",
+        "line": 29,
+        "raw": "larkvc.com  # 京ICP备16045432号-31 飞书会议",
+        "label": "lark-global"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "tencentcos.com",
+      "conflicting_international": "na-toronto.tencentcos.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "qcloud",
+        "line": 162,
+        "raw": "tencentcos.com",
+        "label": "qcloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "larksuitecdn.com",
+      "conflicting_international": "larksuitecdn.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "lark-global",
+        "line": 25,
+        "raw": "larksuitecdn.com  # 京ICP备16045432号-45 Larksuite",
+        "label": "lark-global"
       }
     }
   ],
@@ -1884,6 +1884,13 @@
       "unsupported_preview": [
         {
           "source": "netflix",
+          "line": 31,
+          "kind": "regexp",
+          "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
+          "raw": "regexp:(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
+        },
+        {
+          "source": "netflix",
           "line": 28,
           "kind": "regexp",
           "value": "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
@@ -1902,13 +1909,6 @@
           "kind": "regexp",
           "value": "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
           "raw": "regexp:(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$"
-        },
-        {
-          "source": "netflix",
-          "line": 31,
-          "kind": "regexp",
-          "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
-          "raw": "regexp:(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
         }
       ]
     },

@@ -17,8 +17,8 @@
   "sukka": {
     "repository": "SukkaW/Surge",
     "commit": "29005b65d6727d17c4fc30672389fcecaace9e75",
-    "previous_commit": null,
-    "changed": true,
+    "previous_commit": "29005b65d6727d17c4fc30672389fcecaace9e75",
+    "changed": false,
     "role": "discovery-and-conflict-signal",
     "traceable": true,
     "lineage_group": "sukka_editorial"
