@@ -13,7 +13,8 @@ def main():
     expected={r['name']:r for r in build['rules']}
     empty = set(build.get('pcdn', {}).get('empty_rulesets', []))
     wanted_names = {OUTPUT_NAME.get(r['name'], r['name']) for r in generated} - empty
-    if set(expected) != wanted_names | {'pcdn', 'Ads', 'Telemetry'}: fail('build/canonical inventory mismatch')
+    special_names = {'pcdn', 'Ads', 'Telemetry', 'APNs', 'APNs-IP'}
+    if set(expected) != wanted_names | special_names: fail('build/canonical inventory mismatch')
     generated = [r for r in generated if OUTPUT_NAME.get(r['name'], r['name']) not in empty]
     from pcdn import load as load_pcdn
     pcdn = load_pcdn()
@@ -96,6 +97,7 @@ def main():
     if set(icon)!=required: fail(f'icon subscription fields differ: {set(icon)}')
     if 'updated_at' in json.dumps(icon): fail('per-icon updated_at must not be present')
     if icon['author']!=build['repository'].split('/')[0] or icon['repository']!=f"https://github.com/{build['repository']}": fail('icon subscription owner/repository is not dynamic/current')
+    verify_apns(build)
     for name in ('pcdn', 'Ads', 'Telemetry'):
         verify_blocking(build, binary_cache, name)
     verify_geo(build)
@@ -135,6 +137,83 @@ def verify_geo(build):
         want={0:set(source.get('domain_keyword',[])),1:set(source.get('domain_regex',[])),2:set(source.get('domain_suffix',[])),3:set(source.get('domain',[]))}
         if groups.get(code)!=want:fail('GeoSite/client contents differ: '+code)
 
+
+
+def verify_apns(build):
+    import yaml
+    from apns import load as load_apns
+
+    source = load_apns()
+    groups = {
+        'APNs': {kind: set(source[kind]) for kind in ('DOMAIN', 'DOMAIN-SUFFIX', 'DOMAIN-KEYWORD')},
+        'APNs-IP': {kind: set(source[kind]) for kind in ('IP-CIDR', 'IP-CIDR6')},
+    }
+    expected_report = {
+        'source_rules': sum(len(values) for values in source.values()),
+        'counts': {kind: len(values) for kind, values in source.items()},
+        'policy': 'direct',
+        'groups': {name: {kind: len(values) for kind, values in group.items()} for name, group in groups.items()},
+    }
+    actual_report = json.loads((STATE / 'apns-report.json').read_text('utf-8'))
+    if actual_report != expected_report: fail('APNs source/report mismatch')
+
+    by_name = {row['name']: row for row in build['rules']}
+    for name, group in groups.items():
+        exact = set(group.get('DOMAIN', set()))
+        suffix = set(group.get('DOMAIN-SUFFIX', set()))
+        keywords = set(group.get('DOMAIN-KEYWORD', set()))
+        cidrs = {value.split(',', 1)[0] for kind in ('IP-CIDR', 'IP-CIDR6') for value in group.get(kind, set())}
+        built = by_name.get(name)
+        if not built: fail(f'missing APNs build manifest entry: {name}')
+        counts = (len(exact), len(suffix), len(keywords), len(cidrs))
+        got = (built.get('exact_count', 0), built.get('suffix_count', 0),
+               built.get('domain_keyword_count', 0), built.get('ip_cidr_count', 0))
+        if got != counts or built.get('total') != sum(counts): fail(f'APNs build count mismatch: {name}')
+
+        for client, ext in CLIENTS.items():
+            path = ROOT / client / (safe_name(name) + ext)
+            if not path.is_file() or not path.stat().st_size: fail(f'missing or empty APNs artifact: {client}/{path.name}')
+            if client in {'Mihomo', 'Stash'}:
+                # Binary rule sets carry exact/suffix rules; keyword rules use the YAML companion.
+                companion = ROOT / client / 'APNs.yaml'
+                if name == 'APNs' and keywords:
+                    if not companion.is_file(): fail(f'missing APNs keyword companion: {client}')
+                    if yaml.safe_load(companion.read_text('utf-8')) != {
+                        'payload': [f'DOMAIN-KEYWORD,{value}' for value in sorted(keywords)]
+                    }: fail(f'APNs keyword companion mismatch: {client}')
+                continue
+            if client == 'sing-box':
+                obj = json.loads(path.with_suffix('.json').read_text('utf-8'))
+                if obj.get('version') != 2 or len(obj.get('rules', [])) != 1: fail(f'APNs sing-box JSON schema mismatch: {name}')
+                rule = obj['rules'][0]
+                if (set(rule.get('domain', [])), set(rule.get('domain_suffix', [])),
+                    set(rule.get('domain_keyword', [])), set(rule.get('ip_cidr', []))) != (exact, suffix, keywords, cidrs):
+                    fail(f'APNs sing-box JSON mismatch: {name}')
+                srs = ROOT / client / (safe_name(name) + '.srs')
+                if not srs.is_file() or not srs.stat().st_size: fail(f'missing or empty APNs SRS: {name}')
+                continue
+            if client == 'Egern':
+                obj = yaml.safe_load(path.read_text('utf-8')) or {}
+                want = {}
+                for key, values in (('domain_set', exact), ('domain_suffix_set', suffix),
+                                    ('domain_keyword_set', keywords), ('ip_cidr_set', cidrs)):
+                    if values: want[key] = sorted(values)
+                if obj != want: fail(f'Egern APNs YAML mismatch: {name}')
+                continue
+            actual = set(lines(path))
+            if client == 'Quantumult-X':
+                want = {f'host,{value},direct' for value in exact}
+                want |= {f'host-suffix,{value},direct' for value in suffix}
+                want |= {f'host-keyword,{value},direct' for value in keywords}
+                want |= {f'ip-cidr,{value.split(",", 1)[0]},direct,no-resolve' for value in group.get('IP-CIDR', set())}
+                want |= {f'ip6-cidr,{value.split(",", 1)[0]},direct,no-resolve' for value in group.get('IP-CIDR6', set())}
+            else:
+                want = {f'DOMAIN,{value}' for value in exact}
+                want |= {f'DOMAIN-SUFFIX,{value}' for value in suffix}
+                want |= {f'DOMAIN-KEYWORD,{value}' for value in keywords}
+                want |= {f'IP-CIDR,{value}' for value in group.get('IP-CIDR', set())}
+                want |= {f'IP-CIDR6,{value}' for value in group.get('IP-CIDR6', set())}
+            if actual != want: fail(f'{client} APNs rules mismatch: {name}')
 
 
 def verify_blocking(build, binary_cache, name):

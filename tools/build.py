@@ -149,6 +149,15 @@ def run(args: list[str]) -> str:
         raise BuildError(f'command failed: {args[0]}\n{(proc.stderr or proc.stdout)[-3000:]}')
     return proc.stdout.strip()
 
+def decompiled_values(obj: dict, key: str) -> set[str]:
+    """Normalize sing-box decompiler fields, which may be a scalar or list."""
+    values = set()
+    for rule in obj.get('rules', []):
+        raw = rule.get(key, []) or []
+        if isinstance(raw, str): raw = [raw]
+        values.update(raw)
+    return values
+
 def compile_mrs(mihomo: Path, name: str, exact: list[str], suffix: list[str], target: Path, roundtrip=True) -> None:
     with tempfile.TemporaryDirectory(prefix='ruleset-mrs-') as td:
         td = Path(td); src = td / 'input.txt'; decoded = td / 'roundtrip.txt'; out = td / 'result.mrs'
@@ -184,7 +193,7 @@ def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], t
         run([singbox, 'rule-set', 'decompile', out, '-o', decoded])
         obj = json.loads(decoded.read_text('utf-8'))
         for key, values in (extra or {}).items():
-            found = {v for r in obj.get('rules', []) for v in r.get(key, [])}
+            found = decompiled_values(obj, key)
             if found != set(values): raise BuildError(f'sing-box SRS {key} round-trip mismatch for {name}')
         got_exact, got_suffix = set(), set()
         for rule in obj.get('rules', []):

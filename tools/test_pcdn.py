@@ -2,6 +2,7 @@ import copy, itertools, json, re, tempfile, unittest
 from unittest.mock import patch
 from pathlib import Path
 from pcdn import Rules, load, prepare, regex_globs, render, wildcard_regex
+from build import compile_srs, decompiled_values
 
 
 class PcdnTests(unittest.TestCase):
@@ -77,6 +78,27 @@ class PcdnTests(unittest.TestCase):
         self.assertEqual(set(extra['domain_keyword']),rules.values['DOMAIN-KEYWORD'])
         self.assertTrue(rules.values['DOMAIN-REGEX']<=set(extra['domain_regex']))
         self.assertTrue({wildcard_regex(v) for v in rules.values['DOMAIN-WILDCARD']}<=set(extra['domain_regex']))
+
+
+    def test_singbox_scalar_decompiler_fields_round_trip(self):
+        regex=r'^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.example$'
+        extra={'domain_keyword':['single-keyword'],'domain_regex':[regex]}
+        decoded={'rules':[{'domain':['ads.example'],'domain_suffix':['example'],'domain_keyword':'single-keyword','domain_regex':regex}]}
+        self.assertEqual(decompiled_values(decoded,'domain_keyword'),{'single-keyword'})
+        self.assertEqual(decompiled_values(decoded,'domain_regex'),{regex})
+
+        def fake_run(args):
+            if args[2]=='compile':
+                Path(args[-1]).write_bytes(b'compiled-srs')
+            else:
+                Path(args[-1]).write_text(json.dumps(decoded),encoding='utf-8')
+            return ''
+
+        with tempfile.TemporaryDirectory() as td:
+            target=Path(td)/'Ads.srs'
+            with patch('build.run',side_effect=fake_run):
+                compile_srs(Path('sing-box'), 'Ads', ['ads.example'], ['example'], target, extra)
+            self.assertEqual(target.read_bytes(),b'compiled-srs')
 
 
     def test_classical_subscription_is_complete_on_its_own(self):

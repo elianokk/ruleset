@@ -38,6 +38,8 @@ if classification_path.exists() and manifest_path.exists() and dispositions_path
     by_name={x['name']:x for x in manifest}
     assert len(dispositions)==report['source_tags'], 'some upstream files lack a disposition'
     assert not report.get('category_member_build_failures'), 'a named category member failed classification'
+    assert not any(x.get('reason_code') in {'unexplained-empty', 'source-present-unresolved'} for x in report.get('empty_items', [])), 'a source-backed empty ruleset was not accounted for'
+    assert by_name.get('BBC',{}).get('domain_rules',0)>0, 'BBC upstream category members were cleared'
     assert by_name.get('Apple Intelligence',{}).get('categories')==['AI Intl']
     empty_by_name={x['name']:x for x in report.get('empty_items',[])}
     assert by_name.get('Alibaba Cloud',{}).get('domain_rules',0)>0
