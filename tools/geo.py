@@ -136,7 +136,6 @@ def main():
                              'content_note':'GeoSite protobuf per v2fly/v2ray-core app/router/routercommon/common.proto; group labels uppercase with spaces changed to hyphens'}
     output={'repository':build['repository'],'resources':resources,'quality_scope':'Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.'}
     write_if_changed(manifest_path,(json.dumps(output,ensure_ascii=False,indent=2)+'\n').encode())
-    write_if_changed(GEO/'SHA256SUMS',(''.join(resources[n]['sha256']+'  '+n+'\n' for n in sorted(resources))).encode())
     from docs import geo_readme
     geo_readme()
     print(json.dumps({'geo_resources':list(resources),'geo_total_bytes':sum(x['size'] for x in resources.values()),'geosite_groups':len(entries)}))

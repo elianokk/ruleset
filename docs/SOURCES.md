@@ -1,4 +1,4 @@
-# 来源与标签
+# 致谢
 
 [返回首页](../README.md) · [全部标签索引](UPSTREAM-TAGS.md)
 

@@ -9,8 +9,8 @@
 | AI Intl | 204 | 国际 AI 平台与开发者服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/AI%20Intl.list) |
 | Games Intl | 837 | 国际游戏平台、游戏服务与社区 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Games%20Intl.list) |
 | News-Intl | 390 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/News-Intl.list) |
-| Media Intl | 584 | 国际影视、音乐、播客与非新闻直播 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Media%20Intl.list) |
-| Social Intl | 867 | 国际社交、即时通信与社区 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Social%20Intl.list) |
+| Media Intl | 623 | 国际影视、音乐、播客与非新闻直播 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Media%20Intl.list) |
+| Social Intl | 828 | 国际社交、即时通信与社区 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Social%20Intl.list) |
 | Payments Intl | 627 | 国际支付、收单、电子钱包与汇款服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Payments%20Intl.list) |
 | Crypto | 176 | 加密资产平台、钱包与相关网络服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Crypto.list) |
 | Banks | 129 | 各国和地区的知名银行服务，排除中国大陆 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Banks.list) |
@@ -721,7 +721,7 @@
 | Tiangong AI | China-Native | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tiangong%20AI.list) |
 | tianyancha | China-Native | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/tianyancha.list) |
 | Tidal | Media Intl | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tidal.list) |
-| TikTok | Social Intl | 39 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/TikTok.list) |
+| TikTok | Media Intl | 39 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/TikTok.list) |
 | Time | News Intl | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Time.list) |
 | Tmall | China-Native | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tmall.list) |
 | tmtpost | China-Native | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/tmtpost.list) |
@@ -852,4 +852,4 @@
 | zto-express | China-Native | 13 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/zto-express.list) |
 | zuoyebang | China-Native | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/zuoyebang.list) |
 
-[来源与标签](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)
+[致谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)

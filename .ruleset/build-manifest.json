@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-11T08:29:30.454409+00:00",
+  "built_at_utc": "2026-12-11T08:49:23.948872+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -1775,8 +1775,8 @@
     "sing-box": ".srs"
   },
   "compiled_this_run": {
-    "mrs": 0,
-    "srs": 0
+    "mrs": 2,
+    "srs": 2
   },
   "retained_source_removed_domains": 0,
   "life_cycle_policy": {
@@ -5023,9 +5023,9 @@
         "Media Intl"
       ],
       "routing": "proxy",
-      "exact_count": 96,
-      "suffix_count": 488,
-      "total": 584
+      "exact_count": 102,
+      "suffix_count": 521,
+      "total": 623
     },
     {
       "name": "Medium",
@@ -6596,9 +6596,9 @@
         "Social Intl"
       ],
       "routing": "proxy",
-      "exact_count": 20,
-      "suffix_count": 847,
-      "total": 867
+      "exact_count": 14,
+      "suffix_count": 814,
+      "total": 828
     },
     {
       "name": "Solscan",
@@ -7121,7 +7121,7 @@
       "name": "TikTok",
       "canonical_name": "TikTok",
       "categories": [
-        "Social Intl"
+        "Media Intl"
       ],
       "routing": "proxy",
       "exact_count": 6,

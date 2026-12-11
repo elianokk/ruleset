@@ -3516,16 +3516,16 @@
     "output_sha256": "b7581f6a61cd7f16a63b82bd36038c49ac34a272f590e72113ac50ef6c576dda"
   },
   "Media Intl:Mihomo": {
-    "input": "cfaa0ad92bf550405646bdff769077b81f9aa10dc558b05723501e7ec0a3696f",
-    "output_sha256": "1b8cd4d76d46f1a4a9c323b8425c8724f37a8fbcbe5935bdb4c7627b37987b29"
+    "input": "c7c7a9dc7db0476f2ec1fb03096cc7377f09bbaf8f5accce4956fb5476707041",
+    "output_sha256": "100c9be16174e54e5169c9550dfc3abc625132d0dd011e6aee2aab9c8f68a307"
   },
   "Media Intl:Stash": {
-    "input": "cfaa0ad92bf550405646bdff769077b81f9aa10dc558b05723501e7ec0a3696f",
-    "output_sha256": "1b8cd4d76d46f1a4a9c323b8425c8724f37a8fbcbe5935bdb4c7627b37987b29"
+    "input": "c7c7a9dc7db0476f2ec1fb03096cc7377f09bbaf8f5accce4956fb5476707041",
+    "output_sha256": "100c9be16174e54e5169c9550dfc3abc625132d0dd011e6aee2aab9c8f68a307"
   },
   "Media Intl:sing-box": {
-    "input": "7d06b0a8fb294e0a3f2f8312e95132d50b87b1e6b31268c250c66ad4df2bf09c",
-    "output_sha256": "d7224def38d0d2b702398044151ab0c5c810a1bc32bf6ef389e706bd7f8a1be6"
+    "input": "941c13b7d0fd9ee33d55296a5b8decc291a13299628a45a487b0f985ad3b6490",
+    "output_sha256": "50b9484b5edc4fdca717c494e922af944094e4467927c21ef7710b6a76b1219e"
   },
   "Medium:Mihomo": {
     "input": "90d9a9bf82b71fe112215bcbc9dc9436bfb7415b32346cddbff43f6f4db5c057",
@@ -5232,16 +5232,16 @@
     "output_sha256": "ded5bb140203c687cc54f124a75fecbfbf188aca58afc92aae6ae94cb090a69d"
   },
   "Social Intl:Mihomo": {
-    "input": "70e6d65f71546b66bb756c3f062d1aed02fd48f65daed9a87ea1d8dead409e5c",
-    "output_sha256": "2c32ac4c1fe4b525b09135c81853d19c353e528cbc9c12a515d516c607582a49"
+    "input": "f13872f6f7e4865720c19692cbaa504ba35a80d4705463e9a7202eb346531f70",
+    "output_sha256": "d7ce9b3c8fb93239c938e88155f203891973e971a933bc559403d575a066690c"
   },
   "Social Intl:Stash": {
-    "input": "70e6d65f71546b66bb756c3f062d1aed02fd48f65daed9a87ea1d8dead409e5c",
-    "output_sha256": "2c32ac4c1fe4b525b09135c81853d19c353e528cbc9c12a515d516c607582a49"
+    "input": "f13872f6f7e4865720c19692cbaa504ba35a80d4705463e9a7202eb346531f70",
+    "output_sha256": "d7ce9b3c8fb93239c938e88155f203891973e971a933bc559403d575a066690c"
   },
   "Social Intl:sing-box": {
-    "input": "7b154f162815cf80bc41864d61ab59e31a87a3def8268c32ebc3672a0d6472b7",
-    "output_sha256": "67a2159735552312347a0999e5983fceb0abdea35090371c78c5bf78d470d281"
+    "input": "befddff59ba78ccd92fdf664edbf2b0e608bbf7b3663e65715c75cd07f517748",
+    "output_sha256": "2d687c616a1caba09caabc76d6addbde678843edef9f08941564deb80dba287f"
   },
   "Solscan:Mihomo": {
     "input": "10b101c0a93b01644b7d8bdac1453bbf0a04eef56efbd0e43c5c11ff1e90e30b",

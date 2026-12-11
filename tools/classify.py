@@ -256,7 +256,7 @@ for name in ['China-Native','Foreign Direct','China']:
     category_by_name[name].add(name)
 for name, vals in sorted(all_facts.items()):
     exact,suffix=compact(vals); p=canon/(safe(name)+'.canonical.txt'); p.write_text(line_text(exact,suffix),encoding='utf-8')
-    manifest.append({'name':name,'categories':sorted(category_by_name[name]),'exact':len(exact),'suffix':len(suffix),'domain_rules':len(exact)+len(suffix),'path':str(p.relative_to(out)) if p else None,'status':'generated' if exact or suffix else 'empty-no-facts'})
+    manifest.append({'name':name,'categories':sorted(category_by_name[name]),'exact':len(exact),'suffix':len(suffix),'domain_rules':len(exact)+len(suffix),'path':p.relative_to(out).as_posix() if p else None,'status':'generated' if exact or suffix else 'empty-no-facts'})
 
 
 (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

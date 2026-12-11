@@ -9,8 +9,8 @@
 | AI Intl | 204 | 国际 AI 平台与开发者服务 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.json) |
 | Games Intl | 837 | 国际游戏平台、游戏服务与社区 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.json) |
 | News-Intl | 390 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.json) |
-| Media Intl | 584 | 国际影视、音乐、播客与非新闻直播 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.json) |
-| Social Intl | 867 | 国际社交、即时通信与社区 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.json) |
+| Media Intl | 623 | 国际影视、音乐、播客与非新闻直播 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.json) |
+| Social Intl | 828 | 国际社交、即时通信与社区 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.json) |
 | Payments Intl | 627 | 国际支付、收单、电子钱包与汇款服务 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.json) |
 | Crypto | 176 | 加密资产平台、钱包与相关网络服务 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Crypto.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Crypto.json) |
 | Banks | 129 | 各国和地区的知名银行服务，排除中国大陆 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks.json) |
@@ -721,7 +721,7 @@
 | Tiangong AI | China-Native | 1 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tiangong%20AI.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tiangong%20AI.json) |
 | tianyancha | China-Native | 2 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/tianyancha.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/tianyancha.json) |
 | Tidal | Media Intl | 3 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tidal.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tidal.json) |
-| TikTok | Social Intl | 39 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TikTok.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TikTok.json) |
+| TikTok | Media Intl | 39 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TikTok.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TikTok.json) |
 | Time | News Intl | 1 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Time.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Time.json) |
 | Tmall | China-Native | 1 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tmall.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tmall.json) |
 | tmtpost | China-Native | 8 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/tmtpost.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/tmtpost.json) |
@@ -852,4 +852,4 @@
 | zto-express | China-Native | 13 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/zto-express.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/zto-express.json) |
 | zuoyebang | China-Native | 4 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/zuoyebang.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/zuoyebang.json) |
 
-[来源与标签](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)
+[致谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)

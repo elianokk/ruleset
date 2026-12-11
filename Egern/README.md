@@ -9,8 +9,8 @@
 | AI Intl | 204 | 国际 AI 平台与开发者服务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AI%20Intl.yaml) |
 | Games Intl | 837 | 国际游戏平台、游戏服务与社区 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Games%20Intl.yaml) |
 | News-Intl | 390 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/News-Intl.yaml) |
-| Media Intl | 584 | 国际影视、音乐、播客与非新闻直播 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Media%20Intl.yaml) |
-| Social Intl | 867 | 国际社交、即时通信与社区 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Social%20Intl.yaml) |
+| Media Intl | 623 | 国际影视、音乐、播客与非新闻直播 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Media%20Intl.yaml) |
+| Social Intl | 828 | 国际社交、即时通信与社区 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Social%20Intl.yaml) |
 | Payments Intl | 627 | 国际支付、收单、电子钱包与汇款服务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Payments%20Intl.yaml) |
 | Crypto | 176 | 加密资产平台、钱包与相关网络服务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Crypto.yaml) |
 | Banks | 129 | 各国和地区的知名银行服务，排除中国大陆 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Banks.yaml) |
@@ -721,7 +721,7 @@
 | Tiangong AI | China-Native | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tiangong%20AI.yaml) |
 | tianyancha | China-Native | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/tianyancha.yaml) |
 | Tidal | Media Intl | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tidal.yaml) |
-| TikTok | Social Intl | 39 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TikTok.yaml) |
+| TikTok | Media Intl | 39 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TikTok.yaml) |
 | Time | News Intl | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Time.yaml) |
 | Tmall | China-Native | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tmall.yaml) |
 | tmtpost | China-Native | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/tmtpost.yaml) |
@@ -852,4 +852,4 @@
 | zto-express | China-Native | 13 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/zto-express.yaml) |
 | zuoyebang | China-Native | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/zuoyebang.yaml) |
 
-[来源与标签](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)
+[致谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)

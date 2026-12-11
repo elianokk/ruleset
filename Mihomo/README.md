@@ -9,8 +9,8 @@
 | AI Intl | 204 | 国际 AI 平台与开发者服务 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs) |
 | Games Intl | 837 | 国际游戏平台、游戏服务与社区 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Games%20Intl.mrs) |
 | News-Intl | 390 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/News-Intl.mrs) |
-| Media Intl | 584 | 国际影视、音乐、播客与非新闻直播 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Media%20Intl.mrs) |
-| Social Intl | 867 | 国际社交、即时通信与社区 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl.mrs) |
+| Media Intl | 623 | 国际影视、音乐、播客与非新闻直播 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Media%20Intl.mrs) |
+| Social Intl | 828 | 国际社交、即时通信与社区 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl.mrs) |
 | Payments Intl | 627 | 国际支付、收单、电子钱包与汇款服务 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl.mrs) |
 | Crypto | 176 | 加密资产平台、钱包与相关网络服务 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Crypto.mrs) |
 | Banks | 129 | 各国和地区的知名银行服务，排除中国大陆 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Banks.mrs) |
@@ -721,7 +721,7 @@
 | Tiangong AI | China-Native | 1 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tiangong%20AI.mrs) |
 | tianyancha | China-Native | 2 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/tianyancha.mrs) |
 | Tidal | Media Intl | 3 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tidal.mrs) |
-| TikTok | Social Intl | 39 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TikTok.mrs) |
+| TikTok | Media Intl | 39 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TikTok.mrs) |
 | Time | News Intl | 1 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Time.mrs) |
 | Tmall | China-Native | 1 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tmall.mrs) |
 | tmtpost | China-Native | 8 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/tmtpost.mrs) |
@@ -852,4 +852,4 @@
 | zto-express | China-Native | 13 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/zto-express.mrs) |
 | zuoyebang | China-Native | 4 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/zuoyebang.mrs) |
 
-[来源与标签](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)
+[致谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)

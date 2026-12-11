@@ -158,7 +158,7 @@ def category_banners():
 def fine_summary(build, name, category, description):
     names = ' · '.join(html.escape(r['name']) for r in fine_rows(build, category))
     alternative = html.escape(CATEGORY_EMOJI[category] + ' ' + display_category(category) + '：' + description, quote=True)
-    return (f'<details>\n<summary><img src="{category_asset(name)}" alt="{alternative}" width="900"></summary>\n\n'
+    return (f'<details>\n<summary><picture><img src="{category_asset(name)}" alt="{alternative}" width="94%" align="center"></picture></summary>\n\n'
             '<sub>' + names + '</sub>\n\n</details>')
 
 
@@ -182,24 +182,24 @@ def homepage_subscriptions(build):
     _, raw = urls(build['repository'])
     headers = ['客户端', '规则<br>格式'] + [('Pay<br>Intl' if c == 'Payments Intl' else html.escape(display_category(c)).replace(' ', '<br>')) for _, c, _ in MAIN] + ['文档']
     column_labels = ['客户端', '规则格式'] + [display_category(c) for _, c, _ in MAIN] + ['文档']
-    rows = ['<table align="center" class="subscription-grid">', '<thead><tr>' +
-            ''.join(f'<th align="center" title="{html.escape(full_label, quote=True)}"><sub>{heading}</sub></th>' for heading, full_label in zip(headers, column_labels)) + '</tr></thead>', '<tbody>']
+    rows = ['<table width="100%" align="center" class="subscription-grid">', '<thead><tr>' +
+            ''.join(f'<th align="center" title="{html.escape(full_label, quote=True)}">{heading}</th>' for heading, full_label in zip(headers, column_labels)) + '</tr></thead>', '<tbody>']
     for client, ext in CLIENTS.items():
-        client_label = 'Quantumult<br>X' if client == 'Quantumult-X' else html.escape(label(client))
+        client_label = {'Quantumult-X': 'Quantumult<br>X', 'Shadowrocket': 'Shadow<br>rocket'}.get(client, html.escape(label(client)))
         formats = [ext]
         if client in {'Mihomo', 'Stash'}:
             formats.append('.yaml')
         if client == 'sing-box':
             formats.append('.json')
-        cells = [f'<sub>{client_label}</sub>', '<br>'.join('<sub>' + f + '</sub>' for f in formats)]
+        cells = [client_label, '<br>'.join(formats)]
         for name, _, _ in MAIN:
             base = f'{raw}/{client}/{quote(name, safe="")}'
             if client == 'sing-box':
                 value = f'<a href="{base}.srs">SRS</a><br><a href="{base}.json">JSON</a>'
             else:
                 value = f'<a href="{base}{ext}">订阅</a>'
-            cells.append('<sub>' + value + '</sub>')
-        cells.append(f'<sub><a href="{client}/README.md">README</a></sub>')
+            cells.append(value)
+        cells.append(f'<a href="{client}/README.md">README</a>')
         rows.append('<tr>' + ''.join(f'<td align="center" data-label="{html.escape(full_label, quote=True)}">{cell}</td>' for full_label, cell in zip(column_labels, cells)) + '</tr>')
     rows += ['</tbody>', '</table>']
     return '\n'.join(rows)
@@ -250,20 +250,24 @@ def homepage(build):
              '---',
              '## 📚 全部规则']
     lines += [homepage_subscriptions(build),
-              f'<sub>订阅链接右键复制即可；规则文件统计八个客户端目录中的实际订阅文件，当前共 {build["rule_file_counts"]["rule_files"]:,} 个；同一规则的不同格式分别计数，不含文档、示例、图标与 Geo 数据。</sub>',
-              '[完整索引](CATALOG.md) · [格式差异](docs/COMPATIBILITY.md) · [更新与缓存](docs/PIPELINE.md) · [来源与标签](docs/SOURCES.md)',
+              f'订阅链接右键复制即可；规则文件统计八个客户端目录中的实际订阅文件，当前共 {build["rule_file_counts"]["rule_files"]:,} 个；同一规则的不同格式分别计数，不含文档、示例、图标与 Geo 数据。完整规则请查看[索引](CATALOG.md)。',
+              '## 🛠️ 维护方式',
+              '- **业务分区**：按实际运营区域划分中国大陆业务与国际业务。China 汇总大陆直连，China-Native 和 Foreign Direct 分别整理本土业务、外国企业的大陆业务；国际部分保留平台细则与八类汇总。',
+              '- **直连生命周期**：每天分批检查到期记录。连续 10 个自然日确认失败后，再于第 3、6、9 天观察；仍失败才移入确定失效文件。成功恢复会重置失败过程，暂存与确定失效记录分别保存。',
+              '- **谨慎判定失效**：先检查 DNS 解析器健康，再要求两个独立解析器共同返回 NXDOMAIN。超时、SERVFAIL、HTTP 403/404 或 ping 不通均不直接判死；DNS 存活也不等于已证明中国大陆网络可直连。',
+              '- **新平台与变化发现**：跟踪 V2Fly 的新服务文件与分类变化，结合 SukkaW 提交变更和国内 DNS 覆盖差集生成候选及复核线索。新平台需完成归类后进入正式规则，同源转抄不重复计算为独立证据。',
+              '- **增量构建与去重**：记录来源版本及编译输入摘要，复用未变化的 MRS / SRS；PCDN、Ads、Telemetry 的域名从分流集合中去重，避免同时出现在拦截与放行规则中。',
+              '- **规则与 IP 数据**：分流订阅目前包含精确域名、域名后缀，拦截集合另含关键词与正则，按客户端能力输出；IP 数据单独提供为 Country MMDB、ASN MMDB 和 GeoIP，尚未合并为八客户端的 IP 订阅。',
               '## 🌐 八类汇总']
     lines += [fine_summary(build, name, category, description) for name, category, description in MAIN]
     lines += ['---', '## 🌍 Geo 数据',
               f'[Country.mmdb]({raw}/Geo/Country.mmdb) · [ASN.mmdb]({raw}/Geo/ASN.mmdb) · [GeoIP.dat]({raw}/Geo/GeoIP.dat) · [GeoSite.dat]({raw}/Geo/GeoSite.dat)',
-              '[资源说明](Geo/README.md) · [版本与来源](Geo/manifest.json)',
               '## 🎨 图标',
               '图标均为1024px × 1024px的高清图标，订阅链接为：',
               f'> [{raw}/icons/icons.json]({raw}/icons/icons.json)',
-              '[图标说明](docs/ICONS.md)',
               '## 🔄 自动更新',
-              '每天北京时间 03:30 更新。来源快照、编译缓存和生命周期记录随仓库保存，未变化的规则复用已有产物；只上传图标时更新图标索引。流程见[更新与缓存](docs/PIPELINE.md)。',
-              '## 🤝 来源与标签', source_table(),
+              '每天北京时间 03:30 自动更新。账户名和仓库名由构建环境读取，生成对应的订阅地址；将图片上传到 icons/ 后，自动更新共享图标订阅。',
+              '## 🤝 致谢', source_table(),
               '[上游标签索引](docs/UPSTREAM-TAGS.md) · [来源分工](docs/SOURCES.md) · [AGPL-3.0](LICENSE) · [授权与署名](NOTICE.md)',
               f'反馈规则问题时，请在 [Issues]({server}/{repo}/issues) 附上客户端、规则名和相关域名。']
     save('README.md', '\n\n'.join(_paragraph_blocks(lines)))
@@ -297,17 +301,17 @@ def client_readme(build, client):
               '| 细则 | 所属集合 | 域名条数 | 更新时间 | 订阅 |', '| :---: | :---: | :---: | :---: | :---: |']
     for row in fine_rows(build):
         lines.append(f'| {row["name"]} | {", ".join(row["categories"])} | {row["total"]:,} | {build["rule_update_dates"][row["name"]]} | {subscription(build, client, row["name"], compact=True)} |')
-    lines += ['[来源与标签](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)']
+    lines += ['[致谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)']
     save(f'{client}/README.md', '\n\n'.join(_paragraph_blocks(lines)))
 
 
 def catalog(build):
     lines = ['# 全部规则产物', f'当前共 {len(build["rules"])} 份规则，包含 {len(fine_rows(build))} 份平台细则。条数为精确域名与后缀条目数，拦截集合的高级表达见[格式差异](docs/COMPATIBILITY.md)。',
-             '[返回首页](README.md)', '| 规则 | 所属集合 | 域名条数 | 更新时间（北京时间） | ' + ' | '.join(label(c) for c in CLIENTS) + ' |',
-             '| --- | --- | ---: | --- | ' + ' | '.join('---' for _ in CLIENTS) + ' |']
+             '[返回首页](README.md)', '| 规则 | 域名条数 | 更新时间 | ' + ' | '.join(label(c) for c in CLIENTS) + ' |',
+             '| --- | ---: | --- | ' + ' | '.join('---' for _ in CLIENTS) + ' |']
     priority = {n: i for i, n in enumerate(list(BLOCKS) + [n for n, _ in DIRECT] + [n for n, _, _ in MAIN])}
     for row in sorted(build['rules'], key=lambda r: (priority.get(r['name'], 99), r['name'].casefold())):
-        lines.append('| ' + ' | '.join([row['name'], ', '.join(row['categories']), f'{row["total"]:,}', build['rule_update_dates'][row['name']]] +
+        lines.append('| ' + ' | '.join([row['name'], f'{row["total"]:,}', build['rule_update_dates'][row['name']]] +
                                       [subscription(build, c, row['name'], compact=True) for c in CLIENTS]) + ' |')
     save('CATALOG.md', '\n\n'.join(_paragraph_blocks(lines)))
 
@@ -319,7 +323,7 @@ def source_docs(build):
     lock = json.loads((STATE / 'source-lock.json').read_text('utf-8'))
     commit = lock['primary']['commit']
     categories = [name for name in source.direct if name.startswith('category-')]
-    lines = ['# 来源与标签', '[返回首页](../README.md) · [全部标签索引](UPSTREAM-TAGS.md)', source_table(),
+    lines = ['# 致谢', '[返回首页](../README.md) · [全部标签索引](UPSTREAM-TAGS.md)', source_table(),
              '## V2Fly 的文件标签与属性',
              f'当前固定提交 [`{commit[:12]}`](https://github.com/v2fly/domain-list-community/tree/{commit}/data) 解析出 {len(source.direct):,} 个文件或关联标签、{len(categories)} 个 category-* 分类，以及 {len(source.rules):,} 条原始记录。全部 category-* 都参与解析。实际生成哪些业务规则，取决于分类注册表和边界映射。',
              '| 标记 | 含义与本仓库用法 | 原始记录数 |', '| --- | --- | ---: |',

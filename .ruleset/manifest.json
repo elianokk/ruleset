@@ -3758,9 +3758,9 @@
     "categories": [
       "Media Intl"
     ],
-    "exact": 96,
-    "suffix": 490,
-    "domain_rules": 586,
+    "exact": 102,
+    "suffix": 523,
+    "domain_rules": 625,
     "path": "canonical/Media Intl.canonical.txt",
     "status": "generated"
   },
@@ -5474,9 +5474,9 @@
     "categories": [
       "Social Intl"
     ],
-    "exact": 20,
-    "suffix": 851,
-    "domain_rules": 871,
+    "exact": 14,
+    "suffix": 818,
+    "domain_rules": 832,
     "path": "canonical/Social Intl.canonical.txt",
     "status": "generated"
   },
@@ -6099,7 +6099,7 @@
   {
     "name": "TikTok",
     "categories": [
-      "Social Intl"
+      "Media Intl"
     ],
     "exact": 6,
     "suffix": 33,
