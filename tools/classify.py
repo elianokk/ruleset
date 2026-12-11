@@ -33,7 +33,7 @@ def compact(vals):
 
 def facts(ids, source_label=None):
     vals, unsupported = [], []
-    for i in ids:
+    for i in sorted(ids):
         r = s.rules[i]; z = normalize(r)
         if z: vals.append((z[0], z[1], {'source': r.source, 'line': r.line, 'raw': r.raw, 'label': source_label or r.source}))
         else: unsupported.append({'source': r.source, 'line': r.line, 'kind': r.kind, 'value': r.value, 'raw': r.raw})
@@ -237,7 +237,7 @@ for name, spec in FOREIGN_CN.items():
         ids = set()
         for tag in spec.get('tags', []): ids.update(s.resolve(tag) if tag in s.direct else set())
     picked=[]
-    for i in ids:
+    for i in sorted(ids):
         r=s.rules[i]
         if not spec.get('all') and not spec.get('roots') and 'cn' not in r.attrs: continue
         if spec.get('cn_suffix_only'):
@@ -289,15 +289,12 @@ services[('Social Intl','Telegram')]=[v for v in services[('Social Intl','Telegr
 # Disney's upstream label includes theme parks, news and retail. Select the streaming provider.
 disney_roots={'disneyplus.com','disney-plus.net','disneyaccount.com','disneystreaming.com','disneysubscription.com','dssott.com','streamingdisney.net','disneyplus.bn5x.net'}
 services[('Media Intl','Disney Plus')]=[v for v in services[('Media Intl','Disney Plus')] if v[1] in disney_roots or any(v[1].endswith('.'+d) for d in disney_roots)]
-# Broad group and mixed-news platforms require dedicated endpoints before category assignment.
-services[('News Intl','BBC')]=[]
-bbc_hold_reason = 'excluded/held: BBC news and entertainment share the same roots; dedicated news-only endpoints were not established'
-for row in requested_status + added_status:
-    if row.get('category') == 'News Intl' and row.get('output_name') == 'BBC':
-        # Keep the matched count for audit, but do not claim held records were generated.
-        row['held_portable_rules'] = row.get('portable_rules', 0)
-        row['portable_rules'] = 0
-        row['status'] = bbc_hold_reason
+# Keep named category members traceable instead of silently dropping them when an
+# upstream service uses a shared brand root. A category file may intentionally
+# contain mixed-purpose endpoints; the safe behavior is to publish the matched
+# records and preserve the overlap in the audit report, not to turn the named
+# service into an empty artifact. Category-specific refinements can be added later
+# without losing the upstream seed.
 services[('Media Intl','DMM')]=[v for v in services[('Media Intl','DMM')] if v[1] not in {'dmm.com','dmm.co.jp'}]
 services[('Media Intl','TuneIn')]=[]
 for row in requested_status:
@@ -341,7 +338,7 @@ def overlap_with_foreign(kind,domain):
         if parent in intl_suffixes: return parent
     if domain in intl_exacts: return domain
     if kind=='suffix':
-        for x in intl_suffixes | intl_exacts:
+        for x in sorted(intl_suffixes | intl_exacts):
             if x.endswith('.'+domain): return x
     return None
 def raw_attrs(fact):
