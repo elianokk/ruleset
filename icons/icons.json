@@ -4,5 +4,2756 @@
   "author": "elianokk",
   "repository": "https://github.com/elianokk/ruleset",
   "update_date": "2026-12-11",
-  "icons": []
+  "icons": [
+    {
+      "name": "1.1.1.1",
+      "file": "1.1.1.1.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/1.1.1.1.png"
+    },
+    {
+      "name": "115",
+      "file": "115.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/115.png"
+    },
+    {
+      "name": "123 Cloud",
+      "file": "123 Cloud.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/123%20Cloud.png"
+    },
+    {
+      "name": "12306",
+      "file": "12306.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/12306.png"
+    },
+    {
+      "name": "36Kr",
+      "file": "36Kr.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/36Kr.png"
+    },
+    {
+      "name": "Actions",
+      "file": "Actions.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Actions.png"
+    },
+    {
+      "name": "Ad Blocker",
+      "file": "Ad Blocker.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Ad%20Blocker.png"
+    },
+    {
+      "name": "Addons",
+      "file": "Addons.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Addons.png"
+    },
+    {
+      "name": "AdGuard",
+      "file": "AdGuard.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/AdGuard.png"
+    },
+    {
+      "name": "Affinity Designer",
+      "file": "Affinity Designer.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Affinity%20Designer.png"
+    },
+    {
+      "name": "Affinity Photo",
+      "file": "Affinity Photo.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Affinity%20Photo.png"
+    },
+    {
+      "name": "Africa",
+      "file": "Africa.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Africa.png"
+    },
+    {
+      "name": "Ai",
+      "file": "Ai.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Ai.png"
+    },
+    {
+      "name": "Airbrush",
+      "file": "Airbrush.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Airbrush.png"
+    },
+    {
+      "name": "aka",
+      "file": "aka.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/aka.png"
+    },
+    {
+      "name": "Alibaba Cloud",
+      "file": "Alibaba Cloud.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Alibaba%20Cloud.png"
+    },
+    {
+      "name": "AliPay",
+      "file": "AliPay.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/AliPay.png"
+    },
+    {
+      "name": "Alist",
+      "file": "Alist.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Alist.png"
+    },
+    {
+      "name": "AMap",
+      "file": "AMap.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/AMap.png"
+    },
+    {
+      "name": "Amazon Music",
+      "file": "Amazon Music.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Amazon%20Music.png"
+    },
+    {
+      "name": "Americas",
+      "file": "Americas.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Americas.png"
+    },
+    {
+      "name": "Angel Live",
+      "file": "Angel Live.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Angel%20Live.png"
+    },
+    {
+      "name": "Antigravity",
+      "file": "Antigravity.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Antigravity.png"
+    },
+    {
+      "name": "API Wallet",
+      "file": "API Wallet.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/API%20Wallet.png"
+    },
+    {
+      "name": "App Lock",
+      "file": "App Lock.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/App%20Lock.png"
+    },
+    {
+      "name": "App Store Connect",
+      "file": "App Store Connect.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/App%20Store%20Connect.png"
+    },
+    {
+      "name": "App Store",
+      "file": "App Store.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/App%20Store.png"
+    },
+    {
+      "name": "Apple (2)",
+      "file": "Apple (2).png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Apple%20%282%29.png"
+    },
+    {
+      "name": "Apple (3)",
+      "file": "Apple (3).png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Apple%20%283%29.png"
+    },
+    {
+      "name": "Apple Health",
+      "file": "Apple Health.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Apple%20Health.png"
+    },
+    {
+      "name": "Apple Intelligence",
+      "file": "Apple Intelligence.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Apple%20Intelligence.png"
+    },
+    {
+      "name": "Apple Music",
+      "file": "Apple Music.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Apple%20Music.png"
+    },
+    {
+      "name": "Apple News",
+      "file": "Apple News.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Apple%20News.png"
+    },
+    {
+      "name": "Apple Notes",
+      "file": "Apple Notes.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Apple%20Notes.png"
+    },
+    {
+      "name": "Apple Store",
+      "file": "Apple Store.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Apple%20Store.png"
+    },
+    {
+      "name": "Apple TV+",
+      "file": "Apple TV+.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Apple%20TV%2B.png"
+    },
+    {
+      "name": "Apple TV",
+      "file": "Apple TV.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Apple%20TV.png"
+    },
+    {
+      "name": "Apple Wallet",
+      "file": "Apple Wallet.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Apple%20Wallet.png"
+    },
+    {
+      "name": "Apple",
+      "file": "Apple.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Apple.png"
+    },
+    {
+      "name": "APTV",
+      "file": "APTV.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/APTV.png"
+    },
+    {
+      "name": "Asia",
+      "file": "Asia.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Asia.png"
+    },
+    {
+      "name": "ASUS",
+      "file": "ASUS.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/ASUS.png"
+    },
+    {
+      "name": "Audible",
+      "file": "Audible.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Audible.png"
+    },
+    {
+      "name": "AUS",
+      "file": "AUS.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/AUS.png"
+    },
+    {
+      "name": "Azure",
+      "file": "Azure.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Azure.png"
+    },
+    {
+      "name": "Baicizhan",
+      "file": "Baicizhan.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Baicizhan.png"
+    },
+    {
+      "name": "Baidu Input",
+      "file": "Baidu Input.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Baidu%20Input.png"
+    },
+    {
+      "name": "Baidu Map",
+      "file": "Baidu Map.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Baidu%20Map.png"
+    },
+    {
+      "name": "Baidu Read",
+      "file": "Baidu Read.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Baidu%20Read.png"
+    },
+    {
+      "name": "Baidu Translate",
+      "file": "Baidu Translate.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Baidu%20Translate.png"
+    },
+    {
+      "name": "Baidu",
+      "file": "Baidu.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Baidu.png"
+    },
+    {
+      "name": "BCut",
+      "file": "BCut.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/BCut.png"
+    },
+    {
+      "name": "BDdisk",
+      "file": "BDdisk.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/BDdisk.png"
+    },
+    {
+      "name": "BeeJoy",
+      "file": "BeeJoy.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/BeeJoy.png"
+    },
+    {
+      "name": "Behance",
+      "file": "Behance.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Behance.png"
+    },
+    {
+      "name": "BiliBili (2)",
+      "file": "BiliBili (2).png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/BiliBili%20%282%29.png"
+    },
+    {
+      "name": "BiliBili Manga",
+      "file": "BiliBili Manga.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/BiliBili%20Manga.png"
+    },
+    {
+      "name": "BiliBili",
+      "file": "BiliBili.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/BiliBili.png"
+    },
+    {
+      "name": "Bing",
+      "file": "Bing.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Bing.png"
+    },
+    {
+      "name": "Bitcoin",
+      "file": "Bitcoin.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Bitcoin.png"
+    },
+    {
+      "name": "Bitget (2)",
+      "file": "Bitget (2).png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Bitget%20%282%29.png"
+    },
+    {
+      "name": "Bitget",
+      "file": "Bitget.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Bitget.png"
+    },
+    {
+      "name": "Blinkist",
+      "file": "Blinkist.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Blinkist.png"
+    },
+    {
+      "name": "Block Cat",
+      "file": "Block Cat.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Block%20Cat.png"
+    },
+    {
+      "name": "BlockSite",
+      "file": "BlockSite.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/BlockSite.png"
+    },
+    {
+      "name": "Bodian Music",
+      "file": "Bodian Music.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Bodian%20Music.png"
+    },
+    {
+      "name": "Bookmory",
+      "file": "Bookmory.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Bookmory.png"
+    },
+    {
+      "name": "Botim",
+      "file": "Botim.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Botim.png"
+    },
+    {
+      "name": "Brave",
+      "file": "Brave.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Brave.png"
+    },
+    {
+      "name": "BUS",
+      "file": "BUS.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/BUS.png"
+    },
+    {
+      "name": "Bybit",
+      "file": "Bybit.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Bybit.png"
+    },
+    {
+      "name": "Ca",
+      "file": "Ca.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Ca.png"
+    },
+    {
+      "name": "Cainiao",
+      "file": "Cainiao.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Cainiao.png"
+    },
+    {
+      "name": "CaiXin",
+      "file": "CaiXin.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/CaiXin.png"
+    },
+    {
+      "name": "CamScanner",
+      "file": "CamScanner.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/CamScanner.png"
+    },
+    {
+      "name": "Cang Input",
+      "file": "Cang Input.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Cang%20Input.png"
+    },
+    {
+      "name": "Canva",
+      "file": "Canva.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Canva.png"
+    },
+    {
+      "name": "CapCut",
+      "file": "CapCut.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/CapCut.png"
+    },
+    {
+      "name": "CBN",
+      "file": "CBN.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/CBN.png"
+    },
+    {
+      "name": "ChatGPT (2)",
+      "file": "ChatGPT (2).png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/ChatGPT%20%282%29.png"
+    },
+    {
+      "name": "ChatGPT",
+      "file": "ChatGPT.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/ChatGPT.png"
+    },
+    {
+      "name": "Cheers",
+      "file": "Cheers.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Cheers.png"
+    },
+    {
+      "name": "ChMirror",
+      "file": "ChMirror.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/ChMirror.png"
+    },
+    {
+      "name": "CHN",
+      "file": "CHN.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/CHN.png"
+    },
+    {
+      "name": "Chrome",
+      "file": "Chrome.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Chrome.png"
+    },
+    {
+      "name": "Clash Mi",
+      "file": "Clash Mi.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Clash%20Mi.png"
+    },
+    {
+      "name": "Clash",
+      "file": "Clash.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Clash.png"
+    },
+    {
+      "name": "Claude",
+      "file": "Claude.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Claude.png"
+    },
+    {
+      "name": "Clipchamp",
+      "file": "Clipchamp.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Clipchamp.png"
+    },
+    {
+      "name": "CloudDrive2",
+      "file": "CloudDrive2.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/CloudDrive2.png"
+    },
+    {
+      "name": "Cloudflare One",
+      "file": "Cloudflare One.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Cloudflare%20One.png"
+    },
+    {
+      "name": "CMCC",
+      "file": "CMCC.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/CMCC.png"
+    },
+    {
+      "name": "Coinbase",
+      "file": "Coinbase.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Coinbase.png"
+    },
+    {
+      "name": "Conflux",
+      "file": "Conflux.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Conflux.png"
+    },
+    {
+      "name": "Console Remote",
+      "file": "Console Remote.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Console%20Remote.png"
+    },
+    {
+      "name": "CoolAPk",
+      "file": "CoolAPk.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/CoolAPk.png"
+    },
+    {
+      "name": "Copilot",
+      "file": "Copilot.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Copilot.png"
+    },
+    {
+      "name": "Cotti Coffee",
+      "file": "Cotti Coffee.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Cotti%20Coffee.png"
+    },
+    {
+      "name": "Craft",
+      "file": "Craft.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Craft.png"
+    },
+    {
+      "name": "CTCC",
+      "file": "CTCC.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/CTCC.png"
+    },
+    {
+      "name": "CUCC",
+      "file": "CUCC.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/CUCC.png"
+    },
+    {
+      "name": "DangDang",
+      "file": "DangDang.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/DangDang.png"
+    },
+    {
+      "name": "Dazhong",
+      "file": "Dazhong.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Dazhong.png"
+    },
+    {
+      "name": "Dedao",
+      "file": "Dedao.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Dedao.png"
+    },
+    {
+      "name": "DeepSeek Harness",
+      "file": "DeepSeek Harness.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/DeepSeek%20Harness.png"
+    },
+    {
+      "name": "DeepSeek",
+      "file": "DeepSeek.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/DeepSeek.png"
+    },
+    {
+      "name": "Defender",
+      "file": "Defender.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Defender.png"
+    },
+    {
+      "name": "DiDi",
+      "file": "DiDi.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/DiDi.png"
+    },
+    {
+      "name": "Dimo",
+      "file": "Dimo.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Dimo.png"
+    },
+    {
+      "name": "DingTalk",
+      "file": "DingTalk.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/DingTalk.png"
+    },
+    {
+      "name": "Discord",
+      "file": "Discord.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Discord.png"
+    },
+    {
+      "name": "Disney+",
+      "file": "Disney+.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Disney%2B.png"
+    },
+    {
+      "name": "DJI",
+      "file": "DJI.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/DJI.png"
+    },
+    {
+      "name": "DNS Inspector",
+      "file": "DNS Inspector.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/DNS%20Inspector.png"
+    },
+    {
+      "name": "Document Editor",
+      "file": "Document Editor.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Document%20Editor.png"
+    },
+    {
+      "name": "Douban FM",
+      "file": "Douban FM.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Douban%20FM.png"
+    },
+    {
+      "name": "Douban Read",
+      "file": "Douban Read.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Douban%20Read.png"
+    },
+    {
+      "name": "Douban",
+      "file": "Douban.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Douban.png"
+    },
+    {
+      "name": "Dropbox ",
+      "file": "Dropbox .png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Dropbox%20.png"
+    },
+    {
+      "name": "DSLR Camera",
+      "file": "DSLR Camera.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/DSLR%20Camera.png"
+    },
+    {
+      "name": "DuckDuckGo",
+      "file": "DuckDuckGo.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/DuckDuckGo.png"
+    },
+    {
+      "name": "Duolingo",
+      "file": "Duolingo.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Duolingo.png"
+    },
+    {
+      "name": "Dynaudio",
+      "file": "Dynaudio.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Dynaudio.png"
+    },
+    {
+      "name": "Edge",
+      "file": "Edge.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Edge.png"
+    },
+    {
+      "name": "EdrawMind",
+      "file": "EdrawMind.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/EdrawMind.png"
+    },
+    {
+      "name": "Egern",
+      "file": "Egern.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Egern.png"
+    },
+    {
+      "name": "Emby",
+      "file": "Emby.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Emby.png"
+    },
+    {
+      "name": "ERNIE Bot",
+      "file": "ERNIE Bot.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/ERNIE%20Bot.png"
+    },
+    {
+      "name": "EU",
+      "file": "EU.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/EU.png"
+    },
+    {
+      "name": "Europe",
+      "file": "Europe.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Europe.png"
+    },
+    {
+      "name": "Excel 2025",
+      "file": "Excel 2025.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Excel%202025.png"
+    },
+    {
+      "name": "Excel",
+      "file": "Excel.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Excel.png"
+    },
+    {
+      "name": "Express 100",
+      "file": "Express 100.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Express%20100.png"
+    },
+    {
+      "name": "F1 TV",
+      "file": "F1 TV.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/F1%20TV.png"
+    },
+    {
+      "name": "Fable Track",
+      "file": "Fable Track.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Fable%20Track.png"
+    },
+    {
+      "name": "Facebook",
+      "file": "Facebook.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Facebook.png"
+    },
+    {
+      "name": "Fanqie Novel",
+      "file": "Fanqie Novel.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Fanqie%20Novel.png"
+    },
+    {
+      "name": "FanShu",
+      "file": "FanShu.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/FanShu.png"
+    },
+    {
+      "name": "File Sender for Kindle",
+      "file": "File Sender for Kindle.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/File%20Sender%20for%20Kindle.png"
+    },
+    {
+      "name": "Filebar",
+      "file": "Filebar.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Filebar.png"
+    },
+    {
+      "name": "Filmix",
+      "file": "Filmix.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Filmix.png"
+    },
+    {
+      "name": "Filmly",
+      "file": "Filmly.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Filmly.png"
+    },
+    {
+      "name": "Firefox",
+      "file": "Firefox.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Firefox.png"
+    },
+    {
+      "name": "Flat",
+      "file": "Flat.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Flat.png"
+    },
+    {
+      "name": "Flex",
+      "file": "Flex.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Flex.png"
+    },
+    {
+      "name": "Flomo",
+      "file": "Flomo.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Flomo.png"
+    },
+    {
+      "name": "FnOS",
+      "file": "FnOS.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/FnOS.png"
+    },
+    {
+      "name": "Foobar",
+      "file": "Foobar.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Foobar.png"
+    },
+    {
+      "name": "Fr",
+      "file": "Fr.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Fr.png"
+    },
+    {
+      "name": "Game",
+      "file": "Game.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Game.png"
+    },
+    {
+      "name": "Gemini Notebook",
+      "file": "Gemini Notebook.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Gemini%20Notebook.png"
+    },
+    {
+      "name": "Gemini",
+      "file": "Gemini.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Gemini.png"
+    },
+    {
+      "name": "GitHub",
+      "file": "GitHub.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/GitHub.png"
+    },
+    {
+      "name": "GitLab Events",
+      "file": "GitLab Events.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/GitLab%20Events.png"
+    },
+    {
+      "name": "GitLab",
+      "file": "GitLab.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/GitLab.png"
+    },
+    {
+      "name": "Gmae",
+      "file": "Gmae.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Gmae.png"
+    },
+    {
+      "name": "Gmail",
+      "file": "Gmail.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Gmail.png"
+    },
+    {
+      "name": "GoodNotes",
+      "file": "GoodNotes.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/GoodNotes.png"
+    },
+    {
+      "name": "Google Admin",
+      "file": "Google Admin.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Admin.png"
+    },
+    {
+      "name": "Google Ads",
+      "file": "Google Ads.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Ads.png"
+    },
+    {
+      "name": "Google Analytics",
+      "file": "Google Analytics.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Analytics.png"
+    },
+    {
+      "name": "Google Assistant",
+      "file": "Google Assistant.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Assistant.png"
+    },
+    {
+      "name": "Google Authenticator",
+      "file": "Google Authenticator.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Authenticator.png"
+    },
+    {
+      "name": "Google Chat",
+      "file": "Google Chat.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Chat.png"
+    },
+    {
+      "name": "Google Classroom",
+      "file": "Google Classroom.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Classroom.png"
+    },
+    {
+      "name": "Google Cloud",
+      "file": "Google Cloud.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Cloud.png"
+    },
+    {
+      "name": "Google Docs",
+      "file": "Google Docs.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Docs.png"
+    },
+    {
+      "name": "Google Drive",
+      "file": "Google Drive.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Drive.png"
+    },
+    {
+      "name": "Google Earth",
+      "file": "Google Earth.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Earth.png"
+    },
+    {
+      "name": "Google Home",
+      "file": "Google Home.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Home.png"
+    },
+    {
+      "name": "Google Maps",
+      "file": "Google Maps.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Maps.png"
+    },
+    {
+      "name": "Google News",
+      "file": "Google News.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20News.png"
+    },
+    {
+      "name": "Google One",
+      "file": "Google One.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20One.png"
+    },
+    {
+      "name": "Google Photos",
+      "file": "Google Photos.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Photos.png"
+    },
+    {
+      "name": "Google Play",
+      "file": "Google Play.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Play.png"
+    },
+    {
+      "name": "Google TV",
+      "file": "Google TV.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20TV.png"
+    },
+    {
+      "name": "Google Voice",
+      "file": "Google Voice.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Voice.png"
+    },
+    {
+      "name": "Google Wallet",
+      "file": "Google Wallet.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Wallet.png"
+    },
+    {
+      "name": "Google",
+      "file": "Google.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google.png"
+    },
+    {
+      "name": "Grok Bot",
+      "file": "Grok Bot.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Grok%20Bot.png"
+    },
+    {
+      "name": "Grok",
+      "file": "Grok.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Grok.png"
+    },
+    {
+      "name": "GuitarTuna",
+      "file": "GuitarTuna.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/GuitarTuna.png"
+    },
+    {
+      "name": "Guokr",
+      "file": "Guokr.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Guokr.png"
+    },
+    {
+      "name": "Halt",
+      "file": "Halt.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Halt.png"
+    },
+    {
+      "name": "HamHub",
+      "file": "HamHub.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/HamHub.png"
+    },
+    {
+      "name": "HBO Max",
+      "file": "HBO Max.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/HBO%20Max.png"
+    },
+    {
+      "name": "HelloRide",
+      "file": "HelloRide.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/HelloRide.png"
+    },
+    {
+      "name": "Hermes",
+      "file": "Hermes.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Hermes.png"
+    },
+    {
+      "name": "Heybox",
+      "file": "Heybox.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Heybox.png"
+    },
+    {
+      "name": "HeyTea",
+      "file": "HeyTea.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/HeyTea.png"
+    },
+    {
+      "name": "HGuo",
+      "file": "HGuo.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/HGuo.png"
+    },
+    {
+      "name": "Hiddify",
+      "file": "Hiddify.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Hiddify.png"
+    },
+    {
+      "name": "Hijacking",
+      "file": "Hijacking.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Hijacking.png"
+    },
+    {
+      "name": "Himalaya",
+      "file": "Himalaya.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Himalaya.png"
+    },
+    {
+      "name": "Hitokoto",
+      "file": "Hitokoto.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Hitokoto.png"
+    },
+    {
+      "name": "HK",
+      "file": "HK.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/HK.png"
+    },
+    {
+      "name": "Home Assistant",
+      "file": "Home Assistant.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Home%20Assistant.png"
+    },
+    {
+      "name": "HTX",
+      "file": "HTX.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/HTX.png"
+    },
+    {
+      "name": "HUAWEI AI Life",
+      "file": "HUAWEI AI Life.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/HUAWEI%20AI%20Life.png"
+    },
+    {
+      "name": "HUAWEI Audio Connect",
+      "file": "HUAWEI Audio Connect.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/HUAWEI%20Audio%20Connect.png"
+    },
+    {
+      "name": "HUAWEI Phone Clone",
+      "file": "HUAWEI Phone Clone.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/HUAWEI%20Phone%20Clone.png"
+    },
+    {
+      "name": "Hub",
+      "file": "Hub.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Hub.png"
+    },
+    {
+      "name": "Hulu",
+      "file": "Hulu.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Hulu.png"
+    },
+    {
+      "name": "Hypic",
+      "file": "Hypic.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Hypic.png"
+    },
+    {
+      "name": "iCloud",
+      "file": "iCloud.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/iCloud.png"
+    },
+    {
+      "name": "iCost",
+      "file": "iCost.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/iCost.png"
+    },
+    {
+      "name": "iemc",
+      "file": "iemc.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/iemc.png"
+    },
+    {
+      "name": "IIVA",
+      "file": "IIVA.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/IIVA.png"
+    },
+    {
+      "name": "ima",
+      "file": "ima.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/ima.png"
+    },
+    {
+      "name": "iMe",
+      "file": "iMe.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/iMe.png"
+    },
+    {
+      "name": "IMOOC",
+      "file": "IMOOC.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/IMOOC.png"
+    },
+    {
+      "name": "iMovie",
+      "file": "iMovie.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/iMovie.png"
+    },
+    {
+      "name": "Infuse",
+      "file": "Infuse.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Infuse.png"
+    },
+    {
+      "name": "Initium Media (2)",
+      "file": "Initium Media (2).png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Initium%20Media%20%282%29.png"
+    },
+    {
+      "name": "Initium Media",
+      "file": "Initium Media.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Initium%20Media.png"
+    },
+    {
+      "name": "InShot",
+      "file": "InShot.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/InShot.png"
+    },
+    {
+      "name": "Instagram",
+      "file": "Instagram.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Instagram.png"
+    },
+    {
+      "name": "InsTrack",
+      "file": "InsTrack.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/InsTrack.png"
+    },
+    {
+      "name": "Intune",
+      "file": "Intune.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Intune.png"
+    },
+    {
+      "name": "iQIYI",
+      "file": "iQIYI.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/iQIYI.png"
+    },
+    {
+      "name": "iReader",
+      "file": "iReader.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/iReader.png"
+    },
+    {
+      "name": "JD",
+      "file": "JD.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/JD.png"
+    },
+    {
+      "name": "Jellyfin",
+      "file": "Jellyfin.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Jellyfin.png"
+    },
+    {
+      "name": "Jiakao Baodian",
+      "file": "Jiakao Baodian.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Jiakao%20Baodian.png"
+    },
+    {
+      "name": "Jike",
+      "file": "Jike.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Jike.png"
+    },
+    {
+      "name": "JP",
+      "file": "JP.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/JP.png"
+    },
+    {
+      "name": "Judu",
+      "file": "Judu.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Judu.png"
+    },
+    {
+      "name": "Juzhi",
+      "file": "Juzhi.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Juzhi.png"
+    },
+    {
+      "name": "Karing",
+      "file": "Karing.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Karing.png"
+    },
+    {
+      "name": "Keep",
+      "file": "Keep.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Keep.png"
+    },
+    {
+      "name": "Kindle",
+      "file": "Kindle.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Kindle.png"
+    },
+    {
+      "name": "Knowledge Planet",
+      "file": "Knowledge Planet.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Knowledge%20Planet.png"
+    },
+    {
+      "name": "Koodo Reader",
+      "file": "Koodo Reader.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Koodo%20Reader.png"
+    },
+    {
+      "name": "KOR",
+      "file": "KOR.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/KOR.png"
+    },
+    {
+      "name": "KuGou",
+      "file": "KuGou.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/KuGou.png"
+    },
+    {
+      "name": "Kuromis",
+      "file": "Kuromis.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Kuromis.png"
+    },
+    {
+      "name": "Kwai",
+      "file": "Kwai.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Kwai.png"
+    },
+    {
+      "name": "Lark",
+      "file": "Lark.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Lark.png"
+    },
+    {
+      "name": "Lazyaudio",
+      "file": "Lazyaudio.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Lazyaudio.png"
+    },
+    {
+      "name": "Lens",
+      "file": "Lens.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Lens.png"
+    },
+    {
+      "name": "Letterboxd",
+      "file": "Letterboxd.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Letterboxd.png"
+    },
+    {
+      "name": "Lightroom",
+      "file": "Lightroom.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Lightroom.png"
+    },
+    {
+      "name": "LINE",
+      "file": "LINE.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/LINE.png"
+    },
+    {
+      "name": "LingoChamp",
+      "file": "LingoChamp.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/LingoChamp.png"
+    },
+    {
+      "name": "LingoQ",
+      "file": "LingoQ.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/LingoQ.png"
+    },
+    {
+      "name": "Link",
+      "file": "Link.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Link.png"
+    },
+    {
+      "name": "Linkbio",
+      "file": "Linkbio.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Linkbio.png"
+    },
+    {
+      "name": "LinkCube",
+      "file": "LinkCube.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/LinkCube.png"
+    },
+    {
+      "name": "LinkedIn",
+      "file": "LinkedIn.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/LinkedIn.png"
+    },
+    {
+      "name": "Linux do",
+      "file": "Linux do.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Linux%20do.png"
+    },
+    {
+      "name": "Linux Plus",
+      "file": "Linux Plus.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Linux%20Plus.png"
+    },
+    {
+      "name": "Linux Tutorial",
+      "file": "Linux Tutorial.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Linux%20Tutorial.png"
+    },
+    {
+      "name": "Listenify",
+      "file": "Listenify.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Listenify.png"
+    },
+    {
+      "name": "Litrad",
+      "file": "Litrad.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Litrad.png"
+    },
+    {
+      "name": "Locator",
+      "file": "Locator.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Locator.png"
+    },
+    {
+      "name": "Logitech",
+      "file": "Logitech.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Logitech.png"
+    },
+    {
+      "name": "Looker",
+      "file": "Looker.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Looker.png"
+    },
+    {
+      "name": "Loon Lite",
+      "file": "Loon Lite.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Loon%20Lite.png"
+    },
+    {
+      "name": "Loon",
+      "file": "Loon.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Loon.png"
+    },
+    {
+      "name": "Loop",
+      "file": "Loop.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Loop.png"
+    },
+    {
+      "name": "Luckin Coffee",
+      "file": "Luckin Coffee.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Luckin%20Coffee.png"
+    },
+    {
+      "name": "Lyra",
+      "file": "Lyra.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Lyra.png"
+    },
+    {
+      "name": "LyricsNow",
+      "file": "LyricsNow.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/LyricsNow.png"
+    },
+    {
+      "name": "MAC",
+      "file": "MAC.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MAC.png"
+    },
+    {
+      "name": "MangoTV",
+      "file": "MangoTV.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MangoTV.png"
+    },
+    {
+      "name": "Maoyan",
+      "file": "Maoyan.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Maoyan.png"
+    },
+    {
+      "name": "Mapify",
+      "file": "Mapify.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Mapify.png"
+    },
+    {
+      "name": "Mate AI",
+      "file": "Mate AI.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Mate%20AI.png"
+    },
+    {
+      "name": "MD Vinyl",
+      "file": "MD Vinyl.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MD%20Vinyl.png"
+    },
+    {
+      "name": "Medium",
+      "file": "Medium.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Medium.png"
+    },
+    {
+      "name": "Meitu",
+      "file": "Meitu.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Meitu.png"
+    },
+    {
+      "name": "Meituan",
+      "file": "Meituan.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Meituan.png"
+    },
+    {
+      "name": "Messenger",
+      "file": "Messenger.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Messenger.png"
+    },
+    {
+      "name": "Meta Ads",
+      "file": "Meta Ads.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Meta%20Ads.png"
+    },
+    {
+      "name": "Meta Business Suite",
+      "file": "Meta Business Suite.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Meta%20Business%20Suite.png"
+    },
+    {
+      "name": "MEXC",
+      "file": "MEXC.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MEXC.png"
+    },
+    {
+      "name": "Mi Print",
+      "file": "Mi Print.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Mi%20Print.png"
+    },
+    {
+      "name": "Miao Project",
+      "file": "Miao Project.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Miao%20Project.png"
+    },
+    {
+      "name": "MiaoJian",
+      "file": "MiaoJian.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MiaoJian.png"
+    },
+    {
+      "name": "Microsoft 365 Admin",
+      "file": "Microsoft 365 Admin.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Microsoft%20365%20Admin.png"
+    },
+    {
+      "name": "Microsoft Authenticator",
+      "file": "Microsoft Authenticator.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Microsoft%20Authenticator.png"
+    },
+    {
+      "name": "Microsoft Designer",
+      "file": "Microsoft Designer.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Microsoft%20Designer.png"
+    },
+    {
+      "name": "Microsoft To Do",
+      "file": "Microsoft To Do.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Microsoft%20To%20Do.png"
+    },
+    {
+      "name": "Microsoft Translator",
+      "file": "Microsoft Translator.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Microsoft%20Translator.png"
+    },
+    {
+      "name": "Migiri",
+      "file": "Migiri.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Migiri.png"
+    },
+    {
+      "name": "Migu Music",
+      "file": "Migu Music.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Migu%20Music.png"
+    },
+    {
+      "name": "MIGU Video",
+      "file": "MIGU Video.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MIGU%20Video.png"
+    },
+    {
+      "name": "Mind Map",
+      "file": "Mind Map.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Mind%20Map.png"
+    },
+    {
+      "name": "Mind Mapping",
+      "file": "Mind Mapping.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Mind%20Mapping.png"
+    },
+    {
+      "name": "Mithka",
+      "file": "Mithka.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Mithka.png"
+    },
+    {
+      "name": "MiUi Huanj",
+      "file": "MiUi Huanj.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MiUi%20Huanj.png"
+    },
+    {
+      "name": "Mixue Ice Cream",
+      "file": "Mixue Ice Cream.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Mixue%20Ice%20Cream.png"
+    },
+    {
+      "name": "MoboReader",
+      "file": "MoboReader.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MoboReader.png"
+    },
+    {
+      "name": "MovieDiary",
+      "file": "MovieDiary.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MovieDiary.png"
+    },
+    {
+      "name": "MSI (2)",
+      "file": "MSI (2).png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MSI%20%282%29.png"
+    },
+    {
+      "name": "MSI",
+      "file": "MSI.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MSI.png"
+    },
+    {
+      "name": "MSN",
+      "file": "MSN.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MSN.png"
+    },
+    {
+      "name": "Mubu",
+      "file": "Mubu.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Mubu.png"
+    },
+    {
+      "name": "Muscle Booster",
+      "file": "Muscle Booster.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Muscle%20Booster.png"
+    },
+    {
+      "name": "Music",
+      "file": "Music.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Music.png"
+    },
+    {
+      "name": "Musicboard",
+      "file": "Musicboard.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Musicboard.png"
+    },
+    {
+      "name": "Must",
+      "file": "Must.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Must.png"
+    },
+    {
+      "name": "MySpotify",
+      "file": "MySpotify.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MySpotify.png"
+    },
+    {
+      "name": "Nagram",
+      "file": "Nagram.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Nagram.png"
+    },
+    {
+      "name": "NasCab",
+      "file": "NasCab.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/NasCab.png"
+    },
+    {
+      "name": "NetEase Music",
+      "file": "NetEase Music.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/NetEase%20Music.png"
+    },
+    {
+      "name": "NetEase",
+      "file": "NetEase.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/NetEase.png"
+    },
+    {
+      "name": "Netflix-2",
+      "file": "Netflix-2.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Netflix-2.png"
+    },
+    {
+      "name": "Netflix",
+      "file": "Netflix.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Netflix.png"
+    },
+    {
+      "name": "News Break",
+      "file": "News Break.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/News%20Break.png"
+    },
+    {
+      "name": "Nexitally",
+      "file": "Nexitally.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Nexitally.png"
+    },
+    {
+      "name": "Nicegram",
+      "file": "Nicegram.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Nicegram.png"
+    },
+    {
+      "name": "Node.js Lab",
+      "file": "Node.js Lab.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Node.js%20Lab.png"
+    },
+    {
+      "name": "Node.js",
+      "file": "Node.js.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Node.js.png"
+    },
+    {
+      "name": "Notability",
+      "file": "Notability.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Notability.png"
+    },
+    {
+      "name": "NotebookLM",
+      "file": "NotebookLM.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/NotebookLM.png"
+    },
+    {
+      "name": "Notion",
+      "file": "Notion.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Notion.png"
+    },
+    {
+      "name": "Novagram",
+      "file": "Novagram.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Novagram.png"
+    },
+    {
+      "name": "NovelaGo",
+      "file": "NovelaGo.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/NovelaGo.png"
+    },
+    {
+      "name": "NovelFlow",
+      "file": "NovelFlow.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/NovelFlow.png"
+    },
+    {
+      "name": "Noviny Prahy",
+      "file": "Noviny Prahy.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Noviny%20Prahy.png"
+    },
+    {
+      "name": "NSLookup",
+      "file": "NSLookup.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/NSLookup.png"
+    },
+    {
+      "name": "Nutstore",
+      "file": "Nutstore.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Nutstore.png"
+    },
+    {
+      "name": "NVIDIA",
+      "file": "NVIDIA.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/NVIDIA.png"
+    },
+    {
+      "name": "Obsidian",
+      "file": "Obsidian.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Obsidian.png"
+    },
+    {
+      "name": "Obsidian_2",
+      "file": "Obsidian_2.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Obsidian_2.png"
+    },
+    {
+      "name": "Oceania",
+      "file": "Oceania.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Oceania.png"
+    },
+    {
+      "name": "OKX",
+      "file": "OKX.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/OKX.png"
+    },
+    {
+      "name": "Omynote",
+      "file": "Omynote.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Omynote.png"
+    },
+    {
+      "name": "One Moment Album",
+      "file": "One Moment Album.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/One%20Moment%20Album.png"
+    },
+    {
+      "name": "One",
+      "file": "One.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/One.png"
+    },
+    {
+      "name": "OneDrive",
+      "file": "OneDrive.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/OneDrive.png"
+    },
+    {
+      "name": "OneNote 2025",
+      "file": "OneNote 2025.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/OneNote%202025.png"
+    },
+    {
+      "name": "Outlook",
+      "file": "Outlook.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Outlook.png"
+    },
+    {
+      "name": "PandaBuster",
+      "file": "PandaBuster.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/PandaBuster.png"
+    },
+    {
+      "name": "Paramount",
+      "file": "Paramount.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Paramount.png"
+    },
+    {
+      "name": "PayPal (2)",
+      "file": "PayPal (2).png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/PayPal%20%282%29.png"
+    },
+    {
+      "name": "PayPal",
+      "file": "PayPal.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/PayPal.png"
+    },
+    {
+      "name": "PDD",
+      "file": "PDD.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/PDD.png"
+    },
+    {
+      "name": "PDF Reader",
+      "file": "PDF Reader.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/PDF%20Reader.png"
+    },
+    {
+      "name": "Peacock",
+      "file": "Peacock.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Peacock.png"
+    },
+    {
+      "name": "Pharos Pro",
+      "file": "Pharos Pro.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Pharos%20Pro.png"
+    },
+    {
+      "name": "Phoenix New",
+      "file": "Phoenix New.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Phoenix%20New.png"
+    },
+    {
+      "name": "Picsart",
+      "file": "Picsart.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Picsart.png"
+    },
+    {
+      "name": "Picsew",
+      "file": "Picsew.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Picsew.png"
+    },
+    {
+      "name": "Pinterest",
+      "file": "Pinterest.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Pinterest.png"
+    },
+    {
+      "name": "Planner",
+      "file": "Planner.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Planner.png"
+    },
+    {
+      "name": "PlayStation",
+      "file": "PlayStation.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/PlayStation.png"
+    },
+    {
+      "name": "Plex",
+      "file": "Plex.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Plex.png"
+    },
+    {
+      "name": "Podcasts",
+      "file": "Podcasts.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Podcasts.png"
+    },
+    {
+      "name": "Poizon",
+      "file": "Poizon.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Poizon.png"
+    },
+    {
+      "name": "Polaris Office",
+      "file": "Polaris Office.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Polaris%20Office.png"
+    },
+    {
+      "name": "Power Automate",
+      "file": "Power Automate.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Power%20Automate.png"
+    },
+    {
+      "name": "Power BI",
+      "file": "Power BI.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Power%20BI.png"
+    },
+    {
+      "name": "Power",
+      "file": "Power.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Power.png"
+    },
+    {
+      "name": "PowerPoint 2025",
+      "file": "PowerPoint 2025.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/PowerPoint%202025.png"
+    },
+    {
+      "name": "PowerPoint",
+      "file": "PowerPoint.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/PowerPoint.png"
+    },
+    {
+      "name": "Pr",
+      "file": "Pr.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Pr.png"
+    },
+    {
+      "name": "Prime Video",
+      "file": "Prime Video.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Prime%20Video.png"
+    },
+    {
+      "name": "Privacy",
+      "file": "Privacy.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Privacy.png"
+    },
+    {
+      "name": "Procreate",
+      "file": "Procreate.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Procreate.png"
+    },
+    {
+      "name": "ProTube",
+      "file": "ProTube.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/ProTube.png"
+    },
+    {
+      "name": "PS Remote",
+      "file": "PS Remote.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/PS%20Remote.png"
+    },
+    {
+      "name": "PS",
+      "file": "PS.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/PS.png"
+    },
+    {
+      "name": "Push to Kindle",
+      "file": "Push to Kindle.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Push%20to%20Kindle.png"
+    },
+    {
+      "name": "Python",
+      "file": "Python.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Python.png"
+    },
+    {
+      "name": "Qieting",
+      "file": "Qieting.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Qieting.png"
+    },
+    {
+      "name": "QingTing FM",
+      "file": "QingTing FM.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/QingTing%20FM.png"
+    },
+    {
+      "name": "Qishui Music",
+      "file": "Qishui Music.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Qishui%20Music.png"
+    },
+    {
+      "name": "QQ Reading",
+      "file": "QQ Reading.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/QQ%20Reading.png"
+    },
+    {
+      "name": "QQ",
+      "file": "QQ.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/QQ.png"
+    },
+    {
+      "name": "QQmail",
+      "file": "QQmail.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/QQmail.png"
+    },
+    {
+      "name": "QQMusic",
+      "file": "QQMusic.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/QQMusic.png"
+    },
+    {
+      "name": "Quantumult X",
+      "file": "Quantumult X.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Quantumult%20X.png"
+    },
+    {
+      "name": "Quark",
+      "file": "Quark.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Quark.png"
+    },
+    {
+      "name": "Quora",
+      "file": "Quora.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Quora.png"
+    },
+    {
+      "name": "Qwen",
+      "file": "Qwen.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Qwen.png"
+    },
+    {
+      "name": "QZone",
+      "file": "QZone.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/QZone.png"
+    },
+    {
+      "name": "Rcrd",
+      "file": "Rcrd.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Rcrd.png"
+    },
+    {
+      "name": "Readict",
+      "file": "Readict.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Readict.png"
+    },
+    {
+      "name": "Reading Tracker",
+      "file": "Reading Tracker.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Reading%20Tracker.png"
+    },
+    {
+      "name": "Readink",
+      "file": "Readink.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Readink.png"
+    },
+    {
+      "name": "ReadIt",
+      "file": "ReadIt.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/ReadIt.png"
+    },
+    {
+      "name": "Reddit",
+      "file": "Reddit.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Reddit.png"
+    },
+    {
+      "name": "Reflix",
+      "file": "Reflix.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Reflix.png"
+    },
+    {
+      "name": "Rex",
+      "file": "Rex.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Rex.png"
+    },
+    {
+      "name": "RNote",
+      "file": "RNote.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/RNote.png"
+    },
+    {
+      "name": "Roblox",
+      "file": "Roblox.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Roblox.png"
+    },
+    {
+      "name": "Rog",
+      "file": "Rog.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Rog.png"
+    },
+    {
+      "name": "Route",
+      "file": "Route.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Route.png"
+    },
+    {
+      "name": "Rules",
+      "file": "Rules.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Rules.png"
+    },
+    {
+      "name": "Safari",
+      "file": "Safari.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Safari.png"
+    },
+    {
+      "name": "Safety",
+      "file": "Safety.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Safety.png"
+    },
+    {
+      "name": "SenPlayer",
+      "file": "SenPlayer.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/SenPlayer.png"
+    },
+    {
+      "name": "Sepia",
+      "file": "Sepia.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Sepia.png"
+    },
+    {
+      "name": "Session Studio",
+      "file": "Session Studio.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Session%20Studio.png"
+    },
+    {
+      "name": "SG",
+      "file": "SG.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/SG.png"
+    },
+    {
+      "name": "Shadowrocket",
+      "file": "Shadowrocket.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Shadowrocket.png"
+    },
+    {
+      "name": "Shimo Docs",
+      "file": "Shimo Docs.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Shimo%20Docs.png"
+    },
+    {
+      "name": "Shortcuts",
+      "file": "Shortcuts.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Shortcuts.png"
+    },
+    {
+      "name": "Shuqi",
+      "file": "Shuqi.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Shuqi.png"
+    },
+    {
+      "name": "Shuyingji",
+      "file": "Shuyingji.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Shuyingji.png"
+    },
+    {
+      "name": "SignNow",
+      "file": "SignNow.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/SignNow.png"
+    },
+    {
+      "name": "SIMGOT",
+      "file": "SIMGOT.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/SIMGOT.png"
+    },
+    {
+      "name": "sing-box MT",
+      "file": "sing-box MT.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/sing-box%20MT.png"
+    },
+    {
+      "name": "Siri",
+      "file": "Siri.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Siri.png"
+    },
+    {
+      "name": "Sketchbook",
+      "file": "Sketchbook.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Sketchbook.png"
+    },
+    {
+      "name": "SMZDM",
+      "file": "SMZDM.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/SMZDM.png"
+    },
+    {
+      "name": "Snapchat",
+      "file": "Snapchat.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Snapchat.png"
+    },
+    {
+      "name": "Snapseed",
+      "file": "Snapseed.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Snapseed.png"
+    },
+    {
+      "name": "Sougou Input",
+      "file": "Sougou Input.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Sougou%20Input.png"
+    },
+    {
+      "name": "Soul",
+      "file": "Soul.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Soul.png"
+    },
+    {
+      "name": "Spamveto",
+      "file": "Spamveto.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Spamveto.png"
+    },
+    {
+      "name": "SpeedTest",
+      "file": "SpeedTest.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/SpeedTest.png"
+    },
+    {
+      "name": "Spotify",
+      "file": "Spotify.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Spotify.png"
+    },
+    {
+      "name": "Starlink",
+      "file": "Starlink.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Starlink.png"
+    },
+    {
+      "name": "Startbucks",
+      "file": "Startbucks.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Startbucks.png"
+    },
+    {
+      "name": "Stash",
+      "file": "Stash.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Stash.png"
+    },
+    {
+      "name": "Stay",
+      "file": "Stay.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Stay.png"
+    },
+    {
+      "name": "Steam Link",
+      "file": "Steam Link.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Steam%20Link.png"
+    },
+    {
+      "name": "Steam",
+      "file": "Steam.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Steam.png"
+    },
+    {
+      "name": "Stiiitch",
+      "file": "Stiiitch.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Stiiitch.png"
+    },
+    {
+      "name": "StitchPics",
+      "file": "StitchPics.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/StitchPics.png"
+    },
+    {
+      "name": "StreamMusic",
+      "file": "StreamMusic.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/StreamMusic.png"
+    },
+    {
+      "name": "Substack",
+      "file": "Substack.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Substack.png"
+    },
+    {
+      "name": "SuperMind",
+      "file": "SuperMind.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/SuperMind.png"
+    },
+    {
+      "name": "Surge 5",
+      "file": "Surge 5.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Surge%205.png"
+    },
+    {
+      "name": "Swiftgram",
+      "file": "Swiftgram.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Swiftgram.png"
+    },
+    {
+      "name": "SwiftKey Keyboard",
+      "file": "SwiftKey Keyboard.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/SwiftKey%20Keyboard.png"
+    },
+    {
+      "name": "Symoney",
+      "file": "Symoney.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Symoney.png"
+    },
+    {
+      "name": "Tailscale",
+      "file": "Tailscale.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tailscale.png"
+    },
+    {
+      "name": "Taobao",
+      "file": "Taobao.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Taobao.png"
+    },
+    {
+      "name": "Taopiaopiao",
+      "file": "Taopiaopiao.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Taopiaopiao.png"
+    },
+    {
+      "name": "Tapon",
+      "file": "Tapon.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tapon.png"
+    },
+    {
+      "name": "Taste",
+      "file": "Taste.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Taste.png"
+    },
+    {
+      "name": "Teams",
+      "file": "Teams.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Teams.png"
+    },
+    {
+      "name": "Telegram",
+      "file": "Telegram.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Telegram.png"
+    },
+    {
+      "name": "Tencent Ad",
+      "file": "Tencent Ad.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tencent%20Ad.png"
+    },
+    {
+      "name": "Tencent Cloud",
+      "file": "Tencent Cloud.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tencent%20Cloud.png"
+    },
+    {
+      "name": "Tencent Docs",
+      "file": "Tencent Docs.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tencent%20Docs.png"
+    },
+    {
+      "name": "Tencent Map",
+      "file": "Tencent Map.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tencent%20Map.png"
+    },
+    {
+      "name": "Tencent News",
+      "file": "Tencent News.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tencent%20News.png"
+    },
+    {
+      "name": "Tencent Translator",
+      "file": "Tencent Translator.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tencent%20Translator.png"
+    },
+    {
+      "name": "Tencent Video",
+      "file": "Tencent Video.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tencent%20Video.png"
+    },
+    {
+      "name": "Tencent Yuanbao",
+      "file": "Tencent Yuanbao.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tencent%20Yuanbao.png"
+    },
+    {
+      "name": "Terminal",
+      "file": "Terminal.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Terminal.png"
+    },
+    {
+      "name": "TG Connect",
+      "file": "TG Connect.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/TG%20Connect.png"
+    },
+    {
+      "name": "The Paper",
+      "file": "The Paper.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/The%20Paper.png"
+    },
+    {
+      "name": "Threads",
+      "file": "Threads.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Threads.png"
+    },
+    {
+      "name": "Three",
+      "file": "Three.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Three.png"
+    },
+    {
+      "name": "ThriftBooks",
+      "file": "ThriftBooks.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/ThriftBooks.png"
+    },
+    {
+      "name": "Thunder",
+      "file": "Thunder.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Thunder.png"
+    },
+    {
+      "name": "TickTick",
+      "file": "TickTick.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/TickTick.png"
+    },
+    {
+      "name": "Tidal",
+      "file": "Tidal.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tidal.png"
+    },
+    {
+      "name": "Tieba",
+      "file": "Tieba.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tieba.png"
+    },
+    {
+      "name": "TikTok",
+      "file": "TikTok.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/TikTok.png"
+    },
+    {
+      "name": "TIM",
+      "file": "TIM.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/TIM.png"
+    },
+    {
+      "name": "Timestamp Camera (2)",
+      "file": "Timestamp Camera (2).png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Timestamp%20Camera%20%282%29.png"
+    },
+    {
+      "name": "Timestamp Camera",
+      "file": "Timestamp Camera.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Timestamp%20Camera.png"
+    },
+    {
+      "name": "Tmall",
+      "file": "Tmall.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tmall.png"
+    },
+    {
+      "name": "TMDB",
+      "file": "TMDB.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/TMDB.png"
+    },
+    {
+      "name": "Top Widgets",
+      "file": "Top Widgets.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Top%20Widgets.png"
+    },
+    {
+      "name": "TOR",
+      "file": "TOR.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/TOR.png"
+    },
+    {
+      "name": "Total Adblock",
+      "file": "Total Adblock.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Total%20Adblock.png"
+    },
+    {
+      "name": "TradingView",
+      "file": "TradingView.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/TradingView.png"
+    },
+    {
+      "name": "Trakt",
+      "file": "Trakt.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Trakt.png"
+    },
+    {
+      "name": "Trip",
+      "file": "Trip.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Trip.png"
+    },
+    {
+      "name": "TurboTax",
+      "file": "TurboTax.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/TurboTax.png"
+    },
+    {
+      "name": "Turrit",
+      "file": "Turrit.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Turrit.png"
+    },
+    {
+      "name": "Tutu",
+      "file": "Tutu.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tutu.png"
+    },
+    {
+      "name": "TV Time",
+      "file": "TV Time.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/TV%20Time.png"
+    },
+    {
+      "name": "TVBox",
+      "file": "TVBox.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/TVBox.png"
+    },
+    {
+      "name": "Twitch",
+      "file": "Twitch.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Twitch.png"
+    },
+    {
+      "name": "Twitter",
+      "file": "Twitter.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Twitter.png"
+    },
+    {
+      "name": "uBlock Origin Lite",
+      "file": "uBlock Origin Lite.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/uBlock%20Origin%20Lite.png"
+    },
+    {
+      "name": "UC",
+      "file": "UC.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/UC.png"
+    },
+    {
+      "name": "UK",
+      "file": "UK.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/UK.png"
+    },
+    {
+      "name": "USA",
+      "file": "USA.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/USA.png"
+    },
+    {
+      "name": "UU Game Booster",
+      "file": "UU Game Booster.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/UU%20Game%20Booster.png"
+    },
+    {
+      "name": "UU Remote",
+      "file": "UU Remote.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/UU%20Remote.png"
+    },
+    {
+      "name": "V2Box",
+      "file": "V2Box.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/V2Box.png"
+    },
+    {
+      "name": "v2ex",
+      "file": "v2ex.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/v2ex.png"
+    },
+    {
+      "name": "VibePlayer",
+      "file": "VibePlayer.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/VibePlayer.png"
+    },
+    {
+      "name": "Videos",
+      "file": "Videos.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Videos.png"
+    },
+    {
+      "name": "VidHub",
+      "file": "VidHub.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/VidHub.png"
+    },
+    {
+      "name": "VidPlay",
+      "file": "VidPlay.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/VidPlay.png"
+    },
+    {
+      "name": "VinylPod",
+      "file": "VinylPod.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/VinylPod.png"
+    },
+    {
+      "name": "Viva Engage",
+      "file": "Viva Engage.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Viva%20Engage.png"
+    },
+    {
+      "name": "VN",
+      "file": "VN.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/VN.png"
+    },
+    {
+      "name": "VooV Meeting",
+      "file": "VooV Meeting.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/VooV%20Meeting.png"
+    },
+    {
+      "name": "VSCO",
+      "file": "VSCO.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/VSCO.png"
+    },
+    {
+      "name": "Wake",
+      "file": "Wake.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Wake.png"
+    },
+    {
+      "name": "Wallet",
+      "file": "Wallet.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Wallet.png"
+    },
+    {
+      "name": "Walmart",
+      "file": "Walmart.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Walmart.png"
+    },
+    {
+      "name": "Watch List",
+      "file": "Watch List.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Watch%20List.png"
+    },
+    {
+      "name": "Weather",
+      "file": "Weather.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Weather.png"
+    },
+    {
+      "name": "WeChat Audiobook",
+      "file": "WeChat Audiobook.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/WeChat%20Audiobook.png"
+    },
+    {
+      "name": "WeChat Mini Program",
+      "file": "WeChat Mini Program.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/WeChat%20Mini%20Program.png"
+    },
+    {
+      "name": "WeChat Official Accounts",
+      "file": "WeChat Official Accounts.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/WeChat%20Official%20Accounts.png"
+    },
+    {
+      "name": "WeChat Pay",
+      "file": "WeChat Pay.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/WeChat%20Pay.png"
+    },
+    {
+      "name": "WeChat",
+      "file": "WeChat.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/WeChat.png"
+    },
+    {
+      "name": "WeCom",
+      "file": "WeCom.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/WeCom.png"
+    },
+    {
+      "name": "WeGame Mobile",
+      "file": "WeGame Mobile.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/WeGame%20Mobile.png"
+    },
+    {
+      "name": "Weibo",
+      "file": "Weibo.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Weibo.png"
+    },
+    {
+      "name": "Weread",
+      "file": "Weread.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Weread.png"
+    },
+    {
+      "name": "WeType",
+      "file": "WeType.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/WeType.png"
+    },
+    {
+      "name": "WhatsApp",
+      "file": "WhatsApp.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/WhatsApp.png"
+    },
+    {
+      "name": "Whiteboard",
+      "file": "Whiteboard.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Whiteboard.png"
+    },
+    {
+      "name": "Wikipedia",
+      "file": "Wikipedia.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Wikipedia.png"
+    },
+    {
+      "name": "Windows",
+      "file": "Windows.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Windows.png"
+    },
+    {
+      "name": "Word 2025",
+      "file": "Word 2025.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Word%202025.png"
+    },
+    {
+      "name": "Word",
+      "file": "Word.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Word.png"
+    },
+    {
+      "name": "WordPress",
+      "file": "WordPress.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/WordPress.png"
+    },
+    {
+      "name": "WorkBuddy",
+      "file": "WorkBuddy.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/WorkBuddy.png"
+    },
+    {
+      "name": "WPS Collaboration",
+      "file": "WPS Collaboration.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/WPS%20Collaboration.png"
+    },
+    {
+      "name": "WPS Docs",
+      "file": "WPS Docs.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/WPS%20Docs.png"
+    },
+    {
+      "name": "WPS Office",
+      "file": "WPS Office.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/WPS%20Office.png"
+    },
+    {
+      "name": "WPS PDF",
+      "file": "WPS PDF.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/WPS%20PDF.png"
+    },
+    {
+      "name": "X Browser",
+      "file": "X Browser.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/X%20Browser.png"
+    },
+    {
+      "name": "X",
+      "file": "X.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/X.png"
+    },
+    {
+      "name": "Xbox",
+      "file": "Xbox.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Xbox.png"
+    },
+    {
+      "name": "Xd",
+      "file": "Xd.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Xd.png"
+    },
+    {
+      "name": "Xiaomi Earbuds",
+      "file": "Xiaomi Earbuds.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Xiaomi%20Earbuds.png"
+    },
+    {
+      "name": "Xiaomi Home",
+      "file": "Xiaomi Home.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Xiaomi%20Home.png"
+    },
+    {
+      "name": "Xiaomi Interconnectivity",
+      "file": "Xiaomi Interconnectivity.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Xiaomi%20Interconnectivity.png"
+    },
+    {
+      "name": "Xiaomi Mico",
+      "file": "Xiaomi Mico.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Xiaomi%20Mico.png"
+    },
+    {
+      "name": "Xiaomi Wear Lite",
+      "file": "Xiaomi Wear Lite.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Xiaomi%20Wear%20Lite.png"
+    },
+    {
+      "name": "Xiaoyuzhou FM",
+      "file": "Xiaoyuzhou FM.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Xiaoyuzhou%20FM.png"
+    },
+    {
+      "name": "Xiecheng",
+      "file": "Xiecheng.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Xiecheng.png"
+    },
+    {
+      "name": "Ximalaya FM",
+      "file": "Ximalaya FM.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Ximalaya%20FM.png"
+    },
+    {
+      "name": "Xlist",
+      "file": "Xlist.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Xlist.png"
+    },
+    {
+      "name": "Xmind",
+      "file": "Xmind.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Xmind.png"
+    },
+    {
+      "name": "XPTV",
+      "file": "XPTV.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/XPTV.png"
+    },
+    {
+      "name": "Yangshipin",
+      "file": "Yangshipin.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Yangshipin.png"
+    },
+    {
+      "name": "Youdao Note",
+      "file": "Youdao Note.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Youdao%20Note.png"
+    },
+    {
+      "name": "Youku",
+      "file": "Youku.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Youku.png"
+    },
+    {
+      "name": "YouTube Create",
+      "file": "YouTube Create.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/YouTube%20Create.png"
+    },
+    {
+      "name": "YouTube Music",
+      "file": "YouTube Music.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/YouTube%20Music.png"
+    },
+    {
+      "name": "YouTube Studio",
+      "file": "YouTube Studio.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/YouTube%20Studio.png"
+    },
+    {
+      "name": "YouTube TV",
+      "file": "YouTube TV.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/YouTube%20TV.png"
+    },
+    {
+      "name": "YouTube",
+      "file": "YouTube.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/YouTube.png"
+    },
+    {
+      "name": "Ytoo",
+      "file": "Ytoo.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Ytoo.png"
+    },
+    {
+      "name": "YuanShu Input",
+      "file": "YuanShu Input.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/YuanShu%20Input.png"
+    },
+    {
+      "name": "Yuni",
+      "file": "Yuni.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Yuni.png"
+    },
+    {
+      "name": "Zen",
+      "file": "Zen.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Zen.png"
+    },
+    {
+      "name": "Zepp Life",
+      "file": "Zepp Life.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Zepp%20Life.png"
+    },
+    {
+      "name": "Zeta Stitch",
+      "file": "Zeta Stitch.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Zeta%20Stitch.png"
+    },
+    {
+      "name": "Zhihu",
+      "file": "Zhihu.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Zhihu.png"
+    },
+    {
+      "name": "Zhiniao",
+      "file": "Zhiniao.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Zhiniao.png"
+    },
+    {
+      "name": "Zoom",
+      "file": "Zoom.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Zoom.png"
+    }
+  ]
 }
