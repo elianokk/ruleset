@@ -1,0 +1,4 @@
+host,account-cn.alibabacloud.com,direct
+host,api.alibabacloud.com,direct
+host,cn.alibabacloud.com,direct
+host,status.alibabacloud.com,direct

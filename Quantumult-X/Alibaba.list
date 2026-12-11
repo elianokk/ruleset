@@ -1,3 +1,7 @@
+host,account-cn.alibabacloud.com,direct
+host,api.alibabacloud.com,direct
+host,cn.alibabacloud.com,direct
+host,status.alibabacloud.com,direct
 host-suffix,11222.cn,direct
 host-suffix,1688.com,direct
 host-suffix,25pp.com,direct

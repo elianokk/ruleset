@@ -8,7 +8,7 @@ CACHE = STATE / 'cache'
 CANON = STATE / 'canonical'
 MANIFEST = STATE / 'manifest.json'
 SOURCE_URL = 'https://static-file-global.353355.xyz/rules/cn-additional-list.txt'
-FORMAT_VERSION = 'ruleset-domain-build-v3'
+FORMAT_VERSION = 'ruleset-domain-build-v4'
 CLIENTS = {
     'Mihomo': '.mrs', 'Stash': '.mrs', 'Surge': '.list', 'Loon': '.lsr',
     'Quantumult-X': '.list', 'Egern': '.yaml', 'Shadowrocket': '.list',
@@ -360,6 +360,8 @@ def main() -> int:
             results.append({'name': outname, 'canonical_name': name, 'categories': row['categories'], 'routing': policy,
                             'exact_count': len(ex), 'suffix_count': len(su), 'total': len(ex)+len(su)})
         render_all(ROOT, blocking_rules, blocking_reports)
+        from apns import render as render_apns
+        results.extend(render_apns(ROOT, mihomo, singbox, roundtrip=not args.no_roundtrip, skip_compile=args.skip_compile))
         current_names = {r['name'] for r in results}
         for old in previous_manifest.get('rules', []):
             if old['name'] in current_names: continue

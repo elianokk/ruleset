@@ -13,6 +13,10 @@
       "sha256": "1ca457f4d3848dc2a4a91ead7b9821993c3465eab31963cb6390a590e4d45023",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "2K Games": {
+      "sha256": "40e37c36f9c801171354ae48dd1b167f2153e29f0b361a1316e9cbb5b5553c91",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "360 Nami AI": {
       "sha256": "6d164dfa9b83879a5d6412d58faedb4599705d26d33d003241847d6878f944fd",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -37,6 +41,14 @@
       "sha256": "3c340ec9bb210d6c73dd6d460fa1e9d89ef34869fa8252d4f5b41540c960f51f",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "6Park": {
+      "sha256": "586d2657750dbbf11424ab1adc6dd3ccf9eb53733c612f45c20ea0e6f97d5707",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "7Tv": {
+      "sha256": "a29f69be4b574c2fa3cf80d6a5193e16a926489e947471bb86a1ffe22ffab549",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "800best": {
       "sha256": "cec6bb953f39a68acde3bfdc3d4a4a81dd9a8de09255ed8c0b58537a7c36537d",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -45,41 +57,53 @@
       "sha256": "0fb7727ff39a6a811c2e95a24e53a0c563ec56c0ab1094d3b10e6effebd506ee",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "9News": {
+      "sha256": "a5975cafdef3001afa4decc419667fea4cdcb034eacc04a1dd4233683fc18069",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "9To5": {
+      "sha256": "f2371caae231a6ee3c92eb305f2d3727a99e5c7a089e2e47d74de2104e4712b8",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "ABC News US": {
       "sha256": "ad9962f661ac49bc5eb6cf2397b5d465fa56af9316443589eea2cdc46f07c532",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "ABN AMRO": {
+    "ABN AMRO NL": {
       "sha256": "6b0980078aa0abfa943935a32d690d6c65d6c8be74c2e7e742d9d17d6e1846c6",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "AFP": {
       "sha256": "e167f56e98aebabddca3e793c18ecd33c17b841121fd00b3883eb49d53716456",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "AI Intl": {
-      "sha256": "9b3302441afd881f9a135353423244d5cebdd1bf4022a4ba975de4633cbb6ebf",
-      "updated_at_utc": "2026-12-11T06:07:40+00:00"
+      "sha256": "51f24d2ee55f7a0b29be907ca4e488225a38678b7bfb3c0d4812d1085623410a",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "AMC": {
       "sha256": "2be30da8484a2875bcce8d7b03228daec4cc885aa9ff4f5fee33ebb203cf8d03",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "ANZ": {
+    "ANZ AU": {
       "sha256": "940fdc43419bd9589401a52abb630b0a14a72f71fe640a64cc22eb00cc139bbc",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "AP News": {
       "sha256": "af46e73f5b0f142533dc895f866b791f090e6f48c32aaa789a90b5237716922d",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "AWS China": {
+    "AWS CN": {
       "sha256": "f6c7a76a7804e18adf28abc0bf6a13cb761d962a08e779d4a7ee891810361a60",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Aave": {
       "sha256": "ad4256ccb75c95f0e83cb4aee0da7dcd1b720f708507664a2bfd91c21c812572",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Abc": {
+      "sha256": "068803e54ed3676549d26fd99b03496abd2c22a5dc95aeec5b22d490590fbd3c",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Abema": {
       "sha256": "a7a88f866fcd4a9d6e45f1945d7552ebb4b25f170290c844664011366bd8dbd8",
@@ -89,9 +113,13 @@
       "sha256": "f400e9fa891a7522698b20bca74c0da4659fe4ec65ab8157d73af7806645b972",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Adidas China": {
+    "Activision Blizzard": {
+      "sha256": "d0da92b72e690b1ddd7fab86bc9ff1131169d6fd01b7629690c3ecda546d4d3a",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Adidas CN": {
       "sha256": "9ca010a89afd75375bed8c454fad9a9068eb54f4174832b49a311afc667f6c6b",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Adyen": {
       "sha256": "365ab73f2bfb7f64df432d030a19594beefd15bd79f27546ffdaa47c409b747f",
@@ -114,8 +142,12 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Alibaba": {
-      "sha256": "abffdb83722323a05f4886eea0c5c3c6cecc74356b775b43fe8f7773c86cec9a",
-      "updated_at_utc": "2026-12-11T06:07:40+00:00"
+      "sha256": "9cfc5c52811fae444d48f594fb8e8755c068ed49f77e08e0a83f10690dbd4af8",
+      "updated_at_utc": "2026-12-11T14:00:43.702721+00:00"
+    },
+    "Alibaba Cloud": {
+      "sha256": "e052f3e2e394fb85cafe475a80327e04bb351ad6e2e219bb0b43de48ede4debe",
+      "updated_at_utc": "2026-12-11T14:00:43.702721+00:00"
     },
     "Alipay": {
       "sha256": "5ecdc5f2d47e436f5788fe6a47ac3fc966a042f6f7d6a886bd10aab14d8490ce",
@@ -125,9 +157,9 @@
       "sha256": "ea9c49847ec504b638c8b29593ae4576ba01ab4b4099dca2c7665ae91c710211",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Alipay Macau": {
+    "Alipay MO": {
       "sha256": "549dd641d385d3eabe201e25aafb3004b54079cb440db1287d3eff58a0b9b853",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Aliyun": {
       "sha256": "d0507c10dc4da14206179847ae77011622a2af79f88dce3589597572a0cb0411",
@@ -145,6 +177,10 @@
       "sha256": "7bf88e47bad8712a357350bbe8c0ad8f8e27d3d39466da725a9bdac4f0340d66",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Anime": {
+      "sha256": "55dea49a19a7c38c4f7584a9a6de77f97dfe162e9b5d3e77ebed06a19bd81927",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Ankr": {
       "sha256": "7b4230fe91fcac61d142bbf58c7911d3e78a664d7e3bbca7e92afbb1aa0a90d3",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -157,25 +193,57 @@
       "sha256": "648813e8cbf42e5f06a8075128206d17ba687d3cbdf330dd9d61ff4e36ac9b99",
       "updated_at_utc": "2026-12-11T06:07:40+00:00"
     },
-    "Apple China": {
+    "Apple CN": {
       "sha256": "5535d79454b4caf47952ff2cc0fe629d7bcd901dc7930470b03d03c0ad4c9915",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Apple Intelligence": {
+      "sha256": "8d220e37bd8aefb088834c52e023d91a6f60aa88ef000be800213f42dd570be9",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Apple Music": {
+      "sha256": "5d1154d8b239be7542fd5b19d250c254026729f3b4c6938e1e8a56157d401adc",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Apple News": {
       "sha256": "cdeab20e87322e24508b23cba46e163aaaf95dd80df831cb1c3163f4c438fc2d",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Apple Podcasts": {
+      "sha256": "c2111ab95329025bda1d71d59d6e9fd5c40152d4e6bdcd3ac9df3971c489b7e4",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Apple TV Plus": {
       "sha256": "34f230505afcf444c967a91dfbe29b2889e46b01c92ab618a24fe5a06ed40bc3",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Appledaily": {
+      "sha256": "ce2a527980f36e88b45cfcaf319cce0544912161d3e20b0129c94fc58ac4934e",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Arbiscan": {
       "sha256": "4dbd9b7688c276319798c36a433d962bc75acdfa3bf36ef56b567987c29ffd81",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Archiveofourown": {
+      "sha256": "f349776a3511a4a706f432d68515496b1420a31d369c303bcf597fbda3e0f0a5",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "ArtStation": {
+      "sha256": "361a885f824f2da78ae7d4c4717fc48f413a119641a37550d4f765c6ac328504",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Asahi Shimbun": {
       "sha256": "d4d74320c12ff2777451b84f5cc1cc153f955a04043939a5110a2bf7a3228561",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Asproex": {
+      "sha256": "355c54a2a5c992f45faf163117bf5a4675aeab563f4b5d8db47d1da165567d1a",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Attwatchtv": {
+      "sha256": "7777e33675950230282935f2c12479f09bd330d80ee43de172be717a99e3429c",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Audible": {
       "sha256": "088c8e1f2b64cb89f73c9c324bd756b5f5f7c7f6b1ccb54fc41be0498553d2ec",
@@ -189,13 +257,17 @@
       "sha256": "c14d272086fd618279490eeefe647732d79b797ddc256b7f8d87a12eae6d060f",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "BNU Macau": {
+    "BNU MO": {
       "sha256": "25a2e67171bbc75a37857c7371ce9c078cb6f2d799ea332ba2cb3a6b18c33db3",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
-    "BOCHK": {
+    "BOCHK HK": {
       "sha256": "0869ca7e0dd6301a3711624ac7c19c2312c373910fb6313a8572cd4ab6957ac8",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Bahamut": {
+      "sha256": "fdf73a401595ecaeedc58bdafbaf828551499d2e158a8827bb9bc81300981def",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Baichuan": {
       "sha256": "772ca6e17fd4f15619bfd984506f467f94d59813ba573b8eb04a09c037b8bca4",
@@ -221,6 +293,10 @@
       "sha256": "1a33f9c9860b4b491d90978d6377697aaf7cf97d1fcd6908c4cbc86e73133443",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Bamtech": {
+      "sha256": "06c88fc4e671ab4926e92133c0601131db441b34b2eba58edf751564cb8ede20",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Bandai Namco": {
       "sha256": "4d9b4700d59151547d0e2ad0daca84fb3ff58c2866d7ed0d194c0a4a98320360",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -229,17 +305,21 @@
       "sha256": "2224dab9aa82f306611703bd8e7c7a2b1d0abf8f2f9a602a2e39dc22173c82f1",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Bangumi": {
+      "sha256": "bcb6a6b8f279b0bd5623422d65dc1b6f2f997fe2420c9809c6b6807a3c9565b2",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Bank of China": {
       "sha256": "384e830a2ff2324c3b4198e8b1fb893d26a2602df2fd8146fea91ec5674a7c7e",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Banks": {
-      "sha256": "f041b5d1d23f2a3aa7c6e4624e8292576ad628f2d68e1d063fb542bbc84f0b91",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "sha256": "d1603360ea9431f6145770460e6f66b89c9245e7e9bd6a06ed80092dcf41415c",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
-    "Barclays": {
+    "Barclays GB": {
       "sha256": "01fe898feba97206a60be1e723552bee56772a04eda143bb31db17866cfcb990",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Barrons": {
       "sha256": "9cf5a90c93e07d4787bb394f64eec8ab6865bac9a970d9498b59ec3ae0efffac",
@@ -252,6 +332,10 @@
     "BattlEye": {
       "sha256": "bf7ed077251bf8071e80d2ddd1bfe261e8a1a2944cb087bbf1887f41b5417178",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Bestchange": {
+      "sha256": "eef8616c834eccde6eec47b6a599561aac14019552bc31738428c23601beb532",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Bethesda": {
       "sha256": "d87a46841f342e832ae6ec40156d162791296ecc327c4173c5974bee026b9eaf",
@@ -280,6 +364,10 @@
     "Bitget": {
       "sha256": "614b3e5ea3950c9f0dae93df8964d33a516cec03e408f7d06915ed4e7eba16aa",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Bitsquare": {
+      "sha256": "0ed3b02f1ead1024094f46eba6bb6efe8fd53ad6b54e44be4bc115bfd1f44a98",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Bitstamp": {
       "sha256": "68e2ded94697cd5b7e1062562f95717574a608d074cd4b52e8175bc7f71a505b",
@@ -313,17 +401,29 @@
       "sha256": "4bb8d1d45420c0680fe8b8a7c1a1ed75e40ed9d5404412d97b6245fd5fc4aede",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Boomerang": {
+      "sha256": "d55b6840d762014a89893f93801b58365e5f96fa6ca0cbbddc48a31148885018",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Boosteroid": {
       "sha256": "0ef7649f9f4cb938ea9f8b5c587669cec584cc75bae49b38da2bdd265af07d0e",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Boxun": {
+      "sha256": "5c9535133f3f020fcd5428ec71afcf7d6c21339a87808d2851e1efc301f78e77",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Braintree": {
       "sha256": "862c4c56fd4f9eb54107763aa2ae8a58e3b3341de7a885d629647752fae2fe3a",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Bunq": {
+    "Bunq NL": {
       "sha256": "a6f02f6fbb4e6d2de55343a85aa3b041a3bf6aec93151f75e2d70bdda0dfc70a",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Bushiroad": {
+      "sha256": "ede6638b1ee1537ad8b9d0fc64587fd75d081a6a5fa537d4ad97690bd4cbd7f9",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Business Insider": {
       "sha256": "d4bcbcc64a6c80f4f9784602293ea70b0cb0b1f8dea1cfefa2960830f05313a8",
@@ -337,21 +437,29 @@
       "sha256": "77c02115139a050854e0773418a8dc6dbecf48640c286697e356ac230dcb599c",
       "updated_at_utc": "2026-12-11T06:07:40+00:00"
     },
+    "ByteDance AI Intl": {
+      "sha256": "a88ea745292f87d267221be92646d279ff06e9ccf88c2b11b45dd10149c32aa8",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "C-SPAN": {
+      "sha256": "096d285e6b99d39c371858b5349d64306aaacb8bbc18816c6634eb73e439d4d5",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "CBS News": {
       "sha256": "c91537e8dc426e63dc4247d4e283746c9e6aa3124eef5b9577ff4cb3d6509c2d",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "CCB Seoul": {
+    "CCB KR": {
       "sha256": "029feb590971fcc4b21701198fe6aab3c26417e71e3e809364dfba9afb52f0b1",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "CD Projekt": {
       "sha256": "e04b169e5971ef8c5be4ec072910ced6b2b8c262b1187c0d1ba51b71d41e94df",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "CIBC": {
+    "CIBC CA": {
       "sha256": "e4c90d19478b718487ea72b00bb4a0ff7349a2f0dd2de0fd49685ff3f42325be",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "CITIC Bank": {
       "sha256": "df7efd8b773ba8e6edd41a8e4ed1e17bea4732fde48d6637b7b358565f779d18",
@@ -365,9 +473,9 @@
       "sha256": "2511a4e1e72a0ef371a78bc90893635e9c0380c0fb54190a5e087887840db82c",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "CNA Taiwan": {
+    "CNA TW": {
       "sha256": "d3206c2fc5cb5bbc06d5b3a0edc4ac5fde4aa6a29445a69061024a9668031b35",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "CNBC": {
       "sha256": "fd2b494528ef120b184e54bd219d18359960513a5d91ca054dec43e9470ba957",
@@ -377,17 +485,21 @@
       "sha256": "49b6ea654bd4a5073254d20bf8a3aac31db9d9757b27a1d43a7ccc855ffbd3ac",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Canon China": {
+    "Cabletv": {
+      "sha256": "fa9f84c6001ab0be6baacd32f42c9bdf3b1eedd14aec973c44588f8dbab5169d",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Canon CN": {
       "sha256": "179c0ed038756808c4bff9677acdbdedc4b3c2e7b7d7dba8c79001f64169693a",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Capcom": {
       "sha256": "7c0fae520e11001bfd0198881c67bcda696d71bf1127b93027040324cae0d4a3",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Capital One": {
+    "Capital One US": {
       "sha256": "378c1433bbd9fff68ccadadbb9a0edcf640bd17d5e93d124585e37544f6025b1",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Castbox": {
       "sha256": "5957f4cb45d39e9c2d160103273ac7b8f77b14a51a10949db7b10b13e99427f4",
@@ -400,6 +512,10 @@
     "CatchPlay": {
       "sha256": "7517ef5e39db1edbd3ab9d70e6f98523e2367a28e07311068adf11b661aa1d6b",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Cbs": {
+      "sha256": "e4bb0650ecd305d72e34ae1beb66bcc72dffef28d92b86eafbddd7862ffed8e9",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Cerebras": {
       "sha256": "73c0c74e4916b8c053006eef10f9e6614df09ffe6ded9ce210d8e39e2667e119",
@@ -417,9 +533,13 @@
       "sha256": "6504ffac321e0880f64ed85e1c567045d1b1e3d043e732d715b074b5980ad29d",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Chesscom": {
+      "sha256": "2479c63df0f790500f4fba166ede6ff8a49accd513cb53536c245326ce03dc7a",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "China": {
-      "sha256": "b18d4ab471c8f8a7512fc99ec91e5c1f0ac3a31d75196ea3c40ff695d40740c9",
-      "updated_at_utc": "2026-12-11T06:07:40+00:00"
+      "sha256": "7bdbce353abcb4d49cd28b416d5b1239cfa777c49d776e59206b326bb679566a",
+      "updated_at_utc": "2026-12-11T14:00:43.702721+00:00"
     },
     "China Construction Bank": {
       "sha256": "2639ec92dfcb19cecd49e2c8a158f08d8f6f2bd497baa637f0b1d6d9a2670f39",
@@ -442,16 +562,16 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "China-Native": {
-      "sha256": "9b6bbd61dffa9b89589cbd837bd281baef25bcbe905bc0cb9b67fbc1b2f81b8d",
-      "updated_at_utc": "2026-12-11T06:07:40+00:00"
+      "sha256": "f58ea735ca51cc473d862b20437fdc48073df026255d9efb0fa9902a5b0b006e",
+      "updated_at_utc": "2026-12-11T14:00:43.702721+00:00"
     },
     "Citi HK": {
       "sha256": "0f29ad8de4870824d60d049da256d2fa87093de53ba22e4c1c09ffbf375ceeea",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Citibank China": {
+    "Citibank CN": {
       "sha256": "6b05f412b9b600f753826afc9b3fb20afb6a84973c205e792c3f7f059b451195",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Citibank US": {
       "sha256": "f640e406fe89fcebc9c2c2ed112a4e8961564a50d5a58e1d351bcb80a8b5002d",
@@ -461,21 +581,25 @@
       "sha256": "976ebfb760e41950a5a66a978a1950a525aaa251e45adeadbec8cc406e9a82c1",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "ClawHub China": {
+    "ClawHub Mirror": {
       "sha256": "ca1277a084cb50a107ccc4faf9354d261f122afd4cef38fb653601bdf521684b",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Cloudflare AI Gateway": {
       "sha256": "a5e8f3210c281afafad401a9b926bb6ee759fc4375d0d659be8240c3a4994ec1",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Cloudflare China": {
+    "Cloudflare CN": {
       "sha256": "43778cea5b01ebf67012a2346344ea137f48a5717a9149cc0ab01f291c74aea0",
-      "updated_at_utc": "2026-12-11T06:07:40+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Clubhouse": {
       "sha256": "972bd9b9dba954ac35b4d28ec1fd036c0559469b56baa81c65b681fdb70f2760",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Cnbeta": {
+      "sha256": "07f2a7371dbbb82eba94b371b934a337c1c0dd010302064bf1f0de6a13179ae7",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "CodeRabbit": {
       "sha256": "35ca7b82d3dad765711372db0f2edfdf1f01645a5cd372c1f873fe7f2a34ab88",
@@ -493,21 +617,37 @@
       "sha256": "e8386a165a0ab5ea8203788aa8755058916391ceea9c27527fa135d22dcc9199",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Commonwealth Bank": {
+    "Coinone": {
+      "sha256": "3687bafde75b8a7d7b5636ec9b9438179b7c9101259398a6b1f0ac8a4918153f",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Comfy": {
+      "sha256": "49ed55a0fe7bb73ab22f4a9da7e6cff7a352a22bd711be69837ca188618db7bb",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "ComfyUI Launcher": {
+      "sha256": "6ed1c339a1fcee1945fe2c44320dfefccfc0e2d1b40f263e4d4c7c2e9bc0c3a7",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Commonwealth Bank AU": {
       "sha256": "c36ec4d03d4f8a633d22b31557edfcd1bf85cb8ea110a9aef3b72de841b9b4eb",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Compound": {
       "sha256": "f347d50ec35aa5bd81e30e3b042656c491d996c3f5aa2c4253a1acadc26b3c2c",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Copymanga": {
+      "sha256": "e09091a73b093e535c35fdcf79b25f9c46c71cf7326a8d9432bd8a7f9258ac85",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Coze Intl": {
       "sha256": "ff7a42123d0c772bd2a312d40bcab10bad3515f32b575d2900a414229df6893a",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Crypto": {
-      "sha256": "9ad153a34dd0e0846aaa141265987f411698543c58c0b984e0a596658412c5a0",
-      "updated_at_utc": "2026-12-11T06:07:40+00:00"
+      "sha256": "1e2d7860c11fbb316a79f254184752920303b68a3ed393cd3f420b117713ed1f",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Crypto.com": {
       "sha256": "a16384e29a7a2a4530b261aa78894bc02ef006c8c955980547bf81da3b3f02de",
@@ -553,9 +693,21 @@
       "sha256": "d85d2cdb1d842b573227facbd5b9440763a0854383132a57eb4fb07c3cb8dad9",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Dailymail": {
+      "sha256": "c5739ff575d2fe8532c96e0fa2f3c75dec212b0eee638c9c5f96549f358092b9",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Dailymotion": {
       "sha256": "aa6b9d0207cd5d222fea52043bb75481a33fad2c3449458ac3cc19b7490de478",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Dandanplay": {
+      "sha256": "679749310802c0b3e03000fcfd40e51a3b054b71c510b3705033b25f09f9d54b",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Dandanzan": {
+      "sha256": "a2d995a4b9b3feaceedb734452c90375af6dafebe7b9a0e5b6fb37cb5c265a3a",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "DeFiLlama": {
       "sha256": "2edcadbb4a8f0052549da2ce6958ef8d3eb595689bbb4f5b9d289b9f711704d5",
@@ -573,21 +725,25 @@
       "sha256": "48e3b6f294906a10e561308e806e5659be3631f1304849060a0082585c2161dc",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Dell China": {
+    "Dell CN": {
       "sha256": "7efaa52aa71baab02a75ac151507f293abf351d0856c262cd1c5e88d3199f16b",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Der Spiegel": {
       "sha256": "1266df9ef7fa4e01bc7dddc213ad7c6782ad28e89d828e7cf6ea6ed0a1c834c2",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Deribit": {
-      "sha256": "b5eefb48f915c92b4d1e667a6b161b5813b88530b35d5f845d94e96b6d031fa6",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "sha256": "bf330f65f094f3ed2f89a9c01a983a09fdecda3aec69d17dff5d3333e858e937",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Deutsche Welle": {
       "sha256": "da3225b726b2e6d504ceb26cdece7aa56f174228e8e2d95b6ee15b96994efed9",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Deviantart": {
+      "sha256": "4423c941db499d60758d034e6f6c9b759d8b8090ec4cb83f4760b1dfd64c2ab9",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Devin": {
       "sha256": "9e5e43791be9887198c8652553279b7575925dae23e8af327c97f739328371b4",
@@ -617,13 +773,17 @@
       "sha256": "8eac2d4225b762d042524973ea7f06df298c565ef657b6255ad06065751f23f2",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Disney China": {
+    "Disney CN": {
       "sha256": "9e3c0bd3d32c7553b7dc25c5069f865508094ef14e34d0230b30f5baba20ef36",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Disney Plus": {
       "sha256": "39e1674097b9c5a674b5ed6035006ae9f22fc1957d5161550a0477fa7ca90178",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Dlsite": {
+      "sha256": "5ae054a7de3a33a909a277753879e72319adc0788b58c48bc48347e99315ecbe",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Dola": {
       "sha256": "40889dce5a6ab92a4985c7ea65dfcda2d2d56ada4a824dd6ff96f395d65ddf56",
@@ -641,6 +801,10 @@
       "sha256": "a6bb9472eaca70b183b515610485164841938794c4c58fd353977417713c33d7",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Dowjones": {
+      "sha256": "6685ba8435bbebf966be05f8f363c1a8f698458ad3c028b3147edce59f112956",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Dune Analytics": {
       "sha256": "f65bb829be16fc1fecba67d2e8cbedb6c646ee17f23371f15cea8c60cb3b5026",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -653,9 +817,9 @@
       "sha256": "f3016a79bb87f343d352a1f8a72c72828c0d0cce67a8ee6bbf60ea421c364884",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "EQ Bank": {
+    "EQ Bank CA": {
       "sha256": "670d1708a3cff47076de16e2d58e8884c3631f33cf9b4659fb43aa562fd3c997",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Easy Anti-Cheat": {
       "sha256": "6e6e921c5577ab436d22b48564b764431a2017be3b838d35d2335c67644ee3f2",
@@ -673,13 +837,25 @@
       "sha256": "9165298663e188d621643fa71ae3e227515f15e984bb805ec860c44f3fac4937",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Envato": {
+      "sha256": "303d94acb09c8d7d175fc3fcdc6a9665f31339cb746a01c348a96dea871f6304",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Epic Games": {
       "sha256": "892a8bfed536bbc654686a4d56dee38b9f7f8018fb450cd46eb227f669bec0dc",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Epochmediagroup": {
+      "sha256": "ff9b925bff97991b449c7c1fd2b5200f98233303dffeebad3f785a5a96cbd195",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Escape from Tarkov": {
       "sha256": "73cfcdc3ee9b7d2c1fd5db89ff3a94f68cf18d5f414865f7f4a4262b0943e03f",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Espn": {
+      "sha256": "e6562ae11615c655c7fa9d770d1f44a2b4295e02d2557e3f35507800ef5ede1a",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Ethereum": {
       "sha256": "62ad9703103264e652d7f5986f824c4f13c93a21da304c3fef7649d361fa0df2",
@@ -705,6 +881,14 @@
       "sha256": "402876e61364414e82304341027fa74b38167aecc8cbb914eb2c4a5e888efa03",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Falungong": {
+      "sha256": "8f1e7e729df1ea0f31f99bb4447eb31c5caa640625ba72f924d360bdf6facf36",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Fanfiction": {
+      "sha256": "b8249ee9027fd5f8ea7eb82b86e615b30ba5667e27d4b3e46ab7b0b31bde9ace",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "FastSpring": {
       "sha256": "12e2b202b5510db34d83d6382b1fd4024805ac84d818a0583e67fd25310e7964",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -716,6 +900,10 @@
     "Feishu": {
       "sha256": "1b5f23bd7ae75c137be010d7750ee151cb7a84b6fe41b99a285ca1220178e3ef",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Ficbook": {
+      "sha256": "f6dbc04acf06c1ae3cb2d0734926d6cef4231ee7cc1406cc6634e33061fafd97",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Financial Times": {
       "sha256": "dab8a6106e31d5bf0e1b4f047b26af2b0433ea0f9b8655a0e45c9e7e233c1025",
@@ -737,13 +925,29 @@
       "sha256": "b26108437dde8eea4d5f0444985e65f2fa7722e14775af9d95fbf29310822b3f",
       "updated_at_utc": "2026-12-11T06:07:40+00:00"
     },
+    "Formula1": {
+      "sha256": "a96f57bd81c2b136620bb368300afc0daee37b0e1ddc8708fc4cc360de904197",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Forza": {
+      "sha256": "d42e4720d7f2e605e5cf6d995c1e69e1efc661759bb370f1fd7e3cc2e7c2370a",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Fox": {
+      "sha256": "598661c26ccdf6553fbf8b055ee783e67abad81fae362c504cf809367cec70b5",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Fox News": {
       "sha256": "b71810fca5a2a08d7ae2ad0eef0ef3c558663b27b73be7f529f00290b023e507",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Fusion Bank": {
+    "Ftv": {
+      "sha256": "2a9b439f536266203838922270cdc0fe87cda0a33be200c2a754d3c0aadd73ec",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Fusion Bank HK": {
       "sha256": "8f46f03d4254284ffa8ea9f832c1c20ca59695c717686989af62300f2f0f797b",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "GMX": {
       "sha256": "3e6173554956e55dea92282e4817d28af8f462489220b421c22e5cc122d53774",
@@ -757,21 +961,25 @@
       "sha256": "0d5ed8772ba3eff822d18ce97262865645f42f0ab06e9fd5a8d38bd8b9c4071d",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "GXS Bank": {
+    "GXS Bank SG": {
       "sha256": "e616c762a6a3222a922e4671aafc787728d36da1cc677f4b675f2d41da67de05",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Gaijin": {
       "sha256": "844c4ed2c7359d6ae552b31a4cc2b53d3a5b963a2a02333cf76827d4d5773104",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Games Intl": {
-      "sha256": "dd67b31e4b39f2a0e9203598f14d209a8676d5eb471c69b1ba0101e1be5c2b6c",
-      "updated_at_utc": "2026-12-11T06:07:40+00:00"
+      "sha256": "bffc3d1f4a589df00e2e3409e644586eb260d75cdd79f245899018951dc635c4",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Gamesplanet": {
       "sha256": "7aaaa1e95970c83055cae3d1014619ddfbca46a460b3458c653969c7fa8bdd4c",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Gannett": {
+      "sha256": "ef3cd9a9c5579544074c87e6ca3e1300433845ddba436d584eb1837f8f21f311",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Garena": {
       "sha256": "34e9c1d82cc8fe7b1536e977e4648da75950743630a647477a1348f8670d507c",
@@ -793,9 +1001,25 @@
       "sha256": "85f90ebaa222bf0ddd6cb6ce49db8544090249ce32461c02886fb126c19343a9",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Gimy": {
+      "sha256": "b0065ff40bde6cc0ab84db5edc8fca4c40d12529d696b3e5f2cb39ab6842025c",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "GitHub Copilot": {
       "sha256": "1e458a093b71711022218cc8203f4e141d35a49413ce32afe4d2ad9dd9a95fca",
       "updated_at_utc": "2026-12-11T06:07:40+00:00"
+    },
+    "Globalvoices": {
+      "sha256": "7d3b275a21088c05ff1d9ae63f49810257184b0b18a17fc3c787b6e860c8c45e",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Globo": {
+      "sha256": "d6a7471190738ba72ec1cb58b2ab3bed4de6c4dbaac146ba06faebf71936dfee",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Goodreads": {
+      "sha256": "d8d9cf578235f545ba2048f00cf67bdf1d2a6eadd9b3dd37f1e8489837ef6ede",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Google News": {
       "sha256": "822542d8918e48939b2cb3034ecfa6629710425f4025a63d91b00c54fa53bb6f",
@@ -809,20 +1033,24 @@
       "sha256": "0fe9d16a35c73340d75a79fb667c440d2332a611b8ee34f6f30fc16bf09c23d8",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "HP China": {
-      "sha256": "5431ced29697ee3c9ecad77bc31395d581b029ca55a2f121a2cc4c4dba26fca3",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    "Guo": {
+      "sha256": "90382cc55036b1adbe3ae9cf2952061933a4354669c9d0462aec460f8c1c404e",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
-    "HSBC China": {
+    "HP CN": {
+      "sha256": "5431ced29697ee3c9ecad77bc31395d581b029ca55a2f121a2cc4c4dba26fca3",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "HSBC CN": {
       "sha256": "531e8cebeb3c7f5b88a22ba1e192a482d47e4109b0eeaeb6926d82f256db9082",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "HSBC GB": {
+      "sha256": "601a1f0e02686145981374be00acc67830271db43565788ff60a6e3857f3958c",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "HSBC HK": {
       "sha256": "b062923801496e50190c57ad949c65fe5d9b7d81c42fd0e4b32a5e1d3df82b3e",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
-    },
-    "HSBC UK": {
-      "sha256": "601a1f0e02686145981374be00acc67830271db43565788ff60a6e3857f3958c",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "HTX": {
@@ -837,13 +1065,17 @@
       "sha256": "f0f65994f9f265aeefe3846f8906785d53e90cd677c430f6c3cd625e8c2bc763",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Hang Seng": {
+    "Hang Seng HK": {
       "sha256": "8079941682b6308bce8d2857fef7382800a34bac0aff778967e28caef282b057",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Happy Horse": {
       "sha256": "85613467e8e66bcaf1fedca204527099a067b03847e32b749fb3cabd076f5012",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Harpercollins": {
+      "sha256": "cea777632a40372d5ed79490af513747af8891c57c3085a564431bb150d89c78",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "HashKey Exchange": {
       "sha256": "022c95865f375c3f4b9d3645606c091ede062dbc656bce8469de2e9bb53f948b",
@@ -853,6 +1085,10 @@
       "sha256": "f94f6a32f689bda4a337d4a7ee8d0c2b61eb288610b27bb2d4798bc2b687eb84",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Hketgroup": {
+      "sha256": "70fabff9acc6094128158e7ea5e5eedbea57719d60f478b4f35ecfd93b31cd3c",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "HoYoverse": {
       "sha256": "c0ab611d544c4cc5df6c1f89b1bb5823ce74b56f47ea63251315cadaf40a485a",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -860,6 +1096,10 @@
     "Hong Kong Free Press": {
       "sha256": "6c616f25fb6fa4ac639be0ec2be50066a393bebd83202ad2af67cbd2553c4f16",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Hotstar": {
+      "sha256": "d668a490a830149e72506853e0f84dbe2478b9dbef214f07f9eb86e2388cb866",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Huawei": {
       "sha256": "b56a139ef10afe8286406310f8367825fd1688aa97bf5ec22abdd37884cb0063",
@@ -905,17 +1145,29 @@
       "sha256": "e94219d8e2ea5449362b26223a6e568e33c5b2568973b3c3385426a2b2ee23b0",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "IKEA China": {
+    "IKEA CN": {
       "sha256": "bac1cb90c45a109781bb9f912739933d6d9886fa82bda4a4a90230a5ac56740d",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Icable": {
+      "sha256": "950a57eca7389aabc1e19a9ff596f4ef615b0fac2f49e2410375c31347859a6d",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Ideogram": {
       "sha256": "40cffc00ca73b1fe356635c6146a89226aa46fc5175a64761535216867c38848",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Imdb": {
+      "sha256": "b80c6827f79dde039c26ddbf6721ac20edd51a602e4a9d226053959eaab36fca",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Inflection Pi": {
       "sha256": "d18299f034c1843063d71673c2fa0a65c92687dca3f49ed3db0c74d3101a7faf",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Infowars": {
+      "sha256": "e89636550027b5dbb298df7b3fab1c18e56546764e8bc40af212b2ad3febe9fb",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Infura": {
       "sha256": "d7add83d0e33456ea1aa769e2ebffac6ef7e9a43e857f50cca81ad9e16663fb4",
@@ -929,13 +1181,21 @@
       "sha256": "98d598ddf01e00f1ef6f011c6391a81847c8c96d61ded104a2584e12056d51da",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Intel China": {
+    "Intel CN": {
       "sha256": "8d46e2f0e77c21557dd07740852d416d046cf3367a31f04736661a4c1b83de40",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Itch IO": {
       "sha256": "3bcc3519a00aa002f500743b70e65565170c15e617a13a88a3967b54bbe0221d",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Itunes": {
+      "sha256": "2b4ac4ec8f9ea7de216349bf33c467c88c34263d7c42f7ce359c40c3cfc8ef86",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Iyf": {
+      "sha256": "f8951b0d6f6ac5a8a5eb964a8c10a8af742bd4f47b55b557c4957bdc110972e7",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "JD": {
       "sha256": "5d76655f224dbe08583ede57d96851035d17ed90a30ff6c00f2656754139d22a",
@@ -945,9 +1205,9 @@
       "sha256": "6ab8cd46f63e6a577abcadba1c920bc2479b0fc147ecd52697666b9c8b00e5b7",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "JPMorgan Chase": {
+    "JPMorgan Chase US": {
       "sha256": "fe0f324e2f39db50fae211c1e7cdd69b79ed837f3f10d2dbfba1281fc9f0f629",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Japan Times": {
       "sha256": "69e2ee9cda72c00b3022cf45af37ef6d0de24e1a5e8c3db29f3a92b3ce1b746a",
@@ -965,9 +1225,9 @@
       "sha256": "12749b94da84fa9e7ddc41e6b63e9227eef985f30b3e65d076bca6ec6c88c3db",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "KB Bank Korea": {
+    "KB Bank KR": {
       "sha256": "567e3d57954f01ef2d13c9d8a9fa770e7ce1bfb4700b2be48bfc5e9f66714f22",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "KKBOX": {
       "sha256": "b73225b6ad2cfab7e42d0f28592468fee8b8ad065bb4c1ef502ea9b1d17417cd",
@@ -984,6 +1244,10 @@
     "Kakaxing AI": {
       "sha256": "bd217de8314d335a4f20ee6adf8b76347393b6a5e9f7a5feed8a587145b0dc00",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Kanzhongguo": {
+      "sha256": "c63d9b6ccfbb7e42c1321f707d6d5cd77909075c25e7db5614bd588437e1a1d7",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Keplr": {
       "sha256": "bf95cfbe514d90a94de48418f361acefb0f453b8b6b204ce28158276a5d67c2a",
@@ -1013,6 +1277,14 @@
       "sha256": "40b776460de8e95b5861ceef78980a0b9b5d5ba591e24c6570b3f4f063c28050",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Kingkonglive": {
+      "sha256": "8eb5e43f47b22f3826664a2a32b737e2fa81c440455cf5265be289a1db405bcf",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Kinopoisk": {
+      "sha256": "d4c92590bdd5a0f0f3111bb85733f0bebb85c238156e18c90fd8ab9765543dbd",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Klarna": {
       "sha256": "f8c467e1dfdd4ed0a40a21afc728afd779f35870a6112cd92f03537ba8cef964",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -1030,12 +1302,12 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Kraken": {
-      "sha256": "8849b099150716fdda7ab36fd2895f7afe1c1d162d30b43d3c73547f8d7926c8",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "sha256": "49a5c8b4b6c421aec5e646d40935b9e6b24c52e367ed6a7aa0cc58f44e13b9a1",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "KuCoin": {
-      "sha256": "15430553c169df2bbdce73c07491e8148983b6c5ceb0a8c138ad693f91f629a8",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "sha256": "db67b93e0ebf86eceff23a8bd596c59e769ffe8825d7ca81d4242fd458993118",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Kuaishou": {
       "sha256": "0f746d9db3146a0420cb9c54a1ba1521ba580b0fece52df624948d99803f4e2c",
@@ -1065,6 +1337,10 @@
       "sha256": "b3677ab9c9bc07e57390722a2779915b2d0e42f2978bb8c90372833be752e11a",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Lastfm": {
+      "sha256": "fb67d71381d6c8671918ff8b9ebd50748b14e4a032a06ce57ab1c9cb71d4860d",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Le Monde": {
       "sha256": "9b0c8d2bd402eeba98ee940a30d2afed4214a87c9d10d3a6c597b95013c693f0",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -1093,6 +1369,14 @@
       "sha256": "ce4775e250168417ebcfd9e82c208f174417da33f8aed7937634a0f3aeefbe58",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Lighter": {
+      "sha256": "bd5009ba10fe152aea6d1192b16e99cfe15c86777215e359955b253133254cdb",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Likee": {
+      "sha256": "493a641daf4159282bb783a6512ad63962ab1be35033ae468ef3c754420c8c22",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "LinkA2A": {
       "sha256": "2f13ed90480295ed9fee6ed7ca9cba35632b47136d1a7c3541462059e456903b",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -1105,9 +1389,17 @@
       "sha256": "6aab92959e16dbbd0695f9c206d18b80caf4942df9686a2dc798daa9307a1684",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Livi Bank": {
+    "Livi Bank HK": {
       "sha256": "5bca42370f523076d0e816b21f61e98d1f8096f512d0cbb94bd8b52dd4604ed5",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Localbitcoins": {
+      "sha256": "18ec829755f9d258935722914fe979e906a7b3bce541bc63e32df365af627b41",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Londonreal": {
+      "sha256": "5eec492480407a77661eeeb8bc94a40a7fcdfdf590512ab6133b4ea8a05fd3c4",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Lowiro": {
       "sha256": "587ed4db999f1ad06df9144e9e8f5484d233851b7be63a13c1213a22dcbef1d6",
@@ -1129,13 +1421,25 @@
       "sha256": "0facdd6b2fccf36f8ff6ba302bee1b4b6a4f5eee660da4e8ea6c1b520fb7e989",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "MUFG Japan": {
+    "MUFG JP": {
       "sha256": "bab40fce730ce87ad0bdaba7d0c794d1692baeb2824e31c20baf90b20b2ee075",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Mainichi Shimbun": {
       "sha256": "a8bf9b99d1128de2aa293e5fd41ab9eda7711d8c5b0423df9276d2918fb2f158",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Manhuagui": {
+      "sha256": "69b9cffe880577d828492bed3f94c27b43bdab5c00c690e90a7344872b3cd6c0",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Manorama": {
+      "sha256": "a88a6ef76b35e54211995bcfcb6f8cdf33aab5aa4be225128cc99e733c746d65",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Manoto": {
+      "sha256": "7dccc0bfe8b2d2ed1f946674f283b101a9c52684e9c421fc76535fdb7ea66fad",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Manus": {
       "sha256": "5f59ba66b278f0ed163dd005d4f683cfc4b8cd58b110d9195c616a960eaeb63e",
@@ -1149,13 +1453,17 @@
       "sha256": "8cc71ea9e90e658c5001c027e069df09b208655ae00542797e27bfb36f2c7e39",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Marvel": {
+      "sha256": "80c485063af9cc15b12e21161e391579e4a5701e84d4c8d369437ef4294c8384",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Mastercard": {
       "sha256": "20878c55d5732aa52ee6c2b1757d4a3206ff917dbc99f15c47e944fe852fbc94",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Mastercard China": {
+    "Mastercard CN": {
       "sha256": "a5668810ded2be817d09218ed3d5ebe846d75b0283005ccce57c08765ed4fe4c",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Mastodon": {
       "sha256": "76837bd6ebb5d9f050c3592429f882b30e18c5b2e7d607de4deadfd38d8c584b",
@@ -1165,17 +1473,25 @@
       "sha256": "c155ee0304b791fa85ac216b1dca217b330f7edb242d95afb261ca4448b96b42",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Matters": {
+      "sha256": "c700709901eb819f01843cd0a8e0af3107fa486ad2f9315a18ffe2b8c03d6db2",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Max HBO": {
       "sha256": "82a5037a635b16219cd89418811687ad6651d360b0b83d8c8898a03e8453db3e",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "McDonalds China": {
+    "McDonalds CN": {
       "sha256": "8c4d692d78dc454a1dedbc598aa90a658431adaf6cb0ca5632cc6e7b49bf3fba",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Media Intl": {
-      "sha256": "b6c8468cb52c26eef59929800417eb018439ec538780251e9e6520727f87f998",
-      "updated_at_utc": "2026-12-11T08:49:23.948872+00:00"
+      "sha256": "a4ef47b15bf58fc2950e73d94025f974d6b83884390251072568b2d777327006",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Mediachinesegroup": {
+      "sha256": "adb6f8a214b5174a2ac896d88248e4e39cd59c45fbb25f0f0434eab9e53b9cc8",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Medium": {
       "sha256": "8094e2c677ebc72cfbe590160e7d484ad2a940234a9a13712ff295607bf55113",
@@ -1201,6 +1517,10 @@
       "sha256": "fd4beb46d3633b449c585776c01b8b9fef858a26583d565b2a8746665cc22e49",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Metacritic": {
+      "sha256": "fe3d2e9c40319f3f9e02c92fc0ccc7397ef69126c8920ee9295dbbe33fff96b9",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Metaso": {
       "sha256": "34a17a67424fd18ae558708236e38bc571d7a68569a1340ad328d5fc9befc4dd",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -1209,9 +1529,9 @@
       "sha256": "334d5f88073e65de6267a4b590c7d600804f49fb7bfabb34135757dc1b44f09b",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Microsoft China": {
+    "Microsoft CN": {
       "sha256": "5fb34f62e71b5febbcced54b199e8cafb9240719a2af58f080ae0b3eb8727927",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Microsoft Copilot": {
       "sha256": "21b1192433314485c87bb6f60c4715d26cc35cb1bbaec8d5ea4b7c82c4c37864",
@@ -1233,6 +1553,10 @@
       "sha256": "a50dbdc31927dd54ea1ab574f2b3ceaff8f7b187dd106c024ad9d4f645821751",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Misskey Universe": {
+      "sha256": "524f37246515c7d29bae813464afdb0ee0af3f3471e32c0acd3ede7d56802e1a",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Mistral AI": {
       "sha256": "04cfb3e1d66320fe69ba79b0eff293f4794318b6cddc104ce6fa46dbcdd3a20d",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -1241,33 +1565,49 @@
       "sha256": "f7ea2a9a805f6e7bc6d9ca30754d52e41ef5bc17eadb2333bc774479f95aebf3",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Mizuho Japan": {
+    "Mizuho JP": {
       "sha256": "a035a6106c21aab9a3f8a99953bf5d8fdf609cb838c224a43a69453c838c4dab",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Modrinth": {
       "sha256": "ddc9f559582fc723de5d5be2201d0c783904f6dceea7809a5c2104f010d45b56",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Monzo": {
+    "Mojang": {
+      "sha256": "3499f7055988cb3e416d0771040bcd584232ffac9ac975ba5d92d7115b7029de",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Monzo GB": {
       "sha256": "593b4dc346f7b0aee72471a8c14966de79bb31bdd3d9e16d24bb608fe66fbaf6",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
-    "Mox Bank": {
+    "Mox Bank HK": {
       "sha256": "ce7d0a68e2bce62aa955c9b4eec2b9c6cc00fed10785743f52828e2ea3fd2019",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
-    "N26": {
+    "Mudvod": {
+      "sha256": "d06bfb6622a582050f53392ac6a2a8490c8b9feb0efd26ab7492f5b933f94b74",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Myradio": {
+      "sha256": "053062e95ace0f2f38548b423376f347817610d3af6d058981ada52ff872dc5d",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "N26 DE": {
       "sha256": "dcea13b52ff72233774e30463b518cfed75a886f677cc05504dabafc7e06c5fb",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
-    "NAB": {
+    "NAB AU": {
       "sha256": "5a45441150059486c5c118ed1bb44886007b74458f828813864645ad3ec5215a",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "NBC News": {
       "sha256": "8d944d55400f33a9d52e8449aa34c1d5c726d2cbae7f3e3a7d68a89ff8c8f4e6",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "NHK": {
+      "sha256": "42688ce134b3d583b0c0b5d8a80e14910a52f4aa38011b709d23a594108c70a6",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "NIKKE": {
       "sha256": "43c83a561905051106f35fec792c8e8eb1e578c13539d3771b903e730e5954dd",
@@ -1281,9 +1621,21 @@
       "sha256": "3a3cb6f67b7c54a1b41d87c96fb1d223d95a3242b348984a48d18a679aa17529",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "NatWest": {
+    "NatWest GB": {
       "sha256": "52a9ea1d75358ba06d125f6cc496f6b9c3bc5cf0a12878c5e500ed2fff58a853",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Nationalgeographic": {
+      "sha256": "0ca34c756cfcb0d943af57f55649d405048a13ea05c8982412019eac36082aa5",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Nbcuniversal": {
+      "sha256": "c4b11c816dac5a9037fba06ff041816bd222b3ef4ea2177b6c9d0128c98a6fa3",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Neowin": {
+      "sha256": "42516440fdece805a5bb894665c06ed5bc5577f07887748668928e3305794cc3",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "NetEase": {
       "sha256": "df16bdb710a27d502c3a1aaeeee30b5179cff5b7bf6d5bdc751e832c81a73208",
@@ -1306,8 +1658,20 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "News-Intl": {
-      "sha256": "e4d1db8a5263da4a3ef9bd9a515916f9d8214b13b7d9de850cbbae42346179e4",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "sha256": "856b1ed8bcf1555a5bf3507b8e28fc153d93d875382f994eeb30b7a9cd9de4ee",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Newscorp": {
+      "sha256": "35bb236c72e827921788f0ff9880d21dd157258ea71eaa7dccb040b0b2a24a70",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Newsmax": {
+      "sha256": "4132ed99c84950a33258d3e9934953c1a00fa2665751d6b46e5f2b5282f0c9aa",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Nexo": {
+      "sha256": "99fb4200920d33275fd5bc8767d02aa4535e8dacdd8b1e5a95d5676f4faed362",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Nexon": {
       "sha256": "297d7da387e369186b265ae4446c915b3a37b213c7a12549f6041cbd45c125dc",
@@ -1321,9 +1685,17 @@
       "sha256": "e0c4bc01225e2c12968b021cfebd37d7e3062895180b6057459fc24712879f31",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Nike China": {
+    "Nike CN": {
       "sha256": "aeb4498a29652a8413058a8037e2cbb63099ad1adb18b0b772d1a581b11e73c7",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Nikkan Gendai": {
+      "sha256": "4727be9b49dd4fa99f94c3c8d973a75ae07468b3c921394af49c5329d25188b0",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Nikkei": {
+      "sha256": "17683239dbe1aabea7e7f11e5a1891392a67b0be5aa060d9d2eaafae7054908f",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Nikkei Asia": {
       "sha256": "fcf86619890099d547105915d74a11ba28cab0de3988ad307f579e11e5d081f6",
@@ -1333,13 +1705,25 @@
       "sha256": "72bf272874c2fcdad2c136a0b381c2da12cbd6625f3719bbb7087376148e5c10",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "OCBC": {
+    "Now": {
+      "sha256": "c9276bd1186601be7930468d408461023cf1b8ead441f2e0b5ffcda8b7681a12",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Nypost": {
+      "sha256": "c31ba88285cee1214ef4e440e550948cf146db1891d34ae7c382e2064c0d1acd",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "OCBC SG": {
       "sha256": "704f14b6784b7f4d6f269053941548d59941a2653c666daa0608a56cc7faed69",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "OFX": {
       "sha256": "a5c698c49338f0a6984f24549f5c079fdd084c0dbb90445c9202ece65cc93802",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "OK": {
+      "sha256": "7de81b94cba60670cb5317bef6466c6ea8433cf8cfe77098f4c88c2a2758e568",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "OKX": {
       "sha256": "8ae3a7bf07bd79c6ea4b1c2992906e52ebce3e533708ad84696d48bceee778ef",
@@ -1352,6 +1736,18 @@
     "OPPO": {
       "sha256": "07d84f5c60ead74b91a7b7b0fbfb6535b3cc45420de3425f44ba88ca32e3afa4",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Oan": {
+      "sha256": "917cf37701249859f2a0923d91860076689578eedf46bb2432c2689bee109ab4",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Okko": {
+      "sha256": "efd7ef79cc30e387adfc67652d26c7fc1b258429ca3fdef273f92f587a9b6a97",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Olevod": {
+      "sha256": "a8d930f16eea98b0dfb70b4e9d7afcecde399b0128e0aad8de96aee993db7c20",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Ollama": {
       "sha256": "4ac2ca2250cad6ee435447bcef522bb20e0d5176916c35ee049f43f34cc3f1db",
@@ -1372,6 +1768,14 @@
     "OpenRouter": {
       "sha256": "e57898d81b155f530ad8ace399f90b511d2333ac0538700a15ac8fa9c2eda8e2",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Openrec": {
+      "sha256": "5731221a16f019644bf08c41ca00db055e19ca8edb96a8613e03693660e826a9",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Origin": {
+      "sha256": "7e79db7e70954853556b60a970ac573f0ae9c7a05b5fb9f81cdcd768435b3ee4",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Overcast": {
       "sha256": "fc95bf1262302534dd0b8407b92c1517b5d9b8e31c4c13ac017f596c8f90c776",
@@ -1413,9 +1817,9 @@
       "sha256": "228ec5bae99c390562a8e9832b1f5a00d25119e96584f2fbe893f82b139cd091",
       "updated_at_utc": "2026-12-11T06:07:40+00:00"
     },
-    "PayPal China": {
+    "PayPal CN": {
       "sha256": "db749bc1271d4de0bb880d16ac2a9b2b4320c1d64a5f246c720fa0c18aa0c939",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Payments Intl": {
       "sha256": "2a241e7783baa2fa3a83b71440425e56d1e4a75cf2b2b6bcd69869685a9fe509",
@@ -1424,6 +1828,10 @@
     "Payoneer": {
       "sha256": "53ec5388619324b684457f6615eddca743fb7801b9b86c65485d4dd5a32ce857",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Pbs": {
+      "sha256": "90ba5e5771061ac85f70367a7890810e2bbf734e9cbb8e9fc2c11555c217a822",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Peacock": {
       "sha256": "c5067db136ed1f0b9ac16cea3a888d3db4b5e30c0658beaa00cef2bea88cb773",
@@ -1457,6 +1865,10 @@
       "sha256": "95e47e78b24febb857bcbe2a241e21ef4fc8643ad7c1b7664f9ec7f511957972",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Pixiv": {
+      "sha256": "d35cc23dc3b7b428907edd4fd0f38191c43088b39768dbcc47ad030df367f4d0",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "PlayStation": {
       "sha256": "a615b3ce1a8ea92b2e02c15d6bf053bf88eb7993b3c885bdcfc9005c81fd5e2f",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -1489,9 +1901,9 @@
       "sha256": "1a660a4d3a27414a3b807c811a8ed6baabab2954abb14ece17f8ee397fc37c7f",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Princess Connect Japan": {
+    "Princess Connect JP": {
       "sha256": "e0c7b9934eb80ac7c80fcabfa0454eed185b0982a734a3cc5d12a00fe7eba6b9",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Project Moon": {
       "sha256": "853c55b43b1bcaf61ee6e3452dd9bea0c6287f00b6c8fcb758c741b92078b31e",
@@ -1537,9 +1949,9 @@
       "sha256": "e0f338ac7eb8e3f6544d7be769fb1bb3cfca10748e85e5842af0ad57d153c77a",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "RBC Canada": {
+    "RBC CA": {
       "sha256": "22efc999eec5f0982afab2c5cdc9c663b8e8a01603a5d4d360a19e457762311d",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "RFE RL": {
       "sha256": "488ff9470b6a1f9d5380979f8e49a5a6a205542526511e3d4bf5a048cf65a81c",
@@ -1569,13 +1981,21 @@
       "sha256": "7f11150ff058362e663b049db5598661c78397052d3a6d55c91581c8113a1440",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Rakuten Bank Japan": {
+    "Rakuten Bank JP": {
       "sha256": "82213b0a62f5bd3f4bcf91f44819f7b97f4bec3497da26776ca1ec314d99e98d",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Raydium": {
       "sha256": "343ffaed57ac7a86aebff1289d662d765605a2b98bb07be168776bac6e5f81ab",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Reagroup": {
+      "sha256": "8f3325c952686ad5a781c9905ed7936470bf800ef8c1c885dee5bdaec2c32d8c",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Realclear": {
+      "sha256": "932f665d1cedaa317f755f1ec3ad0b701bee376ad38b299486582dd1be6735be",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Reddit": {
       "sha256": "036730e6c136b742976b2aee69d5fa6f4f34b8801f8a16becf838ab21d05b448",
@@ -1605,9 +2025,9 @@
       "sha256": "ae6e77b9247f480ea3865c38881634e5e691ecf672d446b837181052eb82febe",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Riot China": {
+    "Riot CN": {
       "sha256": "7de29ebf870e0fa1c55ebb7d2715e93c7b23f57121842a4a5df32ddfde3d1082",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Riot Games": {
       "sha256": "6ec0755a917cb6584dd879eb11aaa52e336dd052f023c2e0014c777d7f45c2d2",
@@ -1625,9 +2045,29 @@
       "sha256": "df7103b9b99b8ebb7a9ceb2ca377049cfe393845123fc5bbf88ad5fa4e5bdd12",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Rossiyasegodnya": {
+      "sha256": "be8e99505ea7d289f100fc451d879450374aab351a31ab17b0bdb4dd9dc2120d",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Rt": {
+      "sha256": "b35586555b4ad467c7a050203c7cb6375aa01cf7d0a17155dab7e346d9b2832c",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Rthk": {
+      "sha256": "cd1d02794bb0caafa82a7b8494cfeae0de94c799306bf0ccda79b9e7dd6f9037",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Ruleoflaw": {
+      "sha256": "58f4ba83b2a17f22444f18b8045074e45359b3fb547147d52bc92e24775a404a",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Runway": {
       "sha256": "22a29e5536ea0dfcb907c45d6c8bf981a94312d443927310b916fb891690c02f",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Rutube": {
+      "sha256": "ac2c7c3bc7d62dfc675594d36be28c6317329ccc142afccaa00b3fa6ac38e98e",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "SCMP": {
       "sha256": "bba73482447a4eeee866965569736a9d9c6e886abc1a034acd560c3dc4272b1d",
@@ -1637,9 +2077,9 @@
       "sha256": "397c0921532231dd2cf7e615e08ffe7f6b8d8e4627755be9eb92ab7fccd354d9",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "SMBC Japan": {
+    "SMBC JP": {
       "sha256": "f04b48dcecc278f0d75b1ef77fb420e2d3da110b4566590a516301754a7f5b99",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "SNK": {
       "sha256": "157c0f4a633d938ab1c3aad79b777359d5cfb7d3e9e409f7b88053d7d7cff67f",
@@ -1661,9 +2101,9 @@
       "sha256": "6cb2d7a011ba142bfbb382333acb2ffa501bb5e6faef234129b862593e4cff9f",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Samsung China": {
+    "Samsung CN": {
       "sha256": "d7c01dd97e39ee57c26ed6f8fc8cb109b8b1d06551e27130ae691964350115d4",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Sankei": {
       "sha256": "390fe2d8fd9af7c6352d33308a9bf01a8a446008402032b3ba764dffc91ef117",
@@ -1672,6 +2112,10 @@
     "Santander": {
       "sha256": "55b24ba571e16217021b68a56e1b0db6a19caed69255dadab76401f6b1383a0b",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Sberbank RU": {
+      "sha256": "40e636645f5fe22df445a06699e205e29ad4b15f5f4bb80d8ae265f1929174be",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Scale AI": {
       "sha256": "ddf7e555f8609dd0dd187a263272349f1533aacf204f1901653deb7309bb83d4",
@@ -1705,13 +2149,21 @@
       "sha256": "7577cd9a19b04143d53f13be3be2e6efff0e7a887a1814cd1bdff5f0cae33c79",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Setn": {
+      "sha256": "2c7284d16519980d9cbad010128ad43599c59cf622aeb1a25326e3e0caede1ed",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "ShiZai AI": {
       "sha256": "f0aea776f82b0afe4695ea14b60bc8e2bb6066c60faa0378b80d23c32103f032",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Shinhan Bank Korea": {
+    "Shinhan Bank KR": {
       "sha256": "0b66fb095ff4d74ff920a5b0d279067ff409b2db40415cf78cc12fe07dab6409",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Showtimeanytime": {
+      "sha256": "88cbdc9d281393fcff64bef7bfb77ef89759726c0d80e34bf476dcc5f7614b91",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Shunjing AI": {
       "sha256": "124572f79c757d3b98aef3364dd93d215517f822f29eb5e1dc0aee18b0fa5676",
@@ -1725,9 +2177,17 @@
       "sha256": "83de0f60310b6f311af9a488303dbf2df321e227448453b0b4804cd44649706e",
       "updated_at_utc": "2026-12-11T06:07:40+00:00"
     },
+    "Singtaonewscorp": {
+      "sha256": "778b0f1da329b18b69e167ae5fde44f90b4f2af052bccd014f3c8d21e63fbef8",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Skrill": {
       "sha256": "3704ccbfcfc092071cdc6fc092b799d68c09e6defbda6308f3dbc762c98d60d7",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Sky": {
+      "sha256": "38d808859b41bcdaa0c9aa466209f00e73d0868643cea865133b059974662143",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Sky MakerDAO": {
       "sha256": "77c0da838b5651a46db623e342505763b55cfad2308e7e8e44e512acf729a8db",
@@ -1746,20 +2206,32 @@
       "updated_at_utc": "2026-12-11T06:07:40+00:00"
     },
     "Social Intl": {
-      "sha256": "b3de4d7c1f51246aa5c05b2ccd1c36eb6be52415ed897b92f572325ac3eb0614",
-      "updated_at_utc": "2026-12-11T08:49:23.948872+00:00"
+      "sha256": "b1d1d38b55d3852cff62e9b4e0cbeb57543048c04b63646b467db3550b50b028",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Solscan": {
       "sha256": "03f5256ec6bf60571c10c2943660aa1b019f828e81f9dbb19c2258fd24815ae7",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Sony Bank Japan": {
+    "Sonemic": {
+      "sha256": "934c87f83eca532e2c31d6672a11edb77eca44b644587b5a81f6cb72a0ab2670",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Sony Bank JP": {
       "sha256": "b2831f6ae1b1a6c85d478c6f9d03c87d47315aee7a0687c0b9f4f7d6a465e358",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Sonypictures": {
+      "sha256": "4c71496e0c182722c0c19d9df758594ebf80511e139637a19d1b07c402634db8",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "SoundCloud": {
       "sha256": "cd2c146fcdfffec8530454e5f81afff9aa6129171eaa65f56902e8eff9448eac",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Soundofhope": {
+      "sha256": "78b13fb42ecc2c531c77f06818784bc65f999b6a8d884c86ca92a6ca499942cc",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Spotify": {
       "sha256": "63a5df39e4d7534d6c8b42a166553172014f2024a7441ea311c5ea30f5ea824c",
@@ -1781,21 +2253,25 @@
       "sha256": "d781d7a25c31179b560b4c7df5af5b22c97f1a5c7d812943e8ad57451caf6df1",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Starbucks China": {
+    "Starbucks CN": {
       "sha256": "f33a84092ce1b9a3716a2ef671fcde68aa8a11630051ba107fcadaeb366f74b4",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
-    "Starling Bank": {
+    "Starling Bank GB": {
       "sha256": "d4b8be14844914b023c2332b92230fe8e857f5fb6a5cd026d2cfd6dd017ae7ec",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Starplus": {
+      "sha256": "c24933ca68d47261c932cdb61c3b5bf52ad56c2cb2172e34df13e602d2ffd776",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Steam": {
       "sha256": "0a7f8349b9eaedab0418ebded013cf1f10c53abddbabe4abd779d9a8809732e2",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Steam China": {
+    "Steam CN": {
       "sha256": "d6170da89ea10886b6af4f5f976e1c0b165625872522cb354284147ca796461b",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Steam Inventory Helper": {
       "sha256": "34762c7068780cc7e4a7ac1a5bb5949dac006fa1e3246a05085ebef39ca04afa",
@@ -1805,13 +2281,25 @@
       "sha256": "cf465e2d663758823251860de4f2d07a49ef01c58fc189aaee3e71bba5d89938",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Steamunlocked": {
+      "sha256": "ad9b0be5e1918249af2401934c1bdd89b3ab0193b5efd8f993aaa850f5f7a9b7",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Straits Times": {
       "sha256": "cd2a3709262020c1700581e4e6f877c735c9ba6a713023787ae0a9831b635868",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Straitsx": {
+      "sha256": "2584260f7a796125646262e1235adcab1fa45d9ebe3b28e8e787f185b39923d1",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Stripe": {
       "sha256": "644f526d1fdee6f4583981434d5c5d934abce6899e6fbf45138346f9e6192c49",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Subscene": {
+      "sha256": "005257a47f9d7bdd9d32187159fa958dd92ea1261cb238a815769b62ff81dc23",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Substack": {
       "sha256": "2757c19a849835b3d4177b362acbcc62572a103305ca6fd68405f1bf3333f795",
@@ -1852,6 +2340,10 @@
     "TapTap Intl": {
       "sha256": "4b9228edb7f4355914d3757cdb519518b3aa5e20c0b92c4f8d50a725e239c8e3",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Tbank Ru RU": {
+      "sha256": "558b016ca68f1f2a1a05c78b1c4edeabe9e18562a3bb173d4a1301c5994ec4d9",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "TeamSpeak": {
       "sha256": "dc6ff3384ca5233e19119045f231e3ff5ce4bc19ec8721b893f3ac3e7c44c881",
@@ -1897,9 +2389,9 @@
       "sha256": "fcf09eb3816aca7a14f378af868df4358518fd93562bea436de099c740e53b69",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Tesla China": {
+    "Tesla CN": {
       "sha256": "13dc454452f6c63edb9f53cae43f32faa1d4e5f53635cfafffdb9d94f3aa5f3e",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "The Atlantic": {
       "sha256": "aa8b0b7b30547f9578af9c1f4cbb90b51720a22b4c2c7ae64cdd0adc6f31f4d8",
@@ -1920,6 +2412,18 @@
     "The Times": {
       "sha256": "75cc60239fa24ea47a91239aa2736c1ad1ee8caa6fda4bdbf0754f1819eb667d",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Thesun": {
+      "sha256": "8028c9bd7fd8bebf75a1eeb8d313ef4bbc092d3f2039dac21373fb458ef8971d",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Thetype": {
+      "sha256": "93984aaca208a95edb0ff97ffae3dab6f37807d868ceaec830f21cd742abb7fc",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Thomsonreuters": {
+      "sha256": "3e16f1b7143ec258a5c752de0ad25f923a8cff293b1171721839d8924aa18d51",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Threads": {
       "sha256": "2b0bbaee70e6054237231b18b6f6a54166d96ebf46ba52eb5cb2116bf62ee044",
@@ -1949,13 +2453,21 @@
       "sha256": "6d054361475bfeffccedabc5cf39b7abe6ee61e7e4569a9c29f21b82bba6c4be",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Tmdb": {
+      "sha256": "cfcbc7bed72c001a739d8737a25724801feed218ecea5062868602d7e0a0df40",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Together AI": {
       "sha256": "3a98a0a04fd953cd0a2438fd98e36988099b82cbf7da3a239a1754ce13ef0818",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Toss Bank": {
+    "Tokyo Sports": {
+      "sha256": "fe0bb50a91ab3bf2ab27139024527199466f2f34a545f8c407907730ca320f6f",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Toss Bank KR": {
       "sha256": "0daf15946ea4ae83446d1c996b0c2ec53c1ba8d54bcfadfb05c9855de8d5a154",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Trae": {
       "sha256": "95d417058814ec94c9ea31947b5a177fdf93c286d2616681d04c4cca1d6665c7",
@@ -1969,9 +2481,9 @@
       "sha256": "6cb89d268f2ec225754695fb1763b992dce5bcca3c685228994cef0f38d141fd",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Truist": {
+    "Truist US": {
       "sha256": "6731e8b9c011692651092146d4ce7298d960448f039ca77682769f495dbfcf75",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Trust Bank SG": {
       "sha256": "c1a3158534c2bd10a727f63513fee19a7e7e2268ae036461152729d5de94c525",
@@ -1981,9 +2493,21 @@
       "sha256": "99b8673c457da150403bf1a66224ca3b19df058a5014dd33ddb6fbf217433091",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Tubi": {
+      "sha256": "0ee52981b3ac20cbcdf41f64fac7eb1937099fb51a0ea2ca006929c4d94189a0",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Tumblr": {
       "sha256": "764de51e692a9abafbda98e0ecf45a17e871bd176f4f78589fbc60341b51db22",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Tvb": {
+      "sha256": "341d3ae8e1ee02b7ee7ee2a76fab85c2d37e8e9fe7e9676c9aa80de00d782e05",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Tvdb": {
+      "sha256": "a22919af38458e5f5ada117d7458f1fcd563c9abd79e36042c048f10628f5ebc",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Twitch": {
       "sha256": "8ebd9b55e20aa57c4f1eef75d7432574ea7a737cd211e4c2fe8094cdf58bc693",
@@ -1993,17 +2517,17 @@
       "sha256": "5e5bb4e4f1fed517c962ead2edf3ed8770872d985505464dcef07f92c980c1c6",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "UBS": {
-      "sha256": "135d89ce0185d533451d8b018742d2ee85703e932d763c91795da0319ee29651",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
-    },
-    "UOB": {
-      "sha256": "fef4592f5c7d6ebec8e299079f0c07efe23d0ad6fbdd8a47426071ed6fb1ba14",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
-    },
-    "US Bank": {
+    "U.S. Bank US": {
       "sha256": "e27788599a151bcacf42607a66079b5a5d387525fdd5fc7d71d765ecc09de224",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "UBS CH": {
+      "sha256": "135d89ce0185d533451d8b018742d2ee85703e932d763c91795da0319ee29651",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "UOB SG": {
+      "sha256": "fef4592f5c7d6ebec8e299079f0c07efe23d0ad6fbdd8a47426071ed6fb1ba14",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "USA Today": {
       "sha256": "6478a4744930423edb67459df07f9402e0ddce3287db03f45426ff4ca7eb9524",
@@ -2029,9 +2553,9 @@
       "sha256": "6988bd0408bcefb196400f3dd9b210158856491c0341dac3ac3bb0ca21b3309c",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Unity China": {
+    "Unity CN": {
       "sha256": "4f79de36cb7d457f8e33dc5cd0735d96123d326dd26f8b6a8f5e8e656a5bebd5",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Upbit": {
       "sha256": "84173283e973f85a2d714674444527ede00917330882b5ae70eae570388d0687",
@@ -2069,9 +2593,13 @@
       "sha256": "72fa9a9a4635095eeb2451f22ba519d1bb0fdd57055f5524b7b60d343039494f",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "Visa China": {
+    "Visa CN": {
       "sha256": "dc0a3f4ab39c38df28fd68a269610cd26d3877f5115101ee5ad03f04019d16d3",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Visualarts": {
+      "sha256": "7cf8d281d8521dd5320ae4ed4ec7394245c7528f446501a33ddc2b04b2e30cdc",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Viu ViuTV": {
       "sha256": "2d6b54c9ed041cc0669093c8ff6296f90e1fc1d7cafee9c3d83d9017aa796b58",
@@ -2084,6 +2612,14 @@
     "Volcengine": {
       "sha256": "b950105cdf2e233efbf6e4b3c9a78b9b5f7064f34d7e23199b5abc289ea976af",
       "updated_at_utc": "2026-12-11T06:07:40+00:00"
+    },
+    "Volmoe": {
+      "sha256": "2c83230a251459f74711fb58d8aa69e2a48a9b1cb682566d82a8f5094f6f8527",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Voxmedia": {
+      "sha256": "8552604e9aebb7078962a7320fa3e03950c68e510826f84571cc3c1e2a8e31b1",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "WB Games": {
       "sha256": "6c3d799465690a053b042b403334a820b19e74c4b13928167fe58f3038a72b32",
@@ -2101,6 +2637,14 @@
       "sha256": "586301d95ef5954f36d2677442c07f24057ffb09520e671255f53f3f22c76277",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Wallhaven": {
+      "sha256": "a39547a6f43551eb569b021f2cfe6372fe88581336b20265dd0698faea2e3007",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Wantmedia": {
+      "sha256": "bd9bdc4de1eb50ee2abe80779f52c176c6da278029aac808da72778f015ab499",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Wargaming": {
       "sha256": "1b78aec1b5bad5f909aaeacf486759fe12da774c5e164a29d11b0283b2f5b40d",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -2109,13 +2653,21 @@
       "sha256": "cfc5d7187df1244ed31af9f15aa19667ea76b10862a4b2fd35b2a3c989e8571a",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "WeLab Bank": {
+    "Watchout": {
+      "sha256": "d416e2fe6046a37366fe58d881ab3b587361749885f6e5192ecc7f8564456d1c",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "WeLab Bank HK": {
       "sha256": "1758c1b951831a663eb53cbf7d01a41fffd3cdd32a06c37ccd440c8032098e8b",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "WeTV": {
       "sha256": "9554a2360628d42b4be9c9a205a7eb3099f2e1b5c83c1b94807eb6158c8dfd9d",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Webnovel": {
+      "sha256": "69e7f739d2f5e933aa9fbc788e684568969bb592072ceb70b3f2371c19f8cc0a",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Weibo": {
       "sha256": "0e1e8a5a540f9c86adb47d66c7c40a733505ee8a59b77aa48397b0171980a0f0",
@@ -2129,13 +2681,13 @@
       "sha256": "26ff35304210475eff66bfe0b3de87901711c8342c551b9c6220292af347dfda",
       "updated_at_utc": "2026-12-11T06:07:40+00:00"
     },
-    "Wells Fargo": {
+    "Wells Fargo US": {
       "sha256": "6842a91453de60d19d71ad15d9648e85f2065f3268629cae2ca5cb2319cb7839",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
-    "Westpac": {
+    "Westpac AU": {
       "sha256": "9254b3f3467089206e99531608fc9bcdd5ad686eb25eae2940812e083eb81be1",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "WhatsApp": {
       "sha256": "1b5d1694719a11521036a8259eca299d818942e17327dfa10fa0b38bc8d8d0b4",
@@ -2145,9 +2697,17 @@
       "sha256": "787d42923bab7e8ec0fbb06236107a7ff8188d4dc69be711905a653dc5b980de",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Wink": {
+      "sha256": "d7e0e8f5020f78c908154f78725fec83370e831fc8185da6c24f30e293d3b198",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Wise": {
       "sha256": "ac9cb86abaab5ab98c60c964007174c3acd92cc15a8b398a46dd376cca8a1189",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Wisekey": {
+      "sha256": "ab3b371d9057eaf72875ea4345b7350278c00ccf542906ca33ea36d12c55ac0b",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "WorkBuddy": {
       "sha256": "4ff16a774a8423e79b5d320be0003ffd344983a95d75133a54ab8d60a22cff3c",
@@ -2160,6 +2720,14 @@
     "Worldpay": {
       "sha256": "9d1916d7a10896dcb01127cd5d45ae90c5726b6e337180e9cdb0f40f4074c969",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Wwe": {
+      "sha256": "ea3d0f2c1e59d001bb1642c4b22b5abcd2a691a81bba1ee90d1af66035b0e9ca",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Wynd": {
+      "sha256": "765038c14e673699a9f202ad9f5399c64a4d476967086729040f156dfa3a7d0c",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "X Twitter": {
       "sha256": "28889c8fde8efde57f165ece35f9156a26c3fd573190bafc7717b7ff51781bc8",
@@ -2193,6 +2761,10 @@
       "sha256": "5a52caeb1457bc20e347f70ea6a1ed06a89d78755072ca26447d429e35a1be9c",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Ycombinator": {
+      "sha256": "cb93d00cb607ef231ffc1bea302643f765a0e3f3c5fa4cfbb958246d993a2043",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
     "Yomiuri Shimbun": {
       "sha256": "e7c197be6a65acede75a92ce249ac980e86c7488d815811bd20eb9e8bba63a30",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -2221,13 +2793,25 @@
       "sha256": "30d1ea4eb0a5e0942865f896f87bbd9dbdacd07ff351995cf71293ebc6cdc147",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "ZA Bank": {
+    "ZA Bank HK": {
       "sha256": "dd6cb8d9ce19b6e8798e14ee96254f70d95ad9c376bad32bea9cb1f3e7b9e149",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "ZB": {
+      "sha256": "c90560d3aab6c413d6d3b09505802e5b2249f78517f4a74b755be8c5056e552f",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Zaobao": {
       "sha256": "4377a31d4b4df165513f63dc6de03e0b95f26d24468b236fb60e239df5e4b0cf",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Zee": {
+      "sha256": "7b05ac348fdbb6a0e40cf2f3d413b45f6f3babd2c22b9d52053fd3130689fe22",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Zeetv": {
+      "sha256": "d5d69485ddd3c90da7dfbaf0237c770fa923d71a4e4079ad7942fb5a55b4d53c",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Zhihe AI": {
       "sha256": "e264f592b87e97bce10f59e9f9177557d6dc92507671faf081e7fbf7d1ffb661",
@@ -2240,6 +2824,10 @@
     "Zhipu": {
       "sha256": "756ab935abcfa34d0c633986c3ceb148ce1d6735f0f443a121b82322e1e266e6",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Zynga": {
+      "sha256": "13cef0ba0a5d4aa80f514c081845a9e5f4c09088fec5af6a3ef68785b43b84fe",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "aamgame": {
       "sha256": "c6fcb94507975a365b061483344936b5a61c018a64c8e3839a770a54d2e2ae58",
@@ -2336,6 +2924,10 @@
     "bestv": {
       "sha256": "379724bdbcd619e104373e0f4f8d3e02d98bc1edb551046992ce949b513bab75",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "bitFlyer": {
+      "sha256": "4057a2311f193df82ecd113b73f4340191ef482bbfd125c7a16dfc7445767f9b",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "bitauto": {
       "sha256": "0e9eb41c24de5d6650762e320db598136e71f006ac204a1e2383a4d80c39b74d",
@@ -2833,10 +3425,6 @@
       "sha256": "e202ff11603ed4862e7bc1734daa4cce163095c76009149f546c4f38381fb6ca",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
-    "mcdonalds": {
-      "sha256": "c7ab9c03f37aeba38b353a204298431b8becd70b1f042f40c60e169a6be95656",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
-    },
     "meipian": {
       "sha256": "6e4dc1b36bcbba5af060248db3f87fc21b5423042f89edbe99bd9e397cb1ddac",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -3302,8 +3890,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "pcdn": {
-      "sha256": "7c2f6fa8f5a715180817d453ae4c2d3d78364f7df085b67eb200f939e62ad43b",
-      "updated_at_utc": "2026-12-11T06:07:40+00:00"
+      "sha256": "1f352fd0a703ae1088c21b6d22d01ca4f9be83d38e7c4d35aeeae8e87e95c5d3",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Ads": {
       "sha256": "32d522919aca246fe2ff2e513e2578044aa859959b87980bc6118bc0881f9197",
@@ -3312,6 +3900,14 @@
     "Telemetry": {
       "sha256": "08ef453f1ac70830dc26a3b4f692bf0424109a39cb6ed1f5c860d30ac6a93553",
       "updated_at_utc": "2026-12-11T06:07:40+00:00"
+    },
+    "APNs": {
+      "sha256": "a6c5634514facdc655f964d3f2b44cd6f7858ea31470d00411bfabc7260b2ff3",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "APNs-IP": {
+      "sha256": "7055a7c2bd3f08aab3ad42ca8e64d11411348bc67f01dae6c46d61d2a0e15145",
+      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     }
   }
 }

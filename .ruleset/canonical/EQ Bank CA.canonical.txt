@@ -1,0 +1,2 @@
+DOMAIN,eqbank.ca
+DOMAIN,www.eqbank.ca

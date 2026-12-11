@@ -7,8 +7,8 @@
     "DOMAIN-WILDCARD": 0,
     "DOMAIN-REGEX": 1
   },
-  "removed_from_other_rulesets": 370,
-  "affected_rulesets": 25,
+  "removed_from_other_rulesets": 372,
+  "affected_rulesets": 26,
   "removed_by_ruleset": {
     "AI Intl": {
       "exact": 6,
@@ -62,8 +62,8 @@
     },
     "Media Intl": {
       "exact": 0,
-      "suffix": 1,
-      "total": 1
+      "suffix": 2,
+      "total": 2
     },
     "NetEase": {
       "exact": 0,
@@ -74,6 +74,11 @@
       "exact": 6,
       "suffix": 0,
       "total": 6
+    },
+    "Pixiv": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
     },
     "QQ": {
       "exact": 0,

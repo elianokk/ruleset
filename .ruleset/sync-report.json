@@ -1,27 +1,30 @@
 {
   "v2fly": {
-    "mode": "fresh",
+    "mode": "cached",
     "commit": "af726614e140010acaafbc8f2c26899ba048de1e",
-    "changed": false
+    "fetch_error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
   },
   "classification": "rebuilt",
   "new_category_tags": [],
   "dnsmasq": {
-    "mode": "fresh",
-    "coverage_missing": 94971,
-    "domains": 107959,
-    "sha256": "8c91c93c46a5308870009a9718c7691896514d16f2a69d6b97a8199f1241c301",
-    "role": "coverage-difference-only",
-    "lineage_group": "dnsmasq_china"
+    "mode": "unavailable",
+    "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>",
+    "role": "coverage-difference-only"
   },
   "sukka": {
-    "repository": "SukkaW/Surge",
-    "commit": "29005b65d6727d17c4fc30672389fcecaace9e75",
-    "previous_commit": "29005b65d6727d17c4fc30672389fcecaace9e75",
-    "changed": false,
-    "role": "discovery-and-conflict-signal",
+    "mode": "unavailable",
+    "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>",
+    "role": "discovery-and-conflict-signal"
+  },
+  "metacube": {
+    "repository": "MetaCubeX/meta-rules-dat",
+    "branch": "meta",
+    "role": "geosite-cross-check-and-omission-probe",
+    "lineage_group": "metacubex_aggregate",
+    "independent_confirmation": false,
     "traceable": true,
-    "lineage_group": "sukka_editorial"
+    "mode": "unavailable",
+    "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
   },
   "new_service_candidates": 0
 }

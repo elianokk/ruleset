@@ -3,7 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "kucoin.com"
+        "kucoin.com",
+        "kucoin.plus"
       ]
     }
   ]

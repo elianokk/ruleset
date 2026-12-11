@@ -1,11 +1,11 @@
 {
-  "input_rules": 269,
+  "input_rules": 272,
   "input_types": {
     "DOMAIN": 7,
     "DOMAIN-SUFFIX": 163,
     "DOMAIN-KEYWORD": 50,
     "DOMAIN-WILDCARD": 35,
-    "DOMAIN-REGEX": 14
+    "DOMAIN-REGEX": 17
   },
   "removed_from_other_rulesets": 123,
   "affected_rulesets": 11,
@@ -86,41 +86,53 @@
       "primary": "pcdn.yaml",
       "domain_only": "pcdn.mrs",
       "mrs_domain_rules": 170,
-      "additional_rules": 99,
-      "total": 269
+      "additional_rules": 102,
+      "total": 272
     },
     "Stash": {
       "unrepresented": [],
       "primary": "pcdn.yaml",
       "domain_only": "pcdn.mrs",
       "mrs_domain_rules": 170,
-      "additional_rules": 99,
-      "total": 269
+      "additional_rules": 102,
+      "total": 272
     },
     "Surge": {
       "unrepresented": [
+        "DOMAIN-REGEX,.*p2p.*qq.com",
+        "DOMAIN-REGEX,.*pcdn.*biliapi.net",
+        "DOMAIN-REGEX,.*pcdn.*youku.com",
         "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
       ],
       "total": 270
     },
     "Loon": {
       "unrepresented": [
+        "DOMAIN-REGEX,.*p2p.*qq.com",
+        "DOMAIN-REGEX,.*pcdn.*biliapi.net",
+        "DOMAIN-REGEX,.*pcdn.*youku.com",
         "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
       ],
       "total": 270
     },
     "Quantumult-X": {
       "unrepresented": [
+        "DOMAIN-REGEX,.*p2p.*qq.com",
+        "DOMAIN-REGEX,.*pcdn.*biliapi.net",
+        "DOMAIN-REGEX,.*pcdn.*youku.com",
         "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
       ],
       "total": 270
     },
     "Egern": {
       "unrepresented": [],
-      "total": 269
+      "total": 272
     },
     "Shadowrocket": {
       "unrepresented": [
+        "DOMAIN-REGEX,.*p2p.*qq.com",
+        "DOMAIN-REGEX,.*pcdn.*biliapi.net",
+        "DOMAIN-REGEX,.*pcdn.*youku.com",
         "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn",
         "DOMAIN-WILDCARD,*-p2p-*.chat.bilibili.com",
         "DOMAIN-WILDCARD,*-pcdn-*.biliapi.net",
@@ -177,7 +189,7 @@
     },
     "sing-box": {
       "unrepresented": [],
-      "total": 269
+      "total": 272
     }
   }
 }

@@ -1,2 +1,0 @@
-DOMAIN,chase.com
-DOMAIN,www.chase.com

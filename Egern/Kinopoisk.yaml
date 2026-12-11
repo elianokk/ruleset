@@ -1,0 +1,8 @@
+domain_set:
+  - kp-config-smart-tv.akamaized.net
+  - kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
+
+domain_suffix_set:
+  - kinopoisk-ru.clstorage.net
+  - kinopoisk.ru
+  - kp.yandex.net

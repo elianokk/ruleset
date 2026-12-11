@@ -21,14 +21,14 @@ Mihomo / Stash 的完整 YAML 使用 classical 类型。通配符在支持正则
 
 | 集合 | 客户端 | 域名条数 | 主订阅总条数 | 未表达原式 |
 | :---: | :---: | :---: | :---: | :---: |
-| pcdn | Mihomo | 170 | 269 | 0 |
-| pcdn | Stash | 170 | 269 | 0 |
-| pcdn | Surge | 170 | 270 | 1 |
-| pcdn | Loon | 170 | 270 | 1 |
-| pcdn | Quantumult X | 170 | 270 | 1 |
-| pcdn | Egern | 170 | 269 | 0 |
-| pcdn | Shadowrocket | 170 | 220 | 51 |
-| pcdn | sing-box | 170 | 269 | 0 |
+| pcdn | Mihomo | 170 | 272 | 0 |
+| pcdn | Stash | 170 | 272 | 0 |
+| pcdn | Surge | 170 | 270 | 4 |
+| pcdn | Loon | 170 | 270 | 4 |
+| pcdn | Quantumult X | 170 | 270 | 4 |
+| pcdn | Egern | 170 | 272 | 0 |
+| pcdn | Shadowrocket | 170 | 220 | 54 |
+| pcdn | sing-box | 170 | 272 | 0 |
 | Ads | Mihomo | 841 | 842 | 0 |
 | Ads | Stash | 841 | 842 | 0 |
 | Ads | Surge | 841 | 841 | 1 |
@@ -51,36 +51,48 @@ Mihomo / Stash 的完整 YAML 使用 classical 类型。通配符在支持正则
 下列条目保持原始匹配范围，没有用更宽的关键词替代。
 
 <details>
-<summary>pcdn · Surge：1 条</summary>
+<summary>pcdn · Surge：4 条</summary>
 
 ```text
+DOMAIN-REGEX,.*p2p.*qq.com
+DOMAIN-REGEX,.*pcdn.*biliapi.net
+DOMAIN-REGEX,.*pcdn.*youku.com
 DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn
 ```
 
 </details>
 
 <details>
-<summary>pcdn · Loon：1 条</summary>
+<summary>pcdn · Loon：4 条</summary>
 
 ```text
+DOMAIN-REGEX,.*p2p.*qq.com
+DOMAIN-REGEX,.*pcdn.*biliapi.net
+DOMAIN-REGEX,.*pcdn.*youku.com
 DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn
 ```
 
 </details>
 
 <details>
-<summary>pcdn · Quantumult X：1 条</summary>
+<summary>pcdn · Quantumult X：4 条</summary>
 
 ```text
+DOMAIN-REGEX,.*p2p.*qq.com
+DOMAIN-REGEX,.*pcdn.*biliapi.net
+DOMAIN-REGEX,.*pcdn.*youku.com
 DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn
 ```
 
 </details>
 
 <details>
-<summary>pcdn · Shadowrocket：51 条</summary>
+<summary>pcdn · Shadowrocket：54 条</summary>
 
 ```text
+DOMAIN-REGEX,.*p2p.*qq.com
+DOMAIN-REGEX,.*pcdn.*biliapi.net
+DOMAIN-REGEX,.*pcdn.*youku.com
 DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn
 DOMAIN-WILDCARD,*-p2p-*.chat.bilibili.com
 DOMAIN-WILDCARD,*-pcdn-*.biliapi.net

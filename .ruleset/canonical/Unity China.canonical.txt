@@ -1,4 +1,0 @@
-DOMAIN-SUFFIX,u3d.cn
-DOMAIN-SUFFIX,unity.cn
-DOMAIN-SUFFIX,unity3dcloud.cn
-DOMAIN-SUFFIX,unitychina.cn

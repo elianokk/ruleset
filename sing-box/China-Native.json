@@ -3,11 +3,15 @@
   "rules": [
     {
       "domain": [
+        "account-cn.alibabacloud.com",
+        "api.alibabacloud.com",
         "api.blipsandchitz.me",
+        "cn.alibabacloud.com",
         "ctdsb.clouddiffuse.xyz",
         "end-api.shallow.ink",
         "end.shallow.ink",
         "izattime.qcomgeo2.com",
+        "status.alibabacloud.com",
         "time.izatcloud.net",
         "time.xtracloud.net",
         "xtratime.qcomgeo2.com",

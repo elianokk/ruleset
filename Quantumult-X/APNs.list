@@ -1,0 +1,4 @@
+host,identity.apple.com,direct
+host-suffix,akadns.net,direct
+host-suffix,push.apple.com,direct
+host-keyword,apple.com.edgekey.net,direct

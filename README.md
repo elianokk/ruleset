@@ -2,8 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/elianokk/ruleset/actions/workflows/build-and-publish.yml"><img src="https://github.com/elianokk/ruleset/actions/workflows/build-and-publish.yml/badge.svg" alt="Build and publish rules"></a>
-  <a href=".ruleset/build-manifest.json"><img src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026%2F12%2F11-2f81f7?style=flat-square" alt="更新：2026/12/11"></a>
-  <a href="CATALOG.md"><img src="https://img.shields.io/badge/%E8%A7%84%E5%88%99%E9%9B%86%E5%90%88-828-238636?style=flat-square" alt="规则集合：828"></a>
+  <a href="CATALOG.md"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felianokk%2Fruleset%2Fmain%2F.ruleset%2Frule-file-counts.json&query=%24%5B%22clients%22%5D%5B%22Quantumult-X%22%5D%5B%22rule_sets%22%5D&label=%E8%A7%84%E5%88%99%E9%9B%86%E5%90%88&color=238636&style=flat-square" alt="规则集合（Quantumult X 实际文件数）"></a>
 </p>
 
 自维护的分流规则仓库，适用于 Mihomo（Clash Meta）、Stash、Surge、Loon、Quantumult X、Egern、Shadowrocket、sing-box，提供国内直连、国际服务分流、PCDN 拦截、广告过滤与遥测拦截订阅；同时维护 Country MMDB、ASN MMDB、GeoIP、GeoSite 数据资源和共享图标库。
@@ -30,7 +29,7 @@
 </tbody>
 </table>
 
-订阅链接右键复制即可；规则文件统计八个客户端目录中的实际订阅文件，当前共 7,456 个；同一规则的不同格式分别计数，不含文档、示例、图标与 Geo 数据。完整规则请查看[索引](CATALOG.md)。
+订阅链接右键复制即可；规则文件统计八个客户端目录中的实际订阅文件，当前共 8,349 个；同一规则的不同格式分别计数，不含文档、示例、图标与 Geo 数据。完整规则请查看[索引](CATALOG.md)。
 
 ## 🛠️ 维护方式
 
@@ -40,7 +39,7 @@
 
 - **谨慎判定失效**：先检查 DNS 解析器健康，再要求两个独立解析器共同返回 NXDOMAIN。超时、SERVFAIL、HTTP 403/404 或 ping 不通均不直接判死；DNS 存活也不等于已证明中国大陆网络可直连。
 
-- **新平台与变化发现**：跟踪 V2Fly 的新服务文件与分类变化，结合 SukkaW 提交变更和国内 DNS 覆盖差集生成候选及复核线索。新平台需完成归类后进入正式规则，同源转抄不重复计算为独立证据。
+- **新平台与变化发现**：完整展开 V2Fly 相关分类，自动为新增平台生成细则；MetaCubeX 分类差异、SukkaW 提交变化和国内 DNS 覆盖差集进入候选与冲突审计。同源转抄不重复计算为独立证据；所有上游文件在 source-dispositions 清单中都有去向。
 
 - **增量构建与去重**：记录来源版本及编译输入摘要，复用未变化的 MRS / SRS；PCDN、Ads、Telemetry 的域名从分流集合中去重，避免同时出现在拦截与放行规则中。
 
@@ -51,56 +50,56 @@
 <details>
 <summary><picture><img src="docs/assets/categories/ai-intl.svg" alt="🤖 AI Intl：国际 AI 平台与开发者服务" width="94%" align="center"></picture></summary>
 
-<sub>Anthropic · Augment Code · Black Forest Labs · Bolt · Cerebras · Civitai · Cloudflare AI Gateway · CodeRabbit · Cohere · Coze Intl · Cursor · DeepWiki · Devin · Dify Intl · Dola · ElevenLabs · Fireworks AI · Gemini · GitHub Copilot · Groq · Hugging Face · Ideogram · Inflection Pi · Jasper · JetBrains AI · Kimi Intl · LangChain LangSmith · LivePerson · Luma Labs · Manus · MarsCode Intl · Meta AI · Microsoft Copilot · Midjourney · MiniMax Intl · Mistral AI · Ollama · OpenAI · OpenCode · OpenRouter · Perplexity · Pika · Pinecone · Poe · Qoder · Qwen Intl · Replicate · Replit · Runway · SambaNova · Scale AI · Stability AI · Suno · Together AI · Trae Intl · Udio · Windsurf · xAI · YouMind · Z.ai</sub>
+<sub>Anthropic · Apple Intelligence · Augment Code · Black Forest Labs · Bolt · ByteDance AI Intl · Cerebras · Civitai · Cloudflare AI Gateway · CodeRabbit · Cohere · Comfy · ComfyUI Launcher · Coze Intl · Cursor · DeepWiki · Devin · Dify Intl · Dola · ElevenLabs · Envato · Fireworks AI · Gemini · GitHub Copilot · Groq · Hugging Face · Ideogram · Inflection Pi · Jasper · JetBrains AI · Kimi Intl · LangChain LangSmith · LivePerson · Luma Labs · Manus · MarsCode Intl · Meta AI · Microsoft Copilot · Midjourney · MiniMax Intl · Mistral AI · Ollama · OpenAI · OpenCode · OpenRouter · Perplexity · Pika · Pinecone · Poe · Qoder · Qwen Intl · Replicate · Replit · Runway · SambaNova · Scale AI · Stability AI · Suno · Together AI · Trae Intl · Udio · Windsurf · xAI · YouMind · Z.ai</sub>
 
 </details>
 
 <details>
 <summary><picture><img src="docs/assets/categories/games-intl.svg" alt="🎮 Games Intl：国际游戏平台、游戏服务与社区" width="94%" align="center"></picture></summary>
 
-<sub>Activision · Amazon Luna · Bandai Namco · BattlEye · Bethesda · Blizzard · Blue Archive · Bohemia Interactive · Boosteroid · Capcom · CD Projekt · CurseForge · Cygames · EA · Easy Anti-Cheat · Embark · Epic Games · Escape from Tarkov · Eurogamer · FACEIT · Gaijin · Gamesplanet · Garena · GeForce NOW · GOG · GRYPHLINE · HoYoverse · Humble Bundle · IGN · Itch IO · King Games · Konami · Kotaku · Kuro Games Intl · Lowiro · Modrinth · NetEase Games Intl · Nexon · Nexus Mods · NIKKE · Nintendo · OP GG · osu · Pandanet · PC Gamer · Pinkcore · PlayStation · Polygon Games · Princess Connect Japan · Project Moon · Project Sekai · PUBG · Riot Games · Roblox · Rockstar Games · Sega · SNK · Square Enix · Steam · Steam Inventory Helper · SteamDB · Supercell · Take-Two 2K · TapTap Intl · Tencent Games Intl · Ubisoft · VRChat · Wargaming · WB Games · Xbox · YNOproject · Yostar Intl</sub>
+<sub>2K Games · Activision · Activision Blizzard · Amazon Luna · ArtStation · Bahamut · Bandai Namco · BattlEye · Bethesda · Blizzard · Blue Archive · Bohemia Interactive · Boosteroid · Capcom · CD Projekt · CurseForge · Cygames · EA · Easy Anti-Cheat · Embark · Epic Games · Escape from Tarkov · Eurogamer · FACEIT · Forza · Gaijin · Gamesplanet · Garena · GeForce NOW · GOG · GRYPHLINE · HoYoverse · Humble Bundle · IGN · Itch IO · King Games · Konami · Kotaku · Kuro Games Intl · Lowiro · Modrinth · Mojang · NetEase Games Intl · Nexon · Nexus Mods · NIKKE · Nintendo · OP GG · Origin · osu · Pandanet · PC Gamer · Pinkcore · PlayStation · Polygon Games · Princess Connect JP · Project Moon · Project Sekai · PUBG · Riot Games · Roblox · Rockstar Games · Sega · SNK · Square Enix · Steam · Steam Inventory Helper · SteamDB · Steamunlocked · Supercell · Take-Two 2K · TapTap Intl · Tencent Games Intl · Ubisoft · VRChat · Wargaming · WB Games · Xbox · YNOproject · Yostar Intl · Zynga</sub>
 
 </details>
 
 <details>
 <summary><picture><img src="docs/assets/categories/news-intl.svg" alt="📰 News Intl：国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频" width="94%" align="center"></picture></summary>
 
-<sub>ABC News US · AFP · Al Jazeera · AP News · Apple News · Asahi Shimbun · Axios · Barrons · Bloomberg · Business Insider · CBS News · CNA Taiwan · CNBC · CNN · Der Spiegel · Deutsche Welle · Euronews · Financial Times · Flipboard · Forbes · Fox News · Google News · Ground News · Hong Kong Free Press · HuffPost · Initium Media · Japan Times · Kyodo News · Le Monde · Liberty Times · Mainichi Shimbun · MarketWatch · NBC News · New York Times · Nikkei Asia · NPR · Politico · Radio Free Asia · Reuters · RFE RL · RFI · Sankei · SCMP · Straits Times · The Atlantic · The Economist · The Guardian · The New Yorker · The Times · Time · United Daily News · USA Today · VOA · Wall Street Journal · Washington Post · Yomiuri Shimbun · Zaobao</sub>
+<sub>6Park · 9News · 9To5 · ABC News US · AFP · Al Jazeera · AP News · Apple News · Appledaily · Asahi Shimbun · Axios · Barrons · Bloomberg · Boxun · Business Insider · C-SPAN · Cabletv · Cbs · CBS News · CNA TW · CNBC · Cnbeta · CNN · Dailymail · Der Spiegel · Deutsche Welle · Dowjones · Epochmediagroup · Euronews · Falungong · Financial Times · Flipboard · Forbes · Fox · Fox News · Ftv · Gannett · Globalvoices · Globo · Google News · Ground News · Guo · Harpercollins · Hketgroup · Hong Kong Free Press · HuffPost · Icable · Infowars · Initium Media · Japan Times · Kanzhongguo · Kyodo News · Le Monde · Liberty Times · Londonreal · Mainichi Shimbun · Manorama · Manoto · MarketWatch · Matters · Mediachinesegroup · Myradio · NBC News · Nbcuniversal · Neowin · New York Times · Newscorp · Newsmax · NHK · Nikkan Gendai · Nikkei · Nikkei Asia · Now · NPR · Nypost · Oan · Politico · Radio Free Asia · Reagroup · Realclear · Reuters · RFE RL · RFI · Rossiyasegodnya · Rt · Rthk · Ruleoflaw · Sankei · SCMP · Setn · Singtaonewscorp · Sky · Soundofhope · Straits Times · The Atlantic · The Economist · The Guardian · The New Yorker · The Times · Thesun · Thetype · Thomsonreuters · Time · Tokyo Sports · Tubi · Tvb · United Daily News · USA Today · VOA · Voxmedia · Wall Street Journal · Wantmedia · Washington Post · Watchout · Ycombinator · Yomiuri Shimbun · Zaobao · Zee</sub>
 
 </details>
 
 <details>
 <summary><picture><img src="docs/assets/categories/media-intl.svg" alt="🎬 Media Intl：国际影视、音乐、播客与非新闻直播" width="94%" align="center"></picture></summary>
 
-<sub>Abema · Amazon Music · AMC · Apple TV Plus · Audible · Bandcamp · Bilibili Intl · Castbox · Castro · CatchPlay · Dailymotion · DAZN · Deezer · Discovery Plus · Disney Plus · Hami Video · Hulu · iQIYI Intl · JOOX · Kick · KKBOX · KKTV · LiTV · Max HBO · MUBI · myTV SUPER · Netflix · Niconico · Overcast · Pandora · Paramount Plus · Peacock · Pluto TV · Pocket Casts · Prime Video · Qobuz · Radiko · Roku · Sling · SoundCloud · Spotify · Tidal · TikTok · TVer · Twitch · U-NEXT · Vimeo · Viu ViuTV · WeTV · Youku Intl · YouTube</sub>
+<sub>7Tv · Abc · Abema · Amazon Music · AMC · Anime · Apple Music · Apple Podcasts · Apple TV Plus · Archiveofourown · Attwatchtv · Audible · Bahamut · Bamtech · Bandcamp · Bangumi · Bilibili Intl · Boomerang · Bushiroad · Castbox · Castro · CatchPlay · Chesscom · Copymanga · Dailymotion · Dandanplay · Dandanzan · DAZN · Deezer · Deviantart · Discovery Plus · Disney Plus · Dlsite · Espn · Fanfiction · Ficbook · Formula1 · Gimy · Goodreads · Hami Video · Hotstar · Hulu · Imdb · iQIYI Intl · Itunes · Iyf · JOOX · Kick · Kingkonglive · Kinopoisk · KKBOX · KKTV · Lastfm · Likee · LiTV · Manhuagui · Marvel · Max HBO · Metacritic · MUBI · Mudvod · myTV SUPER · Nationalgeographic · Netflix · Niconico · Now · Okko · Olevod · Openrec · Overcast · Pandora · Paramount Plus · Pbs · Peacock · Pixiv · Pluto TV · Pocket Casts · Prime Video · Qobuz · Radiko · Roku · Rutube · Showtimeanytime · Sling · Sonemic · Sonypictures · SoundCloud · Spotify · Starplus · Subscene · Tidal · TikTok · Tmdb · Tvdb · TVer · Twitch · U-NEXT · Vimeo · Visualarts · Viu ViuTV · Volmoe · Wallhaven · Webnovel · WeTV · Wink · Wwe · Youku Intl · YouTube · Zeetv</sub>
 
 </details>
 
 <details>
 <summary><picture><img src="docs/assets/categories/social-intl.svg" alt="💬 Social Intl：国际社交、即时通信与社区" width="94%" align="center"></picture></summary>
 
-<sub>4chan · Bluesky · Clubhouse · Discord · Facebook · Facebook Messenger · Hacker News · Instagram · KakaoTalk · Keybase · Lark Intl · LINE · LinkedIn · Mastodon · Matrix Element · Medium · Misskey · Mixi · Patreon · Pinterest · Quora · Reddit · Rednote Intl · Session Messenger · Signal · Slack · Snapchat · Stack Exchange · Substack · TeamSpeak · Telegram · Threads · Threema · Tumblr · Viber · VK · Weibo Intl · WhatsApp · X Twitter</sub>
+<sub>4chan · Bluesky · Clubhouse · Discord · Facebook · Facebook Messenger · Hacker News · Instagram · KakaoTalk · Keybase · Lark Intl · LINE · LinkedIn · Mastodon · Matrix Element · Medium · Misskey · Misskey Universe · Mixi · OK · Patreon · Pinterest · Quora · Reddit · Rednote Intl · Session Messenger · Signal · Slack · Snapchat · Stack Exchange · Substack · TeamSpeak · Telegram · Threads · Threema · Tumblr · Viber · VK · Weibo Intl · WhatsApp · X Twitter</sub>
 
 </details>
 
 <details>
 <summary><picture><img src="docs/assets/categories/payments-intl.svg" alt="💳 Payments Intl：国际支付、收单、电子钱包与汇款服务" width="94%" align="center"></picture></summary>
 
-<sub>Adyen · Affirm · Afterpay · Alipay Intl · Alipay Macau · Amazon Pay · Braintree · Checkout.com · Currenxie · Diners Club · Discover Payments · FastSpring · Klarna · Lemon Squeezy · Mastercard · Neteller · OFX · Paddle · Payoneer · PayPal · RedotPay · Remitly · Skrill · Square · Stripe · Venmo · Verifone · Visa · Wise · Worldpay · WorldRemit · Xoom</sub>
+<sub>Adyen · Affirm · Afterpay · Alipay Intl · Alipay MO · Amazon Pay · Braintree · Checkout.com · Currenxie · Diners Club · Discover Payments · FastSpring · Klarna · Lemon Squeezy · Mastercard · Neteller · OFX · Paddle · Payoneer · PayPal · RedotPay · Remitly · Skrill · Square · Stripe · Venmo · Verifone · Visa · Wise · Worldpay · WorldRemit · Xoom</sub>
 
 </details>
 
 <details>
 <summary><picture><img src="docs/assets/categories/crypto.svg" alt="🪙 Crypto：加密资产平台、钱包与相关网络服务" width="94%" align="center"></picture></summary>
 
-<sub>1inch · Aave · Alchemy · Ankr · Arbiscan · Base Network · Binance · Bitcoin · Bitfinex · Bitget · Bitstamp · Bybit · Chainlink · CoinGecko · CoinMarketCap · Compound · Crypto.com · Curve Finance · DeFiLlama · Deribit · Dune Analytics · dYdX · ENS · Ethereum · Gate IO · Gemini Exchange · GMX · HashKey Exchange · Helius · HTX · Hyperliquid · Infura · Jupiter Crypto · Keplr · Keystone · Kraken · KuCoin · Ledger · Lido · Mempool Space · MetaMask · MEXC · Nansen · OKX · OneKey · PancakeSwap · Phantom · Polymarket · QuickNode · Rabby · Rainbow · Raydium · Safe Wallet · Safepal · Sky MakerDAO · Solscan · TON Network · Trezor · Trust Wallet · Uniswap · Upbit · WalletConnect</sub>
+<sub>1inch · Aave · Alchemy · Ankr · Arbiscan · Asproex · Base Network · Bestchange · Binance · Bitcoin · Bitfinex · bitFlyer · Bitget · Bitsquare · Bitstamp · Bybit · Chainlink · CoinGecko · CoinMarketCap · Coinone · Compound · Crypto.com · Curve Finance · DeFiLlama · Deribit · Dune Analytics · dYdX · ENS · Ethereum · Gate IO · Gemini Exchange · GMX · HashKey Exchange · Helius · HTX · Hyperliquid · Infura · Jupiter Crypto · Keplr · Keystone · Kraken · KuCoin · Ledger · Lido · Lighter · Localbitcoins · Mempool Space · MetaMask · MEXC · Nansen · Nexo · OKX · OneKey · PancakeSwap · Phantom · Polymarket · QuickNode · Rabby · Rainbow · Raydium · Safe Wallet · Safepal · Sky MakerDAO · Solscan · Straitsx · TON Network · Trezor · Trust Wallet · Uniswap · Upbit · WalletConnect · Wisekey · Wynd · ZB</sub>
 
 </details>
 
 <details>
 <summary><picture><img src="docs/assets/categories/banks.svg" alt="🏦 Banks：各国和地区的知名银行服务，排除中国大陆" width="94%" align="center"></picture></summary>
 
-<sub>ABN AMRO · ANZ · Barclays · BNU Macau · BOCHK · Bunq · Capital One · CCB Seoul · CIBC · Citi HK · Citibank US · CITIC Bank International · CMB Wing Lung · Commonwealth Bank · DBS HK · DBS SG · EQ Bank · Fusion Bank · GXS Bank · Hang Seng · HSBC HK · HSBC UK · ICBC Intl · iFAST Global Bank · JPMorgan Chase · KB Bank Korea · Livi Bank · Mizuho Japan · Monzo · Mox Bank · MUFG Japan · N26 · NAB · NatWest · OCBC · Rakuten Bank Japan · RBC Canada · Santander · Shinhan Bank Korea · SMBC Japan · Sony Bank Japan · Starling Bank · Toss Bank · Truist · Trust Bank SG · UBS · UOB · US Bank · WeLab Bank · Wells Fargo · Westpac · ZA Bank</sub>
+<sub>ABN AMRO NL · ANZ AU · Barclays GB · BNU MO · BOCHK HK · Bunq NL · Capital One US · CCB KR · CIBC CA · Citi HK · Citibank US · CITIC Bank International · CMB Wing Lung · Commonwealth Bank AU · DBS HK · DBS SG · EQ Bank CA · Fusion Bank HK · GXS Bank SG · Hang Seng HK · HSBC GB · HSBC HK · ICBC Intl · iFAST Global Bank · JPMorgan Chase US · KB Bank KR · Livi Bank HK · Mizuho JP · Monzo GB · Mox Bank HK · MUFG JP · N26 DE · NAB AU · NatWest GB · OCBC SG · Rakuten Bank JP · RBC CA · Santander · Sberbank RU · Shinhan Bank KR · SMBC JP · Sony Bank JP · Starling Bank GB · Tbank Ru RU · Toss Bank KR · Truist US · Trust Bank SG · U.S. Bank US · UBS CH · UOB SG · WeLab Bank HK · Wells Fargo US · Westpac AU · ZA Bank HK</sub>
 
 </details>
 
@@ -125,6 +124,7 @@
 | 来源 | 当前用途 | 标签或内容 |
 | :---: | :---: | :---: |
 | [V2Fly domain-list-community](https://github.com/v2fly/domain-list-community) | 社区分类、变化发现、品牌细则及拦截标签 | `category-*`、服务文件、`@cn`、`@!cn`、`@ads`、`@telemetry` |
+| [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | GeoSite 分类与平台细则交叉验证、新类别和平台候选发现 | 与 V2Fly 存在聚合血缘；差异先进入候选，不重复作为独立归属证据 |
 | [fastoo](https://www.nodeseek.com/space/6028) | 交叉验证补全 | 纯域名，无品牌或属性标签 |
 | [SukkaW/Surge](https://github.com/SukkaW/Surge) | 提交与变更文件的发现、冲突信号 | 读取提交与变更文件记录 |
 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 国内 DNS 加速覆盖差集提示 | `accelerated-domains.china.conf` |
@@ -132,6 +132,6 @@
 | [V2Fly GeoIP](https://github.com/v2fly/geoip) | 官方 GeoIP.dat 原包 | 国家、地区与上游集合 |
 | [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo) / [SagerNet/sing-box](https://github.com/SagerNet/sing-box) | 二进制格式编译器 | MRS / SRS，参与格式转换 |
 
-[上游标签索引](docs/UPSTREAM-TAGS.md) · [来源分工](docs/SOURCES.md) · [AGPL-3.0](LICENSE) · [授权与署名](NOTICE.md)
+[上游标签索引](docs/UPSTREAM-TAGS.md) · [来源分工](docs/SOURCES.md) · [GPL-3.0](LICENSE) · [授权与署名](NOTICE.md)
 
 反馈规则问题时，请在 [Issues](https://github.com/elianokk/ruleset/issues) 附上客户端、规则名和相关域名。

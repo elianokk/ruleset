@@ -143,18 +143,6 @@
     "input": "ad24294beaf96296052ed9d7c2888d7888f5cb47cfa43235e3c5449915c0ceea",
     "output_sha256": "d8c41aa9cbe40533b81cec2e82596befa98bf15d7fbb7cc51196e49ccbd77a57"
   },
-  "ABN AMRO:Mihomo": {
-    "input": "63acce4d27a012db2ea61dbcfa7fff1f4265203f27715fdddd9b722296249aef",
-    "output_sha256": "7a1a03a791a9e773ace9237ea14b2627a9bf3cd252cb2f879130015e96264a5f"
-  },
-  "ABN AMRO:Stash": {
-    "input": "63acce4d27a012db2ea61dbcfa7fff1f4265203f27715fdddd9b722296249aef",
-    "output_sha256": "7a1a03a791a9e773ace9237ea14b2627a9bf3cd252cb2f879130015e96264a5f"
-  },
-  "ABN AMRO:sing-box": {
-    "input": "bda442e827a57bacbdb1781cdf97e67711cf97d720b7e3eaafbb4a2580e52c59",
-    "output_sha256": "d196ebaf077187ccf69ee48eddece135e3c510e54bbbca1173819953d1fac5d2"
-  },
   "AFP:Mihomo": {
     "input": "c41ccc86ed4634ba931765373f20f07da3064e0294682f2cf606176573298326",
     "output_sha256": "a89ac9015ec4bd12d87a7fd8f541d0c0f4ea6dbd0a9be7ca36a126032352d5ac"
@@ -191,18 +179,6 @@
     "input": "49a6e3b6c8112af73b720ad602be49c3633f73580339979d0f9f2842827b261a",
     "output_sha256": "6baaa310329afc818a63e6c12a4a7e6bc99144e98542e66b15166815179853bf"
   },
-  "ANZ:Mihomo": {
-    "input": "58d94ca4309a1779866f1d4b979290ec490022396d666ae5be45494ed302cef5",
-    "output_sha256": "9133979c93a423c17138e8150dc87c9fce1341441d756a10a08738ca39b34170"
-  },
-  "ANZ:Stash": {
-    "input": "58d94ca4309a1779866f1d4b979290ec490022396d666ae5be45494ed302cef5",
-    "output_sha256": "9133979c93a423c17138e8150dc87c9fce1341441d756a10a08738ca39b34170"
-  },
-  "ANZ:sing-box": {
-    "input": "3ffd64638c86ef52ddcc806f9432c66d0be22d08d60596c5a89053a86cfa763e",
-    "output_sha256": "d5043a02376ee4daebe54d291c90c9fa590c645a09c9f737ed603cb27a6bdd4f"
-  },
   "AP News:Mihomo": {
     "input": "e1a435140e423243e792794c4b7d97e1c771b39bc94a0b4bbab25dcbdd614f9f",
     "output_sha256": "3acb235d590f3cfdd9f08c4ced787f7475e8e5c6509482c90dc948bfe0adbc49"
@@ -214,18 +190,6 @@
   "AP News:sing-box": {
     "input": "249f23522e1d7c9b8a81ff5d63afb48d9bf3107bcdd4cfc841e36f791b9b06b9",
     "output_sha256": "c9d28ec8721350734e56f1219534365696beeaf7fd2c70b2a8199714efcd97ff"
-  },
-  "AWS China:Mihomo": {
-    "input": "687f9b7bce235513716a6f4f55a3b4ebe8a1026527ea34319c70261bdcd14714",
-    "output_sha256": "589a85fb5ce78a35335bbb5a73fdb66e291216c1700b0d030ee29647d1f30cd4"
-  },
-  "AWS China:Stash": {
-    "input": "687f9b7bce235513716a6f4f55a3b4ebe8a1026527ea34319c70261bdcd14714",
-    "output_sha256": "589a85fb5ce78a35335bbb5a73fdb66e291216c1700b0d030ee29647d1f30cd4"
-  },
-  "AWS China:sing-box": {
-    "input": "457c02c3a3d8bb143d1949e027dac3b7211100a6d34443563703e4baf5fc4367",
-    "output_sha256": "dd6cdc52cd72cd88af90be6121a60785aee7900f36ce0c8f5ef9451de29ff7c0"
   },
   "Aave:Mihomo": {
     "input": "b008aad468fba272f13329989f5d13d1b3a735ffdedc97aaaf9fa338d60f2a3e",
@@ -262,18 +226,6 @@
   "Activision:sing-box": {
     "input": "90000970c987f52ab50d2589c807f91469a1fa2ddb3e011525f452608e16e819",
     "output_sha256": "8141320d0f8d63bdafef767f9eab99c8710abe202b1e992c5595ed086754be9e"
-  },
-  "Adidas China:Mihomo": {
-    "input": "041bcd9f5fe9902526caf61bcbbdf912f085a6af4073a0a78f55797406d144e2",
-    "output_sha256": "a58ad9e14a77acd7d46ccb73ae32399e4facbafda698c0fd735428d934fa54ca"
-  },
-  "Adidas China:Stash": {
-    "input": "041bcd9f5fe9902526caf61bcbbdf912f085a6af4073a0a78f55797406d144e2",
-    "output_sha256": "a58ad9e14a77acd7d46ccb73ae32399e4facbafda698c0fd735428d934fa54ca"
-  },
-  "Adidas China:sing-box": {
-    "input": "c5da730f36786d41e8b5394e5855d12ac1938a7a44122679ed48db348d6b2c5d",
-    "output_sha256": "177287999990dc20dec746f55ab3bf4bcbcbdc26cf87d281cd17d5d9331d2cc7"
   },
   "Adyen:Mihomo": {
     "input": "314b14f58fb70933e7aca77cd19dfcec241863c0b5160c3f316f2d02d3a4e989",
@@ -371,18 +323,6 @@
     "input": "9c07d2c461498b8dc4ba2823e54c5e4ae4ea7c8f162e81b494385b338aa6d623",
     "output_sha256": "6f79a9248b88fe720501d113ad60f5825d34bbbc6939eb29082e8f09caef3699"
   },
-  "Alipay Macau:Mihomo": {
-    "input": "7346b11e41027fcf4a1e0307c02bc2a339ef3b10c40dc39780c90b660fccfa0b",
-    "output_sha256": "eb3edea9e4908ba9bc09c800fa1d8871a10c17e0a17215ffdd7fbed2b4f34f21"
-  },
-  "Alipay Macau:Stash": {
-    "input": "7346b11e41027fcf4a1e0307c02bc2a339ef3b10c40dc39780c90b660fccfa0b",
-    "output_sha256": "eb3edea9e4908ba9bc09c800fa1d8871a10c17e0a17215ffdd7fbed2b4f34f21"
-  },
-  "Alipay Macau:sing-box": {
-    "input": "d87832946e98f3ada0006b08ebab12e7359d67308bcf2da0e1422a530af566e7",
-    "output_sha256": "a2f309daa520fb2e327ad26f95241f68707b6480b5b2abde159683f57ca6672a"
-  },
   "Aliyun:Mihomo": {
     "input": "51aa9cdbc65ded64c2d8956b1fcf87ddcae6af61195f5c9c79f0a9053c302739",
     "output_sha256": "c05d9100ebd3723d3e33d1e301fa580412ee930965b750dbe0745ce127bfc3e2"
@@ -467,18 +407,6 @@
     "input": "8d3b47486af47a5979fc5fa35c83c329286b6bbf69cd24f56e69cfa23fbac0f5",
     "output_sha256": "38c418a09ab9e17187a9e71a9e0fc6af060131ee5704d7d05ccd8426cc78ab09"
   },
-  "Apple China:Mihomo": {
-    "input": "61d639865adda36f24b6ac378be762be0774c30fb7ea8e42cf27e91812c98601",
-    "output_sha256": "d8ebcf01d7eaaa34cd217b768037fe04397031f94a06213b87c28d4d8acef09b"
-  },
-  "Apple China:Stash": {
-    "input": "61d639865adda36f24b6ac378be762be0774c30fb7ea8e42cf27e91812c98601",
-    "output_sha256": "d8ebcf01d7eaaa34cd217b768037fe04397031f94a06213b87c28d4d8acef09b"
-  },
-  "Apple China:sing-box": {
-    "input": "f62ab506bd77a87901e5f3d01ca6d34a91377c4b24cd6821b142215202cefdb2",
-    "output_sha256": "7c0e13ce261cc080042a3a6f87cfc8af900f2894389aa2abdfd67011bd13caea"
-  },
   "Apple News:Mihomo": {
     "input": "6db3f8de08da025c05e1a15b8a5a763b0223a0f6374bf4d2c3b76923033143e3",
     "output_sha256": "44d6a3a9635c643a01171eaf80d582277192f161731359bcded7e800b6355405"
@@ -562,30 +490,6 @@
   "Axios:sing-box": {
     "input": "36ab94d54c5b2bc0c8e9149128c1d548d810c526ce5f079bf2a780291a41a520",
     "output_sha256": "a1afc667d720781b049ea78219df8866e709bcf5b6e41443c7713574be39c2a1"
-  },
-  "BNU Macau:Mihomo": {
-    "input": "e12ec07c2dd4ce3c78891d2062e2c6b94882f263e20d3134ff982f4ad2f0b032",
-    "output_sha256": "a0b54b1b25b90ec8b5ee739ecfd0aaad6004b92a5cc1cb6de3b18575bf4f2ee1"
-  },
-  "BNU Macau:Stash": {
-    "input": "e12ec07c2dd4ce3c78891d2062e2c6b94882f263e20d3134ff982f4ad2f0b032",
-    "output_sha256": "a0b54b1b25b90ec8b5ee739ecfd0aaad6004b92a5cc1cb6de3b18575bf4f2ee1"
-  },
-  "BNU Macau:sing-box": {
-    "input": "38c601e90ca54dc729866d626ffd05e2ac63549123fcb2ab6ddc37926f5065fe",
-    "output_sha256": "d786356b38e6a90d1b94997050254e46f69f378ea40cc67b5e30f426770ac3d4"
-  },
-  "BOCHK:Mihomo": {
-    "input": "6440551e34434b9cbf1925fcb1eaa1a09031f601ccc54b9017180852f2a64615",
-    "output_sha256": "2112bf568beebaeb3cc78e164d3ad791406c4fcc55d9082e08f5a9af7af422d5"
-  },
-  "BOCHK:Stash": {
-    "input": "6440551e34434b9cbf1925fcb1eaa1a09031f601ccc54b9017180852f2a64615",
-    "output_sha256": "2112bf568beebaeb3cc78e164d3ad791406c4fcc55d9082e08f5a9af7af422d5"
-  },
-  "BOCHK:sing-box": {
-    "input": "a490cbdaa64efc0b4869ba0db7b34c413aa3fabbd1149bef5f32839820b34808",
-    "output_sha256": "9fec803eaf936cfb686f1b674f99c79d0bb661cf612dd20d149773007a59cc90"
   },
   "Baichuan:Mihomo": {
     "input": "dc30f5c7b5ec6d8f04a7adc6e2fe2b873775b59feca8dc714f3d12d18efcbc83",
@@ -706,18 +610,6 @@
   "Banks:sing-box": {
     "input": "f406130741c5e75639d7eff26603a1b216dea4385659f4a67d786ddcffd42b17",
     "output_sha256": "c718b7d4dacc6035019b074872d20cbc4724540c1e3a44876d078b836c5ba508"
-  },
-  "Barclays:Mihomo": {
-    "input": "50fef82ca62490378547f7ae99913a702fbc6a2e1943e31e210fa74b30a61486",
-    "output_sha256": "96a76c49b6647bde7c20ce68d508be5931a26d7b7c6b10ee5ea8673b8e3b383b"
-  },
-  "Barclays:Stash": {
-    "input": "50fef82ca62490378547f7ae99913a702fbc6a2e1943e31e210fa74b30a61486",
-    "output_sha256": "96a76c49b6647bde7c20ce68d508be5931a26d7b7c6b10ee5ea8673b8e3b383b"
-  },
-  "Barclays:sing-box": {
-    "input": "c1e21f6f4a34b2fd815c34aebc0a7f4365af6337dc14264d98a2d5fd9ee64ae2",
-    "output_sha256": "404210f319b823b402aa41e37ae08b30a9ebf1d8597d81c2061099941bef8464"
   },
   "Barrons:Mihomo": {
     "input": "97c8bf214a7b6a0a60ceef34c8e5eac2aa3879776ed8755026434f425d8d388c",
@@ -959,18 +851,6 @@
     "input": "3250a9fac005a24ed01f2500ecd1d53efc8ec986e048fc963325cf1a4359f424",
     "output_sha256": "371468054f4ffb926ce082a14c34b10a6cbda2993b55c90aacd87aa4f5cfc773"
   },
-  "Bunq:Mihomo": {
-    "input": "146bce084be1a861328aa965e1ff034a1be4b91748fa17bdb5130711dc3c0aeb",
-    "output_sha256": "9126299c83c0628780b85bd633fb707f6fc95f7282158644c8351e2991e84796"
-  },
-  "Bunq:Stash": {
-    "input": "146bce084be1a861328aa965e1ff034a1be4b91748fa17bdb5130711dc3c0aeb",
-    "output_sha256": "9126299c83c0628780b85bd633fb707f6fc95f7282158644c8351e2991e84796"
-  },
-  "Bunq:sing-box": {
-    "input": "ced19bfa23df963d9e952dacc319c972b5a209ac987f34ac3eccbea662599cac",
-    "output_sha256": "1062e4aa898aae5642bdd54526e324f6e6d28b7cc767739f0b5ec6bedd1af36e"
-  },
   "Business Insider:Mihomo": {
     "input": "b9afa4db81ca1742c96d87cde534a115b1041caf0892127c29387d56712ed1f6",
     "output_sha256": "319862e52406c5748086f654c35c33c3184b063b7b926dd75cadc31091c64a98"
@@ -1019,18 +899,6 @@
     "input": "fa64a5946395489c9d2b2f79d69b1f7d33c4ec197083e2236ea277e55ec9f8c3",
     "output_sha256": "015d1d9c44506238c0c8ed0d936b33fc936c754bb980a28a8c28b1db2cd78cab"
   },
-  "CCB Seoul:Mihomo": {
-    "input": "6dc03d34639c13ed275194170ef6aa5e33d653886943acd0fc983e06687638b2",
-    "output_sha256": "5cc7e71300e88c6a489e288de657e304c42bbffcf625e6770308d85fcc64fd2c"
-  },
-  "CCB Seoul:Stash": {
-    "input": "6dc03d34639c13ed275194170ef6aa5e33d653886943acd0fc983e06687638b2",
-    "output_sha256": "5cc7e71300e88c6a489e288de657e304c42bbffcf625e6770308d85fcc64fd2c"
-  },
-  "CCB Seoul:sing-box": {
-    "input": "4efb2367fec1241ef0ad2ce3c8fefee19327e25c5d9cb45fb10e5e3f53cb088c",
-    "output_sha256": "f265ee695a88213eb6439c97795463fb0a431ca0559bca235aa7b8965e289a45"
-  },
   "CD Projekt:Mihomo": {
     "input": "a6fae34b99e5a2e22c3cd4ecc0e5720e8cc2a9687178952576d56165bd281eb4",
     "output_sha256": "14da123086e50d8c68ae3e2507dffe6f7b1c820746eab24b3c66c0cd87335e5f"
@@ -1042,18 +910,6 @@
   "CD Projekt:sing-box": {
     "input": "fcdcbe0c330b6016adaa415b94092b20aa5e4db487b534a88378b44bc2d03a38",
     "output_sha256": "50b86393baeaefdb295b37a71fadc7de97eced80cbf07bd892c5454c29d18bd4"
-  },
-  "CIBC:Mihomo": {
-    "input": "af1db8cbfa8cce6aa7ad6fbb828a68055292bdd6bed72a9628d012fe2132647e",
-    "output_sha256": "34b776c4141adaaa7cd22b397f1cd9c860ea0b52d56aca0b03cbd8746717f508"
-  },
-  "CIBC:Stash": {
-    "input": "af1db8cbfa8cce6aa7ad6fbb828a68055292bdd6bed72a9628d012fe2132647e",
-    "output_sha256": "34b776c4141adaaa7cd22b397f1cd9c860ea0b52d56aca0b03cbd8746717f508"
-  },
-  "CIBC:sing-box": {
-    "input": "b556566f279bfe776fe9290ede199145680e25a270d6ddaa6b5f256aabdeea24",
-    "output_sha256": "36d6e9cc4a596d5c3ef414d700b94b83044905c7c03f7b3b0654f8ced0b29ebe"
   },
   "CITIC Bank:Mihomo": {
     "input": "28afc72cb66b9690eb7ff543fadba77c478c43566ab9c7e8ae140788c317e15d",
@@ -1091,18 +947,6 @@
     "input": "defd2ff5a4686bac29dd87d1596ee79f1aaccd1a1e1d114d5449bc3f15f4d503",
     "output_sha256": "f0f5328208a20159fc45f4d163314d0a426cd9b84e4e66777dd0bedecc174286"
   },
-  "CNA Taiwan:Mihomo": {
-    "input": "a55bc07b9a2580b20086d24be70225d6d73d51cd5031fd2b986f4c0c68e0614c",
-    "output_sha256": "6d050a154066986942dd0db1139ba92d2d2f1cb8c3eec9d6ffefb69c9529d23f"
-  },
-  "CNA Taiwan:Stash": {
-    "input": "a55bc07b9a2580b20086d24be70225d6d73d51cd5031fd2b986f4c0c68e0614c",
-    "output_sha256": "6d050a154066986942dd0db1139ba92d2d2f1cb8c3eec9d6ffefb69c9529d23f"
-  },
-  "CNA Taiwan:sing-box": {
-    "input": "02c531805f3520d38c8bad7d01a0faaa6ddce90d85405eb0806444b0fe7e8062",
-    "output_sha256": "e597d927d3b16a52a1b16878444e84ce7cf7d6e5cb63f81491ab517397179f7e"
-  },
   "CNBC:Mihomo": {
     "input": "143311c360c7cac98e20272646f250e65e65807fb46b4d206d800b648ee62067",
     "output_sha256": "2dd1fdb224b6442509200f3ec3ee8d285353e1356dac3dd903d8de0a3519717e"
@@ -1127,18 +971,6 @@
     "input": "d82194f899ee2aebfd0caf9db3fba54743843633a8e1ca7dd644c13c2b4969e3",
     "output_sha256": "dc3b2ad2f8f4f3f0ed7c2f17c61138ebc93254fa96185553b96a87de6dc86121"
   },
-  "Canon China:Mihomo": {
-    "input": "2fb0e03199f52c47f2620f01a99ed9666a42203bd3ff0dce723d3f0ec523b640",
-    "output_sha256": "b2647336459a2cd9590499850b00f0e135b9bbda902a47722c266a6916c5f4ce"
-  },
-  "Canon China:Stash": {
-    "input": "2fb0e03199f52c47f2620f01a99ed9666a42203bd3ff0dce723d3f0ec523b640",
-    "output_sha256": "b2647336459a2cd9590499850b00f0e135b9bbda902a47722c266a6916c5f4ce"
-  },
-  "Canon China:sing-box": {
-    "input": "f6cafc29fa0bd4202eb9371a4f1474f47206177af73ec1897429fa92a4771d06",
-    "output_sha256": "fe42f7c0b98db96ed23cd99d15d79bb35c8ed7e2d81caf46605725b708ae0751"
-  },
   "Capcom:Mihomo": {
     "input": "a0b7d3d77865a780356ceae69e5d7e1c42360ee804948cd4f0a1fe0b07e3c526",
     "output_sha256": "e4a11973522a10683a02c00b6e8cdcc33aacce581be718a89a7cf6ca42f1553e"
@@ -1150,18 +982,6 @@
   "Capcom:sing-box": {
     "input": "54b9f78368353d5c47ef5b84bdcd0cfacbf1d10b7e40256de1a691d05937f07f",
     "output_sha256": "3d78c714a58fa24bea6193583b1c6a9bcb1da8b04c8d2c1368d5d15abeb72e57"
-  },
-  "Capital One:Mihomo": {
-    "input": "5b94b6c7c34286de6f9d2508066acc5c255fb42ac780c652c72ffa8836d06997",
-    "output_sha256": "a51b63b33d16d8b8bc05326b0414085c699f4e3a91a1dece68867bb59aabacbc"
-  },
-  "Capital One:Stash": {
-    "input": "5b94b6c7c34286de6f9d2508066acc5c255fb42ac780c652c72ffa8836d06997",
-    "output_sha256": "a51b63b33d16d8b8bc05326b0414085c699f4e3a91a1dece68867bb59aabacbc"
-  },
-  "Capital One:sing-box": {
-    "input": "57cb9350ec2ad2b667dcfe70bfe65452fcbe105970a261033294fb8ea69b35ec",
-    "output_sha256": "cb50e9271b078993a409167e7c588ebafac6644e32463beb05afc7518b751cb9"
   },
   "Castbox:Mihomo": {
     "input": "1959739e0f424ae100d0b6a2a5a2d3f685360aff4bb3ff9e171955334ec3d036",
@@ -1343,18 +1163,6 @@
     "input": "1fa900f9fb6a8e4efdc7a97d2527323a19e91d7f9928dcd8cadf821cf2a49be6",
     "output_sha256": "508f3072f0eac6528e5cf1fbe308def38c95f30630f4c9a3d22608adeb31da32"
   },
-  "Citibank China:Mihomo": {
-    "input": "ae456e494986ae52ff1d5fc96fb8f14abb43af1cc5034c42d427d0d22c313f40",
-    "output_sha256": "b3968a6f1130b100af574779f952aad40314b0cef8397b6e3f848719d8094301"
-  },
-  "Citibank China:Stash": {
-    "input": "ae456e494986ae52ff1d5fc96fb8f14abb43af1cc5034c42d427d0d22c313f40",
-    "output_sha256": "b3968a6f1130b100af574779f952aad40314b0cef8397b6e3f848719d8094301"
-  },
-  "Citibank China:sing-box": {
-    "input": "b5af7ad513f66cb2ea9ce282cb1d49c4aa8b117890e0c1f12f2808992dc1fcfe",
-    "output_sha256": "4da86ab971af9f0b21cb5f03c33dc008f11deb5a82e42c83e34e83219b0b1f8f"
-  },
   "Citibank US:Mihomo": {
     "input": "ce64ad2c42b12d5465bc81b258aa6ebcac86bca3dd9f8210ff785ee45075aa04",
     "output_sha256": "6d3f0f543396a16bc6a51504af3797f422e678655c753da557a9cc2cbb17df4f"
@@ -1379,18 +1187,6 @@
     "input": "c6acc8f5d6df5087d018b69bd30b432d220b45f8b0bab375a92229cd16092901",
     "output_sha256": "ab0d2a1a85e77db2808a27d722e9559a8a717658d065ff94a2132664191a574c"
   },
-  "ClawHub China:Mihomo": {
-    "input": "782644c01b470c27f6c7e2dc5750f66d7c56398f15e58dd4cd18101e368e5f1a",
-    "output_sha256": "073a8540708fe56300f2723410bdb3b46bc4427e4f42a994fc73cfc5b988cb80"
-  },
-  "ClawHub China:Stash": {
-    "input": "782644c01b470c27f6c7e2dc5750f66d7c56398f15e58dd4cd18101e368e5f1a",
-    "output_sha256": "073a8540708fe56300f2723410bdb3b46bc4427e4f42a994fc73cfc5b988cb80"
-  },
-  "ClawHub China:sing-box": {
-    "input": "bc8df0bafe693563b6274a7804c86462b1d1a13df14818be4ed3ed8f1b7b3c81",
-    "output_sha256": "63d31dda7e3ad33f1354fb94293c39f4abd800a95c770e0990d993a1eae14229"
-  },
   "Cloudflare AI Gateway:Mihomo": {
     "input": "2d968cef39a3ad8f5df0bee68475596d72af820425461d9a3713dbe9199b8ee9",
     "output_sha256": "f8db187104dadcbdf4168a17b5db436945328fb9f7909039e7970ca8b1a47a85"
@@ -1402,18 +1198,6 @@
   "Cloudflare AI Gateway:sing-box": {
     "input": "386854f50c2dec31501ca621eda53b0c0669f1e202fb085a9f6d592c344911b2",
     "output_sha256": "9fb1a9e4565eeddabb8b77acce010d81ce2b8b8ea8d926c987be8d96dd470ac0"
-  },
-  "Cloudflare China:Mihomo": {
-    "input": "9e0a518168c779c08705aa70dad681c9981156f55fe8d4af6897cb0943cfb353",
-    "output_sha256": "17e2e4de52fb4159743cbfdbb11272ac33a1b688ed85919234d6288c04124c65"
-  },
-  "Cloudflare China:Stash": {
-    "input": "9e0a518168c779c08705aa70dad681c9981156f55fe8d4af6897cb0943cfb353",
-    "output_sha256": "17e2e4de52fb4159743cbfdbb11272ac33a1b688ed85919234d6288c04124c65"
-  },
-  "Cloudflare China:sing-box": {
-    "input": "15659a408c9d5d2380f5761049d1ceb58b6d9c16b39021b9ed6dfaa599c2b67a",
-    "output_sha256": "539ed95b6a9e111b540bf6a61937269596fd7c5cb8590532e45d7b4cd2040394"
   },
   "Clubhouse:Mihomo": {
     "input": "888ca01df51b08367d6ef951d061d4753d84f9554e171d73d6e132275197844c",
@@ -1474,18 +1258,6 @@
   "CoinMarketCap:sing-box": {
     "input": "03b6ad4745efa9412d8b5eb83b4b7e90ebb06fa29b0542e81a0eae9ceecef379",
     "output_sha256": "3f82d2a6a4f2462681a14b265f58903125897cfc50a25ba9378ad33686f6a9c5"
-  },
-  "Commonwealth Bank:Mihomo": {
-    "input": "621adc854dd2d17b8bd3785dd5ab91892b1f8bc6857a183dce1556c357bf4b91",
-    "output_sha256": "bffc22c3d1777a5e9eb69446dfae4be167c93666200bea689266230fab61a030"
-  },
-  "Commonwealth Bank:Stash": {
-    "input": "621adc854dd2d17b8bd3785dd5ab91892b1f8bc6857a183dce1556c357bf4b91",
-    "output_sha256": "bffc22c3d1777a5e9eb69446dfae4be167c93666200bea689266230fab61a030"
-  },
-  "Commonwealth Bank:sing-box": {
-    "input": "b9e45a56103f56e3052816628ca903b537ee89bc39029f620d7e6a4f932f0d7a",
-    "output_sha256": "26e0cb576528766efac8e06d1836703cd245854ffcb52da6b361cc3261e6042d"
   },
   "Compound:Mihomo": {
     "input": "61ba824e19a2efb50ccbbd4cc1676b3bf4f5228c9d902f2e62849df67e5efda0",
@@ -1715,18 +1487,6 @@
     "input": "c731bd6e5aa967bde6b75f3158cc51d9857621ddcdddfe876f27cc32e9e22740",
     "output_sha256": "0b976f6e0a23015524fd658e49d158022f2ce23fd960243ca2f1e9b36a030648"
   },
-  "Dell China:Mihomo": {
-    "input": "6b83e9bd41cfdf158e8c9e0019b600f7dca4aa9fab1f19b92e86769bbf65dc82",
-    "output_sha256": "5b1162bbf93fc4f663cc170c29cc695f823d0d7673a97e047e4122d463a873ca"
-  },
-  "Dell China:Stash": {
-    "input": "6b83e9bd41cfdf158e8c9e0019b600f7dca4aa9fab1f19b92e86769bbf65dc82",
-    "output_sha256": "5b1162bbf93fc4f663cc170c29cc695f823d0d7673a97e047e4122d463a873ca"
-  },
-  "Dell China:sing-box": {
-    "input": "057eb14e9fb6d7add4459eb6fbc584aee290af6643ff753a34d51b1a33f41fd3",
-    "output_sha256": "c22e3627f5a60b08d2fb4443ae8a7956e31cdba29a57501c9e2468c3435d2bfc"
-  },
   "Der Spiegel:Mihomo": {
     "input": "434d2a217dc059d52b2469b2efb5dfe31a693b3c62434f4e9e3061509fe79f20",
     "output_sha256": "6a2635f11021393a47429fc65e919e253d90d23571a09ad12feeb2664b93db0f"
@@ -1847,18 +1607,6 @@
     "input": "3b6b4b43964f93dcb237572bda8027e3312e64c74c2a46937f16d2772cce511b",
     "output_sha256": "5e12bb1a82b7ed13c5d9e11460bacdca507e4b51c9c830cfcf8c24a9a7506098"
   },
-  "Disney China:Mihomo": {
-    "input": "a682b11f46046ac62c8706ec4ef50679dc7a61c2b19c945b40cb0e1a61bf1f00",
-    "output_sha256": "e85573945ba502b435c6266b33c4876e02fc308b4df1f6a5814e8a318f3e30b8"
-  },
-  "Disney China:Stash": {
-    "input": "a682b11f46046ac62c8706ec4ef50679dc7a61c2b19c945b40cb0e1a61bf1f00",
-    "output_sha256": "e85573945ba502b435c6266b33c4876e02fc308b4df1f6a5814e8a318f3e30b8"
-  },
-  "Disney China:sing-box": {
-    "input": "6e343b90f91b503327ccac01826a0ad8b81373761ed3175e0b0173c82ecdedeb",
-    "output_sha256": "9af718108241e58176a58ac46a0c30a47b42b64b67e13dcfddaab49b4b754661"
-  },
   "Disney Plus:Mihomo": {
     "input": "2265fe2fbd7b6dfaf855065943b2682c0e860bfc2f3c3f018c17a102251762d0",
     "output_sha256": "6df90f95f245dc9a847df66d95a708502075a4ffa01084402db43261f10a2026"
@@ -1954,18 +1702,6 @@
   "ENS:sing-box": {
     "input": "a5c6571eac09357d7f7a14ad9149427e8d610e64c05cffa4db1d51f1cdb415dc",
     "output_sha256": "86e91806c7491fe8e6c3bb001395f816453da29c8b04f16ea356e653f5652786"
-  },
-  "EQ Bank:Mihomo": {
-    "input": "930401e855095e17ab2a7078c57b6b91ffa1c47a2d6c02ab6f0c37bed0cbb8fc",
-    "output_sha256": "e7ec0be554b02e0e15be91e97e20cc3d5141f3212de0460816c27e98dd1b0f3e"
-  },
-  "EQ Bank:Stash": {
-    "input": "930401e855095e17ab2a7078c57b6b91ffa1c47a2d6c02ab6f0c37bed0cbb8fc",
-    "output_sha256": "e7ec0be554b02e0e15be91e97e20cc3d5141f3212de0460816c27e98dd1b0f3e"
-  },
-  "EQ Bank:sing-box": {
-    "input": "4cd7de3991eb61a87decc07b676b07b1ee4951403b2debe98842d4f403edc3dc",
-    "output_sha256": "14f5a291f0ecfd491e917451e9273e3e1140fec792fa8d5d4e4b3f5c0a4d28d1"
   },
   "Easy Anti-Cheat:Mihomo": {
     "input": "b23caba68898001c2d45de4d44a06d71e1c7c5aae29f3ceaed3fc9599f529c1c",
@@ -2219,18 +1955,6 @@
     "input": "727325bf460756124e81f646419159091dd2beec91d732ba2cbf41aed6afc1f6",
     "output_sha256": "78d8ce8772b5935b6bce3355b57c500773a843a6e307f3f5d5093bd049b2dc48"
   },
-  "Fusion Bank:Mihomo": {
-    "input": "68ebdc1863cd32d90d093aab5a80bde11c986539c17ba158ee58e12c300d46f4",
-    "output_sha256": "6cd3f111e64a0356346bbc5f1b712cec89f226aeccc1d583b6e4d5cd1ddb4720"
-  },
-  "Fusion Bank:Stash": {
-    "input": "68ebdc1863cd32d90d093aab5a80bde11c986539c17ba158ee58e12c300d46f4",
-    "output_sha256": "6cd3f111e64a0356346bbc5f1b712cec89f226aeccc1d583b6e4d5cd1ddb4720"
-  },
-  "Fusion Bank:sing-box": {
-    "input": "104bd9a4e4a48af46b4fa5496bce1ceb8a41c82a521ad6bc4b5b36f12089e5a3",
-    "output_sha256": "9df2a1e660598aeaa9157330d3eb1ea459d6ce8ec689430960a0a2540e1e943b"
-  },
   "GMX:Mihomo": {
     "input": "9a6b60bc2cf8ddf04a51ecc351448fad04cec97c476bb5e488d3f0f00843b8fd",
     "output_sha256": "336d6b762afa3d75c6db252fe376c29236515b1f27a16ce5b7e24b452faafe1d"
@@ -2266,18 +1990,6 @@
   "GRYPHLINE:sing-box": {
     "input": "deae0a62d407380e80c5583af8dc2674792f73b2e24ae37593cc9c67c5d25567",
     "output_sha256": "3ca8550a642198cc3cb257bac6438742628e9ad5092cbdf36ef871e568ba02aa"
-  },
-  "GXS Bank:Mihomo": {
-    "input": "ea1fec695d18636c7d31868bd2f0d7cbc08ae7286bf3165176f7aa941f7085ca",
-    "output_sha256": "be72750f1e14951f54523334cd54e3b8005d360b4eb0d32a69c4f5b4c61da5b8"
-  },
-  "GXS Bank:Stash": {
-    "input": "ea1fec695d18636c7d31868bd2f0d7cbc08ae7286bf3165176f7aa941f7085ca",
-    "output_sha256": "be72750f1e14951f54523334cd54e3b8005d360b4eb0d32a69c4f5b4c61da5b8"
-  },
-  "GXS Bank:sing-box": {
-    "input": "7bad35c1aacc6ce3552c63b5be6d6f69ebf4de854e2320b7842b53bbc543eac5",
-    "output_sha256": "80bf95215f4b60b89e2dc4f0ffd04b19a5383110bee8c2f2f208119384b1f56a"
   },
   "Gaijin:Mihomo": {
     "input": "c05fddfd8b1c3b834bc2ac89828372ef48d38665e0c117e8809f1a0b6dabbc75",
@@ -2423,30 +2135,6 @@
     "input": "489e61b77c1db8d8557c53b85298402678691b9a0b9ec1e3accf79d53771f6ff",
     "output_sha256": "7c6d1fe8247006bcee6aca1e886692d2c3cf737c76c48514883bcd433db27757"
   },
-  "HP China:Mihomo": {
-    "input": "1df1ecd06feb77b5227991adf4089cf86df4c26916bab57c44e377e3753a5f7f",
-    "output_sha256": "6db1088424293e73805d5afe50f769687bf37c929bdb51fc50f854f85a801fae"
-  },
-  "HP China:Stash": {
-    "input": "1df1ecd06feb77b5227991adf4089cf86df4c26916bab57c44e377e3753a5f7f",
-    "output_sha256": "6db1088424293e73805d5afe50f769687bf37c929bdb51fc50f854f85a801fae"
-  },
-  "HP China:sing-box": {
-    "input": "72a9c5cdc8cab603a6693dc43b557867334b16349141693cfac7d35db0754dad",
-    "output_sha256": "91fc91281dd7d8c453db6870ce8ede65a3528ef02eab2dbd66c15eac5faad1c3"
-  },
-  "HSBC China:Mihomo": {
-    "input": "45f6743104c49eb6d7b7f626704828d8c9315a74e1bb614888eef69fc80438fa",
-    "output_sha256": "00159aa6f98974e2fa324d356af5ce7087a77081dff546ebafaf3273b0978b52"
-  },
-  "HSBC China:Stash": {
-    "input": "45f6743104c49eb6d7b7f626704828d8c9315a74e1bb614888eef69fc80438fa",
-    "output_sha256": "00159aa6f98974e2fa324d356af5ce7087a77081dff546ebafaf3273b0978b52"
-  },
-  "HSBC China:sing-box": {
-    "input": "59996e2ad4dd15009572ca29520f507d26affbdb231024ca195d1a782cb98693",
-    "output_sha256": "ef2c721e883b374aa606463a83ffded9cefa02b88a5ec7bbf3986b559b61c78d"
-  },
   "HSBC HK:Mihomo": {
     "input": "dcb48fedb69dc78bd0055a4a871c3a1a23c8fcbfb23c12b083e451f1e84057e6",
     "output_sha256": "b6dbd904d8aa20e8500c2c1850ff4d3aab489cd6f20e3b2e67c86c4432a5355f"
@@ -2458,18 +2146,6 @@
   "HSBC HK:sing-box": {
     "input": "06ad1d0ed586dbf96969821f34a9393d7b0f4e445f44c63658bf425a80dd996e",
     "output_sha256": "6c8a66176f984dade33f9e02b736acfe86ef35c45a38b45f6c5c7cf215caa435"
-  },
-  "HSBC UK:Mihomo": {
-    "input": "d290a2c71579c9692962602496e5d921d1b0d0517e878b4b681e2edadc4feda3",
-    "output_sha256": "df2f11fb722a2285411e516e3009a037838d7f46f2735b122553588ba6313fe9"
-  },
-  "HSBC UK:Stash": {
-    "input": "d290a2c71579c9692962602496e5d921d1b0d0517e878b4b681e2edadc4feda3",
-    "output_sha256": "df2f11fb722a2285411e516e3009a037838d7f46f2735b122553588ba6313fe9"
-  },
-  "HSBC UK:sing-box": {
-    "input": "32bebbc88ce842026b4bc6b11e851b95fa5fa6f1fb12fd96e19256f9307b2ba8",
-    "output_sha256": "9f9664e51b0b3b70940d13a9d4721f646d105e2b6373aa28a46c770ea3b9856a"
   },
   "HTX:Mihomo": {
     "input": "d0a28ef9eafa255689164ca57b1a03ccbfa15fc763b6ee12ad27c1ef5a842257",
@@ -2506,18 +2182,6 @@
   "Hami Video:sing-box": {
     "input": "4af4fa0b808b9e4de0c81be38ba09ee0fa7f2fcb4d5ae23a3d1330702efecc43",
     "output_sha256": "3ea1f34487ea30407b04c6c354a899ca8a6d58f51dde260ff882baa87aa47dc0"
-  },
-  "Hang Seng:Mihomo": {
-    "input": "e4e9091d363075bbbedd068a49c7f1d1abb55ad383b6f1d92fa85bea3e50a82b",
-    "output_sha256": "ba0af41dee15f3fb2f65511a9c8a92f2e6b62c4908bf44385abd9a51f7ea2a44"
-  },
-  "Hang Seng:Stash": {
-    "input": "e4e9091d363075bbbedd068a49c7f1d1abb55ad383b6f1d92fa85bea3e50a82b",
-    "output_sha256": "ba0af41dee15f3fb2f65511a9c8a92f2e6b62c4908bf44385abd9a51f7ea2a44"
-  },
-  "Hang Seng:sing-box": {
-    "input": "b31c8a4297be24f33c27cc51d3d36eea55e6dc03ff602c6b16aa41113c05a865",
-    "output_sha256": "2c896e8fdad45f293dd08c661a7c37e22a4b357ac966591a737f12e877a6ca8c"
   },
   "Happy Horse:Mihomo": {
     "input": "d5a5a2764e2bf54f688bf8bf200a8bb534d72b4057740266396108bea3b1d22b",
@@ -2711,18 +2375,6 @@
     "input": "b291589896206839b1846fc320016eda3097d9e48cacfc24cc2fe4135982584b",
     "output_sha256": "162db88287f6c8228d0f278ab8102e13aa4661e2a64e5c3f96dde10c82dd712b"
   },
-  "IKEA China:Mihomo": {
-    "input": "83db24e884607a0a2068b56a4cc0c9d6a160cb7f61b7885d1c49a12d9470a3c0",
-    "output_sha256": "dd502ab142789eb7d449c8b97099d202d7e67d06ab52aa0dbd7441f5dcbb8278"
-  },
-  "IKEA China:Stash": {
-    "input": "83db24e884607a0a2068b56a4cc0c9d6a160cb7f61b7885d1c49a12d9470a3c0",
-    "output_sha256": "dd502ab142789eb7d449c8b97099d202d7e67d06ab52aa0dbd7441f5dcbb8278"
-  },
-  "IKEA China:sing-box": {
-    "input": "2492bdd5937fec852905962fd5491d235a7a03d0d69fa95a2a62ee154c9f6229",
-    "output_sha256": "c2c85a4bc2438319c999cc0dbeda975a2fcddc58f75eba11b4103758668de032"
-  },
   "Ideogram:Mihomo": {
     "input": "8446794cd66ad6195af103b6f97e96d97d7c6e7544386e2584889a1a4535b9de",
     "output_sha256": "c8a29c516374882aa43d9f82d91e13a0204ad5c602e51012eab4becbc47c90e8"
@@ -2783,18 +2435,6 @@
     "input": "bed31dfefff9788fd0f6c47bb961b420a106ffbf8a43300a085caf1e0b748c06",
     "output_sha256": "87310602a221c75cff06f74d3753b5dbd5fa78ac5048d27a6e3014f4a737ed15"
   },
-  "Intel China:Mihomo": {
-    "input": "24599080bba4f8ea65539fcc97d32d1e6aa2f2ee5feecd32594e77c9b9b2f480",
-    "output_sha256": "e0420b5043cc03357c5ab2d0b5b434f8fcdf18b47a69e4e4c7bc03b539315939"
-  },
-  "Intel China:Stash": {
-    "input": "24599080bba4f8ea65539fcc97d32d1e6aa2f2ee5feecd32594e77c9b9b2f480",
-    "output_sha256": "e0420b5043cc03357c5ab2d0b5b434f8fcdf18b47a69e4e4c7bc03b539315939"
-  },
-  "Intel China:sing-box": {
-    "input": "157c3b0c962f9fdedbd737516f0f2825bbc1c783b78dc82a142798867de15395",
-    "output_sha256": "8311606d551bd667c319cb19d11fc5b4c91667d73a74979795b5abc57f26d334"
-  },
   "Itch IO:Mihomo": {
     "input": "21e4d01b730b2d2cc445944a7dc0e500c00c1d76cd11792582a95e5adf758e02",
     "output_sha256": "284430e4dc7298dc0738dbd226a8fca46bf3fa34195828d721938704b2820f58"
@@ -2830,18 +2470,6 @@
   "JOOX:sing-box": {
     "input": "9a7eb843536dcd8bed624bde6ce286837b2da1581747a3490b563e962ef92158",
     "output_sha256": "d71c45763011c6ec0f719ba006e7481a431bc8a6b4c3787ec2ef986f1d5fb03f"
-  },
-  "JPMorgan Chase:Mihomo": {
-    "input": "313e708449f67451ac07b75736d3dacd1163013da7cfd2f05af93bfe6f98a4c2",
-    "output_sha256": "19a24eb95717d3fde9c139b59374095bd8bcf3507ec9c3b2e5a6ebc5be822c19"
-  },
-  "JPMorgan Chase:Stash": {
-    "input": "313e708449f67451ac07b75736d3dacd1163013da7cfd2f05af93bfe6f98a4c2",
-    "output_sha256": "19a24eb95717d3fde9c139b59374095bd8bcf3507ec9c3b2e5a6ebc5be822c19"
-  },
-  "JPMorgan Chase:sing-box": {
-    "input": "a2dfb10027c612404a770d3b808b11c5455852353728eb22416d6f7fe566e82d",
-    "output_sha256": "0cedc9904f47fe0f97a533cba0e9b2d4fb982ce569308ab0f7fbc4d00f490078"
   },
   "Japan Times:Mihomo": {
     "input": "6f719771d5549447ba5641ac515e5fe113e0fd654d5f7fdb4e40b8a50c40be23",
@@ -2890,18 +2518,6 @@
   "Jupiter Crypto:sing-box": {
     "input": "bac8a1ac23051bb3998969398ce1e55081c9ca80bdb211e3ee063e298c949f31",
     "output_sha256": "1b6056d9258ffd8c47731ae7714ee3d76065f30aa6b105626dd39fbfa5c7ef05"
-  },
-  "KB Bank Korea:Mihomo": {
-    "input": "672f886adf509bc4d9554e599eff19533562c62bd395ade51b305bf1737211f9",
-    "output_sha256": "f6202112eab1a55cabfd696b88bfa9921dba2674f914e29466ac2fcab510c08c"
-  },
-  "KB Bank Korea:Stash": {
-    "input": "672f886adf509bc4d9554e599eff19533562c62bd395ade51b305bf1737211f9",
-    "output_sha256": "f6202112eab1a55cabfd696b88bfa9921dba2674f914e29466ac2fcab510c08c"
-  },
-  "KB Bank Korea:sing-box": {
-    "input": "a39b5fa4d717c6b009673402deb9dabef0b2b3db6ee3e9db60d18eaa461108c6",
-    "output_sha256": "34b19efda53f526e6b4a457bd2bdb6404b098594a0bc440dda2df3e26aa9dd7c"
   },
   "KKBOX:Mihomo": {
     "input": "7b07fd85bd0a7e5574c51ae3ee80e30075e71a2ed2d7c0b131ce1892b0d658fc",
@@ -3311,18 +2927,6 @@
     "input": "aa4d41f2c651dfb9fa9bf7836583a2fead0face7b081f16d1983f2327ef0b04d",
     "output_sha256": "6f5454ae54a9e2dbf4866595bf55389111002a3b559a155c9ad7fa2a174206d2"
   },
-  "Livi Bank:Mihomo": {
-    "input": "d1f3a0570a14340fc66ff513c8dd3b8a5386da9925ffab7e7e029f32d3c17821",
-    "output_sha256": "69b286803f4326a2e5e31b33018fe523d5a4664409f51a8352b2a9325132fe5a"
-  },
-  "Livi Bank:Stash": {
-    "input": "d1f3a0570a14340fc66ff513c8dd3b8a5386da9925ffab7e7e029f32d3c17821",
-    "output_sha256": "69b286803f4326a2e5e31b33018fe523d5a4664409f51a8352b2a9325132fe5a"
-  },
-  "Livi Bank:sing-box": {
-    "input": "4ad11cc8b710d349f46d07936801c73000087f513efe500d9f7200caf47fded3",
-    "output_sha256": "8be1077a408d9b206a0582a9285981fccee0caecae6d10c96e1aad983923c9ab"
-  },
   "Lowiro:Mihomo": {
     "input": "340bafd886229ac401e1ee97f7c52b8b6037f466ba188a7e9c0e24287100f413",
     "output_sha256": "ffbc8cb941bff806ca6907616e176f442a25ad22d0bc5319dc99fb33294b7690"
@@ -3382,18 +2986,6 @@
   "MUBI:sing-box": {
     "input": "4a3052f231fdb49d67334a1c80b6e35a60fdbd5c901dc604dc71ba3318853092",
     "output_sha256": "001e43cf5400b9ae9385ba193b4a44dfcd9fe30ce6b600f17adb3f026248f83e"
-  },
-  "MUFG Japan:Mihomo": {
-    "input": "ecbde17fb57f68042e410959345a8b5e6eeee6030604f2360a8b4e58cd649b3f",
-    "output_sha256": "4de33d826b96bddf5831cf73f46bb23ae99733754820360d04cd1e89bcfde2ea"
-  },
-  "MUFG Japan:Stash": {
-    "input": "ecbde17fb57f68042e410959345a8b5e6eeee6030604f2360a8b4e58cd649b3f",
-    "output_sha256": "4de33d826b96bddf5831cf73f46bb23ae99733754820360d04cd1e89bcfde2ea"
-  },
-  "MUFG Japan:sing-box": {
-    "input": "4b08f61e0a3149564c539ecf348aea7d70257b198d6cc49ccbd5f0def024d0af",
-    "output_sha256": "4af4b1decb1bd2a2c96c81d3ff2478ea0358476184b1c28547061dac65b4db1e"
   },
   "Mainichi Shimbun:Mihomo": {
     "input": "472fc431f178122595b0988ba61b97bf8524fbb27c76cf2375b450647b7d353a",
@@ -3455,18 +3047,6 @@
     "input": "9ba6e17df1561ee6aed84b88bf0c8a71bd2aa8297977e33a88e93429ae3a140a",
     "output_sha256": "1b03767f243999e96b28f916eb98692c8a6c126aed4a656a755721566f971f1f"
   },
-  "Mastercard China:Mihomo": {
-    "input": "305e800997bff69fb147742a98191b9f2f74420fcfd2d326eee73282d8668b09",
-    "output_sha256": "ac2a8f3dc264ebb1df6d62b8b4672d2aaf9a4015f619ebc8fd54d2b704a168cf"
-  },
-  "Mastercard China:Stash": {
-    "input": "305e800997bff69fb147742a98191b9f2f74420fcfd2d326eee73282d8668b09",
-    "output_sha256": "ac2a8f3dc264ebb1df6d62b8b4672d2aaf9a4015f619ebc8fd54d2b704a168cf"
-  },
-  "Mastercard China:sing-box": {
-    "input": "451ae6c2086f4314c275755d27de2f1e9d6edfc21225e4a5239792ba3b4688bc",
-    "output_sha256": "4cc8ca9b3b76c310a5451344992843974ed8b54f720074ca14b5df3c4eae2205"
-  },
   "Mastodon:Mihomo": {
     "input": "68f23372acc64280a63f0619374a2fecc1cc6a432857e3ce77a2e9ee88b4f758",
     "output_sha256": "6c3ef555f443516f3e511e8cc399ba72f235956eb2f63e4747f24b98636ce52f"
@@ -3502,18 +3082,6 @@
   "Max HBO:sing-box": {
     "input": "eec0cabc685ee7485511e1b8c14a7c8336e66a8056ed84714750070d5257b84d",
     "output_sha256": "2c6cb7714a31a70f55b8ae91b0191cb0ce74ea4d418d57e247bd519ba8daa627"
-  },
-  "McDonalds China:Mihomo": {
-    "input": "9d19a0a801b10d76f6f488dc814244e946876e1d1fba5125d3f12d2f9e8edcf8",
-    "output_sha256": "70267d2997566f6cdade5eb99c7b4e732c24f87c2f0fa136ede3db63026faa4b"
-  },
-  "McDonalds China:Stash": {
-    "input": "9d19a0a801b10d76f6f488dc814244e946876e1d1fba5125d3f12d2f9e8edcf8",
-    "output_sha256": "70267d2997566f6cdade5eb99c7b4e732c24f87c2f0fa136ede3db63026faa4b"
-  },
-  "McDonalds China:sing-box": {
-    "input": "20cd511e6a54fad4f7552a3e51b2d6a6090049884147cef6fc8b661986bfb158",
-    "output_sha256": "b7581f6a61cd7f16a63b82bd36038c49ac34a272f590e72113ac50ef6c576dda"
   },
   "Media Intl:Mihomo": {
     "input": "c7c7a9dc7db0476f2ec1fb03096cc7377f09bbaf8f5accce4956fb5476707041",
@@ -3623,18 +3191,6 @@
     "input": "ec76c548e7d334a9b61918ba0659ece10b0e3200d8d0dedd1f63fe7fd8b6d2e0",
     "output_sha256": "1af97dfc710557995d58eb4ce77cf258b7c57e339d23b52aeca38dcaf4aa21bb"
   },
-  "Microsoft China:Mihomo": {
-    "input": "5e462b3e1e83e651c7a94b0dd0233f2dedbb6fc29f4cabcc96678242e920b47f",
-    "output_sha256": "7965c8ebcd40fe1bac97d854c95cfb10dda9e39849d95ddd8e12e23b6518e20d"
-  },
-  "Microsoft China:Stash": {
-    "input": "5e462b3e1e83e651c7a94b0dd0233f2dedbb6fc29f4cabcc96678242e920b47f",
-    "output_sha256": "7965c8ebcd40fe1bac97d854c95cfb10dda9e39849d95ddd8e12e23b6518e20d"
-  },
-  "Microsoft China:sing-box": {
-    "input": "89be83d487319cb8f3e176ea5641f5b68a72c931b599616a21e986fe11ad6d06",
-    "output_sha256": "3f779e5d152f73b093cd95e42d9c83f08a70edb50a6210e3a0a2e5beabce21db"
-  },
   "Microsoft Copilot:Mihomo": {
     "input": "a3720118053db95f270a2cdd188e5ef3a4958618235c085942ae894e0140314e",
     "output_sha256": "922cedcf2959755439659b4c01d9c38aeb72613ba00bdca2c6487c5bddf1e0bf"
@@ -3719,18 +3275,6 @@
     "input": "928a184f59dd62dbe246f019993f710b6ed3201a66f3df3ecb6c3b1f87699b87",
     "output_sha256": "5283a5a2d7fd01e07ec000e69ddba63020a83fdd9bac88c865d5694191b75598"
   },
-  "Mizuho Japan:Mihomo": {
-    "input": "778efafb7ba578a6693085eb8b76a9e6a718313ba4390a0b1c3e02369707cec4",
-    "output_sha256": "c9d945356deea9fab1cafa2435e4a1c71bdc9267d546877bae97de0bd9bd0f97"
-  },
-  "Mizuho Japan:Stash": {
-    "input": "778efafb7ba578a6693085eb8b76a9e6a718313ba4390a0b1c3e02369707cec4",
-    "output_sha256": "c9d945356deea9fab1cafa2435e4a1c71bdc9267d546877bae97de0bd9bd0f97"
-  },
-  "Mizuho Japan:sing-box": {
-    "input": "31043971ed31a2da666bffc3190696278b4aea9e1c784dc636fbf7cc4582f826",
-    "output_sha256": "ae2eebcfbe11e8630280ea8e66fd7c6f6e5ef5b8ea127d3fe07e040c6de6ba97"
-  },
   "Modrinth:Mihomo": {
     "input": "b0079cb90d1af1d66747710391f6beb369aa675c09c225fe3c08f1612da765f5",
     "output_sha256": "5296d8d0fea3223364ac54b936862edd65b2d7e2f4631c1f77676a9d2caa00eb"
@@ -3742,54 +3286,6 @@
   "Modrinth:sing-box": {
     "input": "a8be3ef5045f9a272dfb0a29138a0820f42688cd8ec8955d7d864b1254c4aae1",
     "output_sha256": "0d20e3945156e7aa81e1009bb4d776d7be19ae632b76598939c446f01d85d66b"
-  },
-  "Monzo:Mihomo": {
-    "input": "f9a70a7e0c96c0f6cb5d9b77da6ec87b4c9f34e1c60773fc2133a42f6601eab8",
-    "output_sha256": "1300859cec6b2c94786df046373dff447e501a501ce18ece834dfc8744a2680b"
-  },
-  "Monzo:Stash": {
-    "input": "f9a70a7e0c96c0f6cb5d9b77da6ec87b4c9f34e1c60773fc2133a42f6601eab8",
-    "output_sha256": "1300859cec6b2c94786df046373dff447e501a501ce18ece834dfc8744a2680b"
-  },
-  "Monzo:sing-box": {
-    "input": "ba46c409e11a28f7cacc11afc4d7c211f6b080ba0d89c8fd729abe3fc08d7cbe",
-    "output_sha256": "0c733c222f5ccffeb568528af08dbe1c75b209c7fb7c9d11d4279e849f6ee209"
-  },
-  "Mox Bank:Mihomo": {
-    "input": "b3eaf6d092bbd8fec969518c2df28a6757fd9a5c1b57f531d504392ff02b538e",
-    "output_sha256": "f2628fe44cb8eee2fd95eb48501edb2f8af2c849e677a261357594fd819b3dee"
-  },
-  "Mox Bank:Stash": {
-    "input": "b3eaf6d092bbd8fec969518c2df28a6757fd9a5c1b57f531d504392ff02b538e",
-    "output_sha256": "f2628fe44cb8eee2fd95eb48501edb2f8af2c849e677a261357594fd819b3dee"
-  },
-  "Mox Bank:sing-box": {
-    "input": "10b5486e927f932cac96968048c15c63a9586b5380fb0cfb405663c7cdaa7f9f",
-    "output_sha256": "5e826f9174d5a99ce0bcee20c6f53c96852c9a4320995e492254f26f35386496"
-  },
-  "N26:Mihomo": {
-    "input": "78f2a5609d56d6b2e80d7578636afcae39cf51746a483e5c043ee57c0652b9c8",
-    "output_sha256": "6b9125c2904ba13034614a93c863355cb9441ff264f6d0b21a64e00835203b79"
-  },
-  "N26:Stash": {
-    "input": "78f2a5609d56d6b2e80d7578636afcae39cf51746a483e5c043ee57c0652b9c8",
-    "output_sha256": "6b9125c2904ba13034614a93c863355cb9441ff264f6d0b21a64e00835203b79"
-  },
-  "N26:sing-box": {
-    "input": "8c2dbfad25e43f3d43e3a5f2307ec4e3158abb215c5a58f8d6ca4f0fbe714ca2",
-    "output_sha256": "329796da76b00d85fd2c92580579d8abd1ec5ac5091f1647d68672cfaf890e43"
-  },
-  "NAB:Mihomo": {
-    "input": "ca92e35d8d74765469e84f234d3cb982670508af2c09b2ab48c5888f6fd820ba",
-    "output_sha256": "e6203c3fb4412d4d2e171ca5dae2a2405f736641335412f91f0e7b3fa1341bc0"
-  },
-  "NAB:Stash": {
-    "input": "ca92e35d8d74765469e84f234d3cb982670508af2c09b2ab48c5888f6fd820ba",
-    "output_sha256": "e6203c3fb4412d4d2e171ca5dae2a2405f736641335412f91f0e7b3fa1341bc0"
-  },
-  "NAB:sing-box": {
-    "input": "d54a34f73f9393f8bd4e0d321fb3525ab977e889d6e66f6167cc9a417ba71d9c",
-    "output_sha256": "6756cb38907dd39dfd8516ac9334d7ef4b2288e4bf992ab11c10ddf2ae415814"
   },
   "NBC News:Mihomo": {
     "input": "5cd1459dc0875a1f1d5a0fa34ac52a83dae401a0d0cd604412257fe54335e283",
@@ -3838,18 +3334,6 @@
   "Nansen:sing-box": {
     "input": "8ada99157c318885d5fb30dd34b92bf2cc8c40d33fb76155598574fe83b5aafc",
     "output_sha256": "18c00c3e91cc90bfb8645f3fd39ee935e19eb0c988f1ecf78bc8f24294cc3eda"
-  },
-  "NatWest:Mihomo": {
-    "input": "814124d005514d5c77b232f07c55e7f6a9040155020c0bf52d910d5b1735e8b8",
-    "output_sha256": "f7ee55fe9d10ac605aed132b484f9753b37da4a1637403afbcdbd70b3407400d"
-  },
-  "NatWest:Stash": {
-    "input": "814124d005514d5c77b232f07c55e7f6a9040155020c0bf52d910d5b1735e8b8",
-    "output_sha256": "f7ee55fe9d10ac605aed132b484f9753b37da4a1637403afbcdbd70b3407400d"
-  },
-  "NatWest:sing-box": {
-    "input": "e97354f2c9519eb4d1999797dede4ec44ffb0e4ef421ac48cc61df7c8dc07b34",
-    "output_sha256": "90ee9c9e6a815e2ba4da5227cf795749c0113f9c7a0c9ab010de31c339d0ca94"
   },
   "NetEase:Mihomo": {
     "input": "9a89cb2222b43bdd57d9ac25f2d7566b7333043d069c2fad257acfab32a0d654",
@@ -3959,18 +3443,6 @@
     "input": "9af81583bc2d46c53c942cc0a57c525135d7938a466693fa376e5a46baf6eda4",
     "output_sha256": "f1d6c0148b2264b0e157193de7376fdb9597f6e816fe762ce2b5a10df80256d8"
   },
-  "Nike China:Mihomo": {
-    "input": "dd073e0283467833055975f3e82a63019ff24aa736ca6ebd8c1b4660390c4bfb",
-    "output_sha256": "85b67fd8811749f8ac4ab91cd8c61ea4a73b821b0030b0c51fcad43670c4938b"
-  },
-  "Nike China:Stash": {
-    "input": "dd073e0283467833055975f3e82a63019ff24aa736ca6ebd8c1b4660390c4bfb",
-    "output_sha256": "85b67fd8811749f8ac4ab91cd8c61ea4a73b821b0030b0c51fcad43670c4938b"
-  },
-  "Nike China:sing-box": {
-    "input": "269a3447691f750d3e2711a8e3689a166ceaa30af547732b46c9f06e81a7c86d",
-    "output_sha256": "886df5f81d16f2ba1882b4f2c138f0b533dea47eb42a2f6ed4b2252e5d09db4c"
-  },
   "Nikkei Asia:Mihomo": {
     "input": "0d27a003e9b7cf9f1fe57518b945101db597ad864fc837acf76c5d209a0b0205",
     "output_sha256": "0308f05381e38a246455e6a11b55ac156db78df9de6223e273ca8567b465ebe4"
@@ -3994,18 +3466,6 @@
   "Nintendo:sing-box": {
     "input": "d541364423b25515766d9f77dab9fbadb109cde695cb880b627c8dd3ad9e5962",
     "output_sha256": "3e459fd714777e4e3d17ec9e3308ecdf26d0ae572f77c1388bc2ee10fc96d412"
-  },
-  "OCBC:Mihomo": {
-    "input": "8f7249fb19648a211dc588026f82de06d0826bb98880ad64e58df004c98cd1f8",
-    "output_sha256": "bd9fab12ce2476c7163a5d5a1431955987eabf446a76321af1dc41bb09b10071"
-  },
-  "OCBC:Stash": {
-    "input": "8f7249fb19648a211dc588026f82de06d0826bb98880ad64e58df004c98cd1f8",
-    "output_sha256": "bd9fab12ce2476c7163a5d5a1431955987eabf446a76321af1dc41bb09b10071"
-  },
-  "OCBC:sing-box": {
-    "input": "39de9cb4205bfe5066ed4cd08dd7eae15b5d57db97a09ecbed0a3cf9f6c91ca7",
-    "output_sha256": "8d555d26012b9acb792faaa87b26d6f30947e75b8dd4298317102941adc93b94"
   },
   "OFX:Mihomo": {
     "input": "730b0c50bdb2c2b9dd6dbf1e37eca174d281a1c9824e528f7501ae3108cd7566",
@@ -4235,18 +3695,6 @@
     "input": "04c16cbe3458f237f03c5e89cd1766c056f4d2a85ce23841b63040bd55884196",
     "output_sha256": "7567bc84a19913508acb0195ef58b5d7682a29f562adf699ba29ec8fc0bd4aed"
   },
-  "PayPal China:Mihomo": {
-    "input": "836501dbd841039abe4c9073395de550b032400d1e0b713a1c9931490cf3e3b8",
-    "output_sha256": "1232e5c2000bbafcdf26752ca7fd8a21f457a865402571c7c382cde41939a279"
-  },
-  "PayPal China:Stash": {
-    "input": "836501dbd841039abe4c9073395de550b032400d1e0b713a1c9931490cf3e3b8",
-    "output_sha256": "1232e5c2000bbafcdf26752ca7fd8a21f457a865402571c7c382cde41939a279"
-  },
-  "PayPal China:sing-box": {
-    "input": "13be7333cf013780dc9c38b1cd9bbf33cafdd369d8e81ba376f6e2b625210739",
-    "output_sha256": "0e0b9a1e3de46e9463f4fb53dab30f800f9e41c3851d78e2ecfc0fd491258763"
-  },
   "Payments Intl:Mihomo": {
     "input": "98ef53aa8592a5574f9189d45b678270dc6572ffd0c0cf4dc2bdd23af9924258",
     "output_sha256": "a24d0acf0ab34f622cb67eb13c4405c50cfe5985aa232d58847e8564d18ba4cf"
@@ -4463,18 +3911,6 @@
     "input": "eeb27b18aeae8a5f2afc909e05af298b16441b86d0d5fbdeb147b222c3820b12",
     "output_sha256": "07a09b778c43ee0712d7fc5781646ce11218809dda0e226e45afc733224cef6e"
   },
-  "Princess Connect Japan:Mihomo": {
-    "input": "0b21c4ac7ffebe49316127da2d934b385698cde8e2986a142c389f37511bfb46",
-    "output_sha256": "eeab69b32cfe8fd6aff286eee55c6a91c2be742c13eb0d6a3147356e64877947"
-  },
-  "Princess Connect Japan:Stash": {
-    "input": "0b21c4ac7ffebe49316127da2d934b385698cde8e2986a142c389f37511bfb46",
-    "output_sha256": "eeab69b32cfe8fd6aff286eee55c6a91c2be742c13eb0d6a3147356e64877947"
-  },
-  "Princess Connect Japan:sing-box": {
-    "input": "f06cdcc7398ce8626855de84cf3a96c1e936ddceb8e4cf6aed0fc9afde82ad59",
-    "output_sha256": "9c908bf78856fa55ef4ca7b8925fb04ab39ad237a9abe886b712bb53243786f1"
-  },
   "Project Moon:Mihomo": {
     "input": "60474ec4019450912a2e97497c2ae4cae1b764680b2989c69e580c3c17139122",
     "output_sha256": "dae4f951cc9e7da1d9265e70fc7251612bb7908a5f3ab0c7ca0c92477dabcfad"
@@ -4607,18 +4043,6 @@
     "input": "d389055138218440c54b0b47f0f66763febb493bd70d7f3136746fa6e77b4aa0",
     "output_sha256": "051f7dbd0f37ffccf8483202a6f3abecd94fb0361e8e9433695a9239c069a7b0"
   },
-  "RBC Canada:Mihomo": {
-    "input": "7cde4e7a8f44c5a9a8b255aee9067f5ecbfcaeba00037d4d9ecc97a2c87c7d5f",
-    "output_sha256": "34d0fb982dee14475296a749efbfd6a89b937df7863f7f51dc255ed9d0c47743"
-  },
-  "RBC Canada:Stash": {
-    "input": "7cde4e7a8f44c5a9a8b255aee9067f5ecbfcaeba00037d4d9ecc97a2c87c7d5f",
-    "output_sha256": "34d0fb982dee14475296a749efbfd6a89b937df7863f7f51dc255ed9d0c47743"
-  },
-  "RBC Canada:sing-box": {
-    "input": "9920f898a09c5824133bf71633c7ea20e97a35edb14a9bf4c83b31fa101bae3d",
-    "output_sha256": "1e711629da02157e96993b63f26597c14c6864f6f09388e49b9f17430a53c745"
-  },
   "RFE RL:Mihomo": {
     "input": "a884b2c3f6dbbf5fffb6be8c74b392b15ea9a2d51d781b1111f907d21f24a982",
     "output_sha256": "ab39b48d5873f8478f5a938a8b14e0fe4cff352fcbcced6e8e2148d23ec9f83f"
@@ -4702,18 +4126,6 @@
   "Rainbow:sing-box": {
     "input": "1b4e7707435de3c9d7bc552d50482cb163a364efd38c6772d1d11b70cbdc1ac9",
     "output_sha256": "faa5dceccbdc92c5988bfc523fcdc75bd89802c256e00e93e0dcca446d246cfa"
-  },
-  "Rakuten Bank Japan:Mihomo": {
-    "input": "845151d64e95abddb0f267c86b9217ad87f5a1d18c254478ebddc2ed892fdb1b",
-    "output_sha256": "e7f78b4e8eec26a62f790fbb73159f263ef30fd3bbdc1b4713dd7939362990d6"
-  },
-  "Rakuten Bank Japan:Stash": {
-    "input": "845151d64e95abddb0f267c86b9217ad87f5a1d18c254478ebddc2ed892fdb1b",
-    "output_sha256": "e7f78b4e8eec26a62f790fbb73159f263ef30fd3bbdc1b4713dd7939362990d6"
-  },
-  "Rakuten Bank Japan:sing-box": {
-    "input": "9332dd1e72bed3e2bba7db11af3d08364938cdd8efc72fecf61df6d4862ee3a5",
-    "output_sha256": "d7443fb84893f105f191d85f69d34a4cd421ef5910a82f25b00a866c9c5a60fa"
   },
   "Raydium:Mihomo": {
     "input": "5f1e7fa44d040fce1d910f53cfb622421fe7886367e91b99f11872829f53a779",
@@ -4811,18 +4223,6 @@
     "input": "cbce16b60e8562f8639ea4f611049a9d1b0309e14214f2e181b08111728d4df1",
     "output_sha256": "cd151e1e4396ce36e6d257bb1bf8f6c182083ef5938c580c51e9b837bd330907"
   },
-  "Riot China:Mihomo": {
-    "input": "03b1af3693a158b236cf057d9a1e04ec97952dea3382e93efbf465096ac075fc",
-    "output_sha256": "8164b584d070bf1e35768dd84b4b978f60a3ff01436d239efc715976c1b44c39"
-  },
-  "Riot China:Stash": {
-    "input": "03b1af3693a158b236cf057d9a1e04ec97952dea3382e93efbf465096ac075fc",
-    "output_sha256": "8164b584d070bf1e35768dd84b4b978f60a3ff01436d239efc715976c1b44c39"
-  },
-  "Riot China:sing-box": {
-    "input": "78af67cc34a8b99a63ef35654d5ad24dc32d53ca33d54ec9d7be6cbe52d7d9b4",
-    "output_sha256": "cd8e2044c06ef46fc1765151143c41eca808f0cd760761d0718c2ef88082a423"
-  },
   "Riot Games:Mihomo": {
     "input": "a8c45c6bf0da0816c5083fd74644d37c64424370780716ea1dd075dc9ed5b52f",
     "output_sha256": "54a4b87dd8b64e0478ec57038d6908f6ddb457cd736022724ab8d2e31ca021a5"
@@ -4907,18 +4307,6 @@
     "input": "4d5f0c8f786fa32a635e3e54cb7b8c3b97690bbdf672c274bbf774d552ec449a",
     "output_sha256": "51a3a86af7425a15582eb44c3f496571a4e0832dee0707aaf0a25c10d4d39b1c"
   },
-  "SMBC Japan:Mihomo": {
-    "input": "fd78986e046c6352c48b00d4a283fc2b2b4dc2f6af3b72411bacef1dd020f57a",
-    "output_sha256": "cba97b4cd64df7d01353012f40f395bd1aea035e0cf66c20f1471a3fe90d902c"
-  },
-  "SMBC Japan:Stash": {
-    "input": "fd78986e046c6352c48b00d4a283fc2b2b4dc2f6af3b72411bacef1dd020f57a",
-    "output_sha256": "cba97b4cd64df7d01353012f40f395bd1aea035e0cf66c20f1471a3fe90d902c"
-  },
-  "SMBC Japan:sing-box": {
-    "input": "53776d847276de3550065413aebc8065c75ea95b0508fbde35380af94413f05f",
-    "output_sha256": "b2af805c0a5054a074050cbcd4b95a7f09c5f6d42ef3064a2812d9be7d86758b"
-  },
   "SNK:Mihomo": {
     "input": "b9af7067be2a6c316a415cf210d8f79b29af8e38fa8d4df0b270a1ca0146ac0b",
     "output_sha256": "43ad8e460f341541d03a679a530931e8aaf1f9e7018db51d3878559af9a69eed"
@@ -4978,18 +4366,6 @@
   "SambaNova:sing-box": {
     "input": "469b600fba632c2a66fb73555bc4b4650f46a0f703967f200167f1f88d96b403",
     "output_sha256": "372e8a45084b0a010af45ae63a194f8b4ae0ec30feb10c23558cb74c2d9dbac4"
-  },
-  "Samsung China:Mihomo": {
-    "input": "ecf66293284e2ad6fd0817c7f4c06979bb370698aeb03b040b0757b8e2d5f68a",
-    "output_sha256": "78ef6df7d49c4ff3a427be3465eb194bc3f868893d0947682c784fe6de5b1fda"
-  },
-  "Samsung China:Stash": {
-    "input": "ecf66293284e2ad6fd0817c7f4c06979bb370698aeb03b040b0757b8e2d5f68a",
-    "output_sha256": "78ef6df7d49c4ff3a427be3465eb194bc3f868893d0947682c784fe6de5b1fda"
-  },
-  "Samsung China:sing-box": {
-    "input": "bff49c5916e3d51ec0f54b421fde865dec6eb7b57d9993247f2d8b0eb7488a2b",
-    "output_sha256": "99f2f012c51279812e6fb5859d63d9cfdddb86126f5b0c204528288f7428919d"
   },
   "Sankei:Mihomo": {
     "input": "6bfce24f83356a9545e230d0f1b5e6f171abc84ab426c2c6dc0ea66025ad8ded",
@@ -5123,18 +4499,6 @@
     "input": "abb90d80bced30ccf112f99002391a87510308c750d643f8b9f7749730fb7887",
     "output_sha256": "fb370a081d06f1cfff38ae5aeae11bd9baf4be2adf8fb5c9dc503c470784c439"
   },
-  "Shinhan Bank Korea:Mihomo": {
-    "input": "0deb5384d8d1f5a0e1803b159217ef36c0c60c4cda9ea1ec26cffd2245015cc0",
-    "output_sha256": "3bc1a545ea63918db5b0564c61a36721fcfa7ff34c76fd981f664b5b0a8cdd26"
-  },
-  "Shinhan Bank Korea:Stash": {
-    "input": "0deb5384d8d1f5a0e1803b159217ef36c0c60c4cda9ea1ec26cffd2245015cc0",
-    "output_sha256": "3bc1a545ea63918db5b0564c61a36721fcfa7ff34c76fd981f664b5b0a8cdd26"
-  },
-  "Shinhan Bank Korea:sing-box": {
-    "input": "b8dfe833a7778383a0db3e3cedb4b8ff8111c6a5a35cce9e1983f79a051db144",
-    "output_sha256": "bad766ae6e77adda77b5c377a244c3189803f5a6945f019d578111cf9599e1be"
-  },
   "Shunjing AI:Mihomo": {
     "input": "399502a4482608dd49286cd3189a4c9c4d461626d55688ef7ad45ec1aaf87f52",
     "output_sha256": "8bf64c0de3e72bbb42f936f76010d1dadea5d4e3c01e42f42099a595873e154a"
@@ -5255,18 +4619,6 @@
     "input": "2b6ad8bd4a93f38adbe38569b1cfac778e6ed1602edcc9376a87eef94ef7aadf",
     "output_sha256": "559fad179e77457b9ba8b4d64ab93cd17239066dad164f046247995ca2247942"
   },
-  "Sony Bank Japan:Mihomo": {
-    "input": "fe1ffdae4c19b747f813661182eef2c2713b9150e61c4dacbedbf8974b8dbe0f",
-    "output_sha256": "00edf7d0034fd203ec613cba15a7084161614c192cd29fedb8ccfbe3b028595d"
-  },
-  "Sony Bank Japan:Stash": {
-    "input": "fe1ffdae4c19b747f813661182eef2c2713b9150e61c4dacbedbf8974b8dbe0f",
-    "output_sha256": "00edf7d0034fd203ec613cba15a7084161614c192cd29fedb8ccfbe3b028595d"
-  },
-  "Sony Bank Japan:sing-box": {
-    "input": "99ecafacad8d65bf5d68865ff81e91ba416ee6303cc9121513b9f768b5ed8e00",
-    "output_sha256": "93c673e1968e49b0f57c2cbeef12fd84181a0cfdc9535318f1cf438c579f9935"
-  },
   "SoundCloud:Mihomo": {
     "input": "d44f9eafbee9655e44ad393a838fbe94a47c5c185c0a7039221cab0636ce272b",
     "output_sha256": "43c29ec7dba33b946ee36124c3346149ae8381287a17b80606b4009a4344d384"
@@ -5339,30 +4691,6 @@
     "input": "1b597ac1fc9eaa9c19a79eecc7afd0f2a069998a717614871b74e45c60ab5245",
     "output_sha256": "363d4f895961df61d1ae964ceab85e4a16fc91ca348da0b828afdbe5c9914b33"
   },
-  "Starbucks China:Mihomo": {
-    "input": "2a62dfcc9d8c5d2d0984c8ba658719de500492a02e560b02106c5e97439b14d3",
-    "output_sha256": "f6e6bb5c95ba316a7bab0b92217ae47d009c69e1288a3706e955ad5224e0790d"
-  },
-  "Starbucks China:Stash": {
-    "input": "2a62dfcc9d8c5d2d0984c8ba658719de500492a02e560b02106c5e97439b14d3",
-    "output_sha256": "f6e6bb5c95ba316a7bab0b92217ae47d009c69e1288a3706e955ad5224e0790d"
-  },
-  "Starbucks China:sing-box": {
-    "input": "ecf2e8edd023df980bf3f6501695437ad3696f2579c865ed1cc761b1a9368f24",
-    "output_sha256": "01b2ff746457c43f3ce76edc9030ef742c3d83bd39bafebbaa1a400708284af3"
-  },
-  "Starling Bank:Mihomo": {
-    "input": "90f90e38cb55cfe1a04a94beb9870a6046e9161ef2e21a247d901603007701b6",
-    "output_sha256": "8285c32e5f2a29e6828087a278cf8feea07b16496663671dd57ac11d31ce63f6"
-  },
-  "Starling Bank:Stash": {
-    "input": "90f90e38cb55cfe1a04a94beb9870a6046e9161ef2e21a247d901603007701b6",
-    "output_sha256": "8285c32e5f2a29e6828087a278cf8feea07b16496663671dd57ac11d31ce63f6"
-  },
-  "Starling Bank:sing-box": {
-    "input": "cc8a9e9f87c42c79de7bbfed92ef529b6a213641e9d6cdf7521fde29fd4eecf5",
-    "output_sha256": "01db4548b5ee48456c254d0a6c1e1fb2d9a3b8be2a209b3641f94065254a56c5"
-  },
   "Steam:Mihomo": {
     "input": "103eab0843f9e8325d711651fc5febd74656a549ffbdd6a2f5d9cc99d862ac1d",
     "output_sha256": "af6fdd25f7c4cf993d7c2a103a36fddd8df6ab3a0fcb1800544e845e470e5b6f"
@@ -5374,18 +4702,6 @@
   "Steam:sing-box": {
     "input": "722e9b5c240f022429f424ad43f699d48c3f862c63250a4b8129748364ccd887",
     "output_sha256": "4746ecfb7acd22fa532a8197138085c4e5b2cc80a2996b2c30a91d896be5173d"
-  },
-  "Steam China:Mihomo": {
-    "input": "989893d32964661ed53fc4830d188b917eca09316c140c499a3791af0caa120c",
-    "output_sha256": "9e32d7b03d65a4859d4ae165c43bda1fa82a731651c80fc649750836396d89af"
-  },
-  "Steam China:Stash": {
-    "input": "989893d32964661ed53fc4830d188b917eca09316c140c499a3791af0caa120c",
-    "output_sha256": "9e32d7b03d65a4859d4ae165c43bda1fa82a731651c80fc649750836396d89af"
-  },
-  "Steam China:sing-box": {
-    "input": "3db90a5f5aef6a5e0fbc4b0a1402f97224a0420353137fa9b725176ff7ac52b9",
-    "output_sha256": "fcea86a2907ee79b780b641ea3e482953e118522b6d51d88c0672769a44a372b"
   },
   "Steam Inventory Helper:Mihomo": {
     "input": "979ef582846d97edfcf774d79a711c1fd2bcbcce83d345007b8b6d1958e98295",
@@ -5687,18 +5003,6 @@
     "input": "39264e95dcc8f15ac70af5229206b88c804d3f360fd7da0a710d34182adda626",
     "output_sha256": "9c374178c9b64a6049520613eaef246718cf40f40e4ead54d9cb54832e983429"
   },
-  "Tesla China:Mihomo": {
-    "input": "caf6fc6a84d0cc1a0de3a3e69056f2d8f949217a4c82c71d56cf5e0bc384c1c3",
-    "output_sha256": "adcc6288d67cba562aa3d65843fc9572a860cc83d09b35af065e369fb6118f40"
-  },
-  "Tesla China:Stash": {
-    "input": "caf6fc6a84d0cc1a0de3a3e69056f2d8f949217a4c82c71d56cf5e0bc384c1c3",
-    "output_sha256": "adcc6288d67cba562aa3d65843fc9572a860cc83d09b35af065e369fb6118f40"
-  },
-  "Tesla China:sing-box": {
-    "input": "729707a6337a21e2cb753876205e3924b36d3de9cb6c02fde64d595416e300bc",
-    "output_sha256": "59bc1b8b74165f9d0447147201ef8dc50cc8af4bcdc4e0c12ec7d6141169873b"
-  },
   "The Atlantic:Mihomo": {
     "input": "41f11f587f9e816105fd287d13097cbaaf16308fd04511440b17daca09b1acc6",
     "output_sha256": "04f32e7a390eb7aac6f636753be6ee061fd687f3fc5304f25233940d67b4bb82"
@@ -5855,18 +5159,6 @@
     "input": "5337584da84361c30e13ec330436b8bc69c00bec85e51a1c946a58ca924d0d23",
     "output_sha256": "a84f30b253003515639452ff38d658752e50d5e59524f8cb34537bf28277631a"
   },
-  "Toss Bank:Mihomo": {
-    "input": "55daf8658fda3a79333c630d9eb7a894c315b453f6c392ceb78850a9d5361c65",
-    "output_sha256": "c92a767f682a0eb1d27dc5c28f933e7b44d9916538db351980a226171fc22436"
-  },
-  "Toss Bank:Stash": {
-    "input": "55daf8658fda3a79333c630d9eb7a894c315b453f6c392ceb78850a9d5361c65",
-    "output_sha256": "c92a767f682a0eb1d27dc5c28f933e7b44d9916538db351980a226171fc22436"
-  },
-  "Toss Bank:sing-box": {
-    "input": "44885473e71f8a34e06524deff1f14142589c9ec772da7dc5754e05166a9fc9a",
-    "output_sha256": "8e095947772084bd814470707ab52b687910dc7dc72fbeb6b016a83338bd486a"
-  },
   "Trae:Mihomo": {
     "input": "2b0f93bc94eae3d9d0e359ea4aeb24e52ed7875a977d5e9fab29f7f234fdc5ea",
     "output_sha256": "edf0bac818e1d362f0e028626f45fd19c17a654eaaefacbe5d0e039e46705f9d"
@@ -5902,18 +5194,6 @@
   "Trezor:sing-box": {
     "input": "8d6107acaa1b0a1fa7d6f254a20e8a694f5e70c71a52d263669cb0c13789d012",
     "output_sha256": "a42f265176a46355063e1522e349bc89b9895e46d3e326ea7afbbc2f40501071"
-  },
-  "Truist:Mihomo": {
-    "input": "4c7885c0962123e8ea0eadf0aa37726f7c4f9acf59b25227df08795b113ed878",
-    "output_sha256": "2da3a0f72372638f6a8229fb3e4cb752459467925f0840887b5ceb50a4183b67"
-  },
-  "Truist:Stash": {
-    "input": "4c7885c0962123e8ea0eadf0aa37726f7c4f9acf59b25227df08795b113ed878",
-    "output_sha256": "2da3a0f72372638f6a8229fb3e4cb752459467925f0840887b5ceb50a4183b67"
-  },
-  "Truist:sing-box": {
-    "input": "5e87732c97aaeb674207b54151641ddc70e5a88d87f69c4987a62d0b148923a7",
-    "output_sha256": "ba446a7ea2db149e0c9b8951df2547a2d5352fa6ee81fa3828c9f5f8b0084c3c"
   },
   "Trust Bank SG:Mihomo": {
     "input": "4da351df885b1b74a5142eddfa2648c1dc45f7bb031b3e95941dfe7de42e412d",
@@ -5974,42 +5254,6 @@
   "U-NEXT:sing-box": {
     "input": "1611f0dfa9a69e2e72a09befaa569760f2709fca3f5d6f434d4885b650a62a65",
     "output_sha256": "0f4e79804d34dc068a19a127d3394ff1ff49f1f55dd524f256fc344df8630d01"
-  },
-  "UBS:Mihomo": {
-    "input": "175ce602b525f01536b177841edd64c8ac95b712ba39f822200a8858f3d61735",
-    "output_sha256": "a378bb757aebfad1731c292a54f47462505687e5d6d4854e6a87ee6f5d419cce"
-  },
-  "UBS:Stash": {
-    "input": "175ce602b525f01536b177841edd64c8ac95b712ba39f822200a8858f3d61735",
-    "output_sha256": "a378bb757aebfad1731c292a54f47462505687e5d6d4854e6a87ee6f5d419cce"
-  },
-  "UBS:sing-box": {
-    "input": "037e704454e208b7187aa39a686a79c93ba5fafb7fbcb704896e0ce2512c98fb",
-    "output_sha256": "32b1adbc1bab5f479162c51b4f88c35cdb7c9aee2e1461d1acc6e26c564c2987"
-  },
-  "UOB:Mihomo": {
-    "input": "4889805d9ed0c10554a41bf084b305d18c3d1ac52bacee95ef0e8b3c7a81f507",
-    "output_sha256": "09180ec0a4651767428ac85cb2eb66eba96b21576c012aa7360701767e46e79e"
-  },
-  "UOB:Stash": {
-    "input": "4889805d9ed0c10554a41bf084b305d18c3d1ac52bacee95ef0e8b3c7a81f507",
-    "output_sha256": "09180ec0a4651767428ac85cb2eb66eba96b21576c012aa7360701767e46e79e"
-  },
-  "UOB:sing-box": {
-    "input": "abf1436952c036028612d17711627454997b18a19039f9d4f2d53eb72c153069",
-    "output_sha256": "f677223ce9770aa796b401a2df28499192540aec2867f8f703a7ae9c483ffa35"
-  },
-  "US Bank:Mihomo": {
-    "input": "d153089d1fe91433f6d95db78d659d850e9601b2e596a3ae9fe4fa4e391de1f8",
-    "output_sha256": "88b94db8fa832d2793280e46f0976bcc5ed40a56940182754c2b499c3854c2c4"
-  },
-  "US Bank:Stash": {
-    "input": "d153089d1fe91433f6d95db78d659d850e9601b2e596a3ae9fe4fa4e391de1f8",
-    "output_sha256": "88b94db8fa832d2793280e46f0976bcc5ed40a56940182754c2b499c3854c2c4"
-  },
-  "US Bank:sing-box": {
-    "input": "15cdc638eeeff89b60b523c5f1c30a28e29f107b1b18b3006ece4cd0af9cef08",
-    "output_sha256": "7f72c6b06e4038429f73f8e32f2f376aead77aae4f9d20cb3323e7006019daa0"
   },
   "USA Today:Mihomo": {
     "input": "4fa28f6a70f87bdd2824f2fefa348c96c0f614c19e29504b0e2c3a71635e2fb0",
@@ -6082,18 +5326,6 @@
   "United Daily News:sing-box": {
     "input": "2701e18fa5b613bf53a1ecc0418eeac59ba648ab140133d7c74cb2ac536cd2e2",
     "output_sha256": "06b5b3035d7eab2cf6fe3e61d3842300a3cc8673ccd64ac716a5b49fe6442443"
-  },
-  "Unity China:Mihomo": {
-    "input": "b1a6bc74b019aef03a4770a23cc3ef185ca4f48e679320dcc656b0c94a746774",
-    "output_sha256": "eb4dc15fb83ccfa3bd1668ad12b0f39cdae7bb5d39a7ed1854866f8d9f73bd5b"
-  },
-  "Unity China:Stash": {
-    "input": "b1a6bc74b019aef03a4770a23cc3ef185ca4f48e679320dcc656b0c94a746774",
-    "output_sha256": "eb4dc15fb83ccfa3bd1668ad12b0f39cdae7bb5d39a7ed1854866f8d9f73bd5b"
-  },
-  "Unity China:sing-box": {
-    "input": "d1f54c5f658c2e037722d3793a13b496771f2304c2a293fa2554119143447acf",
-    "output_sha256": "c0bf832846cbac66896855cbdf6482785e756b813e818cf18f89da913cce56cc"
   },
   "Upbit:Mihomo": {
     "input": "0a372a2e6701992eea6a7992f17318096bec8a37c9200d89c603c1bcedde2ddd",
@@ -6203,18 +5435,6 @@
     "input": "873a1397f15882002dc6df7d432711daf28a5c02e7ff83985c3abb01d0ab99bf",
     "output_sha256": "2249cdb45610cd98a06fee580d78359d16cf4381f77cf12364d0b77bd983da06"
   },
-  "Visa China:Mihomo": {
-    "input": "6244aa142b897b400951cb80bcfe52de273f8a67b0bf73e682157ef3487c64b6",
-    "output_sha256": "31bfbaee0806ea0bfe63f1425a3c9833a6ef2023d5647730631c7fde689c8b49"
-  },
-  "Visa China:Stash": {
-    "input": "6244aa142b897b400951cb80bcfe52de273f8a67b0bf73e682157ef3487c64b6",
-    "output_sha256": "31bfbaee0806ea0bfe63f1425a3c9833a6ef2023d5647730631c7fde689c8b49"
-  },
-  "Visa China:sing-box": {
-    "input": "4de60af37c9bf38bdcd6bf6dcb20318ff3e4ed6dad88ff4017e16415b1a9b5e1",
-    "output_sha256": "0e010189f4b07b201748a92955c095fd92a9fb8336aed6dff96e842e28a70713"
-  },
   "Viu ViuTV:Mihomo": {
     "input": "691787aabf3c9c040ae21e76dfdaf4f6e93bb8b3aefa1530bc702cf9cf7ab720",
     "output_sha256": "1a4f9007d194fd2acb0d887ccbac861424b788283d6d7f5f2b0ea7898ea6c916"
@@ -6323,18 +5543,6 @@
     "input": "139280823102babb6260832c51c37bc4b0beb59236626f1a216dcb41915c2a94",
     "output_sha256": "15da23c26746d2d0a449863b0ff5c3fa9393bc74cf85e5003a14b4e4f66c1bdc"
   },
-  "WeLab Bank:Mihomo": {
-    "input": "7128f8e7305f786f52ac0dde07ba3da3497e353a81517bab0cec3b12389e3cb5",
-    "output_sha256": "fb6283e9ffb7be3ab227133b66b403bcff4642e9e7501377e08100b35fac5ba3"
-  },
-  "WeLab Bank:Stash": {
-    "input": "7128f8e7305f786f52ac0dde07ba3da3497e353a81517bab0cec3b12389e3cb5",
-    "output_sha256": "fb6283e9ffb7be3ab227133b66b403bcff4642e9e7501377e08100b35fac5ba3"
-  },
-  "WeLab Bank:sing-box": {
-    "input": "04bcffb872e41c103408650fe8e57c94d05210feec5ccc864970652560e7b352",
-    "output_sha256": "62ff0f9aa716a662972fdf4a70331e601f87d5fac87299acd30fe3b9cc905af0"
-  },
   "WeTV:Mihomo": {
     "input": "4040618b4038de212e1c55f987217a40b092d24faf20b5826ebbecbaff05b540",
     "output_sha256": "e222beb438d5f81a561af5091576c2192b347453823479692ee64534a64bc3e8"
@@ -6382,30 +5590,6 @@
   "Weixin:sing-box": {
     "input": "593d29c38339d777733b3eebb67aff82cb0517ea41c4bdb0ec0aac8a5513e281",
     "output_sha256": "3fff52519da441236d7133f156ec30ce27635007b4de1e98c652ea302bbce2e0"
-  },
-  "Wells Fargo:Mihomo": {
-    "input": "e9ea11c0df2d64705a75ce315fac0c0125dbb0899c618a3e46d01c3b9dfa0b35",
-    "output_sha256": "7dc574d93aa40686c33a98db89a2bf85a299df4ebd0478c7f59b1ef9f40129a8"
-  },
-  "Wells Fargo:Stash": {
-    "input": "e9ea11c0df2d64705a75ce315fac0c0125dbb0899c618a3e46d01c3b9dfa0b35",
-    "output_sha256": "7dc574d93aa40686c33a98db89a2bf85a299df4ebd0478c7f59b1ef9f40129a8"
-  },
-  "Wells Fargo:sing-box": {
-    "input": "3732456f545a73ee9b5d7198f0137441fc17d41de3c1539f32ab424bd535659c",
-    "output_sha256": "0a239c9959ab6e1ca2516f866dfd2b9b065b690b652bca4380901045e0da0cde"
-  },
-  "Westpac:Mihomo": {
-    "input": "a3443e0e4a912e2f4018fe1c302cf55ffb64815ea711ab6c2d8101e4cb50db0b",
-    "output_sha256": "5b40769a2c42f6b2809e9b93171431efefb5c561fd6d7b770d3f23a54ee72334"
-  },
-  "Westpac:Stash": {
-    "input": "a3443e0e4a912e2f4018fe1c302cf55ffb64815ea711ab6c2d8101e4cb50db0b",
-    "output_sha256": "5b40769a2c42f6b2809e9b93171431efefb5c561fd6d7b770d3f23a54ee72334"
-  },
-  "Westpac:sing-box": {
-    "input": "3ca320533326798d4bf16ed1bce2592992ff0c35889853ca1be223a31985fa73",
-    "output_sha256": "cc3040332ab893df8d834a3867666b766ad28b42f145463654e6ad2cb5f7faf2"
   },
   "WhatsApp:Mihomo": {
     "input": "ef5c53d5083bb52ae3519ada41a8bfc9bb48567d3c8ec52c6b9400618c04e342",
@@ -6658,18 +5842,6 @@
   "Z.ai:sing-box": {
     "input": "8de74bba51acff4ab8377f5c90c97f2eef7f369578981cb6be7e3deb12a5a3fa",
     "output_sha256": "f864671f71e1a743211d5d1cc54a2276710378e1150f2aefc1752f308726744f"
-  },
-  "ZA Bank:Mihomo": {
-    "input": "56fe014e2930fd286197ce968683c4762036382bc7d37527d1d3eb8fad9fa078",
-    "output_sha256": "a63c6e529bab0429c2a2f82a52e4cc3f952701751768712e712e0c83dc96e447"
-  },
-  "ZA Bank:Stash": {
-    "input": "56fe014e2930fd286197ce968683c4762036382bc7d37527d1d3eb8fad9fa078",
-    "output_sha256": "a63c6e529bab0429c2a2f82a52e4cc3f952701751768712e712e0c83dc96e447"
-  },
-  "ZA Bank:sing-box": {
-    "input": "f8bccddec9d226dcabf3a91750d8d88c6c978858bca1bb7d243148523912bd62",
-    "output_sha256": "fef0d38e79d95c3c42eeaf5573c3d83158c419508fbbbe72364bdbc4adb704bc"
   },
   "Zaobao:Mihomo": {
     "input": "309f37ed0030d8b187da84123a77dde659119fa73c8213e98e98122f43ad4360",
@@ -8494,18 +7666,6 @@
   "maocloud:sing-box": {
     "input": "ff759d8ef1bbcefeff762b47040ff9704a678d31b945af19cc4665fab3b41f31",
     "output_sha256": "bc1248350c70e4da1dbe6a485e7c1c9fee65d098a0e28dbfb1f3458b2c46f4bd"
-  },
-  "mcdonalds:Mihomo": {
-    "input": "aa402e6babf303129930f684c12db837731026d020c957e7a519de76de44668d",
-    "output_sha256": "e9b2b6f0d2b840b69fd2ac57b9f42365a0192d8329ec6dfa29e6e38fa6a36207"
-  },
-  "mcdonalds:Stash": {
-    "input": "aa402e6babf303129930f684c12db837731026d020c957e7a519de76de44668d",
-    "output_sha256": "e9b2b6f0d2b840b69fd2ac57b9f42365a0192d8329ec6dfa29e6e38fa6a36207"
-  },
-  "mcdonalds:sing-box": {
-    "input": "bc466a1de32476cbe66838b4f92beb45ab958435ff0c47df7b20695a11470a2f",
-    "output_sha256": "22bc53eeee8ad6aa8ce19c0ac2bf1126fa4b4aec74581d07540a6724c66dc339"
   },
   "meipian:Mihomo": {
     "input": "6b2b7c807c7d256bd1433e44bc318ac565b6ee52aca7c5bd9651fe8a28f12ed5",

@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "apexprint.com.hk",
+        "eprc.com.hk",
+        "etbc.com.hk",
+        "etnet.com.hk",
+        "etpress.com.hk",
+        "ettrade.com.hk",
+        "etwealth.com",
+        "hket.com",
+        "hketgroup.com",
+        "ulifestyle.com.hk",
+        "umagazine.com.hk"
+      ]
+    }
+  ]
+}

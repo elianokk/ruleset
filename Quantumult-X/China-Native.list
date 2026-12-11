@@ -1,8 +1,12 @@
+host,account-cn.alibabacloud.com,direct
+host,api.alibabacloud.com,direct
 host,api.blipsandchitz.me,direct
+host,cn.alibabacloud.com,direct
 host,ctdsb.clouddiffuse.xyz,direct
 host,end-api.shallow.ink,direct
 host,end.shallow.ink,direct
 host,izattime.qcomgeo2.com,direct
+host,status.alibabacloud.com,direct
 host,time.izatcloud.net,direct
 host,time.xtracloud.net,direct
 host,xtratime.qcomgeo2.com,direct

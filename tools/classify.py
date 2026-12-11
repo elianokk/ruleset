@@ -4,7 +4,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from resolver import Source
 import service_map as sm
-from additions import EXTRA, GAME_TAGS, NATIVE_NAMES, MERGE_NATIVE, FOREIGN_CN, DOMESTIC_INLINE_PLATFORMS, DOMESTIC_AI, GLOBAL_AI_ROOTS
+from additions import EXTRA, GAME_TAGS, NATIVE_NAMES, MERGE_NATIVE, FOREIGN_CN, DOMESTIC_INLINE_PLATFORMS, DOMESTIC_AI, GLOBAL_AI_ROOTS, regional_name
 
 import os
 REPO = Path(__file__).resolve().parents[1]
@@ -77,7 +77,7 @@ for item in requested:
                 for host in approved[d]['hosts']:
                     vals.append(('exact', host, {'source':'audited-official-host','url':approved[d]['evidence_url']}))
     if original in sm.EXCLUDE: vals = []
-    output_name = spec['name']
+    output_name = regional_name(spec['name'])
     services[(item['category'].replace('-', ' '), output_name)].extend(vals)
     if original in sm.EXCLUDE: disposition = 'excluded/held: ' + sm.EXCLUDE[original]
     elif vals: disposition = 'generated'
@@ -103,6 +103,126 @@ for tag, name in GAME_TAGS.items():
     ids = select([tag], [], 'intl'); vals, unsupported = facts(ids)
     services[('Games Intl', name)].extend(vals)
     added_status.append({'category':'Games Intl','requested_name':name,'output_name':name,'status':'generated' if vals else ('unsupported-only' if unsupported else 'no source/seed'),'upstream_records':len(ids),'portable_rules':len(vals),'unsupported_records':len(unsupported),'unsupported_preview':unsupported[:20]})
+
+# Expand every supported upstream category into auditable service details and aggregates.
+# Source categories signal membership, not independent proof of ownership.
+CATEGORY_SOURCES = {
+    'AI Intl': ['category-ai-!cn'],
+    'Games Intl': ['category-games-!cn'],
+    'News Intl': ['category-media'],
+    'Media Intl': ['category-entertainment', 'category-entertainment-ru'],
+    'Social Intl': ['category-social-media-!cn'],
+    'Crypto': ['category-cryptocurrency'],
+    'Banks': sorted(n for n in s.direct if n.startswith('category-bank-') and n != 'category-bank-cn'),
+}
+CATEGORY_RULES = {}
+CATEGORY_MANUAL_MEMBERS = {'Games Intl': {'bahamut'}}
+CATEGORY_INLINE = collections.defaultdict(list)
+TAG_CATEGORIES = collections.defaultdict(set)
+TAG_REGIONS = collections.defaultdict(set)
+for category, source_names in CATEGORY_SOURCES.items():
+    ids = set().union(*(set(s.resolve(n)) for n in source_names if n in s.direct)) if source_names else set()
+    ids = {rid for rid in ids if 'cn' not in s.rules[rid].attrs}
+    CATEGORY_RULES[category] = ids
+    for manual_tag in CATEGORY_MANUAL_MEMBERS.get(category, set()):
+        if manual_tag in s.direct: CATEGORY_RULES[category].update(s.resolve(manual_tag))
+    for rid in ids:
+        rule = s.rules[rid]
+        tag = rule.source
+        if tag in source_names or tag.startswith(('category-', 'geolocation-')):
+            continue
+        TAG_CATEGORIES[tag].add(category)
+        if category == 'Banks':
+            for source_name in source_names:
+                if rid in s.resolve(source_name):
+                    region = source_name.removeprefix('category-bank-').upper()
+                    if region != 'CN': TAG_REGIONS[tag].add(region)
+    # Preserve inline category entries that have no named service file.
+    inline_ids = {rid for rid in ids if s.rules[rid].source.startswith('category-')}
+    inline_values, inline_unsupported = facts(inline_ids, 'upstream-category-inline')
+    CATEGORY_INLINE[category].extend(inline_values)
+    if inline_unsupported:
+        added_status.append({'category': category, 'requested_name': 'unnamed category members',
+                             'output_name': category, 'status': 'unsupported-only',
+                             'upstream_records': len(inline_ids), 'portable_rules': len(inline_values),
+                             'unsupported_records': len(inline_unsupported),
+                             'unsupported_preview': inline_unsupported[:30]})
+
+# Record which upstream tags each explicit service mapping truly covers. Empty or
+# unsupported selectors remain uncovered and are filled by the category expansion below.
+covered_tag_categories = collections.defaultdict(set)
+tag_display_names = {}
+auto_generated_tags = set()
+for item in requested:
+    spec = sm.MAP[item['name']]
+    category = item['category'].replace('-', ' ')
+    status = next((x for x in requested_status if x['requested_name'] == item['name']), {})
+    if status.get('portable_rules', 0):
+        for tag in spec.get('tags', []):
+            covered_tag_categories[tag].add(category)
+            tag_display_names.setdefault(tag, regional_name(spec['name']))
+for category, entries in EXTRA.items():
+    for name, tags, roots, mode in entries:
+        ids = select(tags, roots, mode)
+        vals, _ = facts(ids)
+        if vals:
+            for tag in tags:
+                covered_tag_categories[tag].add(category)
+                tag_display_names.setdefault(tag, regional_name(name))
+for tag, name in GAME_TAGS.items():
+    ids = select([tag], [], 'intl')
+    vals, _ = facts(ids)
+    if vals:
+        covered_tag_categories[tag].add('Games Intl')
+        tag_display_names.setdefault(tag, regional_name(name))
+
+# Keep mixed upstream members in each evidenced functional aggregate. A curated explicit
+# selector is authoritative; otherwise strongly typed memberships take precedence over
+# broad entertainment memberships. Bahamut is deliberately marked as mixed Games + Media.
+CATEGORY_OVERRIDES = {
+    'bahamut': {'Games Intl', 'Media Intl'},
+    'tiktok': {'Media Intl'},
+}
+TAG_NAMES = {'bytedance-ai-!cn':'ByteDance AI Intl','comfy-ui-launcher':'ComfyUI Launcher',
+             '2kgames':'2K Games','activision-blizzard':'Activision Blizzard','artstation':'ArtStation',
+             'misskey-universe':'Misskey Universe','ok':'OK','bitflyer':'bitFlyer','zb':'ZB',
+             'bahamut':'Bahamut','bbc':'BBC','ap':'Associated Press','afp':'AFP','c-span':'C-SPAN',
+             'npr':'NPR','nhk':'NHK','wsj':'The Wall Street Journal','ft':'Financial Times','kucoin':'KuCoin'}
+for tag, inferred in sorted(TAG_CATEGORIES.items()):
+    explicit = covered_tag_categories.get(tag, set())
+    if tag in CATEGORY_OVERRIDES:
+        assigned = CATEGORY_OVERRIDES[tag]
+    elif explicit:
+        assigned = explicit
+    else:
+        strong = inferred & {'AI Intl', 'Games Intl', 'Social Intl', 'Crypto', 'Banks'}
+        assigned = strong or inferred
+    ids = set(s.resolve(tag))
+    for category in sorted(assigned):
+        if category not in CATEGORY_RULES:
+            continue
+        if category in covered_tag_categories.get(tag, set()):
+            continue
+        picked = ids & CATEGORY_RULES[category]
+        vals, unsupported = facts(picked)
+        if not vals:
+            added_status.append({'category': category, 'requested_name': tag,
+                                 'output_name': tag_display_names.get(tag, TAG_NAMES.get(tag, tag.replace('-', ' ').title())),
+                                 'status': 'unsupported-only' if unsupported else 'no-source-facts',
+                                 'upstream_records': len(picked), 'portable_rules': 0,
+                                 'unsupported_records': len(unsupported), 'unsupported_preview': unsupported[:20]})
+            continue
+        name = tag_display_names.get(tag, TAG_NAMES.get(tag, tag.replace('-', ' ').title()))
+        regions = TAG_REGIONS.get(tag, set()) if category == 'Banks' else set()
+        if len(regions) == 1 and not name.endswith(' ' + next(iter(regions))):
+            name = name + ' ' + next(iter(regions))
+        name = regional_name(name)
+        services[(category, name)].extend(vals)
+        auto_generated_tags.add(tag)
+        added_status.append({'category': category, 'requested_name': tag, 'output_name': name,
+                             'status': 'generated', 'upstream_records': len(picked),
+                             'portable_rules': len(vals), 'unsupported_records': len(unsupported),
+                             'unsupported_preview': unsupported[:20], 'discovery': 'source-category member'})
 
 # China baseline and named domestic fine rules.
 cn_ids = s.resolve('geolocation-cn')
@@ -134,9 +254,10 @@ cn_native=[x for x in cnvals if (x[0],x[1]) not in foreign_keys and not under_ro
 
 # Domestic fine rules: all named source tags with facts in geolocation-cn, plus selected inline groups.
 cn_fine = collections.defaultdict(list)
+foreign_source_tags = {tag for spec in FOREIGN_CN.values() for tag in spec.get('tags', [])}
 closure = s.closure('geolocation-cn')
 for tag in sorted(closure):
-    if tag.startswith('category-') or tag.startswith('geolocation-') or tag not in s.direct: continue
+    if tag.startswith('category-') or tag.startswith('geolocation-') or tag not in s.direct or tag in foreign_source_tags: continue
     ids=set(s.resolve(tag)) & set(cn_ids)
     vals, uns = facts(ids, NATIVE_NAMES.get(tag, tag))
     vals=[v for v in vals if (v[0],v[1]) not in foreign_keys and not under_roots(v[1], GLOBAL_AI_ROOTS)]
@@ -170,9 +291,13 @@ disney_roots={'disneyplus.com','disney-plus.net','disneyaccount.com','disneystre
 services[('Media Intl','Disney Plus')]=[v for v in services[('Media Intl','Disney Plus')] if v[1] in disney_roots or any(v[1].endswith('.'+d) for d in disney_roots)]
 # Broad group and mixed-news platforms require dedicated endpoints before category assignment.
 services[('News Intl','BBC')]=[]
-for row in requested_status:
-    if row['output_name']=='BBC':
-        row['status']='excluded/held: BBC news and entertainment share the same roots; dedicated news-only endpoints were not established'
+bbc_hold_reason = 'excluded/held: BBC news and entertainment share the same roots; dedicated news-only endpoints were not established'
+for row in requested_status + added_status:
+    if row.get('category') == 'News Intl' and row.get('output_name') == 'BBC':
+        # Keep the matched count for audit, but do not claim held records were generated.
+        row['held_portable_rules'] = row.get('portable_rules', 0)
+        row['portable_rules'] = 0
+        row['status'] = bbc_hold_reason
 services[('Media Intl','DMM')]=[v for v in services[('Media Intl','DMM')] if v[1] not in {'dmm.com','dmm.co.jp'}]
 services[('Media Intl','TuneIn')]=[]
 for row in requested_status:
@@ -219,11 +344,31 @@ def overlap_with_foreign(kind,domain):
         for x in intl_suffixes | intl_exacts:
             if x.endswith('.'+domain): return x
     return None
+def raw_attrs(fact):
+    return {part[1:] for part in fact[2].get('raw', '').split() if part.startswith('@')}
+
+def explicit_cn_exception(fact, parent):
+    # Permit only an exact host explicitly tagged @cn when the same upstream
+    # source marks its covering suffix @!cn. Keep the overlap auditable: clients
+    # must apply the exact direct rule before the broader international suffix.
+    if fact[0] != 'exact' or 'cn' not in raw_attrs(fact): return False
+    source = fact[2].get('source')
+    return any(other[0] == 'suffix' and other[1] == parent
+               and other[2].get('source') == source and '!cn' in raw_attrs(other)
+               for other in intl_values)
+
 native_safe=[]
 held_native=set()
+region_exceptions=[]
 for fact in cn_native:
     hit=overlap_with_foreign(fact[0],fact[1])
-    if hit:
+    if hit and explicit_cn_exception(fact, hit):
+        region_exceptions.append({'side':'China-Native','kind':fact[0],'value':fact[1],
+                                  'upstream_non_cn_scope':hit,
+                                  'action':'allow only this explicit @cn exact host; do not broaden it to a suffix or infer other mainland hosts',
+                                  'source':fact[2]})
+        native_safe.append(fact)
+    elif hit:
         held_native.add((fact[0],fact[1]))
         region_conflicts.append({'side':'China-Native','kind':fact[0],'value':fact[1],'conflicting_international':hit,'action':'held; no broadened or invented replacement','source':fact[2]})
     else: native_safe.append(fact)
@@ -237,12 +382,19 @@ for name in list(cn_fine):
 all_facts = collections.defaultdict(list)
 for key, vals in services.items(): all_facts[key[1]].extend(vals)
 for cat in ['AI Intl','Games Intl','News Intl','Media Intl','Social Intl','Payments Intl','Crypto','Banks']:
-    all_facts[cat] = [v for (c,n), vals in services.items() if c == cat for v in vals]
+    all_facts[cat] = ([v for (c,n), vals in services.items() if c == cat for v in vals] + CATEGORY_INLINE.get(cat, []))
 for name, vals in cn_fine.items(): all_facts[name].extend(vals)
 for name, vals in fd_services.items(): all_facts[name].extend(vals)
 all_facts['China-Native'] = cn_native
 all_facts['Foreign Direct'] = foreign_flat
 all_facts['China'] = cn_native + foreign_flat
+
+# Apply regional ISO suffix aliases after all source routes have been merged, so
+# requested services, inferred source tags and supplemental entries use one name.
+regional_facts = collections.defaultdict(list)
+for name, vals in all_facts.items():
+    regional_facts[regional_name(name)].extend(vals)
+all_facts = regional_facts
 
 # Accountable manifest: fine services, aggregates, domestic fine services.
 manifest=[]
@@ -254,22 +406,144 @@ for name in fd_services: category_by_name[name].add('Foreign Direct')
 for name in ['China-Native','Foreign Direct','China']:
     category_by_name[name].add('Domestic aggregate')
     category_by_name[name].add(name)
+regional_categories = collections.defaultdict(set)
+for name, cats in category_by_name.items():
+    regional_categories[regional_name(name)].update(cats)
+category_by_name = regional_categories
 for name, vals in sorted(all_facts.items()):
     exact,suffix=compact(vals); p=canon/(safe(name)+'.canonical.txt'); p.write_text(line_text(exact,suffix),encoding='utf-8')
     manifest.append({'name':name,'categories':sorted(category_by_name[name]),'exact':len(exact),'suffix':len(suffix),'domain_rules':len(exact)+len(suffix),'path':p.relative_to(out).as_posix() if p else None,'status':'generated' if exact or suffix else 'empty-no-facts'})
 
 
+folded_names={}
+for row in manifest:
+    folded=safe(row['name']).casefold()
+    previous=folded_names.get(folded)
+    if previous and previous != row['name']:
+        raise RuntimeError(f'case-insensitive output-name collision: {previous!r} vs {row["name"]!r}')
+    folded_names[folded]=row['name']
 (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+expected_canonical={row['path'].split('/',1)[1] for row in manifest}
+for stale in canon.glob('*.canonical.txt'):
+    if stale.name not in expected_canonical: stale.unlink()
 (out/'all-facts.json').write_text(json.dumps(all_facts,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
+cn_source_tags={s.rules[rid].source for rid in cn_ids if not s.rules[rid].source.startswith(('category-', 'geolocation-'))}
+source_dispositions=[]
+for tag in sorted(s.direct):
+    categories = set(TAG_CATEGORIES.get(tag, set()))
+    output_names = set()
+    if tag in tag_display_names:
+        output_names.add(regional_name(tag_display_names[tag]))
+    if tag in TAG_NAMES:
+        output_names.add(regional_name(TAG_NAMES[tag]))
+    if tag in foreign_source_tags:
+        for name, spec in FOREIGN_CN.items():
+            if tag in spec.get('tags', []): output_names.add(regional_name(name))
+    if tag in cn_source_tags and not tag.startswith(('category-', 'geolocation-')):
+        output_names.add(regional_name(NATIVE_NAMES.get(MERGE_NATIVE.get(tag, tag), NATIVE_NAMES.get(tag, tag))))
+    if tag.startswith('category-') or tag.startswith('geolocation-'):
+        disposition='category-container-expanded' if tag in {n for names in CATEGORY_SOURCES.values() for n in names} else ('geolocation-container-expanded' if tag == 'geolocation-cn' else 'container-or-out-of-scope')
+    elif tag in covered_tag_categories or tag in auto_generated_tags:
+        disposition='generated-fine-detail'
+    elif tag in TAG_CATEGORIES:
+        disposition='retained-in-category-aggregate'
+    elif tag in foreign_source_tags:
+        disposition='foreign-direct-selector'
+    elif tag in cn_source_tags:
+        disposition='china-native-detail'
+    else:
+        disposition='outside-current-eight-category-and-direct-scope'
+    source_dispositions.append({'source_tag':tag,'upstream_records':len(s.direct[tag]),'categories':sorted(categories), 'output_names':sorted(output_names), 'disposition':disposition})
+(out/'source-dispositions.json').write_text(json.dumps(source_dispositions,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+# Explain every empty output; absence in configured sources is not proof of absence in reality.
+status_by_name = collections.defaultdict(list)
+for item in requested_status + added_status:
+    name = regional_name(item.get('output_name') or item.get('requested_name', ''))
+    if name: status_by_name[name].append(item)
+source_rows_by_name = collections.defaultdict(list)
+for row in source_dispositions:
+    for name in row.get('output_names', []):
+        source_rows_by_name[name].append(row)
+empty_items = []
+for manifest_row in manifest:
+    if manifest_row['status'] == 'generated':
+        continue
+    name = manifest_row['name']
+    source_rows = source_rows_by_name.get(name, [])
+    source_tags = sorted({row['source_tag'] for row in source_rows})
+    source_records = sum(row.get('upstream_records', 0) for row in source_rows)
+    matching_status = status_by_name.get(name, [])
+    statuses = [row.get('status', '') for row in matching_status]
+    conflicts = [c for c in region_conflicts
+                 if c.get('source', {}).get('source') in source_tags
+                 or c.get('source', {}).get('label') in source_tags]
+    selector_record_hits = sum(row.get('upstream_records', 0) for row in matching_status)
+    has_hold = any(s.startswith('excluded/held:') for s in statuses)
+    has_candidate_records = source_records > 0 or selector_record_hits > 0
+    if has_hold and has_candidate_records:
+        reason_code = 'held-with-candidates'
+    elif has_hold:
+        reason_code = 'held-no-source-seed'
+    elif any(s == 'unsupported-only' for s in statuses):
+        reason_code = 'unsupported-only'
+    elif has_candidate_records:
+        reason_code = 'source-present-unresolved'
+    elif any(s == 'no source/seed' for s in statuses):
+        reason_code = 'no-source-seed'
+    else:
+        reason_code = 'unexplained-empty'
+    source_selectors = []
+    for row in matching_status:
+        spec = sm.MAP.get(row.get('requested_name', ''))
+        if not spec:
+            continue
+        source_selectors.append({
+            'requested_name': row.get('requested_name'),
+            'tags': spec.get('tags', []),
+            'domain_roots': spec.get('domains', []),
+            'mode': spec.get('mode', 'all'),
+            'role': 'discovery-selector-only-not-verified-evidence'
+        })
+    empty_items.append({
+        'name': name, 'categories': manifest_row['categories'],
+        'reason_code': reason_code, 'source_tags': source_tags,
+        'source_records': source_records, 'selector_record_hits': selector_record_hits,
+        'source_selectors': source_selectors,
+        'requested_status': [{
+            'category': row.get('category'), 'requested_name': row.get('requested_name'),
+            'status': row.get('status'), 'upstream_records': row.get('upstream_records', 0),
+            'portable_rules': row.get('portable_rules', 0),
+            'held_portable_rules': row.get('held_portable_rules', 0)
+        } for row in matching_status],
+        'region_conflicts': [{
+            'value': c.get('value'), 'conflicting_international': c.get('conflicting_international'),
+            'source': c.get('source')
+        } for c in conflicts]
+    })
+empty_status_legend = {
+    'no-source-seed': '当前已配置来源快照和人工种子中没有匹配记录；不代表现实中不存在该服务或域名。',
+    'held-with-candidates': '已配置来源命中候选记录，但由于明确的区域、业务边界或分类保护规则暂缓输出；不表示服务不存在。',
+    'held-no-source-seed': '规则因业务边界或分类保护规则被暂缓，但当前配置的来源/种子没有匹配记录；这是来源覆盖与规则安全的双重缺口，不表示服务不存在。',
+    'unsupported-only': '来源命中存在，但当前规则格式无法表达这些记录。',
+    'source-present-unresolved': '有上游记录，但没有可安全输出的规则；需要审查对应来源与冲突。',
+    'unexplained-empty': '当前数据无法解释空产物；必须进入审查清单，不能视为已核实无域名。'
+}
 (out/'classification-report.json').write_text(json.dumps({
     'raw_records':len(s.rules),'parse_errors':s.errors,
     'category_files_scanned':sorted(n for n in s.direct if n.startswith('category-')),
     'source_tags':len(s.direct),'generated':sum(r['status']=='generated' for r in manifest),
     'empty_no_facts':sum(r['status']!='generated' for r in manifest),
     'source_region_conflicts':region_conflicts,
+    'source_region_exceptions':region_exceptions,
+    'empty_status_legend':empty_status_legend,
+    'empty_items':empty_items,
     'requested_status':requested_status+added_status,
+    'category_sources':{cat:{'source_files':names,'source_records':len(CATEGORY_RULES[cat]),'inline_rules':len(CATEGORY_INLINE.get(cat,[])),'named_service_files':len({s.rules[rid].source for rid in CATEGORY_RULES[cat] if not s.rules[rid].source.startswith(('category-','geolocation-'))})} for cat,names in CATEGORY_SOURCES.items()},
+    'manual_category_members':{cat:sorted(tags) for cat,tags in CATEGORY_MANUAL_MEMBERS.items()},
+    'source_disposition_count':len(source_dispositions),
+    'category_member_build_failures':[x for x in added_status if x.get('discovery') == 'source-category member' and x.get('status') != 'generated'],
     'source_lineage':'v2fly_family','source_evidence':'pinned-commit-and-line',
-    'note':'All category-* files are parsed and resolved; category names are containers, not fabricated platform names.'
+    'note':'All category-* files are parsed and expanded; category-only inline records remain in aggregates, and every named source file receives an explicit disposition. selector_record_hits can overlap across selectors and is not a unique-domain count.'
 },ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(json.dumps({'generated':sum(r['status']=='generated' for r in manifest),'canonical_entries':len(manifest),'parse_errors':len(s.errors),'categories_scanned':sum(n.startswith('category-') for n in s.direct)},ensure_ascii=False))
 if s.errors: raise RuntimeError('upstream contains unsupported/invalid syntax; refusing publication')

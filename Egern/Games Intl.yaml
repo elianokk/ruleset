@@ -31,6 +31,8 @@ domain_set:
   - eurogamer.net
   - f3b7q2p3.ssl.hwcdn.net
   - gamedownloads-rockstargames-com.akamaized.net
+  - gamer-cds.cdn.hinet.net
+  - gamer2-cds.cdn.hinet.net
   - geforcenow.com
   - gog-cdn-lumen.secure2.footprint.net
   - gog-cdn.akamaized.net
@@ -122,8 +124,11 @@ domain_suffix_set:
   - acesofthunder.net
   - activematter.game
   - activision.com
+  - activisionblizzard.com
+  - activisionblizzardmedia.com
   - aki-game.net
   - aki-game2.net
+  - amdgaming.com
   - amiibo.com
   - anthemgame.com
   - anthemthegame.com
@@ -136,6 +141,8 @@ domain_suffix_set:
   - artstorm.com
   - awayoutgame.com
   - ayudanintendo.com
+  - bahamut.akamaized.net
+  - bahamut.com.tw
   - battle.net
   - battlebreakers.com
   - battlefield.com
@@ -152,6 +159,7 @@ domain_suffix_set:
   - battleye.com
   - bejeweledstars.com
   - bejewled-stars.com
+  - benefitsforeveryworld.com
   - beth.games
   - bethesda.net
   - bethesdagamestudios.com
@@ -188,6 +196,7 @@ domain_suffix_set:
   - cdprojektred.com
   - championshipseriesleague.com
   - chillingo.com
+  - chunkbase.com
   - clash.com
   - clashmini.com
   - clashofclans.com
@@ -225,7 +234,10 @@ domain_suffix_set:
   - dicela.com
   - dicela.net
   - diddykongracing.com
+  - dinopoloclub.com
   - dkr.com
+  - dodi-repacks.download
+  - dodi-repacks.site
   - donkeykongcountryreturns.com
   - doom.com
   - dota2.com
@@ -276,16 +288,21 @@ domain_suffix_set:
   - epicgames.dev
   - epicgamescdn.com
   - escapefromtarkov.com
+  - europeanwarzoneseries.com
   - excitebots.com
   - fab.com
+  - fabricmc.net
   - faceit-cdn.net
   - faceit.com
+  - fanatical.com
   - fce.gg
+  - ficgs.com
   - fifastreet.com
   - fifastreet3.com
   - fire-emblem-heroes.com
   - fireemblemawakening.com
   - firesidegatherings.com
+  - fitgirl-repacks.site
   - flipnotestudio.com
   - forgecdn.net
   - fortnite-vod.akamaized.net
@@ -299,7 +316,10 @@ domain_suffix_set:
   - futunited.com
   - gaijin.net
   - gaijinent.com
+  - game-repack.site
+  - gamebanana.com
   - gamepass.com
+  - gamer.com.tw
   - gamesfirsthelsinki.com
   - gamesplanet.com
   - gametap.com
@@ -355,6 +375,7 @@ domain_suffix_set:
   - instituteofwar.org
   - itch.io
   - itch.zone
+  - joinsquad.com
   - joyjoy.net
   - kgisystems.com
   - king.com
@@ -406,6 +427,7 @@ domain_suffix_set:
   - lolstatic.com
   - lolusercontent.com
   - lordofultima.com
+  - loverslab.com
   - lowiro.com
   - maddenchampionship.com
   - maddenrewards.com
@@ -426,6 +448,8 @@ domain_suffix_set:
   - miiverse.com
   - minecraft-services.net
   - minecraft.net
+  - minecraft.wiki
+  - minecraftforge.net
   - minecraftservices.com
   - minecraftshop.com
   - mirrorsedge.com
@@ -434,16 +458,19 @@ domain_suffix_set:
   - mirrorsedge2.com
   - mirrorsedge2d.com
   - mo.co
+  - mobimon.com.tw
   - modernwarships.com
   - modrinth.com
   - mojang.com
   - molesports.com
+  - muvluv-girls-garden.com
   - mysims.com
   - mysimsracing.com
   - mythicentertainment.com
   - mythicentertainment.net
   - mythicgames.com
   - n0vadesktop.com
+  - namemc.com
   - needforspeed.com
   - needforspeedboost.com
   - needforspeeddriftkings.com
@@ -459,6 +486,7 @@ domain_suffix_set:
   - needforspeedtimeattack.com
   - needforspeedundergroundeast.com
   - nentindo.net
+  - neoforged.net
   - newsupermariobrosu.com
   - nexon.co.jp
   - nexon.com
@@ -511,16 +539,22 @@ domain_suffix_set:
   - nintendoswitch.net
   - nintendoswitchtogether.com
   - nintendowii.com
+  - noxygames.com
+  - offworldindustries.com
+  - offworldindustries.net
   - op.gg
+  - optifine.net
   - origin.com
   - origin.tv
   - orithegame.com
   - pandanet-igs.com
+  - papermc.io
   - paragon.com
   - personaltrainermath.com
   - pinkcore.com
   - pinkcore.net
   - pjsekai.sega.jp
+  - planetminecraft.com
   - plantsvszombies2.com
   - play4free.com
   - playapex.com
@@ -565,17 +599,23 @@ domain_suffix_set:
   - polygon.com
   - popcap.com
   - priconne-redive.jp
+  - prismlauncher.org
   - projectapex.com
   - projectmoon.studio
+  - protondb.com
   - pubg.com
   - pvp.net
   - pvp.tv
   - pvzgw2.com
   - pvzheroes.com
+  - quiltmc.org
   - quixel.com
   - quixel.se
+  - r2modman.com
   - radgametools.com
   - ravensoftware.com
+  - rayark.download
+  - rayark.net
   - rblx.co
   - rblx.com
   - rblx.org
@@ -656,6 +696,7 @@ domain_suffix_set:
   - simcity.com
   - skate2.com
   - sketchfab.com
+  - skinswap.com
   - skport.com
   - skylanders.com
   - sledgehammergames.com
@@ -667,6 +708,8 @@ domain_suffix_set:
   - sonyentertainmentnetwork.com
   - spearhead.kr
   - speedhunters.com
+  - speedrun.com
+  - spigotmc.org
   - splatoon2tournament.com
   - spore.com
   - spyjinx.com
@@ -702,9 +745,11 @@ domain_suffix_set:
   - steamgames.com
   - steaminventoryhelper.com
   - steamos.cloud
+  - steampeek.hu
   - steampowered.com
   - steamserver.net
   - steamstatic.com
+  - steamunlocked.net
   - steamusercontent.com
   - stellasora.global
   - stellasora.jp
@@ -740,6 +785,8 @@ domain_suffix_set:
   - thesimssocial.com
   - thewitcher.com
   - thewonderful101.com
+  - thunderstore.io
+  - thunderstore.org
   - tiberiumalliances.com
   - tiburon.com
   - titanfall.com
@@ -800,6 +847,7 @@ domain_suffix_set:
   - worldseriesofwarzone.com
   - wotblitz.com
   - wowsblitz.com
+  - wplace.live
   - wtmobile.com
   - xbox
   - xbox.co

@@ -231,8 +231,11 @@
       "domain_regex": [
         "(cn-.*\\.bilivideo\\.(com|cn))",
         ".*p2p.*douyucdn\\.cn",
+        ".*p2p.*qq.com",
         ".*p2p.*qq\\.com",
+        ".*pcdn.*biliapi.net",
         ".*pcdn.*biliapi\\.net",
+        ".*pcdn.*youku.com",
         ".*pcdn.*youku\\.com",
         "^(.+)-p2p-(.+)\\.pull\\.yximgs\\.com$",
         "^(.+)-p2p-pull\\.(video|live)-voip\\.com$",

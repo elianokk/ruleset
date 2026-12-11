@@ -5,6 +5,7 @@
 | 来源 | 当前用途 | 标签或内容 |
 | :---: | :---: | :---: |
 | [V2Fly domain-list-community](https://github.com/v2fly/domain-list-community) | 社区分类、变化发现、品牌细则及拦截标签 | `category-*`、服务文件、`@cn`、`@!cn`、`@ads`、`@telemetry` |
+| [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | GeoSite 分类与平台细则交叉验证、新类别和平台候选发现 | 与 V2Fly 存在聚合血缘；差异先进入候选，不重复作为独立归属证据 |
 | [fastoo](https://www.nodeseek.com/space/6028) | 交叉验证补全 | 纯域名，无品牌或属性标签 |
 | [SukkaW/Surge](https://github.com/SukkaW/Surge) | 提交与变更文件的发现、冲突信号 | 读取提交与变更文件记录 |
 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 国内 DNS 加速覆盖差集提示 | `accelerated-domains.china.conf` |
@@ -14,7 +15,7 @@
 
 ## V2Fly 的文件标签与属性
 
-当前固定提交 [`af726614e140`](https://github.com/v2fly/domain-list-community/tree/af726614e140010acaafbc8f2c26899ba048de1e/data) 解析出 1,561 个文件或关联标签、122 个 category-* 分类，以及 41,522 条原始记录。全部 category-* 都参与解析。实际生成哪些业务规则，取决于分类注册表和边界映射。
+当前固定提交 [`af726614e140`](https://github.com/v2fly/domain-list-community/tree/af726614e140010acaafbc8f2c26899ba048de1e/data) 解析出 1,561 个文件或关联标签、122 个 category-* 分类，以及 41,522 条原始记录。八类对应的上游分类会展开为平台细则与汇总；每个文件的生成、合并、汇总或范围外状态见[上游去向清单](../.ruleset/source-dispositions.json)。
 
 | 标记 | 含义与本仓库用法 | 原始记录数 |
 | :---: | :---: | :---: |
@@ -24,7 +25,7 @@
 | `@!cn` | 名为 !cn 的海外区域属性 | 406 |
 | `@-!cn` | include 过滤时排除带 !cn 属性的记录 | — |
 
-`category-*` 是包含其他文件的分类清单；服务文件是平台规则；`@...` 是条目属性，三者用途不同。Ads 只取实际带 @ads 的记录，不把整个广告行业总类当成广告拦截表。
+`category-*` 是可展开的分类清单；服务文件是平台规则；`@...` 是条目属性，三者用途不同。目标分类中的已命名服务会生成细则，分类文件直接列出的未命名域名仍进入汇总；无法映射的条目保留明确状态，不静默丢弃。Ads 只取实际带 @ads 的记录，不把整个广告行业总类当成广告拦截表。
 
 ## 国内补充与业务边界
 
@@ -36,8 +37,8 @@
 
 [SukkaW/Surge](https://github.com/SukkaW/Surge) 同步时读取提交与变更文件记录；[dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) 用于加速覆盖差集。两者产生发现和复核信号，不自动覆盖既有业务边界。
 
-上游提交、哈希和血缘保存在 [.ruleset/source-lock.json](../.ruleset/source-lock.json)。同源转抄按同一 lineage_group 统计。官方声明、技术关联与受控实测按证据强度复核；社区分类本身不等于逐域名官方确权。
+上游提交、哈希和血缘保存在 [.ruleset/source-lock.json](../.ruleset/source-lock.json)。每个 V2Fly 文件的生成、汇总、合并、排除或范围外状态见[上游去向清单](../.ruleset/source-dispositions.json)。MetaCubeX 独有文件与域名差异保存在候选清单，供后续分类复核，不直接覆盖正式规则。官方声明、技术关联与受控实测按证据强度复核；社区分类本身不等于逐域名官方确权。
 
-编译器仓库只负责格式转换；MetaCubeX 聚合数据不参与独立归属确认。
+[MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 GeoSite `.list` 会展开 include 后与 V2Fly 的细则和分类逐文件、逐条目对比；仅记录差异与遗漏候选，不自动采纳，也不重复计为独立归属证据。
 
 [授权与署名](../NOTICE.md) · [PCDN 组件授权](../licenses/pcdn/NOTICE.md)

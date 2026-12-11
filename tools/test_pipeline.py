@@ -26,4 +26,36 @@ for offset in (12,15):
     assert not dead
 rec,dead=fail_record('no-such-domain.invalid',rec,start+dt.timedelta(days=18),'NXDOMAIN')
 assert dead and rec['observation_failures']==3
-print(json.dumps({'source_parser':'passed','cross_category_overlap':'passed','lifecycle_10_plus_3_6_9':'passed'}))
+# Classification output is a build gate: a named category member cannot vanish silently.
+repo=Path(__file__).resolve().parents[1]
+classification_path=repo/'.ruleset'/'classification-report.json'
+manifest_path=repo/'.ruleset'/'manifest.json'
+dispositions_path=repo/'.ruleset'/'source-dispositions.json'
+if classification_path.exists() and manifest_path.exists() and dispositions_path.exists():
+    report=json.loads(classification_path.read_text(encoding='utf-8'))
+    manifest=json.loads(manifest_path.read_text(encoding='utf-8'))
+    dispositions=json.loads(dispositions_path.read_text(encoding='utf-8'))
+    by_name={x['name']:x for x in manifest}
+    assert len(dispositions)==report['source_tags'], 'some upstream files lack a disposition'
+    assert not report.get('category_member_build_failures'), 'a named category member failed classification'
+    assert by_name.get('Apple Intelligence',{}).get('categories')==['AI Intl']
+    empty_by_name={x['name']:x for x in report.get('empty_items',[])}
+    assert by_name.get('Alibaba Cloud',{}).get('domain_rules',0)>0
+    assert 'Alibaba Cloud' not in empty_by_name
+    character_ai=empty_by_name.get('Character AI',{})
+    assert character_ai.get('reason_code')=='no-source-seed'
+    assert any('character.ai' in selector.get('domain_roots',[]) and selector.get('role')=='discovery-selector-only-not-verified-evidence' for selector in character_ai.get('source_selectors',[]))
+    assert not any(line=='DOMAIN-SUFFIX,alibabacloud.com' for line in (repo/'.ruleset'/'canonical'/'China-Native.canonical.txt').read_text(encoding='utf-8').splitlines())
+    assert len(report.get('source_region_exceptions',[]))==4
+    alibaba_cloud=(repo/'.ruleset'/'canonical'/'Alibaba Cloud.canonical.txt').read_text(encoding='utf-8')
+    assert all(f'DOMAIN,{d}' in alibaba_cloud for d in ('account-cn.alibabacloud.com','api.alibabacloud.com','cn.alibabacloud.com','status.alibabacloud.com'))
+    assert by_name.get('Bahamut',{}).get('categories')==['Games Intl','Media Intl']
+    for category in ('AI Intl','Games Intl','News Intl','Media Intl','Social Intl','Payments Intl','Crypto','Banks'):
+        assert by_name.get(category,{}).get('domain_rules',0)>0, f'empty category aggregate: {category}'
+    assert by_name.get('TikTok',{}).get('categories')==['Media Intl']
+    assert by_name.get('JPMorgan Chase US',{}).get('categories')==['Banks']
+    assert 'Alipay MO' in by_name and 'Alipay Macau' not in by_name
+    assert 'Princess Connect JP' in by_name and 'Princess Connect Japan' not in by_name
+    assert not any(x['name']=='ClawHub China' for x in manifest)
+    assert all(x['name'].endswith(' CN') for x in manifest if 'Foreign Direct' in x.get('categories',[]) and x['name'] not in ('Foreign Direct','China'))
+print(json.dumps({'source_parser':'passed','cross_category_overlap':'passed','lifecycle_10_plus_3_6_9':'passed','classification_accountability':'passed'}))

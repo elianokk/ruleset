@@ -1,3 +1,9 @@
+domain_set:
+  - account-cn.alibabacloud.com
+  - api.alibabacloud.com
+  - cn.alibabacloud.com
+  - status.alibabacloud.com
+
 domain_suffix_set:
   - 11222.cn
   - 1688.com

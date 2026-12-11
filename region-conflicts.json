@@ -1,10 +1,16 @@
 {
   "source": "https://static-file-global.353355.xyz/rules/cn-additional-list.txt",
-  "held_count": 56,
+  "held_count": 57,
   "conflicts": [
     {
       "domain": "alipayplus.com",
       "protected_rule": "alipayplus.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "ccb.com",
+      "protected_rule": "ru.ccb.com",
       "protected_kind": "DOMAIN-SUFFIX",
       "action": "held_from_China-Native"
     },
@@ -310,13 +316,13 @@
     },
     {
       "domain": "qtlglb.com",
-      "protected_rule": "steam.naeu.qtlglb.com",
+      "protected_rule": "steam.eca.qtlglb.com",
       "protected_kind": "DOMAIN-SUFFIX",
       "action": "held_from_China-Native"
     },
     {
       "domain": "weibo.com",
-      "protected_rule": "sg.weibo.com",
+      "protected_rule": "us.weibo.com",
       "protected_kind": "DOMAIN-SUFFIX",
       "action": "held_from_China-Native"
     },

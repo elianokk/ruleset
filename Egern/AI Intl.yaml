@@ -4,6 +4,10 @@ domain_set:
   - alkalimakersuite-pa.clients6.google.com
   - antigravity-pa.googleapis.com
   - antigravity.googleapis.com
+  - apple-relay.apple.com
+  - apple-relay.cloudflare.com
+  - apple-relay.fastly-edge.com
+  - apple-relay.mask.apple-dns.net
   - appsgenaiserver-pa.clients.google.com
   - appsgenaiserver-pa.clients6.google.com
   - appsgenaiserver-pa.googleapis.com
@@ -19,6 +23,7 @@ domain_set:
   - fireworks.ai
   - geminiweb-pa.clients.google.com
   - geminiweb-pa.clients6.google.com
+  - gspe1-ssl.ls.apple.com
   - ideogram.ai
   - inflection.ai
   - lumalabs.ai
@@ -55,6 +60,7 @@ domain_set:
   - z.ai
 
 domain_suffix_set:
+  - agentclientprotocol.com
   - ai.meta.com
   - ai.studio
   - aicode.googleapis.com
@@ -68,6 +74,9 @@ domain_suffix_set:
   - antigravity-unleash.goog
   - antigravity.google
   - antspace.dev
+  - anythingllm.com
+  - arena.ai
+  - artificialanalysis.ai
   - bard.google.com
   - cerebras.ai
   - chat.com
@@ -75,6 +84,7 @@ domain_suffix_set:
   - chatgpt.com
   - chatgpt.livekit.cloud
   - chatgpt.site
+  - chutes.ai
   - cici.com
   - ciciai.com
   - ciciaicdn.com
@@ -92,6 +102,8 @@ domain_suffix_set:
   - claudepages.dev
   - claudestudio.com
   - claudeusercontent.com
+  - clawhub.ai
+  - cline.bot
   - clipdrop.co
   - codeium.com
   - codeiumdata.com
@@ -99,11 +111,17 @@ domain_suffix_set:
   - coderabbit.gallery.vsassets.io
   - cohere.ai
   - cohere.com
+  - comfy.org
+  - comfyci.org
+  - comfyregistry.org
+  - commandcode.ai
+  - context7.com
   - copilot-stg.com
   - copilot.cloud.microsoft
   - copilot.com
   - copilot.microsoft.com
   - coze.com
+  - crewai.com
   - crixet.com
   - cursor-cdn.com
   - cursor.com
@@ -115,11 +133,18 @@ domain_suffix_set:
   - deepwiki.com
   - deepwiki.org
   - devin.ai
+  - diabrowser.com
+  - diabrowser.engineering
   - dify.ai
   - dola.com
+  - dreamgen.com
+  - duck.ai
   - elevenlabs.com
   - elevenlabs.io
   - elevenlabsusercontent.com
+  - envato-static.com
+  - envato.com
+  - envatousercontent.com
   - flow.google
   - flow.google.com
   - gateway.ai.cloudflare.com
@@ -138,6 +163,7 @@ domain_suffix_set:
   - grokbot.com
   - grokipedia.com
   - groq.com
+  - h2o.ai
   - hf.co
   - hf.space
   - host.livekit.cloud
@@ -147,13 +173,17 @@ domain_suffix_set:
   - jules.google
   - jules.google.com
   - kimi.ai
+  - kiro.dev
   - labs.google
   - labs.google.com
   - labstailwind.pa.googleapis.com
   - langchain.com
   - liveperson.net
   - llama.com
+  - lmstudio.ai
+  - lovart.ai
   - lpsnmedia.net
+  - magnific.com
   - makersuite.google.com
   - manus.im
   - manuscdn.com
@@ -165,11 +195,15 @@ domain_suffix_set:
   - minimax.io
   - mistral.ai
   - moonshot.ai
+  - mozilla.ai
   - muse.ai
   - notebook.google
   - notebook.google.com
   - notebooklm.google
   - notebooklm.google.com
+  - notegpt.io
+  - nousresearch.com
+  - novelai.net
   - oaistatic.com
   - oaistatsig.com
   - oaiusercontent.com
@@ -180,10 +214,15 @@ domain_suffix_set:
   - openai.com.cdn.cloudflare.net
   - openai.org
   - openaimerge.com
+  - openart.ai
+  - openclaw.ai
   - opencode.ai
   - openrouter.ai
+  - openspec.dev
+  - oystermercury.top
   - perplexity.ai
   - perplexity.com
+  - plannotator.ai
   - poe.com
   - poecdn.net
   - pplx.ai
@@ -194,10 +233,18 @@ domain_suffix_set:
   - replit.com
   - robinfrontend-pa.googleapis.com
   - searchgpt.com
+  - sider.ai
   - sora.com
+  - spicywriter.com
   - stitch.withgoogle.com
+  - syntx.ai
+  - talkai.info
+  - tapnow.ai
+  - themeforest.net
   - trae.ai
+  - tripo3d.ai
   - turn.livekit.cloud
+  - typesafe.ai
   - vibes.ai
   - windsurf.build
   - windsurf.com

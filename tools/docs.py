@@ -172,8 +172,12 @@ def rule_file_counts(build):
             extensions.add('.json')
         files = [p for p in (ROOT / client).iterdir() if p.is_file() and p.suffix in extensions]
         by_client[client] = {'files': len(files), 'formats': dict(sorted(Counter(p.suffix for p in files).items()))}
-    result = {'rule_sets': len(build['rules']), 'rule_files': sum(r['files'] for r in by_client.values()),
-              'clients': by_client, 'scope': 'rule subscription files in eight client directories; excludes README, examples, icons and Geo data'}
+    for client, detail in by_client.items():
+        folder = ROOT / client
+        rule_files = [p for p in folder.iterdir() if p.is_file() and p.suffix in ({CLIENTS[client], '.yaml'} if client in {'Mihomo','Stash'} else ({CLIENTS[client], '.json'} if client == 'sing-box' else {CLIENTS[client]}))]
+        detail['rule_sets'] = len({p.stem for p in rule_files})
+    result = {'rule_sets': by_client.get('Quantumult-X', {}).get('rule_sets', 0), 'rule_files': sum(r['files'] for r in by_client.values()),
+              'count_source': 'Quantumult-X actual subscription files', 'clients': by_client, 'scope': 'rule subscription files in eight client directories; excludes README, examples, icons and Geo data'}
     save('.ruleset/rule-file-counts.json', json.dumps(result, ensure_ascii=False, indent=2))
     return result
 
@@ -223,6 +227,7 @@ def source_table():
     return '''| 来源 | 当前用途 | 标签或内容 |
 | --- | --- | --- |
 | [V2Fly domain-list-community](https://github.com/v2fly/domain-list-community) | 社区分类、变化发现、品牌细则及拦截标签 | `category-*`、服务文件、`@cn`、`@!cn`、`@ads`、`@telemetry` |
+| [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | GeoSite 分类与平台细则交叉验证、新类别和平台候选发现 | 与 V2Fly 存在聚合血缘；差异先进入候选，不重复作为独立归属证据 |
 | [fastoo](https://www.nodeseek.com/space/6028) | 交叉验证补全 | 纯域名，无品牌或属性标签 |
 | [SukkaW/Surge](https://github.com/SukkaW/Surge) | 提交与变更文件的发现、冲突信号 | 读取提交与变更文件记录 |
 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 国内 DNS 加速覆盖差集提示 | `accelerated-domains.china.conf` |
@@ -234,14 +239,13 @@ def source_table():
 def homepage(build):
     repo = build['repository']
     server, raw = urls(repo)
-    date = beijing_date(build['built_at_utc'])
     badge_base = 'https://img.shields.io/badge/'
-    update_badge = badge_base + quote('更新', safe='') + '-' + quote(date, safe='') + '-2f81f7?style=flat-square'
-    count_badge = badge_base + quote('规则集合', safe='') + '-' + str(len(build['rules'])) + '-238636?style=flat-square'
+    count_json = quote(raw + '/.ruleset/rule-file-counts.json', safe='')
+    count_query = quote('$[\"clients\"][\"Quantumult-X\"][\"rule_sets\"]', safe='')
+    count_badge = badge_base + 'dynamic/json?url=' + count_json + '&query=' + count_query + '&label=' + quote('规则集合', safe='') + '&color=238636&style=flat-square'
     badges = ('<p align="center">\n'
               f'  <a href="{server}/{repo}/actions/workflows/build-and-publish.yml"><img src="{server}/{repo}/actions/workflows/build-and-publish.yml/badge.svg" alt="Build and publish rules"></a>\n'
-              f'  <a href=".ruleset/build-manifest.json"><img src="{update_badge}" alt="更新：{date}"></a>\n'
-              f'  <a href="CATALOG.md"><img src="{count_badge}" alt="规则集合：{len(build["rules"]):,}"></a>\n'
+              f'  <a href="CATALOG.md"><img src="{count_badge}" alt="规则集合（Quantumult X 实际文件数）"></a>\n'
               '</p>')
     lines = ['<h1 align="center">🧭 ruleset</h1>', badges,
              '自维护的分流规则仓库，适用于 Mihomo（Clash Meta）、Stash、Surge、Loon、Quantumult X、Egern、Shadowrocket、sing-box，提供国内直连、国际服务分流、PCDN 拦截、广告过滤与遥测拦截订阅；同时维护 Country MMDB、ASN MMDB、GeoIP、GeoSite 数据资源和共享图标库。',
@@ -255,7 +259,7 @@ def homepage(build):
               '- **业务分区**：按实际运营区域划分中国大陆业务与国际业务。China 汇总大陆直连，China-Native 和 Foreign Direct 分别整理本土业务、外国企业的大陆业务；国际部分保留平台细则与八类汇总。',
               '- **直连生命周期**：每天分批检查到期记录。连续 10 个自然日确认失败后，再于第 3、6、9 天观察；仍失败才移入确定失效文件。成功恢复会重置失败过程，暂存与确定失效记录分别保存。',
               '- **谨慎判定失效**：先检查 DNS 解析器健康，再要求两个独立解析器共同返回 NXDOMAIN。超时、SERVFAIL、HTTP 403/404 或 ping 不通均不直接判死；DNS 存活也不等于已证明中国大陆网络可直连。',
-              '- **新平台与变化发现**：跟踪 V2Fly 的新服务文件与分类变化，结合 SukkaW 提交变更和国内 DNS 覆盖差集生成候选及复核线索。新平台需完成归类后进入正式规则，同源转抄不重复计算为独立证据。',
+              '- **新平台与变化发现**：完整展开 V2Fly 相关分类，自动为新增平台生成细则；MetaCubeX 分类差异、SukkaW 提交变化和国内 DNS 覆盖差集进入候选与冲突审计。同源转抄不重复计算为独立证据；所有上游文件在 source-dispositions 清单中都有去向。',
               '- **增量构建与去重**：记录来源版本及编译输入摘要，复用未变化的 MRS / SRS；PCDN、Ads、Telemetry 的域名从分流集合中去重，避免同时出现在拦截与放行规则中。',
               '- **规则与 IP 数据**：分流订阅目前包含精确域名、域名后缀，拦截集合另含关键词与正则，按客户端能力输出；IP 数据单独提供为 Country MMDB、ASN MMDB 和 GeoIP，尚未合并为八客户端的 IP 订阅。',
               '## 🌐 八类汇总']
@@ -268,7 +272,7 @@ def homepage(build):
               '## 🔄 自动更新',
               '每天北京时间 03:30 自动更新。账户名和仓库名由构建环境读取，生成对应的订阅地址；将图片上传到 icons/ 后，自动更新共享图标订阅。',
               '## 🤝 致谢', source_table(),
-              '[上游标签索引](docs/UPSTREAM-TAGS.md) · [来源分工](docs/SOURCES.md) · [AGPL-3.0](LICENSE) · [授权与署名](NOTICE.md)',
+              '[上游标签索引](docs/UPSTREAM-TAGS.md) · [来源分工](docs/SOURCES.md) · [GPL-3.0](LICENSE) · [授权与署名](NOTICE.md)',
               f'反馈规则问题时，请在 [Issues]({server}/{repo}/issues) 附上客户端、规则名和相关域名。']
     save('README.md', '\n\n'.join(_paragraph_blocks(lines)))
 
@@ -298,9 +302,9 @@ def client_readme(build, client):
               '## 🛡️ 拦截集合', table(build, BLOCKS, client=client),
               '## 📋 平台细则',
               '更新时间按北京时间记录，规则内容未变化时保留原日期。',
-              '| 细则 | 所属集合 | 域名条数 | 更新时间 | 订阅 |', '| :---: | :---: | :---: | :---: | :---: |']
+              '| 细则 | 域名条数 | 更新时间 | 订阅 |', '| :---: | :---: | :---: | :---: |']
     for row in fine_rows(build):
-        lines.append(f'| {row["name"]} | {", ".join(row["categories"])} | {row["total"]:,} | {build["rule_update_dates"][row["name"]]} | {subscription(build, client, row["name"], compact=True)} |')
+        lines.append(f'| {row["name"]} | {row["total"]:,} | {build["rule_update_dates"][row["name"]]} | {subscription(build, client, row["name"], compact=True)} |')
     lines += ['[致谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)']
     save(f'{client}/README.md', '\n\n'.join(_paragraph_blocks(lines)))
 
@@ -325,21 +329,21 @@ def source_docs(build):
     categories = [name for name in source.direct if name.startswith('category-')]
     lines = ['# 致谢', '[返回首页](../README.md) · [全部标签索引](UPSTREAM-TAGS.md)', source_table(),
              '## V2Fly 的文件标签与属性',
-             f'当前固定提交 [`{commit[:12]}`](https://github.com/v2fly/domain-list-community/tree/{commit}/data) 解析出 {len(source.direct):,} 个文件或关联标签、{len(categories)} 个 category-* 分类，以及 {len(source.rules):,} 条原始记录。全部 category-* 都参与解析。实际生成哪些业务规则，取决于分类注册表和边界映射。',
+             f'当前固定提交 [`{commit[:12]}`](https://github.com/v2fly/domain-list-community/tree/{commit}/data) 解析出 {len(source.direct):,} 个文件或关联标签、{len(categories)} 个 category-* 分类，以及 {len(source.rules):,} 条原始记录。八类对应的上游分类会展开为平台细则与汇总；每个文件的生成、合并、汇总或范围外状态见[上游去向清单](../.ruleset/source-dispositions.json)。',
              '| 标记 | 含义与本仓库用法 | 原始记录数 |', '| --- | --- | ---: |',
              f'| `@ads` | 广告属性，生成 Ads | {attrs["ads"]} |',
              f'| `@telemetry` | 遥测属性，生成 Telemetry；与 Ads 重复时保留在 Ads | {attrs["telemetry"]} |',
              f'| `@cn` | 条目的大陆区域属性，配合业务边界分类 | {attrs["cn"]} |',
              f'| `@!cn` | 名为 !cn 的海外区域属性 | {attrs["!cn"]} |',
              '| `@-!cn` | include 过滤时排除带 !cn 属性的记录 | — |',
-             '`category-*` 是包含其他文件的分类清单；服务文件是平台规则；`@...` 是条目属性，三者用途不同。Ads 只取实际带 @ads 的记录，不把整个广告行业总类当成广告拦截表。',
+             '`category-*` 是可展开的分类清单；服务文件是平台规则；`@...` 是条目属性，三者用途不同。目标分类中的已命名服务会生成细则，分类文件直接列出的未命名域名仍进入汇总；无法映射的条目保留明确状态，不静默丢弃。Ads 只取实际带 @ads 的记录，不把整个广告行业总类当成广告拦截表。',
              '## 国内补充与业务边界',
              f'[fastoo](https://www.nodeseek.com/space/6028) 维护的[域名清单]({SOURCE_URL}) 用于交叉验证补全 China-Native，当前成功快照含 {build["source_valid_domain_count"]:,} 个唯一域名。清单仅含域名；构建时与已有规则和国际业务例外对照，冲突条目暂缓并入，其余补齐 China-Native。平台细则沿用服务分类，冲突见[清单](../region-conflicts.json)。',
              '例如 `z.ai` 的国际业务与 `zchat.z.ai` 的大陆业务分别处理。域名注册主体、备案、IP 所在地和实际业务区域分别记录，不能用其中一项替代全部判断。',
              '## 变化发现与证据',
              '[SukkaW/Surge](https://github.com/SukkaW/Surge) 同步时读取提交与变更文件记录；[dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) 用于加速覆盖差集。两者产生发现和复核信号，不自动覆盖既有业务边界。',
-             '上游提交、哈希和血缘保存在 [.ruleset/source-lock.json](../.ruleset/source-lock.json)。同源转抄按同一 lineage_group 统计。官方声明、技术关联与受控实测按证据强度复核；社区分类本身不等于逐域名官方确权。',
-             '编译器仓库只负责格式转换；MetaCubeX 聚合数据不参与独立归属确认。',
+             '上游提交、哈希和血缘保存在 [.ruleset/source-lock.json](../.ruleset/source-lock.json)。每个 V2Fly 文件的生成、汇总、合并、排除或范围外状态见[上游去向清单](../.ruleset/source-dispositions.json)。MetaCubeX 独有文件与域名差异保存在候选清单，供后续分类复核，不直接覆盖正式规则。官方声明、技术关联与受控实测按证据强度复核；社区分类本身不等于逐域名官方确权。',
+             '[MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 GeoSite `.list` 会展开 include 后与 V2Fly 的细则和分类逐文件、逐条目对比；仅记录差异与遗漏候选，不自动采纳，也不重复计为独立归属证据。',
              '[授权与署名](../NOTICE.md) · [PCDN 组件授权](../licenses/pcdn/NOTICE.md)']
     save('docs/SOURCES.md', '\n\n'.join(_paragraph_blocks(lines)))
     index = {'repository': 'v2fly/domain-list-community', 'commit': commit, 'attribute_records': dict(attrs), 'tags': []}

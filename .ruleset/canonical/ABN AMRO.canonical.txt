@@ -1,2 +1,0 @@
-DOMAIN,abnamro.com
-DOMAIN,www.abnamro.com

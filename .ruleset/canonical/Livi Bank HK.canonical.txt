@@ -1,0 +1,2 @@
+DOMAIN,livibank.com
+DOMAIN,www.livibank.com

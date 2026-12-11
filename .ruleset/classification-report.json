@@ -126,202 +126,33 @@
     "category-wiki-cn"
   ],
   "source_tags": 1561,
-  "generated": 826,
-  "empty_no_facts": 77,
+  "generated": 973,
+  "empty_no_facts": 74,
   "source_region_conflicts": [
     {
       "side": "China-Native",
       "kind": "suffix",
-      "value": "alipayplus.com",
-      "conflicting_international": "alipayplus.com",
+      "value": "chinamobile.com",
+      "conflicting_international": "speedtest.hk.chinamobile.com",
       "action": "held; no broadened or invented replacement",
       "source": {
-        "source": "alibaba",
-        "line": 156,
-        "raw": "alipayplus.com",
-        "label": "alibaba"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "myhuaweicloud.com",
-      "conflicting_international": "as-south-201.myhuaweicloud.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "huaweicloud",
-        "line": 86,
-        "raw": "myhuaweicloud.com",
-        "label": "huaweicloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "larksuite.com",
-      "conflicting_international": "larksuite.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "lark-global",
-        "line": 22,
-        "raw": "larksuite.com  # 京ICP备16045432号-3 lark",
-        "label": "lark-global"
+        "source": "chinamobile",
+        "line": 3,
+        "raw": "chinamobile.com",
+        "label": "chinamobile"
       }
     },
     {
       "side": "China-Native",
       "kind": "suffix",
       "value": "tencentcos.com.cn",
-      "conflicting_international": "sa-saopaulo.tencentcos.com.cn",
+      "conflicting_international": "ap-singapore.tencentcos.com.cn",
       "action": "held; no broadened or invented replacement",
       "source": {
         "source": "qcloud",
         "line": 163,
         "raw": "tencentcos.com.cn",
         "label": "qcloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "myqcloud.com",
-      "conflicting_international": "ap-mumbai.myqcloud.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "qcloud",
-        "line": 71,
-        "raw": "myqcloud.com",
-        "label": "qcloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "tencentcos.com",
-      "conflicting_international": "ap-jakarta.tencentcos.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "qcloud",
-        "line": 162,
-        "raw": "tencentcos.com",
-        "label": "qcloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "exact",
-      "value": "account-cn.alibabacloud.com",
-      "conflicting_international": "alibabacloud.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "alibabacloud",
-        "line": 11,
-        "raw": "full:account-cn.alibabacloud.com @cn",
-        "label": "alibabacloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "weibo.com",
-      "conflicting_international": "my.weibo.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "sina",
-        "line": 25,
-        "raw": "weibo.com",
-        "label": "sina"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "exact",
-      "value": "status.alibabacloud.com",
-      "conflicting_international": "alibabacloud.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "alibabacloud",
-        "line": 14,
-        "raw": "full:status.alibabacloud.com @cn",
-        "label": "alibabacloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "xiaomi.com",
-      "conflicting_international": "global.market.xiaomi.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "xiaomi",
-        "line": 18,
-        "raw": "xiaomi.com",
-        "label": "xiaomi"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "exact",
-      "value": "cn.alibabacloud.com",
-      "conflicting_international": "alibabacloud.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "alibabacloud",
-        "line": 13,
-        "raw": "full:cn.alibabacloud.com @cn",
-        "label": "alibabacloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "tripcdn.com",
-      "conflicting_international": "ak-s.tripcdn.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "ctrip",
-        "line": 42,
-        "raw": "tripcdn.com",
-        "label": "ctrip"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "mi.com",
-      "conflicting_international": "c.mi.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "xiaomi",
-        "line": 9,
-        "raw": "mi.com",
-        "label": "xiaomi"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "cdn20.com",
-      "conflicting_international": "licdn.cn.cdn20.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "wangsu",
-        "line": 3,
-        "raw": "cdn20.com",
-        "label": "wangsu"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "qq.com",
-      "conflicting_international": "wetv.qq.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "tencent",
-        "line": 26,
-        "raw": "qq.com",
-        "label": "tencent"
       }
     },
     {
@@ -340,27 +171,27 @@
     {
       "side": "China-Native",
       "kind": "suffix",
-      "value": "tencentcos.cn",
-      "conflicting_international": "ap-mumbai.tencentcos.cn",
+      "value": "myqcloud.com",
+      "conflicting_international": "sgp.file.myqcloud.com",
       "action": "held; no broadened or invented replacement",
       "source": {
         "source": "qcloud",
-        "line": 161,
-        "raw": "tencentcos.cn",
+        "line": 71,
+        "raw": "myqcloud.com",
         "label": "qcloud"
       }
     },
     {
       "side": "China-Native",
       "kind": "suffix",
-      "value": "larksuitecdn.com",
-      "conflicting_international": "larksuitecdn.com",
+      "value": "tripcdn.com",
+      "conflicting_international": "aw-s.tripcdn.com",
       "action": "held; no broadened or invented replacement",
       "source": {
-        "source": "lark-global",
-        "line": 25,
-        "raw": "larksuitecdn.com  # 京ICP备16045432号-45 Larksuite",
-        "label": "lark-global"
+        "source": "ctrip",
+        "line": 42,
+        "raw": "tripcdn.com",
+        "label": "ctrip"
       }
     },
     {
@@ -373,6 +204,84 @@
         "source": "lark-global",
         "line": 28,
         "raw": "larksuiteimg.com  # 京ICP备16045432号-61 飞书图片API",
+        "label": "lark-global"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "qq.com",
+      "conflicting_international": "wetv.qq.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "tencent",
+        "line": 26,
+        "raw": "qq.com",
+        "label": "tencent"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "larksuite.com",
+      "conflicting_international": "larksuite.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "lark-global",
+        "line": 22,
+        "raw": "larksuite.com  # 京ICP备16045432号-3 lark",
+        "label": "lark-global"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "alipayplus.com",
+      "conflicting_international": "alipayplus.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "alibaba",
+        "line": 156,
+        "raw": "alipayplus.com",
+        "label": "alibaba"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "cdn20.com",
+      "conflicting_international": "licdn.cn.cdn20.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "wangsu",
+        "line": 3,
+        "raw": "cdn20.com",
+        "label": "wangsu"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "myhuaweicloud.com",
+      "conflicting_international": "eu-west-1.myhuaweicloud.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "huaweicloud",
+        "line": 86,
+        "raw": "myhuaweicloud.com",
+        "label": "huaweicloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "larksuitecdn.com",
+      "conflicting_international": "larksuitecdn.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "lark-global",
+        "line": 25,
+        "raw": "larksuitecdn.com  # 京ICP备16045432号-45 Larksuite",
         "label": "lark-global"
       }
     },
@@ -392,28 +301,2515 @@
     {
       "side": "China-Native",
       "kind": "suffix",
-      "value": "chinamobile.com",
-      "conflicting_international": "speedtest.hk.chinamobile.com",
+      "value": "tencentcos.cn",
+      "conflicting_international": "na-toronto.tencentcos.cn",
       "action": "held; no broadened or invented replacement",
       "source": {
-        "source": "chinamobile",
-        "line": 3,
-        "raw": "chinamobile.com",
-        "label": "chinamobile"
+        "source": "qcloud",
+        "line": 161,
+        "raw": "tencentcos.cn",
+        "label": "qcloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "mi.com",
+      "conflicting_international": "c.mi.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "xiaomi",
+        "line": 9,
+        "raw": "mi.com",
+        "label": "xiaomi"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "xiaomi.com",
+      "conflicting_international": "global.market.xiaomi.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "xiaomi",
+        "line": 18,
+        "raw": "xiaomi.com",
+        "label": "xiaomi"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "tencentcos.com",
+      "conflicting_international": "ap-bangkok.tencentcos.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "qcloud",
+        "line": 162,
+        "raw": "tencentcos.com",
+        "label": "qcloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "weibo.com",
+      "conflicting_international": "sg.weibo.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "sina",
+        "line": 25,
+        "raw": "weibo.com",
+        "label": "sina"
+      }
+    }
+  ],
+  "source_region_exceptions": [
+    {
+      "side": "China-Native",
+      "kind": "exact",
+      "value": "cn.alibabacloud.com",
+      "upstream_non_cn_scope": "alibabacloud.com",
+      "action": "allow only this explicit @cn exact host; do not broaden it to a suffix or infer other mainland hosts",
+      "source": {
+        "source": "alibabacloud",
+        "line": 13,
+        "raw": "full:cn.alibabacloud.com @cn",
+        "label": "alibabacloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "exact",
+      "value": "status.alibabacloud.com",
+      "upstream_non_cn_scope": "alibabacloud.com",
+      "action": "allow only this explicit @cn exact host; do not broaden it to a suffix or infer other mainland hosts",
+      "source": {
+        "source": "alibabacloud",
+        "line": 14,
+        "raw": "full:status.alibabacloud.com @cn",
+        "label": "alibabacloud"
       }
     },
     {
       "side": "China-Native",
       "kind": "exact",
       "value": "api.alibabacloud.com",
-      "conflicting_international": "alibabacloud.com",
-      "action": "held; no broadened or invented replacement",
+      "upstream_non_cn_scope": "alibabacloud.com",
+      "action": "allow only this explicit @cn exact host; do not broaden it to a suffix or infer other mainland hosts",
       "source": {
         "source": "alibabacloud",
         "line": 12,
         "raw": "full:api.alibabacloud.com @cn",
         "label": "alibabacloud"
       }
+    },
+    {
+      "side": "China-Native",
+      "kind": "exact",
+      "value": "account-cn.alibabacloud.com",
+      "upstream_non_cn_scope": "alibabacloud.com",
+      "action": "allow only this explicit @cn exact host; do not broaden it to a suffix or infer other mainland hosts",
+      "source": {
+        "source": "alibabacloud",
+        "line": 11,
+        "raw": "full:account-cn.alibabacloud.com @cn",
+        "label": "alibabacloud"
+      }
+    }
+  ],
+  "empty_status_legend": {
+    "no-source-seed": "当前已配置来源快照和人工种子中没有匹配记录；不代表现实中不存在该服务或域名。",
+    "held-with-candidates": "已配置来源命中候选记录，但由于明确的区域、业务边界或分类保护规则暂缓输出；不表示服务不存在。",
+    "held-no-source-seed": "规则因业务边界或分类保护规则被暂缓，但当前配置的来源/种子没有匹配记录；这是来源覆盖与规则安全的双重缺口，不表示服务不存在。",
+    "unsupported-only": "来源命中存在，但当前规则格式无法表达这些记录。",
+    "source-present-unresolved": "有上游记录，但没有可安全输出的规则；需要审查对应来源与冲突。",
+    "unexplained-empty": "当前数据无法解释空产物；必须进入审查清单，不能视为已核实无域名。"
+  },
+  "empty_items": [
+    {
+      "name": "ABC Australia News",
+      "categories": [
+        "News Intl"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "ABC Australia",
+          "tags": [],
+          "domain_roots": [
+            "abc.net.au/news"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "News Intl",
+          "requested_name": "ABC Australia",
+          "status": "excluded/held: /news 路径无法转域名规则",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Airstar Bank HK",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "天星银行",
+          "tags": [],
+          "domain_roots": [
+            "airstarbank.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "天星银行",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Airwallex",
+      "categories": [
+        "Payments Intl"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Airwallex",
+          "tags": [],
+          "domain_roots": [
+            "airwallex.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Payments Intl",
+          "requested_name": "Airwallex",
+          "status": "excluded/held: shared global root may include mainland operations; needs regional endpoints",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Ally Bank US",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Ally Bank",
+          "tags": [],
+          "domain_roots": [
+            "ally.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Ally Bank",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "American Express Payments",
+      "categories": [
+        "Payments Intl"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "American Express",
+          "tags": [],
+          "domain_roots": [
+            "americanexpress.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Payments Intl",
+          "requested_name": "American Express",
+          "status": "excluded/held: 品牌主域同时有银行与支付，缺少专用端点",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Amex National Bank",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Amex National Bank",
+          "tags": [],
+          "domain_roots": [
+            "americanexpress.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Amex National Bank",
+          "status": "excluded/held: 共享 American Express 主域，无法与支付网关按域名可靠拆分",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Ant Bank HK",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "蚂蚁银行香港",
+          "tags": [],
+          "domain_roots": [
+            "antbank.hk"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "蚂蚁银行香港",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Apple Pay",
+      "categories": [
+        "Payments Intl"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Apple Pay",
+          "tags": [],
+          "domain_roots": [
+            "apple-pay-gateway.apple.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Payments Intl",
+          "requested_name": "Apple Pay",
+          "status": "excluded/held: 支付网关可能跨地区共用，当前来源不能排除中国大陆业务",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Arkham",
+      "categories": [
+        "Crypto"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Arkham",
+          "tags": [],
+          "domain_roots": [
+            "arkhamintelligence.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Crypto",
+          "requested_name": "Arkham",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "BBC",
+      "categories": [
+        "News Intl"
+      ],
+      "reason_code": "held-with-candidates",
+      "source_tags": [
+        "bbc"
+      ],
+      "source_records": 28,
+      "selector_record_hits": 32,
+      "source_selectors": [
+        {
+          "requested_name": "BBC",
+          "tags": [],
+          "domain_roots": [
+            "bbc.co.uk",
+            "bbc.com",
+            "bbci.co.uk",
+            "bbcmedia.co.uk"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "News Intl",
+          "requested_name": "BBC",
+          "status": "excluded/held: BBC news and entertainment share the same roots; dedicated news-only endpoints were not established",
+          "upstream_records": 4,
+          "portable_rules": 0,
+          "held_portable_rules": 4
+        },
+        {
+          "category": "News Intl",
+          "requested_name": "bbc",
+          "status": "excluded/held: BBC news and entertainment share the same roots; dedicated news-only endpoints were not established",
+          "upstream_records": 28,
+          "portable_rules": 0,
+          "held_portable_rules": 28
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "BMO CA",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "BMO",
+          "tags": [],
+          "domain_roots": [
+            "bmo.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "BMO",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "BNP Paribas FR",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "BNP Paribas",
+          "tags": [],
+          "domain_roots": [
+            "group.bnpparibas"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "BNP Paribas",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Bangkok Bank TH",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Bangkok Bank",
+          "tags": [],
+          "domain_roots": [
+            "bangkokbank.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Bangkok Bank",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Bank of America US",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Bank of America",
+          "tags": [],
+          "domain_roots": [
+            "bankofamerica.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Bank of America",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Bank of East Asia HK",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "东亚银行",
+          "tags": [],
+          "domain_roots": [
+            "hkbea.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "东亚银行",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Bank of Taiwan TW",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "台湾银行",
+          "tags": [],
+          "domain_roots": [
+            "bot.com.tw"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "台湾银行",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Basescan",
+      "categories": [
+        "Crypto"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Basescan",
+          "tags": [],
+          "domain_roots": [
+            "basescan.org"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Crypto",
+          "requested_name": "Basescan",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "BscScan",
+      "categories": [
+        "Crypto"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "BscScan",
+          "tags": [],
+          "domain_roots": [
+            "bscscan.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Crypto",
+          "requested_name": "BscScan",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "CBC News",
+      "categories": [
+        "News Intl"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "CBC News",
+          "tags": [],
+          "domain_roots": [
+            "cbc.ca/news"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "News Intl",
+          "requested_name": "CBC News",
+          "status": "excluded/held: /news 路径无法转域名规则",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "CIMB MY",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "CIMB",
+          "tags": [],
+          "domain_roots": [
+            "cimb.com",
+            "cimb.com.my"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "CIMB",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "CTBC TW",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "中国信托",
+          "tags": [],
+          "domain_roots": [
+            "ctbcbank.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "中国信托",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Cathay United Bank TW",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "国泰世华",
+          "tags": [],
+          "domain_roots": [
+            "cathaybk.com.tw"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "国泰世华",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Character AI",
+      "categories": [
+        "AI Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Character.ai",
+          "tags": [],
+          "domain_roots": [
+            "character.ai"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "AI Intl",
+          "requested_name": "Character.ai",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Chime",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Chime",
+          "tags": [],
+          "domain_roots": [],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Chime",
+          "status": "excluded/held: 附件更正：金融科技平台，不按银行实体发布",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Coinbase",
+      "categories": [
+        "Crypto"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Coinbase",
+          "tags": [
+            "coinbase"
+          ],
+          "domain_roots": [],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Crypto",
+          "requested_name": "Coinbase",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Crunchyroll",
+      "categories": [
+        "Media Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Crunchyroll",
+          "tags": [
+            "crunchyroll"
+          ],
+          "domain_roots": [],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Media Intl",
+          "requested_name": "Crunchyroll",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Deutsche Bank DE",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Deutsche Bank",
+          "tags": [],
+          "domain_roots": [
+            "db.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Deutsche Bank",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "DexScreener",
+      "categories": [
+        "Crypto"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "DexScreener",
+          "tags": [],
+          "domain_roots": [
+            "dexscreener.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Crypto",
+          "requested_name": "DexScreener",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "E Sun Bank TW",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "玉山银行",
+          "tags": [],
+          "domain_roots": [
+            "esunbank.com.tw"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "玉山银行",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Etherscan",
+      "categories": [
+        "Crypto"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Etherscan",
+          "tags": [
+            "etherscan"
+          ],
+          "domain_roots": [],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Crypto",
+          "requested_name": "Etherscan",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "France 24",
+      "categories": [
+        "News Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "France 24",
+          "tags": [],
+          "domain_roots": [
+            "france24.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "News Intl",
+          "requested_name": "France 24",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "GameSpot",
+      "categories": [
+        "Games Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "GameSpot",
+          "tags": [],
+          "domain_roots": [
+            "gamespot.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Games Intl",
+          "requested_name": "GameSpot",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Goldman Sachs US",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Goldman Sachs",
+          "tags": [],
+          "domain_roots": [
+            "marcus.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Goldman Sachs",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Google Pay Wallet",
+      "categories": [
+        "Payments Intl"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Google Pay / Google Wallet",
+          "tags": [],
+          "domain_roots": [
+            "pay.google.com",
+            "payments.google.com",
+            "wallet.google"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Payments Intl",
+          "requested_name": "Google Pay / Google Wallet",
+          "status": "excluded/held: 支付/钱包共享主机边界需核验，当前不以推测端点补齐",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "ING NL",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "ING",
+          "tags": [],
+          "domain_roots": [
+            "ing.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "ING",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "JCB Payments",
+      "categories": [
+        "Payments Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "JCB",
+          "tags": [],
+          "domain_roots": [
+            "global.jcb"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Payments Intl",
+          "requested_name": "JCB",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Kasikornbank TH",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Kasikornbank",
+          "tags": [],
+          "domain_roots": [
+            "kasikornbank.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Kasikornbank",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "LINE Bank TW",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "LINE Bank TW",
+          "tags": [],
+          "domain_roots": [
+            "linebank.com.tw"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "LINE Bank TW",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "LINE Music",
+      "categories": [
+        "Media Intl"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "LINE Music",
+          "tags": [],
+          "domain_roots": [
+            "music.line.me"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Media Intl",
+          "requested_name": "LINE Music",
+          "status": "excluded/held: 仅有上级 LINE 通用域，需音乐专用端点",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Leonardo AI",
+      "categories": [
+        "AI Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Leonardo.ai",
+          "tags": [],
+          "domain_roots": [
+            "leonardo.ai"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "AI Intl",
+          "requested_name": "Leonardo.ai",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Lloyds GB",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Lloyds",
+          "tags": [],
+          "domain_roots": [
+            "lloydsbank.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Lloyds",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Lovable",
+      "categories": [
+        "AI Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Lovable",
+          "tags": [],
+          "domain_roots": [
+            "lovable.dev"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "AI Intl",
+          "requested_name": "Lovable",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Macquarie AU",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Macquarie",
+          "tags": [],
+          "domain_roots": [
+            "macquarie.com.au"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Macquarie",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Maybank MY",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Maybank",
+          "tags": [],
+          "domain_roots": [
+            "maybank.com",
+            "maybank2u.com.my"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Maybank",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Mercury",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Mercury",
+          "tags": [],
+          "domain_roots": [],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Mercury",
+          "status": "excluded/held: 附件更正：金融科技平台，不按银行实体发布",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "MoneyGram",
+      "categories": [
+        "Payments Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "MoneyGram",
+          "tags": [],
+          "domain_roots": [
+            "moneygram.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Payments Intl",
+          "requested_name": "MoneyGram",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "NHK World",
+      "categories": [
+        "News Intl"
+      ],
+      "reason_code": "held-with-candidates",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 1,
+      "source_selectors": [
+        {
+          "requested_name": "NHK World",
+          "tags": [],
+          "domain_roots": [
+            "nhk.or.jp"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "News Intl",
+          "requested_name": "NHK World",
+          "status": "excluded/held: nhk.or.jp 同时包含新闻与非新闻节目，需专用新闻端点证据",
+          "upstream_records": 1,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "PBS NewsHour",
+      "categories": [
+        "News Intl"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "PBS NewsHour",
+          "tags": [],
+          "domain_roots": [
+            "pbs.org/newshour"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "News Intl",
+          "requested_name": "PBS NewsHour",
+          "status": "excluded/held: 新闻与非新闻共用 pbs.org，来源只含整域，路径无法转域名规则",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "PNC US",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "PNC",
+          "tags": [],
+          "domain_roots": [
+            "pnc.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "PNC",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Product Hunt",
+      "categories": [
+        "Social Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Product Hunt",
+          "tags": [],
+          "domain_roots": [
+            "producthunt.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Social Intl",
+          "requested_name": "Product Hunt",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Public IPFS Gateways",
+      "categories": [
+        "Crypto"
+      ],
+      "reason_code": "held-with-candidates",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 21,
+      "source_selectors": [
+        {
+          "requested_name": "公共 IPFS 网关",
+          "tags": [
+            "category-ipfs"
+          ],
+          "domain_roots": [],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Crypto",
+          "requested_name": "公共 IPFS 网关",
+          "status": "excluded/held: 通用 IPFS 网关不等于加密资产专用服务；保留候选而非自动归入 Crypto",
+          "upstream_records": 21,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Revolut",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Revolut",
+          "tags": [],
+          "domain_roots": [
+            "revolut.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Revolut",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Samsung Pay",
+      "categories": [
+        "Payments Intl"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Samsung Pay",
+          "tags": [],
+          "domain_roots": [
+            "samsungpay.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Payments Intl",
+          "requested_name": "Samsung Pay",
+          "status": "excluded/held: 跨地区共享端点，缺少海外独立业务证据",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Scotiabank CA",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Scotiabank",
+          "tags": [],
+          "domain_roots": [
+            "scotiabank.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Scotiabank",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Shop Pay",
+      "categories": [
+        "Payments Intl"
+      ],
+      "reason_code": "held-with-candidates",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 1,
+      "source_selectors": [
+        {
+          "requested_name": "Shop Pay",
+          "tags": [],
+          "domain_roots": [
+            "shop.app"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Payments Intl",
+          "requested_name": "Shop Pay",
+          "status": "excluded/held: shop.app 同时为通用购物服务，不能整域当支付专用",
+          "upstream_records": 1,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Sky News",
+      "categories": [
+        "News Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Sky News",
+          "tags": [],
+          "domain_roots": [
+            "news.sky.com",
+            "skynews.com.au"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "News Intl",
+          "requested_name": "Sky News",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "SoFi US",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "SoFi",
+          "tags": [],
+          "domain_roots": [
+            "sofi.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "SoFi",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Societe Generale FR",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Société Générale",
+          "tags": [],
+          "domain_roots": [
+            "societegenerale.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Société Générale",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Sourcegraph Cody",
+      "categories": [
+        "AI Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Sourcegraph Cody",
+          "tags": [],
+          "domain_roots": [
+            "cody.dev"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "AI Intl",
+          "requested_name": "Sourcegraph Cody",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Standard Chartered HK",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "渣打香港",
+          "tags": [],
+          "domain_roots": [
+            "sc.com/hk"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "渣打香港",
+          "status": "excluded/held: /hk 与 /cn 共用 sc.com，域名规则无法拆分",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Standard Chartered Intl",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "held-with-candidates",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 1,
+      "source_selectors": [
+        {
+          "requested_name": "Standard Chartered",
+          "tags": [],
+          "domain_roots": [
+            "sc.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "Standard Chartered",
+          "status": "excluded/held: sc.com 同时承载大陆与海外路径，仅域名规则无法排除 /cn",
+          "upstream_records": 1,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "TD Bank US",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "TD Bank US",
+          "tags": [],
+          "domain_roots": [
+            "td.com/us"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "TD Bank US",
+          "status": "excluded/held: /us 路径无法区分 TD 全球主域",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "TD CA",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "TD Canada",
+          "tags": [],
+          "domain_roots": [
+            "td.com/ca"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "TD Canada",
+          "status": "excluded/held: /ca 路径无法区分 TD 全球主域",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Tabnine",
+      "categories": [
+        "AI Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Tabnine",
+          "tags": [],
+          "domain_roots": [
+            "tabnine.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "AI Intl",
+          "requested_name": "Tabnine",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Taishin Bank TW",
+      "categories": [
+        "Banks"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "台新银行",
+          "tags": [],
+          "domain_roots": [
+            "taishinbank.com.tw"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Banks",
+          "requested_name": "台新银行",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "The Telegraph",
+      "categories": [
+        "News Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "The Telegraph",
+          "tags": [],
+          "domain_roots": [
+            "telegraph.co.uk"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "News Intl",
+          "requested_name": "The Telegraph",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "TuneIn",
+      "categories": [
+        "Media Intl"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "TuneIn",
+          "tags": [],
+          "domain_roots": [
+            "tunein.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Media Intl",
+          "requested_name": "TuneIn",
+          "status": "excluded/held: broad platform includes other categories; dedicated media-only endpoint evidence required",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Vercel v0",
+      "categories": [
+        "AI Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Vercel v0",
+          "tags": [],
+          "domain_roots": [
+            "v0.dev",
+            "v0.app"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "AI Intl",
+          "requested_name": "Vercel v0",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Weights and Biases",
+      "categories": [
+        "AI Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Weights & Biases",
+          "tags": [],
+          "domain_roots": [
+            "wandb.ai",
+            "wandb.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "AI Intl",
+          "requested_name": "Weights & Biases",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Western Union",
+      "categories": [
+        "Payments Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "Western Union",
+          "tags": [],
+          "domain_roots": [
+            "westernunion.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Payments Intl",
+          "requested_name": "Western Union",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "Xbox Cloud Gaming",
+      "categories": [
+        "Games Intl"
+      ],
+      "reason_code": "held-with-candidates",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 5,
+      "source_selectors": [
+        {
+          "requested_name": "Xbox Cloud Gaming",
+          "tags": [],
+          "domain_roots": [
+            "xboxlive.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Games Intl",
+          "requested_name": "Xbox Cloud Gaming",
+          "status": "excluded/held: 使用 Xbox 细则；现有共享 Xbox Live 域名不能证明云游戏专用",
+          "upstream_records": 5,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "YouTube Music",
+      "categories": [
+        "Media Intl"
+      ],
+      "reason_code": "held-no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "YouTube Music",
+          "tags": [],
+          "domain_roots": [
+            "music.youtube.com"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Media Intl",
+          "requested_name": "YouTube Music",
+          "status": "excluded/held: 共享 YouTube，归 YouTube 细则；不靠猜测增加仅音乐主机",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "friDay Video",
+      "categories": [
+        "Media Intl"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "friDay 影音",
+          "tags": [],
+          "domain_roots": [
+            "video.friday.tw"
+          ],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Media Intl",
+          "requested_name": "friDay 影音",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
+    },
+    {
+      "name": "imToken",
+      "categories": [
+        "Crypto"
+      ],
+      "reason_code": "no-source-seed",
+      "source_tags": [],
+      "source_records": 0,
+      "selector_record_hits": 0,
+      "source_selectors": [
+        {
+          "requested_name": "imToken",
+          "tags": [
+            "imtoken"
+          ],
+          "domain_roots": [],
+          "mode": "intl",
+          "role": "discovery-selector-only-not-verified-evidence"
+        }
+      ],
+      "requested_status": [
+        {
+          "category": "Crypto",
+          "requested_name": "imToken",
+          "status": "no source/seed",
+          "upstream_records": 0,
+          "portable_rules": 0,
+          "held_portable_rules": 0
+        }
+      ],
+      "region_conflicts": []
     }
   ],
   "requested_status": [
@@ -1396,7 +3792,7 @@
     {
       "category": "News Intl",
       "requested_name": "CNA",
-      "output_name": "CNA Taiwan",
+      "output_name": "CNA TW",
       "status": "generated",
       "upstream_records": 1,
       "portable_rules": 1,
@@ -1409,9 +3805,10 @@
       "output_name": "BBC",
       "status": "excluded/held: BBC news and entertainment share the same roots; dedicated news-only endpoints were not established",
       "upstream_records": 4,
-      "portable_rules": 4,
+      "portable_rules": 0,
       "unsupported_records": 0,
-      "unsupported_preview": []
+      "unsupported_preview": [],
+      "held_portable_rules": 4
     },
     {
       "category": "News Intl",
@@ -1884,20 +4281,6 @@
       "unsupported_preview": [
         {
           "source": "netflix",
-          "line": 31,
-          "kind": "regexp",
-          "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
-          "raw": "regexp:(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
-        },
-        {
-          "source": "netflix",
-          "line": 29,
-          "kind": "regexp",
-          "value": "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
-          "raw": "regexp:(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$"
-        },
-        {
-          "source": "netflix",
           "line": 28,
           "kind": "regexp",
           "value": "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
@@ -1905,10 +4288,24 @@
         },
         {
           "source": "netflix",
+          "line": 31,
+          "kind": "regexp",
+          "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
+          "raw": "regexp:(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
+        },
+        {
+          "source": "netflix",
           "line": 30,
           "kind": "regexp",
           "value": "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
           "raw": "regexp:(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$"
+        },
+        {
+          "source": "netflix",
+          "line": 29,
+          "kind": "regexp",
+          "value": "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
+          "raw": "regexp:(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$"
         }
       ]
     },
@@ -2061,10 +4458,10 @@
     {
       "category": "Media Intl",
       "requested_name": "巴哈姆特动画疯",
-      "output_name": "Bahamut Anime",
-      "status": "no source/seed",
-      "upstream_records": 0,
-      "portable_rules": 0,
+      "output_name": "Bahamut",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -3749,7 +6146,7 @@
     {
       "category": "Banks",
       "requested_name": "中银香港",
-      "output_name": "BOCHK",
+      "output_name": "BOCHK HK",
       "status": "generated",
       "upstream_records": 1,
       "portable_rules": 1,
@@ -3769,7 +6166,7 @@
     {
       "category": "Banks",
       "requested_name": "恒生银行",
-      "output_name": "Hang Seng",
+      "output_name": "Hang Seng HK",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -3779,7 +6176,7 @@
     {
       "category": "Banks",
       "requested_name": "东亚银行",
-      "output_name": "Bank of East Asia",
+      "output_name": "Bank of East Asia HK",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -3809,7 +6206,7 @@
     {
       "category": "Banks",
       "requested_name": "众安银行",
-      "output_name": "ZA Bank",
+      "output_name": "ZA Bank HK",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 1,
@@ -3819,7 +6216,7 @@
     {
       "category": "Banks",
       "requested_name": "Mox Bank",
-      "output_name": "Mox Bank",
+      "output_name": "Mox Bank HK",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 1,
@@ -3829,7 +6226,7 @@
     {
       "category": "Banks",
       "requested_name": "汇立银行",
-      "output_name": "WeLab Bank",
+      "output_name": "WeLab Bank HK",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -3839,7 +6236,7 @@
     {
       "category": "Banks",
       "requested_name": "理慧银行",
-      "output_name": "Livi Bank",
+      "output_name": "Livi Bank HK",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -3849,7 +6246,7 @@
     {
       "category": "Banks",
       "requested_name": "天星银行",
-      "output_name": "Airstar Bank",
+      "output_name": "Airstar Bank HK",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -3869,7 +6266,7 @@
     {
       "category": "Banks",
       "requested_name": "富融银行",
-      "output_name": "Fusion Bank",
+      "output_name": "Fusion Bank HK",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -3879,7 +6276,7 @@
     {
       "category": "Banks",
       "requested_name": "大西洋银行",
-      "output_name": "BNU Macau",
+      "output_name": "BNU MO",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 1,
@@ -3899,7 +6296,7 @@
     {
       "category": "Banks",
       "requested_name": "华侨银行",
-      "output_name": "OCBC",
+      "output_name": "OCBC SG",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -3909,7 +6306,7 @@
     {
       "category": "Banks",
       "requested_name": "大华银行",
-      "output_name": "UOB",
+      "output_name": "UOB SG",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -3929,7 +6326,7 @@
     {
       "category": "Banks",
       "requested_name": "GXS Bank",
-      "output_name": "GXS Bank",
+      "output_name": "GXS Bank SG",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -3939,7 +6336,7 @@
     {
       "category": "Banks",
       "requested_name": "Maybank",
-      "output_name": "Maybank",
+      "output_name": "Maybank MY",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -3949,7 +6346,7 @@
     {
       "category": "Banks",
       "requested_name": "CIMB",
-      "output_name": "CIMB",
+      "output_name": "CIMB MY",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -3959,7 +6356,7 @@
     {
       "category": "Banks",
       "requested_name": "Bangkok Bank",
-      "output_name": "Bangkok Bank",
+      "output_name": "Bangkok Bank TH",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -3969,7 +6366,7 @@
     {
       "category": "Banks",
       "requested_name": "Kasikornbank",
-      "output_name": "Kasikornbank",
+      "output_name": "Kasikornbank TH",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -3979,7 +6376,7 @@
     {
       "category": "Banks",
       "requested_name": "JPMorgan Chase",
-      "output_name": "JPMorgan Chase",
+      "output_name": "JPMorgan Chase US",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -3989,7 +6386,7 @@
     {
       "category": "Banks",
       "requested_name": "Bank of America",
-      "output_name": "Bank of America",
+      "output_name": "Bank of America US",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4009,7 +6406,7 @@
     {
       "category": "Banks",
       "requested_name": "Wells Fargo",
-      "output_name": "Wells Fargo",
+      "output_name": "Wells Fargo US",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -4019,7 +6416,7 @@
     {
       "category": "Banks",
       "requested_name": "Capital One",
-      "output_name": "Capital One",
+      "output_name": "Capital One US",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -4029,7 +6426,7 @@
     {
       "category": "Banks",
       "requested_name": "U.S. Bank",
-      "output_name": "US Bank",
+      "output_name": "U.S. Bank US",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -4039,7 +6436,7 @@
     {
       "category": "Banks",
       "requested_name": "PNC",
-      "output_name": "PNC",
+      "output_name": "PNC US",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4059,7 +6456,7 @@
     {
       "category": "Banks",
       "requested_name": "Truist",
-      "output_name": "Truist",
+      "output_name": "Truist US",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -4079,7 +6476,7 @@
     {
       "category": "Banks",
       "requested_name": "Goldman Sachs",
-      "output_name": "Goldman Sachs Marcus",
+      "output_name": "Goldman Sachs US",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4089,7 +6486,7 @@
     {
       "category": "Banks",
       "requested_name": "Ally Bank",
-      "output_name": "Ally Bank",
+      "output_name": "Ally Bank US",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4099,7 +6496,7 @@
     {
       "category": "Banks",
       "requested_name": "SoFi",
-      "output_name": "SoFi",
+      "output_name": "SoFi US",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4129,7 +6526,7 @@
     {
       "category": "Banks",
       "requested_name": "HSBC UK",
-      "output_name": "HSBC UK",
+      "output_name": "HSBC GB",
       "status": "generated",
       "upstream_records": 2,
       "portable_rules": 2,
@@ -4139,7 +6536,7 @@
     {
       "category": "Banks",
       "requested_name": "Barclays",
-      "output_name": "Barclays",
+      "output_name": "Barclays GB",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -4149,7 +6546,7 @@
     {
       "category": "Banks",
       "requested_name": "Lloyds",
-      "output_name": "Lloyds",
+      "output_name": "Lloyds GB",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4159,7 +6556,7 @@
     {
       "category": "Banks",
       "requested_name": "NatWest",
-      "output_name": "NatWest",
+      "output_name": "NatWest GB",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -4189,7 +6586,7 @@
     {
       "category": "Banks",
       "requested_name": "UBS",
-      "output_name": "UBS",
+      "output_name": "UBS CH",
       "status": "generated",
       "upstream_records": 1,
       "portable_rules": 1,
@@ -4199,8 +6596,8 @@
     {
       "category": "Banks",
       "requested_name": "Deutsche Bank",
-      "output_name": "Deutsche Bank",
-      "status": "excluded/held: shared global root may include mainland operations; needs regional endpoints",
+      "output_name": "Deutsche Bank DE",
+      "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
       "unsupported_records": 0,
@@ -4209,7 +6606,7 @@
     {
       "category": "Banks",
       "requested_name": "BNP Paribas",
-      "output_name": "BNP Paribas",
+      "output_name": "BNP Paribas FR",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4219,7 +6616,7 @@
     {
       "category": "Banks",
       "requested_name": "ING",
-      "output_name": "ING",
+      "output_name": "ING NL",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4229,7 +6626,7 @@
     {
       "category": "Banks",
       "requested_name": "Société Générale",
-      "output_name": "Societe Generale",
+      "output_name": "Societe Generale FR",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4239,7 +6636,7 @@
     {
       "category": "Banks",
       "requested_name": "ABN AMRO",
-      "output_name": "ABN AMRO",
+      "output_name": "ABN AMRO NL",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -4259,7 +6656,7 @@
     {
       "category": "Banks",
       "requested_name": "Monzo",
-      "output_name": "Monzo",
+      "output_name": "Monzo GB",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 1,
@@ -4269,7 +6666,7 @@
     {
       "category": "Banks",
       "requested_name": "Starling Bank",
-      "output_name": "Starling Bank",
+      "output_name": "Starling Bank GB",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -4279,7 +6676,7 @@
     {
       "category": "Banks",
       "requested_name": "N26",
-      "output_name": "N26",
+      "output_name": "N26 DE",
       "status": "generated",
       "upstream_records": 3,
       "portable_rules": 3,
@@ -4289,7 +6686,7 @@
     {
       "category": "Banks",
       "requested_name": "Bunq",
-      "output_name": "Bunq",
+      "output_name": "Bunq NL",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -4309,7 +6706,7 @@
     {
       "category": "Banks",
       "requested_name": "三菱日联",
-      "output_name": "MUFG Japan",
+      "output_name": "MUFG JP",
       "status": "generated",
       "upstream_records": 1,
       "portable_rules": 1,
@@ -4319,7 +6716,7 @@
     {
       "category": "Banks",
       "requested_name": "三井住友",
-      "output_name": "SMBC Japan",
+      "output_name": "SMBC JP",
       "status": "generated",
       "upstream_records": 1,
       "portable_rules": 1,
@@ -4329,7 +6726,7 @@
     {
       "category": "Banks",
       "requested_name": "瑞穗",
-      "output_name": "Mizuho Japan",
+      "output_name": "Mizuho JP",
       "status": "generated",
       "upstream_records": 1,
       "portable_rules": 1,
@@ -4339,7 +6736,7 @@
     {
       "category": "Banks",
       "requested_name": "乐天银行",
-      "output_name": "Rakuten Bank Japan",
+      "output_name": "Rakuten Bank JP",
       "status": "generated",
       "upstream_records": 1,
       "portable_rules": 1,
@@ -4349,7 +6746,7 @@
     {
       "category": "Banks",
       "requested_name": "Sony Bank",
-      "output_name": "Sony Bank Japan",
+      "output_name": "Sony Bank JP",
       "status": "generated",
       "upstream_records": 1,
       "portable_rules": 1,
@@ -4359,7 +6756,7 @@
     {
       "category": "Banks",
       "requested_name": "KB 国民银行",
-      "output_name": "KB Bank Korea",
+      "output_name": "KB Bank KR",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 1,
@@ -4369,7 +6766,7 @@
     {
       "category": "Banks",
       "requested_name": "新韩银行",
-      "output_name": "Shinhan Bank Korea",
+      "output_name": "Shinhan Bank KR",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 1,
@@ -4379,7 +6776,7 @@
     {
       "category": "Banks",
       "requested_name": "Toss Bank",
-      "output_name": "Toss Bank",
+      "output_name": "Toss Bank KR",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 1,
@@ -4389,7 +6786,7 @@
     {
       "category": "Banks",
       "requested_name": "台湾银行",
-      "output_name": "Bank of Taiwan",
+      "output_name": "Bank of Taiwan TW",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4399,7 +6796,7 @@
     {
       "category": "Banks",
       "requested_name": "国泰世华",
-      "output_name": "Cathay United Bank",
+      "output_name": "Cathay United Bank TW",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4409,7 +6806,7 @@
     {
       "category": "Banks",
       "requested_name": "中国信托",
-      "output_name": "CTBC",
+      "output_name": "CTBC TW",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4419,7 +6816,7 @@
     {
       "category": "Banks",
       "requested_name": "玉山银行",
-      "output_name": "E Sun Bank",
+      "output_name": "E Sun Bank TW",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4429,7 +6826,7 @@
     {
       "category": "Banks",
       "requested_name": "台新银行",
-      "output_name": "Taishin Bank",
+      "output_name": "Taishin Bank TW",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4439,7 +6836,7 @@
     {
       "category": "Banks",
       "requested_name": "LINE Bank TW",
-      "output_name": "LINE Bank Taiwan",
+      "output_name": "LINE Bank TW",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4449,7 +6846,7 @@
     {
       "category": "Banks",
       "requested_name": "RBC",
-      "output_name": "RBC Canada",
+      "output_name": "RBC CA",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -4459,7 +6856,7 @@
     {
       "category": "Banks",
       "requested_name": "TD Canada",
-      "output_name": "TD Canada",
+      "output_name": "TD CA",
       "status": "excluded/held: /ca 路径无法区分 TD 全球主域",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4469,8 +6866,8 @@
     {
       "category": "Banks",
       "requested_name": "Scotiabank",
-      "output_name": "Scotiabank",
-      "status": "excluded/held: shared global root may include mainland operations; needs regional endpoints",
+      "output_name": "Scotiabank CA",
+      "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
       "unsupported_records": 0,
@@ -4479,7 +6876,7 @@
     {
       "category": "Banks",
       "requested_name": "BMO",
-      "output_name": "BMO",
+      "output_name": "BMO CA",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4489,7 +6886,7 @@
     {
       "category": "Banks",
       "requested_name": "CIBC",
-      "output_name": "CIBC",
+      "output_name": "CIBC CA",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -4499,7 +6896,7 @@
     {
       "category": "Banks",
       "requested_name": "EQ Bank",
-      "output_name": "EQ Bank",
+      "output_name": "EQ Bank CA",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -4509,7 +6906,7 @@
     {
       "category": "Banks",
       "requested_name": "Commonwealth Bank",
-      "output_name": "Commonwealth Bank",
+      "output_name": "Commonwealth Bank AU",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -4519,7 +6916,7 @@
     {
       "category": "Banks",
       "requested_name": "ANZ",
-      "output_name": "ANZ",
+      "output_name": "ANZ AU",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -4529,7 +6926,7 @@
     {
       "category": "Banks",
       "requested_name": "Westpac",
-      "output_name": "Westpac",
+      "output_name": "Westpac AU",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -4539,7 +6936,7 @@
     {
       "category": "Banks",
       "requested_name": "NAB",
-      "output_name": "NAB",
+      "output_name": "NAB AU",
       "status": "generated",
       "upstream_records": 1,
       "portable_rules": 1,
@@ -4549,7 +6946,7 @@
     {
       "category": "Banks",
       "requested_name": "Macquarie",
-      "output_name": "Macquarie",
+      "output_name": "Macquarie AU",
       "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
@@ -4563,6 +6960,16 @@
       "status": "generated",
       "upstream_records": 1,
       "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Apple Intelligence",
+      "output_name": "Apple Intelligence",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -5527,6 +7934,1676 @@
       "unsupported_preview": []
     },
     {
+      "category": "Games Intl",
+      "requested_name": "2kgames",
+      "output_name": "2K Games",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "6park",
+      "output_name": "6Park",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "7tv",
+      "output_name": "7Tv",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "9news",
+      "output_name": "9News",
+      "status": "generated",
+      "upstream_records": 14,
+      "portable_rules": 14,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "9to5",
+      "output_name": "9To5",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "abc",
+      "output_name": "Abc",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "activision-blizzard",
+      "output_name": "Activision Blizzard",
+      "status": "generated",
+      "upstream_records": 52,
+      "portable_rules": 52,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "anime",
+      "output_name": "Anime",
+      "status": "generated",
+      "upstream_records": 21,
+      "portable_rules": 21,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "apple-music",
+      "output_name": "Apple Music",
+      "status": "generated",
+      "upstream_records": 11,
+      "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "apple-podcasts",
+      "output_name": "Apple Podcasts",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "appledaily",
+      "output_name": "Appledaily",
+      "status": "generated",
+      "upstream_records": 32,
+      "portable_rules": 32,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "archiveofourown",
+      "output_name": "Archiveofourown",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "artstation",
+      "output_name": "ArtStation",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "asproex",
+      "output_name": "Asproex",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "attwatchtv",
+      "output_name": "Attwatchtv",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "bahamut",
+      "output_name": "Bahamut",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "bamtech",
+      "output_name": "Bamtech",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "bangumi",
+      "output_name": "Bangumi",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "bbc",
+      "output_name": "BBC",
+      "status": "excluded/held: BBC news and entertainment share the same roots; dedicated news-only endpoints were not established",
+      "upstream_records": 28,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member",
+      "held_portable_rules": 28
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "bestchange",
+      "output_name": "Bestchange",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "bitflyer",
+      "output_name": "bitFlyer",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "bitsquare",
+      "output_name": "Bitsquare",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "boomerang",
+      "output_name": "Boomerang",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "boxun",
+      "output_name": "Boxun",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "bushiroad",
+      "output_name": "Bushiroad",
+      "status": "generated",
+      "upstream_records": 32,
+      "portable_rules": 32,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "bytedance-ai-!cn",
+      "output_name": "ByteDance AI Intl",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "c-span",
+      "output_name": "C-SPAN",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "cabletv",
+      "output_name": "Cabletv",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "cbs",
+      "output_name": "Cbs",
+      "status": "generated",
+      "upstream_records": 29,
+      "portable_rules": 29,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "chesscom",
+      "output_name": "Chesscom",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "cnbeta",
+      "output_name": "Cnbeta",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "coinone",
+      "output_name": "Coinone",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "comfy",
+      "output_name": "Comfy",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "comfy-ui-launcher",
+      "output_name": "ComfyUI Launcher",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "copymanga",
+      "output_name": "Copymanga",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "dailymail",
+      "output_name": "Dailymail",
+      "status": "generated",
+      "upstream_records": 17,
+      "portable_rules": 17,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "dandanplay",
+      "output_name": "Dandanplay",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "dandanzan",
+      "output_name": "Dandanzan",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "deribit",
+      "output_name": "Deribit",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "deviantart",
+      "output_name": "Deviantart",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "dlsite",
+      "output_name": "Dlsite",
+      "status": "generated",
+      "upstream_records": 10,
+      "portable_rules": 10,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "dowjones",
+      "output_name": "Dowjones",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "envato",
+      "output_name": "Envato",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "epochmediagroup",
+      "output_name": "Epochmediagroup",
+      "status": "generated",
+      "upstream_records": 68,
+      "portable_rules": 68,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "espn",
+      "output_name": "Espn",
+      "status": "generated",
+      "upstream_records": 11,
+      "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "falungong",
+      "output_name": "Falungong",
+      "status": "generated",
+      "upstream_records": 131,
+      "portable_rules": 131,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "fanfiction",
+      "output_name": "Fanfiction",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "ficbook",
+      "output_name": "Ficbook",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "formula1",
+      "output_name": "Formula1",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "forza",
+      "output_name": "Forza",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "fox",
+      "output_name": "Fox",
+      "status": "generated",
+      "upstream_records": 245,
+      "portable_rules": 245,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "ftv",
+      "output_name": "Ftv",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "gannett",
+      "output_name": "Gannett",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "gimy",
+      "output_name": "Gimy",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "globalvoices",
+      "output_name": "Globalvoices",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "globo",
+      "output_name": "Globo",
+      "status": "generated",
+      "upstream_records": 40,
+      "portable_rules": 40,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "goodreads",
+      "output_name": "Goodreads",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "guo",
+      "output_name": "Guo",
+      "status": "generated",
+      "upstream_records": 21,
+      "portable_rules": 21,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "harpercollins",
+      "output_name": "Harpercollins",
+      "status": "generated",
+      "upstream_records": 20,
+      "portable_rules": 20,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "hketgroup",
+      "output_name": "Hketgroup",
+      "status": "generated",
+      "upstream_records": 11,
+      "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "hotstar",
+      "output_name": "Hotstar",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 5,
+      "unsupported_records": 1,
+      "unsupported_preview": [
+        {
+          "source": "hotstar",
+          "line": 7,
+          "kind": "regexp",
+          "value": "^hses[1-7]?\\.akamaized\\.net$",
+          "raw": "regexp:^hses[1-7]?\\.akamaized\\.net$"
+        }
+      ],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "icable",
+      "output_name": "Icable",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "imdb",
+      "output_name": "Imdb",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "infowars",
+      "output_name": "Infowars",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "itunes",
+      "output_name": "Itunes",
+      "status": "generated",
+      "upstream_records": 48,
+      "portable_rules": 48,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "iyf",
+      "output_name": "Iyf",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "kanzhongguo",
+      "output_name": "Kanzhongguo",
+      "status": "generated",
+      "upstream_records": 16,
+      "portable_rules": 16,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "kingkonglive",
+      "output_name": "Kingkonglive",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "kinopoisk",
+      "output_name": "Kinopoisk",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "kraken",
+      "output_name": "Kraken",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "kucoin",
+      "output_name": "KuCoin",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "lastfm",
+      "output_name": "Lastfm",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "lighter",
+      "output_name": "Lighter",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "likee",
+      "output_name": "Likee",
+      "status": "generated",
+      "upstream_records": 35,
+      "portable_rules": 35,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "localbitcoins",
+      "output_name": "Localbitcoins",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "londonreal",
+      "output_name": "Londonreal",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "manhuagui",
+      "output_name": "Manhuagui",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "manorama",
+      "output_name": "Manorama",
+      "status": "generated",
+      "upstream_records": 12,
+      "portable_rules": 12,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "manoto",
+      "output_name": "Manoto",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "marvel",
+      "output_name": "Marvel",
+      "status": "generated",
+      "upstream_records": 10,
+      "portable_rules": 10,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "matters",
+      "output_name": "Matters",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "mediachinesegroup",
+      "output_name": "Mediachinesegroup",
+      "status": "generated",
+      "upstream_records": 21,
+      "portable_rules": 21,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "metacritic",
+      "output_name": "Metacritic",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "misskey-universe",
+      "output_name": "Misskey Universe",
+      "status": "generated",
+      "upstream_records": 32,
+      "portable_rules": 32,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "mojang",
+      "output_name": "Mojang",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "mudvod",
+      "output_name": "Mudvod",
+      "status": "generated",
+      "upstream_records": 10,
+      "portable_rules": 10,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "myradio",
+      "output_name": "Myradio",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "nationalgeographic",
+      "output_name": "Nationalgeographic",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "nbcuniversal",
+      "output_name": "Nbcuniversal",
+      "status": "generated",
+      "upstream_records": 33,
+      "portable_rules": 33,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "neowin",
+      "output_name": "Neowin",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "newscorp",
+      "output_name": "Newscorp",
+      "status": "generated",
+      "upstream_records": 152,
+      "portable_rules": 152,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "newsmax",
+      "output_name": "Newsmax",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "nexo",
+      "output_name": "Nexo",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "nhk",
+      "output_name": "NHK",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "nikkan-gendai",
+      "output_name": "Nikkan Gendai",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "nikkei",
+      "output_name": "Nikkei",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "now",
+      "output_name": "Now",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "now",
+      "output_name": "Now",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "nypost",
+      "output_name": "Nypost",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "oan",
+      "output_name": "Oan",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "ok",
+      "output_name": "OK",
+      "status": "generated",
+      "upstream_records": 19,
+      "portable_rules": 19,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "okko",
+      "output_name": "Okko",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "olevod",
+      "output_name": "Olevod",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "openrec",
+      "output_name": "Openrec",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "origin",
+      "output_name": "Origin",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "pbs",
+      "output_name": "Pbs",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "pixiv",
+      "output_name": "Pixiv",
+      "status": "generated",
+      "upstream_records": 11,
+      "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "reagroup",
+      "output_name": "Reagroup",
+      "status": "generated",
+      "upstream_records": 32,
+      "portable_rules": 32,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "realclear",
+      "output_name": "Realclear",
+      "status": "generated",
+      "upstream_records": 17,
+      "portable_rules": 17,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "rossiyasegodnya",
+      "output_name": "Rossiyasegodnya",
+      "status": "generated",
+      "upstream_records": 18,
+      "portable_rules": 18,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "rt",
+      "output_name": "Rt",
+      "status": "generated",
+      "upstream_records": 112,
+      "portable_rules": 112,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "rthk",
+      "output_name": "Rthk",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "ruleoflaw",
+      "output_name": "Ruleoflaw",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "rutube",
+      "output_name": "Rutube",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Banks",
+      "requested_name": "sberbank",
+      "output_name": "Sberbank RU",
+      "status": "generated",
+      "upstream_records": 18,
+      "portable_rules": 18,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "setn",
+      "output_name": "Setn",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "showtimeanytime",
+      "output_name": "Showtimeanytime",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "singtaonewscorp",
+      "output_name": "Singtaonewscorp",
+      "status": "generated",
+      "upstream_records": 18,
+      "portable_rules": 18,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "sky",
+      "output_name": "Sky",
+      "status": "generated",
+      "upstream_records": 12,
+      "portable_rules": 12,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "sonemic",
+      "output_name": "Sonemic",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "sonypictures",
+      "output_name": "Sonypictures",
+      "status": "generated",
+      "upstream_records": 14,
+      "portable_rules": 14,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "soundofhope",
+      "output_name": "Soundofhope",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "starplus",
+      "output_name": "Starplus",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "steamunlocked",
+      "output_name": "Steamunlocked",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "straitsx",
+      "output_name": "Straitsx",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "subscene",
+      "output_name": "Subscene",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Banks",
+      "requested_name": "tbank-ru",
+      "output_name": "Tbank Ru RU",
+      "status": "generated",
+      "upstream_records": 112,
+      "portable_rules": 112,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "thesun",
+      "output_name": "Thesun",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "thetype",
+      "output_name": "Thetype",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "thomsonreuters",
+      "output_name": "Thomsonreuters",
+      "status": "generated",
+      "upstream_records": 32,
+      "portable_rules": 32,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "tmdb",
+      "output_name": "Tmdb",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "tokyo-sports",
+      "output_name": "Tokyo Sports",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "tubi",
+      "output_name": "Tubi",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "tvb",
+      "output_name": "Tvb",
+      "status": "generated",
+      "upstream_records": 13,
+      "portable_rules": 13,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "tvdb",
+      "output_name": "Tvdb",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "visualarts",
+      "output_name": "Visualarts",
+      "status": "generated",
+      "upstream_records": 14,
+      "portable_rules": 14,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "volmoe",
+      "output_name": "Volmoe",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "voxmedia",
+      "output_name": "Voxmedia",
+      "status": "generated",
+      "upstream_records": 16,
+      "portable_rules": 16,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "wallhaven",
+      "output_name": "Wallhaven",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "wantmedia",
+      "output_name": "Wantmedia",
+      "status": "generated",
+      "upstream_records": 14,
+      "portable_rules": 14,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "watchout",
+      "output_name": "Watchout",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "webnovel",
+      "output_name": "Webnovel",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "wink",
+      "output_name": "Wink",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "wisekey",
+      "output_name": "Wisekey",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "wwe",
+      "output_name": "Wwe",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "wynd",
+      "output_name": "Wynd",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "ycombinator",
+      "output_name": "Ycombinator",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "zb",
+      "output_name": "ZB",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "zee",
+      "output_name": "Zee",
+      "status": "generated",
+      "upstream_records": 22,
+      "portable_rules": 22,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "zeetv",
+      "output_name": "Zeetv",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "zynga",
+      "output_name": "Zynga",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "China-Native",
       "requested_name": "Zhipu",
       "output_name": "Zhipu",
@@ -5878,8 +9955,8 @@
     },
     {
       "category": "China-Native",
-      "requested_name": "ClawHub China",
-      "output_name": "ClawHub China",
+      "requested_name": "ClawHub Mirror",
+      "output_name": "ClawHub Mirror",
       "status": "generated",
       "upstream_records": 1,
       "portable_rules": 1,
@@ -5977,7 +10054,89 @@
       "unsupported_preview": []
     }
   ],
+  "category_sources": {
+    "AI Intl": {
+      "source_files": [
+        "category-ai-!cn"
+      ],
+      "source_records": 230,
+      "inline_rules": 61,
+      "named_service_files": 23
+    },
+    "Games Intl": {
+      "source_files": [
+        "category-games-!cn"
+      ],
+      "source_records": 858,
+      "inline_rules": 39,
+      "named_service_files": 60
+    },
+    "News Intl": {
+      "source_files": [
+        "category-media"
+      ],
+      "source_records": 1595,
+      "inline_rules": 116,
+      "named_service_files": 94
+    },
+    "Media Intl": {
+      "source_files": [
+        "category-entertainment",
+        "category-entertainment-ru"
+      ],
+      "source_records": 2082,
+      "inline_rules": 138,
+      "named_service_files": 154
+    },
+    "Social Intl": {
+      "source_files": [
+        "category-social-media-!cn"
+      ],
+      "source_records": 625,
+      "inline_rules": 7,
+      "named_service_files": 11
+    },
+    "Crypto": {
+      "source_files": [
+        "category-cryptocurrency"
+      ],
+      "source_records": 246,
+      "inline_rules": 97,
+      "named_service_files": 25
+    },
+    "Banks": {
+      "source_files": [
+        "category-bank-ir",
+        "category-bank-jp",
+        "category-bank-mm",
+        "category-bank-ru"
+      ],
+      "source_records": 505,
+      "inline_rules": 375,
+      "named_service_files": 2
+    }
+  },
+  "manual_category_members": {
+    "Games Intl": [
+      "bahamut"
+    ]
+  },
+  "source_disposition_count": 1561,
+  "category_member_build_failures": [
+    {
+      "category": "News Intl",
+      "requested_name": "bbc",
+      "output_name": "BBC",
+      "status": "excluded/held: BBC news and entertainment share the same roots; dedicated news-only endpoints were not established",
+      "upstream_records": 28,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member",
+      "held_portable_rules": 28
+    }
+  ],
   "source_lineage": "v2fly_family",
   "source_evidence": "pinned-commit-and-line",
-  "note": "All category-* files are parsed and resolved; category names are containers, not fabricated platform names."
+  "note": "All category-* files are parsed and expanded; category-only inline records remain in aggregates, and every named source file receives an explicit disposition. selector_record_hits can overlap across selectors and is not a unique-domain count."
 }

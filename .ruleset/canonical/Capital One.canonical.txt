@@ -1,2 +1,0 @@
-DOMAIN,capitalone.com
-DOMAIN,www.capitalone.com
