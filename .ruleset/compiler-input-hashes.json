@@ -600,16 +600,16 @@
     "output_sha256": "46f37d8c03d7fd7cf97112a134594943104a6634529684a35d6b891787e8cbce"
   },
   "Baidu:Mihomo": {
-    "input": "564e1ea8291ecd9e30dfea63e1c3b15baab25afc6a57c0f50c4c4cd724fbf5ec",
-    "output_sha256": "0736fa0c513ba1406411195b5320d48cc7ee9a9640295e37b26b23208717868d"
+    "input": "67928b88a969a402f6a2e1a35e69d068824694adde7b5361840396b01e1ab2a8",
+    "output_sha256": "f80d15660d30823721d5b90737cf01ce6dede60b6b1542d443ab875dcb0546b1"
   },
   "Baidu:Stash": {
-    "input": "564e1ea8291ecd9e30dfea63e1c3b15baab25afc6a57c0f50c4c4cd724fbf5ec",
-    "output_sha256": "0736fa0c513ba1406411195b5320d48cc7ee9a9640295e37b26b23208717868d"
+    "input": "67928b88a969a402f6a2e1a35e69d068824694adde7b5361840396b01e1ab2a8",
+    "output_sha256": "f80d15660d30823721d5b90737cf01ce6dede60b6b1542d443ab875dcb0546b1"
   },
   "Baidu:sing-box": {
-    "input": "00a350295cd1b8428baad3d45677fe3d56b51daa32c59495835cf08fde15406e",
-    "output_sha256": "ed797ed8512904bf4da0b3ffcae4c060a6f5416272530ec76c4d44dc78e10aeb"
+    "input": "cc418d1748be351aba761ecd6b15eff1c112006c2325751a964bf1bf9be80680",
+    "output_sha256": "5d89989c11dcecf4c31cf9959a5eeff9aa9be3d981e380ba23b8609f1df1b05e"
   },
   "Baidu DuMate:Mihomo": {
     "input": "d83ef4442353f123c052cf442eeccc5ba2dc36d0bcf89fb13752d764bf7a4670",
@@ -996,16 +996,16 @@
     "output_sha256": "603bbcb1164eb6a2cebff0a555fb5fd86a171bc0d7927f2124a28f7d1494b090"
   },
   "ByteDance:Mihomo": {
-    "input": "f8548fdf494e096a213ec70d5e78b9899aa5af41dee546652b160bba2d1399f6",
-    "output_sha256": "ed16e7ba43080bec1d6082867249af54312bcc44ed7444ae7f8cdfac268de9ad"
+    "input": "170a2b473bf6067177263630b26d827bf33d244ead3cb22b44a54d6896648d69",
+    "output_sha256": "e0291fab75f4c5509a827321bf12ba5ad4e2d37bc3dd3f2e446935d751de858b"
   },
   "ByteDance:Stash": {
-    "input": "f8548fdf494e096a213ec70d5e78b9899aa5af41dee546652b160bba2d1399f6",
-    "output_sha256": "ed16e7ba43080bec1d6082867249af54312bcc44ed7444ae7f8cdfac268de9ad"
+    "input": "170a2b473bf6067177263630b26d827bf33d244ead3cb22b44a54d6896648d69",
+    "output_sha256": "e0291fab75f4c5509a827321bf12ba5ad4e2d37bc3dd3f2e446935d751de858b"
   },
   "ByteDance:sing-box": {
-    "input": "0474977fa8705d60f193bae892e60853c40cf2c76910272efcb64dd63c4a7a99",
-    "output_sha256": "41a39a344c487bc80945a829d78c394c76ae40d1df078fa06b92695dd9e6f78d"
+    "input": "217de327f2a090cc5ea98d00bf9ac78b9c93160414561f699570be45075ce1dc",
+    "output_sha256": "e8c70b21bcc79782ce50230ab77b7163bb87ec4d6aa373eb2296984e15f6bdbe"
   },
   "CBS News:Mihomo": {
     "input": "1a0fef604acebec0199383d670548593894801ccb2ad172463f18219f1ea3d77",
@@ -1248,16 +1248,16 @@
     "output_sha256": "93e245c11b7a65c077ff1316b87f606733337239266a2f35bc7700e508ed0491"
   },
   "China:Mihomo": {
-    "input": "a90dcab28b08acf1d8a0fe9cf042f831e4936bbaabe3e58819fd69d36822f258",
-    "output_sha256": "631ece41c501c4fc205504edf1e81b7c9f491ee3fb665c3aa8e72c539b5ab215"
+    "input": "1835d068342780506b780c25a65cdefe7e67161de922f4272b540467289312b4",
+    "output_sha256": "6d9e9d4a332cb432ae2c429298568d9a93defd41e21ecc228a0d44b793038c20"
   },
   "China:Stash": {
-    "input": "a90dcab28b08acf1d8a0fe9cf042f831e4936bbaabe3e58819fd69d36822f258",
-    "output_sha256": "631ece41c501c4fc205504edf1e81b7c9f491ee3fb665c3aa8e72c539b5ab215"
+    "input": "1835d068342780506b780c25a65cdefe7e67161de922f4272b540467289312b4",
+    "output_sha256": "6d9e9d4a332cb432ae2c429298568d9a93defd41e21ecc228a0d44b793038c20"
   },
   "China:sing-box": {
-    "input": "2a6b7d2f9993337834a73103453df913272c770f6ab78e0e0cc316f6fdcdff01",
-    "output_sha256": "473263689a5a3b21f23070b27670159b2678d5c5f7707c53c5ba7420aa2a5a10"
+    "input": "123476921181283364c499cbf8a26c98271e7e6e9a09ff745d3898dfa1ca6338",
+    "output_sha256": "50be3f619eff11a8798807ab7d4f76dc8a380553865ae41627f15aec51ee7625"
   },
   "China Construction Bank:Mihomo": {
     "input": "38d4eb45787d7e24c56ee65908afd43eb97677247d8b6132742e62ff2e5da74c",
@@ -1320,16 +1320,16 @@
     "output_sha256": "4a85e18913e57323b89012c1c81455a381018ee91d1a0751a123dbb29e6b067d"
   },
   "China-Native:Mihomo": {
-    "input": "d469d9b05324c4b7fffbfc4c3436ac02304b5c9d70ded4e25ad6808fae29859b",
-    "output_sha256": "3dc66cf1a8b70e84435401b2fbbc47bdb2ce1f4087947b8eb63c52e6a73818f6"
+    "input": "e64358f528585ac3e33f8eaf40405c578da921dc0f4f50e14f9ca89ed09e09ee",
+    "output_sha256": "4b7e1509e67124cc59cb68b2fec98383bb1e988491665b9b7a34f9fc22df0906"
   },
   "China-Native:Stash": {
-    "input": "d469d9b05324c4b7fffbfc4c3436ac02304b5c9d70ded4e25ad6808fae29859b",
-    "output_sha256": "3dc66cf1a8b70e84435401b2fbbc47bdb2ce1f4087947b8eb63c52e6a73818f6"
+    "input": "e64358f528585ac3e33f8eaf40405c578da921dc0f4f50e14f9ca89ed09e09ee",
+    "output_sha256": "4b7e1509e67124cc59cb68b2fec98383bb1e988491665b9b7a34f9fc22df0906"
   },
   "China-Native:sing-box": {
-    "input": "04f3179807d86f87b26ed1bebe4baf957dfa5902717db25cf71766bccbce8a06",
-    "output_sha256": "ce2f8238fab5bec352a52ff914ef3d56787ed4a296a349df8fb98fa1f0ed83e5"
+    "input": "66814a88beab9e86657e60aa1015132797e068e116253fd32e6ab3a74048d465",
+    "output_sha256": "5171918c3a386abdccaed1898be75fd6c1d22947b9740cb3711bb146938483ca"
   },
   "Citi HK:Mihomo": {
     "input": "079f1c708d1dc93d4596a7b23286e9146560dffdf320db42a28a505878ddce69",
@@ -3120,16 +3120,16 @@
     "output_sha256": "b0a541e305729615b16d6472df1770ffd6b9efd72ccab3aff07add7de3120fbe"
   },
   "Kuaishou:Mihomo": {
-    "input": "c13e384347d3f2cb9732cedf862f5e63da488113d38424eea391ce0a64c89e2b",
-    "output_sha256": "23bb1e6b26cc1740b5915b6ec244a606bd18c6c45f4cf636087f99b5be71eee3"
+    "input": "a774d18117ee7b631bb4fff801895327d8b91ad290b7165c11fa2bc7270efa02",
+    "output_sha256": "ebc6b24f2a161f9f9b44c88e286f508bfb94ad49ca95971bad4ae571ad121d5c"
   },
   "Kuaishou:Stash": {
-    "input": "c13e384347d3f2cb9732cedf862f5e63da488113d38424eea391ce0a64c89e2b",
-    "output_sha256": "23bb1e6b26cc1740b5915b6ec244a606bd18c6c45f4cf636087f99b5be71eee3"
+    "input": "a774d18117ee7b631bb4fff801895327d8b91ad290b7165c11fa2bc7270efa02",
+    "output_sha256": "ebc6b24f2a161f9f9b44c88e286f508bfb94ad49ca95971bad4ae571ad121d5c"
   },
   "Kuaishou:sing-box": {
-    "input": "0ef61107115162f00721be6d02485b2278c0f0d7cdc516567da33ce1bc783215",
-    "output_sha256": "8c6f1506ba79029f2e68967af8c379eda090af48ccdb129d8365bc65187d9f5d"
+    "input": "37e456214b8a92e51fd17fff16a3cc89bed9685be55d10344c89cece2850c533",
+    "output_sha256": "269e26790393251c785421c6108c6b0c436ea399f3ddd833c0a5a4f91bb94467"
   },
   "Kuro Games:Mihomo": {
     "input": "7d4e80d179fb23e94f4e1b7eea35594b902669a35972f76f667b830b30bd3faa",
@@ -3528,16 +3528,16 @@
     "output_sha256": "b7581f6a61cd7f16a63b82bd36038c49ac34a272f590e72113ac50ef6c576dda"
   },
   "Media Intl:Mihomo": {
-    "input": "f3da4a86b7c41fb96fe37d92cfb9d619d150f51ec167b86bbc77db74911d9648",
-    "output_sha256": "219d82d323b11f2b31b2dfe430b532d05776f82cf383ac9604001ce37540a4be"
+    "input": "667089e70c104ee65d5bd995cf9e3a0264a5d031e3440795213ace050310c6b5",
+    "output_sha256": "72d76a4ca54180e83a1fef9bf6cd3eef2b45e9ea3e1ec9939441d6cca801c8b7"
   },
   "Media Intl:Stash": {
-    "input": "f3da4a86b7c41fb96fe37d92cfb9d619d150f51ec167b86bbc77db74911d9648",
-    "output_sha256": "219d82d323b11f2b31b2dfe430b532d05776f82cf383ac9604001ce37540a4be"
+    "input": "667089e70c104ee65d5bd995cf9e3a0264a5d031e3440795213ace050310c6b5",
+    "output_sha256": "72d76a4ca54180e83a1fef9bf6cd3eef2b45e9ea3e1ec9939441d6cca801c8b7"
   },
   "Media Intl:sing-box": {
-    "input": "9c3db27ded10b7413d52fc886cc5829e95d7137ad3f35f7164338bd3944300d0",
-    "output_sha256": "437eace01eb1cfc5313d8381351aede772767f3e01204e2a33b5b9dbb8b7d0e4"
+    "input": "af79173e3422e81cef97096c895b77225a37f52ec9c17ea11b4dc229481b8add",
+    "output_sha256": "fd7d3688fb63fc5ad764fd2424484c5d5ec90f3cee1a89dce7574a3581ef0cba"
   },
   "Medium:Mihomo": {
     "input": "26a311431ed319023969a5fbd9d582df06a37d5d5e2f9768c4bbc0bbb591078e",
@@ -5292,16 +5292,16 @@
     "output_sha256": "c39d2acf5302e8ca5d396bfcf46ffa17faff7cfd5df8a7cbe9c9605ea5b49a33"
   },
   "Spotify:Mihomo": {
-    "input": "5f4661cee7814fc5f74b2c70eaa5cd5a3ca2dbaa388f625962b292b47e41053a",
-    "output_sha256": "7daebb3aabaaec58b9676703f084abe7189a8ea49aaea84b3b9d9608c9ac5fa3"
+    "input": "58ad92273fba9be6b97abc7eec47e3cb970926b701bd4379dc7fcf8e748e4e58",
+    "output_sha256": "dba5dfe90506f1be68ca73bada55c6e1a36b598304a48ab8b63c403885245a72"
   },
   "Spotify:Stash": {
-    "input": "5f4661cee7814fc5f74b2c70eaa5cd5a3ca2dbaa388f625962b292b47e41053a",
-    "output_sha256": "7daebb3aabaaec58b9676703f084abe7189a8ea49aaea84b3b9d9608c9ac5fa3"
+    "input": "58ad92273fba9be6b97abc7eec47e3cb970926b701bd4379dc7fcf8e748e4e58",
+    "output_sha256": "dba5dfe90506f1be68ca73bada55c6e1a36b598304a48ab8b63c403885245a72"
   },
   "Spotify:sing-box": {
-    "input": "22ad4d74e0caff6e6176a92bd73481861e32d49e9f3b24cde761ebf8f945d9a2",
-    "output_sha256": "fcb8b834c10d830fc86423d6771370d7304396580db276635632f30504ac14f9"
+    "input": "de26b4419157176698b5bbdc0a8159f74034d2e968a865850f7e651323509930",
+    "output_sha256": "8190b4633761efc46004dea51644d2dafcdb792faa2f6c654bff15fff5830875"
   },
   "Square:Mihomo": {
     "input": "08ec010ee78310e23d89fb7abbeef034e43bef8cfb8dd1c4d70a0dfb2c606cd4",
@@ -9048,16 +9048,16 @@
     "output_sha256": "b17f731af194b79e22bc33595981fd7db4d929f7de9fd755a570b2ca2c92f1e6"
   },
   "snodehome:Mihomo": {
-    "input": "bf5b805cb574db6d6abfcc9eab228e03229cd64e2d0b4a851de0e59149ed3480",
-    "output_sha256": "5f10c7b1d8b520828103256b23bf0904ff37c7be88634c3392a2b8c46a63ad8e"
+    "input": "489a320ad759d72a53ec8e685c5ae3873440db1f1be2b65362c816644e2908ef",
+    "output_sha256": "cff9db8ece119a7272141fd7b21c8627df643a8211baba640b15c4de264812cd"
   },
   "snodehome:Stash": {
-    "input": "bf5b805cb574db6d6abfcc9eab228e03229cd64e2d0b4a851de0e59149ed3480",
-    "output_sha256": "5f10c7b1d8b520828103256b23bf0904ff37c7be88634c3392a2b8c46a63ad8e"
+    "input": "489a320ad759d72a53ec8e685c5ae3873440db1f1be2b65362c816644e2908ef",
+    "output_sha256": "cff9db8ece119a7272141fd7b21c8627df643a8211baba640b15c4de264812cd"
   },
   "snodehome:sing-box": {
-    "input": "0c6e14072cfd83f869a895bfe1f7bfe6be88cb94646142781f15f231d86d0d09",
-    "output_sha256": "9507f14fb91cf65520e19fb626b76ce6792cb79748a9feab6849c0350cc7d4f3"
+    "input": "a22e8b773f8f7288b0c38866f128b48ef88a7f379bf535fdc01ad562e4e66339",
+    "output_sha256": "3305c067e0e846e617990deb28d743da459e9e8bce24d891b6e6675bcb9d0c03"
   },
   "sogou:Mihomo": {
     "input": "c0713872a019ba60b55b4b5a3ce93d520916fa11e3ef81b9631e2b5310671c39",
@@ -9456,16 +9456,16 @@
     "output_sha256": "b5552ab78117fb126a60a72eea560b2e74e2dd2f8303502bb96ea80fc92fc6de"
   },
   "wangsu:Mihomo": {
-    "input": "6f063d36e7fe467b6a45154f0355819b3199104becb82748289d3b3412600c06",
-    "output_sha256": "cef291738e4842d5544257d157ec5af0a67d8b2f34517045dff922320537188d"
+    "input": "2a0d3d89d4233a0ce73f61ee8f633fd64811151f9713c9007a0c860b051db7b8",
+    "output_sha256": "853ce81e184aef2b1b44dda1d1c247f8546cc7d8b3019cd9ecdd8d17b816859d"
   },
   "wangsu:Stash": {
-    "input": "6f063d36e7fe467b6a45154f0355819b3199104becb82748289d3b3412600c06",
-    "output_sha256": "cef291738e4842d5544257d157ec5af0a67d8b2f34517045dff922320537188d"
+    "input": "2a0d3d89d4233a0ce73f61ee8f633fd64811151f9713c9007a0c860b051db7b8",
+    "output_sha256": "853ce81e184aef2b1b44dda1d1c247f8546cc7d8b3019cd9ecdd8d17b816859d"
   },
   "wangsu:sing-box": {
-    "input": "bd61885c8da8abe3d904e9cbd20b43acd5d40137ec256bc5cdb74251105c4deb",
-    "output_sha256": "1d93a61af59d39a116bf72adab7ca803cef9006b92c4d0f9bf5b2ed1a8281664"
+    "input": "edadac77e1e281844d3c7fbd1a7d8cb5827df0ab1004fec08d5fe8ed0fd2e2a5",
+    "output_sha256": "0b09880b8b1767c0c30eecc123354e263787b40585ea454236ecce5c3d93160d"
   },
   "wanmei:Mihomo": {
     "input": "c76851e80186bbc7066451d71c705ff710e37b0842a94e200ce4e209cae353f0",
@@ -9660,16 +9660,16 @@
     "output_sha256": "4258b00c6182ed62614c6e1892f95274845fda0c51de0c7c6ca8f93d25b42646"
   },
   "xunlei:Mihomo": {
-    "input": "9feef707a6778f3550ebf11ceef068238dfcd63adc00bf5de744f8b4e21b9568",
-    "output_sha256": "30843b085ff1df19b060c9b495c1fe8f49c646b2b002cec6586c370082f3a6ef"
+    "input": "64ad904a484edade42a2f11b43c5bfe237884507a4e02481f318b401be47c90f",
+    "output_sha256": "18ea1f635392ebbdc56b5f65988b0432a53a09d889591b10f0436462b6c899e7"
   },
   "xunlei:Stash": {
-    "input": "9feef707a6778f3550ebf11ceef068238dfcd63adc00bf5de744f8b4e21b9568",
-    "output_sha256": "30843b085ff1df19b060c9b495c1fe8f49c646b2b002cec6586c370082f3a6ef"
+    "input": "64ad904a484edade42a2f11b43c5bfe237884507a4e02481f318b401be47c90f",
+    "output_sha256": "18ea1f635392ebbdc56b5f65988b0432a53a09d889591b10f0436462b6c899e7"
   },
   "xunlei:sing-box": {
-    "input": "926a859c603035ae07550f0718a1c0c2303687c0cfff8145a549727e900d14f0",
-    "output_sha256": "b7dd9dc40c3db053239957ce8a8cfcfe85e4d138ff32d0910f00f1e2fe20a079"
+    "input": "bfeb1bf82d98eb98e9cabba15124fd08c730fb42589a60f3b8930058cb453c4a",
+    "output_sha256": "cf335bc5f2f7dcabdc8252c38246073db1601c4b6a292dcdbc1a77ae3a05adbd"
   },
   "ymtc:Mihomo": {
     "input": "a22c1ce551f35a1282f9578ccf2538f0a21c8c5cb676b15f259c46f3041e4f6d",
@@ -9804,16 +9804,16 @@
     "output_sha256": "a5b7776b26ce1352b2515bfc348fe364a023018e9267f158cfc8551ea31ec152"
   },
   "yunfanjiasu:Mihomo": {
-    "input": "c2ace49844e53a8a181e00e895d43a52a47682768004906688eb49ee54d92a83",
-    "output_sha256": "1d091b0c5e2f13ba27c5a093ba2d883d598e8aee3332ace58b71252b328ed905"
+    "input": "54564950258d1780954606a103ca278f16796c87943c3c277786d9eabfec913c",
+    "output_sha256": "1c834996326b78581aa09907220a8b65241475d13c0569115997f62847a09170"
   },
   "yunfanjiasu:Stash": {
-    "input": "c2ace49844e53a8a181e00e895d43a52a47682768004906688eb49ee54d92a83",
-    "output_sha256": "1d091b0c5e2f13ba27c5a093ba2d883d598e8aee3332ace58b71252b328ed905"
+    "input": "54564950258d1780954606a103ca278f16796c87943c3c277786d9eabfec913c",
+    "output_sha256": "1c834996326b78581aa09907220a8b65241475d13c0569115997f62847a09170"
   },
   "yunfanjiasu:sing-box": {
-    "input": "b2774f2abdd28fc3633bcba1c3f98e895d1cea1521340756daa5e64dec1cd075",
-    "output_sha256": "29ef2baafda1bed3fc45a06fb0b872b4f17cfd9b39b7dc0f7091c439a075211d"
+    "input": "bbd30b41870646f1e1359eb3c70027d5fd4ee03070f43fc357bbe303a5e88799",
+    "output_sha256": "dec688b7dfc9c37fedf7e62353c55dd1a7e020d63f00f41e72b6abc69eb362e8"
   },
   "yy:Mihomo": {
     "input": "2fd404fcec1bd9803f27c87f4e59911cb3e02fef41c16c7565a10fca2b9265e2",
@@ -9910,5 +9910,17 @@
   "zuoyebang:sing-box": {
     "input": "a0eb07ec99af55f9fdacacd9b14fe23cc62c45c051509d5ce4aa142899f5ac8b",
     "output_sha256": "2ef8bbc10f2b68e3114eee6a9f915da8c766fec830f2832a9aa140aa8e061416"
+  },
+  "pcdn:Mihomo": {
+    "input": "a12a8b3608af6f7989aadb840bac1549b1feeb5430964137030ac2ab0b647269",
+    "output_sha256": "21ce6beffdc308a5d97bde8d70ca17678eba6084fe04ee741f41da38de2dc396"
+  },
+  "pcdn:Stash": {
+    "input": "a12a8b3608af6f7989aadb840bac1549b1feeb5430964137030ac2ab0b647269",
+    "output_sha256": "21ce6beffdc308a5d97bde8d70ca17678eba6084fe04ee741f41da38de2dc396"
+  },
+  "pcdn:sing-box": {
+    "input": "bf64acf2d03416b675b6a42641aa7b38d44acef9707c0acc011c649a012b397d",
+    "output_sha256": "931e29528dd456dad82a2b9b4f76027405c933637d840e9b922e911d05939c03"
   }
 }

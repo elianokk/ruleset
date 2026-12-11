@@ -11,7 +11,12 @@ def main():
     generated=[r for r in rows if r.get('status')=='generated' and r.get('domain_rules',0)>0]
     build=json.loads((STATE/'build-manifest.json').read_text('utf-8'))
     expected={r['name']:r for r in build['rules']}
-    if len(expected)!=len(generated): fail(f'manifest count mismatch: expected {len(generated)}, built {len(expected)}')
+    empty = set(build.get('pcdn', {}).get('empty_rulesets', []))
+    wanted_names = {OUTPUT_NAME.get(r['name'], r['name']) for r in generated} - empty
+    if set(expected) != wanted_names | {'pcdn'}: fail('build/canonical inventory mismatch')
+    generated = [r for r in generated if OUTPUT_NAME.get(r['name'], r['name']) not in empty]
+    from pcdn import load as load_pcdn
+    pcdn = load_pcdn()
     binary_cache=json.loads((STATE/'compiler-input-hashes.json').read_text('utf-8'))
     for row in generated:
         name=row['name']; outname=OUTPUT_NAME.get(name,name); safe=safe_name(outname)
@@ -19,6 +24,8 @@ def main():
         if not built: fail(f'missing build manifest entry: {outname}')
         portable=json.loads((ROOT/'sing-box'/(safe+'.json')).read_text('utf-8'))['rules'][0]
         want_exact=set(portable.get('domain',[])); want_suffix=set(portable.get('domain_suffix',[]))
+        if any(pcdn.declared_match(d) for d in want_exact) or any(pcdn.declared_match(d, suffix=True) for d in want_suffix):
+            fail('PCDN rule reappeared outside pcdn: ' + outname)
         for client,ext in CLIENTS.items():
             p=ROOT/client/(safe+ext)
             if not p.is_file() or p.stat().st_size==0: fail(f'missing or empty artifact: {p.relative_to(ROOT)}')
@@ -78,16 +85,20 @@ def main():
     suffixes={x.split(',')[1] for x in rule_lines if x.startswith('host-suffix,')}
     exacts={x.split(',')[1] for x in rule_lines if x.startswith('host,')}
     foreign=set(build.get('foreign_direct_preserved', []))
-    missing={d for d in domains-held-dead-foreign if d not in exacts and not any(a in suffixes for a in [d,*ancestors(d)])}
+    blocked_json=json.loads((ROOT/'sing-box'/'pcdn.json').read_text('utf-8'))['rules'][0]
+    blocked_exact=set(blocked_json.get('domain', [])); blocked_suffix=set(blocked_json.get('domain_suffix', []))
+    blocked={d for d in domains if d in blocked_exact or any(a in blocked_suffix for a in [d,*ancestors(d)])}
+    missing={d for d in domains-held-dead-foreign-blocked if d not in exacts and not any(a in suffixes for a in [d,*ancestors(d)])}
     if missing: fail(f'{len(missing)} source domains missing from China-Native; examples: {sorted(missing)[:10]}')
     icon=json.loads((ROOT/'icons'/'icons.json').read_text('utf-8'))
     required={'name','description','author','repository','update_date','icons'}
     if set(icon)!=required: fail(f'icon subscription fields differ: {set(icon)}')
     if 'updated_at' in json.dumps(icon): fail('per-icon updated_at must not be present')
     if icon['author']!=build['repository'].split('/')[0] or icon['repository']!=f"https://github.com/{build['repository']}": fail('icon subscription owner/repository is not dynamic/current')
+    verify_pcdn(build, binary_cache)
     verify_geo(build)
-    print(json.dumps({'generated_rulesets':len(generated),'client_directories':len(CLIENTS),'text_artifacts_verified':True,
-                      'sing_box_json_verified':True,'China_Native_source_domains_present':len(domains-held-dead),
+    print(json.dumps({'generated_rulesets':len(build['rules']),'client_directories':len(CLIENTS),'text_artifacts_verified':True,
+                      'sing_box_json_verified':True,'China_Native_source_domains_present':len(domains-held-dead-foreign-blocked), 'PCDN_source_domains_excluded':len(blocked),
                       'icons_verified':len(icon['icons']),'date':build['built_at_utc']},ensure_ascii=False))
 def verify_geo(build):
     from geo import fields, inspect_geoip, inspect_mmdb
@@ -103,7 +114,7 @@ def verify_geo(build):
     groups={}
     for key,wire,entry in fields((folder/'GeoSite.dat').read_bytes()):
         if key!=1 or wire!=2:fail('GeoSite invalid list entry')
-        code=None;ex=set();su=set()
+        code=None;items={0:set(),1:set(),2:set(),3:set()}
         for k,w,v in fields(entry):
             if k==1 and w==2:code=v.decode()
             elif k==2 and w==2:
@@ -111,17 +122,61 @@ def verify_geo(build):
                 for a,b,c in fields(v):
                     if a==1 and b==0:domain_type=c
                     elif a==2 and b==2:value=c.decode()
-                if domain_type not in (2,3) or value is None:fail('invalid GeoSite domain schema')
-                (ex if domain_type==3 else su).add(value)
+                if domain_type not in items or value is None:fail('invalid GeoSite domain schema')
+                items[domain_type].add(value)
         if not code or code in groups:fail('missing or duplicate GeoSite code')
-        groups[code]=(ex,su)
+        groups[code]=items
     if len(groups)!=len(build['rules']):fail('GeoSite group count mismatch')
     for row in build['rules']:
         source=json.loads((ROOT/'sing-box'/(row['name']+'.json')).read_text('utf-8'))['rules'][0]
         code=row['name'].replace(' ','-').upper()
-        want=(set(source.get('domain',[])),set(source.get('domain_suffix',[])))
+        want={0:set(source.get('domain_keyword',[])),1:set(source.get('domain_regex',[])),2:set(source.get('domain_suffix',[])),3:set(source.get('domain',[]))}
         if groups.get(code)!=want:fail('GeoSite/client contents differ: '+code)
 
+
+
+def verify_pcdn(build, binary_cache):
+    import yaml
+    from pcdn import load
+    from build import digest_rules, render_for_client
+    rules=load(); report=build['pcdn']
+    if report != json.loads((STATE/'pcdn-report.json').read_text('utf-8')): fail('PCDN report mismatch')
+    row=next(r for r in build['rules'] if r['name']=='pcdn')
+    obj=json.loads((ROOT/'sing-box'/'pcdn.json').read_text('utf-8'))
+    if obj.get('version') != 2 or len(obj.get('rules', [])) != 1: fail('PCDN sing-box schema mismatch')
+    source=obj['rules'][0]; ex=source.get('domain',[]); su=source.get('domain_suffix',[])
+    if len(ex)!=row['exact_count'] or len(su)!=row['suffix_count']: fail('PCDN domain count mismatch')
+    for key, values in rules.singbox_extra().items():
+        if source.get(key)!=values: fail('PCDN sing-box advanced rule lost: '+key)
+    for client,ext in CLIENTS.items():
+        path=ROOT/client/('pcdn'+ext)
+        if not path.is_file() or not path.stat().st_size: fail('PCDN output missing: '+client)
+        if client in {'Mihomo','Stash','sing-box'}:
+            proof=binary_cache.get('pcdn:'+client,{})
+            compiler='sing-box-v1.14.8' if client=='sing-box' else 'mihomo-v1.19.34'
+            digest=digest_rules(set(ex),set(su),compiler,rules.singbox_extra() if client=='sing-box' else None)
+            if proof.get('input')!=digest or proof.get('output_sha256')!=hashlib.sha256(path.read_bytes()).hexdigest():
+                fail('PCDN compiled binary mismatch: '+client)
+            if client=='Stash' and path.read_bytes()!=(ROOT/'Mihomo'/'pcdn.mrs').read_bytes(): fail('PCDN MRS mismatch')
+            if client=='sing-box': continue
+            extra,missing=rules.text_extra(client)
+            got=yaml.safe_load((ROOT/client/'pcdn-extra.yaml').read_text('utf-8'))
+            if got!={'payload':extra}:fail('PCDN classical supplement mismatch: '+client)
+            for line in extra:
+                kind,value=line.split(',',1)
+                if kind=='DOMAIN-REGEX':re.compile(value)
+            continue
+        extra,missing=rules.text_extra(client)
+        if missing!=report['client_coverage'][client]['unrepresented']:fail('PCDN capability report mismatch: '+client)
+        baseline=render_for_client(client,ex,su,'reject').decode()
+        if client=='Egern':
+            baseline_obj=yaml.safe_load(baseline)
+            baseline_obj.update({k+'_set':v for k,v in extra.items()})
+            if yaml.safe_load(path.read_text('utf-8'))!=baseline_obj:fail('PCDN Egern semantic mismatch')
+        elif path.read_text('utf-8')!=baseline+''.join(v+'\n' for v in extra):
+            fail('PCDN text semantic mismatch: '+client)
+    example=(ROOT/'Quantumult-X'/'订阅示例.conf').read_text('utf-8')
+    if example.index('/pcdn.list')>example.index('/China.list'):fail('QX PCDN must precede China')
 
 if __name__=='__main__':
     try: main()

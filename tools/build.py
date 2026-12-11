@@ -138,8 +138,9 @@ def compact(exact: set[str], suffix: set[str]) -> tuple[list[str], list[str]]:
     keep_exact = {d for d in exact if not any(parent in keep_suffix for parent in [d, *ancestors(d)])}
     return sorted(keep_exact), sorted(keep_suffix)
 
-def digest_rules(exact: set[str], suffix: set[str], compiler: str) -> str:
+def digest_rules(exact: set[str], suffix: set[str], compiler: str, extra=None) -> str:
     payload = {'format': FORMAT_VERSION, 'compiler': compiler, 'domain': sorted(exact), 'domain_suffix': sorted(suffix)}
+    if extra: payload['extra'] = extra
     return hashlib.sha256(json.dumps(payload, separators=(',', ':'), sort_keys=True).encode()).hexdigest()
 
 def run(args: list[str]) -> str:
@@ -165,16 +166,20 @@ def compile_mrs(mihomo: Path, name: str, exact: list[str], suffix: list[str], ta
             raise BuildError(f'Mihomo MRS round-trip mismatch for {name}')
         write_if_changed(target, out.read_bytes())
 
-def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], target: Path) -> None:
+def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], target: Path, extra=None) -> None:
     with tempfile.TemporaryDirectory(prefix='ruleset-srs-') as td:
         td = Path(td); src = td / 'source.json'; decoded = td / 'roundtrip.json'; out = td / 'result.srs'
         item = {}
         if exact: item['domain'] = exact
         if suffix: item['domain_suffix'] = suffix
+        if extra: item.update(extra)
         src.write_text(json.dumps({'version': 2, 'rules': [item]}, separators=(',', ':')), encoding='utf-8')
         run([singbox, 'rule-set', 'compile', src, '-o', out])
         run([singbox, 'rule-set', 'decompile', out, '-o', decoded])
         obj = json.loads(decoded.read_text('utf-8'))
+        for key, values in (extra or {}).items():
+            found = {v for r in obj.get('rules', []) for v in r.get(key, [])}
+            if found != set(values): raise BuildError(f'sing-box SRS {key} round-trip mismatch for {name}')
         got_exact, got_suffix = set(), set()
         for rule in obj.get('rules', []):
             ex = rule.get('domain', []) or []
@@ -290,6 +295,14 @@ def main() -> int:
         foreign = by_name['Foreign Direct']
         china_exact = native_exact | (set(foreign['exact'])-dead_domains)
         china_suffix = native_suffix | (set(foreign['suffix'])-dead_domains)
+        for row in rows:
+            row['exact'] = set(row['exact']) - dead_domains
+            row['suffix'] = set(row['suffix']) - dead_domains
+        by_name['China-Native'].update(exact=native_exact, suffix=native_suffix)
+        by_name['China'].update(exact=china_exact, suffix=china_suffix)
+        from pcdn import load as load_pcdn, prepare as prepare_pcdn, render as render_pcdn
+        pcdn_rules = load_pcdn()
+        pcdn_report = prepare_pcdn(rows, pcdn_rules)
         results = []
         compiled_count = {'mrs': 0, 'srs': 0}
         previous_manifest_path = STATE / 'build-manifest.json'
@@ -303,10 +316,10 @@ def main() -> int:
         for row in rows:
             name = row['name']; outname = row['output_name']
             exact, suffix = set(row['exact'])-dead_domains, set(row['suffix'])-dead_domains
-            if name == 'China-Native': exact, suffix = native_exact, native_suffix
-            elif name == 'China': exact, suffix = china_exact, china_suffix
             ex, su = compact(exact, suffix)
-            policy = 'proxy' if set(row['categories']) & INTL_CATEGORIES else 'direct'
+            if not ex and not su: continue
+            policy = 'reject' if name == 'pcdn' else ('proxy' if set(row['categories']) & INTL_CATEGORIES else 'direct')
+            extra = pcdn_rules.singbox_extra() if name == 'pcdn' else None
             safe = safe_name(outname)
             for client, ext in CLIENTS.items():
                 target = ROOT / client / (safe + ext)
@@ -327,23 +340,24 @@ def main() -> int:
                         compiled_count['mrs'] += 1
                     hash_state[f'{outname}:{client}'] = {'input': digest, 'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
                 elif client == 'sing-box':
-                    source_json = {'version': 2, 'rules': [{**({'domain': ex} if ex else {}), **({'domain_suffix': su} if su else {})}]}
+                    source_json = {'version': 2, 'rules': [{**({'domain': ex} if ex else {}), **({'domain_suffix': su} if su else {}), **(extra or {})}]}
                     write_if_changed(ROOT / client / (safe + '.json'), (json.dumps(source_json, ensure_ascii=False, indent=2) + '\n').encode())
                     compiler_version = 'sing-box-v1.14.8'
-                    digest = digest_rules(set(ex), set(su), compiler_version)
+                    digest = digest_rules(set(ex), set(su), compiler_version, extra)
                     saved = hash_state.get(f'{outname}:{client}')
                     cached = (isinstance(saved, dict) and saved.get('input') == digest and target.exists()
                               and saved.get('output_sha256') == hashlib.sha256(target.read_bytes()).hexdigest())
                     if args.skip_compile:
                         continue
                     if not cached or not target.exists():
-                        compile_srs(singbox, outname, ex, su, target)
+                        compile_srs(singbox, outname, ex, su, target, extra)
                         compiled_count['srs'] += 1
                     hash_state[f'{outname}:{client}'] = {'input': digest, 'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
                 else:
                     write_if_changed(target, render_for_client(client, ex, su, policy))
             results.append({'name': outname, 'canonical_name': name, 'categories': row['categories'], 'routing': policy,
                             'exact_count': len(ex), 'suffix_count': len(su), 'total': len(ex)+len(su)})
+        render_pcdn(ROOT, pcdn_rules, pcdn_report)
         current_names = {r['name'] for r in results}
         for old in previous_manifest.get('rules', []):
             if old['name'] in current_names: continue
@@ -361,7 +375,7 @@ def main() -> int:
         build_manifest = {'built_at_utc': dt.datetime.now(dt.timezone.utc).isoformat(), 'repository': repo,
                           'source': source_stats | {'mode': mode}, 'source_valid_domain_count': supplied_source_domain_count,
                           'added_to_China_Native': len(add_domains), 'foreign_direct_preserved_count': len(foreign_owned), 'held_conflict_count': len(conflicts), 'foreign_direct_preserved': sorted(foreign_owned),
-                          'generated_rule_sets': len(results), 'client_formats': CLIENTS, 'compiled_this_run': compiled_count, 'retained_source_removed_domains': len(set(retained)-dead_domains),
+                          'pcdn': pcdn_report, 'generated_rule_sets': len(results), 'client_formats': CLIENTS, 'compiled_this_run': compiled_count, 'retained_source_removed_domains': len(set(retained)-dead_domains),
                           'life_cycle_policy': {'failure_days': 10, 'additional_observations_days': [3,6,9], 'timezone': 'Asia/Singapore', 'probe': 'two healthy independent DNS resolvers agree on NXDOMAIN; no ICMP ping'},
                           'rules': results}
         write_if_changed(STATE / 'build-manifest.json', (json.dumps(build_manifest, ensure_ascii=False, indent=2) + '\n').encode())

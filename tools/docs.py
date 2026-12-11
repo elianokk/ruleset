@@ -25,7 +25,7 @@ def generate(repo, date, source_stats, generated_count, conflicts):
     raw = f'https://raw.githubusercontent.com/{repo}/main'
     server = os.getenv('GITHUB_SERVER_URL', 'https://github.com').rstrip('/')
     icons(repo, date)
-    categories = ['AI Intl', 'Games Intl', 'News-Intl', 'Media Intl', 'Social Intl', 'Payments Intl', 'Crypto', 'Banks', 'China-Native', 'Foreign Direct', 'China']
+    categories = ['AI Intl', 'Games Intl', 'News-Intl', 'Media Intl', 'Social Intl', 'Payments Intl', 'Crypto', 'Banks', 'China-Native', 'Foreign Direct', 'China', 'pcdn']
     text = f"""# ruleset
 
 [![Build and publish rules]({server}/{repo}/actions/workflows/build-and-publish.yml/badge.svg)]({server}/{repo}/actions/workflows/build-and-publish.yml)
@@ -54,9 +54,11 @@ def generate(repo, date, source_stats, generated_count, conflicts):
 
 聚合规则：""" + '、'.join(f'`{c}`' for c in categories) + f"""。
 
-`China = China-Native ∪ Foreign Direct`。通常订阅 China 即可；需要拆分时改用后两份，避免重复订阅。平台细则与总类按需选择。只输出规则，不创建策略组；Quantumult X 按要求附带 `direct` / `proxy` 字段和 [订阅示例](Quantumult-X/订阅示例.conf)。国内本土及外国企业大陆业务为 `direct`，国际业务及未拆分的混合业务为 `proxy`。规则匹配有顺序，国际例外应置于宽泛直连之前。
+`China = China-Native ∪ Foreign Direct`。通常订阅 China 即可；需要拆分时改用后两份，避免重复订阅。平台细则与总类按需选择。只输出规则，不创建策略组；Quantumult X 按要求附带 `direct` / `proxy` / `reject` 字段和 [订阅示例](Quantumult-X/订阅示例.conf)。国内本土及外国企业大陆业务为 `direct`，国际业务及未拆分的混合业务为 `proxy`。规则匹配有顺序，PCDN 拦截与国际例外应置于宽泛直连之前。
 
-当前跨客户端可移植规则仅含精确域名与域名后缀；IP 数据独立放在 Geo 资源中，不混入品牌域名文件。原始正则/关键词无法无损转换为域名集合时保留在来源和报告中，不伪造展开结果。
+平台与聚合规则使用精确域名和域名后缀；IP 数据独立放在 Geo 资源中。`pcdn` 额外包含关键词、通配符和正则，并在每次构建时优先从其他订阅中移除重复条目。宽泛父域保留正常业务，使用时把 PCDN 放在这些父域规则之前。
+
+Mihomo / Stash 的 `pcdn.mrs` 存放域名部分，完整匹配还需同时加载同目录的 `pcdn-extra.yaml`（classical / yaml）。sing-box 与 Egern 完整承载高级匹配；Surge、Loon 和 Quantumult X 只在语义等价时把正则转为通配符，无法表达的原式写入 [兼容性报告](.ruleset/pcdn-report.json)。Shadowrocket 采用可确认的通用语法，尚未确认的高级匹配同样列在报告中。关键词按指定输入保留，但 `pcdn`、`mcdn`、`hcdn` 等关键词覆盖范围较宽，例如 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 也会命中。去重只针对明确域名，不以关键词命中结果推断平台归属。
 
 ## Geo 数据
 
@@ -82,12 +84,13 @@ def generate(repo, date, source_stats, generated_count, conflicts):
 
 你提供的域名清单直接补全 China-Native，不以企业主体种子池或人工逐条审批为前提。外国企业大陆业务保留 Foreign Direct。国内公司海外业务按业务划分进入国际分类；例如 `z.ai` 精确代理，`zchat.z.ai` 精确直连，`zhipuai.cn` / `bigmodel.cn` / `chatglm.cn` 后缀直连。
 
-V2Fly 用于变动发现和社区分类；全部 `category-*` 都解析。新服务和分类变化写入可追溯候选报告。SukkaW 只做发现/冲突信号，dnsmasq-china-list 只做国内覆盖差集提示。来源血缘记录在 `.ruleset/source-lock.json`，同一来源的转抄不算独立证据。未接入 blackmatrix7，也不读取或迁移 Shunt_Rules。见 [来源与授权](NOTICE.md)。
+V2Fly 用于变动发现和社区分类；全部 `category-*` 都解析。新服务和分类变化写入可追溯候选报告。业务分类中 SukkaW 只做发现/冲突信号；单独的 PCDN 拦截规则按指定清单合并。dnsmasq-china-list 只做国内覆盖差集提示。来源血缘记录在 `.ruleset/source-lock.json`，同一来源的转抄不算独立证据。未接入 blackmatrix7，也不读取或迁移 Shunt_Rules。见 [来源与授权](NOTICE.md)。
 
 此目录描述当前实际构建范围；并不宣称收录互联网上的全部服务或逐域名已获得官方确权。
 """
     write_if_changed(ROOT / 'README.md', text.encode())
     example = ['# Quantumult X 远程规则订阅示例', '# 将 proxy 替换成本机已有代理策略标签。', '', '[filter_remote]']
+    example.append(f'{raw}/Quantumult-X/pcdn.list, tag=pcdn, force-policy=reject, update-interval=86400')
     for name in categories[:8] + ['China']:
         policy = 'direct' if name == 'China' else 'proxy'
         example.append(f'{raw}/Quantumult-X/{quote(name, safe="")}.list, tag={name}, force-policy={policy}, update-interval=86400')
@@ -100,10 +103,10 @@ V2Fly 用于变动发现和社区分类；全部 `category-*` 都解析。新服
 def catalog(build):
     repo = build['repository']
     raw = f'https://raw.githubusercontent.com/{repo}/main'
-    lines = ['# 全部规则产物', '', f'共 {len(build["rules"])} 份规则；数字是精确域名和后缀规则条数，不等于实际可匹配的域名总数。', '',
+    lines = ['# 全部规则产物', '', f'共 {len(build["rules"])} 份规则；条数列为精确域名和后缀条数，不等于实际可匹配的域名总数；pcdn 的高级匹配与格式差异见文末。', '',
              '| 规则 | 分类 | Quantumult X | 条数 | ' + ' | '.join(CLIENTS) + ' |',
              '| --- | --- | --- | ---: | ' + ' | '.join('---' for _ in CLIENTS) + ' |']
-    priority = {'China': 0, 'China-Native': 1, 'Foreign Direct': 2, 'AI Intl': 3, 'Games Intl': 4, 'News-Intl': 5, 'Media Intl': 6, 'Social Intl': 7, 'Payments Intl': 8, 'Crypto': 9, 'Banks': 10}
+    priority = {'pcdn': -1, 'China': 0, 'China-Native': 1, 'Foreign Direct': 2, 'AI Intl': 3, 'Games Intl': 4, 'News-Intl': 5, 'Media Intl': 6, 'Social Intl': 7, 'Payments Intl': 8, 'Crypto': 9, 'Banks': 10}
     for row in sorted(build['rules'], key=lambda r: (priority.get(r['name'], 20), r['name'].casefold())):
         name = row['name']; url = quote(name, safe='')
         links = []
@@ -112,6 +115,11 @@ def catalog(build):
             if client == 'sing-box': link += f' / [.json]({raw}/{client}/{url}.json)'
             links.append(link)
         lines.append(f'| {name} | {", ".join(row["categories"])} | {row["routing"]} | {row["total"]:,} | ' + ' | '.join(links) + ' |')
+    lines += ['', '## PCDN 格式覆盖', '', '| 客户端 | 域名规则 | 高级匹配 | 未表达原式 |', '| --- | ---: | ---: | ---: |']
+    for client, info in build['pcdn']['client_coverage'].items():
+        extra = info.get('additional_rules', info.get('total', 0) - build['pcdn']['domain_rules'])
+        lines.append(f"| {client} | {build['pcdn']['domain_rules']} | {extra} | {len(info['unrepresented'])} |")
+    lines += ['', 'Mihomo / Stash 还需同目录 `pcdn-extra.yaml`；其他客户端使用表格中的主订阅。未表达原式保存在 `.ruleset/pcdn.txt`，具体差异见 `.ruleset/pcdn-report.json`。', '', '指定清单含宽泛关键词，仍可能匹配部分正常 CDN 域名；这是输入规则的匹配范围，并非已证明这些正常域名是 PCDN。']
     write_if_changed(ROOT/'CATALOG.md', ('\n'.join(lines)+'\n').encode())
 
 

@@ -124,13 +124,13 @@ def main():
         source=json.loads(path.read_text('utf-8'))['rules'][0]
         code=row['name'].replace(' ','-').upper()
         entry=fld(1,code.encode())
-        for typ,key in [(3,'domain'),(2,'domain_suffix')]:
+        for typ,key in [(3,'domain'),(2,'domain_suffix'),(0,'domain_keyword'),(1,'domain_regex')]:
             for value in source.get(key,[]):
                 domain=vint(8)+vint(typ)+fld(2,value.encode());entry+=fld(2,domain);domain_count+=1
         entries.append(fld(1,entry))
     data=b''.join(entries);write_if_changed(GEO/'GeoSite.dat',data)
     resources['GeoSite.dat']={'source':'repository canonical rules','version':hashlib.sha256(data).hexdigest()[:16],
-                             'source_url':f"https://github.com/{build['repository']}",'license':'MIT for V2Fly domain source; supplement attribution in NOTICE.md',
+                             'source_url':f"https://github.com/{build['repository']}",'license':'Component permissions in NOTICE.md and licenses/pcdn/; no global relicense',
                              'sha256':hashlib.sha256(data).hexdigest(),'size':len(data),
                              'validation':{'service_and_category_groups':len(entries),'domain_records':domain_count,'source_canonical':'same as all eight client directories'},
                              'content_note':'GeoSite protobuf per v2fly/v2ray-core app/router/routercommon/common.proto; group labels uppercase with spaces changed to hyphens'}

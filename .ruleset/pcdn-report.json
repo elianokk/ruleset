@@ -1,0 +1,173 @@
+{
+  "input_rules": 276,
+  "input_types": {
+    "DOMAIN": 11,
+    "DOMAIN-SUFFIX": 169,
+    "DOMAIN-KEYWORD": 50,
+    "DOMAIN-WILDCARD": 33,
+    "DOMAIN-REGEX": 13
+  },
+  "removed_from_other_rulesets": 123,
+  "affected_rulesets": 11,
+  "removed_by_ruleset": {
+    "Baidu": {
+      "exact": 0,
+      "suffix": 2,
+      "total": 2
+    },
+    "ByteDance": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "China": {
+      "exact": 0,
+      "suffix": 55,
+      "total": 55
+    },
+    "China-Native": {
+      "exact": 0,
+      "suffix": 55,
+      "total": 55
+    },
+    "Kuaishou": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "Media Intl": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "Spotify": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "snodehome": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "wangsu": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "xunlei": {
+      "exact": 0,
+      "suffix": 2,
+      "total": 2
+    },
+    "yunfanjiasu": {
+      "exact": 0,
+      "suffix": 3,
+      "total": 3
+    }
+  },
+  "domain_rules": 169,
+  "empty_rulesets": [],
+  "precedence": "pcdn before broad direct or platform rules",
+  "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
+  "broad_match_examples": [
+    "ipcdn.apple.com",
+    "tripcdn.cn",
+    "dmcdn.net",
+    "keepcdn.com"
+  ],
+  "client_coverage": {
+    "Mihomo": {
+      "unrepresented": [],
+      "primary": "pcdn.mrs",
+      "additional": "pcdn-extra.yaml",
+      "mrs_domain_rules": 169,
+      "additional_rules": 96
+    },
+    "Stash": {
+      "unrepresented": [],
+      "primary": "pcdn.mrs",
+      "additional": "pcdn-extra.yaml",
+      "mrs_domain_rules": 169,
+      "additional_rules": 96
+    },
+    "Surge": {
+      "unrepresented": [
+        "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
+      ],
+      "total": 265
+    },
+    "Loon": {
+      "unrepresented": [
+        "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
+      ],
+      "total": 265
+    },
+    "Quantumult-X": {
+      "unrepresented": [
+        "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
+      ],
+      "total": 265
+    },
+    "Egern": {
+      "unrepresented": [],
+      "total": 265
+    },
+    "Shadowrocket": {
+      "unrepresented": [
+        "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn",
+        "DOMAIN-WILDCARD,*-p2p-*.chat.bilibili.com",
+        "DOMAIN-WILDCARD,*-pcdn-*.biliapi.net",
+        "DOMAIN-WILDCARD,*.apd-*.teg.tencent-cloud.net",
+        "DOMAIN-WILDCARD,*.config-p2p-*.vcloud.ks-live.com",
+        "DOMAIN-WILDCARD,*.dyp2p-*.douyucdn2.cn",
+        "DOMAIN-WILDCARD,*.gslb.ubeethiesemo.com",
+        "DOMAIN-WILDCARD,*.p2p-punch-*.xxpkg.com",
+        "DOMAIN-WILDCARD,*.p2p.huya.com",
+        "DOMAIN-WILDCARD,*.p2pable-*.douyucdn.cn",
+        "DOMAIN-WILDCARD,*.p2pchunk-*.douyucdn.cn",
+        "DOMAIN-WILDCARD,*.p2ptun.qq.com",
+        "DOMAIN-WILDCARD,*.pcdn.yximgs.com",
+        "DOMAIN-WILDCARD,*.seeds*-darwin.xycdn.com",
+        "DOMAIN-WILDCARD,*.stun*.chat.bilibili.com",
+        "DOMAIN-WILDCARD,*.stun*.douyucdn.cn",
+        "DOMAIN-WILDCARD,*.stun*.qvb.qcloud.com",
+        "DOMAIN-WILDCARD,*.stun.yfp2p.net",
+        "DOMAIN-WILDCARD,*p2p*douyucdn.cn",
+        "DOMAIN-WILDCARD,*p2p*douyucdn.cn*",
+        "DOMAIN-WILDCARD,*p2p*gslb*",
+        "DOMAIN-WILDCARD,*p2p*qq.com",
+        "DOMAIN-WILDCARD,*p2p*qq.com*",
+        "DOMAIN-WILDCARD,*pcdn*.xxpkg.com",
+        "DOMAIN-WILDCARD,*pcdn*biliapi.net",
+        "DOMAIN-WILDCARD,*pcdn*biliapi.net*",
+        "DOMAIN-WILDCARD,*pcdn*youku.com",
+        "DOMAIN-WILDCARD,*pcdn*youku.com*",
+        "DOMAIN-WILDCARD,?*-p2p-?*.pull.yximgs.com",
+        "DOMAIN-WILDCARD,?*-p2p-pull.live-voip.com",
+        "DOMAIN-WILDCARD,?*-p2p-pull.video-voip.com",
+        "DOMAIN-WILDCARD,?*-p2p.pull.yximgs.com",
+        "DOMAIN-WILDCARD,apd-*.teg.tencent-cloud.net",
+        "DOMAIN-WILDCARD,config-p2p-*.vcloud.ks-live.com",
+        "DOMAIN-WILDCARD,dyp2p-*.douyucdn.cn",
+        "DOMAIN-WILDCARD,dyp2p-*.douyucdn2.cn",
+        "DOMAIN-WILDCARD,p2p*.qq.com",
+        "DOMAIN-WILDCARD,p2p-*.douyucdn.cn",
+        "DOMAIN-WILDCARD,p2p-punch-*.xxpkg.com",
+        "DOMAIN-WILDCARD,p2pable-*.douyucdn.cn",
+        "DOMAIN-WILDCARD,p2pchunk-*.douyucdn.cn",
+        "DOMAIN-WILDCARD,p2plive-*.douyucdn.cn",
+        "DOMAIN-WILDCARD,seeds*-darwin.xycdn.com",
+        "DOMAIN-WILDCARD,stun*.chat.bilibili.com",
+        "DOMAIN-WILDCARD,stun*.douyucdn.cn",
+        "DOMAIN-WILDCARD,stun*.qvb.qcloud.com",
+        "DOMAIN-WILDCARD,upos-sz-302*.bilivideo.com"
+      ],
+      "total": 219
+    },
+    "sing-box": {
+      "unrepresented": [],
+      "total": 265
+    }
+  }
+}

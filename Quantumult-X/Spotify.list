@@ -7,7 +7,6 @@ host,spotify.map.fastly.net,proxy
 host,spotify.map.fastlylb.net,proxy
 host-suffix,byspotify.com,proxy
 host-suffix,lifeatspotify.com,proxy
-host-suffix,pscdn.co,proxy
 host-suffix,scdn.co,proxy
 host-suffix,spoti.fi,proxy
 host-suffix,spotify-everywhere.com,proxy

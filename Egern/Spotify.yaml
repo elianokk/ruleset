@@ -10,7 +10,6 @@ domain_set:
 domain_suffix_set:
   - byspotify.com
   - lifeatspotify.com
-  - pscdn.co
   - scdn.co
   - spoti.fi
   - spotify-everywhere.com

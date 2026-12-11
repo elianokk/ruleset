@@ -6515,7 +6515,6 @@ domain_suffix_set:
   - bsbsb.top
   - bscabank.com
   - bsccdn.com
-  - bsccdn.net
   - bscdns.cn
   - bscdns.com
   - bscedge.com
@@ -6632,7 +6631,6 @@ domain_suffix_set:
   - bvgslb.com
   - bvgtm.com
   - bvkvv.cn
-  - bvmlt.top
   - bwcj.cn
   - bwcj.com
   - bwcjchina.com
@@ -9628,7 +9626,6 @@ domain_suffix_set:
   - comepai.cn
   - comepaipai.cn
   - comepaipai.com
-  - comfylink.com
   - comichatbox.com
   - commao.com
   - commonpcs-test.com
@@ -10938,7 +10935,6 @@ domain_suffix_set:
   - ddcxh.org.cn
   - ddd.cn
   - ddddyres.com
-  - dddfe.com
   - dddsway.com
   - ddexp.com.cn
   - ddfresh.mobi
@@ -11075,7 +11071,6 @@ domain_suffix_set:
   - deltaverse.net
   - delvwang.cn
   - demiwang.cn
-  - demoforge.site
   - demosite.cn
   - demowang.cn
   - demoxinnet.cn
@@ -12757,7 +12752,6 @@ domain_suffix_set:
   - ectrip.com
   - ectrip.com.cn
   - ectv.cloud
-  - ecukwai.com
   - ecuqzszfr.com
   - ed9377.com
   - eda.cn
@@ -12918,7 +12912,6 @@ domain_suffix_set:
   - eebbk.net
   - eecqvidvm.com
   - eedzvv.com
-  - eeeam.com
   - eeedong.com
   - eefcdn.com
   - eefocus.com
@@ -15815,7 +15808,6 @@ domain_suffix_set:
   - gmz88.com
   - gn84.com
   - gnac.cn
-  - gncrr.live
   - gneec.com
   - gneec.com.cn
   - gneec3.cn
@@ -21733,7 +21725,6 @@ domain_suffix_set:
   - jomocdn.cn
   - jomocdn.com
   - jomocdn.net
-  - jomodns.cn
   - jomodns.com
   - jomodns.net
   - jomosec.com
@@ -23291,7 +23282,6 @@ domain_suffix_set:
   - kuhimalayandp.com
   - kuhmrpai.cn
   - kuhu.cn
-  - kuiniuca.com
   - kujiale.com
   - kujiang.com
   - kujingyingshi.com
@@ -26712,7 +26702,6 @@ domain_suffix_set:
   - motowoo.com
   - motyazfdx.com
   - moulem.com
-  - mountaintoys.cn
   - mountaintoys.com
   - mourl.cc
   - moutai.com.cn
@@ -27510,7 +27499,6 @@ domain_suffix_set:
   - nd597.com
   - ndbdi.cn
   - ndciypai.cn
-  - ndcpp.com
   - ndcppx.com
   - ndhaxing.cn
   - ndiip.com
@@ -27781,7 +27769,6 @@ domain_suffix_set:
   - nexuc.cn
   - nexuc.com
   - nexunwang.cn
-  - nexusedgeio.com
   - neyetwatcher.com
   - nezhadesk.cn
   - nezhuawang.cn
@@ -28531,7 +28518,6 @@ domain_suffix_set:
   - onethingnas.cn
   - onethingnas.com
   - onethingnastar.com
-  - onethingpcs.com
   - onethingrobot.com
   - onethingtech.com.cn
   - onethingtech.net
@@ -28914,7 +28900,6 @@ domain_suffix_set:
   - ourdlbs.com
   - ourdvs.com
   - ourdvs.net
-  - ourdvsss.com
   - ourdvsssvip.com
   - ourdvsvip.com
   - ourdxz.com
@@ -29022,7 +29007,6 @@ domain_suffix_set:
   - p0y.cn
   - p1staff.com
   - p24p75149p.com
-  - p2cdn.com
   - p2e04.cn
   - p2peye.com
   - p382g.cn
@@ -29055,15 +29039,11 @@ domain_suffix_set:
   - pahys.com.cn
   - pahys.net
   - pai-ml.com
-  - pai-net.work
   - pai.com.cn
-  - paicosine.com
   - paidaojia.cn
   - paidui.com
   - paifenle.com
   - paifenlecdn.com
-  - paigod.work
-  - paigpu.com
   - paijitang.com
   - pailequ.cn
   - paileyun.com
@@ -29078,7 +29058,6 @@ domain_suffix_set:
   - paipaikan01.com
   - paipaikankan01.com
   - paishijuan.com
-  - paisine.com
   - paivision.com.cn
   - paivision.net
   - pajk-ent-base.com
@@ -29715,7 +29694,6 @@ domain_suffix_set:
   - pkhsb.top
   - pkkzj.com
   - pko123.com
-  - pkoplink.com
   - pkueqpgzs.com
   - pkuh6.cn
   - pkulaw.com
@@ -29786,7 +29764,6 @@ domain_suffix_set:
   - pnzq33.com
   - poasdouyincloud.com
   - poassudadouyin.com
-  - pocedsgslb.com
   - pocketmu.com
   - pocketuni.cn
   - pocketuni.net
@@ -29883,26 +29860,13 @@ domain_suffix_set:
   - ppdxyf.com
   - ppgexcl.cn
   - ppgool.com
-  - ppgslb.cn
-  - ppgslb.com
   - pph166.com
   - pphimalayanrt.com
   - pphongbao.com
   - pphulian.com
   - pphuyu.com
-  - ppinfra.com
-  - ppio.cloud
-  - ppio.cn
-  - ppio.com
-  - ppio.net.cn
-  - ppio.online
-  - ppio.work
-  - ppiocdn.cn
-  - ppiocdn.com
-  - ppiocloud.site
   - ppjubao.com
   - ppkankan01.com
-  - pplabs.com
   - pplive.cn
   - pplive.com
   - pplive.com.cn
@@ -29914,7 +29878,6 @@ domain_suffix_set:
   - ppmoney.net
   - ppmuixbpu.com
   - ppnft.com.cn
-  - ppos.com
   - pppcloud.cn
   - pppf.com.cn
   - pps.tv
@@ -30168,13 +30131,11 @@ domain_suffix_set:
   - pybicycle.com
   - pycdk.com
   - pycdkey.com
-  - pyedsgslb.com
   - pyfe4.com
   - pyh5.com
   - pyhot.cn
   - pyljzcl.cn
   - pyogampa.com
-  - pyrcms.com
   - pyrdvchat.cn
   - pythonlion.cn
   - pythonlion.com
@@ -33347,7 +33308,6 @@ domain_suffix_set:
   - scrmtest.top
   - scrmusmag.com
   - scrru.cn
-  - scsd.cn
   - scsemicon.com
   - scsentry.cn
   - scsgxc.com
@@ -33360,7 +33320,6 @@ domain_suffix_set:
   - sctfrcw.com
   - sctv-tf.com
   - sctv.com
-  - scwl.cn
   - scyol.com
   - scywzizpa.com
   - sczpzpw.com
@@ -35028,8 +34987,6 @@ domain_suffix_set:
   - solepic.com
   - solidot.org
   - solocdn.cn
-  - solseed.cn
-  - solseedr.cn
   - solution9.net
   - solutionsuite.cn
   - solvepai.cn
@@ -35403,7 +35360,6 @@ domain_suffix_set:
   - starplayletvd.com
   - starrails.com
   - starrycomputing.com
-  - starrydyn.com
   - starryfin.tech
   - starryiip.com
   - stars.org.cn
@@ -35899,7 +35855,6 @@ domain_suffix_set:
   - szacq.cn
   - szairport.com
   - szairportvip.com
-  - szbdyd.com
   - szbpkj.cn
   - szbpkj.com
   - szbwgy.cn
@@ -37358,7 +37313,6 @@ domain_suffix_set:
   - theduapp.com.cn
   - thefastfile.com
   - thefastimg.com
-  - thefirstchain.com
   - thegdtc.com
   - thegloballyproject.com
   - thegntc.com
@@ -37519,7 +37473,6 @@ domain_suffix_set:
   - tiantianshouhu.com
   - tiantiantiaosheng.com
   - tianuwanban.com
-  - tianwenca.com
   - tianxiajiameng.cn
   - tianxiajiameng.com
   - tianxiao100.cn
@@ -39200,7 +39153,6 @@ domain_suffix_set:
   - ugurl.cn
   - ugwoytbik.com
   - ugzoercdz.com
-  - uhabo.com
   - uhasadmin.com
   - uhbthn.com
   - uhguw.cn
@@ -42497,7 +42449,6 @@ domain_suffix_set:
   - xdrig.com
   - xdrnd.cn
   - xdrnd.com
-  - xdrtc.com
   - xdsre.com
   - xdtool.com
   - xdvdu.top
@@ -44461,7 +44412,6 @@ domain_suffix_set:
   - xy63.cn
   - xyagency.com
   - xybao.com.cn
-  - xycdn.com
   - xycdn.net
   - xycloud.com
   - xyclouds.cn
@@ -44500,7 +44450,6 @@ domain_suffix_set:
   - xyxxrc.com
   - xyxy.net
   - xyxyingqu.com
-  - xyxyzz.com
   - xyycrc.com
   - xyyh.com.cn
   - xyys.com
@@ -44932,8 +44881,6 @@ domain_suffix_set:
   - yfcache.com
   - yfcalc.com
   - yfcdn.cn
-  - yfcdn.net
-  - yfcloud.com
   - yfcloud.work
   - yfcrm.com
   - yfd.xyz
@@ -44974,7 +44921,6 @@ domain_suffix_set:
   - yfdx9.com
   - yfinds.com
   - yfonline.com.cn
-  - yfp2p.net
   - yfsail.net
   - yfscdn.net
   - yfsrcw.com
@@ -45268,7 +45214,6 @@ domain_suffix_set:
   - yiqiyun100.com
   - yirgalab.com
   - yiruikecorp.com
-  - yirujs.com
   - yiryogbgs.com
   - yishengquan.cn
   - yishihui.com

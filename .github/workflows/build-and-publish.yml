@@ -11,6 +11,7 @@ on:
       - '.ruleset/canonical/**'
       - '.ruleset/registry/**'
       - '.ruleset/manifest.json'
+      - '.ruleset/pcdn.txt'
       - 'tools/**'
       - '.github/workflows/build-and-publish.yml'
 
@@ -110,7 +111,7 @@ jobs:
 
       - name: Verify lifecycle and classification invariants
         if: steps.scope.outputs.icons_only != 'true'
-        run: python tools/test_pipeline.py
+        run: python -m unittest discover -s tools -p "test_*.py"
 
       - name: Observe due lifecycle entries
         if: steps.scope.outputs.icons_only != 'true'
@@ -160,8 +161,10 @@ jobs:
                   f.write(f"Rulesets: {b['generated_rule_sets']}\n\n")
                   f.write('Compiled this run: ' + json.dumps(b.get('compiled_this_run', {})) + '\n\n')
                   for r in b['rules']:
-                      if r['name'] in {'China', 'China-Native', 'Foreign Direct', 'AI Intl'}:
+                      if r['name'] in {'China', 'China-Native', 'Foreign Direct', 'AI Intl', 'pcdn'}:
                           f.write(f"- {r['name']}: {r['total']:,} rules\n")
+                  pc = b.get('pcdn', {})
+                  f.write(f"\nPCDN: {pc.get('domain_rules', 0)} domain rules; {pc.get('removed_from_other_rulesets', 0)} duplicates removed across {pc.get('affected_rulesets', 0)} rulesets.\n")
               p = Path('.ruleset/lifecycle-report.json')
               if p.exists():
                   b = json.loads(p.read_text())
