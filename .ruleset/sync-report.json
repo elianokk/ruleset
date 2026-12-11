@@ -4,7 +4,7 @@
     "commit": "af726614e140010acaafbc8f2c26899ba048de1e",
     "changed": false
   },
-  "classification": "reused-unchanged",
+  "classification": "rebuilt",
   "new_category_tags": [],
   "dnsmasq": {
     "mode": "fresh",
