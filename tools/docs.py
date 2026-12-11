@@ -58,7 +58,7 @@ def generate(repo, date, source_stats, generated_count, conflicts):
 
 平台与聚合规则使用精确域名和域名后缀；IP 数据独立放在 Geo 资源中。`pcdn` 额外包含关键词、通配符和正则，并在每次构建时优先从其他订阅中移除重复条目。宽泛父域保留正常业务，使用时把 PCDN 放在这些父域规则之前。
 
-Mihomo / Stash 的 `pcdn.mrs` 存放域名部分，完整匹配还需同时加载同目录的 `pcdn-extra.yaml`（classical / yaml）。sing-box 与 Egern 完整承载高级匹配；Surge、Loon 和 Quantumult X 只在语义等价时把正则转为通配符，无法表达的原式写入 [兼容性报告](.ruleset/pcdn-report.json)。Shadowrocket 采用可确认的通用语法，尚未确认的高级匹配同样列在报告中。关键词按指定输入保留，但 `pcdn`、`mcdn`、`hcdn` 等关键词覆盖范围较宽，例如 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 也会命中。去重只针对明确域名，不以关键词命中结果推断平台归属。
+Mihomo / Stash 使用 `pcdn.yaml`（classical / yaml）即可单独加载完整 PCDN；`pcdn-extra.yaml` 保留为内容相同的完整兼容地址，两者任选一份。`pcdn.mrs` 仅保留域名部分，适合只需要域名匹配的场景。sing-box 与 Egern 完整承载高级匹配；Surge、Loon 和 Quantumult X 只在语义等价时把正则转为通配符，无法表达的原式写入 [兼容性报告](.ruleset/pcdn-report.json)。Shadowrocket 采用可确认的通用语法，尚未确认的高级匹配同样列在报告中。关键词按指定输入保留，但 `pcdn`、`mcdn`、`hcdn` 等关键词覆盖范围较宽，例如 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 也会命中。去重只针对明确域名，不以关键词命中结果推断平台归属。
 
 ## Geo 数据
 
@@ -113,13 +113,15 @@ def catalog(build):
         for client, ext in CLIENTS.items():
             link = f'[{ext}]({raw}/{client}/{url}{ext})'
             if client == 'sing-box': link += f' / [.json]({raw}/{client}/{url}.json)'
+            if name == 'pcdn' and client in {'Mihomo', 'Stash'}:
+                link = f'[.yaml 完整]({raw}/{client}/pcdn.yaml) / ' + link + ' 域名'
             links.append(link)
         lines.append(f'| {name} | {", ".join(row["categories"])} | {row["routing"]} | {row["total"]:,} | ' + ' | '.join(links) + ' |')
     lines += ['', '## PCDN 格式覆盖', '', '| 客户端 | 域名规则 | 高级匹配 | 未表达原式 |', '| --- | ---: | ---: | ---: |']
     for client, info in build['pcdn']['client_coverage'].items():
         extra = info.get('additional_rules', info.get('total', 0) - build['pcdn']['domain_rules'])
         lines.append(f"| {client} | {build['pcdn']['domain_rules']} | {extra} | {len(info['unrepresented'])} |")
-    lines += ['', 'Mihomo / Stash 还需同目录 `pcdn-extra.yaml`；其他客户端使用表格中的主订阅。未表达原式保存在 `.ruleset/pcdn.txt`，具体差异见 `.ruleset/pcdn-report.json`。', '', '指定清单含宽泛关键词，仍可能匹配部分正常 CDN 域名；这是输入规则的匹配范围，并非已证明这些正常域名是 PCDN。']
+    lines += ['', 'Mihomo / Stash 单独订阅 `pcdn.yaml` 即为完整版；`pcdn-extra.yaml` 是同内容的兼容地址，任选一份。`pcdn.mrs` 仅含域名。其他客户端使用表格中的主订阅。未表达原式保存在 `.ruleset/pcdn.txt`，具体差异见 `.ruleset/pcdn-report.json`。', '', '指定清单含宽泛关键词，仍可能匹配部分正常 CDN 域名；这是输入规则的匹配范围，并非已证明这些正常域名是 PCDN。']
     write_if_changed(ROOT/'CATALOG.md', ('\n'.join(lines)+'\n').encode())
 
 

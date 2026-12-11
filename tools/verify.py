@@ -160,8 +160,14 @@ def verify_pcdn(build, binary_cache):
             if client=='Stash' and path.read_bytes()!=(ROOT/'Mihomo'/'pcdn.mrs').read_bytes(): fail('PCDN MRS mismatch')
             if client=='sing-box': continue
             extra,missing=rules.text_extra(client)
-            got=yaml.safe_load((ROOT/client/'pcdn-extra.yaml').read_text('utf-8'))
-            if got!={'payload':extra}:fail('PCDN classical supplement mismatch: '+client)
+            domains=[f'DOMAIN,{v}' for v in ex]+[f'DOMAIN-SUFFIX,{v}' for v in su]
+            primary=ROOT/client/'pcdn.yaml'
+            got=yaml.safe_load(primary.read_text('utf-8'))
+            if got!={'payload':domains+extra}:fail('PCDN complete classical rules mismatch: '+client)
+            if (ROOT/client/'pcdn-extra.yaml').read_bytes()!=primary.read_bytes():fail('PCDN legacy URL is not a complete alias: '+client)
+            coverage=report['client_coverage'][client]
+            if coverage.get('primary')!='pcdn.yaml' or coverage.get('total')!=len(domains)+len(extra):
+                fail('PCDN complete coverage report mismatch: '+client)
             for line in extra:
                 kind,value=line.split(',',1)
                 if kind=='DOMAIN-REGEX':re.compile(value)

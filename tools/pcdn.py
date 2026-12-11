@@ -125,10 +125,16 @@ def render(root, rules, report):
         extra, missing = rules.text_extra(client) if client != 'sing-box' else (rules.singbox_extra(), [])
         info = {'unrepresented': missing}
         if client in {'Mihomo', 'Stash'}:
-            content = 'payload:\n' + ''.join('  - ' + json.dumps(v, ensure_ascii=False) + '\n' for v in extra)
-            write_if_changed(root / client / 'pcdn-extra.yaml', content.encode())
-            info.update({'primary': 'pcdn.mrs', 'additional': 'pcdn-extra.yaml',
-                         'mrs_domain_rules': report['domain_rules'], 'additional_rules': len(extra)})
+            source = json.loads((root / 'sing-box' / 'pcdn.json').read_text('utf-8'))['rules'][0]
+            domains = ([f'DOMAIN,{v}' for v in source.get('domain', [])] +
+                       [f'DOMAIN-SUFFIX,{v}' for v in source.get('domain_suffix', [])])
+            payload = domains + extra
+            content = 'payload:\n' + ''.join('  - ' + json.dumps(v, ensure_ascii=False) + '\n' for v in payload)
+            for filename in ('pcdn.yaml', 'pcdn-extra.yaml'):
+                write_if_changed(root / client / filename, content.encode())
+            info.update({'primary': 'pcdn.yaml', 'aliases': ['pcdn-extra.yaml'],
+                         'domain_only': 'pcdn.mrs', 'mrs_domain_rules': report['domain_rules'],
+                         'additional_rules': len(extra), 'total': len(payload)})
         elif client == 'Egern':
             path = root / client / 'pcdn.yaml'
             content = path.read_text('utf-8')

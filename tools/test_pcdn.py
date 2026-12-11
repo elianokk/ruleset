@@ -1,6 +1,7 @@
-import copy, itertools, re, unittest
+import copy, itertools, json, re, tempfile, unittest
+from unittest.mock import patch
 from pathlib import Path
-from pcdn import Rules, load, prepare, regex_globs, wildcard_regex
+from pcdn import Rules, load, prepare, regex_globs, render, wildcard_regex
 
 
 class PcdnTests(unittest.TestCase):
@@ -77,5 +78,29 @@ class PcdnTests(unittest.TestCase):
         self.assertTrue(rules.values['DOMAIN-REGEX']<=set(extra['domain_regex']))
         self.assertTrue({wildcard_regex(v) for v in rules.values['DOMAIN-WILDCARD']}<=set(extra['domain_regex']))
 
+
+    def test_classical_subscription_is_complete_on_its_own(self):
+        import yaml
+        rules=Rules('DOMAIN,one.example.com\nDOMAIN-SUFFIX,pcdn.example.com\n'
+                    'DOMAIN-KEYWORD,-p2p-\nDOMAIN-WILDCARD,stun*.example.com\n'
+                    r'DOMAIN-REGEX,trk-([0-9\-]+)\.example\.com'+'\n')
+        rows=[];report=prepare(rows,rules);row=rows[0]
+        source={'domain':sorted(row['exact']),'domain_suffix':sorted(row['suffix']),**rules.singbox_extra()}
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder);(root/'sing-box').mkdir()
+            (root/'sing-box'/'pcdn.json').write_text(json.dumps({'version':2,'rules':[source]}),'utf-8')
+            with patch('build.CLIENTS',{'Mihomo':'.mrs','Stash':'.mrs'}):
+                render(root,rules,report)
+            for client in ('Mihomo','Stash'):
+                primary=root/client/'pcdn.yaml'
+                self.assertEqual(primary.read_bytes(),(root/client/'pcdn-extra.yaml').read_bytes())
+                payload=yaml.safe_load(primary.read_text('utf-8'))['payload']
+                standalone=Rules('\n'.join(payload))
+                for host in ('one.example.com','a.pcdn.example.com','x-p2p-y.example.com',
+                             'stun1.example.com','trk-12-34.example.com','ok.example.com'):
+                    self.assertEqual(standalone.matches(host),rules.matches(host),(client,host))
+                self.assertIn('DOMAIN,one.example.com',payload)
+                self.assertIn('DOMAIN-SUFFIX,pcdn.example.com',payload)
+                self.assertEqual(report['client_coverage'][client]['total'],5)
 
 if __name__=='__main__':unittest.main()

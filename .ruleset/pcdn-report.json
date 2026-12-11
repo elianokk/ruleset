@@ -79,17 +79,25 @@
   "client_coverage": {
     "Mihomo": {
       "unrepresented": [],
-      "primary": "pcdn.mrs",
-      "additional": "pcdn-extra.yaml",
+      "primary": "pcdn.yaml",
+      "aliases": [
+        "pcdn-extra.yaml"
+      ],
+      "domain_only": "pcdn.mrs",
       "mrs_domain_rules": 169,
-      "additional_rules": 96
+      "additional_rules": 96,
+      "total": 265
     },
     "Stash": {
       "unrepresented": [],
-      "primary": "pcdn.mrs",
-      "additional": "pcdn-extra.yaml",
+      "primary": "pcdn.yaml",
+      "aliases": [
+        "pcdn-extra.yaml"
+      ],
+      "domain_only": "pcdn.mrs",
       "mrs_domain_rules": 169,
-      "additional_rules": 96
+      "additional_rules": 96,
+      "total": 265
     },
     "Surge": {
       "unrepresented": [

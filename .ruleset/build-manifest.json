@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-11T04:51:57.727817+00:00",
+  "built_at_utc": "2026-12-11T05:14:13.003072+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -110,17 +110,25 @@
     "client_coverage": {
       "Mihomo": {
         "unrepresented": [],
-        "primary": "pcdn.mrs",
-        "additional": "pcdn-extra.yaml",
+        "primary": "pcdn.yaml",
+        "aliases": [
+          "pcdn-extra.yaml"
+        ],
+        "domain_only": "pcdn.mrs",
         "mrs_domain_rules": 169,
-        "additional_rules": 96
+        "additional_rules": 96,
+        "total": 265
       },
       "Stash": {
         "unrepresented": [],
-        "primary": "pcdn.mrs",
-        "additional": "pcdn-extra.yaml",
+        "primary": "pcdn.yaml",
+        "aliases": [
+          "pcdn-extra.yaml"
+        ],
+        "domain_only": "pcdn.mrs",
         "mrs_domain_rules": 169,
-        "additional_rules": 96
+        "additional_rules": 96,
+        "total": 265
       },
       "Surge": {
         "unrepresented": [
