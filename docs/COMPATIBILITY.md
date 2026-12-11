@@ -5,7 +5,7 @@
 平台细则与分流总类使用精确域名、域名后缀。PCDN、Ads、Telemetry 还可能包含关键词、通配符或正则；按客户端能力转换。
 
 | 客户端 | 规则格式 | 拦截集合主订阅 |
-| --- | --- | --- |
+| :---: | :---: | :---: |
 | Mihomo | .mrs | PCDN / Ads 用完整 YAML；Telemetry 用 MRS |
 | Stash | .mrs | PCDN / Ads 用完整 YAML；Telemetry 用 MRS |
 | Surge | .list | .list |
@@ -20,7 +20,7 @@ Mihomo / Stash 的完整 YAML 使用 classical 类型。通配符在支持正则
 ## 当前构建覆盖
 
 | 集合 | 客户端 | 域名条数 | 主订阅总条数 | 未表达原式 |
-| --- | --- | ---: | ---: | ---: |
+| :---: | :---: | :---: | :---: | :---: |
 | pcdn | Mihomo | 170 | 269 | 0 |
 | pcdn | Stash | 170 | 269 | 0 |
 | pcdn | Surge | 170 | 270 | 1 |
@@ -178,6 +178,6 @@ DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$
 
 关键词和正则可以覆盖很大范围。指定输入中的 `pcdn`、`mcdn`、`hcdn` 关键词会命中 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 等普通域名。构建保留输入范围，跨文件清理只使用明确域名与后缀。
 
-本轮新增的 `*.mountaintoys.cn`、`*.szbdyd.com`、`mcdn.bilivideo.net` 和 `(cn-.*\.bilivideo\.(com|cn))` 已加入 PCDN。正则的外层 `/.../` 是输入分隔符，输出保存其内部表达式。
+PCDN 包含 `*.mountaintoys.cn`、`*.szbdyd.com`、`mcdn.bilivideo.net` 和 `(cn-.*\.bilivideo\.(com|cn))`。正则的外层 `/.../` 是输入分隔符，输出保存其内部表达式。
 
 [PCDN 报告](../.ruleset/pcdn-report.json) · [Ads 报告](../.ruleset/ads-report.json) · [Telemetry 报告](../.ruleset/telemetry-report.json)

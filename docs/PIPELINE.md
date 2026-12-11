@@ -2,21 +2,22 @@
 
 [返回首页](../README.md)
 
-每天 03:30（Asia/Singapore，UTC+8）运行。构建输入变化触发完整流程，单独上传 icons 图片时只更新图标索引。
+每天北京时间 03:30（UTC+8）运行。构建输入变化触发完整流程，单独上传 icons 图片时只更新图标索引。
 
 ## 一次构建会做什么
 
-同步上游固定提交与国内补充快照，解析分类、属性和 include，按业务边界整理规则。之后提取 Ads、Telemetry，与 PCDN 按顺序去重，再输出八种客户端格式、GeoSite、订阅示例和 README。
+同步上游固定提交与 [fastoo](https://www.nodeseek.com/space/6028) 清单快照，解析分类、属性和 include，按业务边界整理规则。之后提取 Ads、Telemetry，与 PCDN 按顺序去重，再输出八种客户端格式、GeoSite、订阅示例和 README。
 
 常规定时流程包含构建检查；手动运行可关闭检查。关闭时只执行生成与编译，测试套件、二进制往返检查和发布产物验证会跳过。
 
 ## 持久保存的文件
 
 | 文件或目录 | 用途 |
-| --- | --- |
+| :---: | :---: |
 | `.ruleset/cache/` | 最近成功的来源快照及下载元数据 |
 | `.ruleset/source-lock.json` | 来源提交、摘要和血缘 |
 | `.ruleset/compiler-input-hashes.json` | 各规则的编译输入及输出 SHA-256 |
+| `.ruleset/rule-updates.json` | 规则内容摘要与上次变化时间，细则表格按北京时间显示 |
 | `.ruleset/temporary.jsonl` | 临时生命周期状态、失败日及下次观察时间 |
 | `.ruleset/dead.jsonl` | 确定失效记录 |
 | `.ruleset/build-manifest.json` | 本次生成的全部规则、分类、动作和条数 |

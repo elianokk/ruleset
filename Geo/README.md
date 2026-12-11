@@ -1,9 +1,9 @@
-# Geo 数据资源
+# 🌍 Geo 数据资源
 
-[返回首页](../README.md) · [版本与来源](manifest.json) · [SHA256SUMS](SHA256SUMS)
+[返回首页](../README.md) · [版本与来源](manifest.json)
 
 | 资源 | 内容 | 来源 |
-| --- | --- | --- |
+| :---: | :---: | :---: |
 | [Country.mmdb](Country.mmdb) | IP 国家数据库 | [DB-IP Lite](https://db-ip.com/db/download/ip-to-country-lite) 官方月度原文件 |
 | [ASN.mmdb](ASN.mmdb) | IP 对应 ASN | [DB-IP Lite ASN](https://db-ip.com/db/download/ip-to-asn-lite) 官方月度原文件 |
 | [GeoIP.dat](GeoIP.dat) | 国家、地区及上游 IP 集合 | [V2Fly GeoIP](https://github.com/v2fly/geoip) 官方发布原包 |

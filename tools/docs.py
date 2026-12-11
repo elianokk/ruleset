@@ -1,31 +1,89 @@
 from __future__ import annotations
-import argparse, datetime as dt, html, json, os
+import argparse, datetime as dt, hashlib, html, json, os, re, subprocess
 from collections import Counter
+from pathlib import Path
 from urllib.parse import quote
 from build import ROOT, STATE, SOURCE_URL, CLIENTS, write_if_changed
 
 MAIN = [('AI Intl', 'AI Intl', '国际 AI 平台与开发者服务'),
         ('Games Intl', 'Games Intl', '国际游戏平台、游戏服务与社区'),
-        ('News-Intl', 'News Intl', '国际新闻、通讯社、新闻直播与新闻音频'),
+        ('News-Intl', 'News Intl', '国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频'),
         ('Media Intl', 'Media Intl', '国际影视、音乐、播客与非新闻直播'),
         ('Social Intl', 'Social Intl', '国际社交、即时通信与社区'),
-        ('Payments Intl', 'Payments Intl', '国际支付、收单、钱包与汇款'),
+        ('Payments Intl', 'Payments Intl', '国际支付、收单、电子钱包与汇款服务'),
         ('Crypto', 'Crypto', '加密资产平台、钱包与相关网络服务'),
-        ('Banks', 'Banks', '中国大陆以外的银行服务')]
+        ('Banks', 'Banks', '各国和地区的知名银行服务，排除中国大陆')]
 DIRECT = [('China', '本土与外国企业大陆业务的直连合集'),
-          ('China-Native', '中国大陆本土业务，包含国内补充清单'),
+          ('China-Native', '中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单'),
           ('Foreign Direct', '外国企业在中国大陆运营的业务')]
 BLOCKS = ('pcdn', 'Ads', 'Telemetry')
 AGGREGATES = {n for n, _, _ in MAIN} | {n for n, _ in DIRECT} | set(BLOCKS)
 LABELS = {'Quantumult-X': 'Quantumult X'}
+CATEGORY_EMOJI = {'AI Intl': '🤖', 'Games Intl': '🎮', 'News Intl': '📰', 'Media Intl': '🎬',
+                  'Social Intl': '💬', 'Payments Intl': '💳', 'Crypto': '🪙', 'Banks': '🏦'}
 
 
 def label(client):
     return LABELS.get(client, client)
 
 
+def center_tables(text):
+    lines = []
+    fenced = False
+    for line in text.splitlines():
+        if line.lstrip().startswith(('```', '~~~')):
+            fenced = not fenced
+        if not fenced and re.fullmatch(r'\|(?:\s*:?-{3,}:?\s*\|)+\s*', line):
+            line = '| ' + ' | '.join(':---:' for _ in line.strip().strip('|').split('|')) + ' |'
+        lines.append(line)
+    return '\n'.join(lines)
+
+
 def save(path, text):
+    if str(path).endswith('.md'):
+        text = center_tables(text)
     write_if_changed(ROOT / path, (text.rstrip() + '\n').encode('utf-8'))
+
+
+BEIJING = dt.timezone(dt.timedelta(hours=8), 'Asia/Shanghai')
+
+
+def timestamp(value):
+    moment = dt.datetime.fromisoformat(value.replace('Z', '+00:00'))
+    return moment.replace(tzinfo=dt.timezone.utc) if moment.tzinfo is None else moment
+
+
+def beijing_date(value):
+    return timestamp(value).astimezone(BEIJING).strftime('%Y/%m/%d')
+
+
+def rule_update_dates(build):
+    path = STATE / 'rule-updates.json'
+    previous = json.loads(path.read_text('utf-8')).get('rules', {}) if path.exists() else {}
+    pending = {r['name'] for r in build['rules']} - set(previous)
+    history = {}
+    if pending:
+        proc = subprocess.run(['git', '-c', 'core.quotepath=false', 'log', '--format=%cI', '--name-only', '--', 'sing-box/'],
+                              cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
+        changed_at = None
+        for line in proc.stdout.splitlines() if proc.returncode == 0 else []:
+            if re.fullmatch(r'\d{4}-\d{2}-\d{2}T.+', line):
+                changed_at = line
+            elif changed_at and line.startswith('sing-box/') and line.endswith('.json'):
+                history.setdefault(Path(line).stem, changed_at)
+    current, dates = {}, {}
+    for row in build['rules']:
+        name = row['name']
+        digest = hashlib.sha256((ROOT / 'sing-box' / (name + '.json')).read_bytes()).hexdigest()
+        prior = previous.get(name, {})
+        if prior.get('sha256') == digest:
+            changed_at = prior['updated_at_utc']
+        else:
+            changed_at = build['built_at_utc'] if prior else history.get(name, build['built_at_utc'])
+        current[name] = {'sha256': digest, 'updated_at_utc': timestamp(changed_at).astimezone(dt.timezone.utc).isoformat()}
+        dates[name] = beijing_date(changed_at)
+    save('.ruleset/rule-updates.json', json.dumps({'timezone': 'Asia/Shanghai', 'rules': current}, ensure_ascii=False, indent=2))
+    return dates
 
 
 def urls(repo):
@@ -72,12 +130,10 @@ def fine_rows(build, category=None):
                    (category is None or category in r['categories'])), key=lambda r: r['name'].casefold())
 
 
-def all_fine_links(build, category, title):
-    rows = fine_rows(build, category)
-    _, raw = urls(build['repository'])
-    links = [f'<a href="{raw}/Quantumult-X/{quote(r["name"], safe="")}.list">{html.escape(r["name"])}</a>' for r in rows]
-    return (f'<details>\n<summary>{html.escape(title)}：全部 {len(rows)} 份细则</summary>\n\n'
-            '<sub>' + ' · '.join(links) + '</sub>\n\n</details>')
+def fine_summary(build, category, description):
+    names = ' · '.join(html.escape(r['name']) for r in fine_rows(build, category))
+    return (f'<details>\n<summary>{CATEGORY_EMOJI[category]} <strong>{html.escape(category)}</strong>：{html.escape(description)}</summary>\n\n'
+            '<sub>' + names + '</sub>\n\n</details>')
 
 
 def icons(repo, date):
@@ -98,61 +154,55 @@ def source_table():
     return '''| 来源 | 当前用途 | 标签或内容 |
 | --- | --- | --- |
 | [V2Fly domain-list-community](https://github.com/v2fly/domain-list-community) | 社区分类、变化发现、品牌细则及拦截标签 | `category-*`、服务文件、`@cn`、`@!cn`、`@ads`、`@telemetry` |
-| [国内补充清单](https://static-file-global.353355.xyz/rules/cn-additional-list.txt) | 直接补全 China-Native | 纯域名，无品牌或属性标签 |
-| [SukkaW/Surge](https://github.com/SukkaW/Surge) | 提交与变更文件的发现、冲突信号 | 当前常规同步读取变更元数据 |
+| [fastoo](https://www.nodeseek.com/space/6028) | 直接补全 China-Native | 纯域名，无品牌或属性标签 |
+| [SukkaW/Surge](https://github.com/SukkaW/Surge) | 提交与变更文件的发现、冲突信号 | 读取提交与变更文件记录 |
 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 国内 DNS 加速覆盖差集提示 | `accelerated-domains.china.conf` |
 | [DB-IP Lite](https://db-ip.com/db/download/ip-to-country-lite) | Country / ASN MMDB | 国家和 ASN 字段 |
 | [V2Fly GeoIP](https://github.com/v2fly/geoip) | 官方 GeoIP.dat 原包 | 国家、地区与上游集合 |
 | [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo) / [SagerNet/sing-box](https://github.com/SagerNet/sing-box) | 二进制格式编译器 | MRS / SRS，参与格式转换 |'''
 
 
-def homepage(build, icon_count):
+def homepage(build):
     repo = build['repository']
     server, raw = urls(repo)
-    by_name = rows_by_name(build)
-    date = build['built_at_utc'][:10]
-    fine_count = len(fine_rows(build))
-    lines = [f'# ruleset\n\n[![Build and publish rules]({server}/{repo}/actions/workflows/build-and-publish.yml/badge.svg)]({server}/{repo}/actions/workflows/build-and-publish.yml)',
-             '面向八个客户端的分流规则、Geo 数据与图标库。按实际业务区域分流：本土业务和外国企业的大陆业务直连，国际业务使用代理。',
-             f'**{len(build["rules"])} 份规则 · {fine_count} 份平台细则 · {icon_count} 枚图标 · 构建日期 {date}（UTC）**',
-             '## 全部规则',
-             '选择客户端，进入对应 README 查看汇总、完整细则和订阅地址。',
-             '| 客户端 | 规则格式 | 全部规则与使用说明 |', '| --- | --- | --- |']
+    date = beijing_date(build['built_at_utc'])
+    badge_base = 'https://img.shields.io/badge/'
+    update_badge = badge_base + quote('更新（北京时间）', safe='') + '-' + quote(date, safe='') + '-2f81f7?style=flat-square'
+    count_badge = badge_base + quote('规则总数', safe='') + '-' + str(len(build['rules'])) + '-238636?style=flat-square'
+    badges = ('<p align="center">\n'
+              f'  <a href="{server}/{repo}/actions/workflows/build-and-publish.yml"><img src="{server}/{repo}/actions/workflows/build-and-publish.yml/badge.svg" alt="Build and publish rules"></a>\n'
+              f'  <a href=".ruleset/build-manifest.json"><img src="{update_badge}" alt="更新（北京时间）：{date}"></a>\n'
+              f'  <a href="CATALOG.md"><img src="{count_badge}" alt="规则总数：{len(build["rules"])}"></a>\n'
+              '</p>')
+    lines = ['<h1 align="center">🧭 ruleset</h1>', badges,
+             '自维护的分流规则仓库，适用于 Mihomo（Clash Meta）、Stash、Surge、Loon、Quantumult X、Egern、Shadowrocket、sing-box，提供国内直连、国际服务分流、PCDN 拦截、广告过滤与遥测拦截订阅；同时维护 Country MMDB、ASN MMDB、GeoIP、GeoSite 数据资源和共享图标库。',
+             '覆盖 AI、游戏、新闻、影音、社交、支付、加密资产与银行服务，按实际业务运营区域区分中国大陆业务与国际业务，分别整理平台细则与分类汇总。',
+             '<sub>注：广告过滤与遥测不完整。</sub>',
+             '---',
+             '## 📚 全部规则']
+    client_rows = ['<table align="center">', '<tbody>']
     for client, ext in CLIENTS.items():
-        fmt = '`.srs` / `.json`' if client == 'sing-box' else f'`{ext}`'
+        fmt = '<code>.srs</code> / <code>.json</code>' if client == 'sing-box' else f'<code>{ext}</code>'
         if client in {'Mihomo', 'Stash'}:
-            fmt += '；PCDN、Ads 另有完整 `.yaml`'
-        lines.append(f'| {label(client)} | {fmt} | [{label(client)} README]({client}/README.md) |')
-    lines += ['[跨客户端完整索引](CATALOG.md) · [格式差异](docs/COMPATIBILITY.md) · [更新与缓存](docs/PIPELINE.md) · [来源与标签](docs/SOURCES.md)',
-              '## 总类与细则',
-              '总类收录下列平台细则。总类和相应细则按需选用；同一总类已覆盖的细则无需重复订阅。下表提供八种客户端的订阅链接。',
-              table(build, [n for n, _, _ in MAIN], descriptions={n: d for n, _, d in MAIN}),
-              '下方列出当前构建中的全部细则，点击名称查看 Quantumult X 规则；其他格式见上方客户端 README。细则以平台或服务商为单位。']
-    lines += [all_fine_links(build, category, name) for name, category, _ in MAIN]
-    lines += ['## 直连集合',
-              '`China = China-Native ∪ Foreign Direct`。需要整个直连合集时选 China；需要拆分管理时选另外两份。',
-              table(build, [n for n, _ in DIRECT], descriptions=dict(DIRECT)),
-              all_fine_links(build, 'China-Native', '国内本土业务'),
-              all_fine_links(build, 'Foreign Direct', '外国企业大陆业务'),
-              '国内品牌细则直接使用品牌名；外国企业大陆业务可使用 `China` 后缀。国内企业的海外业务进入对应国际总类。混合业务尚未拆开时，Quantumult X 使用 `proxy`。',
-              '## PCDN、广告与遥测',
-              table(build, BLOCKS, descriptions={'pcdn': 'PCDN 拦截', 'Ads': 'V2Fly 的 @ads 属性', 'Telemetry': 'V2Fly 的 @telemetry 属性，已移除与 Ads 重复的条目'}),
-              '重复条目依次保留在 `pcdn → Ads → Telemetry`。明确的拦截域名从分流规则中移除；正常业务的父域继续保留。广告与遥测依上游属性提取，收录范围见[标签索引](docs/UPSTREAM-TAGS.md)。',
-              'Mihomo、Stash 的 PCDN、Ads 使用完整 YAML；对应 MRS 只含域名部分。Telemetry 仅含域名，直接使用 MRS。sing-box 的 JSON 与 SRS 均保留域名、关键词和正则。各格式未表达的原式及条数见[兼容性说明](docs/COMPATIBILITY.md)。',
-              '建议顺序：**PCDN → Ads → Telemetry → 国际业务与例外 → 直连集合 → 本机兜底规则**。宽泛关键词可能命中正常 CDN，订阅前可查看[匹配范围说明](docs/COMPATIBILITY.md)。',
-              '## Geo 数据',
+            fmt += ' / <code>.yaml</code>'
+        client_rows.append(f'<tr><td align="center">{label(client)}</td><td align="center">{fmt}</td><td align="center"><a href="{client}/README.md">README</a></td></tr>')
+    client_rows += ['</tbody>', '</table>']
+    lines += ['\n'.join(client_rows),
+              '[完整索引](CATALOG.md) · [格式差异](docs/COMPATIBILITY.md) · [更新与缓存](docs/PIPELINE.md) · [来源与标签](docs/SOURCES.md)',
+              '## 🌐 八类汇总']
+    lines += [fine_summary(build, category, description) for _, category, description in MAIN]
+    lines += ['---', '## 🌍 Geo 数据',
               f'[Country.mmdb]({raw}/Geo/Country.mmdb) · [ASN.mmdb]({raw}/Geo/ASN.mmdb) · [GeoIP.dat]({raw}/Geo/GeoIP.dat) · [GeoSite.dat]({raw}/Geo/GeoSite.dat)',
-              '[资源说明](Geo/README.md) · [版本与来源](Geo/manifest.json) · [SHA256SUMS](Geo/SHA256SUMS)。GeoSite 与本次客户端规则同步生成；域名分流规则本身不混入 IP 段。',
-              '## 图标',
-              f'将图片直接上传到 `icons/`，Actions 自动更新[图标索引]({raw}/icons/icons.json)。所有图片平铺存放。',
-              '索引保留图标库名称、说明、作者、仓库链接、更新日期和图标列表。作者与完整仓库链接取自当前仓库；改名后的下一次构建自动更新。见[图标说明](docs/ICONS.md)。',
-              '## 自动更新',
-              '每天 03:30（UTC+8）更新；修改构建输入或上传图标也会触发。首次构建保存成功快照、来源版本、编译哈希和生命周期记录，后续复用未变化的输入。',
-              '国内域名连续 10 个自然日失败后进入观察期，在第 3、6、9 天追加观察；仍失败才进入确定失效文件。临时记录与确定失效记录分开保存。DNS 超时、HTTP 错误或 ping 不通均不单独判死。',
-              'GitHub 托管运行器的连通结果只能反映该运行器所在网络。国内直连归属由业务边界和来源决定，存活探测用于维护生命周期。详见[自动化流程](docs/PIPELINE.md)。',
-              '## 来源与标签', source_table(),
-              '[全部上游标签](docs/UPSTREAM-TAGS.md) · [来源分工与属性解释](docs/SOURCES.md) · [授权与署名](NOTICE.md)',
-              '规则问题请附客户端、规则名和出现问题的域名，在 [Issues](' + server + '/' + repo + '/issues) 提交。']
+              '[资源说明](Geo/README.md) · [版本与来源](Geo/manifest.json)',
+              '## 🎨 图标',
+              '图标均为1024px × 1024px的高清图标，订阅链接为：',
+              f'> [{raw}/icons/icons.json]({raw}/icons/icons.json)',
+              '[图标说明](docs/ICONS.md)',
+              '## 🔄 自动更新',
+              '每天北京时间 03:30 更新。来源快照、编译缓存和生命周期记录随仓库保存，未变化的规则复用已有产物；只上传图标时更新图标索引。流程见[更新与缓存](docs/PIPELINE.md)。',
+              '## 🤝 来源与标签', source_table(),
+              '[上游标签索引](docs/UPSTREAM-TAGS.md) · [来源分工](docs/SOURCES.md) · [授权与署名](NOTICE.md)',
+              f'反馈规则问题时，请在 [Issues]({server}/{repo}/issues) 附上客户端、规则名和相关域名。']
     save('README.md', '\n\n'.join(_paragraph_blocks(lines)))
 
 
@@ -171,49 +221,30 @@ def _paragraph_blocks(items):
 
 
 def client_readme(build, client):
-    heading = label(client)
-    blocking = build['blocking']
-    lines = [f'# {heading} 规则订阅',
-             f'[返回首页](../README.md) · [跨客户端索引](../CATALOG.md) · [格式差异](../docs/COMPATIBILITY.md)',
-             f'当前生成 {len(build["rules"])} 份规则，其中平台细则 {len(fine_rows(build))} 份。订阅列均为可复制的 Raw 地址。',
-             '## 规则格式']
-    if client in {'Mihomo', 'Stash'}:
-        lines += ['平台和总类使用 `.mrs`。PCDN、Ads 的完整订阅为 `.yaml`，加载时使用 `behavior: classical`、`format: yaml`；对应 MRS 仅保留精确域名与域名后缀。完整 YAML 已包含域名部分，选择 YAML 时无需叠加同名 MRS。Telemetry 仅含域名，直接订阅 `.mrs`。']
-    elif client == 'sing-box':
-        lines += ['每份规则同时提供 `.srs` 二进制和 `.json` 源文件，两者表达同一组条件。SRS 适合订阅，JSON 方便查看。拦截集合保留关键词和正则。']
-    elif client == 'Egern':
-        lines += ['使用原生 `.yaml` 规则集，域名放入 `domain_set`、`domain_suffix_set`；拦截集合同时使用 `domain_keyword_set`、`domain_regex_set`。']
-    elif client == 'Quantumult-X':
-        lines += ['使用 `.list`。规则附带策略字段：直连业务为 `direct`，国际及混合业务为 `proxy`，PCDN、Ads、Telemetry 为 `reject`。将 `proxy` 对应到本机已有代理策略。',
-                  '[远程规则订阅示例](订阅示例.conf) 可查看订阅顺序；示例没有创建代理节点或策略组。']
-    else:
-        lines += [f'使用 `{CLIENTS[client]}`，每行只包含规则条件。将订阅绑定到本机的代理、直连或拦截动作；本目录不生成策略组。']
-    lines += ['建议顺序：PCDN → Ads → Telemetry → 国际业务与例外 → China（或拆分直连集合）→ 本机兜底。',
-              '## 总类汇总', table(build, [n for n, _, _ in MAIN], descriptions={n: d for n, _, d in MAIN}, client=client),
-              '## 直连集合', table(build, [n for n, _ in DIRECT], descriptions=dict(DIRECT), client=client),
-              'China 已包含 China-Native 和 Foreign Direct，按需选择合并或拆分订阅。',
-              '## 拦截集合', table(build, BLOCKS, client=client),
-              '| 集合 | 当前格式表达条数 | 未表达原式 |', '| --- | ---: | ---: |']
-    for name in BLOCKS:
-        info = blocking[name]['client_coverage'][client]
-        lines.append(f'| {name} | {info["total"]:,} | {len(info["unrepresented"])} |')
-    lines += ['上表按当前主订阅计数；Mihomo、Stash 的 PCDN、Ads 以完整 YAML 为准，Telemetry 以 MRS 为准。域名条数与高级匹配分开统计。未表达原式保存在[格式差异](../docs/COMPATIBILITY.md)和 `.ruleset/*-report.json`。',
-              '## 全部平台细则',
-              '条数为精确域名与域名后缀的条目数。总类订阅已包含对应细则；下面完整列出当前产物。',
-              '| 细则 | 所属集合 | 域名条数 | 订阅 |', '| --- | --- | ---: | --- |']
+    lines = [f'# 📚 {label(client)} 规则订阅',
+             '[返回首页](../README.md) · [完整索引](../CATALOG.md) · [格式差异](../docs/COMPATIBILITY.md)']
+    if client == 'Quantumult-X':
+        lines.append('[Quantumult X 订阅示例](订阅示例.conf)')
+    lines += ['## 🌐 八类汇总',
+              table(build, [n for n, _, _ in MAIN], descriptions={n: d for n, _, d in MAIN}, client=client),
+              '## 🏠 直连集合', table(build, [n for n, _ in DIRECT], descriptions=dict(DIRECT), client=client),
+              '## 🛡️ 拦截集合', table(build, BLOCKS, client=client),
+              '## 📋 平台细则',
+              '更新时间按北京时间记录，规则内容未变化时保留原日期。',
+              '| 细则 | 所属集合 | 域名条数 | 更新时间 | 订阅 |', '| :---: | :---: | :---: | :---: | :---: |']
     for row in fine_rows(build):
-        lines.append(f'| {row["name"]} | {", ".join(row["categories"])} | {row["total"]:,} | {subscription(build, client, row["name"], compact=True)} |')
-    lines += ['[来源与标签](../docs/SOURCES.md) · [缓存与生命周期](../docs/PIPELINE.md) · [授权](../NOTICE.md)']
+        lines.append(f'| {row["name"]} | {", ".join(row["categories"])} | {row["total"]:,} | {build["rule_update_dates"][row["name"]]} | {subscription(build, client, row["name"], compact=True)} |')
+    lines += ['[来源与标签](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)']
     save(f'{client}/README.md', '\n\n'.join(_paragraph_blocks(lines)))
 
 
 def catalog(build):
     lines = ['# 全部规则产物', f'当前共 {len(build["rules"])} 份规则，包含 {len(fine_rows(build))} 份平台细则。条数为精确域名与后缀条目数，拦截集合的高级表达见[格式差异](docs/COMPATIBILITY.md)。',
-             '[返回首页](README.md)', '| 规则 | 所属集合 | Quantumult X 动作 | 域名条数 | ' + ' | '.join(label(c) for c in CLIENTS) + ' |',
-             '| --- | --- | --- | ---: | ' + ' | '.join('---' for _ in CLIENTS) + ' |']
+             '[返回首页](README.md)', '| 规则 | 所属集合 | Quantumult X 动作 | 域名条数 | 更新时间（北京时间） | ' + ' | '.join(label(c) for c in CLIENTS) + ' |',
+             '| --- | --- | --- | ---: | --- | ' + ' | '.join('---' for _ in CLIENTS) + ' |']
     priority = {n: i for i, n in enumerate(list(BLOCKS) + [n for n, _ in DIRECT] + [n for n, _, _ in MAIN])}
     for row in sorted(build['rules'], key=lambda r: (priority.get(r['name'], 99), r['name'].casefold())):
-        lines.append('| ' + ' | '.join([row['name'], ', '.join(row['categories']), row['routing'], f'{row["total"]:,}'] +
+        lines.append('| ' + ' | '.join([row['name'], ', '.join(row['categories']), row['routing'], f'{row["total"]:,}', build['rule_update_dates'][row['name']]] +
                                       [subscription(build, c, row['name'], compact=True) for c in CLIENTS]) + ' |')
     save('CATALOG.md', '\n\n'.join(_paragraph_blocks(lines)))
 
@@ -236,12 +267,12 @@ def source_docs(build):
              '| `@-!cn` | include 过滤时排除带 !cn 属性的记录 | — |',
              '`category-*` 是包含其他文件的分类清单；服务文件是平台规则；`@...` 是条目属性，三者用途不同。Ads 只取实际带 @ads 的记录，不把整个广告行业总类当成广告拦截表。',
              '## 国内补充与业务边界',
-             f'[国内补充清单]({SOURCE_URL}) 以纯域名直接补齐 China-Native，当前成功快照 {build["source_valid_domain_count"]:,} 个唯一域名。源中没有企业和品牌字段，聚合补漏不依赖这些字段。已有国际业务例外单独保留，冲突见[清单](../region-conflicts.json)。',
+             f'[fastoo](https://www.nodeseek.com/space/6028) 维护的[域名清单]({SOURCE_URL}) 直接补齐 China-Native，当前成功快照含 {build["source_valid_domain_count"]:,} 个唯一域名。清单仅含域名，用于补齐直连集合；平台细则沿用服务分类。已有国际业务例外单独保留，冲突见[清单](../region-conflicts.json)。',
              '例如 `z.ai` 的国际业务与 `zchat.z.ai` 的大陆业务分别处理。域名注册主体、备案、IP 所在地和实际业务区域分别记录，不能用其中一项替代全部判断。',
              '## 变化发现与证据',
-             '[SukkaW/Surge](https://github.com/SukkaW/Surge) 的常规同步当前读取提交与变更文件元数据；[dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) 用于加速覆盖差集。两者产生发现和复核信号，不自动覆盖既有业务边界。',
+             '[SukkaW/Surge](https://github.com/SukkaW/Surge) 同步时读取提交与变更文件记录；[dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) 用于加速覆盖差集。两者产生发现和复核信号，不自动覆盖既有业务边界。',
              '上游提交、哈希和血缘保存在 [.ruleset/source-lock.json](../.ruleset/source-lock.json)。同源转抄按同一 lineage_group 统计。官方声明、技术关联与受控实测按证据强度复核；社区分类本身不等于逐域名官方确权。',
-             '编译器仓库只负责格式转换；MetaCubeX 聚合数据没有作为独立确权票接入。',
+             '编译器仓库只负责格式转换；MetaCubeX 聚合数据不参与独立归属确认。',
              '[授权与署名](../NOTICE.md) · [PCDN 组件授权](../licenses/pcdn/NOTICE.md)']
     save('docs/SOURCES.md', '\n\n'.join(_paragraph_blocks(lines)))
     index = {'repository': 'v2fly/domain-list-community', 'commit': commit, 'attribute_records': dict(attrs), 'tags': []}
@@ -282,7 +313,7 @@ def compatibility(build):
     lines += ['## 去重与规则顺序',
               '相同明确域名及被明确拦截后缀覆盖的子域，依次保留在 PCDN、Ads、Telemetry；分流文件移除这些明确条目。宽泛父域保留正常平台业务，因此拦截订阅要先于总类、平台和直连订阅。总类与细则之间的包含关系保留，便于单独订阅。',
               '关键词和正则可以覆盖很大范围。指定输入中的 `pcdn`、`mcdn`、`hcdn` 关键词会命中 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 等普通域名。构建保留输入范围，跨文件清理只使用明确域名与后缀。',
-              '本轮新增的 `*.mountaintoys.cn`、`*.szbdyd.com`、`mcdn.bilivideo.net` 和 `(cn-.*\\.bilivideo\\.(com|cn))` 已加入 PCDN。正则的外层 `/.../` 是输入分隔符，输出保存其内部表达式。',
+              'PCDN 包含 `*.mountaintoys.cn`、`*.szbdyd.com`、`mcdn.bilivideo.net` 和 `(cn-.*\\.bilivideo\\.(com|cn))`。正则的外层 `/.../` 是输入分隔符，输出保存其内部表达式。',
               '[PCDN 报告](../.ruleset/pcdn-report.json) · [Ads 报告](../.ruleset/ads-report.json) · [Telemetry 报告](../.ruleset/telemetry-report.json)']
     save('docs/COMPATIBILITY.md', '\n\n'.join(_paragraph_blocks(lines)))
 
@@ -294,11 +325,11 @@ def supporting_docs(build):
 
 [返回首页](../README.md)
 
-每天 03:30（Asia/Singapore，UTC+8）运行。构建输入变化触发完整流程，单独上传 icons 图片时只更新图标索引。
+每天北京时间 03:30（UTC+8）运行。构建输入变化触发完整流程，单独上传 icons 图片时只更新图标索引。
 
 ## 一次构建会做什么
 
-同步上游固定提交与国内补充快照，解析分类、属性和 include，按业务边界整理规则。之后提取 Ads、Telemetry，与 PCDN 按顺序去重，再输出八种客户端格式、GeoSite、订阅示例和 README。
+同步上游固定提交与 [fastoo](https://www.nodeseek.com/space/6028) 清单快照，解析分类、属性和 include，按业务边界整理规则。之后提取 Ads、Telemetry，与 PCDN 按顺序去重，再输出八种客户端格式、GeoSite、订阅示例和 README。
 
 常规定时流程包含构建检查；手动运行可关闭检查。关闭时只执行生成与编译，测试套件、二进制往返检查和发布产物验证会跳过。
 
@@ -309,6 +340,7 @@ def supporting_docs(build):
 | `.ruleset/cache/` | 最近成功的来源快照及下载元数据 |
 | `.ruleset/source-lock.json` | 来源提交、摘要和血缘 |
 | `.ruleset/compiler-input-hashes.json` | 各规则的编译输入及输出 SHA-256 |
+| `.ruleset/rule-updates.json` | 规则内容摘要与上次变化时间，细则表格按北京时间显示 |
 | `.ruleset/temporary.jsonl` | 临时生命周期状态、失败日及下次观察时间 |
 | `.ruleset/dead.jsonl` | 确定失效记录 |
 | `.ruleset/build-manifest.json` | 本次生成的全部规则、分类、动作和条数 |
@@ -329,9 +361,13 @@ GitHub 托管运行器无法证明大陆网络可直连。存活、业务区域�
 
 V2Fly 全文件和 category-* 的变化进入候选报告；SukkaW 变更信号及国内覆盖差集补充发现。新服务依分类映射和业务边界生成细则，冲突进入复核记录。发现记录保留来源，同源复制按同一血缘统计。
 ''')
-    save('docs/ICONS.md', f'''# 图标上传与订阅
+    save('docs/ICONS.md', f'''# 🎨 图标上传与订阅
 
 [返回首页](../README.md)
+
+图标均为1024px × 1024px的高清图标，订阅链接为：
+
+> [{raw}/icons/icons.json]({raw}/icons/icons.json)
 
 图片直接上传到 `icons/`。Actions 扫描 PNG、JPG、JPEG、WebP、GIF、SVG，按文件名生成图标条目；无需品牌目录或登记表。
 
@@ -346,7 +382,7 @@ V2Fly 全文件和 category-* 的变化进入候选报告；SukkaW 变更信号�
 | `update_date` | 索引生成日期，UTC |
 | `icons` | 图标名称、文件名与图片 URL |
 
-例如 `icons/OpenAI.png` 自动生成名为 OpenAI 的条目。账户或仓库改名后，下一次构建使用当前 `GITHUB_REPOSITORY` 更新作者、仓库及订阅地址。
+例如 `icons/OpenAI.png` 自动生成名为 OpenAI 的条目。构建从 `GITHUB_REPOSITORY` 读取当前账户名和仓库名，拼成订阅链接、每张图标的图片链接及仓库链接；作者取账户名。改名后，下次构建自动更新。
 
 图标 URL 可供客户端使用；JSON 索引是本仓库统一清单，具体导入入口按客户端要求选择。
 ''')
@@ -363,9 +399,9 @@ V2Fly 全文件和 category-* 的变化进入候选报告；SukkaW 变更信号�
 
 
 def geo_readme():
-    save('Geo/README.md', '''# Geo 数据资源
+    save('Geo/README.md', '''# 🌍 Geo 数据资源
 
-[返回首页](../README.md) · [版本与来源](manifest.json) · [SHA256SUMS](SHA256SUMS)
+[返回首页](../README.md) · [版本与来源](manifest.json)
 
 | 资源 | 内容 | 来源 |
 | --- | --- | --- |
@@ -384,8 +420,9 @@ GeoSite 的集合名转为大写，空格替换为连字符，例如 `AI-INTL`�
 
 def generate(build):
     build = dict(build, repository=os.getenv('GITHUB_REPOSITORY', build['repository']))
-    count = icons(build['repository'], build['built_at_utc'][:10])
-    homepage(build, count)
+    icons(build['repository'], build['built_at_utc'][:10])
+    build['rule_update_dates'] = rule_update_dates(build)
+    homepage(build)
     for client in CLIENTS:
         client_readme(build, client)
     catalog(build)
@@ -393,6 +430,9 @@ def generate(build):
     compatibility(build)
     supporting_docs(build)
     geo_readme()
+    notice = ROOT / 'NOTICE.md'
+    if notice.exists():
+        save('NOTICE.md', notice.read_text('utf-8-sig'))
 
 
 if __name__ == '__main__':

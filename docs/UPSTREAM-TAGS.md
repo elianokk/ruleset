@@ -5,7 +5,7 @@
 以下是当前快照的完整标签索引。点击标签打开固定提交的原文件；条数包含 include 展开后的去重记录，不表示本仓库全部采纳。
 
 | 标签或文件 | 类型 | 展开记录数 |
-| --- | --- | ---: |
+| :---: | :---: | :---: |
 | [0x0](https://github.com/v2fly/domain-list-community/blob/af726614e140010acaafbc8f2c26899ba048de1e/data/0x0) | 服务或关联标签 | 1 |
 | [115](https://github.com/v2fly/domain-list-community/blob/af726614e140010acaafbc8f2c26899ba048de1e/data/115) | 服务或关联标签 | 14 |
 | [1337x](https://github.com/v2fly/domain-list-community/blob/af726614e140010acaafbc8f2c26899ba048de1e/data/1337x) | 服务或关联标签 | 10 |

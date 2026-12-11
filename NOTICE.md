@@ -3,10 +3,10 @@
 本仓库的脚本、来源数据、Geo 数据和图标分别遵循其适用授权。
 
 | 组件 | 来源与授权 | 当前用途 |
-| --- | --- | --- |
+| :---: | :---: | :---: |
 | 社区域名数据 | [V2Fly domain-list-community](https://github.com/v2fly/domain-list-community)，[MIT 原文](licenses/v2fly-domain-list-community-MIT.txt) | 社区分类、变化发现及 Ads / Telemetry 属性提取；提交和行号保存在 `.ruleset/` |
-| 国内补充清单 | [cn-additional-list.txt](https://static-file-global.353355.xyz/rules/cn-additional-list.txt) | 纯域名直接补全 China-Native，保留下载地址、成功快照和 SHA-256；源未附单独许可证，本仓库不替作者授予额外权利 |
-| 变更信号 | [SukkaW/Surge](https://github.com/SukkaW/Surge) | 常规分类同步读取提交和变更文件元数据 |
+| [fastoo](https://www.nodeseek.com/space/6028) | [cn-additional-list.txt](https://static-file-global.353355.xyz/rules/cn-additional-list.txt) | 纯域名直接补全 China-Native，保留下载地址、成功快照和 SHA-256；源未附单独许可证，本仓库不替作者授予额外权利 |
+| 变更信号 | [SukkaW/Surge](https://github.com/SukkaW/Surge) | 分类同步读取提交和变更文件记录 |
 | 国内 DNS 加速覆盖 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 生成覆盖差集提示，原始加速配置保留其上游授权 |
 | Country / ASN | [DB-IP Lite](https://db-ip.com/)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 官方未修改 MMDB，IP Geolocation and ASN data by DB-IP |
 | GeoIP | [V2Fly GeoIP](https://github.com/v2fly/geoip)，[上游授权](licenses/v2fly-geoip.txt) | 保留官方原包、摘要和组件归属链，按上游 CC BY-SA 4.0 使用 |
