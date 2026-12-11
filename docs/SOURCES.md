@@ -5,7 +5,7 @@
 | 来源 | 当前用途 | 标签或内容 |
 | :---: | :---: | :---: |
 | [V2Fly domain-list-community](https://github.com/v2fly/domain-list-community) | 社区分类、变化发现、品牌细则及拦截标签 | `category-*`、服务文件、`@cn`、`@!cn`、`@ads`、`@telemetry` |
-| [fastoo](https://www.nodeseek.com/space/6028) | 直接补全 China-Native | 纯域名，无品牌或属性标签 |
+| [fastoo](https://www.nodeseek.com/space/6028) | 交叉验证补全 | 纯域名，无品牌或属性标签 |
 | [SukkaW/Surge](https://github.com/SukkaW/Surge) | 提交与变更文件的发现、冲突信号 | 读取提交与变更文件记录 |
 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 国内 DNS 加速覆盖差集提示 | `accelerated-domains.china.conf` |
 | [DB-IP Lite](https://db-ip.com/db/download/ip-to-country-lite) | Country / ASN MMDB | 国家和 ASN 字段 |
@@ -28,7 +28,7 @@
 
 ## 国内补充与业务边界
 
-[fastoo](https://www.nodeseek.com/space/6028) 维护的[域名清单](https://static-file-global.353355.xyz/rules/cn-additional-list.txt) 直接补齐 China-Native，当前成功快照含 44,611 个唯一域名。清单仅含域名，用于补齐直连集合；平台细则沿用服务分类。已有国际业务例外单独保留，冲突见[清单](../region-conflicts.json)。
+[fastoo](https://www.nodeseek.com/space/6028) 维护的[域名清单](https://static-file-global.353355.xyz/rules/cn-additional-list.txt) 用于交叉验证补全 China-Native，当前成功快照含 44,611 个唯一域名。清单仅含域名；构建时与已有规则和国际业务例外对照，冲突条目暂缓并入，其余补齐 China-Native。平台细则沿用服务分类，冲突见[清单](../region-conflicts.json)。
 
 例如 `z.ai` 的国际业务与 `zchat.z.ai` 的大陆业务分别处理。域名注册主体、备案、IP 所在地和实际业务区域分别记录，不能用其中一项替代全部判断。
 

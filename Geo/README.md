@@ -9,7 +9,7 @@
 | [GeoIP.dat](GeoIP.dat) | 国家、地区及上游 IP 集合 | [V2Fly GeoIP](https://github.com/v2fly/geoip) 官方发布原包 |
 | [GeoSite.dat](GeoSite.dat) | 本仓库总类、平台与拦截集合 | 与八个客户端使用相同规则生成 |
 
-DB-IP Lite 采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，数据署名归 DB-IP。GeoIP 保留上游 CC BY-SA 4.0 和组件署名；本仓库没有将这些数据统一改授 MIT。
+DB-IP Lite 采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，数据署名归 DB-IP。GeoIP 沿用上游 CC BY-SA 4.0 和组件署名。各数据集继续遵循其上游授权，详见[授权与署名](../NOTICE.md)。
 
 GeoSite 的集合名转为大写，空格替换为连字符，例如 `AI-INTL`、`CHINA-NATIVE`、`ADS`。域名、后缀、关键词和正则按本次规则同步编码。
 

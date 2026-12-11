@@ -21,6 +21,10 @@ AGGREGATES = {n for n, _, _ in MAIN} | {n for n, _ in DIRECT} | set(BLOCKS)
 LABELS = {'Quantumult-X': 'Quantumult X'}
 CATEGORY_EMOJI = {'AI Intl': '🤖', 'Games Intl': '🎮', 'News Intl': '📰', 'Media Intl': '🎬',
                   'Social Intl': '💬', 'Payments Intl': '💳', 'Crypto': '🪙', 'Banks': '🏦'}
+CATEGORY_COLORS = [('#eef6f1', '#5d9e83'), ('#f4f0f8', '#aa8dbc'),
+                   ('#f8f3e7', '#c3a667'), ('#eef5fa', '#75a5ba'),
+                   ('#fbf0ee', '#cc9483'), ('#edf6f4', '#72a89e'),
+                   ('#f9f4e7', '#c7aa5e'), ('#f0f3f5', '#8c9daa')]
 
 
 def label(client):
@@ -130,10 +134,75 @@ def fine_rows(build, category=None):
                    (category is None or category in r['categories'])), key=lambda r: r['name'].casefold())
 
 
-def fine_summary(build, category, description):
+def display_category(category):
+    return category
+
+
+def category_asset(name):
+    return 'docs/assets/categories/' + name.lower().replace(' ', '-') + '.svg'
+
+
+def category_banners():
+    for (name, category, description), (background, accent) in zip(MAIN, CATEGORY_COLORS):
+        heading = html.escape(CATEGORY_EMOJI[category] + ' ' + display_category(category))
+        description = html.escape(description)
+        svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img">\n'
+               f'<title>{heading}：{description}</title>\n'
+               f'<rect width="900" height="56" rx="9" fill="{background}"/>\n'
+               f'<path d="M4 8 V48" stroke="{accent}" stroke-width="6" stroke-linecap="round"/>\n'
+               '<text x="20" y="34" fill="#244951" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17">'
+               f'<tspan font-weight="600">{heading}</tspan><tspan>　{description}</tspan></text>\n</svg>')
+        save(category_asset(name), svg)
+
+
+def fine_summary(build, name, category, description):
     names = ' · '.join(html.escape(r['name']) for r in fine_rows(build, category))
-    return (f'<details>\n<summary>{CATEGORY_EMOJI[category]} <strong>{html.escape(category)}</strong>：{html.escape(description)}</summary>\n\n'
+    alternative = html.escape(CATEGORY_EMOJI[category] + ' ' + display_category(category) + '：' + description, quote=True)
+    return (f'<details>\n<summary><img src="{category_asset(name)}" alt="{alternative}" width="900"></summary>\n\n'
             '<sub>' + names + '</sub>\n\n</details>')
+
+
+def rule_file_counts(build):
+    by_client = {}
+    for client, ext in CLIENTS.items():
+        extensions = {ext}
+        if client in {'Mihomo', 'Stash'}:
+            extensions.add('.yaml')
+        if client == 'sing-box':
+            extensions.add('.json')
+        files = [p for p in (ROOT / client).iterdir() if p.is_file() and p.suffix in extensions]
+        by_client[client] = {'files': len(files), 'formats': dict(sorted(Counter(p.suffix for p in files).items()))}
+    result = {'rule_sets': len(build['rules']), 'rule_files': sum(r['files'] for r in by_client.values()),
+              'clients': by_client, 'scope': 'rule subscription files in eight client directories; excludes README, examples, icons and Geo data'}
+    save('.ruleset/rule-file-counts.json', json.dumps(result, ensure_ascii=False, indent=2))
+    return result
+
+
+def homepage_subscriptions(build):
+    _, raw = urls(build['repository'])
+    headers = ['客户端', '规则<br>格式'] + [('Pay<br>Intl' if c == 'Payments Intl' else html.escape(display_category(c)).replace(' ', '<br>')) for _, c, _ in MAIN] + ['文档']
+    column_labels = ['客户端', '规则格式'] + [display_category(c) for _, c, _ in MAIN] + ['文档']
+    rows = ['<table align="center" class="subscription-grid">', '<thead><tr>' +
+            ''.join(f'<th align="center" title="{html.escape(full_label, quote=True)}"><sub>{heading}</sub></th>' for heading, full_label in zip(headers, column_labels)) + '</tr></thead>', '<tbody>']
+    for client, ext in CLIENTS.items():
+        client_label = 'Quantumult<br>X' if client == 'Quantumult-X' else html.escape(label(client))
+        formats = [ext]
+        if client in {'Mihomo', 'Stash'}:
+            formats.append('.yaml')
+        if client == 'sing-box':
+            formats.append('.json')
+        cells = [f'<sub>{client_label}</sub>', '<br>'.join('<sub>' + f + '</sub>' for f in formats)]
+        for name, _, _ in MAIN:
+            base = f'{raw}/{client}/{quote(name, safe="")}'
+            if client == 'sing-box':
+                value = f'<a href="{base}.srs">SRS</a><br><a href="{base}.json">JSON</a>'
+            else:
+                value = f'<a href="{base}{ext}">订阅</a>'
+            cells.append('<sub>' + value + '</sub>')
+        cells.append(f'<sub><a href="{client}/README.md">README</a></sub>')
+        rows.append('<tr>' + ''.join(f'<td align="center" data-label="{html.escape(full_label, quote=True)}">{cell}</td>' for full_label, cell in zip(column_labels, cells)) + '</tr>')
+    rows += ['</tbody>', '</table>']
+    return '\n'.join(rows)
 
 
 def icons(repo, date):
@@ -154,7 +223,7 @@ def source_table():
     return '''| 来源 | 当前用途 | 标签或内容 |
 | --- | --- | --- |
 | [V2Fly domain-list-community](https://github.com/v2fly/domain-list-community) | 社区分类、变化发现、品牌细则及拦截标签 | `category-*`、服务文件、`@cn`、`@!cn`、`@ads`、`@telemetry` |
-| [fastoo](https://www.nodeseek.com/space/6028) | 直接补全 China-Native | 纯域名，无品牌或属性标签 |
+| [fastoo](https://www.nodeseek.com/space/6028) | 交叉验证补全 | 纯域名，无品牌或属性标签 |
 | [SukkaW/Surge](https://github.com/SukkaW/Surge) | 提交与变更文件的发现、冲突信号 | 读取提交与变更文件记录 |
 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 国内 DNS 加速覆盖差集提示 | `accelerated-domains.china.conf` |
 | [DB-IP Lite](https://db-ip.com/db/download/ip-to-country-lite) | Country / ASN MMDB | 国家和 ASN 字段 |
@@ -167,12 +236,12 @@ def homepage(build):
     server, raw = urls(repo)
     date = beijing_date(build['built_at_utc'])
     badge_base = 'https://img.shields.io/badge/'
-    update_badge = badge_base + quote('更新（北京时间）', safe='') + '-' + quote(date, safe='') + '-2f81f7?style=flat-square'
-    count_badge = badge_base + quote('规则总数', safe='') + '-' + str(len(build['rules'])) + '-238636?style=flat-square'
+    update_badge = badge_base + quote('更新', safe='') + '-' + quote(date, safe='') + '-2f81f7?style=flat-square'
+    count_badge = badge_base + quote('规则集合', safe='') + '-' + str(len(build['rules'])) + '-238636?style=flat-square'
     badges = ('<p align="center">\n'
               f'  <a href="{server}/{repo}/actions/workflows/build-and-publish.yml"><img src="{server}/{repo}/actions/workflows/build-and-publish.yml/badge.svg" alt="Build and publish rules"></a>\n'
-              f'  <a href=".ruleset/build-manifest.json"><img src="{update_badge}" alt="更新（北京时间）：{date}"></a>\n'
-              f'  <a href="CATALOG.md"><img src="{count_badge}" alt="规则总数：{len(build["rules"])}"></a>\n'
+              f'  <a href=".ruleset/build-manifest.json"><img src="{update_badge}" alt="更新：{date}"></a>\n'
+              f'  <a href="CATALOG.md"><img src="{count_badge}" alt="规则集合：{len(build["rules"]):,}"></a>\n'
               '</p>')
     lines = ['<h1 align="center">🧭 ruleset</h1>', badges,
              '自维护的分流规则仓库，适用于 Mihomo（Clash Meta）、Stash、Surge、Loon、Quantumult X、Egern、Shadowrocket、sing-box，提供国内直连、国际服务分流、PCDN 拦截、广告过滤与遥测拦截订阅；同时维护 Country MMDB、ASN MMDB、GeoIP、GeoSite 数据资源和共享图标库。',
@@ -180,17 +249,11 @@ def homepage(build):
              '<sub>注：广告过滤与遥测不完整。</sub>',
              '---',
              '## 📚 全部规则']
-    client_rows = ['<table align="center">', '<tbody>']
-    for client, ext in CLIENTS.items():
-        fmt = '<code>.srs</code> / <code>.json</code>' if client == 'sing-box' else f'<code>{ext}</code>'
-        if client in {'Mihomo', 'Stash'}:
-            fmt += ' / <code>.yaml</code>'
-        client_rows.append(f'<tr><td align="center">{label(client)}</td><td align="center">{fmt}</td><td align="center"><a href="{client}/README.md">README</a></td></tr>')
-    client_rows += ['</tbody>', '</table>']
-    lines += ['\n'.join(client_rows),
+    lines += [homepage_subscriptions(build),
+              f'<sub>订阅链接右键复制即可；规则文件统计八个客户端目录中的实际订阅文件，当前共 {build["rule_file_counts"]["rule_files"]:,} 个；同一规则的不同格式分别计数，不含文档、示例、图标与 Geo 数据。</sub>',
               '[完整索引](CATALOG.md) · [格式差异](docs/COMPATIBILITY.md) · [更新与缓存](docs/PIPELINE.md) · [来源与标签](docs/SOURCES.md)',
               '## 🌐 八类汇总']
-    lines += [fine_summary(build, category, description) for _, category, description in MAIN]
+    lines += [fine_summary(build, name, category, description) for name, category, description in MAIN]
     lines += ['---', '## 🌍 Geo 数据',
               f'[Country.mmdb]({raw}/Geo/Country.mmdb) · [ASN.mmdb]({raw}/Geo/ASN.mmdb) · [GeoIP.dat]({raw}/Geo/GeoIP.dat) · [GeoSite.dat]({raw}/Geo/GeoSite.dat)',
               '[资源说明](Geo/README.md) · [版本与来源](Geo/manifest.json)',
@@ -201,7 +264,7 @@ def homepage(build):
               '## 🔄 自动更新',
               '每天北京时间 03:30 更新。来源快照、编译缓存和生命周期记录随仓库保存，未变化的规则复用已有产物；只上传图标时更新图标索引。流程见[更新与缓存](docs/PIPELINE.md)。',
               '## 🤝 来源与标签', source_table(),
-              '[上游标签索引](docs/UPSTREAM-TAGS.md) · [来源分工](docs/SOURCES.md) · [授权与署名](NOTICE.md)',
+              '[上游标签索引](docs/UPSTREAM-TAGS.md) · [来源分工](docs/SOURCES.md) · [AGPL-3.0](LICENSE) · [授权与署名](NOTICE.md)',
               f'反馈规则问题时，请在 [Issues]({server}/{repo}/issues) 附上客户端、规则名和相关域名。']
     save('README.md', '\n\n'.join(_paragraph_blocks(lines)))
 
@@ -240,11 +303,11 @@ def client_readme(build, client):
 
 def catalog(build):
     lines = ['# 全部规则产物', f'当前共 {len(build["rules"])} 份规则，包含 {len(fine_rows(build))} 份平台细则。条数为精确域名与后缀条目数，拦截集合的高级表达见[格式差异](docs/COMPATIBILITY.md)。',
-             '[返回首页](README.md)', '| 规则 | 所属集合 | Quantumult X 动作 | 域名条数 | 更新时间（北京时间） | ' + ' | '.join(label(c) for c in CLIENTS) + ' |',
-             '| --- | --- | --- | ---: | --- | ' + ' | '.join('---' for _ in CLIENTS) + ' |']
+             '[返回首页](README.md)', '| 规则 | 所属集合 | 域名条数 | 更新时间（北京时间） | ' + ' | '.join(label(c) for c in CLIENTS) + ' |',
+             '| --- | --- | ---: | --- | ' + ' | '.join('---' for _ in CLIENTS) + ' |']
     priority = {n: i for i, n in enumerate(list(BLOCKS) + [n for n, _ in DIRECT] + [n for n, _, _ in MAIN])}
     for row in sorted(build['rules'], key=lambda r: (priority.get(r['name'], 99), r['name'].casefold())):
-        lines.append('| ' + ' | '.join([row['name'], ', '.join(row['categories']), row['routing'], f'{row["total"]:,}', build['rule_update_dates'][row['name']]] +
+        lines.append('| ' + ' | '.join([row['name'], ', '.join(row['categories']), f'{row["total"]:,}', build['rule_update_dates'][row['name']]] +
                                       [subscription(build, c, row['name'], compact=True) for c in CLIENTS]) + ' |')
     save('CATALOG.md', '\n\n'.join(_paragraph_blocks(lines)))
 
@@ -267,7 +330,7 @@ def source_docs(build):
              '| `@-!cn` | include 过滤时排除带 !cn 属性的记录 | — |',
              '`category-*` 是包含其他文件的分类清单；服务文件是平台规则；`@...` 是条目属性，三者用途不同。Ads 只取实际带 @ads 的记录，不把整个广告行业总类当成广告拦截表。',
              '## 国内补充与业务边界',
-             f'[fastoo](https://www.nodeseek.com/space/6028) 维护的[域名清单]({SOURCE_URL}) 直接补齐 China-Native，当前成功快照含 {build["source_valid_domain_count"]:,} 个唯一域名。清单仅含域名，用于补齐直连集合；平台细则沿用服务分类。已有国际业务例外单独保留，冲突见[清单](../region-conflicts.json)。',
+             f'[fastoo](https://www.nodeseek.com/space/6028) 维护的[域名清单]({SOURCE_URL}) 用于交叉验证补全 China-Native，当前成功快照含 {build["source_valid_domain_count"]:,} 个唯一域名。清单仅含域名；构建时与已有规则和国际业务例外对照，冲突条目暂缓并入，其余补齐 China-Native。平台细则沿用服务分类，冲突见[清单](../region-conflicts.json)。',
              '例如 `z.ai` 的国际业务与 `zchat.z.ai` 的大陆业务分别处理。域名注册主体、备案、IP 所在地和实际业务区域分别记录，不能用其中一项替代全部判断。',
              '## 变化发现与证据',
              '[SukkaW/Surge](https://github.com/SukkaW/Surge) 同步时读取提交与变更文件记录；[dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) 用于加速覆盖差集。两者产生发现和复核信号，不自动覆盖既有业务边界。',
@@ -410,7 +473,7 @@ def geo_readme():
 | [GeoIP.dat](GeoIP.dat) | 国家、地区及上游 IP 集合 | [V2Fly GeoIP](https://github.com/v2fly/geoip) 官方发布原包 |
 | [GeoSite.dat](GeoSite.dat) | 本仓库总类、平台与拦截集合 | 与八个客户端使用相同规则生成 |
 
-DB-IP Lite 采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，数据署名归 DB-IP。GeoIP 保留上游 CC BY-SA 4.0 和组件署名；本仓库没有将这些数据统一改授 MIT。
+DB-IP Lite 采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，数据署名归 DB-IP。GeoIP 沿用上游 CC BY-SA 4.0 和组件署名。各数据集继续遵循其上游授权，详见[授权与署名](../NOTICE.md)。
 
 GeoSite 的集合名转为大写，空格替换为连字符，例如 `AI-INTL`、`CHINA-NATIVE`、`ADS`。域名、后缀、关键词和正则按本次规则同步编码。
 
@@ -422,6 +485,8 @@ def generate(build):
     build = dict(build, repository=os.getenv('GITHUB_REPOSITORY', build['repository']))
     icons(build['repository'], build['built_at_utc'][:10])
     build['rule_update_dates'] = rule_update_dates(build)
+    build['rule_file_counts'] = rule_file_counts(build)
+    category_banners()
     homepage(build)
     for client in CLIENTS:
         client_readme(build, client)

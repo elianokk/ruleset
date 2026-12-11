@@ -1,0 +1,58 @@
+{
+  "rule_sets": 828,
+  "rule_files": 7456,
+  "clients": {
+    "Mihomo": {
+      "files": 830,
+      "formats": {
+        ".mrs": 828,
+        ".yaml": 2
+      }
+    },
+    "Stash": {
+      "files": 830,
+      "formats": {
+        ".mrs": 828,
+        ".yaml": 2
+      }
+    },
+    "Surge": {
+      "files": 828,
+      "formats": {
+        ".list": 828
+      }
+    },
+    "Loon": {
+      "files": 828,
+      "formats": {
+        ".lsr": 828
+      }
+    },
+    "Quantumult-X": {
+      "files": 828,
+      "formats": {
+        ".list": 828
+      }
+    },
+    "Egern": {
+      "files": 828,
+      "formats": {
+        ".yaml": 828
+      }
+    },
+    "Shadowrocket": {
+      "files": 828,
+      "formats": {
+        ".list": 828
+      }
+    },
+    "sing-box": {
+      "files": 1656,
+      "formats": {
+        ".json": 828,
+        ".srs": 828
+      }
+    }
+  },
+  "scope": "rule subscription files in eight client directories; excludes README, examples, icons and Geo data"
+}
