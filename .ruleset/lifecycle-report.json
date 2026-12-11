@@ -16,15 +16,15 @@
     }
   },
   "probe_skipped_for_resolver_failure": false,
-  "due": 33345,
+  "due": 28345,
   "probed": 5000,
-  "backlog": 28345,
+  "backlog": 23345,
   "outcomes": {
-    "success": 4695,
-    "fail": 127,
-    "inconclusive": 178
+    "success": 4669,
+    "fail": 163,
+    "inconclusive": 168
   },
-  "temporary_records": 20000,
+  "temporary_records": 25000,
   "dead_records": 0,
   "newly_dead": 0,
   "recovered": 0,
