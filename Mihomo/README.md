@@ -8,7 +8,7 @@
 | :---: | :---: | :---: | :---: |
 | AI Intl | 251 | 国际 AI 平台与开发者服务 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Games%20Intl.mrs) |
-| News-Intl | 1,581 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/News-Intl.mrs) |
+| News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/News-Intl.mrs) |
 | Media Intl | 1,130 | 国际影视、音乐、播客与非新闻直播 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Media%20Intl.mrs) |
 | Social Intl | 848 | 国际社交、即时通信与社区 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl.mrs) |
 | Payments Intl | 627 | 国际支付、收单、电子钱包与汇款服务 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl.mrs) |
@@ -139,6 +139,7 @@
 | Barrons | 4 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Barrons.mrs) |
 | Base Network | 1 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Base%20Network.mrs) |
 | BattlEye | 1 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BattlEye.mrs) |
+| BBC | 28 | 2026/12/12 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BBC.mrs) |
 | beisen | 8 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/beisen.mrs) |
 | Bestchange | 3 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bestchange.mrs) |
 | bestore | 3 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/bestore.mrs) |

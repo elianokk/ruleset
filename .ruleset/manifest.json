@@ -807,11 +807,11 @@
     "categories": [
       "News Intl"
     ],
-    "exact": 0,
-    "suffix": 0,
-    "domain_rules": 0,
+    "exact": 15,
+    "suffix": 13,
+    "domain_rules": 28,
     "path": "canonical/BBC.canonical.txt",
-    "status": "empty-no-facts"
+    "status": "generated"
   },
   {
     "name": "BMO CA",
@@ -5090,9 +5090,9 @@
     "categories": [
       "News Intl"
     ],
-    "exact": 24,
-    "suffix": 1557,
-    "domain_rules": 1581,
+    "exact": 39,
+    "suffix": 1570,
+    "domain_rules": 1609,
     "path": "canonical/News Intl.canonical.txt",
     "status": "generated"
   },

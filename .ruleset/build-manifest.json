@@ -1,15 +1,15 @@
 {
-  "built_at_utc": "2026-12-11T14:22:50.224307+00:00",
+  "built_at_utc": "2026-12-11T18:07:43.100926+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
     "valid_unique_domains": 44611,
     "invalid_lines": 0,
-    "updated": "2026-12-10 13:48:53",
+    "updated": "2026-12-11 14:19:32",
     "invalid_preview": [],
     "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.txt",
-    "sha256": "d60336a08530cd1d1638de0b20488eadd675dcb9ef945f75faee6d5637ed6a52",
-    "fetched_at": "2026-12-11T09:18:23.985385+00:00",
+    "sha256": "68fc2b17c48469a1005ba88d2e8a9863ca35d1cffdd800defdc53fb66ab04f24",
+    "fetched_at": "2026-12-11T18:03:34.484201+00:00",
     "mode": "cached"
   },
   "source_valid_domain_count": 44611,
@@ -1792,7 +1792,7 @@
       }
     }
   },
-  "generated_rule_sets": 977,
+  "generated_rule_sets": 978,
   "client_formats": {
     "Mihomo": ".mrs",
     "Stash": ".mrs",
@@ -1804,8 +1804,8 @@
     "sing-box": ".srs"
   },
   "compiled_this_run": {
-    "mrs": 0,
-    "srs": 0
+    "mrs": 976,
+    "srs": 976
   },
   "retained_source_removed_domains": 0,
   "life_cycle_policy": {
@@ -2522,6 +2522,17 @@
       "exact_count": 0,
       "suffix_count": 1,
       "total": 1
+    },
+    {
+      "name": "BBC",
+      "canonical_name": "BBC",
+      "categories": [
+        "News Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 15,
+      "suffix_count": 13,
+      "total": 28
     },
     {
       "name": "BNU MO",
@@ -6384,9 +6395,9 @@
         "News Intl"
       ],
       "routing": "proxy",
-      "exact_count": 24,
-      "suffix_count": 1557,
-      "total": 1581
+      "exact_count": 39,
+      "suffix_count": 1570,
+      "total": 1609
     },
     {
       "name": "Newscorp",

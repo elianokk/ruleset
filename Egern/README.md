@@ -8,7 +8,7 @@
 | :---: | :---: | :---: | :---: |
 | AI Intl | 251 | 国际 AI 平台与开发者服务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AI%20Intl.yaml) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Games%20Intl.yaml) |
-| News-Intl | 1,581 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/News-Intl.yaml) |
+| News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/News-Intl.yaml) |
 | Media Intl | 1,130 | 国际影视、音乐、播客与非新闻直播 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Media%20Intl.yaml) |
 | Social Intl | 848 | 国际社交、即时通信与社区 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Social%20Intl.yaml) |
 | Payments Intl | 627 | 国际支付、收单、电子钱包与汇款服务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Payments%20Intl.yaml) |
@@ -139,6 +139,7 @@
 | Barrons | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Barrons.yaml) |
 | Base Network | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Base%20Network.yaml) |
 | BattlEye | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/BattlEye.yaml) |
+| BBC | 28 | 2026/12/12 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/BBC.yaml) |
 | beisen | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/beisen.yaml) |
 | Bestchange | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bestchange.yaml) |
 | bestore | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/bestore.yaml) |

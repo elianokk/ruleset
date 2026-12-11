@@ -8,7 +8,7 @@
 | :---: | :---: | :---: | :---: |
 | AI Intl | 251 | 国际 AI 平台与开发者服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/AI%20Intl.list) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Games%20Intl.list) |
-| News-Intl | 1,581 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/News-Intl.list) |
+| News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/News-Intl.list) |
 | Media Intl | 1,130 | 国际影视、音乐、播客与非新闻直播 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Media%20Intl.list) |
 | Social Intl | 848 | 国际社交、即时通信与社区 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Social%20Intl.list) |
 | Payments Intl | 627 | 国际支付、收单、电子钱包与汇款服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Payments%20Intl.list) |
@@ -139,6 +139,7 @@
 | Barrons | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Barrons.list) |
 | Base Network | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Base%20Network.list) |
 | BattlEye | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BattlEye.list) |
+| BBC | 28 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BBC.list) |
 | beisen | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/beisen.list) |
 | Bestchange | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bestchange.list) |
 | bestore | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/bestore.list) |

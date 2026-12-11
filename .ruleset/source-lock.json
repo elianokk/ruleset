@@ -9,21 +9,28 @@
   },
   "discovery_sources": {
     "v2fly": {
-      "mode": "cached",
+      "mode": "fresh",
       "commit": "af726614e140010acaafbc8f2c26899ba048de1e",
-      "fetch_error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+      "changed": false
     },
     "classification": "rebuilt",
     "new_category_tags": [],
     "dnsmasq": {
-      "mode": "unavailable",
-      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>",
-      "role": "coverage-difference-only"
+      "mode": "fresh",
+      "coverage_missing": 94908,
+      "domains": 107908,
+      "sha256": "2bb01dbd2b9169416aaed986a7584801afa7d703d07e1eab3b8481f3898a5cc3",
+      "role": "coverage-difference-only",
+      "lineage_group": "dnsmasq_china"
     },
     "sukka": {
-      "mode": "unavailable",
-      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>",
-      "role": "discovery-and-conflict-signal"
+      "repository": "SukkaW/Surge",
+      "commit": "29005b65d6727d17c4fc30672389fcecaace9e75",
+      "previous_commit": "29005b65d6727d17c4fc30672389fcecaace9e75",
+      "changed": false,
+      "role": "discovery-and-conflict-signal",
+      "traceable": true,
+      "lineage_group": "sukka_editorial"
     },
     "metacube": {
       "repository": "MetaCubeX/meta-rules-dat",
@@ -32,8 +39,15 @@
       "lineage_group": "metacubex_aggregate",
       "independent_confirmation": false,
       "traceable": true,
-      "mode": "unavailable",
-      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+      "commit": "8600f4938937951c63ab77764e067cc0254ba858",
+      "previous_commit": null,
+      "changed": true,
+      "mode": "fresh",
+      "common_named_files": 1436,
+      "only_in_v2fly_count": 0,
+      "only_in_metacube_count": 374,
+      "content_mismatch_count": 78,
+      "report": ".ruleset/metacube-diff.json"
     },
     "new_service_candidates": 0
   },

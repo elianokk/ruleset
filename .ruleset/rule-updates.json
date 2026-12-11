@@ -257,6 +257,10 @@
       "sha256": "c14d272086fd618279490eeefe647732d79b797ddc256b7f8d87a12eae6d060f",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "BBC": {
+      "sha256": "dd935abd1ad07792a3b88a0d5fffd612a2f450799db9a19dd37075acea12fc3f",
+      "updated_at_utc": "2026-12-11T18:07:43.100926+00:00"
+    },
     "BNU MO": {
       "sha256": "25a2e67171bbc75a37857c7371ce9c078cb6f2d799ea332ba2cb3a6b18c33db3",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
@@ -1658,8 +1662,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "News-Intl": {
-      "sha256": "856b1ed8bcf1555a5bf3507b8e28fc153d93d875382f994eeb30b7a9cd9de4ee",
-      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+      "sha256": "be95fe2d727e012d92b511c9efcc4c131dc1977fb14db2381b7e762241ee2946",
+      "updated_at_utc": "2026-12-11T18:07:43.100926+00:00"
     },
     "Newscorp": {
       "sha256": "35bb236c72e827921788f0ff9880d21dd157258ea71eaa7dccb040b0b2a24a70",

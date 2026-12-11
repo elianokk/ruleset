@@ -8,7 +8,7 @@
 | :---: | :---: | :---: | :---: |
 | AI Intl | 251 | 国际 AI 平台与开发者服务 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.json) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.json) |
-| News-Intl | 1,581 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.json) |
+| News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.json) |
 | Media Intl | 1,130 | 国际影视、音乐、播客与非新闻直播 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.json) |
 | Social Intl | 848 | 国际社交、即时通信与社区 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.json) |
 | Payments Intl | 627 | 国际支付、收单、电子钱包与汇款服务 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.json) |
@@ -139,6 +139,7 @@
 | Barrons | 4 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Barrons.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Barrons.json) |
 | Base Network | 1 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Base%20Network.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Base%20Network.json) |
 | BattlEye | 1 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BattlEye.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BattlEye.json) |
+| BBC | 28 | 2026/12/12 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BBC.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BBC.json) |
 | beisen | 8 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/beisen.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/beisen.json) |
 | Bestchange | 3 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bestchange.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bestchange.json) |
 | bestore | 3 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/bestore.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/bestore.json) |

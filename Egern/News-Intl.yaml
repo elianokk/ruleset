@@ -1,4 +1,7 @@
 domain_set:
+  - aod-pod-uk-live.akamaized.net
+  - as-dash-uk-live.akamaized.net
+  - as-hls-uk-live.akamaized.net
   - asahishimbun.sc.omtrdc.net
   - cbsi.live.ott.irdeto.com
   - cbsplaylistserver.aws.syncbak.com
@@ -17,6 +20,18 @@ domain_set:
   - spiegel.de
   - straitstimes.com
   - time.com
+  - ve-dash-uk-live.akamaized.net
+  - ve-uhd-push-uk-live.akamaized.net
+  - vod-dash-uk-live.akamaized.net
+  - vod-dash-ww-live.akamaized.net
+  - vod-hls-uk-live.akamaized.net
+  - vod-sub-uk-live.akamaized.net
+  - vod-thumb-uk-live.akamaized.net
+  - vod-thumb-ww-live.akamaized.net
+  - vs-cmaf-push-uk-live.akamaized.net
+  - vs-cmaf-pushb-ww-live.akamaized.net
+  - vs-hls-push-uk-live.akamaized.net
+  - vs-hls-pushb-uk-live.akamaized.net
   - www.japantimes.co.jp
   - www.lemonde.fr
   - www.politico.eu
@@ -118,6 +133,18 @@ domain_suffix_set:
   - barrons.com
   - bastillepost.com
   - bayvoice.net
+  - bbc
+  - bbc-reporting-api.app
+  - bbc.co.uk
+  - bbc.com
+  - bbc.in
+  - bbc.mp-pxcdn.com
+  - bbc.net.uk
+  - bbcfmt.s.llnwi.net
+  - bbci.co.uk
+  - bbcmedia.co.uk
+  - bbcpersian.com
+  - bbcverticals.com
   - bbg.gov
   - bbgevent.com
   - bbgwatch.com
@@ -130,6 +157,7 @@ domain_suffix_set:
   - bgov.com
   - bgr.in
   - bhfm.com.br
+  - bidi.net.uk
   - bigbigchannel.com.hk
   - bigbigshop.com
   - bigcharts.com

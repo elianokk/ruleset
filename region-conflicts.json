@@ -316,13 +316,13 @@
     },
     {
       "domain": "qtlglb.com",
-      "protected_rule": "steam.eca.qtlglb.com",
+      "protected_rule": "steam.apac.qtlglb.com",
       "protected_kind": "DOMAIN-SUFFIX",
       "action": "held_from_China-Native"
     },
     {
       "domain": "weibo.com",
-      "protected_rule": "us.weibo.com",
+      "protected_rule": "tw.weibo.com",
       "protected_kind": "DOMAIN-SUFFIX",
       "action": "held_from_China-Native"
     },

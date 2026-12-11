@@ -1,0 +1,2652 @@
+{
+  "repository": "MetaCubeX/meta-rules-dat",
+  "branch": "meta",
+  "commit": "8600f4938937951c63ab77764e067cc0254ba858",
+  "mode": "fresh",
+  "role": "geosite-cross-check-and-omission-probe",
+  "lineage_group": "metacubex_aggregate",
+  "independent_confirmation": false,
+  "v2fly_named_files": 1436,
+  "metacube_named_files": 1810,
+  "v2fly_category_files": 122,
+  "metacube_category_files": 227,
+  "only_in_v2fly_categories": [],
+  "only_in_metacube_categories": [
+    "category-ads-all@!cn",
+    "category-ads-all@ads",
+    "category-ads-all@telemetry",
+    "category-ads-and-telemetry@!cn",
+    "category-ads-and-telemetry@ads",
+    "category-ads-and-telemetry@cn",
+    "category-ads-and-telemetry@telemetry",
+    "category-ads@!cn",
+    "category-ads@ads",
+    "category-ads@telemetry",
+    "category-ai-!cn@!cn",
+    "category-ai-!cn@ads",
+    "category-ai-!cn@telemetry",
+    "category-ai-chat-!cn@!cn",
+    "category-ai-chat-!cn@ads",
+    "category-ai-chat-!cn@telemetry",
+    "category-antivirus@cn",
+    "category-bank-ru@ads",
+    "category-bank-ru@telemetry",
+    "category-cas@cn",
+    "category-cdn-!cn@cn",
+    "category-cdn-!cn@telemetry",
+    "category-cdn-cn@cn",
+    "category-cdn-cn@telemetry",
+    "category-cn-expat@!cn",
+    "category-cn-expat@ads",
+    "category-cn-expat@telemetry",
+    "category-communication@ads",
+    "category-companies@!cn",
+    "category-companies@ads",
+    "category-companies@cn",
+    "category-companies@telemetry",
+    "category-cryptocurrency@cn",
+    "category-cryptocurrency@telemetry",
+    "category-dev-cn@ads",
+    "category-dev-cn@telemetry",
+    "category-dev@ads",
+    "category-dev@cn",
+    "category-dev@telemetry",
+    "category-ecommerce-ru@ads",
+    "category-ecommerce-ru@telemetry",
+    "category-ecommerce@ads",
+    "category-ecommerce@cn",
+    "category-ecommerce@telemetry",
+    "category-education-cn@ads",
+    "category-enhance-gaming@cn",
+    "category-entertainment-cn@ads",
+    "category-entertainment-cn@cn",
+    "category-entertainment-cn@telemetry",
+    "category-entertainment@!cn",
+    "category-entertainment@ads",
+    "category-entertainment@cn",
+    "category-entertainment@telemetry",
+    "category-finance@ads",
+    "category-finance@cn",
+    "category-finance@telemetry",
+    "category-food-cn@ads",
+    "category-food-cn@cn",
+    "category-food-cn@telemetry",
+    "category-forums@ads",
+    "category-forums@telemetry",
+    "category-game-platforms-download@cn",
+    "category-games-!cn@ads",
+    "category-games-!cn@cn",
+    "category-games-!cn@telemetry",
+    "category-games-cn@ads",
+    "category-games-cn@cn",
+    "category-games-cn@telemetry",
+    "category-games@ads",
+    "category-games@cn",
+    "category-games@telemetry",
+    "category-httpdns-cn@ads",
+    "category-ip-geo-detect@!cn",
+    "category-ip-geo-detect@cn",
+    "category-logistics-cn@ads",
+    "category-logistics-cn@telemetry",
+    "category-media-cn@ads",
+    "category-media@cn",
+    "category-netdisk-!cn@ads",
+    "category-netdisk-!cn@telemetry",
+    "category-ntp-cn@cn",
+    "category-ntp@cn",
+    "category-orgs@telemetry",
+    "category-porn@ads",
+    "category-porn@telemetry",
+    "category-pt@!cn",
+    "category-remote-control@cn",
+    "category-retail-ru@ads",
+    "category-retail-ru@telemetry",
+    "category-ru@ads",
+    "category-ru@cn",
+    "category-ru@telemetry",
+    "category-social-media-!cn@ads",
+    "category-social-media-!cn@cn",
+    "category-social-media-!cn@telemetry",
+    "category-social-media-cn@ads",
+    "category-social-media-cn@telemetry",
+    "category-speedtest@!cn",
+    "category-speedtest@ads",
+    "category-speedtest@cn",
+    "category-tech-media@cn",
+    "category-telemetry@!cn",
+    "category-telemetry@ads",
+    "category-telemetry@cn",
+    "category-telemetry@telemetry"
+  ],
+  "common_named_files": 1436,
+  "common_category_files": 122,
+  "only_in_v2fly_count": 0,
+  "only_in_metacube_count": 374,
+  "only_in_v2fly": [],
+  "only_in_metacube": [
+    "36kr@ads",
+    "acer@cn",
+    "acfun@ads",
+    "acfun@telemetry",
+    "adidas@cn",
+    "adjust@ads",
+    "adobe@ads",
+    "adobe@cn",
+    "adobe@telemetry",
+    "aerogard@cn",
+    "airchina@!cn",
+    "airwick@cn",
+    "akamai@cn",
+    "akamai@telemetry",
+    "alibaba@!cn",
+    "alibaba@ads",
+    "alibaba@cn",
+    "alibaba@telemetry",
+    "alibabacloud@!cn",
+    "alibabacloud@cn",
+    "aliyun@!cn",
+    "aliyun@ads",
+    "aliyun@telemetry",
+    "alphabet@!cn",
+    "alphabet@ads",
+    "alphabet@cn",
+    "alphabet@telemetry",
+    "amap@ads",
+    "amap@telemetry",
+    "amazon@ads",
+    "amazon@cn",
+    "amd@cn",
+    "amp@cn",
+    "amplitude@ads",
+    "amplitude@telemetry",
+    "anker@!cn",
+    "anthropic@telemetry",
+    "apple-cn",
+    "apple-dev@cn",
+    "apple-music@cn",
+    "apple-pki@cn",
+    "apple-podcasts@cn",
+    "apple@ads",
+    "apple@cn",
+    "applemusic",
+    "asus@cn",
+    "att@cn",
+    "auxgroup@!cn",
+    "avito@ads",
+    "avito@telemetry",
+    "aws-cn@cn",
+    "aws@cn",
+    "azure@cn",
+    "azure@telemetry",
+    "baidu@ads",
+    "baidu@telemetry",
+    "beats@cn",
+    "bestbuy@cn",
+    "bilibili-cdn@!cn",
+    "bilibili@!cn",
+    "biliintl",
+    "bing@ads",
+    "bing@cn",
+    "bluearchive@cn",
+    "bmw@cn",
+    "boc@!cn",
+    "booking@cn",
+    "bridgestone@cn",
+    "broadcom@cn",
+    "bybit@telemetry",
+    "bytedance-ai-!cn@!cn",
+    "bytedance@!cn",
+    "bytedance@ads",
+    "bytedance@telemetry",
+    "cainiao@ads",
+    "cainiao@telemetry",
+    "calgoncarbon@cn",
+    "canon@cn",
+    "carrotquest@ads",
+    "ccb@!cn",
+    "cctv@ads",
+    "chinamobile@!cn",
+    "chinatelecom@!cn",
+    "chinaunicom@!cn",
+    "cisco@cn",
+    "citic@!cn",
+    "clearasil@cn",
+    "clearbit@ads",
+    "cloudflare-cn@cn",
+    "cloudflare-cn@telemetry",
+    "cloudflare@cn",
+    "cloudflare@telemetry",
+    "cmb@!cn",
+    "connectivity-check@cn",
+    "ctexcel@!cn",
+    "ctrip@!cn",
+    "deepin@!cn",
+    "dell@cn",
+    "dettol@cn",
+    "dewu@!cn",
+    "didi@!cn",
+    "digicert@cn",
+    "disney@ads",
+    "disney@cn",
+    "disney@telemetry",
+    "dmm@ads",
+    "dola@!cn",
+    "duolingo@ads",
+    "duolingo@cn",
+    "duolingo@telemetry",
+    "durex@cn",
+    "dzen@ads",
+    "dzen@telemetry",
+    "eastmoney@!cn",
+    "ebay@cn",
+    "eleme@ads",
+    "eleme@telemetry",
+    "entrust@cn",
+    "epicgames@cn",
+    "eset@cn",
+    "espressif@!cn",
+    "facebook@ads",
+    "familymart@cn",
+    "farfetch@cn",
+    "fflogs@cn",
+    "finish@cn",
+    "firebase@cn",
+    "firebase@telemetry",
+    "fqnovel@ads",
+    "fqnovel@telemetry",
+    "gamersky@ads",
+    "gfw",
+    "gigabyte@cn",
+    "github-copilot@telemetry",
+    "github@telemetry",
+    "globalsign@cn",
+    "gmo-internet@cn",
+    "gog@ads",
+    "gog@cn",
+    "gog@telemetry",
+    "google-cn",
+    "google-play@cn",
+    "google-trust-services@cn",
+    "google@!cn",
+    "google@ads",
+    "google@cn",
+    "google@telemetry",
+    "googlefcm@!cn",
+    "gucci@cn",
+    "hetzner@ads",
+    "hetzner@telemetry",
+    "hketgroup@cn",
+    "hm@cn",
+    "hoyoverse@ads",
+    "hoyoverse@telemetry",
+    "hp@cn",
+    "httpdns",
+    "huawei@!cn",
+    "huawei@ads",
+    "huaweicloud@!cn",
+    "hunantv@ads",
+    "hunantv@telemetry",
+    "hypergryph@!cn",
+    "icbc@!cn",
+    "icloud@cn",
+    "ifast@cn",
+    "ikea@cn",
+    "instagram@ads",
+    "intel@cn",
+    "ipip@!cn",
+    "iqiyi@!cn",
+    "iqiyi@ads",
+    "iqiyi@telemetry",
+    "itunes@cn",
+    "jd@!cn",
+    "jd@ads",
+    "jd@telemetry",
+    "jetbrains@cn",
+    "kaspersky@cn",
+    "kindle@cn",
+    "kontur@ads",
+    "kontur@telemetry",
+    "kuaishou@ads",
+    "kuaishou@telemetry",
+    "kugou@ads",
+    "kurogames@!cn",
+    "kurogames@ads",
+    "le@ads",
+    "linkedin@cn",
+    "louisvuitton@cn",
+    "lysol@cn",
+    "mailru-group@ads",
+    "mailru-group@telemetry",
+    "mailru@ads",
+    "mailru@telemetry",
+    "mapbox@cn",
+    "mastercard@cn",
+    "mcdonalds@cn",
+    "meadjohnson@cn",
+    "meitu@telemetry",
+    "meta@ads",
+    "microsoft-dev@cn",
+    "microsoft-dev@telemetry",
+    "microsoft@ads",
+    "microsoft@cn",
+    "microsoft@telemetry",
+    "mihoyo-cn@ads",
+    "mihoyo-cn@cn",
+    "mihoyo-cn@telemetry",
+    "mihoyo@ads",
+    "mihoyo@cn",
+    "mihoyo@telemetry",
+    "mindbox@ads",
+    "mindbox@telemetry",
+    "miniso@cn",
+    "moji@ads",
+    "mortein@cn",
+    "movefree@cn",
+    "mozilla@ads",
+    "mozilla@telemetry",
+    "msn@ads",
+    "msn@cn",
+    "msn@telemetry",
+    "mts-ru@ads",
+    "muji@cn",
+    "netease@!cn",
+    "netease@ads",
+    "netease@telemetry",
+    "nicegram@ads",
+    "nike@cn",
+    "nintendo@cn",
+    "nurofen@cn",
+    "nvidia@cn",
+    "ogury@ads",
+    "okaapps@cn",
+    "okx@cn",
+    "oneplus@!cn",
+    "ookla-speedtest@ads",
+    "openai@ads",
+    "openai@telemetry",
+    "openjsfoundation@cn",
+    "openx@ads",
+    "oppo@!cn",
+    "oreilly@cn",
+    "osu@telemetry",
+    "ozon@ads",
+    "ozon@telemetry",
+    "panasonic@cn",
+    "paypal@cn",
+    "paypal@telemetry",
+    "pearson@cn",
+    "peppy@telemetry",
+    "picacg@ads",
+    "pikpak@ads",
+    "pikpak@telemetry",
+    "pingan@!cn",
+    "pixiv@ads",
+    "primevideo@cn",
+    "proxy",
+    "proxymedia",
+    "qcloud@!cn",
+    "qihoo360@ads",
+    "qingtingfm@ads",
+    "qnap@cn",
+    "qualcomm@cn",
+    "razer@cn",
+    "rb@cn",
+    "reabble@cn",
+    "riot@cn",
+    "rostelecom@ads",
+    "rostelecom@telemetry",
+    "samsung@ads",
+    "samsung@cn",
+    "sber@ads",
+    "sber@telemetry",
+    "sberbank@ads",
+    "sberbank@telemetry",
+    "sectigo@cn",
+    "segment@ads",
+    "sharepoint",
+    "shopee@cn",
+    "shuqi@telemetry",
+    "sina@!cn",
+    "sina@ads",
+    "sina@telemetry",
+    "sky@cn",
+    "snap@ads",
+    "sogou@ads",
+    "sohu@ads",
+    "speedtest@ads",
+    "spotify@ads",
+    "sslcom@cn",
+    "st@cn",
+    "starbucks@cn",
+    "steam@cn",
+    "strepsils@cn",
+    "supersonic@ads",
+    "swift@cn",
+    "synology@cn",
+    "taptap@!cn",
+    "tcl@ads",
+    "tcl@telemetry",
+    "teamviewer@cn",
+    "tencent-dev@ads",
+    "tencent-dev@telemetry",
+    "tencent-games@!cn",
+    "tencent-tme@ads",
+    "tencent-tme@telemetry",
+    "tencent@!cn",
+    "tencent@ads",
+    "tencent@telemetry",
+    "tendcloud@ads",
+    "tesla@cn",
+    "test-ipv6@cn",
+    "thelinuxfoundation@cn",
+    "thetype@cn",
+    "tiktok@!cn",
+    "tiktok@ads",
+    "tracker",
+    "tvb@cn",
+    "twitter@ads",
+    "ubiquiti@cn",
+    "uc@ads",
+    "umeng@ads",
+    "umeng@telemetry",
+    "unity@ads",
+    "unity@telemetry",
+    "unitychina@ads",
+    "vanish@cn",
+    "veet@cn",
+    "visa@cn",
+    "vivo@!cn",
+    "vk@ads",
+    "vk@telemetry",
+    "vmware@cn",
+    "volcengine@telemetry",
+    "volvo@cn",
+    "walmart@cn",
+    "webex@cn",
+    "webnovel@!cn",
+    "westerndigital@cn",
+    "wildberries@ads",
+    "wildberries@telemetry",
+    "win-extra",
+    "win-spy",
+    "win-update",
+    "woolite@cn",
+    "x5@ads",
+    "x5@telemetry",
+    "x@ads",
+    "xbox@cn",
+    "xd@!cn",
+    "xhamster@ads",
+    "xhamster@telemetry",
+    "xiaohongshu@!cn",
+    "xiaomi@!cn",
+    "xiaomi@ads",
+    "xiaomi@telemetry",
+    "ximalaya@ads",
+    "yahoo@ads",
+    "yahoo@cn",
+    "yandex@ads",
+    "yandex@cn",
+    "yandex@telemetry",
+    "yostar@cn",
+    "youku@!cn",
+    "youku@ads",
+    "youku@telemetry",
+    "youtube@ads",
+    "youtube@cn",
+    "yuewen@!cn",
+    "zhihu@ads",
+    "zhihu@telemetry",
+    "zuoyebang@ads"
+  ],
+  "content_mismatch_count": 78,
+  "content_mismatches": [
+    {
+      "kind": "service",
+      "name": "alibaba",
+      "v2fly_rules": 469,
+      "metacube_rules": 468,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "yunpan.aliyun.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "alphabet",
+      "v2fly_rules": 1136,
+      "metacube_rules": 1089,
+      "missing_in_metacube": 47,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "aicode.googleapis.com"
+        ],
+        [
+          "domain",
+          "aida.googleapis.com"
+        ],
+        [
+          "domain",
+          "aisandbox-pa.googleapis.com"
+        ],
+        [
+          "domain",
+          "aistudio.google.com"
+        ],
+        [
+          "domain",
+          "antigravity-unleash.goog"
+        ],
+        [
+          "domain",
+          "antigravity.google"
+        ],
+        [
+          "domain",
+          "bard.google.com"
+        ],
+        [
+          "domain",
+          "blogger.googleusercontent.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "amazon",
+      "v2fly_rules": 253,
+      "metacube_rules": 247,
+      "missing_in_metacube": 6,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "aws.a2z.com"
+        ],
+        [
+          "domain",
+          "aws.amazon.com"
+        ],
+        [
+          "domain",
+          "prod.service.minerva.devices.a2z.com"
+        ],
+        [
+          "regexp",
+          ".+\\.awsdns-[0-9][0-9]\\.(co\\.uk|com|net|org)$"
+        ],
+        [
+          "regexp",
+          ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
+        ],
+        [
+          "regexp",
+          ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "apple",
+      "v2fly_rules": 1706,
+      "metacube_rules": 1671,
+      "missing_in_metacube": 35,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "appldnld.apple.com"
+        ],
+        [
+          "domain",
+          "appletvapp.apple"
+        ],
+        [
+          "domain",
+          "configuration.apple.com"
+        ],
+        [
+          "domain",
+          "developer.apple.com"
+        ],
+        [
+          "domain",
+          "developerservices2.apple.com"
+        ],
+        [
+          "domain",
+          "devimages-cdn.apple.com"
+        ],
+        [
+          "domain",
+          "devstreaming-cdn.apple.com"
+        ],
+        [
+          "domain",
+          "fcs-keys-pub-prod.cdn-apple.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "aws",
+      "v2fly_rules": 80,
+      "metacube_rules": 77,
+      "missing_in_metacube": 3,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          ".+\\.awsdns-[0-9][0-9]\\.(co\\.uk|com|net|org)$"
+        ],
+        [
+          "regexp",
+          ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
+        ],
+        [
+          "regexp",
+          ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "aws-cn",
+      "v2fly_rules": 28,
+      "metacube_rules": 26,
+      "missing_in_metacube": 2,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
+        ],
+        [
+          "regexp",
+          ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "bilibili2",
+      "v2fly_rules": 4,
+      "metacube_rules": 3,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "(^|\\.)bilibili3(0[1-9]|1[0-2])\\.xyz$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "bmw",
+      "v2fly_rules": 730,
+      "metacube_rules": 729,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "yours-customised.mini.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "bytedance",
+      "v2fly_rules": 963,
+      "metacube_rules": 961,
+      "missing_in_metacube": 2,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "frontier-lark-lb-v3.lf.bytelb.net"
+        ],
+        [
+          "domain",
+          "larkoffice.com.bytedns1.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "cambridge",
+      "v2fly_rules": 7,
+      "metacube_rules": 6,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "ccdc.cam.ac.uk"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "cavporn",
+      "v2fly_rules": 3,
+      "metacube_rules": 2,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "(^|\\.)cav1(0[2-9]|1[0-9])\\.com$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "disney",
+      "v2fly_rules": 229,
+      "metacube_rules": 224,
+      "missing_in_metacube": 5,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "star.api.edge.bamgrid.com"
+        ],
+        [
+          "domain",
+          "star.connections.edge.bamgrid.com"
+        ],
+        [
+          "domain",
+          "star.content.edge.bamgrid.com"
+        ],
+        [
+          "domain",
+          "star.playback.edge.bamgrid.com"
+        ],
+        [
+          "regexp",
+          "^hses[1-7]?\\.akamaized\\.net$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "epicgames",
+      "v2fly_rules": 33,
+      "metacube_rules": 30,
+      "missing_in_metacube": 3,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"
+        ],
+        [
+          "regexp",
+          "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
+        ],
+        [
+          "regexp",
+          "^epicgames-download\\d\\.akamaized\\.net$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "gmo-internet",
+      "v2fly_rules": 157,
+      "metacube_rules": 145,
+      "missing_in_metacube": 12,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "ai-robotics.gmo"
+        ],
+        [
+          "domain",
+          "ai-web3.gmo"
+        ],
+        [
+          "domain",
+          "brandsecurity.gmo"
+        ],
+        [
+          "domain",
+          "global-studio.gmo"
+        ],
+        [
+          "domain",
+          "gpucloud.gmo"
+        ],
+        [
+          "domain",
+          "group.gmo"
+        ],
+        [
+          "domain",
+          "i4u.gmo"
+        ],
+        [
+          "domain",
+          "kantan.gmo"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "google",
+      "v2fly_rules": 1126,
+      "metacube_rules": 1079,
+      "missing_in_metacube": 47,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "aicode.googleapis.com"
+        ],
+        [
+          "domain",
+          "aida.googleapis.com"
+        ],
+        [
+          "domain",
+          "aisandbox-pa.googleapis.com"
+        ],
+        [
+          "domain",
+          "aistudio.google.com"
+        ],
+        [
+          "domain",
+          "antigravity-unleash.goog"
+        ],
+        [
+          "domain",
+          "antigravity.google"
+        ],
+        [
+          "domain",
+          "bard.google.com"
+        ],
+        [
+          "domain",
+          "blogger.googleusercontent.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "google-play",
+      "v2fly_rules": 10,
+      "metacube_rules": 8,
+      "missing_in_metacube": 2,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$"
+        ],
+        [
+          "regexp",
+          "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "hinet",
+      "v2fly_rules": 10,
+      "metacube_rules": 6,
+      "missing_in_metacube": 4,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "eca.hinet.net"
+        ],
+        [
+          "domain",
+          "pki.hinet.net"
+        ],
+        [
+          "domain",
+          "publicca.hinet.net"
+        ],
+        [
+          "domain",
+          "tls.hinet.net"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "hotstar",
+      "v2fly_rules": 6,
+      "metacube_rules": 5,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^hses[1-7]?\\.akamaized\\.net$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "icloud",
+      "v2fly_rules": 56,
+      "metacube_rules": 53,
+      "missing_in_metacube": 3,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "mask-api.icloud.com"
+        ],
+        [
+          "domain",
+          "mask-h2.icloud.com"
+        ],
+        [
+          "domain",
+          "mask.icloud.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "javdb",
+      "v2fly_rules": 5,
+      "metacube_rules": 4,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "(^|\\.)javdb\\d+\\.com$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "jetbrains",
+      "v2fly_rules": 25,
+      "metacube_rules": 24,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "grazie.aws.intellij.net"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "kinopub",
+      "v2fly_rules": 19,
+      "metacube_rules": 18,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "(\\w+)-static-[0-9]+\\.cdntogo\\.net$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "meta",
+      "v2fly_rules": 559,
+      "metacube_rules": 557,
+      "missing_in_metacube": 2,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "ai.meta.com"
+        ],
+        [
+          "domain",
+          "aidemos.meta.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "microsoft",
+      "v2fly_rules": 765,
+      "metacube_rules": 758,
+      "missing_in_metacube": 10,
+      "only_in_metacube": 3,
+      "missing_preview": [
+        [
+          "domain",
+          "1drv.ms"
+        ],
+        [
+          "domain",
+          "copilot.cloud.microsoft"
+        ],
+        [
+          "domain",
+          "copilot.microsoft.com"
+        ],
+        [
+          "domain",
+          "onedrive.co"
+        ],
+        [
+          "domain",
+          "onedrive.co.uk"
+        ],
+        [
+          "domain",
+          "onedrive.eu"
+        ],
+        [
+          "domain",
+          "onedrive.live.com"
+        ],
+        [
+          "domain",
+          "onedrive.net"
+        ]
+      ],
+      "metacube_only_preview": [
+        [
+          "domain",
+          "onedrive"
+        ],
+        [
+          "domain",
+          "onedriveupdater"
+        ],
+        [
+          "domain",
+          "spoprod-a.akamaihd.net"
+        ]
+      ],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "mihoyo",
+      "v2fly_rules": 26,
+      "metacube_rules": 25,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^.+-mihayo\\.akamaized\\.net$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "mihoyo-cn",
+      "v2fly_rules": 17,
+      "metacube_rules": 16,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^.+-mihayo\\.akamaized\\.net$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "mini",
+      "v2fly_rules": 215,
+      "metacube_rules": 214,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "yours-customised.mini.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "mozilla",
+      "v2fly_rules": 77,
+      "metacube_rules": 72,
+      "missing_in_metacube": 5,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "developer.allizom.org"
+        ],
+        [
+          "domain",
+          "developer.mozilla.org"
+        ],
+        [
+          "domain",
+          "mdn.allizom.net"
+        ],
+        [
+          "domain",
+          "mdn.mozilla.net"
+        ],
+        [
+          "domain",
+          "mdn.mozit.cloud"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "naver",
+      "v2fly_rules": 50,
+      "metacube_rules": 49,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "line.naver.jp"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "netflix",
+      "v2fly_rules": 28,
+      "metacube_rules": 24,
+      "missing_in_metacube": 4,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$"
+        ],
+        [
+          "regexp",
+          "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$"
+        ],
+        [
+          "regexp",
+          "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$"
+        ],
+        [
+          "regexp",
+          "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "okaapps",
+      "v2fly_rules": 2,
+      "metacube_rules": 1,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^(.+\\.)*zh\\.okaapps\\.com$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "onedrive",
+      "v2fly_rules": 11,
+      "metacube_rules": 16,
+      "missing_in_metacube": 6,
+      "only_in_metacube": 11,
+      "missing_preview": [
+        [
+          "domain",
+          "1drv.ms"
+        ],
+        [
+          "domain",
+          "onedrive.co"
+        ],
+        [
+          "domain",
+          "onedrive.co.uk"
+        ],
+        [
+          "domain",
+          "onedrive.eu"
+        ],
+        [
+          "domain",
+          "onedrive.net"
+        ],
+        [
+          "domain",
+          "onedrive.org"
+        ]
+      ],
+      "metacube_only_preview": [
+        [
+          "domain",
+          "microsoftpersonalcontent.com"
+        ],
+        [
+          "domain",
+          "oneclient.sfx.ms"
+        ],
+        [
+          "domain",
+          "onedrive"
+        ],
+        [
+          "domain",
+          "onedriveupdater"
+        ],
+        [
+          "domain",
+          "photos.live.com"
+        ],
+        [
+          "domain",
+          "sharepoint.cn"
+        ],
+        [
+          "domain",
+          "sharepoint.com"
+        ],
+        [
+          "domain",
+          "sharepointonline.com"
+        ]
+      ],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "ookla-speedtest",
+      "v2fly_rules": 21,
+      "metacube_rules": 20,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "openai",
+      "v2fly_rules": 29,
+      "metacube_rules": 28,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^chatgpt-async-webps-prod-\\s+-\\d+\\.webpubsub\\.azure\\.com$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "pccw",
+      "v2fly_rules": 31,
+      "metacube_rules": 30,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^ewcdn[0-9]+\\.nowe\\.com$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "private",
+      "v2fly_rules": 133,
+      "metacube_rules": 132,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "qcloud",
+      "v2fly_rules": 357,
+      "metacube_rules": 347,
+      "missing_in_metacube": 10,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "bj.file.myqcloud.com"
+        ],
+        [
+          "domain",
+          "cd.file.myqcloud.com"
+        ],
+        [
+          "domain",
+          "cosbj.myqcloud.com"
+        ],
+        [
+          "domain",
+          "coscd.myqcloud.com"
+        ],
+        [
+          "domain",
+          "cosgz.myqcloud.com"
+        ],
+        [
+          "domain",
+          "cossh.myqcloud.com"
+        ],
+        [
+          "domain",
+          "costj.myqcloud.com"
+        ],
+        [
+          "domain",
+          "gz.file.myqcloud.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "rakuten",
+      "v2fly_rules": 31,
+      "metacube_rules": 30,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "s-bid.rmp.rakuten.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "rossiyasegodnya",
+      "v2fly_rules": 18,
+      "metacube_rules": 17,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "radiosputnik.ria.ru"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "speedtest",
+      "v2fly_rules": 21,
+      "metacube_rules": 20,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "tencent",
+      "v2fly_rules": 706,
+      "metacube_rules": 689,
+      "missing_in_metacube": 17,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "aegis.qq.com"
+        ],
+        [
+          "domain",
+          "bj.file.myqcloud.com"
+        ],
+        [
+          "domain",
+          "cd.file.myqcloud.com"
+        ],
+        [
+          "domain",
+          "cosbj.myqcloud.com"
+        ],
+        [
+          "domain",
+          "coscd.myqcloud.com"
+        ],
+        [
+          "domain",
+          "cosgz.myqcloud.com"
+        ],
+        [
+          "domain",
+          "cossh.myqcloud.com"
+        ],
+        [
+          "domain",
+          "costj.myqcloud.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "vimeo",
+      "v2fly_rules": 17,
+      "metacube_rules": 16,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^[0-9]+vod-adaptive\\.akamaized\\.net$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "viu",
+      "v2fly_rules": 7,
+      "metacube_rules": 6,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^ewcdn[0-9]+\\.nowe\\.com$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "x",
+      "v2fly_rules": 29,
+      "metacube_rules": 28,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "grok.x.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "xiaomi",
+      "v2fly_rules": 75,
+      "metacube_rules": 72,
+      "missing_in_metacube": 3,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "account.xiaomi.com"
+        ],
+        [
+          "domain",
+          "cn-ha.mqtt.io.mi.com"
+        ],
+        [
+          "domain",
+          "ha.api.io.mi.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "yandex",
+      "v2fly_rules": 157,
+      "metacube_rules": 155,
+      "missing_in_metacube": 2,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "kinopoisk-ru.clstorage.net"
+        ],
+        [
+          "domain",
+          "kp.yandex.net"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-ads",
+      "v2fly_rules": 858,
+      "metacube_rules": 857,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-ads-all",
+      "v2fly_rules": 918,
+      "metacube_rules": 917,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-ads-and-telemetry",
+      "v2fly_rules": 899,
+      "metacube_rules": 898,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-ai-!cn",
+      "v2fly_rules": 230,
+      "metacube_rules": 229,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^chatgpt-async-webps-prod-\\s+-\\d+\\.webpubsub\\.azure\\.com$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-ai-chat-!cn",
+      "v2fly_rules": 230,
+      "metacube_rules": 229,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^chatgpt-async-webps-prod-\\s+-\\d+\\.webpubsub\\.azure\\.com$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-bank-cn",
+      "v2fly_rules": 140,
+      "metacube_rules": 60,
+      "missing_in_metacube": 80,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "8008205555.cn"
+        ],
+        [
+          "domain",
+          "8008205555.com"
+        ],
+        [
+          "domain",
+          "95588.com"
+        ],
+        [
+          "domain",
+          "95588.com.cn"
+        ],
+        [
+          "domain",
+          "bank-of-china.com"
+        ],
+        [
+          "domain",
+          "bankofchina.com"
+        ],
+        [
+          "domain",
+          "boc.cn"
+        ],
+        [
+          "domain",
+          "bocamchina.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-companies",
+      "v2fly_rules": 8686,
+      "metacube_rules": 8562,
+      "missing_in_metacube": 127,
+      "only_in_metacube": 3,
+      "missing_preview": [
+        [
+          "domain",
+          "1drv.ms"
+        ],
+        [
+          "domain",
+          "affinity-beta.s3.amazonaws.com"
+        ],
+        [
+          "domain",
+          "affinity-lessons.s3.amazonaws.com"
+        ],
+        [
+          "domain",
+          "ai-robotics.gmo"
+        ],
+        [
+          "domain",
+          "ai-web3.gmo"
+        ],
+        [
+          "domain",
+          "ai.meta.com"
+        ],
+        [
+          "domain",
+          "aicode.googleapis.com"
+        ],
+        [
+          "domain",
+          "aida.googleapis.com"
+        ]
+      ],
+      "metacube_only_preview": [
+        [
+          "domain",
+          "onedrive"
+        ],
+        [
+          "domain",
+          "onedriveupdater"
+        ],
+        [
+          "domain",
+          "spoprod-a.akamaihd.net"
+        ]
+      ],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-container",
+      "v2fly_rules": 10,
+      "metacube_rules": 9,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          ".+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-dev",
+      "v2fly_rules": 705,
+      "metacube_rules": 701,
+      "missing_in_metacube": 5,
+      "only_in_metacube": 1,
+      "missing_preview": [
+        [
+          "domain",
+          "grazie.aws.intellij.net"
+        ],
+        [
+          "domain",
+          "perl.apache.org"
+        ],
+        [
+          "domain",
+          "registry.gitlab.com"
+        ],
+        [
+          "domain",
+          "registry.k8s.io"
+        ],
+        [
+          "regexp",
+          ".+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$"
+        ]
+      ],
+      "metacube_only_preview": [
+        [
+          "domain",
+          "zed.dev"
+        ]
+      ],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-dev-cn",
+      "v2fly_rules": 148,
+      "metacube_rules": 135,
+      "missing_in_metacube": 13,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "51changxie.com"
+        ],
+        [
+          "domain",
+          "51jianxie.cn"
+        ],
+        [
+          "domain",
+          "91changxie.com"
+        ],
+        [
+          "domain",
+          "changxie.com"
+        ],
+        [
+          "domain",
+          "chinauos.com"
+        ],
+        [
+          "domain",
+          "deepin.cn"
+        ],
+        [
+          "domain",
+          "deepin.com"
+        ],
+        [
+          "domain",
+          "deepin.org.cn"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-ecommerce",
+      "v2fly_rules": 1331,
+      "metacube_rules": 1330,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "s-bid.rmp.rakuten.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-electronic-cn",
+      "v2fly_rules": 97,
+      "metacube_rules": 93,
+      "missing_in_metacube": 4,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "esp8266.cn"
+        ],
+        [
+          "domain",
+          "esp8266.com.cn"
+        ],
+        [
+          "domain",
+          "espressif.cn"
+        ],
+        [
+          "domain",
+          "espressif.com.cn"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-entertainment",
+      "v2fly_rules": 2183,
+      "metacube_rules": 2165,
+      "missing_in_metacube": 18,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "api-priconne-redive.cygames.jp"
+        ],
+        [
+          "domain",
+          "bluearchive.nexon.com"
+        ],
+        [
+          "domain",
+          "e5a6ae085b6c43020dea230eb0c0ecc33a188227507da97b8ecc05eb8beace6.us-east-1.prod.service.minerva.devices.a2z.com"
+        ],
+        [
+          "domain",
+          "omotenashi.cygames.jp"
+        ],
+        [
+          "domain",
+          "star.api.edge.bamgrid.com"
+        ],
+        [
+          "domain",
+          "star.connections.edge.bamgrid.com"
+        ],
+        [
+          "domain",
+          "star.content.edge.bamgrid.com"
+        ],
+        [
+          "domain",
+          "star.playback.edge.bamgrid.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-entertainment-cn",
+      "v2fly_rules": 969,
+      "metacube_rules": 741,
+      "missing_in_metacube": 228,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "17roco.com"
+        ],
+        [
+          "domain",
+          "71.am"
+        ],
+        [
+          "domain",
+          "71edge.com"
+        ],
+        [
+          "domain",
+          "9xsecndns.cn"
+        ],
+        [
+          "domain",
+          "acg.tv"
+        ],
+        [
+          "domain",
+          "acgvideo.com"
+        ],
+        [
+          "domain",
+          "ad.api.3g.youku.com"
+        ],
+        [
+          "domain",
+          "ad.api.mobile.youku.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-games",
+      "v2fly_rules": 1203,
+      "metacube_rules": 1081,
+      "missing_in_metacube": 122,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "17roco.com"
+        ],
+        [
+          "domain",
+          "aki-game.com"
+        ],
+        [
+          "domain",
+          "aki-game2.com"
+        ],
+        [
+          "domain",
+          "anticheatexpert.com"
+        ],
+        [
+          "domain",
+          "api-priconne-redive.cygames.jp"
+        ],
+        [
+          "domain",
+          "arknights.com"
+        ],
+        [
+          "domain",
+          "arknights.com.cn"
+        ],
+        [
+          "domain",
+          "battlecare.net"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-games-!cn",
+      "v2fly_rules": 890,
+      "metacube_rules": 884,
+      "missing_in_metacube": 6,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "api-priconne-redive.cygames.jp"
+        ],
+        [
+          "domain",
+          "bluearchive.nexon.com"
+        ],
+        [
+          "domain",
+          "omotenashi.cygames.jp"
+        ],
+        [
+          "regexp",
+          "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"
+        ],
+        [
+          "regexp",
+          "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
+        ],
+        [
+          "regexp",
+          "^epicgames-download\\d\\.akamaized\\.net$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-games-cn",
+      "v2fly_rules": 313,
+      "metacube_rules": 197,
+      "missing_in_metacube": 116,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "17roco.com"
+        ],
+        [
+          "domain",
+          "aki-game.com"
+        ],
+        [
+          "domain",
+          "aki-game2.com"
+        ],
+        [
+          "domain",
+          "anticheatexpert.com"
+        ],
+        [
+          "domain",
+          "arknights.com"
+        ],
+        [
+          "domain",
+          "arknights.com.cn"
+        ],
+        [
+          "domain",
+          "battlecare.net"
+        ],
+        [
+          "domain",
+          "bcfmglobal.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-ir",
+      "v2fly_rules": 384,
+      "metacube_rules": 190,
+      "missing_in_metacube": 194,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "ac.ir"
+        ],
+        [
+          "domain",
+          "adivery.ir"
+        ],
+        [
+          "domain",
+          "adliran.ir"
+        ],
+        [
+          "domain",
+          "aftabeyazd.ir"
+        ],
+        [
+          "domain",
+          "aftabnews.ir"
+        ],
+        [
+          "domain",
+          "alborzinsurance.ir"
+        ],
+        [
+          "domain",
+          "alef.ir"
+        ],
+        [
+          "domain",
+          "alibaba.ir"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-media",
+      "v2fly_rules": 1599,
+      "metacube_rules": 1598,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "radiosputnik.ria.ru"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-media-ru",
+      "v2fly_rules": 149,
+      "metacube_rules": 148,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "radiosputnik.ria.ru"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-netdisk-!cn",
+      "v2fly_rules": 59,
+      "metacube_rules": 64,
+      "missing_in_metacube": 6,
+      "only_in_metacube": 11,
+      "missing_preview": [
+        [
+          "domain",
+          "1drv.ms"
+        ],
+        [
+          "domain",
+          "onedrive.co"
+        ],
+        [
+          "domain",
+          "onedrive.co.uk"
+        ],
+        [
+          "domain",
+          "onedrive.eu"
+        ],
+        [
+          "domain",
+          "onedrive.net"
+        ],
+        [
+          "domain",
+          "onedrive.org"
+        ]
+      ],
+      "metacube_only_preview": [
+        [
+          "domain",
+          "microsoftpersonalcontent.com"
+        ],
+        [
+          "domain",
+          "oneclient.sfx.ms"
+        ],
+        [
+          "domain",
+          "onedrive"
+        ],
+        [
+          "domain",
+          "onedriveupdater"
+        ],
+        [
+          "domain",
+          "photos.live.com"
+        ],
+        [
+          "domain",
+          "sharepoint.cn"
+        ],
+        [
+          "domain",
+          "sharepoint.com"
+        ],
+        [
+          "domain",
+          "sharepointonline.com"
+        ]
+      ],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-number-verification-cn",
+      "v2fly_rules": 7,
+      "metacube_rules": 6,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^nis.+\\.10010\\.com$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-porn",
+      "v2fly_rules": 6665,
+      "metacube_rules": 6521,
+      "missing_in_metacube": 144,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "18av.mm-cg.com"
+        ],
+        [
+          "domain",
+          "18h.mm-cg.com"
+        ],
+        [
+          "domain",
+          "omg.adult"
+        ],
+        [
+          "domain",
+          "pornohd.porn"
+        ],
+        [
+          "regexp",
+          "(^|\\.)13mei[5-7]\\.buzz$"
+        ],
+        [
+          "regexp",
+          "(^|\\.)18j[efg]\\.life$"
+        ],
+        [
+          "regexp",
+          "(^|\\.)18jmttios[0-9]{2}\\.com$"
+        ],
+        [
+          "regexp",
+          "(^|\\.)18tv[1-5]\\.com$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-pt",
+      "v2fly_rules": 127,
+      "metacube_rules": 126,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "pt.eastgame.org"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-ru",
+      "v2fly_rules": 2457,
+      "metacube_rules": 1180,
+      "missing_in_metacube": 1277,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "1c-bitrix.ru"
+        ],
+        [
+          "domain",
+          "1prime.ru"
+        ],
+        [
+          "domain",
+          "21-school.ru"
+        ],
+        [
+          "domain",
+          "2gis.ru"
+        ],
+        [
+          "domain",
+          "2w.ru"
+        ],
+        [
+          "domain",
+          "3dnews.ru"
+        ],
+        [
+          "domain",
+          "49gov.ru"
+        ],
+        [
+          "domain",
+          "4c.ru"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-scholar-!cn",
+      "v2fly_rules": 485,
+      "metacube_rules": 466,
+      "missing_in_metacube": 19,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "cam.ac.uk"
+        ],
+        [
+          "domain",
+          "ccdc.cam.ac.uk"
+        ],
+        [
+          "domain",
+          "cityu.edu.hk"
+        ],
+        [
+          "domain",
+          "cpce-polyu.edu.hk"
+        ],
+        [
+          "domain",
+          "cuhk.edu.hk"
+        ],
+        [
+          "domain",
+          "eduhk.edu.hk"
+        ],
+        [
+          "domain",
+          "hkbu.edu.hk"
+        ],
+        [
+          "domain",
+          "hkcc-polyu.edu.hk"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-scholar-hk",
+      "v2fly_rules": 33,
+      "metacube_rules": 22,
+      "missing_in_metacube": 11,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "cityu.edu.hk"
+        ],
+        [
+          "domain",
+          "cpce-polyu.edu.hk"
+        ],
+        [
+          "domain",
+          "cuhk.edu.hk"
+        ],
+        [
+          "domain",
+          "eduhk.edu.hk"
+        ],
+        [
+          "domain",
+          "hkbu.edu.hk"
+        ],
+        [
+          "domain",
+          "hkcc-polyu.edu.hk"
+        ],
+        [
+          "domain",
+          "hku.edu.hk"
+        ],
+        [
+          "domain",
+          "hkust.edu.hk"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-scholar-ir",
+      "v2fly_rules": 9,
+      "metacube_rules": 8,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "iau.ac.ir"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-scholar-uk",
+      "v2fly_rules": 45,
+      "metacube_rules": 38,
+      "missing_in_metacube": 7,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "cam.ac.uk"
+        ],
+        [
+          "domain",
+          "ccdc.cam.ac.uk"
+        ],
+        [
+          "domain",
+          "ic.ac.uk"
+        ],
+        [
+          "domain",
+          "imperial.ac.uk"
+        ],
+        [
+          "domain",
+          "liv.ac.uk"
+        ],
+        [
+          "domain",
+          "liverpool.ac.uk"
+        ],
+        [
+          "domain",
+          "ox.ac.uk"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-social-media-cn",
+      "v2fly_rules": 117,
+      "metacube_rules": 57,
+      "missing_in_metacube": 60,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "97973.com"
+        ],
+        [
+          "domain",
+          "ad.sina.com.cn"
+        ],
+        [
+          "domain",
+          "ad.us.sinaimg.cn"
+        ],
+        [
+          "domain",
+          "adbox.sina.com.cn"
+        ],
+        [
+          "domain",
+          "adimg.mobile.sina.cn"
+        ],
+        [
+          "domain",
+          "adimg.uve.weibo.com"
+        ],
+        [
+          "domain",
+          "ads.sina.com"
+        ],
+        [
+          "domain",
+          "alitui.weibo.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-speedtest",
+      "v2fly_rules": 329,
+      "metacube_rules": 328,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "regexp",
+          "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-tm",
+      "v2fly_rules": 73,
+      "metacube_rules": 72,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "orient.tm"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    }
+  ],
+  "candidate_count": 484,
+  "candidate_file": ".ruleset/metacube-candidates.jsonl"
+}

@@ -29,7 +29,7 @@
 </tbody>
 </table>
 
-订阅链接右键复制即可；规则文件统计八个客户端目录中的实际订阅文件，当前共 8,349 个；同一规则的不同格式分别计数，不含文档、示例、图标与 Geo 数据。完整规则请查看[索引](CATALOG.md)。
+订阅链接右键复制即可；规则文件统计八个客户端目录中的实际订阅文件，当前共 8,808 个；同一规则的不同格式分别计数，不含文档、示例、图标与 Geo 数据。完整规则请查看[索引](CATALOG.md)。
 
 ## 🛠️ 维护方式
 
@@ -64,7 +64,7 @@
 <details>
 <summary><picture><img src="docs/assets/categories/news-intl.svg" alt="📰 News Intl：国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频" width="94%" align="center"></picture></summary>
 
-<sub>6Park · 9News · 9To5 · ABC News US · AFP · Al Jazeera · AP News · Apple News · Appledaily · Asahi Shimbun · Axios · Barrons · Bloomberg · Boxun · Business Insider · C-SPAN · Cabletv · Cbs · CBS News · CNA TW · CNBC · Cnbeta · CNN · Dailymail · Der Spiegel · Deutsche Welle · Dowjones · Epochmediagroup · Euronews · Falungong · Financial Times · Flipboard · Forbes · Fox · Fox News · Ftv · Gannett · Globalvoices · Globo · Google News · Ground News · Guo · Harpercollins · Hketgroup · Hong Kong Free Press · HuffPost · Icable · Infowars · Initium Media · Japan Times · Kanzhongguo · Kyodo News · Le Monde · Liberty Times · Londonreal · Mainichi Shimbun · Manorama · Manoto · MarketWatch · Matters · Mediachinesegroup · Myradio · NBC News · Nbcuniversal · Neowin · New York Times · Newscorp · Newsmax · NHK · Nikkan Gendai · Nikkei · Nikkei Asia · Now · NPR · Nypost · Oan · Politico · Radio Free Asia · Reagroup · Realclear · Reuters · RFE RL · RFI · Rossiyasegodnya · Rt · Rthk · Ruleoflaw · Sankei · SCMP · Setn · Singtaonewscorp · Sky · Soundofhope · Straits Times · The Atlantic · The Economist · The Guardian · The New Yorker · The Times · Thesun · Thetype · Thomsonreuters · Time · Tokyo Sports · Tubi · Tvb · United Daily News · USA Today · VOA · Voxmedia · Wall Street Journal · Wantmedia · Washington Post · Watchout · Ycombinator · Yomiuri Shimbun · Zaobao · Zee</sub>
+<sub>6Park · 9News · 9To5 · ABC News US · AFP · Al Jazeera · AP News · Apple News · Appledaily · Asahi Shimbun · Axios · Barrons · BBC · Bloomberg · Boxun · Business Insider · C-SPAN · Cabletv · Cbs · CBS News · CNA TW · CNBC · Cnbeta · CNN · Dailymail · Der Spiegel · Deutsche Welle · Dowjones · Epochmediagroup · Euronews · Falungong · Financial Times · Flipboard · Forbes · Fox · Fox News · Ftv · Gannett · Globalvoices · Globo · Google News · Ground News · Guo · Harpercollins · Hketgroup · Hong Kong Free Press · HuffPost · Icable · Infowars · Initium Media · Japan Times · Kanzhongguo · Kyodo News · Le Monde · Liberty Times · Londonreal · Mainichi Shimbun · Manorama · Manoto · MarketWatch · Matters · Mediachinesegroup · Myradio · NBC News · Nbcuniversal · Neowin · New York Times · Newscorp · Newsmax · NHK · Nikkan Gendai · Nikkei · Nikkei Asia · Now · NPR · Nypost · Oan · Politico · Radio Free Asia · Reagroup · Realclear · Reuters · RFE RL · RFI · Rossiyasegodnya · Rt · Rthk · Ruleoflaw · Sankei · SCMP · Setn · Singtaonewscorp · Sky · Soundofhope · Straits Times · The Atlantic · The Economist · The Guardian · The New Yorker · The Times · Thesun · Thetype · Thomsonreuters · Time · Tokyo Sports · Tubi · Tvb · United Daily News · USA Today · VOA · Voxmedia · Wall Street Journal · Wantmedia · Washington Post · Watchout · Ycombinator · Yomiuri Shimbun · Zaobao · Zee</sub>
 
 </details>
 

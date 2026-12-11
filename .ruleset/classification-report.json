@@ -126,9 +126,22 @@
     "category-wiki-cn"
   ],
   "source_tags": 1561,
-  "generated": 973,
-  "empty_no_facts": 74,
+  "generated": 974,
+  "empty_no_facts": 73,
   "source_region_conflicts": [
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "alipayplus.com",
+      "conflicting_international": "alipayplus.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "alibaba",
+        "line": 156,
+        "raw": "alipayplus.com",
+        "label": "alibaba"
+      }
+    },
     {
       "side": "China-Native",
       "kind": "suffix",
@@ -145,47 +158,8 @@
     {
       "side": "China-Native",
       "kind": "suffix",
-      "value": "tencentcos.com.cn",
-      "conflicting_international": "ap-singapore.tencentcos.com.cn",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "qcloud",
-        "line": 163,
-        "raw": "tencentcos.com.cn",
-        "label": "qcloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "larkvc.com",
-      "conflicting_international": "larkvc.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "lark-global",
-        "line": 29,
-        "raw": "larkvc.com  # 京ICP备16045432号-31 飞书会议",
-        "label": "lark-global"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "myqcloud.com",
-      "conflicting_international": "sgp.file.myqcloud.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "qcloud",
-        "line": 71,
-        "raw": "myqcloud.com",
-        "label": "qcloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
       "value": "tripcdn.com",
-      "conflicting_international": "aw-s.tripcdn.com",
+      "conflicting_international": "ak-p.tripcdn.com",
       "action": "held; no broadened or invented replacement",
       "source": {
         "source": "ctrip",
@@ -197,27 +171,14 @@
     {
       "side": "China-Native",
       "kind": "suffix",
-      "value": "larksuiteimg.com",
-      "conflicting_international": "larksuiteimg.com",
+      "value": "myhuaweicloud.com",
+      "conflicting_international": "ae-ad-1.myhuaweicloud.com",
       "action": "held; no broadened or invented replacement",
       "source": {
-        "source": "lark-global",
-        "line": 28,
-        "raw": "larksuiteimg.com  # 京ICP备16045432号-61 飞书图片API",
-        "label": "lark-global"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "qq.com",
-      "conflicting_international": "wetv.qq.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "tencent",
-        "line": 26,
-        "raw": "qq.com",
-        "label": "tencent"
+        "source": "huaweicloud",
+        "line": 86,
+        "raw": "myhuaweicloud.com",
+        "label": "huaweicloud"
       }
     },
     {
@@ -236,45 +197,6 @@
     {
       "side": "China-Native",
       "kind": "suffix",
-      "value": "alipayplus.com",
-      "conflicting_international": "alipayplus.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "alibaba",
-        "line": 156,
-        "raw": "alipayplus.com",
-        "label": "alibaba"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "cdn20.com",
-      "conflicting_international": "licdn.cn.cdn20.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "wangsu",
-        "line": 3,
-        "raw": "cdn20.com",
-        "label": "wangsu"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "myhuaweicloud.com",
-      "conflicting_international": "eu-west-1.myhuaweicloud.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "huaweicloud",
-        "line": 86,
-        "raw": "myhuaweicloud.com",
-        "label": "huaweicloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
       "value": "larksuitecdn.com",
       "conflicting_international": "larksuitecdn.com",
       "action": "held; no broadened or invented replacement",
@@ -282,6 +204,32 @@
         "source": "lark-global",
         "line": 25,
         "raw": "larksuitecdn.com  # 京ICP备16045432号-45 Larksuite",
+        "label": "lark-global"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "larksuiteimg.com",
+      "conflicting_international": "larksuiteimg.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "lark-global",
+        "line": 28,
+        "raw": "larksuiteimg.com  # 京ICP备16045432号-61 飞书图片API",
+        "label": "lark-global"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "larkvc.com",
+      "conflicting_international": "larkvc.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "lark-global",
+        "line": 29,
+        "raw": "larkvc.com  # 京ICP备16045432号-31 飞书会议",
         "label": "lark-global"
       }
     },
@@ -302,39 +250,13 @@
       "side": "China-Native",
       "kind": "suffix",
       "value": "tencentcos.cn",
-      "conflicting_international": "na-toronto.tencentcos.cn",
+      "conflicting_international": "ap-bangkok.tencentcos.cn",
       "action": "held; no broadened or invented replacement",
       "source": {
         "source": "qcloud",
         "line": 161,
         "raw": "tencentcos.cn",
         "label": "qcloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "mi.com",
-      "conflicting_international": "c.mi.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "xiaomi",
-        "line": 9,
-        "raw": "mi.com",
-        "label": "xiaomi"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "xiaomi.com",
-      "conflicting_international": "global.market.xiaomi.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "xiaomi",
-        "line": 18,
-        "raw": "xiaomi.com",
-        "label": "xiaomi"
       }
     },
     {
@@ -353,8 +275,34 @@
     {
       "side": "China-Native",
       "kind": "suffix",
+      "value": "tencentcos.com.cn",
+      "conflicting_international": "ap-bangkok.tencentcos.com.cn",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "qcloud",
+        "line": 163,
+        "raw": "tencentcos.com.cn",
+        "label": "qcloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "myqcloud.com",
+      "conflicting_international": "ap-bangkok.myqcloud.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "qcloud",
+        "line": 71,
+        "raw": "myqcloud.com",
+        "label": "qcloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
       "value": "weibo.com",
-      "conflicting_international": "sg.weibo.com",
+      "conflicting_international": "hk.weibo.com",
       "action": "held; no broadened or invented replacement",
       "source": {
         "source": "sina",
@@ -362,9 +310,87 @@
         "raw": "weibo.com",
         "label": "sina"
       }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "qq.com",
+      "conflicting_international": "wetv.qq.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "tencent",
+        "line": 26,
+        "raw": "qq.com",
+        "label": "tencent"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "cdn20.com",
+      "conflicting_international": "licdn.cn.cdn20.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "wangsu",
+        "line": 3,
+        "raw": "cdn20.com",
+        "label": "wangsu"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "xiaomi.com",
+      "conflicting_international": "global.market.xiaomi.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "xiaomi",
+        "line": 18,
+        "raw": "xiaomi.com",
+        "label": "xiaomi"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "mi.com",
+      "conflicting_international": "c.mi.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "xiaomi",
+        "line": 9,
+        "raw": "mi.com",
+        "label": "xiaomi"
+      }
     }
   ],
   "source_region_exceptions": [
+    {
+      "side": "China-Native",
+      "kind": "exact",
+      "value": "account-cn.alibabacloud.com",
+      "upstream_non_cn_scope": "alibabacloud.com",
+      "action": "allow only this explicit @cn exact host; do not broaden it to a suffix or infer other mainland hosts",
+      "source": {
+        "source": "alibabacloud",
+        "line": 11,
+        "raw": "full:account-cn.alibabacloud.com @cn",
+        "label": "alibabacloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "exact",
+      "value": "api.alibabacloud.com",
+      "upstream_non_cn_scope": "alibabacloud.com",
+      "action": "allow only this explicit @cn exact host; do not broaden it to a suffix or infer other mainland hosts",
+      "source": {
+        "source": "alibabacloud",
+        "line": 12,
+        "raw": "full:api.alibabacloud.com @cn",
+        "label": "alibabacloud"
+      }
+    },
     {
       "side": "China-Native",
       "kind": "exact",
@@ -388,32 +414,6 @@
         "source": "alibabacloud",
         "line": 14,
         "raw": "full:status.alibabacloud.com @cn",
-        "label": "alibabacloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "exact",
-      "value": "api.alibabacloud.com",
-      "upstream_non_cn_scope": "alibabacloud.com",
-      "action": "allow only this explicit @cn exact host; do not broaden it to a suffix or infer other mainland hosts",
-      "source": {
-        "source": "alibabacloud",
-        "line": 12,
-        "raw": "full:api.alibabacloud.com @cn",
-        "label": "alibabacloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "exact",
-      "value": "account-cn.alibabacloud.com",
-      "upstream_non_cn_scope": "alibabacloud.com",
-      "action": "allow only this explicit @cn exact host; do not broaden it to a suffix or infer other mainland hosts",
-      "source": {
-        "source": "alibabacloud",
-        "line": 11,
-        "raw": "full:account-cn.alibabacloud.com @cn",
         "label": "alibabacloud"
       }
     }
@@ -711,51 +711,6 @@
           "upstream_records": 0,
           "portable_rules": 0,
           "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "BBC",
-      "categories": [
-        "News Intl"
-      ],
-      "reason_code": "held-with-candidates",
-      "source_tags": [
-        "bbc"
-      ],
-      "source_records": 28,
-      "selector_record_hits": 32,
-      "source_selectors": [
-        {
-          "requested_name": "BBC",
-          "tags": [],
-          "domain_roots": [
-            "bbc.co.uk",
-            "bbc.com",
-            "bbci.co.uk",
-            "bbcmedia.co.uk"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "News Intl",
-          "requested_name": "BBC",
-          "status": "excluded/held: BBC news and entertainment share the same roots; dedicated news-only endpoints were not established",
-          "upstream_records": 4,
-          "portable_rules": 0,
-          "held_portable_rules": 4
-        },
-        {
-          "category": "News Intl",
-          "requested_name": "bbc",
-          "status": "excluded/held: BBC news and entertainment share the same roots; dedicated news-only endpoints were not established",
-          "upstream_records": 28,
-          "portable_rules": 0,
-          "held_portable_rules": 28
         }
       ],
       "region_conflicts": []
@@ -3803,12 +3758,11 @@
       "category": "News Intl",
       "requested_name": "BBC",
       "output_name": "BBC",
-      "status": "excluded/held: BBC news and entertainment share the same roots; dedicated news-only endpoints were not established",
+      "status": "generated",
       "upstream_records": 4,
-      "portable_rules": 0,
+      "portable_rules": 4,
       "unsupported_records": 0,
-      "unsupported_preview": [],
-      "held_portable_rules": 4
+      "unsupported_preview": []
     },
     {
       "category": "News Intl",
@@ -4288,10 +4242,10 @@
         },
         {
           "source": "netflix",
-          "line": 31,
+          "line": 29,
           "kind": "regexp",
-          "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
-          "raw": "regexp:(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
+          "value": "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
+          "raw": "regexp:(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$"
         },
         {
           "source": "netflix",
@@ -4302,10 +4256,10 @@
         },
         {
           "source": "netflix",
-          "line": 29,
+          "line": 31,
           "kind": "regexp",
-          "value": "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
-          "raw": "regexp:(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$"
+          "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
+          "raw": "regexp:(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
         }
       ]
     },
@@ -8135,13 +8089,12 @@
       "category": "News Intl",
       "requested_name": "bbc",
       "output_name": "BBC",
-      "status": "excluded/held: BBC news and entertainment share the same roots; dedicated news-only endpoints were not established",
+      "status": "generated",
       "upstream_records": 28,
-      "portable_rules": 0,
+      "portable_rules": 28,
       "unsupported_records": 0,
       "unsupported_preview": [],
-      "discovery": "source-category member",
-      "held_portable_rules": 28
+      "discovery": "source-category member"
     },
     {
       "category": "Crypto",
@@ -10122,20 +10075,7 @@
     ]
   },
   "source_disposition_count": 1561,
-  "category_member_build_failures": [
-    {
-      "category": "News Intl",
-      "requested_name": "bbc",
-      "output_name": "BBC",
-      "status": "excluded/held: BBC news and entertainment share the same roots; dedicated news-only endpoints were not established",
-      "upstream_records": 28,
-      "portable_rules": 0,
-      "unsupported_records": 0,
-      "unsupported_preview": [],
-      "discovery": "source-category member",
-      "held_portable_rules": 28
-    }
-  ],
+  "category_member_build_failures": [],
   "source_lineage": "v2fly_family",
   "source_evidence": "pinned-commit-and-line",
   "note": "All category-* files are parsed and expanded; category-only inline records remain in aggregates, and every named source file receives an explicit disposition. selector_record_hits can overlap across selectors and is not a unique-domain count."
