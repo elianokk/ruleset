@@ -3,7 +3,6 @@ host-suffix,cdn-vk.ru,proxy
 host-suffix,mvk.com,proxy
 host-suffix,userapi.com,proxy
 host-suffix,userapi.ru,proxy
-host-suffix,vk-analytics.ru,proxy
 host-suffix,vk-cdn.me,proxy
 host-suffix,vk-cdn.net,proxy
 host-suffix,vk-portal.net,proxy

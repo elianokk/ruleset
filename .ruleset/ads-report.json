@@ -1,0 +1,215 @@
+{
+  "input_rules": 842,
+  "input_types": {
+    "DOMAIN": 160,
+    "DOMAIN-SUFFIX": 681,
+    "DOMAIN-KEYWORD": 0,
+    "DOMAIN-WILDCARD": 0,
+    "DOMAIN-REGEX": 1
+  },
+  "removed_from_other_rulesets": 370,
+  "affected_rulesets": 25,
+  "removed_by_ruleset": {
+    "AI Intl": {
+      "exact": 6,
+      "suffix": 0,
+      "total": 6
+    },
+    "Alibaba": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "Aliyun": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "ByteDance": {
+      "exact": 0,
+      "suffix": 17,
+      "total": 17
+    },
+    "China": {
+      "exact": 0,
+      "suffix": 99,
+      "total": 99
+    },
+    "China-Native": {
+      "exact": 0,
+      "suffix": 99,
+      "total": 99
+    },
+    "DMM": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "Facebook": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "Kuaishou": {
+      "exact": 0,
+      "suffix": 3,
+      "total": 3
+    },
+    "Kuro Games": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "Media Intl": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "NetEase": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "OpenAI": {
+      "exact": 6,
+      "suffix": 0,
+      "total": 6
+    },
+    "QQ": {
+      "exact": 0,
+      "suffix": 46,
+      "total": 46
+    },
+    "Sina": {
+      "exact": 0,
+      "suffix": 4,
+      "total": 4
+    },
+    "Snapchat": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "Social Intl": {
+      "exact": 0,
+      "suffix": 4,
+      "total": 4
+    },
+    "Tencent": {
+      "exact": 0,
+      "suffix": 48,
+      "total": 48
+    },
+    "VK": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "Weixin": {
+      "exact": 0,
+      "suffix": 2,
+      "total": 2
+    },
+    "X Twitter": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "Xiaomi": {
+      "exact": 0,
+      "suffix": 14,
+      "total": 14
+    },
+    "fqnovel": {
+      "exact": 7,
+      "suffix": 0,
+      "total": 7
+    },
+    "qihoo360": {
+      "exact": 0,
+      "suffix": 4,
+      "total": 4
+    },
+    "umeng": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    }
+  },
+  "domain_rules": 841,
+  "empty_rulesets": [
+    "DMM"
+  ],
+  "precedence": "pcdn > Ads > Telemetry > broad direct or platform rules",
+  "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
+  "broad_match_examples": [],
+  "removed_by_higher_priority": [
+    {
+      "type": "DOMAIN-SUFFIX",
+      "value": "atm.youku.com",
+      "retained_in": "pcdn"
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "value": "tpstelemetry.tencent.com",
+      "retained_in": "pcdn"
+    }
+  ],
+  "source_attribute": "@ads",
+  "upstream_raw_records": 845,
+  "upstream_raw_types": {
+    "domain": 684,
+    "full": 160,
+    "regexp": 1
+  },
+  "client_coverage": {
+    "Mihomo": {
+      "unrepresented": [],
+      "primary": "Ads.yaml",
+      "domain_only": "Ads.mrs",
+      "mrs_domain_rules": 841,
+      "additional_rules": 1,
+      "total": 842
+    },
+    "Stash": {
+      "unrepresented": [],
+      "primary": "Ads.yaml",
+      "domain_only": "Ads.mrs",
+      "mrs_domain_rules": 841,
+      "additional_rules": 1,
+      "total": 842
+    },
+    "Surge": {
+      "unrepresented": [
+        "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
+      ],
+      "total": 841
+    },
+    "Loon": {
+      "unrepresented": [
+        "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
+      ],
+      "total": 841
+    },
+    "Quantumult-X": {
+      "unrepresented": [
+        "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
+      ],
+      "total": 841
+    },
+    "Egern": {
+      "unrepresented": [],
+      "total": 842
+    },
+    "Shadowrocket": {
+      "unrepresented": [
+        "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
+      ],
+      "total": 841
+    },
+    "sing-box": {
+      "unrepresented": [],
+      "total": 842
+    }
+  }
+}

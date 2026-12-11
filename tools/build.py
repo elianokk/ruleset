@@ -8,7 +8,7 @@ CACHE = STATE / 'cache'
 CANON = STATE / 'canonical'
 MANIFEST = STATE / 'manifest.json'
 SOURCE_URL = 'https://static-file-global.353355.xyz/rules/cn-additional-list.txt'
-FORMAT_VERSION = 'ruleset-domain-build-v2'
+FORMAT_VERSION = 'ruleset-domain-build-v3'
 CLIENTS = {
     'Mihomo': '.mrs', 'Stash': '.mrs', 'Surge': '.list', 'Loon': '.lsr',
     'Quantumult-X': '.list', 'Egern': '.yaml', 'Shadowrocket': '.list',
@@ -149,11 +149,14 @@ def run(args: list[str]) -> str:
         raise BuildError(f'command failed: {args[0]}\n{(proc.stderr or proc.stdout)[-3000:]}')
     return proc.stdout.strip()
 
-def compile_mrs(mihomo: Path, name: str, exact: list[str], suffix: list[str], target: Path) -> None:
+def compile_mrs(mihomo: Path, name: str, exact: list[str], suffix: list[str], target: Path, roundtrip=True) -> None:
     with tempfile.TemporaryDirectory(prefix='ruleset-mrs-') as td:
         td = Path(td); src = td / 'input.txt'; decoded = td / 'roundtrip.txt'; out = td / 'result.mrs'
         src.write_text('\n'.join(exact + ['+.' + d for d in suffix]) + '\n', encoding='utf-8')
         run([mihomo, 'convert-ruleset', 'domain', 'text', src, out])
+        if not roundtrip:
+            write_if_changed(target, out.read_bytes())
+            return
         run([mihomo, 'convert-ruleset', 'domain', 'mrs', out, decoded])
         got_exact, got_suffix = set(), set()
         for line in decoded.read_text('utf-8').splitlines():
@@ -166,7 +169,7 @@ def compile_mrs(mihomo: Path, name: str, exact: list[str], suffix: list[str], ta
             raise BuildError(f'Mihomo MRS round-trip mismatch for {name}')
         write_if_changed(target, out.read_bytes())
 
-def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], target: Path, extra=None) -> None:
+def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], target: Path, extra=None, roundtrip=True) -> None:
     with tempfile.TemporaryDirectory(prefix='ruleset-srs-') as td:
         td = Path(td); src = td / 'source.json'; decoded = td / 'roundtrip.json'; out = td / 'result.srs'
         item = {}
@@ -175,6 +178,9 @@ def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], t
         if extra: item.update(extra)
         src.write_text(json.dumps({'version': 2, 'rules': [item]}, separators=(',', ':')), encoding='utf-8')
         run([singbox, 'rule-set', 'compile', src, '-o', out])
+        if not roundtrip:
+            write_if_changed(target, out.read_bytes())
+            return
         run([singbox, 'rule-set', 'decompile', out, '-o', decoded])
         obj = json.loads(decoded.read_text('utf-8'))
         for key, values in (extra or {}).items():
@@ -218,16 +224,12 @@ def load_rows() -> list[dict]:
         out.append({'name': name, 'output_name': OUTPUT_NAME.get(name, name), 'categories': row.get('categories', []), 'exact': exact, 'suffix': suffix})
     return out
 
-def generate_docs(repo, today, source_stats, generated_count, conflicts):
-    from docs import generate
-    generate(repo, today, source_stats, generated_count, conflicts)
-
-
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument('--source-url', default=SOURCE_URL)
     ap.add_argument('--mihomo', default=os.getenv('MIHOMO_BIN', ''))
     ap.add_argument('--sing-box', dest='singbox', default=os.getenv('SING_BOX_BIN', ''))
+    ap.add_argument('--no-roundtrip', action='store_true', help='compile without optional binary decompile checks')
     ap.add_argument('--offline', action='store_true', help='reuse the last successful saved source snapshot')
     ap.add_argument('--fetch-only', action='store_true', help='refresh and validate the upstream snapshot, then exit')
     ap.add_argument('--skip-compile', action='store_true', help='tests only; never use in publishing workflow')
@@ -300,9 +302,9 @@ def main() -> int:
             row['suffix'] = set(row['suffix']) - dead_domains
         by_name['China-Native'].update(exact=native_exact, suffix=native_suffix)
         by_name['China'].update(exact=china_exact, suffix=china_suffix)
-        from pcdn import load as load_pcdn, prepare as prepare_pcdn, render as render_pcdn
-        pcdn_rules = load_pcdn()
-        pcdn_report = prepare_pcdn(rows, pcdn_rules)
+        from blocking import NAMES as BLOCKING_NAMES, prepare_all, render_all
+        blocking_rules, blocking_reports = prepare_all(rows)
+        pcdn_report = blocking_reports['pcdn']
         results = []
         compiled_count = {'mrs': 0, 'srs': 0}
         previous_manifest_path = STATE / 'build-manifest.json'
@@ -318,8 +320,8 @@ def main() -> int:
             exact, suffix = set(row['exact'])-dead_domains, set(row['suffix'])-dead_domains
             ex, su = compact(exact, suffix)
             if not ex and not su: continue
-            policy = 'reject' if name == 'pcdn' else ('proxy' if set(row['categories']) & INTL_CATEGORIES else 'direct')
-            extra = pcdn_rules.singbox_extra() if name == 'pcdn' else None
+            policy = 'reject' if name in BLOCKING_NAMES else ('proxy' if set(row['categories']) & INTL_CATEGORIES else 'direct')
+            extra = blocking_rules[name].singbox_extra() if name in blocking_rules else None
             safe = safe_name(outname)
             for client, ext in CLIENTS.items():
                 target = ROOT / client / (safe + ext)
@@ -336,7 +338,7 @@ def main() -> int:
                         if not src_mrs.exists(): raise BuildError(f'Mihomo compiler output missing for {outname}')
                         write_if_changed(target, src_mrs.read_bytes())
                     elif not cached or not target.exists():
-                        compile_mrs(mihomo, outname, ex, su, target)
+                        compile_mrs(mihomo, outname, ex, su, target, roundtrip=not args.no_roundtrip)
                         compiled_count['mrs'] += 1
                     hash_state[f'{outname}:{client}'] = {'input': digest, 'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
                 elif client == 'sing-box':
@@ -350,14 +352,14 @@ def main() -> int:
                     if args.skip_compile:
                         continue
                     if not cached or not target.exists():
-                        compile_srs(singbox, outname, ex, su, target, extra)
+                        compile_srs(singbox, outname, ex, su, target, extra, roundtrip=not args.no_roundtrip)
                         compiled_count['srs'] += 1
                     hash_state[f'{outname}:{client}'] = {'input': digest, 'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
                 else:
                     write_if_changed(target, render_for_client(client, ex, su, policy))
             results.append({'name': outname, 'canonical_name': name, 'categories': row['categories'], 'routing': policy,
                             'exact_count': len(ex), 'suffix_count': len(su), 'total': len(ex)+len(su)})
-        render_pcdn(ROOT, pcdn_rules, pcdn_report)
+        render_all(ROOT, blocking_rules, blocking_reports)
         current_names = {r['name'] for r in results}
         for old in previous_manifest.get('rules', []):
             if old['name'] in current_names: continue
@@ -371,16 +373,15 @@ def main() -> int:
         write_if_changed(ROOT / 'region-conflicts.json', (json.dumps({'source': args.source_url, 'held_count': len(conflicts), 'conflicts': conflicts}, ensure_ascii=False, indent=2) + '\n').encode())
         now = dt.datetime.now(dt.timezone.utc).date().isoformat()
         repo = os.getenv('GITHUB_REPOSITORY', 'elianokk/ruleset')
-        generate_docs(repo, now, source_stats, len(results), conflicts)
         build_manifest = {'built_at_utc': dt.datetime.now(dt.timezone.utc).isoformat(), 'repository': repo,
                           'source': source_stats | {'mode': mode}, 'source_valid_domain_count': supplied_source_domain_count,
                           'added_to_China_Native': len(add_domains), 'foreign_direct_preserved_count': len(foreign_owned), 'held_conflict_count': len(conflicts), 'foreign_direct_preserved': sorted(foreign_owned),
-                          'pcdn': pcdn_report, 'generated_rule_sets': len(results), 'client_formats': CLIENTS, 'compiled_this_run': compiled_count, 'retained_source_removed_domains': len(set(retained)-dead_domains),
+                          'pcdn': pcdn_report, 'blocking': blocking_reports, 'generated_rule_sets': len(results), 'client_formats': CLIENTS, 'compiled_this_run': compiled_count, 'retained_source_removed_domains': len(set(retained)-dead_domains),
                           'life_cycle_policy': {'failure_days': 10, 'additional_observations_days': [3,6,9], 'timezone': 'Asia/Singapore', 'probe': 'two healthy independent DNS resolvers agree on NXDOMAIN; no ICMP ping'},
                           'rules': results}
         write_if_changed(STATE / 'build-manifest.json', (json.dumps(build_manifest, ensure_ascii=False, indent=2) + '\n').encode())
-        from docs import catalog
-        catalog(build_manifest)
+        from docs import generate
+        generate(build_manifest)
         print(json.dumps({'source_mode': mode, 'source_domains': len(source_domains), 'added_to_China_Native': len(add_domains), 'foreign_direct_preserved_count': len(foreign_owned),
                           'held_for_conflict': len(conflicts), 'rule_sets': len(results), 'repository': repo, 'compiled_this_run': compiled_count}, ensure_ascii=False))
         return 0

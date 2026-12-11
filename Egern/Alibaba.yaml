@@ -13,7 +13,6 @@ domain_suffix_set:
   - a-map.link
   - a-map.vip
   - acloudrender.com
-  - adash.man.aliyuncs.com
   - ali-health.com
   - aliapp.org
   - alibaba
@@ -234,7 +233,6 @@ domain_suffix_set:
   - mei.com
   - miaostreet.com
   - miaoya.cn
-  - mmstat.com
   - mobmore.com
   - mshare.cc
   - mxhichina.com
@@ -275,7 +273,6 @@ domain_suffix_set:
   - shuqiapi.com
   - shuqiread.com
   - shuqireader.com
-  - shuqistat.com
   - shyhhema.com
   - sm.cn
   - soku.com

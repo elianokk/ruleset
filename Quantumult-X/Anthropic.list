@@ -1,5 +1,3 @@
-host,http-intake.logs.us5.datadoghq.com,proxy
-host,o1158394.ingest.us.sentry.io,proxy
 host,servd-anthropic-website.b-cdn.net,proxy
 host-suffix,ant.dev,proxy
 host-suffix,anthropic.com,proxy

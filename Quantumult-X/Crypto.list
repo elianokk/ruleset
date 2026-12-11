@@ -117,8 +117,6 @@ host-suffix,dydx.exchange,proxy
 host-suffix,ethereum.foundation,proxy
 host-suffix,ethereum.org,proxy
 host-suffix,etherscan.io,proxy
-host-suffix,ffbbbdc6d3c353211fe2ba39c9f744cd.com,proxy
-host-suffix,ffe390afd658c19dcbf707e0597b846d.de,proxy
 host-suffix,gate.com,proxy
 host-suffix,gate.io,proxy
 host-suffix,gate.tv,proxy

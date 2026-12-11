@@ -1,12 +1,5 @@
-host,ads3-normal-hl.zijieapi.com,direct
-host,ads3-normal.zijieapi.com,direct
-host,ads5-normal-hl.zijieapi.com,direct
-host,ads5-normal.zijieapi.com,direct
-host,p3-ad-sign.byteimg.com,direct
 host,p3-novel.byteimg.com,direct
-host,p6-ad-sign.byteimg.com,direct
 host,p6-novel.byteimg.com,direct
-host,p9-ad-sign.byteimg.com,direct
 host-suffix,activity-zhendingtech.com,direct
 host-suffix,changdunovel.com,direct
 host-suffix,fanqiecopyright.com,direct

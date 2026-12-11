@@ -1,16 +1,6 @@
-DOMAIN-SUFFIX,a.market.xiaomi.com
 DOMAIN-SUFFIX,account.xiaomi.com
-DOMAIN-SUFFIX,ad.intl.xiaomi.com
-DOMAIN-SUFFIX,ad.mi.com
-DOMAIN-SUFFIX,ad.xiaomi.com
-DOMAIN-SUFFIX,ad1.xiaomi.com
-DOMAIN-SUFFIX,admob.xiaomi.com
 DOMAIN-SUFFIX,airstarfinance.net
 DOMAIN-SUFFIX,cn-ha.mqtt.io.mi.com
-DOMAIN-SUFFIX,data.mistat.india.xiaomi.com
-DOMAIN-SUFFIX,data.mistat.intl.xiaomi.com
-DOMAIN-SUFFIX,data.mistat.rus.xiaomi.com
-DOMAIN-SUFFIX,data.mistat.xiaomi.com
 DOMAIN-SUFFIX,duokan.com
 DOMAIN-SUFFIX,duokanbox.com
 DOMAIN-SUFFIX,ha.api.io.mi.com
@@ -30,10 +20,6 @@ DOMAIN-SUFFIX,mipay.com
 DOMAIN-SUFFIX,mitvos.com
 DOMAIN-SUFFIX,miui.com
 DOMAIN-SUFFIX,miwifi.com
-DOMAIN-SUFFIX,sentry.d.mi.com
-DOMAIN-SUFFIX,stats.music.xiaomi.com
-DOMAIN-SUFFIX,tjqonline.cn
-DOMAIN-SUFFIX,tracker.ai.xiaomi.com
 DOMAIN-SUFFIX,wali.com
 DOMAIN-SUFFIX,xiaoaiassist.com
 DOMAIN-SUFFIX,xiaomi.cn

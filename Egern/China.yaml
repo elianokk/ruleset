@@ -2996,10 +2996,6 @@ domain_suffix_set:
   - ad-diamond.cn
   - ad-diamond.com
   - ad-scope.com.cn
-  - ad.browser.qq.com
-  - ad.qq.com
-  - ad.qun.qq.com
-  - ad.weixin.qq.com
   - ad64.cn
   - ad720.com
   - ad9377.com
@@ -3012,7 +3008,6 @@ domain_suffix_set:
   - adbcedu.com.cn
   - adbf001.com
   - adbku.cn
-  - adbkwai.com
   - adbright.cn
   - adbright.com.cn
   - adbright.mobi
@@ -3028,7 +3023,6 @@ domain_suffix_set:
   - adetails.cn
   - adevelopment.cn
   - adfeisuo.com
-  - adfilter.imtt.qq.com
   - adhgzxub.com
   - adhimalayandi.com
   - adhuanxiao.com
@@ -3038,7 +3032,6 @@ domain_suffix_set:
   - adidas.com.cn
   - adidasspecialtysports.cn
   - adigifactory.com
-  - adimg.uve.weibo.com
   - adinsight.cloud
   - adinsights.cn
   - adirector.cn
@@ -3049,7 +3042,6 @@ domain_suffix_set:
   - adjuzaso.net
   - adjz.com
   - adknm.top
-  - adkwai.com
   - adl163.com
   - adliyue.cn
   - adliyue.com
@@ -3061,7 +3053,6 @@ domain_suffix_set:
   - admore.com
   - admore.com.cn
   - adn-plus.com.cn
-  - adnet.qq.com
   - adnplus.com.cn
   - adnyg.com
   - ado07.com
@@ -3069,41 +3060,25 @@ domain_suffix_set:
   - adp-private-test.cn
   - adp-private-testing.cn
   - adpfm513.com
-  - adping.qq.com
   - adplusx.cn
   - adplusx.com
-  - adpm.app.qq.com
   - adrkwai.com
   - ads8.cn
-  - adsclick.qq.com
   - adscope.cn
   - adscope.com.cn
   - adscope.xyz
   - adsdesk.cn
-  - adsfile.qq.com
-  - adshmmsg.qq.com
   - adshonor.net
-  - adslvfile.qq.com
-  - adslvseed.qq.com
-  - adsmind.apdcdn.tc.qq.com
-  - adsqqclick.qq.com
   - adsring.cn
-  - adstestview.qq.com
-  - adsview.qq.com
-  - adsview2.qq.com
   - adtjy.top
   - adttzkhj.com
-  - adukwai.com
   - aduspot.com
   - adv-96monitor.cn
   - adv-99monitor.cn
-  - adv.app.qq.com
   - advadv.cn
   - advanced-media-cloud.com
   - advancedcdn.com
   - advancedos.org.cn
-  - adver.qq.com
-  - adview.cn
   - adview.com
   - advtj.cn
   - advuser.com
@@ -3886,7 +3861,6 @@ domain_suffix_set:
   - alitianji.com
   - alitrip.com
   - alittle-tea.com
-  - alitui.weibo.com
   - aliued.com
   - aliunicorn.com
   - alivecdn.com
@@ -4532,7 +4506,6 @@ domain_suffix_set:
   - applinzi.com
   - applite.me
   - applk.cn
-  - applogcdn.com
   - applysquare.com
   - applysquare.net
   - appmeta.cn
@@ -5538,9 +5511,6 @@ domain_suffix_set:
   - bdywaf.com
   - bdzjdsagslb.com
   - beabingtech.com
-  - beacon.cdn.qq.com
-  - beacon.qq.com
-  - beaconcdn.qq.com
   - beaconty.cn
   - beanpai.cn
   - beansview.com
@@ -5977,7 +5947,6 @@ domain_suffix_set:
   - biyao.com
   - biyehome.net
   - biz.top
-  - biz.weibo.com
   - bizcard365.com
   - bizcn-test.com
   - bizcn.cn
@@ -6564,7 +6533,6 @@ domain_suffix_set:
   - btom.cn
   - btom.net
   - btpmc.top
-  - btrace.qq.com
   - btrquv.com
   - btsnk.top
   - btvm.com.cn
@@ -6581,7 +6549,6 @@ domain_suffix_set:
   - buenkeji.com
   - buf35.cn
   - bugfree.cn
-  - bugly.qq.com
   - bugmarket.cn
   - buidcar.cn
   - build9s.io
@@ -6722,7 +6689,6 @@ domain_suffix_set:
   - byteactivity15.com
   - byteactivity16.com
   - byteadimg.com
-  - byteadverts.com
   - byteadvod.com
   - byteairclassroom.com
   - byteapi.com
@@ -8860,7 +8826,6 @@ domain_suffix_set:
   - cli6.cn
   - cli7.cn
   - cli9.cn
-  - click.uve.weibo.com
   - clickpki.com
   - clickvisual.net
   - clickwifi.net
@@ -8964,7 +8929,6 @@ domain_suffix_set:
   - cloudflarechina.cn
   - cloudflarecn.net
   - cloudflareglobal.net
-  - cloudflareinsights-cn.com
   - cloudflareperf.com
   - cloudflareprod.com
   - cloudflarestaging.com
@@ -10054,7 +10018,6 @@ domain_suffix_set:
   - csjdeveloper.com
   - csjplatform-img.com
   - csjplatform-static.com
-  - csjplatform.com
   - csjpwq.com
   - cslbbs.net
   - cslc.com.cn
@@ -10163,7 +10126,6 @@ domain_suffix_set:
   - ctmcdn.cn
   - ctmus.cn
   - ctnetcare.com
-  - ctobsnssdk.com
   - ctourholiday.com
   - ctourholiday.com.cn
   - ctoutiao.com
@@ -11615,7 +11577,6 @@ domain_suffix_set:
   - dns.la
   - dns.pub
   - dns.tech
-  - dns.weixin.qq.com
   - dns3366.com
   - dnsaas.cn
   - dnsapi.cn
@@ -12509,7 +12470,6 @@ domain_suffix_set:
   - e-yoo.cn
   - e-yoo.com
   - e-youngo.com
-  - e.qq.com
   - e06fy.cn
   - e0n.cn
   - e114.so
@@ -14142,7 +14102,6 @@ domain_suffix_set:
   - fenqile.cn
   - fenqile.com
   - fenwandao.com
-  - fenxi.com
   - fenxiang-ai.com
   - fenxiangapp.cn
   - fenxianger.xyz
@@ -15409,13 +15368,11 @@ domain_suffix_set:
   - gdsmarthome.org.cn
   - gdsnm.net
   - gdszsrcw.com
-  - gdt.qq.com
   - gdtadx.com
   - gdte.org.cn
   - gdtengnan.com
   - gdtextbook.com
   - gdtianshanoa.com
-  - gdtimg.com
   - gdtvnm.com
   - gduccc.cn
   - gdxkc.com
@@ -18191,7 +18148,6 @@ domain_suffix_set:
   - hpxiaoshuo.com
   - hpzz-dp.com.cn
   - hpzz.com.cn
-  - hq-tracking.qq.com
   - hq21edu.com
   - hqchip.com
   - hqdoc.com
@@ -18430,7 +18386,6 @@ domain_suffix_set:
   - httpdns.gold
   - httpdns.host
   - httpdns.plus
-  - httpdns.pro
   - httpdns.pub
   - httpdns.run
   - https.cn
@@ -20373,7 +20328,6 @@ domain_suffix_set:
   - isct.cn
   - isd.com
   - isdl5f.com
-  - isdspeed.qq.com
   - isealsuite.com
   - iseeyon.com
   - iselect.red
@@ -23376,7 +23330,6 @@ domain_suffix_set:
   - kurobbs.com
   - kurogame.com
   - kurogame.xyz
-  - kurogames-ads.com
   - kurogames-global.com
   - kurogames.com
   - kurumizs.com
@@ -24668,7 +24621,6 @@ domain_suffix_set:
   - lockinsmarthome.net
   - lofter.com
   - loftygame.com
-  - log.tbs.qq.com
   - logink.cn
   - logiseasy.com
   - logoko.com.cn
@@ -25479,7 +25431,6 @@ domain_suffix_set:
   - mdp-mm.com
   - mdpda.com
   - mdpplus.com
-  - mdt.qq.com
   - mdwyservice.com
   - me-app.net
   - me-tencent.com
@@ -25512,7 +25463,6 @@ domain_suffix_set:
   - mediastory.cc
   - mediatechsh.cn
   - mediatechsh.com
-  - mediav.com
   - mediaxinan.com
   - medicexam.net
   - medipay.com.cn
@@ -25733,7 +25683,6 @@ domain_suffix_set:
   - meitushouji.com
   - meitusiyu.com
   - meitusnap.com
-  - meitustat.com
   - meitustatic.com
   - meitustore.com
   - meitutaotao.com
@@ -26423,7 +26372,6 @@ domain_suffix_set:
   - mms253.com
   - mmslk.cn
   - mmsrcw.com
-  - mmstat.com
   - mmxgoyhtk.com
   - mmyear.cn
   - mmzeurdar.com
@@ -26610,7 +26558,6 @@ domain_suffix_set:
   - monidashi.cn
   - monidashi.com.cn
   - monika.love
-  - monitor.uu.qq.com
   - monternet.com
   - montnets.com
   - monyun.cn
@@ -26758,7 +26705,6 @@ domain_suffix_set:
   - mpserverless.com
   - mpshare.cn
   - mpucrvipm.com
-  - mpush.qq.com
   - mpwxfkw.com
   - mpypogcek.com
   - mq09.com
@@ -26920,7 +26866,6 @@ domain_suffix_set:
   - mtoxikce.com
   - mtqz.top
   - mtr.bj.cn
-  - mtrace.qq.com
   - mtrsz.com.cn
   - mtshangou.com
   - mtshare.cn
@@ -27005,7 +26950,6 @@ domain_suffix_set:
   - muzhiwan.com
   - muzhiwifi.com
   - mv4f88.com
-  - mvad.com
   - mvguqtfv.com
   - mvkagvfkk.com
   - mvland.cn
@@ -29095,15 +29039,9 @@ domain_suffix_set:
   - pangbuding.com.cn
   - pangdh.cn
   - panghai.com
-  - pangle.cn
-  - pangolin-dsp-toutiao-b.com
-  - pangolin-dsp-toutiao.com
-  - pangolin-sdk-toutiao-b.com
-  - pangolin-sdk-toutiao.com
   - pangolin-sdk-toutiao0-b.com
   - pangolin-sdk-toutiao0.com
   - pangolin-sdk-toutiao1-b.com
-  - pangolin-sdk-toutiao1.com
   - pangolin-sdk-toutiao2-b.com
   - pangolin-sdk-toutiao2.com
   - pangolin-sdk-toutiao3-b.com
@@ -29117,8 +29055,6 @@ domain_suffix_set:
   - panirtech.com
   - pano.video
   - panortc.com
-  - panplayable-toutiao-b.com
-  - panplayable-toutiao.com
   - pans.org.cn
   - pansafe.cn
   - pansafe.com
@@ -29386,10 +29322,6 @@ domain_suffix_set:
   - pgaat.com
   - pgbsh.top
   - pghfb.top
-  - pglstatp-sdk-toutiao.com
-  - pglstatp-snssdk-toutiao.com
-  - pglstatp-toutiao-b.com
-  - pglstatp-toutiao.com
   - pgmguvrax.com
   - pgosglobal.com
   - pgread.cn
@@ -29603,7 +29535,6 @@ domain_suffix_set:
   - pingcode.top
   - pinget.cn
   - pingguohuifu.net
-  - pingjs.qq.com
   - pingplusplus.com
   - pinguo.cn
   - pingwest.com
@@ -29741,7 +29672,6 @@ domain_suffix_set:
   - pmbaobao.com
   - pmcdn.com
   - pmcgirmpu.com
-  - pmir.3g.qq.com
   - pmoremore.com
   - pmos.com.cn
   - pmphmooc.com
@@ -30080,7 +30010,6 @@ domain_suffix_set:
   - pursepai.cn
   - pursuegame.com
   - puscene.com
-  - push.qq.com
   - pushcfg.com
   - pusure.com
   - putdl.com
@@ -30424,7 +30353,6 @@ domain_suffix_set:
   - qhtui.cn
   - qhtui.com
   - qhupdate.cn
-  - qhupdate.com
   - qhwwqe.cn
   - qiakei.com
   - qian-gua.com
@@ -30942,7 +30870,6 @@ domain_suffix_set:
   - qqclass.com
   - qqclock.com
   - qqcrvpv.com
-  - qqdata.ab.qq.com
   - qqddc.com
   - qqdr.com
   - qqexpert.cn
@@ -32057,7 +31984,6 @@ domain_suffix_set:
   - reos.group
   - repijiu.com
   - repipa.com
-  - report.qqweb.qq.com
   - rergdfh.com
   - researchercopilot.com
   - researchercosmos.com
@@ -32192,7 +32118,6 @@ domain_suffix_set:
   - rmdun.cn
   - rmfupin.com.cn
   - rmhc.org.cn
-  - rmonitor.qq.com
   - rmqcc.org.cn
   - rmqydll.cn
   - rmrb.com.cn
@@ -34185,7 +34110,6 @@ domain_suffix_set:
   - shopoint.cn
   - shopoppo.cn
   - shopoppo.com.cn
-  - shoppingads.cn
   - shoprobam.com
   - shopss.com
   - shopxl.cn
@@ -34359,7 +34283,6 @@ domain_suffix_set:
   - shuqiapi.com
   - shuqiread.com
   - shuqireader.com
-  - shuqistat.com
   - shurl.cn
   - shusheng.co
   - shusheng.tech
@@ -34449,8 +34372,6 @@ domain_suffix_set:
   - sigma.run
   - sigmaapp.com
   - sigmcdn.com
-  - sigmob.cn
-  - sigmob.com
   - signssl.com
   - siiidt.org.cn
   - sijijun.cn
@@ -34884,7 +34805,6 @@ domain_suffix_set:
   - sndlj.cn
   - sndu.cn
   - snet.tv
-  - sngmta.qq.com
   - snimay.com
   - snjr.cc
   - snm.gd.cn
@@ -36068,7 +35988,6 @@ domain_suffix_set:
   - taiyi.vip
   - taji-ai.com
   - tajiduo.com
-  - tajs.qq.com
   - takefoto.cn
   - takemesee.com
   - takitaki.cn
@@ -36425,7 +36344,6 @@ domain_suffix_set:
   - tcsnake.com
   - tcspbj.cn
   - tcspbj.com
-  - tcss.qq.com
   - tcssyw.com
   - tctong.com
   - tctpwebank.com
@@ -36735,7 +36653,6 @@ domain_suffix_set:
   - tencent.net.cn
   - tencentac.com
   - tencentads.cn
-  - tencentads.com
   - tencentads.net
   - tencentadx.com
   - tencentags.cn
@@ -37674,7 +37591,6 @@ domain_suffix_set:
   - tjnewsk.com
   - tjoffcn.com
   - tjos.com
-  - tjqonline.cn
   - tjread.cn
   - tjreadbook.com
   - tjshuchen.com
@@ -38268,7 +38184,6 @@ domain_suffix_set:
   - tr-test-ali.net
   - tr-test.net
   - tr-testboe.net
-  - trace.qq.com
   - trackingio.com
   - tracup.com
   - tradaquan.com
@@ -39121,7 +39036,6 @@ domain_suffix_set:
   - ugditui.cn
   - ugditui.com
   - ugdocker.link
-  - ugdtimg.com
   - ugediao.com
   - ugewkgxk.com
   - uggame.com
@@ -40185,7 +40099,6 @@ domain_suffix_set:
   - volcdsagslb.net
   - volcdsalb.net
   - volceapi.com
-  - volceapplog.com
   - volcecr.com
   - volcecw.com
   - volcenginapi.com
@@ -41478,7 +41391,6 @@ domain_suffix_set:
   - wishdown.com
   - wishpaipai.cn
   - wishpaipai.com
-  - wit.qq.com
   - withzz.com
   - witiretxa.com
   - wiuecsiec.com
@@ -45564,7 +45476,6 @@ domain_suffix_set:
   - youcheyihou.com
   - youciju.com
   - youdao.com
-  - youdaoads.com
   - youdaobowen.com
   - youdaobowen.net
   - youdaocaifu.com

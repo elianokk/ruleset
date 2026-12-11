@@ -52,6 +52,7 @@ DOMAIN-SUFFIX,lmnopqrstuvw.com
 DOMAIN-SUFFIX,log.qiniuapi.com
 DOMAIN-SUFFIX,mcdn.bilivideo.cn
 DOMAIN-SUFFIX,mcdn.bilivideo.com
+DOMAIN-SUFFIX,mcdn.bilivideo.net
 DOMAIN-SUFFIX,meta-cdn.video.iq.com
 DOMAIN-SUFFIX,mobiletrackercdn.kugou.com
 DOMAIN-SUFFIX,mountaintoys.cn
@@ -223,6 +224,7 @@ DOMAIN-WILDCARD,*.apd-*.teg.tencent-cloud.net
 DOMAIN-WILDCARD,*.config-p2p-*.vcloud.ks-live.com
 DOMAIN-WILDCARD,*.dyp2p-*.douyucdn2.cn
 DOMAIN-WILDCARD,*.gslb.ubeethiesemo.com
+DOMAIN-WILDCARD,*.mountaintoys.cn
 DOMAIN-WILDCARD,*.p2p-punch-*.xxpkg.com
 DOMAIN-WILDCARD,*.p2p.huya.com
 DOMAIN-WILDCARD,*.p2pable-*.douyucdn.cn
@@ -234,6 +236,9 @@ DOMAIN-WILDCARD,*.stun*.chat.bilibili.com
 DOMAIN-WILDCARD,*.stun*.douyucdn.cn
 DOMAIN-WILDCARD,*.stun*.qvb.qcloud.com
 DOMAIN-WILDCARD,*.stun.yfp2p.net
+DOMAIN-WILDCARD,*.szbdyd.com
+DOMAIN-WILDCARD,*cn-*.bilivideo.cn*
+DOMAIN-WILDCARD,*cn-*.bilivideo.com*
 DOMAIN-WILDCARD,*p2p*douyucdn.cn
 DOMAIN-WILDCARD,*p2p*douyucdn.cn*
 DOMAIN-WILDCARD,*p2p*gslb*

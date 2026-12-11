@@ -59,6 +59,7 @@
         "log.qiniuapi.com",
         "mcdn.bilivideo.cn",
         "mcdn.bilivideo.com",
+        "mcdn.bilivideo.net",
         "meta-cdn.video.iq.com",
         "mobiletrackercdn.kugou.com",
         "mountaintoys.cn",
@@ -228,6 +229,7 @@
         "yfp2p"
       ],
       "domain_regex": [
+        "(cn-.*\\.bilivideo\\.(com|cn))",
         ".*p2p.*douyucdn\\.cn",
         ".*p2p.*qq\\.com",
         ".*pcdn.*biliapi\\.net",
@@ -241,6 +243,7 @@
         "^.*\\.config\\-p2p\\-.*\\.vcloud\\.ks\\-live\\.com$",
         "^.*\\.dyp2p\\-.*\\.douyucdn2\\.cn$",
         "^.*\\.gslb\\.ubeethiesemo\\.com$",
+        "^.*\\.mountaintoys\\.cn$",
         "^.*\\.p2p\\-punch\\-.*\\.xxpkg\\.com$",
         "^.*\\.p2p\\.huya\\.com$",
         "^.*\\.p2pable\\-.*\\.douyucdn\\.cn$",
@@ -252,6 +255,7 @@
         "^.*\\.stun.*\\.douyucdn\\.cn$",
         "^.*\\.stun.*\\.qvb\\.qcloud\\.com$",
         "^.*\\.stun\\.yfp2p\\.net$",
+        "^.*\\.szbdyd\\.com$",
         "^.*p2p.*douyucdn\\.cn$",
         "^.*p2p.*qq\\.com$",
         "^.*pcdn.*\\.xxpkg\\.com$",

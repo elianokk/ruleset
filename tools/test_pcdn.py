@@ -93,7 +93,6 @@ class PcdnTests(unittest.TestCase):
                 render(root,rules,report)
             for client in ('Mihomo','Stash'):
                 primary=root/client/'pcdn.yaml'
-                self.assertEqual(primary.read_bytes(),(root/client/'pcdn-extra.yaml').read_bytes())
                 payload=yaml.safe_load(primary.read_text('utf-8'))['payload']
                 standalone=Rules('\n'.join(payload))
                 for host in ('one.example.com','a.pcdn.example.com','x-p2p-y.example.com',

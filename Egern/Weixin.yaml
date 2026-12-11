@@ -1,5 +1,3 @@
 domain_suffix_set:
-  - ad.weixin.qq.com
-  - dns.weixin.qq.com
   - weixin.com
   - weixinbridge.com

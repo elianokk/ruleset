@@ -1,0 +1,6551 @@
+{
+  "Ads": {
+    "attribute": "@ads",
+    "raw_records": 845,
+    "raw_types": {
+      "domain": 684,
+      "full": 160,
+      "regexp": 1
+    },
+    "records": [
+      {
+        "source": "36kr",
+        "line": 8,
+        "kind": "domain",
+        "value": "adx.36kr.com"
+      },
+      {
+        "source": "acfun",
+        "line": 12,
+        "kind": "full",
+        "value": "apilog-web.acfun.cn"
+      },
+      {
+        "source": "adjust",
+        "line": 1,
+        "kind": "domain",
+        "value": "adjust.com"
+      },
+      {
+        "source": "adjust",
+        "line": 2,
+        "kind": "domain",
+        "value": "adjust.io"
+      },
+      {
+        "source": "adjust",
+        "line": 3,
+        "kind": "domain",
+        "value": "adjust.net.in"
+      },
+      {
+        "source": "adjust",
+        "line": 4,
+        "kind": "domain",
+        "value": "adjust.world"
+      },
+      {
+        "source": "adobe",
+        "line": 145,
+        "kind": "domain",
+        "value": "advertising.adobe.com"
+      },
+      {
+        "source": "adobe",
+        "line": 146,
+        "kind": "domain",
+        "value": "demdex.net"
+      },
+      {
+        "source": "adobe",
+        "line": 147,
+        "kind": "domain",
+        "value": "tubemogul.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 264,
+        "kind": "domain",
+        "value": "a.alimama.cn"
+      },
+      {
+        "source": "alibaba",
+        "line": 265,
+        "kind": "domain",
+        "value": "adash-c.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 266,
+        "kind": "domain",
+        "value": "adash-c.ut.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 267,
+        "kind": "domain",
+        "value": "adash.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 268,
+        "kind": "domain",
+        "value": "adashbc.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 269,
+        "kind": "domain",
+        "value": "adashbc.ut.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 270,
+        "kind": "domain",
+        "value": "adashx.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 271,
+        "kind": "domain",
+        "value": "adashx4ae.ut.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 272,
+        "kind": "domain",
+        "value": "adashx4yt.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 273,
+        "kind": "domain",
+        "value": "adashxgc.ut.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 274,
+        "kind": "domain",
+        "value": "adsh.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 275,
+        "kind": "domain",
+        "value": "adtrack.quark.cn"
+      },
+      {
+        "source": "alibaba",
+        "line": 276,
+        "kind": "domain",
+        "value": "c-adash.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 277,
+        "kind": "domain",
+        "value": "fourier.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 278,
+        "kind": "domain",
+        "value": "g.click.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 279,
+        "kind": "domain",
+        "value": "h-adashx.ut.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 280,
+        "kind": "domain",
+        "value": "h-adashx4yt.ut.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 281,
+        "kind": "domain",
+        "value": "m-adash.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 282,
+        "kind": "domain",
+        "value": "marketing.alibaba.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 283,
+        "kind": "domain",
+        "value": "nbsdk-baichuan.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 284,
+        "kind": "domain",
+        "value": "retcode.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 285,
+        "kind": "domain",
+        "value": "tns.simba.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 286,
+        "kind": "domain",
+        "value": "track.lc.quark.cn"
+      },
+      {
+        "source": "alibaba",
+        "line": 287,
+        "kind": "domain",
+        "value": "v6-adashx.ut.taobao.com"
+      },
+      {
+        "source": "aliyun",
+        "line": 85,
+        "kind": "domain",
+        "value": "acjs.aliyun.com"
+      },
+      {
+        "source": "aliyun",
+        "line": 86,
+        "kind": "domain",
+        "value": "adash-emas.cn-hangzhou.aliyuncs.com"
+      },
+      {
+        "source": "aliyun",
+        "line": 87,
+        "kind": "domain",
+        "value": "adash.man.aliyuncs.com"
+      },
+      {
+        "source": "aliyun",
+        "line": 88,
+        "kind": "domain",
+        "value": "alimama.alicdn.com"
+      },
+      {
+        "source": "aliyun",
+        "line": 89,
+        "kind": "domain",
+        "value": "atanx.alicdn.com"
+      },
+      {
+        "source": "aliyun",
+        "line": 90,
+        "kind": "domain",
+        "value": "atanx2.alicdn.com"
+      },
+      {
+        "source": "aliyun",
+        "line": 91,
+        "kind": "domain",
+        "value": "baichuan-sdk.alicdn.com"
+      },
+      {
+        "source": "aliyun",
+        "line": 92,
+        "kind": "domain",
+        "value": "nbsdk-baichuan.alicdn.com"
+      },
+      {
+        "source": "aliyun",
+        "line": 93,
+        "kind": "domain",
+        "value": "tce.alicdn.com"
+      },
+      {
+        "source": "amap",
+        "line": 14,
+        "kind": "domain",
+        "value": "adashx.ut.amap.com"
+      },
+      {
+        "source": "amap",
+        "line": 15,
+        "kind": "domain",
+        "value": "dualstack-logs.amap.com"
+      },
+      {
+        "source": "amap",
+        "line": 16,
+        "kind": "domain",
+        "value": "logs.amap.com"
+      },
+      {
+        "source": "amap",
+        "line": 17,
+        "kind": "domain",
+        "value": "optimus-ads.amap.com"
+      },
+      {
+        "source": "amap",
+        "line": 18,
+        "kind": "domain",
+        "value": "v6-adashx.ut.amap.com"
+      },
+      {
+        "source": "amazon",
+        "line": 139,
+        "kind": "domain",
+        "value": "amazon-adsystem.com"
+      },
+      {
+        "source": "amazon",
+        "line": 140,
+        "kind": "domain",
+        "value": "serving-sys.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 3,
+        "kind": "domain",
+        "value": "api-secure.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 4,
+        "kind": "domain",
+        "value": "api-secure.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 5,
+        "kind": "domain",
+        "value": "api-sr.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 6,
+        "kind": "domain",
+        "value": "api-sr.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 7,
+        "kind": "domain",
+        "value": "api.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 8,
+        "kind": "domain",
+        "value": "api.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 9,
+        "kind": "domain",
+        "value": "api2.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 10,
+        "kind": "domain",
+        "value": "assistant-api.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 11,
+        "kind": "domain",
+        "value": "assistant-api.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 12,
+        "kind": "domain",
+        "value": "cdn.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 13,
+        "kind": "domain",
+        "value": "cdn.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 14,
+        "kind": "domain",
+        "value": "engagement-static.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 15,
+        "kind": "domain",
+        "value": "engagement-static.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 16,
+        "kind": "domain",
+        "value": "gs.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 17,
+        "kind": "domain",
+        "value": "gs.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 18,
+        "kind": "domain",
+        "value": "lab.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 19,
+        "kind": "domain",
+        "value": "lab.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 20,
+        "kind": "domain",
+        "value": "regionconfig.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 21,
+        "kind": "domain",
+        "value": "regionconfig.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 22,
+        "kind": "domain",
+        "value": "sr-client-cfg.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 23,
+        "kind": "domain",
+        "value": "sr-client-cfg.eu.amplitude.com"
+      },
+      {
+        "source": "apple",
+        "line": 929,
+        "kind": "domain",
+        "value": "advertising.apple.com"
+      },
+      {
+        "source": "apple",
+        "line": 930,
+        "kind": "domain",
+        "value": "api-adservices.apple.com"
+      },
+      {
+        "source": "apple",
+        "line": 931,
+        "kind": "domain",
+        "value": "iadsdk.apple.com"
+      },
+      {
+        "source": "apple",
+        "line": 932,
+        "kind": "domain",
+        "value": "iad.apple.com"
+      },
+      {
+        "source": "apple",
+        "line": 933,
+        "kind": "domain",
+        "value": "qwapi.com"
+      },
+      {
+        "source": "avito",
+        "line": 6,
+        "kind": "full",
+        "value": "stats.avito.ru"
+      },
+      {
+        "source": "baidu",
+        "line": 89,
+        "kind": "domain",
+        "value": "adscdn.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 90,
+        "kind": "domain",
+        "value": "adx.xiaodutv.com"
+      },
+      {
+        "source": "baidu",
+        "line": 91,
+        "kind": "domain",
+        "value": "afd.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 92,
+        "kind": "domain",
+        "value": "afdconf.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 93,
+        "kind": "domain",
+        "value": "baifen.music.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 94,
+        "kind": "domain",
+        "value": "bzclk.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 95,
+        "kind": "domain",
+        "value": "cb.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 96,
+        "kind": "domain",
+        "value": "cbjs.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 97,
+        "kind": "domain",
+        "value": "cm.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 98,
+        "kind": "domain",
+        "value": "cpro.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 99,
+        "kind": "domain",
+        "value": "cpro.baidustatic.com"
+      },
+      {
+        "source": "baidu",
+        "line": 100,
+        "kind": "domain",
+        "value": "cpu.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 101,
+        "kind": "domain",
+        "value": "cstm.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 102,
+        "kind": "domain",
+        "value": "drmcmm.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 103,
+        "kind": "domain",
+        "value": "duiwai.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 104,
+        "kind": "domain",
+        "value": "dup.baidustatic.com"
+      },
+      {
+        "source": "baidu",
+        "line": 105,
+        "kind": "domain",
+        "value": "eclick.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 106,
+        "kind": "domain",
+        "value": "ecma.bdimg.com"
+      },
+      {
+        "source": "baidu",
+        "line": 107,
+        "kind": "domain",
+        "value": "ecmb.bdimg.com"
+      },
+      {
+        "source": "baidu",
+        "line": 108,
+        "kind": "domain",
+        "value": "ecmc.bdimg.com"
+      },
+      {
+        "source": "baidu",
+        "line": 109,
+        "kind": "domain",
+        "value": "eduad.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 110,
+        "kind": "domain",
+        "value": "eiv.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 111,
+        "kind": "domain",
+        "value": "fclick.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 112,
+        "kind": "domain",
+        "value": "fclog.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 113,
+        "kind": "domain",
+        "value": "h2tcbox.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 114,
+        "kind": "domain",
+        "value": "hao123union.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 115,
+        "kind": "domain",
+        "value": "hm.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 116,
+        "kind": "domain",
+        "value": "hmma.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 117,
+        "kind": "domain",
+        "value": "imgstat.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 118,
+        "kind": "domain",
+        "value": "iwanad.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 119,
+        "kind": "domain",
+        "value": "miaowu.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 120,
+        "kind": "domain",
+        "value": "mipcache.bdstatic.com"
+      },
+      {
+        "source": "baidu",
+        "line": 121,
+        "kind": "domain",
+        "value": "mobads.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 122,
+        "kind": "domain",
+        "value": "mobads-logs.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 123,
+        "kind": "domain",
+        "value": "mobads-pre-config.cdn.bcebos.com"
+      },
+      {
+        "source": "baidu",
+        "line": 124,
+        "kind": "domain",
+        "value": "mountain.zhidao.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 125,
+        "kind": "domain",
+        "value": "nsclick.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 126,
+        "kind": "domain",
+        "value": "nsclickvideo.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 127,
+        "kind": "domain",
+        "value": "pimlog.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 128,
+        "kind": "domain",
+        "value": "pos.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 129,
+        "kind": "domain",
+        "value": "sclick.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 130,
+        "kind": "domain",
+        "value": "spcode.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 131,
+        "kind": "domain",
+        "value": "tcbox.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 132,
+        "kind": "domain",
+        "value": "ubmcvideo.baidustatic.com"
+      },
+      {
+        "source": "baidu",
+        "line": 133,
+        "kind": "domain",
+        "value": "union.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 134,
+        "kind": "domain",
+        "value": "unionimage.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 135,
+        "kind": "domain",
+        "value": "wangmeng.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 136,
+        "kind": "domain",
+        "value": "wkctj.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 137,
+        "kind": "domain",
+        "value": "wm.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 138,
+        "kind": "domain",
+        "value": "zz.bdstatic.com"
+      },
+      {
+        "source": "bing",
+        "line": 8,
+        "kind": "domain",
+        "value": "bingads.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 398,
+        "kind": "domain",
+        "value": "ad.toutiao.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 399,
+        "kind": "domain",
+        "value": "bds.snssdk.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 400,
+        "kind": "domain",
+        "value": "byteadverts.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 401,
+        "kind": "domain",
+        "value": "csjplatform.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 402,
+        "kind": "domain",
+        "value": "ctobsnssdk.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 403,
+        "kind": "domain",
+        "value": "dig.bdurl.net"
+      },
+      {
+        "source": "bytedance",
+        "line": 404,
+        "kind": "domain",
+        "value": "extlog.snssdk.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 405,
+        "kind": "domain",
+        "value": "i.snssdk.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 406,
+        "kind": "domain",
+        "value": "log.zijieapi.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 407,
+        "kind": "domain",
+        "value": "mcs.snssdk.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 408,
+        "kind": "domain",
+        "value": "pangle.cn"
+      },
+      {
+        "source": "bytedance",
+        "line": 409,
+        "kind": "domain",
+        "value": "pangolin-dsp-toutiao-b.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 410,
+        "kind": "domain",
+        "value": "pangolin-dsp-toutiao.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 411,
+        "kind": "domain",
+        "value": "pangolin-hl.snssdk.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 412,
+        "kind": "domain",
+        "value": "pangolin-lf.snssdk.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 413,
+        "kind": "domain",
+        "value": "pangolin-lq.snssdk.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 414,
+        "kind": "domain",
+        "value": "pangolin-sdk-toutiao-b.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 415,
+        "kind": "domain",
+        "value": "pangolin-sdk-toutiao.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 416,
+        "kind": "domain",
+        "value": "pangolin-sdk-toutiao1.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 417,
+        "kind": "domain",
+        "value": "pangolin.snssdk.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 418,
+        "kind": "domain",
+        "value": "panplayable-toutiao-b.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 419,
+        "kind": "domain",
+        "value": "panplayable-toutiao.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 420,
+        "kind": "domain",
+        "value": "pglstatp-sdk-toutiao.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 421,
+        "kind": "domain",
+        "value": "pglstatp-snssdk-toutiao.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 422,
+        "kind": "domain",
+        "value": "pglstatp-toutiao-b.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 423,
+        "kind": "domain",
+        "value": "pglstatp-toutiao.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 424,
+        "kind": "domain",
+        "value": "sf3-ttcdn-tos.pstatp.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 425,
+        "kind": "domain",
+        "value": "shoppingads.cn"
+      },
+      {
+        "source": "cainiao",
+        "line": 12,
+        "kind": "domain",
+        "value": "v6-adashx.ut.cainiao.com"
+      },
+      {
+        "source": "carrotquest",
+        "line": 15,
+        "kind": "full",
+        "value": "api-eu.carrotquest.app"
+      },
+      {
+        "source": "carrotquest",
+        "line": 16,
+        "kind": "full",
+        "value": "api-eu.carrotquest.io"
+      },
+      {
+        "source": "carrotquest",
+        "line": 17,
+        "kind": "full",
+        "value": "api-ru.carrotquest.app"
+      },
+      {
+        "source": "carrotquest",
+        "line": 18,
+        "kind": "full",
+        "value": "api-ru.carrotquest.io"
+      },
+      {
+        "source": "carrotquest",
+        "line": 19,
+        "kind": "full",
+        "value": "api-secure.carrotquest.app"
+      },
+      {
+        "source": "carrotquest",
+        "line": 20,
+        "kind": "full",
+        "value": "api-secure.carrottrack.app"
+      },
+      {
+        "source": "carrotquest",
+        "line": 21,
+        "kind": "full",
+        "value": "api.carrotquest.app"
+      },
+      {
+        "source": "carrotquest",
+        "line": 22,
+        "kind": "full",
+        "value": "api.carrotquest.io"
+      },
+      {
+        "source": "carrotquest",
+        "line": 23,
+        "kind": "full",
+        "value": "api.carrottrack.app"
+      },
+      {
+        "source": "carrotquest",
+        "line": 24,
+        "kind": "full",
+        "value": "api.dashly.app"
+      },
+      {
+        "source": "carrotquest",
+        "line": 25,
+        "kind": "full",
+        "value": "api.dashlytrack.app"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 18,
+        "kind": "domain",
+        "value": "1rx.io"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 19,
+        "kind": "domain",
+        "value": "7box.vip"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 20,
+        "kind": "domain",
+        "value": "ad-delivery.net"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 21,
+        "kind": "domain",
+        "value": "adcolony.com"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 22,
+        "kind": "domain",
+        "value": "adinplay.com"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 23,
+        "kind": "domain",
+        "value": "adnxs.com"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 24,
+        "kind": "domain",
+        "value": "advertserve.com"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 25,
+        "kind": "domain",
+        "value": "adview.cn"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 26,
+        "kind": "domain",
+        "value": "casalemedia.com"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 27,
+        "kind": "domain",
+        "value": "contextual.media.net"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 28,
+        "kind": "domain",
+        "value": "cpmstar.com"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 29,
+        "kind": "domain",
+        "value": "httpool.com"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 30,
+        "kind": "domain",
+        "value": "lijit.com"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 31,
+        "kind": "domain",
+        "value": "mfadsrvr.com"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 32,
+        "kind": "domain",
+        "value": "mgid.com"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 33,
+        "kind": "domain",
+        "value": "ns1p.net"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 34,
+        "kind": "domain",
+        "value": "sigmob.cn"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 35,
+        "kind": "domain",
+        "value": "sigmob.com"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 36,
+        "kind": "domain",
+        "value": "spotxchange.com"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 37,
+        "kind": "domain",
+        "value": "unimhk.com"
+      },
+      {
+        "source": "category-ads-all",
+        "line": 38,
+        "kind": "domain",
+        "value": "upapi.net"
+      },
+      {
+        "source": "category-food-cn",
+        "line": 118,
+        "kind": "domain",
+        "value": "logger.qmai.cn"
+      },
+      {
+        "source": "category-food-cn",
+        "line": 119,
+        "kind": "domain",
+        "value": "tracking.mcdonalds.com.cn"
+      },
+      {
+        "source": "category-food-cn",
+        "line": 120,
+        "kind": "domain",
+        "value": "trackingprd.hwwt8.com"
+      },
+      {
+        "source": "category-food-cn",
+        "line": 121,
+        "kind": "domain",
+        "value": "trackserver.shuxinyc.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 2,
+        "kind": "domain",
+        "value": "httpdns-api.aliyuncs.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 3,
+        "kind": "domain",
+        "value": "httpdns-sc.aliyuncs.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 4,
+        "kind": "domain",
+        "value": "httpdns.alicdn.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 7,
+        "kind": "domain",
+        "value": "httpdns.baidu.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 8,
+        "kind": "domain",
+        "value": "httpdns.baidubce.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 9,
+        "kind": "domain",
+        "value": "httpdns.bcelive.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 10,
+        "kind": "domain",
+        "value": "httpdns.n.shifen.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 11,
+        "kind": "domain",
+        "value": "httpsdns.baidu.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 14,
+        "kind": "domain",
+        "value": "httpdns-browser.platform.dbankcloud.cn"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 15,
+        "kind": "domain",
+        "value": "httpdns.c.cdnhwc2.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 16,
+        "kind": "domain",
+        "value": "httpdns.huaweicloud.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 17,
+        "kind": "domain",
+        "value": "httpdns.platform.dbankcloud.cn"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 18,
+        "kind": "domain",
+        "value": "httpdns.platform.dbankcloud.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 19,
+        "kind": "domain",
+        "value": "httpdns1.cc.cdnhwc5.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 22,
+        "kind": "domain",
+        "value": "dns.iqiyi.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 23,
+        "kind": "domain",
+        "value": "dns.qiyipic.iqiyi.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 24,
+        "kind": "domain",
+        "value": "doh.iqiyi.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 27,
+        "kind": "domain",
+        "value": "hdns.ksyun.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 28,
+        "kind": "domain",
+        "value": "kuaishou.httpdns.pro"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 31,
+        "kind": "domain",
+        "value": "httpdns.meituan.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 32,
+        "kind": "domain",
+        "value": "httpdnsmultiapivip.meituan.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 33,
+        "kind": "domain",
+        "value": "httpdnsvip.meituan.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 36,
+        "kind": "domain",
+        "value": "httpdns-sdk.n.netease.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 37,
+        "kind": "domain",
+        "value": "httpdns.music.163.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 38,
+        "kind": "domain",
+        "value": "httpdns.n.netease.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 39,
+        "kind": "domain",
+        "value": "lofter.httpdns.c.163.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 40,
+        "kind": "domain",
+        "value": "music.httpdns.c.163.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 43,
+        "kind": "domain",
+        "value": "httpdns.push.oppomobile.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 44,
+        "kind": "domain",
+        "value": "httpdns.ocloud.oppomobile.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 47,
+        "kind": "domain",
+        "value": "dns.weixin.qq.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 48,
+        "kind": "domain",
+        "value": "dns.weixin.qq.com.cn"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 49,
+        "kind": "domain",
+        "value": "httpdns.kg.qq.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 52,
+        "kind": "domain",
+        "value": "httpdns.ocloud.heytapmobi.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 53,
+        "kind": "domain",
+        "value": "httpdns.push.heytapmobi.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 55,
+        "kind": "domain",
+        "value": "apidns.kwd.inkuai.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 56,
+        "kind": "domain",
+        "value": "dns.jd.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 57,
+        "kind": "domain",
+        "value": "dns.weibo.cn"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 58,
+        "kind": "domain",
+        "value": "doh.ptqy.gitv.tv"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 59,
+        "kind": "domain",
+        "value": "dotserver.douyucdn.cn"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 60,
+        "kind": "domain",
+        "value": "httpdns.bilivideo.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 61,
+        "kind": "domain",
+        "value": "httpdns.browser.miui.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 62,
+        "kind": "domain",
+        "value": "httpdns.cctv.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 63,
+        "kind": "domain",
+        "value": "httpdns.danuoyi.tbcache.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 64,
+        "kind": "domain",
+        "value": "httpdns.gslb.yy.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 65,
+        "kind": "domain",
+        "value": "httpdns.kwd.inkuai.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 66,
+        "kind": "domain",
+        "value": "httpdns.pro"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 67,
+        "kind": "domain",
+        "value": "httpdns.volcengineapi.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 68,
+        "kind": "domain",
+        "value": "httpdns.yunxindns.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 69,
+        "kind": "domain",
+        "value": "httpdns.zhihu.com"
+      },
+      {
+        "source": "category-httpdns-cn",
+        "line": 70,
+        "kind": "domain",
+        "value": "httpdns.zybang.com"
+      },
+      {
+        "source": "category-ru",
+        "line": 149,
+        "kind": "domain",
+        "value": "adriver.ru"
+      },
+      {
+        "source": "category-ru",
+        "line": 150,
+        "kind": "domain",
+        "value": "flocktory.com"
+      },
+      {
+        "source": "category-ru",
+        "line": 151,
+        "kind": "domain",
+        "value": "roistat.com"
+      },
+      {
+        "source": "category-ru",
+        "line": 152,
+        "kind": "domain",
+        "value": "targetads.io"
+      },
+      {
+        "source": "category-ru",
+        "line": 153,
+        "kind": "domain",
+        "value": "terratraf.com"
+      },
+      {
+        "source": "category-ru",
+        "line": 154,
+        "kind": "domain",
+        "value": "terratraf.io"
+      },
+      {
+        "source": "cctv",
+        "line": 51,
+        "kind": "domain",
+        "value": "ad.cctv.com"
+      },
+      {
+        "source": "clearbit",
+        "line": 1,
+        "kind": "domain",
+        "value": "clearbit.com"
+      },
+      {
+        "source": "clearbit",
+        "line": 2,
+        "kind": "domain",
+        "value": "clearbitjs.com"
+      },
+      {
+        "source": "clearbit",
+        "line": 3,
+        "kind": "domain",
+        "value": "clearbitscripts.com"
+      },
+      {
+        "source": "disney",
+        "line": 154,
+        "kind": "full",
+        "value": "disney.my.sentry.io"
+      },
+      {
+        "source": "dmm",
+        "line": 11,
+        "kind": "domain",
+        "value": "ad.games.dmm.com"
+      },
+      {
+        "source": "dmm",
+        "line": 12,
+        "kind": "domain",
+        "value": "bluekai.com"
+      },
+      {
+        "source": "dmm",
+        "line": 13,
+        "kind": "domain",
+        "value": "fout.jp"
+      },
+      {
+        "source": "dmm",
+        "line": 14,
+        "kind": "domain",
+        "value": "gmossp-sp.jp"
+      },
+      {
+        "source": "dmm",
+        "line": 15,
+        "kind": "domain",
+        "value": "i-mobile.co.jp"
+      },
+      {
+        "source": "dmm",
+        "line": 16,
+        "kind": "domain",
+        "value": "im-apps.net"
+      },
+      {
+        "source": "dmm",
+        "line": 17,
+        "kind": "domain",
+        "value": "impact-ad.jp"
+      },
+      {
+        "source": "dmm",
+        "line": 18,
+        "kind": "domain",
+        "value": "ladsp.com"
+      },
+      {
+        "source": "dmm",
+        "line": 19,
+        "kind": "domain",
+        "value": "microad.co.jp"
+      },
+      {
+        "source": "dmm",
+        "line": 20,
+        "kind": "domain",
+        "value": "microad.jp"
+      },
+      {
+        "source": "dmm",
+        "line": 21,
+        "kind": "domain",
+        "value": "socdm.com"
+      },
+      {
+        "source": "duolingo",
+        "line": 5,
+        "kind": "domain",
+        "value": "ads-api.duolingo.com"
+      },
+      {
+        "source": "duolingo",
+        "line": 6,
+        "kind": "domain",
+        "value": "analytics.vpc.duolingo.com"
+      },
+      {
+        "source": "duolingo",
+        "line": 7,
+        "kind": "domain",
+        "value": "metrics.duolingo.com"
+      },
+      {
+        "source": "dzen",
+        "line": 4,
+        "kind": "domain",
+        "value": "log.dzen.ru"
+      },
+      {
+        "source": "dzen",
+        "line": 5,
+        "kind": "domain",
+        "value": "ms.dzen.ru"
+      },
+      {
+        "source": "eleme",
+        "line": 12,
+        "kind": "domain",
+        "value": "adashx.ut.ele.me"
+      },
+      {
+        "source": "eleme",
+        "line": 13,
+        "kind": "domain",
+        "value": "h-adashx.ut.ele.me"
+      },
+      {
+        "source": "eleme",
+        "line": 14,
+        "kind": "domain",
+        "value": "v6-adashx.ut.ele.me"
+      },
+      {
+        "source": "facebook",
+        "line": 400,
+        "kind": "domain",
+        "value": "analytics.facebook.com"
+      },
+      {
+        "source": "facebook",
+        "line": 401,
+        "kind": "domain",
+        "value": "facebookads.com"
+      },
+      {
+        "source": "facebook",
+        "line": 402,
+        "kind": "domain",
+        "value": "pixel.facebook.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 36,
+        "kind": "full",
+        "value": "ads3-normal-hl.zijieapi.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 37,
+        "kind": "full",
+        "value": "ads3-normal.zijieapi.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 38,
+        "kind": "full",
+        "value": "ads5-normal-hl.zijieapi.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 39,
+        "kind": "full",
+        "value": "ads5-normal.zijieapi.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 40,
+        "kind": "full",
+        "value": "log3-applog-hl.fqnovel.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 41,
+        "kind": "full",
+        "value": "log3-applog.fqnovel.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 42,
+        "kind": "full",
+        "value": "log5-applog-hl.fqnovel.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 43,
+        "kind": "full",
+        "value": "log5-applog.fqnovel.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 44,
+        "kind": "full",
+        "value": "p3-ad-sign.byteimg.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 45,
+        "kind": "full",
+        "value": "p6-ad-sign.byteimg.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 46,
+        "kind": "full",
+        "value": "p9-ad-sign.byteimg.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 47,
+        "kind": "full",
+        "value": "rtlog3-applog-hl.fqnovel.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 48,
+        "kind": "full",
+        "value": "rtlog3-applog.fqnovel.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 49,
+        "kind": "full",
+        "value": "rtlog5-applog-hl.fqnovel.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 50,
+        "kind": "full",
+        "value": "rtlog5-applog.fqnovel.com"
+      },
+      {
+        "source": "gamersky",
+        "line": 3,
+        "kind": "domain",
+        "value": "click.gamersky.com"
+      },
+      {
+        "source": "gamersky",
+        "line": 4,
+        "kind": "domain",
+        "value": "ja.gamersky.com"
+      },
+      {
+        "source": "gamersky",
+        "line": 5,
+        "kind": "domain",
+        "value": "ja1.gamersky.com"
+      },
+      {
+        "source": "gamersky",
+        "line": 6,
+        "kind": "domain",
+        "value": "ja2.gamersky.com"
+      },
+      {
+        "source": "gamersky",
+        "line": 7,
+        "kind": "domain",
+        "value": "wmbd.gamersky.com"
+      },
+      {
+        "source": "gog",
+        "line": 12,
+        "kind": "domain",
+        "value": "insights-collector.gog.com"
+      },
+      {
+        "source": "google",
+        "line": 538,
+        "kind": "domain",
+        "value": "2mdn-cn.net"
+      },
+      {
+        "source": "google",
+        "line": 539,
+        "kind": "domain",
+        "value": "2mdn.net"
+      },
+      {
+        "source": "google",
+        "line": 540,
+        "kind": "domain",
+        "value": "admob-cn.com"
+      },
+      {
+        "source": "google",
+        "line": 541,
+        "kind": "domain",
+        "value": "admob.com"
+      },
+      {
+        "source": "google",
+        "line": 542,
+        "kind": "domain",
+        "value": "adsense.com"
+      },
+      {
+        "source": "google",
+        "line": 543,
+        "kind": "domain",
+        "value": "adsensecustomsearchads.com"
+      },
+      {
+        "source": "google",
+        "line": 544,
+        "kind": "domain",
+        "value": "adsenseformobileapps.com"
+      },
+      {
+        "source": "google",
+        "line": 545,
+        "kind": "domain",
+        "value": "adservice.google.com"
+      },
+      {
+        "source": "google",
+        "line": 546,
+        "kind": "domain",
+        "value": "adtrafficquality.google"
+      },
+      {
+        "source": "google",
+        "line": 547,
+        "kind": "domain",
+        "value": "advertisercommunity.com"
+      },
+      {
+        "source": "google",
+        "line": 548,
+        "kind": "domain",
+        "value": "advertiserscommunity.com"
+      },
+      {
+        "source": "google",
+        "line": 549,
+        "kind": "domain",
+        "value": "adwords-community.com"
+      },
+      {
+        "source": "google",
+        "line": 550,
+        "kind": "domain",
+        "value": "adwords.com"
+      },
+      {
+        "source": "google",
+        "line": 551,
+        "kind": "domain",
+        "value": "adwordsexpress.com"
+      },
+      {
+        "source": "google",
+        "line": 552,
+        "kind": "domain",
+        "value": "analytics-alv.google.com"
+      },
+      {
+        "source": "google",
+        "line": 553,
+        "kind": "domain",
+        "value": "app-ads-services.com"
+      },
+      {
+        "source": "google",
+        "line": 554,
+        "kind": "domain",
+        "value": "app-analytics-services.com"
+      },
+      {
+        "source": "google",
+        "line": 555,
+        "kind": "domain",
+        "value": "app-analytics-services-att.com"
+      },
+      {
+        "source": "google",
+        "line": 556,
+        "kind": "domain",
+        "value": "app-measurement-cn.com"
+      },
+      {
+        "source": "google",
+        "line": 557,
+        "kind": "domain",
+        "value": "app-measurement.com"
+      },
+      {
+        "source": "google",
+        "line": 558,
+        "kind": "domain",
+        "value": "doubleclick-cn.net"
+      },
+      {
+        "source": "google",
+        "line": 559,
+        "kind": "domain",
+        "value": "doubleclick.cn"
+      },
+      {
+        "source": "google",
+        "line": 560,
+        "kind": "domain",
+        "value": "doubleclick.com"
+      },
+      {
+        "source": "google",
+        "line": 561,
+        "kind": "domain",
+        "value": "doubleclick.net"
+      },
+      {
+        "source": "google",
+        "line": 562,
+        "kind": "domain",
+        "value": "fcmatch.google.com"
+      },
+      {
+        "source": "google",
+        "line": 563,
+        "kind": "domain",
+        "value": "google-analytics-cn.com"
+      },
+      {
+        "source": "google",
+        "line": 564,
+        "kind": "domain",
+        "value": "google-analytics.com"
+      },
+      {
+        "source": "google",
+        "line": 565,
+        "kind": "domain",
+        "value": "googleadapis.com"
+      },
+      {
+        "source": "google",
+        "line": 566,
+        "kind": "domain",
+        "value": "googleadapis.l.google.com"
+      },
+      {
+        "source": "google",
+        "line": 567,
+        "kind": "domain",
+        "value": "googleads-cn.com"
+      },
+      {
+        "source": "google",
+        "line": 568,
+        "kind": "domain",
+        "value": "googleads.com"
+      },
+      {
+        "source": "google",
+        "line": 569,
+        "kind": "domain",
+        "value": "googleadservices-cn.com"
+      },
+      {
+        "source": "google",
+        "line": 570,
+        "kind": "domain",
+        "value": "googleadservices.com"
+      },
+      {
+        "source": "google",
+        "line": 571,
+        "kind": "domain",
+        "value": "googleadsserving.cn"
+      },
+      {
+        "source": "google",
+        "line": 572,
+        "kind": "domain",
+        "value": "googleanalytics.com"
+      },
+      {
+        "source": "google",
+        "line": 573,
+        "kind": "domain",
+        "value": "googleoptimize-cn.com"
+      },
+      {
+        "source": "google",
+        "line": 574,
+        "kind": "domain",
+        "value": "googleoptimize.com"
+      },
+      {
+        "source": "google",
+        "line": 575,
+        "kind": "domain",
+        "value": "googlesyndication-cn.com"
+      },
+      {
+        "source": "google",
+        "line": 576,
+        "kind": "domain",
+        "value": "googlesyndication.com"
+      },
+      {
+        "source": "google",
+        "line": 577,
+        "kind": "domain",
+        "value": "googletagmanager-cn.com"
+      },
+      {
+        "source": "google",
+        "line": 578,
+        "kind": "domain",
+        "value": "googletagmanager.com"
+      },
+      {
+        "source": "google",
+        "line": 579,
+        "kind": "domain",
+        "value": "googletagservices-cn.com"
+      },
+      {
+        "source": "google",
+        "line": 580,
+        "kind": "domain",
+        "value": "googletagservices.com"
+      },
+      {
+        "source": "google",
+        "line": 581,
+        "kind": "domain",
+        "value": "googletraveladservices-cn.com"
+      },
+      {
+        "source": "google",
+        "line": 582,
+        "kind": "domain",
+        "value": "googletraveladservices.com"
+      },
+      {
+        "source": "google",
+        "line": 583,
+        "kind": "domain",
+        "value": "googlevads-cn.com"
+      },
+      {
+        "source": "google",
+        "line": 584,
+        "kind": "domain",
+        "value": "mail-ads.google.com"
+      },
+      {
+        "source": "google",
+        "line": 585,
+        "kind": "domain",
+        "value": "mobileads.google.com"
+      },
+      {
+        "source": "google",
+        "line": 586,
+        "kind": "domain",
+        "value": "marketingplatform.google.com"
+      },
+      {
+        "source": "google",
+        "line": 587,
+        "kind": "domain",
+        "value": "pagead.l.google.com"
+      },
+      {
+        "source": "google",
+        "line": 588,
+        "kind": "domain",
+        "value": "partnerad.l.google.com"
+      },
+      {
+        "source": "google",
+        "line": 589,
+        "kind": "domain",
+        "value": "urchin.com"
+      },
+      {
+        "source": "google",
+        "line": 590,
+        "kind": "full",
+        "value": "analytics.google.com"
+      },
+      {
+        "source": "hetzner",
+        "line": 17,
+        "kind": "full",
+        "value": "sentry.hetzner.company"
+      },
+      {
+        "source": "hoyoverse",
+        "line": 26,
+        "kind": "domain",
+        "value": "log-upload-os.hoyoverse.com"
+      },
+      {
+        "source": "huawei",
+        "line": 37,
+        "kind": "domain",
+        "value": "dt.dbankcloud.ru"
+      },
+      {
+        "source": "hunantv",
+        "line": 11,
+        "kind": "domain",
+        "value": "click.hunantv.com"
+      },
+      {
+        "source": "hunantv",
+        "line": 12,
+        "kind": "domain",
+        "value": "da.hunantv.com"
+      },
+      {
+        "source": "hunantv",
+        "line": 13,
+        "kind": "domain",
+        "value": "da.mgtv.com"
+      },
+      {
+        "source": "hunantv",
+        "line": 14,
+        "kind": "domain",
+        "value": "log.hunantv.com"
+      },
+      {
+        "source": "hunantv",
+        "line": 15,
+        "kind": "domain",
+        "value": "log.v2.hunantv.com"
+      },
+      {
+        "source": "hunantv",
+        "line": 16,
+        "kind": "domain",
+        "value": "res.hunantv.com"
+      },
+      {
+        "source": "instagram",
+        "line": 75,
+        "kind": "domain",
+        "value": "graph.instagram.com"
+      },
+      {
+        "source": "instagram",
+        "line": 76,
+        "kind": "domain",
+        "value": "graph-fallback.instagram.com"
+      },
+      {
+        "source": "iqiyi",
+        "line": 15,
+        "kind": "domain",
+        "value": "ad.m.iqiyi.com"
+      },
+      {
+        "source": "iqiyi",
+        "line": 16,
+        "kind": "domain",
+        "value": "afp.iqiyi.com"
+      },
+      {
+        "source": "iqiyi",
+        "line": 17,
+        "kind": "domain",
+        "value": "c.uaa.iqiyi.com"
+      },
+      {
+        "source": "iqiyi",
+        "line": 18,
+        "kind": "domain",
+        "value": "cloudpush.iqiyi.com"
+      },
+      {
+        "source": "iqiyi",
+        "line": 19,
+        "kind": "domain",
+        "value": "cupid.iqiyi.com"
+      },
+      {
+        "source": "iqiyi",
+        "line": 20,
+        "kind": "domain",
+        "value": "ifacelog.iqiyi.com"
+      },
+      {
+        "source": "iqiyi",
+        "line": 21,
+        "kind": "domain",
+        "value": "mbdlog.iqiyi.com"
+      },
+      {
+        "source": "iqiyi",
+        "line": 22,
+        "kind": "domain",
+        "value": "msg.video.qiyi.com"
+      },
+      {
+        "source": "iqiyi",
+        "line": 23,
+        "kind": "domain",
+        "value": "msg2.video.qiyi.com"
+      },
+      {
+        "source": "iqiyi",
+        "line": 24,
+        "kind": "domain",
+        "value": "policy.video.iqiyi.com"
+      },
+      {
+        "source": "jd",
+        "line": 254,
+        "kind": "domain",
+        "value": "ads-union.jd.com"
+      },
+      {
+        "source": "jd",
+        "line": 255,
+        "kind": "domain",
+        "value": "ads.union.jd.com"
+      },
+      {
+        "source": "jd",
+        "line": 256,
+        "kind": "domain",
+        "value": "c-nfa.jd.com"
+      },
+      {
+        "source": "jd",
+        "line": 257,
+        "kind": "domain",
+        "value": "cps.360buy.com"
+      },
+      {
+        "source": "jd",
+        "line": 258,
+        "kind": "domain",
+        "value": "gia.jd.com"
+      },
+      {
+        "source": "jd",
+        "line": 259,
+        "kind": "domain",
+        "value": "img-x.jd.com"
+      },
+      {
+        "source": "jd",
+        "line": 260,
+        "kind": "domain",
+        "value": "jzt.jd.com"
+      },
+      {
+        "source": "jd",
+        "line": 261,
+        "kind": "domain",
+        "value": "stat.m.jd.com"
+      },
+      {
+        "source": "kontur",
+        "line": 7,
+        "kind": "full",
+        "value": "metrika.kontur.ru"
+      },
+      {
+        "source": "kontur",
+        "line": 8,
+        "kind": "full",
+        "value": "sentry.kontur.host"
+      },
+      {
+        "source": "kuaishou",
+        "line": 30,
+        "kind": "domain",
+        "value": "adbkwai.com"
+      },
+      {
+        "source": "kuaishou",
+        "line": 31,
+        "kind": "domain",
+        "value": "adkwai.com"
+      },
+      {
+        "source": "kuaishou",
+        "line": 32,
+        "kind": "domain",
+        "value": "adukwai.com"
+      },
+      {
+        "source": "kuaishou",
+        "line": 33,
+        "kind": "domain",
+        "value": "e.kuaishou.cn"
+      },
+      {
+        "source": "kuaishou",
+        "line": 34,
+        "kind": "domain",
+        "value": "e.kuaishou.com"
+      },
+      {
+        "source": "kuaishou",
+        "line": 35,
+        "kind": "full",
+        "value": "log-sdk.gifshow.com"
+      },
+      {
+        "source": "kuaishou",
+        "line": 36,
+        "kind": "full",
+        "value": "wlog.kuaishou.com"
+      },
+      {
+        "source": "kugou",
+        "line": 19,
+        "kind": "domain",
+        "value": "ads.service.kugou.com"
+      },
+      {
+        "source": "kugou",
+        "line": 20,
+        "kind": "domain",
+        "value": "adserviceretry.kglink.cn"
+      },
+      {
+        "source": "kugou",
+        "line": 21,
+        "kind": "domain",
+        "value": "adserviceretry.kugou.com"
+      },
+      {
+        "source": "kurogames",
+        "line": 6,
+        "kind": "domain",
+        "value": "kurogames-ads.com"
+      },
+      {
+        "source": "le",
+        "line": 12,
+        "kind": "domain",
+        "value": "apple.www.letv.com"
+      },
+      {
+        "source": "le",
+        "line": 13,
+        "kind": "domain",
+        "value": "ark.letv.com"
+      },
+      {
+        "source": "le",
+        "line": 14,
+        "kind": "domain",
+        "value": "dc.letv.com"
+      },
+      {
+        "source": "le",
+        "line": 15,
+        "kind": "domain",
+        "value": "g3.letv.com"
+      },
+      {
+        "source": "mailru-group",
+        "line": 51,
+        "kind": "domain",
+        "value": "ad.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 52,
+        "kind": "domain",
+        "value": "ads.viqeo.tv"
+      },
+      {
+        "source": "mailru-group",
+        "line": 53,
+        "kind": "domain",
+        "value": "adsadvisor.io"
+      },
+      {
+        "source": "mailru-group",
+        "line": 54,
+        "kind": "domain",
+        "value": "alt-ad.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 55,
+        "kind": "domain",
+        "value": "apptracer.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 56,
+        "kind": "domain",
+        "value": "cxhub.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 57,
+        "kind": "domain",
+        "value": "metrics.viqeo.tv"
+      },
+      {
+        "source": "mailru-group",
+        "line": 58,
+        "kind": "domain",
+        "value": "myadx.net"
+      },
+      {
+        "source": "mailru-group",
+        "line": 60,
+        "kind": "domain",
+        "value": "r.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 61,
+        "kind": "domain",
+        "value": "radar.imgsmail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 62,
+        "kind": "domain",
+        "value": "relap.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 63,
+        "kind": "domain",
+        "value": "target.my.com"
+      },
+      {
+        "source": "mailru-group",
+        "line": 64,
+        "kind": "domain",
+        "value": "top-fwz1.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 65,
+        "kind": "domain",
+        "value": "trace-flow.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 66,
+        "kind": "domain",
+        "value": "tracker-api.my.com"
+      },
+      {
+        "source": "mailru-group",
+        "line": 67,
+        "kind": "domain",
+        "value": "tracker.my.com"
+      },
+      {
+        "source": "mailru-group",
+        "line": 68,
+        "kind": "full",
+        "value": "1l-hit.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 69,
+        "kind": "full",
+        "value": "1l-hit.vkplay.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 70,
+        "kind": "full",
+        "value": "ad4.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 71,
+        "kind": "full",
+        "value": "ads-integration.rustore.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 72,
+        "kind": "full",
+        "value": "ads.dahlmessenger.com"
+      },
+      {
+        "source": "mailru-group",
+        "line": 73,
+        "kind": "full",
+        "value": "ads.icq.com"
+      },
+      {
+        "source": "mailru-group",
+        "line": 74,
+        "kind": "full",
+        "value": "ads.rustore.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 75,
+        "kind": "full",
+        "value": "adsapp.dahlmessenger.com"
+      },
+      {
+        "source": "mailru-group",
+        "line": 76,
+        "kind": "full",
+        "value": "adsapp.telega.info"
+      },
+      {
+        "source": "mailru-group",
+        "line": 77,
+        "kind": "full",
+        "value": "adsapp.stage.telega.info"
+      },
+      {
+        "source": "mailru-group",
+        "line": 78,
+        "kind": "full",
+        "value": "adv.rustore.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 79,
+        "kind": "full",
+        "value": "alt-r.my.com"
+      },
+      {
+        "source": "mailru-group",
+        "line": 80,
+        "kind": "full",
+        "value": "an.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 81,
+        "kind": "full",
+        "value": "b2.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 82,
+        "kind": "full",
+        "value": "bs.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 83,
+        "kind": "full",
+        "value": "click.rustore.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 84,
+        "kind": "full",
+        "value": "pixel.rustore.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 85,
+        "kind": "full",
+        "value": "r0.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 86,
+        "kind": "full",
+        "value": "r0.mradx.net"
+      },
+      {
+        "source": "mailru-group",
+        "line": 87,
+        "kind": "full",
+        "value": "r1.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 88,
+        "kind": "full",
+        "value": "reklama.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 89,
+        "kind": "full",
+        "value": "rs.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 90,
+        "kind": "full",
+        "value": "sentry-ng.g.smailru.net"
+      },
+      {
+        "source": "mailru-group",
+        "line": 91,
+        "kind": "full",
+        "value": "srch-telemeter10.g.smailru.net"
+      },
+      {
+        "source": "mailru-group",
+        "line": 92,
+        "kind": "full",
+        "value": "sentry.dev-my.com"
+      },
+      {
+        "source": "mailru-group",
+        "line": 93,
+        "kind": "full",
+        "value": "sentry.dev-my.games"
+      },
+      {
+        "source": "mailru-group",
+        "line": 94,
+        "kind": "full",
+        "value": "sentry.rustore.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 95,
+        "kind": "full",
+        "value": "sentry.viqeo.tv"
+      },
+      {
+        "source": "mailru-group",
+        "line": 96,
+        "kind": "full",
+        "value": "stacks.vk-portal.net"
+      },
+      {
+        "source": "mailru-group",
+        "line": 97,
+        "kind": "full",
+        "value": "stats.dahlmessenger.com"
+      },
+      {
+        "source": "mailru-group",
+        "line": 98,
+        "kind": "full",
+        "value": "stats.dev.telega.info"
+      },
+      {
+        "source": "mailru-group",
+        "line": 99,
+        "kind": "full",
+        "value": "stats.rustore.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 100,
+        "kind": "full",
+        "value": "stats.telega.info"
+      },
+      {
+        "source": "mailru-group",
+        "line": 101,
+        "kind": "full",
+        "value": "t.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 102,
+        "kind": "full",
+        "value": "top-staging.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 103,
+        "kind": "full",
+        "value": "whiteline.mail.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 104,
+        "kind": "full",
+        "value": "xray.mail.ru"
+      },
+      {
+        "source": "microsoft",
+        "line": 320,
+        "kind": "domain",
+        "value": "clarity.ms"
+      },
+      {
+        "source": "microsoft",
+        "line": 321,
+        "kind": "domain",
+        "value": "microsoftads.com"
+      },
+      {
+        "source": "microsoft",
+        "line": 322,
+        "kind": "domain",
+        "value": "msads.net"
+      },
+      {
+        "source": "microsoft",
+        "line": 323,
+        "kind": "domain",
+        "value": "nelreports.net"
+      },
+      {
+        "source": "mihoyo-cn",
+        "line": 34,
+        "kind": "domain",
+        "value": "log-upload.mihoyo.com"
+      },
+      {
+        "source": "mindbox",
+        "line": 15,
+        "kind": "domain",
+        "value": "e.mindbox.ru"
+      },
+      {
+        "source": "mindbox",
+        "line": 16,
+        "kind": "domain",
+        "value": "g.mindbox.ru"
+      },
+      {
+        "source": "mindbox",
+        "line": 17,
+        "kind": "domain",
+        "value": "s.mindbox.ru"
+      },
+      {
+        "source": "mindbox",
+        "line": 18,
+        "kind": "full",
+        "value": "api-js.mindbox.ru"
+      },
+      {
+        "source": "mindbox",
+        "line": 19,
+        "kind": "full",
+        "value": "api-ru.mindbox.cloud"
+      },
+      {
+        "source": "mindbox",
+        "line": 20,
+        "kind": "full",
+        "value": "api-staging.mindbox.ru"
+      },
+      {
+        "source": "mindbox",
+        "line": 21,
+        "kind": "full",
+        "value": "api.mindbox.cloud"
+      },
+      {
+        "source": "mindbox",
+        "line": 22,
+        "kind": "full",
+        "value": "api.mindbox.ru"
+      },
+      {
+        "source": "mindbox",
+        "line": 23,
+        "kind": "full",
+        "value": "sentry.mindbox.ru"
+      },
+      {
+        "source": "mindbox",
+        "line": 24,
+        "kind": "full",
+        "value": "sentry.popmechanic.ru"
+      },
+      {
+        "source": "moji",
+        "line": 10,
+        "kind": "domain",
+        "value": "ad.api.moji.com"
+      },
+      {
+        "source": "mozilla",
+        "line": 65,
+        "kind": "full",
+        "value": "ads-img.mozilla.org"
+      },
+      {
+        "source": "mozilla",
+        "line": 66,
+        "kind": "full",
+        "value": "ads.mozilla.org"
+      },
+      {
+        "source": "msn",
+        "line": 22,
+        "kind": "domain",
+        "value": "browser.events.data.msn.cn"
+      },
+      {
+        "source": "msn",
+        "line": 23,
+        "kind": "domain",
+        "value": "browser.events.data.msn.com"
+      },
+      {
+        "source": "mts-ru",
+        "line": 10,
+        "kind": "domain",
+        "value": "a.mts.ru"
+      },
+      {
+        "source": "mts-ru",
+        "line": 11,
+        "kind": "domain",
+        "value": "obs.mts.ru"
+      },
+      {
+        "source": "netease",
+        "line": 38,
+        "kind": "domain",
+        "value": "youdaoads.com"
+      },
+      {
+        "source": "netease",
+        "line": 49,
+        "kind": "domain",
+        "value": "a.youdao.com"
+      },
+      {
+        "source": "netease",
+        "line": 50,
+        "kind": "domain",
+        "value": "admusicpic.music.126.net"
+      },
+      {
+        "source": "netease",
+        "line": 51,
+        "kind": "domain",
+        "value": "ads.music.126.net"
+      },
+      {
+        "source": "netease",
+        "line": 52,
+        "kind": "domain",
+        "value": "analytics.163.com"
+      },
+      {
+        "source": "netease",
+        "line": 53,
+        "kind": "domain",
+        "value": "crash.163.com"
+      },
+      {
+        "source": "netease",
+        "line": 54,
+        "kind": "domain",
+        "value": "crashlytics.163.com"
+      },
+      {
+        "source": "netease",
+        "line": 55,
+        "kind": "domain",
+        "value": "g.163.com"
+      },
+      {
+        "source": "netease",
+        "line": 56,
+        "kind": "domain",
+        "value": "iadmat.nosdn.127.net"
+      },
+      {
+        "source": "netease",
+        "line": 57,
+        "kind": "domain",
+        "value": "iadmatapk.nosdn.127.net"
+      },
+      {
+        "source": "netease",
+        "line": 58,
+        "kind": "domain",
+        "value": "iadmusicmat.music.126.net"
+      },
+      {
+        "source": "netease",
+        "line": 59,
+        "kind": "domain",
+        "value": "iadmusicmatvideo.music.126.net"
+      },
+      {
+        "source": "netease",
+        "line": 60,
+        "kind": "domain",
+        "value": "sentry.music.163.com"
+      },
+      {
+        "source": "nicegram",
+        "line": 4,
+        "kind": "domain",
+        "value": "adsgram.ai"
+      },
+      {
+        "source": "ogury",
+        "line": 1,
+        "kind": "domain",
+        "value": "ogury.co"
+      },
+      {
+        "source": "ogury",
+        "line": 2,
+        "kind": "domain",
+        "value": "ogury.com"
+      },
+      {
+        "source": "ogury",
+        "line": 3,
+        "kind": "domain",
+        "value": "presage.io"
+      },
+      {
+        "source": "ookla-speedtest",
+        "line": 26,
+        "kind": "regexp",
+        "value": "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
+      },
+      {
+        "source": "openai",
+        "line": 26,
+        "kind": "full",
+        "value": "browser-intake-datadoghq.com"
+      },
+      {
+        "source": "openai",
+        "line": 27,
+        "kind": "full",
+        "value": "o207216.ingest.sentry.io"
+      },
+      {
+        "source": "openai",
+        "line": 28,
+        "kind": "full",
+        "value": "o207216.ingest.us.sentry.io"
+      },
+      {
+        "source": "openai",
+        "line": 29,
+        "kind": "full",
+        "value": "o33249.ingest.sentry.io"
+      },
+      {
+        "source": "openai",
+        "line": 30,
+        "kind": "full",
+        "value": "o33249.ingest.us.sentry.io"
+      },
+      {
+        "source": "openai",
+        "line": 31,
+        "kind": "full",
+        "value": "openai.qualtrics.com"
+      },
+      {
+        "source": "openx",
+        "line": 1,
+        "kind": "domain",
+        "value": "openx.net"
+      },
+      {
+        "source": "openx",
+        "line": 2,
+        "kind": "domain",
+        "value": "openxadexchange.com"
+      },
+      {
+        "source": "openx",
+        "line": 3,
+        "kind": "domain",
+        "value": "openxcdn.net"
+      },
+      {
+        "source": "openx",
+        "line": 4,
+        "kind": "domain",
+        "value": "openxenterprise.com"
+      },
+      {
+        "source": "openx",
+        "line": 5,
+        "kind": "domain",
+        "value": "openxmarket.asia"
+      },
+      {
+        "source": "ozon",
+        "line": 50,
+        "kind": "full",
+        "value": "ad.ozone.ru"
+      },
+      {
+        "source": "ozon",
+        "line": 51,
+        "kind": "full",
+        "value": "adv.ozon.ru"
+      },
+      {
+        "source": "ozon",
+        "line": 52,
+        "kind": "full",
+        "value": "agency-adv.ozon.ru"
+      },
+      {
+        "source": "ozon",
+        "line": 53,
+        "kind": "full",
+        "value": "analytics-adv.ozon.ru"
+      },
+      {
+        "source": "ozon",
+        "line": 54,
+        "kind": "full",
+        "value": "beginners-adv.ozon.ru"
+      },
+      {
+        "source": "ozon",
+        "line": 55,
+        "kind": "full",
+        "value": "google-analytics-suite.ozon.ru"
+      },
+      {
+        "source": "ozon",
+        "line": 56,
+        "kind": "full",
+        "value": "loyalnost-adv.ozon.ru"
+      },
+      {
+        "source": "ozon",
+        "line": 57,
+        "kind": "full",
+        "value": "new-adv.ozon.ru"
+      },
+      {
+        "source": "ozon",
+        "line": 58,
+        "kind": "full",
+        "value": "prodvizhenie-adv.ozon.ru"
+      },
+      {
+        "source": "ozon",
+        "line": 59,
+        "kind": "full",
+        "value": "questions-adv.ozon.ru"
+      },
+      {
+        "source": "ozon",
+        "line": 60,
+        "kind": "full",
+        "value": "sentry.ozon.ru"
+      },
+      {
+        "source": "ozon",
+        "line": 61,
+        "kind": "full",
+        "value": "xapi.ozon.by"
+      },
+      {
+        "source": "ozon",
+        "line": 62,
+        "kind": "full",
+        "value": "xapi.ozon.com"
+      },
+      {
+        "source": "ozon",
+        "line": 63,
+        "kind": "full",
+        "value": "xapi.ozon.com.by"
+      },
+      {
+        "source": "ozon",
+        "line": 64,
+        "kind": "full",
+        "value": "xapi.ozon.com.kz"
+      },
+      {
+        "source": "ozon",
+        "line": 65,
+        "kind": "full",
+        "value": "xapi.ozon.kz"
+      },
+      {
+        "source": "ozon",
+        "line": 66,
+        "kind": "full",
+        "value": "xapi.ozon.ru"
+      },
+      {
+        "source": "ozon",
+        "line": 67,
+        "kind": "full",
+        "value": "xapi.ozonru.me"
+      },
+      {
+        "source": "picacg",
+        "line": 16,
+        "kind": "full",
+        "value": "ad-channel.diwodiwo.xyz"
+      },
+      {
+        "source": "picacg",
+        "line": 17,
+        "kind": "full",
+        "value": "ad-display.diwodiwo.xyz"
+      },
+      {
+        "source": "pikpak",
+        "line": 9,
+        "kind": "full",
+        "value": "o4504926511693824.ingest.sentry.io"
+      },
+      {
+        "source": "pixiv",
+        "line": 1,
+        "kind": "domain",
+        "value": "ads-pixiv.net"
+      },
+      {
+        "source": "qihoo360",
+        "line": 92,
+        "kind": "domain",
+        "value": "c.sayhi.360.cn"
+      },
+      {
+        "source": "qihoo360",
+        "line": 93,
+        "kind": "domain",
+        "value": "fenxi.360.cn"
+      },
+      {
+        "source": "qihoo360",
+        "line": 94,
+        "kind": "domain",
+        "value": "fenxi.com"
+      },
+      {
+        "source": "qihoo360",
+        "line": 95,
+        "kind": "domain",
+        "value": "lianmeng.360.cn"
+      },
+      {
+        "source": "qihoo360",
+        "line": 96,
+        "kind": "domain",
+        "value": "mediav.com"
+      },
+      {
+        "source": "qihoo360",
+        "line": 97,
+        "kind": "domain",
+        "value": "mvad.com"
+      },
+      {
+        "source": "qihoo360",
+        "line": 98,
+        "kind": "domain",
+        "value": "qhupdate.com"
+      },
+      {
+        "source": "qihoo360",
+        "line": 99,
+        "kind": "domain",
+        "value": "s.360.cn"
+      },
+      {
+        "source": "qihoo360",
+        "line": 100,
+        "kind": "domain",
+        "value": "s.so.360.cn"
+      },
+      {
+        "source": "qihoo360",
+        "line": 101,
+        "kind": "domain",
+        "value": "s.union.360.cn"
+      },
+      {
+        "source": "qingtingfm",
+        "line": 6,
+        "kind": "domain",
+        "value": "ad-cdn.qingting.fm"
+      },
+      {
+        "source": "qingtingfm",
+        "line": 7,
+        "kind": "domain",
+        "value": "ad-cdn.qtfm.cn"
+      },
+      {
+        "source": "qingtingfm",
+        "line": 8,
+        "kind": "domain",
+        "value": "ad.qingting.fm"
+      },
+      {
+        "source": "qingtingfm",
+        "line": 9,
+        "kind": "domain",
+        "value": "ad.qtfm.cn"
+      },
+      {
+        "source": "qingtingfm",
+        "line": 10,
+        "kind": "domain",
+        "value": "adlaunch.qingting.fm"
+      },
+      {
+        "source": "qingtingfm",
+        "line": 11,
+        "kind": "domain",
+        "value": "adlaunch.qtfm.cn"
+      },
+      {
+        "source": "rostelecom",
+        "line": 12,
+        "kind": "full",
+        "value": "sentry.iptv.rt.ru"
+      },
+      {
+        "source": "samsung",
+        "line": 14,
+        "kind": "domain",
+        "value": "samsungadhub.com"
+      },
+      {
+        "source": "samsung",
+        "line": 15,
+        "kind": "domain",
+        "value": "samsungads.com"
+      },
+      {
+        "source": "sber",
+        "line": 6,
+        "kind": "domain",
+        "value": "neon.click"
+      },
+      {
+        "source": "sber",
+        "line": 7,
+        "kind": "domain",
+        "value": "sbermarketing.ru"
+      },
+      {
+        "source": "sber",
+        "line": 8,
+        "kind": "full",
+        "value": "error-tracking.megamarket.tech"
+      },
+      {
+        "source": "sber",
+        "line": 9,
+        "kind": "full",
+        "value": "metrics.21-school.ru"
+      },
+      {
+        "source": "sber",
+        "line": 10,
+        "kind": "full",
+        "value": "sentry.sberauto.com"
+      },
+      {
+        "source": "sber",
+        "line": 11,
+        "kind": "full",
+        "value": "tracing-http.megamarket.tech"
+      },
+      {
+        "source": "sberbank",
+        "line": 21,
+        "kind": "domain",
+        "value": "ads.sber.ru"
+      },
+      {
+        "source": "sberbank",
+        "line": 22,
+        "kind": "domain",
+        "value": "clickstream.sberbank.ru"
+      },
+      {
+        "source": "sberbank",
+        "line": 23,
+        "kind": "full",
+        "value": "visor.sberbank.ru"
+      },
+      {
+        "source": "segment",
+        "line": 1,
+        "kind": "domain",
+        "value": "segment.com"
+      },
+      {
+        "source": "segment",
+        "line": 2,
+        "kind": "domain",
+        "value": "segment.io"
+      },
+      {
+        "source": "segment",
+        "line": 3,
+        "kind": "domain",
+        "value": "segmenthub.com"
+      },
+      {
+        "source": "segment",
+        "line": 4,
+        "kind": "domain",
+        "value": "segmentify.com"
+      },
+      {
+        "source": "sina",
+        "line": 40,
+        "kind": "domain",
+        "value": "ad.sina.com.cn"
+      },
+      {
+        "source": "sina",
+        "line": 41,
+        "kind": "domain",
+        "value": "ad.us.sinaimg.cn"
+      },
+      {
+        "source": "sina",
+        "line": 42,
+        "kind": "domain",
+        "value": "adbox.sina.com.cn"
+      },
+      {
+        "source": "sina",
+        "line": 43,
+        "kind": "domain",
+        "value": "adimg.mobile.sina.cn"
+      },
+      {
+        "source": "sina",
+        "line": 44,
+        "kind": "domain",
+        "value": "adimg.uve.weibo.com"
+      },
+      {
+        "source": "sina",
+        "line": 45,
+        "kind": "domain",
+        "value": "ads.sina.com"
+      },
+      {
+        "source": "sina",
+        "line": 46,
+        "kind": "domain",
+        "value": "alitui.weibo.com"
+      },
+      {
+        "source": "sina",
+        "line": 47,
+        "kind": "domain",
+        "value": "beacon.sina.com.cn"
+      },
+      {
+        "source": "sina",
+        "line": 48,
+        "kind": "domain",
+        "value": "biz.weibo.com"
+      },
+      {
+        "source": "sina",
+        "line": 49,
+        "kind": "domain",
+        "value": "click.uve.mobile.sina.cn"
+      },
+      {
+        "source": "sina",
+        "line": 50,
+        "kind": "domain",
+        "value": "click.uve.weibo.com"
+      },
+      {
+        "source": "sina",
+        "line": 51,
+        "kind": "domain",
+        "value": "log.mix.sina.com.cn"
+      },
+      {
+        "source": "sina",
+        "line": 52,
+        "kind": "domain",
+        "value": "log.sina.cn"
+      },
+      {
+        "source": "sina",
+        "line": 53,
+        "kind": "domain",
+        "value": "log2.sina.cn"
+      },
+      {
+        "source": "sina",
+        "line": 54,
+        "kind": "domain",
+        "value": "mixer.sina.cn"
+      },
+      {
+        "source": "sina",
+        "line": 55,
+        "kind": "domain",
+        "value": "p4p.sina.com.cn"
+      },
+      {
+        "source": "sina",
+        "line": 56,
+        "kind": "domain",
+        "value": "rs.sinajs.cn"
+      },
+      {
+        "source": "sina",
+        "line": 57,
+        "kind": "domain",
+        "value": "sa.sina.cn"
+      },
+      {
+        "source": "sina",
+        "line": 58,
+        "kind": "domain",
+        "value": "sbeacon.sina.com.cn"
+      },
+      {
+        "source": "sina",
+        "line": 59,
+        "kind": "domain",
+        "value": "sdkclick.mobile.sina.cn"
+      },
+      {
+        "source": "sina",
+        "line": 60,
+        "kind": "domain",
+        "value": "slog.sina.cn"
+      },
+      {
+        "source": "sina",
+        "line": 61,
+        "kind": "domain",
+        "value": "slog.sina.com.cn"
+      },
+      {
+        "source": "sina",
+        "line": 62,
+        "kind": "domain",
+        "value": "wapwbclick.mobile.sina.cn"
+      },
+      {
+        "source": "sina",
+        "line": 63,
+        "kind": "domain",
+        "value": "wbclick.mobile.sina.cn"
+      },
+      {
+        "source": "snap",
+        "line": 1,
+        "kind": "domain",
+        "value": "snapads.com"
+      },
+      {
+        "source": "sogou",
+        "line": 35,
+        "kind": "domain",
+        "value": "inte.sogou.com"
+      },
+      {
+        "source": "sogou",
+        "line": 36,
+        "kind": "domain",
+        "value": "inte.sogoucdn.com"
+      },
+      {
+        "source": "sogou",
+        "line": 37,
+        "kind": "domain",
+        "value": "lu.sogou.com"
+      },
+      {
+        "source": "sogou",
+        "line": 38,
+        "kind": "domain",
+        "value": "lu.sogoucdn.com"
+      },
+      {
+        "source": "sogou",
+        "line": 39,
+        "kind": "domain",
+        "value": "pb.i.sogou.com"
+      },
+      {
+        "source": "sogou",
+        "line": 40,
+        "kind": "domain",
+        "value": "theta.sogoucdn.com"
+      },
+      {
+        "source": "sogou",
+        "line": 41,
+        "kind": "domain",
+        "value": "uranus.sogou.com"
+      },
+      {
+        "source": "sogou",
+        "line": 42,
+        "kind": "domain",
+        "value": "wuliao.epro.sogou.com"
+      },
+      {
+        "source": "sohu",
+        "line": 20,
+        "kind": "domain",
+        "value": "adnet.sohu.com"
+      },
+      {
+        "source": "sohu",
+        "line": 21,
+        "kind": "domain",
+        "value": "ads.sohu.com"
+      },
+      {
+        "source": "sohu",
+        "line": 22,
+        "kind": "domain",
+        "value": "adv-sv-show.focus.cn"
+      },
+      {
+        "source": "sohu",
+        "line": 23,
+        "kind": "domain",
+        "value": "adv-sv-stat.focus.cn"
+      },
+      {
+        "source": "sohu",
+        "line": 24,
+        "kind": "domain",
+        "value": "assp.sohu.com"
+      },
+      {
+        "source": "sohu",
+        "line": 25,
+        "kind": "domain",
+        "value": "bdu.focus.cn"
+      },
+      {
+        "source": "sohu",
+        "line": 26,
+        "kind": "domain",
+        "value": "fpb.sohu.com"
+      },
+      {
+        "source": "sohu",
+        "line": 27,
+        "kind": "domain",
+        "value": "imp.go.sohu.com"
+      },
+      {
+        "source": "sohu",
+        "line": 28,
+        "kind": "domain",
+        "value": "m.aty.sohu.com"
+      },
+      {
+        "source": "sohu",
+        "line": 29,
+        "kind": "domain",
+        "value": "p.aty.sohu.com"
+      },
+      {
+        "source": "sohu",
+        "line": 30,
+        "kind": "domain",
+        "value": "pv.hd.sohu.com"
+      },
+      {
+        "source": "sohu",
+        "line": 31,
+        "kind": "domain",
+        "value": "pv.sohu.com"
+      },
+      {
+        "source": "sohu",
+        "line": 32,
+        "kind": "domain",
+        "value": "qpb.sohu.com"
+      },
+      {
+        "source": "sohu",
+        "line": 33,
+        "kind": "domain",
+        "value": "qpb1.sohu.com"
+      },
+      {
+        "source": "sohu",
+        "line": 34,
+        "kind": "domain",
+        "value": "reke.at.sohu.com"
+      },
+      {
+        "source": "sohu",
+        "line": 35,
+        "kind": "domain",
+        "value": "track.sohu.com"
+      },
+      {
+        "source": "spotify",
+        "line": 29,
+        "kind": "full",
+        "value": "adeventtracker.spotify.com"
+      },
+      {
+        "source": "spotify",
+        "line": 30,
+        "kind": "full",
+        "value": "adstudio-assets.scdn.co"
+      },
+      {
+        "source": "spotify",
+        "line": 31,
+        "kind": "full",
+        "value": "bloodhound.spotify.com"
+      },
+      {
+        "source": "supersonic",
+        "line": 1,
+        "kind": "domain",
+        "value": "ssacdn.com"
+      },
+      {
+        "source": "supersonic",
+        "line": 2,
+        "kind": "domain",
+        "value": "supersonic.com"
+      },
+      {
+        "source": "supersonic",
+        "line": 3,
+        "kind": "domain",
+        "value": "supersonicads.com"
+      },
+      {
+        "source": "supersonic",
+        "line": 5,
+        "kind": "domain",
+        "value": "supersonicads-a.akamaihd.net"
+      },
+      {
+        "source": "tcl",
+        "line": 16,
+        "kind": "domain",
+        "value": "ads-uo.api.leiniao.com"
+      },
+      {
+        "source": "tcl",
+        "line": 17,
+        "kind": "domain",
+        "value": "ads-ut.api.leiniao.com"
+      },
+      {
+        "source": "tcl",
+        "line": 18,
+        "kind": "domain",
+        "value": "ads.api.my7v.com"
+      },
+      {
+        "source": "tcl",
+        "line": 19,
+        "kind": "domain",
+        "value": "euads-o.api.leiniao.com"
+      },
+      {
+        "source": "tcl",
+        "line": 20,
+        "kind": "domain",
+        "value": "hwads-t.api.my7v.com"
+      },
+      {
+        "source": "tcl",
+        "line": 21,
+        "kind": "domain",
+        "value": "testads.api.my7v.com"
+      },
+      {
+        "source": "tcl",
+        "line": 23,
+        "kind": "domain",
+        "value": "ads-api-o.api.leiniao.com"
+      },
+      {
+        "source": "tcl",
+        "line": 24,
+        "kind": "domain",
+        "value": "ads-o.res.leiniao.com"
+      },
+      {
+        "source": "tcl",
+        "line": 25,
+        "kind": "domain",
+        "value": "ads-api-t.my7v.com"
+      },
+      {
+        "source": "tcl",
+        "line": 26,
+        "kind": "domain",
+        "value": "isms-o.api.my7v.com"
+      },
+      {
+        "source": "tencent",
+        "line": 40,
+        "kind": "domain",
+        "value": "tencentads.com"
+      },
+      {
+        "source": "tencent",
+        "line": 111,
+        "kind": "domain",
+        "value": "ad.browser.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 112,
+        "kind": "domain",
+        "value": "ad.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 113,
+        "kind": "domain",
+        "value": "ad.qun.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 114,
+        "kind": "domain",
+        "value": "ad.weixin.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 115,
+        "kind": "domain",
+        "value": "adfilter.imtt.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 116,
+        "kind": "domain",
+        "value": "adnet.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 117,
+        "kind": "domain",
+        "value": "adping.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 118,
+        "kind": "domain",
+        "value": "adpm.app.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 119,
+        "kind": "domain",
+        "value": "adsclick.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 120,
+        "kind": "domain",
+        "value": "adsfile.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 121,
+        "kind": "domain",
+        "value": "adshmmsg.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 122,
+        "kind": "domain",
+        "value": "adslvfile.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 123,
+        "kind": "domain",
+        "value": "adslvseed.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 124,
+        "kind": "domain",
+        "value": "adsmind.apdcdn.tc.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 125,
+        "kind": "domain",
+        "value": "adsqqclick.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 126,
+        "kind": "domain",
+        "value": "adstestview.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 127,
+        "kind": "domain",
+        "value": "adsview.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 128,
+        "kind": "domain",
+        "value": "adsview2.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 129,
+        "kind": "domain",
+        "value": "adv.app.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 130,
+        "kind": "domain",
+        "value": "adver.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 131,
+        "kind": "domain",
+        "value": "beacon.cdn.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 132,
+        "kind": "domain",
+        "value": "beacon.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 133,
+        "kind": "domain",
+        "value": "beaconcdn.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 134,
+        "kind": "domain",
+        "value": "btrace.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 135,
+        "kind": "domain",
+        "value": "bugly.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 136,
+        "kind": "domain",
+        "value": "e.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 137,
+        "kind": "domain",
+        "value": "gdt.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 138,
+        "kind": "domain",
+        "value": "gdtimg.com"
+      },
+      {
+        "source": "tencent",
+        "line": 139,
+        "kind": "domain",
+        "value": "hq-tracking.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 140,
+        "kind": "domain",
+        "value": "htrace.wetvinfo.com"
+      },
+      {
+        "source": "tencent",
+        "line": 141,
+        "kind": "domain",
+        "value": "isdspeed.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 142,
+        "kind": "domain",
+        "value": "log.tbs.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 143,
+        "kind": "domain",
+        "value": "mdt.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 144,
+        "kind": "domain",
+        "value": "monitor.uu.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 145,
+        "kind": "domain",
+        "value": "mpush.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 146,
+        "kind": "domain",
+        "value": "mtrace.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 147,
+        "kind": "domain",
+        "value": "pgdt.gtimg.cn"
+      },
+      {
+        "source": "tencent",
+        "line": 148,
+        "kind": "domain",
+        "value": "pingjs.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 149,
+        "kind": "domain",
+        "value": "pmir.3g.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 150,
+        "kind": "domain",
+        "value": "push.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 151,
+        "kind": "domain",
+        "value": "qqdata.ab.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 152,
+        "kind": "domain",
+        "value": "report.qqweb.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 153,
+        "kind": "domain",
+        "value": "rmonitor.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 154,
+        "kind": "domain",
+        "value": "sngmta.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 155,
+        "kind": "domain",
+        "value": "tajs.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 156,
+        "kind": "domain",
+        "value": "tcss.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 157,
+        "kind": "domain",
+        "value": "tpstelemetry.tencent.com"
+      },
+      {
+        "source": "tencent",
+        "line": 158,
+        "kind": "domain",
+        "value": "trace.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 159,
+        "kind": "domain",
+        "value": "ugdtimg.com"
+      },
+      {
+        "source": "tencent",
+        "line": 160,
+        "kind": "domain",
+        "value": "wit.qq.com"
+      },
+      {
+        "source": "tencent-dev",
+        "line": 17,
+        "kind": "domain",
+        "value": "badjs.weixinbridge.com"
+      },
+      {
+        "source": "tencent-tme",
+        "line": 24,
+        "kind": "domain",
+        "value": "ad.tencentmusic.com"
+      },
+      {
+        "source": "tencent-tme",
+        "line": 25,
+        "kind": "domain",
+        "value": "adstats.tencentmusic.com"
+      },
+      {
+        "source": "tencent-tme",
+        "line": 26,
+        "kind": "domain",
+        "value": "monitor.music.qq.com"
+      },
+      {
+        "source": "tencent-tme",
+        "line": 27,
+        "kind": "domain",
+        "value": "report.tencentmusic.com"
+      },
+      {
+        "source": "tencent-tme",
+        "line": 28,
+        "kind": "domain",
+        "value": "stat.y.qq.com"
+      },
+      {
+        "source": "tencent-tme",
+        "line": 29,
+        "kind": "domain",
+        "value": "tmead.y.qq.com"
+      },
+      {
+        "source": "tencent-tme",
+        "line": 30,
+        "kind": "domain",
+        "value": "tmeadcomm.y.qq.com"
+      },
+      {
+        "source": "tendcloud",
+        "line": 6,
+        "kind": "domain",
+        "value": "tdsdk.cpatrk.net"
+      },
+      {
+        "source": "tiktok",
+        "line": 43,
+        "kind": "domain",
+        "value": "analytics.tiktok.com"
+      },
+      {
+        "source": "twitter",
+        "line": 1,
+        "kind": "domain",
+        "value": "ads-twitter.com"
+      },
+      {
+        "source": "uc",
+        "line": 10,
+        "kind": "domain",
+        "value": "ads.uc.cn"
+      },
+      {
+        "source": "uc",
+        "line": 11,
+        "kind": "domain",
+        "value": "adslot.uc.cn"
+      },
+      {
+        "source": "umeng",
+        "line": 13,
+        "kind": "domain",
+        "value": "aaid.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 14,
+        "kind": "domain",
+        "value": "alog.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 15,
+        "kind": "domain",
+        "value": "alog.umengcloud.com"
+      },
+      {
+        "source": "umeng",
+        "line": 16,
+        "kind": "domain",
+        "value": "alogs.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 17,
+        "kind": "domain",
+        "value": "alogus.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 18,
+        "kind": "domain",
+        "value": "ar.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 19,
+        "kind": "domain",
+        "value": "aspect-upush.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 20,
+        "kind": "domain",
+        "value": "audid.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 21,
+        "kind": "domain",
+        "value": "ccs.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 22,
+        "kind": "domain",
+        "value": "cnlogs.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 23,
+        "kind": "domain",
+        "value": "cnlogs.umengcloud.com"
+      },
+      {
+        "source": "umeng",
+        "line": 24,
+        "kind": "domain",
+        "value": "log.umtrack.com"
+      },
+      {
+        "source": "umeng",
+        "line": 25,
+        "kind": "domain",
+        "value": "new-aaid.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 26,
+        "kind": "domain",
+        "value": "new-aaid.umeng.com.gds.alibabadns.com"
+      },
+      {
+        "source": "umeng",
+        "line": 27,
+        "kind": "domain",
+        "value": "oc.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 28,
+        "kind": "domain",
+        "value": "plbslog.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 29,
+        "kind": "domain",
+        "value": "resolve.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 30,
+        "kind": "domain",
+        "value": "ulogs.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 31,
+        "kind": "domain",
+        "value": "ulogs.umengcloud.com"
+      },
+      {
+        "source": "umeng",
+        "line": 32,
+        "kind": "domain",
+        "value": "utoken.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 33,
+        "kind": "domain",
+        "value": "w.cnzz.com"
+      },
+      {
+        "source": "umeng",
+        "line": 34,
+        "kind": "domain",
+        "value": "z.gds.cnzz.com"
+      },
+      {
+        "source": "unity",
+        "line": 7,
+        "kind": "domain",
+        "value": "analytics.cloud.unity3d.com"
+      },
+      {
+        "source": "unity",
+        "line": 8,
+        "kind": "domain",
+        "value": "config.uca.cloud.unity3d.com"
+      },
+      {
+        "source": "unity",
+        "line": 9,
+        "kind": "domain",
+        "value": "cdp.cloud.unity3d.com"
+      },
+      {
+        "source": "unity",
+        "line": 10,
+        "kind": "domain",
+        "value": "prd-lender.cdp.internal.unity3d.com"
+      },
+      {
+        "source": "unity",
+        "line": 11,
+        "kind": "domain",
+        "value": "iads.unity3d.com"
+      },
+      {
+        "source": "unity",
+        "line": 12,
+        "kind": "domain",
+        "value": "perf.cloud.unity3d.com"
+      },
+      {
+        "source": "unity",
+        "line": 13,
+        "kind": "domain",
+        "value": "perf-events.cloud.unity3d.com"
+      },
+      {
+        "source": "unity",
+        "line": 14,
+        "kind": "domain",
+        "value": "unityads.unity3d.com"
+      },
+      {
+        "source": "unitychina",
+        "line": 10,
+        "kind": "domain",
+        "value": "ads.unitychina.cn"
+      },
+      {
+        "source": "unitychina",
+        "line": 11,
+        "kind": "domain",
+        "value": "splash-ads.cdn.unity.cn"
+      },
+      {
+        "source": "unitychina",
+        "line": 12,
+        "kind": "domain",
+        "value": "splash-ads.unitychina.cn"
+      },
+      {
+        "source": "unitychina",
+        "line": 13,
+        "kind": "domain",
+        "value": "unityads.unity.cn"
+      },
+      {
+        "source": "unitychina",
+        "line": 14,
+        "kind": "domain",
+        "value": "unityads.unitychina.cn"
+      },
+      {
+        "source": "vk",
+        "line": 12,
+        "kind": "domain",
+        "value": "adv.vk.com"
+      },
+      {
+        "source": "vk",
+        "line": 13,
+        "kind": "domain",
+        "value": "analytics.vk.com"
+      },
+      {
+        "source": "vk",
+        "line": 14,
+        "kind": "domain",
+        "value": "ms.vk.com"
+      },
+      {
+        "source": "vk",
+        "line": 15,
+        "kind": "domain",
+        "value": "ms.vk.ru"
+      },
+      {
+        "source": "vk",
+        "line": 16,
+        "kind": "domain",
+        "value": "target.vk.ru"
+      },
+      {
+        "source": "vk",
+        "line": 17,
+        "kind": "domain",
+        "value": "vk-analytics.ru"
+      },
+      {
+        "source": "vk",
+        "line": 18,
+        "kind": "full",
+        "value": "adblogger.vk.com"
+      },
+      {
+        "source": "vk",
+        "line": 19,
+        "kind": "full",
+        "value": "adblogger.vk.ru"
+      },
+      {
+        "source": "vk",
+        "line": 20,
+        "kind": "full",
+        "value": "ads.vk.com"
+      },
+      {
+        "source": "vk",
+        "line": 21,
+        "kind": "full",
+        "value": "ads.vk.ru"
+      },
+      {
+        "source": "vk",
+        "line": 22,
+        "kind": "full",
+        "value": "adv.vk.ru"
+      },
+      {
+        "source": "vk",
+        "line": 23,
+        "kind": "full",
+        "value": "advk.vk.ru"
+      },
+      {
+        "source": "vk",
+        "line": 24,
+        "kind": "full",
+        "value": "analytics.vk.ru"
+      },
+      {
+        "source": "vk",
+        "line": 25,
+        "kind": "full",
+        "value": "stats.vk-portal.net"
+      },
+      {
+        "source": "vk",
+        "line": 26,
+        "kind": "full",
+        "value": "target.vk.com"
+      },
+      {
+        "source": "wildberries",
+        "line": 106,
+        "kind": "full",
+        "value": "ads-gate.wildberries.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 107,
+        "kind": "full",
+        "value": "ads-media.wildberries.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 108,
+        "kind": "full",
+        "value": "ads.wildberries.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 109,
+        "kind": "full",
+        "value": "advert-api.wb.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 110,
+        "kind": "full",
+        "value": "advert-api-sandbox.wb.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 111,
+        "kind": "full",
+        "value": "advert-media-api.wb.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 112,
+        "kind": "full",
+        "value": "advert-api.wildberries.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 113,
+        "kind": "full",
+        "value": "advert-api-sandbox.wildberries.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 114,
+        "kind": "full",
+        "value": "advert-media-api.wildberries.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 115,
+        "kind": "full",
+        "value": "analytics-stage.wildberries.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 116,
+        "kind": "full",
+        "value": "analytics.wildberries.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 117,
+        "kind": "full",
+        "value": "marketing-info.wildberries.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 118,
+        "kind": "full",
+        "value": "marketplace-sentry.wb.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 119,
+        "kind": "full",
+        "value": "sentry.wb.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 120,
+        "kind": "full",
+        "value": "web-analytics.wildberries.ru"
+      },
+      {
+        "source": "x5",
+        "line": 35,
+        "kind": "full",
+        "value": "ads.x5.ru"
+      },
+      {
+        "source": "x5",
+        "line": 36,
+        "kind": "full",
+        "value": "ads.x5media.ru"
+      },
+      {
+        "source": "x5",
+        "line": 37,
+        "kind": "full",
+        "value": "sentry.x5.ru"
+      },
+      {
+        "source": "xhamster",
+        "line": 23,
+        "kind": "domain",
+        "value": "collector.xhamster.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 65,
+        "kind": "domain",
+        "value": "a.market.xiaomi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 66,
+        "kind": "domain",
+        "value": "ad.intl.xiaomi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 67,
+        "kind": "domain",
+        "value": "ad.mi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 68,
+        "kind": "domain",
+        "value": "ad.xiaomi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 69,
+        "kind": "domain",
+        "value": "ad1.xiaomi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 70,
+        "kind": "domain",
+        "value": "admob.xiaomi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 71,
+        "kind": "domain",
+        "value": "adv.sec.intl.miui.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 72,
+        "kind": "domain",
+        "value": "adv.sec.miui.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 73,
+        "kind": "domain",
+        "value": "data.mistat.india.xiaomi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 74,
+        "kind": "domain",
+        "value": "data.mistat.intl.xiaomi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 75,
+        "kind": "domain",
+        "value": "data.mistat.rus.xiaomi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 76,
+        "kind": "domain",
+        "value": "data.mistat.xiaomi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 77,
+        "kind": "domain",
+        "value": "logupdate.avlyun.sec.miui.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 78,
+        "kind": "domain",
+        "value": "misc.in.duokanbox.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 79,
+        "kind": "domain",
+        "value": "sentry.d.mi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 80,
+        "kind": "domain",
+        "value": "sentry.d.xiaomi.net"
+      },
+      {
+        "source": "xiaomi",
+        "line": 81,
+        "kind": "domain",
+        "value": "stats.music.xiaomi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 82,
+        "kind": "domain",
+        "value": "tjqonline.cn"
+      },
+      {
+        "source": "xiaomi",
+        "line": 83,
+        "kind": "domain",
+        "value": "tracker.ai.xiaomi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 84,
+        "kind": "domain",
+        "value": "tracker.xiaomixiaoai.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 85,
+        "kind": "domain",
+        "value": "tracking.miui.com"
+      },
+      {
+        "source": "ximalaya",
+        "line": 5,
+        "kind": "domain",
+        "value": "adbehavior.ximalaya.com"
+      },
+      {
+        "source": "ximalaya",
+        "line": 6,
+        "kind": "domain",
+        "value": "adse.wsa.ximalaya.com"
+      },
+      {
+        "source": "ximalaya",
+        "line": 7,
+        "kind": "domain",
+        "value": "adse.ximalaya.com"
+      },
+      {
+        "source": "yahoo",
+        "line": 180,
+        "kind": "domain",
+        "value": "ads.yahoo.com"
+      },
+      {
+        "source": "yahoo",
+        "line": 181,
+        "kind": "domain",
+        "value": "gemini.yahoo.com"
+      },
+      {
+        "source": "yahoo",
+        "line": 182,
+        "kind": "domain",
+        "value": "ysm.yahoo.com"
+      },
+      {
+        "source": "yandex",
+        "line": 120,
+        "kind": "domain",
+        "value": "adfox.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 121,
+        "kind": "domain",
+        "value": "adfox.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 122,
+        "kind": "domain",
+        "value": "admetrica.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 123,
+        "kind": "domain",
+        "value": "ads.yandex"
+      },
+      {
+        "source": "yandex",
+        "line": 124,
+        "kind": "domain",
+        "value": "ads.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 125,
+        "kind": "domain",
+        "value": "adv.yandex.com"
+      },
+      {
+        "source": "yandex",
+        "line": 126,
+        "kind": "domain",
+        "value": "adv.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 127,
+        "kind": "domain",
+        "value": "an.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 128,
+        "kind": "domain",
+        "value": "appmetrica.yandex.com"
+      },
+      {
+        "source": "yandex",
+        "line": 129,
+        "kind": "domain",
+        "value": "appmetrica.yandex.net"
+      },
+      {
+        "source": "yandex",
+        "line": 130,
+        "kind": "domain",
+        "value": "appmetrica.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 131,
+        "kind": "domain",
+        "value": "appmetrica.yango.com"
+      },
+      {
+        "source": "yandex",
+        "line": 132,
+        "kind": "domain",
+        "value": "bs.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 133,
+        "kind": "domain",
+        "value": "clck.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 134,
+        "kind": "domain",
+        "value": "counter.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 135,
+        "kind": "domain",
+        "value": "mc.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 136,
+        "kind": "domain",
+        "value": "metrika.yandex.com"
+      },
+      {
+        "source": "yandex",
+        "line": 137,
+        "kind": "domain",
+        "value": "metrika.yandex.net"
+      },
+      {
+        "source": "yandex",
+        "line": 138,
+        "kind": "domain",
+        "value": "metrika.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 139,
+        "kind": "domain",
+        "value": "webvisor.com"
+      },
+      {
+        "source": "yandex",
+        "line": 140,
+        "kind": "domain",
+        "value": "webvisor.org"
+      },
+      {
+        "source": "yandex",
+        "line": 143,
+        "kind": "domain",
+        "value": "yads.tech"
+      },
+      {
+        "source": "yandex",
+        "line": 144,
+        "kind": "domain",
+        "value": "yandex-metrica.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 145,
+        "kind": "domain",
+        "value": "yandexmetrica.com"
+      },
+      {
+        "source": "yandex",
+        "line": 146,
+        "kind": "domain",
+        "value": "yango-ads.com"
+      },
+      {
+        "source": "yandex",
+        "line": 147,
+        "kind": "full",
+        "value": "adfstat.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 148,
+        "kind": "full",
+        "value": "ads.yandex.com"
+      },
+      {
+        "source": "yandex",
+        "line": 149,
+        "kind": "full",
+        "value": "ads.yango.com"
+      },
+      {
+        "source": "yandex",
+        "line": 150,
+        "kind": "full",
+        "value": "adsdk.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 151,
+        "kind": "full",
+        "value": "amc.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 152,
+        "kind": "full",
+        "value": "analytics.mobile.yandex.net"
+      },
+      {
+        "source": "yandex",
+        "line": 153,
+        "kind": "full",
+        "value": "clck.yandex.com"
+      },
+      {
+        "source": "yandex",
+        "line": 154,
+        "kind": "full",
+        "value": "clck.yandex.net"
+      },
+      {
+        "source": "yandex",
+        "line": 155,
+        "kind": "full",
+        "value": "clck.yango.com"
+      },
+      {
+        "source": "yandex",
+        "line": 156,
+        "kind": "full",
+        "value": "informer.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 157,
+        "kind": "full",
+        "value": "log.strm.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 158,
+        "kind": "full",
+        "value": "mc.yandex.com"
+      },
+      {
+        "source": "yandex",
+        "line": 159,
+        "kind": "full",
+        "value": "mc.yandex.net"
+      },
+      {
+        "source": "yandex",
+        "line": 160,
+        "kind": "full",
+        "value": "mc.yango.com"
+      },
+      {
+        "source": "yandex",
+        "line": 161,
+        "kind": "full",
+        "value": "pixel.yandex.com"
+      },
+      {
+        "source": "yandex",
+        "line": 162,
+        "kind": "full",
+        "value": "report.ap.yandex-net.ru"
+      },
+      {
+        "source": "youku",
+        "line": 15,
+        "kind": "domain",
+        "value": "ad.api.3g.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 16,
+        "kind": "domain",
+        "value": "ad.api.mobile.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 17,
+        "kind": "domain",
+        "value": "ad.mobile.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 18,
+        "kind": "domain",
+        "value": "adashx.ut.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 19,
+        "kind": "domain",
+        "value": "atm.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 20,
+        "kind": "domain",
+        "value": "e.stat.ykimg.com"
+      },
+      {
+        "source": "youku",
+        "line": 21,
+        "kind": "domain",
+        "value": "ems.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 22,
+        "kind": "domain",
+        "value": "guanggaoad.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 23,
+        "kind": "domain",
+        "value": "h-adashx.ut.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 24,
+        "kind": "domain",
+        "value": "lstat.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 25,
+        "kind": "domain",
+        "value": "mobilemsg.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 26,
+        "kind": "domain",
+        "value": "msg.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 27,
+        "kind": "domain",
+        "value": "p-log.ykimg.com"
+      },
+      {
+        "source": "youku",
+        "line": 28,
+        "kind": "domain",
+        "value": "passport-log.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 29,
+        "kind": "domain",
+        "value": "pl.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 30,
+        "kind": "domain",
+        "value": "s-adashx.ut.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 31,
+        "kind": "domain",
+        "value": "stat.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 32,
+        "kind": "domain",
+        "value": "statis.api.3g.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 33,
+        "kind": "domain",
+        "value": "v6-adashx.ut.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 34,
+        "kind": "domain",
+        "value": "yk-ssp.ad.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 35,
+        "kind": "domain",
+        "value": "ykad-data.youku.com"
+      },
+      {
+        "source": "youtube",
+        "line": 182,
+        "kind": "domain",
+        "value": "ads.youtube.com"
+      },
+      {
+        "source": "zhihu",
+        "line": 9,
+        "kind": "domain",
+        "value": "crash2.zhihu.com"
+      },
+      {
+        "source": "zhihu",
+        "line": 10,
+        "kind": "domain",
+        "value": "zhihu-web-analytics.zhihu.com"
+      },
+      {
+        "source": "zuoyebang",
+        "line": 9,
+        "kind": "domain",
+        "value": "syh.zybang.com"
+      }
+    ]
+  },
+  "Telemetry": {
+    "attribute": "@telemetry",
+    "raw_records": 243,
+    "raw_types": {
+      "full": 68,
+      "domain": 175
+    },
+    "records": [
+      {
+        "source": "acfun",
+        "line": 12,
+        "kind": "full",
+        "value": "apilog-web.acfun.cn"
+      },
+      {
+        "source": "adobe",
+        "line": 142,
+        "kind": "domain",
+        "value": "adobestats.io"
+      },
+      {
+        "source": "akamai",
+        "line": 69,
+        "kind": "domain",
+        "value": "akstat.io"
+      },
+      {
+        "source": "alibaba",
+        "line": 120,
+        "kind": "domain",
+        "value": "mmstat.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 265,
+        "kind": "domain",
+        "value": "adash-c.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 266,
+        "kind": "domain",
+        "value": "adash-c.ut.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 267,
+        "kind": "domain",
+        "value": "adash.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 268,
+        "kind": "domain",
+        "value": "adashbc.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 269,
+        "kind": "domain",
+        "value": "adashbc.ut.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 270,
+        "kind": "domain",
+        "value": "adashx.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 271,
+        "kind": "domain",
+        "value": "adashx4ae.ut.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 272,
+        "kind": "domain",
+        "value": "adashx4yt.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 273,
+        "kind": "domain",
+        "value": "adashxgc.ut.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 274,
+        "kind": "domain",
+        "value": "adsh.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 276,
+        "kind": "domain",
+        "value": "c-adash.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 279,
+        "kind": "domain",
+        "value": "h-adashx.ut.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 280,
+        "kind": "domain",
+        "value": "h-adashx4yt.ut.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 281,
+        "kind": "domain",
+        "value": "m-adash.m.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 284,
+        "kind": "domain",
+        "value": "retcode.taobao.com"
+      },
+      {
+        "source": "alibaba",
+        "line": 287,
+        "kind": "domain",
+        "value": "v6-adashx.ut.taobao.com"
+      },
+      {
+        "source": "aliyun",
+        "line": 86,
+        "kind": "domain",
+        "value": "adash-emas.cn-hangzhou.aliyuncs.com"
+      },
+      {
+        "source": "aliyun",
+        "line": 87,
+        "kind": "domain",
+        "value": "adash.man.aliyuncs.com"
+      },
+      {
+        "source": "amap",
+        "line": 14,
+        "kind": "domain",
+        "value": "adashx.ut.amap.com"
+      },
+      {
+        "source": "amap",
+        "line": 15,
+        "kind": "domain",
+        "value": "dualstack-logs.amap.com"
+      },
+      {
+        "source": "amap",
+        "line": 16,
+        "kind": "domain",
+        "value": "logs.amap.com"
+      },
+      {
+        "source": "amap",
+        "line": 18,
+        "kind": "domain",
+        "value": "v6-adashx.ut.amap.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 3,
+        "kind": "domain",
+        "value": "api-secure.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 4,
+        "kind": "domain",
+        "value": "api-secure.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 5,
+        "kind": "domain",
+        "value": "api-sr.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 6,
+        "kind": "domain",
+        "value": "api-sr.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 7,
+        "kind": "domain",
+        "value": "api.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 8,
+        "kind": "domain",
+        "value": "api.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 9,
+        "kind": "domain",
+        "value": "api2.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 10,
+        "kind": "domain",
+        "value": "assistant-api.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 11,
+        "kind": "domain",
+        "value": "assistant-api.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 12,
+        "kind": "domain",
+        "value": "cdn.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 13,
+        "kind": "domain",
+        "value": "cdn.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 14,
+        "kind": "domain",
+        "value": "engagement-static.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 15,
+        "kind": "domain",
+        "value": "engagement-static.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 16,
+        "kind": "domain",
+        "value": "gs.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 17,
+        "kind": "domain",
+        "value": "gs.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 18,
+        "kind": "domain",
+        "value": "lab.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 19,
+        "kind": "domain",
+        "value": "lab.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 20,
+        "kind": "domain",
+        "value": "regionconfig.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 21,
+        "kind": "domain",
+        "value": "regionconfig.eu.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 22,
+        "kind": "domain",
+        "value": "sr-client-cfg.amplitude.com"
+      },
+      {
+        "source": "amplitude",
+        "line": 23,
+        "kind": "domain",
+        "value": "sr-client-cfg.eu.amplitude.com"
+      },
+      {
+        "source": "anthropic",
+        "line": 24,
+        "kind": "full",
+        "value": "http-intake.logs.us5.datadoghq.com"
+      },
+      {
+        "source": "anthropic",
+        "line": 25,
+        "kind": "full",
+        "value": "o1158394.ingest.us.sentry.io"
+      },
+      {
+        "source": "avito",
+        "line": 6,
+        "kind": "full",
+        "value": "stats.avito.ru"
+      },
+      {
+        "source": "azure",
+        "line": 88,
+        "kind": "domain",
+        "value": "in.applicationinsights.azure.com"
+      },
+      {
+        "source": "azure",
+        "line": 146,
+        "kind": "full",
+        "value": "dc.applicationinsights.azure.com"
+      },
+      {
+        "source": "azure",
+        "line": 147,
+        "kind": "full",
+        "value": "live.applicationinsights.azure.com"
+      },
+      {
+        "source": "baidu",
+        "line": 112,
+        "kind": "domain",
+        "value": "fclog.baidu.com"
+      },
+      {
+        "source": "baidu",
+        "line": 127,
+        "kind": "domain",
+        "value": "pimlog.baidu.com"
+      },
+      {
+        "source": "bybit",
+        "line": 21,
+        "kind": "domain",
+        "value": "ffbbbdc6d3c353211fe2ba39c9f744cd.com"
+      },
+      {
+        "source": "bybit",
+        "line": 22,
+        "kind": "domain",
+        "value": "ffe390afd658c19dcbf707e0597b846d.de"
+      },
+      {
+        "source": "bytedance",
+        "line": 24,
+        "kind": "domain",
+        "value": "applogcdn.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 404,
+        "kind": "domain",
+        "value": "extlog.snssdk.com"
+      },
+      {
+        "source": "bytedance",
+        "line": 406,
+        "kind": "domain",
+        "value": "log.zijieapi.com"
+      },
+      {
+        "source": "cainiao",
+        "line": 12,
+        "kind": "domain",
+        "value": "v6-adashx.ut.cainiao.com"
+      },
+      {
+        "source": "category-food-cn",
+        "line": 118,
+        "kind": "domain",
+        "value": "logger.qmai.cn"
+      },
+      {
+        "source": "category-food-cn",
+        "line": 119,
+        "kind": "domain",
+        "value": "tracking.mcdonalds.com.cn"
+      },
+      {
+        "source": "category-food-cn",
+        "line": 120,
+        "kind": "domain",
+        "value": "trackingprd.hwwt8.com"
+      },
+      {
+        "source": "category-food-cn",
+        "line": 121,
+        "kind": "domain",
+        "value": "trackserver.shuxinyc.com"
+      },
+      {
+        "source": "cloudflare",
+        "line": 28,
+        "kind": "domain",
+        "value": "cloudflareinsights.com"
+      },
+      {
+        "source": "cloudflare-cn",
+        "line": 15,
+        "kind": "domain",
+        "value": "cloudflareinsights-cn.com"
+      },
+      {
+        "source": "disney",
+        "line": 154,
+        "kind": "full",
+        "value": "disney.my.sentry.io"
+      },
+      {
+        "source": "duolingo",
+        "line": 6,
+        "kind": "domain",
+        "value": "analytics.vpc.duolingo.com"
+      },
+      {
+        "source": "duolingo",
+        "line": 7,
+        "kind": "domain",
+        "value": "metrics.duolingo.com"
+      },
+      {
+        "source": "dzen",
+        "line": 4,
+        "kind": "domain",
+        "value": "log.dzen.ru"
+      },
+      {
+        "source": "eleme",
+        "line": 12,
+        "kind": "domain",
+        "value": "adashx.ut.ele.me"
+      },
+      {
+        "source": "eleme",
+        "line": 13,
+        "kind": "domain",
+        "value": "h-adashx.ut.ele.me"
+      },
+      {
+        "source": "eleme",
+        "line": 14,
+        "kind": "domain",
+        "value": "v6-adashx.ut.ele.me"
+      },
+      {
+        "source": "firebase",
+        "line": 10,
+        "kind": "full",
+        "value": "crashlyticsreports-pa.googleapis.com"
+      },
+      {
+        "source": "firebase",
+        "line": 11,
+        "kind": "full",
+        "value": "firebase-settings.crashlytics.com"
+      },
+      {
+        "source": "firebase",
+        "line": 21,
+        "kind": "full",
+        "value": "firebaselogging-pa.googleapis.com"
+      },
+      {
+        "source": "firebase",
+        "line": 22,
+        "kind": "full",
+        "value": "firebaselogging.googleapis.com"
+      },
+      {
+        "source": "firebase",
+        "line": 25,
+        "kind": "full",
+        "value": "update.crashlytics.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 40,
+        "kind": "full",
+        "value": "log3-applog-hl.fqnovel.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 41,
+        "kind": "full",
+        "value": "log3-applog.fqnovel.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 42,
+        "kind": "full",
+        "value": "log5-applog-hl.fqnovel.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 43,
+        "kind": "full",
+        "value": "log5-applog.fqnovel.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 47,
+        "kind": "full",
+        "value": "rtlog3-applog-hl.fqnovel.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 48,
+        "kind": "full",
+        "value": "rtlog3-applog.fqnovel.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 49,
+        "kind": "full",
+        "value": "rtlog5-applog-hl.fqnovel.com"
+      },
+      {
+        "source": "fqnovel",
+        "line": 50,
+        "kind": "full",
+        "value": "rtlog5-applog.fqnovel.com"
+      },
+      {
+        "source": "github",
+        "line": 65,
+        "kind": "domain",
+        "value": "cafe.github.com"
+      },
+      {
+        "source": "github",
+        "line": 66,
+        "kind": "domain",
+        "value": "collector.github.com"
+      },
+      {
+        "source": "github-copilot",
+        "line": 11,
+        "kind": "full",
+        "value": "copilot-telemetry-service.githubusercontent.com"
+      },
+      {
+        "source": "github-copilot",
+        "line": 12,
+        "kind": "full",
+        "value": "copilot-telemetry.githubusercontent.com"
+      },
+      {
+        "source": "gog",
+        "line": 12,
+        "kind": "domain",
+        "value": "insights-collector.gog.com"
+      },
+      {
+        "source": "hetzner",
+        "line": 17,
+        "kind": "full",
+        "value": "sentry.hetzner.company"
+      },
+      {
+        "source": "hoyoverse",
+        "line": 26,
+        "kind": "domain",
+        "value": "log-upload-os.hoyoverse.com"
+      },
+      {
+        "source": "hunantv",
+        "line": 14,
+        "kind": "domain",
+        "value": "log.hunantv.com"
+      },
+      {
+        "source": "hunantv",
+        "line": 15,
+        "kind": "domain",
+        "value": "log.v2.hunantv.com"
+      },
+      {
+        "source": "iqiyi",
+        "line": 20,
+        "kind": "domain",
+        "value": "ifacelog.iqiyi.com"
+      },
+      {
+        "source": "iqiyi",
+        "line": 21,
+        "kind": "domain",
+        "value": "mbdlog.iqiyi.com"
+      },
+      {
+        "source": "jd",
+        "line": 261,
+        "kind": "domain",
+        "value": "stat.m.jd.com"
+      },
+      {
+        "source": "kontur",
+        "line": 7,
+        "kind": "full",
+        "value": "metrika.kontur.ru"
+      },
+      {
+        "source": "kontur",
+        "line": 8,
+        "kind": "full",
+        "value": "sentry.kontur.host"
+      },
+      {
+        "source": "kuaishou",
+        "line": 35,
+        "kind": "full",
+        "value": "log-sdk.gifshow.com"
+      },
+      {
+        "source": "kuaishou",
+        "line": 36,
+        "kind": "full",
+        "value": "wlog.kuaishou.com"
+      },
+      {
+        "source": "mailru-group",
+        "line": 55,
+        "kind": "domain",
+        "value": "apptracer.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 57,
+        "kind": "domain",
+        "value": "metrics.viqeo.tv"
+      },
+      {
+        "source": "mailru-group",
+        "line": 90,
+        "kind": "full",
+        "value": "sentry-ng.g.smailru.net"
+      },
+      {
+        "source": "mailru-group",
+        "line": 91,
+        "kind": "full",
+        "value": "srch-telemeter10.g.smailru.net"
+      },
+      {
+        "source": "mailru-group",
+        "line": 92,
+        "kind": "full",
+        "value": "sentry.dev-my.com"
+      },
+      {
+        "source": "mailru-group",
+        "line": 93,
+        "kind": "full",
+        "value": "sentry.dev-my.games"
+      },
+      {
+        "source": "mailru-group",
+        "line": 94,
+        "kind": "full",
+        "value": "sentry.rustore.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 95,
+        "kind": "full",
+        "value": "sentry.viqeo.tv"
+      },
+      {
+        "source": "mailru-group",
+        "line": 97,
+        "kind": "full",
+        "value": "stats.dahlmessenger.com"
+      },
+      {
+        "source": "mailru-group",
+        "line": 98,
+        "kind": "full",
+        "value": "stats.dev.telega.info"
+      },
+      {
+        "source": "mailru-group",
+        "line": 99,
+        "kind": "full",
+        "value": "stats.rustore.ru"
+      },
+      {
+        "source": "mailru-group",
+        "line": 100,
+        "kind": "full",
+        "value": "stats.telega.info"
+      },
+      {
+        "source": "meitu",
+        "line": 3,
+        "kind": "domain",
+        "value": "meitustat.com"
+      },
+      {
+        "source": "microsoft",
+        "line": 72,
+        "kind": "domain",
+        "value": "applicationinsights.io"
+      },
+      {
+        "source": "microsoft",
+        "line": 73,
+        "kind": "domain",
+        "value": "applicationinsights.net"
+      },
+      {
+        "source": "microsoft",
+        "line": 74,
+        "kind": "domain",
+        "value": "aria.ms"
+      },
+      {
+        "source": "microsoft",
+        "line": 93,
+        "kind": "domain",
+        "value": "data.microsoft.com"
+      },
+      {
+        "source": "microsoft",
+        "line": 282,
+        "kind": "domain",
+        "value": "telemetry.microsoft.com"
+      },
+      {
+        "source": "microsoft",
+        "line": 323,
+        "kind": "domain",
+        "value": "nelreports.net"
+      },
+      {
+        "source": "microsoft-dev",
+        "line": 63,
+        "kind": "full",
+        "value": "dc.services.visualstudio.com"
+      },
+      {
+        "source": "microsoft-dev",
+        "line": 74,
+        "kind": "full",
+        "value": "rt.services.visualstudio.com"
+      },
+      {
+        "source": "mihoyo-cn",
+        "line": 34,
+        "kind": "domain",
+        "value": "log-upload.mihoyo.com"
+      },
+      {
+        "source": "mindbox",
+        "line": 23,
+        "kind": "full",
+        "value": "sentry.mindbox.ru"
+      },
+      {
+        "source": "mindbox",
+        "line": 24,
+        "kind": "full",
+        "value": "sentry.popmechanic.ru"
+      },
+      {
+        "source": "mozilla",
+        "line": 69,
+        "kind": "full",
+        "value": "incoming.telemetry.mozilla.org"
+      },
+      {
+        "source": "mozilla",
+        "line": 70,
+        "kind": "full",
+        "value": "incoming-telemetry.thunderbird.net"
+      },
+      {
+        "source": "msn",
+        "line": 22,
+        "kind": "domain",
+        "value": "browser.events.data.msn.cn"
+      },
+      {
+        "source": "msn",
+        "line": 23,
+        "kind": "domain",
+        "value": "browser.events.data.msn.com"
+      },
+      {
+        "source": "netease",
+        "line": 52,
+        "kind": "domain",
+        "value": "analytics.163.com"
+      },
+      {
+        "source": "netease",
+        "line": 53,
+        "kind": "domain",
+        "value": "crash.163.com"
+      },
+      {
+        "source": "netease",
+        "line": 54,
+        "kind": "domain",
+        "value": "crashlytics.163.com"
+      },
+      {
+        "source": "netease",
+        "line": 60,
+        "kind": "domain",
+        "value": "sentry.music.163.com"
+      },
+      {
+        "source": "openai",
+        "line": 26,
+        "kind": "full",
+        "value": "browser-intake-datadoghq.com"
+      },
+      {
+        "source": "openai",
+        "line": 27,
+        "kind": "full",
+        "value": "o207216.ingest.sentry.io"
+      },
+      {
+        "source": "openai",
+        "line": 28,
+        "kind": "full",
+        "value": "o207216.ingest.us.sentry.io"
+      },
+      {
+        "source": "openai",
+        "line": 29,
+        "kind": "full",
+        "value": "o33249.ingest.sentry.io"
+      },
+      {
+        "source": "openai",
+        "line": 30,
+        "kind": "full",
+        "value": "o33249.ingest.us.sentry.io"
+      },
+      {
+        "source": "osu",
+        "line": 10,
+        "kind": "full",
+        "value": "sentry.ppy.sh"
+      },
+      {
+        "source": "ozon",
+        "line": 60,
+        "kind": "full",
+        "value": "sentry.ozon.ru"
+      },
+      {
+        "source": "paypal",
+        "line": 147,
+        "kind": "domain",
+        "value": "paypalbeacon.com"
+      },
+      {
+        "source": "pikpak",
+        "line": 9,
+        "kind": "full",
+        "value": "o4504926511693824.ingest.sentry.io"
+      },
+      {
+        "source": "rostelecom",
+        "line": 12,
+        "kind": "full",
+        "value": "sentry.iptv.rt.ru"
+      },
+      {
+        "source": "sber",
+        "line": 8,
+        "kind": "full",
+        "value": "error-tracking.megamarket.tech"
+      },
+      {
+        "source": "sber",
+        "line": 9,
+        "kind": "full",
+        "value": "metrics.21-school.ru"
+      },
+      {
+        "source": "sber",
+        "line": 10,
+        "kind": "full",
+        "value": "sentry.sberauto.com"
+      },
+      {
+        "source": "sber",
+        "line": 11,
+        "kind": "full",
+        "value": "tracing-http.megamarket.tech"
+      },
+      {
+        "source": "sberbank",
+        "line": 22,
+        "kind": "domain",
+        "value": "clickstream.sberbank.ru"
+      },
+      {
+        "source": "shuqi",
+        "line": 11,
+        "kind": "domain",
+        "value": "shuqistat.com"
+      },
+      {
+        "source": "sina",
+        "line": 47,
+        "kind": "domain",
+        "value": "beacon.sina.com.cn"
+      },
+      {
+        "source": "sina",
+        "line": 52,
+        "kind": "domain",
+        "value": "log.sina.cn"
+      },
+      {
+        "source": "sina",
+        "line": 53,
+        "kind": "domain",
+        "value": "log2.sina.cn"
+      },
+      {
+        "source": "sina",
+        "line": 58,
+        "kind": "domain",
+        "value": "sbeacon.sina.com.cn"
+      },
+      {
+        "source": "sina",
+        "line": 60,
+        "kind": "domain",
+        "value": "slog.sina.cn"
+      },
+      {
+        "source": "sina",
+        "line": 61,
+        "kind": "domain",
+        "value": "slog.sina.com.cn"
+      },
+      {
+        "source": "tcl",
+        "line": 29,
+        "kind": "domain",
+        "value": "base.api.my7v.com"
+      },
+      {
+        "source": "tcl",
+        "line": 30,
+        "kind": "domain",
+        "value": "dc-conf-o.api.leiniao.com"
+      },
+      {
+        "source": "tcl",
+        "line": 31,
+        "kind": "domain",
+        "value": "dc-conf-t.api.leiniao.com"
+      },
+      {
+        "source": "tcl",
+        "line": 32,
+        "kind": "domain",
+        "value": "dc-o.api.leiniao.com"
+      },
+      {
+        "source": "tcl",
+        "line": 33,
+        "kind": "domain",
+        "value": "dc-t.api.leiniao.com"
+      },
+      {
+        "source": "tcl",
+        "line": 34,
+        "kind": "domain",
+        "value": "dc-uo.api.leiniao.com"
+      },
+      {
+        "source": "tcl",
+        "line": 35,
+        "kind": "domain",
+        "value": "dc-ut.api.leiniao.com"
+      },
+      {
+        "source": "tcl",
+        "line": 36,
+        "kind": "domain",
+        "value": "qms-report-o.api.leiniao.com"
+      },
+      {
+        "source": "tcl",
+        "line": 37,
+        "kind": "domain",
+        "value": "qms-report-t.api.leiniao.com"
+      },
+      {
+        "source": "tencent",
+        "line": 131,
+        "kind": "domain",
+        "value": "beacon.cdn.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 132,
+        "kind": "domain",
+        "value": "beacon.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 133,
+        "kind": "domain",
+        "value": "beaconcdn.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 134,
+        "kind": "domain",
+        "value": "btrace.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 135,
+        "kind": "domain",
+        "value": "bugly.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 140,
+        "kind": "domain",
+        "value": "htrace.wetvinfo.com"
+      },
+      {
+        "source": "tencent",
+        "line": 142,
+        "kind": "domain",
+        "value": "log.tbs.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 144,
+        "kind": "domain",
+        "value": "monitor.uu.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 146,
+        "kind": "domain",
+        "value": "mtrace.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 152,
+        "kind": "domain",
+        "value": "report.qqweb.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 153,
+        "kind": "domain",
+        "value": "rmonitor.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 154,
+        "kind": "domain",
+        "value": "sngmta.qq.com"
+      },
+      {
+        "source": "tencent",
+        "line": 157,
+        "kind": "domain",
+        "value": "tpstelemetry.tencent.com"
+      },
+      {
+        "source": "tencent",
+        "line": 158,
+        "kind": "domain",
+        "value": "trace.qq.com"
+      },
+      {
+        "source": "tencent-dev",
+        "line": 17,
+        "kind": "domain",
+        "value": "badjs.weixinbridge.com"
+      },
+      {
+        "source": "tencent-tme",
+        "line": 26,
+        "kind": "domain",
+        "value": "monitor.music.qq.com"
+      },
+      {
+        "source": "tencent-tme",
+        "line": 27,
+        "kind": "domain",
+        "value": "report.tencentmusic.com"
+      },
+      {
+        "source": "tencent-tme",
+        "line": 28,
+        "kind": "domain",
+        "value": "stat.y.qq.com"
+      },
+      {
+        "source": "umeng",
+        "line": 14,
+        "kind": "domain",
+        "value": "alog.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 15,
+        "kind": "domain",
+        "value": "alog.umengcloud.com"
+      },
+      {
+        "source": "umeng",
+        "line": 16,
+        "kind": "domain",
+        "value": "alogs.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 17,
+        "kind": "domain",
+        "value": "alogus.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 22,
+        "kind": "domain",
+        "value": "cnlogs.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 23,
+        "kind": "domain",
+        "value": "cnlogs.umengcloud.com"
+      },
+      {
+        "source": "umeng",
+        "line": 28,
+        "kind": "domain",
+        "value": "plbslog.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 30,
+        "kind": "domain",
+        "value": "ulogs.umeng.com"
+      },
+      {
+        "source": "umeng",
+        "line": 31,
+        "kind": "domain",
+        "value": "ulogs.umengcloud.com"
+      },
+      {
+        "source": "unity",
+        "line": 7,
+        "kind": "domain",
+        "value": "analytics.cloud.unity3d.com"
+      },
+      {
+        "source": "unity",
+        "line": 12,
+        "kind": "domain",
+        "value": "perf.cloud.unity3d.com"
+      },
+      {
+        "source": "unity",
+        "line": 13,
+        "kind": "domain",
+        "value": "perf-events.cloud.unity3d.com"
+      },
+      {
+        "source": "vk",
+        "line": 25,
+        "kind": "full",
+        "value": "stats.vk-portal.net"
+      },
+      {
+        "source": "volcengine",
+        "line": 164,
+        "kind": "domain",
+        "value": "volceapplog.com"
+      },
+      {
+        "source": "wildberries",
+        "line": 115,
+        "kind": "full",
+        "value": "analytics-stage.wildberries.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 116,
+        "kind": "full",
+        "value": "analytics.wildberries.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 118,
+        "kind": "full",
+        "value": "marketplace-sentry.wb.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 119,
+        "kind": "full",
+        "value": "sentry.wb.ru"
+      },
+      {
+        "source": "wildberries",
+        "line": 120,
+        "kind": "full",
+        "value": "web-analytics.wildberries.ru"
+      },
+      {
+        "source": "x5",
+        "line": 37,
+        "kind": "full",
+        "value": "sentry.x5.ru"
+      },
+      {
+        "source": "xhamster",
+        "line": 23,
+        "kind": "domain",
+        "value": "collector.xhamster.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 73,
+        "kind": "domain",
+        "value": "data.mistat.india.xiaomi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 74,
+        "kind": "domain",
+        "value": "data.mistat.intl.xiaomi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 75,
+        "kind": "domain",
+        "value": "data.mistat.rus.xiaomi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 76,
+        "kind": "domain",
+        "value": "data.mistat.xiaomi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 77,
+        "kind": "domain",
+        "value": "logupdate.avlyun.sec.miui.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 79,
+        "kind": "domain",
+        "value": "sentry.d.mi.com"
+      },
+      {
+        "source": "xiaomi",
+        "line": 80,
+        "kind": "domain",
+        "value": "sentry.d.xiaomi.net"
+      },
+      {
+        "source": "xiaomi",
+        "line": 81,
+        "kind": "domain",
+        "value": "stats.music.xiaomi.com"
+      },
+      {
+        "source": "yandex",
+        "line": 128,
+        "kind": "domain",
+        "value": "appmetrica.yandex.com"
+      },
+      {
+        "source": "yandex",
+        "line": 129,
+        "kind": "domain",
+        "value": "appmetrica.yandex.net"
+      },
+      {
+        "source": "yandex",
+        "line": 130,
+        "kind": "domain",
+        "value": "appmetrica.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 131,
+        "kind": "domain",
+        "value": "appmetrica.yango.com"
+      },
+      {
+        "source": "yandex",
+        "line": 134,
+        "kind": "domain",
+        "value": "counter.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 135,
+        "kind": "domain",
+        "value": "mc.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 136,
+        "kind": "domain",
+        "value": "metrika.yandex.com"
+      },
+      {
+        "source": "yandex",
+        "line": 137,
+        "kind": "domain",
+        "value": "metrika.yandex.net"
+      },
+      {
+        "source": "yandex",
+        "line": 138,
+        "kind": "domain",
+        "value": "metrika.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 139,
+        "kind": "domain",
+        "value": "webvisor.com"
+      },
+      {
+        "source": "yandex",
+        "line": 140,
+        "kind": "domain",
+        "value": "webvisor.org"
+      },
+      {
+        "source": "yandex",
+        "line": 144,
+        "kind": "domain",
+        "value": "yandex-metrica.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 145,
+        "kind": "domain",
+        "value": "yandexmetrica.com"
+      },
+      {
+        "source": "yandex",
+        "line": 152,
+        "kind": "full",
+        "value": "analytics.mobile.yandex.net"
+      },
+      {
+        "source": "yandex",
+        "line": 157,
+        "kind": "full",
+        "value": "log.strm.yandex.ru"
+      },
+      {
+        "source": "yandex",
+        "line": 158,
+        "kind": "full",
+        "value": "mc.yandex.com"
+      },
+      {
+        "source": "yandex",
+        "line": 159,
+        "kind": "full",
+        "value": "mc.yandex.net"
+      },
+      {
+        "source": "yandex",
+        "line": 160,
+        "kind": "full",
+        "value": "mc.yango.com"
+      },
+      {
+        "source": "youku",
+        "line": 18,
+        "kind": "domain",
+        "value": "adashx.ut.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 20,
+        "kind": "domain",
+        "value": "e.stat.ykimg.com"
+      },
+      {
+        "source": "youku",
+        "line": 23,
+        "kind": "domain",
+        "value": "h-adashx.ut.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 24,
+        "kind": "domain",
+        "value": "lstat.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 27,
+        "kind": "domain",
+        "value": "p-log.ykimg.com"
+      },
+      {
+        "source": "youku",
+        "line": 28,
+        "kind": "domain",
+        "value": "passport-log.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 30,
+        "kind": "domain",
+        "value": "s-adashx.ut.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 31,
+        "kind": "domain",
+        "value": "stat.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 32,
+        "kind": "domain",
+        "value": "statis.api.3g.youku.com"
+      },
+      {
+        "source": "youku",
+        "line": 33,
+        "kind": "domain",
+        "value": "v6-adashx.ut.youku.com"
+      },
+      {
+        "source": "zhihu",
+        "line": 9,
+        "kind": "domain",
+        "value": "crash2.zhihu.com"
+      },
+      {
+        "source": "zhihu",
+        "line": 10,
+        "kind": "domain",
+        "value": "zhihu-web-analytics.zhihu.com"
+      }
+    ]
+  }
+}

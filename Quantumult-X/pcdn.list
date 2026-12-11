@@ -52,6 +52,7 @@ host-suffix,lmnopqrstuvw.com,reject
 host-suffix,log.qiniuapi.com,reject
 host-suffix,mcdn.bilivideo.cn,reject
 host-suffix,mcdn.bilivideo.com,reject
+host-suffix,mcdn.bilivideo.net,reject
 host-suffix,meta-cdn.video.iq.com,reject
 host-suffix,mobiletrackercdn.kugou.com,reject
 host-suffix,mountaintoys.cn,reject
@@ -223,6 +224,7 @@ host-wildcard,*.apd-*.teg.tencent-cloud.net,reject
 host-wildcard,*.config-p2p-*.vcloud.ks-live.com,reject
 host-wildcard,*.dyp2p-*.douyucdn2.cn,reject
 host-wildcard,*.gslb.ubeethiesemo.com,reject
+host-wildcard,*.mountaintoys.cn,reject
 host-wildcard,*.p2p-punch-*.xxpkg.com,reject
 host-wildcard,*.p2p.huya.com,reject
 host-wildcard,*.p2pable-*.douyucdn.cn,reject
@@ -234,6 +236,9 @@ host-wildcard,*.stun*.chat.bilibili.com,reject
 host-wildcard,*.stun*.douyucdn.cn,reject
 host-wildcard,*.stun*.qvb.qcloud.com,reject
 host-wildcard,*.stun.yfp2p.net,reject
+host-wildcard,*.szbdyd.com,reject
+host-wildcard,*cn-*.bilivideo.cn*,reject
+host-wildcard,*cn-*.bilivideo.com*,reject
 host-wildcard,*p2p*douyucdn.cn,reject
 host-wildcard,*p2p*douyucdn.cn*,reject
 host-wildcard,*p2p*gslb*,reject

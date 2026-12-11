@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-11T05:19:18.973453+00:00",
+  "built_at_utc": "2026-12-11T06:06:42.848635+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -30,13 +30,13 @@
     "wmsjsteam.com"
   ],
   "pcdn": {
-    "input_rules": 276,
+    "input_rules": 269,
     "input_types": {
-      "DOMAIN": 11,
-      "DOMAIN-SUFFIX": 169,
+      "DOMAIN": 7,
+      "DOMAIN-SUFFIX": 163,
       "DOMAIN-KEYWORD": 50,
-      "DOMAIN-WILDCARD": 33,
-      "DOMAIN-REGEX": 13
+      "DOMAIN-WILDCARD": 35,
+      "DOMAIN-REGEX": 14
     },
     "removed_from_other_rulesets": 123,
     "affected_rulesets": 11,
@@ -97,9 +97,11 @@
         "total": 3
       }
     },
-    "domain_rules": 169,
-    "empty_rulesets": [],
-    "precedence": "pcdn before broad direct or platform rules",
+    "domain_rules": 170,
+    "empty_rulesets": [
+      "DMM"
+    ],
+    "precedence": "pcdn > Ads > Telemetry > broad direct or platform rules",
     "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
     "broad_match_examples": [
       "ipcdn.apple.com",
@@ -107,50 +109,46 @@
       "dmcdn.net",
       "keepcdn.com"
     ],
+    "removed_by_higher_priority": [],
+    "source_attribute": null,
     "client_coverage": {
       "Mihomo": {
         "unrepresented": [],
         "primary": "pcdn.yaml",
-        "aliases": [
-          "pcdn-extra.yaml"
-        ],
         "domain_only": "pcdn.mrs",
-        "mrs_domain_rules": 169,
-        "additional_rules": 96,
-        "total": 265
+        "mrs_domain_rules": 170,
+        "additional_rules": 99,
+        "total": 269
       },
       "Stash": {
         "unrepresented": [],
         "primary": "pcdn.yaml",
-        "aliases": [
-          "pcdn-extra.yaml"
-        ],
         "domain_only": "pcdn.mrs",
-        "mrs_domain_rules": 169,
-        "additional_rules": 96,
-        "total": 265
+        "mrs_domain_rules": 170,
+        "additional_rules": 99,
+        "total": 269
       },
       "Surge": {
         "unrepresented": [
           "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
         ],
-        "total": 265
+        "total": 270
       },
       "Loon": {
         "unrepresented": [
           "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
         ],
-        "total": 265
+        "total": 270
       },
       "Quantumult-X": {
         "unrepresented": [
           "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
         ],
-        "total": 265
+        "total": 270
       },
       "Egern": {
         "unrepresented": [],
-        "total": 265
+        "total": 269
       },
       "Shadowrocket": {
         "unrepresented": [
@@ -161,6 +159,7 @@
           "DOMAIN-WILDCARD,*.config-p2p-*.vcloud.ks-live.com",
           "DOMAIN-WILDCARD,*.dyp2p-*.douyucdn2.cn",
           "DOMAIN-WILDCARD,*.gslb.ubeethiesemo.com",
+          "DOMAIN-WILDCARD,*.mountaintoys.cn",
           "DOMAIN-WILDCARD,*.p2p-punch-*.xxpkg.com",
           "DOMAIN-WILDCARD,*.p2p.huya.com",
           "DOMAIN-WILDCARD,*.p2pable-*.douyucdn.cn",
@@ -172,6 +171,9 @@
           "DOMAIN-WILDCARD,*.stun*.douyucdn.cn",
           "DOMAIN-WILDCARD,*.stun*.qvb.qcloud.com",
           "DOMAIN-WILDCARD,*.stun.yfp2p.net",
+          "DOMAIN-WILDCARD,*.szbdyd.com",
+          "DOMAIN-WILDCARD,*cn-*.bilivideo.cn*",
+          "DOMAIN-WILDCARD,*cn-*.bilivideo.com*",
           "DOMAIN-WILDCARD,*p2p*douyucdn.cn",
           "DOMAIN-WILDCARD,*p2p*douyucdn.cn*",
           "DOMAIN-WILDCARD,*p2p*gslb*",
@@ -202,15 +204,1566 @@
           "DOMAIN-WILDCARD,stun*.qvb.qcloud.com",
           "DOMAIN-WILDCARD,upos-sz-302*.bilivideo.com"
         ],
-        "total": 219
+        "total": 220
       },
       "sing-box": {
         "unrepresented": [],
-        "total": 265
+        "total": 269
       }
     }
   },
-  "generated_rule_sets": 827,
+  "blocking": {
+    "pcdn": {
+      "input_rules": 269,
+      "input_types": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 163,
+        "DOMAIN-KEYWORD": 50,
+        "DOMAIN-WILDCARD": 35,
+        "DOMAIN-REGEX": 14
+      },
+      "removed_from_other_rulesets": 123,
+      "affected_rulesets": 11,
+      "removed_by_ruleset": {
+        "Baidu": {
+          "exact": 0,
+          "suffix": 2,
+          "total": 2
+        },
+        "ByteDance": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "China": {
+          "exact": 0,
+          "suffix": 55,
+          "total": 55
+        },
+        "China-Native": {
+          "exact": 0,
+          "suffix": 55,
+          "total": 55
+        },
+        "Kuaishou": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "Media Intl": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "Spotify": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "snodehome": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "wangsu": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "xunlei": {
+          "exact": 0,
+          "suffix": 2,
+          "total": 2
+        },
+        "yunfanjiasu": {
+          "exact": 0,
+          "suffix": 3,
+          "total": 3
+        }
+      },
+      "domain_rules": 170,
+      "empty_rulesets": [
+        "DMM"
+      ],
+      "precedence": "pcdn > Ads > Telemetry > broad direct or platform rules",
+      "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
+      "broad_match_examples": [
+        "ipcdn.apple.com",
+        "tripcdn.cn",
+        "dmcdn.net",
+        "keepcdn.com"
+      ],
+      "removed_by_higher_priority": [],
+      "source_attribute": null,
+      "client_coverage": {
+        "Mihomo": {
+          "unrepresented": [],
+          "primary": "pcdn.yaml",
+          "domain_only": "pcdn.mrs",
+          "mrs_domain_rules": 170,
+          "additional_rules": 99,
+          "total": 269
+        },
+        "Stash": {
+          "unrepresented": [],
+          "primary": "pcdn.yaml",
+          "domain_only": "pcdn.mrs",
+          "mrs_domain_rules": 170,
+          "additional_rules": 99,
+          "total": 269
+        },
+        "Surge": {
+          "unrepresented": [
+            "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
+          ],
+          "total": 270
+        },
+        "Loon": {
+          "unrepresented": [
+            "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
+          ],
+          "total": 270
+        },
+        "Quantumult-X": {
+          "unrepresented": [
+            "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
+          ],
+          "total": 270
+        },
+        "Egern": {
+          "unrepresented": [],
+          "total": 269
+        },
+        "Shadowrocket": {
+          "unrepresented": [
+            "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn",
+            "DOMAIN-WILDCARD,*-p2p-*.chat.bilibili.com",
+            "DOMAIN-WILDCARD,*-pcdn-*.biliapi.net",
+            "DOMAIN-WILDCARD,*.apd-*.teg.tencent-cloud.net",
+            "DOMAIN-WILDCARD,*.config-p2p-*.vcloud.ks-live.com",
+            "DOMAIN-WILDCARD,*.dyp2p-*.douyucdn2.cn",
+            "DOMAIN-WILDCARD,*.gslb.ubeethiesemo.com",
+            "DOMAIN-WILDCARD,*.mountaintoys.cn",
+            "DOMAIN-WILDCARD,*.p2p-punch-*.xxpkg.com",
+            "DOMAIN-WILDCARD,*.p2p.huya.com",
+            "DOMAIN-WILDCARD,*.p2pable-*.douyucdn.cn",
+            "DOMAIN-WILDCARD,*.p2pchunk-*.douyucdn.cn",
+            "DOMAIN-WILDCARD,*.p2ptun.qq.com",
+            "DOMAIN-WILDCARD,*.pcdn.yximgs.com",
+            "DOMAIN-WILDCARD,*.seeds*-darwin.xycdn.com",
+            "DOMAIN-WILDCARD,*.stun*.chat.bilibili.com",
+            "DOMAIN-WILDCARD,*.stun*.douyucdn.cn",
+            "DOMAIN-WILDCARD,*.stun*.qvb.qcloud.com",
+            "DOMAIN-WILDCARD,*.stun.yfp2p.net",
+            "DOMAIN-WILDCARD,*.szbdyd.com",
+            "DOMAIN-WILDCARD,*cn-*.bilivideo.cn*",
+            "DOMAIN-WILDCARD,*cn-*.bilivideo.com*",
+            "DOMAIN-WILDCARD,*p2p*douyucdn.cn",
+            "DOMAIN-WILDCARD,*p2p*douyucdn.cn*",
+            "DOMAIN-WILDCARD,*p2p*gslb*",
+            "DOMAIN-WILDCARD,*p2p*qq.com",
+            "DOMAIN-WILDCARD,*p2p*qq.com*",
+            "DOMAIN-WILDCARD,*pcdn*.xxpkg.com",
+            "DOMAIN-WILDCARD,*pcdn*biliapi.net",
+            "DOMAIN-WILDCARD,*pcdn*biliapi.net*",
+            "DOMAIN-WILDCARD,*pcdn*youku.com",
+            "DOMAIN-WILDCARD,*pcdn*youku.com*",
+            "DOMAIN-WILDCARD,?*-p2p-?*.pull.yximgs.com",
+            "DOMAIN-WILDCARD,?*-p2p-pull.live-voip.com",
+            "DOMAIN-WILDCARD,?*-p2p-pull.video-voip.com",
+            "DOMAIN-WILDCARD,?*-p2p.pull.yximgs.com",
+            "DOMAIN-WILDCARD,apd-*.teg.tencent-cloud.net",
+            "DOMAIN-WILDCARD,config-p2p-*.vcloud.ks-live.com",
+            "DOMAIN-WILDCARD,dyp2p-*.douyucdn.cn",
+            "DOMAIN-WILDCARD,dyp2p-*.douyucdn2.cn",
+            "DOMAIN-WILDCARD,p2p*.qq.com",
+            "DOMAIN-WILDCARD,p2p-*.douyucdn.cn",
+            "DOMAIN-WILDCARD,p2p-punch-*.xxpkg.com",
+            "DOMAIN-WILDCARD,p2pable-*.douyucdn.cn",
+            "DOMAIN-WILDCARD,p2pchunk-*.douyucdn.cn",
+            "DOMAIN-WILDCARD,p2plive-*.douyucdn.cn",
+            "DOMAIN-WILDCARD,seeds*-darwin.xycdn.com",
+            "DOMAIN-WILDCARD,stun*.chat.bilibili.com",
+            "DOMAIN-WILDCARD,stun*.douyucdn.cn",
+            "DOMAIN-WILDCARD,stun*.qvb.qcloud.com",
+            "DOMAIN-WILDCARD,upos-sz-302*.bilivideo.com"
+          ],
+          "total": 220
+        },
+        "sing-box": {
+          "unrepresented": [],
+          "total": 269
+        }
+      }
+    },
+    "Ads": {
+      "input_rules": 842,
+      "input_types": {
+        "DOMAIN": 160,
+        "DOMAIN-SUFFIX": 681,
+        "DOMAIN-KEYWORD": 0,
+        "DOMAIN-WILDCARD": 0,
+        "DOMAIN-REGEX": 1
+      },
+      "removed_from_other_rulesets": 370,
+      "affected_rulesets": 25,
+      "removed_by_ruleset": {
+        "AI Intl": {
+          "exact": 6,
+          "suffix": 0,
+          "total": 6
+        },
+        "Alibaba": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "Aliyun": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "ByteDance": {
+          "exact": 0,
+          "suffix": 17,
+          "total": 17
+        },
+        "China": {
+          "exact": 0,
+          "suffix": 99,
+          "total": 99
+        },
+        "China-Native": {
+          "exact": 0,
+          "suffix": 99,
+          "total": 99
+        },
+        "DMM": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "Facebook": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "Kuaishou": {
+          "exact": 0,
+          "suffix": 3,
+          "total": 3
+        },
+        "Kuro Games": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "Media Intl": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "NetEase": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "OpenAI": {
+          "exact": 6,
+          "suffix": 0,
+          "total": 6
+        },
+        "QQ": {
+          "exact": 0,
+          "suffix": 46,
+          "total": 46
+        },
+        "Sina": {
+          "exact": 0,
+          "suffix": 4,
+          "total": 4
+        },
+        "Snapchat": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "Social Intl": {
+          "exact": 0,
+          "suffix": 4,
+          "total": 4
+        },
+        "Tencent": {
+          "exact": 0,
+          "suffix": 48,
+          "total": 48
+        },
+        "VK": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "Weixin": {
+          "exact": 0,
+          "suffix": 2,
+          "total": 2
+        },
+        "X Twitter": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "Xiaomi": {
+          "exact": 0,
+          "suffix": 14,
+          "total": 14
+        },
+        "fqnovel": {
+          "exact": 7,
+          "suffix": 0,
+          "total": 7
+        },
+        "qihoo360": {
+          "exact": 0,
+          "suffix": 4,
+          "total": 4
+        },
+        "umeng": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        }
+      },
+      "domain_rules": 841,
+      "empty_rulesets": [
+        "DMM"
+      ],
+      "precedence": "pcdn > Ads > Telemetry > broad direct or platform rules",
+      "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
+      "broad_match_examples": [],
+      "removed_by_higher_priority": [
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "atm.youku.com",
+          "retained_in": "pcdn"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "tpstelemetry.tencent.com",
+          "retained_in": "pcdn"
+        }
+      ],
+      "source_attribute": "@ads",
+      "upstream_raw_records": 845,
+      "upstream_raw_types": {
+        "domain": 684,
+        "full": 160,
+        "regexp": 1
+      },
+      "client_coverage": {
+        "Mihomo": {
+          "unrepresented": [],
+          "primary": "Ads.yaml",
+          "domain_only": "Ads.mrs",
+          "mrs_domain_rules": 841,
+          "additional_rules": 1,
+          "total": 842
+        },
+        "Stash": {
+          "unrepresented": [],
+          "primary": "Ads.yaml",
+          "domain_only": "Ads.mrs",
+          "mrs_domain_rules": 841,
+          "additional_rules": 1,
+          "total": 842
+        },
+        "Surge": {
+          "unrepresented": [
+            "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
+          ],
+          "total": 841
+        },
+        "Loon": {
+          "unrepresented": [
+            "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
+          ],
+          "total": 841
+        },
+        "Quantumult-X": {
+          "unrepresented": [
+            "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
+          ],
+          "total": 841
+        },
+        "Egern": {
+          "unrepresented": [],
+          "total": 842
+        },
+        "Shadowrocket": {
+          "unrepresented": [
+            "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
+          ],
+          "total": 841
+        },
+        "sing-box": {
+          "unrepresented": [],
+          "total": 842
+        }
+      }
+    },
+    "Telemetry": {
+      "input_rules": 45,
+      "input_types": {
+        "DOMAIN": 16,
+        "DOMAIN-SUFFIX": 29,
+        "DOMAIN-KEYWORD": 0,
+        "DOMAIN-WILDCARD": 0,
+        "DOMAIN-REGEX": 0
+      },
+      "removed_from_other_rulesets": 36,
+      "affected_rulesets": 18,
+      "removed_by_ruleset": {
+        "AI Intl": {
+          "exact": 4,
+          "suffix": 0,
+          "total": 4
+        },
+        "Alibaba": {
+          "exact": 0,
+          "suffix": 2,
+          "total": 2
+        },
+        "Anthropic": {
+          "exact": 2,
+          "suffix": 0,
+          "total": 2
+        },
+        "Bybit": {
+          "exact": 0,
+          "suffix": 2,
+          "total": 2
+        },
+        "ByteDance": {
+          "exact": 0,
+          "suffix": 2,
+          "total": 2
+        },
+        "China": {
+          "exact": 0,
+          "suffix": 6,
+          "total": 6
+        },
+        "China-Native": {
+          "exact": 0,
+          "suffix": 5,
+          "total": 5
+        },
+        "Cloudflare China": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "Crypto": {
+          "exact": 0,
+          "suffix": 2,
+          "total": 2
+        },
+        "Foreign Direct": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "Games Intl": {
+          "exact": 1,
+          "suffix": 0,
+          "total": 1
+        },
+        "GitHub Copilot": {
+          "exact": 2,
+          "suffix": 0,
+          "total": 2
+        },
+        "PayPal": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "Payments Intl": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "Volcengine": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "meitu": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        },
+        "osu": {
+          "exact": 1,
+          "suffix": 0,
+          "total": 1
+        },
+        "shuqi": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
+        }
+      },
+      "domain_rules": 45,
+      "empty_rulesets": [
+        "DMM"
+      ],
+      "precedence": "pcdn > Ads > Telemetry > broad direct or platform rules",
+      "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
+      "broad_match_examples": [],
+      "removed_by_higher_priority": [
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "tpstelemetry.tencent.com",
+          "retained_in": "pcdn"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "analytics-stage.wildberries.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "analytics.mobile.yandex.net",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "analytics.wildberries.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "apilog-web.acfun.cn",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "browser-intake-datadoghq.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "disney.my.sentry.io",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "error-tracking.megamarket.tech",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "log-sdk.gifshow.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "log.strm.yandex.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "log3-applog-hl.fqnovel.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "log3-applog.fqnovel.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "log5-applog-hl.fqnovel.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "log5-applog.fqnovel.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "marketplace-sentry.wb.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "mc.yandex.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "mc.yandex.net",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "mc.yango.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "metrics.21-school.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "metrika.kontur.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "o207216.ingest.sentry.io",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "o207216.ingest.us.sentry.io",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "o33249.ingest.sentry.io",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "o33249.ingest.us.sentry.io",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "o4504926511693824.ingest.sentry.io",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "rtlog3-applog-hl.fqnovel.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "rtlog3-applog.fqnovel.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "rtlog5-applog-hl.fqnovel.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "rtlog5-applog.fqnovel.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "sentry-ng.g.smailru.net",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "sentry.dev-my.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "sentry.dev-my.games",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "sentry.hetzner.company",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "sentry.iptv.rt.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "sentry.kontur.host",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "sentry.mindbox.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "sentry.ozon.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "sentry.popmechanic.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "sentry.rustore.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "sentry.sberauto.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "sentry.viqeo.tv",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "sentry.wb.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "sentry.x5.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "srch-telemeter10.g.smailru.net",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "stats.avito.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "stats.dahlmessenger.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "stats.dev.telega.info",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "stats.rustore.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "stats.telega.info",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "stats.vk-portal.net",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "tracing-http.megamarket.tech",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "web-analytics.wildberries.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN",
+          "value": "wlog.kuaishou.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "adash-c.m.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "adash-c.ut.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "adash-emas.cn-hangzhou.aliyuncs.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "adash.m.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "adash.man.aliyuncs.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "adashbc.m.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "adashbc.ut.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "adashx.m.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "adashx.ut.amap.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "adashx.ut.ele.me",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "adashx.ut.youku.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "adashx4ae.ut.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "adashx4yt.m.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "adashxgc.ut.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "adsh.m.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "alog.umeng.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "alog.umengcloud.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "alogs.umeng.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "alogus.umeng.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "analytics.163.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "analytics.cloud.unity3d.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "analytics.vpc.duolingo.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "api-secure.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "api-secure.eu.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "api-sr.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "api-sr.eu.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "api.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "api.eu.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "api2.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "appmetrica.yandex.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "appmetrica.yandex.net",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "appmetrica.yandex.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "appmetrica.yango.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "apptracer.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "assistant-api.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "assistant-api.eu.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "badjs.weixinbridge.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "beacon.cdn.qq.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "beacon.qq.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "beacon.sina.com.cn",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "beaconcdn.qq.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "browser.events.data.msn.cn",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "browser.events.data.msn.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "btrace.qq.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "bugly.qq.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "c-adash.m.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "cdn.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "cdn.eu.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "clickstream.sberbank.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "cnlogs.umeng.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "cnlogs.umengcloud.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "collector.xhamster.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "counter.yandex.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "crash.163.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "crash2.zhihu.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "crashlytics.163.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "data.mistat.india.xiaomi.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "data.mistat.intl.xiaomi.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "data.mistat.rus.xiaomi.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "data.mistat.xiaomi.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "dualstack-logs.amap.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "e.stat.ykimg.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "engagement-static.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "engagement-static.eu.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "extlog.snssdk.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "fclog.baidu.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "gs.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "gs.eu.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "h-adashx.ut.ele.me",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "h-adashx.ut.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "h-adashx.ut.youku.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "h-adashx4yt.ut.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "htrace.wetvinfo.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ifacelog.iqiyi.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "insights-collector.gog.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "lab.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "lab.eu.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "log-upload-os.hoyoverse.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "log-upload.mihoyo.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "log.dzen.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "log.hunantv.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "log.sina.cn",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "log.tbs.qq.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "log.v2.hunantv.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "log.zijieapi.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "log2.sina.cn",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "logger.qmai.cn",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "logs.amap.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "logupdate.avlyun.sec.miui.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "lstat.youku.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "m-adash.m.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "mbdlog.iqiyi.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "mc.yandex.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "metrics.duolingo.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "metrics.viqeo.tv",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "metrika.yandex.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "metrika.yandex.net",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "metrika.yandex.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "monitor.music.qq.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "monitor.uu.qq.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "mtrace.qq.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "nelreports.net",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "p-log.ykimg.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "passport-log.youku.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "perf-events.cloud.unity3d.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "perf.cloud.unity3d.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "pimlog.baidu.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "plbslog.umeng.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "regionconfig.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "regionconfig.eu.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "report.qqweb.qq.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "report.tencentmusic.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "retcode.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "rmonitor.qq.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "s-adashx.ut.youku.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "sbeacon.sina.com.cn",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "sentry.d.mi.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "sentry.d.xiaomi.net",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "sentry.music.163.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "slog.sina.cn",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "slog.sina.com.cn",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "sngmta.qq.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "sr-client-cfg.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "sr-client-cfg.eu.amplitude.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "stat.m.jd.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "stat.y.qq.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "stat.youku.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "statis.api.3g.youku.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "stats.music.xiaomi.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "trace.qq.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "tracking.mcdonalds.com.cn",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "trackingprd.hwwt8.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "trackserver.shuxinyc.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ulogs.umeng.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "ulogs.umengcloud.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "v6-adashx.ut.amap.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "v6-adashx.ut.cainiao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "v6-adashx.ut.ele.me",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "v6-adashx.ut.taobao.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "v6-adashx.ut.youku.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "webvisor.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "webvisor.org",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "yandex-metrica.ru",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "yandexmetrica.com",
+          "retained_in": "Ads"
+        },
+        {
+          "type": "DOMAIN-SUFFIX",
+          "value": "zhihu-web-analytics.zhihu.com",
+          "retained_in": "Ads"
+        }
+      ],
+      "source_attribute": "@telemetry",
+      "upstream_raw_records": 243,
+      "upstream_raw_types": {
+        "full": 68,
+        "domain": 175
+      },
+      "client_coverage": {
+        "Mihomo": {
+          "unrepresented": [],
+          "primary": "Telemetry.mrs",
+          "domain_only": "Telemetry.mrs",
+          "mrs_domain_rules": 45,
+          "additional_rules": 0,
+          "total": 45
+        },
+        "Stash": {
+          "unrepresented": [],
+          "primary": "Telemetry.mrs",
+          "domain_only": "Telemetry.mrs",
+          "mrs_domain_rules": 45,
+          "additional_rules": 0,
+          "total": 45
+        },
+        "Surge": {
+          "unrepresented": [],
+          "total": 45
+        },
+        "Loon": {
+          "unrepresented": [],
+          "total": 45
+        },
+        "Quantumult-X": {
+          "unrepresented": [],
+          "total": 45
+        },
+        "Egern": {
+          "unrepresented": [],
+          "total": 45
+        },
+        "Shadowrocket": {
+          "unrepresented": [],
+          "total": 45
+        },
+        "sing-box": {
+          "unrepresented": [],
+          "total": 45
+        }
+      }
+    }
+  },
+  "generated_rule_sets": 828,
   "client_formats": {
     "Mihomo": ".mrs",
     "Stash": ".mrs",
@@ -398,9 +1951,9 @@
         "AI Intl"
       ],
       "routing": "proxy",
-      "exact_count": 64,
+      "exact_count": 54,
       "suffix_count": 150,
-      "total": 214
+      "total": 204
     },
     {
       "name": "AMC",
@@ -553,8 +2106,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 337,
-      "total": 337
+      "suffix_count": 334,
+      "total": 334
     },
     {
       "name": "Alipay",
@@ -597,8 +2150,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 64,
-      "total": 64
+      "suffix_count": 63,
+      "total": 63
     },
     {
       "name": "Amazon Luna",
@@ -662,9 +2215,9 @@
         "AI Intl"
       ],
       "routing": "proxy",
-      "exact_count": 3,
+      "exact_count": 1,
       "suffix_count": 18,
-      "total": 21
+      "total": 19
     },
     {
       "name": "Apple China",
@@ -1147,8 +2700,8 @@
       ],
       "routing": "proxy",
       "exact_count": 2,
-      "suffix_count": 20,
-      "total": 22
+      "suffix_count": 18,
+      "total": 20
     },
     {
       "name": "ByteDance",
@@ -1158,8 +2711,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 864,
-      "total": 864
+      "suffix_count": 845,
+      "total": 845
     },
     {
       "name": "CBS News",
@@ -1390,8 +2943,8 @@
       ],
       "routing": "direct",
       "exact_count": 9,
-      "suffix_count": 48086,
-      "total": 48095
+      "suffix_count": 47997,
+      "total": 48006
     },
     {
       "name": "China Construction Bank",
@@ -1457,8 +3010,8 @@
       ],
       "routing": "direct",
       "exact_count": 9,
-      "suffix_count": 47793,
-      "total": 47802
+      "suffix_count": 47705,
+      "total": 47714
     },
     {
       "name": "Citi HK",
@@ -1534,8 +3087,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 19,
-      "total": 19
+      "suffix_count": 18,
+      "total": 18
     },
     {
       "name": "Clubhouse",
@@ -1633,8 +3186,8 @@
       ],
       "routing": "proxy",
       "exact_count": 47,
-      "suffix_count": 131,
-      "total": 178
+      "suffix_count": 129,
+      "total": 176
     },
     {
       "name": "Crypto.com",
@@ -1745,17 +3298,6 @@
       "exact_count": 4,
       "suffix_count": 0,
       "total": 4
-    },
-    {
-      "name": "DMM",
-      "canonical_name": "DMM",
-      "categories": [
-        "Media Intl"
-      ],
-      "routing": "proxy",
-      "exact_count": 0,
-      "suffix_count": 1,
-      "total": 1
     },
     {
       "name": "DUI AI",
@@ -2172,8 +3714,8 @@
       ],
       "routing": "proxy",
       "exact_count": 1,
-      "suffix_count": 394,
-      "total": 395
+      "suffix_count": 393,
+      "total": 394
     },
     {
       "name": "Facebook Messenger",
@@ -2272,8 +3814,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 295,
-      "total": 295
+      "suffix_count": 294,
+      "total": 294
     },
     {
       "name": "Fox News",
@@ -2359,9 +3901,9 @@
         "Games Intl"
       ],
       "routing": "proxy",
-      "exact_count": 109,
+      "exact_count": 108,
       "suffix_count": 729,
-      "total": 838
+      "total": 837
     },
     {
       "name": "Gamesplanet",
@@ -2436,9 +3978,9 @@
         "AI Intl"
       ],
       "routing": "proxy",
-      "exact_count": 6,
+      "exact_count": 4,
       "suffix_count": 1,
-      "total": 7
+      "total": 5
     },
     {
       "name": "Google News",
@@ -3108,8 +4650,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 34,
-      "total": 34
+      "suffix_count": 31,
+      "total": 31
     },
     {
       "name": "Kuro Games",
@@ -3119,8 +4661,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 8,
-      "total": 8
+      "suffix_count": 7,
+      "total": 7
     },
     {
       "name": "Kuro Games Intl",
@@ -3482,8 +5024,8 @@
       ],
       "routing": "proxy",
       "exact_count": 96,
-      "suffix_count": 489,
-      "total": 585
+      "suffix_count": 488,
+      "total": 584
     },
     {
       "name": "Medium",
@@ -3790,8 +5332,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 42,
-      "total": 42
+      "suffix_count": 41,
+      "total": 41
     },
     {
       "name": "NetEase Games Intl",
@@ -3998,9 +5540,9 @@
         "AI Intl"
       ],
       "routing": "proxy",
-      "exact_count": 12,
+      "exact_count": 6,
       "suffix_count": 16,
-      "total": 28
+      "total": 22
     },
     {
       "name": "OpenCode",
@@ -4131,8 +5673,8 @@
       ],
       "routing": "proxy",
       "exact_count": 1,
-      "suffix_count": 232,
-      "total": 233
+      "suffix_count": 231,
+      "total": 232
     },
     {
       "name": "PayPal China",
@@ -4153,8 +5695,8 @@
       ],
       "routing": "proxy",
       "exact_count": 37,
-      "suffix_count": 591,
-      "total": 628
+      "suffix_count": 590,
+      "total": 627
     },
     {
       "name": "Payoneer",
@@ -4384,8 +5926,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 55,
-      "total": 55
+      "suffix_count": 9,
+      "total": 9
     },
     {
       "name": "QingtingFM",
@@ -4989,8 +6531,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 30,
-      "total": 30
+      "suffix_count": 26,
+      "total": 26
     },
     {
       "name": "Skrill",
@@ -5044,8 +6586,8 @@
       ],
       "routing": "proxy",
       "exact_count": 1,
-      "suffix_count": 8,
-      "total": 9
+      "suffix_count": 7,
+      "total": 8
     },
     {
       "name": "Social Intl",
@@ -5055,8 +6597,8 @@
       ],
       "routing": "proxy",
       "exact_count": 20,
-      "suffix_count": 851,
-      "total": 871
+      "suffix_count": 847,
+      "total": 867
     },
     {
       "name": "Solscan",
@@ -5374,8 +6916,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 604,
-      "total": 604
+      "suffix_count": 556,
+      "total": 556
     },
     {
       "name": "Tencent Cloud",
@@ -5858,8 +7400,8 @@
       ],
       "routing": "proxy",
       "exact_count": 0,
-      "suffix_count": 38,
-      "total": 38
+      "suffix_count": 37,
+      "total": 37
     },
     {
       "name": "VOA",
@@ -5979,8 +7521,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 279,
-      "total": 279
+      "suffix_count": 278,
+      "total": 278
     },
     {
       "name": "WB Games",
@@ -6100,8 +7642,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 4,
-      "total": 4
+      "suffix_count": 2,
+      "total": 2
     },
     {
       "name": "Wells Fargo",
@@ -6199,8 +7741,8 @@
       ],
       "routing": "proxy",
       "exact_count": 0,
-      "suffix_count": 24,
-      "total": 24
+      "suffix_count": 23,
+      "total": 23
     },
     {
       "name": "Xbox",
@@ -6232,8 +7774,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 64,
-      "total": 64
+      "suffix_count": 50,
+      "total": 50
     },
     {
       "name": "Xiezuocat",
@@ -7298,9 +8840,9 @@
         "China-Native"
       ],
       "routing": "direct",
-      "exact_count": 9,
+      "exact_count": 2,
       "suffix_count": 30,
-      "total": 39
+      "total": 32
     },
     {
       "name": "gamersky",
@@ -8069,8 +9611,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 13,
-      "total": 13
+      "suffix_count": 12,
+      "total": 12
     },
     {
       "name": "meizu",
@@ -8233,9 +9775,9 @@
         "Games Intl"
       ],
       "routing": "proxy",
-      "exact_count": 9,
+      "exact_count": 8,
       "suffix_count": 0,
-      "total": 9
+      "total": 8
     },
     {
       "name": "petrochina",
@@ -8344,8 +9886,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 110,
-      "total": 110
+      "suffix_count": 106,
+      "total": 106
     },
     {
       "name": "qimao",
@@ -8498,8 +10040,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 11,
-      "total": 11
+      "suffix_count": 10,
+      "total": 10
     },
     {
       "name": "sinopec",
@@ -8839,8 +10381,8 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 11,
-      "total": 11
+      "suffix_count": 10,
+      "total": 10
     },
     {
       "name": "upai",
@@ -9334,8 +10876,30 @@
       ],
       "routing": "reject",
       "exact_count": 7,
-      "suffix_count": 162,
-      "total": 169
+      "suffix_count": 163,
+      "total": 170
+    },
+    {
+      "name": "Ads",
+      "canonical_name": "Ads",
+      "categories": [
+        "Ads"
+      ],
+      "routing": "reject",
+      "exact_count": 160,
+      "suffix_count": 681,
+      "total": 841
+    },
+    {
+      "name": "Telemetry",
+      "canonical_name": "Telemetry",
+      "categories": [
+        "Telemetry"
+      ],
+      "routing": "reject",
+      "exact_count": 16,
+      "suffix_count": 29,
+      "total": 45
     }
   ]
 }

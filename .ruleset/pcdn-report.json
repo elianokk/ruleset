@@ -1,11 +1,11 @@
 {
-  "input_rules": 276,
+  "input_rules": 269,
   "input_types": {
-    "DOMAIN": 11,
-    "DOMAIN-SUFFIX": 169,
+    "DOMAIN": 7,
+    "DOMAIN-SUFFIX": 163,
     "DOMAIN-KEYWORD": 50,
-    "DOMAIN-WILDCARD": 33,
-    "DOMAIN-REGEX": 13
+    "DOMAIN-WILDCARD": 35,
+    "DOMAIN-REGEX": 14
   },
   "removed_from_other_rulesets": 123,
   "affected_rulesets": 11,
@@ -66,9 +66,11 @@
       "total": 3
     }
   },
-  "domain_rules": 169,
-  "empty_rulesets": [],
-  "precedence": "pcdn before broad direct or platform rules",
+  "domain_rules": 170,
+  "empty_rulesets": [
+    "DMM"
+  ],
+  "precedence": "pcdn > Ads > Telemetry > broad direct or platform rules",
   "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
   "broad_match_examples": [
     "ipcdn.apple.com",
@@ -76,50 +78,46 @@
     "dmcdn.net",
     "keepcdn.com"
   ],
+  "removed_by_higher_priority": [],
+  "source_attribute": null,
   "client_coverage": {
     "Mihomo": {
       "unrepresented": [],
       "primary": "pcdn.yaml",
-      "aliases": [
-        "pcdn-extra.yaml"
-      ],
       "domain_only": "pcdn.mrs",
-      "mrs_domain_rules": 169,
-      "additional_rules": 96,
-      "total": 265
+      "mrs_domain_rules": 170,
+      "additional_rules": 99,
+      "total": 269
     },
     "Stash": {
       "unrepresented": [],
       "primary": "pcdn.yaml",
-      "aliases": [
-        "pcdn-extra.yaml"
-      ],
       "domain_only": "pcdn.mrs",
-      "mrs_domain_rules": 169,
-      "additional_rules": 96,
-      "total": 265
+      "mrs_domain_rules": 170,
+      "additional_rules": 99,
+      "total": 269
     },
     "Surge": {
       "unrepresented": [
         "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
       ],
-      "total": 265
+      "total": 270
     },
     "Loon": {
       "unrepresented": [
         "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
       ],
-      "total": 265
+      "total": 270
     },
     "Quantumult-X": {
       "unrepresented": [
         "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
       ],
-      "total": 265
+      "total": 270
     },
     "Egern": {
       "unrepresented": [],
-      "total": 265
+      "total": 269
     },
     "Shadowrocket": {
       "unrepresented": [
@@ -130,6 +128,7 @@
         "DOMAIN-WILDCARD,*.config-p2p-*.vcloud.ks-live.com",
         "DOMAIN-WILDCARD,*.dyp2p-*.douyucdn2.cn",
         "DOMAIN-WILDCARD,*.gslb.ubeethiesemo.com",
+        "DOMAIN-WILDCARD,*.mountaintoys.cn",
         "DOMAIN-WILDCARD,*.p2p-punch-*.xxpkg.com",
         "DOMAIN-WILDCARD,*.p2p.huya.com",
         "DOMAIN-WILDCARD,*.p2pable-*.douyucdn.cn",
@@ -141,6 +140,9 @@
         "DOMAIN-WILDCARD,*.stun*.douyucdn.cn",
         "DOMAIN-WILDCARD,*.stun*.qvb.qcloud.com",
         "DOMAIN-WILDCARD,*.stun.yfp2p.net",
+        "DOMAIN-WILDCARD,*.szbdyd.com",
+        "DOMAIN-WILDCARD,*cn-*.bilivideo.cn*",
+        "DOMAIN-WILDCARD,*cn-*.bilivideo.com*",
         "DOMAIN-WILDCARD,*p2p*douyucdn.cn",
         "DOMAIN-WILDCARD,*p2p*douyucdn.cn*",
         "DOMAIN-WILDCARD,*p2p*gslb*",
@@ -171,11 +173,11 @@
         "DOMAIN-WILDCARD,stun*.qvb.qcloud.com",
         "DOMAIN-WILDCARD,upos-sz-302*.bilivideo.com"
       ],
-      "total": 219
+      "total": 220
     },
     "sing-box": {
       "unrepresented": [],
-      "total": 265
+      "total": 269
     }
   }
 }

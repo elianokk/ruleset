@@ -52,7 +52,6 @@ domain_set:
   - roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
   - roblox-poc.global.ssl.fastly.net
   - robloxcorp.s.llnwi.net
-  - sentry.ppy.sh
   - spectator.ppy.sh
   - square-enix-games.com
   - square-enix.com

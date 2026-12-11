@@ -10,7 +10,44 @@ def wildcard_regex(value):
 
 
 def regex_globs(value):
-    values = [value.replace('(video|live)', part) for part in ('video', 'live')] if '(video|live)' in value else [value]
+    values = [value]
+    while True:
+        expanded = []
+        changed = False
+        for pattern in values:
+            group = re.search(r"\((?:\?:)?([a-zA-Z0-9_-]+(?:\|[a-zA-Z0-9_-]+)+)\)", pattern)
+            if group:
+                changed = True
+                expanded.extend(pattern[:group.start()] + part + pattern[group.end():]
+                                for part in group.group(1).split('|'))
+            else:
+                expanded.append(pattern)
+        values = expanded
+        if not changed:
+            break
+    unwrapped = []
+    for pattern in values:
+        while pattern.startswith('(') and pattern.endswith(')'):
+            depth, escaped, enclosed = 0, False, True
+            for i, char in enumerate(pattern):
+                if escaped:
+                    escaped = False
+                    continue
+                if char == chr(92):
+                    escaped = True
+                    continue
+                if char == '(':
+                    depth += 1
+                elif char == ')':
+                    depth -= 1
+                if depth == 0 and i != len(pattern) - 1:
+                    enclosed = False
+                    break
+            if not enclosed:
+                break
+            pattern = pattern[1:-1]
+        unwrapped.append(pattern)
+    values = unwrapped
     result = []
     for pattern in values:
         anchored_start, anchored_end = pattern.startswith('^'), pattern.endswith('$')
@@ -36,7 +73,7 @@ class Rules:
         for n, raw in enumerate(text.splitlines(), 1):
             if not raw.strip(): continue
             kind, sep, value = raw.strip().partition(',')
-            if not sep or kind not in self.values or not value or ',' in value:
+            if not sep or kind not in self.values or not value or (',' in value and kind != 'DOMAIN-REGEX'):
                 raise ValueError(f'invalid PCDN rule at line {n}')
             if kind in {'DOMAIN', 'DOMAIN-SUFFIX'}:
                 from build import RULE_DOMAIN_RE
@@ -66,12 +103,12 @@ class Rules:
 
     def singbox_extra(self):
         regex = self.values['DOMAIN-REGEX'] | {wildcard_regex(v) for v in self.values['DOMAIN-WILDCARD']}
-        return {'domain_keyword': sorted(self.values['DOMAIN-KEYWORD']), 'domain_regex': sorted(regex)}
+        return {k: v for k, v in {'domain_keyword': sorted(self.values['DOMAIN-KEYWORD']), 'domain_regex': sorted(regex)}.items() if v}
 
     def text_extra(self, client):
         if client in {'Mihomo', 'Stash'}:
             return ([f'DOMAIN-KEYWORD,{v}' for v in sorted(self.values['DOMAIN-KEYWORD'])] +
-                    [f'DOMAIN-REGEX,{v}' for v in self.singbox_extra()['domain_regex']], [])
+                    [f'DOMAIN-REGEX,{v}' for v in self.singbox_extra().get('domain_regex', [])], [])
         if client == 'Egern': return self.singbox_extra(), []
         keywords = sorted(self.values['DOMAIN-KEYWORD'])
         wildcards = set(self.values['DOMAIN-WILDCARD']); missing = []
@@ -95,48 +132,51 @@ def load(path=None):
     return Rules((path or STATE / 'pcdn.txt').read_text('utf-8-sig'))
 
 
-def prepare(rows, rules):
+def prepare(rows, rules, name='pcdn', protected=()):
     from build import compact
     exact, suffix = set(rules.values['DOMAIN']), set(rules.values['DOMAIN-SUFFIX'])
     removed = {}
     for row in rows:
+        if row['name'] in protected:
+            continue
         ex = {d for d in row['exact'] if rules.declared_match(d)}
         su = {d for d in row['suffix'] if rules.declared_match(d, suffix=True)}
         row['exact'].difference_update(ex); row['suffix'].difference_update(su)
         exact.update(ex); suffix.update(su)
         if ex or su: removed[row['output_name']] = {'exact': len(ex), 'suffix': len(su), 'total': len(ex) + len(su)}
     ex, su = compact(exact, suffix)
-    rows.append({'name': 'pcdn', 'output_name': 'pcdn', 'categories': ['PCDN'], 'exact': set(ex), 'suffix': set(su)})
+    rows.append({'name': name, 'output_name': name, 'categories': ['PCDN' if name == 'pcdn' else name], 'exact': set(ex), 'suffix': set(su)})
     return {'input_rules': sum(map(len, rules.values.values())),
             'input_types': {k: len(v) for k, v in rules.values.items()},
             'removed_from_other_rulesets': sum(v['total'] for v in removed.values()),
             'affected_rulesets': len(removed), 'removed_by_ruleset': removed,
             'domain_rules': len(ex) + len(su),
             'empty_rulesets': [r['output_name'] for r in rows if not r['exact'] and not r['suffix']],
-            'precedence': 'pcdn before broad direct or platform rules',
+            'precedence': 'pcdn > Ads > Telemetry > broad direct or platform rules',
             'deduplication': 'explicit exact/suffix rules only; keyword or regex matches do not infer ownership',
             'broad_match_examples': [d for d in ['ipcdn.apple.com','tripcdn.cn','dmcdn.net','keepcdn.com'] if rules.matches(d)]}
 
 
-def render(root, rules, report):
+def render(root, rules, report, name='pcdn'):
     from build import CLIENTS, write_if_changed
     report['client_coverage'] = {}
     for client in CLIENTS:
         extra, missing = rules.text_extra(client) if client != 'sing-box' else (rules.singbox_extra(), [])
         info = {'unrepresented': missing}
         if client in {'Mihomo', 'Stash'}:
-            source = json.loads((root / 'sing-box' / 'pcdn.json').read_text('utf-8'))['rules'][0]
+            source = json.loads((root / 'sing-box' / (name + '.json')).read_text('utf-8'))['rules'][0]
             domains = ([f'DOMAIN,{v}' for v in source.get('domain', [])] +
                        [f'DOMAIN-SUFFIX,{v}' for v in source.get('domain_suffix', [])])
             payload = domains + extra
             content = 'payload:\n' + ''.join('  - ' + json.dumps(v, ensure_ascii=False) + '\n' for v in payload)
-            for filename in ('pcdn.yaml', 'pcdn-extra.yaml'):
-                write_if_changed(root / client / filename, content.encode())
-            info.update({'primary': 'pcdn.yaml', 'aliases': ['pcdn-extra.yaml'],
-                         'domain_only': 'pcdn.mrs', 'mrs_domain_rules': report['domain_rules'],
+            if extra:
+                write_if_changed(root / client / (name + '.yaml'), content.encode())
+            else:
+                (root / client / (name + '.yaml')).unlink(missing_ok=True)
+            info.update({'primary': name + ('.yaml' if extra else '.mrs'), 'domain_only': name + '.mrs', 'mrs_domain_rules': report['domain_rules'],
                          'additional_rules': len(extra), 'total': len(payload)})
         elif client == 'Egern':
-            path = root / client / 'pcdn.yaml'
+            path = root / client / (name + '.yaml')
             content = path.read_text('utf-8')
             for key, values in extra.items():
                 content += key + '_set:\n' + ''.join('  - ' + json.dumps(v) + '\n' for v in values)
@@ -145,9 +185,9 @@ def render(root, rules, report):
         elif client == 'sing-box':
             info.update({'total': report['domain_rules'] + sum(map(len, extra.values()))})
         else:
-            ext = CLIENTS[client]; path = root / client / ('pcdn' + ext)
+            ext = CLIENTS[client]; path = root / client / (name + ext)
             content = path.read_text('utf-8') + ''.join(v + '\n' for v in extra)
             write_if_changed(path, content.encode())
             info.update({'total': report['domain_rules'] + len(extra)})
         report['client_coverage'][client] = info
-    write_if_changed(root / '.ruleset' / 'pcdn-report.json', (json.dumps(report, ensure_ascii=False, indent=2) + '\n').encode())
+    write_if_changed(root / '.ruleset' / (name.lower() + '-report.json'), (json.dumps(report, ensure_ascii=False, indent=2) + '\n').encode())

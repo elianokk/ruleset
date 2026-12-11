@@ -51,7 +51,6 @@ host,prodforza.blob.core.windows.net,proxy
 host,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com,proxy
 host,roblox-poc.global.ssl.fastly.net,proxy
 host,robloxcorp.s.llnwi.net,proxy
-host,sentry.ppy.sh,proxy
 host,spectator.ppy.sh,proxy
 host,square-enix-games.com,proxy
 host,square-enix.com,proxy

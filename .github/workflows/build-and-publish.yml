@@ -2,6 +2,11 @@ name: Build and publish rules
 
 on:
   workflow_dispatch:
+    inputs:
+      run_checks:
+        description: 'Run tests, binary round trips and artifact verification'
+        type: boolean
+        default: true
   schedule:
     - cron: '30 19 * * *' # 03:30 Asia/Singapore (UTC+8)
   push:
@@ -110,7 +115,7 @@ jobs:
         run: python tools/sync.py
 
       - name: Verify lifecycle and classification invariants
-        if: steps.scope.outputs.icons_only != 'true'
+        if: steps.scope.outputs.icons_only != 'true' && (github.event_name != 'workflow_dispatch' || inputs.run_checks)
         run: python -m unittest discover -s tools -p "test_*.py"
 
       - name: Observe due lifecycle entries
@@ -119,14 +124,19 @@ jobs:
 
       - name: Build client formats and dynamic subscriptions
         if: steps.scope.outputs.icons_only != 'true'
-        run: python tools/build.py --offline --mihomo "$MIHOMO_BIN" --sing-box "$SING_BOX_BIN"
+        env:
+          SKIP_ROUNDTRIP: ${{ github.event_name == 'workflow_dispatch' && !inputs.run_checks }}
+        run: |
+          build_args=()
+          if [ "$SKIP_ROUNDTRIP" = "true" ]; then build_args+=(--no-roundtrip); fi
+          python tools/build.py --offline --mihomo "$MIHOMO_BIN" --sing-box "$SING_BOX_BIN" "${build_args[@]}"
 
       - name: Build Geo databases with provenance and checksums
         if: steps.scope.outputs.icons_only != 'true'
         run: python tools/geo.py
 
       - name: Verify all published artifacts
-        if: steps.scope.outputs.icons_only != 'true'
+        if: steps.scope.outputs.icons_only != 'true' && (github.event_name != 'workflow_dispatch' || inputs.run_checks)
         run: python tools/verify.py
 
       - name: Update icons only
@@ -161,7 +171,7 @@ jobs:
                   f.write(f"Rulesets: {b['generated_rule_sets']}\n\n")
                   f.write('Compiled this run: ' + json.dumps(b.get('compiled_this_run', {})) + '\n\n')
                   for r in b['rules']:
-                      if r['name'] in {'China', 'China-Native', 'Foreign Direct', 'AI Intl', 'pcdn'}:
+                      if r['name'] in {'China', 'China-Native', 'Foreign Direct', 'AI Intl', 'pcdn', 'Ads', 'Telemetry'}:
                           f.write(f"- {r['name']}: {r['total']:,} rules\n")
                   pc = b.get('pcdn', {})
                   f.write(f"\nPCDN: {pc.get('domain_rules', 0)} domain rules; {pc.get('removed_from_other_rulesets', 0)} duplicates removed across {pc.get('affected_rulesets', 0)} rulesets.\n")

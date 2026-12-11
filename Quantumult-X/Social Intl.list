@@ -30,7 +30,6 @@ host-suffix,achat-followers-instagram.com,proxy
 host-suffix,acheter-followers-instagram.com,proxy
 host-suffix,acheterdesfollowersinstagram.com,proxy
 host-suffix,acheterfollowersinstagram.com,proxy
-host-suffix,ads-twitter.com,proxy
 host-suffix,advancediddetection.com,proxy
 host-suffix,airhorn.solutions,proxy
 host-suffix,airhornbot.com,proxy
@@ -185,7 +184,6 @@ host-suffix,facebook30.com,proxy
 host-suffix,facebook30.net,proxy
 host-suffix,facebook30.org,proxy
 host-suffix,facebook4business.com,proxy
-host-suffix,facebookads.com,proxy
 host-suffix,facebookadvertisingsecrets.com,proxy
 host-suffix,facebookatschool.com,proxy
 host-suffix,facebookawards.com,proxy
@@ -696,7 +694,6 @@ host-suffix,slackdemo.com,proxy
 host-suffix,slackhq.com,proxy
 host-suffix,snap-dev.net,proxy
 host-suffix,snap.com,proxy
-host-suffix,snapads.com,proxy
 host-suffix,snapchat.com,proxy
 host-suffix,snapkit.co,proxy
 host-suffix,sportsfacebook.com,proxy
@@ -810,7 +807,6 @@ host-suffix,viber.com,proxy
 host-suffix,viber.me,proxy
 host-suffix,viewpointsfromfacebook.com,proxy
 host-suffix,vine.co,proxy
-host-suffix,vk-analytics.ru,proxy
 host-suffix,vk-cdn.me,proxy
 host-suffix,vk-cdn.net,proxy
 host-suffix,vk-portal.net,proxy

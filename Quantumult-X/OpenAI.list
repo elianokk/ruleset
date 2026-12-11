@@ -1,9 +1,3 @@
-host,browser-intake-datadoghq.com,proxy
-host,o207216.ingest.sentry.io,proxy
-host,o207216.ingest.us.sentry.io,proxy
-host,o33249.ingest.sentry.io,proxy
-host,o33249.ingest.us.sentry.io,proxy
-host,openai.qualtrics.com,proxy
 host,openaiapi-site.azureedge.net,proxy
 host,openaiassets.blob.core.windows.net,proxy
 host,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,proxy

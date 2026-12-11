@@ -161,7 +161,6 @@ host-suffix,volcdns.pub,direct
 host-suffix,volcdsagslb.net,direct
 host-suffix,volcdsalb.net,direct
 host-suffix,volceapi.com,direct
-host-suffix,volceapplog.com,direct
 host-suffix,volcecr.com,direct
 host-suffix,volcecw.com,direct
 host-suffix,volcenginapi.com,direct

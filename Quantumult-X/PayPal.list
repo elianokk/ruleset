@@ -155,7 +155,6 @@ host-suffix,paypal.jp,proxy
 host-suffix,paypal.me,proxy
 host-suffix,paypal.so,proxy
 host-suffix,paypal.us,proxy
-host-suffix,paypalbeacon.com,proxy
 host-suffix,paypalbenefits.com,proxy
 host-suffix,paypalbrasil.com,proxy
 host-suffix,paypalcommunity.com,proxy

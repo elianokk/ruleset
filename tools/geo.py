@@ -137,7 +137,8 @@ def main():
     output={'repository':build['repository'],'resources':resources,'quality_scope':'Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.'}
     write_if_changed(manifest_path,(json.dumps(output,ensure_ascii=False,indent=2)+'\n').encode())
     write_if_changed(GEO/'SHA256SUMS',(''.join(resources[n]['sha256']+'  '+n+'\n' for n in sorted(resources))).encode())
-    write_if_changed(GEO/'README.md',b'# Geo resources\n\nCountry.mmdb and ASN.mmdb are unmodified DB-IP Lite databases (CC BY 4.0), attributed to DB-IP: https://db-ip.com/ . GeoIP.dat is the official v2fly/geoip release with its upstream CC BY-SA attribution. GeoSite.dat is generated from the same canonical rules as the client directories. See manifest.json for versions, hashes and validation.\n\nIP location does not prove where a business operates, nor whether mainland access requires a proxy.\n')
+    from docs import geo_readme
+    geo_readme()
     print(json.dumps({'geo_resources':list(resources),'geo_total_bytes':sum(x['size'] for x in resources.values()),'geosite_groups':len(entries)}))
 
 if __name__=='__main__':

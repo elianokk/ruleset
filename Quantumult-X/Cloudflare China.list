@@ -12,7 +12,6 @@ host-suffix,cloudflareanycast.net,direct
 host-suffix,cloudflarechina.cn,direct
 host-suffix,cloudflarecn.net,direct
 host-suffix,cloudflareglobal.net,direct
-host-suffix,cloudflareinsights-cn.com,direct
 host-suffix,cloudflareperf.com,direct
 host-suffix,cloudflareprod.com,direct
 host-suffix,cloudflarestaging.com,direct

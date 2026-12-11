@@ -3,26 +3,6 @@ host-suffix,97ting.com,direct
 host-suffix,acctdns.com,direct
 host-suffix,acctdns.net,direct
 host-suffix,acimg.cn,direct
-host-suffix,ad.browser.qq.com,direct
-host-suffix,ad.qq.com,direct
-host-suffix,ad.qun.qq.com,direct
-host-suffix,ad.weixin.qq.com,direct
-host-suffix,adfilter.imtt.qq.com,direct
-host-suffix,adnet.qq.com,direct
-host-suffix,adping.qq.com,direct
-host-suffix,adpm.app.qq.com,direct
-host-suffix,adsclick.qq.com,direct
-host-suffix,adsfile.qq.com,direct
-host-suffix,adshmmsg.qq.com,direct
-host-suffix,adslvfile.qq.com,direct
-host-suffix,adslvseed.qq.com,direct
-host-suffix,adsmind.apdcdn.tc.qq.com,direct
-host-suffix,adsqqclick.qq.com,direct
-host-suffix,adstestview.qq.com,direct
-host-suffix,adsview.qq.com,direct
-host-suffix,adsview2.qq.com,direct
-host-suffix,adv.app.qq.com,direct
-host-suffix,adver.qq.com,direct
 host-suffix,aegis.qq.com,direct
 host-suffix,aireads.cn,direct
 host-suffix,aitransfy.com,direct
@@ -35,9 +15,6 @@ host-suffix,apdcdn.net,direct
 host-suffix,apigwtencent.com,direct
 host-suffix,battlecare.net,direct
 host-suffix,bcfmglobal.com,direct
-host-suffix,beacon.cdn.qq.com,direct
-host-suffix,beacon.qq.com,direct
-host-suffix,beaconcdn.qq.com,direct
 host-suffix,binglianhuajianzhan.com,direct
 host-suffix,bj.file.myqcloud.com,direct
 host-suffix,bkapigw.com,direct
@@ -45,8 +22,6 @@ host-suffix,bkapps.com,direct
 host-suffix,bkclouds.cc,direct
 host-suffix,bktencent.com,direct
 host-suffix,brawlstars.cn,direct
-host-suffix,btrace.qq.com,direct
-host-suffix,bugly.qq.com,direct
 host-suffix,build9s.io,direct
 host-suffix,byodonline.com,direct
 host-suffix,cd.file.myqcloud.com,direct
@@ -126,7 +101,6 @@ host-suffix,dnsv5.com,direct
 host-suffix,doh.pub,direct
 host-suffix,dot.pub,direct
 host-suffix,dothework.cn,direct
-host-suffix,e.qq.com,direct
 host-suffix,ectencent.cn,direct
 host-suffix,ectencent.com.cn,direct
 host-suffix,edgeone.cool,direct
@@ -170,8 +144,6 @@ host-suffix,gcloudcstestonly.com,direct
 host-suffix,gclouddolphin.com,direct
 host-suffix,gcloudsdk.com,direct
 host-suffix,gcloudsvcs.com,direct
-host-suffix,gdt.qq.com,direct
-host-suffix,gdtimg.com,direct
 host-suffix,ggoplay.com,direct
 host-suffix,ggowan.com,direct
 host-suffix,gitdrone.cn,direct
@@ -196,7 +168,6 @@ host-suffix,haydaypop.cn,direct
 host-suffix,hdyxgame.com,direct
 host-suffix,hkgcloudcs.com,direct
 host-suffix,hongxiu.com,direct
-host-suffix,hq-tracking.qq.com,direct
 host-suffix,hr-welink.com,direct
 host-suffix,idcgcloudcs.com,direct
 host-suffix,idqqimg.com,direct
@@ -209,7 +180,6 @@ host-suffix,imqq.com,direct
 host-suffix,imweb.io,direct
 host-suffix,iot-tencent.com,direct
 host-suffix,isd.com,direct
-host-suffix,isdspeed.qq.com,direct
 host-suffix,ispqcloud.com,direct
 host-suffix,itopsdk.com,direct
 host-suffix,ivweb.io,direct
@@ -234,7 +204,6 @@ host-suffix,kugouvoice.com,direct
 host-suffix,kugouyouth.com,direct
 host-suffix,kuwo.cn,direct
 host-suffix,labycore.cn,direct
-host-suffix,log.tbs.qq.com,direct
 host-suffix,lrts.me,direct
 host-suffix,ludosuperstar.cn,direct
 host-suffix,ludoworld.net,direct
@@ -246,17 +215,13 @@ host-suffix,mahjongai.net,direct
 host-suffix,mahjongcup.cn,direct
 host-suffix,mahjongcup.com,direct
 host-suffix,mahjongcup.net,direct
-host-suffix,mdt.qq.com,direct
 host-suffix,metalrevolution.com,direct
 host-suffix,midasbuy.com,direct
 host-suffix,mmbizurl.cn,direct
-host-suffix,monitor.uu.qq.com,direct
-host-suffix,mpush.qq.com,direct
 host-suffix,mszdld.cn,direct
 host-suffix,mszdld.com,direct
 host-suffix,mszdld.net,direct
 host-suffix,mting.info,direct
-host-suffix,mtrace.qq.com,direct
 host-suffix,music.qq.com,direct
 host-suffix,my-imcloud.com,direct
 host-suffix,my-qcloud.com,direct
@@ -275,15 +240,12 @@ host-suffix,oracle-tencent.net,direct
 host-suffix,oracle-tencent.net.cn,direct
 host-suffix,ovscdns.com,direct
 host-suffix,ovscdns.net,direct
-host-suffix,pingjs.qq.com,direct
 host-suffix,pinyin.cn,direct
-host-suffix,pmir.3g.qq.com,direct
 host-suffix,pn1waq.com,direct
 host-suffix,proximabeta.com,direct
 host-suffix,pubghelper.com,direct
 host-suffix,pubgno1.cn,direct
 host-suffix,pubgtool.com,direct
-host-suffix,push.qq.com,direct
 host-suffix,qcloud-edumall.com,direct
 host-suffix,qcloud.com,direct
 host-suffix,qcloud.la,direct
@@ -320,7 +282,6 @@ host-suffix,qq.com.cn,direct
 host-suffix,qq.design,direct
 host-suffix,qq.wang,direct
 host-suffix,qq.xn--fiqs8s,direct
-host-suffix,qqdata.ab.qq.com,direct
 host-suffix,qqgameapp.com,direct
 host-suffix,qqgamedesign.com,direct
 host-suffix,qqmail.com,direct
@@ -331,8 +292,6 @@ host-suffix,qyunapp.com,direct
 host-suffix,qzone.com,direct
 host-suffix,readnovel.com,direct
 host-suffix,realcybertron.com,direct
-host-suffix,report.qqweb.qq.com,direct
-host-suffix,rmonitor.qq.com,direct
 host-suffix,rmwxgame.com,direct
 host-suffix,roblox.cn,direct
 host-suffix,roblox.qq.com,direct
@@ -356,7 +315,6 @@ host-suffix,sh.file.myqcloud.com,direct
 host-suffix,skydweller.cn,direct
 host-suffix,smtcdns.com,direct
 host-suffix,smtcdns.net,direct
-host-suffix,sngmta.qq.com,direct
 host-suffix,sogo.com,direct
 host-suffix,sogou-inc.com,direct
 host-suffix,sogou-op.org,direct
@@ -379,7 +337,6 @@ host-suffix,starlakelab.com,direct
 host-suffix,supercellcommunity.cn,direct
 host-suffix,supercellsupport.cn,direct
 host-suffix,syxlgame.com,direct
-host-suffix,tajs.qq.com,direct
 host-suffix,tamaegis.com,direct
 host-suffix,tapd.cn,direct
 host-suffix,tcdlive.com,direct
@@ -404,7 +361,6 @@ host-suffix,tcloudhw.com,direct
 host-suffix,tcloudhw.net,direct
 host-suffix,tcloudscdn.com,direct
 host-suffix,tcloudscdn.net,direct
-host-suffix,tcss.qq.com,direct
 host-suffix,tdnsdl1.cn,direct
 host-suffix,tdnsdl1.com.cn,direct
 host-suffix,tdnsdl2.cn,direct
@@ -463,7 +419,6 @@ host-suffix,tencent.com.cn,direct
 host-suffix,tencent.design,direct
 host-suffix,tencent.net,direct
 host-suffix,tencent.net.cn,direct
-host-suffix,tencentads.com,direct
 host-suffix,tencentapps.com,direct
 host-suffix,tencentbyod.com,direct
 host-suffix,tencentcdb.cn,direct
@@ -528,7 +483,6 @@ host-suffix,tlivepush.com,direct
 host-suffix,tlivesource.com,direct
 host-suffix,tourismshow.cn,direct
 host-suffix,tourismuser.cn,direct
-host-suffix,trace.qq.com,direct
 host-suffix,tsparkling.com,direct
 host-suffix,tx-exhibition.com,direct
 host-suffix,txbyod.com,direct
@@ -537,7 +491,6 @@ host-suffix,txlivecdn.com,direct
 host-suffix,txtyxg.com,direct
 host-suffix,txyscdn.com,direct
 host-suffix,txyscdn.net,direct
-host-suffix,ugdtimg.com,direct
 host-suffix,ultimatemusic.cn,direct
 host-suffix,um.run,direct
 host-suffix,uncnn.cn,direct
@@ -566,7 +519,6 @@ host-suffix,wesure.cn,direct
 host-suffix,wesure100.com,direct
 host-suffix,weui.io,direct
 host-suffix,wework-studio.com,direct
-host-suffix,wit.qq.com,direct
 host-suffix,wting.info,direct
 host-suffix,wxaurl.cn,direct
 host-suffix,wxcloudrun.com,direct

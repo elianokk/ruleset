@@ -41,7 +41,6 @@ host-suffix,baomitu.com,direct
 host-suffix,beifangsl.cn,direct
 host-suffix,dhrest.com,direct
 host-suffix,dhsvc.cn,direct
-host-suffix,fenxi.com,direct
 host-suffix,gamepack.cn,direct
 host-suffix,haoso.com,direct
 host-suffix,haosou.com,direct
@@ -49,8 +48,6 @@ host-suffix,haosou.com.cn,direct
 host-suffix,haosou.net,direct
 host-suffix,i360mall.com,direct
 host-suffix,ludashi.com,direct
-host-suffix,mediav.com,direct
-host-suffix,mvad.com,direct
 host-suffix,n.cn,direct
 host-suffix,namiso.com,direct
 host-suffix,nicaifu.com,direct
@@ -70,7 +67,6 @@ host-suffix,qhmsg.com,direct
 host-suffix,qhres.com,direct
 host-suffix,qhres2.com,direct
 host-suffix,qhstatic.com,direct
-host-suffix,qhupdate.com,direct
 host-suffix,qifu.com,direct
 host-suffix,qifu.tech,direct
 host-suffix,qihoo.com,direct

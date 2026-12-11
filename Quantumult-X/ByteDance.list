@@ -25,7 +25,6 @@ host-suffix,amemv.com,direct
 host-suffix,amemv.net,direct
 host-suffix,anycross.com,direct
 host-suffix,api-building.fun,direct
-host-suffix,applogcdn.com,direct
 host-suffix,arco.design,direct
 host-suffix,ark-doc-resources.cn,direct
 host-suffix,auto-validation.com,direct
@@ -112,7 +111,6 @@ host-suffix,byteactivity13.com,direct
 host-suffix,byteactivity14.com,direct
 host-suffix,byteactivity15.com,direct
 host-suffix,byteactivity16.com,direct
-host-suffix,byteadverts.com,direct
 host-suffix,byteapi.com,direct
 host-suffix,bytecdn.cn,direct
 host-suffix,bytecdn.com,direct
@@ -241,8 +239,6 @@ host-suffix,cozesdk.com,direct
 host-suffix,cozetest.cn,direct
 host-suffix,cozetest2.cn,direct
 host-suffix,cozetest3.cn,direct
-host-suffix,csjplatform.com,direct
-host-suffix,ctobsnssdk.com,direct
 host-suffix,dailygn.com,direct
 host-suffix,datawindexmarket.com,direct
 host-suffix,dbbuilding.fun,direct
@@ -252,7 +248,6 @@ host-suffix,dcarlive.com,direct
 host-suffix,dcarstatic.com,direct
 host-suffix,dcarvod.com,direct
 host-suffix,dcdapp.com,direct
-host-suffix,dig.bdurl.net,direct
 host-suffix,dongchedi.com,direct
 host-suffix,dongchediapp.com,direct
 host-suffix,doubao-dev.com,direct
@@ -506,18 +501,6 @@ host-suffix,originalimg.com,direct
 host-suffix,originalstatic.com,direct
 host-suffix,originalvod.com,direct
 host-suffix,pacmantwo.com,direct
-host-suffix,pangle.cn,direct
-host-suffix,pangolin-dsp-toutiao-b.com,direct
-host-suffix,pangolin-dsp-toutiao.com,direct
-host-suffix,pangolin-sdk-toutiao-b.com,direct
-host-suffix,pangolin-sdk-toutiao.com,direct
-host-suffix,pangolin-sdk-toutiao1.com,direct
-host-suffix,panplayable-toutiao-b.com,direct
-host-suffix,panplayable-toutiao.com,direct
-host-suffix,pglstatp-sdk-toutiao.com,direct
-host-suffix,pglstatp-snssdk-toutiao.com,direct
-host-suffix,pglstatp-toutiao-b.com,direct
-host-suffix,pglstatp-toutiao.com,direct
 host-suffix,picpic-ai.cn,direct
 host-suffix,pipix.com,direct
 host-suffix,pipixiaha.com,direct
@@ -554,7 +537,6 @@ host-suffix,searchtoutiaolive.com,direct
 host-suffix,securityfeishu.cn,direct
 host-suffix,securityfs.cn,direct
 host-suffix,shidianguji.com,direct
-host-suffix,shoppingads.cn,direct
 host-suffix,sinf-test.net,direct
 host-suffix,sinf.net,direct
 host-suffix,sinflb.net,direct
@@ -699,7 +681,6 @@ host-suffix,volcdns.pub,direct
 host-suffix,volcdsagslb.net,direct
 host-suffix,volcdsalb.net,direct
 host-suffix,volceapi.com,direct
-host-suffix,volceapplog.com,direct
 host-suffix,volcecr.com,direct
 host-suffix,volcecw.com,direct
 host-suffix,volcenginapi.com,direct
