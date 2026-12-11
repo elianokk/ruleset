@@ -1,0 +1,2 @@
+DOMAIN,flip.it
+DOMAIN,flipboard.com

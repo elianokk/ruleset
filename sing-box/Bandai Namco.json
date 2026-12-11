@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "bandainamco.co.jp",
+        "bandainamcoent.com",
+        "www.bandainamco.co.jp",
+        "www.bandainamcoent.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "cueme-api.quark.cn"
+      ],
+      "domain_suffix": [
+        "cueme.cn"
+      ]
+    }
+  ]
+}

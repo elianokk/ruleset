@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "chase.com",
+        "www.chase.com"
+      ]
+    }
+  ]
+}

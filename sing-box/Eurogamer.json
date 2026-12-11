@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "eurogamer.net",
+        "www.eurogamer.net"
+      ]
+    }
+  ]
+}

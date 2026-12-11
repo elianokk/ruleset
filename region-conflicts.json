@@ -1,0 +1,342 @@
+{
+  "source": "https://static-file-global.353355.xyz/rules/cn-additional-list.txt",
+  "held_count": 56,
+  "conflicts": [
+    {
+      "domain": "alipayplus.com",
+      "protected_rule": "alipayplus.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "cdn20.com",
+      "protected_rule": "licdn.cn.cdn20.com",
+      "protected_kind": "DOMAIN",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "genshinimpact.com",
+      "protected_rule": "genshinimpact.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc-at.com",
+      "protected_rule": "icbc-at.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc-cz.com",
+      "protected_rule": "icbc-cz.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc-ltd.com",
+      "protected_rule": "icbc-ltd.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc-uk.com",
+      "protected_rule": "icbc-uk.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc-us.com",
+      "protected_rule": "icbc-us.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.ae",
+      "protected_rule": "icbc.ae",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.be",
+      "protected_rule": "icbc.be",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.co.id",
+      "protected_rule": "icbc.co.id",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.co.jp",
+      "protected_rule": "icbc.co.jp",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.co.kr",
+      "protected_rule": "icbc.co.kr",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.co.nl",
+      "protected_rule": "icbc.co.nl",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.com.au",
+      "protected_rule": "icbc.com.au",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.com.es",
+      "protected_rule": "icbc.com.es",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.com.kh",
+      "protected_rule": "icbc.com.kh",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.com.kw",
+      "protected_rule": "icbc.com.kw",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.com.la",
+      "protected_rule": "icbc.com.la",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.com.mm",
+      "protected_rule": "icbc.com.mm",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.com.mo",
+      "protected_rule": "icbc.com.mo",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.com.mx",
+      "protected_rule": "icbc.com.mx",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.com.pe",
+      "protected_rule": "icbc.com.pe",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.com.pk",
+      "protected_rule": "icbc.com.pk",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.com.qa",
+      "protected_rule": "icbc.com.qa",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.com.sg",
+      "protected_rule": "icbc.com.sg",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.com.vn",
+      "protected_rule": "icbc.com.vn",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.de",
+      "protected_rule": "icbc.de",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.eu",
+      "protected_rule": "icbc.eu",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbc.lu",
+      "protected_rule": "icbc.lu",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbcalmaty.kz",
+      "protected_rule": "icbcalmaty.kz",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbcasia.com",
+      "protected_rule": "icbcasia.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbcbr.com.br",
+      "protected_rule": "icbcbr.com.br",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbci.com.hk",
+      "protected_rule": "icbci.com.hk",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbcindia.com",
+      "protected_rule": "icbcindia.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbcit.com",
+      "protected_rule": "icbcit.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbclondon.com",
+      "protected_rule": "icbclondon.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbcme.ae",
+      "protected_rule": "icbcme.ae",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbcmoscow.ru",
+      "protected_rule": "icbcmoscow.ru",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbcmy.com",
+      "protected_rule": "icbcmy.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbcnz.com",
+      "protected_rule": "icbcnz.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbcpanama.com",
+      "protected_rule": "icbcpanama.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbcparis.fr",
+      "protected_rule": "icbcparis.fr",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbcpl.com",
+      "protected_rule": "icbcpl.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbcswiss.com",
+      "protected_rule": "icbcswiss.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbcthai.com",
+      "protected_rule": "icbcthai.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbkfs.com",
+      "protected_rule": "icbkfs.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "icbkus.com",
+      "protected_rule": "icbkus.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "joox.com",
+      "protected_rule": "joox.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "n0vadesktop.com",
+      "protected_rule": "n0vadesktop.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "qq.com",
+      "protected_rule": "wetv.qq.com",
+      "protected_kind": "DOMAIN",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "qtlglb.com",
+      "protected_rule": "steam.eca.qtlglb.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "weibo.com",
+      "protected_rule": "th.weibo.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "wetv.vip",
+      "protected_rule": "wetv.vip",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "wetvinfo.com",
+      "protected_rule": "wetvinfo.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "z.ai",
+      "protected_rule": "z.ai",
+      "protected_kind": "DOMAIN",
+      "action": "held_from_China-Native"
+    }
+  ]
+}

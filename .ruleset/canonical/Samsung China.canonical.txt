@@ -1,0 +1,2 @@
+DOMAIN-SUFFIX,samsung.com.cn
+DOMAIN-SUFFIX,samsungeshop.com.cn

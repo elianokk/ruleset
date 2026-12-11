@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "anker.com.cn",
+        "ankerwork.cn",
+        "eufycn.com",
+        "eufymake.com.cn",
+        "soundcore.com.cn"
+      ]
+    }
+  ]
+}

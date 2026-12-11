@@ -1,0 +1,2 @@
+DOMAIN,payoneer.com
+DOMAIN,www.payoneer.com

@@ -1,0 +1,14 @@
+host-suffix,dns.pub,direct
+host-suffix,dnsapi.cn,direct
+host-suffix,dnspod.cn,direct
+host-suffix,dnspod.com,direct
+host-suffix,dnspod.com.cn,direct
+host-suffix,dnspod.mobi,direct
+host-suffix,dnspod.net,direct
+host-suffix,dnspod.org,direct
+host-suffix,dnsv2.com,direct
+host-suffix,dnsv3.com,direct
+host-suffix,dnsv4.com,direct
+host-suffix,dnsv5.com,direct
+host-suffix,doh.pub,direct
+host-suffix,dot.pub,direct

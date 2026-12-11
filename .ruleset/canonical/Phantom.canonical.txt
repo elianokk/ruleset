@@ -1,0 +1,2 @@
+DOMAIN,phantom.app
+DOMAIN,phantom.com

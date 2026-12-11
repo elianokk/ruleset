@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "didi.cn",
+        "didialift.com",
+        "didichuxing.com",
+        "didistatic.com",
+        "diditaxi.com.cn",
+        "hongyibo.com.cn",
+        "udache.com",
+        "xiaojukeji.com"
+      ]
+    }
+  ]
+}

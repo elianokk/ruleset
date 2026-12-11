@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "skrill.com",
+        "www.skrill.com"
+      ]
+    }
+  ]
+}

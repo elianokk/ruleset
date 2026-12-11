@@ -1,0 +1,2 @@
+DOMAIN,amazonmusic.com
+DOMAIN,music.amazon.com

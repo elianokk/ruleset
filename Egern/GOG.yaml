@@ -1,0 +1,9 @@
+domain_set:
+  - gog-cdn-lumen.secure2.footprint.net
+  - gog-cdn.akamaized.net
+
+domain_suffix_set:
+  - gog-services.com
+  - gog-statics.com
+  - gog.com
+  - gogalaxy.com

@@ -1,0 +1,2 @@
+DOMAIN,pancake.xyz
+DOMAIN,pancakeswap.finance

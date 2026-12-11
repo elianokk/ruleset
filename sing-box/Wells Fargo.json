@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "wellsfargo.com",
+        "www.wellsfargo.com"
+      ]
+    }
+  ]
+}

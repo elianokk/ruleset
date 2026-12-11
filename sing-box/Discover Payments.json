@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "discoverglobalnetwork.com",
+        "www.discoverglobalnetwork.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+name: Build and publish rules
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 19 * * *' # 03:30 Asia/Singapore (UTC+8)
+  push:
+    branches: [main]
+    paths:
+      - 'icons/**'
+      - '.ruleset/canonical/**'
+      - '.ruleset/registry/**'
+      - '.ruleset/manifest.json'
+      - 'tools/**'
+      - '.github/workflows/build-and-publish.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ruleset-build-main
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Checkout main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Detect icon-only changes
+        id: scope
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+        run: |
+          python - <<'PY'
+          import os, subprocess
+          before = os.getenv('BEFORE_SHA', '')
+          only_icons = False
+          if os.environ['EVENT_NAME'] == 'push' and before and set(before) != {'0'}:
+              files = subprocess.check_output(['git', 'diff', '--name-only', before, 'HEAD'], text=True).splitlines()
+              only_icons = bool(files) and all(p.startswith('icons/') for p in files)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('icons_only=' + str(only_icons).lower() + '\n')
+          print('Icon-only run:', only_icons)
+          PY
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+
+      - name: Install pinned dependencies
+        if: steps.scope.outputs.icons_only != 'true'
+        run: python -m pip install --requirement tools/requirements.txt
+
+      - name: Restore pinned compilers
+        if: steps.scope.outputs.icons_only != 'true'
+        id: compilers
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/ruleset-bin
+          key: ruleset-compilers-${{ runner.os }}-mihomo-1.19.34-sing-box-1.14.8-v1
+
+      - name: Download and verify pinned rule compilers
+        if: steps.scope.outputs.icons_only != 'true' && steps.compilers.outputs.cache-hit != 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ruleset-bin/mihomo" "$RUNNER_TEMP/ruleset-bin/sing-box"
+          curl --fail --location --retry 3 --retry-all-errors \
+            'https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1.19.34.gz' \
+            --output "$RUNNER_TEMP/mihomo.gz"
+          echo '223fab877e5795ce780ba39902e5f0b1113c1256ae244a7160f1165e017e9ccc  '"$RUNNER_TEMP/mihomo.gz" | sha256sum --check
+          gzip -dc "$RUNNER_TEMP/mihomo.gz" > "$RUNNER_TEMP/ruleset-bin/mihomo/mihomo"
+          chmod +x "$RUNNER_TEMP/ruleset-bin/mihomo/mihomo"
+          curl --fail --location --retry 3 --retry-all-errors \
+            'https://github.com/SagerNet/sing-box/releases/download/v1.14.8/sing-box_1.14.8_linux_amd64.deb' \
+            --output "$RUNNER_TEMP/sing-box.deb"
+          echo 'f535e965da1d2a64a76eac82b1a54f1c16b4ce4ca737e9c87c6416779cc5974c  '"$RUNNER_TEMP/sing-box.deb" | sha256sum --check
+          dpkg-deb -x "$RUNNER_TEMP/sing-box.deb" "$RUNNER_TEMP/ruleset-bin/sing-box"
+
+      - name: Locate compilers
+        if: steps.scope.outputs.icons_only != 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/ruleset-bin/mihomo/mihomo" -v
+          "$RUNNER_TEMP/ruleset-bin/sing-box/usr/bin/sing-box" version
+          echo "MIHOMO_BIN=$RUNNER_TEMP/ruleset-bin/mihomo/mihomo" >> "$GITHUB_ENV"
+          echo "SING_BOX_BIN=$RUNNER_TEMP/ruleset-bin/sing-box/usr/bin/sing-box" >> "$GITHUB_ENV"
+
+      - name: Fetch and validate the China domain source
+        if: steps.scope.outputs.icons_only != 'true'
+        run: python tools/build.py --fetch-only
+
+      - name: Synchronize traceable community sources and classify changes
+        if: steps.scope.outputs.icons_only != 'true'
+        run: python tools/sync.py
+
+      - name: Verify lifecycle and classification invariants
+        if: steps.scope.outputs.icons_only != 'true'
+        run: python tools/test_pipeline.py
+
+      - name: Observe due lifecycle entries
+        if: steps.scope.outputs.icons_only != 'true'
+        run: python tools/lifecycle.py
+
+      - name: Build client formats and dynamic subscriptions
+        if: steps.scope.outputs.icons_only != 'true'
+        run: python tools/build.py --offline --mihomo "$MIHOMO_BIN" --sing-box "$SING_BOX_BIN"
+
+      - name: Build Geo databases with provenance and checksums
+        if: steps.scope.outputs.icons_only != 'true'
+        run: python tools/geo.py
+
+      - name: Verify all published artifacts
+        if: steps.scope.outputs.icons_only != 'true'
+        run: python tools/verify.py
+
+      - name: Update icons only
+        if: steps.scope.outputs.icons_only == 'true'
+        run: python tools/docs.py --icons-only
+
+      - name: Commit rules, resources and persistent state
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then
+            echo 'No generated changes to publish.'
+            exit 0
+          fi
+          git commit -m 'chore: refresh rules, resources and persistent state'
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Write run summary
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+              p = Path('.ruleset/build-manifest.json')
+              if p.exists():
+                  b = json.loads(p.read_text())
+                  f.write(f"Rulesets: {b['generated_rule_sets']}\n\n")
+                  f.write('Compiled this run: ' + json.dumps(b.get('compiled_this_run', {})) + '\n\n')
+                  for r in b['rules']:
+                      if r['name'] in {'China', 'China-Native', 'Foreign Direct', 'AI Intl'}:
+                          f.write(f"- {r['name']}: {r['total']:,} rules\n")
+              p = Path('.ruleset/lifecycle-report.json')
+              if p.exists():
+                  b = json.loads(p.read_text())
+                  f.write(f"\nLifecycle: {b['probed']} probed; {b['dead_records']} confirmed dead; {b['backlog']} due backlog.\n")
+          PY

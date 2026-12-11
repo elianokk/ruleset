@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "esp8266.cn",
+        "esp8266.com.cn",
+        "espressif.cn",
+        "espressif.com.cn"
+      ]
+    }
+  ]
+}

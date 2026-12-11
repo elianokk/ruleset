@@ -1,0 +1,2 @@
+DOMAIN,remitly.com
+DOMAIN,www.remitly.com

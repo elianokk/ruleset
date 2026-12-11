@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "welab.bank",
+        "www.welab.bank"
+      ]
+    }
+  ]
+}

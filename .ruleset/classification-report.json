@@ -1,0 +1,5983 @@
+{
+  "raw_records": 41522,
+  "parse_errors": [],
+  "category_files_scanned": [
+    "category-acg",
+    "category-ads",
+    "category-ads-all",
+    "category-ads-and-telemetry",
+    "category-ads-ir",
+    "category-ai-!cn",
+    "category-ai-chat-!cn",
+    "category-ai-cn",
+    "category-ai-ru",
+    "category-android-app-download",
+    "category-anticensorship",
+    "category-antivirus",
+    "category-automobile-cn",
+    "category-bank-cn",
+    "category-bank-ir",
+    "category-bank-jp",
+    "category-bank-mm",
+    "category-bank-ru",
+    "category-betting-ru",
+    "category-blog-cn",
+    "category-bourse-ir",
+    "category-browser-!cn",
+    "category-cas",
+    "category-cdn-!cn",
+    "category-cdn-cn",
+    "category-cn-expat",
+    "category-collaborate-cn",
+    "category-communication",
+    "category-companies",
+    "category-consent-management",
+    "category-container",
+    "category-cryptocurrency",
+    "category-ddns",
+    "category-dev",
+    "category-dev-cn",
+    "category-documents-cn",
+    "category-doh",
+    "category-ecommerce",
+    "category-ecommerce-ru",
+    "category-education-cn",
+    "category-education-ir",
+    "category-education-ru",
+    "category-electronic-cn",
+    "category-emby",
+    "category-enhance-gaming",
+    "category-enterprise-query-platform-cn",
+    "category-entertainment",
+    "category-entertainment-cn",
+    "category-entertainment-ru",
+    "category-finance",
+    "category-flight-simulator",
+    "category-food-cn",
+    "category-forums",
+    "category-forums-ir",
+    "category-forums-ru",
+    "category-game-accelerator-cn",
+    "category-game-platforms-download",
+    "category-games",
+    "category-games-!cn",
+    "category-games-cn",
+    "category-gov-ir",
+    "category-gov-ru",
+    "category-hospital-cn",
+    "category-httpdns-cn",
+    "category-insurance-ir",
+    "category-ip-geo-detect",
+    "category-ipfs",
+    "category-ir",
+    "category-logistics-cn",
+    "category-media",
+    "category-media-cn",
+    "category-media-ir",
+    "category-media-ru",
+    "category-media-ru-blocked",
+    "category-medicine-ru",
+    "category-mobile-repair",
+    "category-mooc-cn",
+    "category-netdisk-!cn",
+    "category-netdisk-cn",
+    "category-network-security-cn",
+    "category-news-ir",
+    "category-novel",
+    "category-ntp",
+    "category-ntp-cn",
+    "category-ntp-jp",
+    "category-number-verification-cn",
+    "category-olympiad-in-informatics",
+    "category-orgs",
+    "category-outsource-cn",
+    "category-password-management",
+    "category-payment-ir",
+    "category-porn",
+    "category-proxy-tunnels",
+    "category-pt",
+    "category-public-tracker",
+    "category-remote-control",
+    "category-retail-ru",
+    "category-ru",
+    "category-scholar-!cn",
+    "category-scholar-cn",
+    "category-scholar-hk",
+    "category-scholar-ir",
+    "category-scholar-uk",
+    "category-securities-cn",
+    "category-shopping-ir",
+    "category-social-media-!cn",
+    "category-social-media-cn",
+    "category-social-media-ir",
+    "category-speedtest",
+    "category-stun",
+    "category-tech-ir",
+    "category-tech-media",
+    "category-tech-media-ru",
+    "category-telemetry",
+    "category-tm",
+    "category-travel-ir",
+    "category-travel-ru",
+    "category-urlshortner",
+    "category-voip",
+    "category-vpnservices",
+    "category-web-archive",
+    "category-wiki-cn"
+  ],
+  "source_tags": 1561,
+  "generated": 826,
+  "empty_no_facts": 77,
+  "source_region_conflicts": [
+    {
+      "side": "China-Native",
+      "kind": "exact",
+      "value": "account-cn.alibabacloud.com",
+      "conflicting_international": "alibabacloud.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "alibabacloud",
+        "line": 11,
+        "raw": "full:account-cn.alibabacloud.com @cn",
+        "label": "alibabacloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "xiaomi.com",
+      "conflicting_international": "global.market.xiaomi.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "xiaomi",
+        "line": 18,
+        "raw": "xiaomi.com",
+        "label": "xiaomi"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "larksuitecdn.com",
+      "conflicting_international": "larksuitecdn.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "lark-global",
+        "line": 25,
+        "raw": "larksuitecdn.com  # 京ICP备16045432号-45 Larksuite",
+        "label": "lark-global"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "cdn20.com",
+      "conflicting_international": "licdn.cn.cdn20.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "wangsu",
+        "line": 3,
+        "raw": "cdn20.com",
+        "label": "wangsu"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "alipayplus.com",
+      "conflicting_international": "alipayplus.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "alibaba",
+        "line": 156,
+        "raw": "alipayplus.com",
+        "label": "alibaba"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "chinamobile.com",
+      "conflicting_international": "speedtestbb.hk.chinamobile.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "chinamobile",
+        "line": 3,
+        "raw": "chinamobile.com",
+        "label": "chinamobile"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "larkvc.com",
+      "conflicting_international": "larkvc.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "lark-global",
+        "line": 29,
+        "raw": "larkvc.com  # 京ICP备16045432号-31 飞书会议",
+        "label": "lark-global"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "exact",
+      "value": "status.alibabacloud.com",
+      "conflicting_international": "alibabacloud.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "alibabacloud",
+        "line": 14,
+        "raw": "full:status.alibabacloud.com @cn",
+        "label": "alibabacloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "mi.com",
+      "conflicting_international": "c.mi.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "xiaomi",
+        "line": 9,
+        "raw": "mi.com",
+        "label": "xiaomi"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "tripcdn.com",
+      "conflicting_international": "aw-p.tripcdn.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "ctrip",
+        "line": 42,
+        "raw": "tripcdn.com",
+        "label": "ctrip"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "qq.com",
+      "conflicting_international": "wetv.qq.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "tencent",
+        "line": 26,
+        "raw": "qq.com",
+        "label": "tencent"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "exact",
+      "value": "cn.alibabacloud.com",
+      "conflicting_international": "alibabacloud.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "alibabacloud",
+        "line": 13,
+        "raw": "full:cn.alibabacloud.com @cn",
+        "label": "alibabacloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "larksuiteimg.com",
+      "conflicting_international": "larksuiteimg.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "lark-global",
+        "line": 28,
+        "raw": "larksuiteimg.com  # 京ICP备16045432号-61 飞书图片API",
+        "label": "lark-global"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "oneplus.com",
+      "conflicting_international": "community.oneplus.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "oneplus",
+        "line": 1,
+        "raw": "oneplus.com",
+        "label": "oneplus"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "weibo.com",
+      "conflicting_international": "my.weibo.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "sina",
+        "line": 25,
+        "raw": "weibo.com",
+        "label": "sina"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "myqcloud.com",
+      "conflicting_international": "na-ashburn.myqcloud.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "qcloud",
+        "line": 71,
+        "raw": "myqcloud.com",
+        "label": "qcloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "tencentcos.com",
+      "conflicting_international": "eu-frankfurt.tencentcos.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "qcloud",
+        "line": 162,
+        "raw": "tencentcos.com",
+        "label": "qcloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "myhuaweicloud.com",
+      "conflicting_international": "ap-southeast-202.myhuaweicloud.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "huaweicloud",
+        "line": 86,
+        "raw": "myhuaweicloud.com",
+        "label": "huaweicloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "tencentcos.cn",
+      "conflicting_international": "ap-seoul.tencentcos.cn",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "qcloud",
+        "line": 161,
+        "raw": "tencentcos.cn",
+        "label": "qcloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "larksuite.com",
+      "conflicting_international": "larksuite.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "lark-global",
+        "line": 22,
+        "raw": "larksuite.com  # 京ICP备16045432号-3 lark",
+        "label": "lark-global"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "tencentcos.com.cn",
+      "conflicting_international": "ap-hongkong.tencentcos.com.cn",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "qcloud",
+        "line": 163,
+        "raw": "tencentcos.com.cn",
+        "label": "qcloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "exact",
+      "value": "api.alibabacloud.com",
+      "conflicting_international": "alibabacloud.com",
+      "action": "held; no broadened or invented replacement",
+      "source": {
+        "source": "alibabacloud",
+        "line": 12,
+        "raw": "full:api.alibabacloud.com @cn",
+        "label": "alibabacloud"
+      }
+    }
+  ],
+  "requested_status": [
+    {
+      "category": "AI Intl",
+      "requested_name": "OpenAI",
+      "output_name": "OpenAI",
+      "status": "generated",
+      "upstream_records": 29,
+      "portable_rules": 28,
+      "unsupported_records": 1,
+      "unsupported_preview": [
+        {
+          "source": "openai",
+          "line": 23,
+          "kind": "regexp",
+          "value": "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$",
+          "raw": "regexp:^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
+        }
+      ]
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Anthropic",
+      "output_name": "Anthropic",
+      "status": "generated",
+      "upstream_records": 21,
+      "portable_rules": 21,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Google AI",
+      "output_name": "Gemini",
+      "status": "generated",
+      "upstream_records": 50,
+      "portable_rules": 50,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "xAI",
+      "output_name": "xAI",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Perplexity",
+      "output_name": "Perplexity",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Mistral AI",
+      "output_name": "Mistral AI",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Cohere",
+      "output_name": "Cohere",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Meta AI",
+      "output_name": "Meta AI",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Poe",
+      "output_name": "Poe",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Character.ai",
+      "output_name": "Character AI",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Inflection",
+      "output_name": "Inflection Pi",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Microsoft Copilot",
+      "output_name": "Microsoft Copilot",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Cursor",
+      "output_name": "Cursor",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "GitHub Copilot",
+      "output_name": "GitHub Copilot",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Windsurf",
+      "output_name": "Windsurf",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Devin",
+      "output_name": "Devin",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Replit",
+      "output_name": "Replit",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Lovable",
+      "output_name": "Lovable",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Bolt.new",
+      "output_name": "Bolt",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Vercel v0",
+      "output_name": "Vercel v0",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Augment Code",
+      "output_name": "Augment Code",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Tabnine",
+      "output_name": "Tabnine",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Sourcegraph Cody",
+      "output_name": "Sourcegraph Cody",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Midjourney",
+      "output_name": "Midjourney",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Black Forest Labs",
+      "output_name": "Black Forest Labs",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Stability AI",
+      "output_name": "Stability AI",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Ideogram",
+      "output_name": "Ideogram",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Leonardo.ai",
+      "output_name": "Leonardo AI",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Civitai",
+      "output_name": "Civitai",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Runway",
+      "output_name": "Runway",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Luma Labs",
+      "output_name": "Luma Labs",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Pika",
+      "output_name": "Pika",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "ElevenLabs",
+      "output_name": "ElevenLabs",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Suno",
+      "output_name": "Suno",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Udio",
+      "output_name": "Udio",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Hugging Face",
+      "output_name": "Hugging Face",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "OpenRouter",
+      "output_name": "OpenRouter",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Groq",
+      "output_name": "Groq",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Together AI",
+      "output_name": "Together AI",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Fireworks AI",
+      "output_name": "Fireworks AI",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Replicate",
+      "output_name": "Replicate",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Scale AI",
+      "output_name": "Scale AI",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Weights & Biases",
+      "output_name": "Weights and Biases",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "LangChain / LangSmith",
+      "output_name": "LangChain LangSmith",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Pinecone",
+      "output_name": "Pinecone",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Cerebras",
+      "output_name": "Cerebras",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "SambaNova",
+      "output_name": "SambaNova",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Steam",
+      "output_name": "Steam",
+      "status": "generated",
+      "upstream_records": 44,
+      "portable_rules": 44,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Epic Games",
+      "output_name": "Epic Games",
+      "status": "generated",
+      "upstream_records": 31,
+      "portable_rules": 30,
+      "unsupported_records": 1,
+      "unsupported_preview": [
+        {
+          "source": "epicgames",
+          "line": 33,
+          "kind": "regexp",
+          "value": "^epicgames-download\\d\\.akamaized\\.net$",
+          "raw": "regexp:^epicgames-download\\d\\.akamaized\\.net$"
+        }
+      ]
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "GOG",
+      "output_name": "GOG",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "PlayStation",
+      "output_name": "PlayStation",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Xbox / Xbox Live",
+      "output_name": "Xbox",
+      "status": "generated",
+      "upstream_records": 41,
+      "portable_rules": 41,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Nintendo",
+      "output_name": "Nintendo",
+      "status": "generated",
+      "upstream_records": 112,
+      "portable_rules": 112,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Humble Bundle",
+      "output_name": "Humble Bundle",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Itch.io",
+      "output_name": "Itch IO",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Roblox",
+      "output_name": "Roblox",
+      "status": "generated",
+      "upstream_records": 51,
+      "portable_rules": 51,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Valve",
+      "output_name": "Steam",
+      "status": "generated",
+      "upstream_records": 44,
+      "portable_rules": 44,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "EA",
+      "output_name": "EA",
+      "status": "generated",
+      "upstream_records": 165,
+      "portable_rules": 165,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Ubisoft",
+      "output_name": "Ubisoft",
+      "status": "generated",
+      "upstream_records": 31,
+      "portable_rules": 31,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Blizzard",
+      "output_name": "Blizzard",
+      "status": "generated",
+      "upstream_records": 25,
+      "portable_rules": 25,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Activision",
+      "output_name": "Activision",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Riot Games",
+      "output_name": "Riot Games",
+      "status": "generated",
+      "upstream_records": 52,
+      "portable_rules": 52,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Rockstar Games",
+      "output_name": "Rockstar Games",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Take-Two / 2K",
+      "output_name": "Take-Two 2K",
+      "status": "generated",
+      "upstream_records": 17,
+      "portable_rules": 17,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Square Enix",
+      "output_name": "Square Enix",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Capcom",
+      "output_name": "Capcom",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Bandai Namco",
+      "output_name": "Bandai Namco",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Sega",
+      "output_name": "Sega",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Konami",
+      "output_name": "Konami",
+      "status": "generated",
+      "upstream_records": 19,
+      "portable_rules": 19,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Bethesda",
+      "output_name": "Bethesda",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "CD Projekt",
+      "output_name": "CD Projekt",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Wargaming",
+      "output_name": "Wargaming",
+      "status": "generated",
+      "upstream_records": 12,
+      "portable_rules": 12,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Gaijin",
+      "output_name": "Gaijin",
+      "status": "generated",
+      "upstream_records": 13,
+      "portable_rules": 13,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Supercell",
+      "output_name": "Supercell",
+      "status": "generated",
+      "upstream_records": 23,
+      "portable_rules": 23,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "GeForce NOW",
+      "output_name": "GeForce NOW",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Xbox Cloud Gaming",
+      "output_name": "Xbox Cloud Gaming",
+      "status": "excluded/held: 使用 Xbox 细则；现有共享 Xbox Live 域名不能证明云游戏专用",
+      "upstream_records": 5,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Amazon Luna",
+      "output_name": "Amazon Luna",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Boosteroid",
+      "output_name": "Boosteroid",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "FACEIT",
+      "output_name": "FACEIT",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "BattlEye",
+      "output_name": "BattlEye",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Easy Anti-Cheat",
+      "output_name": "Easy Anti-Cheat",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Nexus Mods",
+      "output_name": "Nexus Mods",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "CurseForge",
+      "output_name": "CurseForge",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Modrinth",
+      "output_name": "Modrinth",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "SteamDB",
+      "output_name": "SteamDB",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "OP.GG",
+      "output_name": "OP GG",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "IGN",
+      "output_name": "IGN",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "GameSpot",
+      "output_name": "GameSpot",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Kotaku",
+      "output_name": "Kotaku",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Polygon",
+      "output_name": "Polygon Games",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Eurogamer",
+      "output_name": "Eurogamer",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "PC Gamer",
+      "output_name": "PC Gamer",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Reuters",
+      "output_name": "Reuters",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Associated Press / AP News",
+      "output_name": "AP News",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "AFP",
+      "output_name": "AFP",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Kyodo News",
+      "output_name": "Kyodo News",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "CNA",
+      "output_name": "CNA Taiwan",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "BBC",
+      "output_name": "BBC",
+      "status": "excluded/held: BBC news and entertainment share the same roots; dedicated news-only endpoints were not established",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "CNN",
+      "output_name": "CNN",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "The New York Times",
+      "output_name": "New York Times",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "The Washington Post",
+      "output_name": "Washington Post",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "The Guardian",
+      "output_name": "The Guardian",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "The Times / Sunday Times",
+      "output_name": "The Times",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "The Telegraph",
+      "output_name": "The Telegraph",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "ABC News",
+      "output_name": "ABC News US",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "NBC News",
+      "output_name": "NBC News",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "CBS News",
+      "output_name": "CBS News",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Fox News",
+      "output_name": "Fox News",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "USA Today",
+      "output_name": "USA Today",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "NPR",
+      "output_name": "NPR",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "PBS NewsHour",
+      "output_name": "PBS NewsHour",
+      "status": "excluded/held: 新闻与非新闻共用 pbs.org，来源只含整域，路径无法转域名规则",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Sky News",
+      "output_name": "Sky News",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "CBC News",
+      "output_name": "CBC News",
+      "status": "excluded/held: /news 路径无法转域名规则",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "ABC Australia",
+      "output_name": "ABC Australia News",
+      "status": "excluded/held: /news 路径无法转域名规则",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Politico",
+      "output_name": "Politico",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Axios",
+      "output_name": "Axios",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "The Atlantic",
+      "output_name": "The Atlantic",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "The New Yorker",
+      "output_name": "The New Yorker",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Time",
+      "output_name": "Time",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Bloomberg",
+      "output_name": "Bloomberg",
+      "status": "generated",
+      "upstream_records": 61,
+      "portable_rules": 61,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "The Wall Street Journal",
+      "output_name": "Wall Street Journal",
+      "status": "generated",
+      "upstream_records": 13,
+      "portable_rules": 13,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Financial Times",
+      "output_name": "Financial Times",
+      "status": "generated",
+      "upstream_records": 22,
+      "portable_rules": 22,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "The Economist",
+      "output_name": "The Economist",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "CNBC",
+      "output_name": "CNBC",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Forbes",
+      "output_name": "Forbes",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Business Insider",
+      "output_name": "Business Insider",
+      "status": "generated",
+      "upstream_records": 16,
+      "portable_rules": 16,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "MarketWatch",
+      "output_name": "MarketWatch",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Barron's",
+      "output_name": "Barrons",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Nikkei Asia",
+      "output_name": "Nikkei Asia",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Deutsche Welle",
+      "output_name": "Deutsche Welle",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "France 24",
+      "output_name": "France 24",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Euronews",
+      "output_name": "Euronews",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "RFI",
+      "output_name": "RFI",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Le Monde",
+      "output_name": "Le Monde",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Der Spiegel",
+      "output_name": "Der Spiegel",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "NHK World",
+      "output_name": "NHK World",
+      "status": "excluded/held: nhk.or.jp 同时包含新闻与非新闻节目，需专用新闻端点证据",
+      "upstream_records": 1,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "The Japan Times",
+      "output_name": "Japan Times",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "The Straits Times",
+      "output_name": "Straits Times",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Al Jazeera",
+      "output_name": "Al Jazeera",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "South China Morning Post",
+      "output_name": "SCMP",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Google News",
+      "output_name": "Google News",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Apple News",
+      "output_name": "Apple News",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Flipboard",
+      "output_name": "Flipboard",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Ground News",
+      "output_name": "Ground News",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Netflix",
+      "output_name": "Netflix",
+      "status": "generated",
+      "upstream_records": 28,
+      "portable_rules": 24,
+      "unsupported_records": 4,
+      "unsupported_preview": [
+        {
+          "source": "netflix",
+          "line": 28,
+          "kind": "regexp",
+          "value": "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
+          "raw": "regexp:(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$"
+        },
+        {
+          "source": "netflix",
+          "line": 29,
+          "kind": "regexp",
+          "value": "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
+          "raw": "regexp:(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$"
+        },
+        {
+          "source": "netflix",
+          "line": 30,
+          "kind": "regexp",
+          "value": "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
+          "raw": "regexp:(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$"
+        },
+        {
+          "source": "netflix",
+          "line": 31,
+          "kind": "regexp",
+          "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
+          "raw": "regexp:(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
+        }
+      ]
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Disney+",
+      "output_name": "Disney Plus",
+      "status": "generated",
+      "upstream_records": 228,
+      "portable_rules": 227,
+      "unsupported_records": 1,
+      "unsupported_preview": [
+        {
+          "source": "hotstar",
+          "line": 7,
+          "kind": "regexp",
+          "value": "^hses[1-7]?\\.akamaized\\.net$",
+          "raw": "regexp:^hses[1-7]?\\.akamaized\\.net$"
+        }
+      ]
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "YouTube",
+      "output_name": "YouTube",
+      "status": "generated",
+      "upstream_records": 177,
+      "portable_rules": 177,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Amazon Prime Video",
+      "output_name": "Prime Video",
+      "status": "generated",
+      "upstream_records": 22,
+      "portable_rules": 22,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Max",
+      "output_name": "Max HBO",
+      "status": "generated",
+      "upstream_records": 65,
+      "portable_rules": 65,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Apple TV+",
+      "output_name": "Apple TV Plus",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Hulu",
+      "output_name": "Hulu",
+      "status": "generated",
+      "upstream_records": 48,
+      "portable_rules": 48,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Paramount+",
+      "output_name": "Paramount Plus",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Peacock",
+      "output_name": "Peacock",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Discovery+",
+      "output_name": "Discovery Plus",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Crunchyroll",
+      "output_name": "Crunchyroll",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "MUBI",
+      "output_name": "MUBI",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Vimeo",
+      "output_name": "Vimeo",
+      "status": "generated",
+      "upstream_records": 17,
+      "portable_rules": 16,
+      "unsupported_records": 1,
+      "unsupported_preview": [
+        {
+          "source": "vimeo",
+          "line": 18,
+          "kind": "regexp",
+          "value": "^[0-9]+vod-adaptive\\.akamaized\\.net$",
+          "raw": "regexp:^[0-9]+vod-adaptive\\.akamaized\\.net$"
+        }
+      ]
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Dailymotion",
+      "output_name": "Dailymotion",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "巴哈姆特动画疯",
+      "output_name": "Bahamut Anime",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "KKTV",
+      "output_name": "KKTV",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "friDay 影音",
+      "output_name": "friDay Video",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "LiTV",
+      "output_name": "LiTV",
+      "status": "generated",
+      "upstream_records": 11,
+      "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "myTV SUPER",
+      "output_name": "myTV SUPER",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Viu / ViuTV",
+      "output_name": "Viu ViuTV",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 6,
+      "unsupported_records": 1,
+      "unsupported_preview": [
+        {
+          "source": "viu",
+          "line": 4,
+          "kind": "regexp",
+          "value": "^ewcdn[0-9]+\\.nowe\\.com$",
+          "raw": "regexp:^ewcdn[0-9]+\\.nowe\\.com$"
+        }
+      ]
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "AbemaTV",
+      "output_name": "Abema",
+      "status": "generated",
+      "upstream_records": 21,
+      "portable_rules": 21,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Niconico",
+      "output_name": "Niconico",
+      "status": "generated",
+      "upstream_records": 10,
+      "portable_rules": 10,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "TVer",
+      "output_name": "TVer",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "U-NEXT",
+      "output_name": "U-NEXT",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "DMM",
+      "output_name": "DMM",
+      "status": "excluded/held: broad platform includes other categories; dedicated media-only endpoint evidence required",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Bilibili 港澳台/国际版",
+      "output_name": "Bilibili Intl",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Spotify",
+      "output_name": "Spotify",
+      "status": "generated",
+      "upstream_records": 28,
+      "portable_rules": 28,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Apple Music",
+      "output_name": "Apple Music",
+      "status": "excluded/held: apple-music 混有国区共享服务端点；当前来源不足以证明每条为国际业务专用",
+      "upstream_records": 11,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "YouTube Music",
+      "output_name": "YouTube Music",
+      "status": "excluded/held: 共享 YouTube，归 YouTube 细则；不靠猜测增加仅音乐主机",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Tidal",
+      "output_name": "Tidal",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Qobuz",
+      "output_name": "Qobuz",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Deezer",
+      "output_name": "Deezer",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "SoundCloud",
+      "output_name": "SoundCloud",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Pandora",
+      "output_name": "Pandora",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Amazon Music",
+      "output_name": "Amazon Music",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Bandcamp",
+      "output_name": "Bandcamp",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "KKBOX",
+      "output_name": "KKBOX",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "LINE Music",
+      "output_name": "LINE Music",
+      "status": "excluded/held: 仅有上级 LINE 通用域，需音乐专用端点",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Pocket Casts",
+      "output_name": "Pocket Casts",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Overcast",
+      "output_name": "Overcast",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Castro",
+      "output_name": "Castro",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Audible",
+      "output_name": "Audible",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Castbox",
+      "output_name": "Castbox",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "TuneIn",
+      "output_name": "TuneIn",
+      "status": "excluded/held: broad platform includes other categories; dedicated media-only endpoint evidence required",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Kick",
+      "output_name": "Kick",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Telegram",
+      "output_name": "Telegram",
+      "status": "generated",
+      "upstream_records": 21,
+      "portable_rules": 21,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "WhatsApp",
+      "output_name": "WhatsApp",
+      "status": "generated",
+      "upstream_records": 11,
+      "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Signal",
+      "output_name": "Signal",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "LINE",
+      "output_name": "LINE",
+      "status": "generated",
+      "upstream_records": 20,
+      "portable_rules": 20,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "KakaoTalk",
+      "output_name": "KakaoTalk",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Viber",
+      "output_name": "Viber",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Facebook Messenger",
+      "output_name": "Facebook Messenger",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Matrix / Element",
+      "output_name": "Matrix Element",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Snapchat",
+      "output_name": "Snapchat",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Threema",
+      "output_name": "Threema",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Session",
+      "output_name": "Session Messenger",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "X",
+      "output_name": "X Twitter",
+      "status": "generated",
+      "upstream_records": 24,
+      "portable_rules": 24,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Facebook",
+      "output_name": "Facebook",
+      "status": "generated",
+      "upstream_records": 397,
+      "portable_rules": 397,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Instagram",
+      "output_name": "Instagram",
+      "status": "generated",
+      "upstream_records": 74,
+      "portable_rules": 74,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Threads",
+      "output_name": "Threads",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Bluesky",
+      "output_name": "Bluesky",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Mastodon",
+      "output_name": "Mastodon",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "TikTok",
+      "output_name": "TikTok",
+      "status": "generated",
+      "upstream_records": 40,
+      "portable_rules": 40,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Pinterest",
+      "output_name": "Pinterest",
+      "status": "generated",
+      "upstream_records": 52,
+      "portable_rules": 52,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Tumblr",
+      "output_name": "Tumblr",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "VK",
+      "output_name": "VK",
+      "status": "generated",
+      "upstream_records": 52,
+      "portable_rules": 52,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Reddit",
+      "output_name": "Reddit",
+      "status": "generated",
+      "upstream_records": 12,
+      "portable_rules": 12,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Discord",
+      "output_name": "Discord",
+      "status": "generated",
+      "upstream_records": 28,
+      "portable_rules": 28,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Quora",
+      "output_name": "Quora",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Medium",
+      "output_name": "Medium",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Substack",
+      "output_name": "Substack",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Patreon",
+      "output_name": "Patreon",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Stack Overflow / Stack Exchange",
+      "output_name": "Stack Exchange",
+      "status": "generated",
+      "upstream_records": 25,
+      "portable_rules": 25,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Hacker News",
+      "output_name": "Hacker News",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Product Hunt",
+      "output_name": "Product Hunt",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "4chan",
+      "output_name": "4chan",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "LinkedIn",
+      "output_name": "LinkedIn",
+      "status": "generated",
+      "upstream_records": 10,
+      "portable_rules": 10,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "PayPal",
+      "output_name": "PayPal",
+      "status": "generated",
+      "upstream_records": 233,
+      "portable_rules": 233,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Venmo",
+      "output_name": "Venmo",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Apple Pay",
+      "output_name": "Apple Pay",
+      "status": "excluded/held: 支付网关可能跨地区共用，当前来源不能排除中国大陆业务",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Google Pay / Google Wallet",
+      "output_name": "Google Pay Wallet",
+      "status": "excluded/held: 支付/钱包共享主机边界需核验，当前不以推测端点补齐",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Samsung Pay",
+      "output_name": "Samsung Pay",
+      "status": "excluded/held: 跨地区共享端点，缺少海外独立业务证据",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Amazon Pay",
+      "output_name": "Amazon Pay",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Shop Pay",
+      "output_name": "Shop Pay",
+      "status": "excluded/held: shop.app 同时为通用购物服务，不能整域当支付专用",
+      "upstream_records": 1,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "AlipayHK / Alipay+",
+      "output_name": "Alipay Intl",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Wise",
+      "output_name": "Wise",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Payoneer",
+      "output_name": "Payoneer",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Remitly",
+      "output_name": "Remitly",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Western Union",
+      "output_name": "Western Union",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "MoneyGram",
+      "output_name": "MoneyGram",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "WorldRemit",
+      "output_name": "WorldRemit",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Xoom",
+      "output_name": "Xoom",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "OFX",
+      "output_name": "OFX",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Airwallex",
+      "output_name": "Airwallex",
+      "status": "excluded/held: shared global root may include mainland operations; needs regional endpoints",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Currenxie",
+      "output_name": "Currenxie",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Visa",
+      "output_name": "Visa",
+      "status": "generated",
+      "upstream_records": 151,
+      "portable_rules": 151,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Mastercard",
+      "output_name": "Mastercard",
+      "status": "generated",
+      "upstream_records": 178,
+      "portable_rules": 178,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "American Express",
+      "output_name": "American Express Payments",
+      "status": "excluded/held: 品牌主域同时有银行与支付，缺少专用端点",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "JCB",
+      "output_name": "JCB Payments",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Discover",
+      "output_name": "Discover Payments",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Diners Club",
+      "output_name": "Diners Club",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Stripe",
+      "output_name": "Stripe",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Adyen",
+      "output_name": "Adyen",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Square",
+      "output_name": "Square",
+      "status": "generated",
+      "upstream_records": 12,
+      "portable_rules": 12,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Checkout.com",
+      "output_name": "Checkout.com",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Braintree",
+      "output_name": "Braintree",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Worldpay",
+      "output_name": "Worldpay",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Klarna",
+      "output_name": "Klarna",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Affirm",
+      "output_name": "Affirm",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Afterpay",
+      "output_name": "Afterpay",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Skrill",
+      "output_name": "Skrill",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Neteller",
+      "output_name": "Neteller",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Paddle",
+      "output_name": "Paddle",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Lemon Squeezy",
+      "output_name": "Lemon Squeezy",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "FastSpring",
+      "output_name": "FastSpring",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Verifone",
+      "output_name": "Verifone",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Binance",
+      "output_name": "Binance",
+      "status": "generated",
+      "upstream_records": 45,
+      "portable_rules": 45,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Coinbase",
+      "output_name": "Coinbase",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "OKX",
+      "output_name": "OKX",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Kraken",
+      "output_name": "Kraken",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Bybit",
+      "output_name": "Bybit",
+      "status": "generated",
+      "upstream_records": 22,
+      "portable_rules": 22,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Bitget",
+      "output_name": "Bitget",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Gate.io",
+      "output_name": "Gate IO",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "KuCoin",
+      "output_name": "KuCoin",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "HTX",
+      "output_name": "HTX",
+      "status": "generated",
+      "upstream_records": 10,
+      "portable_rules": 10,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Upbit",
+      "output_name": "Upbit",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Bitfinex",
+      "output_name": "Bitfinex",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Bitstamp",
+      "output_name": "Bitstamp",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Gemini",
+      "output_name": "Gemini Exchange",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Crypto.com",
+      "output_name": "Crypto.com",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "MEXC",
+      "output_name": "MEXC",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Deribit",
+      "output_name": "Deribit",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "HashKey Exchange",
+      "output_name": "HashKey Exchange",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Uniswap",
+      "output_name": "Uniswap",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "PancakeSwap",
+      "output_name": "PancakeSwap",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "1inch",
+      "output_name": "1inch",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Curve",
+      "output_name": "Curve Finance",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Aave",
+      "output_name": "Aave",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Lido",
+      "output_name": "Lido",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Sky",
+      "output_name": "Sky MakerDAO",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Compound",
+      "output_name": "Compound",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Hyperliquid",
+      "output_name": "Hyperliquid",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "dYdX",
+      "output_name": "dYdX",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "GMX",
+      "output_name": "GMX",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Jupiter",
+      "output_name": "Jupiter Crypto",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Raydium",
+      "output_name": "Raydium",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Polymarket",
+      "output_name": "Polymarket",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "MetaMask",
+      "output_name": "MetaMask",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Phantom",
+      "output_name": "Phantom",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Rabby",
+      "output_name": "Rabby",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Trust Wallet",
+      "output_name": "Trust Wallet",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "imToken",
+      "output_name": "imToken",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "OneKey",
+      "output_name": "OneKey",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Ledger",
+      "output_name": "Ledger",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Trezor",
+      "output_name": "Trezor",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Keystone",
+      "output_name": "Keystone",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Safe",
+      "output_name": "Safe Wallet",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Keplr",
+      "output_name": "Keplr",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Rainbow",
+      "output_name": "Rainbow",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "WalletConnect",
+      "output_name": "WalletConnect",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "CoinGecko",
+      "output_name": "CoinGecko",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "CoinMarketCap",
+      "output_name": "CoinMarketCap",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "DeFiLlama",
+      "output_name": "DeFiLlama",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Dune Analytics",
+      "output_name": "Dune Analytics",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Arkham",
+      "output_name": "Arkham",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Nansen",
+      "output_name": "Nansen",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "DexScreener",
+      "output_name": "DexScreener",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Etherscan",
+      "output_name": "Etherscan",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "BscScan",
+      "output_name": "BscScan",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Solscan",
+      "output_name": "Solscan",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Arbiscan",
+      "output_name": "Arbiscan",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Basescan",
+      "output_name": "Basescan",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Mempool.space",
+      "output_name": "Mempool Space",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Infura",
+      "output_name": "Infura",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Alchemy",
+      "output_name": "Alchemy",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "QuickNode",
+      "output_name": "QuickNode",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Ankr",
+      "output_name": "Ankr",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Helius",
+      "output_name": "Helius",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Chainlink",
+      "output_name": "Chainlink",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "ENS",
+      "output_name": "ENS",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "公共 IPFS 网关",
+      "output_name": "Public IPFS Gateways",
+      "status": "excluded/held: 通用 IPFS 网关不等于加密资产专用服务；保留候选而非自动归入 Crypto",
+      "upstream_records": 21,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "汇丰香港",
+      "output_name": "HSBC HK",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "中银香港",
+      "output_name": "BOCHK",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "渣打香港",
+      "output_name": "Standard Chartered HK",
+      "status": "excluded/held: /hk 与 /cn 共用 sc.com，域名规则无法拆分",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "恒生银行",
+      "output_name": "Hang Seng",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "东亚银行",
+      "output_name": "Bank of East Asia",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "星展香港",
+      "output_name": "DBS HK",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "花旗香港",
+      "output_name": "Citi HK",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "众安银行",
+      "output_name": "ZA Bank",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Mox Bank",
+      "output_name": "Mox Bank",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "汇立银行",
+      "output_name": "WeLab Bank",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "理慧银行",
+      "output_name": "Livi Bank",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "天星银行",
+      "output_name": "Airstar Bank",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "蚂蚁银行香港",
+      "output_name": "Ant Bank HK",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "富融银行",
+      "output_name": "Fusion Bank",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "大西洋银行",
+      "output_name": "BNU Macau",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "星展银行",
+      "output_name": "DBS SG",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "华侨银行",
+      "output_name": "OCBC",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "大华银行",
+      "output_name": "UOB",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Trust Bank SG",
+      "output_name": "Trust Bank SG",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "GXS Bank",
+      "output_name": "GXS Bank",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Maybank",
+      "output_name": "Maybank",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "CIMB",
+      "output_name": "CIMB",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Bangkok Bank",
+      "output_name": "Bangkok Bank",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Kasikornbank",
+      "output_name": "Kasikornbank",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "JPMorgan Chase",
+      "output_name": "JPMorgan Chase",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Bank of America",
+      "output_name": "Bank of America",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Citibank US",
+      "output_name": "Citibank US",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Wells Fargo",
+      "output_name": "Wells Fargo",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Capital One",
+      "output_name": "Capital One",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "U.S. Bank",
+      "output_name": "US Bank",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "PNC",
+      "output_name": "PNC",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "TD Bank US",
+      "output_name": "TD Bank US",
+      "status": "excluded/held: /us 路径无法区分 TD 全球主域",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Truist",
+      "output_name": "Truist",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Amex National Bank",
+      "output_name": "Amex National Bank",
+      "status": "excluded/held: 共享 American Express 主域，无法与支付网关按域名可靠拆分",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Goldman Sachs",
+      "output_name": "Goldman Sachs Marcus",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Ally Bank",
+      "output_name": "Ally Bank",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "SoFi",
+      "output_name": "SoFi",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Chime",
+      "output_name": "Chime",
+      "status": "excluded/held: 附件更正：金融科技平台，不按银行实体发布",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Mercury",
+      "output_name": "Mercury",
+      "status": "excluded/held: 附件更正：金融科技平台，不按银行实体发布",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "HSBC UK",
+      "output_name": "HSBC UK",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Barclays",
+      "output_name": "Barclays",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Lloyds",
+      "output_name": "Lloyds",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "NatWest",
+      "output_name": "NatWest",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Santander",
+      "output_name": "Santander",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Standard Chartered",
+      "output_name": "Standard Chartered Intl",
+      "status": "excluded/held: sc.com 同时承载大陆与海外路径，仅域名规则无法排除 /cn",
+      "upstream_records": 1,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "UBS",
+      "output_name": "UBS",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Deutsche Bank",
+      "output_name": "Deutsche Bank",
+      "status": "excluded/held: shared global root may include mainland operations; needs regional endpoints",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "BNP Paribas",
+      "output_name": "BNP Paribas",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "ING",
+      "output_name": "ING",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Société Générale",
+      "output_name": "Societe Generale",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "ABN AMRO",
+      "output_name": "ABN AMRO",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Revolut",
+      "output_name": "Revolut",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Monzo",
+      "output_name": "Monzo",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Starling Bank",
+      "output_name": "Starling Bank",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "N26",
+      "output_name": "N26",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Bunq",
+      "output_name": "Bunq",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "iFast Global Bank",
+      "output_name": "iFAST Global Bank",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "三菱日联",
+      "output_name": "MUFG Japan",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "三井住友",
+      "output_name": "SMBC Japan",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "瑞穗",
+      "output_name": "Mizuho Japan",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "乐天银行",
+      "output_name": "Rakuten Bank Japan",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Sony Bank",
+      "output_name": "Sony Bank Japan",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "KB 国民银行",
+      "output_name": "KB Bank Korea",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "新韩银行",
+      "output_name": "Shinhan Bank Korea",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Toss Bank",
+      "output_name": "Toss Bank",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "台湾银行",
+      "output_name": "Bank of Taiwan",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "国泰世华",
+      "output_name": "Cathay United Bank",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "中国信托",
+      "output_name": "CTBC",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "玉山银行",
+      "output_name": "E Sun Bank",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "台新银行",
+      "output_name": "Taishin Bank",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "LINE Bank TW",
+      "output_name": "LINE Bank Taiwan",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "RBC",
+      "output_name": "RBC Canada",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "TD Canada",
+      "output_name": "TD Canada",
+      "status": "excluded/held: /ca 路径无法区分 TD 全球主域",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Scotiabank",
+      "output_name": "Scotiabank",
+      "status": "excluded/held: shared global root may include mainland operations; needs regional endpoints",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "BMO",
+      "output_name": "BMO",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "CIBC",
+      "output_name": "CIBC",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "EQ Bank",
+      "output_name": "EQ Bank",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Commonwealth Bank",
+      "output_name": "Commonwealth Bank",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "ANZ",
+      "output_name": "ANZ",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Westpac",
+      "output_name": "Westpac",
+      "status": "generated",
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "NAB",
+      "output_name": "NAB",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "Macquarie",
+      "output_name": "Macquarie",
+      "status": "no source/seed",
+      "upstream_records": 0,
+      "portable_rules": 0,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Z.ai",
+      "output_name": "Z.ai",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Coze Intl",
+      "output_name": "Coze Intl",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Trae Intl",
+      "output_name": "Trae Intl",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "MarsCode Intl",
+      "output_name": "MarsCode Intl",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Dola",
+      "output_name": "Dola",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Kimi Intl",
+      "output_name": "Kimi Intl",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Qwen Intl",
+      "output_name": "Qwen Intl",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "MiniMax Intl",
+      "output_name": "MiniMax Intl",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Manus",
+      "output_name": "Manus",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "YouMind",
+      "output_name": "YouMind",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "JetBrains AI",
+      "output_name": "JetBrains AI",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "LivePerson",
+      "output_name": "LivePerson",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "CodeRabbit",
+      "output_name": "CodeRabbit",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "DeepWiki",
+      "output_name": "DeepWiki",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Jasper",
+      "output_name": "Jasper",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Dify Intl",
+      "output_name": "Dify Intl",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Ollama",
+      "output_name": "Ollama",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "OpenCode",
+      "output_name": "OpenCode",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Qoder",
+      "output_name": "Qoder",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "AI Intl",
+      "requested_name": "Cloudflare AI Gateway",
+      "output_name": "Cloudflare AI Gateway",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "HoYoverse",
+      "output_name": "HoYoverse",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "GRYPHLINE",
+      "output_name": "GRYPHLINE",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Kuro Games Intl",
+      "output_name": "Kuro Games Intl",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Tencent Games Intl",
+      "output_name": "Tencent Games Intl",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "NetEase Games Intl",
+      "output_name": "NetEase Games Intl",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "TapTap Intl",
+      "output_name": "TapTap Intl",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Activision",
+      "output_name": "Activision",
+      "status": "generated",
+      "upstream_records": 21,
+      "portable_rules": 21,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "King Games",
+      "output_name": "King Games",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Asahi Shimbun",
+      "output_name": "Asahi Shimbun",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Mainichi Shimbun",
+      "output_name": "Mainichi Shimbun",
+      "status": "generated",
+      "upstream_records": 10,
+      "portable_rules": 10,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Sankei",
+      "output_name": "Sankei",
+      "status": "generated",
+      "upstream_records": 30,
+      "portable_rules": 30,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Yomiuri Shimbun",
+      "output_name": "Yomiuri Shimbun",
+      "status": "generated",
+      "upstream_records": 13,
+      "portable_rules": 13,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "HuffPost",
+      "output_name": "HuffPost",
+      "status": "generated",
+      "upstream_records": 18,
+      "portable_rules": 18,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Liberty Times",
+      "output_name": "Liberty Times",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "United Daily News",
+      "output_name": "United Daily News",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Initium Media",
+      "output_name": "Initium Media",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "VOA",
+      "output_name": "VOA",
+      "status": "generated",
+      "upstream_records": 48,
+      "portable_rules": 48,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "RFE RL",
+      "output_name": "RFE RL",
+      "status": "generated",
+      "upstream_records": 30,
+      "portable_rules": 30,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Zaobao",
+      "output_name": "Zaobao",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Hong Kong Free Press",
+      "output_name": "Hong Kong Free Press",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "News Intl",
+      "requested_name": "Radio Free Asia",
+      "output_name": "Radio Free Asia",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Twitch",
+      "output_name": "Twitch",
+      "status": "generated",
+      "upstream_records": 35,
+      "portable_rules": 35,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "iQIYI Intl",
+      "output_name": "iQIYI Intl",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "WeTV",
+      "output_name": "WeTV",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Youku Intl",
+      "output_name": "Youku Intl",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "JOOX",
+      "output_name": "JOOX",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "AMC",
+      "output_name": "AMC",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "CatchPlay",
+      "output_name": "CatchPlay",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "DAZN",
+      "output_name": "DAZN",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Hami Video",
+      "output_name": "Hami Video",
+      "status": "generated",
+      "upstream_records": 19,
+      "portable_rules": 19,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Pluto TV",
+      "output_name": "Pluto TV",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Radiko",
+      "output_name": "Radiko",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Roku",
+      "output_name": "Roku",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Media Intl",
+      "requested_name": "Sling",
+      "output_name": "Sling",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Lark Intl",
+      "output_name": "Lark Intl",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Rednote Intl",
+      "output_name": "Rednote Intl",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Weibo Intl",
+      "output_name": "Weibo Intl",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Clubhouse",
+      "output_name": "Clubhouse",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Keybase",
+      "output_name": "Keybase",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Slack",
+      "output_name": "Slack",
+      "status": "generated",
+      "upstream_records": 11,
+      "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "TeamSpeak",
+      "output_name": "TeamSpeak",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Misskey",
+      "output_name": "Misskey",
+      "status": "generated",
+      "upstream_records": 34,
+      "portable_rules": 34,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Social Intl",
+      "requested_name": "Mixi",
+      "output_name": "Mixi",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "Alipay Macau",
+      "output_name": "Alipay Macau",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Payments Intl",
+      "requested_name": "RedotPay",
+      "output_name": "RedotPay",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "TON Network",
+      "output_name": "TON Network",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Ethereum",
+      "output_name": "Ethereum",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Bitcoin",
+      "output_name": "Bitcoin",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Safepal",
+      "output_name": "Safepal",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Crypto",
+      "requested_name": "Base Network",
+      "output_name": "Base Network",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "ICBC Intl",
+      "output_name": "ICBC Intl",
+      "status": "generated",
+      "upstream_records": 45,
+      "portable_rules": 45,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "CITIC Bank International",
+      "output_name": "CITIC Bank International",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "CCB Seoul",
+      "output_name": "CCB Seoul",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Banks",
+      "requested_name": "CMB Wing Lung",
+      "output_name": "CMB Wing Lung",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Blue Archive",
+      "output_name": "Blue Archive",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Bohemia Interactive",
+      "output_name": "Bohemia Interactive",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Cygames",
+      "output_name": "Cygames",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Embark",
+      "output_name": "Embark",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Escape from Tarkov",
+      "output_name": "Escape from Tarkov",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Gamesplanet",
+      "output_name": "Gamesplanet",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Garena",
+      "output_name": "Garena",
+      "status": "generated",
+      "upstream_records": 16,
+      "portable_rules": 16,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Lowiro",
+      "output_name": "Lowiro",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Nexon",
+      "output_name": "Nexon",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "NIKKE",
+      "output_name": "NIKKE",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "osu",
+      "output_name": "osu",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Pandanet",
+      "output_name": "Pandanet",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Pinkcore",
+      "output_name": "Pinkcore",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Project Moon",
+      "output_name": "Project Moon",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Project Sekai",
+      "output_name": "Project Sekai",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "PUBG",
+      "output_name": "PUBG",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Princess Connect Japan",
+      "output_name": "Princess Connect Japan",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "SNK",
+      "output_name": "SNK",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Steam Inventory Helper",
+      "output_name": "Steam Inventory Helper",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "VRChat",
+      "output_name": "VRChat",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "WB Games",
+      "output_name": "WB Games",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "YNOproject",
+      "output_name": "YNOproject",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "Games Intl",
+      "requested_name": "Yostar Intl",
+      "output_name": "Yostar Intl",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Zhipu",
+      "output_name": "Zhipu",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "SenseNova",
+      "output_name": "SenseNova",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "SenseCore",
+      "output_name": "SenseCore",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "SenseFoundry",
+      "output_name": "SenseFoundry",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "SenseAvatar",
+      "output_name": "SenseAvatar",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "SenseTime",
+      "output_name": "SenseTime",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "LibLib AI",
+      "output_name": "LibLib AI",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "RWKV",
+      "output_name": "RWKV",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "TapNow AI",
+      "output_name": "TapNow AI",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Qwen",
+      "output_name": "Qwen",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Ant Afu",
+      "output_name": "Ant Afu",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Happy Horse",
+      "output_name": "Happy Horse",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Baidu Wenxin",
+      "output_name": "Baidu Wenxin",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Baidu DuMate",
+      "output_name": "Baidu DuMate",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Baidu Miaoda",
+      "output_name": "Baidu Miaoda",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "MCP World",
+      "output_name": "MCP World",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Tiangong AI",
+      "output_name": "Tiangong AI",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Kimi",
+      "output_name": "Kimi",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "iFlytek Spark",
+      "output_name": "iFlytek Spark",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "MiniMax",
+      "output_name": "MiniMax",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Chatterfly",
+      "output_name": "Chatterfly",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "WorkBuddy",
+      "output_name": "WorkBuddy",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Tencent Hunyuan",
+      "output_name": "Tencent Hunyuan",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Tencent Yuanbao",
+      "output_name": "Tencent Yuanbao",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Tencent Yuanqi",
+      "output_name": "Tencent Yuanqi",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Baichuan",
+      "output_name": "Baichuan",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Quark CueMe",
+      "output_name": "Quark CueMe",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "360 Nami AI",
+      "output_name": "360 Nami AI",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Miaoyan AI",
+      "output_name": "Miaoyan AI",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Baidu Faxingbao",
+      "output_name": "Baidu Faxingbao",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Kling AI",
+      "output_name": "Kling AI",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "MetaLaw",
+      "output_name": "MetaLaw",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Metaso",
+      "output_name": "Metaso",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Xiezuocat",
+      "output_name": "Xiezuocat",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "DUI AI",
+      "output_name": "DUI AI",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "ClawHub China",
+      "output_name": "ClawHub China",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Tencent SkillHub",
+      "output_name": "Tencent SkillHub",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "SafeSkill",
+      "output_name": "SafeSkill",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Zhihe AI",
+      "output_name": "Zhihe AI",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "LinkA2A",
+      "output_name": "LinkA2A",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Yazui AI",
+      "output_name": "Yazui AI",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Shunjing AI",
+      "output_name": "Shunjing AI",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Kakaxing AI",
+      "output_name": "Kakaxing AI",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "Favonis",
+      "output_name": "Favonis",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "China-Native",
+      "requested_name": "ShiZai AI",
+      "output_name": "ShiZai AI",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    }
+  ],
+  "source_lineage": "v2fly_family",
+  "source_evidence": "pinned-commit-and-line",
+  "note": "All category-* files are parsed and resolved; category names are containers, not fabricated platform names."
+}

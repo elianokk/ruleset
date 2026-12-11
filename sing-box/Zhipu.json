@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "zchat.z.ai"
+      ],
+      "domain_suffix": [
+        "bigmodel.cn",
+        "chatglm.cn",
+        "zhipuai.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+DOMAIN,hashkey.com
+DOMAIN,www.hashkey.com

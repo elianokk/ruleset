@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "chatterfly.cn",
+        "chatterfly.tencent.com",
+        "chatterflycdn.com"
+      ]
+    }
+  ]
+}

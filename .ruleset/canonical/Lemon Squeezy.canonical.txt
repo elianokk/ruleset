@@ -1,0 +1,2 @@
+DOMAIN,lemonsqueezy.com
+DOMAIN,www.lemonsqueezy.com

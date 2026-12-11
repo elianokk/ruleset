@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "askdiandian.com",
+        "diandianlife.top",
+        "redelight.cn",
+        "rnote.com",
+        "xhscdn.com",
+        "xhscdn.net",
+        "xhslink.com",
+        "xhsrcdn.com",
+        "xiaohongshu.com"
+      ]
+    }
+  ]
+}

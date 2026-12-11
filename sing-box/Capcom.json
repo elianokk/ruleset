@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "capcom.com",
+        "www.capcom.com"
+      ]
+    }
+  ]
+}

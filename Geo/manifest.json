@@ -1,0 +1,267 @@
+{
+  "repository": "elianokk/ruleset",
+  "resources": {
+    "Country.mmdb": {
+      "source": "DB-IP Lite",
+      "source_url": "https://download.db-ip.com/free/dbip-country-lite-2026-12.mmdb.gz",
+      "version": "2026-12",
+      "license": "CC BY 4.0",
+      "attribution": "IP Geolocation and ASN data by DB-IP (https://db-ip.com/)",
+      "sha256": "83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d",
+      "compressed_sha256": "377db6bea7629904eace4bfc84291d1bf9008bc05c71a1b24af2ffa37b10c521",
+      "size": 8412283,
+      "validation": {
+        "database_type": "DBIP-Country-Lite",
+        "ip_version": 6,
+        "node_count": 1393730,
+        "build_epoch": 1796092673,
+        "samples": {
+          "1.1.1.1": {
+            "continent": {
+              "code": "OC",
+              "geoname_id": 6255151,
+              "names": {
+                "de": "Ozeanien",
+                "en": "Oceania",
+                "es": "Oceanía",
+                "fa": "اقیانوسیه",
+                "fr": "Océanie",
+                "ja": "オセアニア",
+                "ko": "오세아니아",
+                "pt-BR": "Oceania",
+                "ru": "Океания",
+                "zh-CN": "大洋洲"
+              }
+            },
+            "country": {
+              "geoname_id": 2077456,
+              "is_in_european_union": false,
+              "iso_code": "AU",
+              "names": {
+                "de": "Australien",
+                "en": "Australia",
+                "es": "Australia",
+                "fa": "استرالیا",
+                "fr": "Australie",
+                "ja": "オーストラリア",
+                "ko": "오스트레일리아",
+                "pt-BR": "Austrália",
+                "ru": "Австралия",
+                "zh-CN": "澳大利亚"
+              }
+            }
+          },
+          "8.8.8.8": {
+            "continent": {
+              "code": "NA",
+              "geoname_id": 6255149,
+              "names": {
+                "de": "Nordamerika",
+                "en": "North America",
+                "es": "Norteamérica",
+                "fa": " امریکای شمالی",
+                "fr": "Amérique Du Nord",
+                "ja": "北アメリカ大陸",
+                "ko": "북아메리카",
+                "pt-BR": "América Do Norte",
+                "ru": "Северная Америка",
+                "zh-CN": "北美洲"
+              }
+            },
+            "country": {
+              "geoname_id": 6252001,
+              "is_in_european_union": false,
+              "iso_code": "US",
+              "names": {
+                "de": "Vereinigte Staaten von Amerika",
+                "en": "United States",
+                "es": "Estados Unidos de América (los)",
+                "fa": "ایالات متحدهٔ امریکا",
+                "fr": "États-Unis",
+                "ja": "アメリカ合衆国",
+                "ko": "미국",
+                "pt-BR": "Estados Unidos",
+                "ru": "США",
+                "zh-CN": "美国"
+              }
+            }
+          },
+          "114.114.114.114": {
+            "continent": {
+              "code": "AS",
+              "geoname_id": 6255147,
+              "names": {
+                "de": "Asien",
+                "en": "Asia",
+                "es": "Asia",
+                "fa": " آسیا",
+                "fr": "Asie",
+                "ja": "アジア大陸",
+                "ko": "아시아",
+                "pt-BR": "Ásia",
+                "ru": "Азия",
+                "zh-CN": "亚洲"
+              }
+            },
+            "country": {
+              "geoname_id": 1814991,
+              "is_in_european_union": false,
+              "iso_code": "CN",
+              "names": {
+                "de": "China, Volksrepublik",
+                "en": "China",
+                "es": "China",
+                "fa": "چین",
+                "fr": "Chine",
+                "ja": "中国",
+                "ko": "중국",
+                "pt-BR": "China",
+                "ru": "Китай",
+                "zh-CN": "中国"
+              }
+            }
+          },
+          "223.5.5.5": {
+            "continent": {
+              "code": "AS",
+              "geoname_id": 6255147,
+              "names": {
+                "de": "Asien",
+                "en": "Asia",
+                "es": "Asia",
+                "fa": " آسیا",
+                "fr": "Asie",
+                "ja": "アジア大陸",
+                "ko": "아시아",
+                "pt-BR": "Ásia",
+                "ru": "Азия",
+                "zh-CN": "亚洲"
+              }
+            },
+            "country": {
+              "geoname_id": 1814991,
+              "is_in_european_union": false,
+              "iso_code": "CN",
+              "names": {
+                "de": "China, Volksrepublik",
+                "en": "China",
+                "es": "China",
+                "fa": "چین",
+                "fr": "Chine",
+                "ja": "中国",
+                "ko": "중국",
+                "pt-BR": "China",
+                "ru": "Китай",
+                "zh-CN": "中国"
+              }
+            }
+          },
+          "2001:4860:4860::8888": {
+            "continent": {
+              "code": "NA",
+              "geoname_id": 6255149,
+              "names": {
+                "de": "Nordamerika",
+                "en": "North America",
+                "es": "Norteamérica",
+                "fa": " امریکای شمالی",
+                "fr": "Amérique Du Nord",
+                "ja": "北アメリカ大陸",
+                "ko": "북아메리카",
+                "pt-BR": "América Do Norte",
+                "ru": "Северная Америка",
+                "zh-CN": "北美洲"
+              }
+            },
+            "country": {
+              "geoname_id": 6251999,
+              "is_in_european_union": false,
+              "iso_code": "CA",
+              "names": {
+                "de": "Kanada",
+                "en": "Canada",
+                "es": "Canadá",
+                "fa": "کانادا",
+                "fr": "Canada",
+                "ja": "カナダ",
+                "ko": "캐나다",
+                "pt-BR": "Canadá",
+                "ru": "Канада",
+                "zh-CN": "加拿大"
+              }
+            }
+          }
+        }
+      },
+      "content_note": "Unmodified first-party DB-IP MMDB; country/ASN data are estimates, not business-region decisions."
+    },
+    "ASN.mmdb": {
+      "source": "DB-IP Lite",
+      "source_url": "https://download.db-ip.com/free/dbip-asn-lite-2026-12.mmdb.gz",
+      "version": "2026-12",
+      "license": "CC BY 4.0",
+      "attribution": "IP Geolocation and ASN data by DB-IP (https://db-ip.com/)",
+      "sha256": "c9d3c3f57a9dc394e754094f5ff8d596857066efd4a5a862afe817bc97b98f66",
+      "compressed_sha256": "40a9148609ed5ac359333ef25ded3c15d96ec81f5a54379e2b656c35f56fb83f",
+      "size": 9732632,
+      "validation": {
+        "database_type": "DBIP-ASN-Lite (compat=GeoLite2-ASN)",
+        "ip_version": 6,
+        "node_count": 1174225,
+        "build_epoch": 1796092981,
+        "samples": {
+          "1.1.1.1": {
+            "autonomous_system_number": 13335,
+            "autonomous_system_organization": "Cloudflare, Inc."
+          },
+          "8.8.8.8": {
+            "autonomous_system_number": 15169,
+            "autonomous_system_organization": "Google LLC"
+          },
+          "114.114.114.114": {
+            "autonomous_system_number": 137702,
+            "autonomous_system_organization": "China Telecom"
+          },
+          "223.5.5.5": {
+            "autonomous_system_number": 37963,
+            "autonomous_system_organization": "Hangzhou Alibaba Advertising Co.,Ltd."
+          },
+          "2001:4860:4860::8888": {
+            "autonomous_system_number": 15169,
+            "autonomous_system_organization": "Google LLC"
+          }
+        }
+      },
+      "content_note": "Unmodified first-party DB-IP MMDB; country/ASN data are estimates, not business-region decisions."
+    },
+    "GeoIP.dat": {
+      "source": "v2fly/geoip",
+      "source_url": "https://github.com/v2fly/geoip/releases/download/202612050636/geoip.dat",
+      "version": "202612050636",
+      "license": "CC BY-SA 4.0; component attributions retained by upstream",
+      "sha256": "abfb82e23d03573848fd58c2504813a95ad409abec6e2b234f287a69bae54579",
+      "size": 23429025,
+      "validation": {
+        "country_groups": 253,
+        "cidr_records": 1393556,
+        "china_group": true
+      },
+      "content_note": "Unmodified first-party release"
+    },
+    "GeoSite.dat": {
+      "source": "repository canonical rules",
+      "version": "cecb3eb0600a849b",
+      "source_url": "https://github.com/elianokk/ruleset",
+      "license": "MIT for V2Fly domain source; supplement attribution in NOTICE.md",
+      "sha256": "cecb3eb0600a849b7788f5ea8c74074eb7eb074c098528f3ab0df33ada0da167",
+      "size": 2030882,
+      "validation": {
+        "service_and_category_groups": 826,
+        "domain_records": 111021,
+        "source_canonical": "same as all eight client directories"
+      },
+      "content_note": "GeoSite protobuf per v2fly/v2ray-core app/router/routercommon/common.proto; group labels uppercase with spaces changed to hyphens"
+    }
+  },
+  "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy."
+}

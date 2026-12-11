@@ -1,0 +1,3 @@
+DOMAIN,2checkout.com
+DOMAIN,verifone.com
+DOMAIN,www.verifone.com

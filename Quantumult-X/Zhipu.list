@@ -1,0 +1,4 @@
+host,zchat.z.ai,direct
+host-suffix,bigmodel.cn,direct
+host-suffix,chatglm.cn,direct
+host-suffix,zhipuai.cn,direct

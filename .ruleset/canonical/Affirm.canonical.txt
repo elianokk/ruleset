@@ -1,0 +1,2 @@
+DOMAIN,affirm.com
+DOMAIN,www.affirm.com

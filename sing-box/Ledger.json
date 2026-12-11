@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "ledger.com",
+        "www.ledger.com"
+      ]
+    }
+  ]
+}

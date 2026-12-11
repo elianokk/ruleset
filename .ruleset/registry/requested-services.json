@@ -1,0 +1,2444 @@
+[
+  {
+    "category": "AI Intl",
+    "group": "通用大模型与对话平台",
+    "original": "OpenAI（ChatGPT / Sora / API）",
+    "name": "OpenAI"
+  },
+  {
+    "category": "AI Intl",
+    "group": "通用大模型与对话平台",
+    "original": "Anthropic（Claude）",
+    "name": "Anthropic"
+  },
+  {
+    "category": "AI Intl",
+    "group": "通用大模型与对话平台",
+    "original": "Google AI（Gemini / AI Studio / NotebookLM / Labs）",
+    "name": "Google AI"
+  },
+  {
+    "category": "AI Intl",
+    "group": "通用大模型与对话平台",
+    "original": "xAI（Grok）",
+    "name": "xAI"
+  },
+  {
+    "category": "AI Intl",
+    "group": "通用大模型与对话平台",
+    "original": "Perplexity",
+    "name": "Perplexity"
+  },
+  {
+    "category": "AI Intl",
+    "group": "通用大模型与对话平台",
+    "original": "Mistral AI（Le Chat）",
+    "name": "Mistral AI"
+  },
+  {
+    "category": "AI Intl",
+    "group": "通用大模型与对话平台",
+    "original": "Cohere",
+    "name": "Cohere"
+  },
+  {
+    "category": "AI Intl",
+    "group": "通用大模型与对话平台",
+    "original": "Meta AI",
+    "name": "Meta AI"
+  },
+  {
+    "category": "AI Intl",
+    "group": "通用大模型与对话平台",
+    "original": "Poe",
+    "name": "Poe"
+  },
+  {
+    "category": "AI Intl",
+    "group": "通用大模型与对话平台",
+    "original": "Character.ai",
+    "name": "Character.ai"
+  },
+  {
+    "category": "AI Intl",
+    "group": "通用大模型与对话平台",
+    "original": "Inflection（Pi）",
+    "name": "Inflection"
+  },
+  {
+    "category": "AI Intl",
+    "group": "通用大模型与对话平台",
+    "original": "Microsoft Copilot（仅 Copilot 独立域，不拉入 Office/Windows 主域）",
+    "name": "Microsoft Copilot"
+  },
+  {
+    "category": "AI Intl",
+    "group": "AI 编程与开发 Agent",
+    "original": "Cursor",
+    "name": "Cursor"
+  },
+  {
+    "category": "AI Intl",
+    "group": "AI 编程与开发 Agent",
+    "original": "GitHub Copilot",
+    "name": "GitHub Copilot"
+  },
+  {
+    "category": "AI Intl",
+    "group": "AI 编程与开发 Agent",
+    "original": "Windsurf（Codeium）",
+    "name": "Windsurf"
+  },
+  {
+    "category": "AI Intl",
+    "group": "AI 编程与开发 Agent",
+    "original": "Devin（Cognition）",
+    "name": "Devin"
+  },
+  {
+    "category": "AI Intl",
+    "group": "AI 编程与开发 Agent",
+    "original": "Replit",
+    "name": "Replit"
+  },
+  {
+    "category": "AI Intl",
+    "group": "AI 编程与开发 Agent",
+    "original": "Lovable",
+    "name": "Lovable"
+  },
+  {
+    "category": "AI Intl",
+    "group": "AI 编程与开发 Agent",
+    "original": "Bolt.new",
+    "name": "Bolt.new"
+  },
+  {
+    "category": "AI Intl",
+    "group": "AI 编程与开发 Agent",
+    "original": "Vercel v0",
+    "name": "Vercel v0"
+  },
+  {
+    "category": "AI Intl",
+    "group": "AI 编程与开发 Agent",
+    "original": "Augment Code",
+    "name": "Augment Code"
+  },
+  {
+    "category": "AI Intl",
+    "group": "AI 编程与开发 Agent",
+    "original": "Tabnine",
+    "name": "Tabnine"
+  },
+  {
+    "category": "AI Intl",
+    "group": "AI 编程与开发 Agent",
+    "original": "Sourcegraph Cody",
+    "name": "Sourcegraph Cody"
+  },
+  {
+    "category": "AI Intl",
+    "group": "图像、视频与音频生成",
+    "original": "Midjourney",
+    "name": "Midjourney"
+  },
+  {
+    "category": "AI Intl",
+    "group": "图像、视频与音频生成",
+    "original": "Black Forest Labs（Flux）",
+    "name": "Black Forest Labs"
+  },
+  {
+    "category": "AI Intl",
+    "group": "图像、视频与音频生成",
+    "original": "Stability AI",
+    "name": "Stability AI"
+  },
+  {
+    "category": "AI Intl",
+    "group": "图像、视频与音频生成",
+    "original": "Ideogram",
+    "name": "Ideogram"
+  },
+  {
+    "category": "AI Intl",
+    "group": "图像、视频与音频生成",
+    "original": "Leonardo.ai",
+    "name": "Leonardo.ai"
+  },
+  {
+    "category": "AI Intl",
+    "group": "图像、视频与音频生成",
+    "original": "Civitai",
+    "name": "Civitai"
+  },
+  {
+    "category": "AI Intl",
+    "group": "图像、视频与音频生成",
+    "original": "Runway",
+    "name": "Runway"
+  },
+  {
+    "category": "AI Intl",
+    "group": "图像、视频与音频生成",
+    "original": "Luma Labs",
+    "name": "Luma Labs"
+  },
+  {
+    "category": "AI Intl",
+    "group": "图像、视频与音频生成",
+    "original": "Pika",
+    "name": "Pika"
+  },
+  {
+    "category": "AI Intl",
+    "group": "图像、视频与音频生成",
+    "original": "ElevenLabs",
+    "name": "ElevenLabs"
+  },
+  {
+    "category": "AI Intl",
+    "group": "图像、视频与音频生成",
+    "original": "Suno",
+    "name": "Suno"
+  },
+  {
+    "category": "AI Intl",
+    "group": "图像、视频与音频生成",
+    "original": "Udio",
+    "name": "Udio"
+  },
+  {
+    "category": "AI Intl",
+    "group": "模型社区、API 网关与推理云",
+    "original": "Hugging Face",
+    "name": "Hugging Face"
+  },
+  {
+    "category": "AI Intl",
+    "group": "模型社区、API 网关与推理云",
+    "original": "OpenRouter",
+    "name": "OpenRouter"
+  },
+  {
+    "category": "AI Intl",
+    "group": "模型社区、API 网关与推理云",
+    "original": "Groq",
+    "name": "Groq"
+  },
+  {
+    "category": "AI Intl",
+    "group": "模型社区、API 网关与推理云",
+    "original": "Together AI",
+    "name": "Together AI"
+  },
+  {
+    "category": "AI Intl",
+    "group": "模型社区、API 网关与推理云",
+    "original": "Fireworks AI",
+    "name": "Fireworks AI"
+  },
+  {
+    "category": "AI Intl",
+    "group": "模型社区、API 网关与推理云",
+    "original": "Replicate",
+    "name": "Replicate"
+  },
+  {
+    "category": "AI Intl",
+    "group": "模型社区、API 网关与推理云",
+    "original": "Scale AI",
+    "name": "Scale AI"
+  },
+  {
+    "category": "AI Intl",
+    "group": "模型社区、API 网关与推理云",
+    "original": "Weights & Biases",
+    "name": "Weights & Biases"
+  },
+  {
+    "category": "AI Intl",
+    "group": "模型社区、API 网关与推理云",
+    "original": "LangChain / LangSmith",
+    "name": "LangChain / LangSmith"
+  },
+  {
+    "category": "AI Intl",
+    "group": "模型社区、API 网关与推理云",
+    "original": "Pinecone",
+    "name": "Pinecone"
+  },
+  {
+    "category": "AI Intl",
+    "group": "模型社区、API 网关与推理云",
+    "original": "Cerebras",
+    "name": "Cerebras"
+  },
+  {
+    "category": "AI Intl",
+    "group": "模型社区、API 网关与推理云",
+    "original": "SambaNova",
+    "name": "SambaNova"
+  },
+  {
+    "category": "Games Intl",
+    "group": "综合商店与主机平台",
+    "original": "Steam",
+    "name": "Steam"
+  },
+  {
+    "category": "Games Intl",
+    "group": "综合商店与主机平台",
+    "original": "Epic Games",
+    "name": "Epic Games"
+  },
+  {
+    "category": "Games Intl",
+    "group": "综合商店与主机平台",
+    "original": "GOG",
+    "name": "GOG"
+  },
+  {
+    "category": "Games Intl",
+    "group": "综合商店与主机平台",
+    "original": "PlayStation（PSN）",
+    "name": "PlayStation"
+  },
+  {
+    "category": "Games Intl",
+    "group": "综合商店与主机平台",
+    "original": "Xbox / Xbox Live",
+    "name": "Xbox / Xbox Live"
+  },
+  {
+    "category": "Games Intl",
+    "group": "综合商店与主机平台",
+    "original": "Nintendo（eShop / Switch Online）",
+    "name": "Nintendo"
+  },
+  {
+    "category": "Games Intl",
+    "group": "综合商店与主机平台",
+    "original": "Humble Bundle",
+    "name": "Humble Bundle"
+  },
+  {
+    "category": "Games Intl",
+    "group": "综合商店与主机平台",
+    "original": "Itch.io",
+    "name": "Itch.io"
+  },
+  {
+    "category": "Games Intl",
+    "group": "综合商店与主机平台",
+    "original": "Roblox",
+    "name": "Roblox"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Valve",
+    "name": "Valve"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "EA（EA App / Origin）",
+    "name": "EA"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Ubisoft（Ubisoft Connect）",
+    "name": "Ubisoft"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Blizzard（Battle.net 国际服）",
+    "name": "Blizzard"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Activision",
+    "name": "Activision"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Riot Games（拳头国际服）",
+    "name": "Riot Games"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Rockstar Games（Social Club）",
+    "name": "Rockstar Games"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Take-Two / 2K",
+    "name": "Take-Two / 2K"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Square Enix",
+    "name": "Square Enix"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Capcom",
+    "name": "Capcom"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Bandai Namco",
+    "name": "Bandai Namco"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Sega",
+    "name": "Sega"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Konami",
+    "name": "Konami"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Bethesda",
+    "name": "Bethesda"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "CD Projekt",
+    "name": "CD Projekt"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Wargaming",
+    "name": "Wargaming"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Gaijin",
+    "name": "Gaijin"
+  },
+  {
+    "category": "Games Intl",
+    "group": "头部国际发行商与启动器",
+    "original": "Supercell（国际服）",
+    "name": "Supercell"
+  },
+  {
+    "category": "Games Intl",
+    "group": "云游戏与联机/反作弊服务",
+    "original": "GeForce NOW",
+    "name": "GeForce NOW"
+  },
+  {
+    "category": "Games Intl",
+    "group": "云游戏与联机/反作弊服务",
+    "original": "Xbox Cloud Gaming",
+    "name": "Xbox Cloud Gaming"
+  },
+  {
+    "category": "Games Intl",
+    "group": "云游戏与联机/反作弊服务",
+    "original": "Amazon Luna",
+    "name": "Amazon Luna"
+  },
+  {
+    "category": "Games Intl",
+    "group": "云游戏与联机/反作弊服务",
+    "original": "Boosteroid",
+    "name": "Boosteroid"
+  },
+  {
+    "category": "Games Intl",
+    "group": "云游戏与联机/反作弊服务",
+    "original": "FACEIT",
+    "name": "FACEIT"
+  },
+  {
+    "category": "Games Intl",
+    "group": "云游戏与联机/反作弊服务",
+    "original": "BattlEye",
+    "name": "BattlEye"
+  },
+  {
+    "category": "Games Intl",
+    "group": "云游戏与联机/反作弊服务",
+    "original": "Easy Anti-Cheat",
+    "name": "Easy Anti-Cheat"
+  },
+  {
+    "category": "Games Intl",
+    "group": "游戏社区、Mod 与垂直媒体",
+    "original": "Nexus Mods",
+    "name": "Nexus Mods"
+  },
+  {
+    "category": "Games Intl",
+    "group": "游戏社区、Mod 与垂直媒体",
+    "original": "CurseForge",
+    "name": "CurseForge"
+  },
+  {
+    "category": "Games Intl",
+    "group": "游戏社区、Mod 与垂直媒体",
+    "original": "Modrinth",
+    "name": "Modrinth"
+  },
+  {
+    "category": "Games Intl",
+    "group": "游戏社区、Mod 与垂直媒体",
+    "original": "SteamDB",
+    "name": "SteamDB"
+  },
+  {
+    "category": "Games Intl",
+    "group": "游戏社区、Mod 与垂直媒体",
+    "original": "OP.GG",
+    "name": "OP.GG"
+  },
+  {
+    "category": "Games Intl",
+    "group": "游戏社区、Mod 与垂直媒体",
+    "original": "IGN",
+    "name": "IGN"
+  },
+  {
+    "category": "Games Intl",
+    "group": "游戏社区、Mod 与垂直媒体",
+    "original": "GameSpot",
+    "name": "GameSpot"
+  },
+  {
+    "category": "Games Intl",
+    "group": "游戏社区、Mod 与垂直媒体",
+    "original": "Kotaku",
+    "name": "Kotaku"
+  },
+  {
+    "category": "Games Intl",
+    "group": "游戏社区、Mod 与垂直媒体",
+    "original": "Polygon",
+    "name": "Polygon"
+  },
+  {
+    "category": "Games Intl",
+    "group": "游戏社区、Mod 与垂直媒体",
+    "original": "Eurogamer",
+    "name": "Eurogamer"
+  },
+  {
+    "category": "Games Intl",
+    "group": "游戏社区、Mod 与垂直媒体",
+    "original": "PC Gamer",
+    "name": "PC Gamer"
+  },
+  {
+    "category": "News Intl",
+    "group": "全球通讯社",
+    "original": "Reuters（路透社）",
+    "name": "Reuters"
+  },
+  {
+    "category": "News Intl",
+    "group": "全球通讯社",
+    "original": "Associated Press / AP News（美联社）",
+    "name": "Associated Press / AP News"
+  },
+  {
+    "category": "News Intl",
+    "group": "全球通讯社",
+    "original": "AFP（法新社）",
+    "name": "AFP"
+  },
+  {
+    "category": "News Intl",
+    "group": "全球通讯社",
+    "original": "Kyodo News（共同社）",
+    "name": "Kyodo News"
+  },
+  {
+    "category": "News Intl",
+    "group": "全球通讯社",
+    "original": "CNA（中央社，按需）",
+    "name": "CNA"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "BBC（News / World Service 音频与直播）",
+    "name": "BBC"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "CNN",
+    "name": "CNN"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "The New York Times",
+    "name": "The New York Times"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "The Washington Post",
+    "name": "The Washington Post"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "The Guardian",
+    "name": "The Guardian"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "The Times / Sunday Times",
+    "name": "The Times / Sunday Times"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "The Telegraph",
+    "name": "The Telegraph"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "ABC News",
+    "name": "ABC News"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "NBC News",
+    "name": "NBC News"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "CBS News",
+    "name": "CBS News"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "Fox News",
+    "name": "Fox News"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "USA Today",
+    "name": "USA Today"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "NPR（含新闻音频流）",
+    "name": "NPR"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "PBS NewsHour",
+    "name": "PBS NewsHour"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "Sky News",
+    "name": "Sky News"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "CBC News",
+    "name": "CBC News"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "ABC Australia",
+    "name": "ABC Australia"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "Politico",
+    "name": "Politico"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "Axios",
+    "name": "Axios"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "The Atlantic",
+    "name": "The Atlantic"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "The New Yorker",
+    "name": "The New Yorker"
+  },
+  {
+    "category": "News Intl",
+    "group": "英美主流综合新闻",
+    "original": "Time",
+    "name": "Time"
+  },
+  {
+    "category": "News Intl",
+    "group": "财经与商业新闻",
+    "original": "Bloomberg（含 Bloomberg TV/Radio）",
+    "name": "Bloomberg"
+  },
+  {
+    "category": "News Intl",
+    "group": "财经与商业新闻",
+    "original": "The Wall Street Journal（WSJ）",
+    "name": "The Wall Street Journal"
+  },
+  {
+    "category": "News Intl",
+    "group": "财经与商业新闻",
+    "original": "Financial Times（FT）",
+    "name": "Financial Times"
+  },
+  {
+    "category": "News Intl",
+    "group": "财经与商业新闻",
+    "original": "The Economist",
+    "name": "The Economist"
+  },
+  {
+    "category": "News Intl",
+    "group": "财经与商业新闻",
+    "original": "CNBC",
+    "name": "CNBC"
+  },
+  {
+    "category": "News Intl",
+    "group": "财经与商业新闻",
+    "original": "Forbes",
+    "name": "Forbes"
+  },
+  {
+    "category": "News Intl",
+    "group": "财经与商业新闻",
+    "original": "Business Insider",
+    "name": "Business Insider"
+  },
+  {
+    "category": "News Intl",
+    "group": "财经与商业新闻",
+    "original": "MarketWatch",
+    "name": "MarketWatch"
+  },
+  {
+    "category": "News Intl",
+    "group": "财经与商业新闻",
+    "original": "Barron's",
+    "name": "Barron's"
+  },
+  {
+    "category": "News Intl",
+    "group": "财经与商业新闻",
+    "original": "Nikkei Asia（日经亚洲）",
+    "name": "Nikkei Asia"
+  },
+  {
+    "category": "News Intl",
+    "group": "欧亚及中东国际新闻频道",
+    "original": "Deutsche Welle（DW 德国之声）",
+    "name": "Deutsche Welle"
+  },
+  {
+    "category": "News Intl",
+    "group": "欧亚及中东国际新闻频道",
+    "original": "France 24",
+    "name": "France 24"
+  },
+  {
+    "category": "News Intl",
+    "group": "欧亚及中东国际新闻频道",
+    "original": "Euronews",
+    "name": "Euronews"
+  },
+  {
+    "category": "News Intl",
+    "group": "欧亚及中东国际新闻频道",
+    "original": "RFI（法广）",
+    "name": "RFI"
+  },
+  {
+    "category": "News Intl",
+    "group": "欧亚及中东国际新闻频道",
+    "original": "Le Monde",
+    "name": "Le Monde"
+  },
+  {
+    "category": "News Intl",
+    "group": "欧亚及中东国际新闻频道",
+    "original": "Der Spiegel",
+    "name": "Der Spiegel"
+  },
+  {
+    "category": "News Intl",
+    "group": "欧亚及中东国际新闻频道",
+    "original": "NHK World",
+    "name": "NHK World"
+  },
+  {
+    "category": "News Intl",
+    "group": "欧亚及中东国际新闻频道",
+    "original": "The Japan Times",
+    "name": "The Japan Times"
+  },
+  {
+    "category": "News Intl",
+    "group": "欧亚及中东国际新闻频道",
+    "original": "The Straits Times（海峡时报）",
+    "name": "The Straits Times"
+  },
+  {
+    "category": "News Intl",
+    "group": "欧亚及中东国际新闻频道",
+    "original": "Al Jazeera（半岛电视台）",
+    "name": "Al Jazeera"
+  },
+  {
+    "category": "News Intl",
+    "group": "欧亚及中东国际新闻频道",
+    "original": "South China Morning Post（SCMP 南华早报）",
+    "name": "South China Morning Post"
+  },
+  {
+    "category": "News Intl",
+    "group": "新闻聚合客户端",
+    "original": "Google News",
+    "name": "Google News"
+  },
+  {
+    "category": "News Intl",
+    "group": "新闻聚合客户端",
+    "original": "Apple News",
+    "name": "Apple News"
+  },
+  {
+    "category": "News Intl",
+    "group": "新闻聚合客户端",
+    "original": "Flipboard",
+    "name": "Flipboard"
+  },
+  {
+    "category": "News Intl",
+    "group": "新闻聚合客户端",
+    "original": "Ground News",
+    "name": "Ground News"
+  },
+  {
+    "category": "Media Intl",
+    "group": "全球流媒体影视",
+    "original": "Netflix",
+    "name": "Netflix"
+  },
+  {
+    "category": "Media Intl",
+    "group": "全球流媒体影视",
+    "original": "Disney+",
+    "name": "Disney+"
+  },
+  {
+    "category": "Media Intl",
+    "group": "全球流媒体影视",
+    "original": "YouTube（含 YouTube TV，不含 YouTube Music 亦可合并）",
+    "name": "YouTube"
+  },
+  {
+    "category": "Media Intl",
+    "group": "全球流媒体影视",
+    "original": "Amazon Prime Video",
+    "name": "Amazon Prime Video"
+  },
+  {
+    "category": "Media Intl",
+    "group": "全球流媒体影视",
+    "original": "Max（HBO）",
+    "name": "Max"
+  },
+  {
+    "category": "Media Intl",
+    "group": "全球流媒体影视",
+    "original": "Apple TV+",
+    "name": "Apple TV+"
+  },
+  {
+    "category": "Media Intl",
+    "group": "全球流媒体影视",
+    "original": "Hulu",
+    "name": "Hulu"
+  },
+  {
+    "category": "Media Intl",
+    "group": "全球流媒体影视",
+    "original": "Paramount+",
+    "name": "Paramount+"
+  },
+  {
+    "category": "Media Intl",
+    "group": "全球流媒体影视",
+    "original": "Peacock",
+    "name": "Peacock"
+  },
+  {
+    "category": "Media Intl",
+    "group": "全球流媒体影视",
+    "original": "Discovery+",
+    "name": "Discovery+"
+  },
+  {
+    "category": "Media Intl",
+    "group": "全球流媒体影视",
+    "original": "Crunchyroll",
+    "name": "Crunchyroll"
+  },
+  {
+    "category": "Media Intl",
+    "group": "全球流媒体影视",
+    "original": "MUBI",
+    "name": "MUBI"
+  },
+  {
+    "category": "Media Intl",
+    "group": "全球流媒体影视",
+    "original": "Vimeo",
+    "name": "Vimeo"
+  },
+  {
+    "category": "Media Intl",
+    "group": "全球流媒体影视",
+    "original": "Dailymotion",
+    "name": "Dailymotion"
+  },
+  {
+    "category": "Media Intl",
+    "group": "港台日韩及东南亚区域影视",
+    "original": "巴哈姆特动画疯（Bahamut）",
+    "name": "巴哈姆特动画疯"
+  },
+  {
+    "category": "Media Intl",
+    "group": "港台日韩及东南亚区域影视",
+    "original": "KKTV",
+    "name": "KKTV"
+  },
+  {
+    "category": "Media Intl",
+    "group": "港台日韩及东南亚区域影视",
+    "original": "friDay 影音",
+    "name": "friDay 影音"
+  },
+  {
+    "category": "Media Intl",
+    "group": "港台日韩及东南亚区域影视",
+    "original": "LiTV",
+    "name": "LiTV"
+  },
+  {
+    "category": "Media Intl",
+    "group": "港台日韩及东南亚区域影视",
+    "original": "myTV SUPER",
+    "name": "myTV SUPER"
+  },
+  {
+    "category": "Media Intl",
+    "group": "港台日韩及东南亚区域影视",
+    "original": "Viu / ViuTV",
+    "name": "Viu / ViuTV"
+  },
+  {
+    "category": "Media Intl",
+    "group": "港台日韩及东南亚区域影视",
+    "original": "AbemaTV",
+    "name": "AbemaTV"
+  },
+  {
+    "category": "Media Intl",
+    "group": "港台日韩及东南亚区域影视",
+    "original": "Niconico",
+    "name": "Niconico"
+  },
+  {
+    "category": "Media Intl",
+    "group": "港台日韩及东南亚区域影视",
+    "original": "TVer",
+    "name": "TVer"
+  },
+  {
+    "category": "Media Intl",
+    "group": "港台日韩及东南亚区域影视",
+    "original": "U-NEXT",
+    "name": "U-NEXT"
+  },
+  {
+    "category": "Media Intl",
+    "group": "港台日韩及东南亚区域影视",
+    "original": "DMM",
+    "name": "DMM"
+  },
+  {
+    "category": "Media Intl",
+    "group": "港台日韩及东南亚区域影视",
+    "original": "Bilibili 港澳台/国际版（仅切割海外域）",
+    "name": "Bilibili 港澳台/国际版"
+  },
+  {
+    "category": "Media Intl",
+    "group": "国际音乐流媒体",
+    "original": "Spotify",
+    "name": "Spotify"
+  },
+  {
+    "category": "Media Intl",
+    "group": "国际音乐流媒体",
+    "original": "Apple Music（注意与国区 Apple 媒体域切割）",
+    "name": "Apple Music"
+  },
+  {
+    "category": "Media Intl",
+    "group": "国际音乐流媒体",
+    "original": "YouTube Music",
+    "name": "YouTube Music"
+  },
+  {
+    "category": "Media Intl",
+    "group": "国际音乐流媒体",
+    "original": "Tidal",
+    "name": "Tidal"
+  },
+  {
+    "category": "Media Intl",
+    "group": "国际音乐流媒体",
+    "original": "Qobuz",
+    "name": "Qobuz"
+  },
+  {
+    "category": "Media Intl",
+    "group": "国际音乐流媒体",
+    "original": "Deezer",
+    "name": "Deezer"
+  },
+  {
+    "category": "Media Intl",
+    "group": "国际音乐流媒体",
+    "original": "SoundCloud",
+    "name": "SoundCloud"
+  },
+  {
+    "category": "Media Intl",
+    "group": "国际音乐流媒体",
+    "original": "Pandora",
+    "name": "Pandora"
+  },
+  {
+    "category": "Media Intl",
+    "group": "国际音乐流媒体",
+    "original": "Amazon Music",
+    "name": "Amazon Music"
+  },
+  {
+    "category": "Media Intl",
+    "group": "国际音乐流媒体",
+    "original": "Bandcamp",
+    "name": "Bandcamp"
+  },
+  {
+    "category": "Media Intl",
+    "group": "国际音乐流媒体",
+    "original": "KKBOX",
+    "name": "KKBOX"
+  },
+  {
+    "category": "Media Intl",
+    "group": "国际音乐流媒体",
+    "original": "LINE Music",
+    "name": "LINE Music"
+  },
+  {
+    "category": "Media Intl",
+    "group": "播客与有声书",
+    "original": "Pocket Casts",
+    "name": "Pocket Casts"
+  },
+  {
+    "category": "Media Intl",
+    "group": "播客与有声书",
+    "original": "Overcast",
+    "name": "Overcast"
+  },
+  {
+    "category": "Media Intl",
+    "group": "播客与有声书",
+    "original": "Castro",
+    "name": "Castro"
+  },
+  {
+    "category": "Media Intl",
+    "group": "播客与有声书",
+    "original": "Audible",
+    "name": "Audible"
+  },
+  {
+    "category": "Media Intl",
+    "group": "播客与有声书",
+    "original": "Castbox",
+    "name": "Castbox"
+  },
+  {
+    "category": "Media Intl",
+    "group": "播客与有声书",
+    "original": "TuneIn（非新闻频道）",
+    "name": "TuneIn"
+  },
+  {
+    "category": "Media Intl",
+    "group": "非新闻直播",
+    "original": "Kick（若 `Games-Intl` 未收录 Twitch，则 Twitch 归入此处）",
+    "name": "Kick"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "即时通信（IM）",
+    "original": "Telegram（含官方 CIDR 列表）",
+    "name": "Telegram"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "即时通信（IM）",
+    "original": "WhatsApp",
+    "name": "WhatsApp"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "即时通信（IM）",
+    "original": "Signal",
+    "name": "Signal"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "即时通信（IM）",
+    "original": "LINE",
+    "name": "LINE"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "即时通信（IM）",
+    "original": "KakaoTalk",
+    "name": "KakaoTalk"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "即时通信（IM）",
+    "original": "Viber",
+    "name": "Viber"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "即时通信（IM）",
+    "original": "Facebook Messenger",
+    "name": "Facebook Messenger"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "即时通信（IM）",
+    "original": "Matrix / Element",
+    "name": "Matrix / Element"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "即时通信（IM）",
+    "original": "Snapchat",
+    "name": "Snapchat"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "即时通信（IM）",
+    "original": "Threema",
+    "name": "Threema"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "即时通信（IM）",
+    "original": "Session",
+    "name": "Session"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "公开社交与内容平台",
+    "original": "X（Twitter）",
+    "name": "X"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "公开社交与内容平台",
+    "original": "Facebook",
+    "name": "Facebook"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "公开社交与内容平台",
+    "original": "Instagram",
+    "name": "Instagram"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "公开社交与内容平台",
+    "original": "Threads",
+    "name": "Threads"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "公开社交与内容平台",
+    "original": "Bluesky",
+    "name": "Bluesky"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "公开社交与内容平台",
+    "original": "Mastodon",
+    "name": "Mastodon"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "公开社交与内容平台",
+    "original": "TikTok（严格限定国际版域）",
+    "name": "TikTok"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "公开社交与内容平台",
+    "original": "Pinterest",
+    "name": "Pinterest"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "公开社交与内容平台",
+    "original": "Tumblr",
+    "name": "Tumblr"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "公开社交与内容平台",
+    "original": "VK",
+    "name": "VK"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "兴趣社区与问答/专栏",
+    "original": "Reddit",
+    "name": "Reddit"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "兴趣社区与问答/专栏",
+    "original": "Discord",
+    "name": "Discord"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "兴趣社区与问答/专栏",
+    "original": "Quora",
+    "name": "Quora"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "兴趣社区与问答/专栏",
+    "original": "Medium",
+    "name": "Medium"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "兴趣社区与问答/专栏",
+    "original": "Substack",
+    "name": "Substack"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "兴趣社区与问答/专栏",
+    "original": "Patreon",
+    "name": "Patreon"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "兴趣社区与问答/专栏",
+    "original": "Stack Overflow / Stack Exchange",
+    "name": "Stack Overflow / Stack Exchange"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "兴趣社区与问答/专栏",
+    "original": "Hacker News",
+    "name": "Hacker News"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "兴趣社区与问答/专栏",
+    "original": "Product Hunt",
+    "name": "Product Hunt"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "兴趣社区与问答/专栏",
+    "original": "4chan（华语海外论坛如 PTT、LIHKG、巴哈姆特哈啦区可按需增补）",
+    "name": "4chan"
+  },
+  {
+    "category": "Social-Intl",
+    "group": "职场社交",
+    "original": "LinkedIn（国际主站）",
+    "name": "LinkedIn"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "国际电子钱包与线上支付",
+    "original": "PayPal",
+    "name": "PayPal"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "国际电子钱包与线上支付",
+    "original": "Venmo",
+    "name": "Venmo"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "国际电子钱包与线上支付",
+    "original": "Apple Pay（仅国际支付网关）",
+    "name": "Apple Pay"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "国际电子钱包与线上支付",
+    "original": "Google Pay / Google Wallet",
+    "name": "Google Pay / Google Wallet"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "国际电子钱包与线上支付",
+    "original": "Samsung Pay",
+    "name": "Samsung Pay"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "国际电子钱包与线上支付",
+    "original": "Amazon Pay",
+    "name": "Amazon Pay"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "国际电子钱包与线上支付",
+    "original": "Shop Pay",
+    "name": "Shop Pay"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "国际电子钱包与线上支付",
+    "original": "AlipayHK / Alipay+（仅海外清算端）",
+    "name": "AlipayHK / Alipay+"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "跨境汇款与多币种收款",
+    "original": "Wise",
+    "name": "Wise"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "跨境汇款与多币种收款",
+    "original": "Payoneer",
+    "name": "Payoneer"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "跨境汇款与多币种收款",
+    "original": "Remitly",
+    "name": "Remitly"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "跨境汇款与多币种收款",
+    "original": "Western Union（西联）",
+    "name": "Western Union"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "跨境汇款与多币种收款",
+    "original": "MoneyGram（速汇金）",
+    "name": "MoneyGram"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "跨境汇款与多币种收款",
+    "original": "WorldRemit",
+    "name": "WorldRemit"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "跨境汇款与多币种收款",
+    "original": "Xoom",
+    "name": "Xoom"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "跨境汇款与多币种收款",
+    "original": "OFX",
+    "name": "OFX"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "跨境汇款与多币种收款",
+    "original": "Airwallex（空中云汇）",
+    "name": "Airwallex"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "跨境汇款与多币种收款",
+    "original": "Currenxie",
+    "name": "Currenxie"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "国际卡组织与清算网络",
+    "original": "Visa",
+    "name": "Visa"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "国际卡组织与清算网络",
+    "original": "Mastercard",
+    "name": "Mastercard"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "国际卡组织与清算网络",
+    "original": "American Express（支付网关域）",
+    "name": "American Express"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "国际卡组织与清算网络",
+    "original": "JCB",
+    "name": "JCB"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "国际卡组织与清算网络",
+    "original": "Discover",
+    "name": "Discover"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "国际卡组织与清算网络",
+    "original": "Diners Club",
+    "name": "Diners Club"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "收单网关、先享后付（BNPL）与 SaaS 计费",
+    "original": "Stripe",
+    "name": "Stripe"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "收单网关、先享后付（BNPL）与 SaaS 计费",
+    "original": "Adyen",
+    "name": "Adyen"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "收单网关、先享后付（BNPL）与 SaaS 计费",
+    "original": "Square（Block）",
+    "name": "Square"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "收单网关、先享后付（BNPL）与 SaaS 计费",
+    "original": "Checkout.com",
+    "name": "Checkout.com"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "收单网关、先享后付（BNPL）与 SaaS 计费",
+    "original": "Braintree",
+    "name": "Braintree"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "收单网关、先享后付（BNPL）与 SaaS 计费",
+    "original": "Worldpay",
+    "name": "Worldpay"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "收单网关、先享后付（BNPL）与 SaaS 计费",
+    "original": "Klarna",
+    "name": "Klarna"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "收单网关、先享后付（BNPL）与 SaaS 计费",
+    "original": "Affirm",
+    "name": "Affirm"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "收单网关、先享后付（BNPL）与 SaaS 计费",
+    "original": "Afterpay",
+    "name": "Afterpay"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "收单网关、先享后付（BNPL）与 SaaS 计费",
+    "original": "Skrill",
+    "name": "Skrill"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "收单网关、先享后付（BNPL）与 SaaS 计费",
+    "original": "Neteller",
+    "name": "Neteller"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "收单网关、先享后付（BNPL）与 SaaS 计费",
+    "original": "Paddle",
+    "name": "Paddle"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "收单网关、先享后付（BNPL）与 SaaS 计费",
+    "original": "Lemon Squeezy",
+    "name": "Lemon Squeezy"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "收单网关、先享后付（BNPL）与 SaaS 计费",
+    "original": "FastSpring",
+    "name": "FastSpring"
+  },
+  {
+    "category": "Payments-Intl",
+    "group": "收单网关、先享后付（BNPL）与 SaaS 计费",
+    "original": "Verifone（2Checkout）",
+    "name": "Verifone"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "Binance",
+    "name": "Binance"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "Coinbase",
+    "name": "Coinbase"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "OKX",
+    "name": "OKX"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "Kraken",
+    "name": "Kraken"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "Bybit",
+    "name": "Bybit"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "Bitget",
+    "name": "Bitget"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "Gate.io",
+    "name": "Gate.io"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "KuCoin",
+    "name": "KuCoin"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "HTX",
+    "name": "HTX"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "Upbit",
+    "name": "Upbit"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "Bitfinex",
+    "name": "Bitfinex"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "Bitstamp",
+    "name": "Bitstamp"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "Gemini",
+    "name": "Gemini"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "Crypto.com",
+    "name": "Crypto.com"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "MEXC",
+    "name": "MEXC"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "Deribit",
+    "name": "Deribit"
+  },
+  {
+    "category": "Crypto",
+    "group": "中心化交易所（CEX）",
+    "original": "HashKey Exchange",
+    "name": "HashKey Exchange"
+  },
+  {
+    "category": "Crypto",
+    "group": "去中心化协议与 DeFi",
+    "original": "Uniswap",
+    "name": "Uniswap"
+  },
+  {
+    "category": "Crypto",
+    "group": "去中心化协议与 DeFi",
+    "original": "PancakeSwap",
+    "name": "PancakeSwap"
+  },
+  {
+    "category": "Crypto",
+    "group": "去中心化协议与 DeFi",
+    "original": "1inch",
+    "name": "1inch"
+  },
+  {
+    "category": "Crypto",
+    "group": "去中心化协议与 DeFi",
+    "original": "Curve",
+    "name": "Curve"
+  },
+  {
+    "category": "Crypto",
+    "group": "去中心化协议与 DeFi",
+    "original": "Aave",
+    "name": "Aave"
+  },
+  {
+    "category": "Crypto",
+    "group": "去中心化协议与 DeFi",
+    "original": "Lido",
+    "name": "Lido"
+  },
+  {
+    "category": "Crypto",
+    "group": "去中心化协议与 DeFi",
+    "original": "Sky（MakerDAO）",
+    "name": "Sky"
+  },
+  {
+    "category": "Crypto",
+    "group": "去中心化协议与 DeFi",
+    "original": "Compound",
+    "name": "Compound"
+  },
+  {
+    "category": "Crypto",
+    "group": "去中心化协议与 DeFi",
+    "original": "Hyperliquid",
+    "name": "Hyperliquid"
+  },
+  {
+    "category": "Crypto",
+    "group": "去中心化协议与 DeFi",
+    "original": "dYdX",
+    "name": "dYdX"
+  },
+  {
+    "category": "Crypto",
+    "group": "去中心化协议与 DeFi",
+    "original": "GMX",
+    "name": "GMX"
+  },
+  {
+    "category": "Crypto",
+    "group": "去中心化协议与 DeFi",
+    "original": "Jupiter",
+    "name": "Jupiter"
+  },
+  {
+    "category": "Crypto",
+    "group": "去中心化协议与 DeFi",
+    "original": "Raydium",
+    "name": "Raydium"
+  },
+  {
+    "category": "Crypto",
+    "group": "去中心化协议与 DeFi",
+    "original": "Polymarket",
+    "name": "Polymarket"
+  },
+  {
+    "category": "Crypto",
+    "group": "软件与硬件钱包",
+    "original": "MetaMask",
+    "name": "MetaMask"
+  },
+  {
+    "category": "Crypto",
+    "group": "软件与硬件钱包",
+    "original": "Phantom",
+    "name": "Phantom"
+  },
+  {
+    "category": "Crypto",
+    "group": "软件与硬件钱包",
+    "original": "Rabby",
+    "name": "Rabby"
+  },
+  {
+    "category": "Crypto",
+    "group": "软件与硬件钱包",
+    "original": "Trust Wallet",
+    "name": "Trust Wallet"
+  },
+  {
+    "category": "Crypto",
+    "group": "软件与硬件钱包",
+    "original": "imToken",
+    "name": "imToken"
+  },
+  {
+    "category": "Crypto",
+    "group": "软件与硬件钱包",
+    "original": "OneKey",
+    "name": "OneKey"
+  },
+  {
+    "category": "Crypto",
+    "group": "软件与硬件钱包",
+    "original": "Ledger",
+    "name": "Ledger"
+  },
+  {
+    "category": "Crypto",
+    "group": "软件与硬件钱包",
+    "original": "Trezor",
+    "name": "Trezor"
+  },
+  {
+    "category": "Crypto",
+    "group": "软件与硬件钱包",
+    "original": "Keystone",
+    "name": "Keystone"
+  },
+  {
+    "category": "Crypto",
+    "group": "软件与硬件钱包",
+    "original": "Safe（Gnosis Safe）",
+    "name": "Safe"
+  },
+  {
+    "category": "Crypto",
+    "group": "软件与硬件钱包",
+    "original": "Keplr",
+    "name": "Keplr"
+  },
+  {
+    "category": "Crypto",
+    "group": "软件与硬件钱包",
+    "original": "Rainbow",
+    "name": "Rainbow"
+  },
+  {
+    "category": "Crypto",
+    "group": "软件与硬件钱包",
+    "original": "WalletConnect",
+    "name": "WalletConnect"
+  },
+  {
+    "category": "Crypto",
+    "group": "行情追踪、区块浏览器与链上数据",
+    "original": "CoinGecko",
+    "name": "CoinGecko"
+  },
+  {
+    "category": "Crypto",
+    "group": "行情追踪、区块浏览器与链上数据",
+    "original": "CoinMarketCap",
+    "name": "CoinMarketCap"
+  },
+  {
+    "category": "Crypto",
+    "group": "行情追踪、区块浏览器与链上数据",
+    "original": "DeFiLlama",
+    "name": "DeFiLlama"
+  },
+  {
+    "category": "Crypto",
+    "group": "行情追踪、区块浏览器与链上数据",
+    "original": "Dune Analytics",
+    "name": "Dune Analytics"
+  },
+  {
+    "category": "Crypto",
+    "group": "行情追踪、区块浏览器与链上数据",
+    "original": "Arkham",
+    "name": "Arkham"
+  },
+  {
+    "category": "Crypto",
+    "group": "行情追踪、区块浏览器与链上数据",
+    "original": "Nansen",
+    "name": "Nansen"
+  },
+  {
+    "category": "Crypto",
+    "group": "行情追踪、区块浏览器与链上数据",
+    "original": "DexScreener",
+    "name": "DexScreener"
+  },
+  {
+    "category": "Crypto",
+    "group": "行情追踪、区块浏览器与链上数据",
+    "original": "Etherscan",
+    "name": "Etherscan"
+  },
+  {
+    "category": "Crypto",
+    "group": "行情追踪、区块浏览器与链上数据",
+    "original": "BscScan",
+    "name": "BscScan"
+  },
+  {
+    "category": "Crypto",
+    "group": "行情追踪、区块浏览器与链上数据",
+    "original": "Solscan",
+    "name": "Solscan"
+  },
+  {
+    "category": "Crypto",
+    "group": "行情追踪、区块浏览器与链上数据",
+    "original": "Arbiscan",
+    "name": "Arbiscan"
+  },
+  {
+    "category": "Crypto",
+    "group": "行情追踪、区块浏览器与链上数据",
+    "original": "Basescan",
+    "name": "Basescan"
+  },
+  {
+    "category": "Crypto",
+    "group": "行情追踪、区块浏览器与链上数据",
+    "original": "Mempool.space",
+    "name": "Mempool.space"
+  },
+  {
+    "category": "Crypto",
+    "group": "RPC 节点与 Web3 基础设施",
+    "original": "Infura",
+    "name": "Infura"
+  },
+  {
+    "category": "Crypto",
+    "group": "RPC 节点与 Web3 基础设施",
+    "original": "Alchemy",
+    "name": "Alchemy"
+  },
+  {
+    "category": "Crypto",
+    "group": "RPC 节点与 Web3 基础设施",
+    "original": "QuickNode",
+    "name": "QuickNode"
+  },
+  {
+    "category": "Crypto",
+    "group": "RPC 节点与 Web3 基础设施",
+    "original": "Ankr",
+    "name": "Ankr"
+  },
+  {
+    "category": "Crypto",
+    "group": "RPC 节点与 Web3 基础设施",
+    "original": "Helius",
+    "name": "Helius"
+  },
+  {
+    "category": "Crypto",
+    "group": "RPC 节点与 Web3 基础设施",
+    "original": "Chainlink",
+    "name": "Chainlink"
+  },
+  {
+    "category": "Crypto",
+    "group": "RPC 节点与 Web3 基础设施",
+    "original": "ENS",
+    "name": "ENS"
+  },
+  {
+    "category": "Crypto",
+    "group": "RPC 节点与 Web3 基础设施",
+    "original": "公共 IPFS 网关",
+    "name": "公共 IPFS 网关"
+  },
+  {
+    "category": "Banks",
+    "group": "中国香港与澳门",
+    "original": "汇丰香港（HSBC HK）",
+    "name": "汇丰香港"
+  },
+  {
+    "category": "Banks",
+    "group": "中国香港与澳门",
+    "original": "中银香港（BOCHK）",
+    "name": "中银香港"
+  },
+  {
+    "category": "Banks",
+    "group": "中国香港与澳门",
+    "original": "渣打香港（SC HK）",
+    "name": "渣打香港"
+  },
+  {
+    "category": "Banks",
+    "group": "中国香港与澳门",
+    "original": "恒生银行（Hang Seng）",
+    "name": "恒生银行"
+  },
+  {
+    "category": "Banks",
+    "group": "中国香港与澳门",
+    "original": "东亚银行（BEA）",
+    "name": "东亚银行"
+  },
+  {
+    "category": "Banks",
+    "group": "中国香港与澳门",
+    "original": "星展香港（DBS HK）",
+    "name": "星展香港"
+  },
+  {
+    "category": "Banks",
+    "group": "中国香港与澳门",
+    "original": "花旗香港（Citi HK）",
+    "name": "花旗香港"
+  },
+  {
+    "category": "Banks",
+    "group": "中国香港与澳门",
+    "original": "众安银行（ZA Bank）",
+    "name": "众安银行"
+  },
+  {
+    "category": "Banks",
+    "group": "中国香港与澳门",
+    "original": "Mox Bank",
+    "name": "Mox Bank"
+  },
+  {
+    "category": "Banks",
+    "group": "中国香港与澳门",
+    "original": "汇立银行（WeLab）",
+    "name": "汇立银行"
+  },
+  {
+    "category": "Banks",
+    "group": "中国香港与澳门",
+    "original": "理慧银行（Livi）",
+    "name": "理慧银行"
+  },
+  {
+    "category": "Banks",
+    "group": "中国香港与澳门",
+    "original": "天星银行（Airstar）",
+    "name": "天星银行"
+  },
+  {
+    "category": "Banks",
+    "group": "中国香港与澳门",
+    "original": "蚂蚁银行香港（Ant Bank）",
+    "name": "蚂蚁银行香港"
+  },
+  {
+    "category": "Banks",
+    "group": "中国香港与澳门",
+    "original": "富融银行（Fusion Bank）",
+    "name": "富融银行"
+  },
+  {
+    "category": "Banks",
+    "group": "中国香港与澳门",
+    "original": "大西洋银行（BNU）",
+    "name": "大西洋银行"
+  },
+  {
+    "category": "Banks",
+    "group": "新加坡与东南亚",
+    "original": "星展银行（DBS / POSB）",
+    "name": "星展银行"
+  },
+  {
+    "category": "Banks",
+    "group": "新加坡与东南亚",
+    "original": "华侨银行（OCBC）",
+    "name": "华侨银行"
+  },
+  {
+    "category": "Banks",
+    "group": "新加坡与东南亚",
+    "original": "大华银行（UOB）",
+    "name": "大华银行"
+  },
+  {
+    "category": "Banks",
+    "group": "新加坡与东南亚",
+    "original": "Trust Bank SG",
+    "name": "Trust Bank SG"
+  },
+  {
+    "category": "Banks",
+    "group": "新加坡与东南亚",
+    "original": "GXS Bank",
+    "name": "GXS Bank"
+  },
+  {
+    "category": "Banks",
+    "group": "新加坡与东南亚",
+    "original": "Maybank",
+    "name": "Maybank"
+  },
+  {
+    "category": "Banks",
+    "group": "新加坡与东南亚",
+    "original": "CIMB",
+    "name": "CIMB"
+  },
+  {
+    "category": "Banks",
+    "group": "新加坡与东南亚",
+    "original": "Bangkok Bank",
+    "name": "Bangkok Bank"
+  },
+  {
+    "category": "Banks",
+    "group": "新加坡与东南亚",
+    "original": "Kasikornbank",
+    "name": "Kasikornbank"
+  },
+  {
+    "category": "Banks",
+    "group": "美国",
+    "original": "JPMorgan Chase",
+    "name": "JPMorgan Chase"
+  },
+  {
+    "category": "Banks",
+    "group": "美国",
+    "original": "Bank of America（BofA）",
+    "name": "Bank of America"
+  },
+  {
+    "category": "Banks",
+    "group": "美国",
+    "original": "Citibank US",
+    "name": "Citibank US"
+  },
+  {
+    "category": "Banks",
+    "group": "美国",
+    "original": "Wells Fargo",
+    "name": "Wells Fargo"
+  },
+  {
+    "category": "Banks",
+    "group": "美国",
+    "original": "Capital One",
+    "name": "Capital One"
+  },
+  {
+    "category": "Banks",
+    "group": "美国",
+    "original": "U.S. Bank",
+    "name": "U.S. Bank"
+  },
+  {
+    "category": "Banks",
+    "group": "美国",
+    "original": "PNC",
+    "name": "PNC"
+  },
+  {
+    "category": "Banks",
+    "group": "美国",
+    "original": "TD Bank US",
+    "name": "TD Bank US"
+  },
+  {
+    "category": "Banks",
+    "group": "美国",
+    "original": "Truist",
+    "name": "Truist"
+  },
+  {
+    "category": "Banks",
+    "group": "美国",
+    "original": "Amex National Bank",
+    "name": "Amex National Bank"
+  },
+  {
+    "category": "Banks",
+    "group": "美国",
+    "original": "Goldman Sachs（Marcus）",
+    "name": "Goldman Sachs"
+  },
+  {
+    "category": "Banks",
+    "group": "美国",
+    "original": "Ally Bank",
+    "name": "Ally Bank"
+  },
+  {
+    "category": "Banks",
+    "group": "美国",
+    "original": "SoFi",
+    "name": "SoFi"
+  },
+  {
+    "category": "Banks",
+    "group": "美国",
+    "original": "Chime",
+    "name": "Chime"
+  },
+  {
+    "category": "Banks",
+    "group": "美国",
+    "original": "Mercury",
+    "name": "Mercury"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "HSBC UK",
+    "name": "HSBC UK"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "Barclays",
+    "name": "Barclays"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "Lloyds",
+    "name": "Lloyds"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "NatWest",
+    "name": "NatWest"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "Santander",
+    "name": "Santander"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "Standard Chartered（国际）",
+    "name": "Standard Chartered"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "UBS（瑞银）",
+    "name": "UBS"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "Deutsche Bank",
+    "name": "Deutsche Bank"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "BNP Paribas",
+    "name": "BNP Paribas"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "ING",
+    "name": "ING"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "Société Générale",
+    "name": "Société Générale"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "ABN AMRO",
+    "name": "ABN AMRO"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "Revolut",
+    "name": "Revolut"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "Monzo",
+    "name": "Monzo"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "Starling Bank",
+    "name": "Starling Bank"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "N26",
+    "name": "N26"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "Bunq",
+    "name": "Bunq"
+  },
+  {
+    "category": "Banks",
+    "group": "英国与欧洲",
+    "original": "iFast Global Bank",
+    "name": "iFast Global Bank"
+  },
+  {
+    "category": "Banks",
+    "group": "日韩与中国台湾",
+    "original": "三菱日联（MUFG）",
+    "name": "三菱日联"
+  },
+  {
+    "category": "Banks",
+    "group": "日韩与中国台湾",
+    "original": "三井住友（SMBC）",
+    "name": "三井住友"
+  },
+  {
+    "category": "Banks",
+    "group": "日韩与中国台湾",
+    "original": "瑞穗（Mizuho）",
+    "name": "瑞穗"
+  },
+  {
+    "category": "Banks",
+    "group": "日韩与中国台湾",
+    "original": "乐天银行（Rakuten Bank）",
+    "name": "乐天银行"
+  },
+  {
+    "category": "Banks",
+    "group": "日韩与中国台湾",
+    "original": "Sony Bank",
+    "name": "Sony Bank"
+  },
+  {
+    "category": "Banks",
+    "group": "日韩与中国台湾",
+    "original": "KB 国民银行",
+    "name": "KB 国民银行"
+  },
+  {
+    "category": "Banks",
+    "group": "日韩与中国台湾",
+    "original": "新韩银行",
+    "name": "新韩银行"
+  },
+  {
+    "category": "Banks",
+    "group": "日韩与中国台湾",
+    "original": "Toss Bank",
+    "name": "Toss Bank"
+  },
+  {
+    "category": "Banks",
+    "group": "日韩与中国台湾",
+    "original": "台湾银行",
+    "name": "台湾银行"
+  },
+  {
+    "category": "Banks",
+    "group": "日韩与中国台湾",
+    "original": "国泰世华",
+    "name": "国泰世华"
+  },
+  {
+    "category": "Banks",
+    "group": "日韩与中国台湾",
+    "original": "中国信托（CTBC）",
+    "name": "中国信托"
+  },
+  {
+    "category": "Banks",
+    "group": "日韩与中国台湾",
+    "original": "玉山银行",
+    "name": "玉山银行"
+  },
+  {
+    "category": "Banks",
+    "group": "日韩与中国台湾",
+    "original": "台新银行",
+    "name": "台新银行"
+  },
+  {
+    "category": "Banks",
+    "group": "日韩与中国台湾",
+    "original": "LINE Bank TW",
+    "name": "LINE Bank TW"
+  },
+  {
+    "category": "Banks",
+    "group": "加拿大与澳新",
+    "original": "RBC",
+    "name": "RBC"
+  },
+  {
+    "category": "Banks",
+    "group": "加拿大与澳新",
+    "original": "TD Canada",
+    "name": "TD Canada"
+  },
+  {
+    "category": "Banks",
+    "group": "加拿大与澳新",
+    "original": "Scotiabank",
+    "name": "Scotiabank"
+  },
+  {
+    "category": "Banks",
+    "group": "加拿大与澳新",
+    "original": "BMO",
+    "name": "BMO"
+  },
+  {
+    "category": "Banks",
+    "group": "加拿大与澳新",
+    "original": "CIBC",
+    "name": "CIBC"
+  },
+  {
+    "category": "Banks",
+    "group": "加拿大与澳新",
+    "original": "EQ Bank",
+    "name": "EQ Bank"
+  },
+  {
+    "category": "Banks",
+    "group": "加拿大与澳新",
+    "original": "Commonwealth Bank（CBA）",
+    "name": "Commonwealth Bank"
+  },
+  {
+    "category": "Banks",
+    "group": "加拿大与澳新",
+    "original": "ANZ",
+    "name": "ANZ"
+  },
+  {
+    "category": "Banks",
+    "group": "加拿大与澳新",
+    "original": "Westpac",
+    "name": "Westpac"
+  },
+  {
+    "category": "Banks",
+    "group": "加拿大与澳新",
+    "original": "NAB",
+    "name": "NAB"
+  },
+  {
+    "category": "Banks",
+    "group": "加拿大与澳新",
+    "original": "Macquarie",
+    "name": "Macquarie"
+  }
+]

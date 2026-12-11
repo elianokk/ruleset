@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "2checkout.com",
+        "verifone.com",
+        "www.verifone.com"
+      ]
+    }
+  ]
+}

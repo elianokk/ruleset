@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "worldremit.com",
+        "www.worldremit.com"
+      ]
+    }
+  ]
+}

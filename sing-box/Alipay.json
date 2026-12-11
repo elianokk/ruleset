@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "alipay.cn",
+        "alipay.com",
+        "alipayobjects.com"
+      ]
+    }
+  ]
+}

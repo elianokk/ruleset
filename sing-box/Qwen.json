@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "qianwen.aliyun.com",
+        "qianwen.com",
+        "qianwenai.com",
+        "tongyi.aliyun.com",
+        "tongyi.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "starlingbank.com",
+        "www.starlingbank.com"
+      ]
+    }
+  ]
+}

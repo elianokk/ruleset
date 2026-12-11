@@ -1,0 +1,1461 @@
+{
+  "inflection.ai": {
+    "hosts": [
+      "inflection.ai"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://inflection.ai/",
+    "final_url": "https://inflection.ai/",
+    "title": "Inflection AI",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "bolt.new": {
+    "hosts": [
+      "bolt.new"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://bolt.new/",
+    "final_url": "https://bolt.new/",
+    "title": "Bolt AI builder: Websites, apps & prototypes",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "augmentcode.com": {
+    "hosts": [
+      "augmentcode.com",
+      "www.augmentcode.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://augmentcode.com/",
+    "final_url": "https://www.augmentcode.com/",
+    "title": "Augment Code: Agentic software development at organizational scale",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "bfl.ai": {
+    "hosts": [
+      "bfl.ai"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://bfl.ai/",
+    "final_url": "https://bfl.ai/",
+    "title": "Black Forest Labs: Unified intelligence for the creative and physical world",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "stability.ai": {
+    "hosts": [
+      "stability.ai"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://stability.ai/",
+    "final_url": "https://stability.ai/",
+    "title": "Stability AI",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "ideogram.ai": {
+    "hosts": [
+      "ideogram.ai"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://ideogram.ai/",
+    "final_url": "https://ideogram.ai/",
+    "title": "Ideogram | AI image generator, editing apps and video models",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "runwayml.com": {
+    "hosts": [
+      "runway.com",
+      "runwayml.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://runwayml.com/",
+    "final_url": "https://runway.com/",
+    "title": "",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "lumalabs.ai": {
+    "hosts": [
+      "lumalabs.ai"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://lumalabs.ai/",
+    "final_url": "https://lumalabs.ai/",
+    "title": "Luma | AI Agents for Creative Work",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "pika.art": {
+    "hosts": [
+      "pika.art"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://pika.art/",
+    "final_url": "https://pika.art/",
+    "title": "Pika: AI Creative Tools for Video, Image & Audio",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "suno.com": {
+    "hosts": [
+      "suno.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://suno.com/",
+    "final_url": "https://suno.com/",
+    "title": "Suno | AI Music Generator",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "suno.ai": {
+    "hosts": [
+      "suno.ai",
+      "suno.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://suno.ai/",
+    "final_url": "https://suno.com/",
+    "title": "Suno | AI Music Generator",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "udio.com": {
+    "hosts": [
+      "udio.com",
+      "www.udio.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://udio.com/",
+    "final_url": "https://www.udio.com/",
+    "title": "Udio | AI Music Generator - Official Website",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "together.ai": {
+    "hosts": [
+      "together.ai",
+      "www.together.ai"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://together.ai/",
+    "final_url": "https://www.together.ai/",
+    "title": "Together AI | The AI Native Cloud",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "together.xyz": {
+    "hosts": [
+      "together.xyz",
+      "www.together.ai"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://together.xyz/",
+    "final_url": "https://www.together.ai/",
+    "title": "Together AI | The AI Native Cloud",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "fireworks.ai": {
+    "hosts": [
+      "fireworks.ai"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://fireworks.ai/",
+    "final_url": "https://fireworks.ai/",
+    "title": "Own your specialized intelligence | Fireworks",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "replicate.com": {
+    "hosts": [
+      "replicate.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://replicate.com/",
+    "final_url": "https://replicate.com/",
+    "title": "Replicate - Run AI with an API",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "scale.com": {
+    "hosts": [
+      "scale.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://scale.com/",
+    "final_url": "https://scale.com/",
+    "title": "Scale: Reliable AI Systems for Critical Decisions",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "pinecone.io": {
+    "hosts": [
+      "pinecone.io",
+      "www.pinecone.io"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://pinecone.io/",
+    "final_url": "https://www.pinecone.io/",
+    "title": "The trusted AI knowledge company | Pinecone",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "sambanova.ai": {
+    "hosts": [
+      "sambanova.ai"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://sambanova.ai/",
+    "final_url": "https://sambanova.ai/",
+    "title": "SambaNova | The Fastest AI Inference Platform",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "square-enix.com": {
+    "hosts": [
+      "square-enix.com",
+      "www.square-enix.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://square-enix.com/",
+    "final_url": "https://www.square-enix.com/",
+    "title": "SQUARE ENIX GLOBAL",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "square-enix-games.com": {
+    "hosts": [
+      "square-enix-games.com",
+      "www.square-enix-games.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://square-enix-games.com/",
+    "final_url": "https://www.square-enix-games.com/en_US/home",
+    "title": "SQUARE ENIX | The Official SQUARE ENIX Website",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "capcom.com": {
+    "hosts": [
+      "capcom.com",
+      "www.capcom.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://capcom.com/",
+    "final_url": "https://www.capcom.com/",
+    "title": "Capcom",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "bandainamcoent.com": {
+    "hosts": [
+      "bandainamcoent.com",
+      "www.bandainamcoent.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://bandainamcoent.com/",
+    "final_url": "https://www.bandainamcoent.com/",
+    "title": "Bandai Namco Entertainment America Inc.",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "bandainamco.co.jp": {
+    "hosts": [
+      "bandainamco.co.jp",
+      "www.bandainamco.co.jp"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://bandainamco.co.jp/",
+    "final_url": "https://www.bandainamco.co.jp:443/",
+    "title": "株式会社バンダイナムコホールディングス",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "geforcenow.com": {
+    "hosts": [
+      "geforcenow.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://geforcenow.com/",
+    "final_url": "https://www.nvidia.com/en-us/geforce-now/",
+    "title": "The Next Generation in Cloud Gaming - GeForce NOW | NVIDIA",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "play.geforcenow.com": {
+    "hosts": [
+      "play.geforcenow.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://play.geforcenow.com/",
+    "final_url": "https://play.geforcenow.com/mall/",
+    "title": "GeForce NOW",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "luna.amazon.com": {
+    "hosts": [
+      "luna.amazon.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://luna.amazon.com/",
+    "final_url": "https://luna.amazon.com/",
+    "title": "Amazon Luna: Gaming Service",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "boosteroid.com": {
+    "hosts": [
+      "boosteroid.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://boosteroid.com/",
+    "final_url": "https://boosteroid.com/",
+    "title": "Boosteroid Cloud Gaming | Your Games on Any Device 🚀",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "kotaku.com": {
+    "hosts": [
+      "kotaku.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://kotaku.com/",
+    "final_url": "https://kotaku.com/",
+    "title": "Kotaku - Gaming Reviews, News, Tips and More.",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "eurogamer.net": {
+    "hosts": [
+      "eurogamer.net",
+      "www.eurogamer.net"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://eurogamer.net/",
+    "final_url": "https://www.eurogamer.net/",
+    "title": "Eurogamer.net",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "pcgamer.com": {
+    "hosts": [
+      "pcgamer.com",
+      "www.pcgamer.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://pcgamer.com/",
+    "final_url": "https://www.pcgamer.com/",
+    "title": "PC Gamer",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "politico.eu": {
+    "hosts": [
+      "politico.eu",
+      "www.politico.eu"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://politico.eu/",
+    "final_url": "https://www.politico.eu/",
+    "title": "POLITICO – European Politics, Policy, Government News",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "time.com": {
+    "hosts": [
+      "time.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://time.com/",
+    "final_url": "https://time.com/",
+    "title": "TIME | Current & Breaking News | National & World Updates",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "asia.nikkei.com": {
+    "hosts": [
+      "asia.nikkei.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://asia.nikkei.com/",
+    "final_url": "https://asia.nikkei.com/",
+    "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "lemonde.fr": {
+    "hosts": [
+      "lemonde.fr",
+      "www.lemonde.fr"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://lemonde.fr/",
+    "final_url": "https://www.lemonde.fr/en/",
+    "title": "Le Monde in English – World news, culture and opinion",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "spiegel.de": {
+    "hosts": [
+      "spiegel.de",
+      "www.spiegel.de"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://spiegel.de/",
+    "final_url": "https://www.spiegel.de/",
+    "title": "DER SPIEGEL | Online-Nachrichten",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "japantimes.co.jp": {
+    "hosts": [
+      "japantimes.co.jp",
+      "www.japantimes.co.jp"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://japantimes.co.jp/",
+    "final_url": "https://www.japantimes.co.jp/",
+    "title": "The Japan Times - News On Japan, Business News, Opinion, Sports, Entertainment And More",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "straitstimes.com": {
+    "hosts": [
+      "straitstimes.com",
+      "www.straitstimes.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://straitstimes.com/",
+    "final_url": "https://www.straitstimes.com/global",
+    "title": "The Straits Times - Breaking news, Singapore news, Asia and world news & multimedia",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "news.google.com": {
+    "hosts": [
+      "news.google.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://news.google.com/",
+    "final_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US:en",
+    "title": "",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "flipboard.com": {
+    "hosts": [
+      "flipboard.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://flipboard.com/",
+    "final_url": "https://flipboard.com/",
+    "title": "Flipboard: Your Social Magazine",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "flip.it": {
+    "hosts": [
+      "flip.it",
+      "flipboard.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://flip.it/",
+    "final_url": "https://flipboard.com/",
+    "title": "Flipboard: Your Social Magazine",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "ground.news": {
+    "hosts": [
+      "ground.news"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://ground.news/",
+    "final_url": "https://ground.news/",
+    "title": "Ground News",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "pandora.com": {
+    "hosts": [
+      "pandora.com",
+      "www.pandora.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://pandora.com/",
+    "final_url": "https://www.pandora.com/",
+    "title": "Music and Podcasts, Free and On-Demand | Pandora",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "music.amazon.com": {
+    "hosts": [
+      "music.amazon.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://music.amazon.com/",
+    "final_url": "https://music.amazon.com/",
+    "title": "Amazon Music",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "amazonmusic.com": {
+    "hosts": [
+      "amazonmusic.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://amazonmusic.com/",
+    "final_url": "https://www.amazon.com/music/unlimited/?ref=DMM_acq_amvan",
+    "title": "Amazon Music Unlimited | 100 million songs ad-free‎",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "castbox.fm": {
+    "hosts": [
+      "castbox.fm"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://castbox.fm/",
+    "final_url": "https://castbox.fm/",
+    "title": "Best free podcast app for Apple iOS and Android | Let words move you",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "kakaotalk.com": {
+    "hosts": [
+      "kakaotalk.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://kakaotalk.com/",
+    "final_url": "https://www.kakaocorp.com/page/service/service/KakaoTalk",
+    "title": "카카오톡 서비스 소개 | 카카오",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "getsession.org": {
+    "hosts": [
+      "getsession.org"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://getsession.org/",
+    "final_url": "https://getsession.org/",
+    "title": "Session | Send Messages, Not Metadata. | Private Messenger",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "substack.com": {
+    "hosts": [
+      "substack.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://substack.com/",
+    "final_url": "https://substack.com/",
+    "title": "Substack",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "news.ycombinator.com": {
+    "hosts": [
+      "news.ycombinator.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://news.ycombinator.com/",
+    "final_url": "https://news.ycombinator.com/",
+    "title": "Hacker News",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "payoneer.com": {
+    "hosts": [
+      "payoneer.com",
+      "www.payoneer.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://payoneer.com/",
+    "final_url": "https://www.payoneer.com/",
+    "title": "All-in-One Global Payment Platform for Businesses | Payoneer",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "remitly.com": {
+    "hosts": [
+      "remitly.com",
+      "www.remitly.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://remitly.com/",
+    "final_url": "https://www.remitly.com/",
+    "title": "Send or Transfer Money Online with Remitly",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "worldremit.com": {
+    "hosts": [
+      "worldremit.com",
+      "www.worldremit.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://worldremit.com/",
+    "final_url": "https://www.worldremit.com/en",
+    "title": "International Money Transfer - Send Money Online | WorldRemit",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "ofx.com": {
+    "hosts": [
+      "ofx.com",
+      "www.ofx.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://ofx.com/",
+    "final_url": "https://www.ofx.com/en-us/",
+    "title": "OFX | Global Money Transfers and Financial Platform",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "currenxie.com": {
+    "hosts": [
+      "currenxie.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://currenxie.com/",
+    "final_url": "https://currenxie.com/",
+    "title": "Currenxie - Global payments simplified",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "discoverglobalnetwork.com": {
+    "hosts": [
+      "discoverglobalnetwork.com",
+      "www.discoverglobalnetwork.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://discoverglobalnetwork.com/",
+    "final_url": "https://www.discoverglobalnetwork.com/",
+    "title": "Discover Network - A Payments Network With Global Scale",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "dinersclub.com": {
+    "hosts": [
+      "dinersclub.com",
+      "www.dinersclub.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://dinersclub.com/",
+    "final_url": "https://www.dinersclub.com/",
+    "title": "Diners Club International | Exclusive Travel Rewards & VIP Lounge Access",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "adyen.com": {
+    "hosts": [
+      "adyen.com",
+      "www.adyen.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://adyen.com/",
+    "final_url": "https://www.adyen.com/",
+    "title": "Adyen: Fintech platform for enterprises - Adyen",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "checkout.com": {
+    "hosts": [
+      "checkout.com",
+      "www.checkout.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://checkout.com/",
+    "final_url": "https://www.checkout.com/",
+    "title": "Payment services to power your performance | Checkout.com",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "worldpay.com": {
+    "hosts": [
+      "worldpay.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://worldpay.com/",
+    "final_url": "https://worldpay.com/en",
+    "title": "Worldpay: Unleash Your Payments Potential",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "klarna.com": {
+    "hosts": [
+      "klarna.com",
+      "www.klarna.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://klarna.com/",
+    "final_url": "https://www.klarna.com/us/?grs=%2F&grr=empty",
+    "title": "Klarna US - A secure, flexible way to manage your money",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "affirm.com": {
+    "hosts": [
+      "affirm.com",
+      "www.affirm.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://affirm.com/",
+    "final_url": "https://www.affirm.com/",
+    "title": "",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "afterpay.com": {
+    "hosts": [
+      "afterpay.com",
+      "www.afterpay.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://afterpay.com/",
+    "final_url": "https://www.afterpay.com/en-US",
+    "title": "Buy Now Pay Later with Afterpay",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "skrill.com": {
+    "hosts": [
+      "skrill.com",
+      "www.skrill.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://skrill.com/",
+    "final_url": "https://www.skrill.com/en-us/",
+    "title": "Digital wallet for money transfers & online payments | Skrill EN - US",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "neteller.com": {
+    "hosts": [
+      "neteller.com",
+      "www.neteller.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://neteller.com/",
+    "final_url": "https://www.neteller.com/en/",
+    "title": "Home - Neteller",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "paddle.com": {
+    "hosts": [
+      "paddle.com",
+      "www.paddle.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://paddle.com/",
+    "final_url": "https://www.paddle.com/",
+    "title": "Paddle - Subscriptions, Payments & Tax Compliance for SaaS & Mobile Apps",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "lemonsqueezy.com": {
+    "hosts": [
+      "lemonsqueezy.com",
+      "www.lemonsqueezy.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://lemonsqueezy.com/",
+    "final_url": "https://www.lemonsqueezy.com/",
+    "title": "Payments, tax & subscriptions for software companies • Lemon Squeezy",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "fastspring.com": {
+    "hosts": [
+      "fastspring.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://fastspring.com/",
+    "final_url": "https://fastspring.com/",
+    "title": "FastSpring: Global Payments, Subscriptions, & Tax Compliance",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "verifone.com": {
+    "hosts": [
+      "verifone.com",
+      "www.verifone.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://verifone.com/",
+    "final_url": "https://www.verifone.com/",
+    "title": "Verifone | Global Payment Solutions & Processing Platform",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "2checkout.com": {
+    "hosts": [
+      "2checkout.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://2checkout.com/",
+    "final_url": "https://2checkout.com/",
+    "title": "",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "upbit.com": {
+    "hosts": [
+      "upbit.com",
+      "www.upbit.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://upbit.com/",
+    "final_url": "https://www.upbit.com/",
+    "title": "업비트(Upbit)",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "hashkey.com": {
+    "hosts": [
+      "hashkey.com",
+      "www.hashkey.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://hashkey.com/",
+    "final_url": "https://www.hashkey.com/",
+    "title": "HashKey Exchange",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "pancakeswap.finance": {
+    "hosts": [
+      "pancake.xyz",
+      "pancakeswap.finance"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://pancakeswap.finance/",
+    "final_url": "https://pancake.xyz/",
+    "title": "Home | Pancake",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "lido.fi": {
+    "hosts": [
+      "lido.fi"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://lido.fi/",
+    "final_url": "https://lido.fi/",
+    "title": "Lido Liquid Staking",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "sky.money": {
+    "hosts": [
+      "sky.money"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://sky.money/",
+    "final_url": "https://sky.money/",
+    "title": "Sky.money | Put Stablecoins to Work with sUSDS, Vaults & SKY",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "makerdao.com": {
+    "hosts": [
+      "makerdao.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://makerdao.com/",
+    "final_url": "https://makerdao.com/",
+    "title": "MakerDAO | An Unbiased Global Financial System",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "compound.finance": {
+    "hosts": [
+      "compound.finance",
+      "www.compound.xyz"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://compound.finance/",
+    "final_url": "https://www.compound.xyz/redirect",
+    "title": "Compound Finance",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "gmx.io": {
+    "hosts": [
+      "gmx.io"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://gmx.io/",
+    "final_url": "https://gmx.io/",
+    "title": "GMX | Perpetual DEX for Crypto, Metals, Stocks & Energy",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "jup.ag": {
+    "hosts": [
+      "jup.ag"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://jup.ag/",
+    "final_url": "https://jup.ag/",
+    "title": "Jupiter: The Home of Onchain Finance",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "raydium.io": {
+    "hosts": [
+      "raydium.io"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://raydium.io/",
+    "final_url": "https://raydium.io/swap/",
+    "title": "Swap Raydium",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "phantom.app": {
+    "hosts": [
+      "phantom.app",
+      "phantom.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://phantom.app/",
+    "final_url": "https://phantom.com/",
+    "title": "Phantom: Your home for trading crypto, predictions, and more",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "rabby.io": {
+    "hosts": [
+      "rabby.io"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://rabby.io/",
+    "final_url": "https://rabby.io/",
+    "title": "Rabby Wallet | Your Go-to Wallet for Ethereum and EVM",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "ledger.com": {
+    "hosts": [
+      "ledger.com",
+      "www.ledger.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://ledger.com/",
+    "final_url": "https://www.ledger.com/",
+    "title": "Ledger Crypto Wallet - Security for DeFi & Web3",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "keyst.one": {
+    "hosts": [
+      "keyst.one"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://keyst.one/",
+    "final_url": "https://keyst.one/",
+    "title": "Keystone Wallet | Secure Open Source Crypto Solution",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "safe.global": {
+    "hosts": [
+      "safe.global"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://safe.global/",
+    "final_url": "https://safe.global/",
+    "title": "Safe | Smart Accounts for Secure Onchain Asset Management",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "keplr.app": {
+    "hosts": [
+      "keplr.app",
+      "www.keplr.app"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://keplr.app/",
+    "final_url": "https://www.keplr.app/",
+    "title": "Keplr Wallet | Your Multichain Gateway",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "rainbow.me": {
+    "hosts": [
+      "rainbow.me"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://rainbow.me/",
+    "final_url": "https://rainbow.me/",
+    "title": "Rainbow | Trade Any Market from Your Phone",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "defillama.com": {
+    "hosts": [
+      "defillama.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://defillama.com/",
+    "final_url": "https://defillama.com/",
+    "title": "DefiLlama - DeFi Dashboard & Crypto Analytics",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "dune.com": {
+    "hosts": [
+      "dune.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://dune.com/",
+    "final_url": "https://dune.com/home",
+    "title": "The industry standard for onchain data | Dune",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "nansen.ai": {
+    "hosts": [
+      "nansen.ai"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://nansen.ai/",
+    "final_url": "https://nansen.ai/",
+    "title": "Nansen AI: Trade to Win | Crypto Trading App",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "solscan.io": {
+    "hosts": [
+      "solscan.io"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://solscan.io/",
+    "final_url": "https://solscan.io/",
+    "title": "Solana (SOL) Blockchain Explorer",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "arbiscan.io": {
+    "hosts": [
+      "arbiscan.io"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://arbiscan.io/",
+    "final_url": "https://arbiscan.io/",
+    "title": "Arbitrum One (ETH) Blockchain Explorer",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "mempool.space": {
+    "hosts": [
+      "mempool.space"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://mempool.space/",
+    "final_url": "https://mempool.space/",
+    "title": "mempool - Bitcoin Explorer",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "alchemy.com": {
+    "hosts": [
+      "alchemy.com",
+      "www.alchemy.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://alchemy.com/",
+    "final_url": "https://www.alchemy.com/",
+    "title": "Alchemy | Blockchain infrastructure for developers",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "alchemyapi.io": {
+    "hosts": [
+      "alchemyapi.io",
+      "www.alchemy.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://alchemyapi.io/",
+    "final_url": "https://www.alchemy.com:443/",
+    "title": "Alchemy | Blockchain infrastructure for developers",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "quicknode.com": {
+    "hosts": [
+      "quicknode.com",
+      "www.quicknode.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://quicknode.com/",
+    "final_url": "https://www.quicknode.com/",
+    "title": "Quicknode | The Blockchain Development Platform",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "ankr.com": {
+    "hosts": [
+      "ankr.com",
+      "www.ankr.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://ankr.com/",
+    "final_url": "https://www.ankr.com/",
+    "title": "Ankr | The Fastest Web3 Infrastructure",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "helius.dev": {
+    "hosts": [
+      "helius.dev",
+      "www.helius.dev"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://helius.dev/",
+    "final_url": "https://www.helius.dev/",
+    "title": "Helius: Solana's Leading RPC and API Platform",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "helius.xyz": {
+    "hosts": [
+      "helius.xyz",
+      "www.helius.dev"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://helius.xyz/",
+    "final_url": "https://www.helius.dev/",
+    "title": "Helius: Solana's Leading RPC and API Platform",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "chain.link": {
+    "hosts": [
+      "chain.link"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://chain.link/",
+    "final_url": "https://chain.link/",
+    "title": "Chainlink: The Industry-Standard Oracle Platform",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "ens.domains": {
+    "hosts": [
+      "ens.domains"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://ens.domains/",
+    "final_url": "https://ens.domains/",
+    "title": "ENS",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "hangseng.com": {
+    "hosts": [
+      "hangseng.com",
+      "www.hangseng.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://hangseng.com/",
+    "final_url": "https://www.hangseng.com/en-hk/home/",
+    "title": "Hang Seng Bank Limited",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "dbs.com.hk": {
+    "hosts": [
+      "dbs.com.hk",
+      "www.dbs.com.hk"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://dbs.com.hk/",
+    "final_url": "https://www.dbs.com.hk/index-zh/default.page",
+    "title": "DBS Bank | Hong Kong",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "citibank.com.hk": {
+    "hosts": [
+      "citibank.com.hk",
+      "www.citibank.com.hk"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://citibank.com.hk/",
+    "final_url": "https://www.citibank.com.hk/portal/home_english/hkcb_Home.htm",
+    "title": "Online Personal Banking | Home Loans | Credit Card - Citibank Hong Kong",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "bank.za.group": {
+    "hosts": [
+      "bank.za.group"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://bank.za.group/",
+    "final_url": "https://bank.za.group/",
+    "title": "ZA Bank | 做壞規矩 做好銀行 - 香港第一數字銀行",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "mox.com": {
+    "hosts": [
+      "mox.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://mox.com/",
+    "final_url": "https://mox.com/",
+    "title": "",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "welab.bank": {
+    "hosts": [
+      "welab.bank",
+      "www.welab.bank"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://welab.bank/",
+    "final_url": "https://www.welab.bank/",
+    "title": "WeLab Bank",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "livibank.com": {
+    "hosts": [
+      "livibank.com",
+      "www.livibank.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://livibank.com/",
+    "final_url": "https://www.livibank.com/",
+    "title": "Home | livi bank Hong Kong",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "fusionbank.com": {
+    "hosts": [
+      "fusionbank.com",
+      "www.fusionbank.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://fusionbank.com/",
+    "final_url": "https://www.fusionbank.com/",
+    "title": "Fusion Bank",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "bnu.com.mo": {
+    "hosts": [
+      "bnu.com.mo"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://bnu.com.mo/",
+    "final_url": "https://bnu.com.mo/",
+    "title": "BNU Macau",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "dbs.com.sg": {
+    "hosts": [
+      "dbs.com.sg",
+      "www.dbs.com.sg"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://dbs.com.sg/",
+    "final_url": "https://www.dbs.com.sg/index/default.page",
+    "title": "DBS Singapore | Personal | Wealth Management | Institutional Banking",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "posb.com.sg": {
+    "hosts": [
+      "posb.com.sg",
+      "www.posb.com.sg"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://posb.com.sg/",
+    "final_url": "https://www.posb.com.sg/personal/default.page",
+    "title": "POSB Singapore - Banking Services & Financial Planning",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "ocbc.com": {
+    "hosts": [
+      "ocbc.com",
+      "www.ocbc.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://ocbc.com/",
+    "final_url": "https://www.ocbc.com/group/gateway",
+    "title": "OCBC - Personal Banking, Business Banking, Wealth Management",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "uob.com.sg": {
+    "hosts": [
+      "uob.com.sg",
+      "www.uob.com.sg"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://uob.com.sg/",
+    "final_url": "https://www.uob.com.sg/index.html",
+    "title": "United Overseas Bank",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "trustbank.sg": {
+    "hosts": [
+      "trustbank.sg"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://trustbank.sg/",
+    "final_url": "https://trustbank.sg/",
+    "title": "The Digital Bank For The Everyday Us | Trust Bank Singapore",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "gxs.com.sg": {
+    "hosts": [
+      "gxs.com.sg",
+      "www.gxs.com.sg"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://gxs.com.sg/",
+    "final_url": "https://www.gxs.com.sg/",
+    "title": "GXS Bank | Banking made better",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "chase.com": {
+    "hosts": [
+      "chase.com",
+      "www.chase.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://chase.com/",
+    "final_url": "https://www.chase.com/",
+    "title": "Credit Card, Mortgage, Banking, Auto | Chase Online | Chase.com",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "citi.com": {
+    "hosts": [
+      "citi.com",
+      "www.citi.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://citi.com/",
+    "final_url": "https://www.citi.com/",
+    "title": "Online Banking, Mortgages, Personal Loans, Investing | Citi.com",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "wellsfargo.com": {
+    "hosts": [
+      "wellsfargo.com",
+      "www.wellsfargo.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://wellsfargo.com/",
+    "final_url": "https://www.wellsfargo.com/",
+    "title": "Wells Fargo Bank | Financial Services & Online Banking",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "capitalone.com": {
+    "hosts": [
+      "capitalone.com",
+      "www.capitalone.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://capitalone.com/",
+    "final_url": "https://www.capitalone.com/",
+    "title": "Capital One | Credit Cards, Checking, Savings & Auto Loans",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "usbank.com": {
+    "hosts": [
+      "usbank.com",
+      "www.usbank.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://usbank.com/",
+    "final_url": "https://www.usbank.com/index.html",
+    "title": "Personal Banking, Credit Cards, Loans & Investing | U.S. Bank",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "truist.com": {
+    "hosts": [
+      "truist.com",
+      "www.truist.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://truist.com/",
+    "final_url": "https://www.truist.com/",
+    "title": "Truist Bank | Checking, Savings, Lending, and Financial Services",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "barclays.co.uk": {
+    "hosts": [
+      "barclays.co.uk",
+      "www.barclays.co.uk"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://barclays.co.uk/",
+    "final_url": "https://www.barclays.co.uk/",
+    "title": "Personal banking | Barclays",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "natwest.com": {
+    "hosts": [
+      "natwest.com",
+      "www.natwest.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://natwest.com/",
+    "final_url": "https://www.natwest.com/",
+    "title": "NatWest Online – Bank Accounts, Mortgages, Loans and Savings",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "santander.co.uk": {
+    "hosts": [
+      "santander.co.uk",
+      "www.santander.co.uk"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://santander.co.uk/",
+    "final_url": "https://www.santander.co.uk/",
+    "title": "Personal | Santander UK",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "abnamro.com": {
+    "hosts": [
+      "abnamro.com",
+      "www.abnamro.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://abnamro.com/",
+    "final_url": "https://www.abnamro.com/nl/home",
+    "title": "",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "monzo.com": {
+    "hosts": [
+      "monzo.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://monzo.com/",
+    "final_url": "https://monzo.com/",
+    "title": "Monzo | Open a Free Account",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "starlingbank.com": {
+    "hosts": [
+      "starlingbank.com",
+      "www.starlingbank.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://starlingbank.com/",
+    "final_url": "https://www.starlingbank.com/",
+    "title": "Starling | Award-winning bank accounts",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "bunq.com": {
+    "hosts": [
+      "bunq.com",
+      "www.bunq.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://bunq.com/",
+    "final_url": "https://www.bunq.com/",
+    "title": "bunq: Open a Bank Account in 5 Minutes",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "kbstar.com": {
+    "hosts": [
+      "kbstar.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://kbstar.com/",
+    "final_url": "https://kbstar.com/",
+    "title": "",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "shinhan.com": {
+    "hosts": [
+      "shinhan.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://shinhan.com/",
+    "final_url": "https://shinhan.com/",
+    "title": "Shinhan Bank",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "tossbank.com": {
+    "hosts": [
+      "tossbank.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://tossbank.com/",
+    "final_url": "https://tossbank.com/",
+    "title": "토스뱅크",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "rbcroyalbank.com": {
+    "hosts": [
+      "rbcroyalbank.com",
+      "www.rbcroyalbank.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://rbcroyalbank.com/",
+    "final_url": "https://www.rbcroyalbank.com/",
+    "title": "",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "cibc.com": {
+    "hosts": [
+      "cibc.com",
+      "www.cibc.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://cibc.com/",
+    "final_url": "https://www.cibc.com/en/personal-banking.html",
+    "title": "Personal Banking and Financial Services | CIBC",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "eqbank.ca": {
+    "hosts": [
+      "eqbank.ca",
+      "www.eqbank.ca"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://eqbank.ca/",
+    "final_url": "https://www.eqbank.ca/",
+    "title": "Everyday Banking | EQ Bank",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "commbank.com.au": {
+    "hosts": [
+      "commbank.com.au",
+      "www.commbank.com.au"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://commbank.com.au/",
+    "final_url": "https://www.commbank.com.au/",
+    "title": "CommBank - bank accounts, credit cards, home loans and insurance",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "anz.com.au": {
+    "hosts": [
+      "anz.com.au",
+      "www.anz.com.au"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://anz.com.au/",
+    "final_url": "https://www.anz.com.au/personal/",
+    "title": "ANZ Personal – Bank accounts, home loans, credit cards & more | ANZ",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "westpac.com.au": {
+    "hosts": [
+      "westpac.com.au",
+      "www.westpac.com.au"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://westpac.com.au/",
+    "final_url": "https://www.westpac.com.au/",
+    "title": "Westpac - Personal, Business and Corporate Banking",
+    "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  }
+}

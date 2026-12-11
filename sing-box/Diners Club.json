@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "dinersclub.com",
+        "www.dinersclub.com"
+      ]
+    }
+  ]
+}

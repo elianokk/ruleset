@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "aki-game.com",
+        "aki-game2.com",
+        "kurobbs.com",
+        "kurogame.com",
+        "kurogame.xyz",
+        "kurogames-ads.com",
+        "kurogames.com",
+        "wutheringwaves.cn"
+      ]
+    }
+  ]
+}

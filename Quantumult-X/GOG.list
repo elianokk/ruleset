@@ -1,0 +1,6 @@
+host,gog-cdn-lumen.secure2.footprint.net,proxy
+host,gog-cdn.akamaized.net,proxy
+host-suffix,gog-services.com,proxy
+host-suffix,gog-statics.com,proxy
+host-suffix,gog.com,proxy
+host-suffix,gogalaxy.com,proxy

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "ad.weixin.qq.com",
+        "dns.weixin.qq.com",
+        "weixin.com",
+        "weixinbridge.com"
+      ]
+    }
+  ]
+}

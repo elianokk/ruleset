@@ -1,0 +1,382 @@
+from __future__ import annotations
+import argparse, datetime as dt, hashlib, ipaddress, json, os, re, shutil, socket, subprocess, sys, tempfile, time, urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+STATE = ROOT / '.ruleset'
+CACHE = STATE / 'cache'
+CANON = STATE / 'canonical'
+MANIFEST = STATE / 'manifest.json'
+SOURCE_URL = 'https://static-file-global.353355.xyz/rules/cn-additional-list.txt'
+FORMAT_VERSION = 'ruleset-domain-build-v2'
+CLIENTS = {
+    'Mihomo': '.mrs', 'Stash': '.mrs', 'Surge': '.list', 'Loon': '.lsr',
+    'Quantumult-X': '.list', 'Egern': '.yaml', 'Shadowrocket': '.list',
+    'sing-box': '.srs',
+}
+INTL_CATEGORIES = {'AI Intl', 'Games Intl', 'News Intl', 'Media Intl', 'Social Intl', 'Payments Intl', 'Crypto', 'Banks'}
+DIRECT_CATEGORIES = {'China-Native', 'Foreign Direct', 'China', 'Domestic aggregate'}
+OUTPUT_NAME = {'News Intl': 'News-Intl'}
+RULE_DOMAIN_RE = re.compile(r'(?=.{1,253}$)[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)*\Z')
+DOMAIN_RE = re.compile(r'(?=.{1,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\Z')
+
+class BuildError(RuntimeError): pass
+
+def safe_name(name: str) -> str:
+    return re.sub(r'[<>:"/\\|?*]', '-', name).strip().rstrip('.')
+
+def write_if_changed(path: Path, data: bytes) -> bool:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists() and path.read_bytes() == data:
+        return False
+    tmp = path.with_suffix(path.suffix + '.tmp')
+    tmp.write_bytes(data)
+    tmp.replace(path)
+    return True
+
+def parse_canonical(path: Path) -> tuple[set[str], set[str]]:
+    exact, suffix = set(), set()
+    for n, raw in enumerate(path.read_text('utf-8-sig').splitlines(), 1):
+        line = raw.strip()
+        if not line or line.startswith('#'): continue
+        bits = line.split(',', 1)
+        if len(bits) != 2 or bits[0] not in {'DOMAIN', 'DOMAIN-SUFFIX'}:
+            raise BuildError(f'{path}:{n}: invalid canonical rule: {raw!r}')
+        domain = bits[1].strip().lower().rstrip('.')
+        if not RULE_DOMAIN_RE.fullmatch(domain):
+            raise BuildError(f'{path}:{n}: invalid domain: {domain!r}')
+        (exact if bits[0] == 'DOMAIN' else suffix).add(domain)
+    return exact, suffix
+
+def parse_source_text(text: str, *, min_domains: int = 10000) -> tuple[set[str], dict]:
+    exact, invalid = set(), []
+    declared = None
+    updated = None
+    for raw in text.lstrip('\ufeff').splitlines():
+        line = raw.strip()
+        if not line: continue
+        if line.startswith('#'):
+            m = re.search(r'Total Lines:\s*(\d+)', line, re.I)
+            if m: declared = int(m.group(1))
+            m = re.search(r'Updated:\s*([0-9-]+(?:\s+[0-9:]+)?)', line, re.I)
+            if m: updated = m.group(1)
+            continue
+        if '#' in line: line = line.split('#', 1)[0].strip()
+        domain = line.lower().rstrip('.')
+        if not domain.isascii() or not DOMAIN_RE.fullmatch(domain):
+            invalid.append(raw[:200]); continue
+        try:
+            ipaddress.ip_address(domain)
+            invalid.append(raw[:200]); continue
+        except ValueError:
+            pass
+        exact.add(domain)
+    if len(exact) < min_domains:
+        raise BuildError(f'source too small: {len(exact)} valid domains; minimum is {min_domains}')
+    if invalid and len(invalid) / max(len(exact) + len(invalid), 1) > 0.01:
+        raise BuildError(f'too many malformed source lines: {len(invalid)}')
+    if declared and len(exact) < declared * 0.80:
+        raise BuildError(f'source count {len(exact)} is far below declared total {declared}')
+    return exact, {'declared_lines': declared, 'valid_unique_domains': len(exact), 'invalid_lines': len(invalid), 'updated': updated, 'invalid_preview': invalid[:20]}
+
+def fetch_source(url: str) -> tuple[set[str], dict, str]:
+    CACHE.mkdir(parents=True, exist_ok=True)
+    snapshot = CACHE / 'cn-additional-list.txt'
+    metadata_path = CACHE / 'cn-additional-source.json'
+    failure = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'ruleset-actions/1.0', 'Accept': 'text/plain'})
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                raw = resp.read(15_000_001)
+                if len(raw) > 15_000_000: raise BuildError('source exceeds 15 MB safety limit')
+            text = raw.decode('utf-8-sig')
+            domains, stats = parse_source_text(text)
+            if snapshot.exists():
+                previous, _ = parse_source_text(snapshot.read_text('utf-8-sig'))
+                if len(domains) < len(previous) * 0.90:
+                    raise BuildError('source count dropped more than 10%; keep the last successful snapshot')
+                retained_path = CACHE / 'cn-additional-retained.json'
+                retained = json.loads(retained_path.read_text('utf-8')) if retained_path.exists() else {}
+                for value in previous - domains:
+                    retained.setdefault(value, {'first_removed_at': dt.datetime.now(dt.timezone.utc).date().isoformat(), 'reason': 'source_removed_not_dead'})
+                for value in domains: retained.pop(value, None)
+                write_if_changed(retained_path, (json.dumps(retained, ensure_ascii=False, indent=2)+'\n').encode())
+            digest = hashlib.sha256(raw).hexdigest()
+            stats.update({'url': url, 'sha256': digest, 'fetched_at': dt.datetime.now(dt.timezone.utc).isoformat(), 'mode': 'fresh'})
+            write_if_changed(snapshot, raw)
+            write_if_changed(metadata_path, (json.dumps(stats, ensure_ascii=False, indent=2) + '\n').encode())
+            return domains, stats, 'fresh'
+        except Exception as exc:
+            failure = str(exc)
+            if attempt < 2: time.sleep(2 ** attempt)
+    if snapshot.exists():
+        raw = snapshot.read_bytes()
+        try:
+            domains, stats = parse_source_text(raw.decode('utf-8-sig'))
+            old = json.loads(metadata_path.read_text('utf-8')) if metadata_path.exists() else {}
+            old.update({'url': url, 'fallback_reason': failure, 'mode': 'cached'})
+            return domains, old | stats, 'cached'
+        except Exception as exc:
+            raise BuildError(f'network fetch failed ({failure}) and saved snapshot is invalid ({exc})') from exc
+    raise BuildError(f'cannot fetch source and no successful snapshot exists: {failure}')
+
+def is_domain_overlap(candidate: str, kind: str, domain: str) -> bool:
+    if candidate == domain: return True
+    if kind == 'DOMAIN-SUFFIX' and candidate.endswith('.' + domain): return True
+    return domain.endswith('.' + candidate)
+
+def ancestors(domain: str):
+    labels = domain.split('.')
+    for i in range(1, len(labels)):
+        yield '.'.join(labels[i:])
+
+def compact(exact: set[str], suffix: set[str]) -> tuple[list[str], list[str]]:
+    suffix = set(suffix)
+    # Check only label ancestors; avoids quadratic work on the 44k-domain source.
+    keep_suffix = {d for d in suffix if not any(parent in suffix for parent in ancestors(d))}
+    keep_exact = {d for d in exact if not any(parent in keep_suffix for parent in [d, *ancestors(d)])}
+    return sorted(keep_exact), sorted(keep_suffix)
+
+def digest_rules(exact: set[str], suffix: set[str], compiler: str) -> str:
+    payload = {'format': FORMAT_VERSION, 'compiler': compiler, 'domain': sorted(exact), 'domain_suffix': sorted(suffix)}
+    return hashlib.sha256(json.dumps(payload, separators=(',', ':'), sort_keys=True).encode()).hexdigest()
+
+def run(args: list[str]) -> str:
+    proc = subprocess.run([str(x) for x in args], cwd=ROOT, text=True, capture_output=True)
+    if proc.returncode:
+        raise BuildError(f'command failed: {args[0]}\n{(proc.stderr or proc.stdout)[-3000:]}')
+    return proc.stdout.strip()
+
+def compile_mrs(mihomo: Path, name: str, exact: list[str], suffix: list[str], target: Path) -> None:
+    with tempfile.TemporaryDirectory(prefix='ruleset-mrs-') as td:
+        td = Path(td); src = td / 'input.txt'; decoded = td / 'roundtrip.txt'; out = td / 'result.mrs'
+        src.write_text('\n'.join(exact + ['+.' + d for d in suffix]) + '\n', encoding='utf-8')
+        run([mihomo, 'convert-ruleset', 'domain', 'text', src, out])
+        run([mihomo, 'convert-ruleset', 'domain', 'mrs', out, decoded])
+        got_exact, got_suffix = set(), set()
+        for line in decoded.read_text('utf-8').splitlines():
+            line = line.strip()
+            if line.startswith('+.'): got_suffix.add(line[2:])
+            elif line.startswith('.'): got_suffix.add(line[1:])
+            elif line: got_exact.add(line)
+        got_exact = {d for d in got_exact if not any(d == s or d.endswith('.' + s) for s in got_suffix)}
+        if (got_exact, got_suffix) != (set(exact), set(suffix)):
+            raise BuildError(f'Mihomo MRS round-trip mismatch for {name}')
+        write_if_changed(target, out.read_bytes())
+
+def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], target: Path) -> None:
+    with tempfile.TemporaryDirectory(prefix='ruleset-srs-') as td:
+        td = Path(td); src = td / 'source.json'; decoded = td / 'roundtrip.json'; out = td / 'result.srs'
+        item = {}
+        if exact: item['domain'] = exact
+        if suffix: item['domain_suffix'] = suffix
+        src.write_text(json.dumps({'version': 2, 'rules': [item]}, separators=(',', ':')), encoding='utf-8')
+        run([singbox, 'rule-set', 'compile', src, '-o', out])
+        run([singbox, 'rule-set', 'decompile', out, '-o', decoded])
+        obj = json.loads(decoded.read_text('utf-8'))
+        got_exact, got_suffix = set(), set()
+        for rule in obj.get('rules', []):
+            ex = rule.get('domain', []) or []
+            su = rule.get('domain_suffix', []) or []
+            if isinstance(ex, str): ex = [ex]
+            if isinstance(su, str): su = [su]
+            got_exact.update(ex)
+            got_suffix.update(str(x).lstrip('.') for x in su)
+        if (got_exact, got_suffix) != (set(exact), set(suffix)):
+            raise BuildError(f'sing-box SRS round-trip mismatch for {name}')
+        write_if_changed(target, out.read_bytes())
+
+def render_for_client(client: str, exact: list[str], suffix: list[str], policy: str) -> bytes:
+    if client == 'Quantumult-X':
+        lines = [f'host,{d},{policy}' for d in exact] + [f'host-suffix,{d},{policy}' for d in suffix]
+    elif client in {'Surge', 'Loon', 'Shadowrocket'}:
+        lines = [f'DOMAIN,{d}' for d in exact] + [f'DOMAIN-SUFFIX,{d}' for d in suffix]
+    elif client == 'Egern':
+        lines = (['domain_set:'] + [f'  - {d}' for d in exact] if exact else [])
+        if suffix: lines += ([''] if lines else []) + ['domain_suffix_set:'] + [f'  - {d}' for d in suffix]
+    else:
+        raise BuildError(f'unsupported text client {client}')
+    return ('\n'.join(lines) + ('\n' if lines else '')).encode('utf-8')
+
+def load_rows() -> list[dict]:
+    rows = json.loads(MANIFEST.read_text('utf-8-sig'))
+    out = []
+    for row in rows:
+        if row.get('status') != 'generated': continue
+        if row.get('domain_rules', 0) <= 0: continue
+        name = row['name']; path = CANON / (safe_name(name) + '.canonical.txt')
+        if not path.is_file(): raise BuildError(f'missing canonical source for {name}: {path.name}')
+        exact, suffix = parse_canonical(path)
+        if len(exact) != row.get('exact') or len(suffix) != row.get('suffix'):
+            raise BuildError(f'canonical inventory count mismatch for {name}')
+        out.append({'name': name, 'output_name': OUTPUT_NAME.get(name, name), 'categories': row.get('categories', []), 'exact': exact, 'suffix': suffix})
+    return out
+
+def generate_docs(repo, today, source_stats, generated_count, conflicts):
+    from docs import generate
+    generate(repo, today, source_stats, generated_count, conflicts)
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--source-url', default=SOURCE_URL)
+    ap.add_argument('--mihomo', default=os.getenv('MIHOMO_BIN', ''))
+    ap.add_argument('--sing-box', dest='singbox', default=os.getenv('SING_BOX_BIN', ''))
+    ap.add_argument('--offline', action='store_true', help='reuse the last successful saved source snapshot')
+    ap.add_argument('--fetch-only', action='store_true', help='refresh and validate the upstream snapshot, then exit')
+    ap.add_argument('--skip-compile', action='store_true', help='tests only; never use in publishing workflow')
+    args = ap.parse_args()
+    try:
+        if args.offline:
+            snapshot = CACHE / 'cn-additional-list.txt'
+            if not snapshot.exists(): raise BuildError('--offline requested but no source snapshot is saved')
+            source_domains, source_stats = parse_source_text(snapshot.read_text('utf-8-sig'))
+            metadata_path = CACHE / 'cn-additional-source.json'
+            if metadata_path.exists():
+                source_stats = json.loads(metadata_path.read_text('utf-8')) | source_stats
+            mode = 'cached'
+        else:
+            source_domains, source_stats, mode = fetch_source(args.source_url)
+        if args.fetch_only:
+            print(json.dumps({'source_mode': mode, 'source_domains': len(source_domains), 'source': source_stats}, ensure_ascii=False))
+            return 0
+        dead_path = STATE / 'dead.jsonl'
+        dead_domains = set()
+        if dead_path.exists():
+            for line in dead_path.read_text('utf-8').splitlines():
+                if not line.strip(): continue
+                try: dead_domains.add(json.loads(line).get('domain', ''))
+                except json.JSONDecodeError as exc: raise BuildError(f'invalid dead.jsonl record: {exc}')
+        supplied_source_domain_count = len(source_domains)
+        retained_path = CACHE / 'cn-additional-retained.json'
+        retained = json.loads(retained_path.read_text('utf-8')) if retained_path.exists() else {}
+        source_domains.update(retained)
+        source_domains.difference_update(dead_domains)
+        rows = load_rows()
+        by_name = {r['name']: r for r in rows}
+        for required in ('China-Native', 'Foreign Direct', 'China'):
+            if required not in by_name: raise BuildError(f'required aggregate absent from manifest: {required}')
+        intl_exact = {d for r in rows if set(r['categories']) & INTL_CATEGORIES for d in r['exact']}
+        intl_suffix = {d for r in rows if set(r['categories']) & INTL_CATEGORIES for d in r['suffix']}
+        # The map catches both a domain under an international suffix and a broad
+        # domestic suffix that would cover an international exact host/suffix.
+        protected_ancestors = {}
+        for kind, values in (('DOMAIN', intl_exact), ('DOMAIN-SUFFIX', intl_suffix)):
+            for root in values:
+                protected_ancestors.setdefault(root, (kind, root))
+                for parent in ancestors(root): protected_ancestors.setdefault(parent, (kind, root))
+        add_domains, conflicts = set(), []
+        foreign_roots = set(by_name['Foreign Direct']['suffix'])
+        foreign_exacts = set(by_name['Foreign Direct']['exact'])
+        foreign_owned = set()
+        for domain in sorted(source_domains):
+            if domain in foreign_exacts or any(p in foreign_roots for p in [domain,*ancestors(domain)]):
+                foreign_owned.add(domain)
+                continue
+            hit = None
+            for parent in [domain, *ancestors(domain)]:
+                if parent in intl_suffix:
+                    hit = ('DOMAIN-SUFFIX', parent); break
+            if hit is None and domain in intl_exact: hit = ('DOMAIN', domain)
+            if hit is None and domain in protected_ancestors: hit = protected_ancestors[domain]
+            if hit:
+                conflicts.append({'domain': domain, 'protected_rule': hit[1], 'protected_kind': hit[0], 'action': 'held_from_China-Native'})
+            else: add_domains.add(domain)
+        native = by_name['China-Native']
+        native_exact, native_suffix = set(native['exact'])-dead_domains, (set(native['suffix']) | add_domains)-dead_domains
+        native_exact = {d for d in native_exact if d not in foreign_exacts and not any(p in foreign_roots for p in [d,*ancestors(d)])}
+        native_suffix = {d for d in native_suffix if not any(p in foreign_roots for p in [d,*ancestors(d)])}
+        foreign = by_name['Foreign Direct']
+        china_exact = native_exact | (set(foreign['exact'])-dead_domains)
+        china_suffix = native_suffix | (set(foreign['suffix'])-dead_domains)
+        results = []
+        compiled_count = {'mrs': 0, 'srs': 0}
+        previous_manifest_path = STATE / 'build-manifest.json'
+        previous_manifest = json.loads(previous_manifest_path.read_text('utf-8')) if previous_manifest_path.exists() else {}
+        hash_state_path = STATE / 'compiler-input-hashes.json'
+        hash_state = json.loads(hash_state_path.read_text('utf-8')) if hash_state_path.exists() else {}
+        mihomo = Path(args.mihomo).resolve() if args.mihomo else None
+        singbox = Path(args.singbox).resolve() if args.singbox else None
+        if not args.skip_compile and (mihomo is None or singbox is None or not mihomo.is_file() or not singbox.is_file()):
+            raise BuildError('publishing build needs valid --mihomo and --sing-box compiler paths')
+        for row in rows:
+            name = row['name']; outname = row['output_name']
+            exact, suffix = set(row['exact'])-dead_domains, set(row['suffix'])-dead_domains
+            if name == 'China-Native': exact, suffix = native_exact, native_suffix
+            elif name == 'China': exact, suffix = china_exact, china_suffix
+            ex, su = compact(exact, suffix)
+            policy = 'proxy' if set(row['categories']) & INTL_CATEGORIES else 'direct'
+            safe = safe_name(outname)
+            for client, ext in CLIENTS.items():
+                target = ROOT / client / (safe + ext)
+                if client in {'Mihomo', 'Stash'}:
+                    compiler_version = 'mihomo-v1.19.34'
+                    digest = digest_rules(set(ex), set(su), compiler_version)
+                    saved = hash_state.get(f'{outname}:{client}')
+                    cached = (isinstance(saved, dict) and saved.get('input') == digest and target.exists()
+                              and saved.get('output_sha256') == hashlib.sha256(target.read_bytes()).hexdigest())
+                    if args.skip_compile:
+                        continue
+                    if client == 'Stash':
+                        src_mrs = ROOT / 'Mihomo' / (safe + '.mrs')
+                        if not src_mrs.exists(): raise BuildError(f'Mihomo compiler output missing for {outname}')
+                        write_if_changed(target, src_mrs.read_bytes())
+                    elif not cached or not target.exists():
+                        compile_mrs(mihomo, outname, ex, su, target)
+                        compiled_count['mrs'] += 1
+                    hash_state[f'{outname}:{client}'] = {'input': digest, 'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
+                elif client == 'sing-box':
+                    source_json = {'version': 2, 'rules': [{**({'domain': ex} if ex else {}), **({'domain_suffix': su} if su else {})}]}
+                    write_if_changed(ROOT / client / (safe + '.json'), (json.dumps(source_json, ensure_ascii=False, indent=2) + '\n').encode())
+                    compiler_version = 'sing-box-v1.14.8'
+                    digest = digest_rules(set(ex), set(su), compiler_version)
+                    saved = hash_state.get(f'{outname}:{client}')
+                    cached = (isinstance(saved, dict) and saved.get('input') == digest and target.exists()
+                              and saved.get('output_sha256') == hashlib.sha256(target.read_bytes()).hexdigest())
+                    if args.skip_compile:
+                        continue
+                    if not cached or not target.exists():
+                        compile_srs(singbox, outname, ex, su, target)
+                        compiled_count['srs'] += 1
+                    hash_state[f'{outname}:{client}'] = {'input': digest, 'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
+                else:
+                    write_if_changed(target, render_for_client(client, ex, su, policy))
+            results.append({'name': outname, 'canonical_name': name, 'categories': row['categories'], 'routing': policy,
+                            'exact_count': len(ex), 'suffix_count': len(su), 'total': len(ex)+len(su)})
+        current_names = {r['name'] for r in results}
+        for old in previous_manifest.get('rules', []):
+            if old['name'] in current_names: continue
+            safe = safe_name(old['name'])
+            for client, ext in CLIENTS.items():
+                for suffix in ([ext, '.json'] if client == 'sing-box' else [ext]):
+                    obsolete = ROOT / client / (safe + suffix)
+                    if obsolete.is_file(): obsolete.unlink()
+                hash_state.pop(f'{old["name"]}:{client}', None)
+        write_if_changed(hash_state_path, (json.dumps(hash_state, ensure_ascii=False, indent=2) + '\n').encode())
+        write_if_changed(ROOT / 'region-conflicts.json', (json.dumps({'source': args.source_url, 'held_count': len(conflicts), 'conflicts': conflicts}, ensure_ascii=False, indent=2) + '\n').encode())
+        now = dt.datetime.now(dt.timezone.utc).date().isoformat()
+        repo = os.getenv('GITHUB_REPOSITORY', 'elianokk/ruleset')
+        generate_docs(repo, now, source_stats, len(results), conflicts)
+        build_manifest = {'built_at_utc': dt.datetime.now(dt.timezone.utc).isoformat(), 'repository': repo,
+                          'source': source_stats | {'mode': mode}, 'source_valid_domain_count': supplied_source_domain_count,
+                          'added_to_China_Native': len(add_domains), 'foreign_direct_preserved_count': len(foreign_owned), 'held_conflict_count': len(conflicts), 'foreign_direct_preserved': sorted(foreign_owned),
+                          'generated_rule_sets': len(results), 'client_formats': CLIENTS, 'compiled_this_run': compiled_count, 'retained_source_removed_domains': len(set(retained)-dead_domains),
+                          'life_cycle_policy': {'failure_days': 10, 'additional_observations_days': [3,6,9], 'timezone': 'Asia/Singapore', 'probe': 'two healthy independent DNS resolvers agree on NXDOMAIN; no ICMP ping'},
+                          'rules': results}
+        write_if_changed(STATE / 'build-manifest.json', (json.dumps(build_manifest, ensure_ascii=False, indent=2) + '\n').encode())
+        from docs import catalog
+        catalog(build_manifest)
+        print(json.dumps({'source_mode': mode, 'source_domains': len(source_domains), 'added_to_China_Native': len(add_domains), 'foreign_direct_preserved_count': len(foreign_owned),
+                          'held_for_conflict': len(conflicts), 'rule_sets': len(results), 'repository': repo, 'compiled_this_run': compiled_count}, ensure_ascii=False))
+        return 0
+    except Exception as exc:
+        print(f'BUILD FAILED: {exc}', file=sys.stderr)
+        return 1
+
+if __name__ == '__main__':
+    raise SystemExit(main())
+
+
+
+

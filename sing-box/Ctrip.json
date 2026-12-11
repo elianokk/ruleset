@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "c-ctrip.com",
+        "colinker.com",
+        "ctrip.cn",
+        "ctrip.com",
+        "ctripbiz.com",
+        "ctripgslb.cn",
+        "ctripgslb.com",
+        "ctripgslb.com.cn",
+        "ctripgslb.net",
+        "ctripteam.com",
+        "doticloud.com",
+        "easytrip.com",
+        "hhtravel.com",
+        "izuchebao.com",
+        "lvtds.com",
+        "opsai.cn",
+        "qunaer.com",
+        "qunar.com",
+        "qunarcdn.com",
+        "qunarzz.com",
+        "shuntu.cn",
+        "skysea.com",
+        "suanya.cn",
+        "suanya.com",
+        "tieyou.com",
+        "toptown.cn",
+        "toursbms.com",
+        "tripcdn.cn",
+        "vipdlt.com"
+      ]
+    }
+  ]
+}

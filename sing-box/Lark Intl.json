@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "larksuite.com",
+        "larksuitecdn.com",
+        "larksuiteimg.com",
+        "larkvc.com"
+      ]
+    }
+  ]
+}

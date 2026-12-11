@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "walletconnect.com",
+        "walletconnect.org",
+        "web3modal.org"
+      ]
+    }
+  ]
+}

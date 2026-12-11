@@ -1,0 +1,2 @@
+DOMAIN,paddle.com
+DOMAIN,www.paddle.com

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "pinecone.io",
+        "www.pinecone.io"
+      ]
+    }
+  ]
+}

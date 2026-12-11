@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "payoneer.com",
+        "www.payoneer.com"
+      ]
+    }
+  ]
+}

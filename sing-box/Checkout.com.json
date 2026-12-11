@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "checkout.com",
+        "www.checkout.com"
+      ]
+    }
+  ]
+}

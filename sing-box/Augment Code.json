@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "augmentcode.com",
+        "www.augmentcode.com"
+      ]
+    }
+  ]
+}

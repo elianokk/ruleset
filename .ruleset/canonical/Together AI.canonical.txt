@@ -1,0 +1,3 @@
+DOMAIN,together.ai
+DOMAIN,together.xyz
+DOMAIN,www.together.ai

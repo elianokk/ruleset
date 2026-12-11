@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "santander.co.uk",
+        "www.santander.co.uk"
+      ]
+    }
+  ]
+}

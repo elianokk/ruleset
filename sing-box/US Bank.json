@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "usbank.com",
+        "www.usbank.com"
+      ]
+    }
+  ]
+}

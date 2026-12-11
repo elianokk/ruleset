@@ -1,0 +1,4 @@
+host,dbs.com.sg,proxy
+host,posb.com.sg,proxy
+host,www.dbs.com.sg,proxy
+host,www.posb.com.sg,proxy

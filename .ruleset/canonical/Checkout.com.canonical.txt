@@ -1,0 +1,2 @@
+DOMAIN,checkout.com
+DOMAIN,www.checkout.com

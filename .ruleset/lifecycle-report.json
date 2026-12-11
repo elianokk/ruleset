@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Singapore",
+  "tracked_domains": 48345,
+  "tracked_ips": 0,
+  "resolver_health": {
+    "1.1.1.1": {
+      "healthy": false,
+      "positive": "inconclusive",
+      "negative": "inconclusive"
+    },
+    "8.8.8.8": {
+      "healthy": false,
+      "positive": "inconclusive",
+      "negative": "inconclusive"
+    }
+  },
+  "probe_skipped_for_resolver_failure": true,
+  "due": 48345,
+  "probed": 0,
+  "backlog": 48345,
+  "outcomes": {
+    "success": 0,
+    "fail": 0,
+    "inconclusive": 0
+  },
+  "temporary_records": 0,
+  "dead_records": 0,
+  "newly_dead": 0,
+  "recovered": 0,
+  "probe_policy": "Two recursive resolvers must agree on NXDOMAIN; NODATA, timeouts, SERVFAIL and fake-IP answers never count as domain failures. IPs require declared service endpoints. No ICMP ping."
+}

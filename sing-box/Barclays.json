@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "barclays.co.uk",
+        "www.barclays.co.uk"
+      ]
+    }
+  ]
+}

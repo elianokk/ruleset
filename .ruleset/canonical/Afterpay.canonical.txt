@@ -1,0 +1,2 @@
+DOMAIN,afterpay.com
+DOMAIN,www.afterpay.com

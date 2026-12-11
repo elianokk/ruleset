@@ -1,0 +1,40 @@
+{
+  "primary": {
+    "repository": "v2fly/domain-list-community",
+    "commit": "af726614e140010acaafbc8f2c26899ba048de1e",
+    "archive_sha256": "742474256fe9cac08da90d35c2a6a54b65f5ef8fb3eb7f7a80c2ee2f765c407d",
+    "lineage_group": "v2fly_family",
+    "traceable": true,
+    "role": "classification-and-discovery"
+  },
+  "discovery_sources": {
+    "v2fly": {
+      "mode": "fresh",
+      "commit": "af726614e140010acaafbc8f2c26899ba048de1e",
+      "changed": false
+    },
+    "classification": "rebuilt",
+    "new_category_tags": [],
+    "dnsmasq": {
+      "mode": "fresh",
+      "coverage_missing": 94971,
+      "domains": 107959,
+      "sha256": "8c91c93c46a5308870009a9718c7691896514d16f2a69d6b97a8199f1241c301",
+      "role": "coverage-difference-only",
+      "lineage_group": "dnsmasq_china"
+    },
+    "sukka": {
+      "repository": "SukkaW/Surge",
+      "commit": "29005b65d6727d17c4fc30672389fcecaace9e75",
+      "previous_commit": null,
+      "changed": true,
+      "role": "discovery-and-conflict-signal",
+      "traceable": true,
+      "lineage_group": "sukka_editorial"
+    },
+    "new_service_candidates": 0
+  },
+  "excluded": [
+    "blackmatrix7/ios_rule_script"
+  ]
+}

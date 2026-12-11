@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "helius.dev",
+        "helius.xyz",
+        "www.helius.dev"
+      ]
+    }
+  ]
+}

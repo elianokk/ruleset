@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "alchemy.com",
+        "alchemyapi.io",
+        "www.alchemy.com"
+      ]
+    }
+  ]
+}

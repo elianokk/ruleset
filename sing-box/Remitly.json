@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "remitly.com",
+        "www.remitly.com"
+      ]
+    }
+  ]
+}

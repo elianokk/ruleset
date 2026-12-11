@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "uob.com.sg",
+        "www.uob.com.sg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+DOMAIN,skrill.com
+DOMAIN,www.skrill.com

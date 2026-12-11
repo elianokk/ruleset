@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "dbs.com.hk",
+        "www.dbs.com.hk"
+      ]
+    }
+  ]
+}

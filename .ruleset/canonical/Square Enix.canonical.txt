@@ -1,0 +1,4 @@
+DOMAIN,square-enix-games.com
+DOMAIN,square-enix.com
+DOMAIN,www.square-enix-games.com
+DOMAIN,www.square-enix.com

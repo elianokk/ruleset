@@ -1,0 +1,4 @@
+host-suffix,copilot-stg.com,proxy
+host-suffix,copilot.cloud.microsoft,proxy
+host-suffix,copilot.com,proxy
+host-suffix,copilot.microsoft.com,proxy
