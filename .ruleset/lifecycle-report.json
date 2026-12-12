@@ -5,26 +5,26 @@
   "tracked_ips": 0,
   "resolver_health": {
     "1.1.1.1": {
-      "healthy": false,
-      "positive": "inconclusive",
-      "negative": "inconclusive"
+      "healthy": true,
+      "positive": "active",
+      "negative": "nxdomain"
     },
     "8.8.8.8": {
-      "healthy": false,
-      "positive": "inconclusive",
-      "negative": "inconclusive"
+      "healthy": true,
+      "positive": "active",
+      "negative": "nxdomain"
     }
   },
-  "probe_skipped_for_resolver_failure": true,
+  "probe_skipped_for_resolver_failure": false,
   "due": 12972,
-  "probed": 0,
-  "backlog": 12972,
+  "probed": 5000,
+  "backlog": 7972,
   "outcomes": {
-    "success": 0,
-    "fail": 0,
-    "inconclusive": 0
+    "success": 3954,
+    "fail": 156,
+    "inconclusive": 890
   },
-  "temporary_records": 40002,
+  "temporary_records": 40377,
   "dead_records": 0,
   "newly_dead": 0,
   "recovered": 0,

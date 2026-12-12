@@ -322,7 +322,7 @@
     },
     {
       "domain": "weibo.com",
-      "protected_rule": "us.weibo.com",
+      "protected_rule": "overseas.weibo.com",
       "protected_kind": "DOMAIN-SUFFIX",
       "action": "held_from_China-Native"
     },

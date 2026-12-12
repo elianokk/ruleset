@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-12T08:51:27.015497+00:00",
+  "built_at_utc": "2026-12-12T08:59:47.508989+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -9,7 +9,7 @@
     "invalid_preview": [],
     "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.txt",
     "sha256": "68fc2b17c48469a1005ba88d2e8a9863ca35d1cffdd800defdc53fb66ab04f24",
-    "fetched_at": "2026-12-12T08:22:21.432760+00:00",
+    "fetched_at": "2026-12-12T08:56:59.996605+00:00",
     "mode": "cached"
   },
   "source_valid_domain_count": 44611,
@@ -1804,8 +1804,8 @@
     "sing-box": ".srs"
   },
   "compiled_this_run": {
-    "mrs": 1,
-    "srs": 1
+    "mrs": 0,
+    "srs": 0
   },
   "retained_source_removed_domains": 0,
   "life_cycle_policy": {
