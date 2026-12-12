@@ -35,6 +35,11 @@ if classification_path.exists() and manifest_path.exists() and dispositions_path
     report=json.loads(classification_path.read_text(encoding='utf-8'))
     manifest=json.loads(manifest_path.read_text(encoding='utf-8'))
     dispositions=json.loads(dispositions_path.read_text(encoding='utf-8'))
+    shrink_path=repo/'.ruleset'/'classification-shrink-report.json'
+    if shrink_path.exists():
+        shrink=json.loads(shrink_path.read_text(encoding='utf-8'))
+        assert shrink.get('status') == 'passed', 'classification attempted an unreviewed shrink'
+        assert shrink.get('removed_facts', 0) == 0, 'canonical facts were removed by classification'
     by_name={x['name']:x for x in manifest}
     assert len(dispositions)==report['source_tags'], 'some upstream files lack a disposition'
     assert not report.get('category_member_build_failures'), 'a named category member failed classification'

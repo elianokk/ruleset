@@ -2,6 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from sync import resolve_metacube_file
+from external_sources import parse_agh_rules, parse_business_allow, _parse_yaml_rules, _covered_domain, _partition_ai_rows
 
 
 class MetaCubeResolverTests(unittest.TestCase):
@@ -29,6 +30,64 @@ class MetaCubeResolverTests(unittest.TestCase):
             values, unsupported = resolve_metacube_file('../outside', Path(td))
             self.assertEqual(values, set())
             self.assertEqual(unsupported[0]['reason'], 'unsafe include name')
+
+
+class SupplementarySourceTests(unittest.TestCase):
+    def test_agh_parser_preserves_sections_and_domains(self):
+        rows = parse_agh_rules(
+            "! --- 字节系广告 ---\n||ads.example.com^$important\n"
+            "! --- 微软系遥测 ---\n||events.example.net^$important\n"
+        )
+        self.assertEqual([row['domain'] for row in rows], ['ads.example.com', 'events.example.net'])
+        self.assertEqual(rows[0]['section'], '字节系广告')
+        self.assertEqual(rows[1]['section'], '微软系遥测')
+
+    def test_agh_business_allow_preserves_policy_rules_for_audit(self):
+        rows = parse_business_allow(
+            "version: 1\nrules:\n  - 'DOMAIN-SUFFIX,sc-static.net,\U0001f4b3 Stripe'\n"
+        )
+        self.assertEqual(rows, [{'line': 3, 'kind': 'DOMAIN-SUFFIX', 'domain': 'sc-static.net',
+                                 'policy': '\U0001f4b3 Stripe',
+                                 'raw': 'DOMAIN-SUFFIX,sc-static.net,\U0001f4b3 Stripe'}])
+
+    def test_unknown_ai_provider_is_not_a_classification_crash(self):
+        # The parser remains format-agnostic; sync_ai reports an unmapped file as a candidate.
+        rows = _parse_yaml_rules('payload:\n  - DOMAIN,provider.example.com\n')
+        self.assertEqual(rows[0]['kind'], 'DOMAIN')
+
+    def test_ai_parser_keeps_ip_and_domain_types_separate(self):
+        rows = _parse_yaml_rules(
+            'payload:\n'
+            '  - DOMAIN,api.example.com\n'
+            '  - DOMAIN-SUFFIX,example.org\n'
+            '  - IP-CIDR,192.0.2.0/24,no-resolve\n'
+        )
+        self.assertEqual([row['kind'] for row in rows], ['DOMAIN', 'DOMAIN-SUFFIX', 'IP-CIDR'])
+        self.assertEqual(rows[2]['value'], '192.0.2.0/24')
+
+    def test_domain_coverage_does_not_treat_shared_root_as_provider_specific(self):
+        self.assertTrue(_covered_domain('DOMAIN', 'api.openai.com', set(), {'openai.com'}))
+        self.assertFalse(_covered_domain('DOMAIN', 'static.cloudflareinsights.com', set(), {'openai.com'}))
+
+    def test_narrower_suffix_does_not_claim_to_cover_a_broader_provider_rule(self):
+        self.assertFalse(_covered_domain('DOMAIN-SUFFIX', 'google.com', set(), {'api.google.com'}))
+        self.assertTrue(_covered_domain('DOMAIN-SUFFIX', 'api.google.com', set(), {'google.com'}))
+
+    def test_keyword_regex_and_ip_records_are_counted_separately(self):
+        rows = _parse_yaml_rules(
+            'payload:\n'
+            '  - DOMAIN,api.example.com\n'
+            '  - DOMAIN-KEYWORD,chatgpt\n'
+            '  - DOMAIN-REGEX,"^(api|web),openai\\.com$"\n'
+            '  - IP-CIDR,192.0.2.0/24,no-resolve\n'
+            '  - IP-ASN,399358,no-resolve\n'
+            '  - DOMAIN-NEW,host.example\n'
+        )
+        domains, ips, other = _partition_ai_rows(rows)
+        self.assertEqual(len(domains), 1)
+        self.assertEqual([row['kind'] for row in ips], ['IP-CIDR', 'IP-ASN'])
+        self.assertEqual([row['kind'] for row in other], ['DOMAIN-KEYWORD', 'DOMAIN-REGEX', 'DOMAIN-NEW'])
+        self.assertEqual(other[1]['value'], '"^(api|web),openai\\.com$"')
 
 
 if __name__ == '__main__':

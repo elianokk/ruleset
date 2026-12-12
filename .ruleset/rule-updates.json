@@ -78,8 +78,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "AI Intl": {
-      "sha256": "51f24d2ee55f7a0b29be907ca4e488225a38678b7bfb3c0d4812d1085623410a",
-      "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+      "sha256": "fa12a0224e929185f6a74c990fde0188b0c9ebeeadef2ed0eb9a516b99fb5e18",
+      "updated_at_utc": "2026-12-12T08:51:27.015497+00:00"
     },
     "AMC": {
       "sha256": "2be30da8484a2875bcce8d7b03228daec4cc885aa9ff4f5fee33ebb203cf8d03",
@@ -190,8 +190,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Anthropic": {
-      "sha256": "648813e8cbf42e5f06a8075128206d17ba687d3cbdf330dd9d61ff4e36ac9b99",
-      "updated_at_utc": "2026-12-11T06:07:40+00:00"
+      "sha256": "64ebae1877960a60633d74171abffb1468fcea566c1ab4eb99ebe585e0f26c8e",
+      "updated_at_utc": "2026-12-12T01:13:51.618421+00:00"
     },
     "Apple CN": {
       "sha256": "5535d79454b4caf47952ff2cc0fe629d7bcd901dc7930470b03d03c0ad4c9915",
@@ -998,8 +998,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Gemini": {
-      "sha256": "6b25371ee886a3b5abf5d161ea5b78f23ac37660df5f548a97ae2cd9dbc91755",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "sha256": "af0e515dc48b612ead24aa4ffd29a87a710f347b59bb682afe9d5c02dad78244",
+      "updated_at_utc": "2026-12-12T08:28:41.524552+00:00"
     },
     "Gemini Exchange": {
       "sha256": "85f90ebaa222bf0ddd6cb6ce49db8544090249ce32461c02886fb126c19343a9",
@@ -1762,8 +1762,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "OpenAI": {
-      "sha256": "6a0ad477e7cf302ae73e960900190a7d52016fda2ffb92ac869b2a64d8ea515d",
-      "updated_at_utc": "2026-12-11T06:07:40+00:00"
+      "sha256": "a1f18975f665517a8d0bd98917b6b6542dd462f8bf228fddfd0d908831ed31c6",
+      "updated_at_utc": "2026-12-12T01:13:51.618421+00:00"
     },
     "OpenCode": {
       "sha256": "373326fc03b1d29775ce20d3adaee45cc69dcbb6e445fed3c7be5409b8db0e61",

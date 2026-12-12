@@ -1,8 +1,16 @@
 host,ai.google.dev,proxy
+host,aicode.clients.google.com,proxy
+host,aicode.clients6.google.com,proxy
+host,alkalicore-pa.clients.google.com,proxy
 host,alkalicore-pa.clients6.google.com,proxy
+host,alkalimakersuite-pa.clients.google.com,proxy
 host,alkalimakersuite-pa.clients6.google.com,proxy
+host,anthropic.auth0.com,proxy
+host,anthropic.com.cdn.cloudflare.net,proxy
+host,anthropic.imgix.net,proxy
 host,antigravity-pa.googleapis.com,proxy
 host,antigravity.googleapis.com,proxy
+host,antigravity.static.usercontent.goog,proxy
 host,apple-relay.apple.com,proxy
 host,apple-relay.cloudflare.com,proxy
 host,apple-relay.fastly-edge.com,proxy
@@ -13,6 +21,7 @@ host,appsgenaiserver-pa.googleapis.com,proxy
 host,augmentcode.com,proxy
 host,bfl.ai,proxy
 host,bolt.new,proxy
+host,browser-intake-us5-datadoghq.com,proxy
 host,cloudaicompanion.googleapis.com,proxy
 host,cloudcode-pa.googleapis.com,proxy
 host,copilot-proxy.githubusercontent.com,proxy
@@ -28,6 +37,7 @@ host,inflection.ai,proxy
 host,lumalabs.ai,proxy
 host,notebooklm-pa.googleapis.com,proxy
 host,notebooklm.googleapis.com,proxy
+host,openai-api.arkoselabs.com,proxy
 host,openaiapi-site.azureedge.net,proxy
 host,openaiassets.blob.core.windows.net,proxy
 host,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,proxy
@@ -51,6 +61,7 @@ host,suno.com,proxy
 host,together.ai,proxy
 host,together.xyz,proxy
 host,udio.com,proxy
+host,webchannel-alkalimakersuite-pa.clients.google.com,proxy
 host,webchannel-alkalimakersuite-pa.clients6.google.com,proxy
 host,www.augmentcode.com,proxy
 host,www.pinecone.io,proxy
@@ -70,6 +81,7 @@ host-suffix,anthropic.com,proxy
 host-suffix,anthropic.team,proxy
 host-suffix,antigravity-unleash.goog,proxy
 host-suffix,antigravity.google,proxy
+host-suffix,antigravity.google.com,proxy
 host-suffix,antspace.dev,proxy
 host-suffix,anythingllm.com,proxy
 host-suffix,arena.ai,proxy
@@ -226,6 +238,7 @@ host-suffix,pplx.ai,proxy
 host-suffix,proactivebackend-pa.googleapis.com,proxy
 host-suffix,qoder.com,proxy
 host-suffix,qwen.ai,proxy
+host-suffix,qwen.com,proxy
 host-suffix,qwenlm.ai,proxy
 host-suffix,replit.com,proxy
 host-suffix,robinfrontend-pa.googleapis.com,proxy

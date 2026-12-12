@@ -230,6 +230,8 @@ def source_table():
 | [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | GeoSite 分类与平台细则交叉验证、新类别和平台候选发现 | 与 V2Fly 存在聚合血缘；差异先进入候选，不重复作为独立归属证据 |
 | [fastoo](https://www.nodeseek.com/space/6028) | 交叉验证补全 | 纯域名，无品牌或属性标签 |
 | [SukkaW/Surge](https://github.com/SukkaW/Surge) | 提交与变更文件的发现、冲突信号 | 读取提交与变更文件记录 |
+| [DMaiGit/agh-rules-cn](https://github.com/DMaiGit/agh-rules-cn) | Ads / Telemetry 变化发现与业务放行审计 | `rules.txt`、`watchlist.txt`、`user_rules.yaml`、`business_allow.yaml`；仅作候选与审计，不直接覆盖正式分流 |
+| [zfdang/clash-ruleset-ai-providers](https://github.com/zfdang/clash-ruleset-ai-providers) | AI 平台域名差异与 IP 候选发现 | OpenAI、Anthropic、Antigravity；明确的厂商专属域名可增量纳入，IP 单独留在候选审计 |
 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 国内 DNS 加速覆盖差集提示 | `accelerated-domains.china.conf` |
 | [DB-IP Lite](https://db-ip.com/db/download/ip-to-country-lite) | Country / ASN MMDB | 国家和 ASN 字段 |
 | [V2Fly GeoIP](https://github.com/v2fly/geoip) | 官方 GeoIP.dat 原包 | 国家、地区与上游集合 |
@@ -259,13 +261,14 @@ def homepage(build):
               '- **业务分区**：按实际运营区域划分中国大陆业务与国际业务。China 汇总大陆直连，China-Native 和 Foreign Direct 分别整理本土业务、外国企业的大陆业务；国际部分保留平台细则与八类汇总。',
               '- **直连生命周期**：每天分批检查到期记录。连续 10 个自然日确认失败后，再于第 3、6、9 天观察；仍失败才移入确定失效文件。成功恢复会重置失败过程，暂存与确定失效记录分别保存。',
               '- **谨慎判定失效**：先检查 DNS 解析器健康，再要求两个独立解析器共同返回 NXDOMAIN。超时、SERVFAIL、HTTP 403/404 或 ping 不通均不直接判死；DNS 存活也不等于已证明中国大陆网络可直连。',
-              '- **新平台与变化发现**：完整展开 V2Fly 相关分类，自动为新增平台生成细则；MetaCubeX 分类差异、SukkaW 提交变化和国内 DNS 覆盖差集进入候选与冲突审计。同源转抄不重复计算为独立证据；所有上游文件在 source-dispositions 清单中都有去向。',
+              '- **新平台与变化发现**：完整展开 V2Fly 相关分类，自动为新增平台生成细则；MetaCubeX 分类差异、SukkaW 提交变化、agh-rules-cn 的广告与遥测变化、AI provider 集合差异和国内 DNS 覆盖差集进入候选与冲突审计。同源转抄不重复计算为独立证据；所有上游文件在 source-dispositions 清单中都有去向。',
               '- **增量构建与去重**：记录来源版本及编译输入摘要，复用未变化的 MRS / SRS；PCDN、Ads、Telemetry 的域名从分流集合中去重，避免同时出现在拦截与放行规则中。',
               '- **规则与 IP 数据**：分流订阅目前包含精确域名、域名后缀，拦截集合另含关键词与正则，按客户端能力输出；IP 数据单独提供为 Country MMDB、ASN MMDB 和 GeoIP，尚未合并为八客户端的 IP 订阅。',
               '## 🌐 八类汇总']
     lines += [fine_summary(build, name, category, description) for name, category, description in MAIN]
     lines += ['---', '## 🌍 Geo 数据',
               f'[Country.mmdb]({raw}/Geo/Country.mmdb) · [ASN.mmdb]({raw}/Geo/ASN.mmdb) · [GeoIP.dat]({raw}/Geo/GeoIP.dat) · [GeoSite.dat]({raw}/Geo/GeoSite.dat)',
+              '[IP 数据来源、规则边界与构建方法](docs/IP-SOURCES.md)',
               '## 🎨 图标',
               '图标均为1024px × 1024px的高清图标，订阅链接为：',
               f'> [{raw}/icons/icons.json]({raw}/icons/icons.json)',
@@ -327,7 +330,7 @@ def source_docs(build):
     lock = json.loads((STATE / 'source-lock.json').read_text('utf-8'))
     commit = lock['primary']['commit']
     categories = [name for name in source.direct if name.startswith('category-')]
-    lines = ['# 致谢', '[返回首页](../README.md) · [全部标签索引](UPSTREAM-TAGS.md)', source_table(),
+    lines = ['# 致谢', '[返回首页](../README.md) · [全部标签索引](UPSTREAM-TAGS.md) · [IP 体系方法](IP-SOURCES.md)', source_table(),
              '## V2Fly 的文件标签与属性',
              f'当前固定提交 [`{commit[:12]}`](https://github.com/v2fly/domain-list-community/tree/{commit}/data) 解析出 {len(source.direct):,} 个文件或关联标签、{len(categories)} 个 category-* 分类，以及 {len(source.rules):,} 条原始记录。八类对应的上游分类会展开为平台细则与汇总；每个文件的生成、合并、汇总或范围外状态见[上游去向清单](../.ruleset/source-dispositions.json)。',
              '| 标记 | 含义与本仓库用法 | 原始记录数 |', '| --- | --- | ---: |',
@@ -343,7 +346,7 @@ def source_docs(build):
              '## 变化发现与证据',
              '[SukkaW/Surge](https://github.com/SukkaW/Surge) 同步时读取提交与变更文件记录；[dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) 用于加速覆盖差集。两者产生发现和复核信号，不自动覆盖既有业务边界。',
              '上游提交、哈希和血缘保存在 [.ruleset/source-lock.json](../.ruleset/source-lock.json)。每个 V2Fly 文件的生成、汇总、合并、排除或范围外状态见[上游去向清单](../.ruleset/source-dispositions.json)。MetaCubeX 独有文件与域名差异保存在候选清单，供后续分类复核，不直接覆盖正式规则。官方声明、技术关联与受控实测按证据强度复核；社区分类本身不等于逐域名官方确权。',
-             '[MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 GeoSite `.list` 会展开 include 后与 V2Fly 的细则和分类逐文件、逐条目对比；仅记录差异与遗漏候选，不自动采纳，也不重复计为独立归属证据。',
+             '[MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 GeoSite `.list` 会展开 include 后与 V2Fly 的细则和分类逐文件、逐条目对比；仅记录差异与遗漏候选，不自动采纳，也不重复计为独立归属证据。agh-rules-cn 的 `rules.txt` 只进入 Ads / Telemetry 差异报告，`user_rules.yaml` 与 `business_allow.yaml` 保留为业务放行审计；AI provider 仓库的官方出口 IP 保存在 `ai-ip-candidates.json`，不混入域名 canonical。',
              '[授权与署名](../NOTICE.md) · [PCDN 组件授权](../licenses/pcdn/NOTICE.md)']
     save('docs/SOURCES.md', '\n\n'.join(_paragraph_blocks(lines)))
     index = {'repository': 'v2fly/domain-list-community', 'commit': commit, 'attribute_records': dict(attrs), 'tags': []}

@@ -1,3 +1,7 @@
+host,anthropic.auth0.com,proxy
+host,anthropic.com.cdn.cloudflare.net,proxy
+host,anthropic.imgix.net,proxy
+host,browser-intake-us5-datadoghq.com,proxy
 host,servd-anthropic-website.b-cdn.net,proxy
 host-suffix,ant.dev,proxy
 host-suffix,anthropic.com,proxy

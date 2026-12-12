@@ -6,7 +6,7 @@
 
 | 规则 | 域名条数 | 说明 | Stash |
 | :---: | :---: | :---: | :---: |
-| AI Intl | 251 | 国际 AI 平台与开发者服务 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl.mrs) |
+| AI Intl | 264 | 国际 AI 平台与开发者服务 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl.mrs) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Games%20Intl.mrs) |
 | News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/News-Intl.mrs) |
 | Media Intl | 1,130 | 国际影视、音乐、播客与非新闻直播 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Media%20Intl.mrs) |
@@ -93,7 +93,7 @@
 | anker | 5 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/anker.mrs) |
 | Ankr | 2 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ankr.mrs) |
 | Ant Afu | 2 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ant%20Afu.mrs) |
-| Anthropic | 19 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Anthropic.mrs) |
+| Anthropic | 23 | 2026/12/12 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Anthropic.mrs) |
 | ANZ AU | 2 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ANZ%20AU.mrs) |
 | AP News | 2 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AP%20News.mrs) |
 | apifox | 2 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/apifox.mrs) |
@@ -362,7 +362,7 @@
 | Gate IO | 8 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gate%20IO.mrs) |
 | geetest | 2 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/geetest.mrs) |
 | GeForce NOW | 2 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GeForce%20NOW.mrs) |
-| Gemini | 50 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gemini.mrs) |
+| Gemini | 57 | 2026/12/12 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gemini.mrs) |
 | Gemini Exchange | 1 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gemini%20Exchange.mrs) |
 | getui | 7 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/getui.mrs) |
 | Gimy | 4 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gimy.mrs) |
@@ -633,7 +633,7 @@
 | OneKey | 4 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OneKey.mrs) |
 | oneplus | 6 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/oneplus.mrs) |
 | OP GG | 2 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OP%20GG.mrs) |
-| OpenAI | 22 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OpenAI.mrs) |
+| OpenAI | 23 | 2026/12/12 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OpenAI.mrs) |
 | OpenCode | 1 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OpenCode.mrs) |
 | Openrec | 2 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Openrec.mrs) |
 | OpenRouter | 1 | 2026/12/11 | [mrs](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OpenRouter.mrs) |

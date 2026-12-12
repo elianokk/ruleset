@@ -3,6 +3,10 @@
   "rules": [
     {
       "domain": [
+        "anthropic.auth0.com",
+        "anthropic.com.cdn.cloudflare.net",
+        "anthropic.imgix.net",
+        "browser-intake-us5-datadoghq.com",
         "servd-anthropic-website.b-cdn.net"
       ],
       "domain_suffix": [

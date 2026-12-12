@@ -1,8 +1,13 @@
 host,ai.google.dev,proxy
+host,aicode.clients.google.com,proxy
+host,aicode.clients6.google.com,proxy
+host,alkalicore-pa.clients.google.com,proxy
 host,alkalicore-pa.clients6.google.com,proxy
+host,alkalimakersuite-pa.clients.google.com,proxy
 host,alkalimakersuite-pa.clients6.google.com,proxy
 host,antigravity-pa.googleapis.com,proxy
 host,antigravity.googleapis.com,proxy
+host,antigravity.static.usercontent.goog,proxy
 host,appsgenaiserver-pa.clients.google.com,proxy
 host,appsgenaiserver-pa.clients6.google.com,proxy
 host,appsgenaiserver-pa.googleapis.com,proxy
@@ -13,6 +18,7 @@ host,geminiweb-pa.clients.google.com,proxy
 host,geminiweb-pa.clients6.google.com,proxy
 host,notebooklm-pa.googleapis.com,proxy
 host,notebooklm.googleapis.com,proxy
+host,webchannel-alkalimakersuite-pa.clients.google.com,proxy
 host,webchannel-alkalimakersuite-pa.clients6.google.com,proxy
 host-suffix,ai.studio,proxy
 host-suffix,aicode.googleapis.com,proxy
@@ -21,6 +27,7 @@ host-suffix,aisandbox-pa.googleapis.com,proxy
 host-suffix,aistudio.google.com,proxy
 host-suffix,antigravity-unleash.goog,proxy
 host-suffix,antigravity.google,proxy
+host-suffix,antigravity.google.com,proxy
 host-suffix,bard.google.com,proxy
 host-suffix,deepmind.com,proxy
 host-suffix,deepmind.google,proxy

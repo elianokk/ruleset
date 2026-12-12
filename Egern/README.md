@@ -6,7 +6,7 @@
 
 | 规则 | 域名条数 | 说明 | Egern |
 | :---: | :---: | :---: | :---: |
-| AI Intl | 251 | 国际 AI 平台与开发者服务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AI%20Intl.yaml) |
+| AI Intl | 264 | 国际 AI 平台与开发者服务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AI%20Intl.yaml) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Games%20Intl.yaml) |
 | News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/News-Intl.yaml) |
 | Media Intl | 1,130 | 国际影视、音乐、播客与非新闻直播 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Media%20Intl.yaml) |
@@ -93,7 +93,7 @@
 | anker | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/anker.yaml) |
 | Ankr | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ankr.yaml) |
 | Ant Afu | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ant%20Afu.yaml) |
-| Anthropic | 19 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Anthropic.yaml) |
+| Anthropic | 23 | 2026/12/12 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Anthropic.yaml) |
 | ANZ AU | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ANZ%20AU.yaml) |
 | AP News | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AP%20News.yaml) |
 | apifox | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/apifox.yaml) |
@@ -362,7 +362,7 @@
 | Gate IO | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Gate%20IO.yaml) |
 | geetest | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/geetest.yaml) |
 | GeForce NOW | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/GeForce%20NOW.yaml) |
-| Gemini | 50 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Gemini.yaml) |
+| Gemini | 57 | 2026/12/12 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Gemini.yaml) |
 | Gemini Exchange | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Gemini%20Exchange.yaml) |
 | getui | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/getui.yaml) |
 | Gimy | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Gimy.yaml) |
@@ -633,7 +633,7 @@
 | OneKey | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OneKey.yaml) |
 | oneplus | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/oneplus.yaml) |
 | OP GG | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OP%20GG.yaml) |
-| OpenAI | 22 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OpenAI.yaml) |
+| OpenAI | 23 | 2026/12/12 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OpenAI.yaml) |
 | OpenCode | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OpenCode.yaml) |
 | Openrec | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Openrec.yaml) |
 | OpenRouter | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OpenRouter.yaml) |

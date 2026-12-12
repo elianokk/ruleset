@@ -499,7 +499,7 @@
     "zhihu@telemetry",
     "zuoyebang@ads"
   ],
-  "content_mismatch_count": 78,
+  "content_mismatch_count": 80,
   "content_mismatches": [
     {
       "kind": "service",
@@ -520,9 +520,9 @@
     {
       "kind": "service",
       "name": "alphabet",
-      "v2fly_rules": 1136,
+      "v2fly_rules": 1143,
       "metacube_rules": 1089,
-      "missing_in_metacube": 47,
+      "missing_in_metacube": 54,
       "only_in_metacube": 0,
       "missing_preview": [
         [
@@ -551,11 +551,11 @@
         ],
         [
           "domain",
-          "bard.google.com"
+          "antigravity.google.com"
         ],
         [
           "domain",
-          "blogger.googleusercontent.com"
+          "bard.google.com"
         ]
       ],
       "metacube_only_preview": [],
@@ -872,9 +872,9 @@
     {
       "kind": "service",
       "name": "google",
-      "v2fly_rules": 1126,
+      "v2fly_rules": 1133,
       "metacube_rules": 1079,
-      "missing_in_metacube": 47,
+      "missing_in_metacube": 54,
       "only_in_metacube": 0,
       "missing_preview": [
         [
@@ -903,11 +903,91 @@
         ],
         [
           "domain",
-          "bard.google.com"
+          "antigravity.google.com"
         ],
         [
           "domain",
-          "blogger.googleusercontent.com"
+          "bard.google.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "google-deepmind",
+      "v2fly_rules": 57,
+      "metacube_rules": 50,
+      "missing_in_metacube": 7,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "antigravity.google.com"
+        ],
+        [
+          "full",
+          "aicode.clients.google.com"
+        ],
+        [
+          "full",
+          "aicode.clients6.google.com"
+        ],
+        [
+          "full",
+          "alkalicore-pa.clients.google.com"
+        ],
+        [
+          "full",
+          "alkalimakersuite-pa.clients.google.com"
+        ],
+        [
+          "full",
+          "antigravity.static.usercontent.goog"
+        ],
+        [
+          "full",
+          "webchannel-alkalimakersuite-pa.clients.google.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "google-gemini",
+      "v2fly_rules": 57,
+      "metacube_rules": 50,
+      "missing_in_metacube": 7,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "antigravity.google.com"
+        ],
+        [
+          "full",
+          "aicode.clients.google.com"
+        ],
+        [
+          "full",
+          "aicode.clients6.google.com"
+        ],
+        [
+          "full",
+          "alkalicore-pa.clients.google.com"
+        ],
+        [
+          "full",
+          "alkalimakersuite-pa.clients.google.com"
+        ],
+        [
+          "full",
+          "antigravity.static.usercontent.goog"
+        ],
+        [
+          "full",
+          "webchannel-alkalimakersuite-pa.clients.google.com"
         ]
       ],
       "metacube_only_preview": [],
@@ -1678,14 +1758,42 @@
     {
       "kind": "category",
       "name": "category-ai-!cn",
-      "v2fly_rules": 230,
+      "v2fly_rules": 238,
       "metacube_rules": 229,
-      "missing_in_metacube": 1,
+      "missing_in_metacube": 9,
       "only_in_metacube": 0,
       "missing_preview": [
         [
-          "regexp",
-          "^chatgpt-async-webps-prod-\\s+-\\d+\\.webpubsub\\.azure\\.com$"
+          "domain",
+          "antigravity.google.com"
+        ],
+        [
+          "domain",
+          "qwen.com"
+        ],
+        [
+          "full",
+          "aicode.clients.google.com"
+        ],
+        [
+          "full",
+          "aicode.clients6.google.com"
+        ],
+        [
+          "full",
+          "alkalicore-pa.clients.google.com"
+        ],
+        [
+          "full",
+          "alkalimakersuite-pa.clients.google.com"
+        ],
+        [
+          "full",
+          "antigravity.static.usercontent.goog"
+        ],
+        [
+          "full",
+          "webchannel-alkalimakersuite-pa.clients.google.com"
         ]
       ],
       "metacube_only_preview": [],
@@ -1694,14 +1802,42 @@
     {
       "kind": "category",
       "name": "category-ai-chat-!cn",
-      "v2fly_rules": 230,
+      "v2fly_rules": 238,
       "metacube_rules": 229,
-      "missing_in_metacube": 1,
+      "missing_in_metacube": 9,
       "only_in_metacube": 0,
       "missing_preview": [
         [
-          "regexp",
-          "^chatgpt-async-webps-prod-\\s+-\\d+\\.webpubsub\\.azure\\.com$"
+          "domain",
+          "antigravity.google.com"
+        ],
+        [
+          "domain",
+          "qwen.com"
+        ],
+        [
+          "full",
+          "aicode.clients.google.com"
+        ],
+        [
+          "full",
+          "aicode.clients6.google.com"
+        ],
+        [
+          "full",
+          "alkalicore-pa.clients.google.com"
+        ],
+        [
+          "full",
+          "alkalimakersuite-pa.clients.google.com"
+        ],
+        [
+          "full",
+          "antigravity.static.usercontent.goog"
+        ],
+        [
+          "full",
+          "webchannel-alkalimakersuite-pa.clients.google.com"
         ]
       ],
       "metacube_only_preview": [],
@@ -1754,9 +1890,9 @@
     {
       "kind": "category",
       "name": "category-companies",
-      "v2fly_rules": 8686,
+      "v2fly_rules": 8693,
       "metacube_rules": 8562,
-      "missing_in_metacube": 127,
+      "missing_in_metacube": 134,
       "only_in_metacube": 3,
       "missing_preview": [
         [
@@ -1827,11 +1963,15 @@
     {
       "kind": "category",
       "name": "category-dev",
-      "v2fly_rules": 705,
+      "v2fly_rules": 709,
       "metacube_rules": 701,
-      "missing_in_metacube": 5,
+      "missing_in_metacube": 9,
       "only_in_metacube": 1,
       "missing_preview": [
+        [
+          "domain",
+          "fsdn.com"
+        ],
         [
           "domain",
           "grazie.aws.intellij.net"
@@ -1849,8 +1989,16 @@
           "registry.k8s.io"
         ],
         [
-          "regexp",
-          ".+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$"
+          "domain",
+          "sf.net"
+        ],
+        [
+          "domain",
+          "sourceforge.com"
+        ],
+        [
+          "domain",
+          "sourceforge.net"
         ]
       ],
       "metacube_only_preview": [

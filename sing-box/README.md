@@ -6,7 +6,7 @@
 
 | 规则 | 域名条数 | 说明 | sing-box |
 | :---: | :---: | :---: | :---: |
-| AI Intl | 251 | 国际 AI 平台与开发者服务 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.json) |
+| AI Intl | 264 | 国际 AI 平台与开发者服务 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.json) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.json) |
 | News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.json) |
 | Media Intl | 1,130 | 国际影视、音乐、播客与非新闻直播 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.json) |
@@ -93,7 +93,7 @@
 | anker | 5 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/anker.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/anker.json) |
 | Ankr | 2 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ankr.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ankr.json) |
 | Ant Afu | 2 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ant%20Afu.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ant%20Afu.json) |
-| Anthropic | 19 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Anthropic.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Anthropic.json) |
+| Anthropic | 23 | 2026/12/12 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Anthropic.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Anthropic.json) |
 | ANZ AU | 2 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ANZ%20AU.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ANZ%20AU.json) |
 | AP News | 2 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AP%20News.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AP%20News.json) |
 | apifox | 2 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/apifox.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/apifox.json) |
@@ -362,7 +362,7 @@
 | Gate IO | 8 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gate%20IO.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gate%20IO.json) |
 | geetest | 2 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/geetest.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/geetest.json) |
 | GeForce NOW | 2 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GeForce%20NOW.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GeForce%20NOW.json) |
-| Gemini | 50 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gemini.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gemini.json) |
+| Gemini | 57 | 2026/12/12 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gemini.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gemini.json) |
 | Gemini Exchange | 1 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gemini%20Exchange.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gemini%20Exchange.json) |
 | getui | 7 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/getui.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/getui.json) |
 | Gimy | 4 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gimy.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gimy.json) |
@@ -633,7 +633,7 @@
 | OneKey | 4 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OneKey.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OneKey.json) |
 | oneplus | 6 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/oneplus.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/oneplus.json) |
 | OP GG | 2 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OP%20GG.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OP%20GG.json) |
-| OpenAI | 22 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenAI.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenAI.json) |
+| OpenAI | 23 | 2026/12/12 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenAI.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenAI.json) |
 | OpenCode | 1 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenCode.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenCode.json) |
 | Openrec | 2 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Openrec.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Openrec.json) |
 | OpenRouter | 1 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenRouter.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenRouter.json) |

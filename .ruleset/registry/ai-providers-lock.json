@@ -1,0 +1,10 @@
+{
+  "repository": "zfdang/clash-ruleset-ai-providers",
+  "branch": "main",
+  "commit": "9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3",
+  "archive_sha256": "8da46423edfe69f1a322a02fcbd146410bb4d4da3226b46f428075c0b8883e04",
+  "role": "discovery-and-difference-audit",
+  "lineage_group": "zfdang_ai_providers_editorial",
+  "traceable": true,
+  "independent_confirmation": false
+}

@@ -3,6 +3,7 @@ import json, re, collections, shutil
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from resolver import Source
+from classification_guard import find_unexplained_shrink, read_canonical_snapshot
 import service_map as sm
 from additions import EXTRA, GAME_TAGS, NATIVE_NAMES, MERGE_NATIVE, FOREIGN_CN, DOMESTIC_INLINE_PLATFORMS, DOMESTIC_AI, GLOBAL_AI_ROOTS, regional_name
 
@@ -63,6 +64,7 @@ def egern_text(exact, suffix):
 out = REPO / '.ruleset'
 out.mkdir(parents=True, exist_ok=True)
 canon = out / 'canonical'; canon.mkdir(exist_ok=True)
+previous_canonical = read_canonical_snapshot(canon)
 
 # Fine service facts from the user's 407 requested candidates.
 requested_status = []
@@ -103,6 +105,26 @@ for tag, name in GAME_TAGS.items():
     ids = select([tag], [], 'intl'); vals, unsupported = facts(ids)
     services[('Games Intl', name)].extend(vals)
     added_status.append({'category':'Games Intl','requested_name':name,'output_name':name,'status':'generated' if vals else ('unsupported-only' if unsupported else 'no source/seed'),'upstream_records':len(ids),'portable_rules':len(vals),'unsupported_records':len(unsupported),'unsupported_preview':unsupported[:20]})
+
+# Explicitly approved supplementary facts are merged as additive records only.
+# They never replace or subtract V2Fly facts, and their source/commit remains auditable.
+external_approved_path = REPO / '.ruleset' / 'registry' / 'external-approved.json'
+external_approved = json.loads(external_approved_path.read_text('utf-8')) if external_approved_path.exists() else []
+external_status = []
+for item in external_approved:
+    if item.get('kind') not in {'exact', 'suffix'} or not item.get('value'):
+        raise RuntimeError(f'invalid external-approved record: {item!r}')
+    value = item['value'].lower().rstrip('.')
+    evidence = {
+        'source': 'external-approved',
+        'repository': item.get('repository'),
+        'commit': item.get('commit'),
+        'source_file': item.get('source_file'),
+        'url': item.get('evidence_url'),
+        'decision': item.get('decision'),
+    }
+    services[(item['category'], item['name'])].append((item['kind'], value, evidence))
+    external_status.append({**item, 'normalized_value': value, 'status': 'merged-additively'})
 
 # Expand every supported upstream category into auditable service details and aggregates.
 # Source categories signal membership, not independent proof of ownership.
@@ -395,6 +417,7 @@ all_facts = regional_facts
 
 # Accountable manifest: fine services, aggregates, domestic fine services.
 manifest=[]
+current_canonical = {}
 category_by_name=collections.defaultdict(set)
 for (cat,name) in services: category_by_name[name].add(cat)
 for cat in ['AI Intl','Games Intl','News Intl','Media Intl','Social Intl','Payments Intl','Crypto','Banks']: category_by_name[cat].add(cat)
@@ -407,9 +430,27 @@ regional_categories = collections.defaultdict(set)
 for name, cats in category_by_name.items():
     regional_categories[regional_name(name)].update(cats)
 category_by_name = regional_categories
+pending_canonical = {}
 for name, vals in sorted(all_facts.items()):
-    exact,suffix=compact(vals); p=canon/(safe(name)+'.canonical.txt'); p.write_text(line_text(exact,suffix),encoding='utf-8')
+    exact,suffix=compact(vals); p=canon/(safe(name)+'.canonical.txt')
+    pending_canonical[p.name] = line_text(exact, suffix).encode('utf-8')
+    current_canonical[p.name] = {('exact', value) for value in exact} | {('suffix', value) for value in suffix}
     manifest.append({'name':name,'categories':sorted(category_by_name[name]),'exact':len(exact),'suffix':len(suffix),'domain_rules':len(exact)+len(suffix),'path':p.relative_to(out).as_posix() if p else None,'status':'generated' if exact or suffix else 'empty-no-facts'})
+
+# Never publish a silent shrink.  A source deletion or an overly broad classifier
+# change must be explicitly reviewed before a named ruleset can lose facts.
+shrink_report = find_unexplained_shrink(previous_canonical, current_canonical)
+(out / 'classification-shrink-report.json').write_text(
+    json.dumps({'status': 'blocked' if shrink_report else 'passed',
+                'removed_files': len(shrink_report),
+                'removed_facts': sum(item['removed_count'] for item in shrink_report),
+                'items': shrink_report}, ensure_ascii=False, indent=2) + '\n',
+    encoding='utf-8',
+)
+if shrink_report:
+    raise RuntimeError('classification would remove existing canonical facts; see .ruleset/classification-shrink-report.json')
+for filename, content in pending_canonical.items():
+    (canon / filename).write_bytes(content)
 
 
 folded_names={}
@@ -537,6 +578,7 @@ empty_status_legend = {
     'requested_status':requested_status+added_status,
     'category_sources':{cat:{'source_files':names,'source_records':len(CATEGORY_RULES[cat]),'inline_rules':len(CATEGORY_INLINE.get(cat,[])),'named_service_files':len({s.rules[rid].source for rid in CATEGORY_RULES[cat] if not s.rules[rid].source.startswith(('category-','geolocation-'))})} for cat,names in CATEGORY_SOURCES.items()},
     'manual_category_members':{cat:sorted(tags) for cat,tags in CATEGORY_MANUAL_MEMBERS.items()},
+    'external_approved': external_status,
     'source_disposition_count':len(source_dispositions),
     'category_member_build_failures':[x for x in added_status if x.get('discovery') == 'source-category member' and x.get('status') != 'generated'],
     'source_lineage':'v2fly_family','source_evidence':'pinned-commit-and-line',

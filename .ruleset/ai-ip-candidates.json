@@ -1,0 +1,372 @@
+{
+  "repository": "zfdang/clash-ruleset-ai-providers",
+  "commit": "9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3",
+  "role": "audit-only",
+  "note": "IP-CIDR, IP-CIDR6 and IP-ASN are retained for review and are not merged into domain rules.",
+  "rules": [
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 33,
+      "raw": "IP-CIDR,102.37.57.54/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "102.37.57.54/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 34,
+      "raw": "IP-CIDR,13.71.25.29/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "13.71.25.29/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 35,
+      "raw": "IP-CIDR,135.220.40.201/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "135.220.40.201/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 36,
+      "raw": "IP-CIDR,172.203.39.49/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "172.203.39.49/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 37,
+      "raw": "IP-CIDR,172.207.173.200/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "172.207.173.200/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 38,
+      "raw": "IP-CIDR,172.214.226.198/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "172.214.226.198/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 39,
+      "raw": "IP-CIDR,191.233.251.27/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "191.233.251.27/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 40,
+      "raw": "IP-CIDR,20.162.96.163/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "20.162.96.163/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 41,
+      "raw": "IP-CIDR,20.168.48.117/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "20.168.48.117/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 42,
+      "raw": "IP-CIDR,20.184.36.134/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "20.184.36.134/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 43,
+      "raw": "IP-CIDR,20.203.144.245/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "20.203.144.245/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 44,
+      "raw": "IP-CIDR,20.74.221.21/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "20.74.221.21/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 45,
+      "raw": "IP-CIDR,4.151.200.38/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "4.151.200.38/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 46,
+      "raw": "IP-CIDR,4.155.146.196/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "4.155.146.196/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 47,
+      "raw": "IP-CIDR,4.197.172.116/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "4.197.172.116/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 48,
+      "raw": "IP-CIDR,4.217.235.100/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "4.217.235.100/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 49,
+      "raw": "IP-CIDR,4.245.198.13/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "4.245.198.13/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 50,
+      "raw": "IP-CIDR,40.118.236.137/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "40.118.236.137/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 51,
+      "raw": "IP-CIDR,51.4.112.173/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "51.4.112.173/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 52,
+      "raw": "IP-CIDR,52.143.181.161/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "52.143.181.161/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 53,
+      "raw": "IP-CIDR,68.155.152.41/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "68.155.152.41/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 54,
+      "raw": "IP-CIDR,72.146.20.246/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "72.146.20.246/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "OpenAI",
+      "output_name": "OpenAI",
+      "payload_index": 55,
+      "raw": "IP-CIDR,74.248.148.7/32,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "74.248.148.7/32",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "Anthropic",
+      "output_name": "Anthropic",
+      "payload_index": 26,
+      "raw": "IP-CIDR,153.61.208.0/20,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "153.61.208.0/20",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "Anthropic",
+      "output_name": "Anthropic",
+      "payload_index": 27,
+      "raw": "IP-CIDR,153.61.224.0/22,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "153.61.224.0/22",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "Anthropic",
+      "output_name": "Anthropic",
+      "payload_index": 28,
+      "raw": "IP-CIDR,160.79.104.0/21,no-resolve",
+      "kind": "IP-CIDR",
+      "value": "160.79.104.0/21",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "Anthropic",
+      "output_name": "Anthropic",
+      "payload_index": 29,
+      "raw": "IP-CIDR6,2607:6bc0::/48,no-resolve",
+      "kind": "IP-CIDR6",
+      "value": "2607:6bc0::/48",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    },
+    {
+      "provider": "Anthropic",
+      "output_name": "Anthropic",
+      "payload_index": 30,
+      "raw": "IP-ASN,399358,no-resolve",
+      "kind": "IP-ASN",
+      "value": "399358",
+      "options": [
+        "no-resolve"
+      ],
+      "supported": true,
+      "status": "candidate-only; IP is not merged into domain canonical files"
+    }
+  ]
+}

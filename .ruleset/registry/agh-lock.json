@@ -1,0 +1,10 @@
+{
+  "repository": "DMaiGit/agh-rules-cn",
+  "branch": "main",
+  "commit": "01f6aae8be822cb2477370ce0503d088b742196a",
+  "archive_sha256": "b7fd5c89db0d5a2e3da7f08c428881e4cf749f5599200857dc87006c7b11f39f",
+  "role": "discovery-and-difference-audit",
+  "lineage_group": "agh_rules_cn_editorial",
+  "traceable": true,
+  "independent_confirmation": false
+}

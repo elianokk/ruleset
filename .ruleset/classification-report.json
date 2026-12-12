@@ -1,5 +1,5 @@
 {
-  "raw_records": 41522,
+  "raw_records": 41530,
   "parse_errors": [],
   "category_files_scanned": [
     "category-acg",
@@ -2801,8 +2801,8 @@
       "requested_name": "Google AI",
       "output_name": "Gemini",
       "status": "generated",
-      "upstream_records": 50,
-      "portable_rules": 50,
+      "upstream_records": 57,
+      "portable_rules": 57,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -10012,8 +10012,8 @@
       "source_files": [
         "category-ai-!cn"
       ],
-      "source_records": 230,
-      "inline_rules": 61,
+      "source_records": 238,
+      "inline_rules": 62,
       "named_service_files": 23
     },
     "Games Intl": {
@@ -10074,6 +10074,86 @@
       "bahamut"
     ]
   },
+  "external_approved": [
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "exact",
+      "value": "openai-api.arkoselabs.com",
+      "repository": "zfdang/clash-ruleset-ai-providers",
+      "commit": "9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3",
+      "source_file": "OpenAI.yaml",
+      "evidence_url": "https://github.com/zfdang/clash-ruleset-ai-providers/blob/9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3/OpenAI.yaml",
+      "decision": "provider-specific Arkose endpoint; accepted as a precise domain rule",
+      "normalized_value": "openai-api.arkoselabs.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "exact",
+      "value": "anthropic.auth0.com",
+      "repository": "zfdang/clash-ruleset-ai-providers",
+      "commit": "9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3",
+      "source_file": "Anthropic.yaml",
+      "evidence_url": "https://github.com/zfdang/clash-ruleset-ai-providers/blob/9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3/Anthropic.yaml",
+      "decision": "provider-specific Auth0 tenant; accepted as a precise domain rule",
+      "normalized_value": "anthropic.auth0.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "exact",
+      "value": "anthropic.com.cdn.cloudflare.net",
+      "repository": "zfdang/clash-ruleset-ai-providers",
+      "commit": "9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3",
+      "source_file": "Anthropic.yaml",
+      "evidence_url": "https://github.com/zfdang/clash-ruleset-ai-providers/blob/9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3/Anthropic.yaml",
+      "decision": "provider-specific CDN hostname; accepted as a precise domain rule",
+      "normalized_value": "anthropic.com.cdn.cloudflare.net",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "exact",
+      "value": "anthropic.imgix.net",
+      "repository": "zfdang/clash-ruleset-ai-providers",
+      "commit": "9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3",
+      "source_file": "Anthropic.yaml",
+      "evidence_url": "https://github.com/zfdang/clash-ruleset-ai-providers/blob/9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3/Anthropic.yaml",
+      "decision": "provider-specific Imgix hostname; accepted as a precise domain rule",
+      "normalized_value": "anthropic.imgix.net",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "exact",
+      "value": "browser-intake-us5-datadoghq.com",
+      "repository": "zfdang/clash-ruleset-ai-providers",
+      "commit": "9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3",
+      "source_file": "Anthropic.yaml",
+      "evidence_url": "https://github.com/zfdang/clash-ruleset-ai-providers/blob/9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3/Anthropic.yaml",
+      "decision": "Claude Code error-reporting endpoint; accepted as a precise domain rule",
+      "normalized_value": "browser-intake-us5-datadoghq.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "antigravity.google.com",
+      "repository": "zfdang/clash-ruleset-ai-providers",
+      "commit": "9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3",
+      "source_file": "Antigravity.yaml",
+      "evidence_url": "https://github.com/zfdang/clash-ruleset-ai-providers/blob/9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3/Antigravity.yaml",
+      "decision": "Antigravity product host; accepted as a precise domain rule",
+      "normalized_value": "antigravity.google.com",
+      "status": "merged-additively"
+    }
+  ],
   "source_disposition_count": 1561,
   "category_member_build_failures": [],
   "source_lineage": "v2fly_family",

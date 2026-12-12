@@ -2,6 +2,7 @@ from __future__ import annotations
 import hashlib, io, json, os, subprocess, sys, tarfile, urllib.request, urllib.error
 from pathlib import Path
 from build import ROOT, STATE, CACHE, write_if_changed, parse_source_text, ancestors
+from external_sources import sync_agh, sync_ai
 
 
 def fetch(url, limit=25_000_000):
@@ -195,10 +196,36 @@ def main():
     from resolver import Source
     source=Source(cache/'data')
     metacube_record=sync_metacube(source)
+    source_lock_path = STATE / 'source-lock.json'
+    previous_source_lock = json.loads(source_lock_path.read_text('utf-8')) if source_lock_path.exists() else {}
+    supplementary_locks = dict(previous_source_lock.get('supplementary_sources', {}))
+    for key, fn, report_name in (
+        ('agh', sync_agh, 'agh-diff.json'),
+        ('ai_providers', sync_ai, 'ai-providers-diff.json'),
+    ):
+        try:
+            supplementary_report, supplementary_lock = fn(fetch)
+            report[key] = supplementary_report
+            supplementary_locks[key] = supplementary_lock
+        except Exception as exc:
+            cached_path = STATE / report_name
+            cached = json.loads(cached_path.read_text('utf-8')) if cached_path.exists() else {}
+            report[key] = {
+                'mode': 'unavailable',
+                'error': str(exc),
+                'role': 'supplementary audit only; existing rules are retained',
+                'cached_commit': cached.get('commit'),
+            }
+            if key in supplementary_locks:
+                report[key]['retained_lock'] = supplementary_locks[key]
     inputs = hashlib.sha256()
     inputs.update(old['commit'].encode())
     fingerprint_paths=list((ROOT/'tools').glob('*.py')) + list((STATE/'registry').glob('*.json'))
-    fingerprint_paths.extend(p for p in [STATE/'metacube-diff.json', STATE/'metacube-candidates.jsonl'] if p.is_file())
+    fingerprint_paths.extend(p for p in [
+        STATE/'metacube-diff.json', STATE/'metacube-candidates.jsonl',
+        STATE/'agh-diff.json', STATE/'ai-providers-diff.json', STATE/'ai-ip-candidates.json',
+        STATE/'registry'/'external-approved.json',
+    ] if p.is_file())
     for path in sorted(fingerprint_paths):
         if path.name in {'known-tags.json','sukka-lock.json'}: continue
         inputs.update(path.name.encode()); inputs.update(path.read_bytes())
@@ -255,7 +282,8 @@ def main():
     report['new_service_candidates']=len(candidates)
     write_if_changed(STATE/'sync-report.json',(json.dumps(report,ensure_ascii=False,indent=2)+'\n').encode())
     # Keep first-build review history separate from the current pinned upstream.
-    lock={'primary':old,'discovery_sources':report,'excluded':['blackmatrix7/ios_rule_script']}
+    lock={'primary':old,'discovery_sources':report,'supplementary_sources':supplementary_locks,
+          'excluded':['blackmatrix7/ios_rule_script']}
     write_if_changed(STATE/'source-lock.json',(json.dumps(lock,ensure_ascii=False,indent=2)+'\n').encode())
     print(json.dumps({'source_sync':report['v2fly'],'new_candidates':len(candidates)},ensure_ascii=False))
 

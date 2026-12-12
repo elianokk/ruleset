@@ -39,7 +39,7 @@
 
 - **谨慎判定失效**：先检查 DNS 解析器健康，再要求两个独立解析器共同返回 NXDOMAIN。超时、SERVFAIL、HTTP 403/404 或 ping 不通均不直接判死；DNS 存活也不等于已证明中国大陆网络可直连。
 
-- **新平台与变化发现**：完整展开 V2Fly 相关分类，自动为新增平台生成细则；MetaCubeX 分类差异、SukkaW 提交变化和国内 DNS 覆盖差集进入候选与冲突审计。同源转抄不重复计算为独立证据；所有上游文件在 source-dispositions 清单中都有去向。
+- **新平台与变化发现**：完整展开 V2Fly 相关分类，自动为新增平台生成细则；MetaCubeX 分类差异、SukkaW 提交变化、agh-rules-cn 的广告与遥测变化、AI provider 集合差异和国内 DNS 覆盖差集进入候选与冲突审计。同源转抄不重复计算为独立证据；所有上游文件在 source-dispositions 清单中都有去向。
 
 - **增量构建与去重**：记录来源版本及编译输入摘要，复用未变化的 MRS / SRS；PCDN、Ads、Telemetry 的域名从分流集合中去重，避免同时出现在拦截与放行规则中。
 
@@ -109,6 +109,8 @@
 
 [Country.mmdb](https://raw.githubusercontent.com/elianokk/ruleset/main/Geo/Country.mmdb) · [ASN.mmdb](https://raw.githubusercontent.com/elianokk/ruleset/main/Geo/ASN.mmdb) · [GeoIP.dat](https://raw.githubusercontent.com/elianokk/ruleset/main/Geo/GeoIP.dat) · [GeoSite.dat](https://raw.githubusercontent.com/elianokk/ruleset/main/Geo/GeoSite.dat)
 
+[IP 数据来源、规则边界与构建方法](docs/IP-SOURCES.md)
+
 ## 🎨 图标
 
 图标均为1024px × 1024px的高清图标，订阅链接为：
@@ -127,6 +129,8 @@
 | [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | GeoSite 分类与平台细则交叉验证、新类别和平台候选发现 | 与 V2Fly 存在聚合血缘；差异先进入候选，不重复作为独立归属证据 |
 | [fastoo](https://www.nodeseek.com/space/6028) | 交叉验证补全 | 纯域名，无品牌或属性标签 |
 | [SukkaW/Surge](https://github.com/SukkaW/Surge) | 提交与变更文件的发现、冲突信号 | 读取提交与变更文件记录 |
+| [DMaiGit/agh-rules-cn](https://github.com/DMaiGit/agh-rules-cn) | Ads / Telemetry 变化发现与业务放行审计 | `rules.txt`、`watchlist.txt`、`user_rules.yaml`、`business_allow.yaml`；仅作候选与审计，不直接覆盖正式分流 |
+| [zfdang/clash-ruleset-ai-providers](https://github.com/zfdang/clash-ruleset-ai-providers) | AI 平台域名差异与 IP 候选发现 | OpenAI、Anthropic、Antigravity；明确的厂商专属域名可增量纳入，IP 单独留在候选审计 |
 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 国内 DNS 加速覆盖差集提示 | `accelerated-domains.china.conf` |
 | [DB-IP Lite](https://db-ip.com/db/download/ip-to-country-lite) | Country / ASN MMDB | 国家和 ASN 字段 |
 | [V2Fly GeoIP](https://github.com/v2fly/geoip) | 官方 GeoIP.dat 原包 | 国家、地区与上游集合 |

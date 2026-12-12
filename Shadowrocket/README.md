@@ -6,7 +6,7 @@
 
 | 规则 | 域名条数 | 说明 | Shadowrocket |
 | :---: | :---: | :---: | :---: |
-| AI Intl | 251 | 国际 AI 平台与开发者服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/AI%20Intl.list) |
+| AI Intl | 264 | 国际 AI 平台与开发者服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/AI%20Intl.list) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Games%20Intl.list) |
 | News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/News-Intl.list) |
 | Media Intl | 1,130 | 国际影视、音乐、播客与非新闻直播 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Media%20Intl.list) |
@@ -93,7 +93,7 @@
 | anker | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/anker.list) |
 | Ankr | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ankr.list) |
 | Ant Afu | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ant%20Afu.list) |
-| Anthropic | 19 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Anthropic.list) |
+| Anthropic | 23 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Anthropic.list) |
 | ANZ AU | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/ANZ%20AU.list) |
 | AP News | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/AP%20News.list) |
 | apifox | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/apifox.list) |
@@ -362,7 +362,7 @@
 | Gate IO | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Gate%20IO.list) |
 | geetest | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/geetest.list) |
 | GeForce NOW | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/GeForce%20NOW.list) |
-| Gemini | 50 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Gemini.list) |
+| Gemini | 57 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Gemini.list) |
 | Gemini Exchange | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Gemini%20Exchange.list) |
 | getui | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/getui.list) |
 | Gimy | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Gimy.list) |
@@ -633,7 +633,7 @@
 | OneKey | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/OneKey.list) |
 | oneplus | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/oneplus.list) |
 | OP GG | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/OP%20GG.list) |
-| OpenAI | 22 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/OpenAI.list) |
+| OpenAI | 23 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/OpenAI.list) |
 | OpenCode | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/OpenCode.list) |
 | Openrec | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Openrec.list) |
 | OpenRouter | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/OpenRouter.list) |

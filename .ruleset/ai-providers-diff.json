@@ -1,0 +1,113 @@
+{
+  "mode": "cached",
+  "changed": false,
+  "repository": "zfdang/clash-ruleset-ai-providers",
+  "branch": "main",
+  "commit": "9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3",
+  "archive_sha256": "8da46423edfe69f1a322a02fcbd146410bb4d4da3226b46f428075c0b8883e04",
+  "role": "discovery-and-difference-audit",
+  "lineage_group": "zfdang_ai_providers_editorial",
+  "traceable": true,
+  "independent_confirmation": false,
+  "providers": {
+    "OpenAI": {
+      "output_name": "OpenAI",
+      "upstream_records": 55,
+      "domain_records": 31,
+      "ip_records": 23,
+      "other_records": 1,
+      "other_rules": [
+        {
+          "payload_index": 32,
+          "raw": "DOMAIN-KEYWORD,chatgpt-async-webps-prod",
+          "kind": "DOMAIN-KEYWORD",
+          "value": "chatgpt-async-webps-prod",
+          "options": [],
+          "supported": true
+        }
+      ],
+      "missing_domain_records": 3,
+      "approved_domain_records": 0,
+      "candidate_domain_records": 3,
+      "missing_domains": [
+        {
+          "payload_index": 4,
+          "raw": "DOMAIN,client-api.arkoselabs.com",
+          "kind": "DOMAIN",
+          "value": "client-api.arkoselabs.com",
+          "options": [],
+          "supported": true,
+          "status": "candidate",
+          "output_name": "OpenAI"
+        },
+        {
+          "payload_index": 18,
+          "raw": "DOMAIN,rum.browser-intake-datadoghq.com",
+          "kind": "DOMAIN",
+          "value": "rum.browser-intake-datadoghq.com",
+          "options": [],
+          "supported": true,
+          "status": "candidate",
+          "output_name": "OpenAI"
+        },
+        {
+          "payload_index": 19,
+          "raw": "DOMAIN,static.cloudflareinsights.com",
+          "kind": "DOMAIN",
+          "value": "static.cloudflareinsights.com",
+          "options": [],
+          "supported": true,
+          "status": "candidate",
+          "output_name": "OpenAI"
+        }
+      ]
+    },
+    "Anthropic": {
+      "output_name": "Anthropic",
+      "upstream_records": 30,
+      "domain_records": 25,
+      "ip_records": 5,
+      "other_records": 0,
+      "other_rules": [],
+      "missing_domain_records": 0,
+      "approved_domain_records": 0,
+      "candidate_domain_records": 0,
+      "missing_domains": []
+    },
+    "Antigravity": {
+      "output_name": "Gemini",
+      "upstream_records": 41,
+      "domain_records": 41,
+      "ip_records": 0,
+      "other_records": 0,
+      "other_rules": [],
+      "missing_domain_records": 2,
+      "approved_domain_records": 0,
+      "candidate_domain_records": 2,
+      "missing_domains": [
+        {
+          "payload_index": 4,
+          "raw": "DOMAIN,aiplatform.googleapis.com",
+          "kind": "DOMAIN",
+          "value": "aiplatform.googleapis.com",
+          "options": [],
+          "supported": true,
+          "status": "candidate",
+          "output_name": "Gemini"
+        },
+        {
+          "payload_index": 26,
+          "raw": "DOMAIN,oauth2.googleapis.com",
+          "kind": "DOMAIN",
+          "value": "oauth2.googleapis.com",
+          "options": [],
+          "supported": true,
+          "status": "candidate",
+          "output_name": "Gemini"
+        }
+      ]
+    }
+  },
+  "ip_candidate_count": 28,
+  "ip_candidate_file": ".ruleset/ai-ip-candidates.json"
+}

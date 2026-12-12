@@ -224,9 +224,9 @@
     "categories": [
       "AI Intl"
     ],
-    "exact": 69,
-    "suffix": 192,
-    "domain_rules": 261,
+    "exact": 80,
+    "suffix": 194,
+    "domain_rules": 274,
     "path": "canonical/AI Intl.canonical.txt",
     "status": "generated"
   },
@@ -598,9 +598,9 @@
     "categories": [
       "AI Intl"
     ],
-    "exact": 3,
+    "exact": 7,
     "suffix": 18,
-    "domain_rules": 21,
+    "domain_rules": 25,
     "path": "canonical/Anthropic.canonical.txt",
     "status": "generated"
   },
@@ -3099,9 +3099,9 @@
     "categories": [
       "AI Intl"
     ],
-    "exact": 16,
-    "suffix": 34,
-    "domain_rules": 50,
+    "exact": 22,
+    "suffix": 35,
+    "domain_rules": 57,
     "path": "canonical/Gemini.canonical.txt",
     "status": "generated"
   },
@@ -5366,9 +5366,9 @@
     "categories": [
       "AI Intl"
     ],
-    "exact": 12,
+    "exact": 13,
     "suffix": 16,
-    "domain_rules": 28,
+    "domain_rules": 29,
     "path": "canonical/OpenAI.canonical.txt",
     "status": "generated"
   },

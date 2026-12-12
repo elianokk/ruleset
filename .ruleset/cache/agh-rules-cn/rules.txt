@@ -1,0 +1,155 @@
+! ============================================================
+! 自有 AGH 规则集 — 面向中文网络环境的业务感知过滤
+! 生成日期: 2026-11-24
+! 生成器: gen-own-ruleset.py (规则真源, 请勿直接手改本文件)
+! 语法: AdGuard Home Adblock 语法 (与浏览器扩展兼容)
+!
+! 与社区列表的根本差异:
+!   1) 意图分层 —— 社区是扁平"拉黑集合", 无法表达"同主域下广告子域要拦、
+!      功能子域要放行"; 本列表显式分为业务放行层与追踪拦截层。
+!   2) 强制语义 —— 拦截层用 ||x^$important, 压过社区列表里的 @@ 放行。
+!      实测: api.taboola.com 从 151.101.65.44 → 0.0.0.0。
+!   3) 精确粒度 —— 放行精确到主机名, 不做整域放行; 拦截用 || 覆盖子域树。
+!   4) 可审计   —— 每条规则带分类注释, 生成脚本即真源。
+! ============================================================
+
+! NOTE: 业务必需放行规则在 user_rules.yaml。
+!       实测确认 $important 放行在外部列表文件中不生效, 仅 user_rules 有效。
+
+! ###########################################################
+! ## 纯追踪 / 垃圾广告拦截 (FORCE-BLOCK)
+! ## ||x^$important —— 强制拦截, 可压过社区列表的 @@ 放行
+! ###########################################################
+
+! --- Meta 追踪端点（pixel / star / edge 家族，广告与登录追踪） ---
+||pixel.facebook.com^$important
+||pixel.facebook.net^$important
+||edge-f.facebook.com^$important
+||star.c10r.facebook.com^$important
+||star-mini.c10r.facebook.com^$important
+||star.fallback.c10r.facebook.com^$important
+||star-mini.fallback.c10r.facebook.com^$important
+||star.fallback.c10r.instagram.com^$important
+||star-mini-nohsts.c10r.facebook.com^$important
+||star-nohsts.c10r.facebook.com^$important
+||analytics.facebook.com^$important
+||ads.facebook.com^$important
+
+! --- 字节系日志上报 / 归因（log / rtlog / mon 全系列） ---
+||log.amemv.com^$important
+||log0-misc-hl.amemv.com^$important
+||log0-misc-lf.amemv.com^$important
+||log0-misc-lq.amemv.com^$important
+||log3-misc-hl.amemv.com^$important
+||log3-misc-lf.amemv.com^$important
+||log3-misc-lq.amemv.com^$important
+||log5-misc-hl.amemv.com^$important
+||log5-misc-lf.amemv.com^$important
+||log5-misc-lq.amemv.com^$important
+||logbk.amemv.com^$important
+||rtlog3-applog-hl.amemv.com^$important
+||rtlog3-applog-lf.amemv.com^$important
+||rtlog3-applog-lq.amemv.com^$important
+||log-tiktok.byteoversea.net^$important
+||log-tiktok.byteoversea.net.bpgslb.com^$important
+||mcs-tiktok.byteoversea.net^$important
+||log9-normal-c-useast1a.tiktokv.com.ecdnx.com^$important
+||tiktok.tray.com.br^$important
+||tnc3-aliec2.bytedance.com^$important
+||tnc3-alisc1.bytedance.com^$important
+||tnc3-bjlgy.bytedance.com^$important
+
+! --- 字节系广告与归因（ads / analytics / pangle） ---
+||ads.us.tiktok.com^$important
+||ads.in.tiktok.com^$important
+||ads.ttp2.us.tiktok.com^$important
+||ads-ttp2.us.tiktok.com^$important
+||ads-ttp2.tiktokw.eu.edgesuite.net^$important
+||ads-sg.business-tiktok.com.edgesuite.net^$important
+||analytics-ipv6.tiktokw.us^$important
+||analytics-sg.tiktok.com^$important
+||analytics.us.tiktok.com^$important
+||ad-instantpage-sg.tiktokv.com.edgekey.net^$important
+||mon-boot.tiktokv.com.edgekey.net^$important
+||analytics.tiktok.com.edgekey.net^$important
+||analytics-attribution-va.tiktok.com.edgekey.net^$important
+||analytics-exp-i18n.tiktok.com.edgekey.net^$important
+||analytics-exp-sg.tiktok.com.edgekey.net^$important
+||analytics-i18n.tiktok.com.edgekey.net^$important
+||analytics-sg.tiktok.com.edgekey.net^$important
+||analytics.us.tiktok.com.bytedance.akadns.net^$important
+||analytics.us.tiktok.com.bytewlb.akadns.net^$important
+||analytics.tiktok.com.bytewlb.akadns.net^$important
+||analytics.us.tiktok.com-row.bytewlb.akadns.net^$important
+||analytics.us.tiktok.com.edgesuite.net^$important
+||load.api.viradatiktokshop.com^$important
+||ad.tiktokv.us^$important
+||pangle.io^$important
+||pangle-b.io^$important
+||pangle.io.edgekey.net^$important
+||analytics.pangle-ads.com^$important
+||tiktokpangle.us^$important
+
+! --- 分析归因 SDK（第三方埋点，全量拦截） ---
+||appsflyer.com^$important
+||app.adjust.com^$important
+||adjust.com^$important
+||api.amplitude.com^$important
+||api2.amplitude.com^$important
+||api.mixpanel.com^$important
+||api.segment.io^$important
+||cdn.segment.com^$important
+||api.heap.io^$important
+||heapanalytics.com^$important
+||matomo.cloud^$important
+||api.branch.io^$important
+||static.cognitivetracking.com^$important
+||cdn.cognitivetracking.com^$important
+||sb.scorecardresearch.com^$important
+
+! --- 谷歌系分析与广告（Google Analytics / Firebase / DoubleClick） ---
+||analytics.google.com^$important
+||ssl.google-analytics.com^$important
+||www.google-analytics.com^$important
+||app-measurement.com^$important
+||firebase-settings.crashlytics.com^$important
+||stats.g.doubleclick.net^$important
+||ad.doubleclick.cn^$important
+
+! --- 微软系遥测（Windows 活动 / Application Insights） ---
+||mobile.events.data.microsoft.com^$important
+||self.events.data.microsoft.com^$important
+||v10.events.data.microsoft.com^$important
+||v20.events.data.microsoft.com^$important
+||events.data.microsoft.com^$important
+||activity.windows.com^$important
+||assets.activity.windows.com^$important
+||edge.activity.windows.com^$important
+||settings.data.microsoft.com^$important
+||ppe.activity.windows.com^$important
+||applicationinsights.io^$important
+||loganalytics.io^$important
+||js.monitor.azure.com^$important
+
+! --- 设备遥测补位（原由 ShadowWhisperer Tracking 覆盖，该列表 2026-11-24 因整域误伤停用） ---
+||cl2.apple.com^$important
+||smoot.apple.com^$important
+
+! --- 其他广告与错误上报 ---
+||bat.bing.com^$important
+||sentry.io^$important
+
+! --- CRM / 营销自动化 / 邮件追踪 ---
+||hubspot.com^$important
+||klaviyo.com^$important
+||marketo.com^$important
+||pardot.com^$important
+||customer.io^$important
+||mailchimp.com^$important
+||sendgrid.net^$important
+
+! --- 被社区列表 @@ 放行的广告平台（用 $important 反制） ---
+||api.taboola.com^$important
+||trc.taboola.com^$important
+||cdn.taboola.com^$important
+||ads.taboola.com^$important
