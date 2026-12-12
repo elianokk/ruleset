@@ -1,7 +1,7 @@
 {
   "repository": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "commit": "8600f4938937951c63ab77764e067cc0254ba858",
+  "commit": "87817e7477e76c6f6ce55a6ea29c44ac0279fc1c",
   "mode": "fresh",
   "role": "geosite-cross-check-and-omission-probe",
   "lineage_group": "metacubex_aggregate",
@@ -499,7 +499,7 @@
     "zhihu@telemetry",
     "zuoyebang@ads"
   ],
-  "content_mismatch_count": 80,
+  "content_mismatch_count": 78,
   "content_mismatches": [
     {
       "kind": "service",
@@ -521,8 +521,8 @@
       "kind": "service",
       "name": "alphabet",
       "v2fly_rules": 1143,
-      "metacube_rules": 1089,
-      "missing_in_metacube": 54,
+      "metacube_rules": 1095,
+      "missing_in_metacube": 48,
       "only_in_metacube": 0,
       "missing_preview": [
         [
@@ -873,8 +873,8 @@
       "kind": "service",
       "name": "google",
       "v2fly_rules": 1133,
-      "metacube_rules": 1079,
-      "missing_in_metacube": 54,
+      "metacube_rules": 1085,
+      "missing_in_metacube": 48,
       "only_in_metacube": 0,
       "missing_preview": [
         [
@@ -908,86 +908,6 @@
         [
           "domain",
           "bard.google.com"
-        ]
-      ],
-      "metacube_only_preview": [],
-      "unsupported_records": []
-    },
-    {
-      "kind": "service",
-      "name": "google-deepmind",
-      "v2fly_rules": 57,
-      "metacube_rules": 50,
-      "missing_in_metacube": 7,
-      "only_in_metacube": 0,
-      "missing_preview": [
-        [
-          "domain",
-          "antigravity.google.com"
-        ],
-        [
-          "full",
-          "aicode.clients.google.com"
-        ],
-        [
-          "full",
-          "aicode.clients6.google.com"
-        ],
-        [
-          "full",
-          "alkalicore-pa.clients.google.com"
-        ],
-        [
-          "full",
-          "alkalimakersuite-pa.clients.google.com"
-        ],
-        [
-          "full",
-          "antigravity.static.usercontent.goog"
-        ],
-        [
-          "full",
-          "webchannel-alkalimakersuite-pa.clients.google.com"
-        ]
-      ],
-      "metacube_only_preview": [],
-      "unsupported_records": []
-    },
-    {
-      "kind": "service",
-      "name": "google-gemini",
-      "v2fly_rules": 57,
-      "metacube_rules": 50,
-      "missing_in_metacube": 7,
-      "only_in_metacube": 0,
-      "missing_preview": [
-        [
-          "domain",
-          "antigravity.google.com"
-        ],
-        [
-          "full",
-          "aicode.clients.google.com"
-        ],
-        [
-          "full",
-          "aicode.clients6.google.com"
-        ],
-        [
-          "full",
-          "alkalicore-pa.clients.google.com"
-        ],
-        [
-          "full",
-          "alkalimakersuite-pa.clients.google.com"
-        ],
-        [
-          "full",
-          "antigravity.static.usercontent.goog"
-        ],
-        [
-          "full",
-          "webchannel-alkalimakersuite-pa.clients.google.com"
         ]
       ],
       "metacube_only_preview": [],
@@ -1759,41 +1679,13 @@
       "kind": "category",
       "name": "category-ai-!cn",
       "v2fly_rules": 238,
-      "metacube_rules": 229,
-      "missing_in_metacube": 9,
+      "metacube_rules": 237,
+      "missing_in_metacube": 1,
       "only_in_metacube": 0,
       "missing_preview": [
         [
-          "domain",
-          "antigravity.google.com"
-        ],
-        [
-          "domain",
-          "qwen.com"
-        ],
-        [
-          "full",
-          "aicode.clients.google.com"
-        ],
-        [
-          "full",
-          "aicode.clients6.google.com"
-        ],
-        [
-          "full",
-          "alkalicore-pa.clients.google.com"
-        ],
-        [
-          "full",
-          "alkalimakersuite-pa.clients.google.com"
-        ],
-        [
-          "full",
-          "antigravity.static.usercontent.goog"
-        ],
-        [
-          "full",
-          "webchannel-alkalimakersuite-pa.clients.google.com"
+          "regexp",
+          "^chatgpt-async-webps-prod-\\s+-\\d+\\.webpubsub\\.azure\\.com$"
         ]
       ],
       "metacube_only_preview": [],
@@ -1803,41 +1695,13 @@
       "kind": "category",
       "name": "category-ai-chat-!cn",
       "v2fly_rules": 238,
-      "metacube_rules": 229,
-      "missing_in_metacube": 9,
+      "metacube_rules": 237,
+      "missing_in_metacube": 1,
       "only_in_metacube": 0,
       "missing_preview": [
         [
-          "domain",
-          "antigravity.google.com"
-        ],
-        [
-          "domain",
-          "qwen.com"
-        ],
-        [
-          "full",
-          "aicode.clients.google.com"
-        ],
-        [
-          "full",
-          "aicode.clients6.google.com"
-        ],
-        [
-          "full",
-          "alkalicore-pa.clients.google.com"
-        ],
-        [
-          "full",
-          "alkalimakersuite-pa.clients.google.com"
-        ],
-        [
-          "full",
-          "antigravity.static.usercontent.goog"
-        ],
-        [
-          "full",
-          "webchannel-alkalimakersuite-pa.clients.google.com"
+          "regexp",
+          "^chatgpt-async-webps-prod-\\s+-\\d+\\.webpubsub\\.azure\\.com$"
         ]
       ],
       "metacube_only_preview": [],
@@ -1891,8 +1755,8 @@
       "kind": "category",
       "name": "category-companies",
       "v2fly_rules": 8693,
-      "metacube_rules": 8562,
-      "missing_in_metacube": 134,
+      "metacube_rules": 8568,
+      "missing_in_metacube": 128,
       "only_in_metacube": 3,
       "missing_preview": [
         [
@@ -1964,14 +1828,10 @@
       "kind": "category",
       "name": "category-dev",
       "v2fly_rules": 709,
-      "metacube_rules": 701,
-      "missing_in_metacube": 9,
+      "metacube_rules": 705,
+      "missing_in_metacube": 5,
       "only_in_metacube": 1,
       "missing_preview": [
-        [
-          "domain",
-          "fsdn.com"
-        ],
         [
           "domain",
           "grazie.aws.intellij.net"
@@ -1989,16 +1849,8 @@
           "registry.k8s.io"
         ],
         [
-          "domain",
-          "sf.net"
-        ],
-        [
-          "domain",
-          "sourceforge.com"
-        ],
-        [
-          "domain",
-          "sourceforge.net"
+          "regexp",
+          ".+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$"
         ]
       ],
       "metacube_only_preview": [

@@ -1,15 +1,15 @@
 {
-  "built_at_utc": "2026-12-12T17:45:54.677176+00:00",
+  "built_at_utc": "2026-12-12T18:36:08.310513+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
     "valid_unique_domains": 44611,
     "invalid_lines": 0,
-    "updated": "2026-12-11 14:19:32",
+    "updated": "2026-12-12 14:12:02",
     "invalid_preview": [],
     "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.txt",
-    "sha256": "68fc2b17c48469a1005ba88d2e8a9863ca35d1cffdd800defdc53fb66ab04f24",
-    "fetched_at": "2026-12-12T09:50:40.777119+00:00",
+    "sha256": "7cec50f85fab9d19a0c4d10428807ef7d499dfc7f9381a2f9a674c3af534fb7c",
+    "fetched_at": "2026-12-12T18:32:45.932929+00:00",
     "mode": "cached"
   },
   "source_valid_domain_count": 44611,
@@ -2334,7 +2334,7 @@
     "source_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/188fad39574a1f2b200f99810cba4b599821fec2/text/cn.txt",
     "repository": "https://github.com/Loyalsoldier/geoip",
     "commit": "188fad39574a1f2b200f99810cba4b599821fec2",
-    "fetched_at_utc": "2026-12-12T09:50:43.312666+00:00",
+    "fetched_at_utc": "2026-12-12T18:32:46.609589+00:00",
     "mode": "cached"
   },
   "platform_ip_sources": [
@@ -3152,8 +3152,8 @@
     "sing-box": ".srs"
   },
   "compiled_this_run": {
-    "mrs": 143,
-    "srs": 143
+    "mrs": 0,
+    "srs": 0
   },
   "retained_source_removed_domains": 0,
   "life_cycle_policy": {
@@ -5512,8 +5512,7 @@
       "name": "AppleUpdate",
       "canonical_name": "AppleUpdate",
       "categories": [
-        "AppleUpdate Direct",
-        "Foreign Direct"
+        "AppleUpdate Direct"
       ],
       "routing": "direct",
       "exact_count": 5,

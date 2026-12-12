@@ -472,14 +472,14 @@
     "lineage_group": "metacubex_aggregate",
     "independent_confirmation": false,
     "traceable": true,
-    "commit": "8600f4938937951c63ab77764e067cc0254ba858",
+    "commit": "87817e7477e76c6f6ce55a6ea29c44ac0279fc1c",
     "previous_commit": "8600f4938937951c63ab77764e067cc0254ba858",
-    "changed": false,
+    "changed": true,
     "mode": "fresh",
     "common_named_files": 1436,
     "only_in_v2fly_count": 0,
     "only_in_metacube_count": 374,
-    "content_mismatch_count": 80,
+    "content_mismatch_count": 78,
     "report": ".ruleset/metacube-diff.json"
   },
   "new_service_candidates": 0

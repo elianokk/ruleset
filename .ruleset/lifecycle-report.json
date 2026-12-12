@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "timezone": "Asia/Singapore",
   "tracked_domains": 48349,
   "tracked_ips": 0,
@@ -16,13 +16,13 @@
     }
   },
   "probe_skipped_for_resolver_failure": false,
-  "due": 2972,
-  "probed": 2972,
+  "due": 3571,
+  "probed": 3571,
   "backlog": 0,
   "outcomes": {
-    "success": 2309,
-    "fail": 59,
-    "inconclusive": 604
+    "success": 508,
+    "fail": 1404,
+    "inconclusive": 1659
   },
   "temporary_records": 48349,
   "dead_records": 0,
