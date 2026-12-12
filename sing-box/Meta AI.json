@@ -2,9 +2,18 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "ar-genai.graph.meta.com",
+        "genai-hatch-realtime.facebook.com",
+        "hatch.ecto1.ai",
+        "imagine.meta.com",
+        "meta-ai-realtime.facebook.com",
+        "node.hatch.one"
+      ],
       "domain_suffix": [
         "ai.meta.com",
         "aidemos.meta.com",
+        "customer.prod.willow606.com",
         "llama.com",
         "meta.ai",
         "metaaiusercontent.com",

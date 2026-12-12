@@ -1,0 +1,132 @@
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+from pathlib import Path
+
+from build import BuildError, PROXY_CATEGORIES, RULE_DOMAIN_RE, STATE, write_if_changed
+
+NAME = 'Business Allow'
+
+
+def load(path: Path | None = None) -> tuple[set[str], dict]:
+    path = path or STATE / 'cache' / 'agh-rules-cn' / 'user_rules.yaml'
+    raw = path.read_bytes()
+    domains = set()
+    for number, line in enumerate(raw.decode('utf-8-sig').splitlines(), 1):
+        value = line.strip()
+        if value.startswith('- '):
+            value = value[2:].strip().strip('"\'')
+        if not value or value.startswith(('#', '!')):
+            continue
+        if not value.startswith('@@||') or '^' not in value:
+            raise BuildError(f'{path.name}:{number}: unsupported business exception; refusing to silently skip it')
+        domain, modifiers = value[4:].split('^', 1)
+        domain = domain.lower().rstrip('.')
+        if not RULE_DOMAIN_RE.fullmatch(domain) or modifiers not in ('', '$important'):
+            raise BuildError(f'{path.name}:{number}: invalid business exception')
+        domains.add(domain)
+    if not domains:
+        raise BuildError('Business exception source is empty; refusing to remove the protection layer')
+    return domains, {'source': 'DMaiGit/agh-rules-cn/user_rules.yaml',
+                     'source_sha256': hashlib.sha256(raw).hexdigest(),
+                     'domains': sorted(domains), 'count': len(domains)}
+
+
+def add_normal_rules(rows, domains):
+    if any(row['name'] == NAME for row in rows):
+        raise BuildError(f'Reserved generated rule name already exists: {NAME}')
+    decisions = {}
+    for domain in sorted(domains):
+        matches = []
+        for row in rows:
+            if row['name'] in {'pcdn', 'Ads', 'Telemetry'}:
+                continue
+            policy = row.get('routing', 'proxy' if set(row['categories']) & PROXY_CATEGORIES else 'direct')
+            roots = {root for root in row['suffix'] if domain == root or domain.endswith('.' + root)}
+            if domain in row['exact']:
+                roots.add(domain)
+            for root in roots:
+                matches.append((len(root.split('.')), policy, row['name']))
+        if matches:
+            specificity = max(item[0] for item in matches)
+            best = [item for item in matches if item[0] == specificity]
+            policies = {item[1] for item in best}
+            if len(policies) != 1:
+                raise BuildError(f'Conflicting ordinary routing for business domain: {domain}')
+            decisions[domain] = {'policy': policies.pop(), 'basis': 'ordinary_rule',
+                                 'matched_rulesets': sorted({item[2] for item in best})}
+        else:
+            # A mixed collection uses the previously agreed proxy fallback. It
+            # is not evidence of platform ownership or business territory.
+            decisions[domain] = {'policy': 'proxy', 'basis': 'mixed_collection_fallback',
+                                 'matched_rulesets': []}
+    rows.append({'name': NAME, 'output_name': NAME, 'categories': ['Business services'],
+                 'routing': 'mixed', 'exact': set(), 'suffix': set(domains),
+                 'qx_domain_policies': {domain: item['policy'] for domain, item in decisions.items()}})
+    return decisions
+
+
+def _fixed_suffix(kind, value):
+    if kind == 'DOMAIN-WILDCARD':
+        tail = value.rsplit('*', 1)[-1].lstrip('.')
+        return tail if tail and '.' in tail else None
+    if kind != 'DOMAIN-REGEX' or not value.startswith('^') or not value.endswith('$'):
+        return None
+    # Only an anchored expression with no top-level alternative has one common
+    # terminal suffix. Unknown forms are deliberately not treated as disjoint.
+    depth, escaped, in_class = 0, False, False
+    for char in value:
+        if escaped:
+            escaped = False
+            continue
+        if char == '\\':
+            escaped = True
+        elif char == '[':
+            in_class = True
+        elif char == ']':
+            in_class = False
+        elif not in_class:
+            if char == '(':
+                depth += 1
+            elif char == ')':
+                depth -= 1
+            elif char == '|' and depth == 0:
+                return None
+    match = re.search(r'((?:\\\.[a-z0-9-]+)+)\$$', value, re.I)
+    return match.group(1).replace('\\.', '.').lstrip('.') if match else None
+
+
+def exclude_from_blocking(rules, domains):
+    removed = []
+    for kind, values in rules.values.items():
+        for value in sorted(values):
+            if kind == 'DOMAIN':
+                conflicts = [d for d in domains if value == d or value.endswith('.' + d)]
+            elif kind == 'DOMAIN-SUFFIX':
+                conflicts = [d for d in domains if value == d or value.endswith('.' + d) or d.endswith('.' + value)]
+            else:
+                # Ordinary rule subscriptions cannot express "regex minus this
+                # allowed subtree". Keep no uncertain wide match in Ads/Telemetry.
+                tail = _fixed_suffix(kind, value)
+                conflicts = ([d for d in domains if tail == d or tail.endswith('.' + d) or d.endswith('.' + tail)]
+                             if tail else sorted(domains))
+            if conflicts:
+                removed.append({'kind': kind, 'value': value,
+                                'protected_domains': sorted(conflicts),
+                                'reason': 'business exception wins; broad matches cannot encode a hole'})
+        values.difference_update(r['value'] for r in removed if r['kind'] == kind)
+    removed_keys = {(row['kind'], row['value']) for row in removed}
+    rules.patterns = [item for item in rules.patterns if (item[0], item[1]) not in removed_keys]
+    rules.matches.cache_clear()
+    return removed
+
+
+def save_report(metadata, exclusions, decisions):
+    report = metadata | {'routing_ruleset': NAME, 'quantumult_x_action': 'per-domain',
+                         'routing_decisions': decisions, 'unclassified_fallback': 'proxy (mixed collection; not ownership evidence)',
+                         'not_a_direct_override': True, 'excluded_from_blocking': exclusions}
+    write_if_changed(STATE / 'business-allow-report.json',
+                     (json.dumps(report, ensure_ascii=False, indent=2) + '\n').encode())
+    return report

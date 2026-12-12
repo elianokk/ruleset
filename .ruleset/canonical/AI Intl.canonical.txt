@@ -5,6 +5,7 @@ DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,anthropic.imgix.net
@@ -18,6 +19,7 @@ DOMAIN,apple-relay.mask.apple-dns.net
 DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
 DOMAIN,appsgenaiserver-pa.googleapis.com
+DOMAIN,ar-genai.graph.meta.com
 DOMAIN,augmentcode.com
 DOMAIN,bfl.ai
 DOMAIN,bolt.new
@@ -34,11 +36,16 @@ DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,fireworks.ai
 DOMAIN,geminiweb-pa.clients.google.com
 DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,genai-hatch-realtime.facebook.com
 DOMAIN,gspe1-ssl.ls.apple.com
+DOMAIN,hatch.ecto1.ai
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,ideogram.ai
+DOMAIN,imagine.meta.com
 DOMAIN,inflection.ai
 DOMAIN,lumalabs.ai
+DOMAIN,meta-ai-realtime.facebook.com
+DOMAIN,node.hatch.one
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,o1158394.ingest.us.sentry.io
@@ -68,6 +75,7 @@ DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,stability.ai
 DOMAIN,suno.ai
 DOMAIN,suno.com
+DOMAIN,sydney.bing.com
 DOMAIN,together.ai
 DOMAIN,together.xyz
 DOMAIN,udio.com
@@ -147,6 +155,7 @@ DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
 DOMAIN-SUFFIX,cursorapi.com
 DOMAIN-SUFFIX,cursorvm.com
+DOMAIN-SUFFIX,customer.prod.willow606.com
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,deepwiki.com
@@ -180,7 +189,9 @@ DOMAIN-SUFFIX,grazie.aws.intellij.net
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,grok.x.com
 DOMAIN-SUFFIX,grokbot.com
+DOMAIN-SUFFIX,grokcli.io
 DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokusercontent.com
 DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,h2o.ai
 DOMAIN-SUFFIX,hf.co

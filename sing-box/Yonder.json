@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "yonder-insurance.zendesk.com",
+        "yonder.qover.com"
+      ],
+      "domain_suffix": [
+        "yonder.com",
+        "yondercard.com"
+      ]
+    }
+  ]
+}

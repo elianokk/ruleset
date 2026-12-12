@@ -3000,6 +3000,7 @@ domain_suffix_set:
   - ad-diamond.cn
   - ad-diamond.com
   - ad-scope.com.cn
+  - ad.weixin.qq.com
   - ad64.cn
   - ad720.com
   - ad9377.com
@@ -7574,7 +7575,6 @@ domain_suffix_set:
   - cdntip.com
   - cdntipbak.com
   - cdntips.com
-  - cdntips.net
   - cdnv1.cn
   - cdnv1.net
   - cdnv2.cn
@@ -9482,7 +9482,6 @@ domain_suffix_set:
   - cnzsqh.com
   - cnzsqh.hk
   - cnzxsoft.com
-  - cnzz.com
   - cnzz.net
   - co-linker.com
   - co-luckey.com
@@ -9749,7 +9748,6 @@ domain_suffix_set:
   - cozetest3.cn
   - cpa.org.cn
   - cpapd.org.cn
-  - cpatrk.net
   - cpatutor.cn
   - cpay-service.cn
   - cpay-service.com
@@ -12474,6 +12472,7 @@ domain_suffix_set:
   - e-yoo.cn
   - e-yoo.com
   - e-youngo.com
+  - e.qq.com
   - e06fy.cn
   - e0n.cn
   - e114.so
@@ -15372,6 +15371,7 @@ domain_suffix_set:
   - gdsmarthome.org.cn
   - gdsnm.net
   - gdszsrcw.com
+  - gdt.qq.com
   - gdtadx.com
   - gdte.org.cn
   - gdtengnan.com
@@ -15464,7 +15464,6 @@ domain_suffix_set:
   - geometryauto.com
   - geossl.cn
   - geostudio.cc
-  - gepush.com
   - geqtpeivc.com
   - geqxiu.cn
   - gerouji.com
@@ -15484,8 +15483,6 @@ domain_suffix_set:
   - getsays.cn
   - getsays.com
   - getui.cn
-  - getui.com
-  - getui.net
   - gevcay.cn
   - gewara.cn
   - gewara.com
@@ -15586,7 +15583,6 @@ domain_suffix_set:
   - gigpayroll.com
   - gijsq.com
   - gio.ren
-  - giocdn.com
   - gionee-watch.cn
   - giosoer.cn
   - gip100.cn
@@ -16079,7 +16075,6 @@ domain_suffix_set:
   - groupyun.com
   - growin.cn
   - growingio.cn
-  - growingio.com
   - growlaxy.com
   - growpalapp.com
   - growphys.com
@@ -19572,7 +19567,6 @@ domain_suffix_set:
   - igetget.com
   - igetui.com
   - igetup.cn
-  - igexin.com
   - igkzuwbdo.com
   - ign.com.cn
   - igo5q36ivt234.com
@@ -20200,7 +20194,6 @@ domain_suffix_set:
   - iphone-8.com.cn
   - iphoneche.cn
   - iphoto.ly
-  - ipinyou.com
   - ipinyou.com.cn
   - ipip.net
   - ipivi.org
@@ -22466,7 +22459,6 @@ domain_suffix_set:
   - kehuzhichi.com
   - kehuzhichi.net
   - kei1v6.cn
-  - kejet.net
   - kejinshou.com
   - kejinxia.com
   - kejixia.cn
@@ -25942,7 +25934,6 @@ domain_suffix_set:
   - miaoya.cn
   - miaoyanai.com
   - miaoyun.link
-  - miaozhen.com
   - miaozilla.com
   - miaoziyu.com
   - miboi.com
@@ -27611,7 +27602,6 @@ domain_suffix_set:
   - netuwang.cn
   - network5.cn
   - networkbench.cn
-  - networkbench.com
   - networkcard123.com
   - networksim123.com
   - netyu.com.cn
@@ -31045,7 +31035,6 @@ domain_suffix_set:
   - qtlgslbcn.com
   - qtlgslbcn.info
   - qtlgslbcn.net
-  - qtmojo.com
   - qtmsn.com
   - qtngm.com
   - qtonghua.com
@@ -36024,9 +36013,7 @@ domain_suffix_set:
   - talk.ai
   - talkershow.com
   - talkingdata.cn
-  - talkingdata.com
   - talkingdata.com.cn
-  - talkingdata.net
   - talkinggame.com
   - talkinggenie.com
   - talkingnews.net
@@ -37071,7 +37058,6 @@ domain_suffix_set:
   - tendcloud.cn
   - tendcloud.com
   - tenddata.cn
-  - tenddata.com
   - tenddata.com.cn
   - tenddata.net
   - tendis.cn
@@ -37173,7 +37159,6 @@ domain_suffix_set:
   - tfent.cn
   - tfentfamily.cn
   - tfgvb.com
-  - tfogc.com
   - tfogc.net
   - tfol.net
   - tfryb.cn
@@ -38479,7 +38464,6 @@ domain_suffix_set:
   - tuhu.vip
   - tuhuyun.cn
   - tuia-pre.cn
-  - tuia.cn
   - tuiaaaa.cn
   - tuiaaaa.com
   - tuiaaab.cn
@@ -45108,7 +45092,6 @@ domain_suffix_set:
   - yiqiapp.cn
   - yiqibuduoduo.com
   - yiqichuxing.net
-  - yiqifa.com
   - yiqifa.org
   - yiqifu.com
   - yiqihuihui.com

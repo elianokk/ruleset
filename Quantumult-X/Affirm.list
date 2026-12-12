@@ -1,2 +1,1 @@
-host,affirm.com,proxy
-host,www.affirm.com,proxy
+host-suffix,affirm.com,proxy

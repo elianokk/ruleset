@@ -15,6 +15,7 @@ CLIENTS = {
     'sing-box': '.srs',
 }
 INTL_CATEGORIES = {'AI Intl', 'Games Intl', 'News Intl', 'Media Intl', 'Social Intl', 'Payments Intl', 'Crypto', 'Banks'}
+PROXY_CATEGORIES = INTL_CATEGORIES | {'Finance Intl'}
 DIRECT_CATEGORIES = {'China-Native', 'Foreign Direct', 'China', 'Domestic aggregate'}
 OUTPUT_NAME = {'News Intl': 'News-Intl'}
 RULE_DOMAIN_RE = re.compile(r'(?=.{1,253}$)[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)*\Z')
@@ -179,6 +180,12 @@ def compile_mrs(mihomo: Path, name: str, exact: list[str], suffix: list[str], ta
             raise BuildError(f'Mihomo MRS round-trip mismatch for {name}')
         write_if_changed(target, out.read_bytes())
 
+def canonical_cidr_set(values):
+    networks = [ipaddress.ip_network(value, strict=True) for value in values]
+    return {network.with_prefixlen for version in (4, 6)
+            for network in ipaddress.collapse_addresses(n for n in networks if n.version == version)}
+
+
 def compile_ip_mrs(mihomo: Path, name: str, cidrs: list[str], target: Path, roundtrip=True) -> None:
     with tempfile.TemporaryDirectory(prefix='ruleset-mrs-ip-') as td:
         td = Path(td); src = td / 'input.txt'; decoded = td / 'roundtrip.txt'; out = td / 'result.mrs'
@@ -187,7 +194,7 @@ def compile_ip_mrs(mihomo: Path, name: str, cidrs: list[str], target: Path, roun
         if roundtrip:
             run([mihomo, 'convert-ruleset', 'ipcidr', 'mrs', out, decoded])
             got = {ipaddress.ip_network(line.strip(), strict=True).with_prefixlen for line in decoded.read_text('utf-8').splitlines() if line.strip()}
-            if got != set(cidrs): raise BuildError(f'Mihomo IP MRS round-trip mismatch for {name}')
+            if canonical_cidr_set(got) != canonical_cidr_set(cidrs): raise BuildError(f'Mihomo IP MRS round-trip mismatch for {name}')
         write_if_changed(target, out.read_bytes())
 
 def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], target: Path, extra=None, roundtrip=True) -> None:
@@ -206,7 +213,8 @@ def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], t
         obj = json.loads(decoded.read_text('utf-8'))
         for key, values in (extra or {}).items():
             found = decompiled_values(obj, key)
-            if found != set(values): raise BuildError(f'sing-box SRS {key} round-trip mismatch for {name}')
+            matches = (canonical_cidr_set(found) == canonical_cidr_set(values)) if key == 'ip_cidr' else found == set(values)
+            if not matches: raise BuildError(f'sing-box SRS {key} round-trip mismatch for {name}')
         got_exact, got_suffix = set(), set()
         for rule in obj.get('rules', []):
             ex = rule.get('domain', []) or []
@@ -220,13 +228,20 @@ def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], t
         write_if_changed(target, out.read_bytes())
 
 def render_for_client(client: str, exact: list[str], suffix: list[str], policy: str,
-                     ip_cidr: list[str] | None = None, *, ip_no_resolve: bool = False) -> bytes:
+                     ip_cidr: list[str] | None = None, *, ip_no_resolve: bool = False,
+                     domain_policies: dict[str, str] | None = None) -> bytes:
     ip_cidr = ip_cidr or []
     ipv4 = [value for value in ip_cidr if ipaddress.ip_network(value).version == 4]
     ipv6 = [value for value in ip_cidr if ipaddress.ip_network(value).version == 6]
     option = ',no-resolve' if ip_no_resolve else ''
     if client == 'Quantumult-X':
-        lines = [f'host,{d},{policy}' for d in exact] + [f'host-suffix,{d},{policy}' for d in suffix]
+        if domain_policies is not None and (set(exact) | set(suffix)) - domain_policies.keys():
+            raise BuildError('Quantumult X domain policy map is incomplete')
+        policies = domain_policies or {}
+        if any(value not in {'direct', 'proxy', 'reject'} for value in policies.values()):
+            raise BuildError('Quantumult X domain policy map contains an invalid action')
+        ordered_suffix = sorted(suffix, key=lambda d: (-d.count('.'), d)) if domain_policies is not None else suffix
+        lines = [f'host,{d},{policies.get(d, policy)}' for d in exact] + [f'host-suffix,{d},{policies.get(d, policy)}' for d in ordered_suffix]
         lines += [f'ip-cidr,{value},{policy}{option}' for value in ipv4]
         lines += [f'ip6-cidr,{value},{policy}{option}' for value in ipv6]
     elif client in {'Surge', 'Loon', 'Shadowrocket'}:
@@ -297,10 +312,13 @@ def main() -> int:
         rows = load_rows()
         by_name = {r['name']: r for r in rows}
         by_name['China']['ip_cidr'] = china_cidrs
+        from ip_rules import load_platform_cidrs, attach_platform_cidrs
+        platform_cidrs, platform_ip_sources = load_platform_cidrs(offline=args.offline)
+        category_ip_counts = attach_platform_cidrs(rows, platform_cidrs)
         for required in ('China-Native', 'Foreign Direct', 'China'):
             if required not in by_name: raise BuildError(f'required aggregate absent from manifest: {required}')
-        intl_exact = {d for r in rows if set(r['categories']) & INTL_CATEGORIES for d in r['exact']}
-        intl_suffix = {d for r in rows if set(r['categories']) & INTL_CATEGORIES for d in r['suffix']}
+        intl_exact = {d for r in rows if set(r['categories']) & PROXY_CATEGORIES for d in r['exact']}
+        intl_suffix = {d for r in rows if set(r['categories']) & PROXY_CATEGORIES for d in r['suffix']}
         # The map catches both a domain under an international suffix and a broad
         # domestic suffix that would cover an international exact host/suffix.
         protected_ancestors = {}
@@ -337,8 +355,12 @@ def main() -> int:
             row['suffix'] = set(row['suffix']) - dead_domains
         by_name['China-Native'].update(exact=native_exact, suffix=native_suffix)
         by_name['China'].update(exact=china_exact, suffix=china_suffix)
+        from business_allow import load as load_business_allow, add_normal_rules, save_report
+        business_domains, business_metadata = load_business_allow()
+        business_decisions = add_normal_rules(rows, business_domains)
         from blocking import NAMES as BLOCKING_NAMES, prepare_all, render_all
-        blocking_rules, blocking_reports = prepare_all(rows)
+        blocking_rules, blocking_reports = prepare_all(rows, business_domains=business_domains)
+        business_report = save_report(business_metadata, {name: info.get('business_exemptions', []) for name, info in blocking_reports.items() if name != 'pcdn'}, business_decisions)
         pcdn_report = blocking_reports['pcdn']
         results = []
         compiled_count = {'mrs': 0, 'srs': 0}
@@ -353,10 +375,16 @@ def main() -> int:
         for row in rows:
             name = row['name']; outname = row['output_name']
             exact, suffix = set(row['exact'])-dead_domains, set(row['suffix'])-dead_domains
-            ex, su = compact(exact, suffix)
+            if name == 'Business Allow':
+                # Each allow-list suffix may need a different existing action.
+                # Keep parent/child entries separate so compaction cannot erase
+                # a more-specific QX action.
+                ex, su = sorted(exact), sorted(suffix)
+            else:
+                ex, su = compact(exact, suffix)
             ip_cidrs = sorted(set(row.get('ip_cidr', [])), key=lambda value: (ipaddress.ip_network(value).version, int(ipaddress.ip_network(value).network_address), ipaddress.ip_network(value).prefixlen))
             if not ex and not su and not ip_cidrs: continue
-            policy = 'reject' if name in BLOCKING_NAMES else ('proxy' if set(row['categories']) & INTL_CATEGORIES else 'direct')
+            policy = 'reject' if name in BLOCKING_NAMES else row.get('routing', 'proxy' if set(row['categories']) & PROXY_CATEGORIES else 'direct')
             extra = blocking_rules[name].singbox_extra() if name in blocking_rules else None
             safe = safe_name(outname)
             for client, ext in CLIENTS.items():
@@ -411,7 +439,7 @@ def main() -> int:
                         compiled_count['srs'] += 1
                     hash_state[f'{outname}:{client}'] = {'input': digest, 'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
                 else:
-                    write_if_changed(target, render_for_client(client, ex, su, policy, ip_cidrs))
+                    write_if_changed(target, render_for_client(client, ex, su, policy, ip_cidrs, ip_no_resolve=name != 'China', domain_policies=row.get('qx_domain_policies')))
             artifacts = {client: [safe + ext] for client, ext in CLIENTS.items()}
             if ip_cidrs:
                 for client in ('Mihomo', 'Stash'):
@@ -421,7 +449,8 @@ def main() -> int:
                             'ip_cidr_count': len(ip_cidrs),
                             'ip_cidr4_count': sum(ipaddress.ip_network(value).version == 4 for value in ip_cidrs),
                             'ip_cidr6_count': sum(ipaddress.ip_network(value).version == 6 for value in ip_cidrs),
-                            'total': len(ex)+len(su)+len(ip_cidrs), 'client_artifacts': artifacts})
+                            'total': len(ex)+len(su)+len(ip_cidrs), 'client_artifacts': artifacts,
+                            **({'qx_domain_policies': row['qx_domain_policies']} if row.get('qx_domain_policies') else {})})
         render_all(ROOT, blocking_rules, blocking_reports)
         from apns import render as render_apns
         results.extend(render_apns(ROOT, mihomo, singbox, roundtrip=not args.no_roundtrip, skip_compile=args.skip_compile))
@@ -448,7 +477,8 @@ def main() -> int:
         build_manifest = {'built_at_utc': dt.datetime.now(dt.timezone.utc).isoformat(), 'repository': repo,
                           'source': source_stats | {'mode': mode}, 'source_valid_domain_count': supplied_source_domain_count,
                           'added_to_China_Native': len(add_domains), 'foreign_direct_preserved_count': len(foreign_owned), 'held_conflict_count': len(conflicts), 'foreign_direct_preserved': sorted(foreign_owned),
-                          'pcdn': pcdn_report, 'blocking': blocking_reports, 'china_ip_source': china_ip_source, 'generated_rule_sets': len(results), 'client_formats': CLIENTS, 'compiled_this_run': compiled_count, 'retained_source_removed_domains': len(set(retained)-dead_domains),
+                          'pcdn': pcdn_report, 'blocking': blocking_reports, 'china_ip_source': china_ip_source, 'platform_ip_sources': platform_ip_sources,
+                          'category_ip_counts': category_ip_counts, 'business_allow': business_report, 'generated_rule_sets': len(results), 'client_formats': CLIENTS, 'compiled_this_run': compiled_count, 'retained_source_removed_domains': len(set(retained)-dead_domains),
                           'life_cycle_policy': {'failure_days': 10, 'additional_observations_days': [3,6,9], 'timezone': 'Asia/Singapore', 'probe': 'two healthy independent DNS resolvers agree on NXDOMAIN; no ICMP ping'},
                           'rules': results}
         write_if_changed(STATE / 'build-manifest.json', (json.dumps(build_manifest, ensure_ascii=False, indent=2) + '\n').encode())

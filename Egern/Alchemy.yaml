@@ -1,4 +1,5 @@
 domain_set:
-  - alchemy.com
   - alchemyapi.io
-  - www.alchemy.com
+
+domain_suffix_set:
+  - alchemy.com

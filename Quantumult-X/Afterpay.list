@@ -1,2 +1,1 @@
-host,afterpay.com,proxy
-host,www.afterpay.com,proxy
+host-suffix,afterpay.com,proxy

@@ -3,6 +3,7 @@ DOMAIN-SUFFIX,97ting.com
 DOMAIN-SUFFIX,acctdns.com
 DOMAIN-SUFFIX,acctdns.net
 DOMAIN-SUFFIX,acimg.cn
+DOMAIN-SUFFIX,ad.weixin.qq.com
 DOMAIN-SUFFIX,aegis.qq.com
 DOMAIN-SUFFIX,aireads.cn
 DOMAIN-SUFFIX,aitransfy.com
@@ -30,7 +31,6 @@ DOMAIN-SUFFIX,cdndoctor.com
 DOMAIN-SUFFIX,cdngot.com
 DOMAIN-SUFFIX,cdntip.com
 DOMAIN-SUFFIX,cdntips.com
-DOMAIN-SUFFIX,cdntips.net
 DOMAIN-SUFFIX,cdnv1.cn
 DOMAIN-SUFFIX,cdnv2.cn
 DOMAIN-SUFFIX,cdnv3.cn
@@ -101,6 +101,7 @@ DOMAIN-SUFFIX,dnsv5.com
 DOMAIN-SUFFIX,doh.pub
 DOMAIN-SUFFIX,dot.pub
 DOMAIN-SUFFIX,dothework.cn
+DOMAIN-SUFFIX,e.qq.com
 DOMAIN-SUFFIX,ectencent.cn
 DOMAIN-SUFFIX,ectencent.com.cn
 DOMAIN-SUFFIX,edgeone.cool
@@ -144,6 +145,7 @@ DOMAIN-SUFFIX,gcloudcstestonly.com
 DOMAIN-SUFFIX,gclouddolphin.com
 DOMAIN-SUFFIX,gcloudsdk.com
 DOMAIN-SUFFIX,gcloudsvcs.com
+DOMAIN-SUFFIX,gdt.qq.com
 DOMAIN-SUFFIX,ggoplay.com
 DOMAIN-SUFFIX,ggowan.com
 DOMAIN-SUFFIX,gitdrone.cn
@@ -467,7 +469,6 @@ DOMAIN-SUFFIX,testwaf.com
 DOMAIN-SUFFIX,texasholdemcup.cn
 DOMAIN-SUFFIX,texasholdemcup.com
 DOMAIN-SUFFIX,texasholdemcup.net
-DOMAIN-SUFFIX,tfogc.com
 DOMAIN-SUFFIX,tgovcloud.com
 DOMAIN-SUFFIX,tidaas.com
 DOMAIN-SUFFIX,timatrix.com.cn

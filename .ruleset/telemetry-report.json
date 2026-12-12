@@ -1100,6 +1100,7 @@
       "retained_in": "Ads"
     }
   ],
+  "business_exemptions": [],
   "source_attribute": "@telemetry",
   "upstream_raw_records": 243,
   "upstream_raw_types": {

@@ -1,2 +1,1 @@
-DOMAIN,klarna.com
-DOMAIN,www.klarna.com
+DOMAIN-SUFFIX,klarna.com

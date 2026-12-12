@@ -1,3 +1,4 @@
+host,anthropic-com.ghost.io,proxy
 host,anthropic.auth0.com,proxy
 host,anthropic.com.cdn.cloudflare.net,proxy
 host,anthropic.imgix.net,proxy
@@ -21,3 +22,6 @@ host-suffix,claudemcpcontent.com,proxy
 host-suffix,claudepages.dev,proxy
 host-suffix,claudestudio.com,proxy
 host-suffix,claudeusercontent.com,proxy
+ip-cidr,153.61.224.0/22,proxy,no-resolve
+ip-cidr,160.79.104.0/23,proxy,no-resolve
+ip6-cidr,2607:6bc0::/48,proxy,no-resolve

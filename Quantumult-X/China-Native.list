@@ -2994,6 +2994,7 @@ host-suffix,ad-98monitor.com,direct
 host-suffix,ad-diamond.cn,direct
 host-suffix,ad-diamond.com,direct
 host-suffix,ad-scope.com.cn,direct
+host-suffix,ad.weixin.qq.com,direct
 host-suffix,ad64.cn,direct
 host-suffix,ad720.com,direct
 host-suffix,ad9377.com,direct
@@ -7471,7 +7472,6 @@ host-suffix,cdnsvc.com,direct
 host-suffix,cdntip.com,direct
 host-suffix,cdntipbak.com,direct
 host-suffix,cdntips.com,direct
-host-suffix,cdntips.net,direct
 host-suffix,cdnv1.cn,direct
 host-suffix,cdnv1.net,direct
 host-suffix,cdnv2.cn,direct
@@ -9352,7 +9352,6 @@ host-suffix,cnza71v5.com,direct
 host-suffix,cnzsqh.com,direct
 host-suffix,cnzsqh.hk,direct
 host-suffix,cnzxsoft.com,direct
-host-suffix,cnzz.com,direct
 host-suffix,cnzz.net,direct
 host-suffix,co-linker.com,direct
 host-suffix,co-luckey.com,direct
@@ -9619,7 +9618,6 @@ host-suffix,cozetest2.cn,direct
 host-suffix,cozetest3.cn,direct
 host-suffix,cpa.org.cn,direct
 host-suffix,cpapd.org.cn,direct
-host-suffix,cpatrk.net,direct
 host-suffix,cpatutor.cn,direct
 host-suffix,cpay-service.cn,direct
 host-suffix,cpay-service.com,direct
@@ -12337,6 +12335,7 @@ host-suffix,e-yao.com.cn,direct
 host-suffix,e-yoo.cn,direct
 host-suffix,e-yoo.com,direct
 host-suffix,e-youngo.com,direct
+host-suffix,e.qq.com,direct
 host-suffix,e06fy.cn,direct
 host-suffix,e0n.cn,direct
 host-suffix,e114.so,direct
@@ -15232,6 +15231,7 @@ host-suffix,gdsdays.com,direct
 host-suffix,gdsmarthome.org.cn,direct
 host-suffix,gdsnm.net,direct
 host-suffix,gdszsrcw.com,direct
+host-suffix,gdt.qq.com,direct
 host-suffix,gdtadx.com,direct
 host-suffix,gdte.org.cn,direct
 host-suffix,gdtengnan.com,direct
@@ -15324,7 +15324,6 @@ host-suffix,genwoxue365.com,direct
 host-suffix,geometryauto.com,direct
 host-suffix,geossl.cn,direct
 host-suffix,geostudio.cc,direct
-host-suffix,gepush.com,direct
 host-suffix,geqtpeivc.com,direct
 host-suffix,geqxiu.cn,direct
 host-suffix,gerouji.com,direct
@@ -15344,8 +15343,6 @@ host-suffix,getlight.cn,direct
 host-suffix,getsays.cn,direct
 host-suffix,getsays.com,direct
 host-suffix,getui.cn,direct
-host-suffix,getui.com,direct
-host-suffix,getui.net,direct
 host-suffix,gevcay.cn,direct
 host-suffix,gewara.cn,direct
 host-suffix,gewara.com,direct
@@ -15446,7 +15443,6 @@ host-suffix,gigaget.com,direct
 host-suffix,gigpayroll.com,direct
 host-suffix,gijsq.com,direct
 host-suffix,gio.ren,direct
-host-suffix,giocdn.com,direct
 host-suffix,gionee-watch.cn,direct
 host-suffix,giosoer.cn,direct
 host-suffix,gip100.cn,direct
@@ -15939,7 +15935,6 @@ host-suffix,grouppic.cn,direct
 host-suffix,groupyun.com,direct
 host-suffix,growin.cn,direct
 host-suffix,growingio.cn,direct
-host-suffix,growingio.com,direct
 host-suffix,growlaxy.com,direct
 host-suffix,growpalapp.com,direct
 host-suffix,growphys.com,direct
@@ -19421,7 +19416,6 @@ host-suffix,igetget.cn,direct
 host-suffix,igetget.com,direct
 host-suffix,igetui.com,direct
 host-suffix,igetup.cn,direct
-host-suffix,igexin.com,direct
 host-suffix,igkzuwbdo.com,direct
 host-suffix,ign.com.cn,direct
 host-suffix,igo5q36ivt234.com,direct
@@ -20042,7 +20036,6 @@ host-suffix,ipetapi.com,direct
 host-suffix,ipfuyang.cn,direct
 host-suffix,iphoneche.cn,direct
 host-suffix,iphoto.ly,direct
-host-suffix,ipinyou.com,direct
 host-suffix,ipinyou.com.cn,direct
 host-suffix,ipip.net,direct
 host-suffix,ipivi.org,direct
@@ -22302,7 +22295,6 @@ host-suffix,kehuku.cn,direct
 host-suffix,kehuzhichi.com,direct
 host-suffix,kehuzhichi.net,direct
 host-suffix,kei1v6.cn,direct
-host-suffix,kejet.net,direct
 host-suffix,kejinshou.com,direct
 host-suffix,kejinxia.com,direct
 host-suffix,kejixia.cn,direct
@@ -25764,7 +25756,6 @@ host-suffix,miaoxiaocheng.com,direct
 host-suffix,miaoya.cn,direct
 host-suffix,miaoyanai.com,direct
 host-suffix,miaoyun.link,direct
-host-suffix,miaozhen.com,direct
 host-suffix,miaozilla.com,direct
 host-suffix,miaoziyu.com,direct
 host-suffix,miboi.com,direct
@@ -27405,7 +27396,6 @@ host-suffix,netstatic.net,direct
 host-suffix,netuwang.cn,direct
 host-suffix,network5.cn,direct
 host-suffix,networkbench.cn,direct
-host-suffix,networkbench.com,direct
 host-suffix,networkcard123.com,direct
 host-suffix,networksim123.com,direct
 host-suffix,netyu.com.cn,direct
@@ -30793,7 +30783,6 @@ host-suffix,qtlgslb.cn,direct
 host-suffix,qtlgslbcn.com,direct
 host-suffix,qtlgslbcn.info,direct
 host-suffix,qtlgslbcn.net,direct
-host-suffix,qtmojo.com,direct
 host-suffix,qtmsn.com,direct
 host-suffix,qtngm.com,direct
 host-suffix,qtonghua.com,direct
@@ -35755,9 +35744,7 @@ host-suffix,talk-guru.com,direct
 host-suffix,talk.ai,direct
 host-suffix,talkershow.com,direct
 host-suffix,talkingdata.cn,direct
-host-suffix,talkingdata.com,direct
 host-suffix,talkingdata.com.cn,direct
-host-suffix,talkingdata.net,direct
 host-suffix,talkinggame.com,direct
 host-suffix,talkinggenie.com,direct
 host-suffix,talkingnews.net,direct
@@ -36802,7 +36789,6 @@ host-suffix,tendbcluster.net,direct
 host-suffix,tendcloud.cn,direct
 host-suffix,tendcloud.com,direct
 host-suffix,tenddata.cn,direct
-host-suffix,tenddata.com,direct
 host-suffix,tenddata.com.cn,direct
 host-suffix,tenddata.net,direct
 host-suffix,tendis.cn,direct
@@ -36900,7 +36886,6 @@ host-suffix,tfcaijing.com,direct
 host-suffix,tfent.cn,direct
 host-suffix,tfentfamily.cn,direct
 host-suffix,tfgvb.com,direct
-host-suffix,tfogc.com,direct
 host-suffix,tfogc.net,direct
 host-suffix,tfol.net,direct
 host-suffix,tfryb.cn,direct
@@ -38203,7 +38188,6 @@ host-suffix,tuhu.org,direct
 host-suffix,tuhu.vip,direct
 host-suffix,tuhuyun.cn,direct
 host-suffix,tuia-pre.cn,direct
-host-suffix,tuia.cn,direct
 host-suffix,tuiaaaa.cn,direct
 host-suffix,tuiaaaa.com,direct
 host-suffix,tuiaaab.cn,direct
@@ -44813,7 +44797,6 @@ host-suffix,yiqianbao.com,direct
 host-suffix,yiqiapp.cn,direct
 host-suffix,yiqibuduoduo.com,direct
 host-suffix,yiqichuxing.net,direct
-host-suffix,yiqifa.com,direct
 host-suffix,yiqifa.org,direct
 host-suffix,yiqifu.com,direct
 host-suffix,yiqihuihui.com,direct

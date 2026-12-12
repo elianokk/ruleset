@@ -1,3 +1,6 @@
+host,copilotprodattachments.blob.core.windows.net,proxy
+host,production-copilot-host-westus.webpubsub.azure.com,proxy
+host,sydney.bing.com,proxy
 host-suffix,copilot-stg.com,proxy
 host-suffix,copilot.cloud.microsoft,proxy
 host-suffix,copilot.com,proxy

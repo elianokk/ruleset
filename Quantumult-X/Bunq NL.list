@@ -1,2 +1,1 @@
-host,bunq.com,proxy
-host,www.bunq.com,proxy
+host-suffix,bunq.com,proxy

@@ -1,8 +1,6 @@
 domain_set:
-  - alchemy.com
   - alchemyapi.io
   - ankr.com
-  - arbiscan.io
   - bybit-exchange.github.io
   - bybit.ada.support
   - chain.link
@@ -16,10 +14,7 @@ domain_set:
   - hashkey.com
   - helius.dev
   - helius.xyz
-  - jup.ag
-  - keplr.app
   - keyst.one
-  - ledger.com
   - lido.fi
   - makerdao.com
   - mempool.space
@@ -27,25 +22,13 @@ domain_set:
   - onekey.zendesk.com
   - pancake.xyz
   - pancakeswap.finance
-  - phantom.app
-  - phantom.com
-  - quicknode.com
-  - rabby.io
-  - rainbow.me
-  - raydium.io
-  - safe.global
   - sky.money
-  - solscan.io
   - straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
   - upbit.com
-  - www.alchemy.com
   - www.ankr.com
   - www.compound.xyz
   - www.hashkey.com
   - www.helius.dev
-  - www.keplr.app
-  - www.ledger.com
-  - www.quicknode.com
   - www.upbit.com
   - zftksc.cdn-settings.appsflyersdk.com
   - zftksc.launches.appsflyersdk.com
@@ -53,9 +36,14 @@ domain_set:
 domain_suffix_set:
   - 1inch.io
   - aave.com
+  - alchemy.com
+  - arbiscan.io
   - asproex.com
   - asproexapi.com
+  - backpack.app
+  - backpack.exchange
   - base.org
+  - basescan.org
   - bestchange.com
   - bestchange.net
   - bestchange.ru
@@ -68,6 +56,8 @@ domain_suffix_set:
   - binance.me
   - binance.net
   - binance.org
+  - binance.th
+  - binance.tr
   - binance.us
   - binance.vision
   - binanceapi.com
@@ -89,6 +79,7 @@ domain_suffix_set:
   - binancezh.sh
   - binancezh.top
   - bingx.com
+  - birdeye.so
   - bisq.io
   - bisq.network
   - bitbank.cc
@@ -98,17 +89,21 @@ domain_suffix_set:
   - bitflyer.com
   - bitflyer.jp
   - bitget.com
+  - bitkeep.com
   - bitlayer.org
+  - bitmart.com
   - bitmex.com
   - bitquick.co
   - bitsquare.io
   - bitstamp.net
   - bittrex.com
+  - bitunix.com
   - blast.io
   - blockchain.com
   - blockchair.com
   - blockchair.net
   - blockfrost.io
+  - blofin.com
   - bmwweb.solutions
   - bnappweb.black
   - bnbchain.org
@@ -117,18 +112,24 @@ domain_suffix_set:
   - bsappapi.cc
   - bsappapi.com
   - bscdnweb.com
+  - bscscan.com
   - btcbox.co.jp
   - byabcde.com
   - byapis.com
   - byapps.net
   - bybdc6.com
   - bybit-global.com
+  - bybit-tr.com
+  - bybit.ae
   - bybit.biz
   - bybit.cloud
   - bybit.com
   - bybit.eu
+  - bybit.id
   - bybit.kz
   - bybit.org
+  - bybit.tr
+  - bybitgeorgia.ge
   - bybitglobal.com
   - bycbe.com
   - bycsi.com
@@ -137,10 +138,12 @@ domain_suffix_set:
   - bytick.com
   - cex.io
   - chainid.network
+  - chainlist.org
   - clearpool.finance
   - coinalyze.net
   - coinbase.com
   - coindesk.com
+  - coinex.com
   - coingate.com
   - coingecko.com
   - coinglass.com
@@ -150,6 +153,7 @@ domain_suffix_set:
   - coinonecore.com
   - coinonecorp.com
   - coredao.org
+  - cosmos.network
   - crypto.com
   - cryptocompare.com
   - cryptoid.info
@@ -162,12 +166,14 @@ domain_suffix_set:
   - delets.online
   - deribit.com
   - devcon.org
+  - dexscreener.com
   - dogecoin.com
   - drpc.org
   - dydx.exchange
   - ethereum.foundation
   - ethereum.org
   - etherscan.io
+  - exodus.com
   - fantom.foundation
   - fantom.network
   - fiat24.com
@@ -181,6 +187,7 @@ domain_suffix_set:
   - gateimg.com
   - gateio.live
   - gateio.services
+  - geckoterminal.com
   - gemini.com
   - gmgn.ai
   - guardarian.com
@@ -199,11 +206,19 @@ domain_suffix_set:
   - infura.io
   - invity.io
   - isafepal.com
+  - jup.ag
+  - keeperwallet.com
+  - keplr.app
   - kraken.com
   - kraken.onl
   - kucoin.com
+  - kucoin.com.tr
+  - kucoin.eu
   - kucoin.plus
   - kurs.expert
+  - lbank.com
+  - ledger.com
+  - ledgerwallet.com
   - lighter.exchange
   - lighter.xyz
   - litecoin.org
@@ -240,10 +255,18 @@ domain_suffix_set:
   - osl.com
   - paxful.com
   - payget.pro
+  - phantom.app
+  - phantom.com
+  - phemex.com
   - platov.co
+  - polygonscan.com
   - polymarket.com
+  - quicknode.com
+  - rabby.io
+  - rainbow.me
   - ramon.cash
   - ramon.money
+  - raydium.io
   - ripple.com
   - rsk.co
   - saasexch.cc
@@ -251,17 +274,27 @@ domain_suffix_set:
   - saasexch.com
   - saasexch.info
   - saasexch.io
+  - safe.global
   - safepal.com
   - satoshilabs.com
+  - solflare.com
   - solidifi.app
+  - solscan.io
   - stealthex.io
   - straitsx.com
   - taiko.xyz
+  - tangem.com
   - theblock.co
   - thirdweb.com
   - ton.org
   - toncenter.com
+  - tonhub.com
+  - tonkeeper.com
+  - trbinance.com
   - trezor.io
+  - trongrid.io
+  - tronlink.org
+  - tronscan.org
   - truefi.io
   - trustwallet.com
   - unisat.io
@@ -283,4 +316,5 @@ domain_suffix_set:
   - zb.com
   - zb.io
   - zb.live
+  - zerion.io
   - zklighter.elliot.ai

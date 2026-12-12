@@ -1,2 +1,1 @@
-host,klarna.com,proxy
-host,www.klarna.com,proxy
+host-suffix,klarna.com,proxy

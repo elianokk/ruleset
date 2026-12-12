@@ -3,6 +3,7 @@ host-suffix,97ting.com,direct
 host-suffix,acctdns.com,direct
 host-suffix,acctdns.net,direct
 host-suffix,acimg.cn,direct
+host-suffix,ad.weixin.qq.com,direct
 host-suffix,aegis.qq.com,direct
 host-suffix,aireads.cn,direct
 host-suffix,aitransfy.com,direct
@@ -30,7 +31,6 @@ host-suffix,cdndoctor.com,direct
 host-suffix,cdngot.com,direct
 host-suffix,cdntip.com,direct
 host-suffix,cdntips.com,direct
-host-suffix,cdntips.net,direct
 host-suffix,cdnv1.cn,direct
 host-suffix,cdnv2.cn,direct
 host-suffix,cdnv3.cn,direct
@@ -101,6 +101,7 @@ host-suffix,dnsv5.com,direct
 host-suffix,doh.pub,direct
 host-suffix,dot.pub,direct
 host-suffix,dothework.cn,direct
+host-suffix,e.qq.com,direct
 host-suffix,ectencent.cn,direct
 host-suffix,ectencent.com.cn,direct
 host-suffix,edgeone.cool,direct
@@ -144,6 +145,7 @@ host-suffix,gcloudcstestonly.com,direct
 host-suffix,gclouddolphin.com,direct
 host-suffix,gcloudsdk.com,direct
 host-suffix,gcloudsvcs.com,direct
+host-suffix,gdt.qq.com,direct
 host-suffix,ggoplay.com,direct
 host-suffix,ggowan.com,direct
 host-suffix,gitdrone.cn,direct
@@ -467,7 +469,6 @@ host-suffix,testwaf.com,direct
 host-suffix,texasholdemcup.cn,direct
 host-suffix,texasholdemcup.com,direct
 host-suffix,texasholdemcup.net,direct
-host-suffix,tfogc.com,direct
 host-suffix,tgovcloud.com,direct
 host-suffix,tidaas.com,direct
 host-suffix,timatrix.com.cn,direct

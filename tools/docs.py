@@ -48,7 +48,6 @@ def save(path, text):
         text = center_tables(text)
     write_if_changed(ROOT / path, (text.rstrip() + '\n').encode('utf-8'))
 
-
 BEIJING = dt.timezone(dt.timedelta(hours=8), 'Asia/Shanghai')
 
 
@@ -172,10 +171,14 @@ def category_banners():
 
 
 def fine_summary(build, name, category, description):
-    names = ' · '.join(html.escape(r['name']) for r in fine_rows(build, category))
-    alternative = html.escape(CATEGORY_EMOJI[category] + ' ' + display_category(category) + '：' + description, quote=True)
-    return (f'<details>\n<summary><picture><img src="{category_asset(name)}" alt="{alternative}" width="94%" align="center"></picture></summary>\n\n'
-            '<sub>' + names + '</sub>\n\n</details>')
+    rows = fine_rows(build, category)
+    names = ' · '.join(html.escape(r['name']) for r in rows) or '暂未生成'
+    asset = category_asset(name)
+    # The SVG already contains the category name and description. Keep the native
+    # <details> marker and the image on one line; do not duplicate either in HTML.
+    return (f'<details>\n'
+            f'<summary><img src="{asset}" alt="{html.escape(display_category(category), quote=True)}" width="94%" align="middle"></summary>\n\n'
+            f'<sub>{names}</sub>\n\n</details>')
 
 
 def rule_file_counts(build):
@@ -200,28 +203,44 @@ def rule_file_counts(build):
 
 def homepage_subscriptions(build):
     _, raw = urls(build['repository'])
-    headers = ['客户端', '规则<br>格式'] + [('Pay<br>Intl' if c == 'Payments Intl' else html.escape(display_category(c)).replace(' ', '<br>')) for _, c, _ in MAIN] + ['文档']
-    column_labels = ['客户端', '规则格式'] + [display_category(c) for _, c, _ in MAIN] + ['文档']
-    rows = ['<table width="100%" align="center" class="subscription-grid">', '<thead><tr>' +
-            ''.join(f'<th align="center" title="{html.escape(full_label, quote=True)}">{heading}</th>' for heading, full_label in zip(headers, column_labels)) + '</tr></thead>', '<tbody>']
+    short_category = lambda category: 'Pay' if category == 'Payments Intl' else category.removesuffix(' Intl')
+    headers = ['客户端', '规则<br>格式'] + [html.escape(short_category(category)).replace(' ', '<br>') for _, category, _ in MAIN] + ['文档']
+    column_labels = ['客户端', '规则格式'] + [short_category(category) for _, category, _ in MAIN] + ['文档']
+    rows = [
+        '<div align="center">',
+        '<table width="100%" class="subscription-grid">',
+        '<thead><tr>' + ''.join(
+            f'<th align="center" title="{html.escape(full_label, quote=True)}">{heading}</th>'
+            for heading, full_label in zip(headers, column_labels)
+        ) + '</tr></thead>',
+        '<tbody>',
+    ]
     for client, ext in CLIENTS.items():
-        client_label = {'Quantumult-X': 'Quantumult<br>X', 'Shadowrocket': 'Shadow<br>rocket'}.get(client, html.escape(label(client)))
+        client_label = html.escape(label(client))
         formats = [ext]
-        if client in {'Mihomo', 'Stash'}:
-            formats.append('.yaml')
         if client == 'sing-box':
             formats.append('.json')
-        cells = [client_label, '<br>'.join(formats)]
+        cells = [f'<strong>{client_label}</strong>', '<br>'.join(formats)]
         for name, _, _ in MAIN:
             base = f'{raw}/{client}/{quote(name, safe="")}'
             if client == 'sing-box':
-                value = f'<a href="{base}.srs">SRS</a><br><a href="{base}.json">JSON</a>'
+                value = f'<a href="{base}.srs">SRS</a> · <a href="{base}.json">JSON</a>'
+            elif client in {'Mihomo', 'Stash'}:
+                value = f'<a href="{base}.mrs">DOMAIN</a>'
+                artifacts = rows_by_name(build).get(name, {}).get('client_artifacts', {}).get(client, [])
+                if any(path.endswith('-IP.mrs') for path in artifacts):
+                    value += f'<br><a href="{base}-IP.mrs">IP-CIDR</a>'
             else:
                 value = f'<a href="{base}{ext}">订阅</a>'
-            cells.append(value)
-        cells.append(f'<a href="{client}/README.md">README</a>')
-        rows.append('<tr>' + ''.join(f'<td align="center" data-label="{html.escape(full_label, quote=True)}">{cell}</td>' for full_label, cell in zip(column_labels, cells)) + '</tr>')
-    rows += ['</tbody>', '</table>']
+            cells.append(f'<small>{value}</small>')
+        cells.append(f'<small><a href="{client}/README.md">README</a></small>')
+        rows.append(
+            '<tr>' + ''.join(
+                f'<td align="center" data-label="{html.escape(full_label, quote=True)}">{cell}</td>'
+                for full_label, cell in zip(column_labels, cells)
+            ) + '</tr>'
+        )
+    rows += ['</tbody>', '</table>', '</div>']
     return '\n'.join(rows)
 
 
@@ -246,7 +265,7 @@ def source_table():
 | [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | GeoSite 分类与平台细则交叉验证、新类别和平台候选发现 | 与 V2Fly 存在聚合血缘；差异先进入候选，不重复作为独立归属证据 |
 | [fastoo](https://www.nodeseek.com/space/6028) | 交叉验证补全 | 纯域名，无品牌或属性标签 |
 | [SukkaW/Surge](https://github.com/SukkaW/Surge) | 提交与变更文件的发现、冲突信号 | 读取提交与变更文件记录 |
-| [DMaiGit/agh-rules-cn](https://github.com/DMaiGit/agh-rules-cn) | Ads / Telemetry 变化发现与业务放行审计 | `rules.txt`、`watchlist.txt`、`user_rules.yaml`、`business_allow.yaml`；仅作候选与审计，不直接覆盖正式分流 |
+| [DMaiGit/agh-rules-cn](https://github.com/DMaiGit/agh-rules-cn) | Ads / Telemetry 变化发现与业务放行审计 | `rules.txt`、`watchlist.txt` 用于变化发现；`user_rules.yaml` 生成普通业务规则，并优先排除 Ads / Telemetry 冲突；`business_allow.yaml` 保留作审计，不继承其策略名 |
 | [zfdang/clash-ruleset-ai-providers](https://github.com/zfdang/clash-ruleset-ai-providers) | AI 平台域名差异与 IP 候选发现 | OpenAI、Anthropic、Antigravity；明确的厂商专属域名可增量纳入，IP 单独留在候选审计 |
 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 国内 DNS 加速覆盖差集提示 | `accelerated-domains.china.conf` |
 | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) | Country.mmdb、GeoIP.dat、China CIDR | 同一锁定提交；Country-without-asn、增强 GeoIP.dat、text/cn.txt |
@@ -257,42 +276,76 @@ def source_table():
 def homepage(build):
     repo = build['repository']
     server, raw = urls(repo)
-    badge_base = 'https://img.shields.io/badge/'
-    count_json = quote(raw + '/.ruleset/rule-file-counts.json', safe='')
-    count_query = quote('$[\"clients\"][\"Quantumult-X\"][\"rule_sets\"]', safe='')
-    count_badge = badge_base + 'dynamic/json?url=' + count_json + '&query=' + count_query + '&label=' + quote('规则集合', safe='') + '&color=238636&style=flat-square'
-    badges = ('<p align="center">\n'
-              f'  <a href="{server}/{repo}/actions/workflows/build-and-publish.yml"><img src="{server}/{repo}/actions/workflows/build-and-publish.yml/badge.svg" alt="Build and publish rules"></a>\n'
-              f'  <a href="CATALOG.md"><img src="{count_badge}" alt="规则集合（Quantumult X 实际文件数）"></a>\n'
-              '</p>')
-    lines = ['<h1 align="center">🧭 ruleset</h1>', badges,
-             '自维护的分流规则仓库，适用于 Mihomo（Clash Meta）、Stash、Surge、Loon、Quantumult X、Egern、Shadowrocket、sing-box，提供国内直连、国际服务分流、PCDN 拦截、广告过滤与遥测拦截订阅；同时维护 Country MMDB、ASN MMDB、GeoIP、GeoSite 数据资源和共享图标库。',
-             '覆盖 AI、游戏、新闻、影音、社交、支付、加密资产与银行服务，按实际业务运营区域区分中国大陆业务与国际业务，分别整理平台细则与分类汇总。',
-             '<sub>注：广告过滤与遥测不完整。</sub>',
-             '---',
-             '## 📚 全部规则']
-    lines += [homepage_subscriptions(build),
-              f'订阅链接右键复制即可；规则文件统计八个客户端目录中的实际订阅文件，当前共 {build["rule_file_counts"]["rule_files"]:,} 个；同一规则的不同格式分别计数，不含文档、示例、图标与 Geo 数据。完整规则请查看[索引](CATALOG.md)。',
-              '## 🛠️ 维护方式',
-              '- **业务分区**：按实际运营区域划分中国大陆业务与国际业务。China 汇总大陆直连，China-Native 和 Foreign Direct 分别整理本土业务、外国企业的大陆业务；国际部分保留平台细则与八类汇总。',
-              '- **直连生命周期**：每天分批检查到期记录。连续 10 个自然日确认失败后，再于第 3、6、9 天观察；仍失败才移入确定失效文件。成功恢复会重置失败过程，暂存与确定失效记录分别保存。',
-              '- **谨慎判定失效**：先检查 DNS 解析器健康，再要求两个独立解析器共同返回 NXDOMAIN。超时、SERVFAIL、HTTP 403/404 或 ping 不通均不直接判死；DNS 存活也不等于已证明中国大陆网络可直连。',
-              '- **新平台与变化发现**：完整展开 V2Fly 相关分类，自动为新增平台生成细则；MetaCubeX 分类差异、SukkaW 提交变化、agh-rules-cn 的广告与遥测变化、AI provider 集合差异和国内 DNS 覆盖差集进入候选与冲突审计。同源转抄不重复计算为独立证据；所有上游文件在 source-dispositions 清单中都有去向。',
-              '- **增量构建与去重**：记录来源版本及编译输入摘要，复用未变化的 MRS / SRS；PCDN、Ads、Telemetry 的域名从分流集合中去重，避免同时出现在拦截与放行规则中。',
-              '- **规则与 IP 数据**：普通分流规则目前以域名、后缀为主；China 汇总同时加入锁定上游的 IPv4/IPv6 CIDR，APNs 细则包含明确来源的固定 IP。IP 候选与已确认规则分开保存，不会把一次 DNS 解析、ASN 整段或 ping 结果直接当作平台归属。',
-              '## 🌐 八类汇总']
+    badge_data = quote(raw + '/.ruleset/rule-file-counts.json', safe='')
+    query = quote('$["clients"]["Quantumult-X"]["rule_sets"]', safe='')
+    badge = f'https://img.shields.io/badge/dynamic/json?url={badge_data}&query={query}&label=%E8%A7%84%E5%88%99%E9%9B%86%E5%90%88&color=238636&style=flat-square'
+    badges = (
+        '<p align="center">\n'
+        f'  <a href="{server}/{repo}/actions/workflows/build-and-publish.yml"><img src="{server}/{repo}/actions/workflows/build-and-publish.yml/badge.svg" alt="Build and publish rules"></a>\n'
+        f'  <a href="CATALOG.md"><img src="{badge}" alt="规则集合（Quantumult X 实际文件数）"></a>\n'
+        '  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-7c3aed?style=flat-square" alt="GPL-3.0 license"></a>\n'
+        '</p>'
+    )
+    quick_links = (
+        '<p align="center"><a href="#-全部规则">📚 订阅入口</a> · '
+        '<a href="CATALOG.md">🗂️ 完整索引</a> · <a href="#-八类汇总">🌐 八类汇总</a> · '
+        '<a href="#-geo-数据">🧭 Geo 数据</a> · <a href="#-图标">🎨 图标</a></p>'
+    )
+    principles = '''<table width="100%">
+<tr>
+<td align="center" width="50%"><strong>🧭 按区域分流</strong><br><sub>区分中国大陆本土业务、外国企业大陆业务与国际业务；同一品牌按业务区域分别整理。</sub></td>
+<td align="center" width="50%"><strong>🔬 多源发现，交叉复核</strong><br><sub>跟踪上游变化，按证据确认归属；同源转载不重复计为独立证据。</sub></td>
+</tr>
+<tr>
+<td align="center"><strong>🫀 直连生命周期</strong><br><sub>连续 10 个自然日失败后，在第 3、6、9 天继续观察；仍失败才进入确定失效记录，恢复则重置。</sub></td>
+<td align="center"><strong>🧹 规则分层与去重</strong><br><sub>PCDN、广告与遥测按明确规则去重；业务必需放行项保留为普通规则，不进入广告与遥测拦截。</sub></td>
+</tr>
+<tr>
+<td align="center"><strong>🧱 IP 归属</strong><br><sub>仅纳入有明确来源、可追溯的平台 IPv4/IPv6 地址，并汇入对应细则与八类汇总。</sub></td>
+<td align="center"><strong>⚡ 增量构建</strong><br><sub>保存来源快照、输入摘要和生命周期状态；规则未变时复用已有文件。</sub></td>
+</tr>
+</table>'''
+    geo_table = f'''<table width="100%">
+<thead><tr><th align="center">资源</th><th align="center">用途</th><th align="center">订阅 / 下载</th></tr></thead>
+<tbody>
+<tr><td align="center"><strong>Country.mmdb</strong></td><td align="center">国家与地区 IP 判断</td><td align="center"><a href="{raw}/Geo/Country.mmdb">下载</a></td></tr>
+<tr><td align="center"><strong>ASN.mmdb</strong></td><td align="center">ASN 与网络组织查询</td><td align="center"><a href="{raw}/Geo/ASN.mmdb">下载</a></td></tr>
+<tr><td align="center"><strong>GeoIP.dat</strong></td><td align="center">DAT 格式 GeoIP 数据</td><td align="center"><a href="{raw}/Geo/GeoIP.dat">下载</a></td></tr>
+<tr><td align="center"><strong>GeoSite.dat</strong></td><td align="center">本仓库分类与域名集合</td><td align="center"><a href="{raw}/Geo/GeoSite.dat">下载</a></td></tr>
+</tbody>
+</table>'''
+    sources = re.findall(r'^\|\s*(\[[^\]]+\]\([^\)]+\))\s*\|', source_table(), re.M)
+    sources += ['[Claude](https://platform.claude.com/docs/en/api/ip-addresses)',
+                '[Telegram](https://core.telegram.org/resources/cidr.txt)',
+                '[Stripe](https://docs.stripe.com/ips)']
+    lines = [
+        '<h1 align="center">🧭 ruleset</h1>',
+        '<p align="center"><strong>分流规则 · Geo 数据 · 共享图标</strong><br><sub>Mihomo（Clash Meta）、Stash、Surge、Loon、Quantumult X、Egern、Shadowrocket、sing-box</sub></p>',
+        badges,
+        '各大平台的分流规则，覆盖 AI、游戏、新闻、影音、社交、支付、加密资产与银行服务；维护 Country MMDB、ASN MMDB、GeoIP、GeoSite 数据资源和共享图标库。',
+        quick_links,
+        '---',
+        '## 📚 全部规则',
+        '汇总规则均排除国内服务（详见八类汇总），点击“订阅”打开原始规则，右键复制地址。完整规则见[索引](CATALOG.md)。',
+        homepage_subscriptions(build),
+        '---',
+        '## 🌐 八类汇总',
+    ]
     lines += [fine_summary(build, name, category, description) for name, category, description in MAIN]
-    lines += ['---', '## 🌍 Geo 数据',
-              f'[Country.mmdb]({raw}/Geo/Country.mmdb) · [ASN.mmdb]({raw}/Geo/ASN.mmdb) · [GeoIP.dat]({raw}/Geo/GeoIP.dat) · [GeoSite.dat]({raw}/Geo/GeoSite.dat)',
-              '[IP 数据来源、规则边界与构建方法](docs/IP-SOURCES.md)',
-              '## 🎨 图标',
-              '图标均为1024px × 1024px的高清图标，订阅链接为：',
-              f'> [{raw}/icons/icons.json]({raw}/icons/icons.json)',
-              '## 🔄 自动更新',
-              '每天北京时间 03:30 自动更新。账户名和仓库名由构建环境读取，生成对应的订阅地址；将图片上传到 icons/ 后，自动更新共享图标订阅。',
-              '## 🤝 致谢', source_table(),
-              '[上游标签索引](docs/UPSTREAM-TAGS.md) · [来源分工](docs/SOURCES.md) · [GPL-3.0](LICENSE) · [授权与署名](NOTICE.md)',
-              f'反馈规则问题时，请在 [Issues]({server}/{repo}/issues) 附上客户端、规则名和相关域名。']
+    lines += [
+        '## 🌍 Geo 数据',
+        geo_table,
+        '[IP 数据来源、规则边界与构建方法](docs/IP-SOURCES.md)',
+        '## 🎨 图标',
+        '<table width="100%"><tr><td align="center" width="28%"><strong>🖼️ 1024 × 1024</strong></td><td align="center"><strong>🔗 图标订阅</strong><br><small><a href="' + raw + '/icons/icons.json">' + raw + '/icons/icons.json</a></small></td></tr></table>',
+        '<sub>图标资源库主要用于分享与学习交流，切勿用于商业用途。</sub>',
+        '## 🧰 维护与构建',
+        '<table width="100%"><tr><td align="center" width="33%"><strong>🔎 发现</strong><br><sub>从上游跟踪新域名、新平台和分类变化。</sub></td><td align="center" width="33%"><strong>🧪 复核</strong><br><sub>记录来源、血缘、归属与冲突；待定项保留状态和依据。</sub></td><td align="center" width="33%"><strong>🚀 发布</strong><br><sub>分类与格式验证通过后，由 GitHub Actions 构建规则。</sub></td></tr></table>',
+        principles,
+        '<sub>死链判定使用健康 DNS 解析器的 NXDOMAIN 证据、连续失败天数与观察期，不用一次 ping 的结果判断。IP 也不因能 ping 通就归入某个平台。</sub>',
+        '## 🤝 特别鸣谢',
+        ' · '.join(sources),
+    ]
     save('README.md', '\n\n'.join(_paragraph_blocks(lines)))
 
 
@@ -325,7 +378,7 @@ def client_readme(build, client):
     for row in fine_rows(build):
         link = markdown_cell(subscription(build, client, row['name'], compact=True))
         lines.append(f'| {row["name"]} | {row["total"]:,} | {build["rule_update_dates"][row["name"]]} | {link} |')
-    lines += ['[致谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)']
+    lines += ['[特别鸣谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)']
     save(f'{client}/README.md', '\n\n'.join(_paragraph_blocks(lines)))
 
 
@@ -350,7 +403,7 @@ def source_docs(build):
     lock = json.loads((STATE / 'source-lock.json').read_text('utf-8'))
     commit = lock['primary']['commit']
     categories = [name for name in source.direct if name.startswith('category-')]
-    lines = ['# 致谢', '[返回首页](../README.md) · [全部标签索引](UPSTREAM-TAGS.md) · [IP 体系方法](IP-SOURCES.md)', source_table(),
+    lines = ['# 特别鸣谢', '[返回首页](../README.md) · [全部标签索引](UPSTREAM-TAGS.md) · [IP 体系方法](IP-SOURCES.md)', source_table(),
              '## V2Fly 的文件标签与属性',
              f'当前固定提交 [`{commit[:12]}`](https://github.com/v2fly/domain-list-community/tree/{commit}/data) 解析出 {len(source.direct):,} 个文件或关联标签、{len(categories)} 个 category-* 分类，以及 {len(source.rules):,} 条原始记录。八类对应的上游分类会展开为平台细则与汇总；每个文件的生成、合并、汇总或范围外状态见[上游去向清单](../.ruleset/source-dispositions.json)。',
              '| 标记 | 含义与本仓库用法 | 原始记录数 |', '| --- | --- | ---: |',
@@ -366,7 +419,7 @@ def source_docs(build):
              '## 变化发现与证据',
              '[SukkaW/Surge](https://github.com/SukkaW/Surge) 同步时读取提交与变更文件记录；[dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) 用于加速覆盖差集。两者产生发现和复核信号，不自动覆盖既有业务边界。',
              '上游提交、哈希和血缘保存在 [.ruleset/source-lock.json](../.ruleset/source-lock.json)。每个 V2Fly 文件的生成、汇总、合并、排除或范围外状态见[上游去向清单](../.ruleset/source-dispositions.json)。MetaCubeX 独有文件与域名差异保存在候选清单，供后续分类复核，不直接覆盖正式规则。官方声明、技术关联与受控实测按证据强度复核；社区分类本身不等于逐域名官方确权。',
-             '[MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 GeoSite `.list` 会展开 include 后与 V2Fly 的细则和分类逐文件、逐条目对比；仅记录差异与遗漏候选，不自动采纳，也不重复计为独立归属证据。agh-rules-cn 的 `rules.txt` 只进入 Ads / Telemetry 差异报告，`user_rules.yaml` 与 `business_allow.yaml` 保留为业务放行审计；AI provider 仓库的官方出口 IP 保存在 `ai-ip-candidates.json`，不混入域名 canonical。',
+             '[MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 GeoSite `.list` 会展开 include 后与 V2Fly 的细则和分类逐文件、逐条目对比；仅记录差异与遗漏候选，不自动采纳，也不重复计为独立归属证据。agh-rules-cn 的 `rules.txt` 只进入 Ads / Telemetry 差异报告，`user_rules.yaml` 的必需放行域名生成普通规则并从 Ads / Telemetry 排除；宽后缀冲突也会移除并记录。`business_allow.yaml` 仅作审计；AI provider 仓库的官方出口 IP 保存在 `ai-ip-candidates.json`，不混入域名 canonical。',
              '[授权与署名](../NOTICE.md) · [PCDN 组件授权](../licenses/pcdn/NOTICE.md)']
     save('docs/SOURCES.md', '\n\n'.join(_paragraph_blocks(lines)))
     index = {'repository': 'v2fly/domain-list-community', 'commit': commit, 'attribute_records': dict(attrs), 'tags': []}
@@ -529,7 +582,6 @@ def generate(build):
     notice = ROOT / 'NOTICE.md'
     if notice.exists():
         save('NOTICE.md', notice.read_text('utf-8-sig'))
-
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()

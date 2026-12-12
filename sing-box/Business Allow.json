@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "ad.toutiao.com",
+        "ad.weixin.qq.com",
+        "ads-api.tiktok.com",
+        "ads-sg.business-tiktok.com",
+        "ads-twitter.com",
+        "ads-va.business-tiktok.com",
+        "ads.google.com",
+        "ads.tiktok.com",
+        "adservice.google.com",
+        "aedns.weixin.qq.com",
+        "amazon-adsystem.com",
+        "an.facebook.com",
+        "analytics.tiktok.com",
+        "business-api.tiktok.com",
+        "dns.iqiyi.com",
+        "dns.weixin.qq.com.cn",
+        "e.kuaishou.com",
+        "e.qq.com",
+        "gdt.qq.com",
+        "googleads.g.doubleclick.net",
+        "googleadservices.com",
+        "googlesyndication.com",
+        "googletagmanager.com",
+        "graph.instagram.com",
+        "metacubex.one",
+        "sc-static.net",
+        "tliveapp.com",
+        "tr.facebook.com"
+      ]
+    }
+  ]
+}

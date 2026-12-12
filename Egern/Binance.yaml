@@ -12,6 +12,8 @@ domain_suffix_set:
   - binance.me
   - binance.net
   - binance.org
+  - binance.th
+  - binance.tr
   - binance.us
   - binance.vision
   - binanceapi.com
@@ -46,3 +48,4 @@ domain_suffix_set:
   - saasexch.com
   - saasexch.info
   - saasexch.io
+  - trbinance.com

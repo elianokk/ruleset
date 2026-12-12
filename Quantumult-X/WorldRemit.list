@@ -1,2 +1,1 @@
-host,worldremit.com,proxy
-host,www.worldremit.com,proxy
+host-suffix,worldremit.com,proxy

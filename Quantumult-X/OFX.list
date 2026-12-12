@@ -1,2 +1,1 @@
-host,ofx.com,proxy
-host,www.ofx.com,proxy
+host-suffix,ofx.com,proxy

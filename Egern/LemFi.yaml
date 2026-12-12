@@ -1,0 +1,5 @@
+domain_set:
+  - lemfi.api.crowdin.com
+
+domain_suffix_set:
+  - lemfi.com

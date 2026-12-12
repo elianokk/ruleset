@@ -1,3 +1,2 @@
-host,alchemy.com,proxy
 host,alchemyapi.io,proxy
-host,www.alchemy.com,proxy
+host-suffix,alchemy.com,proxy

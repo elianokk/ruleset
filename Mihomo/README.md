@@ -6,21 +6,21 @@
 
 | 规则 | 规则条数 | 说明 | Mihomo |
 | :---: | :---: | :---: | :---: |
-| AI Intl | 264 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs) |
+| AI Intl | 278 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl-IP.mrs) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Games%20Intl.mrs) |
 | News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/News-Intl.mrs) |
 | Media Intl | 1,130 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Media%20Intl.mrs) |
-| Social Intl | 848 | 国际社交、即时通信与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl.mrs) |
-| Payments Intl | 627 | 国际支付、收单、电子钱包与汇款服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl.mrs) |
-| Crypto | 283 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Crypto.mrs) |
-| Banks | 622 | 各国和地区的知名银行服务，排除中国大陆 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Banks.mrs) |
+| Social Intl | 863 | 国际社交、即时通信与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl-IP.mrs) |
+| Payments Intl | 827 | 国际支付、收单、电子钱包与汇款服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl-IP.mrs) |
+| Crypto | 317 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Crypto.mrs) |
+| Banks | 625 | 各国和地区的知名银行服务，排除中国大陆 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Banks.mrs) |
 
 ## 🏠 直连集合
 
 | 规则 | 规则条数 | 说明 | Mihomo |
 | :---: | :---: | :---: | :---: |
-| China | 53,441 | 本土与外国企业大陆业务的直连合集 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-IP.mrs) |
-| China-Native | 47,718 | 中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-Native.mrs) |
+| China | 53,424 | 本土与外国企业大陆业务的直连合集 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-IP.mrs) |
+| China-Native | 47,701 | 中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-Native.mrs) |
 | Foreign Direct | 294 | 外国企业在中国大陆运营的业务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Foreign%20Direct.mrs) |
 
 ## 🛡️ 拦截集合
@@ -28,7 +28,7 @@
 | 规则 | 规则条数 | Mihomo |
 | :---: | :---: | :---: |
 | pcdn | 170 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/pcdn.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/pcdn.mrs) |
-| Ads | 841 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ads.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ads.mrs) |
+| Ads | 983 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ads.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ads.mrs) |
 | Telemetry | 45 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Telemetry.mrs) |
 
 ## 📋 平台细则
@@ -59,24 +59,26 @@
 | ABC News US | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ABC%20News%20US.mrs) |
 | Abema | 21 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Abema.mrs) |
 | ABN AMRO NL | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ABN%20AMRO%20NL.mrs) |
+| Ace Money Transfer | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ace%20Money%20Transfer.mrs) |
 | acfun | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/acfun.mrs) |
 | Activision | 21 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Activision.mrs) |
 | Activision Blizzard | 52 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Activision%20Blizzard.mrs) |
 | Adidas CN | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Adidas%20CN.mrs) |
 | Adyen | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Adyen.mrs) |
 | afdian | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/afdian.mrs) |
-| Affirm | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Affirm.mrs) |
+| Affirm | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Affirm.mrs) |
 | AFP | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AFP.mrs) |
-| Afterpay | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Afterpay.mrs) |
+| Afterpay | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Afterpay.mrs) |
 | agora | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/agora.mrs) |
 | aiqicha | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/aiqicha.mrs) |
 | airchina | 12 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/airchina.mrs) |
 | aisiku | 14 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/aisiku.mrs) |
 | aixcoder | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/aixcoder.mrs) |
+| AJ Bell | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AJ%20Bell.mrs) |
 | akiko | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/akiko.mrs) |
 | Al Jazeera | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Al%20Jazeera.mrs) |
-| Alchemy | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alchemy.mrs) |
-| Alibaba | 338 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alibaba.mrs) |
+| Alchemy | 2 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alchemy.mrs) |
+| Alibaba | 337 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alibaba.mrs) |
 | Alibaba Cloud | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alibaba%20Cloud.mrs) |
 | aligames | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/aligames.mrs) |
 | Alipay | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alipay.mrs) |
@@ -84,6 +86,7 @@
 | Alipay MO | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alipay%20MO.mrs) |
 | Aliyun | 63 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Aliyun.mrs) |
 | aliyun-drive | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/aliyun-drive.mrs) |
+| Alma | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alma.mrs) |
 | amap | 11 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/amap.mrs) |
 | Amazon Luna | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Amazon%20Luna.mrs) |
 | Amazon Music | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Amazon%20Music.mrs) |
@@ -93,7 +96,7 @@
 | anker | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/anker.mrs) |
 | Ankr | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ankr.mrs) |
 | Ant Afu | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ant%20Afu.mrs) |
-| Anthropic | 23 | 2026/12/12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Anthropic.mrs) |
+| Anthropic | 27 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Anthropic.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Anthropic-IP.mrs) |
 | ANZ AU | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ANZ%20AU.mrs) |
 | AP News | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AP%20News.mrs) |
 | apifox | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/apifox.mrs) |
@@ -106,13 +109,15 @@
 | Apple Podcasts | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Podcasts.mrs) |
 | Apple TV Plus | 8 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20TV%20Plus.mrs) |
 | Appledaily | 32 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Appledaily.mrs) |
+| AppleUpdate | 5 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AppleUpdate.mrs) |
 | applysquare | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/applysquare.mrs) |
-| Arbiscan | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Arbiscan.mrs) |
+| Arbiscan | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Arbiscan.mrs) |
 | Archiveofourown | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Archiveofourown.mrs) |
 | ArtStation | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ArtStation.mrs) |
 | Asahi Shimbun | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Asahi%20Shimbun.mrs) |
 | askdiandian | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/askdiandian.mrs) |
 | Asproex | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Asproex.mrs) |
+| Atlantic Money | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Atlantic%20Money.mrs) |
 | Attwatchtv | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Attwatchtv.mrs) |
 | Audible | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Audible.mrs) |
 | Augment Code | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Augment%20Code.mrs) |
@@ -120,6 +125,8 @@
 | AWS CN | 26 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AWS%20CN.mrs) |
 | Axios | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Axios.mrs) |
 | b3log | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/b3log.mrs) |
+| Backpack Exchange | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Backpack%20Exchange.mrs) |
+| Backpack Wallet | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Backpack%20Wallet.mrs) |
 | Bahamut | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bahamut.mrs) |
 | Baichuan | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baichuan.mrs) |
 | Baidu | 80 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baidu.mrs) |
@@ -137,6 +144,7 @@
 | Barclays GB | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Barclays%20GB.mrs) |
 | Barrons | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Barrons.mrs) |
 | Base Network | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Base%20Network.mrs) |
+| Basescan | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Basescan.mrs) |
 | BattlEye | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BattlEye.mrs) |
 | BBC | 28 | 2026/12/12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BBC.mrs) |
 | beisen | 8 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/beisen.mrs) |
@@ -146,17 +154,22 @@
 | Bethesda | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bethesda.mrs) |
 | Bilibili | 49 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bilibili.mrs) |
 | Bilibili Intl | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bilibili%20Intl.mrs) |
-| Binance | 45 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Binance.mrs) |
+| Billie | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Billie.mrs) |
+| Binance | 48 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Binance.mrs) |
+| Birdeye | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Birdeye.mrs) |
 | bitauto | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/bitauto.mrs) |
 | Bitcoin | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bitcoin.mrs) |
 | Bitfinex | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bitfinex.mrs) |
 | bitFlyer | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/bitFlyer.mrs) |
-| Bitget | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bitget.mrs) |
+| Bitget | 2 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bitget.mrs) |
+| BitMart | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BitMart.mrs) |
 | Bitsquare | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bitsquare.mrs) |
 | Bitstamp | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bitstamp.mrs) |
+| Bitunix | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bitunix.mrs) |
 | bjyouth | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/bjyouth.mrs) |
 | Black Forest Labs | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Black%20Forest%20Labs.mrs) |
 | Blizzard | 25 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Blizzard.mrs) |
+| BloFin | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BloFin.mrs) |
 | Bloomberg | 61 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bloomberg.mrs) |
 | Blue Archive | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Blue%20Archive.mrs) |
 | bluepoch | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/bluepoch.mrs) |
@@ -171,10 +184,12 @@
 | bootcdn | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/bootcdn.mrs) |
 | Boxun | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Boxun.mrs) |
 | Braintree | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Braintree.mrs) |
-| Bunq NL | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bunq%20NL.mrs) |
+| BscScan | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BscScan.mrs) |
+| Bunq NL | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bunq%20NL.mrs) |
 | Bushiroad | 32 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bushiroad.mrs) |
+| Business Allow | 28 | 2026/12/12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Business%20Allow.mrs) |
 | Business Insider | 16 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Business%20Insider.mrs) |
-| Bybit | 20 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bybit.mrs) |
+| Bybit | 25 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bybit.mrs) |
 | ByteDance | 845 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ByteDance.mrs) |
 | ByteDance AI Intl | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ByteDance%20AI%20Intl.mrs) |
 | C-SPAN | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/C-SPAN.mrs) |
@@ -195,12 +210,14 @@
 | CD Projekt | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CD%20Projekt.mrs) |
 | Cerebras | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cerebras.mrs) |
 | Chainlink | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Chainlink.mrs) |
+| Chainlist | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Chainlist.mrs) |
 | changyou | 9 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/changyou.mrs) |
 | chaoxing | 35 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/chaoxing.mrs) |
 | Chatterfly | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Chatterfly.mrs) |
 | Checkout.com | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Checkout.com.mrs) |
 | cheetahmobile | 11 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/cheetahmobile.mrs) |
 | Chesscom | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Chesscom.mrs) |
+| Chime | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Chime.mrs) |
 | China Construction Bank | 14 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China%20Construction%20Bank.mrs) |
 | China Education | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China%20Education.mrs) |
 | China Government | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China%20Government.mrs) |
@@ -214,6 +231,7 @@
 | chinatower | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/chinatower.mrs) |
 | chinaunicom | 20 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/chinaunicom.mrs) |
 | chinaz | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/chinaz.mrs) |
+| Chip | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Chip.mrs) |
 | CIBC CA | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CIBC%20CA.mrs) |
 | Citi HK | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Citi%20HK.mrs) |
 | Citibank CN | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Citibank%20CN.mrs) |
@@ -223,6 +241,7 @@
 | Civitai | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Civitai.mrs) |
 | ciweimao | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ciweimao.mrs) |
 | ClawHub Mirror | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ClawHub%20Mirror.mrs) |
+| Clearpay | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Clearpay.mrs) |
 | Cloudflare AI Gateway | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cloudflare%20AI%20Gateway.mrs) |
 | Cloudflare CN | 18 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cloudflare%20CN.mrs) |
 | Clubhouse | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Clubhouse.mrs) |
@@ -237,6 +256,7 @@
 | CodeRabbit | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CodeRabbit.mrs) |
 | coding | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/coding.mrs) |
 | Cohere | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cohere.mrs) |
+| CoinEx | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CoinEx.mrs) |
 | CoinGecko | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CoinGecko.mrs) |
 | CoinMarketCap | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CoinMarketCap.mrs) |
 | Coinone | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Coinone.mrs) |
@@ -247,6 +267,7 @@
 | Compound | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Compound.mrs) |
 | coolapk | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/coolapk.mrs) |
 | Copymanga | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Copymanga.mrs) |
+| Cosmos Network | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cosmos%20Network.mrs) |
 | cowlevel | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/cowlevel.mrs) |
 | cowtransfer | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/cowtransfer.mrs) |
 | Coze Intl | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Coze%20Intl.mrs) |
@@ -254,9 +275,13 @@
 | csdn | 16 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/csdn.mrs) |
 | Ctrip | 29 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ctrip.mrs) |
 | ctyun | 67 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ctyun.mrs) |
+| Currencies Direct | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Currencies%20Direct.mrs) |
+| CurrencyFair | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CurrencyFair.mrs) |
+| Current | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Current.mrs) |
 | Currenxie | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Currenxie.mrs) |
 | CurseForge | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CurseForge.mrs) |
 | Cursor | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cursor.mrs) |
+| Curve Card | 2 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Curve%20Card.mrs) |
 | Curve Finance | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Curve%20Finance.mrs) |
 | Cygames | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cygames.mrs) |
 | Dailymail | 17 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Dailymail.mrs) |
@@ -274,6 +299,7 @@
 | DeepWiki | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DeepWiki.mrs) |
 | Deezer | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Deezer.mrs) |
 | DeFiLlama | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DeFiLlama.mrs) |
+| DEGIRO | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DEGIRO.mrs) |
 | Dell CN | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Dell%20CN.mrs) |
 | deppon | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/deppon.mrs) |
 | Der Spiegel | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Der%20Spiegel.mrs) |
@@ -282,6 +308,7 @@
 | Deviantart | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Deviantart.mrs) |
 | Devin | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Devin.mrs) |
 | dewu | 44 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/dewu.mrs) |
+| DexScreener | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DexScreener.mrs) |
 | DiDi | 8 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DiDi.mrs) |
 | Dify Intl | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Dify%20Intl.mrs) |
 | Diners Club | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Diners%20Club.mrs) |
@@ -325,9 +352,11 @@
 | Espn | 11 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Espn.mrs) |
 | espressif | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/espressif.mrs) |
 | Ethereum | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ethereum.mrs) |
+| eToro | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/eToro.mrs) |
 | Eurogamer | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Eurogamer.mrs) |
 | Euronews | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Euronews.mrs) |
 | everbright | 15 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/everbright.mrs) |
+| Exodus | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Exodus.mrs) |
 | Facebook | 394 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Facebook.mrs) |
 | Facebook Messenger | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Facebook%20Messenger.mrs) |
 | FACEIT | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/FACEIT.mrs) |
@@ -339,9 +368,12 @@
 | Feishu | 84 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Feishu.mrs) |
 | fengxing | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/fengxing.mrs) |
 | Ficbook | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ficbook.mrs) |
+| Fidelity UK | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Fidelity%20UK.mrs) |
+| Finance Shared Endpoints | 6 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Finance%20Shared%20Endpoints.mrs) |
 | Financial Times | 22 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Financial%20Times.mrs) |
 | Fireworks AI | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Fireworks%20AI.mrs) |
 | Flipboard | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Flipboard.mrs) |
+| Floa | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Floa.mrs) |
 | flowus | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/flowus.mrs) |
 | focuschina | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/focuschina.mrs) |
 | Forbes | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Forbes.mrs) |
@@ -350,6 +382,7 @@
 | Fox | 245 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Fox.mrs) |
 | Fox News | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Fox%20News.mrs) |
 | fqnovel | 32 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/fqnovel.mrs) |
+| Freetrade | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Freetrade.mrs) |
 | Ftv | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ftv.mrs) |
 | Fusion Bank HK | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Fusion%20Bank%20HK.mrs) |
 | Gaijin | 13 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gaijin.mrs) |
@@ -359,11 +392,12 @@
 | Gannett | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gannett.mrs) |
 | Garena | 16 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Garena.mrs) |
 | Gate IO | 8 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gate%20IO.mrs) |
+| GeckoTerminal | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/GeckoTerminal.mrs) |
 | geetest | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/geetest.mrs) |
 | GeForce NOW | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/GeForce%20NOW.mrs) |
 | Gemini | 57 | 2026/12/12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gemini.mrs) |
 | Gemini Exchange | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gemini%20Exchange.mrs) |
-| getui | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/getui.mrs) |
+| getui | 3 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/getui.mrs) |
 | Gimy | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gimy.mrs) |
 | gitee | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/gitee.mrs) |
 | GitHub Copilot | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/GitHub%20Copilot.mrs) |
@@ -379,7 +413,7 @@
 | gree | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/gree.mrs) |
 | Groq | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Groq.mrs) |
 | Ground News | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ground%20News.mrs) |
-| growingio | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/growingio.mrs) |
+| growingio | 4 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/growingio.mrs) |
 | GRYPHLINE | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/GRYPHLINE.mrs) |
 | Guo | 21 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Guo.mrs) |
 | guokr | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/guokr.mrs) |
@@ -391,6 +425,7 @@
 | Hang Seng HK | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Hang%20Seng%20HK.mrs) |
 | hanyi | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/hanyi.mrs) |
 | Happy Horse | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Happy%20Horse.mrs) |
+| Hargreaves Lansdown | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Hargreaves%20Lansdown.mrs) |
 | Harpercollins | 20 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Harpercollins.mrs) |
 | HashKey Exchange | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/HashKey%20Exchange.mrs) |
 | Helius | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Helius.mrs) |
@@ -438,8 +473,11 @@
 | Infura | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Infura.mrs) |
 | Initium Media | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Initium%20Media.mrs) |
 | Instagram | 72 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Instagram.mrs) |
+| Instarem | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Instarem.mrs) |
 | Intel CN | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Intel%20CN.mrs) |
+| Interactive Investor | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Interactive%20Investor.mrs) |
 | intsig | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/intsig.mrs) |
+| InvestEngine | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/InvestEngine.mrs) |
 | ipip | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ipip.mrs) |
 | iQIYI | 9 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/iQIYI.mrs) |
 | iQIYI Intl | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/iQIYI%20Intl.mrs) |
@@ -447,6 +485,7 @@
 | Itch IO | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Itch%20IO.mrs) |
 | Itunes | 48 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Itunes.mrs) |
 | Iyf | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Iyf.mrs) |
+| J.P. Morgan Personal Investing | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/J.P.%20Morgan%20Personal%20Investing.mrs) |
 | Japan Times | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Japan%20Times.mrs) |
 | Jasper | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Jasper.mrs) |
 | JD | 243 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/JD.mrs) |
@@ -461,7 +500,7 @@
 | JPMorgan Chase US | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/JPMorgan%20Chase%20US.mrs) |
 | jtexpress | 22 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/jtexpress.mrs) |
 | juejin | 12 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/juejin.mrs) |
-| Jupiter Crypto | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Jupiter%20Crypto.mrs) |
+| Jupiter Crypto | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Jupiter%20Crypto.mrs) |
 | jushuitan | 24 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/jushuitan.mrs) |
 | jutongbao | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/jutongbao.mrs) |
 | KakaoTalk | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/KakaoTalk.mrs) |
@@ -470,7 +509,7 @@
 | KB Bank KR | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/KB%20Bank%20KR.mrs) |
 | kechuang | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/kechuang.mrs) |
 | keep | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/keep.mrs) |
-| Keplr | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Keplr.mrs) |
+| Keplr | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Keplr.mrs) |
 | Keybase | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Keybase.mrs) |
 | Keystone | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Keystone.mrs) |
 | Kick | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kick.mrs) |
@@ -482,18 +521,19 @@
 | Kinopoisk | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kinopoisk.mrs) |
 | KKBOX | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/KKBOX.mrs) |
 | KKTV | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/KKTV.mrs) |
-| Klarna | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Klarna.mrs) |
+| Klarna | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Klarna.mrs) |
 | Kling AI | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kling%20AI.mrs) |
 | Konami | 19 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Konami.mrs) |
 | koolearn | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/koolearn.mrs) |
 | Kotaku | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kotaku.mrs) |
 | Kraken | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kraken.mrs) |
+| Kriya | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kriya.mrs) |
 | ku6 | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ku6.mrs) |
 | kuaidi100 | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/kuaidi100.mrs) |
 | kuaikan | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/kuaikan.mrs) |
 | Kuaishou | 31 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kuaishou.mrs) |
 | kuaiyikeji | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/kuaiyikeji.mrs) |
-| KuCoin | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/KuCoin.mrs) |
+| KuCoin | 4 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/KuCoin.mrs) |
 | kugou | 16 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/kugou.mrs) |
 | Kuro Games | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kuro%20Games.mrs) |
 | Kuro Games Intl | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kuro%20Games%20Intl.mrs) |
@@ -505,10 +545,13 @@
 | lanzou | 28 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/lanzou.mrs) |
 | Lark Intl | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lark%20Intl.mrs) |
 | Lastfm | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lastfm.mrs) |
+| LBank | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LBank.mrs) |
 | le | 9 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/le.mrs) |
 | Le Monde | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Le%20Monde.mrs) |
-| Ledger | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ledger.mrs) |
+| Ledger | 2 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ledger.mrs) |
+| LemFi | 2 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LemFi.mrs) |
 | Lemon Squeezy | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lemon%20Squeezy.mrs) |
+| Lemonade | 2 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lemonade.mrs) |
 | lenovo | 61 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/lenovo.mrs) |
 | lianjia | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/lianjia.mrs) |
 | Liberty Times | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Liberty%20Times.mrs) |
@@ -516,6 +559,7 @@
 | Lido | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lido.mrs) |
 | liepin | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/liepin.mrs) |
 | Lighter | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lighter.mrs) |
+| Lightyear | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lightyear.mrs) |
 | Likee | 35 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Likee.mrs) |
 | linakesi | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/linakesi.mrs) |
 | LINE | 20 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LINE.mrs) |
@@ -530,6 +574,7 @@
 | Londonreal | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Londonreal.mrs) |
 | Lowiro | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lowiro.mrs) |
 | Luma Labs | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Luma%20Labs.mrs) |
+| Lunar Bank | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lunar%20Bank.mrs) |
 | mafengwo | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/mafengwo.mrs) |
 | Mainichi Shimbun | 10 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Mainichi%20Shimbun.mrs) |
 | Manhuagui | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Manhuagui.mrs) |
@@ -556,7 +601,7 @@
 | Meituan | 19 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Meituan.mrs) |
 | meizu | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/meizu.mrs) |
 | Mempool Space | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Mempool%20Space.mrs) |
-| Meta AI | 8 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Meta%20AI.mrs) |
+| Meta AI | 15 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Meta%20AI.mrs) |
 | Metacritic | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Metacritic.mrs) |
 | MetaLaw | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/MetaLaw.mrs) |
 | MetaMask | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/MetaMask.mrs) |
@@ -565,7 +610,7 @@
 | miaomiaozhe | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/miaomiaozhe.mrs) |
 | Miaoyan AI | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Miaoyan%20AI.mrs) |
 | Microsoft CN | 101 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft%20CN.mrs) |
-| Microsoft Copilot | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft%20Copilot.mrs) |
+| Microsoft Copilot | 7 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft%20Copilot.mrs) |
 | midea | 13 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/midea.mrs) |
 | Midjourney | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Midjourney.mrs) |
 | miHoYo | 15 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/miHoYo.mrs) |
@@ -580,7 +625,12 @@
 | mogujie | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/mogujie.mrs) |
 | Mojang | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Mojang.mrs) |
 | moji | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/moji.mrs) |
-| Monzo GB | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Monzo%20GB.mrs) |
+| Mondu | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Mondu.mrs) |
+| Monese | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Monese.mrs) |
+| Moneybox | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Moneybox.mrs) |
+| Moneyfarm | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Moneyfarm.mrs) |
+| MoneyGram | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/MoneyGram.mrs) |
+| Monzo GB | 2 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Monzo%20GB.mrs) |
 | moonvy | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/moonvy.mrs) |
 | Mox Bank HK | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Mox%20Bank%20HK.mrs) |
 | MUBI | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/MUBI.mrs) |
@@ -590,6 +640,7 @@
 | myTV SUPER | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/myTV%20SUPER.mrs) |
 | N26 DE | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/N26%20DE.mrs) |
 | NAB AU | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/NAB%20AU.mrs) |
+| Nala | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Nala.mrs) |
 | Nansen | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Nansen.mrs) |
 | narwal | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/narwal.mrs) |
 | Nationalgeographic | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Nationalgeographic.mrs) |
@@ -619,10 +670,11 @@
 | Now | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Now.mrs) |
 | nowcoder | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/nowcoder.mrs) |
 | NPR | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/NPR.mrs) |
+| Nutmeg | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Nutmeg.mrs) |
 | Nypost | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Nypost.mrs) |
 | Oan | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Oan.mrs) |
 | OCBC SG | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/OCBC%20SG.mrs) |
-| OFX | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/OFX.mrs) |
+| OFX | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/OFX.mrs) |
 | OK | 19 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/OK.mrs) |
 | okjike | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/okjike.mrs) |
 | Okko | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Okko.mrs) |
@@ -647,16 +699,20 @@
 | Pandora | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Pandora.mrs) |
 | Paramount Plus | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Paramount%20Plus.mrs) |
 | Patreon | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Patreon.mrs) |
+| PayItMonthly | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/PayItMonthly.mrs) |
 | Payoneer | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payoneer.mrs) |
 | PayPal | 232 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/PayPal.mrs) |
 | PayPal CN | 12 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/PayPal%20CN.mrs) |
+| PayPo | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/PayPo.mrs) |
+| Paysend | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Paysend.mrs) |
 | Pbs | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Pbs.mrs) |
 | PC Gamer | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/PC%20Gamer.mrs) |
 | Peacock | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Peacock.mrs) |
 | Perplexity | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Perplexity.mrs) |
 | petrochina | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/petrochina.mrs) |
 | pgyer | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/pgyer.mrs) |
-| Phantom | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Phantom.mrs) |
+| Phantom | 2 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Phantom.mrs) |
+| Phemex | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Phemex.mrs) |
 | phoenix | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/phoenix.mrs) |
 | Pika | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Pika.mrs) |
 | Pinduoduo | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Pinduoduo.mrs) |
@@ -667,11 +723,14 @@
 | Pinterest | 52 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Pinterest.mrs) |
 | Pixiv | 10 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Pixiv.mrs) |
 | PlayStation | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/PlayStation.mrs) |
+| Plum | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Plum.mrs) |
 | Pluto TV | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Pluto%20TV.mrs) |
 | Pocket Casts | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Pocket%20Casts.mrs) |
 | Poe | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Poe.mrs) |
 | Politico | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Politico.mrs) |
+| PollenPay | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/PollenPay.mrs) |
 | Polygon Games | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Polygon%20Games.mrs) |
+| PolygonScan | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/PolygonScan.mrs) |
 | Polymarket | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Polymarket.mrs) |
 | polyv | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/polyv.mrs) |
 | pptv | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/pptv.mrs) |
@@ -680,6 +739,7 @@
 | Project Moon | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Project%20Moon.mrs) |
 | Project Sekai | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Project%20Sekai.mrs) |
 | PUBG | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/PUBG.mrs) |
+| Public.com | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Public.com.mrs) |
 | qcc | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/qcc.mrs) |
 | qianxin | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/qianxin.mrs) |
 | qihoo360 | 106 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/qihoo360.mrs) |
@@ -690,34 +750,36 @@
 | qixin | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/qixin.mrs) |
 | Qobuz | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Qobuz.mrs) |
 | Qoder | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Qoder.mrs) |
-| QQ | 9 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/QQ.mrs) |
+| QQ | 12 | 2026/12/12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/QQ.mrs) |
 | Quark CueMe | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Quark%20CueMe.mrs) |
-| QuickNode | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/QuickNode.mrs) |
+| QuickNode | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/QuickNode.mrs) |
 | Quora | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Quora.mrs) |
 | qweather | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/qweather.mrs) |
 | Qwen | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Qwen.mrs) |
 | Qwen Intl | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Qwen%20Intl.mrs) |
-| Rabby | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Rabby.mrs) |
+| Rabby | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Rabby.mrs) |
 | Radiko | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Radiko.mrs) |
 | Radio Free Asia | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Radio%20Free%20Asia.mrs) |
-| Rainbow | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Rainbow.mrs) |
+| Rainbow | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Rainbow.mrs) |
 | Rakuten Bank JP | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Rakuten%20Bank%20JP.mrs) |
-| Raydium | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Raydium.mrs) |
+| Raydium | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Raydium.mrs) |
 | RBC CA | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/RBC%20CA.mrs) |
 | Reagroup | 32 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Reagroup.mrs) |
 | Realclear | 17 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Realclear.mrs) |
 | Reddit | 12 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Reddit.mrs) |
 | Rednote Intl | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Rednote%20Intl.mrs) |
 | RedotPay | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/RedotPay.mrs) |
-| Remitly | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Remitly.mrs) |
+| Remitly | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Remitly.mrs) |
 | renren | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/renren.mrs) |
 | Replicate | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Replicate.mrs) |
 | Replit | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Replit.mrs) |
 | Reuters | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Reuters.mrs) |
 | RFE RL | 30 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/RFE%20RL.mrs) |
 | RFI | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/RFI.mrs) |
+| Ria Money Transfer | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ria%20Money%20Transfer.mrs) |
 | Riot CN | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Riot%20CN.mrs) |
 | Riot Games | 52 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Riot%20Games.mrs) |
+| Robinhood | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Robinhood.mrs) |
 | Roblox | 51 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Roblox.mrs) |
 | Rockstar Games | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Rockstar%20Games.mrs) |
 | Roku | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Roku.mrs) |
@@ -730,7 +792,7 @@
 | Runway | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Runway.mrs) |
 | Rutube | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Rutube.mrs) |
 | RWKV | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/RWKV.mrs) |
-| Safe Wallet | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Safe%20Wallet.mrs) |
+| Safe Wallet | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Safe%20Wallet.mrs) |
 | Safepal | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Safepal.mrs) |
 | SafeSkill | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SafeSkill.mrs) |
 | sakurafrp | 58 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/sakurafrp.mrs) |
@@ -738,20 +800,26 @@
 | Samsung CN | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Samsung%20CN.mrs) |
 | Sankei | 30 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sankei.mrs) |
 | Santander | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Santander.mrs) |
+| Saxo Bank | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Saxo%20Bank.mrs) |
 | Sberbank RU | 15 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sberbank%20RU.mrs) |
+| Scalable Capital | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Scalable%20Capital.mrs) |
+| Scalapay | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Scalapay.mrs) |
 | Scale AI | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Scale%20AI.mrs) |
 | schoopia | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/schoopia.mrs) |
 | SCMP | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SCMP.mrs) |
 | seasun | 8 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/seasun.mrs) |
 | Sega | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sega.mrs) |
 | segmentfault | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/segmentfault.mrs) |
+| Sendwave | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sendwave.mrs) |
 | SenseAvatar | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SenseAvatar.mrs) |
 | SenseCore | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SenseCore.mrs) |
 | SenseFoundry | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SenseFoundry.mrs) |
 | SenseNova | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SenseNova.mrs) |
 | SenseTime | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SenseTime.mrs) |
+| SeQura | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SeQura.mrs) |
 | Session Messenger | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Session%20Messenger.mrs) |
 | Setn | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Setn.mrs) |
+| Sezzle | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sezzle.mrs) |
 | SF Express | 15 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SF%20Express.mrs) |
 | shanbay | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/shanbay.mrs) |
 | Shinhan Bank KR | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Shinhan%20Bank%20KR.mrs) |
@@ -774,20 +842,24 @@
 | Snapchat | 8 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Snapchat.mrs) |
 | SNK | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SNK.mrs) |
 | snodehome | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/snodehome.mrs) |
+| SoFi US | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SoFi%20US.mrs) |
 | sogou | 32 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/sogou.mrs) |
 | sohu | 18 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/sohu.mrs) |
-| Solscan | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Solscan.mrs) |
+| Solflare | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Solflare.mrs) |
+| Solscan | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Solscan.mrs) |
 | Sonemic | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sonemic.mrs) |
 | Sony Bank JP | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sony%20Bank%20JP.mrs) |
 | Sonypictures | 14 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sonypictures.mrs) |
 | SoundCloud | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SoundCloud.mrs) |
 | Soundofhope | 8 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Soundofhope.mrs) |
+| Splitit | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Splitit.mrs) |
 | Spotify | 24 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Spotify.mrs) |
 | Square | 12 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Square.mrs) |
 | Square Enix | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Square%20Enix.mrs) |
 | Stability AI | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Stability%20AI.mrs) |
 | Stack Exchange | 25 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Stack%20Exchange.mrs) |
 | stage1st | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/stage1st.mrs) |
+| Stake | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Stake.mrs) |
 | Starbucks CN | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Starbucks%20CN.mrs) |
 | Starling Bank GB | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Starling%20Bank%20GB.mrs) |
 | Starplus | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Starplus.mrs) |
@@ -801,30 +873,36 @@
 | sto-express | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/sto-express.mrs) |
 | Straits Times | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Straits%20Times.mrs) |
 | Straitsx | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Straitsx.mrs) |
-| Stripe | 8 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Stripe.mrs) |
+| Stripe | 170 | 2026/12/12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Stripe.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Stripe-IP.mrs) |
 | Subscene | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Subscene.mrs) |
 | Substack | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Substack.mrs) |
 | suishouji | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/suishouji.mrs) |
 | sumkoo | 10 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/sumkoo.mrs) |
+| Sunbit | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sunbit.mrs) |
 | suning | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/suning.mrs) |
 | Suno | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Suno.mrs) |
 | Supercell | 23 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Supercell.mrs) |
+| Swissquote | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Swissquote.mrs) |
 | sxl | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/sxl.mrs) |
+| Tabby | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tabby.mrs) |
 | taihe | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/taihe.mrs) |
 | taikang | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/taikang.mrs) |
 | Take-Two 2K | 17 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Take-Two%202K.mrs) |
+| Tamara | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tamara.mrs) |
+| Tangem | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tangem.mrs) |
 | Taobao | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Taobao.mrs) |
 | taomee | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/taomee.mrs) |
 | TapNow AI | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TapNow%20AI.mrs) |
 | TapTap | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TapTap.mrs) |
 | TapTap Intl | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TapTap%20Intl.mrs) |
+| TapTap Send | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TapTap%20Send.mrs) |
 | Tbank Ru RU | 110 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tbank%20Ru%20RU.mrs) |
 | tcl | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/tcl.mrs) |
 | teambition | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/teambition.mrs) |
 | TeamSpeak | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TeamSpeak.mrs) |
-| Telegram | 19 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Telegram.mrs) |
-| Tencent | 556 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent.mrs) |
-| Tencent Cloud | 290 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Cloud.mrs) |
+| Telegram | 33 | 2026/12/12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Telegram.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Telegram-IP.mrs) |
+| Tencent | 557 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent.mrs) |
+| Tencent Cloud | 289 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Cloud.mrs) |
 | Tencent Games | 84 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Games.mrs) |
 | Tencent Games Intl | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Games%20Intl.mrs) |
 | Tencent Hunyuan | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Hunyuan.mrs) |
@@ -832,7 +910,7 @@
 | Tencent SkillHub | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20SkillHub.mrs) |
 | Tencent Yuanbao | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Yuanbao.mrs) |
 | Tencent Yuanqi | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Yuanqi.mrs) |
-| tendcloud | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/tendcloud.mrs) |
+| tendcloud | 2 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/tendcloud.mrs) |
 | Tesla CN | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tesla%20CN.mrs) |
 | tgbus | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/tgbus.mrs) |
 | The Atlantic | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/The%20Atlantic.mrs) |
@@ -845,10 +923,12 @@
 | Thomsonreuters | 32 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Thomsonreuters.mrs) |
 | Threads | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Threads.mrs) |
 | Threema | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Threema.mrs) |
+| Thunes | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Thunes.mrs) |
 | tiancity | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/tiancity.mrs) |
 | Tiangong AI | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tiangong%20AI.mrs) |
 | tianyancha | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/tianyancha.mrs) |
 | Tidal | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tidal.mrs) |
+| Tide | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tide.mrs) |
 | TikTok | 39 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TikTok.mrs) |
 | Time | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Time.mrs) |
 | Tmall | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tmall.mrs) |
@@ -859,10 +939,20 @@
 | TON Network | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TON%20Network.mrs) |
 | tongcheng | 8 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/tongcheng.mrs) |
 | tongfang | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/tongfang.mrs) |
+| Tonhub | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tonhub.mrs) |
+| Tonkeeper | 2 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tonkeeper.mrs) |
+| TorFX | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TorFX.mrs) |
 | Toss Bank KR | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Toss%20Bank%20KR.mrs) |
+| Trade Republic | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Trade%20Republic.mrs) |
+| Trading 212 | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Trading%20212.mrs) |
 | Trae | 12 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Trae.mrs) |
 | Trae Intl | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Trae%20Intl.mrs) |
+| TransferGo | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TransferGo.mrs) |
+| TransferMate | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TransferMate.mrs) |
 | Trezor | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Trezor.mrs) |
+| TronGrid | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TronGrid.mrs) |
+| TronLink | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TronLink.mrs) |
+| TronScan | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TronScan.mrs) |
 | Truist US | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Truist%20US.mrs) |
 | Trust Bank SG | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Trust%20Bank%20SG.mrs) |
 | Trust Wallet | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Trust%20Wallet.mrs) |
@@ -872,6 +962,7 @@
 | Tvb | 13 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tvb.mrs) |
 | Tvdb | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tvdb.mrs) |
 | TVer | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TVer.mrs) |
+| Twisto | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Twisto.mrs) |
 | Twitch | 35 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Twitch.mrs) |
 | U-NEXT | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/U-NEXT.mrs) |
 | U.S. Bank US | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/U.S.%20Bank%20US.mrs) |
@@ -881,7 +972,7 @@
 | uc | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/uc.mrs) |
 | ucloud | 54 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ucloud.mrs) |
 | Udio | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Udio.mrs) |
-| umeng | 10 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/umeng.mrs) |
+| umeng | 9 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/umeng.mrs) |
 | UnionPay | 14 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/UnionPay.mrs) |
 | Uniswap | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Uniswap.mrs) |
 | United Daily News | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/United%20Daily%20News.mrs) |
@@ -892,6 +983,7 @@
 | USA Today | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/USA%20Today.mrs) |
 | vancl | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/vancl.mrs) |
 | vaptcha | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/vaptcha.mrs) |
+| Varo Bank | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Varo%20Bank.mrs) |
 | Venmo | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Venmo.mrs) |
 | Verifone | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Verifone.mrs) |
 | vgtime | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/vgtime.mrs) |
@@ -901,6 +993,7 @@
 | Visa CN | 9 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Visa%20CN.mrs) |
 | Visualarts | 14 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Visualarts.mrs) |
 | Viu ViuTV | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Viu%20ViuTV.mrs) |
+| Vivid Money | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Vivid%20Money.mrs) |
 | Vivo | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Vivo.mrs) |
 | VK | 37 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/VK.mrs) |
 | VOA | 48 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/VOA.mrs) |
@@ -921,15 +1014,18 @@
 | wasu | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/wasu.mrs) |
 | Watchout | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Watchout.mrs) |
 | WB Games | 6 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WB%20Games.mrs) |
+| Wealthify | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Wealthify.mrs) |
 | weathercn | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/weathercn.mrs) |
 | Webnovel | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Webnovel.mrs) |
+| Webull | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Webull.mrs) |
 | Weibo | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Weibo.mrs) |
 | Weibo Intl | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Weibo%20Intl.mrs) |
 | weiphone | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/weiphone.mrs) |
-| Weixin | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Weixin.mrs) |
+| Weixin | 3 | 2026/12/12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Weixin.mrs) |
 | WeLab Bank HK | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WeLab%20Bank%20HK.mrs) |
 | Wells Fargo US | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Wells%20Fargo%20US.mrs) |
 | wenshushu | 12 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/wenshushu.mrs) |
+| Western Union | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Western%20Union.mrs) |
 | Westpac AU | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Westpac%20AU.mrs) |
 | WeTV | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WeTV.mrs) |
 | WhatsApp | 11 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WhatsApp.mrs) |
@@ -942,14 +1038,15 @@
 | wolai | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/wolai.mrs) |
 | WorkBuddy | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WorkBuddy.mrs) |
 | Worldpay | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Worldpay.mrs) |
-| WorldRemit | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WorldRemit.mrs) |
+| WorldRemit | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WorldRemit.mrs) |
 | WPS | 13 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WPS.mrs) |
 | Wwe | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Wwe.mrs) |
 | Wynd | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Wynd.mrs) |
-| X Twitter | 23 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/X%20Twitter.mrs) |
-| xAI | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/xAI.mrs) |
+| X Twitter | 24 | 2026/12/12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/X%20Twitter.mrs) |
+| xAI | 7 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/xAI.mrs) |
 | Xbox | 41 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Xbox.mrs) |
 | xd | 11 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/xd.mrs) |
+| XE | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/XE.mrs) |
 | xedge | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/xedge.mrs) |
 | xiaoheihe | 8 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/xiaoheihe.mrs) |
 | Xiaohongshu | 9 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Xiaohongshu.mrs) |
@@ -958,6 +1055,7 @@
 | Xiezuocat | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Xiezuocat.mrs) |
 | ximalaya | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ximalaya.mrs) |
 | Xoom | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Xoom.mrs) |
+| XTB | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/XTB.mrs) |
 | xueersi | 15 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/xueersi.mrs) |
 | xueqiu | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/xueqiu.mrs) |
 | xunlei | 11 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/xunlei.mrs) |
@@ -968,6 +1066,7 @@
 | YNOproject | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/YNOproject.mrs) |
 | yokaverse | 9 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/yokaverse.mrs) |
 | Yomiuri Shimbun | 13 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Yomiuri%20Shimbun.mrs) |
+| Yonder | 4 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Yonder.mrs) |
 | Yostar Intl | 8 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Yostar%20Intl.mrs) |
 | Youku | 8 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Youku.mrs) |
 | Youku Intl | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Youku%20Intl.mrs) |
@@ -990,15 +1089,18 @@
 | zdns | 12 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/zdns.mrs) |
 | Zee | 22 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zee.mrs) |
 | Zeetv | 9 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zeetv.mrs) |
+| Zerion | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zerion.mrs) |
 | zhangtao | 8 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/zhangtao.mrs) |
 | Zhihe AI | 1 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zhihe%20AI.mrs) |
 | Zhihu | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zhihu.mrs) |
 | Zhipu | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zhipu.mrs) |
 | zhubajie | 5 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/zhubajie.mrs) |
+| Zilch | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zilch.mrs) |
+| Zip | 1 | 2026/12/13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zip.mrs) |
 | ziroom | 2 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ziroom.mrs) |
 | zte | 7 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/zte.mrs) |
 | zto-express | 13 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/zto-express.mrs) |
 | zuoyebang | 4 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/zuoyebang.mrs) |
 | Zynga | 3 | 2026/12/11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zynga.mrs) |
 
-[致谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)
+[特别鸣谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)

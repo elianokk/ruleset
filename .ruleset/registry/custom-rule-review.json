@@ -1,0 +1,40 @@
+[
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "raw": "AND, ((DOMAIN-KEYWORD, chatgpt-async-webps-prod-), (DOMAIN-SUFFIX, webpubsub.azure.com))",
+    "status": "held-not-generated",
+    "reason": "The canonical source currently supports exact and suffix domains only; replacing this conjunction with a broad suffix would overmatch unrelated Azure hosts."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "raw": "AND, ((DOMAIN-KEYWORD, openaicom-api-), (DOMAIN-SUFFIX, azurefd.net))",
+    "status": "held-not-generated",
+    "reason": "The canonical source currently supports exact and suffix domains only; replacing this conjunction with a broad suffix would overmatch unrelated Azure hosts."
+  },
+  {
+    "category": "Ads",
+    "name": "Rumble",
+    "kind": "suffix",
+    "value": "rumble.com",
+    "status": "held-not-generated",
+    "reason": "This suffix is the whole Rumble video-sharing/live-streaming service, not an ad-only host; blocking it would block the service."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "IP-CIDR",
+    "value": "160.79.104.0/21",
+    "status": "not-added-to-client-destination-rules",
+    "reason": "The vendor documents this /21 as outbound from Anthropic to customer systems; this repository only adds client-to-vendor destination ranges."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "IP-CIDR6",
+    "value": "2607:6bc0::/32",
+    "status": "held-not-generated",
+    "reason": "The vendor documents the inbound IPv6 range as 2607:6bc0::/48; /32 would be broader than the official destination range."
+  }
+]

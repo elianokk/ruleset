@@ -1,2 +1,5 @@
 domain_set:
   - monzo.com
+
+domain_suffix_set:
+  - monzo.me

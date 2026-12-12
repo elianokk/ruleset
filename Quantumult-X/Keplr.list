@@ -1,2 +1,1 @@
-host,keplr.app,proxy
-host,www.keplr.app,proxy
+host-suffix,keplr.app,proxy

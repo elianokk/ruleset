@@ -8,21 +8,21 @@
 
 | 规则 | 规则条数 | 说明 | Quantumult X |
 | :---: | :---: | :---: | :---: |
-| AI Intl | 264 | 国际 AI 平台与开发者服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AI%20Intl.list) |
+| AI Intl | 278 | 国际 AI 平台与开发者服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AI%20Intl.list) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Games%20Intl.list) |
 | News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/News-Intl.list) |
 | Media Intl | 1,130 | 国际影视、音乐、播客与非新闻直播 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Media%20Intl.list) |
-| Social Intl | 848 | 国际社交、即时通信与社区 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Social%20Intl.list) |
-| Payments Intl | 627 | 国际支付、收单、电子钱包与汇款服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Payments%20Intl.list) |
-| Crypto | 283 | 加密资产平台、钱包与相关网络服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Crypto.list) |
-| Banks | 622 | 各国和地区的知名银行服务，排除中国大陆 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Banks.list) |
+| Social Intl | 863 | 国际社交、即时通信与社区 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Social%20Intl.list) |
+| Payments Intl | 827 | 国际支付、收单、电子钱包与汇款服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Payments%20Intl.list) |
+| Crypto | 317 | 加密资产平台、钱包与相关网络服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Crypto.list) |
+| Banks | 625 | 各国和地区的知名银行服务，排除中国大陆 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Banks.list) |
 
 ## 🏠 直连集合
 
 | 规则 | 规则条数 | 说明 | Quantumult X |
 | :---: | :---: | :---: | :---: |
-| China | 53,441 | 本土与外国企业大陆业务的直连合集 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China.list) |
-| China-Native | 47,718 | 中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China-Native.list) |
+| China | 53,424 | 本土与外国企业大陆业务的直连合集 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China.list) |
+| China-Native | 47,701 | 中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China-Native.list) |
 | Foreign Direct | 294 | 外国企业在中国大陆运营的业务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Foreign%20Direct.list) |
 
 ## 🛡️ 拦截集合
@@ -30,7 +30,7 @@
 | 规则 | 规则条数 | Quantumult X |
 | :---: | :---: | :---: |
 | pcdn | 170 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/pcdn.list) |
-| Ads | 841 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ads.list) |
+| Ads | 983 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ads.list) |
 | Telemetry | 45 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Telemetry.list) |
 
 ## 📋 平台细则
@@ -61,24 +61,26 @@
 | ABC News US | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ABC%20News%20US.list) |
 | Abema | 21 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Abema.list) |
 | ABN AMRO NL | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ABN%20AMRO%20NL.list) |
+| Ace Money Transfer | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ace%20Money%20Transfer.list) |
 | acfun | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/acfun.list) |
 | Activision | 21 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Activision.list) |
 | Activision Blizzard | 52 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Activision%20Blizzard.list) |
 | Adidas CN | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Adidas%20CN.list) |
 | Adyen | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Adyen.list) |
 | afdian | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/afdian.list) |
-| Affirm | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Affirm.list) |
+| Affirm | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Affirm.list) |
 | AFP | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AFP.list) |
-| Afterpay | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Afterpay.list) |
+| Afterpay | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Afterpay.list) |
 | agora | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/agora.list) |
 | aiqicha | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/aiqicha.list) |
 | airchina | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/airchina.list) |
 | aisiku | 14 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/aisiku.list) |
 | aixcoder | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/aixcoder.list) |
+| AJ Bell | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AJ%20Bell.list) |
 | akiko | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/akiko.list) |
 | Al Jazeera | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Al%20Jazeera.list) |
-| Alchemy | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alchemy.list) |
-| Alibaba | 338 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alibaba.list) |
+| Alchemy | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alchemy.list) |
+| Alibaba | 337 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alibaba.list) |
 | Alibaba Cloud | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alibaba%20Cloud.list) |
 | aligames | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/aligames.list) |
 | Alipay | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alipay.list) |
@@ -86,6 +88,7 @@
 | Alipay MO | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alipay%20MO.list) |
 | Aliyun | 63 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Aliyun.list) |
 | aliyun-drive | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/aliyun-drive.list) |
+| Alma | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alma.list) |
 | amap | 11 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/amap.list) |
 | Amazon Luna | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Amazon%20Luna.list) |
 | Amazon Music | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Amazon%20Music.list) |
@@ -95,7 +98,7 @@
 | anker | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/anker.list) |
 | Ankr | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ankr.list) |
 | Ant Afu | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ant%20Afu.list) |
-| Anthropic | 23 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Anthropic.list) |
+| Anthropic | 27 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Anthropic.list) |
 | ANZ AU | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ANZ%20AU.list) |
 | AP News | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AP%20News.list) |
 | apifox | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/apifox.list) |
@@ -108,13 +111,15 @@
 | Apple Podcasts | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Apple%20Podcasts.list) |
 | Apple TV Plus | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Apple%20TV%20Plus.list) |
 | Appledaily | 32 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Appledaily.list) |
+| AppleUpdate | 5 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AppleUpdate.list) |
 | applysquare | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/applysquare.list) |
-| Arbiscan | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Arbiscan.list) |
+| Arbiscan | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Arbiscan.list) |
 | Archiveofourown | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Archiveofourown.list) |
 | ArtStation | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ArtStation.list) |
 | Asahi Shimbun | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Asahi%20Shimbun.list) |
 | askdiandian | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/askdiandian.list) |
 | Asproex | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Asproex.list) |
+| Atlantic Money | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Atlantic%20Money.list) |
 | Attwatchtv | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Attwatchtv.list) |
 | Audible | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Audible.list) |
 | Augment Code | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Augment%20Code.list) |
@@ -122,6 +127,8 @@
 | AWS CN | 26 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AWS%20CN.list) |
 | Axios | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Axios.list) |
 | b3log | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/b3log.list) |
+| Backpack Exchange | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Backpack%20Exchange.list) |
+| Backpack Wallet | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Backpack%20Wallet.list) |
 | Bahamut | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bahamut.list) |
 | Baichuan | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baichuan.list) |
 | Baidu | 80 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu.list) |
@@ -139,6 +146,7 @@
 | Barclays GB | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Barclays%20GB.list) |
 | Barrons | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Barrons.list) |
 | Base Network | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Base%20Network.list) |
+| Basescan | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Basescan.list) |
 | BattlEye | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/BattlEye.list) |
 | BBC | 28 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/BBC.list) |
 | beisen | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/beisen.list) |
@@ -148,17 +156,22 @@
 | Bethesda | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bethesda.list) |
 | Bilibili | 49 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bilibili.list) |
 | Bilibili Intl | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bilibili%20Intl.list) |
-| Binance | 45 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Binance.list) |
+| Billie | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Billie.list) |
+| Binance | 48 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Binance.list) |
+| Birdeye | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Birdeye.list) |
 | bitauto | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/bitauto.list) |
 | Bitcoin | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bitcoin.list) |
 | Bitfinex | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bitfinex.list) |
 | bitFlyer | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/bitFlyer.list) |
-| Bitget | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bitget.list) |
+| Bitget | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bitget.list) |
+| BitMart | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/BitMart.list) |
 | Bitsquare | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bitsquare.list) |
 | Bitstamp | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bitstamp.list) |
+| Bitunix | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bitunix.list) |
 | bjyouth | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/bjyouth.list) |
 | Black Forest Labs | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Black%20Forest%20Labs.list) |
 | Blizzard | 25 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Blizzard.list) |
+| BloFin | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/BloFin.list) |
 | Bloomberg | 61 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bloomberg.list) |
 | Blue Archive | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Blue%20Archive.list) |
 | bluepoch | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/bluepoch.list) |
@@ -173,10 +186,12 @@
 | bootcdn | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/bootcdn.list) |
 | Boxun | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Boxun.list) |
 | Braintree | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Braintree.list) |
-| Bunq NL | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bunq%20NL.list) |
+| BscScan | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/BscScan.list) |
+| Bunq NL | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bunq%20NL.list) |
 | Bushiroad | 32 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bushiroad.list) |
+| Business Allow | 28 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Business%20Allow.list) |
 | Business Insider | 16 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Business%20Insider.list) |
-| Bybit | 20 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bybit.list) |
+| Bybit | 25 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bybit.list) |
 | ByteDance | 845 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ByteDance.list) |
 | ByteDance AI Intl | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ByteDance%20AI%20Intl.list) |
 | C-SPAN | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/C-SPAN.list) |
@@ -197,12 +212,14 @@
 | CD Projekt | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/CD%20Projekt.list) |
 | Cerebras | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Cerebras.list) |
 | Chainlink | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Chainlink.list) |
+| Chainlist | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Chainlist.list) |
 | changyou | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/changyou.list) |
 | chaoxing | 35 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/chaoxing.list) |
 | Chatterfly | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Chatterfly.list) |
 | Checkout.com | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Checkout.com.list) |
 | cheetahmobile | 11 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/cheetahmobile.list) |
 | Chesscom | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Chesscom.list) |
+| Chime | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Chime.list) |
 | China Construction Bank | 14 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China%20Construction%20Bank.list) |
 | China Education | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China%20Education.list) |
 | China Government | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China%20Government.list) |
@@ -216,6 +233,7 @@
 | chinatower | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/chinatower.list) |
 | chinaunicom | 20 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/chinaunicom.list) |
 | chinaz | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/chinaz.list) |
+| Chip | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Chip.list) |
 | CIBC CA | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/CIBC%20CA.list) |
 | Citi HK | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Citi%20HK.list) |
 | Citibank CN | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Citibank%20CN.list) |
@@ -225,6 +243,7 @@
 | Civitai | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Civitai.list) |
 | ciweimao | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ciweimao.list) |
 | ClawHub Mirror | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ClawHub%20Mirror.list) |
+| Clearpay | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Clearpay.list) |
 | Cloudflare AI Gateway | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Cloudflare%20AI%20Gateway.list) |
 | Cloudflare CN | 18 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Cloudflare%20CN.list) |
 | Clubhouse | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Clubhouse.list) |
@@ -239,6 +258,7 @@
 | CodeRabbit | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/CodeRabbit.list) |
 | coding | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/coding.list) |
 | Cohere | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Cohere.list) |
+| CoinEx | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/CoinEx.list) |
 | CoinGecko | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/CoinGecko.list) |
 | CoinMarketCap | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/CoinMarketCap.list) |
 | Coinone | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Coinone.list) |
@@ -249,6 +269,7 @@
 | Compound | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Compound.list) |
 | coolapk | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/coolapk.list) |
 | Copymanga | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Copymanga.list) |
+| Cosmos Network | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Cosmos%20Network.list) |
 | cowlevel | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/cowlevel.list) |
 | cowtransfer | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/cowtransfer.list) |
 | Coze Intl | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Coze%20Intl.list) |
@@ -256,9 +277,13 @@
 | csdn | 16 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/csdn.list) |
 | Ctrip | 29 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ctrip.list) |
 | ctyun | 67 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ctyun.list) |
+| Currencies Direct | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Currencies%20Direct.list) |
+| CurrencyFair | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/CurrencyFair.list) |
+| Current | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Current.list) |
 | Currenxie | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Currenxie.list) |
 | CurseForge | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/CurseForge.list) |
 | Cursor | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Cursor.list) |
+| Curve Card | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Curve%20Card.list) |
 | Curve Finance | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Curve%20Finance.list) |
 | Cygames | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Cygames.list) |
 | Dailymail | 17 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Dailymail.list) |
@@ -276,6 +301,7 @@
 | DeepWiki | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/DeepWiki.list) |
 | Deezer | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Deezer.list) |
 | DeFiLlama | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/DeFiLlama.list) |
+| DEGIRO | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/DEGIRO.list) |
 | Dell CN | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Dell%20CN.list) |
 | deppon | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/deppon.list) |
 | Der Spiegel | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Der%20Spiegel.list) |
@@ -284,6 +310,7 @@
 | Deviantart | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Deviantart.list) |
 | Devin | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Devin.list) |
 | dewu | 44 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/dewu.list) |
+| DexScreener | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/DexScreener.list) |
 | DiDi | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/DiDi.list) |
 | Dify Intl | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Dify%20Intl.list) |
 | Diners Club | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Diners%20Club.list) |
@@ -327,9 +354,11 @@
 | Espn | 11 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Espn.list) |
 | espressif | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/espressif.list) |
 | Ethereum | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ethereum.list) |
+| eToro | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/eToro.list) |
 | Eurogamer | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Eurogamer.list) |
 | Euronews | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Euronews.list) |
 | everbright | 15 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/everbright.list) |
+| Exodus | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Exodus.list) |
 | Facebook | 394 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Facebook.list) |
 | Facebook Messenger | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Facebook%20Messenger.list) |
 | FACEIT | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/FACEIT.list) |
@@ -341,9 +370,12 @@
 | Feishu | 84 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Feishu.list) |
 | fengxing | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/fengxing.list) |
 | Ficbook | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ficbook.list) |
+| Fidelity UK | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Fidelity%20UK.list) |
+| Finance Shared Endpoints | 6 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Finance%20Shared%20Endpoints.list) |
 | Financial Times | 22 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Financial%20Times.list) |
 | Fireworks AI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Fireworks%20AI.list) |
 | Flipboard | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Flipboard.list) |
+| Floa | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Floa.list) |
 | flowus | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/flowus.list) |
 | focuschina | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/focuschina.list) |
 | Forbes | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Forbes.list) |
@@ -352,6 +384,7 @@
 | Fox | 245 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Fox.list) |
 | Fox News | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Fox%20News.list) |
 | fqnovel | 32 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/fqnovel.list) |
+| Freetrade | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Freetrade.list) |
 | Ftv | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ftv.list) |
 | Fusion Bank HK | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Fusion%20Bank%20HK.list) |
 | Gaijin | 13 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Gaijin.list) |
@@ -361,11 +394,12 @@
 | Gannett | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Gannett.list) |
 | Garena | 16 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Garena.list) |
 | Gate IO | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Gate%20IO.list) |
+| GeckoTerminal | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/GeckoTerminal.list) |
 | geetest | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/geetest.list) |
 | GeForce NOW | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/GeForce%20NOW.list) |
 | Gemini | 57 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Gemini.list) |
 | Gemini Exchange | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Gemini%20Exchange.list) |
-| getui | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/getui.list) |
+| getui | 3 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/getui.list) |
 | Gimy | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Gimy.list) |
 | gitee | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/gitee.list) |
 | GitHub Copilot | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/GitHub%20Copilot.list) |
@@ -381,7 +415,7 @@
 | gree | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/gree.list) |
 | Groq | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Groq.list) |
 | Ground News | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ground%20News.list) |
-| growingio | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/growingio.list) |
+| growingio | 4 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/growingio.list) |
 | GRYPHLINE | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/GRYPHLINE.list) |
 | Guo | 21 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Guo.list) |
 | guokr | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/guokr.list) |
@@ -393,6 +427,7 @@
 | Hang Seng HK | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Hang%20Seng%20HK.list) |
 | hanyi | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/hanyi.list) |
 | Happy Horse | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Happy%20Horse.list) |
+| Hargreaves Lansdown | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Hargreaves%20Lansdown.list) |
 | Harpercollins | 20 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Harpercollins.list) |
 | HashKey Exchange | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/HashKey%20Exchange.list) |
 | Helius | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Helius.list) |
@@ -440,8 +475,11 @@
 | Infura | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Infura.list) |
 | Initium Media | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Initium%20Media.list) |
 | Instagram | 72 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Instagram.list) |
+| Instarem | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Instarem.list) |
 | Intel CN | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Intel%20CN.list) |
+| Interactive Investor | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Interactive%20Investor.list) |
 | intsig | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/intsig.list) |
+| InvestEngine | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/InvestEngine.list) |
 | ipip | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ipip.list) |
 | iQIYI | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/iQIYI.list) |
 | iQIYI Intl | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/iQIYI%20Intl.list) |
@@ -449,6 +487,7 @@
 | Itch IO | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Itch%20IO.list) |
 | Itunes | 48 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Itunes.list) |
 | Iyf | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Iyf.list) |
+| J.P. Morgan Personal Investing | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/J.P.%20Morgan%20Personal%20Investing.list) |
 | Japan Times | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Japan%20Times.list) |
 | Jasper | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Jasper.list) |
 | JD | 243 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/JD.list) |
@@ -463,7 +502,7 @@
 | JPMorgan Chase US | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/JPMorgan%20Chase%20US.list) |
 | jtexpress | 22 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/jtexpress.list) |
 | juejin | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/juejin.list) |
-| Jupiter Crypto | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Jupiter%20Crypto.list) |
+| Jupiter Crypto | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Jupiter%20Crypto.list) |
 | jushuitan | 24 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/jushuitan.list) |
 | jutongbao | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/jutongbao.list) |
 | KakaoTalk | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/KakaoTalk.list) |
@@ -472,7 +511,7 @@
 | KB Bank KR | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/KB%20Bank%20KR.list) |
 | kechuang | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/kechuang.list) |
 | keep | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/keep.list) |
-| Keplr | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Keplr.list) |
+| Keplr | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Keplr.list) |
 | Keybase | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Keybase.list) |
 | Keystone | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Keystone.list) |
 | Kick | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Kick.list) |
@@ -484,18 +523,19 @@
 | Kinopoisk | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Kinopoisk.list) |
 | KKBOX | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/KKBOX.list) |
 | KKTV | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/KKTV.list) |
-| Klarna | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Klarna.list) |
+| Klarna | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Klarna.list) |
 | Kling AI | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Kling%20AI.list) |
 | Konami | 19 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Konami.list) |
 | koolearn | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/koolearn.list) |
 | Kotaku | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Kotaku.list) |
 | Kraken | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Kraken.list) |
+| Kriya | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Kriya.list) |
 | ku6 | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ku6.list) |
 | kuaidi100 | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/kuaidi100.list) |
 | kuaikan | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/kuaikan.list) |
 | Kuaishou | 31 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Kuaishou.list) |
 | kuaiyikeji | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/kuaiyikeji.list) |
-| KuCoin | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/KuCoin.list) |
+| KuCoin | 4 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/KuCoin.list) |
 | kugou | 16 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/kugou.list) |
 | Kuro Games | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Kuro%20Games.list) |
 | Kuro Games Intl | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Kuro%20Games%20Intl.list) |
@@ -507,10 +547,13 @@
 | lanzou | 28 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/lanzou.list) |
 | Lark Intl | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Lark%20Intl.list) |
 | Lastfm | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Lastfm.list) |
+| LBank | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/LBank.list) |
 | le | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/le.list) |
 | Le Monde | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Le%20Monde.list) |
-| Ledger | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ledger.list) |
+| Ledger | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ledger.list) |
+| LemFi | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/LemFi.list) |
 | Lemon Squeezy | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Lemon%20Squeezy.list) |
+| Lemonade | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Lemonade.list) |
 | lenovo | 61 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/lenovo.list) |
 | lianjia | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/lianjia.list) |
 | Liberty Times | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Liberty%20Times.list) |
@@ -518,6 +561,7 @@
 | Lido | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Lido.list) |
 | liepin | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/liepin.list) |
 | Lighter | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Lighter.list) |
+| Lightyear | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Lightyear.list) |
 | Likee | 35 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Likee.list) |
 | linakesi | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/linakesi.list) |
 | LINE | 20 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/LINE.list) |
@@ -532,6 +576,7 @@
 | Londonreal | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Londonreal.list) |
 | Lowiro | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Lowiro.list) |
 | Luma Labs | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Luma%20Labs.list) |
+| Lunar Bank | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Lunar%20Bank.list) |
 | mafengwo | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/mafengwo.list) |
 | Mainichi Shimbun | 10 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Mainichi%20Shimbun.list) |
 | Manhuagui | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Manhuagui.list) |
@@ -558,7 +603,7 @@
 | Meituan | 19 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Meituan.list) |
 | meizu | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/meizu.list) |
 | Mempool Space | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Mempool%20Space.list) |
-| Meta AI | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Meta%20AI.list) |
+| Meta AI | 15 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Meta%20AI.list) |
 | Metacritic | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Metacritic.list) |
 | MetaLaw | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/MetaLaw.list) |
 | MetaMask | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/MetaMask.list) |
@@ -567,7 +612,7 @@
 | miaomiaozhe | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/miaomiaozhe.list) |
 | Miaoyan AI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Miaoyan%20AI.list) |
 | Microsoft CN | 101 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Microsoft%20CN.list) |
-| Microsoft Copilot | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Microsoft%20Copilot.list) |
+| Microsoft Copilot | 7 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Microsoft%20Copilot.list) |
 | midea | 13 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/midea.list) |
 | Midjourney | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Midjourney.list) |
 | miHoYo | 15 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/miHoYo.list) |
@@ -582,7 +627,12 @@
 | mogujie | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/mogujie.list) |
 | Mojang | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Mojang.list) |
 | moji | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/moji.list) |
-| Monzo GB | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Monzo%20GB.list) |
+| Mondu | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Mondu.list) |
+| Monese | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Monese.list) |
+| Moneybox | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Moneybox.list) |
+| Moneyfarm | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Moneyfarm.list) |
+| MoneyGram | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/MoneyGram.list) |
+| Monzo GB | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Monzo%20GB.list) |
 | moonvy | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/moonvy.list) |
 | Mox Bank HK | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Mox%20Bank%20HK.list) |
 | MUBI | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/MUBI.list) |
@@ -592,6 +642,7 @@
 | myTV SUPER | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/myTV%20SUPER.list) |
 | N26 DE | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/N26%20DE.list) |
 | NAB AU | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/NAB%20AU.list) |
+| Nala | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Nala.list) |
 | Nansen | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Nansen.list) |
 | narwal | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/narwal.list) |
 | Nationalgeographic | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Nationalgeographic.list) |
@@ -621,10 +672,11 @@
 | Now | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Now.list) |
 | nowcoder | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/nowcoder.list) |
 | NPR | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/NPR.list) |
+| Nutmeg | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Nutmeg.list) |
 | Nypost | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Nypost.list) |
 | Oan | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Oan.list) |
 | OCBC SG | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/OCBC%20SG.list) |
-| OFX | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/OFX.list) |
+| OFX | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/OFX.list) |
 | OK | 19 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/OK.list) |
 | okjike | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/okjike.list) |
 | Okko | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Okko.list) |
@@ -649,16 +701,20 @@
 | Pandora | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Pandora.list) |
 | Paramount Plus | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Paramount%20Plus.list) |
 | Patreon | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Patreon.list) |
+| PayItMonthly | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/PayItMonthly.list) |
 | Payoneer | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Payoneer.list) |
 | PayPal | 232 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/PayPal.list) |
 | PayPal CN | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/PayPal%20CN.list) |
+| PayPo | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/PayPo.list) |
+| Paysend | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Paysend.list) |
 | Pbs | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Pbs.list) |
 | PC Gamer | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/PC%20Gamer.list) |
 | Peacock | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Peacock.list) |
 | Perplexity | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Perplexity.list) |
 | petrochina | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/petrochina.list) |
 | pgyer | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/pgyer.list) |
-| Phantom | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Phantom.list) |
+| Phantom | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Phantom.list) |
+| Phemex | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Phemex.list) |
 | phoenix | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/phoenix.list) |
 | Pika | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Pika.list) |
 | Pinduoduo | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Pinduoduo.list) |
@@ -669,11 +725,14 @@
 | Pinterest | 52 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Pinterest.list) |
 | Pixiv | 10 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Pixiv.list) |
 | PlayStation | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/PlayStation.list) |
+| Plum | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Plum.list) |
 | Pluto TV | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Pluto%20TV.list) |
 | Pocket Casts | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Pocket%20Casts.list) |
 | Poe | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Poe.list) |
 | Politico | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Politico.list) |
+| PollenPay | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/PollenPay.list) |
 | Polygon Games | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Polygon%20Games.list) |
+| PolygonScan | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/PolygonScan.list) |
 | Polymarket | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Polymarket.list) |
 | polyv | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/polyv.list) |
 | pptv | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/pptv.list) |
@@ -682,6 +741,7 @@
 | Project Moon | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Project%20Moon.list) |
 | Project Sekai | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Project%20Sekai.list) |
 | PUBG | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/PUBG.list) |
+| Public.com | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Public.com.list) |
 | qcc | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/qcc.list) |
 | qianxin | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/qianxin.list) |
 | qihoo360 | 106 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/qihoo360.list) |
@@ -692,34 +752,36 @@
 | qixin | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/qixin.list) |
 | Qobuz | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Qobuz.list) |
 | Qoder | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Qoder.list) |
-| QQ | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/QQ.list) |
+| QQ | 12 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/QQ.list) |
 | Quark CueMe | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Quark%20CueMe.list) |
-| QuickNode | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/QuickNode.list) |
+| QuickNode | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/QuickNode.list) |
 | Quora | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Quora.list) |
 | qweather | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/qweather.list) |
 | Qwen | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Qwen.list) |
 | Qwen Intl | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Qwen%20Intl.list) |
-| Rabby | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Rabby.list) |
+| Rabby | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Rabby.list) |
 | Radiko | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Radiko.list) |
 | Radio Free Asia | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Radio%20Free%20Asia.list) |
-| Rainbow | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Rainbow.list) |
+| Rainbow | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Rainbow.list) |
 | Rakuten Bank JP | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Rakuten%20Bank%20JP.list) |
-| Raydium | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Raydium.list) |
+| Raydium | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Raydium.list) |
 | RBC CA | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/RBC%20CA.list) |
 | Reagroup | 32 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Reagroup.list) |
 | Realclear | 17 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Realclear.list) |
 | Reddit | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Reddit.list) |
 | Rednote Intl | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Rednote%20Intl.list) |
 | RedotPay | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/RedotPay.list) |
-| Remitly | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Remitly.list) |
+| Remitly | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Remitly.list) |
 | renren | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/renren.list) |
 | Replicate | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Replicate.list) |
 | Replit | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Replit.list) |
 | Reuters | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Reuters.list) |
 | RFE RL | 30 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/RFE%20RL.list) |
 | RFI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/RFI.list) |
+| Ria Money Transfer | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ria%20Money%20Transfer.list) |
 | Riot CN | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Riot%20CN.list) |
 | Riot Games | 52 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Riot%20Games.list) |
+| Robinhood | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Robinhood.list) |
 | Roblox | 51 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Roblox.list) |
 | Rockstar Games | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Rockstar%20Games.list) |
 | Roku | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Roku.list) |
@@ -732,7 +794,7 @@
 | Runway | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Runway.list) |
 | Rutube | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Rutube.list) |
 | RWKV | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/RWKV.list) |
-| Safe Wallet | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Safe%20Wallet.list) |
+| Safe Wallet | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Safe%20Wallet.list) |
 | Safepal | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Safepal.list) |
 | SafeSkill | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/SafeSkill.list) |
 | sakurafrp | 58 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/sakurafrp.list) |
@@ -740,20 +802,26 @@
 | Samsung CN | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Samsung%20CN.list) |
 | Sankei | 30 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Sankei.list) |
 | Santander | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Santander.list) |
+| Saxo Bank | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Saxo%20Bank.list) |
 | Sberbank RU | 15 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Sberbank%20RU.list) |
+| Scalable Capital | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Scalable%20Capital.list) |
+| Scalapay | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Scalapay.list) |
 | Scale AI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Scale%20AI.list) |
 | schoopia | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/schoopia.list) |
 | SCMP | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/SCMP.list) |
 | seasun | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/seasun.list) |
 | Sega | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Sega.list) |
 | segmentfault | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/segmentfault.list) |
+| Sendwave | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Sendwave.list) |
 | SenseAvatar | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/SenseAvatar.list) |
 | SenseCore | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/SenseCore.list) |
 | SenseFoundry | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/SenseFoundry.list) |
 | SenseNova | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/SenseNova.list) |
 | SenseTime | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/SenseTime.list) |
+| SeQura | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/SeQura.list) |
 | Session Messenger | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Session%20Messenger.list) |
 | Setn | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Setn.list) |
+| Sezzle | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Sezzle.list) |
 | SF Express | 15 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/SF%20Express.list) |
 | shanbay | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/shanbay.list) |
 | Shinhan Bank KR | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Shinhan%20Bank%20KR.list) |
@@ -776,20 +844,24 @@
 | Snapchat | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Snapchat.list) |
 | SNK | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/SNK.list) |
 | snodehome | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/snodehome.list) |
+| SoFi US | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/SoFi%20US.list) |
 | sogou | 32 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/sogou.list) |
 | sohu | 18 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/sohu.list) |
-| Solscan | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Solscan.list) |
+| Solflare | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Solflare.list) |
+| Solscan | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Solscan.list) |
 | Sonemic | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Sonemic.list) |
 | Sony Bank JP | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Sony%20Bank%20JP.list) |
 | Sonypictures | 14 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Sonypictures.list) |
 | SoundCloud | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/SoundCloud.list) |
 | Soundofhope | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Soundofhope.list) |
+| Splitit | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Splitit.list) |
 | Spotify | 24 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Spotify.list) |
 | Square | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Square.list) |
 | Square Enix | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Square%20Enix.list) |
 | Stability AI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Stability%20AI.list) |
 | Stack Exchange | 25 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Stack%20Exchange.list) |
 | stage1st | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/stage1st.list) |
+| Stake | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Stake.list) |
 | Starbucks CN | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Starbucks%20CN.list) |
 | Starling Bank GB | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Starling%20Bank%20GB.list) |
 | Starplus | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Starplus.list) |
@@ -803,30 +875,36 @@
 | sto-express | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/sto-express.list) |
 | Straits Times | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Straits%20Times.list) |
 | Straitsx | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Straitsx.list) |
-| Stripe | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Stripe.list) |
+| Stripe | 170 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Stripe.list) |
 | Subscene | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Subscene.list) |
 | Substack | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Substack.list) |
 | suishouji | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/suishouji.list) |
 | sumkoo | 10 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/sumkoo.list) |
+| Sunbit | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Sunbit.list) |
 | suning | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/suning.list) |
 | Suno | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Suno.list) |
 | Supercell | 23 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Supercell.list) |
+| Swissquote | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Swissquote.list) |
 | sxl | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/sxl.list) |
+| Tabby | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tabby.list) |
 | taihe | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/taihe.list) |
 | taikang | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/taikang.list) |
 | Take-Two 2K | 17 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Take-Two%202K.list) |
+| Tamara | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tamara.list) |
+| Tangem | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tangem.list) |
 | Taobao | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Taobao.list) |
 | taomee | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/taomee.list) |
 | TapNow AI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TapNow%20AI.list) |
 | TapTap | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TapTap.list) |
 | TapTap Intl | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TapTap%20Intl.list) |
+| TapTap Send | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TapTap%20Send.list) |
 | Tbank Ru RU | 110 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tbank%20Ru%20RU.list) |
 | tcl | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/tcl.list) |
 | teambition | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/teambition.list) |
 | TeamSpeak | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TeamSpeak.list) |
-| Telegram | 19 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Telegram.list) |
-| Tencent | 556 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent.list) |
-| Tencent Cloud | 290 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent%20Cloud.list) |
+| Telegram | 33 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Telegram.list) |
+| Tencent | 557 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent.list) |
+| Tencent Cloud | 289 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent%20Cloud.list) |
 | Tencent Games | 84 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent%20Games.list) |
 | Tencent Games Intl | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent%20Games%20Intl.list) |
 | Tencent Hunyuan | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent%20Hunyuan.list) |
@@ -834,7 +912,7 @@
 | Tencent SkillHub | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent%20SkillHub.list) |
 | Tencent Yuanbao | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent%20Yuanbao.list) |
 | Tencent Yuanqi | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent%20Yuanqi.list) |
-| tendcloud | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/tendcloud.list) |
+| tendcloud | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/tendcloud.list) |
 | Tesla CN | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tesla%20CN.list) |
 | tgbus | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/tgbus.list) |
 | The Atlantic | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/The%20Atlantic.list) |
@@ -847,10 +925,12 @@
 | Thomsonreuters | 32 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Thomsonreuters.list) |
 | Threads | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Threads.list) |
 | Threema | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Threema.list) |
+| Thunes | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Thunes.list) |
 | tiancity | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/tiancity.list) |
 | Tiangong AI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tiangong%20AI.list) |
 | tianyancha | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/tianyancha.list) |
 | Tidal | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tidal.list) |
+| Tide | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tide.list) |
 | TikTok | 39 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TikTok.list) |
 | Time | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Time.list) |
 | Tmall | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tmall.list) |
@@ -861,10 +941,20 @@
 | TON Network | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TON%20Network.list) |
 | tongcheng | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/tongcheng.list) |
 | tongfang | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/tongfang.list) |
+| Tonhub | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tonhub.list) |
+| Tonkeeper | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tonkeeper.list) |
+| TorFX | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TorFX.list) |
 | Toss Bank KR | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Toss%20Bank%20KR.list) |
+| Trade Republic | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Trade%20Republic.list) |
+| Trading 212 | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Trading%20212.list) |
 | Trae | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Trae.list) |
 | Trae Intl | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Trae%20Intl.list) |
+| TransferGo | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TransferGo.list) |
+| TransferMate | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TransferMate.list) |
 | Trezor | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Trezor.list) |
+| TronGrid | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TronGrid.list) |
+| TronLink | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TronLink.list) |
+| TronScan | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TronScan.list) |
 | Truist US | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Truist%20US.list) |
 | Trust Bank SG | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Trust%20Bank%20SG.list) |
 | Trust Wallet | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Trust%20Wallet.list) |
@@ -874,6 +964,7 @@
 | Tvb | 13 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tvb.list) |
 | Tvdb | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tvdb.list) |
 | TVer | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TVer.list) |
+| Twisto | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Twisto.list) |
 | Twitch | 35 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Twitch.list) |
 | U-NEXT | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/U-NEXT.list) |
 | U.S. Bank US | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/U.S.%20Bank%20US.list) |
@@ -883,7 +974,7 @@
 | uc | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/uc.list) |
 | ucloud | 54 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ucloud.list) |
 | Udio | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Udio.list) |
-| umeng | 10 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/umeng.list) |
+| umeng | 9 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/umeng.list) |
 | UnionPay | 14 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/UnionPay.list) |
 | Uniswap | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Uniswap.list) |
 | United Daily News | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/United%20Daily%20News.list) |
@@ -894,6 +985,7 @@
 | USA Today | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/USA%20Today.list) |
 | vancl | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/vancl.list) |
 | vaptcha | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/vaptcha.list) |
+| Varo Bank | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Varo%20Bank.list) |
 | Venmo | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Venmo.list) |
 | Verifone | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Verifone.list) |
 | vgtime | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/vgtime.list) |
@@ -903,6 +995,7 @@
 | Visa CN | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Visa%20CN.list) |
 | Visualarts | 14 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Visualarts.list) |
 | Viu ViuTV | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Viu%20ViuTV.list) |
+| Vivid Money | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Vivid%20Money.list) |
 | Vivo | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Vivo.list) |
 | VK | 37 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/VK.list) |
 | VOA | 48 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/VOA.list) |
@@ -923,15 +1016,18 @@
 | wasu | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/wasu.list) |
 | Watchout | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Watchout.list) |
 | WB Games | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/WB%20Games.list) |
+| Wealthify | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Wealthify.list) |
 | weathercn | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/weathercn.list) |
 | Webnovel | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Webnovel.list) |
+| Webull | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Webull.list) |
 | Weibo | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Weibo.list) |
 | Weibo Intl | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Weibo%20Intl.list) |
 | weiphone | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/weiphone.list) |
-| Weixin | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Weixin.list) |
+| Weixin | 3 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Weixin.list) |
 | WeLab Bank HK | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/WeLab%20Bank%20HK.list) |
 | Wells Fargo US | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Wells%20Fargo%20US.list) |
 | wenshushu | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/wenshushu.list) |
+| Western Union | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Western%20Union.list) |
 | Westpac AU | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Westpac%20AU.list) |
 | WeTV | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/WeTV.list) |
 | WhatsApp | 11 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/WhatsApp.list) |
@@ -944,14 +1040,15 @@
 | wolai | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/wolai.list) |
 | WorkBuddy | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/WorkBuddy.list) |
 | Worldpay | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Worldpay.list) |
-| WorldRemit | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/WorldRemit.list) |
+| WorldRemit | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/WorldRemit.list) |
 | WPS | 13 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/WPS.list) |
 | Wwe | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Wwe.list) |
 | Wynd | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Wynd.list) |
-| X Twitter | 23 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/X%20Twitter.list) |
-| xAI | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/xAI.list) |
+| X Twitter | 24 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/X%20Twitter.list) |
+| xAI | 7 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/xAI.list) |
 | Xbox | 41 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Xbox.list) |
 | xd | 11 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/xd.list) |
+| XE | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/XE.list) |
 | xedge | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/xedge.list) |
 | xiaoheihe | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/xiaoheihe.list) |
 | Xiaohongshu | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Xiaohongshu.list) |
@@ -960,6 +1057,7 @@
 | Xiezuocat | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Xiezuocat.list) |
 | ximalaya | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ximalaya.list) |
 | Xoom | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Xoom.list) |
+| XTB | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/XTB.list) |
 | xueersi | 15 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/xueersi.list) |
 | xueqiu | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/xueqiu.list) |
 | xunlei | 11 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/xunlei.list) |
@@ -970,6 +1068,7 @@
 | YNOproject | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/YNOproject.list) |
 | yokaverse | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/yokaverse.list) |
 | Yomiuri Shimbun | 13 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Yomiuri%20Shimbun.list) |
+| Yonder | 4 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Yonder.list) |
 | Yostar Intl | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Yostar%20Intl.list) |
 | Youku | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Youku.list) |
 | Youku Intl | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Youku%20Intl.list) |
@@ -992,15 +1091,18 @@
 | zdns | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/zdns.list) |
 | Zee | 22 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Zee.list) |
 | Zeetv | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Zeetv.list) |
+| Zerion | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Zerion.list) |
 | zhangtao | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/zhangtao.list) |
 | Zhihe AI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Zhihe%20AI.list) |
 | Zhihu | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Zhihu.list) |
 | Zhipu | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Zhipu.list) |
 | zhubajie | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/zhubajie.list) |
+| Zilch | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Zilch.list) |
+| Zip | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Zip.list) |
 | ziroom | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ziroom.list) |
 | zte | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/zte.list) |
 | zto-express | 13 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/zto-express.list) |
 | zuoyebang | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/zuoyebang.list) |
 | Zynga | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Zynga.list) |
 
-[致谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)
+[特别鸣谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)

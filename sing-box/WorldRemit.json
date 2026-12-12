@@ -2,9 +2,8 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "worldremit.com",
-        "www.worldremit.com"
+      "domain_suffix": [
+        "worldremit.com"
       ]
     }
   ]

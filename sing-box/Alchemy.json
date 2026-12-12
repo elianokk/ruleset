@@ -3,9 +3,10 @@
   "rules": [
     {
       "domain": [
-        "alchemy.com",
-        "alchemyapi.io",
-        "www.alchemy.com"
+        "alchemyapi.io"
+      ],
+      "domain_suffix": [
+        "alchemy.com"
       ]
     }
   ]

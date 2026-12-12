@@ -9,6 +9,8 @@ host-suffix,binance.info,proxy
 host-suffix,binance.me,proxy
 host-suffix,binance.net,proxy
 host-suffix,binance.org,proxy
+host-suffix,binance.th,proxy
+host-suffix,binance.tr,proxy
 host-suffix,binance.us,proxy
 host-suffix,binance.vision,proxy
 host-suffix,binanceapi.com,proxy
@@ -43,3 +45,4 @@ host-suffix,saasexch.co,proxy
 host-suffix,saasexch.com,proxy
 host-suffix,saasexch.info,proxy
 host-suffix,saasexch.io,proxy
+host-suffix,trbinance.com,proxy

@@ -3,7 +3,6 @@ host,anz.com.au,proxy
 host,bank.za.group,proxy
 host,barclays.co.uk,proxy
 host,bnu.com.mo,proxy
-host,bunq.com,proxy
 host,capitalone.com,proxy
 host,chase.com,proxy
 host,cibc.com,proxy
@@ -38,7 +37,6 @@ host,westpac.com.au,proxy
 host,www.abnamro.com,proxy
 host,www.anz.com.au,proxy
 host,www.barclays.co.uk,proxy
-host,www.bunq.com,proxy
 host,www.capitalone.com,proxy
 host,www.chase.com,proxy
 host,www.cibc.com,proxy
@@ -143,6 +141,7 @@ host-suffix,bps-sberbank.by,proxy
 host-suffix,broker.ru,proxy
 host-suffix,bsi.ir,proxy
 host-suffix,bspb.ru,proxy
+host-suffix,bunq.com,proxy
 host-suffix,bystrobank.ru,proxy
 host-suffix,capitalt.ru,proxy
 host-suffix,cardsmobile.ru,proxy
@@ -330,6 +329,7 @@ host-suffix,kyotobank.co.jp,proxy
 host-suffix,lanta.ru,proxy
 host-suffix,lifestyle-tec.ru,proxy
 host-suffix,lockobank.ru,proxy
+host-suffix,lunar.app,proxy
 host-suffix,mabbank.com,proxy
 host-suffix,malotogo.ru,proxy
 host-suffix,maritimebank.com,proxy
@@ -359,6 +359,7 @@ host-suffix,mobmyanmar.com,proxy
 host-suffix,modulbank.ru,proxy
 host-suffix,moex.com,proxy
 host-suffix,moneta.ru,proxy
+host-suffix,monzo.me,proxy
 host-suffix,mresalat.ir,proxy
 host-suffix,mspbank.ru,proxy
 host-suffix,mtsbank.ru,proxy
@@ -492,6 +493,7 @@ host-suffix,smtb.jp,proxy
 host-suffix,snbank.ru,proxy
 host-suffix,sngb.ru,proxy
 host-suffix,socium-bank.ru,proxy
+host-suffix,sofi.com,proxy
 host-suffix,solid.ru,proxy
 host-suffix,solidbank.ru,proxy
 host-suffix,sonybank.jp,proxy
@@ -582,6 +584,7 @@ host-suffix,united.ru,proxy
 host-suffix,uralfd.ru,proxy
 host-suffix,uralprombank.ru,proxy
 host-suffix,uralsib.ru,proxy
+host-suffix,varomoney.com,proxy
 host-suffix,vbrr.ru,proxy
 host-suffix,veb.ru,proxy
 host-suffix,venets-bank.ru,proxy

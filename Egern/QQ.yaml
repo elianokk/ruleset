@@ -1,5 +1,8 @@
 domain_suffix_set:
+  - ad.weixin.qq.com
   - aegis.qq.com
+  - e.qq.com
+  - gdt.qq.com
   - gouhuo.qq.com
   - kg.qq.com
   - music.qq.com

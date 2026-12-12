@@ -1,2 +1,2 @@
-host,phantom.app,proxy
-host,phantom.com,proxy
+host-suffix,phantom.app,proxy
+host-suffix,phantom.com,proxy

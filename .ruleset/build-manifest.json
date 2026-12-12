@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-12T10:36:18.990649+00:00",
+  "built_at_utc": "2026-12-12T17:45:54.677176+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -110,6 +110,7 @@
       "keepcdn.com"
     ],
     "removed_by_higher_priority": [],
+    "business_exemptions": [],
     "source_attribute": null,
     "client_coverage": {
       "Mihomo": {
@@ -306,6 +307,7 @@
         "keepcdn.com"
       ],
       "removed_by_higher_priority": [],
+      "business_exemptions": [],
       "source_attribute": null,
       "client_coverage": {
         "Mihomo": {
@@ -421,16 +423,16 @@
       }
     },
     "Ads": {
-      "input_rules": 842,
+      "input_rules": 984,
       "input_types": {
-        "DOMAIN": 160,
-        "DOMAIN-SUFFIX": 681,
+        "DOMAIN": 161,
+        "DOMAIN-SUFFIX": 822,
         "DOMAIN-KEYWORD": 0,
         "DOMAIN-WILDCARD": 0,
         "DOMAIN-REGEX": 1
       },
-      "removed_from_other_rulesets": 372,
-      "affected_rulesets": 26,
+      "removed_from_other_rulesets": 410,
+      "affected_rulesets": 29,
       "removed_by_ruleset": {
         "AI Intl": {
           "exact": 6,
@@ -439,8 +441,8 @@
         },
         "Alibaba": {
           "exact": 0,
-          "suffix": 1,
-          "total": 1
+          "suffix": 2,
+          "total": 2
         },
         "Aliyun": {
           "exact": 0,
@@ -454,13 +456,13 @@
         },
         "China": {
           "exact": 0,
-          "suffix": 99,
-          "total": 99
+          "suffix": 116,
+          "total": 116
         },
         "China-Native": {
           "exact": 0,
-          "suffix": 99,
-          "total": 99
+          "suffix": 116,
+          "total": 116
         },
         "DMM": {
           "exact": 0,
@@ -504,8 +506,8 @@
         },
         "QQ": {
           "exact": 0,
-          "suffix": 46,
-          "total": 46
+          "suffix": 43,
+          "total": 43
         },
         "Sina": {
           "exact": 0,
@@ -519,13 +521,18 @@
         },
         "Social Intl": {
           "exact": 0,
-          "suffix": 4,
-          "total": 4
+          "suffix": 3,
+          "total": 3
         },
         "Tencent": {
           "exact": 0,
-          "suffix": 48,
-          "total": 48
+          "suffix": 47,
+          "total": 47
+        },
+        "Tencent Cloud": {
+          "exact": 0,
+          "suffix": 1,
+          "total": 1
         },
         "VK": {
           "exact": 0,
@@ -533,11 +540,6 @@
           "total": 1
         },
         "Weixin": {
-          "exact": 0,
-          "suffix": 2,
-          "total": 2
-        },
-        "X Twitter": {
           "exact": 0,
           "suffix": 1,
           "total": 1
@@ -552,18 +554,33 @@
           "suffix": 0,
           "total": 7
         },
+        "getui": {
+          "exact": 0,
+          "suffix": 4,
+          "total": 4
+        },
+        "growingio": {
+          "exact": 0,
+          "suffix": 2,
+          "total": 2
+        },
         "qihoo360": {
           "exact": 0,
           "suffix": 4,
           "total": 4
         },
+        "tendcloud": {
+          "exact": 0,
+          "suffix": 2,
+          "total": 2
+        },
         "umeng": {
           "exact": 0,
-          "suffix": 1,
-          "total": 1
+          "suffix": 2,
+          "total": 2
         }
       },
-      "domain_rules": 841,
+      "domain_rules": 983,
       "empty_rulesets": [
         "DMM"
       ],
@@ -582,6 +599,521 @@
           "retained_in": "pcdn"
         }
       ],
+      "business_exemptions": [
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad.toutiao.com",
+          "protected_domains": [
+            "ad.toutiao.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad.weixin.qq.com",
+          "protected_domains": [
+            "ad.weixin.qq.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ads-twitter.com",
+          "protected_domains": [
+            "ads-twitter.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adservice.google.com",
+          "protected_domains": [
+            "adservice.google.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "amazon-adsystem.com",
+          "protected_domains": [
+            "amazon-adsystem.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "analytics.tiktok.com",
+          "protected_domains": [
+            "analytics.tiktok.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dns.iqiyi.com",
+          "protected_domains": [
+            "dns.iqiyi.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dns.weixin.qq.com.cn",
+          "protected_domains": [
+            "dns.weixin.qq.com.cn"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "doubleclick.net",
+          "protected_domains": [
+            "googleads.g.doubleclick.net"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "e.kuaishou.com",
+          "protected_domains": [
+            "e.kuaishou.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "e.qq.com",
+          "protected_domains": [
+            "e.qq.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "gdt.qq.com",
+          "protected_domains": [
+            "gdt.qq.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "googleadservices.com",
+          "protected_domains": [
+            "googleadservices.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "googlesyndication.com",
+          "protected_domains": [
+            "googlesyndication.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "googletagmanager.com",
+          "protected_domains": [
+            "googletagmanager.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "graph.instagram.com",
+          "protected_domains": [
+            "graph.instagram.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "-ad-sign.byteimg.com",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "-tos.pstatp.com",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "adform",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "asiad.byteactivity",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "dtscout",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "mathtag",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "pangolin-sdk-toutiao",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "pangolin.snssdk.com",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "pglstatp-toutiao",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "umeng",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "video-cn.snssdk.com",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        }
+      ],
       "source_attribute": "@ads",
       "upstream_raw_records": 845,
       "upstream_raw_types": {
@@ -594,49 +1126,49 @@
           "unrepresented": [],
           "primary": "Ads.yaml",
           "domain_only": "Ads.mrs",
-          "mrs_domain_rules": 841,
+          "mrs_domain_rules": 983,
           "additional_rules": 1,
-          "total": 842
+          "total": 984
         },
         "Stash": {
           "unrepresented": [],
           "primary": "Ads.yaml",
           "domain_only": "Ads.mrs",
-          "mrs_domain_rules": 841,
+          "mrs_domain_rules": 983,
           "additional_rules": 1,
-          "total": 842
+          "total": 984
         },
         "Surge": {
           "unrepresented": [
             "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
           ],
-          "total": 841
+          "total": 983
         },
         "Loon": {
           "unrepresented": [
             "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
           ],
-          "total": 841
+          "total": 983
         },
         "Quantumult-X": {
           "unrepresented": [
             "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
           ],
-          "total": 841
+          "total": 983
         },
         "Egern": {
           "unrepresented": [],
-          "total": 842
+          "total": 984
         },
         "Shadowrocket": {
           "unrepresented": [
             "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
           ],
-          "total": 841
+          "total": 983
         },
         "sing-box": {
           "unrepresented": [],
-          "total": 842
+          "total": 984
         }
       }
     },
@@ -1742,6 +2274,7 @@
           "retained_in": "Ads"
         }
       ],
+      "business_exemptions": [],
       "source_attribute": "@telemetry",
       "upstream_raw_records": 243,
       "upstream_raw_types": {
@@ -1804,7 +2337,810 @@
     "fetched_at_utc": "2026-12-12T09:50:43.312666+00:00",
     "mode": "cached"
   },
-  "generated_rule_sets": 977,
+  "platform_ip_sources": [
+    {
+      "source_url": "https://platform.claude.com/docs/en/api/ip-addresses",
+      "platform": "Anthropic",
+      "category": "AI Intl",
+      "purpose": "client-to-service destination",
+      "count": 3,
+      "sha256": "92f3df4204c74f50beb85a8271732f35d852c2e2f83c30b1a9093ea5ca1dfaef",
+      "fetched_at_utc": "2026-12-12T15:35:08.096076+00:00",
+      "mode": "cached"
+    },
+    {
+      "source_url": "https://core.telegram.org/resources/cidr.txt",
+      "platform": "Telegram",
+      "category": "Social Intl",
+      "purpose": "client-to-service destination",
+      "count": 14,
+      "sha256": "3ecd072cedf72eceee6961b18a51e37f905d5ce4a656a5d24cf5fea63e6ec651",
+      "fetched_at_utc": "2026-12-12T15:35:09.329143+00:00",
+      "mode": "cached"
+    },
+    {
+      "source_url": "https://stripe.com/files/ips/ips_api.json",
+      "platform": "Stripe",
+      "category": "Payments Intl",
+      "purpose": "client-to-service destination",
+      "count": 162,
+      "sha256": "fc3ebadcacdcd175d12e2e7cc204b6fe129fb40ddbaed854c68404171eb1beb3",
+      "fetched_at_utc": "2026-12-12T15:35:10.145412+00:00",
+      "mode": "cached"
+    }
+  ],
+  "category_ip_counts": {
+    "AI Intl": 3,
+    "Banks": 0,
+    "Crypto": 0,
+    "Games Intl": 0,
+    "Media Intl": 0,
+    "News Intl": 0,
+    "Payments Intl": 162,
+    "Social Intl": 14
+  },
+  "business_allow": {
+    "source": "DMaiGit/agh-rules-cn/user_rules.yaml",
+    "source_sha256": "a32a585cd35fb09f78952960c5df08b37fb5d038bf158624ddf5b6430a9f151f",
+    "domains": [
+      "ad.toutiao.com",
+      "ad.weixin.qq.com",
+      "ads-api.tiktok.com",
+      "ads-sg.business-tiktok.com",
+      "ads-twitter.com",
+      "ads-va.business-tiktok.com",
+      "ads.google.com",
+      "ads.tiktok.com",
+      "adservice.google.com",
+      "aedns.weixin.qq.com",
+      "amazon-adsystem.com",
+      "an.facebook.com",
+      "analytics.tiktok.com",
+      "business-api.tiktok.com",
+      "dns.iqiyi.com",
+      "dns.weixin.qq.com.cn",
+      "e.kuaishou.com",
+      "e.qq.com",
+      "gdt.qq.com",
+      "googleads.g.doubleclick.net",
+      "googleadservices.com",
+      "googlesyndication.com",
+      "googletagmanager.com",
+      "graph.instagram.com",
+      "metacubex.one",
+      "sc-static.net",
+      "tliveapp.com",
+      "tr.facebook.com"
+    ],
+    "count": 28,
+    "routing_ruleset": "Business Allow",
+    "quantumult_x_action": "per-domain",
+    "routing_decisions": {
+      "ad.toutiao.com": {
+        "policy": "direct",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "ByteDance",
+          "China",
+          "China-Native"
+        ]
+      },
+      "ad.weixin.qq.com": {
+        "policy": "direct",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "China",
+          "China-Native",
+          "QQ",
+          "Tencent",
+          "Weixin"
+        ]
+      },
+      "ads-api.tiktok.com": {
+        "policy": "proxy",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "Media Intl",
+          "TikTok"
+        ]
+      },
+      "ads-sg.business-tiktok.com": {
+        "policy": "proxy",
+        "basis": "mixed_collection_fallback",
+        "matched_rulesets": []
+      },
+      "ads-twitter.com": {
+        "policy": "proxy",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "Social Intl",
+          "X Twitter"
+        ]
+      },
+      "ads-va.business-tiktok.com": {
+        "policy": "proxy",
+        "basis": "mixed_collection_fallback",
+        "matched_rulesets": []
+      },
+      "ads.google.com": {
+        "policy": "proxy",
+        "basis": "mixed_collection_fallback",
+        "matched_rulesets": []
+      },
+      "ads.tiktok.com": {
+        "policy": "proxy",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "Media Intl",
+          "TikTok"
+        ]
+      },
+      "adservice.google.com": {
+        "policy": "proxy",
+        "basis": "mixed_collection_fallback",
+        "matched_rulesets": []
+      },
+      "aedns.weixin.qq.com": {
+        "policy": "proxy",
+        "basis": "mixed_collection_fallback",
+        "matched_rulesets": []
+      },
+      "amazon-adsystem.com": {
+        "policy": "proxy",
+        "basis": "mixed_collection_fallback",
+        "matched_rulesets": []
+      },
+      "an.facebook.com": {
+        "policy": "proxy",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "Facebook",
+          "Social Intl"
+        ]
+      },
+      "analytics.tiktok.com": {
+        "policy": "proxy",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "Media Intl",
+          "TikTok"
+        ]
+      },
+      "business-api.tiktok.com": {
+        "policy": "proxy",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "Media Intl",
+          "TikTok"
+        ]
+      },
+      "dns.iqiyi.com": {
+        "policy": "direct",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "China",
+          "China-Native",
+          "iQIYI"
+        ]
+      },
+      "dns.weixin.qq.com.cn": {
+        "policy": "direct",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "China",
+          "China-Native",
+          "Tencent"
+        ]
+      },
+      "e.kuaishou.com": {
+        "policy": "direct",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "China",
+          "China-Native",
+          "Kuaishou"
+        ]
+      },
+      "e.qq.com": {
+        "policy": "direct",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "China",
+          "China-Native",
+          "QQ",
+          "Tencent"
+        ]
+      },
+      "gdt.qq.com": {
+        "policy": "direct",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "China",
+          "China-Native",
+          "QQ",
+          "Tencent"
+        ]
+      },
+      "googleads.g.doubleclick.net": {
+        "policy": "proxy",
+        "basis": "mixed_collection_fallback",
+        "matched_rulesets": []
+      },
+      "googleadservices.com": {
+        "policy": "proxy",
+        "basis": "mixed_collection_fallback",
+        "matched_rulesets": []
+      },
+      "googlesyndication.com": {
+        "policy": "proxy",
+        "basis": "mixed_collection_fallback",
+        "matched_rulesets": []
+      },
+      "googletagmanager.com": {
+        "policy": "proxy",
+        "basis": "mixed_collection_fallback",
+        "matched_rulesets": []
+      },
+      "graph.instagram.com": {
+        "policy": "proxy",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "Instagram",
+          "Social Intl"
+        ]
+      },
+      "metacubex.one": {
+        "policy": "proxy",
+        "basis": "mixed_collection_fallback",
+        "matched_rulesets": []
+      },
+      "sc-static.net": {
+        "policy": "proxy",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "Snapchat",
+          "Social Intl"
+        ]
+      },
+      "tliveapp.com": {
+        "policy": "direct",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "China",
+          "China-Native"
+        ]
+      },
+      "tr.facebook.com": {
+        "policy": "proxy",
+        "basis": "ordinary_rule",
+        "matched_rulesets": [
+          "Facebook",
+          "Social Intl"
+        ]
+      }
+    },
+    "unclassified_fallback": "proxy (mixed collection; not ownership evidence)",
+    "not_a_direct_override": true,
+    "excluded_from_blocking": {
+      "Ads": [
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad.toutiao.com",
+          "protected_domains": [
+            "ad.toutiao.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad.weixin.qq.com",
+          "protected_domains": [
+            "ad.weixin.qq.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ads-twitter.com",
+          "protected_domains": [
+            "ads-twitter.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adservice.google.com",
+          "protected_domains": [
+            "adservice.google.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "amazon-adsystem.com",
+          "protected_domains": [
+            "amazon-adsystem.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "analytics.tiktok.com",
+          "protected_domains": [
+            "analytics.tiktok.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dns.iqiyi.com",
+          "protected_domains": [
+            "dns.iqiyi.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dns.weixin.qq.com.cn",
+          "protected_domains": [
+            "dns.weixin.qq.com.cn"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "doubleclick.net",
+          "protected_domains": [
+            "googleads.g.doubleclick.net"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "e.kuaishou.com",
+          "protected_domains": [
+            "e.kuaishou.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "e.qq.com",
+          "protected_domains": [
+            "e.qq.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "gdt.qq.com",
+          "protected_domains": [
+            "gdt.qq.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "googleadservices.com",
+          "protected_domains": [
+            "googleadservices.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "googlesyndication.com",
+          "protected_domains": [
+            "googlesyndication.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "googletagmanager.com",
+          "protected_domains": [
+            "googletagmanager.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "graph.instagram.com",
+          "protected_domains": [
+            "graph.instagram.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "-ad-sign.byteimg.com",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "-tos.pstatp.com",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "adform",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "asiad.byteactivity",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "dtscout",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "mathtag",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "pangolin-sdk-toutiao",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "pangolin.snssdk.com",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "pglstatp-toutiao",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "umeng",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "video-cn.snssdk.com",
+          "protected_domains": [
+            "ad.toutiao.com",
+            "ad.weixin.qq.com",
+            "ads-api.tiktok.com",
+            "ads-sg.business-tiktok.com",
+            "ads-twitter.com",
+            "ads-va.business-tiktok.com",
+            "ads.google.com",
+            "ads.tiktok.com",
+            "adservice.google.com",
+            "aedns.weixin.qq.com",
+            "amazon-adsystem.com",
+            "an.facebook.com",
+            "analytics.tiktok.com",
+            "business-api.tiktok.com",
+            "dns.iqiyi.com",
+            "dns.weixin.qq.com.cn",
+            "e.kuaishou.com",
+            "e.qq.com",
+            "gdt.qq.com",
+            "googleads.g.doubleclick.net",
+            "googleadservices.com",
+            "googlesyndication.com",
+            "googletagmanager.com",
+            "graph.instagram.com",
+            "metacubex.one",
+            "sc-static.net",
+            "tliveapp.com",
+            "tr.facebook.com"
+          ],
+          "reason": "business exception wins; broad matches cannot encode a hole"
+        }
+      ],
+      "Telemetry": []
+    }
+  },
+  "generated_rule_sets": 1079,
   "client_formats": {
     "Mihomo": ".mrs",
     "Stash": ".mrs",
@@ -1816,8 +3152,8 @@
     "sing-box": ".srs"
   },
   "compiled_this_run": {
-    "mrs": 0,
-    "srs": 0
+    "mrs": 143,
+    "srs": 143
   },
   "retained_source_removed_domains": 0,
   "life_cycle_policy": {
@@ -2617,19 +3953,21 @@
         "AI Intl"
       ],
       "routing": "proxy",
-      "exact_count": 70,
-      "suffix_count": 194,
-      "domain_count": 264,
-      "ip_cidr_count": 0,
-      "ip_cidr4_count": 0,
-      "ip_cidr6_count": 0,
-      "total": 264,
+      "exact_count": 78,
+      "suffix_count": 197,
+      "domain_count": 275,
+      "ip_cidr_count": 3,
+      "ip_cidr4_count": 2,
+      "ip_cidr6_count": 1,
+      "total": 278,
       "client_artifacts": {
         "Mihomo": [
-          "AI Intl.mrs"
+          "AI Intl.mrs",
+          "AI Intl-IP.mrs"
         ],
         "Stash": [
-          "AI Intl.mrs"
+          "AI Intl.mrs",
+          "AI Intl-IP.mrs"
         ],
         "Surge": [
           "AI Intl.list"
@@ -2648,6 +3986,47 @@
         ],
         "sing-box": [
           "AI Intl.srs"
+        ]
+      }
+    },
+    {
+      "name": "AJ Bell",
+      "canonical_name": "AJ Bell",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "AJ Bell.mrs"
+        ],
+        "Stash": [
+          "AJ Bell.mrs"
+        ],
+        "Surge": [
+          "AJ Bell.list"
+        ],
+        "Loon": [
+          "AJ Bell.lsr"
+        ],
+        "Quantumult-X": [
+          "AJ Bell.list"
+        ],
+        "Egern": [
+          "AJ Bell.yaml"
+        ],
+        "Shadowrocket": [
+          "AJ Bell.list"
+        ],
+        "sing-box": [
+          "AJ Bell.srs"
         ]
       }
     },
@@ -2939,6 +4318,47 @@
       }
     },
     {
+      "name": "Ace Money Transfer",
+      "canonical_name": "Ace Money Transfer",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Ace Money Transfer.mrs"
+        ],
+        "Stash": [
+          "Ace Money Transfer.mrs"
+        ],
+        "Surge": [
+          "Ace Money Transfer.list"
+        ],
+        "Loon": [
+          "Ace Money Transfer.lsr"
+        ],
+        "Quantumult-X": [
+          "Ace Money Transfer.list"
+        ],
+        "Egern": [
+          "Ace Money Transfer.yaml"
+        ],
+        "Shadowrocket": [
+          "Ace Money Transfer.list"
+        ],
+        "sing-box": [
+          "Ace Money Transfer.srs"
+        ]
+      }
+    },
+    {
       "name": "Activision",
       "canonical_name": "Activision",
       "categories": [
@@ -3109,13 +4529,13 @@
         "Payments Intl"
       ],
       "routing": "proxy",
-      "exact_count": 2,
-      "suffix_count": 0,
-      "domain_count": 2,
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 2,
+      "total": 1,
       "client_artifacts": {
         "Mihomo": [
           "Affirm.mrs"
@@ -3150,13 +4570,13 @@
         "Payments Intl"
       ],
       "routing": "proxy",
-      "exact_count": 2,
-      "suffix_count": 0,
-      "domain_count": 2,
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 2,
+      "total": 1,
       "client_artifacts": {
         "Mihomo": [
           "Afterpay.mrs"
@@ -3232,13 +4652,13 @@
         "Crypto"
       ],
       "routing": "proxy",
-      "exact_count": 3,
-      "suffix_count": 0,
-      "domain_count": 3,
+      "exact_count": 1,
+      "suffix_count": 1,
+      "domain_count": 2,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 3,
+      "total": 2,
       "client_artifacts": {
         "Mihomo": [
           "Alchemy.mrs"
@@ -3274,12 +4694,12 @@
       ],
       "routing": "direct",
       "exact_count": 4,
-      "suffix_count": 334,
-      "domain_count": 338,
+      "suffix_count": 333,
+      "domain_count": 337,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 338,
+      "total": 337,
       "client_artifacts": {
         "Mihomo": [
           "Alibaba.mrs"
@@ -3509,6 +4929,47 @@
         ],
         "sing-box": [
           "Aliyun.srs"
+        ]
+      }
+    },
+    {
+      "name": "Alma",
+      "canonical_name": "Alma",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Alma.mrs"
+        ],
+        "Stash": [
+          "Alma.mrs"
+        ],
+        "Surge": [
+          "Alma.list"
+        ],
+        "Loon": [
+          "Alma.lsr"
+        ],
+        "Quantumult-X": [
+          "Alma.list"
+        ],
+        "Egern": [
+          "Alma.yaml"
+        ],
+        "Shadowrocket": [
+          "Alma.list"
+        ],
+        "sing-box": [
+          "Alma.srs"
         ]
       }
     },
@@ -3765,19 +5226,21 @@
         "AI Intl"
       ],
       "routing": "proxy",
-      "exact_count": 5,
+      "exact_count": 6,
       "suffix_count": 18,
-      "domain_count": 23,
-      "ip_cidr_count": 0,
-      "ip_cidr4_count": 0,
-      "ip_cidr6_count": 0,
-      "total": 23,
+      "domain_count": 24,
+      "ip_cidr_count": 3,
+      "ip_cidr4_count": 2,
+      "ip_cidr6_count": 1,
+      "total": 27,
       "client_artifacts": {
         "Mihomo": [
-          "Anthropic.mrs"
+          "Anthropic.mrs",
+          "Anthropic-IP.mrs"
         ],
         "Stash": [
-          "Anthropic.mrs"
+          "Anthropic.mrs",
+          "Anthropic-IP.mrs"
         ],
         "Surge": [
           "Anthropic.list"
@@ -4046,6 +5509,48 @@
       }
     },
     {
+      "name": "AppleUpdate",
+      "canonical_name": "AppleUpdate",
+      "categories": [
+        "AppleUpdate Direct",
+        "Foreign Direct"
+      ],
+      "routing": "direct",
+      "exact_count": 5,
+      "suffix_count": 0,
+      "domain_count": 5,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 5,
+      "client_artifacts": {
+        "Mihomo": [
+          "AppleUpdate.mrs"
+        ],
+        "Stash": [
+          "AppleUpdate.mrs"
+        ],
+        "Surge": [
+          "AppleUpdate.list"
+        ],
+        "Loon": [
+          "AppleUpdate.lsr"
+        ],
+        "Quantumult-X": [
+          "AppleUpdate.list"
+        ],
+        "Egern": [
+          "AppleUpdate.yaml"
+        ],
+        "Shadowrocket": [
+          "AppleUpdate.list"
+        ],
+        "sing-box": [
+          "AppleUpdate.srs"
+        ]
+      }
+    },
+    {
       "name": "Appledaily",
       "canonical_name": "Appledaily",
       "categories": [
@@ -4093,8 +5598,8 @@
         "Crypto"
       ],
       "routing": "proxy",
-      "exact_count": 1,
-      "suffix_count": 0,
+      "exact_count": 0,
+      "suffix_count": 1,
       "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
@@ -4288,6 +5793,47 @@
         ],
         "sing-box": [
           "Asproex.srs"
+        ]
+      }
+    },
+    {
+      "name": "Atlantic Money",
+      "canonical_name": "Atlantic Money",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Atlantic Money.mrs"
+        ],
+        "Stash": [
+          "Atlantic Money.mrs"
+        ],
+        "Surge": [
+          "Atlantic Money.list"
+        ],
+        "Loon": [
+          "Atlantic Money.lsr"
+        ],
+        "Quantumult-X": [
+          "Atlantic Money.list"
+        ],
+        "Egern": [
+          "Atlantic Money.yaml"
+        ],
+        "Shadowrocket": [
+          "Atlantic Money.list"
+        ],
+        "sing-box": [
+          "Atlantic Money.srs"
         ]
       }
     },
@@ -4575,6 +6121,88 @@
         ],
         "sing-box": [
           "BOCHK HK.srs"
+        ]
+      }
+    },
+    {
+      "name": "Backpack Exchange",
+      "canonical_name": "Backpack Exchange",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Backpack Exchange.mrs"
+        ],
+        "Stash": [
+          "Backpack Exchange.mrs"
+        ],
+        "Surge": [
+          "Backpack Exchange.list"
+        ],
+        "Loon": [
+          "Backpack Exchange.lsr"
+        ],
+        "Quantumult-X": [
+          "Backpack Exchange.list"
+        ],
+        "Egern": [
+          "Backpack Exchange.yaml"
+        ],
+        "Shadowrocket": [
+          "Backpack Exchange.list"
+        ],
+        "sing-box": [
+          "Backpack Exchange.srs"
+        ]
+      }
+    },
+    {
+      "name": "Backpack Wallet",
+      "canonical_name": "Backpack Wallet",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Backpack Wallet.mrs"
+        ],
+        "Stash": [
+          "Backpack Wallet.mrs"
+        ],
+        "Surge": [
+          "Backpack Wallet.list"
+        ],
+        "Loon": [
+          "Backpack Wallet.lsr"
+        ],
+        "Quantumult-X": [
+          "Backpack Wallet.list"
+        ],
+        "Egern": [
+          "Backpack Wallet.yaml"
+        ],
+        "Shadowrocket": [
+          "Backpack Wallet.list"
+        ],
+        "sing-box": [
+          "Backpack Wallet.srs"
         ]
       }
     },
@@ -5078,13 +6706,13 @@
         "Banks"
       ],
       "routing": "proxy",
-      "exact_count": 66,
-      "suffix_count": 556,
-      "domain_count": 622,
+      "exact_count": 64,
+      "suffix_count": 561,
+      "domain_count": 625,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 622,
+      "total": 625,
       "client_artifacts": {
         "Mihomo": [
           "Banks.mrs"
@@ -5232,6 +6860,47 @@
         ],
         "sing-box": [
           "Base Network.srs"
+        ]
+      }
+    },
+    {
+      "name": "Basescan",
+      "canonical_name": "Basescan",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Basescan.mrs"
+        ],
+        "Stash": [
+          "Basescan.mrs"
+        ],
+        "Surge": [
+          "Basescan.list"
+        ],
+        "Loon": [
+          "Basescan.lsr"
+        ],
+        "Quantumult-X": [
+          "Basescan.list"
+        ],
+        "Egern": [
+          "Basescan.yaml"
+        ],
+        "Shadowrocket": [
+          "Basescan.list"
+        ],
+        "sing-box": [
+          "Basescan.srs"
         ]
       }
     },
@@ -5441,6 +7110,47 @@
       }
     },
     {
+      "name": "Billie",
+      "canonical_name": "Billie",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Billie.mrs"
+        ],
+        "Stash": [
+          "Billie.mrs"
+        ],
+        "Surge": [
+          "Billie.list"
+        ],
+        "Loon": [
+          "Billie.lsr"
+        ],
+        "Quantumult-X": [
+          "Billie.list"
+        ],
+        "Egern": [
+          "Billie.yaml"
+        ],
+        "Shadowrocket": [
+          "Billie.list"
+        ],
+        "sing-box": [
+          "Billie.srs"
+        ]
+      }
+    },
+    {
       "name": "Binance",
       "canonical_name": "Binance",
       "categories": [
@@ -5448,12 +7158,12 @@
       ],
       "routing": "proxy",
       "exact_count": 2,
-      "suffix_count": 43,
-      "domain_count": 45,
+      "suffix_count": 46,
+      "domain_count": 48,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 45,
+      "total": 48,
       "client_artifacts": {
         "Mihomo": [
           "Binance.mrs"
@@ -5478,6 +7188,88 @@
         ],
         "sing-box": [
           "Binance.srs"
+        ]
+      }
+    },
+    {
+      "name": "Birdeye",
+      "canonical_name": "Birdeye",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Birdeye.mrs"
+        ],
+        "Stash": [
+          "Birdeye.mrs"
+        ],
+        "Surge": [
+          "Birdeye.list"
+        ],
+        "Loon": [
+          "Birdeye.lsr"
+        ],
+        "Quantumult-X": [
+          "Birdeye.list"
+        ],
+        "Egern": [
+          "Birdeye.yaml"
+        ],
+        "Shadowrocket": [
+          "Birdeye.list"
+        ],
+        "sing-box": [
+          "Birdeye.srs"
+        ]
+      }
+    },
+    {
+      "name": "BitMart",
+      "canonical_name": "BitMart",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "BitMart.mrs"
+        ],
+        "Stash": [
+          "BitMart.mrs"
+        ],
+        "Surge": [
+          "BitMart.list"
+        ],
+        "Loon": [
+          "BitMart.lsr"
+        ],
+        "Quantumult-X": [
+          "BitMart.list"
+        ],
+        "Egern": [
+          "BitMart.yaml"
+        ],
+        "Shadowrocket": [
+          "BitMart.list"
+        ],
+        "sing-box": [
+          "BitMart.srs"
         ]
       }
     },
@@ -5571,12 +7363,12 @@
       ],
       "routing": "proxy",
       "exact_count": 0,
-      "suffix_count": 1,
-      "domain_count": 1,
+      "suffix_count": 2,
+      "domain_count": 2,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 1,
+      "total": 2,
       "client_artifacts": {
         "Mihomo": [
           "Bitget.mrs"
@@ -5687,6 +7479,47 @@
       }
     },
     {
+      "name": "Bitunix",
+      "canonical_name": "Bitunix",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Bitunix.mrs"
+        ],
+        "Stash": [
+          "Bitunix.mrs"
+        ],
+        "Surge": [
+          "Bitunix.list"
+        ],
+        "Loon": [
+          "Bitunix.lsr"
+        ],
+        "Quantumult-X": [
+          "Bitunix.list"
+        ],
+        "Egern": [
+          "Bitunix.yaml"
+        ],
+        "Shadowrocket": [
+          "Bitunix.list"
+        ],
+        "sing-box": [
+          "Bitunix.srs"
+        ]
+      }
+    },
+    {
       "name": "Black Forest Labs",
       "canonical_name": "Black Forest Labs",
       "categories": [
@@ -5765,6 +7598,47 @@
         ],
         "sing-box": [
           "Blizzard.srs"
+        ]
+      }
+    },
+    {
+      "name": "BloFin",
+      "canonical_name": "BloFin",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "BloFin.mrs"
+        ],
+        "Stash": [
+          "BloFin.mrs"
+        ],
+        "Surge": [
+          "BloFin.list"
+        ],
+        "Loon": [
+          "BloFin.lsr"
+        ],
+        "Quantumult-X": [
+          "BloFin.list"
+        ],
+        "Egern": [
+          "BloFin.yaml"
+        ],
+        "Shadowrocket": [
+          "BloFin.list"
+        ],
+        "sing-box": [
+          "BloFin.srs"
         ]
       }
     },
@@ -6138,19 +8012,60 @@
       }
     },
     {
+      "name": "BscScan",
+      "canonical_name": "BscScan",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "BscScan.mrs"
+        ],
+        "Stash": [
+          "BscScan.mrs"
+        ],
+        "Surge": [
+          "BscScan.list"
+        ],
+        "Loon": [
+          "BscScan.lsr"
+        ],
+        "Quantumult-X": [
+          "BscScan.list"
+        ],
+        "Egern": [
+          "BscScan.yaml"
+        ],
+        "Shadowrocket": [
+          "BscScan.list"
+        ],
+        "sing-box": [
+          "BscScan.srs"
+        ]
+      }
+    },
+    {
       "name": "Bunq NL",
       "canonical_name": "Bunq NL",
       "categories": [
         "Banks"
       ],
       "routing": "proxy",
-      "exact_count": 2,
-      "suffix_count": 0,
-      "domain_count": 2,
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 2,
+      "total": 1,
       "client_artifacts": {
         "Mihomo": [
           "Bunq NL.mrs"
@@ -6268,12 +8183,12 @@
       ],
       "routing": "proxy",
       "exact_count": 2,
-      "suffix_count": 18,
-      "domain_count": 20,
+      "suffix_count": 23,
+      "domain_count": 25,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 20,
+      "total": 25,
       "client_artifacts": {
         "Mihomo": [
           "Bybit.mrs"
@@ -7245,6 +9160,47 @@
       }
     },
     {
+      "name": "Chainlist",
+      "canonical_name": "Chainlist",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Chainlist.mrs"
+        ],
+        "Stash": [
+          "Chainlist.mrs"
+        ],
+        "Surge": [
+          "Chainlist.list"
+        ],
+        "Loon": [
+          "Chainlist.lsr"
+        ],
+        "Quantumult-X": [
+          "Chainlist.list"
+        ],
+        "Egern": [
+          "Chainlist.yaml"
+        ],
+        "Shadowrocket": [
+          "Chainlist.list"
+        ],
+        "sing-box": [
+          "Chainlist.srs"
+        ]
+      }
+    },
+    {
       "name": "Chatterfly",
       "canonical_name": "Chatterfly",
       "categories": [
@@ -7368,6 +9324,48 @@
       }
     },
     {
+      "name": "Chime",
+      "canonical_name": "Chime",
+      "categories": [
+        "Banks",
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Chime.mrs"
+        ],
+        "Stash": [
+          "Chime.mrs"
+        ],
+        "Surge": [
+          "Chime.list"
+        ],
+        "Loon": [
+          "Chime.lsr"
+        ],
+        "Quantumult-X": [
+          "Chime.list"
+        ],
+        "Egern": [
+          "Chime.yaml"
+        ],
+        "Shadowrocket": [
+          "Chime.list"
+        ],
+        "sing-box": [
+          "Chime.srs"
+        ]
+      }
+    },
+    {
       "name": "China",
       "canonical_name": "China",
       "categories": [
@@ -7376,12 +9374,12 @@
       ],
       "routing": "direct",
       "exact_count": 13,
-      "suffix_count": 47997,
-      "domain_count": 48010,
+      "suffix_count": 47980,
+      "domain_count": 47993,
       "ip_cidr_count": 5431,
       "ip_cidr4_count": 4139,
       "ip_cidr6_count": 1292,
-      "total": 53441,
+      "total": 53424,
       "client_artifacts": {
         "Mihomo": [
           "China.mrs",
@@ -7625,12 +9623,12 @@
       ],
       "routing": "direct",
       "exact_count": 13,
-      "suffix_count": 47705,
-      "domain_count": 47718,
+      "suffix_count": 47688,
+      "domain_count": 47701,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 47718,
+      "total": 47701,
       "client_artifacts": {
         "Mihomo": [
           "China-Native.mrs"
@@ -7655,6 +9653,47 @@
         ],
         "sing-box": [
           "China-Native.srs"
+        ]
+      }
+    },
+    {
+      "name": "Chip",
+      "canonical_name": "Chip",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Chip.mrs"
+        ],
+        "Stash": [
+          "Chip.mrs"
+        ],
+        "Surge": [
+          "Chip.list"
+        ],
+        "Loon": [
+          "Chip.lsr"
+        ],
+        "Quantumult-X": [
+          "Chip.list"
+        ],
+        "Egern": [
+          "Chip.yaml"
+        ],
+        "Shadowrocket": [
+          "Chip.list"
+        ],
+        "sing-box": [
+          "Chip.srs"
         ]
       }
     },
@@ -7860,6 +9899,47 @@
         ],
         "sing-box": [
           "ClawHub Mirror.srs"
+        ]
+      }
+    },
+    {
+      "name": "Clearpay",
+      "canonical_name": "Clearpay",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Clearpay.mrs"
+        ],
+        "Stash": [
+          "Clearpay.mrs"
+        ],
+        "Surge": [
+          "Clearpay.list"
+        ],
+        "Loon": [
+          "Clearpay.lsr"
+        ],
+        "Quantumult-X": [
+          "Clearpay.list"
+        ],
+        "Egern": [
+          "Clearpay.yaml"
+        ],
+        "Shadowrocket": [
+          "Clearpay.list"
+        ],
+        "sing-box": [
+          "Clearpay.srs"
         ]
       }
     },
@@ -8106,6 +10186,47 @@
         ],
         "sing-box": [
           "Cohere.srs"
+        ]
+      }
+    },
+    {
+      "name": "CoinEx",
+      "canonical_name": "CoinEx",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "CoinEx.mrs"
+        ],
+        "Stash": [
+          "CoinEx.mrs"
+        ],
+        "Surge": [
+          "CoinEx.list"
+        ],
+        "Loon": [
+          "CoinEx.lsr"
+        ],
+        "Quantumult-X": [
+          "CoinEx.list"
+        ],
+        "Egern": [
+          "CoinEx.yaml"
+        ],
+        "Shadowrocket": [
+          "CoinEx.list"
+        ],
+        "sing-box": [
+          "CoinEx.srs"
         ]
       }
     },
@@ -8438,6 +10559,47 @@
       }
     },
     {
+      "name": "Cosmos Network",
+      "canonical_name": "Cosmos Network",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Cosmos Network.mrs"
+        ],
+        "Stash": [
+          "Cosmos Network.mrs"
+        ],
+        "Surge": [
+          "Cosmos Network.list"
+        ],
+        "Loon": [
+          "Cosmos Network.lsr"
+        ],
+        "Quantumult-X": [
+          "Cosmos Network.list"
+        ],
+        "Egern": [
+          "Cosmos Network.yaml"
+        ],
+        "Shadowrocket": [
+          "Cosmos Network.list"
+        ],
+        "sing-box": [
+          "Cosmos Network.srs"
+        ]
+      }
+    },
+    {
       "name": "Coze Intl",
       "canonical_name": "Coze Intl",
       "categories": [
@@ -8485,13 +10647,13 @@
         "Crypto"
       ],
       "routing": "proxy",
-      "exact_count": 50,
-      "suffix_count": 233,
-      "domain_count": 283,
+      "exact_count": 33,
+      "suffix_count": 284,
+      "domain_count": 317,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 283,
+      "total": 317,
       "client_artifacts": {
         "Mihomo": [
           "Crypto.mrs"
@@ -8598,6 +10760,129 @@
         ],
         "sing-box": [
           "Ctrip.srs"
+        ]
+      }
+    },
+    {
+      "name": "Currencies Direct",
+      "canonical_name": "Currencies Direct",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Currencies Direct.mrs"
+        ],
+        "Stash": [
+          "Currencies Direct.mrs"
+        ],
+        "Surge": [
+          "Currencies Direct.list"
+        ],
+        "Loon": [
+          "Currencies Direct.lsr"
+        ],
+        "Quantumult-X": [
+          "Currencies Direct.list"
+        ],
+        "Egern": [
+          "Currencies Direct.yaml"
+        ],
+        "Shadowrocket": [
+          "Currencies Direct.list"
+        ],
+        "sing-box": [
+          "Currencies Direct.srs"
+        ]
+      }
+    },
+    {
+      "name": "CurrencyFair",
+      "canonical_name": "CurrencyFair",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "CurrencyFair.mrs"
+        ],
+        "Stash": [
+          "CurrencyFair.mrs"
+        ],
+        "Surge": [
+          "CurrencyFair.list"
+        ],
+        "Loon": [
+          "CurrencyFair.lsr"
+        ],
+        "Quantumult-X": [
+          "CurrencyFair.list"
+        ],
+        "Egern": [
+          "CurrencyFair.yaml"
+        ],
+        "Shadowrocket": [
+          "CurrencyFair.list"
+        ],
+        "sing-box": [
+          "CurrencyFair.srs"
+        ]
+      }
+    },
+    {
+      "name": "Current",
+      "canonical_name": "Current",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Current.mrs"
+        ],
+        "Stash": [
+          "Current.mrs"
+        ],
+        "Surge": [
+          "Current.list"
+        ],
+        "Loon": [
+          "Current.lsr"
+        ],
+        "Quantumult-X": [
+          "Current.list"
+        ],
+        "Egern": [
+          "Current.yaml"
+        ],
+        "Shadowrocket": [
+          "Current.list"
+        ],
+        "sing-box": [
+          "Current.srs"
         ]
       }
     },
@@ -8721,6 +11006,47 @@
         ],
         "sing-box": [
           "Cursor.srs"
+        ]
+      }
+    },
+    {
+      "name": "Curve Card",
+      "canonical_name": "Curve Card",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 2,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "Curve Card.mrs"
+        ],
+        "Stash": [
+          "Curve Card.mrs"
+        ],
+        "Surge": [
+          "Curve Card.list"
+        ],
+        "Loon": [
+          "Curve Card.lsr"
+        ],
+        "Quantumult-X": [
+          "Curve Card.list"
+        ],
+        "Egern": [
+          "Curve Card.yaml"
+        ],
+        "Shadowrocket": [
+          "Curve Card.list"
+        ],
+        "sing-box": [
+          "Curve Card.srs"
         ]
       }
     },
@@ -8926,6 +11252,47 @@
         ],
         "sing-box": [
           "DBS SG.srs"
+        ]
+      }
+    },
+    {
+      "name": "DEGIRO",
+      "canonical_name": "DEGIRO",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "DEGIRO.mrs"
+        ],
+        "Stash": [
+          "DEGIRO.mrs"
+        ],
+        "Surge": [
+          "DEGIRO.list"
+        ],
+        "Loon": [
+          "DEGIRO.lsr"
+        ],
+        "Quantumult-X": [
+          "DEGIRO.list"
+        ],
+        "Egern": [
+          "DEGIRO.yaml"
+        ],
+        "Shadowrocket": [
+          "DEGIRO.list"
+        ],
+        "sing-box": [
+          "DEGIRO.srs"
         ]
       }
     },
@@ -9541,6 +11908,47 @@
         ],
         "sing-box": [
           "Devin.srs"
+        ]
+      }
+    },
+    {
+      "name": "DexScreener",
+      "canonical_name": "DexScreener",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "DexScreener.mrs"
+        ],
+        "Stash": [
+          "DexScreener.mrs"
+        ],
+        "Surge": [
+          "DexScreener.list"
+        ],
+        "Loon": [
+          "DexScreener.lsr"
+        ],
+        "Quantumult-X": [
+          "DexScreener.list"
+        ],
+        "Egern": [
+          "DexScreener.yaml"
+        ],
+        "Shadowrocket": [
+          "DexScreener.list"
+        ],
+        "sing-box": [
+          "DexScreener.srs"
         ]
       }
     },
@@ -10775,6 +13183,47 @@
       }
     },
     {
+      "name": "Exodus",
+      "canonical_name": "Exodus",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Exodus.mrs"
+        ],
+        "Stash": [
+          "Exodus.mrs"
+        ],
+        "Surge": [
+          "Exodus.list"
+        ],
+        "Loon": [
+          "Exodus.lsr"
+        ],
+        "Quantumult-X": [
+          "Exodus.list"
+        ],
+        "Egern": [
+          "Exodus.yaml"
+        ],
+        "Shadowrocket": [
+          "Exodus.list"
+        ],
+        "sing-box": [
+          "Exodus.srs"
+        ]
+      }
+    },
+    {
       "name": "FACEIT",
       "canonical_name": "FACEIT",
       "categories": [
@@ -11144,6 +13593,88 @@
       }
     },
     {
+      "name": "Fidelity UK",
+      "canonical_name": "Fidelity UK",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Fidelity UK.mrs"
+        ],
+        "Stash": [
+          "Fidelity UK.mrs"
+        ],
+        "Surge": [
+          "Fidelity UK.list"
+        ],
+        "Loon": [
+          "Fidelity UK.lsr"
+        ],
+        "Quantumult-X": [
+          "Fidelity UK.list"
+        ],
+        "Egern": [
+          "Fidelity UK.yaml"
+        ],
+        "Shadowrocket": [
+          "Fidelity UK.list"
+        ],
+        "sing-box": [
+          "Fidelity UK.srs"
+        ]
+      }
+    },
+    {
+      "name": "Finance Shared Endpoints",
+      "canonical_name": "Finance Shared Endpoints",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 6,
+      "suffix_count": 0,
+      "domain_count": 6,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 6,
+      "client_artifacts": {
+        "Mihomo": [
+          "Finance Shared Endpoints.mrs"
+        ],
+        "Stash": [
+          "Finance Shared Endpoints.mrs"
+        ],
+        "Surge": [
+          "Finance Shared Endpoints.list"
+        ],
+        "Loon": [
+          "Finance Shared Endpoints.lsr"
+        ],
+        "Quantumult-X": [
+          "Finance Shared Endpoints.list"
+        ],
+        "Egern": [
+          "Finance Shared Endpoints.yaml"
+        ],
+        "Shadowrocket": [
+          "Finance Shared Endpoints.list"
+        ],
+        "sing-box": [
+          "Finance Shared Endpoints.srs"
+        ]
+      }
+    },
+    {
       "name": "Financial Times",
       "canonical_name": "Financial Times",
       "categories": [
@@ -11263,6 +13794,47 @@
         ],
         "sing-box": [
           "Flipboard.srs"
+        ]
+      }
+    },
+    {
+      "name": "Floa",
+      "canonical_name": "Floa",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Floa.mrs"
+        ],
+        "Stash": [
+          "Floa.mrs"
+        ],
+        "Surge": [
+          "Floa.list"
+        ],
+        "Loon": [
+          "Floa.lsr"
+        ],
+        "Quantumult-X": [
+          "Floa.list"
+        ],
+        "Egern": [
+          "Floa.yaml"
+        ],
+        "Shadowrocket": [
+          "Floa.list"
+        ],
+        "sing-box": [
+          "Floa.srs"
         ]
       }
     },
@@ -11510,6 +14082,47 @@
         ],
         "sing-box": [
           "Fox News.srs"
+        ]
+      }
+    },
+    {
+      "name": "Freetrade",
+      "canonical_name": "Freetrade",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Freetrade.mrs"
+        ],
+        "Stash": [
+          "Freetrade.mrs"
+        ],
+        "Surge": [
+          "Freetrade.list"
+        ],
+        "Loon": [
+          "Freetrade.lsr"
+        ],
+        "Quantumult-X": [
+          "Freetrade.list"
+        ],
+        "Egern": [
+          "Freetrade.yaml"
+        ],
+        "Shadowrocket": [
+          "Freetrade.list"
+        ],
+        "sing-box": [
+          "Freetrade.srs"
         ]
       }
     },
@@ -12043,6 +14656,47 @@
         ],
         "sing-box": [
           "GeForce NOW.srs"
+        ]
+      }
+    },
+    {
+      "name": "GeckoTerminal",
+      "canonical_name": "GeckoTerminal",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "GeckoTerminal.mrs"
+        ],
+        "Stash": [
+          "GeckoTerminal.mrs"
+        ],
+        "Surge": [
+          "GeckoTerminal.list"
+        ],
+        "Loon": [
+          "GeckoTerminal.lsr"
+        ],
+        "Quantumult-X": [
+          "GeckoTerminal.list"
+        ],
+        "Egern": [
+          "GeckoTerminal.yaml"
+        ],
+        "Shadowrocket": [
+          "GeckoTerminal.list"
+        ],
+        "sing-box": [
+          "GeckoTerminal.srs"
         ]
       }
     },
@@ -12863,6 +15517,47 @@
         ],
         "sing-box": [
           "Happy Horse.srs"
+        ]
+      }
+    },
+    {
+      "name": "Hargreaves Lansdown",
+      "canonical_name": "Hargreaves Lansdown",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Hargreaves Lansdown.mrs"
+        ],
+        "Stash": [
+          "Hargreaves Lansdown.mrs"
+        ],
+        "Surge": [
+          "Hargreaves Lansdown.list"
+        ],
+        "Loon": [
+          "Hargreaves Lansdown.lsr"
+        ],
+        "Quantumult-X": [
+          "Hargreaves Lansdown.list"
+        ],
+        "Egern": [
+          "Hargreaves Lansdown.yaml"
+        ],
+        "Shadowrocket": [
+          "Hargreaves Lansdown.list"
+        ],
+        "sing-box": [
+          "Hargreaves Lansdown.srs"
         ]
       }
     },
@@ -13974,6 +16669,47 @@
       }
     },
     {
+      "name": "Instarem",
+      "canonical_name": "Instarem",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Instarem.mrs"
+        ],
+        "Stash": [
+          "Instarem.mrs"
+        ],
+        "Surge": [
+          "Instarem.list"
+        ],
+        "Loon": [
+          "Instarem.lsr"
+        ],
+        "Quantumult-X": [
+          "Instarem.list"
+        ],
+        "Egern": [
+          "Instarem.yaml"
+        ],
+        "Shadowrocket": [
+          "Instarem.list"
+        ],
+        "sing-box": [
+          "Instarem.srs"
+        ]
+      }
+    },
+    {
       "name": "Intel CN",
       "canonical_name": "Intel CN",
       "categories": [
@@ -14011,6 +16747,88 @@
         ],
         "sing-box": [
           "Intel CN.srs"
+        ]
+      }
+    },
+    {
+      "name": "Interactive Investor",
+      "canonical_name": "Interactive Investor",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Interactive Investor.mrs"
+        ],
+        "Stash": [
+          "Interactive Investor.mrs"
+        ],
+        "Surge": [
+          "Interactive Investor.list"
+        ],
+        "Loon": [
+          "Interactive Investor.lsr"
+        ],
+        "Quantumult-X": [
+          "Interactive Investor.list"
+        ],
+        "Egern": [
+          "Interactive Investor.yaml"
+        ],
+        "Shadowrocket": [
+          "Interactive Investor.list"
+        ],
+        "sing-box": [
+          "Interactive Investor.srs"
+        ]
+      }
+    },
+    {
+      "name": "InvestEngine",
+      "canonical_name": "InvestEngine",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "InvestEngine.mrs"
+        ],
+        "Stash": [
+          "InvestEngine.mrs"
+        ],
+        "Surge": [
+          "InvestEngine.list"
+        ],
+        "Loon": [
+          "InvestEngine.lsr"
+        ],
+        "Quantumult-X": [
+          "InvestEngine.list"
+        ],
+        "Egern": [
+          "InvestEngine.yaml"
+        ],
+        "Shadowrocket": [
+          "InvestEngine.list"
+        ],
+        "sing-box": [
+          "InvestEngine.srs"
         ]
       }
     },
@@ -14134,6 +16952,47 @@
         ],
         "sing-box": [
           "Iyf.srs"
+        ]
+      }
+    },
+    {
+      "name": "J.P. Morgan Personal Investing",
+      "canonical_name": "J.P. Morgan Personal Investing",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "J.P. Morgan Personal Investing.mrs"
+        ],
+        "Stash": [
+          "J.P. Morgan Personal Investing.mrs"
+        ],
+        "Surge": [
+          "J.P. Morgan Personal Investing.list"
+        ],
+        "Loon": [
+          "J.P. Morgan Personal Investing.lsr"
+        ],
+        "Quantumult-X": [
+          "J.P. Morgan Personal Investing.list"
+        ],
+        "Egern": [
+          "J.P. Morgan Personal Investing.yaml"
+        ],
+        "Shadowrocket": [
+          "J.P. Morgan Personal Investing.list"
+        ],
+        "sing-box": [
+          "J.P. Morgan Personal Investing.srs"
         ]
       }
     },
@@ -14390,8 +17249,8 @@
         "Crypto"
       ],
       "routing": "proxy",
-      "exact_count": 1,
-      "suffix_count": 0,
+      "exact_count": 0,
+      "suffix_count": 1,
       "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
@@ -14677,13 +17536,13 @@
         "Crypto"
       ],
       "routing": "proxy",
-      "exact_count": 2,
-      "suffix_count": 0,
-      "domain_count": 2,
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 2,
+      "total": 1,
       "client_artifacts": {
         "Mihomo": [
           "Keplr.mrs"
@@ -15046,13 +17905,13 @@
         "Payments Intl"
       ],
       "routing": "proxy",
-      "exact_count": 2,
-      "suffix_count": 0,
-      "domain_count": 2,
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 2,
+      "total": 1,
       "client_artifacts": {
         "Mihomo": [
           "Klarna.mrs"
@@ -15245,6 +18104,47 @@
       }
     },
     {
+      "name": "Kriya",
+      "canonical_name": "Kriya",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Kriya.mrs"
+        ],
+        "Stash": [
+          "Kriya.mrs"
+        ],
+        "Surge": [
+          "Kriya.list"
+        ],
+        "Loon": [
+          "Kriya.lsr"
+        ],
+        "Quantumult-X": [
+          "Kriya.list"
+        ],
+        "Egern": [
+          "Kriya.yaml"
+        ],
+        "Shadowrocket": [
+          "Kriya.list"
+        ],
+        "sing-box": [
+          "Kriya.srs"
+        ]
+      }
+    },
+    {
       "name": "KuCoin",
       "canonical_name": "KuCoin",
       "categories": [
@@ -15252,12 +18152,12 @@
       ],
       "routing": "proxy",
       "exact_count": 0,
-      "suffix_count": 2,
-      "domain_count": 2,
+      "suffix_count": 4,
+      "domain_count": 4,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 2,
+      "total": 4,
       "client_artifacts": {
         "Mihomo": [
           "KuCoin.mrs"
@@ -15446,6 +18346,47 @@
         ],
         "sing-box": [
           "Kyodo News.srs"
+        ]
+      }
+    },
+    {
+      "name": "LBank",
+      "canonical_name": "LBank",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "LBank.mrs"
+        ],
+        "Stash": [
+          "LBank.mrs"
+        ],
+        "Surge": [
+          "LBank.list"
+        ],
+        "Loon": [
+          "LBank.lsr"
+        ],
+        "Quantumult-X": [
+          "LBank.list"
+        ],
+        "Egern": [
+          "LBank.yaml"
+        ],
+        "Shadowrocket": [
+          "LBank.list"
+        ],
+        "sing-box": [
+          "LBank.srs"
         ]
       }
     },
@@ -15661,8 +18602,8 @@
         "Crypto"
       ],
       "routing": "proxy",
-      "exact_count": 2,
-      "suffix_count": 0,
+      "exact_count": 0,
+      "suffix_count": 2,
       "domain_count": 2,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
@@ -15692,6 +18633,47 @@
         ],
         "sing-box": [
           "Ledger.srs"
+        ]
+      }
+    },
+    {
+      "name": "LemFi",
+      "canonical_name": "LemFi",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 1,
+      "suffix_count": 1,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "LemFi.mrs"
+        ],
+        "Stash": [
+          "LemFi.mrs"
+        ],
+        "Surge": [
+          "LemFi.list"
+        ],
+        "Loon": [
+          "LemFi.lsr"
+        ],
+        "Quantumult-X": [
+          "LemFi.list"
+        ],
+        "Egern": [
+          "LemFi.yaml"
+        ],
+        "Shadowrocket": [
+          "LemFi.list"
+        ],
+        "sing-box": [
+          "LemFi.srs"
         ]
       }
     },
@@ -15733,6 +18715,47 @@
         ],
         "sing-box": [
           "Lemon Squeezy.srs"
+        ]
+      }
+    },
+    {
+      "name": "Lemonade",
+      "canonical_name": "Lemonade",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 1,
+      "suffix_count": 1,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "Lemonade.mrs"
+        ],
+        "Stash": [
+          "Lemonade.mrs"
+        ],
+        "Surge": [
+          "Lemonade.list"
+        ],
+        "Loon": [
+          "Lemonade.lsr"
+        ],
+        "Quantumult-X": [
+          "Lemonade.list"
+        ],
+        "Egern": [
+          "Lemonade.yaml"
+        ],
+        "Shadowrocket": [
+          "Lemonade.list"
+        ],
+        "sing-box": [
+          "Lemonade.srs"
         ]
       }
     },
@@ -15938,6 +18961,47 @@
         ],
         "sing-box": [
           "Lighter.srs"
+        ]
+      }
+    },
+    {
+      "name": "Lightyear",
+      "canonical_name": "Lightyear",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Lightyear.mrs"
+        ],
+        "Stash": [
+          "Lightyear.mrs"
+        ],
+        "Surge": [
+          "Lightyear.list"
+        ],
+        "Loon": [
+          "Lightyear.lsr"
+        ],
+        "Quantumult-X": [
+          "Lightyear.list"
+        ],
+        "Egern": [
+          "Lightyear.yaml"
+        ],
+        "Shadowrocket": [
+          "Lightyear.list"
+        ],
+        "sing-box": [
+          "Lightyear.srs"
         ]
       }
     },
@@ -16307,6 +19371,47 @@
         ],
         "sing-box": [
           "Luma Labs.srs"
+        ]
+      }
+    },
+    {
+      "name": "Lunar Bank",
+      "canonical_name": "Lunar Bank",
+      "categories": [
+        "Banks"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Lunar Bank.mrs"
+        ],
+        "Stash": [
+          "Lunar Bank.mrs"
+        ],
+        "Surge": [
+          "Lunar Bank.list"
+        ],
+        "Loon": [
+          "Lunar Bank.lsr"
+        ],
+        "Quantumult-X": [
+          "Lunar Bank.list"
+        ],
+        "Egern": [
+          "Lunar Bank.yaml"
+        ],
+        "Shadowrocket": [
+          "Lunar Bank.list"
+        ],
+        "sing-box": [
+          "Lunar Bank.srs"
         ]
       }
     },
@@ -17301,13 +20406,13 @@
         "AI Intl"
       ],
       "routing": "proxy",
-      "exact_count": 0,
-      "suffix_count": 8,
-      "domain_count": 8,
+      "exact_count": 6,
+      "suffix_count": 9,
+      "domain_count": 15,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 8,
+      "total": 15,
       "client_artifacts": {
         "Mihomo": [
           "Meta AI.mrs"
@@ -17588,13 +20693,13 @@
         "AI Intl"
       ],
       "routing": "proxy",
-      "exact_count": 0,
+      "exact_count": 3,
       "suffix_count": 4,
-      "domain_count": 4,
+      "domain_count": 7,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 4,
+      "total": 7,
       "client_artifacts": {
         "Mihomo": [
           "Microsoft Copilot.mrs"
@@ -18033,6 +21138,211 @@
       }
     },
     {
+      "name": "Mondu",
+      "canonical_name": "Mondu",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Mondu.mrs"
+        ],
+        "Stash": [
+          "Mondu.mrs"
+        ],
+        "Surge": [
+          "Mondu.list"
+        ],
+        "Loon": [
+          "Mondu.lsr"
+        ],
+        "Quantumult-X": [
+          "Mondu.list"
+        ],
+        "Egern": [
+          "Mondu.yaml"
+        ],
+        "Shadowrocket": [
+          "Mondu.list"
+        ],
+        "sing-box": [
+          "Mondu.srs"
+        ]
+      }
+    },
+    {
+      "name": "Monese",
+      "canonical_name": "Monese",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Monese.mrs"
+        ],
+        "Stash": [
+          "Monese.mrs"
+        ],
+        "Surge": [
+          "Monese.list"
+        ],
+        "Loon": [
+          "Monese.lsr"
+        ],
+        "Quantumult-X": [
+          "Monese.list"
+        ],
+        "Egern": [
+          "Monese.yaml"
+        ],
+        "Shadowrocket": [
+          "Monese.list"
+        ],
+        "sing-box": [
+          "Monese.srs"
+        ]
+      }
+    },
+    {
+      "name": "MoneyGram",
+      "canonical_name": "MoneyGram",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "MoneyGram.mrs"
+        ],
+        "Stash": [
+          "MoneyGram.mrs"
+        ],
+        "Surge": [
+          "MoneyGram.list"
+        ],
+        "Loon": [
+          "MoneyGram.lsr"
+        ],
+        "Quantumult-X": [
+          "MoneyGram.list"
+        ],
+        "Egern": [
+          "MoneyGram.yaml"
+        ],
+        "Shadowrocket": [
+          "MoneyGram.list"
+        ],
+        "sing-box": [
+          "MoneyGram.srs"
+        ]
+      }
+    },
+    {
+      "name": "Moneybox",
+      "canonical_name": "Moneybox",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Moneybox.mrs"
+        ],
+        "Stash": [
+          "Moneybox.mrs"
+        ],
+        "Surge": [
+          "Moneybox.list"
+        ],
+        "Loon": [
+          "Moneybox.lsr"
+        ],
+        "Quantumult-X": [
+          "Moneybox.list"
+        ],
+        "Egern": [
+          "Moneybox.yaml"
+        ],
+        "Shadowrocket": [
+          "Moneybox.list"
+        ],
+        "sing-box": [
+          "Moneybox.srs"
+        ]
+      }
+    },
+    {
+      "name": "Moneyfarm",
+      "canonical_name": "Moneyfarm",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Moneyfarm.mrs"
+        ],
+        "Stash": [
+          "Moneyfarm.mrs"
+        ],
+        "Surge": [
+          "Moneyfarm.list"
+        ],
+        "Loon": [
+          "Moneyfarm.lsr"
+        ],
+        "Quantumult-X": [
+          "Moneyfarm.list"
+        ],
+        "Egern": [
+          "Moneyfarm.yaml"
+        ],
+        "Shadowrocket": [
+          "Moneyfarm.list"
+        ],
+        "sing-box": [
+          "Moneyfarm.srs"
+        ]
+      }
+    },
+    {
       "name": "Monzo GB",
       "canonical_name": "Monzo GB",
       "categories": [
@@ -18040,12 +21350,12 @@
       ],
       "routing": "proxy",
       "exact_count": 1,
-      "suffix_count": 0,
-      "domain_count": 1,
+      "suffix_count": 1,
+      "domain_count": 2,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 1,
+      "total": 2,
       "client_artifacts": {
         "Mihomo": [
           "Monzo GB.mrs"
@@ -18439,6 +21749,47 @@
         ],
         "sing-box": [
           "NPR.srs"
+        ]
+      }
+    },
+    {
+      "name": "Nala",
+      "canonical_name": "Nala",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Nala.mrs"
+        ],
+        "Stash": [
+          "Nala.mrs"
+        ],
+        "Surge": [
+          "Nala.list"
+        ],
+        "Loon": [
+          "Nala.lsr"
+        ],
+        "Quantumult-X": [
+          "Nala.list"
+        ],
+        "Egern": [
+          "Nala.yaml"
+        ],
+        "Shadowrocket": [
+          "Nala.list"
+        ],
+        "sing-box": [
+          "Nala.srs"
         ]
       }
     },
@@ -19387,6 +22738,47 @@
       }
     },
     {
+      "name": "Nutmeg",
+      "canonical_name": "Nutmeg",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Nutmeg.mrs"
+        ],
+        "Stash": [
+          "Nutmeg.mrs"
+        ],
+        "Surge": [
+          "Nutmeg.list"
+        ],
+        "Loon": [
+          "Nutmeg.lsr"
+        ],
+        "Quantumult-X": [
+          "Nutmeg.list"
+        ],
+        "Egern": [
+          "Nutmeg.yaml"
+        ],
+        "Shadowrocket": [
+          "Nutmeg.list"
+        ],
+        "sing-box": [
+          "Nutmeg.srs"
+        ]
+      }
+    },
+    {
       "name": "Nypost",
       "canonical_name": "Nypost",
       "categories": [
@@ -19475,13 +22867,13 @@
         "Payments Intl"
       ],
       "routing": "proxy",
-      "exact_count": 2,
-      "suffix_count": 0,
-      "domain_count": 2,
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 2,
+      "total": 1,
       "client_artifacts": {
         "Mihomo": [
           "OFX.mrs"
@@ -20453,6 +23845,47 @@
       }
     },
     {
+      "name": "PayItMonthly",
+      "canonical_name": "PayItMonthly",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "PayItMonthly.mrs"
+        ],
+        "Stash": [
+          "PayItMonthly.mrs"
+        ],
+        "Surge": [
+          "PayItMonthly.list"
+        ],
+        "Loon": [
+          "PayItMonthly.lsr"
+        ],
+        "Quantumult-X": [
+          "PayItMonthly.list"
+        ],
+        "Egern": [
+          "PayItMonthly.yaml"
+        ],
+        "Shadowrocket": [
+          "PayItMonthly.list"
+        ],
+        "sing-box": [
+          "PayItMonthly.srs"
+        ]
+      }
+    },
+    {
       "name": "PayPal",
       "canonical_name": "PayPal",
       "categories": [
@@ -20535,25 +23968,68 @@
       }
     },
     {
+      "name": "PayPo",
+      "canonical_name": "PayPo",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "PayPo.mrs"
+        ],
+        "Stash": [
+          "PayPo.mrs"
+        ],
+        "Surge": [
+          "PayPo.list"
+        ],
+        "Loon": [
+          "PayPo.lsr"
+        ],
+        "Quantumult-X": [
+          "PayPo.list"
+        ],
+        "Egern": [
+          "PayPo.yaml"
+        ],
+        "Shadowrocket": [
+          "PayPo.list"
+        ],
+        "sing-box": [
+          "PayPo.srs"
+        ]
+      }
+    },
+    {
       "name": "Payments Intl",
       "canonical_name": "Payments Intl",
       "categories": [
         "Payments Intl"
       ],
       "routing": "proxy",
-      "exact_count": 37,
-      "suffix_count": 590,
-      "domain_count": 627,
-      "ip_cidr_count": 0,
-      "ip_cidr4_count": 0,
+      "exact_count": 28,
+      "suffix_count": 637,
+      "domain_count": 665,
+      "ip_cidr_count": 162,
+      "ip_cidr4_count": 162,
       "ip_cidr6_count": 0,
-      "total": 627,
+      "total": 827,
       "client_artifacts": {
         "Mihomo": [
-          "Payments Intl.mrs"
+          "Payments Intl.mrs",
+          "Payments Intl-IP.mrs"
         ],
         "Stash": [
-          "Payments Intl.mrs"
+          "Payments Intl.mrs",
+          "Payments Intl-IP.mrs"
         ],
         "Surge": [
           "Payments Intl.list"
@@ -20613,6 +24089,47 @@
         ],
         "sing-box": [
           "Payoneer.srs"
+        ]
+      }
+    },
+    {
+      "name": "Paysend",
+      "canonical_name": "Paysend",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Paysend.mrs"
+        ],
+        "Stash": [
+          "Paysend.mrs"
+        ],
+        "Surge": [
+          "Paysend.list"
+        ],
+        "Loon": [
+          "Paysend.lsr"
+        ],
+        "Quantumult-X": [
+          "Paysend.list"
+        ],
+        "Egern": [
+          "Paysend.yaml"
+        ],
+        "Shadowrocket": [
+          "Paysend.list"
+        ],
+        "sing-box": [
+          "Paysend.srs"
         ]
       }
     },
@@ -20746,8 +24263,8 @@
         "Crypto"
       ],
       "routing": "proxy",
-      "exact_count": 2,
-      "suffix_count": 0,
+      "exact_count": 0,
+      "suffix_count": 2,
       "domain_count": 2,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
@@ -20777,6 +24294,47 @@
         ],
         "sing-box": [
           "Phantom.srs"
+        ]
+      }
+    },
+    {
+      "name": "Phemex",
+      "canonical_name": "Phemex",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Phemex.mrs"
+        ],
+        "Stash": [
+          "Phemex.mrs"
+        ],
+        "Surge": [
+          "Phemex.list"
+        ],
+        "Loon": [
+          "Phemex.lsr"
+        ],
+        "Quantumult-X": [
+          "Phemex.list"
+        ],
+        "Egern": [
+          "Phemex.yaml"
+        ],
+        "Shadowrocket": [
+          "Phemex.list"
+        ],
+        "sing-box": [
+          "Phemex.srs"
         ]
       }
     },
@@ -21068,6 +24626,47 @@
       }
     },
     {
+      "name": "Plum",
+      "canonical_name": "Plum",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Plum.mrs"
+        ],
+        "Stash": [
+          "Plum.mrs"
+        ],
+        "Surge": [
+          "Plum.list"
+        ],
+        "Loon": [
+          "Plum.lsr"
+        ],
+        "Quantumult-X": [
+          "Plum.list"
+        ],
+        "Egern": [
+          "Plum.yaml"
+        ],
+        "Shadowrocket": [
+          "Plum.list"
+        ],
+        "sing-box": [
+          "Plum.srs"
+        ]
+      }
+    },
+    {
       "name": "Pluto TV",
       "canonical_name": "Pluto TV",
       "categories": [
@@ -21232,6 +24831,47 @@
       }
     },
     {
+      "name": "PollenPay",
+      "canonical_name": "PollenPay",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "PollenPay.mrs"
+        ],
+        "Stash": [
+          "PollenPay.mrs"
+        ],
+        "Surge": [
+          "PollenPay.list"
+        ],
+        "Loon": [
+          "PollenPay.lsr"
+        ],
+        "Quantumult-X": [
+          "PollenPay.list"
+        ],
+        "Egern": [
+          "PollenPay.yaml"
+        ],
+        "Shadowrocket": [
+          "PollenPay.list"
+        ],
+        "sing-box": [
+          "PollenPay.srs"
+        ]
+      }
+    },
+    {
       "name": "Polygon Games",
       "canonical_name": "Polygon Games",
       "categories": [
@@ -21269,6 +24909,47 @@
         ],
         "sing-box": [
           "Polygon Games.srs"
+        ]
+      }
+    },
+    {
+      "name": "PolygonScan",
+      "canonical_name": "PolygonScan",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "PolygonScan.mrs"
+        ],
+        "Stash": [
+          "PolygonScan.mrs"
+        ],
+        "Surge": [
+          "PolygonScan.list"
+        ],
+        "Loon": [
+          "PolygonScan.lsr"
+        ],
+        "Quantumult-X": [
+          "PolygonScan.list"
+        ],
+        "Egern": [
+          "PolygonScan.yaml"
+        ],
+        "Shadowrocket": [
+          "PolygonScan.list"
+        ],
+        "sing-box": [
+          "PolygonScan.srs"
         ]
       }
     },
@@ -21478,6 +25159,47 @@
       }
     },
     {
+      "name": "Public.com",
+      "canonical_name": "Public.com",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Public.com.mrs"
+        ],
+        "Stash": [
+          "Public.com.mrs"
+        ],
+        "Surge": [
+          "Public.com.list"
+        ],
+        "Loon": [
+          "Public.com.lsr"
+        ],
+        "Quantumult-X": [
+          "Public.com.list"
+        ],
+        "Egern": [
+          "Public.com.yaml"
+        ],
+        "Shadowrocket": [
+          "Public.com.list"
+        ],
+        "sing-box": [
+          "Public.com.srs"
+        ]
+      }
+    },
+    {
       "name": "QQ",
       "canonical_name": "QQ",
       "categories": [
@@ -21485,12 +25207,12 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 9,
-      "domain_count": 9,
+      "suffix_count": 12,
+      "domain_count": 12,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 9,
+      "total": 12,
       "client_artifacts": {
         "Mihomo": [
           "QQ.mrs"
@@ -21689,13 +25411,13 @@
         "Crypto"
       ],
       "routing": "proxy",
-      "exact_count": 2,
-      "suffix_count": 0,
-      "domain_count": 2,
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 2,
+      "total": 1,
       "client_artifacts": {
         "Mihomo": [
           "QuickNode.mrs"
@@ -22017,8 +25739,8 @@
         "Crypto"
       ],
       "routing": "proxy",
-      "exact_count": 1,
-      "suffix_count": 0,
+      "exact_count": 0,
+      "suffix_count": 1,
       "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
@@ -22140,8 +25862,8 @@
         "Crypto"
       ],
       "routing": "proxy",
-      "exact_count": 1,
-      "suffix_count": 0,
+      "exact_count": 0,
+      "suffix_count": 1,
       "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
@@ -22222,8 +25944,8 @@
         "Crypto"
       ],
       "routing": "proxy",
-      "exact_count": 1,
-      "suffix_count": 0,
+      "exact_count": 0,
+      "suffix_count": 1,
       "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
@@ -22468,13 +26190,13 @@
         "Payments Intl"
       ],
       "routing": "proxy",
-      "exact_count": 2,
-      "suffix_count": 0,
-      "domain_count": 2,
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 2,
+      "total": 1,
       "client_artifacts": {
         "Mihomo": [
           "Remitly.mrs"
@@ -22626,6 +26348,47 @@
       }
     },
     {
+      "name": "Ria Money Transfer",
+      "canonical_name": "Ria Money Transfer",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Ria Money Transfer.mrs"
+        ],
+        "Stash": [
+          "Ria Money Transfer.mrs"
+        ],
+        "Surge": [
+          "Ria Money Transfer.list"
+        ],
+        "Loon": [
+          "Ria Money Transfer.lsr"
+        ],
+        "Quantumult-X": [
+          "Ria Money Transfer.list"
+        ],
+        "Egern": [
+          "Ria Money Transfer.yaml"
+        ],
+        "Shadowrocket": [
+          "Ria Money Transfer.list"
+        ],
+        "sing-box": [
+          "Ria Money Transfer.srs"
+        ]
+      }
+    },
+    {
       "name": "Riot CN",
       "canonical_name": "Riot CN",
       "categories": [
@@ -22704,6 +26467,47 @@
         ],
         "sing-box": [
           "Riot Games.srs"
+        ]
+      }
+    },
+    {
+      "name": "Robinhood",
+      "canonical_name": "Robinhood",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Robinhood.mrs"
+        ],
+        "Stash": [
+          "Robinhood.mrs"
+        ],
+        "Surge": [
+          "Robinhood.list"
+        ],
+        "Loon": [
+          "Robinhood.lsr"
+        ],
+        "Quantumult-X": [
+          "Robinhood.list"
+        ],
+        "Egern": [
+          "Robinhood.yaml"
+        ],
+        "Shadowrocket": [
+          "Robinhood.list"
+        ],
+        "sing-box": [
+          "Robinhood.srs"
         ]
       }
     },
@@ -23247,8 +27051,8 @@
         "Crypto"
       ],
       "routing": "proxy",
-      "exact_count": 1,
-      "suffix_count": 0,
+      "exact_count": 0,
+      "suffix_count": 1,
       "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
@@ -23528,6 +27332,47 @@
       }
     },
     {
+      "name": "Saxo Bank",
+      "canonical_name": "Saxo Bank",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Saxo Bank.mrs"
+        ],
+        "Stash": [
+          "Saxo Bank.mrs"
+        ],
+        "Surge": [
+          "Saxo Bank.list"
+        ],
+        "Loon": [
+          "Saxo Bank.lsr"
+        ],
+        "Quantumult-X": [
+          "Saxo Bank.list"
+        ],
+        "Egern": [
+          "Saxo Bank.yaml"
+        ],
+        "Shadowrocket": [
+          "Saxo Bank.list"
+        ],
+        "sing-box": [
+          "Saxo Bank.srs"
+        ]
+      }
+    },
+    {
       "name": "Sberbank RU",
       "canonical_name": "Sberbank RU",
       "categories": [
@@ -23565,6 +27410,88 @@
         ],
         "sing-box": [
           "Sberbank RU.srs"
+        ]
+      }
+    },
+    {
+      "name": "Scalable Capital",
+      "canonical_name": "Scalable Capital",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Scalable Capital.mrs"
+        ],
+        "Stash": [
+          "Scalable Capital.mrs"
+        ],
+        "Surge": [
+          "Scalable Capital.list"
+        ],
+        "Loon": [
+          "Scalable Capital.lsr"
+        ],
+        "Quantumult-X": [
+          "Scalable Capital.list"
+        ],
+        "Egern": [
+          "Scalable Capital.yaml"
+        ],
+        "Shadowrocket": [
+          "Scalable Capital.list"
+        ],
+        "sing-box": [
+          "Scalable Capital.srs"
+        ]
+      }
+    },
+    {
+      "name": "Scalapay",
+      "canonical_name": "Scalapay",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Scalapay.mrs"
+        ],
+        "Stash": [
+          "Scalapay.mrs"
+        ],
+        "Surge": [
+          "Scalapay.list"
+        ],
+        "Loon": [
+          "Scalapay.lsr"
+        ],
+        "Quantumult-X": [
+          "Scalapay.list"
+        ],
+        "Egern": [
+          "Scalapay.yaml"
+        ],
+        "Shadowrocket": [
+          "Scalapay.list"
+        ],
+        "sing-box": [
+          "Scalapay.srs"
         ]
       }
     },
@@ -23610,6 +27537,47 @@
       }
     },
     {
+      "name": "SeQura",
+      "canonical_name": "SeQura",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "SeQura.mrs"
+        ],
+        "Stash": [
+          "SeQura.mrs"
+        ],
+        "Surge": [
+          "SeQura.list"
+        ],
+        "Loon": [
+          "SeQura.lsr"
+        ],
+        "Quantumult-X": [
+          "SeQura.list"
+        ],
+        "Egern": [
+          "SeQura.yaml"
+        ],
+        "Shadowrocket": [
+          "SeQura.list"
+        ],
+        "sing-box": [
+          "SeQura.srs"
+        ]
+      }
+    },
+    {
       "name": "Sega",
       "canonical_name": "Sega",
       "categories": [
@@ -23647,6 +27615,47 @@
         ],
         "sing-box": [
           "Sega.srs"
+        ]
+      }
+    },
+    {
+      "name": "Sendwave",
+      "canonical_name": "Sendwave",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Sendwave.mrs"
+        ],
+        "Stash": [
+          "Sendwave.mrs"
+        ],
+        "Surge": [
+          "Sendwave.list"
+        ],
+        "Loon": [
+          "Sendwave.lsr"
+        ],
+        "Quantumult-X": [
+          "Sendwave.list"
+        ],
+        "Egern": [
+          "Sendwave.yaml"
+        ],
+        "Shadowrocket": [
+          "Sendwave.list"
+        ],
+        "sing-box": [
+          "Sendwave.srs"
         ]
       }
     },
@@ -23934,6 +27943,47 @@
         ],
         "sing-box": [
           "Setn.srs"
+        ]
+      }
+    },
+    {
+      "name": "Sezzle",
+      "canonical_name": "Sezzle",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Sezzle.mrs"
+        ],
+        "Stash": [
+          "Sezzle.mrs"
+        ],
+        "Surge": [
+          "Sezzle.list"
+        ],
+        "Loon": [
+          "Sezzle.lsr"
+        ],
+        "Quantumult-X": [
+          "Sezzle.list"
+        ],
+        "Egern": [
+          "Sezzle.yaml"
+        ],
+        "Shadowrocket": [
+          "Sezzle.list"
+        ],
+        "sing-box": [
+          "Sezzle.srs"
         ]
       }
     },
@@ -24471,6 +28521,47 @@
       }
     },
     {
+      "name": "SoFi US",
+      "canonical_name": "SoFi US",
+      "categories": [
+        "Banks"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "SoFi US.mrs"
+        ],
+        "Stash": [
+          "SoFi US.mrs"
+        ],
+        "Surge": [
+          "SoFi US.list"
+        ],
+        "Loon": [
+          "SoFi US.lsr"
+        ],
+        "Quantumult-X": [
+          "SoFi US.list"
+        ],
+        "Egern": [
+          "SoFi US.yaml"
+        ],
+        "Shadowrocket": [
+          "SoFi US.list"
+        ],
+        "sing-box": [
+          "SoFi US.srs"
+        ]
+      }
+    },
+    {
       "name": "Social Intl",
       "canonical_name": "Social Intl",
       "categories": [
@@ -24478,18 +28569,20 @@
       ],
       "routing": "proxy",
       "exact_count": 14,
-      "suffix_count": 834,
-      "domain_count": 848,
-      "ip_cidr_count": 0,
-      "ip_cidr4_count": 0,
-      "ip_cidr6_count": 0,
-      "total": 848,
+      "suffix_count": 835,
+      "domain_count": 849,
+      "ip_cidr_count": 14,
+      "ip_cidr4_count": 9,
+      "ip_cidr6_count": 5,
+      "total": 863,
       "client_artifacts": {
         "Mihomo": [
-          "Social Intl.mrs"
+          "Social Intl.mrs",
+          "Social Intl-IP.mrs"
         ],
         "Stash": [
-          "Social Intl.mrs"
+          "Social Intl.mrs",
+          "Social Intl-IP.mrs"
         ],
         "Surge": [
           "Social Intl.list"
@@ -24512,14 +28605,55 @@
       }
     },
     {
+      "name": "Solflare",
+      "canonical_name": "Solflare",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Solflare.mrs"
+        ],
+        "Stash": [
+          "Solflare.mrs"
+        ],
+        "Surge": [
+          "Solflare.list"
+        ],
+        "Loon": [
+          "Solflare.lsr"
+        ],
+        "Quantumult-X": [
+          "Solflare.list"
+        ],
+        "Egern": [
+          "Solflare.yaml"
+        ],
+        "Shadowrocket": [
+          "Solflare.list"
+        ],
+        "sing-box": [
+          "Solflare.srs"
+        ]
+      }
+    },
+    {
       "name": "Solscan",
       "canonical_name": "Solscan",
       "categories": [
         "Crypto"
       ],
       "routing": "proxy",
-      "exact_count": 1,
-      "suffix_count": 0,
+      "exact_count": 0,
+      "suffix_count": 1,
       "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
@@ -24758,6 +28892,47 @@
       }
     },
     {
+      "name": "Splitit",
+      "canonical_name": "Splitit",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Splitit.mrs"
+        ],
+        "Stash": [
+          "Splitit.mrs"
+        ],
+        "Surge": [
+          "Splitit.list"
+        ],
+        "Loon": [
+          "Splitit.lsr"
+        ],
+        "Quantumult-X": [
+          "Splitit.list"
+        ],
+        "Egern": [
+          "Splitit.yaml"
+        ],
+        "Shadowrocket": [
+          "Splitit.list"
+        ],
+        "sing-box": [
+          "Splitit.srs"
+        ]
+      }
+    },
+    {
       "name": "Spotify",
       "canonical_name": "Spotify",
       "categories": [
@@ -24959,6 +29134,47 @@
         ],
         "sing-box": [
           "Stack Exchange.srs"
+        ]
+      }
+    },
+    {
+      "name": "Stake",
+      "canonical_name": "Stake",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Stake.mrs"
+        ],
+        "Stash": [
+          "Stake.mrs"
+        ],
+        "Surge": [
+          "Stake.list"
+        ],
+        "Loon": [
+          "Stake.lsr"
+        ],
+        "Quantumult-X": [
+          "Stake.list"
+        ],
+        "Egern": [
+          "Stake.yaml"
+        ],
+        "Shadowrocket": [
+          "Stake.list"
+        ],
+        "sing-box": [
+          "Stake.srs"
         ]
       }
     },
@@ -25382,16 +29598,18 @@
       "exact_count": 0,
       "suffix_count": 8,
       "domain_count": 8,
-      "ip_cidr_count": 0,
-      "ip_cidr4_count": 0,
+      "ip_cidr_count": 162,
+      "ip_cidr4_count": 162,
       "ip_cidr6_count": 0,
-      "total": 8,
+      "total": 170,
       "client_artifacts": {
         "Mihomo": [
-          "Stripe.mrs"
+          "Stripe.mrs",
+          "Stripe-IP.mrs"
         ],
         "Stash": [
-          "Stripe.mrs"
+          "Stripe.mrs",
+          "Stripe-IP.mrs"
         ],
         "Surge": [
           "Stripe.list"
@@ -25496,6 +29714,47 @@
       }
     },
     {
+      "name": "Sunbit",
+      "canonical_name": "Sunbit",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Sunbit.mrs"
+        ],
+        "Stash": [
+          "Sunbit.mrs"
+        ],
+        "Surge": [
+          "Sunbit.list"
+        ],
+        "Loon": [
+          "Sunbit.lsr"
+        ],
+        "Quantumult-X": [
+          "Sunbit.list"
+        ],
+        "Egern": [
+          "Sunbit.yaml"
+        ],
+        "Shadowrocket": [
+          "Sunbit.list"
+        ],
+        "sing-box": [
+          "Sunbit.srs"
+        ]
+      }
+    },
+    {
       "name": "Suno",
       "canonical_name": "Suno",
       "categories": [
@@ -25574,6 +29833,47 @@
         ],
         "sing-box": [
           "Supercell.srs"
+        ]
+      }
+    },
+    {
+      "name": "Swissquote",
+      "canonical_name": "Swissquote",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Swissquote.mrs"
+        ],
+        "Stash": [
+          "Swissquote.mrs"
+        ],
+        "Surge": [
+          "Swissquote.list"
+        ],
+        "Loon": [
+          "Swissquote.lsr"
+        ],
+        "Quantumult-X": [
+          "Swissquote.list"
+        ],
+        "Egern": [
+          "Swissquote.yaml"
+        ],
+        "Shadowrocket": [
+          "Swissquote.list"
+        ],
+        "sing-box": [
+          "Swissquote.srs"
         ]
       }
     },
@@ -25660,6 +29960,47 @@
       }
     },
     {
+      "name": "Tabby",
+      "canonical_name": "Tabby",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Tabby.mrs"
+        ],
+        "Stash": [
+          "Tabby.mrs"
+        ],
+        "Surge": [
+          "Tabby.list"
+        ],
+        "Loon": [
+          "Tabby.lsr"
+        ],
+        "Quantumult-X": [
+          "Tabby.list"
+        ],
+        "Egern": [
+          "Tabby.yaml"
+        ],
+        "Shadowrocket": [
+          "Tabby.list"
+        ],
+        "sing-box": [
+          "Tabby.srs"
+        ]
+      }
+    },
+    {
       "name": "Take-Two 2K",
       "canonical_name": "Take-Two 2K",
       "categories": [
@@ -25697,6 +30038,88 @@
         ],
         "sing-box": [
           "Take-Two 2K.srs"
+        ]
+      }
+    },
+    {
+      "name": "Tamara",
+      "canonical_name": "Tamara",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Tamara.mrs"
+        ],
+        "Stash": [
+          "Tamara.mrs"
+        ],
+        "Surge": [
+          "Tamara.list"
+        ],
+        "Loon": [
+          "Tamara.lsr"
+        ],
+        "Quantumult-X": [
+          "Tamara.list"
+        ],
+        "Egern": [
+          "Tamara.yaml"
+        ],
+        "Shadowrocket": [
+          "Tamara.list"
+        ],
+        "sing-box": [
+          "Tamara.srs"
+        ]
+      }
+    },
+    {
+      "name": "Tangem",
+      "canonical_name": "Tangem",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Tangem.mrs"
+        ],
+        "Stash": [
+          "Tangem.mrs"
+        ],
+        "Surge": [
+          "Tangem.list"
+        ],
+        "Loon": [
+          "Tangem.lsr"
+        ],
+        "Quantumult-X": [
+          "Tangem.list"
+        ],
+        "Egern": [
+          "Tangem.yaml"
+        ],
+        "Shadowrocket": [
+          "Tangem.list"
+        ],
+        "sing-box": [
+          "Tangem.srs"
         ]
       }
     },
@@ -25865,6 +30288,47 @@
       }
     },
     {
+      "name": "TapTap Send",
+      "canonical_name": "TapTap Send",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "TapTap Send.mrs"
+        ],
+        "Stash": [
+          "TapTap Send.mrs"
+        ],
+        "Surge": [
+          "TapTap Send.list"
+        ],
+        "Loon": [
+          "TapTap Send.lsr"
+        ],
+        "Quantumult-X": [
+          "TapTap Send.list"
+        ],
+        "Egern": [
+          "TapTap Send.yaml"
+        ],
+        "Shadowrocket": [
+          "TapTap Send.list"
+        ],
+        "sing-box": [
+          "TapTap Send.srs"
+        ]
+      }
+    },
+    {
       "name": "Tbank Ru RU",
       "canonical_name": "Tbank Ru RU",
       "categories": [
@@ -25956,16 +30420,18 @@
       "exact_count": 0,
       "suffix_count": 19,
       "domain_count": 19,
-      "ip_cidr_count": 0,
-      "ip_cidr4_count": 0,
-      "ip_cidr6_count": 0,
-      "total": 19,
+      "ip_cidr_count": 14,
+      "ip_cidr4_count": 9,
+      "ip_cidr6_count": 5,
+      "total": 33,
       "client_artifacts": {
         "Mihomo": [
-          "Telegram.mrs"
+          "Telegram.mrs",
+          "Telegram-IP.mrs"
         ],
         "Stash": [
-          "Telegram.mrs"
+          "Telegram.mrs",
+          "Telegram-IP.mrs"
         ],
         "Surge": [
           "Telegram.list"
@@ -25995,12 +30461,12 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 556,
-      "domain_count": 556,
+      "suffix_count": 557,
+      "domain_count": 557,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 556,
+      "total": 557,
       "client_artifacts": {
         "Mihomo": [
           "Tencent.mrs"
@@ -26036,12 +30502,12 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 290,
-      "domain_count": 290,
+      "suffix_count": 289,
+      "domain_count": 289,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 290,
+      "total": 289,
       "client_artifacts": {
         "Mihomo": [
           "Tencent Cloud.mrs"
@@ -26808,6 +31274,47 @@
       }
     },
     {
+      "name": "Thunes",
+      "canonical_name": "Thunes",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Thunes.mrs"
+        ],
+        "Stash": [
+          "Thunes.mrs"
+        ],
+        "Surge": [
+          "Thunes.list"
+        ],
+        "Loon": [
+          "Thunes.lsr"
+        ],
+        "Quantumult-X": [
+          "Thunes.list"
+        ],
+        "Egern": [
+          "Thunes.yaml"
+        ],
+        "Shadowrocket": [
+          "Thunes.list"
+        ],
+        "sing-box": [
+          "Thunes.srs"
+        ]
+      }
+    },
+    {
       "name": "Tiangong AI",
       "canonical_name": "Tiangong AI",
       "categories": [
@@ -26886,6 +31393,47 @@
         ],
         "sing-box": [
           "Tidal.srs"
+        ]
+      }
+    },
+    {
+      "name": "Tide",
+      "canonical_name": "Tide",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Tide.mrs"
+        ],
+        "Stash": [
+          "Tide.mrs"
+        ],
+        "Surge": [
+          "Tide.list"
+        ],
+        "Loon": [
+          "Tide.lsr"
+        ],
+        "Quantumult-X": [
+          "Tide.list"
+        ],
+        "Egern": [
+          "Tide.yaml"
+        ],
+        "Shadowrocket": [
+          "Tide.list"
+        ],
+        "sing-box": [
+          "Tide.srs"
         ]
       }
     },
@@ -27136,6 +31684,129 @@
       }
     },
     {
+      "name": "Tonhub",
+      "canonical_name": "Tonhub",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Tonhub.mrs"
+        ],
+        "Stash": [
+          "Tonhub.mrs"
+        ],
+        "Surge": [
+          "Tonhub.list"
+        ],
+        "Loon": [
+          "Tonhub.lsr"
+        ],
+        "Quantumult-X": [
+          "Tonhub.list"
+        ],
+        "Egern": [
+          "Tonhub.yaml"
+        ],
+        "Shadowrocket": [
+          "Tonhub.list"
+        ],
+        "sing-box": [
+          "Tonhub.srs"
+        ]
+      }
+    },
+    {
+      "name": "Tonkeeper",
+      "canonical_name": "Tonkeeper",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 2,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "Tonkeeper.mrs"
+        ],
+        "Stash": [
+          "Tonkeeper.mrs"
+        ],
+        "Surge": [
+          "Tonkeeper.list"
+        ],
+        "Loon": [
+          "Tonkeeper.lsr"
+        ],
+        "Quantumult-X": [
+          "Tonkeeper.list"
+        ],
+        "Egern": [
+          "Tonkeeper.yaml"
+        ],
+        "Shadowrocket": [
+          "Tonkeeper.list"
+        ],
+        "sing-box": [
+          "Tonkeeper.srs"
+        ]
+      }
+    },
+    {
+      "name": "TorFX",
+      "canonical_name": "TorFX",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "TorFX.mrs"
+        ],
+        "Stash": [
+          "TorFX.mrs"
+        ],
+        "Surge": [
+          "TorFX.list"
+        ],
+        "Loon": [
+          "TorFX.lsr"
+        ],
+        "Quantumult-X": [
+          "TorFX.list"
+        ],
+        "Egern": [
+          "TorFX.yaml"
+        ],
+        "Shadowrocket": [
+          "TorFX.list"
+        ],
+        "sing-box": [
+          "TorFX.srs"
+        ]
+      }
+    },
+    {
       "name": "Toss Bank KR",
       "canonical_name": "Toss Bank KR",
       "categories": [
@@ -27173,6 +31844,88 @@
         ],
         "sing-box": [
           "Toss Bank KR.srs"
+        ]
+      }
+    },
+    {
+      "name": "Trade Republic",
+      "canonical_name": "Trade Republic",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Trade Republic.mrs"
+        ],
+        "Stash": [
+          "Trade Republic.mrs"
+        ],
+        "Surge": [
+          "Trade Republic.list"
+        ],
+        "Loon": [
+          "Trade Republic.lsr"
+        ],
+        "Quantumult-X": [
+          "Trade Republic.list"
+        ],
+        "Egern": [
+          "Trade Republic.yaml"
+        ],
+        "Shadowrocket": [
+          "Trade Republic.list"
+        ],
+        "sing-box": [
+          "Trade Republic.srs"
+        ]
+      }
+    },
+    {
+      "name": "Trading 212",
+      "canonical_name": "Trading 212",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Trading 212.mrs"
+        ],
+        "Stash": [
+          "Trading 212.mrs"
+        ],
+        "Surge": [
+          "Trading 212.list"
+        ],
+        "Loon": [
+          "Trading 212.lsr"
+        ],
+        "Quantumult-X": [
+          "Trading 212.list"
+        ],
+        "Egern": [
+          "Trading 212.yaml"
+        ],
+        "Shadowrocket": [
+          "Trading 212.list"
+        ],
+        "sing-box": [
+          "Trading 212.srs"
         ]
       }
     },
@@ -27259,6 +32012,88 @@
       }
     },
     {
+      "name": "TransferGo",
+      "canonical_name": "TransferGo",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "TransferGo.mrs"
+        ],
+        "Stash": [
+          "TransferGo.mrs"
+        ],
+        "Surge": [
+          "TransferGo.list"
+        ],
+        "Loon": [
+          "TransferGo.lsr"
+        ],
+        "Quantumult-X": [
+          "TransferGo.list"
+        ],
+        "Egern": [
+          "TransferGo.yaml"
+        ],
+        "Shadowrocket": [
+          "TransferGo.list"
+        ],
+        "sing-box": [
+          "TransferGo.srs"
+        ]
+      }
+    },
+    {
+      "name": "TransferMate",
+      "canonical_name": "TransferMate",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "TransferMate.mrs"
+        ],
+        "Stash": [
+          "TransferMate.mrs"
+        ],
+        "Surge": [
+          "TransferMate.list"
+        ],
+        "Loon": [
+          "TransferMate.lsr"
+        ],
+        "Quantumult-X": [
+          "TransferMate.list"
+        ],
+        "Egern": [
+          "TransferMate.yaml"
+        ],
+        "Shadowrocket": [
+          "TransferMate.list"
+        ],
+        "sing-box": [
+          "TransferMate.srs"
+        ]
+      }
+    },
+    {
       "name": "Trezor",
       "canonical_name": "Trezor",
       "categories": [
@@ -27296,6 +32131,129 @@
         ],
         "sing-box": [
           "Trezor.srs"
+        ]
+      }
+    },
+    {
+      "name": "TronGrid",
+      "canonical_name": "TronGrid",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "TronGrid.mrs"
+        ],
+        "Stash": [
+          "TronGrid.mrs"
+        ],
+        "Surge": [
+          "TronGrid.list"
+        ],
+        "Loon": [
+          "TronGrid.lsr"
+        ],
+        "Quantumult-X": [
+          "TronGrid.list"
+        ],
+        "Egern": [
+          "TronGrid.yaml"
+        ],
+        "Shadowrocket": [
+          "TronGrid.list"
+        ],
+        "sing-box": [
+          "TronGrid.srs"
+        ]
+      }
+    },
+    {
+      "name": "TronLink",
+      "canonical_name": "TronLink",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "TronLink.mrs"
+        ],
+        "Stash": [
+          "TronLink.mrs"
+        ],
+        "Surge": [
+          "TronLink.list"
+        ],
+        "Loon": [
+          "TronLink.lsr"
+        ],
+        "Quantumult-X": [
+          "TronLink.list"
+        ],
+        "Egern": [
+          "TronLink.yaml"
+        ],
+        "Shadowrocket": [
+          "TronLink.list"
+        ],
+        "sing-box": [
+          "TronLink.srs"
+        ]
+      }
+    },
+    {
+      "name": "TronScan",
+      "canonical_name": "TronScan",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "TronScan.mrs"
+        ],
+        "Stash": [
+          "TronScan.mrs"
+        ],
+        "Surge": [
+          "TronScan.list"
+        ],
+        "Loon": [
+          "TronScan.lsr"
+        ],
+        "Quantumult-X": [
+          "TronScan.list"
+        ],
+        "Egern": [
+          "TronScan.yaml"
+        ],
+        "Shadowrocket": [
+          "TronScan.list"
+        ],
+        "sing-box": [
+          "TronScan.srs"
         ]
       }
     },
@@ -27583,6 +32541,47 @@
         ],
         "sing-box": [
           "Tvdb.srs"
+        ]
+      }
+    },
+    {
+      "name": "Twisto",
+      "canonical_name": "Twisto",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Twisto.mrs"
+        ],
+        "Stash": [
+          "Twisto.mrs"
+        ],
+        "Surge": [
+          "Twisto.list"
+        ],
+        "Loon": [
+          "Twisto.lsr"
+        ],
+        "Quantumult-X": [
+          "Twisto.list"
+        ],
+        "Egern": [
+          "Twisto.yaml"
+        ],
+        "Shadowrocket": [
+          "Twisto.list"
+        ],
+        "sing-box": [
+          "Twisto.srs"
         ]
       }
     },
@@ -28243,6 +33242,47 @@
       }
     },
     {
+      "name": "Varo Bank",
+      "canonical_name": "Varo Bank",
+      "categories": [
+        "Banks"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Varo Bank.mrs"
+        ],
+        "Stash": [
+          "Varo Bank.mrs"
+        ],
+        "Surge": [
+          "Varo Bank.list"
+        ],
+        "Loon": [
+          "Varo Bank.lsr"
+        ],
+        "Quantumult-X": [
+          "Varo Bank.list"
+        ],
+        "Egern": [
+          "Varo Bank.yaml"
+        ],
+        "Shadowrocket": [
+          "Varo Bank.list"
+        ],
+        "sing-box": [
+          "Varo Bank.srs"
+        ]
+      }
+    },
+    {
       "name": "Venmo",
       "canonical_name": "Venmo",
       "categories": [
@@ -28567,6 +33607,47 @@
         ],
         "sing-box": [
           "Viu ViuTV.srs"
+        ]
+      }
+    },
+    {
+      "name": "Vivid Money",
+      "canonical_name": "Vivid Money",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Vivid Money.mrs"
+        ],
+        "Stash": [
+          "Vivid Money.mrs"
+        ],
+        "Surge": [
+          "Vivid Money.list"
+        ],
+        "Loon": [
+          "Vivid Money.lsr"
+        ],
+        "Quantumult-X": [
+          "Vivid Money.list"
+        ],
+        "Egern": [
+          "Vivid Money.yaml"
+        ],
+        "Shadowrocket": [
+          "Vivid Money.list"
+        ],
+        "sing-box": [
+          "Vivid Money.srs"
         ]
       }
     },
@@ -29186,6 +34267,47 @@
       }
     },
     {
+      "name": "Wealthify",
+      "canonical_name": "Wealthify",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Wealthify.mrs"
+        ],
+        "Stash": [
+          "Wealthify.mrs"
+        ],
+        "Surge": [
+          "Wealthify.list"
+        ],
+        "Loon": [
+          "Wealthify.lsr"
+        ],
+        "Quantumult-X": [
+          "Wealthify.list"
+        ],
+        "Egern": [
+          "Wealthify.yaml"
+        ],
+        "Shadowrocket": [
+          "Wealthify.list"
+        ],
+        "sing-box": [
+          "Wealthify.srs"
+        ]
+      }
+    },
+    {
       "name": "Webnovel",
       "canonical_name": "Webnovel",
       "categories": [
@@ -29223,6 +34345,47 @@
         ],
         "sing-box": [
           "Webnovel.srs"
+        ]
+      }
+    },
+    {
+      "name": "Webull",
+      "canonical_name": "Webull",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Webull.mrs"
+        ],
+        "Stash": [
+          "Webull.mrs"
+        ],
+        "Surge": [
+          "Webull.list"
+        ],
+        "Loon": [
+          "Webull.lsr"
+        ],
+        "Quantumult-X": [
+          "Webull.list"
+        ],
+        "Egern": [
+          "Webull.yaml"
+        ],
+        "Shadowrocket": [
+          "Webull.list"
+        ],
+        "sing-box": [
+          "Webull.srs"
         ]
       }
     },
@@ -29316,12 +34479,12 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 2,
-      "domain_count": 2,
+      "suffix_count": 3,
+      "domain_count": 3,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 2,
+      "total": 3,
       "client_artifacts": {
         "Mihomo": [
           "Weixin.mrs"
@@ -29387,6 +34550,47 @@
         ],
         "sing-box": [
           "Wells Fargo US.srs"
+        ]
+      }
+    },
+    {
+      "name": "Western Union",
+      "canonical_name": "Western Union",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Western Union.mrs"
+        ],
+        "Stash": [
+          "Western Union.mrs"
+        ],
+        "Surge": [
+          "Western Union.list"
+        ],
+        "Loon": [
+          "Western Union.lsr"
+        ],
+        "Quantumult-X": [
+          "Western Union.list"
+        ],
+        "Egern": [
+          "Western Union.yaml"
+        ],
+        "Shadowrocket": [
+          "Western Union.list"
+        ],
+        "sing-box": [
+          "Western Union.srs"
         ]
       }
     },
@@ -29684,13 +34888,13 @@
         "Payments Intl"
       ],
       "routing": "proxy",
-      "exact_count": 2,
-      "suffix_count": 0,
-      "domain_count": 2,
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 2,
+      "total": 1,
       "client_artifacts": {
         "Mihomo": [
           "WorldRemit.mrs"
@@ -29849,12 +35053,12 @@
       ],
       "routing": "proxy",
       "exact_count": 0,
-      "suffix_count": 23,
-      "domain_count": 23,
+      "suffix_count": 24,
+      "domain_count": 24,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 23,
+      "total": 24,
       "client_artifacts": {
         "Mihomo": [
           "X Twitter.mrs"
@@ -29879,6 +35083,88 @@
         ],
         "sing-box": [
           "X Twitter.srs"
+        ]
+      }
+    },
+    {
+      "name": "XE",
+      "canonical_name": "XE",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "XE.mrs"
+        ],
+        "Stash": [
+          "XE.mrs"
+        ],
+        "Surge": [
+          "XE.list"
+        ],
+        "Loon": [
+          "XE.lsr"
+        ],
+        "Quantumult-X": [
+          "XE.list"
+        ],
+        "Egern": [
+          "XE.yaml"
+        ],
+        "Shadowrocket": [
+          "XE.list"
+        ],
+        "sing-box": [
+          "XE.srs"
+        ]
+      }
+    },
+    {
+      "name": "XTB",
+      "canonical_name": "XTB",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "XTB.mrs"
+        ],
+        "Stash": [
+          "XTB.mrs"
+        ],
+        "Surge": [
+          "XTB.list"
+        ],
+        "Loon": [
+          "XTB.lsr"
+        ],
+        "Quantumult-X": [
+          "XTB.list"
+        ],
+        "Egern": [
+          "XTB.yaml"
+        ],
+        "Shadowrocket": [
+          "XTB.list"
+        ],
+        "sing-box": [
+          "XTB.srs"
         ]
       }
     },
@@ -30248,6 +35534,47 @@
         ],
         "sing-box": [
           "Yomiuri Shimbun.srs"
+        ]
+      }
+    },
+    {
+      "name": "Yonder",
+      "canonical_name": "Yonder",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 2,
+      "suffix_count": 2,
+      "domain_count": 4,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 4,
+      "client_artifacts": {
+        "Mihomo": [
+          "Yonder.mrs"
+        ],
+        "Stash": [
+          "Yonder.mrs"
+        ],
+        "Surge": [
+          "Yonder.list"
+        ],
+        "Loon": [
+          "Yonder.lsr"
+        ],
+        "Quantumult-X": [
+          "Yonder.list"
+        ],
+        "Egern": [
+          "Yonder.yaml"
+        ],
+        "Shadowrocket": [
+          "Yonder.list"
+        ],
+        "sing-box": [
+          "Yonder.srs"
         ]
       }
     },
@@ -30703,6 +36030,47 @@
       }
     },
     {
+      "name": "Zerion",
+      "canonical_name": "Zerion",
+      "categories": [
+        "Crypto"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Zerion.mrs"
+        ],
+        "Stash": [
+          "Zerion.mrs"
+        ],
+        "Surge": [
+          "Zerion.list"
+        ],
+        "Loon": [
+          "Zerion.lsr"
+        ],
+        "Quantumult-X": [
+          "Zerion.list"
+        ],
+        "Egern": [
+          "Zerion.yaml"
+        ],
+        "Shadowrocket": [
+          "Zerion.list"
+        ],
+        "sing-box": [
+          "Zerion.srs"
+        ]
+      }
+    },
+    {
       "name": "Zhihe AI",
       "canonical_name": "Zhihe AI",
       "categories": [
@@ -30822,6 +36190,88 @@
         ],
         "sing-box": [
           "Zhipu.srs"
+        ]
+      }
+    },
+    {
+      "name": "Zilch",
+      "canonical_name": "Zilch",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Zilch.mrs"
+        ],
+        "Stash": [
+          "Zilch.mrs"
+        ],
+        "Surge": [
+          "Zilch.list"
+        ],
+        "Loon": [
+          "Zilch.lsr"
+        ],
+        "Quantumult-X": [
+          "Zilch.list"
+        ],
+        "Egern": [
+          "Zilch.yaml"
+        ],
+        "Shadowrocket": [
+          "Zilch.list"
+        ],
+        "sing-box": [
+          "Zilch.srs"
+        ]
+      }
+    },
+    {
+      "name": "Zip",
+      "canonical_name": "Zip",
+      "categories": [
+        "Payments Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Zip.mrs"
+        ],
+        "Stash": [
+          "Zip.mrs"
+        ],
+        "Surge": [
+          "Zip.list"
+        ],
+        "Loon": [
+          "Zip.lsr"
+        ],
+        "Quantumult-X": [
+          "Zip.list"
+        ],
+        "Egern": [
+          "Zip.yaml"
+        ],
+        "Shadowrocket": [
+          "Zip.list"
+        ],
+        "sing-box": [
+          "Zip.srs"
         ]
       }
     },
@@ -33901,6 +39351,47 @@
       }
     },
     {
+      "name": "eToro",
+      "canonical_name": "eToro",
+      "categories": [
+        "Finance Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "eToro.mrs"
+        ],
+        "Stash": [
+          "eToro.mrs"
+        ],
+        "Surge": [
+          "eToro.list"
+        ],
+        "Loon": [
+          "eToro.lsr"
+        ],
+        "Quantumult-X": [
+          "eToro.list"
+        ],
+        "Egern": [
+          "eToro.yaml"
+        ],
+        "Shadowrocket": [
+          "eToro.list"
+        ],
+        "sing-box": [
+          "eToro.srs"
+        ]
+      }
+    },
+    {
       "name": "eastmoney",
       "canonical_name": "eastmoney",
       "categories": [
@@ -34359,12 +39850,12 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 7,
-      "domain_count": 7,
+      "suffix_count": 3,
+      "domain_count": 3,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 7,
+      "total": 3,
       "client_artifacts": {
         "Mihomo": [
           "getui.mrs"
@@ -34605,12 +40096,12 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 6,
-      "domain_count": 6,
+      "suffix_count": 4,
+      "domain_count": 4,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 6,
+      "total": 4,
       "client_artifacts": {
         "Mihomo": [
           "growingio.mrs"
@@ -39443,12 +44934,12 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 4,
-      "domain_count": 4,
+      "suffix_count": 2,
+      "domain_count": 2,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 4,
+      "total": 2,
       "client_artifacts": {
         "Mihomo": [
           "tendcloud.mrs"
@@ -39894,12 +45385,12 @@
       ],
       "routing": "direct",
       "exact_count": 0,
-      "suffix_count": 10,
-      "domain_count": 10,
+      "suffix_count": 9,
+      "domain_count": 9,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 10,
+      "total": 9,
       "client_artifacts": {
         "Mihomo": [
           "umeng.mrs"
@@ -40550,12 +46041,12 @@
       ],
       "routing": "proxy",
       "exact_count": 0,
-      "suffix_count": 5,
-      "domain_count": 5,
+      "suffix_count": 7,
+      "domain_count": 7,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 5,
+      "total": 7,
       "client_artifacts": {
         "Mihomo": [
           "xAI.mrs"
@@ -41732,6 +47223,77 @@
       }
     },
     {
+      "name": "Business Allow",
+      "canonical_name": "Business Allow",
+      "categories": [
+        "Business services"
+      ],
+      "routing": "mixed",
+      "exact_count": 0,
+      "suffix_count": 28,
+      "domain_count": 28,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 28,
+      "client_artifacts": {
+        "Mihomo": [
+          "Business Allow.mrs"
+        ],
+        "Stash": [
+          "Business Allow.mrs"
+        ],
+        "Surge": [
+          "Business Allow.list"
+        ],
+        "Loon": [
+          "Business Allow.lsr"
+        ],
+        "Quantumult-X": [
+          "Business Allow.list"
+        ],
+        "Egern": [
+          "Business Allow.yaml"
+        ],
+        "Shadowrocket": [
+          "Business Allow.list"
+        ],
+        "sing-box": [
+          "Business Allow.srs"
+        ]
+      },
+      "qx_domain_policies": {
+        "ad.toutiao.com": "direct",
+        "ad.weixin.qq.com": "direct",
+        "ads-api.tiktok.com": "proxy",
+        "ads-sg.business-tiktok.com": "proxy",
+        "ads-twitter.com": "proxy",
+        "ads-va.business-tiktok.com": "proxy",
+        "ads.google.com": "proxy",
+        "ads.tiktok.com": "proxy",
+        "adservice.google.com": "proxy",
+        "aedns.weixin.qq.com": "proxy",
+        "amazon-adsystem.com": "proxy",
+        "an.facebook.com": "proxy",
+        "analytics.tiktok.com": "proxy",
+        "business-api.tiktok.com": "proxy",
+        "dns.iqiyi.com": "direct",
+        "dns.weixin.qq.com.cn": "direct",
+        "e.kuaishou.com": "direct",
+        "e.qq.com": "direct",
+        "gdt.qq.com": "direct",
+        "googleads.g.doubleclick.net": "proxy",
+        "googleadservices.com": "proxy",
+        "googlesyndication.com": "proxy",
+        "googletagmanager.com": "proxy",
+        "graph.instagram.com": "proxy",
+        "metacubex.one": "proxy",
+        "sc-static.net": "proxy",
+        "tliveapp.com": "direct",
+        "tr.facebook.com": "proxy"
+      }
+    },
+    {
       "name": "pcdn",
       "canonical_name": "pcdn",
       "categories": [
@@ -41779,13 +47341,13 @@
         "Ads"
       ],
       "routing": "reject",
-      "exact_count": 160,
-      "suffix_count": 681,
-      "domain_count": 841,
+      "exact_count": 161,
+      "suffix_count": 822,
+      "domain_count": 983,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 841,
+      "total": 983,
       "client_artifacts": {
         "Mihomo": [
           "Ads.mrs"

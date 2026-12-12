@@ -2,9 +2,8 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "keplr.app",
-        "www.keplr.app"
+      "domain_suffix": [
+        "keplr.app"
       ]
     }
   ]

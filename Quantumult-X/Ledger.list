@@ -1,2 +1,2 @@
-host,ledger.com,proxy
-host,www.ledger.com,proxy
+host-suffix,ledger.com,proxy
+host-suffix,ledgerwallet.com,proxy

@@ -1,14 +1,12 @@
 [
   {
     "category": "AI Intl",
-    "name": "OpenAI",
+    "name": "Anthropic",
     "kind": "exact",
-    "value": "openai-api.arkoselabs.com",
-    "repository": "zfdang/clash-ruleset-ai-providers",
-    "commit": "9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3",
-    "source_file": "OpenAI.yaml",
-    "evidence_url": "https://github.com/zfdang/clash-ruleset-ai-providers/blob/9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3/OpenAI.yaml",
-    "decision": "provider-specific Arkose endpoint; accepted as a precise domain rule"
+    "value": "anthropic-com.ghost.io",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
   },
   {
     "category": "AI Intl",
@@ -56,6 +54,231 @@
   },
   {
     "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "exact",
+    "value": "servd-anthropic-website.b-cdn.net",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "suffix",
+    "value": "ant.dev",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "suffix",
+    "value": "anthropic.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "suffix",
+    "value": "anthropic.team",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "suffix",
+    "value": "antspace.dev",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "suffix",
+    "value": "clau.de",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "suffix",
+    "value": "claude.ai",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "suffix",
+    "value": "claude.app",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "suffix",
+    "value": "claude.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "suffix",
+    "value": "claude.dev",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "suffix",
+    "value": "claude.new",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "suffix",
+    "value": "claude.site",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "suffix",
+    "value": "claudemcpclient.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "suffix",
+    "value": "claudemcpcontent.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "suffix",
+    "value": "claudepages.dev",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Anthropic",
+    "kind": "suffix",
+    "value": "claudeusercontent.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Cerebras",
+    "kind": "suffix",
+    "value": "cerebras.ai",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "ai.google.dev",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "aicode.googleapis.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "aida.googleapis.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "aisandbox-pa.googleapis.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "aistudio.google.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "alkalicore-pa.clients6.google.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "alkalimakersuite-pa.clients6.google.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "antigravity-pa.googleapis.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
     "name": "Gemini",
     "kind": "exact",
     "value": "antigravity.google.com",
@@ -64,5 +287,2248 @@
     "source_file": "Antigravity.yaml",
     "evidence_url": "https://github.com/zfdang/clash-ruleset-ai-providers/blob/9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3/Antigravity.yaml",
     "decision": "Antigravity product host; accepted as a precise domain rule"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "antigravity.googleapis.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "appsgenaiserver-pa.clients6.google.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "appsgenaiserver-pa.googleapis.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "bard.google.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "cloudaicompanion.googleapis.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "cloudcode-pa.googleapis.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "daily-cloudcode-pa.googleapis.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "deepmind.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "deepmind.google",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "geller-pa.googleapis.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "gemini.google.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "geminiweb-pa.clients6.google.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "generativeai.google",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "generativelanguage.googleapis.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "jules.google.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "makersuite.google.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "notebooklm-pa.googleapis.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "notebooklm.google.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "notebooklm.googleapis.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "proactivebackend-pa.googleapis.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "robinfrontend-pa.googleapis.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "exact",
+    "value": "webchannel-alkalimakersuite-pa.clients6.google.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "suffix",
+    "value": "ai.studio",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "suffix",
+    "value": "antigravity-unleash.goog",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "suffix",
+    "value": "antigravity.google",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "suffix",
+    "value": "flow.google",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "suffix",
+    "value": "gemini.google",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "suffix",
+    "value": "gemma.ai",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "suffix",
+    "value": "jules.google",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "suffix",
+    "value": "labs.google",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "suffix",
+    "value": "notebooklm.google",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "suffix",
+    "value": "opal.google",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Gemini",
+    "kind": "suffix",
+    "value": "stitch.withgoogle.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "GitHub Copilot",
+    "kind": "exact",
+    "value": "api.githubcopilot.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "GitHub Copilot",
+    "kind": "exact",
+    "value": "copilot-proxy.githubusercontent.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "GitHub Copilot",
+    "kind": "exact",
+    "value": "copilot-telemetry-service.githubusercontent.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "GitHub Copilot",
+    "kind": "exact",
+    "value": "copilot-telemetry.githubusercontent.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "GitHub Copilot",
+    "kind": "exact",
+    "value": "copilot-workspace.githubnext.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "GitHub Copilot",
+    "kind": "suffix",
+    "value": "githubcopilot.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Hugging Face",
+    "kind": "suffix",
+    "value": "hf.co",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Hugging Face",
+    "kind": "suffix",
+    "value": "hf.space",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Hugging Face",
+    "kind": "suffix",
+    "value": "huggingface.co",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Meta AI",
+    "kind": "exact",
+    "value": "ar-genai.graph.meta.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Meta AI",
+    "kind": "exact",
+    "value": "genai-hatch-realtime.facebook.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Meta AI",
+    "kind": "exact",
+    "value": "hatch.ecto1.ai",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Meta AI",
+    "kind": "exact",
+    "value": "imagine.meta.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Meta AI",
+    "kind": "exact",
+    "value": "meta-ai-realtime.facebook.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Meta AI",
+    "kind": "exact",
+    "value": "node.hatch.one",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Meta AI",
+    "kind": "suffix",
+    "value": "customer.prod.willow606.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Meta AI",
+    "kind": "suffix",
+    "value": "meta.ai",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Meta AI",
+    "kind": "suffix",
+    "value": "metaaiusercontent.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Meta AI",
+    "kind": "suffix",
+    "value": "metaaivm.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Meta AI",
+    "kind": "suffix",
+    "value": "muse.ai",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Microsoft Copilot",
+    "kind": "exact",
+    "value": "copilot.microsoft.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Microsoft Copilot",
+    "kind": "exact",
+    "value": "copilotprodattachments.blob.core.windows.net",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Microsoft Copilot",
+    "kind": "exact",
+    "value": "production-copilot-host-westus.webpubsub.azure.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Microsoft Copilot",
+    "kind": "exact",
+    "value": "sydney.bing.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Microsoft Copilot",
+    "kind": "suffix",
+    "value": "copilot-stg.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Microsoft Copilot",
+    "kind": "suffix",
+    "value": "copilot.cloud.microsoft",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Microsoft Copilot",
+    "kind": "suffix",
+    "value": "copilot.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Mistral AI",
+    "kind": "exact",
+    "value": "chat.mistral.ai",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Mistral AI",
+    "kind": "exact",
+    "value": "console.mistral.ai",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Mistral AI",
+    "kind": "suffix",
+    "value": "mistral.ai",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "exact",
+    "value": "chatgpt.livekit.cloud",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "exact",
+    "value": "host.livekit.cloud",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "exact",
+    "value": "openai-api.arkoselabs.com",
+    "repository": "zfdang/clash-ruleset-ai-providers",
+    "commit": "9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3",
+    "source_file": "OpenAI.yaml",
+    "evidence_url": "https://github.com/zfdang/clash-ruleset-ai-providers/blob/9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3/OpenAI.yaml",
+    "decision": "provider-specific Arkose endpoint; accepted as a precise domain rule"
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "exact",
+    "value": "openai.com.cdn.cloudflare.net",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "exact",
+    "value": "openaiapi-site.azureedge.net",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "exact",
+    "value": "openaiassets.blob.core.windows.net",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "exact",
+    "value": "openaicom.imgix.net",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "exact",
+    "value": "openaicomproductionae4b.blob.core.windows.net",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "exact",
+    "value": "production-openaicom-storage.azureedge.net",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "suffix",
+    "value": "chat.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "suffix",
+    "value": "chatgpt.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "suffix",
+    "value": "oaistatic.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "suffix",
+    "value": "oaistatsig.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "suffix",
+    "value": "oaiusercontent.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "suffix",
+    "value": "openai.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "suffix",
+    "value": "openai.org",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "suffix",
+    "value": "sora.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "OpenAI",
+    "kind": "suffix",
+    "value": "turn.livekit.cloud",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Perplexity",
+    "kind": "exact",
+    "value": "ppl-ai-file-upload.s3.amazonaws.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Perplexity",
+    "kind": "exact",
+    "value": "pplx-res.cloudinary.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Perplexity",
+    "kind": "suffix",
+    "value": "perplexity.ai",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Perplexity",
+    "kind": "suffix",
+    "value": "perplexity.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Perplexity",
+    "kind": "suffix",
+    "value": "pplx.ai",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Poe",
+    "kind": "suffix",
+    "value": "poe.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Poe",
+    "kind": "suffix",
+    "value": "poecdn.net",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "xAI",
+    "kind": "exact",
+    "value": "api.x.ai",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "xAI",
+    "kind": "suffix",
+    "value": "grok.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "xAI",
+    "kind": "suffix",
+    "value": "grok.x.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "xAI",
+    "kind": "suffix",
+    "value": "grokbot.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "xAI",
+    "kind": "suffix",
+    "value": "grokcli.io",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "xAI",
+    "kind": "suffix",
+    "value": "grokipedia.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "xAI",
+    "kind": "suffix",
+    "value": "grokusercontent.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "xAI",
+    "kind": "suffix",
+    "value": "x.ai",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AppleUpdate Direct",
+    "name": "AppleUpdate",
+    "kind": "exact",
+    "value": "appldnld.apple.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Caller explicitly marked Apple software-update hosts as direct-connect."
+  },
+  {
+    "category": "AppleUpdate Direct",
+    "name": "AppleUpdate",
+    "kind": "exact",
+    "value": "gdmf.apple.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Caller explicitly marked Apple software-update hosts as direct-connect."
+  },
+  {
+    "category": "AppleUpdate Direct",
+    "name": "AppleUpdate",
+    "kind": "exact",
+    "value": "mesu.apple.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Caller explicitly marked Apple software-update hosts as direct-connect."
+  },
+  {
+    "category": "AppleUpdate Direct",
+    "name": "AppleUpdate",
+    "kind": "exact",
+    "value": "ns.itunes.apple.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Caller explicitly marked Apple software-update hosts as direct-connect."
+  },
+  {
+    "category": "AppleUpdate Direct",
+    "name": "AppleUpdate",
+    "kind": "exact",
+    "value": "xp.apple.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Caller explicitly marked Apple software-update hosts as direct-connect."
+  },
+  {
+    "category": "Banks",
+    "name": "Bunq NL",
+    "kind": "suffix",
+    "value": "bunq.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Banks",
+    "name": "Lunar Bank",
+    "kind": "suffix",
+    "value": "lunar.app",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Banks",
+    "name": "Monzo GB",
+    "kind": "suffix",
+    "value": "monzo.me",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Banks",
+    "name": "SoFi US",
+    "kind": "suffix",
+    "value": "sofi.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Banks",
+    "name": "Varo Bank",
+    "kind": "suffix",
+    "value": "varomoney.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Alchemy",
+    "kind": "suffix",
+    "value": "alchemy.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Arbiscan",
+    "kind": "suffix",
+    "value": "arbiscan.io",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Backpack Exchange",
+    "kind": "suffix",
+    "value": "backpack.exchange",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Backpack Wallet",
+    "kind": "suffix",
+    "value": "backpack.app",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Basescan",
+    "kind": "suffix",
+    "value": "basescan.org",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Binance",
+    "kind": "suffix",
+    "value": "binance.th",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Binance",
+    "kind": "suffix",
+    "value": "binance.tr",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Binance",
+    "kind": "suffix",
+    "value": "trbinance.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Birdeye",
+    "kind": "suffix",
+    "value": "birdeye.so",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Bitget",
+    "kind": "suffix",
+    "value": "bitkeep.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "BitMart",
+    "kind": "suffix",
+    "value": "bitmart.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Bitunix",
+    "kind": "suffix",
+    "value": "bitunix.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "BloFin",
+    "kind": "suffix",
+    "value": "blofin.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "BscScan",
+    "kind": "suffix",
+    "value": "bscscan.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Bybit",
+    "kind": "suffix",
+    "value": "bybit-tr.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Bybit",
+    "kind": "suffix",
+    "value": "bybit.ae",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Bybit",
+    "kind": "suffix",
+    "value": "bybit.eu",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Bybit",
+    "kind": "suffix",
+    "value": "bybit.id",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Bybit",
+    "kind": "suffix",
+    "value": "bybit.kz",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Bybit",
+    "kind": "suffix",
+    "value": "bybit.tr",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Bybit",
+    "kind": "suffix",
+    "value": "bybitgeorgia.ge",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Chainlist",
+    "kind": "suffix",
+    "value": "chainlist.org",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "CoinEx",
+    "kind": "suffix",
+    "value": "coinex.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Cosmos Network",
+    "kind": "suffix",
+    "value": "cosmos.network",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "DexScreener",
+    "kind": "suffix",
+    "value": "dexscreener.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Exodus",
+    "kind": "suffix",
+    "value": "exodus.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "GeckoTerminal",
+    "kind": "suffix",
+    "value": "geckoterminal.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Jupiter Crypto",
+    "kind": "suffix",
+    "value": "jup.ag",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Keplr",
+    "kind": "suffix",
+    "value": "keplr.app",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "KuCoin",
+    "kind": "suffix",
+    "value": "kucoin.com.tr",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "KuCoin",
+    "kind": "suffix",
+    "value": "kucoin.eu",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "LBank",
+    "kind": "suffix",
+    "value": "lbank.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Ledger",
+    "kind": "suffix",
+    "value": "ledger.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Ledger",
+    "kind": "suffix",
+    "value": "ledgerwallet.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Phantom",
+    "kind": "suffix",
+    "value": "phantom.app",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Phantom",
+    "kind": "suffix",
+    "value": "phantom.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Phemex",
+    "kind": "suffix",
+    "value": "phemex.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "PolygonScan",
+    "kind": "suffix",
+    "value": "polygonscan.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "QuickNode",
+    "kind": "suffix",
+    "value": "quicknode.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Rabby",
+    "kind": "suffix",
+    "value": "rabby.io",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Rainbow",
+    "kind": "suffix",
+    "value": "rainbow.me",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Raydium",
+    "kind": "suffix",
+    "value": "raydium.io",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Safe Wallet",
+    "kind": "suffix",
+    "value": "safe.global",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Solflare",
+    "kind": "suffix",
+    "value": "solflare.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Solscan",
+    "kind": "suffix",
+    "value": "solscan.io",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Tangem",
+    "kind": "suffix",
+    "value": "tangem.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Tonhub",
+    "kind": "suffix",
+    "value": "tonhub.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Tonkeeper",
+    "kind": "suffix",
+    "value": "keeperwallet.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Tonkeeper",
+    "kind": "suffix",
+    "value": "tonkeeper.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "TronGrid",
+    "kind": "suffix",
+    "value": "trongrid.io",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "TronLink",
+    "kind": "suffix",
+    "value": "tronlink.org",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "TronScan",
+    "kind": "suffix",
+    "value": "tronscan.org",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Crypto",
+    "name": "Zerion",
+    "kind": "suffix",
+    "value": "zerion.io",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "AJ Bell",
+    "kind": "suffix",
+    "value": "ajbell.co.uk",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Chime",
+    "kind": "suffix",
+    "value": "chime.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Chip",
+    "kind": "suffix",
+    "value": "getchip.uk",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Current",
+    "kind": "suffix",
+    "value": "current.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "DEGIRO",
+    "kind": "suffix",
+    "value": "degiro.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "eToro",
+    "kind": "suffix",
+    "value": "etoro.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Fidelity UK",
+    "kind": "suffix",
+    "value": "fidelity.co.uk",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Finance Shared Endpoints",
+    "kind": "exact",
+    "value": "api3.branch.io",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Finance Shared Endpoints",
+    "kind": "exact",
+    "value": "cdn.branch.io",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Finance Shared Endpoints",
+    "kind": "exact",
+    "value": "graphql.datocms.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Finance Shared Endpoints",
+    "kind": "exact",
+    "value": "o4507463578615808.ingest.de.sentry.io",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Finance Shared Endpoints",
+    "kind": "exact",
+    "value": "sdk.fra-01.braze.eu",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Finance Shared Endpoints",
+    "kind": "exact",
+    "value": "www.datocms-assets.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Freetrade",
+    "kind": "suffix",
+    "value": "freetrade.io",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Hargreaves Lansdown",
+    "kind": "suffix",
+    "value": "hl.co.uk",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Interactive Investor",
+    "kind": "suffix",
+    "value": "ii.co.uk",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "InvestEngine",
+    "kind": "suffix",
+    "value": "investengine.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "J.P. Morgan Personal Investing",
+    "kind": "suffix",
+    "value": "personalinvesting.jpmorgan.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Lemonade",
+    "kind": "exact",
+    "value": "lemonadefi.app.link",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Lemonade",
+    "kind": "suffix",
+    "value": "lemonade.finance",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Lightyear",
+    "kind": "suffix",
+    "value": "lightyear.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Monese",
+    "kind": "suffix",
+    "value": "monese.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Moneybox",
+    "kind": "suffix",
+    "value": "moneyboxapp.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Moneyfarm",
+    "kind": "suffix",
+    "value": "moneyfarm.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Nutmeg",
+    "kind": "suffix",
+    "value": "nutmeg.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Plum",
+    "kind": "suffix",
+    "value": "withplum.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Public.com",
+    "kind": "suffix",
+    "value": "public.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Robinhood",
+    "kind": "suffix",
+    "value": "robinhood.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Saxo Bank",
+    "kind": "suffix",
+    "value": "home.saxo",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Scalable Capital",
+    "kind": "suffix",
+    "value": "scalable.capital",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Stake",
+    "kind": "suffix",
+    "value": "hellostake.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Swissquote",
+    "kind": "suffix",
+    "value": "swissquote.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Tide",
+    "kind": "suffix",
+    "value": "tide.co",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Trade Republic",
+    "kind": "suffix",
+    "value": "traderepublic.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Trading 212",
+    "kind": "suffix",
+    "value": "trading212.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Vivid Money",
+    "kind": "suffix",
+    "value": "vivid.money",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Wealthify",
+    "kind": "suffix",
+    "value": "wealthify.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "Webull",
+    "kind": "suffix",
+    "value": "webull.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Finance Intl",
+    "name": "XTB",
+    "kind": "suffix",
+    "value": "xtb.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Ace Money Transfer",
+    "kind": "suffix",
+    "value": "acemoneytransfer.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Affirm",
+    "kind": "suffix",
+    "value": "affirm.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Afterpay",
+    "kind": "suffix",
+    "value": "afterpay.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Airwallex",
+    "kind": "suffix",
+    "value": "airwallex.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Alma",
+    "kind": "suffix",
+    "value": "almapay.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Atlantic Money",
+    "kind": "suffix",
+    "value": "atlantic.money",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Billie",
+    "kind": "suffix",
+    "value": "billie.io",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Clearpay",
+    "kind": "suffix",
+    "value": "clearpay.co.uk",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Currencies Direct",
+    "kind": "suffix",
+    "value": "currenciesdirect.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "CurrencyFair",
+    "kind": "suffix",
+    "value": "currencyfair.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Curve Card",
+    "kind": "suffix",
+    "value": "curve.app",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Curve Card",
+    "kind": "suffix",
+    "value": "curve.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Floa",
+    "kind": "suffix",
+    "value": "floa.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Instarem",
+    "kind": "suffix",
+    "value": "instarem.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Klarna",
+    "kind": "suffix",
+    "value": "klarna.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Kriya",
+    "kind": "suffix",
+    "value": "kriya.co",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "LemFi",
+    "kind": "exact",
+    "value": "lemfi.api.crowdin.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "LemFi",
+    "kind": "suffix",
+    "value": "lemfi.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Mondu",
+    "kind": "suffix",
+    "value": "mondu.ai",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "MoneyGram",
+    "kind": "suffix",
+    "value": "moneygram.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Nala",
+    "kind": "suffix",
+    "value": "nala.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "OFX",
+    "kind": "suffix",
+    "value": "ofx.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "PayItMonthly",
+    "kind": "suffix",
+    "value": "payitmonthly.uk",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "PayPo",
+    "kind": "suffix",
+    "value": "paypo.pl",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Paysend",
+    "kind": "suffix",
+    "value": "paysend.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "PollenPay",
+    "kind": "suffix",
+    "value": "pollenpay.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Remitly",
+    "kind": "suffix",
+    "value": "remitly.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Ria Money Transfer",
+    "kind": "suffix",
+    "value": "riamoneytransfer.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Scalapay",
+    "kind": "suffix",
+    "value": "scalapay.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Sendwave",
+    "kind": "suffix",
+    "value": "sendwave.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "SeQura",
+    "kind": "suffix",
+    "value": "sequra.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Sezzle",
+    "kind": "suffix",
+    "value": "sezzle.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Splitit",
+    "kind": "suffix",
+    "value": "splitit.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Sunbit",
+    "kind": "suffix",
+    "value": "sunbit.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Tabby",
+    "kind": "suffix",
+    "value": "tabby.ai",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Tamara",
+    "kind": "suffix",
+    "value": "tamara.co",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "TapTap Send",
+    "kind": "suffix",
+    "value": "taptapsend.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Thunes",
+    "kind": "suffix",
+    "value": "thunes.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "TorFX",
+    "kind": "suffix",
+    "value": "torfx.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "TransferGo",
+    "kind": "suffix",
+    "value": "transfergo.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "TransferMate",
+    "kind": "suffix",
+    "value": "transfermate.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Twisto",
+    "kind": "suffix",
+    "value": "twisto.cz",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Western Union",
+    "kind": "suffix",
+    "value": "westernunion.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "WorldRemit",
+    "kind": "suffix",
+    "value": "worldremit.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "XE",
+    "kind": "suffix",
+    "value": "xe.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Yonder",
+    "kind": "exact",
+    "value": "yonder-insurance.zendesk.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Yonder",
+    "kind": "exact",
+    "value": "yonder.qover.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Yonder",
+    "kind": "suffix",
+    "value": "yonder.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Yonder",
+    "kind": "suffix",
+    "value": "yondercard.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Zilch",
+    "kind": "suffix",
+    "value": "payzilch.com",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Zip",
+    "kind": "suffix",
+    "value": "zip.co",
+    "repository": "caller-supplied",
+    "source_file": "caller-pasted-list-2026-12-13.txt",
+    "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
   }
 ]

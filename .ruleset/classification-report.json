@@ -126,8 +126,8 @@
     "category-wiki-cn"
   ],
   "source_tags": 1561,
-  "generated": 974,
-  "empty_no_facts": 73,
+  "generated": 1075,
+  "empty_no_facts": 66,
   "source_region_conflicts": [
     {
       "side": "China-Native",
@@ -908,70 +908,6 @@
       "region_conflicts": []
     },
     {
-      "name": "Basescan",
-      "categories": [
-        "Crypto"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Basescan",
-          "tags": [],
-          "domain_roots": [
-            "basescan.org"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Crypto",
-          "requested_name": "Basescan",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "BscScan",
-      "categories": [
-        "Crypto"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "BscScan",
-          "tags": [],
-          "domain_roots": [
-            "bscscan.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Crypto",
-          "requested_name": "BscScan",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
       "name": "CBC News",
       "categories": [
         "News Intl"
@@ -1133,36 +1069,6 @@
       "region_conflicts": []
     },
     {
-      "name": "Chime",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "held-no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Chime",
-          "tags": [],
-          "domain_roots": [],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "Chime",
-          "status": "excluded/held: 附件更正：金融科技平台，不按银行实体发布",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
       "name": "Coinbase",
       "categories": [
         "Crypto"
@@ -1250,38 +1156,6 @@
         {
           "category": "Banks",
           "requested_name": "Deutsche Bank",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "DexScreener",
-      "categories": [
-        "Crypto"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "DexScreener",
-          "tags": [],
-          "domain_roots": [
-            "dexscreener.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Crypto",
-          "requested_name": "DexScreener",
           "status": "no source/seed",
           "upstream_records": 0,
           "portable_rules": 0,
@@ -1836,38 +1710,6 @@
       "region_conflicts": []
     },
     {
-      "name": "MoneyGram",
-      "categories": [
-        "Payments Intl"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "MoneyGram",
-          "tags": [],
-          "domain_roots": [
-            "moneygram.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Payments Intl",
-          "requested_name": "MoneyGram",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
       "name": "NHK World",
       "categories": [
         "News Intl"
@@ -2180,38 +2022,6 @@
         {
           "category": "News Intl",
           "requested_name": "Sky News",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "SoFi US",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "SoFi",
-          "tags": [],
-          "domain_roots": [
-            "sofi.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "SoFi",
           "status": "no source/seed",
           "upstream_records": 0,
           "portable_rules": 0,
@@ -2598,38 +2408,6 @@
         {
           "category": "AI Intl",
           "requested_name": "Weights & Biases",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Western Union",
-      "categories": [
-        "Payments Intl"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Western Union",
-          "tags": [],
-          "domain_roots": [
-            "westernunion.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Payments Intl",
-          "requested_name": "Western Union",
           "status": "no source/seed",
           "upstream_records": 0,
           "portable_rules": 0,
@@ -10077,15 +9855,13 @@
   "external_approved": [
     {
       "category": "AI Intl",
-      "name": "OpenAI",
+      "name": "Anthropic",
       "kind": "exact",
-      "value": "openai-api.arkoselabs.com",
-      "repository": "zfdang/clash-ruleset-ai-providers",
-      "commit": "9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3",
-      "source_file": "OpenAI.yaml",
-      "evidence_url": "https://github.com/zfdang/clash-ruleset-ai-providers/blob/9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3/OpenAI.yaml",
-      "decision": "provider-specific Arkose endpoint; accepted as a precise domain rule",
-      "normalized_value": "openai-api.arkoselabs.com",
+      "value": "anthropic-com.ghost.io",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "anthropic-com.ghost.io",
       "status": "merged-additively"
     },
     {
@@ -10142,6 +9918,281 @@
     },
     {
       "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "exact",
+      "value": "servd-anthropic-website.b-cdn.net",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "servd-anthropic-website.b-cdn.net",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "suffix",
+      "value": "ant.dev",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "ant.dev",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "suffix",
+      "value": "anthropic.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "anthropic.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "suffix",
+      "value": "anthropic.team",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "anthropic.team",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "suffix",
+      "value": "antspace.dev",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "antspace.dev",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "suffix",
+      "value": "clau.de",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "clau.de",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "suffix",
+      "value": "claude.ai",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "claude.ai",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "suffix",
+      "value": "claude.app",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "claude.app",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "suffix",
+      "value": "claude.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "claude.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "suffix",
+      "value": "claude.dev",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "claude.dev",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "suffix",
+      "value": "claude.new",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "claude.new",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "suffix",
+      "value": "claude.site",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "claude.site",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "suffix",
+      "value": "claudemcpclient.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "claudemcpclient.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "suffix",
+      "value": "claudemcpcontent.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "claudemcpcontent.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "suffix",
+      "value": "claudepages.dev",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "claudepages.dev",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Anthropic",
+      "kind": "suffix",
+      "value": "claudeusercontent.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "claudeusercontent.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Cerebras",
+      "kind": "suffix",
+      "value": "cerebras.ai",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "cerebras.ai",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "ai.google.dev",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "ai.google.dev",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "aicode.googleapis.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "aicode.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "aida.googleapis.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "aida.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "aisandbox-pa.googleapis.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "aisandbox-pa.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "aistudio.google.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "aistudio.google.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "alkalicore-pa.clients6.google.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "alkalicore-pa.clients6.google.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "alkalimakersuite-pa.clients6.google.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "alkalimakersuite-pa.clients6.google.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "antigravity-pa.googleapis.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "antigravity-pa.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
       "name": "Gemini",
       "kind": "exact",
       "value": "antigravity.google.com",
@@ -10151,6 +10202,2747 @@
       "evidence_url": "https://github.com/zfdang/clash-ruleset-ai-providers/blob/9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3/Antigravity.yaml",
       "decision": "Antigravity product host; accepted as a precise domain rule",
       "normalized_value": "antigravity.google.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "antigravity.googleapis.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "antigravity.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "appsgenaiserver-pa.clients6.google.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "appsgenaiserver-pa.clients6.google.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "appsgenaiserver-pa.googleapis.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "appsgenaiserver-pa.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "bard.google.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "bard.google.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "cloudaicompanion.googleapis.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "cloudaicompanion.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "cloudcode-pa.googleapis.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "cloudcode-pa.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "daily-cloudcode-pa.googleapis.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "daily-cloudcode-pa.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "deepmind.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "deepmind.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "deepmind.google",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "deepmind.google",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "geller-pa.googleapis.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "geller-pa.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "gemini.google.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "gemini.google.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "geminiweb-pa.clients6.google.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "geminiweb-pa.clients6.google.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "generativeai.google",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "generativeai.google",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "generativelanguage.googleapis.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "generativelanguage.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "jules.google.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "jules.google.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "makersuite.google.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "makersuite.google.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "notebooklm-pa.googleapis.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "notebooklm-pa.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "notebooklm.google.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "notebooklm.google.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "notebooklm.googleapis.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "notebooklm.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "proactivebackend-pa.googleapis.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "proactivebackend-pa.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "robinfrontend-pa.googleapis.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "robinfrontend-pa.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "exact",
+      "value": "webchannel-alkalimakersuite-pa.clients6.google.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "webchannel-alkalimakersuite-pa.clients6.google.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "suffix",
+      "value": "ai.studio",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "ai.studio",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "suffix",
+      "value": "antigravity-unleash.goog",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "antigravity-unleash.goog",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "suffix",
+      "value": "antigravity.google",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "antigravity.google",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "suffix",
+      "value": "flow.google",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "flow.google",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "suffix",
+      "value": "gemini.google",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "gemini.google",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "suffix",
+      "value": "gemma.ai",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "gemma.ai",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "suffix",
+      "value": "jules.google",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "jules.google",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "suffix",
+      "value": "labs.google",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "labs.google",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "suffix",
+      "value": "notebooklm.google",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "notebooklm.google",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "suffix",
+      "value": "opal.google",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "opal.google",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Gemini",
+      "kind": "suffix",
+      "value": "stitch.withgoogle.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "stitch.withgoogle.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "GitHub Copilot",
+      "kind": "exact",
+      "value": "api.githubcopilot.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "api.githubcopilot.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "GitHub Copilot",
+      "kind": "exact",
+      "value": "copilot-proxy.githubusercontent.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "copilot-proxy.githubusercontent.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "GitHub Copilot",
+      "kind": "exact",
+      "value": "copilot-telemetry-service.githubusercontent.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "copilot-telemetry-service.githubusercontent.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "GitHub Copilot",
+      "kind": "exact",
+      "value": "copilot-telemetry.githubusercontent.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "copilot-telemetry.githubusercontent.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "GitHub Copilot",
+      "kind": "exact",
+      "value": "copilot-workspace.githubnext.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "copilot-workspace.githubnext.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "GitHub Copilot",
+      "kind": "suffix",
+      "value": "githubcopilot.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "githubcopilot.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Hugging Face",
+      "kind": "suffix",
+      "value": "hf.co",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "hf.co",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Hugging Face",
+      "kind": "suffix",
+      "value": "hf.space",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "hf.space",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Hugging Face",
+      "kind": "suffix",
+      "value": "huggingface.co",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "huggingface.co",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Meta AI",
+      "kind": "exact",
+      "value": "ar-genai.graph.meta.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "ar-genai.graph.meta.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Meta AI",
+      "kind": "exact",
+      "value": "genai-hatch-realtime.facebook.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "genai-hatch-realtime.facebook.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Meta AI",
+      "kind": "exact",
+      "value": "hatch.ecto1.ai",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "hatch.ecto1.ai",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Meta AI",
+      "kind": "exact",
+      "value": "imagine.meta.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "imagine.meta.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Meta AI",
+      "kind": "exact",
+      "value": "meta-ai-realtime.facebook.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "meta-ai-realtime.facebook.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Meta AI",
+      "kind": "exact",
+      "value": "node.hatch.one",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "node.hatch.one",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Meta AI",
+      "kind": "suffix",
+      "value": "customer.prod.willow606.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "customer.prod.willow606.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Meta AI",
+      "kind": "suffix",
+      "value": "meta.ai",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "meta.ai",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Meta AI",
+      "kind": "suffix",
+      "value": "metaaiusercontent.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "metaaiusercontent.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Meta AI",
+      "kind": "suffix",
+      "value": "metaaivm.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "metaaivm.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Meta AI",
+      "kind": "suffix",
+      "value": "muse.ai",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "muse.ai",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Microsoft Copilot",
+      "kind": "exact",
+      "value": "copilot.microsoft.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "copilot.microsoft.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Microsoft Copilot",
+      "kind": "exact",
+      "value": "copilotprodattachments.blob.core.windows.net",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "copilotprodattachments.blob.core.windows.net",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Microsoft Copilot",
+      "kind": "exact",
+      "value": "production-copilot-host-westus.webpubsub.azure.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "production-copilot-host-westus.webpubsub.azure.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Microsoft Copilot",
+      "kind": "exact",
+      "value": "sydney.bing.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "sydney.bing.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Microsoft Copilot",
+      "kind": "suffix",
+      "value": "copilot-stg.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "copilot-stg.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Microsoft Copilot",
+      "kind": "suffix",
+      "value": "copilot.cloud.microsoft",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "copilot.cloud.microsoft",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Microsoft Copilot",
+      "kind": "suffix",
+      "value": "copilot.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "copilot.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Mistral AI",
+      "kind": "exact",
+      "value": "chat.mistral.ai",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "chat.mistral.ai",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Mistral AI",
+      "kind": "exact",
+      "value": "console.mistral.ai",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "console.mistral.ai",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Mistral AI",
+      "kind": "suffix",
+      "value": "mistral.ai",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "mistral.ai",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "exact",
+      "value": "chatgpt.livekit.cloud",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "chatgpt.livekit.cloud",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "exact",
+      "value": "host.livekit.cloud",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "host.livekit.cloud",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "exact",
+      "value": "openai-api.arkoselabs.com",
+      "repository": "zfdang/clash-ruleset-ai-providers",
+      "commit": "9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3",
+      "source_file": "OpenAI.yaml",
+      "evidence_url": "https://github.com/zfdang/clash-ruleset-ai-providers/blob/9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3/OpenAI.yaml",
+      "decision": "provider-specific Arkose endpoint; accepted as a precise domain rule",
+      "normalized_value": "openai-api.arkoselabs.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "exact",
+      "value": "openai.com.cdn.cloudflare.net",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "openai.com.cdn.cloudflare.net",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "exact",
+      "value": "openaiapi-site.azureedge.net",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "openaiapi-site.azureedge.net",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "exact",
+      "value": "openaiassets.blob.core.windows.net",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "openaiassets.blob.core.windows.net",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "exact",
+      "value": "openaicom.imgix.net",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "openaicom.imgix.net",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "exact",
+      "value": "openaicomproductionae4b.blob.core.windows.net",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "openaicomproductionae4b.blob.core.windows.net",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "exact",
+      "value": "production-openaicom-storage.azureedge.net",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "production-openaicom-storage.azureedge.net",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "suffix",
+      "value": "chat.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "chat.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "suffix",
+      "value": "chatgpt.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "chatgpt.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "suffix",
+      "value": "oaistatic.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "oaistatic.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "suffix",
+      "value": "oaistatsig.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "oaistatsig.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "suffix",
+      "value": "oaiusercontent.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "oaiusercontent.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "suffix",
+      "value": "openai.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "openai.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "suffix",
+      "value": "openai.org",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "openai.org",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "suffix",
+      "value": "sora.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "sora.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "OpenAI",
+      "kind": "suffix",
+      "value": "turn.livekit.cloud",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "turn.livekit.cloud",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Perplexity",
+      "kind": "exact",
+      "value": "ppl-ai-file-upload.s3.amazonaws.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "ppl-ai-file-upload.s3.amazonaws.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Perplexity",
+      "kind": "exact",
+      "value": "pplx-res.cloudinary.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "pplx-res.cloudinary.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Perplexity",
+      "kind": "suffix",
+      "value": "perplexity.ai",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "perplexity.ai",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Perplexity",
+      "kind": "suffix",
+      "value": "perplexity.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "perplexity.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Perplexity",
+      "kind": "suffix",
+      "value": "pplx.ai",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "pplx.ai",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Poe",
+      "kind": "suffix",
+      "value": "poe.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "poe.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Poe",
+      "kind": "suffix",
+      "value": "poecdn.net",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "poecdn.net",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "xAI",
+      "kind": "exact",
+      "value": "api.x.ai",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "api.x.ai",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "xAI",
+      "kind": "suffix",
+      "value": "grok.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "grok.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "xAI",
+      "kind": "suffix",
+      "value": "grok.x.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "grok.x.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "xAI",
+      "kind": "suffix",
+      "value": "grokbot.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "grokbot.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "xAI",
+      "kind": "suffix",
+      "value": "grokcli.io",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "grokcli.io",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "xAI",
+      "kind": "suffix",
+      "value": "grokipedia.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "grokipedia.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "xAI",
+      "kind": "suffix",
+      "value": "grokusercontent.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "grokusercontent.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "xAI",
+      "kind": "suffix",
+      "value": "x.ai",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "x.ai",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AppleUpdate Direct",
+      "name": "AppleUpdate",
+      "kind": "exact",
+      "value": "appldnld.apple.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Caller explicitly marked Apple software-update hosts as direct-connect.",
+      "normalized_value": "appldnld.apple.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AppleUpdate Direct",
+      "name": "AppleUpdate",
+      "kind": "exact",
+      "value": "gdmf.apple.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Caller explicitly marked Apple software-update hosts as direct-connect.",
+      "normalized_value": "gdmf.apple.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AppleUpdate Direct",
+      "name": "AppleUpdate",
+      "kind": "exact",
+      "value": "mesu.apple.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Caller explicitly marked Apple software-update hosts as direct-connect.",
+      "normalized_value": "mesu.apple.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AppleUpdate Direct",
+      "name": "AppleUpdate",
+      "kind": "exact",
+      "value": "ns.itunes.apple.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Caller explicitly marked Apple software-update hosts as direct-connect.",
+      "normalized_value": "ns.itunes.apple.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AppleUpdate Direct",
+      "name": "AppleUpdate",
+      "kind": "exact",
+      "value": "xp.apple.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Caller explicitly marked Apple software-update hosts as direct-connect.",
+      "normalized_value": "xp.apple.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Banks",
+      "name": "Bunq NL",
+      "kind": "suffix",
+      "value": "bunq.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "bunq.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Banks",
+      "name": "Lunar Bank",
+      "kind": "suffix",
+      "value": "lunar.app",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "lunar.app",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Banks",
+      "name": "Monzo GB",
+      "kind": "suffix",
+      "value": "monzo.me",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "monzo.me",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Banks",
+      "name": "SoFi US",
+      "kind": "suffix",
+      "value": "sofi.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "sofi.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Banks",
+      "name": "Varo Bank",
+      "kind": "suffix",
+      "value": "varomoney.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "varomoney.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Alchemy",
+      "kind": "suffix",
+      "value": "alchemy.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "alchemy.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Arbiscan",
+      "kind": "suffix",
+      "value": "arbiscan.io",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "arbiscan.io",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Backpack Exchange",
+      "kind": "suffix",
+      "value": "backpack.exchange",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "backpack.exchange",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Backpack Wallet",
+      "kind": "suffix",
+      "value": "backpack.app",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "backpack.app",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Basescan",
+      "kind": "suffix",
+      "value": "basescan.org",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "basescan.org",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Binance",
+      "kind": "suffix",
+      "value": "binance.th",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "binance.th",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Binance",
+      "kind": "suffix",
+      "value": "binance.tr",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "binance.tr",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Binance",
+      "kind": "suffix",
+      "value": "trbinance.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "trbinance.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Birdeye",
+      "kind": "suffix",
+      "value": "birdeye.so",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "birdeye.so",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bitget",
+      "kind": "suffix",
+      "value": "bitkeep.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "bitkeep.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "BitMart",
+      "kind": "suffix",
+      "value": "bitmart.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "bitmart.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bitunix",
+      "kind": "suffix",
+      "value": "bitunix.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "bitunix.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "BloFin",
+      "kind": "suffix",
+      "value": "blofin.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "blofin.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "BscScan",
+      "kind": "suffix",
+      "value": "bscscan.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "bscscan.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bybit",
+      "kind": "suffix",
+      "value": "bybit-tr.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "bybit-tr.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bybit",
+      "kind": "suffix",
+      "value": "bybit.ae",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "bybit.ae",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bybit",
+      "kind": "suffix",
+      "value": "bybit.eu",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "bybit.eu",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bybit",
+      "kind": "suffix",
+      "value": "bybit.id",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "bybit.id",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bybit",
+      "kind": "suffix",
+      "value": "bybit.kz",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "bybit.kz",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bybit",
+      "kind": "suffix",
+      "value": "bybit.tr",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "bybit.tr",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bybit",
+      "kind": "suffix",
+      "value": "bybitgeorgia.ge",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "bybitgeorgia.ge",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Chainlist",
+      "kind": "suffix",
+      "value": "chainlist.org",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "chainlist.org",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "CoinEx",
+      "kind": "suffix",
+      "value": "coinex.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "coinex.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Cosmos Network",
+      "kind": "suffix",
+      "value": "cosmos.network",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "cosmos.network",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "DexScreener",
+      "kind": "suffix",
+      "value": "dexscreener.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "dexscreener.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Exodus",
+      "kind": "suffix",
+      "value": "exodus.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "exodus.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "GeckoTerminal",
+      "kind": "suffix",
+      "value": "geckoterminal.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "geckoterminal.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Jupiter Crypto",
+      "kind": "suffix",
+      "value": "jup.ag",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "jup.ag",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Keplr",
+      "kind": "suffix",
+      "value": "keplr.app",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "keplr.app",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "KuCoin",
+      "kind": "suffix",
+      "value": "kucoin.com.tr",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "kucoin.com.tr",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "KuCoin",
+      "kind": "suffix",
+      "value": "kucoin.eu",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "kucoin.eu",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "LBank",
+      "kind": "suffix",
+      "value": "lbank.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "lbank.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Ledger",
+      "kind": "suffix",
+      "value": "ledger.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "ledger.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Ledger",
+      "kind": "suffix",
+      "value": "ledgerwallet.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "ledgerwallet.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Phantom",
+      "kind": "suffix",
+      "value": "phantom.app",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "phantom.app",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Phantom",
+      "kind": "suffix",
+      "value": "phantom.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "phantom.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Phemex",
+      "kind": "suffix",
+      "value": "phemex.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "phemex.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "PolygonScan",
+      "kind": "suffix",
+      "value": "polygonscan.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "polygonscan.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "QuickNode",
+      "kind": "suffix",
+      "value": "quicknode.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "quicknode.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Rabby",
+      "kind": "suffix",
+      "value": "rabby.io",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "rabby.io",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Rainbow",
+      "kind": "suffix",
+      "value": "rainbow.me",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "rainbow.me",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Raydium",
+      "kind": "suffix",
+      "value": "raydium.io",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "raydium.io",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Safe Wallet",
+      "kind": "suffix",
+      "value": "safe.global",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "safe.global",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Solflare",
+      "kind": "suffix",
+      "value": "solflare.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "solflare.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Solscan",
+      "kind": "suffix",
+      "value": "solscan.io",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "solscan.io",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Tangem",
+      "kind": "suffix",
+      "value": "tangem.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "tangem.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Tonhub",
+      "kind": "suffix",
+      "value": "tonhub.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "tonhub.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Tonkeeper",
+      "kind": "suffix",
+      "value": "keeperwallet.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "keeperwallet.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Tonkeeper",
+      "kind": "suffix",
+      "value": "tonkeeper.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "tonkeeper.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "TronGrid",
+      "kind": "suffix",
+      "value": "trongrid.io",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "trongrid.io",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "TronLink",
+      "kind": "suffix",
+      "value": "tronlink.org",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "tronlink.org",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "TronScan",
+      "kind": "suffix",
+      "value": "tronscan.org",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "tronscan.org",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Zerion",
+      "kind": "suffix",
+      "value": "zerion.io",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "zerion.io",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "AJ Bell",
+      "kind": "suffix",
+      "value": "ajbell.co.uk",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "ajbell.co.uk",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Chime",
+      "kind": "suffix",
+      "value": "chime.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "chime.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Chip",
+      "kind": "suffix",
+      "value": "getchip.uk",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "getchip.uk",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Current",
+      "kind": "suffix",
+      "value": "current.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "current.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "DEGIRO",
+      "kind": "suffix",
+      "value": "degiro.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "degiro.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "eToro",
+      "kind": "suffix",
+      "value": "etoro.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "etoro.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Fidelity UK",
+      "kind": "suffix",
+      "value": "fidelity.co.uk",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "fidelity.co.uk",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Finance Shared Endpoints",
+      "kind": "exact",
+      "value": "api3.branch.io",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "api3.branch.io",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Finance Shared Endpoints",
+      "kind": "exact",
+      "value": "cdn.branch.io",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "cdn.branch.io",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Finance Shared Endpoints",
+      "kind": "exact",
+      "value": "graphql.datocms.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "graphql.datocms.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Finance Shared Endpoints",
+      "kind": "exact",
+      "value": "o4507463578615808.ingest.de.sentry.io",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "o4507463578615808.ingest.de.sentry.io",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Finance Shared Endpoints",
+      "kind": "exact",
+      "value": "sdk.fra-01.braze.eu",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "sdk.fra-01.braze.eu",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Finance Shared Endpoints",
+      "kind": "exact",
+      "value": "www.datocms-assets.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "www.datocms-assets.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Freetrade",
+      "kind": "suffix",
+      "value": "freetrade.io",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "freetrade.io",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Hargreaves Lansdown",
+      "kind": "suffix",
+      "value": "hl.co.uk",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "hl.co.uk",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Interactive Investor",
+      "kind": "suffix",
+      "value": "ii.co.uk",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "ii.co.uk",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "InvestEngine",
+      "kind": "suffix",
+      "value": "investengine.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "investengine.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "J.P. Morgan Personal Investing",
+      "kind": "suffix",
+      "value": "personalinvesting.jpmorgan.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "personalinvesting.jpmorgan.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Lemonade",
+      "kind": "exact",
+      "value": "lemonadefi.app.link",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "lemonadefi.app.link",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Lemonade",
+      "kind": "suffix",
+      "value": "lemonade.finance",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "lemonade.finance",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Lightyear",
+      "kind": "suffix",
+      "value": "lightyear.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "lightyear.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Monese",
+      "kind": "suffix",
+      "value": "monese.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "monese.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Moneybox",
+      "kind": "suffix",
+      "value": "moneyboxapp.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "moneyboxapp.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Moneyfarm",
+      "kind": "suffix",
+      "value": "moneyfarm.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "moneyfarm.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Nutmeg",
+      "kind": "suffix",
+      "value": "nutmeg.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "nutmeg.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Plum",
+      "kind": "suffix",
+      "value": "withplum.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "withplum.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Public.com",
+      "kind": "suffix",
+      "value": "public.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "public.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Robinhood",
+      "kind": "suffix",
+      "value": "robinhood.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "robinhood.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Saxo Bank",
+      "kind": "suffix",
+      "value": "home.saxo",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "home.saxo",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Scalable Capital",
+      "kind": "suffix",
+      "value": "scalable.capital",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "scalable.capital",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Stake",
+      "kind": "suffix",
+      "value": "hellostake.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "hellostake.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Swissquote",
+      "kind": "suffix",
+      "value": "swissquote.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "swissquote.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Tide",
+      "kind": "suffix",
+      "value": "tide.co",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "tide.co",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Trade Republic",
+      "kind": "suffix",
+      "value": "traderepublic.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "traderepublic.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Trading 212",
+      "kind": "suffix",
+      "value": "trading212.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "trading212.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Vivid Money",
+      "kind": "suffix",
+      "value": "vivid.money",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "vivid.money",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Wealthify",
+      "kind": "suffix",
+      "value": "wealthify.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "wealthify.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "Webull",
+      "kind": "suffix",
+      "value": "webull.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "webull.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Finance Intl",
+      "name": "XTB",
+      "kind": "suffix",
+      "value": "xtb.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "xtb.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Ace Money Transfer",
+      "kind": "suffix",
+      "value": "acemoneytransfer.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "acemoneytransfer.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Affirm",
+      "kind": "suffix",
+      "value": "affirm.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "affirm.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Afterpay",
+      "kind": "suffix",
+      "value": "afterpay.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "afterpay.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Airwallex",
+      "kind": "suffix",
+      "value": "airwallex.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "airwallex.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Alma",
+      "kind": "suffix",
+      "value": "almapay.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "almapay.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Atlantic Money",
+      "kind": "suffix",
+      "value": "atlantic.money",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "atlantic.money",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Billie",
+      "kind": "suffix",
+      "value": "billie.io",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "billie.io",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Clearpay",
+      "kind": "suffix",
+      "value": "clearpay.co.uk",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "clearpay.co.uk",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Currencies Direct",
+      "kind": "suffix",
+      "value": "currenciesdirect.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "currenciesdirect.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "CurrencyFair",
+      "kind": "suffix",
+      "value": "currencyfair.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "currencyfair.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Curve Card",
+      "kind": "suffix",
+      "value": "curve.app",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "curve.app",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Curve Card",
+      "kind": "suffix",
+      "value": "curve.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "curve.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Floa",
+      "kind": "suffix",
+      "value": "floa.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "floa.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Instarem",
+      "kind": "suffix",
+      "value": "instarem.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "instarem.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Klarna",
+      "kind": "suffix",
+      "value": "klarna.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "klarna.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Kriya",
+      "kind": "suffix",
+      "value": "kriya.co",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "kriya.co",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "LemFi",
+      "kind": "exact",
+      "value": "lemfi.api.crowdin.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "lemfi.api.crowdin.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "LemFi",
+      "kind": "suffix",
+      "value": "lemfi.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "lemfi.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Mondu",
+      "kind": "suffix",
+      "value": "mondu.ai",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "mondu.ai",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "MoneyGram",
+      "kind": "suffix",
+      "value": "moneygram.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "moneygram.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Nala",
+      "kind": "suffix",
+      "value": "nala.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "nala.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "OFX",
+      "kind": "suffix",
+      "value": "ofx.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "ofx.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "PayItMonthly",
+      "kind": "suffix",
+      "value": "payitmonthly.uk",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "payitmonthly.uk",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "PayPo",
+      "kind": "suffix",
+      "value": "paypo.pl",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "paypo.pl",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Paysend",
+      "kind": "suffix",
+      "value": "paysend.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "paysend.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "PollenPay",
+      "kind": "suffix",
+      "value": "pollenpay.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "pollenpay.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Remitly",
+      "kind": "suffix",
+      "value": "remitly.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "remitly.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Ria Money Transfer",
+      "kind": "suffix",
+      "value": "riamoneytransfer.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "riamoneytransfer.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Scalapay",
+      "kind": "suffix",
+      "value": "scalapay.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "scalapay.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Sendwave",
+      "kind": "suffix",
+      "value": "sendwave.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "sendwave.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "SeQura",
+      "kind": "suffix",
+      "value": "sequra.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "sequra.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Sezzle",
+      "kind": "suffix",
+      "value": "sezzle.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "sezzle.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Splitit",
+      "kind": "suffix",
+      "value": "splitit.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "splitit.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Sunbit",
+      "kind": "suffix",
+      "value": "sunbit.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "sunbit.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Tabby",
+      "kind": "suffix",
+      "value": "tabby.ai",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "tabby.ai",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Tamara",
+      "kind": "suffix",
+      "value": "tamara.co",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "tamara.co",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "TapTap Send",
+      "kind": "suffix",
+      "value": "taptapsend.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "taptapsend.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Thunes",
+      "kind": "suffix",
+      "value": "thunes.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "thunes.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "TorFX",
+      "kind": "suffix",
+      "value": "torfx.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "torfx.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "TransferGo",
+      "kind": "suffix",
+      "value": "transfergo.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "transfergo.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "TransferMate",
+      "kind": "suffix",
+      "value": "transfermate.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "transfermate.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Twisto",
+      "kind": "suffix",
+      "value": "twisto.cz",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "twisto.cz",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Western Union",
+      "kind": "suffix",
+      "value": "westernunion.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "westernunion.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "WorldRemit",
+      "kind": "suffix",
+      "value": "worldremit.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "worldremit.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "XE",
+      "kind": "suffix",
+      "value": "xe.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "xe.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Yonder",
+      "kind": "exact",
+      "value": "yonder-insurance.zendesk.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "yonder-insurance.zendesk.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Yonder",
+      "kind": "exact",
+      "value": "yonder.qover.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "yonder.qover.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Yonder",
+      "kind": "suffix",
+      "value": "yonder.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "yonder.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Yonder",
+      "kind": "suffix",
+      "value": "yondercard.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "yondercard.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Zilch",
+      "kind": "suffix",
+      "value": "payzilch.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "payzilch.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Zip",
+      "kind": "suffix",
+      "value": "zip.co",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "zip.co",
       "status": "merged-additively"
     }
   ],

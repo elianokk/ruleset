@@ -1,0 +1,4 @@
+DOMAIN,yonder-insurance.zendesk.com
+DOMAIN,yonder.qover.com
+DOMAIN-SUFFIX,yonder.com
+DOMAIN-SUFFIX,yondercard.com

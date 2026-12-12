@@ -1,0 +1,10 @@
+{
+  "source_url": "https://stripe.com/files/ips/ips_api.json",
+  "platform": "Stripe",
+  "category": "Payments Intl",
+  "purpose": "client-to-service destination",
+  "count": 162,
+  "sha256": "fc3ebadcacdcd175d12e2e7cc204b6fe129fb40ddbaed854c68404171eb1beb3",
+  "fetched_at_utc": "2026-12-12T15:35:10.145412+00:00",
+  "mode": "fresh"
+}

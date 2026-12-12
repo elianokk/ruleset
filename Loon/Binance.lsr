@@ -9,6 +9,8 @@ DOMAIN-SUFFIX,binance.info
 DOMAIN-SUFFIX,binance.me
 DOMAIN-SUFFIX,binance.net
 DOMAIN-SUFFIX,binance.org
+DOMAIN-SUFFIX,binance.th
+DOMAIN-SUFFIX,binance.tr
 DOMAIN-SUFFIX,binance.us
 DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,binanceapi.com
@@ -43,3 +45,4 @@ DOMAIN-SUFFIX,saasexch.co
 DOMAIN-SUFFIX,saasexch.com
 DOMAIN-SUFFIX,saasexch.info
 DOMAIN-SUFFIX,saasexch.io
+DOMAIN-SUFFIX,trbinance.com

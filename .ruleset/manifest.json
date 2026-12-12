@@ -224,10 +224,21 @@
     "categories": [
       "AI Intl"
     ],
-    "exact": 80,
-    "suffix": 194,
-    "domain_rules": 274,
+    "exact": 88,
+    "suffix": 197,
+    "domain_rules": 285,
     "path": "canonical/AI Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "AJ Bell",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/AJ Bell.canonical.txt",
     "status": "generated"
   },
   {
@@ -308,6 +319,17 @@
     "status": "generated"
   },
   {
+    "name": "Ace Money Transfer",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Ace Money Transfer.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Activision",
     "categories": [
       "Games Intl"
@@ -356,9 +378,9 @@
     "categories": [
       "Payments Intl"
     ],
-    "exact": 2,
-    "suffix": 0,
-    "domain_rules": 2,
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/Affirm.canonical.txt",
     "status": "generated"
   },
@@ -367,9 +389,9 @@
     "categories": [
       "Payments Intl"
     ],
-    "exact": 2,
-    "suffix": 0,
-    "domain_rules": 2,
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/Afterpay.canonical.txt",
     "status": "generated"
   },
@@ -411,9 +433,9 @@
     "categories": [
       "Crypto"
     ],
-    "exact": 3,
-    "suffix": 0,
-    "domain_rules": 3,
+    "exact": 1,
+    "suffix": 1,
+    "domain_rules": 2,
     "path": "canonical/Alchemy.canonical.txt",
     "status": "generated"
   },
@@ -493,6 +515,17 @@
     "domain_rules": 0,
     "path": "canonical/Ally Bank US.canonical.txt",
     "status": "empty-no-facts"
+  },
+  {
+    "name": "Alma",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Alma.canonical.txt",
+    "status": "generated"
   },
   {
     "name": "Amazon Luna",
@@ -598,9 +631,9 @@
     "categories": [
       "AI Intl"
     ],
-    "exact": 7,
+    "exact": 8,
     "suffix": 18,
-    "domain_rules": 25,
+    "domain_rules": 26,
     "path": "canonical/Anthropic.canonical.txt",
     "status": "generated"
   },
@@ -682,6 +715,17 @@
     "status": "generated"
   },
   {
+    "name": "AppleUpdate",
+    "categories": [
+      "AppleUpdate Direct"
+    ],
+    "exact": 5,
+    "suffix": 0,
+    "domain_rules": 5,
+    "path": "canonical/AppleUpdate.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Appledaily",
     "categories": [
       "News Intl"
@@ -697,8 +741,8 @@
     "categories": [
       "Crypto"
     ],
-    "exact": 1,
-    "suffix": 0,
+    "exact": 0,
+    "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Arbiscan.canonical.txt",
     "status": "generated"
@@ -756,6 +800,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Asproex.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Atlantic Money",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Atlantic Money.canonical.txt",
     "status": "generated"
   },
   {
@@ -855,6 +910,28 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/BOCHK HK.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Backpack Exchange",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Backpack Exchange.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Backpack Wallet",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Backpack Wallet.canonical.txt",
     "status": "generated"
   },
   {
@@ -1039,9 +1116,9 @@
     "categories": [
       "Banks"
     ],
-    "exact": 66,
-    "suffix": 556,
-    "domain_rules": 622,
+    "exact": 64,
+    "suffix": 561,
+    "domain_rules": 625,
     "path": "canonical/Banks.canonical.txt",
     "status": "generated"
   },
@@ -1084,10 +1161,10 @@
       "Crypto"
     ],
     "exact": 0,
-    "suffix": 0,
-    "domain_rules": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/Basescan.canonical.txt",
-    "status": "empty-no-facts"
+    "status": "generated"
   },
   {
     "name": "BattlEye",
@@ -1145,14 +1222,47 @@
     "status": "generated"
   },
   {
+    "name": "Billie",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Billie.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Binance",
     "categories": [
       "Crypto"
     ],
     "exact": 2,
-    "suffix": 43,
-    "domain_rules": 45,
+    "suffix": 46,
+    "domain_rules": 48,
     "path": "canonical/Binance.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Birdeye",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Birdeye.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "BitMart",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/BitMart.canonical.txt",
     "status": "generated"
   },
   {
@@ -1183,8 +1293,8 @@
       "Crypto"
     ],
     "exact": 0,
-    "suffix": 1,
-    "domain_rules": 1,
+    "suffix": 2,
+    "domain_rules": 2,
     "path": "canonical/Bitget.canonical.txt",
     "status": "generated"
   },
@@ -1211,6 +1321,17 @@
     "status": "generated"
   },
   {
+    "name": "Bitunix",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Bitunix.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Black Forest Labs",
     "categories": [
       "AI Intl"
@@ -1230,6 +1351,17 @@
     "suffix": 16,
     "domain_rules": 25,
     "path": "canonical/Blizzard.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "BloFin",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/BloFin.canonical.txt",
     "status": "generated"
   },
   {
@@ -1337,19 +1469,19 @@
       "Crypto"
     ],
     "exact": 0,
-    "suffix": 0,
-    "domain_rules": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/BscScan.canonical.txt",
-    "status": "empty-no-facts"
+    "status": "generated"
   },
   {
     "name": "Bunq NL",
     "categories": [
       "Banks"
     ],
-    "exact": 2,
-    "suffix": 0,
-    "domain_rules": 2,
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/Bunq NL.canonical.txt",
     "status": "generated"
   },
@@ -1381,8 +1513,8 @@
       "Crypto"
     ],
     "exact": 2,
-    "suffix": 20,
-    "domain_rules": 22,
+    "suffix": 25,
+    "domain_rules": 27,
     "path": "canonical/Bybit.canonical.txt",
     "status": "generated"
   },
@@ -1684,6 +1816,17 @@
     "status": "generated"
   },
   {
+    "name": "Chainlist",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Chainlist.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Character AI",
     "categories": [
       "AI Intl"
@@ -1730,13 +1873,14 @@
   {
     "name": "Chime",
     "categories": [
-      "Banks"
+      "Banks",
+      "Finance Intl"
     ],
     "exact": 0,
-    "suffix": 0,
-    "domain_rules": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/Chime.canonical.txt",
-    "status": "empty-no-facts"
+    "status": "generated"
   },
   {
     "name": "China",
@@ -1818,6 +1962,17 @@
     "status": "generated"
   },
   {
+    "name": "Chip",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Chip.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Citi HK",
     "categories": [
       "Banks"
@@ -1870,6 +2025,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/ClawHub Mirror.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Clearpay",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Clearpay.canonical.txt",
     "status": "generated"
   },
   {
@@ -1936,6 +2102,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Cohere.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CoinEx",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/CoinEx.canonical.txt",
     "status": "generated"
   },
   {
@@ -2038,6 +2215,17 @@
     "status": "generated"
   },
   {
+    "name": "Cosmos Network",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Cosmos Network.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Coze Intl",
     "categories": [
       "AI Intl"
@@ -2064,9 +2252,9 @@
     "categories": [
       "Crypto"
     ],
-    "exact": 50,
-    "suffix": 235,
-    "domain_rules": 285,
+    "exact": 33,
+    "suffix": 286,
+    "domain_rules": 319,
     "path": "canonical/Crypto.canonical.txt",
     "status": "generated"
   },
@@ -2090,6 +2278,39 @@
     "suffix": 29,
     "domain_rules": 29,
     "path": "canonical/Ctrip.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Currencies Direct",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Currencies Direct.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CurrencyFair",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/CurrencyFair.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Current",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Current.canonical.txt",
     "status": "generated"
   },
   {
@@ -2123,6 +2344,17 @@
     "suffix": 5,
     "domain_rules": 5,
     "path": "canonical/Cursor.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Curve Card",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Curve Card.canonical.txt",
     "status": "generated"
   },
   {
@@ -2178,6 +2410,17 @@
     "suffix": 0,
     "domain_rules": 4,
     "path": "canonical/DBS SG.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "DEGIRO",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/DEGIRO.canonical.txt",
     "status": "generated"
   },
   {
@@ -2373,10 +2616,10 @@
       "Crypto"
     ],
     "exact": 0,
-    "suffix": 0,
-    "domain_rules": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/DexScreener.canonical.txt",
-    "status": "empty-no-facts"
+    "status": "generated"
   },
   {
     "name": "DiDi",
@@ -2731,6 +2974,17 @@
     "status": "generated"
   },
   {
+    "name": "Exodus",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Exodus.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "FACEIT",
     "categories": [
       "Games Intl"
@@ -2830,6 +3084,28 @@
     "status": "generated"
   },
   {
+    "name": "Fidelity UK",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Fidelity UK.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Finance Shared Endpoints",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 6,
+    "suffix": 0,
+    "domain_rules": 6,
+    "path": "canonical/Finance Shared Endpoints.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Financial Times",
     "categories": [
       "News Intl"
@@ -2860,6 +3136,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Flipboard.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Floa",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Floa.canonical.txt",
     "status": "generated"
   },
   {
@@ -2939,6 +3226,17 @@
     "domain_rules": 0,
     "path": "canonical/France 24.canonical.txt",
     "status": "empty-no-facts"
+  },
+  {
+    "name": "Freetrade",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Freetrade.canonical.txt",
+    "status": "generated"
   },
   {
     "name": "Ftv",
@@ -3092,6 +3390,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/GeForce NOW.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "GeckoTerminal",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/GeckoTerminal.canonical.txt",
     "status": "generated"
   },
   {
@@ -3334,6 +3643,17 @@
     "suffix": 4,
     "domain_rules": 4,
     "path": "canonical/Happy Horse.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Hargreaves Lansdown",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Hargreaves Lansdown.canonical.txt",
     "status": "generated"
   },
   {
@@ -3645,6 +3965,17 @@
     "status": "generated"
   },
   {
+    "name": "Instarem",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Instarem.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Intel CN",
     "categories": [
       "Foreign Direct"
@@ -3653,6 +3984,28 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Intel CN.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Interactive Investor",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Interactive Investor.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "InvestEngine",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/InvestEngine.canonical.txt",
     "status": "generated"
   },
   {
@@ -3686,6 +4039,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Iyf.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "J.P. Morgan Personal Investing",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/J.P. Morgan Personal Investing.canonical.txt",
     "status": "generated"
   },
   {
@@ -3770,8 +4134,8 @@
     "categories": [
       "Crypto"
     ],
-    "exact": 1,
-    "suffix": 0,
+    "exact": 0,
+    "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Jupiter Crypto.canonical.txt",
     "status": "generated"
@@ -3858,9 +4222,9 @@
     "categories": [
       "Crypto"
     ],
-    "exact": 2,
-    "suffix": 0,
-    "domain_rules": 2,
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/Keplr.canonical.txt",
     "status": "generated"
   },
@@ -3957,9 +4321,9 @@
     "categories": [
       "Payments Intl"
     ],
-    "exact": 2,
-    "suffix": 0,
-    "domain_rules": 2,
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/Klarna.canonical.txt",
     "status": "generated"
   },
@@ -4008,13 +4372,24 @@
     "status": "generated"
   },
   {
+    "name": "Kriya",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Kriya.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "KuCoin",
     "categories": [
       "Crypto"
     ],
     "exact": 0,
-    "suffix": 2,
-    "domain_rules": 2,
+    "suffix": 4,
+    "domain_rules": 4,
     "path": "canonical/KuCoin.canonical.txt",
     "status": "generated"
   },
@@ -4060,6 +4435,17 @@
     "suffix": 9,
     "domain_rules": 9,
     "path": "canonical/Kyodo News.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "LBank",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/LBank.canonical.txt",
     "status": "generated"
   },
   {
@@ -4144,10 +4530,21 @@
     "categories": [
       "Crypto"
     ],
-    "exact": 2,
-    "suffix": 0,
+    "exact": 0,
+    "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Ledger.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "LemFi",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 1,
+    "suffix": 1,
+    "domain_rules": 2,
+    "path": "canonical/LemFi.canonical.txt",
     "status": "generated"
   },
   {
@@ -4159,6 +4556,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Lemon Squeezy.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Lemonade",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 1,
+    "suffix": 1,
+    "domain_rules": 2,
+    "path": "canonical/Lemonade.canonical.txt",
     "status": "generated"
   },
   {
@@ -4225,6 +4633,17 @@
     "suffix": 3,
     "domain_rules": 3,
     "path": "canonical/Lighter.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Lightyear",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Lightyear.canonical.txt",
     "status": "generated"
   },
   {
@@ -4346,6 +4765,17 @@
     "suffix": 0,
     "domain_rules": 1,
     "path": "canonical/Luma Labs.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Lunar Bank",
+    "categories": [
+      "Banks"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Lunar Bank.canonical.txt",
     "status": "generated"
   },
   {
@@ -4650,9 +5080,9 @@
     "categories": [
       "AI Intl"
     ],
-    "exact": 0,
-    "suffix": 8,
-    "domain_rules": 8,
+    "exact": 6,
+    "suffix": 9,
+    "domain_rules": 15,
     "path": "canonical/Meta AI.canonical.txt",
     "status": "generated"
   },
@@ -4727,9 +5157,9 @@
     "categories": [
       "AI Intl"
     ],
-    "exact": 0,
+    "exact": 3,
     "suffix": 4,
-    "domain_rules": 4,
+    "domain_rules": 7,
     "path": "canonical/Microsoft Copilot.canonical.txt",
     "status": "generated"
   },
@@ -4844,15 +5274,59 @@
     "status": "generated"
   },
   {
+    "name": "Mondu",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Mondu.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Monese",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Monese.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "MoneyGram",
     "categories": [
       "Payments Intl"
     ],
     "exact": 0,
-    "suffix": 0,
-    "domain_rules": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/MoneyGram.canonical.txt",
-    "status": "empty-no-facts"
+    "status": "generated"
+  },
+  {
+    "name": "Moneybox",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Moneybox.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Moneyfarm",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Moneyfarm.canonical.txt",
+    "status": "generated"
   },
   {
     "name": "Monzo GB",
@@ -4860,8 +5334,8 @@
       "Banks"
     ],
     "exact": 1,
-    "suffix": 0,
-    "domain_rules": 1,
+    "suffix": 1,
+    "domain_rules": 2,
     "path": "canonical/Monzo GB.canonical.txt",
     "status": "generated"
   },
@@ -4973,6 +5447,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/NPR.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Nala",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Nala.canonical.txt",
     "status": "generated"
   },
   {
@@ -5230,6 +5715,17 @@
     "status": "generated"
   },
   {
+    "name": "Nutmeg",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Nutmeg.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Nypost",
     "categories": [
       "News Intl"
@@ -5256,9 +5752,9 @@
     "categories": [
       "Payments Intl"
     ],
-    "exact": 2,
-    "suffix": 0,
-    "domain_rules": 2,
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/OFX.canonical.txt",
     "status": "generated"
   },
@@ -5538,6 +6034,17 @@
     "status": "generated"
   },
   {
+    "name": "PayItMonthly",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/PayItMonthly.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "PayPal",
     "categories": [
       "Payments Intl"
@@ -5560,13 +6067,24 @@
     "status": "generated"
   },
   {
+    "name": "PayPo",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/PayPo.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Payments Intl",
     "categories": [
       "Payments Intl"
     ],
-    "exact": 37,
-    "suffix": 591,
-    "domain_rules": 628,
+    "exact": 28,
+    "suffix": 638,
+    "domain_rules": 666,
     "path": "canonical/Payments Intl.canonical.txt",
     "status": "generated"
   },
@@ -5579,6 +6097,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Payoneer.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Paysend",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Paysend.canonical.txt",
     "status": "generated"
   },
   {
@@ -5619,10 +6148,21 @@
     "categories": [
       "Crypto"
     ],
-    "exact": 2,
-    "suffix": 0,
+    "exact": 0,
+    "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Phantom.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Phemex",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Phemex.canonical.txt",
     "status": "generated"
   },
   {
@@ -5703,6 +6243,17 @@
     "status": "generated"
   },
   {
+    "name": "Plum",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Plum.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Pluto TV",
     "categories": [
       "Media Intl"
@@ -5747,6 +6298,17 @@
     "status": "generated"
   },
   {
+    "name": "PollenPay",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/PollenPay.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Polygon Games",
     "categories": [
       "Games Intl"
@@ -5755,6 +6317,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Polygon Games.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "PolygonScan",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/PolygonScan.canonical.txt",
     "status": "generated"
   },
   {
@@ -5835,6 +6408,17 @@
     "status": "empty-no-facts"
   },
   {
+    "name": "Public.com",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Public.com.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "QQ",
     "categories": [
       "China-Native"
@@ -5894,9 +6478,9 @@
     "categories": [
       "Crypto"
     ],
-    "exact": 2,
-    "suffix": 0,
-    "domain_rules": 2,
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/QuickNode.canonical.txt",
     "status": "generated"
   },
@@ -5982,8 +6566,8 @@
     "categories": [
       "Crypto"
     ],
-    "exact": 1,
-    "suffix": 0,
+    "exact": 0,
+    "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Rabby.canonical.txt",
     "status": "generated"
@@ -6015,8 +6599,8 @@
     "categories": [
       "Crypto"
     ],
-    "exact": 1,
-    "suffix": 0,
+    "exact": 0,
+    "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Rainbow.canonical.txt",
     "status": "generated"
@@ -6037,8 +6621,8 @@
     "categories": [
       "Crypto"
     ],
-    "exact": 1,
-    "suffix": 0,
+    "exact": 0,
+    "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Raydium.canonical.txt",
     "status": "generated"
@@ -6103,9 +6687,9 @@
     "categories": [
       "Payments Intl"
     ],
-    "exact": 2,
-    "suffix": 0,
-    "domain_rules": 2,
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/Remitly.canonical.txt",
     "status": "generated"
   },
@@ -6154,6 +6738,17 @@
     "status": "empty-no-facts"
   },
   {
+    "name": "Ria Money Transfer",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Ria Money Transfer.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Riot CN",
     "categories": [
       "Foreign Direct"
@@ -6173,6 +6768,17 @@
     "suffix": 51,
     "domain_rules": 52,
     "path": "canonical/Riot Games.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Robinhood",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Robinhood.canonical.txt",
     "status": "generated"
   },
   {
@@ -6323,8 +6929,8 @@
     "categories": [
       "Crypto"
     ],
-    "exact": 1,
-    "suffix": 0,
+    "exact": 0,
+    "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Safe Wallet.canonical.txt",
     "status": "generated"
@@ -6407,6 +7013,17 @@
     "status": "generated"
   },
   {
+    "name": "Saxo Bank",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Saxo Bank.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Sberbank RU",
     "categories": [
       "Banks"
@@ -6415,6 +7032,28 @@
     "suffix": 15,
     "domain_rules": 15,
     "path": "canonical/Sberbank RU.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Scalable Capital",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Scalable Capital.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Scalapay",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Scalapay.canonical.txt",
     "status": "generated"
   },
   {
@@ -6440,6 +7079,17 @@
     "status": "empty-no-facts"
   },
   {
+    "name": "SeQura",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/SeQura.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Sega",
     "categories": [
       "Games Intl"
@@ -6448,6 +7098,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Sega.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Sendwave",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Sendwave.canonical.txt",
     "status": "generated"
   },
   {
@@ -6525,6 +7186,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Setn.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Sezzle",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Sezzle.canonical.txt",
     "status": "generated"
   },
   {
@@ -6698,10 +7370,10 @@
       "Banks"
     ],
     "exact": 0,
-    "suffix": 0,
-    "domain_rules": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/SoFi US.canonical.txt",
-    "status": "empty-no-facts"
+    "status": "generated"
   },
   {
     "name": "Social Intl",
@@ -6726,12 +7398,23 @@
     "status": "empty-no-facts"
   },
   {
+    "name": "Solflare",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Solflare.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Solscan",
     "categories": [
       "Crypto"
     ],
-    "exact": 1,
-    "suffix": 0,
+    "exact": 0,
+    "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Solscan.canonical.txt",
     "status": "generated"
@@ -6803,6 +7486,17 @@
     "status": "empty-no-facts"
   },
   {
+    "name": "Splitit",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Splitit.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Spotify",
     "categories": [
       "Media Intl"
@@ -6855,6 +7549,17 @@
     "suffix": 25,
     "domain_rules": 25,
     "path": "canonical/Stack Exchange.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Stake",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Stake.canonical.txt",
     "status": "generated"
   },
   {
@@ -7023,6 +7728,17 @@
     "status": "generated"
   },
   {
+    "name": "Sunbit",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Sunbit.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Suno",
     "categories": [
       "AI Intl"
@@ -7042,6 +7758,17 @@
     "suffix": 21,
     "domain_rules": 23,
     "path": "canonical/Supercell.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Swissquote",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Swissquote.canonical.txt",
     "status": "generated"
   },
   {
@@ -7089,6 +7816,17 @@
     "status": "generated"
   },
   {
+    "name": "Tabby",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Tabby.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Tabnine",
     "categories": [
       "AI Intl"
@@ -7119,6 +7857,28 @@
     "suffix": 14,
     "domain_rules": 17,
     "path": "canonical/Take-Two 2K.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Tamara",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Tamara.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Tangem",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Tangem.canonical.txt",
     "status": "generated"
   },
   {
@@ -7163,6 +7923,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/TapTap Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "TapTap Send",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/TapTap Send.canonical.txt",
     "status": "generated"
   },
   {
@@ -7430,6 +8201,17 @@
     "status": "generated"
   },
   {
+    "name": "Thunes",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Thunes.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Tiangong AI",
     "categories": [
       "China-Native"
@@ -7449,6 +8231,17 @@
     "suffix": 3,
     "domain_rules": 3,
     "path": "canonical/Tidal.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Tide",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Tide.canonical.txt",
     "status": "generated"
   },
   {
@@ -7518,6 +8311,39 @@
     "status": "generated"
   },
   {
+    "name": "Tonhub",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Tonhub.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Tonkeeper",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Tonkeeper.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "TorFX",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/TorFX.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Toss Bank KR",
     "categories": [
       "Banks"
@@ -7526,6 +8352,28 @@
     "suffix": 0,
     "domain_rules": 1,
     "path": "canonical/Toss Bank KR.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Trade Republic",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Trade Republic.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Trading 212",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Trading 212.canonical.txt",
     "status": "generated"
   },
   {
@@ -7551,6 +8399,28 @@
     "status": "generated"
   },
   {
+    "name": "TransferGo",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/TransferGo.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "TransferMate",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/TransferMate.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Trezor",
     "categories": [
       "Crypto"
@@ -7559,6 +8429,39 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Trezor.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "TronGrid",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/TronGrid.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "TronLink",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/TronLink.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "TronScan",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/TronScan.canonical.txt",
     "status": "generated"
   },
   {
@@ -7647,6 +8550,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Tvdb.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Twisto",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Twisto.canonical.txt",
     "status": "generated"
   },
   {
@@ -7826,6 +8740,17 @@
     "status": "generated"
   },
   {
+    "name": "Varo Bank",
+    "categories": [
+      "Banks"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Varo Bank.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Venmo",
     "categories": [
       "Payments Intl"
@@ -7922,6 +8847,17 @@
     "suffix": 2,
     "domain_rules": 6,
     "path": "canonical/Viu ViuTV.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Vivid Money",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Vivid Money.canonical.txt",
     "status": "generated"
   },
   {
@@ -8090,6 +9026,17 @@
     "status": "generated"
   },
   {
+    "name": "Wealthify",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Wealthify.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Webnovel",
     "categories": [
       "Media Intl"
@@ -8098,6 +9045,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Webnovel.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Webull",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Webull.canonical.txt",
     "status": "generated"
   },
   {
@@ -8161,10 +9119,10 @@
       "Payments Intl"
     ],
     "exact": 0,
-    "suffix": 0,
-    "domain_rules": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/Western Union.canonical.txt",
-    "status": "empty-no-facts"
+    "status": "generated"
   },
   {
     "name": "Westpac AU",
@@ -8248,9 +9206,9 @@
     "categories": [
       "Payments Intl"
     ],
-    "exact": 2,
-    "suffix": 0,
-    "domain_rules": 2,
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/WorldRemit.canonical.txt",
     "status": "generated"
   },
@@ -8296,6 +9254,28 @@
     "suffix": 24,
     "domain_rules": 24,
     "path": "canonical/X Twitter.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "XE",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/XE.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "XTB",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/XTB.canonical.txt",
     "status": "generated"
   },
   {
@@ -8406,6 +9386,17 @@
     "suffix": 13,
     "domain_rules": 13,
     "path": "canonical/Yomiuri Shimbun.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Yonder",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 2,
+    "suffix": 2,
+    "domain_rules": 4,
+    "path": "canonical/Yonder.canonical.txt",
     "status": "generated"
   },
   {
@@ -8541,6 +9532,17 @@
     "status": "generated"
   },
   {
+    "name": "Zerion",
+    "categories": [
+      "Crypto"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Zerion.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Zhihe AI",
     "categories": [
       "China-Native"
@@ -8571,6 +9573,28 @@
     "suffix": 3,
     "domain_rules": 4,
     "path": "canonical/Zhipu.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Zilch",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Zilch.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Zip",
+    "categories": [
+      "Payments Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Zip.canonical.txt",
     "status": "generated"
   },
   {
@@ -9396,6 +10420,17 @@
     "suffix": 14,
     "domain_rules": 14,
     "path": "canonical/dwion.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "eToro",
+    "categories": [
+      "Finance Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/eToro.canonical.txt",
     "status": "generated"
   },
   {
@@ -11208,8 +12243,8 @@
       "AI Intl"
     ],
     "exact": 0,
-    "suffix": 5,
-    "domain_rules": 5,
+    "suffix": 7,
+    "domain_rules": 7,
     "path": "canonical/xAI.canonical.txt",
     "status": "generated"
   },

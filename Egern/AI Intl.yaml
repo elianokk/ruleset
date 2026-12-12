@@ -6,6 +6,7 @@ domain_set:
   - alkalicore-pa.clients6.google.com
   - alkalimakersuite-pa.clients.google.com
   - alkalimakersuite-pa.clients6.google.com
+  - anthropic-com.ghost.io
   - anthropic.auth0.com
   - anthropic.com.cdn.cloudflare.net
   - anthropic.imgix.net
@@ -19,6 +20,7 @@ domain_set:
   - appsgenaiserver-pa.clients.google.com
   - appsgenaiserver-pa.clients6.google.com
   - appsgenaiserver-pa.googleapis.com
+  - ar-genai.graph.meta.com
   - augmentcode.com
   - bfl.ai
   - bolt.new
@@ -32,10 +34,15 @@ domain_set:
   - fireworks.ai
   - geminiweb-pa.clients.google.com
   - geminiweb-pa.clients6.google.com
+  - genai-hatch-realtime.facebook.com
   - gspe1-ssl.ls.apple.com
+  - hatch.ecto1.ai
   - ideogram.ai
+  - imagine.meta.com
   - inflection.ai
   - lumalabs.ai
+  - meta-ai-realtime.facebook.com
+  - node.hatch.one
   - notebooklm-pa.googleapis.com
   - notebooklm.googleapis.com
   - openai-api.arkoselabs.com
@@ -59,6 +66,7 @@ domain_set:
   - stability.ai
   - suno.ai
   - suno.com
+  - sydney.bing.com
   - together.ai
   - together.xyz
   - udio.com
@@ -140,6 +148,7 @@ domain_suffix_set:
   - cursor.sh
   - cursorapi.com
   - cursorvm.com
+  - customer.prod.willow606.com
   - deepmind.com
   - deepmind.google
   - deepwiki.com
@@ -173,7 +182,9 @@ domain_suffix_set:
   - grok.com
   - grok.x.com
   - grokbot.com
+  - grokcli.io
   - grokipedia.com
+  - grokusercontent.com
   - groq.com
   - h2o.ai
   - hf.co
@@ -265,3 +276,8 @@ domain_suffix_set:
   - youmind.ai
   - youmind.com
   - youmind.site
+
+ip_cidr_set:
+  - 153.61.224.0/22
+  - 160.79.104.0/23
+  - 2607:6bc0::/48

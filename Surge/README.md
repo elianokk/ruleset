@@ -6,21 +6,21 @@
 
 | 规则 | 规则条数 | 说明 | Surge |
 | :---: | :---: | :---: | :---: |
-| AI Intl | 264 | 国际 AI 平台与开发者服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/AI%20Intl.list) |
+| AI Intl | 278 | 国际 AI 平台与开发者服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/AI%20Intl.list) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Games%20Intl.list) |
 | News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/News-Intl.list) |
 | Media Intl | 1,130 | 国际影视、音乐、播客与非新闻直播 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Media%20Intl.list) |
-| Social Intl | 848 | 国际社交、即时通信与社区 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Social%20Intl.list) |
-| Payments Intl | 627 | 国际支付、收单、电子钱包与汇款服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Payments%20Intl.list) |
-| Crypto | 283 | 加密资产平台、钱包与相关网络服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Crypto.list) |
-| Banks | 622 | 各国和地区的知名银行服务，排除中国大陆 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Banks.list) |
+| Social Intl | 863 | 国际社交、即时通信与社区 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Social%20Intl.list) |
+| Payments Intl | 827 | 国际支付、收单、电子钱包与汇款服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Payments%20Intl.list) |
+| Crypto | 317 | 加密资产平台、钱包与相关网络服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Crypto.list) |
+| Banks | 625 | 各国和地区的知名银行服务，排除中国大陆 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Banks.list) |
 
 ## 🏠 直连集合
 
 | 规则 | 规则条数 | 说明 | Surge |
 | :---: | :---: | :---: | :---: |
-| China | 53,441 | 本土与外国企业大陆业务的直连合集 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/China.list) |
-| China-Native | 47,718 | 中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/China-Native.list) |
+| China | 53,424 | 本土与外国企业大陆业务的直连合集 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/China.list) |
+| China-Native | 47,701 | 中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/China-Native.list) |
 | Foreign Direct | 294 | 外国企业在中国大陆运营的业务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Foreign%20Direct.list) |
 
 ## 🛡️ 拦截集合
@@ -28,7 +28,7 @@
 | 规则 | 规则条数 | Surge |
 | :---: | :---: | :---: |
 | pcdn | 170 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/pcdn.list) |
-| Ads | 841 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ads.list) |
+| Ads | 983 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ads.list) |
 | Telemetry | 45 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Telemetry.list) |
 
 ## 📋 平台细则
@@ -59,24 +59,26 @@
 | ABC News US | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ABC%20News%20US.list) |
 | Abema | 21 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Abema.list) |
 | ABN AMRO NL | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ABN%20AMRO%20NL.list) |
+| Ace Money Transfer | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ace%20Money%20Transfer.list) |
 | acfun | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/acfun.list) |
 | Activision | 21 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Activision.list) |
 | Activision Blizzard | 52 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Activision%20Blizzard.list) |
 | Adidas CN | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Adidas%20CN.list) |
 | Adyen | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Adyen.list) |
 | afdian | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/afdian.list) |
-| Affirm | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Affirm.list) |
+| Affirm | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Affirm.list) |
 | AFP | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/AFP.list) |
-| Afterpay | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Afterpay.list) |
+| Afterpay | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Afterpay.list) |
 | agora | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/agora.list) |
 | aiqicha | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/aiqicha.list) |
 | airchina | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/airchina.list) |
 | aisiku | 14 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/aisiku.list) |
 | aixcoder | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/aixcoder.list) |
+| AJ Bell | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/AJ%20Bell.list) |
 | akiko | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/akiko.list) |
 | Al Jazeera | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Al%20Jazeera.list) |
-| Alchemy | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Alchemy.list) |
-| Alibaba | 338 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Alibaba.list) |
+| Alchemy | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Alchemy.list) |
+| Alibaba | 337 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Alibaba.list) |
 | Alibaba Cloud | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Alibaba%20Cloud.list) |
 | aligames | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/aligames.list) |
 | Alipay | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Alipay.list) |
@@ -84,6 +86,7 @@
 | Alipay MO | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Alipay%20MO.list) |
 | Aliyun | 63 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Aliyun.list) |
 | aliyun-drive | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/aliyun-drive.list) |
+| Alma | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Alma.list) |
 | amap | 11 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/amap.list) |
 | Amazon Luna | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Amazon%20Luna.list) |
 | Amazon Music | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Amazon%20Music.list) |
@@ -93,7 +96,7 @@
 | anker | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/anker.list) |
 | Ankr | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ankr.list) |
 | Ant Afu | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ant%20Afu.list) |
-| Anthropic | 23 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Anthropic.list) |
+| Anthropic | 27 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Anthropic.list) |
 | ANZ AU | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ANZ%20AU.list) |
 | AP News | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/AP%20News.list) |
 | apifox | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/apifox.list) |
@@ -106,13 +109,15 @@
 | Apple Podcasts | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Apple%20Podcasts.list) |
 | Apple TV Plus | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Apple%20TV%20Plus.list) |
 | Appledaily | 32 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Appledaily.list) |
+| AppleUpdate | 5 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/AppleUpdate.list) |
 | applysquare | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/applysquare.list) |
-| Arbiscan | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Arbiscan.list) |
+| Arbiscan | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Arbiscan.list) |
 | Archiveofourown | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Archiveofourown.list) |
 | ArtStation | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ArtStation.list) |
 | Asahi Shimbun | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Asahi%20Shimbun.list) |
 | askdiandian | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/askdiandian.list) |
 | Asproex | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Asproex.list) |
+| Atlantic Money | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Atlantic%20Money.list) |
 | Attwatchtv | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Attwatchtv.list) |
 | Audible | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Audible.list) |
 | Augment Code | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Augment%20Code.list) |
@@ -120,6 +125,8 @@
 | AWS CN | 26 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/AWS%20CN.list) |
 | Axios | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Axios.list) |
 | b3log | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/b3log.list) |
+| Backpack Exchange | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Backpack%20Exchange.list) |
+| Backpack Wallet | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Backpack%20Wallet.list) |
 | Bahamut | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bahamut.list) |
 | Baichuan | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Baichuan.list) |
 | Baidu | 80 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Baidu.list) |
@@ -137,6 +144,7 @@
 | Barclays GB | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Barclays%20GB.list) |
 | Barrons | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Barrons.list) |
 | Base Network | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Base%20Network.list) |
+| Basescan | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Basescan.list) |
 | BattlEye | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BattlEye.list) |
 | BBC | 28 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BBC.list) |
 | beisen | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/beisen.list) |
@@ -146,17 +154,22 @@
 | Bethesda | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bethesda.list) |
 | Bilibili | 49 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bilibili.list) |
 | Bilibili Intl | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bilibili%20Intl.list) |
-| Binance | 45 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Binance.list) |
+| Billie | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Billie.list) |
+| Binance | 48 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Binance.list) |
+| Birdeye | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Birdeye.list) |
 | bitauto | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/bitauto.list) |
 | Bitcoin | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bitcoin.list) |
 | Bitfinex | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bitfinex.list) |
 | bitFlyer | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/bitFlyer.list) |
-| Bitget | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bitget.list) |
+| Bitget | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bitget.list) |
+| BitMart | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BitMart.list) |
 | Bitsquare | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bitsquare.list) |
 | Bitstamp | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bitstamp.list) |
+| Bitunix | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bitunix.list) |
 | bjyouth | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/bjyouth.list) |
 | Black Forest Labs | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Black%20Forest%20Labs.list) |
 | Blizzard | 25 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Blizzard.list) |
+| BloFin | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BloFin.list) |
 | Bloomberg | 61 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bloomberg.list) |
 | Blue Archive | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Blue%20Archive.list) |
 | bluepoch | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/bluepoch.list) |
@@ -171,10 +184,12 @@
 | bootcdn | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/bootcdn.list) |
 | Boxun | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Boxun.list) |
 | Braintree | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Braintree.list) |
-| Bunq NL | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bunq%20NL.list) |
+| BscScan | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BscScan.list) |
+| Bunq NL | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bunq%20NL.list) |
 | Bushiroad | 32 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bushiroad.list) |
+| Business Allow | 28 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Business%20Allow.list) |
 | Business Insider | 16 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Business%20Insider.list) |
-| Bybit | 20 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bybit.list) |
+| Bybit | 25 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bybit.list) |
 | ByteDance | 845 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ByteDance.list) |
 | ByteDance AI Intl | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ByteDance%20AI%20Intl.list) |
 | C-SPAN | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/C-SPAN.list) |
@@ -195,12 +210,14 @@
 | CD Projekt | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CD%20Projekt.list) |
 | Cerebras | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Cerebras.list) |
 | Chainlink | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Chainlink.list) |
+| Chainlist | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Chainlist.list) |
 | changyou | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/changyou.list) |
 | chaoxing | 35 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/chaoxing.list) |
 | Chatterfly | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Chatterfly.list) |
 | Checkout.com | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Checkout.com.list) |
 | cheetahmobile | 11 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/cheetahmobile.list) |
 | Chesscom | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Chesscom.list) |
+| Chime | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Chime.list) |
 | China Construction Bank | 14 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/China%20Construction%20Bank.list) |
 | China Education | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/China%20Education.list) |
 | China Government | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/China%20Government.list) |
@@ -214,6 +231,7 @@
 | chinatower | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/chinatower.list) |
 | chinaunicom | 20 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/chinaunicom.list) |
 | chinaz | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/chinaz.list) |
+| Chip | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Chip.list) |
 | CIBC CA | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CIBC%20CA.list) |
 | Citi HK | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Citi%20HK.list) |
 | Citibank CN | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Citibank%20CN.list) |
@@ -223,6 +241,7 @@
 | Civitai | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Civitai.list) |
 | ciweimao | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ciweimao.list) |
 | ClawHub Mirror | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ClawHub%20Mirror.list) |
+| Clearpay | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Clearpay.list) |
 | Cloudflare AI Gateway | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Cloudflare%20AI%20Gateway.list) |
 | Cloudflare CN | 18 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Cloudflare%20CN.list) |
 | Clubhouse | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Clubhouse.list) |
@@ -237,6 +256,7 @@
 | CodeRabbit | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CodeRabbit.list) |
 | coding | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/coding.list) |
 | Cohere | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Cohere.list) |
+| CoinEx | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CoinEx.list) |
 | CoinGecko | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CoinGecko.list) |
 | CoinMarketCap | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CoinMarketCap.list) |
 | Coinone | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Coinone.list) |
@@ -247,6 +267,7 @@
 | Compound | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Compound.list) |
 | coolapk | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/coolapk.list) |
 | Copymanga | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Copymanga.list) |
+| Cosmos Network | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Cosmos%20Network.list) |
 | cowlevel | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/cowlevel.list) |
 | cowtransfer | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/cowtransfer.list) |
 | Coze Intl | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Coze%20Intl.list) |
@@ -254,9 +275,13 @@
 | csdn | 16 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/csdn.list) |
 | Ctrip | 29 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ctrip.list) |
 | ctyun | 67 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ctyun.list) |
+| Currencies Direct | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Currencies%20Direct.list) |
+| CurrencyFair | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CurrencyFair.list) |
+| Current | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Current.list) |
 | Currenxie | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Currenxie.list) |
 | CurseForge | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CurseForge.list) |
 | Cursor | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Cursor.list) |
+| Curve Card | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Curve%20Card.list) |
 | Curve Finance | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Curve%20Finance.list) |
 | Cygames | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Cygames.list) |
 | Dailymail | 17 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Dailymail.list) |
@@ -274,6 +299,7 @@
 | DeepWiki | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/DeepWiki.list) |
 | Deezer | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Deezer.list) |
 | DeFiLlama | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/DeFiLlama.list) |
+| DEGIRO | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/DEGIRO.list) |
 | Dell CN | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Dell%20CN.list) |
 | deppon | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/deppon.list) |
 | Der Spiegel | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Der%20Spiegel.list) |
@@ -282,6 +308,7 @@
 | Deviantart | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Deviantart.list) |
 | Devin | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Devin.list) |
 | dewu | 44 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/dewu.list) |
+| DexScreener | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/DexScreener.list) |
 | DiDi | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/DiDi.list) |
 | Dify Intl | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Dify%20Intl.list) |
 | Diners Club | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Diners%20Club.list) |
@@ -325,9 +352,11 @@
 | Espn | 11 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Espn.list) |
 | espressif | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/espressif.list) |
 | Ethereum | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ethereum.list) |
+| eToro | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/eToro.list) |
 | Eurogamer | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Eurogamer.list) |
 | Euronews | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Euronews.list) |
 | everbright | 15 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/everbright.list) |
+| Exodus | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Exodus.list) |
 | Facebook | 394 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Facebook.list) |
 | Facebook Messenger | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Facebook%20Messenger.list) |
 | FACEIT | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/FACEIT.list) |
@@ -339,9 +368,12 @@
 | Feishu | 84 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Feishu.list) |
 | fengxing | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/fengxing.list) |
 | Ficbook | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ficbook.list) |
+| Fidelity UK | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Fidelity%20UK.list) |
+| Finance Shared Endpoints | 6 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Finance%20Shared%20Endpoints.list) |
 | Financial Times | 22 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Financial%20Times.list) |
 | Fireworks AI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Fireworks%20AI.list) |
 | Flipboard | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Flipboard.list) |
+| Floa | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Floa.list) |
 | flowus | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/flowus.list) |
 | focuschina | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/focuschina.list) |
 | Forbes | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Forbes.list) |
@@ -350,6 +382,7 @@
 | Fox | 245 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Fox.list) |
 | Fox News | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Fox%20News.list) |
 | fqnovel | 32 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/fqnovel.list) |
+| Freetrade | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Freetrade.list) |
 | Ftv | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ftv.list) |
 | Fusion Bank HK | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Fusion%20Bank%20HK.list) |
 | Gaijin | 13 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Gaijin.list) |
@@ -359,11 +392,12 @@
 | Gannett | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Gannett.list) |
 | Garena | 16 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Garena.list) |
 | Gate IO | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Gate%20IO.list) |
+| GeckoTerminal | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/GeckoTerminal.list) |
 | geetest | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/geetest.list) |
 | GeForce NOW | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/GeForce%20NOW.list) |
 | Gemini | 57 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Gemini.list) |
 | Gemini Exchange | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Gemini%20Exchange.list) |
-| getui | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/getui.list) |
+| getui | 3 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/getui.list) |
 | Gimy | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Gimy.list) |
 | gitee | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/gitee.list) |
 | GitHub Copilot | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/GitHub%20Copilot.list) |
@@ -379,7 +413,7 @@
 | gree | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/gree.list) |
 | Groq | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Groq.list) |
 | Ground News | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ground%20News.list) |
-| growingio | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/growingio.list) |
+| growingio | 4 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/growingio.list) |
 | GRYPHLINE | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/GRYPHLINE.list) |
 | Guo | 21 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Guo.list) |
 | guokr | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/guokr.list) |
@@ -391,6 +425,7 @@
 | Hang Seng HK | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Hang%20Seng%20HK.list) |
 | hanyi | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/hanyi.list) |
 | Happy Horse | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Happy%20Horse.list) |
+| Hargreaves Lansdown | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Hargreaves%20Lansdown.list) |
 | Harpercollins | 20 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Harpercollins.list) |
 | HashKey Exchange | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/HashKey%20Exchange.list) |
 | Helius | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Helius.list) |
@@ -438,8 +473,11 @@
 | Infura | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Infura.list) |
 | Initium Media | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Initium%20Media.list) |
 | Instagram | 72 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Instagram.list) |
+| Instarem | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Instarem.list) |
 | Intel CN | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Intel%20CN.list) |
+| Interactive Investor | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Interactive%20Investor.list) |
 | intsig | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/intsig.list) |
+| InvestEngine | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/InvestEngine.list) |
 | ipip | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ipip.list) |
 | iQIYI | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/iQIYI.list) |
 | iQIYI Intl | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/iQIYI%20Intl.list) |
@@ -447,6 +485,7 @@
 | Itch IO | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Itch%20IO.list) |
 | Itunes | 48 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Itunes.list) |
 | Iyf | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Iyf.list) |
+| J.P. Morgan Personal Investing | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/J.P.%20Morgan%20Personal%20Investing.list) |
 | Japan Times | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Japan%20Times.list) |
 | Jasper | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Jasper.list) |
 | JD | 243 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/JD.list) |
@@ -461,7 +500,7 @@
 | JPMorgan Chase US | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/JPMorgan%20Chase%20US.list) |
 | jtexpress | 22 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/jtexpress.list) |
 | juejin | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/juejin.list) |
-| Jupiter Crypto | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Jupiter%20Crypto.list) |
+| Jupiter Crypto | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Jupiter%20Crypto.list) |
 | jushuitan | 24 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/jushuitan.list) |
 | jutongbao | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/jutongbao.list) |
 | KakaoTalk | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/KakaoTalk.list) |
@@ -470,7 +509,7 @@
 | KB Bank KR | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/KB%20Bank%20KR.list) |
 | kechuang | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/kechuang.list) |
 | keep | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/keep.list) |
-| Keplr | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Keplr.list) |
+| Keplr | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Keplr.list) |
 | Keybase | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Keybase.list) |
 | Keystone | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Keystone.list) |
 | Kick | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Kick.list) |
@@ -482,18 +521,19 @@
 | Kinopoisk | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Kinopoisk.list) |
 | KKBOX | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/KKBOX.list) |
 | KKTV | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/KKTV.list) |
-| Klarna | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Klarna.list) |
+| Klarna | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Klarna.list) |
 | Kling AI | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Kling%20AI.list) |
 | Konami | 19 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Konami.list) |
 | koolearn | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/koolearn.list) |
 | Kotaku | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Kotaku.list) |
 | Kraken | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Kraken.list) |
+| Kriya | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Kriya.list) |
 | ku6 | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ku6.list) |
 | kuaidi100 | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/kuaidi100.list) |
 | kuaikan | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/kuaikan.list) |
 | Kuaishou | 31 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Kuaishou.list) |
 | kuaiyikeji | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/kuaiyikeji.list) |
-| KuCoin | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/KuCoin.list) |
+| KuCoin | 4 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/KuCoin.list) |
 | kugou | 16 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/kugou.list) |
 | Kuro Games | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Kuro%20Games.list) |
 | Kuro Games Intl | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Kuro%20Games%20Intl.list) |
@@ -505,10 +545,13 @@
 | lanzou | 28 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/lanzou.list) |
 | Lark Intl | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Lark%20Intl.list) |
 | Lastfm | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Lastfm.list) |
+| LBank | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/LBank.list) |
 | le | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/le.list) |
 | Le Monde | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Le%20Monde.list) |
-| Ledger | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ledger.list) |
+| Ledger | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ledger.list) |
+| LemFi | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/LemFi.list) |
 | Lemon Squeezy | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Lemon%20Squeezy.list) |
+| Lemonade | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Lemonade.list) |
 | lenovo | 61 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/lenovo.list) |
 | lianjia | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/lianjia.list) |
 | Liberty Times | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Liberty%20Times.list) |
@@ -516,6 +559,7 @@
 | Lido | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Lido.list) |
 | liepin | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/liepin.list) |
 | Lighter | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Lighter.list) |
+| Lightyear | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Lightyear.list) |
 | Likee | 35 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Likee.list) |
 | linakesi | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/linakesi.list) |
 | LINE | 20 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/LINE.list) |
@@ -530,6 +574,7 @@
 | Londonreal | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Londonreal.list) |
 | Lowiro | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Lowiro.list) |
 | Luma Labs | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Luma%20Labs.list) |
+| Lunar Bank | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Lunar%20Bank.list) |
 | mafengwo | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/mafengwo.list) |
 | Mainichi Shimbun | 10 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Mainichi%20Shimbun.list) |
 | Manhuagui | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Manhuagui.list) |
@@ -556,7 +601,7 @@
 | Meituan | 19 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Meituan.list) |
 | meizu | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/meizu.list) |
 | Mempool Space | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Mempool%20Space.list) |
-| Meta AI | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Meta%20AI.list) |
+| Meta AI | 15 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Meta%20AI.list) |
 | Metacritic | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Metacritic.list) |
 | MetaLaw | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/MetaLaw.list) |
 | MetaMask | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/MetaMask.list) |
@@ -565,7 +610,7 @@
 | miaomiaozhe | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/miaomiaozhe.list) |
 | Miaoyan AI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Miaoyan%20AI.list) |
 | Microsoft CN | 101 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Microsoft%20CN.list) |
-| Microsoft Copilot | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Microsoft%20Copilot.list) |
+| Microsoft Copilot | 7 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Microsoft%20Copilot.list) |
 | midea | 13 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/midea.list) |
 | Midjourney | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Midjourney.list) |
 | miHoYo | 15 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/miHoYo.list) |
@@ -580,7 +625,12 @@
 | mogujie | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/mogujie.list) |
 | Mojang | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Mojang.list) |
 | moji | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/moji.list) |
-| Monzo GB | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Monzo%20GB.list) |
+| Mondu | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Mondu.list) |
+| Monese | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Monese.list) |
+| Moneybox | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Moneybox.list) |
+| Moneyfarm | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Moneyfarm.list) |
+| MoneyGram | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/MoneyGram.list) |
+| Monzo GB | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Monzo%20GB.list) |
 | moonvy | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/moonvy.list) |
 | Mox Bank HK | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Mox%20Bank%20HK.list) |
 | MUBI | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/MUBI.list) |
@@ -590,6 +640,7 @@
 | myTV SUPER | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/myTV%20SUPER.list) |
 | N26 DE | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/N26%20DE.list) |
 | NAB AU | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/NAB%20AU.list) |
+| Nala | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Nala.list) |
 | Nansen | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Nansen.list) |
 | narwal | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/narwal.list) |
 | Nationalgeographic | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Nationalgeographic.list) |
@@ -619,10 +670,11 @@
 | Now | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Now.list) |
 | nowcoder | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/nowcoder.list) |
 | NPR | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/NPR.list) |
+| Nutmeg | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Nutmeg.list) |
 | Nypost | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Nypost.list) |
 | Oan | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Oan.list) |
 | OCBC SG | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/OCBC%20SG.list) |
-| OFX | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/OFX.list) |
+| OFX | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/OFX.list) |
 | OK | 19 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/OK.list) |
 | okjike | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/okjike.list) |
 | Okko | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Okko.list) |
@@ -647,16 +699,20 @@
 | Pandora | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Pandora.list) |
 | Paramount Plus | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Paramount%20Plus.list) |
 | Patreon | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Patreon.list) |
+| PayItMonthly | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/PayItMonthly.list) |
 | Payoneer | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Payoneer.list) |
 | PayPal | 232 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/PayPal.list) |
 | PayPal CN | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/PayPal%20CN.list) |
+| PayPo | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/PayPo.list) |
+| Paysend | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Paysend.list) |
 | Pbs | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Pbs.list) |
 | PC Gamer | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/PC%20Gamer.list) |
 | Peacock | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Peacock.list) |
 | Perplexity | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Perplexity.list) |
 | petrochina | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/petrochina.list) |
 | pgyer | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/pgyer.list) |
-| Phantom | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Phantom.list) |
+| Phantom | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Phantom.list) |
+| Phemex | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Phemex.list) |
 | phoenix | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/phoenix.list) |
 | Pika | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Pika.list) |
 | Pinduoduo | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Pinduoduo.list) |
@@ -667,11 +723,14 @@
 | Pinterest | 52 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Pinterest.list) |
 | Pixiv | 10 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Pixiv.list) |
 | PlayStation | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/PlayStation.list) |
+| Plum | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Plum.list) |
 | Pluto TV | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Pluto%20TV.list) |
 | Pocket Casts | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Pocket%20Casts.list) |
 | Poe | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Poe.list) |
 | Politico | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Politico.list) |
+| PollenPay | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/PollenPay.list) |
 | Polygon Games | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Polygon%20Games.list) |
+| PolygonScan | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/PolygonScan.list) |
 | Polymarket | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Polymarket.list) |
 | polyv | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/polyv.list) |
 | pptv | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/pptv.list) |
@@ -680,6 +739,7 @@
 | Project Moon | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Project%20Moon.list) |
 | Project Sekai | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Project%20Sekai.list) |
 | PUBG | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/PUBG.list) |
+| Public.com | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Public.com.list) |
 | qcc | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/qcc.list) |
 | qianxin | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/qianxin.list) |
 | qihoo360 | 106 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/qihoo360.list) |
@@ -690,34 +750,36 @@
 | qixin | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/qixin.list) |
 | Qobuz | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Qobuz.list) |
 | Qoder | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Qoder.list) |
-| QQ | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/QQ.list) |
+| QQ | 12 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/QQ.list) |
 | Quark CueMe | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Quark%20CueMe.list) |
-| QuickNode | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/QuickNode.list) |
+| QuickNode | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/QuickNode.list) |
 | Quora | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Quora.list) |
 | qweather | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/qweather.list) |
 | Qwen | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Qwen.list) |
 | Qwen Intl | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Qwen%20Intl.list) |
-| Rabby | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Rabby.list) |
+| Rabby | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Rabby.list) |
 | Radiko | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Radiko.list) |
 | Radio Free Asia | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Radio%20Free%20Asia.list) |
-| Rainbow | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Rainbow.list) |
+| Rainbow | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Rainbow.list) |
 | Rakuten Bank JP | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Rakuten%20Bank%20JP.list) |
-| Raydium | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Raydium.list) |
+| Raydium | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Raydium.list) |
 | RBC CA | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/RBC%20CA.list) |
 | Reagroup | 32 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Reagroup.list) |
 | Realclear | 17 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Realclear.list) |
 | Reddit | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Reddit.list) |
 | Rednote Intl | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Rednote%20Intl.list) |
 | RedotPay | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/RedotPay.list) |
-| Remitly | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Remitly.list) |
+| Remitly | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Remitly.list) |
 | renren | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/renren.list) |
 | Replicate | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Replicate.list) |
 | Replit | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Replit.list) |
 | Reuters | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Reuters.list) |
 | RFE RL | 30 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/RFE%20RL.list) |
 | RFI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/RFI.list) |
+| Ria Money Transfer | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ria%20Money%20Transfer.list) |
 | Riot CN | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Riot%20CN.list) |
 | Riot Games | 52 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Riot%20Games.list) |
+| Robinhood | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Robinhood.list) |
 | Roblox | 51 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Roblox.list) |
 | Rockstar Games | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Rockstar%20Games.list) |
 | Roku | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Roku.list) |
@@ -730,7 +792,7 @@
 | Runway | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Runway.list) |
 | Rutube | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Rutube.list) |
 | RWKV | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/RWKV.list) |
-| Safe Wallet | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Safe%20Wallet.list) |
+| Safe Wallet | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Safe%20Wallet.list) |
 | Safepal | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Safepal.list) |
 | SafeSkill | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SafeSkill.list) |
 | sakurafrp | 58 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/sakurafrp.list) |
@@ -738,20 +800,26 @@
 | Samsung CN | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Samsung%20CN.list) |
 | Sankei | 30 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Sankei.list) |
 | Santander | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Santander.list) |
+| Saxo Bank | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Saxo%20Bank.list) |
 | Sberbank RU | 15 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Sberbank%20RU.list) |
+| Scalable Capital | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Scalable%20Capital.list) |
+| Scalapay | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Scalapay.list) |
 | Scale AI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Scale%20AI.list) |
 | schoopia | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/schoopia.list) |
 | SCMP | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SCMP.list) |
 | seasun | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/seasun.list) |
 | Sega | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Sega.list) |
 | segmentfault | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/segmentfault.list) |
+| Sendwave | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Sendwave.list) |
 | SenseAvatar | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SenseAvatar.list) |
 | SenseCore | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SenseCore.list) |
 | SenseFoundry | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SenseFoundry.list) |
 | SenseNova | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SenseNova.list) |
 | SenseTime | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SenseTime.list) |
+| SeQura | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SeQura.list) |
 | Session Messenger | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Session%20Messenger.list) |
 | Setn | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Setn.list) |
+| Sezzle | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Sezzle.list) |
 | SF Express | 15 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SF%20Express.list) |
 | shanbay | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/shanbay.list) |
 | Shinhan Bank KR | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Shinhan%20Bank%20KR.list) |
@@ -774,20 +842,24 @@
 | Snapchat | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Snapchat.list) |
 | SNK | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SNK.list) |
 | snodehome | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/snodehome.list) |
+| SoFi US | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SoFi%20US.list) |
 | sogou | 32 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/sogou.list) |
 | sohu | 18 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/sohu.list) |
-| Solscan | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Solscan.list) |
+| Solflare | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Solflare.list) |
+| Solscan | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Solscan.list) |
 | Sonemic | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Sonemic.list) |
 | Sony Bank JP | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Sony%20Bank%20JP.list) |
 | Sonypictures | 14 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Sonypictures.list) |
 | SoundCloud | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SoundCloud.list) |
 | Soundofhope | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Soundofhope.list) |
+| Splitit | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Splitit.list) |
 | Spotify | 24 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Spotify.list) |
 | Square | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Square.list) |
 | Square Enix | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Square%20Enix.list) |
 | Stability AI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Stability%20AI.list) |
 | Stack Exchange | 25 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Stack%20Exchange.list) |
 | stage1st | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/stage1st.list) |
+| Stake | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Stake.list) |
 | Starbucks CN | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Starbucks%20CN.list) |
 | Starling Bank GB | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Starling%20Bank%20GB.list) |
 | Starplus | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Starplus.list) |
@@ -801,30 +873,36 @@
 | sto-express | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/sto-express.list) |
 | Straits Times | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Straits%20Times.list) |
 | Straitsx | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Straitsx.list) |
-| Stripe | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Stripe.list) |
+| Stripe | 170 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Stripe.list) |
 | Subscene | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Subscene.list) |
 | Substack | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Substack.list) |
 | suishouji | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/suishouji.list) |
 | sumkoo | 10 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/sumkoo.list) |
+| Sunbit | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Sunbit.list) |
 | suning | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/suning.list) |
 | Suno | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Suno.list) |
 | Supercell | 23 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Supercell.list) |
+| Swissquote | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Swissquote.list) |
 | sxl | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/sxl.list) |
+| Tabby | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tabby.list) |
 | taihe | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/taihe.list) |
 | taikang | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/taikang.list) |
 | Take-Two 2K | 17 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Take-Two%202K.list) |
+| Tamara | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tamara.list) |
+| Tangem | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tangem.list) |
 | Taobao | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Taobao.list) |
 | taomee | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/taomee.list) |
 | TapNow AI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TapNow%20AI.list) |
 | TapTap | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TapTap.list) |
 | TapTap Intl | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TapTap%20Intl.list) |
+| TapTap Send | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TapTap%20Send.list) |
 | Tbank Ru RU | 110 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tbank%20Ru%20RU.list) |
 | tcl | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/tcl.list) |
 | teambition | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/teambition.list) |
 | TeamSpeak | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TeamSpeak.list) |
-| Telegram | 19 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Telegram.list) |
-| Tencent | 556 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tencent.list) |
-| Tencent Cloud | 290 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tencent%20Cloud.list) |
+| Telegram | 33 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Telegram.list) |
+| Tencent | 557 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tencent.list) |
+| Tencent Cloud | 289 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tencent%20Cloud.list) |
 | Tencent Games | 84 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tencent%20Games.list) |
 | Tencent Games Intl | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tencent%20Games%20Intl.list) |
 | Tencent Hunyuan | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tencent%20Hunyuan.list) |
@@ -832,7 +910,7 @@
 | Tencent SkillHub | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tencent%20SkillHub.list) |
 | Tencent Yuanbao | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tencent%20Yuanbao.list) |
 | Tencent Yuanqi | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tencent%20Yuanqi.list) |
-| tendcloud | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/tendcloud.list) |
+| tendcloud | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/tendcloud.list) |
 | Tesla CN | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tesla%20CN.list) |
 | tgbus | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/tgbus.list) |
 | The Atlantic | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/The%20Atlantic.list) |
@@ -845,10 +923,12 @@
 | Thomsonreuters | 32 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Thomsonreuters.list) |
 | Threads | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Threads.list) |
 | Threema | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Threema.list) |
+| Thunes | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Thunes.list) |
 | tiancity | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/tiancity.list) |
 | Tiangong AI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tiangong%20AI.list) |
 | tianyancha | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/tianyancha.list) |
 | Tidal | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tidal.list) |
+| Tide | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tide.list) |
 | TikTok | 39 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TikTok.list) |
 | Time | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Time.list) |
 | Tmall | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tmall.list) |
@@ -859,10 +939,20 @@
 | TON Network | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TON%20Network.list) |
 | tongcheng | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/tongcheng.list) |
 | tongfang | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/tongfang.list) |
+| Tonhub | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tonhub.list) |
+| Tonkeeper | 2 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tonkeeper.list) |
+| TorFX | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TorFX.list) |
 | Toss Bank KR | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Toss%20Bank%20KR.list) |
+| Trade Republic | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Trade%20Republic.list) |
+| Trading 212 | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Trading%20212.list) |
 | Trae | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Trae.list) |
 | Trae Intl | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Trae%20Intl.list) |
+| TransferGo | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TransferGo.list) |
+| TransferMate | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TransferMate.list) |
 | Trezor | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Trezor.list) |
+| TronGrid | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TronGrid.list) |
+| TronLink | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TronLink.list) |
+| TronScan | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TronScan.list) |
 | Truist US | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Truist%20US.list) |
 | Trust Bank SG | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Trust%20Bank%20SG.list) |
 | Trust Wallet | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Trust%20Wallet.list) |
@@ -872,6 +962,7 @@
 | Tvb | 13 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tvb.list) |
 | Tvdb | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tvdb.list) |
 | TVer | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TVer.list) |
+| Twisto | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Twisto.list) |
 | Twitch | 35 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Twitch.list) |
 | U-NEXT | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/U-NEXT.list) |
 | U.S. Bank US | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/U.S.%20Bank%20US.list) |
@@ -881,7 +972,7 @@
 | uc | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/uc.list) |
 | ucloud | 54 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ucloud.list) |
 | Udio | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Udio.list) |
-| umeng | 10 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/umeng.list) |
+| umeng | 9 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/umeng.list) |
 | UnionPay | 14 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/UnionPay.list) |
 | Uniswap | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Uniswap.list) |
 | United Daily News | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/United%20Daily%20News.list) |
@@ -892,6 +983,7 @@
 | USA Today | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/USA%20Today.list) |
 | vancl | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/vancl.list) |
 | vaptcha | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/vaptcha.list) |
+| Varo Bank | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Varo%20Bank.list) |
 | Venmo | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Venmo.list) |
 | Verifone | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Verifone.list) |
 | vgtime | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/vgtime.list) |
@@ -901,6 +993,7 @@
 | Visa CN | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Visa%20CN.list) |
 | Visualarts | 14 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Visualarts.list) |
 | Viu ViuTV | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Viu%20ViuTV.list) |
+| Vivid Money | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Vivid%20Money.list) |
 | Vivo | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Vivo.list) |
 | VK | 37 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/VK.list) |
 | VOA | 48 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/VOA.list) |
@@ -921,15 +1014,18 @@
 | wasu | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/wasu.list) |
 | Watchout | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Watchout.list) |
 | WB Games | 6 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/WB%20Games.list) |
+| Wealthify | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Wealthify.list) |
 | weathercn | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/weathercn.list) |
 | Webnovel | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Webnovel.list) |
+| Webull | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Webull.list) |
 | Weibo | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Weibo.list) |
 | Weibo Intl | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Weibo%20Intl.list) |
 | weiphone | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/weiphone.list) |
-| Weixin | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Weixin.list) |
+| Weixin | 3 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Weixin.list) |
 | WeLab Bank HK | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/WeLab%20Bank%20HK.list) |
 | Wells Fargo US | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Wells%20Fargo%20US.list) |
 | wenshushu | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/wenshushu.list) |
+| Western Union | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Western%20Union.list) |
 | Westpac AU | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Westpac%20AU.list) |
 | WeTV | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/WeTV.list) |
 | WhatsApp | 11 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/WhatsApp.list) |
@@ -942,14 +1038,15 @@
 | wolai | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/wolai.list) |
 | WorkBuddy | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/WorkBuddy.list) |
 | Worldpay | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Worldpay.list) |
-| WorldRemit | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/WorldRemit.list) |
+| WorldRemit | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/WorldRemit.list) |
 | WPS | 13 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/WPS.list) |
 | Wwe | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Wwe.list) |
 | Wynd | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Wynd.list) |
-| X Twitter | 23 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/X%20Twitter.list) |
-| xAI | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/xAI.list) |
+| X Twitter | 24 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/X%20Twitter.list) |
+| xAI | 7 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/xAI.list) |
 | Xbox | 41 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Xbox.list) |
 | xd | 11 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/xd.list) |
+| XE | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/XE.list) |
 | xedge | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/xedge.list) |
 | xiaoheihe | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/xiaoheihe.list) |
 | Xiaohongshu | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Xiaohongshu.list) |
@@ -958,6 +1055,7 @@
 | Xiezuocat | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Xiezuocat.list) |
 | ximalaya | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ximalaya.list) |
 | Xoom | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Xoom.list) |
+| XTB | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/XTB.list) |
 | xueersi | 15 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/xueersi.list) |
 | xueqiu | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/xueqiu.list) |
 | xunlei | 11 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/xunlei.list) |
@@ -968,6 +1066,7 @@
 | YNOproject | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/YNOproject.list) |
 | yokaverse | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/yokaverse.list) |
 | Yomiuri Shimbun | 13 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Yomiuri%20Shimbun.list) |
+| Yonder | 4 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Yonder.list) |
 | Yostar Intl | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Yostar%20Intl.list) |
 | Youku | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Youku.list) |
 | Youku Intl | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Youku%20Intl.list) |
@@ -990,15 +1089,18 @@
 | zdns | 12 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/zdns.list) |
 | Zee | 22 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zee.list) |
 | Zeetv | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zeetv.list) |
+| Zerion | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zerion.list) |
 | zhangtao | 8 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/zhangtao.list) |
 | Zhihe AI | 1 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zhihe%20AI.list) |
 | Zhihu | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zhihu.list) |
 | Zhipu | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zhipu.list) |
 | zhubajie | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/zhubajie.list) |
+| Zilch | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zilch.list) |
+| Zip | 1 | 2026/12/13 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zip.list) |
 | ziroom | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ziroom.list) |
 | zte | 7 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/zte.list) |
 | zto-express | 13 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/zto-express.list) |
 | zuoyebang | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/zuoyebang.list) |
 | Zynga | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zynga.list) |
 
-[致谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)
+[特别鸣谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)

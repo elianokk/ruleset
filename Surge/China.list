@@ -2997,6 +2997,7 @@ DOMAIN-SUFFIX,ad-98monitor.com
 DOMAIN-SUFFIX,ad-diamond.cn
 DOMAIN-SUFFIX,ad-diamond.com
 DOMAIN-SUFFIX,ad-scope.com.cn
+DOMAIN-SUFFIX,ad.weixin.qq.com
 DOMAIN-SUFFIX,ad64.cn
 DOMAIN-SUFFIX,ad720.com
 DOMAIN-SUFFIX,ad9377.com
@@ -7571,7 +7572,6 @@ DOMAIN-SUFFIX,cdnsvc.com
 DOMAIN-SUFFIX,cdntip.com
 DOMAIN-SUFFIX,cdntipbak.com
 DOMAIN-SUFFIX,cdntips.com
-DOMAIN-SUFFIX,cdntips.net
 DOMAIN-SUFFIX,cdnv1.cn
 DOMAIN-SUFFIX,cdnv1.net
 DOMAIN-SUFFIX,cdnv2.cn
@@ -9479,7 +9479,6 @@ DOMAIN-SUFFIX,cnza71v5.com
 DOMAIN-SUFFIX,cnzsqh.com
 DOMAIN-SUFFIX,cnzsqh.hk
 DOMAIN-SUFFIX,cnzxsoft.com
-DOMAIN-SUFFIX,cnzz.com
 DOMAIN-SUFFIX,cnzz.net
 DOMAIN-SUFFIX,co-linker.com
 DOMAIN-SUFFIX,co-luckey.com
@@ -9746,7 +9745,6 @@ DOMAIN-SUFFIX,cozetest2.cn
 DOMAIN-SUFFIX,cozetest3.cn
 DOMAIN-SUFFIX,cpa.org.cn
 DOMAIN-SUFFIX,cpapd.org.cn
-DOMAIN-SUFFIX,cpatrk.net
 DOMAIN-SUFFIX,cpatutor.cn
 DOMAIN-SUFFIX,cpay-service.cn
 DOMAIN-SUFFIX,cpay-service.com
@@ -12471,6 +12469,7 @@ DOMAIN-SUFFIX,e-yao.com.cn
 DOMAIN-SUFFIX,e-yoo.cn
 DOMAIN-SUFFIX,e-yoo.com
 DOMAIN-SUFFIX,e-youngo.com
+DOMAIN-SUFFIX,e.qq.com
 DOMAIN-SUFFIX,e06fy.cn
 DOMAIN-SUFFIX,e0n.cn
 DOMAIN-SUFFIX,e114.so
@@ -15369,6 +15368,7 @@ DOMAIN-SUFFIX,gdsdays.com
 DOMAIN-SUFFIX,gdsmarthome.org.cn
 DOMAIN-SUFFIX,gdsnm.net
 DOMAIN-SUFFIX,gdszsrcw.com
+DOMAIN-SUFFIX,gdt.qq.com
 DOMAIN-SUFFIX,gdtadx.com
 DOMAIN-SUFFIX,gdte.org.cn
 DOMAIN-SUFFIX,gdtengnan.com
@@ -15461,7 +15461,6 @@ DOMAIN-SUFFIX,genwoxue365.com
 DOMAIN-SUFFIX,geometryauto.com
 DOMAIN-SUFFIX,geossl.cn
 DOMAIN-SUFFIX,geostudio.cc
-DOMAIN-SUFFIX,gepush.com
 DOMAIN-SUFFIX,geqtpeivc.com
 DOMAIN-SUFFIX,geqxiu.cn
 DOMAIN-SUFFIX,gerouji.com
@@ -15481,8 +15480,6 @@ DOMAIN-SUFFIX,getlight.cn
 DOMAIN-SUFFIX,getsays.cn
 DOMAIN-SUFFIX,getsays.com
 DOMAIN-SUFFIX,getui.cn
-DOMAIN-SUFFIX,getui.com
-DOMAIN-SUFFIX,getui.net
 DOMAIN-SUFFIX,gevcay.cn
 DOMAIN-SUFFIX,gewara.cn
 DOMAIN-SUFFIX,gewara.com
@@ -15583,7 +15580,6 @@ DOMAIN-SUFFIX,gigaget.com
 DOMAIN-SUFFIX,gigpayroll.com
 DOMAIN-SUFFIX,gijsq.com
 DOMAIN-SUFFIX,gio.ren
-DOMAIN-SUFFIX,giocdn.com
 DOMAIN-SUFFIX,gionee-watch.cn
 DOMAIN-SUFFIX,giosoer.cn
 DOMAIN-SUFFIX,gip100.cn
@@ -16076,7 +16072,6 @@ DOMAIN-SUFFIX,grouppic.cn
 DOMAIN-SUFFIX,groupyun.com
 DOMAIN-SUFFIX,growin.cn
 DOMAIN-SUFFIX,growingio.cn
-DOMAIN-SUFFIX,growingio.com
 DOMAIN-SUFFIX,growlaxy.com
 DOMAIN-SUFFIX,growpalapp.com
 DOMAIN-SUFFIX,growphys.com
@@ -19569,7 +19564,6 @@ DOMAIN-SUFFIX,igetget.cn
 DOMAIN-SUFFIX,igetget.com
 DOMAIN-SUFFIX,igetui.com
 DOMAIN-SUFFIX,igetup.cn
-DOMAIN-SUFFIX,igexin.com
 DOMAIN-SUFFIX,igkzuwbdo.com
 DOMAIN-SUFFIX,ign.com.cn
 DOMAIN-SUFFIX,igo5q36ivt234.com
@@ -20197,7 +20191,6 @@ DOMAIN-SUFFIX,ipfuyang.cn
 DOMAIN-SUFFIX,iphone-8.com.cn
 DOMAIN-SUFFIX,iphoneche.cn
 DOMAIN-SUFFIX,iphoto.ly
-DOMAIN-SUFFIX,ipinyou.com
 DOMAIN-SUFFIX,ipinyou.com.cn
 DOMAIN-SUFFIX,ipip.net
 DOMAIN-SUFFIX,ipivi.org
@@ -22463,7 +22456,6 @@ DOMAIN-SUFFIX,kehuku.cn
 DOMAIN-SUFFIX,kehuzhichi.com
 DOMAIN-SUFFIX,kehuzhichi.net
 DOMAIN-SUFFIX,kei1v6.cn
-DOMAIN-SUFFIX,kejet.net
 DOMAIN-SUFFIX,kejinshou.com
 DOMAIN-SUFFIX,kejinxia.com
 DOMAIN-SUFFIX,kejixia.cn
@@ -25939,7 +25931,6 @@ DOMAIN-SUFFIX,miaoxiaocheng.com
 DOMAIN-SUFFIX,miaoya.cn
 DOMAIN-SUFFIX,miaoyanai.com
 DOMAIN-SUFFIX,miaoyun.link
-DOMAIN-SUFFIX,miaozhen.com
 DOMAIN-SUFFIX,miaozilla.com
 DOMAIN-SUFFIX,miaoziyu.com
 DOMAIN-SUFFIX,miboi.com
@@ -27608,7 +27599,6 @@ DOMAIN-SUFFIX,netstatic.net
 DOMAIN-SUFFIX,netuwang.cn
 DOMAIN-SUFFIX,network5.cn
 DOMAIN-SUFFIX,networkbench.cn
-DOMAIN-SUFFIX,networkbench.com
 DOMAIN-SUFFIX,networkcard123.com
 DOMAIN-SUFFIX,networksim123.com
 DOMAIN-SUFFIX,netyu.com.cn
@@ -31042,7 +31032,6 @@ DOMAIN-SUFFIX,qtlgslb.cn
 DOMAIN-SUFFIX,qtlgslbcn.com
 DOMAIN-SUFFIX,qtlgslbcn.info
 DOMAIN-SUFFIX,qtlgslbcn.net
-DOMAIN-SUFFIX,qtmojo.com
 DOMAIN-SUFFIX,qtmsn.com
 DOMAIN-SUFFIX,qtngm.com
 DOMAIN-SUFFIX,qtonghua.com
@@ -36021,9 +36010,7 @@ DOMAIN-SUFFIX,talk-guru.com
 DOMAIN-SUFFIX,talk.ai
 DOMAIN-SUFFIX,talkershow.com
 DOMAIN-SUFFIX,talkingdata.cn
-DOMAIN-SUFFIX,talkingdata.com
 DOMAIN-SUFFIX,talkingdata.com.cn
-DOMAIN-SUFFIX,talkingdata.net
 DOMAIN-SUFFIX,talkinggame.com
 DOMAIN-SUFFIX,talkinggenie.com
 DOMAIN-SUFFIX,talkingnews.net
@@ -37068,7 +37055,6 @@ DOMAIN-SUFFIX,tendbcluster.net
 DOMAIN-SUFFIX,tendcloud.cn
 DOMAIN-SUFFIX,tendcloud.com
 DOMAIN-SUFFIX,tenddata.cn
-DOMAIN-SUFFIX,tenddata.com
 DOMAIN-SUFFIX,tenddata.com.cn
 DOMAIN-SUFFIX,tenddata.net
 DOMAIN-SUFFIX,tendis.cn
@@ -37170,7 +37156,6 @@ DOMAIN-SUFFIX,tfcaijing.com
 DOMAIN-SUFFIX,tfent.cn
 DOMAIN-SUFFIX,tfentfamily.cn
 DOMAIN-SUFFIX,tfgvb.com
-DOMAIN-SUFFIX,tfogc.com
 DOMAIN-SUFFIX,tfogc.net
 DOMAIN-SUFFIX,tfol.net
 DOMAIN-SUFFIX,tfryb.cn
@@ -38476,7 +38461,6 @@ DOMAIN-SUFFIX,tuhu.org
 DOMAIN-SUFFIX,tuhu.vip
 DOMAIN-SUFFIX,tuhuyun.cn
 DOMAIN-SUFFIX,tuia-pre.cn
-DOMAIN-SUFFIX,tuia.cn
 DOMAIN-SUFFIX,tuiaaaa.cn
 DOMAIN-SUFFIX,tuiaaaa.com
 DOMAIN-SUFFIX,tuiaaab.cn
@@ -45105,7 +45089,6 @@ DOMAIN-SUFFIX,yiqianbao.com
 DOMAIN-SUFFIX,yiqiapp.cn
 DOMAIN-SUFFIX,yiqibuduoduo.com
 DOMAIN-SUFFIX,yiqichuxing.net
-DOMAIN-SUFFIX,yiqifa.com
 DOMAIN-SUFFIX,yiqifa.org
 DOMAIN-SUFFIX,yiqifu.com
 DOMAIN-SUFFIX,yiqihuihui.com

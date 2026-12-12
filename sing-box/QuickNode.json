@@ -2,9 +2,8 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "quicknode.com",
-        "www.quicknode.com"
+      "domain_suffix": [
+        "quicknode.com"
       ]
     }
   ]

@@ -1,5 +1,12 @@
+host,ar-genai.graph.meta.com,proxy
+host,genai-hatch-realtime.facebook.com,proxy
+host,hatch.ecto1.ai,proxy
+host,imagine.meta.com,proxy
+host,meta-ai-realtime.facebook.com,proxy
+host,node.hatch.one,proxy
 host-suffix,ai.meta.com,proxy
 host-suffix,aidemos.meta.com,proxy
+host-suffix,customer.prod.willow606.com,proxy
 host-suffix,llama.com,proxy
 host-suffix,meta.ai,proxy
 host-suffix,metaaiusercontent.com,proxy

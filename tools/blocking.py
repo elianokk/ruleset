@@ -1,5 +1,7 @@
 from __future__ import annotations
+import hashlib
 import json
+import re
 from collections import Counter
 from build import STATE, compact, write_if_changed
 from pcdn import Rules, load, prepare, render
@@ -10,7 +12,47 @@ ATTRIBUTES = {'Ads': 'ads', 'Telemetry': 'telemetry'}
 TYPE_MAP = {'full': 'DOMAIN', 'domain': 'DOMAIN-SUFFIX', 'keyword': 'DOMAIN-KEYWORD', 'regexp': 'DOMAIN-REGEX'}
 
 
-def prepare_all(rows):
+
+def parse_ads_extra(text: str, *, source_name: str = 'ads-extra.txt'):
+    """Parse the caller-maintained supplemental Ads list with strict action checks."""
+    from build import BuildError, RULE_DOMAIN_RE
+
+    allowed = {'DOMAIN', 'DOMAIN-SUFFIX', 'DOMAIN-KEYWORD', 'DOMAIN-WILDCARD', 'DOMAIN-REGEX'}
+    normalized = set()
+    input_lines = 0
+    for number, raw in enumerate(text.splitlines(), 1):
+        line = raw.strip()
+        if not line or line.startswith(('#', ';')):
+            continue
+        parts = [part.strip() for part in line.split(',')]
+        kind = parts[0].upper()
+        if kind not in allowed or len(parts) not in (2, 3) or not parts[1]:
+            raise BuildError(f'{source_name}:{number}: unsupported supplemental Ads rule')
+        if len(parts) == 3 and parts[2].upper() != 'REJECT':
+            raise BuildError(f'{source_name}:{number}: Ads action must be REJECT')
+        value = parts[1].lower().rstrip('.')
+        if kind in {'DOMAIN', 'DOMAIN-SUFFIX'} and not RULE_DOMAIN_RE.fullmatch(value):
+            raise BuildError(f'{source_name}:{number}: invalid domain {value!r}')
+        if kind == 'DOMAIN-KEYWORD' and any(char in value for char in ',\r\n'):
+            raise BuildError(f'{source_name}:{number}: invalid keyword')
+        if kind == 'DOMAIN-REGEX':
+            try:
+                re.compile(value)
+            except re.error as exc:
+                raise BuildError(f'{source_name}:{number}: invalid regex: {exc}') from exc
+        if kind == 'DOMAIN-WILDCARD' and not re.fullmatch(r'[a-z0-9*?._-]+', value):
+            raise BuildError(f'{source_name}:{number}: invalid wildcard')
+        normalized.add((kind, value))
+        input_lines += 1
+    if input_lines and not normalized:
+        raise BuildError(f'{source_name}: no valid rules')
+    rules = Rules('\n'.join(f'{kind},{value}' for kind, value in sorted(normalized))) if normalized else None
+    metadata = {'source': source_name, 'input_lines': input_lines, 'unique_rules': len(normalized),
+                'sha256': hashlib.sha256(text.encode('utf-8')).hexdigest(),
+                'rules': [{'kind': kind, 'value': value} for kind, value in sorted(normalized)]}
+    return rules, metadata
+
+def prepare_all(rows, *, business_domains=None):
     source = Source(STATE / 'cache' / 'v2fly' / 'data')
     if source.errors:
         raise ValueError('Cannot extract blocking attributes from a source with parse errors')
@@ -22,6 +64,16 @@ def prepare_all(rows):
         metadata[name] = {'attribute': '@' + attribute, 'raw_records': len(records),
                           'raw_types': dict(Counter(r.kind for r in records)),
                           'records': [{'source': r.source, 'line': r.line, 'kind': r.kind, 'value': r.value} for r in records]}
+    extra_path = STATE / 'registry' / 'ads-extra.txt'
+    if extra_path.is_file():
+        extra, extra_metadata = parse_ads_extra(extra_path.read_text('utf-8-sig'), source_name='registry/ads-extra.txt')
+        if extra is not None:
+            merged_text = [f'{kind},{value}' for kind, values in groups['Ads'].values.items() for value in values]
+            merged_text.extend(f'{kind},{value}' for kind, values in extra.values.items() for value in values)
+            groups['Ads'] = Rules('\n'.join(merged_text))
+        metadata['Ads']['supplemental'] = extra_metadata
+    from business_allow import exclude_from_blocking
+    exemptions = {name: exclude_from_blocking(groups[name], business_domains or set()) for name in ATTRIBUTES}
     reports = {}
     prior = []
     for name in NAMES:
@@ -42,6 +94,7 @@ def prepare_all(rows):
             write_if_changed(STATE / (name + '.txt'), clean.encode())
         report = prepare(rows, rules, name=name, protected=prior)
         report['removed_by_higher_priority'] = removed
+        report['business_exemptions'] = exemptions.get(name, [])
         report['source_attribute'] = '@' + ATTRIBUTES[name] if name in ATTRIBUTES else None
         if name in metadata:
             report['upstream_raw_records'] = metadata[name]['raw_records']

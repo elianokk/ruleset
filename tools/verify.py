@@ -13,9 +13,11 @@ def main():
     expected={r['name']:r for r in build['rules']}
     empty=set(build.get('pcdn',{}).get('empty_rulesets',[]))
     wanted_names={OUTPUT_NAME.get(r['name'],r['name']) for r in generated}-empty
-    special_names={'pcdn','Ads','Telemetry','APNs'}
+    from business_allow import NAME as BUSINESS_ALLOW, load as load_business_allow
+    special_names={'pcdn','Ads','Telemetry','APNs',BUSINESS_ALLOW}
     if set(expected)!=wanted_names|special_names: fail('build/canonical inventory mismatch')
     generated=[r for r in generated if OUTPUT_NAME.get(r['name'],r['name']) not in empty]
+    generated.append({'name': BUSINESS_ALLOW})
     from pcdn import load as load_pcdn
     blockers=[load_pcdn(),load_pcdn(STATE/'Ads.txt'),load_pcdn(STATE/'Telemetry.txt')]
     binary_cache=json.loads((STATE/'compiler-input-hashes.json').read_text('utf-8'))
@@ -24,6 +26,29 @@ def main():
     china_built=expected.get('China',{})
     if china_built.get('ip_cidr_count')!=len(china_cidrs): fail('China IP source/build count mismatch')
     if build.get('china_ip_source',{}).get('sha256')!=china_ip_source.get('sha256'): fail('China IP source snapshot metadata mismatch')
+    from ip_rules import load_platform_cidrs, attach_platform_cidrs
+    from build import load_rows
+    platform_networks, _ = load_platform_cidrs(offline=True)
+    platform_rows = load_rows()
+    category_counts = attach_platform_cidrs(platform_rows, platform_networks)
+    if category_counts != build.get('category_ip_counts'): fail('Category IP aggregation report mismatch')
+    for ip_row in platform_rows:
+        if not ip_row.get('ip_cidr'): continue
+        obj = json.loads((ROOT/'sing-box'/(safe_name(OUTPUT_NAME.get(ip_row['name'],ip_row['name']))+'.json')).read_text('utf-8'))
+        if set(obj['rules'][0].get('ip_cidr', [])) != set(ip_row['ip_cidr']): fail('Platform/category IP source mismatch: '+ip_row['name'])
+    business_domains, business_metadata = load_business_allow()
+    business_report=build.get('business_allow',{})
+    if business_report.get('source_sha256') != business_metadata['source_sha256']: fail('Business exception snapshot mismatch')
+    business_built=expected.get(BUSINESS_ALLOW,{})
+    qx_policies=business_built.get('qx_domain_policies',{})
+    report_policies={domain:entry.get('policy') for domain,entry in business_report.get('routing_decisions',{}).items()}
+    if set(qx_policies)!=business_domains or qx_policies!=report_policies: fail('Business routing decisions disagree with source/audit report')
+    business_obj = json.loads((ROOT/'sing-box'/(BUSINESS_ALLOW+'.json')).read_text('utf-8'))['rules'][0]
+    business_suffixes = set(business_obj.get('domain_suffix',[]))
+    for domain in business_domains:
+        if not any(domain==suffix or domain.endswith('.'+suffix) for suffix in business_suffixes): fail('Missing required business routing domain: '+domain)
+        for blocker in blockers[1:]:
+            if blocker.matches(domain) or any(domain==suffix or domain.endswith('.'+suffix) or suffix.endswith('.'+domain) for suffix in blocker.values['DOMAIN-SUFFIX']): fail('Required business domain is still blocked: '+domain)
     for row in generated:
         name=row['name'];outname=OUTPUT_NAME.get(name,name);safe=safe_name(outname)
         built=expected.get(outname)
@@ -109,7 +134,8 @@ def main():
                         if (parts[0]=='ip-cidr') != (network.version==4): fail(f'QX IP family mismatch: {line}')
                     else: fail(f'QX unsupported rule syntax: {line}')
                 want_policy='direct' if built['routing']=='direct' else 'proxy'
-                if any(line.split(',')[2]!=want_policy for line in raw_lines): fail(f'QX routing policy mismatch: {path.name}')
+                policies=built.get('qx_domain_policies',{})
+                if any(line.split(',')[2]!=policies.get(line.split(',')[1],want_policy) for line in raw_lines): fail(f'QX routing policy mismatch: {path.name}')
             elif client=='Egern':
                 import ipaddress
                 for value in got_ip:

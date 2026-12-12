@@ -2,9 +2,8 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "klarna.com",
-        "www.klarna.com"
+      "domain_suffix": [
+        "klarna.com"
       ]
     }
   ]

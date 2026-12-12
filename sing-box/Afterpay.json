@@ -2,9 +2,8 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "afterpay.com",
-        "www.afterpay.com"
+      "domain_suffix": [
+        "afterpay.com"
       ]
     }
   ]

@@ -6,21 +6,21 @@
 
 | 规则 | 规则条数 | 说明 | Egern |
 | :---: | :---: | :---: | :---: |
-| AI Intl | 264 | 国际 AI 平台与开发者服务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AI%20Intl.yaml) |
+| AI Intl | 278 | 国际 AI 平台与开发者服务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AI%20Intl.yaml) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Games%20Intl.yaml) |
 | News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/News-Intl.yaml) |
 | Media Intl | 1,130 | 国际影视、音乐、播客与非新闻直播 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Media%20Intl.yaml) |
-| Social Intl | 848 | 国际社交、即时通信与社区 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Social%20Intl.yaml) |
-| Payments Intl | 627 | 国际支付、收单、电子钱包与汇款服务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Payments%20Intl.yaml) |
-| Crypto | 283 | 加密资产平台、钱包与相关网络服务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Crypto.yaml) |
-| Banks | 622 | 各国和地区的知名银行服务，排除中国大陆 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Banks.yaml) |
+| Social Intl | 863 | 国际社交、即时通信与社区 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Social%20Intl.yaml) |
+| Payments Intl | 827 | 国际支付、收单、电子钱包与汇款服务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Payments%20Intl.yaml) |
+| Crypto | 317 | 加密资产平台、钱包与相关网络服务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Crypto.yaml) |
+| Banks | 625 | 各国和地区的知名银行服务，排除中国大陆 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Banks.yaml) |
 
 ## 🏠 直连集合
 
 | 规则 | 规则条数 | 说明 | Egern |
 | :---: | :---: | :---: | :---: |
-| China | 53,441 | 本土与外国企业大陆业务的直连合集 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China.yaml) |
-| China-Native | 47,718 | 中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China-Native.yaml) |
+| China | 53,424 | 本土与外国企业大陆业务的直连合集 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China.yaml) |
+| China-Native | 47,701 | 中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China-Native.yaml) |
 | Foreign Direct | 294 | 外国企业在中国大陆运营的业务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Foreign%20Direct.yaml) |
 
 ## 🛡️ 拦截集合
@@ -28,7 +28,7 @@
 | 规则 | 规则条数 | Egern |
 | :---: | :---: | :---: |
 | pcdn | 170 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/pcdn.yaml) |
-| Ads | 841 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ads.yaml) |
+| Ads | 983 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ads.yaml) |
 | Telemetry | 45 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Telemetry.yaml) |
 
 ## 📋 平台细则
@@ -59,24 +59,26 @@
 | ABC News US | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ABC%20News%20US.yaml) |
 | Abema | 21 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Abema.yaml) |
 | ABN AMRO NL | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ABN%20AMRO%20NL.yaml) |
+| Ace Money Transfer | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ace%20Money%20Transfer.yaml) |
 | acfun | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/acfun.yaml) |
 | Activision | 21 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Activision.yaml) |
 | Activision Blizzard | 52 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Activision%20Blizzard.yaml) |
 | Adidas CN | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Adidas%20CN.yaml) |
 | Adyen | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Adyen.yaml) |
 | afdian | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/afdian.yaml) |
-| Affirm | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Affirm.yaml) |
+| Affirm | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Affirm.yaml) |
 | AFP | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AFP.yaml) |
-| Afterpay | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Afterpay.yaml) |
+| Afterpay | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Afterpay.yaml) |
 | agora | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/agora.yaml) |
 | aiqicha | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/aiqicha.yaml) |
 | airchina | 12 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/airchina.yaml) |
 | aisiku | 14 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/aisiku.yaml) |
 | aixcoder | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/aixcoder.yaml) |
+| AJ Bell | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AJ%20Bell.yaml) |
 | akiko | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/akiko.yaml) |
 | Al Jazeera | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Al%20Jazeera.yaml) |
-| Alchemy | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Alchemy.yaml) |
-| Alibaba | 338 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Alibaba.yaml) |
+| Alchemy | 2 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Alchemy.yaml) |
+| Alibaba | 337 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Alibaba.yaml) |
 | Alibaba Cloud | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Alibaba%20Cloud.yaml) |
 | aligames | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/aligames.yaml) |
 | Alipay | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Alipay.yaml) |
@@ -84,6 +86,7 @@
 | Alipay MO | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Alipay%20MO.yaml) |
 | Aliyun | 63 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Aliyun.yaml) |
 | aliyun-drive | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/aliyun-drive.yaml) |
+| Alma | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Alma.yaml) |
 | amap | 11 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/amap.yaml) |
 | Amazon Luna | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Amazon%20Luna.yaml) |
 | Amazon Music | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Amazon%20Music.yaml) |
@@ -93,7 +96,7 @@
 | anker | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/anker.yaml) |
 | Ankr | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ankr.yaml) |
 | Ant Afu | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ant%20Afu.yaml) |
-| Anthropic | 23 | 2026/12/12 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Anthropic.yaml) |
+| Anthropic | 27 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Anthropic.yaml) |
 | ANZ AU | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ANZ%20AU.yaml) |
 | AP News | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AP%20News.yaml) |
 | apifox | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/apifox.yaml) |
@@ -106,13 +109,15 @@
 | Apple Podcasts | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20Podcasts.yaml) |
 | Apple TV Plus | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20TV%20Plus.yaml) |
 | Appledaily | 32 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Appledaily.yaml) |
+| AppleUpdate | 5 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AppleUpdate.yaml) |
 | applysquare | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/applysquare.yaml) |
-| Arbiscan | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Arbiscan.yaml) |
+| Arbiscan | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Arbiscan.yaml) |
 | Archiveofourown | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Archiveofourown.yaml) |
 | ArtStation | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ArtStation.yaml) |
 | Asahi Shimbun | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Asahi%20Shimbun.yaml) |
 | askdiandian | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/askdiandian.yaml) |
 | Asproex | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Asproex.yaml) |
+| Atlantic Money | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Atlantic%20Money.yaml) |
 | Attwatchtv | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Attwatchtv.yaml) |
 | Audible | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Audible.yaml) |
 | Augment Code | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Augment%20Code.yaml) |
@@ -120,6 +125,8 @@
 | AWS CN | 26 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AWS%20CN.yaml) |
 | Axios | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Axios.yaml) |
 | b3log | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/b3log.yaml) |
+| Backpack Exchange | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Backpack%20Exchange.yaml) |
+| Backpack Wallet | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Backpack%20Wallet.yaml) |
 | Bahamut | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bahamut.yaml) |
 | Baichuan | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Baichuan.yaml) |
 | Baidu | 80 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Baidu.yaml) |
@@ -137,6 +144,7 @@
 | Barclays GB | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Barclays%20GB.yaml) |
 | Barrons | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Barrons.yaml) |
 | Base Network | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Base%20Network.yaml) |
+| Basescan | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Basescan.yaml) |
 | BattlEye | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/BattlEye.yaml) |
 | BBC | 28 | 2026/12/12 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/BBC.yaml) |
 | beisen | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/beisen.yaml) |
@@ -146,17 +154,22 @@
 | Bethesda | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bethesda.yaml) |
 | Bilibili | 49 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bilibili.yaml) |
 | Bilibili Intl | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bilibili%20Intl.yaml) |
-| Binance | 45 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Binance.yaml) |
+| Billie | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Billie.yaml) |
+| Binance | 48 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Binance.yaml) |
+| Birdeye | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Birdeye.yaml) |
 | bitauto | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/bitauto.yaml) |
 | Bitcoin | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bitcoin.yaml) |
 | Bitfinex | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bitfinex.yaml) |
 | bitFlyer | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/bitFlyer.yaml) |
-| Bitget | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bitget.yaml) |
+| Bitget | 2 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bitget.yaml) |
+| BitMart | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/BitMart.yaml) |
 | Bitsquare | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bitsquare.yaml) |
 | Bitstamp | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bitstamp.yaml) |
+| Bitunix | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bitunix.yaml) |
 | bjyouth | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/bjyouth.yaml) |
 | Black Forest Labs | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Black%20Forest%20Labs.yaml) |
 | Blizzard | 25 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Blizzard.yaml) |
+| BloFin | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/BloFin.yaml) |
 | Bloomberg | 61 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bloomberg.yaml) |
 | Blue Archive | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Blue%20Archive.yaml) |
 | bluepoch | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/bluepoch.yaml) |
@@ -171,10 +184,12 @@
 | bootcdn | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/bootcdn.yaml) |
 | Boxun | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Boxun.yaml) |
 | Braintree | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Braintree.yaml) |
-| Bunq NL | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bunq%20NL.yaml) |
+| BscScan | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/BscScan.yaml) |
+| Bunq NL | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bunq%20NL.yaml) |
 | Bushiroad | 32 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bushiroad.yaml) |
+| Business Allow | 28 | 2026/12/12 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Business%20Allow.yaml) |
 | Business Insider | 16 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Business%20Insider.yaml) |
-| Bybit | 20 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bybit.yaml) |
+| Bybit | 25 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bybit.yaml) |
 | ByteDance | 845 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ByteDance.yaml) |
 | ByteDance AI Intl | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ByteDance%20AI%20Intl.yaml) |
 | C-SPAN | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/C-SPAN.yaml) |
@@ -195,12 +210,14 @@
 | CD Projekt | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/CD%20Projekt.yaml) |
 | Cerebras | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Cerebras.yaml) |
 | Chainlink | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Chainlink.yaml) |
+| Chainlist | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Chainlist.yaml) |
 | changyou | 9 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/changyou.yaml) |
 | chaoxing | 35 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/chaoxing.yaml) |
 | Chatterfly | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Chatterfly.yaml) |
 | Checkout.com | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Checkout.com.yaml) |
 | cheetahmobile | 11 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/cheetahmobile.yaml) |
 | Chesscom | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Chesscom.yaml) |
+| Chime | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Chime.yaml) |
 | China Construction Bank | 14 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China%20Construction%20Bank.yaml) |
 | China Education | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China%20Education.yaml) |
 | China Government | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China%20Government.yaml) |
@@ -214,6 +231,7 @@
 | chinatower | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/chinatower.yaml) |
 | chinaunicom | 20 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/chinaunicom.yaml) |
 | chinaz | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/chinaz.yaml) |
+| Chip | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Chip.yaml) |
 | CIBC CA | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/CIBC%20CA.yaml) |
 | Citi HK | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Citi%20HK.yaml) |
 | Citibank CN | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Citibank%20CN.yaml) |
@@ -223,6 +241,7 @@
 | Civitai | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Civitai.yaml) |
 | ciweimao | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ciweimao.yaml) |
 | ClawHub Mirror | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ClawHub%20Mirror.yaml) |
+| Clearpay | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Clearpay.yaml) |
 | Cloudflare AI Gateway | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Cloudflare%20AI%20Gateway.yaml) |
 | Cloudflare CN | 18 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Cloudflare%20CN.yaml) |
 | Clubhouse | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Clubhouse.yaml) |
@@ -237,6 +256,7 @@
 | CodeRabbit | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/CodeRabbit.yaml) |
 | coding | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/coding.yaml) |
 | Cohere | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Cohere.yaml) |
+| CoinEx | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/CoinEx.yaml) |
 | CoinGecko | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/CoinGecko.yaml) |
 | CoinMarketCap | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/CoinMarketCap.yaml) |
 | Coinone | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Coinone.yaml) |
@@ -247,6 +267,7 @@
 | Compound | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Compound.yaml) |
 | coolapk | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/coolapk.yaml) |
 | Copymanga | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Copymanga.yaml) |
+| Cosmos Network | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Cosmos%20Network.yaml) |
 | cowlevel | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/cowlevel.yaml) |
 | cowtransfer | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/cowtransfer.yaml) |
 | Coze Intl | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Coze%20Intl.yaml) |
@@ -254,9 +275,13 @@
 | csdn | 16 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/csdn.yaml) |
 | Ctrip | 29 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ctrip.yaml) |
 | ctyun | 67 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ctyun.yaml) |
+| Currencies Direct | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Currencies%20Direct.yaml) |
+| CurrencyFair | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/CurrencyFair.yaml) |
+| Current | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Current.yaml) |
 | Currenxie | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Currenxie.yaml) |
 | CurseForge | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/CurseForge.yaml) |
 | Cursor | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Cursor.yaml) |
+| Curve Card | 2 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Curve%20Card.yaml) |
 | Curve Finance | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Curve%20Finance.yaml) |
 | Cygames | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Cygames.yaml) |
 | Dailymail | 17 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Dailymail.yaml) |
@@ -274,6 +299,7 @@
 | DeepWiki | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/DeepWiki.yaml) |
 | Deezer | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Deezer.yaml) |
 | DeFiLlama | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/DeFiLlama.yaml) |
+| DEGIRO | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/DEGIRO.yaml) |
 | Dell CN | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Dell%20CN.yaml) |
 | deppon | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/deppon.yaml) |
 | Der Spiegel | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Der%20Spiegel.yaml) |
@@ -282,6 +308,7 @@
 | Deviantart | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Deviantart.yaml) |
 | Devin | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Devin.yaml) |
 | dewu | 44 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/dewu.yaml) |
+| DexScreener | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/DexScreener.yaml) |
 | DiDi | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/DiDi.yaml) |
 | Dify Intl | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Dify%20Intl.yaml) |
 | Diners Club | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Diners%20Club.yaml) |
@@ -325,9 +352,11 @@
 | Espn | 11 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Espn.yaml) |
 | espressif | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/espressif.yaml) |
 | Ethereum | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ethereum.yaml) |
+| eToro | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/eToro.yaml) |
 | Eurogamer | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Eurogamer.yaml) |
 | Euronews | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Euronews.yaml) |
 | everbright | 15 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/everbright.yaml) |
+| Exodus | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Exodus.yaml) |
 | Facebook | 394 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Facebook.yaml) |
 | Facebook Messenger | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Facebook%20Messenger.yaml) |
 | FACEIT | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/FACEIT.yaml) |
@@ -339,9 +368,12 @@
 | Feishu | 84 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Feishu.yaml) |
 | fengxing | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/fengxing.yaml) |
 | Ficbook | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ficbook.yaml) |
+| Fidelity UK | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Fidelity%20UK.yaml) |
+| Finance Shared Endpoints | 6 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Finance%20Shared%20Endpoints.yaml) |
 | Financial Times | 22 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Financial%20Times.yaml) |
 | Fireworks AI | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Fireworks%20AI.yaml) |
 | Flipboard | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Flipboard.yaml) |
+| Floa | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Floa.yaml) |
 | flowus | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/flowus.yaml) |
 | focuschina | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/focuschina.yaml) |
 | Forbes | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Forbes.yaml) |
@@ -350,6 +382,7 @@
 | Fox | 245 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Fox.yaml) |
 | Fox News | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Fox%20News.yaml) |
 | fqnovel | 32 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/fqnovel.yaml) |
+| Freetrade | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Freetrade.yaml) |
 | Ftv | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ftv.yaml) |
 | Fusion Bank HK | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Fusion%20Bank%20HK.yaml) |
 | Gaijin | 13 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Gaijin.yaml) |
@@ -359,11 +392,12 @@
 | Gannett | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Gannett.yaml) |
 | Garena | 16 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Garena.yaml) |
 | Gate IO | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Gate%20IO.yaml) |
+| GeckoTerminal | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/GeckoTerminal.yaml) |
 | geetest | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/geetest.yaml) |
 | GeForce NOW | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/GeForce%20NOW.yaml) |
 | Gemini | 57 | 2026/12/12 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Gemini.yaml) |
 | Gemini Exchange | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Gemini%20Exchange.yaml) |
-| getui | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/getui.yaml) |
+| getui | 3 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/getui.yaml) |
 | Gimy | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Gimy.yaml) |
 | gitee | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/gitee.yaml) |
 | GitHub Copilot | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/GitHub%20Copilot.yaml) |
@@ -379,7 +413,7 @@
 | gree | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/gree.yaml) |
 | Groq | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Groq.yaml) |
 | Ground News | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ground%20News.yaml) |
-| growingio | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/growingio.yaml) |
+| growingio | 4 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/growingio.yaml) |
 | GRYPHLINE | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/GRYPHLINE.yaml) |
 | Guo | 21 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Guo.yaml) |
 | guokr | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/guokr.yaml) |
@@ -391,6 +425,7 @@
 | Hang Seng HK | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Hang%20Seng%20HK.yaml) |
 | hanyi | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/hanyi.yaml) |
 | Happy Horse | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Happy%20Horse.yaml) |
+| Hargreaves Lansdown | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Hargreaves%20Lansdown.yaml) |
 | Harpercollins | 20 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Harpercollins.yaml) |
 | HashKey Exchange | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/HashKey%20Exchange.yaml) |
 | Helius | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Helius.yaml) |
@@ -438,8 +473,11 @@
 | Infura | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Infura.yaml) |
 | Initium Media | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Initium%20Media.yaml) |
 | Instagram | 72 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Instagram.yaml) |
+| Instarem | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Instarem.yaml) |
 | Intel CN | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Intel%20CN.yaml) |
+| Interactive Investor | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Interactive%20Investor.yaml) |
 | intsig | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/intsig.yaml) |
+| InvestEngine | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/InvestEngine.yaml) |
 | ipip | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ipip.yaml) |
 | iQIYI | 9 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/iQIYI.yaml) |
 | iQIYI Intl | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/iQIYI%20Intl.yaml) |
@@ -447,6 +485,7 @@
 | Itch IO | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Itch%20IO.yaml) |
 | Itunes | 48 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Itunes.yaml) |
 | Iyf | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Iyf.yaml) |
+| J.P. Morgan Personal Investing | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/J.P.%20Morgan%20Personal%20Investing.yaml) |
 | Japan Times | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Japan%20Times.yaml) |
 | Jasper | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Jasper.yaml) |
 | JD | 243 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/JD.yaml) |
@@ -461,7 +500,7 @@
 | JPMorgan Chase US | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/JPMorgan%20Chase%20US.yaml) |
 | jtexpress | 22 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/jtexpress.yaml) |
 | juejin | 12 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/juejin.yaml) |
-| Jupiter Crypto | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Jupiter%20Crypto.yaml) |
+| Jupiter Crypto | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Jupiter%20Crypto.yaml) |
 | jushuitan | 24 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/jushuitan.yaml) |
 | jutongbao | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/jutongbao.yaml) |
 | KakaoTalk | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/KakaoTalk.yaml) |
@@ -470,7 +509,7 @@
 | KB Bank KR | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/KB%20Bank%20KR.yaml) |
 | kechuang | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/kechuang.yaml) |
 | keep | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/keep.yaml) |
-| Keplr | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Keplr.yaml) |
+| Keplr | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Keplr.yaml) |
 | Keybase | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Keybase.yaml) |
 | Keystone | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Keystone.yaml) |
 | Kick | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Kick.yaml) |
@@ -482,18 +521,19 @@
 | Kinopoisk | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Kinopoisk.yaml) |
 | KKBOX | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/KKBOX.yaml) |
 | KKTV | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/KKTV.yaml) |
-| Klarna | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Klarna.yaml) |
+| Klarna | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Klarna.yaml) |
 | Kling AI | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Kling%20AI.yaml) |
 | Konami | 19 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Konami.yaml) |
 | koolearn | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/koolearn.yaml) |
 | Kotaku | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Kotaku.yaml) |
 | Kraken | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Kraken.yaml) |
+| Kriya | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Kriya.yaml) |
 | ku6 | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ku6.yaml) |
 | kuaidi100 | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/kuaidi100.yaml) |
 | kuaikan | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/kuaikan.yaml) |
 | Kuaishou | 31 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Kuaishou.yaml) |
 | kuaiyikeji | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/kuaiyikeji.yaml) |
-| KuCoin | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/KuCoin.yaml) |
+| KuCoin | 4 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/KuCoin.yaml) |
 | kugou | 16 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/kugou.yaml) |
 | Kuro Games | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Kuro%20Games.yaml) |
 | Kuro Games Intl | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Kuro%20Games%20Intl.yaml) |
@@ -505,10 +545,13 @@
 | lanzou | 28 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/lanzou.yaml) |
 | Lark Intl | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Lark%20Intl.yaml) |
 | Lastfm | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Lastfm.yaml) |
+| LBank | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/LBank.yaml) |
 | le | 9 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/le.yaml) |
 | Le Monde | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Le%20Monde.yaml) |
-| Ledger | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ledger.yaml) |
+| Ledger | 2 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ledger.yaml) |
+| LemFi | 2 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/LemFi.yaml) |
 | Lemon Squeezy | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Lemon%20Squeezy.yaml) |
+| Lemonade | 2 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Lemonade.yaml) |
 | lenovo | 61 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/lenovo.yaml) |
 | lianjia | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/lianjia.yaml) |
 | Liberty Times | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Liberty%20Times.yaml) |
@@ -516,6 +559,7 @@
 | Lido | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Lido.yaml) |
 | liepin | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/liepin.yaml) |
 | Lighter | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Lighter.yaml) |
+| Lightyear | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Lightyear.yaml) |
 | Likee | 35 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Likee.yaml) |
 | linakesi | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/linakesi.yaml) |
 | LINE | 20 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/LINE.yaml) |
@@ -530,6 +574,7 @@
 | Londonreal | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Londonreal.yaml) |
 | Lowiro | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Lowiro.yaml) |
 | Luma Labs | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Luma%20Labs.yaml) |
+| Lunar Bank | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Lunar%20Bank.yaml) |
 | mafengwo | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/mafengwo.yaml) |
 | Mainichi Shimbun | 10 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Mainichi%20Shimbun.yaml) |
 | Manhuagui | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Manhuagui.yaml) |
@@ -556,7 +601,7 @@
 | Meituan | 19 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Meituan.yaml) |
 | meizu | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/meizu.yaml) |
 | Mempool Space | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Mempool%20Space.yaml) |
-| Meta AI | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Meta%20AI.yaml) |
+| Meta AI | 15 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Meta%20AI.yaml) |
 | Metacritic | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Metacritic.yaml) |
 | MetaLaw | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/MetaLaw.yaml) |
 | MetaMask | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/MetaMask.yaml) |
@@ -565,7 +610,7 @@
 | miaomiaozhe | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/miaomiaozhe.yaml) |
 | Miaoyan AI | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Miaoyan%20AI.yaml) |
 | Microsoft CN | 101 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Microsoft%20CN.yaml) |
-| Microsoft Copilot | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Microsoft%20Copilot.yaml) |
+| Microsoft Copilot | 7 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Microsoft%20Copilot.yaml) |
 | midea | 13 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/midea.yaml) |
 | Midjourney | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Midjourney.yaml) |
 | miHoYo | 15 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/miHoYo.yaml) |
@@ -580,7 +625,12 @@
 | mogujie | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/mogujie.yaml) |
 | Mojang | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Mojang.yaml) |
 | moji | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/moji.yaml) |
-| Monzo GB | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Monzo%20GB.yaml) |
+| Mondu | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Mondu.yaml) |
+| Monese | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Monese.yaml) |
+| Moneybox | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Moneybox.yaml) |
+| Moneyfarm | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Moneyfarm.yaml) |
+| MoneyGram | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/MoneyGram.yaml) |
+| Monzo GB | 2 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Monzo%20GB.yaml) |
 | moonvy | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/moonvy.yaml) |
 | Mox Bank HK | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Mox%20Bank%20HK.yaml) |
 | MUBI | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/MUBI.yaml) |
@@ -590,6 +640,7 @@
 | myTV SUPER | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/myTV%20SUPER.yaml) |
 | N26 DE | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/N26%20DE.yaml) |
 | NAB AU | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/NAB%20AU.yaml) |
+| Nala | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Nala.yaml) |
 | Nansen | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Nansen.yaml) |
 | narwal | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/narwal.yaml) |
 | Nationalgeographic | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Nationalgeographic.yaml) |
@@ -619,10 +670,11 @@
 | Now | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Now.yaml) |
 | nowcoder | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/nowcoder.yaml) |
 | NPR | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/NPR.yaml) |
+| Nutmeg | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Nutmeg.yaml) |
 | Nypost | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Nypost.yaml) |
 | Oan | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Oan.yaml) |
 | OCBC SG | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OCBC%20SG.yaml) |
-| OFX | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OFX.yaml) |
+| OFX | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OFX.yaml) |
 | OK | 19 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OK.yaml) |
 | okjike | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/okjike.yaml) |
 | Okko | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Okko.yaml) |
@@ -647,16 +699,20 @@
 | Pandora | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Pandora.yaml) |
 | Paramount Plus | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Paramount%20Plus.yaml) |
 | Patreon | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Patreon.yaml) |
+| PayItMonthly | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PayItMonthly.yaml) |
 | Payoneer | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Payoneer.yaml) |
 | PayPal | 232 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PayPal.yaml) |
 | PayPal CN | 12 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PayPal%20CN.yaml) |
+| PayPo | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PayPo.yaml) |
+| Paysend | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Paysend.yaml) |
 | Pbs | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Pbs.yaml) |
 | PC Gamer | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PC%20Gamer.yaml) |
 | Peacock | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Peacock.yaml) |
 | Perplexity | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Perplexity.yaml) |
 | petrochina | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/petrochina.yaml) |
 | pgyer | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/pgyer.yaml) |
-| Phantom | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Phantom.yaml) |
+| Phantom | 2 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Phantom.yaml) |
+| Phemex | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Phemex.yaml) |
 | phoenix | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/phoenix.yaml) |
 | Pika | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Pika.yaml) |
 | Pinduoduo | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Pinduoduo.yaml) |
@@ -667,11 +723,14 @@
 | Pinterest | 52 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Pinterest.yaml) |
 | Pixiv | 10 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Pixiv.yaml) |
 | PlayStation | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PlayStation.yaml) |
+| Plum | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Plum.yaml) |
 | Pluto TV | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Pluto%20TV.yaml) |
 | Pocket Casts | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Pocket%20Casts.yaml) |
 | Poe | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Poe.yaml) |
 | Politico | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Politico.yaml) |
+| PollenPay | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PollenPay.yaml) |
 | Polygon Games | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Polygon%20Games.yaml) |
+| PolygonScan | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PolygonScan.yaml) |
 | Polymarket | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Polymarket.yaml) |
 | polyv | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/polyv.yaml) |
 | pptv | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/pptv.yaml) |
@@ -680,6 +739,7 @@
 | Project Moon | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Project%20Moon.yaml) |
 | Project Sekai | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Project%20Sekai.yaml) |
 | PUBG | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PUBG.yaml) |
+| Public.com | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Public.com.yaml) |
 | qcc | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/qcc.yaml) |
 | qianxin | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/qianxin.yaml) |
 | qihoo360 | 106 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/qihoo360.yaml) |
@@ -690,34 +750,36 @@
 | qixin | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/qixin.yaml) |
 | Qobuz | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Qobuz.yaml) |
 | Qoder | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Qoder.yaml) |
-| QQ | 9 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/QQ.yaml) |
+| QQ | 12 | 2026/12/12 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/QQ.yaml) |
 | Quark CueMe | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Quark%20CueMe.yaml) |
-| QuickNode | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/QuickNode.yaml) |
+| QuickNode | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/QuickNode.yaml) |
 | Quora | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Quora.yaml) |
 | qweather | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/qweather.yaml) |
 | Qwen | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Qwen.yaml) |
 | Qwen Intl | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Qwen%20Intl.yaml) |
-| Rabby | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Rabby.yaml) |
+| Rabby | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Rabby.yaml) |
 | Radiko | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Radiko.yaml) |
 | Radio Free Asia | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Radio%20Free%20Asia.yaml) |
-| Rainbow | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Rainbow.yaml) |
+| Rainbow | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Rainbow.yaml) |
 | Rakuten Bank JP | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Rakuten%20Bank%20JP.yaml) |
-| Raydium | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Raydium.yaml) |
+| Raydium | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Raydium.yaml) |
 | RBC CA | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/RBC%20CA.yaml) |
 | Reagroup | 32 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Reagroup.yaml) |
 | Realclear | 17 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Realclear.yaml) |
 | Reddit | 12 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Reddit.yaml) |
 | Rednote Intl | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Rednote%20Intl.yaml) |
 | RedotPay | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/RedotPay.yaml) |
-| Remitly | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Remitly.yaml) |
+| Remitly | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Remitly.yaml) |
 | renren | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/renren.yaml) |
 | Replicate | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Replicate.yaml) |
 | Replit | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Replit.yaml) |
 | Reuters | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Reuters.yaml) |
 | RFE RL | 30 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/RFE%20RL.yaml) |
 | RFI | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/RFI.yaml) |
+| Ria Money Transfer | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ria%20Money%20Transfer.yaml) |
 | Riot CN | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Riot%20CN.yaml) |
 | Riot Games | 52 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Riot%20Games.yaml) |
+| Robinhood | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Robinhood.yaml) |
 | Roblox | 51 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Roblox.yaml) |
 | Rockstar Games | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Rockstar%20Games.yaml) |
 | Roku | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Roku.yaml) |
@@ -730,7 +792,7 @@
 | Runway | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Runway.yaml) |
 | Rutube | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Rutube.yaml) |
 | RWKV | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/RWKV.yaml) |
-| Safe Wallet | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Safe%20Wallet.yaml) |
+| Safe Wallet | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Safe%20Wallet.yaml) |
 | Safepal | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Safepal.yaml) |
 | SafeSkill | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/SafeSkill.yaml) |
 | sakurafrp | 58 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/sakurafrp.yaml) |
@@ -738,20 +800,26 @@
 | Samsung CN | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Samsung%20CN.yaml) |
 | Sankei | 30 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Sankei.yaml) |
 | Santander | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Santander.yaml) |
+| Saxo Bank | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Saxo%20Bank.yaml) |
 | Sberbank RU | 15 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Sberbank%20RU.yaml) |
+| Scalable Capital | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Scalable%20Capital.yaml) |
+| Scalapay | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Scalapay.yaml) |
 | Scale AI | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Scale%20AI.yaml) |
 | schoopia | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/schoopia.yaml) |
 | SCMP | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/SCMP.yaml) |
 | seasun | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/seasun.yaml) |
 | Sega | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Sega.yaml) |
 | segmentfault | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/segmentfault.yaml) |
+| Sendwave | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Sendwave.yaml) |
 | SenseAvatar | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/SenseAvatar.yaml) |
 | SenseCore | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/SenseCore.yaml) |
 | SenseFoundry | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/SenseFoundry.yaml) |
 | SenseNova | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/SenseNova.yaml) |
 | SenseTime | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/SenseTime.yaml) |
+| SeQura | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/SeQura.yaml) |
 | Session Messenger | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Session%20Messenger.yaml) |
 | Setn | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Setn.yaml) |
+| Sezzle | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Sezzle.yaml) |
 | SF Express | 15 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/SF%20Express.yaml) |
 | shanbay | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/shanbay.yaml) |
 | Shinhan Bank KR | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Shinhan%20Bank%20KR.yaml) |
@@ -774,20 +842,24 @@
 | Snapchat | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Snapchat.yaml) |
 | SNK | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/SNK.yaml) |
 | snodehome | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/snodehome.yaml) |
+| SoFi US | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/SoFi%20US.yaml) |
 | sogou | 32 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/sogou.yaml) |
 | sohu | 18 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/sohu.yaml) |
-| Solscan | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Solscan.yaml) |
+| Solflare | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Solflare.yaml) |
+| Solscan | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Solscan.yaml) |
 | Sonemic | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Sonemic.yaml) |
 | Sony Bank JP | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Sony%20Bank%20JP.yaml) |
 | Sonypictures | 14 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Sonypictures.yaml) |
 | SoundCloud | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/SoundCloud.yaml) |
 | Soundofhope | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Soundofhope.yaml) |
+| Splitit | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Splitit.yaml) |
 | Spotify | 24 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Spotify.yaml) |
 | Square | 12 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Square.yaml) |
 | Square Enix | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Square%20Enix.yaml) |
 | Stability AI | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Stability%20AI.yaml) |
 | Stack Exchange | 25 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Stack%20Exchange.yaml) |
 | stage1st | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/stage1st.yaml) |
+| Stake | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Stake.yaml) |
 | Starbucks CN | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Starbucks%20CN.yaml) |
 | Starling Bank GB | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Starling%20Bank%20GB.yaml) |
 | Starplus | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Starplus.yaml) |
@@ -801,30 +873,36 @@
 | sto-express | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/sto-express.yaml) |
 | Straits Times | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Straits%20Times.yaml) |
 | Straitsx | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Straitsx.yaml) |
-| Stripe | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Stripe.yaml) |
+| Stripe | 170 | 2026/12/12 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Stripe.yaml) |
 | Subscene | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Subscene.yaml) |
 | Substack | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Substack.yaml) |
 | suishouji | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/suishouji.yaml) |
 | sumkoo | 10 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/sumkoo.yaml) |
+| Sunbit | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Sunbit.yaml) |
 | suning | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/suning.yaml) |
 | Suno | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Suno.yaml) |
 | Supercell | 23 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Supercell.yaml) |
+| Swissquote | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Swissquote.yaml) |
 | sxl | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/sxl.yaml) |
+| Tabby | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tabby.yaml) |
 | taihe | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/taihe.yaml) |
 | taikang | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/taikang.yaml) |
 | Take-Two 2K | 17 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Take-Two%202K.yaml) |
+| Tamara | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tamara.yaml) |
+| Tangem | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tangem.yaml) |
 | Taobao | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Taobao.yaml) |
 | taomee | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/taomee.yaml) |
 | TapNow AI | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TapNow%20AI.yaml) |
 | TapTap | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TapTap.yaml) |
 | TapTap Intl | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TapTap%20Intl.yaml) |
+| TapTap Send | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TapTap%20Send.yaml) |
 | Tbank Ru RU | 110 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tbank%20Ru%20RU.yaml) |
 | tcl | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/tcl.yaml) |
 | teambition | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/teambition.yaml) |
 | TeamSpeak | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TeamSpeak.yaml) |
-| Telegram | 19 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Telegram.yaml) |
-| Tencent | 556 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tencent.yaml) |
-| Tencent Cloud | 290 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tencent%20Cloud.yaml) |
+| Telegram | 33 | 2026/12/12 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Telegram.yaml) |
+| Tencent | 557 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tencent.yaml) |
+| Tencent Cloud | 289 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tencent%20Cloud.yaml) |
 | Tencent Games | 84 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tencent%20Games.yaml) |
 | Tencent Games Intl | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tencent%20Games%20Intl.yaml) |
 | Tencent Hunyuan | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tencent%20Hunyuan.yaml) |
@@ -832,7 +910,7 @@
 | Tencent SkillHub | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tencent%20SkillHub.yaml) |
 | Tencent Yuanbao | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tencent%20Yuanbao.yaml) |
 | Tencent Yuanqi | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tencent%20Yuanqi.yaml) |
-| tendcloud | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/tendcloud.yaml) |
+| tendcloud | 2 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/tendcloud.yaml) |
 | Tesla CN | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tesla%20CN.yaml) |
 | tgbus | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/tgbus.yaml) |
 | The Atlantic | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/The%20Atlantic.yaml) |
@@ -845,10 +923,12 @@
 | Thomsonreuters | 32 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Thomsonreuters.yaml) |
 | Threads | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Threads.yaml) |
 | Threema | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Threema.yaml) |
+| Thunes | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Thunes.yaml) |
 | tiancity | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/tiancity.yaml) |
 | Tiangong AI | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tiangong%20AI.yaml) |
 | tianyancha | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/tianyancha.yaml) |
 | Tidal | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tidal.yaml) |
+| Tide | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tide.yaml) |
 | TikTok | 39 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TikTok.yaml) |
 | Time | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Time.yaml) |
 | Tmall | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tmall.yaml) |
@@ -859,10 +939,20 @@
 | TON Network | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TON%20Network.yaml) |
 | tongcheng | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/tongcheng.yaml) |
 | tongfang | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/tongfang.yaml) |
+| Tonhub | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tonhub.yaml) |
+| Tonkeeper | 2 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tonkeeper.yaml) |
+| TorFX | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TorFX.yaml) |
 | Toss Bank KR | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Toss%20Bank%20KR.yaml) |
+| Trade Republic | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Trade%20Republic.yaml) |
+| Trading 212 | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Trading%20212.yaml) |
 | Trae | 12 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Trae.yaml) |
 | Trae Intl | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Trae%20Intl.yaml) |
+| TransferGo | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TransferGo.yaml) |
+| TransferMate | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TransferMate.yaml) |
 | Trezor | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Trezor.yaml) |
+| TronGrid | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TronGrid.yaml) |
+| TronLink | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TronLink.yaml) |
+| TronScan | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TronScan.yaml) |
 | Truist US | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Truist%20US.yaml) |
 | Trust Bank SG | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Trust%20Bank%20SG.yaml) |
 | Trust Wallet | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Trust%20Wallet.yaml) |
@@ -872,6 +962,7 @@
 | Tvb | 13 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tvb.yaml) |
 | Tvdb | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tvdb.yaml) |
 | TVer | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TVer.yaml) |
+| Twisto | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Twisto.yaml) |
 | Twitch | 35 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Twitch.yaml) |
 | U-NEXT | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/U-NEXT.yaml) |
 | U.S. Bank US | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/U.S.%20Bank%20US.yaml) |
@@ -881,7 +972,7 @@
 | uc | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/uc.yaml) |
 | ucloud | 54 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ucloud.yaml) |
 | Udio | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Udio.yaml) |
-| umeng | 10 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/umeng.yaml) |
+| umeng | 9 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/umeng.yaml) |
 | UnionPay | 14 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/UnionPay.yaml) |
 | Uniswap | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Uniswap.yaml) |
 | United Daily News | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/United%20Daily%20News.yaml) |
@@ -892,6 +983,7 @@
 | USA Today | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/USA%20Today.yaml) |
 | vancl | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/vancl.yaml) |
 | vaptcha | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/vaptcha.yaml) |
+| Varo Bank | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Varo%20Bank.yaml) |
 | Venmo | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Venmo.yaml) |
 | Verifone | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Verifone.yaml) |
 | vgtime | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/vgtime.yaml) |
@@ -901,6 +993,7 @@
 | Visa CN | 9 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Visa%20CN.yaml) |
 | Visualarts | 14 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Visualarts.yaml) |
 | Viu ViuTV | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Viu%20ViuTV.yaml) |
+| Vivid Money | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Vivid%20Money.yaml) |
 | Vivo | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Vivo.yaml) |
 | VK | 37 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/VK.yaml) |
 | VOA | 48 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/VOA.yaml) |
@@ -921,15 +1014,18 @@
 | wasu | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/wasu.yaml) |
 | Watchout | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Watchout.yaml) |
 | WB Games | 6 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/WB%20Games.yaml) |
+| Wealthify | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Wealthify.yaml) |
 | weathercn | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/weathercn.yaml) |
 | Webnovel | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Webnovel.yaml) |
+| Webull | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Webull.yaml) |
 | Weibo | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Weibo.yaml) |
 | Weibo Intl | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Weibo%20Intl.yaml) |
 | weiphone | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/weiphone.yaml) |
-| Weixin | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Weixin.yaml) |
+| Weixin | 3 | 2026/12/12 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Weixin.yaml) |
 | WeLab Bank HK | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/WeLab%20Bank%20HK.yaml) |
 | Wells Fargo US | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Wells%20Fargo%20US.yaml) |
 | wenshushu | 12 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/wenshushu.yaml) |
+| Western Union | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Western%20Union.yaml) |
 | Westpac AU | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Westpac%20AU.yaml) |
 | WeTV | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/WeTV.yaml) |
 | WhatsApp | 11 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/WhatsApp.yaml) |
@@ -942,14 +1038,15 @@
 | wolai | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/wolai.yaml) |
 | WorkBuddy | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/WorkBuddy.yaml) |
 | Worldpay | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Worldpay.yaml) |
-| WorldRemit | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/WorldRemit.yaml) |
+| WorldRemit | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/WorldRemit.yaml) |
 | WPS | 13 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/WPS.yaml) |
 | Wwe | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Wwe.yaml) |
 | Wynd | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Wynd.yaml) |
-| X Twitter | 23 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/X%20Twitter.yaml) |
-| xAI | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/xAI.yaml) |
+| X Twitter | 24 | 2026/12/12 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/X%20Twitter.yaml) |
+| xAI | 7 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/xAI.yaml) |
 | Xbox | 41 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Xbox.yaml) |
 | xd | 11 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/xd.yaml) |
+| XE | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/XE.yaml) |
 | xedge | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/xedge.yaml) |
 | xiaoheihe | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/xiaoheihe.yaml) |
 | Xiaohongshu | 9 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Xiaohongshu.yaml) |
@@ -958,6 +1055,7 @@
 | Xiezuocat | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Xiezuocat.yaml) |
 | ximalaya | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ximalaya.yaml) |
 | Xoom | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Xoom.yaml) |
+| XTB | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/XTB.yaml) |
 | xueersi | 15 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/xueersi.yaml) |
 | xueqiu | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/xueqiu.yaml) |
 | xunlei | 11 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/xunlei.yaml) |
@@ -968,6 +1066,7 @@
 | YNOproject | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/YNOproject.yaml) |
 | yokaverse | 9 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/yokaverse.yaml) |
 | Yomiuri Shimbun | 13 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Yomiuri%20Shimbun.yaml) |
+| Yonder | 4 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Yonder.yaml) |
 | Yostar Intl | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Yostar%20Intl.yaml) |
 | Youku | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Youku.yaml) |
 | Youku Intl | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Youku%20Intl.yaml) |
@@ -990,15 +1089,18 @@
 | zdns | 12 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/zdns.yaml) |
 | Zee | 22 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Zee.yaml) |
 | Zeetv | 9 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Zeetv.yaml) |
+| Zerion | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Zerion.yaml) |
 | zhangtao | 8 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/zhangtao.yaml) |
 | Zhihe AI | 1 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Zhihe%20AI.yaml) |
 | Zhihu | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Zhihu.yaml) |
 | Zhipu | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Zhipu.yaml) |
 | zhubajie | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/zhubajie.yaml) |
+| Zilch | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Zilch.yaml) |
+| Zip | 1 | 2026/12/13 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Zip.yaml) |
 | ziroom | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ziroom.yaml) |
 | zte | 7 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/zte.yaml) |
 | zto-express | 13 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/zto-express.yaml) |
 | zuoyebang | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/zuoyebang.yaml) |
 | Zynga | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Zynga.yaml) |
 
-[致谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)
+[特别鸣谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)

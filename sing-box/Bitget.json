@@ -3,7 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
-        "bitget.com"
+        "bitget.com",
+        "bitkeep.com"
       ]
     }
   ]

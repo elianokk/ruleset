@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain_suffix": [
+        "ad.weixin.qq.com",
         "weixin.com",
         "weixinbridge.com"
       ]

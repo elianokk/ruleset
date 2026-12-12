@@ -5078,7 +5078,1587 @@
         "kind": "domain",
         "value": "syh.zybang.com"
       }
-    ]
+    ],
+    "supplemental": {
+      "source": "registry/ads-extra.txt",
+      "input_lines": 393,
+      "unique_rules": 393,
+      "sha256": "f15334580853e69e3cd491bd951ca9fca038b4448b98022f006dc631d95e8247",
+      "rules": [
+        {
+          "kind": "DOMAIN",
+          "value": "ads.nicovideo.jp"
+        },
+        {
+          "kind": "DOMAIN",
+          "value": "apicdn.viglink.com"
+        },
+        {
+          "kind": "DOMAIN",
+          "value": "mc.viglink.com"
+        },
+        {
+          "kind": "DOMAIN",
+          "value": "ns2.viglink.com"
+        },
+        {
+          "kind": "DOMAIN",
+          "value": "ns3.viglink.com"
+        },
+        {
+          "kind": "DOMAIN",
+          "value": "ns4.viglink.com"
+        },
+        {
+          "kind": "DOMAIN",
+          "value": "qa.viglink.com"
+        },
+        {
+          "kind": "DOMAIN",
+          "value": "zgsdk.zhugeio.com"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "-ad-sign.byteimg.com"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "-tos.pstatp.com"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "adform"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "asiad.byteactivity"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "dtscout"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "mathtag"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "pangolin-sdk-toutiao"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "pangolin.snssdk.com"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "pglstatp-toutiao"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "umeng"
+        },
+        {
+          "kind": "DOMAIN-KEYWORD",
+          "value": "video-cn.snssdk.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "1.qtmojo.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "1a-1791.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "a.dianjoy.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "aa-gb.mgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "aa.goodsblock.mgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ab-gb.mgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ab.goodsblock.mgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ac-gb.mgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "activity.serving-sys.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad-gb.mgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad-stir.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad.adhouyi.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad.cacafly.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad.flurry.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad.leadbolt.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad.leadboltads.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad.leadboltapps.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad.leadboltmobile.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad.madserving.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad.zhidian3g.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ad8.adfarm1.adition.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adadapted.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adchina.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adchina.io"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adcolony.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "addthis.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "addthisedge.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adhouyi.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adinall.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adjust.io"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adlog.flurry.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "admarvel.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adroll.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ads.adadapted.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ads.exosrv.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ads.internal.unity3d.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ads.prd.ie.internal.unity3d.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ads.yandex.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adserver.juicyads.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adservice.sigmob.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adtaily.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adups.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adv.madserving.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adview.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adwo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "adzerk.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ae-gb.mgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "aerserv.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ag-gb.marketgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "agr.voiceads.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "airpush.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "aj-gb.mgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "api.android.dianru.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "api.cmt.mob.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "api.dianru.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "api.exc.mob.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "api.growingio.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "api.leadbolt.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "api.share.mob.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "api.viglink.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "api.youxiaoad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "apihk.growingio.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "app-adforce.jp"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "appadhoc.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "appdriver.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "appdriver.com.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "appsflyer.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "appsrv1.madserving.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "appsrv4.madserving.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "apt.qumi.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "as.casalemedia.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "as.kejet.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "as.kejet.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "avn.innity.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "aw.kejet.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "b.scorecardresearch.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "beacon-us-sjc1.rubiconproject.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "beta.vpon.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "biz.vpon.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "bluekai.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "bs.serving-sys.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "bsch.serving-sys.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "business.inveno.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "c.data.mob.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "c.statcounter.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "c1.keyrun.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "c1.popads.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "c1.statcounter.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "c2.popads.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "c2.statcounter.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cacafly.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cap.touclick.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cas.criteo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "casalemedia.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cast.innity.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cca.mob.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cdn-settings.segment.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cdn.innity.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cdn.jesgoo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cdn.marketgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cdn.media.innity.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cdn.millennialmedia.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cdn.viglink.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cdn1.smartadserver.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cdntips.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "chartboost.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ck.kejet.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "click-cn.plista.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "clicki.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "clk.madserving.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "clk.pdb.madserving.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "clk.taptica.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cmarket.kejet.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cms.quantserve.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cn.pub.vpon.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cnzz.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "code.kejet.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "code11.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "code12.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "col.pagechoice.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "config.kuyun.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "config.mobisage.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "counter.marketgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cpatrk.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "crashapi.growingio.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "creatim.qtmojo.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "criteo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "criteo.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "cut.qumi.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "d8.zedo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dap.pagechoice.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "datacapture.serving-sys.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "devs.data.mob.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dianjoy.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dianru.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dis.crieto.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dis.criteo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dis.us.criteo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dmacore.kejet.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dmacore.kejet.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dmp.kejet.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ds-ll.serving-sys.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ds.serving-sys.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dsp.adfarm1.adition.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dts.akamai.startappexchange.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "dtscout.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ec.kejet.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "edge.quantserve.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "engine.tuia.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "eus.rubiconproject.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "exosrv.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "exp.qumi.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "farm-cn.plista.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "fast-cdn.dianjoy.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "flurry.cachefly.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "flurry.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "fota4.adups.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "fw.vpon.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "gaandroid.talkingdata.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "geo.moatads.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "gepush.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "getui.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "getui.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "giocdn.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "growingio.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "gum.criteo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "guomob.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "hzdmacore.kejet.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "iadsdk.apple.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "igexin.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "images.millennialmedia.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "images.pagechoice.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "images.startappservice.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "img.jizzads.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "imgg.marketgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "imgg.mgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "imp.madserving.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "imp.pdb.madserving.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "init.startappexchange.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "inmobi.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "inmobi.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "inmobi.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "inmobicdn.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "inmobicdn.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "innity.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "innity.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ipinyou.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ironsrc.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "jesgoo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "jira.vpon.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "js.moatads.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "jsc.marketgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "jsc.mgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "juicyads.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "juicyads.in"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "kejet.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "kejet.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "keyrun.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "keyrun.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "kissmetrics.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "kochava.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "krux.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "leadbolt.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "leadboltads.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "leadboltapps.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "leadboltmobile.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "localytics.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "log.aliyuncs.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "logonext.tv.kuyun.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "lp.startapp.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "m.data.mob.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "m.kejet.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "m.vpon.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "madhouse.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "madserving.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "magicwindow.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "main.exoclick.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "malacca.inveno.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "marketgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "mathtag.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "media.trafficfactory.biz"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "media.trafficjunky.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "mediav.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "mfan.iclick.com.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "mgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "miaozhen.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "millennialmedia.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "moatads.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "mobfox.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "mobile-service.segment.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "mobisage.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "mopub.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "motu.pagechoice.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "mxpnl.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "my.mobfox.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "net.rayjump.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "networkbench.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "openx.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "optimized-by.rubiconproject.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "optimizelyapis.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "pagechoice.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "pagechoice.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "pic1.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "pic2.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "pic3.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "pic8.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "pixel.mathtag.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "pixel.quantserve.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "pixel.rubiconproject.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "pixel.tapad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "plista.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "popads.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "proton.flurry.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "pubmatic.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "pubnative.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "px.moatads.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "qtmojo.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "qtmojo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "quantcount.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "quantserve.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "qumi.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "rayjump.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "rcv.jesgoo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "req.startappservice.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "rpc-php.trafficfactory.biz"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "rtax.criteo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "rtb-p.kejet.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "rubiconproject.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "s96.cnzz.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "sb.scorecardresearch.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "scorecardresearch.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "sdk.appadhoc.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "secure-assets.rubiconproject.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "secure-ds.serving-sys.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "secure.quantserve.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "secure.statcounter.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "segment.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "segment.io"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "selfie.snapmobileasia.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "serve.popads.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "serving-sys.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "setting.rayjump.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "sit.pagechoice.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "smaato.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "smartadserver.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "snap.snapmobile.asia"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "snapmobileasia.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "soft.zhidian3g.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "source.youxiaoad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ssl-cdn.media.innity.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ssp.youxiaoad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "sspapi.youxiaoad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ssum.casalemedia.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "st.yandexadexchange.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "st.yengo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "startapp.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "startappexchange.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "startappservice.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "statcounter.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "supersonic.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "supersonicads.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "sync-dsp.ad-m.asia"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "sync.mathtag.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "syndication.exoclick.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "t.growingio.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "tags.growingio.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "talkingdata.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "talkingdata.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "tap-cdn.rubiconproject.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "tap-t.rubiconproject.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "tap.rubiconproject.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "tapad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "tapjoy.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "tapjoy.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "tapjoyads.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "tdcv3.talkingdata.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "tenddata.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "tfogc.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "token.rubiconproject.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "touclick.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "trafficfactory.biz"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "trafficjunky.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "trafficjunky.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "tuia.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "tw.adon.vpon.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "tw.api.vpon.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "tw.pub.vpon.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "u.talkingdata.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "udm.scorecardresearch.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "unityads.unity3d.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "us.bs.serving-sys.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "usr.mgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "usync.aws.rubiconproject.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ver.touclick.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "viglink.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "vista.tgbus.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "vista.tgbusdata.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "voiceads.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "vpon.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "vungle.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "vz-cdn.trafficjunky.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "widget.criteo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "wmcdn.qtmojo.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ws.tapjoyads.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ws.voiceads.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "wsp.marketgid.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww10.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww101.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww11.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww12.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww13.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww202.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww251.smartadserver.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww34.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww346.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww360.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww363.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww366.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww78.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww8.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww881.smartadserver.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "ww9.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "wwv.onetad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "www6.smartadserver.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "yiqifa.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "youxiaoad.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "yun.tuia.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "z.moatads.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "z1.zedo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "zedo.com"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "zhidian3g.cn"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "zlsdk.1rtb.net"
+        },
+        {
+          "kind": "DOMAIN-SUFFIX",
+          "value": "zuimeitianqi.inveno.com"
+        }
+      ]
+    }
   },
   "Telemetry": {
     "attribute": "@telemetry",

@@ -2,9 +2,8 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "bunq.com",
-        "www.bunq.com"
+      "domain_suffix": [
+        "bunq.com"
       ]
     }
   ]

@@ -24,6 +24,7 @@ host-suffix,achat-followers-instagram.com,proxy
 host-suffix,acheter-followers-instagram.com,proxy
 host-suffix,acheterdesfollowersinstagram.com,proxy
 host-suffix,acheterfollowersinstagram.com,proxy
+host-suffix,ads-twitter.com,proxy
 host-suffix,advancediddetection.com,proxy
 host-suffix,airhorn.solutions,proxy
 host-suffix,airhornbot.com,proxy
@@ -846,3 +847,17 @@ host-suffix,wwwmfacebook.com,proxy
 host-suffix,x.com,proxy
 host-suffix,zuckerberg.com,proxy
 host-suffix,zuckerberg.net,proxy
+ip-cidr,91.105.192.0/23,proxy,no-resolve
+ip-cidr,91.108.4.0/22,proxy,no-resolve
+ip-cidr,91.108.8.0/22,proxy,no-resolve
+ip-cidr,91.108.12.0/22,proxy,no-resolve
+ip-cidr,91.108.16.0/22,proxy,no-resolve
+ip-cidr,91.108.20.0/22,proxy,no-resolve
+ip-cidr,91.108.56.0/22,proxy,no-resolve
+ip-cidr,149.154.160.0/20,proxy,no-resolve
+ip-cidr,185.76.151.0/24,proxy,no-resolve
+ip6-cidr,2001:67c:4e8::/48,proxy,no-resolve
+ip6-cidr,2001:b28:f23c::/48,proxy,no-resolve
+ip6-cidr,2001:b28:f23d::/48,proxy,no-resolve
+ip6-cidr,2001:b28:f23f::/48,proxy,no-resolve
+ip6-cidr,2a0a:f280::/32,proxy,no-resolve

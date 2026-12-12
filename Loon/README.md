@@ -6,21 +6,21 @@
 
 | 规则 | 规则条数 | 说明 | Loon |
 | :---: | :---: | :---: | :---: |
-| AI Intl | 264 | 国际 AI 平台与开发者服务 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/AI%20Intl.lsr) |
+| AI Intl | 278 | 国际 AI 平台与开发者服务 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/AI%20Intl.lsr) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Games%20Intl.lsr) |
 | News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/News-Intl.lsr) |
 | Media Intl | 1,130 | 国际影视、音乐、播客与非新闻直播 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Media%20Intl.lsr) |
-| Social Intl | 848 | 国际社交、即时通信与社区 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Social%20Intl.lsr) |
-| Payments Intl | 627 | 国际支付、收单、电子钱包与汇款服务 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Payments%20Intl.lsr) |
-| Crypto | 283 | 加密资产平台、钱包与相关网络服务 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Crypto.lsr) |
-| Banks | 622 | 各国和地区的知名银行服务，排除中国大陆 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Banks.lsr) |
+| Social Intl | 863 | 国际社交、即时通信与社区 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Social%20Intl.lsr) |
+| Payments Intl | 827 | 国际支付、收单、电子钱包与汇款服务 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Payments%20Intl.lsr) |
+| Crypto | 317 | 加密资产平台、钱包与相关网络服务 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Crypto.lsr) |
+| Banks | 625 | 各国和地区的知名银行服务，排除中国大陆 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Banks.lsr) |
 
 ## 🏠 直连集合
 
 | 规则 | 规则条数 | 说明 | Loon |
 | :---: | :---: | :---: | :---: |
-| China | 53,441 | 本土与外国企业大陆业务的直连合集 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China.lsr) |
-| China-Native | 47,718 | 中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China-Native.lsr) |
+| China | 53,424 | 本土与外国企业大陆业务的直连合集 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China.lsr) |
+| China-Native | 47,701 | 中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China-Native.lsr) |
 | Foreign Direct | 294 | 外国企业在中国大陆运营的业务 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Foreign%20Direct.lsr) |
 
 ## 🛡️ 拦截集合
@@ -28,7 +28,7 @@
 | 规则 | 规则条数 | Loon |
 | :---: | :---: | :---: |
 | pcdn | 170 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/pcdn.lsr) |
-| Ads | 841 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ads.lsr) |
+| Ads | 983 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ads.lsr) |
 | Telemetry | 45 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Telemetry.lsr) |
 
 ## 📋 平台细则
@@ -59,24 +59,26 @@
 | ABC News US | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ABC%20News%20US.lsr) |
 | Abema | 21 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Abema.lsr) |
 | ABN AMRO NL | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ABN%20AMRO%20NL.lsr) |
+| Ace Money Transfer | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ace%20Money%20Transfer.lsr) |
 | acfun | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/acfun.lsr) |
 | Activision | 21 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Activision.lsr) |
 | Activision Blizzard | 52 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Activision%20Blizzard.lsr) |
 | Adidas CN | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Adidas%20CN.lsr) |
 | Adyen | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Adyen.lsr) |
 | afdian | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/afdian.lsr) |
-| Affirm | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Affirm.lsr) |
+| Affirm | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Affirm.lsr) |
 | AFP | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/AFP.lsr) |
-| Afterpay | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Afterpay.lsr) |
+| Afterpay | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Afterpay.lsr) |
 | agora | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/agora.lsr) |
 | aiqicha | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/aiqicha.lsr) |
 | airchina | 12 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/airchina.lsr) |
 | aisiku | 14 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/aisiku.lsr) |
 | aixcoder | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/aixcoder.lsr) |
+| AJ Bell | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/AJ%20Bell.lsr) |
 | akiko | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/akiko.lsr) |
 | Al Jazeera | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Al%20Jazeera.lsr) |
-| Alchemy | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alchemy.lsr) |
-| Alibaba | 338 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alibaba.lsr) |
+| Alchemy | 2 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alchemy.lsr) |
+| Alibaba | 337 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alibaba.lsr) |
 | Alibaba Cloud | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alibaba%20Cloud.lsr) |
 | aligames | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/aligames.lsr) |
 | Alipay | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alipay.lsr) |
@@ -84,6 +86,7 @@
 | Alipay MO | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alipay%20MO.lsr) |
 | Aliyun | 63 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Aliyun.lsr) |
 | aliyun-drive | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/aliyun-drive.lsr) |
+| Alma | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alma.lsr) |
 | amap | 11 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/amap.lsr) |
 | Amazon Luna | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Amazon%20Luna.lsr) |
 | Amazon Music | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Amazon%20Music.lsr) |
@@ -93,7 +96,7 @@
 | anker | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/anker.lsr) |
 | Ankr | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ankr.lsr) |
 | Ant Afu | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ant%20Afu.lsr) |
-| Anthropic | 23 | 2026/12/12 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Anthropic.lsr) |
+| Anthropic | 27 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Anthropic.lsr) |
 | ANZ AU | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ANZ%20AU.lsr) |
 | AP News | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/AP%20News.lsr) |
 | apifox | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/apifox.lsr) |
@@ -106,13 +109,15 @@
 | Apple Podcasts | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Apple%20Podcasts.lsr) |
 | Apple TV Plus | 8 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Apple%20TV%20Plus.lsr) |
 | Appledaily | 32 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Appledaily.lsr) |
+| AppleUpdate | 5 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/AppleUpdate.lsr) |
 | applysquare | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/applysquare.lsr) |
-| Arbiscan | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Arbiscan.lsr) |
+| Arbiscan | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Arbiscan.lsr) |
 | Archiveofourown | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Archiveofourown.lsr) |
 | ArtStation | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ArtStation.lsr) |
 | Asahi Shimbun | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Asahi%20Shimbun.lsr) |
 | askdiandian | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/askdiandian.lsr) |
 | Asproex | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Asproex.lsr) |
+| Atlantic Money | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Atlantic%20Money.lsr) |
 | Attwatchtv | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Attwatchtv.lsr) |
 | Audible | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Audible.lsr) |
 | Augment Code | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Augment%20Code.lsr) |
@@ -120,6 +125,8 @@
 | AWS CN | 26 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/AWS%20CN.lsr) |
 | Axios | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Axios.lsr) |
 | b3log | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/b3log.lsr) |
+| Backpack Exchange | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Backpack%20Exchange.lsr) |
+| Backpack Wallet | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Backpack%20Wallet.lsr) |
 | Bahamut | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bahamut.lsr) |
 | Baichuan | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Baichuan.lsr) |
 | Baidu | 80 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Baidu.lsr) |
@@ -137,6 +144,7 @@
 | Barclays GB | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Barclays%20GB.lsr) |
 | Barrons | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Barrons.lsr) |
 | Base Network | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Base%20Network.lsr) |
+| Basescan | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Basescan.lsr) |
 | BattlEye | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/BattlEye.lsr) |
 | BBC | 28 | 2026/12/12 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/BBC.lsr) |
 | beisen | 8 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/beisen.lsr) |
@@ -146,17 +154,22 @@
 | Bethesda | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bethesda.lsr) |
 | Bilibili | 49 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bilibili.lsr) |
 | Bilibili Intl | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bilibili%20Intl.lsr) |
-| Binance | 45 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Binance.lsr) |
+| Billie | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Billie.lsr) |
+| Binance | 48 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Binance.lsr) |
+| Birdeye | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Birdeye.lsr) |
 | bitauto | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/bitauto.lsr) |
 | Bitcoin | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bitcoin.lsr) |
 | Bitfinex | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bitfinex.lsr) |
 | bitFlyer | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/bitFlyer.lsr) |
-| Bitget | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bitget.lsr) |
+| Bitget | 2 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bitget.lsr) |
+| BitMart | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/BitMart.lsr) |
 | Bitsquare | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bitsquare.lsr) |
 | Bitstamp | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bitstamp.lsr) |
+| Bitunix | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bitunix.lsr) |
 | bjyouth | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/bjyouth.lsr) |
 | Black Forest Labs | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Black%20Forest%20Labs.lsr) |
 | Blizzard | 25 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Blizzard.lsr) |
+| BloFin | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/BloFin.lsr) |
 | Bloomberg | 61 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bloomberg.lsr) |
 | Blue Archive | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Blue%20Archive.lsr) |
 | bluepoch | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/bluepoch.lsr) |
@@ -171,10 +184,12 @@
 | bootcdn | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/bootcdn.lsr) |
 | Boxun | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Boxun.lsr) |
 | Braintree | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Braintree.lsr) |
-| Bunq NL | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bunq%20NL.lsr) |
+| BscScan | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/BscScan.lsr) |
+| Bunq NL | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bunq%20NL.lsr) |
 | Bushiroad | 32 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bushiroad.lsr) |
+| Business Allow | 28 | 2026/12/12 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Business%20Allow.lsr) |
 | Business Insider | 16 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Business%20Insider.lsr) |
-| Bybit | 20 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bybit.lsr) |
+| Bybit | 25 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bybit.lsr) |
 | ByteDance | 845 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ByteDance.lsr) |
 | ByteDance AI Intl | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ByteDance%20AI%20Intl.lsr) |
 | C-SPAN | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/C-SPAN.lsr) |
@@ -195,12 +210,14 @@
 | CD Projekt | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/CD%20Projekt.lsr) |
 | Cerebras | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Cerebras.lsr) |
 | Chainlink | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Chainlink.lsr) |
+| Chainlist | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Chainlist.lsr) |
 | changyou | 9 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/changyou.lsr) |
 | chaoxing | 35 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/chaoxing.lsr) |
 | Chatterfly | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Chatterfly.lsr) |
 | Checkout.com | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Checkout.com.lsr) |
 | cheetahmobile | 11 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/cheetahmobile.lsr) |
 | Chesscom | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Chesscom.lsr) |
+| Chime | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Chime.lsr) |
 | China Construction Bank | 14 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China%20Construction%20Bank.lsr) |
 | China Education | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China%20Education.lsr) |
 | China Government | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China%20Government.lsr) |
@@ -214,6 +231,7 @@
 | chinatower | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/chinatower.lsr) |
 | chinaunicom | 20 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/chinaunicom.lsr) |
 | chinaz | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/chinaz.lsr) |
+| Chip | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Chip.lsr) |
 | CIBC CA | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/CIBC%20CA.lsr) |
 | Citi HK | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Citi%20HK.lsr) |
 | Citibank CN | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Citibank%20CN.lsr) |
@@ -223,6 +241,7 @@
 | Civitai | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Civitai.lsr) |
 | ciweimao | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ciweimao.lsr) |
 | ClawHub Mirror | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ClawHub%20Mirror.lsr) |
+| Clearpay | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Clearpay.lsr) |
 | Cloudflare AI Gateway | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Cloudflare%20AI%20Gateway.lsr) |
 | Cloudflare CN | 18 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Cloudflare%20CN.lsr) |
 | Clubhouse | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Clubhouse.lsr) |
@@ -237,6 +256,7 @@
 | CodeRabbit | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/CodeRabbit.lsr) |
 | coding | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/coding.lsr) |
 | Cohere | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Cohere.lsr) |
+| CoinEx | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/CoinEx.lsr) |
 | CoinGecko | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/CoinGecko.lsr) |
 | CoinMarketCap | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/CoinMarketCap.lsr) |
 | Coinone | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Coinone.lsr) |
@@ -247,6 +267,7 @@
 | Compound | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Compound.lsr) |
 | coolapk | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/coolapk.lsr) |
 | Copymanga | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Copymanga.lsr) |
+| Cosmos Network | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Cosmos%20Network.lsr) |
 | cowlevel | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/cowlevel.lsr) |
 | cowtransfer | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/cowtransfer.lsr) |
 | Coze Intl | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Coze%20Intl.lsr) |
@@ -254,9 +275,13 @@
 | csdn | 16 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/csdn.lsr) |
 | Ctrip | 29 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ctrip.lsr) |
 | ctyun | 67 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ctyun.lsr) |
+| Currencies Direct | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Currencies%20Direct.lsr) |
+| CurrencyFair | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/CurrencyFair.lsr) |
+| Current | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Current.lsr) |
 | Currenxie | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Currenxie.lsr) |
 | CurseForge | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/CurseForge.lsr) |
 | Cursor | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Cursor.lsr) |
+| Curve Card | 2 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Curve%20Card.lsr) |
 | Curve Finance | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Curve%20Finance.lsr) |
 | Cygames | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Cygames.lsr) |
 | Dailymail | 17 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Dailymail.lsr) |
@@ -274,6 +299,7 @@
 | DeepWiki | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/DeepWiki.lsr) |
 | Deezer | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Deezer.lsr) |
 | DeFiLlama | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/DeFiLlama.lsr) |
+| DEGIRO | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/DEGIRO.lsr) |
 | Dell CN | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Dell%20CN.lsr) |
 | deppon | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/deppon.lsr) |
 | Der Spiegel | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Der%20Spiegel.lsr) |
@@ -282,6 +308,7 @@
 | Deviantart | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Deviantart.lsr) |
 | Devin | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Devin.lsr) |
 | dewu | 44 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/dewu.lsr) |
+| DexScreener | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/DexScreener.lsr) |
 | DiDi | 8 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/DiDi.lsr) |
 | Dify Intl | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Dify%20Intl.lsr) |
 | Diners Club | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Diners%20Club.lsr) |
@@ -325,9 +352,11 @@
 | Espn | 11 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Espn.lsr) |
 | espressif | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/espressif.lsr) |
 | Ethereum | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ethereum.lsr) |
+| eToro | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/eToro.lsr) |
 | Eurogamer | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Eurogamer.lsr) |
 | Euronews | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Euronews.lsr) |
 | everbright | 15 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/everbright.lsr) |
+| Exodus | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Exodus.lsr) |
 | Facebook | 394 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Facebook.lsr) |
 | Facebook Messenger | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Facebook%20Messenger.lsr) |
 | FACEIT | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/FACEIT.lsr) |
@@ -339,9 +368,12 @@
 | Feishu | 84 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Feishu.lsr) |
 | fengxing | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/fengxing.lsr) |
 | Ficbook | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ficbook.lsr) |
+| Fidelity UK | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Fidelity%20UK.lsr) |
+| Finance Shared Endpoints | 6 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Finance%20Shared%20Endpoints.lsr) |
 | Financial Times | 22 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Financial%20Times.lsr) |
 | Fireworks AI | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Fireworks%20AI.lsr) |
 | Flipboard | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Flipboard.lsr) |
+| Floa | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Floa.lsr) |
 | flowus | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/flowus.lsr) |
 | focuschina | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/focuschina.lsr) |
 | Forbes | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Forbes.lsr) |
@@ -350,6 +382,7 @@
 | Fox | 245 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Fox.lsr) |
 | Fox News | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Fox%20News.lsr) |
 | fqnovel | 32 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/fqnovel.lsr) |
+| Freetrade | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Freetrade.lsr) |
 | Ftv | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ftv.lsr) |
 | Fusion Bank HK | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Fusion%20Bank%20HK.lsr) |
 | Gaijin | 13 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Gaijin.lsr) |
@@ -359,11 +392,12 @@
 | Gannett | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Gannett.lsr) |
 | Garena | 16 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Garena.lsr) |
 | Gate IO | 8 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Gate%20IO.lsr) |
+| GeckoTerminal | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/GeckoTerminal.lsr) |
 | geetest | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/geetest.lsr) |
 | GeForce NOW | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/GeForce%20NOW.lsr) |
 | Gemini | 57 | 2026/12/12 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Gemini.lsr) |
 | Gemini Exchange | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Gemini%20Exchange.lsr) |
-| getui | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/getui.lsr) |
+| getui | 3 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/getui.lsr) |
 | Gimy | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Gimy.lsr) |
 | gitee | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/gitee.lsr) |
 | GitHub Copilot | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/GitHub%20Copilot.lsr) |
@@ -379,7 +413,7 @@
 | gree | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/gree.lsr) |
 | Groq | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Groq.lsr) |
 | Ground News | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ground%20News.lsr) |
-| growingio | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/growingio.lsr) |
+| growingio | 4 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/growingio.lsr) |
 | GRYPHLINE | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/GRYPHLINE.lsr) |
 | Guo | 21 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Guo.lsr) |
 | guokr | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/guokr.lsr) |
@@ -391,6 +425,7 @@
 | Hang Seng HK | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Hang%20Seng%20HK.lsr) |
 | hanyi | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/hanyi.lsr) |
 | Happy Horse | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Happy%20Horse.lsr) |
+| Hargreaves Lansdown | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Hargreaves%20Lansdown.lsr) |
 | Harpercollins | 20 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Harpercollins.lsr) |
 | HashKey Exchange | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/HashKey%20Exchange.lsr) |
 | Helius | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Helius.lsr) |
@@ -438,8 +473,11 @@
 | Infura | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Infura.lsr) |
 | Initium Media | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Initium%20Media.lsr) |
 | Instagram | 72 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Instagram.lsr) |
+| Instarem | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Instarem.lsr) |
 | Intel CN | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Intel%20CN.lsr) |
+| Interactive Investor | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Interactive%20Investor.lsr) |
 | intsig | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/intsig.lsr) |
+| InvestEngine | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/InvestEngine.lsr) |
 | ipip | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ipip.lsr) |
 | iQIYI | 9 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/iQIYI.lsr) |
 | iQIYI Intl | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/iQIYI%20Intl.lsr) |
@@ -447,6 +485,7 @@
 | Itch IO | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Itch%20IO.lsr) |
 | Itunes | 48 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Itunes.lsr) |
 | Iyf | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Iyf.lsr) |
+| J.P. Morgan Personal Investing | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/J.P.%20Morgan%20Personal%20Investing.lsr) |
 | Japan Times | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Japan%20Times.lsr) |
 | Jasper | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Jasper.lsr) |
 | JD | 243 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/JD.lsr) |
@@ -461,7 +500,7 @@
 | JPMorgan Chase US | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/JPMorgan%20Chase%20US.lsr) |
 | jtexpress | 22 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/jtexpress.lsr) |
 | juejin | 12 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/juejin.lsr) |
-| Jupiter Crypto | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Jupiter%20Crypto.lsr) |
+| Jupiter Crypto | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Jupiter%20Crypto.lsr) |
 | jushuitan | 24 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/jushuitan.lsr) |
 | jutongbao | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/jutongbao.lsr) |
 | KakaoTalk | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/KakaoTalk.lsr) |
@@ -470,7 +509,7 @@
 | KB Bank KR | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/KB%20Bank%20KR.lsr) |
 | kechuang | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/kechuang.lsr) |
 | keep | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/keep.lsr) |
-| Keplr | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Keplr.lsr) |
+| Keplr | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Keplr.lsr) |
 | Keybase | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Keybase.lsr) |
 | Keystone | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Keystone.lsr) |
 | Kick | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Kick.lsr) |
@@ -482,18 +521,19 @@
 | Kinopoisk | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Kinopoisk.lsr) |
 | KKBOX | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/KKBOX.lsr) |
 | KKTV | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/KKTV.lsr) |
-| Klarna | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Klarna.lsr) |
+| Klarna | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Klarna.lsr) |
 | Kling AI | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Kling%20AI.lsr) |
 | Konami | 19 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Konami.lsr) |
 | koolearn | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/koolearn.lsr) |
 | Kotaku | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Kotaku.lsr) |
 | Kraken | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Kraken.lsr) |
+| Kriya | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Kriya.lsr) |
 | ku6 | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ku6.lsr) |
 | kuaidi100 | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/kuaidi100.lsr) |
 | kuaikan | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/kuaikan.lsr) |
 | Kuaishou | 31 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Kuaishou.lsr) |
 | kuaiyikeji | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/kuaiyikeji.lsr) |
-| KuCoin | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/KuCoin.lsr) |
+| KuCoin | 4 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/KuCoin.lsr) |
 | kugou | 16 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/kugou.lsr) |
 | Kuro Games | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Kuro%20Games.lsr) |
 | Kuro Games Intl | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Kuro%20Games%20Intl.lsr) |
@@ -505,10 +545,13 @@
 | lanzou | 28 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/lanzou.lsr) |
 | Lark Intl | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Lark%20Intl.lsr) |
 | Lastfm | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Lastfm.lsr) |
+| LBank | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/LBank.lsr) |
 | le | 9 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/le.lsr) |
 | Le Monde | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Le%20Monde.lsr) |
-| Ledger | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ledger.lsr) |
+| Ledger | 2 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ledger.lsr) |
+| LemFi | 2 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/LemFi.lsr) |
 | Lemon Squeezy | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Lemon%20Squeezy.lsr) |
+| Lemonade | 2 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Lemonade.lsr) |
 | lenovo | 61 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/lenovo.lsr) |
 | lianjia | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/lianjia.lsr) |
 | Liberty Times | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Liberty%20Times.lsr) |
@@ -516,6 +559,7 @@
 | Lido | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Lido.lsr) |
 | liepin | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/liepin.lsr) |
 | Lighter | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Lighter.lsr) |
+| Lightyear | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Lightyear.lsr) |
 | Likee | 35 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Likee.lsr) |
 | linakesi | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/linakesi.lsr) |
 | LINE | 20 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/LINE.lsr) |
@@ -530,6 +574,7 @@
 | Londonreal | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Londonreal.lsr) |
 | Lowiro | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Lowiro.lsr) |
 | Luma Labs | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Luma%20Labs.lsr) |
+| Lunar Bank | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Lunar%20Bank.lsr) |
 | mafengwo | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/mafengwo.lsr) |
 | Mainichi Shimbun | 10 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Mainichi%20Shimbun.lsr) |
 | Manhuagui | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Manhuagui.lsr) |
@@ -556,7 +601,7 @@
 | Meituan | 19 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Meituan.lsr) |
 | meizu | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/meizu.lsr) |
 | Mempool Space | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Mempool%20Space.lsr) |
-| Meta AI | 8 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Meta%20AI.lsr) |
+| Meta AI | 15 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Meta%20AI.lsr) |
 | Metacritic | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Metacritic.lsr) |
 | MetaLaw | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MetaLaw.lsr) |
 | MetaMask | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MetaMask.lsr) |
@@ -565,7 +610,7 @@
 | miaomiaozhe | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/miaomiaozhe.lsr) |
 | Miaoyan AI | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Miaoyan%20AI.lsr) |
 | Microsoft CN | 101 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Microsoft%20CN.lsr) |
-| Microsoft Copilot | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Microsoft%20Copilot.lsr) |
+| Microsoft Copilot | 7 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Microsoft%20Copilot.lsr) |
 | midea | 13 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/midea.lsr) |
 | Midjourney | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Midjourney.lsr) |
 | miHoYo | 15 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/miHoYo.lsr) |
@@ -580,7 +625,12 @@
 | mogujie | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/mogujie.lsr) |
 | Mojang | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Mojang.lsr) |
 | moji | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/moji.lsr) |
-| Monzo GB | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Monzo%20GB.lsr) |
+| Mondu | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Mondu.lsr) |
+| Monese | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Monese.lsr) |
+| Moneybox | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Moneybox.lsr) |
+| Moneyfarm | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Moneyfarm.lsr) |
+| MoneyGram | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MoneyGram.lsr) |
+| Monzo GB | 2 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Monzo%20GB.lsr) |
 | moonvy | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/moonvy.lsr) |
 | Mox Bank HK | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Mox%20Bank%20HK.lsr) |
 | MUBI | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MUBI.lsr) |
@@ -590,6 +640,7 @@
 | myTV SUPER | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/myTV%20SUPER.lsr) |
 | N26 DE | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/N26%20DE.lsr) |
 | NAB AU | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/NAB%20AU.lsr) |
+| Nala | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Nala.lsr) |
 | Nansen | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Nansen.lsr) |
 | narwal | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/narwal.lsr) |
 | Nationalgeographic | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Nationalgeographic.lsr) |
@@ -619,10 +670,11 @@
 | Now | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Now.lsr) |
 | nowcoder | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/nowcoder.lsr) |
 | NPR | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/NPR.lsr) |
+| Nutmeg | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Nutmeg.lsr) |
 | Nypost | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Nypost.lsr) |
 | Oan | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Oan.lsr) |
 | OCBC SG | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/OCBC%20SG.lsr) |
-| OFX | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/OFX.lsr) |
+| OFX | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/OFX.lsr) |
 | OK | 19 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/OK.lsr) |
 | okjike | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/okjike.lsr) |
 | Okko | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Okko.lsr) |
@@ -647,16 +699,20 @@
 | Pandora | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Pandora.lsr) |
 | Paramount Plus | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Paramount%20Plus.lsr) |
 | Patreon | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Patreon.lsr) |
+| PayItMonthly | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/PayItMonthly.lsr) |
 | Payoneer | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Payoneer.lsr) |
 | PayPal | 232 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/PayPal.lsr) |
 | PayPal CN | 12 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/PayPal%20CN.lsr) |
+| PayPo | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/PayPo.lsr) |
+| Paysend | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Paysend.lsr) |
 | Pbs | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Pbs.lsr) |
 | PC Gamer | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/PC%20Gamer.lsr) |
 | Peacock | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Peacock.lsr) |
 | Perplexity | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Perplexity.lsr) |
 | petrochina | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/petrochina.lsr) |
 | pgyer | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/pgyer.lsr) |
-| Phantom | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Phantom.lsr) |
+| Phantom | 2 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Phantom.lsr) |
+| Phemex | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Phemex.lsr) |
 | phoenix | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/phoenix.lsr) |
 | Pika | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Pika.lsr) |
 | Pinduoduo | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Pinduoduo.lsr) |
@@ -667,11 +723,14 @@
 | Pinterest | 52 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Pinterest.lsr) |
 | Pixiv | 10 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Pixiv.lsr) |
 | PlayStation | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/PlayStation.lsr) |
+| Plum | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Plum.lsr) |
 | Pluto TV | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Pluto%20TV.lsr) |
 | Pocket Casts | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Pocket%20Casts.lsr) |
 | Poe | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Poe.lsr) |
 | Politico | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Politico.lsr) |
+| PollenPay | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/PollenPay.lsr) |
 | Polygon Games | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Polygon%20Games.lsr) |
+| PolygonScan | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/PolygonScan.lsr) |
 | Polymarket | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Polymarket.lsr) |
 | polyv | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/polyv.lsr) |
 | pptv | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/pptv.lsr) |
@@ -680,6 +739,7 @@
 | Project Moon | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Project%20Moon.lsr) |
 | Project Sekai | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Project%20Sekai.lsr) |
 | PUBG | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/PUBG.lsr) |
+| Public.com | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Public.com.lsr) |
 | qcc | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/qcc.lsr) |
 | qianxin | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/qianxin.lsr) |
 | qihoo360 | 106 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/qihoo360.lsr) |
@@ -690,34 +750,36 @@
 | qixin | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/qixin.lsr) |
 | Qobuz | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Qobuz.lsr) |
 | Qoder | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Qoder.lsr) |
-| QQ | 9 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/QQ.lsr) |
+| QQ | 12 | 2026/12/12 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/QQ.lsr) |
 | Quark CueMe | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Quark%20CueMe.lsr) |
-| QuickNode | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/QuickNode.lsr) |
+| QuickNode | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/QuickNode.lsr) |
 | Quora | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Quora.lsr) |
 | qweather | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/qweather.lsr) |
 | Qwen | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Qwen.lsr) |
 | Qwen Intl | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Qwen%20Intl.lsr) |
-| Rabby | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Rabby.lsr) |
+| Rabby | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Rabby.lsr) |
 | Radiko | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Radiko.lsr) |
 | Radio Free Asia | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Radio%20Free%20Asia.lsr) |
-| Rainbow | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Rainbow.lsr) |
+| Rainbow | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Rainbow.lsr) |
 | Rakuten Bank JP | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Rakuten%20Bank%20JP.lsr) |
-| Raydium | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Raydium.lsr) |
+| Raydium | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Raydium.lsr) |
 | RBC CA | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/RBC%20CA.lsr) |
 | Reagroup | 32 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Reagroup.lsr) |
 | Realclear | 17 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Realclear.lsr) |
 | Reddit | 12 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Reddit.lsr) |
 | Rednote Intl | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Rednote%20Intl.lsr) |
 | RedotPay | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/RedotPay.lsr) |
-| Remitly | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Remitly.lsr) |
+| Remitly | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Remitly.lsr) |
 | renren | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/renren.lsr) |
 | Replicate | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Replicate.lsr) |
 | Replit | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Replit.lsr) |
 | Reuters | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Reuters.lsr) |
 | RFE RL | 30 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/RFE%20RL.lsr) |
 | RFI | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/RFI.lsr) |
+| Ria Money Transfer | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ria%20Money%20Transfer.lsr) |
 | Riot CN | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Riot%20CN.lsr) |
 | Riot Games | 52 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Riot%20Games.lsr) |
+| Robinhood | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Robinhood.lsr) |
 | Roblox | 51 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Roblox.lsr) |
 | Rockstar Games | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Rockstar%20Games.lsr) |
 | Roku | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Roku.lsr) |
@@ -730,7 +792,7 @@
 | Runway | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Runway.lsr) |
 | Rutube | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Rutube.lsr) |
 | RWKV | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/RWKV.lsr) |
-| Safe Wallet | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Safe%20Wallet.lsr) |
+| Safe Wallet | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Safe%20Wallet.lsr) |
 | Safepal | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Safepal.lsr) |
 | SafeSkill | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SafeSkill.lsr) |
 | sakurafrp | 58 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/sakurafrp.lsr) |
@@ -738,20 +800,26 @@
 | Samsung CN | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Samsung%20CN.lsr) |
 | Sankei | 30 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Sankei.lsr) |
 | Santander | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Santander.lsr) |
+| Saxo Bank | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Saxo%20Bank.lsr) |
 | Sberbank RU | 15 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Sberbank%20RU.lsr) |
+| Scalable Capital | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Scalable%20Capital.lsr) |
+| Scalapay | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Scalapay.lsr) |
 | Scale AI | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Scale%20AI.lsr) |
 | schoopia | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/schoopia.lsr) |
 | SCMP | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SCMP.lsr) |
 | seasun | 8 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/seasun.lsr) |
 | Sega | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Sega.lsr) |
 | segmentfault | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/segmentfault.lsr) |
+| Sendwave | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Sendwave.lsr) |
 | SenseAvatar | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SenseAvatar.lsr) |
 | SenseCore | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SenseCore.lsr) |
 | SenseFoundry | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SenseFoundry.lsr) |
 | SenseNova | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SenseNova.lsr) |
 | SenseTime | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SenseTime.lsr) |
+| SeQura | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SeQura.lsr) |
 | Session Messenger | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Session%20Messenger.lsr) |
 | Setn | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Setn.lsr) |
+| Sezzle | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Sezzle.lsr) |
 | SF Express | 15 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SF%20Express.lsr) |
 | shanbay | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/shanbay.lsr) |
 | Shinhan Bank KR | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Shinhan%20Bank%20KR.lsr) |
@@ -774,20 +842,24 @@
 | Snapchat | 8 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Snapchat.lsr) |
 | SNK | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SNK.lsr) |
 | snodehome | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/snodehome.lsr) |
+| SoFi US | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SoFi%20US.lsr) |
 | sogou | 32 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/sogou.lsr) |
 | sohu | 18 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/sohu.lsr) |
-| Solscan | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Solscan.lsr) |
+| Solflare | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Solflare.lsr) |
+| Solscan | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Solscan.lsr) |
 | Sonemic | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Sonemic.lsr) |
 | Sony Bank JP | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Sony%20Bank%20JP.lsr) |
 | Sonypictures | 14 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Sonypictures.lsr) |
 | SoundCloud | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SoundCloud.lsr) |
 | Soundofhope | 8 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Soundofhope.lsr) |
+| Splitit | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Splitit.lsr) |
 | Spotify | 24 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Spotify.lsr) |
 | Square | 12 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Square.lsr) |
 | Square Enix | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Square%20Enix.lsr) |
 | Stability AI | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Stability%20AI.lsr) |
 | Stack Exchange | 25 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Stack%20Exchange.lsr) |
 | stage1st | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/stage1st.lsr) |
+| Stake | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Stake.lsr) |
 | Starbucks CN | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Starbucks%20CN.lsr) |
 | Starling Bank GB | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Starling%20Bank%20GB.lsr) |
 | Starplus | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Starplus.lsr) |
@@ -801,30 +873,36 @@
 | sto-express | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/sto-express.lsr) |
 | Straits Times | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Straits%20Times.lsr) |
 | Straitsx | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Straitsx.lsr) |
-| Stripe | 8 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Stripe.lsr) |
+| Stripe | 170 | 2026/12/12 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Stripe.lsr) |
 | Subscene | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Subscene.lsr) |
 | Substack | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Substack.lsr) |
 | suishouji | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/suishouji.lsr) |
 | sumkoo | 10 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/sumkoo.lsr) |
+| Sunbit | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Sunbit.lsr) |
 | suning | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/suning.lsr) |
 | Suno | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Suno.lsr) |
 | Supercell | 23 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Supercell.lsr) |
+| Swissquote | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Swissquote.lsr) |
 | sxl | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/sxl.lsr) |
+| Tabby | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tabby.lsr) |
 | taihe | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/taihe.lsr) |
 | taikang | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/taikang.lsr) |
 | Take-Two 2K | 17 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Take-Two%202K.lsr) |
+| Tamara | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tamara.lsr) |
+| Tangem | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tangem.lsr) |
 | Taobao | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Taobao.lsr) |
 | taomee | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/taomee.lsr) |
 | TapNow AI | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TapNow%20AI.lsr) |
 | TapTap | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TapTap.lsr) |
 | TapTap Intl | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TapTap%20Intl.lsr) |
+| TapTap Send | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TapTap%20Send.lsr) |
 | Tbank Ru RU | 110 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tbank%20Ru%20RU.lsr) |
 | tcl | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/tcl.lsr) |
 | teambition | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/teambition.lsr) |
 | TeamSpeak | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TeamSpeak.lsr) |
-| Telegram | 19 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Telegram.lsr) |
-| Tencent | 556 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent.lsr) |
-| Tencent Cloud | 290 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent%20Cloud.lsr) |
+| Telegram | 33 | 2026/12/12 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Telegram.lsr) |
+| Tencent | 557 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent.lsr) |
+| Tencent Cloud | 289 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent%20Cloud.lsr) |
 | Tencent Games | 84 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent%20Games.lsr) |
 | Tencent Games Intl | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent%20Games%20Intl.lsr) |
 | Tencent Hunyuan | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent%20Hunyuan.lsr) |
@@ -832,7 +910,7 @@
 | Tencent SkillHub | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent%20SkillHub.lsr) |
 | Tencent Yuanbao | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent%20Yuanbao.lsr) |
 | Tencent Yuanqi | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent%20Yuanqi.lsr) |
-| tendcloud | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/tendcloud.lsr) |
+| tendcloud | 2 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/tendcloud.lsr) |
 | Tesla CN | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tesla%20CN.lsr) |
 | tgbus | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/tgbus.lsr) |
 | The Atlantic | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/The%20Atlantic.lsr) |
@@ -845,10 +923,12 @@
 | Thomsonreuters | 32 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Thomsonreuters.lsr) |
 | Threads | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Threads.lsr) |
 | Threema | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Threema.lsr) |
+| Thunes | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Thunes.lsr) |
 | tiancity | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/tiancity.lsr) |
 | Tiangong AI | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tiangong%20AI.lsr) |
 | tianyancha | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/tianyancha.lsr) |
 | Tidal | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tidal.lsr) |
+| Tide | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tide.lsr) |
 | TikTok | 39 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TikTok.lsr) |
 | Time | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Time.lsr) |
 | Tmall | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tmall.lsr) |
@@ -859,10 +939,20 @@
 | TON Network | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TON%20Network.lsr) |
 | tongcheng | 8 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/tongcheng.lsr) |
 | tongfang | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/tongfang.lsr) |
+| Tonhub | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tonhub.lsr) |
+| Tonkeeper | 2 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tonkeeper.lsr) |
+| TorFX | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TorFX.lsr) |
 | Toss Bank KR | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Toss%20Bank%20KR.lsr) |
+| Trade Republic | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trade%20Republic.lsr) |
+| Trading 212 | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trading%20212.lsr) |
 | Trae | 12 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trae.lsr) |
 | Trae Intl | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trae%20Intl.lsr) |
+| TransferGo | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TransferGo.lsr) |
+| TransferMate | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TransferMate.lsr) |
 | Trezor | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trezor.lsr) |
+| TronGrid | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TronGrid.lsr) |
+| TronLink | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TronLink.lsr) |
+| TronScan | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TronScan.lsr) |
 | Truist US | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Truist%20US.lsr) |
 | Trust Bank SG | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trust%20Bank%20SG.lsr) |
 | Trust Wallet | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trust%20Wallet.lsr) |
@@ -872,6 +962,7 @@
 | Tvb | 13 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tvb.lsr) |
 | Tvdb | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tvdb.lsr) |
 | TVer | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TVer.lsr) |
+| Twisto | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Twisto.lsr) |
 | Twitch | 35 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Twitch.lsr) |
 | U-NEXT | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/U-NEXT.lsr) |
 | U.S. Bank US | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/U.S.%20Bank%20US.lsr) |
@@ -881,7 +972,7 @@
 | uc | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/uc.lsr) |
 | ucloud | 54 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ucloud.lsr) |
 | Udio | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Udio.lsr) |
-| umeng | 10 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/umeng.lsr) |
+| umeng | 9 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/umeng.lsr) |
 | UnionPay | 14 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/UnionPay.lsr) |
 | Uniswap | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Uniswap.lsr) |
 | United Daily News | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/United%20Daily%20News.lsr) |
@@ -892,6 +983,7 @@
 | USA Today | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/USA%20Today.lsr) |
 | vancl | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/vancl.lsr) |
 | vaptcha | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/vaptcha.lsr) |
+| Varo Bank | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Varo%20Bank.lsr) |
 | Venmo | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Venmo.lsr) |
 | Verifone | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Verifone.lsr) |
 | vgtime | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/vgtime.lsr) |
@@ -901,6 +993,7 @@
 | Visa CN | 9 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Visa%20CN.lsr) |
 | Visualarts | 14 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Visualarts.lsr) |
 | Viu ViuTV | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Viu%20ViuTV.lsr) |
+| Vivid Money | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Vivid%20Money.lsr) |
 | Vivo | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Vivo.lsr) |
 | VK | 37 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/VK.lsr) |
 | VOA | 48 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/VOA.lsr) |
@@ -921,15 +1014,18 @@
 | wasu | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/wasu.lsr) |
 | Watchout | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Watchout.lsr) |
 | WB Games | 6 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/WB%20Games.lsr) |
+| Wealthify | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Wealthify.lsr) |
 | weathercn | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/weathercn.lsr) |
 | Webnovel | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Webnovel.lsr) |
+| Webull | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Webull.lsr) |
 | Weibo | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Weibo.lsr) |
 | Weibo Intl | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Weibo%20Intl.lsr) |
 | weiphone | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/weiphone.lsr) |
-| Weixin | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Weixin.lsr) |
+| Weixin | 3 | 2026/12/12 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Weixin.lsr) |
 | WeLab Bank HK | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/WeLab%20Bank%20HK.lsr) |
 | Wells Fargo US | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Wells%20Fargo%20US.lsr) |
 | wenshushu | 12 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/wenshushu.lsr) |
+| Western Union | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Western%20Union.lsr) |
 | Westpac AU | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Westpac%20AU.lsr) |
 | WeTV | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/WeTV.lsr) |
 | WhatsApp | 11 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/WhatsApp.lsr) |
@@ -942,14 +1038,15 @@
 | wolai | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/wolai.lsr) |
 | WorkBuddy | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/WorkBuddy.lsr) |
 | Worldpay | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Worldpay.lsr) |
-| WorldRemit | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/WorldRemit.lsr) |
+| WorldRemit | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/WorldRemit.lsr) |
 | WPS | 13 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/WPS.lsr) |
 | Wwe | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Wwe.lsr) |
 | Wynd | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Wynd.lsr) |
-| X Twitter | 23 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/X%20Twitter.lsr) |
-| xAI | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/xAI.lsr) |
+| X Twitter | 24 | 2026/12/12 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/X%20Twitter.lsr) |
+| xAI | 7 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/xAI.lsr) |
 | Xbox | 41 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Xbox.lsr) |
 | xd | 11 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/xd.lsr) |
+| XE | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/XE.lsr) |
 | xedge | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/xedge.lsr) |
 | xiaoheihe | 8 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/xiaoheihe.lsr) |
 | Xiaohongshu | 9 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Xiaohongshu.lsr) |
@@ -958,6 +1055,7 @@
 | Xiezuocat | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Xiezuocat.lsr) |
 | ximalaya | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ximalaya.lsr) |
 | Xoom | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Xoom.lsr) |
+| XTB | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/XTB.lsr) |
 | xueersi | 15 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/xueersi.lsr) |
 | xueqiu | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/xueqiu.lsr) |
 | xunlei | 11 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/xunlei.lsr) |
@@ -968,6 +1066,7 @@
 | YNOproject | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/YNOproject.lsr) |
 | yokaverse | 9 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/yokaverse.lsr) |
 | Yomiuri Shimbun | 13 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Yomiuri%20Shimbun.lsr) |
+| Yonder | 4 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Yonder.lsr) |
 | Yostar Intl | 8 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Yostar%20Intl.lsr) |
 | Youku | 8 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Youku.lsr) |
 | Youku Intl | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Youku%20Intl.lsr) |
@@ -990,15 +1089,18 @@
 | zdns | 12 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/zdns.lsr) |
 | Zee | 22 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Zee.lsr) |
 | Zeetv | 9 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Zeetv.lsr) |
+| Zerion | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Zerion.lsr) |
 | zhangtao | 8 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/zhangtao.lsr) |
 | Zhihe AI | 1 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Zhihe%20AI.lsr) |
 | Zhihu | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Zhihu.lsr) |
 | Zhipu | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Zhipu.lsr) |
 | zhubajie | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/zhubajie.lsr) |
+| Zilch | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Zilch.lsr) |
+| Zip | 1 | 2026/12/13 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Zip.lsr) |
 | ziroom | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ziroom.lsr) |
 | zte | 7 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/zte.lsr) |
 | zto-express | 13 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/zto-express.lsr) |
 | zuoyebang | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/zuoyebang.lsr) |
 | Zynga | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Zynga.lsr) |
 
-[致谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)
+[特别鸣谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)

@@ -4,6 +4,7 @@ domain_suffix_set:
   - acctdns.com
   - acctdns.net
   - acimg.cn
+  - ad.weixin.qq.com
   - aegis.qq.com
   - aireads.cn
   - aitransfy.com
@@ -31,7 +32,6 @@ domain_suffix_set:
   - cdngot.com
   - cdntip.com
   - cdntips.com
-  - cdntips.net
   - cdnv1.cn
   - cdnv2.cn
   - cdnv3.cn
@@ -102,6 +102,7 @@ domain_suffix_set:
   - doh.pub
   - dot.pub
   - dothework.cn
+  - e.qq.com
   - ectencent.cn
   - ectencent.com.cn
   - edgeone.cool
@@ -145,6 +146,7 @@ domain_suffix_set:
   - gclouddolphin.com
   - gcloudsdk.com
   - gcloudsvcs.com
+  - gdt.qq.com
   - ggoplay.com
   - ggowan.com
   - gitdrone.cn
@@ -468,7 +470,6 @@ domain_suffix_set:
   - texasholdemcup.cn
   - texasholdemcup.com
   - texasholdemcup.net
-  - tfogc.com
   - tgovcloud.com
   - tidaas.com
   - timatrix.com.cn

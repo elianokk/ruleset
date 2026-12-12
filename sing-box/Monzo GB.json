@@ -4,6 +4,9 @@
     {
       "domain": [
         "monzo.com"
+      ],
+      "domain_suffix": [
+        "monzo.me"
       ]
     }
   ]

@@ -4,7 +4,6 @@ domain_set:
   - bank.za.group
   - barclays.co.uk
   - bnu.com.mo
-  - bunq.com
   - capitalone.com
   - chase.com
   - cibc.com
@@ -39,7 +38,6 @@ domain_set:
   - www.abnamro.com
   - www.anz.com.au
   - www.barclays.co.uk
-  - www.bunq.com
   - www.capitalone.com
   - www.chase.com
   - www.cibc.com
@@ -146,6 +144,7 @@ domain_suffix_set:
   - broker.ru
   - bsi.ir
   - bspb.ru
+  - bunq.com
   - bystrobank.ru
   - capitalt.ru
   - cardsmobile.ru
@@ -333,6 +332,7 @@ domain_suffix_set:
   - lanta.ru
   - lifestyle-tec.ru
   - lockobank.ru
+  - lunar.app
   - mabbank.com
   - malotogo.ru
   - maritimebank.com
@@ -362,6 +362,7 @@ domain_suffix_set:
   - modulbank.ru
   - moex.com
   - moneta.ru
+  - monzo.me
   - mresalat.ir
   - mspbank.ru
   - mtsbank.ru
@@ -495,6 +496,7 @@ domain_suffix_set:
   - snbank.ru
   - sngb.ru
   - socium-bank.ru
+  - sofi.com
   - solid.ru
   - solidbank.ru
   - sonybank.jp
@@ -585,6 +587,7 @@ domain_suffix_set:
   - uralfd.ru
   - uralprombank.ru
   - uralsib.ru
+  - varomoney.com
   - vbrr.ru
   - veb.ru
   - venets-bank.ru

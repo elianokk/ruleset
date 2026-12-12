@@ -2,9 +2,8 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "affirm.com",
-        "www.affirm.com"
+      "domain_suffix": [
+        "affirm.com"
       ]
     }
   ]

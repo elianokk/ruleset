@@ -1,0 +1,10 @@
+{
+  "source_url": "https://platform.claude.com/docs/en/api/ip-addresses",
+  "platform": "Anthropic",
+  "category": "AI Intl",
+  "purpose": "client-to-service destination",
+  "count": 3,
+  "sha256": "92f3df4204c74f50beb85a8271732f35d852c2e2f83c30b1a9093ea5ca1dfaef",
+  "fetched_at_utc": "2026-12-12T15:35:08.096076+00:00",
+  "mode": "fresh"
+}

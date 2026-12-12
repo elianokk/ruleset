@@ -1,2 +1,1 @@
-host,remitly.com,proxy
-host,www.remitly.com,proxy
+host-suffix,remitly.com,proxy

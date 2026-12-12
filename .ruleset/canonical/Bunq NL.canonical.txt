@@ -1,2 +1,1 @@
-DOMAIN,bunq.com
-DOMAIN,www.bunq.com
+DOMAIN-SUFFIX,bunq.com

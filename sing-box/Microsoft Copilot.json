@@ -2,6 +2,11 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "copilotprodattachments.blob.core.windows.net",
+        "production-copilot-host-westus.webpubsub.azure.com",
+        "sydney.bing.com"
+      ],
       "domain_suffix": [
         "copilot-stg.com",
         "copilot.cloud.microsoft",

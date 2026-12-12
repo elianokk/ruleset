@@ -2,11 +2,14 @@ from __future__ import annotations
 
 import re
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import docs
 from docs import subscription, table
+from unittest.mock import patch
 
 
 class MRSSubscriptionTableTests(unittest.TestCase):
@@ -47,6 +50,58 @@ class MRSSubscriptionTableTests(unittest.TestCase):
         value = subscription(self.build, 'Mihomo', 'OpenAI', compact=True)
         self.assertTrue(value.startswith('[DOMAIN]('))
         self.assertNotIn('mrs]', value)
+
+
+
+class HomepageDocumentationTests(unittest.TestCase):
+    def test_homepage_badges_sections_and_category_summaries_match_review(self):
+        build = {
+            'repository': 'owner/ruleset',
+            'rule_file_counts': {'rule_files': 8, 'rule_sets': 8},
+            'rules': [
+                {'name': name, 'total': 0, 'categories': [],
+                 'client_artifacts': {client: [name + ext] + ([name+'-IP.mrs'] if name=='AI Intl' and client in {'Mihomo','Stash'} else []) for client,ext in docs.CLIENTS.items()}}
+                for name, _, _ in docs.MAIN
+            ],
+        }
+        with tempfile.TemporaryDirectory() as tmp, patch.object(docs, 'ROOT', Path(tmp)):
+            docs.homepage(build)
+            text = (Path(tmp) / 'README.md').read_text(encoding='utf-8')
+        self.assertIn('label=%E8%A7%84%E5%88%99%E9%9B%86%E5%90%88', text)
+        self.assertNotIn('label=%E8%A7%84%E5%88%99%E6%96%87%E4%BB%B6', text)
+        for removed in ('请勿在中国大陆内宣传','这不是一份','跨客户端规则文件','适配客户端','双层规则数据','高清图标，直接上传到','作者、仓库链接和更新日期','## 🔄 自动更新','下面的表格提供八类国际汇总订阅','当前均只有域名'):
+            self.assertNotIn(removed,text)
+        self.assertIn('Mihomo（Clash Meta）、Stash、Surge、Loon、Quantumult X、Egern、Shadowrocket、sing-box', text)
+        self.assertIn('右键复制地址。',text)
+        self.assertIn('各大平台的分流规则，覆盖 AI、游戏、新闻、影音、社交、支付、加密资产与银行服务',text)
+        self.assertIn('汇总规则均排除国内服务（详见八类汇总），点击“订阅”打开原始规则',text)
+        self.assertIn('🧱 IP 归属',text)
+        self.assertIn('🔬 多源发现，交叉复核',text)
+        self.assertIn('class="subscription-grid"',text)
+        self.assertIn('>Pay</th>',text)
+        self.assertNotIn('>AI<br>Intl</th>',text)
+        self.assertNotIn('>Pay<br>Intl</th>',text)
+        self.assertIn('🧭 按区域分流',text)
+        self.assertLess(text.index('## 🌐 八类汇总'),text.index('## 🌍 Geo 数据'))
+        self.assertLess(text.index('## 🎨 图标'),text.index('## 🧰 维护与构建'))
+        self.assertLess(text.index('🔎 发现'),text.index('🧭 按区域分流'))
+        self.assertLess(text.index('🧭 按区域分流'),text.index('## 🤝 特别鸣谢'))
+        thanks=text.split('## 🤝 特别鸣谢',1)[1]
+        self.assertNotIn('<table',thanks)
+        self.assertNotIn('当前用途',thanks)
+        self.assertNotIn('标签或内容',thanks)
+        self.assertIn('[V2Fly',thanks)
+        self.assertIn('/AI%20Intl-IP.mrs">IP-CIDR</a>',text)
+        self.assertIn('/AI%20Intl.mrs">DOMAIN</a><br><a href=',text)
+        self.assertIn('<small><a href="https://raw.githubusercontent.com/owner/ruleset/main/icons/icons.json">',text)
+        self.assertNotIn('/Banks-IP.mrs',text)
+        summaries = re.findall(r'<details>\s*(.*?)\s*</details>',text,re.DOTALL)
+        self.assertEqual(len(summaries),8)
+        for fragment in summaries:
+            summary = fragment.split('</summary>',1)[0]
+            self.assertRegex(summary,r'^<summary><img src="docs/assets/categories/')
+            self.assertNotIn('<a ',summary)
+            self.assertNotIn('个平台或服务细则',fragment)
 
 
 if __name__ == '__main__':

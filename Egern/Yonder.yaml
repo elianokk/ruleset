@@ -1,0 +1,7 @@
+domain_set:
+  - yonder-insurance.zendesk.com
+  - yonder.qover.com
+
+domain_suffix_set:
+  - yonder.com
+  - yondercard.com

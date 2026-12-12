@@ -2,9 +2,8 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "ofx.com",
-        "www.ofx.com"
+      "domain_suffix": [
+        "ofx.com"
       ]
     }
   ]

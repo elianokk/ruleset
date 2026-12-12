@@ -5,6 +5,7 @@ host,alkalicore-pa.clients.google.com,proxy
 host,alkalicore-pa.clients6.google.com,proxy
 host,alkalimakersuite-pa.clients.google.com,proxy
 host,alkalimakersuite-pa.clients6.google.com,proxy
+host,anthropic-com.ghost.io,proxy
 host,anthropic.auth0.com,proxy
 host,anthropic.com.cdn.cloudflare.net,proxy
 host,anthropic.imgix.net,proxy
@@ -18,6 +19,7 @@ host,apple-relay.mask.apple-dns.net,proxy
 host,appsgenaiserver-pa.clients.google.com,proxy
 host,appsgenaiserver-pa.clients6.google.com,proxy
 host,appsgenaiserver-pa.googleapis.com,proxy
+host,ar-genai.graph.meta.com,proxy
 host,augmentcode.com,proxy
 host,bfl.ai,proxy
 host,bolt.new,proxy
@@ -31,10 +33,15 @@ host,daily-cloudcode-pa.googleapis.com,proxy
 host,fireworks.ai,proxy
 host,geminiweb-pa.clients.google.com,proxy
 host,geminiweb-pa.clients6.google.com,proxy
+host,genai-hatch-realtime.facebook.com,proxy
 host,gspe1-ssl.ls.apple.com,proxy
+host,hatch.ecto1.ai,proxy
 host,ideogram.ai,proxy
+host,imagine.meta.com,proxy
 host,inflection.ai,proxy
 host,lumalabs.ai,proxy
+host,meta-ai-realtime.facebook.com,proxy
+host,node.hatch.one,proxy
 host,notebooklm-pa.googleapis.com,proxy
 host,notebooklm.googleapis.com,proxy
 host,openai-api.arkoselabs.com,proxy
@@ -58,6 +65,7 @@ host,servd-anthropic-website.b-cdn.net,proxy
 host,stability.ai,proxy
 host,suno.ai,proxy
 host,suno.com,proxy
+host,sydney.bing.com,proxy
 host,together.ai,proxy
 host,together.xyz,proxy
 host,udio.com,proxy
@@ -137,6 +145,7 @@ host-suffix,cursor.com,proxy
 host-suffix,cursor.sh,proxy
 host-suffix,cursorapi.com,proxy
 host-suffix,cursorvm.com,proxy
+host-suffix,customer.prod.willow606.com,proxy
 host-suffix,deepmind.com,proxy
 host-suffix,deepmind.google,proxy
 host-suffix,deepwiki.com,proxy
@@ -170,7 +179,9 @@ host-suffix,grazie.aws.intellij.net,proxy
 host-suffix,grok.com,proxy
 host-suffix,grok.x.com,proxy
 host-suffix,grokbot.com,proxy
+host-suffix,grokcli.io,proxy
 host-suffix,grokipedia.com,proxy
+host-suffix,grokusercontent.com,proxy
 host-suffix,groq.com,proxy
 host-suffix,h2o.ai,proxy
 host-suffix,hf.co,proxy
@@ -262,3 +273,6 @@ host-suffix,x.ai,proxy
 host-suffix,youmind.ai,proxy
 host-suffix,youmind.com,proxy
 host-suffix,youmind.site,proxy
+ip-cidr,153.61.224.0/22,proxy,no-resolve
+ip-cidr,160.79.104.0/23,proxy,no-resolve
+ip6-cidr,2607:6bc0::/48,proxy,no-resolve

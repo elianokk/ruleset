@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "lemfi.api.crowdin.com"
+      ],
+      "domain_suffix": [
+        "lemfi.com"
+      ]
+    }
+  ]
+}

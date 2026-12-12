@@ -1,0 +1,4 @@
+host,yonder-insurance.zendesk.com,proxy
+host,yonder.qover.com,proxy
+host-suffix,yonder.com,proxy
+host-suffix,yondercard.com,proxy

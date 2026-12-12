@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "api3.branch.io",
+        "cdn.branch.io",
+        "graphql.datocms.com",
+        "o4507463578615808.ingest.de.sentry.io",
+        "sdk.fra-01.braze.eu",
+        "www.datocms-assets.com"
+      ]
+    }
+  ]
+}

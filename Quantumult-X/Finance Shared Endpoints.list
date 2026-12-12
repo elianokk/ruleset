@@ -1,0 +1,6 @@
+host,api3.branch.io,proxy
+host,cdn.branch.io,proxy
+host,graphql.datocms.com,proxy
+host,o4507463578615808.ingest.de.sentry.io,proxy
+host,sdk.fra-01.braze.eu,proxy
+host,www.datocms-assets.com,proxy

@@ -1,5 +1,7 @@
 host-suffix,grok.com,proxy
 host-suffix,grok.x.com,proxy
 host-suffix,grokbot.com,proxy
+host-suffix,grokcli.io,proxy
 host-suffix,grokipedia.com,proxy
+host-suffix,grokusercontent.com,proxy
 host-suffix,x.ai,proxy

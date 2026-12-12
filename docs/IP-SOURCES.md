@@ -1,6 +1,6 @@
 # IP 体系：来源、边界与构建方法
 
-[返回首页](../README.md) · [致谢](SOURCES.md) · [更新与缓存](PIPELINE.md)
+[返回首页](../README.md) · [特别鸣谢](SOURCES.md) · [更新与缓存](PIPELINE.md)
 
 本文件记录当前实际运行的 IP 数据与规则生成流程。需要区分：国家归属数据库、ASN 数据库、通用中国 CIDR、平台专属 IP，以及还没有进入正式规则的 IP 候选。它们解决的问题不同，不能互相替代。
 
@@ -44,6 +44,8 @@ China 规则的 IP 部分取自 Loyalsoldier/geoip 同一锁定提交的 `text/c
 
 - **China 汇总**：把上述中国 IPv4/IPv6 CIDR 合并进 `China` 逻辑集合；域名部分仍由 China-Native 与 Foreign Direct 的既有业务规则组成。CIDR 不会被塞进 China-Native 的域名清单，也不会用国家数据库来替代域名归属判断。
 - **APNs**：`.ruleset/apns.txt` 同时维护域名与官方/明确业务用途的 IP/CIDR。构建时先写域名，再写 IP；不同客户端分别按其格式限制生成。
+- **已接入平台 IP**：Claude 官方文档的 inbound 地址进入 `Anthropic` 与 `AI Intl`；Telegram 官方 CIDR 进入 `Telegram` 与 `Social Intl`；Stripe 官方 `API` 地址进入 `Stripe` 与 `Payments Intl`。仅取客户端访问服务的目标地址，不把 webhook、MCP 出口或文档中解释性提到的网段混入。原始正文、来源链接、SHA-256 和时间保存在 `.ruleset/cache/platform-ips/`。
+- **八类汇总**：平台规则中的 IP 按已有分类成员关系合并、去重。多分类平台会进入各个所属汇总；未获得可信 IP 的类别不生成空白 IP 文件，也不借用云服务商整段补数量。
 - **AI provider 等上游 IP**：保存在 `.ruleset/ai-ip-candidates.json` 供追踪和复核，目前是候选，不自动进入 OpenAI、Anthropic 或其他正式平台规则。社区规则只提供发现线索；需要能追溯的官方用途、平台端点和有效性依据，才可转为正式项。
 - **ASN**：仅作为查询字段，不因同一 ASN 出现一个已确认 IP，就把整个 ASN 网段扩展到某个平台规则。
 - **一次 DNS 解析结果**：只是一时观测，不永久写入平台 IP 规则。IP 不做 ICMP ping 死活判定；ping 不通既不能证明 IP 已死，也不能证明域名不可用。没有可靠端口和授权时不做端口扫描。
@@ -54,9 +56,9 @@ IP 候选不会静默并入正式规则。当前候选清单保留来源、提�
 
 1. 从 build manifest 读取 China CIDR 使用的上游提交，下载 `text/cn.txt` 及该提交下的数据库文件。
 2. 检查上游校验和、CIDR 规范性、重复项、IPv4/IPv6 完整性和数量变化；失败即停止正式构建，不覆盖最后一次成功缓存。
-3. 将 CIDR 放入 `China` 的 IP 成员；域名与 IP 分别计数，汇总条数为两者相加。
+3. 将国家 CIDR 放入 `China`，将平台目标地址放入对应细则，再按分类成员关系汇总到八类。域名与 IP 分别计数，汇总条数为两者相加。
 4. 对有 IP 成员的客户端产物，域名规则排在 IP 规则之前。不会把 IP 条目排序到域名段中间。
-5. 用 Mihomo 编译器生成 MRS、用 sing-box 编译器生成 SRS，再反向解码比对输入集合；文本/YAML 格式按客户端语法生成，并验证规则集合、计数及顺序。
+5. 用 Mihomo 编译器生成 MRS、用 sing-box 编译器生成 SRS，再反向解码比对域名集合与 IP 覆盖范围；编译器合并相邻 CIDR 不算丢失，范围扩大或缩小均失败；文本/YAML 格式按客户端语法生成，并验证规则集合、计数及顺序。
 6. 最后生成 README、完整索引、文件计数、缓存和 Geo manifest；任一关键校验失败，Actions 不发布本轮产物。
 
 ### 文件形态
