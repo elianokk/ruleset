@@ -446,7 +446,7 @@
     "ip_candidate_count": 28,
     "ip_candidate_file": ".ruleset/ai-ip-candidates.json"
   },
-  "classification": "reused-unchanged",
+  "classification": "rebuilt",
   "new_category_tags": [],
   "dnsmasq": {
     "mode": "fresh",
