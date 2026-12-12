@@ -3,8 +3,8 @@
   "counts": {
     "DOMAIN-SUFFIX": 2,
     "DOMAIN": 1,
-    "IP-CIDR": 5,
     "IP-CIDR6": 4,
+    "IP-CIDR": 5,
     "DOMAIN-KEYWORD": 1
   },
   "policy": "direct",
