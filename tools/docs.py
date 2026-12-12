@@ -98,10 +98,21 @@ def urls(repo):
 def subscription(build, client, name, *, compact=False):
     _, raw = urls(build['repository'])
     base = f'{raw}/{client}/{quote(name, safe="")}'
+    row = rows_by_name(build).get(name, {})
+    artifacts = row.get('client_artifacts', {}).get(client, [])
+    if client in {'Mihomo', 'Stash'} and len(artifacts) == 2 and all(item.endswith('.mrs') for item in artifacts):
+        ip_files = [item for item in artifacts if item.endswith('-IP.mrs')]
+        domain_files = [item for item in artifacts if item not in ip_files]
+        if len(ip_files) != 1 or len(domain_files) != 1:
+            raise ValueError(f'{client}/{name}: expected one domain MRS and one IP MRS artifact')
+        domain_name, ip_name = domain_files[0], ip_files[0]
+        domain_base = f'{raw}/{client}/{quote(domain_name, safe="")}'
+        ip_base = f'{raw}/{client}/{quote(ip_name, safe="")}'
+        return f'[DOMAIN]({domain_base}) | [IP-CIDR]({ip_base})'
     if client in {'Mihomo', 'Stash'} and name in BLOCKS and build['blocking'][name]['client_coverage'][client].get('additional_rules'):
         return f'[YAML]({base}.yaml) · [MRS 域名]({base}.mrs)'
     ext = CLIENTS[client]
-    text = ext.removeprefix('.') if compact else '订阅'
+    text = 'DOMAIN' if compact and client in {'Mihomo', 'Stash'} else (ext.removeprefix('.') if compact else '订阅')
     result = f'[{text}]({base}{ext})'
     if client == 'sing-box':
         result = f'[SRS]({base}.srs) · [JSON]({base}.json)'
@@ -112,10 +123,14 @@ def rows_by_name(build):
     return {r['name']: r for r in build['rules']}
 
 
+def markdown_cell(value):
+    return str(value).replace('|', r'\|')
+
+
 def table(build, names, *, descriptions=None, client=None):
     rows = rows_by_name(build)
     clients = [client] if client else list(CLIENTS)
-    headings = ['规则', '域名条数'] + (['说明'] if descriptions else []) + [label(c) for c in clients]
+    headings = ['规则', '规则条数'] + (['说明'] if descriptions else []) + [label(c) for c in clients]
     result = ['| ' + ' | '.join(headings) + ' |',
               '| ' + ' | '.join(['---', '---:'] + (['---'] if descriptions else []) + ['---'] * len(clients)) + ' |']
     for name in names:
@@ -125,7 +140,8 @@ def table(build, names, *, descriptions=None, client=None):
         if descriptions:
             cols.append(descriptions.get(name, ''))
         cols.extend(subscription(build, c, name, compact=True) for c in clients)
-        result.append('| ' + ' | '.join(cols) + ' |')
+        # A raw pipe inside a cell is interpreted as a new Markdown column.
+        result.append('| ' + ' | '.join(markdown_cell(value) for value in cols) + ' |')
     return '\n'.join(result)
 
 
@@ -233,8 +249,8 @@ def source_table():
 | [DMaiGit/agh-rules-cn](https://github.com/DMaiGit/agh-rules-cn) | Ads / Telemetry 变化发现与业务放行审计 | `rules.txt`、`watchlist.txt`、`user_rules.yaml`、`business_allow.yaml`；仅作候选与审计，不直接覆盖正式分流 |
 | [zfdang/clash-ruleset-ai-providers](https://github.com/zfdang/clash-ruleset-ai-providers) | AI 平台域名差异与 IP 候选发现 | OpenAI、Anthropic、Antigravity；明确的厂商专属域名可增量纳入，IP 单独留在候选审计 |
 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 国内 DNS 加速覆盖差集提示 | `accelerated-domains.china.conf` |
-| [DB-IP Lite](https://db-ip.com/db/download/ip-to-country-lite) | Country / ASN MMDB | 国家和 ASN 字段 |
-| [V2Fly GeoIP](https://github.com/v2fly/geoip) | 官方 GeoIP.dat 原包 | 国家、地区与上游集合 |
+| [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) | Country.mmdb、GeoIP.dat、China CIDR | 同一锁定提交；Country-without-asn、增强 GeoIP.dat、text/cn.txt |
+| [DB-IP Lite ASN](https://db-ip.com/db/download/ip-to-asn-lite) | ASN.mmdb | 官方月度 ASN Lite 文件，保留原文件与校验摘要 |
 | [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo) / [SagerNet/sing-box](https://github.com/SagerNet/sing-box) | 二进制格式编译器 | MRS / SRS，参与格式转换 |'''
 
 
@@ -263,7 +279,7 @@ def homepage(build):
               '- **谨慎判定失效**：先检查 DNS 解析器健康，再要求两个独立解析器共同返回 NXDOMAIN。超时、SERVFAIL、HTTP 403/404 或 ping 不通均不直接判死；DNS 存活也不等于已证明中国大陆网络可直连。',
               '- **新平台与变化发现**：完整展开 V2Fly 相关分类，自动为新增平台生成细则；MetaCubeX 分类差异、SukkaW 提交变化、agh-rules-cn 的广告与遥测变化、AI provider 集合差异和国内 DNS 覆盖差集进入候选与冲突审计。同源转抄不重复计算为独立证据；所有上游文件在 source-dispositions 清单中都有去向。',
               '- **增量构建与去重**：记录来源版本及编译输入摘要，复用未变化的 MRS / SRS；PCDN、Ads、Telemetry 的域名从分流集合中去重，避免同时出现在拦截与放行规则中。',
-              '- **规则与 IP 数据**：分流订阅目前包含精确域名、域名后缀，拦截集合另含关键词与正则，按客户端能力输出；IP 数据单独提供为 Country MMDB、ASN MMDB 和 GeoIP，尚未合并为八客户端的 IP 订阅。',
+              '- **规则与 IP 数据**：普通分流规则目前以域名、后缀为主；China 汇总同时加入锁定上游的 IPv4/IPv6 CIDR，APNs 细则包含明确来源的固定 IP。IP 候选与已确认规则分开保存，不会把一次 DNS 解析、ASN 整段或 ping 结果直接当作平台归属。',
               '## 🌐 八类汇总']
     lines += [fine_summary(build, name, category, description) for name, category, description in MAIN]
     lines += ['---', '## 🌍 Geo 数据',
@@ -305,21 +321,25 @@ def client_readme(build, client):
               '## 🛡️ 拦截集合', table(build, BLOCKS, client=client),
               '## 📋 平台细则',
               '更新时间按北京时间记录，规则内容未变化时保留原日期。',
-              '| 细则 | 域名条数 | 更新时间 | 订阅 |', '| :---: | :---: | :---: | :---: |']
+              '| 细则 | 规则条数 | 更新时间 | 订阅 |', '| :---: | :---: | :---: | :---: |']
     for row in fine_rows(build):
-        lines.append(f'| {row["name"]} | {row["total"]:,} | {build["rule_update_dates"][row["name"]]} | {subscription(build, client, row["name"], compact=True)} |')
+        link = markdown_cell(subscription(build, client, row['name'], compact=True))
+        lines.append(f'| {row["name"]} | {row["total"]:,} | {build["rule_update_dates"][row["name"]]} | {link} |')
     lines += ['[致谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)']
     save(f'{client}/README.md', '\n\n'.join(_paragraph_blocks(lines)))
 
 
 def catalog(build):
-    lines = ['# 全部规则产物', f'当前共 {len(build["rules"])} 份规则，包含 {len(fine_rows(build))} 份平台细则。条数为精确域名与后缀条目数，拦截集合的高级表达见[格式差异](docs/COMPATIBILITY.md)。',
-             '[返回首页](README.md)', '| 规则 | 域名条数 | 更新时间 | ' + ' | '.join(label(c) for c in CLIENTS) + ' |',
+    lines = ['# 全部规则产物', f'当前共 {len(build["rules"])} 份规则集合，包含 {len(fine_rows(build))} 份平台细则。规则条数包含域名与 IP/CIDR；拦截集合的高级表达见[格式差异](docs/COMPATIBILITY.md)。',
+             '[返回首页](README.md)', '| 规则 | 规则条数 | 更新时间 | ' + ' | '.join(label(c) for c in CLIENTS) + ' |',
              '| --- | ---: | --- | ' + ' | '.join('---' for _ in CLIENTS) + ' |']
     priority = {n: i for i, n in enumerate(list(BLOCKS) + [n for n, _ in DIRECT] + [n for n, _, _ in MAIN])}
     for row in sorted(build['rules'], key=lambda r: (priority.get(r['name'], 99), r['name'].casefold())):
-        lines.append('| ' + ' | '.join([row['name'], f'{row["total"]:,}', build['rule_update_dates'][row['name']]] +
-                                      [subscription(build, c, row['name'], compact=True) for c in CLIENTS]) + ' |')
+        cells = [row['name'], f'{row["total"]:,}', build['rule_update_dates'][row['name']]] + [
+            subscription(build, c, row['name'], compact=True) for c in CLIENTS
+        ]
+        # Keep DOMAIN | IP-CIDR as one clickable-text cell in the index.
+        lines.append('| ' + ' | '.join(markdown_cell(value) for value in cells) + ' |')
     save('CATALOG.md', '\n\n'.join(_paragraph_blocks(lines)))
 
 
@@ -479,12 +499,12 @@ def geo_readme():
 
 | 资源 | 内容 | 来源 |
 | --- | --- | --- |
-| [Country.mmdb](Country.mmdb) | IP 国家数据库 | [DB-IP Lite](https://db-ip.com/db/download/ip-to-country-lite) 官方月度原文件 |
+| [Country.mmdb](Country.mmdb) | 全球国家/地区查询；以 Loyalsoldier 的中国与私网覆盖生成 | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) 的 Country-without-asn.mmdb，锁定提交并校验上游 SHA-256 |
 | [ASN.mmdb](ASN.mmdb) | IP 对应 ASN | [DB-IP Lite ASN](https://db-ip.com/db/download/ip-to-asn-lite) 官方月度原文件 |
-| [GeoIP.dat](GeoIP.dat) | 国家、地区及上游 IP 集合 | [V2Fly GeoIP](https://github.com/v2fly/geoip) 官方发布原包 |
+| [GeoIP.dat](GeoIP.dat) | 国家、地区与上游 IP 集合 | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) 的增强版 geoip.dat，和 China CIDR 共用锁定提交 |
 | [GeoSite.dat](GeoSite.dat) | 本仓库总类、平台与拦截集合 | 与八个客户端使用相同规则生成 |
 
-DB-IP Lite 采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，数据署名归 DB-IP。GeoIP 沿用上游 CC BY-SA 4.0 和组件署名。各数据集继续遵循其上游授权，详见[授权与署名](../NOTICE.md)。
+Country.mmdb 和 GeoIP.dat 沿用 Loyalsoldier、GeoLite2 及其组件的许可和署名；ASN.mmdb 采用 DB-IP Lite 的 CC BY 4.0。各数据集继续遵循其上游授权，详见[授权与署名](../NOTICE.md)。
 
 GeoSite 的集合名转为大写，空格替换为连字符，例如 `AI-INTL`、`CHINA-NATIVE`、`ADS`。域名、后缀、关键词和正则按本次规则同步编码。
 

@@ -138,9 +138,10 @@ def compact(exact: set[str], suffix: set[str]) -> tuple[list[str], list[str]]:
     keep_exact = {d for d in exact if not any(parent in keep_suffix for parent in [d, *ancestors(d)])}
     return sorted(keep_exact), sorted(keep_suffix)
 
-def digest_rules(exact: set[str], suffix: set[str], compiler: str, extra=None) -> str:
+def digest_rules(exact: set[str], suffix: set[str], compiler: str, extra=None, ip_cidr=None) -> str:
     payload = {'format': FORMAT_VERSION, 'compiler': compiler, 'domain': sorted(exact), 'domain_suffix': sorted(suffix)}
     if extra: payload['extra'] = extra
+    if ip_cidr: payload['ip_cidr'] = sorted(ip_cidr)
     return hashlib.sha256(json.dumps(payload, separators=(',', ':'), sort_keys=True).encode()).hexdigest()
 
 def run(args: list[str]) -> str:
@@ -178,6 +179,17 @@ def compile_mrs(mihomo: Path, name: str, exact: list[str], suffix: list[str], ta
             raise BuildError(f'Mihomo MRS round-trip mismatch for {name}')
         write_if_changed(target, out.read_bytes())
 
+def compile_ip_mrs(mihomo: Path, name: str, cidrs: list[str], target: Path, roundtrip=True) -> None:
+    with tempfile.TemporaryDirectory(prefix='ruleset-mrs-ip-') as td:
+        td = Path(td); src = td / 'input.txt'; decoded = td / 'roundtrip.txt'; out = td / 'result.mrs'
+        src.write_text('\n'.join(cidrs) + '\n', encoding='utf-8')
+        run([mihomo, 'convert-ruleset', 'ipcidr', 'text', src, out])
+        if roundtrip:
+            run([mihomo, 'convert-ruleset', 'ipcidr', 'mrs', out, decoded])
+            got = {ipaddress.ip_network(line.strip(), strict=True).with_prefixlen for line in decoded.read_text('utf-8').splitlines() if line.strip()}
+            if got != set(cidrs): raise BuildError(f'Mihomo IP MRS round-trip mismatch for {name}')
+        write_if_changed(target, out.read_bytes())
+
 def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], target: Path, extra=None, roundtrip=True) -> None:
     with tempfile.TemporaryDirectory(prefix='ruleset-srs-') as td:
         td = Path(td); src = td / 'source.json'; decoded = td / 'roundtrip.json'; out = td / 'result.srs'
@@ -207,14 +219,24 @@ def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], t
             raise BuildError(f'sing-box SRS round-trip mismatch for {name}')
         write_if_changed(target, out.read_bytes())
 
-def render_for_client(client: str, exact: list[str], suffix: list[str], policy: str) -> bytes:
+def render_for_client(client: str, exact: list[str], suffix: list[str], policy: str,
+                     ip_cidr: list[str] | None = None, *, ip_no_resolve: bool = False) -> bytes:
+    ip_cidr = ip_cidr or []
+    ipv4 = [value for value in ip_cidr if ipaddress.ip_network(value).version == 4]
+    ipv6 = [value for value in ip_cidr if ipaddress.ip_network(value).version == 6]
+    option = ',no-resolve' if ip_no_resolve else ''
     if client == 'Quantumult-X':
         lines = [f'host,{d},{policy}' for d in exact] + [f'host-suffix,{d},{policy}' for d in suffix]
+        lines += [f'ip-cidr,{value},{policy}{option}' for value in ipv4]
+        lines += [f'ip6-cidr,{value},{policy}{option}' for value in ipv6]
     elif client in {'Surge', 'Loon', 'Shadowrocket'}:
         lines = [f'DOMAIN,{d}' for d in exact] + [f'DOMAIN-SUFFIX,{d}' for d in suffix]
+        lines += [f'IP-CIDR,{value}{option}' for value in ipv4]
+        lines += [f'IP-CIDR6,{value}{option}' for value in ipv6]
     elif client == 'Egern':
         lines = (['domain_set:'] + [f'  - {d}' for d in exact] if exact else [])
         if suffix: lines += ([''] if lines else []) + ['domain_suffix_set:'] + [f'  - {d}' for d in suffix]
+        if ipv4 or ipv6: lines += ([''] if lines else []) + ['ip_cidr_set:'] + [f'  - {value}' for value in ipv4 + ipv6]
     else:
         raise BuildError(f'unsupported text client {client}')
     return ('\n'.join(lines) + ('\n' if lines else '')).encode('utf-8')
@@ -254,8 +276,11 @@ def main() -> int:
             mode = 'cached'
         else:
             source_domains, source_stats, mode = fetch_source(args.source_url)
+        from ip_rules import load_china_cidrs
+        china_cidrs, china_ip_source = load_china_cidrs(offline=args.offline)
         if args.fetch_only:
-            print(json.dumps({'source_mode': mode, 'source_domains': len(source_domains), 'source': source_stats}, ensure_ascii=False))
+            print(json.dumps({'source_mode': mode, 'source_domains': len(source_domains), 'source': source_stats,
+                              'china_ip_source': china_ip_source}, ensure_ascii=False))
             return 0
         dead_path = STATE / 'dead.jsonl'
         dead_domains = set()
@@ -271,6 +296,7 @@ def main() -> int:
         source_domains.difference_update(dead_domains)
         rows = load_rows()
         by_name = {r['name']: r for r in rows}
+        by_name['China']['ip_cidr'] = china_cidrs
         for required in ('China-Native', 'Foreign Direct', 'China'):
             if required not in by_name: raise BuildError(f'required aggregate absent from manifest: {required}')
         intl_exact = {d for r in rows if set(r['categories']) & INTL_CATEGORIES for d in r['exact']}
@@ -328,7 +354,8 @@ def main() -> int:
             name = row['name']; outname = row['output_name']
             exact, suffix = set(row['exact'])-dead_domains, set(row['suffix'])-dead_domains
             ex, su = compact(exact, suffix)
-            if not ex and not su: continue
+            ip_cidrs = sorted(set(row.get('ip_cidr', [])), key=lambda value: (ipaddress.ip_network(value).version, int(ipaddress.ip_network(value).network_address), ipaddress.ip_network(value).prefixlen))
+            if not ex and not su and not ip_cidrs: continue
             policy = 'reject' if name in BLOCKING_NAMES else ('proxy' if set(row['categories']) & INTL_CATEGORIES else 'direct')
             extra = blocking_rules[name].singbox_extra() if name in blocking_rules else None
             safe = safe_name(outname)
@@ -350,36 +377,70 @@ def main() -> int:
                         compile_mrs(mihomo, outname, ex, su, target, roundtrip=not args.no_roundtrip)
                         compiled_count['mrs'] += 1
                     hash_state[f'{outname}:{client}'] = {'input': digest, 'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
+                    if ip_cidrs:
+                        ip_name = safe + '-IP'
+                        ip_target = ROOT / client / (ip_name + '.mrs')
+                        ip_digest = hashlib.sha256(json.dumps({'format': FORMAT_VERSION, 'compiler': compiler_version, 'ip_cidr': ip_cidrs}, separators=(',', ':'), sort_keys=True).encode()).hexdigest()
+                        ip_saved = hash_state.get(f'{outname}-IP:{client}')
+                        ip_cached = (isinstance(ip_saved, dict) and ip_saved.get('input') == ip_digest and ip_target.exists()
+                                     and ip_saved.get('output_sha256') == hashlib.sha256(ip_target.read_bytes()).hexdigest())
+                        if args.skip_compile:
+                            continue
+                        if client == 'Stash':
+                            source_ip = ROOT / 'Mihomo' / (ip_name + '.mrs')
+                            if not source_ip.is_file(): raise BuildError(f'Mihomo compiler output missing for {outname} IP rules')
+                            write_if_changed(ip_target, source_ip.read_bytes())
+                        elif not ip_cached:
+                            compile_ip_mrs(mihomo, outname + '-IP', ip_cidrs, ip_target, roundtrip=not args.no_roundtrip)
+                            compiled_count['mrs'] += 1
+                        hash_state[f'{outname}-IP:{client}'] = {'input': ip_digest, 'output_sha256': hashlib.sha256(ip_target.read_bytes()).hexdigest()}
                 elif client == 'sing-box':
-                    source_json = {'version': 2, 'rules': [{**({'domain': ex} if ex else {}), **({'domain_suffix': su} if su else {}), **(extra or {})}]}
+                    source_extra = dict(extra or {})
+                    if ip_cidrs: source_extra['ip_cidr'] = ip_cidrs
+                    source_json = {'version': 2, 'rules': [{**({'domain': ex} if ex else {}), **({'domain_suffix': su} if su else {}), **source_extra}]}
                     write_if_changed(ROOT / client / (safe + '.json'), (json.dumps(source_json, ensure_ascii=False, indent=2) + '\n').encode())
                     compiler_version = 'sing-box-v1.14.8'
-                    digest = digest_rules(set(ex), set(su), compiler_version, extra)
+                    digest = digest_rules(set(ex), set(su), compiler_version, source_extra)
                     saved = hash_state.get(f'{outname}:{client}')
                     cached = (isinstance(saved, dict) and saved.get('input') == digest and target.exists()
                               and saved.get('output_sha256') == hashlib.sha256(target.read_bytes()).hexdigest())
                     if args.skip_compile:
                         continue
                     if not cached or not target.exists():
-                        compile_srs(singbox, outname, ex, su, target, extra, roundtrip=not args.no_roundtrip)
+                        compile_srs(singbox, outname, ex, su, target, source_extra, roundtrip=not args.no_roundtrip)
                         compiled_count['srs'] += 1
                     hash_state[f'{outname}:{client}'] = {'input': digest, 'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
                 else:
-                    write_if_changed(target, render_for_client(client, ex, su, policy))
+                    write_if_changed(target, render_for_client(client, ex, su, policy, ip_cidrs))
+            artifacts = {client: [safe + ext] for client, ext in CLIENTS.items()}
+            if ip_cidrs:
+                for client in ('Mihomo', 'Stash'):
+                    artifacts[client].append(safe + '-IP.mrs')
             results.append({'name': outname, 'canonical_name': name, 'categories': row['categories'], 'routing': policy,
-                            'exact_count': len(ex), 'suffix_count': len(su), 'total': len(ex)+len(su)})
+                            'exact_count': len(ex), 'suffix_count': len(su), 'domain_count': len(ex)+len(su),
+                            'ip_cidr_count': len(ip_cidrs),
+                            'ip_cidr4_count': sum(ipaddress.ip_network(value).version == 4 for value in ip_cidrs),
+                            'ip_cidr6_count': sum(ipaddress.ip_network(value).version == 6 for value in ip_cidrs),
+                            'total': len(ex)+len(su)+len(ip_cidrs), 'client_artifacts': artifacts})
         render_all(ROOT, blocking_rules, blocking_reports)
         from apns import render as render_apns
         results.extend(render_apns(ROOT, mihomo, singbox, roundtrip=not args.no_roundtrip, skip_compile=args.skip_compile))
         current_names = {r['name'] for r in results}
+        retained_artifacts = {f'{client}/{filename}' for row in results for client, files in row.get('client_artifacts', {}).items() for filename in files}
         for old in previous_manifest.get('rules', []):
+            for client, filenames in old.get('client_artifacts', {}).items():
+                for filename in filenames:
+                    obsolete = ROOT / client / filename
+                    if obsolete.is_file() and obsolete.relative_to(ROOT).as_posix() not in retained_artifacts:
+                        obsolete.unlink()
             if old['name'] in current_names: continue
             safe = safe_name(old['name'])
             for client, ext in CLIENTS.items():
                 for suffix in ([ext, '.json'] if client == 'sing-box' else [ext]):
                     obsolete = ROOT / client / (safe + suffix)
-                    if obsolete.is_file(): obsolete.unlink()
+                    if obsolete.is_file() and obsolete.relative_to(ROOT).as_posix() not in retained_artifacts: obsolete.unlink()
                 hash_state.pop(f'{old["name"]}:{client}', None)
+                hash_state.pop(f'{old["name"]}-IP:{client}', None)
         write_if_changed(hash_state_path, (json.dumps(hash_state, ensure_ascii=False, indent=2) + '\n').encode())
         write_if_changed(ROOT / 'region-conflicts.json', (json.dumps({'source': args.source_url, 'held_count': len(conflicts), 'conflicts': conflicts}, ensure_ascii=False, indent=2) + '\n').encode())
         now = dt.datetime.now(dt.timezone.utc).date().isoformat()
@@ -387,7 +448,7 @@ def main() -> int:
         build_manifest = {'built_at_utc': dt.datetime.now(dt.timezone.utc).isoformat(), 'repository': repo,
                           'source': source_stats | {'mode': mode}, 'source_valid_domain_count': supplied_source_domain_count,
                           'added_to_China_Native': len(add_domains), 'foreign_direct_preserved_count': len(foreign_owned), 'held_conflict_count': len(conflicts), 'foreign_direct_preserved': sorted(foreign_owned),
-                          'pcdn': pcdn_report, 'blocking': blocking_reports, 'generated_rule_sets': len(results), 'client_formats': CLIENTS, 'compiled_this_run': compiled_count, 'retained_source_removed_domains': len(set(retained)-dead_domains),
+                          'pcdn': pcdn_report, 'blocking': blocking_reports, 'china_ip_source': china_ip_source, 'generated_rule_sets': len(results), 'client_formats': CLIENTS, 'compiled_this_run': compiled_count, 'retained_source_removed_domains': len(set(retained)-dead_domains),
                           'life_cycle_policy': {'failure_days': 10, 'additional_observations_days': [3,6,9], 'timezone': 'Asia/Singapore', 'probe': 'two healthy independent DNS resolvers agree on NXDOMAIN; no ICMP ping'},
                           'rules': results}
         write_if_changed(STATE / 'build-manifest.json', (json.dumps(build_manifest, ensure_ascii=False, indent=2) + '\n').encode())

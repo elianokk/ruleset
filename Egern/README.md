@@ -4,7 +4,7 @@
 
 ## 🌐 八类汇总
 
-| 规则 | 域名条数 | 说明 | Egern |
+| 规则 | 规则条数 | 说明 | Egern |
 | :---: | :---: | :---: | :---: |
 | AI Intl | 264 | 国际 AI 平台与开发者服务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AI%20Intl.yaml) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Games%20Intl.yaml) |
@@ -17,15 +17,15 @@
 
 ## 🏠 直连集合
 
-| 规则 | 域名条数 | 说明 | Egern |
+| 规则 | 规则条数 | 说明 | Egern |
 | :---: | :---: | :---: | :---: |
-| China | 48,010 | 本土与外国企业大陆业务的直连合集 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China.yaml) |
+| China | 53,441 | 本土与外国企业大陆业务的直连合集 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China.yaml) |
 | China-Native | 47,718 | 中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China-Native.yaml) |
 | Foreign Direct | 294 | 外国企业在中国大陆运营的业务 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Foreign%20Direct.yaml) |
 
 ## 🛡️ 拦截集合
 
-| 规则 | 域名条数 | Egern |
+| 规则 | 规则条数 | Egern |
 | :---: | :---: | :---: |
 | pcdn | 170 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/pcdn.yaml) |
 | Ads | 841 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ads.yaml) |
@@ -35,7 +35,7 @@
 
 更新时间按北京时间记录，规则内容未变化时保留原日期。
 
-| 细则 | 域名条数 | 更新时间 | 订阅 |
+| 细则 | 规则条数 | 更新时间 | 订阅 |
 | :---: | :---: | :---: | :---: |
 | 115 | 14 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/115.yaml) |
 | 17zuoye | 3 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/17zuoye.yaml) |
@@ -98,8 +98,7 @@
 | AP News | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AP%20News.yaml) |
 | apifox | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/apifox.yaml) |
 | apipost | 2 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/apipost.yaml) |
-| APNs | 4 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/APNs.yaml) |
-| APNs-IP | 9 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/APNs-IP.yaml) |
+| APNs | 13 | 2026/12/12 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/APNs.yaml) |
 | Apple CN | 60 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20CN.yaml) |
 | Apple Intelligence | 5 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20Intelligence.yaml) |
 | Apple Music | 11 | 2026/12/11 | [yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20Music.yaml) |

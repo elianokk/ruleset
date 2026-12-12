@@ -1,113 +1,175 @@
 from __future__ import annotations
-import ipaddress, json
+
+import ipaddress
+import json
 from pathlib import Path
 
 SOURCE = Path(__file__).resolve().parents[1] / '.ruleset' / 'apns.txt'
-KINDS = {'DOMAIN', 'DOMAIN-SUFFIX', 'DOMAIN-KEYWORD', 'IP-CIDR', 'IP-CIDR6'}
+DOMAIN_KINDS = ('DOMAIN', 'DOMAIN-SUFFIX', 'DOMAIN-KEYWORD')
+IP_KINDS = ('IP-CIDR', 'IP-CIDR6')
+KINDS = set(DOMAIN_KINDS + IP_KINDS)
 
-def load():
-    rules = {k: set() for k in KINDS}
-    for n, raw in enumerate(SOURCE.read_text('utf-8-sig').splitlines(), 1):
+
+def load() -> dict[str, set[str]]:
+    rules = {kind: set() for kind in KINDS}
+    for number, raw in enumerate(SOURCE.read_text('utf-8-sig').splitlines(), 1):
         line = raw.strip()
-        if not line or line.startswith('#'): continue
+        if not line or line.startswith('#'):
+            continue
         kind, sep, value = line.partition(',')
-        if not sep or kind not in KINDS: raise ValueError(f'{SOURCE}:{n}: unsupported rule: {raw}')
-        if kind in {'DOMAIN','DOMAIN-SUFFIX','DOMAIN-KEYWORD'}:
-            if not value or any(c.isspace() for c in value): raise ValueError(f'{SOURCE}:{n}: invalid domain rule')
+        if not sep or kind not in KINDS:
+            raise ValueError(f'{SOURCE}:{number}: unsupported rule: {raw}')
+        if kind in DOMAIN_KINDS:
+            value = value.lower().rstrip('.')
+            if not value or any(ch.isspace() for ch in value):
+                raise ValueError(f'{SOURCE}:{number}: invalid domain rule')
             if kind != 'DOMAIN-KEYWORD':
                 from build import RULE_DOMAIN_RE
-                if not RULE_DOMAIN_RE.fullmatch(value.lower().rstrip('.')): raise ValueError(f'{SOURCE}:{n}: invalid domain')
-        else:
-            cidr, _, option = value.partition(',')
-            network = ipaddress.ip_network(cidr, strict=False)
-            want = 4 if kind == 'IP-CIDR' else 6
-            if network.version != want: raise ValueError(f'{SOURCE}:{n}: address family mismatch')
-            rules[kind].add(f'{network.with_prefixlen}' + (',' + option if option else ''))
+                if not RULE_DOMAIN_RE.fullmatch(value):
+                    raise ValueError(f'{SOURCE}:{number}: invalid domain: {value}')
+            rules[kind].add(value)
             continue
-        rules[kind].add(value.lower().rstrip('.') if kind != 'DOMAIN-KEYWORD' else value.lower())
-    if not any(rules.values()): raise ValueError('APNs source is empty')
+        cidr, _, option = value.partition(',')
+        network = ipaddress.ip_network(cidr, strict=True)
+        expected_version = 4 if kind == 'IP-CIDR' else 6
+        if network.version != expected_version:
+            raise ValueError(f'{SOURCE}:{number}: address family mismatch')
+        if option and option != 'no-resolve':
+            raise ValueError(f'{SOURCE}:{number}: unsupported IP option: {option}')
+        rules[kind].add(network.with_prefixlen + (',' + option if option else ''))
+    if not any(rules.values()):
+        raise ValueError('APNs source is empty')
+    if not any(rules[kind] for kind in DOMAIN_KINDS) or not any(rules[kind] for kind in IP_KINDS):
+        raise ValueError('APNs must contain both domain and IP rules')
     return rules
 
-def compile_ip_mrs(mihomo, values, target):
-    import tempfile, subprocess
+
+def _sorted_cidrs(values: set[str]) -> list[str]:
+    return sorted(values, key=lambda item: (
+        ipaddress.ip_network(item.split(',', 1)[0]).version,
+        int(ipaddress.ip_network(item.split(',', 1)[0]).network_address),
+        ipaddress.ip_network(item.split(',', 1)[0]).prefixlen,
+    ))
+
+
+def _compile_ip_mrs(mihomo: Path, values: list[str], target: Path, name: str, *, roundtrip: bool) -> None:
+    import tempfile
     from build import run, write_if_changed
-    with tempfile.TemporaryDirectory(prefix='ruleset-apns-ip-') as td:
-        td = Path(td); src = td / 'input.txt'; out = td / 'result.mrs'
-        src.write_text('\n'.join(v.split(',',1)[0] for v in sorted(values))+'\n', encoding='utf-8')
-        run([mihomo, 'convert-ruleset', 'ipcidr', 'text', src, out])
-        write_if_changed(target, out.read_bytes())
+    with tempfile.TemporaryDirectory(prefix='ruleset-ip-mrs-') as temp_dir:
+        temp = Path(temp_dir)
+        source, binary, decoded = temp / 'input.txt', temp / 'result.mrs', temp / 'roundtrip.txt'
+        source.write_text('\n'.join(values) + '\n', encoding='utf-8')
+        run([mihomo, 'convert-ruleset', 'ipcidr', 'text', source, binary])
+        if roundtrip:
+            run([mihomo, 'convert-ruleset', 'ipcidr', 'mrs', binary, decoded])
+            got = {ipaddress.ip_network(line.strip(), strict=True).with_prefixlen
+                   for line in decoded.read_text('utf-8').splitlines() if line.strip()}
+            if got != set(values):
+                raise RuntimeError(f'Mihomo IP MRS round-trip mismatch for {name}')
+        write_if_changed(target, binary.read_bytes())
+
+
+def _domain_lines(exact: set[str], suffix: set[str], keywords: set[str]) -> list[str]:
+    return ([f'DOMAIN,{value}' for value in sorted(exact)]
+            + [f'DOMAIN-SUFFIX,{value}' for value in sorted(suffix)]
+            + [f'DOMAIN-KEYWORD,{value}' for value in sorted(keywords)])
+
 
 def render(root: Path, mihomo: Path | None, singbox: Path | None, roundtrip=True, skip_compile=False):
     from build import CLIENTS, write_if_changed, compile_mrs, compile_srs, safe_name
-    rules = load(); report = {'source_rules': sum(map(len, rules.values())), 'counts': {k:len(v) for k,v in rules.items()},
-                              'policy': 'direct', 'groups': {}}
-    groups = {
-      'APNs': {k: set(rules[k]) for k in ('DOMAIN','DOMAIN-SUFFIX','DOMAIN-KEYWORD')},
-      'APNs-IP': {k: set(rules[k]) for k in ('IP-CIDR','IP-CIDR6')},
+
+    rules = load()
+    exact = set(rules['DOMAIN'])
+    suffix = set(rules['DOMAIN-SUFFIX'])
+    keywords = set(rules['DOMAIN-KEYWORD'])
+    ipv4 = _sorted_cidrs(rules['IP-CIDR'])
+    ipv6 = _sorted_cidrs(rules['IP-CIDR6'])
+    cidrs = [value.split(',', 1)[0] for value in ipv4 + ipv6]
+    domain_lines = _domain_lines(exact, suffix, keywords)
+    ip_lines = [f'IP-CIDR,{value}' for value in ipv4] + [f'IP-CIDR6,{value}' for value in ipv6]
+    report = {
+        'source_rules': sum(map(len, rules.values())),
+        'counts': {kind: len(values) for kind, values in rules.items()},
+        'policy': 'direct',
+        'logical_rule_sets': 1,
+        'domain_before_ip': True,
+        'formats': {},
     }
-    outputs=[]
-    for name, group in groups.items():
-        exact = set(group.get('DOMAIN', set())); suffix = set(group.get('DOMAIN-SUFFIX', set()))
-        keywords = set(group.get('DOMAIN-KEYWORD', set()))
-        cidrs = {v.split(',',1)[0] for kind in ('IP-CIDR','IP-CIDR6') for v in group.get(kind,set())}
-        # Binary domain sets cannot preserve keyword matching. Keep that condition in a
-        # small classical YAML companion rather than changing it into a different match.
-        mihomo_suffix = suffix
-        mihomo_exact = exact
-        for client, ext in CLIENTS.items():
-            base = root / client / (safe_name(name) + ext)
-            if client in {'Mihomo','Stash'}:
-                if name == 'APNs':
-                    if not skip_compile:
-                        if client == 'Mihomo': compile_mrs(mihomo, name, sorted(mihomo_exact), sorted(mihomo_suffix), base, roundtrip=roundtrip)
-                        else:
-                            src_mrs=root/'Mihomo'/(safe_name(name)+'.mrs')
-                            write_if_changed(base,src_mrs.read_bytes())
-                    companion=root/client/(safe_name(name)+'.yaml')
-                    if keywords:
-                        content='payload:\n' + ''.join('  - '+json.dumps('DOMAIN-KEYWORD,'+v,ensure_ascii=False)+'\n' for v in sorted(keywords))
-                        write_if_changed(companion,content.encode())
-                    else:
-                        companion.unlink(missing_ok=True)
+    artifacts = {}
+
+    for client, extension in CLIENTS.items():
+        folder = root / client
+        base = folder / (safe_name('APNs') + extension)
+        if client in {'Mihomo', 'Stash'}:
+            domain_path = folder / 'APNs.mrs'
+            ip_path = folder / 'APNs-IP.mrs'
+            # MRS stores one match behavior per file, so retain the requested two-file form.
+            # MRS cannot encode DOMAIN-KEYWORD; that one advanced item remains visible in the report.
+            if not skip_compile:
+                if client == 'Mihomo':
+                    compile_mrs(mihomo, 'APNs', sorted(exact), sorted(suffix), domain_path, roundtrip=roundtrip)
+                    _compile_ip_mrs(mihomo, cidrs, ip_path, 'APNs-IP', roundtrip=roundtrip)
                 else:
-                    if not skip_compile:
-                        if client == 'Mihomo': compile_ip_mrs(mihomo, sorted(group.get('IP-CIDR',set()) | group.get('IP-CIDR6',set())), base)
-                        else: write_if_changed(base,(root/'Mihomo'/(safe_name(name)+'.mrs')).read_bytes())
-            elif client == 'sing-box':
-                extra={}
-                if keywords: extra['domain_keyword']=sorted(keywords)
-                if cidrs: extra['ip_cidr']=sorted(cidrs)
-                item={}
-                if exact: item['domain']=sorted(exact)
-                if suffix: item['domain_suffix']=sorted(suffix)
-                item.update(extra)
-                payload={'version':2,'rules':[item]}
-                write_if_changed(root/client/(safe_name(name)+'.json'),(json.dumps(payload,ensure_ascii=False,indent=2)+'\n').encode())
-                if not skip_compile: compile_srs(singbox,name,sorted(exact),sorted(suffix),root/client/(safe_name(name)+'.srs'),extra,roundtrip=roundtrip)
-            elif client == 'Egern':
-                lines=[]
-                for key, vals in [('domain_set',exact),('domain_suffix_set',suffix),('domain_keyword_set',keywords),('ip_cidr_set',cidrs)]:
-                    if vals: lines += [key+':'] + ['  - '+json.dumps(v,ensure_ascii=False) for v in sorted(vals)]
-                write_if_changed(base,('\n'.join(lines)+'\n').encode())
-            else:
-                lines=[]
-                if client == 'Quantumult-X':
-                    lines += [f'host,{v},direct' for v in sorted(exact)]
-                    lines += [f'host-suffix,{v},direct' for v in sorted(suffix)]
-                    lines += [f'host-keyword,{v},direct' for v in sorted(keywords)]
-                    for v in sorted(group.get('IP-CIDR',set())): lines.append('ip-cidr,'+v.replace(',no-resolve','')+',direct,no-resolve')
-                    for v in sorted(group.get('IP-CIDR6',set())): lines.append('ip6-cidr,'+v.replace(',no-resolve','')+',direct,no-resolve')
-                else:
-                    lines += [f'DOMAIN,{v}' for v in sorted(exact)]
-                    lines += [f'DOMAIN-SUFFIX,{v}' for v in sorted(suffix)]
-                    lines += [f'DOMAIN-KEYWORD,{v}' for v in sorted(keywords)]
-                    lines += [f'IP-CIDR,{v}' for v in sorted(group.get('IP-CIDR',set()))]
-                    lines += [f'IP-CIDR6,{v}' for v in sorted(group.get('IP-CIDR6',set()))]
-                write_if_changed(base,('\n'.join(lines)+'\n').encode())
-        counts={k:len(v) for k,v in group.items()}
-        report['groups'][name]=counts
-        outputs.append({'name':name,'canonical_name':name,'categories':['APNs'],'routing':'direct',
-                        'exact_count':len(exact),'suffix_count':len(suffix),'domain_keyword_count':len(keywords),
-                        'ip_cidr_count':len(cidrs),'total':len(exact)+len(suffix)+len(keywords)+len(cidrs)})
-    write_if_changed(root/'.ruleset'/'apns-report.json',(json.dumps(report,ensure_ascii=False,indent=2)+'\n').encode())
-    return outputs
+                    write_if_changed(domain_path, (root / 'Mihomo' / 'APNs.mrs').read_bytes())
+                    write_if_changed(ip_path, (root / 'Mihomo' / 'APNs-IP.mrs').read_bytes())
+            # Do not emit an additional YAML companion for the unrepresentable keyword rule.
+            (folder / 'APNs.yaml').unlink(missing_ok=True)
+            artifacts[client] = ['APNs.mrs', 'APNs-IP.mrs']
+            report['formats'][client] = {
+                'domain_file': 'APNs.mrs', 'ip_file': 'APNs-IP.mrs',
+                'unrepresented': [f'DOMAIN-KEYWORD,{value}' for value in sorted(keywords)],
+            }
+            continue
+
+        if client == 'sing-box':
+            extra = {'domain_keyword': sorted(keywords), 'ip_cidr': cidrs}
+            item = {}
+            if exact:
+                item['domain'] = sorted(exact)
+            if suffix:
+                item['domain_suffix'] = sorted(suffix)
+            item.update(extra)
+            json_path = folder / 'APNs.json'
+            srs_path = folder / 'APNs.srs'
+            write_if_changed(json_path, (json.dumps({'version': 2, 'rules': [item]}, ensure_ascii=False, indent=2) + '\n').encode())
+            if not skip_compile:
+                compile_srs(singbox, 'APNs', sorted(exact), sorted(suffix), srs_path, extra, roundtrip=roundtrip)
+            artifacts[client] = ['APNs.srs', 'APNs.json']
+            report['formats'][client] = {'combined_file': 'APNs.srs', 'source_file': 'APNs.json'}
+            continue
+
+        if client == 'Egern':
+            groups = [('domain_set', exact), ('domain_suffix_set', suffix),
+                      ('domain_keyword_set', keywords), ('ip_cidr_set', set(cidrs))]
+            output = []
+            for key, values in groups:
+                if values:
+                    output.append(key + ':')
+                    output.extend('  - ' + json.dumps(value, ensure_ascii=False) for value in sorted(values))
+            write_if_changed(base, ('\n'.join(output) + '\n').encode())
+            artifacts[client] = ['APNs.yaml']
+            report['formats'][client] = {'combined_file': 'APNs.yaml'}
+            continue
+
+        if client == 'Quantumult-X':
+            output = ([f'host,{value},direct' for value in sorted(exact)]
+                      + [f'host-suffix,{value},direct' for value in sorted(suffix)]
+                      + [f'host-keyword,{value},direct' for value in sorted(keywords)]
+                      + [f'ip-cidr,{value.split(",", 1)[0]},direct,no-resolve' for value in ipv4]
+                      + [f'ip6-cidr,{value.split(",", 1)[0]},direct,no-resolve' for value in ipv6])
+        else:
+            output = domain_lines + ip_lines
+        write_if_changed(base, ('\n'.join(output) + '\n').encode())
+        artifacts[client] = [base.name]
+        report['formats'][client] = {'combined_file': base.name, 'domain_lines': len(domain_lines), 'ip_lines': len(ip_lines)}
+
+    report_path = root / '.ruleset' / 'apns-report.json'
+    write_if_changed(report_path, (json.dumps(report, ensure_ascii=False, indent=2) + '\n').encode())
+    return [{
+        'name': 'APNs', 'canonical_name': 'APNs', 'categories': ['APNs'], 'routing': 'direct',
+        'exact_count': len(exact), 'suffix_count': len(suffix), 'domain_keyword_count': len(keywords),
+        'ip_cidr4_count': len(ipv4), 'ip_cidr6_count': len(ipv6), 'ip_cidr_count': len(cidrs),
+        'domain_count': len(exact) + len(suffix) + len(keywords),
+        'total': len(exact) + len(suffix) + len(keywords) + len(cidrs),
+        'client_artifacts': artifacts,
+    }]

@@ -4,7 +4,7 @@
 
 ## 🌐 八类汇总
 
-| 规则 | 域名条数 | 说明 | Loon |
+| 规则 | 规则条数 | 说明 | Loon |
 | :---: | :---: | :---: | :---: |
 | AI Intl | 264 | 国际 AI 平台与开发者服务 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/AI%20Intl.lsr) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Games%20Intl.lsr) |
@@ -17,15 +17,15 @@
 
 ## 🏠 直连集合
 
-| 规则 | 域名条数 | 说明 | Loon |
+| 规则 | 规则条数 | 说明 | Loon |
 | :---: | :---: | :---: | :---: |
-| China | 48,010 | 本土与外国企业大陆业务的直连合集 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China.lsr) |
+| China | 53,441 | 本土与外国企业大陆业务的直连合集 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China.lsr) |
 | China-Native | 47,718 | 中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China-Native.lsr) |
 | Foreign Direct | 294 | 外国企业在中国大陆运营的业务 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Foreign%20Direct.lsr) |
 
 ## 🛡️ 拦截集合
 
-| 规则 | 域名条数 | Loon |
+| 规则 | 规则条数 | Loon |
 | :---: | :---: | :---: |
 | pcdn | 170 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/pcdn.lsr) |
 | Ads | 841 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ads.lsr) |
@@ -35,7 +35,7 @@
 
 更新时间按北京时间记录，规则内容未变化时保留原日期。
 
-| 细则 | 域名条数 | 更新时间 | 订阅 |
+| 细则 | 规则条数 | 更新时间 | 订阅 |
 | :---: | :---: | :---: | :---: |
 | 115 | 14 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/115.lsr) |
 | 17zuoye | 3 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/17zuoye.lsr) |
@@ -98,8 +98,7 @@
 | AP News | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/AP%20News.lsr) |
 | apifox | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/apifox.lsr) |
 | apipost | 2 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/apipost.lsr) |
-| APNs | 4 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/APNs.lsr) |
-| APNs-IP | 9 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/APNs-IP.lsr) |
+| APNs | 13 | 2026/12/12 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/APNs.lsr) |
 | Apple CN | 60 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Apple%20CN.lsr) |
 | Apple Intelligence | 5 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Apple%20Intelligence.lsr) |
 | Apple Music | 11 | 2026/12/11 | [lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Apple%20Music.lsr) |

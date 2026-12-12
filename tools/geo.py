@@ -77,47 +77,84 @@ def main():
     GEO.mkdir(exist_ok=True)
     manifest_path=GEO/'manifest.json'
     old=json.loads(manifest_path.read_text('utf-8')) if manifest_path.exists() else {'resources':{}}
-    resources=old.get('resources',{});month=dt.datetime.now(dt.timezone.utc).strftime('%Y-%m')
-    for kind in ['Country','ASN']:
-        name=f'{kind}.mmdb';url=f'https://download.db-ip.com/free/dbip-{kind.lower()}-lite-{month}.mmdb.gz'
-        target=GEO/name;prior=resources.get(name,{})
-        if prior.get('version')==month and target.exists() and prior.get('sha256')==hashlib.sha256(target.read_bytes()).hexdigest():continue
+    resources=old.get('resources',{})
+    build=json.loads((STATE/'build-manifest.json').read_text('utf-8'))
+
+    # Keep Country.mmdb and GeoIP.dat on exactly the same immutable upstream commit
+    # used by this run's China CIDR snapshot.
+    release_api='https://api.github.com/repos/Loyalsoldier/geoip/commits/release'
+    try:
+        commit=build.get('china_ip_source',{}).get('commit','')
+        if not __import__('re').fullmatch(r'[0-9a-f]{40}',commit):
+            revision=json.loads(fetch(release_api,limit=2_000_000))
+            commit=revision.get('sha','')
+        if not __import__('re').fullmatch(r'[0-9a-f]{40}',commit):
+            raise ValueError('invalid Loyalsoldier/geoip commit')
+        raw_base=f'https://raw.githubusercontent.com/Loyalsoldier/geoip/{commit}'
+        staged=[]
+        for source_name,target_name,kind in (
+            ('Country-without-asn.mmdb','Country.mmdb','Country'),
+            ('geoip.dat','GeoIP.dat','GeoIP'),
+        ):
+            url=f'{raw_base}/{source_name}'
+            data=fetch(url)
+            checksum=fetch(url+'.sha256sum',limit=4096).decode('ascii','strict').split()[0].lower()
+            actual=hashlib.sha256(data).hexdigest()
+            if not __import__('re').fullmatch(r'[0-9a-f]{64}',checksum) or actual!=checksum:
+                raise ValueError(f'Loyalsoldier checksum mismatch for {source_name}')
+            if kind=='Country':
+                temp=GEO/(target_name+'.validate')
+                try:
+                    temp.write_bytes(data);validation=inspect_mmdb(temp,'Country')
+                finally:
+                    if temp.exists():temp.unlink()
+            else:
+                validation=inspect_geoip(data)
+            staged.append((target_name,url,data,actual,checksum,kind,validation))
+        # No tracked file changes until both resources validate.
+        for target_name,url,data,actual,checksum,kind,validation in staged:
+            write_if_changed(GEO/target_name,data)
+            resources[target_name]={
+                'source':'Loyalsoldier/geoip', 'source_url':url, 'version':commit,
+                'repository_commit':commit, 'sha256':actual, 'upstream_sha256':checksum,
+                'size':len(data), 'validation':validation,
+                'license':'Upstream data and component licenses apply; see NOTICE.md and Loyalsoldier/geoip',
+                'attribution':'Country data based on GeoLite2 with Loyalsoldier modifications; GeoIP components retain upstream attribution',
+                'content_note':('Global Country MMDB without ASN fields; not a China-only database.' if kind=='Country'
+                                else 'Enhanced GeoIP collection from the pinned Loyalsoldier/geoip release.'),
+            }
+    except Exception as exc:
+        if not all((GEO/name).is_file() and resources.get(name,{}).get('sha256')==hashlib.sha256((GEO/name).read_bytes()).hexdigest()
+                   for name in ('Country.mmdb','GeoIP.dat')):
+            raise
+        for name in ('Country.mmdb','GeoIP.dat'):
+            resources[name]=resources[name]|{'fetch_status':'cached','latest_attempt_error':str(exc)}
+
+    # DB-IP ASN Lite remains the official first-party ASN source.
+    month=dt.datetime.now(dt.timezone.utc).strftime('%Y-%m')
+    name='ASN.mmdb';url=f'https://download.db-ip.com/free/dbip-asn-lite-{month}.mmdb.gz'
+    target=GEO/name;prior=resources.get(name,{})
+    if prior.get('version')!=month or not target.exists() or prior.get('sha256')!=hashlib.sha256(target.read_bytes()).hexdigest():
         try:
             raw=fetch(url);data=gzip.decompress(raw)
             temp=GEO/(name+'.validate')
             try:
-                temp.write_bytes(data);validation=inspect_mmdb(temp,kind)
+                temp.write_bytes(data);validation=inspect_mmdb(temp,'ASN')
             finally:
                 if temp.exists():temp.unlink()
             write_if_changed(target,data)
-            resources[name]={'source':'DB-IP Lite','source_url':url,'version':month,'license':'CC BY 4.0',
+            resources[name]={'source':'DB-IP Lite ASN','source_url':url,'version':month,'license':'CC BY 4.0',
                              'attribution':'IP Geolocation and ASN data by DB-IP (https://db-ip.com/)',
                              'sha256':hashlib.sha256(data).hexdigest(),'compressed_sha256':hashlib.sha256(raw).hexdigest(),
-                             'size':len(data),'validation':validation,'content_note':'Unmodified first-party DB-IP MMDB; country/ASN data are estimates, not business-region decisions.'}
+                             'size':len(data),'validation':validation,'content_note':'Unmodified official ASN Lite MMDB.'}
         except Exception as exc:
             if not target.exists() or not prior:raise
-            resources[name]=prior|{'fetch_status':'cached','latest_attempt_error':str(exc)}
-    target=GEO/'GeoIP.dat';prior=resources.get('GeoIP.dat',{})
-    try:
-        release=json.loads(fetch('https://api.github.com/repos/v2fly/geoip/releases/latest'))
-        asset=next(x for x in release['assets'] if x['name']=='geoip.dat')
-        if prior.get('version')!=release['tag_name'] or not target.exists():
-            data=fetch(asset['browser_download_url']);sha=hashlib.sha256(data).hexdigest()
-            expected=asset.get('digest','').removeprefix('sha256:')
-            if not expected:
-                checksum=next(x for x in release['assets'] if x['name']=='geoip.dat.sha256sum')
-                expected=fetch(checksum['browser_download_url']).decode().split()[0]
-            if sha!=expected:raise ValueError('first-party GeoIP checksum mismatch')
-            validation=inspect_geoip(data);write_if_changed(target,data)
-            resources['GeoIP.dat']={'source':'v2fly/geoip','source_url':asset['browser_download_url'],'version':release['tag_name'],
-                                   'license':'CC BY-SA 4.0; component attributions retained by upstream','sha256':sha,
-                                   'size':len(data),'validation':validation,'content_note':'Unmodified first-party release'}
-    except Exception as exc:
-        if not target.exists() or not prior:raise
-        resources['GeoIP.dat']=prior|{'fetch_status':'cached','latest_attempt_error':str(exc)}
+            resources[name]=prior|{'source':'DB-IP Lite ASN','fetch_status':'cached','latest_attempt_error':str(exc)}
+    elif prior.get('source') != 'DB-IP Lite ASN':
+        # Normalize legacy metadata without redownloading an unchanged validated file.
+        resources[name]=prior|{'source':'DB-IP Lite ASN','content_note':'Unmodified official ASN Lite MMDB.'}
     # Construct repository-specific GeoSite categories and service rules directly from
     # the same canonical sets used for every client. No stale upstream dat is relabelled.
-    build=json.loads((STATE/'build-manifest.json').read_text('utf-8'))
     entries=[];domain_count=0
     for row in sorted(build['rules'],key=lambda r:r['name'].lower()):
         path=ROOT/'sing-box'/(row['name']+'.json')

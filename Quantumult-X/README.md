@@ -6,7 +6,7 @@
 
 ## 🌐 八类汇总
 
-| 规则 | 域名条数 | 说明 | Quantumult X |
+| 规则 | 规则条数 | 说明 | Quantumult X |
 | :---: | :---: | :---: | :---: |
 | AI Intl | 264 | 国际 AI 平台与开发者服务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AI%20Intl.list) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Games%20Intl.list) |
@@ -19,15 +19,15 @@
 
 ## 🏠 直连集合
 
-| 规则 | 域名条数 | 说明 | Quantumult X |
+| 规则 | 规则条数 | 说明 | Quantumult X |
 | :---: | :---: | :---: | :---: |
-| China | 48,010 | 本土与外国企业大陆业务的直连合集 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China.list) |
+| China | 53,441 | 本土与外国企业大陆业务的直连合集 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China.list) |
 | China-Native | 47,718 | 中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China-Native.list) |
 | Foreign Direct | 294 | 外国企业在中国大陆运营的业务 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Foreign%20Direct.list) |
 
 ## 🛡️ 拦截集合
 
-| 规则 | 域名条数 | Quantumult X |
+| 规则 | 规则条数 | Quantumult X |
 | :---: | :---: | :---: |
 | pcdn | 170 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/pcdn.list) |
 | Ads | 841 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ads.list) |
@@ -37,7 +37,7 @@
 
 更新时间按北京时间记录，规则内容未变化时保留原日期。
 
-| 细则 | 域名条数 | 更新时间 | 订阅 |
+| 细则 | 规则条数 | 更新时间 | 订阅 |
 | :---: | :---: | :---: | :---: |
 | 115 | 14 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/115.list) |
 | 17zuoye | 3 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/17zuoye.list) |
@@ -100,8 +100,7 @@
 | AP News | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AP%20News.list) |
 | apifox | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/apifox.list) |
 | apipost | 2 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/apipost.list) |
-| APNs | 4 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/APNs.list) |
-| APNs-IP | 9 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/APNs-IP.list) |
+| APNs | 13 | 2026/12/12 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/APNs.list) |
 | Apple CN | 60 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Apple%20CN.list) |
 | Apple Intelligence | 5 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Apple%20Intelligence.list) |
 | Apple Music | 11 | 2026/12/11 | [list](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Apple%20Music.list) |

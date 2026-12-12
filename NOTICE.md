@@ -8,8 +8,9 @@
 | [fastoo](https://www.nodeseek.com/space/6028) | [cn-additional-list.txt](https://static-file-global.353355.xyz/rules/cn-additional-list.txt) | 纯域名用于交叉验证补全，保留下载地址、成功快照和 SHA-256；源未附单独许可证，本仓库不替作者授予额外权利 |
 | 变更信号 | [SukkaW/Surge](https://github.com/SukkaW/Surge) | 分类同步读取提交和变更文件记录 |
 | 国内 DNS 加速覆盖 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 生成覆盖差集提示，原始加速配置保留其上游授权 |
-| Country / ASN | [DB-IP Lite](https://db-ip.com/)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 官方未修改 MMDB，IP Geolocation and ASN data by DB-IP |
-| GeoIP | [V2Fly GeoIP](https://github.com/v2fly/geoip)，[上游授权](licenses/v2fly-geoip.txt) | 保留官方原包、摘要和组件归属链，按上游 CC BY-SA 4.0 使用 |
+| Country.mmdb / GeoIP.dat | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip)；上游数据与组件许可按其仓库说明执行 | Country-without-asn.mmdb 与增强版 geoip.dat；提交和校验摘要见 [Geo manifest](Geo/manifest.json) |
+| ASN.mmdb | [DB-IP Lite ASN](https://db-ip.com/db/download/ip-to-asn-lite)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 官方月度 ASN Lite 文件；IP Geolocation and ASN data by DB-IP |
+| China IPv4/IPv6 CIDR | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) 的锁定提交 `text/cn.txt` | 同一构建来源提交与文件 SHA-256 保存在 `.ruleset/cache/loyalsoldier-cn-cidrs.json` |
 | GeoSite | [本仓库规则](CATALOG.md) | 与八个客户端使用同一份最终集合生成，组件授权分别沿用 |
 | PCDN | [组件授权与必要署名](licenses/pcdn/NOTICE.md) | 组件许可证与必要署名单独保留，订阅规则只包含规则内容 |
 | 图标 | [图标索引](icons/icons.json) | 各图标权利归权利人；上传者的用途说明见下文 |

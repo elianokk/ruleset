@@ -4,7 +4,7 @@
 
 ## 🌐 八类汇总
 
-| 规则 | 域名条数 | 说明 | sing-box |
+| 规则 | 规则条数 | 说明 | sing-box |
 | :---: | :---: | :---: | :---: |
 | AI Intl | 264 | 国际 AI 平台与开发者服务 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.json) |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.json) |
@@ -17,15 +17,15 @@
 
 ## 🏠 直连集合
 
-| 规则 | 域名条数 | 说明 | sing-box |
+| 规则 | 规则条数 | 说明 | sing-box |
 | :---: | :---: | :---: | :---: |
-| China | 48,010 | 本土与外国企业大陆业务的直连合集 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.json) |
+| China | 53,441 | 本土与外国企业大陆业务的直连合集 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.json) |
 | China-Native | 47,718 | 中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China-Native.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China-Native.json) |
 | Foreign Direct | 294 | 外国企业在中国大陆运营的业务 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Foreign%20Direct.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Foreign%20Direct.json) |
 
 ## 🛡️ 拦截集合
 
-| 规则 | 域名条数 | sing-box |
+| 规则 | 规则条数 | sing-box |
 | :---: | :---: | :---: |
 | pcdn | 170 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/pcdn.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/pcdn.json) |
 | Ads | 841 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ads.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ads.json) |
@@ -35,7 +35,7 @@
 
 更新时间按北京时间记录，规则内容未变化时保留原日期。
 
-| 细则 | 域名条数 | 更新时间 | 订阅 |
+| 细则 | 规则条数 | 更新时间 | 订阅 |
 | :---: | :---: | :---: | :---: |
 | 115 | 14 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/115.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/115.json) |
 | 17zuoye | 3 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/17zuoye.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/17zuoye.json) |
@@ -98,8 +98,7 @@
 | AP News | 2 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AP%20News.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AP%20News.json) |
 | apifox | 2 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/apifox.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/apifox.json) |
 | apipost | 2 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/apipost.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/apipost.json) |
-| APNs | 4 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APNs.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APNs.json) |
-| APNs-IP | 9 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APNs-IP.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APNs-IP.json) |
+| APNs | 13 | 2026/12/12 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APNs.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APNs.json) |
 | Apple CN | 60 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20CN.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20CN.json) |
 | Apple Intelligence | 5 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Intelligence.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Intelligence.json) |
 | Apple Music | 11 | 2026/12/11 | [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Music.srs) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Music.json) |

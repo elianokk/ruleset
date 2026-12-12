@@ -2,37 +2,20 @@
   "repository": "elianokk/ruleset",
   "resources": {
     "Country.mmdb": {
-      "source": "DB-IP Lite",
-      "source_url": "https://download.db-ip.com/free/dbip-country-lite-2026-12.mmdb.gz",
-      "version": "2026-12",
-      "license": "CC BY 4.0",
-      "attribution": "IP Geolocation and ASN data by DB-IP (https://db-ip.com/)",
-      "sha256": "83d74f5ddede7aa8a842e4025318f5428e06db969593a9210b92c80b17c09c1d",
-      "compressed_sha256": "377db6bea7629904eace4bfc84291d1bf9008bc05c71a1b24af2ffa37b10c521",
-      "size": 8412283,
+      "source": "Loyalsoldier/geoip",
+      "source_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/188fad39574a1f2b200f99810cba4b599821fec2/Country-without-asn.mmdb",
+      "version": "188fad39574a1f2b200f99810cba4b599821fec2",
+      "repository_commit": "188fad39574a1f2b200f99810cba4b599821fec2",
+      "sha256": "aa97ebc01b3cf53cffc12d1de222f6f6ddb699da209f64c573a105a7c9a22a6c",
+      "upstream_sha256": "aa97ebc01b3cf53cffc12d1de222f6f6ddb699da209f64c573a105a7c9a22a6c",
+      "size": 8435168,
       "validation": {
-        "database_type": "DBIP-Country-Lite",
+        "database_type": "GeoLite2-Country",
         "ip_version": 6,
-        "node_count": 1393730,
-        "build_epoch": 1796092673,
+        "node_count": 1399682,
+        "build_epoch": 1797002314,
         "samples": {
           "1.1.1.1": {
-            "continent": {
-              "code": "OC",
-              "geoname_id": 6255151,
-              "names": {
-                "de": "Ozeanien",
-                "en": "Oceania",
-                "es": "Oceanía",
-                "fa": "اقیانوسیه",
-                "fr": "Océanie",
-                "ja": "オセアニア",
-                "ko": "오세아니아",
-                "pt-BR": "Oceania",
-                "ru": "Океания",
-                "zh-CN": "大洋洲"
-              }
-            },
             "country": {
               "geoname_id": 2077456,
               "is_in_european_union": false,
@@ -41,10 +24,8 @@
                 "de": "Australien",
                 "en": "Australia",
                 "es": "Australia",
-                "fa": "استرالیا",
                 "fr": "Australie",
                 "ja": "オーストラリア",
-                "ko": "오스트레일리아",
                 "pt-BR": "Austrália",
                 "ru": "Австралия",
                 "zh-CN": "澳大利亚"
@@ -59,11 +40,9 @@
                 "de": "Nordamerika",
                 "en": "North America",
                 "es": "Norteamérica",
-                "fa": " امریکای شمالی",
-                "fr": "Amérique Du Nord",
-                "ja": "北アメリカ大陸",
-                "ko": "북아메리카",
-                "pt-BR": "América Do Norte",
+                "fr": "Amérique du Nord",
+                "ja": "北アメリカ",
+                "pt-BR": "América do Norte",
                 "ru": "Северная Америка",
                 "zh-CN": "北美洲"
               }
@@ -73,14 +52,12 @@
               "is_in_european_union": false,
               "iso_code": "US",
               "names": {
-                "de": "Vereinigte Staaten von Amerika",
+                "de": "USA",
                 "en": "United States",
-                "es": "Estados Unidos de América (los)",
-                "fa": "ایالات متحدهٔ امریکا",
+                "es": "Estados Unidos",
                 "fr": "États-Unis",
-                "ja": "アメリカ合衆国",
-                "ko": "미국",
-                "pt-BR": "Estados Unidos",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
                 "ru": "США",
                 "zh-CN": "美国"
               }
@@ -94,10 +71,8 @@
                 "de": "Asien",
                 "en": "Asia",
                 "es": "Asia",
-                "fa": " آسیا",
                 "fr": "Asie",
-                "ja": "アジア大陸",
-                "ko": "아시아",
+                "ja": "アジア",
                 "pt-BR": "Ásia",
                 "ru": "Азия",
                 "zh-CN": "亚洲"
@@ -108,13 +83,11 @@
               "is_in_european_union": false,
               "iso_code": "CN",
               "names": {
-                "de": "China, Volksrepublik",
+                "de": "China",
                 "en": "China",
                 "es": "China",
-                "fa": "چین",
                 "fr": "Chine",
                 "ja": "中国",
-                "ko": "중국",
                 "pt-BR": "China",
                 "ru": "Китай",
                 "zh-CN": "中国"
@@ -129,10 +102,8 @@
                 "de": "Asien",
                 "en": "Asia",
                 "es": "Asia",
-                "fa": " آسیا",
                 "fr": "Asie",
-                "ja": "アジア大陸",
-                "ko": "아시아",
+                "ja": "アジア",
                 "pt-BR": "Ásia",
                 "ru": "Азия",
                 "zh-CN": "亚洲"
@@ -143,13 +114,11 @@
               "is_in_european_union": false,
               "iso_code": "CN",
               "names": {
-                "de": "China, Volksrepublik",
+                "de": "China",
                 "en": "China",
                 "es": "China",
-                "fa": "چین",
                 "fr": "Chine",
                 "ja": "中国",
-                "ko": "중국",
                 "pt-BR": "China",
                 "ru": "Китай",
                 "zh-CN": "中国"
@@ -164,39 +133,37 @@
                 "de": "Nordamerika",
                 "en": "North America",
                 "es": "Norteamérica",
-                "fa": " امریکای شمالی",
-                "fr": "Amérique Du Nord",
-                "ja": "北アメリカ大陸",
-                "ko": "북아메리카",
-                "pt-BR": "América Do Norte",
+                "fr": "Amérique du Nord",
+                "ja": "北アメリカ",
+                "pt-BR": "América do Norte",
                 "ru": "Северная Америка",
                 "zh-CN": "北美洲"
               }
             },
             "country": {
-              "geoname_id": 6251999,
+              "geoname_id": 6252001,
               "is_in_european_union": false,
-              "iso_code": "CA",
+              "iso_code": "US",
               "names": {
-                "de": "Kanada",
-                "en": "Canada",
-                "es": "Canadá",
-                "fa": "کانادا",
-                "fr": "Canada",
-                "ja": "カナダ",
-                "ko": "캐나다",
-                "pt-BR": "Canadá",
-                "ru": "Канада",
-                "zh-CN": "加拿大"
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
               }
             }
           }
         }
       },
-      "content_note": "Unmodified first-party DB-IP MMDB; country/ASN data are estimates, not business-region decisions."
+      "license": "Upstream data and component licenses apply; see NOTICE.md and Loyalsoldier/geoip",
+      "attribution": "Country data based on GeoLite2 with Loyalsoldier modifications; GeoIP components retain upstream attribution",
+      "content_note": "Global Country MMDB without ASN fields; not a China-only database."
     },
     "ASN.mmdb": {
-      "source": "DB-IP Lite",
+      "source": "DB-IP Lite ASN",
       "source_url": "https://download.db-ip.com/free/dbip-asn-lite-2026-12.mmdb.gz",
       "version": "2026-12",
       "license": "CC BY 4.0",
@@ -232,31 +199,34 @@
           }
         }
       },
-      "content_note": "Unmodified first-party DB-IP MMDB; country/ASN data are estimates, not business-region decisions."
+      "content_note": "Unmodified official ASN Lite MMDB."
     },
     "GeoIP.dat": {
-      "source": "v2fly/geoip",
-      "source_url": "https://github.com/v2fly/geoip/releases/download/202612050636/geoip.dat",
-      "version": "202612050636",
-      "license": "CC BY-SA 4.0; component attributions retained by upstream",
-      "sha256": "abfb82e23d03573848fd58c2504813a95ad409abec6e2b234f287a69bae54579",
-      "size": 23429025,
+      "source": "Loyalsoldier/geoip",
+      "source_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/188fad39574a1f2b200f99810cba4b599821fec2/geoip.dat",
+      "version": "188fad39574a1f2b200f99810cba4b599821fec2",
+      "repository_commit": "188fad39574a1f2b200f99810cba4b599821fec2",
+      "sha256": "51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013",
+      "upstream_sha256": "51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013",
+      "size": 16644992,
       "validation": {
-        "country_groups": 253,
-        "cidr_records": 1393556,
+        "country_groups": 261,
+        "cidr_records": 1072705,
         "china_group": true
       },
-      "content_note": "Unmodified first-party release"
+      "license": "Upstream data and component licenses apply; see NOTICE.md and Loyalsoldier/geoip",
+      "attribution": "Country data based on GeoLite2 with Loyalsoldier modifications; GeoIP components retain upstream attribution",
+      "content_note": "Enhanced GeoIP collection from the pinned Loyalsoldier/geoip release."
     },
     "GeoSite.dat": {
       "source": "repository canonical rules",
-      "version": "530b15f65ba6c81c",
+      "version": "768baf9b2f5b55b5",
       "source_url": "https://github.com/elianokk/ruleset",
       "license": "Component permissions in NOTICE.md and licenses/pcdn/; no global relicense",
-      "sha256": "530b15f65ba6c81ceadbf96ee8491e1973f2285bf9d54905f1792dad035027af",
-      "size": 2140227,
+      "sha256": "768baf9b2f5b55b52c73af4892d5df96abf3d52821e736745b474a31b9f16307",
+      "size": 2140216,
       "validation": {
-        "service_and_category_groups": 978,
+        "service_and_category_groups": 977,
         "domain_records": 116184,
         "source_canonical": "same as all eight client directories"
       },

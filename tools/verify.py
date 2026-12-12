@@ -1,7 +1,7 @@
 from __future__ import annotations
 import json, re, sys, hashlib
 from pathlib import Path
-from build import ROOT, STATE, CLIENTS, OUTPUT_NAME, RULE_DOMAIN_RE, safe_name, ancestors
+from build import ROOT, STATE, CLIENTS, OUTPUT_NAME, RULE_DOMAIN_RE, safe_name, ancestors, digest_rules, FORMAT_VERSION
 
 
 def fail(message): raise RuntimeError(message)
@@ -11,68 +11,109 @@ def main():
     generated=[r for r in rows if r.get('status')=='generated' and r.get('domain_rules',0)>0]
     build=json.loads((STATE/'build-manifest.json').read_text('utf-8'))
     expected={r['name']:r for r in build['rules']}
-    empty = set(build.get('pcdn', {}).get('empty_rulesets', []))
-    wanted_names = {OUTPUT_NAME.get(r['name'], r['name']) for r in generated} - empty
-    special_names = {'pcdn', 'Ads', 'Telemetry', 'APNs', 'APNs-IP'}
-    if set(expected) != wanted_names | special_names: fail('build/canonical inventory mismatch')
-    generated = [r for r in generated if OUTPUT_NAME.get(r['name'], r['name']) not in empty]
+    empty=set(build.get('pcdn',{}).get('empty_rulesets',[]))
+    wanted_names={OUTPUT_NAME.get(r['name'],r['name']) for r in generated}-empty
+    special_names={'pcdn','Ads','Telemetry','APNs'}
+    if set(expected)!=wanted_names|special_names: fail('build/canonical inventory mismatch')
+    generated=[r for r in generated if OUTPUT_NAME.get(r['name'],r['name']) not in empty]
     from pcdn import load as load_pcdn
-    pcdn = load_pcdn()
-    blockers = [pcdn, load_pcdn(STATE/'Ads.txt'), load_pcdn(STATE/'Telemetry.txt')]
+    blockers=[load_pcdn(),load_pcdn(STATE/'Ads.txt'),load_pcdn(STATE/'Telemetry.txt')]
     binary_cache=json.loads((STATE/'compiler-input-hashes.json').read_text('utf-8'))
+    from ip_rules import load_china_cidrs
+    china_cidrs,china_ip_source=load_china_cidrs(offline=True)
+    china_built=expected.get('China',{})
+    if china_built.get('ip_cidr_count')!=len(china_cidrs): fail('China IP source/build count mismatch')
+    if build.get('china_ip_source',{}).get('sha256')!=china_ip_source.get('sha256'): fail('China IP source snapshot metadata mismatch')
     for row in generated:
-        name=row['name']; outname=OUTPUT_NAME.get(name,name); safe=safe_name(outname)
+        name=row['name'];outname=OUTPUT_NAME.get(name,name);safe=safe_name(outname)
         built=expected.get(outname)
         if not built: fail(f'missing build manifest entry: {outname}')
-        portable=json.loads((ROOT/'sing-box'/(safe+'.json')).read_text('utf-8'))['rules'][0]
-        want_exact=set(portable.get('domain',[])); want_suffix=set(portable.get('domain_suffix',[]))
-        if any(b.declared_match(d) for b in blockers for d in want_exact) or any(b.declared_match(d, suffix=True) for b in blockers for d in want_suffix):
-            fail('Blocking domain reappeared in routing rules: ' + outname)
+        source_obj=json.loads((ROOT/'sing-box'/(safe+'.json')).read_text('utf-8'))
+        if source_obj.get('version')!=2 or not source_obj.get('rules'): fail(f'invalid sing-box JSON: {safe}.json')
+        portable=source_obj['rules'][0]
+        want_exact=set(portable.get('domain',[]));want_suffix=set(portable.get('domain_suffix',[]))
+        want_ip=set(portable.get('ip_cidr',[]))
+        if outname=='China' and want_ip!=set(china_cidrs): fail('China IP CIDR contents differ from the locked source')
+        if any(b.declared_match(d) for b in blockers for d in want_exact) or any(b.declared_match(d,suffix=True) for b in blockers for d in want_suffix):
+            fail('Blocking domain reappeared in routing rules: '+outname)
         for client,ext in CLIENTS.items():
-            p=ROOT/client/(safe+ext)
-            if not p.is_file() or p.stat().st_size==0: fail(f'missing or empty artifact: {p.relative_to(ROOT)}')
-            if client in {'Mihomo','Stash','sing-box'}:
+            path=ROOT/client/(safe+ext)
+            if not path.is_file() or path.stat().st_size==0: fail(f'missing or empty artifact: {path.relative_to(ROOT)}')
+            if client in {'Mihomo','Stash'}:
                 proof=binary_cache.get(f'{outname}:{client}',{})
-                if not isinstance(proof,dict) or proof.get('output_sha256')!=hashlib.sha256(p.read_bytes()).hexdigest():
-                    fail(f'binary artifact integrity mismatch: {client}/{p.name}')
-                if client=='Stash' and p.read_bytes()!=(ROOT/'Mihomo'/(safe+'.mrs')).read_bytes():
-                    fail(f'Stash MRS mismatch: {p.name}')
-                if client in {'Mihomo','Stash'}:continue
-            if client=='sing-box':
-                src=ROOT/client/(safe+'.json')
-                obj=json.loads(src.read_text('utf-8'))
-                if obj.get('version')!=2 or not isinstance(obj.get('rules'),list): fail(f'invalid sing-box JSON: {src.name}')
-                rule=obj['rules'][0] if obj['rules'] else {}
-                exact=set(rule.get('domain',[])); suffix=set(rule.get('domain_suffix',[]))
-                if len(exact)!=built['exact_count'] or len(suffix)!=built['suffix_count']: fail(f'sing-box JSON count mismatch: {src.name}')
-                if not (ROOT/client/(safe+'.srs')).is_file(): fail(f'missing sing-box SRS for {outname}')
+                if not isinstance(proof,dict) or proof.get('output_sha256')!=hashlib.sha256(path.read_bytes()).hexdigest():
+                    fail(f'binary artifact integrity mismatch: {client}/{path.name}')
+                expected_input=digest_rules(want_exact,want_suffix,'mihomo-v1.19.34')
+                if proof.get('input')!=expected_input: fail(f'MRS input cache mismatch: {client}/{path.name}')
+                if client=='Stash' and path.read_bytes()!=(ROOT/'Mihomo'/(safe+'.mrs')).read_bytes():
+                    fail(f'Stash MRS mismatch: {path.name}')
+                ip_path=ROOT/client/(safe+'-IP.mrs')
+                ip_proof=binary_cache.get(f'{outname}-IP:{client}',{})
+                if want_ip:
+                    if not ip_path.is_file() or not ip_path.stat().st_size: fail(f'missing IP MRS: {client}/{ip_path.name}')
+                    if ip_proof.get('output_sha256')!=hashlib.sha256(ip_path.read_bytes()).hexdigest(): fail(f'IP MRS integrity mismatch: {client}/{ip_path.name}')
+                    import ipaddress
+                    ordered_ip=sorted(want_ip,key=lambda value:(ipaddress.ip_network(value).version,int(ipaddress.ip_network(value).network_address),ipaddress.ip_network(value).prefixlen))
+                    expected_ip_input=hashlib.sha256(json.dumps({'format':FORMAT_VERSION,'compiler':'mihomo-v1.19.34','ip_cidr':ordered_ip},separators=(',',':'),sort_keys=True).encode()).hexdigest()
+                    if ip_proof.get('input')!=expected_ip_input: fail(f'IP MRS input cache mismatch: {client}/{ip_path.name}')
+                    if client=='Stash' and ip_path.read_bytes()!=(ROOT/'Mihomo'/(safe+'-IP.mrs')).read_bytes(): fail(f'Stash IP MRS mismatch: {ip_path.name}')
+                elif ip_path.exists(): fail(f'unexpected orphan IP MRS: {client}/{ip_path.name}')
                 continue
-            ls=lines(p)
+            if client=='sing-box':
+                rule=portable
+                if len(set(rule.get('domain',[])))!=built['exact_count'] or len(set(rule.get('domain_suffix',[])))!=built['suffix_count']:
+                    fail(f'sing-box JSON domain count mismatch: {safe}.json')
+                if len(set(rule.get('ip_cidr',[])))!=built.get('ip_cidr_count',0): fail(f'sing-box JSON IP count mismatch: {safe}.json')
+                srs=ROOT/client/(safe+'.srs')
+                if not srs.is_file() or not srs.stat().st_size: fail(f'missing sing-box SRS for {outname}')
+                proof=binary_cache.get(f'{outname}:sing-box',{})
+                if proof.get('output_sha256')!=hashlib.sha256(srs.read_bytes()).hexdigest(): fail(f'sing-box SRS integrity mismatch: {safe}.srs')
+                continue
+            raw_lines=lines(path)
             if client=='Egern':
                 import yaml
-                obj=yaml.safe_load(p.read_text('utf-8'))
-                got_exact=set(obj.get('domain_set',[]));got_suffix=set(obj.get('domain_suffix_set',[]))
+                obj=yaml.safe_load(path.read_text('utf-8')) or {}
+                got_exact=set(obj.get('domain_set',[]));got_suffix=set(obj.get('domain_suffix_set',[]));got_ip=set(obj.get('ip_cidr_set',[]))
+                actual_count=len(got_exact)+len(got_suffix)+len(obj.get('domain_keyword_set',[]))+len(obj.get('domain_regex_set',[]))+len(got_ip)
             else:
-                got_exact={x.split(',')[1] for x in ls if x.startswith(('DOMAIN,','host,'))}
-                got_suffix={x.split(',')[1] for x in ls if x.startswith(('DOMAIN-SUFFIX,','host-suffix,'))}
-            if (got_exact,got_suffix)!=(want_exact,want_suffix):fail(f'{client}/{p.name}: semantic set mismatch')
-            actual_count=sum(x.startswith('- ') for x in ls) if client=='Egern' else len(ls)
-            if actual_count!=built['total']: fail(f'{client}/{p.name}: rule count {len(ls)} != {built["total"]}')
+                got_exact={x.split(',')[1] for x in raw_lines if x.startswith(('DOMAIN,','host,'))}
+                got_suffix={x.split(',')[1] for x in raw_lines if x.startswith(('DOMAIN-SUFFIX,','host-suffix,'))}
+                got_ip={x.split(',')[1] for x in raw_lines if x.startswith(('IP-CIDR,','IP-CIDR6,','ip-cidr,','ip6-cidr,'))}
+                actual_count=len(raw_lines)
+            if (got_exact,got_suffix,got_ip)!=(want_exact,want_suffix,want_ip): fail(f'{client}/{path.name}: domain/IP semantic set mismatch')
+            if actual_count!=built['total']: fail(f'{client}/{path.name}: rule count {actual_count} != {built["total"]}')
+            domain_kinds=('DOMAIN,','DOMAIN-SUFFIX,','host,','host-suffix,')
+            ip_kinds=('IP-CIDR,','IP-CIDR6,','ip-cidr,','ip6-cidr,')
+            positions=[i for i,line in enumerate(raw_lines) if line.startswith(ip_kinds)]
+            domain_positions=[i for i,line in enumerate(raw_lines) if line.startswith(domain_kinds)]
+            if positions and domain_positions and min(positions)<max(domain_positions): fail(f'{client}/{path.name}: IP rules must follow domain rules')
             if client in {'Surge','Shadowrocket','Loon'}:
-                if any(not (x.startswith('DOMAIN,') or x.startswith('DOMAIN-SUFFIX,')) for x in ls): fail(f'{client}/{p.name}: unsupported rule syntax')
-                if any(not RULE_DOMAIN_RE.fullmatch(x.split(',',1)[1]) for x in ls): fail(f'{client}/{p.name}: malformed domain')
+                for line in raw_lines:
+                    kind,value,*options=line.split(',')
+                    if kind in {'DOMAIN','DOMAIN-SUFFIX'}:
+                        if not RULE_DOMAIN_RE.fullmatch(value): fail(f'{client}/{path.name}: malformed domain')
+                    elif kind in {'IP-CIDR','IP-CIDR6'}:
+                        import ipaddress
+                        network=ipaddress.ip_network(value,strict=True)
+                        if (kind=='IP-CIDR') != (network.version==4): fail(f'{client}/{path.name}: IP family mismatch')
+                    else: fail(f'{client}/{path.name}: unsupported rule syntax: {line}')
             elif client=='Quantumult-X':
-                if any(len(x.split(','))!=3 or x.split(',')[0] not in {'host','host-suffix'} or x.split(',')[2] not in {'direct','proxy'} for x in ls): fail(f'QX malformed policy rule: {p.name}')
-                want='direct' if built['routing']=='direct' else 'proxy'
-                if any(x.split(',')[2]!=want for x in ls): fail(f'QX routing policy mismatch: {p.name}')
-                if any(not RULE_DOMAIN_RE.fullmatch(x.split(',')[1]) for x in ls): fail(f'QX malformed domain: {p.name}')
+                for line in raw_lines:
+                    parts=line.split(',')
+                    if parts[0] in {'host','host-suffix'}:
+                        if len(parts)!=3 or parts[2] not in {'direct','proxy'} or not RULE_DOMAIN_RE.fullmatch(parts[1]): fail(f'QX malformed domain rule: {line}')
+                    elif parts[0] in {'ip-cidr','ip6-cidr'}:
+                        import ipaddress
+                        if len(parts)<3 or parts[2] not in {'direct','proxy'}: fail(f'QX malformed IP rule: {line}')
+                        network=ipaddress.ip_network(parts[1],strict=True)
+                        if (parts[0]=='ip-cidr') != (network.version==4): fail(f'QX IP family mismatch: {line}')
+                    else: fail(f'QX unsupported rule syntax: {line}')
+                want_policy='direct' if built['routing']=='direct' else 'proxy'
+                if any(line.split(',')[2]!=want_policy for line in raw_lines): fail(f'QX routing policy mismatch: {path.name}')
             elif client=='Egern':
-                active=''
-                for x in ls:
-                    if x in {'domain_set:','domain_suffix_set:'}: active=x; continue
-                    m=re.fullmatch(r'-\s+([a-z0-9.-]+)',x)
-                    if not m or active not in {'domain_set:','domain_suffix_set:'} or not RULE_DOMAIN_RE.fullmatch(m.group(1)):
-                        fail(f'Egern YAML malformed line in {p.name}: {x!r}')
+                import ipaddress
+                for value in got_ip:
+                    if ipaddress.ip_network(value,strict=True).with_prefixlen!=value: fail(f'Egern noncanonical IP: {value}')
     # Every non-conflicting supplied domain must appear in the domestic aggregate.
     source=(STATE/'cache'/'cn-additional-list.txt').read_text('utf-8-sig')
     domains,_=__import__('build').parse_source_text(source)
@@ -112,6 +153,18 @@ def verify_geo(build):
         data=(folder/name).read_bytes()
         if hashlib.sha256(data).hexdigest()!=manifest['resources'][name]['sha256']:
             fail('Geo resource checksum mismatch: '+name)
+    commit=build.get('china_ip_source',{}).get('commit')
+    if not re.fullmatch(r'[0-9a-f]{40}',str(commit)):
+        fail('invalid locked GeoIP source commit')
+    for name,source_file in (('Country.mmdb','Country-without-asn.mmdb'),('GeoIP.dat','geoip.dat')):
+        resource=manifest['resources'][name]
+        if resource.get('source')!='Loyalsoldier/geoip' or resource.get('repository_commit')!=commit:
+            fail(f'{name} source does not match the locked Loyalsoldier commit')
+        expected_url=f'https://raw.githubusercontent.com/Loyalsoldier/geoip/{commit}/{source_file}'
+        if resource.get('source_url')!=expected_url or resource.get('sha256')!=resource.get('upstream_sha256'):
+            fail(f'{name} source URL/upstream checksum metadata mismatch')
+    if manifest['resources']['ASN.mmdb'].get('source')!='DB-IP Lite ASN':
+        fail('ASN.mmdb source mismatch')
     inspect_mmdb(folder/'Country.mmdb','Country')
     inspect_mmdb(folder/'ASN.mmdb','ASN')
     inspect_geoip((folder/'GeoIP.dat').read_bytes())
@@ -142,78 +195,62 @@ def verify_geo(build):
 def verify_apns(build):
     import yaml
     from apns import load as load_apns
-
-    source = load_apns()
-    groups = {
-        'APNs': {kind: set(source[kind]) for kind in ('DOMAIN', 'DOMAIN-SUFFIX', 'DOMAIN-KEYWORD')},
-        'APNs-IP': {kind: set(source[kind]) for kind in ('IP-CIDR', 'IP-CIDR6')},
-    }
-    expected_report = {
-        'source_rules': sum(len(values) for values in source.values()),
-        'counts': {kind: len(values) for kind, values in source.items()},
-        'policy': 'direct',
-        'groups': {name: {kind: len(values) for kind, values in group.items()} for name, group in groups.items()},
-    }
-    actual_report = json.loads((STATE / 'apns-report.json').read_text('utf-8'))
-    if actual_report != expected_report: fail('APNs source/report mismatch')
-
-    by_name = {row['name']: row for row in build['rules']}
-    for name, group in groups.items():
-        exact = set(group.get('DOMAIN', set()))
-        suffix = set(group.get('DOMAIN-SUFFIX', set()))
-        keywords = set(group.get('DOMAIN-KEYWORD', set()))
-        cidrs = {value.split(',', 1)[0] for kind in ('IP-CIDR', 'IP-CIDR6') for value in group.get(kind, set())}
-        built = by_name.get(name)
-        if not built: fail(f'missing APNs build manifest entry: {name}')
-        counts = (len(exact), len(suffix), len(keywords), len(cidrs))
-        got = (built.get('exact_count', 0), built.get('suffix_count', 0),
-               built.get('domain_keyword_count', 0), built.get('ip_cidr_count', 0))
-        if got != counts or built.get('total') != sum(counts): fail(f'APNs build count mismatch: {name}')
-
-        for client, ext in CLIENTS.items():
-            path = ROOT / client / (safe_name(name) + ext)
-            if not path.is_file() or not path.stat().st_size: fail(f'missing or empty APNs artifact: {client}/{path.name}')
-            if client in {'Mihomo', 'Stash'}:
-                # Binary rule sets carry exact/suffix rules; keyword rules use the YAML companion.
-                companion = ROOT / client / 'APNs.yaml'
-                if name == 'APNs' and keywords:
-                    if not companion.is_file(): fail(f'missing APNs keyword companion: {client}')
-                    if yaml.safe_load(companion.read_text('utf-8')) != {
-                        'payload': [f'DOMAIN-KEYWORD,{value}' for value in sorted(keywords)]
-                    }: fail(f'APNs keyword companion mismatch: {client}')
-                continue
-            if client == 'sing-box':
-                obj = json.loads(path.with_suffix('.json').read_text('utf-8'))
-                if obj.get('version') != 2 or len(obj.get('rules', [])) != 1: fail(f'APNs sing-box JSON schema mismatch: {name}')
-                rule = obj['rules'][0]
-                if (set(rule.get('domain', [])), set(rule.get('domain_suffix', [])),
-                    set(rule.get('domain_keyword', [])), set(rule.get('ip_cidr', []))) != (exact, suffix, keywords, cidrs):
-                    fail(f'APNs sing-box JSON mismatch: {name}')
-                srs = ROOT / client / (safe_name(name) + '.srs')
-                if not srs.is_file() or not srs.stat().st_size: fail(f'missing or empty APNs SRS: {name}')
-                continue
-            if client == 'Egern':
-                obj = yaml.safe_load(path.read_text('utf-8')) or {}
-                want = {}
-                for key, values in (('domain_set', exact), ('domain_suffix_set', suffix),
-                                    ('domain_keyword_set', keywords), ('ip_cidr_set', cidrs)):
-                    if values: want[key] = sorted(values)
-                if obj != want: fail(f'Egern APNs YAML mismatch: {name}')
-                continue
-            actual = set(lines(path))
-            if client == 'Quantumult-X':
-                want = {f'host,{value},direct' for value in exact}
-                want |= {f'host-suffix,{value},direct' for value in suffix}
-                want |= {f'host-keyword,{value},direct' for value in keywords}
-                want |= {f'ip-cidr,{value.split(",", 1)[0]},direct,no-resolve' for value in group.get('IP-CIDR', set())}
-                want |= {f'ip6-cidr,{value.split(",", 1)[0]},direct,no-resolve' for value in group.get('IP-CIDR6', set())}
-            else:
-                want = {f'DOMAIN,{value}' for value in exact}
-                want |= {f'DOMAIN-SUFFIX,{value}' for value in suffix}
-                want |= {f'DOMAIN-KEYWORD,{value}' for value in keywords}
-                want |= {f'IP-CIDR,{value}' for value in group.get('IP-CIDR', set())}
-                want |= {f'IP-CIDR6,{value}' for value in group.get('IP-CIDR6', set())}
-            if actual != want: fail(f'{client} APNs rules mismatch: {name}')
+    source=load_apns()
+    exact=set(source['DOMAIN']);suffix=set(source['DOMAIN-SUFFIX']);keywords=set(source['DOMAIN-KEYWORD'])
+    cidr4=sorted(source['IP-CIDR'],key=lambda item:(int(__import__('ipaddress').ip_network(item.split(',',1)[0]).network_address),__import__('ipaddress').ip_network(item.split(',',1)[0]).prefixlen))
+    cidr6=sorted(source['IP-CIDR6'],key=lambda item:(int(__import__('ipaddress').ip_network(item.split(',',1)[0]).network_address),__import__('ipaddress').ip_network(item.split(',',1)[0]).prefixlen))
+    cidrs=[item.split(',',1)[0] for item in cidr4+cidr6]
+    domain_lines=([f'DOMAIN,{value}' for value in sorted(exact)]
+                  +[f'DOMAIN-SUFFIX,{value}' for value in sorted(suffix)]
+                  +[f'DOMAIN-KEYWORD,{value}' for value in sorted(keywords)])
+    ip_lines=([f'IP-CIDR,{value}' for value in cidr4]
+              +[f'IP-CIDR6,{value}' for value in cidr6])
+    report=json.loads((STATE/'apns-report.json').read_text('utf-8'))
+    if report.get('source_rules')!=sum(map(len,source.values())) or report.get('counts')!={k:len(v) for k,v in source.items()}:
+        fail('APNs source count report mismatch')
+    if report.get('logical_rule_sets')!=1 or report.get('domain_before_ip') is not True: fail('APNs must be one logical collection with domain rules first')
+    built=next((row for row in build['rules'] if row['name']=='APNs'),None)
+    if not built: fail('missing APNs build manifest entry')
+    wanted=(len(exact),len(suffix),len(keywords),len(cidrs))
+    got=(built.get('exact_count',0),built.get('suffix_count',0),built.get('domain_keyword_count',0),built.get('ip_cidr_count',0))
+    if got!=wanted or built.get('total')!=sum(wanted): fail('APNs combined rule counts mismatch')
+    for client,ext in CLIENTS.items():
+        folder=ROOT/client
+        if client in {'Mihomo','Stash'}:
+            domain=folder/'APNs.mrs';ip=folder/'APNs-IP.mrs'
+            if not domain.is_file() or not domain.stat().st_size or not ip.is_file() or not ip.stat().st_size: fail(f'{client} APNs MRS split artifacts missing')
+            if (folder/'APNs.yaml').exists(): fail(f'{client} must not emit an extra APNs YAML format')
+            if client=='Stash':
+                if domain.read_bytes()!=(ROOT/'Mihomo'/'APNs.mrs').read_bytes() or ip.read_bytes()!=(ROOT/'Mihomo'/'APNs-IP.mrs').read_bytes(): fail('Stash APNs MRS differs from Mihomo')
+            if report.get('formats',{}).get(client,{}).get('unrepresented')!=[f'DOMAIN-KEYWORD,{v}' for v in sorted(keywords)]:
+                fail(f'{client} APNs MRS keyword limitation is not reported')
+            continue
+        path=folder/('APNs'+ext)
+        if not path.is_file() or not path.stat().st_size: fail(f'missing APNs artifact: {client}/{path.name}')
+        if client=='sing-box':
+            obj=json.loads((folder/'APNs.json').read_text('utf-8'))
+            rule=obj.get('rules',[{}])[0]
+            if obj.get('version')!=2 or (set(rule.get('domain',[])),set(rule.get('domain_suffix',[])),set(rule.get('domain_keyword',[])),set(rule.get('ip_cidr',[])))!=(exact,suffix,keywords,set(cidrs)):
+                fail('sing-box APNs JSON does not preserve the combined set')
+            if not (folder/'APNs.srs').is_file() or not (folder/'APNs.srs').stat().st_size: fail('sing-box APNs SRS missing')
+            continue
+        if client=='Egern':
+            obj=yaml.safe_load(path.read_text('utf-8')) or {}
+            wanted_obj={key:sorted(values) for key,values in (
+                ('domain_set',exact),('domain_suffix_set',suffix),('domain_keyword_set',keywords),('ip_cidr_set',set(cidrs))) if values}
+            if obj!=wanted_obj: fail('Egern APNs combined YAML mismatch')
+            continue
+        actual=lines(path)
+        if client=='Quantumult-X':
+            expected_lines=([f'host,{v},direct' for v in sorted(exact)]
+                            +[f'host-suffix,{v},direct' for v in sorted(suffix)]
+                            +[f'host-keyword,{v},direct' for v in sorted(keywords)]
+                            +[f'ip-cidr,{v.split(",",1)[0]},direct,no-resolve' for v in cidr4]
+                            +[f'ip6-cidr,{v.split(",",1)[0]},direct,no-resolve' for v in cidr6])
+        else:
+            expected_lines=domain_lines+ip_lines
+        if actual!=expected_lines: fail(f'{client} APNs file order/content mismatch')
+        if any('APNs-IP' in p.name for p in folder.glob('APNs-IP'+ext)): fail(f'{client} must use one combined APNs file')
 
 
 def verify_blocking(build, binary_cache, name):

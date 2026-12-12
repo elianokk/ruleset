@@ -1,22 +1,56 @@
 {
   "source_rules": 13,
   "counts": {
-    "IP-CIDR6": 4,
+    "DOMAIN-SUFFIX": 2,
     "DOMAIN": 1,
-    "DOMAIN-KEYWORD": 1,
     "IP-CIDR": 5,
-    "DOMAIN-SUFFIX": 2
+    "IP-CIDR6": 4,
+    "DOMAIN-KEYWORD": 1
   },
   "policy": "direct",
-  "groups": {
-    "APNs": {
-      "DOMAIN": 1,
-      "DOMAIN-SUFFIX": 2,
-      "DOMAIN-KEYWORD": 1
+  "logical_rule_sets": 1,
+  "domain_before_ip": true,
+  "formats": {
+    "Mihomo": {
+      "domain_file": "APNs.mrs",
+      "ip_file": "APNs-IP.mrs",
+      "unrepresented": [
+        "DOMAIN-KEYWORD,apple.com.edgekey.net"
+      ]
     },
-    "APNs-IP": {
-      "IP-CIDR": 5,
-      "IP-CIDR6": 4
+    "Stash": {
+      "domain_file": "APNs.mrs",
+      "ip_file": "APNs-IP.mrs",
+      "unrepresented": [
+        "DOMAIN-KEYWORD,apple.com.edgekey.net"
+      ]
+    },
+    "Surge": {
+      "combined_file": "APNs.list",
+      "domain_lines": 4,
+      "ip_lines": 9
+    },
+    "Loon": {
+      "combined_file": "APNs.lsr",
+      "domain_lines": 4,
+      "ip_lines": 9
+    },
+    "Quantumult-X": {
+      "combined_file": "APNs.list",
+      "domain_lines": 4,
+      "ip_lines": 9
+    },
+    "Egern": {
+      "combined_file": "APNs.yaml"
+    },
+    "Shadowrocket": {
+      "combined_file": "APNs.list",
+      "domain_lines": 4,
+      "ip_lines": 9
+    },
+    "sing-box": {
+      "combined_file": "APNs.srs",
+      "source_file": "APNs.json"
     }
   }
 }
