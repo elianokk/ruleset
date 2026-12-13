@@ -20,7 +20,7 @@ BLOCKS = ('pcdn', 'Ads', 'Telemetry')
 AGGREGATES = {n for n, _, _ in MAIN} | {n for n, _ in DIRECT} | set(BLOCKS)
 LABELS = {'Quantumult-X': 'Quantumult X'}
 CLIENT_ICONS = {
-    'Mihomo': 'Clash Mi.png', 'Stash': 'Stash.png', 'Surge': 'Surge 5.png',
+    'Mihomo': 'Mihomo.png', 'Stash': 'Stash.png', 'Surge': 'Surge 5.png',
     'Loon': 'Loon.png', 'Quantumult-X': 'Quantumult X.png', 'Egern': 'Egern.png',
     'Shadowrocket': 'Shadowrocket.png', 'sing-box': 'sing-box MT.png',
 }
@@ -99,16 +99,15 @@ def urls(repo):
     return server, f'https://raw.githubusercontent.com/{repo}/main'
 
 
-def subscription(build, client, name, *, compact=False, raw_label=False):
+def subscription(build, client, name, *, compact=False, client_page=False):
     _, raw = urls(build['repository'])
     base = f'{raw}/{client}/{quote(name, safe="")}'
     row = rows_by_name(build).get(name, {})
     artifacts = row.get('client_artifacts', {}).get(client, [])
 
-    def link(url, text, title=None):
-        visible = 'RAW Link' if raw_label else text
-        suffix = f' "{title}"' if raw_label and title else ''
-        return f'[{visible}]({url}{suffix})'
+    def link(url, text):
+        visible = 'RAW Link' if client_page and client not in {'Mihomo', 'Stash', 'sing-box'} else text
+        return f'[{visible}]({url})'
 
     if client in {'Mihomo', 'Stash'} and len(artifacts) == 2 and all(item.endswith('.mrs') for item in artifacts):
         ip_files = [item for item in artifacts if item.endswith('-IP.mrs')]
@@ -117,14 +116,14 @@ def subscription(build, client, name, *, compact=False, raw_label=False):
             raise ValueError(f'{client}/{name}: expected one domain MRS and one IP MRS artifact')
         domain_base = f'{raw}/{client}/{quote(domain_files[0], safe="")}'
         ip_base = f'{raw}/{client}/{quote(ip_files[0], safe="")}'
-        return f'{link(domain_base, "DOMAIN", "DOM")} | {link(ip_base, "IP-CIDR", "IP")}'
+        return f'{link(domain_base, "DOMAIN")} | {link(ip_base, "IP-CIDR")}'
     if client in {'Mihomo', 'Stash'} and name in BLOCKS and build['blocking'][name]['client_coverage'][client].get('additional_rules'):
-        return f'{link(base + ".yaml", "YAML", "YAML")} · {link(base + ".mrs", "MRS 域名", "MRS")}'
+        return f'{link(base + ".yaml", "YAML")} · {link(base + ".mrs", "MRS 域名")}'
     ext = CLIENTS[client]
     text = 'DOMAIN' if compact and client in {'Mihomo', 'Stash'} else (ext.removeprefix('.') if compact else '订阅')
     result = link(base + ext, text)
     if client == 'sing-box':
-        result = f'{link(base + ".srs", "SRS", "SRS")} · {link(base + ".json", "JSON", "JSON")}'
+        result = f'{link(base + ".srs", ".srs")} · {link(base + ".json", ".json")}'
     return result
 
 def rows_by_name(build):
@@ -135,10 +134,10 @@ def markdown_cell(value):
     return str(value).replace('|', r'\|')
 
 
-def table(build, names, *, descriptions=None, client=None, raw_label=False):
+def table(build, names, *, descriptions=None, client=None, client_page=False):
     rows = rows_by_name(build)
     clients = [client] if client else list(CLIENTS)
-    headings = ['规则', '规则条数'] + (['说明'] if descriptions else []) + [label(c) for c in clients] + ['更新时间']
+    headings = ['规则', '规则条数'] + (['说明'] if descriptions else []) + (['订阅'] if client else [label(c) for c in clients]) + ['更新时间']
     result = ['| ' + ' | '.join(headings) + ' |',
               '| ' + ' | '.join(['---', '---:'] + (['---'] if descriptions else []) + ['---'] * (len(clients) + 1)) + ' |']
     for name in names:
@@ -147,7 +146,7 @@ def table(build, names, *, descriptions=None, client=None, raw_label=False):
         cols = [name, f'{rows[name]["total"]:,}']
         if descriptions:
             cols.append(descriptions.get(name, ''))
-        cols.extend(subscription(build, c, name, compact=True, raw_label=raw_label) for c in clients)
+        cols.extend(subscription(build, c, name, compact=True, client_page=client_page) for c in clients)
         cols.append(build.get('rule_update_dates', {}).get(name, '—'))
         # A raw pipe inside a cell is interpreted as a new Markdown column.
         result.append('| ' + ' | '.join(markdown_cell(value) for value in cols) + ' |')
@@ -335,7 +334,7 @@ def homepage(build):
         quick_links,
         '---',
         '## 📚 全部规则',
-        '国际汇总只收录对应的国际业务；中国大陆运营业务单独整理。Mihomo / Stash 的 DOM 与 IP 订阅分行显示，其他客户端按各自格式提供订阅。点击链接打开原始规则，右键复制地址。完整规则见[索引](CATALOG.md)。',
+        '国际汇总只收录对应的国际业务；中国大陆运营业务单独整理。点击链接打开原始规则，右键复制地址。完整规则见[索引](CATALOG.md)。',
         homepage_subscriptions(build),
         '---',
         '## 🌐 八类汇总',
@@ -419,33 +418,38 @@ def client_title(client):
 
 
 def client_readme(build, client):
-    lines = [client_title(client),
-             '[返回首页](../README.md) · [完整索引](../CATALOG.md) · [格式差异](../docs/COMPATIBILITY.md)']
+    lines = ['<a name="top"></a>', client_title(client),
+             '[返回首页](../README.md) · [完整索引](../CATALOG.md) · [格式差异](../docs/COMPATIBILITY.md) · [↓ 底部](#bottom)',
+             '查找规则：按 `Ctrl+F`（Mac：`⌘F`）输入关键词，再按 `Enter`。']
     if client == 'Quantumult-X':
         lines.append('[Quantumult X 订阅示例](订阅示例.conf)')
     lines += ['## 🌐 八类汇总',
-              table(build, [n for n, _, _ in MAIN], descriptions={n: d for n, _, d in MAIN}, client=client, raw_label=True),
-              '## 🏠 直连集合', table(build, [n for n, _ in DIRECT], client=client, raw_label=True),
-              '## 🛡️ 拦截集合', table(build, BLOCKS, client=client, raw_label=True),
+              table(build, [n for n, _, _ in MAIN], descriptions={n: d for n, _, d in MAIN}, client=client, client_page=True),
+              '## 🏠 直连集合', table(build, [n for n, _ in DIRECT], client=client, client_page=True),
+              '## 🛡️ 拦截集合', table(build, BLOCKS, client=client, client_page=True),
               '## 📋 平台细则',
               '| 细则 | 规则条数 | 订阅 | 更新时间 |', '| :---: | :---: | :---: | :---: |']
     for row in fine_rows(build):
-        link = markdown_cell(subscription(build, client, row['name'], compact=True, raw_label=True))
+        link = markdown_cell(subscription(build, client, row['name'], compact=True, client_page=True))
         lines.append(f'| {row["name"]} | {row["total"]:,} | {link} | {build["rule_update_dates"][row["name"]]} |')
-    lines += ['[特别鸣谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)']
+    lines += ['<a name="bottom"></a>', '[↑ 顶部](#top) · [返回首页](../README.md) · [完整索引](../CATALOG.md)']
     save(f'{client}/README.md', '\n\n'.join(_paragraph_blocks(lines)))
 
 def catalog(build):
-    lines = ['# 全部规则产物', f'当前共 {len(build["rules"])} 份规则集合，包含 {len(fine_rows(build))} 份平台细则。规则条数包含域名与 IP/CIDR；拦截集合的高级表达见[格式差异](docs/COMPATIBILITY.md)。',
-             '[返回首页](README.md)', '| 规则 | 规则条数 | 更新时间 | ' + ' | '.join(label(c) for c in CLIENTS) + ' |',
-             '| --- | ---: | --- | ' + ' | '.join('---' for _ in CLIENTS) + ' |']
+    lines = ['<a name="top"></a>', '# 完整规则索引', '右键复制链接即可',
+             '[返回首页](README.md) · [↓ 底部](#bottom)',
+             '| 规则 | 规则条数 | 订阅 | 更新时间 |', '| --- | ---: | --- | --- |']
     priority = {n: i for i, n in enumerate(list(BLOCKS) + [n for n, _ in DIRECT] + [n for n, _, _ in MAIN])}
     for row in sorted(build['rules'], key=lambda r: (priority.get(r['name'], 99), r['name'].casefold())):
-        cells = [row['name'], f'{row["total"]:,}', build['rule_update_dates'][row['name']]] + [
-            subscription(build, c, row['name'], compact=True) for c in CLIENTS
-        ]
-        # Keep DOMAIN | IP-CIDR as one clickable-text cell in the index.
+        subscriptions = []
+        for client in CLIENTS:
+            links = subscription(build, client, row['name'], compact=True)
+            links = links.replace('[DOMAIN](', '[DOM](').replace('[IP-CIDR](', '[IP](')
+            links = links.replace('[MRS 域名](', '[DOM](').replace(' | ', ' · ')
+            subscriptions.append(f'<strong>{html.escape(label(client))}</strong> {links}')
+        cells = [row['name'], f'{row["total"]:,}', '<br>'.join(subscriptions), build['rule_update_dates'][row['name']]]
         lines.append('| ' + ' | '.join(markdown_cell(value) for value in cells) + ' |')
+    lines += ['<a name="bottom"></a>', '[↑ 顶部](#top) · [返回首页](README.md)']
     save('CATALOG.md', '\n\n'.join(_paragraph_blocks(lines)))
 
 

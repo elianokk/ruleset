@@ -1,10 +1,14 @@
+<a name="top"></a>
+
 <h1><img src="../icons/Egern.png" width="32" height="32" alt="Egern icon"> Egern 规则订阅</h1>
 
-[返回首页](../README.md) · [完整索引](../CATALOG.md) · [格式差异](../docs/COMPATIBILITY.md)
+[返回首页](../README.md) · [完整索引](../CATALOG.md) · [格式差异](../docs/COMPATIBILITY.md) · [↓ 底部](#bottom)
+
+查找规则：按 `Ctrl+F`（Mac：`⌘F`）输入关键词，再按 `Enter`。
 
 ## 🌐 八类汇总
 
-| 规则 | 规则条数 | 说明 | Egern | 更新时间 |
+| 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
 | AI Intl | 278 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AI%20Intl.yaml) | 2026/12/13 |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Games%20Intl.yaml) | 2026/12/11 |
@@ -17,7 +21,7 @@
 
 ## 🏠 直连集合
 
-| 规则 | 规则条数 | Egern | 更新时间 |
+| 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
 | China | 53,424 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China.yaml) | 2026/12/13 |
 | China-Native | 47,701 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China-Native.yaml) | 2026/12/13 |
@@ -25,7 +29,7 @@
 
 ## 🛡️ 拦截集合
 
-| 规则 | 规则条数 | Egern | 更新时间 |
+| 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
 | pcdn | 170 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/pcdn.yaml) | 2026/12/11 |
 | Ads | 983 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ads.yaml) | 2026/12/13 |
@@ -1103,4 +1107,6 @@
 | zuoyebang | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/zuoyebang.yaml) | 2026/12/11 |
 | Zynga | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Zynga.yaml) | 2026/12/11 |
 
-[特别鸣谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)
+<a name="bottom"></a>
+
+[↑ 顶部](#top) · [返回首页](../README.md) · [完整索引](../CATALOG.md)

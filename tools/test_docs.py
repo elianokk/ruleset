@@ -34,22 +34,76 @@ class MRSSubscriptionTableTests(unittest.TestCase):
         }
 
     def test_mixed_mrs_subscription_labels_domain_and_cidr(self):
-        value = subscription(self.build, 'Mihomo', 'China', compact=True, raw_label=True)
-        self.assertEqual(value.count('[RAW Link]('), 2)
+        value = subscription(self.build, 'Mihomo', 'China', compact=True, client_page=True)
+        self.assertIn('[DOMAIN](', value)
+        self.assertIn('[IP-CIDR](', value)
+        self.assertNotIn('RAW Link', value)
         self.assertIn('China-IP.mrs', value)
 
     def test_mrs_table_pipe_stays_inside_subscription_cell(self):
-        rendered = table(self.build, ['China'], client='Mihomo', raw_label=True)
+        rendered = table(self.build, ['China'], client='Mihomo', client_page=True)
         row = next(line for line in rendered.splitlines() if line.startswith('| China |'))
         cells = re.split(r'(?<!\\)\|', row)
         self.assertEqual(len(cells), 6)  # Four columns plus two outer empty cells.
         self.assertIn(r'\|', cells[-3])
 
-    def test_domain_only_mrs_uses_raw_link_label(self):
-        value = subscription(self.build, 'Mihomo', 'OpenAI', compact=True, raw_label=True)
-        self.assertTrue(value.startswith('[RAW Link]('))
+    def test_domain_only_mrs_uses_domain_label(self):
+        value = subscription(self.build, 'Mihomo', 'OpenAI', compact=True, client_page=True)
+        self.assertTrue(value.startswith('[DOMAIN]('))
         self.assertNotIn('mrs]', value)
 
+
+    def test_sing_box_keeps_both_format_labels(self):
+        value = subscription(self.build, 'sing-box', 'OpenAI', compact=True, client_page=True)
+        self.assertIn('[.srs](', value)
+        self.assertIn('[.json](', value)
+        self.assertNotIn('RAW Link', value)
+
+    def test_advanced_blocking_keeps_full_yaml_link(self):
+        self.build['blocking'] = {'pcdn': {'client_coverage': {'Mihomo': {'additional_rules': 3}}}}
+        value = subscription(self.build, 'Mihomo', 'pcdn', compact=True, client_page=True)
+        self.assertIn('[YAML](', value)
+        self.assertIn('[MRS 域名](', value)
+        self.assertNotIn('IP-CIDR', value)
+
+    def test_all_client_pages_have_subscription_heading_and_navigation(self):
+        self.build['rule_update_dates'] = {'China': '2026/12/13', 'OpenAI': '2026/12/12'}
+        for client in docs.CLIENTS:
+            with self.subTest(client=client), tempfile.TemporaryDirectory() as tmp, patch.object(docs, 'ROOT', Path(tmp)):
+                docs.client_readme(self.build, client)
+                text = (Path(tmp) / client / 'README.md').read_text('utf-8')
+                self.assertIn('| 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |', text)
+                self.assertNotIn(f'| {docs.label(client)} | 更新时间 |', text)
+                self.assertIn('[↓ 底部](#bottom)', text)
+                self.assertIn('[↑ 顶部](#top)', text)
+                self.assertEqual(text.count('<a name="top"></a>'), 1)
+                self.assertEqual(text.count('<a name="bottom"></a>'), 1)
+                for removed in ('[特别鸣谢]', '[更新与缓存]', '[授权]'):
+                    self.assertNotIn(removed, text)
+                if client == 'Mihomo':
+                    self.assertIn('../icons/Mihomo.png', text)
+
+    def test_catalog_preserves_clients_encoded_urls_and_last_column_date(self):
+        self.build['rules'].append({'name': 'J.P. Morgan & Co', 'total': 1, 'categories': []})
+        self.build['rule_update_dates'] = {row['name']: '2026/12/13' for row in self.build['rules']}
+        with tempfile.TemporaryDirectory() as tmp, patch.object(docs, 'ROOT', Path(tmp)):
+            docs.catalog(self.build)
+            text = (Path(tmp) / 'CATALOG.md').read_text('utf-8')
+        self.assertIn('# 完整规则索引', text)
+        self.assertIn('右键复制链接即可', text)
+        self.assertNotIn('当前共', text)
+        self.assertIn('| 规则 | 规则条数 | 订阅 | 更新时间 |', text)
+        row = next(line for line in text.splitlines() if line.startswith('| China |'))
+        self.assertEqual(len(re.split(r'(?<!\\)\|', row)), 6)
+        self.assertTrue(row.endswith('| 2026/12/13 |'))
+        for client in docs.CLIENTS:
+            self.assertIn(f'<strong>{docs.label(client)}</strong>', row)
+            self.assertIn(f'/{client}/China', row)
+        self.assertIn('[DOM](', row)
+        self.assertIn('[IP](', row)
+        self.assertNotIn('[DOMAIN](', text)
+        self.assertNotIn('[IP-CIDR](', text)
+        self.assertIn('J.P.%20Morgan%20%26%20Co.mrs', text)
 
 
 class HomepageDocumentationTests(unittest.TestCase):
@@ -74,7 +128,7 @@ class HomepageDocumentationTests(unittest.TestCase):
         self.assertIn('右键复制地址。',text)
         self.assertIn('各大平台的分流规则，覆盖 AI、游戏、新闻、影音、社交、支付、加密资产与银行服务',text)
         self.assertIn('国际汇总只收录对应的国际业务；中国大陆运营业务单独整理。',text)
-        self.assertIn('Mihomo / Stash 的 DOM 与 IP 订阅分行显示',text)
+        self.assertNotIn('Mihomo / Stash 的 DOM 与 IP 订阅分行显示',text)
         self.assertIn('🧱 IP 归属',text)
         self.assertIn('🔬 多源发现，交叉复核',text)
         self.assertIn('<table width="100%">',text)
