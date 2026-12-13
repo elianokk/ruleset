@@ -2,7 +2,7 @@
 
 [返回首页](../README.md)
 
-平台细则与分流总类使用精确域名、域名后缀。PCDN、Ads、Telemetry 还可能包含关键词、通配符或正则；按客户端能力转换。
+平台细则和汇总规则按完整域名或域名后缀匹配。pcdn、Ads 和 Telemetry 还可能使用关键词、通配符或正则表达式，各客户端支持的范围见下表。
 
 | 客户端 | 规则格式 | 拦截集合主订阅 |
 | :---: | :---: | :---: |
@@ -15,11 +15,11 @@
 | Shadowrocket | .list | .list |
 | sing-box | .srs / .json | SRS / JSON |
 
-Mihomo / Stash 的完整 YAML 使用 classical 类型。通配符在支持正则的目标中转成锚定正则。Surge、Loon、Quantumult X 仅接收可等价转换的通配符；无法等价表达的正则保存在报告里。Shadowrocket 当前按可确认的通用语法输出。
+Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型。客户端支持正则表达式时，构建工具会把通配符转成带锚点的正则表达式。Surge、Loon 和 Quantumult X 只接收能等价转换的通配符。Shadowrocket 使用已确认支持的通用语法。
 
-## 当前构建覆盖
+## 各客户端收录了多少条规则
 
-| 集合 | 客户端 | 域名条数 | 主订阅总条数 | 未表达原式 |
+| 集合 | 客户端 | 域名条数 | 主订阅总条数 | 未收录原式 |
 | :---: | :---: | :---: | :---: | :---: |
 | pcdn | Mihomo | 170 | 209 | 0 |
 | pcdn | Stash | 170 | 209 | 0 |
@@ -94,9 +94,9 @@ Mihomo / Stash 的完整 YAML 使用 classical 类型。通配符在支持正则
 | Privacy | Shadowrocket | 1,610 | 1,610 | 0 |
 | Privacy | sing-box | 1,610 | 1,610 | 0 |
 
-## 未表达的原式
+## 无法等价转换的规则
 
-下列条目保持原始匹配范围，没有用更宽的关键词替代。
+下列原式只保存在报告里。用更宽的关键词替代会扩大拦截范围。
 
 <details>
 <summary>pcdn · Surge：1 条</summary>
@@ -214,12 +214,14 @@ DOMAIN-WILDCARD,*video-cn.snssdk.com
 
 ## 去重与规则顺序
 
-拦截集合各自去重，分流文件移除明确的拦截条目，保留 Business Allow 对应的业务线路。单独订阅 Ads 即可拦截广告。需要额外保护投放等业务时，可将 Business Allow 放在拦截规则之前，并按业务选择直连或代理。宽泛父域保留正常平台业务，因此拦截订阅要先于总类、平台和直连订阅。总类与细则之间的包含关系保留，便于单独订阅。
+**Business Allow** 是业务名单，用于保障广告主后台、支付、登录等功能正常运行。**Ads** 已包含名单中的全部域名及其子域。如果启用 Ads 后这些功能受到影响，请把 **Business Allow** 放在 **Ads** 前，按业务需要选择直连或代理。
 
-品牌集合包含品牌根标签和登记的产品细则。同一客户端配置中，独立产品规则应排在品牌规则前；索引行顺序不会改变客户端的匹配优先级。规则按主机匹配，共用主机或同一主机下的网页路径无法精确分开。Apple CN 与 APNs 继续单独维护，使用品牌集合时应先放置相应地区或直连细则。
+拦截规则放在平台、品牌和直连规则前。每个拦截集合单独去重。分流文件移除已确认的拦截项，保留业务放行规则和正常使用的父域名。
 
-关键词和正则可以覆盖很大范围。指定输入中的 `pcdn`、`mcdn`、`hcdn` 关键词会命中 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 等普通域名。构建排除不能安全避开放行子域的关键词和模式，原式及原因见各组报告。
+客户端按配置中的先后顺序匹配。需要单独分流的产品或地区细则应排在品牌前，例如先匹配 Apple CN 和 APNs，再匹配 Apple。域名规则无法区分同一主机上的不同网页路径。
 
-DNS CN 用于国内解析端点，DNS Intl 和 DoT 用于国际解析端点。HTTPDNS 是应用内置解析拦截。独立 DNS 配置见 [DNS](../DNS/README.md)。
+关键词和正则可以覆盖很大范围。指定输入中的 `pcdn`、`mcdn`、`hcdn` 关键词会命中 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 等普通域名。构建时会排除可能误拦放行子域的关键词和模式，原式和原因见各组报告。
+
+DNS CN 和 DNS Intl 分别匹配国内和国际解析器。DoH 和 DoT 匹配已知的加密解析服务，HTTPDNS 用于拦截应用内置的解析服务。详见 [DNS 设置](../DNS/README.md)。
 
 [PCDN 报告](../.ruleset/pcdn-report.json) · [Ads 报告](../.ruleset/ads-report.json) · [Telemetry 报告](../.ruleset/telemetry-report.json)

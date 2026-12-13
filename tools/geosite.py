@@ -158,7 +158,7 @@ def summary(report):
     rows = report['comparisons']
     lines = ['# GeoSite 差异核对', '',
              '[使用说明](README.md) · [完整报告](../.ruleset/geosite-audit.json) · [下载明细](../.ruleset/geosite-differences.tsv.gz)', '',
-             f'本次对照 Loyalsoldier `{version}`，核对国内、广告、国际 AI 和 {len(BRANDS)} 个品牌。', '']
+             f'下表比较本仓库与 Loyalsoldier `{version}` 在国内、广告、国际 AI 和 {len(BRANDS)} 个品牌上的覆盖范围。', '']
     if changes['baseline']:
         lines.append(f"与上个版本 `{changes['baseline']}` 相比，新增 {len(changes['added'])} 个分组，移除 {len(changes['removed'])} 个。")
         for label, key in [('新增', 'added'), ('移除', 'removed')]:
@@ -167,11 +167,11 @@ def summary(report):
     else:
         lines.append('首次同步已记录分类清单，从下个上游版本开始列出新增和移除的分组。')
     lines.extend(['', '## 需要复核的交叉匹配', '',
-                  f"- 上游广告差异中有 {rows['ADS']['upstream_decisions'].get('review_direct_conflict', 0):,} 条被本仓库 China 覆盖。",
-                  f"- 上游国内差异中有 {rows['CHINA']['upstream_decisions'].get('review_region_conflict', 0):,} 条同时被上游国际分组覆盖。",
+                  f"- 在仅上游 Ads 收录的规则中，有 {rows['ADS']['upstream_decisions'].get('review_direct_conflict', 0):,} 条也匹配本仓库的 China。",
+                  f"- 在仅上游国内分组收录的规则中，有 {rows['CHINA']['upstream_decisions'].get('review_region_conflict', 0):,} 条也匹配上游国际分组。",
                   '- 这些差异仅供复核，不会自动写入直连、广告或品牌规则。', '',
                   '## 双向差异', '',
-                  '本仓库列按客户端原始范围统计。后缀可覆盖其子域，精确域名只覆盖自身，关键词和正则仅比较原式。两边压缩程度不同，独有条数不能直接相减。', '',
+                  '“本仓库”一列按客户端规则统计。域名后缀覆盖子域，精确域名只匹配自身。关键词和正则表达式按原文比较。两边合并子域的方式不同，两列总数之差不能代表漏收的条数。', '',
                   '| 分组 | 本仓库 | 上游去重后 | 仅本仓库覆盖 | 仅上游覆盖 |', '| --- | ---: | ---: | ---: | ---: |'])
     names = {'CHINA': 'China', 'ADS': 'Ads', 'AI-INTL': 'AI Intl'}
     names.update({code_for(b['name']): b['name'] for b in BUSINESS_CATALOG['brands']})
@@ -182,7 +182,7 @@ def summary(report):
             continue
         values = [f'{item[key]:,}' for key in ('local_records', 'upstream_records', 'local_only', 'upstream_only')]
         lines.append(f'| {name} | ' + ' | '.join(values) + ' |')
-    lines.extend(['', '明细解压后为制表符分隔的文本。按第一列筛选分组，第三列 `upstream` 表示仅上游覆盖，`local` 表示仅本仓库覆盖。最后一列记录保留或复核原因。'])
+    lines.extend(['', '下载并解压明细后，按第一列筛选分组。第三列的 `upstream` 表示仅上游覆盖，`local` 表示仅本仓库覆盖。最后一列列出保留或复核的原因。'])
     return ('\n'.join(lines) + '\n').encode()
 
 

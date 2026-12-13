@@ -2,13 +2,13 @@
 
 [返回首页](../README.md)
 
-图标均为1024px × 1024px的高清图标，订阅链接为：
+复制下方链接即可订阅 1024 × 1024 像素的图标。
 
 > [https://raw.githubusercontent.com/elianokk/ruleset/main/icons/icons.json](https://raw.githubusercontent.com/elianokk/ruleset/main/icons/icons.json)
 
-图片直接上传到 `icons/`。Actions 扫描 PNG、JPG、JPEG、WebP、GIF、SVG，按文件名生成图标条目；无需品牌目录或登记表。
+将 PNG、JPG、JPEG、WebP、GIF 或 SVG 图片直接放在 `icons/` 下。GitHub Actions 按文件名生成订阅条目，并用条目总数更新首页。子目录中的图片不计入。
 
-[图标索引](https://raw.githubusercontent.com/elianokk/ruleset/main/icons/icons.json) 中保留以下字段：
+[图标索引](https://raw.githubusercontent.com/elianokk/ruleset/main/icons/icons.json) 的字段含义见下表。
 
 | 字段 | 内容 |
 | :---: | :---: |
@@ -19,6 +19,6 @@
 | `update_date` | 索引生成日期，UTC |
 | `icons` | 图标名称、文件名与图片 URL |
 
-例如 `icons/OpenAI.png` 自动生成名为 OpenAI 的条目。构建从 `GITHUB_REPOSITORY` 读取当前账户名和仓库名，拼成订阅链接、每张图标的图片链接及仓库链接；作者取账户名。改名后，下次构建自动更新。
+例如，上传 `icons/YouTube.png` 后，清单会增加名为 YouTube 的条目。构建工具从 `GITHUB_REPOSITORY` 读取账户名和仓库名，生成作者字段、仓库地址和图片链接。
 
-图标 URL 可供客户端使用；JSON 索引是本仓库统一清单，具体导入入口按客户端要求选择。
+支持图标订阅的客户端可导入 JSON 清单。只需要一张图标时，复制该条目的 `url`。

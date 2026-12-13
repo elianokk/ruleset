@@ -2,9 +2,9 @@
 
 <h1><img src="../icons/Egern.png" width="32" height="32" alt="Egern icon"> Egern 规则订阅</h1>
 
-[返回首页](../README.md) · [完整索引](../CATALOG.md) · [格式差异](../docs/COMPATIBILITY.md) · [↓ 底部](#bottom)
+[返回首页](../README.md) · [格式差异](../docs/COMPATIBILITY.md) · [↓ 底部](#bottom)
 
-查找规则：按 `Ctrl+F`（Mac：`⌘F`）输入关键词，再按 `Enter`。
+按 `Ctrl+F`（Mac 用 `⌘F`）搜索规则名，按 `Enter` 跳到下一处匹配。
 
 ## 🌐 八类汇总
 
@@ -63,9 +63,17 @@
 | Yahoo | 170 | Yahoo CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Yahoo.yaml) | 2026/12/13 |
 | SpaceX | 2 | Starlink | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/SpaceX.yaml) | 2026/12/13 |
 
-如启用 Business Allow，请放在拦截规则之前。接着匹配 DNS 端点、APNs、HomeKit、中国区细则或 Foreign Direct，然后匹配产品、品牌和用途分类，最后放 China。例如 Windows Update CN → Microsoft，Twitch → Amazon。Gitlab 放在 China 前，可单独分流阿里云上的 GitLab 静态资源。同一主机下不同网页路径无法按域名分开。
+需要单独分流的产品放在品牌前，例如 Windows Update CN → Microsoft、Twitch → Amazon。如需单独处理阿里云上的 GitLab 静态资源，请将 Gitlab 放在 China 前。
 
-**Google AI** 包含 Gemini、AI Studio、NotebookLM、DeepMind、Antigravity 和 AI Platform 等服务。原 Gemini 订阅已停用，请改用 Google AI。**YouTube Music** 匹配 `music.youtube.com` 和旧入口 `music.google.com`。独立分流时，将 YouTube Music 放在 YouTube、Google 和 Media Intl 前面。共用的音视频地址仍按 YouTube 或后续规则匹配。
+订阅多组规则时，建议从上往下排列。
+
+Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细则或 Foreign Direct → 产品 → 品牌 → 业务用途 → China。
+
+域名规则无法区分同一主机上的不同网页路径。
+
+**Google AI** 包含 Gemini、AI Studio、NotebookLM、DeepMind、Antigravity 和 AI Platform 等服务。
+
+**YouTube Music** 匹配 `music.youtube.com` 和旧入口 `music.google.com`。如需单独分流，请将它放在 YouTube、Google 和 Media Intl 前。共用的音视频地址仍由 YouTube 或后续规则匹配。
 
 ## 🧭 按业务用途
 
@@ -100,7 +108,7 @@
 
 ## 🏠 直连集合
 
-只需本土业务和大陆网段直连，选 **China-Native**。同时直连外国企业中国区业务，选 **China**。大陆网段也可能包含外企服务器。要为外企业务单独选线路，请将 **Foreign Direct** 或品牌 CN 细则放在 **China-Native** 前面。
+只直连大陆本土业务和全国 IPv4、IPv6 网段时，选 **China-Native**。还要直连外企中国区业务时，选 **China**。**Foreign Direct** 可单独订阅。
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
@@ -110,16 +118,18 @@
 
 ## 可选网络分流
 
-按需指定线路。两组都不属于隐私拦截。
+PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
 | PrivateTracker | 317 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PrivateTracker.yaml) | 2026/12/13 |
 | STUN | 359 | 帮助语音、视频和联机应用检查连接，按域名匹配 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/STUN.yaml) | 2026/12/13 |
 
-## 🛡️ 拦截集合
+## 🛡️ 放行与拦截
 
-默认只需订阅 **Ads** 并设为拒绝。它包含 **Business Allow** 的全部域名和子域，可能影响部分登录、鉴权和应用内 DNS。广告投放或需要这些服务时，将 **Business Allow** 放在 **Ads** 前，按业务选择直连或代理。Privacy 包含 Trackers、Analytics、Telemetry 和 WinSpy，按需选择合集或细则。
+**Business Allow** 是业务名单，用于保障广告主后台、支付、登录等功能正常运行。**Ads** 已包含名单中的全部域名及其子域。如果启用 Ads 后这些功能受到影响，请把 **Business Allow** 放在 **Ads** 前，按业务需要选择直连或代理。
+
+**Ads** 只能过滤部分广告。**Privacy** 包含 Trackers、Analytics、Telemetry 和 WinSpy。只需要其中一类时，单独订阅对应的细则即可。
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
@@ -1526,4 +1536,4 @@
 
 <a name="bottom"></a>
 
-[↑ 顶部](#top) · [返回首页](../README.md) · [完整索引](../CATALOG.md)
+[↑ 顶部](#top) · [返回首页](../README.md)

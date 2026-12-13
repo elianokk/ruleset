@@ -1,10 +1,10 @@
 # IP 覆盖表
 
-[返回首页](../README.md) · [规则索引](../CATALOG.md) · [来源和筛选依据](IP-SOURCES.md)
+[返回首页](../README.md) · [来源和筛选依据](IP-SOURCES.md)
 
-每次发布按实际规则重新统计。IPv4 和 IPv6 包含单个地址和网段。「合并后」去掉已包含的子网，并合并可相邻归并的网段，匹配范围保持不变。
+每次发布时重新统计 IPv4 和 IPv6 地址及网段。“合并后”一列剔除了已被覆盖的子网，并合并了能用同一段 CIDR 表示的相邻网段，匹配范围不变。
 
-数量为 0 的订阅使用域名等条件匹配。共享 CDN、租户网段和一次解析结果不用于补齐地址。不同合集可能重叠，条数不能相加推算覆盖率。
+IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 CDN、租户网段和单次解析结果。各集合可能重叠，直接相加会重复计数。
 
 放行和拦截按域名等条件生效。给共享 IP 设置整段放行或拒绝会影响无关业务。解析清单单列在末尾。
 
@@ -159,9 +159,9 @@
 
 ## 覆盖范围
 
-- 只需本土业务和大陆网段直连，选 **China-Native**。同时直连外国企业中国区业务，选 **China**。大陆网段也可能包含外企服务器。要为外企业务单独选线路，请将 **Foreign Direct** 或品牌 CN 细则放在 **China-Native** 前面。
+- 只直连大陆本土业务和全国 IPv4、IPv6 网段时，选 **China-Native**。还要直连外企中国区业务时，选 **China**。**Foreign Direct** 可单独订阅。
 - Apple 的品牌网段覆盖部分 APNs 和支付网关地址。单独分流时先放 APNs、Apple CN、Apple Pay，再放 Apple。Apple Pay 地址用于网站服务端访问生产网关。
 - HomeKit 仅覆盖可见的 `_hap._tcp.local` 发现名称。FaceTime 和 iMessage 的共享推送、身份服务和媒体流无法仅凭域名完全拆开。
-- Google 扣除 Google Cloud 客户网段。Amazon 当前只收录 AWS Chime 会议地址。Cloudflare 当前只收录公共解析器地址。
+- Google 的 IP 清单排除 Google Cloud 客户网段。Amazon 目前仅收录 AWS Chime 会议地址，Cloudflare 仅收录公共解析器地址。
 - 上游正则单独记录在 [品牌审计](../.ruleset/brand-coverage.json)。两条 Google Play 规则已有品牌后缀覆盖。AWS DNS 的三条模式无法在所有客户端无损表达，未扩大为推测的根域名。
 - [品牌与产品核对](../.ruleset/catalog-audit.json) 检查每份已登记的细则是否包含在对应品牌内。未公开地址、动态分配和第三方托管服务可能无法按 IP 识别。

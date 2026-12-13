@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import re
 import sys
 import tempfile
@@ -52,7 +53,6 @@ class MRSSubscriptionTableTests(unittest.TestCase):
         self.assertTrue(value.startswith('[DOMAIN]('))
         self.assertNotIn('mrs]', value)
 
-
     def test_sing_box_keeps_both_format_labels(self):
         value = subscription(self.build, 'sing-box', 'OpenAI', compact=True, client_page=True)
         self.assertIn('[.srs](', value)
@@ -83,90 +83,105 @@ class MRSSubscriptionTableTests(unittest.TestCase):
                 if client == 'Mihomo':
                     self.assertIn('../icons/Mihomo.png', text)
 
-    def test_catalog_has_one_column_per_client_and_no_date(self):
-        self.build['rules'].append({'name': 'J.P. Morgan & Co', 'total': 1, 'categories': []})
-        with tempfile.TemporaryDirectory() as tmp, patch.object(docs, 'ROOT', Path(tmp)):
-            docs.catalog(self.build)
-            text = (Path(tmp) / 'CATALOG.md').read_text('utf-8')
-        self.assertIn('# 完整规则索引', text)
-        self.assertIn('右键复制链接即可', text)
-        self.assertNotIn('当前共', text)
-        self.assertNotIn('更新时间', text)
-        header, separator, *rows = [line for line in text.splitlines() if line.startswith('|')]
-        self.assertEqual(header, '| 规则 | 规则条数 | ' + ' | '.join(map(docs.label, docs.CLIENTS)) + ' |')
-        self.assertEqual(separator.count(':---:'), len(docs.CLIENTS) + 2)
-        for row in rows:
-            cells = re.split(r'(?<!\\)\|', row)[1:-1]
-            self.assertEqual(len(cells), len(docs.CLIENTS) + 2)
-            for client, cell in zip(docs.CLIENTS, cells[2:]):
-                self.assertIn(f'/{client}/', cell)
-        row = next(line for line in rows if line.startswith('| China |'))
-        self.assertIn('[DOM](', row)
-        self.assertIn('[IP](', row)
-        self.assertNotIn('[DOMAIN](', text)
-        self.assertNotIn('[IP-CIDR](', text)
-        self.assertIn('J.P.%20Morgan%20%26%20Co.mrs', text)
+    def test_home_links_use_short_labels_and_encoded_paths(self):
+        mixed = docs.home_link(self.build, 'Stash', 'China')
+        self.assertIn('[DOM](', mixed)
+        self.assertIn('[IP](', mixed)
+        self.assertNotIn('|', mixed)
+        self.assertIn('China-IP.mrs', mixed)
+        self.assertIn('J.P.%20Morgan%20%26%20Co.mrs', docs.home_link(self.build, 'Mihomo', 'J.P. Morgan & Co'))
+        both = docs.home_link(self.build, 'sing-box', 'China')
+        self.assertIn('[SRS](', both)
+        self.assertIn('[JSON](', both)
+        self.build['blocking'] = {'Ads': {'client_coverage': {'Mihomo': {'additional_rules': 2}}}}
+        self.assertIn('Ads.yaml)<br>[DOM](', docs.home_link(self.build, 'Mihomo', 'Ads'))
 
 
 class HomepageDocumentationTests(unittest.TestCase):
-    def test_homepage_badges_sections_and_category_summaries_match_review(self):
-        build = {
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = Path(tmp.name)
+        self.enterContext(patch.object(docs, 'ROOT', root))
+        self.page = root / 'README.md'
+        self.names = ([n for n, _, _ in docs.MAIN] + docs.BRAND_NAMES
+                      + [n for n, _, _ in docs.FUNCTIONAL_MAIN] + ['Business Allow', *docs.BLOCKS]
+                      + [n for n, _ in docs.DIRECT] + list(docs.NETWORK))
+        self.build = {
             'repository': 'owner/ruleset',
-            'rule_file_counts': {'rule_files': 8, 'rule_sets': 8},
-            'rules': [
-                {'name': name, 'total': 0, 'categories': [],
-                 'client_artifacts': {client: [name + ext] + ([name+'-IP.mrs'] if name=='AI Intl' and client in {'Mihomo','Stash'} else []) for client,ext in docs.CLIENTS.items()}}
-                for name, _, _ in docs.MAIN
-            ],
+            'rules': [{'name': name, 'total': 12, 'categories': []} for name in sorted(set(self.names))],
+            'blocking': {name: {'client_coverage': {'Mihomo': {}, 'Stash': {}}} for name in docs.BLOCKS},
+            'dns_policy': {'Apple DNS CN': {'suffixes': 3, 'files': ['Apple DNS CN.txt']}},
         }
-        with tempfile.TemporaryDirectory() as tmp, patch.object(docs, 'ROOT', Path(tmp)):
-            docs.homepage(build)
-            text = (Path(tmp) / 'README.md').read_text(encoding='utf-8')
-        self.assertIn('label=%E8%A7%84%E5%88%99%E9%9B%86%E5%90%88', text)
-        self.assertNotIn('label=%E8%A7%84%E5%88%99%E6%96%87%E4%BB%B6', text)
-        for removed in ('请勿在中国大陆内宣传','这不是一份','跨客户端规则文件','适配客户端','双层规则数据','高清图标，直接上传到','作者、仓库链接和更新日期','## 🔄 自动更新','下面的表格提供八类国际汇总订阅','当前均只有域名'):
-            self.assertNotIn(removed,text)
-        self.assertIn('Mihomo（Clash Meta）、Stash、Surge、Loon、Quantumult X、Egern、Shadowrocket、sing-box', text)
-        self.assertIn('右键复制地址。',text)
-        self.assertIn('提供按品牌、按用途与按地区选择的分流订阅',text)
-        self.assertIn('<a href="#brands">🏷️ 品牌订阅</a>', text)
-        self.assertIn('<a name="brands"></a>\n\n## 🏷️ 品牌订阅', text)
-        self.assertIn('国际汇总按业务用途分类。中国区细则可放在产品和品牌之前。',text)
-        self.assertNotIn('Mihomo / Stash 的 DOM 与 IP 订阅分行显示',text)
-        for anchor in ('business', 'blocking', 'direct', 'network'):
+
+    def test_first_screen_and_icon_samples(self):
+        docs.homepage(self.build, icon_count=1098)
+        text = self.page.read_text('utf8')
+        self.assertNotIn('<img', text.split('<h1', 1)[0])
+        self.assertIn('分流规则 · Geo 数据 · 共享图标', text)
+        self.assertIn('每天 03:30 更新', text)
+        nav = next(line for line in text.splitlines() if 'href="#intl"' in line)
+        anchors = ['intl', 'brands', 'business', 'blocking', 'direct', 'network', 'geo', 'icons']
+        self.assertEqual(re.findall(r'href="#(\w+)"', nav), anchors)
+        for anchor in anchors:
             self.assertEqual(text.count(f'<a name="{anchor}"></a>'), 1)
-            self.assertIn(f'href="#{anchor}"', text)
-        self.assertIn('业务用途汇总（26）', text)
-        self.assertIn('docs/IP-COVERAGE.md', text)
-        self.assertIn('🧱 IP 归属',text)
-        self.assertIn('🔬 多源发现，交叉复核',text)
-        self.assertIn('<table width="100%">',text)
-        self.assertNotIn('class="subscription-grid"',text)
-        self.assertNotIn('<small><a href="https://raw.githubusercontent.com/owner/ruleset/main/AI',text)
-        self.assertIn('>Pay</th>',text)
-        self.assertNotIn('>AI<br>Intl</th>',text)
-        self.assertNotIn('>Pay<br>Intl</th>',text)
-        self.assertIn('🧭 按区域分流',text)
-        self.assertLess(text.index('## 🌐 八类汇总'),text.index('## 🌍 Geo 数据'))
-        self.assertLess(text.index('## 🎨 图标'),text.index('## 🧰 维护与构建'))
-        self.assertLess(text.index('🔎 发现'),text.index('🧭 按区域分流'))
-        self.assertLess(text.index('🧭 按区域分流'),text.index('## 🤝 特别鸣谢'))
-        thanks=text.split('## 🤝 特别鸣谢',1)[1]
-        self.assertNotIn('<table',thanks)
-        self.assertNotIn('当前用途',thanks)
-        self.assertNotIn('标签或内容',thanks)
-        self.assertIn('[V2Fly',thanks)
-        self.assertIn('/AI%20Intl-IP.mrs">IP</a>',text)
-        self.assertIn('/AI%20Intl.mrs">DOM</a><br><a href=',text)
-        self.assertIn('<small><a href="https://raw.githubusercontent.com/owner/ruleset/main/icons/icons.json">',text)
-        self.assertNotIn('/Banks-IP.mrs',text)
-        summaries = re.findall(r'<details>\s*(.*?)\s*</details>',text,re.DOTALL)
-        self.assertEqual(len(summaries),8)
-        for fragment in summaries:
-            summary = fragment.split('</summary>',1)[0]
-            self.assertRegex(summary,r'^<summary><picture><img src="docs/assets/categories/')
-            self.assertNotIn('<a ',summary)
-            self.assertNotIn('个平台或服务细则',fragment)
+        self.assertIn(nav + '\n\n> [!NOTE]\n> 订阅链接均是原始链接，右键复制即可。<br>\n'
+                      '> 广告过滤（Ads）规则不完整，建议用其他过滤规则。', text)
+        self.assertIn('<sub>1,098 枚图标', text)
+        for icon in ('YouTube', 'ChatGPT'):
+            self.assertIn(f'src="icons/{icon}.png"', text)
+        for icon in ('YouTube%20Music', 'Notion'):
+            self.assertNotIn(f'src="icons/{icon}.png"', text)
+        self.assertIn('**Business Allow** 是业务名单', text)
+        self.assertIn('放在 **Ads** 前', text)
+        self.assertIn('/owner/ruleset/main/DNS/Apple%20DNS%20CN.txt)', text)
+
+    def test_each_subscription_row_keeps_all_clients_and_category_banners(self):
+        docs.homepage(self.build, icon_count=1)
+        text = self.page.read_text('utf8')
+        rows = [line.split('|')[1:-1] for line in text.splitlines()
+                if line.startswith('| **') and '/raw.githubusercontent.com/owner/ruleset/main/Mihomo/' in line]
+        self.assertCountEqual([row[0].strip(' *') for row in rows], self.names)
+        for row in rows:
+            self.assertEqual(len(row), 2 + len(docs.CLIENTS))
+            for client, cell in zip(docs.CLIENTS, row[2:]):
+                self.assertIn(f'/owner/ruleset/main/{client}/', cell)
+        self.assertEqual(text.count('<summary><picture><img src="docs/assets/categories/'), len(docs.MAIN))
+        for client in docs.CLIENTS:
+            self.assertIn(f'href="{client}/README.md"', text)
+
+    def test_unlisted_business_category_fails_before_writing(self):
+        extra = [('New service', 'New service', 'new')]
+        with patch.object(docs, 'FUNCTIONAL_MAIN', docs.FUNCTIONAL_MAIN + extra):
+            with self.assertRaisesRegex(ValueError, 'New service'):
+                docs.homepage(self.build, icon_count=0)
+        self.assertFalse(self.page.exists())
+
+    def test_icon_only_run_tracks_additions_and_removals_without_reformatting(self):
+        folder = self.page.parent / 'icons'
+        folder.mkdir()
+        (folder / 'note.txt').touch()
+        (folder / 'subdir.png').mkdir()
+        (folder / 'A.PNG').touch()
+        image = folder / 'B 2.svg'
+        image.touch()
+        template = '保留手动修改\r\n<sub>{} 枚图标　·　使用说明</sub>\r\n'
+        self.page.write_bytes(template.format('1,000').encode())
+        for expected in (2, 1):
+            count = docs.icons(self.build['repository'], '2026-12-14')
+            self.assertEqual(count, expected)
+            self.assertEqual(len(json.loads((folder / 'icons.json').read_bytes())['icons']), count)
+            docs.update_icon_count(count)
+            self.assertEqual(self.page.read_bytes(), template.format(count).encode())
+            if expected == 2:
+                image.unlink()
+
+    def test_ambiguous_or_missing_count_leaves_readme_alone(self):
+        for text in ('没有统计', '<sub>1 枚图标</sub>' * 2):
+            self.page.write_bytes(text.encode())
+            with self.assertRaisesRegex(ValueError, 'expected one icon count'):
+                docs.update_icon_count(42)
+            self.assertEqual(self.page.read_bytes(), text.encode())
 
 
 if __name__ == '__main__':
