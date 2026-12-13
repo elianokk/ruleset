@@ -102,7 +102,7 @@
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Business Allow](../sing-box/Business%20Allow.json) | 28 | 0 | 0 | 0 | 0 |
 | [pcdn](../sing-box/pcdn.json) | 170 | 0 | 0 | 0 | 0 |
-| [Ads](../sing-box/Ads.json) | 4,485 | 0 | 0 | 0 | 0 |
+| [Ads](../sing-box/Ads.json) | 4,513 | 0 | 0 | 0 | 0 |
 | [Trackers](../sing-box/Trackers.json) | 1,358 | 0 | 0 | 0 | 0 |
 | [Analytics](../sing-box/Analytics.json) | 55 | 0 | 0 | 0 | 0 |
 | [Telemetry](../sing-box/Telemetry.json) | 243 | 0 | 0 | 0 | 0 |
@@ -152,7 +152,7 @@
 
 | 解析清单 | 条数 | 文件 |
 | :---: | :---: | :---: |
-| DNS Accelerate CN | 107,730 | [TXT](../DNS/DNS%20Accelerate%20CN.txt) · [JSON](../DNS/DNS%20Accelerate%20CN.json) · [MRS](../DNS/DNS%20Accelerate%20CN.mrs) · [SRS](../DNS/DNS%20Accelerate%20CN.srs) |
+| DNS Accelerate CN | 107,729 | [TXT](../DNS/DNS%20Accelerate%20CN.txt) · [JSON](../DNS/DNS%20Accelerate%20CN.json) · [MRS](../DNS/DNS%20Accelerate%20CN.mrs) · [SRS](../DNS/DNS%20Accelerate%20CN.srs) |
 | Apple DNS CN | 161 | [TXT](../DNS/Apple%20DNS%20CN.txt) · [JSON](../DNS/Apple%20DNS%20CN.json) · [MRS](../DNS/Apple%20DNS%20CN.mrs) · [SRS](../DNS/Apple%20DNS%20CN.srs) |
 | Google DNS CN | 70 | [TXT](../DNS/Google%20DNS%20CN.txt) · [JSON](../DNS/Google%20DNS%20CN.json) · [MRS](../DNS/Google%20DNS%20CN.mrs) · [SRS](../DNS/Google%20DNS%20CN.srs) |
 | DNS Hijacking | 165 | [CONF](../DNS/DNS%20Hijacking.conf) |

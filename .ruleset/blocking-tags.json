@@ -8205,18 +8205,9 @@
         "t.co",
         "target.microsoft.com"
       ],
-      "already_covered": 148,
-      "protected": [
-        "ads-twitter.com",
-        "ads.tiktok.com",
-        "adservice.google.com",
-        "amazon-adsystem.com",
-        "analytics.tiktok.com",
-        "googleadservices.com",
-        "googlesyndication.com",
-        "googletagmanager.com"
-      ],
-      "covered": 3553,
+      "already_covered": 156,
+      "protected": [],
+      "covered": 3561,
       "net_new": 3405
     },
     "Trackers": {

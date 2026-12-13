@@ -1,0 +1,113 @@
+"""Pin a complete Loyalsoldier release before reading any routing data."""
+import hashlib
+import json
+import re
+from collections import Counter
+from http.client import IncompleteRead
+from urllib.error import HTTPError
+
+from build import CACHE, BUSINESS_CATALOG, BuildError, write_if_changed
+from geo_wire import attribute_key, decode
+
+REPO = 'Loyalsoldier/v2ray-rules-dat'
+LATEST = f'https://api.github.com/repos/{REPO}/releases/latest'
+DIRECTORY = CACHE / 'loyalsoldier-geosite'
+MINIMUM = {'CN': 80000, 'CATEGORY-ADS-ALL': 150000, 'GFW': 3000,
+           'GEOLOCATION-!CN': 20000, 'CATEGORY-AI-!CN': 150}
+BRANDS = {item['name'].upper(): item['source_tag'].upper() for item in BUSINESS_CATALOG['brands']}
+MAX_BYTES = 32_000_000
+
+
+def release_url(tag):
+    if not re.fullmatch('[0-9]{12}', tag):
+        raise BuildError('Invalid Loyalsoldier release tag')
+    return f'https://github.com/{REPO}/releases/download/{tag}/geosite.dat'
+
+
+def validate(groups, previous=None):
+    counts = {code: len(records) for code, records in groups.items()}
+    attrs = Counter(attribute_key(raw) for group in groups.values() for values in group.values() for raw in values)
+    metrics = {'groups': len(groups), 'unique_records_by_group': sum(counts.values()),
+               **{k: counts.get(k, 0) for k in MINIMUM},
+               **{'@' + k: attrs[k] for k in ('cn', '!cn', 'ads', 'telemetry')}}
+    floors = {'groups': 1200, 'unique_records_by_group': 400000, **MINIMUM}
+    old = (previous or {}).get('metrics', {})
+    for key, count in metrics.items():
+        if count < max(floors.get(key, 1), old.get(key, 0) * .9):
+            raise BuildError(f'Loyalsoldier {key} incomplete or shrank unexpectedly: {old.get(key)} -> {count}')
+    for brand, tag in BRANDS.items():
+        before = (previous or {}).get('inventory', {}).get(tag, 0)
+        if before and counts.get(tag, 0) < before * .9:
+            raise BuildError(f'Loyalsoldier {brand} shrank unexpectedly: {before} -> {counts.get(tag, 0)}')
+    return metrics, dict(sorted(counts.items()))
+
+
+def checked(data, size, digest):
+    if not 0 < size <= MAX_BYTES or len(data) != size or hashlib.sha256(data).hexdigest() != digest:
+        raise BuildError('Loyalsoldier GeoSite size or SHA-256 mismatch')
+    return decode(data, upstream=True)
+
+
+def snapshot(directory=DIRECTORY):
+    lock = json.loads((directory / 'lock.json').read_bytes())
+    if lock['repository'] != REPO or lock['url'] != release_url(lock['tag']):
+        raise BuildError('Unexpected Loyalsoldier GeoSite origin')
+    groups = checked((directory / 'geosite.dat').read_bytes(), lock['size'], lock['sha256'])
+    if validate(groups) != (lock['metrics'], lock['inventory']):
+        raise BuildError('Loyalsoldier GeoSite counts differ from lock')
+    return groups, lock
+
+
+def sync(fetch, directory=DIRECTORY):
+    lock_path = directory / 'lock.json'
+    old = json.loads(lock_path.read_bytes()) if lock_path.exists() else {}
+    try:
+        release = json.loads(fetch(LATEST, limit=2_000_000))
+        tag = release['tag_name']
+        url = release_url(tag)
+        if release.get('prerelease') or release.get('draft') or tag < old.get('tag', ''):
+            raise BuildError('Invalid or rolled-back Loyalsoldier GeoSite release')
+        assets = {a['name']: a for a in release['assets']}
+        asset = assets['geosite.dat']
+        if (asset['browser_download_url'] != url or
+                assets['geosite.dat.sha256sum']['browser_download_url'] != url + '.sha256sum'):
+            raise BuildError('Unexpected release asset URL')
+        check = fetch(url + '.sha256sum', limit=4096).decode('ascii').strip()
+        match = re.fullmatch(r'([0-9a-fA-F]{64})\s+\*?geosite\.dat', check)
+        if not match:
+            raise BuildError('Invalid Loyalsoldier GeoSite checksum file')
+        sha = match[1].lower()
+        if asset.get('digest') and asset['digest'] != 'sha256:' + sha:
+            raise BuildError('Release digest differs from GeoSite checksum file')
+        if tag == old.get('tag') and old['sha256'] != sha:
+            raise BuildError('Loyalsoldier modified a pinned release')
+        cached = directory / 'geosite.dat'
+        data = cached.read_bytes() if cached.is_file() else b''
+        if hashlib.sha256(data).hexdigest() != sha:
+            data = fetch(url, limit=MAX_BYTES)
+    except (OSError, IncompleteRead) as exc:
+        # Never mask a bad checksum, malformed release or semantic regression.
+        if not old or (isinstance(exc, HTTPError) and exc.code not in (403, 429) and exc.code < 500):
+            raise
+        _, lock = snapshot(directory)
+        return {'mode': 'verified-cache', 'tag': lock['tag'], 'error': type(exc).__name__}
+    groups = checked(data, asset['size'], sha)
+    metrics, inventory = validate(groups, old)
+    prior = old.get('inventory', inventory)
+    changes = {'baseline': old.get('tag'), 'added': sorted(inventory.keys() - prior.keys()),
+               'removed': sorted(prior.keys() - inventory.keys())}
+    if tag == old.get('tag'):
+        changes = old['changes']
+    lock = {'repository': REPO, 'tag': tag, 'published_at': release['published_at'], 'url': url,
+            'sha256': sha, 'size': len(data), 'metrics': metrics, 'changes': changes, 'inventory': inventory}
+    write_if_changed(cached, data)
+    write_if_changed(lock_path, (json.dumps(lock, indent=2) + '\n').encode())
+    return {'mode': 'verified', 'tag': tag, 'sha256': sha, 'added_groups': len(changes['added'])}
+
+
+if __name__ == '__main__':
+    from sync import fetch
+    from build import STATE
+    report = sync(fetch)
+    write_if_changed(STATE / 'loyalsoldier-sync.json', (json.dumps(report, indent=2) + '\n').encode())
+    print(json.dumps(report))

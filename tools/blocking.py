@@ -121,6 +121,9 @@ def prepare_all(rows, feeds, *, business_domains=None, source=None):
         rules = groups[name]
         baseline = Rules(as_text(rules))
         filter_group(baseline, protected)
+        if name == 'Ads':
+            # A host already provided by Business Allow is not a Peter Lowe addition.
+            baseline.values['DOMAIN-SUFFIX'].update(business_domains)
         lowe[name]['already_covered'] = sum(baseline.declared_match(h) for h in eligible)
         rules.values['DOMAIN'].update(eligible)
     groups['Privacy'] = Rules(''.join(as_text(groups[n]) for n in PRIVACY))
@@ -133,8 +136,13 @@ def prepare_all(rows, feeds, *, business_domains=None, source=None):
     for name in NAMES:
         rules = groups[name]
         exemptions = filter_group(rules, protected)
+        overlap = business_domains if name == 'Ads' else ()
+        report = prepare(rows, rules, name=name, protected=(*NAMES, NAME), overlap_suffixes=overlap)
         write_if_changed(filtered_path(name), as_text(rules).encode())
-        report = prepare(rows, rules, name=name, protected=(*NAMES, NAME))
+        if overlap:
+            report['business_suffixes'] = sorted(overlap)
+            for item in exemptions:
+                item['reason'] = 'filtered before adding Business Allow suffixes to Ads; no wider parent inferred'
         report['business_exemptions'] = exemptions
         if name in feeds:
             lowe[name]['protected'] = sorted(h for h in feeds[name] - HOLD if not rules.declared_match(h))

@@ -134,7 +134,7 @@ def load(path=None):
     return Rules((path or STATE / 'pcdn.txt').read_text('utf-8-sig'))
 
 
-def prepare(rows, rules, name='pcdn', protected=()):
+def prepare(rows, rules, name='pcdn', protected=(), overlap_suffixes=()):
     from build import compact
     exact, suffix = set(rules.values['DOMAIN']), set(rules.values['DOMAIN-SUFFIX'])
     removed = {}
@@ -146,6 +146,13 @@ def prepare(rows, rules, name='pcdn', protected=()):
         row['exact'].difference_update(ex); row['suffix'].difference_update(su)
         exact.update(ex); suffix.update(su)
         if ex or su: removed[row['output_name']] = {'exact': len(ex), 'suffix': len(su), 'total': len(ex) + len(su)}
+    # Append intentional overlaps only after removing ordinary block matches.
+    # A business suffix must not erase the route used when Ads is disabled.
+    if overlap_suffixes:
+        additions = compact(set(), set(overlap_suffixes))[1]
+        suffix.update(additions)
+        rules.values['DOMAIN-SUFFIX'].update(additions)
+        rules.matches.cache_clear()
     ex, su = compact(exact, suffix)
     rows.append({'name': name, 'output_name': name, 'categories': ['PCDN' if name == 'pcdn' else name], 'exact': set(ex), 'suffix': set(su)})
     return {'input_rules': sum(map(len, rules.values.values())),

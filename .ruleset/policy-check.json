@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "required_domains": 28,
+  "optional_allow_and_ads_suffixes": 28,
   "protected_dns": 10,
   "checked": [
     "pcdn",

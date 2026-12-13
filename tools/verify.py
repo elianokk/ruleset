@@ -9,6 +9,23 @@ def lines(path):
     return [x.strip() for x in path.read_text('utf-8-sig').splitlines() if x.strip() and not x.lstrip().startswith('#')]
 
 
+def verify_business_order(policies):
+    def suffix_rules(name):
+        return [tuple(line.split(',')[1:]) for line in lines(ROOT / 'Quantumult-X' / (name + '.list'))
+                if line.startswith('host-suffix,')]
+
+    def first_match(host, rules):
+        return next((policy for suffix, policy in rules if host == suffix or host.endswith('.' + suffix)), None)
+
+    ads = suffix_rules('Ads')
+    enabled = suffix_rules('Business Allow') + ads
+    for domain in policies:
+        for host in (domain, 'probe.' + domain, 'deep.probe.' + domain):
+            expected = next(policies[d] for d in [host, *ancestors(host)] if d in policies)
+            if first_match(host, ads) != 'reject' or first_match(host, enabled) != expected:
+                fail(f'Quantumult X business precedence failed for {host}')
+
+
 def verify_direct(payload, national):
     native, foreign, china = map(payload, ('China-Native', 'Foreign Direct', 'China'))
     for name, rule in [('China-Native', native), ('China', china)]:
@@ -37,7 +54,7 @@ def main():
     from blocking import NAMES
     from policy_guard import validate, inventory, payload
     inventory(build)
-    blockers=list(validate(build).values())
+    blockers=validate(build)
     from network_sources import ROUTES
     special_names={*NAMES,'APNs',BUSINESS_ALLOW,'DNS Intl','DoT',*ROUTES}
     if set(expected)!=wanted_names|special_names: fail('build/canonical inventory mismatch')
@@ -79,6 +96,7 @@ def main():
     qx_policies=business_built.get('qx_domain_policies',{})
     report_policies={domain:entry.get('policy') for domain,entry in business_report.get('routing_decisions',{}).items()}
     if set(qx_policies)!=business_domains or qx_policies!=report_policies: fail('Business routing decisions disagree with source/audit report')
+    verify_business_order(qx_policies)
     for row in generated:
         name=row['name'];outname=OUTPUT_NAME.get(name,name);safe=safe_name(outname)
         built=expected.get(outname)
@@ -88,8 +106,14 @@ def main():
         portable=source_obj['rules'][0]
         want_exact=set(portable.get('domain',[]));want_suffix=set(portable.get('domain_suffix',[]))
         want_ip=set(portable.get('ip_cidr',[]))
-        if any(b.declared_match(d) for b in blockers for d in want_exact) or any(b.declared_match(d,suffix=True) for b in blockers for d in want_suffix):
-            fail('Blocking domain reappeared in routing rules: '+outname)
+        for group, blocker in blockers.items():
+            for values, suffix in ((want_exact, False), (want_suffix, True)):
+                for domain in values:
+                    if not blocker.declared_match(domain, suffix=suffix):
+                        continue
+                    if group == 'Ads' and business_domains.intersection([domain, *ancestors(domain)]):
+                        continue
+                    fail(f'{group} domain reappeared in {outname}: {domain}')
         for client,ext in CLIENTS.items():
             path=ROOT/client/(safe+ext)
             if not path.is_file() or path.stat().st_size==0: fail(f'missing or empty artifact: {path.relative_to(ROOT)}')
@@ -206,7 +230,7 @@ def main():
                       'sing_box_json_verified':True,'China_Native_source_domains_present':len(domains-held-dead-foreign-blocked), 'PCDN_source_domains_excluded':len(blocked),
                       'icons_verified':len(icon['icons']),'date':build['built_at_utc']},ensure_ascii=False))
 def verify_geo(build):
-    from geo import fields, inspect_geoip, inspect_mmdb
+    from geo import inspect_geoip, inspect_mmdb
     folder=ROOT/'Geo'
     manifest=json.loads((folder/'manifest.json').read_text('utf-8'))
     for name in ['Country.mmdb','ASN.mmdb','GeoIP.dat','GeoSite.dat']:
@@ -228,28 +252,8 @@ def verify_geo(build):
     inspect_mmdb(folder/'Country.mmdb','Country')
     inspect_mmdb(folder/'ASN.mmdb','ASN')
     inspect_geoip((folder/'GeoIP.dat').read_bytes())
-    groups={}
-    for key,wire,entry in fields((folder/'GeoSite.dat').read_bytes()):
-        if key!=1 or wire!=2:fail('GeoSite invalid list entry')
-        code=None;items={0:set(),1:set(),2:set(),3:set()}
-        for k,w,v in fields(entry):
-            if k==1 and w==2:code=v.decode()
-            elif k==2 and w==2:
-                domain_type=0;value=None
-                for a,b,c in fields(v):
-                    if a==1 and b==0:domain_type=c
-                    elif a==2 and b==2:value=c.decode()
-                if domain_type not in items or value is None:fail('invalid GeoSite domain schema')
-                items[domain_type].add(value)
-        if not code or code in groups:fail('missing or duplicate GeoSite code')
-        groups[code]=items
-    if len(groups)!=len(build['rules']):fail('GeoSite group count mismatch')
-    for row in build['rules']:
-        source=json.loads((ROOT/'sing-box'/(row['name']+'.json')).read_text('utf-8'))['rules'][0]
-        code=row['name'].replace(' ','-').upper()
-        want={0:set(source.get('domain_keyword',[])),1:set(source.get('domain_regex',[])),2:set(source.get('domain_suffix',[])),3:set(source.get('domain',[]))}
-        if groups.get(code)!=want:fail('GeoSite/client contents differ: '+code)
-
+    from geosite import verify_site
+    verify_site(build, manifest['resources']['GeoSite.dat'], (folder/'GeoSite.dat').read_bytes())
 
 
 def verify_apns(build):

@@ -49,9 +49,10 @@ class PublicationPolicyTests(unittest.TestCase):
             rows = [{'name':'existing', 'output_name':'existing', 'exact':{'new.test','protected.test'}, 'suffix':set()}]
             with patch.object(blocking, 'STATE', state), patch.object(block_sources, 'STATE', state), \
                  patch('business_allow.STATE', state), patch.object(blocking, 'load', return_value=fake):
-                groups, _ = blocking.prepare_all(rows, {'Ads': {'ads.protected.test', 'ad.test'},
+                groups, reports = blocking.prepare_all(rows, {'Ads': {'ads.protected.test', 'ad.test'},
                                                         'Trackers': {'foo.protected.test', 'pixel.test'}})
             self.assertEqual(rows[0]['exact'], {'protected.test'})
+            self.assertEqual(reports['Ads']['peter_lowe']['net_new'], 1)
             self.assertTrue(groups['Ads'].matches('ad.test'))
             self.assertFalse(groups['Ads'].matches('cdn.ad.test'))
             self.assertTrue(groups['Privacy'].matches('pixel.test'))
@@ -62,7 +63,31 @@ class PublicationPolicyTests(unittest.TestCase):
                 self.assertTrue(groups[name].matches('analytics.good.test'), name)
             for name, rules in groups.items():
                 for prefix in ('', 'log.', 'dns.', 'old.', 'foo.', 'ads.'):
-                    self.assertFalse(rules.matches(prefix+'protected.test'), name)
+                    self.assertEqual(rules.matches(prefix+'protected.test'), name == 'Ads', name)
+
+    def test_ads_requires_every_business_suffix_without_parent_expansion(self):
+        allowed = {'ads.example.com', 'nested.ads.example.com'}
+        for bad in ('DOMAIN,ads.example.com', 'DOMAIN-SUFFIX,example.com',
+                    'DOMAIN-SUFFIX,ads.example.com\nDOMAIN-SUFFIX,example.com'):
+            rules = Rules(bad)
+            output = {k: sorted(rules.values[t]) for k, t in [('domain','DOMAIN'), ('domain_suffix','DOMAIN-SUFFIX')] if rules.values[t]}
+            with self.assertRaises(BuildError):
+                policy_guard.verify_group('Ads', rules, output, allowed, allowed)
+        rules = Rules('DOMAIN-SUFFIX,ads.example.com')
+        policy_guard.verify_group('Ads', rules, {'domain_suffix':['ads.example.com']}, allowed, allowed)
+        self.assertTrue(rules.matches('app.nested.ads.example.com'))
+        self.assertFalse(rules.matches('login.example.com'))
+
+    def test_nested_business_route_must_win_before_its_parent(self):
+        import verify
+        policies = {'example.com': 'direct', 'login.example.com': 'proxy'}
+        parent, child = 'host-suffix,example.com,direct', 'host-suffix,login.example.com,proxy'
+        ads = ['host-suffix,example.com,reject']
+        with patch.object(verify, 'lines', side_effect=[ads, [child, parent]]):
+            verify.verify_business_order(policies)
+        with patch.object(verify, 'lines', side_effect=[ads, [parent, child]]):
+            with self.assertRaisesRegex(RuntimeError, 'precedence'):
+                verify.verify_business_order(policies)
 
     def test_prior_rendered_block_is_rejected_even_if_count_is_equal(self):
         with self.assertRaises(BuildError):
@@ -97,6 +122,11 @@ class PublicationPolicyTests(unittest.TestCase):
         self.assertEqual(triggers['schedule'], [{'cron': '30 19 * * *'}])
         steps = workflow['jobs']['build']['steps']
         index = next(i for i, s in enumerate(steps) if 'python tools/verify.py' in s.get('run',''))
+        pin = next(i for i, s in enumerate(steps) if 'python tools/loyalsoldier.py' in s.get('run',''))
+        geo = next(i for i, s in enumerate(steps) if 'python tools/geo.py' in s.get('run',''))
+        self.assertLess(pin, geo)
+        self.assertLess(geo, index)
+        self.assertNotIn('run_checks', steps[pin].get('if', ''))
         step = steps[index]
         self.assertNotIn('run_checks', step.get('if',''))
         self.assertFalse(step.get('continue-on-error'))

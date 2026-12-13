@@ -3,7 +3,7 @@ import hashlib
 import json
 from block_sources import NAMES, PRIVACY
 from blocking import filtered_path
-from build import BuildError, ROOT, STATE, write_if_changed, ancestors
+from build import BuildError, ROOT, STATE, write_if_changed, ancestors, compact
 from business_allow import NAME, load, exclude_from_blocking, check_retained, protected_domains
 from pcdn import load as load_rules
 from review import protected_dns
@@ -16,8 +16,20 @@ def payload(name):
     return data['rules'][0]
 
 
-def verify_group(name, rules, output, protected):
-    conflicts = exclude_from_blocking(rules, protected, strict=True)
+def verify_group(name, rules, output, protected, business=()):
+    from copy import deepcopy
+    checked = deepcopy(rules)
+    if name == 'Ads':
+        expected_suffixes = set(compact(set(), set(business))[1])
+        missing = expected_suffixes - checked.values['DOMAIN-SUFFIX']
+        if missing:
+            raise BuildError(f'Ads lost Business Allow suffixes: {sorted(missing)[:5]}')
+        # Only the exact approved suffixes are exempt from the overlap guard.
+        checked.values['DOMAIN-SUFFIX'].difference_update(expected_suffixes)
+        for host in protected_domains(set()):
+            if rules.declared_match(host):
+                raise BuildError(f'Ads overlaps required service: {host}')
+    conflicts = exclude_from_blocking(checked, protected, strict=True)
     if conflicts:
         raise BuildError(f'{name} overlaps mandatory exception: {conflicts[0]}')
     expected = {k: sorted(rules.values[t]) for k, t in [('domain','DOMAIN'), ('domain_suffix','DOMAIN-SUFFIX')]
@@ -81,7 +93,7 @@ def validate(build, previous=None):
     groups = {}
     for name in NAMES:
         rules = load_rules(filtered_path(name))
-        verify_group(name, rules, payload(name), protected)
+        verify_group(name, rules, payload(name), protected, domains)
         before = (previous or {}).get('blocking', {}).get(name, {}).get('domain_rules', 0)
         # A new mandatory exception can intentionally remove a parent or a
         # previously blocked child. Don't count that as upstream data loss.
@@ -123,7 +135,7 @@ def validate(build, previous=None):
         for filename, sha in report.get('sha256', {}).items():
             if hashlib.sha256((ROOT/'DNS'/filename).read_bytes()).hexdigest() != sha:
                 raise BuildError('DNS policy contents changed: ' + filename)
-    result = {'status': 'passed', 'required_domains': len(domains), 'protected_dns': len(protected_dns()),
+    result = {'status': 'passed', 'optional_allow_and_ads_suffixes': len(domains), 'protected_dns': len(protected_dns()),
               'checked': list(NAMES), 'source_sha256': metadata['source_sha256']}
     write_if_changed(STATE/'policy-check.json', (json.dumps(result, indent=2)+'\n').encode())
     return groups

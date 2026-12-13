@@ -146,7 +146,8 @@ def exclude_from_blocking(rules, domains, *, strict=False):
 def save_report(metadata, exclusions, decisions):
     report = metadata | {'routing_ruleset': NAME, 'quantumult_x_action': 'per-domain',
                          'routing_decisions': decisions, 'unclassified_fallback': 'proxy (mixed collection; not ownership evidence)',
-                         'not_a_direct_override': True, 'excluded_from_blocking': exclusions}
+                         'not_a_direct_override': True, 'default_reject': 'Ads',
+                         'excluded_from_blocking': {n: v for n, v in exclusions.items() if n != 'Ads'}}
     write_if_changed(STATE / 'business-allow-report.json',
                      (json.dumps(report, ensure_ascii=False, indent=2) + '\n').encode())
     return report

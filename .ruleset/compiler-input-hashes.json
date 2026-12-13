@@ -11684,16 +11684,16 @@
     "output_sha256": "e8e3db41fedc4b904b0a3db7143139de7781e4210b19f3730d9437adec5ac3e6"
   },
   "Ads:Mihomo": {
-    "input": "38414c7926d77bb9af6b34eba0e23e15b950887d21d82ff0065262107d5d59f7",
-    "output_sha256": "249bfc26417bafc9e8dcc90a9057d98b8ef05870457dd098cd895341bcc00794"
+    "input": "d550ea35389dd96fb63944b4f22a294197c7ac0d5749a463d5d51bf7e253c61d",
+    "output_sha256": "2c8722d59039bcb821cb211a88b7fdd2e586f1651f4c821511ddce9c78fc79af"
   },
   "Ads:Stash": {
-    "input": "38414c7926d77bb9af6b34eba0e23e15b950887d21d82ff0065262107d5d59f7",
-    "output_sha256": "249bfc26417bafc9e8dcc90a9057d98b8ef05870457dd098cd895341bcc00794"
+    "input": "d550ea35389dd96fb63944b4f22a294197c7ac0d5749a463d5d51bf7e253c61d",
+    "output_sha256": "2c8722d59039bcb821cb211a88b7fdd2e586f1651f4c821511ddce9c78fc79af"
   },
   "Ads:sing-box": {
-    "input": "e2ab9b883e1b1d463eacf440be0fa8985f6418cd377a897bb6a3a040fa48c91e",
-    "output_sha256": "66755cc51cc72e547dd5bb192adecbd9c8743870cab0c21572f70a5712a5841f"
+    "input": "9c3fd1c669c6ec5b1c0c6edbec877259a0d15d5a507c022bd959014e17232f93",
+    "output_sha256": "82f6ea9f8c03f0f126b71a0904ad7c42ac376d5cf59b73a29063f5d8d30caf79"
   },
   "Telemetry:Mihomo": {
     "input": "0f463a01bcb4c4a213dab15f4cb2b6faa864bf4d4e567b128baf334d980de561",

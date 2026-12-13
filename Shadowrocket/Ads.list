@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 4485
+# Rule Count: 4513
 
 DOMAIN,1-1ads.com
 DOMAIN,101com.com
@@ -3612,8 +3612,10 @@ DOMAIN-SUFFIX,ad.qtfm.cn
 DOMAIN-SUFFIX,ad.qun.qq.com
 DOMAIN-SUFFIX,ad.sina.com.cn
 DOMAIN-SUFFIX,ad.tencentmusic.com
+DOMAIN-SUFFIX,ad.toutiao.com
 DOMAIN-SUFFIX,ad.us.sinaimg.cn
 DOMAIN-SUFFIX,ad.wang502.com
+DOMAIN-SUFFIX,ad.weixin.qq.com
 DOMAIN-SUFFIX,ad.xiaomi.com
 DOMAIN-SUFFIX,ad1.xiaomi.com
 DOMAIN-SUFFIX,ad8.adfarm1.adition.com
@@ -3676,12 +3678,17 @@ DOMAIN-SUFFIX,adroll.com
 DOMAIN-SUFFIX,ads-api-o.api.leiniao.com
 DOMAIN-SUFFIX,ads-api-t.my7v.com
 DOMAIN-SUFFIX,ads-api.duolingo.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
 DOMAIN-SUFFIX,ads-o.res.leiniao.com
 DOMAIN-SUFFIX,ads-pixiv.net
+DOMAIN-SUFFIX,ads-sg.business-tiktok.com
+DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,ads-union.jd.com
 DOMAIN-SUFFIX,ads-uo.api.leiniao.com
 DOMAIN-SUFFIX,ads-ut.api.leiniao.com
+DOMAIN-SUFFIX,ads-va.business-tiktok.com
 DOMAIN-SUFFIX,ads.api.my7v.com
+DOMAIN-SUFFIX,ads.google.com
 DOMAIN-SUFFIX,ads.huan.tv
 DOMAIN-SUFFIX,ads.huantest.com
 DOMAIN-SUFFIX,ads.internal.unity3d.com
@@ -3691,6 +3698,7 @@ DOMAIN-SUFFIX,ads.sber.ru
 DOMAIN-SUFFIX,ads.service.kugou.com
 DOMAIN-SUFFIX,ads.sina.com
 DOMAIN-SUFFIX,ads.sohu.com
+DOMAIN-SUFFIX,ads.tiktok.com
 DOMAIN-SUFFIX,ads.uc.cn
 DOMAIN-SUFFIX,ads.union.jd.com
 DOMAIN-SUFFIX,ads.unitychina.cn
@@ -3709,6 +3717,7 @@ DOMAIN-SUFFIX,adse.ximalaya.com
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com
+DOMAIN-SUFFIX,adservice.google.com
 DOMAIN-SUFFIX,adserviceretry.kglink.cn
 DOMAIN-SUFFIX,adserviceretry.kugou.com
 DOMAIN-SUFFIX,adsfile.qq.com
@@ -3756,6 +3765,7 @@ DOMAIN-SUFFIX,adx.36kr.com
 DOMAIN-SUFFIX,adx.xiaodutv.com
 DOMAIN-SUFFIX,adxprtz.com
 DOMAIN-SUFFIX,adzerk.net
+DOMAIN-SUFFIX,aedns.weixin.qq.com
 DOMAIN-SUFFIX,aerserv.com
 DOMAIN-SUFFIX,afd.baidu.com
 DOMAIN-SUFFIX,afdconf.baidu.com
@@ -3769,12 +3779,15 @@ DOMAIN-SUFFIX,alog.umengcloud.com
 DOMAIN-SUFFIX,alogs.umeng.com
 DOMAIN-SUFFIX,alogus.umeng.com
 DOMAIN-SUFFIX,alt-ad.mail.ru
+DOMAIN-SUFFIX,amazon-adsystem.com
+DOMAIN-SUFFIX,an.facebook.com
 DOMAIN-SUFFIX,an.yandex.ru
 DOMAIN-SUFFIX,analytics-alv.google.com
 DOMAIN-SUFFIX,analytics-data.io
 DOMAIN-SUFFIX,analytics.163.com
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN-SUFFIX,analytics.facebook.com
+DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,analytics.umetrip.com
 DOMAIN-SUFFIX,analytics.vk.com
 DOMAIN-SUFFIX,analytics.vpc.duolingo.com
@@ -3839,6 +3852,7 @@ DOMAIN-SUFFIX,browser.events.data.msn.com
 DOMAIN-SUFFIX,bs.yandex.ru
 DOMAIN-SUFFIX,btrace.qq.com
 DOMAIN-SUFFIX,bugly.qq.com
+DOMAIN-SUFFIX,business-api.tiktok.com
 DOMAIN-SUFFIX,business.inveno.com
 DOMAIN-SUFFIX,byteadverts.com
 DOMAIN-SUFFIX,bzclk.baidu.com
@@ -3915,10 +3929,12 @@ DOMAIN-SUFFIX,dianjoy.com
 DOMAIN-SUFFIX,dianru.com
 DOMAIN-SUFFIX,dig.bdurl.net
 DOMAIN-SUFFIX,dis.crieto.com
+DOMAIN-SUFFIX,dns.iqiyi.com
 DOMAIN-SUFFIX,dns.jd.com
 DOMAIN-SUFFIX,dns.qiyipic.iqiyi.com
 DOMAIN-SUFFIX,dns.weibo.cn
 DOMAIN-SUFFIX,dns.weixin.qq.com
+DOMAIN-SUFFIX,dns.weixin.qq.com.cn
 DOMAIN-SUFFIX,doh.iqiyi.com
 DOMAIN-SUFFIX,doh.ptqy.gitv.tv
 DOMAIN-SUFFIX,dotserver.douyucdn.cn
@@ -3933,7 +3949,9 @@ DOMAIN-SUFFIX,dualstack-logs.amap.com
 DOMAIN-SUFFIX,duiwai.baidu.com
 DOMAIN-SUFFIX,dup.baidustatic.com
 DOMAIN-SUFFIX,e.kuaishou.cn
+DOMAIN-SUFFIX,e.kuaishou.com
 DOMAIN-SUFFIX,e.mindbox.ru
+DOMAIN-SUFFIX,e.qq.com
 DOMAIN-SUFFIX,e.stat.ykimg.com
 DOMAIN-SUFFIX,eclick.baidu.com
 DOMAIN-SUFFIX,ecma.bdimg.com
@@ -3970,6 +3988,7 @@ DOMAIN-SUFFIX,g.click.taobao.com
 DOMAIN-SUFFIX,g.mindbox.ru
 DOMAIN-SUFFIX,g1.tagtic.cn
 DOMAIN-SUFFIX,g3.letv.com
+DOMAIN-SUFFIX,gdt.qq.com
 DOMAIN-SUFFIX,gdtimg.com
 DOMAIN-SUFFIX,gemini.yahoo.com
 DOMAIN-SUFFIX,gepush.com
@@ -3985,13 +4004,17 @@ DOMAIN-SUFFIX,googleadapis.com
 DOMAIN-SUFFIX,googleadapis.l.google.com
 DOMAIN-SUFFIX,googleads-cn.com
 DOMAIN-SUFFIX,googleads.com
+DOMAIN-SUFFIX,googleads.g.doubleclick.net
 DOMAIN-SUFFIX,googleadservices-cn.com
+DOMAIN-SUFFIX,googleadservices.com
 DOMAIN-SUFFIX,googleadsserving.cn
 DOMAIN-SUFFIX,googleanalytics.com
 DOMAIN-SUFFIX,googleoptimize-cn.com
 DOMAIN-SUFFIX,googleoptimize.com
 DOMAIN-SUFFIX,googlesyndication-cn.com
+DOMAIN-SUFFIX,googlesyndication.com
 DOMAIN-SUFFIX,googletagmanager-cn.com
+DOMAIN-SUFFIX,googletagmanager.com
 DOMAIN-SUFFIX,googletagservices-cn.com
 DOMAIN-SUFFIX,googletagservices.com
 DOMAIN-SUFFIX,googletraveladservices-cn.com
@@ -3999,6 +4022,7 @@ DOMAIN-SUFFIX,googletraveladservices.com
 DOMAIN-SUFFIX,googlevads-cn.com
 DOMAIN-SUFFIX,gozendata.com
 DOMAIN-SUFFIX,graph-fallback.instagram.com
+DOMAIN-SUFFIX,graph.instagram.com
 DOMAIN-SUFFIX,growingio.com
 DOMAIN-SUFFIX,gs.amplitude.com
 DOMAIN-SUFFIX,gs.eu.amplitude.com
@@ -4163,6 +4187,7 @@ DOMAIN-SUFFIX,mc.yandex.ru
 DOMAIN-SUFFIX,mcs.snssdk.com
 DOMAIN-SUFFIX,mdt.qq.com
 DOMAIN-SUFFIX,mediav.com
+DOMAIN-SUFFIX,metacubex.one
 DOMAIN-SUFFIX,metrics.duolingo.com
 DOMAIN-SUFFIX,metrics.viqeo.tv
 DOMAIN-SUFFIX,metrika.yandex.com
@@ -4320,6 +4345,7 @@ DOMAIN-SUFFIX,samsungadhub.com
 DOMAIN-SUFFIX,samsungads.com
 DOMAIN-SUFFIX,sbeacon.sina.com.cn
 DOMAIN-SUFFIX,sbermarketing.ru
+DOMAIN-SUFFIX,sc-static.net
 DOMAIN-SUFFIX,sclick.baidu.com
 DOMAIN-SUFFIX,scorecardresearch.com
 DOMAIN-SUFFIX,sdkclick.mobile.sina.cn
@@ -4396,6 +4422,7 @@ DOMAIN-SUFFIX,testads.api.my7v.com
 DOMAIN-SUFFIX,tfogc.com
 DOMAIN-SUFFIX,theta.sogoucdn.com
 DOMAIN-SUFFIX,tjqonline.cn
+DOMAIN-SUFFIX,tliveapp.com
 DOMAIN-SUFFIX,tm-banners.gamingadult.com
 DOMAIN-SUFFIX,tmead.y.qq.com
 DOMAIN-SUFFIX,tmeadcomm.y.qq.com
@@ -4404,6 +4431,7 @@ DOMAIN-SUFFIX,toboads.com
 DOMAIN-SUFFIX,top-fwz1.mail.ru
 DOMAIN-SUFFIX,touclick.com
 DOMAIN-SUFFIX,tpstelemetry.tencent.com
+DOMAIN-SUFFIX,tr.facebook.com
 DOMAIN-SUFFIX,trace-flow.ru
 DOMAIN-SUFFIX,trace.qq.com
 DOMAIN-SUFFIX,track.lc.quark.cn

@@ -24,6 +24,8 @@ on:
       - '.ruleset/cache/peter-lowe*'
       - '.ruleset/cache/pt-sites.json'
       - '.ruleset/cache/network-lock.json'
+      - '.ruleset/cache/loyalsoldier-geosite/**'
+      - 'Geo/**'
       - 'DNS/**'
       - 'Mihomo/**'
       - 'Stash/**'
@@ -147,6 +149,10 @@ jobs:
           if [ "$SKIP_ROUNDTRIP" = "true" ]; then build_args+=(--no-roundtrip); fi
           python tools/build.py --offline --mihomo "$MIHOMO_BIN" --sing-box "$SING_BOX_BIN" "${build_args[@]}"
 
+      - name: Pin and validate Loyalsoldier GeoSite release
+        if: steps.scope.outputs.icons_only != 'true'
+        run: python tools/loyalsoldier.py
+
       - name: Build Geo databases with provenance and checksums
         if: steps.scope.outputs.icons_only != 'true'
         run: python tools/geo.py
@@ -225,9 +231,19 @@ jobs:
               for r in build.get('rules', []):
                   if r['name'] in build.get('blocking', {}) or r['name'] in {'Business Allow','PrivateTracker','STUN','DNS Intl','China', 'China-Native', 'Foreign Direct', 'DNS CN', 'AI Intl', 'pcdn', 'Ads', 'Telemetry', 'AppleUpdate', 'Airwallex'}:
                       lines.append(f"- {r['name']}: {r['total']:,} rules")
-              lines.append(f"- Protected user_rules.yaml suffixes: {build['business_allow']['count']}; checked reject sets: {len(build['blocking'])}")
+              lines.append(f"- Ads and optional Business Allow suffixes: {build['business_allow']['count']}; checked reject sets: {len(build['blocking'])}")
               pc = build.get('pcdn', {})
               lines.append(f"- PCDN: {pc.get('domain_rules', 0)} rules; {pc.get('removed_from_other_rulesets', 0)} duplicates removed.")
+          if build and result == 'success':
+              audit = json.loads(Path('.ruleset/geosite-audit.json').read_bytes())
+              geo = json.loads(Path('.ruleset/loyalsoldier-sync.json').read_bytes())
+              changes = audit['release_changes']
+              lines += ['', '### GeoSite',
+                        f"- Loyalsoldier: `{geo['tag']}` ({geo['mode']}). Brands compared: {audit['brands_checked']}.",
+                        f"- Release changes: +{len(changes['added'])} / -{len(changes['removed'])}. Unmapped codes: {len(audit['unmapped_upstream'])}."]
+              for key in ('CHINA', 'ADS', 'AI-INTL'):
+                  counts = audit['comparisons'][key]
+                  lines.append(f"- {key}: upstream only {counts['upstream_only']:,}, local only {counts['local_only']:,}. Review only.")
           lifecycle = read_current('.ruleset/lifecycle-report.json')
           if lifecycle:
               lines += ['', '### Lifecycle',

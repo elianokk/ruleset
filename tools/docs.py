@@ -44,8 +44,8 @@ def brand_descriptions(build):
             for name, products in BRAND_MEMBERS.items()}
 
 
-BLOCKING_GUIDE = ('只拦广告时，订阅 **Ads** 即可。本仓库的拦截规则已排除 `user_rules.yaml` 中的域名及其子域。'
-                  '做广告投放或同时使用其他拦截列表时，可将 **Business Allow** 放在所有拦截规则之前，为这些域名指定正常业务线路。'
+BLOCKING_GUIDE = ('默认只需订阅 **Ads** 并设为拒绝。它包含 **Business Allow** 的全部域名和子域，可能影响部分登录、鉴权和应用内 DNS。'
+                  '广告投放或需要这些服务时，将 **Business Allow** 放在 **Ads** 前，按业务选择直连或代理。'
                   'Privacy 包含 Trackers、Analytics、Telemetry 和 WinSpy，按需选择合集或细则。')
 ROUTING_ORDER = ('如启用 Business Allow，请放在拦截规则之前。接着匹配 DNS 端点、APNs、HomeKit、中国区细则或 Foreign Direct，'
                  '然后匹配产品、品牌和用途分类，最后放 China。例如 Windows Update CN → Microsoft，Twitch → Amazon。'
@@ -304,12 +304,13 @@ def source_table():
     return '''| 来源 | 当前用途 | 标签或内容 |
 | --- | --- | --- |
 | [V2Fly domain-list-community](https://github.com/v2fly/domain-list-community) | 社区分类、变化发现、品牌细则及拦截标签 | `category-*`、服务文件、`@cn`、`@!cn`、`@ads`、`@telemetry` |
+| [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) | GeoSite 原生属性、GFW 与 GEOLOCATION-!CN | 国内、广告、国际 AI 与品牌差异只供复核，见[差异报告](../Geo/DIFFERENCES.md) |
 | [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | GeoSite 分类与平台细则交叉验证、新类别和平台候选发现 | 与 V2Fly 存在聚合血缘；差异先进入候选，不重复作为独立归属证据 |
 | [fastoo](https://www.nodeseek.com/space/6028) | 交叉验证补全 | 纯域名，无品牌或属性标签 |
 | [SukkaW/Surge](https://github.com/SukkaW/Surge) | 提交与变更文件的发现、冲突信号 | 读取提交与变更文件记录 |
 | [Peter Lowe](https://pgl.yoyo.org/adservers/) | Ads 与隐私追踪补充 | 完整 hosts 清单按主机匹配，`onlytrackers=1` 子集补入 Trackers 和 Privacy。去重、放行与暂缓新增的记录见 `.ruleset/blocking-tags.json` |
 | [PT-depiler](https://github.com/pt-plugins/PT-depiler) | PrivateTracker | 仅使用有效标记的私有站点及 Tracker 地址，排除公开站点和旧址 |
-| [DMaiGit/agh-rules-cn](https://github.com/DMaiGit/agh-rules-cn) | Ads / Telemetry 变化发现与业务放行审计 | `rules.txt` 按用途筛选，`watchlist.txt` 仅观察。`user_rules.yaml` 优先于所有拦截集合；`business_allow.yaml` 保留作审计，不继承其策略名 |
+| [DMaiGit/agh-rules-cn](https://github.com/DMaiGit/agh-rules-cn) | Ads / Telemetry 变化发现与业务放行审计 | `rules.txt` 按用途筛选，`watchlist.txt` 仅观察。`user_rules.yaml` 同时生成可选 Business Allow 和 Ads 中的对应后缀；`business_allow.yaml` 保留作审计，不继承其策略名 |
 | [zfdang/clash-ruleset-ai-providers](https://github.com/zfdang/clash-ruleset-ai-providers) | AI 平台域名差异与 IP 候选发现 | OpenAI、Anthropic、Antigravity；明确的厂商专属域名可增量纳入，IP 单独留在候选审计 |
 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 独立 DNS 策略 | 通用、Apple、Google 加速及异常应答过滤 |
 | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) | Country.mmdb、GeoIP.dat、China CIDR | 同一锁定提交；Country-without-asn、增强 GeoIP.dat、text/cn.txt |
@@ -345,7 +346,7 @@ def homepage(build):
 </tr>
 <tr>
 <td align="center"><strong>🫀 直连生命周期</strong><br><sub>连续 10 个自然日失败后，在第 3、6、9 天继续观察；仍失败才进入确定失效记录，恢复则重置。</sub></td>
-<td align="center"><strong>🧹 规则分层与去重</strong><br><sub>所有拦截集合优先保护业务放行域名和子域，细则与合集均可独立订阅。</sub></td>
+<td align="center"><strong>🧹 规则分层与去重</strong><br><sub>Ads 默认拦截投放域名，如需放行，请将 Business Allow 排在 Ads 前。</sub></td>
 </tr>
 <tr>
 <td align="center"><strong>🧱 IP 归属</strong><br><sub>按来源核对 IPv4 和 IPv6 地址，分别汇入细则、品牌、用途与地区。</sub></td>
@@ -358,7 +359,7 @@ def homepage(build):
 <tr><td align="center"><strong>Country.mmdb</strong></td><td align="center">国家与地区 IP 判断</td><td align="center"><a href="{raw}/Geo/Country.mmdb">下载</a></td></tr>
 <tr><td align="center"><strong>ASN.mmdb</strong></td><td align="center">ASN 与网络组织查询</td><td align="center"><a href="{raw}/Geo/ASN.mmdb">下载</a></td></tr>
 <tr><td align="center"><strong>GeoIP.dat</strong></td><td align="center">DAT 格式 GeoIP 数据</td><td align="center"><a href="{raw}/Geo/GeoIP.dat">下载</a></td></tr>
-<tr><td align="center"><strong>GeoSite.dat</strong></td><td align="center">本仓库分类与域名集合</td><td align="center"><a href="{raw}/Geo/GeoSite.dat">下载</a></td></tr>
+<tr><td align="center"><strong>GeoSite.dat</strong></td><td align="center">本仓库分类、原生属性与兼容分组</td><td align="center"><a href="{raw}/Geo/GeoSite.dat">下载</a></td></tr>
 </tbody>
 </table>'''
     sources = re.findall(r'^\|\s*(\[[^\]]+\]\([^\)]+\))\s*\|', source_table(), re.M)
@@ -408,7 +409,7 @@ def homepage(build):
         dns_table(build, 'DNS/'),
         '## 🌍 Geo 数据',
         geo_table,
-        '[IP 数据来源、规则边界与构建方法](docs/IP-SOURCES.md)',
+        '[GeoSite 分组与属性用法](Geo/README.md) · [品牌与分类差异表](Geo/DIFFERENCES.md) · [IP 数据来源、规则边界与构建方法](docs/IP-SOURCES.md)',
         '## 🎨 图标',
         '<table width="100%"><tr><td align="center" width="28%"><strong>🖼️ 1024 × 1024</strong></td><td align="center"><strong>🔗 图标订阅</strong><br><small><a href="' + raw + '/icons/icons.json">' + raw + '/icons/icons.json</a></small></td></tr></table>',
         '<sub>图标资源库主要用于分享与学习交流，切勿用于商业用途。</sub>',
@@ -553,7 +554,7 @@ def source_docs(build):
              '## 变化发现与证据',
              '[SukkaW/Surge](https://github.com/SukkaW/Surge) 同步时读取提交与变更文件记录；[dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) 独立生成解析策略，保留覆盖差集。',
              '上游提交、哈希和血缘保存在 [.ruleset/source-lock.json](../.ruleset/source-lock.json)。每个 V2Fly 文件的生成、汇总、合并、排除或范围外状态见[上游去向清单](../.ruleset/source-dispositions.json)。MetaCubeX 独有文件与域名差异保存在候选清单，供后续分类复核，不直接覆盖正式规则。官方声明、技术关联与受控实测按证据强度复核；社区分类本身不等于逐域名官方确权。',
-             '[MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 GeoSite `.list` 会展开 include 后与 V2Fly 的细则和分类逐文件、逐条目对比；仅记录差异与遗漏候选，不自动采纳，也不重复计为独立归属证据。agh-rules-cn 的 `rules.txt` 按主机用途筛选，`user_rules.yaml` 的必需放行域名生成普通规则并从所有拦截集合排除。宽后缀冲突也会移除并记录。`business_allow.yaml` 仅作审计；AI provider 仓库的官方出口 IP 保存在 `ai-ip-candidates.json`，不混入域名 canonical。',
+             '[MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 GeoSite `.list` 会展开 include 后与 V2Fly 的细则和分类逐文件、逐条目对比；仅记录差异与遗漏候选，不自动采纳，也不重复计为独立归属证据。agh-rules-cn 的 `rules.txt` 按主机用途筛选，`user_rules.yaml` 中的域名及子域同时进入 Ads 和 Business Allow，其他拦截集合继续排除这些域名。更宽的父域冲突会移除并记录。`business_allow.yaml` 仅作审计；AI provider 仓库的官方出口 IP 保存在 `ai-ip-candidates.json`，不混入域名 canonical。',
              '[授权与署名](../NOTICE.md) · [PCDN 组件授权](../licenses/pcdn/NOTICE.md)']
     save('docs/SOURCES.md', '\n\n'.join(_paragraph_blocks(lines)))
     index = {'repository': 'v2fly/domain-list-community', 'commit': commit, 'attribute_records': dict(attrs), 'tags': []}
@@ -592,7 +593,7 @@ def compatibility(build):
             if info['unrepresented']:
                 lines += [f'<details>\n<summary>{name} · {label(client)}：{len(info["unrepresented"])} 条</summary>\n\n```text\n' + '\n'.join(info['unrepresented']) + '\n```\n\n</details>']
     lines += ['## 去重与规则顺序',
-              '拦截集合各自去重，分流文件移除明确的拦截条目。单独订阅 Ads 即可拦截广告。需要额外保护投放等业务时，可将 Business Allow 放在拦截规则之前，并按业务选择直连或代理。宽泛父域保留正常平台业务，因此拦截订阅要先于总类、平台和直连订阅。总类与细则之间的包含关系保留，便于单独订阅。',
+              '拦截集合各自去重，分流文件移除明确的拦截条目，保留 Business Allow 对应的业务线路。单独订阅 Ads 即可拦截广告。需要额外保护投放等业务时，可将 Business Allow 放在拦截规则之前，并按业务选择直连或代理。宽泛父域保留正常平台业务，因此拦截订阅要先于总类、平台和直连订阅。总类与细则之间的包含关系保留，便于单独订阅。',
               '品牌集合包含品牌根标签和登记的产品细则。同一客户端配置中，独立产品规则应排在品牌规则前；索引行顺序不会改变客户端的匹配优先级。规则按主机匹配，共用主机或同一主机下的网页路径无法精确分开。Apple CN 与 APNs 继续单独维护，使用品牌集合时应先放置相应地区或直连细则。',
               '关键词和正则可以覆盖很大范围。指定输入中的 `pcdn`、`mcdn`、`hcdn` 关键词会命中 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 等普通域名。构建排除不能安全避开放行子域的关键词和模式，原式及原因见各组报告。',
               'DNS CN 用于国内解析端点，DNS Intl 和 DoT 用于国际解析端点。HTTPDNS 是应用内置解析拦截。独立 DNS 配置见 [DNS](../DNS/README.md)。',
@@ -654,9 +655,15 @@ def supporting_docs(build):
 
 ## 一次构建会做什么
 
-刷新平台 IP 来源和全国网段，验证缓存后再生成 [IP 覆盖表](IP-COVERAGE.md)。同步上游固定提交与 [fastoo](https://www.nodeseek.com/space/6028) 清单快照，解析分类、属性和 include，按业务边界整理规则。每次都重新计算全部拦截集合，先保护 user_rules.yaml 及公共解析端点，再输出八种客户端格式、GeoSite、订阅示例和 README。
+刷新平台 IP 来源和全国网段，验证缓存后再生成 [IP 覆盖表](IP-COVERAGE.md)。同步上游固定提交与 [fastoo](https://www.nodeseek.com/space/6028) 清单快照，解析分类、属性和 include，按业务边界整理规则。每次都重新计算全部拦截集合，核对公共解析端点，并确保 `user_rules.yaml` 全部进入 Ads 与 Business Allow，其他拦截集合继续排除这些域名，再输出八种客户端格式、GeoSite、订阅示例和 README。
 
 手动运行只可跳过单元测试和新编译文件的可选往返检查。放行、订阅内容、DNS、二进制摘要和 GeoSite 发布核验始终执行。
+
+### GeoSite 来源与差异复核
+
+`python tools/loyalsoldier.py` 读取官方发布版本，校验文件大小、SHA-256、分组和属性数量。网络暂时不可用时只使用通过复验的缓存。校验失败、版本回退，或关键指标较上个版本下降超过 10% 时停止发布。`python tools/geo.py` 根据同一份缓存生成 GeoSite 和差异报告，`python tools/verify.py` 复核全部客户端范围、属性、兼容分组和差异明细。
+
+首次同步建立分类基线。以后每个版本记录新增、移除和本仓库未映射的分组。国内、广告、国际 AI 和品牌差异只供复核。相同主机的精确匹配不能代表后缀，正则和关键词仅按相同类型和原式比较。
 
 ## 持久保存的文件
 
@@ -672,6 +679,10 @@ def supporting_docs(build):
 | `.ruleset/dead.jsonl` | 确定失效记录 |
 | `.ruleset/build-manifest.json` | 本次生成的全部规则、分类、动作和条数 |
 | `.ruleset/blocking-tags.json` | Ads / Telemetry 属性的原始文件与行号及 Peter Lowe 去重、放行和暂缓记录 |
+| `.ruleset/cache/loyalsoldier-geosite/` | 上游原件、来源、版本、SHA-256、分类基线和数量 |
+| `.ruleset/loyalsoldier-sync.json` | 当前同步结果或缓存回退原因 |
+| `.ruleset/geosite-audit.json` | 分类变化、双向差异统计、各组属性数量与处理结果 |
+| `.ruleset/geosite-differences.tsv.gz` | 解压后按分组、方向、类型、域名或模式、处理结果查看明细 |
 | `.ruleset/cache/network-lock.json` | Peter Lowe 两份清单的地址、PT-depiler 提交与快照摘要 |
 | `.ruleset/*-report.json` | 拦截集合去重及各格式覆盖情况 |
 
@@ -746,11 +757,27 @@ def geo_readme():
 | [Country.mmdb](Country.mmdb) | 全球国家/地区查询；以 Loyalsoldier 的中国与私网覆盖生成 | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) 的 Country-without-asn.mmdb，锁定提交并校验上游 SHA-256 |
 | [ASN.mmdb](ASN.mmdb) | IP 对应 ASN | [DB-IP Lite ASN](https://db-ip.com/db/download/ip-to-asn-lite) 官方月度原文件 |
 | [GeoIP.dat](GeoIP.dat) | 国家、地区与上游 IP 集合 | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) 的增强版 geoip.dat，和 China CIDR 共用锁定提交 |
-| [GeoSite.dat](GeoSite.dat) | 本仓库总类、平台与拦截集合 | 与八个客户端使用相同规则生成 |
+| [GeoSite.dat](GeoSite.dat) | 本仓库分类、原生属性与兼容分组 | 八客户端共用的规则范围，另附 [Loyalsoldier](https://github.com/Loyalsoldier/v2ray-rules-dat) 的两个独立分组 |
 
 Country.mmdb 和 GeoIP.dat 沿用 Loyalsoldier、GeoLite2 及其组件的许可和署名；ASN.mmdb 采用 DB-IP Lite 的 CC BY 4.0。各数据集继续遵循其上游授权，详见[授权与署名](../NOTICE.md)。
 
+## GeoSite 使用方法
+
 GeoSite 的集合名转为大写，空格替换为连字符，例如 `AI-INTL`、`CHINA-NATIVE`、`ADS`。域名、后缀、关键词和正则按本次规则同步编码。原 `GEMINI` 分组已停用，请改用 `GOOGLE-AI`。
+
+| 常用写法 | 匹配范围 |
+| --- | --- |
+| `geosite:cn` | 与 `CHINA` 一致，含本土和外企中国区直连域名 |
+| `geosite:category-ads-all` | 与 `ADS` 一致，默认包含 Business Allow 的所有域名和子域 |
+| `geosite:category-ai-!cn` | 与本仓库 `AI-INTL` 一致 |
+| `geosite:gfw`、`geosite:geolocation-!cn` | 两个独立的上游分组，按需启用。品牌中国区和直连例外应放在它们之前 |
+| `geosite:google@cn`、`geosite:apple@cn` | 在对应品牌范围内只选带 `cn` 属性的记录。需要本仓库中国区细则时使用 `GOOGLE-CN`、`APPLE-CN` |
+
+普通使用时将 `ADS` 设为拒绝并排在品牌和直连汇总之前。需要投放或相关登录服务时，先匹配 `BUSINESS-ALLOW` 并指定正常业务线路，再匹配 `ADS`。同一行的兼容名称和本仓库名称选一个即可。
+
+原生属性取自 V2Fly 及对应的上游分组。只恢复现有匹配范围内有来源的标签，保留 `@cn`、`@!cn`、`@ads`、`@telemetry` 的原始记录范围。部分子域会单独出现，便于按标签筛选。品牌的属性子集和本仓库维护的地区细则可能不同。
+
+[品牌与分类差异表](DIFFERENCES.md) · [完整报告](../.ruleset/geosite-audit.json) · [下载差异明细](../.ruleset/geosite-differences.tsv.gz) · [版本与校验值](../.ruleset/cache/loyalsoldier-geosite/lock.json)
 
 `CHINA` 和 `CHINA-NATIVE` 在 GeoSite 中只匹配域名。要同时匹配大陆 IPv4 和 IPv6 网段，请配合 `GeoIP.dat` 的 `CN` 分组。使用其他来源的配置时，请先核对分组名。
 

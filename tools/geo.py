@@ -1,8 +1,8 @@
 from __future__ import annotations
 import datetime as dt,gzip,hashlib,json,os,sys,urllib.request
-from pathlib import Path
 import maxminddb
-from build import ROOT,STATE,CACHE,write_if_changed
+from geo_wire import fields
+from build import ROOT,STATE,write_if_changed
 
 GEO=ROOT/'Geo'
 
@@ -12,33 +12,6 @@ def fetch(url,limit=100_000_000):
     with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=90) as resp:data=resp.read(limit+1)
     if len(data)>limit:raise ValueError('Geo download exceeds allowed size')
     return data
-
-def vint(n):
-    b=bytearray()
-    while n>127:b.append((n&127)|128);n>>=7
-    b.append(n);return bytes(b)
-def fld(n,value):return vint((n<<3)|2)+vint(len(value))+value
-
-def fields(data):
-    def read_varint(offset):
-        n=0;shift=0
-        while offset<len(data) and shift<70:
-            b=data[offset];offset+=1;n|=(b&127)<<shift
-            if b<128:return n,offset
-            shift+=7
-        raise ValueError('invalid protobuf varint')
-    offset=0
-    while offset<len(data):
-        key,offset=read_varint(offset);wire=key&7
-        if wire==2:
-            size,offset=read_varint(offset);end=offset+size
-            if end>len(data):raise ValueError('truncated protobuf field')
-            value=data[offset:end];offset=end
-        elif wire==0:value,offset=read_varint(offset)
-        elif wire in (1,5):
-            size=8 if wire==1 else 4;value=data[offset:offset+size];offset+=size
-        else:raise ValueError('unsupported protobuf wire type')
-        yield key>>3,wire,value
 
 def inspect_geoip(data):
     groups=0;networks=0;codes=set()
@@ -153,29 +126,13 @@ def main():
     elif prior.get('source') != 'DB-IP Lite ASN':
         # Normalize legacy metadata without redownloading an unchanged validated file.
         resources[name]=prior|{'source':'DB-IP Lite ASN','content_note':'Unmodified official ASN Lite MMDB.'}
-    # Construct repository-specific GeoSite categories and service rules directly from
-    # the same canonical sets used for every client. No stale upstream dat is relabelled.
-    entries=[];domain_count=0
-    for row in sorted(build['rules'],key=lambda r:r['name'].lower()):
-        path=ROOT/'sing-box'/(row['name']+'.json')
-        source=json.loads(path.read_text('utf-8'))['rules'][0]
-        code=row['name'].replace(' ','-').upper()
-        entry=fld(1,code.encode())
-        for typ,key in [(3,'domain'),(2,'domain_suffix'),(0,'domain_keyword'),(1,'domain_regex')]:
-            for value in source.get(key,[]):
-                domain=vint(8)+vint(typ)+fld(2,value.encode());entry+=fld(2,domain);domain_count+=1
-        entries.append(fld(1,entry))
-    data=b''.join(entries);write_if_changed(GEO/'GeoSite.dat',data)
-    resources['GeoSite.dat']={'source':'repository canonical rules','version':hashlib.sha256(data).hexdigest()[:16],
-                             'source_url':f"https://github.com/{build['repository']}",'license':'Component permissions in NOTICE.md and licenses/pcdn/; no global relicense',
-                             'sha256':hashlib.sha256(data).hexdigest(),'size':len(data),
-                             'validation':{'service_and_category_groups':len(entries),'domain_records':domain_count,'source_canonical':'same as all eight client directories'},
-                             'content_note':'GeoSite protobuf per v2fly/v2ray-core app/router/routercommon/common.proto; group labels uppercase with spaces changed to hyphens'}
+    from geosite import build_site
+    resources['GeoSite.dat'] = build_site(build)
     output={'repository':build['repository'],'resources':resources,'quality_scope':'Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.'}
     write_if_changed(manifest_path,(json.dumps(output,ensure_ascii=False,indent=2)+'\n').encode())
     from docs import geo_readme
     geo_readme()
-    print(json.dumps({'geo_resources':list(resources),'geo_total_bytes':sum(x['size'] for x in resources.values()),'geosite_groups':len(entries)}))
+    print(json.dumps({'geo_resources':list(resources),'geo_total_bytes':sum(x['size'] for x in resources.values()),'geosite_groups':resources['GeoSite.dat']['validation']['service_and_category_groups']}))
 
 if __name__=='__main__':
     try:main()

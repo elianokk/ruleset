@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-13T14:40:42.473945+00:00",
+  "built_at_utc": "2026-12-13T15:20:03.198348+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -6322,10 +6322,10 @@
       }
     },
     "Ads": {
-      "input_rules": 4490,
+      "input_rules": 4518,
       "input_types": {
         "DOMAIN": 3569,
-        "DOMAIN-SUFFIX": 916,
+        "DOMAIN-SUFFIX": 944,
         "DOMAIN-KEYWORD": 0,
         "DOMAIN-WILDCARD": 4,
         "DOMAIN-REGEX": 1
@@ -6529,11 +6529,41 @@
           "total": 2
         }
       },
-      "domain_rules": 4485,
+      "domain_rules": 4513,
       "empty_rulesets": [],
       "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
       "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
       "broad_match_examples": [],
+      "business_suffixes": [
+        "ad.toutiao.com",
+        "ad.weixin.qq.com",
+        "ads-api.tiktok.com",
+        "ads-sg.business-tiktok.com",
+        "ads-twitter.com",
+        "ads-va.business-tiktok.com",
+        "ads.google.com",
+        "ads.tiktok.com",
+        "adservice.google.com",
+        "aedns.weixin.qq.com",
+        "amazon-adsystem.com",
+        "an.facebook.com",
+        "analytics.tiktok.com",
+        "business-api.tiktok.com",
+        "dns.iqiyi.com",
+        "dns.weixin.qq.com.cn",
+        "e.kuaishou.com",
+        "e.qq.com",
+        "gdt.qq.com",
+        "googleads.g.doubleclick.net",
+        "googleadservices.com",
+        "googlesyndication.com",
+        "googletagmanager.com",
+        "graph.instagram.com",
+        "metacubex.one",
+        "sc-static.net",
+        "tliveapp.com",
+        "tr.facebook.com"
+      ],
       "business_exemptions": [
         {
           "kind": "DOMAIN",
@@ -6541,7 +6571,7 @@
           "protected_domains": [
             "ads-twitter.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN",
@@ -6549,7 +6579,7 @@
           "protected_domains": [
             "ads.tiktok.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN",
@@ -6557,7 +6587,7 @@
           "protected_domains": [
             "adservice.google.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN",
@@ -6565,7 +6595,7 @@
           "protected_domains": [
             "amazon-adsystem.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN",
@@ -6573,7 +6603,7 @@
           "protected_domains": [
             "analytics.tiktok.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN",
@@ -6581,7 +6611,7 @@
           "protected_domains": [
             "googleadservices.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN",
@@ -6589,7 +6619,7 @@
           "protected_domains": [
             "googlesyndication.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN",
@@ -6597,7 +6627,7 @@
           "protected_domains": [
             "googletagmanager.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6605,7 +6635,7 @@
           "protected_domains": [
             "ad.toutiao.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6613,7 +6643,7 @@
           "protected_domains": [
             "ad.weixin.qq.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6621,7 +6651,7 @@
           "protected_domains": [
             "ads-twitter.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6629,7 +6659,7 @@
           "protected_domains": [
             "adservice.google.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6637,7 +6667,7 @@
           "protected_domains": [
             "amazon-adsystem.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6645,7 +6675,7 @@
           "protected_domains": [
             "analytics.tiktok.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6653,7 +6683,7 @@
           "protected_domains": [
             "dns.iqiyi.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6661,7 +6691,7 @@
           "protected_domains": [
             "dns.weixin.qq.com.cn"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6669,7 +6699,7 @@
           "protected_domains": [
             "googleads.g.doubleclick.net"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6677,7 +6707,7 @@
           "protected_domains": [
             "e.kuaishou.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6685,7 +6715,7 @@
           "protected_domains": [
             "e.qq.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6693,7 +6723,7 @@
           "protected_domains": [
             "gdt.qq.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6701,7 +6731,7 @@
           "protected_domains": [
             "googleadservices.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6709,7 +6739,7 @@
           "protected_domains": [
             "googlesyndication.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6717,7 +6747,7 @@
           "protected_domains": [
             "googletagmanager.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-SUFFIX",
@@ -6725,7 +6755,7 @@
           "protected_domains": [
             "graph.instagram.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-KEYWORD",
@@ -6771,7 +6801,7 @@
             "tliveapp.com",
             "tr.facebook.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-KEYWORD",
@@ -6817,7 +6847,7 @@
             "tliveapp.com",
             "tr.facebook.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-KEYWORD",
@@ -6863,7 +6893,7 @@
             "tliveapp.com",
             "tr.facebook.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-KEYWORD",
@@ -6909,7 +6939,7 @@
             "tliveapp.com",
             "tr.facebook.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-KEYWORD",
@@ -6955,7 +6985,7 @@
             "tliveapp.com",
             "tr.facebook.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-KEYWORD",
@@ -7001,7 +7031,7 @@
             "tliveapp.com",
             "tr.facebook.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-KEYWORD",
@@ -7047,7 +7077,7 @@
             "tliveapp.com",
             "tr.facebook.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-KEYWORD",
@@ -7093,7 +7123,7 @@
             "tliveapp.com",
             "tr.facebook.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-KEYWORD",
@@ -7139,7 +7169,7 @@
             "tliveapp.com",
             "tr.facebook.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-KEYWORD",
@@ -7185,7 +7215,7 @@
             "tliveapp.com",
             "tr.facebook.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         },
         {
           "kind": "DOMAIN-KEYWORD",
@@ -7231,7 +7261,7 @@
             "tliveapp.com",
             "tr.facebook.com"
           ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
+          "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
         }
       ],
       "peter_lowe": {
@@ -7252,18 +7282,9 @@
           "t.co",
           "target.microsoft.com"
         ],
-        "already_covered": 148,
-        "protected": [
-          "ads-twitter.com",
-          "ads.tiktok.com",
-          "adservice.google.com",
-          "amazon-adsystem.com",
-          "analytics.tiktok.com",
-          "googleadservices.com",
-          "googlesyndication.com",
-          "googletagmanager.com"
-        ],
-        "covered": 3553,
+        "already_covered": 156,
+        "protected": [],
+        "covered": 3561,
         "net_new": 3405
       },
       "source_attribute": "@ads",
@@ -7278,39 +7299,39 @@
           "unrepresented": [],
           "primary": "Ads.yaml",
           "domain_only": "Ads.mrs",
-          "mrs_domain_rules": 4485,
+          "mrs_domain_rules": 4513,
           "additional_rules": 5,
-          "total": 4490
+          "total": 4518
         },
         "Stash": {
           "unrepresented": [],
           "primary": "Ads.yaml",
           "domain_only": "Ads.mrs",
-          "mrs_domain_rules": 4485,
+          "mrs_domain_rules": 4513,
           "additional_rules": 5,
-          "total": 4490
+          "total": 4518
         },
         "Surge": {
           "unrepresented": [
             "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
           ],
-          "total": 4489
+          "total": 4517
         },
         "Loon": {
           "unrepresented": [
             "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
           ],
-          "total": 4489
+          "total": 4517
         },
         "Quantumult-X": {
           "unrepresented": [
             "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
           ],
-          "total": 4489
+          "total": 4517
         },
         "Egern": {
           "unrepresented": [],
-          "total": 4490
+          "total": 4518
         },
         "Shadowrocket": {
           "unrepresented": [
@@ -7320,11 +7341,11 @@
             "DOMAIN-WILDCARD,*pangolin.snssdk.com",
             "DOMAIN-WILDCARD,*video-cn.snssdk.com"
           ],
-          "total": 4485
+          "total": 4513
         },
         "sing-box": {
           "unrepresented": [],
-          "total": 4490
+          "total": 4518
         }
       }
     },
@@ -7947,7 +7968,7 @@
   },
   "dns_policy": {
     "DNS Accelerate CN": {
-      "suffixes": 107730,
+      "suffixes": 107729,
       "files": [
         "DNS Accelerate CN.txt",
         "DNS Accelerate CN.json",
@@ -7955,10 +7976,10 @@
         "DNS Accelerate CN.srs"
       ],
       "sha256": {
-        "DNS Accelerate CN.txt": "83aa13265454b5354c0786cc3124874cad92184194011c8a3d8d575e300b8598",
-        "DNS Accelerate CN.json": "39031764b6ee2cb8a5633323ff5881a9f9f40401c4017d86459ad2ba25d34f9d",
-        "DNS Accelerate CN.mrs": "7a83fa4b9173ac00cf82a8e17e22ebf135be540532e7b20882fc8c363518ded3",
-        "DNS Accelerate CN.srs": "6c583a045405de887c309e327c44bd9404839b4d6ba51c5046ca0ae0fba5a4b7"
+        "DNS Accelerate CN.txt": "b23b2a36dd727491cb1f31fb10db9f54f6615960afa96e51384f646259cc8e44",
+        "DNS Accelerate CN.json": "837e79cd8b9fa31b1c6124aaaf109e91880572e58d4af8abdfe0255e0beb78bc",
+        "DNS Accelerate CN.mrs": "4e2b9fbb7cd59a14387edc3a8b9d2a2b75c0516e04728899cad14d6465d2a459",
+        "DNS Accelerate CN.srs": "133d1898cb150754a8ddb79edbcd16817b6c72fb79dc8d85a4ccdbddf7c2b738"
       }
     },
     "Apple DNS CN": {
@@ -8496,6 +8517,7 @@
     },
     "unclassified_fallback": "proxy (mixed collection; not ownership evidence)",
     "not_a_direct_override": true,
+    "default_reject": "Ads",
     "excluded_from_blocking": {
       "pcdn": [
         {
@@ -11435,706 +11457,6 @@
         {
           "kind": "DOMAIN-REGEX",
           "value": "trk-([0-9\\-]+)\\.douyucdn\\.cn",
-          "protected_domains": [
-            "activity.windows.com",
-            "ad.toutiao.com",
-            "ad.weixin.qq.com",
-            "ads-api.tiktok.com",
-            "ads-sg.business-tiktok.com",
-            "ads-twitter.com",
-            "ads-va.business-tiktok.com",
-            "ads.google.com",
-            "ads.tiktok.com",
-            "adservice.google.com",
-            "aedns.weixin.qq.com",
-            "amazon-adsystem.com",
-            "an.facebook.com",
-            "analytics.tiktok.com",
-            "business-api.tiktok.com",
-            "dns.alidns.com",
-            "dns.cfiec.net",
-            "dns.iqiyi.com",
-            "dns.pub",
-            "dns.weixin.qq.com.cn",
-            "doh-pure.onedns.net",
-            "doh.18bit.cn",
-            "doh.360.cn",
-            "doh.onedns.net",
-            "doh.pub",
-            "dot.pub",
-            "e.kuaishou.com",
-            "e.qq.com",
-            "gdt.qq.com",
-            "googleads.g.doubleclick.net",
-            "googleadservices.com",
-            "googlesyndication.com",
-            "googletagmanager.com",
-            "graph.instagram.com",
-            "metacubex.one",
-            "sc-static.net",
-            "sm2.doh.pub",
-            "tliveapp.com",
-            "tr.facebook.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        }
-      ],
-      "Ads": [
-        {
-          "kind": "DOMAIN",
-          "value": "ads-twitter.com",
-          "protected_domains": [
-            "ads-twitter.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN",
-          "value": "ads.tiktok.com",
-          "protected_domains": [
-            "ads.tiktok.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN",
-          "value": "adservice.google.com",
-          "protected_domains": [
-            "adservice.google.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN",
-          "value": "amazon-adsystem.com",
-          "protected_domains": [
-            "amazon-adsystem.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN",
-          "value": "analytics.tiktok.com",
-          "protected_domains": [
-            "analytics.tiktok.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN",
-          "value": "googleadservices.com",
-          "protected_domains": [
-            "googleadservices.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN",
-          "value": "googlesyndication.com",
-          "protected_domains": [
-            "googlesyndication.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN",
-          "value": "googletagmanager.com",
-          "protected_domains": [
-            "googletagmanager.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "ad.toutiao.com",
-          "protected_domains": [
-            "ad.toutiao.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "ad.weixin.qq.com",
-          "protected_domains": [
-            "ad.weixin.qq.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "ads-twitter.com",
-          "protected_domains": [
-            "ads-twitter.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "adservice.google.com",
-          "protected_domains": [
-            "adservice.google.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "amazon-adsystem.com",
-          "protected_domains": [
-            "amazon-adsystem.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "analytics.tiktok.com",
-          "protected_domains": [
-            "analytics.tiktok.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "dns.iqiyi.com",
-          "protected_domains": [
-            "dns.iqiyi.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "dns.weixin.qq.com.cn",
-          "protected_domains": [
-            "dns.weixin.qq.com.cn"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "doubleclick.net",
-          "protected_domains": [
-            "googleads.g.doubleclick.net"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "e.kuaishou.com",
-          "protected_domains": [
-            "e.kuaishou.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "e.qq.com",
-          "protected_domains": [
-            "e.qq.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "gdt.qq.com",
-          "protected_domains": [
-            "gdt.qq.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "googleadservices.com",
-          "protected_domains": [
-            "googleadservices.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "googlesyndication.com",
-          "protected_domains": [
-            "googlesyndication.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "googletagmanager.com",
-          "protected_domains": [
-            "googletagmanager.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-SUFFIX",
-          "value": "graph.instagram.com",
-          "protected_domains": [
-            "graph.instagram.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-KEYWORD",
-          "value": "-ad-sign.byteimg.com",
-          "protected_domains": [
-            "activity.windows.com",
-            "ad.toutiao.com",
-            "ad.weixin.qq.com",
-            "ads-api.tiktok.com",
-            "ads-sg.business-tiktok.com",
-            "ads-twitter.com",
-            "ads-va.business-tiktok.com",
-            "ads.google.com",
-            "ads.tiktok.com",
-            "adservice.google.com",
-            "aedns.weixin.qq.com",
-            "amazon-adsystem.com",
-            "an.facebook.com",
-            "analytics.tiktok.com",
-            "business-api.tiktok.com",
-            "dns.alidns.com",
-            "dns.cfiec.net",
-            "dns.iqiyi.com",
-            "dns.pub",
-            "dns.weixin.qq.com.cn",
-            "doh-pure.onedns.net",
-            "doh.18bit.cn",
-            "doh.360.cn",
-            "doh.onedns.net",
-            "doh.pub",
-            "dot.pub",
-            "e.kuaishou.com",
-            "e.qq.com",
-            "gdt.qq.com",
-            "googleads.g.doubleclick.net",
-            "googleadservices.com",
-            "googlesyndication.com",
-            "googletagmanager.com",
-            "graph.instagram.com",
-            "metacubex.one",
-            "sc-static.net",
-            "sm2.doh.pub",
-            "tliveapp.com",
-            "tr.facebook.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-KEYWORD",
-          "value": "-tos.pstatp.com",
-          "protected_domains": [
-            "activity.windows.com",
-            "ad.toutiao.com",
-            "ad.weixin.qq.com",
-            "ads-api.tiktok.com",
-            "ads-sg.business-tiktok.com",
-            "ads-twitter.com",
-            "ads-va.business-tiktok.com",
-            "ads.google.com",
-            "ads.tiktok.com",
-            "adservice.google.com",
-            "aedns.weixin.qq.com",
-            "amazon-adsystem.com",
-            "an.facebook.com",
-            "analytics.tiktok.com",
-            "business-api.tiktok.com",
-            "dns.alidns.com",
-            "dns.cfiec.net",
-            "dns.iqiyi.com",
-            "dns.pub",
-            "dns.weixin.qq.com.cn",
-            "doh-pure.onedns.net",
-            "doh.18bit.cn",
-            "doh.360.cn",
-            "doh.onedns.net",
-            "doh.pub",
-            "dot.pub",
-            "e.kuaishou.com",
-            "e.qq.com",
-            "gdt.qq.com",
-            "googleads.g.doubleclick.net",
-            "googleadservices.com",
-            "googlesyndication.com",
-            "googletagmanager.com",
-            "graph.instagram.com",
-            "metacubex.one",
-            "sc-static.net",
-            "sm2.doh.pub",
-            "tliveapp.com",
-            "tr.facebook.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-KEYWORD",
-          "value": "adform",
-          "protected_domains": [
-            "activity.windows.com",
-            "ad.toutiao.com",
-            "ad.weixin.qq.com",
-            "ads-api.tiktok.com",
-            "ads-sg.business-tiktok.com",
-            "ads-twitter.com",
-            "ads-va.business-tiktok.com",
-            "ads.google.com",
-            "ads.tiktok.com",
-            "adservice.google.com",
-            "aedns.weixin.qq.com",
-            "amazon-adsystem.com",
-            "an.facebook.com",
-            "analytics.tiktok.com",
-            "business-api.tiktok.com",
-            "dns.alidns.com",
-            "dns.cfiec.net",
-            "dns.iqiyi.com",
-            "dns.pub",
-            "dns.weixin.qq.com.cn",
-            "doh-pure.onedns.net",
-            "doh.18bit.cn",
-            "doh.360.cn",
-            "doh.onedns.net",
-            "doh.pub",
-            "dot.pub",
-            "e.kuaishou.com",
-            "e.qq.com",
-            "gdt.qq.com",
-            "googleads.g.doubleclick.net",
-            "googleadservices.com",
-            "googlesyndication.com",
-            "googletagmanager.com",
-            "graph.instagram.com",
-            "metacubex.one",
-            "sc-static.net",
-            "sm2.doh.pub",
-            "tliveapp.com",
-            "tr.facebook.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-KEYWORD",
-          "value": "asiad.byteactivity",
-          "protected_domains": [
-            "activity.windows.com",
-            "ad.toutiao.com",
-            "ad.weixin.qq.com",
-            "ads-api.tiktok.com",
-            "ads-sg.business-tiktok.com",
-            "ads-twitter.com",
-            "ads-va.business-tiktok.com",
-            "ads.google.com",
-            "ads.tiktok.com",
-            "adservice.google.com",
-            "aedns.weixin.qq.com",
-            "amazon-adsystem.com",
-            "an.facebook.com",
-            "analytics.tiktok.com",
-            "business-api.tiktok.com",
-            "dns.alidns.com",
-            "dns.cfiec.net",
-            "dns.iqiyi.com",
-            "dns.pub",
-            "dns.weixin.qq.com.cn",
-            "doh-pure.onedns.net",
-            "doh.18bit.cn",
-            "doh.360.cn",
-            "doh.onedns.net",
-            "doh.pub",
-            "dot.pub",
-            "e.kuaishou.com",
-            "e.qq.com",
-            "gdt.qq.com",
-            "googleads.g.doubleclick.net",
-            "googleadservices.com",
-            "googlesyndication.com",
-            "googletagmanager.com",
-            "graph.instagram.com",
-            "metacubex.one",
-            "sc-static.net",
-            "sm2.doh.pub",
-            "tliveapp.com",
-            "tr.facebook.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-KEYWORD",
-          "value": "dtscout",
-          "protected_domains": [
-            "activity.windows.com",
-            "ad.toutiao.com",
-            "ad.weixin.qq.com",
-            "ads-api.tiktok.com",
-            "ads-sg.business-tiktok.com",
-            "ads-twitter.com",
-            "ads-va.business-tiktok.com",
-            "ads.google.com",
-            "ads.tiktok.com",
-            "adservice.google.com",
-            "aedns.weixin.qq.com",
-            "amazon-adsystem.com",
-            "an.facebook.com",
-            "analytics.tiktok.com",
-            "business-api.tiktok.com",
-            "dns.alidns.com",
-            "dns.cfiec.net",
-            "dns.iqiyi.com",
-            "dns.pub",
-            "dns.weixin.qq.com.cn",
-            "doh-pure.onedns.net",
-            "doh.18bit.cn",
-            "doh.360.cn",
-            "doh.onedns.net",
-            "doh.pub",
-            "dot.pub",
-            "e.kuaishou.com",
-            "e.qq.com",
-            "gdt.qq.com",
-            "googleads.g.doubleclick.net",
-            "googleadservices.com",
-            "googlesyndication.com",
-            "googletagmanager.com",
-            "graph.instagram.com",
-            "metacubex.one",
-            "sc-static.net",
-            "sm2.doh.pub",
-            "tliveapp.com",
-            "tr.facebook.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-KEYWORD",
-          "value": "mathtag",
-          "protected_domains": [
-            "activity.windows.com",
-            "ad.toutiao.com",
-            "ad.weixin.qq.com",
-            "ads-api.tiktok.com",
-            "ads-sg.business-tiktok.com",
-            "ads-twitter.com",
-            "ads-va.business-tiktok.com",
-            "ads.google.com",
-            "ads.tiktok.com",
-            "adservice.google.com",
-            "aedns.weixin.qq.com",
-            "amazon-adsystem.com",
-            "an.facebook.com",
-            "analytics.tiktok.com",
-            "business-api.tiktok.com",
-            "dns.alidns.com",
-            "dns.cfiec.net",
-            "dns.iqiyi.com",
-            "dns.pub",
-            "dns.weixin.qq.com.cn",
-            "doh-pure.onedns.net",
-            "doh.18bit.cn",
-            "doh.360.cn",
-            "doh.onedns.net",
-            "doh.pub",
-            "dot.pub",
-            "e.kuaishou.com",
-            "e.qq.com",
-            "gdt.qq.com",
-            "googleads.g.doubleclick.net",
-            "googleadservices.com",
-            "googlesyndication.com",
-            "googletagmanager.com",
-            "graph.instagram.com",
-            "metacubex.one",
-            "sc-static.net",
-            "sm2.doh.pub",
-            "tliveapp.com",
-            "tr.facebook.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-KEYWORD",
-          "value": "pangolin-sdk-toutiao",
-          "protected_domains": [
-            "activity.windows.com",
-            "ad.toutiao.com",
-            "ad.weixin.qq.com",
-            "ads-api.tiktok.com",
-            "ads-sg.business-tiktok.com",
-            "ads-twitter.com",
-            "ads-va.business-tiktok.com",
-            "ads.google.com",
-            "ads.tiktok.com",
-            "adservice.google.com",
-            "aedns.weixin.qq.com",
-            "amazon-adsystem.com",
-            "an.facebook.com",
-            "analytics.tiktok.com",
-            "business-api.tiktok.com",
-            "dns.alidns.com",
-            "dns.cfiec.net",
-            "dns.iqiyi.com",
-            "dns.pub",
-            "dns.weixin.qq.com.cn",
-            "doh-pure.onedns.net",
-            "doh.18bit.cn",
-            "doh.360.cn",
-            "doh.onedns.net",
-            "doh.pub",
-            "dot.pub",
-            "e.kuaishou.com",
-            "e.qq.com",
-            "gdt.qq.com",
-            "googleads.g.doubleclick.net",
-            "googleadservices.com",
-            "googlesyndication.com",
-            "googletagmanager.com",
-            "graph.instagram.com",
-            "metacubex.one",
-            "sc-static.net",
-            "sm2.doh.pub",
-            "tliveapp.com",
-            "tr.facebook.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-KEYWORD",
-          "value": "pangolin.snssdk.com",
-          "protected_domains": [
-            "activity.windows.com",
-            "ad.toutiao.com",
-            "ad.weixin.qq.com",
-            "ads-api.tiktok.com",
-            "ads-sg.business-tiktok.com",
-            "ads-twitter.com",
-            "ads-va.business-tiktok.com",
-            "ads.google.com",
-            "ads.tiktok.com",
-            "adservice.google.com",
-            "aedns.weixin.qq.com",
-            "amazon-adsystem.com",
-            "an.facebook.com",
-            "analytics.tiktok.com",
-            "business-api.tiktok.com",
-            "dns.alidns.com",
-            "dns.cfiec.net",
-            "dns.iqiyi.com",
-            "dns.pub",
-            "dns.weixin.qq.com.cn",
-            "doh-pure.onedns.net",
-            "doh.18bit.cn",
-            "doh.360.cn",
-            "doh.onedns.net",
-            "doh.pub",
-            "dot.pub",
-            "e.kuaishou.com",
-            "e.qq.com",
-            "gdt.qq.com",
-            "googleads.g.doubleclick.net",
-            "googleadservices.com",
-            "googlesyndication.com",
-            "googletagmanager.com",
-            "graph.instagram.com",
-            "metacubex.one",
-            "sc-static.net",
-            "sm2.doh.pub",
-            "tliveapp.com",
-            "tr.facebook.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-KEYWORD",
-          "value": "pglstatp-toutiao",
-          "protected_domains": [
-            "activity.windows.com",
-            "ad.toutiao.com",
-            "ad.weixin.qq.com",
-            "ads-api.tiktok.com",
-            "ads-sg.business-tiktok.com",
-            "ads-twitter.com",
-            "ads-va.business-tiktok.com",
-            "ads.google.com",
-            "ads.tiktok.com",
-            "adservice.google.com",
-            "aedns.weixin.qq.com",
-            "amazon-adsystem.com",
-            "an.facebook.com",
-            "analytics.tiktok.com",
-            "business-api.tiktok.com",
-            "dns.alidns.com",
-            "dns.cfiec.net",
-            "dns.iqiyi.com",
-            "dns.pub",
-            "dns.weixin.qq.com.cn",
-            "doh-pure.onedns.net",
-            "doh.18bit.cn",
-            "doh.360.cn",
-            "doh.onedns.net",
-            "doh.pub",
-            "dot.pub",
-            "e.kuaishou.com",
-            "e.qq.com",
-            "gdt.qq.com",
-            "googleads.g.doubleclick.net",
-            "googleadservices.com",
-            "googlesyndication.com",
-            "googletagmanager.com",
-            "graph.instagram.com",
-            "metacubex.one",
-            "sc-static.net",
-            "sm2.doh.pub",
-            "tliveapp.com",
-            "tr.facebook.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-KEYWORD",
-          "value": "umeng",
-          "protected_domains": [
-            "activity.windows.com",
-            "ad.toutiao.com",
-            "ad.weixin.qq.com",
-            "ads-api.tiktok.com",
-            "ads-sg.business-tiktok.com",
-            "ads-twitter.com",
-            "ads-va.business-tiktok.com",
-            "ads.google.com",
-            "ads.tiktok.com",
-            "adservice.google.com",
-            "aedns.weixin.qq.com",
-            "amazon-adsystem.com",
-            "an.facebook.com",
-            "analytics.tiktok.com",
-            "business-api.tiktok.com",
-            "dns.alidns.com",
-            "dns.cfiec.net",
-            "dns.iqiyi.com",
-            "dns.pub",
-            "dns.weixin.qq.com.cn",
-            "doh-pure.onedns.net",
-            "doh.18bit.cn",
-            "doh.360.cn",
-            "doh.onedns.net",
-            "doh.pub",
-            "dot.pub",
-            "e.kuaishou.com",
-            "e.qq.com",
-            "gdt.qq.com",
-            "googleads.g.doubleclick.net",
-            "googleadservices.com",
-            "googlesyndication.com",
-            "googletagmanager.com",
-            "graph.instagram.com",
-            "metacubex.one",
-            "sc-static.net",
-            "sm2.doh.pub",
-            "tliveapp.com",
-            "tr.facebook.com"
-          ],
-          "reason": "business exception wins; broad matches cannot encode a hole"
-        },
-        {
-          "kind": "DOMAIN-KEYWORD",
-          "value": "video-cn.snssdk.com",
           "protected_domains": [
             "activity.windows.com",
             "ad.toutiao.com",
@@ -73832,12 +73154,12 @@
       ],
       "routing": "reject",
       "exact_count": 3569,
-      "suffix_count": 916,
-      "domain_count": 4485,
+      "suffix_count": 944,
+      "domain_count": 4513,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 4485,
+      "total": 4513,
       "client_artifacts": {
         "Mihomo": [
           "Ads.mrs",

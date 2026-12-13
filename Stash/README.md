@@ -119,13 +119,13 @@
 
 ## 🛡️ 拦截集合
 
-只拦广告时，订阅 **Ads** 即可。本仓库的拦截规则已排除 `user_rules.yaml` 中的域名及其子域。做广告投放或同时使用其他拦截列表时，可将 **Business Allow** 放在所有拦截规则之前，为这些域名指定正常业务线路。Privacy 包含 Trackers、Analytics、Telemetry 和 WinSpy，按需选择合集或细则。
+默认只需订阅 **Ads** 并设为拒绝。它包含 **Business Allow** 的全部域名和子域，可能影响部分登录、鉴权和应用内 DNS。广告投放或需要这些服务时，将 **Business Allow** 放在 **Ads** 前，按业务选择直连或代理。Privacy 包含 Trackers、Analytics、Telemetry 和 WinSpy，按需选择合集或细则。
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
 | Business Allow | 28 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Business%20Allow.mrs) | 2026/12/12 |
 | pcdn | 170 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pcdn.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pcdn.mrs) | 2026/12/13 |
-| Ads | 4,485 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.mrs) | 2026/12/13 |
+| Ads | 4,513 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.mrs) | 2026/12/13 |
 | Trackers | 1,358 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trackers.mrs) | 2026/12/13 |
 | Analytics | 55 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Analytics.mrs) | 2026/12/13 |
 | Telemetry | 243 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Telemetry.mrs) | 2026/12/13 |

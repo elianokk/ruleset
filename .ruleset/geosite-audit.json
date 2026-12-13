@@ -1,0 +1,1572 @@
+{
+  "source": {
+    "repository": "Loyalsoldier/v2ray-rules-dat",
+    "tag": "202612122204",
+    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612122204/geosite.dat",
+    "sha256": "eebe2743c40a65d3197f272c853bfd48cde5a4b86fb40f0d6c55ec3ad46b23cb"
+  },
+  "v2fly_commit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c",
+  "scope": "Coverage by exact/suffix. Keyword and regex compared literally. Review only, no auto-merge.",
+  "release_changes": {
+    "baseline": null,
+    "added": [],
+    "removed": []
+  },
+  "unmapped_upstream": [
+    "0X0",
+    "1337X",
+    "18COMIC",
+    "2GIS",
+    "2KGAMES",
+    "4PDA",
+    "54647",
+    "928PLUS",
+    "ACCUWEATHER",
+    "ACER",
+    "ADBLOCK",
+    "ADBLOCKPLUS",
+    "ADDTOANY",
+    "ADGUARD",
+    "ADJUST",
+    "ADOBE-ACTIVATION",
+    "AEROGARD",
+    "AIRWICK",
+    "ALIBABACLOUD",
+    "ALJAZEERA",
+    "ALPHABET",
+    "AMAZONTRUST",
+    "AMPLITUDE",
+    "ANANDTECH",
+    "ANEXIA",
+    "ANNAS-ARCHIVE",
+    "ANON-V",
+    "AP",
+    "APARAT",
+    "APPLE-DEV",
+    "APPLE-PKI",
+    "APPLE-TVPLUS",
+    "APPLE-UPDATE",
+    "APTOIDE",
+    "ARCHIVE",
+    "ARCHIVETODAY",
+    "ARPHIC",
+    "ASAHI",
+    "ASOBO",
+    "ATT",
+    "AVAXHOME",
+    "AVIASALES",
+    "AVMOO",
+    "AWEMPIRE",
+    "BANDWAGONHOST",
+    "BDSMHUB",
+    "BEATS",
+    "BEGET",
+    "BETBOOM",
+    "BETTEREXPLAINED",
+    "BILIBILI-CDN",
+    "BILIBILI-GAME",
+    "BILIBILI2",
+    "BITLY",
+    "BITRIX",
+    "BLENDER",
+    "BLOGSPOT",
+    "BLUEARCHIVE",
+    "BLURAMS",
+    "BMW",
+    "BOBOPORN",
+    "BOC",
+    "BOHEMIA",
+    "BONGACAMS",
+    "BORNEOSCHEMATICS",
+    "BOSLIFE",
+    "BOYLOVE",
+    "BRAZZERS",
+    "BRIDGESTONE",
+    "BRIGHTCOVE",
+    "BRILLIANT",
+    "BTDIG",
+    "BTTZYW",
+    "BUYMEACOFFEE",
+    "BYTEDANCE-AI-!CN",
+    "CALGONCARBON",
+    "CAMWHORES",
+    "CANVA",
+    "CARROTQUEST",
+    "CASIMAGES",
+    "CATEGORY-ACG",
+    "CATEGORY-ADS",
+    "CATEGORY-ADS-AND-TELEMETRY",
+    "CATEGORY-ADS-IR",
+    "CATEGORY-AI-CHAT-!CN",
+    "CATEGORY-AI-CN",
+    "CATEGORY-AI-RU",
+    "CATEGORY-ANDROID-APP-DOWNLOAD",
+    "CATEGORY-ANTICENSORSHIP",
+    "CATEGORY-ANTIVIRUS",
+    "CATEGORY-AUTOMOBILE-CN",
+    "CATEGORY-BANK-CN",
+    "CATEGORY-BANK-IR",
+    "CATEGORY-BANK-JP",
+    "CATEGORY-BANK-MM",
+    "CATEGORY-BANK-RU",
+    "CATEGORY-BETTING-RU",
+    "CATEGORY-BLOG-CN",
+    "CATEGORY-BOURSE-IR",
+    "CATEGORY-BROWSER-!CN",
+    "CATEGORY-CAS",
+    "CATEGORY-CDN-!CN",
+    "CATEGORY-CDN-CN",
+    "CATEGORY-CN-EXPAT",
+    "CATEGORY-COLLABORATE-CN",
+    "CATEGORY-COMMUNICATION",
+    "CATEGORY-COMPANIES",
+    "CATEGORY-CONSENT-MANAGEMENT",
+    "CATEGORY-CONTAINER",
+    "CATEGORY-CRYPTOCURRENCY",
+    "CATEGORY-DDNS",
+    "CATEGORY-DEV",
+    "CATEGORY-DEV-CN",
+    "CATEGORY-DOCUMENTS-CN",
+    "CATEGORY-DOH",
+    "CATEGORY-ECOMMERCE",
+    "CATEGORY-ECOMMERCE-RU",
+    "CATEGORY-EDUCATION-CN",
+    "CATEGORY-EDUCATION-IR",
+    "CATEGORY-EDUCATION-RU",
+    "CATEGORY-ELECTRONIC-CN",
+    "CATEGORY-EMBY",
+    "CATEGORY-ENHANCE-GAMING",
+    "CATEGORY-ENTERPRISE-QUERY-PLATFORM-CN",
+    "CATEGORY-ENTERTAINMENT",
+    "CATEGORY-ENTERTAINMENT-CN",
+    "CATEGORY-ENTERTAINMENT-RU",
+    "CATEGORY-FINANCE",
+    "CATEGORY-FLIGHT-SIMULATOR",
+    "CATEGORY-FOOD-CN",
+    "CATEGORY-FORUMS",
+    "CATEGORY-FORUMS-IR",
+    "CATEGORY-FORUMS-RU",
+    "CATEGORY-GAME-ACCELERATOR-CN",
+    "CATEGORY-GAME-PLATFORMS-DOWNLOAD",
+    "CATEGORY-GAMES",
+    "CATEGORY-GAMES-!CN",
+    "CATEGORY-GAMES-CN",
+    "CATEGORY-GOV-IR",
+    "CATEGORY-GOV-RU",
+    "CATEGORY-HOSPITAL-CN",
+    "CATEGORY-HTTPDNS-CN",
+    "CATEGORY-INSURANCE-IR",
+    "CATEGORY-IP-GEO-DETECT",
+    "CATEGORY-IPFS",
+    "CATEGORY-IR",
+    "CATEGORY-LOGISTICS-CN",
+    "CATEGORY-MEDIA",
+    "CATEGORY-MEDIA-CN",
+    "CATEGORY-MEDIA-IR",
+    "CATEGORY-MEDIA-RU",
+    "CATEGORY-MEDIA-RU-BLOCKED",
+    "CATEGORY-MEDICINE-RU",
+    "CATEGORY-MOBILE-REPAIR",
+    "CATEGORY-MOOC-CN",
+    "CATEGORY-NETDISK-!CN",
+    "CATEGORY-NETDISK-CN",
+    "CATEGORY-NETWORK-SECURITY-CN",
+    "CATEGORY-NEWS-IR",
+    "CATEGORY-NOVEL",
+    "CATEGORY-NTP",
+    "CATEGORY-NTP-CN",
+    "CATEGORY-NTP-JP",
+    "CATEGORY-NUMBER-VERIFICATION-CN",
+    "CATEGORY-OLYMPIAD-IN-INFORMATICS",
+    "CATEGORY-ORGS",
+    "CATEGORY-OUTSOURCE-CN",
+    "CATEGORY-PASSWORD-MANAGEMENT",
+    "CATEGORY-PAYMENT-IR",
+    "CATEGORY-PORN",
+    "CATEGORY-PROXY-TUNNELS",
+    "CATEGORY-PT",
+    "CATEGORY-PUBLIC-TRACKER",
+    "CATEGORY-REMOTE-CONTROL",
+    "CATEGORY-RETAIL-RU",
+    "CATEGORY-RU",
+    "CATEGORY-SCHOLAR-!CN",
+    "CATEGORY-SCHOLAR-CN",
+    "CATEGORY-SCHOLAR-HK",
+    "CATEGORY-SCHOLAR-IR",
+    "CATEGORY-SCHOLAR-UK",
+    "CATEGORY-SECURITIES-CN",
+    "CATEGORY-SHOPPING-IR",
+    "CATEGORY-SOCIAL-MEDIA-!CN",
+    "CATEGORY-SOCIAL-MEDIA-CN",
+    "CATEGORY-SOCIAL-MEDIA-IR",
+    "CATEGORY-SPEEDTEST",
+    "CATEGORY-STUN",
+    "CATEGORY-TECH-IR",
+    "CATEGORY-TECH-MEDIA",
+    "CATEGORY-TECH-MEDIA-RU",
+    "CATEGORY-TELEMETRY",
+    "CATEGORY-TM",
+    "CATEGORY-TRAVEL-IR",
+    "CATEGORY-TRAVEL-RU",
+    "CATEGORY-URLSHORTNER",
+    "CATEGORY-VOIP",
+    "CATEGORY-VPNSERVICES",
+    "CATEGORY-WEB-ARCHIVE",
+    "CATEGORY-WIKI-CN",
+    "CAVPORN",
+    "CCB",
+    "CDEK",
+    "CDPROJEKT",
+    "CERN",
+    "CHATANGO",
+    "CHATWHORES",
+    "CHEGG",
+    "CHINA-LIST",
+    "CHINAPOST",
+    "CHINAPOWER",
+    "CITIC",
+    "CITIZENLAB",
+    "CLEARASIL",
+    "CLEARBIT",
+    "CLIPS4SALE",
+    "CLOUDCONE",
+    "CLOUDCONVERT",
+    "CLOUDINARY",
+    "CMB",
+    "CNET",
+    "CODE",
+    "CODECADEMY",
+    "CODEFORCES",
+    "COLLABORA",
+    "COMFY-UI-LAUNCHER",
+    "COMSSONE",
+    "CONNECTIVITY-CHECK",
+    "CONTENTFUL",
+    "COOMER",
+    "COREL",
+    "COURSERA",
+    "CTEXCEL",
+    "CUINC",
+    "CUTTLY",
+    "CYLINK",
+    "DECRYPTIPASTORE",
+    "DEMONOID",
+    "DETTOL",
+    "DIGITALPLAYGROUND",
+    "DISCOVERYPLUS",
+    "DISNEY",
+    "DISQUS",
+    "DIVAR",
+    "DLERCLOUD",
+    "DMIT",
+    "DRIBBBLE",
+    "DSN-HOST",
+    "DUCKDUCKGO",
+    "DUOLINGO",
+    "DUREX",
+    "DUYAOSS",
+    "DW",
+    "DYNA",
+    "EASYLIST",
+    "ECONOMIST",
+    "EDX",
+    "EGGHEAD",
+    "EHENTAI",
+    "EMBL",
+    "ENFA",
+    "ENTERMEDIADB",
+    "ENVYBOX",
+    "EPICGAMES",
+    "EROLABS",
+    "ESCAPEFROMTARKOV",
+    "ESRI",
+    "EVERNOTE",
+    "FAMILYMART",
+    "FANDOM",
+    "FANS66",
+    "FANSTA",
+    "FARONICS",
+    "FASTSTONE",
+    "FEEDLY",
+    "FFLOGS",
+    "FIGMA",
+    "FILIMO",
+    "FINISH",
+    "FLIBUSTA",
+    "FLICKR",
+    "FLYIO",
+    "FONBET",
+    "FONTEXPLORER",
+    "FONTS",
+    "FONTSHOP",
+    "FONTSINUSE",
+    "FREECODECAMP",
+    "FT",
+    "FZDM",
+    "GATEIO",
+    "GENOTEK-RU",
+    "GEOLOCATION-CN",
+    "GETTYIMAGES",
+    "GFYCAT",
+    "GIFFGAFF",
+    "GIGABYTE",
+    "GISMETEO",
+    "GLYPHS",
+    "GMO-INTERNET",
+    "GOFUNDME",
+    "GOOGLE-DEEPMIND",
+    "GOOGLE-GEMINI",
+    "GOOGLE-REGISTRY",
+    "GOOGLE-REGISTRY-TLD",
+    "GOOGLEFCM",
+    "GRAVATAR",
+    "GREATFIRE",
+    "GROUP-IB",
+    "HAITANG",
+    "HAMIVIDEO",
+    "HAVEIBEENPWNED",
+    "HBO",
+    "HCAPTCHA",
+    "HDREZKA",
+    "HEADHUNTER",
+    "HENTAICHEN",
+    "HENTAIVN",
+    "HEROKU",
+    "HEYZO",
+    "HINET",
+    "HITUN",
+    "HKBN",
+    "HKEDCITY",
+    "HKT",
+    "HOOLIGAPPS",
+    "HPE",
+    "HUANGHUAGANG",
+    "HUAWEI-DEV",
+    "HUAWEICLOUD",
+    "HUBBLEPHONE",
+    "HUGGINGFACE",
+    "HUMBLEBUNDLE",
+    "HUOBI",
+    "HURRICANEELECTRIC",
+    "ICLOUDPRIVATERELAY",
+    "IDECO-RU",
+    "IDG",
+    "IINA",
+    "ILLGAMES",
+    "ILLUSION",
+    "ILLUSION-NONOFFICIAL",
+    "IMAGEBAM",
+    "IMAGECURL",
+    "IMAGESHACK",
+    "IMAGETWIST",
+    "IMGBB",
+    "IMGUR",
+    "INFRAPEDIA",
+    "INOREADER",
+    "INSHOT",
+    "INSIDER",
+    "INTUIT",
+    "ISGD",
+    "ITCHIO",
+    "IXBT",
+    "IXSYSTEMS",
+    "JABLE",
+    "JAPONX",
+    "JAVBUS",
+    "JAVCC",
+    "JAVDB",
+    "JAVWIDE",
+    "JIYUKOBO",
+    "JKF",
+    "JOHREN",
+    "JUSTAV",
+    "JUSTMYSOCKS",
+    "JWPLAYER",
+    "KAGGLE",
+    "KAKAO",
+    "KEMONO",
+    "KHANACADEMY",
+    "KINDLE4RSS",
+    "KINOPUB",
+    "KODI",
+    "KODIK",
+    "KONACHAN",
+    "KONTUR",
+    "KUBAKUBA",
+    "KUROGAMES",
+    "KYODONEWS",
+    "LANTERN",
+    "LARACASTS",
+    "LARK",
+    "LARK-GLOBAL",
+    "LAVTEAM",
+    "LETHALHARDCORE",
+    "LETSENCRYPT",
+    "LIBERAPAY",
+    "LIBGEN",
+    "LIFEWIRE",
+    "LIGASTAVOK",
+    "LINGUEE",
+    "LINOTYPE",
+    "LINUXDO",
+    "LISIKU",
+    "LOCALIZEJS",
+    "LOGITECH",
+    "LOUISVUITTON",
+    "LTN",
+    "LUMION",
+    "LYSOL",
+    "MADSHI",
+    "MAGNIT",
+    "MAILRU",
+    "MAILRU-GROUP",
+    "MAINICHI",
+    "MAPBOX",
+    "MASTERCLASS",
+    "MCDONALDS",
+    "MEADJOHNSON",
+    "MEDUZA",
+    "MEGAFON",
+    "MESSENGER",
+    "METART",
+    "MICROSOFT-DEV",
+    "MIHOYO-CN",
+    "MIKROTIK",
+    "MINDBOX",
+    "MINDGEEK",
+    "MINDGEEK-PORN",
+    "MINI",
+    "MIRAHEZE",
+    "MISSAV",
+    "MONOTYPE",
+    "MORISAWA",
+    "MORTEIN",
+    "MOSMETRO",
+    "MOTOROLA",
+    "MOVEFREE",
+    "MOXING",
+    "MSI",
+    "MSN",
+    "MTS-RU",
+    "MUCINEX",
+    "MUSIXMATCH",
+    "MVIDEO",
+    "MXROUTE",
+    "MYDIRTYHOBBY",
+    "MYFONTS",
+    "MYOFFICE-RU",
+    "MYTVSUPER",
+    "MZED",
+    "N26",
+    "N3RO",
+    "NAVER",
+    "NETCRAZE",
+    "NETCUP",
+    "NETFLAV",
+    "NETLIFY",
+    "NEURALINK",
+    "NEWEGG",
+    "NEWGROUNDS",
+    "NEXITALLY",
+    "NEXUSMODS",
+    "NGROK",
+    "NIC-RU",
+    "NOIP",
+    "NORDVPN",
+    "NUDEVISTA",
+    "NUROFEN",
+    "NUTAKU",
+    "NYAA",
+    "NYTIMES",
+    "OGURY",
+    "OKAAPPS",
+    "OP",
+    "OPENCOLLECTIVE",
+    "OPENSOURCEINSIGHTS",
+    "OPENWEATHER",
+    "OPENX",
+    "OREILLY",
+    "ORGANICMAPS",
+    "OSKELLY",
+    "OTPBANK",
+    "OVERCLOCKERS-RU",
+    "PANASONIC",
+    "PAOFUYUN",
+    "PASTEBIN",
+    "PAWCHIVE",
+    "PCCW",
+    "PEARSON",
+    "PICACG",
+    "PICSEE",
+    "PINGGY",
+    "PINGPE",
+    "PINGSX",
+    "PIRATEBAY",
+    "PIXHOST",
+    "PLAYBOY",
+    "PLAYCOVER",
+    "PLEX",
+    "PLUTOTV",
+    "POCKETCASTS",
+    "POLOCLOUD",
+    "PORNHUB",
+    "PORNPROS",
+    "POSITIVE-TECHNOLOGIES",
+    "POSTIMAGES",
+    "PRIMEVIDEO",
+    "PRIVATE",
+    "PROGRESS",
+    "PROJECTMOON",
+    "PROJECTPOI",
+    "PROJECTSEKAI",
+    "PSTORAGE",
+    "PUBMATIC",
+    "PUGPIG",
+    "PURIKONEJP",
+    "QCLOUD",
+    "QUANTIL",
+    "QUIP",
+    "QWANT",
+    "RAIFFEISENBANK",
+    "RARBG",
+    "RAZER",
+    "RB",
+    "REABBLE",
+    "REALITYKINGS",
+    "REALTYPE",
+    "REBRANDLY",
+    "REDTUBE",
+    "REGRU",
+    "REMNAWAVE",
+    "REURL",
+    "RFERL",
+    "RIOT",
+    "ROCKSTAR",
+    "ROSTELECOM",
+    "RSSHUB",
+    "RSSHUB-3RD",
+    "RUMBLE",
+    "SB",
+    "SBER",
+    "SBERBANK",
+    "SCALEFLEX",
+    "SCENESOURCE",
+    "SCP",
+    "SEGMENT",
+    "SEHUATANG",
+    "SELECTEL",
+    "SERVICEPIPE",
+    "SETAPP",
+    "SHADOWSOCKSCOM",
+    "SHARETHIS",
+    "SHIREYISHUNJIAN",
+    "SHORTURL",
+    "SITEPOINT",
+    "SKILLSHARE",
+    "SKYENG",
+    "SKYPERFECT",
+    "SLIDESHARE",
+    "SMARTONE",
+    "SMENA",
+    "SMTIAOJIAOSHI",
+    "SNAP",
+    "SNAPP",
+    "SOFTBANK",
+    "SOFTETHER",
+    "SOKOLOV",
+    "SPACEMAIL",
+    "SPACESHIP",
+    "SPANKBANG",
+    "SPICEWORKS",
+    "SQUAREUP",
+    "SQUIRRELVPN",
+    "SSRCLOUD",
+    "ST",
+    "STACKEXCHANGE",
+    "STARBUCKS",
+    "STARTPAGE",
+    "STEAMINVENTORYHELPER",
+    "STEEMIT",
+    "STREAMABLE",
+    "STREPSILS",
+    "SUPERSONIC",
+    "SURFLITE",
+    "SVP",
+    "SWAG",
+    "T2-RU",
+    "TABOOLA",
+    "TAILSCALE",
+    "TAKE-TWO",
+    "TBANK-RU",
+    "TECHPOWERUP",
+    "TECHTIMES",
+    "TED",
+    "TENCENT-DEV",
+    "TENCENT-TME",
+    "TEST",
+    "TEX",
+    "THEBORINGCOMPANY",
+    "THEGUARDIAN",
+    "THEINITIUM",
+    "THEPORNDUDE",
+    "THESCOREGROUP",
+    "THETIMES",
+    "TIDELIFT",
+    "TIMEWEB",
+    "TINYURL",
+    "TLD-!CN",
+    "TLD-CN",
+    "TLD-OPENNIC",
+    "TLD-RU",
+    "TOKYO-TOSHOKAN",
+    "TONEC",
+    "TOR",
+    "TORPROJECT",
+    "TRACKERNETWORK",
+    "TRANSLATEWIKI",
+    "TRANSTELECOM",
+    "TRUSTWALLET",
+    "TRUYEN-HENTAI",
+    "TSQUARE",
+    "TUBE8",
+    "TUTANOTA",
+    "TWILIO",
+    "TWITTER",
+    "TYPENETWORK",
+    "TYPOGRAPHY",
+    "UBER",
+    "UBIQUITI",
+    "UCOZ",
+    "UDACITY",
+    "UDEMY",
+    "UDN",
+    "UNEXT",
+    "UNITYCHINA",
+    "UU-CHAT",
+    "V2RAY",
+    "VANISH",
+    "VATSIM",
+    "VEET",
+    "VERCEL",
+    "VERISIGN",
+    "VERIZON",
+    "VILAVPN",
+    "VIU",
+    "VIXENGROUP",
+    "VOANEWS",
+    "VOKINO",
+    "VOLVO",
+    "VPNGATE",
+    "W3SCHOOLS",
+    "WBGAMES",
+    "WEBTYPE",
+    "WESTERNDIGITAL",
+    "WHOLEFOODSMARKET",
+    "WHOOSH",
+    "WIKIDOT",
+    "WIKIHOW",
+    "WIKIMEDIA",
+    "WIN-EXTRA",
+    "WIN-SPY",
+    "WIN-UPDATE",
+    "WINDY",
+    "WINLINE",
+    "WISTIA",
+    "WOOLITE",
+    "WSJ",
+    "X",
+    "X5",
+    "XDTY",
+    "XHAMSTER",
+    "XIAOMI-AI",
+    "XIAOMI-IOT",
+    "XINGKONGWUXIANMEDIA",
+    "XINGRZ",
+    "XNXX",
+    "XTOM",
+    "XVIDEOS",
+    "YANDEX",
+    "YOMIURI",
+    "YOSTAR",
+    "YOUJIZZ",
+    "YOUPORN",
+    "YUNLAOPO",
+    "Z3X-TEAM",
+    "ZENDESK",
+    "ZEPLIN",
+    "ZHIMEISHE",
+    "ZOTERO",
+    "ZSCALER"
+  ],
+  "brands_checked": 39,
+  "comparisons": {
+    "CHINA": {
+      "upstream": "CN",
+      "local_records": 48144,
+      "upstream_records": 108653,
+      "upstream_only": 95333,
+      "upstream_decisions": {
+        "already_in_ads": 104,
+        "review_only": 94641,
+        "review_region_conflict": 588
+      },
+      "local_only": 19231,
+      "local_decisions": {
+        "retain_local": 19231
+      }
+    },
+    "ADS": {
+      "upstream": "CATEGORY-ADS-ALL",
+      "local_records": 4518,
+      "upstream_records": 212797,
+      "upstream_only": 212330,
+      "upstream_decisions": {
+        "review_direct_conflict": 882,
+        "review_only": 211448
+      },
+      "local_only": 679,
+      "local_decisions": {
+        "retain_local": 679
+      }
+    },
+    "AI-INTL": {
+      "upstream": "CATEGORY-AI-!CN",
+      "local_records": 330,
+      "upstream_records": 238,
+      "upstream_only": 11,
+      "upstream_decisions": {
+        "already_in_ads": 6,
+        "review_only": 5
+      },
+      "local_only": 103,
+      "local_decisions": {
+        "retain_local": 103
+      }
+    },
+    "GOOGLE": {
+      "upstream": "GOOGLE",
+      "local_records": 804,
+      "upstream_records": 1087,
+      "upstream_only": 73,
+      "upstream_decisions": {
+        "already_in_ads": 70,
+        "review_only": 3
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "APPLE": {
+      "upstream": "APPLE",
+      "local_records": 1428,
+      "upstream_records": 1671,
+      "upstream_only": 1,
+      "upstream_decisions": {
+        "already_in_ads": 1
+      },
+      "local_only": 3,
+      "local_decisions": {
+        "retain_local": 3
+      }
+    },
+    "AMAZON": {
+      "upstream": "AMAZON",
+      "local_records": 242,
+      "upstream_records": 250,
+      "upstream_only": 5,
+      "upstream_decisions": {
+        "already_in_ads": 2,
+        "review_only": 3
+      },
+      "local_only": 9,
+      "local_decisions": {
+        "retain_local": 9
+      }
+    },
+    "MICROSOFT": {
+      "upstream": "MICROSOFT",
+      "local_records": 642,
+      "upstream_records": 761,
+      "upstream_only": 8,
+      "upstream_decisions": {
+        "already_in_ads": 5,
+        "review_only": 3
+      },
+      "local_only": 9,
+      "local_decisions": {
+        "retain_local": 9
+      }
+    },
+    "META": {
+      "upstream": "META",
+      "local_records": 554,
+      "upstream_records": 557,
+      "upstream_only": 1,
+      "upstream_decisions": {
+        "already_in_ads": 1
+      },
+      "local_only": 3,
+      "local_decisions": {
+        "retain_local": 3
+      }
+    },
+    "SONY": {
+      "upstream": "SONY",
+      "local_records": 120,
+      "upstream_records": 120,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "ADOBE": {
+      "upstream": "ADOBE",
+      "local_records": 122,
+      "upstream_records": 260,
+      "upstream_only": 6,
+      "upstream_decisions": {
+        "already_in_ads": 2,
+        "review_only": 4
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "MOZILLA": {
+      "upstream": "MOZILLA",
+      "local_records": 67,
+      "upstream_records": 72,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "ATLASSIAN": {
+      "upstream": "ATLASSIAN",
+      "local_records": 10,
+      "upstream_records": 11,
+      "upstream_only": 1,
+      "upstream_decisions": {
+        "review_only": 1
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "CISCO": {
+      "upstream": "CISCO",
+      "local_records": 121,
+      "upstream_records": 121,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "ORACLE": {
+      "upstream": "ORACLE",
+      "local_records": 17,
+      "upstream_records": 19,
+      "upstream_only": 2,
+      "upstream_decisions": {
+        "already_in_ads": 2
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "IBM": {
+      "upstream": "IBM",
+      "local_records": 20,
+      "upstream_records": 20,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "BROADCOM": {
+      "upstream": "BROADCOM",
+      "local_records": 105,
+      "upstream_records": 105,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "SAMSUNG": {
+      "upstream": "SAMSUNG",
+      "local_records": 25,
+      "upstream_records": 27,
+      "upstream_only": 2,
+      "upstream_decisions": {
+        "already_in_ads": 2
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "INTEL": {
+      "upstream": "INTEL",
+      "local_records": 287,
+      "upstream_records": 287,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "NVIDIA": {
+      "upstream": "NVIDIA",
+      "local_records": 62,
+      "upstream_records": 66,
+      "upstream_only": 3,
+      "upstream_decisions": {
+        "review_only": 3
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "AMD": {
+      "upstream": "AMD",
+      "local_records": 5,
+      "upstream_records": 6,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "DELL": {
+      "upstream": "DELL",
+      "local_records": 209,
+      "upstream_records": 210,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "HP": {
+      "upstream": "HP",
+      "local_records": 158,
+      "upstream_records": 158,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "TESLA": {
+      "upstream": "TESLA",
+      "local_records": 11,
+      "upstream_records": 11,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "CANON": {
+      "upstream": "CANON",
+      "local_records": 71,
+      "upstream_records": 71,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "ASUS": {
+      "upstream": "ASUS",
+      "local_records": 4,
+      "upstream_records": 4,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "LG": {
+      "upstream": "LG",
+      "local_records": 10,
+      "upstream_records": 10,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "QUALCOMM": {
+      "upstream": "QUALCOMM",
+      "local_records": 49,
+      "upstream_records": 49,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "SYNOLOGY": {
+      "upstream": "SYNOLOGY",
+      "local_records": 20,
+      "upstream_records": 20,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "QNAP": {
+      "upstream": "QNAP",
+      "local_records": 8,
+      "upstream_records": 8,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "CLOUDFLARE": {
+      "upstream": "CLOUDFLARE",
+      "local_records": 70,
+      "upstream_records": 76,
+      "upstream_only": 6,
+      "upstream_decisions": {
+        "review_only": 6
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "ZOOM": {
+      "upstream": "ZOOM",
+      "local_records": 3,
+      "upstream_records": 3,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "NOTION": {
+      "upstream": "NOTION",
+      "local_records": 7,
+      "upstream_records": 7,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "ZOHO": {
+      "upstream": "ZOHO",
+      "local_records": 13,
+      "upstream_records": 13,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "SALESFORCE": {
+      "upstream": "SALESFORCE",
+      "local_records": 41,
+      "upstream_records": 41,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "AUTODESK": {
+      "upstream": "AUTODESK",
+      "local_records": 558,
+      "upstream_records": 558,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "DIGITALOCEAN": {
+      "upstream": "DIGITALOCEAN",
+      "local_records": 6,
+      "upstream_records": 6,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "VULTR": {
+      "upstream": "VULTR",
+      "local_records": 1,
+      "upstream_records": 1,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "HETZNER": {
+      "upstream": "HETZNER",
+      "local_records": 14,
+      "upstream_records": 15,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "AKAMAI": {
+      "upstream": "AKAMAI",
+      "local_records": 80,
+      "upstream_records": 81,
+      "upstream_only": 1,
+      "upstream_decisions": {
+        "review_only": 1
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "FASTLY": {
+      "upstream": "FASTLY",
+      "local_records": 9,
+      "upstream_records": 9,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "YAHOO": {
+      "upstream": "YAHOO",
+      "local_records": 170,
+      "upstream_records": 178,
+      "upstream_only": 5,
+      "upstream_decisions": {
+        "review_only": 5
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "SPACEX": {
+      "upstream": "SPACEX",
+      "local_records": 2,
+      "upstream_records": 2,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    }
+  },
+  "attributes": {
+    "36KR": {
+      "ads": 1
+    },
+    "ACFUN": {
+      "ads": 1,
+      "telemetry": 1
+    },
+    "ADOBE": {
+      "ads": 1,
+      "cn": 1
+    },
+    "ADS": {
+      "!cn": 3,
+      "ads": 744,
+      "telemetry": 198
+    },
+    "AI-INTL": {
+      "!cn": 7
+    },
+    "AKAMAI": {
+      "cn": 11
+    },
+    "ALIBABA": {
+      "ads": 84,
+      "cn": 4,
+      "telemetry": 44
+    },
+    "ALIYUN": {
+      "ads": 8,
+      "telemetry": 1
+    },
+    "AMAP": {
+      "ads": 5,
+      "telemetry": 4
+    },
+    "AMAZON": {
+      "cn": 55
+    },
+    "AMD": {
+      "cn": 1
+    },
+    "AMP": {
+      "cn": 1
+    },
+    "ANTIVIRUS": {
+      "cn": 97
+    },
+    "APPLE": {
+      "ads": 4,
+      "cn": 302
+    },
+    "APPLE-DEVELOPER": {
+      "cn": 10
+    },
+    "APPLE-MUSIC": {
+      "cn": 7
+    },
+    "APPLE-PODCASTS": {
+      "cn": 2
+    },
+    "ASUS": {
+      "cn": 1
+    },
+    "AVITO": {
+      "ads": 1,
+      "telemetry": 1
+    },
+    "AWS-CN": {
+      "cn": 26
+    },
+    "AZURE": {
+      "telemetry": 3
+    },
+    "BAIDU": {
+      "ads": 50,
+      "telemetry": 2
+    },
+    "BING": {
+      "cn": 6
+    },
+    "BROADCOM": {
+      "cn": 1
+    },
+    "BYTEDANCE": {
+      "ads": 26,
+      "telemetry": 10
+    },
+    "CAINIAO": {
+      "ads": 1,
+      "telemetry": 1
+    },
+    "CANON": {
+      "cn": 2
+    },
+    "CATEGORY-ADS-ALL": {
+      "!cn": 3,
+      "ads": 744,
+      "telemetry": 198
+    },
+    "CATEGORY-AI-!CN": {
+      "!cn": 7
+    },
+    "CCTV": {
+      "ads": 1
+    },
+    "CERTIFICATES": {
+      "cn": 7
+    },
+    "CHINA": {
+      "ads": 380,
+      "cn": 76,
+      "telemetry": 104
+    },
+    "CHINA-NATIVE": {
+      "ads": 374,
+      "cn": 27,
+      "telemetry": 103
+    },
+    "CISCO": {
+      "cn": 4
+    },
+    "CLOUDFLARE": {
+      "cn": 18
+    },
+    "CLOUDFLARE-CN": {
+      "cn": 18
+    },
+    "CN": {
+      "ads": 380,
+      "cn": 76,
+      "telemetry": 104
+    },
+    "DELL": {
+      "cn": 7
+    },
+    "DEVELOPER": {
+      "ads": 8,
+      "cn": 14,
+      "telemetry": 11
+    },
+    "DMM": {
+      "ads": 1
+    },
+    "DOLA": {
+      "!cn": 4
+    },
+    "DZEN": {
+      "ads": 2,
+      "telemetry": 1
+    },
+    "E-COMMERCE": {
+      "ads": 35,
+      "telemetry": 7
+    },
+    "ELEME": {
+      "ads": 3,
+      "telemetry": 3
+    },
+    "ESET": {
+      "cn": 1
+    },
+    "FACEBOOK": {
+      "ads": 2
+    },
+    "FINANCE": {
+      "ads": 3,
+      "telemetry": 1
+    },
+    "FIREBASE": {
+      "cn": 2,
+      "telemetry": 2
+    },
+    "FORUMS": {
+      "ads": 2,
+      "telemetry": 1
+    },
+    "FQNOVEL": {
+      "ads": 8,
+      "telemetry": 8
+    },
+    "GAMERSKY": {
+      "ads": 5
+    },
+    "GAMES-INTL": {
+      "ads": 2,
+      "cn": 1,
+      "telemetry": 2
+    },
+    "GITHUB": {
+      "telemetry": 4
+    },
+    "GLOBALSIGN": {
+      "cn": 1
+    },
+    "GOG": {
+      "ads": 1,
+      "telemetry": 1
+    },
+    "GOOGLE": {
+      "!cn": 7,
+      "ads": 12,
+      "cn": 95,
+      "telemetry": 5
+    },
+    "GOOGLE-FCM": {
+      "!cn": 7
+    },
+    "GOOGLE-PLAY": {
+      "cn": 1
+    },
+    "GOOGLE-TRUST-SERVICES": {
+      "cn": 6
+    },
+    "HETZNER": {
+      "ads": 1,
+      "telemetry": 1
+    },
+    "HOYOVERSE": {
+      "ads": 1,
+      "telemetry": 1
+    },
+    "HP": {
+      "cn": 1
+    },
+    "HUNANTV": {
+      "ads": 6,
+      "telemetry": 2
+    },
+    "INSTAGRAM": {
+      "ads": 2
+    },
+    "INTEL": {
+      "cn": 1
+    },
+    "IP-CHECK": {
+      "!cn": 1
+    },
+    "IQIYI": {
+      "ads": 10,
+      "telemetry": 2
+    },
+    "ITUNES": {
+      "cn": 45
+    },
+    "JD": {
+      "ads": 8,
+      "telemetry": 1
+    },
+    "JETBRAINS": {
+      "cn": 1
+    },
+    "KASPERSKY": {
+      "cn": 96
+    },
+    "KUAISHOU": {
+      "ads": 5,
+      "telemetry": 3
+    },
+    "KUGOU": {
+      "ads": 3
+    },
+    "LE": {
+      "ads": 4
+    },
+    "MEDIA-INTL": {
+      "!cn": 37,
+      "ads": 5,
+      "cn": 54
+    },
+    "META": {
+      "ads": 4
+    },
+    "MICROSOFT": {
+      "ads": 2,
+      "cn": 189,
+      "telemetry": 13
+    },
+    "MICROSOFT-DEVELOPER-SERVICES": {
+      "telemetry": 2
+    },
+    "MIHOYO": {
+      "ads": 1,
+      "telemetry": 1
+    },
+    "MOJI": {
+      "ads": 1
+    },
+    "MOZILLA": {
+      "ads": 2,
+      "telemetry": 2
+    },
+    "NETEASE": {
+      "ads": 12,
+      "telemetry": 4
+    },
+    "NEWS-INTL": {
+      "cn": 1
+    },
+    "NTP": {
+      "cn": 1
+    },
+    "NVIDIA": {
+      "cn": 4
+    },
+    "OPENJSFOUNDATION": {
+      "cn": 1
+    },
+    "ORGANIZATIONS": {
+      "telemetry": 1
+    },
+    "OZON": {
+      "ads": 18,
+      "telemetry": 1
+    },
+    "PEPPY": {
+      "telemetry": 1
+    },
+    "QIHOO360": {
+      "ads": 6
+    },
+    "QINGTINGFM": {
+      "ads": 6
+    },
+    "QNAP": {
+      "cn": 4
+    },
+    "QUALCOMM": {
+      "cn": 6
+    },
+    "SAMSUNG": {
+      "cn": 4
+    },
+    "SINA": {
+      "ads": 20,
+      "telemetry": 6
+    },
+    "SKY": {
+      "cn": 1
+    },
+    "SOCIAL-INTL": {
+      "ads": 19,
+      "telemetry": 1
+    },
+    "SOGOU": {
+      "ads": 8
+    },
+    "SOHU": {
+      "ads": 16
+    },
+    "SPEEDTEST": {
+      "!cn": 1
+    },
+    "SPOTIFY": {
+      "ads": 3
+    },
+    "STEAM": {
+      "cn": 1
+    },
+    "SYNOLOGY": {
+      "cn": 2
+    },
+    "TCL": {
+      "ads": 10,
+      "telemetry": 9
+    },
+    "TELEMETRY": {
+      "!cn": 1,
+      "ads": 198,
+      "cn": 4,
+      "telemetry": 239
+    },
+    "TENCENT": {
+      "ads": 27,
+      "telemetry": 5
+    },
+    "TESLA": {
+      "cn": 4
+    },
+    "THELINUXFOUNDATION": {
+      "cn": 1
+    },
+    "TIKTOK": {
+      "!cn": 36,
+      "ads": 1
+    },
+    "UC": {
+      "ads": 2
+    },
+    "UMENG": {
+      "ads": 19,
+      "telemetry": 9
+    },
+    "UNITY": {
+      "ads": 8,
+      "telemetry": 3
+    },
+    "VK": {
+      "ads": 14,
+      "telemetry": 1
+    },
+    "WEBNOVEL": {
+      "!cn": 1
+    },
+    "WILDBERRIES": {
+      "ads": 15,
+      "telemetry": 5
+    },
+    "XIAOMI": {
+      "ads": 7,
+      "telemetry": 2
+    },
+    "XIMALAYA": {
+      "ads": 3
+    },
+    "YAHOO": {
+      "ads": 3,
+      "cn": 2
+    },
+    "YOUKU": {
+      "ads": 21,
+      "telemetry": 10
+    },
+    "YOUTUBE": {
+      "ads": 1
+    },
+    "ZHIHU": {
+      "ads": 2,
+      "telemetry": 2
+    },
+    "ZUOYEBANG": {
+      "ads": 1
+    }
+  },
+  "details": "geosite-differences.tsv.gz",
+  "tsv_sha256": "c958b1a0bc1bf68944d338e56bc780d63cc9406cc017f80f3fcd94d40b01493b"
+}

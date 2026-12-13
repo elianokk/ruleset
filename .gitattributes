@@ -11,3 +11,4 @@ DNS/*.srs binary
 .ruleset/cache/peter-lowe*.hosts text eol=lf
 .ruleset/cache/pt-sites.json text eol=lf
 licenses/pt-depiler-MIT.txt text eol=lf
+.ruleset/cache/loyalsoldier-geosite/*.dat binary

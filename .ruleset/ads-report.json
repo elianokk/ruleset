@@ -1,8 +1,8 @@
 {
-  "input_rules": 4490,
+  "input_rules": 4518,
   "input_types": {
     "DOMAIN": 3569,
-    "DOMAIN-SUFFIX": 916,
+    "DOMAIN-SUFFIX": 944,
     "DOMAIN-KEYWORD": 0,
     "DOMAIN-WILDCARD": 4,
     "DOMAIN-REGEX": 1
@@ -206,11 +206,41 @@
       "total": 2
     }
   },
-  "domain_rules": 4485,
+  "domain_rules": 4513,
   "empty_rulesets": [],
   "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
   "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
   "broad_match_examples": [],
+  "business_suffixes": [
+    "ad.toutiao.com",
+    "ad.weixin.qq.com",
+    "ads-api.tiktok.com",
+    "ads-sg.business-tiktok.com",
+    "ads-twitter.com",
+    "ads-va.business-tiktok.com",
+    "ads.google.com",
+    "ads.tiktok.com",
+    "adservice.google.com",
+    "aedns.weixin.qq.com",
+    "amazon-adsystem.com",
+    "an.facebook.com",
+    "analytics.tiktok.com",
+    "business-api.tiktok.com",
+    "dns.iqiyi.com",
+    "dns.weixin.qq.com.cn",
+    "e.kuaishou.com",
+    "e.qq.com",
+    "gdt.qq.com",
+    "googleads.g.doubleclick.net",
+    "googleadservices.com",
+    "googlesyndication.com",
+    "googletagmanager.com",
+    "graph.instagram.com",
+    "metacubex.one",
+    "sc-static.net",
+    "tliveapp.com",
+    "tr.facebook.com"
+  ],
   "business_exemptions": [
     {
       "kind": "DOMAIN",
@@ -218,7 +248,7 @@
       "protected_domains": [
         "ads-twitter.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN",
@@ -226,7 +256,7 @@
       "protected_domains": [
         "ads.tiktok.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN",
@@ -234,7 +264,7 @@
       "protected_domains": [
         "adservice.google.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN",
@@ -242,7 +272,7 @@
       "protected_domains": [
         "amazon-adsystem.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN",
@@ -250,7 +280,7 @@
       "protected_domains": [
         "analytics.tiktok.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN",
@@ -258,7 +288,7 @@
       "protected_domains": [
         "googleadservices.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN",
@@ -266,7 +296,7 @@
       "protected_domains": [
         "googlesyndication.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN",
@@ -274,7 +304,7 @@
       "protected_domains": [
         "googletagmanager.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -282,7 +312,7 @@
       "protected_domains": [
         "ad.toutiao.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -290,7 +320,7 @@
       "protected_domains": [
         "ad.weixin.qq.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -298,7 +328,7 @@
       "protected_domains": [
         "ads-twitter.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -306,7 +336,7 @@
       "protected_domains": [
         "adservice.google.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -314,7 +344,7 @@
       "protected_domains": [
         "amazon-adsystem.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -322,7 +352,7 @@
       "protected_domains": [
         "analytics.tiktok.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -330,7 +360,7 @@
       "protected_domains": [
         "dns.iqiyi.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -338,7 +368,7 @@
       "protected_domains": [
         "dns.weixin.qq.com.cn"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -346,7 +376,7 @@
       "protected_domains": [
         "googleads.g.doubleclick.net"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -354,7 +384,7 @@
       "protected_domains": [
         "e.kuaishou.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -362,7 +392,7 @@
       "protected_domains": [
         "e.qq.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -370,7 +400,7 @@
       "protected_domains": [
         "gdt.qq.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -378,7 +408,7 @@
       "protected_domains": [
         "googleadservices.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -386,7 +416,7 @@
       "protected_domains": [
         "googlesyndication.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -394,7 +424,7 @@
       "protected_domains": [
         "googletagmanager.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -402,7 +432,7 @@
       "protected_domains": [
         "graph.instagram.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-KEYWORD",
@@ -448,7 +478,7 @@
         "tliveapp.com",
         "tr.facebook.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-KEYWORD",
@@ -494,7 +524,7 @@
         "tliveapp.com",
         "tr.facebook.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-KEYWORD",
@@ -540,7 +570,7 @@
         "tliveapp.com",
         "tr.facebook.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-KEYWORD",
@@ -586,7 +616,7 @@
         "tliveapp.com",
         "tr.facebook.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-KEYWORD",
@@ -632,7 +662,7 @@
         "tliveapp.com",
         "tr.facebook.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-KEYWORD",
@@ -678,7 +708,7 @@
         "tliveapp.com",
         "tr.facebook.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-KEYWORD",
@@ -724,7 +754,7 @@
         "tliveapp.com",
         "tr.facebook.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-KEYWORD",
@@ -770,7 +800,7 @@
         "tliveapp.com",
         "tr.facebook.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-KEYWORD",
@@ -816,7 +846,7 @@
         "tliveapp.com",
         "tr.facebook.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-KEYWORD",
@@ -862,7 +892,7 @@
         "tliveapp.com",
         "tr.facebook.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
     {
       "kind": "DOMAIN-KEYWORD",
@@ -908,7 +938,7 @@
         "tliveapp.com",
         "tr.facebook.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     }
   ],
   "peter_lowe": {
@@ -929,18 +959,9 @@
       "t.co",
       "target.microsoft.com"
     ],
-    "already_covered": 148,
-    "protected": [
-      "ads-twitter.com",
-      "ads.tiktok.com",
-      "adservice.google.com",
-      "amazon-adsystem.com",
-      "analytics.tiktok.com",
-      "googleadservices.com",
-      "googlesyndication.com",
-      "googletagmanager.com"
-    ],
-    "covered": 3553,
+    "already_covered": 156,
+    "protected": [],
+    "covered": 3561,
     "net_new": 3405
   },
   "source_attribute": "@ads",
@@ -955,39 +976,39 @@
       "unrepresented": [],
       "primary": "Ads.yaml",
       "domain_only": "Ads.mrs",
-      "mrs_domain_rules": 4485,
+      "mrs_domain_rules": 4513,
       "additional_rules": 5,
-      "total": 4490
+      "total": 4518
     },
     "Stash": {
       "unrepresented": [],
       "primary": "Ads.yaml",
       "domain_only": "Ads.mrs",
-      "mrs_domain_rules": 4485,
+      "mrs_domain_rules": 4513,
       "additional_rules": 5,
-      "total": 4490
+      "total": 4518
     },
     "Surge": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
-      "total": 4489
+      "total": 4517
     },
     "Loon": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
-      "total": 4489
+      "total": 4517
     },
     "Quantumult-X": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
-      "total": 4489
+      "total": 4517
     },
     "Egern": {
       "unrepresented": [],
-      "total": 4490
+      "total": 4518
     },
     "Shadowrocket": {
       "unrepresented": [
@@ -997,11 +1018,11 @@
         "DOMAIN-WILDCARD,*pangolin.snssdk.com",
         "DOMAIN-WILDCARD,*video-cn.snssdk.com"
       ],
-      "total": 4485
+      "total": 4513
     },
     "sing-box": {
       "unrepresented": [],
-      "total": 4490
+      "total": 4518
     }
   }
 }
