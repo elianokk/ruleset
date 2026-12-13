@@ -3,7 +3,7 @@ import json, re, collections, shutil
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from resolver import Source
-from build import COMPAT_ALIASES, valid_host
+from build import valid_host
 from review import load as load_review, apply_domains
 from classification_guard import find_unexplained_shrink, read_canonical_snapshot
 import service_map as sm
@@ -595,14 +595,6 @@ coverage = {'brands': brand_reports, 'company_tags': sorted(company_tags),
             'category_candidates': sorted(t for t in s.direct if t.startswith('category-')
                                           and t != 'category-stun' and not any(t in names for names in CATEGORY_SOURCES.values()))}
 (out / 'brand-coverage.json').write_text(json.dumps(coverage, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
-
-# Old subscription URLs and GeoSite codes follow the same reviewed product.
-# Keep them in the shrink check, but out of brand and category membership lists.
-for alias, target in COMPAT_ALIASES.items():
-    if alias in all_facts or not all_facts.get(target):
-        raise RuntimeError(f'Invalid subscription alias: {alias} -> {target}')
-    all_facts[alias] = all_facts[target]
-    category_by_name[alias] = category_by_name[target].copy()
 
 pending_canonical = {}
 for name, vals in sorted(all_facts.items()):

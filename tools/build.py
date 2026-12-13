@@ -21,7 +21,6 @@ BRAND_CATEGORIES = {'Brand Services', 'Brand Bundles'}
 PROXY_CATEGORIES = INTL_CATEGORIES | FUNCTIONAL_CATEGORIES | BRAND_CATEGORIES | {'Finance Intl'}
 DIRECT_CATEGORIES = {'China-Native', 'Foreign Direct', 'China', 'Domestic aggregate'}
 OUTPUT_NAME = {'News Intl': 'News-Intl'}
-COMPAT_ALIASES = {'Gemini': 'Google AI'}
 RULE_DOMAIN_RE = re.compile(r'(?=.{1,253}$)[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)*\Z')
 DOMAIN_RE = re.compile(r'(?=.{1,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\Z')
 

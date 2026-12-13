@@ -67,7 +67,7 @@
 
 如启用 Business Allow，请放在拦截规则之前。接着匹配 DNS 端点、APNs、HomeKit、中国区细则或 Foreign Direct，然后匹配产品、品牌和用途分类，最后放 China。例如 Windows Update CN → Microsoft，Twitch → Amazon。Gitlab 放在 China 前，可单独分流阿里云上的 GitLab 静态资源。同一主机下不同网页路径无法按域名分开。
 
-**Google AI** 包含 Gemini、AI Studio、NotebookLM、DeepMind、Antigravity 和 AI Platform 等服务。已订阅 Gemini 的用户可继续用原链接获取同一份规则，新订阅请选择 Google AI。**YouTube Music** 匹配 `music.youtube.com` 和旧入口 `music.google.com`。独立分流时，将 YouTube Music 放在 YouTube、Google 和 Media Intl 前面。共用的音视频地址仍按 YouTube 或后续规则匹配。
+**Google AI** 包含 Gemini、AI Studio、NotebookLM、DeepMind、Antigravity 和 AI Platform 等服务。原 Gemini 订阅已停用，请改用 Google AI。**YouTube Music** 匹配 `music.youtube.com` 和旧入口 `music.google.com`。独立分流时，将 YouTube Music 放在 YouTube、Google 和 Media Intl 前面。共用的音视频地址仍按 YouTube 或后续规则匹配。
 
 ## 🧭 按业务用途
 

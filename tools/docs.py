@@ -3,7 +3,7 @@ import argparse, datetime as dt, hashlib, html, json, os, re, subprocess
 from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
-from build import ROOT, STATE, SOURCE_URL, CLIENTS, COMPAT_ALIASES, write_if_changed
+from build import ROOT, STATE, SOURCE_URL, CLIENTS, write_if_changed
 
 MAIN = [('AI Intl', 'AI Intl', '国际 AI 平台与开发者服务'),
         ('Games Intl', 'Games Intl', '国际游戏平台、游戏服务与社区'),
@@ -18,7 +18,7 @@ DIRECT = [('China', 'China-Native 与 Foreign Direct 的并集'),
           ('Foreign Direct', '外国企业在中国大陆运营的业务域名和已确认的服务地址')]
 DIRECT_GUIDE = ('只需本土业务和大陆网段直连，选 **China-Native**。同时直连外国企业中国区业务，选 **China**。'
                 '大陆网段也可能包含外企服务器。要为外企业务单独选线路，请将 **Foreign Direct** 或品牌 CN 细则放在 **China-Native** 前面。')
-GOOGLE_GUIDE = ('**Google AI** 包含 Gemini、AI Studio、NotebookLM、DeepMind、Antigravity 和 AI Platform 等服务。已订阅 Gemini 的用户可继续用原链接获取同一份规则，新订阅请选择 Google AI。'
+GOOGLE_GUIDE = ('**Google AI** 包含 Gemini、AI Studio、NotebookLM、DeepMind、Antigravity 和 AI Platform 等服务。原 Gemini 订阅已停用，请改用 Google AI。'
                 '**YouTube Music** 匹配 `music.youtube.com` 和旧入口 `music.google.com`。独立分流时，将 YouTube Music 放在 YouTube、Google 和 Media Intl 前面。共用的音视频地址仍按 YouTube 或后续规则匹配。')
 from block_sources import NAMES as BLOCKS
 from network_sources import ROUTES
@@ -187,7 +187,7 @@ def table(build, names, *, descriptions=None, client=None, client_page=False):
     return '\n'.join(result)
 
 def fine_rows(build, category=None):
-    return sorted((r for r in build['rules'] if r['name'] not in AGGREGATES and r['name'] not in COMPAT_ALIASES and
+    return sorted((r for r in build['rules'] if r['name'] not in AGGREGATES and
                    (category is None or category in r['categories'])), key=lambda r: r['name'].casefold())
 
 
@@ -519,8 +519,6 @@ def catalog(build):
         ['Business Allow', *BLOCKS, *ROUTES] + [n for n, _ in DIRECT] + [n for n, _, _ in MAIN]
         + [n for n, _, _ in FUNCTIONAL_MAIN] + BRAND_NAMES)}
     for row in sorted(build['rules'], key=lambda r: (priority.get(r['name'], 99), r['name'].casefold())):
-        if row['name'] in COMPAT_ALIASES:
-            continue
         cells = [row['name'], f'{row["total"]:,}']
         for client in CLIENTS:
             links = subscription(build, client, row['name'], compact=True)
@@ -752,7 +750,9 @@ def geo_readme():
 
 Country.mmdb 和 GeoIP.dat 沿用 Loyalsoldier、GeoLite2 及其组件的许可和署名；ASN.mmdb 采用 DB-IP Lite 的 CC BY 4.0。各数据集继续遵循其上游授权，详见[授权与署名](../NOTICE.md)。
 
-GeoSite 的集合名转为大写，空格替换为连字符，例如 `AI-INTL`、`CHINA-NATIVE`、`ADS`。域名、后缀、关键词和正则按本次规则同步编码。
+GeoSite 的集合名转为大写，空格替换为连字符，例如 `AI-INTL`、`CHINA-NATIVE`、`ADS`。域名、后缀、关键词和正则按本次规则同步编码。原 `GEMINI` 分组已停用，请改用 `GOOGLE-AI`。
+
+`CHINA` 和 `CHINA-NATIVE` 在 GeoSite 中只匹配域名。要同时匹配大陆 IPv4 和 IPv6 网段，请配合 `GeoIP.dat` 的 `CN` 分组。使用其他来源的配置时，请先核对分组名。
 
 资源摘要、结构解析和样本结果在 manifest 中保存。IP 地理位置不能单独证明业务区域或大陆网络可直连。
 ''')

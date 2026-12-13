@@ -1,7 +1,7 @@
 from __future__ import annotations
 import json, re, sys, hashlib
 from pathlib import Path
-from build import ROOT, STATE, CLIENTS, COMPAT_ALIASES, OUTPUT_NAME, compact, RULE_DOMAIN_RE, safe_name, ancestors, digest_rules, FORMAT_VERSION, valid_host
+from build import ROOT, STATE, CLIENTS, OUTPUT_NAME, compact, RULE_DOMAIN_RE, safe_name, ancestors, digest_rules, FORMAT_VERSION, valid_host
 
 
 def fail(message): raise RuntimeError(message)
@@ -57,9 +57,6 @@ def main():
         fail('Platform IP sources differ from locked snapshots')
     platform_rows = load_rows()
     verify_direct(payload, china_cidrs)
-    for alias, target in COMPAT_ALIASES.items():
-        if payload(alias) != payload(target) or expected[alias]['routing'] != expected[target]['routing']:
-            fail(f'{alias} is no longer equivalent to {target}')
     next(r for r in platform_rows if r['name'] == 'China-Native')['ip_cidr'] = china_cidrs
     category_counts = attach_platform_cidrs(platform_rows, platform_networks)
     if category_counts != build.get('category_ip_counts'): fail('Category IP aggregation report mismatch')

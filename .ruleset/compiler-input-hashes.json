@@ -2995,18 +2995,6 @@
     "input": "cc2bd6b96455b750a6c04e47af3ae180b3fcd5366dae79b76a5078ccfc797178",
     "output_sha256": "9b8e6624b05893e221c545258bbf6aa60f4d4b16ef2984c2aa04a8472cbabde7"
   },
-  "Gemini:Mihomo": {
-    "input": "c23570ce37bcfc07b2daf9a55dd3f7e4ed436ee4632685ab1e8b949f65f5e90c",
-    "output_sha256": "acb8834df993aabc358af0ea768cbd71b2f92052782b2b7222ecf64d8f0053f0"
-  },
-  "Gemini:Stash": {
-    "input": "c23570ce37bcfc07b2daf9a55dd3f7e4ed436ee4632685ab1e8b949f65f5e90c",
-    "output_sha256": "acb8834df993aabc358af0ea768cbd71b2f92052782b2b7222ecf64d8f0053f0"
-  },
-  "Gemini:sing-box": {
-    "input": "893314de234abd41f09440fdc12f71b0e82450181f9eff3fd87cfe096f85b764",
-    "output_sha256": "ce08aa5e601f74ace8bbe7df19df108c51d9b7c01c7a9599eb161e764619a4e9"
-  },
   "Gemini Exchange:Mihomo": {
     "input": "0920add9db9adcad27a557a6891a241385e1a25128da52a8977d0361e7919532",
     "output_sha256": "83c8b1dab4ee5a09ec56a2c2dab43305871e25373cc64bbc7b332c12c6a23eff"

@@ -1721,10 +1721,6 @@
       "sha256": "6b256dd67dd032e553c572aca00dffe3d8c4228e6c6f00b809e70e4015e285e6",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
-    "Gemini": {
-      "sha256": "d134e7b96fd0aab994cff5157ce5c6844aa3feda47a550f6a6da3ed3012a0102",
-      "updated_at_utc": "2026-12-13T13:55:47.915323+00:00"
-    },
     "Gemini Exchange": {
       "sha256": "85f90ebaa222bf0ddd6cb6ce49db8544090249ce32461c02886fb126c19343a9",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"

@@ -88,7 +88,9 @@ if classification_path.exists() and manifest_path.exists() and dispositions_path
     apple_detail = {'App Store', 'Siri', 'TestFlight', 'Apple Pay', 'Apple Maps', 'Apple Account',
                     'FaceTime', 'iMessage', 'HomeKit', 'Shazam', 'Apple Podcasts', 'APNs'}
     assert apple_detail <= set(next(b['products'] for b in brand_coverage['brands'] if b['name'] == 'Apple'))
-    assert not {'Google Gemini', 'Messenger'} & by_name.keys()
+    assert not {'Gemini', 'Google Gemini', 'Messenger'} & by_name.keys()
+    assert 'AI Intl' in by_name['Google AI']['categories']
+    assert 'Google AI' in next(b['products'] for b in brand_coverage['brands'] if b['name'] == 'Google')
     for service in ('Telegram', 'WhatsApp', 'Slack', 'Discord', 'LINE', 'Facebook Messenger'):
         assert {'Communication', 'Social Intl'} <= set(by_name[service]['categories']), service
     assert by_name.get('TikTok',{}).get('categories')==['Media Intl']

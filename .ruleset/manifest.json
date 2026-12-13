@@ -5026,18 +5026,6 @@
     "status": "generated"
   },
   {
-    "name": "Gemini",
-    "categories": [
-      "AI Intl",
-      "Brand Services"
-    ],
-    "exact": 77,
-    "suffix": 35,
-    "domain_rules": 112,
-    "path": "canonical/Gemini.canonical.txt",
-    "status": "generated"
-  },
-  {
     "name": "Gemini Exchange",
     "categories": [
       "Crypto"

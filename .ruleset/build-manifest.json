@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-13T14:22:50.947356+00:00",
+  "built_at_utc": "2026-12-13T14:40:42.473945+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -12240,7 +12240,7 @@
       ]
     }
   },
-  "generated_rule_sets": 1472,
+  "generated_rule_sets": 1471,
   "client_formats": {
     "Mihomo": ".mrs",
     "Stash": ".mrs",
@@ -12252,8 +12252,8 @@
     "sing-box": ".srs"
   },
   "compiled_this_run": {
-    "mrs": 1,
-    "srs": 1
+    "mrs": 0,
+    "srs": 0
   },
   "retained_source_removed_domains": 0,
   "life_cycle_policy": {
@@ -30381,49 +30381,6 @@
         "sing-box": [
           "Gemfury.srs",
           "Gemfury.json"
-        ]
-      }
-    },
-    {
-      "name": "Gemini",
-      "canonical_name": "Gemini",
-      "categories": [
-        "AI Intl",
-        "Brand Services"
-      ],
-      "routing": "proxy",
-      "exact_count": 77,
-      "suffix_count": 35,
-      "domain_count": 112,
-      "ip_cidr_count": 0,
-      "ip_cidr4_count": 0,
-      "ip_cidr6_count": 0,
-      "total": 112,
-      "client_artifacts": {
-        "Mihomo": [
-          "Gemini.mrs"
-        ],
-        "Stash": [
-          "Gemini.mrs"
-        ],
-        "Surge": [
-          "Gemini.list"
-        ],
-        "Loon": [
-          "Gemini.lsr"
-        ],
-        "Quantumult-X": [
-          "Gemini.list"
-        ],
-        "Egern": [
-          "Gemini.yaml"
-        ],
-        "Shadowrocket": [
-          "Gemini.list"
-        ],
-        "sing-box": [
-          "Gemini.srs",
-          "Gemini.json"
         ]
       }
     },
