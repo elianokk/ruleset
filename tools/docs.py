@@ -17,7 +17,12 @@ DIRECT = [('China', '本土与外国企业大陆业务的直连合集'),
           ('China-Native', '中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单'),
           ('Foreign Direct', '外国企业在中国大陆运营的业务')]
 BLOCKS = ('pcdn', 'Ads', 'Telemetry')
-AGGREGATES = {n for n, _, _ in MAIN} | {n for n, _ in DIRECT} | set(BLOCKS)
+BUSINESS_CATALOG = json.loads((STATE / 'registry' / 'business-catalog.json').read_text('utf-8'))
+FUNCTIONAL_MAIN = [(item['name'], item['name'], item['description'])
+                   for item in BUSINESS_CATALOG['functional_categories']]
+BRAND_NAMES = [item['name'] for item in BUSINESS_CATALOG['brands']]
+AGGREGATES = ({n for n, _, _ in MAIN} | {n for n, _, _ in FUNCTIONAL_MAIN}
+              | set(BRAND_NAMES) | {n for n, _ in DIRECT} | set(BLOCKS))
 LABELS = {'Quantumult-X': 'Quantumult X'}
 CLIENT_ICONS = {
     'Mihomo': 'Mihomo.png', 'Stash': 'Stash.png', 'Surge': 'Surge 5.png',
@@ -297,7 +302,8 @@ def homepage(build):
     quick_links = (
         '<p align="center"><a href="#-全部规则">📚 订阅入口</a> · '
         '<a href="CATALOG.md">🗂️ 完整索引</a> · <a href="#-八类汇总">🌐 八类汇总</a> · '
-        '<a href="#-geo-数据">🧭 Geo 数据</a> · <a href="#-图标">🎨 图标</a></p>'
+        '<a href="#-品牌订阅">🏷️ 品牌订阅</a> · <a href="#-按业务用途">🧭 按业务用途</a> · '
+        '<a href="#-geo-数据">Geo 数据</a> · <a href="#-图标">🎨 图标</a></p>'
     )
     principles = '''<table width="100%">
 <tr>
@@ -330,7 +336,7 @@ def homepage(build):
         '<h1 align="center">🧭 ruleset</h1>',
         '<p align="center"><strong>分流规则 · Geo 数据 · 共享图标</strong><br><sub>Mihomo（Clash Meta）、Stash、Surge、Loon、Quantumult X、Egern、Shadowrocket、sing-box</sub></p>',
         badges,
-        '各大平台的分流规则，覆盖 AI、游戏、新闻、影音、社交、支付、加密资产与银行服务；维护 Country MMDB、ASN MMDB、GeoIP、GeoSite 数据资源和共享图标库。',
+        '提供按品牌、按用途与按地区选择的分流订阅，覆盖 Google、Apple、Amazon、Microsoft 等品牌及开发、电商、学术、网盘、通信、密码管理等业务；并维护 Geo 数据与共享图标。',
         quick_links,
         '---',
         '## 📚 全部规则',
@@ -341,6 +347,12 @@ def homepage(build):
     ]
     lines += [fine_summary(build, name, category, description) for name, category, description in MAIN]
     lines += [
+        '## 🏷️ 品牌订阅',
+        '品牌规则直接使用品牌名，合并该品牌上游集合和已列出的产品细则，不加 All 后缀。要让某个产品单独走线路，请把它的细则放在品牌规则前。规则按域名或 IP 匹配，不能按同一主机下的网页路径拆分；Apple CN 与 APNs 保持独立规则。',
+        table(build, BRAND_NAMES, descriptions={item['name']: '品牌集合，包含对应产品细则' for item in BUSINESS_CATALOG['brands']}),
+        '## 🧭 按业务用途',
+        table(build, [name for name, _, _ in FUNCTIONAL_MAIN],
+              descriptions={name: description for name, _, description in FUNCTIONAL_MAIN}),
         '## 🌍 Geo 数据',
         geo_table,
         '[IP 数据来源、规则边界与构建方法](docs/IP-SOURCES.md)',
@@ -425,6 +437,15 @@ def client_readme(build, client):
         lines.append('[Quantumult X 订阅示例](订阅示例.conf)')
     lines += ['## 🌐 八类汇总',
               table(build, [n for n, _, _ in MAIN], descriptions={n: d for n, _, d in MAIN}, client=client, client_page=True),
+              '## 🏷️ 品牌订阅',
+              table(build, BRAND_NAMES,
+                    descriptions={item['name']: '品牌规则包含品牌集合及列出的产品细则' for item in BUSINESS_CATALOG['brands']},
+                    client=client, client_page=True),
+              '产品细则应放在品牌规则前；Apple CN 与 APNs 继续使用各自规则。按域名匹配时，同一主机下不同网页路径无法分开。',
+              '## 🧭 按业务用途',
+              table(build, [name for name, _, _ in FUNCTIONAL_MAIN],
+                    descriptions={name: description for name, _, description in FUNCTIONAL_MAIN},
+                    client=client, client_page=True),
               '## 🏠 直连集合', table(build, [n for n, _ in DIRECT], client=client, client_page=True),
               '## 🛡️ 拦截集合', table(build, BLOCKS, client=client, client_page=True),
               '## 📋 平台细则',
@@ -440,7 +461,9 @@ def catalog(build):
     lines = ['<a name="top"></a>', '# 完整规则索引', '右键复制链接即可',
              '[返回首页](README.md) · [↓ 底部](#bottom)',
              '| ' + ' | '.join(headings) + ' |', '| ' + ' | '.join(['---'] * len(headings)) + ' |']
-    priority = {n: i for i, n in enumerate(list(BLOCKS) + [n for n, _ in DIRECT] + [n for n, _, _ in MAIN])}
+    priority = {n: i for i, n in enumerate(
+        list(BLOCKS) + [n for n, _ in DIRECT] + [n for n, _, _ in MAIN]
+        + [n for n, _, _ in FUNCTIONAL_MAIN] + BRAND_NAMES)}
     for row in sorted(build['rules'], key=lambda r: (priority.get(r['name'], 99), r['name'].casefold())):
         cells = [row['name'], f'{row["total"]:,}']
         for client in CLIENTS:
@@ -516,6 +539,7 @@ def compatibility(build):
                 lines += [f'<details>\n<summary>{name} · {label(client)}：{len(info["unrepresented"])} 条</summary>\n\n```text\n' + '\n'.join(info['unrepresented']) + '\n```\n\n</details>']
     lines += ['## 去重与规则顺序',
               '相同明确域名及被明确拦截后缀覆盖的子域，依次保留在 PCDN、Ads、Telemetry；分流文件移除这些明确条目。宽泛父域保留正常平台业务，因此拦截订阅要先于总类、平台和直连订阅。总类与细则之间的包含关系保留，便于单独订阅。',
+              '品牌集合包含品牌根标签和登记的产品细则。同一客户端配置中，独立产品规则应排在品牌规则前；索引行顺序不会改变客户端的匹配优先级。规则按主机匹配，共用主机或同一主机下的网页路径无法精确分开。Apple CN 与 APNs 继续单独维护，使用品牌集合时应先放置相应地区或直连细则。',
               '关键词和正则可以覆盖很大范围。指定输入中的 `pcdn`、`mcdn`、`hcdn` 关键词会命中 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 等普通域名。构建保留输入范围，跨文件清理只使用明确域名与后缀。',
               'PCDN 包含 `*.mountaintoys.cn`、`*.szbdyd.com`、`mcdn.bilivideo.net` 和 `(cn-.*\\.bilivideo\\.(com|cn))`。正则的外层 `/.../` 是输入分隔符，输出保存其内部表达式。',
               '[PCDN 报告](../.ruleset/pcdn-report.json) · [Ads 报告](../.ruleset/ads-report.json) · [Telemetry 报告](../.ruleset/telemetry-report.json)']

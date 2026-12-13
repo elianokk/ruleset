@@ -15,7 +15,10 @@ CLIENTS = {
     'sing-box': '.srs',
 }
 INTL_CATEGORIES = {'AI Intl', 'Games Intl', 'News Intl', 'Media Intl', 'Social Intl', 'Payments Intl', 'Crypto', 'Banks'}
-PROXY_CATEGORIES = INTL_CATEGORIES | {'Finance Intl'}
+BUSINESS_CATALOG = json.loads((STATE / 'registry' / 'business-catalog.json').read_text('utf-8'))
+FUNCTIONAL_CATEGORIES = {item['name'] for item in BUSINESS_CATALOG['functional_categories']}
+BRAND_CATEGORIES = {'Brand Services', 'Brand Bundles'}
+PROXY_CATEGORIES = INTL_CATEGORIES | FUNCTIONAL_CATEGORIES | BRAND_CATEGORIES | {'Finance Intl'}
 DIRECT_CATEGORIES = {'China-Native', 'Foreign Direct', 'China', 'Domestic aggregate'}
 OUTPUT_NAME = {'News Intl': 'News-Intl'}
 RULE_DOMAIN_RE = re.compile(r'(?=.{1,253}$)[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)*\Z')

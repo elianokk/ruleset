@@ -14,6 +14,21 @@ upstream = Path(os.environ['RULESET_DLC_DIR'])
 s = Source(upstream / 'data')
 requested = json.loads((ROOT / 'requested-services.json').read_text('utf-8'))
 approved = json.loads((ROOT / 'primary-approved.json').read_text('utf-8'))
+business_catalog = json.loads((ROOT / 'business-catalog.json').read_text('utf-8'))
+FUNCTIONAL_CATEGORIES = {item['name']: item['sources'] for item in business_catalog['functional_categories']}
+BRANDS = business_catalog['brands']
+BRAND_PRODUCTS = business_catalog['products']
+BRAND_PRODUCT_TAGS = {tag for item in BRAND_PRODUCTS for tag in item.get('tags', [])}
+BRAND_NAMES_BY_TAG = {item['source_tag']: item['name'] for item in BRANDS}
+if len(BRAND_NAMES_BY_TAG) != len(BRANDS):
+    raise RuntimeError('business catalog has duplicate brand source tags')
+for tag in BRAND_NAMES_BY_TAG:
+    if tag not in s.direct:
+        raise RuntimeError(f'brand source tag is missing from the pinned snapshot: {tag}')
+for product in BRAND_PRODUCTS:
+    missing = sorted(set(product.get('tags', [])) - set(s.direct))
+    if missing:
+        raise RuntimeError(f'{product["name"]} references missing source tags: {missing}')
 
 def normalize(r):
     if r.kind == 'domain': return ('suffix', r.value)
@@ -137,6 +152,8 @@ CATEGORY_SOURCES = {
     'Crypto': ['category-cryptocurrency'],
     'Banks': sorted(n for n in s.direct if n.startswith('category-bank-') and n != 'category-bank-cn'),
 }
+CATEGORY_SOURCES.update(FUNCTIONAL_CATEGORIES)
+CATEGORY_NAMES = list(CATEGORY_SOURCES) + ['Payments Intl']
 CATEGORY_RULES = {}
 CATEGORY_MANUAL_MEMBERS = {'Games Intl': {'bahamut'}}
 CATEGORY_INLINE = collections.defaultdict(list)
@@ -198,6 +215,39 @@ for tag, name in GAME_TAGS.items():
         covered_tag_categories[tag].add('Games Intl')
         tag_display_names.setdefault(tag, regional_name(name))
 
+# Brand-specific rules use pinned upstream service tags where available. A small
+# number of Google product entry hosts come from the documented official network
+# requirements; they remain exact, auditable facts rather than inferred roots.
+brand_product_names = collections.defaultdict(set)
+product_status = []
+for product in BRAND_PRODUCTS:
+    name = regional_name(product['name'])
+    brand = product['brand']
+    if brand not in BRAND_NAMES_BY_TAG.values():
+        raise RuntimeError(f'{name} references an unknown brand: {brand}')
+    ids = select(product.get('tags', []), product.get('domains', []), product.get('mode', 'intl'))
+    vals, unsupported = facts(ids)
+    for host in product.get('hosts', []):
+        kind, value = host.get('kind'), host.get('value', '').lower().rstrip('.')
+        if kind not in {'exact', 'suffix'} or not re.fullmatch(r'(?=.{1,253}$)[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)*', value):
+            raise RuntimeError(f'{name} has an invalid official host selector: {host}')
+        evidence_url = product.get('evidence_url', '')
+        if not evidence_url.startswith('https://'):
+            raise RuntimeError(f'{name} has a host selector without HTTPS evidence')
+        vals.append((kind, value, {'source': 'audited-official-host', 'url': evidence_url,
+                                   'note': product.get('evidence_note', '')}))
+    if not vals:
+        raise RuntimeError(f'{name} has no portable source records')
+    services[('Brand Services', name)].extend(vals)
+    brand_product_names[brand].add(name)
+    for tag in product.get('tags', []):
+        tag_display_names.setdefault(tag, name)
+    product_status.append({'brand': brand, 'name': name, 'source_tags': product.get('tags', []),
+                           'upstream_records': len(ids), 'portable_rules': len(vals),
+                           'unsupported_records': len(unsupported),
+                           'official_hosts': product.get('hosts', []),
+                           'evidence_url': product.get('evidence_url')})
+
 # Keep mixed upstream members in each evidenced functional aggregate. A curated explicit
 # selector is authoritative; otherwise strongly typed memberships take precedence over
 # broad entertainment memberships. Bahamut is deliberately marked as mixed Games + Media.
@@ -209,7 +259,7 @@ TAG_NAMES = {'bytedance-ai-!cn':'ByteDance AI Intl','comfy-ui-launcher':'ComfyUI
              '2kgames':'2K Games','activision-blizzard':'Activision Blizzard','artstation':'ArtStation',
              'misskey-universe':'Misskey Universe','ok':'OK','bitflyer':'bitFlyer','zb':'ZB',
              'bahamut':'Bahamut','bbc':'BBC','ap':'Associated Press','afp':'AFP','c-span':'C-SPAN',
-             'npr':'NPR','nhk':'NHK','wsj':'The Wall Street Journal','ft':'Financial Times','kucoin':'KuCoin'}
+             'npr':'NPR','nhk':'NHK','wsj':'The Wall Street Journal','ft':'Financial Times','kucoin':'KuCoin','dmm':'DMM'}
 for tag, inferred in sorted(TAG_CATEGORIES.items()):
     explicit = covered_tag_categories.get(tag, set())
     if tag in CATEGORY_OVERRIDES:
@@ -400,8 +450,25 @@ for name in list(cn_fine):
 # Consolidate every actual output name. International aggregates are unions of their fine facts.
 all_facts = collections.defaultdict(list)
 for key, vals in services.items(): all_facts[key[1]].extend(vals)
-for cat in ['AI Intl','Games Intl','News Intl','Media Intl','Social Intl','Payments Intl','Crypto','Banks']:
+for cat in CATEGORY_NAMES:
     all_facts[cat] = ([v for (c,n), vals in services.items() if c == cat for v in vals] + CATEGORY_INLINE.get(cat, []))
+brand_reports = []
+for brand in BRANDS:
+    name, root_tag = brand['name'], brand['source_tag']
+    ids = select([root_tag], [], 'intl')
+    vals, unsupported = facts(ids)
+    members = set(brand.get('members', [])) | brand_product_names[name]
+    missing_members = sorted(member for member in members if not any(key[1] == member for key in services))
+    if missing_members:
+        raise RuntimeError(f'{name} brand bundle references missing product rules: {missing_members}')
+    vals.extend(value for (category, member), values in services.items() if member in members for value in values)
+    if not vals:
+        raise RuntimeError(f'{name} brand bundle has no portable source records')
+    all_facts[name] = vals
+    brand_reports.append({'name': name, 'source_tag': root_tag, 'source_records': len(ids),
+                          'unsupported_records': len(unsupported), 'products': sorted(members)})
+(out / 'brand-coverage.json').write_text(
+    json.dumps({'brands': brand_reports}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 for name, vals in cn_fine.items(): all_facts[name].extend(vals)
 for name, vals in fd_services.items(): all_facts[name].extend(vals)
 all_facts['China-Native'] = cn_native
@@ -420,7 +487,9 @@ manifest=[]
 current_canonical = {}
 category_by_name=collections.defaultdict(set)
 for (cat,name) in services: category_by_name[name].add(cat)
-for cat in ['AI Intl','Games Intl','News Intl','Media Intl','Social Intl','Payments Intl','Crypto','Banks']: category_by_name[cat].add(cat)
+for cat in CATEGORY_NAMES: category_by_name[cat].add(cat)
+for brand in BRANDS: category_by_name[brand['name']].add('Brand Bundles')
+for product in BRAND_PRODUCTS: category_by_name[regional_name(product['name'])].add('Brand Services')
 for name in cn_fine: category_by_name[name].add('China-Native')
 for name in fd_services: category_by_name[name].add('Foreign Direct')
 for name in ['China-Native','Foreign Direct','China']:
@@ -441,6 +510,16 @@ for name, vals in sorted(all_facts.items()):
     current_canonical[p.name] = {('exact', value) for value in exact} | {('suffix', value) for value in suffix}
     manifest.append({'name':name,'categories':sorted(category_by_name[name]),'exact':len(exact),'suffix':len(suffix),'domain_rules':len(exact)+len(suffix),'path':p.relative_to(out).as_posix() if p else None,'status':'generated' if exact or suffix else 'empty-no-facts'})
 
+# Validate client-safe output names before writing any canonical file so a
+# naming collision cannot leave a partially updated classification snapshot.
+folded_names={}
+for row in manifest:
+    folded=safe(row['name']).casefold()
+    previous=folded_names.get(folded)
+    if previous and previous != row['name']:
+        raise RuntimeError(f'case-insensitive output-name collision: {previous!r} vs {row["name"]!r}')
+    folded_names[folded]=row['name']
+
 # Never publish a silent shrink.  A source deletion or an overly broad classifier
 # change must be explicitly reviewed before a named ruleset can lose facts.
 shrink_report = find_unexplained_shrink(previous_canonical, current_canonical)
@@ -457,13 +536,6 @@ for filename, content in pending_canonical.items():
     (canon / filename).write_bytes(content)
 
 
-folded_names={}
-for row in manifest:
-    folded=safe(row['name']).casefold()
-    previous=folded_names.get(folded)
-    if previous and previous != row['name']:
-        raise RuntimeError(f'case-insensitive output-name collision: {previous!r} vs {row["name"]!r}')
-    folded_names[folded]=row['name']
 (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 expected_canonical={row['path'].split('/',1)[1] for row in manifest}
 for stale in canon.glob('*.canonical.txt'):
@@ -473,6 +545,9 @@ cn_source_tags={s.rules[rid].source for rid in cn_ids if not s.rules[rid].source
 source_dispositions=[]
 for tag in sorted(s.direct):
     categories = set(TAG_CATEGORIES.get(tag, set()))
+    categories.update(covered_tag_categories.get(tag, set()))
+    if tag in BRAND_PRODUCT_TAGS:
+        categories.add('Brand Services')
     output_names = set()
     if tag in tag_display_names:
         output_names.add(regional_name(tag_display_names[tag]))
@@ -485,7 +560,11 @@ for tag in sorted(s.direct):
         output_names.add(regional_name(NATIVE_NAMES.get(MERGE_NATIVE.get(tag, tag), NATIVE_NAMES.get(tag, tag))))
     if tag.startswith('category-') or tag.startswith('geolocation-'):
         disposition='category-container-expanded' if tag in {n for names in CATEGORY_SOURCES.values() for n in names} else ('geolocation-container-expanded' if tag == 'geolocation-cn' else 'container-or-out-of-scope')
-    elif tag in covered_tag_categories or tag in auto_generated_tags:
+    elif tag in BRAND_NAMES_BY_TAG:
+        categories.add('Brand Bundles')
+        output_names.add(BRAND_NAMES_BY_TAG[tag])
+        disposition='generated-brand-bundle'
+    elif tag in covered_tag_categories or tag in auto_generated_tags or tag in BRAND_PRODUCT_TAGS:
         disposition='generated-fine-detail'
     elif tag in TAG_CATEGORIES:
         disposition='retained-in-category-aggregate'
@@ -494,7 +573,7 @@ for tag in sorted(s.direct):
     elif tag in cn_source_tags:
         disposition='china-native-detail'
     else:
-        disposition='outside-current-eight-category-and-direct-scope'
+        disposition='outside-configured-category-and-direct-scope'
     source_dispositions.append({'source_tag':tag,'upstream_records':len(s.direct[tag]),'categories':sorted(categories), 'output_names':sorted(output_names), 'disposition':disposition})
 (out/'source-dispositions.json').write_text(json.dumps(source_dispositions,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 # Explain every empty output; absence in configured sources is not proof of absence in reality.
@@ -580,10 +659,15 @@ empty_status_legend = {
     'empty_status_legend':empty_status_legend,
     'empty_items':empty_items,
     'requested_status':requested_status+added_status,
+    'brand_products':product_status,
     'category_sources':{cat:{'source_files':names,'source_records':len(CATEGORY_RULES[cat]),'inline_rules':len(CATEGORY_INLINE.get(cat,[])),'named_service_files':len({s.rules[rid].source for rid in CATEGORY_RULES[cat] if not s.rules[rid].source.startswith(('category-','geolocation-'))})} for cat,names in CATEGORY_SOURCES.items()},
     'manual_category_members':{cat:sorted(tags) for cat,tags in CATEGORY_MANUAL_MEMBERS.items()},
     'external_approved': external_status,
     'source_disposition_count':len(source_dispositions),
+    'brand_bundles': [{'name': item['name'], 'source_tag': item['source_tag'],
+                       'source_records': len(select([item['source_tag']], [], 'intl')),
+                       'product_rules': sorted(set(item.get('members', [])) | brand_product_names[item['name']])}
+                      for item in BRANDS],
     'category_member_build_failures':[x for x in added_status if x.get('discovery') == 'source-category member' and x.get('status') != 'generated'],
     'source_lineage':'v2fly_family','source_evidence':'pinned-commit-and-line',
     'note':'All category-* files are parsed and expanded; category-only inline records remain in aggregates, and every named source file receives an explicit disposition. selector_record_hits can overlap across selectors and is not a unique-domain count.'

@@ -59,6 +59,28 @@ if classification_path.exists() and manifest_path.exists() and dispositions_path
     assert by_name.get('Bahamut',{}).get('categories')==['Games Intl','Media Intl']
     for category in ('AI Intl','Games Intl','News Intl','Media Intl','Social Intl','Payments Intl','Crypto','Banks'):
         assert by_name.get(category,{}).get('domain_rules',0)>0, f'empty category aggregate: {category}'
+    business_catalog=json.loads((repo/'.ruleset'/'registry'/'business-catalog.json').read_text(encoding='utf-8'))
+    functional_names=[item['name'] for item in business_catalog['functional_categories']]
+    for category in functional_names:
+        assert by_name.get(category,{}).get('domain_rules',0)>0, f'empty functional category: {category}'
+    brand_rows={item['name']:item for item in business_catalog['brands']}
+    for brand in ('Google','Apple','Amazon','Microsoft'):
+        row=by_name.get(brand,{})
+        assert row.get('domain_rules',0)>0, f'empty brand bundle: {brand}'
+        assert row.get('categories')==['Brand Bundles'], f'incorrect brand category: {brand}'
+        assert not any(name.casefold()==(brand+' all').casefold() for name in by_name), f'unwanted All suffix for {brand}'
+        for member in brand_rows[brand]['members']:
+            assert by_name.get(member,{}).get('domain_rules',0)>0, f'missing brand product detail: {brand} / {member}'
+    for product in business_catalog['products']:
+        assert by_name.get(product['name'],{}).get('domain_rules',0)>0, f'empty brand product rule: {product["name"]}'
+    google_account=(repo/'.ruleset'/'canonical'/'Google Account.canonical.txt').read_text(encoding='utf-8').splitlines()
+    google_drive=(repo/'.ruleset'/'canonical'/'Google Drive.canonical.txt').read_text(encoding='utf-8').splitlines()
+    google_search=(repo/'.ruleset'/'canonical'/'Google Search.canonical.txt').read_text(encoding='utf-8').splitlines()
+    assert 'DOMAIN-SUFFIX,accounts.google.com' in google_account
+    assert 'DOMAIN-SUFFIX,drive.google.com' in google_drive
+    assert 'DOMAIN,www.google.com' in google_search
+    brand_coverage=json.loads((repo/'.ruleset'/'brand-coverage.json').read_text(encoding='utf-8'))
+    assert {item['name'] for item in brand_coverage['brands']}=={'Google','Apple','Amazon','Microsoft'}
     assert by_name.get('TikTok',{}).get('categories')==['Media Intl']
     assert by_name.get('JPMorgan Chase US',{}).get('categories')==['Banks']
     airwallex=by_name.get('Airwallex',{})
