@@ -45,7 +45,6 @@
         "Google Drive",
         "Google FCM",
         "Google Meet",
-        "Google Music",
         "Google News",
         "Google Play",
         "Google Scholar",
@@ -53,7 +52,8 @@
         "Google Trust Services",
         "Polymer",
         "V8",
-        "YouTube"
+        "YouTube",
+        "YouTube Music"
       ]
     },
     {

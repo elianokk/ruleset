@@ -18,8 +18,8 @@ DIRECT = [('China', 'China-Native 与 Foreign Direct 的并集'),
           ('Foreign Direct', '外国企业在中国大陆运营的业务域名和已确认的服务地址')]
 DIRECT_GUIDE = ('只需本土业务和大陆网段直连，选 **China-Native**。同时直连外国企业中国区业务，选 **China**。'
                 '大陆网段也可能包含外企服务器。要为外企业务单独选线路，请将 **Foreign Direct** 或品牌 CN 细则放在 **China-Native** 前面。')
-GOOGLE_GUIDE = ('**Google AI** 包含 Gemini、AI Studio、NotebookLM、DeepMind、Antigravity 和 AI Platform 等服务。旧 Gemini 链接继续更新，二选一即可。'
-                '**Google Music** 匹配 YouTube Music 和旧版 Google 音乐入口。独立分流时，按 Google Music → YouTube → Google 排列。共用的音视频地址仍按 YouTube 或后续规则匹配。')
+GOOGLE_GUIDE = ('**Google AI** 包含 Gemini、AI Studio、NotebookLM、DeepMind、Antigravity 和 AI Platform 等服务。已订阅 Gemini 的用户可继续用原链接获取同一份规则，新订阅请选择 Google AI。'
+                '**YouTube Music** 匹配 `music.youtube.com` 和旧入口 `music.google.com`。独立分流时，将 YouTube Music 放在 YouTube、Google 和 Media Intl 前面。共用的音视频地址仍按 YouTube 或后续规则匹配。')
 from block_sources import NAMES as BLOCKS
 from network_sources import ROUTES
 ROUTE_DESCRIPTIONS = {'PrivateTracker': '私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接',
@@ -44,7 +44,10 @@ def brand_descriptions(build):
             for name, products in BRAND_MEMBERS.items()}
 
 
-ROUTING_ORDER = ('先放 Business Allow，保留原业务线路。再放拦截、DNS 端点、APNs、HomeKit、中国区细则或 Foreign Direct，'
+BLOCKING_GUIDE = ('只拦广告时，订阅 **Ads** 即可。本仓库的拦截规则已排除 `user_rules.yaml` 中的域名及其子域。'
+                  '做广告投放或同时使用其他拦截列表时，可将 **Business Allow** 放在所有拦截规则之前，为这些域名指定正常业务线路。'
+                  'Privacy 包含 Trackers、Analytics、Telemetry 和 WinSpy，按需选择合集或细则。')
+ROUTING_ORDER = ('如启用 Business Allow，请放在拦截规则之前。接着匹配 DNS 端点、APNs、HomeKit、中国区细则或 Foreign Direct，'
                  '然后匹配产品、品牌和用途分类，最后放 China。例如 Windows Update CN → Microsoft，Twitch → Amazon。'
                  'Gitlab 放在 China 前，可单独分流阿里云上的 GitLab 静态资源。')
 AGGREGATES = ({n for n, _, _ in MAIN} | {n for n, _, _ in FUNCTIONAL_MAIN}
@@ -390,7 +393,7 @@ def homepage(build):
               descriptions={name: description for name, _, description in FUNCTIONAL_MAIN}),
         '<a name="blocking"></a>',
         '## 🛡️ 放行与拦截汇总',
-        'Business Allow 保留 `user_rules.yaml` 指定的业务域名和子域，放在所有拦截规则之前。Privacy 包含 Trackers、Analytics、Telemetry 和 WinSpy，按需选择合集或细则。',
+        BLOCKING_GUIDE,
         table(build, ['Business Allow', *BLOCKS]),
         '<a name="direct"></a>',
         '## 🏠 直连汇总',
@@ -496,7 +499,7 @@ def client_readme(build, client):
               '## 可选网络分流',
               '按需指定线路。两组都不属于隐私拦截。' + ('文件内为直连，示例默认关闭。' if client == 'Quantumult-X' else ''),
               table(build, ROUTES, descriptions=ROUTE_DESCRIPTIONS, client=client, client_page=True),
-              '## 🛡️ 拦截集合', '先加载 Business Allow，保留业务线路。Privacy 包含 Trackers、Analytics、Telemetry 和 WinSpy，可选合集或细则。',
+              '## 🛡️ 拦截集合', BLOCKING_GUIDE,
               table(build, ['Business Allow', *BLOCKS], client=client, client_page=True),
               '[DNS 加速清单与异常应答过滤](../DNS/README.md) 仅用于解析设置。',
               '## 📋 平台细则',
@@ -591,7 +594,7 @@ def compatibility(build):
             if info['unrepresented']:
                 lines += [f'<details>\n<summary>{name} · {label(client)}：{len(info["unrepresented"])} 条</summary>\n\n```text\n' + '\n'.join(info['unrepresented']) + '\n```\n\n</details>']
     lines += ['## 去重与规则顺序',
-              '拦截集合各自去重，分流文件移除明确的拦截条目。Business Allow 必须先匹配，保留原有业务线路。宽泛父域保留正常平台业务，因此拦截订阅要先于总类、平台和直连订阅。总类与细则之间的包含关系保留，便于单独订阅。',
+              '拦截集合各自去重，分流文件移除明确的拦截条目。单独订阅 Ads 即可拦截广告。需要额外保护投放等业务时，可将 Business Allow 放在拦截规则之前，并按业务选择直连或代理。宽泛父域保留正常平台业务，因此拦截订阅要先于总类、平台和直连订阅。总类与细则之间的包含关系保留，便于单独订阅。',
               '品牌集合包含品牌根标签和登记的产品细则。同一客户端配置中，独立产品规则应排在品牌规则前；索引行顺序不会改变客户端的匹配优先级。规则按主机匹配，共用主机或同一主机下的网页路径无法精确分开。Apple CN 与 APNs 继续单独维护，使用品牌集合时应先放置相应地区或直连细则。',
               '关键词和正则可以覆盖很大范围。指定输入中的 `pcdn`、`mcdn`、`hcdn` 关键词会命中 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 等普通域名。构建排除不能安全避开放行子域的关键词和模式，原式及原因见各组报告。',
               'DNS CN 用于国内解析端点，DNS Intl 和 DoT 用于国际解析端点。HTTPDNS 是应用内置解析拦截。独立 DNS 配置见 [DNS](../DNS/README.md)。',
@@ -714,7 +717,8 @@ V2Fly 全文件和 category-* 的变化进入候选报告；SukkaW 变更信号�
 图标 URL 可供客户端使用；JSON 索引是本仓库统一清单，具体导入入口按客户端要求选择。
 ''')
     example = ['# Quantumult X 远程规则订阅示例', '# proxy 对应本机已有代理策略；直连使用 direct，拦截使用 reject。', '', '[filter_remote]']
-    example.append(f'{raw}/Quantumult-X/Business%20Allow.list, tag=Business Allow, update-interval=86400')
+    example.append('# 仅拦广告时无需启用 Business Allow。广告投放或需要优先放行业务域名时，可取消下一行的注释，保留各域名原有的直连或代理策略。')
+    example.append(f'# {raw}/Quantumult-X/Business%20Allow.list, tag=Business Allow, update-interval=86400')
     from block_sources import PRIVACY
     for name in BLOCKS:
         prefix = '# ' if name in PRIVACY else ''

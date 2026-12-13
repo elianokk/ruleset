@@ -220,11 +220,11 @@
     },
     "GeoSite.dat": {
       "source": "repository canonical rules",
-      "version": "377c4084c29b1ae4",
+      "version": "6a49825cbdaa1723",
       "source_url": "https://github.com/elianokk/ruleset",
       "license": "Component permissions in NOTICE.md and licenses/pcdn/; no global relicense",
-      "sha256": "377c4084c29b1ae40d6144739ba67ed2b89a50596271a050572ff3210a5366f6",
-      "size": 2683199,
+      "sha256": "6a49825cbdaa1723e3c1fb9ae4c985c4a040d1321812439cf6be6752e5c1600e",
+      "size": 2683200,
       "validation": {
         "service_and_category_groups": 1472,
         "domain_records": 141346,

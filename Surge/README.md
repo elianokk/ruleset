@@ -23,7 +23,7 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Google | 1,212 | Android、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google Music、Google News、Google Play、Google Scholar、Google Search、Google Trust Services、Polymer、V8、YouTube | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google.list) | 2026/12/13 |
+| Google | 1,212 | Android、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Play、Google Scholar、Google Search、Google Trust Services、Polymer、V8、YouTube、YouTube Music | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google.list) | 2026/12/13 |
 | Apple | 1,465 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Apple.list) | 2026/12/13 |
 | Amazon | 244 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Amazon.list) | 2026/12/13 |
 | Microsoft | 832 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Update CN、Xbox | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Microsoft.list) | 2026/12/13 |
@@ -63,9 +63,9 @@
 | Yahoo | 170 | Yahoo CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Yahoo.list) | 2026/12/13 |
 | SpaceX | 2 | Starlink | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SpaceX.list) | 2026/12/13 |
 
-先放 Business Allow，保留原业务线路。再放拦截、DNS 端点、APNs、HomeKit、中国区细则或 Foreign Direct，然后匹配产品、品牌和用途分类，最后放 China。例如 Windows Update CN → Microsoft，Twitch → Amazon。Gitlab 放在 China 前，可单独分流阿里云上的 GitLab 静态资源。同一主机下不同网页路径无法按域名分开。
+如启用 Business Allow，请放在拦截规则之前。接着匹配 DNS 端点、APNs、HomeKit、中国区细则或 Foreign Direct，然后匹配产品、品牌和用途分类，最后放 China。例如 Windows Update CN → Microsoft，Twitch → Amazon。Gitlab 放在 China 前，可单独分流阿里云上的 GitLab 静态资源。同一主机下不同网页路径无法按域名分开。
 
-**Google AI** 包含 Gemini、AI Studio、NotebookLM、DeepMind、Antigravity 和 AI Platform 等服务。旧 Gemini 链接继续更新，二选一即可。**Google Music** 匹配 YouTube Music 和旧版 Google 音乐入口。独立分流时，按 Google Music → YouTube → Google 排列。共用的音视频地址仍按 YouTube 或后续规则匹配。
+**Google AI** 包含 Gemini、AI Studio、NotebookLM、DeepMind、Antigravity 和 AI Platform 等服务。已订阅 Gemini 的用户可继续用原链接获取同一份规则，新订阅请选择 Google AI。**YouTube Music** 匹配 `music.youtube.com` 和旧入口 `music.google.com`。独立分流时，将 YouTube Music 放在 YouTube、Google 和 Media Intl 前面。共用的音视频地址仍按 YouTube 或后续规则匹配。
 
 ## 🧭 按业务用途
 
@@ -119,7 +119,7 @@
 
 ## 🛡️ 拦截集合
 
-先加载 Business Allow，保留业务线路。Privacy 包含 Trackers、Analytics、Telemetry 和 WinSpy，可选合集或细则。
+只拦广告时，订阅 **Ads** 即可。本仓库的拦截规则已排除 `user_rules.yaml` 中的域名及其子域。做广告投放或同时使用其他拦截列表时，可将 **Business Allow** 放在所有拦截规则之前，为这些域名指定正常业务线路。Privacy 包含 Trackers、Analytics、Telemetry 和 WinSpy，按需选择合集或细则。
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
@@ -643,7 +643,6 @@
 | Google Drive | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20Drive.list) | 2026/12/13 |
 | Google FCM | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20FCM.list) | 2026/12/13 |
 | Google Meet | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20Meet.list) | 2026/12/13 |
-| Google Music | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20Music.list) | 2026/12/13 |
 | Google News | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20News.list) | 2026/12/11 |
 | Google Play | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20Play.list) | 2026/12/13 |
 | Google Scholar | 75 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20Scholar.list) | 2026/12/13 |
@@ -1492,6 +1491,7 @@
 | YouMind | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/YouMind.list) | 2026/12/11 |
 | youquan | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/youquan.list) | 2026/12/11 |
 | YouTube | 176 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/YouTube.list) | 2026/12/11 |
+| YouTube Music | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/YouTube%20Music.list) | 2026/12/13 |
 | youzan | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/youzan.list) | 2026/12/11 |
 | yto-express | 43 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/yto-express.list) | 2026/12/11 |
 | yuanbei | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/yuanbei.list) | 2026/12/11 |

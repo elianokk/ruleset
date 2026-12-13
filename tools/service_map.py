@@ -175,7 +175,7 @@ DMM|DMM||dmm.com dmm.co.jp|intl
 Bilibili 港澳台/国际版|Bilibili Intl|bilibili||expat
 Spotify|Spotify|spotify||intl
 Apple Music|Apple Music|apple-music||intl
-YouTube Music|Google Music||music.youtube.com|intl
+YouTube Music|YouTube Music||music.youtube.com|intl
 Tidal|Tidal|tidal||intl
 Qobuz|Qobuz||qobuz.com|intl
 Deezer|Deezer|deezer||intl

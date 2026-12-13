@@ -74,6 +74,9 @@ if classification_path.exists() and manifest_path.exists() and dispositions_path
             assert by_name.get(member,{}).get('domain_rules',0)>0, f'missing brand product detail: {brand} / {member}'
     for product in business_catalog['products']:
         assert by_name.get(product['name'],{}).get('domain_rules',0)>0, f'empty brand product rule: {product["name"]}'
+    assert 'YouTube Music' in brand_rows['Google']['members']
+    assert 'Media Intl' in by_name['YouTube Music']['categories']
+    assert 'Google Music' not in by_name
     google_account=(repo/'.ruleset'/'canonical'/'Google Account.canonical.txt').read_text(encoding='utf-8').splitlines()
     google_drive=(repo/'.ruleset'/'canonical'/'Google Drive.canonical.txt').read_text(encoding='utf-8').splitlines()
     google_search=(repo/'.ruleset'/'canonical'/'Google Search.canonical.txt').read_text(encoding='utf-8').splitlines()

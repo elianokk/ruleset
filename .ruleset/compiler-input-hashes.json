@@ -17887,15 +17887,15 @@
     "input": "893314de234abd41f09440fdc12f71b0e82450181f9eff3fd87cfe096f85b764",
     "output_sha256": "ce08aa5e601f74ace8bbe7df19df108c51d9b7c01c7a9599eb161e764619a4e9"
   },
-  "Google Music:Mihomo": {
+  "YouTube Music:Mihomo": {
     "input": "ea608a46f6942e816afcc949c7fcdcf01d84f33d96be94e708d15394083fdc9a",
     "output_sha256": "fab0988dc56f3c94ba97cea42c0f87e9919be6bf70c398ecafc03a555d0ba0fe"
   },
-  "Google Music:Stash": {
+  "YouTube Music:Stash": {
     "input": "ea608a46f6942e816afcc949c7fcdcf01d84f33d96be94e708d15394083fdc9a",
     "output_sha256": "fab0988dc56f3c94ba97cea42c0f87e9919be6bf70c398ecafc03a555d0ba0fe"
   },
-  "Google Music:sing-box": {
+  "YouTube Music:sing-box": {
     "input": "65d687282c38030a115d62d20e324649a0be6f7225af572b97a3cdbbe96c86c4",
     "output_sha256": "e8a86e8d48f3ab079f7091dec33eac50c64e2195b89e29e523386d9a5bc3867d"
   }

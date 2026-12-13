@@ -5306,17 +5306,6 @@
     "status": "generated"
   },
   {
-    "name": "Google Music",
-    "categories": [
-      "Media Intl"
-    ],
-    "exact": 2,
-    "suffix": 0,
-    "domain_rules": 2,
-    "path": "canonical/Google Music.canonical.txt",
-    "status": "generated"
-  },
-  {
     "name": "Google News",
     "categories": [
       "News Intl"
@@ -13574,6 +13563,17 @@
     "suffix": 175,
     "domain_rules": 176,
     "path": "canonical/YouTube.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "YouTube Music",
+    "categories": [
+      "Media Intl"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/YouTube Music.canonical.txt",
     "status": "generated"
   },
   {

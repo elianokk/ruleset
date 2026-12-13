@@ -5803,7 +5803,7 @@
     {
       "category": "Media Intl",
       "requested_name": "YouTube Music",
-      "output_name": "Google Music",
+      "output_name": "YouTube Music",
       "status": "generated",
       "upstream_records": 0,
       "portable_rules": 2,
@@ -18791,7 +18791,6 @@
         "Google Drive",
         "Google FCM",
         "Google Meet",
-        "Google Music",
         "Google News",
         "Google Play",
         "Google Scholar",
@@ -18799,7 +18798,8 @@
         "Google Trust Services",
         "Polymer",
         "V8",
-        "YouTube"
+        "YouTube",
+        "YouTube Music"
       ]
     },
     {

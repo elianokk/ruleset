@@ -367,8 +367,15 @@ def verify_blocking(build, binary_cache, name):
         elif lines(path)!=[line.strip() for line in (baseline+''.join(v+'\n' for v in extra)).splitlines() if line.strip()]:
             fail(name+' text semantic mismatch: '+client)
     example=(ROOT/'Quantumult-X'/'订阅示例.conf').read_text('utf-8')
+    if name == 'Ads':
+        optional = [line for line in example.splitlines() if '/Business%20Allow.list' in line]
+        if len(optional) != 1 or not optional[0].startswith('# ') or 'force-policy=' in optional[0]:
+            fail('QX Business Allow must be optional and preserve per-domain routing')
+        if not any('/Ads.list,' in line and 'force-policy=reject' in line and not line.startswith('#')
+                   for line in example.splitlines()):
+            fail('QX Ads must be enabled with reject in the example')
     if not example.index('/Business%20Allow.list') < example.index('/'+name+'.list') < example.index('/Foreign%20Direct.list') < example.index('/China.list'):
-        fail('QX must apply Business Allow before blocking and CN exceptions before broad routes')
+        fail('QX must place optional Business Allow before blocking and CN exceptions before broad routes')
 
 if __name__=='__main__':
     try: main()

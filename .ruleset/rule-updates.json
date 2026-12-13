@@ -1817,10 +1817,6 @@
       "sha256": "0bc12053b977e97413d76138b6688c117d1271ccadf0316b054dcbf7f1ef4545",
       "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
-    "Google Music": {
-      "sha256": "7a25f830274dade69d7282042920b60429a3f420fd534ea12fcba2a62f143fc7",
-      "updated_at_utc": "2026-12-13T13:55:47.915323+00:00"
-    },
     "Google News": {
       "sha256": "822542d8918e48939b2cb3034ecfa6629710425f4025a63d91b00c54fa53bb6f",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -4672,6 +4668,10 @@
     "YouTube": {
       "sha256": "10721aeed141decb3ead157a87ff5b62ffc7c9854350c8a88dfb3f3daf292de1",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "YouTube Music": {
+      "sha256": "7a25f830274dade69d7282042920b60429a3f420fd534ea12fcba2a62f143fc7",
+      "updated_at_utc": "2026-12-13T14:22:50.947356+00:00"
     },
     "Youku": {
       "sha256": "76492e7df9f2fb943645b31d36d8041e80158a278e11d74c8f46a339b1228b04",
