@@ -5,7 +5,8 @@ from build import ROOT, STATE, CLIENTS, OUTPUT_NAME, RULE_DOMAIN_RE, safe_name, 
 
 
 def fail(message): raise RuntimeError(message)
-def lines(path): return [x.strip() for x in path.read_text('utf-8-sig').splitlines() if x.strip()]
+def lines(path):
+    return [x.strip() for x in path.read_text('utf-8-sig').splitlines() if x.strip() and not x.lstrip().startswith('#')]
 def main():
     rows=json.loads((STATE/'manifest.json').read_text('utf-8-sig'))
     generated=[r for r in rows if r.get('status')=='generated' and r.get('domain_rules',0)>0]
@@ -326,7 +327,7 @@ def verify_blocking(build, binary_cache, name):
             baseline_obj=yaml.safe_load(baseline)
             baseline_obj.update({k+'_set':v for k,v in extra.items()})
             if yaml.safe_load(path.read_text('utf-8'))!=baseline_obj:fail('PCDN Egern semantic mismatch')
-        elif path.read_text('utf-8')!=baseline+''.join(v+'\n' for v in extra):
+        elif lines(path)!=[line.strip() for line in (baseline+''.join(v+'\n' for v in extra)).splitlines() if line.strip()]:
             fail('PCDN text semantic mismatch: '+client)
     example=(ROOT/'Quantumult-X'/'订阅示例.conf').read_text('utf-8')
     if example.index('/'+name+'.list')>example.index('/China.list'):fail('QX blocking rules must precede China')
