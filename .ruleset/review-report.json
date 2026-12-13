@@ -13,7 +13,7 @@
       "reject": 0
     }
   },
-  "publication_check": "not-run",
+  "publication_check": "passed",
   "applied": [
     {
       "id": "dns-dns.alidns.com",
@@ -28,7 +28,22 @@
       "evidence": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L15"
       ],
-      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。",
+      "target_outputs": [
+        {
+          "name": "DNS CN",
+          "present": true
+        },
+        {
+          "name": "China-Native",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
     },
     {
       "id": "dns-dns.pub",
@@ -45,7 +60,22 @@
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/dnspod#L1",
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/volcengine#L133"
       ],
-      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。",
+      "target_outputs": [
+        {
+          "name": "DNS CN",
+          "present": true
+        },
+        {
+          "name": "China-Native",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
     },
     {
       "id": "dns-doh.pub",
@@ -62,7 +92,22 @@
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L86",
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/dnspod#L13"
       ],
-      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。",
+      "target_outputs": [
+        {
+          "name": "DNS CN",
+          "present": true
+        },
+        {
+          "name": "China-Native",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
     },
     {
       "id": "dns-dot.pub",
@@ -77,7 +122,22 @@
       "evidence": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/dnspod#L14"
       ],
-      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。",
+      "target_outputs": [
+        {
+          "name": "DNS CN",
+          "present": true
+        },
+        {
+          "name": "China-Native",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
     },
     {
       "id": "dns-sm2.doh.pub",
@@ -92,7 +152,22 @@
       "evidence": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L86"
       ],
-      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。",
+      "target_outputs": [
+        {
+          "name": "DNS CN",
+          "present": true
+        },
+        {
+          "name": "China-Native",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
     },
     {
       "id": "dns-dns.cfiec.net",
@@ -107,7 +182,22 @@
       "evidence": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L32"
       ],
-      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。",
+      "target_outputs": [
+        {
+          "name": "DNS CN",
+          "present": true
+        },
+        {
+          "name": "China-Native",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
     },
     {
       "id": "dns-doh.360.cn",
@@ -122,7 +212,22 @@
       "evidence": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L143"
       ],
-      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。",
+      "target_outputs": [
+        {
+          "name": "DNS CN",
+          "present": true
+        },
+        {
+          "name": "China-Native",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
     }
   ],
   "deferred": [
@@ -174,8 +279,18 @@
     }
   ],
   "rejected": [],
-  "event": "local",
-  "run_id": null,
-  "run_attempt": null,
-  "source_commit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c"
+  "event": "push",
+  "run_id": "49057409233",
+  "run_attempt": "1",
+  "category_ip_counts": {
+    "AI Intl": 3,
+    "Banks": 0,
+    "Crypto": 0,
+    "Games Intl": 0,
+    "Media Intl": 0,
+    "News Intl": 0,
+    "Payments Intl": 162,
+    "Social Intl": 14
+  },
+  "unpublished_approvals": []
 }

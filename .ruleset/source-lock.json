@@ -469,9 +469,9 @@
     },
     "classification": "rebuilt",
     "manual_review_decisions": 10,
-    "event": "local",
-    "run_id": null,
-    "run_attempt": null,
+    "event": "push",
+    "run_id": "49057409233",
+    "run_attempt": "1",
     "new_category_tags": [],
     "dnsmasq": {
       "mode": "fresh",
@@ -505,6 +505,7 @@
       "only_in_v2fly_count": 0,
       "only_in_metacube_count": 374,
       "content_mismatch_count": 78,
+      "candidate_count": 484,
       "report": ".ruleset/metacube-diff.json"
     },
     "new_service_candidates": 0
