@@ -463,7 +463,7 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "e39e02027d0c1b4de96c4167362deb403fd099b2",
+      "commit": "64a10e9aa1e5b7a364facd7f427097b894656d34",
       "counts": {
         "ads": 3575,
         "trackers": 1313,
@@ -494,17 +494,17 @@
     "classification": "rebuilt",
     "manual_review_decisions": 13,
     "event": "push",
-    "run_id": "49128106856",
+    "run_id": "49150274373",
     "run_attempt": "1",
     "new_category_tags": [],
     "dnsmasq": {
       "mode": "fresh",
-      "coverage_missing": 94739,
-      "domains": 107870,
-      "sha256": "f84cccfec532bd5918be80e0dcab33a6559f73347b87e5ce09a42e403303f4f0",
+      "coverage_missing": 94701,
+      "domains": 107832,
+      "sha256": "446b9989e451ed1ca9c3d5d78cb8bc7081aa594cd8c255ec4c53c066bbd50582",
       "role": "DNS-only policies and difference report",
       "lineage_group": "dnsmasq_china",
-      "commit": "a1d0af0dba014c461a8f545418951e4e6e0e7bd7"
+      "commit": "b44ef0e836079f8064f0ba2e2e23839659795c8a"
     },
     "sukka": {
       "repository": "SukkaW/Surge",
@@ -566,7 +566,7 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "e39e02027d0c1b4de96c4167362deb403fd099b2",
+      "commit": "64a10e9aa1e5b7a364facd7f427097b894656d34",
       "counts": {
         "ads": 3575,
         "trackers": 1313,

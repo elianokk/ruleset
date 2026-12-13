@@ -152,7 +152,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 解析清单 | 条数 | 文件 |
 | :---: | :---: | :---: |
-| DNS Accelerate CN | 107,729 | [TXT](../DNS/DNS%20Accelerate%20CN.txt) · [JSON](../DNS/DNS%20Accelerate%20CN.json) · [MRS](../DNS/DNS%20Accelerate%20CN.mrs) · [SRS](../DNS/DNS%20Accelerate%20CN.srs) |
+| DNS Accelerate CN | 107,691 | [TXT](../DNS/DNS%20Accelerate%20CN.txt) · [JSON](../DNS/DNS%20Accelerate%20CN.json) · [MRS](../DNS/DNS%20Accelerate%20CN.mrs) · [SRS](../DNS/DNS%20Accelerate%20CN.srs) |
 | Apple DNS CN | 161 | [TXT](../DNS/Apple%20DNS%20CN.txt) · [JSON](../DNS/Apple%20DNS%20CN.json) · [MRS](../DNS/Apple%20DNS%20CN.mrs) · [SRS](../DNS/Apple%20DNS%20CN.srs) |
 | Google DNS CN | 70 | [TXT](../DNS/Google%20DNS%20CN.txt) · [JSON](../DNS/Google%20DNS%20CN.json) · [MRS](../DNS/Google%20DNS%20CN.mrs) · [SRS](../DNS/Google%20DNS%20CN.srs) |
 | DNS Hijacking | 165 | [CONF](../DNS/DNS%20Hijacking.conf) |

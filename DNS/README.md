@@ -18,7 +18,7 @@ DNS Intl 和 DoH 目前列出的域名和 IP 相同，DoT 也使用其中部分�
 
 | 解析清单 | 条数 | 文件 |
 | :---: | :---: | :---: |
-| DNS Accelerate CN | 107,729 | [TXT](DNS%20Accelerate%20CN.txt) · [JSON](DNS%20Accelerate%20CN.json) · [MRS](DNS%20Accelerate%20CN.mrs) · [SRS](DNS%20Accelerate%20CN.srs) |
+| DNS Accelerate CN | 107,691 | [TXT](DNS%20Accelerate%20CN.txt) · [JSON](DNS%20Accelerate%20CN.json) · [MRS](DNS%20Accelerate%20CN.mrs) · [SRS](DNS%20Accelerate%20CN.srs) |
 | Apple DNS CN | 161 | [TXT](Apple%20DNS%20CN.txt) · [JSON](Apple%20DNS%20CN.json) · [MRS](Apple%20DNS%20CN.mrs) · [SRS](Apple%20DNS%20CN.srs) |
 | Google DNS CN | 70 | [TXT](Google%20DNS%20CN.txt) · [JSON](Google%20DNS%20CN.json) · [MRS](Google%20DNS%20CN.mrs) · [SRS](Google%20DNS%20CN.srs) |
 | DNS Hijacking | 165 | [CONF](DNS%20Hijacking.conf) |
