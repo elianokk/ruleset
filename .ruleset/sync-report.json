@@ -11,7 +11,7 @@
     "branch": "main",
     "commit": "01f6aae8be822cb2477370ce0503d088b742196a",
     "archive_sha256": "b7fd5c89db0d5a2e3da7f08c428881e4cf749f5599200857dc87006c7b11f39f",
-    "role": "mandatory user_rules; reviewed force-block hosts; business_allow is audit only",
+    "role": "user_rules feed Ads and optional Business Allow; reviewed force-block hosts; business_allow is audit only",
     "lineage_group": "agh_rules_cn_editorial",
     "traceable": true,
     "independent_confirmation": false,
@@ -414,28 +414,18 @@
         "missing_domains": []
       },
       "Antigravity": {
-        "output_name": "Gemini",
+        "output_name": "Google AI",
         "upstream_records": 41,
         "domain_records": 41,
         "ip_records": 0,
         "other_records": 0,
         "other_rules": [],
-        "missing_domain_records": 2,
+        "missing_domain_records": 1,
         "approved_domain_records": 0,
-        "candidate_domain_records": 2,
+        "candidate_domain_records": 1,
         "deferred_domain_records": 0,
         "rejected_domain_records": 0,
         "missing_domains": [
-          {
-            "payload_index": 4,
-            "raw": "DOMAIN,aiplatform.googleapis.com",
-            "kind": "DOMAIN",
-            "value": "aiplatform.googleapis.com",
-            "options": [],
-            "supported": true,
-            "status": "candidate",
-            "output_name": "Gemini"
-          },
           {
             "payload_index": 26,
             "raw": "DOMAIN,oauth2.googleapis.com",
@@ -444,7 +434,7 @@
             "options": [],
             "supported": true,
             "status": "candidate",
-            "output_name": "Gemini"
+            "output_name": "Google AI"
           }
         ]
       }
@@ -495,7 +485,7 @@
   "classification": "rebuilt",
   "manual_review_decisions": 13,
   "event": "push",
-  "run_id": "49116426275",
+  "run_id": "49128106856",
   "run_attempt": "1",
   "new_category_tags": [],
   "dnsmasq": {
