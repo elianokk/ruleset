@@ -436,18 +436,18 @@ def client_readme(build, client):
     save(f'{client}/README.md', '\n\n'.join(_paragraph_blocks(lines)))
 
 def catalog(build):
+    headings = ['规则', '规则条数', *map(label, CLIENTS)]
     lines = ['<a name="top"></a>', '# 完整规则索引', '右键复制链接即可',
              '[返回首页](README.md) · [↓ 底部](#bottom)',
-             '| 规则 | 规则条数 | 订阅 | 更新时间 |', '| --- | ---: | --- | --- |']
+             '| ' + ' | '.join(headings) + ' |', '| ' + ' | '.join(['---'] * len(headings)) + ' |']
     priority = {n: i for i, n in enumerate(list(BLOCKS) + [n for n, _ in DIRECT] + [n for n, _, _ in MAIN])}
     for row in sorted(build['rules'], key=lambda r: (priority.get(r['name'], 99), r['name'].casefold())):
-        subscriptions = []
+        cells = [row['name'], f'{row["total"]:,}']
         for client in CLIENTS:
             links = subscription(build, client, row['name'], compact=True)
             links = links.replace('[DOMAIN](', '[DOM](').replace('[IP-CIDR](', '[IP](')
             links = links.replace('[MRS 域名](', '[DOM](').replace(' | ', ' · ')
-            subscriptions.append(f'<strong>{html.escape(label(client))}</strong> {links}')
-        cells = [row['name'], f'{row["total"]:,}', '<br>'.join(subscriptions), build['rule_update_dates'][row['name']]]
+            cells.append(links)
         lines.append('| ' + ' | '.join(markdown_cell(value) for value in cells) + ' |')
     lines += ['<a name="bottom"></a>', '[↑ 顶部](#top) · [返回首页](README.md)']
     save('CATALOG.md', '\n\n'.join(_paragraph_blocks(lines)))

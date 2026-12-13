@@ -83,22 +83,24 @@ class MRSSubscriptionTableTests(unittest.TestCase):
                 if client == 'Mihomo':
                     self.assertIn('../icons/Mihomo.png', text)
 
-    def test_catalog_preserves_clients_encoded_urls_and_last_column_date(self):
+    def test_catalog_has_one_column_per_client_and_no_date(self):
         self.build['rules'].append({'name': 'J.P. Morgan & Co', 'total': 1, 'categories': []})
-        self.build['rule_update_dates'] = {row['name']: '2026/12/13' for row in self.build['rules']}
         with tempfile.TemporaryDirectory() as tmp, patch.object(docs, 'ROOT', Path(tmp)):
             docs.catalog(self.build)
             text = (Path(tmp) / 'CATALOG.md').read_text('utf-8')
         self.assertIn('# 完整规则索引', text)
         self.assertIn('右键复制链接即可', text)
         self.assertNotIn('当前共', text)
-        self.assertIn('| 规则 | 规则条数 | 订阅 | 更新时间 |', text)
-        row = next(line for line in text.splitlines() if line.startswith('| China |'))
-        self.assertEqual(len(re.split(r'(?<!\\)\|', row)), 6)
-        self.assertTrue(row.endswith('| 2026/12/13 |'))
-        for client in docs.CLIENTS:
-            self.assertIn(f'<strong>{docs.label(client)}</strong>', row)
-            self.assertIn(f'/{client}/China', row)
+        self.assertNotIn('更新时间', text)
+        header, separator, *rows = [line for line in text.splitlines() if line.startswith('|')]
+        self.assertEqual(header, '| 规则 | 规则条数 | ' + ' | '.join(map(docs.label, docs.CLIENTS)) + ' |')
+        self.assertEqual(separator.count(':---:'), len(docs.CLIENTS) + 2)
+        for row in rows:
+            cells = re.split(r'(?<!\\)\|', row)[1:-1]
+            self.assertEqual(len(cells), len(docs.CLIENTS) + 2)
+            for client, cell in zip(docs.CLIENTS, cells[2:]):
+                self.assertIn(f'/{client}/', cell)
+        row = next(line for line in rows if line.startswith('| China |'))
         self.assertIn('[DOM](', row)
         self.assertIn('[IP](', row)
         self.assertNotIn('[DOMAIN](', text)
