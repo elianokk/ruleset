@@ -481,35 +481,26 @@
   "product_candidates": {
     "Google": [
       "blogspot",
-      "dart",
-      "fastlane",
       "google-registry",
       "kaggle",
-      "opensourceinsights",
-      "polymer",
-      "v8"
+      "opensourceinsights"
     ],
     "Apple": [
-      "apple-update",
-      "beats",
-      "itunes"
+      "apple-update"
     ],
     "Amazon": [
       "wholefoodsmarket"
-    ],
-    "Microsoft": [
-      "msn"
     ]
   },
   "classification": "rebuilt",
   "manual_review_decisions": 13,
   "event": "push",
-  "run_id": "49102036209",
+  "run_id": "49116426275",
   "run_attempt": "1",
   "new_category_tags": [],
   "dnsmasq": {
     "mode": "fresh",
-    "coverage_missing": 94768,
+    "coverage_missing": 94739,
     "domains": 107870,
     "sha256": "f84cccfec532bd5918be80e0dcab33a6559f73347b87e5ce09a42e403303f4f0",
     "role": "DNS-only policies and difference report",
