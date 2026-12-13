@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 1127
+# Rule Count: 1128
 
 host,abematv.akamaized.net,proxy
 host,agb9r0ad.qllfkl.com,proxy
@@ -94,6 +94,7 @@ host,linear-abematv.akamaized.net,proxy
 host,mobilelive-hamivideo.cdn.hinet.net,proxy
 host,msh.amazon.co.uk,proxy
 host,music.amazon.com,proxy
+host,music.google.com,proxy
 host,nbbb1bb7.pmhcjk.com,proxy
 host,ntdfreemobile-tgc.cdn.hinet.net,proxy
 host,ntdfreepc-tgc.cdn.hinet.net,proxy

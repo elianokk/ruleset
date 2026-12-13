@@ -21,6 +21,7 @@ BRAND_CATEGORIES = {'Brand Services', 'Brand Bundles'}
 PROXY_CATEGORIES = INTL_CATEGORIES | FUNCTIONAL_CATEGORIES | BRAND_CATEGORIES | {'Finance Intl'}
 DIRECT_CATEGORIES = {'China-Native', 'Foreign Direct', 'China', 'Domestic aggregate'}
 OUTPUT_NAME = {'News Intl': 'News-Intl'}
+COMPAT_ALIASES = {'Gemini': 'Google AI'}
 RULE_DOMAIN_RE = re.compile(r'(?=.{1,253}$)[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)*\Z')
 DOMAIN_RE = re.compile(r'(?=.{1,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\Z')
 
@@ -342,7 +343,7 @@ def main() -> int:
         previous_direct = read_scopes(client_dir, DIRECT) if (STATE / 'build-manifest.json').exists() else {}
         rows = load_rows()
         by_name = {r['name']: r for r in rows}
-        by_name['China']['ip_cidr'] = china_cidrs
+        by_name['China-Native']['ip_cidr'] = china_cidrs
         from ip_rules import load_platform_cidrs, attach_platform_cidrs
         platform_cidrs, platform_ip_sources = load_platform_cidrs(offline=args.offline)
         category_ip_counts = attach_platform_cidrs(rows, platform_cidrs)
@@ -486,7 +487,7 @@ def main() -> int:
                         compiled_count['srs'] += 1
                     hash_state[f'{outname}:{client}'] = {'input': digest, 'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
                 else:
-                    write_if_changed(target, render_for_client(client, ex, su, policy, ip_cidrs, ip_no_resolve=name != 'China', domain_policies=row.get('qx_domain_policies')))
+                    write_if_changed(target, render_for_client(client, ex, su, policy, ip_cidrs, ip_no_resolve=name not in {'China', 'China-Native'}, domain_policies=row.get('qx_domain_policies')))
             artifacts = {client: [safe + ext] for client, ext in CLIENTS.items()}
             artifacts['sing-box'].append(safe + '.json')
             if extra:

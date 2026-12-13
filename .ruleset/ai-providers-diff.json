@@ -79,28 +79,18 @@
       "missing_domains": []
     },
     "Antigravity": {
-      "output_name": "Gemini",
+      "output_name": "Google AI",
       "upstream_records": 41,
       "domain_records": 41,
       "ip_records": 0,
       "other_records": 0,
       "other_rules": [],
-      "missing_domain_records": 2,
+      "missing_domain_records": 1,
       "approved_domain_records": 0,
-      "candidate_domain_records": 2,
+      "candidate_domain_records": 1,
       "deferred_domain_records": 0,
       "rejected_domain_records": 0,
       "missing_domains": [
-        {
-          "payload_index": 4,
-          "raw": "DOMAIN,aiplatform.googleapis.com",
-          "kind": "DOMAIN",
-          "value": "aiplatform.googleapis.com",
-          "options": [],
-          "supported": true,
-          "status": "candidate",
-          "output_name": "Gemini"
-        },
         {
           "payload_index": 26,
           "raw": "DOMAIN,oauth2.googleapis.com",
@@ -109,7 +99,7 @@
           "options": [],
           "supported": true,
           "status": "candidate",
-          "output_name": "Gemini"
+          "output_name": "Google AI"
         }
       ]
     }

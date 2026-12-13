@@ -1,12 +1,31 @@
 from __future__ import annotations
 import json, re, sys, hashlib
 from pathlib import Path
-from build import ROOT, STATE, CLIENTS, OUTPUT_NAME, RULE_DOMAIN_RE, safe_name, ancestors, digest_rules, FORMAT_VERSION, valid_host
+from build import ROOT, STATE, CLIENTS, COMPAT_ALIASES, OUTPUT_NAME, compact, RULE_DOMAIN_RE, safe_name, ancestors, digest_rules, FORMAT_VERSION, valid_host
 
 
 def fail(message): raise RuntimeError(message)
 def lines(path):
     return [x.strip() for x in path.read_text('utf-8-sig').splitlines() if x.strip() and not x.lstrip().startswith('#')]
+
+
+def verify_direct(payload, national):
+    native, foreign, china = map(payload, ('China-Native', 'Foreign Direct', 'China'))
+    for name, rule in [('China-Native', native), ('China', china)]:
+        missing = set(national) - set(rule.get('ip_cidr', []))
+        if missing:
+            fail(f'{name} missing {len(missing)} national CIDRs: {sorted(missing)[:3]}')
+    def combined(key):
+        return set(native.get(key, [])) | set(foreign.get(key, []))
+    if set(national) <= set(foreign.get('ip_cidr', [])):
+        fail('Foreign Direct inherited the national IP list')
+    if set(china.get('ip_cidr', [])) != combined('ip_cidr'):
+        fail('China IPs differ from China-Native + Foreign Direct')
+    domains = compact(combined('domain'), combined('domain_suffix'))
+    if domains != (sorted(china.get('domain', [])), sorted(china.get('domain_suffix', []))):
+        fail('China domains differ from China-Native + Foreign Direct')
+
+
 def main():
     rows=json.loads((STATE/'manifest.json').read_text('utf-8-sig'))
     generated=[r for r in rows if r.get('status')=='generated' and r.get('domain_rules',0)>0]
@@ -37,7 +56,11 @@ def main():
     if fingerprints(sources) != fingerprints(build.get('platform_ip_sources', [])):
         fail('Platform IP sources differ from locked snapshots')
     platform_rows = load_rows()
-    next(r for r in platform_rows if r['name'] == 'China')['ip_cidr'] = china_cidrs
+    verify_direct(payload, china_cidrs)
+    for alias, target in COMPAT_ALIASES.items():
+        if payload(alias) != payload(target) or expected[alias]['routing'] != expected[target]['routing']:
+            fail(f'{alias} is no longer equivalent to {target}')
+    next(r for r in platform_rows if r['name'] == 'China-Native')['ip_cidr'] = china_cidrs
     category_counts = attach_platform_cidrs(platform_rows, platform_networks)
     if category_counts != build.get('category_ip_counts'): fail('Category IP aggregation report mismatch')
     expected_ips = {r['output_name']: set(r.get('ip_cidr', [])) for r in platform_rows}
@@ -68,7 +91,6 @@ def main():
         portable=source_obj['rules'][0]
         want_exact=set(portable.get('domain',[]));want_suffix=set(portable.get('domain_suffix',[]))
         want_ip=set(portable.get('ip_cidr',[]))
-        if outname=='China' and not set(china_cidrs) <= want_ip: fail('China missing locked national IP ranges')
         if any(b.declared_match(d) for b in blockers for d in want_exact) or any(b.declared_match(d,suffix=True) for b in blockers for d in want_suffix):
             fail('Blocking domain reappeared in routing rules: '+outname)
         for client,ext in CLIENTS.items():
@@ -121,6 +143,8 @@ def main():
             domain_kinds=('DOMAIN,','DOMAIN-SUFFIX,','host,','host-suffix,')
             ip_kinds=('IP-CIDR,','IP-CIDR6,','ip-cidr,','ip6-cidr,')
             positions=[i for i,line in enumerate(raw_lines) if line.startswith(ip_kinds)]
+            if outname in {'China', 'China-Native'} and any('no-resolve' in raw_lines[i] for i in positions):
+                fail(f'{client}/{path.name}: national IP rules must allow resolution')
             domain_positions=[i for i,line in enumerate(raw_lines) if line.startswith(domain_kinds)]
             if positions and domain_positions and min(positions)<max(domain_positions): fail(f'{client}/{path.name}: IP rules must follow domain rules')
             if client in {'Surge','Shadowrocket','Loon'}:

@@ -1457,5 +1457,16 @@
     "final_url": "https://www.westpac.com.au/",
     "title": "Westpac - Personal, Business and Corporate Banking",
     "reason": "对照站点标题或明确同品牌跳转；仅精确官网主机，不声称覆盖 API/CDN 或完整平台"
+  },
+  "music.youtube.com": {
+    "hosts": [
+      "music.youtube.com",
+      "music.google.com"
+    ],
+    "scope": "exact_host_only",
+    "evidence_url": "https://music.google.com/",
+    "final_url": "https://music.youtube.com/",
+    "title": "YouTube Music",
+    "reason": "旧音乐入口跳转至 YouTube Music。仅匹配这两个主机，保留 YouTube 共用的媒体、登录和 API 地址。"
   }
 }

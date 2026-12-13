@@ -3,7 +3,7 @@ import argparse, datetime as dt, hashlib, html, json, os, re, subprocess
 from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
-from build import ROOT, STATE, SOURCE_URL, CLIENTS, write_if_changed
+from build import ROOT, STATE, SOURCE_URL, CLIENTS, COMPAT_ALIASES, write_if_changed
 
 MAIN = [('AI Intl', 'AI Intl', '国际 AI 平台与开发者服务'),
         ('Games Intl', 'Games Intl', '国际游戏平台、游戏服务与社区'),
@@ -13,9 +13,13 @@ MAIN = [('AI Intl', 'AI Intl', '国际 AI 平台与开发者服务'),
         ('Payments Intl', 'Payments Intl', '国际支付、收单、电子钱包与汇款服务'),
         ('Crypto', 'Crypto', '加密资产平台、钱包与相关网络服务'),
         ('Banks', 'Banks', '各国和地区的知名银行服务，排除中国大陆')]
-DIRECT = [('China', '本土与外国企业大陆业务的直连合集'),
-          ('China-Native', '中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单'),
-          ('Foreign Direct', '外国企业在中国大陆运营的业务')]
+DIRECT = [('China', 'China-Native 与 Foreign Direct 的并集'),
+          ('China-Native', '大陆本土业务域名、全国 IPv4 和 IPv6 网段及本土服务地址'),
+          ('Foreign Direct', '外国企业在中国大陆运营的业务域名和已确认的服务地址')]
+DIRECT_GUIDE = ('只需本土业务和大陆网段直连，选 **China-Native**。同时直连外国企业中国区业务，选 **China**。'
+                '大陆网段也可能包含外企服务器。要为外企业务单独选线路，请将 **Foreign Direct** 或品牌 CN 细则放在 **China-Native** 前面。')
+GOOGLE_GUIDE = ('**Google AI** 包含 Gemini、AI Studio、NotebookLM、DeepMind、Antigravity 和 AI Platform 等服务。旧 Gemini 链接继续更新，二选一即可。'
+                '**Google Music** 匹配 YouTube Music 和旧版 Google 音乐入口。独立分流时，按 Google Music → YouTube → Google 排列。共用的音视频地址仍按 YouTube 或后续规则匹配。')
 from block_sources import NAMES as BLOCKS
 from network_sources import ROUTES
 ROUTE_DESCRIPTIONS = {'PrivateTracker': '私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接',
@@ -180,7 +184,7 @@ def table(build, names, *, descriptions=None, client=None, client_page=False):
     return '\n'.join(result)
 
 def fine_rows(build, category=None):
-    return sorted((r for r in build['rules'] if r['name'] not in AGGREGATES and
+    return sorted((r for r in build['rules'] if r['name'] not in AGGREGATES and r['name'] not in COMPAT_ALIASES and
                    (category is None or category in r['categories'])), key=lambda r: r['name'].casefold())
 
 
@@ -377,6 +381,7 @@ def homepage(build):
         '## 🏷️ 品牌订阅',
         '品牌合集覆盖已登记的产品、中国区细则和可确认的目标网段。' + ROUTING_ORDER,
         '例如将 App Store、Siri 放在 Apple 前面，其他 Apple 服务继续使用 Apple 的线路。FaceTime 和 iMessage 共享部分通信服务，HomeKit 仅匹配客户端可见的局域网配件发现名称。',
+        GOOGLE_GUIDE,
         table(build, BRAND_NAMES, descriptions=brand_descriptions(build)),
         '<a name="business"></a>',
         f'## 🧭 业务用途汇总（{len(FUNCTIONAL_MAIN)}）',
@@ -389,7 +394,7 @@ def homepage(build):
         table(build, ['Business Allow', *BLOCKS]),
         '<a name="direct"></a>',
         '## 🏠 直连汇总',
-        '统一直连可用 China。分开管理可用 China-Native 和 Foreign Direct。全国 IP 库只放在 China，拆分订阅只带各自服务的地址。',
+        DIRECT_GUIDE,
         table(build, [name for name, _ in DIRECT], descriptions=dict(DIRECT)),
         '<a name="network"></a>',
         '## 🌐 网络服务与 DNS',
@@ -482,12 +487,12 @@ def client_readme(build, client):
               table(build, BRAND_NAMES,
                     descriptions=brand_descriptions(build),
                     client=client, client_page=True),
-              ROUTING_ORDER + '同一主机下不同网页路径无法按域名分开。',
+              ROUTING_ORDER + '同一主机下不同网页路径无法按域名分开。', GOOGLE_GUIDE,
               '## 🧭 按业务用途',
               table(build, [name for name, _, _ in FUNCTIONAL_MAIN],
                     descriptions={name: description for name, _, description in FUNCTIONAL_MAIN},
                     client=client, client_page=True),
-              '## 🏠 直连集合', table(build, [n for n, _ in DIRECT], client=client, client_page=True),
+              '## 🏠 直连集合', DIRECT_GUIDE, table(build, [n for n, _ in DIRECT], client=client, client_page=True),
               '## 可选网络分流',
               '按需指定线路。两组都不属于隐私拦截。' + ('文件内为直连，示例默认关闭。' if client == 'Quantumult-X' else ''),
               table(build, ROUTES, descriptions=ROUTE_DESCRIPTIONS, client=client, client_page=True),
@@ -511,6 +516,8 @@ def catalog(build):
         ['Business Allow', *BLOCKS, *ROUTES] + [n for n, _ in DIRECT] + [n for n, _, _ in MAIN]
         + [n for n, _, _ in FUNCTIONAL_MAIN] + BRAND_NAMES)}
     for row in sorted(build['rules'], key=lambda r: (priority.get(r['name'], 99), r['name'].casefold())):
+        if row['name'] in COMPAT_ALIASES:
+            continue
         cells = [row['name'], f'{row["total"]:,}']
         for client in CLIENTS:
             links = subscription(build, client, row['name'], compact=True)
@@ -721,7 +728,8 @@ V2Fly 全文件和 category-* 的变化进入候选报告；SukkaW 变更信号�
     for name, _, _ in MAIN:
         example.append(f'{raw}/Quantumult-X/{quote(name, safe="")}.list, tag={name}, force-policy=proxy, update-interval=86400')
     example.append(f'{raw}/Quantumult-X/China.list, tag=China, force-policy=direct, update-interval=86400')
-    example += ['', '# 已在前面启用 Foreign Direct，拆分时只需用 China-Native 替换 China。']
+    example += ['', '# 只直连本土业务和全国网段时，停用 Foreign Direct 和 China，启用下方 China-Native。',
+                '# 若需单独指定外企中国区线路，将 Foreign Direct 放在 China-Native 之前。']
     example.append(f'# {raw}/Quantumult-X/China-Native.list, tag=China-Native, force-policy=direct, update-interval=86400')
     save('Quantumult-X/订阅示例.conf', '\n'.join(example))
 
@@ -772,6 +780,7 @@ def ip_coverage(build):
         lines.append('')
     lines += ['## DNS 解析策略', '', '前三份清单按域名选择解析器。DNS Hijacking 中的 IP 只用于识别异常应答。', '', dns_table(build, '../DNS/'), '',
               '## 覆盖范围', '',
+              '- ' + DIRECT_GUIDE,
               '- Apple 的品牌网段覆盖部分 APNs 和支付网关地址。单独分流时先放 APNs、Apple CN、Apple Pay，再放 Apple。Apple Pay 地址用于网站服务端访问生产网关。',
               '- HomeKit 仅覆盖可见的 `_hap._tcp.local` 发现名称。FaceTime 和 iMessage 的共享推送、身份服务和媒体流无法仅凭域名完全拆开。',
               '- Google 扣除 Google Cloud 客户网段。Amazon 当前只收录 AWS Chime 会议地址。Cloudflare 当前只收录公共解析器地址。',

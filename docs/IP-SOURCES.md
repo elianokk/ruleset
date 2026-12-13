@@ -32,7 +32,7 @@
 
 ### China IPv4/IPv6 CIDR
 
-China 规则的 IP 部分取自 Loyalsoldier/geoip 同一锁定提交的 `text/cn.txt`，不是从 `Country.mmdb` 反向抽取，也不是根据域名解析结果临时生成。当前快照为 **5,431 条 CIDR：4,139 条 IPv4、1,292 条 IPv6**；每次构建的实际数量以 `.ruleset/cache/loyalsoldier-cn-cidrs.json` 和构建清单为准。
+China-Native 和 China 的全国 IPv4、IPv6 网段取自 Loyalsoldier/geoip 同一锁定提交的 `text/cn.txt`，不是从 `Country.mmdb` 反向抽取，也不是根据域名解析结果临时生成。当前快照为 **5,431 条 CIDR：4,139 条 IPv4、1,292 条 IPv6**；每次构建的实际数量以 `.ruleset/cache/loyalsoldier-cn-cidrs.json` 和构建清单为准。
 
 解析器逐行用标准 IP 地址库严格解析，拒绝非法或非规范 CIDR，去重并按 IP 版本、网络地址和前缀长度排序；要求同时含 IPv4、IPv6，并设数量下限。与上次成功快照相比骤减超过 10% 时构建失败，保留旧快照供审计，避免空文件或上游故障把正式规则清空。离线构建只读已保存且有来源提交及 SHA-256 的缓存，不会临时访问网络。
 
@@ -62,7 +62,7 @@ China 规则的 IP 部分取自 Loyalsoldier/geoip 同一锁定提交的 `text/c
 | [Stripe](https://stripe.com/files/ips/ips_api.json) | API 目标，不含 Webhook | Stripe、Payments Intl、Finance |
 | [公共 DNS](../tools/dns_policy.py) | 国内、Google、Cloudflare、Quad9 的固定解析地址。地址可由多种 DNS 协议共用 | 国内地址归 DNS CN，国际地址归 DNS Intl、DoH、DoT。Google 和 Cloudflare 各自收录自家地址 |
 
-- **直连**。China-Native 包含本土服务的目标地址，Foreign Direct 包含外国企业中国区服务地址。China 合并这两组与全国地理网段。国家库不会向下灌入任一细则。
+- **直连**。China-Native 包含中国大陆本土业务域名、全国 IPv4 和 IPv6 网段以及本土服务地址。Foreign Direct 包含外国企业中国区业务域名和已确认的服务地址。China 是两者的并集。全国网段也可能覆盖外企在大陆的服务器。如需另选线路，先匹配 Foreign Direct 或品牌 CN 细则。
 - **品牌和用途**。品牌合并已登记的产品及地区地址。按用途只汇入相应服务的地址，例如 Google Meet 进入通信，Google 的其余品牌网段不跟入。国内规则优先于品牌规则。
 - **放行与拦截**。仅使用确认的匹配条件。共享地址不整段放行或拒绝。`DNS Hijacking` 内的异常应答地址仅供解析器过滤。
 - **每日刷新**。平台地址快照和元数据在 [platform-ips](../.ruleset/cache/platform-ips/)。保留规范化地址、源 URL、原文与快照各自的 SHA-256 和时间。某项服务任一地址族条数缩减超过 20% 或拉取失败时，最多沿用 14 天内校验通过的快照。缓存缺损或过期将阻止发布。
@@ -76,7 +76,7 @@ IP 候选不会静默并入正式规则。当前候选清单保留来源、提�
 
 1. 从 build manifest 读取 China CIDR 使用的上游提交，下载 `text/cn.txt` 及该提交下的数据库文件。
 2. 检查上游校验和、CIDR 规范性、重复项、IPv4/IPv6 完整性和数量变化；失败即停止正式构建，不覆盖最后一次成功缓存。
-3. 将国家 CIDR 放入 `China`，将平台目标地址放入对应细则，再按分类成员关系汇总到品牌、用途和地区。域名与 IP 分别计数，汇总条数为两者相加。
+3. 将全国 CIDR 放入 `China-Native`，与 `Foreign Direct` 合并生成 `China`，将平台目标地址放入对应细则，再按分类成员关系汇总到品牌、用途和地区。域名与 IP 分别计数，汇总条数为两者相加。
 4. 对有 IP 成员的客户端产物，域名规则排在 IP 规则之前。不会把 IP 条目排序到域名段中间。
 5. 用 Mihomo 编译器生成 MRS、用 sing-box 编译器生成 SRS，再反向解码比对域名集合与 IP 覆盖范围；编译器合并相邻 CIDR 不算丢失，范围扩大或缩小均失败；文本/YAML 格式按客户端语法生成，并验证规则集合、计数及顺序。
 6. 最后生成 README、完整索引、文件计数、缓存和 Geo manifest；任一关键校验失败，Actions 不发布本轮产物。
@@ -98,7 +98,7 @@ IP 候选不会静默并入正式规则。当前候选清单保留来源、提�
 
 `no-resolve` 是客户端在路由时如何处理尚未解析域名的选项，不是 IP/CIDR 地址自身的属性。Quantumult X 的订阅行带动作，因此能在其规则行中明确保留 `no-resolve`。Mihomo MRS、sing-box SRS 等二进制规则集只保存匹配成员；相应选项需要在客户端引用规则集的路由规则上设置。其他纯规则集格式同样不能假装所有客户端都支持同一种行内写法。
 
-当前 China IP 集合不带 `no-resolve`，与“地理 IP 直接匹配”的既定口径一致。平台固定 IP 的来源记录保留原始参数；输出只在该客户端格式能正确表达时保留行内选项，不能表达时由客户端引用层处理。IP 匹配不等于网络可达性测试，也不代表该地址一定在中国大陆可直连。
+当前 China-Native 和 China 的 IP 规则均不带 `no-resolve`，与“地理 IP 直接匹配”的既定口径一致。平台固定 IP 的来源记录保留原始参数；输出只在该客户端格式能正确表达时保留行内选项，不能表达时由客户端引用层处理。IP 匹配不等于网络可达性测试，也不代表该地址一定在中国大陆可直连。
 
 ## 6. 校验与失败保护
 

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 1127
+# Rule Count: 1128
 
 DOMAIN,abematv.akamaized.net
 DOMAIN,agb9r0ad.qllfkl.com
@@ -94,6 +94,7 @@ DOMAIN,linear-abematv.akamaized.net
 DOMAIN,mobilelive-hamivideo.cdn.hinet.net
 DOMAIN,msh.amazon.co.uk
 DOMAIN,music.amazon.com
+DOMAIN,music.google.com
 DOMAIN,nbbb1bb7.pmhcjk.com
 DOMAIN,ntdfreemobile-tgc.cdn.hinet.net
 DOMAIN,ntdfreepc-tgc.cdn.hinet.net

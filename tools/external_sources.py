@@ -22,7 +22,7 @@ AGH_REPOSITORY = 'DMaiGit/agh-rules-cn'
 AI_REPOSITORY = 'zfdang/clash-ruleset-ai-providers'
 AGH_FILES = ('rules.txt', 'user_rules.yaml', 'watchlist.txt', 'business_allow.yaml', 'gen-own-ruleset.py')
 AI_FILES = ('AIProviders.yaml', 'OpenAI.yaml', 'Anthropic.yaml', 'Antigravity.yaml', 'scripts/build.py', 'README.md')
-AI_OUTPUT_NAMES = {'OpenAI': 'OpenAI', 'Anthropic': 'Anthropic', 'Antigravity': 'Gemini'}
+AI_OUTPUT_NAMES = {'OpenAI': 'OpenAI', 'Anthropic': 'Anthropic', 'Antigravity': 'Google AI'}
 AI_RULE_KINDS = {'DOMAIN', 'DOMAIN-SUFFIX', 'DOMAIN-KEYWORD', 'DOMAIN-REGEX', 'IP-CIDR', 'IP-CIDR6', 'IP-ASN'}
 AI_IP_RULE_KINDS = {'IP-CIDR', 'IP-CIDR6', 'IP-ASN'}
 

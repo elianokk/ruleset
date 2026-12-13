@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-13T13:38:59.882112+00:00",
+  "built_at_utc": "2026-12-13T13:55:47.915323+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -13,9 +13,9 @@
     "mode": "cached"
   },
   "source_valid_domain_count": 44611,
-  "event": "push",
-  "github_run_id": "49116426275",
-  "github_run_attempt": "1",
+  "event": "local",
+  "github_run_id": null,
+  "github_run_attempt": null,
   "added_to_China_Native": 44543,
   "foreign_direct_preserved_count": 11,
   "held_conflict_count": 57,
@@ -12240,7 +12240,7 @@
       ]
     }
   },
-  "generated_rule_sets": 1470,
+  "generated_rule_sets": 1472,
   "client_formats": {
     "Mihomo": ".mrs",
     "Stash": ".mrs",
@@ -12252,8 +12252,8 @@
     "sing-box": ".srs"
   },
   "compiled_this_run": {
-    "mrs": 0,
-    "srs": 0
+    "mrs": 6,
+    "srs": 6
   },
   "retained_source_removed_domains": 0,
   "life_cycle_policy": {
@@ -13201,13 +13201,13 @@
         "AI Intl"
       ],
       "routing": "proxy",
-      "exact_count": 78,
+      "exact_count": 133,
       "suffix_count": 197,
-      "domain_count": 275,
+      "domain_count": 330,
       "ip_cidr_count": 3,
       "ip_cidr4_count": 2,
       "ip_cidr6_count": 1,
-      "total": 278,
+      "total": 333,
       "client_artifacts": {
         "Mihomo": [
           "AI Intl.mrs",
@@ -21798,10 +21798,10 @@
       "exact_count": 14,
       "suffix_count": 47677,
       "domain_count": 47691,
-      "ip_cidr_count": 9,
-      "ip_cidr4_count": 5,
-      "ip_cidr6_count": 4,
-      "total": 47700,
+      "ip_cidr_count": 5440,
+      "ip_cidr4_count": 4144,
+      "ip_cidr6_count": 1296,
+      "total": 53131,
       "client_artifacts": {
         "Mihomo": [
           "China-Native.mrs",
@@ -30388,16 +30388,17 @@
       "name": "Gemini",
       "canonical_name": "Gemini",
       "categories": [
-        "AI Intl"
+        "AI Intl",
+        "Brand Services"
       ],
       "routing": "proxy",
-      "exact_count": 22,
+      "exact_count": 77,
       "suffix_count": 35,
-      "domain_count": 57,
+      "domain_count": 112,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 57,
+      "total": 112,
       "client_artifacts": {
         "Mihomo": [
           "Gemini.mrs"
@@ -31105,6 +31106,49 @@
       }
     },
     {
+      "name": "Google AI",
+      "canonical_name": "Google AI",
+      "categories": [
+        "AI Intl",
+        "Brand Services"
+      ],
+      "routing": "proxy",
+      "exact_count": 77,
+      "suffix_count": 35,
+      "domain_count": 112,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 112,
+      "client_artifacts": {
+        "Mihomo": [
+          "Google AI.mrs"
+        ],
+        "Stash": [
+          "Google AI.mrs"
+        ],
+        "Surge": [
+          "Google AI.list"
+        ],
+        "Loon": [
+          "Google AI.lsr"
+        ],
+        "Quantumult-X": [
+          "Google AI.list"
+        ],
+        "Egern": [
+          "Google AI.yaml"
+        ],
+        "Shadowrocket": [
+          "Google AI.list"
+        ],
+        "sing-box": [
+          "Google AI.srs",
+          "Google AI.json"
+        ]
+      }
+    },
+    {
       "name": "Google Account",
       "canonical_name": "Google Account",
       "categories": [
@@ -31356,6 +31400,48 @@
         "sing-box": [
           "Google Meet.srs",
           "Google Meet.json"
+        ]
+      }
+    },
+    {
+      "name": "Google Music",
+      "canonical_name": "Google Music",
+      "categories": [
+        "Media Intl"
+      ],
+      "routing": "proxy",
+      "exact_count": 2,
+      "suffix_count": 0,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "Google Music.mrs"
+        ],
+        "Stash": [
+          "Google Music.mrs"
+        ],
+        "Surge": [
+          "Google Music.list"
+        ],
+        "Loon": [
+          "Google Music.lsr"
+        ],
+        "Quantumult-X": [
+          "Google Music.list"
+        ],
+        "Egern": [
+          "Google Music.yaml"
+        ],
+        "Shadowrocket": [
+          "Google Music.list"
+        ],
+        "sing-box": [
+          "Google Music.srs",
+          "Google Music.json"
         ]
       }
     },
@@ -39267,13 +39353,13 @@
         "Media Intl"
       ],
       "routing": "proxy",
-      "exact_count": 126,
+      "exact_count": 127,
       "suffix_count": 1001,
-      "domain_count": 1127,
+      "domain_count": 1128,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 1127,
+      "total": 1128,
       "client_artifacts": {
         "Mihomo": [
           "Media Intl.mrs"

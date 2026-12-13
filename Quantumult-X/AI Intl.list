@@ -1,15 +1,22 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 278
+# Rule Count: 333
 
+host,africa-south1-aiplatform.googleapis.com,proxy
+host,ai.google,proxy
 host,ai.google.dev,proxy
 host,aicode.clients.google.com,proxy
 host,aicode.clients6.google.com,proxy
+host,aiplatform.eu.rep.googleapis.com,proxy
+host,aiplatform.googleapis.com,proxy
+host,aiplatform.mtls.googleapis.com,proxy
+host,aiplatform.us.rep.googleapis.com,proxy
 host,alkalicore-pa.clients.google.com,proxy
 host,alkalicore-pa.clients6.google.com,proxy
 host,alkalimakersuite-pa.clients.google.com,proxy
 host,alkalimakersuite-pa.clients6.google.com,proxy
+host,alkalimakersuiteapplets.pa.clients6.google.com,proxy
 host,anthropic-com.ghost.io,proxy
 host,anthropic.auth0.com,proxy
 host,anthropic.com.cdn.cloudflare.net,proxy
@@ -25,7 +32,19 @@ host,appsgenaiserver-pa.clients.google.com,proxy
 host,appsgenaiserver-pa.clients6.google.com,proxy
 host,appsgenaiserver-pa.googleapis.com,proxy
 host,ar-genai.graph.meta.com,proxy
+host,asia-east1-aiplatform.googleapis.com,proxy
+host,asia-east2-aiplatform.googleapis.com,proxy
+host,asia-northeast1-aiplatform.googleapis.com,proxy
+host,asia-northeast2-aiplatform.googleapis.com,proxy
+host,asia-northeast3-aiplatform.googleapis.com,proxy
+host,asia-south1-aiplatform.googleapis.com,proxy
+host,asia-south2-aiplatform.googleapis.com,proxy
+host,asia-southeast1-aiplatform.googleapis.com,proxy
+host,asia-southeast2-aiplatform.googleapis.com,proxy
+host,asia-southeast3-aiplatform.googleapis.com,proxy
 host,augmentcode.com,proxy
+host,australia-southeast1-aiplatform.googleapis.com,proxy
+host,australia-southeast2-aiplatform.googleapis.com,proxy
 host,bfl.ai,proxy
 host,bolt.new,proxy
 host,browser-intake-us5-datadoghq.com,proxy
@@ -35,7 +54,23 @@ host,copilot-proxy.githubusercontent.com,proxy
 host,copilot-workspace.githubnext.com,proxy
 host,copilotprodattachments.blob.core.windows.net,proxy
 host,daily-cloudcode-pa.googleapis.com,proxy
+host,eu-aiplatform.googleapis.com,proxy
+host,europe-central2-aiplatform.googleapis.com,proxy
+host,europe-north1-aiplatform.googleapis.com,proxy
+host,europe-north2-aiplatform.googleapis.com,proxy
+host,europe-southwest1-aiplatform.googleapis.com,proxy
+host,europe-west1-aiplatform.googleapis.com,proxy
+host,europe-west10-aiplatform.googleapis.com,proxy
+host,europe-west12-aiplatform.googleapis.com,proxy
+host,europe-west15-aiplatform.googleapis.com,proxy
+host,europe-west2-aiplatform.googleapis.com,proxy
+host,europe-west3-aiplatform.googleapis.com,proxy
+host,europe-west4-aiplatform.googleapis.com,proxy
+host,europe-west6-aiplatform.googleapis.com,proxy
+host,europe-west8-aiplatform.googleapis.com,proxy
+host,europe-west9-aiplatform.googleapis.com,proxy
 host,fireworks.ai,proxy
+host,gemini.app.google,proxy
 host,geminiweb-pa.clients.google.com,proxy
 host,geminiweb-pa.clients6.google.com,proxy
 host,genai-hatch-realtime.facebook.com,proxy
@@ -45,8 +80,13 @@ host,ideogram.ai,proxy
 host,imagine.meta.com,proxy
 host,inflection.ai,proxy
 host,lumalabs.ai,proxy
+host,me-central1-aiplatform.googleapis.com,proxy
+host,me-central2-aiplatform.googleapis.com,proxy
+host,me-west1-aiplatform.googleapis.com,proxy
 host,meta-ai-realtime.facebook.com,proxy
 host,node.hatch.one,proxy
+host,northamerica-northeast1-aiplatform.googleapis.com,proxy
+host,northamerica-northeast2-aiplatform.googleapis.com,proxy
 host,notebooklm-pa.googleapis.com,proxy
 host,notebooklm.googleapis.com,proxy
 host,openai-api.arkoselabs.com,proxy
@@ -67,6 +107,8 @@ host,runwayml.com,proxy
 host,sambanova.ai,proxy
 host,scale.com,proxy
 host,servd-anthropic-website.b-cdn.net,proxy
+host,southamerica-east1-aiplatform.googleapis.com,proxy
+host,southamerica-west1-aiplatform.googleapis.com,proxy
 host,stability.ai,proxy
 host,suno.ai,proxy
 host,suno.com,proxy
@@ -74,6 +116,19 @@ host,sydney.bing.com,proxy
 host,together.ai,proxy
 host,together.xyz,proxy
 host,udio.com,proxy
+host,us-aiplatform.googleapis.com,proxy
+host,us-central1-aiplatform.googleapis.com,proxy
+host,us-central2-aiplatform.googleapis.com,proxy
+host,us-east1-aiplatform.googleapis.com,proxy
+host,us-east4-aiplatform.googleapis.com,proxy
+host,us-east5-aiplatform.googleapis.com,proxy
+host,us-east7-aiplatform.googleapis.com,proxy
+host,us-south1-aiplatform.googleapis.com,proxy
+host,us-west1-aiplatform.googleapis.com,proxy
+host,us-west2-aiplatform.googleapis.com,proxy
+host,us-west3-aiplatform.googleapis.com,proxy
+host,us-west4-aiplatform.googleapis.com,proxy
+host,us-west8-aiplatform.googleapis.com,proxy
 host,webchannel-alkalimakersuite-pa.clients.google.com,proxy
 host,webchannel-alkalimakersuite-pa.clients6.google.com,proxy
 host,www.augmentcode.com,proxy

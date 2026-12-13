@@ -1,0 +1,2 @@
+DOMAIN,music.google.com
+DOMAIN,music.youtube.com

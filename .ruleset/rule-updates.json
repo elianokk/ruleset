@@ -90,8 +90,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "AI Intl": {
-      "sha256": "7e0d94f6691f6b7b8de67a0af874ce4a5e7bf0d6632e1f55bfa02e8902c7a123",
-      "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
+      "sha256": "4fff6dae370a7ff1757d7c35e6d932c2fc9502aa4f79b5491620dfac63b73235",
+      "updated_at_utc": "2026-12-13T13:55:47.915323+00:00"
     },
     "AJ Bell": {
       "sha256": "20a777a5f810b210bc6b3d3d684d462f019c781f3a4dfb2772a718697dca2dc6",
@@ -906,8 +906,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "China-Native": {
-      "sha256": "07acab1d25ee6ce32a70dfa830d4003321adf8625a660db8abcedf5ecde150a1",
-      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
+      "sha256": "3cb090ce7f19ea1514be1ff4bf0745aeeff9d7db53e95a563ac0d209ef1a1886",
+      "updated_at_utc": "2026-12-13T13:55:47.915323+00:00"
     },
     "Chip": {
       "sha256": "78c2eae3cec4c7387fdf745c94b302e6975572bfbb9915fe0bb65e349701e46c",
@@ -1722,8 +1722,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Gemini": {
-      "sha256": "af0e515dc48b612ead24aa4ffd29a87a710f347b59bb682afe9d5c02dad78244",
-      "updated_at_utc": "2026-12-12T08:28:41.524552+00:00"
+      "sha256": "d134e7b96fd0aab994cff5157ce5c6844aa3feda47a550f6a6da3ed3012a0102",
+      "updated_at_utc": "2026-12-13T13:55:47.915323+00:00"
     },
     "Gemini Exchange": {
       "sha256": "85f90ebaa222bf0ddd6cb6ce49db8544090249ce32461c02886fb126c19343a9",
@@ -1789,6 +1789,10 @@
       "sha256": "12a6070951d68d0a41ce1159b959fbfab9a968c7a95b34ce1be5a075c0c93990",
       "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
     },
+    "Google AI": {
+      "sha256": "d134e7b96fd0aab994cff5157ce5c6844aa3feda47a550f6a6da3ed3012a0102",
+      "updated_at_utc": "2026-12-13T13:55:47.915323+00:00"
+    },
     "Google Account": {
       "sha256": "74748594e0ed75a167ea48cdc1aeb91664b6dd331fcc7b32ab73b596fbcd4cb6",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
@@ -1812,6 +1816,10 @@
     "Google Meet": {
       "sha256": "0bc12053b977e97413d76138b6688c117d1271ccadf0316b054dcbf7f1ef4545",
       "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
+    },
+    "Google Music": {
+      "sha256": "7a25f830274dade69d7282042920b60429a3f420fd534ea12fcba2a62f143fc7",
+      "updated_at_utc": "2026-12-13T13:55:47.915323+00:00"
     },
     "Google News": {
       "sha256": "822542d8918e48939b2cb3034ecfa6629710425f4025a63d91b00c54fa53bb6f",
@@ -2566,8 +2574,8 @@
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Media Intl": {
-      "sha256": "9ed22d984589c02c98bf18bce96f7a199453882ba5f485f4820774699473cc29",
-      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
+      "sha256": "024f32d79bcdc0dc0e9d63cf21e838f5c2f956d8cc7da519332de8a10d9dfbff",
+      "updated_at_utc": "2026-12-13T13:55:47.915323+00:00"
     },
     "Mediachinesegroup": {
       "sha256": "adb6f8a214b5174a2ac896d88248e4e39cd59c45fbb25f0f0434eab9e53b9cc8",

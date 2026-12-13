@@ -63,14 +63,24 @@ def check_routing(directory):
         'China': {'airbnb.cn', 'miniso.com', 'aliyuncs.com'},
         'China-Native': {'airbnb.cn', 'miniso.com', 'aliyuncs.com'},
     }
+    for product, category in [('Google AI', 'AI Intl'), ('Google Music', 'Media Intl')]:
+        scopes = read_scopes(directory, [product, category])
+        if find_unexplained_shrink({product: scopes[product]}, {product: scopes[category]}):
+            raise ValueError(f'{category} is missing {product} domains')
+    required['Google AI'] = {'gemini.google.com', 'aistudio.google.com', 'notebooklm.google.com',
+                             'deepmind.google', 'antigravity.google', 'generativelanguage.googleapis.com',
+                             'aiplatform.googleapis.com', 'asia-southeast1-aiplatform.googleapis.com'}
+    required['Google Music'] = {'music.youtube.com', 'music.google.com'}
     excluded = {
+        'Google AI': {'www.google.com', 'oauth2.googleapis.com', 'storage.googleapis.com', 'gemini.com'},
+        'Google Music': {'www.youtube.com', 'youtubei.googleapis.com', 'play.google.com', 'r1.googlevideo.com'},
         'NVIDIA': {'huggingface.co'}, 'Cloudflare': {'workers.dev', 'pages.dev', 'r2.dev'},
         'Communication': {'ton.org', 'toncenter.com'}, 'Apple': {'unrelated.akadns.net'},
         'E-commerce': {'airbnb.cn', 'miniso.com'}, 'ByteDance': {'tiktok.com'},
     }
     scopes = read_scopes(directory, required.keys() | excluded.keys())
     for name, values in required.items():
-        expected = {('exact' if name == 'Gitlab' else 'suffix', v) for v in values}
+        expected = {('exact' if name in {'Gitlab', 'Google AI', 'Google Music'} else 'suffix', v) for v in values}
         lost = find_unexplained_shrink({name: expected}, scopes)
         if lost:
             raise ValueError(f'Missing required routing: {lost}')

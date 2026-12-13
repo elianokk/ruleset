@@ -3,11 +3,15 @@
   "moved_to_blocking": [],
   "missing_products": [],
   "brands_checked": 39,
-  "products_checked": 124,
+  "products_checked": 125,
   "identical_subscriptions": [
     [
       "DNS Intl",
       "DoH"
+    ],
+    [
+      "Gemini",
+      "Google AI"
     ],
     [
       "Talkatone",

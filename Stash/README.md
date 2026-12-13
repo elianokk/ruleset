@@ -10,10 +10,10 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 278 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl-IP.mrs) | 2026/12/13 |
+| AI Intl | 333 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl-IP.mrs) | 2026/12/13 |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Games%20Intl.mrs) | 2026/12/11 |
 | News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/News-Intl.mrs) | 2026/12/12 |
-| Media Intl | 1,127 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Media%20Intl.mrs) | 2026/12/13 |
+| Media Intl | 1,128 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Media%20Intl.mrs) | 2026/12/13 |
 | Social Intl | 866 | 国际社交、即时通信与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Social%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Social%20Intl-IP.mrs) | 2026/12/13 |
 | Payments Intl | 875 | 国际支付、收单、电子钱包与汇款服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Payments%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Payments%20Intl-IP.mrs) | 2026/12/13 |
 | Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Crypto.mrs) | 2026/12/13 |
@@ -23,7 +23,7 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Google | 1,212 | Android、Dart、Fastlane、Firebase、Flutter、Gemini、Gmail、Golang、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Play、Google Scholar、Google Search、Google Trust Services、Polymer、V8、YouTube | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google-IP.mrs) | 2026/12/13 |
+| Google | 1,212 | Android、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google Music、Google News、Google Play、Google Scholar、Google Search、Google Trust Services、Polymer、V8、YouTube | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google-IP.mrs) | 2026/12/13 |
 | Apple | 1,465 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple-IP.mrs) | 2026/12/13 |
 | Amazon | 244 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Amazon.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Amazon-IP.mrs) | 2026/12/13 |
 | Microsoft | 832 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Update CN、Xbox | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Microsoft.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Microsoft-IP.mrs) | 2026/12/13 |
@@ -65,6 +65,8 @@
 
 先放 Business Allow，保留原业务线路。再放拦截、DNS 端点、APNs、HomeKit、中国区细则或 Foreign Direct，然后匹配产品、品牌和用途分类，最后放 China。例如 Windows Update CN → Microsoft，Twitch → Amazon。Gitlab 放在 China 前，可单独分流阿里云上的 GitLab 静态资源。同一主机下不同网页路径无法按域名分开。
 
+**Google AI** 包含 Gemini、AI Studio、NotebookLM、DeepMind、Antigravity 和 AI Platform 等服务。旧 Gemini 链接继续更新，二选一即可。**Google Music** 匹配 YouTube Music 和旧版 Google 音乐入口。独立分流时，按 Google Music → YouTube → Google 排列。共用的音视频地址仍按 YouTube 或后续规则匹配。
+
 ## 🧭 按业务用途
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
@@ -98,10 +100,12 @@
 
 ## 🏠 直连集合
 
+只需本土业务和大陆网段直连，选 **China-Native**。同时直连外国企业中国区业务，选 **China**。大陆网段也可能包含外企服务器。要为外企业务单独选线路，请将 **Foreign Direct** 或品牌 CN 细则放在 **China-Native** 前面。
+
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
 | China | 53,590 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-IP.mrs) | 2026/12/13 |
-| China-Native | 47,700 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native-IP.mrs) | 2026/12/13 |
+| China-Native | 53,131 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native-IP.mrs) | 2026/12/13 |
 | Foreign Direct | 461 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Foreign%20Direct.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Foreign%20Direct-IP.mrs) | 2026/12/13 |
 
 ## 可选网络分流
@@ -612,7 +616,6 @@
 | geetest | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/geetest.mrs) | 2026/12/11 |
 | GeForce NOW | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GeForce%20NOW.mrs) | 2026/12/11 |
 | Gemfury | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gemfury.mrs) | 2026/12/13 |
-| Gemini | 57 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gemini.mrs) | 2026/12/12 |
 | Gemini Exchange | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gemini%20Exchange.mrs) | 2026/12/11 |
 | getui | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/getui.mrs) | 2026/12/13 |
 | Ggsel | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ggsel.mrs) | 2026/12/13 |
@@ -634,11 +637,13 @@
 | Golang | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Golang.mrs) | 2026/12/13 |
 | Goodreads | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Goodreads.mrs) | 2026/12/11 |
 | Google Account | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Account.mrs) | 2026/12/13 |
+| Google AI | 112 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20AI.mrs) | 2026/12/13 |
 | Google CN | 21 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20CN.mrs) | 2026/12/13 |
 | Google Docs | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Docs.mrs) | 2026/12/13 |
 | Google Drive | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Drive.mrs) | 2026/12/13 |
 | Google FCM | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20FCM.mrs) | 2026/12/13 |
 | Google Meet | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Meet.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Meet-IP.mrs) | 2026/12/13 |
+| Google Music | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Music.mrs) | 2026/12/13 |
 | Google News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20News.mrs) | 2026/12/11 |
 | Google Play | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Play.mrs) | 2026/12/13 |
 | Google Scholar | 75 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Scholar.mrs) | 2026/12/13 |

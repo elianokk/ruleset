@@ -190,7 +190,7 @@
       "members": [
         "Google News",
         "YouTube",
-        "Gemini",
+        "Google Music",
         "Android",
         "Firebase",
         "Flutter",
@@ -471,6 +471,225 @@
     }
   ],
   "products": [
+    {
+      "brand": "Google",
+      "name": "Google AI",
+      "categories": [
+        "AI Intl"
+      ],
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "africa-south1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "aiplatform.eu.rep.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "aiplatform.mtls.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "aiplatform.us.rep.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "asia-east1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "asia-east2-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "asia-northeast1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "asia-northeast2-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "asia-northeast3-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "asia-south1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "asia-south2-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "asia-southeast1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "asia-southeast2-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "asia-southeast3-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "australia-southeast1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "australia-southeast2-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "eu-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "europe-central2-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "europe-north1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "europe-north2-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "europe-southwest1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "europe-west1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "europe-west10-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "europe-west12-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "europe-west15-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "europe-west2-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "europe-west3-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "europe-west4-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "europe-west6-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "europe-west8-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "europe-west9-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "me-central1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "me-central2-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "me-west1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "northamerica-northeast1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "northamerica-northeast2-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "southamerica-east1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "southamerica-west1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "us-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "us-central1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "us-central2-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "us-east1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "us-east4-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "us-east5-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "us-east7-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "us-south1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "us-west1-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "us-west2-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "us-west3-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "us-west4-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "us-west8-aiplatform.googleapis.com"
+        }
+      ],
+      "evidence_url": "https://aiplatform.googleapis.com/$discovery/rest?version=v1",
+      "evidence_note": "Google AI Platform API v1（20261209）的全球、mTLS 和地区服务地址，排除预发布环境。仅匹配指定主机。"
+    },
     {
       "brand": "Google",
       "name": "Google Account",

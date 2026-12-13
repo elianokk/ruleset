@@ -89,6 +89,34 @@ class PlatformIPTests(unittest.TestCase):
         self.assertNotEqual(canonical_cidr_set(['8.8.8.0/31']),canonical_cidr_set(['8.8.8.1/32']))
 
 
+class DirectPublicationTests(unittest.TestCase):
+    def setUp(self):
+        self.national = ['1.0.1.0/24', '2400:3200::/32']
+        self.rules = {
+            'China-Native': {'domain_suffix': ['example.cn'], 'ip_cidr': self.national.copy()},
+            'Foreign Direct': {'domain': ['cn.example.com', 'cn.example.cn'], 'ip_cidr': ['1.2.3.4/32']},
+            'China': {'domain': ['cn.example.com'], 'domain_suffix': ['example.cn'],
+                      'ip_cidr': self.national + ['1.2.3.4/32']},
+        }
+
+    def test_union_accepts_compacted_domains(self):
+        from verify import verify_direct
+        verify_direct(self.rules.__getitem__, self.national)
+
+    def test_publication_rejects_misplaced_networks_and_incomplete_union(self):
+        from verify import verify_direct
+        for name, field, wrong, error in [
+            ('China-Native', 'ip_cidr', ['223.5.5.5/32'], 'China-Native missing'),
+            ('China', 'ip_cidr', ['1.0.1.0/24', '1.2.3.4/32'], 'China missing'),
+            ('China', 'ip_cidr', self.national, 'China IPs differ'),
+            ('Foreign Direct', 'ip_cidr', self.national, 'Foreign Direct inherited'),
+            ('China', 'domain', ['other.example.com'], 'China domains differ'),
+        ]:
+            with self.subTest(name=name, error=error), patch.dict(self.rules[name], {field: wrong}):
+                with self.assertRaisesRegex(RuntimeError, error):
+                    verify_direct(self.rules.__getitem__, self.national)
+
+
 class ServiceCoverageTests(unittest.TestCase):
     def test_brand_keeps_own_product_and_regional_networks_without_backflow(self):
         from build import INTL_CATEGORIES
@@ -100,8 +128,8 @@ class ServiceCoverageTests(unittest.TestCase):
                  {'name': 'Product', 'categories': ['Brand Services', 'Communication']},
                  {'name': 'Communication', 'categories': ['Communication']},
                  {'name': 'Brand CN', 'categories': ['Foreign Direct']},
-                 {'name': 'China', 'categories': ['China', 'China-Native', 'Domestic aggregate'], 'ip_cidr': ['1.0.1.0/24']},
-                 {'name': 'China-Native', 'categories': ['China-Native', 'Domestic aggregate']},
+                 {'name': 'China', 'categories': ['China', 'China-Native', 'Domestic aggregate']},
+                 {'name': 'China-Native', 'categories': ['China-Native', 'Domestic aggregate'], 'ip_cidr': ['1.0.1.0/24', '2400:3200::/32']},
                  {'name': 'Foreign Direct', 'categories': ['Foreign Direct', 'Domestic aggregate']},
                  {'name': 'DNS CN', 'categories': ['China-Native']}]
         with patch('build.BUSINESS_CATALOG', catalog):
@@ -110,9 +138,9 @@ class ServiceCoverageTests(unittest.TestCase):
         self.assertEqual(ips['Brand'], {'8.8.8.8/32', '9.9.9.9/32', '1.2.3.4/32'})
         self.assertEqual(ips['Communication'], {'9.9.9.9/32'})
         self.assertFalse(ips['CDN'])
-        self.assertEqual(ips['China-Native'], ips['DNS CN'])
+        self.assertEqual(ips['China-Native'], ips['DNS CN'] | {'1.0.1.0/24', '2400:3200::/32'})
         self.assertEqual(ips['Foreign Direct'], ips['Brand CN'])
-        self.assertEqual(ips['China'], ips['DNS CN'] | {'1.0.1.0/24', '1.2.3.4/32'})
+        self.assertEqual(ips['China'], ips['China-Native'] | ips['Foreign Direct'])
 
     def test_apple_pay_uses_only_production_and_keeps_chinese_gateway_separate(self):
         from ip_rules import parse_platform_cidrs

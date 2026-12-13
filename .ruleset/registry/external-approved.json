@@ -207,7 +207,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "ai.google.dev",
     "repository": "caller-supplied",
@@ -216,7 +216,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "aicode.googleapis.com",
     "repository": "caller-supplied",
@@ -225,7 +225,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "aida.googleapis.com",
     "repository": "caller-supplied",
@@ -234,7 +234,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "aisandbox-pa.googleapis.com",
     "repository": "caller-supplied",
@@ -243,7 +243,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "aistudio.google.com",
     "repository": "caller-supplied",
@@ -252,7 +252,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "alkalicore-pa.clients6.google.com",
     "repository": "caller-supplied",
@@ -261,7 +261,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "alkalimakersuite-pa.clients6.google.com",
     "repository": "caller-supplied",
@@ -270,7 +270,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "antigravity-pa.googleapis.com",
     "repository": "caller-supplied",
@@ -279,7 +279,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "antigravity.google.com",
     "repository": "zfdang/clash-ruleset-ai-providers",
@@ -290,7 +290,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "antigravity.googleapis.com",
     "repository": "caller-supplied",
@@ -299,7 +299,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "appsgenaiserver-pa.clients6.google.com",
     "repository": "caller-supplied",
@@ -308,7 +308,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "appsgenaiserver-pa.googleapis.com",
     "repository": "caller-supplied",
@@ -317,7 +317,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "bard.google.com",
     "repository": "caller-supplied",
@@ -326,7 +326,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "cloudaicompanion.googleapis.com",
     "repository": "caller-supplied",
@@ -335,7 +335,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "cloudcode-pa.googleapis.com",
     "repository": "caller-supplied",
@@ -344,7 +344,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "daily-cloudcode-pa.googleapis.com",
     "repository": "caller-supplied",
@@ -353,7 +353,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "deepmind.com",
     "repository": "caller-supplied",
@@ -362,7 +362,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "deepmind.google",
     "repository": "caller-supplied",
@@ -371,7 +371,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "geller-pa.googleapis.com",
     "repository": "caller-supplied",
@@ -380,7 +380,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "gemini.google.com",
     "repository": "caller-supplied",
@@ -389,7 +389,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "geminiweb-pa.clients6.google.com",
     "repository": "caller-supplied",
@@ -398,7 +398,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "generativeai.google",
     "repository": "caller-supplied",
@@ -407,7 +407,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "generativelanguage.googleapis.com",
     "repository": "caller-supplied",
@@ -416,7 +416,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "jules.google.com",
     "repository": "caller-supplied",
@@ -425,7 +425,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "makersuite.google.com",
     "repository": "caller-supplied",
@@ -434,7 +434,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "notebooklm-pa.googleapis.com",
     "repository": "caller-supplied",
@@ -443,7 +443,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "notebooklm.google.com",
     "repository": "caller-supplied",
@@ -452,7 +452,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "notebooklm.googleapis.com",
     "repository": "caller-supplied",
@@ -461,7 +461,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "proactivebackend-pa.googleapis.com",
     "repository": "caller-supplied",
@@ -470,7 +470,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "robinfrontend-pa.googleapis.com",
     "repository": "caller-supplied",
@@ -479,7 +479,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "exact",
     "value": "webchannel-alkalimakersuite-pa.clients6.google.com",
     "repository": "caller-supplied",
@@ -488,7 +488,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "suffix",
     "value": "ai.studio",
     "repository": "caller-supplied",
@@ -497,7 +497,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "suffix",
     "value": "antigravity-unleash.goog",
     "repository": "caller-supplied",
@@ -506,7 +506,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "suffix",
     "value": "antigravity.google",
     "repository": "caller-supplied",
@@ -515,7 +515,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "suffix",
     "value": "flow.google",
     "repository": "caller-supplied",
@@ -524,7 +524,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "suffix",
     "value": "gemini.google",
     "repository": "caller-supplied",
@@ -533,7 +533,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "suffix",
     "value": "gemma.ai",
     "repository": "caller-supplied",
@@ -542,7 +542,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "suffix",
     "value": "jules.google",
     "repository": "caller-supplied",
@@ -551,7 +551,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "suffix",
     "value": "labs.google",
     "repository": "caller-supplied",
@@ -560,7 +560,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "suffix",
     "value": "notebooklm.google",
     "repository": "caller-supplied",
@@ -569,7 +569,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "suffix",
     "value": "opal.google",
     "repository": "caller-supplied",
@@ -578,7 +578,7 @@
   },
   {
     "category": "AI Intl",
-    "name": "Gemini",
+    "name": "Google AI",
     "kind": "suffix",
     "value": "stitch.withgoogle.com",
     "repository": "caller-supplied",
@@ -2530,5 +2530,29 @@
     "repository": "caller-supplied",
     "source_file": "caller-pasted-list-2026-12-13.txt",
     "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved."
+  },
+  {
+    "category": "AI Intl",
+    "name": "Google AI",
+    "kind": "exact",
+    "value": "ai.google",
+    "evidence_url": "https://ai.google/",
+    "decision": "Google AI 官网，仅匹配此主机。"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Google AI",
+    "kind": "exact",
+    "value": "gemini.app.google",
+    "evidence_url": "https://gemini.google.com/",
+    "decision": "Gemini 官网列出的应用入口，仅匹配此主机。"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Google AI",
+    "kind": "exact",
+    "value": "alkalimakersuiteapplets.pa.clients6.google.com",
+    "evidence_url": "https://aistudio.google.com/welcome",
+    "decision": "Google AI Studio 页面列出的应用服务接口，仅匹配此主机。"
   }
 ]
