@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 5
+
+host-suffix,framer.com,proxy
+host-suffix,framer.website,proxy
+host-suffix,framercanvas.com,proxy
+host-suffix,framerstatic.com,proxy
+host-suffix,framerusercontent.com,proxy

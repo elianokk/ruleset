@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+host-suffix,ptt.cc,proxy
+host-suffix,ptt2.cc,proxy
+host-suffix,ptt3.cc,proxy

@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+host-suffix,avito.com,proxy
+host-suffix,avito.ru,proxy
+host-suffix,avito.st,proxy
+host-suffix,avito.tech,proxy

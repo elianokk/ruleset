@@ -316,8 +316,8 @@
     },
     {
       "domain": "qtlglb.com",
-      "protected_rule": "steam.naeu.qtlglb.com",
-      "protected_kind": "DOMAIN-SUFFIX",
+      "protected_rule": "steam.eca.qtlglb.com",
+      "protected_kind": "DOMAIN",
       "action": "held_from_China-Native"
     },
     {

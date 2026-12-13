@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+host-suffix,f-dro1d.org,proxy
+host-suffix,f-droid.com,proxy
+host-suffix,f-droid.org,proxy
+host-suffix,fdroid.org,proxy

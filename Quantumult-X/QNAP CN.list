@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+host-suffix,myqnapcloud.cn,direct
+host-suffix,qlinkto.cn,direct
+host-suffix,qnap.com.cn,direct

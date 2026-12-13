@@ -1,0 +1,96 @@
+"""Only the upstream purpose-specific lists and reviewed hosts may become blocks."""
+from __future__ import annotations
+import re
+from build import BuildError, RULE_DOMAIN_RE, STATE
+from external_sources import parse_agh_rules
+
+PRIVACY = ('Trackers', 'Analytics', 'Telemetry', 'WinSpy')
+NAMES = ('pcdn', 'Ads', *PRIVACY, 'HTTPDNS', 'Hijacking', 'Privacy')
+# The advertising industry list includes companies' public websites. Even the
+# narrower ad-serving list has shared push, application and association roots.
+SHARED = {'onesignal.com', 'china-caa.org', 'cnaa123.com', 'chinaciaf.org', 'iabchina.cn',
+          'static.javhd.com', 'leanplum.com', 'hubcloud.com.cn', 'kuyun.com', '51y5.net'}
+# Explicit business hosts, redirects, general APIs and shared vendor roots do
+# not qualify by section title alone. Unknown host types remain in the report.
+AGH_PREFIX = re.compile(r'^(?:log(?:bk|[0-9]+)?|rtlog[0-9]+|analytics|pixel|mon-boot|ads?|trc)(?:[.-])')
+ANALYTICS = {'api.amplitude.com', 'api2.amplitude.com', 'api.mixpanel.com', 'api.segment.io',
+             'api.heap.io', 'sb.scorecardresearch.com', 'stats.g.doubleclick.net',
+             'static.cognitivetracking.com', 'cdn.cognitivetracking.com', 'analytics.google.com',
+             'ssl.google-analytics.com', 'www.google-analytics.com', 'app-measurement.com'}
+WIN = {'events.data.microsoft.com', 'js.monitor.azure.com'}
+# Microsoft 365 endpoint 156 requires activity.windows.com and its children.
+# Source: https://learn.microsoft.com/microsoft-365/enterprise/urls-and-ip-address-ranges
+REQUIRED_SERVICES = {'activity.windows.com'}
+# Local exact hosts supplement the two tagged sources. Never use an ad path
+# on a shared web host as permission to block the entire site.
+EXACT = {
+    'Trackers': {'bat.bing.com', 'px.ads.linkedin.com', 'pixel.facebook.net', 'pixel.facebook.com',
+                 'ad.doubleclick.net', 'stats.g.doubleclick.net', 'px4.ads.linkedin.com', 'dc.ads.linkedin.com',
+                 'beacons.gvt2.com', 'beacons.gcp.gvt2.com', 'beacons2.gvt2.com', 'beacons3.gvt2.com',
+                 'pagead-googlehosted.l.google.com', 'clickserve.dartsearch.net', 'clickserve.cc-dt.com'},
+    'Ads': {'doubleclick.net', 'gstaticadssl.l.google.com', 'dartsearch-cn.net'},
+    'Analytics': ANALYTICS | {'ssl-google-analytics.l.google.com', 'www-google-analytics.l.google.com',
+                              'collector.github.com', 'analytics.facebook.com'},
+    'WinSpy': {'telemetry.microsoft.com', 'events.data.microsoft.com'},
+}
+# Reviewed intersection of the local ads corpus and the Hijacking list. No
+# shared IP ranges or operating-system detection endpoints are imported.
+HIJACK = {'tuia.cn', 'tjqonline.cn'}
+
+
+def add_agh(groups, text):
+    records = parse_agh_rules(text)
+    active = [line for line in text.splitlines() if line.strip() and not line.lstrip().startswith(('!', '#'))]
+    if not records or len(active) != len(records):
+        raise BuildError('AGH rules.txt empty or contains unsupported rules')
+    deferred = []
+    for row in records:
+        host = row['domain']
+        if not RULE_DOMAIN_RE.fullmatch(host) or row['rule'] != f'||{host}^$important':
+            raise BuildError(f"AGH rules.txt:{row['line']} expected a force-block domain")
+        if host in {'ads.facebook.com', 'ads.tiktok.com'}:
+            deferred.append(host)
+            continue
+        if host in WIN or host.endswith('.events.data.microsoft.com'):
+            name = 'WinSpy'
+        elif host in ANALYTICS or host.startswith(('analytics.', 'analytics-')):
+            name = 'Analytics'
+        elif host == 'bat.bing.com' or (host.count('.') >= 2 and AGH_PREFIX.match(host)):
+            name = 'Trackers'
+        else:
+            deferred.append(host)
+            continue
+        groups[name].add(('DOMAIN', host))
+    return {'review': sorted(deferred), 'records': len(records), 'selected': len(records)-len(deferred)}
+
+
+def collect(source, mapping):
+    groups = {n: set() for n in NAMES}
+    for name, hosts in EXACT.items():
+        groups[name].update(('DOMAIN', h) for h in hosts)
+    groups['Hijacking'].update(('DOMAIN-SUFFIX', h) for h in HIJACK)
+    for tag, group in [('category-ads', 'Ads'), ('category-telemetry', 'Telemetry'),
+                       ('category-httpdns-cn', 'HTTPDNS')]:
+        for rid in source.resolve(tag):
+            r = source.rules[rid]
+            if group == 'Ads' and r.value in SHARED and 'ads' not in r.attrs:
+                continue
+            groups[group].add((mapping[r.kind], r.value))
+    for r in source.rules.values():
+        if not {'ads', 'telemetry'} & set(r.attrs):
+            continue
+        item = (mapping[r.kind], r.value)
+        if 'ads' in r.attrs:
+            groups['Ads'].add(item)
+        if 'telemetry' in r.attrs:
+            groups['Telemetry'].add(item)
+            if r.source == 'microsoft':
+                groups['WinSpy'].add(item)
+        if r.kind in {'full', 'domain'}:
+            if r.value.startswith(('analytics.', 'analytics-', 'metrics.', 'stats.', 'collector.')) or r.value in {
+                'google-analytics.com', 'app-measurement.com', 'adobestats.io', 'cloudflareinsights.com', 'clarity.ms'}:
+                groups['Analytics'].add(item)
+            if r.value.startswith(('pixel.', 'track.', 'tracking.', 'tracker.', 'beacon.', 'beacons.')):
+                groups['Trackers'].add(item)
+    stats = add_agh(groups, (STATE/'cache/agh-rules-cn/rules.txt').read_text('utf-8-sig'))
+    return groups, stats

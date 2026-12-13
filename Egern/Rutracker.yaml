@@ -1,0 +1,15 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 9
+
+domain_suffix_set:
+  - maintracker.org
+  - rutracker.cc
+  - rutracker.cr
+  - rutracker.me
+  - rutracker.net
+  - rutracker.nl
+  - rutracker.org
+  - rutracker.wiki
+  - rutrk.org

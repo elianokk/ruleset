@@ -1,0 +1,78 @@
+{
+  "input_rules": 47,
+  "input_types": {
+    "DOMAIN": 0,
+    "DOMAIN-SUFFIX": 47,
+    "DOMAIN-KEYWORD": 0,
+    "DOMAIN-WILDCARD": 0,
+    "DOMAIN-REGEX": 0
+  },
+  "removed_from_other_rulesets": 0,
+  "affected_rulesets": 0,
+  "removed_by_ruleset": {},
+  "domain_rules": 47,
+  "empty_rulesets": [],
+  "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
+  "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
+  "broad_match_examples": [],
+  "business_exemptions": [
+    {
+      "kind": "DOMAIN-SUFFIX",
+      "value": "dns.iqiyi.com",
+      "protected_domains": [
+        "dns.iqiyi.com"
+      ],
+      "reason": "business exception wins; broad matches cannot encode a hole"
+    },
+    {
+      "kind": "DOMAIN-SUFFIX",
+      "value": "dns.weixin.qq.com.cn",
+      "protected_domains": [
+        "dns.weixin.qq.com.cn"
+      ],
+      "reason": "business exception wins; broad matches cannot encode a hole"
+    }
+  ],
+  "client_coverage": {
+    "Mihomo": {
+      "unrepresented": [],
+      "primary": "HTTPDNS.mrs",
+      "domain_only": "HTTPDNS.mrs",
+      "mrs_domain_rules": 47,
+      "additional_rules": 0,
+      "total": 47
+    },
+    "Stash": {
+      "unrepresented": [],
+      "primary": "HTTPDNS.mrs",
+      "domain_only": "HTTPDNS.mrs",
+      "mrs_domain_rules": 47,
+      "additional_rules": 0,
+      "total": 47
+    },
+    "Surge": {
+      "unrepresented": [],
+      "total": 47
+    },
+    "Loon": {
+      "unrepresented": [],
+      "total": 47
+    },
+    "Quantumult-X": {
+      "unrepresented": [],
+      "total": 47
+    },
+    "Egern": {
+      "unrepresented": [],
+      "total": 47
+    },
+    "Shadowrocket": {
+      "unrepresented": [],
+      "total": 47
+    },
+    "sing-box": {
+      "unrepresented": [],
+      "total": 47
+    }
+  }
+}

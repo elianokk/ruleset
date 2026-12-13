@@ -8,7 +8,8 @@ from pathlib import Path
 STATE = Path(__file__).resolve().parents[1] / '.ruleset'
 INTL = {'AI Intl', 'Games Intl', 'News Intl', 'Media Intl', 'Social Intl', 'Payments Intl', 'Crypto', 'Banks'}
 CATEGORIES = INTL | {'China-Native', 'Foreign Direct'}
-BLOCKED_NAMES = CATEGORIES | {'China', 'pcdn', 'Ads', 'Telemetry'}
+from block_sources import NAMES as BLOCKING_NAMES
+BLOCKED_NAMES = CATEGORIES | {'China', 'Business Allow', *BLOCKING_NAMES}
 WINDOWS_RESERVED = {'CON', 'PRN', 'AUX', 'NUL', *(f'COM{i}' for i in range(1, 10)), *(f'LPT{i}' for i in range(1, 10))}
 
 

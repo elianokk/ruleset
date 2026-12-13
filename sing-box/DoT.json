@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "dns.google",
+        "dns.quad9.net",
+        "one.one.one.one"
+      ]
+    }
+  ]
+}

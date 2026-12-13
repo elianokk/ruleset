@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 8
+
+host-suffix,letsmoveforabetterworld.com,proxy
+host-suffix,technogym.bg,proxy
+host-suffix,technogym.ch,proxy
+host-suffix,technogym.com,proxy
+host-suffix,technogym.com.br,proxy
+host-suffix,technogym.ru,proxy
+host-suffix,technogym.su,proxy
+host-suffix,wellnessinstitute.com,proxy

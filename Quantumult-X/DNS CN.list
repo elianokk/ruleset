@@ -1,12 +1,24 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 7
+# Rule Count: 19
 
 host,dns.alidns.com,direct
 host,dns.cfiec.net,direct
 host,dns.pub,direct
+host,doh-pure.onedns.net,direct
+host,doh.18bit.cn,direct
 host,doh.360.cn,direct
+host,doh.onedns.net,direct
 host,doh.pub,direct
 host,dot.pub,direct
 host,sm2.doh.pub,direct
+ip-cidr,119.29.29.29/32,direct,no-resolve
+ip-cidr,180.184.1.1/32,direct,no-resolve
+ip-cidr,180.184.2.2/32,direct,no-resolve
+ip-cidr,223.5.5.5/32,direct,no-resolve
+ip-cidr,223.6.6.6/32,direct,no-resolve
+ip6-cidr,2400:3200::1/128,direct,no-resolve
+ip6-cidr,2400:3200:baba::1/128,direct,no-resolve
+ip6-cidr,2402:4e00::/128,direct,no-resolve
+ip6-cidr,2402:4e00:1::/128,direct,no-resolve

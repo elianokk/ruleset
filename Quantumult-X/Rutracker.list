@@ -1,0 +1,14 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 9
+
+host-suffix,maintracker.org,proxy
+host-suffix,rutracker.cc,proxy
+host-suffix,rutracker.cr,proxy
+host-suffix,rutracker.me,proxy
+host-suffix,rutracker.net,proxy
+host-suffix,rutracker.nl,proxy
+host-suffix,rutracker.org,proxy
+host-suffix,rutracker.wiki,proxy
+host-suffix,rutrk.org,proxy

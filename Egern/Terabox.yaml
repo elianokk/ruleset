@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 7
+
+domain_suffix_set:
+  - 1024terabox.com
+  - bestclouddrive.com
+  - freeterabox.com
+  - nephobox.com
+  - terabox.com
+  - terabox1024.com
+  - teraboxcdn.com

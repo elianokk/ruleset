@@ -1,0 +1,6 @@
+DOMAIN,bj1.api.bing.com
+DOMAIN,cn.bing.com
+DOMAIN,cn.bing.net
+DOMAIN,cn.mm.bing.net
+DOMAIN,ditu.live.com
+DOMAIN-SUFFIX,bing.com.cn

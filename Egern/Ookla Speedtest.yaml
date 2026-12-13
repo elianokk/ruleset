@@ -1,0 +1,27 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 19
+
+domain_set:
+  - www.speedtest.net.cdn.cloudflare.net
+
+domain_suffix_set:
+  - cdnst.net
+  - cellmaps.com
+  - ekahau.cloud
+  - ekahau.com
+  - ookla-speedtest-central.hgconair.hgc.com.hk
+  - ookla.com
+  - pingtest.net
+  - speedtest.app
+  - speedtest.cc
+  - speedtest.co
+  - speedtest.ee
+  - speedtest.in
+  - speedtest.me
+  - speedtest.net
+  - speedtest.ng
+  - speedtest.tv
+  - speedtestcustom.com
+  - webtest.net

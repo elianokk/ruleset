@@ -2,6 +2,22 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "21vbc.com",
+        "21vbluecloud.com",
+        "21vbluecloud.net",
+        "bj1.api.bing.com",
+        "cn.bing.com",
+        "cn.bing.net",
+        "cn.mm.bing.net",
+        "cn.windowssearch.com",
+        "ctldl.windowsupdate.com",
+        "ditu.live.com",
+        "dl.delivery.mp.microsoft.com",
+        "download.windowsupdate.com",
+        "o365cn.com",
+        "officecdn.microsoft.com"
+      ],
       "domain_suffix": [
         "aadrm.cn",
         "apihub-internal.cn",

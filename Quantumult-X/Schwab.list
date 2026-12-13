@@ -1,0 +1,14 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 9
+
+host-suffix,aboutschwab.com,proxy
+host-suffix,schwab.co.uk,proxy
+host-suffix,schwab.com,proxy
+host-suffix,schwab.com.hk,proxy
+host-suffix,schwab.com.sg,proxy
+host-suffix,schwabassetmanagement.com,proxy
+host-suffix,schwabcdn.com,proxy
+host-suffix,schwabplan.com,proxy
+host-suffix,thinkorswim.com,proxy

@@ -1,0 +1,3 @@
+DOMAIN-SUFFIX,accdn.com.cn
+DOMAIN-SUFFIX,akcdn.com.cn
+DOMAIN-SUFFIX,skycdn.com.cn

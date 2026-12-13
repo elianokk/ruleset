@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+host-suffix,java,proxy
+host-suffix,java.com,proxy
+host-suffix,java.net,proxy

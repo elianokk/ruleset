@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+domain_set:
+  - ctldl.windowsupdate.com
+  - dl.delivery.mp.microsoft.com
+  - download.windowsupdate.com

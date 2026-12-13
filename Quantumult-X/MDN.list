@@ -1,0 +1,14 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 9
+
+host,mdn.mozillademos.org,proxy
+host-suffix,developer.allizom.org,proxy
+host-suffix,developer.mozilla.org,proxy
+host-suffix,mdn.allizom.net,proxy
+host-suffix,mdn.dev,proxy
+host-suffix,mdn.mozilla.net,proxy
+host-suffix,mdn.mozit.cloud,proxy
+host-suffix,mdnplay.dev,proxy
+host-suffix,mdnyalp.dev,proxy

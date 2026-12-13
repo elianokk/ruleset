@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+host-suffix,archive-it.org,proxy
+host-suffix,archive.org,proxy
+host-suffix,openlibrary.org,proxy

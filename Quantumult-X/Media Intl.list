@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 1130
+# Updated: 2026/12/13
+# Rule Count: 1126
 
 host,abematv.akamaized.net,proxy
 host,agb9r0ad.qllfkl.com,proxy
@@ -108,10 +108,6 @@ host,p16-tiktokcdn-com.akamaized.net,proxy
 host,pandora.com,proxy
 host,pvr-hamivideo.cdn.hinet.net,proxy
 host,q676790b.pmhcjk.com,proxy
-host,roovza-launches.appsflyersdk.com,proxy
-host,roovza.inapps.appsflyersdk.com,proxy
-host,roovza.launches.appsflyersdk.com,proxy
-host,roovza.skadsdk.appsflyersdk.com,proxy
 host,scc-hamivideo.cdn.hinet.net,proxy
 host,scc.ott.hinet.net,proxy
 host,spotify.map.fastly.net,proxy

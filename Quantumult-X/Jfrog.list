@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+host,d29vzk4ow07wi7.cloudfront.net,proxy
+host-suffix,bintray.com,proxy
+host-suffix,jfrog.com,proxy
+host-suffix,jfrog.org,proxy

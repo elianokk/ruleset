@@ -1,0 +1,23 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 17
+
+domain_suffix_set:
+  - kindle
+  - kindle.co.jp
+  - kindle.co.uk
+  - kindle.com
+  - kindle.de
+  - kindle.es
+  - kindle.fr
+  - kindle.in
+  - kindle.it
+  - kindle.jp
+  - kindleoasis.com
+  - kindleoasis.info
+  - kindleoasis.jp
+  - kindleoasis.org
+  - kindleoasis.us
+  - kindleoasisnews.com
+  - kindleproject.com

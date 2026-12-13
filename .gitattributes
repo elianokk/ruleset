@@ -3,3 +3,10 @@ Geo/*.mmdb binary
 Mihomo/*.mrs binary
 Stash/*.mrs binary
 sing-box/*.srs binary
+DNS/*.mrs binary
+DNS/*.srs binary
+.ruleset/cache/*.conf text eol=lf
+.ruleset/cache/agh-rules-cn/user_rules.yaml text eol=lf
+.ruleset/cache/peter-lowe*.hosts text eol=lf
+.ruleset/cache/pt-sites.json text eol=lf
+licenses/pt-depiler-MIT.txt text eol=lf

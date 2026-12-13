@@ -155,6 +155,52 @@
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-httpdns-cn#L22"
       ],
       "reason": "上游 category-httpdns-cn 标注 @ads。属于应用 HTTPDNS 线索，不足以证明是供用户使用的公共解析端点；暂缓直连批准，保留在候选与拦截审核范围。"
+    },
+    {
+      "id": "dns-doh-pure.onedns.net",
+      "kind": "domain",
+      "match": "exact",
+      "value": "doh-pure.onedns.net",
+      "action": "approve",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L208"
+      ],
+      "reason": "公共 DoH 端点，按已收录的国内域名或 .cn 主机精确匹配，保留解析服务。"
+    },
+    {
+      "id": "dns-doh.onedns.net",
+      "kind": "domain",
+      "match": "exact",
+      "value": "doh.onedns.net",
+      "action": "approve",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L210"
+      ],
+      "reason": "公共 DoH 端点，按已收录的国内域名或 .cn 主机精确匹配，保留解析服务。"
+    },
+    {
+      "id": "dns-doh.18bit.cn",
+      "kind": "domain",
+      "match": "exact",
+      "value": "doh.18bit.cn",
+      "action": "approve",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L304",
+        "https://www.18bit.cn/help-docs/help-docs-chrome.html"
+      ],
+      "reason": "公共 DoH 端点，按已收录的国内域名或 .cn 主机精确匹配，保留解析服务。"
     }
   ]
 }

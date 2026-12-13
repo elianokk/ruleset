@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 5
+
+host-suffix,eca.hinet.net,proxy
+host-suffix,gtlsca.nat.gov.tw,proxy
+host-suffix,pki.hinet.net,proxy
+host-suffix,publicca.hinet.net,proxy
+host-suffix,tls.hinet.net,proxy

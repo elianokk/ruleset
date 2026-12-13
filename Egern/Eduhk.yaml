@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+domain_suffix_set:
+  - eduhk.edu.hk
+  - eduhk.hk
+  - xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g

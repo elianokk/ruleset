@@ -1,13 +1,27 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 7
+# Rule Count: 19
 
 domain_set:
   - dns.alidns.com
   - dns.cfiec.net
   - dns.pub
+  - doh-pure.onedns.net
+  - doh.18bit.cn
   - doh.360.cn
+  - doh.onedns.net
   - doh.pub
   - dot.pub
   - sm2.doh.pub
+
+ip_cidr_set:
+  - 119.29.29.29/32
+  - 180.184.1.1/32
+  - 180.184.2.2/32
+  - 223.5.5.5/32
+  - 223.6.6.6/32
+  - 2400:3200::1/128
+  - 2400:3200:baba::1/128
+  - 2402:4e00::/128
+  - 2402:4e00:1::/128

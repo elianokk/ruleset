@@ -1,0 +1,14 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 8
+
+domain_suffix_set:
+  - consul.io
+  - hashicorp.com
+  - nomadproject.io
+  - packer.io
+  - terraform.io
+  - vagrantcloud.com
+  - vagrantup.com
+  - vaultproject.io

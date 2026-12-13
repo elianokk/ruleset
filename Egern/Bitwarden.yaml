@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 5
+
+domain_suffix_set:
+  - bitwarden.com
+  - bitwarden.eu
+  - bitwarden.net
+  - btwrdn.co
+  - btwrdn.com

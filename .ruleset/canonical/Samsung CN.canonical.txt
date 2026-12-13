@@ -1,2 +1,4 @@
+DOMAIN,samsungcloudcn.com
+DOMAIN,samsunghealthcn.com
 DOMAIN-SUFFIX,samsung.com.cn
 DOMAIN-SUFFIX,samsungeshop.com.cn

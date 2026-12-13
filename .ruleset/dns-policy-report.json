@@ -1,0 +1,56 @@
+{
+  "DNS Accelerate CN": {
+    "suffixes": 107892,
+    "files": [
+      "DNS Accelerate CN.txt",
+      "DNS Accelerate CN.json",
+      "DNS Accelerate CN.mrs",
+      "DNS Accelerate CN.srs"
+    ],
+    "sha256": {
+      "DNS Accelerate CN.txt": "8e32866129a64e9756070b7125d958ab1a61c740e5eb36514dd55ec797ae0373",
+      "DNS Accelerate CN.json": "f252b5862080a1b2191f569fce53c42889e002aeeeb132d5a77c8040e17eea07",
+      "DNS Accelerate CN.mrs": "672e8d08b20adb616442a88a6b73f62505bfdc70fee41a4750479f588a370977",
+      "DNS Accelerate CN.srs": "457cd311132c96113eda72df0878e39d39c6ddf513d001f0fdfe54a7f7f83ade"
+    }
+  },
+  "Apple DNS CN": {
+    "suffixes": 161,
+    "files": [
+      "Apple DNS CN.txt",
+      "Apple DNS CN.json",
+      "Apple DNS CN.mrs",
+      "Apple DNS CN.srs"
+    ],
+    "sha256": {
+      "Apple DNS CN.txt": "f879da367c2be95159cdb59d2d2b93b6cfb78416070828682367eda49bea925d",
+      "Apple DNS CN.json": "cbcaac3534a08bb1f77f99fc500fa173d859ea30f6169d24daead1e075606062",
+      "Apple DNS CN.mrs": "e62c5c8eec75c85b4e76b7d26db3f8124ce7a4031da12678fe315174a83d4449",
+      "Apple DNS CN.srs": "f85aaa309c6a069ee7eccc36a8017d3f479597e4efc6221fe4c40ea575003fe6"
+    }
+  },
+  "Google DNS CN": {
+    "suffixes": 70,
+    "files": [
+      "Google DNS CN.txt",
+      "Google DNS CN.json",
+      "Google DNS CN.mrs",
+      "Google DNS CN.srs"
+    ],
+    "sha256": {
+      "Google DNS CN.txt": "90f488c721ac24c16451b047928648c8b2481d077856056f6028b52dcd7a3277",
+      "Google DNS CN.json": "6ec6817e87182cf74f83c332cdcbe89003f0bc9cc8112a7b2b436b16e83e9272",
+      "Google DNS CN.mrs": "240e8e01000e121ab2c5f877565a4ffddb3faa3ef011bcae06450754e1b55091",
+      "Google DNS CN.srs": "b3b1b6f47806ba8ab10c41f0c05130e4b70bc402dcf48d5c0adb18f601415274"
+    }
+  },
+  "DNS Hijacking": {
+    "answers": 165,
+    "files": [
+      "DNS Hijacking.conf"
+    ],
+    "sha256": {
+      "DNS Hijacking.conf": "8bffdb5026f59686836c21626c3eea44711225a86300c1aff62003f8f4004afe"
+    }
+  }
+}

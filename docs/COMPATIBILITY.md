@@ -6,8 +6,8 @@
 
 | 客户端 | 规则格式 | 拦截集合主订阅 |
 | :---: | :---: | :---: |
-| Mihomo | .mrs | PCDN / Ads 用完整 YAML；Telemetry 用 MRS |
-| Stash | .mrs | PCDN / Ads 用完整 YAML；Telemetry 用 MRS |
+| Mihomo | .mrs | 提供 YAML 时使用完整 YAML，其余使用 MRS |
+| Stash | .mrs | 提供 YAML 时使用完整 YAML，其余使用 MRS |
 | Surge | .list | .list |
 | Loon | .lsr | .lsr |
 | Quantumult X | .list | .list |
@@ -21,80 +21,118 @@ Mihomo / Stash 的完整 YAML 使用 classical 类型。通配符在支持正则
 
 | 集合 | 客户端 | 域名条数 | 主订阅总条数 | 未表达原式 |
 | :---: | :---: | :---: | :---: | :---: |
-| pcdn | Mihomo | 170 | 272 | 0 |
-| pcdn | Stash | 170 | 272 | 0 |
-| pcdn | Surge | 170 | 270 | 4 |
-| pcdn | Loon | 170 | 270 | 4 |
-| pcdn | Quantumult X | 170 | 270 | 4 |
-| pcdn | Egern | 170 | 272 | 0 |
-| pcdn | Shadowrocket | 170 | 220 | 54 |
-| pcdn | sing-box | 170 | 272 | 0 |
-| Ads | Mihomo | 983 | 995 | 0 |
-| Ads | Stash | 983 | 995 | 0 |
-| Ads | Surge | 983 | 994 | 1 |
-| Ads | Loon | 983 | 994 | 1 |
-| Ads | Quantumult X | 983 | 994 | 1 |
-| Ads | Egern | 983 | 995 | 0 |
-| Ads | Shadowrocket | 983 | 994 | 1 |
-| Ads | sing-box | 983 | 995 | 0 |
-| Telemetry | Mihomo | 45 | 45 | 0 |
-| Telemetry | Stash | 45 | 45 | 0 |
-| Telemetry | Surge | 45 | 45 | 0 |
-| Telemetry | Loon | 45 | 45 | 0 |
-| Telemetry | Quantumult X | 45 | 45 | 0 |
-| Telemetry | Egern | 45 | 45 | 0 |
-| Telemetry | Shadowrocket | 45 | 45 | 0 |
-| Telemetry | sing-box | 45 | 45 | 0 |
+| pcdn | Mihomo | 170 | 209 | 0 |
+| pcdn | Stash | 170 | 209 | 0 |
+| pcdn | Surge | 170 | 208 | 1 |
+| pcdn | Loon | 170 | 208 | 1 |
+| pcdn | Quantumult X | 170 | 208 | 1 |
+| pcdn | Egern | 170 | 209 | 0 |
+| pcdn | Shadowrocket | 170 | 170 | 39 |
+| pcdn | sing-box | 170 | 209 | 0 |
+| Ads | Mihomo | 4,485 | 4,490 | 0 |
+| Ads | Stash | 4,485 | 4,490 | 0 |
+| Ads | Surge | 4,485 | 4,489 | 1 |
+| Ads | Loon | 4,485 | 4,489 | 1 |
+| Ads | Quantumult X | 4,485 | 4,489 | 1 |
+| Ads | Egern | 4,485 | 4,490 | 0 |
+| Ads | Shadowrocket | 4,485 | 4,485 | 5 |
+| Ads | sing-box | 4,485 | 4,490 | 0 |
+| Trackers | Mihomo | 1,358 | 1,358 | 0 |
+| Trackers | Stash | 1,358 | 1,358 | 0 |
+| Trackers | Surge | 1,358 | 1,358 | 0 |
+| Trackers | Loon | 1,358 | 1,358 | 0 |
+| Trackers | Quantumult X | 1,358 | 1,358 | 0 |
+| Trackers | Egern | 1,358 | 1,358 | 0 |
+| Trackers | Shadowrocket | 1,358 | 1,358 | 0 |
+| Trackers | sing-box | 1,358 | 1,358 | 0 |
+| Analytics | Mihomo | 55 | 55 | 0 |
+| Analytics | Stash | 55 | 55 | 0 |
+| Analytics | Surge | 55 | 55 | 0 |
+| Analytics | Loon | 55 | 55 | 0 |
+| Analytics | Quantumult X | 55 | 55 | 0 |
+| Analytics | Egern | 55 | 55 | 0 |
+| Analytics | Shadowrocket | 55 | 55 | 0 |
+| Analytics | sing-box | 55 | 55 | 0 |
+| Telemetry | Mihomo | 243 | 243 | 0 |
+| Telemetry | Stash | 243 | 243 | 0 |
+| Telemetry | Surge | 243 | 243 | 0 |
+| Telemetry | Loon | 243 | 243 | 0 |
+| Telemetry | Quantumult X | 243 | 243 | 0 |
+| Telemetry | Egern | 243 | 243 | 0 |
+| Telemetry | Shadowrocket | 243 | 243 | 0 |
+| Telemetry | sing-box | 243 | 243 | 0 |
+| WinSpy | Mihomo | 7 | 7 | 0 |
+| WinSpy | Stash | 7 | 7 | 0 |
+| WinSpy | Surge | 7 | 7 | 0 |
+| WinSpy | Loon | 7 | 7 | 0 |
+| WinSpy | Quantumult X | 7 | 7 | 0 |
+| WinSpy | Egern | 7 | 7 | 0 |
+| WinSpy | Shadowrocket | 7 | 7 | 0 |
+| WinSpy | sing-box | 7 | 7 | 0 |
+| HTTPDNS | Mihomo | 47 | 47 | 0 |
+| HTTPDNS | Stash | 47 | 47 | 0 |
+| HTTPDNS | Surge | 47 | 47 | 0 |
+| HTTPDNS | Loon | 47 | 47 | 0 |
+| HTTPDNS | Quantumult X | 47 | 47 | 0 |
+| HTTPDNS | Egern | 47 | 47 | 0 |
+| HTTPDNS | Shadowrocket | 47 | 47 | 0 |
+| HTTPDNS | sing-box | 47 | 47 | 0 |
+| Hijacking | Mihomo | 2 | 2 | 0 |
+| Hijacking | Stash | 2 | 2 | 0 |
+| Hijacking | Surge | 2 | 2 | 0 |
+| Hijacking | Loon | 2 | 2 | 0 |
+| Hijacking | Quantumult X | 2 | 2 | 0 |
+| Hijacking | Egern | 2 | 2 | 0 |
+| Hijacking | Shadowrocket | 2 | 2 | 0 |
+| Hijacking | sing-box | 2 | 2 | 0 |
+| Privacy | Mihomo | 1,610 | 1,610 | 0 |
+| Privacy | Stash | 1,610 | 1,610 | 0 |
+| Privacy | Surge | 1,610 | 1,610 | 0 |
+| Privacy | Loon | 1,610 | 1,610 | 0 |
+| Privacy | Quantumult X | 1,610 | 1,610 | 0 |
+| Privacy | Egern | 1,610 | 1,610 | 0 |
+| Privacy | Shadowrocket | 1,610 | 1,610 | 0 |
+| Privacy | sing-box | 1,610 | 1,610 | 0 |
 
 ## 未表达的原式
 
 下列条目保持原始匹配范围，没有用更宽的关键词替代。
 
 <details>
-<summary>pcdn · Surge：4 条</summary>
+<summary>pcdn · Surge：1 条</summary>
 
 ```text
-DOMAIN-REGEX,.*p2p.*qq.com
-DOMAIN-REGEX,.*pcdn.*biliapi.net
-DOMAIN-REGEX,.*pcdn.*youku.com
-DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn
+DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn$
 ```
 
 </details>
 
 <details>
-<summary>pcdn · Loon：4 条</summary>
+<summary>pcdn · Loon：1 条</summary>
 
 ```text
-DOMAIN-REGEX,.*p2p.*qq.com
-DOMAIN-REGEX,.*pcdn.*biliapi.net
-DOMAIN-REGEX,.*pcdn.*youku.com
-DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn
+DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn$
 ```
 
 </details>
 
 <details>
-<summary>pcdn · Quantumult X：4 条</summary>
+<summary>pcdn · Quantumult X：1 条</summary>
 
 ```text
-DOMAIN-REGEX,.*p2p.*qq.com
-DOMAIN-REGEX,.*pcdn.*biliapi.net
-DOMAIN-REGEX,.*pcdn.*youku.com
-DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn
+DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn$
 ```
 
 </details>
 
 <details>
-<summary>pcdn · Shadowrocket：54 条</summary>
+<summary>pcdn · Shadowrocket：39 条</summary>
 
 ```text
-DOMAIN-REGEX,.*p2p.*qq.com
-DOMAIN-REGEX,.*pcdn.*biliapi.net
-DOMAIN-REGEX,.*pcdn.*youku.com
-DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn
+DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn$
 DOMAIN-WILDCARD,*-p2p-*.chat.bilibili.com
+DOMAIN-WILDCARD,*-p2p-v2.pull.yximgs.com
+DOMAIN-WILDCARD,*-p2p.pull.yximgs.com
 DOMAIN-WILDCARD,*-pcdn-*.biliapi.net
 DOMAIN-WILDCARD,*.apd-*.teg.tencent-cloud.net
 DOMAIN-WILDCARD,*.config-p2p-*.vcloud.ks-live.com
@@ -113,27 +151,13 @@ DOMAIN-WILDCARD,*.stun*.douyucdn.cn
 DOMAIN-WILDCARD,*.stun*.qvb.qcloud.com
 DOMAIN-WILDCARD,*.stun.yfp2p.net
 DOMAIN-WILDCARD,*.szbdyd.com
-DOMAIN-WILDCARD,*cn-*.bilivideo.cn*
-DOMAIN-WILDCARD,*cn-*.bilivideo.com*
-DOMAIN-WILDCARD,*p2p*douyucdn.cn
-DOMAIN-WILDCARD,*p2p*douyucdn.cn*
-DOMAIN-WILDCARD,*p2p*gslb*
-DOMAIN-WILDCARD,*p2p*qq.com
-DOMAIN-WILDCARD,*p2p*qq.com*
 DOMAIN-WILDCARD,*pcdn*.xxpkg.com
-DOMAIN-WILDCARD,*pcdn*biliapi.net
-DOMAIN-WILDCARD,*pcdn*biliapi.net*
-DOMAIN-WILDCARD,*pcdn*youku.com
-DOMAIN-WILDCARD,*pcdn*youku.com*
 DOMAIN-WILDCARD,?*-p2p-?*.pull.yximgs.com
-DOMAIN-WILDCARD,?*-p2p-pull.live-voip.com
-DOMAIN-WILDCARD,?*-p2p-pull.video-voip.com
 DOMAIN-WILDCARD,?*-p2p.pull.yximgs.com
 DOMAIN-WILDCARD,apd-*.teg.tencent-cloud.net
 DOMAIN-WILDCARD,config-p2p-*.vcloud.ks-live.com
 DOMAIN-WILDCARD,dyp2p-*.douyucdn.cn
 DOMAIN-WILDCARD,dyp2p-*.douyucdn2.cn
-DOMAIN-WILDCARD,p2p*.qq.com
 DOMAIN-WILDCARD,p2p-*.douyucdn.cn
 DOMAIN-WILDCARD,p2p-punch-*.xxpkg.com
 DOMAIN-WILDCARD,p2pable-*.douyucdn.cn
@@ -176,20 +200,26 @@ DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$
 </details>
 
 <details>
-<summary>Ads · Shadowrocket：1 条</summary>
+<summary>Ads · Shadowrocket：5 条</summary>
 
 ```text
 DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$
+DOMAIN-WILDCARD,*-ad-sign.byteimg.com
+DOMAIN-WILDCARD,*-tos.pstatp.com
+DOMAIN-WILDCARD,*pangolin.snssdk.com
+DOMAIN-WILDCARD,*video-cn.snssdk.com
 ```
 
 </details>
 
 ## 去重与规则顺序
 
-相同明确域名及被明确拦截后缀覆盖的子域，依次保留在 PCDN、Ads、Telemetry；分流文件移除这些明确条目。宽泛父域保留正常平台业务，因此拦截订阅要先于总类、平台和直连订阅。总类与细则之间的包含关系保留，便于单独订阅。
+拦截集合各自去重，分流文件移除明确的拦截条目。Business Allow 必须先匹配，保留原有业务线路。宽泛父域保留正常平台业务，因此拦截订阅要先于总类、平台和直连订阅。总类与细则之间的包含关系保留，便于单独订阅。
 
-关键词和正则可以覆盖很大范围。指定输入中的 `pcdn`、`mcdn`、`hcdn` 关键词会命中 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 等普通域名。构建保留输入范围，跨文件清理只使用明确域名与后缀。
+品牌集合包含品牌根标签和登记的产品细则。同一客户端配置中，独立产品规则应排在品牌规则前；索引行顺序不会改变客户端的匹配优先级。规则按主机匹配，共用主机或同一主机下的网页路径无法精确分开。Apple CN 与 APNs 继续单独维护，使用品牌集合时应先放置相应地区或直连细则。
 
-PCDN 包含 `*.mountaintoys.cn`、`*.szbdyd.com`、`mcdn.bilivideo.net` 和 `(cn-.*\.bilivideo\.(com|cn))`。正则的外层 `/.../` 是输入分隔符，输出保存其内部表达式。
+关键词和正则可以覆盖很大范围。指定输入中的 `pcdn`、`mcdn`、`hcdn` 关键词会命中 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 等普通域名。构建排除不能安全避开放行子域的关键词和模式，原式及原因见各组报告。
+
+DNS CN 用于国内解析端点，DNS Intl 和 DoT 用于国际解析端点。HTTPDNS 是应用内置解析拦截。独立 DNS 配置见 [DNS](../DNS/README.md)。
 
 [PCDN 报告](../.ruleset/pcdn-report.json) · [Ads 报告](../.ruleset/ads-report.json) · [Telemetry 报告](../.ruleset/telemetry-report.json)

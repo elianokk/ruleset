@@ -1,0 +1,23 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 18
+
+host,firebase.googleapis.com,proxy
+host,firebaseappcheck.googleapis.com,proxy
+host,firebaseappdistribution.googleapis.com,proxy
+host,firebaseapptesters.googleapis.com,proxy
+host,firebasedynamiclinks-ipv4.googleapis.com,proxy
+host,firebasedynamiclinks-ipv6.googleapis.com,proxy
+host,firebasedynamiclinks.googleapis.com,proxy
+host,firebaseinappmessaging.googleapis.com,proxy
+host,firebaseinstallations.googleapis.com,proxy
+host,firebaseperusertopics-pa.googleapis.com,proxy
+host,firebaseremoteconfig.googleapis.com,proxy
+host-suffix,crashlytics.com,proxy
+host-suffix,firebase.com,proxy
+host-suffix,firebase.dev,proxy
+host-suffix,firebase.google.com,proxy
+host-suffix,firebase.io,proxy
+host-suffix,firebaseapp.com,proxy
+host-suffix,firebaseio.com,proxy

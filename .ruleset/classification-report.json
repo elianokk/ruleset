@@ -1,4 +1,1569 @@
 {
+  "mainland_brands": {
+    "policy": "brand .cn or reviewed @cn host; apply before global brand",
+    "review_other_hosts": [
+      [
+        "AMD",
+        "drivers.amd.com"
+      ],
+      [
+        "Akamai",
+        "akadns88.net"
+      ],
+      [
+        "Akamai",
+        "akadns99.net"
+      ],
+      [
+        "Akamai",
+        "akamai.com"
+      ],
+      [
+        "Akamai",
+        "aptdn.net"
+      ],
+      [
+        "Akamai",
+        "edgekey88.net"
+      ],
+      [
+        "Akamai",
+        "janrain.biz"
+      ],
+      [
+        "Akamai",
+        "janrainservices.com"
+      ],
+      [
+        "Akamai",
+        "tl88.net"
+      ],
+      [
+        "Amazon",
+        "amzndns-cn.biz"
+      ],
+      [
+        "Amazon",
+        "amzndns-cn.com"
+      ],
+      [
+        "Amazon",
+        "amzndns-cn.net"
+      ],
+      [
+        "Amazon",
+        "cloudfront-cn.net"
+      ],
+      [
+        "Apple",
+        "adcdownload.apple.com"
+      ],
+      [
+        "Apple",
+        "adcdownload.apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "amp-api-edge-lb-cn.itunes-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "amp-api-edge-lb.itunes-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "amp-api-edge.apps.apple.com"
+      ],
+      [
+        "Apple",
+        "amp-api-edge.music.apple.com"
+      ],
+      [
+        "Apple",
+        "amp-api-search-edge.apps.apple.com"
+      ],
+      [
+        "Apple",
+        "amp-api-updates.apps.apple.com"
+      ],
+      [
+        "Apple",
+        "amp-api.apps.apple.com"
+      ],
+      [
+        "Apple",
+        "amp-api.media.apple.com"
+      ],
+      [
+        "Apple",
+        "amp-api.music.apple.com"
+      ],
+      [
+        "Apple",
+        "amp-api.podcasts.apple.com"
+      ],
+      [
+        "Apple",
+        "aod-ssl.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "aod.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "api-edge.apps.apple.com"
+      ],
+      [
+        "Apple",
+        "app-site-association.cdn-apple.com"
+      ],
+      [
+        "Apple",
+        "appldnld.g.aaplimg.com"
+      ],
+      [
+        "Apple",
+        "appleid.cdn-apple.com"
+      ],
+      [
+        "Apple",
+        "apptrailers.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "bag-cdn.itunes-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "bag.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "beatsbydre.com"
+      ],
+      [
+        "Apple",
+        "bookkeeper.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "cdn.apple-mapkit.com"
+      ],
+      [
+        "Apple",
+        "cdn1.apple-mapkit.com"
+      ],
+      [
+        "Apple",
+        "cdn2.apple-mapkit.com"
+      ],
+      [
+        "Apple",
+        "cdn3.apple-mapkit.com"
+      ],
+      [
+        "Apple",
+        "cdn4.apple-mapkit.com"
+      ],
+      [
+        "Apple",
+        "cds-cdn.v.aaplimg.com"
+      ],
+      [
+        "Apple",
+        "cds.apple.com"
+      ],
+      [
+        "Apple",
+        "cds.apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "cdsassets.apple.com"
+      ],
+      [
+        "Apple",
+        "certs-lb.apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "cl1-cdn.origin-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "cl1.apple.com"
+      ],
+      [
+        "Apple",
+        "cl2-cdn.origin-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "cl2.apple.com"
+      ],
+      [
+        "Apple",
+        "cl2.apple.com.edgekey.net.globalredir.akadns.net"
+      ],
+      [
+        "Apple",
+        "cl3-cdn.origin-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "cl3.apple.com"
+      ],
+      [
+        "Apple",
+        "cl4-cdn.origin-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "cl4.apple.com"
+      ],
+      [
+        "Apple",
+        "cl5-cdn.origin-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "cl5.apple.com"
+      ],
+      [
+        "Apple",
+        "client-api.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "clientflow.apple.com"
+      ],
+      [
+        "Apple",
+        "clientflow.apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "cma.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "cn-smp-paymentservices.apple.com"
+      ],
+      [
+        "Apple",
+        "communities.apple.com"
+      ],
+      [
+        "Apple",
+        "configuration.apple.com"
+      ],
+      [
+        "Apple",
+        "configuration.apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "configuration.ls.apple.com"
+      ],
+      [
+        "Apple",
+        "crl-lb.apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "cstat.apple.com"
+      ],
+      [
+        "Apple",
+        "cstat.cdn-apple.com"
+      ],
+      [
+        "Apple",
+        "dd-cdn.origin-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "dejavu.apple.com"
+      ],
+      [
+        "Apple",
+        "devimages-cdn.apple.com"
+      ],
+      [
+        "Apple",
+        "devstreaming-cdn.apple.com"
+      ],
+      [
+        "Apple",
+        "downloaddispatch.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "entitlements-edge.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "experiments.apple.com"
+      ],
+      [
+        "Apple",
+        "fides-pol.apple.com"
+      ],
+      [
+        "Apple",
+        "fpinit.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "gs-loc.apple.com"
+      ],
+      [
+        "Apple",
+        "gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net"
+      ],
+      [
+        "Apple",
+        "gspe19-2-cn-ssl.ls-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "gspe19-cn.ls-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "gspe21-ssl.ls.apple.com"
+      ],
+      [
+        "Apple",
+        "gspe35-ssl.ls.apple.com"
+      ],
+      [
+        "Apple",
+        "guzzoni-apple-com.v.aaplimg.com"
+      ],
+      [
+        "Apple",
+        "guzzoni.apple.com"
+      ],
+      [
+        "Apple",
+        "guzzoni.smoot.apple.com"
+      ],
+      [
+        "Apple",
+        "images.apple.com.edgekey.net.globalredir.akadns.net"
+      ],
+      [
+        "Apple",
+        "inappcheck-cn.itunes-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "inappcheck-lb.itunes-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "inappcheck.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "init-kt.apple.com"
+      ],
+      [
+        "Apple",
+        "init-p01md-lb.push-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "init-p01md.apple.com"
+      ],
+      [
+        "Apple",
+        "init-p01st-lb.push-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "init-p01st.push.apple.com"
+      ],
+      [
+        "Apple",
+        "init-s01st-lb.push-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "init-s01st.push.apple.com"
+      ],
+      [
+        "Apple",
+        "init.ess.apple.com"
+      ],
+      [
+        "Apple",
+        "init.gc-lb.apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "init.gc.apple.com"
+      ],
+      [
+        "Apple",
+        "init.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "iosapps.itunes.g.aaplimg.com"
+      ],
+      [
+        "Apple",
+        "iphone-ld.apple.com"
+      ],
+      [
+        "Apple",
+        "iphone-ld.origin-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "itunes-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "itunesconnect.apple.com"
+      ],
+      [
+        "Apple",
+        "js-cdn.music.apple.com"
+      ],
+      [
+        "Apple",
+        "km.support.apple.com"
+      ],
+      [
+        "Apple",
+        "maps.apple.com"
+      ],
+      [
+        "Apple",
+        "mensura.cdn-apple.com"
+      ],
+      [
+        "Apple",
+        "mesu-cdn.apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "mesu-china.apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "misc-assets.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "ml.cdn-apple.com"
+      ],
+      [
+        "Apple",
+        "music.apple.com"
+      ],
+      [
+        "Apple",
+        "musicstatus.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "musicstatus.music.apple.com"
+      ],
+      [
+        "Apple",
+        "mvod.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "myapp.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "mzstorekit.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "np-edge.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "oscdn.origin-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "osxapps.itunes.g.aaplimg.com"
+      ],
+      [
+        "Apple",
+        "pancake.apple.com"
+      ],
+      [
+        "Apple",
+        "pba0.apple.com"
+      ],
+      [
+        "Apple",
+        "pd-nk.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "pd.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "play-edge.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "play.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "play.music.apple.com"
+      ],
+      [
+        "Apple",
+        "podcasts.apple.com"
+      ],
+      [
+        "Apple",
+        "podcasts.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "probe.siri.apple.com"
+      ],
+      [
+        "Apple",
+        "prod-support.apple-support.akadns.net"
+      ],
+      [
+        "Apple",
+        "publicassets.cdn-apple.com"
+      ],
+      [
+        "Apple",
+        "radio.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "se-edge.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "se2.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "search.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "seed-sequoia.siri.apple.com"
+      ],
+      [
+        "Apple",
+        "seed-swallow.siri.apple.com"
+      ],
+      [
+        "Apple",
+        "seed.siri.apple.com"
+      ],
+      [
+        "Apple",
+        "sequoia.apple.com"
+      ],
+      [
+        "Apple",
+        "sf-api-token-service.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "sh-pod1-smp-device.apple.com"
+      ],
+      [
+        "Apple",
+        "sh-pod2-smp-device.apple.com"
+      ],
+      [
+        "Apple",
+        "sh-pod3-smp-device.apple.com"
+      ],
+      [
+        "Apple",
+        "shazam-insights.cdn-apple.com"
+      ],
+      [
+        "Apple",
+        "smp-device-content.apple.com"
+      ],
+      [
+        "Apple",
+        "sp.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "speedysub.music.apple.com"
+      ],
+      [
+        "Apple",
+        "static.gc.apple.com"
+      ],
+      [
+        "Apple",
+        "stocks-sparkline-lb.apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "stocks-sparkline.apple.com"
+      ],
+      [
+        "Apple",
+        "store.apple.com"
+      ],
+      [
+        "Apple",
+        "store.apple.com.edgekey.net"
+      ],
+      [
+        "Apple",
+        "store.apple.com.edgekey.net.globalredir.akadns.net"
+      ],
+      [
+        "Apple",
+        "store.storeimages.apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "store.storeimages.cdn-apple.com"
+      ],
+      [
+        "Apple",
+        "streamingaudio.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "su.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "support-china.apple-support.akadns.net"
+      ],
+      [
+        "Apple",
+        "support.apple.com"
+      ],
+      [
+        "Apple",
+        "swallow-apple-com.v.aaplimg.com"
+      ],
+      [
+        "Apple",
+        "swallow.apple.com"
+      ],
+      [
+        "Apple",
+        "swcatalog-cdn.apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "swcatalog.apple.com"
+      ],
+      [
+        "Apple",
+        "swcdn.g.aaplimg.com"
+      ],
+      [
+        "Apple",
+        "swdist.apple.com"
+      ],
+      [
+        "Apple",
+        "swdist.apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "swscan-cdn.apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "sylvan.apple.com"
+      ],
+      [
+        "Apple",
+        "sync.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "tf-feedback.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "tj-pod1-smp-device.apple.com"
+      ],
+      [
+        "Apple",
+        "tj-pod2-smp-device.apple.com"
+      ],
+      [
+        "Apple",
+        "tj-pod3-smp-device.apple.com"
+      ],
+      [
+        "Apple",
+        "universal-activity-service.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "updates-http.cdn-apple.com"
+      ],
+      [
+        "Apple",
+        "updates-http.cdn-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "upp.itunes.apple.com"
+      ],
+      [
+        "Apple",
+        "valid.origin-apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "weather-data.apple.com"
+      ],
+      [
+        "Apple",
+        "weather-data.apple.com.akadns.net"
+      ],
+      [
+        "Apple",
+        "weather-map.apple.com"
+      ],
+      [
+        "Apple",
+        "weather-map2.apple.com"
+      ],
+      [
+        "Apple",
+        "weatherkit.apple.com"
+      ],
+      [
+        "Apple",
+        "www.apple.com"
+      ],
+      [
+        "Apple",
+        "www.apple.com.edgekey.net.globalredir.akadns.net"
+      ],
+      [
+        "Apple",
+        "www.support.apple.com"
+      ],
+      [
+        "Apple",
+        "xp.apple.com"
+      ],
+      [
+        "Cloudflare",
+        "cf-china.info"
+      ],
+      [
+        "Cloudflare",
+        "cf-ns.com"
+      ],
+      [
+        "Cloudflare",
+        "cf-ns.net"
+      ],
+      [
+        "Cloudflare",
+        "cf-ns.site"
+      ],
+      [
+        "Cloudflare",
+        "cf-ns.tech"
+      ],
+      [
+        "Cloudflare",
+        "cftest7.com"
+      ],
+      [
+        "Cloudflare",
+        "cftest8.com"
+      ],
+      [
+        "Cloudflare",
+        "cloudflare-cn.com"
+      ],
+      [
+        "Cloudflare",
+        "cloudflareanycast.net"
+      ],
+      [
+        "Cloudflare",
+        "cloudflarecn.net"
+      ],
+      [
+        "Cloudflare",
+        "cloudflareglobal.net"
+      ],
+      [
+        "Cloudflare",
+        "cloudflareperf.com"
+      ],
+      [
+        "Cloudflare",
+        "cloudflareprod.com"
+      ],
+      [
+        "Cloudflare",
+        "cloudflarestaging.com"
+      ],
+      [
+        "Cloudflare",
+        "cloudflarestoragegw.com"
+      ],
+      [
+        "Dell",
+        "dell-alw.com"
+      ],
+      [
+        "Dell",
+        "dell-brand.com"
+      ],
+      [
+        "Dell",
+        "platform.dell.com"
+      ],
+      [
+        "Google",
+        "265.com"
+      ],
+      [
+        "Google",
+        "2mdn-cn.net"
+      ],
+      [
+        "Google",
+        "2mdn.net"
+      ],
+      [
+        "Google",
+        "admob-cn.com"
+      ],
+      [
+        "Google",
+        "adservice.google.com"
+      ],
+      [
+        "Google",
+        "app-analytics-services.com"
+      ],
+      [
+        "Google",
+        "app-measurement-cn.com"
+      ],
+      [
+        "Google",
+        "app-measurement.com"
+      ],
+      [
+        "Google",
+        "apps5.oingo.com"
+      ],
+      [
+        "Google",
+        "avail.googleflights.net"
+      ],
+      [
+        "Google",
+        "beacons.gcp.gvt2.com"
+      ],
+      [
+        "Google",
+        "beacons.gvt2.com"
+      ],
+      [
+        "Google",
+        "beacons2.gvt2.com"
+      ],
+      [
+        "Google",
+        "beacons3.gvt2.com"
+      ],
+      [
+        "Google",
+        "c.admob.com"
+      ],
+      [
+        "Google",
+        "c.android.clients.google.com"
+      ],
+      [
+        "Google",
+        "c.pki.goog"
+      ],
+      [
+        "Google",
+        "cache-management-prod.google.com"
+      ],
+      [
+        "Google",
+        "cache.pack.google.com"
+      ],
+      [
+        "Google",
+        "checkin.gstatic.com"
+      ],
+      [
+        "Google",
+        "clickserve.cc-dt.com"
+      ],
+      [
+        "Google",
+        "clickserve.dartsearch.net"
+      ],
+      [
+        "Google",
+        "clickserver.googleads.com"
+      ],
+      [
+        "Google",
+        "clientservices.googleapis.com"
+      ],
+      [
+        "Google",
+        "cn.widevine.com"
+      ],
+      [
+        "Google",
+        "connectivitycheck.gstatic.com"
+      ],
+      [
+        "Google",
+        "csi.gstatic.com"
+      ],
+      [
+        "Google",
+        "dartsearch-cn.net"
+      ],
+      [
+        "Google",
+        "dg-meta.video.google.com"
+      ],
+      [
+        "Google",
+        "doubleclick-cn.net"
+      ],
+      [
+        "Google",
+        "doubleclick.net"
+      ],
+      [
+        "Google",
+        "download.mlcc.google.com"
+      ],
+      [
+        "Google",
+        "download.tensorflow.google.com"
+      ],
+      [
+        "Google",
+        "fontfiles.googleapis.com"
+      ],
+      [
+        "Google",
+        "g0.gstatic.com"
+      ],
+      [
+        "Google",
+        "g1.gstatic.com"
+      ],
+      [
+        "Google",
+        "g2.gstatic.com"
+      ],
+      [
+        "Google",
+        "g3.gstatic.com"
+      ],
+      [
+        "Google",
+        "gonglchuangl.net"
+      ],
+      [
+        "Google",
+        "gongyichuangyi.net"
+      ],
+      [
+        "Google",
+        "google-analytics-cn.com"
+      ],
+      [
+        "Google",
+        "google-analytics.com"
+      ],
+      [
+        "Google",
+        "googleadservices-cn.com"
+      ],
+      [
+        "Google",
+        "googleadservices.com"
+      ],
+      [
+        "Google",
+        "googleanalytics.com"
+      ],
+      [
+        "Google",
+        "googleflights-cn.net"
+      ],
+      [
+        "Google",
+        "googleoptimize-cn.com"
+      ],
+      [
+        "Google",
+        "googleoptimize.com"
+      ],
+      [
+        "Google",
+        "googlesyndication-cn.com"
+      ],
+      [
+        "Google",
+        "googlesyndication.com"
+      ],
+      [
+        "Google",
+        "googletagmanager-cn.com"
+      ],
+      [
+        "Google",
+        "googletagmanager.com"
+      ],
+      [
+        "Google",
+        "googletagservices-cn.com"
+      ],
+      [
+        "Google",
+        "googletagservices.com"
+      ],
+      [
+        "Google",
+        "googletraveladservices-cn.com"
+      ],
+      [
+        "Google",
+        "googletraveladservices.com"
+      ],
+      [
+        "Google",
+        "googlevads-cn.com"
+      ],
+      [
+        "Google",
+        "gstaticadssl.l.google.com"
+      ],
+      [
+        "Google",
+        "gtm.oasisfeng.com"
+      ],
+      [
+        "Google",
+        "i.pki.goog"
+      ],
+      [
+        "Google",
+        "imasdk.googleapis.com"
+      ],
+      [
+        "Google",
+        "o.pki.goog"
+      ],
+      [
+        "Google",
+        "pagead-googlehosted.l.google.com"
+      ],
+      [
+        "Google",
+        "performanceparameters.googleapis.com"
+      ],
+      [
+        "Google",
+        "prod-controlbe.floonet.goog"
+      ],
+      [
+        "Google",
+        "prod-databe.floonet.goog"
+      ],
+      [
+        "Google",
+        "prod.databe.floonet.goog"
+      ],
+      [
+        "Google",
+        "qiao-cn.com"
+      ],
+      [
+        "Google",
+        "qpx.googleflights.net"
+      ],
+      [
+        "Google",
+        "recaptcha-cn.net"
+      ],
+      [
+        "Google",
+        "recaptcha.net"
+      ],
+      [
+        "Google",
+        "redirector.bdn.dev"
+      ],
+      [
+        "Google",
+        "redirector.c.chat.google.com"
+      ],
+      [
+        "Google",
+        "redirector.c.mail.google.com"
+      ],
+      [
+        "Google",
+        "redirector.c.pack.google.com"
+      ],
+      [
+        "Google",
+        "redirector.c.play.google.com"
+      ],
+      [
+        "Google",
+        "redirector.c.youtubeeducation.com"
+      ],
+      [
+        "Google",
+        "redirector.gcpcdn.gvt1.com"
+      ],
+      [
+        "Google",
+        "redirector.gvt1.com"
+      ],
+      [
+        "Google",
+        "redirector.offline-maps.gvt1.com"
+      ],
+      [
+        "Google",
+        "redirector.snap.gvt1.com"
+      ],
+      [
+        "Google",
+        "redirector.xn--ngstr-lra8j.com"
+      ],
+      [
+        "Google",
+        "safebrowsing-cache.google.com"
+      ],
+      [
+        "Google",
+        "safebrowsing.googleapis.com"
+      ],
+      [
+        "Google",
+        "service.urchin.com"
+      ],
+      [
+        "Google",
+        "ssl-google-analytics.l.google.com"
+      ],
+      [
+        "Google",
+        "ssl.gstatic.com"
+      ],
+      [
+        "Google",
+        "staging-controlbe.floonet.goog"
+      ],
+      [
+        "Google",
+        "staging-databe.floonet.goog"
+      ],
+      [
+        "Google",
+        "staging.databe.floonet.goog"
+      ],
+      [
+        "Google",
+        "tac.googleapis.com"
+      ],
+      [
+        "Google",
+        "tools.google.com"
+      ],
+      [
+        "Google",
+        "update.googleapis.com"
+      ],
+      [
+        "Google",
+        "wear.googleapis.com"
+      ],
+      [
+        "Google",
+        "www-google-analytics.l.google.com"
+      ],
+      [
+        "Google",
+        "www-googletagmanager.l.google.com"
+      ],
+      [
+        "Google",
+        "www.destinationurl.com"
+      ],
+      [
+        "Google",
+        "www.gstatic.com"
+      ],
+      [
+        "Google",
+        "www.pxcc.com"
+      ],
+      [
+        "Google",
+        "www.recaptcha-cn.net"
+      ],
+      [
+        "Google",
+        "www.recaptcha.net"
+      ],
+      [
+        "Microsoft",
+        "aggresmart.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdna.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdnb.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdnc.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdnd.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdne.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdnf.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdng.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdnh.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdni.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdnj.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdnk.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdnl.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdnm.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdnn.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdno.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdnp.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdnq.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdnr.com"
+      ],
+      [
+        "Microsoft",
+        "azchcdns.com"
+      ],
+      [
+        "Microsoft",
+        "azuremigrate.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "azuremigratetest.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "azurestackhub.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "azurestackhubuat.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "b.c2r.ts.cdn.office.net"
+      ],
+      [
+        "Microsoft",
+        "blueaggrestore.com"
+      ],
+      [
+        "Microsoft",
+        "bluecloudprod.com"
+      ],
+      [
+        "Microsoft",
+        "cbdstest.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "collaborate.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "collaborateppe.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "dcg.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "developer.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "download.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "download.visualstudio.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "dreamspark.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "dreamsparkuat.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "engkoo.com"
+      ],
+      [
+        "Microsoft",
+        "f.c2r.ts.cdn.office.net"
+      ],
+      [
+        "Microsoft",
+        "itacademy.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "itacademyuat.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "lex.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "lexuat.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "mbs.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "mcchcdn.com"
+      ],
+      [
+        "Microsoft",
+        "mpnbenefits.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "mpnbenefitsrtl.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "mpnbenefitsrtluat.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "mschcdn.com"
+      ],
+      [
+        "Microsoft",
+        "msdn.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "msdprod-ad.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "msproduct.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "myvs.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "oemsoc.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "oemsocuat.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "officemkt.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "officemktuat.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "osrelease.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "r.bing.com"
+      ],
+      [
+        "Microsoft",
+        "rsm.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "sdx.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "shell.cdn.office.net"
+      ],
+      [
+        "Microsoft",
+        "software.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "statics.teams.cdn.office.net"
+      ],
+      [
+        "Microsoft",
+        "storecorefulfillment.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "storeedge.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "storeedgefd.dsx.mp.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "surface.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "surface.downloads.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "th.bing.com"
+      ],
+      [
+        "Microsoft",
+        "vlportal.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "volic.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "vscode.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "vz.download.prss.microsoft.com"
+      ],
+      [
+        "Microsoft",
+        "windbg.download.prss.microsoft.com"
+      ],
+      [
+        "QNAP",
+        "mycloudnas.com"
+      ],
+      [
+        "Qualcomm",
+        "gpsonextra.net"
+      ],
+      [
+        "Qualcomm",
+        "izatcloud.net"
+      ]
+    ]
+  },
   "raw_records": 41530,
   "parse_errors": [],
   "category_files_scanned": [
@@ -126,7 +1691,7 @@
     "category-wiki-cn"
   ],
   "source_tags": 1561,
-  "generated": 1077,
+  "generated": 1443,
   "empty_no_facts": 65,
   "source_region_conflicts": [
     {
@@ -4538,8 +6103,8 @@
       "requested_name": "Facebook Messenger",
       "output_name": "Facebook Messenger",
       "status": "generated",
-      "upstream_records": 1,
-      "portable_rules": 1,
+      "upstream_records": 4,
+      "portable_rules": 4,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7634,12 +9199,103 @@
       "unsupported_preview": []
     },
     {
+      "category": "Developer",
+      "requested_name": "unnamed category members",
+      "output_name": "Developer",
+      "status": "unsupported-only",
+      "upstream_records": 136,
+      "portable_rules": 135,
+      "unsupported_records": 1,
+      "unsupported_preview": [
+        {
+          "source": "category-container",
+          "line": 12,
+          "kind": "regexp",
+          "value": ".+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$",
+          "raw": "regexp:.+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$"
+        }
+      ]
+    },
+    {
+      "category": "Containers",
+      "requested_name": "unnamed category members",
+      "output_name": "Containers",
+      "status": "unsupported-only",
+      "upstream_records": 10,
+      "portable_rules": 9,
+      "unsupported_records": 1,
+      "unsupported_preview": [
+        {
+          "source": "category-container",
+          "line": 12,
+          "kind": "regexp",
+          "value": ".+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$",
+          "raw": "regexp:.+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$"
+        }
+      ]
+    },
+    {
+      "category": "Forums",
+      "requested_name": "2ch",
+      "output_name": "2Ch",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Games Intl",
       "requested_name": "2kgames",
       "output_name": "2K Games",
       "status": "generated",
       "upstream_records": 6,
       "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "4chan",
+      "output_name": "4chan",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Web Archive",
+      "requested_name": "4plebs",
+      "output_name": "4Plebs",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "5ch",
+      "output_name": "5Ch",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "6park",
+      "output_name": "6Park",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -7689,12 +9345,34 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Tech Media",
+      "requested_name": "9to5",
+      "output_name": "9To5",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "abc",
       "output_name": "Abc",
       "status": "generated",
       "upstream_records": 4,
       "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "actalis",
+      "output_name": "Actalis",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -7711,12 +9389,155 @@
       "discovery": "source-category member"
     },
     {
+      "category": "E-commerce",
+      "requested_name": "adidas",
+      "output_name": "Adidas",
+      "status": "generated",
+      "upstream_records": 87,
+      "portable_rules": 87,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Password Managers",
+      "requested_name": "agilebits",
+      "output_name": "Agilebits",
+      "status": "generated",
+      "upstream_records": 15,
+      "portable_rules": 15,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "airbnb",
+      "output_name": "Airbnb",
+      "status": "generated",
+      "upstream_records": 82,
+      "portable_rules": 82,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "CDN",
+      "requested_name": "akamai",
+      "output_name": "Akamai",
+      "status": "generated",
+      "upstream_records": 69,
+      "portable_rules": 69,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "amazontrust",
+      "output_name": "Amazon Trust",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "amp",
+      "output_name": "Amp",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "anaconda",
+      "output_name": "Anaconda",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "android",
+      "output_name": "Android",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "anime",
       "output_name": "Anime",
       "status": "generated",
       "upstream_records": 21,
       "portable_rules": 21,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "apa",
+      "output_name": "Apa",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Android Downloads",
+      "requested_name": "apkcombo",
+      "output_name": "APKCombo",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Android Downloads",
+      "requested_name": "apkmirror",
+      "output_name": "APKMirror",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Android Downloads",
+      "requested_name": "apkpure",
+      "output_name": "APKPure",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "apple-dev",
+      "output_name": "Apple Developer",
+      "status": "generated",
+      "upstream_records": 33,
+      "portable_rules": 33,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -7766,6 +9587,28 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Web Archive",
+      "requested_name": "archivetoday",
+      "output_name": "Archive.today",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "archlinux",
+      "output_name": "Archlinux",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Games Intl",
       "requested_name": "artstation",
       "output_name": "ArtStation",
@@ -7794,6 +9637,28 @@
       "status": "generated",
       "upstream_records": 5,
       "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "autoru",
+      "output_name": "Autoru",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "avito",
+      "output_name": "Avito",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -7843,6 +9708,17 @@
       "discovery": "source-category member"
     },
     {
+      "category": "E-commerce",
+      "requested_name": "bestbuy",
+      "output_name": "Bestbuy",
+      "status": "generated",
+      "upstream_records": 79,
+      "portable_rules": 79,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Crypto",
       "requested_name": "bestchange",
       "output_name": "Bestchange",
@@ -7876,9 +9752,53 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Password Managers",
+      "requested_name": "bitwarden",
+      "output_name": "Bitwarden",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "booking",
+      "output_name": "Booking",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "books",
+      "output_name": "Books",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "boomerang",
       "output_name": "Boomerang",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "bootstrap",
+      "output_name": "Bootstrap",
       "status": "generated",
       "upstream_records": 2,
       "portable_rules": 2,
@@ -7898,12 +9818,34 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Developer",
+      "requested_name": "braveux",
+      "output_name": "Braveux",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "bushiroad",
       "output_name": "Bushiroad",
       "status": "generated",
       "upstream_records": 32,
       "portable_rules": 32,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "buypass",
+      "output_name": "Buypass",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -7942,12 +9884,78 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Academic",
+      "requested_name": "cambridge",
+      "output_name": "Cambridge",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "canonical",
+      "output_name": "Canonical",
+      "status": "generated",
+      "upstream_records": 12,
+      "portable_rules": 12,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "News Intl",
       "requested_name": "cbs",
       "output_name": "Cbs",
       "status": "generated",
       "upstream_records": 29,
       "portable_rules": 29,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "CDN",
+      "requested_name": "cdn77",
+      "output_name": "Cdn77",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Browsers",
+      "requested_name": "ceno",
+      "output_name": "Ceno",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "certinomis",
+      "output_name": "Certinomis",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "certum",
+      "output_name": "Certum",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -7964,12 +9972,111 @@
       "discovery": "source-category member"
     },
     {
+      "category": "E-commerce",
+      "requested_name": "cian",
+      "output_name": "Cian",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "cityu-hk",
+      "output_name": "Cityu Hk",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "ck101",
+      "output_name": "Ck101",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "clarivate",
+      "output_name": "Clarivate",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "CDN",
+      "requested_name": "cloudflare",
+      "output_name": "Cloudflare",
+      "status": "generated",
+      "upstream_records": 52,
+      "portable_rules": 52,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "CDN",
+      "requested_name": "cloudflare-ipfs",
+      "output_name": "Cloudflare IPFS",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "DDNS",
+      "requested_name": "cloudns",
+      "output_name": "Cloudns",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "clubhouse",
+      "output_name": "Clubhouse",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "News Intl",
       "requested_name": "cnbeta",
       "output_name": "Cnbeta",
       "status": "generated",
       "upstream_records": 3,
       "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "codeberg",
+      "output_name": "Codeberg",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8008,12 +10115,100 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Antivirus",
+      "requested_name": "comodo",
+      "output_name": "Comodo",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "copymanga",
       "output_name": "Copymanga",
       "status": "generated",
       "upstream_records": 7,
       "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "costco",
+      "output_name": "Costco",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "coupang",
+      "output_name": "Coupang",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "craigslist",
+      "output_name": "Craigslist",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Organizations",
+      "requested_name": "creativecommons",
+      "output_name": "Creativecommons",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Organizations",
+      "requested_name": "csis",
+      "output_name": "Csis",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "cuhk",
+      "output_name": "Cuhk",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "cybertrust",
+      "output_name": "Cybertrust",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8052,6 +10247,39 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Developer",
+      "requested_name": "dart",
+      "output_name": "Dart",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "dcard",
+      "output_name": "Dcard",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "debian",
+      "output_name": "Debian",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Crypto",
       "requested_name": "deribit",
       "output_name": "Deribit",
@@ -8074,12 +10302,89 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Certificates",
+      "requested_name": "digicert",
+      "output_name": "Digicert",
+      "status": "generated",
+      "upstream_records": 72,
+      "portable_rules": 72,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "discord",
+      "output_name": "Discord",
+      "status": "generated",
+      "upstream_records": 28,
+      "portable_rules": 28,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "discourse",
+      "output_name": "Discourse",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "dlsite",
       "output_name": "Dlsite",
       "status": "generated",
       "upstream_records": 10,
       "portable_rules": 10,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "dmm",
+      "output_name": "DMM",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "dmm-porn",
+      "output_name": "Dmm Porn",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "docker",
+      "output_name": "Docker",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "doi",
+      "output_name": "Doi",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8096,12 +10401,177 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Cloud Storage",
+      "requested_name": "dropbox",
+      "output_name": "Dropbox",
+      "status": "generated",
+      "upstream_records": 25,
+      "portable_rules": 25,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Antivirus",
+      "requested_name": "drweb",
+      "output_name": "Drweb",
+      "status": "generated",
+      "upstream_records": 11,
+      "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "dslreports",
+      "output_name": "Dslreports",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "DDNS",
+      "requested_name": "dynu",
+      "output_name": "Dynu",
+      "status": "generated",
+      "upstream_records": 21,
+      "portable_rules": 21,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "dzen",
+      "output_name": "Dzen",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "ebay",
+      "output_name": "Ebay",
+      "status": "generated",
+      "upstream_records": 324,
+      "portable_rules": 324,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "ebuyer",
+      "output_name": "Ebuyer",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "eduhk",
+      "output_name": "Eduhk",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "electron",
+      "output_name": "Electron",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "elsevier",
+      "output_name": "Elsevier",
+      "status": "generated",
+      "upstream_records": 14,
+      "portable_rules": 14,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "embedly",
+      "output_name": "Embedly",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Organizations",
+      "requested_name": "emojipedia",
+      "output_name": "Emojipedia",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "eneba",
+      "output_name": "Eneba",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "entrust",
+      "output_name": "Entrust",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "AI Intl",
       "requested_name": "envato",
       "output_name": "Envato",
       "status": "generated",
       "upstream_records": 4,
       "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Browsers",
+      "requested_name": "epicbrowser",
+      "output_name": "Epicbrowser",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8118,12 +10588,45 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Antivirus",
+      "requested_name": "eset",
+      "output_name": "ESET",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "espn",
       "output_name": "Espn",
       "status": "generated",
       "upstream_records": 11,
       "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Organizations",
+      "requested_name": "f-droid",
+      "output_name": "F-Droid",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "facebook-dev",
+      "output_name": "Facebook Dev",
+      "status": "generated",
+      "upstream_records": 44,
+      "portable_rules": 44,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8140,7 +10643,7 @@
       "discovery": "source-category member"
     },
     {
-      "category": "Media Intl",
+      "category": "Forums",
       "requested_name": "fanfiction",
       "output_name": "Fanfiction",
       "status": "generated",
@@ -8152,11 +10655,154 @@
     },
     {
       "category": "Media Intl",
+      "requested_name": "fanfiction",
+      "output_name": "Fanfiction",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "farfetch",
+      "output_name": "Farfetch",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "fastlane",
+      "output_name": "Fastlane",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "CDN",
+      "requested_name": "fastly",
+      "output_name": "Fastly",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "fedora",
+      "output_name": "Fedora",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Finance",
+      "requested_name": "fibank",
+      "output_name": "Fibank",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Media Intl",
       "requested_name": "ficbook",
       "output_name": "Ficbook",
       "status": "generated",
       "upstream_records": 6,
       "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "firebase",
+      "output_name": "Firebase",
+      "status": "generated",
+      "upstream_records": 18,
+      "portable_rules": 18,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Browsers",
+      "requested_name": "firefox",
+      "output_name": "Firefox",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "flatpak",
+      "output_name": "Flatpak",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "flowwow",
+      "output_name": "Flowwow",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "flutter",
+      "output_name": "Flutter",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "fluxer",
+      "output_name": "Fluxer",
+      "status": "generated",
+      "upstream_records": 11,
+      "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "fontawesome",
+      "output_name": "Fontawesome",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8195,12 +10841,78 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Developer",
+      "requested_name": "framer",
+      "output_name": "Framer",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "freebuff",
+      "output_name": "Freebuff",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "freenode",
+      "output_name": "Freenode",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "News Intl",
       "requested_name": "ftv",
       "output_name": "Ftv",
       "status": "generated",
       "upstream_records": 3,
       "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "funpay",
+      "output_name": "Funpay",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Finance",
+      "requested_name": "futu",
+      "output_name": "Futu",
+      "status": "generated",
+      "upstream_records": 20,
+      "portable_rules": 20,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "gandi",
+      "output_name": "Gandi",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8217,12 +10929,100 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Developer",
+      "requested_name": "gemfury",
+      "output_name": "Gemfury",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "ggsel",
+      "output_name": "Ggsel",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "gimy",
       "output_name": "Gimy",
       "status": "generated",
       "upstream_records": 4,
       "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "gitbook",
+      "output_name": "Gitbook",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "github",
+      "output_name": "GitHub",
+      "status": "generated",
+      "upstream_records": 62,
+      "portable_rules": 62,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "github-copilot",
+      "output_name": "GitHub Copilot",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "github1s",
+      "output_name": "Github1S",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "gitlab",
+      "output_name": "Gitlab",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "globalsign",
+      "output_name": "Globalsign",
+      "status": "generated",
+      "upstream_records": 14,
+      "portable_rules": 14,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8250,12 +11050,89 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Certificates",
+      "requested_name": "godaddy",
+      "output_name": "Godaddy",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "golang",
+      "output_name": "Golang",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "goodreads",
       "output_name": "Goodreads",
       "status": "generated",
       "upstream_records": 2,
       "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "google-scholar",
+      "output_name": "Google Scholar",
+      "status": "generated",
+      "upstream_records": 75,
+      "portable_rules": 75,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "google-trust-services",
+      "output_name": "Google Trust Services",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "grafanalabs",
+      "output_name": "Grafanalabs",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Organizations",
+      "requested_name": "grapheneos",
+      "output_name": "Grapheneos",
+      "status": "generated",
+      "upstream_records": 16,
+      "portable_rules": 16,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "gucci",
+      "output_name": "Gucci",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8272,6 +11149,17 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Forums",
+      "requested_name": "habr",
+      "output_name": "Habr",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "News Intl",
       "requested_name": "harpercollins",
       "output_name": "Harpercollins",
@@ -8283,12 +11171,133 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Developer",
+      "requested_name": "hashicorp",
+      "output_name": "Hashicorp",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "haskell",
+      "output_name": "Haskell",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "hinet-eca",
+      "output_name": "Hinet Eca",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "hkbu",
+      "output_name": "Hkbu",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "News Intl",
       "requested_name": "hketgroup",
       "output_name": "Hketgroup",
       "status": "generated",
       "upstream_records": 11,
       "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "hkgolden",
+      "output_name": "Hkgolden",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "hku",
+      "output_name": "Hku",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "hkust",
+      "output_name": "Hkust",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "hm",
+      "output_name": "Hm",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "homebrew",
+      "output_name": "Homebrew",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "homedepot",
+      "output_name": "Homedepot",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "hongkongpost",
+      "output_name": "Hongkongpost",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8313,12 +11322,89 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Finance",
+      "requested_name": "hsbc",
+      "output_name": "HSBC",
+      "status": "generated",
+      "upstream_records": 45,
+      "portable_rules": 45,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Finance",
+      "requested_name": "ibkr",
+      "output_name": "IBKR",
+      "status": "generated",
+      "upstream_records": 21,
+      "portable_rules": 21,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "News Intl",
       "requested_name": "icable",
       "output_name": "Icable",
       "status": "generated",
       "upstream_records": 6,
       "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "identrust",
+      "output_name": "Identrust",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "ieee",
+      "output_name": "IEEE",
+      "status": "generated",
+      "upstream_records": 54,
+      "portable_rules": 54,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Organizations",
+      "requested_name": "ieee",
+      "output_name": "IEEE",
+      "status": "generated",
+      "upstream_records": 54,
+      "portable_rules": 54,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Finance",
+      "requested_name": "ifast",
+      "output_name": "Ifast",
+      "status": "generated",
+      "upstream_records": 13,
+      "portable_rules": 13,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "ikea",
+      "output_name": "Ikea",
+      "status": "generated",
+      "upstream_records": 91,
+      "portable_rules": 91,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8335,12 +11421,89 @@
       "discovery": "source-category member"
     },
     {
+      "category": "CDN",
+      "requested_name": "imgix",
+      "output_name": "Imgix",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "imperialcollege",
+      "output_name": "Imperialcollege",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "News Intl",
       "requested_name": "infowars",
       "output_name": "Infowars",
       "status": "generated",
       "upstream_records": 3,
       "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "intel-dev",
+      "output_name": "Intel Dev",
+      "status": "generated",
+      "upstream_records": 17,
+      "portable_rules": 17,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "intercom",
+      "output_name": "Intercom",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Web Archive",
+      "requested_name": "internet-archive",
+      "output_name": "Internet Archive",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "IP Check",
+      "requested_name": "ipip",
+      "output_name": "IPIP Intl",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Finance",
+      "requested_name": "itiger",
+      "output_name": "Itiger",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8368,12 +11531,111 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Developer",
+      "requested_name": "java",
+      "output_name": "Java",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "jetbrains",
+      "output_name": "Jetbrains",
+      "status": "generated",
+      "upstream_records": 23,
+      "portable_rules": 23,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "jetbrains-ai",
+      "output_name": "JetBrains AI",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "jfrog",
+      "output_name": "Jfrog",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "jquery",
+      "output_name": "Jquery",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "CDN",
+      "requested_name": "jsdelivr",
+      "output_name": "jsDelivr",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "News Intl",
       "requested_name": "kanzhongguo",
       "output_name": "Kanzhongguo",
       "status": "generated",
       "upstream_records": 16,
       "portable_rules": 16,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Antivirus",
+      "requested_name": "kaspersky",
+      "output_name": "Kaspersky",
+      "status": "generated",
+      "upstream_records": 35,
+      "portable_rules": 35,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "kernel",
+      "output_name": "Kernel",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "keybase",
+      "output_name": "Keybase",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8412,6 +11674,17 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Developer",
+      "requested_name": "kubernetes",
+      "output_name": "Kubernetes",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Crypto",
       "requested_name": "kucoin",
       "output_name": "KuCoin",
@@ -8434,6 +11707,50 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Password Managers",
+      "requested_name": "lastpass",
+      "output_name": "Lastpass",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "launchpad",
+      "output_name": "Launchpad",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "letsencrypt",
+      "output_name": "Let's Encrypt",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Browsers",
+      "requested_name": "librewolf",
+      "output_name": "LibreWolf",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Crypto",
       "requested_name": "lighter",
       "output_name": "Lighter",
@@ -8445,12 +11762,78 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Forums",
+      "requested_name": "lihkg",
+      "output_name": "Lihkg",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "likee",
       "output_name": "Likee",
       "status": "generated",
       "upstream_records": 35,
       "portable_rules": 35,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "CDN",
+      "requested_name": "limelight",
+      "output_name": "Limelight",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "line",
+      "output_name": "LINE",
+      "status": "generated",
+      "upstream_records": 20,
+      "portable_rules": 20,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "linux",
+      "output_name": "Linux",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "linuxdo",
+      "output_name": "Linux DO",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "livejournal",
+      "output_name": "Livejournal",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8473,6 +11856,28 @@
       "status": "generated",
       "upstream_records": 2,
       "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Finance",
+      "requested_name": "longbridge",
+      "output_name": "Longbridge",
+      "status": "generated",
+      "upstream_records": 11,
+      "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "mailcom",
+      "output_name": "Mailcom",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8522,6 +11927,17 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Communication",
+      "requested_name": "matrix",
+      "output_name": "Matrix",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "News Intl",
       "requested_name": "matters",
       "output_name": "Matters",
@@ -8544,12 +11960,78 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Cloud Storage",
+      "requested_name": "mega",
+      "output_name": "Mega",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "messenger",
+      "output_name": "Facebook Messenger",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Organizations",
+      "requested_name": "metabrainz",
+      "output_name": "Metabrainz",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "metacritic",
       "output_name": "Metacritic",
       "status": "generated",
       "upstream_records": 1,
       "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "microsoft-dev",
+      "output_name": "Microsoft Developer Services",
+      "status": "generated",
+      "upstream_records": 73,
+      "portable_rules": 73,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "microsoft-pki",
+      "output_name": "Microsoft PKI",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "miniso",
+      "output_name": "Miniso",
+      "status": "generated",
+      "upstream_records": 32,
+      "portable_rules": 32,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8566,12 +12048,67 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Academic",
+      "requested_name": "mit",
+      "output_name": "Mit",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "mobile01",
+      "output_name": "Mobile01",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "mocha",
+      "output_name": "Mocha",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Games Intl",
       "requested_name": "mojang",
       "output_name": "Mojang",
       "status": "generated",
       "upstream_records": 6,
       "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "momo",
+      "output_name": "Momo",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "mongodb",
+      "output_name": "Mongodb",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8588,12 +12125,34 @@
       "discovery": "source-category member"
     },
     {
+      "category": "E-commerce",
+      "requested_name": "muji",
+      "output_name": "Muji",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "News Intl",
       "requested_name": "myradio",
       "output_name": "Myradio",
       "status": "generated",
       "upstream_records": 2,
       "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Finance",
+      "requested_name": "n26",
+      "output_name": "N26 DE",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8665,12 +12224,45 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Developer",
+      "requested_name": "nginx",
+      "output_name": "Nginx",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "News Intl",
       "requested_name": "nhk",
       "output_name": "NHK",
       "status": "generated",
       "upstream_records": 4,
       "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "nicegram",
+      "output_name": "Nicegram",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "nike",
+      "output_name": "Nike",
+      "status": "generated",
+      "upstream_records": 176,
+      "portable_rules": 176,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8698,6 +12290,72 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Organizations",
+      "requested_name": "nist",
+      "output_name": "NIST",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "nixos",
+      "output_name": "Nixos",
+      "status": "generated",
+      "upstream_records": 13,
+      "portable_rules": 13,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "nodejs",
+      "output_name": "Nodejs",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "nodeseek",
+      "output_name": "NodeSeek",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "DDNS",
+      "requested_name": "noip",
+      "output_name": "No-IP",
+      "status": "generated",
+      "upstream_records": 83,
+      "portable_rules": 83,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "nordstrom",
+      "output_name": "Nordstrom",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "now",
       "output_name": "Now",
@@ -8715,6 +12373,17 @@
       "status": "generated",
       "upstream_records": 6,
       "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "npmjs",
+      "output_name": "Npmjs",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8775,9 +12444,75 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Cloud Storage",
+      "requested_name": "onedrive",
+      "output_name": "OneDrive",
+      "status": "generated",
+      "upstream_records": 11,
+      "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Speedtest",
+      "requested_name": "ookla-speedtest",
+      "output_name": "Ookla Speedtest",
+      "status": "generated",
+      "upstream_records": 19,
+      "portable_rules": 19,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "openjsfoundation",
+      "output_name": "Openjsfoundation",
+      "status": "generated",
+      "upstream_records": 12,
+      "portable_rules": 12,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "openrec",
       "output_name": "Openrec",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Speedtest",
+      "requested_name": "openspeedtest",
+      "output_name": "OpenSpeedTest",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Organizations",
+      "requested_name": "openstreetmap",
+      "output_name": "OpenStreetMap",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "openwrt",
+      "output_name": "Openwrt",
       "status": "generated",
       "upstream_records": 2,
       "portable_rules": 2,
@@ -8797,6 +12532,61 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Organizations",
+      "requested_name": "osu",
+      "output_name": "osu",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "oup",
+      "output_name": "Oup",
+      "status": "generated",
+      "upstream_records": 29,
+      "portable_rules": 29,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "ozon",
+      "output_name": "Ozon",
+      "status": "generated",
+      "upstream_records": 45,
+      "portable_rules": 45,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "CDN",
+      "requested_name": "pagecdn",
+      "output_name": "Pagecdn",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Organizations",
+      "requested_name": "paskoocheh",
+      "output_name": "Paskoocheh",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "pbs",
       "output_name": "Pbs",
@@ -8808,12 +12598,188 @@
       "discovery": "source-category member"
     },
     {
+      "category": "E-commerce",
+      "requested_name": "pchome",
+      "output_name": "Pchome",
+      "status": "generated",
+      "upstream_records": 13,
+      "portable_rules": 13,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Organizations",
+      "requested_name": "peppy",
+      "output_name": "Peppy",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "perl",
+      "output_name": "Perl",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Cloud Storage",
+      "requested_name": "pikpak",
+      "output_name": "Pikpak",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "pixiv",
       "output_name": "Pixiv",
       "status": "generated",
       "upstream_records": 11,
       "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "pixnet",
+      "output_name": "Pixnet",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "poe",
+      "output_name": "Poe",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "polymer",
+      "output_name": "Polymer",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "polyu",
+      "output_name": "Polyu",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "proquest",
+      "output_name": "Proquest",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "protonmail",
+      "output_name": "Protonmail",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "ptt",
+      "output_name": "Ptt",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "python",
+      "output_name": "Python",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "qt",
+      "output_name": "Qt",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "quora",
+      "output_name": "Quora",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "rakuten",
+      "output_name": "Rakuten",
+      "status": "generated",
+      "upstream_records": 31,
+      "portable_rules": 31,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "readthedocs",
+      "output_name": "Readthedocs",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8836,6 +12802,39 @@
       "status": "generated",
       "upstream_records": 17,
       "portable_rules": 17,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "reddit",
+      "output_name": "Reddit",
+      "status": "generated",
+      "upstream_records": 12,
+      "portable_rules": 12,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "redhat",
+      "output_name": "Redhat",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "redis",
+      "output_name": "Redis",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8874,12 +12873,67 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Developer",
+      "requested_name": "ruby",
+      "output_name": "Ruby",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "News Intl",
       "requested_name": "ruleoflaw",
       "output_name": "Ruleoflaw",
       "status": "generated",
       "upstream_records": 2,
       "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Organizations",
+      "requested_name": "ruleoflaw",
+      "output_name": "Ruleoflaw",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "rust",
+      "output_name": "Rust",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "ruten",
+      "output_name": "Ruten",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "rutracker",
+      "output_name": "Rutracker",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8907,6 +12961,105 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Finance",
+      "requested_name": "sberbank",
+      "output_name": "Sberbank RU",
+      "status": "generated",
+      "upstream_records": 15,
+      "portable_rules": 15,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "scala",
+      "output_name": "Scala",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Finance",
+      "requested_name": "schwab",
+      "output_name": "Schwab",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "sci",
+      "output_name": "Sci",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "sci-hub",
+      "output_name": "Sci Hub",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "sciencedirect",
+      "output_name": "Sciencedirect",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "secom",
+      "output_name": "Secom",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "sectigo",
+      "output_name": "Sectigo",
+      "status": "generated",
+      "upstream_records": 16,
+      "portable_rules": 16,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "sentry",
+      "output_name": "Sentry",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "News Intl",
       "requested_name": "setn",
       "output_name": "Setn",
@@ -8918,12 +13071,45 @@
       "discovery": "source-category member"
     },
     {
+      "category": "E-commerce",
+      "requested_name": "shopee",
+      "output_name": "Shopee",
+      "status": "generated",
+      "upstream_records": 19,
+      "portable_rules": 19,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "shopify",
+      "output_name": "Shopify",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "showtimeanytime",
       "output_name": "Showtimeanytime",
       "status": "generated",
       "upstream_records": 2,
       "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "signal",
+      "output_name": "Signal",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8946,6 +13132,28 @@
       "status": "generated",
       "upstream_records": 12,
       "portable_rules": 12,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "slack",
+      "output_name": "Slack",
+      "status": "generated",
+      "upstream_records": 11,
+      "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "snapcraft",
+      "output_name": "Snapcraft",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -8984,6 +13192,105 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Developer",
+      "requested_name": "sourceforge",
+      "output_name": "Sourceforge",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "sourcehut",
+      "output_name": "Sourcehut",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Forums",
+      "requested_name": "soyjakparty",
+      "output_name": "Soyjakparty",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "springer",
+      "output_name": "Springer",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "sslcom",
+      "output_name": "Sslcom",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "stackexchange",
+      "output_name": "Stack Exchange",
+      "status": "generated",
+      "upstream_records": 25,
+      "portable_rules": 25,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "CDN",
+      "requested_name": "stackpath",
+      "output_name": "Stackpath",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Finance",
+      "requested_name": "standardchartered",
+      "output_name": "Standardchartered",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "starfieldtech",
+      "output_name": "Starfieldtech",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "starplus",
       "output_name": "Starplus",
@@ -9017,6 +13324,28 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Developer",
+      "requested_name": "strikingly",
+      "output_name": "Strikingly",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Finance",
+      "requested_name": "stripe",
+      "output_name": "Stripe",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "subscene",
       "output_name": "Subscene",
@@ -9028,12 +13357,221 @@
       "discovery": "source-category member"
     },
     {
+      "category": "E-commerce",
+      "requested_name": "suruga-ya",
+      "output_name": "Suruga Ya",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "swift",
+      "output_name": "Swift",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "swisssign",
+      "output_name": "Swisssign",
+      "status": "generated",
+      "upstream_records": 31,
+      "portable_rules": 31,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Antivirus",
+      "requested_name": "symantec",
+      "output_name": "Symantec",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "symantec-pki",
+      "output_name": "Symantec Pki",
+      "status": "generated",
+      "upstream_records": 5,
+      "portable_rules": 5,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "VoIP",
+      "requested_name": "talkatone",
+      "output_name": "Talkatone",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "target",
+      "output_name": "Target",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "taylorfrancis",
+      "output_name": "Taylorfrancis",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Banks",
       "requested_name": "tbank-ru",
       "output_name": "Tbank Ru RU",
       "status": "generated",
       "upstream_records": 112,
       "portable_rules": 112,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Finance",
+      "requested_name": "tbank-ru",
+      "output_name": "Tbank Ru RU",
+      "status": "generated",
+      "upstream_records": 112,
+      "portable_rules": 112,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "teamspeak",
+      "output_name": "TeamSpeak",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Remote Control",
+      "requested_name": "teamviewer",
+      "output_name": "TeamViewer",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "technogym",
+      "output_name": "Technogym",
+      "status": "generated",
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "telegram",
+      "output_name": "Telegram",
+      "status": "generated",
+      "upstream_records": 19,
+      "portable_rules": 19,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "telekom",
+      "output_name": "Telekom",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "temp-mail",
+      "output_name": "Temp Mail",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Cloud Storage",
+      "requested_name": "terabox",
+      "output_name": "Terabox",
+      "status": "generated",
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "termux",
+      "output_name": "Termux",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "IP Check",
+      "requested_name": "test-ipv6",
+      "output_name": "Test IPv6",
+      "status": "generated",
+      "upstream_records": 35,
+      "portable_rules": 35,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "thelinuxfoundation",
+      "output_name": "Thelinuxfoundation",
+      "status": "generated",
+      "upstream_records": 16,
+      "portable_rules": 16,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -9061,12 +13599,34 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Tech Media",
+      "requested_name": "thetype",
+      "output_name": "Thetype",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "News Intl",
       "requested_name": "thomsonreuters",
       "output_name": "Thomsonreuters",
       "status": "generated",
       "upstream_records": 32,
       "portable_rules": 32,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "tilda",
+      "output_name": "Tilda",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -9089,6 +13649,28 @@
       "status": "generated",
       "upstream_records": 2,
       "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Browsers",
+      "requested_name": "torproject",
+      "output_name": "Tor Project",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "trustwave",
+      "output_name": "Trustwave",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -9127,12 +13709,122 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Certificates",
+      "requested_name": "twca",
+      "output_name": "Twca",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "ubuntu",
+      "output_name": "Ubuntu",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "unity",
+      "output_name": "Unity",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "uoliv",
+      "output_name": "Uoliv",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Cloud Storage",
+      "requested_name": "usersdrive",
+      "output_name": "Usersdrive",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "v8",
+      "output_name": "V8",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "verisign-pki",
+      "output_name": "Verisign Pki",
+      "status": "generated",
+      "upstream_records": 50,
+      "portable_rules": 50,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "viber",
+      "output_name": "Viber",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "viber",
+      "output_name": "Viber",
+      "status": "generated",
+      "upstream_records": 6,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "visualarts",
       "output_name": "Visualarts",
       "status": "generated",
       "upstream_records": 14,
       "portable_rules": 14,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "vodafone",
+      "output_name": "Vodafone",
+      "status": "generated",
+      "upstream_records": 11,
+      "portable_rules": 11,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -9160,12 +13852,34 @@
       "discovery": "source-category member"
     },
     {
+      "category": "CDN",
+      "requested_name": "vrcdn",
+      "output_name": "Vrcdn",
+      "status": "generated",
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "wallhaven",
       "output_name": "Wallhaven",
       "status": "generated",
       "upstream_records": 2,
       "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "walmart",
+      "output_name": "Walmart",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -9193,12 +13907,45 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Developer",
+      "requested_name": "webflow",
+      "output_name": "Webflow",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "webnovel",
       "output_name": "Webnovel",
       "status": "generated",
       "upstream_records": 1,
       "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Communication",
+      "requested_name": "whatsapp",
+      "output_name": "WhatsApp",
+      "status": "generated",
+      "upstream_records": 11,
+      "portable_rules": 11,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "wildberries",
+      "output_name": "Wildberries",
+      "status": "generated",
+      "upstream_records": 99,
+      "portable_rules": 99,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -9215,12 +13962,67 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Finance",
+      "requested_name": "wise",
+      "output_name": "Wise",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Certificates",
+      "requested_name": "wisekey",
+      "output_name": "Wisekey",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Crypto",
       "requested_name": "wisekey",
       "output_name": "Wisekey",
       "status": "generated",
       "upstream_records": 4,
       "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "wish",
+      "output_name": "Wish",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "wix",
+      "output_name": "Wix",
+      "status": "generated",
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Developer",
+      "requested_name": "wordpress",
+      "output_name": "Wordpress",
+      "status": "generated",
+      "upstream_records": 10,
+      "portable_rules": 10,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -9248,12 +14050,45 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Forums",
+      "requested_name": "xda",
+      "output_name": "XDA",
+      "status": "generated",
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "News Intl",
       "requested_name": "ycombinator",
       "output_name": "Ycombinator",
       "status": "generated",
       "upstream_records": 2,
       "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Tech Media",
+      "requested_name": "ycombinator",
+      "output_name": "Ycombinator",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Academic",
+      "requested_name": "z-library",
+      "output_name": "Z Library",
+      "status": "generated",
+      "upstream_records": 48,
+      "portable_rules": 48,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -9753,6 +14588,415 @@
       "unsupported_preview": []
     }
   ],
+  "brand_products": [
+    {
+      "brand": "Google",
+      "name": "Google Account",
+      "source_tags": [],
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "suffix",
+          "value": "accounts.google.com"
+        }
+      ],
+      "evidence_url": "https://support.google.com/a/answer/2589954?hl=en"
+    },
+    {
+      "brand": "Google",
+      "name": "Gmail",
+      "source_tags": [],
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "suffix",
+          "value": "mail.google.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "gmail.com"
+        }
+      ],
+      "evidence_url": "https://support.google.com/a/answer/2589954?hl=en"
+    },
+    {
+      "brand": "Google",
+      "name": "Google Drive",
+      "source_tags": [],
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "suffix",
+          "value": "drive.google.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "drive.usercontent.google.com"
+        }
+      ],
+      "evidence_url": "https://support.google.com/a/answer/2589954?hl=en"
+    },
+    {
+      "brand": "Google",
+      "name": "Google Docs",
+      "source_tags": [],
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "suffix",
+          "value": "docs.google.com"
+        }
+      ],
+      "evidence_url": "https://support.google.com/a/answer/2589954?hl=en"
+    },
+    {
+      "brand": "Google",
+      "name": "Google Search",
+      "source_tags": [],
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "exact",
+          "value": "www.google.com"
+        }
+      ],
+      "evidence_url": "https://www.google.com/supported_domains"
+    },
+    {
+      "brand": "Google",
+      "name": "Google Play",
+      "source_tags": [
+        "google-play"
+      ],
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Google",
+      "name": "Google FCM",
+      "source_tags": [
+        "googlefcm"
+      ],
+      "upstream_records": 12,
+      "portable_rules": 12,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Google",
+      "name": "Google Scholar",
+      "source_tags": [
+        "google-scholar"
+      ],
+      "upstream_records": 75,
+      "portable_rules": 75,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Apple",
+      "name": "Apple Developer",
+      "source_tags": [
+        "apple-dev"
+      ],
+      "upstream_records": 33,
+      "portable_rules": 33,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Apple",
+      "name": "iCloud",
+      "source_tags": [
+        "icloud"
+      ],
+      "upstream_records": 49,
+      "portable_rules": 49,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Apple",
+      "name": "iCloud Private Relay",
+      "source_tags": [
+        "icloudprivaterelay"
+      ],
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Amazon",
+      "name": "Kindle",
+      "source_tags": [
+        "kindle"
+      ],
+      "upstream_records": 17,
+      "portable_rules": 17,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Amazon",
+      "name": "AWS",
+      "source_tags": [
+        "aws"
+      ],
+      "upstream_records": 52,
+      "portable_rules": 51,
+      "unsupported_records": 1,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Microsoft",
+      "name": "Azure",
+      "source_tags": [
+        "azure"
+      ],
+      "upstream_records": 62,
+      "portable_rules": 62,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Microsoft",
+      "name": "Bing",
+      "source_tags": [
+        "bing"
+      ],
+      "upstream_records": 32,
+      "portable_rules": 32,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Microsoft",
+      "name": "OneDrive",
+      "source_tags": [
+        "onedrive"
+      ],
+      "upstream_records": 11,
+      "portable_rules": 11,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Microsoft",
+      "name": "GitHub",
+      "source_tags": [
+        "github"
+      ],
+      "upstream_records": 62,
+      "portable_rules": 62,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Microsoft",
+      "name": "Microsoft Developer Services",
+      "source_tags": [
+        "microsoft-dev"
+      ],
+      "upstream_records": 73,
+      "portable_rules": 73,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Microsoft",
+      "name": "Xbox",
+      "source_tags": [
+        "xbox"
+      ],
+      "upstream_records": 41,
+      "portable_rules": 41,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Meta",
+      "name": "Oculus",
+      "source_tags": [
+        "oculus"
+      ],
+      "upstream_records": 17,
+      "portable_rules": 17,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Adobe",
+      "name": "Typekit",
+      "source_tags": [
+        "typekit"
+      ],
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Mozilla",
+      "name": "Firefox",
+      "source_tags": [
+        "firefox"
+      ],
+      "upstream_records": 8,
+      "portable_rules": 8,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Mozilla",
+      "name": "MDN",
+      "source_tags": [
+        "mdn"
+      ],
+      "upstream_records": 9,
+      "portable_rules": 9,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Atlassian",
+      "name": "Trello",
+      "source_tags": [
+        "trello"
+      ],
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Cisco",
+      "name": "Webex",
+      "source_tags": [
+        "webex"
+      ],
+      "upstream_records": 15,
+      "portable_rules": 15,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Oracle",
+      "name": "AddThis",
+      "source_tags": [
+        "addthis"
+      ],
+      "upstream_records": 3,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Broadcom",
+      "name": "VMware",
+      "source_tags": [
+        "vmware"
+      ],
+      "upstream_records": 103,
+      "portable_rules": 103,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Adobe",
+      "name": "Creative Cloud",
+      "source_tags": [],
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Adobe",
+      "name": "Behance",
+      "source_tags": [],
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Atlassian",
+      "name": "Jira",
+      "source_tags": [],
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Atlassian",
+      "name": "Bitbucket",
+      "source_tags": [],
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Atlassian",
+      "name": "Statuspage",
+      "source_tags": [],
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "SpaceX",
+      "name": "Starlink",
+      "source_tags": [],
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    }
+  ],
   "category_sources": {
     "AI Intl": {
       "source_files": [
@@ -9813,6 +15057,214 @@
       "source_records": 505,
       "inline_rules": 375,
       "named_service_files": 2
+    },
+    "Developer": {
+      "source_files": [
+        "category-dev"
+      ],
+      "source_records": 670,
+      "inline_rules": 168,
+      "named_service_files": 80
+    },
+    "E-commerce": {
+      "source_files": [
+        "category-ecommerce"
+      ],
+      "source_records": 1202,
+      "inline_rules": 27,
+      "named_service_files": 42
+    },
+    "Academic": {
+      "source_files": [
+        "category-scholar-!cn"
+      ],
+      "source_records": 484,
+      "inline_rules": 186,
+      "named_service_files": 25
+    },
+    "Cloud Storage": {
+      "source_files": [
+        "category-netdisk-!cn"
+      ],
+      "source_records": 58,
+      "inline_rules": 0,
+      "named_service_files": 6
+    },
+    "Communication": {
+      "source_files": [
+        "category-communication"
+      ],
+      "source_records": 157,
+      "inline_rules": 116,
+      "named_service_files": 19
+    },
+    "Password Managers": {
+      "source_files": [
+        "category-password-management"
+      ],
+      "source_records": 32,
+      "inline_rules": 9,
+      "named_service_files": 3
+    },
+    "Speedtest": {
+      "source_files": [
+        "category-speedtest"
+      ],
+      "source_records": 308,
+      "inline_rules": 285,
+      "named_service_files": 2
+    },
+    "IP Check": {
+      "source_files": [
+        "category-ip-geo-detect"
+      ],
+      "source_records": 1648,
+      "inline_rules": 1612,
+      "named_service_files": 2
+    },
+    "Remote Control": {
+      "source_files": [
+        "category-remote-control"
+      ],
+      "source_records": 7,
+      "inline_rules": 3,
+      "named_service_files": 1
+    },
+    "Browsers": {
+      "source_files": [
+        "category-browser-!cn"
+      ],
+      "source_records": 37,
+      "inline_rules": 23,
+      "named_service_files": 5
+    },
+    "Forums": {
+      "source_files": [
+        "category-forums"
+      ],
+      "source_records": 112,
+      "inline_rules": 41,
+      "named_service_files": 24
+    },
+    "Game Downloads": {
+      "source_files": [
+        "category-game-platforms-download"
+      ],
+      "source_records": 467,
+      "inline_rules": 467,
+      "named_service_files": 0
+    },
+    "Android Downloads": {
+      "source_files": [
+        "category-android-app-download"
+      ],
+      "source_records": 11,
+      "inline_rules": 2,
+      "named_service_files": 3
+    },
+    "Web Archive": {
+      "source_files": [
+        "category-web-archive"
+      ],
+      "source_records": 18,
+      "inline_rules": 6,
+      "named_service_files": 3
+    },
+    "Containers": {
+      "source_files": [
+        "category-container"
+      ],
+      "source_records": 10,
+      "inline_rules": 9,
+      "named_service_files": 0
+    },
+    "Tech Media": {
+      "source_files": [
+        "category-tech-media"
+      ],
+      "source_records": 25,
+      "inline_rules": 14,
+      "named_service_files": 3
+    },
+    "Finance": {
+      "source_files": [
+        "category-finance"
+      ],
+      "source_records": 652,
+      "inline_rules": 393,
+      "named_service_files": 14
+    },
+    "Antivirus": {
+      "source_files": [
+        "category-antivirus"
+      ],
+      "source_records": 67,
+      "inline_rules": 9,
+      "named_service_files": 5
+    },
+    "DDNS": {
+      "source_files": [
+        "category-ddns"
+      ],
+      "source_records": 111,
+      "inline_rules": 5,
+      "named_service_files": 3
+    },
+    "VoIP": {
+      "source_files": [
+        "category-voip"
+      ],
+      "source_records": 9,
+      "inline_rules": 0,
+      "named_service_files": 1
+    },
+    "Emby": {
+      "source_files": [
+        "category-emby"
+      ],
+      "source_records": 83,
+      "inline_rules": 83,
+      "named_service_files": 0
+    },
+    "Certificates": {
+      "source_files": [
+        "category-cas"
+      ],
+      "source_records": 227,
+      "inline_rules": 16,
+      "named_service_files": 29
+    },
+    "CDN": {
+      "source_files": [
+        "category-cdn-!cn"
+      ],
+      "source_records": 160,
+      "inline_rules": 138,
+      "named_service_files": 11
+    },
+    "DoH": {
+      "source_files": [
+        "category-doh"
+      ],
+      "source_records": 118,
+      "inline_rules": 118,
+      "named_service_files": 0
+    },
+    "NTP": {
+      "source_files": [
+        "category-ntp"
+      ],
+      "source_records": 90,
+      "inline_rules": 90,
+      "named_service_files": 0
+    },
+    "Organizations": {
+      "source_files": [
+        "category-orgs"
+      ],
+      "source_records": 130,
+      "inline_rules": 23,
+      "named_service_files": 13
     }
   },
   "manual_category_members": {
@@ -12915,6 +18367,330 @@
     }
   ],
   "source_disposition_count": 1561,
+  "brand_bundles": [
+    {
+      "name": "Google",
+      "source_tag": "google",
+      "source_records": 949,
+      "product_rules": [
+        "Android",
+        "Firebase",
+        "Flutter",
+        "Gemini",
+        "Gmail",
+        "Golang",
+        "Google Account",
+        "Google Docs",
+        "Google Drive",
+        "Google FCM",
+        "Google News",
+        "Google Play",
+        "Google Scholar",
+        "Google Search",
+        "Google Trust Services",
+        "YouTube"
+      ]
+    },
+    {
+      "name": "Apple",
+      "source_tag": "apple",
+      "source_records": 1401,
+      "product_rules": [
+        "Apple Developer",
+        "Apple Intelligence",
+        "Apple Music",
+        "Apple News",
+        "Apple Podcasts",
+        "Apple TV Plus",
+        "AppleUpdate",
+        "iCloud",
+        "iCloud Private Relay"
+      ]
+    },
+    {
+      "name": "Amazon",
+      "source_tag": "amazon",
+      "source_records": 194,
+      "product_rules": [
+        "AWS",
+        "Amazon Luna",
+        "Amazon Music",
+        "Amazon Pay",
+        "Amazon Trust",
+        "Imdb",
+        "Kindle",
+        "Prime Video",
+        "Twitch"
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "source_tag": "microsoft",
+      "source_records": 557,
+      "product_rules": [
+        "Azure",
+        "Bing",
+        "GitHub",
+        "GitHub Copilot",
+        "LinkedIn",
+        "Microsoft Copilot",
+        "Microsoft Developer Services",
+        "Microsoft PKI",
+        "OneDrive",
+        "Xbox"
+      ]
+    },
+    {
+      "name": "Meta",
+      "source_tag": "meta",
+      "source_records": 554,
+      "product_rules": [
+        "Facebook",
+        "Facebook Dev",
+        "Facebook Messenger",
+        "Instagram",
+        "Meta AI",
+        "Oculus",
+        "Threads",
+        "WhatsApp"
+      ]
+    },
+    {
+      "name": "Sony",
+      "source_tag": "sony",
+      "source_records": 120,
+      "product_rules": [
+        "PlayStation",
+        "Sonypictures"
+      ]
+    },
+    {
+      "name": "Adobe",
+      "source_tag": "adobe",
+      "source_records": 121,
+      "product_rules": [
+        "Behance",
+        "Creative Cloud",
+        "Typekit"
+      ]
+    },
+    {
+      "name": "Mozilla",
+      "source_tag": "mozilla",
+      "source_records": 73,
+      "product_rules": [
+        "Firefox",
+        "MDN"
+      ]
+    },
+    {
+      "name": "Atlassian",
+      "source_tag": "atlassian",
+      "source_records": 10,
+      "product_rules": [
+        "Bitbucket",
+        "Jira",
+        "Statuspage",
+        "Trello"
+      ]
+    },
+    {
+      "name": "Cisco",
+      "source_tag": "cisco",
+      "source_records": 117,
+      "product_rules": [
+        "Webex"
+      ]
+    },
+    {
+      "name": "Oracle",
+      "source_tag": "oracle",
+      "source_records": 19,
+      "product_rules": [
+        "AddThis",
+        "Java"
+      ]
+    },
+    {
+      "name": "IBM",
+      "source_tag": "ibm",
+      "source_records": 20,
+      "product_rules": [
+        "Hashicorp"
+      ]
+    },
+    {
+      "name": "Broadcom",
+      "source_tag": "broadcom",
+      "source_records": 104,
+      "product_rules": [
+        "VMware"
+      ]
+    },
+    {
+      "name": "Samsung",
+      "source_tag": "samsung",
+      "source_records": 21,
+      "product_rules": []
+    },
+    {
+      "name": "Intel",
+      "source_tag": "intel",
+      "source_records": 283,
+      "product_rules": [
+        "Intel Dev"
+      ]
+    },
+    {
+      "name": "NVIDIA",
+      "source_tag": "nvidia",
+      "source_records": 59,
+      "product_rules": []
+    },
+    {
+      "name": "AMD",
+      "source_tag": "amd",
+      "source_records": 4,
+      "product_rules": []
+    },
+    {
+      "name": "Dell",
+      "source_tag": "dell",
+      "source_records": 203,
+      "product_rules": []
+    },
+    {
+      "name": "HP",
+      "source_tag": "hp",
+      "source_records": 157,
+      "product_rules": []
+    },
+    {
+      "name": "Tesla",
+      "source_tag": "tesla",
+      "source_records": 7,
+      "product_rules": []
+    },
+    {
+      "name": "Canon",
+      "source_tag": "canon",
+      "source_records": 69,
+      "product_rules": []
+    },
+    {
+      "name": "ASUS",
+      "source_tag": "asus",
+      "source_records": 3,
+      "product_rules": []
+    },
+    {
+      "name": "LG",
+      "source_tag": "lg",
+      "source_records": 10,
+      "product_rules": []
+    },
+    {
+      "name": "Qualcomm",
+      "source_tag": "qualcomm",
+      "source_records": 41,
+      "product_rules": []
+    },
+    {
+      "name": "Synology",
+      "source_tag": "synology",
+      "source_records": 18,
+      "product_rules": []
+    },
+    {
+      "name": "QNAP",
+      "source_tag": "qnap",
+      "source_records": 4,
+      "product_rules": []
+    },
+    {
+      "name": "Cloudflare",
+      "source_tag": "cloudflare",
+      "source_records": 52,
+      "product_rules": [
+        "Cloudflare AI Gateway",
+        "Cloudflare IPFS"
+      ]
+    },
+    {
+      "name": "Zoom",
+      "source_tag": "zoom",
+      "source_records": 2,
+      "product_rules": []
+    },
+    {
+      "name": "Notion",
+      "source_tag": "notion",
+      "source_records": 7,
+      "product_rules": []
+    },
+    {
+      "name": "Zoho",
+      "source_tag": "zoho",
+      "source_records": 13,
+      "product_rules": []
+    },
+    {
+      "name": "Salesforce",
+      "source_tag": "salesforce",
+      "source_records": 41,
+      "product_rules": []
+    },
+    {
+      "name": "Autodesk",
+      "source_tag": "autodesk",
+      "source_records": 558,
+      "product_rules": []
+    },
+    {
+      "name": "DigitalOcean",
+      "source_tag": "digitalocean",
+      "source_records": 6,
+      "product_rules": []
+    },
+    {
+      "name": "Vultr",
+      "source_tag": "vultr",
+      "source_records": 1,
+      "product_rules": []
+    },
+    {
+      "name": "Hetzner",
+      "source_tag": "hetzner",
+      "source_records": 14,
+      "product_rules": []
+    },
+    {
+      "name": "Akamai",
+      "source_tag": "akamai",
+      "source_records": 69,
+      "product_rules": []
+    },
+    {
+      "name": "Fastly",
+      "source_tag": "fastly",
+      "source_records": 9,
+      "product_rules": []
+    },
+    {
+      "name": "Yahoo",
+      "source_tag": "yahoo",
+      "source_records": 168,
+      "product_rules": []
+    },
+    {
+      "name": "SpaceX",
+      "source_tag": "spacex",
+      "source_records": 2,
+      "product_rules": [
+        "Starlink"
+      ]
+    }
+  ],
   "category_member_build_failures": [],
   "source_lineage": "v2fly_family",
   "source_evidence": "pinned-commit-and-line",

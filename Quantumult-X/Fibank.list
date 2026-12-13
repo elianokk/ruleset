@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+host-suffix,fibank.bg,proxy
+host-suffix,meawallet.app,proxy
+host-suffix,myfin.bg,proxy

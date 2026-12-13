@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 828
+# Rule Count: 827
 
 domain_set:
   - 2checkout.com
@@ -663,7 +663,6 @@ domain_suffix_set:
   - wwwpaypass.com
   - wwwxoom.com
   - xe.com
-  - xhpjc6-cdn-settings.appsflyersdk.com
   - xoom-experience.com
   - xoom.com
   - xoom.io

@@ -1,8 +1,22 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 101
+# Updated: 2026/12/13
+# Rule Count: 115
 
+host,21vbc.com,direct
+host,21vbluecloud.com,direct
+host,21vbluecloud.net,direct
+host,bj1.api.bing.com,direct
+host,cn.bing.com,direct
+host,cn.bing.net,direct
+host,cn.mm.bing.net,direct
+host,cn.windowssearch.com,direct
+host,ctldl.windowsupdate.com,direct
+host,ditu.live.com,direct
+host,dl.delivery.mp.microsoft.com,direct
+host,download.windowsupdate.com,direct
+host,o365cn.com,direct
+host,officecdn.microsoft.com,direct
 host-suffix,aadrm.cn,direct
 host-suffix,apihub-internal.cn,direct
 host-suffix,appserviceenvironment.cn,direct

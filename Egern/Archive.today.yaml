@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 7
+
+domain_suffix_set:
+  - archive.fo
+  - archive.is
+  - archive.li
+  - archive.md
+  - archive.ph
+  - archive.today
+  - archive.vn

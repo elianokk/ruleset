@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 317
+# Rule Count: 315
 
 DOMAIN,alchemyapi.io
 DOMAIN,ankr.com
@@ -34,8 +34,6 @@ DOMAIN,www.compound.xyz
 DOMAIN,www.hashkey.com
 DOMAIN,www.helius.dev
 DOMAIN,www.upbit.com
-DOMAIN,zftksc.cdn-settings.appsflyersdk.com
-DOMAIN,zftksc.launches.appsflyersdk.com
 DOMAIN-SUFFIX,1inch.io
 DOMAIN-SUFFIX,aave.com
 DOMAIN-SUFFIX,alchemy.com

@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 5
+
+domain_suffix_set:
+  - apiauto.ru
+  - auto.ru
+  - autoru.me
+  - avto.ru
+  - cm.expert

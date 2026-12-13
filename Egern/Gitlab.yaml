@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 5
+
+domain_set:
+  - gitlab-assets.oss-cn-hongkong.aliyuncs.com
+
+domain_suffix_set:
+  - gitlab-static.net
+  - gitlab.com
+  - gitlab.io
+  - gitlab.net

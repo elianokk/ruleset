@@ -211,6 +211,8 @@ def main():
             report[key] = supplementary_report
             supplementary_locks[key] = supplementary_lock
         except Exception as exc:
+            if key == 'agh':
+                raise RuntimeError('Cannot verify current user_rules.yaml and AGH snapshot; publishing stopped') from exc
             cached_path = STATE / report_name
             cached = json.loads(cached_path.read_text('utf-8')) if cached_path.exists() else {}
             report[key] = {
@@ -221,12 +223,15 @@ def main():
             }
             if key in supplementary_locks:
                 report[key]['retained_lock'] = supplementary_locks[key]
+    from network_sources import sync as sync_network
+    report['network'] = supplementary_locks['network'] = sync_network(fetch)
     inputs = hashlib.sha256()
     inputs.update(old['commit'].encode())
     fingerprint_paths=list((ROOT/'tools').glob('*.py')) + [p for p in (STATE/'registry').iterdir() if p.is_file()]
     fingerprint_paths.extend(p for p in [
         STATE/'metacube-diff.json', STATE/'metacube-candidates.jsonl',
         STATE/'agh-diff.json', STATE/'ai-providers-diff.json', STATE/'ai-ip-candidates.json',
+        CACHE/'agh-rules-cn/user_rules.yaml', CACHE/'agh-rules-cn/rules.txt', STATE/'pcdn.txt',
         STATE/'registry'/'external-approved.json',
     ] if p.is_file())
     for path in sorted(fingerprint_paths):
@@ -270,8 +275,9 @@ def main():
     write_if_changed(STATE/'review-report.json',(json.dumps(review_report,ensure_ascii=False,indent=2)+'\n').encode())
     # This coverage source contributes a difference report; DNS acceleration is not route ownership.
     try:
-        raw=fetch('https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf')
-        write_if_changed(CACHE/'dnsmasq-china.conf',raw)
+        from dns_policy import sync as sync_dns
+        lock_dns = sync_dns(fetch)
+        raw=(CACHE/'dnsmasq-china.conf').read_bytes()
         names=set()
         for line in raw.decode('utf-8').splitlines():
             if line.startswith('server=/'): names.add(line.split('/')[1].lower())
@@ -281,8 +287,9 @@ def main():
                 if line.startswith('DOMAIN-SUFFIX,'): covered.add(line.split(',',1)[1])
         missing = sorted(d for d in names if not any(a in covered for a in [d,*ancestors(d)]))
         write_if_changed(STATE/'dnsmasq-coverage-missing.json', (json.dumps({'role':'discovery-only','missing_count':len(missing),'domains':missing},ensure_ascii=False,indent=2)+'\n').encode())
-        report['dnsmasq']={'mode':'fresh','coverage_missing':len(missing),'domains':len(names),'sha256':hashlib.sha256(raw).hexdigest(),'role':'coverage-difference-only','lineage_group':'dnsmasq_china'}
-    except Exception as exc:report['dnsmasq']={'mode':'unavailable','error':str(exc),'role':'coverage-difference-only'}
+        report['dnsmasq']={'mode':'fresh','coverage_missing':len(missing),'domains':len(names),'sha256':hashlib.sha256(raw).hexdigest(),'role':'DNS-only policies and difference report','lineage_group':'dnsmasq_china','commit':lock_dns['commit']}
+    except Exception as exc:
+        raise RuntimeError('DNS snapshot validation failed, publishing stopped') from exc
     try:
         commit=json.loads(fetch('https://api.github.com/repos/SukkaW/Surge/commits/master'))['sha']
         previous=STATE/'registry'/'sukka-lock.json'

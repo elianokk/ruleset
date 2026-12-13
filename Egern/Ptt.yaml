@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+domain_suffix_set:
+  - ptt.cc
+  - ptt2.cc
+  - ptt3.cc

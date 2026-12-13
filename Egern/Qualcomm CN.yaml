@@ -1,0 +1,14 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 6
+
+domain_set:
+  - qualcomm.cn.cdn.cloudflare.net
+
+domain_suffix_set:
+  - qceventscenter.com.cn
+  - qualcomm.cn
+  - qualcommventures.cn
+  - snapdragon.cn
+  - xtracloud.cn

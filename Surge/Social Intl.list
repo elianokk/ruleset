@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/12
-# Rule Count: 863
+# Updated: 2026/12/13
+# Rule Count: 866
 
 DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
 DOMAIN,e122475.dscg.akamaiedge.net
@@ -355,6 +355,7 @@ DOMAIN-SUFFIX,fbidb.io
 DOMAIN-SUFFIX,fbinc.com
 DOMAIN-SUFFIX,fbinnovation.com
 DOMAIN-SUFFIX,fbmarketing.com
+DOMAIN-SUFFIX,fbmessenger.com
 DOMAIN-SUFFIX,fbreg.com
 DOMAIN-SUFFIX,fbrpms.com
 DOMAIN-SUFFIX,fbsbx.com
@@ -532,6 +533,7 @@ DOMAIN-SUFFIX,liverail.tv
 DOMAIN-SUFFIX,lnkd.in
 DOMAIN-SUFFIX,lnstagram-help.com
 DOMAIN-SUFFIX,login-account.net
+DOMAIN-SUFFIX,m.me
 DOMAIN-SUFFIX,maniakey.homes
 DOMAIN-SUFFIX,markzuckerberg.com
 DOMAIN-SUFFIX,mastodon.online
@@ -575,6 +577,7 @@ DOMAIN-SUFFIX,mvk.com
 DOMAIN-SUFFIX,my.weibo.com
 DOMAIN-SUFFIX,myfbfans.com
 DOMAIN-SUFFIX,myteamspeak.com
+DOMAIN-SUFFIX,nbabot.net
 DOMAIN-SUFFIX,newsfeed.com
 DOMAIN-SUFFIX,nextstop.com
 DOMAIN-SUFFIX,nhncorp.jp

@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+host-suffix,amazontrust.com,proxy
+host-suffix,awstrust.com,proxy
+host-suffix,ss2.us,proxy

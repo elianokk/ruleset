@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 5
+
+host-suffix,launchpad.net,proxy
+host-suffix,launchpadcontent.net,proxy
+host-suffix,launchpadlibrarian.com,proxy
+host-suffix,launchpadlibrarian.net,proxy
+host-suffix,launchpadlibrarian.org,proxy

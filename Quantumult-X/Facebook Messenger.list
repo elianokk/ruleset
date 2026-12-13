@@ -1,6 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 1
+# Updated: 2026/12/13
+# Rule Count: 4
 
+host-suffix,fbmessenger.com,proxy
+host-suffix,m.me,proxy
 host-suffix,messenger.com,proxy
+host-suffix,nbabot.net,proxy

@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+host-suffix,flutter.dev,proxy
+host-suffix,flutterapp.com,proxy
+host-suffix,pub.dev,proxy

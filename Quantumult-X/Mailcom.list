@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+host-suffix,mail.com,proxy
+host-suffix,ui-portal.de,proxy
+host-suffix,uicdn.com,proxy
+host-suffix,uimserv.net,proxy

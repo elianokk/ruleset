@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 5
+
+host,gitlab-assets.oss-cn-hongkong.aliyuncs.com,proxy
+host-suffix,gitlab-static.net,proxy
+host-suffix,gitlab.com,proxy
+host-suffix,gitlab.io,proxy
+host-suffix,gitlab.net,proxy

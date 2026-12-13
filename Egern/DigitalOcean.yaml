@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 6
+
+domain_suffix_set:
+  - digitalocean-ui.com
+  - digitalocean.com
+  - digitaloceanspaces.com
+  - do.co
+  - nginxconfig.io
+  - ondigitalocean.com

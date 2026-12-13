@@ -1,0 +1,15 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 7
+
+domain_set:
+  - api-p.videomarket.jp
+
+domain_suffix_set:
+  - dmm-extension.com
+  - dmm.co.jp
+  - dmm.com
+  - dmmapis.com
+  - dmmrex.com
+  - fanza.jp

@@ -1,0 +1,20 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 12
+
+domain_set:
+  - amp.akamaized.net
+
+domain_suffix_set:
+  - amp.dev
+  - ampproject.com
+  - ampproject.net
+  - ampproject.org
+  - electronjs.org
+  - jquery.com
+  - jquerymobile.com
+  - jqueryui.com
+  - mochajs.org
+  - nodejs.org
+  - openjsf.org

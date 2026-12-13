@@ -1,0 +1,56 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 51
+
+host,images-cn-8.ssl-images-amazon.com,direct
+host,images-cn.ssl-images-amazon.com,direct
+host-suffix,a2z.org.cn,direct
+host-suffix,aboutamazon.cn,direct
+host-suffix,alexafund.cn,direct
+host-suffix,alexafund.com.cn,direct
+host-suffix,amazon.cn,direct
+host-suffix,amazonaws.cn,direct
+host-suffix,amazonaws.com.cn,direct
+host-suffix,amazonbusiness.cn,direct
+host-suffix,amazonbusiness.com.cn,direct
+host-suffix,amazonchoice.cn,direct
+host-suffix,amazonchoice.com.cn,direct
+host-suffix,amazonchoices.cn,direct
+host-suffix,amazonchoices.com.cn,direct
+host-suffix,amazoninspire.cn,direct
+host-suffix,amazoninspire.com.cn,direct
+host-suffix,amazonlaunchpad.cn,direct
+host-suffix,amazonlaunchpad.com.cn,direct
+host-suffix,amazonlending.com.cn,direct
+host-suffix,amazonnow.cn,direct
+host-suffix,amazonnow.com.cn,direct
+host-suffix,amazonprimevideo.cn,direct
+host-suffix,amazonprimevideo.com.cn,direct
+host-suffix,amazonwebservices.cn,direct
+host-suffix,amazonwebservices.com.cn,direct
+host-suffix,amazonworkdocs.cn,direct
+host-suffix,amazonworkdocs.com.cn,direct
+host-suffix,amzndns-cn.cn,direct
+host-suffix,asfiovnxocqpcry.com.cn,direct
+host-suffix,assoc-amazon.cn,direct
+host-suffix,aws-border.cn,direct
+host-suffix,aws-icp-domain-manager.cn,direct
+host-suffix,awsapps.cn,direct
+host-suffix,awsapps.com.cn,direct
+host-suffix,awsstatic.cn,direct
+host-suffix,cloudfront-test.cn,direct
+host-suffix,cloudfront.cn,direct
+host-suffix,kindle.cn,direct
+host-suffix,kindleoasis.cn,direct
+host-suffix,kindleoasis.com.cn,direct
+host-suffix,nwcdcloud.cn,direct
+host-suffix,nwcdcloud.com.cn,direct
+host-suffix,nwcddns.cn,direct
+host-suffix,nwcdinfosec.cn,direct
+host-suffix,primeday.cn,direct
+host-suffix,primeday.com.cn,direct
+host-suffix,route53.cn,direct
+host-suffix,sagemaker.com.cn,direct
+host-suffix,yamaxun.cn,direct
+host-suffix,z.cn,direct

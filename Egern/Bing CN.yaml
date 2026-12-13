@@ -1,0 +1,14 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 6
+
+domain_set:
+  - bj1.api.bing.com
+  - cn.bing.com
+  - cn.bing.net
+  - cn.mm.bing.net
+  - ditu.live.com
+
+domain_suffix_set:
+  - bing.com.cn

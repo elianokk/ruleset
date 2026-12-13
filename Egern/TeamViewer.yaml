@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+domain_set:
+  - client-teamviewer-com.trafficmanager.net
+  - teamviewer.com.cdn.cloudflare.net
+
+domain_suffix_set:
+  - teamviewer.com
+  - teamviewer.us

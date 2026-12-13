@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+DOMAIN-SUFFIX,broadbandreports.com
+DOMAIN-SUFFIX,dslr.net
+DOMAIN-SUFFIX,dslreports.com

@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+host-suffix,myqnapcloud.com,proxy
+host-suffix,qlink.to,proxy
+host-suffix,qnap.com,proxy
+host-suffix,qnapsupport.net,proxy

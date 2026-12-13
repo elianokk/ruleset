@@ -1,0 +1,6 @@
+DOMAIN,qualcomm.cn.cdn.cloudflare.net
+DOMAIN-SUFFIX,qceventscenter.com.cn
+DOMAIN-SUFFIX,qualcomm.cn
+DOMAIN-SUFFIX,qualcommventures.cn
+DOMAIN-SUFFIX,snapdragon.cn
+DOMAIN-SUFFIX,xtracloud.cn

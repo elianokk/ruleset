@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "required_domains": 28,
+  "protected_dns": 10,
+  "checked": [
+    "pcdn",
+    "Ads",
+    "Trackers",
+    "Analytics",
+    "Telemetry",
+    "WinSpy",
+    "HTTPDNS",
+    "Hijacking",
+    "Privacy"
+  ],
+  "source_sha256": "a32a585cd35fb09f78952960c5df08b37fb5d038bf158624ddf5b6430a9f151f"
+}

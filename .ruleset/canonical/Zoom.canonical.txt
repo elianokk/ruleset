@@ -1,0 +1,2 @@
+DOMAIN-SUFFIX,zoom.com
+DOMAIN-SUFFIX,zoom.us

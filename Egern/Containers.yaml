@@ -1,0 +1,15 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 9
+
+domain_suffix_set:
+  - azurecr.io
+  - docker.io
+  - ecr.aws
+  - gcr.io
+  - ghcr.io
+  - mcr.microsoft.com
+  - quay.io
+  - registry.gitlab.com
+  - registry.k8s.io

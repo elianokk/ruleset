@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 828
+# Rule Count: 827
 
 DOMAIN,2checkout.com
 DOMAIN,adyen.com
@@ -660,7 +660,6 @@ DOMAIN-SUFFIX,www-paypal.us
 DOMAIN-SUFFIX,wwwpaypass.com
 DOMAIN-SUFFIX,wwwxoom.com
 DOMAIN-SUFFIX,xe.com
-DOMAIN-SUFFIX,xhpjc6-cdn-settings.appsflyersdk.com
 DOMAIN-SUFFIX,xoom-experience.com
 DOMAIN-SUFFIX,xoom.com
 DOMAIN-SUFFIX,xoom.io

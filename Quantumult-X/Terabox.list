@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 7
+
+host-suffix,1024terabox.com,proxy
+host-suffix,bestclouddrive.com,proxy
+host-suffix,freeterabox.com,proxy
+host-suffix,nephobox.com,proxy
+host-suffix,terabox.com,proxy
+host-suffix,terabox1024.com,proxy
+host-suffix,teraboxcdn.com,proxy

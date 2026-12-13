@@ -75,6 +75,8 @@ class Rules:
             kind, sep, value = raw.strip().partition(',')
             if not sep or kind not in self.values or not value or (',' in value and kind != 'DOMAIN-REGEX'):
                 raise ValueError(f'invalid PCDN rule at line {n}')
+            if kind != 'DOMAIN-REGEX':
+                value = value.lower()
             if kind in {'DOMAIN', 'DOMAIN-SUFFIX'}:
                 from build import RULE_DOMAIN_RE
                 if not RULE_DOMAIN_RE.fullmatch(value): raise ValueError(f'invalid PCDN domain at line {n}')
@@ -152,7 +154,7 @@ def prepare(rows, rules, name='pcdn', protected=()):
             'affected_rulesets': len(removed), 'removed_by_ruleset': removed,
             'domain_rules': len(ex) + len(su),
             'empty_rulesets': [r['output_name'] for r in rows if not r['exact'] and not r['suffix']],
-            'precedence': 'pcdn > Ads > Telemetry > broad direct or platform rules',
+            'precedence': 'Business Allow > blocking > regional exceptions > product > brand > general routes',
             'deduplication': 'explicit exact/suffix rules only; keyword or regex matches do not infer ownership',
             'broad_match_examples': [d for d in ['ipcdn.apple.com','tripcdn.cn','dmcdn.net','keepcdn.com'] if rules.matches(d)]}
 

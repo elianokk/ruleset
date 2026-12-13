@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 7
+
+domain_suffix_set:
+  - muji.com
+  - muji.com.hk
+  - muji.eu
+  - muji.net
+  - muji.tw
+  - muji.us
+  - mujikorea.net

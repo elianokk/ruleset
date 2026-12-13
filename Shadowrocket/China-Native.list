@@ -1,13 +1,14 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 47701
+# Rule Count: 47691
 
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,api.alibabacloud.com
 DOMAIN,api.blipsandchitz.me
 DOMAIN,cn.alibabacloud.com
 DOMAIN,ctdsb.clouddiffuse.xyz
+DOMAIN,doh.18bit.cn
 DOMAIN,end-api.shallow.ink
 DOMAIN,end.shallow.ink
 DOMAIN,izattime.qcomgeo2.com
@@ -1455,7 +1456,6 @@ DOMAIN-SUFFIX,50union.com
 DOMAIN-SUFFIX,50wuv1580.shop
 DOMAIN-SUFFIX,50wuv4396.cc
 DOMAIN-SUFFIX,51.com
-DOMAIN-SUFFIX,51.la
 DOMAIN-SUFFIX,5104p0.cn
 DOMAIN-SUFFIX,5107who.com
 DOMAIN-SUFFIX,510alipay.cn
@@ -5526,7 +5526,6 @@ DOMAIN-SUFFIX,beiwo.com
 DOMAIN-SUFFIX,beiyongzhan.com
 DOMAIN-SUFFIX,beiyxiu.cn
 DOMAIN-SUFFIX,beiyxiu.net
-DOMAIN-SUFFIX,beizi.biz
 DOMAIN-SUFFIX,beizi.info
 DOMAIN-SUFFIX,beizi.online
 DOMAIN-SUFFIX,belertech.com
@@ -16480,7 +16479,6 @@ DOMAIN-SUFFIX,gyxruiev.com
 DOMAIN-SUFFIX,gyxx365.com
 DOMAIN-SUFFIX,gyyonyou.com
 DOMAIN-SUFFIX,gyzq.com.cn
-DOMAIN-SUFFIX,gz-data.com
 DOMAIN-SUFFIX,gz-giant.com
 DOMAIN-SUFFIX,gz-onehealth.cn
 DOMAIN-SUFFIX,gz-onehealtn.cn
@@ -16493,7 +16491,6 @@ DOMAIN-SUFFIX,gz11g.com
 DOMAIN-SUFFIX,gz12301.com
 DOMAIN-SUFFIX,gz263xmail.com
 DOMAIN-SUFFIX,gz51la.com
-DOMAIN-SUFFIX,gzads.com
 DOMAIN-SUFFIX,gzasc.com
 DOMAIN-SUFFIX,gzayrc.com
 DOMAIN-SUFFIX,gzbanyuan.com
@@ -20041,7 +20038,6 @@ DOMAIN-SUFFIX,ipetapi.com
 DOMAIN-SUFFIX,ipfuyang.cn
 DOMAIN-SUFFIX,iphoneche.cn
 DOMAIN-SUFFIX,iphoto.ly
-DOMAIN-SUFFIX,ipinyou.com.cn
 DOMAIN-SUFFIX,ipip.net
 DOMAIN-SUFFIX,ipivi.org
 DOMAIN-SUFFIX,ipkashi.cn
@@ -31560,7 +31556,6 @@ DOMAIN-SUFFIX,rdn1.cn
 DOMAIN-SUFFIX,rdnsdb.com
 DOMAIN-SUFFIX,reabb.com
 DOMAIN-SUFFIX,reachentrophy.cn
-DOMAIN-SUFFIX,reachmax.cn
 DOMAIN-SUFFIX,react-native.cn
 DOMAIN-SUFFIX,readboy.com
 DOMAIN-SUFFIX,readboy.com.cn
@@ -31757,7 +31752,6 @@ DOMAIN-SUFFIX,reyijuuc.cn
 DOMAIN-SUFFIX,reyijuuc.com
 DOMAIN-SUFFIX,reyijuuc.com.cn
 DOMAIN-SUFFIX,reyingtao.com
-DOMAIN-SUFFIX,reyun.com
 DOMAIN-SUFFIX,rezen.cc
 DOMAIN-SUFFIX,rezen.tech
 DOMAIN-SUFFIX,rezen.vip
@@ -34051,7 +34045,6 @@ DOMAIN-SUFFIX,shuzijingxin.cn
 DOMAIN-SUFFIX,shuzijingxin.com
 DOMAIN-SUFFIX,shuzijingxin.net
 DOMAIN-SUFFIX,shuzijz.cn
-DOMAIN-SUFFIX,shuzilm.cn
 DOMAIN-SUFFIX,shuzilm.com
 DOMAIN-SUFFIX,shuziqianxiang.cn
 DOMAIN-SUFFIX,shuziqianxiang.com
@@ -36339,7 +36332,6 @@ DOMAIN-SUFFIX,teld9.top
 DOMAIN-SUFFIX,telds.cn
 DOMAIN-SUFFIX,teleai.com.cn
 DOMAIN-SUFFIX,telecom-sh.com
-DOMAIN-SUFFIX,telecome.cn
 DOMAIN-SUFFIX,telecomjs.com
 DOMAIN-SUFFIX,telecomsci.cn
 DOMAIN-SUFFIX,telecomsci.com
@@ -38943,7 +38935,6 @@ DOMAIN-SUFFIX,uniny.com
 DOMAIN-SUFFIX,uniny.com.cn
 DOMAIN-SUFFIX,uniny.net
 DOMAIN-SUFFIX,uniona.cn
-DOMAIN-SUFFIX,unioncom.cc
 DOMAIN-SUFFIX,unionmem.com
 DOMAIN-SUFFIX,unionmemory.com
 DOMAIN-SUFFIX,unionpay.com
@@ -41726,7 +41717,6 @@ DOMAIN-SUFFIX,wvread.com
 DOMAIN-SUFFIX,wvtikuzfo.com
 DOMAIN-SUFFIX,wvvkmsrzz.com
 DOMAIN-SUFFIX,wvwprsbzg.com
-DOMAIN-SUFFIX,wwads.cn
 DOMAIN-SUFFIX,wwavkgetw.com
 DOMAIN-SUFFIX,wwcsju.cn
 DOMAIN-SUFFIX,wwey9.cn

@@ -1,20 +1,115 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 53424
+# Rule Count: 53573
 
 domain_set:
+  - 21vbc.com
+  - 21vbluecloud.com
+  - 21vbluecloud.net
+  - a1.mzstatic.com
+  - a2.mzstatic.com
+  - a3.mzstatic.com
+  - a4.mzstatic.com
+  - a5.mzstatic.com
   - account-cn.alibabacloud.com
   - api.alibabacloud.com
   - api.blipsandchitz.me
+  - appldnld.apple.com
+  - apps.mzstatic.com
+  - bj1.api.bing.com
+  - captive.apple.com
+  - cdn-cn.apple-mapkit.com
+  - cdn-cn1.apple-mapkit.com
+  - cdn-cn2.apple-mapkit.com
+  - cdn-cn3.apple-mapkit.com
+  - cdn-cn4.apple-mapkit.com
+  - certs.apple.com
+  - cl2-cn.apple.com
+  - cl4-cn.apple.com
   - cn.alibabacloud.com
+  - cn.bing.com
+  - cn.bing.net
+  - cn.download.nvidia.com
+  - cn.mm.bing.net
+  - cn.windowssearch.com
+  - crl.apple.com
+  - crl.pki.goog
+  - crls.pki.goog
   - ctdsb.clouddiffuse.xyz
+  - ctldl.windowsupdate.com
+  - discussionschinese.apple.com
+  - ditu.live.com
+  - dl.delivery.mp.microsoft.com
+  - dl.google.com
+  - dl.l.google.com
+  - doh.18bit.cn
+  - download.developer.apple.com
+  - download.windowsupdate.com
   - end-api.shallow.ink
   - end.shallow.ink
+  - fonts.googleapis.com
+  - fonts.gstatic.com
+  - googleapis-cn.com
+  - googleapps-cn.com
+  - gs-loc-cn.apple.com
+  - gsp10-ssl-cn.ls.apple.com
+  - gsp11-cn.ls.apple.com
+  - gsp12-cn.ls.apple.com
+  - gsp13-cn.ls.apple.com
+  - gsp4-cn.ls.apple.com
+  - gsp5-cn.ls.apple.com
+  - gsp85-cn-ssl.ls.apple.com
+  - gspe11-2-cn-ssl.ls.apple.com
+  - gspe12-cn-ssl.ls.apple.com
+  - gspe19-2-cn-ssl.ls.apple.com
+  - gspe19-cn-ssl.ls.apple.com
+  - gspe19-cn.ls.apple.com
+  - gspe79-cn-ssl.ls.apple.com
+  - gspe85-cn-ssl.ls.apple.com
+  - gstatic-cn.com
+  - gvt1-cn.com
+  - gvt2-cn.com
+  - images-cn-8.ssl-images-amazon.com
+  - images-cn.ssl-images-amazon.com
+  - iosapps.itunes.apple.com
+  - ipcdn.apple.com
+  - is1-ssl.mzstatic.com
+  - is1.mzstatic.com
+  - is2-ssl.mzstatic.com
+  - is2.mzstatic.com
+  - is3-ssl.mzstatic.com
+  - is3.mzstatic.com
+  - is4-ssl.mzstatic.com
+  - is4.mzstatic.com
+  - is5-ssl.mzstatic.com
+  - is5.mzstatic.com
   - izattime.qcomgeo2.com
+  - mesu.apple.com
+  - o365cn.com
+  - ocsp.apple.com
+  - ocsp.pki.goog
+  - ocsp2.apple.com
+  - officecdn.microsoft.com
+  - oscdn.apple.com
+  - osxapps.itunes.apple.com
+  - pki-goog.l.google.com
+  - qualcomm.cn.cdn.cloudflare.net
+  - s.mzstatic.com
+  - s1.mzstatic.com
+  - s2.mzstatic.com
+  - s3.mzstatic.com
+  - s4.mzstatic.com
+  - s5.mzstatic.com
+  - samsungcloudcn.com
+  - samsunghealthcn.com
   - status.alibabacloud.com
+  - swcdn.apple.com
+  - swscan.apple.com
   - time.izatcloud.net
   - time.xtracloud.net
+  - updates.cdn-apple.com
+  - valid.apple.com
   - xtratime.qcomgeo2.com
   - zchat.z.ai
 
@@ -1459,7 +1554,6 @@ domain_suffix_set:
   - 50wuv1580.shop
   - 50wuv4396.cc
   - 51.com
-  - 51.la
   - 5104p0.cn
   - 5107who.com
   - 510alipay.cn
@@ -2838,6 +2932,7 @@ domain_suffix_set:
   - able-elec.com
   - abnea.org.cn
   - abod.top
+  - aboutamazon.cn
   - aboutjob.cn
   - aboutlib.cn
   - aboutlib.net
@@ -2868,6 +2963,7 @@ domain_suffix_set:
   - acause.cn
   - acbes.top
   - acccj.com
+  - accdn.com.cn
   - accelink.com
   - acceo1.com
   - acceo1.net
@@ -3066,6 +3162,7 @@ domain_suffix_set:
   - adnplus.com.cn
   - adnyg.com
   - ado07.com
+  - adobedc.cn
   - adosmo.com
   - adp-private-test.cn
   - adp-private-testing.cn
@@ -3653,6 +3750,7 @@ domain_suffix_set:
   - akasripcn.net.cn
   - akbing.com
   - akbkgame.com
+  - akcdn.com.cn
   - akcqgpdag.com
   - akdnb.top
   - akdns.net.cn
@@ -3709,6 +3807,8 @@ domain_suffix_set:
   - aleenote.cn
   - aleenote.com
   - alertpai.cn
+  - alexafund.cn
+  - alexafund.com.cn
   - algo-power.com
   - algopower.cn
   - ali-api-test.net
@@ -4150,8 +4250,24 @@ domain_suffix_set:
   - amapauto.com
   - amazfit.com
   - amazing-brick.com
+  - amazon.cn
   - amazonaws.cn
   - amazonaws.com.cn
+  - amazonbusiness.cn
+  - amazonbusiness.com.cn
+  - amazonchoice.cn
+  - amazonchoice.com.cn
+  - amazonchoices.cn
+  - amazonchoices.com.cn
+  - amazoninspire.cn
+  - amazoninspire.com.cn
+  - amazonlaunchpad.cn
+  - amazonlaunchpad.com.cn
+  - amazonlending.com.cn
+  - amazonnow.cn
+  - amazonnow.com.cn
+  - amazonprimevideo.cn
+  - amazonprimevideo.com.cn
   - amazonwebservices.cn
   - amazonwebservices.com.cn
   - amazonworkdocs.cn
@@ -4159,6 +4275,7 @@ domain_suffix_set:
   - ambocomm.cn
   - amcax.net
   - amcbk.top
+  - amd.com.cn
   - amemv.cn
   - amemv.com
   - amemv.net
@@ -4672,12 +4789,14 @@ domain_suffix_set:
   - assistantkt.com
   - assmadmin.com
   - assmdns.com
+  - assoc-amazon.cn
   - asswmivpw.com
   - ast8kbdc.com
   - asthmachina.org
   - asthmacloud.com
   - astoreapp.com
   - astral-vector.com
+  - asus.com.cn
   - at-our.com
   - at-servicecenter.com
   - atatech.org
@@ -5626,7 +5745,6 @@ domain_suffix_set:
   - beiyongzhan.com
   - beiyxiu.cn
   - beiyxiu.net
-  - beizi.biz
   - beizi.info
   - beizi.online
   - belertech.com
@@ -8638,6 +8756,8 @@ domain_suffix_set:
   - circusfestival.cn
   - circusfestival.com.cn
   - cirnotech.com
+  - cisco.cn
+  - cisco.com.cn
   - ciscon.org
   - cisdk.com
   - cisli.org
@@ -14971,6 +15091,7 @@ domain_suffix_set:
   - fzyun.net
   - g-allylikes.com
   - g-proxy.com
+  - g.cn
   - g.com.cn
   - g0f0.cn
   - g0ng7.cn
@@ -15423,6 +15544,7 @@ domain_suffix_set:
   - geevisit.com
   - gefbd.cn
   - gefjotalk.cn
+  - geforce.cn
   - gefund.com.cn
   - gegokkm.com
   - gehua.cc
@@ -15535,6 +15657,7 @@ domain_suffix_set:
   - ggoplay.com
   - ggovavbw.com
   - ggowan.com
+  - ggpht.cn
   - ggreading.cn
   - ggreads.cn
   - ggsrcw.com
@@ -15663,6 +15786,7 @@ domain_suffix_set:
   - gk100.com
   - gk64.com
   - gkao.cc
+  - gkecnapps.cn
   - gkfanzai.com.cn
   - gkfhq.cn
   - gkfz.net
@@ -15915,6 +16039,9 @@ domain_suffix_set:
   - goofish.com
   - goofish.pro
   - goofy-edge.cn
+  - google.cn
+  - googleapis.cn
+  - googlecnapps.cn
   - googoc.com
   - goosail.com
   - gootho.com
@@ -15997,6 +16124,7 @@ domain_suffix_set:
   - gptransfer.com
   - gpuhub.com
   - gpupzrgmq.com
+  - gputechconf.cn
   - gpuztrvt.com
   - gpxiv5kew4mvk.com
   - gpzshq.cn
@@ -16135,6 +16263,8 @@ domain_suffix_set:
   - gstarsoft.com
   - gstarsoft.com.cn
   - gstarsoft.net
+  - gstatic.cn
+  - gstaticcnapps.cn
   - gstcistzw.com
   - gstsrcw.com
   - gsuxcvev.com
@@ -16620,7 +16750,6 @@ domain_suffix_set:
   - gyxx365.com
   - gyyonyou.com
   - gyzq.com.cn
-  - gz-data.com
   - gz-giant.com
   - gz-onehealth.cn
   - gz-onehealtn.cn
@@ -16633,7 +16762,6 @@ domain_suffix_set:
   - gz12301.com
   - gz263xmail.com
   - gz51la.com
-  - gzads.com
   - gzasc.com
   - gzayrc.com
   - gzbanyuan.com
@@ -17401,6 +17529,7 @@ domain_suffix_set:
   - hepmall.cn
   - hepmall.com
   - hepmall.com.cn
+  - heptio.cn
   - heqxiu.cn
   - here-health.cn
   - hero-east.com
@@ -20113,9 +20242,11 @@ domain_suffix_set:
   - intdmp.com
   - intel-space.com
   - intel.cn
+  - intel.com.cn
   - intelligentcloud.com.cn
   - intelligentlifeplus.com
   - intelliparadigm.com
+  - intelrealsense.cn
   - intencent.com
   - intern-ai.org.cn
   - internaladp.com
@@ -20199,7 +20330,6 @@ domain_suffix_set:
   - iphone-8.com.cn
   - iphoneche.cn
   - iphoto.ly
-  - ipinyou.com.cn
   - ipip.net
   - ipivi.org
   - ipkashi.cn
@@ -22627,6 +22757,9 @@ domain_suffix_set:
   - kimistatus.cn
   - kimxz.com
   - kinance.com
+  - kindle.cn
+  - kindleoasis.cn
+  - kindleoasis.com.cn
   - kingamer.cn
   - kingcloud.com
   - kingcloudad.com
@@ -27203,6 +27336,7 @@ domain_suffix_set:
   - myqcloud.com.cn
   - myqcloud.net
   - myqianyan.com
+  - myqnapcloud.cn
   - myqrcikhs.com
   - myquanke.com
   - myquark.cn
@@ -27605,6 +27739,7 @@ domain_suffix_set:
   - netstarsec.com
   - netstatic.net
   - netuwang.cn
+  - network-auth.cn
   - network5.cn
   - networkbench.cn
   - networkcard123.com
@@ -28129,6 +28264,7 @@ domain_suffix_set:
   - nvgfvgir.cn
   - nvgnv.com
   - nvic.com.cn
+  - nvidia.cn
   - nvkretvn.cn
   - nvmice.com
   - nvread.cn
@@ -29868,6 +30004,8 @@ domain_suffix_set:
   - pricelessbeijing.cn
   - pricelessbeijing.com.cn
   - primaryvision.cn
+  - primeday.cn
+  - primeday.com.cn
   - primeplusradio.cn
   - primostar.cn
   - primostar.com.cn
@@ -30153,6 +30291,7 @@ domain_suffix_set:
   - qcdntest.com.cn
   - qcdntest.net
   - qcds.com
+  - qceventscenter.com.cn
   - qcg.cc
   - qcg.ink
   - qcgelei.cn
@@ -30768,6 +30907,7 @@ domain_suffix_set:
   - qlchat.com
   - qlhimalayantm.com
   - qlhogtalk.cn
+  - qlinkto.cn
   - qlippie.com
   - qlisten.cn
   - qlivecdn.cn
@@ -30810,6 +30950,7 @@ domain_suffix_set:
   - qmx.net.cn
   - qmzzl.cn
   - qnaigc.com
+  - qnap.com.cn
   - qnaspcl.cn
   - qnchrome.cn
   - qnchrome.com
@@ -31087,6 +31228,8 @@ domain_suffix_set:
   - qu-hu.cn
   - qu05.net
   - qu07.cn
+  - qualcomm.cn
+  - qualcommventures.cn
   - quality-ad.com
   - qualitycloud.top
   - quanbeixiaodai.com
@@ -31511,6 +31654,7 @@ domain_suffix_set:
   - quickapp.cn
   - quickcan.cn
   - quickcan.com
+  - quickconnect.cn
   - quicktvui.com
   - quickwork.com.cn
   - quickwork.vip
@@ -31812,7 +31956,6 @@ domain_suffix_set:
   - rdnsdb.com
   - reabb.com
   - reachentrophy.cn
-  - reachmax.cn
   - react-native.cn
   - reactorms.com.cn
   - readboy.com
@@ -32012,7 +32155,6 @@ domain_suffix_set:
   - reyijuuc.com
   - reyijuuc.com.cn
   - reyingtao.com
-  - reyun.com
   - rezen.cc
   - rezen.tech
   - rezen.vip
@@ -34312,7 +34454,6 @@ domain_suffix_set:
   - shuzijingxin.com
   - shuzijingxin.net
   - shuzijz.cn
-  - shuzilm.cn
   - shuzilm.com
   - shuziqianxiang.cn
   - shuziqianxiang.com
@@ -34586,6 +34727,7 @@ domain_suffix_set:
   - skwgzyatg.com
   - skxopechz.com
   - skyaai.com
+  - skycdn.com.cn
   - skycn.com
   - skycn.net
   - skydweller.cn
@@ -34794,6 +34936,7 @@ domain_suffix_set:
   - snai.org.cn
   - snailsleep.net
   - snakegame.me
+  - snapdragon.cn
   - snapplay.com
   - snbigdata.cn
   - snbsecurities.com
@@ -35738,6 +35881,7 @@ domain_suffix_set:
   - syncore.space
   - synjones.com
   - synjones.net
+  - synology.cn
   - synops.cn
   - synship.net
   - syoogame.com
@@ -36608,7 +36752,6 @@ domain_suffix_set:
   - telds.cn
   - teleai.com.cn
   - telecom-sh.com
-  - telecome.cn
   - telecomjs.com
   - telecomsci.cn
   - telecomsci.com
@@ -39220,7 +39363,6 @@ domain_suffix_set:
   - uniny.com.cn
   - uniny.net
   - uniona.cn
-  - unioncom.cc
   - unionmem.com
   - unionmemory.com
   - unionpay.com
@@ -40736,6 +40878,7 @@ domain_suffix_set:
   - webauthn.org.cn
   - webdissector.cn
   - webdissector.com
+  - webex.com.cn
   - webgame163.com
   - webgamehome.com
   - webgetstore.com
@@ -42015,7 +42158,6 @@ domain_suffix_set:
   - wvtikuzfo.com
   - wvvkmsrzz.com
   - wvwprsbzg.com
-  - wwads.cn
   - wwavkgetw.com
   - wwcsju.cn
   - wwey9.cn
@@ -43890,6 +44032,7 @@ domain_suffix_set:
   - xn--ohq11k7pl25iyo8a.cn
   - xn--owtw8cc49ajfl.cn
   - xn--r70as2s.xn--fiqs8s
+  - xn--ztsq84g.cn
   - xn0.cc
   - xn121.cn
   - xn121.com
@@ -44036,6 +44179,7 @@ domain_suffix_set:
   - xtlyrc.com
   - xtmcswdbp.com
   - xtpxrc.com
+  - xtracloud.cn
   - xtrgqiimi.com
   - xtt-inc.xyz
   - xtt.xyz
@@ -44475,11 +44619,14 @@ domain_suffix_set:
   - yaduo.com
   - yafkrezfvjk.cn
   - yahkv.com
+  - yahoo.cn
+  - yahoo.com.cn
   - yahui.cc
   - yaitest.com
   - yakgamer.com
   - yakkll.cn
   - yakplay.com
+  - yamaxun.cn
   - yamibo.com
   - yamu.com
   - yamucloud.com
@@ -46462,6 +46609,7 @@ domain_suffix_set:
   - z-bank.com
   - z-inn.com
   - z-tek.com
+  - z.cn
   - z.zone
   - z19m.cn
   - z1s.cn
@@ -47568,6 +47716,7 @@ domain_suffix_set:
   - zongheng.com
   - zongjiao.shop
   - zoom-inpoverty.org
+  - zoom.com.cn
   - zoomeye.org
   - zoomvc.cn
   - zoooo.cn

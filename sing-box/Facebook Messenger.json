@@ -3,7 +3,10 @@
   "rules": [
     {
       "domain_suffix": [
-        "messenger.com"
+        "fbmessenger.com",
+        "m.me",
+        "messenger.com",
+        "nbabot.net"
       ]
     }
   ]

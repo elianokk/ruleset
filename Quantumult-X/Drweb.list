@@ -1,0 +1,16 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 11
+
+host-suffix,drweb-av.de,proxy
+host-suffix,drweb-av.es,proxy
+host-suffix,drweb-av.it,proxy
+host-suffix,drweb-av.pl,proxy
+host-suffix,drweb.by,proxy
+host-suffix,drweb.co.jp,proxy
+host-suffix,drweb.com,proxy
+host-suffix,drweb.fr,proxy
+host-suffix,drweb.kz,proxy
+host-suffix,drweb.ru,proxy
+host-suffix,drweb.uz,proxy

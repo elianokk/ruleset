@@ -1,13 +1,14 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 47701
+# Rule Count: 47691
 
 host,account-cn.alibabacloud.com,direct
 host,api.alibabacloud.com,direct
 host,api.blipsandchitz.me,direct
 host,cn.alibabacloud.com,direct
 host,ctdsb.clouddiffuse.xyz,direct
+host,doh.18bit.cn,direct
 host,end-api.shallow.ink,direct
 host,end.shallow.ink,direct
 host,izattime.qcomgeo2.com,direct
@@ -1455,7 +1456,6 @@ host-suffix,50union.com,direct
 host-suffix,50wuv1580.shop,direct
 host-suffix,50wuv4396.cc,direct
 host-suffix,51.com,direct
-host-suffix,51.la,direct
 host-suffix,5104p0.cn,direct
 host-suffix,5107who.com,direct
 host-suffix,510alipay.cn,direct
@@ -5526,7 +5526,6 @@ host-suffix,beiwo.com,direct
 host-suffix,beiyongzhan.com,direct
 host-suffix,beiyxiu.cn,direct
 host-suffix,beiyxiu.net,direct
-host-suffix,beizi.biz,direct
 host-suffix,beizi.info,direct
 host-suffix,beizi.online,direct
 host-suffix,belertech.com,direct
@@ -16480,7 +16479,6 @@ host-suffix,gyxruiev.com,direct
 host-suffix,gyxx365.com,direct
 host-suffix,gyyonyou.com,direct
 host-suffix,gyzq.com.cn,direct
-host-suffix,gz-data.com,direct
 host-suffix,gz-giant.com,direct
 host-suffix,gz-onehealth.cn,direct
 host-suffix,gz-onehealtn.cn,direct
@@ -16493,7 +16491,6 @@ host-suffix,gz11g.com,direct
 host-suffix,gz12301.com,direct
 host-suffix,gz263xmail.com,direct
 host-suffix,gz51la.com,direct
-host-suffix,gzads.com,direct
 host-suffix,gzasc.com,direct
 host-suffix,gzayrc.com,direct
 host-suffix,gzbanyuan.com,direct
@@ -20041,7 +20038,6 @@ host-suffix,ipetapi.com,direct
 host-suffix,ipfuyang.cn,direct
 host-suffix,iphoneche.cn,direct
 host-suffix,iphoto.ly,direct
-host-suffix,ipinyou.com.cn,direct
 host-suffix,ipip.net,direct
 host-suffix,ipivi.org,direct
 host-suffix,ipkashi.cn,direct
@@ -31560,7 +31556,6 @@ host-suffix,rdn1.cn,direct
 host-suffix,rdnsdb.com,direct
 host-suffix,reabb.com,direct
 host-suffix,reachentrophy.cn,direct
-host-suffix,reachmax.cn,direct
 host-suffix,react-native.cn,direct
 host-suffix,readboy.com,direct
 host-suffix,readboy.com.cn,direct
@@ -31757,7 +31752,6 @@ host-suffix,reyijuuc.cn,direct
 host-suffix,reyijuuc.com,direct
 host-suffix,reyijuuc.com.cn,direct
 host-suffix,reyingtao.com,direct
-host-suffix,reyun.com,direct
 host-suffix,rezen.cc,direct
 host-suffix,rezen.tech,direct
 host-suffix,rezen.vip,direct
@@ -34051,7 +34045,6 @@ host-suffix,shuzijingxin.cn,direct
 host-suffix,shuzijingxin.com,direct
 host-suffix,shuzijingxin.net,direct
 host-suffix,shuzijz.cn,direct
-host-suffix,shuzilm.cn,direct
 host-suffix,shuzilm.com,direct
 host-suffix,shuziqianxiang.cn,direct
 host-suffix,shuziqianxiang.com,direct
@@ -36339,7 +36332,6 @@ host-suffix,teld9.top,direct
 host-suffix,telds.cn,direct
 host-suffix,teleai.com.cn,direct
 host-suffix,telecom-sh.com,direct
-host-suffix,telecome.cn,direct
 host-suffix,telecomjs.com,direct
 host-suffix,telecomsci.cn,direct
 host-suffix,telecomsci.com,direct
@@ -38943,7 +38935,6 @@ host-suffix,uniny.com,direct
 host-suffix,uniny.com.cn,direct
 host-suffix,uniny.net,direct
 host-suffix,uniona.cn,direct
-host-suffix,unioncom.cc,direct
 host-suffix,unionmem.com,direct
 host-suffix,unionmemory.com,direct
 host-suffix,unionpay.com,direct
@@ -41726,7 +41717,6 @@ host-suffix,wvread.com,direct
 host-suffix,wvtikuzfo.com,direct
 host-suffix,wvvkmsrzz.com,direct
 host-suffix,wvwprsbzg.com,direct
-host-suffix,wwads.cn,direct
 host-suffix,wwavkgetw.com,direct
 host-suffix,wwcsju.cn,direct
 host-suffix,wwey9.cn,direct

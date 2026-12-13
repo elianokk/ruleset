@@ -1,0 +1,42 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 37
+
+host,a1.mzstatic.com,direct
+host,a2.mzstatic.com,direct
+host,a3.mzstatic.com,direct
+host,a4.mzstatic.com,direct
+host,a5.mzstatic.com,direct
+host,appldnld.apple.com,direct
+host,apps.mzstatic.com,direct
+host,cdn-cn.apple-mapkit.com,direct
+host,cdn-cn1.apple-mapkit.com,direct
+host,cdn-cn2.apple-mapkit.com,direct
+host,cdn-cn3.apple-mapkit.com,direct
+host,cdn-cn4.apple-mapkit.com,direct
+host,download.developer.apple.com,direct
+host,iosapps.itunes.apple.com,direct
+host,ipcdn.apple.com,direct
+host,is1-ssl.mzstatic.com,direct
+host,is1.mzstatic.com,direct
+host,is2-ssl.mzstatic.com,direct
+host,is2.mzstatic.com,direct
+host,is3-ssl.mzstatic.com,direct
+host,is3.mzstatic.com,direct
+host,is4-ssl.mzstatic.com,direct
+host,is4.mzstatic.com,direct
+host,is5-ssl.mzstatic.com,direct
+host,is5.mzstatic.com,direct
+host,mesu.apple.com,direct
+host,oscdn.apple.com,direct
+host,osxapps.itunes.apple.com,direct
+host,s.mzstatic.com,direct
+host,s1.mzstatic.com,direct
+host,s2.mzstatic.com,direct
+host,s3.mzstatic.com,direct
+host,s4.mzstatic.com,direct
+host,s5.mzstatic.com,direct
+host,swcdn.apple.com,direct
+host,swscan.apple.com,direct
+host,updates.cdn-apple.com,direct

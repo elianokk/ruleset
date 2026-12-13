@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 6
+
+host-suffix,fedoraforum.org,proxy
+host-suffix,fedorainfracloud.org,proxy
+host-suffix,fedoramagazine.org,proxy
+host-suffix,fedorapeople.org,proxy
+host-suffix,fedoraproject.org,proxy
+host-suffix,getfedora.org,proxy

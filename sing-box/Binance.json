@@ -2,10 +2,6 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "zftksc.cdn-settings.appsflyersdk.com",
-        "zftksc.launches.appsflyersdk.com"
-      ],
       "domain_suffix": [
         "binance.cc",
         "binance.charity",

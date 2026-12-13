@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 7
+
+host-suffix,itiger.com,proxy
+host-suffix,itigergrowth.com,proxy
+host-suffix,itigergrowtha.com,proxy
+host-suffix,itigerup.com,proxy
+host-suffix,laohu8.com,proxy
+host-suffix,tigerbbs.com,proxy
+host-suffix,xiaohu8.com,proxy

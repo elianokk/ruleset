@@ -1,0 +1,15 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 7
+
+domain_set:
+  - js.monitor.azure.com
+
+domain_suffix_set:
+  - applicationinsights.io
+  - applicationinsights.net
+  - aria.ms
+  - data.microsoft.com
+  - nelreports.net
+  - telemetry.microsoft.com

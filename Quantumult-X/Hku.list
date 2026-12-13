@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+host-suffix,hku.edu.hk,proxy
+host-suffix,hku.hk,proxy
+host-suffix,xn--pssu7cv61af44b.hk,proxy
+host-suffix,xn--pssu7cv61af44b.xn--j6w193g,proxy

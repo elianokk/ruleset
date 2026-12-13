@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+host-suffix,dart.dev,proxy
+host-suffix,dartlang.org,proxy
+host-suffix,dartpad.dev,proxy

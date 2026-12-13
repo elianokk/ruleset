@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 7
+
+domain_suffix_set:
+  - googleplay.com
+  - play-fe.googleapis.com
+  - play-games.googleusercontent.com
+  - play-lh.googleusercontent.com
+  - play.google.com
+  - play.googleapis.com
+  - xn--ngstr-lra8j.com

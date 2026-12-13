@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 220
+# Updated: 2026/12/13
+# Rule Count: 170
 
 DOMAIN,cm.bilibili.com
 DOMAIN,data.bilibili.com
@@ -173,53 +173,3 @@ DOMAIN-SUFFIX,zhenxyun.cn
 DOMAIN-SUFFIX,zonerushappz.com
 DOMAIN-SUFFIX,zxycdn.cn
 DOMAIN-SUFFIX,zyxwvutsrqpo.com
-DOMAIN-KEYWORD,-p2p-v2.pull.yximgs.com
-DOMAIN-KEYWORD,-p2p.pull.yximgs.com
-DOMAIN-KEYWORD,bsccdn
-DOMAIN-KEYWORD,cdnbye
-DOMAIN-KEYWORD,cdnnodedns
-DOMAIN-KEYWORD,hcdn
-DOMAIN-KEYWORD,hongboluo
-DOMAIN-KEYWORD,ksapisrv
-DOMAIN-KEYWORD,kuiniuca
-DOMAIN-KEYWORD,lf3-p2p
-DOMAIN-KEYWORD,m-p2p
-DOMAIN-KEYWORD,mcdn
-DOMAIN-KEYWORD,mountaintoys
-DOMAIN-KEYWORD,ndcimgs
-DOMAIN-KEYWORD,nexusedgeio
-DOMAIN-KEYWORD,onething
-DOMAIN-KEYWORD,oppass
-DOMAIN-KEYWORD,p2cdn
-DOMAIN-KEYWORD,p2p-log
-DOMAIN-KEYWORD,p2p-snssdk
-DOMAIN-KEYWORD,p2pchunk
-DOMAIN-KEYWORD,p2perrorlog
-DOMAIN-KEYWORD,p2plive
-DOMAIN-KEYWORD,p2plog
-DOMAIN-KEYWORD,p2ptun
-DOMAIN-KEYWORD,p2pupdate
-DOMAIN-KEYWORD,p2pupgrade
-DOMAIN-KEYWORD,pcdn
-DOMAIN-KEYWORD,peercdn
-DOMAIN-KEYWORD,pkoplink
-DOMAIN-KEYWORD,ppio
-DOMAIN-KEYWORD,qjsalia
-DOMAIN-KEYWORD,smogfly
-DOMAIN-KEYWORD,smtcdns
-DOMAIN-KEYWORD,szbdyd
-DOMAIN-KEYWORD,tianwenca
-DOMAIN-KEYWORD,uhabo
-DOMAIN-KEYWORD,v-p2p
-DOMAIN-KEYWORD,willcdn
-DOMAIN-KEYWORD,wuchucloud
-DOMAIN-KEYWORD,wuchuyun
-DOMAIN-KEYWORD,wxlivecdn
-DOMAIN-KEYWORD,xxpkg
-DOMAIN-KEYWORD,xycdn
-DOMAIN-KEYWORD,xyp2p
-DOMAIN-KEYWORD,xyydedge
-DOMAIN-KEYWORD,xyydnode
-DOMAIN-KEYWORD,yfcdn
-DOMAIN-KEYWORD,yfcloud
-DOMAIN-KEYWORD,yfp2p

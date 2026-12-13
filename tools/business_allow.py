@@ -5,7 +5,9 @@ import json
 import re
 from pathlib import Path
 
-from build import BuildError, PROXY_CATEGORIES, RULE_DOMAIN_RE, STATE, write_if_changed
+from build import BuildError, PROXY_CATEGORIES, RULE_DOMAIN_RE, STATE, write_if_changed, ancestors
+
+from block_sources import NAMES, REQUIRED_SERVICES
 
 NAME = 'Business Allow'
 
@@ -24,7 +26,7 @@ def load(path: Path | None = None) -> tuple[set[str], dict]:
             raise BuildError(f'{path.name}:{number}: unsupported business exception; refusing to silently skip it')
         domain, modifiers = value[4:].split('^', 1)
         domain = domain.lower().rstrip('.')
-        if not RULE_DOMAIN_RE.fullmatch(domain) or modifiers not in ('', '$important'):
+        if '.' not in domain or not RULE_DOMAIN_RE.fullmatch(domain) or modifiers not in ('', '$important'):
             raise BuildError(f'{path.name}:{number}: invalid business exception')
         domains.add(domain)
     if not domains:
@@ -34,6 +36,17 @@ def load(path: Path | None = None) -> tuple[set[str], dict]:
                      'domains': sorted(domains), 'count': len(domains)}
 
 
+def protected_domains(domains):
+    from review import protected_dns
+    return set(domains) | protected_dns() | REQUIRED_SERVICES
+
+
+def check_retained(domains, previous):
+    missing = set(previous.get('domains', [])) - domains
+    if missing:
+        raise BuildError('Review removed user_rules.yaml exceptions before publishing: ' + ', '.join(sorted(missing)))
+
+
 def add_normal_rules(rows, domains):
     if any(row['name'] == NAME for row in rows):
         raise BuildError(f'Reserved generated rule name already exists: {NAME}')
@@ -41,10 +54,10 @@ def add_normal_rules(rows, domains):
     for domain in sorted(domains):
         matches = []
         for row in rows:
-            if row['name'] in {'pcdn', 'Ads', 'Telemetry'}:
+            if row['name'] in NAMES:
                 continue
             policy = row.get('routing', 'proxy' if set(row['categories']) & PROXY_CATEGORIES else 'direct')
-            roots = {root for root in row['suffix'] if domain == root or domain.endswith('.' + root)}
+            roots = row['suffix'].intersection([domain, *ancestors(domain)])
             if domain in row['exact']:
                 roots.add(domain)
             for root in roots:
@@ -68,11 +81,11 @@ def add_normal_rules(rows, domains):
     return decisions
 
 
-def _fixed_suffix(kind, value):
+def fixed_suffix(kind, value):
     if kind == 'DOMAIN-WILDCARD':
-        tail = re.split(r'[*?]', value)[-1].lstrip('.')
+        tail = re.split(r'[*?]', value)[-1].partition('.')[2]
         return tail if tail and '.' in tail else None
-    if kind != 'DOMAIN-REGEX' or not value.startswith('^') or not value.endswith('$'):
+    if kind != 'DOMAIN-REGEX' or not value.endswith('$'):
         return None
     # Only an anchored expression with no top-level alternative has one common
     # terminal suffix. Unknown forms are deliberately not treated as disjoint.
@@ -95,10 +108,10 @@ def _fixed_suffix(kind, value):
             elif char == '|' and depth == 0:
                 return None
     match = re.search(r'((?:\\\.[a-z0-9-]+)+)\$$', value, re.I)
-    return match.group(1).replace('\\.', '.').lstrip('.') if match else None
+    return match.group(1).replace('\\.', '.').lstrip('.').lower() if match else None
 
 
-def exclude_from_blocking(rules, domains):
+def exclude_from_blocking(rules, domains, *, strict=False):
     from pcdn import wildcard_regex
     removed = []
     for kind, values in rules.values.items():
@@ -112,9 +125,13 @@ def exclude_from_blocking(rules, domains):
                 conflicts = [d for d in domains if value in d]
             else:
                 pattern = re.compile(wildcard_regex(value) if kind == 'DOMAIN-WILDCARD' else value)
-                tail = _fixed_suffix(kind, value)
+                tail = fixed_suffix(kind, value)
                 conflicts = [d for d in domains if pattern.search(d) or (tail and
                              (tail == d or tail.endswith('.' + d) or d.endswith('.' + tail)))]
+            # Any keyword or open-ended regex may match an arbitrary child of
+            # an allowed suffix. Such expressions are not portable exceptions.
+            if strict and (kind == 'DOMAIN-KEYWORD' or (kind in {'DOMAIN-WILDCARD', 'DOMAIN-REGEX'} and not tail)):
+                conflicts = sorted(domains)
             if conflicts:
                 removed.append({'kind': kind, 'value': value,
                                 'protected_domains': sorted(conflicts),

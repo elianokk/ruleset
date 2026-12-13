@@ -1,21 +1,140 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 294
+# Updated: 2026/12/13
+# Rule Count: 453
+
+domain_set:
+  - 21vbc.com
+  - 21vbluecloud.com
+  - 21vbluecloud.net
+  - a1.mzstatic.com
+  - a2.mzstatic.com
+  - a3.mzstatic.com
+  - a4.mzstatic.com
+  - a5.mzstatic.com
+  - appldnld.apple.com
+  - apps.mzstatic.com
+  - bj1.api.bing.com
+  - captive.apple.com
+  - cdn-cn.apple-mapkit.com
+  - cdn-cn1.apple-mapkit.com
+  - cdn-cn2.apple-mapkit.com
+  - cdn-cn3.apple-mapkit.com
+  - cdn-cn4.apple-mapkit.com
+  - certs.apple.com
+  - cl2-cn.apple.com
+  - cl4-cn.apple.com
+  - cn.bing.com
+  - cn.bing.net
+  - cn.download.nvidia.com
+  - cn.mm.bing.net
+  - cn.windowssearch.com
+  - crl.apple.com
+  - crl.pki.goog
+  - crls.pki.goog
+  - ctldl.windowsupdate.com
+  - discussionschinese.apple.com
+  - ditu.live.com
+  - dl.delivery.mp.microsoft.com
+  - dl.google.com
+  - dl.l.google.com
+  - download.developer.apple.com
+  - download.windowsupdate.com
+  - fonts.googleapis.com
+  - fonts.gstatic.com
+  - googleapis-cn.com
+  - googleapps-cn.com
+  - gs-loc-cn.apple.com
+  - gsp10-ssl-cn.ls.apple.com
+  - gsp11-cn.ls.apple.com
+  - gsp12-cn.ls.apple.com
+  - gsp13-cn.ls.apple.com
+  - gsp4-cn.ls.apple.com
+  - gsp5-cn.ls.apple.com
+  - gsp85-cn-ssl.ls.apple.com
+  - gspe11-2-cn-ssl.ls.apple.com
+  - gspe12-cn-ssl.ls.apple.com
+  - gspe19-2-cn-ssl.ls.apple.com
+  - gspe19-cn-ssl.ls.apple.com
+  - gspe19-cn.ls.apple.com
+  - gspe79-cn-ssl.ls.apple.com
+  - gspe85-cn-ssl.ls.apple.com
+  - gstatic-cn.com
+  - gvt1-cn.com
+  - gvt2-cn.com
+  - images-cn-8.ssl-images-amazon.com
+  - images-cn.ssl-images-amazon.com
+  - iosapps.itunes.apple.com
+  - ipcdn.apple.com
+  - is1-ssl.mzstatic.com
+  - is1.mzstatic.com
+  - is2-ssl.mzstatic.com
+  - is2.mzstatic.com
+  - is3-ssl.mzstatic.com
+  - is3.mzstatic.com
+  - is4-ssl.mzstatic.com
+  - is4.mzstatic.com
+  - is5-ssl.mzstatic.com
+  - is5.mzstatic.com
+  - mesu.apple.com
+  - o365cn.com
+  - ocsp.apple.com
+  - ocsp.pki.goog
+  - ocsp2.apple.com
+  - officecdn.microsoft.com
+  - oscdn.apple.com
+  - osxapps.itunes.apple.com
+  - pki-goog.l.google.com
+  - qualcomm.cn.cdn.cloudflare.net
+  - s.mzstatic.com
+  - s1.mzstatic.com
+  - s2.mzstatic.com
+  - s3.mzstatic.com
+  - s4.mzstatic.com
+  - s5.mzstatic.com
+  - samsungcloudcn.com
+  - samsunghealthcn.com
+  - swcdn.apple.com
+  - swscan.apple.com
+  - updates.cdn-apple.com
+  - valid.apple.com
 
 domain_suffix_set:
   - 4008-517-517.cn
   - a2z.org.cn
   - aadrm.cn
+  - aboutamazon.cn
+  - accdn.com.cn
   - adidas.cn
   - adidas.com.cn
   - adidasspecialtysports.cn
+  - adobedc.cn
+  - akcdn.com.cn
+  - alexafund.cn
+  - alexafund.com.cn
+  - amazon.cn
   - amazonaws.cn
   - amazonaws.com.cn
+  - amazonbusiness.cn
+  - amazonbusiness.com.cn
+  - amazonchoice.cn
+  - amazonchoice.com.cn
+  - amazonchoices.cn
+  - amazonchoices.com.cn
+  - amazoninspire.cn
+  - amazoninspire.com.cn
+  - amazonlaunchpad.cn
+  - amazonlaunchpad.com.cn
+  - amazonlending.com.cn
+  - amazonnow.cn
+  - amazonnow.com.cn
+  - amazonprimevideo.cn
+  - amazonprimevideo.com.cn
   - amazonwebservices.cn
   - amazonwebservices.com.cn
   - amazonworkdocs.cn
   - amazonworkdocs.com.cn
+  - amd.com.cn
   - amzndns-cn.biz
   - amzndns-cn.cn
   - amzndns-cn.com
@@ -53,6 +172,8 @@ domain_suffix_set:
   - appserviceenvironment.cn
   - appstoreapple.cn
   - asfiovnxocqpcry.com.cn
+  - assoc-amazon.cn
+  - asus.com.cn
   - aws-border.cn
   - aws-icp-domain-manager.cn
   - awsapps.cn
@@ -118,6 +239,8 @@ domain_suffix_set:
   - chinacloudapi.cn
   - chinacloudapp.cn
   - chinacloudsites.cn
+  - cisco.cn
+  - cisco.com.cn
   - citibank.com.cn
   - cloudflare-cn.com
   - cloudflareanycast.net
@@ -143,7 +266,18 @@ domain_suffix_set:
   - ecgapp.com.cn
   - faceshift.cn
   - financialsoccer.com.cn
+  - g.cn
+  - geforce.cn
+  - ggpht.cn
+  - gkecnapps.cn
+  - google.cn
+  - googleapis.cn
+  - googlecnapps.cn
+  - gputechconf.cn
+  - gstatic.cn
+  - gstaticcnapps.cn
   - hdinsightservices.cn
+  - heptio.cn
   - homepod.cn
   - hpstore.cn
   - hsbc.com.cn
@@ -160,6 +294,8 @@ domain_suffix_set:
   - ingka-system.cn
   - insidear.cn
   - intel.cn
+  - intel.com.cn
+  - intelrealsense.cn
   - iphone-8.com.cn
   - ipod.com.cn
   - itunes-apple.cn
@@ -167,6 +303,9 @@ domain_suffix_set:
   - itunesradio.cn
   - itunesradio.com.cn
   - just-do-it.cn
+  - kindle.cn
+  - kindleoasis.cn
+  - kindleoasis.com.cn
   - leagueoflegends.cn
   - livephotos.cn
   - livephotos.com.cn
@@ -209,6 +348,8 @@ domain_suffix_set:
   - msn.cn
   - mspil.cn
   - msra.cn
+  - myqnapcloud.cn
+  - network-auth.cn
   - nike-shox.cn
   - nike.cn
   - nikebetterworld.cn
@@ -228,6 +369,7 @@ domain_suffix_set:
   - nikerunclub.com.cn
   - nikerunning.com.cn
   - nikestore.cn
+  - nvidia.cn
   - nwcdcloud.cn
   - nwcdcloud.com.cn
   - nwcddns.cn
@@ -255,6 +397,14 @@ domain_suffix_set:
   - priceless.com.cn
   - pricelessbeijing.cn
   - pricelessbeijing.com.cn
+  - primeday.cn
+  - primeday.com.cn
+  - qceventscenter.com.cn
+  - qlinkto.cn
+  - qnap.com.cn
+  - qualcomm.cn
+  - qualcommventures.cn
+  - quickconnect.cn
   - reactorms.com.cn
   - researchkit.cn
   - researchkit.com.cn
@@ -264,6 +414,8 @@ domain_suffix_set:
   - samsungeshop.com.cn
   - shanghaidisneyresort.com
   - sharepoint.cn
+  - skycdn.com.cn
+  - snapdragon.cn
   - sovcloud-mx.cn
   - sovcloud-static.cn
   - sovcloud-usercontent.cn
@@ -272,6 +424,7 @@ domain_suffix_set:
   - steamchina.com
   - swiftui.cn
   - swiftui.com.cn
+  - synology.cn
   - tesla.cn
   - tesla.com.cn
   - teslamotors.cn
@@ -289,6 +442,7 @@ domain_suffix_set:
   - visapay.cn
   - visaplatinum.cn
   - visaplatinum.com.cn
+  - webex.com.cn
   - windowsazure.cn
   - windowsazurestatus.cn
   - wmsjsteam.com
@@ -297,4 +451,11 @@ domain_suffix_set:
   - xn--czrs0t4phtr3a.cn
   - xn--fiqs8sxootzz.cn
   - xn--ohq11k7pl25iyo8a.cn
+  - xn--ztsq84g.cn
   - xoom.net.cn
+  - xtracloud.cn
+  - yahoo.cn
+  - yahoo.com.cn
+  - yamaxun.cn
+  - z.cn
+  - zoom.com.cn

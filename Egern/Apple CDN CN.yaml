@@ -1,0 +1,43 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 37
+
+domain_set:
+  - a1.mzstatic.com
+  - a2.mzstatic.com
+  - a3.mzstatic.com
+  - a4.mzstatic.com
+  - a5.mzstatic.com
+  - appldnld.apple.com
+  - apps.mzstatic.com
+  - cdn-cn.apple-mapkit.com
+  - cdn-cn1.apple-mapkit.com
+  - cdn-cn2.apple-mapkit.com
+  - cdn-cn3.apple-mapkit.com
+  - cdn-cn4.apple-mapkit.com
+  - download.developer.apple.com
+  - iosapps.itunes.apple.com
+  - ipcdn.apple.com
+  - is1-ssl.mzstatic.com
+  - is1.mzstatic.com
+  - is2-ssl.mzstatic.com
+  - is2.mzstatic.com
+  - is3-ssl.mzstatic.com
+  - is3.mzstatic.com
+  - is4-ssl.mzstatic.com
+  - is4.mzstatic.com
+  - is5-ssl.mzstatic.com
+  - is5.mzstatic.com
+  - mesu.apple.com
+  - oscdn.apple.com
+  - osxapps.itunes.apple.com
+  - s.mzstatic.com
+  - s1.mzstatic.com
+  - s2.mzstatic.com
+  - s3.mzstatic.com
+  - s4.mzstatic.com
+  - s5.mzstatic.com
+  - swcdn.apple.com
+  - swscan.apple.com
+  - updates.cdn-apple.com

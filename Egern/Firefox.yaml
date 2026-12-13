@@ -1,0 +1,16 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 8
+
+domain_set:
+  - mozilla-ohttp.fastly-edge.com
+  - mozilla.map.fastly.net
+
+domain_suffix_set:
+  - extendfirefox.com
+  - firefox-portal-detection.com
+  - firefox.com
+  - firefox.hu
+  - firefoxtweetmachine.com
+  - firefoxusercontent.com

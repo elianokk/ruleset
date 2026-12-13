@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 5
+
+host-suffix,buypass-ssl.com,proxy
+host-suffix,buypass.com,proxy
+host-suffix,buypass.no,proxy
+host-suffix,buypass.se,proxy
+host-suffix,minid.no,proxy

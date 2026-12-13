@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "bj1.api.bing.com",
+        "cn.bing.com",
+        "cn.bing.net",
+        "cn.mm.bing.net",
+        "ditu.live.com"
+      ],
+      "domain_suffix": [
+        "bing.com.cn"
+      ]
+    }
+  ]
+}

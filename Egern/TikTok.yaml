@@ -1,15 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 39
+# Updated: 2026/12/13
+# Rule Count: 35
 
 domain_set:
   - p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
   - p16-tiktokcdn-com.akamaized.net
-  - roovza-launches.appsflyersdk.com
-  - roovza.inapps.appsflyersdk.com
-  - roovza.launches.appsflyersdk.com
-  - roovza.skadsdk.appsflyersdk.com
 
 domain_suffix_set:
   - bytedapm.com

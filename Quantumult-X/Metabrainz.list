@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 8
+
+host-suffix,acousticbrainz.org,proxy
+host-suffix,bookbrainz.org,proxy
+host-suffix,coverartarchive.org,proxy
+host-suffix,critiquebrainz.org,proxy
+host-suffix,listenbrainz.org,proxy
+host-suffix,messybrainz.org,proxy
+host-suffix,metabrainz.org,proxy
+host-suffix,musicbrainz.org,proxy

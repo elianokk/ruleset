@@ -16,7 +16,10 @@ MAIN = [('AI Intl', 'AI Intl', '国际 AI 平台与开发者服务'),
 DIRECT = [('China', '本土与外国企业大陆业务的直连合集'),
           ('China-Native', '中国大陆本土业务，包含 [fastoo](https://www.nodeseek.com/space/6028) 清单'),
           ('Foreign Direct', '外国企业在中国大陆运营的业务')]
-BLOCKS = ('pcdn', 'Ads', 'Telemetry')
+from block_sources import NAMES as BLOCKS
+from network_sources import ROUTES
+ROUTE_DESCRIPTIONS = {'PrivateTracker': '私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接',
+                      'STUN': '帮助语音、视频和联机应用检查连接，按域名匹配'}
 BUSINESS_CATALOG = json.loads((STATE / 'registry' / 'business-catalog.json').read_text('utf-8'))
 FUNCTIONAL_MAIN = [(item['name'], item['name'], item['description'])
                    for item in BUSINESS_CATALOG['functional_categories']]
@@ -26,11 +29,11 @@ for brand in BUSINESS_CATALOG['brands']:
     products = sorted(set(brand['members']) | {p['name'] for p in BUSINESS_CATALOG['products']
                                                if p['brand'] == brand['name']})
     BRAND_DESCRIPTIONS[brand['name']] = '、'.join(products) if products else '品牌服务'
-ROUTING_ORDER = ('建议顺序为产品细则 → 品牌 → 用途分类。比如先放 Twitch，再放 Amazon。'
-                 'Apple CN、APNs 等专用规则放在对应品牌前。使用 Gitlab 时，将它放在 China 前，'
-                 '单独匹配 GitLab 静态资源，其余阿里云子域保留原直连范围。')
+ROUTING_ORDER = ('先放 Business Allow，保留原业务线路。再放拦截、DNS CN、APNs、外国品牌中国区细则或 Foreign Direct，'
+                 '然后匹配产品、品牌和用途分类，最后放 China。例如 Windows Update CN → Microsoft，Twitch → Amazon。'
+                 'Gitlab 放在 China 前，可单独分流阿里云上的 GitLab 静态资源。')
 AGGREGATES = ({n for n, _, _ in MAIN} | {n for n, _, _ in FUNCTIONAL_MAIN}
-              | set(BRAND_NAMES) | {n for n, _ in DIRECT} | set(BLOCKS))
+              | set(BRAND_NAMES) | {n for n, _ in DIRECT} | set(BLOCKS) | set(ROUTES) | {'Business Allow'})
 LABELS = {'Quantumult-X': 'Quantumult X'}
 CLIENT_ICONS = {
     'Mihomo': 'Mihomo.png', 'Stash': 'Stash.png', 'Surge': 'Surge 5.png',
@@ -286,9 +289,11 @@ def source_table():
 | [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | GeoSite 分类与平台细则交叉验证、新类别和平台候选发现 | 与 V2Fly 存在聚合血缘；差异先进入候选，不重复作为独立归属证据 |
 | [fastoo](https://www.nodeseek.com/space/6028) | 交叉验证补全 | 纯域名，无品牌或属性标签 |
 | [SukkaW/Surge](https://github.com/SukkaW/Surge) | 提交与变更文件的发现、冲突信号 | 读取提交与变更文件记录 |
-| [DMaiGit/agh-rules-cn](https://github.com/DMaiGit/agh-rules-cn) | Ads / Telemetry 变化发现与业务放行审计 | `rules.txt`、`watchlist.txt` 用于变化发现；`user_rules.yaml` 生成普通业务规则，并优先排除 Ads / Telemetry 冲突；`business_allow.yaml` 保留作审计，不继承其策略名 |
+| [Peter Lowe](https://pgl.yoyo.org/adservers/) | Ads 与隐私追踪补充 | 完整 hosts 清单按主机匹配，`onlytrackers=1` 子集补入 Trackers 和 Privacy。去重、放行与暂缓新增的记录见 `.ruleset/blocking-tags.json` |
+| [PT-depiler](https://github.com/pt-plugins/PT-depiler) | PrivateTracker | 仅使用有效标记的私有站点及 Tracker 地址，排除公开站点和旧址 |
+| [DMaiGit/agh-rules-cn](https://github.com/DMaiGit/agh-rules-cn) | Ads / Telemetry 变化发现与业务放行审计 | `rules.txt` 按用途筛选，`watchlist.txt` 仅观察。`user_rules.yaml` 优先于所有拦截集合；`business_allow.yaml` 保留作审计，不继承其策略名 |
 | [zfdang/clash-ruleset-ai-providers](https://github.com/zfdang/clash-ruleset-ai-providers) | AI 平台域名差异与 IP 候选发现 | OpenAI、Anthropic、Antigravity；明确的厂商专属域名可增量纳入，IP 单独留在候选审计 |
-| [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 国内 DNS 加速覆盖差集提示 | `accelerated-domains.china.conf` |
+| [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 独立 DNS 策略 | 通用、Apple、Google 加速及异常应答过滤 |
 | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) | Country.mmdb、GeoIP.dat、China CIDR | 同一锁定提交；Country-without-asn、增强 GeoIP.dat、text/cn.txt |
 | [DB-IP Lite ASN](https://db-ip.com/db/download/ip-to-asn-lite) | ASN.mmdb | 官方月度 ASN Lite 文件，保留原文件与校验摘要 |
 | [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo) / [SagerNet/sing-box](https://github.com/SagerNet/sing-box) | 二进制格式编译器 | MRS / SRS，参与格式转换 |'''
@@ -320,7 +325,7 @@ def homepage(build):
 </tr>
 <tr>
 <td align="center"><strong>🫀 直连生命周期</strong><br><sub>连续 10 个自然日失败后，在第 3、6、9 天继续观察；仍失败才进入确定失效记录，恢复则重置。</sub></td>
-<td align="center"><strong>🧹 规则分层与去重</strong><br><sub>PCDN、广告与遥测按明确规则去重；业务必需放行项保留为普通规则，不进入广告与遥测拦截。</sub></td>
+<td align="center"><strong>🧹 规则分层与去重</strong><br><sub>所有拦截集合优先保护业务放行域名和子域，细则与合集均可独立订阅。</sub></td>
 </tr>
 <tr>
 <td align="center"><strong>🧱 IP 归属</strong><br><sub>仅纳入有明确来源、可追溯的平台 IPv4/IPv6 地址，并汇入对应细则与八类汇总。</sub></td>
@@ -361,6 +366,13 @@ def homepage(build):
         '## 🧭 按业务用途',
         table(build, [name for name, _, _ in FUNCTIONAL_MAIN],
               descriptions={name: description for name, _, description in FUNCTIONAL_MAIN}),
+        '## 可选网络分流',
+        '两组均独立订阅，不随 Privacy 拦截。Quantumult X 文件内为直连，示例默认关闭。',
+        table(build, ROUTES, descriptions=ROUTE_DESCRIPTIONS),
+        '## 🛡️ 放行与拦截',
+        'Business Allow 放在所有拦截集合之前。Privacy 包含 Trackers、Analytics、Telemetry 和 WinSpy。',
+        table(build, ['Business Allow', *BLOCKS]),
+        '[国内 DNS 加速与异常应答过滤](DNS/README.md) 与直连、代理规则分开使用。',
         '## 🌍 Geo 数据',
         geo_table,
         '[IP 数据来源、规则边界与构建方法](docs/IP-SOURCES.md)',
@@ -409,11 +421,7 @@ def write_text_rule_headers(build):
     for row in build['rules']:
         name = row['name']
         for client, artifacts in row.get('client_artifacts', {}).items():
-            filenames = list(artifacts)
-            if (client in {'Mihomo', 'Stash'} and name in BLOCKS
-                    and build.get('blocking', {}).get(name, {}).get('client_coverage', {}).get(client, {}).get('additional_rules')):
-                filenames.append(f'{name}.yaml')
-            for filename in filenames:
+            for filename in artifacts:
                 # Keep compiled MRS/SRS binaries and strict JSON valid; only text formats can carry comments.
                 if Path(filename).suffix not in {'.list', '.lsr', '.yaml'}:
                     continue
@@ -455,7 +463,12 @@ def client_readme(build, client):
                     descriptions={name: description for name, _, description in FUNCTIONAL_MAIN},
                     client=client, client_page=True),
               '## 🏠 直连集合', table(build, [n for n, _ in DIRECT], client=client, client_page=True),
-              '## 🛡️ 拦截集合', table(build, BLOCKS, client=client, client_page=True),
+              '## 可选网络分流',
+              '按需指定线路。两组都不属于隐私拦截。' + ('文件内为直连，示例默认关闭。' if client == 'Quantumult-X' else ''),
+              table(build, ROUTES, descriptions=ROUTE_DESCRIPTIONS, client=client, client_page=True),
+              '## 🛡️ 拦截集合', '先加载 Business Allow，保留业务线路。Privacy 包含 Trackers、Analytics、Telemetry 和 WinSpy，可选合集或细则。',
+              table(build, ['Business Allow', *BLOCKS], client=client, client_page=True),
+              '[DNS 加速清单与异常应答过滤](../DNS/README.md) 仅用于解析设置。',
               '## 📋 平台细则',
               '| 细则 | 规则条数 | 订阅 | 更新时间 |', '| :---: | :---: | :---: | :---: |']
     for row in fine_rows(build):
@@ -470,7 +483,7 @@ def catalog(build):
              '[返回首页](README.md) · [↓ 底部](#bottom)',
              '| ' + ' | '.join(headings) + ' |', '| ' + ' | '.join(['---'] * len(headings)) + ' |']
     priority = {n: i for i, n in enumerate(
-        list(BLOCKS) + [n for n, _ in DIRECT] + [n for n, _, _ in MAIN]
+        ['Business Allow', *BLOCKS, *ROUTES] + [n for n, _ in DIRECT] + [n for n, _, _ in MAIN]
         + [n for n, _, _ in FUNCTIONAL_MAIN] + BRAND_NAMES)}
     for row in sorted(build['rules'], key=lambda r: (priority.get(r['name'], 99), r['name'].casefold())):
         cells = [row['name'], f'{row["total"]:,}']
@@ -496,18 +509,18 @@ def source_docs(build):
              f'当前固定提交 [`{commit[:12]}`](https://github.com/v2fly/domain-list-community/tree/{commit}/data) 解析出 {len(source.direct):,} 个文件或关联标签、{len(categories)} 个 category-* 分类，以及 {len(source.rules):,} 条原始记录。已接入的上游分类会展开为平台细则与汇总；每个文件的生成、合并、汇总或范围外状态见[上游去向清单](../.ruleset/source-dispositions.json)。',
              '| 标记 | 含义与本仓库用法 | 原始记录数 |', '| --- | --- | ---: |',
              f'| `@ads` | 广告属性，生成 Ads | {attrs["ads"]} |',
-             f'| `@telemetry` | 遥测属性，生成 Telemetry；与 Ads 重复时保留在 Ads | {attrs["telemetry"]} |',
+             f'| `@telemetry` | 遥测属性，独立生成 Telemetry，同时纳入 Privacy | {attrs["telemetry"]} |',
              f'| `@cn` | 条目的大陆区域属性，配合业务边界分类 | {attrs["cn"]} |',
              f'| `@!cn` | 名为 !cn 的海外区域属性 | {attrs["!cn"]} |',
              '| `@-!cn` | include 过滤时排除带 !cn 属性的记录 | — |',
-             '`category-*` 是可展开的分类清单；服务文件是平台规则；`@...` 是条目属性，三者用途不同。目标分类中的已命名服务会生成细则，分类文件直接列出的未命名域名仍进入汇总；无法映射的条目保留明确状态，不静默丢弃。Ads 只取实际带 @ads 的记录，不把整个广告行业总类当成广告拦截表。',
+             '`category-*` 是可展开的分类清单；服务文件是平台规则；`@...` 是条目属性，三者用途不同。目标分类中的已命名服务会生成细则，分类文件直接列出的未命名域名仍进入汇总；无法映射的条目保留明确状态，不静默丢弃。Ads 采用 @ads、筛选后的 category-ads 和增补规则。category-ads-all 内的公司主站不按行业整表拦截。',
              '## 国内补充与业务边界',
              f'[fastoo](https://www.nodeseek.com/space/6028) 维护的[域名清单]({SOURCE_URL}) 用于交叉验证补全 China-Native，当前成功快照含 {build["source_valid_domain_count"]:,} 个唯一域名。清单仅含域名；构建时与已有规则和国际业务例外对照，冲突条目暂缓并入，其余补齐 China-Native。平台细则沿用服务分类，冲突见[清单](../region-conflicts.json)。',
              '例如 `z.ai` 的国际业务与 `zchat.z.ai` 的大陆业务分别处理。域名注册主体、备案、IP 所在地和实际业务区域分别记录，不能用其中一项替代全部判断。',
              '## 变化发现与证据',
-             '[SukkaW/Surge](https://github.com/SukkaW/Surge) 同步时读取提交与变更文件记录；[dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) 用于加速覆盖差集。两者产生发现和复核信号，不自动覆盖既有业务边界。',
+             '[SukkaW/Surge](https://github.com/SukkaW/Surge) 同步时读取提交与变更文件记录；[dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) 独立生成解析策略，保留覆盖差集。',
              '上游提交、哈希和血缘保存在 [.ruleset/source-lock.json](../.ruleset/source-lock.json)。每个 V2Fly 文件的生成、汇总、合并、排除或范围外状态见[上游去向清单](../.ruleset/source-dispositions.json)。MetaCubeX 独有文件与域名差异保存在候选清单，供后续分类复核，不直接覆盖正式规则。官方声明、技术关联与受控实测按证据强度复核；社区分类本身不等于逐域名官方确权。',
-             '[MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 GeoSite `.list` 会展开 include 后与 V2Fly 的细则和分类逐文件、逐条目对比；仅记录差异与遗漏候选，不自动采纳，也不重复计为独立归属证据。agh-rules-cn 的 `rules.txt` 只进入 Ads / Telemetry 差异报告，`user_rules.yaml` 的必需放行域名生成普通规则并从 Ads / Telemetry 排除；宽后缀冲突也会移除并记录。`business_allow.yaml` 仅作审计；AI provider 仓库的官方出口 IP 保存在 `ai-ip-candidates.json`，不混入域名 canonical。',
+             '[MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 GeoSite `.list` 会展开 include 后与 V2Fly 的细则和分类逐文件、逐条目对比；仅记录差异与遗漏候选，不自动采纳，也不重复计为独立归属证据。agh-rules-cn 的 `rules.txt` 按主机用途筛选，`user_rules.yaml` 的必需放行域名生成普通规则并从所有拦截集合排除。宽后缀冲突也会移除并记录。`business_allow.yaml` 仅作审计；AI provider 仓库的官方出口 IP 保存在 `ai-ip-candidates.json`，不混入域名 canonical。',
              '[授权与署名](../NOTICE.md) · [PCDN 组件授权](../licenses/pcdn/NOTICE.md)']
     save('docs/SOURCES.md', '\n\n'.join(_paragraph_blocks(lines)))
     index = {'repository': 'v2fly/domain-list-community', 'commit': commit, 'attribute_records': dict(attrs), 'tags': []}
@@ -531,7 +544,7 @@ def compatibility(build):
              '平台细则与分流总类使用精确域名、域名后缀。PCDN、Ads、Telemetry 还可能包含关键词、通配符或正则；按客户端能力转换。',
              '| 客户端 | 规则格式 | 拦截集合主订阅 |', '| --- | --- | --- |']
     for c, ext in CLIENTS.items():
-        primary = 'PCDN / Ads 用完整 YAML；Telemetry 用 MRS' if c in {'Mihomo', 'Stash'} else ('SRS / JSON' if c == 'sing-box' else ext)
+        primary = '提供 YAML 时使用完整 YAML，其余使用 MRS' if c in {'Mihomo', 'Stash'} else ('SRS / JSON' if c == 'sing-box' else ext)
         lines.append(f'| {label(c)} | {ext}' + (' / .json' if c == 'sing-box' else '') + f' | {primary} |')
     lines += ['Mihomo / Stash 的完整 YAML 使用 classical 类型。通配符在支持正则的目标中转成锚定正则。Surge、Loon、Quantumult X 仅接收可等价转换的通配符；无法等价表达的正则保存在报告里。Shadowrocket 当前按可确认的通用语法输出。',
               '## 当前构建覆盖', '| 集合 | 客户端 | 域名条数 | 主订阅总条数 | 未表达原式 |', '| --- | --- | ---: | ---: | ---: |']
@@ -546,12 +559,49 @@ def compatibility(build):
             if info['unrepresented']:
                 lines += [f'<details>\n<summary>{name} · {label(client)}：{len(info["unrepresented"])} 条</summary>\n\n```text\n' + '\n'.join(info['unrepresented']) + '\n```\n\n</details>']
     lines += ['## 去重与规则顺序',
-              '相同明确域名及被明确拦截后缀覆盖的子域，依次保留在 PCDN、Ads、Telemetry；分流文件移除这些明确条目。宽泛父域保留正常平台业务，因此拦截订阅要先于总类、平台和直连订阅。总类与细则之间的包含关系保留，便于单独订阅。',
+              '拦截集合各自去重，分流文件移除明确的拦截条目。Business Allow 必须先匹配，保留原有业务线路。宽泛父域保留正常平台业务，因此拦截订阅要先于总类、平台和直连订阅。总类与细则之间的包含关系保留，便于单独订阅。',
               '品牌集合包含品牌根标签和登记的产品细则。同一客户端配置中，独立产品规则应排在品牌规则前；索引行顺序不会改变客户端的匹配优先级。规则按主机匹配，共用主机或同一主机下的网页路径无法精确分开。Apple CN 与 APNs 继续单独维护，使用品牌集合时应先放置相应地区或直连细则。',
-              '关键词和正则可以覆盖很大范围。指定输入中的 `pcdn`、`mcdn`、`hcdn` 关键词会命中 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 等普通域名。构建保留输入范围，跨文件清理只使用明确域名与后缀。',
-              'PCDN 包含 `*.mountaintoys.cn`、`*.szbdyd.com`、`mcdn.bilivideo.net` 和 `(cn-.*\\.bilivideo\\.(com|cn))`。正则的外层 `/.../` 是输入分隔符，输出保存其内部表达式。',
+              '关键词和正则可以覆盖很大范围。指定输入中的 `pcdn`、`mcdn`、`hcdn` 关键词会命中 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 等普通域名。构建排除不能安全避开放行子域的关键词和模式，原式及原因见各组报告。',
+              'DNS CN 用于国内解析端点，DNS Intl 和 DoT 用于国际解析端点。HTTPDNS 是应用内置解析拦截。独立 DNS 配置见 [DNS](../DNS/README.md)。',
               '[PCDN 报告](../.ruleset/pcdn-report.json) · [Ads 报告](../.ruleset/ads-report.json) · [Telemetry 报告](../.ruleset/telemetry-report.json)']
     save('docs/COMPATIBILITY.md', '\n\n'.join(_paragraph_blocks(lines)))
+
+
+def dns_guide(build):
+    rows = ['| 解析清单 | 条数 | 文件 |', '| --- | --- | --- |']
+    for name, item in build['dns_policy'].items():
+        links = ' · '.join(f'[{Path(f).suffix[1:].upper()}]({quote(f)})' for f in item['files'])
+        count = item.get('suffixes', item.get('answers'))
+        rows.append(f'| {name} | {count:,} | {links} |')
+    save('DNS/README.md', """# DNS 与品牌中国区分流
+
+[返回首页](../README.md) · [完整规则索引](../CATALOG.md) · [来源与授权](../NOTICE.md)
+
+DNS 把域名查成 IP 地址。选择哪台服务器来查、怎样连接这台服务器、查到地址后怎样访问网站，分别由三处配置决定。
+
+| 想控制什么 | 使用的规则 | 实际作用 |
+| --- | --- | --- |
+| 网站交给谁解析 | DNS Accelerate CN、Apple DNS CN、Google DNS CN | 在客户端的 DNS 设置中，将匹配的域名交给指定解析器。仅导入文件不会自动选服务器。 |
+| 怎样连接解析器 | DNS CN、DNS Intl、DoH、DoT | 识别已知解析服务的域名或 IP，按客户端设置分配线路。DoH、DoT 分别通过 HTTPS、TLS 传输查询，导入端点清单不会自动开启加密。 |
+| 网站走哪条线路 | Apple CN、Google CN、Microsoft CN 等 | 在普通分流中放在对应品牌之前，优先选择中国区业务线路。 |
+
+例如下载 `dl.google.com` 上的文件，`Google DNS CN` 可以让国内解析器查询地址。`Google CN` 放在 `Google` 前面并选直连时，下载走直连。给 `Google CN` 换一个节点，下载线路也随之改变。其余 Google 服务继续按各自匹配的规则走。
+
+## 下载与使用
+
+""" + '\n'.join(rows) + """
+
+- 通用清单适合按域名指定国内解析。Apple 和 Google 两份可以单独启用，部分网络下可能更慢或无法访问，可单独撤掉对应的解析策略。
+- TXT 使用 `+.` 域名后缀。MRS 为域名集合，JSON 和 SRS 为 sing-box 规则集。请在解析设置中引用，并选择 DNS 服务器。将整份清单指向 DIRECT 会改变业务线路。
+- `DNS Hijacking.conf` 仅供 dnsmasq 处理已知异常应答。不要把里面的地址当作全局拒绝 IP。`Hijacking` 是另外的域名拦截订阅。
+- `HTTPDNS` 是应用自带解析服务的拦截订阅。它可能影响依赖该服务的应用，且无法保证应用改用系统 DNS。业务必需的解析域名优先放行。
+
+## Mihomo 设置对应关系
+
+`nameserver-policy` 决定哪些域名由哪个服务器解析。`proxy-server-nameserver` 专门解析代理节点的域名。`direct-nameserver` 用于直连出口。如果已配置它，需检查 `direct-nameserver-follow-policy` 是否开启，默认不跟随域名策略。`respect-rules` 决定 DNS 连接是否遵循分流规则，启用时需配置 `proxy-server-nameserver`。
+
+[Mihomo DNS 配置](https://wiki.metacubex.one/config/dns/) · [dnsmasq-china-list 适用范围](https://github.com/felixonmars/dnsmasq-china-list)
+""")
 
 
 def supporting_docs(build):
@@ -561,13 +611,13 @@ def supporting_docs(build):
 
 [返回首页](../README.md)
 
-每天北京时间 03:30（UTC+8）运行。构建输入变化触发完整流程，单独上传 icons 图片时只更新图标索引。
+每天北京时间 03:30（UTC+8）定时运行一次。构建输入变化触发完整流程，单独上传 icons 图片时只更新图标索引。
 
 ## 一次构建会做什么
 
-同步上游固定提交与 [fastoo](https://www.nodeseek.com/space/6028) 清单快照，解析分类、属性和 include，按业务边界整理规则。之后提取 Ads、Telemetry，与 PCDN 按顺序去重，再输出八种客户端格式、GeoSite、订阅示例和 README。
+同步上游固定提交与 [fastoo](https://www.nodeseek.com/space/6028) 清单快照，解析分类、属性和 include，按业务边界整理规则。每次都重新计算全部拦截集合，先保护 user_rules.yaml 及公共解析端点，再输出八种客户端格式、GeoSite、订阅示例和 README。
 
-常规定时流程包含构建检查；手动运行可关闭检查。关闭时只执行生成与编译，测试套件、二进制往返检查和发布产物验证会跳过。
+手动运行只可跳过单元测试和新编译文件的可选往返检查。放行、订阅内容、DNS、二进制摘要和 GeoSite 发布核验始终执行。
 
 ## 持久保存的文件
 
@@ -582,7 +632,8 @@ def supporting_docs(build):
 | `.ruleset/temporary.jsonl` | 临时生命周期状态、失败日及下次观察时间 |
 | `.ruleset/dead.jsonl` | 确定失效记录 |
 | `.ruleset/build-manifest.json` | 本次生成的全部规则、分类、动作和条数 |
-| `.ruleset/blocking-tags.json` | Ads / Telemetry 属性的原始文件与行号 |
+| `.ruleset/blocking-tags.json` | Ads / Telemetry 属性的原始文件与行号及 Peter Lowe 去重、放行和暂缓记录 |
+| `.ruleset/cache/network-lock.json` | Peter Lowe 两份清单的地址、PT-depiler 提交与快照摘要 |
 | `.ruleset/*-report.json` | 拦截集合去重及各格式覆盖情况 |
 
 未变化且哈希一致的编译输入复用已有 MRS / SRS。来源拉取失败时保留最近成功快照；来源移除的国内域名进入保留与生命周期流程。缓存随 main 分支提交，后续运行可继续使用。
@@ -625,14 +676,22 @@ V2Fly 全文件和 category-* 的变化进入候选报告；SukkaW 变更信号�
 图标 URL 可供客户端使用；JSON 索引是本仓库统一清单，具体导入入口按客户端要求选择。
 ''')
     example = ['# Quantumult X 远程规则订阅示例', '# proxy 对应本机已有代理策略；直连使用 direct，拦截使用 reject。', '', '[filter_remote]']
+    example.append(f'{raw}/Quantumult-X/Business%20Allow.list, tag=Business Allow, update-interval=86400')
+    from block_sources import PRIVACY
     for name in BLOCKS:
-        example.append(f'{raw}/Quantumult-X/{name}.list, tag={name}, force-policy=reject, update-interval=86400')
+        prefix = '# ' if name in PRIVACY else ''
+        example.append(f'{prefix}{raw}/Quantumult-X/{name}.list, tag={name}, force-policy=reject, update-interval=86400')
+    example.append('# 如需逐项选择隐私细则，先移除 Privacy，再启用上面相应的注释行。')
+    example.append('# 以下两项可选。启用后，匹配的站点或 STUN 服务器将看到直连出口地址。')
+    for name in ROUTES:
+        example.append(f'# {raw}/Quantumult-X/{name}.list, tag={name}, force-policy=direct, update-interval=86400')
+    for name in ('DNS CN', 'APNs', 'Foreign Direct'):
+        example.append(f'{raw}/Quantumult-X/{quote(name, safe="")}.list, tag={name}, force-policy=direct, update-interval=86400')
     for name, _, _ in MAIN:
         example.append(f'{raw}/Quantumult-X/{quote(name, safe="")}.list, tag={name}, force-policy=proxy, update-interval=86400')
     example.append(f'{raw}/Quantumult-X/China.list, tag=China, force-policy=direct, update-interval=86400')
-    example += ['', '# 拆分直连时用下列两条替换 China，去掉行首 #：']
-    for name in ('China-Native', 'Foreign Direct'):
-        example.append(f'# {raw}/Quantumult-X/{quote(name, safe="")}.list, tag={name}, force-policy=direct, update-interval=86400')
+    example += ['', '# 已在前面启用 Foreign Direct，拆分时只需用 China-Native 替换 China。']
+    example.append(f'# {raw}/Quantumult-X/China-Native.list, tag=China-Native, force-policy=direct, update-interval=86400')
     save('Quantumult-X/订阅示例.conf', '\n'.join(example))
 
 
@@ -670,6 +729,7 @@ def generate(build):
     source_docs(build)
     compatibility(build)
     supporting_docs(build)
+    dns_guide(build)
     geo_readme()
     notice = ROOT / 'NOTICE.md'
     if notice.exists():

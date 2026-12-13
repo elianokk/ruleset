@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "drive.google.com",
+        "drive.usercontent.google.com"
+      ]
+    }
+  ]
+}

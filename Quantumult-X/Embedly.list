@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+host-suffix,embed.ly,proxy
+host-suffix,embedly.com,proxy
+host-suffix,playerjs.io,proxy

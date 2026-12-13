@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+domain_set:
+  - d29vzk4ow07wi7.cloudfront.net
+
+domain_suffix_set:
+  - bintray.com
+  - jfrog.com
+  - jfrog.org

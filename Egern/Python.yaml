@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 6
+
+domain_suffix_set:
+  - pycon.org
+  - pypa.io
+  - pypi.io
+  - pypi.org
+  - python.org
+  - pythonhosted.org

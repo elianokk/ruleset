@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 1130
+# Updated: 2026/12/13
+# Rule Count: 1126
 
 DOMAIN,abematv.akamaized.net
 DOMAIN,agb9r0ad.qllfkl.com
@@ -108,10 +108,6 @@ DOMAIN,p16-tiktokcdn-com.akamaized.net
 DOMAIN,pandora.com
 DOMAIN,pvr-hamivideo.cdn.hinet.net
 DOMAIN,q676790b.pmhcjk.com
-DOMAIN,roovza-launches.appsflyersdk.com
-DOMAIN,roovza.inapps.appsflyersdk.com
-DOMAIN,roovza.launches.appsflyersdk.com
-DOMAIN,roovza.skadsdk.appsflyersdk.com
 DOMAIN,scc-hamivideo.cdn.hinet.net
 DOMAIN,scc.ott.hinet.net
 DOMAIN,spotify.map.fastly.net

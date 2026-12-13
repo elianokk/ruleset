@@ -1,0 +1,6 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 1
+
+host-suffix,zoom.com.cn,direct

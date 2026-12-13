@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 828
+# Rule Count: 827
 
 host,2checkout.com,proxy
 host,adyen.com,proxy
@@ -660,7 +660,6 @@ host-suffix,www-paypal.us,proxy
 host-suffix,wwwpaypass.com,proxy
 host-suffix,wwwxoom.com,proxy
 host-suffix,xe.com,proxy
-host-suffix,xhpjc6-cdn-settings.appsflyersdk.com,proxy
 host-suffix,xoom-experience.com,proxy
 host-suffix,xoom.com,proxy
 host-suffix,xoom.io,proxy

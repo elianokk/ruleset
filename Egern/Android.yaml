@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+domain_set:
+  - android.googlesource.com
+
+domain_suffix_set:
+  - android
+  - android.com
+  - androidify.com

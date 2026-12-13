@@ -1,0 +1,86 @@
+{
+  "input_rules": 1358,
+  "input_types": {
+    "DOMAIN": 1347,
+    "DOMAIN-SUFFIX": 11,
+    "DOMAIN-KEYWORD": 0,
+    "DOMAIN-WILDCARD": 0,
+    "DOMAIN-REGEX": 0
+  },
+  "removed_from_other_rulesets": 0,
+  "affected_rulesets": 0,
+  "removed_by_ruleset": {},
+  "domain_rules": 1358,
+  "empty_rulesets": [],
+  "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
+  "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
+  "broad_match_examples": [],
+  "business_exemptions": [
+    {
+      "kind": "DOMAIN",
+      "value": "analytics.tiktok.com",
+      "protected_domains": [
+        "analytics.tiktok.com"
+      ],
+      "reason": "business exception wins; broad matches cannot encode a hole"
+    }
+  ],
+  "peter_lowe": {
+    "received": 1313,
+    "held": [
+      "c.apple.com",
+      "cs.co",
+      "marketo.com",
+      "t.co",
+      "target.microsoft.com"
+    ],
+    "already_covered": 5,
+    "protected": [
+      "analytics.tiktok.com"
+    ],
+    "covered": 1307,
+    "net_new": 1302
+  },
+  "client_coverage": {
+    "Mihomo": {
+      "unrepresented": [],
+      "primary": "Trackers.mrs",
+      "domain_only": "Trackers.mrs",
+      "mrs_domain_rules": 1358,
+      "additional_rules": 0,
+      "total": 1358
+    },
+    "Stash": {
+      "unrepresented": [],
+      "primary": "Trackers.mrs",
+      "domain_only": "Trackers.mrs",
+      "mrs_domain_rules": 1358,
+      "additional_rules": 0,
+      "total": 1358
+    },
+    "Surge": {
+      "unrepresented": [],
+      "total": 1358
+    },
+    "Loon": {
+      "unrepresented": [],
+      "total": 1358
+    },
+    "Quantumult-X": {
+      "unrepresented": [],
+      "total": 1358
+    },
+    "Egern": {
+      "unrepresented": [],
+      "total": 1358
+    },
+    "Shadowrocket": {
+      "unrepresented": [],
+      "total": 1358
+    },
+    "sing-box": {
+      "unrepresented": [],
+      "total": 1358
+    }
+  }
+}

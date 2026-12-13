@@ -1,9 +1,9 @@
 {
   "notifications": "paused",
-  "decisions": 10,
+  "decisions": 13,
   "counts": {
     "domain": {
-      "approve": 7,
+      "approve": 10,
       "defer": 3,
       "reject": 0
     },
@@ -228,6 +228,97 @@
         }
       ],
       "publication_status": "published"
+    },
+    {
+      "id": "dns-doh-pure.onedns.net",
+      "kind": "domain",
+      "match": "exact",
+      "value": "doh-pure.onedns.net",
+      "action": "approve",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L208"
+      ],
+      "reason": "公共 DoH 端点，按已收录的国内域名或 .cn 主机精确匹配，保留解析服务。",
+      "target_outputs": [
+        {
+          "name": "DNS CN",
+          "present": true
+        },
+        {
+          "name": "China-Native",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "id": "dns-doh.onedns.net",
+      "kind": "domain",
+      "match": "exact",
+      "value": "doh.onedns.net",
+      "action": "approve",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L210"
+      ],
+      "reason": "公共 DoH 端点，按已收录的国内域名或 .cn 主机精确匹配，保留解析服务。",
+      "target_outputs": [
+        {
+          "name": "DNS CN",
+          "present": true
+        },
+        {
+          "name": "China-Native",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "id": "dns-doh.18bit.cn",
+      "kind": "domain",
+      "match": "exact",
+      "value": "doh.18bit.cn",
+      "action": "approve",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L304",
+        "https://www.18bit.cn/help-docs/help-docs-chrome.html"
+      ],
+      "reason": "公共 DoH 端点，按已收录的国内域名或 .cn 主机精确匹配，保留解析服务。",
+      "target_outputs": [
+        {
+          "name": "DNS CN",
+          "present": true
+        },
+        {
+          "name": "China-Native",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
     }
   ],
   "deferred": [
@@ -279,18 +370,44 @@
     }
   ],
   "rejected": [],
-  "event": "schedule",
-  "run_id": "49084891811",
-  "run_attempt": "1",
+  "event": "local",
+  "run_id": null,
+  "run_attempt": null,
   "category_ip_counts": {
     "AI Intl": 3,
+    "Academic": 0,
+    "Android Downloads": 0,
+    "Antivirus": 0,
     "Banks": 0,
+    "Browsers": 0,
+    "CDN": 0,
+    "Certificates": 0,
+    "Cloud Storage": 0,
+    "Communication": 14,
+    "Containers": 0,
     "Crypto": 0,
+    "DDNS": 0,
+    "Developer": 0,
+    "DoH": 0,
+    "E-commerce": 0,
+    "Emby": 0,
+    "Finance": 162,
+    "Forums": 0,
+    "Game Downloads": 0,
     "Games Intl": 0,
+    "IP Check": 0,
     "Media Intl": 0,
+    "NTP": 0,
     "News Intl": 0,
+    "Organizations": 0,
+    "Password Managers": 0,
     "Payments Intl": 162,
-    "Social Intl": 14
+    "Remote Control": 0,
+    "Social Intl": 14,
+    "Speedtest": 0,
+    "Tech Media": 0,
+    "VoIP": 0,
+    "Web Archive": 0
   },
   "unpublished_approvals": []
 }

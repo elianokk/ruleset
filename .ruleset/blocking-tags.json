@@ -1,4 +1,62 @@
 {
+  "agh": {
+    "review": [
+      "activity.windows.com",
+      "adjust.com",
+      "ads.facebook.com",
+      "api.branch.io",
+      "api.taboola.com",
+      "app.adjust.com",
+      "applicationinsights.io",
+      "appsflyer.com",
+      "assets.activity.windows.com",
+      "cdn.segment.com",
+      "cdn.taboola.com",
+      "cl2.apple.com",
+      "customer.io",
+      "edge-f.facebook.com",
+      "edge.activity.windows.com",
+      "firebase-settings.crashlytics.com",
+      "heapanalytics.com",
+      "hubspot.com",
+      "klaviyo.com",
+      "load.api.viradatiktokshop.com",
+      "loganalytics.io",
+      "mailchimp.com",
+      "marketo.com",
+      "matomo.cloud",
+      "mcs-tiktok.byteoversea.net",
+      "pangle-b.io",
+      "pangle.io",
+      "pangle.io.edgekey.net",
+      "pardot.com",
+      "ppe.activity.windows.com",
+      "sendgrid.net",
+      "sentry.io",
+      "settings.data.microsoft.com",
+      "smoot.apple.com",
+      "star-mini-nohsts.c10r.facebook.com",
+      "star-mini.c10r.facebook.com",
+      "star-mini.fallback.c10r.facebook.com",
+      "star-nohsts.c10r.facebook.com",
+      "star.c10r.facebook.com",
+      "star.fallback.c10r.facebook.com",
+      "star.fallback.c10r.instagram.com",
+      "tiktok.tray.com.br",
+      "tiktokpangle.us",
+      "tnc3-aliec2.bytedance.com",
+      "tnc3-alisc1.bytedance.com",
+      "tnc3-bjlgy.bytedance.com"
+    ],
+    "records": 113,
+    "selected": 67
+  },
+  "privacy_members": [
+    "Trackers",
+    "Analytics",
+    "Telemetry",
+    "WinSpy"
+  ],
   "Ads": {
     "attribute": "@ads",
     "raw_records": 845,
@@ -8127,5 +8185,55 @@
         "value": "zhihu-web-analytics.zhihu.com"
       }
     ]
+  },
+  "peter_lowe": {
+    "Ads": {
+      "received": 3575,
+      "held": [
+        "ads.bing.com",
+        "ads.linkedin.com",
+        "ads.twitter.com",
+        "advertising.amazon.de",
+        "c.apple.com",
+        "cdn.branch.io",
+        "cdn.onesignal.com",
+        "cs.co",
+        "gotraffic.net",
+        "ipstack.com",
+        "marketo.com",
+        "mixpanel.com",
+        "t.co",
+        "target.microsoft.com"
+      ],
+      "already_covered": 148,
+      "protected": [
+        "ads-twitter.com",
+        "ads.tiktok.com",
+        "adservice.google.com",
+        "amazon-adsystem.com",
+        "analytics.tiktok.com",
+        "googleadservices.com",
+        "googlesyndication.com",
+        "googletagmanager.com"
+      ],
+      "covered": 3553,
+      "net_new": 3405
+    },
+    "Trackers": {
+      "received": 1313,
+      "held": [
+        "c.apple.com",
+        "cs.co",
+        "marketo.com",
+        "t.co",
+        "target.microsoft.com"
+      ],
+      "already_covered": 5,
+      "protected": [
+        "analytics.tiktok.com"
+      ],
+      "covered": 1307,
+      "net_new": 1302
+    }
   }
 }

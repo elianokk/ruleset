@@ -2,6 +2,10 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "samsungcloudcn.com",
+        "samsunghealthcn.com"
+      ],
       "domain_suffix": [
         "samsung.com.cn",
         "samsungeshop.com.cn"

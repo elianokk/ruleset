@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+domain_suffix_set:
+  - 2ch.hk
+  - 2ch.life
+  - 2ch.org
+  - 2ch.su

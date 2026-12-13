@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 5
+
+host-suffix,farfetch-apps.com,proxy
+host-suffix,farfetch-contents.com,proxy
+host-suffix,farfetch.com,proxy
+host-suffix,farfetch.net,proxy
+host-suffix,fflnk.net,proxy

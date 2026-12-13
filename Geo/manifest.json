@@ -220,14 +220,14 @@
     },
     "GeoSite.dat": {
       "source": "repository canonical rules",
-      "version": "dcf7aefc22787cf2",
+      "version": "ac26c28ee2abc6ea",
       "source_url": "https://github.com/elianokk/ruleset",
       "license": "Component permissions in NOTICE.md and licenses/pcdn/; no global relicense",
-      "sha256": "dcf7aefc22787cf2301d658dc2b986f41af2d8a24055bb5e4db656a3d6dbbf1d",
-      "size": 2148808,
+      "sha256": "ac26c28ee2abc6ea118d7f698b07b2eff25b5b81763b740b62d1f203de920927",
+      "size": 2663683,
       "validation": {
-        "service_and_category_groups": 1081,
-        "domain_records": 116554,
+        "service_and_category_groups": 1458,
+        "domain_records": 140629,
         "source_canonical": "same as all eight client directories"
       },
       "content_note": "GeoSite protobuf per v2fly/v2ray-core app/router/routercommon/common.proto; group labels uppercase with spaces changed to hyphens"

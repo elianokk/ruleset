@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+host-suffix,accdn.com.cn,direct
+host-suffix,akcdn.com.cn,direct
+host-suffix,skycdn.com.cn,direct

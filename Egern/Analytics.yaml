@@ -1,0 +1,63 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 55
+
+domain_set:
+  - analytics-adv.ozon.ru
+  - analytics-attribution-va.tiktok.com.edgekey.net
+  - analytics-exp-i18n.tiktok.com.edgekey.net
+  - analytics-exp-sg.tiktok.com.edgekey.net
+  - analytics-i18n.tiktok.com.edgekey.net
+  - analytics-ipv6.tiktokw.us
+  - analytics-sg.tiktok.com
+  - analytics-sg.tiktok.com.edgekey.net
+  - analytics-stage.wildberries.ru
+  - analytics.google.com
+  - analytics.mobile.yandex.net
+  - analytics.pangle-ads.com
+  - analytics.tiktok.com.bytewlb.akadns.net
+  - analytics.tiktok.com.edgekey.net
+  - analytics.us.tiktok.com
+  - analytics.us.tiktok.com-row.bytewlb.akadns.net
+  - analytics.us.tiktok.com.bytedance.akadns.net
+  - analytics.us.tiktok.com.bytewlb.akadns.net
+  - analytics.us.tiktok.com.edgesuite.net
+  - analytics.vk.ru
+  - analytics.wildberries.ru
+  - api.amplitude.com
+  - api.heap.io
+  - api.mixpanel.com
+  - api.segment.io
+  - api2.amplitude.com
+  - cdn.cognitivetracking.com
+  - metrics.21-school.ru
+  - sb.scorecardresearch.com
+  - ssl-google-analytics.l.google.com
+  - static.cognitivetracking.com
+  - stats.avito.ru
+  - stats.dahlmessenger.com
+  - stats.dev.telega.info
+  - stats.g.doubleclick.net
+  - stats.rustore.ru
+  - stats.telega.info
+  - stats.vk-portal.net
+  - www-google-analytics.l.google.com
+
+domain_suffix_set:
+  - adobestats.io
+  - analytics-alv.google.com
+  - analytics.163.com
+  - analytics.cloud.unity3d.com
+  - analytics.facebook.com
+  - analytics.vk.com
+  - analytics.vpc.duolingo.com
+  - app-measurement.com
+  - clarity.ms
+  - cloudflareinsights.com
+  - collector.github.com
+  - collector.xhamster.com
+  - google-analytics.com
+  - metrics.duolingo.com
+  - metrics.viqeo.tv
+  - stats.music.xiaomi.com

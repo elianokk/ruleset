@@ -1,7 +1,23 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 101
+# Updated: 2026/12/13
+# Rule Count: 115
+
+domain_set:
+  - 21vbc.com
+  - 21vbluecloud.com
+  - 21vbluecloud.net
+  - bj1.api.bing.com
+  - cn.bing.com
+  - cn.bing.net
+  - cn.mm.bing.net
+  - cn.windowssearch.com
+  - ctldl.windowsupdate.com
+  - ditu.live.com
+  - dl.delivery.mp.microsoft.com
+  - download.windowsupdate.com
+  - o365cn.com
+  - officecdn.microsoft.com
 
 domain_suffix_set:
   - aadrm.cn

@@ -325,6 +325,10 @@ def main() -> int:
         retained_path = CACHE / 'cn-additional-retained.json'
         retained = json.loads(retained_path.read_text('utf-8')) if retained_path.exists() else {}
         source_domains.update(retained)
+        from review import protected_dns
+        from business_allow import load as load_business_allow, add_normal_rules, save_report, check_retained
+        business_domains, business_metadata = load_business_allow()
+        dead_domains.difference_update(protected_dns() | business_domains)
         source_domains.difference_update(dead_domains)
         from catalog_audit import DIRECT, audit, read_scopes
         client_dir = ROOT / 'sing-box'
@@ -379,17 +383,24 @@ def main() -> int:
             row['suffix'] = set(row['suffix']) - dead_domains
         by_name['China-Native'].update(exact=native_exact, suffix=native_suffix)
         by_name['China'].update(exact=china_exact, suffix=china_suffix)
-        from business_allow import load as load_business_allow, add_normal_rules, save_report
-        business_domains, business_metadata = load_business_allow()
+        previous_manifest_path = STATE / 'build-manifest.json'
+        previous_manifest = json.loads(previous_manifest_path.read_text('utf-8')) if previous_manifest_path.exists() else {}
+        check_retained(business_domains, previous_manifest.get('business_allow', {}))
         business_decisions = add_normal_rules(rows, business_domains)
+        from dns_policy import publish as publish_dns, endpoints
+        endpoints(rows)
         from blocking import NAMES as BLOCKING_NAMES, prepare_all, render_all
-        blocking_rules, blocking_reports = prepare_all(rows, business_domains=business_domains)
-        business_report = save_report(business_metadata, {name: info.get('business_exemptions', []) for name, info in blocking_reports.items() if name != 'pcdn'}, business_decisions)
+        from network_sources import snapshot, add_routes
+        from resolver import Source
+        source = Source(CACHE/'v2fly/data')
+        ads, trackers, sites, network = snapshot()
+        add_routes(rows, source, sites, dead_domains)
+        blocking_rules, blocking_reports = prepare_all(rows, {'Ads': ads, 'Trackers': trackers},
+                                                       business_domains=business_domains, source=source)
+        business_report = save_report(business_metadata, {name: info.get('business_exemptions', []) for name, info in blocking_reports.items()}, business_decisions)
         pcdn_report = blocking_reports['pcdn']
         results = []
         compiled_count = {'mrs': 0, 'srs': 0}
-        previous_manifest_path = STATE / 'build-manifest.json'
-        previous_manifest = json.loads(previous_manifest_path.read_text('utf-8')) if previous_manifest_path.exists() else {}
         hash_state_path = STATE / 'compiler-input-hashes.json'
         hash_state = json.loads(hash_state_path.read_text('utf-8')) if hash_state_path.exists() else {}
         mihomo = Path(args.mihomo).resolve() if args.mihomo else None
@@ -398,7 +409,9 @@ def main() -> int:
             raise BuildError('publishing build needs valid --mihomo and --sing-box compiler paths')
         for row in rows:
             name = row['name']; outname = row['output_name']
-            exact, suffix = set(row['exact'])-dead_domains, set(row['suffix'])-dead_domains
+            # Lifecycle filtering already ran on ordinary rows. It cannot delete
+            # required exceptions or turn a previously blocked host into an allow.
+            exact, suffix = set(row['exact']), set(row['suffix'])
             if name == 'Business Allow':
                 # Each allow-list suffix may need a different existing action.
                 # Keep parent/child entries separate so compaction cannot erase
@@ -465,6 +478,10 @@ def main() -> int:
                 else:
                     write_if_changed(target, render_for_client(client, ex, su, policy, ip_cidrs, ip_no_resolve=name != 'China', domain_policies=row.get('qx_domain_policies')))
             artifacts = {client: [safe + ext] for client, ext in CLIENTS.items()}
+            artifacts['sing-box'].append(safe + '.json')
+            if extra:
+                for client in ('Mihomo', 'Stash'):
+                    artifacts[client].append(safe + '.yaml')
             if ip_cidrs:
                 for client in ('Mihomo', 'Stash'):
                     artifacts[client].append(safe + '-IP.mrs')
@@ -476,12 +493,13 @@ def main() -> int:
                             'total': len(ex)+len(su)+len(ip_cidrs), 'client_artifacts': artifacts,
                             **({'qx_domain_policies': row['qx_domain_policies']} if row.get('qx_domain_policies') else {})})
         render_all(ROOT, blocking_rules, blocking_reports)
+        dns_report = publish_dns(tuple(blocking_rules.values()), mihomo, singbox, args.skip_compile)
         from apns import render as render_apns
         results.extend(render_apns(ROOT, mihomo, singbox, roundtrip=not args.no_roundtrip, skip_compile=args.skip_compile))
         # Audit rendered scopes, after regional merging, lifecycle and block filters.
         coverage = json.loads((STATE / 'brand-coverage.json').read_text('utf-8'))
         scopes = read_scopes(client_dir, [r['name'] for r in results if r.get('canonical_name')])
-        checks = audit(scopes, coverage['brands'], previous_direct, dead_domains)
+        checks = audit(scopes, coverage['brands'], previous_direct, dead_domains, blocking_rules.values())
         write_if_changed(STATE / 'catalog-audit.json', (json.dumps(checks, ensure_ascii=False, indent=2) + '\n').encode())
         if checks['status'] != 'passed':
             raise BuildError('lost domestic coverage or missing product rules; see .ruleset/catalog-audit.json')
@@ -510,10 +528,12 @@ def main() -> int:
                           'event': os.getenv('GITHUB_EVENT_NAME','local'), 'github_run_id': os.getenv('GITHUB_RUN_ID'),
                           'github_run_attempt': os.getenv('GITHUB_RUN_ATTEMPT'),
                           'added_to_China_Native': len(add_domains), 'foreign_direct_preserved_count': len(foreign_owned), 'held_conflict_count': len(conflicts), 'foreign_direct_preserved': sorted(foreign_owned),
-                          'pcdn': pcdn_report, 'blocking': blocking_reports, 'china_ip_source': china_ip_source, 'platform_ip_sources': platform_ip_sources,
+                          'pcdn': pcdn_report, 'blocking': blocking_reports, 'network': network, 'dns_policy': dns_report, 'china_ip_source': china_ip_source, 'platform_ip_sources': platform_ip_sources,
                           'category_ip_counts': category_ip_counts, 'business_allow': business_report, 'generated_rule_sets': len(results), 'client_formats': CLIENTS, 'compiled_this_run': compiled_count, 'retained_source_removed_domains': len(set(retained)-dead_domains),
                           'life_cycle_policy': {'failure_days': 10, 'additional_observations_days': [3,6,9], 'timezone': 'Asia/Singapore', 'probe': 'two healthy independent DNS resolvers agree on NXDOMAIN; no ICMP ping'},
                           'rules': results}
+        from policy_guard import validate
+        validate(build_manifest, previous_manifest)
         write_if_changed(STATE / 'build-manifest.json', (json.dumps(build_manifest, ensure_ascii=False, indent=2) + '\n').encode())
         from docs import generate
         generate(build_manifest)

@@ -33,6 +33,17 @@
     "status": "generated"
   },
   {
+    "name": "2Ch",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/2Ch.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "2K Games",
     "categories": [
       "Games Intl"
@@ -77,8 +88,20 @@
     "status": "generated"
   },
   {
+    "name": "4Plebs",
+    "categories": [
+      "Web Archive"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/4Plebs.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "4chan",
     "categories": [
+      "Forums",
       "Social Intl"
     ],
     "exact": 0,
@@ -110,8 +133,20 @@
     "status": "generated"
   },
   {
+    "name": "5Ch",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/5Ch.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "6Park",
     "categories": [
+      "Forums",
       "News Intl"
     ],
     "exact": 0,
@@ -167,7 +202,8 @@
   {
     "name": "9To5",
     "categories": [
-      "News Intl"
+      "News Intl",
+      "Tech Media"
     ],
     "exact": 0,
     "suffix": 7,
@@ -253,6 +289,28 @@
     "status": "generated"
   },
   {
+    "name": "AMD",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/AMD.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "AMD CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/AMD CN.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "ANZ AU",
     "categories": [
       "Banks"
@@ -272,6 +330,72 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/AP News.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "APKCombo",
+    "categories": [
+      "Android Downloads"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/APKCombo.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "APKMirror",
+    "categories": [
+      "Android Downloads"
+    ],
+    "exact": 1,
+    "suffix": 1,
+    "domain_rules": 2,
+    "path": "canonical/APKMirror.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "APKPure",
+    "categories": [
+      "Android Downloads"
+    ],
+    "exact": 0,
+    "suffix": 6,
+    "domain_rules": 6,
+    "path": "canonical/APKPure.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "ASUS",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/ASUS.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "ASUS CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/ASUS CN.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "AWS",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 51,
+    "domain_rules": 51,
+    "path": "canonical/AWS.canonical.txt",
     "status": "generated"
   },
   {
@@ -319,6 +443,17 @@
     "status": "generated"
   },
   {
+    "name": "Academic",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 88,
+    "suffix": 376,
+    "domain_rules": 464,
+    "path": "canonical/Academic.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Ace Money Transfer",
     "categories": [
       "Payments Intl"
@@ -327,6 +462,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Ace Money Transfer.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Actalis",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Actalis.canonical.txt",
     "status": "generated"
   },
   {
@@ -352,6 +498,28 @@
     "status": "generated"
   },
   {
+    "name": "AddThis",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/AddThis.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Adidas",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 87,
+    "domain_rules": 87,
+    "path": "canonical/Adidas.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Adidas CN",
     "categories": [
       "Foreign Direct"
@@ -360,6 +528,28 @@
     "suffix": 3,
     "domain_rules": 3,
     "path": "canonical/Adidas CN.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Adobe",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 121,
+    "domain_rules": 121,
+    "path": "canonical/Adobe.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Adobe CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Adobe CN.canonical.txt",
     "status": "generated"
   },
   {
@@ -396,6 +586,28 @@
     "status": "generated"
   },
   {
+    "name": "Agilebits",
+    "categories": [
+      "Password Managers"
+    ],
+    "exact": 1,
+    "suffix": 14,
+    "domain_rules": 15,
+    "path": "canonical/Agilebits.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Airbnb",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 82,
+    "domain_rules": 82,
+    "path": "canonical/Airbnb.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Airstar Bank HK",
     "categories": [
       "Banks"
@@ -415,6 +627,29 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Airwallex.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Akamai",
+    "categories": [
+      "Brand Bundles",
+      "CDN"
+    ],
+    "exact": 0,
+    "suffix": 69,
+    "domain_rules": 69,
+    "path": "canonical/Akamai.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Akamai CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Akamai CN.canonical.txt",
     "status": "generated"
   },
   {
@@ -528,6 +763,28 @@
     "status": "generated"
   },
   {
+    "name": "Amazon",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 1,
+    "suffix": 188,
+    "domain_rules": 189,
+    "path": "canonical/Amazon.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Amazon CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 2,
+    "suffix": 49,
+    "domain_rules": 51,
+    "path": "canonical/Amazon CN.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Amazon Luna",
     "categories": [
       "Games Intl"
@@ -561,6 +818,17 @@
     "status": "generated"
   },
   {
+    "name": "Amazon Trust",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Amazon Trust.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "American Express Payments",
     "categories": [
       "Payments Intl"
@@ -581,6 +849,50 @@
     "domain_rules": 0,
     "path": "canonical/Amex National Bank.canonical.txt",
     "status": "empty-no-facts"
+  },
+  {
+    "name": "Amp",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 1,
+    "suffix": 4,
+    "domain_rules": 5,
+    "path": "canonical/Amp.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Anaconda",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Anaconda.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Android",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 1,
+    "suffix": 3,
+    "domain_rules": 4,
+    "path": "canonical/Android.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Android Downloads",
+    "categories": [
+      "Android Downloads"
+    ],
+    "exact": 1,
+    "suffix": 10,
+    "domain_rules": 11,
+    "path": "canonical/Android Downloads.canonical.txt",
+    "status": "generated"
   },
   {
     "name": "Anime",
@@ -638,14 +950,70 @@
     "status": "generated"
   },
   {
+    "name": "Antivirus",
+    "categories": [
+      "Antivirus"
+    ],
+    "exact": 2,
+    "suffix": 65,
+    "domain_rules": 67,
+    "path": "canonical/Antivirus.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Apa",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Apa.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Apple",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 8,
+    "suffix": 1353,
+    "domain_rules": 1361,
+    "path": "canonical/Apple.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Apple CDN CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 37,
+    "suffix": 0,
+    "domain_rules": 37,
+    "path": "canonical/Apple CDN CN.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Apple CN",
     "categories": [
       "Foreign Direct"
     ],
-    "exact": 0,
+    "exact": 61,
     "suffix": 60,
-    "domain_rules": 60,
+    "domain_rules": 121,
     "path": "canonical/Apple CN.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Apple Developer",
+    "categories": [
+      "Brand Services",
+      "Developer"
+    ],
+    "exact": 5,
+    "suffix": 28,
+    "domain_rules": 33,
+    "path": "canonical/Apple Developer.canonical.txt",
     "status": "generated"
   },
   {
@@ -748,6 +1116,17 @@
     "status": "generated"
   },
   {
+    "name": "Archive.today",
+    "categories": [
+      "Web Archive"
+    ],
+    "exact": 0,
+    "suffix": 7,
+    "domain_rules": 7,
+    "path": "canonical/Archive.today.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Archiveofourown",
     "categories": [
       "Media Intl"
@@ -756,6 +1135,17 @@
     "suffix": 4,
     "domain_rules": 4,
     "path": "canonical/Archiveofourown.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Archlinux",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 6,
+    "domain_rules": 6,
+    "path": "canonical/Archlinux.canonical.txt",
     "status": "generated"
   },
   {
@@ -814,6 +1204,17 @@
     "status": "generated"
   },
   {
+    "name": "Atlassian",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 10,
+    "domain_rules": 10,
+    "path": "canonical/Atlassian.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Attwatchtv",
     "categories": [
       "Media Intl"
@@ -847,6 +1248,39 @@
     "status": "generated"
   },
   {
+    "name": "Autodesk",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 558,
+    "domain_rules": 558,
+    "path": "canonical/Autodesk.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Autoru",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 5,
+    "domain_rules": 5,
+    "path": "canonical/Autoru.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Avito",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Avito.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Axios",
     "categories": [
       "News Intl"
@@ -855,6 +1289,28 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Axios.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Azure",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 2,
+    "suffix": 60,
+    "domain_rules": 62,
+    "path": "canonical/Azure.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Azure CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 3,
+    "suffix": 62,
+    "domain_rules": 65,
+    "path": "canonical/Azure CN.canonical.txt",
     "status": "generated"
   },
   {
@@ -1178,6 +1634,28 @@
     "status": "generated"
   },
   {
+    "name": "Behance",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Behance.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Bestbuy",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 79,
+    "domain_rules": 79,
+    "path": "canonical/Bestbuy.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Bestchange",
     "categories": [
       "Crypto"
@@ -1244,6 +1722,28 @@
     "status": "generated"
   },
   {
+    "name": "Bing",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 1,
+    "suffix": 31,
+    "domain_rules": 32,
+    "path": "canonical/Bing.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Bing CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 5,
+    "suffix": 1,
+    "domain_rules": 6,
+    "path": "canonical/Bing CN.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Birdeye",
     "categories": [
       "Crypto"
@@ -1263,6 +1763,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/BitMart.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Bitbucket",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Bitbucket.canonical.txt",
     "status": "generated"
   },
   {
@@ -1329,6 +1840,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Bitunix.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Bitwarden",
+    "categories": [
+      "Password Managers"
+    ],
+    "exact": 0,
+    "suffix": 5,
+    "domain_rules": 5,
+    "path": "canonical/Bitwarden.canonical.txt",
     "status": "generated"
   },
   {
@@ -1420,6 +1942,28 @@
     "status": "generated"
   },
   {
+    "name": "Booking",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Booking.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Books",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Books.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Boomerang",
     "categories": [
       "Media Intl"
@@ -1442,6 +1986,17 @@
     "status": "generated"
   },
   {
+    "name": "Bootstrap",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Bootstrap.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Boxun",
     "categories": [
       "News Intl"
@@ -1461,6 +2016,50 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Braintree.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Braveux",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 6,
+    "domain_rules": 6,
+    "path": "canonical/Braveux.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Broadcom",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 1,
+    "suffix": 103,
+    "domain_rules": 104,
+    "path": "canonical/Broadcom.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Broadcom CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Broadcom CN.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Browsers",
+    "categories": [
+      "Browsers"
+    ],
+    "exact": 2,
+    "suffix": 35,
+    "domain_rules": 37,
+    "path": "canonical/Browsers.canonical.txt",
     "status": "generated"
   },
   {
@@ -1505,6 +2104,17 @@
     "suffix": 16,
     "domain_rules": 16,
     "path": "canonical/Business Insider.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Buypass",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 5,
+    "domain_rules": 5,
+    "path": "canonical/Buypass.canonical.txt",
     "status": "generated"
   },
   {
@@ -1593,6 +2203,17 @@
     "suffix": 7,
     "domain_rules": 7,
     "path": "canonical/CD Projekt.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CDN",
+    "categories": [
+      "CDN"
+    ],
+    "exact": 0,
+    "suffix": 160,
+    "domain_rules": 160,
+    "path": "canonical/CDN.canonical.txt",
     "status": "generated"
   },
   {
@@ -1706,6 +2327,28 @@
     "status": "generated"
   },
   {
+    "name": "Cambridge",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 6,
+    "domain_rules": 6,
+    "path": "canonical/Cambridge.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Canon",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 69,
+    "domain_rules": 69,
+    "path": "canonical/Canon.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Canon CN",
     "categories": [
       "Foreign Direct"
@@ -1714,6 +2357,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Canon CN.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Canonical",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 12,
+    "domain_rules": 12,
+    "path": "canonical/Canonical.canonical.txt",
     "status": "generated"
   },
   {
@@ -1794,6 +2448,28 @@
     "status": "generated"
   },
   {
+    "name": "Cdn77",
+    "categories": [
+      "CDN"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Cdn77.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Ceno",
+    "categories": [
+      "Browsers"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Ceno.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Cerebras",
     "categories": [
       "AI Intl"
@@ -1802,6 +2478,39 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Cerebras.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Certificates",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 9,
+    "suffix": 218,
+    "domain_rules": 227,
+    "path": "canonical/Certificates.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Certinomis",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Certinomis.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Certum",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Certum.canonical.txt",
     "status": "generated"
   },
   {
@@ -1889,9 +2598,9 @@
       "China-Native",
       "Domestic aggregate"
     ],
-    "exact": 16,
-    "suffix": 8424,
-    "domain_rules": 8440,
+    "exact": 111,
+    "suffix": 8489,
+    "domain_rules": 8600,
     "path": "canonical/China.canonical.txt",
     "status": "generated"
   },
@@ -1956,9 +2665,9 @@
       "China-Native",
       "Domestic aggregate"
     ],
-    "exact": 17,
+    "exact": 18,
     "suffix": 8132,
-    "domain_rules": 8149,
+    "domain_rules": 8150,
     "path": "canonical/China-Native.canonical.txt",
     "status": "generated"
   },
@@ -1971,6 +2680,39 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Chip.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Cian",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 7,
+    "domain_rules": 7,
+    "path": "canonical/Cian.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Cisco",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 2,
+    "suffix": 115,
+    "domain_rules": 117,
+    "path": "canonical/Cisco.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Cisco CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Cisco CN.canonical.txt",
     "status": "generated"
   },
   {
@@ -2007,6 +2749,17 @@
     "status": "generated"
   },
   {
+    "name": "Cityu Hk",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Cityu Hk.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Civitai",
     "categories": [
       "AI Intl"
@@ -2015,6 +2768,28 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Civitai.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Ck101",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Ck101.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Clarivate",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 5,
+    "domain_rules": 5,
+    "path": "canonical/Clarivate.canonical.txt",
     "status": "generated"
   },
   {
@@ -2040,6 +2815,29 @@
     "status": "generated"
   },
   {
+    "name": "Cloud Storage",
+    "categories": [
+      "Cloud Storage"
+    ],
+    "exact": 2,
+    "suffix": 56,
+    "domain_rules": 58,
+    "path": "canonical/Cloud Storage.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Cloudflare",
+    "categories": [
+      "Brand Bundles",
+      "CDN"
+    ],
+    "exact": 0,
+    "suffix": 52,
+    "domain_rules": 52,
+    "path": "canonical/Cloudflare.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Cloudflare AI Gateway",
     "categories": [
       "AI Intl"
@@ -2062,8 +2860,31 @@
     "status": "generated"
   },
   {
+    "name": "Cloudflare IPFS",
+    "categories": [
+      "CDN"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Cloudflare IPFS.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Cloudns",
+    "categories": [
+      "DDNS"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Cloudns.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Clubhouse",
     "categories": [
+      "Communication",
       "Social Intl"
     ],
     "exact": 0,
@@ -2092,6 +2913,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/CodeRabbit.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Codeberg",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Codeberg.canonical.txt",
     "status": "generated"
   },
   {
@@ -2194,6 +3026,28 @@
     "status": "generated"
   },
   {
+    "name": "Communication",
+    "categories": [
+      "Communication"
+    ],
+    "exact": 2,
+    "suffix": 155,
+    "domain_rules": 157,
+    "path": "canonical/Communication.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Comodo",
+    "categories": [
+      "Antivirus"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Comodo.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Compound",
     "categories": [
       "Crypto"
@@ -2202,6 +3056,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Compound.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Containers",
+    "categories": [
+      "Containers"
+    ],
+    "exact": 0,
+    "suffix": 9,
+    "domain_rules": 9,
+    "path": "canonical/Containers.canonical.txt",
     "status": "generated"
   },
   {
@@ -2227,6 +3092,28 @@
     "status": "generated"
   },
   {
+    "name": "Costco",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Costco.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Coupang",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Coupang.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Coze Intl",
     "categories": [
       "AI Intl"
@@ -2235,6 +3122,39 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Coze Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Craigslist",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Craigslist.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Creative Cloud",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Creative Cloud.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Creativecommons",
+    "categories": [
+      "Organizations"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Creativecommons.canonical.txt",
     "status": "generated"
   },
   {
@@ -2271,6 +3191,17 @@
     "status": "generated"
   },
   {
+    "name": "Csis",
+    "categories": [
+      "Organizations"
+    ],
+    "exact": 1,
+    "suffix": 1,
+    "domain_rules": 2,
+    "path": "canonical/Csis.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Ctrip",
     "categories": [
       "China-Native"
@@ -2279,6 +3210,17 @@
     "suffix": 29,
     "domain_rules": 29,
     "path": "canonical/Ctrip.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Cuhk",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 8,
+    "domain_rules": 8,
+    "path": "canonical/Cuhk.canonical.txt",
     "status": "generated"
   },
   {
@@ -2370,6 +3312,17 @@
     "status": "generated"
   },
   {
+    "name": "Cybertrust",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Cybertrust.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Cygames",
     "categories": [
       "Games Intl"
@@ -2414,6 +3367,17 @@
     "status": "generated"
   },
   {
+    "name": "DDNS",
+    "categories": [
+      "DDNS"
+    ],
+    "exact": 0,
+    "suffix": 111,
+    "domain_rules": 111,
+    "path": "canonical/DDNS.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "DEGIRO",
     "categories": [
       "Finance Intl"
@@ -2427,11 +3391,12 @@
   {
     "name": "DMM",
     "categories": [
+      "E-commerce",
       "Media Intl"
     ],
-    "exact": 0,
-    "suffix": 1,
-    "domain_rules": 1,
+    "exact": 1,
+    "suffix": 6,
+    "domain_rules": 7,
     "path": "canonical/DMM.canonical.txt",
     "status": "generated"
   },
@@ -2440,9 +3405,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 7,
+    "exact": 10,
     "suffix": 0,
-    "domain_rules": 7,
+    "domain_rules": 10,
     "path": "canonical/DNS CN.canonical.txt",
     "status": "generated"
   },
@@ -2502,6 +3467,28 @@
     "status": "generated"
   },
   {
+    "name": "Dart",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Dart.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Dcard",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Dcard.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "DeFiLlama",
     "categories": [
       "Crypto"
@@ -2510,6 +3497,17 @@
     "suffix": 0,
     "domain_rules": 1,
     "path": "canonical/DeFiLlama.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Debian",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Debian.canonical.txt",
     "status": "generated"
   },
   {
@@ -2543,6 +3541,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Deezer.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Dell",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 1,
+    "suffix": 202,
+    "domain_rules": 203,
+    "path": "canonical/Dell.canonical.txt",
     "status": "generated"
   },
   {
@@ -2601,6 +3610,17 @@
     "status": "generated"
   },
   {
+    "name": "Developer",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 70,
+    "suffix": 589,
+    "domain_rules": 659,
+    "path": "canonical/Developer.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Deviantart",
     "categories": [
       "Media Intl"
@@ -2656,6 +3676,28 @@
     "status": "generated"
   },
   {
+    "name": "Digicert",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 72,
+    "domain_rules": 72,
+    "path": "canonical/Digicert.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "DigitalOcean",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 6,
+    "domain_rules": 6,
+    "path": "canonical/DigitalOcean.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Diners Club",
     "categories": [
       "Payments Intl"
@@ -2669,12 +3711,24 @@
   {
     "name": "Discord",
     "categories": [
+      "Communication",
       "Social Intl"
     ],
     "exact": 2,
     "suffix": 26,
     "domain_rules": 28,
     "path": "canonical/Discord.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Discourse",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Discourse.canonical.txt",
     "status": "generated"
   },
   {
@@ -2733,6 +3787,50 @@
     "status": "generated"
   },
   {
+    "name": "Dmm Porn",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Dmm Porn.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "DoH",
+    "categories": [
+      "DoH"
+    ],
+    "exact": 115,
+    "suffix": 3,
+    "domain_rules": 118,
+    "path": "canonical/DoH.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Docker",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 2,
+    "suffix": 4,
+    "domain_rules": 6,
+    "path": "canonical/Docker.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Doi",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Doi.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Dola",
     "categories": [
       "AI Intl"
@@ -2788,6 +3886,39 @@
     "status": "generated"
   },
   {
+    "name": "Dropbox",
+    "categories": [
+      "Cloud Storage"
+    ],
+    "exact": 2,
+    "suffix": 23,
+    "domain_rules": 25,
+    "path": "canonical/Dropbox.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Drweb",
+    "categories": [
+      "Antivirus"
+    ],
+    "exact": 0,
+    "suffix": 11,
+    "domain_rules": 11,
+    "path": "canonical/Drweb.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Dslreports",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Dslreports.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Dune Analytics",
     "categories": [
       "Crypto"
@@ -2796,6 +3927,28 @@
     "suffix": 0,
     "domain_rules": 1,
     "path": "canonical/Dune Analytics.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Dynu",
+    "categories": [
+      "DDNS"
+    ],
+    "exact": 0,
+    "suffix": 21,
+    "domain_rules": 21,
+    "path": "canonical/Dynu.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Dzen",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Dzen.canonical.txt",
     "status": "generated"
   },
   {
@@ -2808,6 +3961,17 @@
     "domain_rules": 0,
     "path": "canonical/E Sun Bank TW.canonical.txt",
     "status": "empty-no-facts"
+  },
+  {
+    "name": "E-commerce",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 4,
+    "suffix": 1196,
+    "domain_rules": 1200,
+    "path": "canonical/E-commerce.canonical.txt",
+    "status": "generated"
   },
   {
     "name": "EA",
@@ -2843,6 +4007,17 @@
     "status": "generated"
   },
   {
+    "name": "ESET",
+    "categories": [
+      "Antivirus"
+    ],
+    "exact": 2,
+    "suffix": 6,
+    "domain_rules": 8,
+    "path": "canonical/ESET.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Easy Anti-Cheat",
     "categories": [
       "Games Intl"
@@ -2851,6 +4026,50 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Easy Anti-Cheat.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Ebay",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 1,
+    "suffix": 323,
+    "domain_rules": 324,
+    "path": "canonical/Ebay.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Ebuyer",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Ebuyer.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Eduhk",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Eduhk.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Electron",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Electron.canonical.txt",
     "status": "generated"
   },
   {
@@ -2876,6 +4095,17 @@
     "status": "generated"
   },
   {
+    "name": "Elsevier",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 14,
+    "domain_rules": 14,
+    "path": "canonical/Elsevier.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Embark",
     "categories": [
       "Games Intl"
@@ -2884,6 +4114,61 @@
     "suffix": 4,
     "domain_rules": 4,
     "path": "canonical/Embark.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Embedly",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Embedly.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Emby",
+    "categories": [
+      "Emby"
+    ],
+    "exact": 52,
+    "suffix": 31,
+    "domain_rules": 83,
+    "path": "canonical/Emby.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Emojipedia",
+    "categories": [
+      "Organizations"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Emojipedia.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Eneba",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Eneba.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Entrust",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 8,
+    "domain_rules": 8,
+    "path": "canonical/Entrust.canonical.txt",
     "status": "generated"
   },
   {
@@ -2906,6 +4191,17 @@
     "suffix": 30,
     "domain_rules": 30,
     "path": "canonical/Epic Games.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Epicbrowser",
+    "categories": [
+      "Browsers"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Epicbrowser.canonical.txt",
     "status": "generated"
   },
   {
@@ -2997,6 +4293,17 @@
     "status": "generated"
   },
   {
+    "name": "F-Droid",
+    "categories": [
+      "Organizations"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/F-Droid.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "FACEIT",
     "categories": [
       "Games Intl"
@@ -3019,13 +4326,25 @@
     "status": "generated"
   },
   {
+    "name": "Facebook Dev",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 1,
+    "suffix": 43,
+    "domain_rules": 44,
+    "path": "canonical/Facebook Dev.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Facebook Messenger",
     "categories": [
+      "Communication",
       "Social Intl"
     ],
     "exact": 0,
-    "suffix": 1,
-    "domain_rules": 1,
+    "suffix": 4,
+    "domain_rules": 4,
     "path": "canonical/Facebook Messenger.canonical.txt",
     "status": "generated"
   },
@@ -3043,12 +4362,24 @@
   {
     "name": "Fanfiction",
     "categories": [
+      "Forums",
       "Media Intl"
     ],
     "exact": 0,
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Fanfiction.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Farfetch",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 5,
+    "domain_rules": 5,
+    "path": "canonical/Farfetch.canonical.txt",
     "status": "generated"
   },
   {
@@ -3063,6 +4394,29 @@
     "status": "generated"
   },
   {
+    "name": "Fastlane",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Fastlane.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Fastly",
+    "categories": [
+      "Brand Bundles",
+      "CDN"
+    ],
+    "exact": 0,
+    "suffix": 9,
+    "domain_rules": 9,
+    "path": "canonical/Fastly.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Favonis",
     "categories": [
       "China-Native"
@@ -3074,6 +4428,17 @@
     "status": "generated"
   },
   {
+    "name": "Fedora",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 6,
+    "domain_rules": 6,
+    "path": "canonical/Fedora.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Feishu",
     "categories": [
       "China-Native"
@@ -3082,6 +4447,17 @@
     "suffix": 84,
     "domain_rules": 84,
     "path": "canonical/Feishu.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Fibank",
+    "categories": [
+      "Finance"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Fibank.canonical.txt",
     "status": "generated"
   },
   {
@@ -3107,6 +4483,17 @@
     "status": "generated"
   },
   {
+    "name": "Finance",
+    "categories": [
+      "Finance"
+    ],
+    "exact": 2,
+    "suffix": 648,
+    "domain_rules": 650,
+    "path": "canonical/Finance.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Finance Shared Endpoints",
     "categories": [
       "Finance Intl"
@@ -3129,6 +4516,29 @@
     "status": "generated"
   },
   {
+    "name": "Firebase",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 11,
+    "suffix": 7,
+    "domain_rules": 18,
+    "path": "canonical/Firebase.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Firefox",
+    "categories": [
+      "Brand Services",
+      "Browsers"
+    ],
+    "exact": 2,
+    "suffix": 6,
+    "domain_rules": 8,
+    "path": "canonical/Firefox.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Fireworks AI",
     "categories": [
       "AI Intl"
@@ -3137,6 +4547,17 @@
     "suffix": 0,
     "domain_rules": 1,
     "path": "canonical/Fireworks AI.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Flatpak",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Flatpak.canonical.txt",
     "status": "generated"
   },
   {
@@ -3162,6 +4583,50 @@
     "status": "generated"
   },
   {
+    "name": "Flowwow",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Flowwow.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Flutter",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Flutter.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Fluxer",
+    "categories": [
+      "Communication"
+    ],
+    "exact": 0,
+    "suffix": 11,
+    "domain_rules": 11,
+    "path": "canonical/Fluxer.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Fontawesome",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Fontawesome.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Forbes",
     "categories": [
       "News Intl"
@@ -3178,9 +4643,9 @@
       "Domestic aggregate",
       "Foreign Direct"
     ],
-    "exact": 0,
-    "suffix": 295,
-    "domain_rules": 295,
+    "exact": 94,
+    "suffix": 360,
+    "domain_rules": 454,
     "path": "canonical/Foreign Direct.canonical.txt",
     "status": "generated"
   },
@@ -3193,6 +4658,17 @@
     "suffix": 3,
     "domain_rules": 3,
     "path": "canonical/Formula1.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Forums",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 2,
+    "suffix": 110,
+    "domain_rules": 112,
+    "path": "canonical/Forums.canonical.txt",
     "status": "generated"
   },
   {
@@ -3229,6 +4705,17 @@
     "status": "generated"
   },
   {
+    "name": "Framer",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 5,
+    "domain_rules": 5,
+    "path": "canonical/Framer.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "France 24",
     "categories": [
       "News Intl"
@@ -3238,6 +4725,28 @@
     "domain_rules": 0,
     "path": "canonical/France 24.canonical.txt",
     "status": "empty-no-facts"
+  },
+  {
+    "name": "Freebuff",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Freebuff.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Freenode",
+    "categories": [
+      "Communication"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Freenode.canonical.txt",
+    "status": "generated"
   },
   {
     "name": "Freetrade",
@@ -3262,6 +4771,17 @@
     "status": "generated"
   },
   {
+    "name": "Funpay",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Funpay.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Fusion Bank HK",
     "categories": [
       "Banks"
@@ -3270,6 +4790,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Fusion Bank HK.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Futu",
+    "categories": [
+      "Finance"
+    ],
+    "exact": 0,
+    "suffix": 20,
+    "domain_rules": 20,
+    "path": "canonical/Futu.canonical.txt",
     "status": "generated"
   },
   {
@@ -3328,6 +4859,17 @@
     "status": "generated"
   },
   {
+    "name": "Game Downloads",
+    "categories": [
+      "Game Downloads"
+    ],
+    "exact": 465,
+    "suffix": 2,
+    "domain_rules": 467,
+    "path": "canonical/Game Downloads.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "GameSpot",
     "categories": [
       "Games Intl"
@@ -3358,6 +4900,17 @@
     "suffix": 3,
     "domain_rules": 3,
     "path": "canonical/Gamesplanet.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Gandi",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Gandi.canonical.txt",
     "status": "generated"
   },
   {
@@ -3416,6 +4969,17 @@
     "status": "generated"
   },
   {
+    "name": "Gemfury",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 6,
+    "domain_rules": 6,
+    "path": "canonical/Gemfury.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Gemini",
     "categories": [
       "AI Intl"
@@ -3438,6 +5002,17 @@
     "status": "generated"
   },
   {
+    "name": "Ggsel",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Ggsel.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Gimy",
     "categories": [
       "Media Intl"
@@ -3449,14 +5024,71 @@
     "status": "generated"
   },
   {
+    "name": "GitHub",
+    "categories": [
+      "Brand Services",
+      "Developer"
+    ],
+    "exact": 29,
+    "suffix": 31,
+    "domain_rules": 60,
+    "path": "canonical/GitHub.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "GitHub Copilot",
     "categories": [
-      "AI Intl"
+      "AI Intl",
+      "Developer"
     ],
     "exact": 6,
     "suffix": 1,
     "domain_rules": 7,
     "path": "canonical/GitHub Copilot.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Gitbook",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Gitbook.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Github1S",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Github1S.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Gitlab",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 1,
+    "suffix": 4,
+    "domain_rules": 5,
+    "path": "canonical/Gitlab.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Globalsign",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 14,
+    "domain_rules": 14,
+    "path": "canonical/Globalsign.canonical.txt",
     "status": "generated"
   },
   {
@@ -3482,6 +5114,39 @@
     "status": "generated"
   },
   {
+    "name": "Gmail",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Gmail.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Godaddy",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 5,
+    "domain_rules": 5,
+    "path": "canonical/Godaddy.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Golang",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 8,
+    "domain_rules": 8,
+    "path": "canonical/Golang.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Goldman Sachs US",
     "categories": [
       "Banks"
@@ -3501,6 +5166,72 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Goodreads.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Google",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 1,
+    "suffix": 776,
+    "domain_rules": 777,
+    "path": "canonical/Google.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Google Account",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Google Account.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Google CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 13,
+    "suffix": 8,
+    "domain_rules": 21,
+    "path": "canonical/Google CN.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Google Docs",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Google Docs.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Google Drive",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Google Drive.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Google FCM",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 12,
+    "suffix": 0,
+    "domain_rules": 12,
+    "path": "canonical/Google FCM.canonical.txt",
     "status": "generated"
   },
   {
@@ -3526,6 +5257,73 @@
     "status": "empty-no-facts"
   },
   {
+    "name": "Google Play",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 7,
+    "domain_rules": 7,
+    "path": "canonical/Google Play.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Google Scholar",
+    "categories": [
+      "Academic",
+      "Brand Services"
+    ],
+    "exact": 75,
+    "suffix": 0,
+    "domain_rules": 75,
+    "path": "canonical/Google Scholar.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Google Search",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Google Search.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Google Trust Services",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 4,
+    "suffix": 1,
+    "domain_rules": 5,
+    "path": "canonical/Google Trust Services.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Grafanalabs",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Grafanalabs.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Grapheneos",
+    "categories": [
+      "Organizations"
+    ],
+    "exact": 0,
+    "suffix": 16,
+    "domain_rules": 16,
+    "path": "canonical/Grapheneos.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Groq",
     "categories": [
       "AI Intl"
@@ -3548,6 +5346,17 @@
     "status": "generated"
   },
   {
+    "name": "Gucci",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 6,
+    "domain_rules": 6,
+    "path": "canonical/Gucci.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Guo",
     "categories": [
       "News Intl"
@@ -3559,6 +5368,17 @@
     "status": "generated"
   },
   {
+    "name": "HP",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 1,
+    "suffix": 156,
+    "domain_rules": 157,
+    "path": "canonical/HP.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "HP CN",
     "categories": [
       "Foreign Direct"
@@ -3567,6 +5387,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/HP CN.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "HSBC",
+    "categories": [
+      "Finance"
+    ],
+    "exact": 0,
+    "suffix": 45,
+    "domain_rules": 45,
+    "path": "canonical/HSBC.canonical.txt",
     "status": "generated"
   },
   {
@@ -3611,6 +5442,17 @@
     "suffix": 10,
     "domain_rules": 10,
     "path": "canonical/HTX.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Habr",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Habr.canonical.txt",
     "status": "generated"
   },
   {
@@ -3691,6 +5533,28 @@
     "status": "generated"
   },
   {
+    "name": "Hashicorp",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 8,
+    "domain_rules": 8,
+    "path": "canonical/Hashicorp.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Haskell",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Haskell.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Helius",
     "categories": [
       "Crypto"
@@ -3699,6 +5563,39 @@
     "suffix": 0,
     "domain_rules": 3,
     "path": "canonical/Helius.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Hetzner",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 14,
+    "domain_rules": 14,
+    "path": "canonical/Hetzner.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Hinet Eca",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 5,
+    "domain_rules": 5,
+    "path": "canonical/Hinet Eca.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Hkbu",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Hkbu.canonical.txt",
     "status": "generated"
   },
   {
@@ -3713,6 +5610,50 @@
     "status": "generated"
   },
   {
+    "name": "Hkgolden",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Hkgolden.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Hku",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Hku.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Hkust",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Hkust.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Hm",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Hm.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "HoYoverse",
     "categories": [
       "Games Intl"
@@ -3724,6 +5665,28 @@
     "status": "generated"
   },
   {
+    "name": "Homebrew",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 1,
+    "suffix": 1,
+    "domain_rules": 2,
+    "path": "canonical/Homebrew.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Homedepot",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Homedepot.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Hong Kong Free Press",
     "categories": [
       "News Intl"
@@ -3732,6 +5695,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Hong Kong Free Press.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Hongkongpost",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Hongkongpost.canonical.txt",
     "status": "generated"
   },
   {
@@ -3834,6 +5808,28 @@
     "status": "generated"
   },
   {
+    "name": "IBKR",
+    "categories": [
+      "Finance"
+    ],
+    "exact": 0,
+    "suffix": 21,
+    "domain_rules": 21,
+    "path": "canonical/IBKR.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "IBM",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 20,
+    "domain_rules": 20,
+    "path": "canonical/IBM.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "ICBC",
     "categories": [
       "China-Native"
@@ -3853,6 +5849,18 @@
     "suffix": 45,
     "domain_rules": 45,
     "path": "canonical/ICBC Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "IEEE",
+    "categories": [
+      "Academic",
+      "Organizations"
+    ],
+    "exact": 0,
+    "suffix": 54,
+    "domain_rules": 54,
+    "path": "canonical/IEEE.canonical.txt",
     "status": "generated"
   },
   {
@@ -3889,6 +5897,28 @@
     "status": "empty-no-facts"
   },
   {
+    "name": "IP Check",
+    "categories": [
+      "IP Check"
+    ],
+    "exact": 110,
+    "suffix": 1538,
+    "domain_rules": 1648,
+    "path": "canonical/IP Check.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "IPIP Intl",
+    "categories": [
+      "IP Check"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/IPIP Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Icable",
     "categories": [
       "News Intl"
@@ -3897,6 +5927,17 @@
     "suffix": 6,
     "domain_rules": 6,
     "path": "canonical/Icable.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Identrust",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Identrust.canonical.txt",
     "status": "generated"
   },
   {
@@ -3911,6 +5952,28 @@
     "status": "generated"
   },
   {
+    "name": "Ifast",
+    "categories": [
+      "Finance"
+    ],
+    "exact": 0,
+    "suffix": 13,
+    "domain_rules": 13,
+    "path": "canonical/Ifast.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Ikea",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 91,
+    "domain_rules": 91,
+    "path": "canonical/Ikea.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Imdb",
     "categories": [
       "Media Intl"
@@ -3919,6 +5982,28 @@
     "suffix": 5,
     "domain_rules": 5,
     "path": "canonical/Imdb.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Imgix",
+    "categories": [
+      "CDN"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Imgix.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Imperialcollege",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 1,
+    "suffix": 3,
+    "domain_rules": 4,
+    "path": "canonical/Imperialcollege.canonical.txt",
     "status": "generated"
   },
   {
@@ -3988,14 +6073,36 @@
     "status": "generated"
   },
   {
+    "name": "Intel",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 283,
+    "domain_rules": 283,
+    "path": "canonical/Intel.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Intel CN",
     "categories": [
       "Foreign Direct"
     ],
     "exact": 0,
-    "suffix": 1,
-    "domain_rules": 1,
+    "suffix": 4,
+    "domain_rules": 4,
     "path": "canonical/Intel CN.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Intel Dev",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 17,
+    "domain_rules": 17,
+    "path": "canonical/Intel Dev.canonical.txt",
     "status": "generated"
   },
   {
@@ -4007,6 +6114,28 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Interactive Investor.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Intercom",
+    "categories": [
+      "Communication"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Intercom.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Internet Archive",
+    "categories": [
+      "Web Archive"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Internet Archive.canonical.txt",
     "status": "generated"
   },
   {
@@ -4029,6 +6158,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Itch IO.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Itiger",
+    "categories": [
+      "Finance"
+    ],
+    "exact": 0,
+    "suffix": 7,
+    "domain_rules": 7,
+    "path": "canonical/Itiger.canonical.txt",
     "status": "generated"
   },
   {
@@ -4131,14 +6271,70 @@
     "status": "generated"
   },
   {
+    "name": "Java",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Java.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "JetBrains AI",
     "categories": [
-      "AI Intl"
+      "AI Intl",
+      "Developer"
     ],
     "exact": 0,
     "suffix": 3,
     "domain_rules": 3,
     "path": "canonical/JetBrains AI.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Jetbrains",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 22,
+    "domain_rules": 22,
+    "path": "canonical/Jetbrains.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Jfrog",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 1,
+    "suffix": 3,
+    "domain_rules": 4,
+    "path": "canonical/Jfrog.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Jira",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Jira.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Jquery",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Jquery.canonical.txt",
     "status": "generated"
   },
   {
@@ -4230,6 +6426,17 @@
     "status": "empty-no-facts"
   },
   {
+    "name": "Kaspersky",
+    "categories": [
+      "Antivirus"
+    ],
+    "exact": 0,
+    "suffix": 35,
+    "domain_rules": 35,
+    "path": "canonical/Kaspersky.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Keplr",
     "categories": [
       "Crypto"
@@ -4241,8 +6448,20 @@
     "status": "generated"
   },
   {
+    "name": "Kernel",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Kernel.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Keybase",
     "categories": [
+      "Communication",
       "Social Intl"
     ],
     "exact": 0,
@@ -4293,6 +6512,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Kimi Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Kindle",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 17,
+    "domain_rules": 17,
+    "path": "canonical/Kindle.canonical.txt",
     "status": "generated"
   },
   {
@@ -4417,6 +6647,17 @@
     "status": "generated"
   },
   {
+    "name": "Kubernetes",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Kubernetes.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Kuro Games",
     "categories": [
       "China-Native"
@@ -4461,8 +6702,20 @@
     "status": "generated"
   },
   {
+    "name": "LG",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 1,
+    "suffix": 9,
+    "domain_rules": 10,
+    "path": "canonical/LG.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "LINE",
     "categories": [
+      "Communication",
       "Social Intl"
     ],
     "exact": 0,
@@ -4524,6 +6777,28 @@
     "suffix": 1,
     "domain_rules": 4,
     "path": "canonical/Lastfm.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Lastpass",
+    "categories": [
+      "Password Managers"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Lastpass.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Launchpad",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 5,
+    "domain_rules": 5,
+    "path": "canonical/Launchpad.canonical.txt",
     "status": "generated"
   },
   {
@@ -4593,6 +6868,17 @@
     "status": "empty-no-facts"
   },
   {
+    "name": "Let's Encrypt",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Let's Encrypt.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "LiTV",
     "categories": [
       "Media Intl"
@@ -4623,6 +6909,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Liberty Times.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "LibreWolf",
+    "categories": [
+      "Browsers"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/LibreWolf.canonical.txt",
     "status": "generated"
   },
   {
@@ -4659,6 +6956,17 @@
     "status": "generated"
   },
   {
+    "name": "Lihkg",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Lihkg.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Likee",
     "categories": [
       "Media Intl"
@@ -4667,6 +6975,17 @@
     "suffix": 12,
     "domain_rules": 35,
     "path": "canonical/Likee.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Limelight",
+    "categories": [
+      "CDN"
+    ],
+    "exact": 0,
+    "suffix": 8,
+    "domain_rules": 8,
+    "path": "canonical/Limelight.canonical.txt",
     "status": "generated"
   },
   {
@@ -4692,6 +7011,28 @@
     "status": "generated"
   },
   {
+    "name": "Linux",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Linux.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Linux DO",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Linux DO.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "LivePerson",
     "categories": [
       "AI Intl"
@@ -4700,6 +7041,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/LivePerson.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Livejournal",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Livejournal.canonical.txt",
     "status": "generated"
   },
   {
@@ -4744,6 +7096,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Londonreal.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Longbridge",
+    "categories": [
+      "Finance"
+    ],
+    "exact": 0,
+    "suffix": 11,
+    "domain_rules": 11,
+    "path": "canonical/Longbridge.canonical.txt",
     "status": "generated"
   },
   {
@@ -4802,6 +7165,17 @@
     "status": "generated"
   },
   {
+    "name": "MDN",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 1,
+    "suffix": 8,
+    "domain_rules": 9,
+    "path": "canonical/MDN.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "MEXC",
     "categories": [
       "Crypto"
@@ -4844,6 +7218,17 @@
     "domain_rules": 0,
     "path": "canonical/Macquarie AU.canonical.txt",
     "status": "empty-no-facts"
+  },
+  {
+    "name": "Mailcom",
+    "categories": [
+      "Communication"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Mailcom.canonical.txt",
+    "status": "generated"
   },
   {
     "name": "Mainichi Shimbun",
@@ -4967,6 +7352,17 @@
     "status": "generated"
   },
   {
+    "name": "Matrix",
+    "categories": [
+      "Communication"
+    ],
+    "exact": 0,
+    "suffix": 9,
+    "domain_rules": 9,
+    "path": "canonical/Matrix.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Matrix Element",
     "categories": [
       "Social Intl"
@@ -5055,6 +7451,17 @@
     "status": "generated"
   },
   {
+    "name": "Mega",
+    "categories": [
+      "Cloud Storage"
+    ],
+    "exact": 0,
+    "suffix": 7,
+    "domain_rules": 7,
+    "path": "canonical/Mega.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Meituan",
     "categories": [
       "China-Native"
@@ -5088,6 +7495,17 @@
     "status": "empty-no-facts"
   },
   {
+    "name": "Meta",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 3,
+    "suffix": 552,
+    "domain_rules": 555,
+    "path": "canonical/Meta.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Meta AI",
     "categories": [
       "AI Intl"
@@ -5118,6 +7536,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/MetaMask.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Metabrainz",
+    "categories": [
+      "Organizations"
+    ],
+    "exact": 0,
+    "suffix": 8,
+    "domain_rules": 8,
+    "path": "canonical/Metabrainz.canonical.txt",
     "status": "generated"
   },
   {
@@ -5154,13 +7583,24 @@
     "status": "generated"
   },
   {
+    "name": "Microsoft",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 20,
+    "suffix": 492,
+    "domain_rules": 512,
+    "path": "canonical/Microsoft.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Microsoft CN",
     "categories": [
       "Foreign Direct"
     ],
-    "exact": 0,
+    "exact": 14,
     "suffix": 101,
-    "domain_rules": 101,
+    "domain_rules": 115,
     "path": "canonical/Microsoft CN.canonical.txt",
     "status": "generated"
   },
@@ -5173,6 +7613,29 @@
     "suffix": 4,
     "domain_rules": 7,
     "path": "canonical/Microsoft Copilot.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Microsoft Developer Services",
+    "categories": [
+      "Brand Services",
+      "Developer"
+    ],
+    "exact": 18,
+    "suffix": 55,
+    "domain_rules": 73,
+    "path": "canonical/Microsoft Developer Services.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Microsoft PKI",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 5,
+    "suffix": 1,
+    "domain_rules": 6,
+    "path": "canonical/Microsoft PKI.canonical.txt",
     "status": "generated"
   },
   {
@@ -5209,6 +7672,17 @@
     "status": "generated"
   },
   {
+    "name": "Miniso",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 32,
+    "domain_rules": 32,
+    "path": "canonical/Miniso.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Misskey",
     "categories": [
       "Social Intl"
@@ -5242,6 +7716,17 @@
     "status": "generated"
   },
   {
+    "name": "Mit",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Mit.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Mixi",
     "categories": [
       "Social Intl"
@@ -5264,6 +7749,28 @@
     "status": "generated"
   },
   {
+    "name": "Mobile01",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Mobile01.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Mocha",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Mocha.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Modrinth",
     "categories": [
       "Games Intl"
@@ -5283,6 +7790,17 @@
     "suffix": 6,
     "domain_rules": 6,
     "path": "canonical/Mojang.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Momo",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Momo.canonical.txt",
     "status": "generated"
   },
   {
@@ -5341,6 +7859,17 @@
     "status": "generated"
   },
   {
+    "name": "Mongodb",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Mongodb.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Monzo GB",
     "categories": [
       "Banks"
@@ -5363,6 +7892,17 @@
     "status": "generated"
   },
   {
+    "name": "Mozilla",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 2,
+    "suffix": 65,
+    "domain_rules": 67,
+    "path": "canonical/Mozilla.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Mudvod",
     "categories": [
       "Media Intl"
@@ -5371,6 +7911,17 @@
     "suffix": 10,
     "domain_rules": 10,
     "path": "canonical/Mudvod.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Muji",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 7,
+    "domain_rules": 7,
+    "path": "canonical/Muji.canonical.txt",
     "status": "generated"
   },
   {
@@ -5387,7 +7938,8 @@
   {
     "name": "N26 DE",
     "categories": [
-      "Banks"
+      "Banks",
+      "Finance"
     ],
     "exact": 0,
     "suffix": 3,
@@ -5451,6 +8003,17 @@
     "status": "generated"
   },
   {
+    "name": "NIST",
+    "categories": [
+      "Organizations"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/NIST.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "NPR",
     "categories": [
       "News Intl"
@@ -5459,6 +8022,39 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/NPR.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "NTP",
+    "categories": [
+      "NTP"
+    ],
+    "exact": 55,
+    "suffix": 35,
+    "domain_rules": 90,
+    "path": "canonical/NTP.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "NVIDIA",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 2,
+    "suffix": 57,
+    "domain_rules": 59,
+    "path": "canonical/NVIDIA.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "NVIDIA CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 1,
+    "suffix": 3,
+    "domain_rules": 4,
+    "path": "canonical/NVIDIA CN.canonical.txt",
     "status": "generated"
   },
   {
@@ -5649,6 +8245,28 @@
     "status": "generated"
   },
   {
+    "name": "Nginx",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Nginx.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Nicegram",
+    "categories": [
+      "Communication"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Nicegram.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Niconico",
     "categories": [
       "Media Intl"
@@ -5657,6 +8275,17 @@
     "suffix": 10,
     "domain_rules": 10,
     "path": "canonical/Niconico.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Nike",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 176,
+    "domain_rules": 176,
+    "path": "canonical/Nike.canonical.txt",
     "status": "generated"
   },
   {
@@ -5715,6 +8344,72 @@
     "status": "generated"
   },
   {
+    "name": "Nixos",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 1,
+    "suffix": 12,
+    "domain_rules": 13,
+    "path": "canonical/Nixos.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "No-IP",
+    "categories": [
+      "DDNS"
+    ],
+    "exact": 0,
+    "suffix": 83,
+    "domain_rules": 83,
+    "path": "canonical/No-IP.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "NodeSeek",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 7,
+    "domain_rules": 7,
+    "path": "canonical/NodeSeek.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Nodejs",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Nodejs.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Nordstrom",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Nordstrom.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Notion",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 7,
+    "domain_rules": 7,
+    "path": "canonical/Notion.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Now",
     "categories": [
       "Media Intl",
@@ -5724,6 +8419,17 @@
     "suffix": 6,
     "domain_rules": 6,
     "path": "canonical/Now.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Npmjs",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Npmjs.canonical.txt",
     "status": "generated"
   },
   {
@@ -5826,6 +8532,17 @@
     "status": "generated"
   },
   {
+    "name": "Oculus",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 17,
+    "domain_rules": 17,
+    "path": "canonical/Oculus.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Okko",
     "categories": [
       "Media Intl"
@@ -5859,6 +8576,18 @@
     "status": "generated"
   },
   {
+    "name": "OneDrive",
+    "categories": [
+      "Brand Services",
+      "Cloud Storage"
+    ],
+    "exact": 0,
+    "suffix": 11,
+    "domain_rules": 11,
+    "path": "canonical/OneDrive.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "OneKey",
     "categories": [
       "Crypto"
@@ -5867,6 +8596,17 @@
     "suffix": 3,
     "domain_rules": 4,
     "path": "canonical/OneKey.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Ookla Speedtest",
+    "categories": [
+      "Speedtest"
+    ],
+    "exact": 1,
+    "suffix": 18,
+    "domain_rules": 19,
+    "path": "canonical/Ookla Speedtest.canonical.txt",
     "status": "generated"
   },
   {
@@ -5903,6 +8643,39 @@
     "status": "generated"
   },
   {
+    "name": "OpenSpeedTest",
+    "categories": [
+      "Speedtest"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/OpenSpeedTest.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "OpenStreetMap",
+    "categories": [
+      "Organizations"
+    ],
+    "exact": 0,
+    "suffix": 9,
+    "domain_rules": 9,
+    "path": "canonical/OpenStreetMap.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Openjsfoundation",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 1,
+    "suffix": 11,
+    "domain_rules": 12,
+    "path": "canonical/Openjsfoundation.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Openrec",
     "categories": [
       "Media Intl"
@@ -5911,6 +8684,39 @@
     "suffix": 1,
     "domain_rules": 2,
     "path": "canonical/Openrec.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Openwrt",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Openwrt.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Oracle",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 19,
+    "domain_rules": 19,
+    "path": "canonical/Oracle.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Organizations",
+    "categories": [
+      "Organizations"
+    ],
+    "exact": 1,
+    "suffix": 121,
+    "domain_rules": 122,
+    "path": "canonical/Organizations.canonical.txt",
     "status": "generated"
   },
   {
@@ -5925,6 +8731,17 @@
     "status": "generated"
   },
   {
+    "name": "Oup",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 29,
+    "domain_rules": 29,
+    "path": "canonical/Oup.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Overcast",
     "categories": [
       "Media Intl"
@@ -5933,6 +8750,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Overcast.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Ozon",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 45,
+    "domain_rules": 45,
+    "path": "canonical/Ozon.canonical.txt",
     "status": "generated"
   },
   {
@@ -5991,6 +8819,17 @@
     "status": "generated"
   },
   {
+    "name": "Pagecdn",
+    "categories": [
+      "CDN"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Pagecdn.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "PancakeSwap",
     "categories": [
       "Crypto"
@@ -6032,6 +8871,28 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Paramount Plus.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Paskoocheh",
+    "categories": [
+      "Organizations"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Paskoocheh.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Password Managers",
+    "categories": [
+      "Password Managers"
+    ],
+    "exact": 1,
+    "suffix": 31,
+    "domain_rules": 32,
+    "path": "canonical/Password Managers.canonical.txt",
     "status": "generated"
   },
   {
@@ -6134,6 +8995,17 @@
     "status": "generated"
   },
   {
+    "name": "Pchome",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 1,
+    "suffix": 11,
+    "domain_rules": 12,
+    "path": "canonical/Pchome.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Peacock",
     "categories": [
       "Media Intl"
@@ -6142,6 +9014,28 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Peacock.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Peppy",
+    "categories": [
+      "Organizations"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Peppy.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Perl",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 5,
+    "domain_rules": 5,
+    "path": "canonical/Perl.canonical.txt",
     "status": "generated"
   },
   {
@@ -6186,6 +9080,17 @@
     "suffix": 0,
     "domain_rules": 1,
     "path": "canonical/Pika.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Pikpak",
+    "categories": [
+      "Cloud Storage"
+    ],
+    "exact": 0,
+    "suffix": 6,
+    "domain_rules": 6,
+    "path": "canonical/Pikpak.canonical.txt",
     "status": "generated"
   },
   {
@@ -6244,6 +9149,17 @@
     "status": "generated"
   },
   {
+    "name": "Pixnet",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 9,
+    "domain_rules": 9,
+    "path": "canonical/Pixnet.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "PlayStation",
     "categories": [
       "Games Intl"
@@ -6290,7 +9206,8 @@
   {
     "name": "Poe",
     "categories": [
-      "AI Intl"
+      "AI Intl",
+      "Forums"
     ],
     "exact": 0,
     "suffix": 2,
@@ -6354,6 +9271,28 @@
     "status": "generated"
   },
   {
+    "name": "Polymer",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Polymer.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Polyu",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 5,
+    "domain_rules": 5,
+    "path": "canonical/Polyu.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Prime Video",
     "categories": [
       "Media Intl"
@@ -6409,6 +9348,39 @@
     "status": "generated"
   },
   {
+    "name": "Proquest",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Proquest.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Protonmail",
+    "categories": [
+      "Communication"
+    ],
+    "exact": 0,
+    "suffix": 9,
+    "domain_rules": 9,
+    "path": "canonical/Protonmail.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Ptt",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Ptt.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Public IPFS Gateways",
     "categories": [
       "Crypto"
@@ -6428,6 +9400,39 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Public.com.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Python",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 6,
+    "domain_rules": 6,
+    "path": "canonical/Python.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "QNAP",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/QNAP.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "QNAP CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/QNAP CN.canonical.txt",
     "status": "generated"
   },
   {
@@ -6475,6 +9480,39 @@
     "status": "generated"
   },
   {
+    "name": "Qt",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Qt.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Qualcomm",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 1,
+    "suffix": 40,
+    "domain_rules": 41,
+    "path": "canonical/Qualcomm.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Qualcomm CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 1,
+    "suffix": 5,
+    "domain_rules": 6,
+    "path": "canonical/Qualcomm CN.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Quark CueMe",
     "categories": [
       "China-Native"
@@ -6499,6 +9537,7 @@
   {
     "name": "Quora",
     "categories": [
+      "Forums",
       "Social Intl"
     ],
     "exact": 1,
@@ -6618,6 +9657,17 @@
     "status": "generated"
   },
   {
+    "name": "Rakuten",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 30,
+    "domain_rules": 30,
+    "path": "canonical/Rakuten.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Rakuten Bank JP",
     "categories": [
       "Banks"
@@ -6637,6 +9687,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Raydium.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Readthedocs",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Readthedocs.canonical.txt",
     "status": "generated"
   },
   {
@@ -6664,12 +9725,35 @@
   {
     "name": "Reddit",
     "categories": [
+      "Forums",
       "Social Intl"
     ],
     "exact": 0,
     "suffix": 12,
     "domain_rules": 12,
     "path": "canonical/Reddit.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Redhat",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Redhat.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Redis",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Redis.canonical.txt",
     "status": "generated"
   },
   {
@@ -6703,6 +9787,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Remitly.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Remote Control",
+    "categories": [
+      "Remote Control"
+    ],
+    "exact": 2,
+    "suffix": 5,
+    "domain_rules": 7,
+    "path": "canonical/Remote Control.canonical.txt",
     "status": "generated"
   },
   {
@@ -6860,9 +9955,21 @@
     "status": "generated"
   },
   {
+    "name": "Ruby",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Ruby.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Ruleoflaw",
     "categories": [
-      "News Intl"
+      "News Intl",
+      "Organizations"
     ],
     "exact": 0,
     "suffix": 2,
@@ -6879,6 +9986,39 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Runway.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Rust",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Rust.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Ruten",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Ruten.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Rutracker",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 9,
+    "domain_rules": 9,
+    "path": "canonical/Rutracker.canonical.txt",
     "status": "generated"
   },
   {
@@ -6970,6 +10110,17 @@
     "status": "generated"
   },
   {
+    "name": "Salesforce",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 41,
+    "domain_rules": 41,
+    "path": "canonical/Salesforce.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "SambaNova",
     "categories": [
       "AI Intl"
@@ -6981,13 +10132,24 @@
     "status": "generated"
   },
   {
+    "name": "Samsung",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 21,
+    "domain_rules": 21,
+    "path": "canonical/Samsung.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Samsung CN",
     "categories": [
       "Foreign Direct"
     ],
-    "exact": 0,
+    "exact": 2,
     "suffix": 2,
-    "domain_rules": 2,
+    "domain_rules": 4,
     "path": "canonical/Samsung CN.canonical.txt",
     "status": "generated"
   },
@@ -7038,12 +10200,24 @@
   {
     "name": "Sberbank RU",
     "categories": [
-      "Banks"
+      "Banks",
+      "Finance"
     ],
     "exact": 0,
     "suffix": 15,
     "domain_rules": 15,
     "path": "canonical/Sberbank RU.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Scala",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Scala.canonical.txt",
     "status": "generated"
   },
   {
@@ -7080,6 +10254,50 @@
     "status": "generated"
   },
   {
+    "name": "Schwab",
+    "categories": [
+      "Finance"
+    ],
+    "exact": 0,
+    "suffix": 9,
+    "domain_rules": 9,
+    "path": "canonical/Schwab.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Sci",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Sci.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Sci Hub",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 6,
+    "domain_rules": 6,
+    "path": "canonical/Sci Hub.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Sciencedirect",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Sciencedirect.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Scotiabank CA",
     "categories": [
       "Banks"
@@ -7099,6 +10317,28 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/SeQura.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Secom",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Secom.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Sectigo",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 16,
+    "domain_rules": 16,
+    "path": "canonical/Sectigo.canonical.txt",
     "status": "generated"
   },
   {
@@ -7179,6 +10419,17 @@
     "status": "generated"
   },
   {
+    "name": "Sentry",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Sentry.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Session Messenger",
     "categories": [
       "Social Intl"
@@ -7245,6 +10496,28 @@
     "status": "empty-no-facts"
   },
   {
+    "name": "Shopee",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 19,
+    "domain_rules": 19,
+    "path": "canonical/Shopee.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Shopify",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 8,
+    "domain_rules": 8,
+    "path": "canonical/Shopify.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Showtimeanytime",
     "categories": [
       "Media Intl"
@@ -7269,6 +10542,7 @@
   {
     "name": "Signal",
     "categories": [
+      "Communication",
       "Social Intl"
     ],
     "exact": 0,
@@ -7346,6 +10620,7 @@
   {
     "name": "Slack",
     "categories": [
+      "Communication",
       "Social Intl"
     ],
     "exact": 0,
@@ -7377,6 +10652,17 @@
     "status": "generated"
   },
   {
+    "name": "Snapcraft",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Snapcraft.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "SoFi US",
     "categories": [
       "Banks"
@@ -7393,8 +10679,8 @@
       "Social Intl"
     ],
     "exact": 14,
-    "suffix": 838,
-    "domain_rules": 852,
+    "suffix": 841,
+    "domain_rules": 855,
     "path": "canonical/Social Intl.canonical.txt",
     "status": "generated"
   },
@@ -7443,6 +10729,17 @@
     "status": "generated"
   },
   {
+    "name": "Sony",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 120,
+    "domain_rules": 120,
+    "path": "canonical/Sony.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Sony Bank JP",
     "categories": [
       "Banks"
@@ -7487,6 +10784,17 @@
     "status": "generated"
   },
   {
+    "name": "Sourceforge",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Sourceforge.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Sourcegraph Cody",
     "categories": [
       "AI Intl"
@@ -7496,6 +10804,50 @@
     "domain_rules": 0,
     "path": "canonical/Sourcegraph Cody.canonical.txt",
     "status": "empty-no-facts"
+  },
+  {
+    "name": "Sourcehut",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Sourcehut.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Soyjakparty",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Soyjakparty.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "SpaceX",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/SpaceX.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Speedtest",
+    "categories": [
+      "Speedtest"
+    ],
+    "exact": 2,
+    "suffix": 306,
+    "domain_rules": 308,
+    "path": "canonical/Speedtest.canonical.txt",
+    "status": "generated"
   },
   {
     "name": "Splitit",
@@ -7517,6 +10869,17 @@
     "suffix": 18,
     "domain_rules": 25,
     "path": "canonical/Spotify.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Springer",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 5,
+    "domain_rules": 5,
+    "path": "canonical/Springer.canonical.txt",
     "status": "generated"
   },
   {
@@ -7542,6 +10905,17 @@
     "status": "generated"
   },
   {
+    "name": "Sslcom",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Sslcom.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Stability AI",
     "categories": [
       "AI Intl"
@@ -7555,12 +10929,24 @@
   {
     "name": "Stack Exchange",
     "categories": [
+      "Developer",
       "Social Intl"
     ],
     "exact": 0,
     "suffix": 25,
     "domain_rules": 25,
     "path": "canonical/Stack Exchange.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Stackpath",
+    "categories": [
+      "CDN"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Stackpath.canonical.txt",
     "status": "generated"
   },
   {
@@ -7597,6 +10983,17 @@
     "status": "empty-no-facts"
   },
   {
+    "name": "Standardchartered",
+    "categories": [
+      "Finance"
+    ],
+    "exact": 2,
+    "suffix": 1,
+    "domain_rules": 3,
+    "path": "canonical/Standardchartered.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Starbucks CN",
     "categories": [
       "Foreign Direct"
@@ -7605,6 +11002,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Starbucks CN.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Starfieldtech",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Starfieldtech.canonical.txt",
     "status": "generated"
   },
   {
@@ -7619,6 +11027,17 @@
     "status": "generated"
   },
   {
+    "name": "Starlink",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Starlink.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Starplus",
     "categories": [
       "Media Intl"
@@ -7627,6 +11046,17 @@
     "suffix": 6,
     "domain_rules": 6,
     "path": "canonical/Starplus.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Statuspage",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Statuspage.canonical.txt",
     "status": "generated"
   },
   {
@@ -7707,8 +11137,20 @@
     "status": "generated"
   },
   {
+    "name": "Strikingly",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Strikingly.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Stripe",
     "categories": [
+      "Finance",
       "Payments Intl"
     ],
     "exact": 0,
@@ -7773,6 +11215,28 @@
     "status": "generated"
   },
   {
+    "name": "Suruga Ya",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Suruga Ya.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Swift",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Swift.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Swissquote",
     "categories": [
       "Finance Intl"
@@ -7781,6 +11245,61 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Swissquote.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Swisssign",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 31,
+    "domain_rules": 31,
+    "path": "canonical/Swisssign.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Symantec",
+    "categories": [
+      "Antivirus"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Symantec.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Symantec Pki",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 5,
+    "domain_rules": 5,
+    "path": "canonical/Symantec Pki.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Synology",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 18,
+    "domain_rules": 18,
+    "path": "canonical/Synology.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Synology CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Synology CN.canonical.txt",
     "status": "generated"
   },
   {
@@ -7872,6 +11391,17 @@
     "status": "generated"
   },
   {
+    "name": "Talkatone",
+    "categories": [
+      "VoIP"
+    ],
+    "exact": 0,
+    "suffix": 9,
+    "domain_rules": 9,
+    "path": "canonical/Talkatone.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Tamara",
     "categories": [
       "Payments Intl"
@@ -7949,9 +11479,32 @@
     "status": "generated"
   },
   {
+    "name": "Target",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Target.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Taylorfrancis",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Taylorfrancis.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Tbank Ru RU",
     "categories": [
-      "Banks"
+      "Banks",
+      "Finance"
     ],
     "exact": 0,
     "suffix": 110,
@@ -7962,6 +11515,7 @@
   {
     "name": "TeamSpeak",
     "categories": [
+      "Communication",
       "Social Intl"
     ],
     "exact": 0,
@@ -7971,14 +11525,70 @@
     "status": "generated"
   },
   {
+    "name": "TeamViewer",
+    "categories": [
+      "Remote Control"
+    ],
+    "exact": 2,
+    "suffix": 2,
+    "domain_rules": 4,
+    "path": "canonical/TeamViewer.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Tech Media",
+    "categories": [
+      "Tech Media"
+    ],
+    "exact": 0,
+    "suffix": 25,
+    "domain_rules": 25,
+    "path": "canonical/Tech Media.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Technogym",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 8,
+    "domain_rules": 8,
+    "path": "canonical/Technogym.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Telegram",
     "categories": [
+      "Communication",
       "Social Intl"
     ],
     "exact": 0,
     "suffix": 19,
     "domain_rules": 19,
     "path": "canonical/Telegram.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Telekom",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Telekom.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Temp Mail",
+    "categories": [
+      "Communication"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Temp Mail.canonical.txt",
     "status": "generated"
   },
   {
@@ -8081,6 +11691,39 @@
     "status": "generated"
   },
   {
+    "name": "Terabox",
+    "categories": [
+      "Cloud Storage"
+    ],
+    "exact": 0,
+    "suffix": 7,
+    "domain_rules": 7,
+    "path": "canonical/Terabox.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Termux",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Termux.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Tesla",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 7,
+    "domain_rules": 7,
+    "path": "canonical/Tesla.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Tesla CN",
     "categories": [
       "Foreign Direct"
@@ -8089,6 +11732,17 @@
     "suffix": 4,
     "domain_rules": 4,
     "path": "canonical/Tesla CN.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Test IPv6",
+    "categories": [
+      "IP Check"
+    ],
+    "exact": 0,
+    "suffix": 35,
+    "domain_rules": 35,
+    "path": "canonical/Test IPv6.canonical.txt",
     "status": "generated"
   },
   {
@@ -8158,6 +11812,17 @@
     "status": "generated"
   },
   {
+    "name": "Thelinuxfoundation",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 1,
+    "suffix": 15,
+    "domain_rules": 16,
+    "path": "canonical/Thelinuxfoundation.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Thesun",
     "categories": [
       "News Intl"
@@ -8171,7 +11836,8 @@
   {
     "name": "Thetype",
     "categories": [
-      "News Intl"
+      "News Intl",
+      "Tech Media"
     ],
     "exact": 0,
     "suffix": 2,
@@ -8268,6 +11934,17 @@
     "status": "generated"
   },
   {
+    "name": "Tilda",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 6,
+    "domain_rules": 6,
+    "path": "canonical/Tilda.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Time",
     "categories": [
       "News Intl"
@@ -8342,6 +12019,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Tonkeeper.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Tor Project",
+    "categories": [
+      "Browsers"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Tor Project.canonical.txt",
     "status": "generated"
   },
   {
@@ -8433,6 +12121,17 @@
     "status": "generated"
   },
   {
+    "name": "Trello",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Trello.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Trezor",
     "categories": [
       "Crypto"
@@ -8510,6 +12209,17 @@
     "status": "generated"
   },
   {
+    "name": "Trustwave",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Trustwave.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Tubi",
     "categories": [
       "News Intl"
@@ -8565,6 +12275,17 @@
     "status": "generated"
   },
   {
+    "name": "Twca",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Twca.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Twisto",
     "categories": [
       "Payments Intl"
@@ -8584,6 +12305,17 @@
     "suffix": 8,
     "domain_rules": 35,
     "path": "canonical/Twitch.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Typekit",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Typekit.canonical.txt",
     "status": "generated"
   },
   {
@@ -8653,6 +12385,17 @@
     "status": "generated"
   },
   {
+    "name": "Ubuntu",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Ubuntu.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Udio",
     "categories": [
       "AI Intl"
@@ -8697,6 +12440,17 @@
     "status": "generated"
   },
   {
+    "name": "Unity",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Unity.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Unity CN",
     "categories": [
       "Foreign Direct"
@@ -8705,6 +12459,17 @@
     "suffix": 4,
     "domain_rules": 4,
     "path": "canonical/Unity CN.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Uoliv",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Uoliv.canonical.txt",
     "status": "generated"
   },
   {
@@ -8719,6 +12484,28 @@
     "status": "generated"
   },
   {
+    "name": "Usersdrive",
+    "categories": [
+      "Cloud Storage"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Usersdrive.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "V8",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/V8.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "VK",
     "categories": [
       "Social Intl"
@@ -8727,6 +12514,17 @@
     "suffix": 38,
     "domain_rules": 38,
     "path": "canonical/VK.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "VMware",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 1,
+    "suffix": 102,
+    "domain_rules": 103,
+    "path": "canonical/VMware.canonical.txt",
     "status": "generated"
   },
   {
@@ -8796,8 +12594,21 @@
     "status": "generated"
   },
   {
+    "name": "Verisign Pki",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 50,
+    "domain_rules": 50,
+    "path": "canonical/Verisign Pki.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Viber",
     "categories": [
+      "Communication",
+      "E-commerce",
       "Social Intl"
     ],
     "exact": 0,
@@ -8884,6 +12695,28 @@
     "status": "generated"
   },
   {
+    "name": "VoIP",
+    "categories": [
+      "VoIP"
+    ],
+    "exact": 0,
+    "suffix": 9,
+    "domain_rules": 9,
+    "path": "canonical/VoIP.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Vodafone",
+    "categories": [
+      "Certificates"
+    ],
+    "exact": 0,
+    "suffix": 11,
+    "domain_rules": 11,
+    "path": "canonical/Vodafone.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Volcengine",
     "categories": [
       "China-Native"
@@ -8914,6 +12747,28 @@
     "suffix": 16,
     "domain_rules": 16,
     "path": "canonical/Voxmedia.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Vrcdn",
+    "categories": [
+      "CDN"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Vrcdn.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Vultr",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Vultr.canonical.txt",
     "status": "generated"
   },
   {
@@ -8969,6 +12824,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Wallhaven.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Walmart",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 9,
+    "domain_rules": 9,
+    "path": "canonical/Walmart.canonical.txt",
     "status": "generated"
   },
   {
@@ -9046,6 +12912,39 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Wealthify.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Web Archive",
+    "categories": [
+      "Web Archive"
+    ],
+    "exact": 0,
+    "suffix": 18,
+    "domain_rules": 18,
+    "path": "canonical/Web Archive.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Webex",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 15,
+    "domain_rules": 15,
+    "path": "canonical/Webex.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Webflow",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Webflow.canonical.txt",
     "status": "generated"
   },
   {
@@ -9150,12 +13049,35 @@
   {
     "name": "WhatsApp",
     "categories": [
+      "Communication",
       "Social Intl"
     ],
     "exact": 0,
     "suffix": 11,
     "domain_rules": 11,
     "path": "canonical/WhatsApp.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Wildberries",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 99,
+    "domain_rules": 99,
+    "path": "canonical/Wildberries.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Windows Update CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 3,
+    "suffix": 0,
+    "domain_rules": 3,
+    "path": "canonical/Windows Update CN.canonical.txt",
     "status": "generated"
   },
   {
@@ -9183,6 +13105,7 @@
   {
     "name": "Wise",
     "categories": [
+      "Finance",
       "Payments Intl"
     ],
     "exact": 0,
@@ -9194,12 +13117,46 @@
   {
     "name": "Wisekey",
     "categories": [
+      "Certificates",
       "Crypto"
     ],
     "exact": 0,
     "suffix": 4,
     "domain_rules": 4,
     "path": "canonical/Wisekey.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Wish",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Wish.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Wix",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 9,
+    "domain_rules": 9,
+    "path": "canonical/Wix.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Wordpress",
+    "categories": [
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 10,
+    "domain_rules": 10,
+    "path": "canonical/Wordpress.canonical.txt",
     "status": "generated"
   },
   {
@@ -9269,6 +13226,17 @@
     "status": "generated"
   },
   {
+    "name": "XDA",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/XDA.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "XE",
     "categories": [
       "Payments Intl"
@@ -9293,6 +13261,7 @@
   {
     "name": "Xbox",
     "categories": [
+      "Brand Services",
       "Games Intl"
     ],
     "exact": 1,
@@ -9368,6 +13337,28 @@
     "status": "generated"
   },
   {
+    "name": "Yahoo",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 1,
+    "suffix": 167,
+    "domain_rules": 168,
+    "path": "canonical/Yahoo.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Yahoo CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Yahoo CN.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Yazui AI",
     "categories": [
       "China-Native"
@@ -9381,7 +13372,8 @@
   {
     "name": "Ycombinator",
     "categories": [
-      "News Intl"
+      "News Intl",
+      "Tech Media"
     ],
     "exact": 0,
     "suffix": 2,
@@ -9475,6 +13467,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Youku Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Z Library",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 0,
+    "suffix": 48,
+    "domain_rules": 48,
+    "path": "canonical/Z Library.canonical.txt",
     "status": "generated"
   },
   {
@@ -9607,6 +13610,39 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Zip.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Zoho",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 13,
+    "domain_rules": 13,
+    "path": "canonical/Zoho.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Zoom",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Zoom.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Zoom CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Zoom CN.canonical.txt",
     "status": "generated"
   },
   {
@@ -10809,6 +14845,28 @@
     "status": "generated"
   },
   {
+    "name": "iCloud",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 46,
+    "domain_rules": 46,
+    "path": "canonical/iCloud.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "iCloud Private Relay",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/iCloud Private Relay.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "iFAST Global Bank",
     "categories": [
       "Banks"
@@ -10993,6 +15051,17 @@
     "suffix": 43,
     "domain_rules": 43,
     "path": "canonical/jlc.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "jsDelivr",
+    "categories": [
+      "CDN"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/jsDelivr.canonical.txt",
     "status": "generated"
   },
   {
@@ -11471,7 +15540,8 @@
   {
     "name": "osu",
     "categories": [
-      "Games Intl"
+      "Games Intl",
+      "Organizations"
     ],
     "exact": 9,
     "suffix": 0,

@@ -1,0 +1,29 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 21
+
+domain_set:
+  - crl.pki.goog
+  - crls.pki.goog
+  - dl.google.com
+  - dl.l.google.com
+  - fonts.googleapis.com
+  - fonts.gstatic.com
+  - googleapis-cn.com
+  - googleapps-cn.com
+  - gstatic-cn.com
+  - gvt1-cn.com
+  - gvt2-cn.com
+  - ocsp.pki.goog
+  - pki-goog.l.google.com
+
+domain_suffix_set:
+  - g.cn
+  - ggpht.cn
+  - gkecnapps.cn
+  - google.cn
+  - googleapis.cn
+  - googlecnapps.cn
+  - gstatic.cn
+  - gstaticcnapps.cn

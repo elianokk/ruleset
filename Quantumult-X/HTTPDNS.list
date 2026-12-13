@@ -1,0 +1,52 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 47
+
+host-suffix,apidns.kwd.inkuai.com,reject
+host-suffix,dns.jd.com,reject
+host-suffix,dns.qiyipic.iqiyi.com,reject
+host-suffix,dns.weibo.cn,reject
+host-suffix,dns.weixin.qq.com,reject
+host-suffix,doh.iqiyi.com,reject
+host-suffix,doh.ptqy.gitv.tv,reject
+host-suffix,dotserver.douyucdn.cn,reject
+host-suffix,hdns.ksyun.com,reject
+host-suffix,httpdns-api.aliyuncs.com,reject
+host-suffix,httpdns-browser.platform.dbankcloud.cn,reject
+host-suffix,httpdns-sc.aliyuncs.com,reject
+host-suffix,httpdns-sdk.n.netease.com,reject
+host-suffix,httpdns.alicdn.com,reject
+host-suffix,httpdns.baidu.com,reject
+host-suffix,httpdns.baidubce.com,reject
+host-suffix,httpdns.bcelive.com,reject
+host-suffix,httpdns.bilivideo.com,reject
+host-suffix,httpdns.browser.miui.com,reject
+host-suffix,httpdns.c.cdnhwc2.com,reject
+host-suffix,httpdns.cctv.com,reject
+host-suffix,httpdns.danuoyi.tbcache.com,reject
+host-suffix,httpdns.gslb.yy.com,reject
+host-suffix,httpdns.huaweicloud.com,reject
+host-suffix,httpdns.kg.qq.com,reject
+host-suffix,httpdns.kwd.inkuai.com,reject
+host-suffix,httpdns.meituan.com,reject
+host-suffix,httpdns.music.163.com,reject
+host-suffix,httpdns.n.netease.com,reject
+host-suffix,httpdns.n.shifen.com,reject
+host-suffix,httpdns.ocloud.heytapmobi.com,reject
+host-suffix,httpdns.ocloud.oppomobile.com,reject
+host-suffix,httpdns.platform.dbankcloud.cn,reject
+host-suffix,httpdns.platform.dbankcloud.com,reject
+host-suffix,httpdns.pro,reject
+host-suffix,httpdns.push.heytapmobi.com,reject
+host-suffix,httpdns.push.oppomobile.com,reject
+host-suffix,httpdns.volcengineapi.com,reject
+host-suffix,httpdns.yunxindns.com,reject
+host-suffix,httpdns.zhihu.com,reject
+host-suffix,httpdns.zybang.com,reject
+host-suffix,httpdns1.cc.cdnhwc5.com,reject
+host-suffix,httpdnsmultiapivip.meituan.com,reject
+host-suffix,httpdnsvip.meituan.com,reject
+host-suffix,httpsdns.baidu.com,reject
+host-suffix,lofter.httpdns.c.163.com,reject
+host-suffix,music.httpdns.c.163.com,reject

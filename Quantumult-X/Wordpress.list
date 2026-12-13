@@ -1,0 +1,15 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 10
+
+host-suffix,videopress.com,proxy
+host-suffix,w.org,proxy
+host-suffix,wordcamp.org,proxy
+host-suffix,wordpress.com,proxy
+host-suffix,wordpress.net,proxy
+host-suffix,wordpress.org,proxy
+host-suffix,wordpress.tv,proxy
+host-suffix,wp-themes.com,proxy
+host-suffix,wp.com,proxy
+host-suffix,wpvip.com,proxy

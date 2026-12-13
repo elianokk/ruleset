@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+host-suffix,xda-cdn.com,proxy
+host-suffix,xda-developers.com,proxy
+host-suffix,xdaforums.com,proxy
+host-suffix,xdaimages.com,proxy

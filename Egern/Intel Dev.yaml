@@ -1,0 +1,23 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 17
+
+domain_suffix_set:
+  - 01.org
+  - acpica.com
+  - clearlinux.org
+  - hyperscan.io
+  - intellinuxgraphics.com
+  - intellinuxgraphics.net
+  - oneapi.com
+  - oneapi.io
+  - opencas.io
+  - opendroneid.org
+  - openvino.ai
+  - openvinotoolkit.org
+  - ospray.net
+  - ospray.org
+  - renderingtoolkit.org
+  - snap-telemetry.io
+  - universalscalablefirmware.org

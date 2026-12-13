@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/12
-# Rule Count: 863
+# Updated: 2026/12/13
+# Rule Count: 866
 
 domain_set:
   - discord-attachments-uploads-prd.storage.googleapis.com
@@ -358,6 +358,7 @@ domain_suffix_set:
   - fbinc.com
   - fbinnovation.com
   - fbmarketing.com
+  - fbmessenger.com
   - fbreg.com
   - fbrpms.com
   - fbsbx.com
@@ -535,6 +536,7 @@ domain_suffix_set:
   - lnkd.in
   - lnstagram-help.com
   - login-account.net
+  - m.me
   - maniakey.homes
   - markzuckerberg.com
   - mastodon.online
@@ -578,6 +580,7 @@ domain_suffix_set:
   - my.weibo.com
   - myfbfans.com
   - myteamspeak.com
+  - nbabot.net
   - newsfeed.com
   - nextstop.com
   - nhncorp.jp

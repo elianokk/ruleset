@@ -1,0 +1,23 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 17
+
+domain_suffix_set:
+  - addthiscdn.com
+  - ateam-oracle.com
+  - bronto.com
+  - covid19-rx.org
+  - covid19rx.org
+  - custhelp.com
+  - java
+  - java.com
+  - java.net
+  - oracle
+  - oracle.com
+  - oraclecloud.com
+  - oraclefoundation.org
+  - oracleimg.com
+  - oracleinfinity.io
+  - sun.com
+  - virtualbox.org

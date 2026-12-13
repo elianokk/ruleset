@@ -1,0 +1,22 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 16
+
+domain_suffix_set:
+  - aoc.cat
+  - catcert.cat
+  - comodoca.com
+  - comodoca2.com
+  - comodoca3.com
+  - comodoca4.com
+  - enterprisessl.com
+  - hackerguardian.com
+  - incommon-rsa.org
+  - instantssl.com
+  - netsolssl.com
+  - optimumssl.com
+  - positivessl.com
+  - sectigo.com
+  - trust-provider.com
+  - usertrust.com

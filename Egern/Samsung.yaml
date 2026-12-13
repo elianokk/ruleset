@@ -1,0 +1,27 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 21
+
+domain_suffix_set:
+  - galaxyappstore.com
+  - galaxymobile.jp
+  - game-platform.net
+  - knoxemm.com
+  - ospserver.net
+  - samsung
+  - samsung.com
+  - samsungapps.com
+  - samsungcloud.com
+  - samsungconsent.com
+  - samsungdm.com
+  - samsunggalaxyfriends.com
+  - samsunghealth.com
+  - samsungiotcloud.com
+  - samsungiots.com
+  - samsungknox.com
+  - samsungosp.com
+  - samsungqbe.com
+  - samsungrs.com
+  - smartthings.com
+  - xn--cg4bki

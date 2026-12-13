@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 7
+
+domain_suffix_set:
+  - 22112211.xyz
+  - deepflood.com
+  - nodeget.com
+  - nodeimage.com
+  - nodequality.com
+  - nodeseek.com
+  - nodeseek.org

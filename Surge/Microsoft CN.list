@@ -1,8 +1,22 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 101
+# Updated: 2026/12/13
+# Rule Count: 115
 
+DOMAIN,21vbc.com
+DOMAIN,21vbluecloud.com
+DOMAIN,21vbluecloud.net
+DOMAIN,bj1.api.bing.com
+DOMAIN,cn.bing.com
+DOMAIN,cn.bing.net
+DOMAIN,cn.mm.bing.net
+DOMAIN,cn.windowssearch.com
+DOMAIN,ctldl.windowsupdate.com
+DOMAIN,ditu.live.com
+DOMAIN,dl.delivery.mp.microsoft.com
+DOMAIN,download.windowsupdate.com
+DOMAIN,o365cn.com
+DOMAIN,officecdn.microsoft.com
 DOMAIN-SUFFIX,aadrm.cn
 DOMAIN-SUFFIX,apihub-internal.cn
 DOMAIN-SUFFIX,appserviceenvironment.cn

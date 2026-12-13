@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 6
+
+domain_suffix_set:
+  - archlinux.de
+  - archlinux.org
+  - archlinux.page
+  - archlinuxarm.org
+  - archlinuxcn.org
+  - pkgbuild.com

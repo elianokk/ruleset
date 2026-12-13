@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+host,standchartbank.sc.omtrdc.net,proxy
+host,standchartbank.tt.omtrdc.net,proxy
+host-suffix,standardchartered.com,proxy

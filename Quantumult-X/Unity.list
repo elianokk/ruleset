@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+host-suffix,unity.com,proxy
+host-suffix,unity3d.com,proxy
+host-suffix,vivox.com,proxy

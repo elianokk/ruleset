@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 6
+
+host,bj1.api.bing.com,direct
+host,cn.bing.com,direct
+host,cn.bing.net,direct
+host,cn.mm.bing.net,direct
+host,ditu.live.com,direct
+host-suffix,bing.com.cn,direct

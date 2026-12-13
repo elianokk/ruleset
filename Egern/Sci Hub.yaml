@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 6
+
+domain_suffix_set:
+  - sci-hub.ee
+  - sci-hub.it.nf
+  - sci-hub.mksa.top
+  - sci-hub.se
+  - sci-hub.st
+  - sci.hubg.org

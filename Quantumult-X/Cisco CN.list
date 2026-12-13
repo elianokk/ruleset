@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+host-suffix,cisco.cn,direct
+host-suffix,cisco.com.cn,direct
+host-suffix,network-auth.cn,direct
+host-suffix,webex.com.cn,direct

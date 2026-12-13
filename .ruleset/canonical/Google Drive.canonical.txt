@@ -1,0 +1,2 @@
+DOMAIN-SUFFIX,drive.google.com
+DOMAIN-SUFFIX,drive.usercontent.google.com

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "clients1.google.com",
+        "pki.google.com",
+        "preprod-publicca.googleapis.com",
+        "publicca.googleapis.com"
+      ],
+      "domain_suffix": [
+        "pki.goog"
+      ]
+    }
+  ]
+}

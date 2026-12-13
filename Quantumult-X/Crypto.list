@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 317
+# Rule Count: 315
 
 host,alchemyapi.io,proxy
 host,ankr.com,proxy
@@ -34,8 +34,6 @@ host,www.compound.xyz,proxy
 host,www.hashkey.com,proxy
 host,www.helius.dev,proxy
 host,www.upbit.com,proxy
-host,zftksc.cdn-settings.appsflyersdk.com,proxy
-host,zftksc.launches.appsflyersdk.com,proxy
 host-suffix,1inch.io,proxy
 host-suffix,aave.com,proxy
 host-suffix,alchemy.com,proxy

@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+host,client-teamviewer-com.trafficmanager.net,proxy
+host,teamviewer.com.cdn.cloudflare.net,proxy
+host-suffix,teamviewer.com,proxy
+host-suffix,teamviewer.us,proxy

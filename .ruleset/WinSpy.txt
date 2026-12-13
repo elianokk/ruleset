@@ -1,0 +1,7 @@
+DOMAIN,js.monitor.azure.com
+DOMAIN-SUFFIX,applicationinsights.io
+DOMAIN-SUFFIX,applicationinsights.net
+DOMAIN-SUFFIX,aria.ms
+DOMAIN-SUFFIX,data.microsoft.com
+DOMAIN-SUFFIX,nelreports.net
+DOMAIN-SUFFIX,telemetry.microsoft.com

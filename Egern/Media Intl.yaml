@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 1130
+# Updated: 2026/12/13
+# Rule Count: 1126
 
 domain_set:
   - abematv.akamaized.net
@@ -109,10 +109,6 @@ domain_set:
   - pandora.com
   - pvr-hamivideo.cdn.hinet.net
   - q676790b.pmhcjk.com
-  - roovza-launches.appsflyersdk.com
-  - roovza.inapps.appsflyersdk.com
-  - roovza.launches.appsflyersdk.com
-  - roovza.skadsdk.appsflyersdk.com
   - scc-hamivideo.cdn.hinet.net
   - scc.ott.hinet.net
   - spotify.map.fastly.net

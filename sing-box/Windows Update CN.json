@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "ctldl.windowsupdate.com",
+        "dl.delivery.mp.microsoft.com",
+        "download.windowsupdate.com"
+      ]
+    }
+  ]
+}

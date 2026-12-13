@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 6
+
+host,qualcomm.cn.cdn.cloudflare.net,direct
+host-suffix,qceventscenter.com.cn,direct
+host-suffix,qualcomm.cn,direct
+host-suffix,qualcommventures.cn,direct
+host-suffix,snapdragon.cn,direct
+host-suffix,xtracloud.cn,direct

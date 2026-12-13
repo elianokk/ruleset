@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+host-suffix,lencr.org,proxy
+host-suffix,letsencrypt.com,proxy
+host-suffix,letsencrypt.org,proxy

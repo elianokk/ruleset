@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+host-suffix,fsdn.com,proxy
+host-suffix,sf.net,proxy
+host-suffix,sourceforge.com,proxy
+host-suffix,sourceforge.net,proxy

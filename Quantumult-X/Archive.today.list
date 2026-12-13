@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 7
+
+host-suffix,archive.fo,proxy
+host-suffix,archive.is,proxy
+host-suffix,archive.li,proxy
+host-suffix,archive.md,proxy
+host-suffix,archive.ph,proxy
+host-suffix,archive.today,proxy
+host-suffix,archive.vn,proxy

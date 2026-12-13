@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+DOMAIN-SUFFIX,accdn.com.cn
+DOMAIN-SUFFIX,akcdn.com.cn
+DOMAIN-SUFFIX,skycdn.com.cn

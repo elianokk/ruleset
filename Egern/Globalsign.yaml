@@ -1,0 +1,20 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 14
+
+domain_suffix_set:
+  - globalsign-media.com
+  - globalsign.be
+  - globalsign.ch
+  - globalsign.cloud
+  - globalsign.co.uk
+  - globalsign.com.au
+  - globalsign.com.br
+  - globalsign.com.hk
+  - globalsign.com.sg
+  - globalsign.es
+  - globalsign.eu
+  - globalsign.fr
+  - globalsign.net
+  - globalsign.nl

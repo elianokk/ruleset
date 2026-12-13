@@ -1,0 +1,120 @@
+"""Resolver connections and DNS policies are distinct. Never route by a DNS hint."""
+import hashlib
+import ipaddress
+import json
+import re
+from build import (BuildError, CACHE, ROOT, STATE, RULE_DOMAIN_RE, compact, compile_mrs,
+                   compile_srs, write_if_changed)
+
+FILES = {'DNS Accelerate CN': ('dnsmasq-china.conf', 90000),
+         'Apple DNS CN': ('apple.china.conf', 100), 'Google DNS CN': ('google.china.conf', 70),
+         'DNS Hijacking': ('bogus-nxdomain.china.conf', 80)}
+SOURCE = 'felixonmars/dnsmasq-china-list'
+DNS_IPS = {'DNS CN': ['119.29.29.29/32', '180.184.1.1/32', '180.184.2.2/32', '223.5.5.5/32', '223.6.6.6/32',
+                      '2400:3200::1/128', '2400:3200:baba::1/128', '2402:4e00::/128', '2402:4e00:1::/128'],
+           'DNS Intl': ['1.0.0.1/32', '1.1.1.1/32', '8.8.4.4/32', '8.8.8.8/32', '9.9.9.9/32']}
+DOT = {'dns.google', 'one.one.one.one', 'dns.quad9.net'}
+
+
+def endpoints(rows):
+    index = {r['name']: r for r in rows}
+    doh = index['DoH']
+    cn = index['DNS CN']
+    if not DOT <= doh['exact'] or cn['exact'] & doh['exact']:
+        raise BuildError('Review regional DNS CN / DoH endpoint changes')
+    cn.setdefault('ip_cidr', set()).update(DNS_IPS['DNS CN'])
+    for name, hosts, suffix in [('DNS Intl', doh['exact'], doh['suffix']), ('DoT', DOT, set())]:
+        if name in index:
+            raise BuildError('duplicate DNS route: ' + name)
+        rows.append({'name': name, 'output_name': name, 'categories': ['DNS services'],
+                     'routing': 'proxy', 'exact': set(hosts), 'suffix': set(suffix),
+                     'ip_cidr': set(DNS_IPS.get(name, []))})
+
+
+def parse(name, raw):
+    filename, minimum = FILES[name]
+    result = set()
+    for number, line in enumerate(raw.decode('utf-8-sig').splitlines(), 1):
+        line = line.partition('#')[0].strip()
+        if not line:
+            continue
+        if name == 'DNS Hijacking' and line.startswith('bogus-nxdomain='):
+            result.add(str(ipaddress.ip_address(line.partition('=')[2])))
+        else:
+            match = re.fullmatch(r'server=/([^/]+)/([^/]+)', line)
+            if name == 'DNS Hijacking' or not match or not RULE_DOMAIN_RE.fullmatch(match[1].lower()):
+                raise BuildError(f'{filename}:{number} invalid DNS policy')
+            ipaddress.ip_address(match[2])
+            result.add(match[1].lower())
+    if len(result) < minimum:
+        raise BuildError(f'{filename} has only {len(result)} entries')
+    return result
+
+
+def sync(fetch):
+    commit = json.loads(fetch(f'https://api.github.com/repos/{SOURCE}/commits/master'))['sha']
+    if not re.fullmatch('[a-f0-9]{40}', commit):
+        raise BuildError('invalid dnsmasq revision')
+    pending = {}
+    for name, (filename, _) in FILES.items():
+        remote = 'accelerated-domains.china.conf' if name == 'DNS Accelerate CN' else filename
+        raw = fetch(f'https://raw.githubusercontent.com/{SOURCE}/{commit}/{remote}')
+        values = parse(name, raw)
+        path = CACHE / filename
+        if path.exists() and len(values) < .90 * len(parse(name, path.read_bytes())):
+            raise BuildError('DNS source shrank over 10%: ' + filename)
+        pending[path] = raw
+    for path, data in pending.items():
+        write_if_changed(path, data)
+    lock = {'commit': commit, 'repository': SOURCE,
+            'sha256': {p.name: hashlib.sha256(raw).hexdigest() for p, raw in pending.items()}}
+    write_if_changed(CACHE/'dns-policy-lock.json', (json.dumps(lock, indent=2)+'\n').encode())
+    return lock
+
+
+def policy_values(name, blockers):
+    filename, _ = FILES[name]
+    raw = (CACHE/filename).read_bytes()
+    lock = json.loads((CACHE/'dns-policy-lock.json').read_text('utf-8'))
+    if hashlib.sha256(raw).hexdigest() != lock['sha256'][filename]:
+        raise BuildError('DNS policy snapshot mismatch: ' + filename)
+    values = parse(name, raw)
+    if name == 'DNS Hijacking':
+        return sorted(values)
+    # Drop explicit advertising/telemetry hosts, including those present in
+    # Apple's and Google's source. DNS resolution never overrides a REJECT.
+    from business_allow import load
+    from build import ancestors
+    business, _ = load()
+    # Do not force the resolver for mandatory exceptions or their direct
+    # parents (e.g. doubleclick.net) via the optional vendor overrides.
+    if name in {'Apple DNS CN', 'Google DNS CN'}:
+        values.difference_update(p for d in business for p in [d, *ancestors(d)])
+    filtered = {d for d in values if not any(b.declared_match(d) for b in blockers)}
+    return compact(set(), filtered)[1]
+
+
+def publish(blockers, mihomo, singbox, skip_compile=False):
+    directory = ROOT / 'DNS'
+    directory.mkdir(exist_ok=True)
+    report = {}
+    for name in FILES:
+        values = policy_values(name, blockers)
+        if name == 'DNS Hijacking':
+            data = ''.join('bogus-nxdomain=' + x + '\n' for x in values)
+            write_if_changed(directory/(name+'.conf'), data.encode())
+            report[name] = {'answers': len(values), 'files': [name+'.conf']}
+            continue
+        data = (json.dumps({'version': 2, 'rules': [{'domain_suffix': values}]}, indent=2)+'\n').encode()
+        write_if_changed(directory/(name+'.json'), data)
+        write_if_changed(directory/(name+'.txt'), ''.join('+.'+v+'\n' for v in values).encode())
+        if not skip_compile:
+            for ext, compiler, binary in [('.mrs', compile_mrs, mihomo), ('.srs', compile_srs, singbox)]:
+                path = directory/(name+ext)
+                compiler(binary, name, [], values, path)
+        report[name] = {'suffixes': len(values), 'files': [name+ext for ext in ('.txt','.json','.mrs','.srs')]}
+    if not skip_compile:
+        for record in report.values():
+            record['sha256'] = {f: hashlib.sha256((directory/f).read_bytes()).hexdigest() for f in record['files']}
+    write_if_changed(STATE/'dns-policy-report.json', (json.dumps(report, indent=2)+'\n').encode())
+    return report

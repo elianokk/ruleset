@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+host-suffix,getsentry.com,proxy
+host-suffix,sentry-cdn.com,proxy
+host-suffix,sentry.dev,proxy
+host-suffix,sentry.io,proxy

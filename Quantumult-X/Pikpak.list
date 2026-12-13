@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 6
+
+host-suffix,mypikpak.com,proxy
+host-suffix,mypikpak.net,proxy
+host-suffix,pickpackapp.com,proxy
+host-suffix,pikpak.io,proxy
+host-suffix,pikpak.me,proxy
+host-suffix,pikpakdrive.com,proxy

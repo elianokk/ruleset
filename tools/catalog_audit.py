@@ -18,12 +18,20 @@ def read_scopes(directory, names):
     return result
 
 
-def audit(scopes, brands, previous, dead):
+def audit(scopes, brands, previous, dead, blockers=()):
     # IP membership uses canonical networks. Only domains use suffix matching.
     domains = {n: {pair for pair in scope if pair[0] != 'ip'} for n, scope in scopes.items()}
     before = {n: {(k, v) for k, v in scope if k != 'ip' and v not in dead}
               for n, scope in previous.items()}
     losses = find_unexplained_shrink(before, domains)
+    moved = []
+    for entry in losses:
+        for fact in list(entry['removed']):
+            if any(b.declared_match(fact['value'], suffix=fact['kind']=='suffix') for b in blockers):
+                moved.append({'file':entry['file'], **fact})
+                entry['removed'].remove(fact)
+        entry['removed_count'] = len(entry['removed'])
+    losses = [e for e in losses if e['removed_count']]
     missing = []
     for brand in brands:
         name = brand['name']
@@ -39,7 +47,7 @@ def audit(scopes, brands, previous, dead):
     for name, scope in sorted(scopes.items()):
         if scope:
             groups[frozenset(scope)].append(name)
-    return {'direct_losses': losses, 'missing_products': missing,
+    return {'direct_losses': losses, 'moved_to_blocking': moved, 'missing_products': missing,
             'brands_checked': len(brands), 'products_checked': sum(len(b['products']) for b in brands),
             'identical_subscriptions': [names for names in groups.values() if len(names) > 1],
             'status': 'blocked' if losses or missing else 'passed'}

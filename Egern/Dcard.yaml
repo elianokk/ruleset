@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+domain_suffix_set:
+  - dcard.cc
+  - dcard.io
+  - dcard.link
+  - dcard.tw

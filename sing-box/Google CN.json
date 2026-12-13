@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "crl.pki.goog",
+        "crls.pki.goog",
+        "dl.google.com",
+        "dl.l.google.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
+        "googleapis-cn.com",
+        "googleapps-cn.com",
+        "gstatic-cn.com",
+        "gvt1-cn.com",
+        "gvt2-cn.com",
+        "ocsp.pki.goog",
+        "pki-goog.l.google.com"
+      ],
+      "domain_suffix": [
+        "g.cn",
+        "ggpht.cn",
+        "gkecnapps.cn",
+        "google.cn",
+        "googleapis.cn",
+        "googlecnapps.cn",
+        "gstatic.cn",
+        "gstaticcnapps.cn"
+      ]
+    }
+  ]
+}

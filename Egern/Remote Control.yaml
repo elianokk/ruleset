@@ -1,0 +1,15 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 7
+
+domain_set:
+  - client-teamviewer-com.trafficmanager.net
+  - teamviewer.com.cdn.cloudflare.net
+
+domain_suffix_set:
+  - anydesk.com
+  - nomachine.com
+  - rustdesk.com
+  - teamviewer.com
+  - teamviewer.us

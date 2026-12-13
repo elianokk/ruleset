@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+host-suffix,2ch.hk,proxy
+host-suffix,2ch.life,proxy
+host-suffix,2ch.org,proxy
+host-suffix,2ch.su,proxy

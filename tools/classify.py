@@ -369,6 +369,10 @@ for name, spec in FOREIGN_CN.items():
         picked.append(i)
     vals, uns = facts(picked, name)
     fd_services[name].extend(vals); fd_unsupported.extend(uns); fd_evidence.append({'name':name,'evidence':spec['evidence'],'portable_rules':len(vals)})
+# Keep the upstream record for each exception. A broad international suffix
+# still needs the CN subscription ahead of it in a first-match client.
+from regional import add_mainland
+mainland_report = add_mainland(s, BRANDS, fd_services, facts)
 foreign_flat=[x for vals in fd_services.values() for x in vals]
 foreign_keys={(x[0],x[1]) for x in foreign_flat}
 cn_native=[x for x in cnvals if (x[0],x[1]) not in foreign_keys and not under_roots(x[1], GLOBAL_AI_ROOTS)]
@@ -559,7 +563,7 @@ company_tags = {child for child, _, _ in s.includes['category-companies']}
 coverage = {'brands': brand_reports, 'company_tags': sorted(company_tags),
             'brand_candidates': sorted(company_tags - BRAND_NAMES_BY_TAG.keys()),
             'category_candidates': sorted(t for t in s.direct if t.startswith('category-')
-                                          and not any(t in names for names in CATEGORY_SOURCES.values()))}
+                                          and t != 'category-stun' and not any(t in names for names in CATEGORY_SOURCES.values()))}
 (out / 'brand-coverage.json').write_text(json.dumps(coverage, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 pending_canonical = {}
@@ -617,7 +621,11 @@ for tag in sorted(s.direct):
             if tag in spec.get('tags', []): output_names.add(regional_name(name))
     if tag in cn_source_tags and not tag.startswith(('category-', 'geolocation-')):
         output_names.add(regional_name(NATIVE_NAMES.get(MERGE_NATIVE.get(tag, tag), NATIVE_NAMES.get(tag, tag))))
-    if tag.startswith('category-') or tag.startswith('geolocation-'):
+    if tag == 'category-stun':
+        categories.add('Connectivity')
+        output_names.add('STUN')
+        disposition='generated-optional-route'
+    elif tag.startswith('category-') or tag.startswith('geolocation-'):
         disposition='category-container-expanded' if tag in {n for names in CATEGORY_SOURCES.values() for n in names} else ('geolocation-container-expanded' if tag == 'geolocation-cn' else 'container-or-out-of-scope')
     elif tag in BRAND_NAMES_BY_TAG:
         categories.add('Brand Bundles')
@@ -709,6 +717,7 @@ empty_status_legend = {
     'unexplained-empty': '当前数据无法解释空产物；必须进入审查清单，不能视为已核实无域名。'
 }
 (out/'classification-report.json').write_text(json.dumps({
+    'mainland_brands':mainland_report,
     'raw_records':len(s.rules),'parse_errors':s.errors,
     'category_files_scanned':sorted(n for n in s.direct if n.startswith('category-')),
     'source_tags':len(s.direct),'generated':sum(r['status']=='generated' for r in manifest),

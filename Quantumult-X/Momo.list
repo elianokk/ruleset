@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+host-suffix,momo.dm,proxy
+host-suffix,momo5188.com,proxy
+host-suffix,momomall.com.tw,proxy
+host-suffix,momoshop.com.tw,proxy

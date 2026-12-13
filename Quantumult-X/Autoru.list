@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 5
+
+host-suffix,apiauto.ru,proxy
+host-suffix,auto.ru,proxy
+host-suffix,autoru.me,proxy
+host-suffix,avto.ru,proxy
+host-suffix,cm.expert,proxy

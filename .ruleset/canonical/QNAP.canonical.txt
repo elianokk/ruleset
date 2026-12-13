@@ -1,0 +1,4 @@
+DOMAIN-SUFFIX,myqnapcloud.com
+DOMAIN-SUFFIX,qlink.to
+DOMAIN-SUFFIX,qnap.com
+DOMAIN-SUFFIX,qnapsupport.net

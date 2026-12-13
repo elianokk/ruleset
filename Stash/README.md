@@ -13,27 +13,124 @@
 | AI Intl | 278 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl-IP.mrs) | 2026/12/13 |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Games%20Intl.mrs) | 2026/12/11 |
 | News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/News-Intl.mrs) | 2026/12/12 |
-| Media Intl | 1,130 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Media%20Intl.mrs) | 2026/12/11 |
-| Social Intl | 863 | 国际社交、即时通信与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Social%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Social%20Intl-IP.mrs) | 2026/12/12 |
-| Payments Intl | 828 | 国际支付、收单、电子钱包与汇款服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Payments%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Payments%20Intl-IP.mrs) | 2026/12/13 |
-| Crypto | 317 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Crypto.mrs) | 2026/12/13 |
+| Media Intl | 1,126 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Media%20Intl.mrs) | 2026/12/13 |
+| Social Intl | 866 | 国际社交、即时通信与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Social%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Social%20Intl-IP.mrs) | 2026/12/13 |
+| Payments Intl | 827 | 国际支付、收单、电子钱包与汇款服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Payments%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Payments%20Intl-IP.mrs) | 2026/12/13 |
+| Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Crypto.mrs) | 2026/12/13 |
 | Banks | 625 | 各国和地区的知名银行服务，排除中国大陆 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Banks.mrs) | 2026/12/13 |
+
+## 🏷️ 品牌订阅
+
+| 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
+| :---: | :---: | :---: | :---: | :---: |
+| Google | 777 | Android、Firebase、Flutter、Gemini、Gmail、Golang、Google Account、Google Docs、Google Drive、Google FCM、Google News、Google Play、Google Scholar、Google Search、Google Trust Services、YouTube | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google.mrs) | 2026/12/13 |
+| Apple | 1,361 | Apple Developer、Apple Intelligence、Apple Music、Apple News、Apple Podcasts、Apple TV Plus、AppleUpdate、iCloud、iCloud Private Relay | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple.mrs) | 2026/12/13 |
+| Amazon | 189 | AWS、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Imdb、Kindle、Prime Video、Twitch | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Amazon.mrs) | 2026/12/13 |
+| Microsoft | 512 | Azure、Bing、GitHub、GitHub Copilot、LinkedIn、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、OneDrive、Xbox | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Microsoft.mrs) | 2026/12/13 |
+| Meta | 554 | Facebook、Facebook Dev、Facebook Messenger、Instagram、Meta AI、Oculus、Threads、WhatsApp | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Meta.mrs) | 2026/12/13 |
+| Sony | 120 | PlayStation、Sonypictures | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sony.mrs) | 2026/12/13 |
+| Adobe | 121 | Behance、Creative Cloud、Typekit | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Adobe.mrs) | 2026/12/13 |
+| Mozilla | 67 | Firefox、MDN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mozilla.mrs) | 2026/12/13 |
+| Atlassian | 10 | Bitbucket、Jira、Statuspage、Trello | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Atlassian.mrs) | 2026/12/13 |
+| Cisco | 117 | Webex | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cisco.mrs) | 2026/12/13 |
+| Oracle | 17 | AddThis、Java | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Oracle.mrs) | 2026/12/13 |
+| IBM | 20 | Hashicorp | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/IBM.mrs) | 2026/12/13 |
+| Broadcom | 104 | VMware | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Broadcom.mrs) | 2026/12/13 |
+| Samsung | 21 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Samsung.mrs) | 2026/12/13 |
+| Intel | 283 | Intel Dev | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Intel.mrs) | 2026/12/13 |
+| NVIDIA | 59 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/NVIDIA.mrs) | 2026/12/13 |
+| AMD | 4 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AMD.mrs) | 2026/12/13 |
+| Dell | 203 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dell.mrs) | 2026/12/13 |
+| HP | 157 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/HP.mrs) | 2026/12/13 |
+| Tesla | 7 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tesla.mrs) | 2026/12/13 |
+| Canon | 69 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Canon.mrs) | 2026/12/13 |
+| ASUS | 3 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ASUS.mrs) | 2026/12/13 |
+| LG | 10 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LG.mrs) | 2026/12/13 |
+| Qualcomm | 41 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Qualcomm.mrs) | 2026/12/13 |
+| Synology | 18 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Synology.mrs) | 2026/12/13 |
+| QNAP | 4 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/QNAP.mrs) | 2026/12/13 |
+| Cloudflare | 52 | Cloudflare AI Gateway、Cloudflare IPFS | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cloudflare.mrs) | 2026/12/13 |
+| Zoom | 2 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Zoom.mrs) | 2026/12/13 |
+| Notion | 7 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Notion.mrs) | 2026/12/13 |
+| Zoho | 13 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Zoho.mrs) | 2026/12/13 |
+| Salesforce | 41 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Salesforce.mrs) | 2026/12/13 |
+| Autodesk | 558 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Autodesk.mrs) | 2026/12/13 |
+| DigitalOcean | 6 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DigitalOcean.mrs) | 2026/12/13 |
+| Vultr | 1 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Vultr.mrs) | 2026/12/13 |
+| Hetzner | 14 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hetzner.mrs) | 2026/12/13 |
+| Akamai | 69 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Akamai.mrs) | 2026/12/13 |
+| Fastly | 9 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Fastly.mrs) | 2026/12/13 |
+| Yahoo | 168 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Yahoo.mrs) | 2026/12/13 |
+| SpaceX | 2 | Starlink | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SpaceX.mrs) | 2026/12/13 |
+
+先放 Business Allow，保留原业务线路。再放拦截、DNS CN、APNs、外国品牌中国区细则或 Foreign Direct，然后匹配产品、品牌和用途分类，最后放 China。例如 Windows Update CN → Microsoft，Twitch → Amazon。Gitlab 放在 China 前，可单独分流阿里云上的 GitLab 静态资源。同一主机下不同网页路径无法按域名分开。
+
+## 🧭 按业务用途
+
+| 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
+| :---: | :---: | :---: | :---: | :---: |
+| Developer | 659 | 开发者平台、代码托管、构建和软件开发服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Developer.mrs) | 2026/12/13 |
+| E-commerce | 1,200 | 国际电商、零售与购物平台 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/E-commerce.mrs) | 2026/12/13 |
+| Academic | 464 | 学术出版、论文检索与研究服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Academic.mrs) | 2026/12/13 |
+| Cloud Storage | 58 | 网盘、文件同步与云端存储服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cloud%20Storage.mrs) | 2026/12/13 |
+| Communication | 171 | 即时通信、协作与社区消息服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Communication.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Communication-IP.mrs) | 2026/12/13 |
+| Password Managers | 32 | 密码管理服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Password%20Managers.mrs) | 2026/12/13 |
+| Speedtest | 308 | 网络测速与测速节点 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Speedtest.mrs) | 2026/12/13 |
+| IP Check | 1,648 | 公网 IP、地理位置与 IPv6 检测 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/IP%20Check.mrs) | 2026/12/13 |
+| Remote Control | 7 | 远程桌面、协助与设备控制 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Remote%20Control.mrs) | 2026/12/13 |
+| Browsers | 37 | 浏览器与浏览器项目服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Browsers.mrs) | 2026/12/13 |
+| Forums | 112 | 论坛、问答与社区讨论 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Forums.mrs) | 2026/12/13 |
+| Game Downloads | 467 | 游戏安装包、补丁及客户端更新 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Game%20Downloads.mrs) | 2026/12/13 |
+| Android Downloads | 11 | Android 应用商店与安装包下载 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Android%20Downloads.mrs) | 2026/12/13 |
+| Web Archive | 18 | 网页存档与历史快照 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Web%20Archive.mrs) | 2026/12/13 |
+| Containers | 9 | 容器镜像仓库 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Containers.mrs) | 2026/12/13 |
+| Tech Media | 25 | 科技媒体与开发者资讯 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tech%20Media.mrs) | 2026/12/13 |
+| Finance | 812 | 券商、金融平台及部分银行与支付服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Finance.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Finance-IP.mrs) | 2026/12/13 |
+| Antivirus | 67 | 安全软件与病毒库服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Antivirus.mrs) | 2026/12/13 |
+| DDNS | 111 | 动态域名服务，可能包含用户自建站点 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DDNS.mrs) | 2026/12/13 |
+| VoIP | 7 | 网络电话服务，目前仅含 Talkatone | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/VoIP.mrs) | 2026/12/13 |
+| Emby | 83 | 上游收录的 Emby 媒体服务站点 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Emby.mrs) | 2026/12/13 |
+| Certificates | 227 | 证书颁发与证书状态服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Certificates.mrs) | 2026/12/13 |
+| CDN | 160 | 内容分发网络，可能影响使用共享节点的第三方站点 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CDN.mrs) | 2026/12/13 |
+| DoH | 118 | 加密 DNS 查询主机，保留已审核的国内直连入口 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DoH.mrs) | 2026/12/13 |
+| NTP | 90 | 网络时间同步服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/NTP.mrs) | 2026/12/13 |
+| Organizations | 122 | 非营利组织、基金会与开放项目 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Organizations.mrs) | 2026/12/13 |
 
 ## 🏠 直连集合
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 53,424 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-IP.mrs) | 2026/12/13 |
-| China-Native | 47,701 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native.mrs) | 2026/12/13 |
-| Foreign Direct | 294 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Foreign%20Direct.mrs) | 2026/12/11 |
+| China | 53,573 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-IP.mrs) | 2026/12/13 |
+| China-Native | 47,691 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native.mrs) | 2026/12/13 |
+| Foreign Direct | 453 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Foreign%20Direct.mrs) | 2026/12/13 |
+
+## 可选网络分流
+
+按需指定线路。两组都不属于隐私拦截。
+
+| 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
+| :---: | :---: | :---: | :---: | :---: |
+| PrivateTracker | 317 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/PrivateTracker.mrs) | 2026/12/13 |
+| STUN | 359 | 帮助语音、视频和联机应用检查连接，按域名匹配 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/STUN.mrs) | 2026/12/13 |
 
 ## 🛡️ 拦截集合
 
+先加载 Business Allow，保留业务线路。Privacy 包含 Trackers、Analytics、Telemetry 和 WinSpy，可选合集或细则。
+
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| pcdn | 170 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pcdn.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pcdn.mrs) | 2026/12/11 |
-| Ads | 983 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.mrs) | 2026/12/13 |
-| Telemetry | 45 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Telemetry.mrs) | 2026/12/11 |
+| Business Allow | 28 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Business%20Allow.mrs) | 2026/12/12 |
+| pcdn | 170 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pcdn.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pcdn.mrs) | 2026/12/13 |
+| Ads | 4,485 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.mrs) | 2026/12/13 |
+| Trackers | 1,358 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trackers.mrs) | 2026/12/13 |
+| Analytics | 55 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Analytics.mrs) | 2026/12/13 |
+| Telemetry | 243 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Telemetry.mrs) | 2026/12/13 |
+| WinSpy | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/WinSpy.mrs) | 2026/12/13 |
+| HTTPDNS | 47 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/HTTPDNS.mrs) | 2026/12/13 |
+| Hijacking | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hijacking.mrs) | 2026/12/13 |
+| Privacy | 1,610 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Privacy.mrs) | 2026/12/13 |
+
+[DNS 加速清单与异常应答过滤](../DNS/README.md) 仅用于解析设置。
 
 ## 📋 平台细则
 
@@ -42,13 +139,16 @@
 | 115 | 14 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/115.mrs) | 2026/12/11 |
 | 17zuoye | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/17zuoye.mrs) | 2026/12/11 |
 | 1inch | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/1inch.mrs) | 2026/12/11 |
+| 2Ch | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/2Ch.mrs) | 2026/12/13 |
 | 2K Games | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/2K%20Games.mrs) | 2026/12/11 |
 | 360 Nami AI | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/360%20Nami%20AI.mrs) | 2026/12/11 |
 | 36kr | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/36kr.mrs) | 2026/12/11 |
 | 4399 | 63 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/4399.mrs) | 2026/12/11 |
 | 4chan | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/4chan.mrs) | 2026/12/11 |
+| 4Plebs | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/4Plebs.mrs) | 2026/12/13 |
 | 51job | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/51job.mrs) | 2026/12/11 |
 | 58tongcheng | 47 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/58tongcheng.mrs) | 2026/12/11 |
+| 5Ch | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/5Ch.mrs) | 2026/12/13 |
 | 6Park | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/6Park.mrs) | 2026/12/11 |
 | 7Tv | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/7Tv.mrs) | 2026/12/11 |
 | 800best | 29 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/800best.mrs) | 2026/12/11 |
@@ -63,21 +163,28 @@
 | ABN AMRO NL | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ABN%20AMRO%20NL.mrs) | 2026/12/11 |
 | Ace Money Transfer | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ace%20Money%20Transfer.mrs) | 2026/12/13 |
 | acfun | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/acfun.mrs) | 2026/12/11 |
+| Actalis | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Actalis.mrs) | 2026/12/13 |
 | Activision | 21 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Activision.mrs) | 2026/12/11 |
 | Activision Blizzard | 52 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Activision%20Blizzard.mrs) | 2026/12/11 |
+| AddThis | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AddThis.mrs) | 2026/12/13 |
+| Adidas | 87 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Adidas.mrs) | 2026/12/13 |
 | Adidas CN | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Adidas%20CN.mrs) | 2026/12/11 |
+| Adobe CN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Adobe%20CN.mrs) | 2026/12/13 |
 | Adyen | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Adyen.mrs) | 2026/12/11 |
 | afdian | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/afdian.mrs) | 2026/12/11 |
 | Affirm | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Affirm.mrs) | 2026/12/13 |
 | AFP | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AFP.mrs) | 2026/12/11 |
 | Afterpay | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Afterpay.mrs) | 2026/12/13 |
+| Agilebits | 15 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Agilebits.mrs) | 2026/12/13 |
 | agora | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/agora.mrs) | 2026/12/11 |
 | aiqicha | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/aiqicha.mrs) | 2026/12/11 |
+| Airbnb | 82 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Airbnb.mrs) | 2026/12/13 |
 | airchina | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/airchina.mrs) | 2026/12/11 |
 | Airwallex | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Airwallex.mrs) | 2026/12/13 |
 | aisiku | 14 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/aisiku.mrs) | 2026/12/11 |
 | aixcoder | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/aixcoder.mrs) | 2026/12/11 |
 | AJ Bell | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AJ%20Bell.mrs) | 2026/12/13 |
+| Akamai CN | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Akamai%20CN.mrs) | 2026/12/13 |
 | akiko | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/akiko.mrs) | 2026/12/11 |
 | Al Jazeera | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Al%20Jazeera.mrs) | 2026/12/11 |
 | Alchemy | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alchemy.mrs) | 2026/12/13 |
@@ -91,10 +198,16 @@
 | aliyun-drive | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/aliyun-drive.mrs) | 2026/12/11 |
 | Alma | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alma.mrs) | 2026/12/13 |
 | amap | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/amap.mrs) | 2026/12/11 |
+| Amazon CN | 51 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Amazon%20CN.mrs) | 2026/12/13 |
 | Amazon Luna | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Amazon%20Luna.mrs) | 2026/12/11 |
 | Amazon Music | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Amazon%20Music.mrs) | 2026/12/11 |
 | Amazon Pay | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Amazon%20Pay.mrs) | 2026/12/11 |
+| Amazon Trust | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Amazon%20Trust.mrs) | 2026/12/13 |
 | AMC | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AMC.mrs) | 2026/12/11 |
+| AMD CN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AMD%20CN.mrs) | 2026/12/13 |
+| Amp | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Amp.mrs) | 2026/12/13 |
+| Anaconda | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Anaconda.mrs) | 2026/12/13 |
+| Android | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Android.mrs) | 2026/12/13 |
 | Anime | 21 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Anime.mrs) | 2026/12/11 |
 | anker | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/anker.mrs) | 2026/12/11 |
 | Ankr | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ankr.mrs) | 2026/12/11 |
@@ -102,10 +215,16 @@
 | Anthropic | 27 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Anthropic.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Anthropic-IP.mrs) | 2026/12/13 |
 | ANZ AU | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ANZ%20AU.mrs) | 2026/12/11 |
 | AP News | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AP%20News.mrs) | 2026/12/11 |
+| Apa | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apa.mrs) | 2026/12/13 |
 | apifox | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/apifox.mrs) | 2026/12/11 |
 | apipost | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/apipost.mrs) | 2026/12/11 |
+| APKCombo | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/APKCombo.mrs) | 2026/12/13 |
+| APKMirror | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/APKMirror.mrs) | 2026/12/13 |
+| APKPure | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/APKPure.mrs) | 2026/12/13 |
 | APNs | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/APNs.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/APNs-IP.mrs) | 2026/12/12 |
-| Apple CN | 60 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple%20CN.mrs) | 2026/12/11 |
+| Apple CDN CN | 37 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple%20CDN%20CN.mrs) | 2026/12/13 |
+| Apple CN | 121 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple%20CN.mrs) | 2026/12/13 |
+| Apple Developer | 33 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple%20Developer.mrs) | 2026/12/13 |
 | Apple Intelligence | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple%20Intelligence.mrs) | 2026/12/11 |
 | Apple Music | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple%20Music.mrs) | 2026/12/11 |
 | Apple News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple%20News.mrs) | 2026/12/11 |
@@ -115,18 +234,26 @@
 | AppleUpdate | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AppleUpdate.mrs) | 2026/12/13 |
 | applysquare | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/applysquare.mrs) | 2026/12/11 |
 | Arbiscan | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Arbiscan.mrs) | 2026/12/13 |
+| Archive.today | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Archive.today.mrs) | 2026/12/13 |
 | Archiveofourown | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Archiveofourown.mrs) | 2026/12/11 |
+| Archlinux | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Archlinux.mrs) | 2026/12/13 |
 | ArtStation | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ArtStation.mrs) | 2026/12/11 |
 | Asahi Shimbun | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Asahi%20Shimbun.mrs) | 2026/12/11 |
 | askdiandian | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/askdiandian.mrs) | 2026/12/11 |
 | Asproex | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Asproex.mrs) | 2026/12/11 |
+| ASUS CN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ASUS%20CN.mrs) | 2026/12/13 |
 | Atlantic Money | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Atlantic%20Money.mrs) | 2026/12/13 |
 | Attwatchtv | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Attwatchtv.mrs) | 2026/12/11 |
 | Audible | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Audible.mrs) | 2026/12/11 |
 | Augment Code | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Augment%20Code.mrs) | 2026/12/11 |
+| Autoru | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Autoru.mrs) | 2026/12/13 |
 | auxgroup | 24 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/auxgroup.mrs) | 2026/12/11 |
+| Avito | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Avito.mrs) | 2026/12/13 |
+| AWS | 51 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AWS.mrs) | 2026/12/13 |
 | AWS CN | 26 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AWS%20CN.mrs) | 2026/12/11 |
 | Axios | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Axios.mrs) | 2026/12/11 |
+| Azure | 62 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Azure.mrs) | 2026/12/13 |
+| Azure CN | 65 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Azure%20CN.mrs) | 2026/12/13 |
 | b3log | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/b3log.mrs) | 2026/12/11 |
 | Backpack Exchange | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Backpack%20Exchange.mrs) | 2026/12/13 |
 | Backpack Wallet | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Backpack%20Wallet.mrs) | 2026/12/13 |
@@ -150,7 +277,9 @@
 | Basescan | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Basescan.mrs) | 2026/12/13 |
 | BattlEye | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/BattlEye.mrs) | 2026/12/11 |
 | BBC | 28 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/BBC.mrs) | 2026/12/12 |
+| Behance | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Behance.mrs) | 2026/12/13 |
 | beisen | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/beisen.mrs) | 2026/12/11 |
+| Bestbuy | 79 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bestbuy.mrs) | 2026/12/13 |
 | Bestchange | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bestchange.mrs) | 2026/12/11 |
 | bestore | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/bestore.mrs) | 2026/12/11 |
 | bestv | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/bestv.mrs) | 2026/12/11 |
@@ -158,9 +287,12 @@
 | Bilibili | 49 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bilibili.mrs) | 2026/12/11 |
 | Bilibili Intl | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bilibili%20Intl.mrs) | 2026/12/11 |
 | Billie | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Billie.mrs) | 2026/12/13 |
-| Binance | 48 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Binance.mrs) | 2026/12/13 |
+| Binance | 46 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Binance.mrs) | 2026/12/13 |
+| Bing | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bing.mrs) | 2026/12/13 |
+| Bing CN | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bing%20CN.mrs) | 2026/12/13 |
 | Birdeye | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Birdeye.mrs) | 2026/12/13 |
 | bitauto | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/bitauto.mrs) | 2026/12/11 |
+| Bitbucket | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bitbucket.mrs) | 2026/12/13 |
 | Bitcoin | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bitcoin.mrs) | 2026/12/11 |
 | Bitfinex | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bitfinex.mrs) | 2026/12/11 |
 | bitFlyer | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/bitFlyer.mrs) | 2026/12/11 |
@@ -169,6 +301,7 @@
 | Bitsquare | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bitsquare.mrs) | 2026/12/11 |
 | Bitstamp | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bitstamp.mrs) | 2026/12/11 |
 | Bitunix | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bitunix.mrs) | 2026/12/13 |
+| Bitwarden | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bitwarden.mrs) | 2026/12/13 |
 | bjyouth | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/bjyouth.mrs) | 2026/12/11 |
 | Black Forest Labs | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Black%20Forest%20Labs.mrs) | 2026/12/11 |
 | Blizzard | 25 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Blizzard.mrs) | 2026/12/11 |
@@ -182,23 +315,30 @@
 | BOCHK HK | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/BOCHK%20HK.mrs) | 2026/12/11 |
 | Bohemia Interactive | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bohemia%20Interactive.mrs) | 2026/12/11 |
 | Bolt | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bolt.mrs) | 2026/12/11 |
+| Booking | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Booking.mrs) | 2026/12/13 |
+| Books | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Books.mrs) | 2026/12/13 |
 | Boomerang | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Boomerang.mrs) | 2026/12/11 |
 | Boosteroid | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Boosteroid.mrs) | 2026/12/11 |
 | bootcdn | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/bootcdn.mrs) | 2026/12/11 |
+| Bootstrap | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bootstrap.mrs) | 2026/12/13 |
 | Boxun | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Boxun.mrs) | 2026/12/11 |
 | Braintree | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Braintree.mrs) | 2026/12/11 |
+| Braveux | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Braveux.mrs) | 2026/12/13 |
+| Broadcom CN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Broadcom%20CN.mrs) | 2026/12/13 |
 | BscScan | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/BscScan.mrs) | 2026/12/13 |
 | Bunq NL | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bunq%20NL.mrs) | 2026/12/13 |
 | Bushiroad | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bushiroad.mrs) | 2026/12/11 |
-| Business Allow | 28 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Business%20Allow.mrs) | 2026/12/12 |
 | Business Insider | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Business%20Insider.mrs) | 2026/12/11 |
+| Buypass | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Buypass.mrs) | 2026/12/13 |
 | Bybit | 25 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bybit.mrs) | 2026/12/13 |
 | ByteDance | 845 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ByteDance.mrs) | 2026/12/11 |
 | ByteDance AI Intl | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ByteDance%20AI%20Intl.mrs) | 2026/12/11 |
 | C-SPAN | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/C-SPAN.mrs) | 2026/12/11 |
 | Cabletv | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cabletv.mrs) | 2026/12/11 |
 | cainiao | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/cainiao.mrs) | 2026/12/11 |
+| Cambridge | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cambridge.mrs) | 2026/12/13 |
 | Canon CN | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Canon%20CN.mrs) | 2026/12/11 |
+| Canonical | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Canonical.mrs) | 2026/12/13 |
 | Capcom | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Capcom.mrs) | 2026/12/11 |
 | Capital One US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Capital%20One%20US.mrs) | 2026/12/11 |
 | capitalonline | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/capitalonline.mrs) | 2026/12/11 |
@@ -211,7 +351,11 @@
 | CCB KR | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CCB%20KR.mrs) | 2026/12/11 |
 | cctv | 46 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/cctv.mrs) | 2026/12/11 |
 | CD Projekt | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CD%20Projekt.mrs) | 2026/12/11 |
+| Cdn77 | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cdn77.mrs) | 2026/12/13 |
+| Ceno | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ceno.mrs) | 2026/12/13 |
 | Cerebras | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cerebras.mrs) | 2026/12/11 |
+| Certinomis | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Certinomis.mrs) | 2026/12/13 |
+| Certum | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Certum.mrs) | 2026/12/13 |
 | Chainlink | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Chainlink.mrs) | 2026/12/11 |
 | Chainlist | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Chainlist.mrs) | 2026/12/13 |
 | changyou | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/changyou.mrs) | 2026/12/11 |
@@ -235,18 +379,25 @@
 | chinaunicom | 20 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/chinaunicom.mrs) | 2026/12/11 |
 | chinaz | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/chinaz.mrs) | 2026/12/11 |
 | Chip | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Chip.mrs) | 2026/12/13 |
+| Cian | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cian.mrs) | 2026/12/13 |
 | CIBC CA | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CIBC%20CA.mrs) | 2026/12/11 |
+| Cisco CN | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cisco%20CN.mrs) | 2026/12/13 |
 | Citi HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Citi%20HK.mrs) | 2026/12/11 |
 | Citibank CN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Citibank%20CN.mrs) | 2026/12/11 |
 | Citibank US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Citibank%20US.mrs) | 2026/12/11 |
 | CITIC Bank | 14 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CITIC%20Bank.mrs) | 2026/12/11 |
 | CITIC Bank International | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CITIC%20Bank%20International.mrs) | 2026/12/11 |
+| Cityu Hk | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cityu%20Hk.mrs) | 2026/12/13 |
 | Civitai | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Civitai.mrs) | 2026/12/11 |
 | ciweimao | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ciweimao.mrs) | 2026/12/11 |
+| Ck101 | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ck101.mrs) | 2026/12/13 |
+| Clarivate | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Clarivate.mrs) | 2026/12/13 |
 | ClawHub Mirror | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ClawHub%20Mirror.mrs) | 2026/12/11 |
 | Clearpay | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Clearpay.mrs) | 2026/12/13 |
 | Cloudflare AI Gateway | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cloudflare%20AI%20Gateway.mrs) | 2026/12/11 |
 | Cloudflare CN | 18 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cloudflare%20CN.mrs) | 2026/12/11 |
+| Cloudflare IPFS | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cloudflare%20IPFS.mrs) | 2026/12/13 |
+| Cloudns | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cloudns.mrs) | 2026/12/13 |
 | Clubhouse | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Clubhouse.mrs) | 2026/12/11 |
 | CMB Wing Lung | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CMB%20Wing%20Lung.mrs) | 2026/12/11 |
 | CNA TW | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CNA%20TW.mrs) | 2026/12/11 |
@@ -256,6 +407,7 @@
 | cnblogs | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/cnblogs.mrs) | 2026/12/11 |
 | cnki | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/cnki.mrs) | 2026/12/11 |
 | CNN | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CNN.mrs) | 2026/12/11 |
+| Codeberg | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Codeberg.mrs) | 2026/12/13 |
 | CodeRabbit | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CodeRabbit.mrs) | 2026/12/11 |
 | coding | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/coding.mrs) | 2026/12/11 |
 | Cohere | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cohere.mrs) | 2026/12/11 |
@@ -267,17 +419,25 @@
 | Comfy | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Comfy.mrs) | 2026/12/11 |
 | ComfyUI Launcher | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ComfyUI%20Launcher.mrs) | 2026/12/11 |
 | Commonwealth Bank AU | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Commonwealth%20Bank%20AU.mrs) | 2026/12/11 |
+| Comodo | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Comodo.mrs) | 2026/12/13 |
 | Compound | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Compound.mrs) | 2026/12/11 |
 | coolapk | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/coolapk.mrs) | 2026/12/11 |
 | Copymanga | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Copymanga.mrs) | 2026/12/11 |
 | Cosmos Network | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cosmos%20Network.mrs) | 2026/12/13 |
+| Costco | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Costco.mrs) | 2026/12/13 |
+| Coupang | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Coupang.mrs) | 2026/12/13 |
 | cowlevel | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/cowlevel.mrs) | 2026/12/11 |
 | cowtransfer | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/cowtransfer.mrs) | 2026/12/11 |
 | Coze Intl | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Coze%20Intl.mrs) | 2026/12/11 |
+| Craigslist | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Craigslist.mrs) | 2026/12/13 |
+| Creative Cloud | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Creative%20Cloud.mrs) | 2026/12/13 |
+| Creativecommons | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Creativecommons.mrs) | 2026/12/13 |
 | Crypto.com | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Crypto.com.mrs) | 2026/12/11 |
 | csdn | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/csdn.mrs) | 2026/12/11 |
+| Csis | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Csis.mrs) | 2026/12/13 |
 | Ctrip | 29 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ctrip.mrs) | 2026/12/11 |
 | ctyun | 67 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ctyun.mrs) | 2026/12/11 |
+| Cuhk | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cuhk.mrs) | 2026/12/13 |
 | Currencies Direct | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Currencies%20Direct.mrs) | 2026/12/13 |
 | CurrencyFair | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CurrencyFair.mrs) | 2026/12/13 |
 | Current | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Current.mrs) | 2026/12/13 |
@@ -286,16 +446,20 @@
 | Cursor | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cursor.mrs) | 2026/12/11 |
 | Curve Card | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Curve%20Card.mrs) | 2026/12/13 |
 | Curve Finance | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Curve%20Finance.mrs) | 2026/12/11 |
+| Cybertrust | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cybertrust.mrs) | 2026/12/13 |
 | Cygames | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cygames.mrs) | 2026/12/11 |
 | Dailymail | 17 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dailymail.mrs) | 2026/12/11 |
 | Dailymotion | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dailymotion.mrs) | 2026/12/11 |
 | Dandanplay | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dandanplay.mrs) | 2026/12/11 |
 | Dandanzan | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dandanzan.mrs) | 2026/12/11 |
 | dangdang | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/dangdang.mrs) | 2026/12/11 |
+| Dart | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dart.mrs) | 2026/12/13 |
 | DAZN | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DAZN.mrs) | 2026/12/11 |
 | DBS HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DBS%20HK.mrs) | 2026/12/11 |
 | DBS SG | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DBS%20SG.mrs) | 2026/12/11 |
+| Dcard | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dcard.mrs) | 2026/12/13 |
 | ddmaicai | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ddmaicai.mrs) | 2026/12/11 |
+| Debian | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Debian.mrs) | 2026/12/13 |
 | dedao | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/dedao.mrs) | 2026/12/11 |
 | deepin | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/deepin.mrs) | 2026/12/11 |
 | DeepSeek | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DeepSeek.mrs) | 2026/12/11 |
@@ -314,10 +478,12 @@
 | DexScreener | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DexScreener.mrs) | 2026/12/13 |
 | DiDi | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DiDi.mrs) | 2026/12/11 |
 | Dify Intl | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dify%20Intl.mrs) | 2026/12/11 |
+| Digicert | 72 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Digicert.mrs) | 2026/12/13 |
 | Diners Club | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Diners%20Club.mrs) | 2026/12/11 |
 | dingdatech | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/dingdatech.mrs) | 2026/12/11 |
 | dingtalk | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/dingtalk.mrs) | 2026/12/11 |
 | Discord | 28 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Discord.mrs) | 2026/12/11 |
+| Discourse | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Discourse.mrs) | 2026/12/13 |
 | Discover Payments | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Discover%20Payments.mrs) | 2026/12/11 |
 | Discovery Plus | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Discovery%20Plus.mrs) | 2026/12/11 |
 | discuz | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/discuz.mrs) | 2026/12/11 |
@@ -325,34 +491,56 @@
 | Disney Plus | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Disney%20Plus.mrs) | 2026/12/11 |
 | dji | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/dji.mrs) | 2026/12/11 |
 | Dlsite | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dlsite.mrs) | 2026/12/11 |
-| DNS CN | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DNS%20CN.mrs) | 2026/12/13 |
+| DMM | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DMM.mrs) | 2026/12/13 |
+| Dmm Porn | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dmm%20Porn.mrs) | 2026/12/13 |
+| DNS CN | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DNS%20CN.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DNS%20CN-IP.mrs) | 2026/12/13 |
+| DNS Intl | 123 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DNS%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DNS%20Intl-IP.mrs) | 2026/12/13 |
 | dnspod | 14 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/dnspod.mrs) | 2026/12/11 |
+| Docker | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Docker.mrs) | 2026/12/13 |
+| Doi | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Doi.mrs) | 2026/12/13 |
 | Dola | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dola.mrs) | 2026/12/11 |
 | dongchedi | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/dongchedi.mrs) | 2026/12/11 |
 | dongjiao | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/dongjiao.mrs) | 2026/12/11 |
+| DoT | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DoT.mrs) | 2026/12/13 |
 | Douban | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Douban.mrs) | 2026/12/11 |
 | Doubao | 33 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Doubao.mrs) | 2026/12/11 |
 | Douyin | 71 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Douyin.mrs) | 2026/12/11 |
 | douyu | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/douyu.mrs) | 2026/12/11 |
 | Dowjones | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dowjones.mrs) | 2026/12/11 |
+| Dropbox | 25 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dropbox.mrs) | 2026/12/13 |
+| Drweb | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Drweb.mrs) | 2026/12/13 |
+| Dslreports | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dslreports.mrs) | 2026/12/13 |
 | DUI AI | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DUI%20AI.mrs) | 2026/12/11 |
 | duitang | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/duitang.mrs) | 2026/12/11 |
 | Dune Analytics | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dune%20Analytics.mrs) | 2026/12/11 |
 | duowan | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/duowan.mrs) | 2026/12/11 |
 | dwion | 14 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/dwion.mrs) | 2026/12/11 |
 | dYdX | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/dYdX.mrs) | 2026/12/11 |
+| Dynu | 21 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dynu.mrs) | 2026/12/13 |
+| Dzen | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dzen.mrs) | 2026/12/13 |
 | EA | 163 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/EA.mrs) | 2026/12/11 |
 | eastmoney | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/eastmoney.mrs) | 2026/12/11 |
 | Easy Anti-Cheat | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Easy%20Anti-Cheat.mrs) | 2026/12/11 |
+| Ebay | 324 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ebay.mrs) | 2026/12/13 |
+| Ebuyer | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ebuyer.mrs) | 2026/12/13 |
+| Eduhk | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Eduhk.mrs) | 2026/12/13 |
+| Electron | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Electron.mrs) | 2026/12/13 |
 | Eleme | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Eleme.mrs) | 2026/12/11 |
 | ElevenLabs | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ElevenLabs.mrs) | 2026/12/11 |
+| Elsevier | 14 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Elsevier.mrs) | 2026/12/13 |
 | Embark | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Embark.mrs) | 2026/12/11 |
+| Embedly | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Embedly.mrs) | 2026/12/13 |
+| Emojipedia | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Emojipedia.mrs) | 2026/12/13 |
+| Eneba | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Eneba.mrs) | 2026/12/13 |
 | ENS | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ENS.mrs) | 2026/12/11 |
+| Entrust | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Entrust.mrs) | 2026/12/13 |
 | Envato | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Envato.mrs) | 2026/12/11 |
 | Epic Games | 30 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Epic%20Games.mrs) | 2026/12/11 |
+| Epicbrowser | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Epicbrowser.mrs) | 2026/12/13 |
 | Epochmediagroup | 68 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Epochmediagroup.mrs) | 2026/12/11 |
 | EQ Bank CA | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/EQ%20Bank%20CA.mrs) | 2026/12/11 |
 | Escape from Tarkov | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Escape%20from%20Tarkov.mrs) | 2026/12/11 |
+| ESET | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ESET.mrs) | 2026/12/13 |
 | Espn | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Espn.mrs) | 2026/12/11 |
 | espressif | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/espressif.mrs) | 2026/12/11 |
 | Ethereum | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ethereum.mrs) | 2026/12/11 |
@@ -361,37 +549,56 @@
 | Euronews | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Euronews.mrs) | 2026/12/11 |
 | everbright | 15 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/everbright.mrs) | 2026/12/11 |
 | Exodus | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Exodus.mrs) | 2026/12/13 |
+| F-Droid | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/F-Droid.mrs) | 2026/12/13 |
 | Facebook | 394 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Facebook.mrs) | 2026/12/11 |
-| Facebook Messenger | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Facebook%20Messenger.mrs) | 2026/12/11 |
+| Facebook Dev | 44 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Facebook%20Dev.mrs) | 2026/12/13 |
+| Facebook Messenger | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Facebook%20Messenger.mrs) | 2026/12/13 |
 | FACEIT | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/FACEIT.mrs) | 2026/12/11 |
 | Falungong | 131 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Falungong.mrs) | 2026/12/11 |
 | Fanfiction | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Fanfiction.mrs) | 2026/12/11 |
+| Farfetch | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Farfetch.mrs) | 2026/12/13 |
+| Fastlane | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Fastlane.mrs) | 2026/12/13 |
 | FastSpring | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/FastSpring.mrs) | 2026/12/11 |
 | Favonis | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Favonis.mrs) | 2026/12/11 |
 | fcbox | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/fcbox.mrs) | 2026/12/11 |
+| Fedora | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Fedora.mrs) | 2026/12/13 |
 | Feishu | 84 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Feishu.mrs) | 2026/12/11 |
 | fengxing | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/fengxing.mrs) | 2026/12/11 |
+| Fibank | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Fibank.mrs) | 2026/12/13 |
 | Ficbook | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ficbook.mrs) | 2026/12/11 |
 | Fidelity UK | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Fidelity%20UK.mrs) | 2026/12/13 |
 | Finance Shared Endpoints | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Finance%20Shared%20Endpoints.mrs) | 2026/12/13 |
 | Financial Times | 22 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Financial%20Times.mrs) | 2026/12/11 |
+| Firebase | 18 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Firebase.mrs) | 2026/12/13 |
+| Firefox | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Firefox.mrs) | 2026/12/13 |
 | Fireworks AI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Fireworks%20AI.mrs) | 2026/12/11 |
+| Flatpak | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Flatpak.mrs) | 2026/12/13 |
 | Flipboard | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Flipboard.mrs) | 2026/12/11 |
 | Floa | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Floa.mrs) | 2026/12/13 |
 | flowus | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/flowus.mrs) | 2026/12/11 |
+| Flowwow | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Flowwow.mrs) | 2026/12/13 |
+| Flutter | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Flutter.mrs) | 2026/12/13 |
+| Fluxer | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Fluxer.mrs) | 2026/12/13 |
 | focuschina | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/focuschina.mrs) | 2026/12/11 |
+| Fontawesome | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Fontawesome.mrs) | 2026/12/13 |
 | Forbes | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Forbes.mrs) | 2026/12/11 |
 | Formula1 | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Formula1.mrs) | 2026/12/11 |
 | Forza | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Forza.mrs) | 2026/12/11 |
 | Fox | 245 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Fox.mrs) | 2026/12/11 |
 | Fox News | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Fox%20News.mrs) | 2026/12/11 |
 | fqnovel | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/fqnovel.mrs) | 2026/12/11 |
+| Framer | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Framer.mrs) | 2026/12/13 |
+| Freebuff | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Freebuff.mrs) | 2026/12/13 |
+| Freenode | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Freenode.mrs) | 2026/12/13 |
 | Freetrade | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Freetrade.mrs) | 2026/12/13 |
 | Ftv | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ftv.mrs) | 2026/12/11 |
+| Funpay | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Funpay.mrs) | 2026/12/13 |
 | Fusion Bank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Fusion%20Bank%20HK.mrs) | 2026/12/11 |
+| Futu | 20 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Futu.mrs) | 2026/12/13 |
 | Gaijin | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gaijin.mrs) | 2026/12/11 |
 | gamersky | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/gamersky.mrs) | 2026/12/11 |
 | Gamesplanet | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gamesplanet.mrs) | 2026/12/11 |
+| Gandi | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gandi.mrs) | 2026/12/13 |
 | ganji | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ganji.mrs) | 2026/12/11 |
 | Gannett | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gannett.mrs) | 2026/12/11 |
 | Garena | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Garena.mrs) | 2026/12/11 |
@@ -399,29 +606,52 @@
 | GeckoTerminal | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GeckoTerminal.mrs) | 2026/12/13 |
 | geetest | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/geetest.mrs) | 2026/12/11 |
 | GeForce NOW | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GeForce%20NOW.mrs) | 2026/12/11 |
+| Gemfury | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gemfury.mrs) | 2026/12/13 |
 | Gemini | 57 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gemini.mrs) | 2026/12/12 |
 | Gemini Exchange | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gemini%20Exchange.mrs) | 2026/12/11 |
 | getui | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/getui.mrs) | 2026/12/13 |
+| Ggsel | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ggsel.mrs) | 2026/12/13 |
 | Gimy | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gimy.mrs) | 2026/12/11 |
+| Gitbook | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gitbook.mrs) | 2026/12/13 |
 | gitee | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/gitee.mrs) | 2026/12/11 |
+| GitHub | 60 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GitHub.mrs) | 2026/12/13 |
 | GitHub Copilot | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GitHub%20Copilot.mrs) | 2026/12/11 |
+| Github1S | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Github1S.mrs) | 2026/12/13 |
+| Gitlab | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gitlab.mrs) | 2026/12/13 |
 | gitv | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/gitv.mrs) | 2026/12/11 |
+| Globalsign | 14 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Globalsign.mrs) | 2026/12/13 |
 | Globalvoices | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Globalvoices.mrs) | 2026/12/11 |
 | Globo | 40 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Globo.mrs) | 2026/12/11 |
+| Gmail | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gmail.mrs) | 2026/12/13 |
 | GMX | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GMX.mrs) | 2026/12/11 |
+| Godaddy | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Godaddy.mrs) | 2026/12/13 |
 | GOG | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GOG.mrs) | 2026/12/11 |
+| Golang | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Golang.mrs) | 2026/12/13 |
 | Goodreads | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Goodreads.mrs) | 2026/12/11 |
+| Google Account | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Account.mrs) | 2026/12/13 |
+| Google CN | 21 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20CN.mrs) | 2026/12/13 |
+| Google Docs | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Docs.mrs) | 2026/12/13 |
+| Google Drive | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Drive.mrs) | 2026/12/13 |
+| Google FCM | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20FCM.mrs) | 2026/12/13 |
 | Google News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20News.mrs) | 2026/12/11 |
+| Google Play | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Play.mrs) | 2026/12/13 |
+| Google Scholar | 75 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Scholar.mrs) | 2026/12/13 |
+| Google Search | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Search.mrs) | 2026/12/13 |
+| Google Trust Services | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Trust%20Services.mrs) | 2026/12/13 |
 | goproxy | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/goproxy.mrs) | 2026/12/11 |
 | gracg | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/gracg.mrs) | 2026/12/11 |
+| Grafanalabs | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Grafanalabs.mrs) | 2026/12/13 |
+| Grapheneos | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Grapheneos.mrs) | 2026/12/13 |
 | gree | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/gree.mrs) | 2026/12/11 |
 | Groq | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Groq.mrs) | 2026/12/11 |
 | Ground News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ground%20News.mrs) | 2026/12/11 |
 | growingio | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/growingio.mrs) | 2026/12/13 |
 | GRYPHLINE | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GRYPHLINE.mrs) | 2026/12/11 |
+| Gucci | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gucci.mrs) | 2026/12/13 |
 | Guo | 21 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Guo.mrs) | 2026/12/11 |
 | guokr | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/guokr.mrs) | 2026/12/11 |
 | GXS Bank SG | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GXS%20Bank%20SG.mrs) | 2026/12/11 |
+| Habr | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Habr.mrs) | 2026/12/13 |
 | Hacker News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hacker%20News.mrs) | 2026/12/11 |
 | haier | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/haier.mrs) | 2026/12/11 |
 | hainanairlines | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/hainanairlines.mrs) | 2026/12/11 |
@@ -431,17 +661,29 @@
 | Happy Horse | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Happy%20Horse.mrs) | 2026/12/11 |
 | Hargreaves Lansdown | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hargreaves%20Lansdown.mrs) | 2026/12/13 |
 | Harpercollins | 20 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Harpercollins.mrs) | 2026/12/11 |
+| Hashicorp | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hashicorp.mrs) | 2026/12/13 |
 | HashKey Exchange | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/HashKey%20Exchange.mrs) | 2026/12/11 |
+| Haskell | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Haskell.mrs) | 2026/12/13 |
 | Helius | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Helius.mrs) | 2026/12/11 |
 | herogame | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/herogame.mrs) | 2026/12/11 |
 | hikvision | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/hikvision.mrs) | 2026/12/11 |
+| Hinet Eca | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hinet%20Eca.mrs) | 2026/12/13 |
 | hisense | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/hisense.mrs) | 2026/12/11 |
+| Hkbu | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hkbu.mrs) | 2026/12/13 |
 | Hketgroup | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hketgroup.mrs) | 2026/12/11 |
+| Hkgolden | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hkgolden.mrs) | 2026/12/13 |
+| Hku | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hku.mrs) | 2026/12/13 |
+| Hkust | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hkust.mrs) | 2026/12/13 |
+| Hm | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hm.mrs) | 2026/12/13 |
+| Homebrew | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Homebrew.mrs) | 2026/12/13 |
+| Homedepot | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Homedepot.mrs) | 2026/12/13 |
 | Hong Kong Free Press | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hong%20Kong%20Free%20Press.mrs) | 2026/12/11 |
+| Hongkongpost | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hongkongpost.mrs) | 2026/12/13 |
 | honor | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/honor.mrs) | 2026/12/11 |
 | Hotstar | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hotstar.mrs) | 2026/12/11 |
 | HoYoverse | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/HoYoverse.mrs) | 2026/12/11 |
 | HP CN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/HP%20CN.mrs) | 2026/12/11 |
+| HSBC | 45 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/HSBC.mrs) | 2026/12/13 |
 | HSBC CN | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/HSBC%20CN.mrs) | 2026/12/11 |
 | HSBC GB | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/HSBC%20GB.mrs) | 2026/12/11 |
 | HSBC HK | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/HSBC%20HK.mrs) | 2026/12/11 |
@@ -460,48 +702,68 @@
 | huya | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/huya.mrs) | 2026/12/11 |
 | Hypergryph | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hypergryph.mrs) | 2026/12/11 |
 | Hyperliquid | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hyperliquid.mrs) | 2026/12/11 |
+| IBKR | 21 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/IBKR.mrs) | 2026/12/13 |
 | Icable | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Icable.mrs) | 2026/12/11 |
 | ICBC | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ICBC.mrs) | 2026/12/11 |
 | ICBC Intl | 45 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ICBC%20Intl.mrs) | 2026/12/11 |
+| iCloud | 46 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/iCloud.mrs) | 2026/12/13 |
+| iCloud Private Relay | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/iCloud%20Private%20Relay.mrs) | 2026/12/13 |
+| Identrust | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Identrust.mrs) | 2026/12/13 |
 | Ideogram | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ideogram.mrs) | 2026/12/11 |
+| IEEE | 54 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/IEEE.mrs) | 2026/12/13 |
 | ifanr | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ifanr.mrs) | 2026/12/11 |
+| Ifast | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ifast.mrs) | 2026/12/13 |
 | iFAST Global Bank | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/iFAST%20Global%20Bank.mrs) | 2026/12/11 |
 | iflytek | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/iflytek.mrs) | 2026/12/11 |
 | iFlytek Spark | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/iFlytek%20Spark.mrs) | 2026/12/11 |
 | IGN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/IGN.mrs) | 2026/12/11 |
 | ihuman | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ihuman.mrs) | 2026/12/11 |
+| Ikea | 91 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ikea.mrs) | 2026/12/13 |
 | IKEA CN | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/IKEA%20CN.mrs) | 2026/12/11 |
 | Imdb | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Imdb.mrs) | 2026/12/11 |
+| Imgix | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Imgix.mrs) | 2026/12/13 |
+| Imperialcollege | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Imperialcollege.mrs) | 2026/12/13 |
 | Inflection Pi | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Inflection%20Pi.mrs) | 2026/12/11 |
 | Infowars | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Infowars.mrs) | 2026/12/11 |
 | Infura | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Infura.mrs) | 2026/12/11 |
 | Initium Media | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Initium%20Media.mrs) | 2026/12/11 |
 | Instagram | 72 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Instagram.mrs) | 2026/12/11 |
 | Instarem | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Instarem.mrs) | 2026/12/13 |
-| Intel CN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Intel%20CN.mrs) | 2026/12/11 |
+| Intel CN | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Intel%20CN.mrs) | 2026/12/13 |
+| Intel Dev | 17 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Intel%20Dev.mrs) | 2026/12/13 |
 | Interactive Investor | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Interactive%20Investor.mrs) | 2026/12/13 |
+| Intercom | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Intercom.mrs) | 2026/12/13 |
+| Internet Archive | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Internet%20Archive.mrs) | 2026/12/13 |
 | intsig | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/intsig.mrs) | 2026/12/11 |
 | InvestEngine | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/InvestEngine.mrs) | 2026/12/13 |
 | ipip | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ipip.mrs) | 2026/12/11 |
+| IPIP Intl | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/IPIP%20Intl.mrs) | 2026/12/13 |
 | iQIYI | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/iQIYI.mrs) | 2026/12/11 |
 | iQIYI Intl | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/iQIYI%20Intl.mrs) | 2026/12/11 |
 | ishumei | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ishumei.mrs) | 2026/12/11 |
 | Itch IO | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Itch%20IO.mrs) | 2026/12/11 |
+| Itiger | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Itiger.mrs) | 2026/12/13 |
 | Itunes | 48 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Itunes.mrs) | 2026/12/11 |
 | Iyf | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Iyf.mrs) | 2026/12/11 |
 | J.P. Morgan Personal Investing | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/J.P.%20Morgan%20Personal%20Investing.mrs) | 2026/12/13 |
 | Japan Times | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Japan%20Times.mrs) | 2026/12/11 |
 | Jasper | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Jasper.mrs) | 2026/12/11 |
+| Java | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Java.mrs) | 2026/12/13 |
 | JD | 243 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/JD.mrs) | 2026/12/11 |
+| Jetbrains | 22 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Jetbrains.mrs) | 2026/12/13 |
 | JetBrains AI | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/JetBrains%20AI.mrs) | 2026/12/11 |
+| Jfrog | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Jfrog.mrs) | 2026/12/13 |
 | jianshu | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/jianshu.mrs) | 2026/12/11 |
 | jibencaozuo | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/jibencaozuo.mrs) | 2026/12/11 |
 | jiemian | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/jiemian.mrs) | 2026/12/11 |
 | jiguang | 18 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/jiguang.mrs) | 2026/12/11 |
 | jinshuju | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/jinshuju.mrs) | 2026/12/11 |
+| Jira | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Jira.mrs) | 2026/12/13 |
 | jlc | 43 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/jlc.mrs) | 2026/12/11 |
 | JOOX | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/JOOX.mrs) | 2026/12/11 |
 | JPMorgan Chase US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/JPMorgan%20Chase%20US.mrs) | 2026/12/11 |
+| Jquery | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Jquery.mrs) | 2026/12/13 |
+| jsDelivr | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/jsDelivr.mrs) | 2026/12/13 |
 | jtexpress | 22 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/jtexpress.mrs) | 2026/12/11 |
 | juejin | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/juejin.mrs) | 2026/12/11 |
 | Jupiter Crypto | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Jupiter%20Crypto.mrs) | 2026/12/13 |
@@ -510,15 +772,18 @@
 | KakaoTalk | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/KakaoTalk.mrs) | 2026/12/11 |
 | Kakaxing AI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kakaxing%20AI.mrs) | 2026/12/11 |
 | Kanzhongguo | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kanzhongguo.mrs) | 2026/12/11 |
+| Kaspersky | 35 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kaspersky.mrs) | 2026/12/13 |
 | KB Bank KR | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/KB%20Bank%20KR.mrs) | 2026/12/11 |
 | kechuang | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/kechuang.mrs) | 2026/12/11 |
 | keep | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/keep.mrs) | 2026/12/11 |
 | Keplr | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Keplr.mrs) | 2026/12/13 |
+| Kernel | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kernel.mrs) | 2026/12/13 |
 | Keybase | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Keybase.mrs) | 2026/12/11 |
 | Keystone | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Keystone.mrs) | 2026/12/11 |
 | Kick | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kick.mrs) | 2026/12/11 |
 | Kimi | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kimi.mrs) | 2026/12/11 |
 | Kimi Intl | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kimi%20Intl.mrs) | 2026/12/11 |
+| Kindle | 17 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kindle.mrs) | 2026/12/13 |
 | King Games | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/King%20Games.mrs) | 2026/12/11 |
 | Kingkonglive | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kingkonglive.mrs) | 2026/12/11 |
 | kingsoft | 45 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/kingsoft.mrs) | 2026/12/11 |
@@ -537,6 +802,7 @@
 | kuaikan | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/kuaikan.mrs) | 2026/12/11 |
 | Kuaishou | 31 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kuaishou.mrs) | 2026/12/11 |
 | kuaiyikeji | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/kuaiyikeji.mrs) | 2026/12/11 |
+| Kubernetes | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kubernetes.mrs) | 2026/12/13 |
 | KuCoin | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/KuCoin.mrs) | 2026/12/13 |
 | kugou | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/kugou.mrs) | 2026/12/11 |
 | Kuro Games | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kuro%20Games.mrs) | 2026/12/11 |
@@ -549,6 +815,8 @@
 | lanzou | 28 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/lanzou.mrs) | 2026/12/11 |
 | Lark Intl | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lark%20Intl.mrs) | 2026/12/11 |
 | Lastfm | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lastfm.mrs) | 2026/12/11 |
+| Lastpass | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lastpass.mrs) | 2026/12/13 |
+| Launchpad | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Launchpad.mrs) | 2026/12/13 |
 | LBank | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LBank.mrs) | 2026/12/13 |
 | le | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/le.mrs) | 2026/12/11 |
 | Le Monde | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Le%20Monde.mrs) | 2026/12/11 |
@@ -557,29 +825,38 @@
 | Lemon Squeezy | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lemon%20Squeezy.mrs) | 2026/12/11 |
 | Lemonade | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lemonade.mrs) | 2026/12/13 |
 | lenovo | 61 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/lenovo.mrs) | 2026/12/11 |
+| Let's Encrypt | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Let%27s%20Encrypt.mrs) | 2026/12/13 |
 | lianjia | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/lianjia.mrs) | 2026/12/11 |
 | Liberty Times | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Liberty%20Times.mrs) | 2026/12/11 |
 | LibLib AI | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LibLib%20AI.mrs) | 2026/12/11 |
+| LibreWolf | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LibreWolf.mrs) | 2026/12/13 |
 | Lido | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lido.mrs) | 2026/12/11 |
 | liepin | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/liepin.mrs) | 2026/12/11 |
 | Lighter | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lighter.mrs) | 2026/12/11 |
 | Lightyear | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lightyear.mrs) | 2026/12/13 |
+| Lihkg | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lihkg.mrs) | 2026/12/13 |
 | Likee | 35 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Likee.mrs) | 2026/12/11 |
+| Limelight | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Limelight.mrs) | 2026/12/13 |
 | linakesi | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/linakesi.mrs) | 2026/12/11 |
 | LINE | 20 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LINE.mrs) | 2026/12/11 |
 | LinkA2A | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LinkA2A.mrs) | 2026/12/11 |
 | LinkedIn | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LinkedIn.mrs) | 2026/12/11 |
+| Linux | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Linux.mrs) | 2026/12/13 |
+| Linux DO | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Linux%20DO.mrs) | 2026/12/13 |
 | LiTV | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LiTV.mrs) | 2026/12/11 |
+| Livejournal | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Livejournal.mrs) | 2026/12/13 |
 | LivePerson | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LivePerson.mrs) | 2026/12/11 |
 | Livi Bank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Livi%20Bank%20HK.mrs) | 2026/12/11 |
 | lizhi | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/lizhi.mrs) | 2026/12/11 |
 | lkcoffee | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/lkcoffee.mrs) | 2026/12/11 |
 | Localbitcoins | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Localbitcoins.mrs) | 2026/12/11 |
 | Londonreal | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Londonreal.mrs) | 2026/12/11 |
+| Longbridge | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Longbridge.mrs) | 2026/12/13 |
 | Lowiro | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lowiro.mrs) | 2026/12/11 |
 | Luma Labs | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Luma%20Labs.mrs) | 2026/12/11 |
 | Lunar Bank | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lunar%20Bank.mrs) | 2026/12/13 |
 | mafengwo | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/mafengwo.mrs) | 2026/12/11 |
+| Mailcom | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mailcom.mrs) | 2026/12/13 |
 | Mainichi Shimbun | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mainichi%20Shimbun.mrs) | 2026/12/11 |
 | Manhuagui | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Manhuagui.mrs) | 2026/12/11 |
 | manhuaren | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/manhuaren.mrs) | 2026/12/11 |
@@ -593,19 +870,23 @@
 | Mastercard | 178 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mastercard.mrs) | 2026/12/11 |
 | Mastercard CN | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mastercard%20CN.mrs) | 2026/12/11 |
 | Mastodon | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mastodon.mrs) | 2026/12/11 |
+| Matrix | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Matrix.mrs) | 2026/12/13 |
 | Matrix Element | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Matrix%20Element.mrs) | 2026/12/11 |
 | Matters | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Matters.mrs) | 2026/12/11 |
 | Max HBO | 65 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Max%20HBO.mrs) | 2026/12/11 |
 | McDonalds CN | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/McDonalds%20CN.mrs) | 2026/12/11 |
 | MCP World | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MCP%20World.mrs) | 2026/12/11 |
+| MDN | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MDN.mrs) | 2026/12/13 |
 | Mediachinesegroup | 21 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mediachinesegroup.mrs) | 2026/12/11 |
 | Medium | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Medium.mrs) | 2026/12/11 |
+| Mega | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mega.mrs) | 2026/12/13 |
 | meipian | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/meipian.mrs) | 2026/12/11 |
 | meitu | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/meitu.mrs) | 2026/12/11 |
 | Meituan | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Meituan.mrs) | 2026/12/11 |
 | meizu | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/meizu.mrs) | 2026/12/11 |
 | Mempool Space | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mempool%20Space.mrs) | 2026/12/11 |
 | Meta AI | 15 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Meta%20AI.mrs) | 2026/12/13 |
+| Metabrainz | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Metabrainz.mrs) | 2026/12/13 |
 | Metacritic | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Metacritic.mrs) | 2026/12/11 |
 | MetaLaw | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MetaLaw.mrs) | 2026/12/11 |
 | MetaMask | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MetaMask.mrs) | 2026/12/11 |
@@ -613,33 +894,42 @@
 | MEXC | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MEXC.mrs) | 2026/12/11 |
 | miaomiaozhe | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/miaomiaozhe.mrs) | 2026/12/11 |
 | Miaoyan AI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Miaoyan%20AI.mrs) | 2026/12/11 |
-| Microsoft CN | 101 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Microsoft%20CN.mrs) | 2026/12/11 |
+| Microsoft CN | 115 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Microsoft%20CN.mrs) | 2026/12/13 |
 | Microsoft Copilot | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Microsoft%20Copilot.mrs) | 2026/12/13 |
+| Microsoft Developer Services | 73 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Microsoft%20Developer%20Services.mrs) | 2026/12/13 |
+| Microsoft PKI | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Microsoft%20PKI.mrs) | 2026/12/13 |
 | midea | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/midea.mrs) | 2026/12/11 |
 | Midjourney | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Midjourney.mrs) | 2026/12/11 |
 | miHoYo | 15 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/miHoYo.mrs) | 2026/12/11 |
 | MiniMax | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MiniMax.mrs) | 2026/12/11 |
 | MiniMax Intl | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MiniMax%20Intl.mrs) | 2026/12/11 |
+| Miniso | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Miniso.mrs) | 2026/12/13 |
 | Misskey | 34 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Misskey.mrs) | 2026/12/11 |
 | Misskey Universe | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Misskey%20Universe.mrs) | 2026/12/11 |
 | Mistral AI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mistral%20AI.mrs) | 2026/12/11 |
+| Mit | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mit.mrs) | 2026/12/13 |
 | Mixi | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mixi.mrs) | 2026/12/11 |
 | Mizuho JP | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mizuho%20JP.mrs) | 2026/12/11 |
+| Mobile01 | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mobile01.mrs) | 2026/12/13 |
+| Mocha | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mocha.mrs) | 2026/12/13 |
 | Modrinth | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Modrinth.mrs) | 2026/12/11 |
 | mogujie | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/mogujie.mrs) | 2026/12/11 |
 | Mojang | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mojang.mrs) | 2026/12/11 |
 | moji | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/moji.mrs) | 2026/12/11 |
+| Momo | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Momo.mrs) | 2026/12/13 |
 | Mondu | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mondu.mrs) | 2026/12/13 |
 | Monese | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Monese.mrs) | 2026/12/13 |
 | Moneybox | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Moneybox.mrs) | 2026/12/13 |
 | Moneyfarm | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Moneyfarm.mrs) | 2026/12/13 |
 | MoneyGram | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MoneyGram.mrs) | 2026/12/13 |
+| Mongodb | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mongodb.mrs) | 2026/12/13 |
 | Monzo GB | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Monzo%20GB.mrs) | 2026/12/13 |
 | moonvy | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/moonvy.mrs) | 2026/12/11 |
 | Mox Bank HK | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mox%20Bank%20HK.mrs) | 2026/12/11 |
 | MUBI | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MUBI.mrs) | 2026/12/11 |
 | Mudvod | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mudvod.mrs) | 2026/12/11 |
 | MUFG JP | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MUFG%20JP.mrs) | 2026/12/11 |
+| Muji | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Muji.mrs) | 2026/12/13 |
 | Myradio | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Myradio.mrs) | 2026/12/11 |
 | myTV SUPER | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/myTV%20SUPER.mrs) | 2026/12/11 |
 | N26 DE | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/N26%20DE.mrs) | 2026/12/11 |
@@ -663,21 +953,33 @@
 | Nexon | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Nexon.mrs) | 2026/12/11 |
 | Nexus Mods | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Nexus%20Mods.mrs) | 2026/12/11 |
 | nga | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/nga.mrs) | 2026/12/11 |
+| Nginx | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Nginx.mrs) | 2026/12/13 |
 | NHK | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/NHK.mrs) | 2026/12/11 |
+| Nicegram | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Nicegram.mrs) | 2026/12/13 |
 | Niconico | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Niconico.mrs) | 2026/12/11 |
+| Nike | 176 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Nike.mrs) | 2026/12/13 |
 | Nike CN | 20 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Nike%20CN.mrs) | 2026/12/11 |
 | Nikkan Gendai | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Nikkan%20Gendai.mrs) | 2026/12/11 |
 | NIKKE | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/NIKKE.mrs) | 2026/12/11 |
 | Nikkei | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Nikkei.mrs) | 2026/12/11 |
 | Nikkei Asia | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Nikkei%20Asia.mrs) | 2026/12/11 |
 | Nintendo | 112 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Nintendo.mrs) | 2026/12/11 |
+| NIST | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/NIST.mrs) | 2026/12/13 |
+| Nixos | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Nixos.mrs) | 2026/12/13 |
+| No-IP | 83 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/No-IP.mrs) | 2026/12/13 |
+| Nodejs | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Nodejs.mrs) | 2026/12/13 |
+| NodeSeek | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/NodeSeek.mrs) | 2026/12/13 |
+| Nordstrom | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Nordstrom.mrs) | 2026/12/13 |
 | Now | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Now.mrs) | 2026/12/11 |
 | nowcoder | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/nowcoder.mrs) | 2026/12/11 |
+| Npmjs | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Npmjs.mrs) | 2026/12/13 |
 | NPR | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/NPR.mrs) | 2026/12/11 |
 | Nutmeg | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Nutmeg.mrs) | 2026/12/13 |
+| NVIDIA CN | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/NVIDIA%20CN.mrs) | 2026/12/13 |
 | Nypost | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Nypost.mrs) | 2026/12/11 |
 | Oan | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Oan.mrs) | 2026/12/11 |
 | OCBC SG | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OCBC%20SG.mrs) | 2026/12/11 |
+| Oculus | 17 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Oculus.mrs) | 2026/12/13 |
 | OFX | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OFX.mrs) | 2026/12/13 |
 | OK | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OK.mrs) | 2026/12/11 |
 | okjike | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/okjike.mrs) | 2026/12/11 |
@@ -685,23 +987,33 @@
 | OKX | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OKX.mrs) | 2026/12/11 |
 | Olevod | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Olevod.mrs) | 2026/12/11 |
 | Ollama | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ollama.mrs) | 2026/12/11 |
+| OneDrive | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OneDrive.mrs) | 2026/12/13 |
 | OneKey | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OneKey.mrs) | 2026/12/11 |
 | oneplus | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/oneplus.mrs) | 2026/12/11 |
+| Ookla Speedtest | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ookla%20Speedtest.mrs) | 2026/12/13 |
 | OP GG | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OP%20GG.mrs) | 2026/12/11 |
 | OpenAI | 23 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OpenAI.mrs) | 2026/12/12 |
 | OpenCode | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OpenCode.mrs) | 2026/12/11 |
+| Openjsfoundation | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Openjsfoundation.mrs) | 2026/12/13 |
 | Openrec | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Openrec.mrs) | 2026/12/11 |
 | OpenRouter | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OpenRouter.mrs) | 2026/12/11 |
+| OpenSpeedTest | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OpenSpeedTest.mrs) | 2026/12/13 |
+| OpenStreetMap | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OpenStreetMap.mrs) | 2026/12/13 |
+| Openwrt | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Openwrt.mrs) | 2026/12/13 |
 | OPPO | 44 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OPPO.mrs) | 2026/12/11 |
 | Origin | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Origin.mrs) | 2026/12/11 |
 | oschina | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/oschina.mrs) | 2026/12/11 |
 | osu | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/osu.mrs) | 2026/12/11 |
+| Oup | 29 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Oup.mrs) | 2026/12/13 |
 | Overcast | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Overcast.mrs) | 2026/12/11 |
+| Ozon | 45 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ozon.mrs) | 2026/12/13 |
 | Paddle | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Paddle.mrs) | 2026/12/11 |
+| Pagecdn | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pagecdn.mrs) | 2026/12/13 |
 | PancakeSwap | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/PancakeSwap.mrs) | 2026/12/11 |
 | Pandanet | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pandanet.mrs) | 2026/12/11 |
 | Pandora | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pandora.mrs) | 2026/12/11 |
 | Paramount Plus | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Paramount%20Plus.mrs) | 2026/12/11 |
+| Paskoocheh | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Paskoocheh.mrs) | 2026/12/13 |
 | Patreon | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Patreon.mrs) | 2026/12/11 |
 | PayItMonthly | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/PayItMonthly.mrs) | 2026/12/13 |
 | Payoneer | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Payoneer.mrs) | 2026/12/11 |
@@ -711,7 +1023,10 @@
 | Paysend | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Paysend.mrs) | 2026/12/13 |
 | Pbs | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pbs.mrs) | 2026/12/11 |
 | PC Gamer | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/PC%20Gamer.mrs) | 2026/12/11 |
+| Pchome | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pchome.mrs) | 2026/12/13 |
 | Peacock | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Peacock.mrs) | 2026/12/11 |
+| Peppy | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Peppy.mrs) | 2026/12/13 |
+| Perl | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Perl.mrs) | 2026/12/13 |
 | Perplexity | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Perplexity.mrs) | 2026/12/11 |
 | petrochina | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/petrochina.mrs) | 2026/12/11 |
 | pgyer | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pgyer.mrs) | 2026/12/11 |
@@ -719,6 +1034,7 @@
 | Phemex | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Phemex.mrs) | 2026/12/13 |
 | phoenix | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/phoenix.mrs) | 2026/12/11 |
 | Pika | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pika.mrs) | 2026/12/11 |
+| Pikpak | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pikpak.mrs) | 2026/12/13 |
 | Pinduoduo | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pinduoduo.mrs) | 2026/12/11 |
 | Pinecone | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pinecone.mrs) | 2026/12/11 |
 | pingan | 18 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pingan.mrs) | 2026/12/11 |
@@ -726,6 +1042,7 @@
 | Pinkcore | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pinkcore.mrs) | 2026/12/11 |
 | Pinterest | 52 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pinterest.mrs) | 2026/12/11 |
 | Pixiv | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pixiv.mrs) | 2026/12/11 |
+| Pixnet | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pixnet.mrs) | 2026/12/13 |
 | PlayStation | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/PlayStation.mrs) | 2026/12/11 |
 | Plum | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Plum.mrs) | 2026/12/13 |
 | Pluto TV | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pluto%20TV.mrs) | 2026/12/11 |
@@ -736,14 +1053,20 @@
 | Polygon Games | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Polygon%20Games.mrs) | 2026/12/11 |
 | PolygonScan | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/PolygonScan.mrs) | 2026/12/13 |
 | Polymarket | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Polymarket.mrs) | 2026/12/11 |
+| Polymer | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Polymer.mrs) | 2026/12/13 |
+| Polyu | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Polyu.mrs) | 2026/12/13 |
 | polyv | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/polyv.mrs) | 2026/12/11 |
 | pptv | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pptv.mrs) | 2026/12/11 |
 | Prime Video | 22 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Prime%20Video.mrs) | 2026/12/11 |
 | Princess Connect JP | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Princess%20Connect%20JP.mrs) | 2026/12/11 |
 | Project Moon | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Project%20Moon.mrs) | 2026/12/11 |
 | Project Sekai | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Project%20Sekai.mrs) | 2026/12/11 |
+| Proquest | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Proquest.mrs) | 2026/12/13 |
+| Protonmail | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Protonmail.mrs) | 2026/12/13 |
+| Ptt | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ptt.mrs) | 2026/12/13 |
 | PUBG | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/PUBG.mrs) | 2026/12/11 |
 | Public.com | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Public.com.mrs) | 2026/12/13 |
+| Python | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Python.mrs) | 2026/12/13 |
 | qcc | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/qcc.mrs) | 2026/12/11 |
 | qianxin | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/qianxin.mrs) | 2026/12/11 |
 | qihoo360 | 106 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/qihoo360.mrs) | 2026/12/11 |
@@ -752,9 +1075,12 @@
 | QingtingFM | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/QingtingFM.mrs) | 2026/12/11 |
 | qiniu | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/qiniu.mrs) | 2026/12/11 |
 | qixin | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/qixin.mrs) | 2026/12/11 |
+| QNAP CN | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/QNAP%20CN.mrs) | 2026/12/13 |
 | Qobuz | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Qobuz.mrs) | 2026/12/11 |
 | Qoder | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Qoder.mrs) | 2026/12/11 |
 | QQ | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/QQ.mrs) | 2026/12/12 |
+| Qt | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Qt.mrs) | 2026/12/13 |
+| Qualcomm CN | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Qualcomm%20CN.mrs) | 2026/12/13 |
 | Quark CueMe | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Quark%20CueMe.mrs) | 2026/12/11 |
 | QuickNode | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/QuickNode.mrs) | 2026/12/13 |
 | Quora | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Quora.mrs) | 2026/12/11 |
@@ -765,14 +1091,18 @@
 | Radiko | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Radiko.mrs) | 2026/12/11 |
 | Radio Free Asia | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Radio%20Free%20Asia.mrs) | 2026/12/11 |
 | Rainbow | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Rainbow.mrs) | 2026/12/13 |
+| Rakuten | 30 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Rakuten.mrs) | 2026/12/13 |
 | Rakuten Bank JP | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Rakuten%20Bank%20JP.mrs) | 2026/12/11 |
 | Raydium | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Raydium.mrs) | 2026/12/13 |
 | RBC CA | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/RBC%20CA.mrs) | 2026/12/11 |
+| Readthedocs | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Readthedocs.mrs) | 2026/12/13 |
 | Reagroup | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Reagroup.mrs) | 2026/12/11 |
 | Realclear | 17 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Realclear.mrs) | 2026/12/11 |
 | Reddit | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Reddit.mrs) | 2026/12/11 |
+| Redhat | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Redhat.mrs) | 2026/12/13 |
+| Redis | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Redis.mrs) | 2026/12/13 |
 | Rednote Intl | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Rednote%20Intl.mrs) | 2026/12/11 |
-| RedotPay | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/RedotPay.mrs) | 2026/12/11 |
+| RedotPay | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/RedotPay.mrs) | 2026/12/13 |
 | Remitly | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Remitly.mrs) | 2026/12/13 |
 | renren | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/renren.mrs) | 2026/12/11 |
 | Replicate | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Replicate.mrs) | 2026/12/11 |
@@ -791,9 +1121,13 @@
 | Rt | 112 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Rt.mrs) | 2026/12/11 |
 | Rthk | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Rthk.mrs) | 2026/12/11 |
 | ruanmei | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ruanmei.mrs) | 2026/12/11 |
+| Ruby | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ruby.mrs) | 2026/12/13 |
 | rubychina | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/rubychina.mrs) | 2026/12/11 |
 | Ruleoflaw | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ruleoflaw.mrs) | 2026/12/11 |
 | Runway | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Runway.mrs) | 2026/12/11 |
+| Rust | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Rust.mrs) | 2026/12/13 |
+| Ruten | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ruten.mrs) | 2026/12/13 |
+| Rutracker | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Rutracker.mrs) | 2026/12/13 |
 | Rutube | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Rutube.mrs) | 2026/12/11 |
 | RWKV | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/RWKV.mrs) | 2026/12/11 |
 | Safe Wallet | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Safe%20Wallet.mrs) | 2026/12/13 |
@@ -801,17 +1135,24 @@
 | SafeSkill | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SafeSkill.mrs) | 2026/12/11 |
 | sakurafrp | 58 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/sakurafrp.mrs) | 2026/12/11 |
 | SambaNova | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SambaNova.mrs) | 2026/12/11 |
-| Samsung CN | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Samsung%20CN.mrs) | 2026/12/11 |
+| Samsung CN | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Samsung%20CN.mrs) | 2026/12/13 |
 | Sankei | 30 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sankei.mrs) | 2026/12/11 |
 | Santander | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Santander.mrs) | 2026/12/11 |
 | Saxo Bank | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Saxo%20Bank.mrs) | 2026/12/13 |
 | Sberbank RU | 15 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sberbank%20RU.mrs) | 2026/12/11 |
+| Scala | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Scala.mrs) | 2026/12/13 |
 | Scalable Capital | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Scalable%20Capital.mrs) | 2026/12/13 |
 | Scalapay | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Scalapay.mrs) | 2026/12/13 |
 | Scale AI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Scale%20AI.mrs) | 2026/12/11 |
 | schoopia | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/schoopia.mrs) | 2026/12/11 |
+| Schwab | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Schwab.mrs) | 2026/12/13 |
+| Sci | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sci.mrs) | 2026/12/13 |
+| Sci Hub | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sci%20Hub.mrs) | 2026/12/13 |
+| Sciencedirect | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sciencedirect.mrs) | 2026/12/13 |
 | SCMP | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SCMP.mrs) | 2026/12/11 |
 | seasun | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/seasun.mrs) | 2026/12/11 |
+| Secom | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Secom.mrs) | 2026/12/13 |
+| Sectigo | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sectigo.mrs) | 2026/12/13 |
 | Sega | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sega.mrs) | 2026/12/11 |
 | segmentfault | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/segmentfault.mrs) | 2026/12/11 |
 | Sendwave | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sendwave.mrs) | 2026/12/13 |
@@ -820,6 +1161,7 @@
 | SenseFoundry | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SenseFoundry.mrs) | 2026/12/11 |
 | SenseNova | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SenseNova.mrs) | 2026/12/11 |
 | SenseTime | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SenseTime.mrs) | 2026/12/11 |
+| Sentry | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sentry.mrs) | 2026/12/13 |
 | SeQura | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SeQura.mrs) | 2026/12/13 |
 | Session Messenger | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Session%20Messenger.mrs) | 2026/12/11 |
 | Setn | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Setn.mrs) | 2026/12/11 |
@@ -828,6 +1170,8 @@
 | shanbay | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/shanbay.mrs) | 2026/12/11 |
 | Shinhan Bank KR | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Shinhan%20Bank%20KR.mrs) | 2026/12/11 |
 | ShiZai AI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ShiZai%20AI.mrs) | 2026/12/11 |
+| Shopee | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Shopee.mrs) | 2026/12/13 |
+| Shopify | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Shopify.mrs) | 2026/12/13 |
 | Showtimeanytime | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Showtimeanytime.mrs) | 2026/12/11 |
 | Shunjing AI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Shunjing%20AI.mrs) | 2026/12/11 |
 | shuqi | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/shuqi.mrs) | 2026/12/11 |
@@ -844,6 +1188,7 @@
 | SMBC JP | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SMBC%20JP.mrs) | 2026/12/11 |
 | smzdm | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/smzdm.mrs) | 2026/12/11 |
 | Snapchat | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Snapchat.mrs) | 2026/12/11 |
+| Snapcraft | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Snapcraft.mrs) | 2026/12/13 |
 | SNK | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SNK.mrs) | 2026/12/11 |
 | snodehome | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/snodehome.mrs) | 2026/12/11 |
 | SoFi US | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SoFi%20US.mrs) | 2026/12/13 |
@@ -856,19 +1201,29 @@
 | Sonypictures | 14 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sonypictures.mrs) | 2026/12/11 |
 | SoundCloud | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SoundCloud.mrs) | 2026/12/11 |
 | Soundofhope | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Soundofhope.mrs) | 2026/12/11 |
+| Sourceforge | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sourceforge.mrs) | 2026/12/13 |
+| Sourcehut | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sourcehut.mrs) | 2026/12/13 |
+| Soyjakparty | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Soyjakparty.mrs) | 2026/12/13 |
 | Splitit | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Splitit.mrs) | 2026/12/13 |
 | Spotify | 24 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Spotify.mrs) | 2026/12/11 |
+| Springer | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Springer.mrs) | 2026/12/13 |
 | Square | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Square.mrs) | 2026/12/11 |
 | Square Enix | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Square%20Enix.mrs) | 2026/12/11 |
+| Sslcom | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sslcom.mrs) | 2026/12/13 |
 | Stability AI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Stability%20AI.mrs) | 2026/12/11 |
 | Stack Exchange | 25 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Stack%20Exchange.mrs) | 2026/12/11 |
+| Stackpath | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Stackpath.mrs) | 2026/12/13 |
 | stage1st | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/stage1st.mrs) | 2026/12/11 |
 | Stake | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Stake.mrs) | 2026/12/13 |
+| Standardchartered | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Standardchartered.mrs) | 2026/12/13 |
 | Starbucks CN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Starbucks%20CN.mrs) | 2026/12/11 |
+| Starfieldtech | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Starfieldtech.mrs) | 2026/12/13 |
 | Starling Bank GB | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Starling%20Bank%20GB.mrs) | 2026/12/11 |
+| Starlink | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Starlink.mrs) | 2026/12/13 |
 | Starplus | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Starplus.mrs) | 2026/12/11 |
 | starworld | 25 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/starworld.mrs) | 2026/12/11 |
 | staticfile | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/staticfile.mrs) | 2026/12/11 |
+| Statuspage | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Statuspage.mrs) | 2026/12/13 |
 | Steam | 44 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Steam.mrs) | 2026/12/11 |
 | Steam CN | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Steam%20CN.mrs) | 2026/12/11 |
 | Steam Inventory Helper | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Steam%20Inventory%20Helper.mrs) | 2026/12/11 |
@@ -877,6 +1232,7 @@
 | sto-express | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/sto-express.mrs) | 2026/12/11 |
 | Straits Times | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Straits%20Times.mrs) | 2026/12/11 |
 | Straitsx | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Straitsx.mrs) | 2026/12/11 |
+| Strikingly | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Strikingly.mrs) | 2026/12/13 |
 | Stripe | 170 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Stripe.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Stripe-IP.mrs) | 2026/12/12 |
 | Subscene | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Subscene.mrs) | 2026/12/11 |
 | Substack | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Substack.mrs) | 2026/12/11 |
@@ -886,12 +1242,19 @@
 | suning | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/suning.mrs) | 2026/12/11 |
 | Suno | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Suno.mrs) | 2026/12/11 |
 | Supercell | 23 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Supercell.mrs) | 2026/12/11 |
+| Suruga Ya | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Suruga%20Ya.mrs) | 2026/12/13 |
+| Swift | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Swift.mrs) | 2026/12/13 |
 | Swissquote | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Swissquote.mrs) | 2026/12/13 |
+| Swisssign | 31 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Swisssign.mrs) | 2026/12/13 |
 | sxl | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/sxl.mrs) | 2026/12/11 |
+| Symantec | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Symantec.mrs) | 2026/12/13 |
+| Symantec Pki | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Symantec%20Pki.mrs) | 2026/12/13 |
+| Synology CN | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Synology%20CN.mrs) | 2026/12/13 |
 | Tabby | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tabby.mrs) | 2026/12/13 |
 | taihe | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/taihe.mrs) | 2026/12/11 |
 | taikang | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/taikang.mrs) | 2026/12/11 |
 | Take-Two 2K | 17 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Take-Two%202K.mrs) | 2026/12/11 |
+| Talkatone | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Talkatone.mrs) | 2026/12/13 |
 | Tamara | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tamara.mrs) | 2026/12/13 |
 | Tangem | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tangem.mrs) | 2026/12/13 |
 | Taobao | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Taobao.mrs) | 2026/12/11 |
@@ -900,11 +1263,17 @@
 | TapTap | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TapTap.mrs) | 2026/12/11 |
 | TapTap Intl | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TapTap%20Intl.mrs) | 2026/12/11 |
 | TapTap Send | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TapTap%20Send.mrs) | 2026/12/13 |
+| Target | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Target.mrs) | 2026/12/13 |
+| Taylorfrancis | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Taylorfrancis.mrs) | 2026/12/13 |
 | Tbank Ru RU | 110 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tbank%20Ru%20RU.mrs) | 2026/12/11 |
 | tcl | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/tcl.mrs) | 2026/12/11 |
 | teambition | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/teambition.mrs) | 2026/12/11 |
 | TeamSpeak | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TeamSpeak.mrs) | 2026/12/11 |
+| TeamViewer | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TeamViewer.mrs) | 2026/12/13 |
+| Technogym | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Technogym.mrs) | 2026/12/13 |
 | Telegram | 33 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Telegram.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Telegram-IP.mrs) | 2026/12/12 |
+| Telekom | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Telekom.mrs) | 2026/12/13 |
+| Temp Mail | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Temp%20Mail.mrs) | 2026/12/13 |
 | Tencent | 557 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent.mrs) | 2026/12/13 |
 | Tencent Cloud | 289 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Cloud.mrs) | 2026/12/13 |
 | Tencent Games | 84 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Games.mrs) | 2026/12/11 |
@@ -915,13 +1284,17 @@
 | Tencent Yuanbao | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Yuanbao.mrs) | 2026/12/11 |
 | Tencent Yuanqi | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Yuanqi.mrs) | 2026/12/11 |
 | tendcloud | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/tendcloud.mrs) | 2026/12/13 |
+| Terabox | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Terabox.mrs) | 2026/12/13 |
+| Termux | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Termux.mrs) | 2026/12/13 |
 | Tesla CN | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tesla%20CN.mrs) | 2026/12/11 |
+| Test IPv6 | 35 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Test%20IPv6.mrs) | 2026/12/13 |
 | tgbus | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/tgbus.mrs) | 2026/12/11 |
 | The Atlantic | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/The%20Atlantic.mrs) | 2026/12/11 |
 | The Economist | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/The%20Economist.mrs) | 2026/12/11 |
 | The Guardian | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/The%20Guardian.mrs) | 2026/12/11 |
 | The New Yorker | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/The%20New%20Yorker.mrs) | 2026/12/11 |
 | The Times | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/The%20Times.mrs) | 2026/12/11 |
+| Thelinuxfoundation | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Thelinuxfoundation.mrs) | 2026/12/13 |
 | Thesun | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Thesun.mrs) | 2026/12/11 |
 | Thetype | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Thetype.mrs) | 2026/12/11 |
 | Thomsonreuters | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Thomsonreuters.mrs) | 2026/12/11 |
@@ -933,7 +1306,8 @@
 | tianyancha | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/tianyancha.mrs) | 2026/12/11 |
 | Tidal | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tidal.mrs) | 2026/12/11 |
 | Tide | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tide.mrs) | 2026/12/13 |
-| TikTok | 39 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TikTok.mrs) | 2026/12/11 |
+| TikTok | 35 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TikTok.mrs) | 2026/12/13 |
+| Tilda | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tilda.mrs) | 2026/12/13 |
 | Time | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Time.mrs) | 2026/12/11 |
 | Tmall | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tmall.mrs) | 2026/12/11 |
 | Tmdb | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tmdb.mrs) | 2026/12/11 |
@@ -945,6 +1319,7 @@
 | tongfang | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/tongfang.mrs) | 2026/12/11 |
 | Tonhub | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tonhub.mrs) | 2026/12/13 |
 | Tonkeeper | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tonkeeper.mrs) | 2026/12/13 |
+| Tor Project | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tor%20Project.mrs) | 2026/12/13 |
 | TorFX | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TorFX.mrs) | 2026/12/13 |
 | Toss Bank KR | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Toss%20Bank%20KR.mrs) | 2026/12/11 |
 | Trade Republic | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trade%20Republic.mrs) | 2026/12/13 |
@@ -953,6 +1328,7 @@
 | Trae Intl | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trae%20Intl.mrs) | 2026/12/11 |
 | TransferGo | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TransferGo.mrs) | 2026/12/13 |
 | TransferMate | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TransferMate.mrs) | 2026/12/13 |
+| Trello | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trello.mrs) | 2026/12/13 |
 | Trezor | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trezor.mrs) | 2026/12/11 |
 | TronGrid | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TronGrid.mrs) | 2026/12/13 |
 | TronLink | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TronLink.mrs) | 2026/12/13 |
@@ -961,17 +1337,21 @@
 | Trust Bank SG | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trust%20Bank%20SG.mrs) | 2026/12/11 |
 | Trust Wallet | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trust%20Wallet.mrs) | 2026/12/11 |
 | trustasia | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/trustasia.mrs) | 2026/12/11 |
+| Trustwave | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trustwave.mrs) | 2026/12/13 |
 | Tubi | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tubi.mrs) | 2026/12/11 |
 | Tumblr | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tumblr.mrs) | 2026/12/11 |
 | Tvb | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tvb.mrs) | 2026/12/11 |
 | Tvdb | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tvdb.mrs) | 2026/12/11 |
 | TVer | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TVer.mrs) | 2026/12/11 |
+| Twca | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Twca.mrs) | 2026/12/13 |
 | Twisto | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Twisto.mrs) | 2026/12/13 |
 | Twitch | 35 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Twitch.mrs) | 2026/12/11 |
+| Typekit | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Typekit.mrs) | 2026/12/13 |
 | U-NEXT | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/U-NEXT.mrs) | 2026/12/11 |
 | U.S. Bank US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/U.S.%20Bank%20US.mrs) | 2026/12/11 |
 | Ubisoft | 31 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ubisoft.mrs) | 2026/12/11 |
 | UBS CH | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/UBS%20CH.mrs) | 2026/12/11 |
+| Ubuntu | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ubuntu.mrs) | 2026/12/13 |
 | ubuntukylin | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ubuntukylin.mrs) | 2026/12/11 |
 | uc | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/uc.mrs) | 2026/12/11 |
 | ucloud | 54 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ucloud.mrs) | 2026/12/11 |
@@ -980,16 +1360,21 @@
 | UnionPay | 14 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/UnionPay.mrs) | 2026/12/11 |
 | Uniswap | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Uniswap.mrs) | 2026/12/11 |
 | United Daily News | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/United%20Daily%20News.mrs) | 2026/12/11 |
+| Unity | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Unity.mrs) | 2026/12/13 |
 | Unity CN | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Unity%20CN.mrs) | 2026/12/11 |
 | UOB SG | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/UOB%20SG.mrs) | 2026/12/11 |
+| Uoliv | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Uoliv.mrs) | 2026/12/13 |
 | upai | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/upai.mrs) | 2026/12/11 |
 | Upbit | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Upbit.mrs) | 2026/12/11 |
 | USA Today | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/USA%20Today.mrs) | 2026/12/11 |
+| Usersdrive | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Usersdrive.mrs) | 2026/12/13 |
+| V8 | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/V8.mrs) | 2026/12/13 |
 | vancl | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/vancl.mrs) | 2026/12/11 |
 | vaptcha | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/vaptcha.mrs) | 2026/12/11 |
 | Varo Bank | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Varo%20Bank.mrs) | 2026/12/13 |
 | Venmo | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Venmo.mrs) | 2026/12/11 |
 | Verifone | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Verifone.mrs) | 2026/12/11 |
+| Verisign Pki | 50 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Verisign%20Pki.mrs) | 2026/12/13 |
 | vgtime | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/vgtime.mrs) | 2026/12/11 |
 | Viber | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Viber.mrs) | 2026/12/11 |
 | Vimeo | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Vimeo.mrs) | 2026/12/11 |
@@ -1000,15 +1385,19 @@
 | Vivid Money | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Vivid%20Money.mrs) | 2026/12/13 |
 | Vivo | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Vivo.mrs) | 2026/12/11 |
 | VK | 37 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/VK.mrs) | 2026/12/11 |
+| VMware | 103 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/VMware.mrs) | 2026/12/13 |
 | VOA | 48 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/VOA.mrs) | 2026/12/11 |
+| Vodafone | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Vodafone.mrs) | 2026/12/13 |
 | Volcengine | 278 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Volcengine.mrs) | 2026/12/11 |
 | Volmoe | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Volmoe.mrs) | 2026/12/11 |
 | Voxmedia | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Voxmedia.mrs) | 2026/12/11 |
+| Vrcdn | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Vrcdn.mrs) | 2026/12/13 |
 | VRChat | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/VRChat.mrs) | 2026/12/11 |
 | vrzwk | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/vrzwk.mrs) | 2026/12/11 |
 | Wall Street Journal | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Wall%20Street%20Journal.mrs) | 2026/12/11 |
 | WalletConnect | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/WalletConnect.mrs) | 2026/12/11 |
 | Wallhaven | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Wallhaven.mrs) | 2026/12/11 |
+| Walmart | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Walmart.mrs) | 2026/12/13 |
 | wanfang | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/wanfang.mrs) | 2026/12/11 |
 | wangsu | 27 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/wangsu.mrs) | 2026/12/11 |
 | wanmei | 14 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/wanmei.mrs) | 2026/12/11 |
@@ -1020,6 +1409,8 @@
 | WB Games | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/WB%20Games.mrs) | 2026/12/11 |
 | Wealthify | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Wealthify.mrs) | 2026/12/13 |
 | weathercn | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/weathercn.mrs) | 2026/12/11 |
+| Webex | 15 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Webex.mrs) | 2026/12/13 |
+| Webflow | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Webflow.mrs) | 2026/12/13 |
 | Webnovel | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Webnovel.mrs) | 2026/12/11 |
 | Webull | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Webull.mrs) | 2026/12/13 |
 | Weibo | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Weibo.mrs) | 2026/12/11 |
@@ -1033,13 +1424,18 @@
 | Westpac AU | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Westpac%20AU.mrs) | 2026/12/11 |
 | WeTV | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/WeTV.mrs) | 2026/12/11 |
 | WhatsApp | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/WhatsApp.mrs) | 2026/12/11 |
+| Wildberries | 99 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Wildberries.mrs) | 2026/12/13 |
+| Windows Update CN | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Windows%20Update%20CN.mrs) | 2026/12/13 |
 | Windsurf | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Windsurf.mrs) | 2026/12/11 |
 | Wink | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Wink.mrs) | 2026/12/11 |
 | Wise | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Wise.mrs) | 2026/12/11 |
 | Wisekey | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Wisekey.mrs) | 2026/12/11 |
+| Wish | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Wish.mrs) | 2026/12/13 |
 | wiwide | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/wiwide.mrs) | 2026/12/11 |
+| Wix | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Wix.mrs) | 2026/12/13 |
 | wjx | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/wjx.mrs) | 2026/12/11 |
 | wolai | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/wolai.mrs) | 2026/12/11 |
+| Wordpress | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Wordpress.mrs) | 2026/12/13 |
 | WorkBuddy | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/WorkBuddy.mrs) | 2026/12/11 |
 | Worldpay | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Worldpay.mrs) | 2026/12/11 |
 | WorldRemit | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/WorldRemit.mrs) | 2026/12/13 |
@@ -1050,6 +1446,7 @@
 | xAI | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/xAI.mrs) | 2026/12/13 |
 | Xbox | 41 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Xbox.mrs) | 2026/12/11 |
 | xd | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/xd.mrs) | 2026/12/11 |
+| XDA | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/XDA.mrs) | 2026/12/13 |
 | XE | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/XE.mrs) | 2026/12/13 |
 | xedge | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/xedge.mrs) | 2026/12/11 |
 | xiaoheihe | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/xiaoheihe.mrs) | 2026/12/11 |
@@ -1063,6 +1460,7 @@
 | xueersi | 15 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/xueersi.mrs) | 2026/12/11 |
 | xueqiu | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/xueqiu.mrs) | 2026/12/11 |
 | xunlei | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/xunlei.mrs) | 2026/12/11 |
+| Yahoo CN | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Yahoo%20CN.mrs) | 2026/12/13 |
 | Yazui AI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Yazui%20AI.mrs) | 2026/12/11 |
 | Ycombinator | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ycombinator.mrs) | 2026/12/11 |
 | ymtc | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ymtc.mrs) | 2026/12/11 |
@@ -1086,6 +1484,7 @@
 | yundaex | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/yundaex.mrs) | 2026/12/11 |
 | yunfanjiasu | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/yunfanjiasu.mrs) | 2026/12/11 |
 | yy | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/yy.mrs) | 2026/12/11 |
+| Z Library | 48 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Z%20Library.mrs) | 2026/12/13 |
 | Z.ai | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Z.ai.mrs) | 2026/12/11 |
 | ZA Bank HK | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ZA%20Bank%20HK.mrs) | 2026/12/11 |
 | Zaobao | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Zaobao.mrs) | 2026/12/11 |
@@ -1102,6 +1501,7 @@
 | Zilch | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Zilch.mrs) | 2026/12/13 |
 | Zip | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Zip.mrs) | 2026/12/13 |
 | ziroom | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ziroom.mrs) | 2026/12/11 |
+| Zoom CN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Zoom%20CN.mrs) | 2026/12/13 |
 | zte | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/zte.mrs) | 2026/12/11 |
 | zto-express | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/zto-express.mrs) | 2026/12/11 |
 | zuoyebang | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/zuoyebang.mrs) | 2026/12/11 |

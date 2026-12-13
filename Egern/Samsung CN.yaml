@@ -1,7 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 2
+# Updated: 2026/12/13
+# Rule Count: 4
+
+domain_set:
+  - samsungcloudcn.com
+  - samsunghealthcn.com
 
 domain_suffix_set:
   - samsung.com.cn

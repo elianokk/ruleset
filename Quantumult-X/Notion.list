@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 7
+
+host-suffix,notion-static.com,proxy
+host-suffix,notion-status.com,proxy
+host-suffix,notion.com,proxy
+host-suffix,notion.new,proxy
+host-suffix,notion.site,proxy
+host-suffix,notion.so,proxy
+host-suffix,notionusercontent.com,proxy

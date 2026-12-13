@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 7
+
+domain_suffix_set:
+  - solarcity.com
+  - tesla.com
+  - tesla.services
+  - teslaenergy.services
+  - teslamotors.com
+  - teslazta.net
+  - ts.la

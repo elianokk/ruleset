@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 5
+
+host,clients1.google.com,proxy
+host,pki.google.com,proxy
+host,preprod-publicca.googleapis.com,proxy
+host,publicca.googleapis.com,proxy
+host-suffix,pki.goog,proxy

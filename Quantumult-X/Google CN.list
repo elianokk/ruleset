@@ -1,0 +1,26 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 21
+
+host,crl.pki.goog,direct
+host,crls.pki.goog,direct
+host,dl.google.com,direct
+host,dl.l.google.com,direct
+host,fonts.googleapis.com,direct
+host,fonts.gstatic.com,direct
+host,googleapis-cn.com,direct
+host,googleapps-cn.com,direct
+host,gstatic-cn.com,direct
+host,gvt1-cn.com,direct
+host,gvt2-cn.com,direct
+host,ocsp.pki.goog,direct
+host,pki-goog.l.google.com,direct
+host-suffix,g.cn,direct
+host-suffix,ggpht.cn,direct
+host-suffix,gkecnapps.cn,direct
+host-suffix,google.cn,direct
+host-suffix,googleapis.cn,direct
+host-suffix,googlecnapps.cn,direct
+host-suffix,gstatic.cn,direct
+host-suffix,gstaticcnapps.cn,direct

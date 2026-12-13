@@ -1,0 +1,70 @@
+{
+  "input_rules": 55,
+  "input_types": {
+    "DOMAIN": 39,
+    "DOMAIN-SUFFIX": 16,
+    "DOMAIN-KEYWORD": 0,
+    "DOMAIN-WILDCARD": 0,
+    "DOMAIN-REGEX": 0
+  },
+  "removed_from_other_rulesets": 0,
+  "affected_rulesets": 0,
+  "removed_by_ruleset": {},
+  "domain_rules": 55,
+  "empty_rulesets": [],
+  "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
+  "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
+  "broad_match_examples": [],
+  "business_exemptions": [
+    {
+      "kind": "DOMAIN-SUFFIX",
+      "value": "analytics.tiktok.com",
+      "protected_domains": [
+        "analytics.tiktok.com"
+      ],
+      "reason": "business exception wins; broad matches cannot encode a hole"
+    }
+  ],
+  "client_coverage": {
+    "Mihomo": {
+      "unrepresented": [],
+      "primary": "Analytics.mrs",
+      "domain_only": "Analytics.mrs",
+      "mrs_domain_rules": 55,
+      "additional_rules": 0,
+      "total": 55
+    },
+    "Stash": {
+      "unrepresented": [],
+      "primary": "Analytics.mrs",
+      "domain_only": "Analytics.mrs",
+      "mrs_domain_rules": 55,
+      "additional_rules": 0,
+      "total": 55
+    },
+    "Surge": {
+      "unrepresented": [],
+      "total": 55
+    },
+    "Loon": {
+      "unrepresented": [],
+      "total": 55
+    },
+    "Quantumult-X": {
+      "unrepresented": [],
+      "total": 55
+    },
+    "Egern": {
+      "unrepresented": [],
+      "total": 55
+    },
+    "Shadowrocket": {
+      "unrepresented": [],
+      "total": 55
+    },
+    "sing-box": {
+      "unrepresented": [],
+      "total": 55
+    }
+  }
+}

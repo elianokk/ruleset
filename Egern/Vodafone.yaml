@@ -1,0 +1,17 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 11
+
+domain_suffix_set:
+  - myvodafone.com.au
+  - myvodafone.com.ws
+  - vodafone.co.uk
+  - vodafone.com
+  - vodafone.com.au
+  - vodafone.com.tr
+  - vodafone.de
+  - vodafone.it
+  - vodafone.nl
+  - vodafoneziggo.nl
+  - ziggo.nl

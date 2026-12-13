@@ -1,0 +1,16 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 10
+
+domain_suffix_set:
+  - atl-paas.net
+  - atlassian-dev.net
+  - atlassian.com
+  - atlassian.net
+  - bitbucket.org
+  - jira.com
+  - ss-inf.net
+  - statuspage.io
+  - trello.com
+  - trellocdn.com

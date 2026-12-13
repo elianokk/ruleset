@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/12
-# Rule Count: 863
+# Updated: 2026/12/13
+# Rule Count: 866
 
 host,discord-attachments-uploads-prd.storage.googleapis.com,proxy
 host,e122475.dscg.akamaiedge.net,proxy
@@ -355,6 +355,7 @@ host-suffix,fbidb.io,proxy
 host-suffix,fbinc.com,proxy
 host-suffix,fbinnovation.com,proxy
 host-suffix,fbmarketing.com,proxy
+host-suffix,fbmessenger.com,proxy
 host-suffix,fbreg.com,proxy
 host-suffix,fbrpms.com,proxy
 host-suffix,fbsbx.com,proxy
@@ -532,6 +533,7 @@ host-suffix,liverail.tv,proxy
 host-suffix,lnkd.in,proxy
 host-suffix,lnstagram-help.com,proxy
 host-suffix,login-account.net,proxy
+host-suffix,m.me,proxy
 host-suffix,maniakey.homes,proxy
 host-suffix,markzuckerberg.com,proxy
 host-suffix,mastodon.online,proxy
@@ -575,6 +577,7 @@ host-suffix,mvk.com,proxy
 host-suffix,my.weibo.com,proxy
 host-suffix,myfbfans.com,proxy
 host-suffix,myteamspeak.com,proxy
+host-suffix,nbabot.net,proxy
 host-suffix,newsfeed.com,proxy
 host-suffix,nextstop.com,proxy
 host-suffix,nhncorp.jp,proxy

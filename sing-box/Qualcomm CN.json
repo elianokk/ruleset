@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "qualcomm.cn.cdn.cloudflare.net"
+      ],
+      "domain_suffix": [
+        "qceventscenter.com.cn",
+        "qualcomm.cn",
+        "qualcommventures.cn",
+        "snapdragon.cn",
+        "xtracloud.cn"
+      ]
+    }
+  ]
+}

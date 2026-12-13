@@ -232,7 +232,15 @@ def _approved_keys() -> set[tuple[str, str, str]]:
 
 def sync_agh(fetch: Callable[[str, int], bytes]) -> tuple[dict, dict]:
     cache_dir = CACHE / 'agh-rules-cn'
+    from business_allow import load as load_allow, check_retained
+    allow_path = cache_dir / 'user_rules.yaml'
+    previous_allow = load_allow(allow_path)[1] if allow_path.is_file() else {}
     lock, files = _snapshot(fetch, AGH_REPOSITORY, 'main', cache_dir, AGH_FILES)
+    required, _ = load_allow(cache_dir / 'user_rules.yaml')
+    check_retained(required, previous_allow)
+    previous_build = STATE / 'build-manifest.json'
+    if previous_build.exists():
+        check_retained(required, json.loads(previous_build.read_text('utf-8')).get('business_allow', {}))
     rows = parse_agh_rules(files['rules.txt'].decode('utf-8'))
     watch = parse_agh_rules(files['watchlist.txt'].decode('utf-8'))
     allow = parse_agh_rules(files['user_rules.yaml'].decode('utf-8'))
@@ -248,7 +256,7 @@ def sync_agh(fetch: Callable[[str, int], bytes]) -> tuple[dict, dict]:
     old_watch = set(previous.get('watch_domains', []))
     report = {
         **lock,
-        'role': 'discovery-only-for-Ads-and-Telemetry; business-allow-is-an-audit-signal',
+        'role': 'mandatory user_rules; reviewed force-block hosts; business_allow is audit only',
         'block_count': len(block_domains),
         'watch_count': len(watch_domains),
         'allow_count': len(allow_domains),
@@ -261,7 +269,7 @@ def sync_agh(fetch: Callable[[str, int], bytes]) -> tuple[dict, dict]:
         'removed_block_domains': sorted(old_block - block_domains),
         'new_watch_domains': sorted(watch_domains - old_watch),
         'sections': sorted({row['section'] for row in rows if row['section']}),
-        'classification': 'candidate-only; never directly overwrites Ads, Telemetry or platform rules',
+        'classification': 'purpose-filtered force-block endpoints; watchlist excluded',
     }
     write_if_changed(previous_path, (json.dumps(report, ensure_ascii=False, indent=2) + '\n').encode())
     return report, lock

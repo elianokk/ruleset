@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "js.monitor.azure.com"
+      ],
+      "domain_suffix": [
+        "applicationinsights.io",
+        "applicationinsights.net",
+        "aria.ms",
+        "data.microsoft.com",
+        "nelreports.net",
+        "telemetry.microsoft.com"
+      ]
+    }
+  ]
+}

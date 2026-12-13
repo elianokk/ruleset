@@ -1,11 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 48
-
-domain_set:
-  - zftksc.cdn-settings.appsflyersdk.com
-  - zftksc.launches.appsflyersdk.com
+# Rule Count: 46
 
 domain_suffix_set:
   - binance.cc

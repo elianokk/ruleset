@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
+host-suffix,webflow-ext.com,proxy
+host-suffix,webflow.com,proxy
+host-suffix,webflow.io,proxy
+host-suffix,website-files.com,proxy

@@ -1,0 +1,15 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 10
+
+host-suffix,atl-paas.net,proxy
+host-suffix,atlassian-dev.net,proxy
+host-suffix,atlassian.com,proxy
+host-suffix,atlassian.net,proxy
+host-suffix,bitbucket.org,proxy
+host-suffix,jira.com,proxy
+host-suffix,ss-inf.net,proxy
+host-suffix,statuspage.io,proxy
+host-suffix,trello.com,proxy
+host-suffix,trellocdn.com,proxy

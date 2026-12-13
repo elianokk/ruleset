@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 5
+
+host-suffix,godaddy,proxy
+host-suffix,godaddy.com,proxy
+host-suffix,godaddy.net,proxy
+host-suffix,wsimg.com,proxy
+host-suffix,x.co,proxy

@@ -1,1 +1,4 @@
 DOMAIN-SUFFIX,intel.cn
+DOMAIN-SUFFIX,intel.com.cn
+DOMAIN-SUFFIX,intelrealsense.cn
+DOMAIN-SUFFIX,xn--ztsq84g.cn

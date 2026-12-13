@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "galaxyappstore.com",
+        "galaxymobile.jp",
+        "game-platform.net",
+        "knoxemm.com",
+        "ospserver.net",
+        "samsung",
+        "samsung.com",
+        "samsungapps.com",
+        "samsungcloud.com",
+        "samsungconsent.com",
+        "samsungdm.com",
+        "samsunggalaxyfriends.com",
+        "samsunghealth.com",
+        "samsungiotcloud.com",
+        "samsungiots.com",
+        "samsungknox.com",
+        "samsungosp.com",
+        "samsungqbe.com",
+        "samsungrs.com",
+        "smartthings.com",
+        "xn--cg4bki"
+      ]
+    }
+  ]
+}

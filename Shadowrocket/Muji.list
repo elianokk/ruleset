@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 7
+
+DOMAIN-SUFFIX,muji.com
+DOMAIN-SUFFIX,muji.com.hk
+DOMAIN-SUFFIX,muji.eu
+DOMAIN-SUFFIX,muji.net
+DOMAIN-SUFFIX,muji.tw
+DOMAIN-SUFFIX,muji.us
+DOMAIN-SUFFIX,mujikorea.net

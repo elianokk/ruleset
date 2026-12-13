@@ -3,7 +3,10 @@
   "rules": [
     {
       "domain_suffix": [
-        "intel.cn"
+        "intel.cn",
+        "intel.com.cn",
+        "intelrealsense.cn",
+        "xn--ztsq84g.cn"
       ]
     }
   ]

@@ -1,0 +1,78 @@
+{
+  "input_rules": 1610,
+  "input_types": {
+    "DOMAIN": 1422,
+    "DOMAIN-SUFFIX": 188,
+    "DOMAIN-KEYWORD": 0,
+    "DOMAIN-WILDCARD": 0,
+    "DOMAIN-REGEX": 0
+  },
+  "removed_from_other_rulesets": 0,
+  "affected_rulesets": 0,
+  "removed_by_ruleset": {},
+  "domain_rules": 1610,
+  "empty_rulesets": [],
+  "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
+  "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
+  "broad_match_examples": [],
+  "business_exemptions": [
+    {
+      "kind": "DOMAIN",
+      "value": "analytics.tiktok.com",
+      "protected_domains": [
+        "analytics.tiktok.com"
+      ],
+      "reason": "business exception wins; broad matches cannot encode a hole"
+    },
+    {
+      "kind": "DOMAIN-SUFFIX",
+      "value": "analytics.tiktok.com",
+      "protected_domains": [
+        "analytics.tiktok.com"
+      ],
+      "reason": "business exception wins; broad matches cannot encode a hole"
+    }
+  ],
+  "client_coverage": {
+    "Mihomo": {
+      "unrepresented": [],
+      "primary": "Privacy.mrs",
+      "domain_only": "Privacy.mrs",
+      "mrs_domain_rules": 1610,
+      "additional_rules": 0,
+      "total": 1610
+    },
+    "Stash": {
+      "unrepresented": [],
+      "primary": "Privacy.mrs",
+      "domain_only": "Privacy.mrs",
+      "mrs_domain_rules": 1610,
+      "additional_rules": 0,
+      "total": 1610
+    },
+    "Surge": {
+      "unrepresented": [],
+      "total": 1610
+    },
+    "Loon": {
+      "unrepresented": [],
+      "total": 1610
+    },
+    "Quantumult-X": {
+      "unrepresented": [],
+      "total": 1610
+    },
+    "Egern": {
+      "unrepresented": [],
+      "total": 1610
+    },
+    "Shadowrocket": {
+      "unrepresented": [],
+      "total": 1610
+    },
+    "sing-box": {
+      "unrepresented": [],
+      "total": 1610
+    }
+  }
+}

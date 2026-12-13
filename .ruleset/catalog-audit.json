@@ -1,0 +1,125 @@
+{
+  "direct_losses": [],
+  "moved_to_blocking": [
+    {
+      "file": "China",
+      "kind": "suffix",
+      "value": "51.la"
+    },
+    {
+      "file": "China",
+      "kind": "suffix",
+      "value": "beizi.biz"
+    },
+    {
+      "file": "China",
+      "kind": "suffix",
+      "value": "gz-data.com"
+    },
+    {
+      "file": "China",
+      "kind": "suffix",
+      "value": "gzads.com"
+    },
+    {
+      "file": "China",
+      "kind": "suffix",
+      "value": "ipinyou.com.cn"
+    },
+    {
+      "file": "China",
+      "kind": "suffix",
+      "value": "reachmax.cn"
+    },
+    {
+      "file": "China",
+      "kind": "suffix",
+      "value": "reyun.com"
+    },
+    {
+      "file": "China",
+      "kind": "suffix",
+      "value": "shuzilm.cn"
+    },
+    {
+      "file": "China",
+      "kind": "suffix",
+      "value": "telecome.cn"
+    },
+    {
+      "file": "China",
+      "kind": "suffix",
+      "value": "unioncom.cc"
+    },
+    {
+      "file": "China",
+      "kind": "suffix",
+      "value": "wwads.cn"
+    },
+    {
+      "file": "China-Native",
+      "kind": "suffix",
+      "value": "51.la"
+    },
+    {
+      "file": "China-Native",
+      "kind": "suffix",
+      "value": "beizi.biz"
+    },
+    {
+      "file": "China-Native",
+      "kind": "suffix",
+      "value": "gz-data.com"
+    },
+    {
+      "file": "China-Native",
+      "kind": "suffix",
+      "value": "gzads.com"
+    },
+    {
+      "file": "China-Native",
+      "kind": "suffix",
+      "value": "ipinyou.com.cn"
+    },
+    {
+      "file": "China-Native",
+      "kind": "suffix",
+      "value": "reachmax.cn"
+    },
+    {
+      "file": "China-Native",
+      "kind": "suffix",
+      "value": "reyun.com"
+    },
+    {
+      "file": "China-Native",
+      "kind": "suffix",
+      "value": "shuzilm.cn"
+    },
+    {
+      "file": "China-Native",
+      "kind": "suffix",
+      "value": "telecome.cn"
+    },
+    {
+      "file": "China-Native",
+      "kind": "suffix",
+      "value": "unioncom.cc"
+    },
+    {
+      "file": "China-Native",
+      "kind": "suffix",
+      "value": "wwads.cn"
+    }
+  ],
+  "missing_products": [],
+  "brands_checked": 39,
+  "products_checked": 72,
+  "identical_subscriptions": [
+    [
+      "Talkatone",
+      "VoIP"
+    ]
+  ],
+  "status": "passed"
+}

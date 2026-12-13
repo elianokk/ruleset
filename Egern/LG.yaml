@@ -1,0 +1,18 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 10
+
+domain_set:
+  - lgelectronics.122.2o7.net
+
+domain_suffix_set:
+  - lg.com
+  - lgappstv.com
+  - lge.co.kr
+  - lge.com
+  - lgecareers.com
+  - lghvac.com
+  - lghvacstory.com
+  - lgrecyclingprogram.com
+  - lgsalesportal.com

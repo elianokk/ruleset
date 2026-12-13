@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 47701
+# Rule Count: 47691
 
 domain_set:
   - account-cn.alibabacloud.com
@@ -9,6 +9,7 @@ domain_set:
   - api.blipsandchitz.me
   - cn.alibabacloud.com
   - ctdsb.clouddiffuse.xyz
+  - doh.18bit.cn
   - end-api.shallow.ink
   - end.shallow.ink
   - izattime.qcomgeo2.com
@@ -1458,7 +1459,6 @@ domain_suffix_set:
   - 50wuv1580.shop
   - 50wuv4396.cc
   - 51.com
-  - 51.la
   - 5104p0.cn
   - 5107who.com
   - 510alipay.cn
@@ -5529,7 +5529,6 @@ domain_suffix_set:
   - beiyongzhan.com
   - beiyxiu.cn
   - beiyxiu.net
-  - beizi.biz
   - beizi.info
   - beizi.online
   - belertech.com
@@ -16483,7 +16482,6 @@ domain_suffix_set:
   - gyxx365.com
   - gyyonyou.com
   - gyzq.com.cn
-  - gz-data.com
   - gz-giant.com
   - gz-onehealth.cn
   - gz-onehealtn.cn
@@ -16496,7 +16494,6 @@ domain_suffix_set:
   - gz12301.com
   - gz263xmail.com
   - gz51la.com
-  - gzads.com
   - gzasc.com
   - gzayrc.com
   - gzbanyuan.com
@@ -20044,7 +20041,6 @@ domain_suffix_set:
   - ipfuyang.cn
   - iphoneche.cn
   - iphoto.ly
-  - ipinyou.com.cn
   - ipip.net
   - ipivi.org
   - ipkashi.cn
@@ -31563,7 +31559,6 @@ domain_suffix_set:
   - rdnsdb.com
   - reabb.com
   - reachentrophy.cn
-  - reachmax.cn
   - react-native.cn
   - readboy.com
   - readboy.com.cn
@@ -31760,7 +31755,6 @@ domain_suffix_set:
   - reyijuuc.com
   - reyijuuc.com.cn
   - reyingtao.com
-  - reyun.com
   - rezen.cc
   - rezen.tech
   - rezen.vip
@@ -34054,7 +34048,6 @@ domain_suffix_set:
   - shuzijingxin.com
   - shuzijingxin.net
   - shuzijz.cn
-  - shuzilm.cn
   - shuzilm.com
   - shuziqianxiang.cn
   - shuziqianxiang.com
@@ -36342,7 +36335,6 @@ domain_suffix_set:
   - telds.cn
   - teleai.com.cn
   - telecom-sh.com
-  - telecome.cn
   - telecomjs.com
   - telecomsci.cn
   - telecomsci.com
@@ -38946,7 +38938,6 @@ domain_suffix_set:
   - uniny.com.cn
   - uniny.net
   - uniona.cn
-  - unioncom.cc
   - unionmem.com
   - unionmemory.com
   - unionpay.com
@@ -41729,7 +41720,6 @@ domain_suffix_set:
   - wvtikuzfo.com
   - wvvkmsrzz.com
   - wvwprsbzg.com
-  - wwads.cn
   - wwavkgetw.com
   - wwcsju.cn
   - wwey9.cn
