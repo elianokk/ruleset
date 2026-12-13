@@ -129,6 +129,8 @@ class HomepageDocumentationTests(unittest.TestCase):
         self.assertIn('Mihomo（Clash Meta）、Stash、Surge、Loon、Quantumult X、Egern、Shadowrocket、sing-box', text)
         self.assertIn('右键复制地址。',text)
         self.assertIn('提供按品牌、按用途与按地区选择的分流订阅',text)
+        self.assertIn('<a href="#brands">🏷️ 品牌订阅</a>', text)
+        self.assertIn('<a name="brands"></a>\n\n## 🏷️ 品牌订阅', text)
         self.assertIn('国际汇总只收录对应的国际业务；中国大陆运营业务单独整理。',text)
         self.assertNotIn('Mihomo / Stash 的 DOM 与 IP 订阅分行显示',text)
         self.assertIn('🧱 IP 归属',text)

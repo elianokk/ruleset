@@ -315,7 +315,7 @@ def homepage(build):
     quick_links = (
         '<p align="center"><a href="#-全部规则">📚 订阅入口</a> · '
         '<a href="CATALOG.md">🗂️ 完整索引</a> · <a href="#-八类汇总">🌐 八类汇总</a> · '
-        '<a href="#-品牌订阅">🏷️ 品牌订阅</a> · <a href="#-按业务用途">🧭 按业务用途</a> · '
+        '<a href="#brands">🏷️ 品牌订阅</a> · <a href="#-按业务用途">🧭 按业务用途</a> · '
         '<a href="#-geo-数据">Geo 数据</a> · <a href="#-图标">🎨 图标</a></p>'
     )
     principles = '''<table width="100%">
@@ -360,6 +360,7 @@ def homepage(build):
     ]
     lines += [fine_summary(build, name, category, description) for name, category, description in MAIN]
     lines += [
+        '<a name="brands"></a>',
         '## 🏷️ 品牌订阅',
         '品牌规则合并品牌域名和表中列出的产品。' + ROUTING_ORDER,
         table(build, BRAND_NAMES, descriptions=BRAND_DESCRIPTIONS),

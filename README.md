@@ -10,7 +10,7 @@
 
 提供按品牌、按用途与按地区选择的分流订阅，覆盖 Google、Apple、Amazon、Microsoft 等品牌及开发、电商、学术、网盘、通信、密码管理等业务；并维护 Geo 数据与共享图标。
 
-<p align="center"><a href="#-全部规则">📚 订阅入口</a> · <a href="CATALOG.md">🗂️ 完整索引</a> · <a href="#-八类汇总">🌐 八类汇总</a> · <a href="#-品牌订阅">🏷️ 品牌订阅</a> · <a href="#-按业务用途">🧭 按业务用途</a> · <a href="#-geo-数据">Geo 数据</a> · <a href="#-图标">🎨 图标</a></p>
+<p align="center"><a href="#-全部规则">📚 订阅入口</a> · <a href="CATALOG.md">🗂️ 完整索引</a> · <a href="#-八类汇总">🌐 八类汇总</a> · <a href="#brands">🏷️ 品牌订阅</a> · <a href="#-按业务用途">🧭 按业务用途</a> · <a href="#-geo-数据">Geo 数据</a> · <a href="#-图标">🎨 图标</a></p>
 
 ---
 
@@ -93,6 +93,8 @@
 <sub>ABN AMRO NL · ANZ AU · Barclays GB · BNU MO · BOCHK HK · Bunq NL · Capital One US · CCB KR · Chime · CIBC CA · Citi HK · Citibank US · CITIC Bank International · CMB Wing Lung · Commonwealth Bank AU · DBS HK · DBS SG · EQ Bank CA · Fusion Bank HK · GXS Bank SG · Hang Seng HK · HSBC GB · HSBC HK · ICBC Intl · iFAST Global Bank · JPMorgan Chase US · KB Bank KR · Livi Bank HK · Lunar Bank · Mizuho JP · Monzo GB · Mox Bank HK · MUFG JP · N26 DE · NAB AU · NatWest GB · OCBC SG · Rakuten Bank JP · RBC CA · Santander · Sberbank RU · Shinhan Bank KR · SMBC JP · SoFi US · Sony Bank JP · Starling Bank GB · Tbank Ru RU · Toss Bank KR · Truist US · Trust Bank SG · U.S. Bank US · UBS CH · UOB SG · Varo Bank · WeLab Bank HK · Wells Fargo US · Westpac AU · ZA Bank HK</sub>
 
 </details>
+
+<a name="brands"></a>
 
 ## 🏷️ 品牌订阅
 
