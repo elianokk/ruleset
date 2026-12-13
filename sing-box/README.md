@@ -13,9 +13,9 @@
 | AI Intl | 278 | 国际 AI 平台与开发者服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.json) | 2026/12/13 |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.json) | 2026/12/11 |
 | News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.json) | 2026/12/12 |
-| Media Intl | 1,126 | 国际影视、音乐、播客与非新闻直播 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.json) | 2026/12/13 |
+| Media Intl | 1,127 | 国际影视、音乐、播客与非新闻直播 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.json) | 2026/12/13 |
 | Social Intl | 866 | 国际社交、即时通信与社区 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.json) | 2026/12/13 |
-| Payments Intl | 827 | 国际支付、收单、电子钱包与汇款服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.json) | 2026/12/13 |
+| Payments Intl | 875 | 国际支付、收单、电子钱包与汇款服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.json) | 2026/12/13 |
 | Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Crypto.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Crypto.json) | 2026/12/13 |
 | Banks | 625 | 各国和地区的知名银行服务，排除中国大陆 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks.json) | 2026/12/13 |
 
@@ -23,34 +23,34 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Google | 777 | Android、Firebase、Flutter、Gemini、Gmail、Golang、Google Account、Google Docs、Google Drive、Google FCM、Google News、Google Play、Google Scholar、Google Search、Google Trust Services、YouTube | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google.json) | 2026/12/13 |
-| Apple | 1,361 | Apple Developer、Apple Intelligence、Apple Music、Apple News、Apple Podcasts、Apple TV Plus、AppleUpdate、iCloud、iCloud Private Relay | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple.json) | 2026/12/13 |
-| Amazon | 189 | AWS、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Imdb、Kindle、Prime Video、Twitch | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Amazon.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Amazon.json) | 2026/12/13 |
-| Microsoft | 512 | Azure、Bing、GitHub、GitHub Copilot、LinkedIn、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、OneDrive、Xbox | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft.json) | 2026/12/13 |
+| Google | 1,212 | Android、Dart、Fastlane、Firebase、Flutter、Gemini、Gmail、Golang、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Play、Google Scholar、Google Search、Google Trust Services、Polymer、V8、YouTube | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google.json) | 2026/12/13 |
+| Apple | 1,465 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple.json) | 2026/12/13 |
+| Amazon | 244 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Amazon.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Amazon.json) | 2026/12/13 |
+| Microsoft | 832 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Update CN、Xbox | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft.json) | 2026/12/13 |
 | Meta | 554 | Facebook、Facebook Dev、Facebook Messenger、Instagram、Meta AI、Oculus、Threads、WhatsApp | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Meta.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Meta.json) | 2026/12/13 |
 | Sony | 120 | PlayStation、Sonypictures | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sony.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sony.json) | 2026/12/13 |
-| Adobe | 121 | Behance、Creative Cloud、Typekit | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Adobe.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Adobe.json) | 2026/12/13 |
+| Adobe | 122 | Adobe CN、Behance、Creative Cloud、Typekit | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Adobe.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Adobe.json) | 2026/12/13 |
 | Mozilla | 67 | Firefox、MDN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Mozilla.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Mozilla.json) | 2026/12/13 |
-| Atlassian | 10 | Bitbucket、Jira、Statuspage、Trello | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Atlassian.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Atlassian.json) | 2026/12/13 |
-| Cisco | 117 | Webex | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cisco.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cisco.json) | 2026/12/13 |
+| Atlassian | 36 | Bitbucket、Jira、Statuspage、Trello | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Atlassian.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Atlassian.json) | 2026/12/13 |
+| Cisco | 158 | Cisco CN、Webex | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cisco.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cisco.json) | 2026/12/13 |
 | Oracle | 17 | AddThis、Java | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Oracle.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Oracle.json) | 2026/12/13 |
 | IBM | 20 | Hashicorp | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IBM.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IBM.json) | 2026/12/13 |
-| Broadcom | 104 | VMware | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Broadcom.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Broadcom.json) | 2026/12/13 |
-| Samsung | 21 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Samsung.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Samsung.json) | 2026/12/13 |
-| Intel | 283 | Intel Dev | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Intel.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Intel.json) | 2026/12/13 |
-| NVIDIA | 59 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/NVIDIA.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/NVIDIA.json) | 2026/12/13 |
-| AMD | 4 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AMD.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AMD.json) | 2026/12/13 |
-| Dell | 203 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Dell.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Dell.json) | 2026/12/13 |
-| HP | 157 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HP.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HP.json) | 2026/12/13 |
-| Tesla | 7 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tesla.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tesla.json) | 2026/12/13 |
-| Canon | 69 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Canon.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Canon.json) | 2026/12/13 |
-| ASUS | 3 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ASUS.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ASUS.json) | 2026/12/13 |
+| Broadcom | 105 | Broadcom CN、VMware | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Broadcom.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Broadcom.json) | 2026/12/13 |
+| Samsung | 25 | Samsung CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Samsung.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Samsung.json) | 2026/12/13 |
+| Intel | 287 | Intel CN、Intel Dev | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Intel.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Intel.json) | 2026/12/13 |
+| NVIDIA | 62 | NVIDIA CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/NVIDIA.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/NVIDIA.json) | 2026/12/13 |
+| AMD | 5 | AMD CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AMD.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AMD.json) | 2026/12/13 |
+| Dell | 209 | Dell CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Dell.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Dell.json) | 2026/12/13 |
+| HP | 158 | HP CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HP.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HP.json) | 2026/12/13 |
+| Tesla | 11 | Tesla CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tesla.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tesla.json) | 2026/12/13 |
+| Canon | 71 | Canon CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Canon.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Canon.json) | 2026/12/13 |
+| ASUS | 4 | ASUS CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ASUS.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ASUS.json) | 2026/12/13 |
 | LG | 10 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LG.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LG.json) | 2026/12/13 |
-| Qualcomm | 41 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Qualcomm.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Qualcomm.json) | 2026/12/13 |
-| Synology | 18 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Synology.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Synology.json) | 2026/12/13 |
-| QNAP | 4 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/QNAP.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/QNAP.json) | 2026/12/13 |
-| Cloudflare | 52 | Cloudflare AI Gateway、Cloudflare IPFS | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cloudflare.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cloudflare.json) | 2026/12/13 |
-| Zoom | 2 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zoom.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zoom.json) | 2026/12/13 |
+| Qualcomm | 49 | Qualcomm CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Qualcomm.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Qualcomm.json) | 2026/12/13 |
+| Synology | 20 | Synology CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Synology.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Synology.json) | 2026/12/13 |
+| QNAP | 8 | QNAP CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/QNAP.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/QNAP.json) | 2026/12/13 |
+| Cloudflare | 74 | Cloudflare AI Gateway、Cloudflare CN、Cloudflare IPFS | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cloudflare.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cloudflare.json) | 2026/12/13 |
+| Zoom | 56 | Zoom CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zoom.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zoom.json) | 2026/12/13 |
 | Notion | 7 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Notion.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Notion.json) | 2026/12/13 |
 | Zoho | 13 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zoho.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zoho.json) | 2026/12/13 |
 | Salesforce | 41 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Salesforce.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Salesforce.json) | 2026/12/13 |
@@ -58,22 +58,22 @@
 | DigitalOcean | 6 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DigitalOcean.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DigitalOcean.json) | 2026/12/13 |
 | Vultr | 1 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Vultr.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Vultr.json) | 2026/12/13 |
 | Hetzner | 14 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hetzner.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hetzner.json) | 2026/12/13 |
-| Akamai | 69 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Akamai.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Akamai.json) | 2026/12/13 |
+| Akamai | 80 | Akamai CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Akamai.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Akamai.json) | 2026/12/13 |
 | Fastly | 9 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Fastly.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Fastly.json) | 2026/12/13 |
-| Yahoo | 168 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Yahoo.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Yahoo.json) | 2026/12/13 |
+| Yahoo | 170 | Yahoo CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Yahoo.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Yahoo.json) | 2026/12/13 |
 | SpaceX | 2 | Starlink | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/SpaceX.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/SpaceX.json) | 2026/12/13 |
 
-先放 Business Allow，保留原业务线路。再放拦截、DNS CN、APNs、外国品牌中国区细则或 Foreign Direct，然后匹配产品、品牌和用途分类，最后放 China。例如 Windows Update CN → Microsoft，Twitch → Amazon。Gitlab 放在 China 前，可单独分流阿里云上的 GitLab 静态资源。同一主机下不同网页路径无法按域名分开。
+先放 Business Allow，保留原业务线路。再放拦截、DNS 端点、APNs、HomeKit、中国区细则或 Foreign Direct，然后匹配产品、品牌和用途分类，最后放 China。例如 Windows Update CN → Microsoft，Twitch → Amazon。Gitlab 放在 China 前，可单独分流阿里云上的 GitLab 静态资源。同一主机下不同网页路径无法按域名分开。
 
 ## 🧭 按业务用途
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Developer | 659 | 开发者平台、代码托管、构建和软件开发服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Developer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Developer.json) | 2026/12/13 |
+| Developer | 764 | 开发者平台、代码托管、构建和软件开发服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Developer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Developer.json) | 2026/12/13 |
 | E-commerce | 1,200 | 国际电商、零售与购物平台 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/E-commerce.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/E-commerce.json) | 2026/12/13 |
 | Academic | 464 | 学术出版、论文检索与研究服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Academic.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Academic.json) | 2026/12/13 |
 | Cloud Storage | 58 | 网盘、文件同步与云端存储服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cloud%20Storage.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cloud%20Storage.json) | 2026/12/13 |
-| Communication | 171 | 即时通信、协作与社区消息服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Communication.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Communication.json) | 2026/12/13 |
+| Communication | 303 | 即时通信、协作与社区消息服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Communication.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Communication.json) | 2026/12/13 |
 | Password Managers | 32 | 密码管理服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Password%20Managers.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Password%20Managers.json) | 2026/12/13 |
 | Speedtest | 308 | 网络测速与测速节点 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Speedtest.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Speedtest.json) | 2026/12/13 |
 | IP Check | 1,648 | 公网 IP、地理位置与 IPv6 检测 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IP%20Check.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IP%20Check.json) | 2026/12/13 |
@@ -92,7 +92,7 @@
 | Emby | 83 | 上游收录的 Emby 媒体服务站点 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Emby.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Emby.json) | 2026/12/13 |
 | Certificates | 227 | 证书颁发与证书状态服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Certificates.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Certificates.json) | 2026/12/13 |
 | CDN | 160 | 内容分发网络，可能影响使用共享节点的第三方站点 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CDN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CDN.json) | 2026/12/13 |
-| DoH | 118 | 加密 DNS 查询主机，保留已审核的国内直连入口 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DoH.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DoH.json) | 2026/12/13 |
+| DoH | 130 | 加密 DNS 查询主机，保留已审核的国内直连入口 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DoH.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DoH.json) | 2026/12/13 |
 | NTP | 90 | 网络时间同步服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/NTP.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/NTP.json) | 2026/12/13 |
 | Organizations | 122 | 非营利组织、基金会与开放项目 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Organizations.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Organizations.json) | 2026/12/13 |
 
@@ -100,9 +100,9 @@
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 53,573 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.json) | 2026/12/13 |
-| China-Native | 47,691 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China-Native.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China-Native.json) | 2026/12/13 |
-| Foreign Direct | 453 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Foreign%20Direct.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Foreign%20Direct.json) | 2026/12/13 |
+| China | 53,590 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.json) | 2026/12/13 |
+| China-Native | 47,700 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China-Native.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China-Native.json) | 2026/12/13 |
+| Foreign Direct | 461 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Foreign%20Direct.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Foreign%20Direct.json) | 2026/12/13 |
 
 ## 可选网络分流
 
@@ -221,13 +221,17 @@
 | APKCombo | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APKCombo.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APKCombo.json) | 2026/12/13 |
 | APKMirror | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APKMirror.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APKMirror.json) | 2026/12/13 |
 | APKPure | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APKPure.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APKPure.json) | 2026/12/13 |
-| APNs | 13 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APNs.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APNs.json) | 2026/12/12 |
+| APNs | 13 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APNs.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APNs.json) | 2026/12/13 |
+| App Store | 18 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/App%20Store.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/App%20Store.json) | 2026/12/13 |
+| Apple Account | 16 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Account.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Account.json) | 2026/12/13 |
 | Apple CDN CN | 37 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20CDN%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20CDN%20CN.json) | 2026/12/13 |
-| Apple CN | 121 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20CN.json) | 2026/12/13 |
+| Apple CN | 129 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20CN.json) | 2026/12/13 |
 | Apple Developer | 33 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Developer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Developer.json) | 2026/12/13 |
 | Apple Intelligence | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Intelligence.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Intelligence.json) | 2026/12/11 |
+| Apple Maps | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Maps.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Maps.json) | 2026/12/13 |
 | Apple Music | 11 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Music.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Music.json) | 2026/12/11 |
 | Apple News | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20News.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20News.json) | 2026/12/11 |
+| Apple Pay | 48 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Pay.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Pay.json) | 2026/12/13 |
 | Apple Podcasts | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Podcasts.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Podcasts.json) | 2026/12/11 |
 | Apple TV Plus | 8 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20TV%20Plus.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20TV%20Plus.json) | 2026/12/11 |
 | Appledaily | 32 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Appledaily.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Appledaily.json) | 2026/12/11 |
@@ -249,7 +253,7 @@
 | Autoru | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Autoru.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Autoru.json) | 2026/12/13 |
 | auxgroup | 24 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/auxgroup.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/auxgroup.json) | 2026/12/11 |
 | Avito | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Avito.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Avito.json) | 2026/12/13 |
-| AWS | 51 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AWS.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AWS.json) | 2026/12/13 |
+| AWS | 53 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AWS.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AWS.json) | 2026/12/13 |
 | AWS CN | 26 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AWS%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AWS%20CN.json) | 2026/12/11 |
 | Axios | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Axios.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Axios.json) | 2026/12/11 |
 | Azure | 62 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Azure.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Azure.json) | 2026/12/13 |
@@ -494,14 +498,14 @@
 | DMM | 7 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DMM.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DMM.json) | 2026/12/13 |
 | Dmm Porn | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Dmm%20Porn.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Dmm%20Porn.json) | 2026/12/13 |
 | DNS CN | 19 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DNS%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DNS%20CN.json) | 2026/12/13 |
-| DNS Intl | 123 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DNS%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DNS%20Intl.json) | 2026/12/13 |
+| DNS Intl | 130 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DNS%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DNS%20Intl.json) | 2026/12/13 |
 | dnspod | 14 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/dnspod.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/dnspod.json) | 2026/12/11 |
 | Docker | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Docker.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Docker.json) | 2026/12/13 |
 | Doi | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Doi.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Doi.json) | 2026/12/13 |
 | Dola | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Dola.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Dola.json) | 2026/12/11 |
 | dongchedi | 8 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/dongchedi.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/dongchedi.json) | 2026/12/11 |
 | dongjiao | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/dongjiao.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/dongjiao.json) | 2026/12/11 |
-| DoT | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DoT.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DoT.json) | 2026/12/13 |
+| DoT | 15 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DoT.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DoT.json) | 2026/12/13 |
 | Douban | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Douban.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Douban.json) | 2026/12/11 |
 | Doubao | 33 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Doubao.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Doubao.json) | 2026/12/11 |
 | Douyin | 71 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Douyin.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Douyin.json) | 2026/12/11 |
@@ -554,6 +558,7 @@
 | Facebook Dev | 44 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Facebook%20Dev.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Facebook%20Dev.json) | 2026/12/13 |
 | Facebook Messenger | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Facebook%20Messenger.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Facebook%20Messenger.json) | 2026/12/13 |
 | FACEIT | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/FACEIT.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/FACEIT.json) | 2026/12/11 |
+| FaceTime | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/FaceTime.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/FaceTime.json) | 2026/12/13 |
 | Falungong | 131 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Falungong.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Falungong.json) | 2026/12/11 |
 | Fanfiction | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Fanfiction.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Fanfiction.json) | 2026/12/11 |
 | Farfetch | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Farfetch.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Farfetch.json) | 2026/12/13 |
@@ -614,7 +619,7 @@
 | Gimy | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gimy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gimy.json) | 2026/12/11 |
 | Gitbook | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gitbook.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gitbook.json) | 2026/12/13 |
 | gitee | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/gitee.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/gitee.json) | 2026/12/11 |
-| GitHub | 60 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GitHub.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GitHub.json) | 2026/12/13 |
+| GitHub | 165 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GitHub.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GitHub.json) | 2026/12/13 |
 | GitHub Copilot | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GitHub%20Copilot.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GitHub%20Copilot.json) | 2026/12/11 |
 | Github1S | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Github1S.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Github1S.json) | 2026/12/13 |
 | Gitlab | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gitlab.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gitlab.json) | 2026/12/13 |
@@ -633,6 +638,7 @@
 | Google Docs | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Docs.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Docs.json) | 2026/12/13 |
 | Google Drive | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Drive.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Drive.json) | 2026/12/13 |
 | Google FCM | 12 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20FCM.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20FCM.json) | 2026/12/13 |
+| Google Meet | 9 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Meet.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Meet.json) | 2026/12/13 |
 | Google News | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20News.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20News.json) | 2026/12/11 |
 | Google Play | 7 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Play.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Play.json) | 2026/12/13 |
 | Google Scholar | 75 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Scholar.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Scholar.json) | 2026/12/13 |
@@ -677,6 +683,7 @@
 | Hm | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hm.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hm.json) | 2026/12/13 |
 | Homebrew | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Homebrew.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Homebrew.json) | 2026/12/13 |
 | Homedepot | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Homedepot.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Homedepot.json) | 2026/12/13 |
+| HomeKit | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HomeKit.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HomeKit.json) | 2026/12/13 |
 | Hong Kong Free Press | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hong%20Kong%20Free%20Press.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hong%20Kong%20Free%20Press.json) | 2026/12/11 |
 | Hongkongpost | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hongkongpost.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hongkongpost.json) | 2026/12/13 |
 | honor | 8 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/honor.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/honor.json) | 2026/12/11 |
@@ -721,6 +728,7 @@
 | Ikea | 91 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ikea.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ikea.json) | 2026/12/13 |
 | IKEA CN | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IKEA%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IKEA%20CN.json) | 2026/12/11 |
 | Imdb | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Imdb.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Imdb.json) | 2026/12/11 |
+| iMessage | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/iMessage.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/iMessage.json) | 2026/12/13 |
 | Imgix | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Imgix.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Imgix.json) | 2026/12/13 |
 | Imperialcollege | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Imperialcollege.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Imperialcollege.json) | 2026/12/13 |
 | Inflection Pi | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Inflection%20Pi.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Inflection%20Pi.json) | 2026/12/11 |
@@ -898,6 +906,7 @@
 | Microsoft Copilot | 7 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft%20Copilot.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft%20Copilot.json) | 2026/12/13 |
 | Microsoft Developer Services | 73 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft%20Developer%20Services.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft%20Developer%20Services.json) | 2026/12/13 |
 | Microsoft PKI | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft%20PKI.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft%20PKI.json) | 2026/12/13 |
+| Microsoft Teams | 11 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft%20Teams.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft%20Teams.json) | 2026/12/13 |
 | midea | 13 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/midea.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/midea.json) | 2026/12/11 |
 | Midjourney | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Midjourney.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Midjourney.json) | 2026/12/11 |
 | miHoYo | 15 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/miHoYo.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/miHoYo.json) | 2026/12/11 |
@@ -1168,6 +1177,7 @@
 | Sezzle | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sezzle.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sezzle.json) | 2026/12/13 |
 | SF Express | 15 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/SF%20Express.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/SF%20Express.json) | 2026/12/11 |
 | shanbay | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/shanbay.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/shanbay.json) | 2026/12/11 |
+| Shazam | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Shazam.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Shazam.json) | 2026/12/13 |
 | Shinhan Bank KR | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Shinhan%20Bank%20KR.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Shinhan%20Bank%20KR.json) | 2026/12/11 |
 | ShiZai AI | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ShiZai%20AI.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ShiZai%20AI.json) | 2026/12/11 |
 | Shopee | 19 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Shopee.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Shopee.json) | 2026/12/13 |
@@ -1179,6 +1189,7 @@
 | Sina | 26 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sina.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sina.json) | 2026/12/11 |
 | Singtaonewscorp | 18 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Singtaonewscorp.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Singtaonewscorp.json) | 2026/12/11 |
 | sinopec | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/sinopec.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/sinopec.json) | 2026/12/11 |
+| Siri | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Siri.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Siri.json) | 2026/12/13 |
 | Skrill | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Skrill.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Skrill.json) | 2026/12/11 |
 | Sky | 12 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sky.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sky.json) | 2026/12/11 |
 | Sky MakerDAO | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sky%20MakerDAO.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sky%20MakerDAO.json) | 2026/12/11 |
@@ -1288,6 +1299,7 @@
 | Termux | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Termux.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Termux.json) | 2026/12/13 |
 | Tesla CN | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tesla%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tesla%20CN.json) | 2026/12/11 |
 | Test IPv6 | 35 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Test%20IPv6.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Test%20IPv6.json) | 2026/12/13 |
+| TestFlight | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TestFlight.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TestFlight.json) | 2026/12/13 |
 | tgbus | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/tgbus.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/tgbus.json) | 2026/12/11 |
 | The Atlantic | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/The%20Atlantic.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/The%20Atlantic.json) | 2026/12/11 |
 | The Economist | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/The%20Economist.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/The%20Economist.json) | 2026/12/11 |
@@ -1409,7 +1421,7 @@
 | WB Games | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WB%20Games.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WB%20Games.json) | 2026/12/11 |
 | Wealthify | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wealthify.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wealthify.json) | 2026/12/13 |
 | weathercn | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/weathercn.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/weathercn.json) | 2026/12/11 |
-| Webex | 15 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Webex.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Webex.json) | 2026/12/13 |
+| Webex | 52 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Webex.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Webex.json) | 2026/12/13 |
 | Webflow | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Webflow.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Webflow.json) | 2026/12/13 |
 | Webnovel | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Webnovel.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Webnovel.json) | 2026/12/11 |
 | Webull | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Webull.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Webull.json) | 2026/12/13 |

@@ -106,6 +106,34 @@ def load_china_cidrs(*, offline: bool = False) -> tuple[list[str], dict]:
 # Only client -> service destination lists are accepted here. Egress/webhook
 # allowlists, whole cloud ASNs and one-off DNS answers stay out of routing rules.
 PLATFORM_SOURCES = (
+    {'id': 'apple-networks', 'platform': 'Apple', 'category': 'Brand Bundles',
+     'url': 'https://support.apple.com/en-us/101555', 'format': 'apple-networks', 'minimum': 4},
+    {'id': 'apple-push', 'platform': 'APNs', 'category': 'APNs',
+     'url': 'https://support.apple.com/en-us/102266', 'format': 'apple-push', 'minimum': 9},
+    {'id': 'apple-pay', 'platform': 'Apple Pay', 'category': 'Payments Intl',
+     'url': 'https://developer.apple.com/documentation/applepayontheweb/setting-up-your-server.md',
+     'format': 'apple-pay', 'minimum': 20},
+    {'id': 'google-services', 'platform': 'Google', 'category': 'Brand Bundles',
+     'url': 'https://www.gstatic.com/ipranges/goog.json', 'exclude_url': 'https://www.gstatic.com/ipranges/cloud.json',
+     'format': 'google-services', 'minimum': 100},
+    {'id': 'google-meet', 'platform': 'Google Meet', 'category': 'Communication',
+     'url': 'https://support.google.com/a/answer/1279090?hl=en', 'format': 'google-meet', 'minimum': 6},
+    {'id': 'aws-chime', 'platform': 'AWS', 'category': 'Brand Services',
+     'url': 'https://ip-ranges.amazonaws.com/ip-ranges.json', 'format': 'aws-chime', 'minimum': 2},
+    {'id': 'github', 'platform': 'GitHub', 'category': 'Developer',
+     'url': 'https://api.github.com/meta', 'format': 'github', 'minimum': 30},
+    {'id': 'office', 'platform': 'Microsoft', 'category': 'Brand Bundles',
+     'url': 'https://endpoints.office.com/endpoints/worldwide?clientrequestid=8b2058b0-d2e6-4544-a586-3ad2c108284c',
+     'format': 'office', 'minimum': 40},
+    {'id': 'atlassian', 'platform': 'Atlassian', 'category': 'Brand Bundles',
+     'url': 'https://ip-ranges.atlassian.com/', 'format': 'atlassian', 'minimum': 8},
+    {'id': 'webex', 'platform': 'Webex', 'category': 'Communication',
+     'url': 'https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services',
+     'format': 'webex', 'minimum': 30},
+    {'id': 'zoom-v4', 'platform': 'Zoom', 'category': 'Brand Bundles',
+     'url': 'https://assets.zoom.us/docs/ipranges/ZoomMeetings.txt', 'format': 'ipv4', 'minimum': 32},
+    {'id': 'zoom-v6', 'platform': 'Zoom', 'category': 'Brand Bundles',
+     'url': 'https://assets.zoom.us/docs/ipranges/ZoomMeetings-IPv6.txt', 'format': 'ipv6', 'minimum': 2},
     {'id': 'anthropic-inbound', 'platform': 'Anthropic', 'category': 'AI Intl',
      'url': 'https://platform.claude.com/docs/en/api/ip-addresses',
      'format': 'anthropic-inbound', 'minimum': 2},
@@ -116,6 +144,33 @@ PLATFORM_SOURCES = (
      'url': 'https://stripe.com/files/ips/ips_api.json',
      'format': 'stripe-api', 'minimum': 20},
 )
+
+
+def google_services(data):
+    # Google publishes customer allocations separately. A missing or mismatched
+    # exclusion list must never expand this route to all of Google Cloud.
+    all_ips, cloud = data['all'], data['cloud']
+    if not all_ips.get('syncToken') or all_ips['syncToken'] != cloud.get('syncToken'):
+        raise BuildError('Google service and Cloud snapshots differ in revision')
+    def prefixes(source):
+        return [ipaddress.ip_network(item.get('ipv4Prefix') or item['ipv6Prefix']) for item in source['prefixes']]
+    public, tenants = prefixes(all_ips), prefixes(cloud)
+    result = []
+    for version in (4, 6):
+        ranges = list(ipaddress.collapse_addresses(n for n in public if n.version == version))
+        excluded = list(ipaddress.collapse_addresses(n for n in tenants if n.version == version))
+        if not ranges or not excluded:
+            raise BuildError('Missing IPv4 or IPv6 in Google service or Cloud ranges')
+        for tenant in excluded:
+            for parent in ranges:
+                if tenant.subnet_of(parent):
+                    ranges.remove(parent)
+                    ranges.extend(parent.address_exclude(tenant))
+                    break
+            else:
+                raise BuildError(f'Cloud allocation outside published Google ranges: {tenant}')
+        result.extend(map(str, ranges))
+    return result
 
 
 def parse_platform_cidrs(text: str, format: str) -> list[str]:
@@ -134,11 +189,74 @@ def parse_platform_cidrs(text: str, format: str) -> list[str]:
         values = obj.get('API') if isinstance(obj, dict) else None
         if not isinstance(values, list) or not values:
             raise BuildError('Stripe official API address list is missing or empty')
-    elif format == 'cidrs':
+    elif format in {'apple-networks', 'apple-push', 'google-meet'}:
+        import html
+        plain = ' '.join(html.unescape(re.sub('<[^>]+>', ' ', text)).split())
+        if format == 'apple-networks':
+            section = plain.partition('For IPv4, you can allow outbound connections to ')[2].partition('HTTP proxy')[0]
+        elif format == 'apple-push':
+            section = plain.partition('following network ranges on IPv4 or IPv6:')[2] or plain.partition('these network ranges on IPv4 or IPv6:')[2]
+            section = section.split('Published Date')[0].split('Learn more')[0]
+        else:
+            section = plain.partition('Allow access to Meet')[2].partition('meet.turns.goog')[0]
+        if format == 'google-meet' and ('workspace.turns.goog' not in section or 'meet.turns.goog' not in plain.partition('Allow access to Meet')[2]):
+            raise BuildError('Google Meet media section changed')
+        if format == 'apple-push' and 'Learn more' not in plain.partition('network ranges on IPv4 or IPv6:')[2]:
+            raise BuildError('Apple push network section changed')
+        values = re.findall(r'(?<![\w.:])[\da-fA-F:.]+/\d{1,3}\b', section)
+        if format == 'apple-push' and any(ipaddress.ip_network(v).prefixlen < (16 if '.' in v else 48) for v in values):
+            raise BuildError('Unexpected broad APNs ranges')
+    elif format == 'webex':
+        import html
+        plain = ' '.join(html.unescape(re.sub('<[^>]+>', ' ', text)).split())
+        media = plain.partition('IPv4 Subnets for Media Services ')[2]
+        v4, marker, rest = media.partition('IPv6 Address Ranges for Media Services ')
+        v6, end, _ = rest.partition('* Azure data centers')
+        if not marker or not end or not v4.strip() or not v6.strip():
+            raise BuildError('Webex media subnet table changed')
+        values = [v.rstrip('*') for v in (v4 + ' ' + v6).split()]
+    elif format in {'apple-pay', 'apple-pay-cn'}:
+        production = text.partition('Listing 1. Apple Pay IP addresses and domain names for production.')[2].split('```other')
+        if len(production) < 2 or '```' not in production[1]:
+            raise BuildError('Apple Pay production listing missing')
+        global_part, marker, cn = production[1].split('```')[0].partition('cn-apple-pay-gateway.apple.com (China Region)')
+        if not marker or 'apple-pay-gateway.apple.com (Global)' not in global_part:
+            raise BuildError('Apple Pay gateway missing')
+        values = re.findall(r'[\da-fA-F:.]+/\d+', cn if format == 'apple-pay-cn' else global_part + cn)
+        if any(not v.endswith(('/32','/128')) for v in values):
+            raise BuildError('Review Apple Pay gateway range change')
+    elif format == 'google-services':
+        values = google_services(json.loads(text))
+    elif format == 'aws-chime':
+        obj = json.loads(text)
+        values = [r[field] for key, field in [('prefixes','ip_prefix'), ('ipv6_prefixes','ipv6_prefix')]
+                  for r in obj[key] if r['service'] == 'CHIME_MEETINGS']
+    elif format == 'github':
+        obj = json.loads(text)
+        shared = [ipaddress.ip_network(v) for v in obj['shared_ingress'] + obj['pages']]
+        if not obj['shared_ingress'] or not obj['pages']:
+            raise BuildError('GitHub shared endpoint exclusions missing')
+        candidates = set().union(*(obj[k] for k in ('web', 'api', 'git', 'packages')))
+        values = [str(v) for v in map(ipaddress.ip_network, candidates) if not any(v.overlaps(n) for n in shared)]
+    elif format in {'office', 'teams'}:
+        ids = {11, 12} if format == 'teams' else {1, 2, 11, 12, 31, 46, 56, 64}
+        services = {row['id']: row for row in json.loads(text) if row['id'] in ids}
+        if ids != set(services) or any(services[i]['serviceArea'] != 'Skype' for i in (11, 12)):
+            raise BuildError('Microsoft endpoint mapping changed')
+        values = [v for item in services.values() for v in item['ips']]
+    elif format == 'atlassian':
+        values = [r['cidr'] for r in json.loads(text)['items'] if 'ingress' in r['direction'] and r['perimeter'] == 'commercial']
+    elif format in {'cidrs', 'ipv4', 'ipv6'}:
         values = [line.split('#', 1)[0].strip() for line in text.splitlines()]
         values = [value for value in values if value]
     else:
         raise BuildError(f'Unknown platform IP source format: {format}')
+    return validate_networks(values, format)
+
+
+def validate_networks(values, format):
+    if format == 'apple-networks' and set(values) != {'17.0.0.0/8', '2403:300::/32', '2620:149::/32', '2a01:b740::/32'}:
+        raise BuildError('Apple ownership ranges changed, review before widening')
     networks = set()
     for value in values:
         if not isinstance(value, str):
@@ -149,10 +267,85 @@ def parse_platform_cidrs(text: str, format: str) -> list[str]:
             raise BuildError(f'Invalid platform CIDR {value!r}') from exc
         if network.prefixlen == 0 or not network.is_global or not network.network_address.is_global or not network.broadcast_address.is_global:
             raise BuildError(f'Platform IP source includes a non-public network: {value}')
+        if format in {'ipv4', 'ipv6'} and network.version != int(format[-1]):
+            raise BuildError(f'Wrong address family in {format} source')
+        if format != 'apple-networks' and network.prefixlen < (12 if network.version == 4 else 24):
+            raise BuildError(f'Unexpected broad service network: {network}')
         networks.add(network)
     if not networks:
         raise BuildError('Platform IP source has no destination addresses')
     return [n.with_prefixlen for n in sorted(networks, key=lambda n: (n.version, int(n.network_address), n.prefixlen))]
+
+
+def extract_destinations(raw, spec):
+    text = raw.decode('utf-8-sig')
+    values = parse_platform_cidrs(text, spec['format'])
+    result = {spec['platform']: values}
+    if spec['format'] == 'office':
+        result['Microsoft Teams'] = parse_platform_cidrs(text, 'teams')
+    if spec['format'] == 'apple-pay':
+        result['Apple CN'] = parse_platform_cidrs(text, 'apple-pay-cn')
+    if spec['format'] == 'google-services':
+        data = json.loads(text)
+        if len(data['cloud']['prefixes']) < 800 or len(data['all']['prefixes']) < 100:
+            raise BuildError('Incomplete Google IP snapshots')
+    return validate_destinations(result, spec)
+
+
+def validate_destinations(result, spec):
+    names = {spec['platform']}
+    if spec['format'] == 'office':
+        names.add('Microsoft Teams')
+    if spec['format'] == 'apple-pay':
+        names.add('Apple CN')
+    if set(result) != names:
+        raise BuildError(f"Unexpected platform IP destinations: {spec['id']}")
+    for name, addresses in result.items():
+        if validate_networks(addresses, spec['format']) != addresses:
+            raise BuildError(f'Invalid or duplicate destination addresses: {name}')
+    values = result[spec['platform']]
+    if len(values) < spec['minimum']:
+        raise BuildError(f"Insufficient destination addresses: {spec['id']}")
+    for child in names - {spec['platform']}:
+        if not set(result[child]) <= set(values):
+            raise BuildError(f'IP subset outside parent scope: {child}')
+    if spec['format'] == 'apple-push':
+        from apns import load
+        source = load()
+        pinned = {v.partition(',')[0] for k in ('IP-CIDR', 'IP-CIDR6') for v in source[k]}
+        if pinned != set(values):
+            raise BuildError('Apple APNs ranges differ from .ruleset/apns.txt, review required')
+    return result
+
+
+def snapshot_data(result):
+    return (json.dumps(result, sort_keys=True, indent=2) + '\n').encode()
+
+
+def fetch_destinations(spec):
+    raw = fetch(spec['url'], limit=8_000_000)
+    hashes = {spec['url']: hashlib.sha256(raw).hexdigest()}
+    if spec.get('exclude_url'):
+        cloud = fetch(spec['exclude_url'], limit=2_000_000)
+        hashes[spec['exclude_url']] = hashlib.sha256(cloud).hexdigest()
+        raw = json.dumps({'all': json.loads(raw), 'cloud': json.loads(cloud)}).encode()
+    return extract_destinations(raw, spec), hashes
+
+
+def snapshot_info(spec, result, hashes, fetched_at):
+    return {'source_url': spec['url'], 'platform': spec['platform'], 'category': spec['category'],
+            'purpose': 'client-to-service destination', 'count': len(result[spec['platform']]),
+            'sha256': hashlib.sha256(snapshot_data(result)).hexdigest(), 'upstream_sha256': hashes,
+            'fetched_at_utc': fetched_at, 'mode': 'fresh'}
+
+
+def check_shrinkage(before, result):
+    for name, previous in before.items():
+        for version in (4, 6):
+            old = sum(ipaddress.ip_network(v).version == version for v in previous)
+            new = sum(ipaddress.ip_network(v).version == version for v in result.get(name, []))
+            if new < old * .8:
+                raise BuildError(f'Platform IPv{version} source unexpectedly shrank: {name} ({old} -> {new})')
 
 
 def load_platform_cidrs(*, offline=False, sources=PLATFORM_SOURCES):
@@ -162,64 +355,100 @@ def load_platform_cidrs(*, offline=False, sources=PLATFORM_SOURCES):
     for spec in sources:
         snapshot = folder / (spec['id'] + '.txt')
         metadata = folder / (spec['id'] + '.json')
-        prior = json.loads(metadata.read_text('utf-8')) if metadata.is_file() else {}
-        def cached():
-            if not snapshot.is_file() or prior.get('source_url') != spec['url']:
-                raise BuildError(f"No matching platform IP snapshot: {spec['id']}")
+        before, prior = {}, {}
+        if offline or snapshot.exists() or metadata.exists():
+            if not snapshot.is_file() or not metadata.is_file():
+                raise BuildError(f"Missing platform IP snapshot: {spec['id']}")
             raw = snapshot.read_bytes()
+            prior = json.loads(metadata.read_text('utf-8'))
             if hashlib.sha256(raw).hexdigest() != prior.get('sha256'):
                 raise BuildError(f"Corrupted platform IP snapshot: {spec['id']}")
-            cidrs = parse_platform_cidrs(raw.decode('utf-8-sig'), spec['format'])
-            if len(cidrs) < spec['minimum']:
-                raise BuildError(f"Cached platform IP source is too small: {spec['id']}")
-            return cidrs, prior | {'mode': 'cached', 'count': len(cidrs)}
-        if offline:
-            values, info = cached()
-        else:
+            before = validate_destinations(json.loads(raw), spec)
+            hashes = prior.get('upstream_sha256', {})
+            urls = {spec['url'], spec.get('exclude_url', spec['url'])}
+            if (set(hashes) != urls or any(not re.fullmatch('[0-9a-f]{64}', v) for v in hashes.values())
+                    or prior != snapshot_info(spec, before, hashes, prior['fetched_at_utc'])):
+                raise BuildError(f"Invalid platform IP metadata: {spec['id']}")
+        result, info = before, prior | {'mode': 'cached'}
+        if not offline:
             try:
-                raw = fetch(spec['url'], limit=4_000_000)
-                values = parse_platform_cidrs(raw.decode('utf-8-sig'), spec['format'])
-                old_count = len(cached()[0]) if snapshot.is_file() else 0
-                if len(values) < spec['minimum'] or len(values) < old_count * 0.8:
-                    raise BuildError(f"Platform IP source unexpectedly shrank: {spec['id']}")
-                info = {'source_url': spec['url'], 'platform': spec['platform'], 'category': spec['category'],
-                        'purpose': 'client-to-service destination', 'count': len(values),
-                        'sha256': hashlib.sha256(raw).hexdigest(),
-                        'fetched_at_utc': dt.datetime.now(dt.timezone.utc).isoformat(), 'mode': 'fresh'}
-                write_if_changed(snapshot, raw)
-                write_if_changed(metadata, (json.dumps(info, ensure_ascii=False, indent=2) + '\n').encode())
+                fresh, hashes = fetch_destinations(spec)
+                check_shrinkage(before, fresh)
             except Exception as exc:
-                values, info = cached()
-                age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(info['fetched_at_utc'])
-                if age.days > 14:
-                    raise BuildError(f"Platform IP snapshot too old after fetch failure: {spec['id']}: {exc}") from exc
+                if not before:
+                    raise BuildError(f"Platform IP fetch failed without a snapshot: {spec['id']}: {exc}") from exc
                 info['latest_attempt_error'] = str(exc)
-        by_platform.setdefault(spec['platform'], set()).update(values)
+                print(f"Using verified fallback for {spec['id']}: {exc}")
+            else:
+                result = fresh
+                info = snapshot_info(spec, result, hashes, dt.datetime.now(dt.timezone.utc).isoformat())
+                write_if_changed(snapshot, snapshot_data(result))
+                write_if_changed(metadata, (json.dumps(info, indent=2) + '\n').encode())
+        if info['mode'] == 'cached' and (not offline or os.getenv('GITHUB_ACTIONS') == 'true'):
+            age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(info['fetched_at_utc'])
+            if age > dt.timedelta(days=14):
+                raise BuildError(f"Platform IP snapshot too old for publishing: {spec['id']}")
+        for name, values in result.items():
+            by_platform.setdefault(name, set()).update(values)
         report.append(info)
     return by_platform, report
 
 
 def attach_platform_cidrs(rows, by_platform):
     from review import apply_ips
-    apply_ips(rows)
     from build import INTL_CATEGORIES, FUNCTIONAL_CATEGORIES, PROXY_CATEGORIES, BUSINESS_CATALOG
+    from dns_policy import DNS_IPS, PUBLIC_RESOLVERS
+    apply_ips(rows)
     by_name = {row['name']: row for row in rows}
+    def merge(name, values):
+        if not values:
+            return
+        row = by_name[name]
+        if not isinstance(row.get('ip_cidr'), set):
+            row['ip_cidr'] = set(row.get('ip_cidr', []))
+        row['ip_cidr'].update(values)
     for name, networks in by_platform.items():
-        row = by_name.get(name)
-        if row is None or not set(row['categories']) & PROXY_CATEGORIES:
-            raise BuildError(f'Platform IP source has no classified platform: {name}')
-        row['ip_cidr'] = set(row.get('ip_cidr', [])) | set(networks)
-    groups = INTL_CATEGORIES | (FUNCTIONAL_CATEGORIES & by_name.keys())
-    for category in sorted(groups):
-        members = [row for row in rows if row['name'] != category and category in row['categories']]
-        networks = {cidr for member in members for cidr in member.get('ip_cidr', [])}
-        if category not in by_name:
-            raise BuildError(f'Category missing while aggregating IP addresses: {category}')
-        by_name[category]['ip_cidr'] = networks
-    for brand in BUSINESS_CATALOG['brands']:
-        if brand['name'] not in by_name:
+        if name == 'APNs':
+            merge('Apple', networks)
             continue
-        products = set(brand['members']) | {r['name'] for r in BUSINESS_CATALOG['products']
-                                            if r['brand'] == brand['name']}
-        by_name[brand['name']]['ip_cidr'] = {ip for name in products for ip in by_name[name].get('ip_cidr', [])}
-    return {category: len(by_name[category]['ip_cidr']) for category in sorted(groups)}
+        row = by_name.get(name)
+        if row is None or not set(row['categories']) & (PROXY_CATEGORIES | {'Foreign Direct'}):
+            raise BuildError(f'Platform IP source has no classified platform: {name}')
+        merge(name, networks)
+    for name, addresses in DNS_IPS.items():
+        if name in by_name:
+            merge(name, addresses)
+    # Only service addresses flow upwards. Never treat China or a brand bundle
+    # as a product of a narrower category (e.g. China -> China-Native).
+    groups = INTL_CATEGORIES | (FUNCTIONAL_CATEGORIES & by_name.keys())
+    if groups - by_name.keys():
+        raise BuildError(f'Missing categories: {sorted(groups - by_name.keys())}')
+    direct = {'China-Native', 'Foreign Direct'} & by_name.keys()
+    for member in rows:
+        categories = set(member['categories'])
+        if member['name'] in groups | direct | {'China'} or 'Brand Bundles' in categories:
+            continue
+        for category in categories & (groups | direct):
+            merge(category, member.get('ip_cidr', []))
+    if 'China' in by_name:
+        for name in direct:
+            merge('China', by_name[name].get('ip_cidr', []))
+    for name, addresses in PUBLIC_RESOLVERS.items():
+        if name in by_name:
+            merge(name, addresses)
+    # Only the Meetings source is registered for Zoom, not all Zoom ranges.
+    if 'Zoom' in by_platform:
+        merge('Communication', by_platform['Zoom'])
+    for brand in BUSINESS_CATALOG['brands']:
+        name = brand['name']
+        if name not in by_name:
+            continue
+        members = set(brand['members']) | {r['name'] for r in BUSINESS_CATALOG['products'] if r['brand'] == name}
+        members.update(brand.get('regional_members', []))
+        if name + ' CN' in by_name:
+            members.add(name + ' CN')
+        for member in sorted(members):
+            if member not in by_name:
+                raise BuildError(f'{name}: missing brand product {member}')
+            merge(name, by_name[member].get('ip_cidr', []))
+    return {n: len(by_name[n].get('ip_cidr', [])) for n in sorted(groups)}

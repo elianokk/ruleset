@@ -54,6 +54,10 @@
         "containersonaws.com",
         "elasticbeanstalk.com",
         "thinkboxsoftware.com"
+      ],
+      "ip_cidr": [
+        "99.77.128.0/18",
+        "2600:f0f0:4100::/40"
       ]
     }
   ]

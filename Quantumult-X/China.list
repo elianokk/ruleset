@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 53573
+# Rule Count: 53590
 
 host,21vbc.com,direct
 host,21vbluecloud.com,direct
@@ -26,6 +26,7 @@ host,cdn-cn4.apple-mapkit.com,direct
 host,certs.apple.com,direct
 host,cl2-cn.apple.com,direct
 host,cl4-cn.apple.com,direct
+host,cn-apple-pay-gateway.apple.com,direct
 host,cn.alibabacloud.com,direct
 host,cn.bing.com,direct
 host,cn.bing.net,direct
@@ -84,6 +85,7 @@ host,is4.mzstatic.com,direct
 host,is5-ssl.mzstatic.com,direct
 host,is5.mzstatic.com,direct
 host,izattime.qcomgeo2.com,direct
+host,maps.apple.com,direct
 host,mesu.apple.com,direct
 host,o365cn.com,direct
 host,ocsp.apple.com,direct
@@ -48759,6 +48761,9 @@ ip-cidr,59.172.0.0/14,direct
 ip-cidr,59.191.0.0/17,direct
 ip-cidr,59.252.0.0/16,direct
 ip-cidr,60.0.0.0/11,direct
+ip-cidr,60.29.205.104/32,direct
+ip-cidr,60.29.205.106/32,direct
+ip-cidr,60.29.205.108/32,direct
 ip-cidr,60.63.0.0/16,direct
 ip-cidr,60.160.0.0/11,direct
 ip-cidr,60.194.0.0/15,direct
@@ -48927,6 +48932,9 @@ ip-cidr,101.200.0.0/15,direct
 ip-cidr,101.203.172.0/22,direct
 ip-cidr,101.204.0.0/14,direct
 ip-cidr,101.224.0.0/13,direct
+ip-cidr,101.230.204.232/32,direct
+ip-cidr,101.230.204.240/32,direct
+ip-cidr,101.230.204.242/32,direct
 ip-cidr,101.234.76.0/22,direct
 ip-cidr,101.236.0.0/16,direct
 ip-cidr,101.237.0.0/19,direct
@@ -50306,6 +50314,7 @@ ip-cidr,119.23.0.0/16,direct
 ip-cidr,119.27.160.0/19,direct
 ip-cidr,119.28.28.0/24,direct
 ip-cidr,119.29.0.0/16,direct
+ip-cidr,119.29.29.29/32,direct
 ip-cidr,119.31.192.0/19,direct
 ip-cidr,119.32.0.0/18,direct
 ip-cidr,119.36.0.0/16,direct
@@ -51095,7 +51104,9 @@ ip-cidr,180.178.224.0/21,direct
 ip-cidr,180.178.232.0/22,direct
 ip-cidr,180.178.248.0/21,direct
 ip-cidr,180.184.0.0/23,direct
+ip-cidr,180.184.1.1/32,direct
 ip-cidr,180.184.2.0/24,direct
+ip-cidr,180.184.2.2/32,direct
 ip-cidr,180.184.6.0/23,direct
 ip-cidr,180.184.14.0/24,direct
 ip-cidr,180.184.24.0/21,direct
@@ -52209,6 +52220,8 @@ ip-cidr,223.0.41.0/24,direct
 ip-cidr,223.0.126.0/24,direct
 ip-cidr,223.2.0.0/15,direct
 ip-cidr,223.4.0.0/14,direct
+ip-cidr,223.5.5.5/32,direct
+ip-cidr,223.6.6.6/32,direct
 ip-cidr,223.8.0.0/13,direct
 ip-cidr,223.27.184.0/22,direct
 ip-cidr,223.64.0.0/11,direct
@@ -52320,6 +52333,8 @@ ip6-cidr,2001:4510:1480::/41,direct
 ip6-cidr,2001:4511:1480::/41,direct
 ip6-cidr,2400:1160::/32,direct
 ip6-cidr,2400:3200::/32,direct
+ip6-cidr,2400:3200::1/128,direct
+ip6-cidr,2400:3200:baba::1/128,direct
 ip6-cidr,2400:5280:f803::/48,direct
 ip6-cidr,2400:5a00::/32,direct
 ip6-cidr,2400:5a60:2::/48,direct
@@ -52505,6 +52520,8 @@ ip6-cidr,2402:4440:a800::/46,direct
 ip6-cidr,2402:4440:a810::/46,direct
 ip6-cidr,2402:4b80::/32,direct
 ip6-cidr,2402:4e00::/32,direct
+ip6-cidr,2402:4e00::/128,direct
+ip6-cidr,2402:4e00:1::/128,direct
 ip6-cidr,2402:5920::/48,direct
 ip6-cidr,2402:5e40::/32,direct
 ip6-cidr,2402:5ec0::/32,direct

@@ -1,0 +1,23 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 18
+
+host,apps.mzstatic.com,proxy
+host,iosapps.itunes.apple.com,proxy
+host,osxapps.itunes.apple.com,proxy
+host-suffix,app-store.wang,proxy
+host-suffix,appe-store.com,proxy
+host-suffix,apple-appstore.cn,proxy
+host-suffix,appleappstore.cn,proxy
+host-suffix,appleappstore.net,proxy
+host-suffix,appleappstore.tv,proxy
+host-suffix,apps.apple.com,proxy
+host-suffix,appsto.re,proxy
+host-suffix,appstore.co.id,proxy
+host-suffix,appstore.hk,proxy
+host-suffix,appstore.my,proxy
+host-suffix,appstore.ph,proxy
+host-suffix,appstoreapple.cn,proxy
+host-suffix,asto.re,proxy
+host-suffix,tvappstore.net,proxy

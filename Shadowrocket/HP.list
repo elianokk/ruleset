@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 157
+# Rule Count: 158
 
 DOMAIN,hpstore.corpmerchandise.com
 DOMAIN-SUFFIX,123-hp.com
@@ -124,6 +124,7 @@ DOMAIN-SUFFIX,hpsprocket.com
 DOMAIN-SUFFIX,hpsso.com
 DOMAIN-SUFFIX,hpstore-china.com
 DOMAIN-SUFFIX,hpstore-emea.com
+DOMAIN-SUFFIX,hpstore.cn
 DOMAIN-SUFFIX,hpstore.com
 DOMAIN-SUFFIX,hpstorethailand.com
 DOMAIN-SUFFIX,hpsupport.com

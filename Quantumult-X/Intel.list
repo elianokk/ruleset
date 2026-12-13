@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 283
+# Rule Count: 287
 
 host-suffix,01.org,proxy
 host-suffix,acpica.com,proxy
@@ -61,6 +61,7 @@ host-suffix,intel.cg,proxy
 host-suffix,intel.ch,proxy
 host-suffix,intel.cl,proxy
 host-suffix,intel.cm,proxy
+host-suffix,intel.cn,proxy
 host-suffix,intel.co,proxy
 host-suffix,intel.co.ae,proxy
 host-suffix,intel.co.cr,proxy
@@ -75,6 +76,7 @@ host-suffix,intel.com.ar,proxy
 host-suffix,intel.com.au,proxy
 host-suffix,intel.com.bo,proxy
 host-suffix,intel.com.br,proxy
+host-suffix,intel.com.cn,proxy
 host-suffix,intel.com.co,proxy
 host-suffix,intel.com.ec,proxy
 host-suffix,intel.com.hk,proxy
@@ -209,6 +211,7 @@ host-suffix,intellinuxwireless.net,proxy
 host-suffix,intelnervana.com,proxy
 host-suffix,intelplay.com,proxy
 host-suffix,intelquark.com,proxy
+host-suffix,intelrealsense.cn,proxy
 host-suffix,intelrealsense.com,proxy
 host-suffix,intelrealsense.net,proxy
 host-suffix,intelreimbursement.com,proxy
@@ -285,4 +288,5 @@ host-suffix,vokevr.com,proxy
 host-suffix,vpro.com,proxy
 host-suffix,vpro.net,proxy
 host-suffix,xeon.com,proxy
+host-suffix,xn--ztsq84g.cn,proxy
 host-suffix,xscale.com,proxy

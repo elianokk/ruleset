@@ -1,0 +1,26 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 18
+
+domain_set:
+  - apps.mzstatic.com
+  - iosapps.itunes.apple.com
+  - osxapps.itunes.apple.com
+
+domain_suffix_set:
+  - app-store.wang
+  - appe-store.com
+  - apple-appstore.cn
+  - appleappstore.cn
+  - appleappstore.net
+  - appleappstore.tv
+  - apps.apple.com
+  - appsto.re
+  - appstore.co.id
+  - appstore.hk
+  - appstore.my
+  - appstore.ph
+  - appstoreapple.cn
+  - asto.re
+  - tvappstore.net

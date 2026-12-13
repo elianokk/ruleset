@@ -16,7 +16,9 @@ DOMAIN-SUFFIX,ccna5.net
 DOMAIN-SUFFIX,cisco
 DOMAIN-SUFFIX,cisco-returns.com
 DOMAIN-SUFFIX,cisco-warrantyfinder.com
+DOMAIN-SUFFIX,cisco.cn
 DOMAIN-SUFFIX,cisco.com
+DOMAIN-SUFFIX,cisco.com.cn
 DOMAIN-SUFFIX,cisco.mobi
 DOMAIN-SUFFIX,ciscoccservice.com
 DOMAIN-SUFFIX,ciscoconnectcloud.com
@@ -79,6 +81,7 @@ DOMAIN-SUFFIX,mysdn.info
 DOMAIN-SUFFIX,mysdn.net
 DOMAIN-SUFFIX,netacad.com
 DOMAIN-SUFFIX,netacad.net
+DOMAIN-SUFFIX,network-auth.cn
 DOMAIN-SUFFIX,observable.net
 DOMAIN-SUFFIX,obsrvbl.com
 DOMAIN-SUFFIX,opendns.com
@@ -107,6 +110,7 @@ DOMAIN-SUFFIX,webex.co.uk
 DOMAIN-SUFFIX,webex.com
 DOMAIN-SUFFIX,webex.com.au
 DOMAIN-SUFFIX,webex.com.br
+DOMAIN-SUFFIX,webex.com.cn
 DOMAIN-SUFFIX,webex.com.hk
 DOMAIN-SUFFIX,webex.com.mx
 DOMAIN-SUFFIX,webex.de

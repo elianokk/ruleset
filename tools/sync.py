@@ -232,7 +232,7 @@ def main():
         STATE/'metacube-diff.json', STATE/'metacube-candidates.jsonl',
         STATE/'agh-diff.json', STATE/'ai-providers-diff.json', STATE/'ai-ip-candidates.json',
         CACHE/'agh-rules-cn/user_rules.yaml', CACHE/'agh-rules-cn/rules.txt', STATE/'pcdn.txt',
-        STATE/'registry'/'external-approved.json',
+        STATE/'registry'/'external-approved.json', STATE/'apns.txt',
     ] if p.is_file())
     for path in sorted(fingerprint_paths):
         if path.name in {'known-tags.json','sukka-lock.json'}: continue

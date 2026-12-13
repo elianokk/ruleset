@@ -576,16 +576,16 @@
     "output_sha256": "042dddf1db5fe6dd2c778a4cdc4a43b91c3055ff31ed436a53d112a84ee7a6b0"
   },
   "Apple CN:Mihomo": {
-    "input": "b8850415b2a05aab87c227f8f2b6eb48fb568c8896f7d6bb77eb77ac408d21ff",
-    "output_sha256": "15f509248c98ad99acef2286fbbe8a390767046b7b4e735873ddc4824a2d6930"
+    "input": "cc9f03289d5072ffbe04ca3711248e4bedbf19b27c07032df6e39aacfd42afa7",
+    "output_sha256": "3eba4c547d87555068a2c2ff1f695b29d187c53b5a5c7d799183c047f4ee7b71"
   },
   "Apple CN:Stash": {
-    "input": "b8850415b2a05aab87c227f8f2b6eb48fb568c8896f7d6bb77eb77ac408d21ff",
-    "output_sha256": "15f509248c98ad99acef2286fbbe8a390767046b7b4e735873ddc4824a2d6930"
+    "input": "cc9f03289d5072ffbe04ca3711248e4bedbf19b27c07032df6e39aacfd42afa7",
+    "output_sha256": "3eba4c547d87555068a2c2ff1f695b29d187c53b5a5c7d799183c047f4ee7b71"
   },
   "Apple CN:sing-box": {
-    "input": "8632c68691948e19357ca137f7a4c5a8f43cd19a0480c0bc368c2972682e7838",
-    "output_sha256": "aac4666b4571b41764a8b1b3182a47d8d03657c3f6009e9275a44c79a1561f24"
+    "input": "f2c6fa48b84989722b29b17c321201cbc0462b473f9c761b2908954f609537b0",
+    "output_sha256": "d6c4321fccf87d9f6369ddef9ebcd81f6d516480b1830db860ec044e154927fe"
   },
   "Apple Intelligence:Mihomo": {
     "input": "5be27f52409569cf23860791521d7c72e8227dbbb275eef0b4cc8378e5b4ed58",
@@ -1620,24 +1620,24 @@
     "output_sha256": "6d8e5db03cd0eecad000c01409a54d5fe3b33696b3904ef902a54202c48ef1de"
   },
   "China:Mihomo": {
-    "input": "def3484124c6d0bdb7feaaec33dca135d7abf4430c1ea41dc3f6807e4f4f2b0c",
-    "output_sha256": "269259216ff5336be7ca760081d1227ce6914885fe8369e5b9332180ca0ad44a"
+    "input": "b52a704814238c29a95061ed6d171ebcbd73b5912203376d9826a010074f898a",
+    "output_sha256": "a7bee139ec5a205c58fec15678b10fd2071ce16bf907418b7789bfca05a96ff4"
   },
   "China-IP:Mihomo": {
-    "input": "467a63320535cbf5292b38236365483091fc45fcc810efa39003e8e0112ec390",
-    "output_sha256": "fd433638fa52f50a68faa91e2899899f51c02cf31bb300a4720e976e2873147d"
+    "input": "c81f9683099fa7bcecc7ad823095310ad7d89b8f5864ce88495c0d0707e99217",
+    "output_sha256": "7205e40fad1480cd1934c5b78988e8996da30bf9f7a9c4579ca22ace1d462240"
   },
   "China:Stash": {
-    "input": "def3484124c6d0bdb7feaaec33dca135d7abf4430c1ea41dc3f6807e4f4f2b0c",
-    "output_sha256": "269259216ff5336be7ca760081d1227ce6914885fe8369e5b9332180ca0ad44a"
+    "input": "b52a704814238c29a95061ed6d171ebcbd73b5912203376d9826a010074f898a",
+    "output_sha256": "a7bee139ec5a205c58fec15678b10fd2071ce16bf907418b7789bfca05a96ff4"
   },
   "China-IP:Stash": {
-    "input": "467a63320535cbf5292b38236365483091fc45fcc810efa39003e8e0112ec390",
-    "output_sha256": "fd433638fa52f50a68faa91e2899899f51c02cf31bb300a4720e976e2873147d"
+    "input": "c81f9683099fa7bcecc7ad823095310ad7d89b8f5864ce88495c0d0707e99217",
+    "output_sha256": "7205e40fad1480cd1934c5b78988e8996da30bf9f7a9c4579ca22ace1d462240"
   },
   "China:sing-box": {
-    "input": "119423bcd28dcb92ed2cd5d768f33def47325e2fa4825c06738a56d1d74d20c8",
-    "output_sha256": "3b9f01670ae4e104db773d074d42cb87c62676cba911499d055aafe8028f8058"
+    "input": "8f51d214ebcc817733cacaa5fcaa84cfc827216f4121db7785d5893d4c9a1e1b",
+    "output_sha256": "1f49aa8d1747d96cba86b3d119b460b73f95079f6f8281a63fe7b21410d1de92"
   },
   "China Construction Bank:Mihomo": {
     "input": "c10a0df87d23b6a1c4f511cd33802f5948f27211da30827d73f9bc963f19ba1e",
@@ -1708,8 +1708,8 @@
     "output_sha256": "0ec39b6f630b10b53749bfb47823ab99bc45cc280b1f3698d441ea333b06bb72"
   },
   "China-Native:sing-box": {
-    "input": "feac5d50ae3282e97cb41ad5716a6ce7123cf7249cad400657b0d97ebb407de5",
-    "output_sha256": "47ff268ed2167fc085e8afdb6491d7b91cf9a7ef4d40bbd0c33074b74a07109a"
+    "input": "ee0ae12c986ff5fc11f52a3be381289bac200d7bc978c8a31b55c461ca7d1390",
+    "output_sha256": "6b15c6e92747bc24ddad9653ed7f4493b71bfe6d363d2563ab3ddda2f51575a4"
   },
   "Citi HK:Mihomo": {
     "input": "f4185c7585fc704d90b94b376a4ad4c1c71664803a193b3eba5320b8a59eac9b",
@@ -2780,16 +2780,16 @@
     "output_sha256": "ca4cf31bfc4278c5f8816b3346b4c284bf05d60d089109051a175db4a24a22d4"
   },
   "Foreign Direct:Mihomo": {
-    "input": "d77cefb2ed357590b79631a59a0045b3b267d4c847d3e8fe4107d1b06696968c",
-    "output_sha256": "9744ed5155b95f17df6c2d8e17c7280598c2d8f473cf4ac01c83475089dffc0c"
+    "input": "d1ef6e7c7b710c62f6c16185947dd4ea87533e14a0fc57c9a300b12ebea72d39",
+    "output_sha256": "1e592b36ffb59965bb1eb8b9ac41d2d0043728963e2d515447cee2a39c2dc14d"
   },
   "Foreign Direct:Stash": {
-    "input": "d77cefb2ed357590b79631a59a0045b3b267d4c847d3e8fe4107d1b06696968c",
-    "output_sha256": "9744ed5155b95f17df6c2d8e17c7280598c2d8f473cf4ac01c83475089dffc0c"
+    "input": "d1ef6e7c7b710c62f6c16185947dd4ea87533e14a0fc57c9a300b12ebea72d39",
+    "output_sha256": "1e592b36ffb59965bb1eb8b9ac41d2d0043728963e2d515447cee2a39c2dc14d"
   },
   "Foreign Direct:sing-box": {
-    "input": "950fdbc7d7932194b2acc3fc2a7bfefda8c253f0fb0e47afcd36cf28dd839a8a",
-    "output_sha256": "98e49ff610271e9de00c22f0ed088c63c1281b2603a814921ed5713475ebf757"
+    "input": "db8aafaffd178013282646f1d651f614b90f088c8c084ca44a3dcd86154a6a3e",
+    "output_sha256": "1ff2934114a6856be140bf609f7783f23b7d286344119c683a1cb2583fe780dc"
   },
   "Formula1:Mihomo": {
     "input": "40cbb8a86aca280a14779d1e2d46ebf0b465c53930b2711b87222fc79903d103",
@@ -4472,16 +4472,16 @@
     "output_sha256": "b7581f6a61cd7f16a63b82bd36038c49ac34a272f590e72113ac50ef6c576dda"
   },
   "Media Intl:Mihomo": {
-    "input": "e95ea8b05bed4c3c3c8e872f7cdb9a9927c26a6d5b93ff95baaaf81396b1e8aa",
-    "output_sha256": "a78443a32214c84f2b3c92c53aa99467146dc55b6b1e3314df8f0965115a1139"
+    "input": "966f1d013a04f13907cd42c445b9e93c7055bb3555f9f8a031733228797a2bb9",
+    "output_sha256": "a5a226c640a31484f49dd44af756bc5fb3f4108a489760ce01311ba3a49f6e60"
   },
   "Media Intl:Stash": {
-    "input": "e95ea8b05bed4c3c3c8e872f7cdb9a9927c26a6d5b93ff95baaaf81396b1e8aa",
-    "output_sha256": "a78443a32214c84f2b3c92c53aa99467146dc55b6b1e3314df8f0965115a1139"
+    "input": "966f1d013a04f13907cd42c445b9e93c7055bb3555f9f8a031733228797a2bb9",
+    "output_sha256": "a5a226c640a31484f49dd44af756bc5fb3f4108a489760ce01311ba3a49f6e60"
   },
   "Media Intl:sing-box": {
-    "input": "7a71d1a1b392265ea7ae95dfbd5edd90b79ed520d43dda9bf3668b0e837c8a06",
-    "output_sha256": "95567e619520784e2b484292b3c909bde6c26cacad662faefc0854e35f8eabcd"
+    "input": "6b9fd6a25dbc41e2fe2c877d12003646cedf31e0a40000bda75d2c6a6239eec7",
+    "output_sha256": "9e4aede3af0aea81a9cdbdafe4711c30a83c824db4cae979a35c50829715ba25"
   },
   "Mediachinesegroup:Mihomo": {
     "input": "7b58834db4f2f5209d401acf6dedb226e6357839bbf4d7ade0b8297ab1d0db9e",
@@ -5480,16 +5480,16 @@
     "output_sha256": "0e0b9a1e3de46e9463f4fb53dab30f800f9e41c3851d78e2ecfc0fd491258763"
   },
   "Payments Intl:Mihomo": {
-    "input": "afbfc13ec03d5421abf7601b37d23ac2e3ac2b92f06bb3a3a86bbf9773f13f5b",
-    "output_sha256": "bcccb777efae466c717dc9e6269b17f50ecb40ad670e367e12191f8a77788bcc"
+    "input": "ef546770f0910c0913887f073d24c1166f335435ffaf46007039a5de536d8b54",
+    "output_sha256": "198111bd5d9f6bc968a15b46270f490a0c7eb5a0f6f7299d77b98c410c18ee9b"
   },
   "Payments Intl:Stash": {
-    "input": "afbfc13ec03d5421abf7601b37d23ac2e3ac2b92f06bb3a3a86bbf9773f13f5b",
-    "output_sha256": "bcccb777efae466c717dc9e6269b17f50ecb40ad670e367e12191f8a77788bcc"
+    "input": "ef546770f0910c0913887f073d24c1166f335435ffaf46007039a5de536d8b54",
+    "output_sha256": "198111bd5d9f6bc968a15b46270f490a0c7eb5a0f6f7299d77b98c410c18ee9b"
   },
   "Payments Intl:sing-box": {
-    "input": "c0e0e5d50c783833d054a18d60234394f1d60d5c0317a73b01ff03c1d3748e62",
-    "output_sha256": "6a7edd58da2fe096849e2f4fad0a22e4b0e0aa961e6051069adb8374f2a2cd82"
+    "input": "ea5d58fd5385546a8a4fa071b01ac0be0fe976d28f28f67ab109c1f0513449f0",
+    "output_sha256": "fb8afde5160267966102134346a4cd64a89ed62da6763c2e4ebcf39f159e908e"
   },
   "Payoneer:Mihomo": {
     "input": "107b92db6aa002989da962e4f2be470401a155fe5da1f9e10087fd31aa2ea8b9",
@@ -11736,12 +11736,12 @@
     "output_sha256": "73b71d6b9b618bd2d14401b982520511a9147c310c5a796f68cbc414103f9375"
   },
   "Payments Intl-IP:Mihomo": {
-    "input": "c4258adcd15b596d41501802fce3ab2c8bac05e4c09b2bb03addbb32d8cfc1ad",
-    "output_sha256": "ab002ce9afb4365d63a1b85b148d3465d2f091b36ee0de546be71672e6b1c596"
+    "input": "a6c7cd5dc035371d9d81e25a608eae40841b0eaae934b2cf3f38a7e96663341c",
+    "output_sha256": "5f4631472215526b3487999d5fa0c6a0783baac43192b88c45915da5a957dc19"
   },
   "Payments Intl-IP:Stash": {
-    "input": "c4258adcd15b596d41501802fce3ab2c8bac05e4c09b2bb03addbb32d8cfc1ad",
-    "output_sha256": "ab002ce9afb4365d63a1b85b148d3465d2f091b36ee0de546be71672e6b1c596"
+    "input": "a6c7cd5dc035371d9d81e25a608eae40841b0eaae934b2cf3f38a7e96663341c",
+    "output_sha256": "5f4631472215526b3487999d5fa0c6a0783baac43192b88c45915da5a957dc19"
   },
   "Social Intl-IP:Mihomo": {
     "input": "0863f3f97215351a09cfb2f80f927967410174b73ac89a7032fbfc22f06d4e8b",
@@ -13052,16 +13052,16 @@
     "output_sha256": "277ee1130e48c45d7e886089acdc8ce56019d7aaf8773a4665b18b26bc71de85"
   },
   "AMD:Mihomo": {
-    "input": "c25d13a04b0b253b86d716389bd951c0cf1b0e3ac092b662832e71bf3ed63441",
-    "output_sha256": "2fe1794c91056ed544911320a80ad9a0dda00b1d40656f1ca09d92fc80269f60"
+    "input": "4eecaef3f171d28c9053d9c3663f7cd80bf1c1819c743fbd62208347cf9ae60e",
+    "output_sha256": "b6fa7f67d8dd08796f470200861d544ab3c7acc79cc6c95d101103f6f3ac6243"
   },
   "AMD:Stash": {
-    "input": "c25d13a04b0b253b86d716389bd951c0cf1b0e3ac092b662832e71bf3ed63441",
-    "output_sha256": "2fe1794c91056ed544911320a80ad9a0dda00b1d40656f1ca09d92fc80269f60"
+    "input": "4eecaef3f171d28c9053d9c3663f7cd80bf1c1819c743fbd62208347cf9ae60e",
+    "output_sha256": "b6fa7f67d8dd08796f470200861d544ab3c7acc79cc6c95d101103f6f3ac6243"
   },
   "AMD:sing-box": {
-    "input": "74eb3c940649279b0ea1d4ce9f31c0add685819e91a582e689615eb9a2bd5c2e",
-    "output_sha256": "82583e74e1ae514a6d8f44b7106e5e4ed7c9b3b838d26aeb62d4125473ae45e4"
+    "input": "b8cd20cceff93c0e2eadfd994b62b0a13e2dacd5da88cb9e706f73d409f057f6",
+    "output_sha256": "01064d63de03be0833cdc4ee57c85c6371e1f4f3843f5392538ac2e8e32cae54"
   },
   "AMD CN:Mihomo": {
     "input": "37f257df2787543c2863c7215ce4e125a002151daf7ca842614ae3168fdb4190",
@@ -13112,16 +13112,16 @@
     "output_sha256": "909525b9534839282d3e917df8a551cc87813f702844445c15478213df048e3b"
   },
   "ASUS:Mihomo": {
-    "input": "1b60e0a37d4282157ca0747e87cf0fcecdbd73bdabc325be8b9983a979ab4b39",
-    "output_sha256": "500065b16b2d887e364b1ffa672aabb1e1c26814f75ffc84e9e7f231f5784787"
+    "input": "7b92810a04cbf38dc6c3c14e0947199029d2c8262a952e6ee29012e304dd53f3",
+    "output_sha256": "a8683f49e3522350b1bb0e7576e6b4d36b7e357a0d3336fbc82db1a4213df041"
   },
   "ASUS:Stash": {
-    "input": "1b60e0a37d4282157ca0747e87cf0fcecdbd73bdabc325be8b9983a979ab4b39",
-    "output_sha256": "500065b16b2d887e364b1ffa672aabb1e1c26814f75ffc84e9e7f231f5784787"
+    "input": "7b92810a04cbf38dc6c3c14e0947199029d2c8262a952e6ee29012e304dd53f3",
+    "output_sha256": "a8683f49e3522350b1bb0e7576e6b4d36b7e357a0d3336fbc82db1a4213df041"
   },
   "ASUS:sing-box": {
-    "input": "457f4dd4edc6052fe3199d621f787ecfadf189cd5eff38ba447d6fb836f30947",
-    "output_sha256": "8bc8abae80bdf28ce8fc72505986d040e328b3a2a86b4e263fa5b913a5092148"
+    "input": "27c97dda7865142ceaf8772f10578610c1230d37520373d921337207b4963a64",
+    "output_sha256": "6769f02189eb69ef428c654c9ea4c59ba3129b9fc4a40ab5039e7b6dde383141"
   },
   "ASUS CN:Mihomo": {
     "input": "bdcc656d98ae9fe012409defebd6704edc3b9de812c95a2888943ce9212cde31",
@@ -13144,8 +13144,8 @@
     "output_sha256": "1b114ec85b43e83f82cfb0cb137a87cecee928b487d76893c5ab8c0198795f57"
   },
   "AWS:sing-box": {
-    "input": "53182c705c69ba33eac2170b25334152f77b5e8cade21db1db5c23fdb8959a02",
-    "output_sha256": "ef6546b59231b881f0939afe9b74facd268119a6888d14a5889dd8adb5e6ff38"
+    "input": "78331065eb67b53c5e9321aebef1126f63d4d10c2550ec92dad704f50d2ebb0e",
+    "output_sha256": "6c6be1de2465fd5d2b25d68dc3aeeed4954a4706ed1bc634500701bff5fa57b6"
   },
   "Academic:Mihomo": {
     "input": "a6e54718c41aaa246f77eb2568f051ba04561c14354ab4fd3a0a091a78819a32",
@@ -13196,16 +13196,16 @@
     "output_sha256": "7a69eba1cc1fd8f45558dfc5f919703296ffb2a99c33e08abda993f56eaff263"
   },
   "Adobe:Mihomo": {
-    "input": "67cad25994ebc5452c90342c3f766e98c9395289e0a87205becbb9dd8cb793ef",
-    "output_sha256": "8b3702c457d47bec382454e1e319d01f17b1b23e142dfd22c524f5196ba3b973"
+    "input": "bfd1f0de62d620d639fda7e047cf3bda3737c54ae0138148183e5e0c6b33be33",
+    "output_sha256": "36bd172e88392ee978d5a461dccc539c1880da92bb7b9abdca9e4ed02313f1e9"
   },
   "Adobe:Stash": {
-    "input": "67cad25994ebc5452c90342c3f766e98c9395289e0a87205becbb9dd8cb793ef",
-    "output_sha256": "8b3702c457d47bec382454e1e319d01f17b1b23e142dfd22c524f5196ba3b973"
+    "input": "bfd1f0de62d620d639fda7e047cf3bda3737c54ae0138148183e5e0c6b33be33",
+    "output_sha256": "36bd172e88392ee978d5a461dccc539c1880da92bb7b9abdca9e4ed02313f1e9"
   },
   "Adobe:sing-box": {
-    "input": "b713b3efe103ce33ca36ee1f37b85b422722933b0c37b494ed686ccccb13fb70",
-    "output_sha256": "a729d46ce98b0d8be6ce5c67fc8d4738b9c0e4715d841cfaad11b15626654ab4"
+    "input": "7b6d250a852e0677f8c96cd77fd7a88592fa8a2190a433ba03ee431473bfa532",
+    "output_sha256": "a3a70ebb47cd418537e3c8d09ff2d3fadbe593517e57398ae1911fa204d2a590"
   },
   "Adobe CN:Mihomo": {
     "input": "a3a843c2d53a79927d770238b4d495e9864363ad3595513a316dc3c08467c88d",
@@ -13244,16 +13244,16 @@
     "output_sha256": "cf46b65a23efc7653eb35a7858d9d58cb7945a2d5c2ad554202a98f899b2cb34"
   },
   "Akamai:Mihomo": {
-    "input": "4ddb284534a503763cce1c7a99674423b8179796cb1534956f3fe70615877113",
-    "output_sha256": "334a78b15ae4481d811af0d89987a210da49d197012a9edd90509eb01dbe1760"
+    "input": "ee6c6825684bcef09b28063ba64ae52d7a76c1cec099f4c6eea69104feffeed4",
+    "output_sha256": "c4402f4b9e8450188b58de0ce5bc47ef4e445f40bf8420072dadea2040386da9"
   },
   "Akamai:Stash": {
-    "input": "4ddb284534a503763cce1c7a99674423b8179796cb1534956f3fe70615877113",
-    "output_sha256": "334a78b15ae4481d811af0d89987a210da49d197012a9edd90509eb01dbe1760"
+    "input": "ee6c6825684bcef09b28063ba64ae52d7a76c1cec099f4c6eea69104feffeed4",
+    "output_sha256": "c4402f4b9e8450188b58de0ce5bc47ef4e445f40bf8420072dadea2040386da9"
   },
   "Akamai:sing-box": {
-    "input": "c855e3dac9470e873e9fbce477f7ddece9994df7e5d9d4067e764e5774f5023a",
-    "output_sha256": "57e8dd045d5805ae546950b3a09ad685b6865b5e6fb8b47655dac48e610ba346"
+    "input": "8ecd6a7f646e1acbb065a1543b9020ce4d2ba80830f51b7f0fcf9fd1cfa05ee2",
+    "output_sha256": "ba47ab9410ca495f25ace76a3d40be99d0754ef81cda9c95cdb59516d6c15e58"
   },
   "Akamai CN:Mihomo": {
     "input": "3fa7ffb548a6e5191ef530ff67d43ea005b34f22eb0eeb4608a1b1f0edb4ed12",
@@ -13268,16 +13268,16 @@
     "output_sha256": "c97a14312d809edc5cf86f4cef5c720fa739169089ffef7495e20510df975e79"
   },
   "Amazon:Mihomo": {
-    "input": "9ec89fd46a8a3729ccc0a6bd71a9648487a953aabf0b2f2eacb39ca267fecca4",
-    "output_sha256": "4bd7cb37b18c44776869ac96b83d73a0d97db3a99508e8c43e49e7fd69f5fb77"
+    "input": "652cc9c1cea371066daef2e98688488a766844477db5daac20c9a9a5d8e307e0",
+    "output_sha256": "7dcf3d3d0f4369211155b5e3d15088bf0ba0ff415f010bce8c1c042e70a16fb6"
   },
   "Amazon:Stash": {
-    "input": "9ec89fd46a8a3729ccc0a6bd71a9648487a953aabf0b2f2eacb39ca267fecca4",
-    "output_sha256": "4bd7cb37b18c44776869ac96b83d73a0d97db3a99508e8c43e49e7fd69f5fb77"
+    "input": "652cc9c1cea371066daef2e98688488a766844477db5daac20c9a9a5d8e307e0",
+    "output_sha256": "7dcf3d3d0f4369211155b5e3d15088bf0ba0ff415f010bce8c1c042e70a16fb6"
   },
   "Amazon:sing-box": {
-    "input": "007e2d7710d028b7c0a9761e45255f75d984da2ab718c05b74bfce944ab88516",
-    "output_sha256": "29b67b51b42d8ab86ed90d0a3e77997638043de2da5b67308b72641f9bc27343"
+    "input": "6f847dbb0b4068177cc89c04024af862a4c4b10d0141a81dbac272fc84b4523a",
+    "output_sha256": "a4a23a5879356a6ba506f42512df39989f4383773125fde919b28e4955bd7e8b"
   },
   "Amazon CN:Mihomo": {
     "input": "e3d03e22db5b8cceeb5c6a7b2aa0fe896f8ea7a1decfc5b376f6eb7cd6cade15",
@@ -13376,16 +13376,16 @@
     "output_sha256": "b372a0814b7f755231f8e938d34d9e94afe196ee0807de5d7e6ee04ae6a2cac2"
   },
   "Apple:Mihomo": {
-    "input": "d1a5cb8fc62b44da9f8c1154dcc8b471b414c62c4949cbf0ac13c905f1a94c13",
-    "output_sha256": "b764a65ca45c4a83e5f619e4faa4e83e6e31e161ad0e96fdeeb7e9b592990e3b"
+    "input": "d7862b0598123838f18b62637b3310b37cc6674612bf24e632d7e03f1bfd3892",
+    "output_sha256": "08cb1714ec7bfd45802b1c9c992b5a12eb57e32fd9aed43808823ade804e30ae"
   },
   "Apple:Stash": {
-    "input": "d1a5cb8fc62b44da9f8c1154dcc8b471b414c62c4949cbf0ac13c905f1a94c13",
-    "output_sha256": "b764a65ca45c4a83e5f619e4faa4e83e6e31e161ad0e96fdeeb7e9b592990e3b"
+    "input": "d7862b0598123838f18b62637b3310b37cc6674612bf24e632d7e03f1bfd3892",
+    "output_sha256": "08cb1714ec7bfd45802b1c9c992b5a12eb57e32fd9aed43808823ade804e30ae"
   },
   "Apple:sing-box": {
-    "input": "7faca90152b06c57810fa02e9fe5d829ba5eae00a03d97dba485e4e669ae170d",
-    "output_sha256": "a614f7081ae187e103137501dc128b601a7fb76e856d643cdc4fdfab5baa2629"
+    "input": "b655a4f7b2ab42caff7dd939f46b3cccca60e43b4962bc6e903a7b04b742c112",
+    "output_sha256": "e26e7e2e3ad77aaf165936f2ca9763176ffc61741b294e9f16fdac687d0a64f4"
   },
   "Apple CDN CN:Mihomo": {
     "input": "61a4d62a99ff10954e03431b3b2d9a1e7da53196c1b3e06d63bdb776d702a7ea",
@@ -13444,8 +13444,8 @@
     "output_sha256": "09231901f057e3b4eb3b5890a025424882b51536664b9e1e2acedeb321543cd5"
   },
   "Atlassian:sing-box": {
-    "input": "4d6e9868a82dff1c3016b4879a30f8e949e2af08e9ac73bc947fde5caea7cf70",
-    "output_sha256": "86d2ec272654412c75c9aa2ff4a9c4fb426c50b47d3900d87c01d4159af2899d"
+    "input": "102746baafe2380af93d86d5fc475de61a22b8a7ec300a5522a34e685eb5691f",
+    "output_sha256": "15a2036bbe1b0a7800addc8bb80d4d02f43cf797eaa1e5102887a17adbf242e3"
   },
   "Autodesk:Mihomo": {
     "input": "4f41a62b1797dd617837caf3ac2e4e560fbb88a000450a66ef8c25e0c72e5e1a",
@@ -13628,16 +13628,16 @@
     "output_sha256": "3e80f318063bb64dcde9d78f44ebd15d96ef2ff8b95704d7dd3eb0ff8e61646c"
   },
   "Broadcom:Mihomo": {
-    "input": "c7bad78a6dfeb199f41f2d704866274574dd8856d05bd1384eacb10f58112621",
-    "output_sha256": "3036907c5dc52efdbd82678bf867cc7833c50737332df272446ebf3f51219edc"
+    "input": "eaba7582e49b5732d4945da2f4505342bf4b951c9f67f7f6cac438bbc268c83c",
+    "output_sha256": "d14ea31aa1b7dc0fe7ccbcb1c12ca72be7a71eba70a8062843783a1f2c69f1ce"
   },
   "Broadcom:Stash": {
-    "input": "c7bad78a6dfeb199f41f2d704866274574dd8856d05bd1384eacb10f58112621",
-    "output_sha256": "3036907c5dc52efdbd82678bf867cc7833c50737332df272446ebf3f51219edc"
+    "input": "eaba7582e49b5732d4945da2f4505342bf4b951c9f67f7f6cac438bbc268c83c",
+    "output_sha256": "d14ea31aa1b7dc0fe7ccbcb1c12ca72be7a71eba70a8062843783a1f2c69f1ce"
   },
   "Broadcom:sing-box": {
-    "input": "532b58edb4e3b3fd3b7f051665744108748b3544661421d3ecf8c9a6bf35a04a",
-    "output_sha256": "143f8f4c82a3bf43bf73461bea42de69bbb53013c2bbdb681bc4a05247b6ada8"
+    "input": "30ae79da5538634d8aa32a7bbdea4705405cb563de968eff1c747af7e3219d5f",
+    "output_sha256": "d6f88b27140b99c339df2dde71be1a0ff63ac473c1393c82211364ba062dd895"
   },
   "Broadcom CN:Mihomo": {
     "input": "6b0a5d95c35bfb41fe438eddb3640b4197dbfa396e645586423c8953b3f4fc40",
@@ -13700,16 +13700,16 @@
     "output_sha256": "07fb1360ced26e2dbf31dc4d0248fa2df92cbe014e44e47fc1735dd9036b9ac0"
   },
   "Canon:Mihomo": {
-    "input": "c83c879939d17e077e394f91c588a896e3efa35f14512455781dc1015d496329",
-    "output_sha256": "ca888f228648e73f094b05697f38ee482123a48236d85ea99556143a4e2f87ef"
+    "input": "00280ce7e7dd0fc0c3e85b98274af05ba0fa823628b464edc9289a74f58ad7ad",
+    "output_sha256": "20d617d887b667a3225d3b07d048b4d8b25b1f08200dbc957d966f0282b85e9d"
   },
   "Canon:Stash": {
-    "input": "c83c879939d17e077e394f91c588a896e3efa35f14512455781dc1015d496329",
-    "output_sha256": "ca888f228648e73f094b05697f38ee482123a48236d85ea99556143a4e2f87ef"
+    "input": "00280ce7e7dd0fc0c3e85b98274af05ba0fa823628b464edc9289a74f58ad7ad",
+    "output_sha256": "20d617d887b667a3225d3b07d048b4d8b25b1f08200dbc957d966f0282b85e9d"
   },
   "Canon:sing-box": {
-    "input": "981bcabfcec39c5d540a4f92bbc11b2e414e319e4f2d368bad13e85284057b29",
-    "output_sha256": "0113d419880b5bcd2d492f0cdc0b85bc4d345ac95063956f11bab7b5b2206519"
+    "input": "f426b90c9b693df24cfadbd05667f6ba746be3a06fb71fed7a734251a9e109c1",
+    "output_sha256": "c7fd0520c779b913420cdb1226ffc297cfd8ffd602945888d488c94da350d521"
   },
   "Canonical:Mihomo": {
     "input": "75cd6a9393909009e997f3a3d8f30cf6e4a47c5976bca29e93f5e1a4b45af9e6",
@@ -13796,16 +13796,16 @@
     "output_sha256": "932453bc2d74c34b53a6f8e6caefb4af7e9c43715c98c4299055442364da8584"
   },
   "Cisco:Mihomo": {
-    "input": "b67fcd97c24a1ab75b206fc3397fea52e25a5caa96cf8aa5dc3ac17ca5231d27",
-    "output_sha256": "6c3024f8aa2a6ed53d7d89e62be0ad918967e2d88a03f165d28c46db484c8e67"
+    "input": "286935aaf2d80be70c8aebad71a92d9de594724381b57bb3e624ce3fcbef5413",
+    "output_sha256": "c9bcbd0c7cf62bcc2018f7ac02135aa2a08e8fbdb32e2bdcd83b41163ab16043"
   },
   "Cisco:Stash": {
-    "input": "b67fcd97c24a1ab75b206fc3397fea52e25a5caa96cf8aa5dc3ac17ca5231d27",
-    "output_sha256": "6c3024f8aa2a6ed53d7d89e62be0ad918967e2d88a03f165d28c46db484c8e67"
+    "input": "286935aaf2d80be70c8aebad71a92d9de594724381b57bb3e624ce3fcbef5413",
+    "output_sha256": "c9bcbd0c7cf62bcc2018f7ac02135aa2a08e8fbdb32e2bdcd83b41163ab16043"
   },
   "Cisco:sing-box": {
-    "input": "d711def8f865be27e5c449b99113e83f8941e38586816fd763aa0a465c2fd5a1",
-    "output_sha256": "d099df4cd6cb6959462d44d0c13c3c322292c418a8aadb27fe09d31891ea0325"
+    "input": "99aa3b6930faba172ba529d9f18ae2757afca7cfd1d1a1dd2aa7a685d673f5d2",
+    "output_sha256": "1f8ae68eb6236db42314575fa0eeb59efb98da49308ee9c5f16de6b72d1bfb2a"
   },
   "Cisco CN:Mihomo": {
     "input": "c4c1f17000701e1f402c7c9dd9e1d16085846352e6e4175c2380e95c5014e455",
@@ -13868,16 +13868,16 @@
     "output_sha256": "c81263f22b4707b84edf540559bf2555d06b2182808a246c449849509ad8860a"
   },
   "Cloudflare:Mihomo": {
-    "input": "7f22e7abea585c871851c249e5f47d6f18c482aeeffa8fc66befaf163998cff2",
-    "output_sha256": "cca49b44d33ead7c05cf58fee742b625328086f382a5ec72ce2f274f7e21a5eb"
+    "input": "187b0d19f28bbc417a91a4720bc72b07570b534496c98c2856bc98fa229eb371",
+    "output_sha256": "d830e6418f0ce3a59869a36023e86e4570bdd10c2ea4a28fa10340695a25d701"
   },
   "Cloudflare:Stash": {
-    "input": "7f22e7abea585c871851c249e5f47d6f18c482aeeffa8fc66befaf163998cff2",
-    "output_sha256": "cca49b44d33ead7c05cf58fee742b625328086f382a5ec72ce2f274f7e21a5eb"
+    "input": "187b0d19f28bbc417a91a4720bc72b07570b534496c98c2856bc98fa229eb371",
+    "output_sha256": "d830e6418f0ce3a59869a36023e86e4570bdd10c2ea4a28fa10340695a25d701"
   },
   "Cloudflare:sing-box": {
-    "input": "d058775d5c1b1251886e1f1425d8627ef2a9ea7debb6e648d66a50a6640818d6",
-    "output_sha256": "cc22a73cfb8d70f5f2d6a21ab485b539e63b6a4bbce2a9904d7853b4d9b08994"
+    "input": "1558a8827c0785634c0a99752784e75fd1e5f7755e90997999f2f36bb3f41ce1",
+    "output_sha256": "26d5a9682399d783c28ddf9a48f79a5ebf9c5f5a251e420a48489830218344bf"
   },
   "Cloudflare IPFS:Mihomo": {
     "input": "c6c422d6fc1014db277f606a5cd6c33ddcec52b6a79a0b4d5fa5c4906aea4cee",
@@ -13916,24 +13916,24 @@
     "output_sha256": "b995009155ae73c16908b08261c435ce492e4e839edc483fef34684d5f064bf9"
   },
   "Communication:Mihomo": {
-    "input": "cc67e4c15579568c8a1c00aafc7274d313fe089456c2232f38151f41eaf29d17",
-    "output_sha256": "ba7c898af0eda188b29bff7470b9563e37d58c64c171660082c288a8c8b65833"
+    "input": "662358ea41932236a97604d931460cc520e1de7a78bfd5c7cc5e98eb1bb39075",
+    "output_sha256": "37e319472e41c119e93afed0c3762314b42e0294fb601a8404705b467370f9e0"
   },
   "Communication-IP:Mihomo": {
-    "input": "0863f3f97215351a09cfb2f80f927967410174b73ac89a7032fbfc22f06d4e8b",
-    "output_sha256": "7f1c8e4cdb66c579a56f9c6214ac98d4a6f527ca4aa788a51a172fef29ecffc1"
+    "input": "54189e2370b822ed63cc61b2c7f3b341cd8cc149dfd9ab4d2d871f552a7f8fce",
+    "output_sha256": "ef86787426dfbf2e5258e2dc853db7b5b6e82feabad0fb689a996012d4bd968e"
   },
   "Communication:Stash": {
-    "input": "cc67e4c15579568c8a1c00aafc7274d313fe089456c2232f38151f41eaf29d17",
-    "output_sha256": "ba7c898af0eda188b29bff7470b9563e37d58c64c171660082c288a8c8b65833"
+    "input": "662358ea41932236a97604d931460cc520e1de7a78bfd5c7cc5e98eb1bb39075",
+    "output_sha256": "37e319472e41c119e93afed0c3762314b42e0294fb601a8404705b467370f9e0"
   },
   "Communication-IP:Stash": {
-    "input": "0863f3f97215351a09cfb2f80f927967410174b73ac89a7032fbfc22f06d4e8b",
-    "output_sha256": "7f1c8e4cdb66c579a56f9c6214ac98d4a6f527ca4aa788a51a172fef29ecffc1"
+    "input": "54189e2370b822ed63cc61b2c7f3b341cd8cc149dfd9ab4d2d871f552a7f8fce",
+    "output_sha256": "ef86787426dfbf2e5258e2dc853db7b5b6e82feabad0fb689a996012d4bd968e"
   },
   "Communication:sing-box": {
-    "input": "9343a909a55a1c0cecc881bf0d38613ec70aca6ccc7c6ae35524434ce580ebb1",
-    "output_sha256": "731e449388c767cf0354be8de3b1092d0a68e0aa885a03ee5ba54bdfa5d623f1"
+    "input": "15aa4e146a04392ad5f2ffadb86b34fbc8fd1255312f60c215464c22c4d86dff",
+    "output_sha256": "00164f2e71af7e09ec5478a63f465920c1676a4c71cd1f552337401c48a84b3b"
   },
   "Comodo:Mihomo": {
     "input": "edfe6db793846b741de4b4bc243bd38571e41b38f4af4dfdfc54cecfd012f018",
@@ -14124,16 +14124,16 @@
     "output_sha256": "f826fea8badff8e9ba04f6859abdb8e80dcacc58dfefa795e6cb827bdc4f3a72"
   },
   "Dell:Mihomo": {
-    "input": "b4d39e87f8590464688e1c8037c4c6f09f601a7e0763bafb2ae891915009635f",
-    "output_sha256": "e8431a085070abcc86853fcc1c29ec3c90a22f134002c3c3b010ca2db88788d7"
+    "input": "dc3830c3328cb81b62d506bbb68a5d19527cd3d547ec7d38bdcc16999d314c7e",
+    "output_sha256": "fca007442b3630f2cb6089101dc15c6fa3648b8c49e5f66ad937db64d41b0976"
   },
   "Dell:Stash": {
-    "input": "b4d39e87f8590464688e1c8037c4c6f09f601a7e0763bafb2ae891915009635f",
-    "output_sha256": "e8431a085070abcc86853fcc1c29ec3c90a22f134002c3c3b010ca2db88788d7"
+    "input": "dc3830c3328cb81b62d506bbb68a5d19527cd3d547ec7d38bdcc16999d314c7e",
+    "output_sha256": "fca007442b3630f2cb6089101dc15c6fa3648b8c49e5f66ad937db64d41b0976"
   },
   "Dell:sing-box": {
-    "input": "014ce908ec52664e561bf47aaa1e26333c0d6fcff57ae0a7b5b1dadb0f14eed2",
-    "output_sha256": "fc81d4de04d3c81456ae62bb6322179a1b1e7968c7d317161c1fc955fb20ae5a"
+    "input": "508e31afe22ce902632fce5ee5edba669bc82474c3ff45470c2e22789571a105",
+    "output_sha256": "38ab8ff8dc30aba7d439f484c509f47161e6257cf6c91709fd84c8b10bc73783"
   },
   "Developer:Mihomo": {
     "input": "8ebcae98cddd1e367bd594dcd6a0ee4897325248eea0c57548be8ad0831720ac",
@@ -14144,8 +14144,8 @@
     "output_sha256": "96181cb666a664195bc36f75b04633980dfd6c148f280b3e40a2cccb93a05e81"
   },
   "Developer:sing-box": {
-    "input": "457bd91847ba4431a0f16b67d970a4d3b3a098b04681bfa073c50b38be039ff3",
-    "output_sha256": "c570b7ae20f9d50457c69b5c2acaaafb83ce050fe1a31495bc17513f192251af"
+    "input": "aade88dab45e5ab1a30cb78e819f07a6e8de77583071d800262503113632d7aa",
+    "output_sha256": "5de83e08dbe06bfee8e892bbadd26570ddbbfe8efb7b72956a741b5340f846ae"
   },
   "Digicert:Mihomo": {
     "input": "f4dd4d00a10850eae5dafba5338b7be0eae7f9d842875ce4eaf23c3a99b9a9a6",
@@ -14204,8 +14204,8 @@
     "output_sha256": "cd49ff6aa699d9540b4b8346554fa832a7d52f12c40db69064d85764d479f5ed"
   },
   "DoH:sing-box": {
-    "input": "a11e74887d802774498910591b3dd5a6dbb27a6051ca5161c19406daa0ce9e54",
-    "output_sha256": "9bd33b78dbb4cc02773aa6178336ab4ec0d858cf1462fccc1fc9d351eb363d60"
+    "input": "f7d80e6e69c5dcc433f597cf2218cbeeb766ed9c306d3c5d1745d082911d2811",
+    "output_sha256": "6a79e37daa46a849ed96ca455bd81f77159ef6b7e218d373437b25d9425bfdff"
   },
   "Docker:Mihomo": {
     "input": "23d61d05241867bd8c8aade4e092c2b8f5a82f5c9e4ecfcdb3cec534ef82cd5c",
@@ -14764,8 +14764,8 @@
     "output_sha256": "0a177c6da8ba6f40f2ddfea8c3ef8c5b52c64ddb8439d737560ac459c63931da"
   },
   "GitHub:sing-box": {
-    "input": "b424fc9822beac5e51eddeecc9543516d1670af8d0d0d5ac3bdf4f4743c34e12",
-    "output_sha256": "1820491048e4e1affb2630ee37ba2f9fd8af476bd9ff291e0fd60724490423c9"
+    "input": "7158f969e323ecf22d18ef2f238d7fe4d8f5f149875cd21b0e21e912115a60c4",
+    "output_sha256": "71ad7c258a0756a36068d7cdb390394e9f36b5549d16ee8ec9ac77d7c3d99cb4"
   },
   "Gitbook:Mihomo": {
     "input": "f61d4e2e7fecb0b8e9f2c6028037f54764933cb9d4baea22d62c2717376c3dbd",
@@ -14852,16 +14852,16 @@
     "output_sha256": "6a483298b5fb0bcbfcf12cccdf68b7d7c90d5efd8449ed1fa091a5a63e601b42"
   },
   "Google:Mihomo": {
-    "input": "6292c64ce7c8c297f02a10d8655c068773fde5e51f6ef79f1d2d4d2b3b61913d",
-    "output_sha256": "ee6be17686da044516dc80798e86400f9792f26e1d8890dd539eaf5aacfda099"
+    "input": "7814cbcb5dccb1212c8d9ae21ea3816c20c7692aabfcbf39b4f69b86fdebace9",
+    "output_sha256": "18f649efd2d3c9f5561fc755a44ee1e3e0950a4a4dc69fee981e3f271e813f86"
   },
   "Google:Stash": {
-    "input": "6292c64ce7c8c297f02a10d8655c068773fde5e51f6ef79f1d2d4d2b3b61913d",
-    "output_sha256": "ee6be17686da044516dc80798e86400f9792f26e1d8890dd539eaf5aacfda099"
+    "input": "7814cbcb5dccb1212c8d9ae21ea3816c20c7692aabfcbf39b4f69b86fdebace9",
+    "output_sha256": "18f649efd2d3c9f5561fc755a44ee1e3e0950a4a4dc69fee981e3f271e813f86"
   },
   "Google:sing-box": {
-    "input": "1d2510b2d40ff9d76f515dd325a09f1b754434cf200dc2c608c673ed7c341d8b",
-    "output_sha256": "9b4d72e5f3d3e043f264a2d8d6a8f71efc729a01b51f8ff0837c6bca3e6ab6c3"
+    "input": "ef739d60204d05da966d1fc37aebe3f576c80ac5188ad27a6d7df368d8ba3c05",
+    "output_sha256": "e8ab845eb87737ac3768bafe987dfd2c33f63aee4a506f167ab7d6ea239f8ad3"
   },
   "Google Account:Mihomo": {
     "input": "8729c98231aa4795a7a9d69f1f476f686e3965464f16fa7b4e867f110f9a5499",
@@ -15008,16 +15008,16 @@
     "output_sha256": "04d18271148a682e46ef85dfea1fc267bed0b46661f231e974652b6e1d014c4e"
   },
   "HP:Mihomo": {
-    "input": "f1854155a967661187f9a3abaad76be7560a4ee1c050092befd0f504031a19d4",
-    "output_sha256": "265d89c638c81aad4926b34178c18bef2acd2bff17e37171cebd0bdf47c3c79f"
+    "input": "e7113e563df9aa1c9a9938be4a3ee4693784b82bb684df7f98bdb753a6ba8c1e",
+    "output_sha256": "404a5288328f3ed292a51ef01e30be4467f850e3ecafba4db0e71ef4223daf9f"
   },
   "HP:Stash": {
-    "input": "f1854155a967661187f9a3abaad76be7560a4ee1c050092befd0f504031a19d4",
-    "output_sha256": "265d89c638c81aad4926b34178c18bef2acd2bff17e37171cebd0bdf47c3c79f"
+    "input": "e7113e563df9aa1c9a9938be4a3ee4693784b82bb684df7f98bdb753a6ba8c1e",
+    "output_sha256": "404a5288328f3ed292a51ef01e30be4467f850e3ecafba4db0e71ef4223daf9f"
   },
   "HP:sing-box": {
-    "input": "d9a33db4a746aaa79a530a3394e7e1a718491e5f3649f99f2f6387d1d0af28b5",
-    "output_sha256": "775ee15042818c4eaafc411f55e9e41b61e603a91be237b8c1e54984837d9521"
+    "input": "8feb6900fc0b9aea875eaa93bd2eed9ddc3542d50262fa9bb3d843debefd5571",
+    "output_sha256": "ac14a01121bd0ad6ba3b7c581a9fc2bf74144c366f09de060e6984ac20c13650"
   },
   "HSBC:Mihomo": {
     "input": "81f6b4017ff55e4bca2c1d6d92d657db4db3bd269716696a1836c9953ba56cf3",
@@ -15308,16 +15308,16 @@
     "output_sha256": "5854eb358ecc6144ac57496157f5ed6d4f09fe3c60d92412ee15672ce5b0e499"
   },
   "Intel:Mihomo": {
-    "input": "0e026d642b84df312f1b3a8b7f41019b5f29983a28e29507678e354b8f97997b",
-    "output_sha256": "82502a2d1dab95da6584b51a29b4ead2c51c94afc7e27715fe59636c4b3685fe"
+    "input": "67177cd8aea780a703aa921364b7cac563c91a852d265795a6f415dce8ae5cc3",
+    "output_sha256": "5969e250b7a263b9c2bd59671c71efdecfe2eb695232d342aa76e55964757410"
   },
   "Intel:Stash": {
-    "input": "0e026d642b84df312f1b3a8b7f41019b5f29983a28e29507678e354b8f97997b",
-    "output_sha256": "82502a2d1dab95da6584b51a29b4ead2c51c94afc7e27715fe59636c4b3685fe"
+    "input": "67177cd8aea780a703aa921364b7cac563c91a852d265795a6f415dce8ae5cc3",
+    "output_sha256": "5969e250b7a263b9c2bd59671c71efdecfe2eb695232d342aa76e55964757410"
   },
   "Intel:sing-box": {
-    "input": "cff11ec0f2c07411726953848dd6547f6206152e44ad0c0f35e1f489f295dc3c",
-    "output_sha256": "5accdce266f67fa7a97cc17c1a4ceb71e54ca3245b32027c54e5db61121ce7eb"
+    "input": "6635780c6d98185f329cb3e98d24bde06ac7c7fb604f9648f4f772b1ee13195f",
+    "output_sha256": "950a18d404580d7395fccb9245c791bd50300da8c69906d693d2bf5614c9001e"
   },
   "Intel Dev:Mihomo": {
     "input": "2c045b78a8c7018e2e5272fa7bc382515045d158cc9d005066ac1d096f7ba033",
@@ -15680,16 +15680,16 @@
     "output_sha256": "a8c5a80f79bc4e6c486206287a5d5585b3857eabf77e5a5b7747ca87a99c27ec"
   },
   "Microsoft:Mihomo": {
-    "input": "f32e01b0c8c7bd60470f5610b5ada89e9b2fac8ba0b60e249b598b23b32a3b4d",
-    "output_sha256": "066aa74cd07878263666ce3ec83334eff2946f2f072b6427376e804d2b24c5f4"
+    "input": "671d14a79d0df5f1779d30839599e7b850bbae14666a114719d5fb87faaff106",
+    "output_sha256": "f0275eda050f1be0c225ca161bb559468a91b30363bc9fd280ee495b26ac6cf5"
   },
   "Microsoft:Stash": {
-    "input": "f32e01b0c8c7bd60470f5610b5ada89e9b2fac8ba0b60e249b598b23b32a3b4d",
-    "output_sha256": "066aa74cd07878263666ce3ec83334eff2946f2f072b6427376e804d2b24c5f4"
+    "input": "671d14a79d0df5f1779d30839599e7b850bbae14666a114719d5fb87faaff106",
+    "output_sha256": "f0275eda050f1be0c225ca161bb559468a91b30363bc9fd280ee495b26ac6cf5"
   },
   "Microsoft:sing-box": {
-    "input": "04028cfdcf3a8668c72754734829a8478599e92a6830f8a149cfb9812e22209f",
-    "output_sha256": "67c14efd9a83aad201d77e4c62212c49acb5b0e2243b2180e327c0d7428486b1"
+    "input": "db43b7ced52f1e3a057fe875e38fb3fb095649bb88b9affbf39e61b1325607b7",
+    "output_sha256": "0a8476c89e716634f62650193295c3957cf59bdf5cbcf775e7589663de6f6db0"
   },
   "Microsoft Developer Services:Mihomo": {
     "input": "306c05742e2622ee69d42b5d04c7b27b615f8b4a2e30e12807bfe60970fa6012",
@@ -15836,16 +15836,16 @@
     "output_sha256": "424ca9fdb04649ad9af015cb90b89ef10013dc329582016d56e11fc3e7b7465e"
   },
   "NVIDIA:Mihomo": {
-    "input": "2cc98251e47d03e301c0d735aaa8d9260b5f5ab96e0266c8472360fc6739ff47",
-    "output_sha256": "05fd5bf154b8bd07de6c31cb0d210e8bad746956c68cea07c23e74910c93b84c"
+    "input": "7ffaf7252a49611855b17b978fd49019673203f30d24803c3b8cfc91fd5a4e88",
+    "output_sha256": "eb3430abc8e6d69132ab500c55c2e013db4c91a96b5dbaa5c255c79c344fd119"
   },
   "NVIDIA:Stash": {
-    "input": "2cc98251e47d03e301c0d735aaa8d9260b5f5ab96e0266c8472360fc6739ff47",
-    "output_sha256": "05fd5bf154b8bd07de6c31cb0d210e8bad746956c68cea07c23e74910c93b84c"
+    "input": "7ffaf7252a49611855b17b978fd49019673203f30d24803c3b8cfc91fd5a4e88",
+    "output_sha256": "eb3430abc8e6d69132ab500c55c2e013db4c91a96b5dbaa5c255c79c344fd119"
   },
   "NVIDIA:sing-box": {
-    "input": "ea7212742fe8c76c475433b20e92e065d35c7be7337a1227b5d997af7461ae2f",
-    "output_sha256": "db63ba82b59f8f7e87ae40ce9e2447eef5a60322b1ace3eeb7639e36415e8939"
+    "input": "d21f6c241546876f4eec99455581476fcc89f721a326d1b054cd9b521ec1d51b",
+    "output_sha256": "160bb009555a612cbbdf953505fd0791a864cfd11ba712fe3cce1ba2b6ca0193"
   },
   "NVIDIA CN:Mihomo": {
     "input": "dc07b101ced5738cccff75d55d91389bb8b8581a5e96aa34834bd45d5ac3d89b",
@@ -16280,16 +16280,16 @@
     "output_sha256": "32ca10e97d8c89dd8353806f13f560fa77320f772ccc4bf84dd16a00c9da4c7e"
   },
   "QNAP:Mihomo": {
-    "input": "29f772481a394ee98d8ee44877794ee9f4357b0e82dc20b8179a14e39d67c329",
-    "output_sha256": "b5ace4811ed06a88e91166de626d5c05160bbe93cd8ea7b1eb91d9a312f6cfb1"
+    "input": "75595174a117b596a89782f255ef381066fcfe6d95035d37514dbf1336a6909e",
+    "output_sha256": "fb2259575b8a91d149643a3d6d4078d45ea46bc44080078e94082e7903b2d356"
   },
   "QNAP:Stash": {
-    "input": "29f772481a394ee98d8ee44877794ee9f4357b0e82dc20b8179a14e39d67c329",
-    "output_sha256": "b5ace4811ed06a88e91166de626d5c05160bbe93cd8ea7b1eb91d9a312f6cfb1"
+    "input": "75595174a117b596a89782f255ef381066fcfe6d95035d37514dbf1336a6909e",
+    "output_sha256": "fb2259575b8a91d149643a3d6d4078d45ea46bc44080078e94082e7903b2d356"
   },
   "QNAP:sing-box": {
-    "input": "4fa5b5d17ef2ad60e8f717d51fee9d63cbd5115dea30305c0efa639adc1c2e35",
-    "output_sha256": "5b503c3a245c0dc27c1099ce4e97b3dcdd2bcfda0a055f9499243598fac4b121"
+    "input": "7f47ab7ce4421ec697ca14fa2db0afb15d689eb376cef39867bb5cd381d0eb1e",
+    "output_sha256": "80f25948f8244b2c2961e76c8ecb190149e9e8bf12599502f521b5bbcdb055d2"
   },
   "QNAP CN:Mihomo": {
     "input": "8569d9165191d026c1f04980d7fcc1aaebdd89a506b412d568df512cec2911ff",
@@ -16316,16 +16316,16 @@
     "output_sha256": "d1e9561dbb0c74895c8aa563dd1cbbcd653de9443ac126d7edd4b19eed0689e0"
   },
   "Qualcomm:Mihomo": {
-    "input": "544fc8c0c2ef392a01a031f31bac079178fdf216fbe8ae8479b77296e8f99bfd",
-    "output_sha256": "1c564237c53c33568c92e852edb23f911997e869e1da4e5c8718f045ab44f3fd"
+    "input": "907160053daba4d5550eb650ce3c0bc987a7fb9ee6523538b6eb893b6eec041d",
+    "output_sha256": "17acb8ca2b07da73e24e02fe95fe7effb7e1af357392a3aade330b3c5087f715"
   },
   "Qualcomm:Stash": {
-    "input": "544fc8c0c2ef392a01a031f31bac079178fdf216fbe8ae8479b77296e8f99bfd",
-    "output_sha256": "1c564237c53c33568c92e852edb23f911997e869e1da4e5c8718f045ab44f3fd"
+    "input": "907160053daba4d5550eb650ce3c0bc987a7fb9ee6523538b6eb893b6eec041d",
+    "output_sha256": "17acb8ca2b07da73e24e02fe95fe7effb7e1af357392a3aade330b3c5087f715"
   },
   "Qualcomm:sing-box": {
-    "input": "ddc7dff7fe639f008062d10cde02780854ecbdbb26e3bc112fdffb064d86348a",
-    "output_sha256": "45a88c129e1ce9196e2e47f6d17426c1811202a9e91751345090239ff59b12f3"
+    "input": "3612ec2d6cb32b6cb37c8dddb080f6ccf6a8d5dbca357bba205521d2ac94831b",
+    "output_sha256": "494b123e515b822f2f317f3164949396387a93fb024f6ed40225f3eeffddf50f"
   },
   "Qualcomm CN:Mihomo": {
     "input": "59bea5558a148550c0d94a0353641dd07772d60ad74565269ce269987156f41c",
@@ -16460,16 +16460,16 @@
     "output_sha256": "c770b40f79d5ddfdcaf353078e37326f74ba0e77f0584022f31c2a229e3bfeb3"
   },
   "Samsung:Mihomo": {
-    "input": "14a308159462fdb82cdd541a20d73f489678807eb1df4474391b7e39e676cbe4",
-    "output_sha256": "3acd222043409b4c5cff4e00c6e4ecdfa4bd93d4d1327e8222159f946020450d"
+    "input": "49fb146dd2173e10c16935eca3e857719ff785f40df7376e38b393a6665f5f6d",
+    "output_sha256": "3a5708df8c1e0ba5ddb7644e27547f97194113b92b6a374e96ecfbff3e03f1fa"
   },
   "Samsung:Stash": {
-    "input": "14a308159462fdb82cdd541a20d73f489678807eb1df4474391b7e39e676cbe4",
-    "output_sha256": "3acd222043409b4c5cff4e00c6e4ecdfa4bd93d4d1327e8222159f946020450d"
+    "input": "49fb146dd2173e10c16935eca3e857719ff785f40df7376e38b393a6665f5f6d",
+    "output_sha256": "3a5708df8c1e0ba5ddb7644e27547f97194113b92b6a374e96ecfbff3e03f1fa"
   },
   "Samsung:sing-box": {
-    "input": "7e032d13a15f055b589e09832e6b29d1fe23c72c4ed69973c7cbafd4dba73a3b",
-    "output_sha256": "a700c7f541228b72a3f470d65bbcaca34021bae890c1ba74ce353ee0d15c2672"
+    "input": "3a502899078c16a97645c260eab1cdf22940dc24e534334dcb1f4e777fae70e8",
+    "output_sha256": "fe566e8934b215cd4933f690324704c55451d7f0e55d30009e551063d8ee4c30"
   },
   "Scala:Mihomo": {
     "input": "bf0f85766171bc6fc18bc6ce55b0ef1f5ca7378bc93273d8cdac3415ca333078",
@@ -16832,16 +16832,16 @@
     "output_sha256": "2e95545bfdaa8b0e58d7e69f6963f9be275a4efe14bd26f8ada3e88d37350fff"
   },
   "Synology:Mihomo": {
-    "input": "d660bfacb8f828aa790d7387e35dea36785044816459699176c062ab5732ab1b",
-    "output_sha256": "6c3062cfed2c13aec3f5de375d6199d8ca241e82bdfcaf4cffd9a4d6fa01fd35"
+    "input": "af770c790ad68900f6f1bcc17381f45848a8f7c8785037235d538589f9f126bb",
+    "output_sha256": "c53985c37ae157979388821ed0372797638dafbd4256f4db3f4c0c3d9dfa0890"
   },
   "Synology:Stash": {
-    "input": "d660bfacb8f828aa790d7387e35dea36785044816459699176c062ab5732ab1b",
-    "output_sha256": "6c3062cfed2c13aec3f5de375d6199d8ca241e82bdfcaf4cffd9a4d6fa01fd35"
+    "input": "af770c790ad68900f6f1bcc17381f45848a8f7c8785037235d538589f9f126bb",
+    "output_sha256": "c53985c37ae157979388821ed0372797638dafbd4256f4db3f4c0c3d9dfa0890"
   },
   "Synology:sing-box": {
-    "input": "3628b1cb02a7788224e24f5a9ea61efecd64b530393e6670f97c94bd7bd2aa7f",
-    "output_sha256": "0f8e26a1beb31bd0f45bc2b0981fe91118cf4bb606e1e70d2398f6e8687b07e4"
+    "input": "a3dc8b0e000203a7af6bd4853ffc81f34ed1ee8513332e4ef085482e0cc122d0",
+    "output_sha256": "39ffa806fc70f594ef776a1f03eb055d957fe83e8a22ef125d14d92cfb6a5f3c"
   },
   "Synology CN:Mihomo": {
     "input": "7c9b4ad4e95e3c663babf1098349a641ca0c656838dcc16bb652d83784e6f69a",
@@ -16976,16 +16976,16 @@
     "output_sha256": "2246a677a0b802232ed0a2ae326848bded383219830efd29ee6966b23686bb16"
   },
   "Tesla:Mihomo": {
-    "input": "b6eada969d4aa79d9691d81804cf24c596a1d5e49530543e54f213cc3b650362",
-    "output_sha256": "ef339877dd85f4c80ca3aa910216d5cd78dca787415f5e9c5e34dd9523b8f58f"
+    "input": "14aa506bc61d88b32ebc93a936441fcc5e3775be5fa812d5d46e5c88dd781463",
+    "output_sha256": "fe6f75a8f3bafba68944abd6c1511998650c96657e482277d63da1ce405bfc76"
   },
   "Tesla:Stash": {
-    "input": "b6eada969d4aa79d9691d81804cf24c596a1d5e49530543e54f213cc3b650362",
-    "output_sha256": "ef339877dd85f4c80ca3aa910216d5cd78dca787415f5e9c5e34dd9523b8f58f"
+    "input": "14aa506bc61d88b32ebc93a936441fcc5e3775be5fa812d5d46e5c88dd781463",
+    "output_sha256": "fe6f75a8f3bafba68944abd6c1511998650c96657e482277d63da1ce405bfc76"
   },
   "Tesla:sing-box": {
-    "input": "92fe4f520c2c9b1c48bc47954d20bdcd47d2eb9b11128613e3f54928cc07f4a4",
-    "output_sha256": "524033c9da62b4e9c81be303db22c9575f1bbd6432586315adaa185f9a7d76c9"
+    "input": "bb831a7b108039452fdf40f2c90d7704d60f27ba5f16b92a5ea6cd29b1c56027",
+    "output_sha256": "6e4661a0db791afa5226c584c477890274104054b858801c0c755e8a714ec9cd"
   },
   "Test IPv6:Mihomo": {
     "input": "8377c944dd981ac683c8d83945c6a75a04f4f40fb635f1db8dc45d753b2fedba",
@@ -17248,8 +17248,8 @@
     "output_sha256": "3bdd5a1961d39b2f056183dc0ce9218b4de30bb7ad32c584a48d4b22ea722fb9"
   },
   "Webex:sing-box": {
-    "input": "b61ff77233392b76dbe4b34f390a680fdcafc8cdc289dd5eb7414a259be79f18",
-    "output_sha256": "a9b7bc30594ac9dee9f704f9cdc511255add51bc96399f50590e3ae4b615ec5c"
+    "input": "02556d4d580ea703bea89f15db34956280201382c76b295e54b3ddfaec5fcc65",
+    "output_sha256": "f8d82077f535403609b6325314b1d798241affebf7d356cc01a9721c44921ccb"
   },
   "Webflow:Mihomo": {
     "input": "9a30afaedb2b99a608858e8e15c0c5c8c047cb26d6706386754b94967e43cce5",
@@ -17336,16 +17336,16 @@
     "output_sha256": "5230e623155ef4a0f402f7ded90debe69a7dd4d30034e26db888c9868413ac3c"
   },
   "Yahoo:Mihomo": {
-    "input": "0b3691c032935a7ef582b0faa68a940a464c3c98614ac2086e32c9278466234d",
-    "output_sha256": "c3b54212ad95f9109302e4650451f95f3c141bb7c7843af1211f551777370783"
+    "input": "b1fd2ea7f1210ecb6a47fd1123fcfd26c64c68ddd60705cee35e0a94bddc86c7",
+    "output_sha256": "800301d4457cbcac49ee99a529b50f888b659b7910e8be1d8d6203d06531e6f2"
   },
   "Yahoo:Stash": {
-    "input": "0b3691c032935a7ef582b0faa68a940a464c3c98614ac2086e32c9278466234d",
-    "output_sha256": "c3b54212ad95f9109302e4650451f95f3c141bb7c7843af1211f551777370783"
+    "input": "b1fd2ea7f1210ecb6a47fd1123fcfd26c64c68ddd60705cee35e0a94bddc86c7",
+    "output_sha256": "800301d4457cbcac49ee99a529b50f888b659b7910e8be1d8d6203d06531e6f2"
   },
   "Yahoo:sing-box": {
-    "input": "e231d3f736e9d418e09ebd612f7d2ccfb2364f2a719a231c763ec4c58e7d89b5",
-    "output_sha256": "40ec49be364fc4d918fe5eb0d83f0b253f9bb7298282cc20e859418718714d62"
+    "input": "f07ccf33edc2b2e56efcc29797daf704511ab1de0c2f34d1c1314e6720edbea2",
+    "output_sha256": "4bc28867c4572457bd17086f4b14a86dcfbcd66e9caee963e11c2999886b72c5"
   },
   "Yahoo CN:Mihomo": {
     "input": "8214b61188037eaaee908999698bfcc987ed50f0278a6a13cd03793eb2a2c43e",
@@ -17384,16 +17384,16 @@
     "output_sha256": "4e469bf26a25c5ef40cd2c736ad341cc9a32cbd9946cc2aa4c050436a3f95c0a"
   },
   "Zoom:Mihomo": {
-    "input": "36084ef8f254c8d58ef7d37af00ca82faababa08c85162ceb3930f949bad24c2",
-    "output_sha256": "204fb8136d435db993f5e2096be28bed461412ce8cecc5a26092a80a7ef4b88c"
+    "input": "9d47a29b4d0d18c9f4b99fe0f1f511c1fa3a8f62af9ce4470a0ec43dfb440e25",
+    "output_sha256": "285c526231225739260e6be8221e0fbd99ed3e146480415dd46660ee2a5c7913"
   },
   "Zoom:Stash": {
-    "input": "36084ef8f254c8d58ef7d37af00ca82faababa08c85162ceb3930f949bad24c2",
-    "output_sha256": "204fb8136d435db993f5e2096be28bed461412ce8cecc5a26092a80a7ef4b88c"
+    "input": "9d47a29b4d0d18c9f4b99fe0f1f511c1fa3a8f62af9ce4470a0ec43dfb440e25",
+    "output_sha256": "285c526231225739260e6be8221e0fbd99ed3e146480415dd46660ee2a5c7913"
   },
   "Zoom:sing-box": {
-    "input": "0d9f142d6bc7fe2b66974c967287e5176673677ba3a4f2b18a2afd4180516a2c",
-    "output_sha256": "455a29e48cb6bd3fb4addd710be131b58ecb06ef9c8e05a58b30aca24d48e45f"
+    "input": "a82d75f1841c281b284468d92a54724e40a53d0ce5e402e9d132d646961fafc9",
+    "output_sha256": "a564f4599f30d46c8760ff2a9dce767f259eb184db53f41dfbbe6014b291212a"
   },
   "Zoom CN:Mihomo": {
     "input": "3f0b5ce2a7a697d3cdfb13fc77f3cee2a9ddffcb0129b0f9b582926064f3ed08",
@@ -17448,20 +17448,20 @@
     "output_sha256": "cd49ff6aa699d9540b4b8346554fa832a7d52f12c40db69064d85764d479f5ed"
   },
   "DNS Intl-IP:Mihomo": {
-    "input": "bd09069cf45fcfb960c74f144dca260ef75e7ce73314e7bf15038f7d36ba84f8",
-    "output_sha256": "d3352a1940dac47234ec49d737745aad50a94f316139abcb6b5dd07fa73fec14"
+    "input": "275430959865b95ceca7dcda84ecb375815d918addbacad88749c7e1f0ee67e9",
+    "output_sha256": "8d0f99e116ca15e0efe59f6359cddade9a8824862098dbe04116a8ac22f2c043"
   },
   "DNS Intl:Stash": {
     "input": "d0bde12cdfe347c2ee5d2388941629665f246ebf51fb705d9f2ec87c6ad16819",
     "output_sha256": "cd49ff6aa699d9540b4b8346554fa832a7d52f12c40db69064d85764d479f5ed"
   },
   "DNS Intl-IP:Stash": {
-    "input": "bd09069cf45fcfb960c74f144dca260ef75e7ce73314e7bf15038f7d36ba84f8",
-    "output_sha256": "d3352a1940dac47234ec49d737745aad50a94f316139abcb6b5dd07fa73fec14"
+    "input": "275430959865b95ceca7dcda84ecb375815d918addbacad88749c7e1f0ee67e9",
+    "output_sha256": "8d0f99e116ca15e0efe59f6359cddade9a8824862098dbe04116a8ac22f2c043"
   },
   "DNS Intl:sing-box": {
-    "input": "2674eb502bf054df35de3964d1de6d61cc65afa73922877b0c17db2d9d6c5c94",
-    "output_sha256": "073cc15750091ac2a34d900c9a3221ffc58736ca452864fa5c720de25f421b2f"
+    "input": "f7d80e6e69c5dcc433f597cf2218cbeeb766ed9c306d3c5d1745d082911d2811",
+    "output_sha256": "6a79e37daa46a849ed96ca455bd81f77159ef6b7e218d373437b25d9425bfdff"
   },
   "DoT:Mihomo": {
     "input": "bd31c00f334a25a9983f0e6a2312cc237acc43962d44c0d2d7b87fa844158ff1",
@@ -17472,8 +17472,8 @@
     "output_sha256": "b0b3ea17362e5d462423420a6177fe9996cd89145b2d44c85c1a0f83678eaaf6"
   },
   "DoT:sing-box": {
-    "input": "15d28ea442a27fefe99c637adbbca997d7123f769392d2876a86e66973d134a1",
-    "output_sha256": "e65bd2dcfae614f469a17d575dcdb32220bfb96e84cbba1bd37e0009f7d7b0c7"
+    "input": "1934bb241c9325398aeb68b383a3560e5eaeb2a55adeb6f25aed88a88aec79eb",
+    "output_sha256": "6df5e297792a5c20dccf3cc758c420c749404ed1665db690e9b1e373c653f77a"
   },
   "STUN:Mihomo": {
     "input": "b002981dea510d8b83e0ad06ab89956b6c054140089573e0326bf570dbac926c",
@@ -17570,5 +17570,309 @@
   "Privacy:sing-box": {
     "input": "244aab7eb92f1ffbdd15ada9be26104b9419e883521913c2d446df7157200edb",
     "output_sha256": "7a14ae06c0cf21f4f09054979d1de6ad5536e91eec28f22f8052ef0580fba377"
+  },
+  "AWS-IP:Mihomo": {
+    "input": "0430896a1d91ff96302befc11e3366b2e09faa7ed722f1619e0913acd6177ac3",
+    "output_sha256": "f7b9604f6f2b32a820cead9bdc078067eff0de9eaa42f59eec865c2f92de5da7"
+  },
+  "AWS-IP:Stash": {
+    "input": "0430896a1d91ff96302befc11e3366b2e09faa7ed722f1619e0913acd6177ac3",
+    "output_sha256": "f7b9604f6f2b32a820cead9bdc078067eff0de9eaa42f59eec865c2f92de5da7"
+  },
+  "Amazon-IP:Mihomo": {
+    "input": "0430896a1d91ff96302befc11e3366b2e09faa7ed722f1619e0913acd6177ac3",
+    "output_sha256": "f7b9604f6f2b32a820cead9bdc078067eff0de9eaa42f59eec865c2f92de5da7"
+  },
+  "Amazon-IP:Stash": {
+    "input": "0430896a1d91ff96302befc11e3366b2e09faa7ed722f1619e0913acd6177ac3",
+    "output_sha256": "f7b9604f6f2b32a820cead9bdc078067eff0de9eaa42f59eec865c2f92de5da7"
+  },
+  "App Store:Mihomo": {
+    "input": "94d2e9ab740d19361239496793ab43c2271a1a594e01a66f08f765aaeb480b29",
+    "output_sha256": "2c0deac51502bb16a7e77923610a54828e797442aae8bb589d19c26e385174f9"
+  },
+  "App Store:Stash": {
+    "input": "94d2e9ab740d19361239496793ab43c2271a1a594e01a66f08f765aaeb480b29",
+    "output_sha256": "2c0deac51502bb16a7e77923610a54828e797442aae8bb589d19c26e385174f9"
+  },
+  "App Store:sing-box": {
+    "input": "8bccc7bdd064a067fa468d107d086954840478d4644f979947bb12f9686334cb",
+    "output_sha256": "11c31a5aeea4e97f769c5d94b99d4b9cccdf84c5746c6b2fbc507f0b266bd40d"
+  },
+  "Apple-IP:Mihomo": {
+    "input": "68c425f900f36bc00c41325904751f5cc359e25f150d9022648983b24cc31814",
+    "output_sha256": "512f98ad42f5020a0823a6b0e79f6690d6ae80a09fb2211647f8356ef9032ce0"
+  },
+  "Apple-IP:Stash": {
+    "input": "68c425f900f36bc00c41325904751f5cc359e25f150d9022648983b24cc31814",
+    "output_sha256": "512f98ad42f5020a0823a6b0e79f6690d6ae80a09fb2211647f8356ef9032ce0"
+  },
+  "Apple Account:Mihomo": {
+    "input": "9576283fc29e15013e919acd023cba3c39c3c664322bc6968e0052ead3967680",
+    "output_sha256": "b91f22c6572495bde08ba574327ae2bd753791c5913019e685f1b1099bbc55e3"
+  },
+  "Apple Account:Stash": {
+    "input": "9576283fc29e15013e919acd023cba3c39c3c664322bc6968e0052ead3967680",
+    "output_sha256": "b91f22c6572495bde08ba574327ae2bd753791c5913019e685f1b1099bbc55e3"
+  },
+  "Apple Account:sing-box": {
+    "input": "3fffdb78f445961b6fdff84ceb455752293c991a8787aef37093498045befc96",
+    "output_sha256": "f1b89f2bba1c7e9505a5869b796784eae1f8ed9503c641e5d625a0c733280167"
+  },
+  "Apple CN-IP:Mihomo": {
+    "input": "1d68551db741c57ea2e099827ca51ebfd75798011f5d2ff534e7c95eddb16567",
+    "output_sha256": "c29fe0219303d25603a785f51c264c078a7a5e4e4f70c1fcdd0a5554955f272d"
+  },
+  "Apple CN-IP:Stash": {
+    "input": "1d68551db741c57ea2e099827ca51ebfd75798011f5d2ff534e7c95eddb16567",
+    "output_sha256": "c29fe0219303d25603a785f51c264c078a7a5e4e4f70c1fcdd0a5554955f272d"
+  },
+  "Apple Maps:Mihomo": {
+    "input": "1304f39b75befd84db77338e064b8469481ea24fd48c33dda91e4da5dcd81b81",
+    "output_sha256": "32ee13c2a22c1242bdda8ff2764287ca89cec61408e9098669a35d966f6f0aa4"
+  },
+  "Apple Maps:Stash": {
+    "input": "1304f39b75befd84db77338e064b8469481ea24fd48c33dda91e4da5dcd81b81",
+    "output_sha256": "32ee13c2a22c1242bdda8ff2764287ca89cec61408e9098669a35d966f6f0aa4"
+  },
+  "Apple Maps:sing-box": {
+    "input": "aa7cdbce3fdf7ed328f0858eaed0e95f5c62cd16e084c4b2c0884d3d404cdee6",
+    "output_sha256": "5b786f2c9588a84f985f288f223ef584265fa776fcca36d729c610501d41f7dc"
+  },
+  "Apple Pay:Mihomo": {
+    "input": "33517474f5f9e47b563a4b10968bfc2937ac0d36665b27e039c3181fee117f3b",
+    "output_sha256": "f145f478900af9229fe6c2d6ca364c79eb86e8f8582b25f70196f6a9810501d4"
+  },
+  "Apple Pay-IP:Mihomo": {
+    "input": "c69a7aad92dd782bfb3af488e64645274d20d5bc544cd408bfcd2cbc133b8e9d",
+    "output_sha256": "8776ca36819af30f6d51cfbdcdd30933d1a9ba1616f52869e1be76fd34fcdf12"
+  },
+  "Apple Pay:Stash": {
+    "input": "33517474f5f9e47b563a4b10968bfc2937ac0d36665b27e039c3181fee117f3b",
+    "output_sha256": "f145f478900af9229fe6c2d6ca364c79eb86e8f8582b25f70196f6a9810501d4"
+  },
+  "Apple Pay-IP:Stash": {
+    "input": "c69a7aad92dd782bfb3af488e64645274d20d5bc544cd408bfcd2cbc133b8e9d",
+    "output_sha256": "8776ca36819af30f6d51cfbdcdd30933d1a9ba1616f52869e1be76fd34fcdf12"
+  },
+  "Apple Pay:sing-box": {
+    "input": "129a7b2046102d5808493ca0adad638d93aada22f9473ba0748b4305d294fbf1",
+    "output_sha256": "c63e7d1d2242d24a88ff534fe333f0512adf321b6e256bf661ce79ba9aeb3ae9"
+  },
+  "Atlassian-IP:Mihomo": {
+    "input": "ce05e513abde52ab6e4b265a106c913c7cb331e1e2a7cb7456195b9012f0ebfe",
+    "output_sha256": "2f4310a82dc790e34b1daa9a63537d6b44fba2edf6c1f0df4d689ebe06e7977f"
+  },
+  "Atlassian-IP:Stash": {
+    "input": "ce05e513abde52ab6e4b265a106c913c7cb331e1e2a7cb7456195b9012f0ebfe",
+    "output_sha256": "2f4310a82dc790e34b1daa9a63537d6b44fba2edf6c1f0df4d689ebe06e7977f"
+  },
+  "China-Native-IP:Mihomo": {
+    "input": "081fa6dd09b76ff6219dc5ee74f3b99ede3f4411cad229368d51d7b98ecd080d",
+    "output_sha256": "18df42890d240ba30344c438c9dcd89543e7a74baff5837b613455dbb6738a6e"
+  },
+  "China-Native-IP:Stash": {
+    "input": "081fa6dd09b76ff6219dc5ee74f3b99ede3f4411cad229368d51d7b98ecd080d",
+    "output_sha256": "18df42890d240ba30344c438c9dcd89543e7a74baff5837b613455dbb6738a6e"
+  },
+  "Cloudflare-IP:Mihomo": {
+    "input": "5cd8af7d5d0165debc1691777f5e07837ab4deace7cd3f3969ca22dd2daf650c",
+    "output_sha256": "f7f4098345f522658d1e2514651761398608e5157c5f30e8adf1055daeef88e8"
+  },
+  "Cloudflare-IP:Stash": {
+    "input": "5cd8af7d5d0165debc1691777f5e07837ab4deace7cd3f3969ca22dd2daf650c",
+    "output_sha256": "f7f4098345f522658d1e2514651761398608e5157c5f30e8adf1055daeef88e8"
+  },
+  "Developer-IP:Mihomo": {
+    "input": "7b1db6cb4595968a26be501c4be45491cf791e978558464c35e05ee5ae200f7a",
+    "output_sha256": "7c36172f2703e7e3da196b48942593fb449cd88cca9a25154de63630eb06770a"
+  },
+  "Developer-IP:Stash": {
+    "input": "7b1db6cb4595968a26be501c4be45491cf791e978558464c35e05ee5ae200f7a",
+    "output_sha256": "7c36172f2703e7e3da196b48942593fb449cd88cca9a25154de63630eb06770a"
+  },
+  "DoH-IP:Mihomo": {
+    "input": "275430959865b95ceca7dcda84ecb375815d918addbacad88749c7e1f0ee67e9",
+    "output_sha256": "8d0f99e116ca15e0efe59f6359cddade9a8824862098dbe04116a8ac22f2c043"
+  },
+  "DoH-IP:Stash": {
+    "input": "275430959865b95ceca7dcda84ecb375815d918addbacad88749c7e1f0ee67e9",
+    "output_sha256": "8d0f99e116ca15e0efe59f6359cddade9a8824862098dbe04116a8ac22f2c043"
+  },
+  "FaceTime:Mihomo": {
+    "input": "3d037d0871c73c8b6ac8b04a7ad582813f205dc519ce7cb963acc78ab609f212",
+    "output_sha256": "3635f51e177064fd544f9e54805896765523ff9954ff11aa024c570b4ef8442f"
+  },
+  "FaceTime:Stash": {
+    "input": "3d037d0871c73c8b6ac8b04a7ad582813f205dc519ce7cb963acc78ab609f212",
+    "output_sha256": "3635f51e177064fd544f9e54805896765523ff9954ff11aa024c570b4ef8442f"
+  },
+  "FaceTime:sing-box": {
+    "input": "eb78eaa3c634dac4d487eba97b5f6c0bff4f8146236337c24b468a2d98abcf47",
+    "output_sha256": "8932cc315ce83ce9a13e34de03162be8eb8f71a7071be32266ea6133d37b66ca"
+  },
+  "Foreign Direct-IP:Mihomo": {
+    "input": "1d68551db741c57ea2e099827ca51ebfd75798011f5d2ff534e7c95eddb16567",
+    "output_sha256": "c29fe0219303d25603a785f51c264c078a7a5e4e4f70c1fcdd0a5554955f272d"
+  },
+  "Foreign Direct-IP:Stash": {
+    "input": "1d68551db741c57ea2e099827ca51ebfd75798011f5d2ff534e7c95eddb16567",
+    "output_sha256": "c29fe0219303d25603a785f51c264c078a7a5e4e4f70c1fcdd0a5554955f272d"
+  },
+  "GitHub-IP:Mihomo": {
+    "input": "7b1db6cb4595968a26be501c4be45491cf791e978558464c35e05ee5ae200f7a",
+    "output_sha256": "7c36172f2703e7e3da196b48942593fb449cd88cca9a25154de63630eb06770a"
+  },
+  "GitHub-IP:Stash": {
+    "input": "7b1db6cb4595968a26be501c4be45491cf791e978558464c35e05ee5ae200f7a",
+    "output_sha256": "7c36172f2703e7e3da196b48942593fb449cd88cca9a25154de63630eb06770a"
+  },
+  "Google-IP:Mihomo": {
+    "input": "487a178231c1da400ddaca056ee060f66ac24bd4b8a9da575c4739903f94a1e6",
+    "output_sha256": "c6416c390ba24c72f091e4c14266603444568fa8c3ee756d1a5a7b61d1f6764f"
+  },
+  "Google-IP:Stash": {
+    "input": "487a178231c1da400ddaca056ee060f66ac24bd4b8a9da575c4739903f94a1e6",
+    "output_sha256": "c6416c390ba24c72f091e4c14266603444568fa8c3ee756d1a5a7b61d1f6764f"
+  },
+  "Google Meet:Mihomo": {
+    "input": "a7bd3e2e63b988fb3030b10c452c437983c8b8edbefcfd291ccc6b7c905fddb5",
+    "output_sha256": "2101d868000b6e80d8fbc14e9f703547ffc128037c3f35cb3d8b8a1d6309a85d"
+  },
+  "Google Meet-IP:Mihomo": {
+    "input": "ee48d7dcec303fd5e0cdc79415cbea4f1fc3c782384da8011970e28d0682e347",
+    "output_sha256": "9e6a8d42b1b91771e9905d454125da4ad944a072a958e65943aa1606365cf0b1"
+  },
+  "Google Meet:Stash": {
+    "input": "a7bd3e2e63b988fb3030b10c452c437983c8b8edbefcfd291ccc6b7c905fddb5",
+    "output_sha256": "2101d868000b6e80d8fbc14e9f703547ffc128037c3f35cb3d8b8a1d6309a85d"
+  },
+  "Google Meet-IP:Stash": {
+    "input": "ee48d7dcec303fd5e0cdc79415cbea4f1fc3c782384da8011970e28d0682e347",
+    "output_sha256": "9e6a8d42b1b91771e9905d454125da4ad944a072a958e65943aa1606365cf0b1"
+  },
+  "Google Meet:sing-box": {
+    "input": "4fd3783e84d34cfcaa3b80e5d93199c30fc65925eea63382781598f15e08850f",
+    "output_sha256": "276a632234a3d37ada6616200701fa7e79dc011de259e05c8fd184f109b33cf3"
+  },
+  "HomeKit:Mihomo": {
+    "input": "765aafb7725387f48e3a598d876360279ba1613e57971ef869e802b78df14b18",
+    "output_sha256": "797aec086aebb7d9b462d3e04fad509e4aec872d9cd0c590c99b5308cc4f0e41"
+  },
+  "HomeKit:Stash": {
+    "input": "765aafb7725387f48e3a598d876360279ba1613e57971ef869e802b78df14b18",
+    "output_sha256": "797aec086aebb7d9b462d3e04fad509e4aec872d9cd0c590c99b5308cc4f0e41"
+  },
+  "HomeKit:sing-box": {
+    "input": "d307c7953d220719909be9a226dfb93862cdd19c24bbdf72e3e1732af2921f0c",
+    "output_sha256": "80baf87e44a3a88ed67459059af8ff4c5c0634a436694225f43878d699978dc6"
+  },
+  "Microsoft-IP:Mihomo": {
+    "input": "8ecda9783261732c2417a4624b0292e0cfc1bbbbf21f99db48bb9477671042f8",
+    "output_sha256": "038be47625fb4635a37b55dc301dd0499b32e5376897fb1faea23917b63a159a"
+  },
+  "Microsoft-IP:Stash": {
+    "input": "8ecda9783261732c2417a4624b0292e0cfc1bbbbf21f99db48bb9477671042f8",
+    "output_sha256": "038be47625fb4635a37b55dc301dd0499b32e5376897fb1faea23917b63a159a"
+  },
+  "Microsoft Teams:Mihomo": {
+    "input": "6eff2877281d471970ef5708b65b2d0a8b8ed6e5b3abd2aa057e4743c83c9547",
+    "output_sha256": "b7e0dae4ed3e4328b6397099a3968c940c7b091babac7745d9a669e435f07df7"
+  },
+  "Microsoft Teams-IP:Mihomo": {
+    "input": "82c3bfbda6b4ccff98a29e234a213766e28e4648bd3a583e74faa82af98cf03a",
+    "output_sha256": "bb5f7a56bf2c38adf2c67c344fe98018bf743fbceee77db5002e6a698d05fa0c"
+  },
+  "Microsoft Teams:Stash": {
+    "input": "6eff2877281d471970ef5708b65b2d0a8b8ed6e5b3abd2aa057e4743c83c9547",
+    "output_sha256": "b7e0dae4ed3e4328b6397099a3968c940c7b091babac7745d9a669e435f07df7"
+  },
+  "Microsoft Teams-IP:Stash": {
+    "input": "82c3bfbda6b4ccff98a29e234a213766e28e4648bd3a583e74faa82af98cf03a",
+    "output_sha256": "bb5f7a56bf2c38adf2c67c344fe98018bf743fbceee77db5002e6a698d05fa0c"
+  },
+  "Microsoft Teams:sing-box": {
+    "input": "672ab7e51d3b6b13b7c184d2f5192bbc7c804ae07fb2c92bc561b022b5461fc7",
+    "output_sha256": "e2ae8d3317f7ed3261711cd0c63a67acb0ce6c7c8dd5ee9086182ee76f203c59"
+  },
+  "Shazam:Mihomo": {
+    "input": "5e282a17da3f3cba526e141d11065e93be28e4627c6ea9d27a5774c3e3695bc1",
+    "output_sha256": "8060a220afedfedbe084e3676b926d95b11c0ab8ceb116d5ea56138b2f5abb63"
+  },
+  "Shazam:Stash": {
+    "input": "5e282a17da3f3cba526e141d11065e93be28e4627c6ea9d27a5774c3e3695bc1",
+    "output_sha256": "8060a220afedfedbe084e3676b926d95b11c0ab8ceb116d5ea56138b2f5abb63"
+  },
+  "Shazam:sing-box": {
+    "input": "dfc7be6fa82c89e176b66cbde5fc5c01b61a461e65e0aed262026367d6f6b7a6",
+    "output_sha256": "0f83adb095d0dd51daf684954d1321fc7623d99d741b42b70d493899fbbfc7ab"
+  },
+  "Siri:Mihomo": {
+    "input": "8879e411d51d15c26cf5e2225ea4b8166e5ecbe8af2326cc74c2d3b2fc61a374",
+    "output_sha256": "8d9a2790fff7ebb6ed5e62ec23e06ce2bb1671d5a2ab68cc19e730d967b83105"
+  },
+  "Siri:Stash": {
+    "input": "8879e411d51d15c26cf5e2225ea4b8166e5ecbe8af2326cc74c2d3b2fc61a374",
+    "output_sha256": "8d9a2790fff7ebb6ed5e62ec23e06ce2bb1671d5a2ab68cc19e730d967b83105"
+  },
+  "Siri:sing-box": {
+    "input": "503b403f92688bc422682e8fb0cc9b2851c6d0c2e58612f8f5240d17a897d480",
+    "output_sha256": "9dfa4ff822cb2c24706a0151ad114f8068cb81a3c1160f50b3a48fcb1a347d3c"
+  },
+  "TestFlight:Mihomo": {
+    "input": "8e52e694deb067d14d92834de5c314b108d3a11e35f901cba83cd296e93f36d2",
+    "output_sha256": "cd1a82edd4cebc42e5bc02665d93477daaafe2c7d68dfbfd7eeccf2e37fd37c6"
+  },
+  "TestFlight:Stash": {
+    "input": "8e52e694deb067d14d92834de5c314b108d3a11e35f901cba83cd296e93f36d2",
+    "output_sha256": "cd1a82edd4cebc42e5bc02665d93477daaafe2c7d68dfbfd7eeccf2e37fd37c6"
+  },
+  "TestFlight:sing-box": {
+    "input": "d9c05f0bb9ef1e0772ff2f7522c76226dac13027001e586afbbc65ba451034a5",
+    "output_sha256": "2d4fb2d99d66711cf73ee5d6c85588cb786e83bf08d57c7b0c6e609573158e26"
+  },
+  "Zoom-IP:Mihomo": {
+    "input": "1db0a9f3d7f6485bab6111f964540d921cfb86010dd50fe8eb6e1ae4e8715380",
+    "output_sha256": "5baff0c2dd3403258f7f88c47c64e83255d74ceb9e3c360dd745417bea3c354d"
+  },
+  "Zoom-IP:Stash": {
+    "input": "1db0a9f3d7f6485bab6111f964540d921cfb86010dd50fe8eb6e1ae4e8715380",
+    "output_sha256": "5baff0c2dd3403258f7f88c47c64e83255d74ceb9e3c360dd745417bea3c354d"
+  },
+  "iMessage:Mihomo": {
+    "input": "564805da798b8092d35ed56b6a9a96b77779c22d2fc057d26018418ef603e74b",
+    "output_sha256": "b7d18dfebd7d76338e7f8467b8b1e4ec97eb7b383562b1ae9962b92a4452c445"
+  },
+  "iMessage:Stash": {
+    "input": "564805da798b8092d35ed56b6a9a96b77779c22d2fc057d26018418ef603e74b",
+    "output_sha256": "b7d18dfebd7d76338e7f8467b8b1e4ec97eb7b383562b1ae9962b92a4452c445"
+  },
+  "iMessage:sing-box": {
+    "input": "a6bd525bad309f5d43c484e4a6f7cea46ad75526048e7eb3a651190a72a6a809",
+    "output_sha256": "78ae9e555a9716e6f3cda280e00da990918b66889e2d70f377a0ca433d1e0862"
+  },
+  "DoT-IP:Mihomo": {
+    "input": "275430959865b95ceca7dcda84ecb375815d918addbacad88749c7e1f0ee67e9",
+    "output_sha256": "8d0f99e116ca15e0efe59f6359cddade9a8824862098dbe04116a8ac22f2c043"
+  },
+  "DoT-IP:Stash": {
+    "input": "275430959865b95ceca7dcda84ecb375815d918addbacad88749c7e1f0ee67e9",
+    "output_sha256": "8d0f99e116ca15e0efe59f6359cddade9a8824862098dbe04116a8ac22f2c043"
+  },
+  "Cisco-IP:Mihomo": {
+    "input": "cfae3b9a6c60064b1869407a999d42d9ee2c2d44dba8d490b45e4b2f55ebb322",
+    "output_sha256": "a2a9a44b8d42a3e5c0b717cc39c99d36e7f44fd8fb3927c25da032e06e048fd4"
+  },
+  "Cisco-IP:Stash": {
+    "input": "cfae3b9a6c60064b1869407a999d42d9ee2c2d44dba8d490b45e4b2f55ebb322",
+    "output_sha256": "a2a9a44b8d42a3e5c0b717cc39c99d36e7f44fd8fb3927c25da032e06e048fd4"
+  },
+  "Webex-IP:Mihomo": {
+    "input": "cfae3b9a6c60064b1869407a999d42d9ee2c2d44dba8d490b45e4b2f55ebb322",
+    "output_sha256": "a2a9a44b8d42a3e5c0b717cc39c99d36e7f44fd8fb3927c25da032e06e048fd4"
+  },
+  "Webex-IP:Stash": {
+    "input": "cfae3b9a6c60064b1869407a999d42d9ee2c2d44dba8d490b45e4b2f55ebb322",
+    "output_sha256": "a2a9a44b8d42a3e5c0b717cc39c99d36e7f44fd8fb3927c25da032e06e048fd4"
   }
 }

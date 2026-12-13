@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 1126
+# Rule Count: 1127
 
 domain_set:
   - abematv.akamaized.net
@@ -788,6 +788,7 @@ domain_suffix_set:
   - screens-lab.jp
   - sendvid.com
   - shadowverse-evolve.com
+  - shazam.com
   - showtime.com
   - showtimeanytime.com
   - simg.jp

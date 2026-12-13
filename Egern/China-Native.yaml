@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 47691
+# Rule Count: 47700
 
 domain_set:
   - account-cn.alibabacloud.com
@@ -47697,3 +47697,14 @@ domain_suffix_set:
   - zzzlj.cn
   - zzzmap.com
   - zzzyzpw.com
+
+ip_cidr_set:
+  - 119.29.29.29/32
+  - 180.184.1.1/32
+  - 180.184.2.2/32
+  - 223.5.5.5/32
+  - 223.6.6.6/32
+  - 2400:3200::1/128
+  - 2400:3200:baba::1/128
+  - 2402:4e00::/128
+  - 2402:4e00:1::/128

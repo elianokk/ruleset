@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 47691
+# Rule Count: 47700
 
 host,account-cn.alibabacloud.com,direct
 host,api.alibabacloud.com,direct
@@ -47694,3 +47694,12 @@ host-suffix,zzzcaculator.top,direct
 host-suffix,zzzlj.cn,direct
 host-suffix,zzzmap.com,direct
 host-suffix,zzzyzpw.com,direct
+ip-cidr,119.29.29.29/32,direct,no-resolve
+ip-cidr,180.184.1.1/32,direct,no-resolve
+ip-cidr,180.184.2.2/32,direct,no-resolve
+ip-cidr,223.5.5.5/32,direct,no-resolve
+ip-cidr,223.6.6.6/32,direct,no-resolve
+ip6-cidr,2400:3200::1/128,direct,no-resolve
+ip6-cidr,2400:3200:baba::1/128,direct,no-resolve
+ip6-cidr,2402:4e00::/128,direct,no-resolve
+ip6-cidr,2402:4e00:1::/128,direct,no-resolve

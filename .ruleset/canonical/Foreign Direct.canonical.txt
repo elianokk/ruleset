@@ -18,6 +18,7 @@ DOMAIN,cdn-cn4.apple-mapkit.com
 DOMAIN,certs.apple.com
 DOMAIN,cl2-cn.apple.com
 DOMAIN,cl4-cn.apple.com
+DOMAIN,cn-apple-pay-gateway.apple.com
 DOMAIN,cn.bing.com
 DOMAIN,cn.bing.net
 DOMAIN,cn.download.nvidia.com
@@ -70,6 +71,7 @@ DOMAIN,is4-ssl.mzstatic.com
 DOMAIN,is4.mzstatic.com
 DOMAIN,is5-ssl.mzstatic.com
 DOMAIN,is5.mzstatic.com
+DOMAIN,maps.apple.com
 DOMAIN,mesu.apple.com
 DOMAIN,o365cn.com
 DOMAIN,ocsp.apple.com

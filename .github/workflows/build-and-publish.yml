@@ -17,6 +17,8 @@ on:
       - '.ruleset/registry/**'
       - '.ruleset/manifest.json'
       - '.ruleset/pcdn.txt'
+      - '.ruleset/apns.txt'
+      - '.ruleset/cache/platform-ips/**'
       - '.ruleset/cache/agh-rules-cn/**'
       - '.ruleset/cache/*.conf'
       - '.ruleset/cache/peter-lowe*'
@@ -120,7 +122,7 @@ jobs:
           echo "MIHOMO_BIN=$RUNNER_TEMP/ruleset-bin/mihomo/mihomo" >> "$GITHUB_ENV"
           echo "SING_BOX_BIN=$RUNNER_TEMP/ruleset-bin/sing-box/usr/bin/sing-box" >> "$GITHUB_ENV"
 
-      - name: Fetch and validate the China domain source
+      - name: Refresh and validate domain and destination IP sources
         if: steps.scope.outputs.icons_only != 'true'
         run: python tools/build.py --fetch-only
 

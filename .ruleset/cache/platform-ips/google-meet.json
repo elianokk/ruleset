@@ -1,0 +1,13 @@
+{
+  "source_url": "https://support.google.com/a/answer/1279090?hl=en",
+  "platform": "Google Meet",
+  "category": "Communication",
+  "purpose": "client-to-service destination",
+  "count": 6,
+  "sha256": "ef063dbeb2ad5579bf469a0bd96fc9844e256a871c2d8e30e7e22b4027813e00",
+  "upstream_sha256": {
+    "https://support.google.com/a/answer/1279090?hl=en": "e40977f73ad9754786d5dae04bcea45b13e3887e0f141a752b5d2f15c7d63285"
+  },
+  "fetched_at_utc": "2026-12-13T13:02:38.215454+00:00",
+  "mode": "fresh"
+}

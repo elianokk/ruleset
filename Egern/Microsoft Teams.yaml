@@ -1,0 +1,19 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 11
+
+domain_suffix_set:
+  - teams.cloud.microsoft
+  - teams.microsoft.com
+
+ip_cidr_set:
+  - 52.112.0.0/14
+  - 52.122.0.0/15
+  - 2603:1027::/48
+  - 2603:1037::/48
+  - 2603:1047::/48
+  - 2603:1057::/48
+  - 2603:1063::/38
+  - 2620:1ec:6::/48
+  - 2620:1ec:40::/42

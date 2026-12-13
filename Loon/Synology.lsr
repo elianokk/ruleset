@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 18
+# Rule Count: 20
 
 DOMAIN-SUFFIX,diskstation.me
 DOMAIN-SUFFIX,dscloud.biz
@@ -16,7 +16,9 @@ DOMAIN-SUFFIX,familyds.org
 DOMAIN-SUFFIX,gofile.me
 DOMAIN-SUFFIX,i234.me
 DOMAIN-SUFFIX,myds.me
+DOMAIN-SUFFIX,quickconnect.cn
 DOMAIN-SUFFIX,quickconnect.to
+DOMAIN-SUFFIX,synology.cn
 DOMAIN-SUFFIX,synology.com
 DOMAIN-SUFFIX,synology.me
 DOMAIN-SUFFIX,synologydownload.com

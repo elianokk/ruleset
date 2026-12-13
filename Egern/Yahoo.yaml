@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 168
+# Rule Count: 170
 
 domain_set:
   - cdn.js7k.com
@@ -33,6 +33,7 @@ domain_suffix_set:
   - yahoo.ch
   - yahoo.cl
   - yahoo.cm
+  - yahoo.cn
   - yahoo.co.ao
   - yahoo.co.bw
   - yahoo.co.ck
@@ -61,6 +62,7 @@ domain_suffix_set:
   - yahoo.com.bo
   - yahoo.com.br
   - yahoo.com.bz
+  - yahoo.com.cn
   - yahoo.com.co
   - yahoo.com.do
   - yahoo.com.ec

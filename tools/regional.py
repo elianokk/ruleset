@@ -5,7 +5,7 @@ import re
 # suffix outside .cn is narrowed to an exact host unless explicitly regional.
 HOSTS = {
     'Apple': {'captive.apple.com', 'ocsp.apple.com', 'ocsp2.apple.com', 'certs.apple.com',
-              'crl.apple.com', 'valid.apple.com', 'discussionschinese.apple.com'},
+              'crl.apple.com', 'valid.apple.com', 'discussionschinese.apple.com', 'maps.apple.com'},
     'Google': {'dl.google.com', 'dl.l.google.com', 'fonts.googleapis.com', 'fonts.gstatic.com',
                'ocsp.pki.goog', 'crl.pki.goog', 'crls.pki.goog', 'pki-goog.l.google.com',
                'gstatic-cn.com', 'googleapis-cn.com', 'googleapps-cn.com', 'gvt1-cn.com', 'gvt2-cn.com'},

@@ -40,6 +40,8 @@ DOMAIN-SUFFIX,dataframeworks.com
 DOMAIN-SUFFIX,del.com
 DOMAIN-SUFFIX,del.com.br
 DOMAIN-SUFFIX,dell
+DOMAIN-SUFFIX,dell-alw.com
+DOMAIN-SUFFIX,dell-brand.com
 DOMAIN-SUFFIX,dell.ac
 DOMAIN-SUFFIX,dell.am
 DOMAIN-SUFFIX,dell.at
@@ -76,6 +78,7 @@ DOMAIN-SUFFIX,dell.com.bo
 DOMAIN-SUFFIX,dell.com.br
 DOMAIN-SUFFIX,dell.com.bs
 DOMAIN-SUFFIX,dell.com.bz
+DOMAIN-SUFFIX,dell.com.cn
 DOMAIN-SUFFIX,dell.com.co
 DOMAIN-SUFFIX,dell.com.cy
 DOMAIN-SUFFIX,dell.com.dm
@@ -184,7 +187,9 @@ DOMAIN-SUFFIX,dellcustomerservice.com
 DOMAIN-SUFFIX,delldesignsystem.com
 DOMAIN-SUFFIX,delldrivers.com
 DOMAIN-SUFFIX,dellemc.com
+DOMAIN-SUFFIX,dellemc.com.cn
 DOMAIN-SUFFIX,dellemcevents.com
+DOMAIN-SUFFIX,dellmobile.cn
 DOMAIN-SUFFIX,delloutlet.com
 DOMAIN-SUFFIX,dellpoweredge.com
 DOMAIN-SUFFIX,dellpowersolutions.com
@@ -193,6 +198,7 @@ DOMAIN-SUFFIX,dellprinter.com
 DOMAIN-SUFFIX,dellsupportcenter.com
 DOMAIN-SUFFIX,delltechcenter.com
 DOMAIN-SUFFIX,delltechnologies.com
+DOMAIN-SUFFIX,delltechnologies.com.cn
 DOMAIN-SUFFIX,delltechnologiescapital.com
 DOMAIN-SUFFIX,delltechnologiesworld.com
 DOMAIN-SUFFIX,earthdell.com

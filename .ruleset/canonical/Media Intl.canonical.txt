@@ -787,6 +787,7 @@ DOMAIN-SUFFIX,scdn.co
 DOMAIN-SUFFIX,screens-lab.jp
 DOMAIN-SUFFIX,sendvid.com
 DOMAIN-SUFFIX,shadowverse-evolve.com
+DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,showtime.com
 DOMAIN-SUFFIX,showtimeanytime.com
 DOMAIN-SUFFIX,simg.jp

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 104
+# Rule Count: 105
 
 domain_set:
   - vmware.tt.omtrdc.net
@@ -46,6 +46,7 @@ domain_suffix_set:
   - gopivotal.com
   - gopivotal.net
   - greenplum.net
+  - heptio.cn
   - heptio.com
   - hwslabs.com
   - immidio.com

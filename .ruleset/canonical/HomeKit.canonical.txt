@@ -1,0 +1,1 @@
+DOMAIN-SUFFIX,_hap._tcp.local

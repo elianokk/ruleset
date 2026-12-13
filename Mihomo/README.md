@@ -13,9 +13,9 @@
 | AI Intl | 278 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl-IP.mrs) | 2026/12/13 |
 | Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Games%20Intl.mrs) | 2026/12/11 |
 | News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/News-Intl.mrs) | 2026/12/12 |
-| Media Intl | 1,126 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Media%20Intl.mrs) | 2026/12/13 |
+| Media Intl | 1,127 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Media%20Intl.mrs) | 2026/12/13 |
 | Social Intl | 866 | 国际社交、即时通信与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl-IP.mrs) | 2026/12/13 |
-| Payments Intl | 827 | 国际支付、收单、电子钱包与汇款服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl-IP.mrs) | 2026/12/13 |
+| Payments Intl | 875 | 国际支付、收单、电子钱包与汇款服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl-IP.mrs) | 2026/12/13 |
 | Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Crypto.mrs) | 2026/12/13 |
 | Banks | 625 | 各国和地区的知名银行服务，排除中国大陆 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Banks.mrs) | 2026/12/13 |
 
@@ -23,34 +23,34 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Google | 777 | Android、Firebase、Flutter、Gemini、Gmail、Golang、Google Account、Google Docs、Google Drive、Google FCM、Google News、Google Play、Google Scholar、Google Search、Google Trust Services、YouTube | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google.mrs) | 2026/12/13 |
-| Apple | 1,361 | Apple Developer、Apple Intelligence、Apple Music、Apple News、Apple Podcasts、Apple TV Plus、AppleUpdate、iCloud、iCloud Private Relay | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple.mrs) | 2026/12/13 |
-| Amazon | 189 | AWS、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Imdb、Kindle、Prime Video、Twitch | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Amazon.mrs) | 2026/12/13 |
-| Microsoft | 512 | Azure、Bing、GitHub、GitHub Copilot、LinkedIn、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、OneDrive、Xbox | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft.mrs) | 2026/12/13 |
+| Google | 1,212 | Android、Dart、Fastlane、Firebase、Flutter、Gemini、Gmail、Golang、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Play、Google Scholar、Google Search、Google Trust Services、Polymer、V8、YouTube | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google-IP.mrs) | 2026/12/13 |
+| Apple | 1,465 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple-IP.mrs) | 2026/12/13 |
+| Amazon | 244 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Amazon.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Amazon-IP.mrs) | 2026/12/13 |
+| Microsoft | 832 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Update CN、Xbox | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft-IP.mrs) | 2026/12/13 |
 | Meta | 554 | Facebook、Facebook Dev、Facebook Messenger、Instagram、Meta AI、Oculus、Threads、WhatsApp | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Meta.mrs) | 2026/12/13 |
 | Sony | 120 | PlayStation、Sonypictures | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sony.mrs) | 2026/12/13 |
-| Adobe | 121 | Behance、Creative Cloud、Typekit | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Adobe.mrs) | 2026/12/13 |
+| Adobe | 122 | Adobe CN、Behance、Creative Cloud、Typekit | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Adobe.mrs) | 2026/12/13 |
 | Mozilla | 67 | Firefox、MDN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Mozilla.mrs) | 2026/12/13 |
-| Atlassian | 10 | Bitbucket、Jira、Statuspage、Trello | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Atlassian.mrs) | 2026/12/13 |
-| Cisco | 117 | Webex | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cisco.mrs) | 2026/12/13 |
+| Atlassian | 36 | Bitbucket、Jira、Statuspage、Trello | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Atlassian.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Atlassian-IP.mrs) | 2026/12/13 |
+| Cisco | 158 | Cisco CN、Webex | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cisco.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cisco-IP.mrs) | 2026/12/13 |
 | Oracle | 17 | AddThis、Java | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Oracle.mrs) | 2026/12/13 |
 | IBM | 20 | Hashicorp | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/IBM.mrs) | 2026/12/13 |
-| Broadcom | 104 | VMware | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Broadcom.mrs) | 2026/12/13 |
-| Samsung | 21 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Samsung.mrs) | 2026/12/13 |
-| Intel | 283 | Intel Dev | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Intel.mrs) | 2026/12/13 |
-| NVIDIA | 59 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/NVIDIA.mrs) | 2026/12/13 |
-| AMD | 4 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AMD.mrs) | 2026/12/13 |
-| Dell | 203 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Dell.mrs) | 2026/12/13 |
-| HP | 157 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/HP.mrs) | 2026/12/13 |
-| Tesla | 7 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tesla.mrs) | 2026/12/13 |
-| Canon | 69 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Canon.mrs) | 2026/12/13 |
-| ASUS | 3 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ASUS.mrs) | 2026/12/13 |
+| Broadcom | 105 | Broadcom CN、VMware | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Broadcom.mrs) | 2026/12/13 |
+| Samsung | 25 | Samsung CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Samsung.mrs) | 2026/12/13 |
+| Intel | 287 | Intel CN、Intel Dev | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Intel.mrs) | 2026/12/13 |
+| NVIDIA | 62 | NVIDIA CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/NVIDIA.mrs) | 2026/12/13 |
+| AMD | 5 | AMD CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AMD.mrs) | 2026/12/13 |
+| Dell | 209 | Dell CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Dell.mrs) | 2026/12/13 |
+| HP | 158 | HP CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/HP.mrs) | 2026/12/13 |
+| Tesla | 11 | Tesla CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tesla.mrs) | 2026/12/13 |
+| Canon | 71 | Canon CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Canon.mrs) | 2026/12/13 |
+| ASUS | 4 | ASUS CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ASUS.mrs) | 2026/12/13 |
 | LG | 10 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LG.mrs) | 2026/12/13 |
-| Qualcomm | 41 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Qualcomm.mrs) | 2026/12/13 |
-| Synology | 18 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Synology.mrs) | 2026/12/13 |
-| QNAP | 4 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/QNAP.mrs) | 2026/12/13 |
-| Cloudflare | 52 | Cloudflare AI Gateway、Cloudflare IPFS | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cloudflare.mrs) | 2026/12/13 |
-| Zoom | 2 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zoom.mrs) | 2026/12/13 |
+| Qualcomm | 49 | Qualcomm CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Qualcomm.mrs) | 2026/12/13 |
+| Synology | 20 | Synology CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Synology.mrs) | 2026/12/13 |
+| QNAP | 8 | QNAP CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/QNAP.mrs) | 2026/12/13 |
+| Cloudflare | 74 | Cloudflare AI Gateway、Cloudflare CN、Cloudflare IPFS | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cloudflare.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cloudflare-IP.mrs) | 2026/12/13 |
+| Zoom | 56 | Zoom CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zoom.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zoom-IP.mrs) | 2026/12/13 |
 | Notion | 7 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Notion.mrs) | 2026/12/13 |
 | Zoho | 13 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zoho.mrs) | 2026/12/13 |
 | Salesforce | 41 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Salesforce.mrs) | 2026/12/13 |
@@ -58,22 +58,22 @@
 | DigitalOcean | 6 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DigitalOcean.mrs) | 2026/12/13 |
 | Vultr | 1 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Vultr.mrs) | 2026/12/13 |
 | Hetzner | 14 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Hetzner.mrs) | 2026/12/13 |
-| Akamai | 69 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Akamai.mrs) | 2026/12/13 |
+| Akamai | 80 | Akamai CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Akamai.mrs) | 2026/12/13 |
 | Fastly | 9 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Fastly.mrs) | 2026/12/13 |
-| Yahoo | 168 | 品牌服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Yahoo.mrs) | 2026/12/13 |
+| Yahoo | 170 | Yahoo CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Yahoo.mrs) | 2026/12/13 |
 | SpaceX | 2 | Starlink | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SpaceX.mrs) | 2026/12/13 |
 
-先放 Business Allow，保留原业务线路。再放拦截、DNS CN、APNs、外国品牌中国区细则或 Foreign Direct，然后匹配产品、品牌和用途分类，最后放 China。例如 Windows Update CN → Microsoft，Twitch → Amazon。Gitlab 放在 China 前，可单独分流阿里云上的 GitLab 静态资源。同一主机下不同网页路径无法按域名分开。
+先放 Business Allow，保留原业务线路。再放拦截、DNS 端点、APNs、HomeKit、中国区细则或 Foreign Direct，然后匹配产品、品牌和用途分类，最后放 China。例如 Windows Update CN → Microsoft，Twitch → Amazon。Gitlab 放在 China 前，可单独分流阿里云上的 GitLab 静态资源。同一主机下不同网页路径无法按域名分开。
 
 ## 🧭 按业务用途
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Developer | 659 | 开发者平台、代码托管、构建和软件开发服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Developer.mrs) | 2026/12/13 |
+| Developer | 764 | 开发者平台、代码托管、构建和软件开发服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Developer.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Developer-IP.mrs) | 2026/12/13 |
 | E-commerce | 1,200 | 国际电商、零售与购物平台 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/E-commerce.mrs) | 2026/12/13 |
 | Academic | 464 | 学术出版、论文检索与研究服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Academic.mrs) | 2026/12/13 |
 | Cloud Storage | 58 | 网盘、文件同步与云端存储服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cloud%20Storage.mrs) | 2026/12/13 |
-| Communication | 171 | 即时通信、协作与社区消息服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Communication.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Communication-IP.mrs) | 2026/12/13 |
+| Communication | 303 | 即时通信、协作与社区消息服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Communication.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Communication-IP.mrs) | 2026/12/13 |
 | Password Managers | 32 | 密码管理服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Password%20Managers.mrs) | 2026/12/13 |
 | Speedtest | 308 | 网络测速与测速节点 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Speedtest.mrs) | 2026/12/13 |
 | IP Check | 1,648 | 公网 IP、地理位置与 IPv6 检测 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/IP%20Check.mrs) | 2026/12/13 |
@@ -92,7 +92,7 @@
 | Emby | 83 | 上游收录的 Emby 媒体服务站点 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Emby.mrs) | 2026/12/13 |
 | Certificates | 227 | 证书颁发与证书状态服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Certificates.mrs) | 2026/12/13 |
 | CDN | 160 | 内容分发网络，可能影响使用共享节点的第三方站点 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CDN.mrs) | 2026/12/13 |
-| DoH | 118 | 加密 DNS 查询主机，保留已审核的国内直连入口 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DoH.mrs) | 2026/12/13 |
+| DoH | 130 | 加密 DNS 查询主机，保留已审核的国内直连入口 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DoH.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DoH-IP.mrs) | 2026/12/13 |
 | NTP | 90 | 网络时间同步服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/NTP.mrs) | 2026/12/13 |
 | Organizations | 122 | 非营利组织、基金会与开放项目 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Organizations.mrs) | 2026/12/13 |
 
@@ -100,9 +100,9 @@
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 53,573 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-IP.mrs) | 2026/12/13 |
-| China-Native | 47,691 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-Native.mrs) | 2026/12/13 |
-| Foreign Direct | 453 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Foreign%20Direct.mrs) | 2026/12/13 |
+| China | 53,590 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-IP.mrs) | 2026/12/13 |
+| China-Native | 47,700 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-Native.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-Native-IP.mrs) | 2026/12/13 |
+| Foreign Direct | 461 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Foreign%20Direct.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Foreign%20Direct-IP.mrs) | 2026/12/13 |
 
 ## 可选网络分流
 
@@ -221,13 +221,17 @@
 | APKCombo | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/APKCombo.mrs) | 2026/12/13 |
 | APKMirror | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/APKMirror.mrs) | 2026/12/13 |
 | APKPure | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/APKPure.mrs) | 2026/12/13 |
-| APNs | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/APNs.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/APNs-IP.mrs) | 2026/12/12 |
+| APNs | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/APNs.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/APNs-IP.mrs) | 2026/12/13 |
+| App Store | 18 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/App%20Store.mrs) | 2026/12/13 |
+| Apple Account | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Account.mrs) | 2026/12/13 |
 | Apple CDN CN | 37 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20CDN%20CN.mrs) | 2026/12/13 |
-| Apple CN | 121 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20CN.mrs) | 2026/12/13 |
+| Apple CN | 129 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20CN.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20CN-IP.mrs) | 2026/12/13 |
 | Apple Developer | 33 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Developer.mrs) | 2026/12/13 |
 | Apple Intelligence | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Intelligence.mrs) | 2026/12/11 |
+| Apple Maps | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Maps.mrs) | 2026/12/13 |
 | Apple Music | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Music.mrs) | 2026/12/11 |
 | Apple News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20News.mrs) | 2026/12/11 |
+| Apple Pay | 48 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Pay.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Pay-IP.mrs) | 2026/12/13 |
 | Apple Podcasts | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Podcasts.mrs) | 2026/12/11 |
 | Apple TV Plus | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20TV%20Plus.mrs) | 2026/12/11 |
 | Appledaily | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Appledaily.mrs) | 2026/12/11 |
@@ -249,7 +253,7 @@
 | Autoru | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Autoru.mrs) | 2026/12/13 |
 | auxgroup | 24 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/auxgroup.mrs) | 2026/12/11 |
 | Avito | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Avito.mrs) | 2026/12/13 |
-| AWS | 51 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AWS.mrs) | 2026/12/13 |
+| AWS | 53 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AWS.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AWS-IP.mrs) | 2026/12/13 |
 | AWS CN | 26 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AWS%20CN.mrs) | 2026/12/11 |
 | Axios | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Axios.mrs) | 2026/12/11 |
 | Azure | 62 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Azure.mrs) | 2026/12/13 |
@@ -494,14 +498,14 @@
 | DMM | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DMM.mrs) | 2026/12/13 |
 | Dmm Porn | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Dmm%20Porn.mrs) | 2026/12/13 |
 | DNS CN | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DNS%20CN.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DNS%20CN-IP.mrs) | 2026/12/13 |
-| DNS Intl | 123 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DNS%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DNS%20Intl-IP.mrs) | 2026/12/13 |
+| DNS Intl | 130 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DNS%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DNS%20Intl-IP.mrs) | 2026/12/13 |
 | dnspod | 14 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/dnspod.mrs) | 2026/12/11 |
 | Docker | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Docker.mrs) | 2026/12/13 |
 | Doi | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Doi.mrs) | 2026/12/13 |
 | Dola | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Dola.mrs) | 2026/12/11 |
 | dongchedi | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/dongchedi.mrs) | 2026/12/11 |
 | dongjiao | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/dongjiao.mrs) | 2026/12/11 |
-| DoT | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DoT.mrs) | 2026/12/13 |
+| DoT | 15 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DoT.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DoT-IP.mrs) | 2026/12/13 |
 | Douban | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Douban.mrs) | 2026/12/11 |
 | Doubao | 33 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Doubao.mrs) | 2026/12/11 |
 | Douyin | 71 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Douyin.mrs) | 2026/12/11 |
@@ -554,6 +558,7 @@
 | Facebook Dev | 44 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Facebook%20Dev.mrs) | 2026/12/13 |
 | Facebook Messenger | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Facebook%20Messenger.mrs) | 2026/12/13 |
 | FACEIT | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/FACEIT.mrs) | 2026/12/11 |
+| FaceTime | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/FaceTime.mrs) | 2026/12/13 |
 | Falungong | 131 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Falungong.mrs) | 2026/12/11 |
 | Fanfiction | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Fanfiction.mrs) | 2026/12/11 |
 | Farfetch | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Farfetch.mrs) | 2026/12/13 |
@@ -614,7 +619,7 @@
 | Gimy | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gimy.mrs) | 2026/12/11 |
 | Gitbook | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gitbook.mrs) | 2026/12/13 |
 | gitee | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/gitee.mrs) | 2026/12/11 |
-| GitHub | 60 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/GitHub.mrs) | 2026/12/13 |
+| GitHub | 165 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/GitHub.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/GitHub-IP.mrs) | 2026/12/13 |
 | GitHub Copilot | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/GitHub%20Copilot.mrs) | 2026/12/11 |
 | Github1S | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Github1S.mrs) | 2026/12/13 |
 | Gitlab | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gitlab.mrs) | 2026/12/13 |
@@ -633,6 +638,7 @@
 | Google Docs | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Docs.mrs) | 2026/12/13 |
 | Google Drive | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Drive.mrs) | 2026/12/13 |
 | Google FCM | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20FCM.mrs) | 2026/12/13 |
+| Google Meet | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Meet.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Meet-IP.mrs) | 2026/12/13 |
 | Google News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20News.mrs) | 2026/12/11 |
 | Google Play | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Play.mrs) | 2026/12/13 |
 | Google Scholar | 75 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Scholar.mrs) | 2026/12/13 |
@@ -677,6 +683,7 @@
 | Hm | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Hm.mrs) | 2026/12/13 |
 | Homebrew | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Homebrew.mrs) | 2026/12/13 |
 | Homedepot | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Homedepot.mrs) | 2026/12/13 |
+| HomeKit | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/HomeKit.mrs) | 2026/12/13 |
 | Hong Kong Free Press | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Hong%20Kong%20Free%20Press.mrs) | 2026/12/11 |
 | Hongkongpost | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Hongkongpost.mrs) | 2026/12/13 |
 | honor | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/honor.mrs) | 2026/12/11 |
@@ -721,6 +728,7 @@
 | Ikea | 91 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ikea.mrs) | 2026/12/13 |
 | IKEA CN | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/IKEA%20CN.mrs) | 2026/12/11 |
 | Imdb | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Imdb.mrs) | 2026/12/11 |
+| iMessage | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/iMessage.mrs) | 2026/12/13 |
 | Imgix | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Imgix.mrs) | 2026/12/13 |
 | Imperialcollege | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Imperialcollege.mrs) | 2026/12/13 |
 | Inflection Pi | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Inflection%20Pi.mrs) | 2026/12/11 |
@@ -898,6 +906,7 @@
 | Microsoft Copilot | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft%20Copilot.mrs) | 2026/12/13 |
 | Microsoft Developer Services | 73 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft%20Developer%20Services.mrs) | 2026/12/13 |
 | Microsoft PKI | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft%20PKI.mrs) | 2026/12/13 |
+| Microsoft Teams | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft%20Teams.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft%20Teams-IP.mrs) | 2026/12/13 |
 | midea | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/midea.mrs) | 2026/12/11 |
 | Midjourney | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Midjourney.mrs) | 2026/12/11 |
 | miHoYo | 15 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/miHoYo.mrs) | 2026/12/11 |
@@ -1168,6 +1177,7 @@
 | Sezzle | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sezzle.mrs) | 2026/12/13 |
 | SF Express | 15 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SF%20Express.mrs) | 2026/12/11 |
 | shanbay | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/shanbay.mrs) | 2026/12/11 |
+| Shazam | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Shazam.mrs) | 2026/12/13 |
 | Shinhan Bank KR | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Shinhan%20Bank%20KR.mrs) | 2026/12/11 |
 | ShiZai AI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ShiZai%20AI.mrs) | 2026/12/11 |
 | Shopee | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Shopee.mrs) | 2026/12/13 |
@@ -1179,6 +1189,7 @@
 | Sina | 26 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sina.mrs) | 2026/12/11 |
 | Singtaonewscorp | 18 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Singtaonewscorp.mrs) | 2026/12/11 |
 | sinopec | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/sinopec.mrs) | 2026/12/11 |
+| Siri | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Siri.mrs) | 2026/12/13 |
 | Skrill | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Skrill.mrs) | 2026/12/11 |
 | Sky | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sky.mrs) | 2026/12/11 |
 | Sky MakerDAO | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sky%20MakerDAO.mrs) | 2026/12/11 |
@@ -1288,6 +1299,7 @@
 | Termux | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Termux.mrs) | 2026/12/13 |
 | Tesla CN | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tesla%20CN.mrs) | 2026/12/11 |
 | Test IPv6 | 35 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Test%20IPv6.mrs) | 2026/12/13 |
+| TestFlight | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TestFlight.mrs) | 2026/12/13 |
 | tgbus | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/tgbus.mrs) | 2026/12/11 |
 | The Atlantic | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/The%20Atlantic.mrs) | 2026/12/11 |
 | The Economist | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/The%20Economist.mrs) | 2026/12/11 |
@@ -1409,7 +1421,7 @@
 | WB Games | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WB%20Games.mrs) | 2026/12/11 |
 | Wealthify | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Wealthify.mrs) | 2026/12/13 |
 | weathercn | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/weathercn.mrs) | 2026/12/11 |
-| Webex | 15 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Webex.mrs) | 2026/12/13 |
+| Webex | 52 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Webex.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Webex-IP.mrs) | 2026/12/13 |
 | Webflow | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Webflow.mrs) | 2026/12/13 |
 | Webnovel | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Webnovel.mrs) | 2026/12/11 |
 | Webull | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Webull.mrs) | 2026/12/13 |

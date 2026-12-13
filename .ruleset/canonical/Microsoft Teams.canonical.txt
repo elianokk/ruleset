@@ -1,0 +1,2 @@
+DOMAIN-SUFFIX,teams.cloud.microsoft
+DOMAIN-SUFFIX,teams.microsoft.com

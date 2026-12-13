@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 1126
+# Rule Count: 1127
 
 host,abematv.akamaized.net,proxy
 host,agb9r0ad.qllfkl.com,proxy
@@ -785,6 +785,7 @@ host-suffix,scdn.co,proxy
 host-suffix,screens-lab.jp,proxy
 host-suffix,sendvid.com,proxy
 host-suffix,shadowverse-evolve.com,proxy
+host-suffix,shazam.com,proxy
 host-suffix,showtime.com,proxy
 host-suffix,showtimeanytime.com,proxy
 host-suffix,simg.jp,proxy

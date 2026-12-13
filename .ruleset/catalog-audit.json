@@ -3,8 +3,12 @@
   "moved_to_blocking": [],
   "missing_products": [],
   "brands_checked": 39,
-  "products_checked": 72,
+  "products_checked": 124,
   "identical_subscriptions": [
+    [
+      "DNS Intl",
+      "DoH"
+    ],
     [
       "Talkatone",
       "VoIP"

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 157
+# Rule Count: 158
 
 domain_set:
   - hpstore.corpmerchandise.com
@@ -127,6 +127,7 @@ domain_suffix_set:
   - hpsso.com
   - hpstore-china.com
   - hpstore-emea.com
+  - hpstore.cn
   - hpstore.com
   - hpstorethailand.com
   - hpsupport.com

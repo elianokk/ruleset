@@ -1,0 +1,14 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 6
+
+domain_set:
+  - guzzoni-apple-com.v.aaplimg.com
+  - guzzoni.apple.com
+  - guzzoni.smoot.apple.com
+
+domain_suffix_set:
+  - applesiri.cn
+  - siri.apple.com
+  - siri.com

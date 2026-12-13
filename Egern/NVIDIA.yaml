@@ -1,17 +1,19 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 59
+# Rule Count: 62
 
 domain_set:
   - nvidia.custhelp.com
   - nvidia.tt.omtrdc.net
 
 domain_suffix_set:
+  - geforce.cn
   - geforce.co.kr
   - geforce.co.uk
   - geforce.com
   - geforce.com.tw
+  - gputechconf.cn
   - gputechconf.co.kr
   - gputechconf.com
   - gputechconf.com.au
@@ -23,6 +25,7 @@ domain_suffix_set:
   - nvidia.at
   - nvidia.be
   - nvidia.ch
+  - nvidia.cn
   - nvidia.co.at
   - nvidia.co.in
   - nvidia.co.jp

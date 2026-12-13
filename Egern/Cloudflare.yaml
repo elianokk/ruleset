@@ -1,15 +1,25 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 52
+# Rule Count: 74
 
 domain_suffix_set:
   - argotunnel.com
   - browser.run
+  - cf-china.info
   - cf-ipfs.com
+  - cf-ns.com
+  - cf-ns.net
+  - cf-ns.site
+  - cf-ns.tech
   - cfargotunnel.com
   - cfdata.org
   - cfl.re
+  - cftest5.cn
+  - cftest6.cn
+  - cftest7.com
+  - cftest8.com
+  - cloudflare-cn.com
   - cloudflare-dns.com
   - cloudflare-ech.com
   - cloudflare-esni.com
@@ -24,22 +34,30 @@ domain_suffix_set:
   - cloudflare.pay
   - cloudflare.tv
   - cloudflareaccess.com
+  - cloudflareanycast.net
   - cloudflareapps.com
   - cloudflarebolt.com
   - cloudflarebrowser.com
   - cloudflarechallenge.com
+  - cloudflarechina.cn
   - cloudflareclient.com
+  - cloudflarecn.net
   - cloudflarecp.com
+  - cloudflareglobal.net
   - cloudflareok.com
   - cloudflarepartners.com
+  - cloudflareperf.com
   - cloudflareportal.com
   - cloudflarepreview.com
+  - cloudflareprod.com
   - cloudflareregistrar.com
   - cloudflareresearch.com
   - cloudflareresolve.com
   - cloudflaressl.com
+  - cloudflarestaging.com
   - cloudflarestatus.com
   - cloudflarestorage.com
+  - cloudflarestoragegw.com
   - cloudflarestream.com
   - cloudflaresupport.com
   - cloudflaretest.com
@@ -56,3 +74,9 @@ domain_suffix_set:
   - pacloudflare.com
   - videodelivery.net
   - warp.plus
+
+ip_cidr_set:
+  - 1.0.0.1/32
+  - 1.1.1.1/32
+  - 2606:4700:4700::1001/128
+  - 2606:4700:4700::1111/128

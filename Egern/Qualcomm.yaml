@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 41
+# Rule Count: 49
 
 domain_set:
   - qualcomm.sc.omtrdc.net
@@ -13,18 +13,23 @@ domain_suffix_set:
   - cdmatech.com
   - dragoniscoming.com
   - gobianywhere.com
+  - gpsonextra.net
   - hellosmartbook.com
   - imod.com
   - ipleadership.org
   - iskoot.com
+  - izatcloud.net
   - meetsmartbook.com
   - patenttruth.org
   - pixtronix.com
+  - qceventscenter.com.cn
   - qcomgeo2.com
   - qctconnect.com
   - qprize.com
   - qualcomm-email.com
   - qualcomm-inc.com
+  - qualcomm.cn
+  - qualcomm.cn.cdn.cloudflare.net
   - qualcomm.co.id
   - qualcomm.co.in
   - qualcomm.co.jp
@@ -39,11 +44,14 @@ domain_suffix_set:
   - qualcommlabs.com
   - qualcommmea.com
   - qualcommretail.com
+  - qualcommventures.cn
   - qualcommventures.com
   - qualphone.com
   - quicinc.com
+  - snapdragon.cn
   - snapdragonbooth.com
   - uplinq.com
   - wipower.com
   - wirelessreach.com
+  - xtracloud.cn
   - xtracloud.net

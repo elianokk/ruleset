@@ -7,8 +7,8 @@
     "DOMAIN-WILDCARD": 4,
     "DOMAIN-REGEX": 1
   },
-  "removed_from_other_rulesets": 454,
-  "affected_rulesets": 38,
+  "removed_from_other_rulesets": 459,
+  "affected_rulesets": 39,
   "removed_by_ruleset": {
     "AI Intl": {
       "exact": 6,
@@ -59,6 +59,11 @@
       "exact": 0,
       "suffix": 1,
       "total": 1
+    },
+    "Google": {
+      "exact": 5,
+      "suffix": 0,
+      "total": 5
     },
     "Kuaishou": {
       "exact": 0,

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 168
+# Rule Count: 170
 
 host,cdn.js7k.com,proxy
 host-suffix,aolcdn.com,proxy
@@ -30,6 +30,7 @@ host-suffix,yahoo.cg,proxy
 host-suffix,yahoo.ch,proxy
 host-suffix,yahoo.cl,proxy
 host-suffix,yahoo.cm,proxy
+host-suffix,yahoo.cn,proxy
 host-suffix,yahoo.co.ao,proxy
 host-suffix,yahoo.co.bw,proxy
 host-suffix,yahoo.co.ck,proxy
@@ -58,6 +59,7 @@ host-suffix,yahoo.com.bd,proxy
 host-suffix,yahoo.com.bo,proxy
 host-suffix,yahoo.com.br,proxy
 host-suffix,yahoo.com.bz,proxy
+host-suffix,yahoo.com.cn,proxy
 host-suffix,yahoo.com.co,proxy
 host-suffix,yahoo.com.do,proxy
 host-suffix,yahoo.com.ec,proxy

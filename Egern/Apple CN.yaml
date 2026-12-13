@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 121
+# Rule Count: 129
 
 domain_set:
   - a1.mzstatic.com
@@ -20,6 +20,7 @@ domain_set:
   - certs.apple.com
   - cl2-cn.apple.com
   - cl4-cn.apple.com
+  - cn-apple-pay-gateway.apple.com
   - crl.apple.com
   - discussionschinese.apple.com
   - download.developer.apple.com
@@ -50,6 +51,7 @@ domain_set:
   - is4.mzstatic.com
   - is5-ssl.mzstatic.com
   - is5.mzstatic.com
+  - maps.apple.com
   - mesu.apple.com
   - ocsp.apple.com
   - ocsp2.apple.com
@@ -127,3 +129,11 @@ domain_suffix_set:
   - xn--czrs0t4phtr3a.cn
   - xn--fiqs8sxootzz.cn
   - xn--ohq11k7pl25iyo8a.cn
+
+ip_cidr_set:
+  - 60.29.205.104/32
+  - 60.29.205.106/32
+  - 60.29.205.108/32
+  - 101.230.204.232/32
+  - 101.230.204.240/32
+  - 101.230.204.242/32

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 21
+# Rule Count: 25
 
 domain_suffix_set:
   - galaxyappstore.com
@@ -11,12 +11,16 @@ domain_suffix_set:
   - ospserver.net
   - samsung
   - samsung.com
+  - samsung.com.cn
   - samsungapps.com
   - samsungcloud.com
+  - samsungcloudcn.com
   - samsungconsent.com
   - samsungdm.com
+  - samsungeshop.com.cn
   - samsunggalaxyfriends.com
   - samsunghealth.com
+  - samsunghealthcn.com
   - samsungiotcloud.com
   - samsungiots.com
   - samsungknox.com

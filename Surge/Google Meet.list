@@ -1,0 +1,14 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 9
+
+DOMAIN,meet.google.com
+DOMAIN,meet.turns.goog
+DOMAIN,workspace.turns.goog
+IP-CIDR,74.125.247.128/32,no-resolve
+IP-CIDR,74.125.250.0/24,no-resolve
+IP-CIDR,142.250.82.0/24,no-resolve
+IP-CIDR6,2001:4860:4864:4:8000::/128,no-resolve
+IP-CIDR6,2001:4860:4864:5::/64,no-resolve
+IP-CIDR6,2001:4860:4864:6::/64,no-resolve

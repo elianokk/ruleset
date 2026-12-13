@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 157
+# Rule Count: 158
 
 host,hpstore.corpmerchandise.com,proxy
 host-suffix,123-hp.com,proxy
@@ -124,6 +124,7 @@ host-suffix,hpsprocket.com,proxy
 host-suffix,hpsso.com,proxy
 host-suffix,hpstore-china.com,proxy
 host-suffix,hpstore-emea.com,proxy
+host-suffix,hpstore.cn,proxy
 host-suffix,hpstore.com,proxy
 host-suffix,hpstorethailand.com,proxy
 host-suffix,hpsupport.com,proxy

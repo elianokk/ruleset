@@ -1,0 +1,7 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 2
+
+host-suffix,apple-mapkit.com,proxy
+host-suffix,maps.apple.com,proxy

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 203
+# Rule Count: 209
 
 domain_set:
   - dell.my.site.com
@@ -48,6 +48,8 @@ domain_suffix_set:
   - del.com
   - del.com.br
   - dell
+  - dell-alw.com
+  - dell-brand.com
   - dell.ac
   - dell.am
   - dell.at
@@ -84,6 +86,7 @@ domain_suffix_set:
   - dell.com.br
   - dell.com.bs
   - dell.com.bz
+  - dell.com.cn
   - dell.com.co
   - dell.com.cy
   - dell.com.dm
@@ -192,7 +195,9 @@ domain_suffix_set:
   - delldesignsystem.com
   - delldrivers.com
   - dellemc.com
+  - dellemc.com.cn
   - dellemcevents.com
+  - dellmobile.cn
   - delloutlet.com
   - dellpoweredge.com
   - dellpowersolutions.com
@@ -201,6 +206,7 @@ domain_suffix_set:
   - dellsupportcenter.com
   - delltechcenter.com
   - delltechnologies.com
+  - delltechnologies.com.cn
   - delltechnologiescapital.com
   - delltechnologiesworld.com
   - earthdell.com

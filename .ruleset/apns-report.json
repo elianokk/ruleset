@@ -1,11 +1,11 @@
 {
   "source_rules": 13,
   "counts": {
-    "DOMAIN-SUFFIX": 2,
     "IP-CIDR": 5,
+    "DOMAIN-KEYWORD": 0,
+    "DOMAIN": 1,
     "IP-CIDR6": 4,
-    "DOMAIN-KEYWORD": 1,
-    "DOMAIN": 1
+    "DOMAIN-SUFFIX": 3
   },
   "policy": "direct",
   "logical_rule_sets": 1,
@@ -14,16 +14,12 @@
     "Mihomo": {
       "domain_file": "APNs.mrs",
       "ip_file": "APNs-IP.mrs",
-      "unrepresented": [
-        "DOMAIN-KEYWORD,apple.com.edgekey.net"
-      ]
+      "unrepresented": []
     },
     "Stash": {
       "domain_file": "APNs.mrs",
       "ip_file": "APNs-IP.mrs",
-      "unrepresented": [
-        "DOMAIN-KEYWORD,apple.com.edgekey.net"
-      ]
+      "unrepresented": []
     },
     "Surge": {
       "combined_file": "APNs.list",

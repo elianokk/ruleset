@@ -82,6 +82,9 @@ if classification_path.exists() and manifest_path.exists() and dispositions_path
     assert 'DOMAIN,www.google.com' in google_search
     brand_coverage=json.loads((repo/'.ruleset'/'brand-coverage.json').read_text(encoding='utf-8'))
     assert {item['name'] for item in brand_coverage['brands']}==set(brand_rows)
+    apple_detail = {'App Store', 'Siri', 'TestFlight', 'Apple Pay', 'Apple Maps', 'Apple Account',
+                    'FaceTime', 'iMessage', 'HomeKit', 'Shazam', 'Apple Podcasts', 'APNs'}
+    assert apple_detail <= set(next(b['products'] for b in brand_coverage['brands'] if b['name'] == 'Apple'))
     assert not {'Google Gemini', 'Messenger'} & by_name.keys()
     for service in ('Telegram', 'WhatsApp', 'Slack', 'Discord', 'LINE', 'Facebook Messenger'):
         assert {'Communication', 'Social Intl'} <= set(by_name[service]['categories']), service

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 51
+# Rule Count: 53
 
 host-suffix,acmvalidations.com,proxy
 host-suffix,acmvalidationsaws.com,proxy
@@ -54,3 +54,5 @@ host-suffix,cloudfront.net,proxy
 host-suffix,containersonaws.com,proxy
 host-suffix,elasticbeanstalk.com,proxy
 host-suffix,thinkboxsoftware.com,proxy
+ip-cidr,99.77.128.0/18,proxy,no-resolve
+ip6-cidr,2600:f0f0:4100::/40,proxy,no-resolve

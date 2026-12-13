@@ -1,0 +1,13 @@
+{
+  "source_url": "https://api.github.com/meta",
+  "platform": "GitHub",
+  "category": "Developer",
+  "purpose": "client-to-service destination",
+  "count": 105,
+  "sha256": "1f728bd299aa63a2604d641d807e113f522956a9b80adfd52235829d077abc48",
+  "upstream_sha256": {
+    "https://api.github.com/meta": "f24e2e0bacac9ea39884d6afc3973cfbe4f403d4b6553248b6a8ff60f60b4c54"
+  },
+  "fetched_at_utc": "2026-12-13T13:19:44.273304+00:00",
+  "mode": "fresh"
+}

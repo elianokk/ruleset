@@ -24,12 +24,23 @@ BUSINESS_CATALOG = json.loads((STATE / 'registry' / 'business-catalog.json').rea
 FUNCTIONAL_MAIN = [(item['name'], item['name'], item['description'])
                    for item in BUSINESS_CATALOG['functional_categories']]
 BRAND_NAMES = [item['name'] for item in BUSINESS_CATALOG['brands']]
-BRAND_DESCRIPTIONS = {}
+NETWORK = {'APNs': 'Apple 推送通知，建议排在 Apple 前面', **ROUTE_DESCRIPTIONS,
+           'DNS CN': '国内公共解析器', 'DNS Intl': '国际公共解析器',
+           'DoH': '已知 DNS over HTTPS 端点', 'DoT': '已知 DNS over TLS 端点'}
+BRAND_MEMBERS = {}
 for brand in BUSINESS_CATALOG['brands']:
-    products = sorted(set(brand['members']) | {p['name'] for p in BUSINESS_CATALOG['products']
-                                               if p['brand'] == brand['name']})
-    BRAND_DESCRIPTIONS[brand['name']] = '、'.join(products) if products else '品牌服务'
-ROUTING_ORDER = ('先放 Business Allow，保留原业务线路。再放拦截、DNS CN、APNs、外国品牌中国区细则或 Foreign Direct，'
+    products = set(brand['members']) | {p['name'] for p in BUSINESS_CATALOG['products'] if p['brand'] == brand['name']}
+    BRAND_MEMBERS[brand['name']] = products | set(brand.get('regional_members', []))
+BRAND_MEMBERS['Apple'].add('APNs')
+
+
+def brand_descriptions(build):
+    rows = rows_by_name(build)
+    return {name: '、'.join(sorted(products | ({name + ' CN'} & rows.keys()))) or '品牌服务'
+            for name, products in BRAND_MEMBERS.items()}
+
+
+ROUTING_ORDER = ('先放 Business Allow，保留原业务线路。再放拦截、DNS 端点、APNs、HomeKit、中国区细则或 Foreign Direct，'
                  '然后匹配产品、品牌和用途分类，最后放 China。例如 Windows Update CN → Microsoft，Twitch → Amazon。'
                  'Gitlab 放在 China 前，可单独分流阿里云上的 GitLab 静态资源。')
 AGGREGATES = ({n for n, _, _ in MAIN} | {n for n, _, _ in FUNCTIONAL_MAIN}
@@ -315,7 +326,9 @@ def homepage(build):
     quick_links = (
         '<p align="center"><a href="#-全部规则">📚 订阅入口</a> · '
         '<a href="CATALOG.md">🗂️ 完整索引</a> · <a href="#-八类汇总">🌐 八类汇总</a> · '
-        '<a href="#brands">🏷️ 品牌订阅</a> · <a href="#-按业务用途">🧭 按业务用途</a> · '
+        '<a href="#brands">🏷️ 品牌订阅</a> · <a href="#business">🧭 业务用途汇总</a><br>'
+        '<a href="#blocking">🛡️ 放行与拦截汇总</a> · <a href="#direct">🏠 直连汇总</a> · '
+        '<a href="#network">🌐 网络服务与 DNS</a> · <a href="docs/IP-COVERAGE.md">IP 覆盖</a> · '
         '<a href="#-geo-数据">Geo 数据</a> · <a href="#-图标">🎨 图标</a></p>'
     )
     principles = '''<table width="100%">
@@ -328,7 +341,7 @@ def homepage(build):
 <td align="center"><strong>🧹 规则分层与去重</strong><br><sub>所有拦截集合优先保护业务放行域名和子域，细则与合集均可独立订阅。</sub></td>
 </tr>
 <tr>
-<td align="center"><strong>🧱 IP 归属</strong><br><sub>仅纳入有明确来源、可追溯的平台 IPv4/IPv6 地址，并汇入对应细则与八类汇总。</sub></td>
+<td align="center"><strong>🧱 IP 归属</strong><br><sub>按来源核对 IPv4 和 IPv6 地址，分别汇入细则、品牌、用途与地区。</sub></td>
 <td align="center"><strong>⚡ 增量构建</strong><br><sub>保存来源快照、输入摘要和生命周期状态；规则未变时复用已有文件。</sub></td>
 </tr>
 </table>'''
@@ -353,7 +366,7 @@ def homepage(build):
         quick_links,
         '---',
         '## 📚 全部规则',
-        '国际汇总只收录对应的国际业务；中国大陆运营业务单独整理。点击链接打开原始规则，右键复制地址。完整规则见[索引](CATALOG.md)。',
+        '国际汇总按业务用途分类。中国区细则可放在产品和品牌之前。点击链接打开原始规则，右键复制地址。完整规则见[索引](CATALOG.md)。',
         homepage_subscriptions(build),
         '---',
         '## 🌐 八类汇总',
@@ -362,18 +375,29 @@ def homepage(build):
     lines += [
         '<a name="brands"></a>',
         '## 🏷️ 品牌订阅',
-        '品牌规则合并品牌域名和表中列出的产品。' + ROUTING_ORDER,
-        table(build, BRAND_NAMES, descriptions=BRAND_DESCRIPTIONS),
-        '## 🧭 按业务用途',
+        '品牌合集覆盖已登记的产品、中国区细则和可确认的目标网段。' + ROUTING_ORDER,
+        '例如将 App Store、Siri 放在 Apple 前面，其他 Apple 服务继续使用 Apple 的线路。FaceTime 和 iMessage 共享部分通信服务，HomeKit 仅匹配客户端可见的局域网配件发现名称。',
+        table(build, BRAND_NAMES, descriptions=brand_descriptions(build)),
+        '<a name="business"></a>',
+        f'## 🧭 业务用途汇总（{len(FUNCTIONAL_MAIN)}）',
+        '同一项服务可能属于多个用途。需要单独指定线路时，先匹配产品细则。各项 IPv4、IPv6 条数见 [IP 覆盖表](docs/IP-COVERAGE.md)。',
         table(build, [name for name, _, _ in FUNCTIONAL_MAIN],
               descriptions={name: description for name, _, description in FUNCTIONAL_MAIN}),
-        '## 可选网络分流',
-        '两组均独立订阅，不随 Privacy 拦截。Quantumult X 文件内为直连，示例默认关闭。',
-        table(build, ROUTES, descriptions=ROUTE_DESCRIPTIONS),
-        '## 🛡️ 放行与拦截',
-        'Business Allow 放在所有拦截集合之前。Privacy 包含 Trackers、Analytics、Telemetry 和 WinSpy。',
+        '<a name="blocking"></a>',
+        '## 🛡️ 放行与拦截汇总',
+        'Business Allow 保留 `user_rules.yaml` 指定的业务域名和子域，放在所有拦截规则之前。Privacy 包含 Trackers、Analytics、Telemetry 和 WinSpy，按需选择合集或细则。',
         table(build, ['Business Allow', *BLOCKS]),
-        '[国内 DNS 加速与异常应答过滤](DNS/README.md) 与直连、代理规则分开使用。',
+        '<a name="direct"></a>',
+        '## 🏠 直连汇总',
+        '统一直连可用 China。分开管理可用 China-Native 和 Foreign Direct。全国 IP 库只放在 China，拆分订阅只带各自服务的地址。',
+        table(build, [name for name, _ in DIRECT], descriptions=dict(DIRECT)),
+        '<a name="network"></a>',
+        '## 🌐 网络服务与 DNS',
+        'PrivateTracker 和 STUN 可选直连，均独立于 Privacy。DNS Intl 与 DoH 当前共用端点，DoT 也有重叠。仅凭 IP 无法区分协议，导入规则不会开启加密 DNS。',
+        table(build, NETWORK, descriptions=NETWORK),
+        '### DNS 解析清单',
+        '在 [DNS 设置](DNS/README.md) 中指定解析器。DNS Hijacking 仅用于过滤异常应答，不能当作全局 IP 拦截表。',
+        dns_table(build, 'DNS/'),
         '## 🌍 Geo 数据',
         geo_table,
         '[IP 数据来源、规则边界与构建方法](docs/IP-SOURCES.md)',
@@ -456,7 +480,7 @@ def client_readme(build, client):
               table(build, [n for n, _, _ in MAIN], descriptions={n: d for n, _, d in MAIN}, client=client, client_page=True),
               '## 🏷️ 品牌订阅',
               table(build, BRAND_NAMES,
-                    descriptions=BRAND_DESCRIPTIONS,
+                    descriptions=brand_descriptions(build),
                     client=client, client_page=True),
               ROUTING_ORDER + '同一主机下不同网页路径无法按域名分开。',
               '## 🧭 按业务用途',
@@ -568,12 +592,16 @@ def compatibility(build):
     save('docs/COMPATIBILITY.md', '\n\n'.join(_paragraph_blocks(lines)))
 
 
-def dns_guide(build):
+def dns_table(build, prefix=''):
     rows = ['| 解析清单 | 条数 | 文件 |', '| --- | --- | --- |']
-    for name, item in build['dns_policy'].items():
-        links = ' · '.join(f'[{Path(f).suffix[1:].upper()}]({quote(f)})' for f in item['files'])
+    for name, item in build.get('dns_policy', {}).items():
+        links = ' · '.join(f'[{Path(f).suffix[1:].upper()}]({prefix}{quote(f)})' for f in item['files'])
         count = item.get('suffixes', item.get('answers'))
         rows.append(f'| {name} | {count:,} | {links} |')
+    return '\n'.join(rows)
+
+
+def dns_guide(build):
     save('DNS/README.md', """# DNS 与品牌中国区分流
 
 [返回首页](../README.md) · [完整规则索引](../CATALOG.md) · [来源与授权](../NOTICE.md)
@@ -586,11 +614,13 @@ DNS 把域名查成 IP 地址。选择哪台服务器来查、怎样连接这台
 | 怎样连接解析器 | DNS CN、DNS Intl、DoH、DoT | 识别已知解析服务的域名或 IP，按客户端设置分配线路。DoH、DoT 分别通过 HTTPS、TLS 传输查询，导入端点清单不会自动开启加密。 |
 | 网站走哪条线路 | Apple CN、Google CN、Microsoft CN 等 | 在普通分流中放在对应品牌之前，优先选择中国区业务线路。 |
 
+DNS Intl 与 DoH 当前提供相同的域名和 IP。DoT 也会使用其中部分域名和相同的公共解析地址。按线路匹配时任选所需端点清单。要区分协议，请在客户端配置解析协议和端口。
+
 例如下载 `dl.google.com` 上的文件，`Google DNS CN` 可以让国内解析器查询地址。`Google CN` 放在 `Google` 前面并选直连时，下载走直连。给 `Google CN` 换一个节点，下载线路也随之改变。其余 Google 服务继续按各自匹配的规则走。
 
 ## 下载与使用
 
-""" + '\n'.join(rows) + """
+""" + dns_table(build) + """
 
 - 通用清单适合按域名指定国内解析。Apple 和 Google 两份可以单独启用，部分网络下可能更慢或无法访问，可单独撤掉对应的解析策略。
 - TXT 使用 `+.` 域名后缀。MRS 为域名集合，JSON 和 SRS 为 sing-box 规则集。请在解析设置中引用，并选择 DNS 服务器。将整份清单指向 DIRECT 会改变业务线路。
@@ -616,7 +646,7 @@ def supporting_docs(build):
 
 ## 一次构建会做什么
 
-同步上游固定提交与 [fastoo](https://www.nodeseek.com/space/6028) 清单快照，解析分类、属性和 include，按业务边界整理规则。每次都重新计算全部拦截集合，先保护 user_rules.yaml 及公共解析端点，再输出八种客户端格式、GeoSite、订阅示例和 README。
+刷新平台 IP 来源和全国网段，验证缓存后再生成 [IP 覆盖表](IP-COVERAGE.md)。同步上游固定提交与 [fastoo](https://www.nodeseek.com/space/6028) 清单快照，解析分类、属性和 include，按业务边界整理规则。每次都重新计算全部拦截集合，先保护 user_rules.yaml 及公共解析端点，再输出八种客户端格式、GeoSite、订阅示例和 README。
 
 手动运行只可跳过单元测试和新编译文件的可选往返检查。放行、订阅内容、DNS、二进制摘要和 GeoSite 发布核验始终执行。
 
@@ -716,6 +746,40 @@ GeoSite 的集合名转为大写，空格替换为连字符，例如 `AI-INTL`�
 ''')
 
 
+def ip_coverage(build):
+    from build import canonical_cidr_set
+    groups = [('品牌', BRAND_NAMES), ('八类汇总', [n for n, _, _ in MAIN]),
+              ('业务用途', [n for n, _, _ in FUNCTIONAL_MAIN]), ('放行与拦截', ['Business Allow', *BLOCKS]),
+              ('直连', [n for n, _ in DIRECT]), ('网络服务与 DNS', list(NETWORK))]
+    rows = rows_by_name(build)
+    names = {n for _, group in groups for n in group}
+    groups.append(('其他含 IP 的服务细则', sorted(n for n, r in rows.items() if n not in names and r.get('ip_cidr_count'))))
+    lines = ['# IP 覆盖表', '', '[返回首页](../README.md) · [规则索引](../CATALOG.md) · [来源和筛选依据](IP-SOURCES.md)', '',
+             '每次发布按实际规则重新统计。IPv4 和 IPv6 包含单个地址和网段。「合并后」去掉已包含的子网，并合并可相邻归并的网段，匹配范围保持不变。', '',
+             '数量为 0 的订阅使用域名等条件匹配。共享 CDN、租户网段和一次解析结果不用于补齐地址。不同合集可能重叠，条数不能相加推算覆盖率。', '',
+             '放行和拦截按域名等条件生效。给共享 IP 设置整段放行或拒绝会影响无关业务。解析清单单列在末尾。', '']
+    for title, members in groups:
+        with_ip = sum(bool(rows[n].get('ip_cidr_count')) for n in members)
+        lines += [f'## {title}（{with_ip}/{len(members)} 含 IP）', '',
+                  '| 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |', '| --- | --- | --- | --- | --- | --- |']
+        for name in members:
+            row = rows[name]
+            data = json.loads((ROOT / 'sing-box' / (name + '.json')).read_text('utf-8'))['rules'][0]
+            cidrs = data.get('ip_cidr', [])
+            ipv6 = sum(':' in v for v in cidrs)
+            counts = [row['domain_count'], len(cidrs) - ipv6, ipv6, len(cidrs), len(canonical_cidr_set(cidrs))]
+            lines.append(f'| [{name}](../sing-box/{quote(name)}.json) | ' + ' | '.join(f'{v:,}' for v in counts) + ' |')
+        lines.append('')
+    lines += ['## DNS 解析策略', '', '前三份清单按域名选择解析器。DNS Hijacking 中的 IP 只用于识别异常应答。', '', dns_table(build, '../DNS/'), '',
+              '## 覆盖范围', '',
+              '- Apple 的品牌网段覆盖部分 APNs 和支付网关地址。单独分流时先放 APNs、Apple CN、Apple Pay，再放 Apple。Apple Pay 地址用于网站服务端访问生产网关。',
+              '- HomeKit 仅覆盖可见的 `_hap._tcp.local` 发现名称。FaceTime 和 iMessage 的共享推送、身份服务和媒体流无法仅凭域名完全拆开。',
+              '- Google 扣除 Google Cloud 客户网段。Amazon 当前只收录 AWS Chime 会议地址。Cloudflare 当前只收录公共解析器地址。',
+              '- 上游正则单独记录在 [品牌审计](../.ruleset/brand-coverage.json)。两条 Google Play 规则已有品牌后缀覆盖。AWS DNS 的三条模式无法在所有客户端无损表达，未扩大为推测的根域名。',
+              '- [品牌与产品核对](../.ruleset/catalog-audit.json) 检查每份已登记的细则是否包含在对应品牌内。未公开地址、动态分配和第三方托管服务可能无法按 IP 识别。']
+    save('docs/IP-COVERAGE.md', '\n'.join(lines))
+
+
 def generate(build):
     build = dict(build, repository=os.getenv('GITHUB_REPOSITORY', build['repository']))
     icons(build['repository'], build['built_at_utc'][:10])
@@ -724,6 +788,7 @@ def generate(build):
     write_text_rule_headers(build)
     category_banners()
     homepage(build)
+    ip_coverage(build)
     for client in CLIENTS:
         client_readme(build, client)
     catalog(build)

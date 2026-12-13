@@ -448,10 +448,6 @@
       ],
       [
         "Apple",
-        "maps.apple.com"
-      ],
-      [
-        "Apple",
         "mensura.cdn-apple.com"
       ],
       [
@@ -1691,8 +1687,8 @@
     "category-wiki-cn"
   ],
   "source_tags": 1561,
-  "generated": 1443,
-  "empty_no_facts": 65,
+  "generated": 1455,
+  "empty_no_facts": 64,
   "source_region_conflicts": [
     {
       "side": "China-Native",
@@ -2177,38 +2173,6 @@
           "category": "Banks",
           "requested_name": "蚂蚁银行香港",
           "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Apple Pay",
-      "categories": [
-        "Payments Intl"
-      ],
-      "reason_code": "held-no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Apple Pay",
-          "tags": [],
-          "domain_roots": [
-            "apple-pay-gateway.apple.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Payments Intl",
-          "requested_name": "Apple Pay",
-          "status": "excluded/held: 支付网关可能跨地区共用，当前来源不能排除中国大陆业务",
           "upstream_records": 0,
           "portable_rules": 0,
           "held_portable_rules": 0
@@ -14995,6 +14959,229 @@
       "unsupported_records": 0,
       "official_hosts": [],
       "evidence_url": null
+    },
+    {
+      "brand": "Apple",
+      "name": "App Store",
+      "source_tags": [],
+      "upstream_records": 14,
+      "portable_rules": 18,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "exact",
+          "value": "iosapps.itunes.apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "osxapps.itunes.apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "apps.mzstatic.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "apps.apple.com"
+        }
+      ],
+      "evidence_url": "https://support.apple.com/en-us/101555"
+    },
+    {
+      "brand": "Apple",
+      "name": "Siri",
+      "source_tags": [],
+      "upstream_records": 4,
+      "portable_rules": 6,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "exact",
+          "value": "guzzoni.apple.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "siri.apple.com"
+        }
+      ],
+      "evidence_url": "https://support.apple.com/en-us/101555"
+    },
+    {
+      "brand": "Apple",
+      "name": "TestFlight",
+      "source_tags": [],
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "exact",
+          "value": "testflight.apple.com"
+        }
+      ],
+      "evidence_url": "https://testflight.apple.com/"
+    },
+    {
+      "brand": "Apple",
+      "name": "Apple Pay",
+      "source_tags": [],
+      "upstream_records": 22,
+      "portable_rules": 24,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "exact",
+          "value": "apple-pay-gateway.apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "cn-apple-pay-gateway.apple.com"
+        }
+      ],
+      "evidence_url": "https://developer.apple.com/documentation/applepayontheweb/setting-up-your-server"
+    },
+    {
+      "brand": "Apple",
+      "name": "Apple Maps",
+      "source_tags": [],
+      "upstream_records": 1,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "suffix",
+          "value": "maps.apple.com"
+        }
+      ],
+      "evidence_url": "https://maps.apple.com/"
+    },
+    {
+      "brand": "Apple",
+      "name": "Apple Account",
+      "source_tags": [],
+      "upstream_records": 11,
+      "portable_rules": 16,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "exact",
+          "value": "account.apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "appleid.apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "appleid.cdn-apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "idmsa.apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "gsa.apple.com"
+        }
+      ],
+      "evidence_url": "https://support.apple.com/en-us/101555"
+    },
+    {
+      "brand": "Apple",
+      "name": "FaceTime",
+      "source_tags": [],
+      "upstream_records": 1,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "exact",
+          "value": "facetime.apple.com"
+        }
+      ],
+      "evidence_url": "https://facetime.apple.com/"
+    },
+    {
+      "brand": "Apple",
+      "name": "iMessage",
+      "source_tags": [],
+      "upstream_records": 2,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "exact",
+          "value": "init.ess.apple.com"
+        }
+      ],
+      "evidence_url": "https://github.com/OpenBubbles/rustpush/blob/master/src/util.rs"
+    },
+    {
+      "brand": "Apple",
+      "name": "HomeKit",
+      "source_tags": [],
+      "upstream_records": 0,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "suffix",
+          "value": "_hap._tcp.local"
+        }
+      ],
+      "evidence_url": "https://github.com/apple/HomeKitADK/blob/master/HAP/HAPIPServiceDiscovery.c"
+    },
+    {
+      "brand": "Apple",
+      "name": "Shazam",
+      "source_tags": [],
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
+    },
+    {
+      "brand": "Google",
+      "name": "Google Meet",
+      "source_tags": [],
+      "upstream_records": 0,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "exact",
+          "value": "meet.google.com"
+        },
+        {
+          "kind": "exact",
+          "value": "workspace.turns.goog"
+        },
+        {
+          "kind": "exact",
+          "value": "meet.turns.goog"
+        }
+      ],
+      "evidence_url": "https://support.google.com/a/answer/1279090?hl=en"
+    },
+    {
+      "brand": "Microsoft",
+      "name": "Microsoft Teams",
+      "source_tags": [],
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "suffix",
+          "value": "teams.microsoft.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "teams.cloud.microsoft"
+        }
+      ],
+      "evidence_url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges"
     }
   ],
   "category_sources": {
@@ -15095,7 +15282,7 @@
         "category-communication"
       ],
       "source_records": 157,
-      "inline_rules": 116,
+      "inline_rules": 118,
       "named_service_files": 19
     },
     "Password Managers": {
@@ -18371,52 +18558,76 @@
     {
       "name": "Google",
       "source_tag": "google",
-      "source_records": 949,
+      "source_records": 1049,
       "product_rules": [
         "Android",
+        "Dart",
+        "Fastlane",
         "Firebase",
         "Flutter",
         "Gemini",
         "Gmail",
         "Golang",
         "Google Account",
+        "Google CN",
         "Google Docs",
         "Google Drive",
         "Google FCM",
+        "Google Meet",
         "Google News",
         "Google Play",
         "Google Scholar",
         "Google Search",
         "Google Trust Services",
+        "Polymer",
+        "V8",
         "YouTube"
       ]
     },
     {
       "name": "Apple",
       "source_tag": "apple",
-      "source_records": 1401,
+      "source_records": 1703,
       "product_rules": [
+        "APNs",
+        "App Store",
+        "Apple Account",
+        "Apple CDN CN",
+        "Apple CN",
         "Apple Developer",
         "Apple Intelligence",
+        "Apple Maps",
         "Apple Music",
         "Apple News",
+        "Apple Pay",
         "Apple Podcasts",
         "Apple TV Plus",
         "AppleUpdate",
+        "FaceTime",
+        "HomeKit",
+        "Itunes",
+        "Shazam",
+        "Siri",
+        "Swift",
+        "TestFlight",
         "iCloud",
-        "iCloud Private Relay"
+        "iCloud Private Relay",
+        "iMessage"
       ]
     },
     {
       "name": "Amazon",
       "source_tag": "amazon",
-      "source_records": 194,
+      "source_records": 251,
       "product_rules": [
         "AWS",
+        "AWS CN",
+        "Amazon CN",
         "Amazon Luna",
         "Amazon Music",
         "Amazon Pay",
         "Amazon Trust",
+        "Audible",
         "Imdb",
         "Kindle",
         "Prime Video",
@@ -18426,17 +18637,26 @@
     {
       "name": "Microsoft",
       "source_tag": "microsoft",
-      "source_records": 557,
+      "source_records": 746,
       "product_rules": [
         "Azure",
+        "Azure CN",
+        "Bethesda",
         "Bing",
+        "Bing CN",
+        "Forza",
         "GitHub",
         "GitHub Copilot",
         "LinkedIn",
+        "Microsoft CN",
         "Microsoft Copilot",
         "Microsoft Developer Services",
         "Microsoft PKI",
+        "Microsoft Teams",
+        "Mojang",
+        "Npmjs",
         "OneDrive",
+        "Windows Update CN",
         "Xbox"
       ]
     },
@@ -18467,8 +18687,9 @@
     {
       "name": "Adobe",
       "source_tag": "adobe",
-      "source_records": 121,
+      "source_records": 122,
       "product_rules": [
+        "Adobe CN",
         "Behance",
         "Creative Cloud",
         "Typekit"
@@ -18497,8 +18718,9 @@
     {
       "name": "Cisco",
       "source_tag": "cisco",
-      "source_records": 117,
+      "source_records": 121,
       "product_rules": [
+        "Cisco CN",
         "Webex"
       ]
     },
@@ -18522,66 +18744,84 @@
     {
       "name": "Broadcom",
       "source_tag": "broadcom",
-      "source_records": 104,
+      "source_records": 105,
       "product_rules": [
+        "Broadcom CN",
         "VMware"
       ]
     },
     {
       "name": "Samsung",
       "source_tag": "samsung",
-      "source_records": 21,
-      "product_rules": []
+      "source_records": 25,
+      "product_rules": [
+        "Samsung CN"
+      ]
     },
     {
       "name": "Intel",
       "source_tag": "intel",
-      "source_records": 283,
+      "source_records": 287,
       "product_rules": [
+        "Intel CN",
         "Intel Dev"
       ]
     },
     {
       "name": "NVIDIA",
       "source_tag": "nvidia",
-      "source_records": 59,
-      "product_rules": []
+      "source_records": 63,
+      "product_rules": [
+        "NVIDIA CN"
+      ]
     },
     {
       "name": "AMD",
       "source_tag": "amd",
-      "source_records": 4,
-      "product_rules": []
+      "source_records": 6,
+      "product_rules": [
+        "AMD CN"
+      ]
     },
     {
       "name": "Dell",
       "source_tag": "dell",
-      "source_records": 203,
-      "product_rules": []
+      "source_records": 210,
+      "product_rules": [
+        "Dell CN"
+      ]
     },
     {
       "name": "HP",
       "source_tag": "hp",
-      "source_records": 157,
-      "product_rules": []
+      "source_records": 158,
+      "product_rules": [
+        "HP CN"
+      ]
     },
     {
       "name": "Tesla",
       "source_tag": "tesla",
-      "source_records": 7,
-      "product_rules": []
+      "source_records": 11,
+      "product_rules": [
+        "Tesla CN"
+      ]
     },
     {
       "name": "Canon",
       "source_tag": "canon",
-      "source_records": 69,
-      "product_rules": []
+      "source_records": 71,
+      "product_rules": [
+        "Canon CN"
+      ]
     },
     {
       "name": "ASUS",
       "source_tag": "asus",
-      "source_records": 3,
-      "product_rules": []
+      "source_records": 4,
+      "product_rules": [
+        "ASUS CN"
+      ]
     },
     {
       "name": "LG",
@@ -18592,35 +18832,44 @@
     {
       "name": "Qualcomm",
       "source_tag": "qualcomm",
-      "source_records": 41,
-      "product_rules": []
+      "source_records": 49,
+      "product_rules": [
+        "Qualcomm CN"
+      ]
     },
     {
       "name": "Synology",
       "source_tag": "synology",
-      "source_records": 18,
-      "product_rules": []
+      "source_records": 20,
+      "product_rules": [
+        "Synology CN"
+      ]
     },
     {
       "name": "QNAP",
       "source_tag": "qnap",
-      "source_records": 4,
-      "product_rules": []
+      "source_records": 8,
+      "product_rules": [
+        "QNAP CN"
+      ]
     },
     {
       "name": "Cloudflare",
       "source_tag": "cloudflare",
-      "source_records": 52,
+      "source_records": 70,
       "product_rules": [
         "Cloudflare AI Gateway",
+        "Cloudflare CN",
         "Cloudflare IPFS"
       ]
     },
     {
       "name": "Zoom",
       "source_tag": "zoom",
-      "source_records": 2,
-      "product_rules": []
+      "source_records": 3,
+      "product_rules": [
+        "Zoom CN"
+      ]
     },
     {
       "name": "Notion",
@@ -18667,8 +18916,10 @@
     {
       "name": "Akamai",
       "source_tag": "akamai",
-      "source_records": 69,
-      "product_rules": []
+      "source_records": 80,
+      "product_rules": [
+        "Akamai CN"
+      ]
     },
     {
       "name": "Fastly",
@@ -18679,8 +18930,10 @@
     {
       "name": "Yahoo",
       "source_tag": "yahoo",
-      "source_records": 168,
-      "product_rules": []
+      "source_records": 170,
+      "product_rules": [
+        "Yahoo CN"
+      ]
     },
     {
       "name": "SpaceX",

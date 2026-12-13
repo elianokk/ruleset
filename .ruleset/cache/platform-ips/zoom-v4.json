@@ -1,0 +1,13 @@
+{
+  "source_url": "https://assets.zoom.us/docs/ipranges/ZoomMeetings.txt",
+  "platform": "Zoom",
+  "category": "Brand Bundles",
+  "purpose": "client-to-service destination",
+  "count": 50,
+  "sha256": "7f26fde2ddb6380df269b4836c3f0011545b1d5178b8da2f354f11a4b07c171f",
+  "upstream_sha256": {
+    "https://assets.zoom.us/docs/ipranges/ZoomMeetings.txt": "2aac4c5fff85d6f91a3b9de14205c1e18e70f2dcf57761a2f4feaf0d7b6c81d7"
+  },
+  "fetched_at_utc": "2026-12-13T13:02:44.493743+00:00",
+  "mode": "fresh"
+}

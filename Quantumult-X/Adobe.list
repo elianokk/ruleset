@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 121
+# Rule Count: 122
 
 host-suffix,10xfotolia.com,proxy
 host-suffix,2o7.net,proxy
@@ -21,6 +21,7 @@ host-suffix,adobecce.com,proxy
 host-suffix,adobeccstatic.com,proxy
 host-suffix,adobecontent.io,proxy
 host-suffix,adobecreativityawards.com,proxy
+host-suffix,adobedc.cn,proxy
 host-suffix,adobedc.net,proxy
 host-suffix,adobedemo.com,proxy
 host-suffix,adobedtm.com,proxy

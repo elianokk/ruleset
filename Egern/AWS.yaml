@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 51
+# Rule Count: 53
 
 domain_suffix_set:
   - acmvalidations.com
@@ -55,3 +55,7 @@ domain_suffix_set:
   - containersonaws.com
   - elasticbeanstalk.com
   - thinkboxsoftware.com
+
+ip_cidr_set:
+  - 99.77.128.0/18
+  - 2600:f0f0:4100::/40

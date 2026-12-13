@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 47691
+# Rule Count: 47700
 
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,api.alibabacloud.com
@@ -47694,3 +47694,12 @@ DOMAIN-SUFFIX,zzzcaculator.top
 DOMAIN-SUFFIX,zzzlj.cn
 DOMAIN-SUFFIX,zzzmap.com
 DOMAIN-SUFFIX,zzzyzpw.com
+IP-CIDR,119.29.29.29/32,no-resolve
+IP-CIDR,180.184.1.1/32,no-resolve
+IP-CIDR,180.184.2.2/32,no-resolve
+IP-CIDR,223.5.5.5/32,no-resolve
+IP-CIDR,223.6.6.6/32,no-resolve
+IP-CIDR6,2400:3200::1/128,no-resolve
+IP-CIDR6,2400:3200:baba::1/128,no-resolve
+IP-CIDR6,2402:4e00::/128,no-resolve
+IP-CIDR6,2402:4e00:1::/128,no-resolve

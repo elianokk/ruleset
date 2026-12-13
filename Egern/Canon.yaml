@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 69
+# Rule Count: 71
 
 domain_suffix_set:
   - c-ij.com
@@ -25,6 +25,7 @@ domain_suffix_set:
   - canon.bg
   - canon.ca
   - canon.ch
+  - canon.cn
   - canon.co.il
   - canon.co.uk
   - canon.co.za
@@ -32,6 +33,7 @@ domain_suffix_set:
   - canon.com.al
   - canon.com.au
   - canon.com.by
+  - canon.com.cn
   - canon.com.cy
   - canon.com.hk
   - canon.com.mk

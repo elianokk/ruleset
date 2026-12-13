@@ -294,8 +294,8 @@
       "Brand Bundles"
     ],
     "exact": 0,
-    "suffix": 4,
-    "domain_rules": 4,
+    "suffix": 5,
+    "domain_rules": 5,
     "path": "canonical/AMD.canonical.txt",
     "status": "generated"
   },
@@ -371,8 +371,8 @@
       "Brand Bundles"
     ],
     "exact": 0,
-    "suffix": 3,
-    "domain_rules": 3,
+    "suffix": 4,
+    "domain_rules": 4,
     "path": "canonical/ASUS.canonical.txt",
     "status": "generated"
   },
@@ -536,8 +536,8 @@
       "Brand Bundles"
     ],
     "exact": 0,
-    "suffix": 121,
-    "domain_rules": 121,
+    "suffix": 122,
+    "domain_rules": 122,
     "path": "canonical/Adobe.canonical.txt",
     "status": "generated"
   },
@@ -636,8 +636,8 @@
       "CDN"
     ],
     "exact": 0,
-    "suffix": 69,
-    "domain_rules": 69,
+    "suffix": 80,
+    "domain_rules": 80,
     "path": "canonical/Akamai.canonical.txt",
     "status": "generated"
   },
@@ -768,8 +768,8 @@
       "Brand Bundles"
     ],
     "exact": 1,
-    "suffix": 188,
-    "domain_rules": 189,
+    "suffix": 241,
+    "domain_rules": 242,
     "path": "canonical/Amazon.canonical.txt",
     "status": "generated"
   },
@@ -972,14 +972,36 @@
     "status": "generated"
   },
   {
+    "name": "App Store",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 3,
+    "suffix": 15,
+    "domain_rules": 18,
+    "path": "canonical/App Store.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Apple",
     "categories": [
       "Brand Bundles"
     ],
-    "exact": 8,
-    "suffix": 1353,
-    "domain_rules": 1361,
+    "exact": 13,
+    "suffix": 1415,
+    "domain_rules": 1428,
     "path": "canonical/Apple.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Apple Account",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 5,
+    "suffix": 11,
+    "domain_rules": 16,
+    "path": "canonical/Apple Account.canonical.txt",
     "status": "generated"
   },
   {
@@ -998,9 +1020,9 @@
     "categories": [
       "Foreign Direct"
     ],
-    "exact": 61,
+    "exact": 63,
     "suffix": 60,
-    "domain_rules": 121,
+    "domain_rules": 123,
     "path": "canonical/Apple CN.canonical.txt",
     "status": "generated"
   },
@@ -1028,6 +1050,17 @@
     "status": "generated"
   },
   {
+    "name": "Apple Maps",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Apple Maps.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Apple Music",
     "categories": [
       "Media Intl"
@@ -1052,13 +1085,14 @@
   {
     "name": "Apple Pay",
     "categories": [
+      "Brand Services",
       "Payments Intl"
     ],
-    "exact": 0,
-    "suffix": 0,
-    "domain_rules": 0,
+    "exact": 2,
+    "suffix": 22,
+    "domain_rules": 24,
     "path": "canonical/Apple Pay.canonical.txt",
-    "status": "empty-no-facts"
+    "status": "generated"
   },
   {
     "name": "Apple Podcasts",
@@ -2035,8 +2069,8 @@
       "Brand Bundles"
     ],
     "exact": 1,
-    "suffix": 103,
-    "domain_rules": 104,
+    "suffix": 104,
+    "domain_rules": 105,
     "path": "canonical/Broadcom.canonical.txt",
     "status": "generated"
   },
@@ -2343,8 +2377,8 @@
       "Brand Bundles"
     ],
     "exact": 0,
-    "suffix": 69,
-    "domain_rules": 69,
+    "suffix": 71,
+    "domain_rules": 71,
     "path": "canonical/Canon.canonical.txt",
     "status": "generated"
   },
@@ -2598,9 +2632,9 @@
       "China-Native",
       "Domestic aggregate"
     ],
-    "exact": 111,
+    "exact": 113,
     "suffix": 8489,
-    "domain_rules": 8600,
+    "domain_rules": 8602,
     "path": "canonical/China.canonical.txt",
     "status": "generated"
   },
@@ -2699,8 +2733,8 @@
       "Brand Bundles"
     ],
     "exact": 2,
-    "suffix": 115,
-    "domain_rules": 117,
+    "suffix": 119,
+    "domain_rules": 121,
     "path": "canonical/Cisco.canonical.txt",
     "status": "generated"
   },
@@ -2832,8 +2866,8 @@
       "CDN"
     ],
     "exact": 0,
-    "suffix": 52,
-    "domain_rules": 52,
+    "suffix": 71,
+    "domain_rules": 71,
     "path": "canonical/Cloudflare.canonical.txt",
     "status": "generated"
   },
@@ -3030,9 +3064,9 @@
     "categories": [
       "Communication"
     ],
-    "exact": 2,
-    "suffix": 155,
-    "domain_rules": 157,
+    "exact": 7,
+    "suffix": 177,
+    "domain_rules": 184,
     "path": "canonical/Communication.canonical.txt",
     "status": "generated"
   },
@@ -3549,8 +3583,8 @@
       "Brand Bundles"
     ],
     "exact": 1,
-    "suffix": 202,
-    "domain_rules": 203,
+    "suffix": 208,
+    "domain_rules": 209,
     "path": "canonical/Dell.canonical.txt",
     "status": "generated"
   },
@@ -4315,6 +4349,18 @@
     "status": "generated"
   },
   {
+    "name": "FaceTime",
+    "categories": [
+      "Brand Services",
+      "Communication"
+    ],
+    "exact": 1,
+    "suffix": 1,
+    "domain_rules": 2,
+    "path": "canonical/FaceTime.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Facebook",
     "categories": [
       "Social Intl"
@@ -4643,9 +4689,9 @@
       "Domestic aggregate",
       "Foreign Direct"
     ],
-    "exact": 94,
+    "exact": 96,
     "suffix": 360,
-    "domain_rules": 454,
+    "domain_rules": 456,
     "path": "canonical/Foreign Direct.canonical.txt",
     "status": "generated"
   },
@@ -5173,9 +5219,9 @@
     "categories": [
       "Brand Bundles"
     ],
-    "exact": 1,
-    "suffix": 776,
-    "domain_rules": 777,
+    "exact": 22,
+    "suffix": 787,
+    "domain_rules": 809,
     "path": "canonical/Google.canonical.txt",
     "status": "generated"
   },
@@ -5232,6 +5278,18 @@
     "suffix": 0,
     "domain_rules": 12,
     "path": "canonical/Google FCM.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Google Meet",
+    "categories": [
+      "Brand Services",
+      "Communication"
+    ],
+    "exact": 3,
+    "suffix": 0,
+    "domain_rules": 3,
+    "path": "canonical/Google Meet.canonical.txt",
     "status": "generated"
   },
   {
@@ -5373,8 +5431,8 @@
       "Brand Bundles"
     ],
     "exact": 1,
-    "suffix": 156,
-    "domain_rules": 157,
+    "suffix": 157,
+    "domain_rules": 158,
     "path": "canonical/HP.canonical.txt",
     "status": "generated"
   },
@@ -5662,6 +5720,17 @@
     "suffix": 8,
     "domain_rules": 8,
     "path": "canonical/HoYoverse.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "HomeKit",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/HomeKit.canonical.txt",
     "status": "generated"
   },
   {
@@ -6078,8 +6147,8 @@
       "Brand Bundles"
     ],
     "exact": 0,
-    "suffix": 283,
-    "domain_rules": 283,
+    "suffix": 287,
+    "domain_rules": 287,
     "path": "canonical/Intel.canonical.txt",
     "status": "generated"
   },
@@ -7423,8 +7492,8 @@
       "Media Intl"
     ],
     "exact": 130,
-    "suffix": 1003,
-    "domain_rules": 1133,
+    "suffix": 1004,
+    "domain_rules": 1134,
     "path": "canonical/Media Intl.canonical.txt",
     "status": "generated"
   },
@@ -7588,8 +7657,8 @@
       "Brand Bundles"
     ],
     "exact": 20,
-    "suffix": 492,
-    "domain_rules": 512,
+    "suffix": 622,
+    "domain_rules": 642,
     "path": "canonical/Microsoft.canonical.txt",
     "status": "generated"
   },
@@ -7636,6 +7705,18 @@
     "suffix": 1,
     "domain_rules": 6,
     "path": "canonical/Microsoft PKI.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Microsoft Teams",
+    "categories": [
+      "Brand Services",
+      "Communication"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Microsoft Teams.canonical.txt",
     "status": "generated"
   },
   {
@@ -8041,8 +8122,8 @@
       "Brand Bundles"
     ],
     "exact": 2,
-    "suffix": 57,
-    "domain_rules": 59,
+    "suffix": 60,
+    "domain_rules": 62,
     "path": "canonical/NVIDIA.canonical.txt",
     "status": "generated"
   },
@@ -8955,9 +9036,9 @@
     "categories": [
       "Payments Intl"
     ],
-    "exact": 28,
-    "suffix": 639,
-    "domain_rules": 667,
+    "exact": 30,
+    "suffix": 661,
+    "domain_rules": 691,
     "path": "canonical/Payments Intl.canonical.txt",
     "status": "generated"
   },
@@ -9419,8 +9500,8 @@
       "Brand Bundles"
     ],
     "exact": 0,
-    "suffix": 4,
-    "domain_rules": 4,
+    "suffix": 8,
+    "domain_rules": 8,
     "path": "canonical/QNAP.canonical.txt",
     "status": "generated"
   },
@@ -9496,8 +9577,8 @@
       "Brand Bundles"
     ],
     "exact": 1,
-    "suffix": 40,
-    "domain_rules": 41,
+    "suffix": 48,
+    "domain_rules": 49,
     "path": "canonical/Qualcomm.canonical.txt",
     "status": "generated"
   },
@@ -10137,8 +10218,8 @@
       "Brand Bundles"
     ],
     "exact": 0,
-    "suffix": 21,
-    "domain_rules": 21,
+    "suffix": 25,
+    "domain_rules": 25,
     "path": "canonical/Samsung.canonical.txt",
     "status": "generated"
   },
@@ -10463,6 +10544,18 @@
     "status": "generated"
   },
   {
+    "name": "Shazam",
+    "categories": [
+      "Brand Services",
+      "Media Intl"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Shazam.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "ShiZai AI",
     "categories": [
       "China-Native"
@@ -10571,6 +10664,17 @@
     "suffix": 18,
     "domain_rules": 18,
     "path": "canonical/Singtaonewscorp.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Siri",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 3,
+    "suffix": 3,
+    "domain_rules": 6,
+    "path": "canonical/Siri.canonical.txt",
     "status": "generated"
   },
   {
@@ -11286,8 +11390,8 @@
       "Brand Bundles"
     ],
     "exact": 0,
-    "suffix": 18,
-    "domain_rules": 18,
+    "suffix": 20,
+    "domain_rules": 20,
     "path": "canonical/Synology.canonical.txt",
     "status": "generated"
   },
@@ -11718,8 +11822,8 @@
       "Brand Bundles"
     ],
     "exact": 0,
-    "suffix": 7,
-    "domain_rules": 7,
+    "suffix": 11,
+    "domain_rules": 11,
     "path": "canonical/Tesla.canonical.txt",
     "status": "generated"
   },
@@ -11743,6 +11847,17 @@
     "suffix": 35,
     "domain_rules": 35,
     "path": "canonical/Test IPv6.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "TestFlight",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/TestFlight.canonical.txt",
     "status": "generated"
   },
   {
@@ -12928,7 +13043,8 @@
   {
     "name": "Webex",
     "categories": [
-      "Brand Services"
+      "Brand Services",
+      "Communication"
     ],
     "exact": 0,
     "suffix": 15,
@@ -13342,8 +13458,8 @@
       "Brand Bundles"
     ],
     "exact": 1,
-    "suffix": 167,
-    "domain_rules": 168,
+    "suffix": 169,
+    "domain_rules": 170,
     "path": "canonical/Yahoo.canonical.txt",
     "status": "generated"
   },
@@ -13629,8 +13745,8 @@
       "Brand Bundles"
     ],
     "exact": 0,
-    "suffix": 2,
-    "domain_rules": 2,
+    "suffix": 3,
+    "domain_rules": 3,
     "path": "canonical/Zoom.canonical.txt",
     "status": "generated"
   },
@@ -14886,6 +15002,18 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/iFlytek Spark.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "iMessage",
+    "categories": [
+      "Brand Services",
+      "Communication"
+    ],
+    "exact": 1,
+    "suffix": 2,
+    "domain_rules": 3,
+    "path": "canonical/iMessage.canonical.txt",
     "status": "generated"
   },
   {

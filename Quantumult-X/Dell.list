@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 203
+# Rule Count: 209
 
 host,dell.my.site.com,proxy
 host-suffix,alienware.ae,proxy
@@ -45,6 +45,8 @@ host-suffix,dataframeworks.com,proxy
 host-suffix,del.com,proxy
 host-suffix,del.com.br,proxy
 host-suffix,dell,proxy
+host-suffix,dell-alw.com,proxy
+host-suffix,dell-brand.com,proxy
 host-suffix,dell.ac,proxy
 host-suffix,dell.am,proxy
 host-suffix,dell.at,proxy
@@ -81,6 +83,7 @@ host-suffix,dell.com.bo,proxy
 host-suffix,dell.com.br,proxy
 host-suffix,dell.com.bs,proxy
 host-suffix,dell.com.bz,proxy
+host-suffix,dell.com.cn,proxy
 host-suffix,dell.com.co,proxy
 host-suffix,dell.com.cy,proxy
 host-suffix,dell.com.dm,proxy
@@ -189,7 +192,9 @@ host-suffix,dellcustomerservice.com,proxy
 host-suffix,delldesignsystem.com,proxy
 host-suffix,delldrivers.com,proxy
 host-suffix,dellemc.com,proxy
+host-suffix,dellemc.com.cn,proxy
 host-suffix,dellemcevents.com,proxy
+host-suffix,dellmobile.cn,proxy
 host-suffix,delloutlet.com,proxy
 host-suffix,dellpoweredge.com,proxy
 host-suffix,dellpowersolutions.com,proxy
@@ -198,6 +203,7 @@ host-suffix,dellprinter.com,proxy
 host-suffix,dellsupportcenter.com,proxy
 host-suffix,delltechcenter.com,proxy
 host-suffix,delltechnologies.com,proxy
+host-suffix,delltechnologies.com.cn,proxy
 host-suffix,delltechnologiescapital.com,proxy
 host-suffix,delltechnologiesworld.com,proxy
 host-suffix,earthdell.com,proxy

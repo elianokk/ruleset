@@ -6,7 +6,7 @@
 
 ## 一次构建会做什么
 
-同步上游固定提交与 [fastoo](https://www.nodeseek.com/space/6028) 清单快照，解析分类、属性和 include，按业务边界整理规则。每次都重新计算全部拦截集合，先保护 user_rules.yaml 及公共解析端点，再输出八种客户端格式、GeoSite、订阅示例和 README。
+刷新平台 IP 来源和全国网段，验证缓存后再生成 [IP 覆盖表](IP-COVERAGE.md)。同步上游固定提交与 [fastoo](https://www.nodeseek.com/space/6028) 清单快照，解析分类、属性和 include，按业务边界整理规则。每次都重新计算全部拦截集合，先保护 user_rules.yaml 及公共解析端点，再输出八种客户端格式、GeoSite、订阅示例和 README。
 
 手动运行只可跳过单元测试和新编译文件的可选往返检查。放行、订阅内容、DNS、二进制摘要和 GeoSite 发布核验始终执行。
 

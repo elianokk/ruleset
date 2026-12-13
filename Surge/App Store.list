@@ -1,0 +1,23 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 18
+
+DOMAIN,apps.mzstatic.com
+DOMAIN,iosapps.itunes.apple.com
+DOMAIN,osxapps.itunes.apple.com
+DOMAIN-SUFFIX,app-store.wang
+DOMAIN-SUFFIX,appe-store.com
+DOMAIN-SUFFIX,apple-appstore.cn
+DOMAIN-SUFFIX,appleappstore.cn
+DOMAIN-SUFFIX,appleappstore.net
+DOMAIN-SUFFIX,appleappstore.tv
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN-SUFFIX,appsto.re
+DOMAIN-SUFFIX,appstore.co.id
+DOMAIN-SUFFIX,appstore.hk
+DOMAIN-SUFFIX,appstore.my
+DOMAIN-SUFFIX,appstore.ph
+DOMAIN-SUFFIX,appstoreapple.cn
+DOMAIN-SUFFIX,asto.re
+DOMAIN-SUFFIX,tvappstore.net

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "apple-mapkit.com",
+        "maps.apple.com"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 18
+# Rule Count: 20
 
 domain_suffix_set:
   - diskstation.me
@@ -17,7 +17,9 @@ domain_suffix_set:
   - gofile.me
   - i234.me
   - myds.me
+  - quickconnect.cn
   - quickconnect.to
+  - synology.cn
   - synology.com
   - synology.me
   - synologydownload.com

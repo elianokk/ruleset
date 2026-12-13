@@ -1,12 +1,16 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 7
+# Rule Count: 11
 
 DOMAIN-SUFFIX,solarcity.com
+DOMAIN-SUFFIX,tesla.cn
 DOMAIN-SUFFIX,tesla.com
+DOMAIN-SUFFIX,tesla.com.cn
 DOMAIN-SUFFIX,tesla.services
 DOMAIN-SUFFIX,teslaenergy.services
+DOMAIN-SUFFIX,teslamotors.cn
 DOMAIN-SUFFIX,teslamotors.com
+DOMAIN-SUFFIX,teslamotors.com.cn
 DOMAIN-SUFFIX,teslazta.net
 DOMAIN-SUFFIX,ts.la

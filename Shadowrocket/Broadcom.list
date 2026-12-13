@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 104
+# Rule Count: 105
 
 DOMAIN,vmware.tt.omtrdc.net
 DOMAIN-SUFFIX,air-watch.com
@@ -43,6 +43,7 @@ DOMAIN-SUFFIX,gitstar.net
 DOMAIN-SUFFIX,gopivotal.com
 DOMAIN-SUFFIX,gopivotal.net
 DOMAIN-SUFFIX,greenplum.net
+DOMAIN-SUFFIX,heptio.cn
 DOMAIN-SUFFIX,heptio.com
 DOMAIN-SUFFIX,hwslabs.com
 DOMAIN-SUFFIX,immidio.com

@@ -1,0 +1,13 @@
+{
+  "source_url": "https://support.apple.com/en-us/102266",
+  "platform": "APNs",
+  "category": "APNs",
+  "purpose": "client-to-service destination",
+  "count": 9,
+  "sha256": "52cbc7920ab1d48efe2c73ff2223bd092ec499598fa12f77c64b8a42af84ce13",
+  "upstream_sha256": {
+    "https://support.apple.com/en-us/102266": "0a610d3a3f4bcf29c7940c86251ffdc0d37eccae9ae3d757de3b72162b4adf87"
+  },
+  "fetched_at_utc": "2026-12-13T13:02:34.751801+00:00",
+  "mode": "fresh"
+}

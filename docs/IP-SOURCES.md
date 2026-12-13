@@ -42,10 +42,30 @@ China 规则的 IP 部分取自 Loyalsoldier/geoip 同一锁定提交的 `text/c
 
 ## 3. 哪些 IP 进入规则，哪些仍是候选
 
-- **China 汇总**：把上述中国 IPv4/IPv6 CIDR 合并进 `China` 逻辑集合；域名部分仍由 China-Native 与 Foreign Direct 的既有业务规则组成。CIDR 不会被塞进 China-Native 的域名清单，也不会用国家数据库来替代域名归属判断。
-- **APNs**：`.ruleset/apns.txt` 同时维护域名与官方/明确业务用途的 IP/CIDR。构建时先写域名，再写 IP；不同客户端分别按其格式限制生成。
-- **已接入平台 IP**：Claude 官方文档的 inbound 地址进入 `Anthropic` 与 `AI Intl`；Telegram 官方 CIDR 进入 `Telegram` 与 `Social Intl`；Stripe 官方 `API` 地址进入 `Stripe` 与 `Payments Intl`。仅取客户端访问服务的目标地址，不把 webhook、MCP 出口或文档中解释性提到的网段混入。原始正文、来源链接、SHA-256 和时间保存在 `.ruleset/cache/platform-ips/`。
-- **八类汇总**：平台规则中的 IP 按已有分类成员关系合并、去重。多分类平台会进入各个所属汇总；未获得可信 IP 的类别不生成空白 IP 文件，也不借用云服务商整段补数量。
+具体条数见 [IP 覆盖表](IP-COVERAGE.md)。单个 IPv4 用 `/32`，单个 IPv6 用 `/128`。按域名分流的规则没有可靠目标地址时，保留域名匹配。
+
+| 来源 | 采用的范围 | 汇总去向 |
+| --- | --- | --- |
+| [Apple 企业网络](https://support.apple.com/en-us/101555) | Apple 品牌地址，包括 `17.0.0.0/8` 和三段 IPv6，范围扩大须复核 | Apple |
+| [APNs](https://support.apple.com/en-us/102266) | 与仓库推送清单逐条核对 | APNs、Apple |
+| [Apple Pay](https://developer.apple.com/documentation/applepayontheweb/setting-up-your-server) | 网站服务器访问的生产支付网关，不含测试与商户验证出口 | Apple Pay、Apple、Payments Intl。中国区网关另进 Apple CN 和 Foreign Direct |
+| [Google 默认服务地址](https://support.google.com/a/answer/10026322?hl=en) | 同一版本的 [Google 地址](https://www.gstatic.com/ipranges/goog.json) 扣除 [Cloud 租户地址](https://www.gstatic.com/ipranges/cloud.json) | Google |
+| [Google Meet](https://support.google.com/a/answer/1279090?hl=en) | Workspace 和个人用户的媒体服务 | Google Meet、Google、Communication |
+| [AWS](https://ip-ranges.amazonaws.com/ip-ranges.json) | 只用 `CHIME_MEETINGS` 服务，排除 EC2 等租户地址 | AWS、Amazon |
+| [GitHub](https://api.github.com/meta) | web、api、git、packages，剔除和 Pages 及共享入口重叠的范围 | GitHub、Microsoft、Developer |
+| [Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges) | 全球版端点 1、2、11、12、31、46、56、64，Teams 仅取 11 和 12 | Microsoft、Microsoft Teams、Communication（仅 Teams） |
+| [Cisco Webex](https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services) | Webex 媒体服务表，含 Teams 互通的专用范围 | Webex、Cisco、Communication |
+| [Atlassian](https://ip-ranges.atlassian.com/) | 商业服务入口，排除仅出口的地址 | Atlassian |
+| Zoom Meetings [IPv4](https://assets.zoom.us/docs/ipranges/ZoomMeetings.txt) · [IPv6](https://assets.zoom.us/docs/ipranges/ZoomMeetings-IPv6.txt) | 客户端访问会议服务的目标 | Zoom、Communication |
+| [Anthropic](https://platform.claude.com/docs/en/api/ip-addresses) | inbound 列表，排除工具出口和退役地址 | Anthropic、AI Intl |
+| [Telegram](https://core.telegram.org/resources/cidr.txt) | 官方双栈列表 | Telegram、Social Intl、Communication |
+| [Stripe](https://stripe.com/files/ips/ips_api.json) | API 目标，不含 Webhook | Stripe、Payments Intl、Finance |
+| [公共 DNS](../tools/dns_policy.py) | 国内、Google、Cloudflare、Quad9 的固定解析地址。地址可由多种 DNS 协议共用 | 国内地址归 DNS CN，国际地址归 DNS Intl、DoH、DoT。Google 和 Cloudflare 各自收录自家地址 |
+
+- **直连**。China-Native 包含本土服务的目标地址，Foreign Direct 包含外国企业中国区服务地址。China 合并这两组与全国地理网段。国家库不会向下灌入任一细则。
+- **品牌和用途**。品牌合并已登记的产品及地区地址。按用途只汇入相应服务的地址，例如 Google Meet 进入通信，Google 的其余品牌网段不跟入。国内规则优先于品牌规则。
+- **放行与拦截**。仅使用确认的匹配条件。共享地址不整段放行或拒绝。`DNS Hijacking` 内的异常应答地址仅供解析器过滤。
+- **每日刷新**。平台地址快照和元数据在 [platform-ips](../.ruleset/cache/platform-ips/)。保留规范化地址、源 URL、原文与快照各自的 SHA-256 和时间。某项服务任一地址族条数缩减超过 20% 或拉取失败时，最多沿用 14 天内校验通过的快照。缓存缺损或过期将阻止发布。
 - **AI provider 等上游 IP**：保存在 `.ruleset/ai-ip-candidates.json` 供追踪和复核，目前是候选，不自动进入 OpenAI、Anthropic 或其他正式平台规则。社区规则只提供发现线索；需要能追溯的官方用途、平台端点和有效性依据，才可转为正式项。
 - **ASN**：仅作为查询字段，不因同一 ASN 出现一个已确认 IP，就把整个 ASN 网段扩展到某个平台规则。
 - **一次 DNS 解析结果**：只是一时观测，不永久写入平台 IP 规则。IP 不做 ICMP ping 死活判定；ping 不通既不能证明 IP 已死，也不能证明域名不可用。没有可靠端口和授权时不做端口扫描。
@@ -56,7 +76,7 @@ IP 候选不会静默并入正式规则。当前候选清单保留来源、提�
 
 1. 从 build manifest 读取 China CIDR 使用的上游提交，下载 `text/cn.txt` 及该提交下的数据库文件。
 2. 检查上游校验和、CIDR 规范性、重复项、IPv4/IPv6 完整性和数量变化；失败即停止正式构建，不覆盖最后一次成功缓存。
-3. 将国家 CIDR 放入 `China`，将平台目标地址放入对应细则，再按分类成员关系汇总到八类。域名与 IP 分别计数，汇总条数为两者相加。
+3. 将国家 CIDR 放入 `China`，将平台目标地址放入对应细则，再按分类成员关系汇总到品牌、用途和地区。域名与 IP 分别计数，汇总条数为两者相加。
 4. 对有 IP 成员的客户端产物，域名规则排在 IP 规则之前。不会把 IP 条目排序到域名段中间。
 5. 用 Mihomo 编译器生成 MRS、用 sing-box 编译器生成 SRS，再反向解码比对域名集合与 IP 覆盖范围；编译器合并相邻 CIDR 不算丢失，范围扩大或缩小均失败；文本/YAML 格式按客户端语法生成，并验证规则集合、计数及顺序。
 6. 最后生成 README、完整索引、文件计数、缓存和 Geo manifest；任一关键校验失败，Actions 不发布本轮产物。
@@ -72,7 +92,7 @@ IP 候选不会静默并入正式规则。当前候选清单保留来源、提�
 | Egern `.yaml` | 一个 `.yaml` 文件 | `domain_set`、`domain_suffix_set` 在前，`ip_cidr_set` 在后 |
 | sing-box `.json` + `.srs` | 一份 JSON 源和一份 SRS 二进制 | 两份都是 sing-box 的既定发布产物，均包含域名与 IP；SRS 由 JSON 编译并做往返核验 |
 
-除 MRS 的类型拆分和 sing-box 本身要求的 JSON/SRS 双产物外，不会为同一客户端额外造一种备用格式。APNs 同样遵循这条规则：`.list`/`.lsr`/`.yaml`/sing-box 文件各自合并域名与 IP；Mihomo/Stash 使用 `APNs.mrs` 与 `APNs-IP.mrs`。MRS 不支持 APNs 输入中的 `DOMAIN-KEYWORD`，这条差异写入 `.ruleset/apns-report.json`，不会静默声称已表达，也不额外生成 YAML 伴随文件。
+除 MRS 的类型拆分和 sing-box 本身要求的 JSON/SRS 双产物外，不会为同一客户端额外造一种备用格式。APNs 同样遵循这条规则：`.list`/`.lsr`/`.yaml`/sing-box 文件各自合并域名与 IP；Mihomo/Stash 使用 `APNs.mrs` 与 `APNs-IP.mrs`。当前 APNs 仅使用精确域名、推送专属后缀和网段，MRS 可以表达全部条目。
 
 ## 5. `no-resolve` 的边界
 

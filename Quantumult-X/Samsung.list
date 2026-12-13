@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 21
+# Rule Count: 25
 
 host-suffix,galaxyappstore.com,proxy
 host-suffix,galaxymobile.jp,proxy
@@ -10,12 +10,16 @@ host-suffix,knoxemm.com,proxy
 host-suffix,ospserver.net,proxy
 host-suffix,samsung,proxy
 host-suffix,samsung.com,proxy
+host-suffix,samsung.com.cn,proxy
 host-suffix,samsungapps.com,proxy
 host-suffix,samsungcloud.com,proxy
+host-suffix,samsungcloudcn.com,proxy
 host-suffix,samsungconsent.com,proxy
 host-suffix,samsungdm.com,proxy
+host-suffix,samsungeshop.com.cn,proxy
 host-suffix,samsunggalaxyfriends.com,proxy
 host-suffix,samsunghealth.com,proxy
+host-suffix,samsunghealthcn.com,proxy
 host-suffix,samsungiotcloud.com,proxy
 host-suffix,samsungiots.com,proxy
 host-suffix,samsungknox.com,proxy

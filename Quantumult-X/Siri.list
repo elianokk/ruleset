@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 6
+
+host,guzzoni-apple-com.v.aaplimg.com,proxy
+host,guzzoni.apple.com,proxy
+host,guzzoni.smoot.apple.com,proxy
+host-suffix,applesiri.cn,proxy
+host-suffix,siri.apple.com,proxy
+host-suffix,siri.com,proxy

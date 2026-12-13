@@ -104,7 +104,6 @@ def render(root: Path, mihomo: Path | None, singbox: Path | None, roundtrip=True
             domain_path = folder / 'APNs.mrs'
             ip_path = folder / 'APNs-IP.mrs'
             # MRS stores one match behavior per file, so retain the requested two-file form.
-            # MRS cannot encode DOMAIN-KEYWORD; that one advanced item remains visible in the report.
             if not skip_compile:
                 if client == 'Mihomo':
                     compile_mrs(mihomo, 'APNs', sorted(exact), sorted(suffix), domain_path, roundtrip=roundtrip)

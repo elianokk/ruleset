@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+host,init.ess.apple.com,proxy
+host-suffix,imessage.tv,proxy
+host-suffix,iphoneimessage.com,proxy

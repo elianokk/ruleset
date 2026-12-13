@@ -6,12 +6,11 @@
         "identity.apple.com"
       ],
       "domain_suffix": [
-        "akadns.net",
+        "courier-push-apple.com.akadns.net",
+        "push-apple.com.akadns.net",
         "push.apple.com"
       ],
-      "domain_keyword": [
-        "apple.com.edgekey.net"
-      ],
+      "domain_keyword": [],
       "ip_cidr": [
         "17.57.144.0/22",
         "17.188.20.0/23",

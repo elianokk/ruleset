@@ -1,0 +1,13 @@
+{
+  "source_url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
+  "platform": "AWS",
+  "category": "Brand Services",
+  "purpose": "client-to-service destination",
+  "count": 2,
+  "sha256": "b379324df27ca9e46580d31ae625b8a728e98cee1629d89ec07da050b2856525",
+  "upstream_sha256": {
+    "https://ip-ranges.amazonaws.com/ip-ranges.json": "5b02c5a29ce5477dc3d2088e6bce94082e171258641f95bf4ee3d39df034663e"
+  },
+  "fetched_at_utc": "2026-12-13T13:02:40.087375+00:00",
+  "mode": "fresh"
+}

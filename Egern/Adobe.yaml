@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 121
+# Rule Count: 122
 
 domain_suffix_set:
   - 10xfotolia.com
@@ -22,6 +22,7 @@ domain_suffix_set:
   - adobeccstatic.com
   - adobecontent.io
   - adobecreativityawards.com
+  - adobedc.cn
   - adobedc.net
   - adobedemo.com
   - adobedtm.com

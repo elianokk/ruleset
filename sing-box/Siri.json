@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "guzzoni-apple-com.v.aaplimg.com",
+        "guzzoni.apple.com",
+        "guzzoni.smoot.apple.com"
+      ],
+      "domain_suffix": [
+        "applesiri.cn",
+        "siri.apple.com",
+        "siri.com"
+      ]
+    }
+  ]
+}

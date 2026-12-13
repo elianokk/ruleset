@@ -14,6 +14,7 @@
 | Country.mmdb / GeoIP.dat | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip)；上游数据与组件许可按其仓库说明执行 | Country-without-asn.mmdb 与增强版 geoip.dat；提交和校验摘要见 [Geo manifest](Geo/manifest.json) |
 | ASN.mmdb | [DB-IP Lite ASN](https://db-ip.com/db/download/ip-to-asn-lite)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 官方月度 ASN Lite 文件；IP Geolocation and ASN data by DB-IP |
 | China IPv4/IPv6 CIDR | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) 的锁定提交 `text/cn.txt` | 同一构建来源提交与文件 SHA-256 保存在 `.ruleset/cache/loyalsoldier-cn-cidrs.json` |
+| 服务目标 IP 与产品入口 | [厂商来源与范围](docs/IP-SOURCES.md) · [产品依据](.ruleset/registry/business-catalog.json) | 仅整理服务目标地址及归属依据，第三方资料权利归各自权利人。 |
 | GeoSite | [本仓库规则](CATALOG.md) | 与八个客户端使用同一份最终集合生成，组件授权分别沿用 |
 | PCDN | [组件授权与必要署名](licenses/pcdn/NOTICE.md) | 组件许可证与必要署名单独保留，订阅规则只包含规则内容 |
 | 图标 | [图标索引](icons/icons.json) | 各图标权利归权利人；上传者的用途说明见下文 |

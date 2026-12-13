@@ -3,6 +3,7 @@ import json, re, collections, shutil
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from resolver import Source
+from build import valid_host
 from review import load as load_review, apply_domains
 from classification_guard import find_unexplained_shrink, read_canonical_snapshot
 import service_map as sm
@@ -45,15 +46,19 @@ native_ids = s.resolve('geolocation-cn')
 for brand in BRANDS:
     excluded_roots.update(brand.get('exclude_roots', []))
 
-def eligible(r):
-    return not (r.id in native_ids or set(r.attrs) & {'cn', 'ads', 'telemetry'} or r.value.endswith('.cn')
-                or r.value == 'ooklaserver.net' or r.value in reviewed_direct or under_roots(r.value, excluded_roots))
+def eligible(r, *, global_scope=False):
+    if set(r.attrs) & {'ads', 'telemetry'} or r.value == 'ooklaserver.net' or under_roots(r.value, excluded_roots):
+        return False
+    return global_scope or not (r.id in native_ids or 'cn' in r.attrs or r.value.endswith('.cn') or r.value in reviewed_direct)
 
 def brand_ids(brand):
     ids = set(s.resolve(brand['source_tag']))
     for tag in brand.get('exclude_tags', []):
         ids.difference_update(s.resolve(tag))
-    return {rid for rid in ids if eligible(s.rules[rid])}
+    # Region is a routing choice, not a reason to lose a known brand domain.
+    # A second @cn declaration must not reintroduce the same tagged ad host.
+    blocked = {s.rules[i].value for i in ids if set(s.rules[i].attrs) & {'ads', 'telemetry'}}
+    return {i for i in ids if eligible(s.rules[i], global_scope=True) and s.rules[i].value not in blocked}
 
 def normalize(r):
     if r.kind == 'domain': return ('suffix', r.value)
@@ -257,20 +262,24 @@ for product in BRAND_PRODUCTS:
     if product.get('domains'):
         brand_tag = next(b['source_tag'] for b in BRANDS if b['name'] == brand)
         ids.update(i for i in s.resolve(brand_tag) if under_roots(s.rules[i].value, product['domains']))
-    ids = {i for i in ids if eligible(s.rules[i])}
+    ids = {i for i in ids if eligible(s.rules[i], global_scope=product.get('include_regional_domains', False))}
     vals, unsupported = facts(ids)
     for host in product.get('hosts', []):
         kind, value = host.get('kind'), host.get('value', '').lower().rstrip('.')
-        if kind not in {'exact', 'suffix'} or not re.fullmatch(r'(?=.{1,253}$)[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)*', value):
+        if kind not in {'exact', 'suffix'} or not valid_host(name, value):
             raise RuntimeError(f'{name} has an invalid official host selector: {host}')
         evidence_url = product.get('evidence_url', '')
         if not evidence_url.startswith('https://'):
             raise RuntimeError(f'{name} has a host selector without HTTPS evidence')
-        vals.append((kind, value, {'source': 'audited-official-host', 'url': evidence_url,
+        vals.append((kind, value, {'source': 'audited-service-host' if name == 'iMessage' else 'audited-official-host', 'url': evidence_url,
                                    'note': product.get('evidence_note', '')}))
     if not vals:
         raise RuntimeError(f'{name} has no portable source records')
     services[('Brand Services', name)].extend(vals)
+    for category in product.get('categories', []):
+        if category not in CATEGORY_NAMES:
+            raise RuntimeError(f'{name}: unknown category {category}')
+        services[(category, name)].extend(vals)
     brand_product_names[brand].add(name)
     for tag in product.get('tags', []):
         tag_display_names.setdefault(tag, name)
@@ -279,6 +288,11 @@ for product in BRAND_PRODUCTS:
                            'unsupported_records': len(unsupported),
                            'official_hosts': product.get('hosts', []),
                            'evidence_url': product.get('evidence_url')})
+
+# Zoom Meetings endpoints belong to Communication. Keep the regional route
+# separately selectable, just as for other international service categories.
+zoom_meetings, _ = facts(i for i in s.resolve('zoom') if eligible(s.rules[i]))
+CATEGORY_INLINE['Communication'].extend(zoom_meetings)
 
 # Keep curated primary memberships while reusing only records actually included
 # by each functional category. Never infer ownership from a category alone.
@@ -373,6 +387,11 @@ for name, spec in FOREIGN_CN.items():
 # still needs the CN subscription ahead of it in a first-match client.
 from regional import add_mainland
 mainland_report = add_mainland(s, BRANDS, fd_services, facts)
+# The China production gateway is explicitly listed by Apple alongside the global gateway.
+for product in BRAND_PRODUCTS:
+    if product['name'] == 'Apple Pay':
+        fd_services['Apple CN'].extend(v for v in services[('Brand Services', 'Apple Pay')]
+                                       if v[1] == 'cn-apple-pay-gateway.apple.com')
 foreign_flat=[x for vals in fd_services.values() for x in vals]
 foreign_keys={(x[0],x[1]) for x in foreign_flat}
 cn_native=[x for x in cnvals if (x[0],x[1]) not in foreign_keys and not under_roots(x[1], GLOBAL_AI_ROOTS)]
@@ -545,26 +564,37 @@ for brand in BRANDS:
     ids = brand_ids(brand)
     vals, unsupported = facts(ids)
     members = set(brand.get('members', [])) | brand_product_names[name]
+    # Region rules stay independently routable, even when covered by a global subscription.
+    regions = set(brand.get('regional_members', []))
+    if name + ' CN' in fd_services:
+        regions.add(name + ' CN')
+    members.update(regions)
     missing_members = sorted(member for member in members if not all_facts.get(member))
     if missing_members:
         raise RuntimeError(f'{name} brand bundle references missing product rules: {missing_members}')
     for member in sorted(members):
         vals.extend(all_facts[member])
+    if name == 'Apple':
+        from apns import load as load_apns
+        push = load_apns()
+        for source_kind, kind in [('DOMAIN', 'exact'), ('DOMAIN-SUFFIX', 'suffix')]:
+            vals.extend((kind, host, {'source': 'apns.txt'}) for host in sorted(push[source_kind]))
+        members.add('APNs')
     if not vals:
         raise RuntimeError(f'{name} brand bundle has no portable source records')
     all_facts[name] = vals
-    represented = {v[2]['source'] for member in members for v in all_facts[member]}
+    represented = {v[2]['source'] for member in members for v in all_facts.get(member, [])}
     candidates = sorted(child for child, _, _ in s.includes[root_tag]
                         if child not in represented and ids.intersection(s.resolve(child)))
     brand_reports.append({'name': name, 'source_tag': root_tag, 'source_records': len(ids),
-                          'product_candidates': candidates,
-                          'unsupported_records': len(unsupported), 'products': sorted(members)})
+                          'product_candidates': candidates, 'regional_members': sorted(regions),
+                          'unsupported_records': len(unsupported), 'unsupported': unsupported, 'products': sorted(members)})
 company_tags = {child for child, _, _ in s.includes['category-companies']}
 coverage = {'brands': brand_reports, 'company_tags': sorted(company_tags),
             'brand_candidates': sorted(company_tags - BRAND_NAMES_BY_TAG.keys()),
             'category_candidates': sorted(t for t in s.direct if t.startswith('category-')
                                           and t != 'category-stun' and not any(t in names for names in CATEGORY_SOURCES.values()))}
-(out / 'brand-coverage.json').write_text(json.dumps(coverage, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+(out / 'brand-coverage.json').write_text(json.dumps(coverage, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
 
 pending_canonical = {}
 for name, vals in sorted(all_facts.items()):
@@ -591,7 +621,7 @@ shrink_report = find_unexplained_shrink(previous_canonical, current_canonical)
                 'removed_files': len(shrink_report),
                 'removed_facts': sum(item['removed_count'] for item in shrink_report),
                 'items': shrink_report}, ensure_ascii=False, indent=2) + '\n',
-    encoding='utf-8',
+    encoding='utf-8', newline='\n',
 )
 if shrink_report:
     raise RuntimeError('classification would remove existing canonical facts; see .ruleset/classification-shrink-report.json')
@@ -599,11 +629,11 @@ for filename, content in pending_canonical.items():
     (canon / filename).write_bytes(content)
 
 
-(out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+(out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8', newline='\n')
 expected_canonical={row['path'].split('/',1)[1] for row in manifest}
 for stale in canon.glob('*.canonical.txt'):
     if stale.name not in expected_canonical: stale.unlink()
-(out/'all-facts.json').write_text(json.dumps(all_facts,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
+(out/'all-facts.json').write_text(json.dumps(all_facts,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8', newline='\n')
 cn_source_tags={s.rules[rid].source for rid in cn_ids if not s.rules[rid].source.startswith(('category-', 'geolocation-'))}
 source_dispositions=[]
 for tag in sorted(s.direct):
@@ -642,7 +672,7 @@ for tag in sorted(s.direct):
     else:
         disposition='outside-configured-category-and-direct-scope'
     source_dispositions.append({'source_tag':tag,'upstream_records':len(s.direct[tag]),'categories':sorted(categories), 'output_names':sorted(output_names), 'disposition':disposition})
-(out/'source-dispositions.json').write_text(json.dumps(source_dispositions,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+(out/'source-dispositions.json').write_text(json.dumps(source_dispositions,ensure_ascii=False,indent=2)+'\n',encoding='utf-8', newline='\n')
 # Explain every empty output; absence in configured sources is not proof of absence in reality.
 status_by_name = collections.defaultdict(list)
 for item in requested_status + added_status:
@@ -737,6 +767,6 @@ empty_status_legend = {
     'category_member_build_failures':[x for x in added_status if x.get('discovery') == 'source-category member' and x.get('status') != 'generated'],
     'source_lineage':'v2fly_family','source_evidence':'pinned-commit-and-line',
     'note':'All category-* files are parsed and expanded; category-only inline records remain in aggregates, and every named source file receives an explicit disposition. selector_record_hits can overlap across selectors and is not a unique-domain count.'
-},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+},ensure_ascii=False,indent=2)+'\n',encoding='utf-8', newline='\n')
 print(json.dumps({'generated':sum(r['status']=='generated' for r in manifest),'canonical_entries':len(manifest),'parse_errors':len(s.errors),'categories_scanned':sum(n.startswith('category-') for n in s.direct)},ensure_ascii=False))
 if s.errors: raise RuntimeError('upstream contains unsupported/invalid syntax; refusing publication')

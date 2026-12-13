@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "apps.mzstatic.com",
+        "iosapps.itunes.apple.com",
+        "osxapps.itunes.apple.com"
+      ],
+      "domain_suffix": [
+        "app-store.wang",
+        "appe-store.com",
+        "apple-appstore.cn",
+        "appleappstore.cn",
+        "appleappstore.net",
+        "appleappstore.tv",
+        "apps.apple.com",
+        "appsto.re",
+        "appstore.co.id",
+        "appstore.hk",
+        "appstore.my",
+        "appstore.ph",
+        "appstoreapple.cn",
+        "asto.re",
+        "tvappstore.net"
+      ]
+    }
+  ]
+}

@@ -56,15 +56,16 @@ def audit(scopes, brands, previous, dead, blockers=()):
 def check_routing(directory):
     # These are end-to-end routing contracts, independent of catalog membership.
     required = {
+        'Zoom': {'zoom.com.cn'}, 'Zoom CN': {'zoom.com.cn'}, 'Apple': {'apple.com.cn', 'push.apple.com', 'beatsbydre.com', 'apps.apple.com', 'shazam.com'},
         'Amazon': {'twitch.tv'}, 'Microsoft': {'linkedin.com'}, 'Meta': {'messenger.com', 'm.me'},
-        'Communication': {'telegram.org', 'whatsapp.com', 'discord.com', 'slack.com', 'line.me'},
+        'Communication': {'telegram.org', 'whatsapp.com', 'discord.com', 'slack.com', 'line.me', 'zoom.us', 'webex.com'},
         'Gitlab': {'gitlab-assets.oss-cn-hongkong.aliyuncs.com'},
         'China': {'airbnb.cn', 'miniso.com', 'aliyuncs.com'},
         'China-Native': {'airbnb.cn', 'miniso.com', 'aliyuncs.com'},
     }
     excluded = {
         'NVIDIA': {'huggingface.co'}, 'Cloudflare': {'workers.dev', 'pages.dev', 'r2.dev'},
-        'Communication': {'ton.org', 'toncenter.com'}, 'Zoom': {'zoom.com.cn'},
+        'Communication': {'ton.org', 'toncenter.com'}, 'Apple': {'unrelated.akadns.net'},
         'E-commerce': {'airbnb.cn', 'miniso.com'}, 'ByteDance': {'tiktok.com'},
     }
     scopes = read_scopes(directory, required.keys() | excluded.keys())

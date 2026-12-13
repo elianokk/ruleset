@@ -7,8 +7,8 @@
     "DOMAIN-WILDCARD": 0,
     "DOMAIN-REGEX": 0
   },
-  "removed_from_other_rulesets": 36,
-  "affected_rulesets": 18,
+  "removed_from_other_rulesets": 37,
+  "affected_rulesets": 19,
   "removed_by_ruleset": {
     "AI Intl": {
       "exact": 4,
@@ -44,6 +44,11 @@
       "exact": 0,
       "suffix": 5,
       "total": 5
+    },
+    "Cloudflare": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
     },
     "Cloudflare CN": {
       "exact": 0,

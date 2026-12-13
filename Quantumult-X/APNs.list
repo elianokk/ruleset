@@ -1,12 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/12
+# Updated: 2026/12/13
 # Rule Count: 13
 
 host,identity.apple.com,direct
-host-suffix,akadns.net,direct
+host-suffix,courier-push-apple.com.akadns.net,direct
+host-suffix,push-apple.com.akadns.net,direct
 host-suffix,push.apple.com,direct
-host-keyword,apple.com.edgekey.net,direct
 ip-cidr,17.57.144.0/22,direct,no-resolve
 ip-cidr,17.188.20.0/23,direct,no-resolve
 ip-cidr,17.188.128.0/18,direct,no-resolve

@@ -1,14 +1,16 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 59
+# Rule Count: 62
 
 DOMAIN,nvidia.custhelp.com
 DOMAIN,nvidia.tt.omtrdc.net
+DOMAIN-SUFFIX,geforce.cn
 DOMAIN-SUFFIX,geforce.co.kr
 DOMAIN-SUFFIX,geforce.co.uk
 DOMAIN-SUFFIX,geforce.com
 DOMAIN-SUFFIX,geforce.com.tw
+DOMAIN-SUFFIX,gputechconf.cn
 DOMAIN-SUFFIX,gputechconf.co.kr
 DOMAIN-SUFFIX,gputechconf.com
 DOMAIN-SUFFIX,gputechconf.com.au
@@ -20,6 +22,7 @@ DOMAIN-SUFFIX,nvidia.asia
 DOMAIN-SUFFIX,nvidia.at
 DOMAIN-SUFFIX,nvidia.be
 DOMAIN-SUFFIX,nvidia.ch
+DOMAIN-SUFFIX,nvidia.cn
 DOMAIN-SUFFIX,nvidia.co.at
 DOMAIN-SUFFIX,nvidia.co.in
 DOMAIN-SUFFIX,nvidia.co.jp

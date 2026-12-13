@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 117
+# Rule Count: 158
 
 DOMAIN,cisco.evergage.com
 DOMAIN,ciscolivehls-i.akamaihd.net
@@ -21,7 +21,9 @@ DOMAIN-SUFFIX,ccna5.net
 DOMAIN-SUFFIX,cisco
 DOMAIN-SUFFIX,cisco-returns.com
 DOMAIN-SUFFIX,cisco-warrantyfinder.com
+DOMAIN-SUFFIX,cisco.cn
 DOMAIN-SUFFIX,cisco.com
+DOMAIN-SUFFIX,cisco.com.cn
 DOMAIN-SUFFIX,cisco.mobi
 DOMAIN-SUFFIX,ciscoccservice.com
 DOMAIN-SUFFIX,ciscoconnectcloud.com
@@ -84,6 +86,7 @@ DOMAIN-SUFFIX,mysdn.info
 DOMAIN-SUFFIX,mysdn.net
 DOMAIN-SUFFIX,netacad.com
 DOMAIN-SUFFIX,netacad.net
+DOMAIN-SUFFIX,network-auth.cn
 DOMAIN-SUFFIX,observable.net
 DOMAIN-SUFFIX,obsrvbl.com
 DOMAIN-SUFFIX,opendns.com
@@ -112,6 +115,7 @@ DOMAIN-SUFFIX,webex.co.uk
 DOMAIN-SUFFIX,webex.com
 DOMAIN-SUFFIX,webex.com.au
 DOMAIN-SUFFIX,webex.com.br
+DOMAIN-SUFFIX,webex.com.cn
 DOMAIN-SUFFIX,webex.com.hk
 DOMAIN-SUFFIX,webex.com.mx
 DOMAIN-SUFFIX,webex.de
@@ -120,3 +124,40 @@ DOMAIN-SUFFIX,webex.fr
 DOMAIN-SUFFIX,whyiwantciscotelepresence.com
 DOMAIN-SUFFIX,wifi-mx.com
 DOMAIN-SUFFIX,youtubecisco.com
+IP-CIDR,4.144.190.0/24,no-resolve
+IP-CIDR,4.152.180.0/24,no-resolve
+IP-CIDR,4.152.214.0/24,no-resolve
+IP-CIDR,4.158.208.0/24,no-resolve
+IP-CIDR,4.175.120.0/24,no-resolve
+IP-CIDR,20.50.235.0/24,no-resolve
+IP-CIDR,20.53.87.0/24,no-resolve
+IP-CIDR,20.57.87.0/24,no-resolve
+IP-CIDR,20.68.154.0/24,no-resolve
+IP-CIDR,20.76.127.0/24,no-resolve
+IP-CIDR,20.108.99.0/24,no-resolve
+IP-CIDR,20.120.238.0/23,no-resolve
+IP-CIDR,23.89.0.0/16,no-resolve
+IP-CIDR,40.119.234.0/24,no-resolve
+IP-CIDR,44.234.52.192/26,no-resolve
+IP-CIDR,48.202.19.0/24,no-resolve
+IP-CIDR,52.232.210.0/24,no-resolve
+IP-CIDR,62.109.192.0/18,no-resolve
+IP-CIDR,64.68.96.0/19,no-resolve
+IP-CIDR,66.163.32.0/19,no-resolve
+IP-CIDR,69.26.160.0/19,no-resolve
+IP-CIDR,114.29.192.0/19,no-resolve
+IP-CIDR,144.196.0.0/16,no-resolve
+IP-CIDR,150.253.128.0/17,no-resolve
+IP-CIDR,163.129.0.0/17,no-resolve
+IP-CIDR,170.72.0.0/16,no-resolve
+IP-CIDR,170.133.128.0/18,no-resolve
+IP-CIDR,172.194.164.0/24,no-resolve
+IP-CIDR,173.39.224.0/19,no-resolve
+IP-CIDR,173.243.0.0/20,no-resolve
+IP-CIDR,207.182.160.0/19,no-resolve
+IP-CIDR,209.197.192.0/19,no-resolve
+IP-CIDR,210.4.192.0/20,no-resolve
+IP-CIDR,216.151.128.0/19,no-resolve
+IP-CIDR6,2402:2500::/34,no-resolve
+IP-CIDR6,2607:fcf0::/34,no-resolve
+IP-CIDR6,2a00:a640::/34,no-resolve

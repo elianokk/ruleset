@@ -1,16 +1,21 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 1361
+# Rule Count: 1465
 
 host,apple-relay.cloudflare.com,proxy
 host,apple-relay.fastly-edge.com,proxy
 host,appleworldwidedeveloper.hb-api.omtrdc.net,proxy
 host,appleworldwidedeveloper.sc.omtrdc.net,proxy
 host,beatselectronicsllc.tt.omtrdc.net,proxy
+host,cl2.apple.com.edgekey.net.globalredir.akadns.net,proxy
+host,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net,proxy
+host,images.apple.com.edgekey.net.globalredir.akadns.net,proxy
 host,notary-submissions-prod.s3-accelerate.amazonaws.com,proxy
 host,notary-submissions-prod.s3.us-west-2.amazonaws.com,proxy
 host,p-events-delivery.akamaized.net,proxy
+host,store.apple.com.edgekey.net.globalredir.akadns.net,proxy
+host,www.apple.com.edgekey.net.globalredir.akadns.net,proxy
 host-suffix,100beatscheap.com,proxy
 host-suffix,12diasdepresentesdeitunes.com,proxy
 host-suffix,12diasderegalosdeitunes.cl,proxy
@@ -45,6 +50,7 @@ host-suffix,2drdrebeats.com,proxy
 host-suffix,4beatsbydre.com,proxy
 host-suffix,5beatsbydre.com,proxy
 host-suffix,5lml.com,proxy
+host-suffix,_hap._tcp.local,proxy
 host-suffix,a0pple.net,proxy
 host-suffix,aaagradeheadphones.com,proxy
 host-suffix,aapl.tw,proxy
@@ -73,24 +79,32 @@ host-suffix,appl.com,proxy
 host-suffix,appl4e.com,proxy
 host-suffix,appla.com,proxy
 host-suffix,apple,proxy
+host-suffix,apple-appstore.cn,proxy
 host-suffix,apple-cloudkit.com,proxy
 host-suffix,apple-darwin.com,proxy
 host-suffix,apple-darwin.net,proxy
 host-suffix,apple-darwin.org,proxy
+host-suffix,apple-dns.cn,proxy
 host-suffix,apple-dns.com,proxy
+host-suffix,apple-dns.com.cn,proxy
 host-suffix,apple-dns.net,proxy
 host-suffix,apple-enews.com,proxy
 host-suffix,apple-expo.com,proxy
 host-suffix,apple-expo.eu,proxy
 host-suffix,apple-hk.com,proxy
+host-suffix,apple-ibooks.cn,proxy
+host-suffix,apple-icloud.cn,proxy
 host-suffix,apple-imac.com,proxy
 host-suffix,apple-inc.net,proxy
+host-suffix,apple-itunes.cn,proxy
 host-suffix,apple-livephotoskit.com,proxy
 host-suffix,apple-mapkit.com,proxy
+host-suffix,apple-maps.cn,proxy
 host-suffix,apple-online.com,proxy
 host-suffix,apple-pay.com,proxy
 host-suffix,apple-pay.rs,proxy
 host-suffix,apple-pay.wang,proxy
+host-suffix,apple-store.cn,proxy
 host-suffix,apple-store.net,proxy
 host-suffix,apple-store.wang,proxy
 host-suffix,apple-studies.com,proxy
@@ -106,6 +120,7 @@ host-suffix,apple.ca,proxy
 host-suffix,apple.ch,proxy
 host-suffix,apple.cl,proxy
 host-suffix,apple.cm,proxy
+host-suffix,apple.cn,proxy
 host-suffix,apple.co,proxy
 host-suffix,apple.co.cr,proxy
 host-suffix,apple.co.hu,proxy
@@ -121,6 +136,7 @@ host-suffix,apple.com.akadns.net,proxy
 host-suffix,apple.com.au,proxy
 host-suffix,apple.com.bo,proxy
 host-suffix,apple.com.br,proxy
+host-suffix,apple.com.cn,proxy
 host-suffix,apple.com.co,proxy
 host-suffix,apple.com.de,proxy
 host-suffix,apple.com.do,proxy
@@ -195,6 +211,7 @@ host-suffix,apple.xyz,proxy
 host-suffix,appleaccount.net,proxy
 host-suffix,appleafrica.com,proxy
 host-suffix,appleantilles.com,proxy
+host-suffix,appleappstore.cn,proxy
 host-suffix,appleappstore.net,proxy
 host-suffix,appleappstore.tv,proxy
 host-suffix,appleaustralia.com,proxy
@@ -210,15 +227,19 @@ host-suffix,applecare.hamburg,proxy
 host-suffix,applecare.wang,proxy
 host-suffix,applecentar.co.rs,proxy
 host-suffix,applecentar.rs,proxy
+host-suffix,applecenter.cn,proxy
+host-suffix,applecenter.com.cn,proxy
 host-suffix,applecentre.com.au,proxy
 host-suffix,applecentre.info,proxy
 host-suffix,appleclassicipod.com,proxy
 host-suffix,appleclub.com.hk,proxy
 host-suffix,applecom.com,proxy
 host-suffix,applecomputer-imac.com,proxy
+host-suffix,applecomputer.cn,proxy
 host-suffix,applecomputer.co.in,proxy
 host-suffix,applecomputer.co.nz,proxy
 host-suffix,applecomputer.com,proxy
+host-suffix,applecomputer.com.cn,proxy
 host-suffix,applecomputer.com.hk,proxy
 host-suffix,applecomputer.com.tw,proxy
 host-suffix,applecomputer.hu,proxy
@@ -229,6 +250,8 @@ host-suffix,applecomputers.co.nz,proxy
 host-suffix,applecoronavirus.com,proxy
 host-suffix,appledarwin.com,proxy
 host-suffix,appledarwin.net,proxy
+host-suffix,appledns.cn,proxy
+host-suffix,appledns.com.cn,proxy
 host-suffix,appleenews.com,proxy
 host-suffix,appleexpo.eu,proxy
 host-suffix,appleexpo.info,proxy
@@ -239,6 +262,7 @@ host-suffix,applefinalcutproworld.net,proxy
 host-suffix,applefinalcutproworld.org,proxy
 host-suffix,applehongkong.com,proxy
 host-suffix,applehongkong.com.hk,proxy
+host-suffix,appleicloud.cn,proxy
 host-suffix,appleid-applemx.com,proxy
 host-suffix,appleid-applemx.us,proxy
 host-suffix,appleid-iclou.com,proxy
@@ -296,11 +320,15 @@ host-suffix,applepay.info,proxy
 host-suffix,applepay.jp,proxy
 host-suffix,applepay.rs,proxy
 host-suffix,applepay.tv,proxy
+host-suffix,applepaycash.cn,proxy
+host-suffix,applepaycash.com.cn,proxy
 host-suffix,applepaycash.net,proxy
 host-suffix,applepaycash.tv,proxy
 host-suffix,applepaymerchantsupplies.info,proxy
 host-suffix,applepaysupplies.berlin,proxy
+host-suffix,applepaysupplies.cn,proxy
 host-suffix,applepaysupplies.com,proxy
+host-suffix,applepaysupplies.com.cn,proxy
 host-suffix,applepaysupplies.info,proxy
 host-suffix,applepaysupplies.net,proxy
 host-suffix,applepaysupplies.tv,proxy
@@ -316,11 +344,13 @@ host-suffix,applescreensavers.com,proxy
 host-suffix,applescript.info,proxy
 host-suffix,appleshare.info,proxy
 host-suffix,appleshop.co.uk,proxy
+host-suffix,applesiri.cn,proxy
 host-suffix,applestor.com,proxy
 host-suffix,applestore.bg,proxy
 host-suffix,applestore.cc,proxy
 host-suffix,applestore.ch,proxy
 host-suffix,applestore.cm,proxy
+host-suffix,applestore.cn,proxy
 host-suffix,applestore.co.hu,proxy
 host-suffix,applestore.co.jp,proxy
 host-suffix,applestore.co.ug,proxy
@@ -328,6 +358,7 @@ host-suffix,applestore.co.uk,proxy
 host-suffix,applestore.com,proxy
 host-suffix,applestore.com.au,proxy
 host-suffix,applestore.com.bn,proxy
+host-suffix,applestore.com.cn,proxy
 host-suffix,applestore.com.ee,proxy
 host-suffix,applestore.com.eg,proxy
 host-suffix,applestore.com.gr,proxy
@@ -361,6 +392,8 @@ host-suffix,appletips.net,proxy
 host-suffix,appletv.com,proxy
 host-suffix,appletv.fr,proxy
 host-suffix,appletv.wang,proxy
+host-suffix,appletv4.cn,proxy
+host-suffix,appletv4.com.cn,proxy
 host-suffix,applewallet.com,proxy
 host-suffix,applewallet.tv,proxy
 host-suffix,applewatch.hk,proxy
@@ -383,6 +416,7 @@ host-suffix,appstore.co.id,proxy
 host-suffix,appstore.hk,proxy
 host-suffix,appstore.my,proxy
 host-suffix,appstore.ph,proxy
+host-suffix,appstoreapple.cn,proxy
 host-suffix,appule.com,proxy
 host-suffix,appye.com,proxy
 host-suffix,apyle.com,proxy
@@ -424,8 +458,12 @@ host-suffix,beats-sale.com,proxy
 host-suffix,beats-seller.com,proxy
 host-suffix,beats-soaho.com,proxy
 host-suffix,beats1.cc,proxy
+host-suffix,beats1.cn,proxy
+host-suffix,beats1.com.cn,proxy
 host-suffix,beats1.tv,proxy
 host-suffix,beats123.com,proxy
+host-suffix,beats2.com.cn,proxy
+host-suffix,beats4.cn,proxy
 host-suffix,beats4.net,proxy
 host-suffix,beats4outlets.com,proxy
 host-suffix,beats4salecheap.com,proxy
@@ -468,6 +506,8 @@ host-suffix,beatsbydre-sell.com,proxy
 host-suffix,beatsbydre-store.com,proxy
 host-suffix,beatsbydre-studio.com,proxy
 host-suffix,beatsbydre-us.com,proxy
+host-suffix,beatsbydre.com,proxy
+host-suffix,beatsbydre.com.cn,proxy
 host-suffix,beatsbydre.jp,proxy
 host-suffix,beatsbydre2081.com,proxy
 host-suffix,beatsbydre411.com,proxy
@@ -594,6 +634,7 @@ host-suffix,beatsdreus.com,proxy
 host-suffix,beatsearbudsheadphoness.com,proxy
 host-suffix,beatselectronic.net,proxy
 host-suffix,beatselectronics.com,proxy
+host-suffix,beatsep.cn,proxy
 host-suffix,beatsep.com,proxy
 host-suffix,beatsep.net,proxy
 host-suffix,beatsfacstore.com,proxy
@@ -850,6 +891,7 @@ host-suffix,dvdstudiopro.org,proxy
 host-suffix,dvdstudiopro.us,proxy
 host-suffix,earpod.net,proxy
 host-suffix,ebookforipad.com,proxy
+host-suffix,ecgapp.com.cn,proxy
 host-suffix,ecgapp.net,proxy
 host-suffix,edu-research.org,proxy
 host-suffix,emac.co.in,proxy
@@ -861,6 +903,7 @@ host-suffix,eworld.com,proxy
 host-suffix,faceid99.com,proxy
 host-suffix,faceid99.net,proxy
 host-suffix,faceidglobal.com,proxy
+host-suffix,faceshift.cn,proxy
 host-suffix,facetime.net,proxy
 host-suffix,finalcutpro.com,proxy
 host-suffix,find-apple.com,proxy
@@ -889,6 +932,7 @@ host-suffix,hellokittybeats.com,proxy
 host-suffix,hf-iphone.com,proxy
 host-suffix,highbolt.net,proxy
 host-suffix,highdefinitionbeatsbydre.com,proxy
+host-suffix,homepod.cn,proxy
 host-suffix,hopstop.tv,proxy
 host-suffix,hotbeatsonsale.com,proxy
 host-suffix,hotmonsterbeats.com,proxy
@@ -904,12 +948,15 @@ host-suffix,ibook.net,proxy
 host-suffix,ibookpartner.com,proxy
 host-suffix,ibooksauthor.com,proxy
 host-suffix,ichat.co.in,proxy
+host-suffix,icloud-apple.cn,proxy
 host-suffix,icloud-content.com,proxy
+host-suffix,icloud-content.com.cn,proxy
 host-suffix,icloud-isupport.com,proxy
 host-suffix,icloud-sandbox.com,proxy
 host-suffix,icloud.ch,proxy
 host-suffix,icloud.com,proxy
 host-suffix,icloud.com.akadns.net,proxy
+host-suffix,icloud.com.cn,proxy
 host-suffix,icloud.com.edgekey.net,proxy
 host-suffix,icloud.de,proxy
 host-suffix,icloud.ee,proxy
@@ -920,6 +967,7 @@ host-suffix,icloud.ie,proxy
 host-suffix,icloud.is,proxy
 host-suffix,icloud.jp,proxy
 host-suffix,icloud.lv,proxy
+host-suffix,icloud.net.cn,proxy
 host-suffix,icloud.om,proxy
 host-suffix,icloud.org,proxy
 host-suffix,icloud.pt,proxy
@@ -929,6 +977,7 @@ host-suffix,icloud.si,proxy
 host-suffix,icloud.sk,proxy
 host-suffix,icloud.vn,proxy
 host-suffix,icloudads.net,proxy
+host-suffix,icloudapple.cn,proxy
 host-suffix,icloudbox.net,proxy
 host-suffix,icloudbrowser.net,proxy
 host-suffix,icloude.com,proxy
@@ -969,6 +1018,7 @@ host-suffix,imovie.eu,proxy
 host-suffix,imoviegallery.com,proxy
 host-suffix,imoviestage.com,proxy
 host-suffix,indiaipad.com,proxy
+host-suffix,insidear.cn,proxy
 host-suffix,insidemacintosh.com,proxy
 host-suffix,ioffergift.com,proxy
 host-suffix,ios-icloud.com,proxy
@@ -994,6 +1044,7 @@ host-suffix,ipadmini.com.lk,proxy
 host-suffix,ipadmini.lk,proxy
 host-suffix,ipadpro.buzz,proxy
 host-suffix,iphine.com,proxy
+host-suffix,iphone-8.com.cn,proxy
 host-suffix,iphone-cd.com,proxy
 host-suffix,iphone-cn.com,proxy
 host-suffix,iphone-sh.com,proxy
@@ -1050,6 +1101,7 @@ host-suffix,ipod.co.uk,proxy
 host-suffix,ipod.co.za,proxy
 host-suffix,ipod.com,proxy
 host-suffix,ipod.com.au,proxy
+host-suffix,ipod.com.cn,proxy
 host-suffix,ipod.com.fr,proxy
 host-suffix,ipod.com.hk,proxy
 host-suffix,ipod.com.sg,proxy
@@ -1086,6 +1138,7 @@ host-suffix,itools.info,proxy
 host-suffix,itun.es,proxy
 host-suffix,itunbes.com,proxy
 host-suffix,ituneas.com,proxy
+host-suffix,itunes-apple.cn,proxy
 host-suffix,itunes-apple.com.akadns.net,proxy
 host-suffix,itunes-radio.net,proxy
 host-suffix,itunes.ca,proxy
@@ -1098,6 +1151,7 @@ host-suffix,itunes.org,proxy
 host-suffix,itunes.rio,proxy
 host-suffix,itunes.us,proxy
 host-suffix,itunes12days.com,proxy
+host-suffix,itunesapple.cn,proxy
 host-suffix,itunesessentials.com,proxy
 host-suffix,itunesfestivals.com,proxy
 host-suffix,itunesiradio.com,proxy
@@ -1105,7 +1159,9 @@ host-suffix,ituneslatino.com,proxy
 host-suffix,ituneslogin.net,proxy
 host-suffix,itunesmatch.com,proxy
 host-suffix,itunesparty.com,proxy
+host-suffix,itunesradio.cn,proxy
 host-suffix,itunesradio.com,proxy
+host-suffix,itunesradio.com.cn,proxy
 host-suffix,itunesradio.rio,proxy
 host-suffix,itunesradio.tv,proxy
 host-suffix,itunesradio.tw,proxy
@@ -1122,6 +1178,8 @@ host-suffix,jkbeats.com,proxy
 host-suffix,kobbeatssbydredk.com,proxy
 host-suffix,latticedata.com,proxy
 host-suffix,launchpad.wang,proxy
+host-suffix,livephotos.cn,proxy
+host-suffix,livephotos.com.cn,proxy
 host-suffix,livephotos.tv,proxy
 host-suffix,lojaiphone.com.br,proxy
 host-suffix,lovebeatsdr.com,proxy
@@ -1138,10 +1196,12 @@ host-suffix,macbook.co,proxy
 host-suffix,macbook.hk,proxy
 host-suffix,macbook.tw,proxy
 host-suffix,macbook.wang,proxy
+host-suffix,macbookair.cn,proxy
 host-suffix,macbookair.co.kr,proxy
 host-suffix,macbookair.co.uk,proxy
 host-suffix,macbookair.com,proxy
 host-suffix,macbookair.com.au,proxy
+host-suffix,macbookair.com.cn,proxy
 host-suffix,macbookair.com.es,proxy
 host-suffix,macbookair.es,proxy
 host-suffix,macbookair.hk,proxy
@@ -1292,6 +1352,8 @@ host-suffix,quicktime.eu,proxy
 host-suffix,quicktime.net,proxy
 host-suffix,quicktime.tv,proxy
 host-suffix,researchandcare.org,proxy
+host-suffix,researchkit.cn,proxy
+host-suffix,researchkit.com.cn,proxy
 host-suffix,researchkit.hk,proxy
 host-suffix,researchkit.net,proxy
 host-suffix,researchkit.org,proxy
@@ -1316,6 +1378,8 @@ host-suffix,studiobeatsbydrdre.com,proxy
 host-suffix,sustainthesound.com,proxy
 host-suffix,sverigebeatsbydrdre.com,proxy
 host-suffix,swift.org,proxy
+host-suffix,swiftui.cn,proxy
+host-suffix,swiftui.com.cn,proxy
 host-suffix,szcheapmonsterheadphones.com,proxy
 host-suffix,texture.com,proxy
 host-suffix,the-monster-beats.com,proxy
@@ -1356,11 +1420,51 @@ host-suffix,wwwipodlounge.com,proxy
 host-suffix,wwwitunes.com,proxy
 host-suffix,wwwlapple.com,proxy
 host-suffix,wwwmacbookair.com,proxy
+host-suffix,xn--czrs0t4phtr3a.cn,proxy
+host-suffix,xn--fiqs8sxootzz.cn,proxy
 host-suffix,xn--fiqs8sxootzz.xn--hxt814e,proxy
 host-suffix,xn--gtvq61aiijy0b.xn--hxt814e,proxy
 host-suffix,xn--gtvz22d.wang,proxy
 host-suffix,xn--gtvz22d.xn--hxt814e,proxy
 host-suffix,xn--hxtr4rozx.xn--czr694b,proxy
 host-suffix,xn--kput3imi374g.xn--hxt814e,proxy
+host-suffix,xn--ohq11k7pl25iyo8a.cn,proxy
 host-suffix,xn--ruq8a011kt6y.xn--hxt814e,proxy
 host-suffix,yourmonsterbeats.com,proxy
+ip-cidr,17.0.0.0/8,proxy,no-resolve
+ip-cidr,17.32.214.7/32,proxy,no-resolve
+ip-cidr,17.33.192.38/32,proxy,no-resolve
+ip-cidr,17.33.193.110/32,proxy,no-resolve
+ip-cidr,17.33.194.239/32,proxy,no-resolve
+ip-cidr,17.33.200.169/32,proxy,no-resolve
+ip-cidr,17.33.201.101/32,proxy,no-resolve
+ip-cidr,17.33.202.35/32,proxy,no-resolve
+ip-cidr,17.57.144.0/22,proxy,no-resolve
+ip-cidr,17.141.128.7/32,proxy,no-resolve
+ip-cidr,17.141.128.71/32,proxy,no-resolve
+ip-cidr,17.141.128.135/32,proxy,no-resolve
+ip-cidr,17.141.128.199/32,proxy,no-resolve
+ip-cidr,17.141.129.12/32,proxy,no-resolve
+ip-cidr,17.157.96.181/32,proxy,no-resolve
+ip-cidr,17.171.78.7/32,proxy,no-resolve
+ip-cidr,17.171.78.71/32,proxy,no-resolve
+ip-cidr,17.171.78.135/32,proxy,no-resolve
+ip-cidr,17.171.78.199/32,proxy,no-resolve
+ip-cidr,17.171.79.12/32,proxy,no-resolve
+ip-cidr,17.188.20.0/23,proxy,no-resolve
+ip-cidr,17.188.128.0/18,proxy,no-resolve
+ip-cidr,17.249.0.0/16,proxy,no-resolve
+ip-cidr,17.252.0.0/16,proxy,no-resolve
+ip-cidr,60.29.205.104/32,proxy,no-resolve
+ip-cidr,60.29.205.106/32,proxy,no-resolve
+ip-cidr,60.29.205.108/32,proxy,no-resolve
+ip-cidr,101.230.204.232/32,proxy,no-resolve
+ip-cidr,101.230.204.240/32,proxy,no-resolve
+ip-cidr,101.230.204.242/32,proxy,no-resolve
+ip6-cidr,2403:300::/32,proxy,no-resolve
+ip6-cidr,2403:300:a42::/48,proxy,no-resolve
+ip6-cidr,2403:300:a51::/48,proxy,no-resolve
+ip6-cidr,2620:149::/32,proxy,no-resolve
+ip6-cidr,2620:149:a44::/48,proxy,no-resolve
+ip6-cidr,2a01:b740::/32,proxy,no-resolve
+ip6-cidr,2a01:b740:a42::/48,proxy,no-resolve

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 69
+# Rule Count: 71
 
 host-suffix,c-ij.com,proxy
 host-suffix,canon,proxy
@@ -24,6 +24,7 @@ host-suffix,canon.be,proxy
 host-suffix,canon.bg,proxy
 host-suffix,canon.ca,proxy
 host-suffix,canon.ch,proxy
+host-suffix,canon.cn,proxy
 host-suffix,canon.co.il,proxy
 host-suffix,canon.co.uk,proxy
 host-suffix,canon.co.za,proxy
@@ -31,6 +32,7 @@ host-suffix,canon.com,proxy
 host-suffix,canon.com.al,proxy
 host-suffix,canon.com.au,proxy
 host-suffix,canon.com.by,proxy
+host-suffix,canon.com.cn,proxy
 host-suffix,canon.com.cy,proxy
 host-suffix,canon.com.hk,proxy
 host-suffix,canon.com.mk,proxy

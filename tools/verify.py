@@ -1,7 +1,7 @@
 from __future__ import annotations
 import json, re, sys, hashlib
 from pathlib import Path
-from build import ROOT, STATE, CLIENTS, OUTPUT_NAME, RULE_DOMAIN_RE, safe_name, ancestors, digest_rules, FORMAT_VERSION
+from build import ROOT, STATE, CLIENTS, OUTPUT_NAME, RULE_DOMAIN_RE, safe_name, ancestors, digest_rules, FORMAT_VERSION, valid_host
 
 
 def fail(message): raise RuntimeError(message)
@@ -27,19 +27,31 @@ def main():
     binary_cache=json.loads((STATE/'compiler-input-hashes.json').read_text('utf-8'))
     from ip_rules import load_china_cidrs
     china_cidrs,china_ip_source=load_china_cidrs(offline=True)
-    china_built=expected.get('China',{})
-    if china_built.get('ip_cidr_count')!=len(china_cidrs): fail('China IP source/build count mismatch')
     if build.get('china_ip_source',{}).get('sha256')!=china_ip_source.get('sha256'): fail('China IP source snapshot metadata mismatch')
     from ip_rules import load_platform_cidrs, attach_platform_cidrs
     from build import load_rows
-    platform_networks, _ = load_platform_cidrs(offline=True)
+    platform_networks, sources = load_platform_cidrs(offline=True)
+    keys = ('source_url', 'platform', 'sha256', 'upstream_sha256', 'count')
+    def fingerprints(items):
+        return [tuple(item.get(k) for k in keys) for item in items]
+    if fingerprints(sources) != fingerprints(build.get('platform_ip_sources', [])):
+        fail('Platform IP sources differ from locked snapshots')
     platform_rows = load_rows()
+    next(r for r in platform_rows if r['name'] == 'China')['ip_cidr'] = china_cidrs
     category_counts = attach_platform_cidrs(platform_rows, platform_networks)
     if category_counts != build.get('category_ip_counts'): fail('Category IP aggregation report mismatch')
-    for ip_row in platform_rows:
-        if not ip_row.get('ip_cidr'): continue
-        obj = json.loads((ROOT/'sing-box'/(safe_name(OUTPUT_NAME.get(ip_row['name'],ip_row['name']))+'.json')).read_text('utf-8'))
-        if set(obj['rules'][0].get('ip_cidr', [])) != set(ip_row['ip_cidr']): fail('Platform/category IP source mismatch: '+ip_row['name'])
+    expected_ips = {r['output_name']: set(r.get('ip_cidr', [])) for r in platform_rows}
+    from dns_policy import DNS_IPS
+    expected_ips.update({name: set(cidrs) for name, cidrs in DNS_IPS.items() if name not in expected_ips})
+    expected_ips['APNs'] = platform_networks['APNs']
+    for name, row in expected.items():
+        cidrs = expected_ips.get(name, set())
+        ipv6 = sum(':' in v for v in cidrs)
+        counts = tuple(row.get(k, 0) for k in ('ip_cidr_count', 'ip_cidr4_count', 'ip_cidr6_count'))
+        if counts != (len(cidrs), len(cidrs) - ipv6, ipv6):
+            fail('Unexpected IP counts: ' + name)
+        if cidrs and set(payload(name).get('ip_cidr', [])) != cidrs:
+            fail('Platform/category IP source mismatch: ' + name)
     business_domains, business_metadata = load_business_allow()
     business_report=build.get('business_allow',{})
     if business_report.get('source_sha256') != business_metadata['source_sha256']: fail('Business exception snapshot mismatch')
@@ -47,9 +59,6 @@ def main():
     qx_policies=business_built.get('qx_domain_policies',{})
     report_policies={domain:entry.get('policy') for domain,entry in business_report.get('routing_decisions',{}).items()}
     if set(qx_policies)!=business_domains or qx_policies!=report_policies: fail('Business routing decisions disagree with source/audit report')
-    from dns_policy import DNS_IPS
-    for name, cidrs in DNS_IPS.items():
-        if not set(cidrs) <= set(payload(name)['ip_cidr']): fail('DNS resolver IP mismatch: '+name)
     for row in generated:
         name=row['name'];outname=OUTPUT_NAME.get(name,name);safe=safe_name(outname)
         built=expected.get(outname)
@@ -59,7 +68,7 @@ def main():
         portable=source_obj['rules'][0]
         want_exact=set(portable.get('domain',[]));want_suffix=set(portable.get('domain_suffix',[]))
         want_ip=set(portable.get('ip_cidr',[]))
-        if outname=='China' and want_ip!=set(china_cidrs): fail('China IP CIDR contents differ from the locked source')
+        if outname=='China' and not set(china_cidrs) <= want_ip: fail('China missing locked national IP ranges')
         if any(b.declared_match(d) for b in blockers for d in want_exact) or any(b.declared_match(d,suffix=True) for b in blockers for d in want_suffix):
             fail('Blocking domain reappeared in routing rules: '+outname)
         for client,ext in CLIENTS.items():
@@ -118,7 +127,7 @@ def main():
                 for line in raw_lines:
                     kind,value,*options=line.split(',')
                     if kind in {'DOMAIN','DOMAIN-SUFFIX'}:
-                        if not RULE_DOMAIN_RE.fullmatch(value): fail(f'{client}/{path.name}: malformed domain')
+                        if not valid_host(name, value): fail(f'{client}/{path.name}: malformed domain')
                     elif kind in {'IP-CIDR','IP-CIDR6'}:
                         import ipaddress
                         network=ipaddress.ip_network(value,strict=True)
@@ -128,7 +137,7 @@ def main():
                 for line in raw_lines:
                     parts=line.split(',')
                     if parts[0] in {'host','host-suffix'}:
-                        if len(parts)!=3 or parts[2] not in {'direct','proxy'} or not RULE_DOMAIN_RE.fullmatch(parts[1]): fail(f'QX malformed domain rule: {line}')
+                        if len(parts)!=3 or parts[2] not in {'direct','proxy'} or not valid_host(name, parts[1]): fail(f'QX malformed domain rule: {line}')
                     elif parts[0] in {'ip-cidr','ip6-cidr'}:
                         import ipaddress
                         if len(parts)<3 or parts[2] not in {'direct','proxy'}: fail(f'QX malformed IP rule: {line}')

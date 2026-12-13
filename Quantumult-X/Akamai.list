@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 69
+# Rule Count: 80
 
+host-suffix,accdn.com.cn,proxy
 host-suffix,ak1.net,proxy
 host-suffix,aka-ai.com,proxy
 host-suffix,aka-ai.net,proxy
@@ -11,6 +12,8 @@ host-suffix,akadeem.net,proxy
 host-suffix,akadns.com,proxy
 host-suffix,akadns.net,proxy
 host-suffix,akadns6.net,proxy
+host-suffix,akadns88.net,proxy
+host-suffix,akadns99.net,proxy
 host-suffix,akaeai.com,proxy
 host-suffix,akafms.net,proxy
 host-suffix,akagtm.org,proxy
@@ -32,6 +35,7 @@ host-suffix,akamai-thailand.com,proxy
 host-suffix,akamai-thailand.net,proxy
 host-suffix,akamai-trials.com,proxy
 host-suffix,akamai.co.kr,proxy
+host-suffix,akamai.com,proxy
 host-suffix,akamai.net,proxy
 host-suffix,akamaiedge.net,proxy
 host-suffix,akamaientrypoint.net,proxy
@@ -66,9 +70,16 @@ host-suffix,akamqi.com,proxy
 host-suffix,akastream.com,proxy
 host-suffix,akastream.net,proxy
 host-suffix,akatns.net,proxy
+host-suffix,akcdn.com.cn,proxy
+host-suffix,aptdn.net,proxy
 host-suffix,edgekey.net,proxy
+host-suffix,edgekey88.net,proxy
 host-suffix,edgesuite.net,proxy
 host-suffix,iamakamai.com,proxy
 host-suffix,iamakamai.net,proxy
+host-suffix,janrain.biz,proxy
+host-suffix,janrainservices.com,proxy
+host-suffix,skycdn.com.cn,proxy
 host-suffix,soasta-dswb.com,proxy
 host-suffix,srtcdn.net,proxy
+host-suffix,tl88.net,proxy

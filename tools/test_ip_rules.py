@@ -1,6 +1,10 @@
 from __future__ import annotations
 
 import unittest
+import json
+import tempfile
+from pathlib import Path
+from unittest.mock import patch
 
 from ip_rules import parse_cidrs
 from build import BuildError
@@ -83,6 +87,90 @@ class PlatformIPTests(unittest.TestCase):
         self.assertEqual(canonical_cidr_set(['8.8.8.0/32','8.8.8.1/32','2607:6bc0::/48']), canonical_cidr_set(['8.8.8.0/31','2607:6bc0::/48']))
         self.assertNotEqual(canonical_cidr_set(['8.8.8.0/32']),canonical_cidr_set(['8.8.8.0/31']))
         self.assertNotEqual(canonical_cidr_set(['8.8.8.0/31']),canonical_cidr_set(['8.8.8.1/32']))
+
+
+class ServiceCoverageTests(unittest.TestCase):
+    def test_brand_keeps_own_product_and_regional_networks_without_backflow(self):
+        from build import INTL_CATEGORIES
+        from ip_rules import attach_platform_cidrs
+        catalog = {'brands': [{'name': 'Brand', 'members': ['Product']}], 'products': []}
+        rows = [{'name': c, 'categories': [c]} for c in INTL_CATEGORIES]
+        rows += [{'name': 'Brand', 'categories': ['Brand Bundles', 'CDN']},
+                 {'name': 'CDN', 'categories': ['CDN']},
+                 {'name': 'Product', 'categories': ['Brand Services', 'Communication']},
+                 {'name': 'Communication', 'categories': ['Communication']},
+                 {'name': 'Brand CN', 'categories': ['Foreign Direct']},
+                 {'name': 'China', 'categories': ['China', 'China-Native', 'Domestic aggregate'], 'ip_cidr': ['1.0.1.0/24']},
+                 {'name': 'China-Native', 'categories': ['China-Native', 'Domestic aggregate']},
+                 {'name': 'Foreign Direct', 'categories': ['Foreign Direct', 'Domestic aggregate']},
+                 {'name': 'DNS CN', 'categories': ['China-Native']}]
+        with patch('build.BUSINESS_CATALOG', catalog):
+            attach_platform_cidrs(rows, {'Brand': {'8.8.8.8/32'}, 'Product': {'9.9.9.9/32'}, 'Brand CN': {'1.2.3.4/32'}})
+        ips = {r['name']: set(r.get('ip_cidr', [])) for r in rows}
+        self.assertEqual(ips['Brand'], {'8.8.8.8/32', '9.9.9.9/32', '1.2.3.4/32'})
+        self.assertEqual(ips['Communication'], {'9.9.9.9/32'})
+        self.assertFalse(ips['CDN'])
+        self.assertEqual(ips['China-Native'], ips['DNS CN'])
+        self.assertEqual(ips['Foreign Direct'], ips['Brand CN'])
+        self.assertEqual(ips['China'], ips['DNS CN'] | {'1.0.1.0/24', '1.2.3.4/32'})
+
+    def test_apple_pay_uses_only_production_and_keeps_chinese_gateway_separate(self):
+        from ip_rules import parse_platform_cidrs
+        data = ('Listing 1. Apple Pay IP addresses and domain names for production.\n```other\n'
+                'apple-pay-gateway.apple.com (Global) 17.1.2.3/32\n'
+                'cn-apple-pay-gateway.apple.com (China Region) 60.29.205.104/32\n```\n'
+                'Listing 2. Sandbox\n```other\n17.5.6.7/32\n```')
+        self.assertEqual(parse_platform_cidrs(data, 'apple-pay'), ['17.1.2.3/32', '60.29.205.104/32'])
+        self.assertEqual(parse_platform_cidrs(data, 'apple-pay-cn'), ['60.29.205.104/32'])
+        with self.assertRaises(BuildError):
+            parse_platform_cidrs(data.replace('China Region', 'other'), 'apple-pay')
+
+    def test_google_excludes_cloud_tenants_from_both_address_families(self):
+        from ip_rules import google_services
+        def source(ip4, ip6):
+            return {'syncToken': 'version', 'prefixes': [{'ipv4Prefix': ip4}, {'ipv6Prefix': ip6}]}
+        data = {'all': source('8.8.8.0/24', '2001:4860::/32'), 'cloud': source('8.8.8.0/25', '2001:4860::/33')}
+        self.assertEqual(set(google_services(data)), {'8.8.8.128/25', '2001:4860:8000::/33'})
+        data['cloud']['syncToken'] = 'older'
+        with self.assertRaises(BuildError):
+            google_services(data)
+
+    def test_github_pages_subnet_and_other_shared_infrastructure_are_excluded(self):
+        from ip_rules import parse_platform_cidrs
+        github = {'web': ['185.199.108.0/22'], 'api': ['8.8.8.8/32'], 'git': ['1.1.1.1/32'],
+                  'packages': [], 'shared_ingress': ['1.1.1.0/24'], 'pages': ['185.199.108.153/32'], 'actions': ['9.9.9.9']}
+        self.assertEqual(parse_platform_cidrs(json.dumps(github), 'github'), ['8.8.8.8/32'])
+        aws = {'prefixes': [{'service': 'EC2', 'ip_prefix': '8.8.8.0/24'},
+                            {'service': 'CHIME_MEETINGS', 'ip_prefix': '99.77.128.0/18'}], 'ipv6_prefixes': []}
+        self.assertEqual(parse_platform_cidrs(json.dumps(aws), 'aws-chime'), ['99.77.128.0/18'])
+        atlassian = {'items': [{'direction': [direction], 'perimeter': 'commercial', 'cidr': addr}
+                               for direction, addr in [('ingress', '8.8.8.8/32'), ('egress', '9.9.9.9/32')]]}
+        self.assertEqual(parse_platform_cidrs(json.dumps(atlassian), 'atlassian'), ['8.8.8.8/32'])
+
+    def test_meeting_tables_have_boundaries_and_do_not_accept_unrelated_ranges(self):
+        from ip_rules import parse_platform_cidrs
+        header = 'IPv4 Subnets for Media Services 4.152.214.0/24* IPv6 Address Ranges for Media Services '
+        body = '2402:2500::/34 * Azure data centers 8.8.8.0/24'
+        self.assertEqual(parse_platform_cidrs(header + body, 'webex'), ['4.152.214.0/24', '2402:2500::/34'])
+        with self.assertRaises(BuildError):
+            parse_platform_cidrs(header + '2402:2500::/34', 'webex')
+        with self.assertRaises(BuildError):
+            parse_platform_cidrs('Allow access to Meet 8.8.8.0/24', 'google-meet')
+
+    def test_failed_refresh_cannot_replace_snapshot_or_lose_ipv6(self):
+        from ip_rules import load_platform_cidrs
+        spec = {'id': 'test', 'category': 'AI Intl', 'platform': 'Service', 'url': 'https://example.org', 'format': 'cidrs', 'minimum': 1}
+        with tempfile.TemporaryDirectory() as tmp, patch('ip_rules.CACHE', Path(tmp)), patch('ip_rules.fetch') as fetch:
+            fetch.return_value = b'8.8.8.8/32\n2001:4860::/32\n'
+            before, _ = load_platform_cidrs(sources=[spec])
+            fetch.return_value = b'8.8.8.8/32\n9.9.9.9/32\n'
+            after, report = load_platform_cidrs(sources=[spec])
+            self.assertEqual(before, after)
+            self.assertIn('IPv6', report[0]['latest_attempt_error'])
+            snapshot = Path(tmp) / 'platform-ips/test.txt'
+            snapshot.write_bytes(snapshot.read_bytes() + b' ')
+            with self.assertRaisesRegex(BuildError, 'Corrupted'):
+                load_platform_cidrs(sources=[spec], offline=True)
 
 
 if __name__ == '__main__':

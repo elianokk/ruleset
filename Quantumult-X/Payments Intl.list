@@ -1,11 +1,13 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 827
+# Rule Count: 875
 
 host,2checkout.com,proxy
 host,adyen.com,proxy
+host,apple-pay-gateway.apple.com,proxy
 host,checkout.com,proxy
+host,cn-apple-pay-gateway.apple.com,proxy
 host,currenxie.com,proxy
 host,dinersclub.com,proxy
 host,discoverglobalnetwork.com,proxy
@@ -48,6 +50,28 @@ host-suffix,alipayplus.com,proxy
 host-suffix,almapay.com,proxy
 host-suffix,amazonpay.com,proxy
 host-suffix,anfutong.com,proxy
+host-suffix,apple-pay.com,proxy
+host-suffix,apple-pay.rs,proxy
+host-suffix,apple-pay.wang,proxy
+host-suffix,applepay.berlin,proxy
+host-suffix,applepay.co.rs,proxy
+host-suffix,applepay.com.tw,proxy
+host-suffix,applepay.hamburg,proxy
+host-suffix,applepay.hk,proxy
+host-suffix,applepay.info,proxy
+host-suffix,applepay.jp,proxy
+host-suffix,applepay.rs,proxy
+host-suffix,applepay.tv,proxy
+host-suffix,applepaycash.net,proxy
+host-suffix,applepaycash.tv,proxy
+host-suffix,applepaymerchantsupplies.info,proxy
+host-suffix,applepaysupplies.berlin,proxy
+host-suffix,applepaysupplies.com,proxy
+host-suffix,applepaysupplies.info,proxy
+host-suffix,applepaysupplies.net,proxy
+host-suffix,applepaysupplies.tv,proxy
+host-suffix,applewallet.com,proxy
+host-suffix,applewallet.tv,proxy
 host-suffix,areyoucreditwise.com,proxy
 host-suffix,atlantic.money,proxy
 host-suffix,becomeindex.com,proxy
@@ -687,6 +711,24 @@ ip-cidr,13.228.126.182/32,proxy,no-resolve
 ip-cidr,13.228.224.121/32,proxy,no-resolve
 ip-cidr,13.230.11.13/32,proxy,no-resolve
 ip-cidr,13.230.90.110/32,proxy,no-resolve
+ip-cidr,17.32.214.7/32,proxy,no-resolve
+ip-cidr,17.33.192.38/32,proxy,no-resolve
+ip-cidr,17.33.193.110/32,proxy,no-resolve
+ip-cidr,17.33.194.239/32,proxy,no-resolve
+ip-cidr,17.33.200.169/32,proxy,no-resolve
+ip-cidr,17.33.201.101/32,proxy,no-resolve
+ip-cidr,17.33.202.35/32,proxy,no-resolve
+ip-cidr,17.141.128.7/32,proxy,no-resolve
+ip-cidr,17.141.128.71/32,proxy,no-resolve
+ip-cidr,17.141.128.135/32,proxy,no-resolve
+ip-cidr,17.141.128.199/32,proxy,no-resolve
+ip-cidr,17.141.129.12/32,proxy,no-resolve
+ip-cidr,17.157.96.181/32,proxy,no-resolve
+ip-cidr,17.171.78.7/32,proxy,no-resolve
+ip-cidr,17.171.78.71/32,proxy,no-resolve
+ip-cidr,17.171.78.135/32,proxy,no-resolve
+ip-cidr,17.171.78.199/32,proxy,no-resolve
+ip-cidr,17.171.79.12/32,proxy,no-resolve
 ip-cidr,18.194.147.12/32,proxy,no-resolve
 ip-cidr,18.195.120.229/32,proxy,no-resolve
 ip-cidr,18.195.125.165/32,proxy,no-resolve
@@ -764,6 +806,12 @@ ip-cidr,54.187.182.230/32,proxy,no-resolve
 ip-cidr,54.187.199.38/32,proxy,no-resolve
 ip-cidr,54.187.208.163/32,proxy,no-resolve
 ip-cidr,54.238.140.239/32,proxy,no-resolve
+ip-cidr,60.29.205.104/32,proxy,no-resolve
+ip-cidr,60.29.205.106/32,proxy,no-resolve
+ip-cidr,60.29.205.108/32,proxy,no-resolve
+ip-cidr,101.230.204.232/32,proxy,no-resolve
+ip-cidr,101.230.204.240/32,proxy,no-resolve
+ip-cidr,101.230.204.242/32,proxy,no-resolve
 ip-cidr,107.23.48.182/32,proxy,no-resolve
 ip-cidr,107.23.48.232/32,proxy,no-resolve
 ip-cidr,198.137.150.21/32,proxy,no-resolve

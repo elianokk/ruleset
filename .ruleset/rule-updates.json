@@ -102,8 +102,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "AMD": {
-      "sha256": "e2b547240baedf12c9413d69b49e9ed7ee837eae5735c646534f2df94e4fadbd",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "9734c315dee0f7d6700b8da00e09ab8f37b5c88772192fecdbfe2256f9e45ece",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "AMD CN": {
       "sha256": "5cff35b49f7fa19f79532c3fc159468d538871eaff8bafa092498148a713b17c",
@@ -130,16 +130,16 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "ASUS": {
-      "sha256": "2642c8c6b45794f44012952f376e6039a585b3bf3831bb52493e1b4628158d89",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "0fd6db212a0a729da0e449851c4405caeff2cf639e2b6ed7b54ae56630de02d3",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "ASUS CN": {
       "sha256": "780f73013a23960eefd23ba017aa94b2c6caaeda842407834c14fb281a8788a5",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "AWS": {
-      "sha256": "40548c62a26b13dee0f6af74d64b369fb30704ff052240469928a6c9390266f1",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "f5795e4582e209cf200c452308e0614d8f62da196380000655c73ee9bc95f115",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "AWS CN": {
       "sha256": "f6c7a76a7804e18adf28abc0bf6a13cb761d962a08e779d4a7ee891810361a60",
@@ -190,8 +190,8 @@
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Adobe": {
-      "sha256": "e3471e10ebee64445a511c4972b0efcbd7f665cce6899ea504b17cadc6a2b484",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "5bdcec94c922884a1887ea1713e12fddbd5ce25098e6376fcd94e12096c57b7e",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Adobe CN": {
       "sha256": "849d846a205d4de03ad1bf9941792607a6ff7fc8a5ad5218aa67982ec6243b6a",
@@ -222,8 +222,8 @@
       "updated_at_utc": "2026-12-13T01:02:00.935303+00:00"
     },
     "Akamai": {
-      "sha256": "0eac88677c1c27d0b2b1a8917003cf7e7a165cb7ce9730799a29c2016c2fe777",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "9945d8284a1f5a98b3225a72d7470091a8e637513dad4863f6c8ccff7c1871fd",
+      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
     },
     "Akamai CN": {
       "sha256": "f3e6f8f6255c53ecab3ba814161a7b105e6e22423f357529a5a3657ce178533f",
@@ -266,8 +266,8 @@
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
     "Amazon": {
-      "sha256": "57a0635cd10db6d75894fe6da243a466f17f82879bb90c0213aecd30b0972ccd",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "0ad657b767c0a04d361186e7c8cedc2ce10f560b5d3a77b1f1f1ccb938bcea64",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Amazon CN": {
       "sha256": "3404913b4a142d7378b8a102ad3641ded2862871d68521ed8a19de48d3dd583b",
@@ -329,17 +329,25 @@
       "sha256": "694f808f9941c841d64eed00bc1e75d24e19c2662eb10c8129825df86b6b61d9",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
+    "App Store": {
+      "sha256": "0ed7cecfdd25f3e40a27e3740a2bb2a91c32eabac47a42f2dfc0787f0c0d1521",
+      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
+    },
     "Apple": {
-      "sha256": "771bb849b874111b2d557208623ab6cb6c5de61bdf1ae8a7ce6541fa7b308f6c",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "5c13f324b0d0da207da3fa3b09d4b4b8d9e51a7f81d3cdc65d817cf206a609df",
+      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
+    },
+    "Apple Account": {
+      "sha256": "74d130d0ca0822e3b9ae144aadc04d7d8b05c01bd9b642ccf14ef0d54881b12f",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Apple CDN CN": {
       "sha256": "6d1f2c18cdb92c5539c717a6544f905b2e1f848d98387debcb009d70f8aae007",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Apple CN": {
-      "sha256": "f68a33b80194d0b9377a0ad711d3de8d35257c37f1b032dc371b5807512262d3",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "3c788c5651d82c357760eb913a0f14e91245c586bce497159224a40bc82a8c22",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Apple Developer": {
       "sha256": "af9081dec20c53626dd0b92a153de190733728ca4daa29e6161b2d7c08081ad1",
@@ -349,6 +357,10 @@
       "sha256": "8d220e37bd8aefb088834c52e023d91a6f60aa88ef000be800213f42dd570be9",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
+    "Apple Maps": {
+      "sha256": "bfb8dd38901b376e785a06edb5488e99aed386ff32e7a8a86eb2dadcf7b5d4ef",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
+    },
     "Apple Music": {
       "sha256": "5d1154d8b239be7542fd5b19d250c254026729f3b4c6938e1e8a56157d401adc",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
@@ -356,6 +368,10 @@
     "Apple News": {
       "sha256": "cdeab20e87322e24508b23cba46e163aaaf95dd80df831cb1c3163f4c438fc2d",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Apple Pay": {
+      "sha256": "358e17dce6ab5c5ccc4a0a4e59c1eaac0d5e9af9de0952649482dadced4f183e",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Apple Podcasts": {
       "sha256": "c2111ab95329025bda1d71d59d6e9fd5c40152d4e6bdcd3ac9df3971c489b7e4",
@@ -406,8 +422,8 @@
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
     "Atlassian": {
-      "sha256": "6a30f5c7943ba43c9a1ba8b0155493b73d2c3ff6699ecd3576e4dbf557193104",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "5bd64df48272e86bee3d6f54a0bb48ec4eae42607e4d028276d006a61990fde5",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Attwatchtv": {
       "sha256": "7777e33675950230282935f2c12479f09bd330d80ee43de172be717a99e3429c",
@@ -682,8 +698,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Broadcom": {
-      "sha256": "3c86e3694699c96bf88c23d3f56a6a1ea72f8f230f5cfa799ebe1100b9d2804f",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "bbab48568891cc7500a99bb062c0a4b4ee0c1dd504752b2a1376130369092825",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Broadcom CN": {
       "sha256": "c0b5d4f04edb1ed5a97ae57b131aca64389ac8e568a2d5b2157aa2b529d687e5",
@@ -782,8 +798,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Canon": {
-      "sha256": "4e826748b55e9d88f35d53fa1072c5e34c6925344dc64d0e9965455f2bc73724",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "96958b8832c6de05ac750a7c0ff6d055f504595414c03472879d21c0e493b635",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Canon CN": {
       "sha256": "179c0ed038756808c4bff9677acdbdedc4b3c2e7b7d7dba8c79001f64169693a",
@@ -866,8 +882,8 @@
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
     "China": {
-      "sha256": "358c04c2dcdaf7527b6aa7f49c0c55c876a98bf199d714955cc4a918253d8a6f",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "fbd3a2e2fc83830209ac5656c4c9f7293818d48b0095f4e8e8897f8be3f4d405",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "China Construction Bank": {
       "sha256": "2639ec92dfcb19cecd49e2c8a158f08d8f6f2bd497baa637f0b1d6d9a2670f39",
@@ -890,8 +906,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "China-Native": {
-      "sha256": "30a58ce1f158aaa57246e3564083773036c39836c9cb6a069add877a3bdb7cec",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "07acab1d25ee6ce32a70dfa830d4003321adf8625a660db8abcedf5ecde150a1",
+      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
     },
     "Chip": {
       "sha256": "78c2eae3cec4c7387fdf745c94b302e6975572bfbb9915fe0bb65e349701e46c",
@@ -902,8 +918,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Cisco": {
-      "sha256": "bfaa9df391437faba017b77f115303b022739f01f4d7113b1fa35a82a5c624a5",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "34baa0fa60b3273685c231be1dab68ffec4b63e9419a0b39a8b8b30842bd0f99",
+      "updated_at_utc": "2026-12-13T13:34:13.355246+00:00"
     },
     "Cisco CN": {
       "sha256": "fc1fc0ee64b62bda19a8b3238252e6cb206cdca679bbfa871d626e4134474e01",
@@ -950,8 +966,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Cloudflare": {
-      "sha256": "06f925ad75deed69c4e5708207196fe773153822174043a50b5522e8f0e66ee8",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "f875b51876fdc7d4b2a2d46e5bd63aec7254657853166f829fc063312be8429b",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Cloudflare AI Gateway": {
       "sha256": "a5e8f3210c281afafad401a9b926bb6ee759fc4375d0d659be8240c3a4994ec1",
@@ -1018,8 +1034,8 @@
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Communication": {
-      "sha256": "817c714a8a1e047570baefc744fd49a292a79af4e56b8a0a38d5e22fc7e8faf2",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "4402fe3fac639a48adff40b221216d2f345fbc8f7e4bbbbfdd1311cc1572d7bc",
+      "updated_at_utc": "2026-12-13T13:34:13.355246+00:00"
     },
     "Comodo": {
       "sha256": "378aeaf69fcb4514ce1f7a335388fc44cbc67d77018106f74c4f88239ee6f01f",
@@ -1202,8 +1218,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Dell": {
-      "sha256": "e4dad942b0409a7e2b8ab19e52f78bd2c6d47891c9395fb62accc41085d1d58a",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "04a2b7e623e6734c181a89f934bebe08da01e973c850e364d62d7a67e2ea65d9",
+      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
     },
     "Dell CN": {
       "sha256": "7efaa52aa71baab02a75ac151507f293abf351d0856c262cd1c5e88d3199f16b",
@@ -1222,8 +1238,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Developer": {
-      "sha256": "c32d0372852d4b66852d29ec91f85990f6c0985a60959ded8121627b41649745",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "a3ca542b69e21eca3bd3c292f25e7bca9d20a605995c7ab1446b3c78398a9d25",
+      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
     },
     "Deviantart": {
       "sha256": "4423c941db499d60758d034e6f6c9b759d8b8090ec4cb83f4760b1dfd64c2ab9",
@@ -1290,8 +1306,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "DoH": {
-      "sha256": "918b9043921494c928a9b49cec7359941a6a5b4108906af0d7bf5711265b4a0d",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "f166b1a75e925cccf05ae63539b64280ae47cd5a896c26b9048e353bb40abe44",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Docker": {
       "sha256": "505ed416dfbb61acf074dcee181b2e75e8b733cae8a9d947e50af2af000dd674",
@@ -1469,6 +1485,10 @@
       "sha256": "63f3ebc8576fc93d3a1f35380225cdbb5270b185386d7d59ad499291e62ed6c9",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "FaceTime": {
+      "sha256": "ad8dd6f7a234e1839bc624f84f5e9c442a09403516ed2191629e3e15c1de29b5",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
+    },
     "Facebook": {
       "sha256": "1c7d2e6415142404b14455f19040646b214514f34c7a63a6048bc13d412579ab",
       "updated_at_utc": "2026-12-11T06:07:40+00:00"
@@ -1586,8 +1606,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Foreign Direct": {
-      "sha256": "18895f8882953717eefaef0616918efc5fa3fdf5f4ecec632ebdf8a458ff4165",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "3fd6e28656c229bb9505f1d3c2f56fa3005af26ddab82a4ad5e6d1fe4a48ae8a",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Formula1": {
       "sha256": "a96f57bd81c2b136620bb368300afc0daee37b0e1ddc8708fc4cc360de904197",
@@ -1718,8 +1738,8 @@
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "GitHub": {
-      "sha256": "c000afaeb547b143ade67478f2bb0fa620c47ff2805934d8c9b24c6a0efda590",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "7ca6e78d088d4d9b413b0e71070a9b5143e0cf492acd2136d6f6e63f99f966ed",
+      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
     },
     "GitHub Copilot": {
       "sha256": "1e458a093b71711022218cc8203f4e141d35a49413ce32afe4d2ad9dd9a95fca",
@@ -1766,8 +1786,8 @@
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Google": {
-      "sha256": "5bd3c9d279bf1cf4fd41dd73e05b0092af618b28adb3fe8712845748336b85c5",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "12a6070951d68d0a41ce1159b959fbfab9a968c7a95b34ce1be5a075c0c93990",
+      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
     },
     "Google Account": {
       "sha256": "74748594e0ed75a167ea48cdc1aeb91664b6dd331fcc7b32ab73b596fbcd4cb6",
@@ -1788,6 +1808,10 @@
     "Google FCM": {
       "sha256": "f811e6505f26421390d4a6696400b347edb6356e8c1dfea997ce469c101660a4",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+    },
+    "Google Meet": {
+      "sha256": "0bc12053b977e97413d76138b6688c117d1271ccadf0316b054dcbf7f1ef4545",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Google News": {
       "sha256": "822542d8918e48939b2cb3034ecfa6629710425f4025a63d91b00c54fa53bb6f",
@@ -1834,8 +1858,8 @@
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "HP": {
-      "sha256": "214ee02f34502633d28f66d82d59ee97865494514d0fc3bac2cbfc829bd69988",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "0a9d683785c6090c96f3f4d4a87fbe09dc33a7f0d292aece78fa94142a233079",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "HP CN": {
       "sha256": "5431ced29697ee3c9ecad77bc31395d581b029ca55a2f121a2cc4c4dba26fca3",
@@ -1940,6 +1964,10 @@
     "HoYoverse": {
       "sha256": "c0ab611d544c4cc5df6c1f89b1bb5823ce74b56f47ea63251315cadaf40a485a",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "HomeKit": {
+      "sha256": "d63f39defc332c072f4668850408bb6f69552b00493b10a295f47a9bdcc380c2",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Homebrew": {
       "sha256": "c9209827e3ba72dc5fb162008e3717ae9c2feaf5ace64b0c6dffa586926cfdf1",
@@ -2086,8 +2114,8 @@
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
     "Intel": {
-      "sha256": "7b3f7e63526263eb0fa71ce013e060ae730d58bfc0616b51493ddc4d9b4fca49",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "9a5c82d3b29b582b1b8890f297c8743c29deab76fa55c27ddabb44b13f6f9f22",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Intel CN": {
       "sha256": "8345eeb7b20ad58f9fc4a9d38d2bfd5acc36304726215030dfab5d3726a117ed",
@@ -2538,8 +2566,8 @@
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Media Intl": {
-      "sha256": "95bb43801b505582edb8c5bb144e880b0d1f2cb20981b8401ba98ba4cb14ff8d",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "9ed22d984589c02c98bf18bce96f7a199453882ba5f485f4820774699473cc29",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Mediachinesegroup": {
       "sha256": "adb6f8a214b5174a2ac896d88248e4e39cd59c45fbb25f0f0434eab9e53b9cc8",
@@ -2594,8 +2622,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Microsoft": {
-      "sha256": "820cd9b0b411e194ba379c2adff717a0d97962873c5b63bf48a3670365399357",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "ee9e4d8f1fc0db172439958e0ffd4ebe8a9f9452240cf0bfd076cef0630dc3fe",
+      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
     },
     "Microsoft CN": {
       "sha256": "1e7ce3571a324b9f1f899d5240cf4da6cd8fad47632129666041dddeb6250ec3",
@@ -2612,6 +2640,10 @@
     "Microsoft PKI": {
       "sha256": "fc30e4c384c5b1e4376d5c4d4a4c4299b716257554afc7da5537b804f29a66c6",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+    },
+    "Microsoft Teams": {
+      "sha256": "4e0a8e7194aaf42b2fac21c5b3372bd126c1defe0bffb18d4e036d1b6eba3685",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Midjourney": {
       "sha256": "5d72f235bab001d84b40b7f9884426601049a35a6029edd4c34839f9fa0d3c80",
@@ -2754,8 +2786,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "NVIDIA": {
-      "sha256": "9bec63a425e5eca631875a441dd4d01ce4c698c81a716ce26d994c833dc0d722",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "a3aa7c51fae335523d05e8ee28d127dcc5136ce0f1d931ba51b8a786718e8c02",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "NVIDIA CN": {
       "sha256": "c13ca054c64e7afa2cd385d2a381dde303d9295f02d52175ffc0094b548bead3",
@@ -3078,8 +3110,8 @@
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
     "Payments Intl": {
-      "sha256": "199a16aad288d9026c7543b9f7c2184c85852adb58d27ebfd4ee1bd06afd504c",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "200f6e9ae57cd2da85cf4676441baa0388fc57bc078776bbfd5fc8a6f499e2ea",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Payoneer": {
       "sha256": "53ec5388619324b684457f6615eddca743fb7801b9b86c65485d4dd5a32ce857",
@@ -3238,8 +3270,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "QNAP": {
-      "sha256": "cb9f3f526d72be5495878437b0df5d3478f571e7e51761ba64123530d79bf357",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "56c58bb883dc704505f2a2b2d63b858259483eb64e19a14add0ea2932b1f4ffe",
+      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
     },
     "QNAP CN": {
       "sha256": "98db439913dee07268ee8407d5dece2e46f3630bafa9b27b85af1e5958cae3bb",
@@ -3266,8 +3298,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Qualcomm": {
-      "sha256": "86b5b9dac5259413e64828b0fec8aafac9433bb891e9c2e07b3020639d11fc2b",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "4d3ef94e05bea6a7b303fa1ba98dbfcc0a4ba1d19044bcf0ebcffd639ae8698e",
+      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
     },
     "Qualcomm CN": {
       "sha256": "b1f25feff6c2c4a7ea12b8c763f0ce986b09fad4a6cdc5a595e91d90fed59375",
@@ -3494,8 +3526,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Samsung": {
-      "sha256": "5b5257c199baf71316fde24203be67c61b88416f7488925a592666ebc3da9aa0",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "ac1f5d51f9a185ec858e429b26990486867f024ca5927705872fd85ee881f305",
+      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
     },
     "Samsung CN": {
       "sha256": "9038c073077566dbbd561952e141edc2fdb9fe2efa973f83a760e28b0338566e",
@@ -3605,6 +3637,10 @@
       "sha256": "248d1d5baa11f5780f3e254ced065089b0c5bf99250a9eae25bf6158e7ed0f7d",
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
+    "Shazam": {
+      "sha256": "d0087cdc37ef76339cbc5eb49b4b46f5a71518904fdaa4778713b386a256ed8c",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
+    },
     "ShiZai AI": {
       "sha256": "f0aea776f82b0afe4695ea14b60bc8e2bb6066c60faa0378b80d23c32103f032",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -3640,6 +3676,10 @@
     "Singtaonewscorp": {
       "sha256": "778b0f1da329b18b69e167ae5fde44f90b4f2af052bccd014f3c8d21e63fbef8",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Siri": {
+      "sha256": "57d2f47fdbc744e449c4552ef763fa0d057cce439ef7580a0c6a0c2828d7b6a4",
+      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
     },
     "Skrill": {
       "sha256": "3704ccbfcfc092071cdc6fc092b799d68c09e6defbda6308f3dbc762c98d60d7",
@@ -3878,8 +3918,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Synology": {
-      "sha256": "f1e478dc99373526ecde3cd30ced438dc6306499a990448d76793c378e1f4489",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "37bfc7831ec858c4ec95e0a9b4540a076840616d6c0bc8ad6a3e8a252d9e040e",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Synology CN": {
       "sha256": "68f884bd5fe2739a81bc8ca29fd65922eff034f28ce2b9f78731a1f57278441f",
@@ -4018,8 +4058,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Tesla": {
-      "sha256": "ea552ee014243af7f418ce91e1966403752f4a2f22095d4fbac8d99c57214995",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "d9a5acec88038b2647a572b246236b8b5a3699803a077e2e3be30ae50dcc7c5b",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Tesla CN": {
       "sha256": "13dc454452f6c63edb9f53cae43f32faa1d4e5f53635cfafffdb9d94f3aa5f3e",
@@ -4028,6 +4068,10 @@
     "Test IPv6": {
       "sha256": "7f8cd16e29de9d97322a9adfacf544b556a02ce09616dbd5d742238977f4a9bc",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+    },
+    "TestFlight": {
+      "sha256": "8dd794fae874fb4fb13d036594d0f0ca121025028b39b7c1c7e5f4bcfe3dc952",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "The Atlantic": {
       "sha256": "aa8b0b7b30547f9578af9c1f4cbb90b51720a22b4c2c7ae64cdd0adc6f31f4d8",
@@ -4446,8 +4490,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Webex": {
-      "sha256": "3546e78c3e41e8de20630fb17ad0f21879c2d62f793807d6b3f4ca5c2508fa03",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "783acc130e0fba157020de43231bb00d8d33528851030f235d53f5905ab25275",
+      "updated_at_utc": "2026-12-13T13:34:13.355246+00:00"
     },
     "Webflow": {
       "sha256": "bf08b08586ace0572489d4c2567280f0bd74dd3b871e9cb7ab58cd1657d2b679",
@@ -4586,8 +4630,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Yahoo": {
-      "sha256": "f626b38397199c880da25166e0386912f0283d1d97011ad8b61d4e7a25ba4338",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "06c7cbe2d36435d801f15115d2af02c4d5f42117edd1a546ee048749c4affd33",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Yahoo CN": {
       "sha256": "5892ce8d7073cd938449d93129db6f5d8eae697d5de956ca71a2d48313c04e58",
@@ -4686,8 +4730,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Zoom": {
-      "sha256": "a4794ee9b1f723270bda90e24c44265ba8f12e35560064b8824c6be4b56b501b",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "3082198098943df7ff760961da7d2db1035523567e213cca25a2d69f699c6220",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "Zoom CN": {
       "sha256": "80af9fb93f5ae69813405c5530b8efc3cf82cd8719956a542b43cdd60d350d63",
@@ -5140,6 +5184,10 @@
     "iFlytek Spark": {
       "sha256": "fe2ab0e68c516f9e9567bd89e8a245aebce8db8b2ef6f4e86c11955f936f119d",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "iMessage": {
+      "sha256": "36dc58b439d18fc0ed34e801d08cbb6171a8bd49796bb957965072bf764fc578",
+      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
     },
     "iQIYI": {
       "sha256": "f5afffbbf0ee0328f3ecd5c764a8d2edd1fa277d4a831c9613b191c99a6107f7",
@@ -5778,12 +5826,12 @@
       "updated_at_utc": "2026-12-12T15:39:16.684512+00:00"
     },
     "DNS Intl": {
-      "sha256": "c025949fd8a73b6d7bf4c2747a68944d52c4da6b197d353c7143590d03260413",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "f166b1a75e925cccf05ae63539b64280ae47cd5a896c26b9048e353bb40abe44",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "DoT": {
-      "sha256": "b18c35008e01875dd1a29d47a86464145e3d4e6c4689267e904cc901778685af",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "fcd7bb2ef8fa5ff825d860289bd70f1c8aed473de2af196e421902219a734485",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
     "STUN": {
       "sha256": "1be115e4bd0036702116f07e1a7a85ef79ac2afd920fdf61ff43ebeddb199d5e",
@@ -5830,8 +5878,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "APNs": {
-      "sha256": "dfe762f9a261f41dfba9eb74201515ff724f3574c3a60b0ab8673c2d7c968e96",
-      "updated_at_utc": "2026-12-12T09:51:17.746888+00:00"
+      "sha256": "87bce031b635744fa79f7a4a175afe60e2ecb6098b768cd35627893abce10862",
+      "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     }
   }
 }

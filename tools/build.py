@@ -38,6 +38,11 @@ def write_if_changed(path: Path, data: bytes) -> bool:
     tmp.replace(path)
     return True
 
+def valid_host(name, domain):
+    # HAP service discovery uses a DNS-SD service name, not an Internet hostname.
+    return (name in {'HomeKit', 'Apple'} and domain == '_hap._tcp.local') or bool(RULE_DOMAIN_RE.fullmatch(domain))
+
+
 def parse_canonical(path: Path) -> tuple[set[str], set[str]]:
     exact, suffix = set(), set()
     for n, raw in enumerate(path.read_text('utf-8-sig').splitlines(), 1):
@@ -47,7 +52,7 @@ def parse_canonical(path: Path) -> tuple[set[str], set[str]]:
         if len(bits) != 2 or bits[0] not in {'DOMAIN', 'DOMAIN-SUFFIX'}:
             raise BuildError(f'{path}:{n}: invalid canonical rule: {raw!r}')
         domain = bits[1].strip().lower().rstrip('.')
-        if not RULE_DOMAIN_RE.fullmatch(domain):
+        if not valid_host(path.name.removesuffix('.canonical.txt'), domain):
             raise BuildError(f'{path}:{n}: invalid domain: {domain!r}')
         (exact if bits[0] == 'DOMAIN' else suffix).add(domain)
     return exact, suffix
@@ -311,6 +316,8 @@ def main() -> int:
         from ip_rules import load_china_cidrs
         china_cidrs, china_ip_source = load_china_cidrs(offline=args.offline)
         if args.fetch_only:
+            from ip_rules import load_platform_cidrs
+            load_platform_cidrs(offline=args.offline)
             print(json.dumps({'source_mode': mode, 'source_domains': len(source_domains), 'source': source_stats,
                               'china_ip_source': china_ip_source}, ensure_ascii=False))
             return 0
@@ -351,8 +358,11 @@ def main() -> int:
             raise BuildError('approved human decisions missing from generated outputs: ' + ', '.join(unpublished))
         for required in ('China-Native', 'Foreign Direct', 'China'):
             if required not in by_name: raise BuildError(f'required aggregate absent from manifest: {required}')
-        intl_exact = {d for r in rows if set(r['categories']) & PROXY_CATEGORIES for d in r['exact']}
-        intl_suffix = {d for r in rows if set(r['categories']) & PROXY_CATEGORIES for d in r['suffix']}
+        # Global brand bundles include mainland products. They cannot, by
+        # themselves, veto a domestic decision made from a regional source.
+        international = [r for r in rows if 'Brand Bundles' not in r['categories'] and set(r['categories']) & PROXY_CATEGORIES]
+        intl_exact = {d for r in international for d in r['exact']}
+        intl_suffix = {d for r in international for d in r['suffix']}
         protected_ancestors = protected_parents(intl_exact, intl_suffix)
         add_domains, conflicts = set(), []
         foreign_roots = set(by_name['Foreign Direct']['suffix'])
@@ -421,7 +431,7 @@ def main() -> int:
                 ex, su = compact(exact, suffix)
             ip_cidrs = sorted(set(row.get('ip_cidr', [])), key=lambda value: (ipaddress.ip_network(value).version, int(ipaddress.ip_network(value).network_address), ipaddress.ip_network(value).prefixlen))
             if not ex and not su and not ip_cidrs: continue
-            policy = 'reject' if name in BLOCKING_NAMES else row.get('routing', 'proxy' if set(row['categories']) & PROXY_CATEGORIES else 'direct')
+            policy = 'direct' if name == 'HomeKit' else 'reject' if name in BLOCKING_NAMES else row.get('routing', 'proxy' if set(row['categories']) & PROXY_CATEGORIES else 'direct')
             extra = blocking_rules[name].singbox_extra() if name in blocking_rules else None
             safe = safe_name(outname)
             for client, ext in CLIENTS.items():

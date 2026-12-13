@@ -1,0 +1,3 @@
+DOMAIN,init.ess.apple.com
+DOMAIN-SUFFIX,imessage.tv
+DOMAIN-SUFFIX,iphoneimessage.com

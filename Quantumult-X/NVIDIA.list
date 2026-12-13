@@ -1,14 +1,16 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 59
+# Rule Count: 62
 
 host,nvidia.custhelp.com,proxy
 host,nvidia.tt.omtrdc.net,proxy
+host-suffix,geforce.cn,proxy
 host-suffix,geforce.co.kr,proxy
 host-suffix,geforce.co.uk,proxy
 host-suffix,geforce.com,proxy
 host-suffix,geforce.com.tw,proxy
+host-suffix,gputechconf.cn,proxy
 host-suffix,gputechconf.co.kr,proxy
 host-suffix,gputechconf.com,proxy
 host-suffix,gputechconf.com.au,proxy
@@ -20,6 +22,7 @@ host-suffix,nvidia.asia,proxy
 host-suffix,nvidia.at,proxy
 host-suffix,nvidia.be,proxy
 host-suffix,nvidia.ch,proxy
+host-suffix,nvidia.cn,proxy
 host-suffix,nvidia.co.at,proxy
 host-suffix,nvidia.co.in,proxy
 host-suffix,nvidia.co.jp,proxy

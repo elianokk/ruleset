@@ -3,73 +3,142 @@
     {
       "name": "Google",
       "source_tag": "google",
-      "source_records": 949,
+      "source_records": 1049,
       "product_candidates": [
         "blogspot",
-        "dart",
-        "fastlane",
         "google-registry",
         "kaggle",
-        "opensourceinsights",
-        "polymer",
-        "v8"
+        "opensourceinsights"
       ],
-      "unsupported_records": 0,
+      "regional_members": [
+        "Google CN"
+      ],
+      "unsupported_records": 2,
+      "unsupported": [
+        {
+          "source": "google-play",
+          "line": 12,
+          "kind": "regexp",
+          "value": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$",
+          "raw": "regexp:^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$ @cn"
+        },
+        {
+          "source": "google-play",
+          "line": 14,
+          "kind": "regexp",
+          "value": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
+          "raw": "regexp:^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$ @cn"
+        }
+      ],
       "products": [
         "Android",
+        "Dart",
+        "Fastlane",
         "Firebase",
         "Flutter",
         "Gemini",
         "Gmail",
         "Golang",
         "Google Account",
+        "Google CN",
         "Google Docs",
         "Google Drive",
         "Google FCM",
+        "Google Meet",
         "Google News",
         "Google Play",
         "Google Scholar",
         "Google Search",
         "Google Trust Services",
+        "Polymer",
+        "V8",
         "YouTube"
       ]
     },
     {
       "name": "Apple",
       "source_tag": "apple",
-      "source_records": 1401,
+      "source_records": 1703,
       "product_candidates": [
-        "apple-update",
-        "beats",
-        "itunes"
+        "apple-update"
+      ],
+      "regional_members": [
+        "Apple CDN CN",
+        "Apple CN"
       ],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": [
+        "APNs",
+        "App Store",
+        "Apple Account",
+        "Apple CDN CN",
+        "Apple CN",
         "Apple Developer",
         "Apple Intelligence",
+        "Apple Maps",
         "Apple Music",
         "Apple News",
+        "Apple Pay",
         "Apple Podcasts",
         "Apple TV Plus",
         "AppleUpdate",
+        "FaceTime",
+        "HomeKit",
+        "Itunes",
+        "Shazam",
+        "Siri",
+        "Swift",
+        "TestFlight",
         "iCloud",
-        "iCloud Private Relay"
+        "iCloud Private Relay",
+        "iMessage"
       ]
     },
     {
       "name": "Amazon",
       "source_tag": "amazon",
-      "source_records": 194,
+      "source_records": 251,
       "product_candidates": [
         "wholefoodsmarket"
       ],
-      "unsupported_records": 1,
+      "regional_members": [
+        "AWS CN",
+        "Amazon CN"
+      ],
+      "unsupported_records": 3,
+      "unsupported": [
+        {
+          "source": "aws-cn",
+          "line": 31,
+          "kind": "regexp",
+          "value": ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
+          "raw": "regexp:.+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$ @cn"
+        },
+        {
+          "source": "aws-cn",
+          "line": 32,
+          "kind": "regexp",
+          "value": ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
+          "raw": "regexp:.+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$ @cn"
+        },
+        {
+          "source": "aws",
+          "line": 61,
+          "kind": "regexp",
+          "value": ".+\\.awsdns-[0-9][0-9]\\.(co\\.uk|com|net|org)$",
+          "raw": "regexp:.+\\.awsdns-[0-9][0-9]\\.(co\\.uk|com|net|org)$"
+        }
+      ],
       "products": [
         "AWS",
+        "AWS CN",
+        "Amazon CN",
         "Amazon Luna",
         "Amazon Music",
         "Amazon Pay",
         "Amazon Trust",
+        "Audible",
         "Imdb",
         "Kindle",
         "Prime Video",
@@ -79,21 +148,35 @@
     {
       "name": "Microsoft",
       "source_tag": "microsoft",
-      "source_records": 557,
-      "product_candidates": [
-        "msn"
+      "source_records": 746,
+      "product_candidates": [],
+      "regional_members": [
+        "Azure CN",
+        "Bing CN",
+        "Microsoft CN",
+        "Windows Update CN"
       ],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": [
         "Azure",
+        "Azure CN",
+        "Bethesda",
         "Bing",
+        "Bing CN",
+        "Forza",
         "GitHub",
         "GitHub Copilot",
         "LinkedIn",
+        "Microsoft CN",
         "Microsoft Copilot",
         "Microsoft Developer Services",
         "Microsoft PKI",
+        "Microsoft Teams",
+        "Mojang",
+        "Npmjs",
         "OneDrive",
+        "Windows Update CN",
         "Xbox"
       ]
     },
@@ -102,7 +185,9 @@
       "source_tag": "meta",
       "source_records": 554,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": [
         "Facebook",
         "Facebook Dev",
@@ -119,7 +204,9 @@
       "source_tag": "sony",
       "source_records": 120,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": [
         "PlayStation",
         "Sonypictures"
@@ -128,10 +215,15 @@
     {
       "name": "Adobe",
       "source_tag": "adobe",
-      "source_records": 121,
+      "source_records": 122,
       "product_candidates": [],
+      "regional_members": [
+        "Adobe CN"
+      ],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": [
+        "Adobe CN",
         "Behance",
         "Creative Cloud",
         "Typekit"
@@ -142,7 +234,9 @@
       "source_tag": "mozilla",
       "source_records": 73,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": [
         "Firefox",
         "MDN"
@@ -153,7 +247,9 @@
       "source_tag": "atlassian",
       "source_records": 10,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": [
         "Bitbucket",
         "Jira",
@@ -164,10 +260,15 @@
     {
       "name": "Cisco",
       "source_tag": "cisco",
-      "source_records": 117,
+      "source_records": 121,
       "product_candidates": [],
+      "regional_members": [
+        "Cisco CN"
+      ],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": [
+        "Cisco CN",
         "Webex"
       ]
     },
@@ -176,7 +277,9 @@
       "source_tag": "oracle",
       "source_records": 19,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": [
         "AddThis",
         "Java"
@@ -187,7 +290,9 @@
       "source_tag": "ibm",
       "source_records": 20,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": [
         "Hashicorp"
       ]
@@ -195,144 +300,235 @@
     {
       "name": "Broadcom",
       "source_tag": "broadcom",
-      "source_records": 104,
+      "source_records": 105,
       "product_candidates": [],
+      "regional_members": [
+        "Broadcom CN"
+      ],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": [
+        "Broadcom CN",
         "VMware"
       ]
     },
     {
       "name": "Samsung",
       "source_tag": "samsung",
-      "source_records": 21,
+      "source_records": 25,
       "product_candidates": [],
+      "regional_members": [
+        "Samsung CN"
+      ],
       "unsupported_records": 0,
-      "products": []
+      "unsupported": [],
+      "products": [
+        "Samsung CN"
+      ]
     },
     {
       "name": "Intel",
       "source_tag": "intel",
-      "source_records": 283,
+      "source_records": 287,
       "product_candidates": [],
+      "regional_members": [
+        "Intel CN"
+      ],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": [
+        "Intel CN",
         "Intel Dev"
       ]
     },
     {
       "name": "NVIDIA",
       "source_tag": "nvidia",
-      "source_records": 59,
+      "source_records": 63,
       "product_candidates": [],
+      "regional_members": [
+        "NVIDIA CN"
+      ],
       "unsupported_records": 0,
-      "products": []
+      "unsupported": [],
+      "products": [
+        "NVIDIA CN"
+      ]
     },
     {
       "name": "AMD",
       "source_tag": "amd",
-      "source_records": 4,
+      "source_records": 6,
       "product_candidates": [],
+      "regional_members": [
+        "AMD CN"
+      ],
       "unsupported_records": 0,
-      "products": []
+      "unsupported": [],
+      "products": [
+        "AMD CN"
+      ]
     },
     {
       "name": "Dell",
       "source_tag": "dell",
-      "source_records": 203,
+      "source_records": 210,
       "product_candidates": [],
+      "regional_members": [
+        "Dell CN"
+      ],
       "unsupported_records": 0,
-      "products": []
+      "unsupported": [],
+      "products": [
+        "Dell CN"
+      ]
     },
     {
       "name": "HP",
       "source_tag": "hp",
-      "source_records": 157,
+      "source_records": 158,
       "product_candidates": [],
+      "regional_members": [
+        "HP CN"
+      ],
       "unsupported_records": 0,
-      "products": []
+      "unsupported": [],
+      "products": [
+        "HP CN"
+      ]
     },
     {
       "name": "Tesla",
       "source_tag": "tesla",
-      "source_records": 7,
+      "source_records": 11,
       "product_candidates": [],
+      "regional_members": [
+        "Tesla CN"
+      ],
       "unsupported_records": 0,
-      "products": []
+      "unsupported": [],
+      "products": [
+        "Tesla CN"
+      ]
     },
     {
       "name": "Canon",
       "source_tag": "canon",
-      "source_records": 69,
+      "source_records": 71,
       "product_candidates": [],
+      "regional_members": [
+        "Canon CN"
+      ],
       "unsupported_records": 0,
-      "products": []
+      "unsupported": [],
+      "products": [
+        "Canon CN"
+      ]
     },
     {
       "name": "ASUS",
       "source_tag": "asus",
-      "source_records": 3,
+      "source_records": 4,
       "product_candidates": [],
+      "regional_members": [
+        "ASUS CN"
+      ],
       "unsupported_records": 0,
-      "products": []
+      "unsupported": [],
+      "products": [
+        "ASUS CN"
+      ]
     },
     {
       "name": "LG",
       "source_tag": "lg",
       "source_records": 10,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": []
     },
     {
       "name": "Qualcomm",
       "source_tag": "qualcomm",
-      "source_records": 41,
+      "source_records": 49,
       "product_candidates": [],
+      "regional_members": [
+        "Qualcomm CN"
+      ],
       "unsupported_records": 0,
-      "products": []
+      "unsupported": [],
+      "products": [
+        "Qualcomm CN"
+      ]
     },
     {
       "name": "Synology",
       "source_tag": "synology",
-      "source_records": 18,
+      "source_records": 20,
       "product_candidates": [],
+      "regional_members": [
+        "Synology CN"
+      ],
       "unsupported_records": 0,
-      "products": []
+      "unsupported": [],
+      "products": [
+        "Synology CN"
+      ]
     },
     {
       "name": "QNAP",
       "source_tag": "qnap",
-      "source_records": 4,
+      "source_records": 8,
       "product_candidates": [],
+      "regional_members": [
+        "QNAP CN"
+      ],
       "unsupported_records": 0,
-      "products": []
+      "unsupported": [],
+      "products": [
+        "QNAP CN"
+      ]
     },
     {
       "name": "Cloudflare",
       "source_tag": "cloudflare",
-      "source_records": 52,
+      "source_records": 70,
       "product_candidates": [],
+      "regional_members": [
+        "Cloudflare CN"
+      ],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": [
         "Cloudflare AI Gateway",
+        "Cloudflare CN",
         "Cloudflare IPFS"
       ]
     },
     {
       "name": "Zoom",
       "source_tag": "zoom",
-      "source_records": 2,
+      "source_records": 3,
       "product_candidates": [],
+      "regional_members": [
+        "Zoom CN"
+      ],
       "unsupported_records": 0,
-      "products": []
+      "unsupported": [],
+      "products": [
+        "Zoom CN"
+      ]
     },
     {
       "name": "Notion",
       "source_tag": "notion",
       "source_records": 7,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": []
     },
     {
@@ -340,7 +536,9 @@
       "source_tag": "zoho",
       "source_records": 13,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": []
     },
     {
@@ -348,7 +546,9 @@
       "source_tag": "salesforce",
       "source_records": 41,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": []
     },
     {
@@ -356,7 +556,9 @@
       "source_tag": "autodesk",
       "source_records": 558,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": []
     },
     {
@@ -364,7 +566,9 @@
       "source_tag": "digitalocean",
       "source_records": 6,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": []
     },
     {
@@ -372,7 +576,9 @@
       "source_tag": "vultr",
       "source_records": 1,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": []
     },
     {
@@ -380,39 +586,57 @@
       "source_tag": "hetzner",
       "source_records": 14,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": []
     },
     {
       "name": "Akamai",
       "source_tag": "akamai",
-      "source_records": 69,
+      "source_records": 80,
       "product_candidates": [],
+      "regional_members": [
+        "Akamai CN"
+      ],
       "unsupported_records": 0,
-      "products": []
+      "unsupported": [],
+      "products": [
+        "Akamai CN"
+      ]
     },
     {
       "name": "Fastly",
       "source_tag": "fastly",
       "source_records": 9,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": []
     },
     {
       "name": "Yahoo",
       "source_tag": "yahoo",
-      "source_records": 168,
+      "source_records": 170,
       "product_candidates": [],
+      "regional_members": [
+        "Yahoo CN"
+      ],
       "unsupported_records": 0,
-      "products": []
+      "unsupported": [],
+      "products": [
+        "Yahoo CN"
+      ]
     },
     {
       "name": "SpaceX",
       "source_tag": "spacex",
       "source_records": 2,
       "product_candidates": [],
+      "regional_members": [],
       "unsupported_records": 0,
+      "unsupported": [],
       "products": [
         "Starlink"
       ]

@@ -195,7 +195,11 @@
         "Firebase",
         "Flutter",
         "Golang",
-        "Google Trust Services"
+        "Google Trust Services",
+        "Dart",
+        "Polymer",
+        "V8",
+        "Fastlane"
       ]
     },
     {
@@ -207,7 +211,12 @@
         "Apple News",
         "Apple Podcasts",
         "Apple TV Plus",
-        "AppleUpdate"
+        "AppleUpdate",
+        "Itunes",
+        "Swift"
+      ],
+      "regional_members": [
+        "Apple CDN CN"
       ]
     },
     {
@@ -220,7 +229,11 @@
         "Prime Video",
         "Twitch",
         "Imdb",
-        "Amazon Trust"
+        "Amazon Trust",
+        "Audible"
+      ],
+      "regional_members": [
+        "AWS CN"
       ]
     },
     {
@@ -231,7 +244,16 @@
         "Microsoft Copilot",
         "Xbox",
         "LinkedIn",
-        "Microsoft PKI"
+        "Microsoft PKI",
+        "Bethesda",
+        "Forza",
+        "Mojang",
+        "Npmjs"
+      ],
+      "regional_members": [
+        "Azure CN",
+        "Bing CN",
+        "Windows Update CN"
       ]
     },
     {
@@ -655,6 +677,9 @@
       "name": "Webex",
       "tags": [
         "webex"
+      ],
+      "categories": [
+        "Communication"
       ]
     },
     {
@@ -711,6 +736,282 @@
       "name": "Starlink",
       "domains": [
         "starlink.com"
+      ]
+    },
+    {
+      "brand": "Apple",
+      "name": "App Store",
+      "domains": [
+        "app-store.wang",
+        "appe-store.com",
+        "appleappstore.net",
+        "appleappstore.tv",
+        "appsto.re",
+        "appstore.co.id",
+        "appstore.hk",
+        "appstore.my",
+        "appstore.ph",
+        "asto.re",
+        "tvappstore.net",
+        "apple-appstore.cn",
+        "appleappstore.cn",
+        "appstoreapple.cn"
+      ],
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "iosapps.itunes.apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "osxapps.itunes.apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "apps.mzstatic.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "apps.apple.com"
+        }
+      ],
+      "evidence_url": "https://support.apple.com/en-us/101555",
+      "evidence_note": "App Store 入口和中国区清单标注的应用下载主机。共用的 iTunes、图片和账户域名不整段纳入。",
+      "include_regional_domains": true
+    },
+    {
+      "brand": "Apple",
+      "name": "Siri",
+      "domains": [
+        "siri.com",
+        "applesiri.cn",
+        "guzzoni.smoot.apple.com",
+        "guzzoni-apple-com.v.aaplimg.com"
+      ],
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "guzzoni.apple.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "siri.apple.com"
+        }
+      ],
+      "evidence_url": "https://support.apple.com/en-us/101555",
+      "evidence_note": "Siri 和听写请求。共享搜索服务不按 Siri 独占处理。",
+      "include_regional_domains": true
+    },
+    {
+      "brand": "Apple",
+      "name": "TestFlight",
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "testflight.apple.com"
+        }
+      ],
+      "evidence_url": "https://testflight.apple.com/",
+      "evidence_note": "公开测试邀请入口。"
+    },
+    {
+      "brand": "Apple",
+      "name": "Apple Pay",
+      "domains": [
+        "apple-pay.com",
+        "apple-pay.rs",
+        "apple-pay.wang",
+        "applepay.berlin",
+        "applepay.co.rs",
+        "applepay.com.tw",
+        "applepay.hamburg",
+        "applepay.hk",
+        "applepay.info",
+        "applepay.jp",
+        "applepay.rs",
+        "applepay.tv",
+        "applepaycash.net",
+        "applepaycash.tv",
+        "applepaymerchantsupplies.info",
+        "applepaysupplies.berlin",
+        "applepaysupplies.com",
+        "applepaysupplies.info",
+        "applepaysupplies.net",
+        "applepaysupplies.tv",
+        "applewallet.com",
+        "applewallet.tv"
+      ],
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "apple-pay-gateway.apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "cn-apple-pay-gateway.apple.com"
+        }
+      ],
+      "evidence_url": "https://developer.apple.com/documentation/applepayontheweb/setting-up-your-server",
+      "evidence_note": "生产支付网关。测试和商户验证回调地址不纳入。",
+      "categories": [
+        "Payments Intl"
+      ]
+    },
+    {
+      "brand": "Apple",
+      "name": "Apple Maps",
+      "domains": [
+        "apple-mapkit.com"
+      ],
+      "hosts": [
+        {
+          "kind": "suffix",
+          "value": "maps.apple.com"
+        }
+      ],
+      "evidence_url": "https://maps.apple.com/",
+      "evidence_note": "地图和 MapKit，不扩大到所有定位服务。"
+    },
+    {
+      "brand": "Apple",
+      "name": "Apple Account",
+      "domains": [
+        "appleaccount.net",
+        "appleid-applemx.com",
+        "appleid-applemx.us",
+        "appleid-iclou.com",
+        "appleid-uk.us",
+        "appleid.berlin",
+        "appleid.com",
+        "appleid.hamburg",
+        "appleid.hk",
+        "ids-apple.com",
+        "myappleid.com"
+      ],
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "account.apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "appleid.apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "appleid.cdn-apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "idmsa.apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "gsa.apple.com"
+        }
+      ],
+      "evidence_url": "https://support.apple.com/en-us/101555",
+      "evidence_note": "Apple 账户登录与认证，多种应用共用。"
+    },
+    {
+      "brand": "Apple",
+      "name": "FaceTime",
+      "domains": [
+        "facetime.net"
+      ],
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "facetime.apple.com"
+        }
+      ],
+      "evidence_url": "https://facetime.apple.com/",
+      "evidence_note": "FaceTime 通话邀请，媒体流可能使用其他共享地址。",
+      "categories": [
+        "Communication"
+      ]
+    },
+    {
+      "brand": "Apple",
+      "name": "iMessage",
+      "domains": [
+        "imessage.tv",
+        "iphoneimessage.com"
+      ],
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "init.ess.apple.com"
+        }
+      ],
+      "evidence_url": "https://github.com/OpenBubbles/rustpush/blob/master/src/util.rs",
+      "evidence_note": "Apple 身份服务初始化入口，与其他通信服务共用。另含上游 iMessage 品牌域名。消息推送另见 APNs。",
+      "categories": [
+        "Communication"
+      ]
+    },
+    {
+      "brand": "Apple",
+      "name": "HomeKit",
+      "hosts": [
+        {
+          "kind": "suffix",
+          "value": "_hap._tcp.local"
+        }
+      ],
+      "evidence_url": "https://github.com/apple/HomeKitADK/blob/master/HAP/HAPIPServiceDiscovery.c",
+      "evidence_note": "只用于可见的局域网 Bonjour 配件发现名称，建议直连。多数客户端看不到 mDNS，不覆盖配件数据流或 iCloud。"
+    },
+    {
+      "brand": "Apple",
+      "name": "Shazam",
+      "domains": [
+        "shazam.com"
+      ],
+      "categories": [
+        "Media Intl"
+      ]
+    },
+    {
+      "brand": "Google",
+      "name": "Google Meet",
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "meet.google.com"
+        },
+        {
+          "kind": "exact",
+          "value": "workspace.turns.goog"
+        },
+        {
+          "kind": "exact",
+          "value": "meet.turns.goog"
+        }
+      ],
+      "evidence_url": "https://support.google.com/a/answer/1279090?hl=en",
+      "evidence_note": "会议入口及媒体服务。",
+      "categories": [
+        "Communication"
+      ]
+    },
+    {
+      "brand": "Microsoft",
+      "name": "Microsoft Teams",
+      "hosts": [
+        {
+          "kind": "suffix",
+          "value": "teams.microsoft.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "teams.cloud.microsoft"
+        }
+      ],
+      "evidence_url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges",
+      "evidence_note": "会议和通信端点，不包括其他 Microsoft 365 服务。",
+      "categories": [
+        "Communication"
       ]
     }
   ]

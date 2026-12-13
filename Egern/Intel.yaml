@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 283
+# Rule Count: 287
 
 domain_suffix_set:
   - 01.org
@@ -62,6 +62,7 @@ domain_suffix_set:
   - intel.ch
   - intel.cl
   - intel.cm
+  - intel.cn
   - intel.co
   - intel.co.ae
   - intel.co.cr
@@ -76,6 +77,7 @@ domain_suffix_set:
   - intel.com.au
   - intel.com.bo
   - intel.com.br
+  - intel.com.cn
   - intel.com.co
   - intel.com.ec
   - intel.com.hk
@@ -210,6 +212,7 @@ domain_suffix_set:
   - intelnervana.com
   - intelplay.com
   - intelquark.com
+  - intelrealsense.cn
   - intelrealsense.com
   - intelrealsense.net
   - intelreimbursement.com
@@ -286,4 +289,5 @@ domain_suffix_set:
   - vpro.com
   - vpro.net
   - xeon.com
+  - xn--ztsq84g.cn
   - xscale.com

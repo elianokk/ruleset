@@ -1,0 +1,53 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 48
+
+host,apple-pay-gateway.apple.com,proxy
+host,cn-apple-pay-gateway.apple.com,proxy
+host-suffix,apple-pay.com,proxy
+host-suffix,apple-pay.rs,proxy
+host-suffix,apple-pay.wang,proxy
+host-suffix,applepay.berlin,proxy
+host-suffix,applepay.co.rs,proxy
+host-suffix,applepay.com.tw,proxy
+host-suffix,applepay.hamburg,proxy
+host-suffix,applepay.hk,proxy
+host-suffix,applepay.info,proxy
+host-suffix,applepay.jp,proxy
+host-suffix,applepay.rs,proxy
+host-suffix,applepay.tv,proxy
+host-suffix,applepaycash.net,proxy
+host-suffix,applepaycash.tv,proxy
+host-suffix,applepaymerchantsupplies.info,proxy
+host-suffix,applepaysupplies.berlin,proxy
+host-suffix,applepaysupplies.com,proxy
+host-suffix,applepaysupplies.info,proxy
+host-suffix,applepaysupplies.net,proxy
+host-suffix,applepaysupplies.tv,proxy
+host-suffix,applewallet.com,proxy
+host-suffix,applewallet.tv,proxy
+ip-cidr,17.32.214.7/32,proxy,no-resolve
+ip-cidr,17.33.192.38/32,proxy,no-resolve
+ip-cidr,17.33.193.110/32,proxy,no-resolve
+ip-cidr,17.33.194.239/32,proxy,no-resolve
+ip-cidr,17.33.200.169/32,proxy,no-resolve
+ip-cidr,17.33.201.101/32,proxy,no-resolve
+ip-cidr,17.33.202.35/32,proxy,no-resolve
+ip-cidr,17.141.128.7/32,proxy,no-resolve
+ip-cidr,17.141.128.71/32,proxy,no-resolve
+ip-cidr,17.141.128.135/32,proxy,no-resolve
+ip-cidr,17.141.128.199/32,proxy,no-resolve
+ip-cidr,17.141.129.12/32,proxy,no-resolve
+ip-cidr,17.157.96.181/32,proxy,no-resolve
+ip-cidr,17.171.78.7/32,proxy,no-resolve
+ip-cidr,17.171.78.71/32,proxy,no-resolve
+ip-cidr,17.171.78.135/32,proxy,no-resolve
+ip-cidr,17.171.78.199/32,proxy,no-resolve
+ip-cidr,17.171.79.12/32,proxy,no-resolve
+ip-cidr,60.29.205.104/32,proxy,no-resolve
+ip-cidr,60.29.205.106/32,proxy,no-resolve
+ip-cidr,60.29.205.108/32,proxy,no-resolve
+ip-cidr,101.230.204.232/32,proxy,no-resolve
+ip-cidr,101.230.204.240/32,proxy,no-resolve
+ip-cidr,101.230.204.242/32,proxy,no-resolve

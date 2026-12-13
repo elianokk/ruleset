@@ -7,10 +7,12 @@
         "nvidia.tt.omtrdc.net"
       ],
       "domain_suffix": [
+        "geforce.cn",
         "geforce.co.kr",
         "geforce.co.uk",
         "geforce.com",
         "geforce.com.tw",
+        "gputechconf.cn",
         "gputechconf.co.kr",
         "gputechconf.com",
         "gputechconf.com.au",
@@ -22,6 +24,7 @@
         "nvidia.at",
         "nvidia.be",
         "nvidia.ch",
+        "nvidia.cn",
         "nvidia.co.at",
         "nvidia.co.in",
         "nvidia.co.jp",

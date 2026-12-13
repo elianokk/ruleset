@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 10
+# Rule Count: 36
 
 DOMAIN-SUFFIX,atl-paas.net
 DOMAIN-SUFFIX,atlassian-dev.net
@@ -13,3 +13,29 @@ DOMAIN-SUFFIX,ss-inf.net
 DOMAIN-SUFFIX,statuspage.io
 DOMAIN-SUFFIX,trello.com
 DOMAIN-SUFFIX,trellocdn.com
+IP-CIDR,13.35.248.0/24,no-resolve
+IP-CIDR,13.200.41.128/25,no-resolve
+IP-CIDR,13.227.180.0/24,no-resolve
+IP-CIDR,13.227.213.0/24,no-resolve
+IP-CIDR,16.63.53.128/25,no-resolve
+IP-CIDR,43.202.69.0/25,no-resolve
+IP-CIDR,104.192.136.0/21,no-resolve
+IP-CIDR,104.192.136.0/24,no-resolve
+IP-CIDR,104.192.137.0/24,no-resolve
+IP-CIDR,104.192.138.0/24,no-resolve
+IP-CIDR,104.192.139.0/24,no-resolve
+IP-CIDR,104.192.140.0/24,no-resolve
+IP-CIDR,104.192.141.0/24,no-resolve
+IP-CIDR,104.192.142.0/24,no-resolve
+IP-CIDR,104.192.143.0/24,no-resolve
+IP-CIDR,131.162.88.0/21,no-resolve
+IP-CIDR,131.162.88.0/23,no-resolve
+IP-CIDR,185.166.140.0/22,no-resolve
+IP-CIDR,185.166.140.0/24,no-resolve
+IP-CIDR,185.166.141.0/24,no-resolve
+IP-CIDR,185.166.142.0/24,no-resolve
+IP-CIDR,185.166.143.0/24,no-resolve
+IP-CIDR6,2401:1d80:3000::/36,no-resolve
+IP-CIDR6,2401:1d80:32fd::/48,no-resolve
+IP-CIDR6,2401:1d80:32fe::/48,no-resolve
+IP-CIDR6,2401:1d80:32ff::/48,no-resolve

@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 3
+
+domain_set:
+  - init.ess.apple.com
+
+domain_suffix_set:
+  - imessage.tv
+  - iphoneimessage.com

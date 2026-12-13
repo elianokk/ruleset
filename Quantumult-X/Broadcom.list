@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 104
+# Rule Count: 105
 
 host,vmware.tt.omtrdc.net,proxy
 host-suffix,air-watch.com,proxy
@@ -43,6 +43,7 @@ host-suffix,gitstar.net,proxy
 host-suffix,gopivotal.com,proxy
 host-suffix,gopivotal.net,proxy
 host-suffix,greenplum.net,proxy
+host-suffix,heptio.cn,proxy
 host-suffix,heptio.com,proxy
 host-suffix,hwslabs.com,proxy
 host-suffix,immidio.com,proxy

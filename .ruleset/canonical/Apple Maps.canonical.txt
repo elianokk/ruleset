@@ -1,0 +1,2 @@
+DOMAIN-SUFFIX,apple-mapkit.com
+DOMAIN-SUFFIX,maps.apple.com

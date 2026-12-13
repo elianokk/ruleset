@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 453
+# Rule Count: 461
 
 host,21vbc.com,direct
 host,21vbluecloud.com,direct
@@ -23,6 +23,7 @@ host,cdn-cn4.apple-mapkit.com,direct
 host,certs.apple.com,direct
 host,cl2-cn.apple.com,direct
 host,cl4-cn.apple.com,direct
+host,cn-apple-pay-gateway.apple.com,direct
 host,cn.bing.com,direct
 host,cn.bing.net,direct
 host,cn.download.nvidia.com,direct
@@ -75,6 +76,7 @@ host,is4-ssl.mzstatic.com,direct
 host,is4.mzstatic.com,direct
 host,is5-ssl.mzstatic.com,direct
 host,is5.mzstatic.com,direct
+host,maps.apple.com,direct
 host,mesu.apple.com,direct
 host,o365cn.com,direct
 host,ocsp.apple.com,direct
@@ -456,3 +458,9 @@ host-suffix,yahoo.com.cn,direct
 host-suffix,yamaxun.cn,direct
 host-suffix,z.cn,direct
 host-suffix,zoom.com.cn,direct
+ip-cidr,60.29.205.104/32,direct,no-resolve
+ip-cidr,60.29.205.106/32,direct,no-resolve
+ip-cidr,60.29.205.108/32,direct,no-resolve
+ip-cidr,101.230.204.232/32,direct,no-resolve
+ip-cidr,101.230.204.240/32,direct,no-resolve
+ip-cidr,101.230.204.242/32,direct,no-resolve

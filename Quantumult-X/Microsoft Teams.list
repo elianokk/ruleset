@@ -1,0 +1,16 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 11
+
+host-suffix,teams.cloud.microsoft,proxy
+host-suffix,teams.microsoft.com,proxy
+ip-cidr,52.112.0.0/14,proxy,no-resolve
+ip-cidr,52.122.0.0/15,proxy,no-resolve
+ip6-cidr,2603:1027::/48,proxy,no-resolve
+ip6-cidr,2603:1037::/48,proxy,no-resolve
+ip6-cidr,2603:1047::/48,proxy,no-resolve
+ip6-cidr,2603:1057::/48,proxy,no-resolve
+ip6-cidr,2603:1063::/38,proxy,no-resolve
+ip6-cidr,2620:1ec:6::/48,proxy,no-resolve
+ip6-cidr,2620:1ec:40::/42,proxy,no-resolve

@@ -4,7 +4,10 @@
   "category": "AI Intl",
   "purpose": "client-to-service destination",
   "count": 3,
-  "sha256": "92f3df4204c74f50beb85a8271732f35d852c2e2f83c30b1a9093ea5ca1dfaef",
-  "fetched_at_utc": "2026-12-12T15:35:08.096076+00:00",
+  "sha256": "cef62db765c56086d514e7d6029c438bf60bac8d4b41300eea93a4c1f6db3bd6",
+  "upstream_sha256": {
+    "https://platform.claude.com/docs/en/api/ip-addresses": "9a248539f99573b931a6cd0cdf664d5e56aefc259285abe4a7a1949f60a9ef91"
+  },
+  "fetched_at_utc": "2026-12-13T13:02:47.013621+00:00",
   "mode": "fresh"
 }

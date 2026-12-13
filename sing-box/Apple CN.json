@@ -19,6 +19,7 @@
         "certs.apple.com",
         "cl2-cn.apple.com",
         "cl4-cn.apple.com",
+        "cn-apple-pay-gateway.apple.com",
         "crl.apple.com",
         "discussionschinese.apple.com",
         "download.developer.apple.com",
@@ -49,6 +50,7 @@
         "is4.mzstatic.com",
         "is5-ssl.mzstatic.com",
         "is5.mzstatic.com",
+        "maps.apple.com",
         "mesu.apple.com",
         "ocsp.apple.com",
         "ocsp2.apple.com",
@@ -126,6 +128,14 @@
         "xn--czrs0t4phtr3a.cn",
         "xn--fiqs8sxootzz.cn",
         "xn--ohq11k7pl25iyo8a.cn"
+      ],
+      "ip_cidr": [
+        "60.29.205.104/32",
+        "60.29.205.106/32",
+        "60.29.205.108/32",
+        "101.230.204.232/32",
+        "101.230.204.240/32",
+        "101.230.204.242/32"
       ]
     }
   ]

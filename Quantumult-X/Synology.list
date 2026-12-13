@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 18
+# Rule Count: 20
 
 host-suffix,diskstation.me,proxy
 host-suffix,dscloud.biz,proxy
@@ -16,7 +16,9 @@ host-suffix,familyds.org,proxy
 host-suffix,gofile.me,proxy
 host-suffix,i234.me,proxy
 host-suffix,myds.me,proxy
+host-suffix,quickconnect.cn,proxy
 host-suffix,quickconnect.to,proxy
+host-suffix,synology.cn,proxy
 host-suffix,synology.com,proxy
 host-suffix,synology.me,proxy
 host-suffix,synologydownload.com,proxy

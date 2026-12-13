@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/13
-# Rule Count: 3
+# Rule Count: 4
 
 DOMAIN-SUFFIX,asus.com
+DOMAIN-SUFFIX,asus.com.cn
 DOMAIN-SUFFIX,asuscloud.com
 DOMAIN-SUFFIX,asuswebstorage.com

@@ -10,9 +10,16 @@ FILES = {'DNS Accelerate CN': ('dnsmasq-china.conf', 90000),
          'Apple DNS CN': ('apple.china.conf', 100), 'Google DNS CN': ('google.china.conf', 70),
          'DNS Hijacking': ('bogus-nxdomain.china.conf', 80)}
 SOURCE = 'felixonmars/dnsmasq-china-list'
+# Public resolver IPs identify a destination, not the encryption protocol.
+PUBLIC_RESOLVERS = {
+    'Google': ['8.8.8.8/32', '8.8.4.4/32', '2001:4860:4860::8888/128', '2001:4860:4860::8844/128'],
+    'Cloudflare': ['1.1.1.1/32', '1.0.0.1/32', '2606:4700:4700::1111/128', '2606:4700:4700::1001/128'],
+}
+INTERNATIONAL = [ip for values in PUBLIC_RESOLVERS.values() for ip in values] + [
+    '9.9.9.9/32', '149.112.112.112/32', '2620:fe::fe/128', '2620:fe::9/128']
 DNS_IPS = {'DNS CN': ['119.29.29.29/32', '180.184.1.1/32', '180.184.2.2/32', '223.5.5.5/32', '223.6.6.6/32',
                       '2400:3200::1/128', '2400:3200:baba::1/128', '2402:4e00::/128', '2402:4e00:1::/128'],
-           'DNS Intl': ['1.0.0.1/32', '1.1.1.1/32', '8.8.4.4/32', '8.8.8.8/32', '9.9.9.9/32']}
+           'DNS Intl': INTERNATIONAL, 'DoT': INTERNATIONAL, 'DoH': INTERNATIONAL}
 DOT = {'dns.google', 'one.one.one.one', 'dns.quad9.net'}
 
 
@@ -22,7 +29,8 @@ def endpoints(rows):
     cn = index['DNS CN']
     if not DOT <= doh['exact'] or cn['exact'] & doh['exact']:
         raise BuildError('Review regional DNS CN / DoH endpoint changes')
-    cn.setdefault('ip_cidr', set()).update(DNS_IPS['DNS CN'])
+    for row in (cn, doh):
+        row.setdefault('ip_cidr', set()).update(DNS_IPS[row['name']])
     for name, hosts, suffix in [('DNS Intl', doh['exact'], doh['suffix']), ('DoT', DOT, set())]:
         if name in index:
             raise BuildError('duplicate DNS route: ' + name)
