@@ -41,6 +41,146 @@
         "category-password-management"
       ],
       "description": "密码管理服务"
+    },
+    {
+      "name": "Speedtest",
+      "sources": [
+        "category-speedtest"
+      ],
+      "description": "网络测速与测速节点"
+    },
+    {
+      "name": "IP Check",
+      "sources": [
+        "category-ip-geo-detect"
+      ],
+      "description": "公网 IP、地理位置与 IPv6 检测"
+    },
+    {
+      "name": "Remote Control",
+      "sources": [
+        "category-remote-control"
+      ],
+      "description": "远程桌面、协助与设备控制"
+    },
+    {
+      "name": "Browsers",
+      "sources": [
+        "category-browser-!cn"
+      ],
+      "description": "浏览器与浏览器项目服务"
+    },
+    {
+      "name": "Forums",
+      "sources": [
+        "category-forums"
+      ],
+      "description": "论坛、问答与社区讨论"
+    },
+    {
+      "name": "Game Downloads",
+      "sources": [
+        "category-game-platforms-download"
+      ],
+      "description": "游戏安装包、补丁及客户端更新"
+    },
+    {
+      "name": "Android Downloads",
+      "sources": [
+        "category-android-app-download"
+      ],
+      "description": "Android 应用商店与安装包下载"
+    },
+    {
+      "name": "Web Archive",
+      "sources": [
+        "category-web-archive"
+      ],
+      "description": "网页存档与历史快照"
+    },
+    {
+      "name": "Containers",
+      "sources": [
+        "category-container"
+      ],
+      "description": "容器镜像仓库"
+    },
+    {
+      "name": "Tech Media",
+      "sources": [
+        "category-tech-media"
+      ],
+      "description": "科技媒体与开发者资讯"
+    },
+    {
+      "name": "Finance",
+      "sources": [
+        "category-finance"
+      ],
+      "description": "券商、金融平台及部分银行与支付服务"
+    },
+    {
+      "name": "Antivirus",
+      "sources": [
+        "category-antivirus"
+      ],
+      "description": "安全软件与病毒库服务"
+    },
+    {
+      "name": "DDNS",
+      "sources": [
+        "category-ddns"
+      ],
+      "description": "动态域名服务，可能包含用户自建站点"
+    },
+    {
+      "name": "VoIP",
+      "sources": [
+        "category-voip"
+      ],
+      "description": "网络电话服务，目前仅含 Talkatone"
+    },
+    {
+      "name": "Emby",
+      "sources": [
+        "category-emby"
+      ],
+      "description": "上游收录的 Emby 媒体服务站点"
+    },
+    {
+      "name": "Certificates",
+      "sources": [
+        "category-cas"
+      ],
+      "description": "证书颁发与证书状态服务"
+    },
+    {
+      "name": "CDN",
+      "sources": [
+        "category-cdn-!cn"
+      ],
+      "description": "内容分发网络，可能影响使用共享节点的第三方站点"
+    },
+    {
+      "name": "DoH",
+      "sources": [
+        "category-doh"
+      ],
+      "description": "加密 DNS 查询主机，保留已审核的国内直连入口"
+    },
+    {
+      "name": "NTP",
+      "sources": [
+        "category-ntp"
+      ],
+      "description": "网络时间同步服务"
+    },
+    {
+      "name": "Organizations",
+      "sources": [
+        "category-orgs"
+      ],
+      "description": "非营利组织、基金会与开放项目"
     }
   ],
   "brands": [
@@ -49,7 +189,13 @@
       "source_tag": "google",
       "members": [
         "Google News",
-        "YouTube"
+        "YouTube",
+        "Gemini",
+        "Android",
+        "Firebase",
+        "Flutter",
+        "Golang",
+        "Google Trust Services"
       ]
     },
     {
@@ -71,7 +217,10 @@
         "Amazon Luna",
         "Amazon Music",
         "Amazon Pay",
-        "Prime Video"
+        "Prime Video",
+        "Twitch",
+        "Imdb",
+        "Amazon Trust"
       ]
     },
     {
@@ -80,8 +229,223 @@
       "members": [
         "GitHub Copilot",
         "Microsoft Copilot",
-        "Xbox"
+        "Xbox",
+        "LinkedIn",
+        "Microsoft PKI"
       ]
+    },
+    {
+      "name": "Meta",
+      "source_tag": "meta",
+      "members": [
+        "Facebook",
+        "Facebook Dev",
+        "Instagram",
+        "Facebook Messenger",
+        "Meta AI",
+        "Threads",
+        "WhatsApp"
+      ]
+    },
+    {
+      "name": "Sony",
+      "source_tag": "sony",
+      "members": [
+        "PlayStation",
+        "Sonypictures"
+      ]
+    },
+    {
+      "name": "Adobe",
+      "source_tag": "adobe",
+      "members": [],
+      "exclude_tags": [
+        "adobe-activation"
+      ]
+    },
+    {
+      "name": "Mozilla",
+      "source_tag": "mozilla",
+      "members": []
+    },
+    {
+      "name": "Atlassian",
+      "source_tag": "atlassian",
+      "members": [],
+      "exclude_roots": [
+        "bitbucket.io"
+      ]
+    },
+    {
+      "name": "Cisco",
+      "source_tag": "cisco",
+      "members": []
+    },
+    {
+      "name": "Oracle",
+      "source_tag": "oracle",
+      "members": [
+        "Java"
+      ]
+    },
+    {
+      "name": "IBM",
+      "source_tag": "ibm",
+      "members": [
+        "Hashicorp"
+      ]
+    },
+    {
+      "name": "Broadcom",
+      "source_tag": "broadcom",
+      "members": []
+    },
+    {
+      "name": "Samsung",
+      "source_tag": "samsung",
+      "members": []
+    },
+    {
+      "name": "Intel",
+      "source_tag": "intel",
+      "members": [
+        "Intel Dev"
+      ]
+    },
+    {
+      "name": "NVIDIA",
+      "source_tag": "nvidia",
+      "members": [],
+      "exclude_tags": [
+        "huggingface"
+      ]
+    },
+    {
+      "name": "AMD",
+      "source_tag": "amd",
+      "members": []
+    },
+    {
+      "name": "Dell",
+      "source_tag": "dell",
+      "members": []
+    },
+    {
+      "name": "HP",
+      "source_tag": "hp",
+      "members": []
+    },
+    {
+      "name": "Tesla",
+      "source_tag": "tesla",
+      "members": []
+    },
+    {
+      "name": "Canon",
+      "source_tag": "canon",
+      "members": []
+    },
+    {
+      "name": "ASUS",
+      "source_tag": "asus",
+      "members": []
+    },
+    {
+      "name": "LG",
+      "source_tag": "lg",
+      "members": []
+    },
+    {
+      "name": "Qualcomm",
+      "source_tag": "qualcomm",
+      "members": []
+    },
+    {
+      "name": "Synology",
+      "source_tag": "synology",
+      "members": []
+    },
+    {
+      "name": "QNAP",
+      "source_tag": "qnap",
+      "members": []
+    },
+    {
+      "name": "Cloudflare",
+      "source_tag": "cloudflare",
+      "members": [
+        "Cloudflare AI Gateway",
+        "Cloudflare IPFS"
+      ],
+      "exclude_roots": [
+        "workers.dev",
+        "pages.dev",
+        "r2.dev",
+        "trycloudflare.com"
+      ]
+    },
+    {
+      "name": "Zoom",
+      "source_tag": "zoom",
+      "members": []
+    },
+    {
+      "name": "Notion",
+      "source_tag": "notion",
+      "members": []
+    },
+    {
+      "name": "Zoho",
+      "source_tag": "zoho",
+      "members": []
+    },
+    {
+      "name": "Salesforce",
+      "source_tag": "salesforce",
+      "members": []
+    },
+    {
+      "name": "Autodesk",
+      "source_tag": "autodesk",
+      "members": []
+    },
+    {
+      "name": "DigitalOcean",
+      "source_tag": "digitalocean",
+      "members": []
+    },
+    {
+      "name": "Vultr",
+      "source_tag": "vultr",
+      "members": []
+    },
+    {
+      "name": "Hetzner",
+      "source_tag": "hetzner",
+      "members": []
+    },
+    {
+      "name": "Akamai",
+      "source_tag": "akamai",
+      "members": []
+    },
+    {
+      "name": "Fastly",
+      "source_tag": "fastly",
+      "members": []
+    },
+    {
+      "name": "Yahoo",
+      "source_tag": "yahoo",
+      "members": [],
+      "exclude_tags": [
+        "flickr"
+      ]
+    },
+    {
+      "name": "SpaceX",
+      "source_tag": "spacex",
+      "members": []
     }
   ],
   "products": [
@@ -152,13 +516,6 @@
       ],
       "evidence_url": "https://www.google.com/supported_domains",
       "evidence_note": "Google 官方支持地区列表确认搜索主站；此细则只覆盖该入口主机。"
-    },
-    {
-      "brand": "Google",
-      "name": "Google Gemini",
-      "tags": [
-        "google-gemini"
-      ]
     },
     {
       "brand": "Google",
@@ -256,6 +613,104 @@
       "name": "Xbox",
       "tags": [
         "xbox"
+      ]
+    },
+    {
+      "brand": "Meta",
+      "name": "Oculus",
+      "tags": [
+        "oculus"
+      ]
+    },
+    {
+      "brand": "Adobe",
+      "name": "Typekit",
+      "tags": [
+        "typekit"
+      ]
+    },
+    {
+      "brand": "Mozilla",
+      "name": "Firefox",
+      "tags": [
+        "firefox"
+      ]
+    },
+    {
+      "brand": "Mozilla",
+      "name": "MDN",
+      "tags": [
+        "mdn"
+      ]
+    },
+    {
+      "brand": "Atlassian",
+      "name": "Trello",
+      "tags": [
+        "trello"
+      ]
+    },
+    {
+      "brand": "Cisco",
+      "name": "Webex",
+      "tags": [
+        "webex"
+      ]
+    },
+    {
+      "brand": "Oracle",
+      "name": "AddThis",
+      "tags": [
+        "addthis"
+      ]
+    },
+    {
+      "brand": "Broadcom",
+      "name": "VMware",
+      "tags": [
+        "vmware"
+      ]
+    },
+    {
+      "brand": "Adobe",
+      "name": "Creative Cloud",
+      "domains": [
+        "creativecloud.com"
+      ]
+    },
+    {
+      "brand": "Adobe",
+      "name": "Behance",
+      "domains": [
+        "behance.net"
+      ]
+    },
+    {
+      "brand": "Atlassian",
+      "name": "Jira",
+      "domains": [
+        "jira.com"
+      ]
+    },
+    {
+      "brand": "Atlassian",
+      "name": "Bitbucket",
+      "domains": [
+        "bitbucket.org"
+      ]
+    },
+    {
+      "brand": "Atlassian",
+      "name": "Statuspage",
+      "domains": [
+        "statuspage.io"
+      ]
+    },
+    {
+      "brand": "SpaceX",
+      "name": "Starlink",
+      "domains": [
+        "starlink.com"
       ]
     }
   ]

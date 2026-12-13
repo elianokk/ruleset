@@ -3,6 +3,7 @@ import json, re, collections, shutil
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from resolver import Source
+from review import load as load_review, apply_domains
 from classification_guard import find_unexplained_shrink, read_canonical_snapshot
 import service_map as sm
 from additions import EXTRA, GAME_TAGS, NATIVE_NAMES, MERGE_NATIVE, FOREIGN_CN, DOMESTIC_INLINE_PLATFORMS, DOMESTIC_AI, GLOBAL_AI_ROOTS, regional_name
@@ -20,6 +21,8 @@ BRANDS = business_catalog['brands']
 BRAND_PRODUCTS = business_catalog['products']
 BRAND_PRODUCT_TAGS = {tag for item in BRAND_PRODUCTS for tag in item.get('tags', [])}
 BRAND_NAMES_BY_TAG = {item['source_tag']: item['name'] for item in BRANDS}
+if len(set(BRAND_NAMES_BY_TAG.values())) != len(BRANDS):
+    raise RuntimeError('business catalog has duplicate brand names')
 if len(BRAND_NAMES_BY_TAG) != len(BRANDS):
     raise RuntimeError('business catalog has duplicate brand source tags')
 for tag in BRAND_NAMES_BY_TAG:
@@ -29,6 +32,28 @@ for product in BRAND_PRODUCTS:
     missing = sorted(set(product.get('tags', [])) - set(s.direct))
     if missing:
         raise RuntimeError(f'{product["name"]} references missing source tags: {missing}')
+
+# Business expansions share one eligibility check. Keep manual direct decisions,
+# regional endpoints and shared hosting outside the new international selectors.
+review_decisions = load_review()
+reviewed_direct = {r['value'] for r in review_decisions if r['kind'] == 'domain'
+                   and r['action'] == 'approve' and r['category'] in {'China-Native', 'Foreign Direct'}}
+# Do not turn an international source's shared suffix into a new route for
+# a reviewed domestic host (e.g. a mainland Ookla node). Keep narrower nodes.
+excluded_roots = {'miniso.com', 'ton.org', 'toncenter.com', 'sc.com', 'onedns.net', 'quantil.com'}
+native_ids = s.resolve('geolocation-cn')
+for brand in BRANDS:
+    excluded_roots.update(brand.get('exclude_roots', []))
+
+def eligible(r):
+    return not (r.id in native_ids or set(r.attrs) & {'cn', 'ads', 'telemetry'} or r.value.endswith('.cn')
+                or r.value == 'ooklaserver.net' or r.value in reviewed_direct or under_roots(r.value, excluded_roots))
+
+def brand_ids(brand):
+    ids = set(s.resolve(brand['source_tag']))
+    for tag in brand.get('exclude_tags', []):
+        ids.difference_update(s.resolve(tag))
+    return {rid for rid in ids if eligible(s.rules[rid])}
 
 def normalize(r):
     if r.kind == 'domain': return ('suffix', r.value)
@@ -160,8 +185,11 @@ CATEGORY_INLINE = collections.defaultdict(list)
 TAG_CATEGORIES = collections.defaultdict(set)
 TAG_REGIONS = collections.defaultdict(set)
 for category, source_names in CATEGORY_SOURCES.items():
-    ids = set().union(*(set(s.resolve(n)) for n in source_names if n in s.direct)) if source_names else set()
-    ids = {rid for rid in ids if 'cn' not in s.rules[rid].attrs}
+    ids = set().union(*(s.resolve(n) for n in source_names))
+    if category in FUNCTIONAL_CATEGORIES:
+        ids = {rid for rid in ids if eligible(s.rules[rid])}
+    else:
+        ids = {rid for rid in ids if 'cn' not in s.rules[rid].attrs}
     CATEGORY_RULES[category] = ids
     for manual_tag in CATEGORY_MANUAL_MEMBERS.get(category, set()):
         if manual_tag in s.direct: CATEGORY_RULES[category].update(s.resolve(manual_tag))
@@ -225,7 +253,11 @@ for product in BRAND_PRODUCTS:
     brand = product['brand']
     if brand not in BRAND_NAMES_BY_TAG.values():
         raise RuntimeError(f'{name} references an unknown brand: {brand}')
-    ids = select(product.get('tags', []), product.get('domains', []), product.get('mode', 'intl'))
+    ids = select(product.get('tags', []), mode='intl')
+    if product.get('domains'):
+        brand_tag = next(b['source_tag'] for b in BRANDS if b['name'] == brand)
+        ids.update(i for i in s.resolve(brand_tag) if under_roots(s.rules[i].value, product['domains']))
+    ids = {i for i in ids if eligible(s.rules[i])}
     vals, unsupported = facts(ids)
     for host in product.get('hosts', []):
         kind, value = host.get('kind'), host.get('value', '').lower().rstrip('.')
@@ -248,9 +280,8 @@ for product in BRAND_PRODUCTS:
                            'official_hosts': product.get('hosts', []),
                            'evidence_url': product.get('evidence_url')})
 
-# Keep mixed upstream members in each evidenced functional aggregate. A curated explicit
-# selector is authoritative; otherwise strongly typed memberships take precedence over
-# broad entertainment memberships. Bahamut is deliberately marked as mixed Games + Media.
+# Keep curated primary memberships while reusing only records actually included
+# by each functional category. Never infer ownership from a category alone.
 CATEGORY_OVERRIDES = {
     'bahamut': {'Games Intl', 'Media Intl'},
     'tiktok': {'Media Intl'},
@@ -260,6 +291,18 @@ TAG_NAMES = {'bytedance-ai-!cn':'ByteDance AI Intl','comfy-ui-launcher':'ComfyUI
              'misskey-universe':'Misskey Universe','ok':'OK','bitflyer':'bitFlyer','zb':'ZB',
              'bahamut':'Bahamut','bbc':'BBC','ap':'Associated Press','afp':'AFP','c-span':'C-SPAN',
              'npr':'NPR','nhk':'NHK','wsj':'The Wall Street Journal','ft':'Financial Times','kucoin':'KuCoin','dmm':'DMM'}
+TAG_NAMES.update({
+    'google-trust-services': 'Google Trust Services', 'amazontrust': 'Amazon Trust',
+    'microsoft-pki': 'Microsoft PKI', 'cloudflare-ipfs': 'Cloudflare IPFS',
+    'ookla-speedtest': 'Ookla Speedtest', 'openspeedtest': 'OpenSpeedTest',
+    'ipip': 'IPIP Intl', 'teamviewer': 'TeamViewer', 'apkmirror': 'APKMirror', 'apkpure': 'APKPure',
+    'apkcombo': 'APKCombo', 'librewolf': 'LibreWolf', 'test-ipv6': 'Test IPv6',
+    'archivetoday': 'Archive.today', 'nodeseek': 'NodeSeek', 'linuxdo': 'Linux DO',
+    'ibkr': 'IBKR', 'eset': 'ESET', 'noip': 'No-IP', 'letsencrypt': "Let's Encrypt",
+    'jsdelivr': 'jsDelivr', 'openstreetmap': 'OpenStreetMap', 'f-droid': 'F-Droid',
+    'ieee': 'IEEE', 'nist': 'NIST', 'xda': 'XDA', 'hsbc': 'HSBC', 'torproject': 'Tor Project',
+    **BRAND_NAMES_BY_TAG,
+})
 for tag, inferred in sorted(TAG_CATEGORIES.items()):
     explicit = covered_tag_categories.get(tag, set())
     if tag in CATEGORY_OVERRIDES:
@@ -269,6 +312,7 @@ for tag, inferred in sorted(TAG_CATEGORIES.items()):
     else:
         strong = inferred & {'AI Intl', 'Games Intl', 'Social Intl', 'Crypto', 'Banks'}
         assigned = strong or inferred
+    assigned = assigned | (inferred & FUNCTIONAL_CATEGORIES.keys())
     ids = set(s.resolve(tag))
     for category in sorted(assigned):
         if category not in CATEGORY_RULES:
@@ -285,11 +329,18 @@ for tag, inferred in sorted(TAG_CATEGORIES.items()):
                                  'unsupported_records': len(unsupported), 'unsupported_preview': unsupported[:20]})
             continue
         name = tag_display_names.get(tag, TAG_NAMES.get(tag, tag.replace('-', ' ').title()))
-        regions = TAG_REGIONS.get(tag, set()) if category == 'Banks' else set()
+        regions = TAG_REGIONS.get(tag, set()) if 'Banks' in assigned else set()
         if len(regions) == 1 and not name.endswith(' ' + next(iter(regions))):
             name = name + ' ' + next(iter(regions))
         name = regional_name(name)
-        services[(category, name)].extend(vals)
+        if category in FUNCTIONAL_CATEGORIES and (explicit or tag in BRAND_NAMES_BY_TAG):
+            # A partial include must not widen a curated detail or leak its other
+            # records into this purpose. The membership still drives IP aggregation.
+            CATEGORY_INLINE[category].extend(vals)
+            services.setdefault((category, name), [])
+        else:
+            services[(category, name)].extend(vals)
+        tag_display_names.setdefault(tag, name)
         auto_generated_tags.add(tag)
         added_status.append({'category': category, 'requested_name': tag, 'output_name': name,
                              'status': 'generated', 'upstream_records': len(picked),
@@ -297,7 +348,7 @@ for tag, inferred in sorted(TAG_CATEGORIES.items()):
                              'unsupported_preview': unsupported[:20], 'discovery': 'source-category member'})
 
 # China baseline and named domestic fine rules.
-cn_ids = s.resolve('geolocation-cn')
+cn_ids = native_ids
 cnvals, cnunsupported = facts(cn_ids)
 # Foreign Direct is explicitly scoped to verified foreign brands' mainland records.
 fd_services = collections.defaultdict(list); fd_evidence=[]; fd_unsupported=[]
@@ -355,7 +406,6 @@ for name, roots in DOMESTIC_AI.items():
                          'unsupported_records':len(unsupported),'unsupported_preview':unsupported[:50]})
 
 # Region conflict cleaning. Existing positive-only suffix formats cannot express exclusions.
-intl_values=[v for (cat,n), vs in services.items() for v in vs]
 # TON blockchain endpoints are not Telegram messenger routing facts.
 services[('Social Intl','Telegram')]=[v for v in services[('Social Intl','Telegram')] if v[1] not in {'ton.org','toncenter.com'}]
 # Disney's upstream label includes theme parks, news and retail. Select the streaming provider.
@@ -452,23 +502,6 @@ all_facts = collections.defaultdict(list)
 for key, vals in services.items(): all_facts[key[1]].extend(vals)
 for cat in CATEGORY_NAMES:
     all_facts[cat] = ([v for (c,n), vals in services.items() if c == cat for v in vals] + CATEGORY_INLINE.get(cat, []))
-brand_reports = []
-for brand in BRANDS:
-    name, root_tag = brand['name'], brand['source_tag']
-    ids = select([root_tag], [], 'intl')
-    vals, unsupported = facts(ids)
-    members = set(brand.get('members', [])) | brand_product_names[name]
-    missing_members = sorted(member for member in members if not any(key[1] == member for key in services))
-    if missing_members:
-        raise RuntimeError(f'{name} brand bundle references missing product rules: {missing_members}')
-    vals.extend(value for (category, member), values in services.items() if member in members for value in values)
-    if not vals:
-        raise RuntimeError(f'{name} brand bundle has no portable source records')
-    all_facts[name] = vals
-    brand_reports.append({'name': name, 'source_tag': root_tag, 'source_records': len(ids),
-                          'unsupported_records': len(unsupported), 'products': sorted(members)})
-(out / 'brand-coverage.json').write_text(
-    json.dumps({'brands': brand_reports}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 for name, vals in cn_fine.items(): all_facts[name].extend(vals)
 for name, vals in fd_services.items(): all_facts[name].extend(vals)
 all_facts['China-Native'] = cn_native
@@ -501,8 +534,34 @@ for name, cats in category_by_name.items():
 category_by_name = regional_categories
 
 # Explicit human decisions enter the same canonical source as upstream facts.
-from review import apply_domains
-apply_domains(all_facts, category_by_name)
+apply_domains(all_facts, category_by_name, review_decisions)
+brand_reports = []
+for brand in BRANDS:
+    name, root_tag = brand['name'], brand['source_tag']
+    ids = brand_ids(brand)
+    vals, unsupported = facts(ids)
+    members = set(brand.get('members', [])) | brand_product_names[name]
+    missing_members = sorted(member for member in members if not all_facts.get(member))
+    if missing_members:
+        raise RuntimeError(f'{name} brand bundle references missing product rules: {missing_members}')
+    for member in sorted(members):
+        vals.extend(all_facts[member])
+    if not vals:
+        raise RuntimeError(f'{name} brand bundle has no portable source records')
+    all_facts[name] = vals
+    represented = {v[2]['source'] for member in members for v in all_facts[member]}
+    candidates = sorted(child for child, _, _ in s.includes[root_tag]
+                        if child not in represented and ids.intersection(s.resolve(child)))
+    brand_reports.append({'name': name, 'source_tag': root_tag, 'source_records': len(ids),
+                          'product_candidates': candidates,
+                          'unsupported_records': len(unsupported), 'products': sorted(members)})
+company_tags = {child for child, _, _ in s.includes['category-companies']}
+coverage = {'brands': brand_reports, 'company_tags': sorted(company_tags),
+            'brand_candidates': sorted(company_tags - BRAND_NAMES_BY_TAG.keys()),
+            'category_candidates': sorted(t for t in s.direct if t.startswith('category-')
+                                          and not any(t in names for names in CATEGORY_SOURCES.values()))}
+(out / 'brand-coverage.json').write_text(json.dumps(coverage, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
 pending_canonical = {}
 for name, vals in sorted(all_facts.items()):
     exact,suffix=compact(vals); p=canon/(safe(name)+'.canonical.txt')
@@ -664,10 +723,8 @@ empty_status_legend = {
     'manual_category_members':{cat:sorted(tags) for cat,tags in CATEGORY_MANUAL_MEMBERS.items()},
     'external_approved': external_status,
     'source_disposition_count':len(source_dispositions),
-    'brand_bundles': [{'name': item['name'], 'source_tag': item['source_tag'],
-                       'source_records': len(select([item['source_tag']], [], 'intl')),
-                       'product_rules': sorted(set(item.get('members', [])) | brand_product_names[item['name']])}
-                      for item in BRANDS],
+    'brand_bundles': [{'name': b['name'], 'source_tag': b['source_tag'], 'source_records': b['source_records'],
+                       'product_rules': b['products']} for b in brand_reports],
     'category_member_build_failures':[x for x in added_status if x.get('discovery') == 'source-category member' and x.get('status') != 'generated'],
     'source_lineage':'v2fly_family','source_evidence':'pinned-commit-and-line',
     'note':'All category-* files are parsed and expanded; category-only inline records remain in aggregates, and every named source file receives an explicit disposition. selector_record_hits can overlap across selectors and is not a unique-domain count.'

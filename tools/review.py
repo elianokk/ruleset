@@ -110,7 +110,7 @@ def apply_domains(facts, categories, decisions=None):
             if any(overlaps(existing) for existing in facts.get(other, [])):
                 raise ValueError(f"{row['id']}: existing opposite-region rule overlaps {row['value']}; review a narrower endpoint instead")
         existing_categories = categories.get(name, set())
-        if existing_categories and existing_categories != {category}:
+        if existing_categories and category not in existing_categories:
             raise ValueError(f"{row['id']}: platform {name} already has a different category")
         targets = [name, category]
         if category in {'China-Native', 'Foreign Direct'}:

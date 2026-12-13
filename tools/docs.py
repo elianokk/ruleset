@@ -21,6 +21,14 @@ BUSINESS_CATALOG = json.loads((STATE / 'registry' / 'business-catalog.json').rea
 FUNCTIONAL_MAIN = [(item['name'], item['name'], item['description'])
                    for item in BUSINESS_CATALOG['functional_categories']]
 BRAND_NAMES = [item['name'] for item in BUSINESS_CATALOG['brands']]
+BRAND_DESCRIPTIONS = {}
+for brand in BUSINESS_CATALOG['brands']:
+    products = sorted(set(brand['members']) | {p['name'] for p in BUSINESS_CATALOG['products']
+                                               if p['brand'] == brand['name']})
+    BRAND_DESCRIPTIONS[brand['name']] = '、'.join(products) if products else '品牌服务'
+ROUTING_ORDER = ('建议顺序为产品细则 → 品牌 → 用途分类。比如先放 Twitch，再放 Amazon。'
+                 'Apple CN、APNs 等专用规则放在对应品牌前。使用 Gitlab 时，将它放在 China 前，'
+                 '单独匹配 GitLab 静态资源，其余阿里云子域保留原直连范围。')
 AGGREGATES = ({n for n, _, _ in MAIN} | {n for n, _, _ in FUNCTIONAL_MAIN}
               | set(BRAND_NAMES) | {n for n, _ in DIRECT} | set(BLOCKS))
 LABELS = {'Quantumult-X': 'Quantumult X'}
@@ -348,8 +356,8 @@ def homepage(build):
     lines += [fine_summary(build, name, category, description) for name, category, description in MAIN]
     lines += [
         '## 🏷️ 品牌订阅',
-        '品牌规则直接使用品牌名，合并该品牌上游集合和已列出的产品细则，不加 All 后缀。要让某个产品单独走线路，请把它的细则放在品牌规则前。规则按域名或 IP 匹配，不能按同一主机下的网页路径拆分；Apple CN 与 APNs 保持独立规则。',
-        table(build, BRAND_NAMES, descriptions={item['name']: '品牌集合，包含对应产品细则' for item in BUSINESS_CATALOG['brands']}),
+        '品牌规则合并品牌域名和表中列出的产品。' + ROUTING_ORDER,
+        table(build, BRAND_NAMES, descriptions=BRAND_DESCRIPTIONS),
         '## 🧭 按业务用途',
         table(build, [name for name, _, _ in FUNCTIONAL_MAIN],
               descriptions={name: description for name, _, description in FUNCTIONAL_MAIN}),
@@ -439,9 +447,9 @@ def client_readme(build, client):
               table(build, [n for n, _, _ in MAIN], descriptions={n: d for n, _, d in MAIN}, client=client, client_page=True),
               '## 🏷️ 品牌订阅',
               table(build, BRAND_NAMES,
-                    descriptions={item['name']: '品牌规则包含品牌集合及列出的产品细则' for item in BUSINESS_CATALOG['brands']},
+                    descriptions=BRAND_DESCRIPTIONS,
                     client=client, client_page=True),
-              '产品细则应放在品牌规则前；Apple CN 与 APNs 继续使用各自规则。按域名匹配时，同一主机下不同网页路径无法分开。',
+              ROUTING_ORDER + '同一主机下不同网页路径无法按域名分开。',
               '## 🧭 按业务用途',
               table(build, [name for name, _, _ in FUNCTIONAL_MAIN],
                     descriptions={name: description for name, _, description in FUNCTIONAL_MAIN},
@@ -485,7 +493,7 @@ def source_docs(build):
     categories = [name for name in source.direct if name.startswith('category-')]
     lines = ['# 特别鸣谢', '[返回首页](../README.md) · [全部标签索引](UPSTREAM-TAGS.md) · [IP 体系方法](IP-SOURCES.md)', source_table(),
              '## V2Fly 的文件标签与属性',
-             f'当前固定提交 [`{commit[:12]}`](https://github.com/v2fly/domain-list-community/tree/{commit}/data) 解析出 {len(source.direct):,} 个文件或关联标签、{len(categories)} 个 category-* 分类，以及 {len(source.rules):,} 条原始记录。八类对应的上游分类会展开为平台细则与汇总；每个文件的生成、合并、汇总或范围外状态见[上游去向清单](../.ruleset/source-dispositions.json)。',
+             f'当前固定提交 [`{commit[:12]}`](https://github.com/v2fly/domain-list-community/tree/{commit}/data) 解析出 {len(source.direct):,} 个文件或关联标签、{len(categories)} 个 category-* 分类，以及 {len(source.rules):,} 条原始记录。已接入的上游分类会展开为平台细则与汇总；每个文件的生成、合并、汇总或范围外状态见[上游去向清单](../.ruleset/source-dispositions.json)。',
              '| 标记 | 含义与本仓库用法 | 原始记录数 |', '| --- | --- | ---: |',
              f'| `@ads` | 广告属性，生成 Ads | {attrs["ads"]} |',
              f'| `@telemetry` | 遥测属性，生成 Telemetry；与 Ads 重复时保留在 Ads | {attrs["telemetry"]} |',
@@ -567,6 +575,8 @@ def supporting_docs(build):
 | --- | --- |
 | `.ruleset/cache/` | 最近成功的来源快照及下载元数据 |
 | `.ruleset/source-lock.json` | 来源提交、摘要和血缘 |
+| `.ruleset/brand-coverage.json` | 品牌、关联产品与待核对的上游分类及服务 |
+| `.ruleset/catalog-audit.json` | 最终订阅的品牌漏项、相同内容及直连覆盖变化 |
 | `.ruleset/compiler-input-hashes.json` | 各规则的编译输入及输出 SHA-256 |
 | `.ruleset/rule-updates.json` | 规则内容摘要与上次变化时间，细则表格按北京时间显示 |
 | `.ruleset/temporary.jsonl` | 临时生命周期状态、失败日及下次观察时间 |

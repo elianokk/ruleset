@@ -37,15 +37,10 @@ def read_canonical_snapshot(directory: Path) -> dict[str, set[tuple[str, str]]]:
 
 def _current_covers(kind: str, value: str, current: set[tuple[str, str]]) -> bool:
     """Return whether the new rules preserve the old match scope."""
-    if kind == 'exact':
-        return ('exact', value) in current or any(
-            new_kind == 'suffix' and (value == new_value or value.endswith('.' + new_value))
-            for new_kind, new_value in current
-        )
-    return any(
-        new_kind == 'suffix' and (value == new_value or value.endswith('.' + new_value))
-        for new_kind, new_value in current
-    )
+    if (kind, value) in current:
+        return True
+    labels = value.split('.')
+    return any(('suffix', '.'.join(labels[i:])) in current for i in range(len(labels)))
 
 
 def find_unexplained_shrink(

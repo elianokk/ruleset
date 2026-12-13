@@ -234,12 +234,19 @@ def main():
         inputs.update(path.name.encode()); inputs.update(path.read_bytes())
     fingerprint = inputs.hexdigest()
     stamp = STATE/'classification-input-hash.txt'
+    coverage_path = STATE/'brand-coverage.json'
+    prior = json.loads(coverage_path.read_text('utf-8')) if coverage_path.exists() else {}
     should_classify = not stamp.exists() or stamp.read_text().strip()!=fingerprint or not (STATE/'manifest.json').exists()
+    if 'company_tags' not in prior:
+        should_classify = True
     if should_classify:
         env=os.environ.copy();env['RULESET_DLC_DIR']=str(cache)
         run=subprocess.run([sys.executable,str(ROOT/'tools'/'classify.py')],cwd=ROOT,env=env)
         if run.returncode: raise RuntimeError('classification failed; generated output will not be published')
         write_if_changed(stamp, (fingerprint+'\n').encode())
+    coverage = json.loads(coverage_path.read_text('utf-8'))
+    report['new_brand_candidates'] = sorted(set(coverage['brand_candidates']) - set(prior.get('company_tags', [])))
+    report['product_candidates'] = {b['name']: b['product_candidates'] for b in coverage['brands'] if b['product_candidates']}
     report['classification'] = 'rebuilt' if should_classify else 'reused-unchanged'
     report['manual_review_decisions'] = len(review_decisions)
     report['event'] = os.getenv('GITHUB_EVENT_NAME','local')

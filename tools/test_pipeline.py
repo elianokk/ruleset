@@ -64,10 +64,11 @@ if classification_path.exists() and manifest_path.exists() and dispositions_path
     for category in functional_names:
         assert by_name.get(category,{}).get('domain_rules',0)>0, f'empty functional category: {category}'
     brand_rows={item['name']:item for item in business_catalog['brands']}
-    for brand in ('Google','Apple','Amazon','Microsoft'):
+    assert {'Google','Apple','Amazon','Microsoft','Meta','NVIDIA','Cloudflare'} <= brand_rows.keys()
+    for brand in brand_rows:
         row=by_name.get(brand,{})
         assert row.get('domain_rules',0)>0, f'empty brand bundle: {brand}'
-        assert row.get('categories')==['Brand Bundles'], f'incorrect brand category: {brand}'
+        assert 'Brand Bundles' in row.get('categories', []), f'incorrect brand category: {brand}'
         assert not any(name.casefold()==(brand+' all').casefold() for name in by_name), f'unwanted All suffix for {brand}'
         for member in brand_rows[brand]['members']:
             assert by_name.get(member,{}).get('domain_rules',0)>0, f'missing brand product detail: {brand} / {member}'
@@ -80,7 +81,10 @@ if classification_path.exists() and manifest_path.exists() and dispositions_path
     assert 'DOMAIN-SUFFIX,drive.google.com' in google_drive
     assert 'DOMAIN,www.google.com' in google_search
     brand_coverage=json.loads((repo/'.ruleset'/'brand-coverage.json').read_text(encoding='utf-8'))
-    assert {item['name'] for item in brand_coverage['brands']}=={'Google','Apple','Amazon','Microsoft'}
+    assert {item['name'] for item in brand_coverage['brands']}==set(brand_rows)
+    assert not {'Google Gemini', 'Messenger'} & by_name.keys()
+    for service in ('Telegram', 'WhatsApp', 'Slack', 'Discord', 'LINE', 'Facebook Messenger'):
+        assert {'Communication', 'Social Intl'} <= set(by_name[service]['categories']), service
     assert by_name.get('TikTok',{}).get('categories')==['Media Intl']
     assert by_name.get('JPMorgan Chase US',{}).get('categories')==['Banks']
     airwallex=by_name.get('Airwallex',{})

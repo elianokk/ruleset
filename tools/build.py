@@ -135,6 +135,20 @@ def ancestors(domain: str):
     for i in range(1, len(labels)):
         yield '.'.join(labels[i:])
 
+def protected_parents(exact, suffix):
+    # A dedicated GitLab asset host takes precedence over the shared domestic
+    # service. Other conflicting hosts/suffixes must still be checked normally.
+    parents = {}
+    for kind, values in (('DOMAIN', exact), ('DOMAIN-SUFFIX', suffix)):
+        for root in sorted(values):
+            for parent in ancestors(root):
+                if (kind == 'DOMAIN' and root == 'gitlab-assets.oss-cn-hongkong.aliyuncs.com'
+                        and parent == 'aliyuncs.com'):
+                    continue
+                parents.setdefault(parent, (kind, root))
+    return parents
+
+
 def compact(exact: set[str], suffix: set[str]) -> tuple[list[str], list[str]]:
     suffix = set(suffix)
     # Check only label ancestors; avoids quadratic work on the 44k-domain source.
@@ -312,6 +326,9 @@ def main() -> int:
         retained = json.loads(retained_path.read_text('utf-8')) if retained_path.exists() else {}
         source_domains.update(retained)
         source_domains.difference_update(dead_domains)
+        from catalog_audit import DIRECT, audit, read_scopes
+        client_dir = ROOT / 'sing-box'
+        previous_direct = read_scopes(client_dir, DIRECT) if (STATE / 'build-manifest.json').exists() else {}
         rows = load_rows()
         by_name = {r['name']: r for r in rows}
         by_name['China']['ip_cidr'] = china_cidrs
@@ -332,13 +349,7 @@ def main() -> int:
             if required not in by_name: raise BuildError(f'required aggregate absent from manifest: {required}')
         intl_exact = {d for r in rows if set(r['categories']) & PROXY_CATEGORIES for d in r['exact']}
         intl_suffix = {d for r in rows if set(r['categories']) & PROXY_CATEGORIES for d in r['suffix']}
-        # The map catches both a domain under an international suffix and a broad
-        # domestic suffix that would cover an international exact host/suffix.
-        protected_ancestors = {}
-        for kind, values in (('DOMAIN', intl_exact), ('DOMAIN-SUFFIX', intl_suffix)):
-            for root in values:
-                protected_ancestors.setdefault(root, (kind, root))
-                for parent in ancestors(root): protected_ancestors.setdefault(parent, (kind, root))
+        protected_ancestors = protected_parents(intl_exact, intl_suffix)
         add_domains, conflicts = set(), []
         foreign_roots = set(by_name['Foreign Direct']['suffix'])
         foreign_exacts = set(by_name['Foreign Direct']['exact'])
@@ -467,6 +478,13 @@ def main() -> int:
         render_all(ROOT, blocking_rules, blocking_reports)
         from apns import render as render_apns
         results.extend(render_apns(ROOT, mihomo, singbox, roundtrip=not args.no_roundtrip, skip_compile=args.skip_compile))
+        # Audit rendered scopes, after regional merging, lifecycle and block filters.
+        coverage = json.loads((STATE / 'brand-coverage.json').read_text('utf-8'))
+        scopes = read_scopes(client_dir, [r['name'] for r in results if r.get('canonical_name')])
+        checks = audit(scopes, coverage['brands'], previous_direct, dead_domains)
+        write_if_changed(STATE / 'catalog-audit.json', (json.dumps(checks, ensure_ascii=False, indent=2) + '\n').encode())
+        if checks['status'] != 'passed':
+            raise BuildError('lost domestic coverage or missing product rules; see .ruleset/catalog-audit.json')
         current_names = {r['name'] for r in results}
         retained_artifacts = {f'{client}/{filename}' for row in results for client, files in row.get('client_artifacts', {}).items() for filename in files}
         for old in previous_manifest.get('rules', []):

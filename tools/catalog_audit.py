@@ -1,0 +1,71 @@
+"""Compare published match scopes, including domains added after classification."""
+import collections
+import json
+
+from classification_guard import find_unexplained_shrink
+
+DIRECT = ('China', 'China-Native', 'Foreign Direct')
+
+
+def read_scopes(directory, names):
+    from build import safe_name
+    result = {}
+    for name in names:
+        obj = json.loads((directory / (safe_name(name) + '.json')).read_text('utf-8'))
+        result[name] = {(kind, value) for rule in obj['rules']
+                        for kind, key in (('exact', 'domain'), ('suffix', 'domain_suffix'), ('ip', 'ip_cidr'))
+                        for value in rule.get(key, [])}
+    return result
+
+
+def audit(scopes, brands, previous, dead):
+    # IP membership uses canonical networks. Only domains use suffix matching.
+    domains = {n: {pair for pair in scope if pair[0] != 'ip'} for n, scope in scopes.items()}
+    before = {n: {(k, v) for k, v in scope if k != 'ip' and v not in dead}
+              for n, scope in previous.items()}
+    losses = find_unexplained_shrink(before, domains)
+    missing = []
+    for brand in brands:
+        name = brand['name']
+        for product in brand['products']:
+            if not scopes.get(product) or not scopes.get(name):
+                missing.append({'brand': name, 'product': product, 'reason': 'empty or missing'})
+                continue
+            lost = find_unexplained_shrink({product: domains[product]}, {product: domains[name]})
+            ips = sorted(v for k, v in scopes[product] - scopes[name] if k == 'ip')
+            if lost or ips:
+                missing.append({'brand': name, 'product': product, 'domains': lost, 'ip_cidr': ips})
+    groups = collections.defaultdict(list)
+    for name, scope in sorted(scopes.items()):
+        if scope:
+            groups[frozenset(scope)].append(name)
+    return {'direct_losses': losses, 'missing_products': missing,
+            'brands_checked': len(brands), 'products_checked': sum(len(b['products']) for b in brands),
+            'identical_subscriptions': [names for names in groups.values() if len(names) > 1],
+            'status': 'blocked' if losses or missing else 'passed'}
+
+
+def check_routing(directory):
+    # These are end-to-end routing contracts, independent of catalog membership.
+    required = {
+        'Amazon': {'twitch.tv'}, 'Microsoft': {'linkedin.com'}, 'Meta': {'messenger.com', 'm.me'},
+        'Communication': {'telegram.org', 'whatsapp.com', 'discord.com', 'slack.com', 'line.me'},
+        'Gitlab': {'gitlab-assets.oss-cn-hongkong.aliyuncs.com'},
+        'China': {'airbnb.cn', 'miniso.com', 'aliyuncs.com'},
+        'China-Native': {'airbnb.cn', 'miniso.com', 'aliyuncs.com'},
+    }
+    excluded = {
+        'NVIDIA': {'huggingface.co'}, 'Cloudflare': {'workers.dev', 'pages.dev', 'r2.dev'},
+        'Communication': {'ton.org', 'toncenter.com'}, 'Zoom': {'zoom.com.cn'},
+        'E-commerce': {'airbnb.cn', 'miniso.com'}, 'ByteDance': {'tiktok.com'},
+    }
+    scopes = read_scopes(directory, required.keys() | excluded.keys())
+    for name, values in required.items():
+        expected = {('exact' if name == 'Gitlab' else 'suffix', v) for v in values}
+        lost = find_unexplained_shrink({name: expected}, scopes)
+        if lost:
+            raise ValueError(f'Missing required routing: {lost}')
+    for name, values in excluded.items():
+        for value in values:
+            if not find_unexplained_shrink({name: {('exact', value)}}, scopes):
+                raise ValueError(f'{name} unexpectedly matches {value}')

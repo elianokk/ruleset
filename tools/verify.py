@@ -165,6 +165,8 @@ def main():
     if set(icon)!=required: fail(f'icon subscription fields differ: {set(icon)}')
     if 'updated_at' in json.dumps(icon): fail('per-icon updated_at must not be present')
     if icon['author']!=build['repository'].split('/')[0] or icon['repository']!=f"https://github.com/{build['repository']}": fail('icon subscription owner/repository is not dynamic/current')
+    from catalog_audit import check_routing
+    check_routing(ROOT/'sing-box')
     verify_apns(build)
     for name in ('pcdn', 'Ads', 'Telemetry'):
         verify_blocking(build, binary_cache, name)
@@ -336,6 +338,3 @@ if __name__=='__main__':
     try: main()
     except Exception as exc:
         print(f'VERIFICATION FAILED: {exc}',file=sys.stderr); sys.exit(1)
-
-
-

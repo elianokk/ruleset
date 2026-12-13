@@ -198,7 +198,7 @@ Signal|Signal|signal||intl
 LINE|LINE|line||intl
 KakaoTalk|KakaoTalk||kakaotalk.com talk.kakao.com|intl
 Viber|Viber|viber||intl
-Facebook Messenger|Facebook Messenger||messenger.com|intl
+Facebook Messenger|Facebook Messenger|messenger||intl
 Matrix / Element|Matrix Element||matrix.org element.io|intl
 Snapchat|Snapchat|snap||intl
 Threema|Threema||threema.ch|intl

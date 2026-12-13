@@ -202,17 +202,24 @@ def load_platform_cidrs(*, offline=False, sources=PLATFORM_SOURCES):
 def attach_platform_cidrs(rows, by_platform):
     from review import apply_ips
     apply_ips(rows)
-    from build import INTL_CATEGORIES
+    from build import INTL_CATEGORIES, FUNCTIONAL_CATEGORIES, PROXY_CATEGORIES, BUSINESS_CATALOG
     by_name = {row['name']: row for row in rows}
     for name, networks in by_platform.items():
         row = by_name.get(name)
-        if row is None or not set(row['categories']) & INTL_CATEGORIES:
+        if row is None or not set(row['categories']) & PROXY_CATEGORIES:
             raise BuildError(f'Platform IP source has no classified platform: {name}')
         row['ip_cidr'] = set(row.get('ip_cidr', [])) | set(networks)
-    for category in sorted(INTL_CATEGORIES):
+    groups = INTL_CATEGORIES | (FUNCTIONAL_CATEGORIES & by_name.keys())
+    for category in sorted(groups):
         members = [row for row in rows if row['name'] != category and category in row['categories']]
         networks = {cidr for member in members for cidr in member.get('ip_cidr', [])}
         if category not in by_name:
             raise BuildError(f'Category missing while aggregating IP addresses: {category}')
         by_name[category]['ip_cidr'] = networks
-    return {category: len(by_name[category].get('ip_cidr', [])) for category in sorted(INTL_CATEGORIES)}
+    for brand in BUSINESS_CATALOG['brands']:
+        if brand['name'] not in by_name:
+            continue
+        products = set(brand['members']) | {r['name'] for r in BUSINESS_CATALOG['products']
+                                            if r['brand'] == brand['name']}
+        by_name[brand['name']]['ip_cidr'] = {ip for name in products for ip in by_name[name].get('ip_cidr', [])}
+    return {category: len(by_name[category]['ip_cidr']) for category in sorted(groups)}
