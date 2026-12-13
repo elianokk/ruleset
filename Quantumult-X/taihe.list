@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 6
+
 host-suffix,91q.com,direct
 host-suffix,dmhmusic.com,direct
 host-suffix,showstart.com,direct

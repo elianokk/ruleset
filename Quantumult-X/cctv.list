@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 46
+
 host-suffix,cctv.cn,direct
 host-suffix,cctv.com,direct
 host-suffix,cctv.com.cn,direct

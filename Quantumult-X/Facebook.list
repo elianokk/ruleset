@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 394
+
 host,fbcdn-a.akamaihd.net,proxy
 host-suffix,aboutfacebook.com,proxy
 host-suffix,accessfacebookfromschool.com,proxy

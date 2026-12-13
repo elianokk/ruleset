@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 24
+
 domain_set:
   - audio-ak-spotify-com.akamaized.net
   - audio4-ak-spotify-com.akamaized.net

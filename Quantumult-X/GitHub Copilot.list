@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 5
+
 host,copilot-proxy.githubusercontent.com,proxy
 host,copilot-workspace.githubnext.com,proxy
 host,copilotprodattachments.blob.core.windows.net,proxy

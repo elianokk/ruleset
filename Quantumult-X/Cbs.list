@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 29
+
 host,cbsi.live.ott.irdeto.com,proxy
 host,cbsplaylistserver.aws.syncbak.com,proxy
 host,cbsservice.aws.syncbak.com,proxy

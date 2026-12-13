@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 828
+
 DOMAIN,2checkout.com
 DOMAIN,adyen.com
 DOMAIN,checkout.com
@@ -37,6 +42,7 @@ DOMAIN-SUFFIX,accountpaypal.org
 DOMAIN-SUFFIX,acemoneytransfer.com
 DOMAIN-SUFFIX,affirm.com
 DOMAIN-SUFFIX,afterpay.com
+DOMAIN-SUFFIX,airwallex.com
 DOMAIN-SUFFIX,alipaymo.com
 DOMAIN-SUFFIX,alipayplus.com
 DOMAIN-SUFFIX,almapay.com

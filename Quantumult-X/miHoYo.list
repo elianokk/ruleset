@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 15
+
 host-suffix,benghuai.com,direct
 host-suffix,bh3.com,direct
 host-suffix,bhsr.com,direct

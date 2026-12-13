@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 54
+
 host-suffix,apimkt.net,direct
 host-suffix,cdndo.com,direct
 host-suffix,clk1.cn,direct

@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 24
+
 DOMAIN-SUFFIX,aux-home.com
 DOMAIN-SUFFIX,auxauto.com.cn
 DOMAIN-SUFFIX,auxcss.com

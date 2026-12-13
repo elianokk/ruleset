@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 19
+
 host-suffix,573.jp,proxy
 host-suffix,kgisystems.com,proxy
 host-suffix,kiwi.jp,proxy

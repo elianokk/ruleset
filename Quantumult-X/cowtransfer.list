@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 3
+
 host-suffix,c-t.work,direct
 host-suffix,cowcs.com,direct
 host-suffix,cowtransfer.com,direct

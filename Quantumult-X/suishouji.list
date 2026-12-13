@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 5
+
 host-suffix,feidee.cn,direct
 host-suffix,feidee.com,direct
 host-suffix,feidee.net,direct

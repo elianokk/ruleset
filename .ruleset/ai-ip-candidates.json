@@ -15,7 +15,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -28,7 +28,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -41,7 +41,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -54,7 +54,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -67,7 +67,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -80,7 +80,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -93,7 +93,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -106,7 +106,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -119,7 +119,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -132,7 +132,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -145,7 +145,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -158,7 +158,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -171,7 +171,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -184,7 +184,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -197,7 +197,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -210,7 +210,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -223,7 +223,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -236,7 +236,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -249,7 +249,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -262,7 +262,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -275,7 +275,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -288,7 +288,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "OpenAI",
@@ -301,7 +301,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "Anthropic",
@@ -314,7 +314,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "Anthropic",
@@ -327,7 +327,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "Anthropic",
@@ -340,7 +340,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "Anthropic",
@@ -353,7 +353,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     },
     {
       "provider": "Anthropic",
@@ -366,7 +366,7 @@
         "no-resolve"
       ],
       "supported": true,
-      "status": "candidate-only; IP is not merged into domain canonical files"
+      "status": "candidate"
     }
   ]
 }

@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 48
+
 host-suffix,12diasdepresentesdeitunes.com,proxy
 host-suffix,12diasderegalosdeitunes.cl,proxy
 host-suffix,12diasderegalosdeitunes.co,proxy

@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 30
+
 host-suffix,business-i.jp,proxy
 host-suffix,ign.jp,proxy
 host-suffix,innovations-i.com,proxy

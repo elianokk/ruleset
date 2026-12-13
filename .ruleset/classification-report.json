@@ -126,8 +126,8 @@
     "category-wiki-cn"
   ],
   "source_tags": 1561,
-  "generated": 1075,
-  "empty_no_facts": 66,
+  "generated": 1077,
+  "empty_no_facts": 65,
   "source_region_conflicts": [
     {
       "side": "China-Native",
@@ -484,38 +484,6 @@
           "category": "Banks",
           "requested_name": "天星银行",
           "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Airwallex",
-      "categories": [
-        "Payments Intl"
-      ],
-      "reason_code": "held-no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Airwallex",
-          "tags": [],
-          "domain_roots": [
-            "airwallex.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Payments Intl",
-          "requested_name": "Airwallex",
-          "status": "excluded/held: shared global root may include mainland operations; needs regional endpoints",
           "upstream_records": 0,
           "portable_rules": 0,
           "held_portable_rules": 0
@@ -4989,7 +4957,7 @@
       "category": "Payments Intl",
       "requested_name": "Airwallex",
       "output_name": "Airwallex",
-      "status": "excluded/held: shared global root may include mainland operations; needs regional endpoints",
+      "status": "no source/seed",
       "upstream_records": 0,
       "portable_rules": 0,
       "unsupported_records": 0,

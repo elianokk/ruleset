@@ -989,6 +989,19 @@
         "zuimeitianqi.inveno.com",
         "zz.bdstatic.com"
       ],
+      "domain_keyword": [
+        "-ad-sign.byteimg.com",
+        "-tos.pstatp.com",
+        "adform",
+        "asiad.byteactivity",
+        "dtscout",
+        "mathtag",
+        "pangolin-sdk-toutiao",
+        "pangolin.snssdk.com",
+        "pglstatp-toutiao",
+        "umeng",
+        "video-cn.snssdk.com"
+      ],
       "domain_regex": [
         "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ]

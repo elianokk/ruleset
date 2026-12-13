@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 994
+
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,ad-channel.diwodiwo.xyz
@@ -981,3 +986,14 @@ DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com
 DOMAIN-SUFFIX,zlsdk.1rtb.net
 DOMAIN-SUFFIX,zuimeitianqi.inveno.com
 DOMAIN-SUFFIX,zz.bdstatic.com
+DOMAIN-KEYWORD,-ad-sign.byteimg.com
+DOMAIN-KEYWORD,-tos.pstatp.com
+DOMAIN-KEYWORD,adform
+DOMAIN-KEYWORD,asiad.byteactivity
+DOMAIN-KEYWORD,dtscout
+DOMAIN-KEYWORD,mathtag
+DOMAIN-KEYWORD,pangolin-sdk-toutiao
+DOMAIN-KEYWORD,pangolin.snssdk.com
+DOMAIN-KEYWORD,pglstatp-toutiao
+DOMAIN-KEYWORD,umeng
+DOMAIN-KEYWORD,video-cn.snssdk.com

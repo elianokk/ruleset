@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 80
+
 DOMAIN-SUFFIX,91.com
 DOMAIN-SUFFIX,aipage.com
 DOMAIN-SUFFIX,antpcdn.com

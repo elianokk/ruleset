@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 4
+
 host,zchat.z.ai,direct
 host-suffix,bigmodel.cn,direct
 host-suffix,chatglm.cn,direct

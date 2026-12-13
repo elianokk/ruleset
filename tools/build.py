@@ -315,6 +315,16 @@ def main() -> int:
         from ip_rules import load_platform_cidrs, attach_platform_cidrs
         platform_cidrs, platform_ip_sources = load_platform_cidrs(offline=args.offline)
         category_ip_counts = attach_platform_cidrs(rows, platform_cidrs)
+        from review import decisions_report
+        review_report = decisions_report(rows)
+        unpublished = [row['id'] for row in review_report['applied'] if row.get('publication_status') != 'published']
+        review_report.update({'event':os.getenv('GITHUB_EVENT_NAME','local'), 'run_id':os.getenv('GITHUB_RUN_ID'),
+                              'run_attempt':os.getenv('GITHUB_RUN_ATTEMPT'), 'category_ip_counts':category_ip_counts,
+                              'unpublished_approvals':unpublished,
+                              'publication_check':'failed' if unpublished else 'passed'})
+        write_if_changed(STATE/'review-report.json',(json.dumps(review_report,ensure_ascii=False,indent=2)+'\n').encode())
+        if unpublished:
+            raise BuildError('approved human decisions missing from generated outputs: ' + ', '.join(unpublished))
         for required in ('China-Native', 'Foreign Direct', 'China'):
             if required not in by_name: raise BuildError(f'required aggregate absent from manifest: {required}')
         intl_exact = {d for r in rows if set(r['categories']) & PROXY_CATEGORIES for d in r['exact']}
@@ -476,6 +486,8 @@ def main() -> int:
         repo = os.getenv('GITHUB_REPOSITORY', 'elianokk/ruleset')
         build_manifest = {'built_at_utc': dt.datetime.now(dt.timezone.utc).isoformat(), 'repository': repo,
                           'source': source_stats | {'mode': mode}, 'source_valid_domain_count': supplied_source_domain_count,
+                          'event': os.getenv('GITHUB_EVENT_NAME','local'), 'github_run_id': os.getenv('GITHUB_RUN_ID'),
+                          'github_run_attempt': os.getenv('GITHUB_RUN_ATTEMPT'),
                           'added_to_China_Native': len(add_domains), 'foreign_direct_preserved_count': len(foreign_owned), 'held_conflict_count': len(conflicts), 'foreign_direct_preserved': sorted(foreign_owned),
                           'pcdn': pcdn_report, 'blocking': blocking_reports, 'china_ip_source': china_ip_source, 'platform_ip_sources': platform_ip_sources,
                           'category_ip_counts': category_ip_counts, 'business_allow': business_report, 'generated_rule_sets': len(results), 'client_formats': CLIENTS, 'compiled_this_run': compiled_count, 'retained_source_removed_domains': len(set(retained)-dead_domains),

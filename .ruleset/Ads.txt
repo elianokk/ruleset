@@ -981,4 +981,15 @@ DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com
 DOMAIN-SUFFIX,zlsdk.1rtb.net
 DOMAIN-SUFFIX,zuimeitianqi.inveno.com
 DOMAIN-SUFFIX,zz.bdstatic.com
+DOMAIN-KEYWORD,-ad-sign.byteimg.com
+DOMAIN-KEYWORD,-tos.pstatp.com
+DOMAIN-KEYWORD,adform
+DOMAIN-KEYWORD,asiad.byteactivity
+DOMAIN-KEYWORD,dtscout
+DOMAIN-KEYWORD,mathtag
+DOMAIN-KEYWORD,pangolin-sdk-toutiao
+DOMAIN-KEYWORD,pangolin.snssdk.com
+DOMAIN-KEYWORD,pglstatp-toutiao
+DOMAIN-KEYWORD,umeng
+DOMAIN-KEYWORD,video-cn.snssdk.com
 DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$

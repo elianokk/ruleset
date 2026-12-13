@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 58
+
 host-suffix,13a.com,direct
 host-suffix,frp-act.com,direct
 host-suffix,frp-air.com,direct

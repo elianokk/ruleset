@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 7
+
 host-suffix,6park.com,proxy
 host-suffix,6parkbbs.com,proxy
 host-suffix,6parknews.com,proxy

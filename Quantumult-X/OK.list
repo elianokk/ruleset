@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 19
+
 host,st-ok-pts.cdn-vk.ru,proxy
 host,st-ok.cdn-vk.ru,proxy
 host-suffix,apiok.ru,proxy

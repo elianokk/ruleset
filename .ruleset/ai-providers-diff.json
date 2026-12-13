@@ -29,6 +29,8 @@
       "missing_domain_records": 3,
       "approved_domain_records": 0,
       "candidate_domain_records": 3,
+      "deferred_domain_records": 0,
+      "rejected_domain_records": 0,
       "missing_domains": [
         {
           "payload_index": 4,
@@ -72,6 +74,8 @@
       "missing_domain_records": 0,
       "approved_domain_records": 0,
       "candidate_domain_records": 0,
+      "deferred_domain_records": 0,
+      "rejected_domain_records": 0,
       "missing_domains": []
     },
     "Antigravity": {
@@ -84,6 +88,8 @@
       "missing_domain_records": 2,
       "approved_domain_records": 0,
       "candidate_domain_records": 2,
+      "deferred_domain_records": 0,
+      "rejected_domain_records": 0,
       "missing_domains": [
         {
           "payload_index": 4,
@@ -109,5 +115,11 @@
     }
   },
   "ip_candidate_count": 28,
+  "ip_candidate_status_counts": {
+    "candidate": 28,
+    "approved": 0,
+    "deferred": 0,
+    "rejected": 0
+  },
   "ip_candidate_file": ".ruleset/ai-ip-candidates.json"
 }

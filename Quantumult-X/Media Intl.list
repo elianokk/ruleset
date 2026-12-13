@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 1130
+
 host,abematv.akamaized.net,proxy
 host,agb9r0ad.qllfkl.com,proxy
 host,amazonmusic.com,proxy

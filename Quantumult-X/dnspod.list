@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 14
+
 host-suffix,dns.pub,direct
 host-suffix,dnsapi.cn,direct
 host-suffix,dnspod.cn,direct

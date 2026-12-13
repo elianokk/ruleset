@@ -373,6 +373,8 @@
           "missing_domain_records": 3,
           "approved_domain_records": 0,
           "candidate_domain_records": 3,
+          "deferred_domain_records": 0,
+          "rejected_domain_records": 0,
           "missing_domains": [
             {
               "payload_index": 4,
@@ -416,6 +418,8 @@
           "missing_domain_records": 0,
           "approved_domain_records": 0,
           "candidate_domain_records": 0,
+          "deferred_domain_records": 0,
+          "rejected_domain_records": 0,
           "missing_domains": []
         },
         "Antigravity": {
@@ -428,6 +432,8 @@
           "missing_domain_records": 2,
           "approved_domain_records": 0,
           "candidate_domain_records": 2,
+          "deferred_domain_records": 0,
+          "rejected_domain_records": 0,
           "missing_domains": [
             {
               "payload_index": 4,
@@ -453,15 +459,25 @@
         }
       },
       "ip_candidate_count": 28,
+      "ip_candidate_status_counts": {
+        "candidate": 28,
+        "approved": 0,
+        "deferred": 0,
+        "rejected": 0
+      },
       "ip_candidate_file": ".ruleset/ai-ip-candidates.json"
     },
     "classification": "rebuilt",
+    "manual_review_decisions": 10,
+    "event": "local",
+    "run_id": null,
+    "run_attempt": null,
     "new_category_tags": [],
     "dnsmasq": {
       "mode": "fresh",
-      "coverage_missing": 94908,
-      "domains": 107908,
-      "sha256": "2bb01dbd2b9169416aaed986a7584801afa7d703d07e1eab3b8481f3898a5cc3",
+      "coverage_missing": 94873,
+      "domains": 107870,
+      "sha256": "f84cccfec532bd5918be80e0dcab33a6559f73347b87e5ce09a42e403303f4f0",
       "role": "coverage-difference-only",
       "lineage_group": "dnsmasq_china"
     },
@@ -482,8 +498,8 @@
       "independent_confirmation": false,
       "traceable": true,
       "commit": "87817e7477e76c6f6ce55a6ea29c44ac0279fc1c",
-      "previous_commit": "8600f4938937951c63ab77764e067cc0254ba858",
-      "changed": true,
+      "previous_commit": "87817e7477e76c6f6ce55a6ea29c44ac0279fc1c",
+      "changed": false,
       "mode": "fresh",
       "common_named_files": 1436,
       "only_in_v2fly_count": 0,

@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 106
+
 host-suffix,360-api.cn,direct
 host-suffix,360-g.cn,direct
 host-suffix,360-g.net,direct

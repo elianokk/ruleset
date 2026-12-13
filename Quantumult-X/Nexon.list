@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 6
+
 host-suffix,nexon.co.jp,proxy
 host-suffix,nexon.com,proxy
 host-suffix,nexon.io,proxy

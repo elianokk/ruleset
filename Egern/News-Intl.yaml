@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/12
+# Rule Count: 1609
+
 domain_set:
   - aod-pod-uk-live.akamaized.net
   - as-dash-uk-live.akamaized.net

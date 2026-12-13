@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 6
+
 DOMAIN,www.quora.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,poecdn.net

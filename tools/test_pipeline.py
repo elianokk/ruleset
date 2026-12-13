@@ -61,6 +61,14 @@ if classification_path.exists() and manifest_path.exists() and dispositions_path
         assert by_name.get(category,{}).get('domain_rules',0)>0, f'empty category aggregate: {category}'
     assert by_name.get('TikTok',{}).get('categories')==['Media Intl']
     assert by_name.get('JPMorgan Chase US',{}).get('categories')==['Banks']
+    airwallex=by_name.get('Airwallex',{})
+    assert airwallex.get('categories')==['Payments Intl'] and airwallex.get('domain_rules',0)>0, 'Airwallex classification was dropped'
+    airwallex_canonical=(repo/'.ruleset'/'canonical'/'Airwallex.canonical.txt').read_text(encoding='utf-8')
+    assert 'DOMAIN-SUFFIX,airwallex.com' in airwallex_canonical, 'Airwallex root was not generated'
+    apple=by_name.get('AppleUpdate',{})
+    assert apple.get('domain_rules',0)>0, 'Apple Update ruleset was not generated'
+    apple_canonical=(repo/'.ruleset'/'canonical'/'AppleUpdate.canonical.txt').read_text(encoding='utf-8')
+    assert all(f'DOMAIN,{host}' in apple_canonical for host in ('appldnld.apple.com','gdmf.apple.com','mesu.apple.com','ns.itunes.apple.com','xp.apple.com')), 'Apple Update caller-provided hosts are missing'
     assert 'Alipay MO' in by_name and 'Alipay Macau' not in by_name
     assert 'Princess Connect JP' in by_name and 'Princess Connect Japan' not in by_name
     assert not any(x['name']=='ClawHub China' for x in manifest)

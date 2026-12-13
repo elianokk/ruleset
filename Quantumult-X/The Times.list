@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 9
+
 host-suffix,driving.co.uk,proxy
 host-suffix,mytimesplus.co.uk,proxy
 host-suffix,sportswomanoftheyear.co.uk,proxy

@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 4
+
 host,onekey.zendesk.com,proxy
 host-suffix,onekey-asset.com,proxy
 host-suffix,onekey.so,proxy

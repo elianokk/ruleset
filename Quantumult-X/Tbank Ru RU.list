@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 110
+
 host-suffix,2w.ru,proxy
 host-suffix,4c.ru,proxy
 host-suffix,4epenaxa.com,proxy

@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 14
+
 host-suffix,9cdn.net,proxy
 host-suffix,9nation.com.au,proxy
 host-suffix,9news.com.au,proxy

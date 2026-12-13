@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 4
+
 host-suffix,tesla.cn,direct
 host-suffix,tesla.com.cn,direct
 host-suffix,teslamotors.cn,direct

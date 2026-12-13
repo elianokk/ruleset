@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 22
+
 DOMAIN,zeenews-fonts.s3.amazonaws.com
 DOMAIN-SUFFIX,bgr.in
 DOMAIN-SUFFIX,bollywoodlife.com

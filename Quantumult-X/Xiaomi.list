@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 50
+
 host-suffix,account.xiaomi.com,direct
 host-suffix,airstarfinance.net,direct
 host-suffix,cn-ha.mqtt.io.mi.com,direct

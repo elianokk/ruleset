@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 28
+
 host,discord-attachments-uploads-prd.storage.googleapis.com,proxy
 host,hammerandchisel.ssl.zendesk.com,proxy
 host-suffix,airhorn.solutions,proxy

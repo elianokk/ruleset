@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 12
+
 host-suffix,doudou.com,direct
 host-suffix,marscode.cn,direct
 host-suffix,marscode.com.cn,direct

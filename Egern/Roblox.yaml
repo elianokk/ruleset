@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 51
+
 domain_set:
   - d1unuk07s6td74.cloudfront.net
   - d348twzf7a8p5.cloudfront.net

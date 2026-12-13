@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 9
+
 host-suffix,47gyosei.jp,proxy
 host-suffix,47news.jp,proxy
 host-suffix,kyodo-d.info,proxy

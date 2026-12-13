@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 3
+
 host-suffix,4gtv.tv,proxy
 host-suffix,ftv.com.tw,proxy
 host-suffix,ftvnews.com.tw,proxy

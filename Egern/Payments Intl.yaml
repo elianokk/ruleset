@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 828
+
 domain_set:
   - 2checkout.com
   - adyen.com
@@ -40,6 +45,7 @@ domain_suffix_set:
   - acemoneytransfer.com
   - affirm.com
   - afterpay.com
+  - airwallex.com
   - alipaymo.com
   - alipayplus.com
   - almapay.com

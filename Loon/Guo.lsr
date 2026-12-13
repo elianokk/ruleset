@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 21
+
 DOMAIN,himalaya-exchange.zendesk.com
 DOMAIN-SUFFIX,g-tvapp.com
 DOMAIN-SUFFIX,gclubs.com

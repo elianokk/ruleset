@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 17
+
 host-suffix,anm.co.uk,proxy
 host-suffix,dailym.ai,proxy
 host-suffix,dailymail.co.uk,proxy

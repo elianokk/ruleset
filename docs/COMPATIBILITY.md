@@ -29,14 +29,14 @@ Mihomo / Stash 的完整 YAML 使用 classical 类型。通配符在支持正则
 | pcdn | Egern | 170 | 272 | 0 |
 | pcdn | Shadowrocket | 170 | 220 | 54 |
 | pcdn | sing-box | 170 | 272 | 0 |
-| Ads | Mihomo | 983 | 984 | 0 |
-| Ads | Stash | 983 | 984 | 0 |
-| Ads | Surge | 983 | 983 | 1 |
-| Ads | Loon | 983 | 983 | 1 |
-| Ads | Quantumult X | 983 | 983 | 1 |
-| Ads | Egern | 983 | 984 | 0 |
-| Ads | Shadowrocket | 983 | 983 | 1 |
-| Ads | sing-box | 983 | 984 | 0 |
+| Ads | Mihomo | 983 | 995 | 0 |
+| Ads | Stash | 983 | 995 | 0 |
+| Ads | Surge | 983 | 994 | 1 |
+| Ads | Loon | 983 | 994 | 1 |
+| Ads | Quantumult X | 983 | 994 | 1 |
+| Ads | Egern | 983 | 995 | 0 |
+| Ads | Shadowrocket | 983 | 994 | 1 |
+| Ads | sing-box | 983 | 995 | 0 |
 | Telemetry | Mihomo | 45 | 45 | 0 |
 | Telemetry | Stash | 45 | 45 | 0 |
 | Telemetry | Surge | 45 | 45 | 0 |

@@ -9,6 +9,7 @@ on:
         default: true
   schedule:
     - cron: '30 19 * * *' # 03:30 Asia/Singapore (UTC+8)
+    - cron: '30 7 * * *' # 15:30 Asia/Singapore; backlog compensation
   push:
     branches: [main]
     paths:
@@ -160,23 +161,63 @@ jobs:
 
       - name: Write run summary
         if: always()
+        env:
+          RUN_RESULT: ${{ job.status }}
         run: |
           python - <<'PY'
           import json, os
           from pathlib import Path
-          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
-              p = Path('.ruleset/build-manifest.json')
-              if p.exists():
-                  b = json.loads(p.read_text())
-                  f.write(f"Rulesets: {b['generated_rule_sets']}\n\n")
-                  f.write('Compiled this run: ' + json.dumps(b.get('compiled_this_run', {})) + '\n\n')
-                  for r in b['rules']:
-                      if r['name'] in {'China', 'China-Native', 'Foreign Direct', 'AI Intl', 'pcdn', 'Ads', 'Telemetry'}:
-                          f.write(f"- {r['name']}: {r['total']:,} rules\n")
-                  pc = b.get('pcdn', {})
-                  f.write(f"\nPCDN: {pc.get('domain_rules', 0)} domain rules; {pc.get('removed_from_other_rulesets', 0)} duplicates removed across {pc.get('affected_rulesets', 0)} rulesets.\n")
-              p = Path('.ruleset/lifecycle-report.json')
-              if p.exists():
-                  b = json.loads(p.read_text())
-                  f.write(f"\nLifecycle: {b['probed']} probed; {b['dead_records']} confirmed dead; {b['backlog']} due backlog.\n")
-          PY
+          run_id = os.getenv('GITHUB_RUN_ID')
+          attempt = os.getenv('GITHUB_RUN_ATTEMPT')
+          event = os.getenv('GITHUB_EVENT_NAME', 'unknown')
+          result = os.getenv('RUN_RESULT', 'unknown')
+          def read_current(path, run_key='run_id'):
+              p = Path(path)
+              if not p.exists():
+                  return None
+              data = json.loads(p.read_text())
+              return data if str(data.get(run_key, '')) == str(run_id) else None
+          lines = [f"## Ruleset run {run_id} (attempt {attempt})", '',
+                   f"- Result: **{result}**", f"- Trigger: `{event}`", f"- Commit: `{os.getenv('GITHUB_SHA', 'local')}`"]
+          sync = read_current('.ruleset/sync-report.json')
+          if sync:
+              lines += ['', '### Sources and classification',
+                        f"- V2Fly: `{sync.get('v2fly', {}).get('mode', 'unknown')}` at `{sync.get('v2fly', {}).get('commit', 'unknown')}`",
+                        f"- AGH: `{sync.get('agh', {}).get('mode', 'unknown')}`; AI list: `{sync.get('ai_providers', {}).get('mode', 'unknown')}`",
+                        f"- Classification: `{sync.get('classification', 'unknown')}`; new V2Fly service-tag groups: {sync.get('new_service_candidates', 0)}; new category tags: {len(sync.get('new_category_tags', []))}"]
+              meta = sync.get('metacube', {})
+              ai = sync.get('ai_providers', {})
+              providers = ai.get('providers', {})
+              ai_domains = sum(row.get('candidate_domain_records', 0) for row in providers.values())
+              agh = sync.get('agh', {})
+              dnsmasq = sync.get('dnsmasq', {})
+              lines += [f"- MetaCubeX difference groups: {meta.get('candidate_count', 0)}; AI missing-domain candidates: {ai_domains}; AI IP candidates: {ai.get('ip_candidate_status_counts', {}).get('candidate', ai.get('ip_candidate_count', 0))}",
+                        f"- DNS acceleration coverage hints: {dnsmasq.get('coverage_missing', 'unavailable')} (discovery only); AGH additions: {len(agh.get('new_block_domains', []))} block and {len(agh.get('new_watch_domains', []))} watch signals"]
+          review = read_current('.ruleset/review-report.json')
+          if review:
+              counts = review.get('counts', {})
+              def action_counts(kind):
+                  values = counts.get(kind, {})
+                  return ', '.join(f"{action}={values.get(action, 0)}" for action in ('approve', 'defer', 'reject'))
+              lines += ['', '### Review decisions',
+                        f"- Domain: {action_counts('domain')}; IP: {action_counts('ip')}",
+                        f"- Approved decisions in outputs: {review.get('publication_check', 'not-run')}",
+                        f"- Notifications: `{review.get('notifications', 'paused')}`"]
+          build = read_current('.ruleset/build-manifest.json', 'github_run_id')
+          if build:
+              lines += ['', '### Build', f"- Rule files generated: {build.get('generated_rule_sets', 0)}",
+                        f"- Compiled this run: `{json.dumps(build.get('compiled_this_run', {}), sort_keys=True)}`"]
+              for r in build.get('rules', []):
+                  if r['name'] in {'China', 'China-Native', 'Foreign Direct', 'DNS CN', 'AI Intl', 'pcdn', 'Ads', 'Telemetry', 'AppleUpdate', 'Airwallex'}:
+                      lines.append(f"- {r['name']}: {r['total']:,} rules")
+              pc = build.get('pcdn', {})
+              lines.append(f"- PCDN: {pc.get('domain_rules', 0)} rules; {pc.get('removed_from_other_rulesets', 0)} duplicates removed.")
+          lifecycle = read_current('.ruleset/lifecycle-report.json')
+          if lifecycle:
+              lines += ['', '### Lifecycle',
+                        f"- Probed: {lifecycle.get('probed', 0)}; success: {lifecycle.get('outcomes', {}).get('success', 0)}; failure: {lifecycle.get('outcomes', {}).get('fail', 0)}; inconclusive: {lifecycle.get('outcomes', {}).get('inconclusive', 0)}",
+                        f"- Due: {lifecycle.get('due', 0)}; backlog: {lifecycle.get('backlog', 0)}; temporary: {lifecycle.get('temporary_records', 0)}; confirmed dead: {lifecycle.get('dead_records', 0)}; recovered: {lifecycle.get('recovered', 0)}",
+                        f"- IP tracked: {lifecycle.get('tracked_ips', 0)}; IPs are probed only when an explicit service endpoint is registered; ICMP ping is not used."]
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
+              f.write('\n'.join(lines) + '\n')
+          print('Run summary written:', run_id, event, result)

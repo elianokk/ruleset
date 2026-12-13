@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 3
+
 host-suffix,comsenz.com,direct
 host-suffix,discuz.net,direct
 host-suffix,discuz.org,direct

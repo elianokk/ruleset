@@ -1,8 +1,11 @@
+import json
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 from sync import resolve_metacube_file
-from external_sources import parse_agh_rules, parse_business_allow, _parse_yaml_rules, _covered_domain, _partition_ai_rows
+from external_sources import parse_agh_rules, parse_business_allow, _parse_yaml_rules, _covered_domain, _partition_ai_rows, sync_ai
+import external_sources, review
 
 
 class MetaCubeResolverTests(unittest.TestCase):
@@ -72,6 +75,53 @@ class SupplementarySourceTests(unittest.TestCase):
     def test_narrower_suffix_does_not_claim_to_cover_a_broader_provider_rule(self):
         self.assertFalse(_covered_domain('DOMAIN-SUFFIX', 'google.com', set(), {'api.google.com'}))
         self.assertTrue(_covered_domain('DOMAIN-SUFFIX', 'api.google.com', set(), {'google.com'}))
+
+
+    def test_ai_candidates_use_the_shared_domain_and_ip_decisions(self):
+        decisions = [
+            {'id':'d-defer','kind':'domain','match':'suffix','value':'missing.example','action':'defer',
+             'name':'OpenAI','category':'AI Intl','reviewed_at':'2026-12-13','evidence':['https://example.com'], 'reason':'Needs review'},
+            {'id':'d-approve','kind':'domain','match':'suffix','value':'approved.example.com','action':'approve',
+             'name':'OpenAI','category':'AI Intl','reviewed_at':'2026-12-13','evidence':['https://example.com'], 'reason':'Verified'},
+            {'id':'ip-reject','kind':'ip','match':'cidr','value':'203.0.113.0/24','action':'reject',
+             'name':'OpenAI','category':'AI Intl','purpose':'service-destination','reviewed_at':'2026-12-13',
+             'evidence':['https://example.com'], 'reason':'Not an owned endpoint'},
+            {'id':'asn-defer','kind':'ip','match':'asn','value':'64512','action':'defer',
+             'name':'OpenAI','category':'AI Intl','purpose':'service-destination','reviewed_at':'2026-12-13',
+             'evidence':['https://example.com'], 'reason':'ASN scope is too broad'},
+        ]
+        files = {
+            'AIProviders.yaml': b'providers: [OpenAI]\n',
+            'OpenAI.yaml': (
+                'payload:\n'
+                '  - DOMAIN-SUFFIX,missing.example\n'
+                '  - DOMAIN-SUFFIX,approved.example.com\n'
+                '  - IP-CIDR,203.0.113.0/24,no-resolve\n'
+                '  - IP-ASN,64512,no-resolve\n'
+            ).encode(),
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            state=root/'.ruleset'
+            cache=root/'cache'
+            canon=state/'canonical'
+            canon.mkdir(parents=True)
+            lock={'mode':'fresh','repository':'zfdang/clash-ruleset-ai-providers','commit':'a'*40}
+            with patch.object(external_sources,'STATE',state), \
+                 patch.object(external_sources,'CACHE',cache), \
+                 patch.object(external_sources,'CANON',canon), \
+                 patch.object(external_sources,'_snapshot',return_value=(lock,files)), \
+                 patch.object(review,'load',return_value=decisions):
+                report,_=sync_ai(lambda *_: b'')
+            provider=report['providers']['OpenAI']
+            self.assertEqual(provider['approved_domain_records'],1)
+            self.assertEqual(provider['deferred_domain_records'],1)
+            self.assertEqual(provider['candidate_domain_records'],0)
+            self.assertEqual({row['status'] for row in report['providers']['OpenAI']['missing_domains']}, {'approved','defer'})
+            ip_report=json.loads((state/'ai-ip-candidates.json').read_text(encoding='utf-8'))
+            self.assertEqual({row['status'] for row in ip_report['rules']}, {'reject','defer'})
+            self.assertEqual(report['ip_candidate_status_counts'],
+                             {'candidate':0,'approved':0,'deferred':1,'rejected':1})
 
     def test_keyword_regex_and_ip_records_are_counted_separately(self):
         rows = _parse_yaml_rules(

@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 11
+
 host-suffix,wa.me,proxy
 host-suffix,whatsapp-plus.info,proxy
 host-suffix,whatsapp-plus.me,proxy

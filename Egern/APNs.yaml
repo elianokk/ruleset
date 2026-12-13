@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/12
+# Rule Count: 13
+
 domain_set:
   - "identity.apple.com"
 domain_suffix_set:

@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/12
+# Rule Count: 23
+
 domain_set:
   - openai-api.arkoselabs.com
   - openaiapi-site.azureedge.net

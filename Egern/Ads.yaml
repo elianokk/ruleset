@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 995
+
 domain_set:
   - 1l-hit.mail.ru
   - 1l-hit.vkplay.ru
@@ -984,5 +989,17 @@ domain_suffix_set:
   - zlsdk.1rtb.net
   - zuimeitianqi.inveno.com
   - zz.bdstatic.com
+domain_keyword_set:
+  - "-ad-sign.byteimg.com"
+  - "-tos.pstatp.com"
+  - "adform"
+  - "asiad.byteactivity"
+  - "dtscout"
+  - "mathtag"
+  - "pangolin-sdk-toutiao"
+  - "pangolin.snssdk.com"
+  - "pglstatp-toutiao"
+  - "umeng"
+  - "video-cn.snssdk.com"
 domain_regex_set:
   - "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"

@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 18
+
 host-suffix,42r.cn,direct
 host-suffix,5566ua.com,direct
 host-suffix,aurorapush.cn,direct

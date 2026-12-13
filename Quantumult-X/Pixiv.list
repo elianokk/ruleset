@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 10
+
 host-suffix,booth.pm,proxy
 host-suffix,fanbox.cc,proxy
 host-suffix,pixiv-recommend.net,proxy

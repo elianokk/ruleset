@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 6
+
 host-suffix,2k.com,proxy
 host-suffix,2kcoretech.online,proxy
 host-suffix,2kct.onl,proxy

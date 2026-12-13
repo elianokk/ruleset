@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 61
+
 host-suffix,bbgevent.com,proxy
 host-suffix,bbhub.io,proxy
 host-suffix,bbthat.com,proxy

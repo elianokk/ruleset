@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 994
+
 host,1l-hit.mail.ru,reject
 host,1l-hit.vkplay.ru,reject
 host,ad-channel.diwodiwo.xyz,reject
@@ -981,3 +986,14 @@ host-suffix,zhihu-web-analytics.zhihu.com,reject
 host-suffix,zlsdk.1rtb.net,reject
 host-suffix,zuimeitianqi.inveno.com,reject
 host-suffix,zz.bdstatic.com,reject
+host-keyword,-ad-sign.byteimg.com,reject
+host-keyword,-tos.pstatp.com,reject
+host-keyword,adform,reject
+host-keyword,asiad.byteactivity,reject
+host-keyword,dtscout,reject
+host-keyword,mathtag,reject
+host-keyword,pangolin-sdk-toutiao,reject
+host-keyword,pangolin.snssdk.com,reject
+host-keyword,pglstatp-toutiao,reject
+host-keyword,umeng,reject
+host-keyword,video-cn.snssdk.com,reject

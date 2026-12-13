@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 9
+
 host-suffix,z5.app,proxy
 host-suffix,z5.com,proxy
 host-suffix,zee5.com,proxy

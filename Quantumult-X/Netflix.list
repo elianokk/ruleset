@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 24
+
 host-suffix,fast.com,proxy
 host-suffix,netflix.ca,proxy
 host-suffix,netflix.com,proxy

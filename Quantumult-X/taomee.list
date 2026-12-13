@@ -1,2 +1,7 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 2
+
 host-suffix,61.com,direct
 host-suffix,taomee.com,direct

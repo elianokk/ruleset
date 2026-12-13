@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 84
+
 DOMAIN-SUFFIX,anycross.com
 DOMAIN-SUFFIX,baseopendev.com
 DOMAIN-SUFFIX,blmpb.com

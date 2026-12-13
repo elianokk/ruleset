@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 20
+
 host-suffix,bookclubgirl.com,proxy
 host-suffix,collins.co.uk,proxy
 host-suffix,collins.in,proxy

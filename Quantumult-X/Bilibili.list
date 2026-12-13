@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 49
+
 host-suffix,acg.tv,direct
 host-suffix,acgvideo.com,direct
 host-suffix,animetamashi.cn,direct

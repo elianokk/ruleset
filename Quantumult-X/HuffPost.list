@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 18
+
 host-suffix,huffingtonpost.ca,proxy
 host-suffix,huffingtonpost.co.uk,proxy
 host-suffix,huffingtonpost.co.za,proxy

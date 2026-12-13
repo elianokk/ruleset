@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 885
+
 host,a.ppy.sh,proxy
 host,a4e8s8k3.map2.ssl.hwcdn.net,proxy
 host,assets.ppy.sh,proxy

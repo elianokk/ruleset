@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 4
+
 host-suffix,sojump.com,direct
 host-suffix,wjx.cn,direct
 host-suffix,wjx.com,direct

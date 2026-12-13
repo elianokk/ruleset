@@ -155,7 +155,9 @@ def main():
             if key in dead:dead[key]=rec
             else:temp[key]=rec
     write_jsonl(TEMP,temp);write_jsonl(DEAD,dead)
-    report={'date':day.isoformat(),'timezone':'Asia/Singapore','tracked_domains':len(domains),'tracked_ips':len(ips),
+    report={'date':day.isoformat(),'timezone':'Asia/Singapore','event':os.getenv('GITHUB_EVENT_NAME','local'),
+            'run_id':os.getenv('GITHUB_RUN_ID'),'run_attempt':os.getenv('GITHUB_RUN_ATTEMPT'),
+            'tracked_domains':len(domains),'tracked_ips':len(ips),
             'resolver_health':health,'probe_skipped_for_resolver_failure':not healthy,'due':len(due),'probed':len(outcomes),
             'backlog':len(due)-len(outcomes),'outcomes':counts,'temporary_records':len(temp),'dead_records':len(dead),
             'newly_dead':newly_dead,'recovered':recovered,'probe_policy':'Two recursive resolvers must agree on NXDOMAIN; NODATA, timeouts, SERVFAIL and fake-IP answers never count as domain failures. IPs require declared service endpoints. No ICMP ping.'}

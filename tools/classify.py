@@ -326,7 +326,7 @@ for row in requested_status:
 services[('Banks','ZA Bank')]=[v for v in services[('Banks','ZA Bank')] if v[1] != 'za.group']
 services[('Banks','JPMorgan Chase')]=[v for v in services[('Banks','JPMorgan Chase')] if v[1] != 'jpmorganchase.com']
 # Cross-border payment/group and global bank roots may include mainland businesses.
-for cat,name in [('Payments Intl','Airwallex'),('Banks','Deutsche Bank'),('Banks','Scotiabank')]:
+for cat,name in [('Banks','Deutsche Bank'),('Banks','Scotiabank')]:
     services[(cat,name)]=[]
     for row in requested_status:
         if row['output_name']==name: row['status']='excluded/held: shared global root may include mainland operations; needs regional endpoints'
@@ -430,6 +430,10 @@ regional_categories = collections.defaultdict(set)
 for name, cats in category_by_name.items():
     regional_categories[regional_name(name)].update(cats)
 category_by_name = regional_categories
+
+# Explicit human decisions enter the same canonical source as upstream facts.
+from review import apply_domains
+apply_domains(all_facts, category_by_name)
 pending_canonical = {}
 for name, vals in sorted(all_facts.items()):
     exact,suffix=compact(vals); p=canon/(safe(name)+'.canonical.txt')

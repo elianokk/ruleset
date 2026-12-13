@@ -34,21 +34,20 @@ class MRSSubscriptionTableTests(unittest.TestCase):
         }
 
     def test_mixed_mrs_subscription_labels_domain_and_cidr(self):
-        value = subscription(self.build, 'Mihomo', 'China', compact=True)
-        self.assertIn('[DOMAIN](', value)
-        self.assertIn('[IP-CIDR](', value)
+        value = subscription(self.build, 'Mihomo', 'China', compact=True, raw_label=True)
+        self.assertEqual(value.count('[RAW Link]('), 2)
         self.assertIn('China-IP.mrs', value)
 
     def test_mrs_table_pipe_stays_inside_subscription_cell(self):
-        rendered = table(self.build, ['China'], client='Mihomo')
+        rendered = table(self.build, ['China'], client='Mihomo', raw_label=True)
         row = next(line for line in rendered.splitlines() if line.startswith('| China |'))
         cells = re.split(r'(?<!\\)\|', row)
-        self.assertEqual(len(cells), 5)  # Three columns plus two outer empty cells.
-        self.assertIn(r'\|', cells[-2])
+        self.assertEqual(len(cells), 6)  # Four columns plus two outer empty cells.
+        self.assertIn(r'\|', cells[-3])
 
-    def test_domain_only_mrs_has_explicit_domain_label(self):
-        value = subscription(self.build, 'Mihomo', 'OpenAI', compact=True)
-        self.assertTrue(value.startswith('[DOMAIN]('))
+    def test_domain_only_mrs_uses_raw_link_label(self):
+        value = subscription(self.build, 'Mihomo', 'OpenAI', compact=True, raw_label=True)
+        self.assertTrue(value.startswith('[RAW Link]('))
         self.assertNotIn('mrs]', value)
 
 
@@ -74,10 +73,13 @@ class HomepageDocumentationTests(unittest.TestCase):
         self.assertIn('Mihomo（Clash Meta）、Stash、Surge、Loon、Quantumult X、Egern、Shadowrocket、sing-box', text)
         self.assertIn('右键复制地址。',text)
         self.assertIn('各大平台的分流规则，覆盖 AI、游戏、新闻、影音、社交、支付、加密资产与银行服务',text)
-        self.assertIn('汇总规则均排除国内服务（详见八类汇总），点击“订阅”打开原始规则',text)
+        self.assertIn('国际汇总只收录对应的国际业务；中国大陆运营业务单独整理。',text)
+        self.assertIn('Mihomo / Stash 的 DOM 与 IP 订阅分行显示',text)
         self.assertIn('🧱 IP 归属',text)
         self.assertIn('🔬 多源发现，交叉复核',text)
-        self.assertIn('class="subscription-grid"',text)
+        self.assertIn('<table width="100%">',text)
+        self.assertNotIn('class="subscription-grid"',text)
+        self.assertNotIn('<small><a href="https://raw.githubusercontent.com/owner/ruleset/main/AI',text)
         self.assertIn('>Pay</th>',text)
         self.assertNotIn('>AI<br>Intl</th>',text)
         self.assertNotIn('>Pay<br>Intl</th>',text)
@@ -91,15 +93,15 @@ class HomepageDocumentationTests(unittest.TestCase):
         self.assertNotIn('当前用途',thanks)
         self.assertNotIn('标签或内容',thanks)
         self.assertIn('[V2Fly',thanks)
-        self.assertIn('/AI%20Intl-IP.mrs">IP-CIDR</a>',text)
-        self.assertIn('/AI%20Intl.mrs">DOMAIN</a><br><a href=',text)
+        self.assertIn('/AI%20Intl-IP.mrs">IP</a>',text)
+        self.assertIn('/AI%20Intl.mrs">DOM</a><br><a href=',text)
         self.assertIn('<small><a href="https://raw.githubusercontent.com/owner/ruleset/main/icons/icons.json">',text)
         self.assertNotIn('/Banks-IP.mrs',text)
         summaries = re.findall(r'<details>\s*(.*?)\s*</details>',text,re.DOTALL)
         self.assertEqual(len(summaries),8)
         for fragment in summaries:
             summary = fragment.split('</summary>',1)[0]
-            self.assertRegex(summary,r'^<summary><img src="docs/assets/categories/')
+            self.assertRegex(summary,r'^<summary><picture><img src="docs/assets/categories/')
             self.assertNotIn('<a ',summary)
             self.assertNotIn('个平台或服务细则',fragment)
 

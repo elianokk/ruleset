@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 7
+
 host,hellofontpreview.oss-cn-beijing.aliyuncs.com,direct
 host,hellowebfonts.oss-cn-beijing.aliyuncs.com,direct
 host-suffix,fontstar.com.cn,direct

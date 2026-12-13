@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 5
+
 host-suffix,pod-15-sunco-ws.zendesk.com,proxy
 host-suffix,redotpay.com,proxy
 host-suffix,redotpay.zendesk.com,proxy

@@ -5480,16 +5480,16 @@
     "output_sha256": "0e0b9a1e3de46e9463f4fb53dab30f800f9e41c3851d78e2ecfc0fd491258763"
   },
   "Payments Intl:Mihomo": {
-    "input": "6d31a3dc4b4120005fd3144b24697d0f278223069b14a3e115d167ebcafd1581",
-    "output_sha256": "1848b9b343e640492f79b053f70fbb9f3e7306699eb6dc55dc9759c719439c9f"
+    "input": "7303ee9ece6886a3b0ec3be7ad0c6cc69f677050306722ecdb4d7064ebb90000",
+    "output_sha256": "f8b0ae7f62ece289d9da2001276ff4bb35906fe9de99ff0801e75785e8296660"
   },
   "Payments Intl:Stash": {
-    "input": "6d31a3dc4b4120005fd3144b24697d0f278223069b14a3e115d167ebcafd1581",
-    "output_sha256": "1848b9b343e640492f79b053f70fbb9f3e7306699eb6dc55dc9759c719439c9f"
+    "input": "7303ee9ece6886a3b0ec3be7ad0c6cc69f677050306722ecdb4d7064ebb90000",
+    "output_sha256": "f8b0ae7f62ece289d9da2001276ff4bb35906fe9de99ff0801e75785e8296660"
   },
   "Payments Intl:sing-box": {
-    "input": "9894845d49bb7c77c5060bc8c4b034249750b0cc81879ae8d528da585bc0441d",
-    "output_sha256": "5836fedfe61023f4d0133f37a0862aa36564f3884d9b405287241e8799ff64d3"
+    "input": "63b97beffd90ac8036fe6164794f21eed8442a2313e8f621b5bbfcf41578d889",
+    "output_sha256": "d3f847ce63ca2f546f8a48ed7227106c5290582dacda33efd450844fb86f4fd7"
   },
   "Payoneer:Mihomo": {
     "input": "107b92db6aa002989da962e4f2be470401a155fe5da1f9e10087fd31aa2ea8b9",
@@ -11704,8 +11704,8 @@
     "output_sha256": "8255bfec4ab1be134421402415c862648a461b96a65f209d15bc5624cdb6578e"
   },
   "Ads:sing-box": {
-    "input": "b2e34089ed5772d06b25554ad1ce94eae43f35a05912c0afa413da81266dc8db",
-    "output_sha256": "daea48fbebb4c39c809643c010f38ed1845ed3c7428ee484eceee1d4ab9f394d"
+    "input": "d82c20a8cb079b90a538c1a4953426d9300e03b1721753682201fb5827c63878",
+    "output_sha256": "4143dd73bffa05098c73a744fb38d8be9a0420dc0cd9c8c827f57141cbab2504"
   },
   "Telemetry:Mihomo": {
     "input": "97a243637712f0f337de31cb2f2a9f3ac47dda4c4a37c89353f43f2d364f7e4d",
@@ -12990,5 +12990,29 @@
   "eToro:sing-box": {
     "input": "80d4ea4bdb88bb944fb49e4b4b8c2783f6ede80e8c01ccb44eb695dc4f37e135",
     "output_sha256": "94628f3fabf5bc4a30a4bd9bd5dca4f086c4ff7a0ad5a9ebaf43a86b273c4987"
+  },
+  "Airwallex:Mihomo": {
+    "input": "fc2007e120330b9fa90b6c080f5407bc7a025d97ee74e6ba198578f4d0b4b2f3",
+    "output_sha256": "960e47f9b005362bd6d8a9363ce22d955a03bdf0d84a30de620f6f862bd08bc5"
+  },
+  "Airwallex:Stash": {
+    "input": "fc2007e120330b9fa90b6c080f5407bc7a025d97ee74e6ba198578f4d0b4b2f3",
+    "output_sha256": "960e47f9b005362bd6d8a9363ce22d955a03bdf0d84a30de620f6f862bd08bc5"
+  },
+  "Airwallex:sing-box": {
+    "input": "7747e055b0d4ddc5f6b8658ecbf47206438433a321897c70f7836f7fe1c01eb8",
+    "output_sha256": "682a89447c0f5eee2e616f7e2552c6db70c65a653d29254137fd7718e7dc1ac4"
+  },
+  "DNS CN:Mihomo": {
+    "input": "367b08e9c9a1c032e3f7c1d755e188f521a59660b7b0be5afd9dc25559269bea",
+    "output_sha256": "ff3e26d72ee016f837844898806aa819bd89f33d850d52402b8f0e2fa73ce1ef"
+  },
+  "DNS CN:Stash": {
+    "input": "367b08e9c9a1c032e3f7c1d755e188f521a59660b7b0be5afd9dc25559269bea",
+    "output_sha256": "ff3e26d72ee016f837844898806aa819bd89f33d850d52402b8f0e2fa73ce1ef"
+  },
+  "DNS CN:sing-box": {
+    "input": "3335aee90fd5d99d1768c9ab5bace335dc666d9ffb4c830d08cfbbd084f839dc",
+    "output_sha256": "8a67f49fccccd86034c5f616699a97790cee25cf26fc23c99554439a2e405649"
   }
 }

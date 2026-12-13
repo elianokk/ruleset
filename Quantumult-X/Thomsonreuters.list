@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 32
+
 host-suffix,aranzadi.es,proxy
 host-suffix,corepublishingsolutions.com,proxy
 host-suffix,elite.com,proxy

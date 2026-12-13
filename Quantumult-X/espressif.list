@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 4
+
 host-suffix,esp8266.cn,direct
 host-suffix,esp8266.com.cn,direct
 host-suffix,espressif.cn,direct

@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 53424
+
 host,account-cn.alibabacloud.com,direct
 host,api.alibabacloud.com,direct
 host,api.blipsandchitz.me,direct

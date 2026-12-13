@@ -1,0 +1,181 @@
+{
+  "notifications": "paused",
+  "decisions": 10,
+  "counts": {
+    "domain": {
+      "approve": 7,
+      "defer": 3,
+      "reject": 0
+    },
+    "ip": {
+      "approve": 0,
+      "defer": 0,
+      "reject": 0
+    }
+  },
+  "publication_check": "not-run",
+  "applied": [
+    {
+      "id": "dns-dns.alidns.com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "dns.alidns.com",
+      "action": "approve",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L15"
+      ],
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
+    },
+    {
+      "id": "dns-dns.pub",
+      "kind": "domain",
+      "match": "exact",
+      "value": "dns.pub",
+      "action": "approve",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L85",
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/dnspod#L1",
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/volcengine#L133"
+      ],
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
+    },
+    {
+      "id": "dns-doh.pub",
+      "kind": "domain",
+      "match": "exact",
+      "value": "doh.pub",
+      "action": "approve",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L84",
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L86",
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/dnspod#L13"
+      ],
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
+    },
+    {
+      "id": "dns-dot.pub",
+      "kind": "domain",
+      "match": "exact",
+      "value": "dot.pub",
+      "action": "approve",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/dnspod#L14"
+      ],
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
+    },
+    {
+      "id": "dns-sm2.doh.pub",
+      "kind": "domain",
+      "match": "exact",
+      "value": "sm2.doh.pub",
+      "action": "approve",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L86"
+      ],
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
+    },
+    {
+      "id": "dns-dns.cfiec.net",
+      "kind": "domain",
+      "match": "exact",
+      "value": "dns.cfiec.net",
+      "action": "approve",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L32"
+      ],
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
+    },
+    {
+      "id": "dns-doh.360.cn",
+      "kind": "domain",
+      "match": "exact",
+      "value": "doh.360.cn",
+      "action": "approve",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L143"
+      ],
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
+    }
+  ],
+  "deferred": [
+    {
+      "id": "dns-dns.weixin.qq.com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "dns.weixin.qq.com",
+      "action": "defer",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-httpdns-cn#L47",
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-httpdns-cn#L48"
+      ],
+      "reason": "上游 category-httpdns-cn 标注 @ads。属于应用 HTTPDNS 线索，不足以证明是供用户使用的公共解析端点；暂缓直连批准，保留在候选与拦截审核范围。"
+    },
+    {
+      "id": "dns-httpdns.alicdn.com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "httpdns.alicdn.com",
+      "action": "defer",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-httpdns-cn#L4"
+      ],
+      "reason": "上游 category-httpdns-cn 标注 @ads。属于应用 HTTPDNS 线索，不足以证明是供用户使用的公共解析端点；暂缓直连批准，保留在候选与拦截审核范围。"
+    },
+    {
+      "id": "dns-dns.iqiyi.com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "dns.iqiyi.com",
+      "action": "defer",
+      "name": "DNS CN",
+      "category": "China-Native",
+      "purpose": "dns",
+      "reviewed_at": "2026-12-13",
+      "evidence": [
+        "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-httpdns-cn#L22"
+      ],
+      "reason": "上游 category-httpdns-cn 标注 @ads。属于应用 HTTPDNS 线索，不足以证明是供用户使用的公共解析端点；暂缓直连批准，保留在候选与拦截审核范围。"
+    }
+  ],
+  "rejected": [],
+  "event": "local",
+  "run_id": null,
+  "run_attempt": null,
+  "source_commit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c"
+}

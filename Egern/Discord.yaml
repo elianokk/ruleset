@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 28
+
 domain_set:
   - discord-attachments-uploads-prd.storage.googleapis.com
   - hammerandchisel.ssl.zendesk.com

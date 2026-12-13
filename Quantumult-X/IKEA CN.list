@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 4
+
 host-suffix,ikea.cn,direct
 host-suffix,ingka-dt.cn,direct
 host-suffix,ingka-internal.cn,direct

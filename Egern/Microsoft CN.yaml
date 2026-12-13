@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 101
+
 domain_suffix_set:
   - aadrm.cn
   - apihub-internal.cn

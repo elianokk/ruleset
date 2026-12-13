@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 4
+
 host-suffix,okko.sport,proxy
 host-suffix,okko.tv,proxy
 host-suffix,okkoapi.tv,proxy

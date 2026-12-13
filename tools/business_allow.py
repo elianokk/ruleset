@@ -70,7 +70,7 @@ def add_normal_rules(rows, domains):
 
 def _fixed_suffix(kind, value):
     if kind == 'DOMAIN-WILDCARD':
-        tail = value.rsplit('*', 1)[-1].lstrip('.')
+        tail = re.split(r'[*?]', value)[-1].lstrip('.')
         return tail if tail and '.' in tail else None
     if kind != 'DOMAIN-REGEX' or not value.startswith('^') or not value.endswith('$'):
         return None
@@ -99,6 +99,7 @@ def _fixed_suffix(kind, value):
 
 
 def exclude_from_blocking(rules, domains):
+    from pcdn import wildcard_regex
     removed = []
     for kind, values in rules.values.items():
         for value in sorted(values):
@@ -106,12 +107,14 @@ def exclude_from_blocking(rules, domains):
                 conflicts = [d for d in domains if value == d or value.endswith('.' + d)]
             elif kind == 'DOMAIN-SUFFIX':
                 conflicts = [d for d in domains if value == d or value.endswith('.' + d) or d.endswith('.' + value)]
+            elif kind == 'DOMAIN-KEYWORD':
+                # A keyword cannot conflict merely because an allowed domain exists.
+                conflicts = [d for d in domains if value in d]
             else:
-                # Ordinary rule subscriptions cannot express "regex minus this
-                # allowed subtree". Keep no uncertain wide match in Ads/Telemetry.
+                pattern = re.compile(wildcard_regex(value) if kind == 'DOMAIN-WILDCARD' else value)
                 tail = _fixed_suffix(kind, value)
-                conflicts = ([d for d in domains if tail == d or tail.endswith('.' + d) or d.endswith('.' + tail)]
-                             if tail else sorted(domains))
+                conflicts = [d for d in domains if pattern.search(d) or (tail and
+                             (tail == d or tail.endswith('.' + d) or d.endswith('.' + tail)))]
             if conflicts:
                 removed.append({'kind': kind, 'value': value,
                                 'protected_domains': sorted(conflicts),

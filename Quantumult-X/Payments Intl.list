@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 828
+
 host,2checkout.com,proxy
 host,adyen.com,proxy
 host,checkout.com,proxy
@@ -37,6 +42,7 @@ host-suffix,accountpaypal.org,proxy
 host-suffix,acemoneytransfer.com,proxy
 host-suffix,affirm.com,proxy
 host-suffix,afterpay.com,proxy
+host-suffix,airwallex.com,proxy
 host-suffix,alipaymo.com,proxy
 host-suffix,alipayplus.com,proxy
 host-suffix,almapay.com,proxy

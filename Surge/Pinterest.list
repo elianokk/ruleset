@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 52
+
 DOMAIN-SUFFIX,pin.it
 DOMAIN-SUFFIX,pinimg.com
 DOMAIN-SUFFIX,pinimg.com.cdn.cloudflare.net

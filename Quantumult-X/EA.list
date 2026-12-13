@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 163
+
 host,cloudsync-prod.s3.amazonaws.com,proxy
 host,ea.tt.omtrdc.net,proxy
 host,eaassets-a.akamaihd.net,proxy

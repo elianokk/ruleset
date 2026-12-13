@@ -141,6 +141,10 @@
       "sha256": "300df45ce19eeca325f0d2c0baa43c1f1a1af82c7fa3c1f6142ec4e07ec37297",
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
+    "Airwallex": {
+      "sha256": "d64499109fb0232f82226e743bd23fe25e20cfff07ab140af6d7a5c620a85558",
+      "updated_at_utc": "2026-12-13T01:02:00.935303+00:00"
+    },
     "Al Jazeera": {
       "sha256": "a8bee6ba89dcaa4f6b0f4b85787b7c5728587414b518c7e74c19162793985520",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -792,6 +796,10 @@
     "DEGIRO": {
       "sha256": "ce2a3474cdaf0d34d23fff42cd98cb242ecc8056d1467b3d14ab2c3e28411434",
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
+    },
+    "DNS CN": {
+      "sha256": "196a18224474856da0e52a89447ffb605660bf96f905856383db43c9dbf5d318",
+      "updated_at_utc": "2026-12-13T01:02:00.935303+00:00"
     },
     "DUI AI": {
       "sha256": "d85d2cdb1d842b573227facbd5b9440763a0854383132a57eb4fb07c3cb8dad9",
@@ -2034,8 +2042,8 @@
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
     "Payments Intl": {
-      "sha256": "e529ded9e8128461c8f5d3384a165c96d0b8f78d22769a7c82f6fe27a81a5e60",
-      "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
+      "sha256": "5ed212dc86ccdd9935e8a7d5f47851b81241ebb39a28170dfc0c1de7a6607068",
+      "updated_at_utc": "2026-12-13T01:02:00.935303+00:00"
     },
     "Payoneer": {
       "sha256": "53ec5388619324b684457f6615eddca743fb7801b9b86c65485d4dd5a32ce857",
@@ -4306,8 +4314,8 @@
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Ads": {
-      "sha256": "23e4308ee87e4a35adfb34653b87ada7a4d0910fb5c6876d7c6be071b09a2270",
-      "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
+      "sha256": "81a67d2b0cb4e0443791b4873e8a7641f841cb517abb12c5b2b40b98cd14245d",
+      "updated_at_utc": "2026-12-13T01:02:00.935303+00:00"
     },
     "Telemetry": {
       "sha256": "08ef453f1ac70830dc26a3b4f692bf0424109a39cb6ed1f5c860d30ac6a93553",

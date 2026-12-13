@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 6
+
 host-suffix,airnut.com,direct
 host-suffix,moji.com,direct
 host-suffix,moji001.com,direct

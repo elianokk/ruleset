@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 14
+
 host-suffix,acadn.cn,direct
 host-suffix,acadn.com,direct
 host-suffix,bbbcdns.com,direct

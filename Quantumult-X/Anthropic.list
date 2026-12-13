@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 27
+
 host,anthropic-com.ghost.io,proxy
 host,anthropic.auth0.com,proxy
 host,anthropic.com.cdn.cloudflare.net,proxy

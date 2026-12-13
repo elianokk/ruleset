@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/12
+# Rule Count: 33
+
 host-suffix,cdn-telegram.org,proxy
 host-suffix,comments.app,proxy
 host-suffix,contest.com,proxy

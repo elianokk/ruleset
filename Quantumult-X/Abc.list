@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 4
+
 host-suffix,abc-studios.com,proxy
 host-suffix,abc.com,proxy
 host-suffix,abcnews.com,proxy

@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 294
+
 host-suffix,4008-517-517.cn,direct
 host-suffix,a2z.org.cn,direct
 host-suffix,aadrm.cn,direct

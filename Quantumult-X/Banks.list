@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 625
+
 host,abnamro.com,proxy
 host,anz.com.au,proxy
 host,bank.za.group,proxy

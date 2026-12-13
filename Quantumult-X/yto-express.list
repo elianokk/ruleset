@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 43
+
 host-suffix,gpall.cn,direct
 host-suffix,gpall.net,direct
 host-suffix,kjwugx.com,direct

@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 19
+
 host-suffix,bank-of-china.com,direct
 host-suffix,bankofchina.com,direct
 host-suffix,boc.cn,direct

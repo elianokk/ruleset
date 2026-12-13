@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 6
+
 host-suffix,cnsuning.com,direct
 host-suffix,suning.cn,direct
 host-suffix,suning.com,direct

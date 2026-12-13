@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 7
+
+DOMAIN,dns.alidns.com
+DOMAIN,dns.cfiec.net
+DOMAIN,dns.pub
+DOMAIN,doh.360.cn
+DOMAIN,doh.pub
+DOMAIN,dot.pub
+DOMAIN,sm2.doh.pub

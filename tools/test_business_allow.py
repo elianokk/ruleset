@@ -62,11 +62,11 @@ class BusinessAllowTests(unittest.TestCase):
         self.assertTrue(rules.matches('other.doubleclick.net'))
         self.assertTrue(rules.matches('other.example.com'))
 
-    def test_provably_disjoint_regex_is_kept_but_uncertain_wide_match_is_removed(self):
+    def test_only_matching_keywords_and_regex_are_removed(self):
         fixed = r'^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$'
         rules = Rules('DOMAIN-REGEX,' + fixed + '\nDOMAIN-KEYWORD,ads\nDOMAIN-REGEX,^foo|bar\\.example\\.net$\n')
         exclude_from_blocking(rules, {'ads.google.com'})
-        self.assertEqual(rules.values['DOMAIN-REGEX'], {fixed})
+        self.assertEqual(rules.values['DOMAIN-REGEX'], {fixed, r'^foo|bar\.example\.net$'})
         self.assertFalse(rules.matches('ads.google.com'))
         self.assertTrue(rules.matches('speed.coe.ad.us.prod.hosts.ooklaserver.net'))
 
@@ -75,6 +75,26 @@ class BusinessAllowTests(unittest.TestCase):
         exclude_from_blocking(rules, {'ads.example.com'})
         self.assertEqual(rules.values['DOMAIN'], {'example.com'})
         self.assertEqual(rules.values['DOMAIN-SUFFIX'], {'safe.example.net'})
+
+    def test_unrelated_allowlist_keeps_all_eleven_ad_keywords(self):
+        keywords = {'-ad-sign.byteimg.com', '-tos.pstatp.com', 'asiad.byteactivity',
+                    'pangolin-sdk-toutiao', 'pglstatp-toutiao', 'pangolin.snssdk.com',
+                    'video-cn.snssdk.com', 'umeng', 'adform', 'dtscout', 'mathtag'}
+        rules = Rules('\n'.join('DOMAIN-KEYWORD,' + k for k in keywords))
+        self.assertEqual(exclude_from_blocking(rules, {'dns.iqiyi.com', 'gdt.qq.com'}), [])
+        self.assertEqual(rules.values['DOMAIN-KEYWORD'], keywords)
+
+    def test_real_keyword_conflict_is_removed_and_explained(self):
+        rules = Rules('DOMAIN-KEYWORD,umeng\nDOMAIN-KEYWORD,adform')
+        removed = exclude_from_blocking(rules, {'api.umeng.com'})
+        self.assertEqual(rules.values['DOMAIN-KEYWORD'], {'adform'})
+        self.assertEqual(removed[0]['protected_domains'], ['api.umeng.com'])
+
+    def test_anchored_regex_and_question_wildcard_protect_allowed_subtrees(self):
+        rules = Rules(r'DOMAIN-REGEX,^ad[0-9]+\.safe\.example\.com$' +
+                      '\nDOMAIN-WILDCARD,ad?.safe.example.com')
+        removed = exclude_from_blocking(rules, {'safe.example.com'})
+        self.assertEqual(len(removed), 2)
 
 
 if __name__ == '__main__':

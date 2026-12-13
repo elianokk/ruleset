@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 4
+
 host-suffix,ao3.org,proxy
 host-suffix,archiveofourown.com,proxy
 host-suffix,archiveofourown.net,proxy

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "dns.alidns.com",
+        "dns.cfiec.net",
+        "dns.pub",
+        "doh.360.cn",
+        "doh.pub",
+        "dot.pub",
+        "sm2.doh.pub"
+      ]
+    }
+  ]
+}

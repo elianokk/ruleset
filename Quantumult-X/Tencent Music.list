@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 32
+
 host-suffix,97ting.com,direct
 host-suffix,fanxingliveshow.com,direct
 host-suffix,kg.qq.com,direct

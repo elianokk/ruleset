@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 7
+
 host-suffix,cici.com,proxy
 host-suffix,ciciai.com,proxy
 host-suffix,ciciaicdn.com,proxy

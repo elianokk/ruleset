@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 18
+
 host-suffix,bastillepost.com,proxy
 host-suffix,easttouch.com.hk,proxy
 host-suffix,eastweek.com.hk,proxy

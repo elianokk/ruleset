@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 5
+
 host-suffix,hotstar-cdn.net,proxy
 host-suffix,hotstar-labs.com,proxy
 host-suffix,hotstar.com,proxy

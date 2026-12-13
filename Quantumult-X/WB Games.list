@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 6
+
 host,datarouter.apps.netherrealm.com,proxy
 host,wb-agora-hydra-file-storage-k1.s3.amazonaws.com,proxy
 host-suffix,warnerbrosgames.com,proxy

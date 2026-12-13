@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 278
+
 DOMAIN-SUFFIX,ai-guardrail.com
 DOMAIN-SUFFIX,ai-guardrail.com.cn
 DOMAIN-SUFFIX,ai-kaleidoscope.com

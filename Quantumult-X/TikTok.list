@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 39
+
 host,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com,proxy
 host,p16-tiktokcdn-com.akamaized.net,proxy
 host,roovza-launches.appsflyersdk.com,proxy

@@ -73,7 +73,9 @@ def prepare_all(rows, *, business_domains=None):
             groups['Ads'] = Rules('\n'.join(merged_text))
         metadata['Ads']['supplemental'] = extra_metadata
     from business_allow import exclude_from_blocking
-    exemptions = {name: exclude_from_blocking(groups[name], business_domains or set()) for name in ATTRIBUTES}
+    from review import protected_dns
+    protected_domains = set(business_domains or set()) | protected_dns()
+    exemptions = {name: exclude_from_blocking(groups[name], protected_domains) for name in ATTRIBUTES}
     reports = {}
     prior = []
     for name in NAMES:

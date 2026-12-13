@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 10
+
 host-suffix,marvel.com,proxy
 host-suffix,marvel10thanniversary.com,proxy
 host-suffix,marveldimensionofheroes.com,proxy

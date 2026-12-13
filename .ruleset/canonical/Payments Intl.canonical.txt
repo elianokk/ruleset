@@ -37,6 +37,7 @@ DOMAIN-SUFFIX,accountpaypal.org
 DOMAIN-SUFFIX,acemoneytransfer.com
 DOMAIN-SUFFIX,affirm.com
 DOMAIN-SUFFIX,afterpay.com
+DOMAIN-SUFFIX,airwallex.com
 DOMAIN-SUFFIX,alipaymo.com
 DOMAIN-SUFFIX,alipayplus.com
 DOMAIN-SUFFIX,almapay.com

@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 18
+
 host-suffix,17173.com,direct
 host-suffix,17173cdn.com,direct
 host-suffix,1y.com,direct

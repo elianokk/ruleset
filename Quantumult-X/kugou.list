@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 16
+
 host-suffix,fanxingliveshow.com,direct
 host-suffix,kgimg.com,direct
 host-suffix,kglink.cn,direct

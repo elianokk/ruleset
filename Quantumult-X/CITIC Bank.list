@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 14
+
 host-suffix,cfc108.com,direct
 host-suffix,chinaamc.com,direct
 host-suffix,citic,direct

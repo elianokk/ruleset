@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 3
+
 host-suffix,ciweimao.com,direct
 host-suffix,hbooker.com,direct
 host-suffix,kuangxiangit.com,direct

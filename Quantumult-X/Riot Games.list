@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 52
+
 host,lolstatic-a.akamaihd.net,proxy
 host-suffix,championshipseriesleague.com,proxy
 host-suffix,convrgencegame.com,proxy

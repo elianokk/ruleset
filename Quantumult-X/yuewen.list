@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 21
+
 host-suffix,aireads.cn,direct
 host-suffix,chatdrama.cn,direct
 host-suffix,chatdrama.net,direct

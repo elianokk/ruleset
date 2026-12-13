@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 31
+
 host,ubisoft-orbit-savegames.s3.amazonaws.com,proxy
 host,ubisoft-uplay-savegames.s3.amazonaws.com,proxy
 host,ubisoft.siteintercept.qualtrics.com,proxy

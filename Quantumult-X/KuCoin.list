@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 4
+
 host-suffix,kucoin.com,proxy
 host-suffix,kucoin.com.tr,proxy
 host-suffix,kucoin.eu,proxy

@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 14
+
 host-suffix,115.com,direct
 host-suffix,115cdn.com,direct
 host-suffix,115cdn.net,direct

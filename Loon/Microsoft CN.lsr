@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 101
+
 DOMAIN-SUFFIX,aadrm.cn
 DOMAIN-SUFFIX,apihub-internal.cn
 DOMAIN-SUFFIX,appserviceenvironment.cn

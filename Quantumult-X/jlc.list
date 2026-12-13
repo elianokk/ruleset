@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 43
+
 host-suffix,fa-part.com,direct
 host-suffix,forface3d.com,direct
 host-suffix,jlc-3dp.cn,direct

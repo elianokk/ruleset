@@ -152,10 +152,13 @@ def sync_metacube(source):
     write_if_changed(STATE/'metacube-diff.json',(json.dumps(report,ensure_ascii=False,indent=2)+'\n').encode())
     record.update({'common_named_files':len(common),'only_in_v2fly_count':len(only_v2fly),
                    'only_in_metacube_count':len(only_meta),'content_mismatch_count':len(mismatches),
+                   'candidate_count':len(metacube_candidates),
                    'report':'.ruleset/metacube-diff.json'})
     return record
 
 def main():
+    from review import load as load_review, decisions_report
+    review_decisions = load_review()
     cache=CACHE/'v2fly'; cache.mkdir(parents=True,exist_ok=True)
     lock_path=cache/'lock.json'
     old=json.loads(lock_path.read_text('utf-8')) if lock_path.exists() else {}
@@ -220,7 +223,7 @@ def main():
                 report[key]['retained_lock'] = supplementary_locks[key]
     inputs = hashlib.sha256()
     inputs.update(old['commit'].encode())
-    fingerprint_paths=list((ROOT/'tools').glob('*.py')) + list((STATE/'registry').glob('*.json'))
+    fingerprint_paths=list((ROOT/'tools').glob('*.py')) + [p for p in (STATE/'registry').iterdir() if p.is_file()]
     fingerprint_paths.extend(p for p in [
         STATE/'metacube-diff.json', STATE/'metacube-candidates.jsonl',
         STATE/'agh-diff.json', STATE/'ai-providers-diff.json', STATE/'ai-ip-candidates.json',
@@ -238,6 +241,10 @@ def main():
         if run.returncode: raise RuntimeError('classification failed; generated output will not be published')
         write_if_changed(stamp, (fingerprint+'\n').encode())
     report['classification'] = 'rebuilt' if should_classify else 'reused-unchanged'
+    report['manual_review_decisions'] = len(review_decisions)
+    report['event'] = os.getenv('GITHUB_EVENT_NAME','local')
+    report['run_id'] = os.getenv('GITHUB_RUN_ID')
+    report['run_attempt'] = os.getenv('GITHUB_RUN_ATTEMPT')
     license_path = ROOT/'licenses'/'v2fly-domain-list-community-MIT.txt'
     if not license_path.exists():
         write_if_changed(license_path, fetch('https://raw.githubusercontent.com/v2fly/domain-list-community/'+old['commit']+'/LICENSE'))
@@ -250,6 +257,10 @@ def main():
         values=[{'type':source.rules[i].kind,'value':source.rules[i].value,'attrs':source.rules[i].attrs} for i in sorted(source.direct[tag])]
         candidates.append({'service_tag':tag,'status':'candidate','origin_commit':old['commit'],'lineage_group':'v2fly_family','traceable':True,'records':values})
     write_if_changed(STATE/'candidates.jsonl',(''.join(json.dumps(x,ensure_ascii=False,separators=(',',':'))+'\n' for x in candidates)).encode())
+    review_report = decisions_report()
+    review_report.update({'event':os.getenv('GITHUB_EVENT_NAME','local'), 'run_id':os.getenv('GITHUB_RUN_ID'),
+                          'run_attempt':os.getenv('GITHUB_RUN_ATTEMPT'), 'source_commit':old['commit']})
+    write_if_changed(STATE/'review-report.json',(json.dumps(review_report,ensure_ascii=False,indent=2)+'\n').encode())
     # This coverage source contributes a difference report; DNS acceleration is not route ownership.
     try:
         raw=fetch('https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/accelerated-domains.china.conf')

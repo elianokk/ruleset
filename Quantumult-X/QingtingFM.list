@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 3
+
 host-suffix,qingting.fm,direct
 host-suffix,qingtingfm.com,direct
 host-suffix,qtfm.cn,direct

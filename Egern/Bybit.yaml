@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 25
+
 domain_set:
   - bybit-exchange.github.io
   - bybit.ada.support

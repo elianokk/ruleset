@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 48
+
 host,zftksc.cdn-settings.appsflyersdk.com,proxy
 host,zftksc.launches.appsflyersdk.com,proxy
 host-suffix,binance.cc,proxy

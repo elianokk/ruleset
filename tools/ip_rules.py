@@ -200,6 +200,8 @@ def load_platform_cidrs(*, offline=False, sources=PLATFORM_SOURCES):
 
 
 def attach_platform_cidrs(rows, by_platform):
+    from review import apply_ips
+    apply_ips(rows)
     from build import INTL_CATEGORIES
     by_name = {row['name']: row for row in rows}
     for name, networks in by_platform.items():

@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 15
+
 DOMAIN,ar-genai.graph.meta.com
 DOMAIN,genai-hatch-realtime.facebook.com
 DOMAIN,hatch.ecto1.ai

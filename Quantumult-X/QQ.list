@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/12
+# Rule Count: 12
+
 host-suffix,ad.weixin.qq.com,direct
 host-suffix,aegis.qq.com,direct
 host-suffix,e.qq.com,direct

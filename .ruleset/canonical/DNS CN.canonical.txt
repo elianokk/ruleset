@@ -1,0 +1,7 @@
+DOMAIN,dns.alidns.com
+DOMAIN,dns.cfiec.net
+DOMAIN,dns.pub
+DOMAIN,doh.360.cn
+DOMAIN,doh.pub
+DOMAIN,dot.pub
+DOMAIN,sm2.doh.pub

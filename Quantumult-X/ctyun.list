@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 67
+
 host-suffix,bjctyiptv.cn,direct
 host-suffix,cqctyiptv.cn,direct
 host-suffix,ctacdn.cn,direct

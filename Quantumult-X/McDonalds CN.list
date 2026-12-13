@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 3
+
 host-suffix,4008-517-517.cn,direct
 host-suffix,mcd.cn,direct
 host-suffix,mcdonalds.com.cn,direct

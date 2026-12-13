@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 3
+
 host-suffix,hugecore.net,direct
 host-suffix,mojidict.com,direct
 host-suffix,shareintelli.com,direct

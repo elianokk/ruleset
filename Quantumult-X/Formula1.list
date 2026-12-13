@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 3
+
 host-suffix,f1.com,proxy
 host-suffix,f1tv.com,proxy
 host-suffix,formula1.com,proxy

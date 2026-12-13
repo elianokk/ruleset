@@ -412,10 +412,10 @@
       "Payments Intl"
     ],
     "exact": 0,
-    "suffix": 0,
-    "domain_rules": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/Airwallex.canonical.txt",
-    "status": "empty-no-facts"
+    "status": "generated"
   },
   {
     "name": "Al Jazeera",
@@ -1886,11 +1886,12 @@
     "name": "China",
     "categories": [
       "China",
+      "China-Native",
       "Domestic aggregate"
     ],
-    "exact": 15,
+    "exact": 16,
     "suffix": 8424,
-    "domain_rules": 8439,
+    "domain_rules": 8440,
     "path": "canonical/China.canonical.txt",
     "status": "generated"
   },
@@ -1955,9 +1956,9 @@
       "China-Native",
       "Domestic aggregate"
     ],
-    "exact": 16,
+    "exact": 17,
     "suffix": 8132,
-    "domain_rules": 8148,
+    "domain_rules": 8149,
     "path": "canonical/China-Native.canonical.txt",
     "status": "generated"
   },
@@ -2432,6 +2433,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/DMM.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "DNS CN",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 7,
+    "suffix": 0,
+    "domain_rules": 7,
+    "path": "canonical/DNS CN.canonical.txt",
     "status": "generated"
   },
   {
@@ -6083,8 +6095,8 @@
       "Payments Intl"
     ],
     "exact": 28,
-    "suffix": 638,
-    "domain_rules": 666,
+    "suffix": 639,
+    "domain_rules": 667,
     "path": "canonical/Payments Intl.canonical.txt",
     "status": "generated"
   },

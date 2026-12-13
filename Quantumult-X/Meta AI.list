@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/13
+# Rule Count: 15
+
 host,ar-genai.graph.meta.com,proxy
 host,genai-hatch-realtime.facebook.com,proxy
 host,hatch.ecto1.ai,proxy

@@ -223,10 +223,11 @@ def _partition_ai_rows(rows: list[dict]) -> tuple[list[dict], list[dict], list[d
 
 def _approved_keys() -> set[tuple[str, str, str]]:
     path = STATE / 'registry' / 'external-approved.json'
-    if not path.is_file():
-        return set()
-    data = json.loads(path.read_text('utf-8'))
-    return {(row['name'], row['kind'], row['value'].lower().rstrip('.')) for row in data}
+    data = json.loads(path.read_text('utf-8')) if path.is_file() else []
+    keys = {(row['name'], row['kind'], row['value'].lower().rstrip('.')) for row in data}
+    from review import approved_domain_keys
+    keys.update(approved_domain_keys())
+    return keys
 
 
 def sync_agh(fetch: Callable[[str, int], bytes]) -> tuple[dict, dict]:
@@ -267,6 +268,7 @@ def sync_agh(fetch: Callable[[str, int], bytes]) -> tuple[dict, dict]:
 
 
 def sync_ai(fetch: Callable[[str, int], bytes]) -> tuple[dict, dict]:
+    from review import status_for
     cache_dir = CACHE / 'ai-providers'
     lock, files = _snapshot(fetch, AI_REPOSITORY, 'main', cache_dir, AI_FILES)
     providers = parse_ai_provider_files(files)
@@ -301,12 +303,16 @@ def sync_ai(fetch: Callable[[str, int], bytes]) -> tuple[dict, dict]:
         missing = []
         for row in domain_rows:
             if not _covered_domain(row['kind'], row['value'], exact, suffix):
-                key = (output_name, 'suffix' if row['kind'] == 'DOMAIN-SUFFIX' else 'exact', row['value'])
-                missing.append({**row, 'status': 'approved' if key in approved else 'candidate',
-                                'output_name': output_name})
+                match = 'suffix' if row['kind'] == 'DOMAIN-SUFFIX' else 'exact'
+                key = (output_name, match, row['value'])
+                decision = status_for('domain', match, output_name, row['value'])
+                status = 'approved' if key in approved or decision == 'approve' else (
+                    decision if decision in {'defer', 'reject'} else 'candidate')
+                missing.append({**row, 'status': status, 'output_name': output_name})
         for row in ip_rows:
+            ip_match = 'asn' if 'ASN' in row['kind'] else 'cidr'
             ip_candidates.append({'provider': provider, 'output_name': output_name, **row,
-                                  'status': 'candidate-only; IP is not merged into domain canonical files'})
+                                  'status': status_for('ip', ip_match, output_name, row['value'])})
         report['providers'][provider] = {
             'output_name': output_name,
             'upstream_records': len(rows),
@@ -317,9 +323,17 @@ def sync_ai(fetch: Callable[[str, int], bytes]) -> tuple[dict, dict]:
             'missing_domain_records': len(missing),
             'approved_domain_records': sum(x['status'] == 'approved' for x in missing),
             'candidate_domain_records': sum(x['status'] == 'candidate' for x in missing),
+            'deferred_domain_records': sum(x['status'] == 'defer' for x in missing),
+            'rejected_domain_records': sum(x['status'] == 'reject' for x in missing),
             'missing_domains': missing,
         }
     report['ip_candidate_count'] = len(ip_candidates)
+    report['ip_candidate_status_counts'] = {
+        'candidate': sum(row['status'] == 'candidate' or row['status'].startswith('candidate-only') for row in ip_candidates),
+        'approved': sum(row['status'] == 'approve' for row in ip_candidates),
+        'deferred': sum(row['status'] == 'defer' for row in ip_candidates),
+        'rejected': sum(row['status'] == 'reject' for row in ip_candidates),
+    }
     report['ip_candidate_file'] = '.ruleset/ai-ip-candidates.json'
     write_if_changed(STATE / 'ai-providers-diff.json', (json.dumps(report, ensure_ascii=False, indent=2) + '\n').encode())
     write_if_changed(STATE / 'ai-ip-candidates.json', (json.dumps({

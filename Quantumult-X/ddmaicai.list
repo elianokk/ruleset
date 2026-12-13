@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 9
+
 host-suffix,100.me,direct
 host-suffix,ddcorp.net,direct
 host-suffix,ddfresh.net,direct

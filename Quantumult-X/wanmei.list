@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 14
+
 host-suffix,111.com,direct
 host-suffix,88.com,direct
 host-suffix,88y.cn,direct

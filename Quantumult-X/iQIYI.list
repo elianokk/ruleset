@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 9
+
 host-suffix,71.am,direct
 host-suffix,71edge.com,direct
 host-suffix,iqiyi.com,direct

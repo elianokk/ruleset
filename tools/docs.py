@@ -19,6 +19,11 @@ DIRECT = [('China', '本土与外国企业大陆业务的直连合集'),
 BLOCKS = ('pcdn', 'Ads', 'Telemetry')
 AGGREGATES = {n for n, _, _ in MAIN} | {n for n, _ in DIRECT} | set(BLOCKS)
 LABELS = {'Quantumult-X': 'Quantumult X'}
+CLIENT_ICONS = {
+    'Mihomo': 'Clash Mi.png', 'Stash': 'Stash.png', 'Surge': 'Surge 5.png',
+    'Loon': 'Loon.png', 'Quantumult-X': 'Quantumult X.png', 'Egern': 'Egern.png',
+    'Shadowrocket': 'Shadowrocket.png', 'sing-box': 'sing-box MT.png',
+}
 CATEGORY_EMOJI = {'AI Intl': '🤖', 'Games Intl': '🎮', 'News Intl': '📰', 'Media Intl': '🎬',
                   'Social Intl': '💬', 'Payments Intl': '💳', 'Crypto': '🪙', 'Banks': '🏦'}
 CATEGORY_COLORS = [('#eef6f1', '#5d9e83'), ('#f4f0f8', '#aa8dbc'),
@@ -94,29 +99,33 @@ def urls(repo):
     return server, f'https://raw.githubusercontent.com/{repo}/main'
 
 
-def subscription(build, client, name, *, compact=False):
+def subscription(build, client, name, *, compact=False, raw_label=False):
     _, raw = urls(build['repository'])
     base = f'{raw}/{client}/{quote(name, safe="")}'
     row = rows_by_name(build).get(name, {})
     artifacts = row.get('client_artifacts', {}).get(client, [])
+
+    def link(url, text, title=None):
+        visible = 'RAW Link' if raw_label else text
+        suffix = f' "{title}"' if raw_label and title else ''
+        return f'[{visible}]({url}{suffix})'
+
     if client in {'Mihomo', 'Stash'} and len(artifacts) == 2 and all(item.endswith('.mrs') for item in artifacts):
         ip_files = [item for item in artifacts if item.endswith('-IP.mrs')]
         domain_files = [item for item in artifacts if item not in ip_files]
         if len(ip_files) != 1 or len(domain_files) != 1:
             raise ValueError(f'{client}/{name}: expected one domain MRS and one IP MRS artifact')
-        domain_name, ip_name = domain_files[0], ip_files[0]
-        domain_base = f'{raw}/{client}/{quote(domain_name, safe="")}'
-        ip_base = f'{raw}/{client}/{quote(ip_name, safe="")}'
-        return f'[DOMAIN]({domain_base}) | [IP-CIDR]({ip_base})'
+        domain_base = f'{raw}/{client}/{quote(domain_files[0], safe="")}'
+        ip_base = f'{raw}/{client}/{quote(ip_files[0], safe="")}'
+        return f'{link(domain_base, "DOMAIN", "DOM")} | {link(ip_base, "IP-CIDR", "IP")}'
     if client in {'Mihomo', 'Stash'} and name in BLOCKS and build['blocking'][name]['client_coverage'][client].get('additional_rules'):
-        return f'[YAML]({base}.yaml) · [MRS 域名]({base}.mrs)'
+        return f'{link(base + ".yaml", "YAML", "YAML")} · {link(base + ".mrs", "MRS 域名", "MRS")}'
     ext = CLIENTS[client]
     text = 'DOMAIN' if compact and client in {'Mihomo', 'Stash'} else (ext.removeprefix('.') if compact else '订阅')
-    result = f'[{text}]({base}{ext})'
+    result = link(base + ext, text)
     if client == 'sing-box':
-        result = f'[SRS]({base}.srs) · [JSON]({base}.json)'
+        result = f'{link(base + ".srs", "SRS", "SRS")} · {link(base + ".json", "JSON", "JSON")}'
     return result
-
 
 def rows_by_name(build):
     return {r['name']: r for r in build['rules']}
@@ -126,23 +135,23 @@ def markdown_cell(value):
     return str(value).replace('|', r'\|')
 
 
-def table(build, names, *, descriptions=None, client=None):
+def table(build, names, *, descriptions=None, client=None, raw_label=False):
     rows = rows_by_name(build)
     clients = [client] if client else list(CLIENTS)
-    headings = ['规则', '规则条数'] + (['说明'] if descriptions else []) + [label(c) for c in clients]
+    headings = ['规则', '规则条数'] + (['说明'] if descriptions else []) + [label(c) for c in clients] + ['更新时间']
     result = ['| ' + ' | '.join(headings) + ' |',
-              '| ' + ' | '.join(['---', '---:'] + (['---'] if descriptions else []) + ['---'] * len(clients)) + ' |']
+              '| ' + ' | '.join(['---', '---:'] + (['---'] if descriptions else []) + ['---'] * (len(clients) + 1)) + ' |']
     for name in names:
         if name not in rows:
             continue
         cols = [name, f'{rows[name]["total"]:,}']
         if descriptions:
             cols.append(descriptions.get(name, ''))
-        cols.extend(subscription(build, c, name, compact=True) for c in clients)
+        cols.extend(subscription(build, c, name, compact=True, raw_label=raw_label) for c in clients)
+        cols.append(build.get('rule_update_dates', {}).get(name, '—'))
         # A raw pipe inside a cell is interpreted as a new Markdown column.
         result.append('| ' + ' | '.join(markdown_cell(value) for value in cols) + ' |')
     return '\n'.join(result)
-
 
 def fine_rows(build, category=None):
     return sorted((r for r in build['rules'] if r['name'] not in AGGREGATES and
@@ -174,10 +183,10 @@ def fine_summary(build, name, category, description):
     rows = fine_rows(build, category)
     names = ' · '.join(html.escape(r['name']) for r in rows) or '暂未生成'
     asset = category_asset(name)
-    # The SVG already contains the category name and description. Keep the native
-    # <details> marker and the image on one line; do not duplicate either in HTML.
+    # A picture keeps GitHub from wrapping the SVG in an original-image link.
+    # Both the SVG and the native details marker therefore toggle the summary.
     return (f'<details>\n'
-            f'<summary><img src="{asset}" alt="{html.escape(display_category(category), quote=True)}" width="94%" align="middle"></summary>\n\n'
+            f'<summary><picture><img src="{asset}" alt="{html.escape(display_category(category), quote=True)}" width="94%" align="middle"></picture></summary>\n\n'
             f'<sub>{names}</sub>\n\n</details>')
 
 
@@ -208,7 +217,7 @@ def homepage_subscriptions(build):
     column_labels = ['客户端', '规则格式'] + [short_category(category) for _, category, _ in MAIN] + ['文档']
     rows = [
         '<div align="center">',
-        '<table width="100%" class="subscription-grid">',
+        '<table width="100%">',
         '<thead><tr>' + ''.join(
             f'<th align="center" title="{html.escape(full_label, quote=True)}">{heading}</th>'
             for heading, full_label in zip(headers, column_labels)
@@ -226,14 +235,14 @@ def homepage_subscriptions(build):
             if client == 'sing-box':
                 value = f'<a href="{base}.srs">SRS</a> · <a href="{base}.json">JSON</a>'
             elif client in {'Mihomo', 'Stash'}:
-                value = f'<a href="{base}.mrs">DOMAIN</a>'
+                value = f'<a href="{base}.mrs">DOM</a>'
                 artifacts = rows_by_name(build).get(name, {}).get('client_artifacts', {}).get(client, [])
                 if any(path.endswith('-IP.mrs') for path in artifacts):
-                    value += f'<br><a href="{base}-IP.mrs">IP-CIDR</a>'
+                    value += f'<br><a href="{base}-IP.mrs">IP</a>'
             else:
                 value = f'<a href="{base}{ext}">订阅</a>'
-            cells.append(f'<small>{value}</small>')
-        cells.append(f'<small><a href="{client}/README.md">README</a></small>')
+            cells.append(value)
+        cells.append(f'<a href="{client}/README.md">README</a>')
         rows.append(
             '<tr>' + ''.join(
                 f'<td align="center" data-label="{html.escape(full_label, quote=True)}">{cell}</td>'
@@ -326,7 +335,7 @@ def homepage(build):
         quick_links,
         '---',
         '## 📚 全部规则',
-        '汇总规则均排除国内服务（详见八类汇总），点击“订阅”打开原始规则，右键复制地址。完整规则见[索引](CATALOG.md)。',
+        '国际汇总只收录对应的国际业务；中国大陆运营业务单独整理。Mihomo / Stash 的 DOM 与 IP 订阅分行显示，其他客户端按各自格式提供订阅。点击链接打开原始规则，右键复制地址。完整规则见[索引](CATALOG.md)。',
         homepage_subscriptions(build),
         '---',
         '## 🌐 八类汇总',
@@ -363,24 +372,68 @@ def _paragraph_blocks(items):
         yield '\n'.join(pending)
 
 
+def text_rule_count(build, row, client):
+    name = row['name']
+    if name in BLOCKS:
+        coverage = build.get('blocking', {}).get(name, {}).get('client_coverage', {}).get(client, {})
+        return coverage.get('total', row['total'])
+    return row['total']
+
+
+def write_text_rule_headers(build):
+    repository = build['repository'].strip('/')
+    owner, separator, repo_name = repository.partition('/')
+    if not separator or not owner or not repo_name:
+        raise ValueError(f'Invalid GITHUB_REPOSITORY value: {repository!r}')
+    server, _ = urls(repository)
+    repository_url = f'{server}/{repository}'
+    for row in build['rules']:
+        name = row['name']
+        for client, artifacts in row.get('client_artifacts', {}).items():
+            filenames = list(artifacts)
+            if (client in {'Mihomo', 'Stash'} and name in BLOCKS
+                    and build.get('blocking', {}).get(name, {}).get('client_coverage', {}).get(client, {}).get('additional_rules')):
+                filenames.append(f'{name}.yaml')
+            for filename in filenames:
+                # Keep compiled MRS/SRS binaries and strict JSON valid; only text formats can carry comments.
+                if Path(filename).suffix not in {'.list', '.lsr', '.yaml'}:
+                    continue
+                target = ROOT / client / filename
+                if not target.is_file():
+                    continue
+                updated = build.get('rule_update_dates', {}).get(name, '—')
+                count = text_rule_count(build, row, client)
+                header = (f'# Author: {owner}\n'
+                          f'# Repository: {repository_url}\n'
+                          f'# Updated: {updated}\n'
+                          f'# Rule Count: {count}\n\n')
+                content = target.read_text('utf-8-sig')
+                content = re.sub(r'\A(?:# (?:Author|Repository|Updated|Rule Count):[^\n]*\n){4}\n?', '', content, count=1)
+                write_if_changed(target, (header + content.lstrip('\n')).encode('utf-8'))
+
+
+def client_title(client):
+    icon = quote(CLIENT_ICONS[client], safe='')
+    return (f'<h1><img src="../icons/{icon}" width="32" height="32" '
+            f'alt="{html.escape(label(client), quote=True)} icon"> {label(client)} 规则订阅</h1>')
+
+
 def client_readme(build, client):
-    lines = [f'# 📚 {label(client)} 规则订阅',
+    lines = [client_title(client),
              '[返回首页](../README.md) · [完整索引](../CATALOG.md) · [格式差异](../docs/COMPATIBILITY.md)']
     if client == 'Quantumult-X':
         lines.append('[Quantumult X 订阅示例](订阅示例.conf)')
     lines += ['## 🌐 八类汇总',
-              table(build, [n for n, _, _ in MAIN], descriptions={n: d for n, _, d in MAIN}, client=client),
-              '## 🏠 直连集合', table(build, [n for n, _ in DIRECT], descriptions=dict(DIRECT), client=client),
-              '## 🛡️ 拦截集合', table(build, BLOCKS, client=client),
+              table(build, [n for n, _, _ in MAIN], descriptions={n: d for n, _, d in MAIN}, client=client, raw_label=True),
+              '## 🏠 直连集合', table(build, [n for n, _ in DIRECT], client=client, raw_label=True),
+              '## 🛡️ 拦截集合', table(build, BLOCKS, client=client, raw_label=True),
               '## 📋 平台细则',
-              '更新时间按北京时间记录，规则内容未变化时保留原日期。',
-              '| 细则 | 规则条数 | 更新时间 | 订阅 |', '| :---: | :---: | :---: | :---: |']
+              '| 细则 | 规则条数 | 订阅 | 更新时间 |', '| :---: | :---: | :---: | :---: |']
     for row in fine_rows(build):
-        link = markdown_cell(subscription(build, client, row['name'], compact=True))
-        lines.append(f'| {row["name"]} | {row["total"]:,} | {build["rule_update_dates"][row["name"]]} | {link} |')
+        link = markdown_cell(subscription(build, client, row['name'], compact=True, raw_label=True))
+        lines.append(f'| {row["name"]} | {row["total"]:,} | {link} | {build["rule_update_dates"][row["name"]]} |')
     lines += ['[特别鸣谢](../docs/SOURCES.md) · [更新与缓存](../docs/PIPELINE.md) · [授权](../NOTICE.md)']
     save(f'{client}/README.md', '\n\n'.join(_paragraph_blocks(lines)))
-
 
 def catalog(build):
     lines = ['# 全部规则产物', f'当前共 {len(build["rules"])} 份规则集合，包含 {len(fine_rows(build))} 份平台细则。规则条数包含域名与 IP/CIDR；拦截集合的高级表达见[格式差异](docs/COMPATIBILITY.md)。',
@@ -570,6 +623,7 @@ def generate(build):
     icons(build['repository'], build['built_at_utc'][:10])
     build['rule_update_dates'] = rule_update_dates(build)
     build['rule_file_counts'] = rule_file_counts(build)
+    write_text_rule_headers(build)
     category_banners()
     homepage(build)
     for client in CLIENTS:

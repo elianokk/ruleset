@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 29
+
 host-suffix,c-ctrip.com,direct
 host-suffix,colinker.com,direct
 host-suffix,ctrip.cn,direct

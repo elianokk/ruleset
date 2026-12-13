@@ -1,3 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/11
+# Rule Count: 41
+
 host-suffix,126.com,direct
 host-suffix,126.link,direct
 host-suffix,126.net,direct
