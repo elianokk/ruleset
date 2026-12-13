@@ -458,10 +458,10 @@
     },
     "ip_candidate_file": ".ruleset/ai-ip-candidates.json"
   },
-  "classification": "rebuilt",
+  "classification": "reused-unchanged",
   "manual_review_decisions": 10,
-  "event": "push",
-  "run_id": "49073692854",
+  "event": "schedule",
+  "run_id": "49084891811",
   "run_attempt": "1",
   "new_category_tags": [],
   "dnsmasq": {
