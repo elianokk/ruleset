@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-13T10:41:46.071199+00:00",
+  "built_at_utc": "2026-12-13T11:00:46.226141+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -9,13 +9,13 @@
     "invalid_preview": [],
     "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.txt",
     "sha256": "7cec50f85fab9d19a0c4d10428807ef7d499dfc7f9381a2f9a674c3af534fb7c",
-    "fetched_at": "2026-12-13T08:02:30.637503+00:00",
+    "fetched_at": "2026-12-13T10:59:34.914818+00:00",
     "mode": "cached"
   },
   "source_valid_domain_count": 44611,
-  "event": "local",
-  "github_run_id": null,
-  "github_run_attempt": null,
+  "event": "push",
+  "github_run_id": "49101200671",
+  "github_run_attempt": "1",
   "added_to_China_Native": 44543,
   "foreign_direct_preserved_count": 11,
   "held_conflict_count": 57,
@@ -7937,7 +7937,7 @@
   },
   "dns_policy": {
     "DNS Accelerate CN": {
-      "suffixes": 107892,
+      "suffixes": 107730,
       "files": [
         "DNS Accelerate CN.txt",
         "DNS Accelerate CN.json",
@@ -7945,10 +7945,10 @@
         "DNS Accelerate CN.srs"
       ],
       "sha256": {
-        "DNS Accelerate CN.txt": "8e32866129a64e9756070b7125d958ab1a61c740e5eb36514dd55ec797ae0373",
-        "DNS Accelerate CN.json": "f252b5862080a1b2191f569fce53c42889e002aeeeb132d5a77c8040e17eea07",
-        "DNS Accelerate CN.mrs": "672e8d08b20adb616442a88a6b73f62505bfdc70fee41a4750479f588a370977",
-        "DNS Accelerate CN.srs": "457cd311132c96113eda72df0878e39d39c6ddf513d001f0fdfe54a7f7f83ade"
+        "DNS Accelerate CN.txt": "83aa13265454b5354c0786cc3124874cad92184194011c8a3d8d575e300b8598",
+        "DNS Accelerate CN.json": "39031764b6ee2cb8a5633323ff5881a9f9f40401c4017d86459ad2ba25d34f9d",
+        "DNS Accelerate CN.mrs": "7a83fa4b9173ac00cf82a8e17e22ebf135be540532e7b20882fc8c363518ded3",
+        "DNS Accelerate CN.srs": "6c583a045405de887c309e327c44bd9404839b4d6ba51c5046ca0ae0fba5a4b7"
       }
     },
     "Apple DNS CN": {
@@ -8000,7 +8000,7 @@
     "source_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/188fad39574a1f2b200f99810cba4b599821fec2/text/cn.txt",
     "repository": "https://github.com/Loyalsoldier/geoip",
     "commit": "188fad39574a1f2b200f99810cba4b599821fec2",
-    "fetched_at_utc": "2026-12-13T08:02:31.236338+00:00",
+    "fetched_at_utc": "2026-12-13T10:59:35.352408+00:00",
     "mode": "cached"
   },
   "platform_ip_sources": [
@@ -12076,8 +12076,8 @@
     "sing-box": ".srs"
   },
   "compiled_this_run": {
-    "mrs": 399,
-    "srs": 396
+    "mrs": 0,
+    "srs": 0
   },
   "retained_source_removed_domains": 0,
   "life_cycle_policy": {

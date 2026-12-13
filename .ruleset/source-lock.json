@@ -20,7 +20,7 @@
       "branch": "main",
       "commit": "01f6aae8be822cb2477370ce0503d088b742196a",
       "archive_sha256": "b7fd5c89db0d5a2e3da7f08c428881e4cf749f5599200857dc87006c7b11f39f",
-      "role": "discovery-only-for-Ads-and-Telemetry; business-allow-is-an-audit-signal",
+      "role": "mandatory user_rules; reviewed force-block hosts; business_allow is audit only",
       "lineage_group": "agh_rules_cn_editorial",
       "traceable": true,
       "independent_confirmation": false,
@@ -340,7 +340,7 @@
         "设备遥测补位（原由 ShadowWhisperer Tracking 覆盖，该列表 2026-11-24 因整域误伤停用）",
         "谷歌系分析与广告（Google Analytics / Firebase / DoubleClick）"
       ],
-      "classification": "candidate-only; never directly overwrites Ads, Telemetry or platform rules"
+      "classification": "purpose-filtered force-block endpoints; watchlist excluded"
     },
     "ai_providers": {
       "mode": "cached",
@@ -467,19 +467,63 @@
       },
       "ip_candidate_file": ".ruleset/ai-ip-candidates.json"
     },
-    "classification": "reused-unchanged",
-    "manual_review_decisions": 10,
-    "event": "schedule",
-    "run_id": "49084891811",
+    "network": {
+      "feeds": {
+        "peter-lowe.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext",
+        "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
+      },
+      "pt": "pt-plugins/PT-depiler",
+      "commit": "e39e02027d0c1b4de96c4167362deb403fd099b2",
+      "counts": {
+        "ads": 3575,
+        "trackers": 1313,
+        "sites": 256,
+        "site_hosts": 327
+      },
+      "sha256": {
+        "peter-lowe.hosts": "6b7df7fa2785a7927c9f77fdc30abc3dc294a00e6d233cebdf7fe6fc11e3858b",
+        "peter-lowe-tracking.hosts": "c6006e49b9834451b11536d4cc4fdad19c5354fc31a52e8e933540568b0e568c",
+        "pt-sites.json": "437286527fe20d5ea3f93cf370f1ce5acc3a5a4fdd49ab400d4808f97398fb12"
+      }
+    },
+    "new_brand_candidates": [],
+    "product_candidates": {
+      "Google": [
+        "blogspot",
+        "dart",
+        "fastlane",
+        "google-registry",
+        "kaggle",
+        "opensourceinsights",
+        "polymer",
+        "v8"
+      ],
+      "Apple": [
+        "apple-update",
+        "beats",
+        "itunes"
+      ],
+      "Amazon": [
+        "wholefoodsmarket"
+      ],
+      "Microsoft": [
+        "msn"
+      ]
+    },
+    "classification": "rebuilt",
+    "manual_review_decisions": 13,
+    "event": "push",
+    "run_id": "49101200671",
     "run_attempt": "1",
     "new_category_tags": [],
     "dnsmasq": {
       "mode": "fresh",
-      "coverage_missing": 94873,
+      "coverage_missing": 94768,
       "domains": 107870,
       "sha256": "f84cccfec532bd5918be80e0dcab33a6559f73347b87e5ce09a42e403303f4f0",
-      "role": "coverage-difference-only",
-      "lineage_group": "dnsmasq_china"
+      "role": "DNS-only policies and difference report",
+      "lineage_group": "dnsmasq_china",
+      "commit": "a1d0af0dba014c461a8f545418951e4e6e0e7bd7"
     },
     "sukka": {
       "repository": "SukkaW/Surge",
@@ -497,9 +541,9 @@
       "lineage_group": "metacubex_aggregate",
       "independent_confirmation": false,
       "traceable": true,
-      "commit": "87817e7477e76c6f6ce55a6ea29c44ac0279fc1c",
+      "commit": "113ba83fab9e7ac20a4ea7608764270ec7baa662",
       "previous_commit": "87817e7477e76c6f6ce55a6ea29c44ac0279fc1c",
-      "changed": false,
+      "changed": true,
       "mode": "fresh",
       "common_named_files": 1436,
       "only_in_v2fly_count": 0,
@@ -534,6 +578,25 @@
       "lineage_group": "zfdang_ai_providers_editorial",
       "traceable": true,
       "independent_confirmation": false
+    },
+    "network": {
+      "feeds": {
+        "peter-lowe.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext",
+        "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
+      },
+      "pt": "pt-plugins/PT-depiler",
+      "commit": "e39e02027d0c1b4de96c4167362deb403fd099b2",
+      "counts": {
+        "ads": 3575,
+        "trackers": 1313,
+        "sites": 256,
+        "site_hosts": 327
+      },
+      "sha256": {
+        "peter-lowe.hosts": "6b7df7fa2785a7927c9f77fdc30abc3dc294a00e6d233cebdf7fe6fc11e3858b",
+        "peter-lowe-tracking.hosts": "c6006e49b9834451b11536d4cc4fdad19c5354fc31a52e8e933540568b0e568c",
+        "pt-sites.json": "437286527fe20d5ea3f93cf370f1ce5acc3a5a4fdd49ab400d4808f97398fb12"
+      }
     }
   },
   "excluded": [
