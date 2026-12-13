@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-13T11:00:46.226141+00:00",
+  "built_at_utc": "2026-12-13T11:09:15.194247+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -9,12 +9,12 @@
     "invalid_preview": [],
     "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.txt",
     "sha256": "7cec50f85fab9d19a0c4d10428807ef7d499dfc7f9381a2f9a674c3af534fb7c",
-    "fetched_at": "2026-12-13T10:59:34.914818+00:00",
+    "fetched_at": "2026-12-13T11:08:35.360171+00:00",
     "mode": "cached"
   },
   "source_valid_domain_count": 44611,
   "event": "push",
-  "github_run_id": "49101200671",
+  "github_run_id": "49102036209",
   "github_run_attempt": "1",
   "added_to_China_Native": 44543,
   "foreign_direct_preserved_count": 11,
@@ -8000,7 +8000,7 @@
     "source_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/188fad39574a1f2b200f99810cba4b599821fec2/text/cn.txt",
     "repository": "https://github.com/Loyalsoldier/geoip",
     "commit": "188fad39574a1f2b200f99810cba4b599821fec2",
-    "fetched_at_utc": "2026-12-13T10:59:35.352408+00:00",
+    "fetched_at_utc": "2026-12-13T11:08:36.208429+00:00",
     "mode": "cached"
   },
   "platform_ip_sources": [
