@@ -1,10 +1,10 @@
 {
   "date": "2026-12-14",
   "timezone": "Asia/Singapore",
-  "event": "schedule",
-  "run_id": "49246279802",
+  "event": "push",
+  "run_id": "49258855461",
   "run_attempt": "1",
-  "tracked_domains": 48517,
+  "tracked_domains": 48529,
   "tracked_ips": 0,
   "resolver_health": {
     "1.1.1.1": {
@@ -19,17 +19,105 @@
     }
   },
   "probe_skipped_for_resolver_failure": false,
-  "due": 0,
-  "probed": 0,
+  "due": 12,
+  "probed": 12,
   "backlog": 0,
   "outcomes": {
-    "success": 0,
+    "success": 12,
     "fail": 0,
     "inconclusive": 0
   },
-  "temporary_records": 48517,
+  "temporary_records": 48529,
   "dead_records": 0,
   "newly_dead": 0,
   "recovered": 0,
-  "probe_policy": "Two recursive resolvers must agree on NXDOMAIN; NODATA, timeouts, SERVFAIL and fake-IP answers never count as domain failures. IPs require declared service endpoints. No ICMP ping."
+  "probe_policy": "Two recursive resolvers must agree on NXDOMAIN; NODATA, timeouts, SERVFAIL and fake-IP answers never count as domain failures. IPs require declared service endpoints. No ICMP ping.",
+  "source_networks": {
+    "APNs": {
+      "ipv4": 5,
+      "ipv6": 4,
+      "previous_published_count": 9
+    },
+    "AWS": {
+      "ipv4": 1,
+      "ipv6": 1,
+      "previous_published_count": 2
+    },
+    "Adyen": {
+      "ipv4": 11,
+      "ipv6": 0,
+      "previous_published_count": 11
+    },
+    "Anthropic": {
+      "ipv4": 2,
+      "ipv6": 1,
+      "previous_published_count": 3
+    },
+    "Apple": {
+      "ipv4": 1,
+      "ipv6": 3,
+      "previous_published_count": 37
+    },
+    "Apple CN": {
+      "ipv4": 6,
+      "ipv6": 0,
+      "previous_published_count": 6
+    },
+    "Apple Pay": {
+      "ipv4": 24,
+      "ipv6": 0,
+      "previous_published_count": 24
+    },
+    "Atlassian": {
+      "ipv4": 22,
+      "ipv6": 4,
+      "previous_published_count": 26
+    },
+    "GitHub": {
+      "ipv4": 104,
+      "ipv6": 1,
+      "previous_published_count": 105
+    },
+    "Google": {
+      "ipv4": 300,
+      "ipv6": 98,
+      "previous_published_count": 408
+    },
+    "Google Meet": {
+      "ipv4": 3,
+      "ipv6": 3,
+      "previous_published_count": 6
+    },
+    "Microsoft": {
+      "ipv4": 28,
+      "ipv6": 57,
+      "previous_published_count": 190
+    },
+    "Microsoft Teams": {
+      "ipv4": 2,
+      "ipv6": 7,
+      "previous_published_count": 9
+    },
+    "Stripe": {
+      "ipv4": 162,
+      "ipv6": 0,
+      "previous_published_count": 162
+    },
+    "Telegram": {
+      "ipv4": 9,
+      "ipv6": 5,
+      "previous_published_count": 14
+    },
+    "Webex": {
+      "ipv4": 34,
+      "ipv6": 3,
+      "previous_published_count": 37
+    },
+    "Zoom": {
+      "ipv4": 50,
+      "ipv6": 3,
+      "previous_published_count": 53
+    }
+  },
+  "warnings": []
 }

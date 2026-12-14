@@ -255,5 +255,7 @@
       }
     }
   },
-  "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy."
+  "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
+  "run_id": "49258855461",
+  "run_attempt": "1"
 }

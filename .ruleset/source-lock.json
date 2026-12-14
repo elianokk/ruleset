@@ -491,10 +491,10 @@
         "wholefoodsmarket"
       ]
     },
-    "classification": "reused-unchanged",
+    "classification": "rebuilt",
     "manual_review_decisions": 13,
-    "event": "schedule",
-    "run_id": "49246279802",
+    "event": "push",
+    "run_id": "49258855461",
     "run_attempt": "1",
     "new_category_tags": [],
     "dnsmasq": {
@@ -508,12 +508,20 @@
     },
     "sukka": {
       "repository": "SukkaW/Surge",
-      "commit": "29005b65d6727d17c4fc30672389fcecaace9e75",
+      "commit": "102762a0ad4c6be6c749762bf0eba2ac006d09ae",
       "previous_commit": "29005b65d6727d17c4fc30672389fcecaace9e75",
-      "changed": false,
+      "changed": true,
       "role": "discovery-and-conflict-signal",
       "traceable": true,
-      "lineage_group": "sukka_editorial"
+      "lineage_group": "sukka_editorial",
+      "changed_files": [
+        {
+          "path": "Source/stream.ts",
+          "status": "modified",
+          "changes": 3
+        }
+      ],
+      "compare_url": "https://github.com/SukkaW/Surge/compare/29005b65d6727d17c4fc30672389fcecaace9e75...102762a0ad4c6be6c749762bf0eba2ac006d09ae"
     },
     "metacube": {
       "repository": "MetaCubeX/meta-rules-dat",
