@@ -3,9 +3,9 @@
   "counts": {
     "DOMAIN": 1,
     "IP-CIDR": 5,
-    "IP-CIDR6": 4,
     "DOMAIN-KEYWORD": 0,
-    "DOMAIN-SUFFIX": 3
+    "DOMAIN-SUFFIX": 3,
+    "IP-CIDR6": 4
   },
   "policy": "direct",
   "logical_rule_sets": 1,

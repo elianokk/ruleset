@@ -10,14 +10,14 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 394 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/AI%20Intl.lsr) | 2026/12/14 |
+| AI Intl | 395 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/AI%20Intl.lsr) | 2026/12/14 |
 | Games Intl | 921 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Games%20Intl.lsr) | 2026/12/14 |
 | News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/News-Intl.lsr) | 2026/12/14 |
 | Media Intl | 1,006 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Media%20Intl.lsr) | 2026/12/14 |
 | Social Intl | 869 | 国际社交、即时通信与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Social%20Intl.lsr) | 2026/12/14 |
 | Payments Intl | 891 | 国际支付、收单、电子钱包与汇款服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Payments%20Intl.lsr) | 2026/12/14 |
 | Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Crypto.lsr) | 2026/12/14 |
-| Banks | 699 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Banks.lsr) | 2026/12/14 |
+| Banks | 702 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Banks.lsr) | 2026/12/14 |
 
 AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 重叠时，排在前面的规则生效。
 
@@ -25,7 +25,7 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Google | 1,212 | Android、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Scholar、Google Search、Google Trust Services、Polymer、V8、YouTube、YouTube Music | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Google.lsr) | 2026/12/13 |
+| Google | 1,213 | Android、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Scholar、Google Search、Google Trust Services、Polymer、V8、YouTube、YouTube Music | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Google.lsr) | 2026/12/14 |
 | Apple | 1,465 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Apple.lsr) | 2026/12/13 |
 | Amazon | 244 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Amazon.lsr) | 2026/12/13 |
 | Microsoft | 832 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Update CN、Xbox | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Microsoft.lsr) | 2026/12/13 |
@@ -88,7 +88,7 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 | Communication | 303 | 即时通信、协作与社区消息服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Communication.lsr) | 2026/12/13 |
 | Password Managers | 32 | 密码管理服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Password%20Managers.lsr) | 2026/12/13 |
 | Speedtest | 308 | 网络测速与测速节点 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Speedtest.lsr) | 2026/12/13 |
-| IP Check | 1,648 | 公网 IP、地理位置与 IPv6 检测 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/IP%20Check.lsr) | 2026/12/13 |
+| IP Check | 1,649 | 公网 IP、地理位置与 IPv6 检测 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/IP%20Check.lsr) | 2026/12/14 |
 | Remote Control | 7 | 远程桌面、协助与设备控制 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Remote%20Control.lsr) | 2026/12/13 |
 | Browsers | 37 | 浏览器与浏览器项目服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Browsers.lsr) | 2026/12/13 |
 | Forums | 112 | 论坛、问答与社区讨论 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Forums.lsr) | 2026/12/13 |
@@ -97,7 +97,7 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 | Web Archive | 18 | 网页存档与历史快照 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Web%20Archive.lsr) | 2026/12/13 |
 | Containers | 9 | 容器镜像仓库 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Containers.lsr) | 2026/12/13 |
 | Tech Media | 25 | 科技媒体与开发者资讯 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tech%20Media.lsr) | 2026/12/13 |
-| Finance | 845 | 券商、金融平台及部分银行与支付服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Finance.lsr) | 2026/12/14 |
+| Finance | 848 | 券商、金融平台及部分银行与支付服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Finance.lsr) | 2026/12/14 |
 | Antivirus | 67 | 安全软件与病毒库服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Antivirus.lsr) | 2026/12/13 |
 | DDNS | 111 | 动态域名服务，可能包含用户自建站点 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/DDNS.lsr) | 2026/12/13 |
 | VoIP | 7 | 网络电话服务，目前仅含 Talkatone | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/VoIP.lsr) | 2026/12/13 |
@@ -672,7 +672,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Goldman Sachs US | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Goldman%20Sachs%20US.lsr) | 2026/12/14 |
 | Goodreads | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Goodreads.lsr) | 2026/12/11 |
 | Google Account | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Google%20Account.lsr) | 2026/12/13 |
-| Google AI | 112 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Google%20AI.lsr) | 2026/12/13 |
+| Google AI | 113 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Google%20AI.lsr) | 2026/12/14 |
 | Google CN | 21 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Google%20CN.lsr) | 2026/12/13 |
 | Google Docs | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Google%20Docs.lsr) | 2026/12/13 |
 | Google Drive | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Google%20Drive.lsr) | 2026/12/13 |
@@ -1336,7 +1336,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | TapTap Send | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TapTap%20Send.lsr) | 2026/12/13 |
 | Target | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Target.lsr) | 2026/12/13 |
 | Taylorfrancis | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Taylorfrancis.lsr) | 2026/12/13 |
-| Tbank Ru RU | 110 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tbank%20Ru%20RU.lsr) | 2026/12/11 |
+| Tbank Ru RU | 112 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tbank%20Ru%20RU.lsr) | 2026/12/14 |
 | tcl | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/tcl.lsr) | 2026/12/11 |
 | teambition | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/teambition.lsr) | 2026/12/11 |
 | TeamSpeak | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TeamSpeak.lsr) | 2026/12/11 |

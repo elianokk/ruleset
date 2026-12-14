@@ -2,7 +2,7 @@
   "date": "2026-12-14",
   "timezone": "Asia/Singapore",
   "event": "push",
-  "run_id": "49258855461",
+  "run_id": "49292234823",
   "run_attempt": "1",
   "tracked_domains": 48529,
   "tracked_ips": 0,
@@ -19,11 +19,11 @@
     }
   },
   "probe_skipped_for_resolver_failure": false,
-  "due": 12,
-  "probed": 12,
+  "due": 0,
+  "probed": 0,
   "backlog": 0,
   "outcomes": {
-    "success": 12,
+    "success": 0,
     "fail": 0,
     "inconclusive": 0
   },

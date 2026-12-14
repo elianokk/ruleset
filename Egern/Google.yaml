@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 1212
+# Updated: 2026/12/14
+# Rule Count: 1213
 
 domain_set:
   - apps5.oingo.com
@@ -197,6 +197,7 @@ domain_suffix_set:
   - froogle.com
   - fuchsia.dev
   - g-tun.com
+  - g.ai
   - g.cn
   - g.co
   - g.dev

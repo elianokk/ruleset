@@ -474,14 +474,14 @@
           "kind": "suffix",
           "value": "abr.ru",
           "evidence": [
-            "category-bank-ru:175"
+            "category-bank-ru:176"
           ]
         },
         {
           "kind": "suffix",
           "value": "absolutbank.ru",
           "evidence": [
-            "category-bank-ru:176"
+            "category-bank-ru:177"
           ]
         },
         {
@@ -502,35 +502,35 @@
           "kind": "suffix",
           "value": "agroros.ru",
           "evidence": [
-            "category-bank-ru:177"
+            "category-bank-ru:178"
           ]
         },
         {
           "kind": "suffix",
           "value": "ai-bank.ru",
           "evidence": [
-            "category-bank-ru:178"
+            "category-bank-ru:179"
           ]
         },
         {
           "kind": "suffix",
           "value": "akbars.ru",
           "evidence": [
-            "category-bank-ru:179"
+            "category-bank-ru:180"
           ]
         },
         {
           "kind": "suffix",
           "value": "akcept.ru",
           "evidence": [
-            "category-bank-ru:180"
+            "category-bank-ru:181"
           ]
         },
         {
           "kind": "suffix",
           "value": "akibank.ru",
           "evidence": [
-            "category-bank-ru:181"
+            "category-bank-ru:182"
           ]
         },
         {
@@ -544,14 +544,14 @@
           "kind": "suffix",
           "value": "albank.ru",
           "evidence": [
-            "category-bank-ru:182"
+            "category-bank-ru:183"
           ]
         },
         {
           "kind": "suffix",
           "value": "alefbank.com",
           "evidence": [
-            "category-bank-ru:183"
+            "category-bank-ru:184"
           ]
         },
         {
@@ -570,23 +570,30 @@
         },
         {
           "kind": "suffix",
-          "value": "alfabank.st",
+          "value": "alfabank.sale",
           "evidence": [
             "category-bank-ru:5"
           ]
         },
         {
           "kind": "suffix",
-          "value": "alfadirect.ru",
+          "value": "alfabank.st",
           "evidence": [
             "category-bank-ru:6"
           ]
         },
         {
           "kind": "suffix",
+          "value": "alfadirect.ru",
+          "evidence": [
+            "category-bank-ru:7"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "ankb.ru",
           "evidence": [
-            "category-bank-ru:184"
+            "category-bank-ru:185"
           ]
         },
         {
@@ -607,14 +614,14 @@
           "kind": "suffix",
           "value": "apkbank.ru",
           "evidence": [
-            "category-bank-ru:185"
+            "category-bank-ru:186"
           ]
         },
         {
           "kind": "suffix",
           "value": "aresbank.ru",
           "evidence": [
-            "category-bank-ru:186"
+            "category-bank-ru:187"
           ]
         },
         {
@@ -628,42 +635,42 @@
           "kind": "suffix",
           "value": "asia-pay.ru",
           "evidence": [
-            "category-bank-ru:162"
+            "category-bank-ru:163"
           ]
         },
         {
           "kind": "suffix",
           "value": "atb.su",
           "evidence": [
-            "category-bank-ru:187"
+            "category-bank-ru:188"
           ]
         },
         {
           "kind": "suffix",
           "value": "autofinancebank.ru",
           "evidence": [
-            "category-bank-ru:188"
+            "category-bank-ru:189"
           ]
         },
         {
           "kind": "suffix",
           "value": "autokreditbank.ru",
           "evidence": [
-            "category-bank-ru:189"
+            "category-bank-ru:190"
           ]
         },
         {
           "kind": "suffix",
           "value": "avangard.ru",
           "evidence": [
-            "category-bank-ru:190"
+            "category-bank-ru:191"
           ]
         },
         {
           "kind": "suffix",
           "value": "aversbank.ru",
           "evidence": [
-            "category-bank-ru:191"
+            "category-bank-ru:192"
           ]
         },
         {
@@ -684,28 +691,28 @@
           "kind": "suffix",
           "value": "bancaintesa.ru",
           "evidence": [
-            "category-bank-ru:192"
+            "category-bank-ru:193"
           ]
         },
         {
           "kind": "suffix",
           "value": "bank-arzamas.ru",
           "evidence": [
-            "category-bank-ru:193"
+            "category-bank-ru:194"
           ]
         },
         {
           "kind": "suffix",
           "value": "bank-credit-suisse-moscow.ru",
           "evidence": [
-            "category-bank-ru:128"
+            "category-bank-ru:129"
           ]
         },
         {
           "kind": "suffix",
           "value": "bank-hlynov.ru",
           "evidence": [
-            "category-bank-ru:194"
+            "category-bank-ru:195"
           ]
         },
         {
@@ -719,28 +726,28 @@
           "kind": "suffix",
           "value": "bank.yandex.ru",
           "evidence": [
-            "category-bank-ru:152"
+            "category-bank-ru:153"
           ]
         },
         {
           "kind": "suffix",
           "value": "bank131.com",
           "evidence": [
-            "category-bank-ru:11"
+            "category-bank-ru:12"
           ]
         },
         {
           "kind": "suffix",
           "value": "bank131.ru",
           "evidence": [
-            "category-bank-ru:12"
+            "category-bank-ru:13"
           ]
         },
         {
           "kind": "suffix",
           "value": "bankermak.ru",
           "evidence": [
-            "category-bank-ru:195"
+            "category-bank-ru:196"
           ]
         },
         {
@@ -754,14 +761,14 @@
           "kind": "suffix",
           "value": "bankofkazan.ru",
           "evidence": [
-            "category-bank-ru:196"
+            "category-bank-ru:197"
           ]
         },
         {
           "kind": "suffix",
           "value": "bankperm.ru",
           "evidence": [
-            "category-bank-ru:197"
+            "category-bank-ru:198"
           ]
         },
         {
@@ -775,49 +782,49 @@
           "kind": "suffix",
           "value": "bankstavr.ru",
           "evidence": [
-            "category-bank-ru:198"
+            "category-bank-ru:199"
           ]
         },
         {
           "kind": "suffix",
           "value": "bankvl.ru",
           "evidence": [
-            "category-bank-ru:199"
+            "category-bank-ru:200"
           ]
         },
         {
           "kind": "suffix",
           "value": "bbr.ru",
           "evidence": [
-            "category-bank-ru:200"
+            "category-bank-ru:201"
           ]
         },
         {
           "kind": "suffix",
           "value": "bcs-bank.ru",
           "evidence": [
-            "category-bank-ru:19"
+            "category-bank-ru:20"
           ]
         },
         {
           "kind": "suffix",
           "value": "bcs.ru",
           "evidence": [
-            "category-bank-ru:20"
+            "category-bank-ru:21"
           ]
         },
         {
           "kind": "suffix",
           "value": "best2pay.net",
           "evidence": [
-            "category-bank-ru:163"
+            "category-bank-ru:164"
           ]
         },
         {
           "kind": "suffix",
           "value": "bfa.ru",
           "evidence": [
-            "category-bank-ru:201"
+            "category-bank-ru:202"
           ]
         },
         {
@@ -831,7 +838,7 @@
           "kind": "suffix",
           "value": "blanc.ru",
           "evidence": [
-            "category-bank-ru:202"
+            "category-bank-ru:203"
           ]
         },
         {
@@ -845,7 +852,7 @@
           "kind": "suffix",
           "value": "bm-bank.ru",
           "evidence": [
-            "category-bank-ru:203"
+            "category-bank-ru:204"
           ]
         },
         {
@@ -859,14 +866,14 @@
           "kind": "suffix",
           "value": "bmwbank.ru",
           "evidence": [
-            "category-bank-ru:204"
+            "category-bank-ru:205"
           ]
         },
         {
           "kind": "suffix",
           "value": "boc.ru",
           "evidence": [
-            "category-bank-ru:205"
+            "category-bank-ru:206"
           ]
         },
         {
@@ -887,7 +894,7 @@
           "kind": "suffix",
           "value": "broker.ru",
           "evidence": [
-            "category-bank-ru:21"
+            "category-bank-ru:22"
           ]
         },
         {
@@ -901,14 +908,14 @@
           "kind": "suffix",
           "value": "bspb.ru",
           "evidence": [
-            "category-bank-ru:206"
+            "category-bank-ru:207"
           ]
         },
         {
           "kind": "suffix",
           "value": "bystrobank.ru",
           "evidence": [
-            "category-bank-ru:207"
+            "category-bank-ru:208"
           ]
         },
         {
@@ -936,21 +943,21 @@
           "kind": "suffix",
           "value": "centrinvest.ru",
           "evidence": [
-            "category-bank-ru:208"
+            "category-bank-ru:209"
           ]
         },
         {
           "kind": "suffix",
           "value": "chelindbank.ru",
           "evidence": [
-            "category-bank-ru:209"
+            "category-bank-ru:210"
           ]
         },
         {
           "kind": "suffix",
           "value": "chelinvest.ru",
           "evidence": [
-            "category-bank-ru:24"
+            "category-bank-ru:25"
           ]
         },
         {
@@ -992,14 +999,14 @@
           "kind": "suffix",
           "value": "cibank.ru",
           "evidence": [
-            "category-bank-ru:210"
+            "category-bank-ru:211"
           ]
         },
         {
           "kind": "suffix",
           "value": "cifra-bank.ru",
           "evidence": [
-            "category-bank-ru:211"
+            "category-bank-ru:212"
           ]
         },
         {
@@ -1013,42 +1020,42 @@
           "kind": "suffix",
           "value": "cmrbank.ru",
           "evidence": [
-            "category-bank-ru:212"
+            "category-bank-ru:213"
           ]
         },
         {
           "kind": "suffix",
           "value": "coalmetbank.ru",
           "evidence": [
-            "category-bank-ru:132"
+            "category-bank-ru:133"
           ]
         },
         {
           "kind": "suffix",
           "value": "commerzbank.ru",
           "evidence": [
-            "category-bank-ru:213"
+            "category-bank-ru:214"
           ]
         },
         {
           "kind": "suffix",
           "value": "credit-zenit.ru",
           "evidence": [
-            "category-bank-ru:157"
+            "category-bank-ru:158"
           ]
         },
         {
           "kind": "suffix",
           "value": "crediteurope.ru",
           "evidence": [
-            "category-bank-ru:214"
+            "category-bank-ru:215"
           ]
         },
         {
           "kind": "suffix",
           "value": "creditural.ru",
           "evidence": [
-            "category-bank-ru:37"
+            "category-bank-ru:38"
           ]
         },
         {
@@ -1062,7 +1069,7 @@
           "kind": "suffix",
           "value": "databank.ru",
           "evidence": [
-            "category-bank-ru:215"
+            "category-bank-ru:216"
           ]
         },
         {
@@ -1076,56 +1083,56 @@
           "kind": "suffix",
           "value": "dbmoscow.ru",
           "evidence": [
-            "category-bank-ru:28"
+            "category-bank-ru:29"
           ]
         },
         {
           "kind": "suffix",
           "value": "dbo-dengi.online",
           "evidence": [
-            "category-bank-ru:70"
+            "category-bank-ru:71"
           ]
         },
         {
           "kind": "suffix",
           "value": "dcapital.ru",
           "evidence": [
-            "category-bank-ru:216"
+            "category-bank-ru:217"
           ]
         },
         {
           "kind": "suffix",
           "value": "derzhava.ru",
           "evidence": [
-            "category-bank-ru:217"
+            "category-bank-ru:218"
           ]
         },
         {
           "kind": "suffix",
           "value": "deutsche-bank.ru",
           "evidence": [
-            "category-bank-ru:29"
+            "category-bank-ru:30"
           ]
         },
         {
           "kind": "suffix",
           "value": "deutschebank.ru",
           "evidence": [
-            "category-bank-ru:30"
+            "category-bank-ru:31"
           ]
         },
         {
           "kind": "suffix",
           "value": "domrfbank.ru",
           "evidence": [
-            "category-bank-ru:218"
+            "category-bank-ru:219"
           ]
         },
         {
           "kind": "suffix",
           "value": "dvbank.ru",
           "evidence": [
-            "category-bank-ru:56"
+            "category-bank-ru:57"
           ]
         },
         {
@@ -1139,14 +1146,14 @@
           "kind": "suffix",
           "value": "efbank.ru",
           "evidence": [
-            "category-bank-ru:33"
+            "category-bank-ru:34"
           ]
         },
         {
           "kind": "suffix",
           "value": "emb.ru",
           "evidence": [
-            "category-bank-ru:219"
+            "category-bank-ru:220"
           ]
         },
         {
@@ -1160,56 +1167,56 @@
           "kind": "suffix",
           "value": "energobank.ru",
           "evidence": [
-            "category-bank-ru:220"
+            "category-bank-ru:221"
           ]
         },
         {
           "kind": "suffix",
           "value": "energotransbank.com",
           "evidence": [
-            "category-bank-ru:221"
+            "category-bank-ru:222"
           ]
         },
         {
           "kind": "suffix",
           "value": "evrofinance.ru",
           "evidence": [
-            "category-bank-ru:34"
+            "category-bank-ru:35"
           ]
         },
         {
           "kind": "suffix",
           "value": "eximbank.ru",
           "evidence": [
-            "category-bank-ru:222"
+            "category-bank-ru:223"
           ]
         },
         {
           "kind": "suffix",
           "value": "expobank.ru",
           "evidence": [
-            "category-bank-ru:223"
+            "category-bank-ru:224"
           ]
         },
         {
           "kind": "suffix",
           "value": "finambank.ru",
           "evidence": [
-            "category-bank-ru:224"
+            "category-bank-ru:225"
           ]
         },
         {
           "kind": "suffix",
           "value": "finance.ozon.ru",
           "evidence": [
-            "category-bank-ru:225"
+            "category-bank-ru:226"
           ]
         },
         {
           "kind": "suffix",
           "value": "finstarbank.ru",
           "evidence": [
-            "category-bank-ru:226"
+            "category-bank-ru:227"
           ]
         },
         {
@@ -1223,14 +1230,14 @@
           "kind": "suffix",
           "value": "forabank.ru",
           "evidence": [
-            "category-bank-ru:227"
+            "category-bank-ru:228"
           ]
         },
         {
           "kind": "suffix",
           "value": "forshtadt.ru",
           "evidence": [
-            "category-bank-ru:228"
+            "category-bank-ru:229"
           ]
         },
         {
@@ -1251,28 +1258,28 @@
           "kind": "suffix",
           "value": "gazprombank.com",
           "evidence": [
-            "category-bank-ru:38"
+            "category-bank-ru:39"
           ]
         },
         {
           "kind": "suffix",
           "value": "gazprombank.investments",
           "evidence": [
-            "category-bank-ru:39"
+            "category-bank-ru:40"
           ]
         },
         {
           "kind": "suffix",
           "value": "gazprombank.ru",
           "evidence": [
-            "category-bank-ru:40"
+            "category-bank-ru:41"
           ]
         },
         {
           "kind": "suffix",
           "value": "gaztransbank.ru",
           "evidence": [
-            "category-bank-ru:229"
+            "category-bank-ru:230"
           ]
         },
         {
@@ -1286,14 +1293,14 @@
           "kind": "suffix",
           "value": "gebank.ru",
           "evidence": [
-            "category-bank-ru:230"
+            "category-bank-ru:231"
           ]
         },
         {
           "kind": "suffix",
           "value": "genbank.ru",
           "evidence": [
-            "category-bank-ru:231"
+            "category-bank-ru:232"
           ]
         },
         {
@@ -1307,7 +1314,7 @@
           "kind": "suffix",
           "value": "gpb.ru",
           "evidence": [
-            "category-bank-ru:41"
+            "category-bank-ru:42"
           ]
         },
         {
@@ -1321,7 +1328,7 @@
           "kind": "suffix",
           "value": "halvacard.ru",
           "evidence": [
-            "category-bank-ru:105"
+            "category-bank-ru:106"
           ]
         },
         {
@@ -1377,21 +1384,21 @@
           "kind": "suffix",
           "value": "home.bank",
           "evidence": [
-            "category-bank-ru:106"
+            "category-bank-ru:107"
           ]
         },
         {
           "kind": "suffix",
           "value": "homecredit.ru",
           "evidence": [
-            "category-bank-ru:107"
+            "category-bank-ru:108"
           ]
         },
         {
           "kind": "suffix",
           "value": "hva.im",
           "evidence": [
-            "category-bank-ru:108"
+            "category-bank-ru:109"
           ]
         },
         {
@@ -1405,7 +1412,7 @@
           "kind": "suffix",
           "value": "ibamoscow.ru",
           "evidence": [
-            "category-bank-ru:232"
+            "category-bank-ru:233"
           ]
         },
         {
@@ -1419,35 +1426,35 @@
           "kind": "suffix",
           "value": "in-bank.ru",
           "evidence": [
-            "category-bank-ru:234"
+            "category-bank-ru:235"
           ]
         },
         {
           "kind": "suffix",
           "value": "ingobank.ru",
           "evidence": [
-            "category-bank-ru:235"
+            "category-bank-ru:236"
           ]
         },
         {
           "kind": "suffix",
           "value": "investpay.ru",
           "evidence": [
-            "category-bank-ru:25"
+            "category-bank-ru:26"
           ]
         },
         {
           "kind": "suffix",
           "value": "isnbank.ru",
           "evidence": [
-            "category-bank-ru:15"
+            "category-bank-ru:16"
           ]
         },
         {
           "kind": "suffix",
           "value": "itb.ru",
           "evidence": [
-            "category-bank-ru:116"
+            "category-bank-ru:117"
           ]
         },
         {
@@ -1503,7 +1510,7 @@
           "kind": "suffix",
           "value": "jpmorgan.ru",
           "evidence": [
-            "category-bank-ru:236"
+            "category-bank-ru:237"
           ]
         },
         {
@@ -1524,7 +1531,7 @@
           "kind": "suffix",
           "value": "k-bnk.ru",
           "evidence": [
-            "category-bank-ru:44"
+            "category-bank-ru:45"
           ]
         },
         {
@@ -1538,7 +1545,7 @@
           "kind": "suffix",
           "value": "kamkombank.ru",
           "evidence": [
-            "category-bank-ru:237"
+            "category-bank-ru:238"
           ]
         },
         {
@@ -1552,7 +1559,7 @@
           "kind": "suffix",
           "value": "kbb.ru",
           "evidence": [
-            "category-bank-ru:238"
+            "category-bank-ru:239"
           ]
         },
         {
@@ -1594,35 +1601,35 @@
           "kind": "suffix",
           "value": "koronapay.com",
           "evidence": [
-            "category-bank-ru:164"
+            "category-bank-ru:165"
           ]
         },
         {
           "kind": "suffix",
           "value": "koshelev-bank.ru",
           "evidence": [
-            "category-bank-ru:45"
+            "category-bank-ru:46"
           ]
         },
         {
           "kind": "suffix",
           "value": "kremlinbank.ru",
           "evidence": [
-            "category-bank-ru:239"
+            "category-bank-ru:240"
           ]
         },
         {
           "kind": "suffix",
           "value": "kubankredit.ru",
           "evidence": [
-            "category-bank-ru:240"
+            "category-bank-ru:241"
           ]
         },
         {
           "kind": "suffix",
           "value": "kuzbank.ru",
           "evidence": [
-            "category-bank-ru:241"
+            "category-bank-ru:242"
           ]
         },
         {
@@ -1636,14 +1643,14 @@
           "kind": "suffix",
           "value": "lanta.ru",
           "evidence": [
-            "category-bank-ru:242"
+            "category-bank-ru:243"
           ]
         },
         {
           "kind": "suffix",
           "value": "lockobank.ru",
           "evidence": [
-            "category-bank-ru:243"
+            "category-bank-ru:244"
           ]
         },
         {
@@ -1657,7 +1664,7 @@
           "kind": "suffix",
           "value": "maritimebank.com",
           "evidence": [
-            "category-bank-ru:244"
+            "category-bank-ru:245"
           ]
         },
         {
@@ -1671,7 +1678,7 @@
           "kind": "suffix",
           "value": "mcbank.ru",
           "evidence": [
-            "category-bank-ru:245"
+            "category-bank-ru:246"
           ]
         },
         {
@@ -1699,35 +1706,35 @@
           "kind": "suffix",
           "value": "metallinvestbank.ru",
           "evidence": [
-            "category-bank-ru:48"
+            "category-bank-ru:49"
           ]
         },
         {
           "kind": "suffix",
           "value": "metib.ru",
           "evidence": [
-            "category-bank-ru:49"
+            "category-bank-ru:50"
           ]
         },
         {
           "kind": "suffix",
           "value": "mfk-bank.ru",
           "evidence": [
-            "category-bank-ru:246"
+            "category-bank-ru:247"
           ]
         },
         {
           "kind": "suffix",
           "value": "mhcb.ru",
           "evidence": [
-            "category-bank-ru:52"
+            "category-bank-ru:53"
           ]
         },
         {
           "kind": "suffix",
           "value": "mhcbr.ru",
           "evidence": [
-            "category-bank-ru:53"
+            "category-bank-ru:54"
           ]
         },
         {
@@ -1762,7 +1769,7 @@
           "kind": "suffix",
           "value": "mkb.ru",
           "evidence": [
-            "category-bank-ru:57"
+            "category-bank-ru:58"
           ]
         },
         {
@@ -1804,21 +1811,21 @@
           "kind": "suffix",
           "value": "modulbank.ru",
           "evidence": [
-            "category-bank-ru:247"
+            "category-bank-ru:248"
           ]
         },
         {
           "kind": "suffix",
           "value": "moex.com",
           "evidence": [
-            "category-bank-ru:60"
+            "category-bank-ru:61"
           ]
         },
         {
           "kind": "suffix",
           "value": "moneta.ru",
           "evidence": [
-            "category-bank-ru:165"
+            "category-bank-ru:166"
           ]
         },
         {
@@ -1832,21 +1839,21 @@
           "kind": "suffix",
           "value": "mspbank.ru",
           "evidence": [
-            "category-bank-ru:66"
+            "category-bank-ru:67"
           ]
         },
         {
           "kind": "suffix",
           "value": "mtsbank.ru",
           "evidence": [
-            "category-bank-ru:71"
+            "category-bank-ru:72"
           ]
         },
         {
           "kind": "suffix",
           "value": "mtsdengi.ru",
           "evidence": [
-            "category-bank-ru:72"
+            "category-bank-ru:73"
           ]
         },
         {
@@ -1860,7 +1867,7 @@
           "kind": "suffix",
           "value": "mvs-bank.ru",
           "evidence": [
-            "category-bank-ru:248"
+            "category-bank-ru:249"
           ]
         },
         {
@@ -1874,7 +1881,7 @@
           "kind": "suffix",
           "value": "myapelsin.ru",
           "evidence": [
-            "category-bank-ru:7"
+            "category-bank-ru:8"
           ]
         },
         {
@@ -1888,21 +1895,21 @@
           "kind": "suffix",
           "value": "nationalclearingcentre.ru",
           "evidence": [
-            "category-bank-ru:61"
+            "category-bank-ru:62"
           ]
         },
         {
           "kind": "suffix",
           "value": "nico-bank.ru",
           "evidence": [
-            "category-bank-ru:249"
+            "category-bank-ru:250"
           ]
         },
         {
           "kind": "suffix",
           "value": "nipbank.ru",
           "evidence": [
-            "category-bank-ru:250"
+            "category-bank-ru:251"
           ]
         },
         {
@@ -1916,7 +1923,7 @@
           "kind": "suffix",
           "value": "nkcbank.ru",
           "evidence": [
-            "category-bank-ru:62"
+            "category-bank-ru:63"
           ]
         },
         {
@@ -1930,28 +1937,28 @@
           "kind": "suffix",
           "value": "noosferabank.ru",
           "evidence": [
-            "category-bank-ru:251"
+            "category-bank-ru:252"
           ]
         },
         {
           "kind": "suffix",
           "value": "norvikbank.ru",
           "evidence": [
-            "category-bank-ru:252"
+            "category-bank-ru:253"
           ]
         },
         {
           "kind": "suffix",
           "value": "novikom.ru",
           "evidence": [
-            "category-bank-ru:253"
+            "category-bank-ru:254"
           ]
         },
         {
           "kind": "suffix",
           "value": "novobank.ru",
           "evidence": [
-            "category-bank-ru:254"
+            "category-bank-ru:255"
           ]
         },
         {
@@ -1965,28 +1972,28 @@
           "kind": "suffix",
           "value": "ns-bank.ru",
           "evidence": [
-            "category-bank-ru:255"
+            "category-bank-ru:256"
           ]
         },
         {
           "kind": "suffix",
           "value": "nsd.ru",
           "evidence": [
-            "category-bank-ru:63"
+            "category-bank-ru:64"
           ]
         },
         {
           "kind": "suffix",
           "value": "nskbl.ru",
           "evidence": [
-            "category-bank-ru:256"
+            "category-bank-ru:257"
           ]
         },
         {
           "kind": "suffix",
           "value": "nspk.ru",
           "evidence": [
-            "category-bank-ru:166"
+            "category-bank-ru:167"
           ]
         },
         {
@@ -2007,7 +2014,7 @@
           "kind": "suffix",
           "value": "okbank.ru",
           "evidence": [
-            "category-bank-ru:257"
+            "category-bank-ru:258"
           ]
         },
         {
@@ -2021,14 +2028,14 @@
           "kind": "suffix",
           "value": "orbank.ru",
           "evidence": [
-            "category-bank-ru:258"
+            "category-bank-ru:259"
           ]
         },
         {
           "kind": "suffix",
           "value": "otpbank.ru",
           "evidence": [
-            "category-bank-ru:76"
+            "category-bank-ru:77"
           ]
         },
         {
@@ -2042,7 +2049,7 @@
           "kind": "suffix",
           "value": "payment.ru",
           "evidence": [
-            "category-bank-ru:84"
+            "category-bank-ru:85"
           ]
         },
         {
@@ -2056,35 +2063,35 @@
           "kind": "suffix",
           "value": "payzonaecom.com",
           "evidence": [
-            "category-bank-ru:8"
+            "category-bank-ru:9"
           ]
         },
         {
           "kind": "suffix",
           "value": "pervbank.ru",
           "evidence": [
-            "category-bank-ru:79"
+            "category-bank-ru:80"
           ]
         },
         {
           "kind": "suffix",
           "value": "pikhtabank.ru",
           "evidence": [
-            "category-bank-ru:259"
+            "category-bank-ru:260"
           ]
         },
         {
           "kind": "suffix",
           "value": "pochtabank.ru",
           "evidence": [
-            "category-bank-ru:140"
+            "category-bank-ru:141"
           ]
         },
         {
           "kind": "suffix",
           "value": "poidem.ru",
           "evidence": [
-            "category-bank-ru:260"
+            "category-bank-ru:261"
           ]
         },
         {
@@ -2098,63 +2105,63 @@
           "kind": "suffix",
           "value": "primbank.ru",
           "evidence": [
-            "category-bank-ru:261"
+            "category-bank-ru:262"
           ]
         },
         {
           "kind": "suffix",
           "value": "priobye.ru",
           "evidence": [
-            "category-bank-ru:262"
+            "category-bank-ru:263"
           ]
         },
         {
           "kind": "suffix",
           "value": "priovtb.com",
           "evidence": [
-            "category-bank-ru:263"
+            "category-bank-ru:264"
           ]
         },
         {
           "kind": "suffix",
           "value": "prvbank.ru",
           "evidence": [
-            "category-bank-ru:80"
+            "category-bank-ru:81"
           ]
         },
         {
           "kind": "suffix",
           "value": "psb-ocenka.ru",
           "evidence": [
-            "category-bank-ru:85"
+            "category-bank-ru:86"
           ]
         },
         {
           "kind": "suffix",
           "value": "psb.ru",
           "evidence": [
-            "category-bank-ru:86"
+            "category-bank-ru:87"
           ]
         },
         {
           "kind": "suffix",
           "value": "psbank.ru",
           "evidence": [
-            "category-bank-ru:87"
+            "category-bank-ru:88"
           ]
         },
         {
           "kind": "suffix",
           "value": "pskb.com",
           "evidence": [
-            "category-bank-ru:264"
+            "category-bank-ru:265"
           ]
         },
         {
           "kind": "suffix",
           "value": "pvubank.com",
           "evidence": [
-            "category-bank-ru:81"
+            "category-bank-ru:82"
           ]
         },
         {
@@ -2168,7 +2175,7 @@
           "kind": "suffix",
           "value": "raiffeisen.ru",
           "evidence": [
-            "category-bank-ru:265"
+            "category-bank-ru:266"
           ]
         },
         {
@@ -2182,21 +2189,21 @@
           "kind": "suffix",
           "value": "rbsgate.com",
           "evidence": [
-            "category-bank-ru:167"
+            "category-bank-ru:168"
           ]
         },
         {
           "kind": "suffix",
           "value": "rbsuat.com",
           "evidence": [
-            "category-bank-ru:168"
+            "category-bank-ru:169"
           ]
         },
         {
           "kind": "suffix",
           "value": "rdb.ru",
           "evidence": [
-            "category-bank-ru:90"
+            "category-bank-ru:91"
           ]
         },
         {
@@ -2210,21 +2217,21 @@
           "kind": "suffix",
           "value": "rencapbank.ru",
           "evidence": [
-            "category-bank-ru:266"
+            "category-bank-ru:267"
           ]
         },
         {
           "kind": "suffix",
           "value": "rencredit.ru",
           "evidence": [
-            "category-bank-ru:267"
+            "category-bank-ru:268"
           ]
         },
         {
           "kind": "suffix",
           "value": "resocreditbank.ru",
           "evidence": [
-            "category-bank-ru:268"
+            "category-bank-ru:269"
           ]
         },
         {
@@ -2238,21 +2245,21 @@
           "kind": "suffix",
           "value": "rncb.ru",
           "evidence": [
-            "category-bank-ru:141"
+            "category-bank-ru:142"
           ]
         },
         {
           "kind": "suffix",
           "value": "rncoluminis.ru",
           "evidence": [
-            "category-bank-ru:169"
+            "category-bank-ru:170"
           ]
         },
         {
           "kind": "suffix",
           "value": "rosdorbank.ru",
           "evidence": [
-            "category-bank-ru:91"
+            "category-bank-ru:92"
           ]
         },
         {
@@ -2266,21 +2273,21 @@
           "kind": "suffix",
           "value": "rsb.ru",
           "evidence": [
-            "category-bank-ru:269"
+            "category-bank-ru:270"
           ]
         },
         {
           "kind": "suffix",
           "value": "rshb.ru",
           "evidence": [
-            "category-bank-ru:270"
+            "category-bank-ru:271"
           ]
         },
         {
           "kind": "suffix",
           "value": "ru.ccb.com",
           "evidence": [
-            "category-bank-ru:271"
+            "category-bank-ru:272"
           ]
         },
         {
@@ -2329,7 +2336,7 @@
           "kind": "suffix",
           "value": "sbibankllc.ru",
           "evidence": [
-            "category-bank-ru:272"
+            "category-bank-ru:273"
           ]
         },
         {
@@ -2343,35 +2350,35 @@
           "kind": "suffix",
           "value": "sbpvtb.ru",
           "evidence": [
-            "category-bank-ru:142"
+            "category-bank-ru:143"
           ]
         },
         {
           "kind": "suffix",
           "value": "scb.ru",
           "evidence": [
-            "category-bank-ru:109"
+            "category-bank-ru:110"
           ]
         },
         {
           "kind": "suffix",
           "value": "sdm.ru",
           "evidence": [
-            "category-bank-ru:273"
+            "category-bank-ru:274"
           ]
         },
         {
           "kind": "suffix",
           "value": "seb.ru",
           "evidence": [
-            "category-bank-ru:274"
+            "category-bank-ru:275"
           ]
         },
         {
           "kind": "suffix",
           "value": "selkombank.ru",
           "evidence": [
-            "category-bank-ru:275"
+            "category-bank-ru:276"
           ]
         },
         {
@@ -2385,7 +2392,7 @@
           "kind": "suffix",
           "value": "sevnb.ru",
           "evidence": [
-            "category-bank-ru:276"
+            "category-bank-ru:277"
           ]
         },
         {
@@ -2462,7 +2469,7 @@
           "kind": "suffix",
           "value": "sibsoc.ru",
           "evidence": [
-            "category-bank-ru:277"
+            "category-bank-ru:278"
           ]
         },
         {
@@ -2476,28 +2483,28 @@
           "kind": "suffix",
           "value": "sinara.ru",
           "evidence": [
-            "category-bank-ru:278"
+            "category-bank-ru:279"
           ]
         },
         {
           "kind": "suffix",
           "value": "slavbank.ru",
           "evidence": [
-            "category-bank-ru:279"
+            "category-bank-ru:280"
           ]
         },
         {
           "kind": "suffix",
           "value": "slbank.ru",
           "evidence": [
-            "category-bank-ru:280"
+            "category-bank-ru:281"
           ]
         },
         {
           "kind": "suffix",
           "value": "smbcr-bank.ru",
           "evidence": [
-            "category-bank-ru:281"
+            "category-bank-ru:282"
           ]
         },
         {
@@ -2511,7 +2518,7 @@
           "kind": "suffix",
           "value": "smbfin.ru",
           "evidence": [
-            "category-bank-ru:67"
+            "category-bank-ru:68"
           ]
         },
         {
@@ -2532,63 +2539,63 @@
           "kind": "suffix",
           "value": "snbank.ru",
           "evidence": [
-            "category-bank-ru:16"
+            "category-bank-ru:17"
           ]
         },
         {
           "kind": "suffix",
           "value": "sngb.ru",
           "evidence": [
-            "category-bank-ru:282"
+            "category-bank-ru:283"
           ]
         },
         {
           "kind": "suffix",
           "value": "socium-bank.ru",
           "evidence": [
-            "category-bank-ru:283"
+            "category-bank-ru:284"
           ]
         },
         {
           "kind": "suffix",
           "value": "solid.ru",
           "evidence": [
-            "category-bank-ru:101"
+            "category-bank-ru:102"
           ]
         },
         {
           "kind": "suffix",
           "value": "solidbank.ru",
           "evidence": [
-            "category-bank-ru:102"
+            "category-bank-ru:103"
           ]
         },
         {
           "kind": "suffix",
           "value": "sovcombank.ru",
           "evidence": [
-            "category-bank-ru:110"
+            "category-bank-ru:111"
           ]
         },
         {
           "kind": "suffix",
           "value": "spbexchange.ru",
           "evidence": [
-            "category-bank-ru:94"
+            "category-bank-ru:95"
           ]
         },
         {
           "kind": "suffix",
           "value": "spvb.ru",
           "evidence": [
-            "category-bank-ru:95"
+            "category-bank-ru:96"
           ]
         },
         {
           "kind": "suffix",
           "value": "ssb.msk.ru",
           "evidence": [
-            "category-bank-ru:284"
+            "category-bank-ru:285"
           ]
         },
         {
@@ -2602,14 +2609,14 @@
           "kind": "suffix",
           "value": "svoi.ru",
           "evidence": [
-            "category-bank-ru:285"
+            "category-bank-ru:286"
           ]
         },
         {
           "kind": "suffix",
           "value": "tagbank.ru",
           "evidence": [
-            "category-bank-ru:286"
+            "category-bank-ru:287"
           ]
         },
         {
@@ -2623,7 +2630,7 @@
           "kind": "suffix",
           "value": "tatsotsbank.ru",
           "evidence": [
-            "category-bank-ru:287"
+            "category-bank-ru:288"
           ]
         },
         {
@@ -2637,21 +2644,21 @@
           "kind": "suffix",
           "value": "thbank.ru",
           "evidence": [
-            "category-bank-ru:288"
+            "category-bank-ru:289"
           ]
         },
         {
           "kind": "suffix",
           "value": "timerbank.ru",
           "evidence": [
-            "category-bank-ru:289"
+            "category-bank-ru:290"
           ]
         },
         {
           "kind": "suffix",
           "value": "tkbbank.ru",
           "evidence": [
-            "category-bank-ru:117"
+            "category-bank-ru:118"
           ]
         },
         {
@@ -2665,14 +2672,14 @@
           "kind": "suffix",
           "value": "tochka-tech.com",
           "evidence": [
-            "category-bank-ru:120"
+            "category-bank-ru:121"
           ]
         },
         {
           "kind": "suffix",
           "value": "tochka.com",
           "evidence": [
-            "category-bank-ru:121"
+            "category-bank-ru:122"
           ]
         },
         {
@@ -2714,21 +2721,21 @@
           "kind": "suffix",
           "value": "toyota-bank.ru",
           "evidence": [
-            "category-bank-ru:290"
+            "category-bank-ru:291"
           ]
         },
         {
           "kind": "suffix",
           "value": "transstroybank.ru",
           "evidence": [
-            "category-bank-ru:124"
+            "category-bank-ru:125"
           ]
         },
         {
           "kind": "suffix",
           "value": "tsbnk.ru",
           "evidence": [
-            "category-bank-ru:125"
+            "category-bank-ru:126"
           ]
         },
         {
@@ -2756,140 +2763,140 @@
           "kind": "suffix",
           "value": "ubrr.ru",
           "evidence": [
-            "category-bank-ru:291"
+            "category-bank-ru:292"
           ]
         },
         {
           "kind": "suffix",
           "value": "umbank.ru",
           "evidence": [
-            "category-bank-ru:133"
+            "category-bank-ru:134"
           ]
         },
         {
           "kind": "suffix",
           "value": "unicredit.ru",
           "evidence": [
-            "category-bank-ru:136"
+            "category-bank-ru:137"
           ]
         },
         {
           "kind": "suffix",
           "value": "unicreditbank.ru",
           "evidence": [
-            "category-bank-ru:137"
+            "category-bank-ru:138"
           ]
         },
         {
           "kind": "suffix",
           "value": "united.ru",
           "evidence": [
-            "category-bank-ru:292"
+            "category-bank-ru:293"
           ]
         },
         {
           "kind": "suffix",
           "value": "uralfd.ru",
           "evidence": [
-            "category-bank-ru:293"
+            "category-bank-ru:294"
           ]
         },
         {
           "kind": "suffix",
           "value": "uralprombank.ru",
           "evidence": [
-            "category-bank-ru:294"
+            "category-bank-ru:295"
           ]
         },
         {
           "kind": "suffix",
           "value": "uralsib.ru",
           "evidence": [
-            "category-bank-ru:295"
+            "category-bank-ru:296"
           ]
         },
         {
           "kind": "suffix",
           "value": "vbrr.ru",
           "evidence": [
-            "category-bank-ru:296"
+            "category-bank-ru:297"
           ]
         },
         {
           "kind": "suffix",
           "value": "veb.ru",
           "evidence": [
-            "category-bank-ru:170"
+            "category-bank-ru:171"
           ]
         },
         {
           "kind": "suffix",
           "value": "venets-bank.ru",
           "evidence": [
-            "category-bank-ru:297"
+            "category-bank-ru:298"
           ]
         },
         {
           "kind": "suffix",
           "value": "vfbank.ru",
           "evidence": [
-            "category-bank-ru:298"
+            "category-bank-ru:299"
           ]
         },
         {
           "kind": "suffix",
           "value": "vlb100.ru",
           "evidence": [
-            "category-bank-ru:299"
+            "category-bank-ru:300"
           ]
         },
         {
           "kind": "suffix",
           "value": "vlbb.ru",
           "evidence": [
-            "category-bank-ru:300"
+            "category-bank-ru:301"
           ]
         },
         {
           "kind": "suffix",
           "value": "vtb-direct.com",
           "evidence": [
-            "category-bank-ru:143"
+            "category-bank-ru:144"
           ]
         },
         {
           "kind": "suffix",
           "value": "vtb-grants.fut.ru",
           "evidence": [
-            "category-bank-ru:144"
+            "category-bank-ru:145"
           ]
         },
         {
           "kind": "suffix",
           "value": "vtb.com",
           "evidence": [
-            "category-bank-ru:145"
+            "category-bank-ru:146"
           ]
         },
         {
           "kind": "suffix",
           "value": "vtb.ru",
           "evidence": [
-            "category-bank-ru:146"
+            "category-bank-ru:147"
           ]
         },
         {
           "kind": "suffix",
           "value": "vtbbo.ru",
           "evidence": [
-            "category-bank-ru:147"
+            "category-bank-ru:148"
           ]
         },
         {
           "kind": "suffix",
           "value": "vtbglobalperspectives.com",
           "evidence": [
-            "category-bank-ru:148"
+            "category-bank-ru:149"
           ]
         },
         {
@@ -2903,21 +2910,21 @@
           "kind": "suffix",
           "value": "wb-bank.ru",
           "evidence": [
-            "category-bank-ru:301"
+            "category-bank-ru:302"
           ]
         },
         {
           "kind": "suffix",
           "value": "westernunion.ru",
           "evidence": [
-            "category-bank-ru:171"
+            "category-bank-ru:172"
           ]
         },
         {
           "kind": "suffix",
           "value": "xn--90ab2c.xn--p1ai",
           "evidence": [
-            "category-bank-ru:149"
+            "category-bank-ru:150"
           ]
         },
         {
@@ -2945,14 +2952,14 @@
           "kind": "suffix",
           "value": "yandex-bank.net",
           "evidence": [
-            "category-bank-ru:153"
+            "category-bank-ru:154"
           ]
         },
         {
           "kind": "suffix",
           "value": "yb-payment.ru",
           "evidence": [
-            "category-bank-ru:154"
+            "category-bank-ru:155"
           ]
         },
         {
@@ -2973,7 +2980,7 @@
           "kind": "suffix",
           "value": "yoobusiness.ru",
           "evidence": [
-            "category-bank-ru:172"
+            "category-bank-ru:173"
           ]
         },
         {
@@ -2987,21 +2994,21 @@
           "kind": "suffix",
           "value": "zenit-card.ru",
           "evidence": [
-            "category-bank-ru:158"
+            "category-bank-ru:159"
           ]
         },
         {
           "kind": "suffix",
           "value": "zenit.ru",
           "evidence": [
-            "category-bank-ru:159"
+            "category-bank-ru:160"
           ]
         },
         {
           "kind": "suffix",
           "value": "ziraatbank.ru",
           "evidence": [
-            "category-bank-ru:302"
+            "category-bank-ru:303"
           ]
         }
       ]
@@ -3717,14 +3724,14 @@
           "kind": "suffix",
           "value": "abr.ru",
           "evidence": [
-            "category-bank-ru:175"
+            "category-bank-ru:176"
           ]
         },
         {
           "kind": "suffix",
           "value": "absolutbank.ru",
           "evidence": [
-            "category-bank-ru:176"
+            "category-bank-ru:177"
           ]
         },
         {
@@ -3745,35 +3752,35 @@
           "kind": "suffix",
           "value": "agroros.ru",
           "evidence": [
-            "category-bank-ru:177"
+            "category-bank-ru:178"
           ]
         },
         {
           "kind": "suffix",
           "value": "ai-bank.ru",
           "evidence": [
-            "category-bank-ru:178"
+            "category-bank-ru:179"
           ]
         },
         {
           "kind": "suffix",
           "value": "akbars.ru",
           "evidence": [
-            "category-bank-ru:179"
+            "category-bank-ru:180"
           ]
         },
         {
           "kind": "suffix",
           "value": "akcept.ru",
           "evidence": [
-            "category-bank-ru:180"
+            "category-bank-ru:181"
           ]
         },
         {
           "kind": "suffix",
           "value": "akibank.ru",
           "evidence": [
-            "category-bank-ru:181"
+            "category-bank-ru:182"
           ]
         },
         {
@@ -3787,14 +3794,14 @@
           "kind": "suffix",
           "value": "albank.ru",
           "evidence": [
-            "category-bank-ru:182"
+            "category-bank-ru:183"
           ]
         },
         {
           "kind": "suffix",
           "value": "alefbank.com",
           "evidence": [
-            "category-bank-ru:183"
+            "category-bank-ru:184"
           ]
         },
         {
@@ -3813,23 +3820,30 @@
         },
         {
           "kind": "suffix",
-          "value": "alfabank.st",
+          "value": "alfabank.sale",
           "evidence": [
             "category-bank-ru:5"
           ]
         },
         {
           "kind": "suffix",
-          "value": "alfadirect.ru",
+          "value": "alfabank.st",
           "evidence": [
             "category-bank-ru:6"
           ]
         },
         {
           "kind": "suffix",
+          "value": "alfadirect.ru",
+          "evidence": [
+            "category-bank-ru:7"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "ankb.ru",
           "evidence": [
-            "category-bank-ru:184"
+            "category-bank-ru:185"
           ]
         },
         {
@@ -3850,14 +3864,14 @@
           "kind": "suffix",
           "value": "apkbank.ru",
           "evidence": [
-            "category-bank-ru:185"
+            "category-bank-ru:186"
           ]
         },
         {
           "kind": "suffix",
           "value": "aresbank.ru",
           "evidence": [
-            "category-bank-ru:186"
+            "category-bank-ru:187"
           ]
         },
         {
@@ -3871,42 +3885,42 @@
           "kind": "suffix",
           "value": "asia-pay.ru",
           "evidence": [
-            "category-bank-ru:162"
+            "category-bank-ru:163"
           ]
         },
         {
           "kind": "suffix",
           "value": "atb.su",
           "evidence": [
-            "category-bank-ru:187"
+            "category-bank-ru:188"
           ]
         },
         {
           "kind": "suffix",
           "value": "autofinancebank.ru",
           "evidence": [
-            "category-bank-ru:188"
+            "category-bank-ru:189"
           ]
         },
         {
           "kind": "suffix",
           "value": "autokreditbank.ru",
           "evidence": [
-            "category-bank-ru:189"
+            "category-bank-ru:190"
           ]
         },
         {
           "kind": "suffix",
           "value": "avangard.ru",
           "evidence": [
-            "category-bank-ru:190"
+            "category-bank-ru:191"
           ]
         },
         {
           "kind": "suffix",
           "value": "aversbank.ru",
           "evidence": [
-            "category-bank-ru:191"
+            "category-bank-ru:192"
           ]
         },
         {
@@ -3927,28 +3941,28 @@
           "kind": "suffix",
           "value": "bancaintesa.ru",
           "evidence": [
-            "category-bank-ru:192"
+            "category-bank-ru:193"
           ]
         },
         {
           "kind": "suffix",
           "value": "bank-arzamas.ru",
           "evidence": [
-            "category-bank-ru:193"
+            "category-bank-ru:194"
           ]
         },
         {
           "kind": "suffix",
           "value": "bank-credit-suisse-moscow.ru",
           "evidence": [
-            "category-bank-ru:128"
+            "category-bank-ru:129"
           ]
         },
         {
           "kind": "suffix",
           "value": "bank-hlynov.ru",
           "evidence": [
-            "category-bank-ru:194"
+            "category-bank-ru:195"
           ]
         },
         {
@@ -3962,28 +3976,28 @@
           "kind": "suffix",
           "value": "bank.yandex.ru",
           "evidence": [
-            "category-bank-ru:152"
+            "category-bank-ru:153"
           ]
         },
         {
           "kind": "suffix",
           "value": "bank131.com",
           "evidence": [
-            "category-bank-ru:11"
+            "category-bank-ru:12"
           ]
         },
         {
           "kind": "suffix",
           "value": "bank131.ru",
           "evidence": [
-            "category-bank-ru:12"
+            "category-bank-ru:13"
           ]
         },
         {
           "kind": "suffix",
           "value": "bankermak.ru",
           "evidence": [
-            "category-bank-ru:195"
+            "category-bank-ru:196"
           ]
         },
         {
@@ -3997,14 +4011,14 @@
           "kind": "suffix",
           "value": "bankofkazan.ru",
           "evidence": [
-            "category-bank-ru:196"
+            "category-bank-ru:197"
           ]
         },
         {
           "kind": "suffix",
           "value": "bankperm.ru",
           "evidence": [
-            "category-bank-ru:197"
+            "category-bank-ru:198"
           ]
         },
         {
@@ -4018,49 +4032,49 @@
           "kind": "suffix",
           "value": "bankstavr.ru",
           "evidence": [
-            "category-bank-ru:198"
+            "category-bank-ru:199"
           ]
         },
         {
           "kind": "suffix",
           "value": "bankvl.ru",
           "evidence": [
-            "category-bank-ru:199"
+            "category-bank-ru:200"
           ]
         },
         {
           "kind": "suffix",
           "value": "bbr.ru",
           "evidence": [
-            "category-bank-ru:200"
+            "category-bank-ru:201"
           ]
         },
         {
           "kind": "suffix",
           "value": "bcs-bank.ru",
           "evidence": [
-            "category-bank-ru:19"
+            "category-bank-ru:20"
           ]
         },
         {
           "kind": "suffix",
           "value": "bcs.ru",
           "evidence": [
-            "category-bank-ru:20"
+            "category-bank-ru:21"
           ]
         },
         {
           "kind": "suffix",
           "value": "best2pay.net",
           "evidence": [
-            "category-bank-ru:163"
+            "category-bank-ru:164"
           ]
         },
         {
           "kind": "suffix",
           "value": "bfa.ru",
           "evidence": [
-            "category-bank-ru:201"
+            "category-bank-ru:202"
           ]
         },
         {
@@ -4081,7 +4095,7 @@
           "kind": "suffix",
           "value": "blanc.ru",
           "evidence": [
-            "category-bank-ru:202"
+            "category-bank-ru:203"
           ]
         },
         {
@@ -4095,7 +4109,7 @@
           "kind": "suffix",
           "value": "bm-bank.ru",
           "evidence": [
-            "category-bank-ru:203"
+            "category-bank-ru:204"
           ]
         },
         {
@@ -4109,14 +4123,14 @@
           "kind": "suffix",
           "value": "bmwbank.ru",
           "evidence": [
-            "category-bank-ru:204"
+            "category-bank-ru:205"
           ]
         },
         {
           "kind": "suffix",
           "value": "boc.ru",
           "evidence": [
-            "category-bank-ru:205"
+            "category-bank-ru:206"
           ]
         },
         {
@@ -4137,7 +4151,7 @@
           "kind": "suffix",
           "value": "broker.ru",
           "evidence": [
-            "category-bank-ru:21"
+            "category-bank-ru:22"
           ]
         },
         {
@@ -4151,14 +4165,14 @@
           "kind": "suffix",
           "value": "bspb.ru",
           "evidence": [
-            "category-bank-ru:206"
+            "category-bank-ru:207"
           ]
         },
         {
           "kind": "suffix",
           "value": "bystrobank.ru",
           "evidence": [
-            "category-bank-ru:207"
+            "category-bank-ru:208"
           ]
         },
         {
@@ -4186,21 +4200,21 @@
           "kind": "suffix",
           "value": "centrinvest.ru",
           "evidence": [
-            "category-bank-ru:208"
+            "category-bank-ru:209"
           ]
         },
         {
           "kind": "suffix",
           "value": "chelindbank.ru",
           "evidence": [
-            "category-bank-ru:209"
+            "category-bank-ru:210"
           ]
         },
         {
           "kind": "suffix",
           "value": "chelinvest.ru",
           "evidence": [
-            "category-bank-ru:24"
+            "category-bank-ru:25"
           ]
         },
         {
@@ -4242,14 +4256,14 @@
           "kind": "suffix",
           "value": "cibank.ru",
           "evidence": [
-            "category-bank-ru:210"
+            "category-bank-ru:211"
           ]
         },
         {
           "kind": "suffix",
           "value": "cifra-bank.ru",
           "evidence": [
-            "category-bank-ru:211"
+            "category-bank-ru:212"
           ]
         },
         {
@@ -4263,42 +4277,42 @@
           "kind": "suffix",
           "value": "cmrbank.ru",
           "evidence": [
-            "category-bank-ru:212"
+            "category-bank-ru:213"
           ]
         },
         {
           "kind": "suffix",
           "value": "coalmetbank.ru",
           "evidence": [
-            "category-bank-ru:132"
+            "category-bank-ru:133"
           ]
         },
         {
           "kind": "suffix",
           "value": "commerzbank.ru",
           "evidence": [
-            "category-bank-ru:213"
+            "category-bank-ru:214"
           ]
         },
         {
           "kind": "suffix",
           "value": "credit-zenit.ru",
           "evidence": [
-            "category-bank-ru:157"
+            "category-bank-ru:158"
           ]
         },
         {
           "kind": "suffix",
           "value": "crediteurope.ru",
           "evidence": [
-            "category-bank-ru:214"
+            "category-bank-ru:215"
           ]
         },
         {
           "kind": "suffix",
           "value": "creditural.ru",
           "evidence": [
-            "category-bank-ru:37"
+            "category-bank-ru:38"
           ]
         },
         {
@@ -4312,7 +4326,7 @@
           "kind": "suffix",
           "value": "databank.ru",
           "evidence": [
-            "category-bank-ru:215"
+            "category-bank-ru:216"
           ]
         },
         {
@@ -4326,56 +4340,56 @@
           "kind": "suffix",
           "value": "dbmoscow.ru",
           "evidence": [
-            "category-bank-ru:28"
+            "category-bank-ru:29"
           ]
         },
         {
           "kind": "suffix",
           "value": "dbo-dengi.online",
           "evidence": [
-            "category-bank-ru:70"
+            "category-bank-ru:71"
           ]
         },
         {
           "kind": "suffix",
           "value": "dcapital.ru",
           "evidence": [
-            "category-bank-ru:216"
+            "category-bank-ru:217"
           ]
         },
         {
           "kind": "suffix",
           "value": "derzhava.ru",
           "evidence": [
-            "category-bank-ru:217"
+            "category-bank-ru:218"
           ]
         },
         {
           "kind": "suffix",
           "value": "deutsche-bank.ru",
           "evidence": [
-            "category-bank-ru:29"
+            "category-bank-ru:30"
           ]
         },
         {
           "kind": "suffix",
           "value": "deutschebank.ru",
           "evidence": [
-            "category-bank-ru:30"
+            "category-bank-ru:31"
           ]
         },
         {
           "kind": "suffix",
           "value": "domrfbank.ru",
           "evidence": [
-            "category-bank-ru:218"
+            "category-bank-ru:219"
           ]
         },
         {
           "kind": "suffix",
           "value": "dvbank.ru",
           "evidence": [
-            "category-bank-ru:56"
+            "category-bank-ru:57"
           ]
         },
         {
@@ -4389,14 +4403,14 @@
           "kind": "suffix",
           "value": "efbank.ru",
           "evidence": [
-            "category-bank-ru:33"
+            "category-bank-ru:34"
           ]
         },
         {
           "kind": "suffix",
           "value": "emb.ru",
           "evidence": [
-            "category-bank-ru:219"
+            "category-bank-ru:220"
           ]
         },
         {
@@ -4410,56 +4424,56 @@
           "kind": "suffix",
           "value": "energobank.ru",
           "evidence": [
-            "category-bank-ru:220"
+            "category-bank-ru:221"
           ]
         },
         {
           "kind": "suffix",
           "value": "energotransbank.com",
           "evidence": [
-            "category-bank-ru:221"
+            "category-bank-ru:222"
           ]
         },
         {
           "kind": "suffix",
           "value": "evrofinance.ru",
           "evidence": [
-            "category-bank-ru:34"
+            "category-bank-ru:35"
           ]
         },
         {
           "kind": "suffix",
           "value": "eximbank.ru",
           "evidence": [
-            "category-bank-ru:222"
+            "category-bank-ru:223"
           ]
         },
         {
           "kind": "suffix",
           "value": "expobank.ru",
           "evidence": [
-            "category-bank-ru:223"
+            "category-bank-ru:224"
           ]
         },
         {
           "kind": "suffix",
           "value": "finambank.ru",
           "evidence": [
-            "category-bank-ru:224"
+            "category-bank-ru:225"
           ]
         },
         {
           "kind": "suffix",
           "value": "finance.ozon.ru",
           "evidence": [
-            "category-bank-ru:225"
+            "category-bank-ru:226"
           ]
         },
         {
           "kind": "suffix",
           "value": "finstarbank.ru",
           "evidence": [
-            "category-bank-ru:226"
+            "category-bank-ru:227"
           ]
         },
         {
@@ -4480,14 +4494,14 @@
           "kind": "suffix",
           "value": "forabank.ru",
           "evidence": [
-            "category-bank-ru:227"
+            "category-bank-ru:228"
           ]
         },
         {
           "kind": "suffix",
           "value": "forshtadt.ru",
           "evidence": [
-            "category-bank-ru:228"
+            "category-bank-ru:229"
           ]
         },
         {
@@ -4515,28 +4529,28 @@
           "kind": "suffix",
           "value": "gazprombank.com",
           "evidence": [
-            "category-bank-ru:38"
+            "category-bank-ru:39"
           ]
         },
         {
           "kind": "suffix",
           "value": "gazprombank.investments",
           "evidence": [
-            "category-bank-ru:39"
+            "category-bank-ru:40"
           ]
         },
         {
           "kind": "suffix",
           "value": "gazprombank.ru",
           "evidence": [
-            "category-bank-ru:40"
+            "category-bank-ru:41"
           ]
         },
         {
           "kind": "suffix",
           "value": "gaztransbank.ru",
           "evidence": [
-            "category-bank-ru:229"
+            "category-bank-ru:230"
           ]
         },
         {
@@ -4550,14 +4564,14 @@
           "kind": "suffix",
           "value": "gebank.ru",
           "evidence": [
-            "category-bank-ru:230"
+            "category-bank-ru:231"
           ]
         },
         {
           "kind": "suffix",
           "value": "genbank.ru",
           "evidence": [
-            "category-bank-ru:231"
+            "category-bank-ru:232"
           ]
         },
         {
@@ -4571,7 +4585,7 @@
           "kind": "suffix",
           "value": "gpb.ru",
           "evidence": [
-            "category-bank-ru:41"
+            "category-bank-ru:42"
           ]
         },
         {
@@ -4585,7 +4599,7 @@
           "kind": "suffix",
           "value": "halvacard.ru",
           "evidence": [
-            "category-bank-ru:105"
+            "category-bank-ru:106"
           ]
         },
         {
@@ -4641,21 +4655,21 @@
           "kind": "suffix",
           "value": "home.bank",
           "evidence": [
-            "category-bank-ru:106"
+            "category-bank-ru:107"
           ]
         },
         {
           "kind": "suffix",
           "value": "homecredit.ru",
           "evidence": [
-            "category-bank-ru:107"
+            "category-bank-ru:108"
           ]
         },
         {
           "kind": "suffix",
           "value": "hva.im",
           "evidence": [
-            "category-bank-ru:108"
+            "category-bank-ru:109"
           ]
         },
         {
@@ -4669,14 +4683,14 @@
           "kind": "suffix",
           "value": "ibamoscow.ru",
           "evidence": [
-            "category-bank-ru:232"
+            "category-bank-ru:233"
           ]
         },
         {
           "kind": "suffix",
           "value": "icbcmoscow.ru",
           "evidence": [
-            "category-bank-ru:233"
+            "category-bank-ru:234"
           ]
         },
         {
@@ -4690,35 +4704,35 @@
           "kind": "suffix",
           "value": "in-bank.ru",
           "evidence": [
-            "category-bank-ru:234"
+            "category-bank-ru:235"
           ]
         },
         {
           "kind": "suffix",
           "value": "ingobank.ru",
           "evidence": [
-            "category-bank-ru:235"
+            "category-bank-ru:236"
           ]
         },
         {
           "kind": "suffix",
           "value": "investpay.ru",
           "evidence": [
-            "category-bank-ru:25"
+            "category-bank-ru:26"
           ]
         },
         {
           "kind": "suffix",
           "value": "isnbank.ru",
           "evidence": [
-            "category-bank-ru:15"
+            "category-bank-ru:16"
           ]
         },
         {
           "kind": "suffix",
           "value": "itb.ru",
           "evidence": [
-            "category-bank-ru:116"
+            "category-bank-ru:117"
           ]
         },
         {
@@ -4781,7 +4795,7 @@
           "kind": "suffix",
           "value": "jpmorgan.ru",
           "evidence": [
-            "category-bank-ru:236"
+            "category-bank-ru:237"
           ]
         },
         {
@@ -4802,7 +4816,7 @@
           "kind": "suffix",
           "value": "k-bnk.ru",
           "evidence": [
-            "category-bank-ru:44"
+            "category-bank-ru:45"
           ]
         },
         {
@@ -4816,7 +4830,7 @@
           "kind": "suffix",
           "value": "kamkombank.ru",
           "evidence": [
-            "category-bank-ru:237"
+            "category-bank-ru:238"
           ]
         },
         {
@@ -4830,7 +4844,7 @@
           "kind": "suffix",
           "value": "kbb.ru",
           "evidence": [
-            "category-bank-ru:238"
+            "category-bank-ru:239"
           ]
         },
         {
@@ -4872,35 +4886,35 @@
           "kind": "suffix",
           "value": "koronapay.com",
           "evidence": [
-            "category-bank-ru:164"
+            "category-bank-ru:165"
           ]
         },
         {
           "kind": "suffix",
           "value": "koshelev-bank.ru",
           "evidence": [
-            "category-bank-ru:45"
+            "category-bank-ru:46"
           ]
         },
         {
           "kind": "suffix",
           "value": "kremlinbank.ru",
           "evidence": [
-            "category-bank-ru:239"
+            "category-bank-ru:240"
           ]
         },
         {
           "kind": "suffix",
           "value": "kubankredit.ru",
           "evidence": [
-            "category-bank-ru:240"
+            "category-bank-ru:241"
           ]
         },
         {
           "kind": "suffix",
           "value": "kuzbank.ru",
           "evidence": [
-            "category-bank-ru:241"
+            "category-bank-ru:242"
           ]
         },
         {
@@ -4914,14 +4928,14 @@
           "kind": "suffix",
           "value": "lanta.ru",
           "evidence": [
-            "category-bank-ru:242"
+            "category-bank-ru:243"
           ]
         },
         {
           "kind": "suffix",
           "value": "lockobank.ru",
           "evidence": [
-            "category-bank-ru:243"
+            "category-bank-ru:244"
           ]
         },
         {
@@ -4935,7 +4949,7 @@
           "kind": "suffix",
           "value": "maritimebank.com",
           "evidence": [
-            "category-bank-ru:244"
+            "category-bank-ru:245"
           ]
         },
         {
@@ -4949,7 +4963,7 @@
           "kind": "suffix",
           "value": "mcbank.ru",
           "evidence": [
-            "category-bank-ru:245"
+            "category-bank-ru:246"
           ]
         },
         {
@@ -4977,35 +4991,35 @@
           "kind": "suffix",
           "value": "metallinvestbank.ru",
           "evidence": [
-            "category-bank-ru:48"
+            "category-bank-ru:49"
           ]
         },
         {
           "kind": "suffix",
           "value": "metib.ru",
           "evidence": [
-            "category-bank-ru:49"
+            "category-bank-ru:50"
           ]
         },
         {
           "kind": "suffix",
           "value": "mfk-bank.ru",
           "evidence": [
-            "category-bank-ru:246"
+            "category-bank-ru:247"
           ]
         },
         {
           "kind": "suffix",
           "value": "mhcb.ru",
           "evidence": [
-            "category-bank-ru:52"
+            "category-bank-ru:53"
           ]
         },
         {
           "kind": "suffix",
           "value": "mhcbr.ru",
           "evidence": [
-            "category-bank-ru:53"
+            "category-bank-ru:54"
           ]
         },
         {
@@ -5047,7 +5061,7 @@
           "kind": "suffix",
           "value": "mkb.ru",
           "evidence": [
-            "category-bank-ru:57"
+            "category-bank-ru:58"
           ]
         },
         {
@@ -5089,21 +5103,21 @@
           "kind": "suffix",
           "value": "modulbank.ru",
           "evidence": [
-            "category-bank-ru:247"
+            "category-bank-ru:248"
           ]
         },
         {
           "kind": "suffix",
           "value": "moex.com",
           "evidence": [
-            "category-bank-ru:60"
+            "category-bank-ru:61"
           ]
         },
         {
           "kind": "suffix",
           "value": "moneta.ru",
           "evidence": [
-            "category-bank-ru:165"
+            "category-bank-ru:166"
           ]
         },
         {
@@ -5124,21 +5138,21 @@
           "kind": "suffix",
           "value": "mspbank.ru",
           "evidence": [
-            "category-bank-ru:66"
+            "category-bank-ru:67"
           ]
         },
         {
           "kind": "suffix",
           "value": "mtsbank.ru",
           "evidence": [
-            "category-bank-ru:71"
+            "category-bank-ru:72"
           ]
         },
         {
           "kind": "suffix",
           "value": "mtsdengi.ru",
           "evidence": [
-            "category-bank-ru:72"
+            "category-bank-ru:73"
           ]
         },
         {
@@ -5152,7 +5166,7 @@
           "kind": "suffix",
           "value": "mvs-bank.ru",
           "evidence": [
-            "category-bank-ru:248"
+            "category-bank-ru:249"
           ]
         },
         {
@@ -5166,7 +5180,7 @@
           "kind": "suffix",
           "value": "myapelsin.ru",
           "evidence": [
-            "category-bank-ru:7"
+            "category-bank-ru:8"
           ]
         },
         {
@@ -5180,21 +5194,21 @@
           "kind": "suffix",
           "value": "nationalclearingcentre.ru",
           "evidence": [
-            "category-bank-ru:61"
+            "category-bank-ru:62"
           ]
         },
         {
           "kind": "suffix",
           "value": "nico-bank.ru",
           "evidence": [
-            "category-bank-ru:249"
+            "category-bank-ru:250"
           ]
         },
         {
           "kind": "suffix",
           "value": "nipbank.ru",
           "evidence": [
-            "category-bank-ru:250"
+            "category-bank-ru:251"
           ]
         },
         {
@@ -5208,7 +5222,7 @@
           "kind": "suffix",
           "value": "nkcbank.ru",
           "evidence": [
-            "category-bank-ru:62"
+            "category-bank-ru:63"
           ]
         },
         {
@@ -5222,28 +5236,28 @@
           "kind": "suffix",
           "value": "noosferabank.ru",
           "evidence": [
-            "category-bank-ru:251"
+            "category-bank-ru:252"
           ]
         },
         {
           "kind": "suffix",
           "value": "norvikbank.ru",
           "evidence": [
-            "category-bank-ru:252"
+            "category-bank-ru:253"
           ]
         },
         {
           "kind": "suffix",
           "value": "novikom.ru",
           "evidence": [
-            "category-bank-ru:253"
+            "category-bank-ru:254"
           ]
         },
         {
           "kind": "suffix",
           "value": "novobank.ru",
           "evidence": [
-            "category-bank-ru:254"
+            "category-bank-ru:255"
           ]
         },
         {
@@ -5257,28 +5271,28 @@
           "kind": "suffix",
           "value": "ns-bank.ru",
           "evidence": [
-            "category-bank-ru:255"
+            "category-bank-ru:256"
           ]
         },
         {
           "kind": "suffix",
           "value": "nsd.ru",
           "evidence": [
-            "category-bank-ru:63"
+            "category-bank-ru:64"
           ]
         },
         {
           "kind": "suffix",
           "value": "nskbl.ru",
           "evidence": [
-            "category-bank-ru:256"
+            "category-bank-ru:257"
           ]
         },
         {
           "kind": "suffix",
           "value": "nspk.ru",
           "evidence": [
-            "category-bank-ru:166"
+            "category-bank-ru:167"
           ]
         },
         {
@@ -5299,7 +5313,7 @@
           "kind": "suffix",
           "value": "okbank.ru",
           "evidence": [
-            "category-bank-ru:257"
+            "category-bank-ru:258"
           ]
         },
         {
@@ -5313,14 +5327,14 @@
           "kind": "suffix",
           "value": "orbank.ru",
           "evidence": [
-            "category-bank-ru:258"
+            "category-bank-ru:259"
           ]
         },
         {
           "kind": "suffix",
           "value": "otpbank.ru",
           "evidence": [
-            "category-bank-ru:76"
+            "category-bank-ru:77"
           ]
         },
         {
@@ -5334,7 +5348,7 @@
           "kind": "suffix",
           "value": "payment.ru",
           "evidence": [
-            "category-bank-ru:84"
+            "category-bank-ru:85"
           ]
         },
         {
@@ -5348,35 +5362,35 @@
           "kind": "suffix",
           "value": "payzonaecom.com",
           "evidence": [
-            "category-bank-ru:8"
+            "category-bank-ru:9"
           ]
         },
         {
           "kind": "suffix",
           "value": "pervbank.ru",
           "evidence": [
-            "category-bank-ru:79"
+            "category-bank-ru:80"
           ]
         },
         {
           "kind": "suffix",
           "value": "pikhtabank.ru",
           "evidence": [
-            "category-bank-ru:259"
+            "category-bank-ru:260"
           ]
         },
         {
           "kind": "suffix",
           "value": "pochtabank.ru",
           "evidence": [
-            "category-bank-ru:140"
+            "category-bank-ru:141"
           ]
         },
         {
           "kind": "suffix",
           "value": "poidem.ru",
           "evidence": [
-            "category-bank-ru:260"
+            "category-bank-ru:261"
           ]
         },
         {
@@ -5390,63 +5404,63 @@
           "kind": "suffix",
           "value": "primbank.ru",
           "evidence": [
-            "category-bank-ru:261"
+            "category-bank-ru:262"
           ]
         },
         {
           "kind": "suffix",
           "value": "priobye.ru",
           "evidence": [
-            "category-bank-ru:262"
+            "category-bank-ru:263"
           ]
         },
         {
           "kind": "suffix",
           "value": "priovtb.com",
           "evidence": [
-            "category-bank-ru:263"
+            "category-bank-ru:264"
           ]
         },
         {
           "kind": "suffix",
           "value": "prvbank.ru",
           "evidence": [
-            "category-bank-ru:80"
+            "category-bank-ru:81"
           ]
         },
         {
           "kind": "suffix",
           "value": "psb-ocenka.ru",
           "evidence": [
-            "category-bank-ru:85"
+            "category-bank-ru:86"
           ]
         },
         {
           "kind": "suffix",
           "value": "psb.ru",
           "evidence": [
-            "category-bank-ru:86"
+            "category-bank-ru:87"
           ]
         },
         {
           "kind": "suffix",
           "value": "psbank.ru",
           "evidence": [
-            "category-bank-ru:87"
+            "category-bank-ru:88"
           ]
         },
         {
           "kind": "suffix",
           "value": "pskb.com",
           "evidence": [
-            "category-bank-ru:264"
+            "category-bank-ru:265"
           ]
         },
         {
           "kind": "suffix",
           "value": "pvubank.com",
           "evidence": [
-            "category-bank-ru:81"
+            "category-bank-ru:82"
           ]
         },
         {
@@ -5460,7 +5474,7 @@
           "kind": "suffix",
           "value": "raiffeisen.ru",
           "evidence": [
-            "category-bank-ru:265"
+            "category-bank-ru:266"
           ]
         },
         {
@@ -5481,21 +5495,21 @@
           "kind": "suffix",
           "value": "rbsgate.com",
           "evidence": [
-            "category-bank-ru:167"
+            "category-bank-ru:168"
           ]
         },
         {
           "kind": "suffix",
           "value": "rbsuat.com",
           "evidence": [
-            "category-bank-ru:168"
+            "category-bank-ru:169"
           ]
         },
         {
           "kind": "suffix",
           "value": "rdb.ru",
           "evidence": [
-            "category-bank-ru:90"
+            "category-bank-ru:91"
           ]
         },
         {
@@ -5509,21 +5523,21 @@
           "kind": "suffix",
           "value": "rencapbank.ru",
           "evidence": [
-            "category-bank-ru:266"
+            "category-bank-ru:267"
           ]
         },
         {
           "kind": "suffix",
           "value": "rencredit.ru",
           "evidence": [
-            "category-bank-ru:267"
+            "category-bank-ru:268"
           ]
         },
         {
           "kind": "suffix",
           "value": "resocreditbank.ru",
           "evidence": [
-            "category-bank-ru:268"
+            "category-bank-ru:269"
           ]
         },
         {
@@ -5537,21 +5551,21 @@
           "kind": "suffix",
           "value": "rncb.ru",
           "evidence": [
-            "category-bank-ru:141"
+            "category-bank-ru:142"
           ]
         },
         {
           "kind": "suffix",
           "value": "rncoluminis.ru",
           "evidence": [
-            "category-bank-ru:169"
+            "category-bank-ru:170"
           ]
         },
         {
           "kind": "suffix",
           "value": "rosdorbank.ru",
           "evidence": [
-            "category-bank-ru:91"
+            "category-bank-ru:92"
           ]
         },
         {
@@ -5565,21 +5579,21 @@
           "kind": "suffix",
           "value": "rsb.ru",
           "evidence": [
-            "category-bank-ru:269"
+            "category-bank-ru:270"
           ]
         },
         {
           "kind": "suffix",
           "value": "rshb.ru",
           "evidence": [
-            "category-bank-ru:270"
+            "category-bank-ru:271"
           ]
         },
         {
           "kind": "suffix",
           "value": "ru.ccb.com",
           "evidence": [
-            "category-bank-ru:271"
+            "category-bank-ru:272"
           ]
         },
         {
@@ -5628,7 +5642,7 @@
           "kind": "suffix",
           "value": "sbibankllc.ru",
           "evidence": [
-            "category-bank-ru:272"
+            "category-bank-ru:273"
           ]
         },
         {
@@ -5642,35 +5656,35 @@
           "kind": "suffix",
           "value": "sbpvtb.ru",
           "evidence": [
-            "category-bank-ru:142"
+            "category-bank-ru:143"
           ]
         },
         {
           "kind": "suffix",
           "value": "scb.ru",
           "evidence": [
-            "category-bank-ru:109"
+            "category-bank-ru:110"
           ]
         },
         {
           "kind": "suffix",
           "value": "sdm.ru",
           "evidence": [
-            "category-bank-ru:273"
+            "category-bank-ru:274"
           ]
         },
         {
           "kind": "suffix",
           "value": "seb.ru",
           "evidence": [
-            "category-bank-ru:274"
+            "category-bank-ru:275"
           ]
         },
         {
           "kind": "suffix",
           "value": "selkombank.ru",
           "evidence": [
-            "category-bank-ru:275"
+            "category-bank-ru:276"
           ]
         },
         {
@@ -5684,7 +5698,7 @@
           "kind": "suffix",
           "value": "sevnb.ru",
           "evidence": [
-            "category-bank-ru:276"
+            "category-bank-ru:277"
           ]
         },
         {
@@ -5761,7 +5775,7 @@
           "kind": "suffix",
           "value": "sibsoc.ru",
           "evidence": [
-            "category-bank-ru:277"
+            "category-bank-ru:278"
           ]
         },
         {
@@ -5775,21 +5789,21 @@
           "kind": "suffix",
           "value": "sinara.ru",
           "evidence": [
-            "category-bank-ru:278"
+            "category-bank-ru:279"
           ]
         },
         {
           "kind": "suffix",
           "value": "slavbank.ru",
           "evidence": [
-            "category-bank-ru:279"
+            "category-bank-ru:280"
           ]
         },
         {
           "kind": "suffix",
           "value": "slbank.ru",
           "evidence": [
-            "category-bank-ru:280"
+            "category-bank-ru:281"
           ]
         },
         {
@@ -5803,7 +5817,7 @@
           "kind": "suffix",
           "value": "smbcr-bank.ru",
           "evidence": [
-            "category-bank-ru:281"
+            "category-bank-ru:282"
           ]
         },
         {
@@ -5817,7 +5831,7 @@
           "kind": "suffix",
           "value": "smbfin.ru",
           "evidence": [
-            "category-bank-ru:67"
+            "category-bank-ru:68"
           ]
         },
         {
@@ -5838,35 +5852,35 @@
           "kind": "suffix",
           "value": "snbank.ru",
           "evidence": [
-            "category-bank-ru:16"
+            "category-bank-ru:17"
           ]
         },
         {
           "kind": "suffix",
           "value": "sngb.ru",
           "evidence": [
-            "category-bank-ru:282"
+            "category-bank-ru:283"
           ]
         },
         {
           "kind": "suffix",
           "value": "socium-bank.ru",
           "evidence": [
-            "category-bank-ru:283"
+            "category-bank-ru:284"
           ]
         },
         {
           "kind": "suffix",
           "value": "solid.ru",
           "evidence": [
-            "category-bank-ru:101"
+            "category-bank-ru:102"
           ]
         },
         {
           "kind": "suffix",
           "value": "solidbank.ru",
           "evidence": [
-            "category-bank-ru:102"
+            "category-bank-ru:103"
           ]
         },
         {
@@ -5880,28 +5894,28 @@
           "kind": "suffix",
           "value": "sovcombank.ru",
           "evidence": [
-            "category-bank-ru:110"
+            "category-bank-ru:111"
           ]
         },
         {
           "kind": "suffix",
           "value": "spbexchange.ru",
           "evidence": [
-            "category-bank-ru:94"
+            "category-bank-ru:95"
           ]
         },
         {
           "kind": "suffix",
           "value": "spvb.ru",
           "evidence": [
-            "category-bank-ru:95"
+            "category-bank-ru:96"
           ]
         },
         {
           "kind": "suffix",
           "value": "ssb.msk.ru",
           "evidence": [
-            "category-bank-ru:284"
+            "category-bank-ru:285"
           ]
         },
         {
@@ -5915,14 +5929,14 @@
           "kind": "suffix",
           "value": "svoi.ru",
           "evidence": [
-            "category-bank-ru:285"
+            "category-bank-ru:286"
           ]
         },
         {
           "kind": "suffix",
           "value": "tagbank.ru",
           "evidence": [
-            "category-bank-ru:286"
+            "category-bank-ru:287"
           ]
         },
         {
@@ -5936,7 +5950,7 @@
           "kind": "suffix",
           "value": "tatsotsbank.ru",
           "evidence": [
-            "category-bank-ru:287"
+            "category-bank-ru:288"
           ]
         },
         {
@@ -5950,21 +5964,21 @@
           "kind": "suffix",
           "value": "thbank.ru",
           "evidence": [
-            "category-bank-ru:288"
+            "category-bank-ru:289"
           ]
         },
         {
           "kind": "suffix",
           "value": "timerbank.ru",
           "evidence": [
-            "category-bank-ru:289"
+            "category-bank-ru:290"
           ]
         },
         {
           "kind": "suffix",
           "value": "tkbbank.ru",
           "evidence": [
-            "category-bank-ru:117"
+            "category-bank-ru:118"
           ]
         },
         {
@@ -5978,14 +5992,14 @@
           "kind": "suffix",
           "value": "tochka-tech.com",
           "evidence": [
-            "category-bank-ru:120"
+            "category-bank-ru:121"
           ]
         },
         {
           "kind": "suffix",
           "value": "tochka.com",
           "evidence": [
-            "category-bank-ru:121"
+            "category-bank-ru:122"
           ]
         },
         {
@@ -6027,7 +6041,7 @@
           "kind": "suffix",
           "value": "toyota-bank.ru",
           "evidence": [
-            "category-bank-ru:290"
+            "category-bank-ru:291"
           ]
         },
         {
@@ -6041,14 +6055,14 @@
           "kind": "suffix",
           "value": "transstroybank.ru",
           "evidence": [
-            "category-bank-ru:124"
+            "category-bank-ru:125"
           ]
         },
         {
           "kind": "suffix",
           "value": "tsbnk.ru",
           "evidence": [
-            "category-bank-ru:125"
+            "category-bank-ru:126"
           ]
         },
         {
@@ -6076,147 +6090,147 @@
           "kind": "suffix",
           "value": "ubrr.ru",
           "evidence": [
-            "category-bank-ru:291"
+            "category-bank-ru:292"
           ]
         },
         {
           "kind": "suffix",
           "value": "ubs.com",
           "evidence": [
-            "category-bank-ru:129"
+            "category-bank-ru:130"
           ]
         },
         {
           "kind": "suffix",
           "value": "umbank.ru",
           "evidence": [
-            "category-bank-ru:133"
+            "category-bank-ru:134"
           ]
         },
         {
           "kind": "suffix",
           "value": "unicredit.ru",
           "evidence": [
-            "category-bank-ru:136"
+            "category-bank-ru:137"
           ]
         },
         {
           "kind": "suffix",
           "value": "unicreditbank.ru",
           "evidence": [
-            "category-bank-ru:137"
+            "category-bank-ru:138"
           ]
         },
         {
           "kind": "suffix",
           "value": "united.ru",
           "evidence": [
-            "category-bank-ru:292"
+            "category-bank-ru:293"
           ]
         },
         {
           "kind": "suffix",
           "value": "uralfd.ru",
           "evidence": [
-            "category-bank-ru:293"
+            "category-bank-ru:294"
           ]
         },
         {
           "kind": "suffix",
           "value": "uralprombank.ru",
           "evidence": [
-            "category-bank-ru:294"
+            "category-bank-ru:295"
           ]
         },
         {
           "kind": "suffix",
           "value": "uralsib.ru",
           "evidence": [
-            "category-bank-ru:295"
+            "category-bank-ru:296"
           ]
         },
         {
           "kind": "suffix",
           "value": "vbrr.ru",
           "evidence": [
-            "category-bank-ru:296"
+            "category-bank-ru:297"
           ]
         },
         {
           "kind": "suffix",
           "value": "veb.ru",
           "evidence": [
-            "category-bank-ru:170"
+            "category-bank-ru:171"
           ]
         },
         {
           "kind": "suffix",
           "value": "venets-bank.ru",
           "evidence": [
-            "category-bank-ru:297"
+            "category-bank-ru:298"
           ]
         },
         {
           "kind": "suffix",
           "value": "vfbank.ru",
           "evidence": [
-            "category-bank-ru:298"
+            "category-bank-ru:299"
           ]
         },
         {
           "kind": "suffix",
           "value": "vlb100.ru",
           "evidence": [
-            "category-bank-ru:299"
+            "category-bank-ru:300"
           ]
         },
         {
           "kind": "suffix",
           "value": "vlbb.ru",
           "evidence": [
-            "category-bank-ru:300"
+            "category-bank-ru:301"
           ]
         },
         {
           "kind": "suffix",
           "value": "vtb-direct.com",
           "evidence": [
-            "category-bank-ru:143"
+            "category-bank-ru:144"
           ]
         },
         {
           "kind": "suffix",
           "value": "vtb-grants.fut.ru",
           "evidence": [
-            "category-bank-ru:144"
+            "category-bank-ru:145"
           ]
         },
         {
           "kind": "suffix",
           "value": "vtb.com",
           "evidence": [
-            "category-bank-ru:145"
+            "category-bank-ru:146"
           ]
         },
         {
           "kind": "suffix",
           "value": "vtb.ru",
           "evidence": [
-            "category-bank-ru:146"
+            "category-bank-ru:147"
           ]
         },
         {
           "kind": "suffix",
           "value": "vtbbo.ru",
           "evidence": [
-            "category-bank-ru:147"
+            "category-bank-ru:148"
           ]
         },
         {
           "kind": "suffix",
           "value": "vtbglobalperspectives.com",
           "evidence": [
-            "category-bank-ru:148"
+            "category-bank-ru:149"
           ]
         },
         {
@@ -6230,21 +6244,21 @@
           "kind": "suffix",
           "value": "wb-bank.ru",
           "evidence": [
-            "category-bank-ru:301"
+            "category-bank-ru:302"
           ]
         },
         {
           "kind": "suffix",
           "value": "westernunion.ru",
           "evidence": [
-            "category-bank-ru:171"
+            "category-bank-ru:172"
           ]
         },
         {
           "kind": "suffix",
           "value": "xn--90ab2c.xn--p1ai",
           "evidence": [
-            "category-bank-ru:149"
+            "category-bank-ru:150"
           ]
         },
         {
@@ -6272,14 +6286,14 @@
           "kind": "suffix",
           "value": "yandex-bank.net",
           "evidence": [
-            "category-bank-ru:153"
+            "category-bank-ru:154"
           ]
         },
         {
           "kind": "suffix",
           "value": "yb-payment.ru",
           "evidence": [
-            "category-bank-ru:154"
+            "category-bank-ru:155"
           ]
         },
         {
@@ -6300,7 +6314,7 @@
           "kind": "suffix",
           "value": "yoobusiness.ru",
           "evidence": [
-            "category-bank-ru:172"
+            "category-bank-ru:173"
           ]
         },
         {
@@ -6314,21 +6328,21 @@
           "kind": "suffix",
           "value": "zenit-card.ru",
           "evidence": [
-            "category-bank-ru:158"
+            "category-bank-ru:159"
           ]
         },
         {
           "kind": "suffix",
           "value": "zenit.ru",
           "evidence": [
-            "category-bank-ru:159"
+            "category-bank-ru:160"
           ]
         },
         {
           "kind": "suffix",
           "value": "ziraatbank.ru",
           "evidence": [
-            "category-bank-ru:302"
+            "category-bank-ru:303"
           ]
         }
       ]

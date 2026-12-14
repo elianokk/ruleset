@@ -2008,7 +2008,7 @@
   },
   {
     "source_tag": "category-ai-ru",
-    "upstream_records": 13,
+    "upstream_records": 14,
     "categories": [],
     "output_names": [],
     "disposition": "container-or-out-of-scope"
@@ -2071,7 +2071,7 @@
   },
   {
     "source_tag": "category-bank-ru",
-    "upstream_records": 229,
+    "upstream_records": 230,
     "categories": [],
     "output_names": [],
     "disposition": "category-container-expanded"
@@ -2239,7 +2239,7 @@
   },
   {
     "source_tag": "category-education-ru",
-    "upstream_records": 20,
+    "upstream_records": 21,
     "categories": [],
     "output_names": [],
     "disposition": "container-or-out-of-scope"
@@ -2407,7 +2407,7 @@
   },
   {
     "source_tag": "category-ip-geo-detect",
-    "upstream_records": 1665,
+    "upstream_records": 1666,
     "categories": [],
     "output_names": [],
     "disposition": "category-container-expanded"
@@ -2631,7 +2631,7 @@
   },
   {
     "source_tag": "category-ru",
-    "upstream_records": 73,
+    "upstream_records": 77,
     "categories": [],
     "output_names": [],
     "disposition": "container-or-out-of-scope"
@@ -5592,7 +5592,7 @@
   },
   {
     "source_tag": "google-deepmind",
-    "upstream_records": 57,
+    "upstream_records": 58,
     "categories": [
       "AI Intl"
     ],
@@ -12006,7 +12006,7 @@
   },
   {
     "source_tag": "tbank-ru",
-    "upstream_records": 112,
+    "upstream_records": 114,
     "categories": [
       "Banks",
       "Finance"

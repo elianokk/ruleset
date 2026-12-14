@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/14
-# Rule Count: 394
+# Rule Count: 395
 
 domain_set:
   - africa-south1-aiplatform.googleapis.com
@@ -284,6 +284,7 @@ domain_suffix_set:
   - eu-central-1.maas.aliyuncs.com
   - flow.google
   - flow.google.com
+  - g.ai
   - gateway.ai.cloudflare.com
   - geller-pa.googleapis.com
   - gemini.google

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 1648
+# Updated: 2026/12/14
+# Rule Count: 1649
 
 domain_set:
   - 2ip.kamensky-lab.ru
@@ -109,6 +109,7 @@ domain_set:
   - myip.serverplus.tw
   - myip.telespex.com
   - myip.valkos.by
+  - stat.ripe.net
   - twojeip.wp.pl
   - v6ip.mail.ru
   - whatismyip.akamai.com

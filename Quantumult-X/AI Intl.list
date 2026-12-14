@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/14
-# Rule Count: 394
+# Rule Count: 395
 
 host,africa-south1-aiplatform.googleapis.com,proxy
 host,ai.byteplus.com,proxy
@@ -281,6 +281,7 @@ host-suffix,elevenlabsusercontent.com,proxy
 host-suffix,eu-central-1.maas.aliyuncs.com,proxy
 host-suffix,flow.google,proxy
 host-suffix,flow.google.com,proxy
+host-suffix,g.ai,proxy
 host-suffix,gateway.ai.cloudflare.com,proxy
 host-suffix,geller-pa.googleapis.com,proxy
 host-suffix,gemini.google,proxy

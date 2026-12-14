@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 112
+# Updated: 2026/12/14
+# Rule Count: 113
 
 domain_set:
   - africa-south1-aiplatform.googleapis.com
@@ -96,6 +96,7 @@ domain_suffix_set:
   - deepmind.google
   - flow.google
   - flow.google.com
+  - g.ai
   - geller-pa.googleapis.com
   - gemini.google
   - gemini.google.com

@@ -5,7 +5,7 @@
     "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612132204/geosite.dat",
     "sha256": "61fbf109bab87f69b73d0afe40b40776945e51bbab8193e1fd794de344bb38e0"
   },
-  "v2fly_commit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c",
+  "v2fly_commit": "de0da556efcedcde5a4f8e8499207418de689981",
   "scope": "Coverage by exact/suffix. Keyword and regex compared literally. Review only, no auto-merge.",
   "release_changes": {
     "baseline": "202612122204",
@@ -731,29 +731,31 @@
     },
     "AI-INTL": {
       "upstream": "CATEGORY-AI-!CN",
-      "local_records": 391,
+      "local_records": 392,
       "upstream_records": 238,
       "upstream_only": 15,
       "upstream_decisions": {
         "already_in_ads": 6,
         "review_only": 9
       },
-      "local_only": 168,
+      "local_only": 169,
       "local_decisions": {
-        "retain_local": 168
+        "retain_local": 169
       }
     },
     "GOOGLE": {
       "upstream": "GOOGLE",
-      "local_records": 804,
+      "local_records": 805,
       "upstream_records": 1087,
       "upstream_only": 73,
       "upstream_decisions": {
         "already_in_ads": 70,
         "review_only": 3
       },
-      "local_only": 0,
-      "local_decisions": {}
+      "local_only": 1,
+      "local_decisions": {
+        "retain_local": 1
+      }
     },
     "APPLE": {
       "upstream": "APPLE",
@@ -1568,5 +1570,5 @@
     }
   },
   "details": "geosite-differences.tsv.gz",
-  "tsv_sha256": "46db78831b2b20fbe854e470df6e6869e66e347c70e487958e1e99543868453a"
+  "tsv_sha256": "eb7468ec93d5a388fce4a0a7f137c30c3cb1b77d72ba8018d70f810f92511bb6"
 }

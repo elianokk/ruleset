@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 1212
+# Updated: 2026/12/14
+# Rule Count: 1213
 
 host,apps5.oingo.com,proxy
 host,avail.googleflights.net,proxy
@@ -194,6 +194,7 @@ host-suffix,foofle.com,proxy
 host-suffix,froogle.com,proxy
 host-suffix,fuchsia.dev,proxy
 host-suffix,g-tun.com,proxy
+host-suffix,g.ai,proxy
 host-suffix,g.cn,proxy
 host-suffix,g.co,proxy
 host-suffix,g.dev,proxy

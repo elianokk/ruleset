@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 110
+# Updated: 2026/12/14
+# Rule Count: 112
 
 domain_suffix_set:
   - 2w.ru
@@ -76,6 +76,7 @@ domain_suffix_set:
   - t-j.ru
   - t-ofp.ru
   - t-pulse.ru
+  - t-static-wv.ru
   - t-static.ru
   - t-stekovka.ru
   - t-tech.dev
@@ -85,6 +86,7 @@ domain_suffix_set:
   - t-tolk.ru
   - t.finance
   - tb-esim.ru
+  - tb.ru
   - tbank-online.com
   - tbank.ru
   - tconf.ru

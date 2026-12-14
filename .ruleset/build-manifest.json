@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-14T11:52:14.350056+00:00",
+  "built_at_utc": "2026-12-14T13:02:56.268069+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -9,13 +9,13 @@
     "invalid_preview": [],
     "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.txt",
     "sha256": "bf38404783a2860e386c53e36ebb915a4c2a21121e6c92e75469a7d4c8b45a92",
-    "fetched_at": "2026-12-14T09:52:56.206885+00:00",
+    "fetched_at": "2026-12-14T13:01:55.878933+00:00",
     "mode": "cached"
   },
   "source_valid_domain_count": 44611,
-  "event": "local",
-  "github_run_id": null,
-  "github_run_attempt": null,
+  "event": "push",
+  "github_run_id": "49292234823",
+  "github_run_attempt": "1",
   "added_to_China_Native": 44540,
   "foreign_direct_preserved_count": 11,
   "held_conflict_count": 60,
@@ -7948,7 +7948,7 @@
     }
   },
   "network": {
-    "commit": "64a10e9aa1e5b7a364facd7f427097b894656d34",
+    "commit": "59e4948e928430fcd639e54fe5b720c8a2ce6243",
     "counts": {
       "ads": 3582,
       "site_hosts": 327,
@@ -8031,7 +8031,7 @@
     "source_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/188fad39574a1f2b200f99810cba4b599821fec2/text/cn.txt",
     "repository": "https://github.com/Loyalsoldier/geoip",
     "commit": "188fad39574a1f2b200f99810cba4b599821fec2",
-    "fetched_at_utc": "2026-12-14T09:52:56.943913+00:00",
+    "fetched_at_utc": "2026-12-14T13:01:57.158143+00:00",
     "mode": "cached"
   },
   "platform_ip_sources": [
@@ -8045,7 +8045,7 @@
       "upstream_sha256": {
         "https://support.apple.com/en-us/101555": "cd0e6b048f6e5f8e6d11daccf6cc53a2f07f72bdf29fcb83c7be2a89b1dbc3fa"
       },
-      "fetched_at_utc": "2026-12-14T09:52:56.983834+00:00",
+      "fetched_at_utc": "2026-12-14T13:01:57.349061+00:00",
       "mode": "cached"
     },
     {
@@ -8058,7 +8058,7 @@
       "upstream_sha256": {
         "https://support.apple.com/en-us/102266": "0a610d3a3f4bcf29c7940c86251ffdc0d37eccae9ae3d757de3b72162b4adf87"
       },
-      "fetched_at_utc": "2026-12-14T09:52:57.028077+00:00",
+      "fetched_at_utc": "2026-12-14T13:01:57.929565+00:00",
       "mode": "cached"
     },
     {
@@ -8071,7 +8071,7 @@
       "upstream_sha256": {
         "https://developer.apple.com/documentation/applepayontheweb/setting-up-your-server.md": "7a0f0d473498a61e3c8cf942947e6d187b85c98e7cce0f46c035b21a6bcda15b"
       },
-      "fetched_at_utc": "2026-12-14T09:52:57.136356+00:00",
+      "fetched_at_utc": "2026-12-14T13:01:58.108233+00:00",
       "mode": "cached"
     },
     {
@@ -8085,7 +8085,7 @@
         "https://www.gstatic.com/ipranges/goog.json": "6029309171cd997e10abae670fcd6f8072ef8441d5af642df3bcfb6ea63f43c6",
         "https://www.gstatic.com/ipranges/cloud.json": "94282cebcddd5176cd050778fd2164353545652237f6b09eafd9dfc2dc60777d"
       },
-      "fetched_at_utc": "2026-12-14T09:52:57.362767+00:00",
+      "fetched_at_utc": "2026-12-14T13:01:58.314862+00:00",
       "mode": "cached"
     },
     {
@@ -8096,9 +8096,9 @@
       "count": 6,
       "sha256": "ef063dbeb2ad5579bf469a0bd96fc9844e256a871c2d8e30e7e22b4027813e00",
       "upstream_sha256": {
-        "https://support.google.com/a/answer/1279090?hl=en": "5a9ae7d4ef5855c890aee736aaf0de82e9de947ac9602f2ae964ad608d4dd46d"
+        "https://support.google.com/a/answer/1279090?hl=en": "20bad88b512ec57ea53e1f50c7360840de1d482748fa2960359f47bfbac9f7b6"
       },
-      "fetched_at_utc": "2026-12-14T09:52:57.811793+00:00",
+      "fetched_at_utc": "2026-12-14T13:01:58.902850+00:00",
       "mode": "cached"
     },
     {
@@ -8111,7 +8111,7 @@
       "upstream_sha256": {
         "https://ip-ranges.amazonaws.com/ip-ranges.json": "4fb13b2a66717f527b9bfaf132c85286948a31c8fa5cdefa35bde682b2fd160d"
       },
-      "fetched_at_utc": "2026-12-14T09:52:57.929917+00:00",
+      "fetched_at_utc": "2026-12-14T13:01:59.007944+00:00",
       "mode": "cached"
     },
     {
@@ -8124,7 +8124,7 @@
       "upstream_sha256": {
         "https://api.github.com/meta": "f24e2e0bacac9ea39884d6afc3973cfbe4f403d4b6553248b6a8ff60f60b4c54"
       },
-      "fetched_at_utc": "2026-12-14T09:52:58.269641+00:00",
+      "fetched_at_utc": "2026-12-14T13:01:59.505357+00:00",
       "mode": "cached"
     },
     {
@@ -8137,7 +8137,7 @@
       "upstream_sha256": {
         "https://endpoints.office.com/endpoints/worldwide?clientrequestid=8b2058b0-d2e6-4544-a586-3ad2c108284c": "d63de88775d1f5556ea36e8891beef8cd79b27500600849e7d6888f9fb62bf1c"
       },
-      "fetched_at_utc": "2026-12-14T09:52:58.361032+00:00",
+      "fetched_at_utc": "2026-12-14T13:02:00.885489+00:00",
       "mode": "cached"
     },
     {
@@ -8150,7 +8150,7 @@
       "upstream_sha256": {
         "https://ip-ranges.atlassian.com/": "848c40afbe4f171cd5773f50e386530d0f067f5463a334d5e74e5e6e54b950b7"
       },
-      "fetched_at_utc": "2026-12-14T09:52:58.612261+00:00",
+      "fetched_at_utc": "2026-12-14T13:02:01.249784+00:00",
       "mode": "cached"
     },
     {
@@ -8161,9 +8161,9 @@
       "count": 37,
       "sha256": "ac9b1d875756f260f539e494f19ff57278c80996a8e5e37462e98aa60a655609",
       "upstream_sha256": {
-        "https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services": "6c50b355292d9c4321b03d6a5b024aded42504a78e568a278a1e2f12364a4945"
+        "https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services": "647cfd6144ebb328b274830389111c4ce9db0c4032448ad98c20ce3fe1fa1625"
       },
-      "fetched_at_utc": "2026-12-14T09:52:59.153224+00:00",
+      "fetched_at_utc": "2026-12-14T13:02:02.058280+00:00",
       "mode": "cached"
     },
     {
@@ -8176,7 +8176,7 @@
       "upstream_sha256": {
         "https://assets.zoom.us/docs/ipranges/ZoomMeetings.txt": "2aac4c5fff85d6f91a3b9de14205c1e18e70f2dcf57761a2f4feaf0d7b6c81d7"
       },
-      "fetched_at_utc": "2026-12-14T09:52:59.200300+00:00",
+      "fetched_at_utc": "2026-12-14T13:02:02.135361+00:00",
       "mode": "cached"
     },
     {
@@ -8189,7 +8189,7 @@
       "upstream_sha256": {
         "https://assets.zoom.us/docs/ipranges/ZoomMeetings-IPv6.txt": "c262a1a2c13eec27294f44f9e2b7f2c0ae1c76cb1ffb856cec241d2e28103b98"
       },
-      "fetched_at_utc": "2026-12-14T09:52:59.248375+00:00",
+      "fetched_at_utc": "2026-12-14T13:02:02.181769+00:00",
       "mode": "cached"
     },
     {
@@ -8200,9 +8200,9 @@
       "count": 3,
       "sha256": "cef62db765c56086d514e7d6029c438bf60bac8d4b41300eea93a4c1f6db3bd6",
       "upstream_sha256": {
-        "https://platform.claude.com/docs/en/api/ip-addresses": "beb4e6474a1353f986c427ab9d06fc99291775cb74bb8a3ed3dbced3b680db80"
+        "https://platform.claude.com/docs/en/api/ip-addresses": "2ab239477b0526e998c3f2352438c75b25432ec6981caa5dd86b2d9d936231c6"
       },
-      "fetched_at_utc": "2026-12-14T09:52:59.424000+00:00",
+      "fetched_at_utc": "2026-12-14T13:02:02.470727+00:00",
       "mode": "cached"
     },
     {
@@ -8215,7 +8215,7 @@
       "upstream_sha256": {
         "https://core.telegram.org/resources/cidr.txt": "3ecd072cedf72eceee6961b18a51e37f905d5ce4a656a5d24cf5fea63e6ec651"
       },
-      "fetched_at_utc": "2026-12-14T09:52:59.772007+00:00",
+      "fetched_at_utc": "2026-12-14T13:02:02.888917+00:00",
       "mode": "cached"
     },
     {
@@ -8228,7 +8228,7 @@
       "upstream_sha256": {
         "https://docs.adyen.com/ip-ranges.json": "e089a3df38304d75cff58013f94aa1cca0a2b861c87ac55267931e38f2df24d6"
       },
-      "fetched_at_utc": "2026-12-14T09:53:00.037113+00:00",
+      "fetched_at_utc": "2026-12-14T13:02:03.476940+00:00",
       "mode": "cached"
     },
     {
@@ -8241,7 +8241,7 @@
       "upstream_sha256": {
         "https://stripe.com/files/ips/ips_api.json": "fc3ebadcacdcd175d12e2e7cc204b6fe129fb40ddbaed854c68404171eb1beb3"
       },
-      "fetched_at_utc": "2026-12-14T09:53:00.165296+00:00",
+      "fetched_at_utc": "2026-12-14T13:02:03.630688+00:00",
       "mode": "cached"
     }
   ],
@@ -11587,8 +11587,8 @@
     "sing-box": ".srs"
   },
   "compiled_this_run": {
-    "mrs": 3,
-    "srs": 3
+    "mrs": 7,
+    "srs": 7
   },
   "retained_source_removed_domains": 0,
   "life_cycle_policy": {
@@ -12537,12 +12537,12 @@
       ],
       "routing": "proxy",
       "exact_count": 188,
-      "suffix_count": 203,
-      "domain_count": 391,
+      "suffix_count": 204,
+      "domain_count": 392,
       "ip_cidr_count": 3,
       "ip_cidr4_count": 2,
       "ip_cidr6_count": 1,
-      "total": 394,
+      "total": 395,
       "client_artifacts": {
         "Mihomo": [
           "AI Intl.mrs",
@@ -17600,12 +17600,12 @@
       ],
       "routing": "proxy",
       "exact_count": 138,
-      "suffix_count": 561,
-      "domain_count": 699,
+      "suffix_count": 564,
+      "domain_count": 702,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 699,
+      "total": 702,
       "client_artifacts": {
         "Mihomo": [
           "Banks.mrs"
@@ -28586,12 +28586,12 @@
       ],
       "routing": "proxy",
       "exact_count": 3,
-      "suffix_count": 680,
-      "domain_count": 683,
+      "suffix_count": 683,
+      "domain_count": 686,
       "ip_cidr_count": 162,
       "ip_cidr4_count": 162,
       "ip_cidr6_count": 0,
-      "total": 845,
+      "total": 848,
       "client_artifacts": {
         "Mihomo": [
           "Finance.mrs",
@@ -31158,12 +31158,12 @@
       ],
       "routing": "proxy",
       "exact_count": 17,
-      "suffix_count": 787,
-      "domain_count": 804,
+      "suffix_count": 788,
+      "domain_count": 805,
       "ip_cidr_count": 408,
       "ip_cidr4_count": 305,
       "ip_cidr6_count": 103,
-      "total": 1212,
+      "total": 1213,
       "client_artifacts": {
         "Mihomo": [
           "Google.mrs",
@@ -31203,12 +31203,12 @@
       ],
       "routing": "proxy",
       "exact_count": 77,
-      "suffix_count": 35,
-      "domain_count": 112,
+      "suffix_count": 36,
+      "domain_count": 113,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 112,
+      "total": 113,
       "client_artifacts": {
         "Mihomo": [
           "Google AI.mrs"
@@ -34064,13 +34064,13 @@
         "IP Check"
       ],
       "routing": "proxy",
-      "exact_count": 110,
+      "exact_count": 111,
       "suffix_count": 1538,
-      "domain_count": 1648,
+      "domain_count": 1649,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 1648,
+      "total": 1649,
       "client_artifacts": {
         "Mihomo": [
           "IP Check.mrs"
@@ -55178,12 +55178,12 @@
       ],
       "routing": "proxy",
       "exact_count": 0,
-      "suffix_count": 110,
-      "domain_count": 110,
+      "suffix_count": 112,
+      "domain_count": 112,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 110,
+      "total": 112,
       "client_artifacts": {
         "Mihomo": [
           "Tbank Ru RU.mrs"

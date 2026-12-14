@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/14
-# Rule Count: 845
+# Rule Count: 848
 
 domain_set:
   - lemonadefi.app.link
@@ -34,6 +34,7 @@ domain_suffix_set:
   - alefbank.com
   - alfa.me
   - alfabank.ru
+  - alfabank.sale
   - alfabank.st
   - alfadirect.ru
   - ankb.ru
@@ -574,6 +575,7 @@ domain_suffix_set:
   - t-j.ru
   - t-ofp.ru
   - t-pulse.ru
+  - t-static-wv.ru
   - t-static.ru
   - t-stekovka.ru
   - t-tech.dev
@@ -586,6 +588,7 @@ domain_suffix_set:
   - tajimabank.co.jp
   - tatsotsbank.ru
   - tb-esim.ru
+  - tb.ru
   - tbank-online.com
   - tbank.ru
   - tconf.ru

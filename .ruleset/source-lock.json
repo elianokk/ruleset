@@ -1,8 +1,8 @@
 {
   "primary": {
     "repository": "v2fly/domain-list-community",
-    "commit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c",
-    "archive_sha256": "8343ca6ca1d96d4d8feedb23047b7a0bc737f729f6ace93db50373b49505bc68",
+    "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+    "archive_sha256": "247357ffba8c798624c0783bc3646ddc6f844081161da8fa04d0f5eb74702aca",
     "role": "classification-and-discovery",
     "lineage_group": "v2fly_family",
     "traceable": true
@@ -10,8 +10,8 @@
   "discovery_sources": {
     "v2fly": {
       "mode": "fresh",
-      "commit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c",
-      "changed": false
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "changed": true
     },
     "agh": {
       "mode": "cached",
@@ -463,7 +463,7 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "64a10e9aa1e5b7a364facd7f427097b894656d34",
+      "commit": "59e4948e928430fcd639e54fe5b720c8a2ce6243",
       "counts": {
         "ads": 3582,
         "trackers": 1320,
@@ -494,7 +494,7 @@
     "classification": "rebuilt",
     "manual_review_decisions": 13,
     "event": "push",
-    "run_id": "49258855461",
+    "run_id": "49292234823",
     "run_attempt": "1",
     "new_category_tags": [],
     "dnsmasq": {
@@ -509,19 +509,11 @@
     "sukka": {
       "repository": "SukkaW/Surge",
       "commit": "102762a0ad4c6be6c749762bf0eba2ac006d09ae",
-      "previous_commit": "29005b65d6727d17c4fc30672389fcecaace9e75",
-      "changed": true,
+      "previous_commit": "102762a0ad4c6be6c749762bf0eba2ac006d09ae",
+      "changed": false,
       "role": "discovery-and-conflict-signal",
       "traceable": true,
-      "lineage_group": "sukka_editorial",
-      "changed_files": [
-        {
-          "path": "Source/stream.ts",
-          "status": "modified",
-          "changes": 3
-        }
-      ],
-      "compare_url": "https://github.com/SukkaW/Surge/compare/29005b65d6727d17c4fc30672389fcecaace9e75...102762a0ad4c6be6c749762bf0eba2ac006d09ae"
+      "lineage_group": "sukka_editorial"
     },
     "metacube": {
       "repository": "MetaCubeX/meta-rules-dat",
@@ -530,14 +522,14 @@
       "lineage_group": "metacubex_aggregate",
       "independent_confirmation": false,
       "traceable": true,
-      "commit": "113ba83fab9e7ac20a4ea7608764270ec7baa662",
+      "commit": "7f884e9a477d37cc3b913c72d71ad0e29da674d7",
       "previous_commit": "113ba83fab9e7ac20a4ea7608764270ec7baa662",
-      "changed": false,
+      "changed": true,
       "mode": "fresh",
       "common_named_files": 1436,
       "only_in_v2fly_count": 0,
       "only_in_metacube_count": 374,
-      "content_mismatch_count": 78,
+      "content_mismatch_count": 86,
       "candidate_count": 484,
       "report": ".ruleset/metacube-diff.json"
     },
@@ -574,7 +566,7 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "64a10e9aa1e5b7a364facd7f427097b894656d34",
+      "commit": "59e4948e928430fcd639e54fe5b720c8a2ce6243",
       "counts": {
         "ads": 3582,
         "trackers": 1320,

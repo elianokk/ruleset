@@ -261,8 +261,8 @@
       "AI Intl"
     ],
     "exact": 188,
-    "suffix": 198,
-    "domain_rules": 386,
+    "suffix": 199,
+    "domain_rules": 387,
     "path": "canonical/AI Intl.canonical.txt",
     "status": "generated"
   },
@@ -1661,8 +1661,8 @@
       "Banks"
     ],
     "exact": 138,
-    "suffix": 561,
-    "domain_rules": 699,
+    "suffix": 564,
+    "domain_rules": 702,
     "path": "canonical/Banks.canonical.txt",
     "status": "generated"
   },
@@ -4640,8 +4640,8 @@
       "Finance"
     ],
     "exact": 3,
-    "suffix": 680,
-    "domain_rules": 683,
+    "suffix": 683,
+    "domain_rules": 686,
     "path": "canonical/Finance.canonical.txt",
     "status": "generated"
   },
@@ -5315,8 +5315,8 @@
       "Brand Bundles"
     ],
     "exact": 22,
-    "suffix": 787,
-    "domain_rules": 809,
+    "suffix": 788,
+    "domain_rules": 810,
     "path": "canonical/Google.canonical.txt",
     "status": "generated"
   },
@@ -5327,8 +5327,8 @@
       "Brand Services"
     ],
     "exact": 77,
-    "suffix": 35,
-    "domain_rules": 112,
+    "suffix": 36,
+    "domain_rules": 113,
     "path": "canonical/Google AI.canonical.txt",
     "status": "generated"
   },
@@ -6078,9 +6078,9 @@
     "categories": [
       "IP Check"
     ],
-    "exact": 110,
+    "exact": 111,
     "suffix": 1538,
-    "domain_rules": 1648,
+    "domain_rules": 1649,
     "path": "canonical/IP Check.canonical.txt",
     "status": "generated"
   },
@@ -11785,8 +11785,8 @@
       "Finance"
     ],
     "exact": 0,
-    "suffix": 110,
-    "domain_rules": 110,
+    "suffix": 112,
+    "domain_rules": 112,
     "path": "canonical/Tbank Ru RU.canonical.txt",
     "status": "generated"
   },

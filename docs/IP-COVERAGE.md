@@ -12,7 +12,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Google](../sing-box/Google.json) | 804 | 305 | 103 | 408 | 398 |
+| [Google](../sing-box/Google.json) | 805 | 305 | 103 | 408 | 398 |
 | [Apple](../sing-box/Apple.json) | 1,428 | 30 | 7 | 37 | 10 |
 | [Amazon](../sing-box/Amazon.json) | 242 | 1 | 1 | 2 | 2 |
 | [Microsoft](../sing-box/Microsoft.json) | 642 | 132 | 58 | 190 | 151 |
@@ -56,14 +56,14 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [AI Intl](../sing-box/AI%20Intl.json) | 391 | 2 | 1 | 3 | 3 |
+| [AI Intl](../sing-box/AI%20Intl.json) | 392 | 2 | 1 | 3 | 3 |
 | [Games Intl](../sing-box/Games%20Intl.json) | 921 | 0 | 0 | 0 | 0 |
 | [News-Intl](../sing-box/News-Intl.json) | 1,297 | 0 | 0 | 0 | 0 |
 | [Media Intl](../sing-box/Media%20Intl.json) | 1,006 | 0 | 0 | 0 | 0 |
 | [Social Intl](../sing-box/Social%20Intl.json) | 855 | 9 | 5 | 14 | 11 |
 | [Payments Intl](../sing-box/Payments%20Intl.json) | 700 | 191 | 0 | 191 | 159 |
 | [Crypto](../sing-box/Crypto.json) | 315 | 0 | 0 | 0 | 0 |
-| [Banks](../sing-box/Banks.json) | 699 | 0 | 0 | 0 | 0 |
+| [Banks](../sing-box/Banks.json) | 702 | 0 | 0 | 0 | 0 |
 
 ## 业务用途（4/26 含 IP）
 
@@ -76,7 +76,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Communication](../sing-box/Communication.json) | 184 | 98 | 21 | 119 | 116 |
 | [Password Managers](../sing-box/Password%20Managers.json) | 32 | 0 | 0 | 0 | 0 |
 | [Speedtest](../sing-box/Speedtest.json) | 308 | 0 | 0 | 0 | 0 |
-| [IP Check](../sing-box/IP%20Check.json) | 1,648 | 0 | 0 | 0 | 0 |
+| [IP Check](../sing-box/IP%20Check.json) | 1,649 | 0 | 0 | 0 | 0 |
 | [Remote Control](../sing-box/Remote%20Control.json) | 7 | 0 | 0 | 0 | 0 |
 | [Browsers](../sing-box/Browsers.json) | 37 | 0 | 0 | 0 | 0 |
 | [Forums](../sing-box/Forums.json) | 112 | 0 | 0 | 0 | 0 |
@@ -85,7 +85,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Web Archive](../sing-box/Web%20Archive.json) | 18 | 0 | 0 | 0 | 0 |
 | [Containers](../sing-box/Containers.json) | 9 | 0 | 0 | 0 | 0 |
 | [Tech Media](../sing-box/Tech%20Media.json) | 25 | 0 | 0 | 0 | 0 |
-| [Finance](../sing-box/Finance.json) | 683 | 162 | 0 | 162 | 130 |
+| [Finance](../sing-box/Finance.json) | 686 | 162 | 0 | 162 | 130 |
 | [Antivirus](../sing-box/Antivirus.json) | 67 | 0 | 0 | 0 | 0 |
 | [DDNS](../sing-box/DDNS.json) | 111 | 0 | 0 | 0 | 0 |
 | [VoIP](../sing-box/VoIP.json) | 7 | 0 | 0 | 0 | 0 |
