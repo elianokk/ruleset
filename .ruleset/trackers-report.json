@@ -1,7 +1,7 @@
 {
-  "input_rules": 1358,
+  "input_rules": 1365,
   "input_types": {
-    "DOMAIN": 1347,
+    "DOMAIN": 1354,
     "DOMAIN-SUFFIX": 11,
     "DOMAIN-KEYWORD": 0,
     "DOMAIN-WILDCARD": 0,
@@ -10,7 +10,7 @@
   "removed_from_other_rulesets": 0,
   "affected_rulesets": 0,
   "removed_by_ruleset": {},
-  "domain_rules": 1358,
+  "domain_rules": 1365,
   "empty_rulesets": [],
   "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
   "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
@@ -26,7 +26,7 @@
     }
   ],
   "peter_lowe": {
-    "received": 1313,
+    "received": 1320,
     "held": [
       "c.apple.com",
       "cs.co",
@@ -38,49 +38,49 @@
     "protected": [
       "analytics.tiktok.com"
     ],
-    "covered": 1307,
-    "net_new": 1302
+    "covered": 1314,
+    "net_new": 1309
   },
   "client_coverage": {
     "Mihomo": {
       "unrepresented": [],
       "primary": "Trackers.mrs",
       "domain_only": "Trackers.mrs",
-      "mrs_domain_rules": 1358,
+      "mrs_domain_rules": 1365,
       "additional_rules": 0,
-      "total": 1358
+      "total": 1365
     },
     "Stash": {
       "unrepresented": [],
       "primary": "Trackers.mrs",
       "domain_only": "Trackers.mrs",
-      "mrs_domain_rules": 1358,
+      "mrs_domain_rules": 1365,
       "additional_rules": 0,
-      "total": 1358
+      "total": 1365
     },
     "Surge": {
       "unrepresented": [],
-      "total": 1358
+      "total": 1365
     },
     "Loon": {
       "unrepresented": [],
-      "total": 1358
+      "total": 1365
     },
     "Quantumult-X": {
       "unrepresented": [],
-      "total": 1358
+      "total": 1365
     },
     "Egern": {
       "unrepresented": [],
-      "total": 1358
+      "total": 1365
     },
     "Shadowrocket": {
       "unrepresented": [],
-      "total": 1358
+      "total": 1365
     },
     "sing-box": {
       "unrepresented": [],
-      "total": 1358
+      "total": 1365
     }
   }
 }

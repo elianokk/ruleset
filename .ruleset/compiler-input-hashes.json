@@ -11684,16 +11684,16 @@
     "output_sha256": "e8e3db41fedc4b904b0a3db7143139de7781e4210b19f3730d9437adec5ac3e6"
   },
   "Ads:Mihomo": {
-    "input": "d550ea35389dd96fb63944b4f22a294197c7ac0d5749a463d5d51bf7e253c61d",
-    "output_sha256": "2c8722d59039bcb821cb211a88b7fdd2e586f1651f4c821511ddce9c78fc79af"
+    "input": "f6aaf76a0a36124521ee3beac9e812f6f7b41c8de086d43a938e37789f62f719",
+    "output_sha256": "69451be8356c2fb156a5828de1143d23b4071044a232feedf6122964785155ff"
   },
   "Ads:Stash": {
-    "input": "d550ea35389dd96fb63944b4f22a294197c7ac0d5749a463d5d51bf7e253c61d",
-    "output_sha256": "2c8722d59039bcb821cb211a88b7fdd2e586f1651f4c821511ddce9c78fc79af"
+    "input": "f6aaf76a0a36124521ee3beac9e812f6f7b41c8de086d43a938e37789f62f719",
+    "output_sha256": "69451be8356c2fb156a5828de1143d23b4071044a232feedf6122964785155ff"
   },
   "Ads:sing-box": {
-    "input": "9c3fd1c669c6ec5b1c0c6edbec877259a0d15d5a507c022bd959014e17232f93",
-    "output_sha256": "82f6ea9f8c03f0f126b71a0904ad7c42ac376d5cf59b73a29063f5d8d30caf79"
+    "input": "acf0d25460d0cc03af5e0c67fa8c8661ddf38c398533235979898f641a66c9ce",
+    "output_sha256": "48d97f79e009ad47e71a794ea8bca0123bcdaa63002043f31ba8409dc2666fc4"
   },
   "Telemetry:Mihomo": {
     "input": "0f463a01bcb4c4a213dab15f4cb2b6faa864bf4d4e567b128baf334d980de561",
@@ -17488,16 +17488,16 @@
     "output_sha256": "c99419f583345a30f5bb5cceb0e8bc080f3a6ceda4a712afbbc68c8b9192199b"
   },
   "Trackers:Mihomo": {
-    "input": "94d0acf7a1ea66199c95d0077977cc2bfd982092ec5139339954269eb88efa06",
-    "output_sha256": "2c6d5c8325cd06655876ca1914f4bdf0beb24527d4c9d8463abbeef7dc007ba5"
+    "input": "b4ac9a8a0b12d95cab48c218238b3ecfac27c862431dbf5ba5e0c2dd1acd1c49",
+    "output_sha256": "6160bb2ffc4b95e05a17022b13c7ab9e211ec1cb988f6038e8bf54bda1235888"
   },
   "Trackers:Stash": {
-    "input": "94d0acf7a1ea66199c95d0077977cc2bfd982092ec5139339954269eb88efa06",
-    "output_sha256": "2c6d5c8325cd06655876ca1914f4bdf0beb24527d4c9d8463abbeef7dc007ba5"
+    "input": "b4ac9a8a0b12d95cab48c218238b3ecfac27c862431dbf5ba5e0c2dd1acd1c49",
+    "output_sha256": "6160bb2ffc4b95e05a17022b13c7ab9e211ec1cb988f6038e8bf54bda1235888"
   },
   "Trackers:sing-box": {
-    "input": "1c5b8654034249f92d747263c40a7b9ad71e25513e7c672b12baafff5eed0295",
-    "output_sha256": "22dc97154088c86f21af7bab45944f0445b358933f217ba0f28346318f7ffc03"
+    "input": "3a06a1ba627f75bdbb3d15bfd5d1113423fd5082ac92da60cfec8056a5868dfd",
+    "output_sha256": "a31f32ebc2eed4677bc133852901899fc113673f5dde91379b5eb2ff630e98c7"
   },
   "Analytics:Mihomo": {
     "input": "598e025ebca7541ae83cbabffdef26f5d3db9cdfb248a9659fa4cd1a3bd26309",
@@ -17548,16 +17548,16 @@
     "output_sha256": "001cb66f1062ebc2793000085a91cd927fe4ffc6ffff93c1b217ebdecfb33c5b"
   },
   "Privacy:Mihomo": {
-    "input": "94ddf42a4c7cc808391a736873ea2a357048e98ae34e3898b259ce02b719e2d3",
-    "output_sha256": "01f143519e4e905ded60ce60c8d2509bfece7bbca422772a2ac8450e4b451431"
+    "input": "322bfbc3de34e715c5db7e438a03c053c7245a1a0914092683dfd0a50d864fdf",
+    "output_sha256": "1e8e7ad6445fe7d03745f3dc6e46bf4c78d777bdb8891b67d4d16ab2ac659f58"
   },
   "Privacy:Stash": {
-    "input": "94ddf42a4c7cc808391a736873ea2a357048e98ae34e3898b259ce02b719e2d3",
-    "output_sha256": "01f143519e4e905ded60ce60c8d2509bfece7bbca422772a2ac8450e4b451431"
+    "input": "322bfbc3de34e715c5db7e438a03c053c7245a1a0914092683dfd0a50d864fdf",
+    "output_sha256": "1e8e7ad6445fe7d03745f3dc6e46bf4c78d777bdb8891b67d4d16ab2ac659f58"
   },
   "Privacy:sing-box": {
-    "input": "244aab7eb92f1ffbdd15ada9be26104b9419e883521913c2d446df7157200edb",
-    "output_sha256": "7a14ae06c0cf21f4f09054979d1de6ad5536e91eec28f22f8052ef0580fba377"
+    "input": "8dea9ac2cc6e5bac7d77ccf9c04e0b31d2e2302811365fe662473dca2e92e97f",
+    "output_sha256": "2e572e1cd85886dbaec3c4b54b0bf4a44adbe4ac281252b5281e026cf1ae1fb1"
   },
   "AWS-IP:Mihomo": {
     "input": "0430896a1d91ff96302befc11e3366b2e09faa7ed722f1619e0913acd6177ac3",

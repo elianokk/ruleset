@@ -29,22 +29,22 @@ Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型。客户端支持正�
 | pcdn | Egern | 170 | 209 | 0 |
 | pcdn | Shadowrocket | 170 | 170 | 39 |
 | pcdn | sing-box | 170 | 209 | 0 |
-| Ads | Mihomo | 4,513 | 4,518 | 0 |
-| Ads | Stash | 4,513 | 4,518 | 0 |
-| Ads | Surge | 4,513 | 4,517 | 1 |
-| Ads | Loon | 4,513 | 4,517 | 1 |
-| Ads | Quantumult X | 4,513 | 4,517 | 1 |
-| Ads | Egern | 4,513 | 4,518 | 0 |
-| Ads | Shadowrocket | 4,513 | 4,513 | 5 |
-| Ads | sing-box | 4,513 | 4,518 | 0 |
-| Trackers | Mihomo | 1,358 | 1,358 | 0 |
-| Trackers | Stash | 1,358 | 1,358 | 0 |
-| Trackers | Surge | 1,358 | 1,358 | 0 |
-| Trackers | Loon | 1,358 | 1,358 | 0 |
-| Trackers | Quantumult X | 1,358 | 1,358 | 0 |
-| Trackers | Egern | 1,358 | 1,358 | 0 |
-| Trackers | Shadowrocket | 1,358 | 1,358 | 0 |
-| Trackers | sing-box | 1,358 | 1,358 | 0 |
+| Ads | Mihomo | 4,520 | 4,525 | 0 |
+| Ads | Stash | 4,520 | 4,525 | 0 |
+| Ads | Surge | 4,520 | 4,524 | 1 |
+| Ads | Loon | 4,520 | 4,524 | 1 |
+| Ads | Quantumult X | 4,520 | 4,524 | 1 |
+| Ads | Egern | 4,520 | 4,525 | 0 |
+| Ads | Shadowrocket | 4,520 | 4,520 | 5 |
+| Ads | sing-box | 4,520 | 4,525 | 0 |
+| Trackers | Mihomo | 1,365 | 1,365 | 0 |
+| Trackers | Stash | 1,365 | 1,365 | 0 |
+| Trackers | Surge | 1,365 | 1,365 | 0 |
+| Trackers | Loon | 1,365 | 1,365 | 0 |
+| Trackers | Quantumult X | 1,365 | 1,365 | 0 |
+| Trackers | Egern | 1,365 | 1,365 | 0 |
+| Trackers | Shadowrocket | 1,365 | 1,365 | 0 |
+| Trackers | sing-box | 1,365 | 1,365 | 0 |
 | Analytics | Mihomo | 55 | 55 | 0 |
 | Analytics | Stash | 55 | 55 | 0 |
 | Analytics | Surge | 55 | 55 | 0 |
@@ -85,14 +85,14 @@ Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型。客户端支持正�
 | Hijacking | Egern | 2 | 2 | 0 |
 | Hijacking | Shadowrocket | 2 | 2 | 0 |
 | Hijacking | sing-box | 2 | 2 | 0 |
-| Privacy | Mihomo | 1,610 | 1,610 | 0 |
-| Privacy | Stash | 1,610 | 1,610 | 0 |
-| Privacy | Surge | 1,610 | 1,610 | 0 |
-| Privacy | Loon | 1,610 | 1,610 | 0 |
-| Privacy | Quantumult X | 1,610 | 1,610 | 0 |
-| Privacy | Egern | 1,610 | 1,610 | 0 |
-| Privacy | Shadowrocket | 1,610 | 1,610 | 0 |
-| Privacy | sing-box | 1,610 | 1,610 | 0 |
+| Privacy | Mihomo | 1,617 | 1,617 | 0 |
+| Privacy | Stash | 1,617 | 1,617 | 0 |
+| Privacy | Surge | 1,617 | 1,617 | 0 |
+| Privacy | Loon | 1,617 | 1,617 | 0 |
+| Privacy | Quantumult X | 1,617 | 1,617 | 0 |
+| Privacy | Egern | 1,617 | 1,617 | 0 |
+| Privacy | Shadowrocket | 1,617 | 1,617 | 0 |
+| Privacy | sing-box | 1,617 | 1,617 | 0 |
 
 ## 无法等价转换的规则
 

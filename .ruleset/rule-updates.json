@@ -5850,12 +5850,12 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Ads": {
-      "sha256": "72460fd3918f7286aca0b8574565cccc80f40c8bb07d357abf6c38e9ba91e106",
-      "updated_at_utc": "2026-12-13T15:04:27.535835+00:00"
+      "sha256": "9e1900607be3ded687076b6e0c1714a00c0f7ecdba0b911370e37aec67ca7b6f",
+      "updated_at_utc": "2026-12-14T08:40:40.901448+00:00"
     },
     "Trackers": {
-      "sha256": "7a976175f909e0a45c55c2c65b25d8f3c09d61ce0c2d45853149c3eb590c3926",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "884c7d3043bfeb9828b71fa8f3e711a76fcf5176ad8bac38ba8b9f805e435f22",
+      "updated_at_utc": "2026-12-14T08:40:40.901448+00:00"
     },
     "Analytics": {
       "sha256": "5f345ca58cb01d67d28bf4bc373a85fd8102526316f3fbf72575719d3b2dc579",
@@ -5878,8 +5878,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Privacy": {
-      "sha256": "6ecf042d0cda5445df530da3c950be27ce60a9d9e33782a65417e8740ed825ae",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "ccb988f1ae2597e1bc6de0830189318a650b872c99511c01186424484cf1e732",
+      "updated_at_utc": "2026-12-14T08:40:40.901448+00:00"
     },
     "APNs": {
       "sha256": "87bce031b635744fa79f7a4a175afe60e2ecb6098b768cd35627893abce10862",

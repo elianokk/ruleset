@@ -102,14 +102,14 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Business Allow](../sing-box/Business%20Allow.json) | 28 | 0 | 0 | 0 | 0 |
 | [pcdn](../sing-box/pcdn.json) | 170 | 0 | 0 | 0 | 0 |
-| [Ads](../sing-box/Ads.json) | 4,513 | 0 | 0 | 0 | 0 |
-| [Trackers](../sing-box/Trackers.json) | 1,358 | 0 | 0 | 0 | 0 |
+| [Ads](../sing-box/Ads.json) | 4,520 | 0 | 0 | 0 | 0 |
+| [Trackers](../sing-box/Trackers.json) | 1,365 | 0 | 0 | 0 | 0 |
 | [Analytics](../sing-box/Analytics.json) | 55 | 0 | 0 | 0 | 0 |
 | [Telemetry](../sing-box/Telemetry.json) | 243 | 0 | 0 | 0 | 0 |
 | [WinSpy](../sing-box/WinSpy.json) | 7 | 0 | 0 | 0 | 0 |
 | [HTTPDNS](../sing-box/HTTPDNS.json) | 47 | 0 | 0 | 0 | 0 |
 | [Hijacking](../sing-box/Hijacking.json) | 2 | 0 | 0 | 0 | 0 |
-| [Privacy](../sing-box/Privacy.json) | 1,610 | 0 | 0 | 0 | 0 |
+| [Privacy](../sing-box/Privacy.json) | 1,617 | 0 | 0 | 0 | 0 |
 
 ## 直连（3/3 含 IP）
 

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 1358
+# Updated: 2026/12/14
+# Rule Count: 1365
 
 host,24log.com,reject
 host,24pm-affiliation.com,reject
@@ -1064,6 +1064,7 @@ host,sprysummit.com,reject
 host,spyrep.com,reject
 host,srv.sayyac.com,reject
 host,srvtrck.com,reject
+host,sstrk.printemps.com,reject
 host,stakingsmile.com,reject
 host,stalesummer.com,reject
 host,starrynets.com,reject
@@ -1186,6 +1187,7 @@ host,tm.br.de,reject
 host,tns-counter.ru,reject
 host,toolforthought.com,reject
 host,topicspin.com,reject
+host,topsolutions.ttrk.io,reject
 host,topstats.com,reject
 host,tr.p.360.cn,reject
 host,tracecontent.com,reject
@@ -1262,14 +1264,18 @@ host,trendcounter.com,reject
 host,trialfire.com,reject
 host,trk.4ff.pro,reject
 host,trk.bc.shutterfly.com,reject
+host,trk.cultura.com,reject
+host,trk.gamebassadors.network,reject
 host,trk.pinterest.com,reject
 host,trk.techtarget.com,reject
+host,trk.verify-session.com,reject
 host,trk1.avdlink.net,reject
 host,trk42.net,reject
 host,trkm.mg.thegoodybag.co.uk,reject
 host,trkn.us,reject
 host,trkoptimizer.com,reject
 host,trkpnt.ongage.net,reject
+host,trkr.aso1.net,reject
 host,trkweb.clinch.co,reject
 host,truckstomatoes.com,reject
 host,truculentrate.com,reject
@@ -1307,6 +1313,7 @@ host,vilenexus.com,reject
 host,virtualvincent.com,reject
 host,volatilevessel.com,reject
 host,voluumtrk2.com,reject
+host,vtrk.dv.tech,reject
 host,warmafterthought.com,reject
 host,washbanana.com,reject
 host,wdfl.co,reject

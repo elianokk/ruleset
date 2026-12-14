@@ -135,14 +135,14 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | :---: | :---: | :---: | :---: |
 | Business Allow | 28 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Business%20Allow.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Business%20Allow.json) | 2026/12/12 |
 | pcdn | 170 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/pcdn.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/pcdn.json) | 2026/12/13 |
-| Ads | 4,513 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ads.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ads.json) | 2026/12/13 |
-| Trackers | 1,358 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Trackers.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Trackers.json) | 2026/12/13 |
+| Ads | 4,520 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ads.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ads.json) | 2026/12/14 |
+| Trackers | 1,365 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Trackers.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Trackers.json) | 2026/12/14 |
 | Analytics | 55 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Analytics.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Analytics.json) | 2026/12/13 |
 | Telemetry | 243 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Telemetry.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Telemetry.json) | 2026/12/13 |
 | WinSpy | 7 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WinSpy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WinSpy.json) | 2026/12/13 |
 | HTTPDNS | 47 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HTTPDNS.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HTTPDNS.json) | 2026/12/13 |
 | Hijacking | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hijacking.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hijacking.json) | 2026/12/13 |
-| Privacy | 1,610 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Privacy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Privacy.json) | 2026/12/13 |
+| Privacy | 1,617 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Privacy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Privacy.json) | 2026/12/14 |
 
 [DNS 加速清单与异常应答过滤](../DNS/README.md) 仅用于解析设置。
 

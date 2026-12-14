@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 1610
+# Updated: 2026/12/14
+# Rule Count: 1617
 
 domain_set:
   - 24log.com
@@ -1130,6 +1130,7 @@ domain_set:
   - srv.sayyac.com
   - srvtrck.com
   - ssl-google-analytics.l.google.com
+  - sstrk.printemps.com
   - stakingsmile.com
   - stalesummer.com
   - starrynets.com
@@ -1259,6 +1260,7 @@ domain_set:
   - tns-counter.ru
   - toolforthought.com
   - topicspin.com
+  - topsolutions.ttrk.io
   - topstats.com
   - tr.p.360.cn
   - tracecontent.com
@@ -1336,14 +1338,18 @@ domain_set:
   - trialfire.com
   - trk.4ff.pro
   - trk.bc.shutterfly.com
+  - trk.cultura.com
+  - trk.gamebassadors.network
   - trk.pinterest.com
   - trk.techtarget.com
+  - trk.verify-session.com
   - trk1.avdlink.net
   - trk42.net
   - trkm.mg.thegoodybag.co.uk
   - trkn.us
   - trkoptimizer.com
   - trkpnt.ongage.net
+  - trkr.aso1.net
   - trkweb.clinch.co
   - truckstomatoes.com
   - truculentrate.com
@@ -1382,6 +1388,7 @@ domain_set:
   - virtualvincent.com
   - volatilevessel.com
   - voluumtrk2.com
+  - vtrk.dv.tech
   - warmafterthought.com
   - washbanana.com
   - wdfl.co

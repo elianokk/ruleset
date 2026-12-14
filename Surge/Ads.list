@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 4517
+# Updated: 2026/12/14
+# Rule Count: 4524
 
 DOMAIN,1-1ads.com
 DOMAIN,101com.com
@@ -3003,6 +3003,7 @@ DOMAIN,srvmath.com
 DOMAIN,srvtrck.com
 DOMAIN,srwww1.com
 DOMAIN,sskzlabs.com
+DOMAIN,sstrk.printemps.com
 DOMAIN,st.dynamicyield.com
 DOMAIN,stack-sonar.com
 DOMAIN,stackadapt.com
@@ -3221,6 +3222,7 @@ DOMAIN,toplista.mw.hu
 DOMAIN,toplistcity.com
 DOMAIN,topsir.com
 DOMAIN,topsites.com.br
+DOMAIN,topsolutions.ttrk.io
 DOMAIN,topstats.com
 DOMAIN,totemcash.com
 DOMAIN,touchclarity.com
@@ -3321,14 +3323,18 @@ DOMAIN,triplelift.com
 DOMAIN,triptease.io
 DOMAIN,trk.4ff.pro
 DOMAIN,trk.bc.shutterfly.com
+DOMAIN,trk.cultura.com
+DOMAIN,trk.gamebassadors.network
 DOMAIN,trk.pinterest.com
 DOMAIN,trk.techtarget.com
+DOMAIN,trk.verify-session.com
 DOMAIN,trk1.avdlink.net
 DOMAIN,trk42.net
 DOMAIN,trkm.mg.thegoodybag.co.uk
 DOMAIN,trkn.us
 DOMAIN,trkoptimizer.com
 DOMAIN,trkpnt.ongage.net
+DOMAIN,trkr.aso1.net
 DOMAIN,trkweb.clinch.co
 DOMAIN,trmit.com
 DOMAIN,truckstomatoes.com
@@ -3429,6 +3435,7 @@ DOMAIN,voluum.com
 DOMAIN,voluumtrk2.com
 DOMAIN,vrs.cz
 DOMAIN,vtracy.de
+DOMAIN,vtrk.dv.tech
 DOMAIN,vungle.com
 DOMAIN,w55c.net
 DOMAIN,wa.and.co.uk

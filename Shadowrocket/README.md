@@ -135,14 +135,14 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | :---: | :---: | :---: | :---: |
 | Business Allow | 28 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Business%20Allow.list) | 2026/12/12 |
 | pcdn | 170 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/pcdn.list) | 2026/12/13 |
-| Ads | 4,513 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ads.list) | 2026/12/13 |
-| Trackers | 1,358 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Trackers.list) | 2026/12/13 |
+| Ads | 4,520 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ads.list) | 2026/12/14 |
+| Trackers | 1,365 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Trackers.list) | 2026/12/14 |
 | Analytics | 55 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Analytics.list) | 2026/12/13 |
 | Telemetry | 243 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Telemetry.list) | 2026/12/13 |
 | WinSpy | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/WinSpy.list) | 2026/12/13 |
 | HTTPDNS | 47 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/HTTPDNS.list) | 2026/12/13 |
 | Hijacking | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Hijacking.list) | 2026/12/13 |
-| Privacy | 1,610 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Privacy.list) | 2026/12/13 |
+| Privacy | 1,617 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Privacy.list) | 2026/12/14 |
 
 [DNS 加速清单与异常应答过滤](../DNS/README.md) 仅用于解析设置。
 

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 1610
+# Updated: 2026/12/14
+# Rule Count: 1617
 
 DOMAIN,24log.com
 DOMAIN,24pm-affiliation.com
@@ -1129,6 +1129,7 @@ DOMAIN,srch-telemeter10.g.smailru.net
 DOMAIN,srv.sayyac.com
 DOMAIN,srvtrck.com
 DOMAIN,ssl-google-analytics.l.google.com
+DOMAIN,sstrk.printemps.com
 DOMAIN,stakingsmile.com
 DOMAIN,stalesummer.com
 DOMAIN,starrynets.com
@@ -1258,6 +1259,7 @@ DOMAIN,tm.br.de
 DOMAIN,tns-counter.ru
 DOMAIN,toolforthought.com
 DOMAIN,topicspin.com
+DOMAIN,topsolutions.ttrk.io
 DOMAIN,topstats.com
 DOMAIN,tr.p.360.cn
 DOMAIN,tracecontent.com
@@ -1335,14 +1337,18 @@ DOMAIN,trendcounter.com
 DOMAIN,trialfire.com
 DOMAIN,trk.4ff.pro
 DOMAIN,trk.bc.shutterfly.com
+DOMAIN,trk.cultura.com
+DOMAIN,trk.gamebassadors.network
 DOMAIN,trk.pinterest.com
 DOMAIN,trk.techtarget.com
+DOMAIN,trk.verify-session.com
 DOMAIN,trk1.avdlink.net
 DOMAIN,trk42.net
 DOMAIN,trkm.mg.thegoodybag.co.uk
 DOMAIN,trkn.us
 DOMAIN,trkoptimizer.com
 DOMAIN,trkpnt.ongage.net
+DOMAIN,trkr.aso1.net
 DOMAIN,trkweb.clinch.co
 DOMAIN,truckstomatoes.com
 DOMAIN,truculentrate.com
@@ -1381,6 +1387,7 @@ DOMAIN,vilenexus.com
 DOMAIN,virtualvincent.com
 DOMAIN,volatilevessel.com
 DOMAIN,voluumtrk2.com
+DOMAIN,vtrk.dv.tech
 DOMAIN,warmafterthought.com
 DOMAIN,washbanana.com
 DOMAIN,wdfl.co

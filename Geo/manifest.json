@@ -221,21 +221,21 @@
     "GeoSite.dat": {
       "source": "repository rules with native attributes and selected Loyalsoldier groups",
       "source_url": "https://github.com/elianokk/ruleset",
-      "version": "683279087f493be0",
+      "version": "8c4751618e71bdca",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
-        "tag": "202612122204",
-        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612122204/geosite.dat",
-        "sha256": "eebe2743c40a65d3197f272c853bfd48cde5a4b86fb40f0d6c55ec3ad46b23cb"
+        "tag": "202612132204",
+        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612132204/geosite.dat",
+        "sha256": "61fbf109bab87f69b73d0afe40b40776945e51bbab8193e1fd794de344bb38e0"
       },
       "v2fly_commit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
-      "sha256": "683279087f493be0b3b01aae1d087a49196da5883d730ab2be29ac380ac49b0f",
-      "size": 4406709,
+      "sha256": "8c4751618e71bdca97fed60f1405a9aebec870bd951267567effd82fb7888935",
+      "size": 4407381,
       "validation": {
         "service_and_category_groups": 1476,
         "client_groups": 1471,
-        "domain_records": 228731,
+        "domain_records": 228759,
         "native_attributes": {
           "!cn": 115,
           "ads": 3384,

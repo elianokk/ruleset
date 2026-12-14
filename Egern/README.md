@@ -135,14 +135,14 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | :---: | :---: | :---: | :---: |
 | Business Allow | 28 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Business%20Allow.yaml) | 2026/12/12 |
 | pcdn | 170 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/pcdn.yaml) | 2026/12/13 |
-| Ads | 4,513 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ads.yaml) | 2026/12/13 |
-| Trackers | 1,358 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Trackers.yaml) | 2026/12/13 |
+| Ads | 4,520 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ads.yaml) | 2026/12/14 |
+| Trackers | 1,365 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Trackers.yaml) | 2026/12/14 |
 | Analytics | 55 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Analytics.yaml) | 2026/12/13 |
 | Telemetry | 243 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Telemetry.yaml) | 2026/12/13 |
 | WinSpy | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/WinSpy.yaml) | 2026/12/13 |
 | HTTPDNS | 47 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/HTTPDNS.yaml) | 2026/12/13 |
 | Hijacking | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Hijacking.yaml) | 2026/12/13 |
-| Privacy | 1,610 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Privacy.yaml) | 2026/12/13 |
+| Privacy | 1,617 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Privacy.yaml) | 2026/12/14 |
 
 [DNS 加速清单与异常应答过滤](../DNS/README.md) 仅用于解析设置。
 

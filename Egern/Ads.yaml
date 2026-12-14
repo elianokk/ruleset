@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 4518
+# Updated: 2026/12/14
+# Rule Count: 4525
 
 domain_set:
   - 1-1ads.com
@@ -3004,6 +3004,7 @@ domain_set:
   - srvtrck.com
   - srwww1.com
   - sskzlabs.com
+  - sstrk.printemps.com
   - st.dynamicyield.com
   - stack-sonar.com
   - stackadapt.com
@@ -3222,6 +3223,7 @@ domain_set:
   - toplistcity.com
   - topsir.com
   - topsites.com.br
+  - topsolutions.ttrk.io
   - topstats.com
   - totemcash.com
   - touchclarity.com
@@ -3322,14 +3324,18 @@ domain_set:
   - triptease.io
   - trk.4ff.pro
   - trk.bc.shutterfly.com
+  - trk.cultura.com
+  - trk.gamebassadors.network
   - trk.pinterest.com
   - trk.techtarget.com
+  - trk.verify-session.com
   - trk1.avdlink.net
   - trk42.net
   - trkm.mg.thegoodybag.co.uk
   - trkn.us
   - trkoptimizer.com
   - trkpnt.ongage.net
+  - trkr.aso1.net
   - trkweb.clinch.co
   - trmit.com
   - truckstomatoes.com
@@ -3430,6 +3436,7 @@ domain_set:
   - voluumtrk2.com
   - vrs.cz
   - vtracy.de
+  - vtrk.dv.tech
   - vungle.com
   - w55c.net
   - wa.and.co.uk

@@ -135,14 +135,14 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | :---: | :---: | :---: | :---: |
 | Business Allow | 28 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Business%20Allow.mrs) | 2026/12/12 |
 | pcdn | 170 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/pcdn.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/pcdn.mrs) | 2026/12/13 |
-| Ads | 4,513 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ads.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ads.mrs) | 2026/12/13 |
-| Trackers | 1,358 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Trackers.mrs) | 2026/12/13 |
+| Ads | 4,520 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ads.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ads.mrs) | 2026/12/14 |
+| Trackers | 1,365 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Trackers.mrs) | 2026/12/14 |
 | Analytics | 55 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Analytics.mrs) | 2026/12/13 |
 | Telemetry | 243 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Telemetry.mrs) | 2026/12/13 |
 | WinSpy | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WinSpy.mrs) | 2026/12/13 |
 | HTTPDNS | 47 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/HTTPDNS.mrs) | 2026/12/13 |
 | Hijacking | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Hijacking.mrs) | 2026/12/13 |
-| Privacy | 1,610 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Privacy.mrs) | 2026/12/13 |
+| Privacy | 1,617 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Privacy.mrs) | 2026/12/14 |
 
 [DNS 加速清单与异常应答过滤](../DNS/README.md) 仅用于解析设置。
 

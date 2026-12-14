@@ -456,14 +456,14 @@
     "pt": "pt-plugins/PT-depiler",
     "commit": "64a10e9aa1e5b7a364facd7f427097b894656d34",
     "counts": {
-      "ads": 3575,
-      "trackers": 1313,
+      "ads": 3582,
+      "trackers": 1320,
       "sites": 256,
       "site_hosts": 327
     },
     "sha256": {
-      "peter-lowe.hosts": "6b7df7fa2785a7927c9f77fdc30abc3dc294a00e6d233cebdf7fe6fc11e3858b",
-      "peter-lowe-tracking.hosts": "c6006e49b9834451b11536d4cc4fdad19c5354fc31a52e8e933540568b0e568c",
+      "peter-lowe.hosts": "01dd382512a4b53e7fe09073ac9f90fb0cd9131b31d701aa982c8415ca3680e0",
+      "peter-lowe-tracking.hosts": "8035679ee79579aa32fe0eb2a38de1a87bc56725cc3e62ca7c60887a75f60d61",
       "pt-sites.json": "437286527fe20d5ea3f93cf370f1ce5acc3a5a4fdd49ab400d4808f97398fb12"
     }
   },
@@ -482,10 +482,10 @@
       "wholefoodsmarket"
     ]
   },
-  "classification": "rebuilt",
+  "classification": "reused-unchanged",
   "manual_review_decisions": 13,
-  "event": "push",
-  "run_id": "49150274373",
+  "event": "schedule",
+  "run_id": "49246279802",
   "run_attempt": "1",
   "new_category_tags": [],
   "dnsmasq": {

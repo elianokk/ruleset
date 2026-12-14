@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-13T19:03:07.095571+00:00",
+  "built_at_utc": "2026-12-14T08:40:40.901448+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -9,12 +9,12 @@
     "invalid_preview": [],
     "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.txt",
     "sha256": "bf38404783a2860e386c53e36ebb915a4c2a21121e6c92e75469a7d4c8b45a92",
-    "fetched_at": "2026-12-13T18:59:49.711007+00:00",
+    "fetched_at": "2026-12-14T08:40:16.308038+00:00",
     "mode": "cached"
   },
   "source_valid_domain_count": 44611,
-  "event": "push",
-  "github_run_id": "49150274373",
+  "event": "schedule",
+  "github_run_id": "49246279802",
   "github_run_attempt": "1",
   "added_to_China_Native": 44543,
   "foreign_direct_preserved_count": 11,
@@ -6322,9 +6322,9 @@
       }
     },
     "Ads": {
-      "input_rules": 4518,
+      "input_rules": 4525,
       "input_types": {
-        "DOMAIN": 3569,
+        "DOMAIN": 3576,
         "DOMAIN-SUFFIX": 944,
         "DOMAIN-KEYWORD": 0,
         "DOMAIN-WILDCARD": 4,
@@ -6529,7 +6529,7 @@
           "total": 2
         }
       },
-      "domain_rules": 4513,
+      "domain_rules": 4520,
       "empty_rulesets": [],
       "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
       "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
@@ -7265,7 +7265,7 @@
         }
       ],
       "peter_lowe": {
-        "received": 3575,
+        "received": 3582,
         "held": [
           "ads.bing.com",
           "ads.linkedin.com",
@@ -7284,8 +7284,8 @@
         ],
         "already_covered": 156,
         "protected": [],
-        "covered": 3561,
-        "net_new": 3405
+        "covered": 3568,
+        "net_new": 3412
       },
       "source_attribute": "@ads",
       "upstream_raw_records": 845,
@@ -7299,39 +7299,39 @@
           "unrepresented": [],
           "primary": "Ads.yaml",
           "domain_only": "Ads.mrs",
-          "mrs_domain_rules": 4513,
+          "mrs_domain_rules": 4520,
           "additional_rules": 5,
-          "total": 4518
+          "total": 4525
         },
         "Stash": {
           "unrepresented": [],
           "primary": "Ads.yaml",
           "domain_only": "Ads.mrs",
-          "mrs_domain_rules": 4513,
+          "mrs_domain_rules": 4520,
           "additional_rules": 5,
-          "total": 4518
+          "total": 4525
         },
         "Surge": {
           "unrepresented": [
             "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
           ],
-          "total": 4517
+          "total": 4524
         },
         "Loon": {
           "unrepresented": [
             "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
           ],
-          "total": 4517
+          "total": 4524
         },
         "Quantumult-X": {
           "unrepresented": [
             "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
           ],
-          "total": 4517
+          "total": 4524
         },
         "Egern": {
           "unrepresented": [],
-          "total": 4518
+          "total": 4525
         },
         "Shadowrocket": {
           "unrepresented": [
@@ -7341,18 +7341,18 @@
             "DOMAIN-WILDCARD,*pangolin.snssdk.com",
             "DOMAIN-WILDCARD,*video-cn.snssdk.com"
           ],
-          "total": 4513
+          "total": 4520
         },
         "sing-box": {
           "unrepresented": [],
-          "total": 4518
+          "total": 4525
         }
       }
     },
     "Trackers": {
-      "input_rules": 1358,
+      "input_rules": 1365,
       "input_types": {
-        "DOMAIN": 1347,
+        "DOMAIN": 1354,
         "DOMAIN-SUFFIX": 11,
         "DOMAIN-KEYWORD": 0,
         "DOMAIN-WILDCARD": 0,
@@ -7361,7 +7361,7 @@
       "removed_from_other_rulesets": 0,
       "affected_rulesets": 0,
       "removed_by_ruleset": {},
-      "domain_rules": 1358,
+      "domain_rules": 1365,
       "empty_rulesets": [],
       "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
       "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
@@ -7377,7 +7377,7 @@
         }
       ],
       "peter_lowe": {
-        "received": 1313,
+        "received": 1320,
         "held": [
           "c.apple.com",
           "cs.co",
@@ -7389,49 +7389,49 @@
         "protected": [
           "analytics.tiktok.com"
         ],
-        "covered": 1307,
-        "net_new": 1302
+        "covered": 1314,
+        "net_new": 1309
       },
       "client_coverage": {
         "Mihomo": {
           "unrepresented": [],
           "primary": "Trackers.mrs",
           "domain_only": "Trackers.mrs",
-          "mrs_domain_rules": 1358,
+          "mrs_domain_rules": 1365,
           "additional_rules": 0,
-          "total": 1358
+          "total": 1365
         },
         "Stash": {
           "unrepresented": [],
           "primary": "Trackers.mrs",
           "domain_only": "Trackers.mrs",
-          "mrs_domain_rules": 1358,
+          "mrs_domain_rules": 1365,
           "additional_rules": 0,
-          "total": 1358
+          "total": 1365
         },
         "Surge": {
           "unrepresented": [],
-          "total": 1358
+          "total": 1365
         },
         "Loon": {
           "unrepresented": [],
-          "total": 1358
+          "total": 1365
         },
         "Quantumult-X": {
           "unrepresented": [],
-          "total": 1358
+          "total": 1365
         },
         "Egern": {
           "unrepresented": [],
-          "total": 1358
+          "total": 1365
         },
         "Shadowrocket": {
           "unrepresented": [],
-          "total": 1358
+          "total": 1365
         },
         "sing-box": {
           "unrepresented": [],
-          "total": 1358
+          "total": 1365
         }
       }
     },
@@ -7869,9 +7869,9 @@
       }
     },
     "Privacy": {
-      "input_rules": 1610,
+      "input_rules": 1617,
       "input_types": {
-        "DOMAIN": 1422,
+        "DOMAIN": 1429,
         "DOMAIN-SUFFIX": 188,
         "DOMAIN-KEYWORD": 0,
         "DOMAIN-WILDCARD": 0,
@@ -7880,7 +7880,7 @@
       "removed_from_other_rulesets": 0,
       "affected_rulesets": 0,
       "removed_by_ruleset": {},
-      "domain_rules": 1610,
+      "domain_rules": 1617,
       "empty_rulesets": [],
       "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
       "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
@@ -7908,41 +7908,41 @@
           "unrepresented": [],
           "primary": "Privacy.mrs",
           "domain_only": "Privacy.mrs",
-          "mrs_domain_rules": 1610,
+          "mrs_domain_rules": 1617,
           "additional_rules": 0,
-          "total": 1610
+          "total": 1617
         },
         "Stash": {
           "unrepresented": [],
           "primary": "Privacy.mrs",
           "domain_only": "Privacy.mrs",
-          "mrs_domain_rules": 1610,
+          "mrs_domain_rules": 1617,
           "additional_rules": 0,
-          "total": 1610
+          "total": 1617
         },
         "Surge": {
           "unrepresented": [],
-          "total": 1610
+          "total": 1617
         },
         "Loon": {
           "unrepresented": [],
-          "total": 1610
+          "total": 1617
         },
         "Quantumult-X": {
           "unrepresented": [],
-          "total": 1610
+          "total": 1617
         },
         "Egern": {
           "unrepresented": [],
-          "total": 1610
+          "total": 1617
         },
         "Shadowrocket": {
           "unrepresented": [],
-          "total": 1610
+          "total": 1617
         },
         "sing-box": {
           "unrepresented": [],
-          "total": 1610
+          "total": 1617
         }
       }
     }
@@ -7950,10 +7950,10 @@
   "network": {
     "commit": "64a10e9aa1e5b7a364facd7f427097b894656d34",
     "counts": {
-      "ads": 3575,
+      "ads": 3582,
       "site_hosts": 327,
       "sites": 256,
-      "trackers": 1313
+      "trackers": 1320
     },
     "feeds": {
       "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1",
@@ -7961,8 +7961,8 @@
     },
     "pt": "pt-plugins/PT-depiler",
     "sha256": {
-      "peter-lowe-tracking.hosts": "c6006e49b9834451b11536d4cc4fdad19c5354fc31a52e8e933540568b0e568c",
-      "peter-lowe.hosts": "6b7df7fa2785a7927c9f77fdc30abc3dc294a00e6d233cebdf7fe6fc11e3858b",
+      "peter-lowe-tracking.hosts": "8035679ee79579aa32fe0eb2a38de1a87bc56725cc3e62ca7c60887a75f60d61",
+      "peter-lowe.hosts": "01dd382512a4b53e7fe09073ac9f90fb0cd9131b31d701aa982c8415ca3680e0",
       "pt-sites.json": "437286527fe20d5ea3f93cf370f1ce5acc3a5a4fdd49ab400d4808f97398fb12"
     }
   },
@@ -8031,7 +8031,7 @@
     "source_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/188fad39574a1f2b200f99810cba4b599821fec2/text/cn.txt",
     "repository": "https://github.com/Loyalsoldier/geoip",
     "commit": "188fad39574a1f2b200f99810cba4b599821fec2",
-    "fetched_at_utc": "2026-12-13T18:59:50.524961+00:00",
+    "fetched_at_utc": "2026-12-14T08:40:17.060075+00:00",
     "mode": "cached"
   },
   "platform_ip_sources": [
@@ -8045,7 +8045,7 @@
       "upstream_sha256": {
         "https://support.apple.com/en-us/101555": "cd0e6b048f6e5f8e6d11daccf6cc53a2f07f72bdf29fcb83c7be2a89b1dbc3fa"
       },
-      "fetched_at_utc": "2026-12-13T18:59:50.755468+00:00",
+      "fetched_at_utc": "2026-12-14T08:40:17.235332+00:00",
       "mode": "cached"
     },
     {
@@ -8058,7 +8058,7 @@
       "upstream_sha256": {
         "https://support.apple.com/en-us/102266": "0a610d3a3f4bcf29c7940c86251ffdc0d37eccae9ae3d757de3b72162b4adf87"
       },
-      "fetched_at_utc": "2026-12-13T18:59:50.856377+00:00",
+      "fetched_at_utc": "2026-12-14T08:40:17.824740+00:00",
       "mode": "cached"
     },
     {
@@ -8071,7 +8071,7 @@
       "upstream_sha256": {
         "https://developer.apple.com/documentation/applepayontheweb/setting-up-your-server.md": "7a0f0d473498a61e3c8cf942947e6d187b85c98e7cce0f46c035b21a6bcda15b"
       },
-      "fetched_at_utc": "2026-12-13T18:59:51.017428+00:00",
+      "fetched_at_utc": "2026-12-14T08:40:17.997154+00:00",
       "mode": "cached"
     },
     {
@@ -8082,10 +8082,10 @@
       "count": 398,
       "sha256": "01e06f2b92ba6f14b988173e7546e66fab04072d2d25f3bffd43415fbf72734e",
       "upstream_sha256": {
-        "https://www.gstatic.com/ipranges/goog.json": "f0f3c60b71e678d598e4646838fde7edb3ceed902de6048eadc645205e1735bc",
-        "https://www.gstatic.com/ipranges/cloud.json": "55d37bcb7428f904991ec4e52b5887373def3c91f06b3bc147ed50dc74359475"
+        "https://www.gstatic.com/ipranges/goog.json": "6029309171cd997e10abae670fcd6f8072ef8441d5af642df3bcfb6ea63f43c6",
+        "https://www.gstatic.com/ipranges/cloud.json": "94282cebcddd5176cd050778fd2164353545652237f6b09eafd9dfc2dc60777d"
       },
-      "fetched_at_utc": "2026-12-13T18:59:51.283965+00:00",
+      "fetched_at_utc": "2026-12-14T08:40:18.265995+00:00",
       "mode": "cached"
     },
     {
@@ -8096,9 +8096,9 @@
       "count": 6,
       "sha256": "ef063dbeb2ad5579bf469a0bd96fc9844e256a871c2d8e30e7e22b4027813e00",
       "upstream_sha256": {
-        "https://support.google.com/a/answer/1279090?hl=en": "315169a7b35e8378bb93c3d4a03ee3b90c18c91d35ff3cfc34262c0daa48800b"
+        "https://support.google.com/a/answer/1279090?hl=en": "4993b47313c8962d74a38b686878b0a9e459f46006800c4c92e07efa5864b6e9"
       },
-      "fetched_at_utc": "2026-12-13T18:59:51.984267+00:00",
+      "fetched_at_utc": "2026-12-14T08:40:18.776142+00:00",
       "mode": "cached"
     },
     {
@@ -8109,9 +8109,9 @@
       "count": 2,
       "sha256": "b379324df27ca9e46580d31ae625b8a728e98cee1629d89ec07da050b2856525",
       "upstream_sha256": {
-        "https://ip-ranges.amazonaws.com/ip-ranges.json": "06f027bf7d983ee02e59c9dd33df8498cb5e75d4969690d20a150ae158815f5c"
+        "https://ip-ranges.amazonaws.com/ip-ranges.json": "4fb13b2a66717f527b9bfaf132c85286948a31c8fa5cdefa35bde682b2fd160d"
       },
-      "fetched_at_utc": "2026-12-13T18:59:52.314035+00:00",
+      "fetched_at_utc": "2026-12-14T08:40:19.010516+00:00",
       "mode": "cached"
     },
     {
@@ -8124,7 +8124,7 @@
       "upstream_sha256": {
         "https://api.github.com/meta": "f24e2e0bacac9ea39884d6afc3973cfbe4f403d4b6553248b6a8ff60f60b4c54"
       },
-      "fetched_at_utc": "2026-12-13T18:59:52.754106+00:00",
+      "fetched_at_utc": "2026-12-14T08:40:19.361158+00:00",
       "mode": "cached"
     },
     {
@@ -8137,7 +8137,7 @@
       "upstream_sha256": {
         "https://endpoints.office.com/endpoints/worldwide?clientrequestid=8b2058b0-d2e6-4544-a586-3ad2c108284c": "d63de88775d1f5556ea36e8891beef8cd79b27500600849e7d6888f9fb62bf1c"
       },
-      "fetched_at_utc": "2026-12-13T18:59:52.997516+00:00",
+      "fetched_at_utc": "2026-12-14T08:40:19.496218+00:00",
       "mode": "cached"
     },
     {
@@ -8150,7 +8150,7 @@
       "upstream_sha256": {
         "https://ip-ranges.atlassian.com/": "848c40afbe4f171cd5773f50e386530d0f067f5463a334d5e74e5e6e54b950b7"
       },
-      "fetched_at_utc": "2026-12-13T18:59:53.419397+00:00",
+      "fetched_at_utc": "2026-12-14T08:40:19.757066+00:00",
       "mode": "cached"
     },
     {
@@ -8161,9 +8161,9 @@
       "count": 37,
       "sha256": "ac9b1d875756f260f539e494f19ff57278c80996a8e5e37462e98aa60a655609",
       "upstream_sha256": {
-        "https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services": "1274c97e939cfc4441458eb7abeda1259cdbc2c76e37b1d9e52cf320bd1787ee"
+        "https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services": "c78b857b78902263989f87c01d17c309273c1137cbcc06a83c365a2a525f2c4c"
       },
-      "fetched_at_utc": "2026-12-13T18:59:54.135577+00:00",
+      "fetched_at_utc": "2026-12-14T08:40:20.456841+00:00",
       "mode": "cached"
     },
     {
@@ -8176,7 +8176,7 @@
       "upstream_sha256": {
         "https://assets.zoom.us/docs/ipranges/ZoomMeetings.txt": "2aac4c5fff85d6f91a3b9de14205c1e18e70f2dcf57761a2f4feaf0d7b6c81d7"
       },
-      "fetched_at_utc": "2026-12-13T18:59:54.257060+00:00",
+      "fetched_at_utc": "2026-12-14T08:40:20.542379+00:00",
       "mode": "cached"
     },
     {
@@ -8189,7 +8189,7 @@
       "upstream_sha256": {
         "https://assets.zoom.us/docs/ipranges/ZoomMeetings-IPv6.txt": "c262a1a2c13eec27294f44f9e2b7f2c0ae1c76cb1ffb856cec241d2e28103b98"
       },
-      "fetched_at_utc": "2026-12-13T18:59:54.354826+00:00",
+      "fetched_at_utc": "2026-12-14T08:40:20.613905+00:00",
       "mode": "cached"
     },
     {
@@ -8200,9 +8200,9 @@
       "count": 3,
       "sha256": "cef62db765c56086d514e7d6029c438bf60bac8d4b41300eea93a4c1f6db3bd6",
       "upstream_sha256": {
-        "https://platform.claude.com/docs/en/api/ip-addresses": "bdc1a395f2abf24ca534509109a53dbdd14986df07502beb49141d76df4b0f1f"
+        "https://platform.claude.com/docs/en/api/ip-addresses": "2e5ca490981725f61f828f44a6c7551a942df1632627549ae467663aa61abb05"
       },
-      "fetched_at_utc": "2026-12-13T18:59:54.621067+00:00",
+      "fetched_at_utc": "2026-12-14T08:40:20.872404+00:00",
       "mode": "cached"
     },
     {
@@ -8215,7 +8215,7 @@
       "upstream_sha256": {
         "https://core.telegram.org/resources/cidr.txt": "3ecd072cedf72eceee6961b18a51e37f905d5ce4a656a5d24cf5fea63e6ec651"
       },
-      "fetched_at_utc": "2026-12-13T18:59:54.999206+00:00",
+      "fetched_at_utc": "2026-12-14T08:40:21.230520+00:00",
       "mode": "cached"
     },
     {
@@ -8228,7 +8228,7 @@
       "upstream_sha256": {
         "https://stripe.com/files/ips/ips_api.json": "fc3ebadcacdcd175d12e2e7cc204b6fe129fb40ddbaed854c68404171eb1beb3"
       },
-      "fetched_at_utc": "2026-12-13T18:59:55.187075+00:00",
+      "fetched_at_utc": "2026-12-14T08:40:21.359167+00:00",
       "mode": "cached"
     }
   ],
@@ -11574,8 +11574,8 @@
     "sing-box": ".srs"
   },
   "compiled_this_run": {
-    "mrs": 0,
-    "srs": 0
+    "mrs": 3,
+    "srs": 3
   },
   "retained_source_removed_domains": 0,
   "life_cycle_policy": {
@@ -73153,13 +73153,13 @@
         "Ads"
       ],
       "routing": "reject",
-      "exact_count": 3569,
+      "exact_count": 3576,
       "suffix_count": 944,
-      "domain_count": 4513,
+      "domain_count": 4520,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 4513,
+      "total": 4520,
       "client_artifacts": {
         "Mihomo": [
           "Ads.mrs",
@@ -73197,13 +73197,13 @@
         "Trackers"
       ],
       "routing": "reject",
-      "exact_count": 1347,
+      "exact_count": 1354,
       "suffix_count": 11,
-      "domain_count": 1358,
+      "domain_count": 1365,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 1358,
+      "total": 1365,
       "client_artifacts": {
         "Mihomo": [
           "Trackers.mrs"
@@ -73449,13 +73449,13 @@
         "Privacy"
       ],
       "routing": "reject",
-      "exact_count": 1422,
+      "exact_count": 1429,
       "suffix_count": 188,
-      "domain_count": 1610,
+      "domain_count": 1617,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 1610,
+      "total": 1617,
       "client_artifacts": {
         "Mihomo": [
           "Privacy.mrs"

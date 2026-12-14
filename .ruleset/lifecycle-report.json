@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
   "timezone": "Asia/Singapore",
-  "event": "push",
-  "run_id": "49150274373",
+  "event": "schedule",
+  "run_id": "49246279802",
   "run_attempt": "1",
   "tracked_domains": 48517,
   "tracked_ips": 0,
@@ -19,13 +19,13 @@
     }
   },
   "probe_skipped_for_resolver_failure": false,
-  "due": 3071,
-  "probed": 3071,
+  "due": 0,
+  "probed": 0,
   "backlog": 0,
   "outcomes": {
-    "success": 8,
-    "fail": 1411,
-    "inconclusive": 1652
+    "success": 0,
+    "fail": 0,
+    "inconclusive": 0
   },
   "temporary_records": 48517,
   "dead_records": 0,
