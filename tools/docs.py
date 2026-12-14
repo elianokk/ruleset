@@ -628,8 +628,10 @@ def client_readme(build, client):
              '按 `Ctrl+F`（Mac 用 `⌘F`）搜索规则名，按 `Enter` 跳到下一处匹配。']
     if client == 'Quantumult-X':
         lines.append('[Quantumult X 订阅示例](订阅示例.conf)')
+        lines.append('AI Intl 默认使用 `proxy`。如需直连混元国内入口，请把 Tencent Hunyuan 放在 AI Intl 前，保留文件内的策略，不设置 `force-policy`。')
     lines += ['## 🌐 八类汇总',
               table(build, [n for n, _, _ in MAIN], descriptions={n: d for n, _, d in MAIN}, client=client, client_page=True),
+              'AI Intl 也包含混元等平台的国内和共享入口。与 China 或 China-Native 重叠时，排在前面的规则生效。',
               '## 🏷️ 品牌订阅',
               table(build, BRAND_NAMES,
                     descriptions=brand_descriptions(build),
@@ -706,6 +708,14 @@ def compatibility(build):
         primary = '提供 YAML 时使用完整 YAML，其余使用 MRS' if c in {'Mihomo', 'Stash'} else ('SRS / JSON' if c == 'sing-box' else ext)
         lines.append(f'| {label(c)} | {ext}' + (' / .json' if c == 'sing-box' else '') + f' | {primary} |')
     lines += ['Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型。客户端支持正则表达式时，构建工具会把通配符转成带锚点的正则表达式。Surge、Loon 和 Quantumult X 只接收能等价转换的通配符。Shadowrocket 使用已确认支持的通用语法。',
+              '## AI 订阅迁移',
+              '如果你用的是下表中的原订阅，请到对应的客户端页面复制新链接。使用 GeoSite 时，请改用表中的新分组名。',
+              '| 原订阅 | 新订阅 | 新 GeoSite 分组 | 覆盖范围 |', '| --- | --- | --- | --- |',
+              '| Qwen Intl | Alibaba AI Intl | `ALIBABA-AI-INTL` | 通义千问与阿里云 Model Studio 的国际入口 |',
+              '| ByteDance AI Intl | ByteDance AI | `BYTEDANCE-AI` | 原国际服务、BytePlus ModelArk 和 Seed 共享入口 |',
+              'Tencent Hunyuan 和 Kling AI 沿用原链接，匹配范围有所扩大。混元新增国际和共享接口，可灵新增 `kling.ai`。Baidu AI 收录文心和千帆国际服务的入口。',
+              'AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI 和 Kling AI。如果这五个平台和其他 AI 服务使用同一条线路，订阅 AI Intl 即可。它也会匹配混元国内接口、Seed、文心和可灵的共享入口。',
+              '在 Quantumult X 中，AI Intl 默认使用 `proxy`。如果要让混元国内入口直连，请把 Tencent Hunyuan 放在 AI Intl 前，不设置 `force-policy`。这样混元国际和共享入口仍使用 `proxy`。',
               '## 各客户端收录了多少条规则', '| 集合 | 客户端 | 域名条数 | 主订阅总条数 | 未收录原式 |', '| --- | --- | ---: | ---: | ---: |']
     for name in BLOCKS:
         report = build['blocking'][name]
@@ -783,7 +793,9 @@ def supporting_docs(build):
 
 [返回首页](../README.md)
 
-GitHub Actions 每天 03:30（UTC+8）运行。构建输入有变化时执行完整流程。若一次提交只改动 `icons/`，则只更新图标清单和首页图标数量。
+GitHub Actions 的主任务安排在每天北京时间 03:30，实际启动时间以运行记录为准。04:47 再检查一次。如果当天 03:30 之后启动的完整更新已经通过核验并推送到 `main`，就跳过补跑。否则重新执行完整流程。
+
+只改动 `icons/` 的提交仅更新图标清单和首页数量。仅更新图标、手动跳过测试、上游下载失败后回退到旧快照，都不会写入当天的完整更新记录。
 
 ## 一次构建会做什么
 
@@ -812,6 +824,7 @@ GitHub Actions 每天 03:30（UTC+8）运行。构建输入有变化时执行完
 | `.ruleset/temporary.jsonl` | 临时生命周期状态、失败日及下次观察时间 |
 | `.ruleset/dead.jsonl` | 确定失效记录 |
 | `.ruleset/build-manifest.json` | 本次生成的全部规则、分类、动作和条数 |
+| `.ruleset/last-full-check.json` | 最近一次通过完整核验的任务编号、重试次数和起止时间 |
 | `.ruleset/blocking-tags.json` | Ads / Telemetry 属性的原始文件与行号及 Peter Lowe 去重、放行和暂缓记录 |
 | `.ruleset/cache/loyalsoldier-geosite/` | 上游原件、来源、版本、SHA-256、分类基线和数量 |
 | `.ruleset/loyalsoldier-sync.json` | 当前同步结果或缓存回退原因 |
@@ -872,6 +885,8 @@ GitHub Actions 能访问某个域名，无法说明大陆网络也能直连。�
         example.append(f'# {raw}/Quantumult-X/{name}.list, tag={name}, force-policy=direct, update-interval=86400')
     for name in ('DNS CN', 'APNs', 'Foreign Direct'):
         example.append(f'{raw}/Quantumult-X/{quote(name, safe="")}.list, tag={name}, force-policy=direct, update-interval=86400')
+    example.append('# AI Intl 也匹配混元国内入口。如需国内直连，取消下一行的注释，保留订阅内的分流策略。')
+    example.append(f'# {raw}/Quantumult-X/Tencent%20Hunyuan.list, tag=Tencent Hunyuan, update-interval=86400')
     for name, _, _ in MAIN:
         example.append(f'{raw}/Quantumult-X/{quote(name, safe="")}.list, tag={name}, force-policy=proxy, update-interval=86400')
     example.append(f'{raw}/Quantumult-X/China.list, tag=China, force-policy=direct, update-interval=86400')
@@ -903,7 +918,7 @@ GeoSite 分组名使用大写字母，空格换成连字符。例如，Google AI
 | --- | --- |
 | `geosite:cn` | 与 `CHINA` 一致，含本土和外企中国区直连域名 |
 | `geosite:category-ads-all` | 与 `ADS` 一致，默认包含 Business Allow 的所有域名和子域 |
-| `geosite:category-ai-!cn` | 与本仓库 `AI-INTL` 一致 |
+| `geosite:category-ai-!cn` | 与本仓库 `AI-INTL` 一致，包含混元等平台的国内和共享入口 |
 | `geosite:gfw`、`geosite:geolocation-!cn` | 两个独立的上游分组，按需启用。品牌中国区和直连例外应放在它们之前 |
 | `geosite:google@cn`、`geosite:apple@cn` | 在对应品牌范围内只选带 `cn` 属性的记录。需要本仓库中国区细则时使用 `GOOGLE-CN`、`APPLE-CN` |
 
@@ -947,6 +962,9 @@ def ip_coverage(build):
               '## 覆盖范围', '',
               '- ' + DIRECT_GUIDE,
               '- Apple 的品牌网段覆盖部分 APNs 和支付网关地址。单独分流时先放 APNs、Apple CN、Apple Pay，再放 Apple。Apple Pay 地址用于网站服务端访问生产网关。',
+              '- Payments Intl 排除 Apple Pay 中国区网关及其专用 IP。Apple Pay 保留全球和中国区网关。Adyen 网段来自官方服务清单。',
+              '- AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI 和 Kling AI，包括这些订阅中的国内和共享入口。',
+              '- 如果 AI Intl 和 China 或 China-Native 都能匹配同一域名，排在前面的规则生效。要给某个平台单独选线路，请把该平台的细则放在汇总前。模型共用同一接口时，域名规则无法区分具体模型。',
               '- HomeKit 仅覆盖可见的 `_hap._tcp.local` 发现名称。FaceTime 和 iMessage 的共享推送、身份服务和媒体流无法仅凭域名完全拆开。',
               '- Google 的 IP 清单排除 Google Cloud 客户网段。Amazon 目前仅收录 AWS Chime 会议地址，Cloudflare 仅收录公共解析器地址。',
               '- 上游正则单独记录在 [品牌审计](../.ruleset/brand-coverage.json)。两条 Google Play 规则已有品牌后缀覆盖。AWS DNS 的三条模式无法在所有客户端无损表达，未扩大为推测的根域名。',

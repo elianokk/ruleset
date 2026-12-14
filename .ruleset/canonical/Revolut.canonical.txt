@@ -1,0 +1,2 @@
+DOMAIN,revolut.com
+DOMAIN,www.revolut.com

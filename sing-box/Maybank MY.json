@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "maybank.com",
+        "maybank2u.com.my",
+        "www.maybank.com",
+        "www.maybank2u.com.my"
+      ]
+    }
+  ]
+}

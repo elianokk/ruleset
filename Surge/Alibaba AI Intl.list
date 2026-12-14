@@ -1,0 +1,16 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 11
+
+DOMAIN,cn-hongkong.dashscope.aliyuncs.com
+DOMAIN,coding-intl.dashscope.aliyuncs.com
+DOMAIN,dashscope-intl.aliyuncs.com
+DOMAIN,dashscope-us.aliyuncs.com
+DOMAIN-SUFFIX,ap-northeast-1.maas.aliyuncs.com
+DOMAIN-SUFFIX,ap-southeast-1.maas.aliyuncs.com
+DOMAIN-SUFFIX,cn-hongkong.maas.aliyuncs.com
+DOMAIN-SUFFIX,eu-central-1.maas.aliyuncs.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
+DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com

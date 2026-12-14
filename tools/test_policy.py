@@ -119,9 +119,15 @@ class PublicationPolicyTests(unittest.TestCase):
     def test_manual_workflow_cannot_skip_verification_or_rebase_unchecked_rules(self):
         workflow = yaml.safe_load((ROOT/'.github/workflows/build-and-publish.yml').read_text('utf-8'))
         triggers = workflow.get('on', workflow.get(True))
-        self.assertEqual(triggers['schedule'], [{'cron': '30 19 * * *'}])
+        self.assertEqual(triggers['schedule'], [{'cron': '30 19 * * *'}, {'cron': '47 20 * * *'}])
+        self.assertEqual(workflow['concurrency'].get('queue'), 'max')
         steps = workflow['jobs']['build']['steps']
+        gate = next(i for i, s in enumerate(steps) if 'daily_refresh.py gate' in s.get('run',''))
+        self.assertLess(gate, next(i for i, s in enumerate(steps) if 'python tools/sync.py' in s.get('run','')))
         index = next(i for i, s in enumerate(steps) if 'python tools/verify.py' in s.get('run',''))
+        record = next(i for i, s in enumerate(steps) if 'daily_refresh.py record' in s.get('run',''))
+        self.assertLess(index, record)
+        self.assertLess(record, next(i for i, s in enumerate(steps) if 'git push origin HEAD:main' in s.get('run','')))
         pin = next(i for i, s in enumerate(steps) if 'python tools/loyalsoldier.py' in s.get('run',''))
         geo = next(i for i, s in enumerate(steps) if 'python tools/geo.py' in s.get('run',''))
         self.assertLess(pin, geo)

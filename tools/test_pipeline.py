@@ -49,11 +49,21 @@ if classification_path.exists() and manifest_path.exists() and dispositions_path
     empty_by_name={x['name']:x for x in report.get('empty_items',[])}
     assert by_name.get('Alibaba Cloud',{}).get('domain_rules',0)>0
     assert 'Alibaba Cloud' not in empty_by_name
-    character_ai=empty_by_name.get('Character AI',{})
-    assert character_ai.get('reason_code')=='no-source-seed'
-    assert any('character.ai' in selector.get('domain_roots',[]) and selector.get('role')=='discovery-selector-only-not-verified-evidence' for selector in character_ai.get('source_selectors',[]))
+    character_ai=by_name.get('Character AI',{})
+    assert character_ai.get('domain_rules',0)>=2, 'Character AI endpoint seed was not generated'
+    character_rules=set((repo/'.ruleset'/'canonical'/'Character AI.canonical.txt').read_text(encoding='utf-8').splitlines())
+    assert {'DOMAIN,character.ai','DOMAIN,support.character.ai'} <= character_rules
+    character_status=next((x for x in report.get('requested_status',[]) if x.get('output_name')=='Character AI'),{})
+    assert character_status.get('status')=='generated' and character_status.get('portable_rules',0)>=2
     assert not any(line=='DOMAIN-SUFFIX,alibabacloud.com' for line in (repo/'.ruleset'/'canonical'/'China-Native.canonical.txt').read_text(encoding='utf-8').splitlines())
     assert len(report.get('source_region_exceptions',[]))==4
+    for name in ('Qwen Intl','Alibaba Model Studio Intl','Kimi Intl','Z.ai','MiniMax Intl',
+                 'Tencent Hunyuan Intl','BytePlus ModelArk','Baidu Qianfan Intl','StepFun Intl','Kling AI Intl'):
+        assert by_name[name]['domain_rules'] and 'AI Intl' in by_name[name]['categories'], name
+    for name in ('Tencent Hunyuan','Baidu Qianfan','StepFun'):
+        assert 'China-Native' in by_name[name]['categories'], name
+    for name in ('DeepSeek Global','ByteDance Seed','Baidu ERNIE','Kling AI Media','Tencent Hunyuan Shared'):
+        assert by_name[name]['categories']==['Standalone'], name
     alibaba_cloud=(repo/'.ruleset'/'canonical'/'Alibaba Cloud.canonical.txt').read_text(encoding='utf-8')
     assert all(f'DOMAIN,{d}' in alibaba_cloud for d in ('account-cn.alibabacloud.com','api.alibabacloud.com','cn.alibabacloud.com','status.alibabacloud.com'))
     assert by_name.get('Bahamut',{}).get('categories')==['Games Intl','Media Intl']

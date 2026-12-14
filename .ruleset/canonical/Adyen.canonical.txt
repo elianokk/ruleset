@@ -1,2 +1,8 @@
 DOMAIN,adyen.com
+DOMAIN,checkoutshopper-live-au.cdn.adyen.com
+DOMAIN,checkoutshopper-live-in.cdn.adyen.com
+DOMAIN,checkoutshopper-live-nea.cdn.adyen.com
+DOMAIN,checkoutshopper-live-us.cdn.adyen.com
+DOMAIN,checkoutshopper-live.adyen.com
+DOMAIN,checkoutshopper-live.cdn.adyen.com
 DOMAIN,www.adyen.com

@@ -1,0 +1,2 @@
+DOMAIN,ernie-blog.cdn.bcebos.com
+DOMAIN,ernie.baidu.com

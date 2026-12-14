@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 3
+
+DOMAIN,bmo.com
+DOMAIN,m.bmo.com
+DOMAIN,www.bmo.com

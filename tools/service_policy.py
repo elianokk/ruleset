@@ -1,0 +1,254 @@
+"""Route products by purpose, independently of the parent company's scope."""
+import json
+from ipaddress import ip_network
+from urllib.parse import urlparse
+
+from build import INTL_CATEGORIES, STATE, valid_host, safe_name
+from classification_guard import _current_covers
+
+ALLOWED_CATEGORIES = INTL_CATEGORIES | {'China-Native', 'Standalone'}
+ALLOWED_SCOPES = {'service', 'shared', 'international', 'mainland'}
+
+REGISTRY = STATE / 'registry'
+ENDPOINTS = json.loads((REGISTRY / 'service-endpoints.json').read_text('utf-8'))
+# Exact regional services can live inside a shared mainland cloud domain. Never
+# exempt the whole provider or an unrelated future sibling from collision checks.
+SHARED_PARENTS = {'aliyuncs.com', 'tencentcloudapi.com', 'klingai.com', 'baidu.com',
+                  'baidubce.com', 'bytedance.com', 'deepseek.com', 'bcebos.com'}
+REGIONAL_HOSTS = {host.removeprefix('+.') for item in ENDPOINTS for host in item['hosts']
+                  if item['scope'] in ('shared', 'international')}
+CN_PAY = 'cn-apple-pay-gateway.apple.com'
+NON_VIDEO = {'Archiveofourown', 'Copymanga', 'Deviantart', 'Fanfiction', 'Ficbook',
+             'Goodreads', 'Manhuagui', 'Pixiv', 'Volmoe', 'Wallhaven', 'Webnovel'}
+GAME_PORTALS = set('''4gamer.net 4gamers.com.tw appget.com appmedia.jp automaton-media.com denfaminicogamer.jp
+    dengekionline.com esports.gg famitsu.com gameapps.hk gamebase.com.tw gamebusiness.jp gamespark.jp
+    inside-games.jp gamefocus.co.kr gamemeca.com gameover.com.hk gamer.ne.jp onlinegamer.jp greatgame.asia
+    hobbigame.com igcc.jp ign.com ignimg.com madewithunity.jp qoo-app.com saiganak.com sqool.net
+    tgdaily.co.kr thisisgame.com wanuxi.com bestdori.com colorfulstage.com'''.split())
+NEWS_CORP = set('''adelaidenow.com.au api.news cairnspost.com.au couriermail.com.au dailytelegraph.com.au
+    fnlondon.com geelongadvertiser.com.au goldcoastbulletin.com.au heraldsun.com.au marketwatch.com
+    newcastlenewslocal.com.au news.co.uk news.com.au news.net.au newsapi.com.au newscdn.com.au
+    newssyndication.com ntnews.com.au storyful.com theaustralian.com.au thechronicle.com.au
+    themercury.com.au themessengeradelaide.com.au townsvillebulletin.com.au weeklytimesnow.com.au'''.split())
+
+
+def news_entry(fact):
+    _, host, meta = fact
+    tag = meta['source']
+    if tag == 'fox':
+        return ('news' in host or host in {'foxbusiness.com', 'fxn.ws', 'ktvu.com', 'kicu.tv', 'foxweather.com'}
+                or host.startswith('myfox') or (host.startswith('fox') and host[3:4].isdigit()))
+    if tag == 'newscorp':
+        return host in NEWS_CORP
+    if tag in {'cbs', 'nbcuniversal', 'tvb'}:
+        return host in {'cbsnews.com', 'nbcnews.com', 's-nbcnews.com', 'news.tvb.com'}
+    return tag not in {'harpercollins', 'reagroup', 'tubi', 'ycombinator', 'mytvsuper'}
+
+
+def route(facts, categories, statuses):
+    def leave(name, group):
+        categories[name].discard(group)
+        if not categories[name] and facts.get(name):
+            categories[name].add('Standalone')
+
+    def join(name, group):
+        if facts.get(name):
+            categories[name].discard('Standalone')
+            categories[name].add(group)
+            facts[group].extend(facts[name])
+
+    # A service may be named by two source selectors, one of which is empty.
+    # The upstream Kling product includes mainland and overseas services.
+    # Retain the original subscription, but do not direct the Singapore API to China.
+    leave('Kling AI', 'China-Native')
+    for name in ('China-Native', 'China'):
+        facts[name] = [v for v in facts[name] if v[:2] != ('suffix', 'klingai.com')]
+    leave('Chime', 'Banks')
+    leave('DMM', 'Media Intl')
+    for name, groups in list(categories.items()):
+        if 'Finance Intl' in groups:
+            leave(name, 'Finance Intl')
+            if name != 'Finance Shared Endpoints':
+                join(name, 'Finance')
+    for name in ('Fox', 'Newscorp', 'Cbs', 'Nbcuniversal', 'Tvb', 'Reagroup', 'Harpercollins', 'Tubi', 'Ycombinator'):
+        leave(name, 'News Intl')
+    facts['News Intl'] = [v for v in facts['News Intl'] if news_entry(v)]
+    join('Tubi', 'Media Intl')
+    join('Hacker News', 'News Intl')
+    leave('Envato', 'AI Intl')
+    facts['AI Intl'] = [v for v in facts['AI Intl'] if v[2]['source'] != 'envato']
+    for name in ('Wynd', 'Wisekey'):
+        leave(name, 'Crypto')
+    facts['Crypto'] = [v for v in facts['Crypto'] if v[2]['source'] not in {'wisekey', 'wynd'}
+                       or v[1] in {'wisecoin.com', 'wynd.network'}]
+    leave('Chesscom', 'Media Intl')
+    join('Chesscom', 'Games Intl')
+    for name in NON_VIDEO | {'Abc'}:
+        leave(name, 'Media Intl')
+    excluded = {v[1] for name in NON_VIDEO | {'Chesscom'} for v in facts.get(name, ())}
+    excluded.update({'abcnews.com', 'syosetu.com', 'unsplash.com', 'yande.re', 'openbook.org.tw'})
+    keep = []
+    for v in facts['Media Intl']:
+        tag, host = v[2]['source'], v[1]
+        if tag in {'category-games-!cn', 'category-enhance-gaming'} or host in GAME_PORTALS:
+            facts['Games Intl'].append(v)
+        elif tag in {'category-novel', 'category-acg'} or host in excluded:
+            # Preserve upstream inline scope outside the streaming subscription.
+            if tag.startswith('category-'):
+                name = 'Reading' if tag == 'category-novel' or host in {'syosetu.com','openbook.org.tw'} else 'Creative Media'
+                categories[name].add('Standalone')
+                facts[name].append(v)
+        else:
+            keep.append(v)
+    facts['Media Intl'] = keep
+    for name in ('Mastercard', 'Payments Intl', 'Finance'):
+        facts[name] = [v for v in facts[name] if not (v[1] == 'nab.com.au' and v[2]['source'] == 'mastercard')]
+    facts['Payments Intl'] = [v for v in facts['Payments Intl'] if v[1] != CN_PAY]
+    # Retain the full Apple Pay product while giving the international aggregate
+    # a separate, machine-checkable non-China scope.
+    facts['Apple Pay Intl'] = [v for v in facts.get('Apple Pay', ()) if v[1] != CN_PAY]
+    categories['Apple Pay'].discard('Payments Intl')
+    if facts['Apple Pay Intl']:
+        categories['Apple Pay Intl'].add('Payments Intl')
+        facts['Payments Intl'].extend(facts['Apple Pay Intl'])
+    for item in ENDPOINTS:
+        name, group = item['name'], item['category']
+        if (group not in ALLOWED_CATEGORIES or group == name or item.get('scope') not in ALLOWED_SCOPES
+                or not valid_host(name, urlparse(item['evidence']).hostname or '')
+                or not item['evidence'].startswith('https://')):
+            raise ValueError(f'Invalid service or evidence: {item}')
+        if (not item.get('hosts') or safe_name(name) != name
+                or (group == 'China-Native') != (item['scope'] == 'mainland')
+                or (group == 'Standalone') != (item['scope'] == 'shared')
+                or (item['scope'] == 'international' and group != 'AI Intl')):
+            raise ValueError(f'Invalid endpoint scope for {name}: {group}/{item["scope"]}')
+        categories[name].add(group)
+        for host in item['hosts']:
+            kind, value = ('suffix', host[2:]) if host.startswith('+.') else ('exact', host)
+            if not valid_host(name, value) or '.' not in value or value in SHARED_PARENTS:
+                raise ValueError(f'Invalid endpoint: {host}')
+            fact = (kind, value, {'source':'reviewed-service', 'url':item['evidence'], 'scope':item['scope']})
+            facts[name].append(fact)
+            if group != 'Standalone':
+                facts[group].append(fact)
+                if group == 'China-Native':
+                    facts['China'].append(fact)
+    # Seed's bilingual site is separate from the international ModelArk API.
+    facts['ByteDance AI Intl'].extend(facts['BytePlus ModelArk'])
+    for row in statuses:
+        name = row['output_name']
+        if facts.get(name) and row['category'] in categories[name] and any(v[2]['source']=='reviewed-service' for v in facts[name]):
+            row.update(status='generated', portable_rules=len({(k,v) for k,v,_ in facts[name]}))
+
+
+def check_migrations(changes, current, records, *, suffix='.canonical.txt'):
+    """Accept only an exact reviewed move whose replacement still covers the old scope."""
+    unresolved = []
+    for change in changes:
+        source = change['file'].removesuffix(suffix)
+        missing = []
+        for entry in change['removed']:
+            key = ('+.' if entry['kind']=='suffix' else '') + entry['value']
+            policy = records.get(source, {})
+            destination = policy.get('moves', {}).get(key)
+            if not policy.get('reason', '').strip() or not destination or destination == source or not _current_covers(entry['kind'], entry['value'], current.get(destination + suffix, set())):
+                missing.append(entry)
+        if missing:
+            unresolved.append({**change, 'removed': missing, 'removed_count': len(missing)})
+    return unresolved
+
+# Check the output rules, including inheritance via a broader suffix. These examples
+# intentionally do not come from the input selectors they are meant to test.
+REQUIRED = {
+    'Alibaba AI Intl': 'qwen.ai dashscope-intl.aliyuncs.com',
+    'Tencent Hunyuan': 'hunyuan.ap-beijing.tencentcloudapi.com hunyuan.ap-singapore.tencentcloudapi.com hunyuan.tencentcloudapi.com',
+    'ByteDance AI': 'seed.bytedance.com ai.byteplus.com',
+    'Baidu AI': 'ernie.baidu.com api.baiduqianfan.ai',
+    'Kling AI': 'kling.ai p2-kling.klingai.com kechuangai.com',
+    'AI Intl': ('api.z.ai chat.qwen.ai api.moonshot.ai api.minimax.io api.stepfun.ai api.baiduqianfan.ai '
+                'api-singapore.klingai.com ark.ap-southeast.bytepluses.com hunyuan.ap-singapore.tencentcloudapi.com '
+                'hunyuan.intl.tencentcloudapi.com hunyuan.ai.intl.tencentcloudapi.com character.ai '
+                'hunyuan.tencent.com hunyuan.tencentcloudapi.com hunyuan.ap-guangzhou.tencentcloudapi.com '
+                'seed.bytedance.com ernie.baidu.com ernie-blog.cdn.bcebos.com kechuangai.com kling-ai.com '
+                'p2-kling.klingai.com api-beijing.klingai.com'),
+    'Media Intl': 'tubi.tv music.youtube.com crunchyroll.com paramountplus.com peacocktv.com',
+    'News-Intl': 'foxnews.com cbsnews.com nbcnews.com abcnews.com news.tvb.com news.ycombinator.com',
+    'Games Intl': 'steamdb.info chess.com minecraftforge.net optifine.net',
+    'Social Intl': 'web.threema.com web.threema.ch stun.threema.ch',
+    'Crypto': 'coinbase.com etherscan.io', 'Finance': 'chime.com webull.com etoro.com robinhood.com',
+    'Payments Intl': 'pay.google.com checkoutshopper-live.cdn.adyen.com apple-pay-gateway.apple.com',
+    'Banks': 'nab.com.au www.bankofamerica.com www.bmo.com',
+    'China-Native': 'zchat.z.ai hunyuan.tencent.com chat.deepseek.com bigmodel.cn kimi.com qianfan.baidubce.com api.stepfun.com hunyuan.ap-guangzhou.tencentcloudapi.com hunyuan.tencentcloudapi.com',
+    'Foreign Direct': CN_PAY, 'Apple Pay': CN_PAY, 'Apple': CN_PAY,
+}
+FORBIDDEN = {
+    'AI Intl': ('themeforest.net envato.com zchat.z.ai bigmodel.cn yuanbao.tencent.com www.kimi.com '
+                'dashscope.aliyuncs.com minimaxi.com api.moonshot.cn qianfan.baidubce.com api.stepfun.com '
+                'www.baidu.com www.tencent.com www.bytedance.com api.deepseek.com cvm.tencentcloudapi.com '
+                'other.cdn.bcebos.com'),
+    'News-Intl': 'tubi.tv realestate.com.au housing.com harpercollins.com paramountplus.com peacocktv.com mytvsuper.com startupschool.org',
+    'Media Intl': 'chess.com steamdb.info minecraftforge.net optifine.net abcnews.com dmm.com goodreads.com pixiv.net',
+    'Payments Intl': CN_PAY + ' www.nab.com.au', 'Apple Pay Intl': CN_PAY, 'Mastercard': 'www.nab.com.au',
+    'Crypto': 'wiseid.com wyndlabs.ai', 'Banks': 'chime.com',
+    'Finance': 'api3.branch.io cdn.branch.io graphql.datocms.com sdk.fra-01.braze.eu',
+    'China-Native': 'api.baiduqianfan.ai api.stepfun.ai kling.ai app.klingai.com api-singapore.klingai.com',
+}
+
+
+def verify_apple_pay(scopes, apple_cn):
+    def networks(name):
+        return {ip_network(value) for kind, value in scopes[name] if kind == 'ip'}
+    china = {ip_network(value) for value in apple_cn}
+    full = networks('Apple Pay')
+    intl = networks('Apple Pay Intl')
+    payments = networks('Payments Intl')
+    if not china or not china <= full or not intl or intl != full - china or not intl <= payments:
+        raise ValueError('Apple Pay international or mainland destinations are incomplete')
+    if any(a.overlaps(b) for a in payments for b in china if a.version == b.version):
+        raise ValueError('Mainland Apple Pay IP leaked into international payments')
+
+
+def verify_services(scopes, rows, facts, apple_cn):
+    from build import MERGED_SOURCE_TO_OUTPUT, OUTPUT_NAME
+    for group, required in ((REQUIRED, True), (FORBIDDEN, False)):
+        for name, hosts in group.items():
+            for host in hosts.split():
+                if _current_covers('exact', host, scopes[name]) != required:
+                    raise ValueError(f'{name}: unexpected match for {host}, expected {required}')
+    for item in ENDPOINTS:
+        for raw in item['hosts']:
+            host = raw.removeprefix('+.')
+            kind = 'suffix' if host != raw else 'exact'
+            if (item['scope'] in {'mainland', 'shared'} and item['name'] not in MERGED_SOURCE_TO_OUTPUT
+                    and _current_covers('exact', host, scopes['AI Intl'])):
+                raise ValueError(f'AI Intl includes a {item["scope"]} endpoint: {host}')
+            for target in (item['name'], item['category']):
+                output = MERGED_SOURCE_TO_OUTPUT.get(target, target)
+                if target != 'Standalone' and not _current_covers(kind, host, scopes[OUTPUT_NAME.get(output,output)]):
+                    raise ValueError(f'{target}: missing reviewed {kind} {host}')
+    verify_apple_pay(scopes, apple_cn)
+    report = {}
+    for category in sorted(INTL_CATEGORIES | {'Finance'}):
+        name = OUTPUT_NAME.get(category, category)
+        group = scopes[name]
+        members = sorted(r['name'] for r in rows if category in r['categories'] and r['name'] != name)
+        details = set()
+        for member in members:
+            expected = scopes[member]
+            missing = [(k, v) for k, v in expected if not _current_covers(k, v, group)]
+            if not expected or missing:
+                raise ValueError(f'{name} does not cover {member}: {missing[:4]}')
+            details.update(expected)
+        origins = {}
+        for kind, host, meta in facts[category]:
+            origins.setdefault((kind, host), set()).add(meta.get('url') or meta['source'] + (f":{meta['line']}" if 'line' in meta else ''))
+        extra = []
+        for kind, host in sorted(group):
+            if _current_covers(kind, host, details):
+                continue
+            source = origins.get((kind, host))
+            if not source:
+                raise ValueError(f'{name}: unexplained aggregate-only {kind} {host}')
+            extra.append({'kind':kind, 'value':host, 'evidence':sorted(source)})
+        report[name] = {'members':members, 'aggregate_only':extra}
+    return report

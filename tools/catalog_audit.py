@@ -18,7 +18,7 @@ def read_scopes(directory, names):
     return result
 
 
-def audit(scopes, brands, previous, dead, blockers=()):
+def audit(scopes, brands, previous, dead, blockers=(), migrations=None):
     # IP membership uses canonical networks. Only domains use suffix matching.
     domains = {n: {pair for pair in scope if pair[0] != 'ip'} for n, scope in scopes.items()}
     before = {n: {(k, v) for k, v in scope if k != 'ip' and v not in dead}
@@ -32,6 +32,9 @@ def audit(scopes, brands, previous, dead, blockers=()):
                 entry['removed'].remove(fact)
         entry['removed_count'] = len(entry['removed'])
     losses = [e for e in losses if e['removed_count']]
+    if migrations and losses:
+        from service_policy import check_migrations
+        losses = check_migrations(losses, domains, migrations, suffix='')
     missing = []
     for brand in brands:
         name = brand['name']

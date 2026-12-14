@@ -1,0 +1,9 @@
+DOMAIN,cn-hongkong.dashscope.aliyuncs.com
+DOMAIN,coding-intl.dashscope.aliyuncs.com
+DOMAIN,dashscope-intl.aliyuncs.com
+DOMAIN,dashscope-us.aliyuncs.com
+DOMAIN-SUFFIX,ap-northeast-1.maas.aliyuncs.com
+DOMAIN-SUFFIX,ap-southeast-1.maas.aliyuncs.com
+DOMAIN-SUFFIX,cn-hongkong.maas.aliyuncs.com
+DOMAIN-SUFFIX,eu-central-1.maas.aliyuncs.com
+DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com

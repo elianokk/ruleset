@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 4
+
+host,corponline.hkbea.com,proxy
+host,hkbea.com,proxy
+host,online.hkbea.com,proxy
+host,www.hkbea.com,proxy

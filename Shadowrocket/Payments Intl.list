@@ -1,30 +1,42 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 875
+# Updated: 2026/12/14
+# Rule Count: 891
 
 DOMAIN,2checkout.com
 DOMAIN,adyen.com
 DOMAIN,apple-pay-gateway.apple.com
 DOMAIN,checkout.com
-DOMAIN,cn-apple-pay-gateway.apple.com
+DOMAIN,checkoutshopper-live-au.cdn.adyen.com
+DOMAIN,checkoutshopper-live-in.cdn.adyen.com
+DOMAIN,checkoutshopper-live-nea.cdn.adyen.com
+DOMAIN,checkoutshopper-live-us.cdn.adyen.com
+DOMAIN,checkoutshopper-live.adyen.com
+DOMAIN,checkoutshopper-live.cdn.adyen.com
 DOMAIN,currenxie.com
 DOMAIN,dinersclub.com
 DOMAIN,discoverglobalnetwork.com
 DOMAIN,fastspring.com
+DOMAIN,global.jcb
 DOMAIN,lemfi.api.crowdin.com
 DOMAIN,lemonsqueezy.com
 DOMAIN,neteller.com
 DOMAIN,paddle.com
+DOMAIN,pay.google.com
+DOMAIN,pay.samsung.com
+DOMAIN,payments.google.com
 DOMAIN,payoneer.com
 DOMAIN,skrill.com
+DOMAIN,spay.samsung.com
 DOMAIN,venmo.s3.amazonaws.com
 DOMAIN,verifone.com
+DOMAIN,wallet.google
 DOMAIN,worldpay.com
 DOMAIN,www.adyen.com
 DOMAIN,www.checkout.com
 DOMAIN,www.dinersclub.com
 DOMAIN,www.discoverglobalnetwork.com
+DOMAIN,www.global.jcb
 DOMAIN,www.lemonsqueezy.com
 DOMAIN,www.neteller.com
 DOMAIN,www.paddle.com
@@ -258,7 +270,6 @@ DOMAIN-SUFFIX,mycardbenefits.com
 DOMAIN-SUFFIX,myvisaluxuryhotels.com
 DOMAIN-SUFFIX,mywaytopay.info
 DOMAIN-SUFFIX,mywaytopay.net
-DOMAIN-SUFFIX,nab.com.au
 DOMAIN-SUFFIX,nabtravellercard.com.au
 DOMAIN-SUFFIX,nala.com
 DOMAIN-SUFFIX,ofx.com
@@ -806,14 +817,18 @@ IP-CIDR,54.187.182.230/32,no-resolve
 IP-CIDR,54.187.199.38/32,no-resolve
 IP-CIDR,54.187.208.163/32,no-resolve
 IP-CIDR,54.238.140.239/32,no-resolve
-IP-CIDR,60.29.205.104/32,no-resolve
-IP-CIDR,60.29.205.106/32,no-resolve
-IP-CIDR,60.29.205.108/32,no-resolve
-IP-CIDR,101.230.204.232/32,no-resolve
-IP-CIDR,101.230.204.240/32,no-resolve
-IP-CIDR,101.230.204.242/32,no-resolve
+IP-CIDR,62.146.248.0/21,no-resolve
+IP-CIDR,82.199.87.128/26,no-resolve
+IP-CIDR,82.199.90.136/29,no-resolve
+IP-CIDR,82.199.90.160/27,no-resolve
+IP-CIDR,85.184.228.0/22,no-resolve
+IP-CIDR,91.212.42.0/24,no-resolve
 IP-CIDR,107.23.48.182/32,no-resolve
 IP-CIDR,107.23.48.232/32,no-resolve
+IP-CIDR,135.84.148.0/22,no-resolve
+IP-CIDR,145.63.64.0/18,no-resolve
+IP-CIDR,147.12.16.0/20,no-resolve
+IP-CIDR,185.101.196.0/22,no-resolve
 IP-CIDR,198.137.150.21/32,no-resolve
 IP-CIDR,198.137.150.22/32,no-resolve
 IP-CIDR,198.137.150.23/32,no-resolve
@@ -878,3 +893,4 @@ IP-CIDR,198.202.176.225/32,no-resolve
 IP-CIDR,198.202.176.226/32,no-resolve
 IP-CIDR,198.202.176.227/32,no-resolve
 IP-CIDR,198.202.176.228/32,no-resolve
+IP-CIDR,213.52.172.0/25,no-resolve

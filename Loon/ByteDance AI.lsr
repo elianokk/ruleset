@@ -1,0 +1,18 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 13
+
+DOMAIN,ai.byteplus.com
+DOMAIN,ark.ap-southeast.bytepluses.com
+DOMAIN,ark.eu-west.bytepluses.com
+DOMAIN,arkbff-ap-southeast1.console.byteplus.com
+DOMAIN,modelark-api.console.byteplus.com
+DOMAIN,seed.bytedance.com
+DOMAIN-SUFFIX,cici.com
+DOMAIN-SUFFIX,ciciai.com
+DOMAIN-SUFFIX,ciciaicdn.com
+DOMAIN-SUFFIX,coze.com
+DOMAIN-SUFFIX,dola.com
+DOMAIN-SUFFIX,marscode.com
+DOMAIN-SUFFIX,trae.ai

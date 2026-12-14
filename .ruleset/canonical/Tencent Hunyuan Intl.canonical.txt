@@ -1,0 +1,14 @@
+DOMAIN,hunyuan.ai.intl.tencentcloudapi.com
+DOMAIN,hunyuan.ap-bangkok.tencentcloudapi.com
+DOMAIN,hunyuan.ap-hongkong.tencentcloudapi.com
+DOMAIN,hunyuan.ap-jakarta.tencentcloudapi.com
+DOMAIN,hunyuan.ap-seoul.tencentcloudapi.com
+DOMAIN,hunyuan.ap-singapore.tencentcloudapi.com
+DOMAIN,hunyuan.ap-tokyo.tencentcloudapi.com
+DOMAIN,hunyuan.eu-frankfurt.tencentcloudapi.com
+DOMAIN,hunyuan.intl.tencentcloudapi.com
+DOMAIN,hunyuan.na-ashburn.tencentcloudapi.com
+DOMAIN,hunyuan.na-siliconvalley.tencentcloudapi.com
+DOMAIN,hunyuan.sa-saopaulo.tencentcloudapi.com
+DOMAIN,hunyuan3d.ai
+DOMAIN,hy3d.tencent.ai

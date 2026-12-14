@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "cimb.com.my",
+        "www.cimb.bizchannel.com.my",
+        "www.cimb.com.my",
+        "www.cimbclicks.com.my"
+      ]
+    }
+  ]
+}

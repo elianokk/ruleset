@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "character.ai",
+        "support.character.ai"
+      ]
+    }
+  ]
+}

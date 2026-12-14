@@ -177,7 +177,7 @@ DOMESTIC_AI = {
  'ShiZai AI':['ai-indeed.com'],
 }
 
-# These hosts now resolve to the international Z.ai product/site, not a mainland-only service.
+# Keep mainland Zchat separate from the international Z.ai service.
 GLOBAL_AI_ROOTS = ['z.ai']
 
 # Existing records selected for dedicated mainland businesses of foreign brands.

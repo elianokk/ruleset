@@ -189,6 +189,7 @@
       "source_tag": "google",
       "members": [
         "Google News",
+        "Google Pay Wallet",
         "YouTube",
         "YouTube Music",
         "Android",
@@ -325,7 +326,9 @@
     {
       "name": "Samsung",
       "source_tag": "samsung",
-      "members": []
+      "members": [
+        "Samsung Pay"
+      ]
     },
     {
       "name": "Intel",

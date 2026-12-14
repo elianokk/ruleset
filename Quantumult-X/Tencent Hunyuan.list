@@ -1,6 +1,29 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 1
+# Updated: 2026/12/14
+# Rule Count: 24
 
+host,hunyuan.ai.intl.tencentcloudapi.com,proxy
+host,hunyuan.ap-bangkok.tencentcloudapi.com,proxy
+host,hunyuan.ap-beijing.tencentcloudapi.com,direct
+host,hunyuan.ap-chengdu.tencentcloudapi.com,direct
+host,hunyuan.ap-chongqing.tencentcloudapi.com,direct
+host,hunyuan.ap-guangzhou.tencentcloudapi.com,direct
+host,hunyuan.ap-hongkong.tencentcloudapi.com,proxy
+host,hunyuan.ap-jakarta.tencentcloudapi.com,proxy
+host,hunyuan.ap-nanjing.tencentcloudapi.com,direct
+host,hunyuan.ap-seoul.tencentcloudapi.com,proxy
+host,hunyuan.ap-shanghai-fsi.tencentcloudapi.com,direct
+host,hunyuan.ap-shanghai.tencentcloudapi.com,direct
+host,hunyuan.ap-shenzhen-fsi.tencentcloudapi.com,direct
+host,hunyuan.ap-singapore.tencentcloudapi.com,proxy
+host,hunyuan.ap-tokyo.tencentcloudapi.com,proxy
+host,hunyuan.eu-frankfurt.tencentcloudapi.com,proxy
+host,hunyuan.intl.tencentcloudapi.com,proxy
+host,hunyuan.na-ashburn.tencentcloudapi.com,proxy
+host,hunyuan.na-siliconvalley.tencentcloudapi.com,proxy
+host,hunyuan.sa-saopaulo.tencentcloudapi.com,proxy
+host,hunyuan.tencentcloudapi.com,proxy
+host,hunyuan3d.ai,proxy
+host,hy3d.tencent.ai,proxy
 host-suffix,hunyuan.tencent.com,direct

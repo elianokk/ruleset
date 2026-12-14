@@ -10,20 +10,22 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 333 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl-IP.mrs) | 2026/12/13 |
-| Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Games%20Intl.mrs) | 2026/12/11 |
-| News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/News-Intl.mrs) | 2026/12/12 |
-| Media Intl | 1,128 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Media%20Intl.mrs) | 2026/12/13 |
-| Social Intl | 866 | 国际社交、即时通信与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Social%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Social%20Intl-IP.mrs) | 2026/12/13 |
-| Payments Intl | 875 | 国际支付、收单、电子钱包与汇款服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Payments%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Payments%20Intl-IP.mrs) | 2026/12/13 |
-| Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Crypto.mrs) | 2026/12/13 |
-| Banks | 625 | 各国和地区的知名银行服务，排除中国大陆 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Banks.mrs) | 2026/12/13 |
+| AI Intl | 393 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl-IP.mrs) | 2026/12/14 |
+| Games Intl | 921 | 国际游戏平台、游戏服务与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Games%20Intl.mrs) | 2026/12/14 |
+| News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/News-Intl.mrs) | 2026/12/14 |
+| Media Intl | 1,006 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Media%20Intl.mrs) | 2026/12/14 |
+| Social Intl | 869 | 国际社交、即时通信与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Social%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Social%20Intl-IP.mrs) | 2026/12/14 |
+| Payments Intl | 891 | 国际支付、收单、电子钱包与汇款服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Payments%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Payments%20Intl-IP.mrs) | 2026/12/14 |
+| Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Crypto.mrs) | 2026/12/14 |
+| Banks | 699 | 各国和地区的知名银行服务，排除中国大陆 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Banks.mrs) | 2026/12/14 |
+
+AI Intl 也包含混元等平台的国内和共享入口。与 China 或 China-Native 重叠时，排在前面的规则生效。
 
 ## 🏷️ 品牌订阅
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Google | 1,212 | Android、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Play、Google Scholar、Google Search、Google Trust Services、Polymer、V8、YouTube、YouTube Music | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google-IP.mrs) | 2026/12/13 |
+| Google | 1,212 | Android、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Scholar、Google Search、Google Trust Services、Polymer、V8、YouTube、YouTube Music | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google-IP.mrs) | 2026/12/13 |
 | Apple | 1,465 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple-IP.mrs) | 2026/12/13 |
 | Amazon | 244 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Amazon.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Amazon-IP.mrs) | 2026/12/13 |
 | Microsoft | 832 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Update CN、Xbox | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Microsoft.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Microsoft-IP.mrs) | 2026/12/13 |
@@ -36,7 +38,7 @@
 | Oracle | 17 | AddThis、Java | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Oracle.mrs) | 2026/12/13 |
 | IBM | 20 | Hashicorp | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/IBM.mrs) | 2026/12/13 |
 | Broadcom | 105 | Broadcom CN、VMware | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Broadcom.mrs) | 2026/12/13 |
-| Samsung | 25 | Samsung CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Samsung.mrs) | 2026/12/13 |
+| Samsung | 25 | Samsung CN、Samsung Pay | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Samsung.mrs) | 2026/12/13 |
 | Intel | 287 | Intel CN、Intel Dev | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Intel.mrs) | 2026/12/13 |
 | NVIDIA | 62 | NVIDIA CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/NVIDIA.mrs) | 2026/12/13 |
 | AMD | 5 | AMD CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AMD.mrs) | 2026/12/13 |
@@ -95,7 +97,7 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 | Web Archive | 18 | 网页存档与历史快照 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Web%20Archive.mrs) | 2026/12/13 |
 | Containers | 9 | 容器镜像仓库 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Containers.mrs) | 2026/12/13 |
 | Tech Media | 25 | 科技媒体与开发者资讯 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tech%20Media.mrs) | 2026/12/13 |
-| Finance | 812 | 券商、金融平台及部分银行与支付服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Finance.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Finance-IP.mrs) | 2026/12/13 |
+| Finance | 845 | 券商、金融平台及部分银行与支付服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Finance.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Finance-IP.mrs) | 2026/12/14 |
 | Antivirus | 67 | 安全软件与病毒库服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Antivirus.mrs) | 2026/12/13 |
 | DDNS | 111 | 动态域名服务，可能包含用户自建站点 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DDNS.mrs) | 2026/12/13 |
 | VoIP | 7 | 网络电话服务，目前仅含 Talkatone | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/VoIP.mrs) | 2026/12/13 |
@@ -112,8 +114,8 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 53,590 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-IP.mrs) | 2026/12/13 |
-| China-Native | 53,131 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native-IP.mrs) | 2026/12/13 |
+| China | 53,589 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-IP.mrs) | 2026/12/14 |
+| China-Native | 53,130 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native-IP.mrs) | 2026/12/14 |
 | Foreign Direct | 461 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Foreign%20Direct.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Foreign%20Direct-IP.mrs) | 2026/12/13 |
 
 ## 可选网络分流
@@ -184,7 +186,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Adidas | 87 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Adidas.mrs) | 2026/12/13 |
 | Adidas CN | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Adidas%20CN.mrs) | 2026/12/11 |
 | Adobe CN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Adobe%20CN.mrs) | 2026/12/13 |
-| Adyen | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Adyen.mrs) | 2026/12/11 |
+| Adyen | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Adyen.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Adyen-IP.mrs) | 2026/12/14 |
 | afdian | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/afdian.mrs) | 2026/12/11 |
 | Affirm | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Affirm.mrs) | 2026/12/13 |
 | AFP | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AFP.mrs) | 2026/12/11 |
@@ -203,6 +205,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Al Jazeera | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Al%20Jazeera.mrs) | 2026/12/11 |
 | Alchemy | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alchemy.mrs) | 2026/12/13 |
 | Alibaba | 337 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alibaba.mrs) | 2026/12/13 |
+| Alibaba AI Intl | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alibaba%20AI%20Intl.mrs) | 2026/12/14 |
 | Alibaba Cloud | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alibaba%20Cloud.mrs) | 2026/12/11 |
 | aligames | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/aligames.mrs) | 2026/12/11 |
 | Alipay | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alipay.mrs) | 2026/12/11 |
@@ -210,6 +213,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Alipay MO | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alipay%20MO.mrs) | 2026/12/11 |
 | Aliyun | 63 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Aliyun.mrs) | 2026/12/11 |
 | aliyun-drive | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/aliyun-drive.mrs) | 2026/12/11 |
+| Ally Bank US | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ally%20Bank%20US.mrs) | 2026/12/14 |
 | Alma | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alma.mrs) | 2026/12/13 |
 | amap | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/amap.mrs) | 2026/12/11 |
 | Amazon CN | 51 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Amazon%20CN.mrs) | 2026/12/13 |
@@ -226,6 +230,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | anker | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/anker.mrs) | 2026/12/11 |
 | Ankr | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ankr.mrs) | 2026/12/11 |
 | Ant Afu | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ant%20Afu.mrs) | 2026/12/11 |
+| Ant Bank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ant%20Bank%20HK.mrs) | 2026/12/14 |
 | Anthropic | 27 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Anthropic.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Anthropic-IP.mrs) | 2026/12/13 |
 | ANZ AU | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ANZ%20AU.mrs) | 2026/12/11 |
 | AP News | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AP%20News.mrs) | 2026/12/11 |
@@ -246,6 +251,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Apple Music | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple%20Music.mrs) | 2026/12/11 |
 | Apple News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple%20News.mrs) | 2026/12/11 |
 | Apple Pay | 48 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple%20Pay.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple%20Pay-IP.mrs) | 2026/12/13 |
+| Apple Pay Intl | 41 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple%20Pay%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple%20Pay%20Intl-IP.mrs) | 2026/12/14 |
 | Apple Podcasts | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple%20Podcasts.mrs) | 2026/12/11 |
 | Apple TV Plus | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple%20TV%20Plus.mrs) | 2026/12/11 |
 | Appledaily | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Appledaily.mrs) | 2026/12/11 |
@@ -255,6 +261,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Archive.today | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Archive.today.mrs) | 2026/12/13 |
 | Archiveofourown | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Archiveofourown.mrs) | 2026/12/11 |
 | Archlinux | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Archlinux.mrs) | 2026/12/13 |
+| Arkham | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Arkham.mrs) | 2026/12/14 |
 | ArtStation | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ArtStation.mrs) | 2026/12/11 |
 | Asahi Shimbun | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Asahi%20Shimbun.mrs) | 2026/12/11 |
 | askdiandian | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/askdiandian.mrs) | 2026/12/11 |
@@ -278,17 +285,23 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Bahamut | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bahamut.mrs) | 2026/12/11 |
 | Baichuan | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baichuan.mrs) | 2026/12/11 |
 | Baidu | 80 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu.mrs) | 2026/12/11 |
+| Baidu AI | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu%20AI.mrs) | 2026/12/14 |
 | Baidu DuMate | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu%20DuMate.mrs) | 2026/12/11 |
 | Baidu Faxingbao | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu%20Faxingbao.mrs) | 2026/12/11 |
 | Baidu Miaoda | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu%20Miaoda.mrs) | 2026/12/11 |
+| Baidu Qianfan | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu%20Qianfan.mrs) | 2026/12/14 |
 | Baidu Wenxin | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu%20Wenxin.mrs) | 2026/12/11 |
 | baishancloud | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/baishancloud.mrs) | 2026/12/11 |
 | baltamatica | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/baltamatica.mrs) | 2026/12/11 |
 | Bamtech | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bamtech.mrs) | 2026/12/11 |
 | Bandai Namco | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bandai%20Namco.mrs) | 2026/12/11 |
 | Bandcamp | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bandcamp.mrs) | 2026/12/11 |
+| Bangkok Bank TH | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bangkok%20Bank%20TH.mrs) | 2026/12/14 |
 | Bangumi | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bangumi.mrs) | 2026/12/11 |
+| Bank of America US | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bank%20of%20America%20US.mrs) | 2026/12/14 |
 | Bank of China | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bank%20of%20China.mrs) | 2026/12/11 |
+| Bank of East Asia HK | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bank%20of%20East%20Asia%20HK.mrs) | 2026/12/14 |
+| Bank of Taiwan TW | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bank%20of%20Taiwan%20TW.mrs) | 2026/12/14 |
 | Barclays GB | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Barclays%20GB.mrs) | 2026/12/11 |
 | Barrons | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Barrons.mrs) | 2026/12/11 |
 | Base Network | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Base%20Network.mrs) | 2026/12/11 |
@@ -329,6 +342,8 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | bluepoch | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/bluepoch.mrs) | 2026/12/11 |
 | bluepoch-games | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/bluepoch-games.mrs) | 2026/12/11 |
 | Bluesky | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bluesky.mrs) | 2026/12/11 |
+| BMO CA | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/BMO%20CA.mrs) | 2026/12/14 |
+| BNP Paribas FR | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/BNP%20Paribas%20FR.mrs) | 2026/12/14 |
 | BNU MO | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/BNU%20MO.mrs) | 2026/12/11 |
 | BOCHK HK | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/BOCHK%20HK.mrs) | 2026/12/11 |
 | Bohemia Interactive | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bohemia%20Interactive.mrs) | 2026/12/11 |
@@ -350,7 +365,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Buypass | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Buypass.mrs) | 2026/12/13 |
 | Bybit | 25 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bybit.mrs) | 2026/12/13 |
 | ByteDance | 845 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ByteDance.mrs) | 2026/12/11 |
-| ByteDance AI Intl | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ByteDance%20AI%20Intl.mrs) | 2026/12/11 |
+| ByteDance AI | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ByteDance%20AI.mrs) | 2026/12/14 |
 | C-SPAN | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/C-SPAN.mrs) | 2026/12/11 |
 | Cabletv | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cabletv.mrs) | 2026/12/11 |
 | cainiao | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/cainiao.mrs) | 2026/12/11 |
@@ -364,6 +379,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Castbox | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Castbox.mrs) | 2026/12/11 |
 | Castro | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Castro.mrs) | 2026/12/11 |
 | CatchPlay | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CatchPlay.mrs) | 2026/12/11 |
+| Cathay United Bank TW | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cathay%20United%20Bank%20TW.mrs) | 2026/12/14 |
 | Cbs | 29 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cbs.mrs) | 2026/12/11 |
 | CBS News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CBS%20News.mrs) | 2026/12/11 |
 | CCB KR | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CCB%20KR.mrs) | 2026/12/11 |
@@ -378,6 +394,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Chainlist | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Chainlist.mrs) | 2026/12/13 |
 | changyou | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/changyou.mrs) | 2026/12/11 |
 | chaoxing | 35 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/chaoxing.mrs) | 2026/12/11 |
+| Character AI | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Character%20AI.mrs) | 2026/12/14 |
 | Chatterfly | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Chatterfly.mrs) | 2026/12/11 |
 | Checkout.com | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Checkout.com.mrs) | 2026/12/11 |
 | cheetahmobile | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/cheetahmobile.mrs) | 2026/12/11 |
@@ -399,6 +416,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Chip | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Chip.mrs) | 2026/12/13 |
 | Cian | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cian.mrs) | 2026/12/13 |
 | CIBC CA | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CIBC%20CA.mrs) | 2026/12/11 |
+| CIMB MY | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CIMB%20MY.mrs) | 2026/12/14 |
 | Cisco CN | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cisco%20CN.mrs) | 2026/12/13 |
 | Citi HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Citi%20HK.mrs) | 2026/12/11 |
 | Citibank CN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Citibank%20CN.mrs) | 2026/12/11 |
@@ -449,10 +467,12 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Coze Intl | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Coze%20Intl.mrs) | 2026/12/11 |
 | Craigslist | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Craigslist.mrs) | 2026/12/13 |
 | Creative Cloud | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Creative%20Cloud.mrs) | 2026/12/13 |
+| Creative Media | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Creative%20Media.mrs) | 2026/12/14 |
 | Creativecommons | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Creativecommons.mrs) | 2026/12/13 |
 | Crypto.com | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Crypto.com.mrs) | 2026/12/11 |
 | csdn | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/csdn.mrs) | 2026/12/11 |
 | Csis | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Csis.mrs) | 2026/12/13 |
+| CTBC TW | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/CTBC%20TW.mrs) | 2026/12/14 |
 | Ctrip | 29 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ctrip.mrs) | 2026/12/11 |
 | ctyun | 67 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ctyun.mrs) | 2026/12/11 |
 | Cuhk | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Cuhk.mrs) | 2026/12/13 |
@@ -481,6 +501,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | dedao | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/dedao.mrs) | 2026/12/11 |
 | deepin | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/deepin.mrs) | 2026/12/11 |
 | DeepSeek | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DeepSeek.mrs) | 2026/12/11 |
+| DeepSeek Global | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DeepSeek%20Global.mrs) | 2026/12/14 |
 | DeepWiki | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DeepWiki.mrs) | 2026/12/11 |
 | Deezer | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Deezer.mrs) | 2026/12/11 |
 | DeFiLlama | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/DeFiLlama.mrs) | 2026/12/11 |
@@ -489,6 +510,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | deppon | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/deppon.mrs) | 2026/12/11 |
 | Der Spiegel | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Der%20Spiegel.mrs) | 2026/12/11 |
 | Deribit | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Deribit.mrs) | 2026/12/11 |
+| Deutsche Bank DE | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Deutsche%20Bank%20DE.mrs) | 2026/12/14 |
 | Deutsche Welle | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Deutsche%20Welle.mrs) | 2026/12/11 |
 | Deviantart | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Deviantart.mrs) | 2026/12/11 |
 | Devin | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Devin.mrs) | 2026/12/11 |
@@ -536,12 +558,14 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | dYdX | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/dYdX.mrs) | 2026/12/11 |
 | Dynu | 21 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dynu.mrs) | 2026/12/13 |
 | Dzen | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Dzen.mrs) | 2026/12/13 |
+| E Sun Bank TW | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/E%20Sun%20Bank%20TW.mrs) | 2026/12/14 |
 | EA | 163 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/EA.mrs) | 2026/12/11 |
 | eastmoney | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/eastmoney.mrs) | 2026/12/11 |
 | Easy Anti-Cheat | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Easy%20Anti-Cheat.mrs) | 2026/12/11 |
 | Ebay | 324 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ebay.mrs) | 2026/12/13 |
 | Ebuyer | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ebuyer.mrs) | 2026/12/13 |
 | Eduhk | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Eduhk.mrs) | 2026/12/13 |
+| EleBank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/EleBank%20HK.mrs) | 2026/12/14 |
 | Electron | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Electron.mrs) | 2026/12/13 |
 | Eleme | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Eleme.mrs) | 2026/12/11 |
 | ElevenLabs | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ElevenLabs.mrs) | 2026/12/11 |
@@ -607,6 +631,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Fox News | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Fox%20News.mrs) | 2026/12/11 |
 | fqnovel | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/fqnovel.mrs) | 2026/12/11 |
 | Framer | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Framer.mrs) | 2026/12/13 |
+| France 24 | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/France%2024.mrs) | 2026/12/14 |
 | Freebuff | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Freebuff.mrs) | 2026/12/13 |
 | Freenode | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Freenode.mrs) | 2026/12/13 |
 | Freetrade | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Freetrade.mrs) | 2026/12/13 |
@@ -617,6 +642,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Gaijin | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gaijin.mrs) | 2026/12/11 |
 | gamersky | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/gamersky.mrs) | 2026/12/11 |
 | Gamesplanet | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gamesplanet.mrs) | 2026/12/11 |
+| GameSpot | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GameSpot.mrs) | 2026/12/14 |
 | Gandi | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gandi.mrs) | 2026/12/13 |
 | ganji | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ganji.mrs) | 2026/12/11 |
 | Gannett | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gannett.mrs) | 2026/12/11 |
@@ -645,6 +671,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Godaddy | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Godaddy.mrs) | 2026/12/13 |
 | GOG | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GOG.mrs) | 2026/12/11 |
 | Golang | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Golang.mrs) | 2026/12/13 |
+| Goldman Sachs US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Goldman%20Sachs%20US.mrs) | 2026/12/14 |
 | Goodreads | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Goodreads.mrs) | 2026/12/11 |
 | Google Account | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Account.mrs) | 2026/12/13 |
 | Google AI | 112 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20AI.mrs) | 2026/12/13 |
@@ -654,6 +681,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Google FCM | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20FCM.mrs) | 2026/12/13 |
 | Google Meet | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Meet.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Meet-IP.mrs) | 2026/12/13 |
 | Google News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20News.mrs) | 2026/12/11 |
+| Google Pay Wallet | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Pay%20Wallet.mrs) | 2026/12/14 |
 | Google Play | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Play.mrs) | 2026/12/13 |
 | Google Scholar | 75 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Scholar.mrs) | 2026/12/13 |
 | Google Search | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Search.mrs) | 2026/12/13 |
@@ -748,6 +776,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Inflection Pi | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Inflection%20Pi.mrs) | 2026/12/11 |
 | Infowars | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Infowars.mrs) | 2026/12/11 |
 | Infura | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Infura.mrs) | 2026/12/11 |
+| ING NL | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ING%20NL.mrs) | 2026/12/14 |
 | Initium Media | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Initium%20Media.mrs) | 2026/12/11 |
 | Instagram | 72 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Instagram.mrs) | 2026/12/11 |
 | Instarem | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Instarem.mrs) | 2026/12/13 |
@@ -771,6 +800,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Japan Times | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Japan%20Times.mrs) | 2026/12/11 |
 | Jasper | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Jasper.mrs) | 2026/12/11 |
 | Java | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Java.mrs) | 2026/12/13 |
+| JCB Payments | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/JCB%20Payments.mrs) | 2026/12/14 |
 | JD | 243 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/JD.mrs) | 2026/12/11 |
 | Jetbrains | 22 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Jetbrains.mrs) | 2026/12/13 |
 | JetBrains AI | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/JetBrains%20AI.mrs) | 2026/12/11 |
@@ -783,7 +813,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Jira | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Jira.mrs) | 2026/12/13 |
 | jlc | 43 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/jlc.mrs) | 2026/12/11 |
 | JOOX | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/JOOX.mrs) | 2026/12/11 |
-| JPMorgan Chase US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/JPMorgan%20Chase%20US.mrs) | 2026/12/11 |
+| JPMorgan Chase US | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/JPMorgan%20Chase%20US.mrs) | 2026/12/14 |
 | Jquery | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Jquery.mrs) | 2026/12/13 |
 | jsDelivr | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/jsDelivr.mrs) | 2026/12/13 |
 | jtexpress | 22 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/jtexpress.mrs) | 2026/12/11 |
@@ -794,6 +824,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | KakaoTalk | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/KakaoTalk.mrs) | 2026/12/11 |
 | Kakaxing AI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kakaxing%20AI.mrs) | 2026/12/11 |
 | Kanzhongguo | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kanzhongguo.mrs) | 2026/12/11 |
+| Kasikornbank TH | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kasikornbank%20TH.mrs) | 2026/12/14 |
 | Kaspersky | 35 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kaspersky.mrs) | 2026/12/13 |
 | KB Bank KR | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/KB%20Bank%20KR.mrs) | 2026/12/11 |
 | kechuang | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/kechuang.mrs) | 2026/12/11 |
@@ -813,7 +844,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | KKBOX | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/KKBOX.mrs) | 2026/12/11 |
 | KKTV | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/KKTV.mrs) | 2026/12/11 |
 | Klarna | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Klarna.mrs) | 2026/12/13 |
-| Kling AI | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kling%20AI.mrs) | 2026/12/11 |
+| Kling AI | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kling%20AI.mrs) | 2026/12/14 |
 | Konami | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Konami.mrs) | 2026/12/11 |
 | koolearn | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/koolearn.mrs) | 2026/12/11 |
 | Kotaku | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Kotaku.mrs) | 2026/12/11 |
@@ -847,6 +878,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Lemon Squeezy | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lemon%20Squeezy.mrs) | 2026/12/11 |
 | Lemonade | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lemonade.mrs) | 2026/12/13 |
 | lenovo | 61 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/lenovo.mrs) | 2026/12/11 |
+| Leonardo AI | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Leonardo%20AI.mrs) | 2026/12/14 |
 | Let's Encrypt | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Let%27s%20Encrypt.mrs) | 2026/12/13 |
 | lianjia | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/lianjia.mrs) | 2026/12/11 |
 | Liberty Times | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Liberty%20Times.mrs) | 2026/12/11 |
@@ -861,6 +893,8 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Limelight | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Limelight.mrs) | 2026/12/13 |
 | linakesi | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/linakesi.mrs) | 2026/12/11 |
 | LINE | 20 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LINE.mrs) | 2026/12/11 |
+| LINE Bank TW | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LINE%20Bank%20TW.mrs) | 2026/12/14 |
+| LINE Music | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LINE%20Music.mrs) | 2026/12/14 |
 | LinkA2A | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LinkA2A.mrs) | 2026/12/11 |
 | LinkedIn | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LinkedIn.mrs) | 2026/12/11 |
 | Linux | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Linux.mrs) | 2026/12/13 |
@@ -871,12 +905,15 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Livi Bank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Livi%20Bank%20HK.mrs) | 2026/12/11 |
 | lizhi | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/lizhi.mrs) | 2026/12/11 |
 | lkcoffee | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/lkcoffee.mrs) | 2026/12/11 |
+| Lloyds GB | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lloyds%20GB.mrs) | 2026/12/14 |
 | Localbitcoins | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Localbitcoins.mrs) | 2026/12/11 |
 | Londonreal | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Londonreal.mrs) | 2026/12/11 |
 | Longbridge | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Longbridge.mrs) | 2026/12/13 |
+| Lovable | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lovable.mrs) | 2026/12/14 |
 | Lowiro | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lowiro.mrs) | 2026/12/11 |
 | Luma Labs | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Luma%20Labs.mrs) | 2026/12/11 |
 | Lunar Bank | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lunar%20Bank.mrs) | 2026/12/13 |
+| Macquarie AU | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Macquarie%20AU.mrs) | 2026/12/14 |
 | mafengwo | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/mafengwo.mrs) | 2026/12/11 |
 | Mailcom | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mailcom.mrs) | 2026/12/13 |
 | Mainichi Shimbun | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mainichi%20Shimbun.mrs) | 2026/12/11 |
@@ -889,13 +926,14 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | MarketWatch | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MarketWatch.mrs) | 2026/12/11 |
 | MarsCode Intl | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MarsCode%20Intl.mrs) | 2026/12/11 |
 | Marvel | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Marvel.mrs) | 2026/12/11 |
-| Mastercard | 178 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mastercard.mrs) | 2026/12/11 |
+| Mastercard | 177 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mastercard.mrs) | 2026/12/14 |
 | Mastercard CN | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mastercard%20CN.mrs) | 2026/12/11 |
 | Mastodon | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mastodon.mrs) | 2026/12/11 |
 | Matrix | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Matrix.mrs) | 2026/12/13 |
 | Matrix Element | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Matrix%20Element.mrs) | 2026/12/11 |
 | Matters | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Matters.mrs) | 2026/12/11 |
 | Max HBO | 65 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Max%20HBO.mrs) | 2026/12/11 |
+| Maybank MY | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Maybank%20MY.mrs) | 2026/12/14 |
 | McDonalds CN | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/McDonalds%20CN.mrs) | 2026/12/11 |
 | MCP World | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MCP%20World.mrs) | 2026/12/11 |
 | MDN | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MDN.mrs) | 2026/12/13 |
@@ -1069,6 +1107,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | PlayStation | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/PlayStation.mrs) | 2026/12/11 |
 | Plum | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Plum.mrs) | 2026/12/13 |
 | Pluto TV | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pluto%20TV.mrs) | 2026/12/11 |
+| PNC US | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/PNC%20US.mrs) | 2026/12/14 |
 | Pocket Casts | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Pocket%20Casts.mrs) | 2026/12/11 |
 | Poe | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Poe.mrs) | 2026/12/11 |
 | Politico | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Politico.mrs) | 2026/12/11 |
@@ -1082,6 +1121,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | pptv | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pptv.mrs) | 2026/12/11 |
 | Prime Video | 22 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Prime%20Video.mrs) | 2026/12/11 |
 | Princess Connect JP | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Princess%20Connect%20JP.mrs) | 2026/12/11 |
+| Product Hunt | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Product%20Hunt.mrs) | 2026/12/14 |
 | Project Moon | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Project%20Moon.mrs) | 2026/12/11 |
 | Project Sekai | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Project%20Sekai.mrs) | 2026/12/11 |
 | Proquest | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Proquest.mrs) | 2026/12/13 |
@@ -1109,7 +1149,6 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Quora | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Quora.mrs) | 2026/12/11 |
 | qweather | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/qweather.mrs) | 2026/12/11 |
 | Qwen | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Qwen.mrs) | 2026/12/11 |
-| Qwen Intl | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Qwen%20Intl.mrs) | 2026/12/11 |
 | Rabby | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Rabby.mrs) | 2026/12/13 |
 | Radiko | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Radiko.mrs) | 2026/12/11 |
 | Radio Free Asia | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Radio%20Free%20Asia.mrs) | 2026/12/11 |
@@ -1118,6 +1157,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Rakuten Bank JP | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Rakuten%20Bank%20JP.mrs) | 2026/12/11 |
 | Raydium | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Raydium.mrs) | 2026/12/13 |
 | RBC CA | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/RBC%20CA.mrs) | 2026/12/11 |
+| Reading | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Reading.mrs) | 2026/12/14 |
 | Readthedocs | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Readthedocs.mrs) | 2026/12/13 |
 | Reagroup | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Reagroup.mrs) | 2026/12/11 |
 | Realclear | 17 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Realclear.mrs) | 2026/12/11 |
@@ -1131,6 +1171,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Replicate | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Replicate.mrs) | 2026/12/11 |
 | Replit | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Replit.mrs) | 2026/12/11 |
 | Reuters | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Reuters.mrs) | 2026/12/11 |
+| Revolut | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Revolut.mrs) | 2026/12/14 |
 | RFE RL | 30 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/RFE%20RL.mrs) | 2026/12/11 |
 | RFI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/RFI.mrs) | 2026/12/11 |
 | Ria Money Transfer | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ria%20Money%20Transfer.mrs) | 2026/12/13 |
@@ -1159,6 +1200,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | sakurafrp | 58 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/sakurafrp.mrs) | 2026/12/11 |
 | SambaNova | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SambaNova.mrs) | 2026/12/11 |
 | Samsung CN | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Samsung%20CN.mrs) | 2026/12/13 |
+| Samsung Pay | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Samsung%20Pay.mrs) | 2026/12/14 |
 | Sankei | 30 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sankei.mrs) | 2026/12/11 |
 | Santander | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Santander.mrs) | 2026/12/11 |
 | Saxo Bank | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Saxo%20Bank.mrs) | 2026/12/13 |
@@ -1173,6 +1215,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Sci Hub | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sci%20Hub.mrs) | 2026/12/13 |
 | Sciencedirect | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sciencedirect.mrs) | 2026/12/13 |
 | SCMP | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SCMP.mrs) | 2026/12/11 |
+| Scotiabank CA | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Scotiabank%20CA.mrs) | 2026/12/14 |
 | seasun | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/seasun.mrs) | 2026/12/11 |
 | Secom | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Secom.mrs) | 2026/12/13 |
 | Sectigo | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sectigo.mrs) | 2026/12/13 |
@@ -1216,6 +1259,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Snapcraft | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Snapcraft.mrs) | 2026/12/13 |
 | SNK | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SNK.mrs) | 2026/12/11 |
 | snodehome | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/snodehome.mrs) | 2026/12/11 |
+| Societe Generale FR | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Societe%20Generale%20FR.mrs) | 2026/12/14 |
 | SoFi US | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SoFi%20US.mrs) | 2026/12/13 |
 | sogou | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/sogou.mrs) | 2026/12/11 |
 | sohu | 18 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/sohu.mrs) | 2026/12/11 |
@@ -1227,6 +1271,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | SoundCloud | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SoundCloud.mrs) | 2026/12/11 |
 | Soundofhope | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Soundofhope.mrs) | 2026/12/11 |
 | Sourceforge | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sourceforge.mrs) | 2026/12/13 |
+| Sourcegraph Cody | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sourcegraph%20Cody.mrs) | 2026/12/14 |
 | Sourcehut | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sourcehut.mrs) | 2026/12/13 |
 | Soyjakparty | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Soyjakparty.mrs) | 2026/12/13 |
 | Splitit | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Splitit.mrs) | 2026/12/13 |
@@ -1254,13 +1299,15 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Steam Inventory Helper | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Steam%20Inventory%20Helper.mrs) | 2026/12/11 |
 | SteamDB | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SteamDB.mrs) | 2026/12/11 |
 | Steamunlocked | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Steamunlocked.mrs) | 2026/12/11 |
+| StepFun | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/StepFun.mrs) | 2026/12/14 |
+| StepFun Intl | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/StepFun%20Intl.mrs) | 2026/12/14 |
 | sto-express | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/sto-express.mrs) | 2026/12/11 |
 | Straits Times | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Straits%20Times.mrs) | 2026/12/11 |
 | Straitsx | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Straitsx.mrs) | 2026/12/11 |
 | Strikingly | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Strikingly.mrs) | 2026/12/13 |
 | Stripe | 170 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Stripe.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Stripe-IP.mrs) | 2026/12/12 |
 | Subscene | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Subscene.mrs) | 2026/12/11 |
-| Substack | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Substack.mrs) | 2026/12/11 |
+| Substack | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Substack.mrs) | 2026/12/14 |
 | suishouji | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/suishouji.mrs) | 2026/12/11 |
 | sumkoo | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/sumkoo.mrs) | 2026/12/11 |
 | Sunbit | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Sunbit.mrs) | 2026/12/13 |
@@ -1278,6 +1325,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Tabby | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tabby.mrs) | 2026/12/13 |
 | taihe | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/taihe.mrs) | 2026/12/11 |
 | taikang | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/taikang.mrs) | 2026/12/11 |
+| Taishin Bank TW | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Taishin%20Bank%20TW.mrs) | 2026/12/14 |
 | Take-Two 2K | 17 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Take-Two%202K.mrs) | 2026/12/11 |
 | Talkatone | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Talkatone.mrs) | 2026/12/13 |
 | Tamara | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tamara.mrs) | 2026/12/13 |
@@ -1303,7 +1351,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Tencent Cloud | 289 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Cloud.mrs) | 2026/12/13 |
 | Tencent Games | 84 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Games.mrs) | 2026/12/11 |
 | Tencent Games Intl | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Games%20Intl.mrs) | 2026/12/11 |
-| Tencent Hunyuan | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Hunyuan.mrs) | 2026/12/11 |
+| Tencent Hunyuan | 24 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Hunyuan.mrs) | 2026/12/14 |
 | Tencent Music | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Music.mrs) | 2026/12/11 |
 | Tencent SkillHub | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20SkillHub.mrs) | 2026/12/11 |
 | Tencent Yuanbao | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Yuanbao.mrs) | 2026/12/11 |
@@ -1319,13 +1367,14 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | The Economist | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/The%20Economist.mrs) | 2026/12/11 |
 | The Guardian | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/The%20Guardian.mrs) | 2026/12/11 |
 | The New Yorker | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/The%20New%20Yorker.mrs) | 2026/12/11 |
+| The Telegraph | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/The%20Telegraph.mrs) | 2026/12/14 |
 | The Times | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/The%20Times.mrs) | 2026/12/11 |
 | Thelinuxfoundation | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Thelinuxfoundation.mrs) | 2026/12/13 |
 | Thesun | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Thesun.mrs) | 2026/12/11 |
 | Thetype | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Thetype.mrs) | 2026/12/11 |
 | Thomsonreuters | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Thomsonreuters.mrs) | 2026/12/11 |
 | Threads | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Threads.mrs) | 2026/12/11 |
-| Threema | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Threema.mrs) | 2026/12/11 |
+| Threema | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Threema.mrs) | 2026/12/14 |
 | Thunes | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Thunes.mrs) | 2026/12/13 |
 | tiancity | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/tiancity.mrs) | 2026/12/11 |
 | Tiangong AI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tiangong%20AI.mrs) | 2026/12/11 |
@@ -1366,7 +1415,9 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Trustwave | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trustwave.mrs) | 2026/12/13 |
 | Tubi | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tubi.mrs) | 2026/12/11 |
 | Tumblr | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tumblr.mrs) | 2026/12/11 |
+| TuneIn | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TuneIn.mrs) | 2026/12/14 |
 | Tvb | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tvb.mrs) | 2026/12/11 |
+| TVB News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TVB%20News.mrs) | 2026/12/14 |
 | Tvdb | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tvdb.mrs) | 2026/12/11 |
 | TVer | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TVer.mrs) | 2026/12/11 |
 | Twca | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Twca.mrs) | 2026/12/13 |
@@ -1399,6 +1450,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | vaptcha | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/vaptcha.mrs) | 2026/12/11 |
 | Varo Bank | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Varo%20Bank.mrs) | 2026/12/13 |
 | Venmo | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Venmo.mrs) | 2026/12/11 |
+| Vercel v0 | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Vercel%20v0.mrs) | 2026/12/14 |
 | Verifone | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Verifone.mrs) | 2026/12/11 |
 | Verisign Pki | 50 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Verisign%20Pki.mrs) | 2026/12/13 |
 | vgtime | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/vgtime.mrs) | 2026/12/11 |
@@ -1441,6 +1493,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Webull | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Webull.mrs) | 2026/12/13 |
 | Weibo | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Weibo.mrs) | 2026/12/11 |
 | Weibo Intl | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Weibo%20Intl.mrs) | 2026/12/11 |
+| Weights and Biases | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Weights%20and%20Biases.mrs) | 2026/12/14 |
 | weiphone | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/weiphone.mrs) | 2026/12/11 |
 | Weixin | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Weixin.mrs) | 2026/12/12 |
 | WeLab Bank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/WeLab%20Bank%20HK.mrs) | 2026/12/11 |
@@ -1512,7 +1565,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | yunfanjiasu | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/yunfanjiasu.mrs) | 2026/12/11 |
 | yy | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/yy.mrs) | 2026/12/11 |
 | Z Library | 48 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Z%20Library.mrs) | 2026/12/13 |
-| Z.ai | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Z.ai.mrs) | 2026/12/11 |
+| Z.ai | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Z.ai.mrs) | 2026/12/14 |
 | ZA Bank HK | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ZA%20Bank%20HK.mrs) | 2026/12/11 |
 | Zaobao | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Zaobao.mrs) | 2026/12/11 |
 | ZB | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ZB.mrs) | 2026/12/11 |

@@ -1,0 +1,7 @@
+DOMAIN,bankofamerica.com
+DOMAIN,business.bankofamerica.com
+DOMAIN,info.bankofamerica.com
+DOMAIN,online.cashpro.bankofamerica.com
+DOMAIN,secure.bankofamerica.com
+DOMAIN,staticweb.bankofamerica.com
+DOMAIN,www.bankofamerica.com

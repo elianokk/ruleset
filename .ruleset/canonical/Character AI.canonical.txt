@@ -1,0 +1,2 @@
+DOMAIN,character.ai
+DOMAIN,support.character.ai

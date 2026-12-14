@@ -1,9 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 812
+# Updated: 2026/12/14
+# Rule Count: 845
 
 domain_set:
+  - lemonadefi.app.link
   - standchartbank.sc.omtrdc.net
   - standchartbank.tt.omtrdc.net
 
@@ -24,6 +25,7 @@ domain_suffix_set:
   - agri-bank.com
   - agroros.ru
   - ai-bank.ru
+  - ajbell.co.uk
   - akbars.ru
   - akcept.ru
   - akibank.ru
@@ -102,6 +104,7 @@ domain_suffix_set:
   - chibakogyo-bank.co.jp
   - chid.com.mm
   - chikubank.co.jp
+  - chime.com
   - chugokubank.co.jp
   - cibank.ru
   - cifra-bank.ru
@@ -115,6 +118,7 @@ domain_suffix_set:
   - crediteurope.ru
   - creditural.ru
   - cu.ru
+  - current.com
   - custody.ru
   - daiichibank.co.jp
   - data-tscbank.ru
@@ -123,6 +127,7 @@ domain_suffix_set:
   - dbmoscow.ru
   - dbo-dengi.online
   - dcapital.ru
+  - degiro.com
   - deltacredit.ru
   - depository.ru
   - derzhava.ru
@@ -141,10 +146,12 @@ domain_suffix_set:
   - enterly.ru
   - era-invest.ru
   - etna.ai
+  - etoro.com
   - evrofinance.ru
   - eximbank.ru
   - expobank.ru
   - fibank.bg
+  - fidelity.co.uk
   - finambank.ru
   - finance.ozon.ru
   - finstarbank.ru
@@ -152,6 +159,7 @@ domain_suffix_set:
   - firstrade.com
   - forabank.ru
   - forshtadt.ru
+  - freetrade.io
   - fsmone.com
   - fsmone.com.hk
   - fsmone.com.my
@@ -184,19 +192,23 @@ domain_suffix_set:
   - gbank.com.mm
   - gebank.ru
   - genbank.ru
+  - getchip.uk
   - ghbi.ir
   - gosdolgi.ru
   - gpb.ru
   - gunmabank.co.jp
   - halvacard.ru
+  - hellostake.com
   - hibank24.com
   - higobank.co.jp
   - hiroshimabank.co.jp
+  - hl.co.uk
   - hokkoku.co.jp
   - hokuetsubank.co.jp
   - hokutobank.co.jp
   - hokuyobank.co.jp
   - home.bank
+  - home.saxo
   - homecredit.ru
   - hsbc
   - hsbc-alternatives.de
@@ -266,6 +278,7 @@ domain_suffix_set:
   - ifastgp.com.hk
   - ifastnetwork.com
   - ifasttv.com
+  - ii.co.uk
   - ikedashinsen.co.jp
   - in-bank.ru
   - ingobank.ru
@@ -279,6 +292,7 @@ domain_suffix_set:
   - interactivebrokers.com.sg
   - interactivebrokers.eu
   - interactivebrokers.ie
+  - investengine.com
   - investpay.ru
   - isnbank.ru
   - it-katok.ru
@@ -327,7 +341,9 @@ domain_suffix_set:
   - laohu8.com
   - lbctrl.com
   - lbkrs.com
+  - lemonade.finance
   - lifestyle-tec.ru
+  - lightyear.com
   - link.com
   - lockobank.ru
   - longbridge.cloud
@@ -367,7 +383,10 @@ domain_suffix_set:
   - mobmyanmar.com
   - modulbank.ru
   - moex.com
+  - monese.com
   - moneta.ru
+  - moneyboxapp.com
+  - moneyfarm.com
   - moomoo.com
   - moomooequity.com
   - moomootrustee.com
@@ -400,6 +419,7 @@ domain_suffix_set:
   - nskbl.ru
   - nspk.ru
   - number26.de
+  - nutmeg.com
   - ogakikyoritsu.co.jp
   - oitabank.co.jp
   - okbank.ru
@@ -410,6 +430,7 @@ domain_suffix_set:
   - payment.ru
   - paypay-bank.co.jp
   - payzonaecom.com
+  - personalinvesting.jpmorgan.com
   - pervbank.ru
   - phoenix-ca.ru
   - pikhtabank.ru
@@ -426,6 +447,7 @@ domain_suffix_set:
   - psb.ru
   - psbank.ru
   - pskb.com
+  - public.com
   - pvubank.com
   - qmb.ir
   - raiffeisen.ru
@@ -444,6 +466,7 @@ domain_suffix_set:
   - rf-sim-mobile.ru
   - rncb.ru
   - rncoluminis.ru
+  - robinhood.com
   - rosbank-auto.ru
   - rosbank-capital.ru
   - rosbank-credit.com
@@ -474,6 +497,7 @@ domain_suffix_set:
   - sbishinseibank.co.jp
   - sbpvtb.ru
   - sbrf.ru
+  - scalable.capital
   - scb.ru
   - schwab.co.uk
   - schwab.com
@@ -534,6 +558,7 @@ domain_suffix_set:
   - stripecdn.com
   - surugabank.co.jp
   - svoi.ru
+  - swissquote.com
   - t-access.ru
   - t-bank-app.ru
   - t-bank-app.su
@@ -570,6 +595,7 @@ domain_suffix_set:
   - tejaratbank.ir
   - thbank.ru
   - thinkorswim.com
+  - tide.co
   - tigerbbs.com
   - time-messenger.ru
   - timerbank.ru
@@ -596,6 +622,8 @@ domain_suffix_set:
   - toyobank.co.jp
   - toyota-bank.ru
   - tpension.ru
+  - traderepublic.com
+  - trading212.com
   - tradingview.com
   - transferwise.com
   - transstroybank.ru
@@ -618,6 +646,7 @@ domain_suffix_set:
   - veb.ru
   - venets-bank.ru
   - vfbank.ru
+  - vivid.money
   - vlb100.ru
   - vlbb.ru
   - vtb-direct.com
@@ -630,8 +659,11 @@ domain_suffix_set:
   - waveomoney.com.mm
   - wb-bank.ru
   - wbrks.com
+  - wealthify.com
+  - webull.com
   - westernunion.ru
   - wise.com
+  - withplum.com
   - xiaohu8.com
   - xn----7sbhmncai5a0arm7c1e.xn--p1ai
   - xn----8sbkfzespdwig.xn--p1ai
@@ -642,6 +674,7 @@ domain_suffix_set:
   - xn--b1aechhj6bof8g5a.site
   - xn--d1abkf4ap.fun
   - xn--h1ao.site
+  - xtb.com
   - yamagatabank.co.jp
   - yamaguchibank.co.jp
   - yamanashibank.co.jp

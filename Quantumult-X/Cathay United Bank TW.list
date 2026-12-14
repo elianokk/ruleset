@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 3
+
+host,cathaybk.com.tw,proxy
+host,www.cathay-cube.com.tw,proxy
+host,www.cathaybk.com.tw,proxy

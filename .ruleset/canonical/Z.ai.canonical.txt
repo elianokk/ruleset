@@ -1,1 +1,4 @@
+DOMAIN,api.z.ai
+DOMAIN,chat.z.ai
+DOMAIN,docs.z.ai
 DOMAIN,z.ai

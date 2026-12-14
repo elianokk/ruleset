@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 53131
+# Updated: 2026/12/14
+# Rule Count: 53130
 
 domain_set:
   - account-cn.alibabacloud.com
@@ -22590,7 +22590,6 @@ domain_suffix_set:
   - klfgitalk.cn
   - kling-ai.com
   - klingai.cn
-  - klingai.com
   - klmymarathon.com
   - klndaqdk.com
   - klonline.cn

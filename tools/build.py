@@ -18,9 +18,21 @@ INTL_CATEGORIES = {'AI Intl', 'Games Intl', 'News Intl', 'Media Intl', 'Social I
 BUSINESS_CATALOG = json.loads((STATE / 'registry' / 'business-catalog.json').read_text('utf-8'))
 FUNCTIONAL_CATEGORIES = {item['name'] for item in BUSINESS_CATALOG['functional_categories']}
 BRAND_CATEGORIES = {'Brand Services', 'Brand Bundles'}
-PROXY_CATEGORIES = INTL_CATEGORIES | FUNCTIONAL_CATEGORIES | BRAND_CATEGORIES | {'Finance Intl'}
+PROXY_CATEGORIES = INTL_CATEGORIES | FUNCTIONAL_CATEGORIES | BRAND_CATEGORIES | {'Standalone'}
 DIRECT_CATEGORIES = {'China-Native', 'Foreign Direct', 'China', 'Domestic aggregate'}
 OUTPUT_NAME = {'News Intl': 'News-Intl'}
+# Each published AI bundle also belongs in AI Intl, including domestic and shared
+# endpoints. Keep source regions separate until direct routes and filters are final.
+OUTPUT_MERGES = {
+    'Alibaba AI Intl': ('Qwen Intl', 'Alibaba Model Studio Intl'),
+    'Tencent Hunyuan': ('Tencent Hunyuan', 'Tencent Hunyuan Intl', 'Tencent Hunyuan Shared'),
+    'ByteDance AI': ('ByteDance AI Intl', 'ByteDance Seed', 'BytePlus ModelArk'),
+    'Baidu AI': ('Baidu ERNIE', 'Baidu Qianfan Intl'),
+    'Kling AI': ('Kling AI', 'Kling AI Intl', 'Kling AI Media'),
+}
+MERGED_SOURCE_TO_OUTPUT = {
+    source: target for target, sources in OUTPUT_MERGES.items() for source in sources
+}
 RULE_DOMAIN_RE = re.compile(r'(?=.{1,253}$)[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)*\Z')
 DOMAIN_RE = re.compile(r'(?=.{1,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\Z')
 
@@ -141,6 +153,7 @@ def ancestors(domain: str):
         yield '.'.join(labels[i:])
 
 def protected_parents(exact, suffix):
+    from service_policy import SHARED_PARENTS, REGIONAL_HOSTS
     # A dedicated GitLab asset host takes precedence over the shared domestic
     # service. Other conflicting hosts/suffixes must still be checked normally.
     parents = {}
@@ -149,6 +162,8 @@ def protected_parents(exact, suffix):
             for parent in ancestors(root):
                 if (kind == 'DOMAIN' and root == 'gitlab-assets.oss-cn-hongkong.aliyuncs.com'
                         and parent == 'aliyuncs.com'):
+                    continue
+                if parent in SHARED_PARENTS and root in REGIONAL_HOSTS:
                     continue
                 parents.setdefault(parent, (kind, root))
     return parents
@@ -251,7 +266,8 @@ def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], t
 
 def render_for_client(client: str, exact: list[str], suffix: list[str], policy: str,
                      ip_cidr: list[str] | None = None, *, ip_no_resolve: bool = False,
-                     domain_policies: dict[str, str] | None = None) -> bytes:
+                     domain_policies: dict[str, str] | None = None,
+                     ip_policies: dict[str, str] | None = None) -> bytes:
     ip_cidr = ip_cidr or []
     ipv4 = [value for value in ip_cidr if ipaddress.ip_network(value).version == 4]
     ipv6 = [value for value in ip_cidr if ipaddress.ip_network(value).version == 6]
@@ -264,8 +280,11 @@ def render_for_client(client: str, exact: list[str], suffix: list[str], policy: 
             raise BuildError('Quantumult X domain policy map contains an invalid action')
         ordered_suffix = sorted(suffix, key=lambda d: (-d.count('.'), d)) if domain_policies is not None else suffix
         lines = [f'host,{d},{policies.get(d, policy)}' for d in exact] + [f'host-suffix,{d},{policies.get(d, policy)}' for d in ordered_suffix]
-        lines += [f'ip-cidr,{value},{policy}{option}' for value in ipv4]
-        lines += [f'ip6-cidr,{value},{policy}{option}' for value in ipv6]
+        if ip_policies is not None and (set(ip_policies) != set(ip_cidr) or not set(ip_policies.values()) <= {'direct', 'proxy'}):
+            raise BuildError('Quantumult X IP policy map is incomplete or invalid')
+        routes = ip_policies or {}
+        lines += [f'ip-cidr,{value},{routes.get(value, policy)}{option}' for value in ipv4]
+        lines += [f'ip6-cidr,{value},{routes.get(value, policy)}{option}' for value in ipv6]
     elif client in {'Surge', 'Loon', 'Shadowrocket'}:
         lines = [f'DOMAIN,{d}' for d in exact] + [f'DOMAIN-SUFFIX,{d}' for d in suffix]
         lines += [f'IP-CIDR,{value}{option}' for value in ipv4]
@@ -292,6 +311,62 @@ def load_rows() -> list[dict]:
         out.append({'name': name, 'output_name': OUTPUT_NAME.get(name, name), 'categories': row.get('categories', []), 'exact': exact, 'suffix': suffix})
     return out
 
+def default_policy(row: dict) -> str:
+    return row.get('routing', 'proxy' if set(row['categories']) & PROXY_CATEGORIES else 'direct')
+
+
+def merge_output_rows(rows: list[dict]) -> list[dict]:
+    """Add complete filtered bundles to AI Intl without changing regional routes."""
+    by_name = {row['name']: row for row in rows}
+    if len(by_name) != len(rows):
+        raise BuildError('duplicate input rule before AI merge')
+    if 'AI Intl' not in by_name:
+        raise BuildError('missing required aggregate: AI Intl')
+    # Keep each detail's actions local. AI Intl uses its own routing policy.
+    aggregate = dict(by_name['AI Intl'])
+    for key in ('exact', 'suffix', 'ip_cidr'):
+        aggregate[key] = set(aggregate.get(key, ()))
+    result = [aggregate if row['name'] == 'AI Intl' else row
+              for row in rows if row['name'] not in MERGED_SOURCE_TO_OUTPUT]
+    occupied = {row['output_name'].casefold() for row in result}
+    for target, sources in OUTPUT_MERGES.items():
+        missing = sorted(set(sources) - by_name.keys())
+        if missing:
+            raise BuildError(f'{target}: missing merge inputs: {missing}')
+        if target.casefold() in occupied:
+            raise BuildError(f'{target}: merged output collides with an unrelated rule')
+        row = {'name': target, 'output_name': target, 'categories': ['AI Intl'],
+               'exact': set(), 'suffix': set(), 'ip_cidr': set(), 'merged_from': list(sources)}
+        policies = {}
+        for source in sources:
+            item = by_name[source]
+            action = default_policy(item)
+            if action not in {'direct', 'proxy'} or item.get('qx_domain_policies'):
+                raise BuildError(f'{target}: unsupported routing in {source}')
+            for key in ('exact', 'suffix', 'ip_cidr'):
+                for value in item.get(key, ()):
+                    row[key].add(value)
+                    if policies.setdefault(value, action) != action:
+                        raise BuildError(f'{target}: conflicting routes for {value}')
+        if not policies:
+            raise BuildError(f'{target}: merged subscription would be empty')
+        # Compaction may hide a more specific route. Never drop a policy change.
+        for host in row['exact'] | row['suffix']:
+            for parent in ancestors(host):
+                if parent in row['suffix'] and policies[host] != policies[parent]:
+                    raise BuildError(f'{target}: conflicting routes for {host} and {parent}')
+        if set(policies.values()) != {'proxy'}:
+            ex, su = compact(row['exact'], row['suffix'])
+            row['qx_domain_policies'] = {d: policies[d] for d in ex + su}
+            if row['ip_cidr']:
+                row['qx_ip_policies'] = {ip: policies[ip] for ip in sorted(row['ip_cidr'])}
+            row['routing'] = 'mixed'
+        for key in ('exact', 'suffix', 'ip_cidr'):
+            aggregate[key].update(row[key])
+        result.append(row)
+    return result
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument('--source-url', default=SOURCE_URL)
@@ -317,7 +392,11 @@ def main() -> int:
         china_cidrs, china_ip_source = load_china_cidrs(offline=args.offline)
         if args.fetch_only:
             from ip_rules import load_platform_cidrs
-            load_platform_cidrs(offline=args.offline)
+            _, sources = load_platform_cidrs(offline=args.offline)
+            if not args.offline:
+                stale = [r['platform'] for r in sources if r['mode'] != 'fresh']
+                if mode != 'fresh' or china_ip_source['mode'] != 'fresh' or stale:
+                    raise BuildError(f'Incomplete refresh: domains={mode}, China IP={china_ip_source["mode"]}, platform fallback={stale}')
             print(json.dumps({'source_mode': mode, 'source_domains': len(source_domains), 'source': source_stats,
                               'china_ip_source': china_ip_source}, ensure_ascii=False))
             return 0
@@ -407,6 +486,7 @@ def main() -> int:
         add_routes(rows, source, sites, dead_domains)
         blocking_rules, blocking_reports = prepare_all(rows, {'Ads': ads, 'Trackers': trackers},
                                                        business_domains=business_domains, source=source)
+        rows = merge_output_rows(rows)
         business_report = save_report(business_metadata, {name: info.get('business_exemptions', []) for name, info in blocking_reports.items()}, business_decisions)
         pcdn_report = blocking_reports['pcdn']
         results = []
@@ -431,7 +511,7 @@ def main() -> int:
                 ex, su = compact(exact, suffix)
             ip_cidrs = sorted(set(row.get('ip_cidr', [])), key=lambda value: (ipaddress.ip_network(value).version, int(ipaddress.ip_network(value).network_address), ipaddress.ip_network(value).prefixlen))
             if not ex and not su and not ip_cidrs: continue
-            policy = 'direct' if name == 'HomeKit' else 'reject' if name in BLOCKING_NAMES else row.get('routing', 'proxy' if set(row['categories']) & PROXY_CATEGORIES else 'direct')
+            policy = 'direct' if name == 'HomeKit' else 'reject' if name in BLOCKING_NAMES else default_policy(row)
             extra = blocking_rules[name].singbox_extra() if name in blocking_rules else None
             safe = safe_name(outname)
             for client, ext in CLIENTS.items():
@@ -486,7 +566,7 @@ def main() -> int:
                         compiled_count['srs'] += 1
                     hash_state[f'{outname}:{client}'] = {'input': digest, 'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
                 else:
-                    write_if_changed(target, render_for_client(client, ex, su, policy, ip_cidrs, ip_no_resolve=name not in {'China', 'China-Native'}, domain_policies=row.get('qx_domain_policies')))
+                    write_if_changed(target, render_for_client(client, ex, su, policy, ip_cidrs, ip_no_resolve=name not in {'China', 'China-Native'}, domain_policies=row.get('qx_domain_policies'), ip_policies=row.get('qx_ip_policies')))
             artifacts = {client: [safe + ext] for client, ext in CLIENTS.items()}
             artifacts['sing-box'].append(safe + '.json')
             if extra:
@@ -495,12 +575,15 @@ def main() -> int:
             if ip_cidrs:
                 for client in ('Mihomo', 'Stash'):
                     artifacts[client].append(safe + '-IP.mrs')
-            results.append({'name': outname, 'canonical_name': name, 'categories': row['categories'], 'routing': policy,
+            results.append({'name': outname, 'canonical_name': None if row.get('merged_from') else name,
+                            **({'merged_from': row['merged_from']} if 'merged_from' in row else {}),
+                            'categories': row['categories'], 'routing': policy,
                             'exact_count': len(ex), 'suffix_count': len(su), 'domain_count': len(ex)+len(su),
                             'ip_cidr_count': len(ip_cidrs),
                             'ip_cidr4_count': sum(ipaddress.ip_network(value).version == 4 for value in ip_cidrs),
                             'ip_cidr6_count': sum(ipaddress.ip_network(value).version == 6 for value in ip_cidrs),
                             'total': len(ex)+len(su)+len(ip_cidrs), 'client_artifacts': artifacts,
+                            **({'qx_ip_policies': row['qx_ip_policies']} if row.get('qx_ip_policies') else {}),
                             **({'qx_domain_policies': row['qx_domain_policies']} if row.get('qx_domain_policies') else {})})
         render_all(ROOT, blocking_rules, blocking_reports)
         dns_report = publish_dns(tuple(blocking_rules.values()), mihomo, singbox, args.skip_compile)
@@ -508,8 +591,11 @@ def main() -> int:
         results.extend(render_apns(ROOT, mihomo, singbox, roundtrip=not args.no_roundtrip, skip_compile=args.skip_compile))
         # Audit rendered scopes, after regional merging, lifecycle and block filters.
         coverage = json.loads((STATE / 'brand-coverage.json').read_text('utf-8'))
-        scopes = read_scopes(client_dir, [r['name'] for r in results if r.get('canonical_name')])
-        checks = audit(scopes, coverage['brands'], previous_direct, dead_domains, blocking_rules.values())
+        scopes = read_scopes(client_dir, [r['name'] for r in results if r.get('canonical_name') or r.get('merged_from')])
+        migrations = json.loads((STATE / 'registry/scope-migrations.json').read_bytes())
+        checks = audit(scopes, coverage['brands'], previous_direct, dead_domains, blocking_rules.values(), migrations)
+        from service_policy import verify_services
+        checks['service_groups'] = verify_services(scopes, results, json.loads((STATE/'all-facts.json').read_bytes()), platform_cidrs['Apple CN'])
         write_if_changed(STATE / 'catalog-audit.json', (json.dumps(checks, ensure_ascii=False, indent=2) + '\n').encode())
         if checks['status'] != 'passed':
             raise BuildError('lost domestic coverage or missing product rules; see .ruleset/catalog-audit.json')

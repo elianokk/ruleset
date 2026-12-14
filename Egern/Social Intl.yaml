@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 866
+# Updated: 2026/12/14
+# Rule Count: 869
 
 domain_set:
   - discord-attachments-uploads-prd.storage.googleapis.com
@@ -15,8 +15,8 @@ domain_set:
   - linkedin.sc.omtrdc.net
   - live-patreon-marketing.pantheonsite.io
   - news.ycombinator.com
-  - stun.threema.ch
-  - substack.com
+  - producthunt.com
+  - www.producthunt.com
   - www.quora.com.cdn.cloudflare.net
 
 domain_suffix_set:
@@ -738,6 +738,7 @@ domain_suffix_set:
   - stackoverflowteams.com
   - stacksnippets.net
   - submarin.online
+  - substack.com
   - superuser.com
   - supportfacebook.com
   - sushi.ski
@@ -767,6 +768,8 @@ domain_suffix_set:
   - thesffblog.com
   - threads.com
   - threads.net
+  - threema.ch
+  - threema.com
   - toplayerserver.com
   - trpger.us
   - truthsocial.com

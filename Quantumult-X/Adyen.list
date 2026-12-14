@@ -1,7 +1,24 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 2
+# Updated: 2026/12/14
+# Rule Count: 19
 
 host,adyen.com,proxy
+host,checkoutshopper-live-au.cdn.adyen.com,proxy
+host,checkoutshopper-live-in.cdn.adyen.com,proxy
+host,checkoutshopper-live-nea.cdn.adyen.com,proxy
+host,checkoutshopper-live-us.cdn.adyen.com,proxy
+host,checkoutshopper-live.adyen.com,proxy
+host,checkoutshopper-live.cdn.adyen.com,proxy
 host,www.adyen.com,proxy
+ip-cidr,62.146.248.0/21,proxy,no-resolve
+ip-cidr,82.199.87.128/26,proxy,no-resolve
+ip-cidr,82.199.90.136/29,proxy,no-resolve
+ip-cidr,82.199.90.160/27,proxy,no-resolve
+ip-cidr,85.184.228.0/22,proxy,no-resolve
+ip-cidr,91.212.42.0/24,proxy,no-resolve
+ip-cidr,135.84.148.0/22,proxy,no-resolve
+ip-cidr,145.63.64.0/18,proxy,no-resolve
+ip-cidr,147.12.16.0/20,proxy,no-resolve
+ip-cidr,185.101.196.0/22,proxy,no-resolve
+ip-cidr,213.52.172.0/25,proxy,no-resolve

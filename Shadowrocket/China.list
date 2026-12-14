@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 53590
+# Updated: 2026/12/14
+# Rule Count: 53589
 
 DOMAIN,21vbc.com
 DOMAIN,21vbluecloud.com
@@ -22887,7 +22887,6 @@ DOMAIN-SUFFIX,kldoctor.cn
 DOMAIN-SUFFIX,klfgitalk.cn
 DOMAIN-SUFFIX,kling-ai.com
 DOMAIN-SUFFIX,klingai.cn
-DOMAIN-SUFFIX,klingai.com
 DOMAIN-SUFFIX,klmymarathon.com
 DOMAIN-SUFFIX,klndaqdk.com
 DOMAIN-SUFFIX,klonline.cn

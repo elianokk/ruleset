@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 885
+# Updated: 2026/12/14
+# Rule Count: 921
 
 host,a.ppy.sh,proxy
 host,a4e8s8k3.map2.ssl.hwcdn.net,proxy
@@ -37,6 +37,7 @@ host,f3b7q2p3.ssl.hwcdn.net,proxy
 host,gamedownloads-rockstargames-com.akamaized.net,proxy
 host,gamer-cds.cdn.hinet.net,proxy
 host,gamer2-cds.cdn.hinet.net,proxy
+host,gamespot.com,proxy
 host,geforcenow.com,proxy
 host,gog-cdn-lumen.secure2.footprint.net,proxy
 host,gog-cdn.akamaized.net,proxy
@@ -110,6 +111,7 @@ host,www.bandainamco.co.jp,proxy
 host,www.bandainamcoent.com,proxy
 host,www.capcom.com,proxy
 host,www.eurogamer.net,proxy
+host,www.gamespot.com,proxy
 host,www.pcgamer.com,proxy
 host,www.square-enix-games.com,proxy
 host,www.square-enix.com,proxy
@@ -121,6 +123,8 @@ host-suffix,2kgames.com,proxy
 host-suffix,2ksports.com,proxy
 host-suffix,2kweb.online,proxy
 host-suffix,3lateral.com,proxy
+host-suffix,4gamer.net,proxy
+host-suffix,4gamers.com.tw,proxy
 host-suffix,573.jp,proxy
 host-suffix,ac-pocketcamp.com,proxy
 host-suffix,acesofthunder.net,proxy
@@ -135,12 +139,15 @@ host-suffix,amiibo.com,proxy
 host-suffix,anthemgame.com,proxy
 host-suffix,anthemthegame.com,proxy
 host-suffix,apexlegends.com,proxy
+host-suffix,appget.com,proxy
+host-suffix,appmedia.jp,proxy
 host-suffix,arcraiders.com,proxy
 host-suffix,arma3.com,proxy
 host-suffix,armaplatform.com,proxy
 host-suffix,artstation.com,proxy
 host-suffix,artstationmedia.com,proxy
 host-suffix,artstorm.com,proxy
+host-suffix,automaton-media.com,proxy
 host-suffix,awayoutgame.com,proxy
 host-suffix,ayudanintendo.com,proxy
 host-suffix,bahamut.akamaized.net,proxy
@@ -162,6 +169,7 @@ host-suffix,battleye.com,proxy
 host-suffix,bejeweledstars.com,proxy
 host-suffix,bejewled-stars.com,proxy
 host-suffix,benefitsforeveryworld.com,proxy
+host-suffix,bestdori.com,proxy
 host-suffix,beth.games,proxy
 host-suffix,bethesda.net,proxy
 host-suffix,bethesdagamestudios.com,proxy
@@ -197,6 +205,8 @@ host-suffix,cdprojekt.com,proxy
 host-suffix,cdprojekt.red,proxy
 host-suffix,cdprojektred.com,proxy
 host-suffix,championshipseriesleague.com,proxy
+host-suffix,chess.com,proxy
+host-suffix,chesscomfiles.com,proxy
 host-suffix,chillingo.com,proxy
 host-suffix,chunkbase.com,proxy
 host-suffix,clash.com,proxy
@@ -205,6 +215,7 @@ host-suffix,clashofclans.com,proxy
 host-suffix,clashroyale.com,proxy
 host-suffix,clashroyaleapp.com,proxy
 host-suffix,cncrivals.com,proxy
+host-suffix,colorfulstage.com,proxy
 host-suffix,commandandconquer.com,proxy
 host-suffix,conquerwithcharacter.com,proxy
 host-suffix,convrgencegame.com,proxy
@@ -227,6 +238,8 @@ host-suffix,dawngatechronicles.com,proxy
 host-suffix,dayz.com,proxy
 host-suffix,deadspacegame.com,proxy
 host-suffix,demonware.net,proxy
+host-suffix,denfaminicogamer.jp,proxy
+host-suffix,dengekionline.com,proxy
 host-suffix,diablo.com,proxy
 host-suffix,diablo3.com,proxy
 host-suffix,diablo4.com,proxy
@@ -290,12 +303,14 @@ host-suffix,epicgames.com,proxy
 host-suffix,epicgames.dev,proxy
 host-suffix,epicgamescdn.com,proxy
 host-suffix,escapefromtarkov.com,proxy
+host-suffix,esports.gg,proxy
 host-suffix,europeanwarzoneseries.com,proxy
 host-suffix,excitebots.com,proxy
 host-suffix,fab.com,proxy
 host-suffix,fabricmc.net,proxy
 host-suffix,faceit-cdn.net,proxy
 host-suffix,faceit.com,proxy
+host-suffix,famitsu.com,proxy
 host-suffix,fanatical.com,proxy
 host-suffix,fce.gg,proxy
 host-suffix,ficgs.com,proxy
@@ -319,10 +334,18 @@ host-suffix,futunited.com,proxy
 host-suffix,gaijin.net,proxy
 host-suffix,gaijinent.com,proxy
 host-suffix,game-repack.site,proxy
+host-suffix,gameapps.hk,proxy
 host-suffix,gamebanana.com,proxy
+host-suffix,gamebase.com.tw,proxy
+host-suffix,gamebusiness.jp,proxy
+host-suffix,gamefocus.co.kr,proxy
+host-suffix,gamemeca.com,proxy
+host-suffix,gameover.com.hk,proxy
 host-suffix,gamepass.com,proxy
 host-suffix,gamer.com.tw,proxy
+host-suffix,gamer.ne.jp,proxy
 host-suffix,gamesfirsthelsinki.com,proxy
+host-suffix,gamespark.jp,proxy
 host-suffix,gamesplanet.com,proxy
 host-suffix,gametap.com,proxy
 host-suffix,garena.co.id,proxy
@@ -348,6 +371,7 @@ host-suffix,gog.com,proxy
 host-suffix,gogalaxy.com,proxy
 host-suffix,gooblox.com,proxy
 host-suffix,gpstatic.com,proxy
+host-suffix,greatgame.asia,proxy
 host-suffix,gryphline.cn,proxy
 host-suffix,gryphline.com,proxy
 host-suffix,gryphline.com.cn,proxy
@@ -362,6 +386,7 @@ host-suffix,highmoonstudios.com,proxy
 host-suffix,historyofdota.com,proxy
 host-suffix,historyofdota.net,proxy
 host-suffix,historyofdota.org,proxy
+host-suffix,hobbigame.com,proxy
 host-suffix,honkaiimpact3.com,proxy
 host-suffix,honkaistarrail.com,proxy
 host-suffix,hoyo.link,proxy
@@ -371,9 +396,12 @@ host-suffix,humancoexperience.com,proxy
 host-suffix,humblebundle.com,proxy
 host-suffix,hutpromos.com,proxy
 host-suffix,hyprsense.com,proxy
+host-suffix,igcc.jp,proxy
 host-suffix,ign.com,proxy
+host-suffix,ignimg.com,proxy
 host-suffix,industrialtoys.com,proxy
 host-suffix,infinityward.com,proxy
+host-suffix,inside-games.jp,proxy
 host-suffix,instituteofwar.org,proxy
 host-suffix,itch.io,proxy
 host-suffix,itch.zone,proxy
@@ -436,6 +464,7 @@ host-suffix,maddenrewards.com,proxy
 host-suffix,maddenseason.info,proxy
 host-suffix,maddenseason.net,proxy
 host-suffix,maddenseason.org,proxy
+host-suffix,madewithunity.jp,proxy
 host-suffix,makearmanotwar.com,proxy
 host-suffix,marioandluigidreamteam.com,proxy
 host-suffix,mariobroswii.com,proxy
@@ -544,6 +573,7 @@ host-suffix,nintendowii.com,proxy
 host-suffix,noxygames.com,proxy
 host-suffix,offworldindustries.com,proxy
 host-suffix,offworldindustries.net,proxy
+host-suffix,onlinegamer.jp,proxy
 host-suffix,op.gg,proxy
 host-suffix,optifine.net,proxy
 host-suffix,origin.com,proxy
@@ -610,6 +640,7 @@ host-suffix,pvp.net,proxy
 host-suffix,pvp.tv,proxy
 host-suffix,pvzgw2.com,proxy
 host-suffix,pvzheroes.com,proxy
+host-suffix,qoo-app.com,proxy
 host-suffix,quiltmc.org,proxy
 host-suffix,quixel.com,proxy
 host-suffix,quixel.se,proxy
@@ -684,6 +715,7 @@ host-suffix,rsg.sc,proxy
 host-suffix,rstatic.net,proxy
 host-suffix,ruinedking.com,proxy
 host-suffix,s.team,proxy
+host-suffix,saiganak.com,proxy
 host-suffix,seagroup.com,proxy
 host-suffix,seaofsolitude.com,proxy
 host-suffix,seeurlpcl.com,proxy
@@ -716,6 +748,7 @@ host-suffix,splatoon2tournament.com,proxy
 host-suffix,spore.com,proxy
 host-suffix,spyjinx.com,proxy
 host-suffix,spyrothedragon.com,proxy
+host-suffix,sqool.net,proxy
 host-suffix,squadbusters.com,proxy
 host-suffix,ssx3.com,proxy
 host-suffix,star-conflict.com,proxy
@@ -779,6 +812,7 @@ host-suffix,tarkov.com,proxy
 host-suffix,teamneedforspeed.com,proxy
 host-suffix,tellmewhygame.com,proxy
 host-suffix,tencentgames.com,proxy
+host-suffix,tgdaily.co.kr,proxy
 host-suffix,thedreadwolfrises.com,proxy
 host-suffix,thelegendarystarfy.com,proxy
 host-suffix,thesims.com,proxy
@@ -787,6 +821,7 @@ host-suffix,thesims4.com,proxy
 host-suffix,thesimssocial.com,proxy
 host-suffix,thewitcher.com,proxy
 host-suffix,thewonderful101.com,proxy
+host-suffix,thisisgame.com,proxy
 host-suffix,thunderstore.io,proxy
 host-suffix,thunderstore.org,proxy
 host-suffix,tiberiumalliances.com,proxy
@@ -819,6 +854,7 @@ host-suffix,visceralgames.com,proxy
 host-suffix,vrchat.cloud,proxy
 host-suffix,vrchat.com,proxy
 host-suffix,vrchat.net,proxy
+host-suffix,wanuxi.com,proxy
 host-suffix,wargaming.com,proxy
 host-suffix,wargaming.net,proxy
 host-suffix,wariolandshakeit.com,proxy

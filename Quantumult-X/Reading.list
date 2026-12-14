@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 5
+
+host-suffix,openbook.org.tw,proxy
+host-suffix,ptzwx.com,proxy
+host-suffix,quanben-xiaoshuo.com,proxy
+host-suffix,quanben.io,proxy
+host-suffix,syosetu.com,proxy

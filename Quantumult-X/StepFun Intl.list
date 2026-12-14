@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 4
+
+host,api.stepfun.ai,proxy
+host,audio.stepfun.ai,proxy
+host,platform.stepfun.ai,proxy
+host,studio.stepfun.ai,proxy

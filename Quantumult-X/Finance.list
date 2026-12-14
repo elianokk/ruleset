@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 812
+# Updated: 2026/12/14
+# Rule Count: 845
 
+host,lemonadefi.app.link,proxy
 host,standchartbank.sc.omtrdc.net,proxy
 host,standchartbank.tt.omtrdc.net,proxy
 host-suffix,114bank.co.jp,proxy
@@ -21,6 +22,7 @@ host-suffix,agdbank.com,proxy
 host-suffix,agri-bank.com,proxy
 host-suffix,agroros.ru,proxy
 host-suffix,ai-bank.ru,proxy
+host-suffix,ajbell.co.uk,proxy
 host-suffix,akbars.ru,proxy
 host-suffix,akcept.ru,proxy
 host-suffix,akibank.ru,proxy
@@ -99,6 +101,7 @@ host-suffix,chibabank.co.jp,proxy
 host-suffix,chibakogyo-bank.co.jp,proxy
 host-suffix,chid.com.mm,proxy
 host-suffix,chikubank.co.jp,proxy
+host-suffix,chime.com,proxy
 host-suffix,chugokubank.co.jp,proxy
 host-suffix,cibank.ru,proxy
 host-suffix,cifra-bank.ru,proxy
@@ -112,6 +115,7 @@ host-suffix,credit-zenit.ru,proxy
 host-suffix,crediteurope.ru,proxy
 host-suffix,creditural.ru,proxy
 host-suffix,cu.ru,proxy
+host-suffix,current.com,proxy
 host-suffix,custody.ru,proxy
 host-suffix,daiichibank.co.jp,proxy
 host-suffix,data-tscbank.ru,proxy
@@ -120,6 +124,7 @@ host-suffix,day24.ir,proxy
 host-suffix,dbmoscow.ru,proxy
 host-suffix,dbo-dengi.online,proxy
 host-suffix,dcapital.ru,proxy
+host-suffix,degiro.com,proxy
 host-suffix,deltacredit.ru,proxy
 host-suffix,depository.ru,proxy
 host-suffix,derzhava.ru,proxy
@@ -138,10 +143,12 @@ host-suffix,energotransbank.com,proxy
 host-suffix,enterly.ru,proxy
 host-suffix,era-invest.ru,proxy
 host-suffix,etna.ai,proxy
+host-suffix,etoro.com,proxy
 host-suffix,evrofinance.ru,proxy
 host-suffix,eximbank.ru,proxy
 host-suffix,expobank.ru,proxy
 host-suffix,fibank.bg,proxy
+host-suffix,fidelity.co.uk,proxy
 host-suffix,finambank.ru,proxy
 host-suffix,finance.ozon.ru,proxy
 host-suffix,finstarbank.ru,proxy
@@ -149,6 +156,7 @@ host-suffix,firstprivatebank.com.mm,proxy
 host-suffix,firstrade.com,proxy
 host-suffix,forabank.ru,proxy
 host-suffix,forshtadt.ru,proxy
+host-suffix,freetrade.io,proxy
 host-suffix,fsmone.com,proxy
 host-suffix,fsmone.com.hk,proxy
 host-suffix,fsmone.com.my,proxy
@@ -181,19 +189,23 @@ host-suffix,gaztransbank.ru,proxy
 host-suffix,gbank.com.mm,proxy
 host-suffix,gebank.ru,proxy
 host-suffix,genbank.ru,proxy
+host-suffix,getchip.uk,proxy
 host-suffix,ghbi.ir,proxy
 host-suffix,gosdolgi.ru,proxy
 host-suffix,gpb.ru,proxy
 host-suffix,gunmabank.co.jp,proxy
 host-suffix,halvacard.ru,proxy
+host-suffix,hellostake.com,proxy
 host-suffix,hibank24.com,proxy
 host-suffix,higobank.co.jp,proxy
 host-suffix,hiroshimabank.co.jp,proxy
+host-suffix,hl.co.uk,proxy
 host-suffix,hokkoku.co.jp,proxy
 host-suffix,hokuetsubank.co.jp,proxy
 host-suffix,hokutobank.co.jp,proxy
 host-suffix,hokuyobank.co.jp,proxy
 host-suffix,home.bank,proxy
+host-suffix,home.saxo,proxy
 host-suffix,homecredit.ru,proxy
 host-suffix,hsbc,proxy
 host-suffix,hsbc-alternatives.de,proxy
@@ -263,6 +275,7 @@ host-suffix,ifastgp.com,proxy
 host-suffix,ifastgp.com.hk,proxy
 host-suffix,ifastnetwork.com,proxy
 host-suffix,ifasttv.com,proxy
+host-suffix,ii.co.uk,proxy
 host-suffix,ikedashinsen.co.jp,proxy
 host-suffix,in-bank.ru,proxy
 host-suffix,ingobank.ru,proxy
@@ -276,6 +289,7 @@ host-suffix,interactivebrokers.com.hk,proxy
 host-suffix,interactivebrokers.com.sg,proxy
 host-suffix,interactivebrokers.eu,proxy
 host-suffix,interactivebrokers.ie,proxy
+host-suffix,investengine.com,proxy
 host-suffix,investpay.ru,proxy
 host-suffix,isnbank.ru,proxy
 host-suffix,it-katok.ru,proxy
@@ -324,7 +338,9 @@ host-suffix,lanta.ru,proxy
 host-suffix,laohu8.com,proxy
 host-suffix,lbctrl.com,proxy
 host-suffix,lbkrs.com,proxy
+host-suffix,lemonade.finance,proxy
 host-suffix,lifestyle-tec.ru,proxy
+host-suffix,lightyear.com,proxy
 host-suffix,link.com,proxy
 host-suffix,lockobank.ru,proxy
 host-suffix,longbridge.cloud,proxy
@@ -364,7 +380,10 @@ host-suffix,mmtourismbank.com,proxy
 host-suffix,mobmyanmar.com,proxy
 host-suffix,modulbank.ru,proxy
 host-suffix,moex.com,proxy
+host-suffix,monese.com,proxy
 host-suffix,moneta.ru,proxy
+host-suffix,moneyboxapp.com,proxy
+host-suffix,moneyfarm.com,proxy
 host-suffix,moomoo.com,proxy
 host-suffix,moomooequity.com,proxy
 host-suffix,moomootrustee.com,proxy
@@ -397,6 +416,7 @@ host-suffix,nsd.ru,proxy
 host-suffix,nskbl.ru,proxy
 host-suffix,nspk.ru,proxy
 host-suffix,number26.de,proxy
+host-suffix,nutmeg.com,proxy
 host-suffix,ogakikyoritsu.co.jp,proxy
 host-suffix,oitabank.co.jp,proxy
 host-suffix,okbank.ru,proxy
@@ -407,6 +427,7 @@ host-suffix,parsian-bank.com,proxy
 host-suffix,payment.ru,proxy
 host-suffix,paypay-bank.co.jp,proxy
 host-suffix,payzonaecom.com,proxy
+host-suffix,personalinvesting.jpmorgan.com,proxy
 host-suffix,pervbank.ru,proxy
 host-suffix,phoenix-ca.ru,proxy
 host-suffix,pikhtabank.ru,proxy
@@ -423,6 +444,7 @@ host-suffix,psb-ocenka.ru,proxy
 host-suffix,psb.ru,proxy
 host-suffix,psbank.ru,proxy
 host-suffix,pskb.com,proxy
+host-suffix,public.com,proxy
 host-suffix,pvubank.com,proxy
 host-suffix,qmb.ir,proxy
 host-suffix,raiffeisen.ru,proxy
@@ -441,6 +463,7 @@ host-suffix,resonabank.co.jp,proxy
 host-suffix,rf-sim-mobile.ru,proxy
 host-suffix,rncb.ru,proxy
 host-suffix,rncoluminis.ru,proxy
+host-suffix,robinhood.com,proxy
 host-suffix,rosbank-auto.ru,proxy
 host-suffix,rosbank-capital.ru,proxy
 host-suffix,rosbank-credit.com,proxy
@@ -471,6 +494,7 @@ host-suffix,sbibankllc.ru,proxy
 host-suffix,sbishinseibank.co.jp,proxy
 host-suffix,sbpvtb.ru,proxy
 host-suffix,sbrf.ru,proxy
+host-suffix,scalable.capital,proxy
 host-suffix,scb.ru,proxy
 host-suffix,schwab.co.uk,proxy
 host-suffix,schwab.com,proxy
@@ -531,6 +555,7 @@ host-suffix,stripe.network,proxy
 host-suffix,stripecdn.com,proxy
 host-suffix,surugabank.co.jp,proxy
 host-suffix,svoi.ru,proxy
+host-suffix,swissquote.com,proxy
 host-suffix,t-access.ru,proxy
 host-suffix,t-bank-app.ru,proxy
 host-suffix,t-bank-app.su,proxy
@@ -567,6 +592,7 @@ host-suffix,tech26.de,proxy
 host-suffix,tejaratbank.ir,proxy
 host-suffix,thbank.ru,proxy
 host-suffix,thinkorswim.com,proxy
+host-suffix,tide.co,proxy
 host-suffix,tigerbbs.com,proxy
 host-suffix,time-messenger.ru,proxy
 host-suffix,timerbank.ru,proxy
@@ -593,6 +619,8 @@ host-suffix,tottoribank.co.jp,proxy
 host-suffix,toyobank.co.jp,proxy
 host-suffix,toyota-bank.ru,proxy
 host-suffix,tpension.ru,proxy
+host-suffix,traderepublic.com,proxy
+host-suffix,trading212.com,proxy
 host-suffix,tradingview.com,proxy
 host-suffix,transferwise.com,proxy
 host-suffix,transstroybank.ru,proxy
@@ -615,6 +643,7 @@ host-suffix,vbrr.ru,proxy
 host-suffix,veb.ru,proxy
 host-suffix,venets-bank.ru,proxy
 host-suffix,vfbank.ru,proxy
+host-suffix,vivid.money,proxy
 host-suffix,vlb100.ru,proxy
 host-suffix,vlbb.ru,proxy
 host-suffix,vtb-direct.com,proxy
@@ -627,8 +656,11 @@ host-suffix,vv1865.com,proxy
 host-suffix,waveomoney.com.mm,proxy
 host-suffix,wb-bank.ru,proxy
 host-suffix,wbrks.com,proxy
+host-suffix,wealthify.com,proxy
+host-suffix,webull.com,proxy
 host-suffix,westernunion.ru,proxy
 host-suffix,wise.com,proxy
+host-suffix,withplum.com,proxy
 host-suffix,xiaohu8.com,proxy
 host-suffix,xn----7sbhmncai5a0arm7c1e.xn--p1ai,proxy
 host-suffix,xn----8sbkfzespdwig.xn--p1ai,proxy
@@ -639,6 +671,7 @@ host-suffix,xn--90aifd0azb.xn--p1acf,proxy
 host-suffix,xn--b1aechhj6bof8g5a.site,proxy
 host-suffix,xn--d1abkf4ap.fun,proxy
 host-suffix,xn--h1ao.site,proxy
+host-suffix,xtb.com,proxy
 host-suffix,yamagatabank.co.jp,proxy
 host-suffix,yamaguchibank.co.jp,proxy
 host-suffix,yamanashibank.co.jp,proxy

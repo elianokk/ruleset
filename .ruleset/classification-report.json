@@ -1687,8 +1687,8 @@
     "category-wiki-cn"
   ],
   "source_tags": 1561,
-  "generated": 1456,
-  "empty_no_facts": 63,
+  "generated": 1515,
+  "empty_no_facts": 22,
   "source_region_conflicts": [
     {
       "side": "China-Native",
@@ -2053,38 +2053,6 @@
       "region_conflicts": []
     },
     {
-      "name": "Ally Bank US",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Ally Bank",
-          "tags": [],
-          "domain_roots": [
-            "ally.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "Ally Bank",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
       "name": "American Express Payments",
       "categories": [
         "Payments Intl"
@@ -2149,262 +2117,6 @@
       "region_conflicts": []
     },
     {
-      "name": "Ant Bank HK",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "蚂蚁银行香港",
-          "tags": [],
-          "domain_roots": [
-            "antbank.hk"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "蚂蚁银行香港",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Arkham",
-      "categories": [
-        "Crypto"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Arkham",
-          "tags": [],
-          "domain_roots": [
-            "arkhamintelligence.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Crypto",
-          "requested_name": "Arkham",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "BMO CA",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "BMO",
-          "tags": [],
-          "domain_roots": [
-            "bmo.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "BMO",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "BNP Paribas FR",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "BNP Paribas",
-          "tags": [],
-          "domain_roots": [
-            "group.bnpparibas"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "BNP Paribas",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Bangkok Bank TH",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Bangkok Bank",
-          "tags": [],
-          "domain_roots": [
-            "bangkokbank.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "Bangkok Bank",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Bank of America US",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Bank of America",
-          "tags": [],
-          "domain_roots": [
-            "bankofamerica.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "Bank of America",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Bank of East Asia HK",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "东亚银行",
-          "tags": [],
-          "domain_roots": [
-            "hkbea.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "东亚银行",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Bank of Taiwan TW",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "台湾银行",
-          "tags": [],
-          "domain_roots": [
-            "bot.com.tw"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "台湾银行",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
       "name": "CBC News",
       "categories": [
         "News Intl"
@@ -2429,135 +2141,6 @@
           "category": "News Intl",
           "requested_name": "CBC News",
           "status": "excluded/held: /news 路径无法转域名规则",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "CIMB MY",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "CIMB",
-          "tags": [],
-          "domain_roots": [
-            "cimb.com",
-            "cimb.com.my"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "CIMB",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "CTBC TW",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "中国信托",
-          "tags": [],
-          "domain_roots": [
-            "ctbcbank.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "中国信托",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Cathay United Bank TW",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "国泰世华",
-          "tags": [],
-          "domain_roots": [
-            "cathaybk.com.tw"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "国泰世华",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Character AI",
-      "categories": [
-        "AI Intl"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Character.ai",
-          "tags": [],
-          "domain_roots": [
-            "character.ai"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "AI Intl",
-          "requested_name": "Character.ai",
-          "status": "no source/seed",
           "upstream_records": 0,
           "portable_rules": 0,
           "held_portable_rules": 0
@@ -2630,70 +2213,6 @@
       "region_conflicts": []
     },
     {
-      "name": "Deutsche Bank DE",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Deutsche Bank",
-          "tags": [],
-          "domain_roots": [
-            "db.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "Deutsche Bank",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "E Sun Bank TW",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "玉山银行",
-          "tags": [],
-          "domain_roots": [
-            "esunbank.com.tw"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "玉山银行",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
       "name": "Etherscan",
       "categories": [
         "Crypto"
@@ -2717,457 +2236,6 @@
         {
           "category": "Crypto",
           "requested_name": "Etherscan",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "France 24",
-      "categories": [
-        "News Intl"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "France 24",
-          "tags": [],
-          "domain_roots": [
-            "france24.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "News Intl",
-          "requested_name": "France 24",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "GameSpot",
-      "categories": [
-        "Games Intl"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "GameSpot",
-          "tags": [],
-          "domain_roots": [
-            "gamespot.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Games Intl",
-          "requested_name": "GameSpot",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Goldman Sachs US",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Goldman Sachs",
-          "tags": [],
-          "domain_roots": [
-            "marcus.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "Goldman Sachs",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Google Pay Wallet",
-      "categories": [
-        "Payments Intl"
-      ],
-      "reason_code": "held-no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Google Pay / Google Wallet",
-          "tags": [],
-          "domain_roots": [
-            "pay.google.com",
-            "payments.google.com",
-            "wallet.google"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Payments Intl",
-          "requested_name": "Google Pay / Google Wallet",
-          "status": "excluded/held: 支付/钱包共享主机边界需核验，当前不以推测端点补齐",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "ING NL",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "ING",
-          "tags": [],
-          "domain_roots": [
-            "ing.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "ING",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "JCB Payments",
-      "categories": [
-        "Payments Intl"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "JCB",
-          "tags": [],
-          "domain_roots": [
-            "global.jcb"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Payments Intl",
-          "requested_name": "JCB",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Kasikornbank TH",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Kasikornbank",
-          "tags": [],
-          "domain_roots": [
-            "kasikornbank.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "Kasikornbank",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "LINE Bank TW",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "LINE Bank TW",
-          "tags": [],
-          "domain_roots": [
-            "linebank.com.tw"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "LINE Bank TW",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "LINE Music",
-      "categories": [
-        "Media Intl"
-      ],
-      "reason_code": "held-no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "LINE Music",
-          "tags": [],
-          "domain_roots": [
-            "music.line.me"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Media Intl",
-          "requested_name": "LINE Music",
-          "status": "excluded/held: 仅有上级 LINE 通用域，需音乐专用端点",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Leonardo AI",
-      "categories": [
-        "AI Intl"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Leonardo.ai",
-          "tags": [],
-          "domain_roots": [
-            "leonardo.ai"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "AI Intl",
-          "requested_name": "Leonardo.ai",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Lloyds GB",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Lloyds",
-          "tags": [],
-          "domain_roots": [
-            "lloydsbank.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "Lloyds",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Lovable",
-      "categories": [
-        "AI Intl"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Lovable",
-          "tags": [],
-          "domain_roots": [
-            "lovable.dev"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "AI Intl",
-          "requested_name": "Lovable",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Macquarie AU",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Macquarie",
-          "tags": [],
-          "domain_roots": [
-            "macquarie.com.au"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "Macquarie",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Maybank MY",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Maybank",
-          "tags": [],
-          "domain_roots": [
-            "maybank.com",
-            "maybank2u.com.my"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "Maybank",
           "status": "no source/seed",
           "upstream_records": 0,
           "portable_rules": 0,
@@ -3271,70 +2339,6 @@
       "region_conflicts": []
     },
     {
-      "name": "PNC US",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "PNC",
-          "tags": [],
-          "domain_roots": [
-            "pnc.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "PNC",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Product Hunt",
-      "categories": [
-        "Social Intl"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Product Hunt",
-          "tags": [],
-          "domain_roots": [
-            "producthunt.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Social Intl",
-          "requested_name": "Product Hunt",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
       "name": "Public IPFS Gateways",
       "categories": [
         "Crypto"
@@ -3360,102 +2364,6 @@
           "requested_name": "公共 IPFS 网关",
           "status": "excluded/held: 通用 IPFS 网关不等于加密资产专用服务；保留候选而非自动归入 Crypto",
           "upstream_records": 21,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Revolut",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Revolut",
-          "tags": [],
-          "domain_roots": [
-            "revolut.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "Revolut",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Samsung Pay",
-      "categories": [
-        "Payments Intl"
-      ],
-      "reason_code": "held-no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Samsung Pay",
-          "tags": [],
-          "domain_roots": [
-            "samsungpay.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Payments Intl",
-          "requested_name": "Samsung Pay",
-          "status": "excluded/held: 跨地区共享端点，缺少海外独立业务证据",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Scotiabank CA",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Scotiabank",
-          "tags": [],
-          "domain_roots": [
-            "scotiabank.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "Scotiabank",
-          "status": "no source/seed",
-          "upstream_records": 0,
           "portable_rules": 0,
           "held_portable_rules": 0
         }
@@ -3519,70 +2427,6 @@
         {
           "category": "News Intl",
           "requested_name": "Sky News",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Societe Generale FR",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Société Générale",
-          "tags": [],
-          "domain_roots": [
-            "societegenerale.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "Société Générale",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Sourcegraph Cody",
-      "categories": [
-        "AI Intl"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Sourcegraph Cody",
-          "tags": [],
-          "domain_roots": [
-            "cody.dev"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "AI Intl",
-          "requested_name": "Sourcegraph Cody",
           "status": "no source/seed",
           "upstream_records": 0,
           "portable_rules": 0,
@@ -3743,168 +2587,6 @@
         {
           "category": "AI Intl",
           "requested_name": "Tabnine",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Taishin Bank TW",
-      "categories": [
-        "Banks"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "台新银行",
-          "tags": [],
-          "domain_roots": [
-            "taishinbank.com.tw"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Banks",
-          "requested_name": "台新银行",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "The Telegraph",
-      "categories": [
-        "News Intl"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "The Telegraph",
-          "tags": [],
-          "domain_roots": [
-            "telegraph.co.uk"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "News Intl",
-          "requested_name": "The Telegraph",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "TuneIn",
-      "categories": [
-        "Media Intl"
-      ],
-      "reason_code": "held-no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "TuneIn",
-          "tags": [],
-          "domain_roots": [
-            "tunein.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "Media Intl",
-          "requested_name": "TuneIn",
-          "status": "excluded/held: broad platform includes other categories; dedicated media-only endpoint evidence required",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Vercel v0",
-      "categories": [
-        "AI Intl"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Vercel v0",
-          "tags": [],
-          "domain_roots": [
-            "v0.dev",
-            "v0.app"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "AI Intl",
-          "requested_name": "Vercel v0",
-          "status": "no source/seed",
-          "upstream_records": 0,
-          "portable_rules": 0,
-          "held_portable_rules": 0
-        }
-      ],
-      "region_conflicts": []
-    },
-    {
-      "name": "Weights and Biases",
-      "categories": [
-        "AI Intl"
-      ],
-      "reason_code": "no-source-seed",
-      "source_tags": [],
-      "source_records": 0,
-      "selector_record_hits": 0,
-      "source_selectors": [
-        {
-          "requested_name": "Weights & Biases",
-          "tags": [],
-          "domain_roots": [
-            "wandb.ai",
-            "wandb.com"
-          ],
-          "mode": "intl",
-          "role": "discovery-selector-only-not-verified-evidence"
-        }
-      ],
-      "requested_status": [
-        {
-          "category": "AI Intl",
-          "requested_name": "Weights & Biases",
           "status": "no source/seed",
           "upstream_records": 0,
           "portable_rules": 0,
@@ -4113,9 +2795,9 @@
       "category": "AI Intl",
       "requested_name": "Character.ai",
       "output_name": "Character AI",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -4193,9 +2875,9 @@
       "category": "AI Intl",
       "requested_name": "Lovable",
       "output_name": "Lovable",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -4213,9 +2895,9 @@
       "category": "AI Intl",
       "requested_name": "Vercel v0",
       "output_name": "Vercel v0",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -4243,9 +2925,9 @@
       "category": "AI Intl",
       "requested_name": "Sourcegraph Cody",
       "output_name": "Sourcegraph Cody",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 1,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -4293,9 +2975,9 @@
       "category": "AI Intl",
       "requested_name": "Leonardo.ai",
       "output_name": "Leonardo AI",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -4443,9 +3125,9 @@
       "category": "AI Intl",
       "requested_name": "Weights & Biases",
       "output_name": "Weights and Biases",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -4901,9 +3583,9 @@
       "category": "Games Intl",
       "requested_name": "GameSpot",
       "output_name": "GameSpot",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -5061,9 +3743,9 @@
       "category": "News Intl",
       "requested_name": "The Telegraph",
       "output_name": "The Telegraph",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -5331,9 +4013,9 @@
       "category": "News Intl",
       "requested_name": "France 24",
       "output_name": "France 24",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -5894,9 +4576,9 @@
       "category": "Media Intl",
       "requested_name": "LINE Music",
       "output_name": "LINE Music",
-      "status": "excluded/held: 仅有上级 LINE 通用域，需音乐专用端点",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 1,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -5954,9 +4636,9 @@
       "category": "Media Intl",
       "requested_name": "TuneIn",
       "output_name": "TuneIn",
-      "status": "excluded/held: broad platform includes other categories; dedicated media-only endpoint evidence required",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -6066,7 +4748,7 @@
       "output_name": "Threema",
       "status": "generated",
       "upstream_records": 1,
-      "portable_rules": 1,
+      "portable_rules": 3,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -6226,7 +4908,7 @@
       "output_name": "Substack",
       "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 1,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -6264,9 +4946,9 @@
       "category": "Social Intl",
       "requested_name": "Product Hunt",
       "output_name": "Product Hunt",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -6324,9 +5006,9 @@
       "category": "Payments Intl",
       "requested_name": "Google Pay / Google Wallet",
       "output_name": "Google Pay Wallet",
-      "status": "excluded/held: 支付/钱包共享主机边界需核验，当前不以推测端点补齐",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 3,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -6334,9 +5016,9 @@
       "category": "Payments Intl",
       "requested_name": "Samsung Pay",
       "output_name": "Samsung Pay",
-      "status": "excluded/held: 跨地区共享端点，缺少海外独立业务证据",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -6504,9 +5186,9 @@
       "category": "Payments Intl",
       "requested_name": "JCB",
       "output_name": "JCB Payments",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -6546,7 +5228,7 @@
       "output_name": "Adyen",
       "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 2,
+      "portable_rules": 8,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7164,9 +5846,9 @@
       "category": "Crypto",
       "requested_name": "Arkham",
       "output_name": "Arkham",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 4,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7374,9 +6056,9 @@
       "category": "Banks",
       "requested_name": "东亚银行",
       "output_name": "Bank of East Asia HK",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 4,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7454,9 +6136,9 @@
       "category": "Banks",
       "requested_name": "蚂蚁银行香港",
       "output_name": "Ant Bank HK",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7534,9 +6216,9 @@
       "category": "Banks",
       "requested_name": "Maybank",
       "output_name": "Maybank MY",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 4,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7544,9 +6226,9 @@
       "category": "Banks",
       "requested_name": "CIMB",
       "output_name": "CIMB MY",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 4,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7554,9 +6236,9 @@
       "category": "Banks",
       "requested_name": "Bangkok Bank",
       "output_name": "Bangkok Bank TH",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7564,9 +6246,9 @@
       "category": "Banks",
       "requested_name": "Kasikornbank",
       "output_name": "Kasikornbank TH",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7576,7 +6258,7 @@
       "output_name": "JPMorgan Chase US",
       "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 2,
+      "portable_rules": 3,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7584,9 +6266,9 @@
       "category": "Banks",
       "requested_name": "Bank of America",
       "output_name": "Bank of America US",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 7,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7634,9 +6316,9 @@
       "category": "Banks",
       "requested_name": "PNC",
       "output_name": "PNC US",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 3,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7674,9 +6356,9 @@
       "category": "Banks",
       "requested_name": "Goldman Sachs",
       "output_name": "Goldman Sachs US",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7684,9 +6366,9 @@
       "category": "Banks",
       "requested_name": "Ally Bank",
       "output_name": "Ally Bank US",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 3,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7744,9 +6426,9 @@
       "category": "Banks",
       "requested_name": "Lloyds",
       "output_name": "Lloyds GB",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 5,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7794,9 +6476,9 @@
       "category": "Banks",
       "requested_name": "Deutsche Bank",
       "output_name": "Deutsche Bank DE",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7804,9 +6486,9 @@
       "category": "Banks",
       "requested_name": "BNP Paribas",
       "output_name": "BNP Paribas FR",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7814,9 +6496,9 @@
       "category": "Banks",
       "requested_name": "ING",
       "output_name": "ING NL",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7824,9 +6506,9 @@
       "category": "Banks",
       "requested_name": "Société Générale",
       "output_name": "Societe Generale FR",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7844,9 +6526,9 @@
       "category": "Banks",
       "requested_name": "Revolut",
       "output_name": "Revolut",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7984,9 +6666,9 @@
       "category": "Banks",
       "requested_name": "台湾银行",
       "output_name": "Bank of Taiwan TW",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7994,9 +6676,9 @@
       "category": "Banks",
       "requested_name": "国泰世华",
       "output_name": "Cathay United Bank TW",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 3,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -8004,9 +6686,9 @@
       "category": "Banks",
       "requested_name": "中国信托",
       "output_name": "CTBC TW",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -8014,9 +6696,9 @@
       "category": "Banks",
       "requested_name": "玉山银行",
       "output_name": "E Sun Bank TW",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 3,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -8024,9 +6706,9 @@
       "category": "Banks",
       "requested_name": "台新银行",
       "output_name": "Taishin Bank TW",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 4,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -8034,9 +6716,9 @@
       "category": "Banks",
       "requested_name": "LINE Bank TW",
       "output_name": "LINE Bank TW",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 3,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -8064,9 +6746,9 @@
       "category": "Banks",
       "requested_name": "Scotiabank",
       "output_name": "Scotiabank CA",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 1,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -8074,9 +6756,9 @@
       "category": "Banks",
       "requested_name": "BMO",
       "output_name": "BMO CA",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 3,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -8144,9 +6826,9 @@
       "category": "Banks",
       "requested_name": "Macquarie",
       "output_name": "Macquarie AU",
-      "status": "no source/seed",
+      "status": "generated",
       "upstream_records": 0,
-      "portable_rules": 0,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -18792,6 +17474,7 @@
         "Google FCM",
         "Google Meet",
         "Google News",
+        "Google Pay Wallet",
         "Google Play",
         "Google Scholar",
         "Google Search",
@@ -18973,7 +17656,8 @@
       "source_tag": "samsung",
       "source_records": 25,
       "product_rules": [
-        "Samsung CN"
+        "Samsung CN",
+        "Samsung Pay"
       ]
     },
     {
@@ -19165,5 +17849,5 @@
   "category_member_build_failures": [],
   "source_lineage": "v2fly_family",
   "source_evidence": "pinned-commit-and-line",
-  "note": "All category-* files are parsed and expanded; category-only inline records remain in aggregates, and every named source file receives an explicit disposition. selector_record_hits can overlap across selectors and is not a unique-domain count."
+  "note": "Category files provide candidates. Reviewed product and regional boundaries apply to both inline and named records, and every named source file receives an explicit disposition. selector_record_hits can overlap across selectors and is not a unique-domain count."
 }

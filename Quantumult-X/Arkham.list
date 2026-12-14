@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 4
+
+host,arkhamintelligence.com,proxy
+host,arkm.com,proxy
+host,www.arkhamintelligence.com,proxy
+host,www.arkm.com,proxy

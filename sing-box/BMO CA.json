@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "bmo.com",
+        "m.bmo.com",
+        "www.bmo.com"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 178
+# Updated: 2026/12/14
+# Rule Count: 177
 
 domain_suffix_set:
   - 53world.com
@@ -127,7 +127,6 @@ domain_suffix_set:
   - multicurrencycashpassport.com
   - myaccountglobalcash.com
   - mycardbenefits.com
-  - nab.com.au
   - nabtravellercard.com.au
   - onedinesfree.com
   - pahabicilemezsurprizler.com

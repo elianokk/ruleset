@@ -542,7 +542,9 @@ all_facts = regional_facts
 manifest=[]
 current_canonical = {}
 category_by_name=collections.defaultdict(set)
-for (cat,name) in services: category_by_name[name].add(cat)
+for (cat, name), vals in services.items():
+    if vals or not all_facts.get(name) or cat in FUNCTIONAL_CATEGORIES:
+        category_by_name[name].add(cat)
 for cat in CATEGORY_NAMES: category_by_name[cat].add(cat)
 for brand in BRANDS: category_by_name[brand['name']].add('Brand Bundles')
 for product in BRAND_PRODUCTS: category_by_name[regional_name(product['name'])].add('Brand Services')
@@ -558,6 +560,8 @@ category_by_name = regional_categories
 
 # Explicit human decisions enter the same canonical source as upstream facts.
 apply_domains(all_facts, category_by_name, review_decisions)
+from service_policy import route, check_migrations
+route(all_facts, category_by_name, requested_status)
 brand_reports = []
 for brand in BRANDS:
     name, root_tag = brand['name'], brand['source_tag']
@@ -615,7 +619,9 @@ for row in manifest:
 
 # Never publish a silent shrink.  A source deletion or an overly broad classifier
 # change must be explicitly reviewed before a named ruleset can lose facts.
-shrink_report = find_unexplained_shrink(previous_canonical, current_canonical)
+changes = find_unexplained_shrink(previous_canonical, current_canonical)
+migrations = json.loads((ROOT/'scope-migrations.json').read_text('utf-8'))
+shrink_report = check_migrations(changes, current_canonical, migrations)
 (out / 'classification-shrink-report.json').write_text(
     json.dumps({'status': 'blocked' if shrink_report else 'passed',
                 'removed_files': len(shrink_report),
@@ -766,7 +772,7 @@ empty_status_legend = {
                        'product_rules': b['products']} for b in brand_reports],
     'category_member_build_failures':[x for x in added_status if x.get('discovery') == 'source-category member' and x.get('status') != 'generated'],
     'source_lineage':'v2fly_family','source_evidence':'pinned-commit-and-line',
-    'note':'All category-* files are parsed and expanded; category-only inline records remain in aggregates, and every named source file receives an explicit disposition. selector_record_hits can overlap across selectors and is not a unique-domain count.'
+    'note':'Category files provide candidates. Reviewed product and regional boundaries apply to both inline and named records, and every named source file receives an explicit disposition. selector_record_hits can overlap across selectors and is not a unique-domain count.'
 },ensure_ascii=False,indent=2)+'\n',encoding='utf-8', newline='\n')
 print(json.dumps({'generated':sum(r['status']=='generated' for r in manifest),'canonical_entries':len(manifest),'parse_errors':len(s.errors),'categories_scanned':sum(n.startswith('category-') for n in s.direct)},ensure_ascii=False))
 if s.errors: raise RuntimeError('upstream contains unsupported/invalid syntax; refusing publication')

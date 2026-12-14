@@ -1,0 +1,18 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 13
+
+host,ai.byteplus.com,proxy
+host,ark.ap-southeast.bytepluses.com,proxy
+host,ark.eu-west.bytepluses.com,proxy
+host,arkbff-ap-southeast1.console.byteplus.com,proxy
+host,modelark-api.console.byteplus.com,proxy
+host,seed.bytedance.com,proxy
+host-suffix,cici.com,proxy
+host-suffix,ciciai.com,proxy
+host-suffix,ciciaicdn.com,proxy
+host-suffix,coze.com,proxy
+host-suffix,dola.com,proxy
+host-suffix,marscode.com,proxy
+host-suffix,trae.ai,proxy

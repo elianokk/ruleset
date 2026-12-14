@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "kling.ai"
+      ],
       "domain_suffix": [
         "kechuangai.com",
         "kling-ai.com",

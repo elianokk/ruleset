@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 3
+
+domain_set:
+  - onlinebanking.pnc.com
+  - pnc.com
+  - www.pnc.com

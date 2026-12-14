@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 3
+
+host,esunbank.com.tw,proxy
+host,www.esunbank.com,proxy
+host,www.esunbank.com.tw,proxy

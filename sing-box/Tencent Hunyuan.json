@@ -2,6 +2,31 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "hunyuan.ai.intl.tencentcloudapi.com",
+        "hunyuan.ap-bangkok.tencentcloudapi.com",
+        "hunyuan.ap-beijing.tencentcloudapi.com",
+        "hunyuan.ap-chengdu.tencentcloudapi.com",
+        "hunyuan.ap-chongqing.tencentcloudapi.com",
+        "hunyuan.ap-guangzhou.tencentcloudapi.com",
+        "hunyuan.ap-hongkong.tencentcloudapi.com",
+        "hunyuan.ap-jakarta.tencentcloudapi.com",
+        "hunyuan.ap-nanjing.tencentcloudapi.com",
+        "hunyuan.ap-seoul.tencentcloudapi.com",
+        "hunyuan.ap-shanghai-fsi.tencentcloudapi.com",
+        "hunyuan.ap-shanghai.tencentcloudapi.com",
+        "hunyuan.ap-shenzhen-fsi.tencentcloudapi.com",
+        "hunyuan.ap-singapore.tencentcloudapi.com",
+        "hunyuan.ap-tokyo.tencentcloudapi.com",
+        "hunyuan.eu-frankfurt.tencentcloudapi.com",
+        "hunyuan.intl.tencentcloudapi.com",
+        "hunyuan.na-ashburn.tencentcloudapi.com",
+        "hunyuan.na-siliconvalley.tencentcloudapi.com",
+        "hunyuan.sa-saopaulo.tencentcloudapi.com",
+        "hunyuan.tencentcloudapi.com",
+        "hunyuan3d.ai",
+        "hy3d.tencent.ai"
+      ],
       "domain_suffix": [
         "hunyuan.tencent.com"
       ]

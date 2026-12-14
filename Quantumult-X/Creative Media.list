@@ -1,0 +1,14 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 9
+
+host-suffix,bowlroll.net,proxy
+host-suffix,crypton.co.jp,proxy
+host-suffix,lapriere.jp,proxy
+host-suffix,magicalmirai.com,proxy
+host-suffix,mikuexpo.com,proxy
+host-suffix,piapro.net,proxy
+host-suffix,snowmiku.com,proxy
+host-suffix,unsplash.com,proxy
+host-suffix,yande.re,proxy

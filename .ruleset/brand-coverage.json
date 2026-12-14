@@ -46,6 +46,7 @@
         "Google FCM",
         "Google Meet",
         "Google News",
+        "Google Pay Wallet",
         "Google Play",
         "Google Scholar",
         "Google Search",
@@ -324,7 +325,8 @@
       "unsupported_records": 0,
       "unsupported": [],
       "products": [
-        "Samsung CN"
+        "Samsung CN",
+        "Samsung Pay"
       ]
     },
     {

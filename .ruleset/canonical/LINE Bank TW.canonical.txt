@@ -1,0 +1,3 @@
+DOMAIN,img.linebank.com.tw
+DOMAIN,linebank.com.tw
+DOMAIN,www.linebank.com.tw

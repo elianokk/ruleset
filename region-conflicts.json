@@ -1,6 +1,6 @@
 {
   "source": "https://static-file-global.353355.xyz/rules/cn-additional-list.txt",
-  "held_count": 57,
+  "held_count": 60,
   "conflicts": [
     {
       "domain": "alipayplus.com",
@@ -299,6 +299,24 @@
     {
       "domain": "joox.com",
       "protected_rule": "joox.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "kechuangai.com",
+      "protected_rule": "kechuangai.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "kling-ai.com",
+      "protected_rule": "kling-ai.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "klingai.com",
+      "protected_rule": "klingai.com",
       "protected_kind": "DOMAIN-SUFFIX",
       "action": "held_from_China-Native"
     },

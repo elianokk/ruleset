@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "corponline.hkbea.com",
+        "hkbea.com",
+        "online.hkbea.com",
+        "www.hkbea.com"
+      ]
+    }
+  ]
+}

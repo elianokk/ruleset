@@ -56,14 +56,14 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [AI Intl](../sing-box/AI%20Intl.json) | 330 | 2 | 1 | 3 | 3 |
-| [Games Intl](../sing-box/Games%20Intl.json) | 885 | 0 | 0 | 0 | 0 |
-| [News-Intl](../sing-box/News-Intl.json) | 1,609 | 0 | 0 | 0 | 0 |
-| [Media Intl](../sing-box/Media%20Intl.json) | 1,128 | 0 | 0 | 0 | 0 |
-| [Social Intl](../sing-box/Social%20Intl.json) | 852 | 9 | 5 | 14 | 11 |
-| [Payments Intl](../sing-box/Payments%20Intl.json) | 689 | 186 | 0 | 186 | 154 |
+| [AI Intl](../sing-box/AI%20Intl.json) | 390 | 2 | 1 | 3 | 3 |
+| [Games Intl](../sing-box/Games%20Intl.json) | 921 | 0 | 0 | 0 | 0 |
+| [News-Intl](../sing-box/News-Intl.json) | 1,297 | 0 | 0 | 0 | 0 |
+| [Media Intl](../sing-box/Media%20Intl.json) | 1,006 | 0 | 0 | 0 | 0 |
+| [Social Intl](../sing-box/Social%20Intl.json) | 855 | 9 | 5 | 14 | 11 |
+| [Payments Intl](../sing-box/Payments%20Intl.json) | 700 | 191 | 0 | 191 | 159 |
 | [Crypto](../sing-box/Crypto.json) | 315 | 0 | 0 | 0 | 0 |
-| [Banks](../sing-box/Banks.json) | 625 | 0 | 0 | 0 | 0 |
+| [Banks](../sing-box/Banks.json) | 699 | 0 | 0 | 0 | 0 |
 
 ## 业务用途（4/26 含 IP）
 
@@ -85,7 +85,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Web Archive](../sing-box/Web%20Archive.json) | 18 | 0 | 0 | 0 | 0 |
 | [Containers](../sing-box/Containers.json) | 9 | 0 | 0 | 0 | 0 |
 | [Tech Media](../sing-box/Tech%20Media.json) | 25 | 0 | 0 | 0 | 0 |
-| [Finance](../sing-box/Finance.json) | 650 | 162 | 0 | 162 | 130 |
+| [Finance](../sing-box/Finance.json) | 683 | 162 | 0 | 162 | 130 |
 | [Antivirus](../sing-box/Antivirus.json) | 67 | 0 | 0 | 0 | 0 |
 | [DDNS](../sing-box/DDNS.json) | 111 | 0 | 0 | 0 | 0 |
 | [VoIP](../sing-box/VoIP.json) | 7 | 0 | 0 | 0 | 0 |
@@ -115,8 +115,8 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [China](../sing-box/China.json) | 48,144 | 4,150 | 1,296 | 5,446 | 5,431 |
-| [China-Native](../sing-box/China-Native.json) | 47,691 | 4,144 | 1,296 | 5,440 | 5,431 |
+| [China](../sing-box/China.json) | 48,143 | 4,150 | 1,296 | 5,446 | 5,431 |
+| [China-Native](../sing-box/China-Native.json) | 47,690 | 4,144 | 1,296 | 5,440 | 5,431 |
 | [Foreign Direct](../sing-box/Foreign%20Direct.json) | 455 | 6 | 0 | 6 | 6 |
 
 ## 网络服务与 DNS（5/7 含 IP）
@@ -131,14 +131,16 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [DoH](../sing-box/DoH.json) | 118 | 6 | 6 | 12 | 12 |
 | [DoT](../sing-box/DoT.json) | 3 | 6 | 6 | 12 | 12 |
 
-## 其他含 IP 的服务细则（10/10 含 IP）
+## 其他含 IP 的服务细则（12/12 含 IP）
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [AWS](../sing-box/AWS.json) | 51 | 1 | 1 | 2 | 2 |
+| [Adyen](../sing-box/Adyen.json) | 8 | 11 | 0 | 11 | 11 |
 | [Anthropic](../sing-box/Anthropic.json) | 24 | 2 | 1 | 3 | 3 |
 | [Apple CN](../sing-box/Apple%20CN.json) | 123 | 6 | 0 | 6 | 6 |
 | [Apple Pay](../sing-box/Apple%20Pay.json) | 24 | 24 | 0 | 24 | 24 |
+| [Apple Pay Intl](../sing-box/Apple%20Pay%20Intl.json) | 23 | 18 | 0 | 18 | 18 |
 | [GitHub](../sing-box/GitHub.json) | 60 | 104 | 1 | 105 | 74 |
 | [Google Meet](../sing-box/Google%20Meet.json) | 3 | 3 | 3 | 6 | 6 |
 | [Microsoft Teams](../sing-box/Microsoft%20Teams.json) | 2 | 2 | 7 | 9 | 9 |
@@ -161,6 +163,9 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 - 只直连大陆本土业务和全国 IPv4、IPv6 网段时，选 **China-Native**。还要直连外企中国区业务时，选 **China**。**Foreign Direct** 可单独订阅。
 - Apple 的品牌网段覆盖部分 APNs 和支付网关地址。单独分流时先放 APNs、Apple CN、Apple Pay，再放 Apple。Apple Pay 地址用于网站服务端访问生产网关。
+- Payments Intl 排除 Apple Pay 中国区网关及其专用 IP。Apple Pay 保留全球和中国区网关。Adyen 网段来自官方服务清单。
+- AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI 和 Kling AI，包括这些订阅中的国内和共享入口。
+- 如果 AI Intl 和 China 或 China-Native 都能匹配同一域名，排在前面的规则生效。要给某个平台单独选线路，请把该平台的细则放在汇总前。模型共用同一接口时，域名规则无法区分具体模型。
 - HomeKit 仅覆盖可见的 `_hap._tcp.local` 发现名称。FaceTime 和 iMessage 的共享推送、身份服务和媒体流无法仅凭域名完全拆开。
 - Google 的 IP 清单排除 Google Cloud 客户网段。Amazon 目前仅收录 AWS Chime 会议地址，Cloudflare 仅收录公共解析器地址。
 - 上游正则单独记录在 [品牌审计](../.ruleset/brand-coverage.json)。两条 Google Play 规则已有品牌后缀覆盖。AWS DNS 的三条模式无法在所有客户端无损表达，未扩大为推测的根域名。

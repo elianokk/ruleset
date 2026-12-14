@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 7
+
+domain_set:
+  - bankofamerica.com
+  - business.bankofamerica.com
+  - info.bankofamerica.com
+  - online.cashpro.bankofamerica.com
+  - secure.bankofamerica.com
+  - staticweb.bankofamerica.com
+  - www.bankofamerica.com

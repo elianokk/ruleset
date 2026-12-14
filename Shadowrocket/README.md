@@ -10,20 +10,22 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 333 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/AI%20Intl.list) | 2026/12/13 |
-| Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Games%20Intl.list) | 2026/12/11 |
-| News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/News-Intl.list) | 2026/12/12 |
-| Media Intl | 1,128 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Media%20Intl.list) | 2026/12/13 |
-| Social Intl | 866 | 国际社交、即时通信与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Social%20Intl.list) | 2026/12/13 |
-| Payments Intl | 875 | 国际支付、收单、电子钱包与汇款服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Payments%20Intl.list) | 2026/12/13 |
-| Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Crypto.list) | 2026/12/13 |
-| Banks | 625 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Banks.list) | 2026/12/13 |
+| AI Intl | 393 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/AI%20Intl.list) | 2026/12/14 |
+| Games Intl | 921 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Games%20Intl.list) | 2026/12/14 |
+| News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/News-Intl.list) | 2026/12/14 |
+| Media Intl | 1,006 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Media%20Intl.list) | 2026/12/14 |
+| Social Intl | 869 | 国际社交、即时通信与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Social%20Intl.list) | 2026/12/14 |
+| Payments Intl | 891 | 国际支付、收单、电子钱包与汇款服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Payments%20Intl.list) | 2026/12/14 |
+| Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Crypto.list) | 2026/12/14 |
+| Banks | 699 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Banks.list) | 2026/12/14 |
+
+AI Intl 也包含混元等平台的国内和共享入口。与 China 或 China-Native 重叠时，排在前面的规则生效。
 
 ## 🏷️ 品牌订阅
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Google | 1,212 | Android、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Play、Google Scholar、Google Search、Google Trust Services、Polymer、V8、YouTube、YouTube Music | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google.list) | 2026/12/13 |
+| Google | 1,212 | Android、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Scholar、Google Search、Google Trust Services、Polymer、V8、YouTube、YouTube Music | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google.list) | 2026/12/13 |
 | Apple | 1,465 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Apple.list) | 2026/12/13 |
 | Amazon | 244 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Amazon.list) | 2026/12/13 |
 | Microsoft | 832 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Update CN、Xbox | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Microsoft.list) | 2026/12/13 |
@@ -36,7 +38,7 @@
 | Oracle | 17 | AddThis、Java | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Oracle.list) | 2026/12/13 |
 | IBM | 20 | Hashicorp | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/IBM.list) | 2026/12/13 |
 | Broadcom | 105 | Broadcom CN、VMware | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Broadcom.list) | 2026/12/13 |
-| Samsung | 25 | Samsung CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Samsung.list) | 2026/12/13 |
+| Samsung | 25 | Samsung CN、Samsung Pay | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Samsung.list) | 2026/12/13 |
 | Intel | 287 | Intel CN、Intel Dev | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Intel.list) | 2026/12/13 |
 | NVIDIA | 62 | NVIDIA CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/NVIDIA.list) | 2026/12/13 |
 | AMD | 5 | AMD CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/AMD.list) | 2026/12/13 |
@@ -95,7 +97,7 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 | Web Archive | 18 | 网页存档与历史快照 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Web%20Archive.list) | 2026/12/13 |
 | Containers | 9 | 容器镜像仓库 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Containers.list) | 2026/12/13 |
 | Tech Media | 25 | 科技媒体与开发者资讯 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tech%20Media.list) | 2026/12/13 |
-| Finance | 812 | 券商、金融平台及部分银行与支付服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Finance.list) | 2026/12/13 |
+| Finance | 845 | 券商、金融平台及部分银行与支付服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Finance.list) | 2026/12/14 |
 | Antivirus | 67 | 安全软件与病毒库服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Antivirus.list) | 2026/12/13 |
 | DDNS | 111 | 动态域名服务，可能包含用户自建站点 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/DDNS.list) | 2026/12/13 |
 | VoIP | 7 | 网络电话服务，目前仅含 Talkatone | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/VoIP.list) | 2026/12/13 |
@@ -112,8 +114,8 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 53,590 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/China.list) | 2026/12/13 |
-| China-Native | 53,131 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/China-Native.list) | 2026/12/13 |
+| China | 53,589 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/China.list) | 2026/12/14 |
+| China-Native | 53,130 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/China-Native.list) | 2026/12/14 |
 | Foreign Direct | 461 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Foreign%20Direct.list) | 2026/12/13 |
 
 ## 可选网络分流
@@ -184,7 +186,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Adidas | 87 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Adidas.list) | 2026/12/13 |
 | Adidas CN | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Adidas%20CN.list) | 2026/12/11 |
 | Adobe CN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Adobe%20CN.list) | 2026/12/13 |
-| Adyen | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Adyen.list) | 2026/12/11 |
+| Adyen | 19 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Adyen.list) | 2026/12/14 |
 | afdian | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/afdian.list) | 2026/12/11 |
 | Affirm | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Affirm.list) | 2026/12/13 |
 | AFP | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/AFP.list) | 2026/12/11 |
@@ -203,6 +205,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Al Jazeera | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Al%20Jazeera.list) | 2026/12/11 |
 | Alchemy | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alchemy.list) | 2026/12/13 |
 | Alibaba | 337 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alibaba.list) | 2026/12/13 |
+| Alibaba AI Intl | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alibaba%20AI%20Intl.list) | 2026/12/14 |
 | Alibaba Cloud | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alibaba%20Cloud.list) | 2026/12/11 |
 | aligames | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/aligames.list) | 2026/12/11 |
 | Alipay | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alipay.list) | 2026/12/11 |
@@ -210,6 +213,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Alipay MO | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alipay%20MO.list) | 2026/12/11 |
 | Aliyun | 63 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Aliyun.list) | 2026/12/11 |
 | aliyun-drive | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/aliyun-drive.list) | 2026/12/11 |
+| Ally Bank US | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ally%20Bank%20US.list) | 2026/12/14 |
 | Alma | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alma.list) | 2026/12/13 |
 | amap | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/amap.list) | 2026/12/11 |
 | Amazon CN | 51 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Amazon%20CN.list) | 2026/12/13 |
@@ -226,6 +230,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | anker | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/anker.list) | 2026/12/11 |
 | Ankr | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ankr.list) | 2026/12/11 |
 | Ant Afu | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ant%20Afu.list) | 2026/12/11 |
+| Ant Bank HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ant%20Bank%20HK.list) | 2026/12/14 |
 | Anthropic | 27 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Anthropic.list) | 2026/12/13 |
 | ANZ AU | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/ANZ%20AU.list) | 2026/12/11 |
 | AP News | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/AP%20News.list) | 2026/12/11 |
@@ -246,6 +251,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Apple Music | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Apple%20Music.list) | 2026/12/11 |
 | Apple News | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Apple%20News.list) | 2026/12/11 |
 | Apple Pay | 48 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Apple%20Pay.list) | 2026/12/13 |
+| Apple Pay Intl | 41 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Apple%20Pay%20Intl.list) | 2026/12/14 |
 | Apple Podcasts | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Apple%20Podcasts.list) | 2026/12/11 |
 | Apple TV Plus | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Apple%20TV%20Plus.list) | 2026/12/11 |
 | Appledaily | 32 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Appledaily.list) | 2026/12/11 |
@@ -255,6 +261,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Archive.today | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Archive.today.list) | 2026/12/13 |
 | Archiveofourown | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Archiveofourown.list) | 2026/12/11 |
 | Archlinux | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Archlinux.list) | 2026/12/13 |
+| Arkham | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Arkham.list) | 2026/12/14 |
 | ArtStation | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/ArtStation.list) | 2026/12/11 |
 | Asahi Shimbun | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Asahi%20Shimbun.list) | 2026/12/11 |
 | askdiandian | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/askdiandian.list) | 2026/12/11 |
@@ -278,17 +285,23 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Bahamut | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bahamut.list) | 2026/12/11 |
 | Baichuan | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baichuan.list) | 2026/12/11 |
 | Baidu | 80 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu.list) | 2026/12/11 |
+| Baidu AI | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu%20AI.list) | 2026/12/14 |
 | Baidu DuMate | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu%20DuMate.list) | 2026/12/11 |
 | Baidu Faxingbao | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu%20Faxingbao.list) | 2026/12/11 |
 | Baidu Miaoda | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu%20Miaoda.list) | 2026/12/11 |
+| Baidu Qianfan | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu%20Qianfan.list) | 2026/12/14 |
 | Baidu Wenxin | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu%20Wenxin.list) | 2026/12/11 |
 | baishancloud | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/baishancloud.list) | 2026/12/11 |
 | baltamatica | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/baltamatica.list) | 2026/12/11 |
 | Bamtech | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bamtech.list) | 2026/12/11 |
 | Bandai Namco | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bandai%20Namco.list) | 2026/12/11 |
 | Bandcamp | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bandcamp.list) | 2026/12/11 |
+| Bangkok Bank TH | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bangkok%20Bank%20TH.list) | 2026/12/14 |
 | Bangumi | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bangumi.list) | 2026/12/11 |
+| Bank of America US | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bank%20of%20America%20US.list) | 2026/12/14 |
 | Bank of China | 19 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bank%20of%20China.list) | 2026/12/11 |
+| Bank of East Asia HK | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bank%20of%20East%20Asia%20HK.list) | 2026/12/14 |
+| Bank of Taiwan TW | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bank%20of%20Taiwan%20TW.list) | 2026/12/14 |
 | Barclays GB | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Barclays%20GB.list) | 2026/12/11 |
 | Barrons | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Barrons.list) | 2026/12/11 |
 | Base Network | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Base%20Network.list) | 2026/12/11 |
@@ -329,6 +342,8 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | bluepoch | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/bluepoch.list) | 2026/12/11 |
 | bluepoch-games | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/bluepoch-games.list) | 2026/12/11 |
 | Bluesky | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bluesky.list) | 2026/12/11 |
+| BMO CA | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/BMO%20CA.list) | 2026/12/14 |
+| BNP Paribas FR | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/BNP%20Paribas%20FR.list) | 2026/12/14 |
 | BNU MO | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/BNU%20MO.list) | 2026/12/11 |
 | BOCHK HK | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/BOCHK%20HK.list) | 2026/12/11 |
 | Bohemia Interactive | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bohemia%20Interactive.list) | 2026/12/11 |
@@ -350,7 +365,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Buypass | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Buypass.list) | 2026/12/13 |
 | Bybit | 25 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bybit.list) | 2026/12/13 |
 | ByteDance | 845 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/ByteDance.list) | 2026/12/11 |
-| ByteDance AI Intl | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/ByteDance%20AI%20Intl.list) | 2026/12/11 |
+| ByteDance AI | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/ByteDance%20AI.list) | 2026/12/14 |
 | C-SPAN | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/C-SPAN.list) | 2026/12/11 |
 | Cabletv | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Cabletv.list) | 2026/12/11 |
 | cainiao | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/cainiao.list) | 2026/12/11 |
@@ -364,6 +379,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Castbox | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Castbox.list) | 2026/12/11 |
 | Castro | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Castro.list) | 2026/12/11 |
 | CatchPlay | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/CatchPlay.list) | 2026/12/11 |
+| Cathay United Bank TW | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Cathay%20United%20Bank%20TW.list) | 2026/12/14 |
 | Cbs | 29 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Cbs.list) | 2026/12/11 |
 | CBS News | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/CBS%20News.list) | 2026/12/11 |
 | CCB KR | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/CCB%20KR.list) | 2026/12/11 |
@@ -378,6 +394,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Chainlist | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Chainlist.list) | 2026/12/13 |
 | changyou | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/changyou.list) | 2026/12/11 |
 | chaoxing | 35 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/chaoxing.list) | 2026/12/11 |
+| Character AI | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Character%20AI.list) | 2026/12/14 |
 | Chatterfly | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Chatterfly.list) | 2026/12/11 |
 | Checkout.com | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Checkout.com.list) | 2026/12/11 |
 | cheetahmobile | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/cheetahmobile.list) | 2026/12/11 |
@@ -399,6 +416,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Chip | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Chip.list) | 2026/12/13 |
 | Cian | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Cian.list) | 2026/12/13 |
 | CIBC CA | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/CIBC%20CA.list) | 2026/12/11 |
+| CIMB MY | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/CIMB%20MY.list) | 2026/12/14 |
 | Cisco CN | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Cisco%20CN.list) | 2026/12/13 |
 | Citi HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Citi%20HK.list) | 2026/12/11 |
 | Citibank CN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Citibank%20CN.list) | 2026/12/11 |
@@ -449,10 +467,12 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Coze Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Coze%20Intl.list) | 2026/12/11 |
 | Craigslist | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Craigslist.list) | 2026/12/13 |
 | Creative Cloud | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Creative%20Cloud.list) | 2026/12/13 |
+| Creative Media | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Creative%20Media.list) | 2026/12/14 |
 | Creativecommons | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Creativecommons.list) | 2026/12/13 |
 | Crypto.com | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Crypto.com.list) | 2026/12/11 |
 | csdn | 16 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/csdn.list) | 2026/12/11 |
 | Csis | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Csis.list) | 2026/12/13 |
+| CTBC TW | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/CTBC%20TW.list) | 2026/12/14 |
 | Ctrip | 29 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ctrip.list) | 2026/12/11 |
 | ctyun | 67 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/ctyun.list) | 2026/12/11 |
 | Cuhk | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Cuhk.list) | 2026/12/13 |
@@ -481,6 +501,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | dedao | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/dedao.list) | 2026/12/11 |
 | deepin | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/deepin.list) | 2026/12/11 |
 | DeepSeek | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/DeepSeek.list) | 2026/12/11 |
+| DeepSeek Global | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/DeepSeek%20Global.list) | 2026/12/14 |
 | DeepWiki | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/DeepWiki.list) | 2026/12/11 |
 | Deezer | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Deezer.list) | 2026/12/11 |
 | DeFiLlama | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/DeFiLlama.list) | 2026/12/11 |
@@ -489,6 +510,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | deppon | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/deppon.list) | 2026/12/11 |
 | Der Spiegel | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Der%20Spiegel.list) | 2026/12/11 |
 | Deribit | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Deribit.list) | 2026/12/11 |
+| Deutsche Bank DE | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Deutsche%20Bank%20DE.list) | 2026/12/14 |
 | Deutsche Welle | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Deutsche%20Welle.list) | 2026/12/11 |
 | Deviantart | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Deviantart.list) | 2026/12/11 |
 | Devin | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Devin.list) | 2026/12/11 |
@@ -536,12 +558,14 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | dYdX | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/dYdX.list) | 2026/12/11 |
 | Dynu | 21 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Dynu.list) | 2026/12/13 |
 | Dzen | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Dzen.list) | 2026/12/13 |
+| E Sun Bank TW | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/E%20Sun%20Bank%20TW.list) | 2026/12/14 |
 | EA | 163 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/EA.list) | 2026/12/11 |
 | eastmoney | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/eastmoney.list) | 2026/12/11 |
 | Easy Anti-Cheat | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Easy%20Anti-Cheat.list) | 2026/12/11 |
 | Ebay | 324 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ebay.list) | 2026/12/13 |
 | Ebuyer | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ebuyer.list) | 2026/12/13 |
 | Eduhk | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Eduhk.list) | 2026/12/13 |
+| EleBank HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/EleBank%20HK.list) | 2026/12/14 |
 | Electron | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Electron.list) | 2026/12/13 |
 | Eleme | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Eleme.list) | 2026/12/11 |
 | ElevenLabs | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/ElevenLabs.list) | 2026/12/11 |
@@ -607,6 +631,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Fox News | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Fox%20News.list) | 2026/12/11 |
 | fqnovel | 32 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/fqnovel.list) | 2026/12/11 |
 | Framer | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Framer.list) | 2026/12/13 |
+| France 24 | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/France%2024.list) | 2026/12/14 |
 | Freebuff | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Freebuff.list) | 2026/12/13 |
 | Freenode | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Freenode.list) | 2026/12/13 |
 | Freetrade | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Freetrade.list) | 2026/12/13 |
@@ -617,6 +642,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Gaijin | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Gaijin.list) | 2026/12/11 |
 | gamersky | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/gamersky.list) | 2026/12/11 |
 | Gamesplanet | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Gamesplanet.list) | 2026/12/11 |
+| GameSpot | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/GameSpot.list) | 2026/12/14 |
 | Gandi | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Gandi.list) | 2026/12/13 |
 | ganji | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/ganji.list) | 2026/12/11 |
 | Gannett | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Gannett.list) | 2026/12/11 |
@@ -645,6 +671,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Godaddy | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Godaddy.list) | 2026/12/13 |
 | GOG | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/GOG.list) | 2026/12/11 |
 | Golang | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Golang.list) | 2026/12/13 |
+| Goldman Sachs US | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Goldman%20Sachs%20US.list) | 2026/12/14 |
 | Goodreads | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Goodreads.list) | 2026/12/11 |
 | Google Account | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google%20Account.list) | 2026/12/13 |
 | Google AI | 112 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google%20AI.list) | 2026/12/13 |
@@ -654,6 +681,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Google FCM | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google%20FCM.list) | 2026/12/13 |
 | Google Meet | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google%20Meet.list) | 2026/12/13 |
 | Google News | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google%20News.list) | 2026/12/11 |
+| Google Pay Wallet | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google%20Pay%20Wallet.list) | 2026/12/14 |
 | Google Play | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google%20Play.list) | 2026/12/13 |
 | Google Scholar | 75 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google%20Scholar.list) | 2026/12/13 |
 | Google Search | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google%20Search.list) | 2026/12/13 |
@@ -748,6 +776,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Inflection Pi | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Inflection%20Pi.list) | 2026/12/11 |
 | Infowars | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Infowars.list) | 2026/12/11 |
 | Infura | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Infura.list) | 2026/12/11 |
+| ING NL | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/ING%20NL.list) | 2026/12/14 |
 | Initium Media | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Initium%20Media.list) | 2026/12/11 |
 | Instagram | 72 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Instagram.list) | 2026/12/11 |
 | Instarem | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Instarem.list) | 2026/12/13 |
@@ -771,6 +800,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Japan Times | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Japan%20Times.list) | 2026/12/11 |
 | Jasper | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Jasper.list) | 2026/12/11 |
 | Java | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Java.list) | 2026/12/13 |
+| JCB Payments | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/JCB%20Payments.list) | 2026/12/14 |
 | JD | 243 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/JD.list) | 2026/12/11 |
 | Jetbrains | 22 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Jetbrains.list) | 2026/12/13 |
 | JetBrains AI | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/JetBrains%20AI.list) | 2026/12/11 |
@@ -783,7 +813,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Jira | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Jira.list) | 2026/12/13 |
 | jlc | 43 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/jlc.list) | 2026/12/11 |
 | JOOX | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/JOOX.list) | 2026/12/11 |
-| JPMorgan Chase US | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/JPMorgan%20Chase%20US.list) | 2026/12/11 |
+| JPMorgan Chase US | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/JPMorgan%20Chase%20US.list) | 2026/12/14 |
 | Jquery | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Jquery.list) | 2026/12/13 |
 | jsDelivr | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/jsDelivr.list) | 2026/12/13 |
 | jtexpress | 22 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/jtexpress.list) | 2026/12/11 |
@@ -794,6 +824,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | KakaoTalk | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/KakaoTalk.list) | 2026/12/11 |
 | Kakaxing AI | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Kakaxing%20AI.list) | 2026/12/11 |
 | Kanzhongguo | 16 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Kanzhongguo.list) | 2026/12/11 |
+| Kasikornbank TH | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Kasikornbank%20TH.list) | 2026/12/14 |
 | Kaspersky | 35 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Kaspersky.list) | 2026/12/13 |
 | KB Bank KR | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/KB%20Bank%20KR.list) | 2026/12/11 |
 | kechuang | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/kechuang.list) | 2026/12/11 |
@@ -813,7 +844,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | KKBOX | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/KKBOX.list) | 2026/12/11 |
 | KKTV | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/KKTV.list) | 2026/12/11 |
 | Klarna | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Klarna.list) | 2026/12/13 |
-| Kling AI | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Kling%20AI.list) | 2026/12/11 |
+| Kling AI | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Kling%20AI.list) | 2026/12/14 |
 | Konami | 19 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Konami.list) | 2026/12/11 |
 | koolearn | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/koolearn.list) | 2026/12/11 |
 | Kotaku | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Kotaku.list) | 2026/12/11 |
@@ -847,6 +878,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Lemon Squeezy | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Lemon%20Squeezy.list) | 2026/12/11 |
 | Lemonade | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Lemonade.list) | 2026/12/13 |
 | lenovo | 61 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/lenovo.list) | 2026/12/11 |
+| Leonardo AI | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Leonardo%20AI.list) | 2026/12/14 |
 | Let's Encrypt | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Let%27s%20Encrypt.list) | 2026/12/13 |
 | lianjia | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/lianjia.list) | 2026/12/11 |
 | Liberty Times | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Liberty%20Times.list) | 2026/12/11 |
@@ -861,6 +893,8 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Limelight | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Limelight.list) | 2026/12/13 |
 | linakesi | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/linakesi.list) | 2026/12/11 |
 | LINE | 20 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/LINE.list) | 2026/12/11 |
+| LINE Bank TW | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/LINE%20Bank%20TW.list) | 2026/12/14 |
+| LINE Music | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/LINE%20Music.list) | 2026/12/14 |
 | LinkA2A | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/LinkA2A.list) | 2026/12/11 |
 | LinkedIn | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/LinkedIn.list) | 2026/12/11 |
 | Linux | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Linux.list) | 2026/12/13 |
@@ -871,12 +905,15 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Livi Bank HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Livi%20Bank%20HK.list) | 2026/12/11 |
 | lizhi | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/lizhi.list) | 2026/12/11 |
 | lkcoffee | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/lkcoffee.list) | 2026/12/11 |
+| Lloyds GB | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Lloyds%20GB.list) | 2026/12/14 |
 | Localbitcoins | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Localbitcoins.list) | 2026/12/11 |
 | Londonreal | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Londonreal.list) | 2026/12/11 |
 | Longbridge | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Longbridge.list) | 2026/12/13 |
+| Lovable | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Lovable.list) | 2026/12/14 |
 | Lowiro | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Lowiro.list) | 2026/12/11 |
 | Luma Labs | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Luma%20Labs.list) | 2026/12/11 |
 | Lunar Bank | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Lunar%20Bank.list) | 2026/12/13 |
+| Macquarie AU | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Macquarie%20AU.list) | 2026/12/14 |
 | mafengwo | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/mafengwo.list) | 2026/12/11 |
 | Mailcom | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Mailcom.list) | 2026/12/13 |
 | Mainichi Shimbun | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Mainichi%20Shimbun.list) | 2026/12/11 |
@@ -889,13 +926,14 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | MarketWatch | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/MarketWatch.list) | 2026/12/11 |
 | MarsCode Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/MarsCode%20Intl.list) | 2026/12/11 |
 | Marvel | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Marvel.list) | 2026/12/11 |
-| Mastercard | 178 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Mastercard.list) | 2026/12/11 |
+| Mastercard | 177 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Mastercard.list) | 2026/12/14 |
 | Mastercard CN | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Mastercard%20CN.list) | 2026/12/11 |
 | Mastodon | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Mastodon.list) | 2026/12/11 |
 | Matrix | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Matrix.list) | 2026/12/13 |
 | Matrix Element | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Matrix%20Element.list) | 2026/12/11 |
 | Matters | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Matters.list) | 2026/12/11 |
 | Max HBO | 65 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Max%20HBO.list) | 2026/12/11 |
+| Maybank MY | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Maybank%20MY.list) | 2026/12/14 |
 | McDonalds CN | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/McDonalds%20CN.list) | 2026/12/11 |
 | MCP World | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/MCP%20World.list) | 2026/12/11 |
 | MDN | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/MDN.list) | 2026/12/13 |
@@ -1069,6 +1107,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | PlayStation | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/PlayStation.list) | 2026/12/11 |
 | Plum | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Plum.list) | 2026/12/13 |
 | Pluto TV | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Pluto%20TV.list) | 2026/12/11 |
+| PNC US | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/PNC%20US.list) | 2026/12/14 |
 | Pocket Casts | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Pocket%20Casts.list) | 2026/12/11 |
 | Poe | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Poe.list) | 2026/12/11 |
 | Politico | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Politico.list) | 2026/12/11 |
@@ -1082,6 +1121,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | pptv | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/pptv.list) | 2026/12/11 |
 | Prime Video | 22 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Prime%20Video.list) | 2026/12/11 |
 | Princess Connect JP | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Princess%20Connect%20JP.list) | 2026/12/11 |
+| Product Hunt | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Product%20Hunt.list) | 2026/12/14 |
 | Project Moon | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Project%20Moon.list) | 2026/12/11 |
 | Project Sekai | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Project%20Sekai.list) | 2026/12/11 |
 | Proquest | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Proquest.list) | 2026/12/13 |
@@ -1109,7 +1149,6 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Quora | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Quora.list) | 2026/12/11 |
 | qweather | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/qweather.list) | 2026/12/11 |
 | Qwen | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Qwen.list) | 2026/12/11 |
-| Qwen Intl | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Qwen%20Intl.list) | 2026/12/11 |
 | Rabby | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Rabby.list) | 2026/12/13 |
 | Radiko | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Radiko.list) | 2026/12/11 |
 | Radio Free Asia | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Radio%20Free%20Asia.list) | 2026/12/11 |
@@ -1118,6 +1157,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Rakuten Bank JP | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Rakuten%20Bank%20JP.list) | 2026/12/11 |
 | Raydium | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Raydium.list) | 2026/12/13 |
 | RBC CA | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/RBC%20CA.list) | 2026/12/11 |
+| Reading | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Reading.list) | 2026/12/14 |
 | Readthedocs | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Readthedocs.list) | 2026/12/13 |
 | Reagroup | 32 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Reagroup.list) | 2026/12/11 |
 | Realclear | 17 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Realclear.list) | 2026/12/11 |
@@ -1131,6 +1171,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Replicate | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Replicate.list) | 2026/12/11 |
 | Replit | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Replit.list) | 2026/12/11 |
 | Reuters | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Reuters.list) | 2026/12/11 |
+| Revolut | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Revolut.list) | 2026/12/14 |
 | RFE RL | 30 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/RFE%20RL.list) | 2026/12/11 |
 | RFI | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/RFI.list) | 2026/12/11 |
 | Ria Money Transfer | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ria%20Money%20Transfer.list) | 2026/12/13 |
@@ -1159,6 +1200,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | sakurafrp | 58 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/sakurafrp.list) | 2026/12/11 |
 | SambaNova | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/SambaNova.list) | 2026/12/11 |
 | Samsung CN | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Samsung%20CN.list) | 2026/12/13 |
+| Samsung Pay | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Samsung%20Pay.list) | 2026/12/14 |
 | Sankei | 30 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Sankei.list) | 2026/12/11 |
 | Santander | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Santander.list) | 2026/12/11 |
 | Saxo Bank | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Saxo%20Bank.list) | 2026/12/13 |
@@ -1173,6 +1215,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Sci Hub | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Sci%20Hub.list) | 2026/12/13 |
 | Sciencedirect | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Sciencedirect.list) | 2026/12/13 |
 | SCMP | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/SCMP.list) | 2026/12/11 |
+| Scotiabank CA | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Scotiabank%20CA.list) | 2026/12/14 |
 | seasun | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/seasun.list) | 2026/12/11 |
 | Secom | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Secom.list) | 2026/12/13 |
 | Sectigo | 16 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Sectigo.list) | 2026/12/13 |
@@ -1216,6 +1259,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Snapcraft | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Snapcraft.list) | 2026/12/13 |
 | SNK | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/SNK.list) | 2026/12/11 |
 | snodehome | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/snodehome.list) | 2026/12/11 |
+| Societe Generale FR | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Societe%20Generale%20FR.list) | 2026/12/14 |
 | SoFi US | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/SoFi%20US.list) | 2026/12/13 |
 | sogou | 32 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/sogou.list) | 2026/12/11 |
 | sohu | 18 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/sohu.list) | 2026/12/11 |
@@ -1227,6 +1271,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | SoundCloud | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/SoundCloud.list) | 2026/12/11 |
 | Soundofhope | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Soundofhope.list) | 2026/12/11 |
 | Sourceforge | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Sourceforge.list) | 2026/12/13 |
+| Sourcegraph Cody | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Sourcegraph%20Cody.list) | 2026/12/14 |
 | Sourcehut | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Sourcehut.list) | 2026/12/13 |
 | Soyjakparty | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Soyjakparty.list) | 2026/12/13 |
 | Splitit | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Splitit.list) | 2026/12/13 |
@@ -1254,13 +1299,15 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Steam Inventory Helper | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Steam%20Inventory%20Helper.list) | 2026/12/11 |
 | SteamDB | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/SteamDB.list) | 2026/12/11 |
 | Steamunlocked | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Steamunlocked.list) | 2026/12/11 |
+| StepFun | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/StepFun.list) | 2026/12/14 |
+| StepFun Intl | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/StepFun%20Intl.list) | 2026/12/14 |
 | sto-express | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/sto-express.list) | 2026/12/11 |
 | Straits Times | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Straits%20Times.list) | 2026/12/11 |
 | Straitsx | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Straitsx.list) | 2026/12/11 |
 | Strikingly | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Strikingly.list) | 2026/12/13 |
 | Stripe | 170 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Stripe.list) | 2026/12/12 |
 | Subscene | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Subscene.list) | 2026/12/11 |
-| Substack | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Substack.list) | 2026/12/11 |
+| Substack | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Substack.list) | 2026/12/14 |
 | suishouji | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/suishouji.list) | 2026/12/11 |
 | sumkoo | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/sumkoo.list) | 2026/12/11 |
 | Sunbit | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Sunbit.list) | 2026/12/13 |
@@ -1278,6 +1325,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Tabby | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tabby.list) | 2026/12/13 |
 | taihe | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/taihe.list) | 2026/12/11 |
 | taikang | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/taikang.list) | 2026/12/11 |
+| Taishin Bank TW | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Taishin%20Bank%20TW.list) | 2026/12/14 |
 | Take-Two 2K | 17 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Take-Two%202K.list) | 2026/12/11 |
 | Talkatone | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Talkatone.list) | 2026/12/13 |
 | Tamara | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tamara.list) | 2026/12/13 |
@@ -1303,7 +1351,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Tencent Cloud | 289 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tencent%20Cloud.list) | 2026/12/13 |
 | Tencent Games | 84 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tencent%20Games.list) | 2026/12/11 |
 | Tencent Games Intl | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tencent%20Games%20Intl.list) | 2026/12/11 |
-| Tencent Hunyuan | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tencent%20Hunyuan.list) | 2026/12/11 |
+| Tencent Hunyuan | 24 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tencent%20Hunyuan.list) | 2026/12/14 |
 | Tencent Music | 32 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tencent%20Music.list) | 2026/12/11 |
 | Tencent SkillHub | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tencent%20SkillHub.list) | 2026/12/11 |
 | Tencent Yuanbao | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tencent%20Yuanbao.list) | 2026/12/11 |
@@ -1319,13 +1367,14 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | The Economist | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/The%20Economist.list) | 2026/12/11 |
 | The Guardian | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/The%20Guardian.list) | 2026/12/11 |
 | The New Yorker | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/The%20New%20Yorker.list) | 2026/12/11 |
+| The Telegraph | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/The%20Telegraph.list) | 2026/12/14 |
 | The Times | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/The%20Times.list) | 2026/12/11 |
 | Thelinuxfoundation | 16 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Thelinuxfoundation.list) | 2026/12/13 |
 | Thesun | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Thesun.list) | 2026/12/11 |
 | Thetype | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Thetype.list) | 2026/12/11 |
 | Thomsonreuters | 32 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Thomsonreuters.list) | 2026/12/11 |
 | Threads | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Threads.list) | 2026/12/11 |
-| Threema | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Threema.list) | 2026/12/11 |
+| Threema | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Threema.list) | 2026/12/14 |
 | Thunes | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Thunes.list) | 2026/12/13 |
 | tiancity | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/tiancity.list) | 2026/12/11 |
 | Tiangong AI | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tiangong%20AI.list) | 2026/12/11 |
@@ -1366,7 +1415,9 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Trustwave | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Trustwave.list) | 2026/12/13 |
 | Tubi | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tubi.list) | 2026/12/11 |
 | Tumblr | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tumblr.list) | 2026/12/11 |
+| TuneIn | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/TuneIn.list) | 2026/12/14 |
 | Tvb | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tvb.list) | 2026/12/11 |
+| TVB News | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/TVB%20News.list) | 2026/12/14 |
 | Tvdb | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tvdb.list) | 2026/12/11 |
 | TVer | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/TVer.list) | 2026/12/11 |
 | Twca | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Twca.list) | 2026/12/13 |
@@ -1399,6 +1450,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | vaptcha | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/vaptcha.list) | 2026/12/11 |
 | Varo Bank | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Varo%20Bank.list) | 2026/12/13 |
 | Venmo | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Venmo.list) | 2026/12/11 |
+| Vercel v0 | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Vercel%20v0.list) | 2026/12/14 |
 | Verifone | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Verifone.list) | 2026/12/11 |
 | Verisign Pki | 50 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Verisign%20Pki.list) | 2026/12/13 |
 | vgtime | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/vgtime.list) | 2026/12/11 |
@@ -1441,6 +1493,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Webull | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Webull.list) | 2026/12/13 |
 | Weibo | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Weibo.list) | 2026/12/11 |
 | Weibo Intl | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Weibo%20Intl.list) | 2026/12/11 |
+| Weights and Biases | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Weights%20and%20Biases.list) | 2026/12/14 |
 | weiphone | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/weiphone.list) | 2026/12/11 |
 | Weixin | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Weixin.list) | 2026/12/12 |
 | WeLab Bank HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/WeLab%20Bank%20HK.list) | 2026/12/11 |
@@ -1512,7 +1565,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | yunfanjiasu | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/yunfanjiasu.list) | 2026/12/11 |
 | yy | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/yy.list) | 2026/12/11 |
 | Z Library | 48 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Z%20Library.list) | 2026/12/13 |
-| Z.ai | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Z.ai.list) | 2026/12/11 |
+| Z.ai | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Z.ai.list) | 2026/12/14 |
 | ZA Bank HK | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/ZA%20Bank%20HK.list) | 2026/12/11 |
 | Zaobao | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Zaobao.list) | 2026/12/11 |
 | ZB | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/ZB.list) | 2026/12/11 |

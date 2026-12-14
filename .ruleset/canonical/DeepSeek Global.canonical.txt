@@ -1,0 +1,4 @@
+DOMAIN,api-docs.deepseek.com
+DOMAIN,api.deepseek.com
+DOMAIN,chat.deepseek.com
+DOMAIN,platform.deepseek.com

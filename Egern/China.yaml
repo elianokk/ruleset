@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 53590
+# Updated: 2026/12/14
+# Rule Count: 53589
 
 domain_set:
   - 21vbc.com
@@ -22890,7 +22890,6 @@ domain_suffix_set:
   - klfgitalk.cn
   - kling-ai.com
   - klingai.cn
-  - klingai.com
   - klmymarathon.com
   - klndaqdk.com
   - klonline.cn

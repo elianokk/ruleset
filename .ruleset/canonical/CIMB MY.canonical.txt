@@ -1,0 +1,4 @@
+DOMAIN,cimb.com.my
+DOMAIN,www.cimb.bizchannel.com.my
+DOMAIN,www.cimb.com.my
+DOMAIN,www.cimbclicks.com.my

@@ -1,11 +1,13 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
+# Updated: 2026/12/14
 # Rule Count: 315
 
 domain_set:
   - alchemyapi.io
   - ankr.com
+  - arkhamintelligence.com
+  - arkm.com
   - bybit-exchange.github.io
   - bybit.ada.support
   - chain.link
@@ -31,6 +33,8 @@ domain_set:
   - straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
   - upbit.com
   - www.ankr.com
+  - www.arkhamintelligence.com
+  - www.arkm.com
   - www.compound.xyz
   - www.hashkey.com
   - www.helius.dev
@@ -307,12 +311,8 @@ domain_suffix_set:
   - web3modal.org
   - wintermute.com
   - wisecoin.com
-  - wiseid.com
-  - wisekey.com
-  - wisekey.com.hk
   - wsot2022.com
   - wynd.network
-  - wyndlabs.ai
   - xlayer.tech
   - zapper.fi
   - zb.app

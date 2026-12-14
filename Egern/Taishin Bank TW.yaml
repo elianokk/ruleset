@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 4
+
+domain_set:
+  - ac.taishinbank.com.tw
+  - my.taishinbank.com.tw
+  - taishinbank.com.tw
+  - www.taishinbank.com.tw

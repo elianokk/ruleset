@@ -9,6 +9,7 @@ on:
         default: true
   schedule:
     - cron: '30 19 * * *' # 03:30 Beijing (UTC+8)
+    - cron: '47 20 * * *' # 04:47 Beijing, retry only if needed
   push:
     branches: [main]
     paths:
@@ -43,7 +44,7 @@ permissions:
 
 concurrency:
   group: ruleset-build-main
-  cancel-in-progress: false
+  queue: max
 
 jobs:
   build:
@@ -59,7 +60,12 @@ jobs:
           ref: main
           fetch-depth: 0
 
+      - name: Check for a verified daily refresh
+        id: daily
+        run: python3 tools/daily_refresh.py gate
+
       - name: Detect icon-only changes
+        if: steps.daily.outputs.skip != 'true'
         id: scope
         env:
           EVENT_NAME: ${{ github.event_name }}
@@ -85,11 +91,11 @@ jobs:
           cache-dependency-path: tools/requirements.txt
 
       - name: Install pinned dependencies
-        if: steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         run: python -m pip install --requirement tools/requirements.txt
 
       - name: Restore pinned compilers
-        if: steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         id: compilers
         uses: actions/cache@v4
         with:
@@ -97,7 +103,7 @@ jobs:
           key: ruleset-compilers-${{ runner.os }}-mihomo-1.19.34-sing-box-1.14.8-v1
 
       - name: Download and verify pinned rule compilers
-        if: steps.scope.outputs.icons_only != 'true' && steps.compilers.outputs.cache-hit != 'true'
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true' && steps.compilers.outputs.cache-hit != 'true'
         shell: bash
         run: |
           set -euo pipefail
@@ -115,7 +121,7 @@ jobs:
           dpkg-deb -x "$RUNNER_TEMP/sing-box.deb" "$RUNNER_TEMP/ruleset-bin/sing-box"
 
       - name: Locate compilers
-        if: steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         shell: bash
         run: |
           set -euo pipefail
@@ -125,23 +131,23 @@ jobs:
           echo "SING_BOX_BIN=$RUNNER_TEMP/ruleset-bin/sing-box/usr/bin/sing-box" >> "$GITHUB_ENV"
 
       - name: Refresh and validate domain and destination IP sources
-        if: steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         run: python tools/build.py --fetch-only
 
       - name: Synchronize traceable community sources and classify changes
-        if: steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         run: python tools/sync.py
 
       - name: Verify lifecycle and classification invariants
-        if: steps.scope.outputs.icons_only != 'true' && (github.event_name != 'workflow_dispatch' || inputs.run_checks)
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true' && (github.event_name != 'workflow_dispatch' || inputs.run_checks)
         run: python -m unittest discover -s tools -p "test_*.py"
 
       - name: Observe due lifecycle entries
-        if: steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         run: python tools/lifecycle.py
 
       - name: Build client formats and dynamic subscriptions
-        if: steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         env:
           SKIP_ROUNDTRIP: ${{ github.event_name == 'workflow_dispatch' && !inputs.run_checks }}
         run: |
@@ -150,22 +156,29 @@ jobs:
           python tools/build.py --offline --mihomo "$MIHOMO_BIN" --sing-box "$SING_BOX_BIN" "${build_args[@]}"
 
       - name: Pin and validate Loyalsoldier GeoSite release
-        if: steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         run: python tools/loyalsoldier.py
 
       - name: Build Geo databases with provenance and checksums
-        if: steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         run: python tools/geo.py
 
       - name: Verify mandatory exceptions and all published artifacts
-        if: steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         run: python tools/verify.py
+
+      - name: Record verified full refresh with the publication
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true' && (github.event_name != 'workflow_dispatch' || inputs.run_checks)
+        env:
+          STARTED_AT: ${{ steps.daily.outputs.started_at }}
+        run: python tools/daily_refresh.py record
 
       - name: Update icons only
         if: steps.scope.outputs.icons_only == 'true'
         run: python tools/docs.py --icons-only
 
       - name: Commit rules, resources and persistent state
+        if: steps.daily.outputs.skip != 'true'
         shell: bash
         run: |
           set -euo pipefail
@@ -184,6 +197,7 @@ jobs:
         if: always()
         env:
           RUN_RESULT: ${{ job.status }}
+          SKIPPED: ${{ steps.daily.outputs.skip }}
         run: |
           python - <<'PY'
           import json, os
@@ -197,9 +211,12 @@ jobs:
               if not p.exists():
                   return None
               data = json.loads(p.read_text())
-              return data if str(data.get(run_key, '')) == str(run_id) else None
+              attempt_key = run_key.removesuffix('_id') + '_attempt'
+              return data if str(data.get(run_key)) == run_id and str(data.get(attempt_key)) == attempt else None
           lines = [f"## Ruleset run {run_id} (attempt {attempt})", '',
                    f"- Result: **{result}**", f"- Trigger: `{event}`", f"- Commit: `{os.getenv('GITHUB_SHA', 'local')}`"]
+          if os.getenv('SKIPPED') == 'true':
+              lines.append('Daily refresh already verified. No duplicate publication.')
           sync = read_current('.ruleset/sync-report.json')
           if sync:
               lines += ['', '### Sources and classification',
@@ -246,6 +263,8 @@ jobs:
                   lines.append(f"- {key}: upstream only {counts['upstream_only']:,}, local only {counts['local_only']:,}. Review only.")
           lifecycle = read_current('.ruleset/lifecycle-report.json')
           if lifecycle:
+              for warning in lifecycle.get('warnings', []):
+                  lines.append(f'- **Warning** {warning}')
               lines += ['', '### Lifecycle',
                         f"- Probed: {lifecycle.get('probed', 0)}; success: {lifecycle.get('outcomes', {}).get('success', 0)}; failure: {lifecycle.get('outcomes', {}).get('fail', 0)}; inconclusive: {lifecycle.get('outcomes', {}).get('inconclusive', 0)}",
                         f"- Due: {lifecycle.get('due', 0)}; backlog: {lifecycle.get('backlog', 0)}; temporary: {lifecycle.get('temporary_records', 0)}; confirmed dead: {lifecycle.get('dead_records', 0)}; recovered: {lifecycle.get('recovered', 0)}",

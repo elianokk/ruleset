@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 866
+# Updated: 2026/12/14
+# Rule Count: 869
 
 DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
 DOMAIN,e122475.dscg.akamaiedge.net
@@ -14,8 +14,8 @@ DOMAIN,licdn.cn.cdn20.com
 DOMAIN,linkedin.sc.omtrdc.net
 DOMAIN,live-patreon-marketing.pantheonsite.io
 DOMAIN,news.ycombinator.com
-DOMAIN,stun.threema.ch
-DOMAIN,substack.com
+DOMAIN,producthunt.com
+DOMAIN,www.producthunt.com
 DOMAIN,www.quora.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,4cdn.org
 DOMAIN-SUFFIX,4chan.org
@@ -735,6 +735,7 @@ DOMAIN-SUFFIX,stackoverflowsolutions.com
 DOMAIN-SUFFIX,stackoverflowteams.com
 DOMAIN-SUFFIX,stacksnippets.net
 DOMAIN-SUFFIX,submarin.online
+DOMAIN-SUFFIX,substack.com
 DOMAIN-SUFFIX,superuser.com
 DOMAIN-SUFFIX,supportfacebook.com
 DOMAIN-SUFFIX,sushi.ski
@@ -764,6 +765,8 @@ DOMAIN-SUFFIX,theinstagramhack.com
 DOMAIN-SUFFIX,thesffblog.com
 DOMAIN-SUFFIX,threads.com
 DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,threema.ch
+DOMAIN-SUFFIX,threema.com
 DOMAIN-SUFFIX,toplayerserver.com
 DOMAIN-SUFFIX,trpger.us
 DOMAIN-SUFFIX,truthsocial.com

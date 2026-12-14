@@ -106,6 +106,19 @@ def fail_record(domain,rec,day,detail):
         return rec,True
     rec['next_check_at']=(day+dt.timedelta(days=3)).isoformat();return rec,False
 
+def health_warnings(counts, healthy, backlog):
+    warnings = []
+    if not healthy:
+        warnings.append('Resolver health check failed. No domain was retired.')
+    checked = sum(counts.values())
+    for key in ('fail', 'inconclusive'):
+        if checked >= 100 and counts[key] * 3 >= checked:
+            warnings.append(f'{key}: {counts[key]}/{checked} in the due sample. Review before retirement.')
+    if backlog:
+        warnings.append(f'{backlog} pending observations.')
+    return warnings
+
+
 def main():
     source_domains,_=parse_source_text((CACHE/'cn-additional-list.txt').read_text('utf-8-sig'))
     domains=set(source_domains)
@@ -131,6 +144,13 @@ def main():
             try:outcomes[key]=f.result()
             except Exception as exc:outcomes[key]=('inconclusive',[{'error':str(exc)[:120]}])
     counts={'success':0,'fail':0,'inconclusive':0};newly_dead=0;recovered=0
+    # Independent public source inventories track CIDR changes, without probing
+    # arbitrary ports or treating an entire subnet as a single live host.
+    from ip_rules import load_platform_cidrs
+    platform_ips, _ = load_platform_cidrs(offline=True)
+    previous_ips = {row['name']:row['ip_cidr_count'] for row in json.loads((STATE/'build-manifest.json').read_bytes())['rules']}
+    inventory = {name:{'ipv4':sum(':' not in x for x in ranges), 'ipv6':sum(':' in x for x in ranges),
+                       'previous_published_count':previous_ips.get(name)} for name,ranges in sorted(platform_ips.items())}
     for key,(result,evidence) in outcomes.items():
         kind,value=key.split(':',1);counts[result]+=1
         rec=temp.get(key) or dead.get(key) or {'kind':kind,'value':value,'domain':value,'created_at':day.isoformat()}
@@ -161,6 +181,10 @@ def main():
             'resolver_health':health,'probe_skipped_for_resolver_failure':not healthy,'due':len(due),'probed':len(outcomes),
             'backlog':len(due)-len(outcomes),'outcomes':counts,'temporary_records':len(temp),'dead_records':len(dead),
             'newly_dead':newly_dead,'recovered':recovered,'probe_policy':'Two recursive resolvers must agree on NXDOMAIN; NODATA, timeouts, SERVFAIL and fake-IP answers never count as domain failures. IPs require declared service endpoints. No ICMP ping.'}
+    report['source_networks'] = inventory
+    report['warnings'] = health_warnings(counts, healthy, report['backlog'])
+    for warning in report['warnings']:
+        print(f'::warning::{warning}')
     write_if_changed(STATE/'lifecycle-report.json',(json.dumps(report,ensure_ascii=False,indent=2)+'\n').encode())
     print(json.dumps(report,ensure_ascii=False))
 

@@ -121,7 +121,6 @@ DOMAIN-SUFFIX,mcpeaceofmind.com
 DOMAIN-SUFFIX,multicurrencycashpassport.com
 DOMAIN-SUFFIX,myaccountglobalcash.com
 DOMAIN-SUFFIX,mycardbenefits.com
-DOMAIN-SUFFIX,nab.com.au
 DOMAIN-SUFFIX,nabtravellercard.com.au
 DOMAIN-SUFFIX,onedinesfree.com
 DOMAIN-SUFFIX,pahabicilemezsurprizler.com

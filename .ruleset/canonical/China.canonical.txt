@@ -9,6 +9,7 @@ DOMAIN,a5.mzstatic.com
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,api.alibabacloud.com
 DOMAIN,api.blipsandchitz.me
+DOMAIN,api.stepfun.com
 DOMAIN,app.moegirl.org.cn
 DOMAIN,appldnld.apple.com
 DOMAIN,apps.mzstatic.com
@@ -92,6 +93,7 @@ DOMAIN,officecdn.microsoft.com
 DOMAIN,oscdn.apple.com
 DOMAIN,osxapps.itunes.apple.com
 DOMAIN,pki-goog.l.google.com
+DOMAIN,platform.stepfun.com
 DOMAIN,qualcomm.cn.cdn.cloudflare.net
 DOMAIN,s.mzstatic.com
 DOMAIN,s1.mzstatic.com
@@ -4621,7 +4623,6 @@ DOMAIN-SUFFIX,kkmh.com
 DOMAIN-SUFFIX,kksmg.com
 DOMAIN-SUFFIX,kkzj.com
 DOMAIN-SUFFIX,kling-ai.com
-DOMAIN-SUFFIX,klingai.com
 DOMAIN-SUFFIX,klpbbs.com
 DOMAIN-SUFFIX,km6g.cn
 DOMAIN-SUFFIX,km7g.cn

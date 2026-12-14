@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "societegenerale.com",
+        "www.societegenerale.com"
+      ]
+    }
+  ]
+}

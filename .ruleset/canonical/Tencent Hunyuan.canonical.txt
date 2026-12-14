@@ -1,1 +1,9 @@
+DOMAIN,hunyuan.ap-beijing.tencentcloudapi.com
+DOMAIN,hunyuan.ap-chengdu.tencentcloudapi.com
+DOMAIN,hunyuan.ap-chongqing.tencentcloudapi.com
+DOMAIN,hunyuan.ap-guangzhou.tencentcloudapi.com
+DOMAIN,hunyuan.ap-nanjing.tencentcloudapi.com
+DOMAIN,hunyuan.ap-shanghai-fsi.tencentcloudapi.com
+DOMAIN,hunyuan.ap-shanghai.tencentcloudapi.com
+DOMAIN,hunyuan.ap-shenzhen-fsi.tencentcloudapi.com
 DOMAIN-SUFFIX,hunyuan.tencent.com

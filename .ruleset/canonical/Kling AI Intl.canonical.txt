@@ -1,0 +1,3 @@
+DOMAIN,api-singapore.klingai.com
+DOMAIN,app.klingai.com
+DOMAIN,kling.ai

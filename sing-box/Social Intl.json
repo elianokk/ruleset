@@ -14,8 +14,8 @@
         "linkedin.sc.omtrdc.net",
         "live-patreon-marketing.pantheonsite.io",
         "news.ycombinator.com",
-        "stun.threema.ch",
-        "substack.com",
+        "producthunt.com",
+        "www.producthunt.com",
         "www.quora.com.cdn.cloudflare.net"
       ],
       "domain_suffix": [
@@ -737,6 +737,7 @@
         "stackoverflowteams.com",
         "stacksnippets.net",
         "submarin.online",
+        "substack.com",
         "superuser.com",
         "supportfacebook.com",
         "sushi.ski",
@@ -766,6 +767,8 @@
         "thesffblog.com",
         "threads.com",
         "threads.net",
+        "threema.ch",
+        "threema.com",
         "toplayerserver.com",
         "trpger.us",
         "truthsocial.com",

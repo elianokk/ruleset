@@ -1,0 +1,5 @@
+DOMAIN,banking.lloydsbank.com
+DOMAIN,lloydsbank.com
+DOMAIN,online.lloydsbank.co.uk
+DOMAIN,onlinebusiness.lloydsbank.co.uk
+DOMAIN,www.lloydsbank.com

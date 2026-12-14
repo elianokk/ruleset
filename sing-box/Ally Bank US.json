@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "ally.com",
+        "secure.ally.com",
+        "www.ally.com"
+      ]
+    }
+  ]
+}

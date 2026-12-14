@@ -1,8 +1,27 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 2
+# Updated: 2026/12/14
+# Rule Count: 19
 
 domain_set:
   - adyen.com
+  - checkoutshopper-live-au.cdn.adyen.com
+  - checkoutshopper-live-in.cdn.adyen.com
+  - checkoutshopper-live-nea.cdn.adyen.com
+  - checkoutshopper-live-us.cdn.adyen.com
+  - checkoutshopper-live.adyen.com
+  - checkoutshopper-live.cdn.adyen.com
   - www.adyen.com
+
+ip_cidr_set:
+  - 62.146.248.0/21
+  - 82.199.87.128/26
+  - 82.199.90.136/29
+  - 82.199.90.160/27
+  - 85.184.228.0/22
+  - 91.212.42.0/24
+  - 135.84.148.0/22
+  - 145.63.64.0/18
+  - 147.12.16.0/20
+  - 185.101.196.0/22
+  - 213.52.172.0/25

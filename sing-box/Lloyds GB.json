@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "banking.lloydsbank.com",
+        "lloydsbank.com",
+        "online.lloydsbank.co.uk",
+        "onlinebusiness.lloydsbank.co.uk",
+        "www.lloydsbank.com"
+      ]
+    }
+  ]
+}

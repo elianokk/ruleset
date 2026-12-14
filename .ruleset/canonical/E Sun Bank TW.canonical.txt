@@ -1,0 +1,3 @@
+DOMAIN,esunbank.com.tw
+DOMAIN,www.esunbank.com
+DOMAIN,www.esunbank.com.tw

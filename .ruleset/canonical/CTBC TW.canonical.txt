@@ -1,0 +1,2 @@
+DOMAIN,ctbcbank.com
+DOMAIN,www.ctbcbank.com

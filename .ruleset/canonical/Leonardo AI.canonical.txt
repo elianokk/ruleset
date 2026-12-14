@@ -1,0 +1,2 @@
+DOMAIN,docs.leonardo.ai
+DOMAIN,leonardo.ai

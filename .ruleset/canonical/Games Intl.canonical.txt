@@ -32,6 +32,7 @@ DOMAIN,f3b7q2p3.ssl.hwcdn.net
 DOMAIN,gamedownloads-rockstargames-com.akamaized.net
 DOMAIN,gamer-cds.cdn.hinet.net
 DOMAIN,gamer2-cds.cdn.hinet.net
+DOMAIN,gamespot.com
 DOMAIN,geforcenow.com
 DOMAIN,gog-cdn-lumen.secure2.footprint.net
 DOMAIN,gog-cdn.akamaized.net
@@ -106,6 +107,7 @@ DOMAIN,www.bandainamco.co.jp
 DOMAIN,www.bandainamcoent.com
 DOMAIN,www.capcom.com
 DOMAIN,www.eurogamer.net
+DOMAIN,www.gamespot.com
 DOMAIN,www.pcgamer.com
 DOMAIN,www.square-enix-games.com
 DOMAIN,www.square-enix.com
@@ -117,6 +119,8 @@ DOMAIN-SUFFIX,2kgames.com
 DOMAIN-SUFFIX,2ksports.com
 DOMAIN-SUFFIX,2kweb.online
 DOMAIN-SUFFIX,3lateral.com
+DOMAIN-SUFFIX,4gamer.net
+DOMAIN-SUFFIX,4gamers.com.tw
 DOMAIN-SUFFIX,573.jp
 DOMAIN-SUFFIX,ac-pocketcamp.com
 DOMAIN-SUFFIX,acesofthunder.net
@@ -131,12 +135,15 @@ DOMAIN-SUFFIX,amiibo.com
 DOMAIN-SUFFIX,anthemgame.com
 DOMAIN-SUFFIX,anthemthegame.com
 DOMAIN-SUFFIX,apexlegends.com
+DOMAIN-SUFFIX,appget.com
+DOMAIN-SUFFIX,appmedia.jp
 DOMAIN-SUFFIX,arcraiders.com
 DOMAIN-SUFFIX,arma3.com
 DOMAIN-SUFFIX,armaplatform.com
 DOMAIN-SUFFIX,artstation.com
 DOMAIN-SUFFIX,artstationmedia.com
 DOMAIN-SUFFIX,artstorm.com
+DOMAIN-SUFFIX,automaton-media.com
 DOMAIN-SUFFIX,awayoutgame.com
 DOMAIN-SUFFIX,ayudanintendo.com
 DOMAIN-SUFFIX,bahamut.akamaized.net
@@ -158,6 +165,7 @@ DOMAIN-SUFFIX,battleye.com
 DOMAIN-SUFFIX,bejeweledstars.com
 DOMAIN-SUFFIX,bejewled-stars.com
 DOMAIN-SUFFIX,benefitsforeveryworld.com
+DOMAIN-SUFFIX,bestdori.com
 DOMAIN-SUFFIX,beth.games
 DOMAIN-SUFFIX,bethesda.net
 DOMAIN-SUFFIX,bethesdagamestudios.com
@@ -193,6 +201,8 @@ DOMAIN-SUFFIX,cdprojekt.com
 DOMAIN-SUFFIX,cdprojekt.red
 DOMAIN-SUFFIX,cdprojektred.com
 DOMAIN-SUFFIX,championshipseriesleague.com
+DOMAIN-SUFFIX,chess.com
+DOMAIN-SUFFIX,chesscomfiles.com
 DOMAIN-SUFFIX,chillingo.com
 DOMAIN-SUFFIX,chunkbase.com
 DOMAIN-SUFFIX,clash.com
@@ -201,6 +211,7 @@ DOMAIN-SUFFIX,clashofclans.com
 DOMAIN-SUFFIX,clashroyale.com
 DOMAIN-SUFFIX,clashroyaleapp.com
 DOMAIN-SUFFIX,cncrivals.com
+DOMAIN-SUFFIX,colorfulstage.com
 DOMAIN-SUFFIX,commandandconquer.com
 DOMAIN-SUFFIX,conquerwithcharacter.com
 DOMAIN-SUFFIX,convrgencegame.com
@@ -223,6 +234,8 @@ DOMAIN-SUFFIX,dawngatechronicles.com
 DOMAIN-SUFFIX,dayz.com
 DOMAIN-SUFFIX,deadspacegame.com
 DOMAIN-SUFFIX,demonware.net
+DOMAIN-SUFFIX,denfaminicogamer.jp
+DOMAIN-SUFFIX,dengekionline.com
 DOMAIN-SUFFIX,diablo.com
 DOMAIN-SUFFIX,diablo3.com
 DOMAIN-SUFFIX,diablo4.com
@@ -286,12 +299,14 @@ DOMAIN-SUFFIX,epicgames.com
 DOMAIN-SUFFIX,epicgames.dev
 DOMAIN-SUFFIX,epicgamescdn.com
 DOMAIN-SUFFIX,escapefromtarkov.com
+DOMAIN-SUFFIX,esports.gg
 DOMAIN-SUFFIX,europeanwarzoneseries.com
 DOMAIN-SUFFIX,excitebots.com
 DOMAIN-SUFFIX,fab.com
 DOMAIN-SUFFIX,fabricmc.net
 DOMAIN-SUFFIX,faceit-cdn.net
 DOMAIN-SUFFIX,faceit.com
+DOMAIN-SUFFIX,famitsu.com
 DOMAIN-SUFFIX,fanatical.com
 DOMAIN-SUFFIX,fce.gg
 DOMAIN-SUFFIX,ficgs.com
@@ -315,10 +330,18 @@ DOMAIN-SUFFIX,futunited.com
 DOMAIN-SUFFIX,gaijin.net
 DOMAIN-SUFFIX,gaijinent.com
 DOMAIN-SUFFIX,game-repack.site
+DOMAIN-SUFFIX,gameapps.hk
 DOMAIN-SUFFIX,gamebanana.com
+DOMAIN-SUFFIX,gamebase.com.tw
+DOMAIN-SUFFIX,gamebusiness.jp
+DOMAIN-SUFFIX,gamefocus.co.kr
+DOMAIN-SUFFIX,gamemeca.com
+DOMAIN-SUFFIX,gameover.com.hk
 DOMAIN-SUFFIX,gamepass.com
 DOMAIN-SUFFIX,gamer.com.tw
+DOMAIN-SUFFIX,gamer.ne.jp
 DOMAIN-SUFFIX,gamesfirsthelsinki.com
+DOMAIN-SUFFIX,gamespark.jp
 DOMAIN-SUFFIX,gamesplanet.com
 DOMAIN-SUFFIX,gametap.com
 DOMAIN-SUFFIX,garena.co.id
@@ -344,6 +367,7 @@ DOMAIN-SUFFIX,gog.com
 DOMAIN-SUFFIX,gogalaxy.com
 DOMAIN-SUFFIX,gooblox.com
 DOMAIN-SUFFIX,gpstatic.com
+DOMAIN-SUFFIX,greatgame.asia
 DOMAIN-SUFFIX,gryphline.cn
 DOMAIN-SUFFIX,gryphline.com
 DOMAIN-SUFFIX,gryphline.com.cn
@@ -358,6 +382,7 @@ DOMAIN-SUFFIX,highmoonstudios.com
 DOMAIN-SUFFIX,historyofdota.com
 DOMAIN-SUFFIX,historyofdota.net
 DOMAIN-SUFFIX,historyofdota.org
+DOMAIN-SUFFIX,hobbigame.com
 DOMAIN-SUFFIX,honkaiimpact3.com
 DOMAIN-SUFFIX,honkaistarrail.com
 DOMAIN-SUFFIX,hoyo.link
@@ -367,9 +392,12 @@ DOMAIN-SUFFIX,humancoexperience.com
 DOMAIN-SUFFIX,humblebundle.com
 DOMAIN-SUFFIX,hutpromos.com
 DOMAIN-SUFFIX,hyprsense.com
+DOMAIN-SUFFIX,igcc.jp
 DOMAIN-SUFFIX,ign.com
+DOMAIN-SUFFIX,ignimg.com
 DOMAIN-SUFFIX,industrialtoys.com
 DOMAIN-SUFFIX,infinityward.com
+DOMAIN-SUFFIX,inside-games.jp
 DOMAIN-SUFFIX,instituteofwar.org
 DOMAIN-SUFFIX,itch.io
 DOMAIN-SUFFIX,itch.zone
@@ -432,6 +460,7 @@ DOMAIN-SUFFIX,maddenrewards.com
 DOMAIN-SUFFIX,maddenseason.info
 DOMAIN-SUFFIX,maddenseason.net
 DOMAIN-SUFFIX,maddenseason.org
+DOMAIN-SUFFIX,madewithunity.jp
 DOMAIN-SUFFIX,makearmanotwar.com
 DOMAIN-SUFFIX,marioandluigidreamteam.com
 DOMAIN-SUFFIX,mariobroswii.com
@@ -540,6 +569,7 @@ DOMAIN-SUFFIX,nintendowii.com
 DOMAIN-SUFFIX,noxygames.com
 DOMAIN-SUFFIX,offworldindustries.com
 DOMAIN-SUFFIX,offworldindustries.net
+DOMAIN-SUFFIX,onlinegamer.jp
 DOMAIN-SUFFIX,op.gg
 DOMAIN-SUFFIX,optifine.net
 DOMAIN-SUFFIX,origin.com
@@ -606,6 +636,7 @@ DOMAIN-SUFFIX,pvp.net
 DOMAIN-SUFFIX,pvp.tv
 DOMAIN-SUFFIX,pvzgw2.com
 DOMAIN-SUFFIX,pvzheroes.com
+DOMAIN-SUFFIX,qoo-app.com
 DOMAIN-SUFFIX,quiltmc.org
 DOMAIN-SUFFIX,quixel.com
 DOMAIN-SUFFIX,quixel.se
@@ -680,6 +711,7 @@ DOMAIN-SUFFIX,rsg.sc
 DOMAIN-SUFFIX,rstatic.net
 DOMAIN-SUFFIX,ruinedking.com
 DOMAIN-SUFFIX,s.team
+DOMAIN-SUFFIX,saiganak.com
 DOMAIN-SUFFIX,seagroup.com
 DOMAIN-SUFFIX,seaofsolitude.com
 DOMAIN-SUFFIX,seeurlpcl.com
@@ -712,6 +744,7 @@ DOMAIN-SUFFIX,splatoon2tournament.com
 DOMAIN-SUFFIX,spore.com
 DOMAIN-SUFFIX,spyjinx.com
 DOMAIN-SUFFIX,spyrothedragon.com
+DOMAIN-SUFFIX,sqool.net
 DOMAIN-SUFFIX,squadbusters.com
 DOMAIN-SUFFIX,ssx3.com
 DOMAIN-SUFFIX,star-conflict.com
@@ -775,6 +808,7 @@ DOMAIN-SUFFIX,tarkov.com
 DOMAIN-SUFFIX,teamneedforspeed.com
 DOMAIN-SUFFIX,tellmewhygame.com
 DOMAIN-SUFFIX,tencentgames.com
+DOMAIN-SUFFIX,tgdaily.co.kr
 DOMAIN-SUFFIX,thedreadwolfrises.com
 DOMAIN-SUFFIX,thelegendarystarfy.com
 DOMAIN-SUFFIX,thesims.com
@@ -783,6 +817,7 @@ DOMAIN-SUFFIX,thesims4.com
 DOMAIN-SUFFIX,thesimssocial.com
 DOMAIN-SUFFIX,thewitcher.com
 DOMAIN-SUFFIX,thewonderful101.com
+DOMAIN-SUFFIX,thisisgame.com
 DOMAIN-SUFFIX,thunderstore.io
 DOMAIN-SUFFIX,thunderstore.org
 DOMAIN-SUFFIX,tiberiumalliances.com
@@ -815,6 +850,7 @@ DOMAIN-SUFFIX,visceralgames.com
 DOMAIN-SUFFIX,vrchat.cloud
 DOMAIN-SUFFIX,vrchat.com
 DOMAIN-SUFFIX,vrchat.net
+DOMAIN-SUFFIX,wanuxi.com
 DOMAIN-SUFFIX,wargaming.com
 DOMAIN-SUFFIX,wargaming.net
 DOMAIN-SUFFIX,wariolandshakeit.com

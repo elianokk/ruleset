@@ -10,7 +10,7 @@ import tempfile
 from pathlib import Path
 from collections import Counter, defaultdict
 
-from build import BUSINESS_CATALOG, CACHE, ROOT, STATE, BuildError, ancestors, write_if_changed
+from build import BUSINESS_CATALOG, CACHE, OUTPUT_MERGES, ROOT, STATE, BuildError, ancestors, write_if_changed
 from geo_wire import attribute_key, decode, encode, fld
 from loyalsoldier import BRANDS, snapshot
 from resolver import Source
@@ -245,7 +245,7 @@ def verify_site(build, resource, data):
 def check_mihomo(binary, groups, attrs):
     # Use the same pinned client as the MRS build. A syntactically valid
     # protobuf still might not be usable by the client's actual matcher.
-    selectors = ['BUSINESS-ALLOW', 'ADS', 'GOOGLE-AI', *ALIASES, *IMPORTS]
+    selectors = ['BUSINESS-ALLOW', 'ADS', 'GOOGLE-AI', *map(code_for, OUTPUT_MERGES), *ALIASES, *IMPORTS]
     counts = {code.lower(): len(groups[code]) for code in selectors}
     for code, key in [('GOOGLE', 'cn'), ('APPLE', 'cn'), ('GOOGLE', '!cn'),
                       ('ADS', 'ads'), ('TELEMETRY', 'telemetry')]:

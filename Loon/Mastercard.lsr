@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 178
+# Updated: 2026/12/14
+# Rule Count: 177
 
 DOMAIN-SUFFIX,53world.com
 DOMAIN-SUFFIX,53worldsweeps.com
@@ -126,7 +126,6 @@ DOMAIN-SUFFIX,mcpeaceofmind.com
 DOMAIN-SUFFIX,multicurrencycashpassport.com
 DOMAIN-SUFFIX,myaccountglobalcash.com
 DOMAIN-SUFFIX,mycardbenefits.com
-DOMAIN-SUFFIX,nab.com.au
 DOMAIN-SUFFIX,nabtravellercard.com.au
 DOMAIN-SUFFIX,onedinesfree.com
 DOMAIN-SUFFIX,pahabicilemezsurprizler.com

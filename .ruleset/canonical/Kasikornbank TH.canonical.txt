@@ -1,0 +1,2 @@
+DOMAIN,kasikornbank.com
+DOMAIN,www.kasikornbank.com

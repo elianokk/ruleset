@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "openbook.org.tw",
+        "ptzwx.com",
+        "quanben-xiaoshuo.com",
+        "quanben.io",
+        "syosetu.com"
+      ]
+    }
+  ]
+}

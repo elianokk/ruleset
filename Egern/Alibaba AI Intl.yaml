@@ -1,0 +1,19 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 11
+
+domain_set:
+  - cn-hongkong.dashscope.aliyuncs.com
+  - coding-intl.dashscope.aliyuncs.com
+  - dashscope-intl.aliyuncs.com
+  - dashscope-us.aliyuncs.com
+
+domain_suffix_set:
+  - ap-northeast-1.maas.aliyuncs.com
+  - ap-southeast-1.maas.aliyuncs.com
+  - cn-hongkong.maas.aliyuncs.com
+  - eu-central-1.maas.aliyuncs.com
+  - qwen.ai
+  - qwenlm.ai
+  - us-east-1.maas.aliyuncs.com

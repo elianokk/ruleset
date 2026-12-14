@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "api.stepfun.ai",
+        "audio.stepfun.ai",
+        "platform.stepfun.ai",
+        "studio.stepfun.ai"
+      ]
+    }
+  ]
+}

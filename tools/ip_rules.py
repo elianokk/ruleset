@@ -140,6 +140,8 @@ PLATFORM_SOURCES = (
     {'id': 'telegram', 'platform': 'Telegram', 'category': 'Social Intl',
      'url': 'https://core.telegram.org/resources/cidr.txt',
      'format': 'cidrs', 'minimum': 5},
+    {'id': 'adyen', 'platform': 'Adyen', 'category': 'Payments Intl',
+     'url': 'https://docs.adyen.com/ip-ranges.json', 'format': 'adyen', 'minimum': 8},
     {'id': 'stripe-api', 'platform': 'Stripe', 'category': 'Payments Intl',
      'url': 'https://stripe.com/files/ips/ips_api.json',
      'format': 'stripe-api', 'minimum': 20},
@@ -184,6 +186,17 @@ def parse_platform_cidrs(text: str, format: str) -> list[str]:
             raise BuildError('Anthropic inbound IP code blocks are missing')
         plain = html.unescape(re.sub(r'<[^>]+>', ' ', ' '.join(blocks)))
         values = re.findall(r'(?<![\w.:])(?:\d{1,3}(?:\.\d{1,3}){3}|[0-9A-Fa-f]*:[0-9A-Fa-f:]+)/\d{1,3}(?![\w/])', plain)
+    elif format == 'adyen':
+        prefixes = json.loads(text)['ip_prefixes']
+        values = []
+        for version in (4, 6):
+            key = f'public_cidr_ipv{version}'
+            if version == 6 and key not in prefixes:
+                continue
+            ranges = prefixes.get(key)
+            if not isinstance(ranges, list) or not ranges:
+                raise BuildError(f'Adyen {key} missing or empty')
+            values.extend(validate_networks(ranges, f'ipv{version}'))
     elif format == 'stripe-api':
         obj = json.loads(text)
         values = obj.get('API') if isinstance(obj, dict) else None
@@ -396,7 +409,7 @@ def load_platform_cidrs(*, offline=False, sources=PLATFORM_SOURCES):
 
 def attach_platform_cidrs(rows, by_platform):
     from review import apply_ips
-    from build import INTL_CATEGORIES, FUNCTIONAL_CATEGORIES, PROXY_CATEGORIES, BUSINESS_CATALOG
+    from build import INTL_CATEGORIES, FUNCTIONAL_CATEGORIES, PROXY_CATEGORIES, BUSINESS_CATALOG, MERGED_SOURCE_TO_OUTPUT
     from dns_policy import DNS_IPS, PUBLIC_RESOLVERS
     apply_ips(rows)
     by_name = {row['name']: row for row in rows}
@@ -412,9 +425,15 @@ def attach_platform_cidrs(rows, by_platform):
             merge('Apple', networks)
             continue
         row = by_name.get(name)
-        if row is None or not set(row['categories']) & (PROXY_CATEGORIES | {'Foreign Direct'}):
+        allowed = PROXY_CATEGORIES | {'Foreign Direct'}
+        if name in MERGED_SOURCE_TO_OUTPUT:
+            allowed.add('China-Native')
+        if row is None or not allowed.intersection(row['categories']):
             raise BuildError(f'Platform IP source has no classified platform: {name}')
         merge(name, networks)
+    if 'Apple Pay Intl' in by_name:
+        mainland = set(by_platform['Apple CN'])
+        merge('Apple Pay Intl', set(by_name['Apple Pay']['ip_cidr']) - mainland)
     for name, addresses in DNS_IPS.items():
         if name in by_name:
             merge(name, addresses)
@@ -428,8 +447,13 @@ def attach_platform_cidrs(rows, by_platform):
         categories = set(member['categories'])
         if member['name'] in groups | direct | {'China'} or 'Brand Bundles' in categories:
             continue
+        if member['name'] in MERGED_SOURCE_TO_OUTPUT:
+            categories.add('AI Intl')
         for category in categories & (groups | direct):
-            merge(category, member.get('ip_cidr', []))
+            cidrs = member.get('ip_cidr', [])
+            if (category, member['name']) == ('Payments Intl', 'Apple Pay'):
+                cidrs = set(cidrs) - set(by_platform.get('Apple CN', ()))
+            merge(category, cidrs)
     if 'China' in by_name:
         for name in direct:
             merge('China', by_name[name].get('ip_cidr', []))

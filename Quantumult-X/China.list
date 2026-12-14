@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 53590
+# Updated: 2026/12/14
+# Rule Count: 53589
 
 host,21vbc.com,direct
 host,21vbluecloud.com,direct
@@ -22887,7 +22887,6 @@ host-suffix,kldoctor.cn,direct
 host-suffix,klfgitalk.cn,direct
 host-suffix,kling-ai.com,direct
 host-suffix,klingai.cn,direct
-host-suffix,klingai.com,direct
 host-suffix,klmymarathon.com,direct
 host-suffix,klndaqdk.com,direct
 host-suffix,klonline.cn,direct

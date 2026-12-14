@@ -1,0 +1,2 @@
+DOMAIN,pay.samsung.com
+DOMAIN,spay.samsung.com

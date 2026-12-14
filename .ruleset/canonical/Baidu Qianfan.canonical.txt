@@ -1,0 +1,2 @@
+DOMAIN,qianfan.baidubce.com
+DOMAIN,qianfan.cloud.baidu.com

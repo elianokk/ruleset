@@ -1,31 +1,43 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 875
+# Updated: 2026/12/14
+# Rule Count: 891
 
 domain_set:
   - 2checkout.com
   - adyen.com
   - apple-pay-gateway.apple.com
   - checkout.com
-  - cn-apple-pay-gateway.apple.com
+  - checkoutshopper-live-au.cdn.adyen.com
+  - checkoutshopper-live-in.cdn.adyen.com
+  - checkoutshopper-live-nea.cdn.adyen.com
+  - checkoutshopper-live-us.cdn.adyen.com
+  - checkoutshopper-live.adyen.com
+  - checkoutshopper-live.cdn.adyen.com
   - currenxie.com
   - dinersclub.com
   - discoverglobalnetwork.com
   - fastspring.com
+  - global.jcb
   - lemfi.api.crowdin.com
   - lemonsqueezy.com
   - neteller.com
   - paddle.com
+  - pay.google.com
+  - pay.samsung.com
+  - payments.google.com
   - payoneer.com
   - skrill.com
+  - spay.samsung.com
   - venmo.s3.amazonaws.com
   - verifone.com
+  - wallet.google
   - worldpay.com
   - www.adyen.com
   - www.checkout.com
   - www.dinersclub.com
   - www.discoverglobalnetwork.com
+  - www.global.jcb
   - www.lemonsqueezy.com
   - www.neteller.com
   - www.paddle.com
@@ -261,7 +273,6 @@ domain_suffix_set:
   - myvisaluxuryhotels.com
   - mywaytopay.info
   - mywaytopay.net
-  - nab.com.au
   - nabtravellercard.com.au
   - nala.com
   - ofx.com
@@ -811,14 +822,18 @@ ip_cidr_set:
   - 54.187.199.38/32
   - 54.187.208.163/32
   - 54.238.140.239/32
-  - 60.29.205.104/32
-  - 60.29.205.106/32
-  - 60.29.205.108/32
-  - 101.230.204.232/32
-  - 101.230.204.240/32
-  - 101.230.204.242/32
+  - 62.146.248.0/21
+  - 82.199.87.128/26
+  - 82.199.90.136/29
+  - 82.199.90.160/27
+  - 85.184.228.0/22
+  - 91.212.42.0/24
   - 107.23.48.182/32
   - 107.23.48.232/32
+  - 135.84.148.0/22
+  - 145.63.64.0/18
+  - 147.12.16.0/20
+  - 185.101.196.0/22
   - 198.137.150.21/32
   - 198.137.150.22/32
   - 198.137.150.23/32
@@ -883,3 +898,4 @@ ip_cidr_set:
   - 198.202.176.226/32
   - 198.202.176.227/32
   - 198.202.176.228/32
+  - 213.52.172.0/25

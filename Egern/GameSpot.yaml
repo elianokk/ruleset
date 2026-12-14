@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 2
+
+domain_set:
+  - gamespot.com
+  - www.gamespot.com

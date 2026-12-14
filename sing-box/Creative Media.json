@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "bowlroll.net",
+        "crypton.co.jp",
+        "lapriere.jp",
+        "magicalmirai.com",
+        "mikuexpo.com",
+        "piapro.net",
+        "snowmiku.com",
+        "unsplash.com",
+        "yande.re"
+      ]
+    }
+  ]
+}

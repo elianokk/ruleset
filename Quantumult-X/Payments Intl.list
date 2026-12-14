@@ -1,30 +1,42 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 875
+# Updated: 2026/12/14
+# Rule Count: 891
 
 host,2checkout.com,proxy
 host,adyen.com,proxy
 host,apple-pay-gateway.apple.com,proxy
 host,checkout.com,proxy
-host,cn-apple-pay-gateway.apple.com,proxy
+host,checkoutshopper-live-au.cdn.adyen.com,proxy
+host,checkoutshopper-live-in.cdn.adyen.com,proxy
+host,checkoutshopper-live-nea.cdn.adyen.com,proxy
+host,checkoutshopper-live-us.cdn.adyen.com,proxy
+host,checkoutshopper-live.adyen.com,proxy
+host,checkoutshopper-live.cdn.adyen.com,proxy
 host,currenxie.com,proxy
 host,dinersclub.com,proxy
 host,discoverglobalnetwork.com,proxy
 host,fastspring.com,proxy
+host,global.jcb,proxy
 host,lemfi.api.crowdin.com,proxy
 host,lemonsqueezy.com,proxy
 host,neteller.com,proxy
 host,paddle.com,proxy
+host,pay.google.com,proxy
+host,pay.samsung.com,proxy
+host,payments.google.com,proxy
 host,payoneer.com,proxy
 host,skrill.com,proxy
+host,spay.samsung.com,proxy
 host,venmo.s3.amazonaws.com,proxy
 host,verifone.com,proxy
+host,wallet.google,proxy
 host,worldpay.com,proxy
 host,www.adyen.com,proxy
 host,www.checkout.com,proxy
 host,www.dinersclub.com,proxy
 host,www.discoverglobalnetwork.com,proxy
+host,www.global.jcb,proxy
 host,www.lemonsqueezy.com,proxy
 host,www.neteller.com,proxy
 host,www.paddle.com,proxy
@@ -258,7 +270,6 @@ host-suffix,mycardbenefits.com,proxy
 host-suffix,myvisaluxuryhotels.com,proxy
 host-suffix,mywaytopay.info,proxy
 host-suffix,mywaytopay.net,proxy
-host-suffix,nab.com.au,proxy
 host-suffix,nabtravellercard.com.au,proxy
 host-suffix,nala.com,proxy
 host-suffix,ofx.com,proxy
@@ -806,14 +817,18 @@ ip-cidr,54.187.182.230/32,proxy,no-resolve
 ip-cidr,54.187.199.38/32,proxy,no-resolve
 ip-cidr,54.187.208.163/32,proxy,no-resolve
 ip-cidr,54.238.140.239/32,proxy,no-resolve
-ip-cidr,60.29.205.104/32,proxy,no-resolve
-ip-cidr,60.29.205.106/32,proxy,no-resolve
-ip-cidr,60.29.205.108/32,proxy,no-resolve
-ip-cidr,101.230.204.232/32,proxy,no-resolve
-ip-cidr,101.230.204.240/32,proxy,no-resolve
-ip-cidr,101.230.204.242/32,proxy,no-resolve
+ip-cidr,62.146.248.0/21,proxy,no-resolve
+ip-cidr,82.199.87.128/26,proxy,no-resolve
+ip-cidr,82.199.90.136/29,proxy,no-resolve
+ip-cidr,82.199.90.160/27,proxy,no-resolve
+ip-cidr,85.184.228.0/22,proxy,no-resolve
+ip-cidr,91.212.42.0/24,proxy,no-resolve
 ip-cidr,107.23.48.182/32,proxy,no-resolve
 ip-cidr,107.23.48.232/32,proxy,no-resolve
+ip-cidr,135.84.148.0/22,proxy,no-resolve
+ip-cidr,145.63.64.0/18,proxy,no-resolve
+ip-cidr,147.12.16.0/20,proxy,no-resolve
+ip-cidr,185.101.196.0/22,proxy,no-resolve
 ip-cidr,198.137.150.21/32,proxy,no-resolve
 ip-cidr,198.137.150.22/32,proxy,no-resolve
 ip-cidr,198.137.150.23/32,proxy,no-resolve
@@ -878,3 +893,4 @@ ip-cidr,198.202.176.225/32,proxy,no-resolve
 ip-cidr,198.202.176.226/32,proxy,no-resolve
 ip-cidr,198.202.176.227/32,proxy,no-resolve
 ip-cidr,198.202.176.228/32,proxy,no-resolve
+ip-cidr,213.52.172.0/25,proxy,no-resolve

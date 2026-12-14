@@ -1,37 +1,81 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 625
+# Updated: 2026/12/14
+# Rule Count: 699
 
 domain_set:
   - abnamro.com
+  - ac.taishinbank.com.tw
+  - ally.com
+  - antbank.hk
   - anz.com.au
+  - bangkokbank.com
   - bank.za.group
+  - banking.lloydsbank.com
+  - bankofamerica.com
   - barclays.co.uk
+  - bmo.com
   - bnu.com.mo
+  - bot.com.tw
+  - business.bankofamerica.com
   - capitalone.com
+  - cathaybk.com.tw
   - chase.com
   - cibc.com
+  - cimb.com.my
   - citi.com
   - citibank.com.hk
   - commbank.com.au
+  - corponline.hkbea.com
+  - ctbcbank.com
   - dbs.com.hk
   - dbs.com.sg
   - eqbank.ca
+  - esunbank.com.tw
   - fusionbank.com
+  - group.bnpparibas
   - gxs.com.sg
   - hangseng.com
+  - hkbea.com
+  - img.linebank.com.tw
+  - info.bankofamerica.com
+  - ing.nl
+  - kasikornbank.com
   - kbstar.com
+  - linebank.com.tw
   - livibank.com
+  - lloydsbank.com
+  - m.bmo.com
+  - mabanque.bnpparibas
+  - macquarie.com.au
+  - marcus.com
+  - maybank.com
+  - maybank2u.com.my
+  - meine.deutsche-bank.de
   - monzo.com
   - mox.com
+  - my.taishinbank.com.tw
   - natwest.com
   - ocbc.com
+  - online.cashpro.bankofamerica.com
+  - online.hkbea.com
+  - online.lloydsbank.co.uk
+  - onlinebanking.pnc.com
+  - onlinebusiness.lloydsbank.co.uk
+  - pnc.com
   - posb.com.sg
   - rbcroyalbank.com
+  - revolut.com
   - santander.co.uk
+  - scotiaonline.scotiabank.com
+  - secure.ally.com
+  - secure.bankofamerica.com
+  - secure.chase.com
   - shinhan.com
+  - societegenerale.com
   - starlingbank.com
+  - staticweb.bankofamerica.com
+  - taishinbank.com.tw
   - tossbank.com
   - truist.com
   - trustbank.sg
@@ -41,27 +85,57 @@ domain_set:
   - wellsfargo.com
   - westpac.com.au
   - www.abnamro.com
+  - www.airstarbank.com
+  - www.ally.com
+  - www.antbank.hk
   - www.anz.com.au
+  - www.bangkokbank.com
+  - www.bankofamerica.com
   - www.barclays.co.uk
+  - www.bmo.com
+  - www.bot.com.tw
   - www.capitalone.com
+  - www.cathay-cube.com.tw
+  - www.cathaybk.com.tw
   - www.chase.com
   - www.cibc.com
+  - www.cimb.bizchannel.com.my
+  - www.cimb.com.my
+  - www.cimbclicks.com.my
   - www.citi.com
   - www.citibank.com.hk
   - www.commbank.com.au
+  - www.ctbcbank.com
   - www.dbs.com.hk
   - www.dbs.com.sg
+  - www.deutsche-bank.de
+  - www.elebank.com
   - www.eqbank.ca
+  - www.esunbank.com
+  - www.esunbank.com.tw
   - www.fusionbank.com
   - www.gxs.com.sg
   - www.hangseng.com
+  - www.hkbea.com
+  - www.ing.nl
+  - www.kasikornbank.com
+  - www.linebank.com.tw
   - www.livibank.com
+  - www.lloydsbank.com
+  - www.macquarie.com.au
+  - www.marcus.com
+  - www.maybank.com
+  - www.maybank2u.com.my
   - www.natwest.com
   - www.ocbc.com
+  - www.pnc.com
   - www.posb.com.sg
   - www.rbcroyalbank.com
+  - www.revolut.com
   - www.santander.co.uk
+  - www.societegenerale.com
   - www.starlingbank.com
+  - www.taishinbank.com.tw
   - www.truist.com
   - www.uob.com.sg
   - www.usbank.com

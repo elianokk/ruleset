@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 4
+
+domain_set:
+  - cimb.com.my
+  - www.cimb.bizchannel.com.my
+  - www.cimb.com.my
+  - www.cimbclicks.com.my

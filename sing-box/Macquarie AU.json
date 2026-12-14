@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "macquarie.com.au",
+        "www.macquarie.com.au"
+      ]
+    }
+  ]
+}

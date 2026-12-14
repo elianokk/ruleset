@@ -1,0 +1,94 @@
+import unittest
+
+from build import BuildError, OUTPUT_MERGES, merge_output_rows, render_for_client
+
+
+class AiMergeTests(unittest.TestCase):
+    def setUp(self):
+        self.rows = {'AI Intl': {'name': 'AI Intl', 'output_name': 'AI Intl', 'categories': ['AI Intl'],
+                                 'exact': {'intl.example'}, 'suffix': set(), 'ip_cidr': {'192.0.2.99/32'}}}
+        for sources in OUTPUT_MERGES.values():
+            for name in sources:
+                i = len(self.rows) + 1
+                category = 'China-Native' if name == 'Tencent Hunyuan' else 'AI Intl'
+                if name in {'Kling AI', 'Kling AI Media', 'Tencent Hunyuan Shared', 'Baidu ERNIE', 'ByteDance Seed'}:
+                    category = 'Standalone'
+                self.rows[name] = {'name': name, 'output_name': name, 'categories': [category],
+                                   'exact': {f'host{i}.example'}, 'suffix': {f'zone{i}.example'},
+                                   'ip_cidr': [f'192.0.2.{i}/32', f'2001:db8::{i}/128']}
+
+    def merge(self):
+        return {row['name']: row for row in merge_output_rows(list(self.rows.values()))}
+
+    def test_ai_intl_covers_the_full_union_and_preserves_other_members(self):
+        expected = {key: {value for r in self.rows.values() for value in r[key]}
+                    for key in ('exact', 'suffix', 'ip_cidr')}
+        merged = self.merge()
+        self.assertEqual(set(merged), {*OUTPUT_MERGES, 'AI Intl'})
+        for key, values in expected.items():
+            self.assertEqual(merged['AI Intl'][key], values)
+        self.assertNotIn('qx_domain_policies', merged['AI Intl'])
+        self.assertEqual(self.rows['AI Intl']['exact'], {'intl.example'})
+        for name, sources in OUTPUT_MERGES.items():
+            row = merged[name]
+            self.assertEqual(row['merged_from'], list(sources))
+            self.assertEqual(row['categories'], ['AI Intl'])
+            for key in ('exact', 'suffix', 'ip_cidr'):
+                self.assertEqual(row[key], {value for src in sources for value in self.rows[src][key]})
+
+    def test_unrelated_shared_or_direct_rules_stay_out(self):
+        for name in ('DeepSeek Global', 'China-Native'):
+            self.rows[name] = {'name': name, 'output_name': name, 'exact': {'unrelated.example'},
+                               'suffix': {'other.example'}, 'ip_cidr': {'203.0.113.1/32'}}
+        merged = self.merge()
+        for key in ('exact', 'suffix', 'ip_cidr'):
+            self.assertFalse(merged['AI Intl'][key] & merged['China-Native'][key])
+        self.assertEqual(merged['China-Native']['exact'], {'unrelated.example'})
+
+    def test_missing_aggregate_stops_the_build(self):
+        del self.rows['AI Intl']
+        with self.assertRaisesRegex(BuildError, 'AI Intl'):
+            self.merge()
+
+    def test_ips_count_both_hunyuan_regions_without_inheriting_national_ranges(self):
+        from build import INTL_CATEGORIES
+        from ip_rules import attach_platform_cidrs
+        from unittest.mock import patch
+        groups = {name: {'name': name, 'categories': [name]} for name in INTL_CATEGORIES}
+        groups['China-Native'] = {'name': 'China-Native', 'categories': ['China-Native'], 'ip_cidr': {'203.0.113.0/24'}}
+        members = [self.rows[n] for n in OUTPUT_MERGES['Tencent Hunyuan']]
+        platform_ips = {'Tencent Hunyuan': {'198.51.100.0/26', '2001:db8:1::/48'}}
+        with patch('review.apply_ips'):
+            counts = attach_platform_cidrs([*groups.values(), *members], platform_ips)
+            with self.assertRaisesRegex(BuildError, 'China-Native'):
+                attach_platform_cidrs([*groups.values(), *members], {'China-Native': {'198.51.100.0/24'}})
+        self.assertEqual(groups['AI Intl']['ip_cidr'], {v for row in members for v in row['ip_cidr']})
+        self.assertEqual(counts['AI Intl'], 8)
+        self.assertEqual(groups['China-Native']['ip_cidr'], {'203.0.113.0/24', *members[0]['ip_cidr']})
+
+    def test_hunyuan_preserves_regional_actions(self):
+        row = self.merge()['Tencent Hunyuan']
+        text = render_for_client('Quantumult-X', sorted(row['exact']), sorted(row['suffix']), row['routing'],
+                                 sorted(row['ip_cidr']), domain_policies=row['qx_domain_policies'],
+                                 ip_policies=row['qx_ip_policies']).decode()
+        for source in row['merged_from']:
+            policy = 'direct' if source == 'Tencent Hunyuan' else 'proxy'
+            for key in ('exact', 'suffix', 'ip_cidr'):
+                for value in self.rows[source][key]:
+                    self.assertIn(f',{value},{policy}\n', text)
+
+    def test_missing_source_is_not_silently_ignored(self):
+        del self.rows['Kling AI Media']
+        with self.assertRaisesRegex(BuildError, 'Kling AI Media'):
+            self.merge()
+
+    def test_output_collision(self):
+        self.rows['Baidu AI'] = {'name': 'Baidu AI', 'output_name': 'Baidu AI'}
+        with self.assertRaisesRegex(BuildError, 'collides'):
+            self.merge()
+
+    def test_compaction_cannot_discard_policy_exceptions(self):
+        self.rows['Tencent Hunyuan']['suffix'].add('hunyuan.example')
+        self.rows['Tencent Hunyuan Shared']['exact'].add('api.hunyuan.example')
+        with self.assertRaisesRegex(BuildError, 'conflicting routes'):
+            self.merge()

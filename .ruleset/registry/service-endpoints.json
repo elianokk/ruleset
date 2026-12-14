@@ -1,0 +1,773 @@
+[
+  {
+    "category": "AI Intl",
+    "name": "Alibaba Model Studio Intl",
+    "scope": "international",
+    "hosts": [
+      "dashscope-intl.aliyuncs.com",
+      "dashscope-us.aliyuncs.com",
+      "cn-hongkong.dashscope.aliyuncs.com",
+      "+.ap-southeast-1.maas.aliyuncs.com",
+      "+.eu-central-1.maas.aliyuncs.com",
+      "+.ap-northeast-1.maas.aliyuncs.com",
+      "+.cn-hongkong.maas.aliyuncs.com",
+      "+.us-east-1.maas.aliyuncs.com",
+      "coding-intl.dashscope.aliyuncs.com"
+    ],
+    "evidence": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/base-url"
+  },
+  {
+    "name": "Baidu Qianfan Intl",
+    "category": "AI Intl",
+    "scope": "international",
+    "hosts": [
+      "api.baiduqianfan.ai"
+    ],
+    "evidence": "https://intl.cloud.baidu.com/en/doc/qianfan/s/qm8qxemze-intl-en"
+  },
+  {
+    "category": "AI Intl",
+    "name": "BytePlus ModelArk",
+    "scope": "international",
+    "hosts": [
+      "ai.byteplus.com",
+      "modelark-api.console.byteplus.com",
+      "arkbff-ap-southeast1.console.byteplus.com"
+    ],
+    "evidence": "https://console.byteplus.com/ark"
+  },
+  {
+    "category": "AI Intl",
+    "name": "BytePlus ModelArk",
+    "scope": "international",
+    "hosts": [
+      "ark.ap-southeast.bytepluses.com",
+      "ark.eu-west.bytepluses.com"
+    ],
+    "evidence": "https://docs.byteplus.com/en/docs/modelark/region-availability"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Character AI",
+    "scope": "international",
+    "hosts": [
+      "character.ai",
+      "support.character.ai"
+    ],
+    "evidence": "https://support.character.ai"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Kimi Intl",
+    "scope": "international",
+    "hosts": [
+      "platform.kimi.ai",
+      "api.moonshot.ai"
+    ],
+    "evidence": "https://platform.kimi.ai/docs/api/chat"
+  },
+  {
+    "name": "Kling AI Intl",
+    "category": "AI Intl",
+    "scope": "international",
+    "hosts": [
+      "api-singapore.klingai.com"
+    ],
+    "evidence": "https://kling.ai/document-api/apiReference/commonInfo"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Kling AI Intl",
+    "scope": "international",
+    "hosts": [
+      "kling.ai",
+      "app.klingai.com"
+    ],
+    "evidence": "https://kling.ai"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Leonardo AI",
+    "scope": "international",
+    "hosts": [
+      "leonardo.ai",
+      "docs.leonardo.ai"
+    ],
+    "evidence": "https://docs.leonardo.ai"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Lovable",
+    "scope": "international",
+    "hosts": [
+      "lovable.dev",
+      "docs.lovable.dev"
+    ],
+    "evidence": "https://docs.lovable.dev"
+  },
+  {
+    "category": "AI Intl",
+    "name": "MiniMax Intl",
+    "scope": "international",
+    "hosts": [
+      "platform.minimax.io",
+      "api.minimax.io"
+    ],
+    "evidence": "https://platform.minimax.io/docs/guides/quickstart"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Qwen Intl",
+    "scope": "international",
+    "hosts": [
+      "chat.qwen.ai",
+      "qwen.ai"
+    ],
+    "evidence": "https://chat.qwen.ai"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Sourcegraph Cody",
+    "scope": "international",
+    "hosts": [
+      "cody.dev"
+    ],
+    "evidence": "https://cody.dev"
+  },
+  {
+    "category": "AI Intl",
+    "name": "StepFun Intl",
+    "scope": "international",
+    "hosts": [
+      "api.stepfun.ai",
+      "platform.stepfun.ai",
+      "studio.stepfun.ai",
+      "audio.stepfun.ai"
+    ],
+    "evidence": "https://platform.stepfun.ai"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Tencent Hunyuan Intl",
+    "scope": "international",
+    "hosts": [
+      "hunyuan.ai.intl.tencentcloudapi.com"
+    ],
+    "evidence": "https://indonesia.tencentcloud.com/zh/document/product/1284/77188"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Tencent Hunyuan Intl",
+    "scope": "international",
+    "hosts": [
+      "hunyuan.ap-hongkong.tencentcloudapi.com",
+      "hunyuan.ap-singapore.tencentcloudapi.com",
+      "hunyuan.ap-jakarta.tencentcloudapi.com",
+      "hunyuan.ap-bangkok.tencentcloudapi.com",
+      "hunyuan.ap-seoul.tencentcloudapi.com",
+      "hunyuan.ap-tokyo.tencentcloudapi.com",
+      "hunyuan.na-ashburn.tencentcloudapi.com",
+      "hunyuan.na-siliconvalley.tencentcloudapi.com",
+      "hunyuan.sa-saopaulo.tencentcloudapi.com",
+      "hunyuan.eu-frankfurt.tencentcloudapi.com"
+    ],
+    "evidence": "https://cloud.tencent.com/document/api/1729/101841"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Tencent Hunyuan Intl",
+    "scope": "international",
+    "hosts": [
+      "hunyuan.intl.tencentcloudapi.com"
+    ],
+    "evidence": "https://indonesia.tencentcloud.com/zh/document/api/1284/75533"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Tencent Hunyuan Intl",
+    "scope": "international",
+    "hosts": [
+      "hy3d.tencent.ai",
+      "hunyuan3d.ai"
+    ],
+    "evidence": "https://hunyuan3d.ai"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Vercel v0",
+    "scope": "international",
+    "hosts": [
+      "v0.app",
+      "v0.dev"
+    ],
+    "evidence": "https://v0.dev"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Weights and Biases",
+    "scope": "international",
+    "hosts": [
+      "wandb.ai",
+      "docs.wandb.ai"
+    ],
+    "evidence": "https://docs.wandb.ai"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Z.ai",
+    "scope": "international",
+    "hosts": [
+      "api.z.ai",
+      "docs.z.ai"
+    ],
+    "evidence": "https://docs.z.ai/guides/overview/quick-start"
+  },
+  {
+    "category": "AI Intl",
+    "name": "Z.ai",
+    "scope": "international",
+    "hosts": [
+      "chat.z.ai"
+    ],
+    "evidence": "https://chat.z.ai"
+  },
+  {
+    "category": "Banks",
+    "name": "Ally Bank US",
+    "scope": "service",
+    "hosts": [
+      "www.ally.com",
+      "ally.com",
+      "secure.ally.com"
+    ],
+    "evidence": "https://www.ally.com/help/account-login-support/"
+  },
+  {
+    "category": "Banks",
+    "name": "Ant Bank HK",
+    "scope": "service",
+    "hosts": [
+      "www.antbank.hk",
+      "antbank.hk"
+    ],
+    "evidence": "https://www.antbank.hk"
+  },
+  {
+    "category": "Banks",
+    "name": "BMO CA",
+    "scope": "service",
+    "hosts": [
+      "www.bmo.com",
+      "bmo.com",
+      "m.bmo.com"
+    ],
+    "evidence": "https://www.bmo.com"
+  },
+  {
+    "category": "Banks",
+    "name": "BNP Paribas FR",
+    "scope": "service",
+    "hosts": [
+      "group.bnpparibas",
+      "mabanque.bnpparibas"
+    ],
+    "evidence": "https://group.bnpparibas"
+  },
+  {
+    "category": "Banks",
+    "name": "Bangkok Bank TH",
+    "scope": "service",
+    "hosts": [
+      "www.bangkokbank.com",
+      "bangkokbank.com"
+    ],
+    "evidence": "https://www.bangkokbank.com"
+  },
+  {
+    "category": "Banks",
+    "name": "Bank of America US",
+    "scope": "service",
+    "hosts": [
+      "www.bankofamerica.com",
+      "bankofamerica.com",
+      "online.cashpro.bankofamerica.com",
+      "info.bankofamerica.com",
+      "secure.bankofamerica.com",
+      "staticweb.bankofamerica.com",
+      "business.bankofamerica.com"
+    ],
+    "evidence": "https://www.bankofamerica.com"
+  },
+  {
+    "category": "Banks",
+    "name": "Bank of East Asia HK",
+    "scope": "service",
+    "hosts": [
+      "www.hkbea.com",
+      "hkbea.com",
+      "online.hkbea.com",
+      "corponline.hkbea.com"
+    ],
+    "evidence": "https://www.hkbea.com/html/en/index.html"
+  },
+  {
+    "category": "Banks",
+    "name": "Bank of Taiwan TW",
+    "scope": "service",
+    "hosts": [
+      "www.bot.com.tw",
+      "bot.com.tw"
+    ],
+    "evidence": "https://www.bot.com.tw"
+  },
+  {
+    "category": "Banks",
+    "name": "CIMB MY",
+    "scope": "service",
+    "hosts": [
+      "www.cimb.com.my",
+      "cimb.com.my",
+      "www.cimbclicks.com.my",
+      "www.cimb.bizchannel.com.my"
+    ],
+    "evidence": "https://www.cimb.com.my"
+  },
+  {
+    "category": "Banks",
+    "name": "CTBC TW",
+    "scope": "service",
+    "hosts": [
+      "www.ctbcbank.com",
+      "ctbcbank.com"
+    ],
+    "evidence": "https://www.ctbcbank.com"
+  },
+  {
+    "category": "Banks",
+    "name": "Cathay United Bank TW",
+    "scope": "service",
+    "hosts": [
+      "www.cathaybk.com.tw",
+      "cathaybk.com.tw",
+      "www.cathay-cube.com.tw"
+    ],
+    "evidence": "https://www.cathaybk.com.tw"
+  },
+  {
+    "category": "Banks",
+    "name": "Deutsche Bank DE",
+    "scope": "service",
+    "hosts": [
+      "www.deutsche-bank.de",
+      "meine.deutsche-bank.de"
+    ],
+    "evidence": "https://www.deutsche-bank.de"
+  },
+  {
+    "category": "Banks",
+    "name": "E Sun Bank TW",
+    "scope": "service",
+    "hosts": [
+      "www.esunbank.com.tw",
+      "esunbank.com.tw",
+      "www.esunbank.com"
+    ],
+    "evidence": "https://www.esunbank.com.tw"
+  },
+  {
+    "category": "Banks",
+    "name": "EleBank HK",
+    "scope": "service",
+    "hosts": [
+      "www.elebank.com",
+      "www.airstarbank.com"
+    ],
+    "evidence": "https://www.airstarbank.com"
+  },
+  {
+    "category": "Banks",
+    "name": "Goldman Sachs US",
+    "scope": "service",
+    "hosts": [
+      "www.marcus.com",
+      "marcus.com"
+    ],
+    "evidence": "https://www.marcus.com"
+  },
+  {
+    "category": "Banks",
+    "name": "ING NL",
+    "scope": "service",
+    "hosts": [
+      "www.ing.nl",
+      "ing.nl"
+    ],
+    "evidence": "https://www.ing.nl"
+  },
+  {
+    "category": "Banks",
+    "name": "JPMorgan Chase US",
+    "scope": "service",
+    "hosts": [
+      "secure.chase.com"
+    ],
+    "evidence": "https://secure.chase.com"
+  },
+  {
+    "category": "Banks",
+    "name": "Kasikornbank TH",
+    "scope": "service",
+    "hosts": [
+      "www.kasikornbank.com",
+      "kasikornbank.com"
+    ],
+    "evidence": "https://www.kasikornbank.com"
+  },
+  {
+    "category": "Banks",
+    "name": "LINE Bank TW",
+    "scope": "service",
+    "hosts": [
+      "www.linebank.com.tw",
+      "linebank.com.tw",
+      "img.linebank.com.tw"
+    ],
+    "evidence": "https://www.linebank.com.tw"
+  },
+  {
+    "category": "Banks",
+    "name": "Lloyds GB",
+    "scope": "service",
+    "hosts": [
+      "www.lloydsbank.com",
+      "lloydsbank.com",
+      "banking.lloydsbank.com",
+      "online.lloydsbank.co.uk",
+      "onlinebusiness.lloydsbank.co.uk"
+    ],
+    "evidence": "https://www.lloydsbank.com"
+  },
+  {
+    "category": "Banks",
+    "name": "Macquarie AU",
+    "scope": "service",
+    "hosts": [
+      "www.macquarie.com.au",
+      "macquarie.com.au"
+    ],
+    "evidence": "https://www.macquarie.com.au"
+  },
+  {
+    "category": "Banks",
+    "name": "Maybank MY",
+    "scope": "service",
+    "hosts": [
+      "www.maybank.com",
+      "maybank.com",
+      "www.maybank2u.com.my",
+      "maybank2u.com.my"
+    ],
+    "evidence": "https://www.maybank.com"
+  },
+  {
+    "name": "PNC US",
+    "category": "Banks",
+    "scope": "service",
+    "hosts": [
+      "pnc.com",
+      "www.pnc.com",
+      "onlinebanking.pnc.com"
+    ],
+    "evidence": "https://www.pnc.com/content/dam/es/pnc-com/pdf/personal/OnlineBanking/olb-service-agreement.pdf"
+  },
+  {
+    "category": "Banks",
+    "name": "Revolut",
+    "scope": "service",
+    "hosts": [
+      "www.revolut.com",
+      "revolut.com"
+    ],
+    "evidence": "https://www.revolut.com"
+  },
+  {
+    "name": "Scotiabank CA",
+    "category": "Banks",
+    "scope": "service",
+    "hosts": [
+      "scotiaonline.scotiabank.com"
+    ],
+    "evidence": "https://www.scotiabank.com/images/en/filespersonal/26998.pdf"
+  },
+  {
+    "category": "Banks",
+    "name": "Societe Generale FR",
+    "scope": "service",
+    "hosts": [
+      "www.societegenerale.com",
+      "societegenerale.com"
+    ],
+    "evidence": "https://www.societegenerale.com"
+  },
+  {
+    "category": "Banks",
+    "name": "Taishin Bank TW",
+    "scope": "service",
+    "hosts": [
+      "www.taishinbank.com.tw",
+      "taishinbank.com.tw",
+      "my.taishinbank.com.tw",
+      "ac.taishinbank.com.tw"
+    ],
+    "evidence": "https://www.taishinbank.com.tw"
+  },
+  {
+    "category": "China-Native",
+    "name": "Baidu Qianfan",
+    "scope": "mainland",
+    "hosts": [
+      "qianfan.baidubce.com"
+    ],
+    "evidence": "https://cloud.baidu.com/doc/qianfan-api/s/3m7of64lb"
+  },
+  {
+    "category": "China-Native",
+    "name": "Baidu Qianfan",
+    "scope": "mainland",
+    "hosts": [
+      "qianfan.cloud.baidu.com"
+    ],
+    "evidence": "https://qianfan.cloud.baidu.com"
+  },
+  {
+    "name": "StepFun",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "api.stepfun.com",
+      "platform.stepfun.com"
+    ],
+    "evidence": "https://platform.stepfun.com/"
+  },
+  {
+    "name": "Tencent Hunyuan",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "hunyuan.ap-beijing.tencentcloudapi.com",
+      "hunyuan.ap-chengdu.tencentcloudapi.com",
+      "hunyuan.ap-chongqing.tencentcloudapi.com",
+      "hunyuan.ap-guangzhou.tencentcloudapi.com",
+      "hunyuan.ap-nanjing.tencentcloudapi.com",
+      "hunyuan.ap-shanghai.tencentcloudapi.com",
+      "hunyuan.ap-shanghai-fsi.tencentcloudapi.com",
+      "hunyuan.ap-shenzhen-fsi.tencentcloudapi.com"
+    ],
+    "evidence": "https://cloud.tencent.com/document/api/1729/101841"
+  },
+  {
+    "category": "Crypto",
+    "name": "Arkham",
+    "scope": "service",
+    "hosts": [
+      "www.arkhamintelligence.com",
+      "arkhamintelligence.com",
+      "arkm.com",
+      "www.arkm.com"
+    ],
+    "evidence": "https://www.arkhamintelligence.com"
+  },
+  {
+    "category": "Games Intl",
+    "name": "GameSpot",
+    "scope": "service",
+    "hosts": [
+      "www.gamespot.com",
+      "gamespot.com"
+    ],
+    "evidence": "https://www.gamespot.com"
+  },
+  {
+    "category": "Media Intl",
+    "name": "LINE Music",
+    "scope": "service",
+    "hosts": [
+      "music.line.me"
+    ],
+    "evidence": "https://music.line.me"
+  },
+  {
+    "category": "Media Intl",
+    "name": "TuneIn",
+    "scope": "service",
+    "hosts": [
+      "tunein.com",
+      "www.tunein.com"
+    ],
+    "evidence": "https://tunein.com"
+  },
+  {
+    "category": "News Intl",
+    "name": "France 24",
+    "scope": "service",
+    "hosts": [
+      "www.france24.com",
+      "france24.com"
+    ],
+    "evidence": "https://www.france24.com"
+  },
+  {
+    "category": "News Intl",
+    "name": "TVB News",
+    "scope": "service",
+    "hosts": [
+      "news.tvb.com"
+    ],
+    "evidence": "https://news.tvb.com"
+  },
+  {
+    "category": "News Intl",
+    "name": "The Telegraph",
+    "scope": "service",
+    "hosts": [
+      "www.telegraph.co.uk",
+      "telegraph.co.uk"
+    ],
+    "evidence": "https://www.telegraph.co.uk"
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Adyen",
+    "scope": "service",
+    "hosts": [
+      "checkoutshopper-live.adyen.com",
+      "checkoutshopper-live.cdn.adyen.com",
+      "checkoutshopper-live-us.cdn.adyen.com",
+      "checkoutshopper-live-au.cdn.adyen.com",
+      "checkoutshopper-live-nea.cdn.adyen.com",
+      "checkoutshopper-live-in.cdn.adyen.com"
+    ],
+    "evidence": "https://docs.adyen.com/online-payments/web-best-practices"
+  },
+  {
+    "category": "Payments Intl",
+    "name": "Google Pay Wallet",
+    "scope": "service",
+    "hosts": [
+      "pay.google.com",
+      "payments.google.com",
+      "wallet.google"
+    ],
+    "evidence": "https://wallet.google"
+  },
+  {
+    "category": "Payments Intl",
+    "name": "JCB Payments",
+    "scope": "service",
+    "hosts": [
+      "www.global.jcb",
+      "global.jcb"
+    ],
+    "evidence": "https://www.global.jcb/en/"
+  },
+  {
+    "name": "Samsung Pay",
+    "category": "Payments Intl",
+    "scope": "service",
+    "hosts": [
+      "spay.samsung.com",
+      "pay.samsung.com"
+    ],
+    "evidence": "https://developer.samsung.com/browser/android/web-payments-integration-guide.html"
+  },
+  {
+    "category": "Social Intl",
+    "name": "Product Hunt",
+    "scope": "service",
+    "hosts": [
+      "www.producthunt.com",
+      "producthunt.com"
+    ],
+    "evidence": "https://www.producthunt.com"
+  },
+  {
+    "category": "Social Intl",
+    "name": "Substack",
+    "scope": "service",
+    "hosts": [
+      "+.substack.com"
+    ],
+    "evidence": "https://substack.com"
+  },
+  {
+    "category": "Social Intl",
+    "name": "Threema",
+    "scope": "service",
+    "hosts": [
+      "+.threema.ch",
+      "+.threema.com"
+    ],
+    "evidence": "https://threema.com/en/faq/firewall"
+  },
+  {
+    "category": "Standalone",
+    "name": "Baidu ERNIE",
+    "scope": "shared",
+    "hosts": [
+      "ernie.baidu.com",
+      "ernie-blog.cdn.bcebos.com"
+    ],
+    "evidence": "https://ernie.baidu.com"
+  },
+  {
+    "category": "Standalone",
+    "name": "ByteDance Seed",
+    "scope": "shared",
+    "hosts": [
+      "seed.bytedance.com"
+    ],
+    "evidence": "https://seed.bytedance.com/en/"
+  },
+  {
+    "category": "Standalone",
+    "name": "DeepSeek Global",
+    "scope": "shared",
+    "hosts": [
+      "api.deepseek.com",
+      "api-docs.deepseek.com",
+      "platform.deepseek.com"
+    ],
+    "evidence": "https://api-docs.deepseek.com/"
+  },
+  {
+    "category": "Standalone",
+    "name": "DeepSeek Global",
+    "scope": "shared",
+    "hosts": [
+      "chat.deepseek.com"
+    ],
+    "evidence": "https://www.deepseek.com/"
+  },
+  {
+    "category": "Standalone",
+    "name": "Kling AI Media",
+    "scope": "shared",
+    "hosts": [
+      "p2-kling.klingai.com",
+      "p4-kling.klingai.com",
+      "s15-kling.klingai.com",
+      "s16-kling.klingai.com",
+      "v16-kling.klingai.com"
+    ],
+    "evidence": "https://kling.ai"
+  },
+  {
+    "name": "Tencent Hunyuan Shared",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "hunyuan.tencentcloudapi.com"
+    ],
+    "evidence": "https://cloud.tencent.com/document/api/1729/101841"
+  }
+]

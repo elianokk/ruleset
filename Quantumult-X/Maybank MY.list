@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 4
+
+host,maybank.com,proxy
+host,maybank2u.com.my,proxy
+host,www.maybank.com,proxy
+host,www.maybank2u.com.my,proxy

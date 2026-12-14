@@ -1,7 +1,7 @@
 from __future__ import annotations
 import json, re, sys, hashlib
 from pathlib import Path
-from build import ROOT, STATE, CLIENTS, OUTPUT_NAME, compact, RULE_DOMAIN_RE, safe_name, ancestors, digest_rules, FORMAT_VERSION, valid_host
+from build import ROOT, STATE, CLIENTS, OUTPUT_MERGES, MERGED_SOURCE_TO_OUTPUT, compact, safe_name, ancestors, digest_rules, FORMAT_VERSION, valid_host
 
 
 def fail(message): raise RuntimeError(message)
@@ -43,13 +43,52 @@ def verify_direct(payload, national):
         fail('China domains differ from China-Native + Foreign Direct')
 
 
+def verify_ai_merges(rows, expected, payload, blockers, business_domains):
+    from review import protected_dns
+    dead_path = STATE / 'dead.jsonl'
+    dead = {json.loads(line)['domain'] for line in dead_path.read_text('utf-8').splitlines() if line.strip()} if dead_path.exists() else set()
+    dead.difference_update(protected_dns() | business_domains)
+    inputs = {r['name']: r for r in rows if r['name'] in MERGED_SOURCE_TO_OUTPUT}
+    from classification_guard import _current_covers
+    intl = payload('AI Intl')
+    intl_scope = {('exact', d) for d in intl.get('domain', ())} | {('suffix', d) for d in intl.get('domain_suffix', ())}
+    for name, sources in OUTPUT_MERGES.items():
+        built = expected[name]
+        if built.get('merged_from') != list(sources) or built['categories'] != ['AI Intl']:
+            fail(f'{name}: incorrect sources or category')
+        exact, suffix, actions = set(), set(), {}
+        for source in sources:
+            item = inputs[source]
+            action = 'direct' if source == 'Tencent Hunyuan' else 'proxy'
+            for key, values in [('exact', exact), ('suffix', suffix)]:
+                for host in item[key] - dead:
+                    if any(group.declared_match(host, suffix=key == 'suffix') and not (
+                            label == 'Ads' and business_domains.intersection([host, *ancestors(host)]))
+                           for label, group in blockers.items()):
+                        continue
+                    if not _current_covers(key, host, intl_scope):
+                        fail(f'{source}: AI Intl scope mismatch for {host}')
+                    values.add(host)
+                    actions[host] = action
+            for cidr in item.get('ip_cidr', ()):
+                actions[cidr] = action
+        rule = payload(name)
+        if set(rule.get('ip_cidr', ())) - set(intl.get('ip_cidr', ())):
+            fail(f'{name}: AI Intl is missing IP ranges')
+        ex, su = compact(exact, suffix)
+        if (ex, su) != (sorted(rule.get('domain', [])), sorted(rule.get('domain_suffix', []))):
+            fail(f'{name}: output differs from the filtered source union')
+        qx = lines(ROOT / 'Quantumult-X' / (name + '.list'))
+        for line in qx:
+            _, value, action, *_ = line.split(',')
+            if actions.get(value) != action:
+                fail(f'{name}: Quantumult X policy changed for {value}')
+
+
 def main():
-    rows=json.loads((STATE/'manifest.json').read_text('utf-8-sig'))
-    generated=[r for r in rows if r.get('status')=='generated' and r.get('domain_rules',0)>0]
     build=json.loads((STATE/'build-manifest.json').read_text('utf-8'))
     expected={r['name']:r for r in build['rules']}
     empty=set(build.get('pcdn',{}).get('empty_rulesets',[]))
-    wanted_names={OUTPUT_NAME.get(r['name'],r['name']) for r in generated}-empty
     from business_allow import NAME as BUSINESS_ALLOW, load as load_business_allow
     from blocking import NAMES
     from policy_guard import validate, inventory, payload
@@ -57,15 +96,12 @@ def main():
     blockers=validate(build)
     from network_sources import ROUTES
     special_names={*NAMES,'APNs',BUSINESS_ALLOW,'DNS Intl','DoT',*ROUTES}
-    if set(expected)!=wanted_names|special_names: fail('build/canonical inventory mismatch')
-    generated=[r for r in generated if OUTPUT_NAME.get(r['name'],r['name']) not in empty]
-    generated.extend({'name': n} for n in (BUSINESS_ALLOW,'DNS Intl','DoT',*ROUTES))
     binary_cache=json.loads((STATE/'compiler-input-hashes.json').read_text('utf-8'))
     from ip_rules import load_china_cidrs
     china_cidrs,china_ip_source=load_china_cidrs(offline=True)
     if build.get('china_ip_source',{}).get('sha256')!=china_ip_source.get('sha256'): fail('China IP source snapshot metadata mismatch')
     from ip_rules import load_platform_cidrs, attach_platform_cidrs
-    from build import load_rows
+    from build import load_rows, merge_output_rows
     platform_networks, sources = load_platform_cidrs(offline=True)
     keys = ('source_url', 'platform', 'sha256', 'upstream_sha256', 'count')
     def fingerprints(items):
@@ -77,7 +113,11 @@ def main():
     next(r for r in platform_rows if r['name'] == 'China-Native')['ip_cidr'] = china_cidrs
     category_counts = attach_platform_cidrs(platform_rows, platform_networks)
     if category_counts != build.get('category_ip_counts'): fail('Category IP aggregation report mismatch')
-    expected_ips = {r['output_name']: set(r.get('ip_cidr', [])) for r in platform_rows}
+    published = merge_output_rows(platform_rows)
+    wanted_names = {r['output_name'] for r in published if r['output_name'] not in empty or r.get('merged_from')}
+    if set(expected) != wanted_names | special_names or len(expected) != len(build['rules']):
+        fail(f'build/canonical inventory mismatch: {sorted(set(expected) ^ (wanted_names | special_names))}')
+    expected_ips = {r['output_name']: set(r.get('ip_cidr', [])) for r in published}
     from dns_policy import DNS_IPS
     expected_ips.update({name: set(cidrs) for name, cidrs in DNS_IPS.items() if name not in expected_ips})
     expected_ips['APNs'] = platform_networks['APNs']
@@ -97,8 +137,9 @@ def main():
     report_policies={domain:entry.get('policy') for domain,entry in business_report.get('routing_decisions',{}).items()}
     if set(qx_policies)!=business_domains or qx_policies!=report_policies: fail('Business routing decisions disagree with source/audit report')
     verify_business_order(qx_policies)
-    for row in generated:
-        name=row['name'];outname=OUTPUT_NAME.get(name,name);safe=safe_name(outname)
+    verify_ai_merges(platform_rows, expected, payload, blockers, business_domains)
+    for outname in sorted(wanted_names | {BUSINESS_ALLOW, 'DNS Intl', 'DoT', *ROUTES}):
+        safe=safe_name(outname)
         built=expected.get(outname)
         if not built: fail(f'missing build manifest entry: {outname}')
         source_obj=json.loads((ROOT/'sing-box'/(safe+'.json')).read_text('utf-8'))
@@ -172,7 +213,7 @@ def main():
                 for line in raw_lines:
                     kind,value,*options=line.split(',')
                     if kind in {'DOMAIN','DOMAIN-SUFFIX'}:
-                        if not valid_host(name, value): fail(f'{client}/{path.name}: malformed domain')
+                        if not valid_host(outname, value): fail(f'{client}/{path.name}: malformed domain')
                     elif kind in {'IP-CIDR','IP-CIDR6'}:
                         import ipaddress
                         network=ipaddress.ip_network(value,strict=True)
@@ -182,7 +223,7 @@ def main():
                 for line in raw_lines:
                     parts=line.split(',')
                     if parts[0] in {'host','host-suffix'}:
-                        if len(parts)!=3 or parts[2] not in {'direct','proxy'} or not valid_host(name, parts[1]): fail(f'QX malformed domain rule: {line}')
+                        if len(parts)!=3 or parts[2] not in {'direct','proxy'} or not valid_host(outname, parts[1]): fail(f'QX malformed domain rule: {line}')
                     elif parts[0] in {'ip-cidr','ip6-cidr'}:
                         import ipaddress
                         if len(parts)<3 or parts[2] not in {'direct','proxy'}: fail(f'QX malformed IP rule: {line}')
@@ -190,7 +231,7 @@ def main():
                         if (parts[0]=='ip-cidr') != (network.version==4): fail(f'QX IP family mismatch: {line}')
                     else: fail(f'QX unsupported rule syntax: {line}')
                 want_policy='direct' if built['routing']=='direct' else 'proxy'
-                policies=built.get('qx_domain_policies',{})
+                policies=built.get('qx_domain_policies',{}) | built.get('qx_ip_policies',{})
                 if any(line.split(',')[2]!=policies.get(line.split(',')[1],want_policy) for line in raw_lines): fail(f'QX routing policy mismatch: {path.name}')
             elif client=='Egern':
                 import ipaddress
@@ -222,6 +263,12 @@ def main():
     if icon['author']!=build['repository'].split('/')[0] or icon['repository']!=f"https://github.com/{build['repository']}": fail('icon subscription owner/repository is not dynamic/current')
     from catalog_audit import check_routing
     check_routing(ROOT/'sing-box')
+    from catalog_audit import read_scopes
+    from service_policy import verify_services
+    scopes = read_scopes(ROOT/'sing-box', [r['name'] for r in build['rules'] if r.get('canonical_name') or r.get('merged_from')])
+    audit = verify_services(scopes, build['rules'], json.loads((STATE/'all-facts.json').read_bytes()), platform_networks['Apple CN'])
+    if audit != json.loads((STATE/'catalog-audit.json').read_bytes()).get('service_groups'):
+        fail('Published business routing audit is out of date')
     verify_apns(build)
     for name in NAMES:
         verify_blocking(build, binary_cache, name)

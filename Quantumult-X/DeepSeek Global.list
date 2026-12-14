@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 4
+
+host,api-docs.deepseek.com,proxy
+host,api.deepseek.com,proxy
+host,chat.deepseek.com,proxy
+host,platform.deepseek.com,proxy

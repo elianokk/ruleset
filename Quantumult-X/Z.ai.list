@@ -1,6 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 1
+# Updated: 2026/12/14
+# Rule Count: 4
 
+host,api.z.ai,proxy
+host,chat.z.ai,proxy
+host,docs.z.ai,proxy
 host,z.ai,proxy

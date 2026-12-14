@@ -2,8 +2,9 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "stun.threema.ch"
+      "domain_suffix": [
+        "threema.ch",
+        "threema.com"
       ]
     }
   ]

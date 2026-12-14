@@ -1,0 +1,3 @@
+DOMAIN,ally.com
+DOMAIN,secure.ally.com
+DOMAIN,www.ally.com

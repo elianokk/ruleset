@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "docs.leonardo.ai",
+        "leonardo.ai"
+      ]
+    }
+  ]
+}

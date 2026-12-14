@@ -1,0 +1,13 @@
+{
+  "source_url": "https://docs.adyen.com/ip-ranges.json",
+  "platform": "Adyen",
+  "category": "Payments Intl",
+  "purpose": "client-to-service destination",
+  "count": 11,
+  "sha256": "1b61e06cae594f4b02bdf6a461806c065b127b7df3167b470908a59bede563de",
+  "upstream_sha256": {
+    "https://docs.adyen.com/ip-ranges.json": "e089a3df38304d75cff58013f94aa1cca0a2b861c87ac55267931e38f2df24d6"
+  },
+  "fetched_at_utc": "2026-12-14T01:58:48.654076+00:00",
+  "mode": "fresh"
+}

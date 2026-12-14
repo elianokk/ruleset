@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "apple-pay-gateway.apple.com"
+      ],
+      "domain_suffix": [
+        "apple-pay.com",
+        "apple-pay.rs",
+        "apple-pay.wang",
+        "applepay.berlin",
+        "applepay.co.rs",
+        "applepay.com.tw",
+        "applepay.hamburg",
+        "applepay.hk",
+        "applepay.info",
+        "applepay.jp",
+        "applepay.rs",
+        "applepay.tv",
+        "applepaycash.net",
+        "applepaycash.tv",
+        "applepaymerchantsupplies.info",
+        "applepaysupplies.berlin",
+        "applepaysupplies.com",
+        "applepaysupplies.info",
+        "applepaysupplies.net",
+        "applepaysupplies.tv",
+        "applewallet.com",
+        "applewallet.tv"
+      ],
+      "ip_cidr": [
+        "17.32.214.7/32",
+        "17.33.192.38/32",
+        "17.33.193.110/32",
+        "17.33.194.239/32",
+        "17.33.200.169/32",
+        "17.33.201.101/32",
+        "17.33.202.35/32",
+        "17.141.128.7/32",
+        "17.141.128.71/32",
+        "17.141.128.135/32",
+        "17.141.128.199/32",
+        "17.141.129.12/32",
+        "17.157.96.181/32",
+        "17.171.78.7/32",
+        "17.171.78.71/32",
+        "17.171.78.135/32",
+        "17.171.78.199/32",
+        "17.171.79.12/32"
+      ]
+    }
+  ]
+}

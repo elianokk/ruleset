@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "arkhamintelligence.com",
+        "arkm.com",
+        "www.arkhamintelligence.com",
+        "www.arkm.com"
+      ]
+    }
+  ]
+}

@@ -10,20 +10,22 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 333 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl-IP.mrs) | 2026/12/13 |
-| Games Intl | 885 | 国际游戏平台、游戏服务与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Games%20Intl.mrs) | 2026/12/11 |
-| News-Intl | 1,609 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/News-Intl.mrs) | 2026/12/12 |
-| Media Intl | 1,128 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Media%20Intl.mrs) | 2026/12/13 |
-| Social Intl | 866 | 国际社交、即时通信与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl-IP.mrs) | 2026/12/13 |
-| Payments Intl | 875 | 国际支付、收单、电子钱包与汇款服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl-IP.mrs) | 2026/12/13 |
-| Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Crypto.mrs) | 2026/12/13 |
-| Banks | 625 | 各国和地区的知名银行服务，排除中国大陆 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Banks.mrs) | 2026/12/13 |
+| AI Intl | 393 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl-IP.mrs) | 2026/12/14 |
+| Games Intl | 921 | 国际游戏平台、游戏服务与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Games%20Intl.mrs) | 2026/12/14 |
+| News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/News-Intl.mrs) | 2026/12/14 |
+| Media Intl | 1,006 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Media%20Intl.mrs) | 2026/12/14 |
+| Social Intl | 869 | 国际社交、即时通信与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl-IP.mrs) | 2026/12/14 |
+| Payments Intl | 891 | 国际支付、收单、电子钱包与汇款服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl-IP.mrs) | 2026/12/14 |
+| Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Crypto.mrs) | 2026/12/14 |
+| Banks | 699 | 各国和地区的知名银行服务，排除中国大陆 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Banks.mrs) | 2026/12/14 |
+
+AI Intl 也包含混元等平台的国内和共享入口。与 China 或 China-Native 重叠时，排在前面的规则生效。
 
 ## 🏷️ 品牌订阅
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Google | 1,212 | Android、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Play、Google Scholar、Google Search、Google Trust Services、Polymer、V8、YouTube、YouTube Music | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google-IP.mrs) | 2026/12/13 |
+| Google | 1,212 | Android、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Scholar、Google Search、Google Trust Services、Polymer、V8、YouTube、YouTube Music | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google-IP.mrs) | 2026/12/13 |
 | Apple | 1,465 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple-IP.mrs) | 2026/12/13 |
 | Amazon | 244 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Amazon.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Amazon-IP.mrs) | 2026/12/13 |
 | Microsoft | 832 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Update CN、Xbox | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft-IP.mrs) | 2026/12/13 |
@@ -36,7 +38,7 @@
 | Oracle | 17 | AddThis、Java | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Oracle.mrs) | 2026/12/13 |
 | IBM | 20 | Hashicorp | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/IBM.mrs) | 2026/12/13 |
 | Broadcom | 105 | Broadcom CN、VMware | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Broadcom.mrs) | 2026/12/13 |
-| Samsung | 25 | Samsung CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Samsung.mrs) | 2026/12/13 |
+| Samsung | 25 | Samsung CN、Samsung Pay | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Samsung.mrs) | 2026/12/13 |
 | Intel | 287 | Intel CN、Intel Dev | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Intel.mrs) | 2026/12/13 |
 | NVIDIA | 62 | NVIDIA CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/NVIDIA.mrs) | 2026/12/13 |
 | AMD | 5 | AMD CN | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AMD.mrs) | 2026/12/13 |
@@ -95,7 +97,7 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 | Web Archive | 18 | 网页存档与历史快照 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Web%20Archive.mrs) | 2026/12/13 |
 | Containers | 9 | 容器镜像仓库 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Containers.mrs) | 2026/12/13 |
 | Tech Media | 25 | 科技媒体与开发者资讯 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tech%20Media.mrs) | 2026/12/13 |
-| Finance | 812 | 券商、金融平台及部分银行与支付服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Finance.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Finance-IP.mrs) | 2026/12/13 |
+| Finance | 845 | 券商、金融平台及部分银行与支付服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Finance.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Finance-IP.mrs) | 2026/12/14 |
 | Antivirus | 67 | 安全软件与病毒库服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Antivirus.mrs) | 2026/12/13 |
 | DDNS | 111 | 动态域名服务，可能包含用户自建站点 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DDNS.mrs) | 2026/12/13 |
 | VoIP | 7 | 网络电话服务，目前仅含 Talkatone | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/VoIP.mrs) | 2026/12/13 |
@@ -112,8 +114,8 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 53,590 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-IP.mrs) | 2026/12/13 |
-| China-Native | 53,131 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-Native.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-Native-IP.mrs) | 2026/12/13 |
+| China | 53,589 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-IP.mrs) | 2026/12/14 |
+| China-Native | 53,130 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-Native.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-Native-IP.mrs) | 2026/12/14 |
 | Foreign Direct | 461 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Foreign%20Direct.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Foreign%20Direct-IP.mrs) | 2026/12/13 |
 
 ## 可选网络分流
@@ -184,7 +186,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Adidas | 87 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Adidas.mrs) | 2026/12/13 |
 | Adidas CN | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Adidas%20CN.mrs) | 2026/12/11 |
 | Adobe CN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Adobe%20CN.mrs) | 2026/12/13 |
-| Adyen | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Adyen.mrs) | 2026/12/11 |
+| Adyen | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Adyen.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Adyen-IP.mrs) | 2026/12/14 |
 | afdian | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/afdian.mrs) | 2026/12/11 |
 | Affirm | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Affirm.mrs) | 2026/12/13 |
 | AFP | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AFP.mrs) | 2026/12/11 |
@@ -203,6 +205,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Al Jazeera | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Al%20Jazeera.mrs) | 2026/12/11 |
 | Alchemy | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alchemy.mrs) | 2026/12/13 |
 | Alibaba | 337 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alibaba.mrs) | 2026/12/13 |
+| Alibaba AI Intl | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alibaba%20AI%20Intl.mrs) | 2026/12/14 |
 | Alibaba Cloud | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alibaba%20Cloud.mrs) | 2026/12/11 |
 | aligames | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/aligames.mrs) | 2026/12/11 |
 | Alipay | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alipay.mrs) | 2026/12/11 |
@@ -210,6 +213,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Alipay MO | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alipay%20MO.mrs) | 2026/12/11 |
 | Aliyun | 63 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Aliyun.mrs) | 2026/12/11 |
 | aliyun-drive | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/aliyun-drive.mrs) | 2026/12/11 |
+| Ally Bank US | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ally%20Bank%20US.mrs) | 2026/12/14 |
 | Alma | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alma.mrs) | 2026/12/13 |
 | amap | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/amap.mrs) | 2026/12/11 |
 | Amazon CN | 51 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Amazon%20CN.mrs) | 2026/12/13 |
@@ -226,6 +230,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | anker | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/anker.mrs) | 2026/12/11 |
 | Ankr | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ankr.mrs) | 2026/12/11 |
 | Ant Afu | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ant%20Afu.mrs) | 2026/12/11 |
+| Ant Bank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ant%20Bank%20HK.mrs) | 2026/12/14 |
 | Anthropic | 27 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Anthropic.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Anthropic-IP.mrs) | 2026/12/13 |
 | ANZ AU | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ANZ%20AU.mrs) | 2026/12/11 |
 | AP News | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AP%20News.mrs) | 2026/12/11 |
@@ -246,6 +251,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Apple Music | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Music.mrs) | 2026/12/11 |
 | Apple News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20News.mrs) | 2026/12/11 |
 | Apple Pay | 48 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Pay.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Pay-IP.mrs) | 2026/12/13 |
+| Apple Pay Intl | 41 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Pay%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Pay%20Intl-IP.mrs) | 2026/12/14 |
 | Apple Podcasts | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Podcasts.mrs) | 2026/12/11 |
 | Apple TV Plus | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20TV%20Plus.mrs) | 2026/12/11 |
 | Appledaily | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Appledaily.mrs) | 2026/12/11 |
@@ -255,6 +261,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Archive.today | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Archive.today.mrs) | 2026/12/13 |
 | Archiveofourown | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Archiveofourown.mrs) | 2026/12/11 |
 | Archlinux | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Archlinux.mrs) | 2026/12/13 |
+| Arkham | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Arkham.mrs) | 2026/12/14 |
 | ArtStation | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ArtStation.mrs) | 2026/12/11 |
 | Asahi Shimbun | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Asahi%20Shimbun.mrs) | 2026/12/11 |
 | askdiandian | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/askdiandian.mrs) | 2026/12/11 |
@@ -278,17 +285,23 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Bahamut | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bahamut.mrs) | 2026/12/11 |
 | Baichuan | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baichuan.mrs) | 2026/12/11 |
 | Baidu | 80 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baidu.mrs) | 2026/12/11 |
+| Baidu AI | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baidu%20AI.mrs) | 2026/12/14 |
 | Baidu DuMate | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baidu%20DuMate.mrs) | 2026/12/11 |
 | Baidu Faxingbao | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baidu%20Faxingbao.mrs) | 2026/12/11 |
 | Baidu Miaoda | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baidu%20Miaoda.mrs) | 2026/12/11 |
+| Baidu Qianfan | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baidu%20Qianfan.mrs) | 2026/12/14 |
 | Baidu Wenxin | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baidu%20Wenxin.mrs) | 2026/12/11 |
 | baishancloud | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/baishancloud.mrs) | 2026/12/11 |
 | baltamatica | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/baltamatica.mrs) | 2026/12/11 |
 | Bamtech | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bamtech.mrs) | 2026/12/11 |
 | Bandai Namco | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bandai%20Namco.mrs) | 2026/12/11 |
 | Bandcamp | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bandcamp.mrs) | 2026/12/11 |
+| Bangkok Bank TH | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bangkok%20Bank%20TH.mrs) | 2026/12/14 |
 | Bangumi | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bangumi.mrs) | 2026/12/11 |
+| Bank of America US | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bank%20of%20America%20US.mrs) | 2026/12/14 |
 | Bank of China | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bank%20of%20China.mrs) | 2026/12/11 |
+| Bank of East Asia HK | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bank%20of%20East%20Asia%20HK.mrs) | 2026/12/14 |
+| Bank of Taiwan TW | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bank%20of%20Taiwan%20TW.mrs) | 2026/12/14 |
 | Barclays GB | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Barclays%20GB.mrs) | 2026/12/11 |
 | Barrons | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Barrons.mrs) | 2026/12/11 |
 | Base Network | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Base%20Network.mrs) | 2026/12/11 |
@@ -329,6 +342,8 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | bluepoch | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/bluepoch.mrs) | 2026/12/11 |
 | bluepoch-games | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/bluepoch-games.mrs) | 2026/12/11 |
 | Bluesky | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bluesky.mrs) | 2026/12/11 |
+| BMO CA | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BMO%20CA.mrs) | 2026/12/14 |
+| BNP Paribas FR | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BNP%20Paribas%20FR.mrs) | 2026/12/14 |
 | BNU MO | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BNU%20MO.mrs) | 2026/12/11 |
 | BOCHK HK | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BOCHK%20HK.mrs) | 2026/12/11 |
 | Bohemia Interactive | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bohemia%20Interactive.mrs) | 2026/12/11 |
@@ -350,7 +365,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Buypass | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Buypass.mrs) | 2026/12/13 |
 | Bybit | 25 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bybit.mrs) | 2026/12/13 |
 | ByteDance | 845 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ByteDance.mrs) | 2026/12/11 |
-| ByteDance AI Intl | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ByteDance%20AI%20Intl.mrs) | 2026/12/11 |
+| ByteDance AI | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ByteDance%20AI.mrs) | 2026/12/14 |
 | C-SPAN | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/C-SPAN.mrs) | 2026/12/11 |
 | Cabletv | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cabletv.mrs) | 2026/12/11 |
 | cainiao | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/cainiao.mrs) | 2026/12/11 |
@@ -364,6 +379,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Castbox | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Castbox.mrs) | 2026/12/11 |
 | Castro | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Castro.mrs) | 2026/12/11 |
 | CatchPlay | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CatchPlay.mrs) | 2026/12/11 |
+| Cathay United Bank TW | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cathay%20United%20Bank%20TW.mrs) | 2026/12/14 |
 | Cbs | 29 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cbs.mrs) | 2026/12/11 |
 | CBS News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CBS%20News.mrs) | 2026/12/11 |
 | CCB KR | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CCB%20KR.mrs) | 2026/12/11 |
@@ -378,6 +394,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Chainlist | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Chainlist.mrs) | 2026/12/13 |
 | changyou | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/changyou.mrs) | 2026/12/11 |
 | chaoxing | 35 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/chaoxing.mrs) | 2026/12/11 |
+| Character AI | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Character%20AI.mrs) | 2026/12/14 |
 | Chatterfly | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Chatterfly.mrs) | 2026/12/11 |
 | Checkout.com | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Checkout.com.mrs) | 2026/12/11 |
 | cheetahmobile | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/cheetahmobile.mrs) | 2026/12/11 |
@@ -399,6 +416,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Chip | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Chip.mrs) | 2026/12/13 |
 | Cian | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cian.mrs) | 2026/12/13 |
 | CIBC CA | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CIBC%20CA.mrs) | 2026/12/11 |
+| CIMB MY | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CIMB%20MY.mrs) | 2026/12/14 |
 | Cisco CN | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cisco%20CN.mrs) | 2026/12/13 |
 | Citi HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Citi%20HK.mrs) | 2026/12/11 |
 | Citibank CN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Citibank%20CN.mrs) | 2026/12/11 |
@@ -449,10 +467,12 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Coze Intl | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Coze%20Intl.mrs) | 2026/12/11 |
 | Craigslist | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Craigslist.mrs) | 2026/12/13 |
 | Creative Cloud | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Creative%20Cloud.mrs) | 2026/12/13 |
+| Creative Media | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Creative%20Media.mrs) | 2026/12/14 |
 | Creativecommons | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Creativecommons.mrs) | 2026/12/13 |
 | Crypto.com | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Crypto.com.mrs) | 2026/12/11 |
 | csdn | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/csdn.mrs) | 2026/12/11 |
 | Csis | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Csis.mrs) | 2026/12/13 |
+| CTBC TW | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CTBC%20TW.mrs) | 2026/12/14 |
 | Ctrip | 29 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ctrip.mrs) | 2026/12/11 |
 | ctyun | 67 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ctyun.mrs) | 2026/12/11 |
 | Cuhk | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cuhk.mrs) | 2026/12/13 |
@@ -481,6 +501,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | dedao | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/dedao.mrs) | 2026/12/11 |
 | deepin | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/deepin.mrs) | 2026/12/11 |
 | DeepSeek | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DeepSeek.mrs) | 2026/12/11 |
+| DeepSeek Global | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DeepSeek%20Global.mrs) | 2026/12/14 |
 | DeepWiki | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DeepWiki.mrs) | 2026/12/11 |
 | Deezer | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Deezer.mrs) | 2026/12/11 |
 | DeFiLlama | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DeFiLlama.mrs) | 2026/12/11 |
@@ -489,6 +510,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | deppon | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/deppon.mrs) | 2026/12/11 |
 | Der Spiegel | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Der%20Spiegel.mrs) | 2026/12/11 |
 | Deribit | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Deribit.mrs) | 2026/12/11 |
+| Deutsche Bank DE | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Deutsche%20Bank%20DE.mrs) | 2026/12/14 |
 | Deutsche Welle | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Deutsche%20Welle.mrs) | 2026/12/11 |
 | Deviantart | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Deviantart.mrs) | 2026/12/11 |
 | Devin | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Devin.mrs) | 2026/12/11 |
@@ -536,12 +558,14 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | dYdX | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/dYdX.mrs) | 2026/12/11 |
 | Dynu | 21 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Dynu.mrs) | 2026/12/13 |
 | Dzen | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Dzen.mrs) | 2026/12/13 |
+| E Sun Bank TW | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/E%20Sun%20Bank%20TW.mrs) | 2026/12/14 |
 | EA | 163 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/EA.mrs) | 2026/12/11 |
 | eastmoney | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/eastmoney.mrs) | 2026/12/11 |
 | Easy Anti-Cheat | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Easy%20Anti-Cheat.mrs) | 2026/12/11 |
 | Ebay | 324 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ebay.mrs) | 2026/12/13 |
 | Ebuyer | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ebuyer.mrs) | 2026/12/13 |
 | Eduhk | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Eduhk.mrs) | 2026/12/13 |
+| EleBank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/EleBank%20HK.mrs) | 2026/12/14 |
 | Electron | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Electron.mrs) | 2026/12/13 |
 | Eleme | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Eleme.mrs) | 2026/12/11 |
 | ElevenLabs | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ElevenLabs.mrs) | 2026/12/11 |
@@ -607,6 +631,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Fox News | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Fox%20News.mrs) | 2026/12/11 |
 | fqnovel | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/fqnovel.mrs) | 2026/12/11 |
 | Framer | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Framer.mrs) | 2026/12/13 |
+| France 24 | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/France%2024.mrs) | 2026/12/14 |
 | Freebuff | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Freebuff.mrs) | 2026/12/13 |
 | Freenode | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Freenode.mrs) | 2026/12/13 |
 | Freetrade | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Freetrade.mrs) | 2026/12/13 |
@@ -617,6 +642,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Gaijin | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gaijin.mrs) | 2026/12/11 |
 | gamersky | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/gamersky.mrs) | 2026/12/11 |
 | Gamesplanet | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gamesplanet.mrs) | 2026/12/11 |
+| GameSpot | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/GameSpot.mrs) | 2026/12/14 |
 | Gandi | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gandi.mrs) | 2026/12/13 |
 | ganji | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ganji.mrs) | 2026/12/11 |
 | Gannett | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gannett.mrs) | 2026/12/11 |
@@ -645,6 +671,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Godaddy | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Godaddy.mrs) | 2026/12/13 |
 | GOG | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/GOG.mrs) | 2026/12/11 |
 | Golang | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Golang.mrs) | 2026/12/13 |
+| Goldman Sachs US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Goldman%20Sachs%20US.mrs) | 2026/12/14 |
 | Goodreads | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Goodreads.mrs) | 2026/12/11 |
 | Google Account | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Account.mrs) | 2026/12/13 |
 | Google AI | 112 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20AI.mrs) | 2026/12/13 |
@@ -654,6 +681,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Google FCM | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20FCM.mrs) | 2026/12/13 |
 | Google Meet | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Meet.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Meet-IP.mrs) | 2026/12/13 |
 | Google News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20News.mrs) | 2026/12/11 |
+| Google Pay Wallet | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Pay%20Wallet.mrs) | 2026/12/14 |
 | Google Play | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Play.mrs) | 2026/12/13 |
 | Google Scholar | 75 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Scholar.mrs) | 2026/12/13 |
 | Google Search | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Search.mrs) | 2026/12/13 |
@@ -748,6 +776,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Inflection Pi | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Inflection%20Pi.mrs) | 2026/12/11 |
 | Infowars | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Infowars.mrs) | 2026/12/11 |
 | Infura | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Infura.mrs) | 2026/12/11 |
+| ING NL | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ING%20NL.mrs) | 2026/12/14 |
 | Initium Media | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Initium%20Media.mrs) | 2026/12/11 |
 | Instagram | 72 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Instagram.mrs) | 2026/12/11 |
 | Instarem | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Instarem.mrs) | 2026/12/13 |
@@ -771,6 +800,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Japan Times | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Japan%20Times.mrs) | 2026/12/11 |
 | Jasper | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Jasper.mrs) | 2026/12/11 |
 | Java | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Java.mrs) | 2026/12/13 |
+| JCB Payments | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/JCB%20Payments.mrs) | 2026/12/14 |
 | JD | 243 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/JD.mrs) | 2026/12/11 |
 | Jetbrains | 22 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Jetbrains.mrs) | 2026/12/13 |
 | JetBrains AI | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/JetBrains%20AI.mrs) | 2026/12/11 |
@@ -783,7 +813,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Jira | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Jira.mrs) | 2026/12/13 |
 | jlc | 43 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/jlc.mrs) | 2026/12/11 |
 | JOOX | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/JOOX.mrs) | 2026/12/11 |
-| JPMorgan Chase US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/JPMorgan%20Chase%20US.mrs) | 2026/12/11 |
+| JPMorgan Chase US | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/JPMorgan%20Chase%20US.mrs) | 2026/12/14 |
 | Jquery | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Jquery.mrs) | 2026/12/13 |
 | jsDelivr | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/jsDelivr.mrs) | 2026/12/13 |
 | jtexpress | 22 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/jtexpress.mrs) | 2026/12/11 |
@@ -794,6 +824,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | KakaoTalk | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/KakaoTalk.mrs) | 2026/12/11 |
 | Kakaxing AI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kakaxing%20AI.mrs) | 2026/12/11 |
 | Kanzhongguo | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kanzhongguo.mrs) | 2026/12/11 |
+| Kasikornbank TH | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kasikornbank%20TH.mrs) | 2026/12/14 |
 | Kaspersky | 35 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kaspersky.mrs) | 2026/12/13 |
 | KB Bank KR | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/KB%20Bank%20KR.mrs) | 2026/12/11 |
 | kechuang | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/kechuang.mrs) | 2026/12/11 |
@@ -813,7 +844,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | KKBOX | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/KKBOX.mrs) | 2026/12/11 |
 | KKTV | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/KKTV.mrs) | 2026/12/11 |
 | Klarna | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Klarna.mrs) | 2026/12/13 |
-| Kling AI | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kling%20AI.mrs) | 2026/12/11 |
+| Kling AI | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kling%20AI.mrs) | 2026/12/14 |
 | Konami | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Konami.mrs) | 2026/12/11 |
 | koolearn | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/koolearn.mrs) | 2026/12/11 |
 | Kotaku | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Kotaku.mrs) | 2026/12/11 |
@@ -847,6 +878,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Lemon Squeezy | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lemon%20Squeezy.mrs) | 2026/12/11 |
 | Lemonade | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lemonade.mrs) | 2026/12/13 |
 | lenovo | 61 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/lenovo.mrs) | 2026/12/11 |
+| Leonardo AI | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Leonardo%20AI.mrs) | 2026/12/14 |
 | Let's Encrypt | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Let%27s%20Encrypt.mrs) | 2026/12/13 |
 | lianjia | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/lianjia.mrs) | 2026/12/11 |
 | Liberty Times | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Liberty%20Times.mrs) | 2026/12/11 |
@@ -861,6 +893,8 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Limelight | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Limelight.mrs) | 2026/12/13 |
 | linakesi | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/linakesi.mrs) | 2026/12/11 |
 | LINE | 20 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LINE.mrs) | 2026/12/11 |
+| LINE Bank TW | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LINE%20Bank%20TW.mrs) | 2026/12/14 |
+| LINE Music | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LINE%20Music.mrs) | 2026/12/14 |
 | LinkA2A | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LinkA2A.mrs) | 2026/12/11 |
 | LinkedIn | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LinkedIn.mrs) | 2026/12/11 |
 | Linux | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Linux.mrs) | 2026/12/13 |
@@ -871,12 +905,15 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Livi Bank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Livi%20Bank%20HK.mrs) | 2026/12/11 |
 | lizhi | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/lizhi.mrs) | 2026/12/11 |
 | lkcoffee | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/lkcoffee.mrs) | 2026/12/11 |
+| Lloyds GB | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lloyds%20GB.mrs) | 2026/12/14 |
 | Localbitcoins | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Localbitcoins.mrs) | 2026/12/11 |
 | Londonreal | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Londonreal.mrs) | 2026/12/11 |
 | Longbridge | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Longbridge.mrs) | 2026/12/13 |
+| Lovable | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lovable.mrs) | 2026/12/14 |
 | Lowiro | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lowiro.mrs) | 2026/12/11 |
 | Luma Labs | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Luma%20Labs.mrs) | 2026/12/11 |
 | Lunar Bank | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lunar%20Bank.mrs) | 2026/12/13 |
+| Macquarie AU | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Macquarie%20AU.mrs) | 2026/12/14 |
 | mafengwo | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/mafengwo.mrs) | 2026/12/11 |
 | Mailcom | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Mailcom.mrs) | 2026/12/13 |
 | Mainichi Shimbun | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Mainichi%20Shimbun.mrs) | 2026/12/11 |
@@ -889,13 +926,14 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | MarketWatch | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/MarketWatch.mrs) | 2026/12/11 |
 | MarsCode Intl | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/MarsCode%20Intl.mrs) | 2026/12/11 |
 | Marvel | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Marvel.mrs) | 2026/12/11 |
-| Mastercard | 178 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Mastercard.mrs) | 2026/12/11 |
+| Mastercard | 177 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Mastercard.mrs) | 2026/12/14 |
 | Mastercard CN | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Mastercard%20CN.mrs) | 2026/12/11 |
 | Mastodon | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Mastodon.mrs) | 2026/12/11 |
 | Matrix | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Matrix.mrs) | 2026/12/13 |
 | Matrix Element | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Matrix%20Element.mrs) | 2026/12/11 |
 | Matters | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Matters.mrs) | 2026/12/11 |
 | Max HBO | 65 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Max%20HBO.mrs) | 2026/12/11 |
+| Maybank MY | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Maybank%20MY.mrs) | 2026/12/14 |
 | McDonalds CN | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/McDonalds%20CN.mrs) | 2026/12/11 |
 | MCP World | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/MCP%20World.mrs) | 2026/12/11 |
 | MDN | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/MDN.mrs) | 2026/12/13 |
@@ -1069,6 +1107,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | PlayStation | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/PlayStation.mrs) | 2026/12/11 |
 | Plum | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Plum.mrs) | 2026/12/13 |
 | Pluto TV | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Pluto%20TV.mrs) | 2026/12/11 |
+| PNC US | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/PNC%20US.mrs) | 2026/12/14 |
 | Pocket Casts | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Pocket%20Casts.mrs) | 2026/12/11 |
 | Poe | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Poe.mrs) | 2026/12/11 |
 | Politico | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Politico.mrs) | 2026/12/11 |
@@ -1082,6 +1121,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | pptv | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/pptv.mrs) | 2026/12/11 |
 | Prime Video | 22 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Prime%20Video.mrs) | 2026/12/11 |
 | Princess Connect JP | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Princess%20Connect%20JP.mrs) | 2026/12/11 |
+| Product Hunt | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Product%20Hunt.mrs) | 2026/12/14 |
 | Project Moon | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Project%20Moon.mrs) | 2026/12/11 |
 | Project Sekai | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Project%20Sekai.mrs) | 2026/12/11 |
 | Proquest | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Proquest.mrs) | 2026/12/13 |
@@ -1109,7 +1149,6 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Quora | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Quora.mrs) | 2026/12/11 |
 | qweather | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/qweather.mrs) | 2026/12/11 |
 | Qwen | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Qwen.mrs) | 2026/12/11 |
-| Qwen Intl | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Qwen%20Intl.mrs) | 2026/12/11 |
 | Rabby | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Rabby.mrs) | 2026/12/13 |
 | Radiko | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Radiko.mrs) | 2026/12/11 |
 | Radio Free Asia | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Radio%20Free%20Asia.mrs) | 2026/12/11 |
@@ -1118,6 +1157,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Rakuten Bank JP | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Rakuten%20Bank%20JP.mrs) | 2026/12/11 |
 | Raydium | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Raydium.mrs) | 2026/12/13 |
 | RBC CA | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/RBC%20CA.mrs) | 2026/12/11 |
+| Reading | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Reading.mrs) | 2026/12/14 |
 | Readthedocs | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Readthedocs.mrs) | 2026/12/13 |
 | Reagroup | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Reagroup.mrs) | 2026/12/11 |
 | Realclear | 17 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Realclear.mrs) | 2026/12/11 |
@@ -1131,6 +1171,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Replicate | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Replicate.mrs) | 2026/12/11 |
 | Replit | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Replit.mrs) | 2026/12/11 |
 | Reuters | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Reuters.mrs) | 2026/12/11 |
+| Revolut | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Revolut.mrs) | 2026/12/14 |
 | RFE RL | 30 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/RFE%20RL.mrs) | 2026/12/11 |
 | RFI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/RFI.mrs) | 2026/12/11 |
 | Ria Money Transfer | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ria%20Money%20Transfer.mrs) | 2026/12/13 |
@@ -1159,6 +1200,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | sakurafrp | 58 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/sakurafrp.mrs) | 2026/12/11 |
 | SambaNova | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SambaNova.mrs) | 2026/12/11 |
 | Samsung CN | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Samsung%20CN.mrs) | 2026/12/13 |
+| Samsung Pay | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Samsung%20Pay.mrs) | 2026/12/14 |
 | Sankei | 30 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sankei.mrs) | 2026/12/11 |
 | Santander | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Santander.mrs) | 2026/12/11 |
 | Saxo Bank | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Saxo%20Bank.mrs) | 2026/12/13 |
@@ -1173,6 +1215,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Sci Hub | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sci%20Hub.mrs) | 2026/12/13 |
 | Sciencedirect | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sciencedirect.mrs) | 2026/12/13 |
 | SCMP | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SCMP.mrs) | 2026/12/11 |
+| Scotiabank CA | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Scotiabank%20CA.mrs) | 2026/12/14 |
 | seasun | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/seasun.mrs) | 2026/12/11 |
 | Secom | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Secom.mrs) | 2026/12/13 |
 | Sectigo | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sectigo.mrs) | 2026/12/13 |
@@ -1216,6 +1259,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Snapcraft | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Snapcraft.mrs) | 2026/12/13 |
 | SNK | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SNK.mrs) | 2026/12/11 |
 | snodehome | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/snodehome.mrs) | 2026/12/11 |
+| Societe Generale FR | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Societe%20Generale%20FR.mrs) | 2026/12/14 |
 | SoFi US | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SoFi%20US.mrs) | 2026/12/13 |
 | sogou | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/sogou.mrs) | 2026/12/11 |
 | sohu | 18 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/sohu.mrs) | 2026/12/11 |
@@ -1227,6 +1271,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | SoundCloud | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SoundCloud.mrs) | 2026/12/11 |
 | Soundofhope | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Soundofhope.mrs) | 2026/12/11 |
 | Sourceforge | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sourceforge.mrs) | 2026/12/13 |
+| Sourcegraph Cody | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sourcegraph%20Cody.mrs) | 2026/12/14 |
 | Sourcehut | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sourcehut.mrs) | 2026/12/13 |
 | Soyjakparty | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Soyjakparty.mrs) | 2026/12/13 |
 | Splitit | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Splitit.mrs) | 2026/12/13 |
@@ -1254,13 +1299,15 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Steam Inventory Helper | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Steam%20Inventory%20Helper.mrs) | 2026/12/11 |
 | SteamDB | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SteamDB.mrs) | 2026/12/11 |
 | Steamunlocked | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Steamunlocked.mrs) | 2026/12/11 |
+| StepFun | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/StepFun.mrs) | 2026/12/14 |
+| StepFun Intl | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/StepFun%20Intl.mrs) | 2026/12/14 |
 | sto-express | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/sto-express.mrs) | 2026/12/11 |
 | Straits Times | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Straits%20Times.mrs) | 2026/12/11 |
 | Straitsx | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Straitsx.mrs) | 2026/12/11 |
 | Strikingly | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Strikingly.mrs) | 2026/12/13 |
 | Stripe | 170 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Stripe.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Stripe-IP.mrs) | 2026/12/12 |
 | Subscene | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Subscene.mrs) | 2026/12/11 |
-| Substack | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Substack.mrs) | 2026/12/11 |
+| Substack | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Substack.mrs) | 2026/12/14 |
 | suishouji | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/suishouji.mrs) | 2026/12/11 |
 | sumkoo | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/sumkoo.mrs) | 2026/12/11 |
 | Sunbit | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sunbit.mrs) | 2026/12/13 |
@@ -1278,6 +1325,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Tabby | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tabby.mrs) | 2026/12/13 |
 | taihe | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/taihe.mrs) | 2026/12/11 |
 | taikang | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/taikang.mrs) | 2026/12/11 |
+| Taishin Bank TW | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Taishin%20Bank%20TW.mrs) | 2026/12/14 |
 | Take-Two 2K | 17 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Take-Two%202K.mrs) | 2026/12/11 |
 | Talkatone | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Talkatone.mrs) | 2026/12/13 |
 | Tamara | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tamara.mrs) | 2026/12/13 |
@@ -1303,7 +1351,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Tencent Cloud | 289 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Cloud.mrs) | 2026/12/13 |
 | Tencent Games | 84 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Games.mrs) | 2026/12/11 |
 | Tencent Games Intl | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Games%20Intl.mrs) | 2026/12/11 |
-| Tencent Hunyuan | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Hunyuan.mrs) | 2026/12/11 |
+| Tencent Hunyuan | 24 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Hunyuan.mrs) | 2026/12/14 |
 | Tencent Music | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Music.mrs) | 2026/12/11 |
 | Tencent SkillHub | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20SkillHub.mrs) | 2026/12/11 |
 | Tencent Yuanbao | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Yuanbao.mrs) | 2026/12/11 |
@@ -1319,13 +1367,14 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | The Economist | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/The%20Economist.mrs) | 2026/12/11 |
 | The Guardian | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/The%20Guardian.mrs) | 2026/12/11 |
 | The New Yorker | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/The%20New%20Yorker.mrs) | 2026/12/11 |
+| The Telegraph | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/The%20Telegraph.mrs) | 2026/12/14 |
 | The Times | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/The%20Times.mrs) | 2026/12/11 |
 | Thelinuxfoundation | 16 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Thelinuxfoundation.mrs) | 2026/12/13 |
 | Thesun | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Thesun.mrs) | 2026/12/11 |
 | Thetype | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Thetype.mrs) | 2026/12/11 |
 | Thomsonreuters | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Thomsonreuters.mrs) | 2026/12/11 |
 | Threads | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Threads.mrs) | 2026/12/11 |
-| Threema | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Threema.mrs) | 2026/12/11 |
+| Threema | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Threema.mrs) | 2026/12/14 |
 | Thunes | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Thunes.mrs) | 2026/12/13 |
 | tiancity | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/tiancity.mrs) | 2026/12/11 |
 | Tiangong AI | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tiangong%20AI.mrs) | 2026/12/11 |
@@ -1366,7 +1415,9 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Trustwave | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Trustwave.mrs) | 2026/12/13 |
 | Tubi | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tubi.mrs) | 2026/12/11 |
 | Tumblr | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tumblr.mrs) | 2026/12/11 |
+| TuneIn | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TuneIn.mrs) | 2026/12/14 |
 | Tvb | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tvb.mrs) | 2026/12/11 |
+| TVB News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TVB%20News.mrs) | 2026/12/14 |
 | Tvdb | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tvdb.mrs) | 2026/12/11 |
 | TVer | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TVer.mrs) | 2026/12/11 |
 | Twca | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Twca.mrs) | 2026/12/13 |
@@ -1399,6 +1450,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | vaptcha | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/vaptcha.mrs) | 2026/12/11 |
 | Varo Bank | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Varo%20Bank.mrs) | 2026/12/13 |
 | Venmo | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Venmo.mrs) | 2026/12/11 |
+| Vercel v0 | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Vercel%20v0.mrs) | 2026/12/14 |
 | Verifone | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Verifone.mrs) | 2026/12/11 |
 | Verisign Pki | 50 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Verisign%20Pki.mrs) | 2026/12/13 |
 | vgtime | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/vgtime.mrs) | 2026/12/11 |
@@ -1441,6 +1493,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Webull | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Webull.mrs) | 2026/12/13 |
 | Weibo | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Weibo.mrs) | 2026/12/11 |
 | Weibo Intl | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Weibo%20Intl.mrs) | 2026/12/11 |
+| Weights and Biases | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Weights%20and%20Biases.mrs) | 2026/12/14 |
 | weiphone | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/weiphone.mrs) | 2026/12/11 |
 | Weixin | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Weixin.mrs) | 2026/12/12 |
 | WeLab Bank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WeLab%20Bank%20HK.mrs) | 2026/12/11 |
@@ -1512,7 +1565,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | yunfanjiasu | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/yunfanjiasu.mrs) | 2026/12/11 |
 | yy | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/yy.mrs) | 2026/12/11 |
 | Z Library | 48 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Z%20Library.mrs) | 2026/12/13 |
-| Z.ai | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Z.ai.mrs) | 2026/12/11 |
+| Z.ai | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Z.ai.mrs) | 2026/12/14 |
 | ZA Bank HK | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ZA%20Bank%20HK.mrs) | 2026/12/11 |
 | Zaobao | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zaobao.mrs) | 2026/12/11 |
 | ZB | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ZB.mrs) | 2026/12/11 |

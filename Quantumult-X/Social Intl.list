@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 866
+# Updated: 2026/12/14
+# Rule Count: 869
 
 host,discord-attachments-uploads-prd.storage.googleapis.com,proxy
 host,e122475.dscg.akamaiedge.net,proxy
@@ -14,8 +14,8 @@ host,licdn.cn.cdn20.com,proxy
 host,linkedin.sc.omtrdc.net,proxy
 host,live-patreon-marketing.pantheonsite.io,proxy
 host,news.ycombinator.com,proxy
-host,stun.threema.ch,proxy
-host,substack.com,proxy
+host,producthunt.com,proxy
+host,www.producthunt.com,proxy
 host,www.quora.com.cdn.cloudflare.net,proxy
 host-suffix,4cdn.org,proxy
 host-suffix,4chan.org,proxy
@@ -735,6 +735,7 @@ host-suffix,stackoverflowsolutions.com,proxy
 host-suffix,stackoverflowteams.com,proxy
 host-suffix,stacksnippets.net,proxy
 host-suffix,submarin.online,proxy
+host-suffix,substack.com,proxy
 host-suffix,superuser.com,proxy
 host-suffix,supportfacebook.com,proxy
 host-suffix,sushi.ski,proxy
@@ -764,6 +765,8 @@ host-suffix,theinstagramhack.com,proxy
 host-suffix,thesffblog.com,proxy
 host-suffix,threads.com,proxy
 host-suffix,threads.net,proxy
+host-suffix,threema.ch,proxy
+host-suffix,threema.com,proxy
 host-suffix,toplayerserver.com,proxy
 host-suffix,trpger.us,proxy
 host-suffix,truthsocial.com,proxy

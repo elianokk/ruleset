@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "api-docs.deepseek.com",
+        "api.deepseek.com",
+        "chat.deepseek.com",
+        "platform.deepseek.com"
+      ]
+    }
+  ]
+}

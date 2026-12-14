@@ -1,3 +1,4 @@
+DOMAIN,lemonadefi.app.link
 DOMAIN,standchartbank.sc.omtrdc.net
 DOMAIN,standchartbank.tt.omtrdc.net
 DOMAIN-SUFFIX,114bank.co.jp
@@ -16,6 +17,7 @@ DOMAIN-SUFFIX,agdbank.com
 DOMAIN-SUFFIX,agri-bank.com
 DOMAIN-SUFFIX,agroros.ru
 DOMAIN-SUFFIX,ai-bank.ru
+DOMAIN-SUFFIX,ajbell.co.uk
 DOMAIN-SUFFIX,akbars.ru
 DOMAIN-SUFFIX,akcept.ru
 DOMAIN-SUFFIX,akibank.ru
@@ -94,6 +96,7 @@ DOMAIN-SUFFIX,chibabank.co.jp
 DOMAIN-SUFFIX,chibakogyo-bank.co.jp
 DOMAIN-SUFFIX,chid.com.mm
 DOMAIN-SUFFIX,chikubank.co.jp
+DOMAIN-SUFFIX,chime.com
 DOMAIN-SUFFIX,chugokubank.co.jp
 DOMAIN-SUFFIX,cibank.ru
 DOMAIN-SUFFIX,cifra-bank.ru
@@ -107,6 +110,7 @@ DOMAIN-SUFFIX,credit-zenit.ru
 DOMAIN-SUFFIX,crediteurope.ru
 DOMAIN-SUFFIX,creditural.ru
 DOMAIN-SUFFIX,cu.ru
+DOMAIN-SUFFIX,current.com
 DOMAIN-SUFFIX,custody.ru
 DOMAIN-SUFFIX,daiichibank.co.jp
 DOMAIN-SUFFIX,data-tscbank.ru
@@ -115,6 +119,7 @@ DOMAIN-SUFFIX,day24.ir
 DOMAIN-SUFFIX,dbmoscow.ru
 DOMAIN-SUFFIX,dbo-dengi.online
 DOMAIN-SUFFIX,dcapital.ru
+DOMAIN-SUFFIX,degiro.com
 DOMAIN-SUFFIX,deltacredit.ru
 DOMAIN-SUFFIX,depository.ru
 DOMAIN-SUFFIX,derzhava.ru
@@ -133,10 +138,12 @@ DOMAIN-SUFFIX,energotransbank.com
 DOMAIN-SUFFIX,enterly.ru
 DOMAIN-SUFFIX,era-invest.ru
 DOMAIN-SUFFIX,etna.ai
+DOMAIN-SUFFIX,etoro.com
 DOMAIN-SUFFIX,evrofinance.ru
 DOMAIN-SUFFIX,eximbank.ru
 DOMAIN-SUFFIX,expobank.ru
 DOMAIN-SUFFIX,fibank.bg
+DOMAIN-SUFFIX,fidelity.co.uk
 DOMAIN-SUFFIX,finambank.ru
 DOMAIN-SUFFIX,finance.ozon.ru
 DOMAIN-SUFFIX,finstarbank.ru
@@ -144,6 +151,7 @@ DOMAIN-SUFFIX,firstprivatebank.com.mm
 DOMAIN-SUFFIX,firstrade.com
 DOMAIN-SUFFIX,forabank.ru
 DOMAIN-SUFFIX,forshtadt.ru
+DOMAIN-SUFFIX,freetrade.io
 DOMAIN-SUFFIX,fsmone.com
 DOMAIN-SUFFIX,fsmone.com.hk
 DOMAIN-SUFFIX,fsmone.com.my
@@ -176,19 +184,23 @@ DOMAIN-SUFFIX,gaztransbank.ru
 DOMAIN-SUFFIX,gbank.com.mm
 DOMAIN-SUFFIX,gebank.ru
 DOMAIN-SUFFIX,genbank.ru
+DOMAIN-SUFFIX,getchip.uk
 DOMAIN-SUFFIX,ghbi.ir
 DOMAIN-SUFFIX,gosdolgi.ru
 DOMAIN-SUFFIX,gpb.ru
 DOMAIN-SUFFIX,gunmabank.co.jp
 DOMAIN-SUFFIX,halvacard.ru
+DOMAIN-SUFFIX,hellostake.com
 DOMAIN-SUFFIX,hibank24.com
 DOMAIN-SUFFIX,higobank.co.jp
 DOMAIN-SUFFIX,hiroshimabank.co.jp
+DOMAIN-SUFFIX,hl.co.uk
 DOMAIN-SUFFIX,hokkoku.co.jp
 DOMAIN-SUFFIX,hokuetsubank.co.jp
 DOMAIN-SUFFIX,hokutobank.co.jp
 DOMAIN-SUFFIX,hokuyobank.co.jp
 DOMAIN-SUFFIX,home.bank
+DOMAIN-SUFFIX,home.saxo
 DOMAIN-SUFFIX,homecredit.ru
 DOMAIN-SUFFIX,hsbc
 DOMAIN-SUFFIX,hsbc-alternatives.de
@@ -258,6 +270,7 @@ DOMAIN-SUFFIX,ifastgp.com
 DOMAIN-SUFFIX,ifastgp.com.hk
 DOMAIN-SUFFIX,ifastnetwork.com
 DOMAIN-SUFFIX,ifasttv.com
+DOMAIN-SUFFIX,ii.co.uk
 DOMAIN-SUFFIX,ikedashinsen.co.jp
 DOMAIN-SUFFIX,in-bank.ru
 DOMAIN-SUFFIX,ingobank.ru
@@ -271,6 +284,7 @@ DOMAIN-SUFFIX,interactivebrokers.com.hk
 DOMAIN-SUFFIX,interactivebrokers.com.sg
 DOMAIN-SUFFIX,interactivebrokers.eu
 DOMAIN-SUFFIX,interactivebrokers.ie
+DOMAIN-SUFFIX,investengine.com
 DOMAIN-SUFFIX,investpay.ru
 DOMAIN-SUFFIX,isnbank.ru
 DOMAIN-SUFFIX,it-katok.ru
@@ -319,7 +333,9 @@ DOMAIN-SUFFIX,lanta.ru
 DOMAIN-SUFFIX,laohu8.com
 DOMAIN-SUFFIX,lbctrl.com
 DOMAIN-SUFFIX,lbkrs.com
+DOMAIN-SUFFIX,lemonade.finance
 DOMAIN-SUFFIX,lifestyle-tec.ru
+DOMAIN-SUFFIX,lightyear.com
 DOMAIN-SUFFIX,link.com
 DOMAIN-SUFFIX,lockobank.ru
 DOMAIN-SUFFIX,longbridge.cloud
@@ -359,7 +375,10 @@ DOMAIN-SUFFIX,mmtourismbank.com
 DOMAIN-SUFFIX,mobmyanmar.com
 DOMAIN-SUFFIX,modulbank.ru
 DOMAIN-SUFFIX,moex.com
+DOMAIN-SUFFIX,monese.com
 DOMAIN-SUFFIX,moneta.ru
+DOMAIN-SUFFIX,moneyboxapp.com
+DOMAIN-SUFFIX,moneyfarm.com
 DOMAIN-SUFFIX,moomoo.com
 DOMAIN-SUFFIX,moomooequity.com
 DOMAIN-SUFFIX,moomootrustee.com
@@ -392,6 +411,7 @@ DOMAIN-SUFFIX,nsd.ru
 DOMAIN-SUFFIX,nskbl.ru
 DOMAIN-SUFFIX,nspk.ru
 DOMAIN-SUFFIX,number26.de
+DOMAIN-SUFFIX,nutmeg.com
 DOMAIN-SUFFIX,ogakikyoritsu.co.jp
 DOMAIN-SUFFIX,oitabank.co.jp
 DOMAIN-SUFFIX,okbank.ru
@@ -402,6 +422,7 @@ DOMAIN-SUFFIX,parsian-bank.com
 DOMAIN-SUFFIX,payment.ru
 DOMAIN-SUFFIX,paypay-bank.co.jp
 DOMAIN-SUFFIX,payzonaecom.com
+DOMAIN-SUFFIX,personalinvesting.jpmorgan.com
 DOMAIN-SUFFIX,pervbank.ru
 DOMAIN-SUFFIX,phoenix-ca.ru
 DOMAIN-SUFFIX,pikhtabank.ru
@@ -418,6 +439,7 @@ DOMAIN-SUFFIX,psb-ocenka.ru
 DOMAIN-SUFFIX,psb.ru
 DOMAIN-SUFFIX,psbank.ru
 DOMAIN-SUFFIX,pskb.com
+DOMAIN-SUFFIX,public.com
 DOMAIN-SUFFIX,pvubank.com
 DOMAIN-SUFFIX,qmb.ir
 DOMAIN-SUFFIX,raiffeisen.ru
@@ -436,6 +458,7 @@ DOMAIN-SUFFIX,resonabank.co.jp
 DOMAIN-SUFFIX,rf-sim-mobile.ru
 DOMAIN-SUFFIX,rncb.ru
 DOMAIN-SUFFIX,rncoluminis.ru
+DOMAIN-SUFFIX,robinhood.com
 DOMAIN-SUFFIX,rosbank-auto.ru
 DOMAIN-SUFFIX,rosbank-capital.ru
 DOMAIN-SUFFIX,rosbank-credit.com
@@ -466,6 +489,7 @@ DOMAIN-SUFFIX,sbibankllc.ru
 DOMAIN-SUFFIX,sbishinseibank.co.jp
 DOMAIN-SUFFIX,sbpvtb.ru
 DOMAIN-SUFFIX,sbrf.ru
+DOMAIN-SUFFIX,scalable.capital
 DOMAIN-SUFFIX,scb.ru
 DOMAIN-SUFFIX,schwab.co.uk
 DOMAIN-SUFFIX,schwab.com
@@ -526,6 +550,7 @@ DOMAIN-SUFFIX,stripe.network
 DOMAIN-SUFFIX,stripecdn.com
 DOMAIN-SUFFIX,surugabank.co.jp
 DOMAIN-SUFFIX,svoi.ru
+DOMAIN-SUFFIX,swissquote.com
 DOMAIN-SUFFIX,t-access.ru
 DOMAIN-SUFFIX,t-bank-app.ru
 DOMAIN-SUFFIX,t-bank-app.su
@@ -562,6 +587,7 @@ DOMAIN-SUFFIX,tech26.de
 DOMAIN-SUFFIX,tejaratbank.ir
 DOMAIN-SUFFIX,thbank.ru
 DOMAIN-SUFFIX,thinkorswim.com
+DOMAIN-SUFFIX,tide.co
 DOMAIN-SUFFIX,tigerbbs.com
 DOMAIN-SUFFIX,time-messenger.ru
 DOMAIN-SUFFIX,timerbank.ru
@@ -588,6 +614,8 @@ DOMAIN-SUFFIX,tottoribank.co.jp
 DOMAIN-SUFFIX,toyobank.co.jp
 DOMAIN-SUFFIX,toyota-bank.ru
 DOMAIN-SUFFIX,tpension.ru
+DOMAIN-SUFFIX,traderepublic.com
+DOMAIN-SUFFIX,trading212.com
 DOMAIN-SUFFIX,tradingview.com
 DOMAIN-SUFFIX,transferwise.com
 DOMAIN-SUFFIX,transstroybank.ru
@@ -610,6 +638,7 @@ DOMAIN-SUFFIX,vbrr.ru
 DOMAIN-SUFFIX,veb.ru
 DOMAIN-SUFFIX,venets-bank.ru
 DOMAIN-SUFFIX,vfbank.ru
+DOMAIN-SUFFIX,vivid.money
 DOMAIN-SUFFIX,vlb100.ru
 DOMAIN-SUFFIX,vlbb.ru
 DOMAIN-SUFFIX,vtb-direct.com
@@ -622,8 +651,11 @@ DOMAIN-SUFFIX,vv1865.com
 DOMAIN-SUFFIX,waveomoney.com.mm
 DOMAIN-SUFFIX,wb-bank.ru
 DOMAIN-SUFFIX,wbrks.com
+DOMAIN-SUFFIX,wealthify.com
+DOMAIN-SUFFIX,webull.com
 DOMAIN-SUFFIX,westernunion.ru
 DOMAIN-SUFFIX,wise.com
+DOMAIN-SUFFIX,withplum.com
 DOMAIN-SUFFIX,xiaohu8.com
 DOMAIN-SUFFIX,xn----7sbhmncai5a0arm7c1e.xn--p1ai
 DOMAIN-SUFFIX,xn----8sbkfzespdwig.xn--p1ai
@@ -634,6 +666,7 @@ DOMAIN-SUFFIX,xn--90aifd0azb.xn--p1acf
 DOMAIN-SUFFIX,xn--b1aechhj6bof8g5a.site
 DOMAIN-SUFFIX,xn--d1abkf4ap.fun
 DOMAIN-SUFFIX,xn--h1ao.site
+DOMAIN-SUFFIX,xtb.com
 DOMAIN-SUFFIX,yamagatabank.co.jp
 DOMAIN-SUFFIX,yamaguchibank.co.jp
 DOMAIN-SUFFIX,yamanashibank.co.jp

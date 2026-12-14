@@ -1,9 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 333
+# Updated: 2026/12/14
+# Rule Count: 393
 
 host,africa-south1-aiplatform.googleapis.com,proxy
+host,ai.byteplus.com,proxy
 host,ai.google,proxy
 host,ai.google.dev,proxy
 host,aicode.clients.google.com,proxy
@@ -24,6 +25,9 @@ host,anthropic.imgix.net,proxy
 host,antigravity-pa.googleapis.com,proxy
 host,antigravity.googleapis.com,proxy
 host,antigravity.static.usercontent.goog,proxy
+host,api.baiduqianfan.ai,proxy
+host,api.stepfun.ai,proxy
+host,api.z.ai,proxy
 host,apple-relay.apple.com,proxy
 host,apple-relay.cloudflare.com,proxy
 host,apple-relay.fastly-edge.com,proxy
@@ -32,6 +36,9 @@ host,appsgenaiserver-pa.clients.google.com,proxy
 host,appsgenaiserver-pa.clients6.google.com,proxy
 host,appsgenaiserver-pa.googleapis.com,proxy
 host,ar-genai.graph.meta.com,proxy
+host,ark.ap-southeast.bytepluses.com,proxy
+host,ark.eu-west.bytepluses.com,proxy
+host,arkbff-ap-southeast1.console.byteplus.com,proxy
 host,asia-east1-aiplatform.googleapis.com,proxy
 host,asia-east2-aiplatform.googleapis.com,proxy
 host,asia-northeast1-aiplatform.googleapis.com,proxy
@@ -42,18 +49,32 @@ host,asia-south2-aiplatform.googleapis.com,proxy
 host,asia-southeast1-aiplatform.googleapis.com,proxy
 host,asia-southeast2-aiplatform.googleapis.com,proxy
 host,asia-southeast3-aiplatform.googleapis.com,proxy
+host,audio.stepfun.ai,proxy
 host,augmentcode.com,proxy
 host,australia-southeast1-aiplatform.googleapis.com,proxy
 host,australia-southeast2-aiplatform.googleapis.com,proxy
 host,bfl.ai,proxy
 host,bolt.new,proxy
 host,browser-intake-us5-datadoghq.com,proxy
+host,character.ai,proxy
+host,chat.z.ai,proxy
 host,cloudaicompanion.googleapis.com,proxy
 host,cloudcode-pa.googleapis.com,proxy
+host,cn-hongkong.dashscope.aliyuncs.com,proxy
+host,coding-intl.dashscope.aliyuncs.com,proxy
+host,cody.dev,proxy
 host,copilot-proxy.githubusercontent.com,proxy
 host,copilot-workspace.githubnext.com,proxy
 host,copilotprodattachments.blob.core.windows.net,proxy
 host,daily-cloudcode-pa.googleapis.com,proxy
+host,dashscope-intl.aliyuncs.com,proxy
+host,dashscope-us.aliyuncs.com,proxy
+host,docs.leonardo.ai,proxy
+host,docs.lovable.dev,proxy
+host,docs.wandb.ai,proxy
+host,docs.z.ai,proxy
+host,ernie-blog.cdn.bcebos.com,proxy
+host,ernie.baidu.com,proxy
 host,eu-aiplatform.googleapis.com,proxy
 host,europe-central2-aiplatform.googleapis.com,proxy
 host,europe-north1-aiplatform.googleapis.com,proxy
@@ -76,14 +97,41 @@ host,geminiweb-pa.clients6.google.com,proxy
 host,genai-hatch-realtime.facebook.com,proxy
 host,gspe1-ssl.ls.apple.com,proxy
 host,hatch.ecto1.ai,proxy
+host,hunyuan.ai.intl.tencentcloudapi.com,proxy
+host,hunyuan.ap-bangkok.tencentcloudapi.com,proxy
+host,hunyuan.ap-beijing.tencentcloudapi.com,proxy
+host,hunyuan.ap-chengdu.tencentcloudapi.com,proxy
+host,hunyuan.ap-chongqing.tencentcloudapi.com,proxy
+host,hunyuan.ap-guangzhou.tencentcloudapi.com,proxy
+host,hunyuan.ap-hongkong.tencentcloudapi.com,proxy
+host,hunyuan.ap-jakarta.tencentcloudapi.com,proxy
+host,hunyuan.ap-nanjing.tencentcloudapi.com,proxy
+host,hunyuan.ap-seoul.tencentcloudapi.com,proxy
+host,hunyuan.ap-shanghai-fsi.tencentcloudapi.com,proxy
+host,hunyuan.ap-shanghai.tencentcloudapi.com,proxy
+host,hunyuan.ap-shenzhen-fsi.tencentcloudapi.com,proxy
+host,hunyuan.ap-singapore.tencentcloudapi.com,proxy
+host,hunyuan.ap-tokyo.tencentcloudapi.com,proxy
+host,hunyuan.eu-frankfurt.tencentcloudapi.com,proxy
+host,hunyuan.intl.tencentcloudapi.com,proxy
+host,hunyuan.na-ashburn.tencentcloudapi.com,proxy
+host,hunyuan.na-siliconvalley.tencentcloudapi.com,proxy
+host,hunyuan.sa-saopaulo.tencentcloudapi.com,proxy
+host,hunyuan.tencentcloudapi.com,proxy
+host,hunyuan3d.ai,proxy
+host,hy3d.tencent.ai,proxy
 host,ideogram.ai,proxy
 host,imagine.meta.com,proxy
 host,inflection.ai,proxy
+host,kling.ai,proxy
+host,leonardo.ai,proxy
+host,lovable.dev,proxy
 host,lumalabs.ai,proxy
 host,me-central1-aiplatform.googleapis.com,proxy
 host,me-central2-aiplatform.googleapis.com,proxy
 host,me-west1-aiplatform.googleapis.com,proxy
 host,meta-ai-realtime.facebook.com,proxy
+host,modelark-api.console.byteplus.com,proxy
 host,node.hatch.one,proxy
 host,northamerica-northeast1-aiplatform.googleapis.com,proxy
 host,northamerica-northeast2-aiplatform.googleapis.com,proxy
@@ -97,6 +145,7 @@ host,openaicom.imgix.net,proxy
 host,openaicomproductionae4b.blob.core.windows.net,proxy
 host,pika.art,proxy
 host,pinecone.io,proxy
+host,platform.stepfun.ai,proxy
 host,ppl-ai-file-upload.s3.amazonaws.com,proxy
 host,pplx-res.cloudinary.com,proxy
 host,production-copilot-host-westus.webpubsub.azure.com,proxy
@@ -106,12 +155,15 @@ host,runway.com,proxy
 host,runwayml.com,proxy
 host,sambanova.ai,proxy
 host,scale.com,proxy
+host,seed.bytedance.com,proxy
 host,servd-anthropic-website.b-cdn.net,proxy
 host,southamerica-east1-aiplatform.googleapis.com,proxy
 host,southamerica-west1-aiplatform.googleapis.com,proxy
 host,stability.ai,proxy
+host,studio.stepfun.ai,proxy
 host,suno.ai,proxy
 host,suno.com,proxy
+host,support.character.ai,proxy
 host,sydney.bing.com,proxy
 host,together.ai,proxy
 host,together.xyz,proxy
@@ -129,6 +181,9 @@ host,us-west2-aiplatform.googleapis.com,proxy
 host,us-west3-aiplatform.googleapis.com,proxy
 host,us-west4-aiplatform.googleapis.com,proxy
 host,us-west8-aiplatform.googleapis.com,proxy
+host,v0.app,proxy
+host,v0.dev,proxy
+host,wandb.ai,proxy
 host,webchannel-alkalimakersuite-pa.clients.google.com,proxy
 host,webchannel-alkalimakersuite-pa.clients6.google.com,proxy
 host,www.augmentcode.com,proxy
@@ -152,6 +207,8 @@ host-suffix,antigravity.google,proxy
 host-suffix,antigravity.google.com,proxy
 host-suffix,antspace.dev,proxy
 host-suffix,anythingllm.com,proxy
+host-suffix,ap-northeast-1.maas.aliyuncs.com,proxy
+host-suffix,ap-southeast-1.maas.aliyuncs.com,proxy
 host-suffix,arena.ai,proxy
 host-suffix,artificialanalysis.ai,proxy
 host-suffix,bard.google.com,proxy
@@ -182,6 +239,7 @@ host-suffix,claudeusercontent.com,proxy
 host-suffix,clawhub.ai,proxy
 host-suffix,cline.bot,proxy
 host-suffix,clipdrop.co,proxy
+host-suffix,cn-hongkong.maas.aliyuncs.com,proxy
 host-suffix,codeium.com,proxy
 host-suffix,codeiumdata.com,proxy
 host-suffix,coderabbit.ai,proxy
@@ -220,9 +278,7 @@ host-suffix,duck.ai,proxy
 host-suffix,elevenlabs.com,proxy
 host-suffix,elevenlabs.io,proxy
 host-suffix,elevenlabsusercontent.com,proxy
-host-suffix,envato-static.com,proxy
-host-suffix,envato.com,proxy
-host-suffix,envatousercontent.com,proxy
+host-suffix,eu-central-1.maas.aliyuncs.com,proxy
 host-suffix,flow.google,proxy
 host-suffix,flow.google.com,proxy
 host-suffix,gateway.ai.cloudflare.com,proxy
@@ -248,12 +304,16 @@ host-suffix,hf.co,proxy
 host-suffix,hf.space,proxy
 host-suffix,host.livekit.cloud,proxy
 host-suffix,huggingface.co,proxy
+host-suffix,hunyuan.tencent.com,proxy
 host-suffix,jasper.ai,proxy
 host-suffix,jetbrains.ai,proxy
 host-suffix,jules.google,proxy
 host-suffix,jules.google.com,proxy
+host-suffix,kechuangai.com,proxy
 host-suffix,kimi.ai,proxy
 host-suffix,kiro.dev,proxy
+host-suffix,kling-ai.com,proxy
+host-suffix,klingai.com,proxy
 host-suffix,labs.google,proxy
 host-suffix,labs.google.com,proxy
 host-suffix,labstailwind.pa.googleapis.com,proxy
@@ -321,11 +381,11 @@ host-suffix,stitch.withgoogle.com,proxy
 host-suffix,syntx.ai,proxy
 host-suffix,talkai.info,proxy
 host-suffix,tapnow.ai,proxy
-host-suffix,themeforest.net,proxy
 host-suffix,trae.ai,proxy
 host-suffix,tripo3d.ai,proxy
 host-suffix,turn.livekit.cloud,proxy
 host-suffix,typesafe.ai,proxy
+host-suffix,us-east-1.maas.aliyuncs.com,proxy
 host-suffix,vibes.ai,proxy
 host-suffix,windsurf.build,proxy
 host-suffix,windsurf.com,proxy

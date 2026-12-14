@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 5
+
+domain_set:
+  - banking.lloydsbank.com
+  - lloydsbank.com
+  - online.lloydsbank.co.uk
+  - onlinebusiness.lloydsbank.co.uk
+  - www.lloydsbank.com

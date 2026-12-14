@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 2
+# Updated: 2026/12/14
+# Rule Count: 3
 
 domain_set:
   - chase.com
+  - secure.chase.com
   - www.chase.com

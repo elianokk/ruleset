@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "bankofamerica.com",
+        "business.bankofamerica.com",
+        "info.bankofamerica.com",
+        "online.cashpro.bankofamerica.com",
+        "secure.bankofamerica.com",
+        "staticweb.bankofamerica.com",
+        "www.bankofamerica.com"
+      ]
+    }
+  ]
+}

@@ -1,10 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
+# Updated: 2026/12/14
 # Rule Count: 315
 
 host,alchemyapi.io,proxy
 host,ankr.com,proxy
+host,arkhamintelligence.com,proxy
+host,arkm.com,proxy
 host,bybit-exchange.github.io,proxy
 host,bybit.ada.support,proxy
 host,chain.link,proxy
@@ -30,6 +32,8 @@ host,sky.money,proxy
 host,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com,proxy
 host,upbit.com,proxy
 host,www.ankr.com,proxy
+host,www.arkhamintelligence.com,proxy
+host,www.arkm.com,proxy
 host,www.compound.xyz,proxy
 host,www.hashkey.com,proxy
 host,www.helius.dev,proxy
@@ -304,12 +308,8 @@ host-suffix,walletconnect.org,proxy
 host-suffix,web3modal.org,proxy
 host-suffix,wintermute.com,proxy
 host-suffix,wisecoin.com,proxy
-host-suffix,wiseid.com,proxy
-host-suffix,wisekey.com,proxy
-host-suffix,wisekey.com.hk,proxy
 host-suffix,wsot2022.com,proxy
 host-suffix,wynd.network,proxy
-host-suffix,wyndlabs.ai,proxy
 host-suffix,xlayer.tech,proxy
 host-suffix,zapper.fi,proxy
 host-suffix,zb.app,proxy

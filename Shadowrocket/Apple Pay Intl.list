@@ -1,0 +1,46 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 41
+
+DOMAIN,apple-pay-gateway.apple.com
+DOMAIN-SUFFIX,apple-pay.com
+DOMAIN-SUFFIX,apple-pay.rs
+DOMAIN-SUFFIX,apple-pay.wang
+DOMAIN-SUFFIX,applepay.berlin
+DOMAIN-SUFFIX,applepay.co.rs
+DOMAIN-SUFFIX,applepay.com.tw
+DOMAIN-SUFFIX,applepay.hamburg
+DOMAIN-SUFFIX,applepay.hk
+DOMAIN-SUFFIX,applepay.info
+DOMAIN-SUFFIX,applepay.jp
+DOMAIN-SUFFIX,applepay.rs
+DOMAIN-SUFFIX,applepay.tv
+DOMAIN-SUFFIX,applepaycash.net
+DOMAIN-SUFFIX,applepaycash.tv
+DOMAIN-SUFFIX,applepaymerchantsupplies.info
+DOMAIN-SUFFIX,applepaysupplies.berlin
+DOMAIN-SUFFIX,applepaysupplies.com
+DOMAIN-SUFFIX,applepaysupplies.info
+DOMAIN-SUFFIX,applepaysupplies.net
+DOMAIN-SUFFIX,applepaysupplies.tv
+DOMAIN-SUFFIX,applewallet.com
+DOMAIN-SUFFIX,applewallet.tv
+IP-CIDR,17.32.214.7/32,no-resolve
+IP-CIDR,17.33.192.38/32,no-resolve
+IP-CIDR,17.33.193.110/32,no-resolve
+IP-CIDR,17.33.194.239/32,no-resolve
+IP-CIDR,17.33.200.169/32,no-resolve
+IP-CIDR,17.33.201.101/32,no-resolve
+IP-CIDR,17.33.202.35/32,no-resolve
+IP-CIDR,17.141.128.7/32,no-resolve
+IP-CIDR,17.141.128.71/32,no-resolve
+IP-CIDR,17.141.128.135/32,no-resolve
+IP-CIDR,17.141.128.199/32,no-resolve
+IP-CIDR,17.141.129.12/32,no-resolve
+IP-CIDR,17.157.96.181/32,no-resolve
+IP-CIDR,17.171.78.7/32,no-resolve
+IP-CIDR,17.171.78.71/32,no-resolve
+IP-CIDR,17.171.78.135/32,no-resolve
+IP-CIDR,17.171.78.199/32,no-resolve
+IP-CIDR,17.171.79.12/32,no-resolve

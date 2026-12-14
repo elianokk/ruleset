@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 178
+# Updated: 2026/12/14
+# Rule Count: 177
 
 host-suffix,53world.com,proxy
 host-suffix,53worldsweeps.com,proxy
@@ -126,7 +126,6 @@ host-suffix,mcpeaceofmind.com,proxy
 host-suffix,multicurrencycashpassport.com,proxy
 host-suffix,myaccountglobalcash.com,proxy
 host-suffix,mycardbenefits.com,proxy
-host-suffix,nab.com.au,proxy
 host-suffix,nabtravellercard.com.au,proxy
 host-suffix,onedinesfree.com,proxy
 host-suffix,pahabicilemezsurprizler.com,proxy

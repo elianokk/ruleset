@@ -129,6 +129,7 @@ def main():
     from geosite import build_site
     resources['GeoSite.dat'] = build_site(build)
     output={'repository':build['repository'],'resources':resources,'quality_scope':'Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.'}
+    output.update(run_id=os.getenv('GITHUB_RUN_ID'), run_attempt=os.getenv('GITHUB_RUN_ATTEMPT'))
     write_if_changed(manifest_path,(json.dumps(output,ensure_ascii=False,indent=2)+'\n').encode())
     from docs import geo_readme
     geo_readme()

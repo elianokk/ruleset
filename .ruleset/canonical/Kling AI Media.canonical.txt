@@ -1,0 +1,5 @@
+DOMAIN,p2-kling.klingai.com
+DOMAIN,p4-kling.klingai.com
+DOMAIN,s15-kling.klingai.com
+DOMAIN,s16-kling.klingai.com
+DOMAIN,v16-kling.klingai.com

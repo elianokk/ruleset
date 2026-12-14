@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "ac.taishinbank.com.tw",
+        "my.taishinbank.com.tw",
+        "taishinbank.com.tw",
+        "www.taishinbank.com.tw"
+      ]
+    }
+  ]
+}

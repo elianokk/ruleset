@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 885
+# Updated: 2026/12/14
+# Rule Count: 921
 
 domain_set:
   - a.ppy.sh
@@ -38,6 +38,7 @@ domain_set:
   - gamedownloads-rockstargames-com.akamaized.net
   - gamer-cds.cdn.hinet.net
   - gamer2-cds.cdn.hinet.net
+  - gamespot.com
   - geforcenow.com
   - gog-cdn-lumen.secure2.footprint.net
   - gog-cdn.akamaized.net
@@ -111,6 +112,7 @@ domain_set:
   - www.bandainamcoent.com
   - www.capcom.com
   - www.eurogamer.net
+  - www.gamespot.com
   - www.pcgamer.com
   - www.square-enix-games.com
   - www.square-enix.com
@@ -124,6 +126,8 @@ domain_suffix_set:
   - 2ksports.com
   - 2kweb.online
   - 3lateral.com
+  - 4gamer.net
+  - 4gamers.com.tw
   - 573.jp
   - ac-pocketcamp.com
   - acesofthunder.net
@@ -138,12 +142,15 @@ domain_suffix_set:
   - anthemgame.com
   - anthemthegame.com
   - apexlegends.com
+  - appget.com
+  - appmedia.jp
   - arcraiders.com
   - arma3.com
   - armaplatform.com
   - artstation.com
   - artstationmedia.com
   - artstorm.com
+  - automaton-media.com
   - awayoutgame.com
   - ayudanintendo.com
   - bahamut.akamaized.net
@@ -165,6 +172,7 @@ domain_suffix_set:
   - bejeweledstars.com
   - bejewled-stars.com
   - benefitsforeveryworld.com
+  - bestdori.com
   - beth.games
   - bethesda.net
   - bethesdagamestudios.com
@@ -200,6 +208,8 @@ domain_suffix_set:
   - cdprojekt.red
   - cdprojektred.com
   - championshipseriesleague.com
+  - chess.com
+  - chesscomfiles.com
   - chillingo.com
   - chunkbase.com
   - clash.com
@@ -208,6 +218,7 @@ domain_suffix_set:
   - clashroyale.com
   - clashroyaleapp.com
   - cncrivals.com
+  - colorfulstage.com
   - commandandconquer.com
   - conquerwithcharacter.com
   - convrgencegame.com
@@ -230,6 +241,8 @@ domain_suffix_set:
   - dayz.com
   - deadspacegame.com
   - demonware.net
+  - denfaminicogamer.jp
+  - dengekionline.com
   - diablo.com
   - diablo3.com
   - diablo4.com
@@ -293,12 +306,14 @@ domain_suffix_set:
   - epicgames.dev
   - epicgamescdn.com
   - escapefromtarkov.com
+  - esports.gg
   - europeanwarzoneseries.com
   - excitebots.com
   - fab.com
   - fabricmc.net
   - faceit-cdn.net
   - faceit.com
+  - famitsu.com
   - fanatical.com
   - fce.gg
   - ficgs.com
@@ -322,10 +337,18 @@ domain_suffix_set:
   - gaijin.net
   - gaijinent.com
   - game-repack.site
+  - gameapps.hk
   - gamebanana.com
+  - gamebase.com.tw
+  - gamebusiness.jp
+  - gamefocus.co.kr
+  - gamemeca.com
+  - gameover.com.hk
   - gamepass.com
   - gamer.com.tw
+  - gamer.ne.jp
   - gamesfirsthelsinki.com
+  - gamespark.jp
   - gamesplanet.com
   - gametap.com
   - garena.co.id
@@ -351,6 +374,7 @@ domain_suffix_set:
   - gogalaxy.com
   - gooblox.com
   - gpstatic.com
+  - greatgame.asia
   - gryphline.cn
   - gryphline.com
   - gryphline.com.cn
@@ -365,6 +389,7 @@ domain_suffix_set:
   - historyofdota.com
   - historyofdota.net
   - historyofdota.org
+  - hobbigame.com
   - honkaiimpact3.com
   - honkaistarrail.com
   - hoyo.link
@@ -374,9 +399,12 @@ domain_suffix_set:
   - humblebundle.com
   - hutpromos.com
   - hyprsense.com
+  - igcc.jp
   - ign.com
+  - ignimg.com
   - industrialtoys.com
   - infinityward.com
+  - inside-games.jp
   - instituteofwar.org
   - itch.io
   - itch.zone
@@ -439,6 +467,7 @@ domain_suffix_set:
   - maddenseason.info
   - maddenseason.net
   - maddenseason.org
+  - madewithunity.jp
   - makearmanotwar.com
   - marioandluigidreamteam.com
   - mariobroswii.com
@@ -547,6 +576,7 @@ domain_suffix_set:
   - noxygames.com
   - offworldindustries.com
   - offworldindustries.net
+  - onlinegamer.jp
   - op.gg
   - optifine.net
   - origin.com
@@ -613,6 +643,7 @@ domain_suffix_set:
   - pvp.tv
   - pvzgw2.com
   - pvzheroes.com
+  - qoo-app.com
   - quiltmc.org
   - quixel.com
   - quixel.se
@@ -687,6 +718,7 @@ domain_suffix_set:
   - rstatic.net
   - ruinedking.com
   - s.team
+  - saiganak.com
   - seagroup.com
   - seaofsolitude.com
   - seeurlpcl.com
@@ -719,6 +751,7 @@ domain_suffix_set:
   - spore.com
   - spyjinx.com
   - spyrothedragon.com
+  - sqool.net
   - squadbusters.com
   - ssx3.com
   - star-conflict.com
@@ -782,6 +815,7 @@ domain_suffix_set:
   - teamneedforspeed.com
   - tellmewhygame.com
   - tencentgames.com
+  - tgdaily.co.kr
   - thedreadwolfrises.com
   - thelegendarystarfy.com
   - thesims.com
@@ -790,6 +824,7 @@ domain_suffix_set:
   - thesimssocial.com
   - thewitcher.com
   - thewonderful101.com
+  - thisisgame.com
   - thunderstore.io
   - thunderstore.org
   - tiberiumalliances.com
@@ -822,6 +857,7 @@ domain_suffix_set:
   - vrchat.cloud
   - vrchat.com
   - vrchat.net
+  - wanuxi.com
   - wargaming.com
   - wargaming.net
   - wariolandshakeit.com

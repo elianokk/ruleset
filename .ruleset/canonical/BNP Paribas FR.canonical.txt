@@ -1,0 +1,2 @@
+DOMAIN,group.bnpparibas
+DOMAIN,mabanque.bnpparibas

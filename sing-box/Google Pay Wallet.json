@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "pay.google.com",
+        "payments.google.com",
+        "wallet.google"
+      ]
+    }
+  ]
+}

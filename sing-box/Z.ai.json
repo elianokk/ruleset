@@ -3,6 +3,9 @@
   "rules": [
     {
       "domain": [
+        "api.z.ai",
+        "chat.z.ai",
+        "docs.z.ai",
         "z.ai"
       ]
     }

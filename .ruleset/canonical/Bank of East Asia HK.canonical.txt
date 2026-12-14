@@ -1,0 +1,4 @@
+DOMAIN,corponline.hkbea.com
+DOMAIN,hkbea.com
+DOMAIN,online.hkbea.com
+DOMAIN,www.hkbea.com

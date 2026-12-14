@@ -1,6 +1,7 @@
 """Pin a complete Loyalsoldier release before reading any routing data."""
 import hashlib
 import json
+import os
 import re
 from collections import Counter
 from http.client import IncompleteRead
@@ -109,5 +110,6 @@ if __name__ == '__main__':
     from sync import fetch
     from build import STATE
     report = sync(fetch)
+    report.update(run_id=os.getenv('GITHUB_RUN_ID'), run_attempt=os.getenv('GITHUB_RUN_ATTEMPT'))
     write_if_changed(STATE / 'loyalsoldier-sync.json', (json.dumps(report, indent=2) + '\n').encode())
     print(json.dumps(report))

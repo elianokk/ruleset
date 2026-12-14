@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "img.linebank.com.tw",
+        "linebank.com.tw",
+        "www.linebank.com.tw"
+      ]
+    }
+  ]
+}

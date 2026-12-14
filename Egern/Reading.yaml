@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 5
+
+domain_suffix_set:
+  - openbook.org.tw
+  - ptzwx.com
+  - quanben-xiaoshuo.com
+  - quanben.io
+  - syosetu.com

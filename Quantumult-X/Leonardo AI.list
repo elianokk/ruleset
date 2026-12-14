@@ -1,0 +1,7 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/14
+# Rule Count: 2
+
+host,docs.leonardo.ai,proxy
+host,leonardo.ai,proxy

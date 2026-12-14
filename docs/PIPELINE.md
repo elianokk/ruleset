@@ -2,7 +2,9 @@
 
 [返回首页](../README.md)
 
-GitHub Actions 每天 03:30（UTC+8）运行。构建输入有变化时执行完整流程。若一次提交只改动 `icons/`，则只更新图标清单和首页图标数量。
+GitHub Actions 的主任务安排在每天北京时间 03:30，实际启动时间以运行记录为准。04:47 再检查一次。如果当天 03:30 之后启动的完整更新已经通过核验并推送到 `main`，就跳过补跑。否则重新执行完整流程。
+
+只改动 `icons/` 的提交仅更新图标清单和首页数量。仅更新图标、手动跳过测试、上游下载失败后回退到旧快照，都不会写入当天的完整更新记录。
 
 ## 一次构建会做什么
 
@@ -31,6 +33,7 @@ GitHub Actions 每天 03:30（UTC+8）运行。构建输入有变化时执行完
 | `.ruleset/temporary.jsonl` | 临时生命周期状态、失败日及下次观察时间 |
 | `.ruleset/dead.jsonl` | 确定失效记录 |
 | `.ruleset/build-manifest.json` | 本次生成的全部规则、分类、动作和条数 |
+| `.ruleset/last-full-check.json` | 最近一次通过完整核验的任务编号、重试次数和起止时间 |
 | `.ruleset/blocking-tags.json` | Ads / Telemetry 属性的原始文件与行号及 Peter Lowe 去重、放行和暂缓记录 |
 | `.ruleset/cache/loyalsoldier-geosite/` | 上游原件、来源、版本、SHA-256、分类基线和数量 |
 | `.ruleset/loyalsoldier-sync.json` | 当前同步结果或缓存回退原因 |

@@ -7,7 +7,7 @@
     "DOMAIN-WILDCARD": 4,
     "DOMAIN-REGEX": 1
   },
-  "removed_from_other_rulesets": 459,
+  "removed_from_other_rulesets": 458,
   "affected_rulesets": 39,
   "removed_by_ruleset": {
     "AI Intl": {
@@ -77,8 +77,8 @@
     },
     "Media Intl": {
       "exact": 4,
-      "suffix": 2,
-      "total": 6
+      "suffix": 1,
+      "total": 5
     },
     "Meta": {
       "exact": 0,
