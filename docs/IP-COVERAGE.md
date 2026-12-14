@@ -56,7 +56,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [AI Intl](../sing-box/AI%20Intl.json) | 390 | 2 | 1 | 3 | 3 |
+| [AI Intl](../sing-box/AI%20Intl.json) | 391 | 2 | 1 | 3 | 3 |
 | [Games Intl](../sing-box/Games%20Intl.json) | 921 | 0 | 0 | 0 | 0 |
 | [News-Intl](../sing-box/News-Intl.json) | 1,297 | 0 | 0 | 0 | 0 |
 | [Media Intl](../sing-box/Media%20Intl.json) | 1,006 | 0 | 0 | 0 | 0 |

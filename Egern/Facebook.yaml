@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 394
+# Updated: 2026/12/14
+# Rule Count: 398
 
 domain_set:
   - fbcdn-a.akamaihd.net
@@ -288,6 +288,7 @@ domain_suffix_set:
   - fbinc.com
   - fbinnovation.com
   - fbmarketing.com
+  - fbmessenger.com
   - fbreg.com
   - fbrpms.com
   - fbsbx.com
@@ -368,11 +369,14 @@ domain_suffix_set:
   - liverail.com
   - liverail.tv
   - login-account.net
+  - m.me
   - markzuckerberg.com
+  - messenger.com
   - midentsolutions.com
   - mobilefacebook.com
   - moneywithfacebook.com
   - myfbfans.com
+  - nbabot.net
   - newsfeed.com
   - nextstop.com
   - online-deals.net

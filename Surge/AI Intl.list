@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/14
-# Rule Count: 393
+# Rule Count: 394
 
 DOMAIN,africa-south1-aiplatform.googleapis.com
 DOMAIN,ai.byteplus.com
@@ -390,6 +390,7 @@ DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
 DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,yiyan.baidu.com
 DOMAIN-SUFFIX,youmind.ai
 DOMAIN-SUFFIX,youmind.com
 DOMAIN-SUFFIX,youmind.site

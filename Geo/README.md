@@ -15,6 +15,8 @@ Country.mmdb 和 GeoIP.dat 沿用 Loyalsoldier、GeoLite2 及其组件的许可�
 
 GeoSite 分组名使用大写字母，空格换成连字符。例如，Google AI 对应 `GOOGLE-AI`，AI Intl 对应 `AI-INTL`。每次构建都会同步域名、后缀、关键词和正则表达式。
 
+原 `FACEBOOK-MESSENGER` 已并入 `FACEBOOK`，原 `BAIDU-WENXIN` 已并入 `BAIDU-AI`。请在配置中替换旧分组名。
+
 | 常用写法 | 匹配范围 |
 | :---: | :---: |
 | `geosite:cn` | 与 `CHINA` 一致，含本土和外企中国区直连域名 |

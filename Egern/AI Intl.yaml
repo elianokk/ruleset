@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/14
-# Rule Count: 393
+# Rule Count: 394
 
 domain_set:
   - africa-south1-aiplatform.googleapis.com
@@ -393,6 +393,7 @@ domain_suffix_set:
   - windsurf.build
   - windsurf.com
   - x.ai
+  - yiyan.baidu.com
   - youmind.ai
   - youmind.com
   - youmind.site

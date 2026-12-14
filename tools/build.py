@@ -23,13 +23,18 @@ DIRECT_CATEGORIES = {'China-Native', 'Foreign Direct', 'China', 'Domestic aggreg
 OUTPUT_NAME = {'News Intl': 'News-Intl'}
 # Each published AI bundle also belongs in AI Intl, including domestic and shared
 # endpoints. Keep source regions separate until direct routes and filters are final.
-OUTPUT_MERGES = {
+AI_MERGES = {
     'Alibaba AI Intl': ('Qwen Intl', 'Alibaba Model Studio Intl'),
     'Tencent Hunyuan': ('Tencent Hunyuan', 'Tencent Hunyuan Intl', 'Tencent Hunyuan Shared'),
     'ByteDance AI': ('ByteDance AI Intl', 'ByteDance Seed', 'BytePlus ModelArk'),
-    'Baidu AI': ('Baidu ERNIE', 'Baidu Qianfan Intl'),
+    'Baidu AI': ('Baidu ERNIE', 'Baidu Qianfan Intl', 'Baidu Wenxin'),
     'Kling AI': ('Kling AI', 'Kling AI Intl', 'Kling AI Media'),
 }
+# Messenger remains a Communication source. Only the published Facebook file
+# combines all of its social and messaging rules.
+OUTPUT_MERGES = {**AI_MERGES, 'Facebook': ('Facebook', 'Facebook Messenger')}
+MERGE_CATEGORIES = {**dict.fromkeys(AI_MERGES, 'AI Intl'), 'Facebook': 'Social Intl'}
+AI_SOURCES = {source for sources in AI_MERGES.values() for source in sources}
 MERGED_SOURCE_TO_OUTPUT = {
     source: target for target, sources in OUTPUT_MERGES.items() for source in sources
 }
@@ -315,11 +320,15 @@ def default_policy(row: dict) -> str:
     return row.get('routing', 'proxy' if set(row['categories']) & PROXY_CATEGORIES else 'direct')
 
 
+def published_members(names):
+    return {MERGED_SOURCE_TO_OUTPUT.get(name, name) for name in names}
+
+
 def merge_output_rows(rows: list[dict]) -> list[dict]:
-    """Add complete filtered bundles to AI Intl without changing regional routes."""
+    """Combine filtered inputs after the regional and functional routes are fixed."""
     by_name = {row['name']: row for row in rows}
     if len(by_name) != len(rows):
-        raise BuildError('duplicate input rule before AI merge')
+        raise BuildError('duplicate input rule before subscription merge')
     if 'AI Intl' not in by_name:
         raise BuildError('missing required aggregate: AI Intl')
     # Keep each detail's actions local. AI Intl uses its own routing policy.
@@ -335,7 +344,7 @@ def merge_output_rows(rows: list[dict]) -> list[dict]:
             raise BuildError(f'{target}: missing merge inputs: {missing}')
         if target.casefold() in occupied:
             raise BuildError(f'{target}: merged output collides with an unrelated rule')
-        row = {'name': target, 'output_name': target, 'categories': ['AI Intl'],
+        row = {'name': target, 'output_name': target, 'categories': [MERGE_CATEGORIES[target]],
                'exact': set(), 'suffix': set(), 'ip_cidr': set(), 'merged_from': list(sources)}
         policies = {}
         for source in sources:
@@ -361,8 +370,9 @@ def merge_output_rows(rows: list[dict]) -> list[dict]:
             if row['ip_cidr']:
                 row['qx_ip_policies'] = {ip: policies[ip] for ip in sorted(row['ip_cidr'])}
             row['routing'] = 'mixed'
-        for key in ('exact', 'suffix', 'ip_cidr'):
-            aggregate[key].update(row[key])
+        if target in AI_MERGES:
+            for key in ('exact', 'suffix', 'ip_cidr'):
+                aggregate[key].update(row[key])
         result.append(row)
     return result
 

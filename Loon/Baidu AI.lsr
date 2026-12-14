@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/14
-# Rule Count: 3
+# Rule Count: 4
 
 DOMAIN,api.baiduqianfan.ai
 DOMAIN,ernie-blog.cdn.bcebos.com
 DOMAIN,ernie.baidu.com
+DOMAIN-SUFFIX,yiyan.baidu.com

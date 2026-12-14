@@ -6,6 +6,9 @@
         "api.baiduqianfan.ai",
         "ernie-blog.cdn.bcebos.com",
         "ernie.baidu.com"
+      ],
+      "domain_suffix": [
+        "yiyan.baidu.com"
       ]
     }
   ]

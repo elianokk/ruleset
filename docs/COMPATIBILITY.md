@@ -17,12 +17,14 @@
 
 Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型。客户端支持正则表达式时，构建工具会把通配符转成带锚点的正则表达式。Surge、Loon 和 Quantumult X 只接收能等价转换的通配符。Shadowrocket 使用已确认支持的通用语法。
 
-## AI 订阅迁移
+## 订阅迁移
 
 如果你用的是下表中的原订阅，请到对应的客户端页面复制新链接。使用 GeoSite 时，请改用表中的新分组名。
 
 | 原订阅 | 新订阅 | 新 GeoSite 分组 | 覆盖范围 |
 | :---: | :---: | :---: | :---: |
+| Facebook Messenger | Facebook | `FACEBOOK` | Facebook 主站和 Messenger。Communication 仍只收录其中的 Messenger 域名 |
+| Baidu Wenxin | Baidu AI | `BAIDU-AI` | 文心一言、ERNIE 和千帆国际接口 |
 | Qwen Intl | Alibaba AI Intl | `ALIBABA-AI-INTL` | 通义千问与阿里云 Model Studio 的国际入口 |
 | ByteDance AI Intl | ByteDance AI | `BYTEDANCE-AI` | 原国际服务、BytePlus ModelArk 和 Seed 共享入口 |
 
@@ -30,7 +32,7 @@ Tencent Hunyuan 和 Kling AI 沿用原链接，匹配范围有所扩大。混元
 
 AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI 和 Kling AI。如果这五个平台和其他 AI 服务使用同一条线路，订阅 AI Intl 即可。它也会匹配混元国内接口、Seed、文心和可灵的共享入口。
 
-在 Quantumult X 中，AI Intl 默认使用 `proxy`。如果要让混元国内入口直连，请把 Tencent Hunyuan 放在 AI Intl 前，不设置 `force-policy`。这样混元国际和共享入口仍使用 `proxy`。
+在 Quantumult X 中，AI Intl 默认使用 `proxy`。要让混元国内接口或文心一言直连，请将 Tencent Hunyuan 或 Baidu AI 放在 AI Intl 前，不设置 `force-policy`。Baidu AI 仅对 `yiyan.baidu.com` 及其子域使用 `direct`。
 
 ## 各客户端收录了多少条规则
 

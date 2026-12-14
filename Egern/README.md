@@ -10,7 +10,7 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 393 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AI%20Intl.yaml) | 2026/12/14 |
+| AI Intl | 394 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AI%20Intl.yaml) | 2026/12/14 |
 | Games Intl | 921 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Games%20Intl.yaml) | 2026/12/14 |
 | News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/News-Intl.yaml) | 2026/12/14 |
 | Media Intl | 1,006 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Media%20Intl.yaml) | 2026/12/14 |
@@ -19,7 +19,7 @@
 | Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Crypto.yaml) | 2026/12/14 |
 | Banks | 699 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Banks.yaml) | 2026/12/14 |
 
-AI Intl 也包含混元等平台的国内和共享入口。与 China 或 China-Native 重叠时，排在前面的规则生效。
+AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 重叠时，排在前面的规则生效。
 
 ## 🏷️ 品牌订阅
 
@@ -29,7 +29,7 @@ AI Intl 也包含混元等平台的国内和共享入口。与 China 或 China-N
 | Apple | 1,465 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple.yaml) | 2026/12/13 |
 | Amazon | 244 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Amazon.yaml) | 2026/12/13 |
 | Microsoft | 832 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Update CN、Xbox | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Microsoft.yaml) | 2026/12/13 |
-| Meta | 554 | Facebook、Facebook Dev、Facebook Messenger、Instagram、Meta AI、Oculus、Threads、WhatsApp | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Meta.yaml) | 2026/12/13 |
+| Meta | 554 | Facebook、Facebook Dev、Instagram、Meta AI、Oculus、Threads、WhatsApp | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Meta.yaml) | 2026/12/13 |
 | Sony | 120 | PlayStation、Sonypictures | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Sony.yaml) | 2026/12/13 |
 | Adobe | 122 | Adobe CN、Behance、Creative Cloud、Typekit | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Adobe.yaml) | 2026/12/13 |
 | Mozilla | 67 | Firefox、MDN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Mozilla.yaml) | 2026/12/13 |
@@ -285,12 +285,11 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Bahamut | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bahamut.yaml) | 2026/12/11 |
 | Baichuan | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Baichuan.yaml) | 2026/12/11 |
 | Baidu | 80 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Baidu.yaml) | 2026/12/11 |
-| Baidu AI | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Baidu%20AI.yaml) | 2026/12/14 |
+| Baidu AI | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Baidu%20AI.yaml) | 2026/12/14 |
 | Baidu DuMate | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Baidu%20DuMate.yaml) | 2026/12/11 |
 | Baidu Faxingbao | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Baidu%20Faxingbao.yaml) | 2026/12/11 |
 | Baidu Miaoda | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Baidu%20Miaoda.yaml) | 2026/12/11 |
 | Baidu Qianfan | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Baidu%20Qianfan.yaml) | 2026/12/14 |
-| Baidu Wenxin | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Baidu%20Wenxin.yaml) | 2026/12/11 |
 | baishancloud | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/baishancloud.yaml) | 2026/12/11 |
 | baltamatica | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/baltamatica.yaml) | 2026/12/11 |
 | Bamtech | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bamtech.yaml) | 2026/12/11 |
@@ -592,9 +591,8 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | everbright | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/everbright.yaml) | 2026/12/11 |
 | Exodus | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Exodus.yaml) | 2026/12/13 |
 | F-Droid | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/F-Droid.yaml) | 2026/12/13 |
-| Facebook | 394 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Facebook.yaml) | 2026/12/11 |
+| Facebook | 398 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Facebook.yaml) | 2026/12/14 |
 | Facebook Dev | 44 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Facebook%20Dev.yaml) | 2026/12/13 |
-| Facebook Messenger | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Facebook%20Messenger.yaml) | 2026/12/13 |
 | FACEIT | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/FACEIT.yaml) | 2026/12/11 |
 | FaceTime | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/FaceTime.yaml) | 2026/12/13 |
 | Falungong | 131 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Falungong.yaml) | 2026/12/11 |

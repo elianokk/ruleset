@@ -3,7 +3,7 @@ import argparse, datetime as dt, hashlib, html, json, os, re, subprocess
 from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
-from build import ROOT, STATE, SOURCE_URL, CLIENTS, write_if_changed
+from build import ROOT, STATE, SOURCE_URL, CLIENTS, published_members, write_if_changed
 
 MAIN = [('AI Intl', 'AI Intl', '国际 AI 平台与开发者服务'),
         ('Games Intl', 'Games Intl', '国际游戏平台、游戏服务与社区'),
@@ -35,7 +35,7 @@ NETWORK = {'APNs': 'Apple 推送通知，建议排在 Apple 前面', **ROUTE_DES
 BRAND_MEMBERS = {}
 for brand in BUSINESS_CATALOG['brands']:
     products = set(brand['members']) | {p['name'] for p in BUSINESS_CATALOG['products'] if p['brand'] == brand['name']}
-    BRAND_MEMBERS[brand['name']] = products | set(brand.get('regional_members', []))
+    BRAND_MEMBERS[brand['name']] = published_members(products | set(brand.get('regional_members', [])))
 BRAND_MEMBERS['Apple'].add('APNs')
 
 
@@ -357,7 +357,7 @@ def homepage(build, icon_count):
     banners = '\n\n'.join(fine_summary(build, *category) for category in MAIN)
     more_blocks = [n for n in BLOCKS if n not in {'Ads', 'Privacy', 'pcdn'}] + ['pcdn']
     samples = '　'.join(f'<img src="icons/{quote(name)}.png" width="38" height="38" alt="{name}">'
-                       for name in ['App Store', 'YouTube', 'Spotify', 'Telegram', 'Discord', 'GitHub', 'ChatGPT', 'Xbox'])
+                       for name in ['Google', 'Apple', 'Microsoft', 'Amazon', 'YouTube', 'ChatGPT', 'Telegram', 'Netflix'])
     text = f"""<a name="top"></a>
 
 <h1 align="center">ruleset</h1>
@@ -628,10 +628,10 @@ def client_readme(build, client):
              '按 `Ctrl+F`（Mac 用 `⌘F`）搜索规则名，按 `Enter` 跳到下一处匹配。']
     if client == 'Quantumult-X':
         lines.append('[Quantumult X 订阅示例](订阅示例.conf)')
-        lines.append('AI Intl 默认使用 `proxy`。如需直连混元国内入口，请把 Tencent Hunyuan 放在 AI Intl 前，保留文件内的策略，不设置 `force-policy`。')
+        lines.append('AI Intl 默认使用 `proxy`。如需直连混元国内入口或文心一言，请将 Tencent Hunyuan 或 Baidu AI 放在 AI Intl 前，保留订阅内的策略，不设置 `force-policy`。')
     lines += ['## 🌐 八类汇总',
               table(build, [n for n, _, _ in MAIN], descriptions={n: d for n, _, d in MAIN}, client=client, client_page=True),
-              'AI Intl 也包含混元等平台的国内和共享入口。与 China 或 China-Native 重叠时，排在前面的规则生效。',
+              'AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 重叠时，排在前面的规则生效。',
               '## 🏷️ 品牌订阅',
               table(build, BRAND_NAMES,
                     descriptions=brand_descriptions(build),
@@ -708,14 +708,16 @@ def compatibility(build):
         primary = '提供 YAML 时使用完整 YAML，其余使用 MRS' if c in {'Mihomo', 'Stash'} else ('SRS / JSON' if c == 'sing-box' else ext)
         lines.append(f'| {label(c)} | {ext}' + (' / .json' if c == 'sing-box' else '') + f' | {primary} |')
     lines += ['Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型。客户端支持正则表达式时，构建工具会把通配符转成带锚点的正则表达式。Surge、Loon 和 Quantumult X 只接收能等价转换的通配符。Shadowrocket 使用已确认支持的通用语法。',
-              '## AI 订阅迁移',
+              '## 订阅迁移',
               '如果你用的是下表中的原订阅，请到对应的客户端页面复制新链接。使用 GeoSite 时，请改用表中的新分组名。',
               '| 原订阅 | 新订阅 | 新 GeoSite 分组 | 覆盖范围 |', '| --- | --- | --- | --- |',
+              '| Facebook Messenger | Facebook | `FACEBOOK` | Facebook 主站和 Messenger。Communication 仍只收录其中的 Messenger 域名 |',
+              '| Baidu Wenxin | Baidu AI | `BAIDU-AI` | 文心一言、ERNIE 和千帆国际接口 |',
               '| Qwen Intl | Alibaba AI Intl | `ALIBABA-AI-INTL` | 通义千问与阿里云 Model Studio 的国际入口 |',
               '| ByteDance AI Intl | ByteDance AI | `BYTEDANCE-AI` | 原国际服务、BytePlus ModelArk 和 Seed 共享入口 |',
               'Tencent Hunyuan 和 Kling AI 沿用原链接，匹配范围有所扩大。混元新增国际和共享接口，可灵新增 `kling.ai`。Baidu AI 收录文心和千帆国际服务的入口。',
               'AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI 和 Kling AI。如果这五个平台和其他 AI 服务使用同一条线路，订阅 AI Intl 即可。它也会匹配混元国内接口、Seed、文心和可灵的共享入口。',
-              '在 Quantumult X 中，AI Intl 默认使用 `proxy`。如果要让混元国内入口直连，请把 Tencent Hunyuan 放在 AI Intl 前，不设置 `force-policy`。这样混元国际和共享入口仍使用 `proxy`。',
+              '在 Quantumult X 中，AI Intl 默认使用 `proxy`。要让混元国内接口或文心一言直连，请将 Tencent Hunyuan 或 Baidu AI 放在 AI Intl 前，不设置 `force-policy`。Baidu AI 仅对 `yiyan.baidu.com` 及其子域使用 `direct`。',
               '## 各客户端收录了多少条规则', '| 集合 | 客户端 | 域名条数 | 主订阅总条数 | 未收录原式 |', '| --- | --- | ---: | ---: | ---: |']
     for name in BLOCKS:
         report = build['blocking'][name]
@@ -885,8 +887,9 @@ GitHub Actions 能访问某个域名，无法说明大陆网络也能直连。�
         example.append(f'# {raw}/Quantumult-X/{name}.list, tag={name}, force-policy=direct, update-interval=86400')
     for name in ('DNS CN', 'APNs', 'Foreign Direct'):
         example.append(f'{raw}/Quantumult-X/{quote(name, safe="")}.list, tag={name}, force-policy=direct, update-interval=86400')
-    example.append('# AI Intl 也匹配混元国内入口。如需国内直连，取消下一行的注释，保留订阅内的分流策略。')
-    example.append(f'# {raw}/Quantumult-X/Tencent%20Hunyuan.list, tag=Tencent Hunyuan, update-interval=86400')
+    example.append('# 如需直连混元国内接口或文心一言，取消对应行的注释，保留订阅内的分流策略。')
+    for name in ('Tencent Hunyuan', 'Baidu AI'):
+        example.append(f'# {raw}/Quantumult-X/{quote(name, safe="")}.list, tag={name}, update-interval=86400')
     for name, _, _ in MAIN:
         example.append(f'{raw}/Quantumult-X/{quote(name, safe="")}.list, tag={name}, force-policy=proxy, update-interval=86400')
     example.append(f'{raw}/Quantumult-X/China.list, tag=China, force-policy=direct, update-interval=86400')
@@ -913,6 +916,8 @@ Country.mmdb 和 GeoIP.dat 沿用 Loyalsoldier、GeoLite2 及其组件的许可�
 ## GeoSite 使用方法
 
 GeoSite 分组名使用大写字母，空格换成连字符。例如，Google AI 对应 `GOOGLE-AI`，AI Intl 对应 `AI-INTL`。每次构建都会同步域名、后缀、关键词和正则表达式。
+
+原 `FACEBOOK-MESSENGER` 已并入 `FACEBOOK`，原 `BAIDU-WENXIN` 已并入 `BAIDU-AI`。请在配置中替换旧分组名。
 
 | 常用写法 | 匹配范围 |
 | --- | --- |

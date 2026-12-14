@@ -163,13 +163,13 @@ REQUIRED = {
     'Alibaba AI Intl': 'qwen.ai dashscope-intl.aliyuncs.com',
     'Tencent Hunyuan': 'hunyuan.ap-beijing.tencentcloudapi.com hunyuan.ap-singapore.tencentcloudapi.com hunyuan.tencentcloudapi.com',
     'ByteDance AI': 'seed.bytedance.com ai.byteplus.com',
-    'Baidu AI': 'ernie.baidu.com api.baiduqianfan.ai',
+    'Baidu AI': 'ernie.baidu.com api.baiduqianfan.ai yiyan.baidu.com',
     'Kling AI': 'kling.ai p2-kling.klingai.com kechuangai.com',
     'AI Intl': ('api.z.ai chat.qwen.ai api.moonshot.ai api.minimax.io api.stepfun.ai api.baiduqianfan.ai '
                 'api-singapore.klingai.com ark.ap-southeast.bytepluses.com hunyuan.ap-singapore.tencentcloudapi.com '
                 'hunyuan.intl.tencentcloudapi.com hunyuan.ai.intl.tencentcloudapi.com character.ai '
                 'hunyuan.tencent.com hunyuan.tencentcloudapi.com hunyuan.ap-guangzhou.tencentcloudapi.com '
-                'seed.bytedance.com ernie.baidu.com ernie-blog.cdn.bcebos.com kechuangai.com kling-ai.com '
+                'seed.bytedance.com yiyan.baidu.com ernie.baidu.com ernie-blog.cdn.bcebos.com kechuangai.com kling-ai.com '
                 'p2-kling.klingai.com api-beijing.klingai.com'),
     'Media Intl': 'tubi.tv music.youtube.com crunchyroll.com paramountplus.com peacocktv.com',
     'News-Intl': 'foxnews.com cbsnews.com nbcnews.com abcnews.com news.tvb.com news.ycombinator.com',
@@ -178,7 +178,7 @@ REQUIRED = {
     'Crypto': 'coinbase.com etherscan.io', 'Finance': 'chime.com webull.com etoro.com robinhood.com',
     'Payments Intl': 'pay.google.com checkoutshopper-live.cdn.adyen.com apple-pay-gateway.apple.com',
     'Banks': 'nab.com.au www.bankofamerica.com www.bmo.com',
-    'China-Native': 'zchat.z.ai hunyuan.tencent.com chat.deepseek.com bigmodel.cn kimi.com qianfan.baidubce.com api.stepfun.com hunyuan.ap-guangzhou.tencentcloudapi.com hunyuan.tencentcloudapi.com',
+    'China-Native': 'yiyan.baidu.com zchat.z.ai hunyuan.tencent.com chat.deepseek.com bigmodel.cn kimi.com qianfan.baidubce.com api.stepfun.com hunyuan.ap-guangzhou.tencentcloudapi.com hunyuan.tencentcloudapi.com',
     'Foreign Direct': CN_PAY, 'Apple Pay': CN_PAY, 'Apple': CN_PAY,
 }
 FORBIDDEN = {
@@ -209,7 +209,7 @@ def verify_apple_pay(scopes, apple_cn):
 
 
 def verify_services(scopes, rows, facts, apple_cn):
-    from build import MERGED_SOURCE_TO_OUTPUT, OUTPUT_NAME
+    from build import AI_SOURCES, MERGED_SOURCE_TO_OUTPUT, OUTPUT_NAME
     for group, required in ((REQUIRED, True), (FORBIDDEN, False)):
         for name, hosts in group.items():
             for host in hosts.split():
@@ -219,7 +219,7 @@ def verify_services(scopes, rows, facts, apple_cn):
         for raw in item['hosts']:
             host = raw.removeprefix('+.')
             kind = 'suffix' if host != raw else 'exact'
-            if (item['scope'] in {'mainland', 'shared'} and item['name'] not in MERGED_SOURCE_TO_OUTPUT
+            if (item['scope'] in {'mainland', 'shared'} and item['name'] not in AI_SOURCES
                     and _current_covers('exact', host, scopes['AI Intl'])):
                 raise ValueError(f'AI Intl includes a {item["scope"]} endpoint: {host}')
             for target in (item['name'], item['category']):

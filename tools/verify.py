@@ -1,7 +1,7 @@
 from __future__ import annotations
 import json, re, sys, hashlib
 from pathlib import Path
-from build import ROOT, STATE, CLIENTS, OUTPUT_MERGES, MERGED_SOURCE_TO_OUTPUT, compact, safe_name, ancestors, digest_rules, FORMAT_VERSION, valid_host
+from build import ROOT, STATE, CLIENTS, OUTPUT_MERGES, MERGE_CATEGORIES, MERGED_SOURCE_TO_OUTPUT, compact, safe_name, ancestors, digest_rules, FORMAT_VERSION, valid_host
 
 
 def fail(message): raise RuntimeError(message)
@@ -43,38 +43,46 @@ def verify_direct(payload, national):
         fail('China domains differ from China-Native + Foreign Direct')
 
 
-def verify_ai_merges(rows, expected, payload, blockers, business_domains):
+def verify_output_merges(rows, expected, payload, blockers, business_domains):
     from review import protected_dns
     dead_path = STATE / 'dead.jsonl'
     dead = {json.loads(line)['domain'] for line in dead_path.read_text('utf-8').splitlines() if line.strip()} if dead_path.exists() else set()
     dead.difference_update(protected_dns() | business_domains)
     inputs = {r['name']: r for r in rows if r['name'] in MERGED_SOURCE_TO_OUTPUT}
     from classification_guard import _current_covers
-    intl = payload('AI Intl')
-    intl_scope = {('exact', d) for d in intl.get('domain', ())} | {('suffix', d) for d in intl.get('domain_suffix', ())}
+    def scope(name):
+        rule = payload(name)
+        return {(kind, v) for kind, key in (('exact', 'domain'), ('suffix', 'domain_suffix'))
+                for v in rule.get(key, ())}
+
+    communication = scope('Communication')
     for name, sources in OUTPUT_MERGES.items():
+        category = MERGE_CATEGORIES[name]
+        group = scope(category)
         built = expected[name]
-        if built.get('merged_from') != list(sources) or built['categories'] != ['AI Intl']:
+        if built.get('merged_from') != list(sources) or built['categories'] != [category]:
             fail(f'{name}: incorrect sources or category')
         exact, suffix, actions = set(), set(), {}
         for source in sources:
             item = inputs[source]
-            action = 'direct' if source == 'Tencent Hunyuan' else 'proxy'
+            action = 'direct' if source in {'Tencent Hunyuan', 'Baidu Wenxin'} else 'proxy'
             for key, values in [('exact', exact), ('suffix', suffix)]:
                 for host in item[key] - dead:
                     if any(group.declared_match(host, suffix=key == 'suffix') and not (
                             label == 'Ads' and business_domains.intersection([host, *ancestors(host)]))
                            for label, group in blockers.items()):
                         continue
-                    if not _current_covers(key, host, intl_scope):
-                        fail(f'{source}: AI Intl scope mismatch for {host}')
+                    if not _current_covers(key, host, group):
+                        fail(f'{source}: {category} scope mismatch for {host}')
+                    if source == 'Facebook Messenger' and not _current_covers(key, host, communication):
+                        fail(f'Communication no longer covers Messenger: {host}')
                     values.add(host)
                     actions[host] = action
             for cidr in item.get('ip_cidr', ()):
                 actions[cidr] = action
         rule = payload(name)
-        if set(rule.get('ip_cidr', ())) - set(intl.get('ip_cidr', ())):
-            fail(f'{name}: AI Intl is missing IP ranges')
+        if set(rule.get('ip_cidr', ())) - set(payload(category).get('ip_cidr', ())):
+            fail(f'{name}: {category} is missing IP ranges')
         ex, su = compact(exact, suffix)
         if (ex, su) != (sorted(rule.get('domain', [])), sorted(rule.get('domain_suffix', []))):
             fail(f'{name}: output differs from the filtered source union')
@@ -137,7 +145,7 @@ def main():
     report_policies={domain:entry.get('policy') for domain,entry in business_report.get('routing_decisions',{}).items()}
     if set(qx_policies)!=business_domains or qx_policies!=report_policies: fail('Business routing decisions disagree with source/audit report')
     verify_business_order(qx_policies)
-    verify_ai_merges(platform_rows, expected, payload, blockers, business_domains)
+    verify_output_merges(platform_rows, expected, payload, blockers, business_domains)
     for outname in sorted(wanted_names | {BUSINESS_ALLOW, 'DNS Intl', 'DoT', *ROUTES}):
         safe=safe_name(outname)
         built=expected.get(outname)

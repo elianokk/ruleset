@@ -65,6 +65,7 @@ def attribute_sources(base, upstream):
         raise BuildError('Cannot recover GeoSite attributes from malformed V2Fly sources')
     mapping = {'CHINA': ['geolocation-cn'], 'CHINA-NATIVE': ['geolocation-cn'],
                'ADS': ['category-ads'], 'TELEMETRY': ['category-telemetry'],
+               'FACEBOOK': ['facebook', 'messenger'],
                'AI-INTL': ['category-ai-!cn'], 'GOOGLE-AI': ['google-deepmind'],
                'GAMES-INTL': ['category-games-!cn'], 'SOCIAL-INTL': ['category-social-media-!cn'],
                'MEDIA-INTL': ['category-entertainment', 'category-entertainment-ru'],

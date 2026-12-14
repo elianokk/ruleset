@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 394
+# Updated: 2026/12/14
+# Rule Count: 398
 
 host,fbcdn-a.akamaihd.net,proxy
 host-suffix,aboutfacebook.com,proxy
@@ -285,6 +285,7 @@ host-suffix,fbidb.io,proxy
 host-suffix,fbinc.com,proxy
 host-suffix,fbinnovation.com,proxy
 host-suffix,fbmarketing.com,proxy
+host-suffix,fbmessenger.com,proxy
 host-suffix,fbreg.com,proxy
 host-suffix,fbrpms.com,proxy
 host-suffix,fbsbx.com,proxy
@@ -365,11 +366,14 @@ host-suffix,klik.me,proxy
 host-suffix,liverail.com,proxy
 host-suffix,liverail.tv,proxy
 host-suffix,login-account.net,proxy
+host-suffix,m.me,proxy
 host-suffix,markzuckerberg.com,proxy
+host-suffix,messenger.com,proxy
 host-suffix,midentsolutions.com,proxy
 host-suffix,mobilefacebook.com,proxy
 host-suffix,moneywithfacebook.com,proxy
 host-suffix,myfbfans.com,proxy
+host-suffix,nbabot.net,proxy
 host-suffix,newsfeed.com,proxy
 host-suffix,nextstop.com,proxy
 host-suffix,online-deals.net,proxy

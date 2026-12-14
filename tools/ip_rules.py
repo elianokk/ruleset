@@ -409,7 +409,7 @@ def load_platform_cidrs(*, offline=False, sources=PLATFORM_SOURCES):
 
 def attach_platform_cidrs(rows, by_platform):
     from review import apply_ips
-    from build import INTL_CATEGORIES, FUNCTIONAL_CATEGORIES, PROXY_CATEGORIES, BUSINESS_CATALOG, MERGED_SOURCE_TO_OUTPUT
+    from build import INTL_CATEGORIES, FUNCTIONAL_CATEGORIES, PROXY_CATEGORIES, BUSINESS_CATALOG, AI_SOURCES
     from dns_policy import DNS_IPS, PUBLIC_RESOLVERS
     apply_ips(rows)
     by_name = {row['name']: row for row in rows}
@@ -426,7 +426,7 @@ def attach_platform_cidrs(rows, by_platform):
             continue
         row = by_name.get(name)
         allowed = PROXY_CATEGORIES | {'Foreign Direct'}
-        if name in MERGED_SOURCE_TO_OUTPUT:
+        if name in AI_SOURCES:
             allowed.add('China-Native')
         if row is None or not allowed.intersection(row['categories']):
             raise BuildError(f'Platform IP source has no classified platform: {name}')
@@ -447,7 +447,7 @@ def attach_platform_cidrs(rows, by_platform):
         categories = set(member['categories'])
         if member['name'] in groups | direct | {'China'} or 'Brand Bundles' in categories:
             continue
-        if member['name'] in MERGED_SOURCE_TO_OUTPUT:
+        if member['name'] in AI_SOURCES:
             categories.add('AI Intl')
         for category in categories & (groups | direct):
             cidrs = member.get('ip_cidr', [])

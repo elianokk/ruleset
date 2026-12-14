@@ -36,9 +36,10 @@ def audit(scopes, brands, previous, dead, blockers=(), migrations=None):
         from service_policy import check_migrations
         losses = check_migrations(losses, domains, migrations, suffix='')
     missing = []
+    from build import published_members
     for brand in brands:
         name = brand['name']
-        for product in brand['products']:
+        for product in sorted(published_members(brand['products'])):
             if not scopes.get(product) or not scopes.get(name):
                 missing.append({'brand': name, 'product': product, 'reason': 'empty or missing'})
                 continue
@@ -51,7 +52,7 @@ def audit(scopes, brands, previous, dead, blockers=(), migrations=None):
         if scope:
             groups[frozenset(scope)].append(name)
     return {'direct_losses': losses, 'moved_to_blocking': moved, 'missing_products': missing,
-            'brands_checked': len(brands), 'products_checked': sum(len(b['products']) for b in brands),
+            'brands_checked': len(brands), 'products_checked': sum(len(published_members(b['products'])) for b in brands),
             'identical_subscriptions': [names for names in groups.values() if len(names) > 1],
             'status': 'blocked' if losses or missing else 'passed'}
 
@@ -61,7 +62,8 @@ def check_routing(directory):
     required = {
         'Zoom': {'zoom.com.cn'}, 'Zoom CN': {'zoom.com.cn'}, 'Apple': {'apple.com.cn', 'push.apple.com', 'beatsbydre.com', 'apps.apple.com', 'shazam.com'},
         'Amazon': {'twitch.tv'}, 'Microsoft': {'linkedin.com'}, 'Meta': {'messenger.com', 'm.me'},
-        'Communication': {'telegram.org', 'whatsapp.com', 'discord.com', 'slack.com', 'line.me', 'zoom.us', 'webex.com'},
+        'Facebook': {'facebook.com', 'fbcdn.net', 'messenger.com', 'm.me'},
+        'Communication': {'messenger.com', 'm.me', 'telegram.org', 'whatsapp.com', 'discord.com', 'slack.com', 'line.me', 'zoom.us', 'webex.com'},
         'Gitlab': {'gitlab-assets.oss-cn-hongkong.aliyuncs.com'},
         'China': {'airbnb.cn', 'miniso.com', 'aliyuncs.com'},
         'China-Native': {'airbnb.cn', 'miniso.com', 'aliyuncs.com'},
@@ -78,7 +80,7 @@ def check_routing(directory):
         'Google AI': {'www.google.com', 'oauth2.googleapis.com', 'storage.googleapis.com', 'gemini.com'},
         'YouTube Music': {'www.youtube.com', 'youtubei.googleapis.com', 'play.google.com', 'r1.googlevideo.com'},
         'NVIDIA': {'huggingface.co'}, 'Cloudflare': {'workers.dev', 'pages.dev', 'r2.dev'},
-        'Communication': {'ton.org', 'toncenter.com'}, 'Apple': {'unrelated.akadns.net'},
+        'Communication': {'ton.org', 'toncenter.com', 'facebook.com', 'fbcdn.net'}, 'Apple': {'unrelated.akadns.net'},
         'E-commerce': {'airbnb.cn', 'miniso.com'}, 'ByteDance': {'tiktok.com'},
     }
     scopes = read_scopes(directory, required.keys() | excluded.keys())

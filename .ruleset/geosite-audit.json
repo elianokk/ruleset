@@ -731,16 +731,16 @@
     },
     "AI-INTL": {
       "upstream": "CATEGORY-AI-!CN",
-      "local_records": 390,
+      "local_records": 391,
       "upstream_records": 238,
       "upstream_only": 15,
       "upstream_decisions": {
         "already_in_ads": 6,
         "review_only": 9
       },
-      "local_only": 167,
+      "local_only": 168,
       "local_decisions": {
-        "retain_local": 167
+        "retain_local": 168
       }
     },
     "GOOGLE": {
@@ -1568,5 +1568,5 @@
     }
   },
   "details": "geosite-differences.tsv.gz",
-  "tsv_sha256": "0bd83255ae0067dbfda7d773f05dcd6eaf39a43e9e782d2afba66bfe2978c3e8"
+  "tsv_sha256": "46db78831b2b20fbe854e470df6e6869e66e347c70e487958e1e99543868453a"
 }

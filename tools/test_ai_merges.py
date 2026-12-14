@@ -1,6 +1,6 @@
 import unittest
 
-from build import BuildError, OUTPUT_MERGES, merge_output_rows, render_for_client
+from build import AI_MERGES, BuildError, MERGE_CATEGORIES, OUTPUT_MERGES, merge_output_rows, render_for_client
 
 
 class AiMergeTests(unittest.TestCase):
@@ -10,7 +10,9 @@ class AiMergeTests(unittest.TestCase):
         for sources in OUTPUT_MERGES.values():
             for name in sources:
                 i = len(self.rows) + 1
-                category = 'China-Native' if name == 'Tencent Hunyuan' else 'AI Intl'
+                category = 'China-Native' if name in {'Tencent Hunyuan', 'Baidu Wenxin'} else 'AI Intl'
+                if name.startswith('Facebook'):
+                    category = 'Social Intl'
                 if name in {'Kling AI', 'Kling AI Media', 'Tencent Hunyuan Shared', 'Baidu ERNIE', 'ByteDance Seed'}:
                     category = 'Standalone'
                 self.rows[name] = {'name': name, 'output_name': name, 'categories': [category],
@@ -21,7 +23,8 @@ class AiMergeTests(unittest.TestCase):
         return {row['name']: row for row in merge_output_rows(list(self.rows.values()))}
 
     def test_ai_intl_covers_the_full_union_and_preserves_other_members(self):
-        expected = {key: {value for r in self.rows.values() for value in r[key]}
+        inputs = ['AI Intl', *(s for sources in AI_MERGES.values() for s in sources)]
+        expected = {key: {value for n in inputs for value in self.rows[n][key]}
                     for key in ('exact', 'suffix', 'ip_cidr')}
         merged = self.merge()
         self.assertEqual(set(merged), {*OUTPUT_MERGES, 'AI Intl'})
@@ -32,9 +35,28 @@ class AiMergeTests(unittest.TestCase):
         for name, sources in OUTPUT_MERGES.items():
             row = merged[name]
             self.assertEqual(row['merged_from'], list(sources))
-            self.assertEqual(row['categories'], ['AI Intl'])
+            self.assertEqual(row['categories'], [MERGE_CATEGORIES[name]])
             for key in ('exact', 'suffix', 'ip_cidr'):
                 self.assertEqual(row[key], {value for src in sources for value in self.rows[src][key]})
+
+    def test_facebook_publishes_messenger_without_broadening_communication(self):
+        self.rows['Communication'] = dict(self.rows['Facebook Messenger'], name='Communication',
+                                          output_name='Communication', categories=['Communication'])
+        merged = self.merge()
+        self.assertNotIn('Facebook Messenger', merged)
+        self.assertEqual(merged['Facebook']['categories'], ['Social Intl'])
+        for key in ('exact', 'suffix', 'ip_cidr'):
+            self.assertEqual(merged['Communication'][key], self.rows['Facebook Messenger'][key])
+            self.assertFalse(merged['Facebook'][key] & merged['AI Intl'][key])
+
+    def test_wenxin_keeps_direct_policy_in_baidu_ai_only(self):
+        merged = self.merge()
+        self.assertNotIn('Baidu Wenxin', merged)
+        for domain in self.rows['Baidu Wenxin']['suffix']:
+            self.assertIn(domain, merged['AI Intl']['suffix'])
+            self.assertEqual(merged['Baidu AI']['qx_domain_policies'][domain], 'direct')
+        for domain in self.rows['Baidu ERNIE']['exact']:
+            self.assertEqual(merged['Baidu AI']['qx_domain_policies'][domain], 'proxy')
 
     def test_unrelated_shared_or_direct_rules_stay_out(self):
         for name in ('DeepSeek Global', 'China-Native'):

@@ -90,8 +90,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "AI Intl": {
-      "sha256": "e8cdf10557c5c628b88df73c8753f6c48010330ee6ba17ad88cd002e0191f0d5",
-      "updated_at_utc": "2026-12-14T09:43:38.712275+00:00"
+      "sha256": "148f7dc32feb00d552e6fccdf91c3e89a53fb3788435e291e4b7fdc0cb2ab5d8",
+      "updated_at_utc": "2026-12-14T11:52:14.350056+00:00"
     },
     "AJ Bell": {
       "sha256": "20a777a5f810b210bc6b3d3d684d462f019c781f3a4dfb2772a718697dca2dc6",
@@ -532,10 +532,6 @@
     "Baidu Qianfan": {
       "sha256": "72052eb7676136a68f65e703df632cd40a1ad79612deff0c8d7b44546c4643e8",
       "updated_at_utc": "2026-12-14T01:52:47.160528+00:00"
-    },
-    "Baidu Wenxin": {
-      "sha256": "1a33f9c9860b4b491d90978d6377697aaf7cf97d1fcd6908c4cbc86e73133443",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Bamtech": {
       "sha256": "06c88fc4e671ab4926e92133c0601131db441b34b2eba58edf751564cb8ede20",
@@ -1565,16 +1561,8 @@
       "sha256": "ad8dd6f7a234e1839bc624f84f5e9c442a09403516ed2191629e3e15c1de29b5",
       "updated_at_utc": "2026-12-13T13:04:09.268455+00:00"
     },
-    "Facebook": {
-      "sha256": "1c7d2e6415142404b14455f19040646b214514f34c7a63a6048bc13d412579ab",
-      "updated_at_utc": "2026-12-11T06:07:40+00:00"
-    },
     "Facebook Dev": {
       "sha256": "39ea26c1f53df289ce7e1e866c4a671dce11071453911a231afa51f3c255b3cc",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
-    },
-    "Facebook Messenger": {
-      "sha256": "663b037d469cbc77fd0c87baa92b221b4a172d87a4b3ae9106868a05f4052e9a",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Falungong": {
@@ -6078,12 +6066,16 @@
       "updated_at_utc": "2026-12-14T08:27:53.031715+00:00"
     },
     "Baidu AI": {
-      "sha256": "d12d8676dc36afed8b4be3eca149e92fb654c3d3febf0c444498648c7584057b",
-      "updated_at_utc": "2026-12-14T08:27:53.031715+00:00"
+      "sha256": "1449817e36766e994220f18b2503ffc2c287e5b04cff65b26cef2811c3606c25",
+      "updated_at_utc": "2026-12-14T11:52:14.350056+00:00"
     },
     "Kling AI": {
       "sha256": "cc661f9f95f647d441f3e35495f482c13b842ef80a8702c79c7bc64690cd1923",
       "updated_at_utc": "2026-12-14T08:27:53.031715+00:00"
+    },
+    "Facebook": {
+      "sha256": "1956505868a5243e220254eeb31dd3b8cc2eeb4a8ff7bc1a7f550a7afbea04a3",
+      "updated_at_utc": "2026-12-14T11:52:14.350056+00:00"
     },
     "APNs": {
       "sha256": "87bce031b635744fa79f7a4a175afe60e2ecb6098b768cd35627893abce10862",
