@@ -12,14 +12,13 @@
 <p align="center"><a href="#intl">八类汇总</a>　&ensp;<a href="#brands">品牌</a>　&ensp;<a href="#business">业务用途</a>　&ensp;<a href="#blocking">放行与拦截</a>　　　　<a href="#direct">直连</a>　&ensp;<a href="#network">网络与 DNS</a>　&ensp;<a href="#geo">Geo</a>　&ensp;<a href="#icons">图标</a></p>
 
 > [!NOTE]
-> 订阅链接均是原始链接，右键复制即可。<br>
 > 广告过滤（Ads）规则不完整，建议用其他过滤规则。
 
 <a name="clients"></a>
 
 ## 📱 选择客户端
 
-点击图标查看对应客户端的全部规则。手机上可长按表格中的格式名复制订阅链接。
+点击图标查看对应客户端的全部规则。订阅链接均是原始链接，右键复制即可。
 
 <div align="center">
 <table>
@@ -38,7 +37,7 @@
 </table>
 </div>
 
-<p align="center"><sub><b>DOM</b> 域名 · <b>IP</b> 网段 · <b>SRS / JSON</b> 二选一　<a href="docs/COMPATIBILITY.md">格式说明</a> · <a href="docs/IP-COVERAGE.md">IP 覆盖</a></sub></p>
+<p align="center"><sub><b>DOM</b> 域名 · <b>IP</b> 网段 · <a href="docs/COMPATIBILITY.md">格式说明</a> · <a href="docs/IP-COVERAGE.md">IP 覆盖</a></sub></p>
 
 <a name="intl"></a>
 
@@ -347,7 +346,6 @@
 
 **Business Allow** 是业务名单，用于保障广告主后台、支付、登录等功能正常运行。**Ads** 已包含名单中的全部域名及其子域。如果启用 Ads 后这些功能受到影响，请把 **Business Allow** 放在 **Ads** 前，按业务需要选择直连或代理。
 
-Quantumult X 的 Business Allow 文件已为各项业务分别指定直连或代理。
 
 | 规则 | 条数 | <img src="icons/Mihomo.png" width="22" height="22" alt=""><br><sub>Mihomo</sub> | <img src="icons/Stash.png" width="22" height="22" alt=""><br><sub>Stash</sub> | <img src="icons/Surge%205.png" width="22" height="22" alt=""><br><sub>Surge</sub> | <img src="icons/Loon.png" width="22" height="22" alt=""><br><sub>Loon</sub> | <img src="icons/Quantumult%20X.png" width="22" height="22" alt=""><br><sub>Quantumult X</sub> | <img src="icons/Egern.png" width="22" height="22" alt=""><br><sub>Egern</sub> | <img src="icons/Shadowrocket.png" width="22" height="22" alt=""><br><sub>Shadowrocket</sub> | <img src="icons/sing-box%20MT.png" width="22" height="22" alt=""><br><sub>sing-box</sub> |
 | :--- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |

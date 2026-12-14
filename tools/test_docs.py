@@ -125,8 +125,11 @@ class HomepageDocumentationTests(unittest.TestCase):
         self.assertEqual(re.findall(r'href="#(\w+)"', nav), anchors)
         for anchor in anchors:
             self.assertEqual(text.count(f'<a name="{anchor}"></a>'), 1)
-        self.assertIn(nav + '\n\n> [!NOTE]\n> 订阅链接均是原始链接，右键复制即可。<br>\n'
-                      '> 广告过滤（Ads）规则不完整，建议用其他过滤规则。', text)
+        self.assertIn(nav + '\n\n> [!NOTE]\n> 广告过滤（Ads）规则不完整，建议用其他过滤规则。', text)
+        self.assertIn('点击图标查看对应客户端的全部规则。订阅链接均是原始链接，右键复制即可。', text)
+        self.assertNotIn('> 订阅链接均是原始链接，右键复制即可。<br>', text)
+        self.assertNotIn('<b>SRS / JSON</b> 二选一', text)
+        self.assertNotIn('Quantumult X 的 Business Allow 文件已为各项业务分别指定直连或代理。', text)
         self.assertIn('<sub>1,098 枚图标', text)
         for icon in ('YouTube', 'ChatGPT'):
             self.assertIn(f'src="icons/{icon}.png"', text)

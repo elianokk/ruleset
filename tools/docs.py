@@ -372,18 +372,17 @@ def homepage(build, icon_count):
 <p align="center"><a href="#intl">八类汇总</a>　&ensp;<a href="#brands">品牌</a>　&ensp;<a href="#business">业务用途</a>　&ensp;<a href="#blocking">放行与拦截</a>　　　　<a href="#direct">直连</a>　&ensp;<a href="#network">网络与 DNS</a>　&ensp;<a href="#geo">Geo</a>　&ensp;<a href="#icons">图标</a></p>
 
 > [!NOTE]
-> 订阅链接均是原始链接，右键复制即可。<br>
 > 广告过滤（Ads）规则不完整，建议用其他过滤规则。
 
 <a name="clients"></a>
 
 ## 📱 选择客户端
 
-点击图标查看对应客户端的全部规则。手机上可长按表格中的格式名复制订阅链接。
+点击图标查看对应客户端的全部规则。订阅链接均是原始链接，右键复制即可。
 
 {client_grid()}
 
-<p align="center"><sub><b>DOM</b> 域名 · <b>IP</b> 网段 · <b>SRS / JSON</b> 二选一　<a href="docs/COMPATIBILITY.md">格式说明</a> · <a href="docs/IP-COVERAGE.md">IP 覆盖</a></sub></p>
+<p align="center"><sub><b>DOM</b> 域名 · <b>IP</b> 网段 · <a href="docs/COMPATIBILITY.md">格式说明</a> · <a href="docs/IP-COVERAGE.md">IP 覆盖</a></sub></p>
 
 <a name="intl"></a>
 
@@ -465,7 +464,6 @@ def homepage(build, icon_count):
 
 {ALLOW_GUIDE}
 
-Quantumult X 的 Business Allow 文件已为各项业务分别指定直连或代理。
 
 {subscriptions(['Business Allow', 'Ads', 'Privacy'])}
 
