@@ -23,7 +23,7 @@ const ruleURL = id => id === 'Ads' ? ADS_URL : ROOT + 'Mihomo/' + encodeURICompo
 // SERVICES 决定面板顺序。每行依次为组名、图标、域名名单、可选的 IP 名单。
 const SERVICES = [
   ["国际AI",     "ChatGPT",        "AI Intl",        "AI Intl-IP"],
-  ["Apple 推送", "Push",           "APNs",           "APNs-IP"],
+  ["APNs", "Push",           "APNs",           "APNs-IP"],
   ["Apple",      "Apple",          "Apple",          "Apple-IP"],
   ["Google",     "Google",         "Google",         "Google-IP"],
   ["国际媒体",   "YouTube",        "Media Intl"],
