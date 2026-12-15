@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 2
+
+domain_suffix_set:
+  - techpowerup.com
+  - tpucdn.com

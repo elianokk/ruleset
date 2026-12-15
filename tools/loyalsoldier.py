@@ -15,7 +15,7 @@ LATEST = f'https://api.github.com/repos/{REPO}/releases/latest'
 DIRECTORY = CACHE / 'loyalsoldier-geosite'
 MINIMUM = {'CN': 80000, 'CATEGORY-ADS-ALL': 150000, 'GFW': 3000,
            'GEOLOCATION-!CN': 20000, 'CATEGORY-AI-!CN': 150}
-BRANDS = {item['name'].upper(): item['source_tag'].upper() for item in BUSINESS_CATALOG['brands']}
+BRANDS = {item['name'].replace(' ', '-').upper(): item['source_tag'].upper() for item in BUSINESS_CATALOG['brands']}
 MAX_BYTES = 32_000_000
 
 

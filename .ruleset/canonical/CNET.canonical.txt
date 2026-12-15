@@ -1,0 +1,4 @@
+DOMAIN,www.cnet.co.kr
+DOMAIN,www.cnet.de
+DOMAIN,www.cnetfrance.fr
+DOMAIN-SUFFIX,cnet.com

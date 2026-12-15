@@ -1492,9 +1492,13 @@
   {
     "source_tag": "blender",
     "upstream_records": 3,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Blender"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "blizzard",
@@ -1577,9 +1581,13 @@
   {
     "source_tag": "bmw",
     "upstream_records": 515,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "BMW"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "boboporn",
@@ -1722,9 +1730,13 @@
   {
     "source_tag": "bridgestone",
     "upstream_records": 98,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Bridgestone"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "brightcove",
@@ -6452,14 +6464,11 @@
   {
     "source_tag": "icloud",
     "upstream_records": 53,
-    "categories": [
-      "Brand Services"
-    ],
+    "categories": [],
     "output_names": [
-      "Apple CN",
-      "iCloud"
+      "Apple CN"
     ],
-    "disposition": "generated-fine-detail"
+    "disposition": "foreign-direct-selector"
   },
   {
     "source_tag": "icloudprivaterelay",
@@ -7222,9 +7231,13 @@
   {
     "source_tag": "khanacademy",
     "upstream_records": 2,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Khan Academy"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "kick",
@@ -7884,9 +7897,13 @@
   {
     "source_tag": "logitech",
     "upstream_records": 13,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Logitech"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "londonreal",
@@ -10425,9 +10442,13 @@
   {
     "source_tag": "razer",
     "upstream_records": 9,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Razer"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "rb",
@@ -12876,9 +12897,13 @@
   {
     "source_tag": "udemy",
     "upstream_records": 2,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Udemy"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "udn",
@@ -13039,9 +13064,13 @@
   {
     "source_tag": "vercel",
     "upstream_records": 27,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Vercel"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "verisign",
@@ -13232,9 +13261,13 @@
   {
     "source_tag": "volvo",
     "upstream_records": 211,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Volvo"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "voxmedia",
@@ -14237,9 +14270,13 @@
   {
     "source_tag": "zendesk",
     "upstream_records": 6,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Zendesk"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "zeplin",
@@ -14316,16 +14353,24 @@
   {
     "source_tag": "zotero",
     "upstream_records": 1,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Zotero"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "zscaler",
     "upstream_records": 17,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Zscaler"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "zte",

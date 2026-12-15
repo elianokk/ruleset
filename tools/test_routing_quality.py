@@ -122,6 +122,64 @@ class RoutingQualityTests(unittest.TestCase):
         result = classify_upstream(base, upstream, list(upstream))
         self.assertEqual(result['counts'], {'full': 1, 'partial': 1, 'none': 1, 'empty': 1})
 
+    def test_gap_reasons_do_not_double_count_business_or_managed_hosts(self):
+        business, managed = (2, 'pay.example'), (3, 'direct.example')
+        base = {'A': set(), 'ADS': {business, managed}, 'BUSINESS-ALLOW': {business},
+                'CHINA': {managed}, 'PRIVACY': {(2, 'metrics.example')}}
+        remote = {'A': {business, managed, (3, 'api.metrics.example'), (1, 'pay.example')}}
+        result = classify_upstream(base, remote, [], managed={'direct.example'})
+        self.assertEqual(result['gap_counts'], {'business': 1, 'managed': 1, 'blocked': 1, 'pattern': 1})
+        self.assertNotIn('direct.example', str(result['gaps']))
+        self.assertEqual(result['same_name']['A']['covered'], 0)
+
+    def test_gap_distinguishes_exact_other_coverage_and_shared_tenants(self):
+        local = {'A': {(3, 'api.one.test')}, 'B': {(3, 'other.test'), (2, 'region.test')},
+                 'CHINA': {(2, 'region.test')}}
+        remote = {'A': {(2, 'one.test'), (2, 'other.test'), (3, 'other.test'), (2, 'sc.com'),
+                        (2, 'workers.dev'), (3, 'main.region.test'), (2, 'notone.test')}}
+        self.assertEqual(classify_upstream(local, remote, [])['gap_counts'], {
+            'narrower': 1, 'limited_elsewhere': 1, 'other': 1, 'shared_region': 1,
+            'tenant': 1, 'regional': 1, 'open': 1})
+        for root in ('pages.dev', 'r2.dev', 'bitbucket.io', 'workers.dev', 'trycloudflare.com'):
+            with self.assertRaisesRegex(BuildError, 'unreviewed'):
+                quality_report.check_shared({'Other': {('suffix', root)}})
+
+    def test_retirements_and_brand_decisions_stay_in_their_group_and_kind(self):
+        remote = {n: {(2, 'workplace.com'), (2, 'mini.test'), (3, 'mini.test')}
+                  for n in ('FACEBOOK', 'MINI', 'BMW', 'OTHER')}
+        reviews = {('BMW', 'mini', 'domain', 'mini.test', ()): ({'decision': 'deferred'}, [])}
+        result = classify_upstream(dict.fromkeys(remote, set()), remote, [], reviews=reviews)
+        self.assertEqual(result['gap_counts'], {'retired': 1, 'deferred': 2, 'open': 9})
+        self.assertEqual(result['gaps']['MINI']['deferred'], ['suffix:mini.test'])
+
+    def test_new_lookalikes_held_without_reclassifying_existing_hosts(self):
+        for value in ('lnstagram-help.test', 'wwwfacebook.test', 'paypal-security.test',
+                      'instagramtakiphilesi.test', 'igoogle.com'):
+            previous = {'Facebook.canonical.txt': {('suffix', value)}}
+            facts = {'Facebook': [fact(value, 'suffix')], 'Meta': [fact(value, 'suffix')]}
+            held = quarantine(facts, previous, {}, [])
+            self.assertEqual(len(held), 1)
+            self.assertEqual(held[0][0], 'Meta')
+            self.assertTrue(facts['Facebook'])
+        for value in ('www.facebook.com', 'static.cdninstagram.com', 'api-m.paypal.com', 'security.example'):
+            self.assertIsNone(risk(value))
+
+    def test_payment_sandbox_and_production_cannot_be_widened(self):
+        endpoints = {('exact', 'payments.' + env + 'braintree-api.com') for env in ('', 'sandbox.')}
+        scopes = {name: set(endpoints) for name in ('Braintree', 'PayPal', 'Payments Intl')}
+        scopes.update({'Banks': set(), 'PayPal CN': set(), 'Facebook': set(),
+                       'Ads': {('suffix', 'facebookads.com'), ('suffix', 'graph.instagram.com')}})
+        for name in ('Privacy', 'Telemetry'):
+            scopes[name] = {('suffix', 'paypalbeacon.com')}
+        for name in ('Business Allow', 'Instagram', 'Meta', 'Social Intl'):
+            scopes[name] = {('suffix', 'graph.instagram.com')}
+        quality_report.check_payment_and_social(scopes)
+        for name, value in [('Banks', 'sc.com'), ('PayPal', 'braintree-api.com'),
+                            ('Braintree', 'payments.sandbox.braintree-api.com'), ('Facebook', 'facebookads.com'),
+                            ('Payments Intl', 'paypalbeacon.com')]:
+            with self.subTest(name=name), self.assertRaises(BuildError):
+                quality_report.check_payment_and_social({**scopes, name: scopes[name] | {('suffix', value)}})
+
     def test_verification_rejects_stale_report_without_repairing_it(self):
         with tempfile.TemporaryDirectory() as folder, patch.object(quality_report, 'audit', return_value={}), \
                 patch.object(quality_report, 'markdown', return_value=b'expected'), \
@@ -201,3 +259,57 @@ class OwnershipChecks(unittest.TestCase):
                          ('121.53.90.7', '121.53.90.1'), ('outbound-ip', 'retired')]:
             with self.subTest(change=new), self.assertRaises(BuildError):
                 kakao_destinations(page.replace(old, new))
+
+
+class ProductScopeTests(unittest.TestCase):
+    def setUp(self):
+        self.scopes = {'Apple': {('suffix', 'alias.test')}, 'iCloud': set(), 'Apple Account': set()}
+        self.moves = {'iCloud': {'moves': {'+.alias.test': 'Apple'}}, 'Apple Account': {'moves': {}}}
+
+    def test_retained_root_needs_full_parent_scope_even_after_migration(self):
+        result = quality_report.apple_product_review(self.scopes, self.moves, set())
+        self.assertEqual(result['iCloud'], ['alias.test'])
+        for scope in (set(), {('exact', 'alias.test')}, {('suffix', 'test')}):
+            with self.subTest(scope=scope), self.assertRaisesRegex(BuildError, 'lost migrated'):
+                quality_report.apple_product_review({**self.scopes, 'Apple': scope}, self.moves, set())
+
+    def test_managed_alias_skips_review_but_product_drift_still_fails(self):
+        managed = {'alias.test'}
+        self.assertFalse(quality_report.apple_product_review(self.scopes, self.moves, managed)['iCloud'])
+        for service in ('iCloud', 'Apple Account'):
+            for rule in [('suffix', 'alias.test'), ('exact', 'api.alias.test'), ('suffix', 'test')]:
+                with self.subTest(service=service, rule=rule), self.assertRaisesRegex(BuildError, 'returned'):
+                    quality_report.apple_product_review({**self.scopes, service: {rule}}, self.moves, managed)
+
+    def test_matching_group_name_compares_only_its_own_rules(self):
+        remote = {'A': {(2, 'foo.test')}, 'B': {(2, 'foo.test')}, 'C': {(3, 'bar.foo.test')},
+                  'D': {(2, 'foo.test')}, 'E': {(2, 'foo.test')}, 'F': set()}
+        local = {'A': {(3, 'a.foo.test')}, 'B': {(3, 'nofoo.test')}, 'C': {(2, 'foo.test')},
+                 'D': {(3, 'foo.test')}, 'E': {(0, 'foo.test')}, 'F': set()}
+        result = classify_upstream(local, remote, [])
+        self.assertEqual(result['same_name_counts'], {'narrower': 2, 'none': 2, 'full': 1, 'empty': 1})
+        self.assertEqual(result['same_name']['A'], {'status': 'narrower', 'covered': 0, 'total': 1})
+        self.assertEqual(result['same_name']['B']['status'], 'none')
+        self.assertEqual(result['same_name']['C']['status'], 'full')
+
+    def test_workplace_retirement_only_removes_original_suffix(self):
+        from service_policy import retire_services
+        original = fact('workplace.com', 'suffix', 'facebook')
+        other = [fact('workplace.com', 'suffix', 'manual-review'), fact('workplace.com', 'exact', 'facebook'),
+                 fact('workplaceusecases.com', 'suffix', 'facebook')]
+        rules = {n: [original, *other] for n in ('Facebook', 'Meta', 'Social Intl', 'Other')}
+        retire_services(rules)
+        self.assertEqual(rules.pop('Other'), [original, *other])
+        for name, rows in rules.items():
+            self.assertEqual(rows, other, name)
+
+    def test_securities_domain_is_bound_to_source_match_and_route(self):
+        host = 'csco.com.cn'
+        facts = {n: [fact(host, 'suffix', 'category-securities-cn')] for n in ('China', 'China-Native', 'Cisco')}
+        facts['China'].append(fact(host, 'exact', 'category-securities-cn'))
+        facts['China-Native'].append(fact(host, 'suffix', 'other'))
+        held = quarantine(facts, {}, {}, [])
+        self.assertEqual(len(held), 3)
+        self.assertFalse(facts['Cisco'])
+        for name in ('China', 'China-Native'):
+            self.assertEqual(facts[name], [fact(host, 'suffix', 'category-securities-cn')])

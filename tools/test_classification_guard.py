@@ -1,9 +1,20 @@
 from pathlib import Path
 import unittest
-from classification_guard import find_unexplained_shrink, parse_canonical_lines
+from classification_guard import find_unexplained_shrink, parse_canonical_lines, pending_brand_entries
+from resolver import Source
+from tempfile import TemporaryDirectory
 
 
 class ClassificationGuardTests(unittest.TestCase):
+    def test_brand_review_skips_managed_hosts_even_with_tags_or_comments(self):
+        entries = ['Example.cn @cn', 'full:example.cn # secondary source',
+                   'api.example.cn', 'keyword:example.cn']
+        with TemporaryDirectory() as folder:
+            (Path(folder) / 'service').write_text('\n'.join(entries), encoding='utf8')
+            records = Source(folder).rules.values()
+        self.assertEqual(pending_brand_entries(records, {'example.cn'}), entries[2:])
+        self.assertEqual(pending_brand_entries(records, set()), sorted(entries))
+
     def test_preserves_match_type_when_comparing(self):
         self.assertEqual(
             parse_canonical_lines(['example.com', '+.example.org', '# comment']),

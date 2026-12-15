@@ -1,0 +1,4 @@
+DOMAIN,ka-cs-scratchpad-audio.s3.amazonaws.com
+DOMAIN-SUFFIX,kasandbox.org
+DOMAIN-SUFFIX,kastatic.org
+DOMAIN-SUFFIX,khanacademy.org

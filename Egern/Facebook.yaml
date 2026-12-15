@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 398
+# Updated: 2026/12/15
+# Rule Count: 396
 
 domain_set:
   - fbcdn-a.akamaihd.net
@@ -23,7 +23,6 @@ domain_suffix_set:
   - china-facebook.com
   - click-url.com
   - como-hackearfacebook.com
-  - crowdtangle.com
   - dacebook.com
   - dlfacebook.com
   - dotfacebook.com
@@ -395,7 +394,6 @@ domain_suffix_set:
   - toplayerserver.com
   - viewpointsfromfacebook.com
   - whyfacebook.com
-  - workplace.com
   - workplaceusecases.com
   - worldhack.com
   - www-facebook.com

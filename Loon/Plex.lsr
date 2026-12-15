@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 7
+
+DOMAIN,forums.plex.tv
+DOMAIN,images.plex.tv
+DOMAIN,provider-static.plex.tv
+DOMAIN,status.plex.tv
+DOMAIN,support.plex.tv
+DOMAIN,watch.plex.tv
+DOMAIN,www.plex.tv

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 53597
+# Rule Count: 53603
 
 domain_set:
   - 21vbc.com
@@ -33,6 +33,7 @@ domain_set:
   - cn.bing.net
   - cn.download.nvidia.com
   - cn.mm.bing.net
+  - cn.razerzone.com
   - cn.windowssearch.com
   - crl.apple.com
   - crl.pki.goog
@@ -113,9 +114,11 @@ domain_set:
   - time.xtracloud.net
   - updates.cdn-apple.com
   - valid.apple.com
+  - www.bridgestone.com.cn
   - www.nike.com.cn
   - www.paypal.cn
   - www.pearsonpte.com.cn
+  - www.volvotrucks.com.cn
   - xtratime.qcomgeo2.com
   - zchat.z.ai
 
@@ -6357,6 +6360,7 @@ domain_suffix_set:
   - bmtrip.com
   - bmv9.cn
   - bmw-rmi.com.cn
+  - bmw.com.cn
   - bmxskyy.com
   - bnah.com.cn
   - bnb.com.cn
@@ -24764,6 +24768,8 @@ domain_suffix_set:
   - loftygame.com
   - logink.cn
   - logiseasy.com
+  - logitech.com.cn
+  - logitechg.com.cn
   - logoko.com.cn
   - logomaker.com.cn
   - logoshejishi.com

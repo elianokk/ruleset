@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 16
+# Updated: 2026/12/15
+# Rule Count: 5
 
 domain_set:
   - account.apple.com
@@ -9,16 +9,3 @@ domain_set:
   - appleid.cdn-apple.com
   - gsa.apple.com
   - idmsa.apple.com
-
-domain_suffix_set:
-  - appleaccount.net
-  - appleid-applemx.com
-  - appleid-applemx.us
-  - appleid-iclou.com
-  - appleid-uk.us
-  - appleid.berlin
-  - appleid.com
-  - appleid.hamburg
-  - appleid.hk
-  - ids-apple.com
-  - myappleid.com

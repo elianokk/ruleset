@@ -55,7 +55,7 @@ jobs:
       PYTHONUNBUFFERED: '1'
     steps:
       - name: Checkout main branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           ref: main
           fetch-depth: 0
@@ -84,7 +84,7 @@ jobs:
           PY
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
           cache: pip
@@ -97,7 +97,7 @@ jobs:
       - name: Restore pinned compilers
         if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         id: compilers
-        uses: actions/cache@v4
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
         with:
           path: ${{ runner.temp }}/ruleset-bin
           key: ruleset-compilers-${{ runner.os }}-mihomo-1.19.34-sing-box-1.14.8-v1
@@ -136,7 +136,9 @@ jobs:
 
       - name: Synchronize traceable community sources and classify changes
         if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
-        run: python tools/sync.py
+        run: |
+          python tools/sync.py
+          echo "SOURCES_READY_AT=$(date --utc +%FT%TZ)" >> "$GITHUB_ENV"
 
       - name: Verify lifecycle and classification invariants
         if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true' && (github.event_name != 'workflow_dispatch' || inputs.run_checks)
@@ -167,6 +169,10 @@ jobs:
         if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         run: python tools/verify.py
 
+      - name: Compare with the previous verified publication
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
+        run: python tools/publication_changes.py
+
       - name: Record verified full refresh with the publication
         if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true' && (github.event_name != 'workflow_dispatch' || inputs.run_checks)
         env:
@@ -192,6 +198,7 @@ jobs:
           git commit -m 'chore: refresh rules, resources and persistent state'
           # A concurrent main update requires a fresh build against its policy.
           git push origin HEAD:main
+          echo "Published $(git rev-parse HEAD) at $(date --utc +%FT%TZ)" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Write run summary
         if: always()
@@ -258,9 +265,19 @@ jobs:
               lines += ['', '### Routing quality',
                         f"- Reviewed overlaps: {len(quality['overlaps'])}. Normal hosts checked: {len(quality['protection']['normal_hosts'])}.",
                         f"- Route checks: {len(quality['protection']['cases'])}. Shared tenants: {len(quality['protection']['shared_tenants'])}. Blocked child hosts: {len(quality['protection']['blocked_children'])}.",
-                        f"- Brand records awaiting review: {sum(quality['brand_pending'].values())}.",
+                        f"- Brand review vs registry: {quality['brand_review']['new']} new, {quality['brand_review']['changed']} changed, {quality['brand_review']['removed']} removed.",
+                        f"- Brand decisions: {quality['brand_review']['approved']} narrowed to {quality['brand_review']['exact_hosts']} exact hosts, {quality['brand_review']['limited']} kept narrow, {quality['brand_review']['covered']} covered, {quality['brand_review']['excluded']} excluded, {quality['brand_review']['deferred']} awaiting evidence.",
                         f"- Held source records: {len(quality['held'])}. Additional domestic names held for review: {len(quality['regional_quality_holds'])}.",
+                        f"- Upstream coverage by group: unmapped {quality['upstream']['counts']}, same name {quality['upstream']['same_name_counts']}.",
+                        f"- Apple aliases retained outside product subscriptions: {sum(map(len, quality['apple_brand_only'].values()))}. Additional iCloud reviews: {len(quality['icloud_usage_review'])}.",
                         f"- Existing names to review: {len(quality['review_candidates'])}. Subscription pairs sharing IP ranges: {len(quality['ip']['intersections'])}."]
+              delta = read_current('.ruleset/publication-changes.json')
+              if delta:
+                  lines += ['', '### Changes since the previous full publication',
+                            f"- Baseline: `{delta['baseline']}`. Changed subscriptions: {len(delta['rules'])}.",
+                            f"- New: {len(delta['added'])}. Removed: {len(delta['removed'])}. Large changes: {len(delta['large_changes'])}.",
+                            f"- Blocker-only entries across unmapped groups: {quality['upstream']['blocker_only']:,}.",
+                            '- Details: `.ruleset/publication-changes.json`']
               changes = audit['release_changes']
               lines += ['', '### GeoSite',
                         f"- Loyalsoldier: `{geo['tag']}` ({geo['mode']}). Brands compared: {audit['brands_checked']}.",
@@ -273,7 +290,8 @@ jobs:
               for warning in lifecycle.get('warnings', []):
                   lines.append(f'- **Warning** {warning}')
               lines += ['', '### Lifecycle',
-                        f"- Probed: {lifecycle.get('probed', 0)}; success: {lifecycle.get('outcomes', {}).get('success', 0)}; failure: {lifecycle.get('outcomes', {}).get('fail', 0)}; inconclusive: {lifecycle.get('outcomes', {}).get('inconclusive', 0)}",
+                        f"- DNS review: {lifecycle['tracked_domains']} domains. Skipped {lifecycle['managed_by_fastoo']} current fastoo entries.",
+                        f"- Probed: {lifecycle.get('probed', 0)}; success: {lifecycle.get('outcomes', {}).get('success', 0)}; failure: {lifecycle.get('outcomes', {}).get('fail', 0)}; inconclusive: {lifecycle.get('outcomes', {}).get('inconclusive', 0)}; NS only: {lifecycle.get('outcomes', {}).get('delegated', 0)}",
                         f"- Due: {lifecycle.get('due', 0)}; backlog: {lifecycle.get('backlog', 0)}; temporary: {lifecycle.get('temporary_records', 0)}; confirmed dead: {lifecycle.get('dead_records', 0)}; recovered: {lifecycle.get('recovered', 0)}",
                         f"- IP tracked: {lifecycle.get('tracked_ips', 0)}; IPs are probed only when an explicit service endpoint is registered; ICMP ping is not used."]
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:

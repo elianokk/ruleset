@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "dashboard.heroku.com",
+        "devcenter.heroku.com",
+        "help.heroku.com",
+        "id.heroku.com",
+        "signup.heroku.com",
+        "www.heroku.com",
+        "www.herokucdn.com"
+      ]
+    }
+  ]
+}

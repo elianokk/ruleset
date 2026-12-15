@@ -2,6 +2,10 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "payments.braintree-api.com",
+        "payments.sandbox.braintree-api.com"
+      ],
       "domain_suffix": [
         "braintreegateway.com",
         "braintreepayments.com"

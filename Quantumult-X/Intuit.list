@@ -1,11 +1,14 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 6
+# Rule Count: 9
 
 host-suffix,creditkarma.com,proxy
 host-suffix,intuit.ca,proxy
 host-suffix,intuit.com,proxy
+host-suffix,intuitbenefits.com,proxy
 host-suffix,intuitcdn.net,proxy
 host-suffix,mailchimp.com,proxy
+host-suffix,proseries.com,proxy
+host-suffix,quickbooks.com,proxy
 host-suffix,turbotax.com,proxy

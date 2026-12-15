@@ -1,10 +1,10 @@
 {
   "notifications": "paused",
-  "decisions": 21,
+  "decisions": 23,
   "counts": {
     "domain": {
-      "approve": 16,
-      "defer": 5,
+      "approve": 17,
+      "defer": 6,
       "reject": 0
     },
     "ip": {
@@ -489,6 +489,36 @@
         }
       ],
       "publication_status": "published"
+    },
+    {
+      "id": "service-cn.razerzone.com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "cn.razerzone.com",
+      "action": "approve",
+      "name": "Razer CN",
+      "category": "Foreign Direct",
+      "reviewed_at": "2026-12-15",
+      "evidence": [
+        "https://www.razer.com/",
+        "https://cn.razerzone.com/"
+      ],
+      "reason": "雷蛇中国站。全球站也使用 assets2.razerzone.com，只将中国站主机加入直连。",
+      "target_outputs": [
+        {
+          "name": "Razer CN",
+          "present": true
+        },
+        {
+          "name": "Foreign Direct",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
     }
   ],
   "deferred": [
@@ -557,12 +587,22 @@
       "name": "Duolingo CN",
       "reviewed_at": "2026-12-15",
       "reason": "国内补充名单中的根域没有公共 A 或 AAAA 记录。保留当前范围，未核实用途前不归入考试服务。"
+    },
+    {
+      "id": "review-udemylabs.com",
+      "kind": "domain",
+      "match": "suffix",
+      "value": "udemylabs.com",
+      "action": "defer",
+      "name": "Udemy",
+      "reviewed_at": "2026-12-15",
+      "reason": "本轮未能从官方支持文档或已锁定的上游分类核实该后缀的业务范围，暂缓收录。"
     }
   ],
   "rejected": [],
-  "event": "push",
-  "run_id": "49431390263",
-  "run_attempt": "1",
+  "event": "local",
+  "run_id": null,
+  "run_attempt": null,
   "category_ip_counts": {
     "AI Intl": 3,
     "Academic": 0,

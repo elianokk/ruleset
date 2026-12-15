@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 122
+# Updated: 2026/12/15
+# Rule Count: 134
 
 domain_set:
   - csis-prod.s3.amazonaws.com
@@ -90,6 +90,7 @@ domain_suffix_set:
   - itu.int
   - licensebuttons.net
   - listenbrainz.org
+  - mediawiki.org
   - messybrainz.org
   - metabrainz.org
   - mtt.org
@@ -124,6 +125,17 @@ domain_suffix_set:
   - w3.org
   - who.int
   - wi-fi.org
+  - wikibooks.org
+  - wikidata.org
+  - wikimedia.org
+  - wikimediafoundation.org
+  - wikinews.org
+  - wikipedia.org
+  - wikiquote.org
+  - wikisource.org
+  - wikiversity.org
+  - wikivoyage.org
+  - wiktionary.org
   - worldemojiawards.com
   - worldemojiday.com
   - wto.org

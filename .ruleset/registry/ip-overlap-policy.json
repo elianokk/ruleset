@@ -1,0 +1,410 @@
+[
+  {
+    "scope": "region",
+    "reason": "全国网段与外企直连共同组成 China。",
+    "within": [
+      "China-Native",
+      "Foreign Direct"
+    ],
+    "pairs": [
+      [
+        "China",
+        "China-Native"
+      ],
+      [
+        "China",
+        "Foreign Direct"
+      ]
+    ]
+  },
+  {
+    "scope": "region",
+    "reason": "Apple Pay 中国区网关同时属于 Apple、Apple Pay 和大陆网段。",
+    "within": [
+      "Apple CN"
+    ],
+    "pairs": [
+      [
+        "Apple",
+        "Apple CN"
+      ],
+      [
+        "Apple",
+        "China"
+      ],
+      [
+        "Apple",
+        "China-Native"
+      ],
+      [
+        "Apple",
+        "Foreign Direct"
+      ],
+      [
+        "Apple CN",
+        "Apple Pay"
+      ],
+      [
+        "Apple CN",
+        "China"
+      ],
+      [
+        "Apple CN",
+        "China-Native"
+      ],
+      [
+        "Apple CN",
+        "Foreign Direct"
+      ],
+      [
+        "Apple Pay",
+        "China"
+      ],
+      [
+        "Apple Pay",
+        "China-Native"
+      ],
+      [
+        "Apple Pay",
+        "Foreign Direct"
+      ],
+      [
+        "China-Native",
+        "Foreign Direct"
+      ]
+    ]
+  },
+  {
+    "scope": "region",
+    "reason": "Zoom 会议网段中部署于大陆的部分也由 Communication 收录。",
+    "within": [
+      "Zoom"
+    ],
+    "pairs": [
+      [
+        "China",
+        "Communication"
+      ],
+      [
+        "China",
+        "Zoom"
+      ],
+      [
+        "China-Native",
+        "Communication"
+      ],
+      [
+        "China-Native",
+        "Zoom"
+      ],
+      [
+        "Communication",
+        "Zoom"
+      ]
+    ]
+  },
+  {
+    "scope": "region",
+    "reason": "大陆解析器在两份直连订阅中都保留。",
+    "within": [
+      "DNS CN"
+    ],
+    "pairs": [
+      [
+        "China",
+        "DNS CN"
+      ],
+      [
+        "China-Native",
+        "DNS CN"
+      ]
+    ]
+  },
+  {
+    "scope": "shared",
+    "reason": "公共解析和加密 DNS 可共用地址，协议需由客户端指定。",
+    "within": [
+      "DNS Intl"
+    ],
+    "pairs": [
+      [
+        "Cloudflare",
+        "DNS Intl"
+      ],
+      [
+        "Cloudflare",
+        "DoH"
+      ],
+      [
+        "Cloudflare",
+        "DoT"
+      ],
+      [
+        "DNS Intl",
+        "DoH"
+      ],
+      [
+        "DNS Intl",
+        "DoT"
+      ],
+      [
+        "DNS Intl",
+        "Google"
+      ],
+      [
+        "DoH",
+        "DoT"
+      ],
+      [
+        "DoH",
+        "Google"
+      ],
+      [
+        "DoT",
+        "Google"
+      ]
+    ]
+  },
+  {
+    "scope": "shared",
+    "reason": "Telegram 同时归社交与通信。",
+    "within": [
+      "Telegram"
+    ],
+    "pairs": [
+      [
+        "Communication",
+        "Social Intl"
+      ],
+      [
+        "Communication",
+        "Telegram"
+      ],
+      [
+        "Social Intl",
+        "Telegram"
+      ]
+    ]
+  },
+  {
+    "scope": "shared",
+    "reason": "Stripe 同时归金融与支付。",
+    "within": [
+      "Stripe"
+    ],
+    "pairs": [
+      [
+        "Finance",
+        "Payments Intl"
+      ],
+      [
+        "Finance",
+        "Stripe"
+      ],
+      [
+        "Payments Intl",
+        "Stripe"
+      ]
+    ]
+  },
+  {
+    "scope": "product",
+    "reason": "境外 Apple Pay 网关同时归品牌和国际支付。",
+    "within": [
+      "Apple Pay Intl"
+    ],
+    "pairs": [
+      [
+        "Apple",
+        "Apple Pay Intl"
+      ],
+      [
+        "Apple",
+        "Payments Intl"
+      ],
+      [
+        "Apple Pay",
+        "Apple Pay Intl"
+      ],
+      [
+        "Apple Pay",
+        "Payments Intl"
+      ],
+      [
+        "Apple Pay Intl",
+        "Payments Intl"
+      ]
+    ]
+  },
+  {
+    "scope": "product",
+    "reason": "APNs 的服务地址由产品及其所属订阅共同收录。",
+    "within": [
+      "APNs"
+    ],
+    "pairs": [
+      [
+        "APNs",
+        "Apple"
+      ]
+    ]
+  },
+  {
+    "scope": "product",
+    "reason": "Anthropic 的服务地址由产品及其所属订阅共同收录。",
+    "within": [
+      "Anthropic"
+    ],
+    "pairs": [
+      [
+        "AI Intl",
+        "Anthropic"
+      ]
+    ]
+  },
+  {
+    "scope": "product",
+    "reason": "AWS 的服务地址由产品及其所属订阅共同收录。",
+    "within": [
+      "AWS"
+    ],
+    "pairs": [
+      [
+        "AWS",
+        "Amazon"
+      ]
+    ]
+  },
+  {
+    "scope": "product",
+    "reason": "Adyen 的服务地址由产品及其所属订阅共同收录。",
+    "within": [
+      "Adyen"
+    ],
+    "pairs": [
+      [
+        "Adyen",
+        "Payments Intl"
+      ]
+    ]
+  },
+  {
+    "scope": "product",
+    "reason": "GitHub 的服务地址由产品及其所属订阅共同收录。",
+    "within": [
+      "GitHub"
+    ],
+    "pairs": [
+      [
+        "Developer",
+        "GitHub"
+      ],
+      [
+        "Developer",
+        "Microsoft"
+      ],
+      [
+        "GitHub",
+        "Microsoft"
+      ]
+    ]
+  },
+  {
+    "scope": "product",
+    "reason": "Webex 的服务地址由产品及其所属订阅共同收录。",
+    "within": [
+      "Webex"
+    ],
+    "pairs": [
+      [
+        "Cisco",
+        "Communication"
+      ],
+      [
+        "Cisco",
+        "Webex"
+      ],
+      [
+        "Communication",
+        "Webex"
+      ]
+    ]
+  },
+  {
+    "scope": "product",
+    "reason": "Google Meet 的服务地址由产品及其所属订阅共同收录。",
+    "within": [
+      "Google Meet"
+    ],
+    "pairs": [
+      [
+        "Communication",
+        "Google"
+      ],
+      [
+        "Communication",
+        "Google Meet"
+      ],
+      [
+        "Google",
+        "Google Meet"
+      ]
+    ]
+  },
+  {
+    "scope": "product",
+    "reason": "Microsoft Teams 的服务地址由产品及其所属订阅共同收录。",
+    "within": [
+      "Microsoft Teams"
+    ],
+    "pairs": [
+      [
+        "Communication",
+        "Microsoft"
+      ],
+      [
+        "Communication",
+        "Microsoft Teams"
+      ],
+      [
+        "Microsoft",
+        "Microsoft Teams"
+      ]
+    ]
+  },
+  {
+    "scope": "product",
+    "reason": "KakaoTalk 的服务地址由产品及其所属订阅共同收录。",
+    "within": [
+      "KakaoTalk"
+    ],
+    "pairs": [
+      [
+        "Kakao",
+        "KakaoTalk"
+      ],
+      [
+        "Kakao",
+        "Social Intl"
+      ],
+      [
+        "KakaoTalk",
+        "Social Intl"
+      ]
+    ]
+  },
+  {
+    "scope": "product",
+    "reason": "Apple Pay 总订阅包含境内外两组网关。",
+    "within": [
+      "Apple CN",
+      "Apple Pay Intl"
+    ],
+    "pairs": [
+      [
+        "Apple",
+        "Apple Pay"
+      ]
+    ]
+  }
+]

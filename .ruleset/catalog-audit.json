@@ -2,8 +2,8 @@
   "direct_losses": [],
   "moved_to_blocking": [],
   "missing_products": [],
-  "brands_checked": 50,
-  "products_checked": 132,
+  "brands_checked": 62,
+  "products_checked": 138,
   "identical_subscriptions": [
     [
       "Talkatone",
@@ -4827,6 +4827,13 @@
           "value": "kagobank.co.jp",
           "evidence": [
             "category-bank-jp:36"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "kakaopaysec.com",
+          "evidence": [
+            "kakao:75"
           ]
         },
         {

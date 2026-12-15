@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 53597
+# Rule Count: 53603
 
 DOMAIN,21vbc.com
 DOMAIN,21vbluecloud.com
@@ -32,6 +32,7 @@ DOMAIN,cn.bing.com
 DOMAIN,cn.bing.net
 DOMAIN,cn.download.nvidia.com
 DOMAIN,cn.mm.bing.net
+DOMAIN,cn.razerzone.com
 DOMAIN,cn.windowssearch.com
 DOMAIN,crl.apple.com
 DOMAIN,crl.pki.goog
@@ -112,9 +113,11 @@ DOMAIN,time.izatcloud.net
 DOMAIN,time.xtracloud.net
 DOMAIN,updates.cdn-apple.com
 DOMAIN,valid.apple.com
+DOMAIN,www.bridgestone.com.cn
 DOMAIN,www.nike.com.cn
 DOMAIN,www.paypal.cn
 DOMAIN,www.pearsonpte.com.cn
+DOMAIN,www.volvotrucks.com.cn
 DOMAIN,xtratime.qcomgeo2.com
 DOMAIN,zchat.z.ai
 DOMAIN-SUFFIX,000607.com.cn
@@ -6354,6 +6357,7 @@ DOMAIN-SUFFIX,bmtrip.cn
 DOMAIN-SUFFIX,bmtrip.com
 DOMAIN-SUFFIX,bmv9.cn
 DOMAIN-SUFFIX,bmw-rmi.com.cn
+DOMAIN-SUFFIX,bmw.com.cn
 DOMAIN-SUFFIX,bmxskyy.com
 DOMAIN-SUFFIX,bnah.com.cn
 DOMAIN-SUFFIX,bnb.com.cn
@@ -24761,6 +24765,8 @@ DOMAIN-SUFFIX,lofter.com
 DOMAIN-SUFFIX,loftygame.com
 DOMAIN-SUFFIX,logink.cn
 DOMAIN-SUFFIX,logiseasy.com
+DOMAIN-SUFFIX,logitech.com.cn
+DOMAIN-SUFFIX,logitechg.com.cn
 DOMAIN-SUFFIX,logoko.com.cn
 DOMAIN-SUFFIX,logomaker.com.cn
 DOMAIN-SUFFIX,logoshejishi.com

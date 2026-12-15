@@ -1,0 +1,14 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 9
+
+host,configure.mini.co.uk,proxy
+host,faq.mini.ca,proxy
+host,mini.ca,proxy
+host,securelogin.mini.ca,proxy
+host,www.mini.ca,proxy
+host,www.mini.co.uk,proxy
+host,www.mini.de,proxy
+host-suffix,mini.com,proxy
+host-suffix,miniusa.com,proxy

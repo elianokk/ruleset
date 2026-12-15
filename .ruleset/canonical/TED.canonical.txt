@@ -1,0 +1,4 @@
+DOMAIN,courses.ted.com
+DOMAIN,gql.ted.com
+DOMAIN,support.ted.com
+DOMAIN,www.ted.com

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "community.fly.io",
+        "docs.fly.io",
+        "fly.io"
+      ]
+    }
+  ]
+}

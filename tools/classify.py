@@ -3,9 +3,10 @@ import json, re, collections, shutil
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from resolver import Source
-from build import valid_host
+from build import snapshot_domains, valid_host
 from review import load as load_review, apply_domains
 from classification_guard import find_unexplained_shrink, read_canonical_snapshot
+import brand_review
 import service_map as sm
 from additions import EXTRA, GAME_TAGS, NATIVE_NAMES, MERGE_NATIVE, FOREIGN_CN, DOMESTIC_INLINE_PLATFORMS, DOMESTIC_AI, GLOBAL_AI_ROOTS, regional_name
 
@@ -51,13 +52,25 @@ def eligible(r, *, global_scope=False):
         return False
     return global_scope or not (r.id in native_ids or 'cn' in r.attrs or r.value.endswith('.cn') or r.value in reviewed_direct)
 
-pending_brand_rules = {}
+managed_domains = snapshot_domains()
 
 
-def brand_ids(brand):
+def source_ids(brand):
     ids = set(s.resolve(brand['source_tag']))
     for tag in brand.get('exclude_tags', []):
         ids.difference_update(s.resolve(tag))
+    return ids
+
+
+review_records = {b['name']: [s.rules[i] for i in sorted(source_ids(b))]
+                  for b in BRANDS if 'reviewed_suffixes' in b}
+review_index = brand_review.load()
+pending_brand_rules, review_report = brand_review.reconcile(review_index, review_records, managed_domains)
+review_hosts = brand_review.exact_facts(review_index, review_records)
+
+
+def brand_ids(brand):
+    ids = source_ids(brand)
     blocked = {s.rules[i].value for i in ids if set(s.rules[i].attrs) & {'ads', 'telemetry'}}
     if 'reviewed_suffixes' in brand:
         roots = set(brand['reviewed_suffixes'])
@@ -65,9 +78,11 @@ def brand_ids(brand):
             raise RuntimeError(f"Invalid reviewed suffix for {brand['name']}")
         if not brand.get('evidence') or any(not u.startswith('https://') for u in brand['evidence']):
             raise RuntimeError(f"Missing brand evidence: {brand['name']}")
-        reviewed = {i for i in ids if s.rules[i].kind == 'domain' and s.rules[i].value in roots}
-        pending_brand_rules[brand['name']] = sorted({s.rules[i].raw for i in ids - reviewed})
-        ids = reviewed
+        registered = {key[3] for key, (group, _) in review_index.items()
+                      if key[0] == brand['name'] and group['decision'] == 'catalog'}
+        if roots != registered:
+            raise RuntimeError(f"Review registry differs from {brand['name']} catalog: {sorted(roots ^ registered)}")
+        ids = {i for i in ids if s.rules[i].kind == 'domain' and s.rules[i].value in roots}
     # Region is a routing choice, not a reason to lose a known brand domain.
     # A second @cn declaration must not reintroduce the same tagged ad host.
     return {i for i in ids if eligible(s.rules[i], global_scope=True) and s.rules[i].value not in blocked}
@@ -289,6 +304,7 @@ for product in BRAND_PRODUCTS:
     ids = {i for i in ids if eligible(s.rules[i], global_scope=product.get('include_regional_domains', False))}
     vals, unsupported = facts(ids)
     vals.extend(official_hosts(product, name))
+    vals.extend(review_hosts.get(name, []))
     if not vals:
         raise RuntimeError(f'{name} has no portable source records')
     services[('Brand Services', name)].extend(vals)
@@ -313,6 +329,7 @@ for brand in BRANDS:
     ids = brand_ids(brand)
     vals, unsupported = facts(ids)
     vals.extend(official_hosts(brand, name))
+    vals.extend(review_hosts.get(name, []))
     brand_inputs[name] = ids, vals, unsupported
     for category, hosts in brand.get('purposes', {}).items():
         selected = [v for v in vals if v[1] in hosts]
@@ -420,6 +437,9 @@ for name, spec in FOREIGN_CN.items():
 # still needs the CN subscription ahead of it in a first-match client.
 from regional import add_mainland
 mainland_report = add_mainland(s, BRANDS, fd_services, facts)
+for service, hosts in review_hosts.items():
+    if service.endswith(' CN'):
+        fd_services[service].extend(hosts)
 # The China production gateway is explicitly listed by Apple alongside the global gateway.
 for product in BRAND_PRODUCTS:
     if product['name'] == 'Apple Pay':
@@ -593,7 +613,7 @@ category_by_name = regional_categories
 
 # Explicit human decisions enter the same canonical source as upstream facts.
 apply_domains(all_facts, category_by_name, review_decisions)
-from service_policy import route, check_migrations
+from service_policy import route, check_migrations, retire_services
 route(all_facts, category_by_name, requested_status)
 brand_reports = []
 for brand in BRANDS:
@@ -626,13 +646,14 @@ for brand in BRANDS:
                           'product_candidates': candidates, 'regional_members': sorted(regions),
                           'unsupported_records': len(unsupported), 'unsupported': unsupported, 'products': sorted(members)})
 company_tags = {child for child, _, _ in s.includes['category-companies']}
-coverage = {'brands': brand_reports, 'unreviewed_brand_rules': pending_brand_rules, 'company_tags': sorted(company_tags),
+coverage = {'brands': brand_reports, 'brand_review': review_report, 'unreviewed_brand_rules': pending_brand_rules, 'company_tags': sorted(company_tags),
             'brand_candidates': sorted(company_tags - BRAND_NAMES_BY_TAG.keys()),
             'category_candidates': sorted(t for t in s.direct if t.startswith('category-')
                                           and t != 'category-stun' and not any(t in names for names in CATEGORY_SOURCES.values()))}
 (out / 'brand-coverage.json').write_text(json.dumps(coverage, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
 
 from routing_quality import screen
+retire_services(all_facts)
 screen(all_facts, previous_canonical, review_decisions, brand_reports)
 
 pending_canonical = {}

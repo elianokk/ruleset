@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-15T00:44:57.473230+00:00",
+  "built_at_utc": "2026-12-15T05:36:20.618374+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -13,9 +13,9 @@
     "mode": "cached"
   },
   "source_valid_domain_count": 44611,
-  "event": "push",
-  "github_run_id": "49431390263",
-  "github_run_attempt": "1",
+  "event": "local",
+  "github_run_id": null,
+  "github_run_attempt": null,
   "added_to_China_Native": 44539,
   "foreign_direct_preserved_count": 12,
   "held_conflict_count": 60,
@@ -11579,7 +11579,7 @@
       ]
     }
   },
-  "generated_rule_sets": 1536,
+  "generated_rule_sets": 1579,
   "client_formats": {
     "Mihomo": ".mrs",
     "Stash": ".mrs",
@@ -11596,6 +11596,7 @@
   },
   "retained_source_removed_domains": 0,
   "life_cycle_policy": {
+    "managed_by_fastoo": 44611,
     "failure_days": 10,
     "additional_observations_days": [
       3,
@@ -13259,12 +13260,12 @@
       ],
       "routing": "proxy",
       "exact_count": 88,
-      "suffix_count": 376,
-      "domain_count": 464,
+      "suffix_count": 377,
+      "domain_count": 465,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 464,
+      "total": 465,
       "client_artifacts": {
         "Mihomo": [
           "Academic.mrs"
@@ -15326,12 +15327,12 @@
       ],
       "routing": "proxy",
       "exact_count": 5,
-      "suffix_count": 11,
-      "domain_count": 16,
+      "suffix_count": 0,
+      "domain_count": 5,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 16,
+      "total": 5,
       "client_artifacts": {
         "Mihomo": [
           "Apple Account.mrs"
@@ -16794,6 +16795,90 @@
         "sing-box": [
           "BMO CA.srs",
           "BMO CA.json"
+        ]
+      }
+    },
+    {
+      "name": "BMW",
+      "canonical_name": "BMW",
+      "categories": [
+        "Brand Bundles"
+      ],
+      "routing": "proxy",
+      "exact_count": 123,
+      "suffix_count": 5,
+      "domain_count": 128,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 128,
+      "client_artifacts": {
+        "Mihomo": [
+          "BMW.mrs"
+        ],
+        "Stash": [
+          "BMW.mrs"
+        ],
+        "Surge": [
+          "BMW.list"
+        ],
+        "Loon": [
+          "BMW.lsr"
+        ],
+        "Quantumult-X": [
+          "BMW.list"
+        ],
+        "Egern": [
+          "BMW.yaml"
+        ],
+        "Shadowrocket": [
+          "BMW.list"
+        ],
+        "sing-box": [
+          "BMW.srs",
+          "BMW.json"
+        ]
+      }
+    },
+    {
+      "name": "BMW CN",
+      "canonical_name": "BMW CN",
+      "categories": [
+        "Foreign Direct"
+      ],
+      "routing": "direct",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "BMW CN.mrs"
+        ],
+        "Stash": [
+          "BMW CN.mrs"
+        ],
+        "Surge": [
+          "BMW CN.list"
+        ],
+        "Loon": [
+          "BMW CN.lsr"
+        ],
+        "Quantumult-X": [
+          "BMW CN.list"
+        ],
+        "Egern": [
+          "BMW CN.yaml"
+        ],
+        "Shadowrocket": [
+          "BMW CN.list"
+        ],
+        "sing-box": [
+          "BMW CN.srs",
+          "BMW CN.json"
         ]
       }
     },
@@ -18815,6 +18900,48 @@
       }
     },
     {
+      "name": "Blender",
+      "canonical_name": "Blender",
+      "categories": [
+        "Brand Bundles"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Blender.mrs"
+        ],
+        "Stash": [
+          "Blender.mrs"
+        ],
+        "Surge": [
+          "Blender.list"
+        ],
+        "Loon": [
+          "Blender.lsr"
+        ],
+        "Quantumult-X": [
+          "Blender.list"
+        ],
+        "Egern": [
+          "Blender.yaml"
+        ],
+        "Shadowrocket": [
+          "Blender.list"
+        ],
+        "sing-box": [
+          "Blender.srs",
+          "Blender.json"
+        ]
+      }
+    },
+    {
       "name": "Blizzard",
       "canonical_name": "Blizzard",
       "categories": [
@@ -19367,13 +19494,13 @@
         "Payments Intl"
       ],
       "routing": "proxy",
-      "exact_count": 0,
+      "exact_count": 2,
       "suffix_count": 2,
-      "domain_count": 2,
+      "domain_count": 4,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 2,
+      "total": 4,
       "client_artifacts": {
         "Mihomo": [
           "Braintree.mrs"
@@ -19441,6 +19568,132 @@
         "sing-box": [
           "Braveux.srs",
           "Braveux.json"
+        ]
+      }
+    },
+    {
+      "name": "Bridgestone",
+      "canonical_name": "Bridgestone",
+      "categories": [
+        "Brand Bundles"
+      ],
+      "routing": "proxy",
+      "exact_count": 53,
+      "suffix_count": 2,
+      "domain_count": 55,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 55,
+      "client_artifacts": {
+        "Mihomo": [
+          "Bridgestone.mrs"
+        ],
+        "Stash": [
+          "Bridgestone.mrs"
+        ],
+        "Surge": [
+          "Bridgestone.list"
+        ],
+        "Loon": [
+          "Bridgestone.lsr"
+        ],
+        "Quantumult-X": [
+          "Bridgestone.list"
+        ],
+        "Egern": [
+          "Bridgestone.yaml"
+        ],
+        "Shadowrocket": [
+          "Bridgestone.list"
+        ],
+        "sing-box": [
+          "Bridgestone.srs",
+          "Bridgestone.json"
+        ]
+      }
+    },
+    {
+      "name": "Bridgestone CN",
+      "canonical_name": "Bridgestone CN",
+      "categories": [
+        "Foreign Direct"
+      ],
+      "routing": "direct",
+      "exact_count": 1,
+      "suffix_count": 0,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Bridgestone CN.mrs"
+        ],
+        "Stash": [
+          "Bridgestone CN.mrs"
+        ],
+        "Surge": [
+          "Bridgestone CN.list"
+        ],
+        "Loon": [
+          "Bridgestone CN.lsr"
+        ],
+        "Quantumult-X": [
+          "Bridgestone CN.list"
+        ],
+        "Egern": [
+          "Bridgestone CN.yaml"
+        ],
+        "Shadowrocket": [
+          "Bridgestone CN.list"
+        ],
+        "sing-box": [
+          "Bridgestone CN.srs",
+          "Bridgestone CN.json"
+        ]
+      }
+    },
+    {
+      "name": "Brilliant",
+      "canonical_name": "Brilliant",
+      "categories": [
+        "Standalone"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Brilliant.mrs"
+        ],
+        "Stash": [
+          "Brilliant.mrs"
+        ],
+        "Surge": [
+          "Brilliant.list"
+        ],
+        "Loon": [
+          "Brilliant.lsr"
+        ],
+        "Quantumult-X": [
+          "Brilliant.list"
+        ],
+        "Egern": [
+          "Brilliant.yaml"
+        ],
+        "Shadowrocket": [
+          "Brilliant.list"
+        ],
+        "sing-box": [
+          "Brilliant.srs",
+          "Brilliant.json"
         ]
       }
     },
@@ -20365,6 +20618,48 @@
         "sing-box": [
           "CNBC.srs",
           "CNBC.json"
+        ]
+      }
+    },
+    {
+      "name": "CNET",
+      "canonical_name": "CNET",
+      "categories": [
+        "Tech Media"
+      ],
+      "routing": "proxy",
+      "exact_count": 3,
+      "suffix_count": 1,
+      "domain_count": 4,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 4,
+      "client_artifacts": {
+        "Mihomo": [
+          "CNET.mrs"
+        ],
+        "Stash": [
+          "CNET.mrs"
+        ],
+        "Surge": [
+          "CNET.list"
+        ],
+        "Loon": [
+          "CNET.lsr"
+        ],
+        "Quantumult-X": [
+          "CNET.list"
+        ],
+        "Egern": [
+          "CNET.yaml"
+        ],
+        "Shadowrocket": [
+          "CNET.list"
+        ],
+        "sing-box": [
+          "CNET.srs",
+          "CNET.json"
         ]
       }
     },
@@ -21512,13 +21807,13 @@
         "Foreign Direct"
       ],
       "routing": "direct",
-      "exact_count": 114,
-      "suffix_count": 48037,
-      "domain_count": 48151,
+      "exact_count": 117,
+      "suffix_count": 48040,
+      "domain_count": 48157,
       "ip_cidr_count": 5446,
       "ip_cidr4_count": 4150,
       "ip_cidr6_count": 1296,
-      "total": 53597,
+      "total": 53603,
       "client_artifacts": {
         "Mihomo": [
           "China.mrs",
@@ -22819,6 +23114,90 @@
       }
     },
     {
+      "name": "Codecademy",
+      "canonical_name": "Codecademy",
+      "categories": [
+        "Developer"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Codecademy.mrs"
+        ],
+        "Stash": [
+          "Codecademy.mrs"
+        ],
+        "Surge": [
+          "Codecademy.list"
+        ],
+        "Loon": [
+          "Codecademy.lsr"
+        ],
+        "Quantumult-X": [
+          "Codecademy.list"
+        ],
+        "Egern": [
+          "Codecademy.yaml"
+        ],
+        "Shadowrocket": [
+          "Codecademy.list"
+        ],
+        "sing-box": [
+          "Codecademy.srs",
+          "Codecademy.json"
+        ]
+      }
+    },
+    {
+      "name": "Codeforces",
+      "canonical_name": "Codeforces",
+      "categories": [
+        "Developer"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Codeforces.mrs"
+        ],
+        "Stash": [
+          "Codeforces.mrs"
+        ],
+        "Surge": [
+          "Codeforces.list"
+        ],
+        "Loon": [
+          "Codeforces.lsr"
+        ],
+        "Quantumult-X": [
+          "Codeforces.list"
+        ],
+        "Egern": [
+          "Codeforces.yaml"
+        ],
+        "Shadowrocket": [
+          "Codeforces.list"
+        ],
+        "sing-box": [
+          "Codeforces.srs",
+          "Codeforces.json"
+        ]
+      }
+    },
+    {
       "name": "Cohere",
       "canonical_name": "Cohere",
       "categories": [
@@ -23162,12 +23541,12 @@
       ],
       "routing": "proxy",
       "exact_count": 7,
-      "suffix_count": 177,
-      "domain_count": 184,
+      "suffix_count": 178,
+      "domain_count": 185,
       "ip_cidr_count": 119,
       "ip_cidr4_count": 98,
       "ip_cidr6_count": 21,
-      "total": 303,
+      "total": 304,
       "client_artifacts": {
         "Mihomo": [
           "Communication.mrs",
@@ -25049,6 +25428,48 @@
       }
     },
     {
+      "name": "DeepL",
+      "canonical_name": "DeepL",
+      "categories": [
+        "Standalone"
+      ],
+      "routing": "proxy",
+      "exact_count": 6,
+      "suffix_count": 0,
+      "domain_count": 6,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 6,
+      "client_artifacts": {
+        "Mihomo": [
+          "DeepL.mrs"
+        ],
+        "Stash": [
+          "DeepL.mrs"
+        ],
+        "Surge": [
+          "DeepL.list"
+        ],
+        "Loon": [
+          "DeepL.lsr"
+        ],
+        "Quantumult-X": [
+          "DeepL.list"
+        ],
+        "Egern": [
+          "DeepL.yaml"
+        ],
+        "Shadowrocket": [
+          "DeepL.list"
+        ],
+        "sing-box": [
+          "DeepL.srs",
+          "DeepL.json"
+        ]
+      }
+    },
+    {
       "name": "DeepSeek",
       "canonical_name": "DeepSeek",
       "categories": [
@@ -25475,13 +25896,13 @@
         "Developer"
       ],
       "routing": "proxy",
-      "exact_count": 70,
-      "suffix_count": 589,
-      "domain_count": 659,
+      "exact_count": 81,
+      "suffix_count": 598,
+      "domain_count": 679,
       "ip_cidr_count": 105,
       "ip_cidr4_count": 104,
       "ip_cidr6_count": 1,
-      "total": 764,
+      "total": 784,
       "client_artifacts": {
         "Mihomo": [
           "Developer.mrs",
@@ -27280,6 +27701,48 @@
       }
     },
     {
+      "name": "Egghead",
+      "canonical_name": "Egghead",
+      "categories": [
+        "Developer"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Egghead.mrs"
+        ],
+        "Stash": [
+          "Egghead.mrs"
+        ],
+        "Surge": [
+          "Egghead.list"
+        ],
+        "Loon": [
+          "Egghead.lsr"
+        ],
+        "Quantumult-X": [
+          "Egghead.list"
+        ],
+        "Egern": [
+          "Egghead.yaml"
+        ],
+        "Shadowrocket": [
+          "Egghead.list"
+        ],
+        "sing-box": [
+          "Egghead.srs",
+          "Egghead.json"
+        ]
+      }
+    },
+    {
       "name": "EleBank HK",
       "canonical_name": "EleBank HK",
       "categories": [
@@ -28927,12 +29390,12 @@
       ],
       "routing": "proxy",
       "exact_count": 3,
-      "suffix_count": 683,
-      "domain_count": 686,
+      "suffix_count": 684,
+      "domain_count": 687,
       "ip_cidr_count": 162,
       "ip_cidr4_count": 162,
       "ip_cidr6_count": 0,
-      "total": 848,
+      "total": 849,
       "client_artifacts": {
         "Mihomo": [
           "Finance.mrs",
@@ -29427,6 +29890,48 @@
       }
     },
     {
+      "name": "FlyIO",
+      "canonical_name": "FlyIO",
+      "categories": [
+        "Developer"
+      ],
+      "routing": "proxy",
+      "exact_count": 3,
+      "suffix_count": 0,
+      "domain_count": 3,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 3,
+      "client_artifacts": {
+        "Mihomo": [
+          "FlyIO.mrs"
+        ],
+        "Stash": [
+          "FlyIO.mrs"
+        ],
+        "Surge": [
+          "FlyIO.list"
+        ],
+        "Loon": [
+          "FlyIO.lsr"
+        ],
+        "Quantumult-X": [
+          "FlyIO.list"
+        ],
+        "Egern": [
+          "FlyIO.yaml"
+        ],
+        "Shadowrocket": [
+          "FlyIO.list"
+        ],
+        "sing-box": [
+          "FlyIO.srs",
+          "FlyIO.json"
+        ]
+      }
+    },
+    {
       "name": "Fontawesome",
       "canonical_name": "Fontawesome",
       "categories": [
@@ -29518,13 +30023,13 @@
         "Foreign Direct"
       ],
       "routing": "direct",
-      "exact_count": 100,
-      "suffix_count": 364,
-      "domain_count": 464,
+      "exact_count": 103,
+      "suffix_count": 367,
+      "domain_count": 470,
       "ip_cidr_count": 6,
       "ip_cidr4_count": 6,
       "ip_cidr6_count": 0,
-      "total": 470,
+      "total": 476,
       "client_artifacts": {
         "Mihomo": [
           "Foreign Direct.mrs",
@@ -33096,6 +33601,48 @@
       }
     },
     {
+      "name": "Heroku",
+      "canonical_name": "Heroku",
+      "categories": [
+        "Developer"
+      ],
+      "routing": "proxy",
+      "exact_count": 7,
+      "suffix_count": 0,
+      "domain_count": 7,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 7,
+      "client_artifacts": {
+        "Mihomo": [
+          "Heroku.mrs"
+        ],
+        "Stash": [
+          "Heroku.mrs"
+        ],
+        "Surge": [
+          "Heroku.list"
+        ],
+        "Loon": [
+          "Heroku.lsr"
+        ],
+        "Quantumult-X": [
+          "Heroku.list"
+        ],
+        "Egern": [
+          "Heroku.yaml"
+        ],
+        "Shadowrocket": [
+          "Heroku.list"
+        ],
+        "sing-box": [
+          "Heroku.srs",
+          "Heroku.json"
+        ]
+      }
+    },
+    {
       "name": "Hetzner",
       "canonical_name": "Hetzner",
       "categories": [
@@ -34315,6 +34862,48 @@
       }
     },
     {
+      "name": "IINA",
+      "canonical_name": "IINA",
+      "categories": [
+        "Standalone"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "IINA.mrs"
+        ],
+        "Stash": [
+          "IINA.mrs"
+        ],
+        "Surge": [
+          "IINA.list"
+        ],
+        "Loon": [
+          "IINA.lsr"
+        ],
+        "Quantumult-X": [
+          "IINA.list"
+        ],
+        "Egern": [
+          "IINA.yaml"
+        ],
+        "Shadowrocket": [
+          "IINA.list"
+        ],
+        "sing-box": [
+          "IINA.srs",
+          "IINA.json"
+        ]
+      }
+    },
+    {
       "name": "IKEA CN",
       "canonical_name": "IKEA CN",
       "categories": [
@@ -35330,12 +35919,12 @@
       ],
       "routing": "proxy",
       "exact_count": 0,
-      "suffix_count": 6,
-      "domain_count": 6,
+      "suffix_count": 9,
+      "domain_count": 9,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 6,
+      "total": 9,
       "client_artifacts": {
         "Mihomo": [
           "Intuit.mrs"
@@ -36338,13 +36927,13 @@
         "Brand Bundles"
       ],
       "routing": "proxy",
-      "exact_count": 3,
-      "suffix_count": 13,
-      "domain_count": 16,
+      "exact_count": 7,
+      "suffix_count": 20,
+      "domain_count": 27,
       "ip_cidr_count": 16,
       "ip_cidr4_count": 16,
       "ip_cidr6_count": 0,
-      "total": 32,
+      "total": 43,
       "client_artifacts": {
         "Mihomo": [
           "Kakao.mrs",
@@ -36757,6 +37346,48 @@
       }
     },
     {
+      "name": "Khan Academy",
+      "canonical_name": "Khan Academy",
+      "categories": [
+        "Brand Bundles"
+      ],
+      "routing": "proxy",
+      "exact_count": 1,
+      "suffix_count": 3,
+      "domain_count": 4,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 4,
+      "client_artifacts": {
+        "Mihomo": [
+          "Khan Academy.mrs"
+        ],
+        "Stash": [
+          "Khan Academy.mrs"
+        ],
+        "Surge": [
+          "Khan Academy.list"
+        ],
+        "Loon": [
+          "Khan Academy.lsr"
+        ],
+        "Quantumult-X": [
+          "Khan Academy.list"
+        ],
+        "Egern": [
+          "Khan Academy.yaml"
+        ],
+        "Shadowrocket": [
+          "Khan Academy.list"
+        ],
+        "sing-box": [
+          "Khan Academy.srs",
+          "Khan Academy.json"
+        ]
+      }
+    },
+    {
       "name": "Kick",
       "canonical_name": "Kick",
       "categories": [
@@ -37089,6 +37720,48 @@
         "sing-box": [
           "Klarna.srs",
           "Klarna.json"
+        ]
+      }
+    },
+    {
+      "name": "Kodi",
+      "canonical_name": "Kodi",
+      "categories": [
+        "Standalone"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 2,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "Kodi.mrs"
+        ],
+        "Stash": [
+          "Kodi.mrs"
+        ],
+        "Surge": [
+          "Kodi.list"
+        ],
+        "Loon": [
+          "Kodi.lsr"
+        ],
+        "Quantumult-X": [
+          "Kodi.list"
+        ],
+        "Egern": [
+          "Kodi.yaml"
+        ],
+        "Shadowrocket": [
+          "Kodi.list"
+        ],
+        "sing-box": [
+          "Kodi.srs",
+          "Kodi.json"
         ]
       }
     },
@@ -37762,6 +38435,48 @@
         "sing-box": [
           "LangChain LangSmith.srs",
           "LangChain LangSmith.json"
+        ]
+      }
+    },
+    {
+      "name": "Laracasts",
+      "canonical_name": "Laracasts",
+      "categories": [
+        "Developer"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Laracasts.mrs"
+        ],
+        "Stash": [
+          "Laracasts.mrs"
+        ],
+        "Surge": [
+          "Laracasts.list"
+        ],
+        "Loon": [
+          "Laracasts.lsr"
+        ],
+        "Quantumult-X": [
+          "Laracasts.list"
+        ],
+        "Egern": [
+          "Laracasts.yaml"
+        ],
+        "Shadowrocket": [
+          "Laracasts.list"
+        ],
+        "sing-box": [
+          "Laracasts.srs",
+          "Laracasts.json"
         ]
       }
     },
@@ -38648,6 +39363,48 @@
       }
     },
     {
+      "name": "Linguee",
+      "canonical_name": "Linguee",
+      "categories": [
+        "Standalone"
+      ],
+      "routing": "proxy",
+      "exact_count": 1,
+      "suffix_count": 1,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "Linguee.mrs"
+        ],
+        "Stash": [
+          "Linguee.mrs"
+        ],
+        "Surge": [
+          "Linguee.list"
+        ],
+        "Loon": [
+          "Linguee.lsr"
+        ],
+        "Quantumult-X": [
+          "Linguee.list"
+        ],
+        "Egern": [
+          "Linguee.yaml"
+        ],
+        "Shadowrocket": [
+          "Linguee.list"
+        ],
+        "sing-box": [
+          "Linguee.srs",
+          "Linguee.json"
+        ]
+      }
+    },
+    {
       "name": "LinkA2A",
       "canonical_name": "LinkA2A",
       "categories": [
@@ -39026,6 +39783,90 @@
       }
     },
     {
+      "name": "Logitech",
+      "canonical_name": "Logitech",
+      "categories": [
+        "Brand Bundles"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 6,
+      "domain_count": 6,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 6,
+      "client_artifacts": {
+        "Mihomo": [
+          "Logitech.mrs"
+        ],
+        "Stash": [
+          "Logitech.mrs"
+        ],
+        "Surge": [
+          "Logitech.list"
+        ],
+        "Loon": [
+          "Logitech.lsr"
+        ],
+        "Quantumult-X": [
+          "Logitech.list"
+        ],
+        "Egern": [
+          "Logitech.yaml"
+        ],
+        "Shadowrocket": [
+          "Logitech.list"
+        ],
+        "sing-box": [
+          "Logitech.srs",
+          "Logitech.json"
+        ]
+      }
+    },
+    {
+      "name": "Logitech CN",
+      "canonical_name": "Logitech CN",
+      "categories": [
+        "Foreign Direct"
+      ],
+      "routing": "direct",
+      "exact_count": 0,
+      "suffix_count": 2,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "Logitech CN.mrs"
+        ],
+        "Stash": [
+          "Logitech CN.mrs"
+        ],
+        "Surge": [
+          "Logitech CN.list"
+        ],
+        "Loon": [
+          "Logitech CN.lsr"
+        ],
+        "Quantumult-X": [
+          "Logitech CN.list"
+        ],
+        "Egern": [
+          "Logitech CN.yaml"
+        ],
+        "Shadowrocket": [
+          "Logitech CN.list"
+        ],
+        "sing-box": [
+          "Logitech CN.srs",
+          "Logitech CN.json"
+        ]
+      }
+    },
+    {
       "name": "Londonreal",
       "canonical_name": "Londonreal",
       "categories": [
@@ -39400,6 +40241,48 @@
         "sing-box": [
           "MEXC.srs",
           "MEXC.json"
+        ]
+      }
+    },
+    {
+      "name": "MINI",
+      "canonical_name": "MINI",
+      "categories": [
+        "Brand Services"
+      ],
+      "routing": "proxy",
+      "exact_count": 7,
+      "suffix_count": 2,
+      "domain_count": 9,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 9,
+      "client_artifacts": {
+        "Mihomo": [
+          "MINI.mrs"
+        ],
+        "Stash": [
+          "MINI.mrs"
+        ],
+        "Surge": [
+          "MINI.list"
+        ],
+        "Loon": [
+          "MINI.lsr"
+        ],
+        "Quantumult-X": [
+          "MINI.list"
+        ],
+        "Egern": [
+          "MINI.yaml"
+        ],
+        "Shadowrocket": [
+          "MINI.list"
+        ],
+        "sing-box": [
+          "MINI.srs",
+          "MINI.json"
         ]
       }
     },
@@ -40629,12 +41512,12 @@
       ],
       "routing": "proxy",
       "exact_count": 3,
-      "suffix_count": 551,
-      "domain_count": 554,
+      "suffix_count": 549,
+      "domain_count": 552,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 554,
+      "total": 552,
       "client_artifacts": {
         "Mihomo": [
           "Meta.mrs"
@@ -44536,6 +45419,48 @@
       }
     },
     {
+      "name": "OReilly",
+      "canonical_name": "OReilly",
+      "categories": [
+        "Developer"
+      ],
+      "routing": "proxy",
+      "exact_count": 1,
+      "suffix_count": 1,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "OReilly.mrs"
+        ],
+        "Stash": [
+          "OReilly.mrs"
+        ],
+        "Surge": [
+          "OReilly.list"
+        ],
+        "Loon": [
+          "OReilly.lsr"
+        ],
+        "Quantumult-X": [
+          "OReilly.list"
+        ],
+        "Egern": [
+          "OReilly.yaml"
+        ],
+        "Shadowrocket": [
+          "OReilly.list"
+        ],
+        "sing-box": [
+          "OReilly.srs",
+          "OReilly.json"
+        ]
+      }
+    },
+    {
       "name": "Oan",
       "canonical_name": "Oan",
       "categories": [
@@ -45083,6 +46008,48 @@
       }
     },
     {
+      "name": "OpenWeather",
+      "canonical_name": "OpenWeather",
+      "categories": [
+        "Standalone"
+      ],
+      "routing": "proxy",
+      "exact_count": 1,
+      "suffix_count": 1,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "OpenWeather.mrs"
+        ],
+        "Stash": [
+          "OpenWeather.mrs"
+        ],
+        "Surge": [
+          "OpenWeather.list"
+        ],
+        "Loon": [
+          "OpenWeather.lsr"
+        ],
+        "Quantumult-X": [
+          "OpenWeather.list"
+        ],
+        "Egern": [
+          "OpenWeather.yaml"
+        ],
+        "Shadowrocket": [
+          "OpenWeather.list"
+        ],
+        "sing-box": [
+          "OpenWeather.srs",
+          "OpenWeather.json"
+        ]
+      }
+    },
+    {
       "name": "Openjsfoundation",
       "canonical_name": "Openjsfoundation",
       "categories": [
@@ -45258,12 +46225,12 @@
       ],
       "routing": "proxy",
       "exact_count": 1,
-      "suffix_count": 121,
-      "domain_count": 122,
+      "suffix_count": 133,
+      "domain_count": 134,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 122,
+      "total": 134,
       "client_artifacts": {
         "Mihomo": [
           "Organizations.mrs"
@@ -46013,13 +46980,13 @@
         "Payments Intl"
       ],
       "routing": "proxy",
-      "exact_count": 1,
+      "exact_count": 3,
       "suffix_count": 231,
-      "domain_count": 232,
+      "domain_count": 234,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 232,
+      "total": 234,
       "client_artifacts": {
         "Mihomo": [
           "PayPal.mrs"
@@ -46139,13 +47106,13 @@
         "Payments Intl"
       ],
       "routing": "proxy",
-      "exact_count": 43,
+      "exact_count": 45,
       "suffix_count": 659,
-      "domain_count": 702,
+      "domain_count": 704,
       "ip_cidr_count": 191,
       "ip_cidr4_count": 191,
       "ip_cidr6_count": 0,
-      "total": 893,
+      "total": 895,
       "client_artifacts": {
         "Mihomo": [
           "Payments Intl.mrs",
@@ -46393,13 +47360,13 @@
         "Brand Bundles"
       ],
       "routing": "proxy",
-      "exact_count": 3,
-      "suffix_count": 8,
-      "domain_count": 11,
+      "exact_count": 8,
+      "suffix_count": 35,
+      "domain_count": 43,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 11,
+      "total": 43,
       "client_artifacts": {
         "Mihomo": [
           "Pearson.mrs"
@@ -47055,6 +48022,48 @@
         "sing-box": [
           "PlayStation.srs",
           "PlayStation.json"
+        ]
+      }
+    },
+    {
+      "name": "Plex",
+      "canonical_name": "Plex",
+      "categories": [
+        "Standalone"
+      ],
+      "routing": "proxy",
+      "exact_count": 7,
+      "suffix_count": 0,
+      "domain_count": 7,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 7,
+      "client_artifacts": {
+        "Mihomo": [
+          "Plex.mrs"
+        ],
+        "Stash": [
+          "Plex.mrs"
+        ],
+        "Surge": [
+          "Plex.list"
+        ],
+        "Loon": [
+          "Plex.lsr"
+        ],
+        "Quantumult-X": [
+          "Plex.list"
+        ],
+        "Egern": [
+          "Plex.yaml"
+        ],
+        "Shadowrocket": [
+          "Plex.list"
+        ],
+        "sing-box": [
+          "Plex.srs",
+          "Plex.json"
         ]
       }
     },
@@ -48947,6 +49956,90 @@
         "sing-box": [
           "Raydium.srs",
           "Raydium.json"
+        ]
+      }
+    },
+    {
+      "name": "Razer",
+      "canonical_name": "Razer",
+      "categories": [
+        "Brand Bundles"
+      ],
+      "routing": "proxy",
+      "exact_count": 2,
+      "suffix_count": 2,
+      "domain_count": 4,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 4,
+      "client_artifacts": {
+        "Mihomo": [
+          "Razer.mrs"
+        ],
+        "Stash": [
+          "Razer.mrs"
+        ],
+        "Surge": [
+          "Razer.list"
+        ],
+        "Loon": [
+          "Razer.lsr"
+        ],
+        "Quantumult-X": [
+          "Razer.list"
+        ],
+        "Egern": [
+          "Razer.yaml"
+        ],
+        "Shadowrocket": [
+          "Razer.list"
+        ],
+        "sing-box": [
+          "Razer.srs",
+          "Razer.json"
+        ]
+      }
+    },
+    {
+      "name": "Razer CN",
+      "canonical_name": "Razer CN",
+      "categories": [
+        "Foreign Direct"
+      ],
+      "routing": "direct",
+      "exact_count": 1,
+      "suffix_count": 0,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Razer CN.mrs"
+        ],
+        "Stash": [
+          "Razer CN.mrs"
+        ],
+        "Surge": [
+          "Razer CN.list"
+        ],
+        "Loon": [
+          "Razer CN.lsr"
+        ],
+        "Quantumult-X": [
+          "Razer CN.list"
+        ],
+        "Egern": [
+          "Razer CN.yaml"
+        ],
+        "Shadowrocket": [
+          "Razer CN.list"
+        ],
+        "sing-box": [
+          "Razer CN.srs",
+          "Razer CN.json"
         ]
       }
     },
@@ -52400,6 +53493,48 @@
       }
     },
     {
+      "name": "SitePoint",
+      "canonical_name": "SitePoint",
+      "categories": [
+        "Developer"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "SitePoint.mrs"
+        ],
+        "Stash": [
+          "SitePoint.mrs"
+        ],
+        "Surge": [
+          "SitePoint.list"
+        ],
+        "Loon": [
+          "SitePoint.lsr"
+        ],
+        "Quantumult-X": [
+          "SitePoint.list"
+        ],
+        "Egern": [
+          "SitePoint.yaml"
+        ],
+        "Shadowrocket": [
+          "SitePoint.list"
+        ],
+        "sing-box": [
+          "SitePoint.srs",
+          "SitePoint.json"
+        ]
+      }
+    },
+    {
       "name": "Skrill",
       "canonical_name": "Skrill",
       "categories": [
@@ -52744,12 +53879,12 @@
       ],
       "routing": "proxy",
       "exact_count": 15,
-      "suffix_count": 841,
-      "domain_count": 856,
+      "suffix_count": 839,
+      "domain_count": 854,
       "ip_cidr_count": 16,
       "ip_cidr4_count": 11,
       "ip_cidr6_count": 5,
-      "total": 872,
+      "total": 870,
       "client_artifacts": {
         "Mihomo": [
           "Social Intl.mrs",
@@ -55137,6 +56272,48 @@
       }
     },
     {
+      "name": "TED",
+      "canonical_name": "TED",
+      "categories": [
+        "Standalone"
+      ],
+      "routing": "proxy",
+      "exact_count": 4,
+      "suffix_count": 0,
+      "domain_count": 4,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 4,
+      "client_artifacts": {
+        "Mihomo": [
+          "TED.mrs"
+        ],
+        "Stash": [
+          "TED.mrs"
+        ],
+        "Surge": [
+          "TED.list"
+        ],
+        "Loon": [
+          "TED.lsr"
+        ],
+        "Quantumult-X": [
+          "TED.list"
+        ],
+        "Egern": [
+          "TED.yaml"
+        ],
+        "Shadowrocket": [
+          "TED.list"
+        ],
+        "sing-box": [
+          "TED.srs",
+          "TED.json"
+        ]
+      }
+    },
+    {
       "name": "TON Network",
       "canonical_name": "TON Network",
       "categories": [
@@ -55943,13 +57120,13 @@
         "Tech Media"
       ],
       "routing": "proxy",
-      "exact_count": 0,
-      "suffix_count": 25,
-      "domain_count": 25,
+      "exact_count": 3,
+      "suffix_count": 28,
+      "domain_count": 31,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 25,
+      "total": 31,
       "client_artifacts": {
         "Mihomo": [
           "Tech Media.mrs"
@@ -55975,6 +57152,48 @@
         "sing-box": [
           "Tech Media.srs",
           "Tech Media.json"
+        ]
+      }
+    },
+    {
+      "name": "TechPowerUp",
+      "canonical_name": "TechPowerUp",
+      "categories": [
+        "Tech Media"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 2,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "TechPowerUp.mrs"
+        ],
+        "Stash": [
+          "TechPowerUp.mrs"
+        ],
+        "Surge": [
+          "TechPowerUp.list"
+        ],
+        "Loon": [
+          "TechPowerUp.lsr"
+        ],
+        "Quantumult-X": [
+          "TechPowerUp.list"
+        ],
+        "Egern": [
+          "TechPowerUp.yaml"
+        ],
+        "Shadowrocket": [
+          "TechPowerUp.list"
+        ],
+        "sing-box": [
+          "TechPowerUp.srs",
+          "TechPowerUp.json"
         ]
       }
     },
@@ -58797,6 +60016,48 @@
       }
     },
     {
+      "name": "Twilio",
+      "canonical_name": "Twilio",
+      "categories": [
+        "Communication"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Twilio.mrs"
+        ],
+        "Stash": [
+          "Twilio.mrs"
+        ],
+        "Surge": [
+          "Twilio.list"
+        ],
+        "Loon": [
+          "Twilio.lsr"
+        ],
+        "Quantumult-X": [
+          "Twilio.list"
+        ],
+        "Egern": [
+          "Twilio.yaml"
+        ],
+        "Shadowrocket": [
+          "Twilio.list"
+        ],
+        "sing-box": [
+          "Twilio.srs",
+          "Twilio.json"
+        ]
+      }
+    },
+    {
       "name": "Twisto",
       "canonical_name": "Twisto",
       "categories": [
@@ -59213,6 +60474,90 @@
         "sing-box": [
           "Ubuntu.srs",
           "Ubuntu.json"
+        ]
+      }
+    },
+    {
+      "name": "Udacity",
+      "canonical_name": "Udacity",
+      "categories": [
+        "Developer"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Udacity.mrs"
+        ],
+        "Stash": [
+          "Udacity.mrs"
+        ],
+        "Surge": [
+          "Udacity.list"
+        ],
+        "Loon": [
+          "Udacity.lsr"
+        ],
+        "Quantumult-X": [
+          "Udacity.list"
+        ],
+        "Egern": [
+          "Udacity.yaml"
+        ],
+        "Shadowrocket": [
+          "Udacity.list"
+        ],
+        "sing-box": [
+          "Udacity.srs",
+          "Udacity.json"
+        ]
+      }
+    },
+    {
+      "name": "Udemy",
+      "canonical_name": "Udemy",
+      "categories": [
+        "Brand Bundles"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 2,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "Udemy.mrs"
+        ],
+        "Stash": [
+          "Udemy.mrs"
+        ],
+        "Surge": [
+          "Udemy.list"
+        ],
+        "Loon": [
+          "Udemy.lsr"
+        ],
+        "Quantumult-X": [
+          "Udemy.list"
+        ],
+        "Egern": [
+          "Udemy.yaml"
+        ],
+        "Shadowrocket": [
+          "Udemy.list"
+        ],
+        "sing-box": [
+          "Udemy.srs",
+          "Udemy.json"
         ]
       }
     },
@@ -59889,6 +61234,48 @@
       }
     },
     {
+      "name": "Vercel",
+      "canonical_name": "Vercel",
+      "categories": [
+        "Brand Bundles"
+      ],
+      "routing": "proxy",
+      "exact_count": 8,
+      "suffix_count": 2,
+      "domain_count": 10,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 10,
+      "client_artifacts": {
+        "Mihomo": [
+          "Vercel.mrs"
+        ],
+        "Stash": [
+          "Vercel.mrs"
+        ],
+        "Surge": [
+          "Vercel.list"
+        ],
+        "Loon": [
+          "Vercel.lsr"
+        ],
+        "Quantumult-X": [
+          "Vercel.list"
+        ],
+        "Egern": [
+          "Vercel.yaml"
+        ],
+        "Shadowrocket": [
+          "Vercel.list"
+        ],
+        "sing-box": [
+          "Vercel.srs",
+          "Vercel.json"
+        ]
+      }
+    },
+    {
       "name": "Vercel v0",
       "canonical_name": "Vercel v0",
       "categories": [
@@ -60521,6 +61908,90 @@
       }
     },
     {
+      "name": "Volvo",
+      "canonical_name": "Volvo",
+      "categories": [
+        "Brand Bundles"
+      ],
+      "routing": "proxy",
+      "exact_count": 102,
+      "suffix_count": 5,
+      "domain_count": 107,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 107,
+      "client_artifacts": {
+        "Mihomo": [
+          "Volvo.mrs"
+        ],
+        "Stash": [
+          "Volvo.mrs"
+        ],
+        "Surge": [
+          "Volvo.list"
+        ],
+        "Loon": [
+          "Volvo.lsr"
+        ],
+        "Quantumult-X": [
+          "Volvo.list"
+        ],
+        "Egern": [
+          "Volvo.yaml"
+        ],
+        "Shadowrocket": [
+          "Volvo.list"
+        ],
+        "sing-box": [
+          "Volvo.srs",
+          "Volvo.json"
+        ]
+      }
+    },
+    {
+      "name": "Volvo CN",
+      "canonical_name": "Volvo CN",
+      "categories": [
+        "Foreign Direct"
+      ],
+      "routing": "direct",
+      "exact_count": 1,
+      "suffix_count": 0,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Volvo CN.mrs"
+        ],
+        "Stash": [
+          "Volvo CN.mrs"
+        ],
+        "Surge": [
+          "Volvo CN.list"
+        ],
+        "Loon": [
+          "Volvo CN.lsr"
+        ],
+        "Quantumult-X": [
+          "Volvo CN.list"
+        ],
+        "Egern": [
+          "Volvo CN.yaml"
+        ],
+        "Shadowrocket": [
+          "Volvo CN.list"
+        ],
+        "sing-box": [
+          "Volvo CN.srs",
+          "Volvo CN.json"
+        ]
+      }
+    },
+    {
       "name": "Voxmedia",
       "canonical_name": "Voxmedia",
       "categories": [
@@ -60643,6 +62114,48 @@
         "sing-box": [
           "Vultr.srs",
           "Vultr.json"
+        ]
+      }
+    },
+    {
+      "name": "W3Schools",
+      "canonical_name": "W3Schools",
+      "categories": [
+        "Developer"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "W3Schools.mrs"
+        ],
+        "Stash": [
+          "W3Schools.mrs"
+        ],
+        "Surge": [
+          "W3Schools.list"
+        ],
+        "Loon": [
+          "W3Schools.lsr"
+        ],
+        "Quantumult-X": [
+          "W3Schools.list"
+        ],
+        "Egern": [
+          "W3Schools.yaml"
+        ],
+        "Shadowrocket": [
+          "W3Schools.list"
+        ],
+        "sing-box": [
+          "W3Schools.srs",
+          "W3Schools.json"
         ]
       }
     },
@@ -61743,6 +63256,48 @@
       }
     },
     {
+      "name": "Wikimedia",
+      "canonical_name": "Wikimedia",
+      "categories": [
+        "Organizations"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 12,
+      "domain_count": 12,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 12,
+      "client_artifacts": {
+        "Mihomo": [
+          "Wikimedia.mrs"
+        ],
+        "Stash": [
+          "Wikimedia.mrs"
+        ],
+        "Surge": [
+          "Wikimedia.list"
+        ],
+        "Loon": [
+          "Wikimedia.lsr"
+        ],
+        "Quantumult-X": [
+          "Wikimedia.list"
+        ],
+        "Egern": [
+          "Wikimedia.yaml"
+        ],
+        "Shadowrocket": [
+          "Wikimedia.list"
+        ],
+        "sing-box": [
+          "Wikimedia.srs",
+          "Wikimedia.json"
+        ]
+      }
+    },
+    {
       "name": "Wildberries",
       "canonical_name": "Wildberries",
       "categories": [
@@ -61865,6 +63420,48 @@
         "sing-box": [
           "Windsurf.srs",
           "Windsurf.json"
+        ]
+      }
+    },
+    {
+      "name": "Windy",
+      "canonical_name": "Windy",
+      "categories": [
+        "Standalone"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Windy.mrs"
+        ],
+        "Stash": [
+          "Windy.mrs"
+        ],
+        "Surge": [
+          "Windy.list"
+        ],
+        "Loon": [
+          "Windy.lsr"
+        ],
+        "Quantumult-X": [
+          "Windy.list"
+        ],
+        "Egern": [
+          "Windy.yaml"
+        ],
+        "Shadowrocket": [
+          "Windy.list"
+        ],
+        "sing-box": [
+          "Windy.srs",
+          "Windy.json"
         ]
       }
     },
@@ -63551,6 +65148,48 @@
       }
     },
     {
+      "name": "Zendesk",
+      "canonical_name": "Zendesk",
+      "categories": [
+        "Brand Bundles"
+      ],
+      "routing": "proxy",
+      "exact_count": 7,
+      "suffix_count": 0,
+      "domain_count": 7,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 7,
+      "client_artifacts": {
+        "Mihomo": [
+          "Zendesk.mrs"
+        ],
+        "Stash": [
+          "Zendesk.mrs"
+        ],
+        "Surge": [
+          "Zendesk.list"
+        ],
+        "Loon": [
+          "Zendesk.lsr"
+        ],
+        "Quantumult-X": [
+          "Zendesk.list"
+        ],
+        "Egern": [
+          "Zendesk.yaml"
+        ],
+        "Shadowrocket": [
+          "Zendesk.list"
+        ],
+        "sing-box": [
+          "Zendesk.srs",
+          "Zendesk.json"
+        ]
+      }
+    },
+    {
       "name": "Zerion",
       "canonical_name": "Zerion",
       "categories": [
@@ -63927,6 +65566,90 @@
         "sing-box": [
           "Zoom CN.srs",
           "Zoom CN.json"
+        ]
+      }
+    },
+    {
+      "name": "Zotero",
+      "canonical_name": "Zotero",
+      "categories": [
+        "Brand Bundles"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Zotero.mrs"
+        ],
+        "Stash": [
+          "Zotero.mrs"
+        ],
+        "Surge": [
+          "Zotero.list"
+        ],
+        "Loon": [
+          "Zotero.lsr"
+        ],
+        "Quantumult-X": [
+          "Zotero.list"
+        ],
+        "Egern": [
+          "Zotero.yaml"
+        ],
+        "Shadowrocket": [
+          "Zotero.list"
+        ],
+        "sing-box": [
+          "Zotero.srs",
+          "Zotero.json"
+        ]
+      }
+    },
+    {
+      "name": "Zscaler",
+      "canonical_name": "Zscaler",
+      "categories": [
+        "Brand Bundles"
+      ],
+      "routing": "proxy",
+      "exact_count": 6,
+      "suffix_count": 1,
+      "domain_count": 7,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 7,
+      "client_artifacts": {
+        "Mihomo": [
+          "Zscaler.mrs"
+        ],
+        "Stash": [
+          "Zscaler.mrs"
+        ],
+        "Surge": [
+          "Zscaler.list"
+        ],
+        "Loon": [
+          "Zscaler.lsr"
+        ],
+        "Quantumult-X": [
+          "Zscaler.list"
+        ],
+        "Egern": [
+          "Zscaler.yaml"
+        ],
+        "Shadowrocket": [
+          "Zscaler.list"
+        ],
+        "sing-box": [
+          "Zscaler.srs",
+          "Zscaler.json"
         ]
       }
     },
@@ -67501,6 +69224,48 @@
       }
     },
     {
+      "name": "freeCodeCamp",
+      "canonical_name": "freeCodeCamp",
+      "categories": [
+        "Developer"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "freeCodeCamp.mrs"
+        ],
+        "Stash": [
+          "freeCodeCamp.mrs"
+        ],
+        "Surge": [
+          "freeCodeCamp.list"
+        ],
+        "Loon": [
+          "freeCodeCamp.lsr"
+        ],
+        "Quantumult-X": [
+          "freeCodeCamp.list"
+        ],
+        "Egern": [
+          "freeCodeCamp.yaml"
+        ],
+        "Shadowrocket": [
+          "freeCodeCamp.list"
+        ],
+        "sing-box": [
+          "freeCodeCamp.srs",
+          "freeCodeCamp.json"
+        ]
+      }
+    },
+    {
       "name": "gamersky",
       "canonical_name": "gamersky",
       "categories": [
@@ -67959,6 +69724,48 @@
         "sing-box": [
           "guokr.srs",
           "guokr.json"
+        ]
+      }
+    },
+    {
+      "name": "hCaptcha",
+      "canonical_name": "hCaptcha",
+      "categories": [
+        "Standalone"
+      ],
+      "routing": "proxy",
+      "exact_count": 1,
+      "suffix_count": 1,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "hCaptcha.mrs"
+        ],
+        "Stash": [
+          "hCaptcha.mrs"
+        ],
+        "Surge": [
+          "hCaptcha.list"
+        ],
+        "Loon": [
+          "hCaptcha.lsr"
+        ],
+        "Quantumult-X": [
+          "hCaptcha.list"
+        ],
+        "Egern": [
+          "hCaptcha.yaml"
+        ],
+        "Shadowrocket": [
+          "hCaptcha.list"
+        ],
+        "sing-box": [
+          "hCaptcha.srs",
+          "hCaptcha.json"
         ]
       }
     },
@@ -68516,12 +70323,12 @@
       ],
       "routing": "proxy",
       "exact_count": 0,
-      "suffix_count": 47,
-      "domain_count": 47,
+      "suffix_count": 9,
+      "domain_count": 9,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 47,
+      "total": 9,
       "client_artifacts": {
         "Mihomo": [
           "iCloud.mrs"
@@ -76260,12 +78067,12 @@
       ],
       "routing": "proxy",
       "exact_count": 1,
-      "suffix_count": 397,
-      "domain_count": 398,
+      "suffix_count": 395,
+      "domain_count": 396,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 398,
+      "total": 396,
       "client_artifacts": {
         "Mihomo": [
           "Facebook.mrs"

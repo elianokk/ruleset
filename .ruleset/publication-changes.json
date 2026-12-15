@@ -1,0 +1,2180 @@
+{
+  "baseline": "f784053f6716259b9d2dac20ad19f4bb22b73384",
+  "run_id": null,
+  "run_attempt": null,
+  "added": [
+    "BMW",
+    "BMW CN",
+    "Blender",
+    "Bridgestone",
+    "Bridgestone CN",
+    "Brilliant",
+    "CNET",
+    "Codecademy",
+    "Codeforces",
+    "DeepL",
+    "Egghead",
+    "FlyIO",
+    "Heroku",
+    "IINA",
+    "Khan Academy",
+    "Kodi",
+    "Laracasts",
+    "Linguee",
+    "Logitech",
+    "Logitech CN",
+    "MINI",
+    "OReilly",
+    "OpenWeather",
+    "Plex",
+    "Razer",
+    "Razer CN",
+    "SitePoint",
+    "TED",
+    "TechPowerUp",
+    "Twilio",
+    "Udacity",
+    "Udemy",
+    "Vercel",
+    "Volvo",
+    "Volvo CN",
+    "W3Schools",
+    "Wikimedia",
+    "Windy",
+    "Zendesk",
+    "Zotero",
+    "Zscaler",
+    "freeCodeCamp",
+    "hCaptcha"
+  ],
+  "removed": [],
+  "rules": {
+    "Academic": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "zotero.org"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Apple Account": {
+      "added": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "removed": {
+        "count": 11,
+        "ip": 0,
+        "domains": 11,
+        "examples": [
+          [
+            "domain_suffix",
+            "appleaccount.net"
+          ],
+          [
+            "domain_suffix",
+            "appleid-applemx.com"
+          ],
+          [
+            "domain_suffix",
+            "appleid-applemx.us"
+          ],
+          [
+            "domain_suffix",
+            "appleid-iclou.com"
+          ],
+          [
+            "domain_suffix",
+            "appleid-uk.us"
+          ],
+          [
+            "domain_suffix",
+            "appleid.berlin"
+          ],
+          [
+            "domain_suffix",
+            "appleid.com"
+          ],
+          [
+            "domain_suffix",
+            "appleid.hamburg"
+          ],
+          [
+            "domain_suffix",
+            "appleid.hk"
+          ],
+          [
+            "domain_suffix",
+            "ids-apple.com"
+          ],
+          [
+            "domain_suffix",
+            "myappleid.com"
+          ]
+        ]
+      },
+      "large_change": false
+    },
+    "BMW": {
+      "added": {
+        "count": 128,
+        "ip": 0,
+        "domains": 128,
+        "examples": [
+          [
+            "domain",
+            "configurator.bmw-motorrad.com"
+          ],
+          [
+            "domain",
+            "configure.bmw.co.uk"
+          ],
+          [
+            "domain",
+            "configure.mini.co.uk"
+          ],
+          [
+            "domain",
+            "faq.mini.ca"
+          ],
+          [
+            "domain",
+            "login.bmwusa.com"
+          ],
+          [
+            "domain",
+            "mibanco.bmw.es"
+          ],
+          [
+            "domain",
+            "mini.ca"
+          ],
+          [
+            "domain",
+            "myfi.bmw.fr"
+          ],
+          [
+            "domain",
+            "newsroom.rolls-roycemotorcars.com"
+          ],
+          [
+            "domain",
+            "offers.bmw.co.uk"
+          ],
+          [
+            "domain",
+            "securelogin.mini.ca"
+          ],
+          [
+            "domain",
+            "shop.bmw.co.uk"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "BMW CN": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "bmw.com.cn"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Blender": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "blender.org"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Braintree": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain",
+            "payments.braintree-api.com"
+          ],
+          [
+            "domain",
+            "payments.sandbox.braintree-api.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Bridgestone": {
+      "added": {
+        "count": 55,
+        "ip": 0,
+        "domains": 55,
+        "examples": [
+          [
+            "domain",
+            "commercial.bridgestone.com.br"
+          ],
+          [
+            "domain",
+            "commercial.bridgestone.com.mx"
+          ],
+          [
+            "domain",
+            "login.cfna.com"
+          ],
+          [
+            "domain",
+            "portal.bridgestonegolf.com"
+          ],
+          [
+            "domain",
+            "shop.bridgestonegolf.com"
+          ],
+          [
+            "domain",
+            "tires.bridgestone.cl"
+          ],
+          [
+            "domain",
+            "tires.bridgestone.co.cr"
+          ],
+          [
+            "domain",
+            "tires.bridgestone.com.ar"
+          ],
+          [
+            "domain",
+            "tires.bridgestone.com.br"
+          ],
+          [
+            "domain",
+            "tires.bridgestone.com.co"
+          ],
+          [
+            "domain",
+            "tires.bridgestone.com.mx"
+          ],
+          [
+            "domain",
+            "www.bridgestone-asiapacific.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Bridgestone CN": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain",
+            "www.bridgestone.com.cn"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Brilliant": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "brilliant.org"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "CNET": {
+      "added": {
+        "count": 4,
+        "ip": 0,
+        "domains": 4,
+        "examples": [
+          [
+            "domain",
+            "www.cnet.co.kr"
+          ],
+          [
+            "domain",
+            "www.cnet.de"
+          ],
+          [
+            "domain",
+            "www.cnetfrance.fr"
+          ],
+          [
+            "domain_suffix",
+            "cnet.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "China": {
+      "added": {
+        "count": 6,
+        "ip": 0,
+        "domains": 6,
+        "examples": [
+          [
+            "domain",
+            "cn.razerzone.com"
+          ],
+          [
+            "domain",
+            "www.bridgestone.com.cn"
+          ],
+          [
+            "domain",
+            "www.volvotrucks.com.cn"
+          ],
+          [
+            "domain_suffix",
+            "bmw.com.cn"
+          ],
+          [
+            "domain_suffix",
+            "logitech.com.cn"
+          ],
+          [
+            "domain_suffix",
+            "logitechg.com.cn"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Codecademy": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "codecademy.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Codeforces": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "codeforces.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Communication": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "twilio.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "DeepL": {
+      "added": {
+        "count": 6,
+        "ip": 0,
+        "domains": 6,
+        "examples": [
+          [
+            "domain",
+            "api-free.deepl.com"
+          ],
+          [
+            "domain",
+            "api.deepl.com"
+          ],
+          [
+            "domain",
+            "developers.deepl.com"
+          ],
+          [
+            "domain",
+            "status.deepl.com"
+          ],
+          [
+            "domain",
+            "support.deepl.com"
+          ],
+          [
+            "domain",
+            "www.deepl.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Developer": {
+      "added": {
+        "count": 20,
+        "ip": 0,
+        "domains": 20,
+        "examples": [
+          [
+            "domain",
+            "cdn.oreillystatic.com"
+          ],
+          [
+            "domain",
+            "community.fly.io"
+          ],
+          [
+            "domain",
+            "dashboard.heroku.com"
+          ],
+          [
+            "domain",
+            "devcenter.heroku.com"
+          ],
+          [
+            "domain",
+            "docs.fly.io"
+          ],
+          [
+            "domain",
+            "fly.io"
+          ],
+          [
+            "domain",
+            "help.heroku.com"
+          ],
+          [
+            "domain",
+            "id.heroku.com"
+          ],
+          [
+            "domain",
+            "signup.heroku.com"
+          ],
+          [
+            "domain",
+            "www.heroku.com"
+          ],
+          [
+            "domain",
+            "www.herokucdn.com"
+          ],
+          [
+            "domain_suffix",
+            "codecademy.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Egghead": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "egghead.io"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Facebook": {
+      "added": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "removed": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain_suffix",
+            "crowdtangle.com"
+          ],
+          [
+            "domain_suffix",
+            "workplace.com"
+          ]
+        ]
+      },
+      "large_change": false
+    },
+    "Finance": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "kakaopaysec.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "FlyIO": {
+      "added": {
+        "count": 3,
+        "ip": 0,
+        "domains": 3,
+        "examples": [
+          [
+            "domain",
+            "community.fly.io"
+          ],
+          [
+            "domain",
+            "docs.fly.io"
+          ],
+          [
+            "domain",
+            "fly.io"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Foreign Direct": {
+      "added": {
+        "count": 6,
+        "ip": 0,
+        "domains": 6,
+        "examples": [
+          [
+            "domain",
+            "cn.razerzone.com"
+          ],
+          [
+            "domain",
+            "www.bridgestone.com.cn"
+          ],
+          [
+            "domain",
+            "www.volvotrucks.com.cn"
+          ],
+          [
+            "domain_suffix",
+            "bmw.com.cn"
+          ],
+          [
+            "domain_suffix",
+            "logitech.com.cn"
+          ],
+          [
+            "domain_suffix",
+            "logitechg.com.cn"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Heroku": {
+      "added": {
+        "count": 7,
+        "ip": 0,
+        "domains": 7,
+        "examples": [
+          [
+            "domain",
+            "dashboard.heroku.com"
+          ],
+          [
+            "domain",
+            "devcenter.heroku.com"
+          ],
+          [
+            "domain",
+            "help.heroku.com"
+          ],
+          [
+            "domain",
+            "id.heroku.com"
+          ],
+          [
+            "domain",
+            "signup.heroku.com"
+          ],
+          [
+            "domain",
+            "www.heroku.com"
+          ],
+          [
+            "domain",
+            "www.herokucdn.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "IINA": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "iina.io"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Intuit": {
+      "added": {
+        "count": 3,
+        "ip": 0,
+        "domains": 3,
+        "examples": [
+          [
+            "domain_suffix",
+            "intuitbenefits.com"
+          ],
+          [
+            "domain_suffix",
+            "proseries.com"
+          ],
+          [
+            "domain_suffix",
+            "quickbooks.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Kakao": {
+      "added": {
+        "count": 11,
+        "ip": 0,
+        "domains": 11,
+        "examples": [
+          [
+            "domain",
+            "cf.res.s.zigzag.kr"
+          ],
+          [
+            "domain",
+            "connect.pastahealth.com"
+          ],
+          [
+            "domain",
+            "pastahealth.com"
+          ],
+          [
+            "domain",
+            "www.karechat.ai"
+          ],
+          [
+            "domain_suffix",
+            "kakaohealthcare.com"
+          ],
+          [
+            "domain_suffix",
+            "kakaoinvestment.com"
+          ],
+          [
+            "domain_suffix",
+            "kakaomobility.com"
+          ],
+          [
+            "domain_suffix",
+            "kakaopaysec.com"
+          ],
+          [
+            "domain_suffix",
+            "kakaopiccoma.com"
+          ],
+          [
+            "domain_suffix",
+            "kakaostyle.com"
+          ],
+          [
+            "domain_suffix",
+            "kakaovx.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": true
+    },
+    "Khan Academy": {
+      "added": {
+        "count": 4,
+        "ip": 0,
+        "domains": 4,
+        "examples": [
+          [
+            "domain",
+            "ka-cs-scratchpad-audio.s3.amazonaws.com"
+          ],
+          [
+            "domain_suffix",
+            "kasandbox.org"
+          ],
+          [
+            "domain_suffix",
+            "kastatic.org"
+          ],
+          [
+            "domain_suffix",
+            "khanacademy.org"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Kodi": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain_suffix",
+            "kodi.tv"
+          ],
+          [
+            "domain_suffix",
+            "kodi.wiki"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Laracasts": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "laracasts.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Linguee": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain",
+            "www.linguee.de"
+          ],
+          [
+            "domain_suffix",
+            "linguee.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Logitech": {
+      "added": {
+        "count": 6,
+        "ip": 0,
+        "domains": 6,
+        "examples": [
+          [
+            "domain_suffix",
+            "logi.com"
+          ],
+          [
+            "domain_suffix",
+            "logicool.co.jp"
+          ],
+          [
+            "domain_suffix",
+            "logitech.com"
+          ],
+          [
+            "domain_suffix",
+            "logitech.com.cn"
+          ],
+          [
+            "domain_suffix",
+            "logitechg.com"
+          ],
+          [
+            "domain_suffix",
+            "logitechg.com.cn"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Logitech CN": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain_suffix",
+            "logitech.com.cn"
+          ],
+          [
+            "domain_suffix",
+            "logitechg.com.cn"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "MINI": {
+      "added": {
+        "count": 9,
+        "ip": 0,
+        "domains": 9,
+        "examples": [
+          [
+            "domain",
+            "configure.mini.co.uk"
+          ],
+          [
+            "domain",
+            "faq.mini.ca"
+          ],
+          [
+            "domain",
+            "mini.ca"
+          ],
+          [
+            "domain",
+            "securelogin.mini.ca"
+          ],
+          [
+            "domain",
+            "www.mini.ca"
+          ],
+          [
+            "domain",
+            "www.mini.co.uk"
+          ],
+          [
+            "domain",
+            "www.mini.de"
+          ],
+          [
+            "domain_suffix",
+            "mini.com"
+          ],
+          [
+            "domain_suffix",
+            "miniusa.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Meta": {
+      "added": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "removed": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain_suffix",
+            "crowdtangle.com"
+          ],
+          [
+            "domain_suffix",
+            "workplace.com"
+          ]
+        ]
+      },
+      "large_change": false
+    },
+    "OReilly": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain",
+            "cdn.oreillystatic.com"
+          ],
+          [
+            "domain_suffix",
+            "oreilly.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "OpenWeather": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain",
+            "openweather.co.uk"
+          ],
+          [
+            "domain_suffix",
+            "openweathermap.org"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Organizations": {
+      "added": {
+        "count": 12,
+        "ip": 0,
+        "domains": 12,
+        "examples": [
+          [
+            "domain_suffix",
+            "mediawiki.org"
+          ],
+          [
+            "domain_suffix",
+            "wikibooks.org"
+          ],
+          [
+            "domain_suffix",
+            "wikidata.org"
+          ],
+          [
+            "domain_suffix",
+            "wikimedia.org"
+          ],
+          [
+            "domain_suffix",
+            "wikimediafoundation.org"
+          ],
+          [
+            "domain_suffix",
+            "wikinews.org"
+          ],
+          [
+            "domain_suffix",
+            "wikipedia.org"
+          ],
+          [
+            "domain_suffix",
+            "wikiquote.org"
+          ],
+          [
+            "domain_suffix",
+            "wikisource.org"
+          ],
+          [
+            "domain_suffix",
+            "wikiversity.org"
+          ],
+          [
+            "domain_suffix",
+            "wikivoyage.org"
+          ],
+          [
+            "domain_suffix",
+            "wiktionary.org"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "PayPal": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain",
+            "payments.braintree-api.com"
+          ],
+          [
+            "domain",
+            "payments.sandbox.braintree-api.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Payments Intl": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain",
+            "payments.braintree-api.com"
+          ],
+          [
+            "domain",
+            "payments.sandbox.braintree-api.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Pearson": {
+      "added": {
+        "count": 32,
+        "ip": 0,
+        "domains": 32,
+        "examples": [
+          [
+            "domain",
+            "apps.ilongman.com"
+          ],
+          [
+            "domain",
+            "www.activelearnprimary.co.uk"
+          ],
+          [
+            "domain",
+            "www.connectionseducation.com"
+          ],
+          [
+            "domain",
+            "www.pearsonactivelearn.com"
+          ],
+          [
+            "domain",
+            "www.pearsonplaces.com.au"
+          ],
+          [
+            "domain_suffix",
+            "connectionsacademy.com"
+          ],
+          [
+            "domain_suffix",
+            "pearson.com.au"
+          ],
+          [
+            "domain_suffix",
+            "pearson.com.hk"
+          ],
+          [
+            "domain_suffix",
+            "pearson.fr"
+          ],
+          [
+            "domain_suffix",
+            "pearson.pl"
+          ],
+          [
+            "domain_suffix",
+            "pearsonassessment.be"
+          ],
+          [
+            "domain_suffix",
+            "pearsonassessment.de"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Plex": {
+      "added": {
+        "count": 7,
+        "ip": 0,
+        "domains": 7,
+        "examples": [
+          [
+            "domain",
+            "forums.plex.tv"
+          ],
+          [
+            "domain",
+            "images.plex.tv"
+          ],
+          [
+            "domain",
+            "provider-static.plex.tv"
+          ],
+          [
+            "domain",
+            "status.plex.tv"
+          ],
+          [
+            "domain",
+            "support.plex.tv"
+          ],
+          [
+            "domain",
+            "watch.plex.tv"
+          ],
+          [
+            "domain",
+            "www.plex.tv"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Razer": {
+      "added": {
+        "count": 4,
+        "ip": 0,
+        "domains": 4,
+        "examples": [
+          [
+            "domain",
+            "rzr.to"
+          ],
+          [
+            "domain",
+            "www.respawnbyrazer.com"
+          ],
+          [
+            "domain_suffix",
+            "razer.com"
+          ],
+          [
+            "domain_suffix",
+            "razerzone.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Razer CN": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain",
+            "cn.razerzone.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "SitePoint": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "sitepoint.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Social Intl": {
+      "added": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "removed": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain_suffix",
+            "crowdtangle.com"
+          ],
+          [
+            "domain_suffix",
+            "workplace.com"
+          ]
+        ]
+      },
+      "large_change": false
+    },
+    "TED": {
+      "added": {
+        "count": 4,
+        "ip": 0,
+        "domains": 4,
+        "examples": [
+          [
+            "domain",
+            "courses.ted.com"
+          ],
+          [
+            "domain",
+            "gql.ted.com"
+          ],
+          [
+            "domain",
+            "support.ted.com"
+          ],
+          [
+            "domain",
+            "www.ted.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Tech Media": {
+      "added": {
+        "count": 6,
+        "ip": 0,
+        "domains": 6,
+        "examples": [
+          [
+            "domain",
+            "www.cnet.co.kr"
+          ],
+          [
+            "domain",
+            "www.cnet.de"
+          ],
+          [
+            "domain",
+            "www.cnetfrance.fr"
+          ],
+          [
+            "domain_suffix",
+            "cnet.com"
+          ],
+          [
+            "domain_suffix",
+            "techpowerup.com"
+          ],
+          [
+            "domain_suffix",
+            "tpucdn.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "TechPowerUp": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain_suffix",
+            "techpowerup.com"
+          ],
+          [
+            "domain_suffix",
+            "tpucdn.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Twilio": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "twilio.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Udacity": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "udacity.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Udemy": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain_suffix",
+            "udemy.com"
+          ],
+          [
+            "domain_suffix",
+            "udemycdn.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Vercel": {
+      "added": {
+        "count": 10,
+        "ip": 0,
+        "domains": 10,
+        "examples": [
+          [
+            "domain",
+            "ai-sdk.dev"
+          ],
+          [
+            "domain",
+            "assets.vercel.com"
+          ],
+          [
+            "domain",
+            "community.vercel.com"
+          ],
+          [
+            "domain",
+            "security.vercel.com"
+          ],
+          [
+            "domain",
+            "skills.sh"
+          ],
+          [
+            "domain",
+            "vercel.com"
+          ],
+          [
+            "domain",
+            "vercel.live"
+          ],
+          [
+            "domain",
+            "vercel.store"
+          ],
+          [
+            "domain_suffix",
+            "nextjs.org"
+          ],
+          [
+            "domain_suffix",
+            "vercel-status.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Volvo": {
+      "added": {
+        "count": 107,
+        "ip": 0,
+        "domains": 107,
+        "examples": [
+          [
+            "domain",
+            "assets.volvo.com"
+          ],
+          [
+            "domain",
+            "www.vfsco.com"
+          ],
+          [
+            "domain",
+            "www.volvobuses.at"
+          ],
+          [
+            "domain",
+            "www.volvobuses.be"
+          ],
+          [
+            "domain",
+            "www.volvobuses.ch"
+          ],
+          [
+            "domain",
+            "www.volvobuses.co.nz"
+          ],
+          [
+            "domain",
+            "www.volvobuses.co.uk"
+          ],
+          [
+            "domain",
+            "www.volvobuses.co.za"
+          ],
+          [
+            "domain",
+            "www.volvobuses.com.ar"
+          ],
+          [
+            "domain",
+            "www.volvobuses.com.au"
+          ],
+          [
+            "domain",
+            "www.volvobuses.com.br"
+          ],
+          [
+            "domain",
+            "www.volvobuses.com.pt"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Volvo CN": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain",
+            "www.volvotrucks.com.cn"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "W3Schools": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "w3schools.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Wikimedia": {
+      "added": {
+        "count": 12,
+        "ip": 0,
+        "domains": 12,
+        "examples": [
+          [
+            "domain_suffix",
+            "mediawiki.org"
+          ],
+          [
+            "domain_suffix",
+            "wikibooks.org"
+          ],
+          [
+            "domain_suffix",
+            "wikidata.org"
+          ],
+          [
+            "domain_suffix",
+            "wikimedia.org"
+          ],
+          [
+            "domain_suffix",
+            "wikimediafoundation.org"
+          ],
+          [
+            "domain_suffix",
+            "wikinews.org"
+          ],
+          [
+            "domain_suffix",
+            "wikipedia.org"
+          ],
+          [
+            "domain_suffix",
+            "wikiquote.org"
+          ],
+          [
+            "domain_suffix",
+            "wikisource.org"
+          ],
+          [
+            "domain_suffix",
+            "wikiversity.org"
+          ],
+          [
+            "domain_suffix",
+            "wikivoyage.org"
+          ],
+          [
+            "domain_suffix",
+            "wiktionary.org"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Windy": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "windy.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Zendesk": {
+      "added": {
+        "count": 7,
+        "ip": 0,
+        "domains": 7,
+        "examples": [
+          [
+            "domain",
+            "academy.zendesk.com"
+          ],
+          [
+            "domain",
+            "static.zdassets.com"
+          ],
+          [
+            "domain",
+            "status.zendesk.com"
+          ],
+          [
+            "domain",
+            "support.zendesk.com"
+          ],
+          [
+            "domain",
+            "web-assets.zendesk.com"
+          ],
+          [
+            "domain",
+            "www.zendesk.com"
+          ],
+          [
+            "domain",
+            "zendesk.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Zotero": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "zotero.org"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Zscaler": {
+      "added": {
+        "count": 7,
+        "ip": 0,
+        "domains": 7,
+        "examples": [
+          [
+            "domain",
+            "admin.zscaler.net"
+          ],
+          [
+            "domain",
+            "admin.zscalerbeta.net"
+          ],
+          [
+            "domain",
+            "admin.zscalerone.net"
+          ],
+          [
+            "domain",
+            "admin.zscalerthree.net"
+          ],
+          [
+            "domain",
+            "admin.zscalertwo.net"
+          ],
+          [
+            "domain",
+            "admin.zscloud.net"
+          ],
+          [
+            "domain_suffix",
+            "zscaler.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "freeCodeCamp": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "freecodecamp.org"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "hCaptcha": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain",
+            "www.hcaptchastatus.com"
+          ],
+          [
+            "domain_suffix",
+            "hcaptcha.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "iCloud": {
+      "added": {
+        "count": 5,
+        "ip": 0,
+        "domains": 5,
+        "examples": [
+          [
+            "domain_suffix",
+            "apple-cloudkit.com"
+          ],
+          [
+            "domain_suffix",
+            "apple-dns.net"
+          ],
+          [
+            "domain_suffix",
+            "apple-livephotoskit.com"
+          ],
+          [
+            "domain_suffix",
+            "gc.apple.com"
+          ],
+          [
+            "domain_suffix",
+            "iwork.apple.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 43,
+        "ip": 0,
+        "domains": 43,
+        "examples": [
+          [
+            "domain_suffix",
+            "applemx-icloud.com"
+          ],
+          [
+            "domain_suffix",
+            "icloud-isupport.com"
+          ],
+          [
+            "domain_suffix",
+            "icloud-sandbox.com"
+          ],
+          [
+            "domain_suffix",
+            "icloud.ch"
+          ],
+          [
+            "domain_suffix",
+            "icloud.com.akadns.net"
+          ],
+          [
+            "domain_suffix",
+            "icloud.com.edgekey.net"
+          ],
+          [
+            "domain_suffix",
+            "icloud.de"
+          ],
+          [
+            "domain_suffix",
+            "icloud.ee"
+          ],
+          [
+            "domain_suffix",
+            "icloud.fi"
+          ],
+          [
+            "domain_suffix",
+            "icloud.fr"
+          ],
+          [
+            "domain_suffix",
+            "icloud.hu"
+          ],
+          [
+            "domain_suffix",
+            "icloud.ie"
+          ]
+        ]
+      },
+      "large_change": true
+    }
+  },
+  "large_changes": [
+    "Kakao",
+    "iCloud"
+  ],
+  "before": {
+    "brands": 50,
+    "products": 132,
+    "v2fly": "de0da556efcedcde5a4f8e8499207418de689981",
+    "loyalsoldier": "202612142204",
+    "national": {
+      "ipv4_count": 4139,
+      "ipv6_count": 1292,
+      "commit": "188fad39574a1f2b200f99810cba4b599821fec2"
+    },
+    "unmapped": {
+      "none": 403,
+      "full": 156,
+      "partial": 113
+    },
+    "pending": 249,
+    "icloud_pending": 33,
+    "held": 0,
+    "shared_ips": 61
+  },
+  "after": {
+    "brands": 62,
+    "products": 138,
+    "v2fly": "de0da556efcedcde5a4f8e8499207418de689981",
+    "loyalsoldier": "202612142204",
+    "national": {
+      "ipv4_count": 4139,
+      "ipv6_count": 1292,
+      "commit": "188fad39574a1f2b200f99810cba4b599821fec2"
+    },
+    "unmapped": {
+      "none": 366,
+      "full": 156,
+      "partial": 113
+    },
+    "pending": 269,
+    "icloud_pending": 32,
+    "held": 0,
+    "shared_ips": 61
+  },
+  "upstream_groups": {
+    "baseline": "202612142204",
+    "current": "202612142204",
+    "added": [],
+    "removed": []
+  }
+}

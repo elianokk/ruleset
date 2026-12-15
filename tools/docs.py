@@ -672,7 +672,7 @@ def source_docs(build):
              '| `@-!cn` | 展开 `include` 时排除带 `!cn` 属性的记录 | — |',
              '`category-*` 文件列出分类成员，服务文件提供平台规则，`@...` 标记单条记录的属性。已命名的服务生成独立细则，未命名的域名保留在汇总中。无法归类的记录会注明处理状态。\n\nAds 收录带 `@ads` 的条目、筛选后的 `category-ads` 记录和补充规则。公司主站即使列在 `category-ads-all` 中，也不会仅凭所属行业被拦截。',
              '## 国内补充与业务边界',
-             f'[fastoo](https://www.nodeseek.com/space/6028) 维护的[域名清单]({SOURCE_URL}) 用于核对 China-Native。本次快照包含 {build["source_valid_domain_count"]:,} 个不同的域名。构建工具会将清单与已有规则、国际业务例外比对，暂缓收录[存在冲突的域名](../region-conflicts.json)，其余补入 China-Native。平台细则沿用原有分类。',
+             f'[fastoo](https://www.nodeseek.com/space/6028) 维护的[域名清单]({SOURCE_URL}) 用于核对 China-Native。本次快照包含 {build["source_valid_domain_count"]:,} 个不同的域名。构建工具会将清单与已有规则、国际业务例外比对，暂缓收录[存在冲突的域名](../region-conflicts.json)，保留外企直连归属，其余域名经过拦截规则过滤后补入 China-Native。当前快照中的域名[暂停 DNS 复查和失效剔除](PIPELINE.md#如何判定直连域名失效)。平台细则沿用原有分类。',
              '例如 `z.ai` 的国际业务与 `zchat.z.ai` 的大陆业务分别处理。域名注册主体、备案、IP 所在地和实际业务区域分别记录，不能用其中一项替代全部判断。',
              '## 如何核对上游差异',
              '同步时读取 [SukkaW/Surge](https://github.com/SukkaW/Surge) 的提交和文件变更记录。构建工具根据 [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) 单独生成解析策略，并记录覆盖范围的差异。',
@@ -795,6 +795,8 @@ def supporting_docs(build):
 
 GitHub Actions 的主任务安排在每天北京时间 03:30，实际启动时间以运行记录为准。04:47 再检查一次。如果当天 03:30 之后启动的完整更新已经通过核验并推送到 `main`，就跳过补跑。否则重新执行完整流程。
 
+06:17，独立的只读任务核对 `main` 上的发布记录和 GitHub 的运行结果。分支、工作流、运行编号、重试次数或结果不符时，检查会报错。三次任务都依赖 GitHub 调度，调度延迟时，告警也可能推迟。
+
 只改动 `icons/` 的提交仅更新图标清单和首页数量。仅更新图标、手动跳过测试、上游下载失败后回退到旧快照，都不会写入当天的完整更新记录。
 
 ## 一次构建会做什么
@@ -813,19 +815,24 @@ GitHub Actions 的主任务安排在每天北京时间 03:30，实际启动时�
 
 首次同步建立分类基线。以后每个版本记录新增、移除和本仓库未映射的分组。国内、广告、国际 AI 和品牌差异只供复核。相同主机的精确匹配不能代表后缀，正则和关键词仅按相同类型和原式比较。
 
+质量报告分开列出两类缺口。`upstream.groups` 比较未映射分组与全部订阅，`upstream.same_name` 只比较同名订阅。精确匹配几个主机仍可能无法覆盖上游后缀。`apple_brand_only` 列出移出产品细则、仍由 Apple 总订阅覆盖的后缀。每次构建都会检查这些后缀是否误回产品细则。
+
 ## 持久保存的文件
 
 | 文件或目录 | 用途 |
 | --- | --- |
 | `.ruleset/cache/` | 最近成功的来源快照及下载元数据 |
 | `.ruleset/source-lock.json` | 来源提交、文件摘要与引用关系 |
-| `.ruleset/brand-coverage.json` | 品牌、关联产品与待核对的上游分类及服务 |
+| `.ruleset/registry/brand-reviews.json` | 记录品牌归属、来源、核对日期、证据及允许匹配的主机 |
+| `.ruleset/brand-coverage.json` | `brand_review` 列出新增、变更和移除的记录。已排除或暂缓收录的域名保留在审核表中 |
 | `.ruleset/quality-report.json` | 订阅顺序、正常业务样本、网段交叉和上游分组的逐项结果 |
+| `.ruleset/publication-changes.json` | 以上次更新完整发布记录的提交为基准，列出订阅增删、域名和 IP 变化及大幅变动的订阅 |
 | `.ruleset/quality-held.json` | 分类时暂缓收录的规则、原因和来源 |
 | `.ruleset/catalog-audit.json` | 最终订阅的品牌漏项、相同内容及直连覆盖变化 |
 | `.ruleset/compiler-input-hashes.json` | 各规则的编译输入及输出 SHA-256 |
 | `.ruleset/rule-updates.json` | 规则内容摘要与上次变化时间，细则表格按北京时间显示 |
-| `.ruleset/temporary.jsonl` | 临时生命周期状态、失败日及下次观察时间 |
+| `.ruleset/lifecycle-report.json` | 最近一次检查的范围、跳过数、解析结果和待复查数 |
+| `.ruleset/temporary.jsonl` | 历史检查记录、失败日和复查时间，含已暂停复查的域名 |
 | `.ruleset/dead.jsonl` | 确定失效记录 |
 | `.ruleset/build-manifest.json` | 本次生成的全部规则、分类、动作和条数 |
 | `.ruleset/last-full-check.json` | 最近一次通过完整核验的任务编号、重试次数和起止时间 |
@@ -837,13 +844,21 @@ GitHub Actions 的主任务安排在每天北京时间 03:30，实际启动时�
 | `.ruleset/cache/network-lock.json` | Peter Lowe 两份清单的地址、PT-depiler 提交与快照摘要 |
 | `.ruleset/*-report.json` | 拦截集合去重及各格式覆盖情况 |
 
-编译输入的哈希值未变时，构建工具复用已有的 MRS 和 SRS。下载失败时保留最近一次成功的快照。上游移除的国内域名先保留，再按下节的流程复查。缓存随 `main` 分支一起提交。
+编译输入的哈希值未变时，构建工具复用已有的 MRS 和 SRS。下载失败时保留最近一次成功的快照。缓存随 `main` 分支一起提交。
 
 ## 如何判定直连域名失效
 
-每天检查到期记录并保存结果。连续失败 10 个自然日后，分别在观察期的第 3、6、9 天复查。三次复查仍失败才移入失效清单。期间只要恢复一次，失败天数就从零开始算。
+**fastoo 当前快照中的域名暂停复查。** 即使其他直连清单也收录了同名域名，构建工具仍保留原检查记录，跳过 DNS 复查、失效剔除和域名归属复核。快照照常同步，区域冲突和拦截规则照常检查。域名移出快照后，工具会把它放入历史保留清单，重新纳入复查。
+
+其他直连域名和登记的 IP 端点每次默认最多检查 5,000 条。优先复查失败记录。正常记录通常在 30 天后复查。若同一天到期的记录过多，工具会把部分复查提前到有空余的日期。
+
+连续失败 10 个自然日后，分别在观察期的第 3、6、9 天复查。三次复查仍失败才移入失效清单。期间只要恢复一次，失败天数就从零开始算。
+
+如果本次新增失败至少 30 条，且占全部检查的三分之一或以上，工具会暂停本次剔除，次日复查。若同时有至少 100 条记录在最后一次复查时失败，首次遇到这批记录时也会暂缓。此后若仍达到 100 条，每次最多处理 99 条已暂缓且再次失败的记录，其余留到次日。
 
 只有多个独立且工作正常的 DNS 解析器都返回 `NXDOMAIN`，才算域名解析失败。超时、`SERVFAIL`、缺少 A 记录、HTTP 403 或 404、`ping` 失败都不足以判定域名失效。仅对明确标注端口的 IP 端点检查 TCP 连接。
+
+只查到 NS 记录时，工具会标记为 `delegated`。这表示域名有 DNS 托管信息，网页能否打开还要看具体服务。例如，多邻国英语考试中国站使用 `englishtest.duolingo.cn`，不能从另一个根域名的 NS 记录推断考试入口是否可用。
 
 GitHub Actions 能访问某个域名，无法说明大陆网络也能直连。构建工具分别记录域名解析状态、业务区域和 IP 所在地。
 

@@ -141,6 +141,7 @@ DOMAIN-SUFFIX,telegram.space
 DOMAIN-SUFFIX,telesco.pe
 DOMAIN-SUFFIX,temp-mail.org
 DOMAIN-SUFFIX,tg.dev
+DOMAIN-SUFFIX,twilio.com
 DOMAIN-SUFFIX,tx.me
 DOMAIN-SUFFIX,ui-portal.de
 DOMAIN-SUFFIX,uicdn.com

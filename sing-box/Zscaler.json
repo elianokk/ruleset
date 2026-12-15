@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "admin.zscaler.net",
+        "admin.zscalerbeta.net",
+        "admin.zscalerone.net",
+        "admin.zscalerthree.net",
+        "admin.zscalertwo.net",
+        "admin.zscloud.net"
+      ],
+      "domain_suffix": [
+        "zscaler.com"
+      ]
+    }
+  ]
+}

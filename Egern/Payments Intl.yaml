@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 893
+# Rule Count: 895
 
 domain_set:
   - 2checkout.com
@@ -26,7 +26,9 @@ domain_set:
   - paddle.com
   - pay.google.com
   - pay.samsung.com
+  - payments.braintree-api.com
   - payments.google.com
+  - payments.sandbox.braintree-api.com
   - payoneer.com
   - skrill.com
   - spay.samsung.com

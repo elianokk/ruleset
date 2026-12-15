@@ -2,6 +2,11 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "www.cnet.co.kr",
+        "www.cnet.de",
+        "www.cnetfrance.fr"
+      ],
       "domain_suffix": [
         "9to5google.com",
         "9to5mac.com",
@@ -10,6 +15,7 @@
         "androidauthority.com",
         "androidpolice.com",
         "appleinsider.com",
+        "cnet.com",
         "digitaltrends.com",
         "dronedj.com",
         "electrek.co",
@@ -19,11 +25,13 @@
         "spaceexplored.com",
         "startupschool.org",
         "technews.tw",
+        "techpowerup.com",
         "techradar.com",
         "techspot.com",
         "thetype.com",
         "theverge.com",
         "tomsguide.com",
+        "tpucdn.com",
         "typeisbeautiful.com",
         "ycombinator.com",
         "zdnet.com",

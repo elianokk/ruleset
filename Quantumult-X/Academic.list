@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 464
+# Updated: 2026/12/15
+# Rule Count: 465
 
 host,angle.com.tw,proxy
 host,beck-online.beck.de,proxy
@@ -467,3 +467,4 @@ host-suffix,zenodo.org,proxy
 host-suffix,zlib.life,proxy
 host-suffix,zlibcdn.com,proxy
 host-suffix,zlibcdn2.com,proxy
+host-suffix,zotero.org,proxy

@@ -1,9 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 232
+# Updated: 2026/12/15
+# Rule Count: 234
 
 domain_set:
+  - payments.braintree-api.com
+  - payments.sandbox.braintree-api.com
   - venmo.s3.amazonaws.com
 
 domain_suffix_set:

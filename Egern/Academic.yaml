@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 464
+# Updated: 2026/12/15
+# Rule Count: 465
 
 domain_set:
   - angle.com.tw
@@ -470,3 +470,4 @@ domain_suffix_set:
   - zlib.life
   - zlibcdn.com
   - zlibcdn2.com
+  - zotero.org

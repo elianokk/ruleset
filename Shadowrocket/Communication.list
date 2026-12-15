@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 303
+# Updated: 2026/12/15
+# Rule Count: 304
 
 DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
 DOMAIN,facetime.apple.com
@@ -146,6 +146,7 @@ DOMAIN-SUFFIX,telegram.space
 DOMAIN-SUFFIX,telesco.pe
 DOMAIN-SUFFIX,temp-mail.org
 DOMAIN-SUFFIX,tg.dev
+DOMAIN-SUFFIX,twilio.com
 DOMAIN-SUFFIX,tx.me
 DOMAIN-SUFFIX,ui-portal.de
 DOMAIN-SUFFIX,uicdn.com

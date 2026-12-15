@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 7
+
+host,academy.zendesk.com,proxy
+host,static.zdassets.com,proxy
+host,status.zendesk.com,proxy
+host,support.zendesk.com,proxy
+host,web-assets.zendesk.com,proxy
+host,www.zendesk.com,proxy
+host,zendesk.com,proxy

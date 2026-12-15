@@ -146,7 +146,7 @@ def differences(base, upstream, lock, attrs):
               'v2fly_commit': json.loads((CACHE / 'v2fly/lock.json').read_bytes())['commit'],
               'scope': 'Coverage by exact/suffix. Keyword and regex compared literally. Review only, no auto-merge.',
               'release_changes': lock['changes'],
-              'unmapped_upstream': sorted(upstream.keys() - base.keys() - ALIASES.keys() - set(IMPORTS)),
+              'unmapped_upstream': sorted(upstream.keys() - base.keys() - ALIASES.keys() - set(IMPORTS) - set(BRANDS.values())),
               'brands_checked': len(BRANDS), 'comparisons': summary,
               'attributes': {code: a for code, a in sorted(attrs.items()) if a},
               'details': DETAIL.name, 'tsv_sha256': hashlib.sha256(output).hexdigest()}

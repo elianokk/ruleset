@@ -14,8 +14,8 @@
 | Games Intl | 923 | 国际游戏平台、游戏服务与社区 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.json) | 2026/12/15 |
 | News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.json) | 2026/12/14 |
 | Media Intl | 1,007 | 国际影视、音乐、播客与非新闻直播 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.json) | 2026/12/15 |
-| Social Intl | 872 | 国际社交、即时通信与社区 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.json) | 2026/12/15 |
-| Payments Intl | 893 | 国际支付、收单、电子钱包与汇款服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.json) | 2026/12/15 |
+| Social Intl | 870 | 国际社交、即时通信与社区 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.json) | 2026/12/15 |
+| Payments Intl | 895 | 国际支付、收单、电子钱包与汇款服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.json) | 2026/12/15 |
 | Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Crypto.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Crypto.json) | 2026/12/14 |
 | Banks | 703 | 各国和地区的知名银行服务，排除中国大陆 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks.json) | 2026/12/15 |
 
@@ -29,7 +29,7 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 | Apple | 1,465 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple.json) | 2026/12/13 |
 | Amazon | 244 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Amazon.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Amazon.json) | 2026/12/13 |
 | Microsoft | 832 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Update CN、Xbox | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft.json) | 2026/12/13 |
-| Meta | 554 | Facebook、Facebook Dev、Instagram、Meta AI、Oculus、Threads、WhatsApp | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Meta.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Meta.json) | 2026/12/13 |
+| Meta | 552 | Facebook、Facebook Dev、Instagram、Meta AI、Oculus、Threads、WhatsApp | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Meta.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Meta.json) | 2026/12/15 |
 | Sony | 120 | PlayStation、Sonypictures | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sony.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sony.json) | 2026/12/13 |
 | Adobe | 122 | Adobe CN、Behance、Creative Cloud、Typekit | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Adobe.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Adobe.json) | 2026/12/13 |
 | Mozilla | 67 | Firefox、MDN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Mozilla.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Mozilla.json) | 2026/12/13 |
@@ -71,10 +71,22 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 | Duolingo | 2 | Duolingo CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Duolingo.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Duolingo.json) | 2026/12/15 |
 | Mapbox | 2 | Mapbox CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Mapbox.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Mapbox.json) | 2026/12/15 |
 | CloudConvert | 1 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CloudConvert.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CloudConvert.json) | 2026/12/15 |
-| Kakao | 32 | KakaoTalk | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Kakao.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Kakao.json) | 2026/12/15 |
-| Intuit | 6 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Intuit.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Intuit.json) | 2026/12/15 |
-| Pearson | 11 | Pearson CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Pearson.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Pearson.json) | 2026/12/15 |
+| Kakao | 43 | KakaoTalk | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Kakao.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Kakao.json) | 2026/12/15 |
+| Intuit | 9 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Intuit.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Intuit.json) | 2026/12/15 |
+| Pearson | 43 | Pearson CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Pearson.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Pearson.json) | 2026/12/15 |
 | Acer | 3 | Acer CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Acer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Acer.json) | 2026/12/15 |
+| Logitech | 6 | Logitech CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Logitech.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Logitech.json) | 2026/12/15 |
+| Razer | 4 | Razer CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Razer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Razer.json) | 2026/12/15 |
+| Zotero | 1 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zotero.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zotero.json) | 2026/12/15 |
+| Khan Academy | 4 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Khan%20Academy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Khan%20Academy.json) | 2026/12/15 |
+| Udemy | 2 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Udemy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Udemy.json) | 2026/12/15 |
+| Blender | 1 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Blender.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Blender.json) | 2026/12/15 |
+| Zscaler | 7 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zscaler.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zscaler.json) | 2026/12/15 |
+| BMW | 128 | BMW CN、MINI | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BMW.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BMW.json) | 2026/12/15 |
+| Volvo | 107 | Volvo CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Volvo.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Volvo.json) | 2026/12/15 |
+| Bridgestone | 55 | Bridgestone CN | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bridgestone.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bridgestone.json) | 2026/12/15 |
+| Vercel | 10 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Vercel.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Vercel.json) | 2026/12/15 |
+| Zendesk | 7 | 品牌服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zendesk.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zendesk.json) | 2026/12/15 |
 
 需要单独分流的产品放在品牌前，例如 Windows Update CN → Microsoft、Twitch → Amazon。如需单独处理阿里云上的 GitLab 静态资源，请将 Gitlab 放在 China 前。
 
@@ -92,11 +104,11 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Developer | 764 | 开发者平台、代码托管、构建和软件开发服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Developer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Developer.json) | 2026/12/13 |
+| Developer | 784 | 开发者平台、代码托管、构建和软件开发服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Developer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Developer.json) | 2026/12/15 |
 | E-commerce | 1,200 | 国际电商、零售与购物平台 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/E-commerce.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/E-commerce.json) | 2026/12/13 |
-| Academic | 464 | 学术出版、论文检索与研究服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Academic.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Academic.json) | 2026/12/13 |
+| Academic | 465 | 学术出版、论文检索与研究服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Academic.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Academic.json) | 2026/12/15 |
 | Cloud Storage | 58 | 网盘、文件同步与云端存储服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cloud%20Storage.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cloud%20Storage.json) | 2026/12/13 |
-| Communication | 303 | 即时通信、协作与社区消息服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Communication.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Communication.json) | 2026/12/13 |
+| Communication | 304 | 即时通信、协作与社区消息服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Communication.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Communication.json) | 2026/12/15 |
 | Password Managers | 32 | 密码管理服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Password%20Managers.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Password%20Managers.json) | 2026/12/13 |
 | Speedtest | 308 | 网络测速与测速节点 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Speedtest.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Speedtest.json) | 2026/12/13 |
 | IP Check | 1,649 | 公网 IP、地理位置与 IPv6 检测 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IP%20Check.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IP%20Check.json) | 2026/12/14 |
@@ -107,8 +119,8 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 | Android Downloads | 11 | Android 应用商店与安装包下载 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Android%20Downloads.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Android%20Downloads.json) | 2026/12/13 |
 | Web Archive | 18 | 网页存档与历史快照 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Web%20Archive.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Web%20Archive.json) | 2026/12/13 |
 | Containers | 9 | 容器镜像仓库 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Containers.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Containers.json) | 2026/12/13 |
-| Tech Media | 25 | 科技媒体与开发者资讯 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tech%20Media.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tech%20Media.json) | 2026/12/13 |
-| Finance | 848 | 券商、金融平台及部分银行与支付服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Finance.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Finance.json) | 2026/12/14 |
+| Tech Media | 31 | 科技媒体与开发者资讯 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tech%20Media.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tech%20Media.json) | 2026/12/15 |
+| Finance | 849 | 券商、金融平台及部分银行与支付服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Finance.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Finance.json) | 2026/12/15 |
 | Antivirus | 67 | 安全软件与病毒库服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Antivirus.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Antivirus.json) | 2026/12/13 |
 | DDNS | 111 | 动态域名服务，可能包含用户自建站点 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DDNS.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DDNS.json) | 2026/12/13 |
 | VoIP | 3 | 网络电话服务，目前仅含 Talkatone | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/VoIP.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/VoIP.json) | 2026/12/15 |
@@ -117,7 +129,7 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 | CDN | 160 | 内容分发网络，可能影响使用共享节点的第三方站点 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CDN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CDN.json) | 2026/12/13 |
 | DoH | 133 | 加密 DNS 查询主机，保留已审核的国内直连入口 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DoH.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DoH.json) | 2026/12/15 |
 | NTP | 90 | 网络时间同步服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/NTP.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/NTP.json) | 2026/12/13 |
-| Organizations | 122 | 非营利组织、基金会与开放项目 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Organizations.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Organizations.json) | 2026/12/13 |
+| Organizations | 134 | 非营利组织、基金会与开放项目 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Organizations.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Organizations.json) | 2026/12/15 |
 
 ## 🏠 直连集合
 
@@ -125,9 +137,9 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 53,597 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.json) | 2026/12/15 |
+| China | 53,603 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.json) | 2026/12/15 |
 | China-Native | 53,129 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China-Native.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China-Native.json) | 2026/12/15 |
-| Foreign Direct | 470 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Foreign%20Direct.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Foreign%20Direct.json) | 2026/12/15 |
+| Foreign Direct | 476 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Foreign%20Direct.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Foreign%20Direct.json) | 2026/12/15 |
 
 ## 可选网络分流
 
@@ -254,7 +266,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | APKPure | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APKPure.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APKPure.json) | 2026/12/13 |
 | APNs | 13 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APNs.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/APNs.json) | 2026/12/13 |
 | App Store | 18 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/App%20Store.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/App%20Store.json) | 2026/12/13 |
-| Apple Account | 16 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Account.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Account.json) | 2026/12/13 |
+| Apple Account | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Account.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Account.json) | 2026/12/15 |
 | Apple CDN CN | 37 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20CDN%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20CDN%20CN.json) | 2026/12/13 |
 | Apple CN | 130 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20CN.json) | 2026/12/15 |
 | Apple Developer | 33 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Developer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Developer.json) | 2026/12/13 |
@@ -354,6 +366,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | bluepoch-games | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/bluepoch-games.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/bluepoch-games.json) | 2026/12/11 |
 | Bluesky | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bluesky.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bluesky.json) | 2026/12/11 |
 | BMO CA | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BMO%20CA.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BMO%20CA.json) | 2026/12/14 |
+| BMW CN | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BMW%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BMW%20CN.json) | 2026/12/15 |
 | BNP Paribas FR | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BNP%20Paribas%20FR.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BNP%20Paribas%20FR.json) | 2026/12/14 |
 | BNU MO | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BNU%20MO.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BNU%20MO.json) | 2026/12/11 |
 | BOCHK HK | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BOCHK%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BOCHK%20HK.json) | 2026/12/11 |
@@ -366,8 +379,10 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | bootcdn | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/bootcdn.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/bootcdn.json) | 2026/12/11 |
 | Bootstrap | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bootstrap.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bootstrap.json) | 2026/12/13 |
 | Boxun | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Boxun.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Boxun.json) | 2026/12/11 |
-| Braintree | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Braintree.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Braintree.json) | 2026/12/11 |
+| Braintree | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Braintree.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Braintree.json) | 2026/12/15 |
 | Braveux | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Braveux.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Braveux.json) | 2026/12/13 |
+| Bridgestone CN | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bridgestone%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bridgestone%20CN.json) | 2026/12/15 |
+| Brilliant | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Brilliant.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Brilliant.json) | 2026/12/15 |
 | Broadcom CN | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Broadcom%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Broadcom%20CN.json) | 2026/12/13 |
 | BscScan | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BscScan.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BscScan.json) | 2026/12/13 |
 | Bunq NL | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bunq%20NL.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bunq%20NL.json) | 2026/12/13 |
@@ -452,9 +467,12 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | CNBC | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CNBC.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CNBC.json) | 2026/12/11 |
 | Cnbeta | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cnbeta.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cnbeta.json) | 2026/12/11 |
 | cnblogs | 8 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/cnblogs.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/cnblogs.json) | 2026/12/11 |
+| CNET | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CNET.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CNET.json) | 2026/12/15 |
 | cnki | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/cnki.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/cnki.json) | 2026/12/11 |
 | CNN | 9 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CNN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CNN.json) | 2026/12/11 |
 | Codeberg | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Codeberg.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Codeberg.json) | 2026/12/13 |
+| Codecademy | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Codecademy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Codecademy.json) | 2026/12/15 |
+| Codeforces | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Codeforces.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Codeforces.json) | 2026/12/15 |
 | CodeRabbit | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CodeRabbit.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CodeRabbit.json) | 2026/12/11 |
 | coding | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/coding.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/coding.json) | 2026/12/11 |
 | Cohere | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cohere.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cohere.json) | 2026/12/11 |
@@ -511,6 +529,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Debian | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Debian.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Debian.json) | 2026/12/13 |
 | dedao | 10 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/dedao.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/dedao.json) | 2026/12/11 |
 | deepin | 13 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/deepin.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/deepin.json) | 2026/12/11 |
+| DeepL | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DeepL.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DeepL.json) | 2026/12/15 |
 | DeepSeek | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DeepSeek.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DeepSeek.json) | 2026/12/11 |
 | DeepSeek Global | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DeepSeek%20Global.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DeepSeek%20Global.json) | 2026/12/14 |
 | DeepWiki | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DeepWiki.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DeepWiki.json) | 2026/12/11 |
@@ -577,6 +596,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Ebay | 324 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ebay.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ebay.json) | 2026/12/13 |
 | Ebuyer | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ebuyer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ebuyer.json) | 2026/12/13 |
 | Eduhk | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Eduhk.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Eduhk.json) | 2026/12/13 |
+| Egghead | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Egghead.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Egghead.json) | 2026/12/15 |
 | EleBank HK | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/EleBank%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/EleBank%20HK.json) | 2026/12/14 |
 | Electron | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Electron.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Electron.json) | 2026/12/13 |
 | Eleme | 9 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Eleme.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Eleme.json) | 2026/12/11 |
@@ -604,7 +624,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | everbright | 15 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/everbright.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/everbright.json) | 2026/12/11 |
 | Exodus | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Exodus.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Exodus.json) | 2026/12/13 |
 | F-Droid | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/F-Droid.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/F-Droid.json) | 2026/12/13 |
-| Facebook | 398 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Facebook.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Facebook.json) | 2026/12/14 |
+| Facebook | 396 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Facebook.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Facebook.json) | 2026/12/15 |
 | Facebook Dev | 44 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Facebook%20Dev.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Facebook%20Dev.json) | 2026/12/13 |
 | FACEIT | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/FACEIT.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/FACEIT.json) | 2026/12/11 |
 | FaceTime | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/FaceTime.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/FaceTime.json) | 2026/12/13 |
@@ -633,6 +653,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Flowwow | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Flowwow.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Flowwow.json) | 2026/12/13 |
 | Flutter | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Flutter.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Flutter.json) | 2026/12/13 |
 | Fluxer | 11 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Fluxer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Fluxer.json) | 2026/12/13 |
+| FlyIO | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/FlyIO.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/FlyIO.json) | 2026/12/15 |
 | focuschina | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/focuschina.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/focuschina.json) | 2026/12/11 |
 | Fontawesome | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Fontawesome.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Fontawesome.json) | 2026/12/13 |
 | Forbes | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Forbes.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Forbes.json) | 2026/12/11 |
@@ -644,6 +665,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Framer | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Framer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Framer.json) | 2026/12/13 |
 | France 24 | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/France%2024.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/France%2024.json) | 2026/12/14 |
 | Freebuff | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Freebuff.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Freebuff.json) | 2026/12/13 |
+| freeCodeCamp | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/freeCodeCamp.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/freeCodeCamp.json) | 2026/12/15 |
 | Freenode | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Freenode.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Freenode.json) | 2026/12/13 |
 | Freetrade | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Freetrade.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Freetrade.json) | 2026/12/13 |
 | Ftv | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ftv.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ftv.json) | 2026/12/11 |
@@ -723,8 +745,10 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Hashicorp | 8 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hashicorp.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hashicorp.json) | 2026/12/13 |
 | HashKey Exchange | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HashKey%20Exchange.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HashKey%20Exchange.json) | 2026/12/11 |
 | Haskell | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Haskell.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Haskell.json) | 2026/12/13 |
+| hCaptcha | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/hCaptcha.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/hCaptcha.json) | 2026/12/15 |
 | Helius | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Helius.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Helius.json) | 2026/12/11 |
 | herogame | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/herogame.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/herogame.json) | 2026/12/11 |
+| Heroku | 7 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Heroku.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Heroku.json) | 2026/12/15 |
 | hikvision | 8 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/hikvision.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/hikvision.json) | 2026/12/11 |
 | Hinet Eca | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hinet%20Eca.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hinet%20Eca.json) | 2026/12/13 |
 | hisense | 8 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/hisense.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/hisense.json) | 2026/12/11 |
@@ -766,7 +790,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Icable | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Icable.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Icable.json) | 2026/12/11 |
 | ICBC | 13 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ICBC.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ICBC.json) | 2026/12/11 |
 | ICBC Intl | 45 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ICBC%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ICBC%20Intl.json) | 2026/12/11 |
-| iCloud | 47 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/iCloud.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/iCloud.json) | 2026/12/15 |
+| iCloud | 9 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/iCloud.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/iCloud.json) | 2026/12/15 |
 | iCloud Private Relay | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/iCloud%20Private%20Relay.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/iCloud%20Private%20Relay.json) | 2026/12/13 |
 | Identrust | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Identrust.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Identrust.json) | 2026/12/13 |
 | Ideogram | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ideogram.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ideogram.json) | 2026/12/11 |
@@ -778,6 +802,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | iFlytek Spark | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/iFlytek%20Spark.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/iFlytek%20Spark.json) | 2026/12/11 |
 | IGN | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IGN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IGN.json) | 2026/12/11 |
 | ihuman | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ihuman.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ihuman.json) | 2026/12/11 |
+| IINA | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IINA.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IINA.json) | 2026/12/15 |
 | Ikea | 91 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ikea.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ikea.json) | 2026/12/13 |
 | IKEA CN | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IKEA%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IKEA%20CN.json) | 2026/12/11 |
 | Imdb | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Imdb.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Imdb.json) | 2026/12/11 |
@@ -857,6 +882,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | KKTV | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/KKTV.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/KKTV.json) | 2026/12/11 |
 | Klarna | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Klarna.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Klarna.json) | 2026/12/13 |
 | Kling AI | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Kling%20AI.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Kling%20AI.json) | 2026/12/14 |
+| Kodi | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Kodi.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Kodi.json) | 2026/12/15 |
 | Konami | 19 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Konami.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Konami.json) | 2026/12/11 |
 | koolearn | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/koolearn.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/koolearn.json) | 2026/12/11 |
 | Kotaku | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Kotaku.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Kotaku.json) | 2026/12/11 |
@@ -878,6 +904,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | landian | 7 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/landian.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/landian.json) | 2026/12/11 |
 | LangChain LangSmith | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LangChain%20LangSmith.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LangChain%20LangSmith.json) | 2026/12/11 |
 | lanzou | 28 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/lanzou.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/lanzou.json) | 2026/12/11 |
+| Laracasts | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Laracasts.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Laracasts.json) | 2026/12/15 |
 | Lark Intl | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Lark%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Lark%20Intl.json) | 2026/12/11 |
 | Lastfm | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Lastfm.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Lastfm.json) | 2026/12/11 |
 | Lastpass | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Lastpass.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Lastpass.json) | 2026/12/13 |
@@ -907,6 +934,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | LINE | 20 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LINE.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LINE.json) | 2026/12/11 |
 | LINE Bank TW | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LINE%20Bank%20TW.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LINE%20Bank%20TW.json) | 2026/12/14 |
 | LINE Music | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LINE%20Music.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LINE%20Music.json) | 2026/12/14 |
+| Linguee | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Linguee.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Linguee.json) | 2026/12/15 |
 | LinkA2A | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LinkA2A.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LinkA2A.json) | 2026/12/11 |
 | LinkedIn | 10 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LinkedIn.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LinkedIn.json) | 2026/12/11 |
 | Linux | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Linux.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Linux.json) | 2026/12/13 |
@@ -919,6 +947,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | lkcoffee | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/lkcoffee.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/lkcoffee.json) | 2026/12/11 |
 | Lloyds GB | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Lloyds%20GB.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Lloyds%20GB.json) | 2026/12/14 |
 | Localbitcoins | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Localbitcoins.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Localbitcoins.json) | 2026/12/11 |
+| Logitech CN | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Logitech%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Logitech%20CN.json) | 2026/12/15 |
 | Londonreal | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Londonreal.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Londonreal.json) | 2026/12/11 |
 | Longbridge | 11 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Longbridge.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Longbridge.json) | 2026/12/13 |
 | Lovable | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Lovable.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Lovable.json) | 2026/12/14 |
@@ -975,6 +1004,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | midea | 13 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/midea.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/midea.json) | 2026/12/11 |
 | Midjourney | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Midjourney.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Midjourney.json) | 2026/12/11 |
 | miHoYo | 15 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/miHoYo.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/miHoYo.json) | 2026/12/11 |
+| MINI | 9 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/MINI.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/MINI.json) | 2026/12/15 |
 | MiniMax | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/MiniMax.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/MiniMax.json) | 2026/12/11 |
 | MiniMax Intl | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/MiniMax%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/MiniMax%20Intl.json) | 2026/12/11 |
 | Miniso | 32 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Miniso.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Miniso.json) | 2026/12/13 |
@@ -1073,8 +1103,10 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | OpenRouter | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenRouter.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenRouter.json) | 2026/12/11 |
 | OpenSpeedTest | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenSpeedTest.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenSpeedTest.json) | 2026/12/13 |
 | OpenStreetMap | 9 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenStreetMap.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenStreetMap.json) | 2026/12/13 |
+| OpenWeather | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenWeather.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OpenWeather.json) | 2026/12/15 |
 | Openwrt | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Openwrt.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Openwrt.json) | 2026/12/13 |
 | OPPO | 44 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OPPO.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OPPO.json) | 2026/12/11 |
+| OReilly | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OReilly.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/OReilly.json) | 2026/12/15 |
 | Origin | 9 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Origin.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Origin.json) | 2026/12/11 |
 | oschina | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/oschina.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/oschina.json) | 2026/12/11 |
 | osu | 8 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/osu.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/osu.json) | 2026/12/11 |
@@ -1091,7 +1123,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Patreon | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Patreon.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Patreon.json) | 2026/12/11 |
 | PayItMonthly | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PayItMonthly.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PayItMonthly.json) | 2026/12/13 |
 | Payoneer | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payoneer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payoneer.json) | 2026/12/11 |
-| PayPal | 232 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PayPal.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PayPal.json) | 2026/12/11 |
+| PayPal | 234 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PayPal.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PayPal.json) | 2026/12/15 |
 | PayPal CN | 14 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PayPal%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PayPal%20CN.json) | 2026/12/15 |
 | PayPo | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PayPo.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PayPo.json) | 2026/12/13 |
 | Paysend | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Paysend.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Paysend.json) | 2026/12/13 |
@@ -1119,6 +1151,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Pixiv | 10 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Pixiv.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Pixiv.json) | 2026/12/11 |
 | Pixnet | 9 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Pixnet.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Pixnet.json) | 2026/12/13 |
 | PlayStation | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PlayStation.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PlayStation.json) | 2026/12/11 |
+| Plex | 7 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Plex.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Plex.json) | 2026/12/15 |
 | Plum | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Plum.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Plum.json) | 2026/12/13 |
 | Pluto TV | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Pluto%20TV.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Pluto%20TV.json) | 2026/12/11 |
 | PNC US | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PNC%20US.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PNC%20US.json) | 2026/12/14 |
@@ -1170,6 +1203,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Rakuten | 30 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Rakuten.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Rakuten.json) | 2026/12/13 |
 | Rakuten Bank JP | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Rakuten%20Bank%20JP.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Rakuten%20Bank%20JP.json) | 2026/12/11 |
 | Raydium | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Raydium.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Raydium.json) | 2026/12/13 |
+| Razer CN | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Razer%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Razer%20CN.json) | 2026/12/15 |
 | RBC CA | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/RBC%20CA.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/RBC%20CA.json) | 2026/12/11 |
 | Reading | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Reading.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Reading.json) | 2026/12/14 |
 | Readthedocs | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Readthedocs.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Readthedocs.json) | 2026/12/13 |
@@ -1261,6 +1295,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Singtaonewscorp | 18 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Singtaonewscorp.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Singtaonewscorp.json) | 2026/12/11 |
 | sinopec | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/sinopec.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/sinopec.json) | 2026/12/11 |
 | Siri | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Siri.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Siri.json) | 2026/12/13 |
+| SitePoint | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/SitePoint.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/SitePoint.json) | 2026/12/15 |
 | Skrill | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Skrill.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Skrill.json) | 2026/12/11 |
 | Sky | 12 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sky.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sky.json) | 2026/12/11 |
 | Sky MakerDAO | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sky%20MakerDAO.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sky%20MakerDAO.json) | 2026/12/11 |
@@ -1358,6 +1393,8 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | TeamSpeak | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TeamSpeak.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TeamSpeak.json) | 2026/12/11 |
 | TeamViewer | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TeamViewer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TeamViewer.json) | 2026/12/13 |
 | Technogym | 8 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Technogym.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Technogym.json) | 2026/12/13 |
+| TechPowerUp | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TechPowerUp.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TechPowerUp.json) | 2026/12/15 |
+| TED | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TED.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TED.json) | 2026/12/15 |
 | Telegram | 33 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Telegram.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Telegram.json) | 2026/12/12 |
 | Telekom | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Telekom.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Telekom.json) | 2026/12/13 |
 | Temp Mail | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Temp%20Mail.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Temp%20Mail.json) | 2026/12/13 |
@@ -1435,6 +1472,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Tvdb | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tvdb.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Tvdb.json) | 2026/12/11 |
 | TVer | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TVer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TVer.json) | 2026/12/11 |
 | Twca | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Twca.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Twca.json) | 2026/12/13 |
+| Twilio | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Twilio.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Twilio.json) | 2026/12/15 |
 | Twisto | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Twisto.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Twisto.json) | 2026/12/13 |
 | Twitch | 35 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Twitch.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Twitch.json) | 2026/12/11 |
 | Typekit | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Typekit.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Typekit.json) | 2026/12/13 |
@@ -1446,6 +1484,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | ubuntukylin | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ubuntukylin.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ubuntukylin.json) | 2026/12/11 |
 | uc | 7 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/uc.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/uc.json) | 2026/12/11 |
 | ucloud | 54 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ucloud.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ucloud.json) | 2026/12/11 |
+| Udacity | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Udacity.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Udacity.json) | 2026/12/15 |
 | Udio | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Udio.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Udio.json) | 2026/12/11 |
 | umeng | 9 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/umeng.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/umeng.json) | 2026/12/13 |
 | UnionPay | 14 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/UnionPay.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/UnionPay.json) | 2026/12/11 |
@@ -1482,10 +1521,12 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Vodafone | 11 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Vodafone.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Vodafone.json) | 2026/12/13 |
 | Volcengine | 278 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Volcengine.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Volcengine.json) | 2026/12/11 |
 | Volmoe | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Volmoe.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Volmoe.json) | 2026/12/11 |
+| Volvo CN | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Volvo%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Volvo%20CN.json) | 2026/12/15 |
 | Voxmedia | 16 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Voxmedia.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Voxmedia.json) | 2026/12/11 |
 | Vrcdn | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Vrcdn.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Vrcdn.json) | 2026/12/13 |
 | VRChat | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/VRChat.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/VRChat.json) | 2026/12/11 |
 | vrzwk | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/vrzwk.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/vrzwk.json) | 2026/12/11 |
+| W3Schools | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/W3Schools.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/W3Schools.json) | 2026/12/15 |
 | Wall Street Journal | 13 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wall%20Street%20Journal.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wall%20Street%20Journal.json) | 2026/12/11 |
 | WalletConnect | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WalletConnect.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WalletConnect.json) | 2026/12/11 |
 | Wallhaven | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wallhaven.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wallhaven.json) | 2026/12/11 |
@@ -1517,9 +1558,11 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Westpac AU | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Westpac%20AU.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Westpac%20AU.json) | 2026/12/11 |
 | WeTV | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WeTV.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WeTV.json) | 2026/12/11 |
 | WhatsApp | 11 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WhatsApp.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WhatsApp.json) | 2026/12/11 |
+| Wikimedia | 12 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wikimedia.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wikimedia.json) | 2026/12/15 |
 | Wildberries | 99 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wildberries.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wildberries.json) | 2026/12/13 |
 | Windows Update CN | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Windows%20Update%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Windows%20Update%20CN.json) | 2026/12/13 |
 | Windsurf | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Windsurf.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Windsurf.json) | 2026/12/11 |
+| Windy | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Windy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Windy.json) | 2026/12/15 |
 | Wink | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wink.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wink.json) | 2026/12/11 |
 | Wise | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wise.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wise.json) | 2026/12/11 |
 | Wisekey | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wisekey.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wisekey.json) | 2026/12/11 |

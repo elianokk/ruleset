@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 4
+
+host,courses.ted.com,proxy
+host,gql.ted.com,proxy
+host,support.ted.com,proxy
+host,www.ted.com,proxy

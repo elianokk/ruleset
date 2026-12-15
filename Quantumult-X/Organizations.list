@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 122
+# Updated: 2026/12/15
+# Rule Count: 134
 
 host,csis-prod.s3.amazonaws.com,proxy
 host-suffix,acousticbrainz.org,proxy
@@ -87,6 +87,7 @@ host-suffix,itsoc.org,proxy
 host-suffix,itu.int,proxy
 host-suffix,licensebuttons.net,proxy
 host-suffix,listenbrainz.org,proxy
+host-suffix,mediawiki.org,proxy
 host-suffix,messybrainz.org,proxy
 host-suffix,metabrainz.org,proxy
 host-suffix,mtt.org,proxy
@@ -121,6 +122,17 @@ host-suffix,vtsociety.org,proxy
 host-suffix,w3.org,proxy
 host-suffix,who.int,proxy
 host-suffix,wi-fi.org,proxy
+host-suffix,wikibooks.org,proxy
+host-suffix,wikidata.org,proxy
+host-suffix,wikimedia.org,proxy
+host-suffix,wikimediafoundation.org,proxy
+host-suffix,wikinews.org,proxy
+host-suffix,wikipedia.org,proxy
+host-suffix,wikiquote.org,proxy
+host-suffix,wikisource.org,proxy
+host-suffix,wikiversity.org,proxy
+host-suffix,wikivoyage.org,proxy
+host-suffix,wiktionary.org,proxy
 host-suffix,worldemojiawards.com,proxy
 host-suffix,worldemojiday.com,proxy
 host-suffix,wto.org,proxy

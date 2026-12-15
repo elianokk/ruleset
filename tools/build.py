@@ -105,6 +105,28 @@ def parse_source_text(text: str, *, min_domains: int = 10000) -> tuple[set[str],
         raise BuildError(f'source count {len(exact)} is far below declared total {declared}')
     return exact, {'declared_lines': declared, 'valid_unique_domains': len(exact), 'invalid_lines': len(invalid), 'updated': updated, 'invalid_preview': invalid[:20]}
 
+def snapshot_domains():
+    return parse_source_text((CACHE / 'cn-additional-list.txt').read_text('utf-8-sig'))[0]
+
+
+def retired_domains(managed, protected):
+    """Keep old observations for audit, but only apply retirements we own."""
+    path = STATE / 'dead.jsonl'
+    retired = set()
+    if path.exists():
+        for n, line in enumerate(path.read_text('utf-8-sig').splitlines(), 1):
+            if not line.strip():
+                continue
+            record = json.loads(line)
+            if record.get('kind', 'domain') == 'ip':
+                continue
+            host = record.get('value') or record.get('domain')
+            if not host:
+                raise BuildError(f'{path}:{n}: missing retired domain')
+            retired.add(host)
+    return retired - managed - protected
+
+
 def fetch_source(url: str) -> tuple[set[str], dict, str]:
     CACHE.mkdir(parents=True, exist_ok=True)
     snapshot = CACHE / 'cn-additional-list.txt'
@@ -410,21 +432,14 @@ def main() -> int:
             print(json.dumps({'source_mode': mode, 'source_domains': len(source_domains), 'source': source_stats,
                               'china_ip_source': china_ip_source}, ensure_ascii=False))
             return 0
-        dead_path = STATE / 'dead.jsonl'
-        dead_domains = set()
-        if dead_path.exists():
-            for line in dead_path.read_text('utf-8').splitlines():
-                if not line.strip(): continue
-                try: dead_domains.add(json.loads(line).get('domain', ''))
-                except json.JSONDecodeError as exc: raise BuildError(f'invalid dead.jsonl record: {exc}')
         supplied_source_domain_count = len(source_domains)
         retained_path = CACHE / 'cn-additional-retained.json'
         retained = json.loads(retained_path.read_text('utf-8')) if retained_path.exists() else {}
-        source_domains.update(retained)
         from review import protected_dns
         from business_allow import load as load_business_allow, add_normal_rules, save_report, check_retained
         business_domains, business_metadata = load_business_allow()
-        dead_domains.difference_update(protected_dns() | business_domains)
+        dead_domains = retired_domains(source_domains, protected_dns() | business_domains)
+        source_domains.update(retained)
         source_domains.difference_update(dead_domains)
         from catalog_audit import DIRECT, audit, read_scopes
         client_dir = ROOT / 'sing-box'
@@ -642,7 +657,7 @@ def main() -> int:
                           'added_to_China_Native': len(add_domains), 'foreign_direct_preserved_count': len(foreign_owned), 'held_conflict_count': len(conflicts), 'foreign_direct_preserved': sorted(foreign_owned),
                           'pcdn': pcdn_report, 'blocking': blocking_reports, 'network': network, 'dns_policy': dns_report, 'china_ip_source': china_ip_source, 'platform_ip_sources': platform_ip_sources,
                           'category_ip_counts': category_ip_counts, 'business_allow': business_report, 'generated_rule_sets': len(results), 'client_formats': CLIENTS, 'compiled_this_run': compiled_count, 'retained_source_removed_domains': len(set(retained)-dead_domains),
-                          'life_cycle_policy': {'failure_days': 10, 'additional_observations_days': [3,6,9], 'timezone': 'Asia/Singapore', 'probe': 'two healthy independent DNS resolvers agree on NXDOMAIN; no ICMP ping'},
+                          'life_cycle_policy': {'managed_by_fastoo': supplied_source_domain_count, 'failure_days': 10, 'additional_observations_days': [3,6,9], 'timezone': 'Asia/Singapore', 'probe': 'two healthy independent DNS resolvers agree on NXDOMAIN; no ICMP ping'},
                           'rules': results}
         from policy_guard import validate
         validate(build_manifest, previous_manifest)

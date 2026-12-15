@@ -1,2 +1,4 @@
+DOMAIN,payments.braintree-api.com
+DOMAIN,payments.sandbox.braintree-api.com
 DOMAIN-SUFFIX,braintreegateway.com
 DOMAIN-SUFFIX,braintreepayments.com

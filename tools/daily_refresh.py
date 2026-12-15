@@ -4,6 +4,7 @@ import json
 import os
 from pathlib import Path
 import sys
+import subprocess
 
 BEIJING = dt.timezone(dt.timedelta(hours=8))
 ROOT = Path(__file__).resolve().parents[1]
@@ -11,7 +12,7 @@ STATE = ROOT / '.ruleset'
 MARKER = STATE / 'last-full-check.json'
 
 
-def should_skip(event, now, record):
+def should_skip(event, now, record, *, cutoff=None):
     if event != 'schedule' or not isinstance(record, dict) or record.get('status') != 'verified':
         return False
     run_id, attempt = str(record.get('run_id', '')), str(record.get('attempt', ''))
@@ -27,10 +28,40 @@ def should_skip(event, now, record):
         now = now.astimezone(BEIJING)
         started = started.astimezone(BEIJING)
         completed = completed.astimezone(BEIJING)
-        cutoff = now.replace(hour=3, minute=30, second=0, microsecond=0)
-        return started.date() == now.date() and cutoff <= started <= completed <= now
+        cutoff = cutoff or now.replace(hour=3, minute=30, second=0, microsecond=0)
+        return cutoff <= started <= completed <= now
     except (KeyError, ValueError, TypeError, OverflowError):
         return False
+
+
+def check_published(now, marker, run):
+    # A delayed check before 03:30 belongs to the previous service day.
+    local = now.astimezone(BEIJING)
+    cutoff = local.replace(hour=3, minute=30, second=0, microsecond=0)
+    if local < cutoff:
+        cutoff -= dt.timedelta(days=1)
+    if not should_skip('schedule', local, marker, cutoff=cutoff):
+        raise ValueError(f'No verified refresh on main since {cutoff.isoformat()}')
+    if (run.get('head_branch') != 'main' or run.get('path') != '.github/workflows/build-and-publish.yml'
+            or str(run.get('id')) != str(marker['run_id']) or run.get('event') != marker['event']
+            or str(run.get('run_attempt')) != str(marker['attempt'])
+            or run.get('conclusion') != 'success'):
+        raise ValueError('Publication does not match a successful main build')
+
+
+def check(now):
+    marker = json.loads(MARKER.read_bytes())
+    run_id, attempt = str(marker['run_id']), str(marker['attempt'])
+    if not all(v.isascii() and v.isdigit() for v in (run_id, attempt)):
+        raise ValueError('Invalid publication marker')
+    run = json.loads(subprocess.check_output([
+        'gh', 'api', f'repos/{{owner}}/{{repo}}/actions/runs/{run_id}/attempts/{attempt}']))
+    check_published(now, marker, run)
+    message = (f"Verified {marker['verified_at']} via {marker['event']} in run {run_id}. "
+               f"GitHub reported completion at {run['updated_at']}.")
+    print(message)
+    with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf8') as output:
+        print(message, file=output)
 
 
 def gate(now):
@@ -87,11 +118,12 @@ def record_success(now):
         raise ValueError(f'Unexpected event for full refresh: {event}')
     verify_inputs(read('sync-report.json'), read('lifecycle-report.json'), read('build-manifest.json'),
                   read('../Geo/manifest.json'), read('loyalsoldier-sync.json'), run_id, attempt)
-    data = {'status':'verified', 'started_at':os.environ['STARTED_AT'], 'verified_at':now.isoformat(),
+    data = {'status':'verified', 'started_at':os.environ['STARTED_AT'],
+            'sources_ready_at':os.environ['SOURCES_READY_AT'], 'verified_at':now.isoformat(),
             'event':event, 'run_id':run_id, 'attempt':attempt}
     # This file becomes visible to the next run only if the same git push succeeds.
     MARKER.write_text(json.dumps(data, indent=2)+'\n', encoding='utf8', newline='\n')
 
 
 if __name__ == '__main__':
-    {'gate':gate, 'record':record_success}[sys.argv[1]](dt.datetime.now(BEIJING))
+    {'gate':gate, 'record':record_success, 'check':check}[sys.argv[1]](dt.datetime.now(BEIJING))

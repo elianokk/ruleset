@@ -1,0 +1,7 @@
+DOMAIN,academy.zendesk.com
+DOMAIN,static.zdassets.com
+DOMAIN,status.zendesk.com
+DOMAIN,support.zendesk.com
+DOMAIN,web-assets.zendesk.com
+DOMAIN,www.zendesk.com
+DOMAIN,zendesk.com

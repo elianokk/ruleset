@@ -20,7 +20,9 @@ DOMAIN,neteller.com
 DOMAIN,paddle.com
 DOMAIN,pay.google.com
 DOMAIN,pay.samsung.com
+DOMAIN,payments.braintree-api.com
 DOMAIN,payments.google.com
+DOMAIN,payments.sandbox.braintree-api.com
 DOMAIN,payoneer.com
 DOMAIN,skrill.com
 DOMAIN,spay.samsung.com

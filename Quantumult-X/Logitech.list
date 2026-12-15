@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 6
+
+host-suffix,logi.com,proxy
+host-suffix,logicool.co.jp,proxy
+host-suffix,logitech.com,proxy
+host-suffix,logitech.com.cn,proxy
+host-suffix,logitechg.com,proxy
+host-suffix,logitechg.com.cn,proxy

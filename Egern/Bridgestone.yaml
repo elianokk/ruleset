@@ -1,0 +1,63 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 55
+
+domain_set:
+  - commercial.bridgestone.com.br
+  - commercial.bridgestone.com.mx
+  - login.cfna.com
+  - portal.bridgestonegolf.com
+  - shop.bridgestonegolf.com
+  - tires.bridgestone.cl
+  - tires.bridgestone.co.cr
+  - tires.bridgestone.com.ar
+  - tires.bridgestone.com.br
+  - tires.bridgestone.com.co
+  - tires.bridgestone.com.mx
+  - www.bridgestone-asiapacific.com
+  - www.bridgestone-korea.co.kr
+  - www.bridgestone.cl
+  - www.bridgestone.co.id
+  - www.bridgestone.co.in
+  - www.bridgestone.co.th
+  - www.bridgestone.com.br
+  - www.bridgestone.com.cn
+  - www.bridgestone.com.mx
+  - www.bridgestone.com.sg
+  - www.bridgestone.com.tw
+  - www.bridgestone.com.vn
+  - www.bridgestoneamericas.com
+  - www.bridgestonecomercial.cl
+  - www.bridgestonecomercial.co.cr
+  - www.bridgestonecomercial.com.br
+  - www.bridgestonecomercial.com.co
+  - www.bridgestonecomercial.com.mx
+  - www.bridgestonegolf.com
+  - www.bridgestonerewards.com
+  - www.bridgestonetire.ca
+  - www.bridgestonetire.com
+  - www.bridgestonetyre.com.my
+  - www.bs-awh.ne.jp
+  - www.carcare-and-tireshop.jp
+  - www.cfna.com
+  - www.firestone.cl
+  - www.firestone.co.cr
+  - www.firestone.com.ar
+  - www.firestone.com.br
+  - www.firestone.com.co
+  - www.firestone.com.mx
+  - www.firestonecomercial.cl
+  - www.firestonecomercial.co.cr
+  - www.firestonecomercial.com.co
+  - www.firestonecomercial.com.mx
+  - www.firestonecompleteautocare.com
+  - www.firestonetire.ca
+  - www.firestonetire.com
+  - www.hibdontire.com
+  - www.tiresplus.com
+  - www.wheelworks.net
+
+domain_suffix_set:
+  - bridgestone.co.jp
+  - bridgestone.com

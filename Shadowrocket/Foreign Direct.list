@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 470
+# Rule Count: 476
 
 DOMAIN,21vbc.com
 DOMAIN,21vbluecloud.com
@@ -28,6 +28,7 @@ DOMAIN,cn.bing.com
 DOMAIN,cn.bing.net
 DOMAIN,cn.download.nvidia.com
 DOMAIN,cn.mm.bing.net
+DOMAIN,cn.razerzone.com
 DOMAIN,cn.windowssearch.com
 DOMAIN,crl.apple.com
 DOMAIN,crl.pki.goog
@@ -100,9 +101,11 @@ DOMAIN,swcdn.apple.com
 DOMAIN,swscan.apple.com
 DOMAIN,updates.cdn-apple.com
 DOMAIN,valid.apple.com
+DOMAIN,www.bridgestone.com.cn
 DOMAIN,www.nike.com.cn
 DOMAIN,www.paypal.cn
 DOMAIN,www.pearsonpte.com.cn
+DOMAIN,www.volvotrucks.com.cn
 DOMAIN-SUFFIX,4008-517-517.cn
 DOMAIN-SUFFIX,a2z.org.cn
 DOMAIN-SUFFIX,aadrm.cn
@@ -228,6 +231,7 @@ DOMAIN-SUFFIX,beatsep.cn
 DOMAIN-SUFFIX,beibao.cn
 DOMAIN-SUFFIX,beibao.com.cn
 DOMAIN-SUFFIX,bing.com.cn
+DOMAIN-SUFFIX,bmw.com.cn
 DOMAIN-SUFFIX,canon.cn
 DOMAIN-SUFFIX,canon.com.cn
 DOMAIN-SUFFIX,cegid-cloud.cn
@@ -315,6 +319,8 @@ DOMAIN-SUFFIX,kindleoasis.com.cn
 DOMAIN-SUFFIX,leagueoflegends.cn
 DOMAIN-SUFFIX,livephotos.cn
 DOMAIN-SUFFIX,livephotos.com.cn
+DOMAIN-SUFFIX,logitech.com.cn
+DOMAIN-SUFFIX,logitechg.com.cn
 DOMAIN-SUFFIX,lpl.com.cn
 DOMAIN-SUFFIX,lync.cn
 DOMAIN-SUFFIX,macbookair.cn

@@ -1,16 +1,48 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 11
+# Rule Count: 43
 
+host,apps.ilongman.com,proxy
 host,mypte.pearsonpte.com,proxy
+host,www.activelearnprimary.co.uk,proxy
+host,www.connectionseducation.com,proxy
+host,www.pearsonactivelearn.com,proxy
+host,www.pearsonplaces.com.au,proxy
 host,www.pearsonpte.com,proxy
 host,www.pearsonpte.com.cn,proxy
+host-suffix,connectionsacademy.com,proxy
 host-suffix,pearson-intl.com,proxy
 host-suffix,pearson.com,proxy
+host-suffix,pearson.com.au,proxy
 host-suffix,pearson.com.cn,proxy
+host-suffix,pearson.com.hk,proxy
+host-suffix,pearson.fr,proxy
+host-suffix,pearson.pl,proxy
+host-suffix,pearsonassessment.be,proxy
+host-suffix,pearsonassessment.de,proxy
+host-suffix,pearsonassessment.dk,proxy
+host-suffix,pearsonassessment.fr,proxy
+host-suffix,pearsonassessment.no,proxy
+host-suffix,pearsonassessment.se,proxy
 host-suffix,pearsonassessments.com,proxy
+host-suffix,pearsonclinical.be,proxy
+host-suffix,pearsonclinical.ca,proxy
 host-suffix,pearsonclinical.co.uk,proxy
+host-suffix,pearsonclinical.com.au,proxy
+host-suffix,pearsonclinical.de,proxy
+host-suffix,pearsonclinical.dk,proxy
+host-suffix,pearsonclinical.es,proxy
+host-suffix,pearsonclinical.eu,proxy
+host-suffix,pearsonclinical.fr,proxy
+host-suffix,pearsonclinical.in,proxy
+host-suffix,pearsonclinical.nl,proxy
+host-suffix,pearsonclinical.no,proxy
+host-suffix,pearsonclinical.se,proxy
+host-suffix,pearsoned.co.nz,proxy
+host-suffix,pearsonelt.com,proxy
+host-suffix,pearsonhighered.com,proxy
 host-suffix,pearsononlineacademy.com,proxy
 host-suffix,pearsonschoolsandfecolleges.co.uk,proxy
 host-suffix,pearsonvue.com,proxy
+host-suffix,talentlens.com,proxy

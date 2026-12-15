@@ -29,6 +29,7 @@ DOMAIN,cn.bing.com
 DOMAIN,cn.bing.net
 DOMAIN,cn.download.nvidia.com
 DOMAIN,cn.mm.bing.net
+DOMAIN,cn.razerzone.com
 DOMAIN,cn.windowssearch.com
 DOMAIN,crl.apple.com
 DOMAIN,crl.pki.goog
@@ -112,9 +113,11 @@ DOMAIN,time.izatcloud.net
 DOMAIN,time.xtracloud.net
 DOMAIN,updates.cdn-apple.com
 DOMAIN,valid.apple.com
+DOMAIN,www.bridgestone.com.cn
 DOMAIN,www.nike.com.cn
 DOMAIN,www.paypal.cn
 DOMAIN,www.pearsonpte.com.cn
+DOMAIN,www.volvotrucks.com.cn
 DOMAIN,xtratime.qcomgeo2.com
 DOMAIN,zchat.z.ai
 DOMAIN-SUFFIX,0033.cn
@@ -1379,6 +1382,7 @@ DOMAIN-SUFFIX,bluepoch.com
 DOMAIN-SUFFIX,blurdev.com
 DOMAIN-SUFFIX,blyun.com
 DOMAIN-SUFFIX,bmac.com.cn
+DOMAIN-SUFFIX,bmw.com.cn
 DOMAIN-SUFFIX,bobbns.com
 DOMAIN-SUFFIX,bobo.com
 DOMAIN-SUFFIX,boc.cn
@@ -4991,6 +4995,8 @@ DOMAIN-SUFFIX,lofter.com
 DOMAIN-SUFFIX,log-global.aliyuncs.com
 DOMAIN-SUFFIX,log.tbs.qq.com
 DOMAIN-SUFFIX,logiseasy.com
+DOMAIN-SUFFIX,logitech.com.cn
+DOMAIN-SUFFIX,logitechg.com.cn
 DOMAIN-SUFFIX,longhoo.net
 DOMAIN-SUFFIX,longmenshuju.com
 DOMAIN-SUFFIX,longone.com.cn

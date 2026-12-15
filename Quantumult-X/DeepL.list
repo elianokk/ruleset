@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 6
+
+host,api-free.deepl.com,proxy
+host,api.deepl.com,proxy
+host,developers.deepl.com,proxy
+host,status.deepl.com,proxy
+host,support.deepl.com,proxy
+host,www.deepl.com,proxy

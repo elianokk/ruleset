@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "configure.mini.co.uk",
+        "faq.mini.ca",
+        "mini.ca",
+        "securelogin.mini.ca",
+        "www.mini.ca",
+        "www.mini.co.uk",
+        "www.mini.de"
+      ],
+      "domain_suffix": [
+        "mini.com",
+        "miniusa.com"
+      ]
+    }
+  ]
+}

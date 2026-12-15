@@ -1,0 +1,21 @@
+name: Check daily publication
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 22 * * *' # 06:17 Beijing
+permissions:
+  contents: read
+  actions: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Check the marker and its producing run on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/daily_refresh.py check

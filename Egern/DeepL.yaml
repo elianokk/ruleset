@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 6
+
+domain_set:
+  - api-free.deepl.com
+  - api.deepl.com
+  - developers.deepl.com
+  - status.deepl.com
+  - support.deepl.com
+  - www.deepl.com

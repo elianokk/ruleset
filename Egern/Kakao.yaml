@@ -1,12 +1,16 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 32
+# Rule Count: 43
 
 domain_set:
+  - cf.res.s.zigzag.kr
+  - connect.pastahealth.com
   - fe.kakaopaycdn.com
   - kakaotalk.com
+  - pastahealth.com
   - webofficial.kakaogames.com
+  - www.karechat.ai
 
 domain_suffix_set:
   - daum.net
@@ -19,8 +23,15 @@ domain_suffix_set:
   - kakaoent.com
   - kakaoenterprise.com
   - kakaogamescorp.com
+  - kakaohealthcare.com
   - kakaoilaas.com
+  - kakaoinvestment.com
+  - kakaomobility.com
   - kakaopay.com
+  - kakaopaysec.com
+  - kakaopiccoma.com
+  - kakaostyle.com
+  - kakaovx.com
   - melon.com
 
 ip_cidr_set:

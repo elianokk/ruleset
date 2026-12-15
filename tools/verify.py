@@ -1,7 +1,7 @@
 from __future__ import annotations
 import json, re, sys, hashlib
 from pathlib import Path
-from build import ROOT, STATE, CLIENTS, OUTPUT_MERGES, MERGE_CATEGORIES, MERGED_SOURCE_TO_OUTPUT, compact, safe_name, ancestors, digest_rules, FORMAT_VERSION, valid_host
+from build import ROOT, STATE, CLIENTS, OUTPUT_MERGES, MERGE_CATEGORIES, MERGED_SOURCE_TO_OUTPUT, compact, safe_name, ancestors, digest_rules, FORMAT_VERSION, valid_host, retired_domains, snapshot_domains
 
 
 def fail(message): raise RuntimeError(message)
@@ -43,11 +43,9 @@ def verify_direct(payload, national):
         fail('China domains differ from China-Native + Foreign Direct')
 
 
-def verify_output_merges(rows, expected, payload, blockers, business_domains):
+def verify_output_merges(rows, expected, payload, blockers, business_domains, managed):
     from review import protected_dns
-    dead_path = STATE / 'dead.jsonl'
-    dead = {json.loads(line)['domain'] for line in dead_path.read_text('utf-8').splitlines() if line.strip()} if dead_path.exists() else set()
-    dead.difference_update(protected_dns() | business_domains)
+    dead = retired_domains(managed, protected_dns() | business_domains)
     inputs = {r['name']: r for r in rows if r['name'] in MERGED_SOURCE_TO_OUTPUT}
     from classification_guard import _current_covers
     def scope(name):
@@ -145,7 +143,8 @@ def main():
     report_policies={domain:entry.get('policy') for domain,entry in business_report.get('routing_decisions',{}).items()}
     if set(qx_policies)!=business_domains or qx_policies!=report_policies: fail('Business routing decisions disagree with source/audit report')
     verify_business_order(qx_policies)
-    verify_output_merges(platform_rows, expected, payload, blockers, business_domains)
+    domains = snapshot_domains()
+    verify_output_merges(platform_rows, expected, payload, blockers, business_domains, domains)
     for outname in sorted(wanted_names | {BUSINESS_ALLOW, 'DNS Intl', 'DoT', *ROUTES}):
         safe=safe_name(outname)
         built=expected.get(outname)
@@ -246,14 +245,8 @@ def main():
                 for value in got_ip:
                     if ipaddress.ip_network(value,strict=True).with_prefixlen!=value: fail(f'Egern noncanonical IP: {value}')
     # Every non-conflicting supplied domain must appear in the domestic aggregate.
-    source=(STATE/'cache'/'cn-additional-list.txt').read_text('utf-8-sig')
-    domains,_=__import__('build').parse_source_text(source)
     conflicts=json.loads((ROOT/'region-conflicts.json').read_text('utf-8'))['conflicts']
     held={r['domain'] for r in conflicts}
-    dead=set()
-    dead_path=STATE/'dead.jsonl'
-    if dead_path.exists():
-        dead={json.loads(x)['domain'] for x in dead_path.read_text('utf-8').splitlines() if x.strip()}
     native=ROOT/'Quantumult-X'/'China-Native.list'
     rule_lines=lines(native)
     suffixes={x.split(',')[1] for x in rule_lines if x.startswith('host-suffix,')}
@@ -262,7 +255,7 @@ def main():
     blocked_sets=[json.loads((ROOT/'sing-box'/(name+'.json')).read_text('utf-8'))['rules'][0] for name in NAMES]
     blocked_exact={d for b in blocked_sets for d in b.get('domain', [])}; blocked_suffix={d for b in blocked_sets for d in b.get('domain_suffix', [])}
     blocked={d for d in domains if d in blocked_exact or any(a in blocked_suffix for a in [d,*ancestors(d)])}
-    missing={d for d in domains-held-dead-foreign-blocked if d not in exacts and not any(a in suffixes for a in [d,*ancestors(d)])}
+    missing={d for d in domains-held-foreign-blocked if d not in exacts and not any(a in suffixes for a in [d,*ancestors(d)])}
     if missing: fail(f'{len(missing)} source domains missing from China-Native; examples: {sorted(missing)[:10]}')
     icon=json.loads((ROOT/'icons'/'icons.json').read_text('utf-8'))
     required={'name','description','author','repository','update_date','icons'}
@@ -282,7 +275,7 @@ def main():
         verify_blocking(build, binary_cache, name)
     verify_geo(build)
     print(json.dumps({'generated_rulesets':len(build['rules']),'client_directories':len(CLIENTS),'text_artifacts_verified':True,
-                      'sing_box_json_verified':True,'China_Native_source_domains_present':len(domains-held-dead-foreign-blocked), 'PCDN_source_domains_excluded':len(blocked),
+                      'sing_box_json_verified':True,'China_Native_source_domains_present':len(domains-held-foreign-blocked), 'PCDN_source_domains_excluded':len(blocked),
                       'icons_verified':len(icon['icons']),'date':build['built_at_utc']},ensure_ascii=False))
 def verify_geo(build):
     from geo import inspect_geoip, inspect_mmdb

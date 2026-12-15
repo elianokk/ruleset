@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "api-free.deepl.com",
+        "api.deepl.com",
+        "developers.deepl.com",
+        "status.deepl.com",
+        "support.deepl.com",
+        "www.deepl.com"
+      ]
+    }
+  ]
+}

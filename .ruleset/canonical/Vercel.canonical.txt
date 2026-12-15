@@ -1,0 +1,10 @@
+DOMAIN,ai-sdk.dev
+DOMAIN,assets.vercel.com
+DOMAIN,community.vercel.com
+DOMAIN,security.vercel.com
+DOMAIN,skills.sh
+DOMAIN,vercel.com
+DOMAIN,vercel.live
+DOMAIN,vercel.store
+DOMAIN-SUFFIX,nextjs.org
+DOMAIN-SUFFIX,vercel-status.com

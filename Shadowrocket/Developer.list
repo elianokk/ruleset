@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 764
+# Updated: 2026/12/15
+# Rule Count: 784
 
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
@@ -10,13 +10,18 @@ DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
 DOMAIN,az764295.vo.msecnd.net
 DOMAIN,bingsettingssearch.trafficmanager.net
 DOMAIN,builds.dotnet.microsoft.com
+DOMAIN,cdn.oreillystatic.com
+DOMAIN,community.fly.io
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,d29vzk4ow07wi7.cloudfront.net
+DOMAIN,dashboard.heroku.com
 DOMAIN,default.exp-tas.com
+DOMAIN,devcenter.heroku.com
 DOMAIN,developer.microsoft.com
 DOMAIN,developers.facebook.com
 DOMAIN,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 DOMAIN,docker-pinata-support.s3.amazonaws.com
+DOMAIN,docs.fly.io
 DOMAIN,dotnetcli.trafficmanager.net
 DOMAIN,dtlgalleryint.cloudapp.net
 DOMAIN,firebase.googleapis.com
@@ -30,6 +35,7 @@ DOMAIN,firebaseinappmessaging.googleapis.com
 DOMAIN,firebaseinstallations.googleapis.com
 DOMAIN,firebaseperusertopics-pa.googleapis.com
 DOMAIN,firebaseremoteconfig.googleapis.com
+DOMAIN,fly.io
 DOMAIN,github-api.arkoselabs.com
 DOMAIN,github-cloud.s3.amazonaws.com
 DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
@@ -38,6 +44,8 @@ DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
 DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
 DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
+DOMAIN,help.heroku.com
+DOMAIN,id.heroku.com
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
 DOMAIN,p-events-delivery.akamaized.net
@@ -67,12 +75,15 @@ DOMAIN,productionresultssa9.blob.core.windows.net
 DOMAIN,psg-int-centralus.cloudapp.net
 DOMAIN,psg-int-eastus.cloudapp.net
 DOMAIN,rink.hockeyapp.net
+DOMAIN,signup.heroku.com
 DOMAIN,sundry-star-net-geo.trafficmanager.net
 DOMAIN,vscode-sync-insiders.trafficmanager.net
 DOMAIN,vscode-sync.trafficmanager.net
 DOMAIN,vscode.blob.core.windows.net
 DOMAIN,vscode.search.windows.net
 DOMAIN,vsmarketplacebadge.apphb.com
+DOMAIN,www.heroku.com
+DOMAIN,www.herokucdn.com
 DOMAIN-SUFFIX,01.org
 DOMAIN-SUFFIX,accountkit.com
 DOMAIN-SUFFIX,acpica.com
@@ -138,7 +149,9 @@ DOMAIN-SUFFIX,cnpmjs.org
 DOMAIN-SUFFIX,codeberg.org
 DOMAIN-SUFFIX,codeberg.page
 DOMAIN-SUFFIX,codebuff.com
+DOMAIN-SUFFIX,codecademy.com
 DOMAIN-SUFFIX,codeforaliving.io
+DOMAIN-SUFFIX,codeforces.com
 DOMAIN-SUFFIX,codethemicrobit.com
 DOMAIN-SUFFIX,compass.is
 DOMAIN-SUFFIX,componentkit.org
@@ -180,6 +193,7 @@ DOMAIN-SUFFIX,dotdeb.org
 DOMAIN-SUFFIX,draftjs.org
 DOMAIN-SUFFIX,ecr.aws
 DOMAIN-SUFFIX,editorx.com
+DOMAIN-SUFFIX,egghead.io
 DOMAIN-SUFFIX,electronjs.org
 DOMAIN-SUFFIX,elegantthemes.com
 DOMAIN-SUFFIX,elementary.io
@@ -235,6 +249,7 @@ DOMAIN-SUFFIX,framerstatic.com
 DOMAIN-SUFFIX,framerusercontent.com
 DOMAIN-SUFFIX,freebsd.org
 DOMAIN-SUFFIX,freebuff.com
+DOMAIN-SUFFIX,freecodecamp.org
 DOMAIN-SUFFIX,frescolib.org
 DOMAIN-SUFFIX,fsdn.com
 DOMAIN-SUFFIX,fury.blog
@@ -347,6 +362,7 @@ DOMAIN-SUFFIX,kotlinconf.com
 DOMAIN-SUFFIX,kotlinlang.org
 DOMAIN-SUFFIX,ktor.io
 DOMAIN-SUFFIX,kubernetes.io
+DOMAIN-SUFFIX,laracasts.com
 DOMAIN-SUFFIX,launchpad.net
 DOMAIN-SUFFIX,launchpadcontent.net
 DOMAIN-SUFFIX,launchpadlibrarian.com
@@ -448,6 +464,7 @@ DOMAIN-SUFFIX,opentranslatorstothings.org
 DOMAIN-SUFFIX,openvino.ai
 DOMAIN-SUFFIX,openvinotoolkit.org
 DOMAIN-SUFFIX,openwrt.org
+DOMAIN-SUFFIX,oreilly.com
 DOMAIN-SUFFIX,osdn.net
 DOMAIN-SUFFIX,ospray.net
 DOMAIN-SUFFIX,ospray.org
@@ -533,6 +550,7 @@ DOMAIN-SUFFIX,servicetalk.io
 DOMAIN-SUFFIX,sf.net
 DOMAIN-SUFFIX,shellcheck.net
 DOMAIN-SUFFIX,shields.io
+DOMAIN-SUFFIX,sitepoint.com
 DOMAIN-SUFFIX,snap-telemetry.io
 DOMAIN-SUFFIX,snapcraft.io
 DOMAIN-SUFFIX,snapstore.io
@@ -594,6 +612,7 @@ DOMAIN-SUFFIX,ubuntu-touch.io
 DOMAIN-SUFFIX,ubuntu.com
 DOMAIN-SUFFIX,ubuntu.net
 DOMAIN-SUFFIX,ubuntuforums.org
+DOMAIN-SUFFIX,udacity.com
 DOMAIN-SUFFIX,unity.com
 DOMAIN-SUFFIX,unity3d.com
 DOMAIN-SUFFIX,universalscalablefirmware.org
@@ -625,6 +644,7 @@ DOMAIN-SUFFIX,vscode.dev
 DOMAIN-SUFFIX,vscodeedu.app
 DOMAIN-SUFFIX,vscodeedu.com
 DOMAIN-SUFFIX,w.org
+DOMAIN-SUFFIX,w3schools.com
 DOMAIN-SUFFIX,wapm.io
 DOMAIN-SUFFIX,wasmer.io
 DOMAIN-SUFFIX,webflow-ext.com

@@ -3,19 +3,51 @@
   "rules": [
     {
       "domain": [
+        "apps.ilongman.com",
         "mypte.pearsonpte.com",
+        "www.activelearnprimary.co.uk",
+        "www.connectionseducation.com",
+        "www.pearsonactivelearn.com",
+        "www.pearsonplaces.com.au",
         "www.pearsonpte.com",
         "www.pearsonpte.com.cn"
       ],
       "domain_suffix": [
+        "connectionsacademy.com",
         "pearson-intl.com",
         "pearson.com",
+        "pearson.com.au",
         "pearson.com.cn",
+        "pearson.com.hk",
+        "pearson.fr",
+        "pearson.pl",
+        "pearsonassessment.be",
+        "pearsonassessment.de",
+        "pearsonassessment.dk",
+        "pearsonassessment.fr",
+        "pearsonassessment.no",
+        "pearsonassessment.se",
         "pearsonassessments.com",
+        "pearsonclinical.be",
+        "pearsonclinical.ca",
         "pearsonclinical.co.uk",
+        "pearsonclinical.com.au",
+        "pearsonclinical.de",
+        "pearsonclinical.dk",
+        "pearsonclinical.es",
+        "pearsonclinical.eu",
+        "pearsonclinical.fr",
+        "pearsonclinical.in",
+        "pearsonclinical.nl",
+        "pearsonclinical.no",
+        "pearsonclinical.se",
+        "pearsoned.co.nz",
+        "pearsonelt.com",
+        "pearsonhighered.com",
         "pearsononlineacademy.com",
         "pearsonschoolsandfecolleges.co.uk",
-        "pearsonvue.com"
+        "pearsonvue.com",
+        "talentlens.com"
       ]
     }
   ]

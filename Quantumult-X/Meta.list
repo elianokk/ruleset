@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 554
+# Updated: 2026/12/15
+# Rule Count: 552
 
 host,fbcdn-a.akamaihd.net,proxy
 host,hatch.ecto1.ai,proxy
@@ -39,7 +39,6 @@ host-suffix,china-facebook.com,proxy
 host-suffix,click-url.com,proxy
 host-suffix,como-hackearfacebook.com,proxy
 host-suffix,componentkit.org,proxy
-host-suffix,crowdtangle.com,proxy
 host-suffix,customer.prod.willow606.com,proxy
 host-suffix,dacebook.com,proxy
 host-suffix,dlfacebook.com,proxy
@@ -546,7 +545,6 @@ host-suffix,whatsapp.org,proxy
 host-suffix,whatsapp.tv,proxy
 host-suffix,whatsappbrand.com,proxy
 host-suffix,whyfacebook.com,proxy
-host-suffix,workplace.com,proxy
 host-suffix,workplaceusecases.com,proxy
 host-suffix,worldhack.com,proxy
 host-suffix,www-facebook.com,proxy

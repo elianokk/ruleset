@@ -36,7 +36,7 @@ Ads 收录带 `@ads` 的条目、筛选后的 `category-ads` 记录和补充规�
 
 ## 国内补充与业务边界
 
-[fastoo](https://www.nodeseek.com/space/6028) 维护的[域名清单](https://static-file-global.353355.xyz/rules/cn-additional-list.txt) 用于核对 China-Native。本次快照包含 44,611 个不同的域名。构建工具会将清单与已有规则、国际业务例外比对，暂缓收录[存在冲突的域名](../region-conflicts.json)，其余补入 China-Native。平台细则沿用原有分类。
+[fastoo](https://www.nodeseek.com/space/6028) 维护的[域名清单](https://static-file-global.353355.xyz/rules/cn-additional-list.txt) 用于核对 China-Native。本次快照包含 44,611 个不同的域名。构建工具会将清单与已有规则、国际业务例外比对，暂缓收录[存在冲突的域名](../region-conflicts.json)，保留外企直连归属，其余域名经过拦截规则过滤后补入 China-Native。当前快照中的域名[暂停 DNS 复查和失效剔除](PIPELINE.md#如何判定直连域名失效)。平台细则沿用原有分类。
 
 例如 `z.ai` 的国际业务与 `zchat.z.ai` 的大陆业务分别处理。域名注册主体、备案、IP 所在地和实际业务区域分别记录，不能用其中一项替代全部判断。
 

@@ -65,15 +65,22 @@ def policies():
 PRODUCT_LABELS = {'Facebook', 'YouTube', 'Instagram', 'WhatsApp', 'Telegram', 'PayPal', 'Netflix',
                   'ChatGPT', 'TikTok', 'LinkedIn', 'Discord', 'GitHub', 'Dropbox', 'OpenAI', 'Twitter'}
 LABELS = sorted({n.lower().replace(' ', '') for n in BRANDS | PRODUCT_LABELS if len(n) >= 5})
-HISTORY = {'workplace.com', 'workplacechat.com', 'crowdtangle.com', 'googleplus.com', 'facebookhome.com'}
+HISTORY = {'workplace.com', 'workplacechat.com', 'crowdtangle.com', 'googleplus.com', 'igoogle.com', 'facebookhome.com'}
 
 
 # A review exempts only the recorded source, scope and destinations from repeat
 # ownership alerts. The blocker checks still apply to every subscription.
 VERIFIED = {
+    # Century Securities, https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2024-10-10/241098_20241010_JVVS.pdf#page=5
+    'csco.com.cn': ('category-securities-cn', {'China-Native', 'China'}),
     'adobelogin.com': ('adobe', {'Adobe'}),
     'telegra.ph': ('telegram', {'Telegram', 'Social Intl', 'Communication'}),
     'icloud.com': ('icloud', {'Apple', 'iCloud'}),
+    'logitechg.com': ('logitech', {'Logitech'}),
+    'logitechg.com.cn': ('logitech', {'Logitech', 'Logitech CN', 'Foreign Direct', 'China'}),
+    'githubsupport.com': ('github', {'GitHub', 'Microsoft', 'Developer'}),
+    'lazer.ppy.sh': ('osu', {'osu', 'Peppy', 'Games Intl', 'Organizations'}),
+    'me.com': ('icloud', {'Apple', 'iCloud'}),  # https://support.apple.com/en-us/118230
     'icloud-content.com': ('icloud', {'Apple', 'iCloud'}),
 }
 
@@ -82,7 +89,8 @@ def verified_use(name, kind, host, source):
     if host not in VERIFIED:
         return False
     origin, names = VERIFIED[host]
-    return kind == 'suffix' and name in names and source == origin
+    expected = 'exact' if host == 'lazer.ppy.sh' else 'suffix'
+    return kind == expected and name in names and source == origin
 
 
 def risk(host):
@@ -93,6 +101,14 @@ def risk(host):
     label = host.split('.')[0]
     if ('appleid' in label or label == 'ids-apple') and host not in {'appleid.apple.com', 'appleid.cdn-apple.com'}:
         return 'Apple 账户名称需核对'
+    # Embedded brand names are leads for review, never blocking decisions.
+    social = 'facebook' in label or 'instagram' in label
+    hints = ('hack', 'followers', 'hile', 'takipci', '-help', 'security')
+    if label in {'wwwfacebok', 'wwwmfacebook', 'lnstagram-help'} or (
+            social and (label.startswith(('http', 'www')) or any(token in label for token in hints))):
+        return '社交品牌仿写或账号服务字样'
+    if 'paypal' in label and any(w in label for w in ('security', 'notice', 'notify', 'database')):
+        return 'PayPal 安全、通知或数据字样'
     if 'paypal' in label and any(w in label for w in ('activate', 'signin', 'service')):
         return 'PayPal 激活、登录或服务字样'
     if ('facebook' in label and ('access' in label or 'safety' in label)) or label.startswith('fbsupport'):

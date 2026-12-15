@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "logi.com",
+        "logicool.co.jp",
+        "logitech.com",
+        "logitech.com.cn",
+        "logitechg.com",
+        "logitechg.com.cn"
+      ]
+    }
+  ]
+}

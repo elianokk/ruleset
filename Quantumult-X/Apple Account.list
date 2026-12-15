@@ -1,21 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 16
+# Updated: 2026/12/15
+# Rule Count: 5
 
 host,account.apple.com,proxy
 host,appleid.apple.com,proxy
 host,appleid.cdn-apple.com,proxy
 host,gsa.apple.com,proxy
 host,idmsa.apple.com,proxy
-host-suffix,appleaccount.net,proxy
-host-suffix,appleid-applemx.com,proxy
-host-suffix,appleid-applemx.us,proxy
-host-suffix,appleid-iclou.com,proxy
-host-suffix,appleid-uk.us,proxy
-host-suffix,appleid.berlin,proxy
-host-suffix,appleid.com,proxy
-host-suffix,appleid.hamburg,proxy
-host-suffix,appleid.hk,proxy
-host-suffix,ids-apple.com,proxy
-host-suffix,myappleid.com,proxy

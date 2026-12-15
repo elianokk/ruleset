@@ -8,19 +8,6 @@
         "appleid.cdn-apple.com",
         "gsa.apple.com",
         "idmsa.apple.com"
-      ],
-      "domain_suffix": [
-        "appleaccount.net",
-        "appleid-applemx.com",
-        "appleid-applemx.us",
-        "appleid-iclou.com",
-        "appleid-uk.us",
-        "appleid.berlin",
-        "appleid.com",
-        "appleid.hamburg",
-        "appleid.hk",
-        "ids-apple.com",
-        "myappleid.com"
       ]
     }
   ]

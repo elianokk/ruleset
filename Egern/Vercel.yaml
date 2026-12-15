@@ -1,0 +1,18 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 10
+
+domain_set:
+  - ai-sdk.dev
+  - assets.vercel.com
+  - community.vercel.com
+  - security.vercel.com
+  - skills.sh
+  - vercel.com
+  - vercel.live
+  - vercel.store
+
+domain_suffix_set:
+  - nextjs.org
+  - vercel-status.com

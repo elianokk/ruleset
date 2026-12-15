@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "www.cnet.co.kr",
+        "www.cnet.de",
+        "www.cnetfrance.fr"
+      ],
+      "domain_suffix": [
+        "cnet.com"
+      ]
+    }
+  ]
+}

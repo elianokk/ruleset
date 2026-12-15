@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 893
+# Rule Count: 895
 
 DOMAIN,2checkout.com
 DOMAIN,adyen.com
@@ -25,7 +25,9 @@ DOMAIN,neteller.com
 DOMAIN,paddle.com
 DOMAIN,pay.google.com
 DOMAIN,pay.samsung.com
+DOMAIN,payments.braintree-api.com
 DOMAIN,payments.google.com
+DOMAIN,payments.sandbox.braintree-api.com
 DOMAIN,payoneer.com
 DOMAIN,skrill.com
 DOMAIN,spay.samsung.com

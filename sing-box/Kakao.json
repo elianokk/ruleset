@@ -3,9 +3,13 @@
   "rules": [
     {
       "domain": [
+        "cf.res.s.zigzag.kr",
+        "connect.pastahealth.com",
         "fe.kakaopaycdn.com",
         "kakaotalk.com",
-        "webofficial.kakaogames.com"
+        "pastahealth.com",
+        "webofficial.kakaogames.com",
+        "www.karechat.ai"
       ],
       "domain_suffix": [
         "daum.net",
@@ -18,8 +22,15 @@
         "kakaoent.com",
         "kakaoenterprise.com",
         "kakaogamescorp.com",
+        "kakaohealthcare.com",
         "kakaoilaas.com",
+        "kakaoinvestment.com",
+        "kakaomobility.com",
         "kakaopay.com",
+        "kakaopaysec.com",
+        "kakaopiccoma.com",
+        "kakaostyle.com",
+        "kakaovx.com",
         "melon.com"
       ],
       "ip_cidr": [

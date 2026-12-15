@@ -1,16 +1,48 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 11
+# Rule Count: 43
 
+DOMAIN,apps.ilongman.com
 DOMAIN,mypte.pearsonpte.com
+DOMAIN,www.activelearnprimary.co.uk
+DOMAIN,www.connectionseducation.com
+DOMAIN,www.pearsonactivelearn.com
+DOMAIN,www.pearsonplaces.com.au
 DOMAIN,www.pearsonpte.com
 DOMAIN,www.pearsonpte.com.cn
+DOMAIN-SUFFIX,connectionsacademy.com
 DOMAIN-SUFFIX,pearson-intl.com
 DOMAIN-SUFFIX,pearson.com
+DOMAIN-SUFFIX,pearson.com.au
 DOMAIN-SUFFIX,pearson.com.cn
+DOMAIN-SUFFIX,pearson.com.hk
+DOMAIN-SUFFIX,pearson.fr
+DOMAIN-SUFFIX,pearson.pl
+DOMAIN-SUFFIX,pearsonassessment.be
+DOMAIN-SUFFIX,pearsonassessment.de
+DOMAIN-SUFFIX,pearsonassessment.dk
+DOMAIN-SUFFIX,pearsonassessment.fr
+DOMAIN-SUFFIX,pearsonassessment.no
+DOMAIN-SUFFIX,pearsonassessment.se
 DOMAIN-SUFFIX,pearsonassessments.com
+DOMAIN-SUFFIX,pearsonclinical.be
+DOMAIN-SUFFIX,pearsonclinical.ca
 DOMAIN-SUFFIX,pearsonclinical.co.uk
+DOMAIN-SUFFIX,pearsonclinical.com.au
+DOMAIN-SUFFIX,pearsonclinical.de
+DOMAIN-SUFFIX,pearsonclinical.dk
+DOMAIN-SUFFIX,pearsonclinical.es
+DOMAIN-SUFFIX,pearsonclinical.eu
+DOMAIN-SUFFIX,pearsonclinical.fr
+DOMAIN-SUFFIX,pearsonclinical.in
+DOMAIN-SUFFIX,pearsonclinical.nl
+DOMAIN-SUFFIX,pearsonclinical.no
+DOMAIN-SUFFIX,pearsonclinical.se
+DOMAIN-SUFFIX,pearsoned.co.nz
+DOMAIN-SUFFIX,pearsonelt.com
+DOMAIN-SUFFIX,pearsonhighered.com
 DOMAIN-SUFFIX,pearsononlineacademy.com
 DOMAIN-SUFFIX,pearsonschoolsandfecolleges.co.uk
 DOMAIN-SUFFIX,pearsonvue.com
+DOMAIN-SUFFIX,talentlens.com

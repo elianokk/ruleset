@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 872
+# Rule Count: 870
 
 domain_set:
   - discord-attachments-uploads-prd.storage.googleapis.com
@@ -70,7 +70,6 @@ domain_suffix_set:
   - comments.app
   - como-hackearfacebook.com
   - contest.com
-  - crowdtangle.com
   - dacebook.com
   - dis.gd
   - discord-activities.com
@@ -851,7 +850,6 @@ domain_suffix_set:
   - whatsappbrand.com
   - whispersystems.org
   - whyfacebook.com
-  - workplace.com
   - workplaceusecases.com
   - worldhack.com
   - www-facebook.com

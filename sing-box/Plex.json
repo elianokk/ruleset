@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "forums.plex.tv",
+        "images.plex.tv",
+        "provider-static.plex.tv",
+        "status.plex.tv",
+        "support.plex.tv",
+        "watch.plex.tv",
+        "www.plex.tv"
+      ]
+    }
+  ]
+}

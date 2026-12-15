@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 764
+# Updated: 2026/12/15
+# Rule Count: 784
 
 domain_set:
   - amp.akamaized.net
@@ -11,13 +11,18 @@ domain_set:
   - az764295.vo.msecnd.net
   - bingsettingssearch.trafficmanager.net
   - builds.dotnet.microsoft.com
+  - cdn.oreillystatic.com
+  - community.fly.io
   - copilotprodattachments.blob.core.windows.net
   - d29vzk4ow07wi7.cloudfront.net
+  - dashboard.heroku.com
   - default.exp-tas.com
+  - devcenter.heroku.com
   - developer.microsoft.com
   - developers.facebook.com
   - docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
   - docker-pinata-support.s3.amazonaws.com
+  - docs.fly.io
   - dotnetcli.trafficmanager.net
   - dtlgalleryint.cloudapp.net
   - firebase.googleapis.com
@@ -31,6 +36,7 @@ domain_set:
   - firebaseinstallations.googleapis.com
   - firebaseperusertopics-pa.googleapis.com
   - firebaseremoteconfig.googleapis.com
+  - fly.io
   - github-api.arkoselabs.com
   - github-cloud.s3.amazonaws.com
   - github-production-release-asset-2e65be.s3.amazonaws.com
@@ -39,6 +45,8 @@ domain_set:
   - github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
   - github-production-user-asset-6210df.s3.amazonaws.com
   - gitlab-assets.oss-cn-hongkong.aliyuncs.com
+  - help.heroku.com
+  - id.heroku.com
   - notary-submissions-prod.s3-accelerate.amazonaws.com
   - notary-submissions-prod.s3.us-west-2.amazonaws.com
   - p-events-delivery.akamaized.net
@@ -68,12 +76,15 @@ domain_set:
   - psg-int-centralus.cloudapp.net
   - psg-int-eastus.cloudapp.net
   - rink.hockeyapp.net
+  - signup.heroku.com
   - sundry-star-net-geo.trafficmanager.net
   - vscode-sync-insiders.trafficmanager.net
   - vscode-sync.trafficmanager.net
   - vscode.blob.core.windows.net
   - vscode.search.windows.net
   - vsmarketplacebadge.apphb.com
+  - www.heroku.com
+  - www.herokucdn.com
 
 domain_suffix_set:
   - 01.org
@@ -141,7 +152,9 @@ domain_suffix_set:
   - codeberg.org
   - codeberg.page
   - codebuff.com
+  - codecademy.com
   - codeforaliving.io
+  - codeforces.com
   - codethemicrobit.com
   - compass.is
   - componentkit.org
@@ -183,6 +196,7 @@ domain_suffix_set:
   - draftjs.org
   - ecr.aws
   - editorx.com
+  - egghead.io
   - electronjs.org
   - elegantthemes.com
   - elementary.io
@@ -238,6 +252,7 @@ domain_suffix_set:
   - framerusercontent.com
   - freebsd.org
   - freebuff.com
+  - freecodecamp.org
   - frescolib.org
   - fsdn.com
   - fury.blog
@@ -350,6 +365,7 @@ domain_suffix_set:
   - kotlinlang.org
   - ktor.io
   - kubernetes.io
+  - laracasts.com
   - launchpad.net
   - launchpadcontent.net
   - launchpadlibrarian.com
@@ -451,6 +467,7 @@ domain_suffix_set:
   - openvino.ai
   - openvinotoolkit.org
   - openwrt.org
+  - oreilly.com
   - osdn.net
   - ospray.net
   - ospray.org
@@ -536,6 +553,7 @@ domain_suffix_set:
   - sf.net
   - shellcheck.net
   - shields.io
+  - sitepoint.com
   - snap-telemetry.io
   - snapcraft.io
   - snapstore.io
@@ -597,6 +615,7 @@ domain_suffix_set:
   - ubuntu.com
   - ubuntu.net
   - ubuntuforums.org
+  - udacity.com
   - unity.com
   - unity3d.com
   - universalscalablefirmware.org
@@ -628,6 +647,7 @@ domain_suffix_set:
   - vscodeedu.app
   - vscodeedu.com
   - w.org
+  - w3schools.com
   - wapm.io
   - wasmer.io
   - webflow-ext.com

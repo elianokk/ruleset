@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 893
+# Rule Count: 895
 
 host,2checkout.com,proxy
 host,adyen.com,proxy
@@ -25,7 +25,9 @@ host,neteller.com,proxy
 host,paddle.com,proxy
 host,pay.google.com,proxy
 host,pay.samsung.com,proxy
+host,payments.braintree-api.com,proxy
 host,payments.google.com,proxy
+host,payments.sandbox.braintree-api.com,proxy
 host,payoneer.com,proxy
 host,skrill.com,proxy
 host,spay.samsung.com,proxy

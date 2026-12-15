@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "rzr.to",
+        "www.respawnbyrazer.com"
+      ],
+      "domain_suffix": [
+        "razer.com",
+        "razerzone.com"
+      ]
+    }
+  ]
+}

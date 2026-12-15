@@ -229,7 +229,7 @@ def main():
     inputs.update(old['commit'].encode())
     fingerprint_paths=list((ROOT/'tools').glob('*.py')) + [p for p in (STATE/'registry').iterdir() if p.is_file()]
     fingerprint_paths.extend(p for p in [
-        STATE/'metacube-diff.json', STATE/'metacube-candidates.jsonl',
+        CACHE/'cn-additional-list.txt', STATE/'metacube-diff.json', STATE/'metacube-candidates.jsonl',
         STATE/'agh-diff.json', STATE/'ai-providers-diff.json', STATE/'ai-ip-candidates.json',
         CACHE/'agh-rules-cn/user_rules.yaml', CACHE/'agh-rules-cn/rules.txt', STATE/'pcdn.txt',
         STATE/'registry'/'external-approved.json', STATE/'apns.txt',
@@ -242,7 +242,7 @@ def main():
     coverage_path = STATE/'brand-coverage.json'
     prior = json.loads(coverage_path.read_text('utf-8')) if coverage_path.exists() else {}
     should_classify = not stamp.exists() or stamp.read_text().strip()!=fingerprint or not (STATE/'manifest.json').exists()
-    if 'company_tags' not in prior:
+    if 'company_tags' not in prior or 'brand_review' not in prior:
         should_classify = True
     if should_classify:
         env=os.environ.copy();env['RULESET_DLC_DIR']=str(cache)

@@ -1,0 +1,15 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 7
+
+domain_set:
+  - admin.zscaler.net
+  - admin.zscalerbeta.net
+  - admin.zscalerone.net
+  - admin.zscalerthree.net
+  - admin.zscalertwo.net
+  - admin.zscloud.net
+
+domain_suffix_set:
+  - zscaler.com

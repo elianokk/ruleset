@@ -67,11 +67,9 @@
     "BILIBILI2",
     "BITLY",
     "BITRIX",
-    "BLENDER",
     "BLOGSPOT",
     "BLUEARCHIVE",
     "BLURAMS",
-    "BMW",
     "BOBOPORN",
     "BOC",
     "BOHEMIA",
@@ -80,9 +78,7 @@
     "BOSLIFE",
     "BOYLOVE",
     "BRAZZERS",
-    "BRIDGESTONE",
     "BRIGHTCOVE",
-    "BRILLIANT",
     "BTDIG",
     "BTTZYW",
     "BUYMEACOFFEE",
@@ -231,10 +227,7 @@
     "CLOUDCONE",
     "CLOUDINARY",
     "CMB",
-    "CNET",
     "CODE",
-    "CODECADEMY",
-    "CODEFORCES",
     "COLLABORA",
     "COMFY-UI-LAUNCHER",
     "COMSSONE",
@@ -265,7 +258,6 @@
     "DYNA",
     "EASYLIST",
     "ECONOMIST",
-    "EGGHEAD",
     "EHENTAI",
     "EMBL",
     "ENFA",
@@ -287,13 +279,11 @@
     "FINISH",
     "FLIBUSTA",
     "FLICKR",
-    "FLYIO",
     "FONBET",
     "FONTEXPLORER",
     "FONTS",
     "FONTSHOP",
     "FONTSINUSE",
-    "FREECODECAMP",
     "FT",
     "FZDM",
     "GATEIO",
@@ -319,12 +309,10 @@
     "HAMIVIDEO",
     "HAVEIBEENPWNED",
     "HBO",
-    "HCAPTCHA",
     "HDREZKA",
     "HEADHUNTER",
     "HENTAICHEN",
     "HENTAIVN",
-    "HEROKU",
     "HEYZO",
     "HINET",
     "HITUN",
@@ -344,7 +332,6 @@
     "ICLOUDPRIVATERELAY",
     "IDECO-RU",
     "IDG",
-    "IINA",
     "ILLGAMES",
     "ILLUSION",
     "ILLUSION-NONOFFICIAL",
@@ -375,10 +362,8 @@
     "JUSTMYSOCKS",
     "JWPLAYER",
     "KEMONO",
-    "KHANACADEMY",
     "KINDLE4RSS",
     "KINOPUB",
-    "KODI",
     "KODIK",
     "KONACHAN",
     "KONTUR",
@@ -386,7 +371,6 @@
     "KUROGAMES",
     "KYODONEWS",
     "LANTERN",
-    "LARACASTS",
     "LARK",
     "LARK-GLOBAL",
     "LAVTEAM",
@@ -396,12 +380,10 @@
     "LIBGEN",
     "LIFEWIRE",
     "LIGASTAVOK",
-    "LINGUEE",
     "LINOTYPE",
     "LINUXDO",
     "LISIKU",
     "LOCALIZEJS",
-    "LOGITECH",
     "LOUISVUITTON",
     "LTN",
     "LUMION",
@@ -424,7 +406,6 @@
     "MINDBOX",
     "MINDGEEK",
     "MINDGEEK-PORN",
-    "MINI",
     "MIRAHEZE",
     "MISSAV",
     "MONOTYPE",
@@ -472,9 +453,7 @@
     "OP",
     "OPENCOLLECTIVE",
     "OPENSOURCEINSIGHTS",
-    "OPENWEATHER",
     "OPENX",
-    "OREILLY",
     "ORGANICMAPS",
     "OSKELLY",
     "OTPBANK",
@@ -493,7 +472,6 @@
     "PIXHOST",
     "PLAYBOY",
     "PLAYCOVER",
-    "PLEX",
     "PLUTOTV",
     "POCKETCASTS",
     "POLOCLOUD",
@@ -517,7 +495,6 @@
     "QWANT",
     "RAIFFEISENBANK",
     "RARBG",
-    "RAZER",
     "RB",
     "REABBLE",
     "REALITYKINGS",
@@ -549,7 +526,6 @@
     "SHARETHIS",
     "SHIREYISHUNJIAN",
     "SHORTURL",
-    "SITEPOINT",
     "SKILLSHARE",
     "SKYENG",
     "SKYPERFECT",
@@ -586,9 +562,7 @@
     "TAILSCALE",
     "TAKE-TWO",
     "TBANK-RU",
-    "TECHPOWERUP",
     "TECHTIMES",
-    "TED",
     "TENCENT-DEV",
     "TENCENT-TME",
     "TEST",
@@ -618,15 +592,12 @@
     "TSQUARE",
     "TUBE8",
     "TUTANOTA",
-    "TWILIO",
     "TWITTER",
     "TYPENETWORK",
     "TYPOGRAPHY",
     "UBER",
     "UBIQUITI",
     "UCOZ",
-    "UDACITY",
-    "UDEMY",
     "UDN",
     "UNEXT",
     "UNITYCHINA",
@@ -635,7 +606,6 @@
     "VANISH",
     "VATSIM",
     "VEET",
-    "VERCEL",
     "VERISIGN",
     "VERIZON",
     "VILAVPN",
@@ -643,9 +613,7 @@
     "VIXENGROUP",
     "VOANEWS",
     "VOKINO",
-    "VOLVO",
     "VPNGATE",
-    "W3SCHOOLS",
     "WBGAMES",
     "WEBTYPE",
     "WESTERNDIGITAL",
@@ -653,11 +621,9 @@
     "WHOOSH",
     "WIKIDOT",
     "WIKIHOW",
-    "WIKIMEDIA",
     "WIN-EXTRA",
     "WIN-SPY",
     "WIN-UPDATE",
-    "WINDY",
     "WINLINE",
     "WISTIA",
     "WOOLITE",
@@ -680,17 +646,14 @@
     "YOUPORN",
     "YUNLAOPO",
     "Z3X-TEAM",
-    "ZENDESK",
     "ZEPLIN",
-    "ZHIMEISHE",
-    "ZOTERO",
-    "ZSCALER"
+    "ZHIMEISHE"
   ],
-  "brands_checked": 50,
+  "brands_checked": 62,
   "comparisons": {
     "CHINA": {
       "upstream": "CN",
-      "local_records": 48151,
+      "local_records": 48157,
       "upstream_records": 108615,
       "upstream_only": 95296,
       "upstream_decisions": {
@@ -709,8 +672,8 @@
       "upstream_records": 214969,
       "upstream_only": 214502,
       "upstream_decisions": {
-        "review_direct_conflict": 882,
-        "review_only": 213620
+        "review_direct_conflict": 886,
+        "review_only": 213616
       },
       "local_only": 678,
       "local_decisions": {
@@ -786,11 +749,12 @@
     },
     "META": {
       "upstream": "META",
-      "local_records": 554,
+      "local_records": 552,
       "upstream_records": 557,
-      "upstream_only": 1,
+      "upstream_only": 3,
       "upstream_decisions": {
-        "already_in_ads": 1
+        "already_in_ads": 1,
+        "review_only": 2
       },
       "local_only": 3,
       "local_decisions": {
@@ -1185,11 +1149,11 @@
     },
     "KAKAO": {
       "upstream": "KAKAO",
-      "local_records": 16,
+      "local_records": 27,
       "upstream_records": 57,
-      "upstream_only": 44,
+      "upstream_only": 37,
       "upstream_decisions": {
-        "review_only": 44
+        "review_only": 37
       },
       "local_only": 3,
       "local_decisions": {
@@ -1198,22 +1162,22 @@
     },
     "INTUIT": {
       "upstream": "INTUIT",
-      "local_records": 6,
+      "local_records": 9,
       "upstream_records": 35,
-      "upstream_only": 29,
+      "upstream_only": 26,
       "upstream_decisions": {
-        "review_only": 29
+        "review_only": 26
       },
       "local_only": 0,
       "local_decisions": {}
     },
     "PEARSON": {
       "upstream": "PEARSON",
-      "local_records": 11,
+      "local_records": 43,
       "upstream_records": 93,
-      "upstream_only": 85,
+      "upstream_only": 58,
       "upstream_decisions": {
-        "review_only": 85
+        "review_only": 58
       },
       "local_only": 3,
       "local_decisions": {
@@ -1226,6 +1190,134 @@
       "upstream_records": 3,
       "upstream_only": 0,
       "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "LOGITECH": {
+      "upstream": "LOGITECH",
+      "local_records": 6,
+      "upstream_records": 13,
+      "upstream_only": 7,
+      "upstream_decisions": {
+        "review_only": 7
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "RAZER": {
+      "upstream": "RAZER",
+      "local_records": 4,
+      "upstream_records": 9,
+      "upstream_only": 7,
+      "upstream_decisions": {
+        "review_only": 7
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "ZOTERO": {
+      "upstream": "ZOTERO",
+      "local_records": 1,
+      "upstream_records": 1,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "KHAN-ACADEMY": {
+      "upstream": "KHANACADEMY",
+      "local_records": 4,
+      "upstream_records": 2,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 2,
+      "local_decisions": {
+        "retain_local": 2
+      }
+    },
+    "UDEMY": {
+      "upstream": "UDEMY",
+      "local_records": 2,
+      "upstream_records": 2,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "BLENDER": {
+      "upstream": "BLENDER",
+      "local_records": 1,
+      "upstream_records": 3,
+      "upstream_only": 2,
+      "upstream_decisions": {
+        "review_only": 2
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "ZSCALER": {
+      "upstream": "ZSCALER",
+      "local_records": 7,
+      "upstream_records": 17,
+      "upstream_only": 16,
+      "upstream_decisions": {
+        "review_only": 16
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "BMW": {
+      "upstream": "BMW",
+      "local_records": 128,
+      "upstream_records": 729,
+      "upstream_only": 724,
+      "upstream_decisions": {
+        "review_only": 724
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "VOLVO": {
+      "upstream": "VOLVO",
+      "local_records": 107,
+      "upstream_records": 211,
+      "upstream_only": 206,
+      "upstream_decisions": {
+        "review_only": 206
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "BRIDGESTONE": {
+      "upstream": "BRIDGESTONE",
+      "local_records": 55,
+      "upstream_records": 98,
+      "upstream_only": 96,
+      "upstream_decisions": {
+        "review_only": 96
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "VERCEL": {
+      "upstream": "VERCEL",
+      "local_records": 10,
+      "upstream_records": 27,
+      "upstream_only": 25,
+      "upstream_decisions": {
+        "review_only": 25
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "ZENDESK": {
+      "upstream": "ZENDESK",
+      "local_records": 7,
+      "upstream_records": 6,
+      "upstream_only": 6,
+      "upstream_decisions": {
+        "review_only": 6
+      },
       "local_only": 0,
       "local_decisions": {}
     }
@@ -1313,6 +1405,9 @@
     },
     "BING": {
       "cn": 6
+    },
+    "BMW": {
+      "cn": 1
     },
     "BROADCOM": {
       "cn": 1
@@ -1574,6 +1669,9 @@
     "QUALCOMM": {
       "cn": 6
     },
+    "RAZER": {
+      "cn": 1
+    },
     "SAMSUNG": {
       "cn": 4
     },
@@ -1679,5 +1777,5 @@
     }
   },
   "details": "geosite-differences.tsv.gz",
-  "tsv_sha256": "4ba965c00cb5e4a0a6feaecd4ff8d5a4ebdfd287629bc221d96197769c5c0813"
+  "tsv_sha256": "09a979897c49f1ebde966c3cc1934da54d5d2f14d2c3f842ccf42738787e4adc"
 }

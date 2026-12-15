@@ -313,6 +313,7 @@ DOMAIN-SUFFIX,jumpwork.ru
 DOMAIN-SUFFIX,juroku.co.jp
 DOMAIN-SUFFIX,k-bnk.ru
 DOMAIN-SUFFIX,kagobank.co.jp
+DOMAIN-SUFFIX,kakaopaysec.com
 DOMAIN-SUFFIX,kamkombank.ru
 DOMAIN-SUFFIX,karafarinbank.ir
 DOMAIN-SUFFIX,karmahelp.ru

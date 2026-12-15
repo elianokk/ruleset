@@ -8,7 +8,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 放行和拦截按域名等条件生效。给共享 IP 设置整段放行或拒绝会影响无关业务。解析清单单列在末尾。
 
-## 品牌（9/50 含 IP）
+## 品牌（9/62 含 IP）
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -16,7 +16,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Apple](../sing-box/Apple.json) | 1,428 | 30 | 7 | 37 | 10 |
 | [Amazon](../sing-box/Amazon.json) | 242 | 1 | 1 | 2 | 2 |
 | [Microsoft](../sing-box/Microsoft.json) | 642 | 132 | 58 | 190 | 151 |
-| [Meta](../sing-box/Meta.json) | 554 | 0 | 0 | 0 | 0 |
+| [Meta](../sing-box/Meta.json) | 552 | 0 | 0 | 0 | 0 |
 | [Sony](../sing-box/Sony.json) | 120 | 0 | 0 | 0 | 0 |
 | [Adobe](../sing-box/Adobe.json) | 122 | 0 | 0 | 0 | 0 |
 | [Mozilla](../sing-box/Mozilla.json) | 67 | 0 | 0 | 0 | 0 |
@@ -58,10 +58,22 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Duolingo](../sing-box/Duolingo.json) | 2 | 0 | 0 | 0 | 0 |
 | [Mapbox](../sing-box/Mapbox.json) | 2 | 0 | 0 | 0 | 0 |
 | [CloudConvert](../sing-box/CloudConvert.json) | 1 | 0 | 0 | 0 | 0 |
-| [Kakao](../sing-box/Kakao.json) | 16 | 16 | 0 | 16 | 16 |
-| [Intuit](../sing-box/Intuit.json) | 6 | 0 | 0 | 0 | 0 |
-| [Pearson](../sing-box/Pearson.json) | 11 | 0 | 0 | 0 | 0 |
+| [Kakao](../sing-box/Kakao.json) | 27 | 16 | 0 | 16 | 16 |
+| [Intuit](../sing-box/Intuit.json) | 9 | 0 | 0 | 0 | 0 |
+| [Pearson](../sing-box/Pearson.json) | 43 | 0 | 0 | 0 | 0 |
 | [Acer](../sing-box/Acer.json) | 3 | 0 | 0 | 0 | 0 |
+| [Logitech](../sing-box/Logitech.json) | 6 | 0 | 0 | 0 | 0 |
+| [Razer](../sing-box/Razer.json) | 4 | 0 | 0 | 0 | 0 |
+| [Zotero](../sing-box/Zotero.json) | 1 | 0 | 0 | 0 | 0 |
+| [Khan Academy](../sing-box/Khan%20Academy.json) | 4 | 0 | 0 | 0 | 0 |
+| [Udemy](../sing-box/Udemy.json) | 2 | 0 | 0 | 0 | 0 |
+| [Blender](../sing-box/Blender.json) | 1 | 0 | 0 | 0 | 0 |
+| [Zscaler](../sing-box/Zscaler.json) | 7 | 0 | 0 | 0 | 0 |
+| [BMW](../sing-box/BMW.json) | 128 | 0 | 0 | 0 | 0 |
+| [Volvo](../sing-box/Volvo.json) | 107 | 0 | 0 | 0 | 0 |
+| [Bridgestone](../sing-box/Bridgestone.json) | 55 | 0 | 0 | 0 | 0 |
+| [Vercel](../sing-box/Vercel.json) | 10 | 0 | 0 | 0 | 0 |
+| [Zendesk](../sing-box/Zendesk.json) | 7 | 0 | 0 | 0 | 0 |
 
 ## 八类汇总（3/8 含 IP）
 
@@ -71,8 +83,8 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Games Intl](../sing-box/Games%20Intl.json) | 923 | 0 | 0 | 0 | 0 |
 | [News-Intl](../sing-box/News-Intl.json) | 1,297 | 0 | 0 | 0 | 0 |
 | [Media Intl](../sing-box/Media%20Intl.json) | 1,007 | 0 | 0 | 0 | 0 |
-| [Social Intl](../sing-box/Social%20Intl.json) | 856 | 11 | 5 | 16 | 13 |
-| [Payments Intl](../sing-box/Payments%20Intl.json) | 702 | 191 | 0 | 191 | 159 |
+| [Social Intl](../sing-box/Social%20Intl.json) | 854 | 11 | 5 | 16 | 13 |
+| [Payments Intl](../sing-box/Payments%20Intl.json) | 704 | 191 | 0 | 191 | 159 |
 | [Crypto](../sing-box/Crypto.json) | 315 | 0 | 0 | 0 | 0 |
 | [Banks](../sing-box/Banks.json) | 703 | 0 | 0 | 0 | 0 |
 
@@ -80,11 +92,11 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Developer](../sing-box/Developer.json) | 659 | 104 | 1 | 105 | 74 |
+| [Developer](../sing-box/Developer.json) | 679 | 104 | 1 | 105 | 74 |
 | [E-commerce](../sing-box/E-commerce.json) | 1,200 | 0 | 0 | 0 | 0 |
-| [Academic](../sing-box/Academic.json) | 464 | 0 | 0 | 0 | 0 |
+| [Academic](../sing-box/Academic.json) | 465 | 0 | 0 | 0 | 0 |
 | [Cloud Storage](../sing-box/Cloud%20Storage.json) | 58 | 0 | 0 | 0 | 0 |
-| [Communication](../sing-box/Communication.json) | 184 | 98 | 21 | 119 | 116 |
+| [Communication](../sing-box/Communication.json) | 185 | 98 | 21 | 119 | 116 |
 | [Password Managers](../sing-box/Password%20Managers.json) | 32 | 0 | 0 | 0 | 0 |
 | [Speedtest](../sing-box/Speedtest.json) | 308 | 0 | 0 | 0 | 0 |
 | [IP Check](../sing-box/IP%20Check.json) | 1,649 | 0 | 0 | 0 | 0 |
@@ -95,8 +107,8 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Android Downloads](../sing-box/Android%20Downloads.json) | 11 | 0 | 0 | 0 | 0 |
 | [Web Archive](../sing-box/Web%20Archive.json) | 18 | 0 | 0 | 0 | 0 |
 | [Containers](../sing-box/Containers.json) | 9 | 0 | 0 | 0 | 0 |
-| [Tech Media](../sing-box/Tech%20Media.json) | 25 | 0 | 0 | 0 | 0 |
-| [Finance](../sing-box/Finance.json) | 686 | 162 | 0 | 162 | 130 |
+| [Tech Media](../sing-box/Tech%20Media.json) | 31 | 0 | 0 | 0 | 0 |
+| [Finance](../sing-box/Finance.json) | 687 | 162 | 0 | 162 | 130 |
 | [Antivirus](../sing-box/Antivirus.json) | 67 | 0 | 0 | 0 | 0 |
 | [DDNS](../sing-box/DDNS.json) | 111 | 0 | 0 | 0 | 0 |
 | [VoIP](../sing-box/VoIP.json) | 3 | 0 | 0 | 0 | 0 |
@@ -105,7 +117,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [CDN](../sing-box/CDN.json) | 160 | 0 | 0 | 0 | 0 |
 | [DoH](../sing-box/DoH.json) | 118 | 9 | 6 | 15 | 15 |
 | [NTP](../sing-box/NTP.json) | 90 | 0 | 0 | 0 | 0 |
-| [Organizations](../sing-box/Organizations.json) | 122 | 0 | 0 | 0 | 0 |
+| [Organizations](../sing-box/Organizations.json) | 134 | 0 | 0 | 0 | 0 |
 
 ## 放行与拦截（0/10 含 IP）
 
@@ -126,9 +138,9 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [China](../sing-box/China.json) | 48,151 | 4,150 | 1,296 | 5,446 | 5,431 |
+| [China](../sing-box/China.json) | 48,157 | 4,150 | 1,296 | 5,446 | 5,431 |
 | [China-Native](../sing-box/China-Native.json) | 47,689 | 4,144 | 1,296 | 5,440 | 5,431 |
-| [Foreign Direct](../sing-box/Foreign%20Direct.json) | 464 | 6 | 0 | 6 | 6 |
+| [Foreign Direct](../sing-box/Foreign%20Direct.json) | 470 | 6 | 0 | 6 | 6 |
 
 ## 网络服务与 DNS（5/7 含 IP）
 

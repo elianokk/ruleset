@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 53597
+# Rule Count: 53603
 
 host,21vbc.com,direct
 host,21vbluecloud.com,direct
@@ -32,6 +32,7 @@ host,cn.bing.com,direct
 host,cn.bing.net,direct
 host,cn.download.nvidia.com,direct
 host,cn.mm.bing.net,direct
+host,cn.razerzone.com,direct
 host,cn.windowssearch.com,direct
 host,crl.apple.com,direct
 host,crl.pki.goog,direct
@@ -112,9 +113,11 @@ host,time.izatcloud.net,direct
 host,time.xtracloud.net,direct
 host,updates.cdn-apple.com,direct
 host,valid.apple.com,direct
+host,www.bridgestone.com.cn,direct
 host,www.nike.com.cn,direct
 host,www.paypal.cn,direct
 host,www.pearsonpte.com.cn,direct
+host,www.volvotrucks.com.cn,direct
 host,xtratime.qcomgeo2.com,direct
 host,zchat.z.ai,direct
 host-suffix,000607.com.cn,direct
@@ -6354,6 +6357,7 @@ host-suffix,bmtrip.cn,direct
 host-suffix,bmtrip.com,direct
 host-suffix,bmv9.cn,direct
 host-suffix,bmw-rmi.com.cn,direct
+host-suffix,bmw.com.cn,direct
 host-suffix,bmxskyy.com,direct
 host-suffix,bnah.com.cn,direct
 host-suffix,bnb.com.cn,direct
@@ -24761,6 +24765,8 @@ host-suffix,lofter.com,direct
 host-suffix,loftygame.com,direct
 host-suffix,logink.cn,direct
 host-suffix,logiseasy.com,direct
+host-suffix,logitech.com.cn,direct
+host-suffix,logitechg.com.cn,direct
 host-suffix,logoko.com.cn,direct
 host-suffix,logomaker.com.cn,direct
 host-suffix,logoshejishi.com,direct

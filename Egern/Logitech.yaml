@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 6
+
+domain_suffix_set:
+  - logi.com
+  - logicool.co.jp
+  - logitech.com
+  - logitech.com.cn
+  - logitechg.com
+  - logitechg.com.cn

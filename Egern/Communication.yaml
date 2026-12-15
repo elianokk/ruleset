@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 303
+# Updated: 2026/12/15
+# Rule Count: 304
 
 domain_set:
   - discord-attachments-uploads-prd.storage.googleapis.com
@@ -149,6 +149,7 @@ domain_suffix_set:
   - telesco.pe
   - temp-mail.org
   - tg.dev
+  - twilio.com
   - tx.me
   - ui-portal.de
   - uicdn.com

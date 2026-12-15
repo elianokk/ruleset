@@ -1,8 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 25
+# Updated: 2026/12/15
+# Rule Count: 31
 
+DOMAIN,www.cnet.co.kr
+DOMAIN,www.cnet.de
+DOMAIN,www.cnetfrance.fr
 DOMAIN-SUFFIX,9to5google.com
 DOMAIN-SUFFIX,9to5mac.com
 DOMAIN-SUFFIX,9to5terminal.com
@@ -10,6 +13,7 @@ DOMAIN-SUFFIX,9to5toys.com
 DOMAIN-SUFFIX,androidauthority.com
 DOMAIN-SUFFIX,androidpolice.com
 DOMAIN-SUFFIX,appleinsider.com
+DOMAIN-SUFFIX,cnet.com
 DOMAIN-SUFFIX,digitaltrends.com
 DOMAIN-SUFFIX,dronedj.com
 DOMAIN-SUFFIX,electrek.co
@@ -19,11 +23,13 @@ DOMAIN-SUFFIX,slashdot.org
 DOMAIN-SUFFIX,spaceexplored.com
 DOMAIN-SUFFIX,startupschool.org
 DOMAIN-SUFFIX,technews.tw
+DOMAIN-SUFFIX,techpowerup.com
 DOMAIN-SUFFIX,techradar.com
 DOMAIN-SUFFIX,techspot.com
 DOMAIN-SUFFIX,thetype.com
 DOMAIN-SUFFIX,theverge.com
 DOMAIN-SUFFIX,tomsguide.com
+DOMAIN-SUFFIX,tpucdn.com
 DOMAIN-SUFFIX,typeisbeautiful.com
 DOMAIN-SUFFIX,ycombinator.com
 DOMAIN-SUFFIX,zdnet.com

@@ -3,6 +3,8 @@
   "rules": [
     {
       "domain": [
+        "payments.braintree-api.com",
+        "payments.sandbox.braintree-api.com",
         "venmo.s3.amazonaws.com"
       ],
       "domain_suffix": [

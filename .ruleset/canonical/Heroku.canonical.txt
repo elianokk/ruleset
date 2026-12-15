@@ -1,0 +1,7 @@
+DOMAIN,dashboard.heroku.com
+DOMAIN,devcenter.heroku.com
+DOMAIN,help.heroku.com
+DOMAIN,id.heroku.com
+DOMAIN,signup.heroku.com
+DOMAIN,www.heroku.com
+DOMAIN,www.herokucdn.com

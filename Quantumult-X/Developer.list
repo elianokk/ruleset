@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 764
+# Updated: 2026/12/15
+# Rule Count: 784
 
 host,amp.akamaized.net,proxy
 host,android.googlesource.com,proxy
@@ -10,13 +10,18 @@ host,appleworldwidedeveloper.sc.omtrdc.net,proxy
 host,az764295.vo.msecnd.net,proxy
 host,bingsettingssearch.trafficmanager.net,proxy
 host,builds.dotnet.microsoft.com,proxy
+host,cdn.oreillystatic.com,proxy
+host,community.fly.io,proxy
 host,copilotprodattachments.blob.core.windows.net,proxy
 host,d29vzk4ow07wi7.cloudfront.net,proxy
+host,dashboard.heroku.com,proxy
 host,default.exp-tas.com,proxy
+host,devcenter.heroku.com,proxy
 host,developer.microsoft.com,proxy
 host,developers.facebook.com,proxy
 host,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com,proxy
 host,docker-pinata-support.s3.amazonaws.com,proxy
+host,docs.fly.io,proxy
 host,dotnetcli.trafficmanager.net,proxy
 host,dtlgalleryint.cloudapp.net,proxy
 host,firebase.googleapis.com,proxy
@@ -30,6 +35,7 @@ host,firebaseinappmessaging.googleapis.com,proxy
 host,firebaseinstallations.googleapis.com,proxy
 host,firebaseperusertopics-pa.googleapis.com,proxy
 host,firebaseremoteconfig.googleapis.com,proxy
+host,fly.io,proxy
 host,github-api.arkoselabs.com,proxy
 host,github-cloud.s3.amazonaws.com,proxy
 host,github-production-release-asset-2e65be.s3.amazonaws.com,proxy
@@ -38,6 +44,8 @@ host,github-production-repository-image-32fea6.s3.amazonaws.com,proxy
 host,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com,proxy
 host,github-production-user-asset-6210df.s3.amazonaws.com,proxy
 host,gitlab-assets.oss-cn-hongkong.aliyuncs.com,proxy
+host,help.heroku.com,proxy
+host,id.heroku.com,proxy
 host,notary-submissions-prod.s3-accelerate.amazonaws.com,proxy
 host,notary-submissions-prod.s3.us-west-2.amazonaws.com,proxy
 host,p-events-delivery.akamaized.net,proxy
@@ -67,12 +75,15 @@ host,productionresultssa9.blob.core.windows.net,proxy
 host,psg-int-centralus.cloudapp.net,proxy
 host,psg-int-eastus.cloudapp.net,proxy
 host,rink.hockeyapp.net,proxy
+host,signup.heroku.com,proxy
 host,sundry-star-net-geo.trafficmanager.net,proxy
 host,vscode-sync-insiders.trafficmanager.net,proxy
 host,vscode-sync.trafficmanager.net,proxy
 host,vscode.blob.core.windows.net,proxy
 host,vscode.search.windows.net,proxy
 host,vsmarketplacebadge.apphb.com,proxy
+host,www.heroku.com,proxy
+host,www.herokucdn.com,proxy
 host-suffix,01.org,proxy
 host-suffix,accountkit.com,proxy
 host-suffix,acpica.com,proxy
@@ -138,7 +149,9 @@ host-suffix,cnpmjs.org,proxy
 host-suffix,codeberg.org,proxy
 host-suffix,codeberg.page,proxy
 host-suffix,codebuff.com,proxy
+host-suffix,codecademy.com,proxy
 host-suffix,codeforaliving.io,proxy
+host-suffix,codeforces.com,proxy
 host-suffix,codethemicrobit.com,proxy
 host-suffix,compass.is,proxy
 host-suffix,componentkit.org,proxy
@@ -180,6 +193,7 @@ host-suffix,dotdeb.org,proxy
 host-suffix,draftjs.org,proxy
 host-suffix,ecr.aws,proxy
 host-suffix,editorx.com,proxy
+host-suffix,egghead.io,proxy
 host-suffix,electronjs.org,proxy
 host-suffix,elegantthemes.com,proxy
 host-suffix,elementary.io,proxy
@@ -235,6 +249,7 @@ host-suffix,framerstatic.com,proxy
 host-suffix,framerusercontent.com,proxy
 host-suffix,freebsd.org,proxy
 host-suffix,freebuff.com,proxy
+host-suffix,freecodecamp.org,proxy
 host-suffix,frescolib.org,proxy
 host-suffix,fsdn.com,proxy
 host-suffix,fury.blog,proxy
@@ -347,6 +362,7 @@ host-suffix,kotlinconf.com,proxy
 host-suffix,kotlinlang.org,proxy
 host-suffix,ktor.io,proxy
 host-suffix,kubernetes.io,proxy
+host-suffix,laracasts.com,proxy
 host-suffix,launchpad.net,proxy
 host-suffix,launchpadcontent.net,proxy
 host-suffix,launchpadlibrarian.com,proxy
@@ -448,6 +464,7 @@ host-suffix,opentranslatorstothings.org,proxy
 host-suffix,openvino.ai,proxy
 host-suffix,openvinotoolkit.org,proxy
 host-suffix,openwrt.org,proxy
+host-suffix,oreilly.com,proxy
 host-suffix,osdn.net,proxy
 host-suffix,ospray.net,proxy
 host-suffix,ospray.org,proxy
@@ -533,6 +550,7 @@ host-suffix,servicetalk.io,proxy
 host-suffix,sf.net,proxy
 host-suffix,shellcheck.net,proxy
 host-suffix,shields.io,proxy
+host-suffix,sitepoint.com,proxy
 host-suffix,snap-telemetry.io,proxy
 host-suffix,snapcraft.io,proxy
 host-suffix,snapstore.io,proxy
@@ -594,6 +612,7 @@ host-suffix,ubuntu-touch.io,proxy
 host-suffix,ubuntu.com,proxy
 host-suffix,ubuntu.net,proxy
 host-suffix,ubuntuforums.org,proxy
+host-suffix,udacity.com,proxy
 host-suffix,unity.com,proxy
 host-suffix,unity3d.com,proxy
 host-suffix,universalscalablefirmware.org,proxy
@@ -625,6 +644,7 @@ host-suffix,vscode.dev,proxy
 host-suffix,vscodeedu.app,proxy
 host-suffix,vscodeedu.com,proxy
 host-suffix,w.org,proxy
+host-suffix,w3schools.com,proxy
 host-suffix,wapm.io,proxy
 host-suffix,wasmer.io,proxy
 host-suffix,webflow-ext.com,proxy

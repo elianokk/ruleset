@@ -2,6 +2,11 @@ from pathlib import Path
 from typing import Iterable
 
 
+def pending_brand_entries(records, managed):
+    """Only skip matching hostnames. A keyword or regex has a different scope."""
+    return sorted({r.raw for r in records if r.kind not in {'domain', 'full'} or r.value not in managed})
+
+
 def parse_canonical_lines(lines: Iterable[str]) -> set[tuple[str, str]]:
     """Return canonical facts with their exact/suffix match type preserved."""
     facts: set[tuple[str, str]] = set()

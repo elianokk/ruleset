@@ -1,11 +1,14 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 6
+# Rule Count: 9
 
 DOMAIN-SUFFIX,creditkarma.com
 DOMAIN-SUFFIX,intuit.ca
 DOMAIN-SUFFIX,intuit.com
+DOMAIN-SUFFIX,intuitbenefits.com
 DOMAIN-SUFFIX,intuitcdn.net
 DOMAIN-SUFFIX,mailchimp.com
+DOMAIN-SUFFIX,proseries.com
+DOMAIN-SUFFIX,quickbooks.com
 DOMAIN-SUFFIX,turbotax.com

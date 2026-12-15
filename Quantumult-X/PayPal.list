@@ -1,8 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 232
+# Updated: 2026/12/15
+# Rule Count: 234
 
+host,payments.braintree-api.com,proxy
+host,payments.sandbox.braintree-api.com,proxy
 host,venmo.s3.amazonaws.com,proxy
 host-suffix,account-paypal.info,proxy
 host-suffix,account-paypal.net,proxy

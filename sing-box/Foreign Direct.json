@@ -28,6 +28,7 @@
         "cn.bing.net",
         "cn.download.nvidia.com",
         "cn.mm.bing.net",
+        "cn.razerzone.com",
         "cn.windowssearch.com",
         "crl.apple.com",
         "crl.pki.goog",
@@ -100,9 +101,11 @@
         "swscan.apple.com",
         "updates.cdn-apple.com",
         "valid.apple.com",
+        "www.bridgestone.com.cn",
         "www.nike.com.cn",
         "www.paypal.cn",
-        "www.pearsonpte.com.cn"
+        "www.pearsonpte.com.cn",
+        "www.volvotrucks.com.cn"
       ],
       "domain_suffix": [
         "4008-517-517.cn",
@@ -230,6 +233,7 @@
         "beibao.cn",
         "beibao.com.cn",
         "bing.com.cn",
+        "bmw.com.cn",
         "canon.cn",
         "canon.com.cn",
         "cegid-cloud.cn",
@@ -317,6 +321,8 @@
         "leagueoflegends.cn",
         "livephotos.cn",
         "livephotos.com.cn",
+        "logitech.com.cn",
+        "logitechg.com.cn",
         "lpl.com.cn",
         "lync.cn",
         "macbookair.cn",

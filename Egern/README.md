@@ -14,8 +14,8 @@
 | Games Intl | 923 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Games%20Intl.yaml) | 2026/12/15 |
 | News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/News-Intl.yaml) | 2026/12/14 |
 | Media Intl | 1,007 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Media%20Intl.yaml) | 2026/12/15 |
-| Social Intl | 872 | 国际社交、即时通信与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Social%20Intl.yaml) | 2026/12/15 |
-| Payments Intl | 893 | 国际支付、收单、电子钱包与汇款服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Payments%20Intl.yaml) | 2026/12/15 |
+| Social Intl | 870 | 国际社交、即时通信与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Social%20Intl.yaml) | 2026/12/15 |
+| Payments Intl | 895 | 国际支付、收单、电子钱包与汇款服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Payments%20Intl.yaml) | 2026/12/15 |
 | Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Crypto.yaml) | 2026/12/14 |
 | Banks | 703 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Banks.yaml) | 2026/12/15 |
 
@@ -29,7 +29,7 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 | Apple | 1,465 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple.yaml) | 2026/12/13 |
 | Amazon | 244 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Amazon.yaml) | 2026/12/13 |
 | Microsoft | 832 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Update CN、Xbox | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Microsoft.yaml) | 2026/12/13 |
-| Meta | 554 | Facebook、Facebook Dev、Instagram、Meta AI、Oculus、Threads、WhatsApp | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Meta.yaml) | 2026/12/13 |
+| Meta | 552 | Facebook、Facebook Dev、Instagram、Meta AI、Oculus、Threads、WhatsApp | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Meta.yaml) | 2026/12/15 |
 | Sony | 120 | PlayStation、Sonypictures | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Sony.yaml) | 2026/12/13 |
 | Adobe | 122 | Adobe CN、Behance、Creative Cloud、Typekit | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Adobe.yaml) | 2026/12/13 |
 | Mozilla | 67 | Firefox、MDN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Mozilla.yaml) | 2026/12/13 |
@@ -71,10 +71,22 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 | Duolingo | 2 | Duolingo CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Duolingo.yaml) | 2026/12/15 |
 | Mapbox | 2 | Mapbox CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Mapbox.yaml) | 2026/12/15 |
 | CloudConvert | 1 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/CloudConvert.yaml) | 2026/12/15 |
-| Kakao | 32 | KakaoTalk | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Kakao.yaml) | 2026/12/15 |
-| Intuit | 6 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Intuit.yaml) | 2026/12/15 |
-| Pearson | 11 | Pearson CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Pearson.yaml) | 2026/12/15 |
+| Kakao | 43 | KakaoTalk | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Kakao.yaml) | 2026/12/15 |
+| Intuit | 9 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Intuit.yaml) | 2026/12/15 |
+| Pearson | 43 | Pearson CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Pearson.yaml) | 2026/12/15 |
 | Acer | 3 | Acer CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Acer.yaml) | 2026/12/15 |
+| Logitech | 6 | Logitech CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Logitech.yaml) | 2026/12/15 |
+| Razer | 4 | Razer CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Razer.yaml) | 2026/12/15 |
+| Zotero | 1 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Zotero.yaml) | 2026/12/15 |
+| Khan Academy | 4 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Khan%20Academy.yaml) | 2026/12/15 |
+| Udemy | 2 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Udemy.yaml) | 2026/12/15 |
+| Blender | 1 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Blender.yaml) | 2026/12/15 |
+| Zscaler | 7 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Zscaler.yaml) | 2026/12/15 |
+| BMW | 128 | BMW CN、MINI | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/BMW.yaml) | 2026/12/15 |
+| Volvo | 107 | Volvo CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Volvo.yaml) | 2026/12/15 |
+| Bridgestone | 55 | Bridgestone CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bridgestone.yaml) | 2026/12/15 |
+| Vercel | 10 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Vercel.yaml) | 2026/12/15 |
+| Zendesk | 7 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Zendesk.yaml) | 2026/12/15 |
 
 需要单独分流的产品放在品牌前，例如 Windows Update CN → Microsoft、Twitch → Amazon。如需单独处理阿里云上的 GitLab 静态资源，请将 Gitlab 放在 China 前。
 
@@ -92,11 +104,11 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Developer | 764 | 开发者平台、代码托管、构建和软件开发服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Developer.yaml) | 2026/12/13 |
+| Developer | 784 | 开发者平台、代码托管、构建和软件开发服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Developer.yaml) | 2026/12/15 |
 | E-commerce | 1,200 | 国际电商、零售与购物平台 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/E-commerce.yaml) | 2026/12/13 |
-| Academic | 464 | 学术出版、论文检索与研究服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Academic.yaml) | 2026/12/13 |
+| Academic | 465 | 学术出版、论文检索与研究服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Academic.yaml) | 2026/12/15 |
 | Cloud Storage | 58 | 网盘、文件同步与云端存储服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Cloud%20Storage.yaml) | 2026/12/13 |
-| Communication | 303 | 即时通信、协作与社区消息服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Communication.yaml) | 2026/12/13 |
+| Communication | 304 | 即时通信、协作与社区消息服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Communication.yaml) | 2026/12/15 |
 | Password Managers | 32 | 密码管理服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Password%20Managers.yaml) | 2026/12/13 |
 | Speedtest | 308 | 网络测速与测速节点 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Speedtest.yaml) | 2026/12/13 |
 | IP Check | 1,649 | 公网 IP、地理位置与 IPv6 检测 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/IP%20Check.yaml) | 2026/12/14 |
@@ -107,8 +119,8 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 | Android Downloads | 11 | Android 应用商店与安装包下载 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Android%20Downloads.yaml) | 2026/12/13 |
 | Web Archive | 18 | 网页存档与历史快照 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Web%20Archive.yaml) | 2026/12/13 |
 | Containers | 9 | 容器镜像仓库 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Containers.yaml) | 2026/12/13 |
-| Tech Media | 25 | 科技媒体与开发者资讯 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tech%20Media.yaml) | 2026/12/13 |
-| Finance | 848 | 券商、金融平台及部分银行与支付服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Finance.yaml) | 2026/12/14 |
+| Tech Media | 31 | 科技媒体与开发者资讯 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tech%20Media.yaml) | 2026/12/15 |
+| Finance | 849 | 券商、金融平台及部分银行与支付服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Finance.yaml) | 2026/12/15 |
 | Antivirus | 67 | 安全软件与病毒库服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Antivirus.yaml) | 2026/12/13 |
 | DDNS | 111 | 动态域名服务，可能包含用户自建站点 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/DDNS.yaml) | 2026/12/13 |
 | VoIP | 3 | 网络电话服务，目前仅含 Talkatone | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/VoIP.yaml) | 2026/12/15 |
@@ -117,7 +129,7 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 | CDN | 160 | 内容分发网络，可能影响使用共享节点的第三方站点 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/CDN.yaml) | 2026/12/13 |
 | DoH | 133 | 加密 DNS 查询主机，保留已审核的国内直连入口 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/DoH.yaml) | 2026/12/15 |
 | NTP | 90 | 网络时间同步服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/NTP.yaml) | 2026/12/13 |
-| Organizations | 122 | 非营利组织、基金会与开放项目 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Organizations.yaml) | 2026/12/13 |
+| Organizations | 134 | 非营利组织、基金会与开放项目 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Organizations.yaml) | 2026/12/15 |
 
 ## 🏠 直连集合
 
@@ -125,9 +137,9 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 53,597 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China.yaml) | 2026/12/15 |
+| China | 53,603 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China.yaml) | 2026/12/15 |
 | China-Native | 53,129 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China-Native.yaml) | 2026/12/15 |
-| Foreign Direct | 470 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Foreign%20Direct.yaml) | 2026/12/15 |
+| Foreign Direct | 476 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Foreign%20Direct.yaml) | 2026/12/15 |
 
 ## 可选网络分流
 
@@ -254,7 +266,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | APKPure | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/APKPure.yaml) | 2026/12/13 |
 | APNs | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/APNs.yaml) | 2026/12/13 |
 | App Store | 18 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/App%20Store.yaml) | 2026/12/13 |
-| Apple Account | 16 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20Account.yaml) | 2026/12/13 |
+| Apple Account | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20Account.yaml) | 2026/12/15 |
 | Apple CDN CN | 37 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20CDN%20CN.yaml) | 2026/12/13 |
 | Apple CN | 130 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20CN.yaml) | 2026/12/15 |
 | Apple Developer | 33 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20Developer.yaml) | 2026/12/13 |
@@ -354,6 +366,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | bluepoch-games | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/bluepoch-games.yaml) | 2026/12/11 |
 | Bluesky | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bluesky.yaml) | 2026/12/11 |
 | BMO CA | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/BMO%20CA.yaml) | 2026/12/14 |
+| BMW CN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/BMW%20CN.yaml) | 2026/12/15 |
 | BNP Paribas FR | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/BNP%20Paribas%20FR.yaml) | 2026/12/14 |
 | BNU MO | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/BNU%20MO.yaml) | 2026/12/11 |
 | BOCHK HK | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/BOCHK%20HK.yaml) | 2026/12/11 |
@@ -366,8 +379,10 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | bootcdn | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/bootcdn.yaml) | 2026/12/11 |
 | Bootstrap | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bootstrap.yaml) | 2026/12/13 |
 | Boxun | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Boxun.yaml) | 2026/12/11 |
-| Braintree | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Braintree.yaml) | 2026/12/11 |
+| Braintree | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Braintree.yaml) | 2026/12/15 |
 | Braveux | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Braveux.yaml) | 2026/12/13 |
+| Bridgestone CN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bridgestone%20CN.yaml) | 2026/12/15 |
+| Brilliant | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Brilliant.yaml) | 2026/12/15 |
 | Broadcom CN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Broadcom%20CN.yaml) | 2026/12/13 |
 | BscScan | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/BscScan.yaml) | 2026/12/13 |
 | Bunq NL | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Bunq%20NL.yaml) | 2026/12/13 |
@@ -452,9 +467,12 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | CNBC | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/CNBC.yaml) | 2026/12/11 |
 | Cnbeta | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Cnbeta.yaml) | 2026/12/11 |
 | cnblogs | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/cnblogs.yaml) | 2026/12/11 |
+| CNET | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/CNET.yaml) | 2026/12/15 |
 | cnki | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/cnki.yaml) | 2026/12/11 |
 | CNN | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/CNN.yaml) | 2026/12/11 |
 | Codeberg | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Codeberg.yaml) | 2026/12/13 |
+| Codecademy | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Codecademy.yaml) | 2026/12/15 |
+| Codeforces | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Codeforces.yaml) | 2026/12/15 |
 | CodeRabbit | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/CodeRabbit.yaml) | 2026/12/11 |
 | coding | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/coding.yaml) | 2026/12/11 |
 | Cohere | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Cohere.yaml) | 2026/12/11 |
@@ -511,6 +529,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Debian | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Debian.yaml) | 2026/12/13 |
 | dedao | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/dedao.yaml) | 2026/12/11 |
 | deepin | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/deepin.yaml) | 2026/12/11 |
+| DeepL | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/DeepL.yaml) | 2026/12/15 |
 | DeepSeek | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/DeepSeek.yaml) | 2026/12/11 |
 | DeepSeek Global | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/DeepSeek%20Global.yaml) | 2026/12/14 |
 | DeepWiki | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/DeepWiki.yaml) | 2026/12/11 |
@@ -577,6 +596,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Ebay | 324 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ebay.yaml) | 2026/12/13 |
 | Ebuyer | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ebuyer.yaml) | 2026/12/13 |
 | Eduhk | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Eduhk.yaml) | 2026/12/13 |
+| Egghead | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Egghead.yaml) | 2026/12/15 |
 | EleBank HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/EleBank%20HK.yaml) | 2026/12/14 |
 | Electron | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Electron.yaml) | 2026/12/13 |
 | Eleme | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Eleme.yaml) | 2026/12/11 |
@@ -604,7 +624,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | everbright | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/everbright.yaml) | 2026/12/11 |
 | Exodus | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Exodus.yaml) | 2026/12/13 |
 | F-Droid | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/F-Droid.yaml) | 2026/12/13 |
-| Facebook | 398 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Facebook.yaml) | 2026/12/14 |
+| Facebook | 396 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Facebook.yaml) | 2026/12/15 |
 | Facebook Dev | 44 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Facebook%20Dev.yaml) | 2026/12/13 |
 | FACEIT | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/FACEIT.yaml) | 2026/12/11 |
 | FaceTime | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/FaceTime.yaml) | 2026/12/13 |
@@ -633,6 +653,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Flowwow | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Flowwow.yaml) | 2026/12/13 |
 | Flutter | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Flutter.yaml) | 2026/12/13 |
 | Fluxer | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Fluxer.yaml) | 2026/12/13 |
+| FlyIO | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/FlyIO.yaml) | 2026/12/15 |
 | focuschina | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/focuschina.yaml) | 2026/12/11 |
 | Fontawesome | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Fontawesome.yaml) | 2026/12/13 |
 | Forbes | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Forbes.yaml) | 2026/12/11 |
@@ -644,6 +665,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Framer | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Framer.yaml) | 2026/12/13 |
 | France 24 | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/France%2024.yaml) | 2026/12/14 |
 | Freebuff | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Freebuff.yaml) | 2026/12/13 |
+| freeCodeCamp | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/freeCodeCamp.yaml) | 2026/12/15 |
 | Freenode | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Freenode.yaml) | 2026/12/13 |
 | Freetrade | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Freetrade.yaml) | 2026/12/13 |
 | Ftv | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ftv.yaml) | 2026/12/11 |
@@ -723,8 +745,10 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Hashicorp | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Hashicorp.yaml) | 2026/12/13 |
 | HashKey Exchange | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/HashKey%20Exchange.yaml) | 2026/12/11 |
 | Haskell | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Haskell.yaml) | 2026/12/13 |
+| hCaptcha | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/hCaptcha.yaml) | 2026/12/15 |
 | Helius | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Helius.yaml) | 2026/12/11 |
 | herogame | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/herogame.yaml) | 2026/12/11 |
+| Heroku | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Heroku.yaml) | 2026/12/15 |
 | hikvision | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/hikvision.yaml) | 2026/12/11 |
 | Hinet Eca | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Hinet%20Eca.yaml) | 2026/12/13 |
 | hisense | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/hisense.yaml) | 2026/12/11 |
@@ -766,7 +790,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Icable | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Icable.yaml) | 2026/12/11 |
 | ICBC | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ICBC.yaml) | 2026/12/11 |
 | ICBC Intl | 45 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ICBC%20Intl.yaml) | 2026/12/11 |
-| iCloud | 47 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/iCloud.yaml) | 2026/12/15 |
+| iCloud | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/iCloud.yaml) | 2026/12/15 |
 | iCloud Private Relay | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/iCloud%20Private%20Relay.yaml) | 2026/12/13 |
 | Identrust | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Identrust.yaml) | 2026/12/13 |
 | Ideogram | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ideogram.yaml) | 2026/12/11 |
@@ -778,6 +802,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | iFlytek Spark | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/iFlytek%20Spark.yaml) | 2026/12/11 |
 | IGN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/IGN.yaml) | 2026/12/11 |
 | ihuman | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ihuman.yaml) | 2026/12/11 |
+| IINA | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/IINA.yaml) | 2026/12/15 |
 | Ikea | 91 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ikea.yaml) | 2026/12/13 |
 | IKEA CN | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/IKEA%20CN.yaml) | 2026/12/11 |
 | Imdb | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Imdb.yaml) | 2026/12/11 |
@@ -857,6 +882,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | KKTV | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/KKTV.yaml) | 2026/12/11 |
 | Klarna | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Klarna.yaml) | 2026/12/13 |
 | Kling AI | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Kling%20AI.yaml) | 2026/12/14 |
+| Kodi | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Kodi.yaml) | 2026/12/15 |
 | Konami | 19 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Konami.yaml) | 2026/12/11 |
 | koolearn | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/koolearn.yaml) | 2026/12/11 |
 | Kotaku | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Kotaku.yaml) | 2026/12/11 |
@@ -878,6 +904,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | landian | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/landian.yaml) | 2026/12/11 |
 | LangChain LangSmith | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/LangChain%20LangSmith.yaml) | 2026/12/11 |
 | lanzou | 28 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/lanzou.yaml) | 2026/12/11 |
+| Laracasts | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Laracasts.yaml) | 2026/12/15 |
 | Lark Intl | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Lark%20Intl.yaml) | 2026/12/11 |
 | Lastfm | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Lastfm.yaml) | 2026/12/11 |
 | Lastpass | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Lastpass.yaml) | 2026/12/13 |
@@ -907,6 +934,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | LINE | 20 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/LINE.yaml) | 2026/12/11 |
 | LINE Bank TW | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/LINE%20Bank%20TW.yaml) | 2026/12/14 |
 | LINE Music | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/LINE%20Music.yaml) | 2026/12/14 |
+| Linguee | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Linguee.yaml) | 2026/12/15 |
 | LinkA2A | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/LinkA2A.yaml) | 2026/12/11 |
 | LinkedIn | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/LinkedIn.yaml) | 2026/12/11 |
 | Linux | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Linux.yaml) | 2026/12/13 |
@@ -919,6 +947,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | lkcoffee | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/lkcoffee.yaml) | 2026/12/11 |
 | Lloyds GB | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Lloyds%20GB.yaml) | 2026/12/14 |
 | Localbitcoins | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Localbitcoins.yaml) | 2026/12/11 |
+| Logitech CN | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Logitech%20CN.yaml) | 2026/12/15 |
 | Londonreal | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Londonreal.yaml) | 2026/12/11 |
 | Longbridge | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Longbridge.yaml) | 2026/12/13 |
 | Lovable | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Lovable.yaml) | 2026/12/14 |
@@ -975,6 +1004,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | midea | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/midea.yaml) | 2026/12/11 |
 | Midjourney | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Midjourney.yaml) | 2026/12/11 |
 | miHoYo | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/miHoYo.yaml) | 2026/12/11 |
+| MINI | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/MINI.yaml) | 2026/12/15 |
 | MiniMax | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/MiniMax.yaml) | 2026/12/11 |
 | MiniMax Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/MiniMax%20Intl.yaml) | 2026/12/11 |
 | Miniso | 32 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Miniso.yaml) | 2026/12/13 |
@@ -1073,8 +1103,10 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | OpenRouter | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OpenRouter.yaml) | 2026/12/11 |
 | OpenSpeedTest | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OpenSpeedTest.yaml) | 2026/12/13 |
 | OpenStreetMap | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OpenStreetMap.yaml) | 2026/12/13 |
+| OpenWeather | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OpenWeather.yaml) | 2026/12/15 |
 | Openwrt | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Openwrt.yaml) | 2026/12/13 |
 | OPPO | 44 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OPPO.yaml) | 2026/12/11 |
+| OReilly | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/OReilly.yaml) | 2026/12/15 |
 | Origin | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Origin.yaml) | 2026/12/11 |
 | oschina | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/oschina.yaml) | 2026/12/11 |
 | osu | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/osu.yaml) | 2026/12/11 |
@@ -1091,7 +1123,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Patreon | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Patreon.yaml) | 2026/12/11 |
 | PayItMonthly | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PayItMonthly.yaml) | 2026/12/13 |
 | Payoneer | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Payoneer.yaml) | 2026/12/11 |
-| PayPal | 232 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PayPal.yaml) | 2026/12/11 |
+| PayPal | 234 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PayPal.yaml) | 2026/12/15 |
 | PayPal CN | 14 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PayPal%20CN.yaml) | 2026/12/15 |
 | PayPo | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PayPo.yaml) | 2026/12/13 |
 | Paysend | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Paysend.yaml) | 2026/12/13 |
@@ -1119,6 +1151,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Pixiv | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Pixiv.yaml) | 2026/12/11 |
 | Pixnet | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Pixnet.yaml) | 2026/12/13 |
 | PlayStation | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PlayStation.yaml) | 2026/12/11 |
+| Plex | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Plex.yaml) | 2026/12/15 |
 | Plum | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Plum.yaml) | 2026/12/13 |
 | Pluto TV | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Pluto%20TV.yaml) | 2026/12/11 |
 | PNC US | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PNC%20US.yaml) | 2026/12/14 |
@@ -1170,6 +1203,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Rakuten | 30 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Rakuten.yaml) | 2026/12/13 |
 | Rakuten Bank JP | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Rakuten%20Bank%20JP.yaml) | 2026/12/11 |
 | Raydium | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Raydium.yaml) | 2026/12/13 |
+| Razer CN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Razer%20CN.yaml) | 2026/12/15 |
 | RBC CA | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/RBC%20CA.yaml) | 2026/12/11 |
 | Reading | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Reading.yaml) | 2026/12/14 |
 | Readthedocs | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Readthedocs.yaml) | 2026/12/13 |
@@ -1261,6 +1295,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Singtaonewscorp | 18 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Singtaonewscorp.yaml) | 2026/12/11 |
 | sinopec | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/sinopec.yaml) | 2026/12/11 |
 | Siri | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Siri.yaml) | 2026/12/13 |
+| SitePoint | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/SitePoint.yaml) | 2026/12/15 |
 | Skrill | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Skrill.yaml) | 2026/12/11 |
 | Sky | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Sky.yaml) | 2026/12/11 |
 | Sky MakerDAO | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Sky%20MakerDAO.yaml) | 2026/12/11 |
@@ -1358,6 +1393,8 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | TeamSpeak | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TeamSpeak.yaml) | 2026/12/11 |
 | TeamViewer | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TeamViewer.yaml) | 2026/12/13 |
 | Technogym | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Technogym.yaml) | 2026/12/13 |
+| TechPowerUp | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TechPowerUp.yaml) | 2026/12/15 |
+| TED | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TED.yaml) | 2026/12/15 |
 | Telegram | 33 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Telegram.yaml) | 2026/12/12 |
 | Telekom | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Telekom.yaml) | 2026/12/13 |
 | Temp Mail | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Temp%20Mail.yaml) | 2026/12/13 |
@@ -1435,6 +1472,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Tvdb | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tvdb.yaml) | 2026/12/11 |
 | TVer | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/TVer.yaml) | 2026/12/11 |
 | Twca | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Twca.yaml) | 2026/12/13 |
+| Twilio | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Twilio.yaml) | 2026/12/15 |
 | Twisto | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Twisto.yaml) | 2026/12/13 |
 | Twitch | 35 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Twitch.yaml) | 2026/12/11 |
 | Typekit | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Typekit.yaml) | 2026/12/13 |
@@ -1446,6 +1484,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | ubuntukylin | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ubuntukylin.yaml) | 2026/12/11 |
 | uc | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/uc.yaml) | 2026/12/11 |
 | ucloud | 54 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/ucloud.yaml) | 2026/12/11 |
+| Udacity | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Udacity.yaml) | 2026/12/15 |
 | Udio | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Udio.yaml) | 2026/12/11 |
 | umeng | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/umeng.yaml) | 2026/12/13 |
 | UnionPay | 14 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/UnionPay.yaml) | 2026/12/11 |
@@ -1482,10 +1521,12 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Vodafone | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Vodafone.yaml) | 2026/12/13 |
 | Volcengine | 278 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Volcengine.yaml) | 2026/12/11 |
 | Volmoe | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Volmoe.yaml) | 2026/12/11 |
+| Volvo CN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Volvo%20CN.yaml) | 2026/12/15 |
 | Voxmedia | 16 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Voxmedia.yaml) | 2026/12/11 |
 | Vrcdn | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Vrcdn.yaml) | 2026/12/13 |
 | VRChat | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/VRChat.yaml) | 2026/12/11 |
 | vrzwk | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/vrzwk.yaml) | 2026/12/11 |
+| W3Schools | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/W3Schools.yaml) | 2026/12/15 |
 | Wall Street Journal | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Wall%20Street%20Journal.yaml) | 2026/12/11 |
 | WalletConnect | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/WalletConnect.yaml) | 2026/12/11 |
 | Wallhaven | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Wallhaven.yaml) | 2026/12/11 |
@@ -1517,9 +1558,11 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Westpac AU | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Westpac%20AU.yaml) | 2026/12/11 |
 | WeTV | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/WeTV.yaml) | 2026/12/11 |
 | WhatsApp | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/WhatsApp.yaml) | 2026/12/11 |
+| Wikimedia | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Wikimedia.yaml) | 2026/12/15 |
 | Wildberries | 99 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Wildberries.yaml) | 2026/12/13 |
 | Windows Update CN | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Windows%20Update%20CN.yaml) | 2026/12/13 |
 | Windsurf | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Windsurf.yaml) | 2026/12/11 |
+| Windy | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Windy.yaml) | 2026/12/15 |
 | Wink | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Wink.yaml) | 2026/12/11 |
 | Wise | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Wise.yaml) | 2026/12/11 |
 | Wisekey | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Wisekey.yaml) | 2026/12/11 |

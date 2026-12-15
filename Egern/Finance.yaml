@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 848
+# Updated: 2026/12/15
+# Rule Count: 849
 
 domain_set:
   - lemonadefi.app.link
@@ -321,6 +321,7 @@ domain_suffix_set:
   - juroku.co.jp
   - k-bnk.ru
   - kagobank.co.jp
+  - kakaopaysec.com
   - kamkombank.ru
   - karafarinbank.ir
   - karmahelp.ru

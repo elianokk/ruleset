@@ -62,7 +62,6 @@ DOMAIN-SUFFIX,codeforaliving.io
 DOMAIN-SUFFIX,comments.app
 DOMAIN-SUFFIX,como-hackearfacebook.com
 DOMAIN-SUFFIX,contest.com
-DOMAIN-SUFFIX,crowdtangle.com
 DOMAIN-SUFFIX,dacebook.com
 DOMAIN-SUFFIX,dis.gd
 DOMAIN-SUFFIX,discord-activities.com
@@ -846,7 +845,6 @@ DOMAIN-SUFFIX,whatsapp.tv
 DOMAIN-SUFFIX,whatsappbrand.com
 DOMAIN-SUFFIX,whispersystems.org
 DOMAIN-SUFFIX,whyfacebook.com
-DOMAIN-SUFFIX,workplace.com
 DOMAIN-SUFFIX,workplaceusecases.com
 DOMAIN-SUFFIX,worldhack.com
 DOMAIN-SUFFIX,www-facebook.com

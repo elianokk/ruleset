@@ -769,5 +769,316 @@
       "hunyuan.tencentcloudapi.com"
     ],
     "evidence": "https://cloud.tencent.com/document/api/1729/101841"
+  },
+  {
+    "name": "Codecademy",
+    "category": "Developer",
+    "scope": "service",
+    "hosts": [
+      "+.codecademy.com"
+    ],
+    "evidence": "https://www.codecademy.com/"
+  },
+  {
+    "name": "freeCodeCamp",
+    "category": "Developer",
+    "scope": "service",
+    "hosts": [
+      "+.freecodecamp.org"
+    ],
+    "evidence": "https://www.freecodecamp.org/"
+  },
+  {
+    "name": "Codeforces",
+    "category": "Developer",
+    "scope": "service",
+    "hosts": [
+      "+.codeforces.com"
+    ],
+    "evidence": "https://codeforces.com/"
+  },
+  {
+    "name": "W3Schools",
+    "category": "Developer",
+    "scope": "service",
+    "hosts": [
+      "+.w3schools.com"
+    ],
+    "evidence": "https://www.w3schools.com/"
+  },
+  {
+    "name": "Egghead",
+    "category": "Developer",
+    "scope": "service",
+    "hosts": [
+      "+.egghead.io"
+    ],
+    "evidence": "https://egghead.io/"
+  },
+  {
+    "name": "Laracasts",
+    "category": "Developer",
+    "scope": "service",
+    "hosts": [
+      "+.laracasts.com"
+    ],
+    "evidence": "https://laracasts.com/"
+  },
+  {
+    "name": "SitePoint",
+    "category": "Developer",
+    "scope": "service",
+    "hosts": [
+      "+.sitepoint.com"
+    ],
+    "evidence": "https://www.sitepoint.com/"
+  },
+  {
+    "name": "TechPowerUp",
+    "category": "Tech Media",
+    "scope": "service",
+    "hosts": [
+      "+.techpowerup.com",
+      "+.tpucdn.com"
+    ],
+    "evidence": "https://www.techpowerup.com/"
+  },
+  {
+    "name": "CNET",
+    "category": "Tech Media",
+    "scope": "service",
+    "hosts": [
+      "+.cnet.com",
+      "www.cnet.de",
+      "www.cnet.co.kr",
+      "www.cnetfrance.fr"
+    ],
+    "evidence": "https://www.cnet.com/"
+  },
+  {
+    "name": "Wikimedia",
+    "category": "Organizations",
+    "scope": "service",
+    "hosts": [
+      "+.wikipedia.org",
+      "+.wikimedia.org",
+      "+.wikimediafoundation.org",
+      "+.wikiquote.org",
+      "+.wikibooks.org",
+      "+.wiktionary.org",
+      "+.wikiversity.org",
+      "+.wikivoyage.org",
+      "+.wikidata.org",
+      "+.wikisource.org",
+      "+.mediawiki.org"
+    ],
+    "evidence": "https://www.wikimedia.org/"
+  },
+  {
+    "name": "hCaptcha",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "+.hcaptcha.com"
+    ],
+    "evidence": "https://docs.hcaptcha.com/"
+  },
+  {
+    "name": "hCaptcha",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.hcaptchastatus.com"
+    ],
+    "evidence": "https://www.hcaptcha.com/"
+  },
+  {
+    "name": "Twilio",
+    "category": "Communication",
+    "scope": "service",
+    "hosts": [
+      "+.twilio.com"
+    ],
+    "evidence": "https://www.twilio.com/docs"
+  },
+  {
+    "name": "Heroku",
+    "category": "Developer",
+    "scope": "service",
+    "hosts": [
+      "www.heroku.com",
+      "devcenter.heroku.com",
+      "dashboard.heroku.com",
+      "id.heroku.com",
+      "signup.heroku.com",
+      "help.heroku.com",
+      "www.herokucdn.com"
+    ],
+    "evidence": "https://www.heroku.com/"
+  },
+  {
+    "name": "FlyIO",
+    "category": "Developer",
+    "scope": "service",
+    "hosts": [
+      "fly.io",
+      "docs.fly.io",
+      "community.fly.io"
+    ],
+    "evidence": "https://docs.fly.io/"
+  },
+  {
+    "name": "PayPal",
+    "category": "Payments Intl",
+    "scope": "service",
+    "hosts": [
+      "payments.braintree-api.com",
+      "payments.sandbox.braintree-api.com"
+    ],
+    "evidence": "https://developer.paypal.com/braintree/graphql/guides/making_api_calls/"
+  },
+  {
+    "name": "Braintree",
+    "category": "Payments Intl",
+    "scope": "service",
+    "hosts": [
+      "payments.braintree-api.com",
+      "payments.sandbox.braintree-api.com"
+    ],
+    "evidence": "https://developer.paypal.com/braintree/graphql/guides/making_api_calls/"
+  },
+  {
+    "name": "Wikimedia",
+    "category": "Organizations",
+    "scope": "service",
+    "hosts": [
+      "+.wikinews.org"
+    ],
+    "evidence": "https://www.wikinews.org/"
+  },
+  {
+    "name": "OReilly",
+    "category": "Developer",
+    "scope": "service",
+    "hosts": [
+      "+.oreilly.com",
+      "cdn.oreillystatic.com"
+    ],
+    "evidence": "https://www.oreilly.com/"
+  },
+  {
+    "name": "Udacity",
+    "category": "Developer",
+    "scope": "service",
+    "hosts": [
+      "+.udacity.com"
+    ],
+    "evidence": "https://www.udacity.com/"
+  },
+  {
+    "name": "Brilliant",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "+.brilliant.org"
+    ],
+    "evidence": "https://brilliant.org/"
+  },
+  {
+    "name": "Linguee",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "+.linguee.com",
+      "www.linguee.de"
+    ],
+    "evidence": "https://www.linguee.com/"
+  },
+  {
+    "name": "DeepL",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.deepl.com",
+      "developers.deepl.com",
+      "support.deepl.com",
+      "status.deepl.com"
+    ],
+    "evidence": "https://www.deepl.com/en"
+  },
+  {
+    "name": "DeepL",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "api.deepl.com",
+      "api-free.deepl.com"
+    ],
+    "evidence": "https://developers.deepl.com/docs/getting-started/auth"
+  },
+  {
+    "name": "TED",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.ted.com",
+      "courses.ted.com",
+      "gql.ted.com",
+      "support.ted.com"
+    ],
+    "evidence": "https://www.ted.com/"
+  },
+  {
+    "name": "Kodi",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "+.kodi.tv",
+      "+.kodi.wiki"
+    ],
+    "evidence": "https://kodi.tv/"
+  },
+  {
+    "name": "IINA",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "+.iina.io"
+    ],
+    "evidence": "https://www.iina.io/"
+  },
+  {
+    "name": "Plex",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.plex.tv",
+      "watch.plex.tv",
+      "images.plex.tv",
+      "provider-static.plex.tv",
+      "status.plex.tv",
+      "support.plex.tv",
+      "forums.plex.tv"
+    ],
+    "evidence": "https://watch.plex.tv/"
+  },
+  {
+    "name": "Windy",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "+.windy.com"
+    ],
+    "evidence": "https://www.windy.com/"
+  },
+  {
+    "name": "OpenWeather",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "+.openweathermap.org",
+      "openweather.co.uk"
+    ],
+    "evidence": "https://openweathermap.org/api"
   }
 ]

@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "ai-sdk.dev",
+        "assets.vercel.com",
+        "community.vercel.com",
+        "security.vercel.com",
+        "skills.sh",
+        "vercel.com",
+        "vercel.live",
+        "vercel.store"
+      ],
+      "domain_suffix": [
+        "nextjs.org",
+        "vercel-status.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+DOMAIN,api-free.deepl.com
+DOMAIN,api.deepl.com
+DOMAIN,developers.deepl.com
+DOMAIN,status.deepl.com
+DOMAIN,support.deepl.com
+DOMAIN,www.deepl.com

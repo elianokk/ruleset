@@ -5,12 +5,14 @@ import json
 import re
 from urllib.parse import unquote
 
+import brand_review
 from block_sources import NAMES
-from build import ROOT, STATE, BuildError, write_if_changed
+from build import ROOT, STATE, BuildError, ancestors, snapshot_domains, write_if_changed
 from business_allow import load as business_allow
 from catalog_audit import read_scopes
 from dns_policy import DOT
 from ip_rules import KAKAO_API_HOSTS
+from service_policy import RETIRED, TENANT_ROOTS
 from routing_quality import (DIRECT, MAIN, PAIRS, VERIFIED, encode, overlaps, owner_rule,
                              policies, risk, verified_use)
 
@@ -39,10 +41,16 @@ CASES = [
 # Test the mainland endpoint and its global counterpart independently. A CN
 # service may also belong to its global brand, but never to China-Native.
 for service, hosts, brand in [
-    ('PayPal CN', 'www.paypal.cn objects.paypal.cn', None), ('Nike CN', 'www.nike.com.cn', None),
+    ('PayPal CN', 'www.paypal.cn objects.paypal.cn www.paypal.com.cn', None),
+    ('Visa CN', 'www.visa.cn', None), ('Mastercard CN', 'www.mastercard.cn', None),
+    ('HSBC CN', 'www.hsbc.com.cn', None), ('Nike CN', 'www.nike.com.cn', None),
     ('Apple CN', 'apzones.com probe.apzones.com icloud.com.cn probe.icloud.com.cn', 'Apple'),
+    ('Logitech CN', 'www.logitech.com.cn www.logitechg.com.cn', 'Logitech'),
+    ('Razer CN', 'cn.razerzone.com', 'Razer'), ('BMW CN', 'www.bmw.com.cn', 'BMW'),
     ('Pearson CN', 'www.pearson.com.cn www.pearsonpte.com.cn', 'Pearson'),
     ('Acer CN', 'www.acer.com.cn', 'Acer'),
+    ('Volvo CN', 'www.volvotrucks.com.cn', 'Volvo'),
+    ('Bridgestone CN', 'www.bridgestone.com.cn', 'Bridgestone'),
     ('Duolingo CN', 'englishtest.duolingo.cn det-api.duolingo.cn englishtest-static.duolingo.cn '
                     'localization-duostrings.duolingo.cn', 'Duolingo'),
 ]:
@@ -52,9 +60,40 @@ for service, hosts, brand in [
 
 for hosts, expected in [
     ('englishtest.duolingo.com det-api.duolingo.com localization-duostrings.duolingo.com', ['Duolingo']),
-    ('api-m.paypal.com', ['PayPal', 'Payments Intl']), ('www.nike.com', ['Nike', 'E-commerce']),
+    ('api-m.paypal.com api-m.sandbox.paypal.com www.paypal.com checkout.paypal.com', ['PayPal', 'Payments Intl']),
+    ('payments.braintree-api.com payments.sandbox.braintree-api.com', ['Braintree', 'PayPal', 'Payments Intl']),
+    ('www.visa.com', ['Visa', 'Payments Intl']), ('www.mastercard.com', ['Mastercard', 'Payments Intl']),
+    ('www.hsbc.com.hk', ['HSBC HK', 'HSBC', 'Banks', 'Finance']), ('www.hsbc.com', ['HSBC', 'Finance']),
+    ('www.facebook.com connect.facebook.net graph.facebook.com', ['Facebook', 'Meta', 'Social Intl']),
+    ('www.instagram.com static.cdninstagram.com', ['Instagram', 'Meta', 'Social Intl']),
+    ('www.google.com', ['Google Search', 'Google']), ('support.apple.com', ['Apple']),
+    ('www.amazon.com', ['Amazon']), ('accountguard.microsoft.com', ['Microsoft']),
+    ('www.nike.com', ['Nike', 'E-commerce']),
     ('www.pearson.com www.pearsonvue.com www.pearsonpte.com mypte.pearsonpte.com', ['Pearson']),
     ('www.acer.com www.acer-group.com', ['Acer']),
+    ('www.logitech.com www.logitechg.com support.logi.com', ['Logitech']),
+    ('www.razer.com assets2.razerzone.com', ['Razer']), ('api.zotero.org', ['Zotero', 'Academic']),
+    ('www.khanacademy.org kastatic.org kasandbox.org ka-cs-scratchpad-audio.s3.amazonaws.com', ['Khan Academy']),
+    ('www.udemy.com udemycdn.com', ['Udemy']),
+    ('quickbooks.com', ['Intuit']),
+    ('docs.blender.org', ['Blender']), ('admin.zscaler.net', ['Zscaler']),
+    ('www.mini.com www.miniusa.com www.mini.de www.mini.co.uk', ['MINI', 'BMW']), ('www.bmw.com', ['BMW']),
+    ('www.volvogroup.com www.volvotrucks.com', ['Volvo']), ('www.bridgestone.com', ['Bridgestone']),
+    ('vercel.com nextjs.org', ['Vercel']), ('www.zendesk.com status.zendesk.com', ['Zendesk']),
+    ('www.kakaopaysec.com', ['Kakao', 'Finance']), ('www.kakaomobility.com', ['Kakao']),
+    ('www.proseries.com', ['Intuit']), ('www.pearsonclinical.ca www.connectionsacademy.com', ['Pearson']),
+    ('me.com api.apple-cloudkit.com probe.apple-livephotoskit.com probe.apple-dns.net '
+     'probe.gc.apple.com probe.iwork.apple.com', ['iCloud', 'Apple']),
+    ('docs.fly.io fly.io', ['FlyIO', 'Developer']),
+    ('dashboard.heroku.com id.heroku.com', ['Heroku', 'Developer']),
+    ('www.freecodecamp.org www.codecademy.com codeforces.com www.w3schools.com', ['Developer']),
+    ('en.wikipedia.org zh.wikipedia.org commons.wikimedia.org en.wikinews.org', ['Wikimedia', 'Organizations']),
+    ('learning.oreilly.com cdn.oreillystatic.com', ['OReilly', 'Developer']),
+    ('www.udacity.com', ['Udacity', 'Developer']), ('brilliant.org', ['Brilliant']),
+    ('www.windy.com tiles.windy.com', ['Windy']), ('openweathermap.org', ['OpenWeather']),
+    ('www.techpowerup.com www.cnet.com', ['Tech Media']),
+    ('www.twilio.com', ['Twilio', 'Communication']),
+    ('js.hcaptcha.com newassets.hcaptcha.com', ['hCaptcha']),
     ('quickbooks.api.intuit.com turbotax.intuit.com mailchimp.com creditkarma.com', ['Intuit']),
     ('icloud.apple.com probe.icloud.apple.com', ['iCloud', 'Apple']),
     ('account.apple.com appleid.apple.com appleid.cdn-apple.com idmsa.apple.com gsa.apple.com',
@@ -62,6 +101,12 @@ for hosts, expected in [
 ]:
     for host in hosts.split():
         CASES.append((host, [*DIRECT, 'China', *expected], expected))
+
+CASES.append(('www.nab.com.au', ['Mastercard', 'Payments Intl', 'NAB AU', 'Banks'], ['NAB AU', 'Banks']))
+for host, service in [('api.deepl.com', 'DeepL'), ('api-free.deepl.com', 'DeepL'),
+                      ('www.linguee.com', 'Linguee'), ('www.ted.com', 'TED'), ('kodi.tv', 'Kodi'),
+                      ('dl.iina.io', 'IINA'), ('watch.plex.tv', 'Plex')]:
+    CASES.append((host, [*DIRECT, *MAIN, service], [service]))
 
 CASES.append(('updates.cdn-apple.com', ['iCloud', 'Apple Account', 'Apple CDN CN', 'Apple CN', 'Apple'],
               ['Apple CDN CN', 'Apple CN', 'Apple']))
@@ -76,6 +121,7 @@ for host, category in [('auth.kakaobank.com', 'Banks'), ('www.kakaopay.com', 'Pa
     CASES.append((host, ['KakaoTalk', *MAIN, 'Kakao', 'China'], [category, 'Kakao']))
 
 TENANTS = {
+    **{'probe.' + root: [] for root in sorted(TENANT_ROOTS)},
     'ipgeo.vercel.app': ['IP Check'], 'dropbox.zendesk.com': ['Dropbox', 'Cloud Storage'],
     'hammerandchisel.ssl.zendesk.com': ['Discord', 'Communication', 'Social Intl'],
     'himalaya-exchange.zendesk.com': ['Guo', 'News-Intl'], 'onekey.zendesk.com': ['OneKey', 'Crypto'],
@@ -97,9 +143,30 @@ NORMAL.update(TENANTS)
 NORMAL.update(host.split('.', 1)[1] for host in BLOCKED_CHILDREN)
 
 
+def check_payment_and_social(scopes):
+    if owner_rule(scopes['Banks'], 'www.sc.com'):
+        raise BuildError('Banks captured shared mainland and global host www.sc.com')
+    for name in ('Braintree', 'PayPal', 'Payments Intl'):
+        actual = {(kind, value) for kind, value in scopes[name]
+                  if value == 'braintree-api.com' or value.endswith('.braintree-api.com')}
+        if actual != {('exact', 'payments.braintree-api.com'), ('exact', 'payments.sandbox.braintree-api.com')}:
+            raise BuildError(f'{name}: review Braintree API scope: {sorted(actual)}')
+        for host in ('other.braintree-api.com', 'probe.payments.braintree-api.com'):
+            if owner_rule(scopes[name], host):
+                raise BuildError(f'{name} unexpectedly matches {host}')
+    for host, expected, excluded in [
+        ('paypalbeacon.com', ['Privacy', 'Telemetry'], ['PayPal', 'Payments Intl', 'PayPal CN']),
+        ('facebookads.com', ['Ads'], ['Facebook', 'Meta', 'Social Intl']),
+        ('graph.instagram.com', ['Ads', 'Business Allow', 'Instagram', 'Meta', 'Social Intl'], []),
+    ]:
+        hits = matches(scopes, expected + excluded, host)
+        if hits != expected:
+            raise BuildError(f'{host} expected {expected}, matched {hits}')
+
+
 def check_shared(scopes):
     for name, scope in scopes.items():
-        for root in ('vercel.app', 'zendesk.com', 'intuit'):
+        for root in (*TENANT_ROOTS, 'zendesk.com', 'intuit', 'vercel.com', 'zscaler.net'):
             if ('suffix', root) in scope:
                 raise BuildError(f'{name}: unreviewed shared or top-level suffix {root}')
     for name, hosts in {'PayPal CN': ['www.paypal.cn', 'objects.paypal.cn'], 'Nike CN': ['www.nike.com.cn'],
@@ -170,9 +237,9 @@ def reviewed_routes(scopes, order, approved):
     return checked
 
 
-def check_protection(scopes, base, order):
+def check_protection(scopes, base, order, reviewed=frozenset()):
     from geosite import code_for
-    protected = NORMAL | DOT | {v for k, v in scopes['DNS CN'] if k == 'exact'}
+    protected = NORMAL | DOT | reviewed | {v for k, v in scopes['DNS CN'] if k == 'exact'}
     for name in NAMES:
         patterns = [re.compile(v) for k, v in base[code_for(name)] if k == 1]
         keywords = [v for k, v in base[code_for(name)] if k == 0]
@@ -192,6 +259,11 @@ def check_protection(scopes, base, order):
         if hits != expected:
             raise BuildError(f'{host} expected {expected}, matched {hits}')
     check_shared(scopes)
+    check_payment_and_social(scopes)
+    for host, (_, names) in RETIRED.items():
+        for name in names:
+            if owner_rule(scopes[name], host):
+                raise BuildError(f'Retired service returned to {name}: {host}')
     check_blocked_children(scopes, order)
     return {'business_suffixes': len(business), 'normal_hosts': sorted(protected),
             'blocked_children': BLOCKED_CHILDREN, 'shared_tenants': TENANTS,
@@ -216,6 +288,30 @@ def ip_intersections(networks):
     return found
 
 
+def ip_reviews(networks, pairs, rules):
+    # Compare the actual intersection with its service inventory. Adjacent /32s
+    # may already have been merged by the client. Collapse the source too.
+    approved = {}
+    for rule in rules:
+        if not rule['reason'].strip() or rule['scope'] not in {'region', 'shared', 'product'}:
+            raise BuildError('Invalid IP review')
+        bounds = [net for owner in rule['within'] for net in networks.get(owner, [])]
+        allowed = {v: set(collapse_addresses(n for n in bounds if n.version == v)) for v in (4, 6)}
+        for a, b in rule['pairs']:
+            key = tuple(sorted((a, b)))
+            if key in approved or a == b:
+                raise BuildError(f'Duplicate IP review: {key}')
+            approved[key] = rule
+            for net in pairs.get(key, []):
+                allowed_set = allowed[net.version]
+                if net not in allowed_set and not any(net.subnet_of(limit) for limit in allowed_set):
+                    raise BuildError(f'IP overlap beyond reviewed service: {a} / {b} at {net}')
+    missing = pairs.keys() - approved.keys()
+    if missing:
+        raise BuildError(f'Unreviewed IP overlap: {sorted(missing)}')
+    return approved
+
+
 def ip_report(scopes):
     networks = {name: [ip_network(v) for k, v in scope if k == 'ip'] for name, scope in scopes.items()}
     counts = {n: [sum(net.version == v for net in nets) for v in (4, 6)]
@@ -227,7 +323,8 @@ def ip_report(scopes):
                 or not talk <= set(networks['Social Intl'])):
             raise BuildError('Invalid KakaoTalk destination coverage')
     pairs = []
-    for (left, right), shared in sorted(ip_intersections(networks).items()):
+    shared_ranges = ip_intersections(networks)
+    for (left, right), shared in sorted(shared_ranges.items()):
         if 'Kakao' in (left, right):
             other = right if left == 'Kakao' else left
             if other not in {'KakaoTalk', 'Social Intl'} or any(
@@ -238,22 +335,114 @@ def ip_report(scopes):
             raise BuildError(f'Review IP overlap before publishing {left} / {right}: {shared[0]}')
         pairs.append({'left': left, 'right': right, 'ipv4': sum(n.version == 4 for n in shared),
                       'ipv6': sum(n.version == 6 for n in shared), 'example': str(shared[0])})
-    return {'sets_checked': len(networks), 'counts': counts, 'intersections': pairs}
+    rules = json.loads((STATE / 'registry/ip-overlap-policy.json').read_bytes())
+    approved = ip_reviews(networks, shared_ranges, rules)
+    for pair in pairs:
+        row = approved[pair['left'], pair['right']]
+        pair.update(scope=row['scope'], reason=row['reason'], within=row['within'])
+    return {'sets_checked': len(networks), 'counts': counts, 'intersections': pairs,
+            'unused_reviews': sorted(approved.keys() - shared_ranges.keys())}
 
 
-def classify_upstream(base, upstream, unmapped):
-    from geosite import covered
-    union = set().union(*base.values())
+def coverage_status(covered, total):
+    if not total:
+        return 'empty'
+    return 'full' if covered == total else 'partial' if covered else 'none'
+
+
+GAP_LABELS = {
+    'pattern': '关键词或正则，需单独比较', 'managed': 'fastoo 快照，跳过归属复核', 'retired': '已停用',
+    'business': '业务放行名单', 'blocked': '拦截规则已覆盖', 'regional': '直连规则已覆盖',
+    'other': '其他业务订阅已覆盖', 'narrower': '同名订阅只收录部分主机',
+    'tenant': '共享托管平台', 'shared_region': '不同地区共用入口', 'excluded': '品牌审核已排除',
+    'deferred': '品牌审核暂缓收录', 'limited_elsewhere': '其他订阅只收录部分主机',
+    'open': '其余待核实记录',
+}
+
+
+def gap_reason(name, pair, *, managed, base, routes, blockers, narrower, reviews, limited):
+    from geosite import code_for, covered
+    kind, host = pair
+    if kind < 2:
+        return 'pattern'
+    if host in managed:
+        return 'managed'
+    if kind == 2 and host in RETIRED and any(code_for(n) == name for n in RETIRED[host][1]):
+        return 'retired'
+    if covered(pair, base.get('BUSINESS-ALLOW', ())):
+        return 'business'
+    if covered(pair, blockers):
+        return 'blocked'
+    if any(covered(pair, base.get(code, ())) for code in ('CHINA-NATIVE', 'FOREIGN-DIRECT', 'CHINA')):
+        return 'regional'
+    if covered(pair, routes):
+        return 'other'
+    if kind == 2 and host in narrower:
+        return 'narrower'
+    if kind == 2 and host in TENANT_ROOTS:
+        return 'tenant'
+    if kind == 2 and host in {'sc.com', 'ooklaserver.net'}:
+        return 'shared_region'
+    if (name, kind, host) in reviews:
+        return reviews[name, kind, host]
+    if kind == 2 and host in limited:
+        return 'limited_elsewhere'
+    return 'open'
+
+
+def classify_upstream(base, upstream, unmapped, *, managed=frozenset(), reviews=None):
+    from geosite import covered, code_for
+    excluded = {code_for(n) for n in (*NAMES, 'Business Allow')}
+    routes = set().union(*(rows for group, rows in base.items() if group not in excluded))
+    blockers = set().union(*(base.get(code_for(n), {}) for n in NAMES))
+    union = routes | blockers | set(base.get('BUSINESS-ALLOW', {}))
     groups = {}
     for name in unmapped:
         total = len(upstream[name])
         count = sum(covered(pair, union) for pair in upstream[name])
-        status = 'empty' if not total else 'full' if total == count else 'partial' if count else 'none'
-        groups[name] = {'status': status, 'covered': count, 'total': total}
-    return {'counts': dict(Counter(row['status'] for row in groups.values())), 'groups': groups}
+        status = coverage_status(count, total)
+        routed = sum(covered(pair, routes) for pair in upstream[name])
+        blocked_only = sum(covered(pair, blockers) and not covered(pair, routes) for pair in upstream[name])
+        groups[name] = {'status': status, 'covered': count, 'total': total,
+                        'routed': routed, 'blocker_only': blocked_only}
+    # The name alone can hide a new subscription containing only selected hosts.
+    same_name, gaps = {}, {}
+    counts = Counter()
+    decisions = {(code_for(group), 2 if kind == 'domain' else 3, host): row['decision']
+                 for (brand, source, kind, host, _), (row, _) in (reviews or {}).items()
+                 if row['decision'] in ('deferred', 'excluded') and kind in ('domain', 'full')
+                 for group in (brand, source)}
+    # A root-only or child match in another subscription cannot cover a suffix.
+    limited = {root for kind, host in union if kind in (2, 3)
+               for root in (host, *ancestors(host))}
+    for name in sorted(base.keys() & upstream.keys()):
+        total = len(upstream[name])
+        missing = sorted(pair for pair in upstream[name] if not covered(pair, base[name]))
+        count = total - len(missing)
+        status = coverage_status(count, total)
+        if missing:
+            suffixes = {host for kind, host in missing if kind == 2}
+            narrower = {root for kind, host in base[name] if kind in (2, 3)
+                        for root in (host, *ancestors(host)) if root in suffixes}
+            if status == 'none' and narrower:
+                status = 'narrower'
+            detail = defaultdict(list)
+            for pair in missing:
+                reason = gap_reason(name, pair, managed=managed, base=base, routes=routes,
+                                    blockers=blockers, narrower=narrower, reviews=decisions, limited=limited)
+                counts[reason] += 1
+                if reason != 'managed':
+                    kind, value = pair
+                    detail[reason].append(('keyword', 'regexp', 'suffix', 'exact')[kind] + ':' + value)
+            gaps[name] = dict(detail)
+        same_name[name] = {'status': status, 'covered': count, 'total': total}
+    return {'counts': dict(Counter(row['status'] for row in groups.values())), 'groups': groups,
+            'gap_counts': dict(counts), 'gaps': gaps,
+            'same_name': same_name, 'same_name_counts': dict(Counter(r['status'] for r in same_name.values())),
+            'blocker_only': sum(row['blocker_only'] for row in groups.values())}
 
 
-def candidates(scopes, facts):
+def candidates(scopes, facts, *, managed=frozenset()):
     origins = defaultdict(set)
     for name, rows in facts.items():
         for kind, host, meta in rows:
@@ -264,7 +453,7 @@ def candidates(scopes, facts):
         if name in NAMES or name == 'Business Allow':
             continue
         for kind, value in scope:
-            if kind == 'ip':
+            if kind == 'ip' or value in managed:
                 continue
             if value in VERIFIED:
                 sources = origins[name, kind, value]
@@ -273,6 +462,28 @@ def candidates(scopes, facts):
             names[value].append(name)
     return [{'host': host, 'reason': reason, 'subscriptions': sorted(set(names[host]))}
             for host in sorted(names) if (reason := risk(host))]
+
+
+def apple_product_review(scopes, moves, managed):
+    # A migration is permanent until reviewed again. Validate both ends even
+    # when the previous build already had the narrower product scope.
+    result = {}
+    for name in ('iCloud', 'Apple Account'):
+        retained = []
+        for key, target in moves[name]['moves'].items():
+            if target != 'Apple' or not key.startswith('+.'):
+                raise BuildError(f'Unexpected product migration: {name} {key} -> {target}')
+            host = key[2:]
+            if ('suffix', host) not in scopes[target]:
+                raise BuildError(f'Apple lost migrated suffix: {host}')
+            for product in ('iCloud', 'Apple Account'):
+                if owner_rule(scopes[product], host) or any(
+                        value.endswith('.' + host) for _, value in scopes[product]):
+                    raise BuildError(f'Unconfirmed Apple alias returned to {product}: {host}')
+            if host not in managed:
+                retained.append(host)
+        result[name] = sorted(retained)
+    return result
 
 
 def audit(build, base, upstream, geo):
@@ -286,10 +497,16 @@ def audit(build, base, upstream, geo):
     held = json.loads((STATE / 'quality-held.json').read_bytes())
     regional = json.loads((ROOT / 'region-conflicts.json').read_bytes())['conflicts']
     life = json.loads((STATE / 'lifecycle-report.json').read_bytes())
-    reviews = candidates(scopes, json.loads((STATE / 'all-facts.json').read_bytes()))
-    # Keep the remaining iCloud inventory visible without treating product names as typos.
-    pending_icloud = sorted(host for kind, host in scopes['iCloud'] if kind == 'suffix'
-                            and host != 'icloud.apple.com' and not risk(host))
+    managed = snapshot_domains()
+    reviews = candidates(scopes, json.loads((STATE / 'all-facts.json').read_bytes()), managed=managed)
+    migrations = json.loads((STATE / 'registry/scope-migrations.json').read_bytes())
+    retained = apple_product_review(scopes, migrations, managed)
+    pending_icloud = sorted(set(retained['iCloud']) - {item['host'] for item in reviews})
+    coverage = json.loads((STATE / 'brand-coverage.json').read_bytes())
+    index = brand_review.load()
+    reviewed = brand_review.verify_scopes(index, scopes)
+    changed = {row['value'] for row in coverage['brand_review']['changes']}
+    current_reviews = {key: value for key, value in index.items() if key[3] not in changed}
     return {'rules': len(scopes), 'clients': len(build['client_formats']),
             'brands': catalog['brands_checked'], 'products': catalog['products_checked'],
             'v2fly': geo['v2fly_commit'], 'loyalsoldier': geo['source']['tag'],
@@ -297,19 +514,25 @@ def audit(build, base, upstream, geo):
             'overlaps': checked, 'unused_reviews': len(approved) - len(checked), 'example_order': order,
             'held': held, 'regional_holds': len(regional),
             'regional_quality_holds': [x for x in regional if x['action'] == 'held_for_quality_review'],
-            'review_candidates': reviews, 'icloud_usage_review': pending_icloud,
+            'review_candidates': reviews, 'icloud_usage_review': pending_icloud, 'apple_brand_only': retained,
             'brand_pending': {name: len(rows) for name, rows in
-                              json.loads((STATE / 'brand-coverage.json').read_bytes())['unreviewed_brand_rules'].items()},
-            'protection': check_protection(scopes, base, order),
+                              coverage['unreviewed_brand_rules'].items()},
+            'brand_review': {**coverage['brand_review']['counts'], 'exact_hosts': len(reviewed)},
+            'protection': check_protection(scopes, base, order, reviewed),
             'national': {k: build['china_ip_source'][k] for k in ('ipv4_count', 'ipv6_count', 'commit')},
-            'ip': ip_report(scopes), 'upstream': classify_upstream(base, upstream, geo['unmapped_upstream'])}
+            'ip': ip_report(scopes), 'upstream': classify_upstream(
+                base, upstream, geo['unmapped_upstream'], managed=managed, reviews=current_reviews)}
 
 
 def markdown(data):
     overlap = Counter((r['left'], r['right'], r['first']) for r in data['overlaps'])
     direct = sum(r['right'] in DIRECT for r in data['overlaps'])
+    review = data['brand_review']
     p, ip, cn = data['protection'], data['ip'], data['national']
     groups, totals = data['upstream']['groups'], data['upstream']['counts']
+    same = data['upstream']['same_name_counts']
+    gaps = data['upstream']['gap_counts']
+    retained = data['apple_brand_only']
     suspects = data['review_candidates']
     facebook = sum('Facebook' in r['subscriptions'] for r in suspects)
     lines = [
@@ -335,26 +558,52 @@ def markdown(data):
         '例如，多邻国考试中国站 `englishtest.duolingo.cn` 走外企直连，国际站 `englishtest.duolingo.com` 保留在 Duolingo。',
         f"- 示例中的拦截规则先匹配 {len(p['blocked_children'])} 个统计和追踪主机。"
         '例如，`metrics.icloud.com` 命中 Ads，`icloud.com` 仍可正常匹配 iCloud。',
-        f"- 单独核对 Vercel 和 Zendesk 上的 {len(p['shared_tenants'])} 个业务主机。"
+        f"- 单独核对共享托管平台上的 {len(p['shared_tenants'])} 个业务主机。"
         '把整个平台的后缀加入订阅会中止发布。', '',
+        '## 本次发布的变化', '',
+        '[订阅变更明细](../.ruleset/publication-changes.json)与上一次完整发布对比。'
+        '域名和 IP 分别计数，条数相同但内容不同的替换也会列出。', '',
         '## 新品牌收录范围', '',
         'Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社交，银行、支付、游戏和音乐分别归入对应汇总。'
         'Intuit 收录 QuickBooks 接口、TurboTax 和 Mailchimp 等服务。Pearson 和 Acer 各有一份中国区细则。', '',
-        f"四个品牌还有 {sum(data['brand_pending'].values())} 条上游记录待核对。"
-        '可在[品牌审核清单](../.ruleset/brand-coverage.json)的 `unreviewed_brand_rules` 中查看。', '',
+        f"[品牌审核记录](../.ruleset/registry/brand-reviews.json)涵盖 {len(data['brand_pending'])} 个品牌。"
+        f"原有目录收录 {review['catalog']} 个后缀。另从 {review['approved']} 条上游记录中核实了 {review['exact_hosts']} 个具体主机。"
+        f"{review['limited']} 条沿用原有主机范围，{review['covered']} 条已有后缀覆盖，{review['excluded']} 条排除。", '',
+        f"另有 **{review['deferred']:,} 条**缺少依据，暂缓收录。"
+        f"[对照审核记录](../.ruleset/brand-coverage.json)，上游新增 {review['new']} 条，"
+        f"变更 {review['changed']} 条，移除 {review['removed']} 条。"
+        '只有来源、归属、匹配范围或属性变化时，已登记的记录才会重新进入复核清单。', '',
+        '`Volvo CN` 和 `Bridgestone CN` 分别匹配 `www.volvotrucks.com.cn` 和 `www.bridgestone.com.cn`。'
+        '两站均归入对应的品牌总订阅、`Foreign Direct` 和 `China`。', '',
+        '罗技和 BMW 的中国站分别归入 `Logitech CN`、`BMW CN`。`Razer CN` 只匹配 `cn.razerzone.com`。'
+        '全球站也在使用 `assets2.razerzone.com`，这个主机仍按品牌分流。`MINI` 可在 `BMW` 前单独指定线路。', '',
+        '`Zotero` 同时收录在 `Academic`。`Khan Academy` 对托管在 Amazon S3 的课程音频只匹配具体主机。`Udemy` 收录 `udemy.com` 和 `udemycdn.com`，`udemylabs.com` 的用途待核实。', '',
         '## 待复核域名', '',
+        '[Meta 已停用 CrowdTangle](https://about.fb.com/news/2023/11/new-tools-to-support-independent-research/)。'
+        '[Workplace 已于 2026 年 5 月 31 日关闭](https://about.fb.com/news/2021/10/workplace-fifth-birthday/)。'
+        '`Facebook`、`Meta` 和 `Social Intl` 已移除这两项服务的后缀。'
+        '[Google 宣布停用 iGoogle](https://blog.google/company-news/inside-google/company-announcements/spring-cleaning-in-summer/)'
+        '和[消费者版 Google+](https://blog.google/technology/safety-security/expediting-changes-google-plus/)。'
+        '两份公告都未说明相应域名的现有用途，`igoogle.com` 和 `googleplus.com` 保留在 `Google`，继续复核。', '',
+        '[GitHub 支持邮件](https://docs.github.com/en/support/learning-about-github-support/about-github-support)使用 `githubsupport.com`，'
+        '[iCloud 邮件](https://support.apple.com/en-us/118230)仍支持 `me.com`。', '',
         f"[分类时暂缓](../.ruleset/quality-held.json) {len(data['held'])} 条来源记录。"
         f"[大陆补充清单](../region-conflicts.json)另有 {data['regional_holds']} 个域名暂缓加入本土直连，"
         f"其中 {len(data['regional_quality_holds'])} 个因名称需要核实。", '',
-        f'现有订阅中有 {len(suspects)} 个域名因近似拼写、账户或服务名称、历史产品等原因待核对。'
-        f'其中 {facebook} 个见于 Facebook。仅凭名称无法判断归属，原有匹配范围保持不变。', '',
-        f"另有 {len(data['icloud_usage_review'])} 个 iCloud 后缀需要核对具体用途。"
-        '这些后缀单独列在逐项结果的 `icloud_usage_review` 中。', '',
+        '人工复核清单暂时跳过 fastoo 当前快照中的同名域名。区域冲突和拦截规则仍照常核对。'
+        f'目前有 {len(suspects)} 个域名因近似拼写、账户或服务名称、历史产品等原因待核对。'
+        f'其中 {facebook} 个见于 Facebook。名称相似只能作为复核线索。', '',
+        "[Apple 网络说明](https://support.apple.com/en-us/101555)列出了账户认证、iCloud 和中国区服务的地址。"
+        f"`iCloud` 移出 {len(retained['iCloud'])} 个用途未明的后缀，`Apple Account` 移出 {len(retained['Apple Account'])} 个。"
+        '这些后缀保留在 `Apple`，详见 `apple_brand_only`。'
+        f"其中 {len(data['icloud_usage_review'])} 个未计入前面的名称复核数，另列在 `icloud_usage_review`。", '',
+        '`iCloud` 覆盖 CloudKit、Live Photos、iWork 和相关 DNS。CloudKit 也用于 macOS 应用公证。`Apple Account` 只匹配五个登录主机。'
+        '中国区 iCloud 仍归 `Apple CN`，共用下载域名 `cdn-apple.com` 继续单独分流。', '',
         '## IP 网段交叉', '',
         f"`China-Native` 和 `China` 都保留了来源清单的 {cn['ipv4_count']:,} 段 IPv4 和 {cn['ipv6_count']:,} 段 IPv6。"
         '`China` 等于 `China-Native` 与 `Foreign Direct` 的并集。', '',
         f"{len(ip['counts'])} 份订阅含有 IP，共有 {len(ip['intersections'])} 对订阅的地址范围相交。"
-        '品牌包含产品、业务汇总包含平台时，同一地址会出现在多份订阅中。下表只列出与本土直连相交的订阅。', '',
+        '每一对都要核对[交叉原因及允许的服务范围](../.ruleset/registry/ip-overlap-policy.json)。下表列出与本土直连相交的订阅。', '',
         '| 另一份订阅 | IPv4 交集 | IPv6 交集 | 示例 |', '| :--- | ---: | ---: | :--- |',
     ]
     for pair in ip['intersections']:
@@ -371,8 +620,22 @@ def markdown(data):
         '| 覆盖情况 | 分组数 |', '| :--- | ---: |',
         *(f'| {label} | {totals.get(key, 0)} |' for key, label in
           [('full', '全部覆盖'), ('partial', '部分覆盖'), ('none', '未覆盖'), ('empty', '空分组')]), '',
-        '同一域名可能出现在其他业务或拦截规则里。覆盖数只说明能否匹配，无法证明业务分类正确。'
+        f"其中 {data['upstream']['blocker_only']:,} 条记录只在拦截规则中匹配，按上游分组分别计数。"
+        '逐项结果中的 `routed` 单独统计业务和直连订阅。覆盖数无法证明业务分类正确。'
         '关键词和正则只比较同类型的原文。[查看 GeoSite 差异](../Geo/DIFFERENCES.md)', '',
+        f"另有 {sum(same.values())} 个同名分组。逐组对照对应订阅，完整覆盖 {same.get('full', 0)} 组，"
+        f"部分覆盖 {same.get('partial', 0)} 组，仅覆盖更小范围 {same.get('narrower', 0)} 组，未覆盖 {same.get('none', 0)} 组，空分组 {same.get('empty', 0)} 个。"
+        '详见 `upstream.same_name`。例如 `Heroku` 只收录选定的官网、控制台和资源主机，未收录整个 `herokuapp.com`。', '',
+        f"同名分组共有 {sum(gaps.values()):,} 条差异。每条只计一次，按下表从上到下归类。"
+        '同一域名在不同分组分别计数。`upstream.gaps` 列出分组和匹配方式，fastoo 只计数量。', '',
+        '| 差异原因 | 条数 |', '| :--- | ---: |',
+        *(f'| {label} | {gaps.get(key, 0):,} |' for key, label in GAP_LABELS.items()), '',
+        '`PayPal CN` 收录中国区入口，`paypalbeacon.com` 归入 `Telemetry` 和 `Privacy`。'
+        '[Braintree 两个支付接口](https://developer.paypal.com/braintree/graphql/guides/making_api_calls/)'
+        '按完整主机名收录在 `Braintree`、`PayPal` 和 `Payments Intl`。', '',
+        '渣打银行的[中国大陆站](https://www.sc.com/cn/)和[香港站](https://www.sc.com/hk/)都用 `www.sc.com`。'
+        '域名规则无法区分这两个路径，因此 `Banks` 不收录整个 `sc.com`。'
+        '`doubleclick.net` 下的不同主机分别用于广告和业务放行，不能用整段后缀替代。', '',
         f"V2Fly `{data['v2fly'][:12]}` · 全国网段 `{cn['commit'][:12]}` · 最近一次[生命周期检查](../.ruleset/lifecycle-report.json) {data['lifecycle']['date']}",
     ])
     return ('\n'.join(lines) + '\n').encode()

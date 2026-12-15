@@ -1,0 +1,7 @@
+DOMAIN,admin.zscaler.net
+DOMAIN,admin.zscalerbeta.net
+DOMAIN,admin.zscalerone.net
+DOMAIN,admin.zscalerthree.net
+DOMAIN,admin.zscalertwo.net
+DOMAIN,admin.zscloud.net
+DOMAIN-SUFFIX,zscaler.com

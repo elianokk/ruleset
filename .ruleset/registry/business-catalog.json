@@ -524,8 +524,15 @@
         "kakaoent.com",
         "kakaoenterprise.com",
         "kakaogamescorp.com",
+        "kakaohealthcare.com",
         "kakaoilaas.com",
+        "kakaoinvestment.com",
+        "kakaomobility.com",
         "kakaopay.com",
+        "kakaopaysec.com",
+        "kakaopiccoma.com",
+        "kakaostyle.com",
+        "kakaovx.com",
         "melon.com"
       ],
       "evidence": [
@@ -535,7 +542,14 @@
         "https://www.kakaopay.com/",
         "https://www.kakaogamescorp.com/",
         "https://www.melon.com/",
-        "https://developers.kakao.com/docs/en/reference/firewall"
+        "https://developers.kakao.com/docs/en/reference/firewall",
+        "https://www.kakaomobility.com/",
+        "https://www.kakaohealthcare.com/",
+        "https://www.kakaoinvestment.com/",
+        "https://www.kakaopiccoma.com/",
+        "https://kakaostyle.com/",
+        "https://www.kakaopaysec.com/",
+        "https://www.kakaovx.com/"
       ],
       "purposes": {
         "Banks": [
@@ -551,6 +565,9 @@
         ],
         "Media Intl": [
           "melon.com"
+        ],
+        "Finance": [
+          "kakaopaysec.com"
         ]
       },
       "hosts": [
@@ -563,6 +580,11 @@
           "kind": "exact",
           "value": "webofficial.kakaogames.com",
           "evidence_url": "https://www.kakaogamescorp.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "cf.res.s.zigzag.kr",
+          "evidence_url": "https://kakaostyle.com/"
         }
       ]
     },
@@ -574,15 +596,21 @@
         "creditkarma.com",
         "intuit.ca",
         "intuit.com",
+        "intuitbenefits.com",
         "intuitcdn.net",
         "mailchimp.com",
+        "proseries.com",
+        "quickbooks.com",
         "turbotax.com"
       ],
       "evidence": [
         "https://www.intuit.com/",
         "https://turbotax.intuit.com/",
         "https://www.turbotax.com/",
-        "https://developer.intuit.com/docs/api/accounting/account"
+        "https://developer.intuit.com/docs/api/accounting/account",
+        "https://www.intuitbenefits.com/",
+        "https://www.proseries.com/",
+        "https://github.com/intuit/qb-animation-library/blob/5f5b80657dcaf836ebaa60b83e708066c947cbe7/README.md"
       ]
     },
     {
@@ -590,21 +618,76 @@
       "source_tag": "pearson",
       "members": [],
       "reviewed_suffixes": [
+        "connectionsacademy.com",
         "pearson-intl.com",
         "pearson.com",
+        "pearson.com.au",
         "pearson.com.cn",
+        "pearson.com.hk",
+        "pearson.fr",
+        "pearson.pl",
+        "pearsonassessment.be",
+        "pearsonassessment.de",
+        "pearsonassessment.dk",
+        "pearsonassessment.fr",
+        "pearsonassessment.no",
+        "pearsonassessment.se",
         "pearsonassessments.com",
+        "pearsonclinical.be",
+        "pearsonclinical.ca",
         "pearsonclinical.co.uk",
+        "pearsonclinical.com.au",
+        "pearsonclinical.de",
+        "pearsonclinical.dk",
+        "pearsonclinical.es",
+        "pearsonclinical.eu",
+        "pearsonclinical.fr",
+        "pearsonclinical.in",
+        "pearsonclinical.nl",
+        "pearsonclinical.no",
+        "pearsonclinical.se",
+        "pearsoned.co.nz",
+        "pearsonelt.com",
+        "pearsonhighered.com",
         "pearsononlineacademy.com",
         "pearsonschoolsandfecolleges.co.uk",
-        "pearsonvue.com"
+        "pearsonvue.com",
+        "talentlens.com"
       ],
       "evidence": [
         "https://www.pearson.com/en-gb.html",
         "https://www.pearson.com.cn/About/LegalNotice",
         "https://www.pearsonvue.com/",
         "https://www.pearsonassessments.com/",
-        "https://www.pearsonpte.com/"
+        "https://www.pearsonpte.com/",
+        "https://www.pearson.com/en-us/schools.html",
+        "https://www.pearsonclinical.com.au/",
+        "https://www.pearsonclinical.ca/",
+        "https://www.connectionsacademy.com/",
+        "https://www.pearson.com.au/",
+        "https://www.pearson.fr/",
+        "https://www.pearsonhighered.com/",
+        "https://www.pearsonclinical.fr/",
+        "https://www.pearsonclinical.de/",
+        "https://www.pearsonclinical.nl/",
+        "https://www.pearsonclinical.es/",
+        "https://www.pearsonclinical.in/",
+        "https://www.talentlens.com/",
+        "https://www.pearsonclinical.be/",
+        "https://www.pearsonclinical.dk/",
+        "https://www.pearsonclinical.no/",
+        "https://www.pearsonclinical.se/",
+        "https://www.pearsonclinical.eu/",
+        "https://www.pearsoned.co.nz/",
+        "https://www.pearson.pl/",
+        "https://www.pearson.com.hk/",
+        "https://www.pearsonelt.com/",
+        "https://www.pearsonassessment.de/",
+        "https://www.pearsonassessment.fr/",
+        "https://www.pearsonassessment.be/",
+        "https://www.pearsonassessment.dk/",
+        "https://www.pearsonassessment.no/",
+        "https://www.pearsonassessment.se/"
       ],
       "hosts": [
         {
@@ -630,6 +713,280 @@
       ],
       "evidence": [
         "https://www.acer.com.cn/user-agreement.html"
+      ]
+    },
+    {
+      "name": "Logitech",
+      "source_tag": "logitech",
+      "members": [],
+      "reviewed_suffixes": [
+        "logi.com",
+        "logicool.co.jp",
+        "logitech.com",
+        "logitech.com.cn",
+        "logitechg.com",
+        "logitechg.com.cn"
+      ],
+      "evidence": [
+        "https://www.logitech.com/",
+        "https://www.logitechg.com/",
+        "https://www.logi.com/",
+        "https://www.logicool.co.jp/",
+        "https://www.logitech.com/en-us/change-location",
+        "https://www.logitech.com.cn/zh-cn",
+        "https://www.logitechg.com.cn/zh-cn"
+      ]
+    },
+    {
+      "name": "Razer",
+      "source_tag": "razer",
+      "members": [],
+      "reviewed_suffixes": [
+        "razer.com",
+        "razerzone.com"
+      ],
+      "evidence": [
+        "https://www.razer.com/",
+        "https://www.razerzone.com/",
+        "https://cn.razerzone.com/"
+      ],
+      "regional_members": [
+        "Razer CN"
+      ]
+    },
+    {
+      "name": "Zotero",
+      "source_tag": "zotero",
+      "members": [],
+      "reviewed_suffixes": [
+        "zotero.org"
+      ],
+      "evidence": [
+        "https://www.zotero.org/support/sync",
+        "https://www.zotero.org/"
+      ],
+      "purposes": {
+        "Academic": [
+          "zotero.org"
+        ]
+      }
+    },
+    {
+      "name": "Khan Academy",
+      "source_tag": "khanacademy",
+      "members": [],
+      "reviewed_suffixes": [
+        "kastatic.org",
+        "khanacademy.org"
+      ],
+      "evidence": [
+        "https://github.com/Khan/perseus/blob/091a0a598898d27a49498c4693eb68f683b57edd/packages/perseus-editor/src/widgets/image-editor/components/image-url-input.tsx",
+        "https://github.com/Khan/live-editor/blob/a994de841d1e3dc9d956cb2d0b5c851b11d04aee/demos/simple/test-audio.json"
+      ],
+      "hosts": [
+        {
+          "value": "kasandbox.org",
+          "kind": "suffix",
+          "evidence_url": "https://github.com/Khan/perseus/blob/091a0a598898d27a49498c4693eb68f683b57edd/packages/perseus-editor/src/widgets/image-editor/components/image-url-input.tsx"
+        },
+        {
+          "kind": "exact",
+          "value": "ka-cs-scratchpad-audio.s3.amazonaws.com",
+          "evidence_url": "https://github.com/Khan/live-editor/blob/a994de841d1e3dc9d956cb2d0b5c851b11d04aee/demos/simple/test-audio.json"
+        }
+      ]
+    },
+    {
+      "name": "Udemy",
+      "source_tag": "udemy",
+      "members": [],
+      "reviewed_suffixes": [
+        "udemy.com",
+        "udemycdn.com"
+      ],
+      "evidence": [
+        "https://api.github.com/orgs/udemy",
+        "https://github.com/v2fly/domain-list-community/blob/de0da556efcedcde5a4f8e8499207418de689981/data/udemy"
+      ]
+    },
+    {
+      "name": "Blender",
+      "source_tag": "blender",
+      "members": [],
+      "reviewed_suffixes": [
+        "blender.org"
+      ],
+      "evidence": [
+        "https://docs.blender.org/"
+      ]
+    },
+    {
+      "name": "Zscaler",
+      "source_tag": "zscaler",
+      "members": [],
+      "reviewed_suffixes": [
+        "zscaler.com"
+      ],
+      "evidence": [
+        "https://www.zscaler.com/"
+      ],
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "admin.zscaler.net",
+          "evidence_url": "https://www.zscaler.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "admin.zscalerbeta.net",
+          "evidence_url": "https://www.zscaler.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "admin.zscalerone.net",
+          "evidence_url": "https://www.zscaler.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "admin.zscalertwo.net",
+          "evidence_url": "https://www.zscaler.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "admin.zscalerthree.net",
+          "evidence_url": "https://www.zscaler.com/"
+        }
+      ]
+    },
+    {
+      "name": "BMW",
+      "source_tag": "bmw",
+      "members": [],
+      "reviewed_suffixes": [
+        "bmw.com",
+        "bmw.com.cn",
+        "bmwgroup.com",
+        "mini.com",
+        "miniusa.com"
+      ],
+      "evidence": [
+        "https://www.miniusa.com/",
+        "https://www.bmw.com.cn/",
+        "https://www.press.bmwgroup.com/global"
+      ]
+    },
+    {
+      "name": "Volvo",
+      "source_tag": "volvo",
+      "members": [],
+      "reviewed_suffixes": [
+        "volvobuses.com",
+        "volvoce.com",
+        "volvogroup.com",
+        "volvopenta.com",
+        "volvotrucks.com"
+      ],
+      "evidence": [
+        "https://www.volvogroup.com/",
+        "https://www.volvogroup.com/en/about-us/brands.html"
+      ],
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "assets.volvo.com",
+          "evidence_url": "https://www.volvogroup.com/"
+        }
+      ]
+    },
+    {
+      "name": "Bridgestone",
+      "source_tag": "bridgestone",
+      "members": [],
+      "reviewed_suffixes": [
+        "bridgestone.co.jp",
+        "bridgestone.com"
+      ],
+      "evidence": [
+        "https://www.bridgestone.com/",
+        "https://www.bridgestone.co.jp/"
+      ]
+    },
+    {
+      "name": "Vercel",
+      "source_tag": "vercel",
+      "members": [],
+      "reviewed_suffixes": [
+        "nextjs.org",
+        "vercel-status.com"
+      ],
+      "evidence": [
+        "https://vercel.com/",
+        "https://www.vercel-status.com/",
+        "https://nextjs.org/"
+      ],
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "vercel.com",
+          "evidence_url": "https://vercel.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "assets.vercel.com",
+          "evidence_url": "https://vercel.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "community.vercel.com",
+          "evidence_url": "https://vercel.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "security.vercel.com",
+          "evidence_url": "https://vercel.com/"
+        }
+      ]
+    },
+    {
+      "name": "Zendesk",
+      "source_tag": "zendesk",
+      "members": [],
+      "reviewed_suffixes": [],
+      "evidence": [
+        "https://www.zendesk.com/",
+        "https://api.github.com/orgs/zendesk"
+      ],
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "zendesk.com",
+          "evidence_url": "https://www.zendesk.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "www.zendesk.com",
+          "evidence_url": "https://www.zendesk.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "support.zendesk.com",
+          "evidence_url": "https://www.zendesk.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "status.zendesk.com",
+          "evidence_url": "https://www.zendesk.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "academy.zendesk.com",
+          "evidence_url": "https://www.zendesk.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "web-assets.zendesk.com",
+          "evidence_url": "https://www.zendesk.com/"
+        }
       ]
     }
   ],
@@ -952,17 +1309,39 @@
     {
       "brand": "Apple",
       "name": "iCloud",
-      "tags": [
-        "icloud"
-      ],
       "hosts": [
         {
           "kind": "suffix",
           "value": "icloud.apple.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "apple-cloudkit.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "apple-livephotoskit.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "gc.apple.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "iwork.apple.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "apple-dns.net"
         }
       ],
       "evidence_url": "https://support.apple.com/zh-cn/101555",
-      "evidence_note": "Apple 列出的 iCloud 服务子域。后缀也匹配根域，已核对其原有 Apple 归属。中国大陆服务单独归 Apple CN。"
+      "evidence_note": "按 Apple 公布的 iCloud、CloudKit 和 iWork 服务划分。共享下载域名和中国区服务单独分流。",
+      "domains": [
+        "icloud.com",
+        "icloud-content.com",
+        "me.com"
+      ]
     },
     {
       "brand": "Apple",
@@ -1265,19 +1644,6 @@
     {
       "brand": "Apple",
       "name": "Apple Account",
-      "domains": [
-        "appleaccount.net",
-        "appleid-applemx.com",
-        "appleid-applemx.us",
-        "appleid-iclou.com",
-        "appleid-uk.us",
-        "appleid.berlin",
-        "appleid.com",
-        "appleid.hamburg",
-        "appleid.hk",
-        "ids-apple.com",
-        "myappleid.com"
-      ],
       "hosts": [
         {
           "kind": "exact",
@@ -1410,6 +1776,15 @@
       "tags": [
         "kaggle"
       ]
+    },
+    {
+      "name": "MINI",
+      "brand": "BMW",
+      "domains": [
+        "mini.com",
+        "miniusa.com"
+      ],
+      "evidence_url": "https://www.miniusa.com/"
     }
   ]
 }

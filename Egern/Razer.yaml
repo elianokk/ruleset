@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 4
+
+domain_set:
+  - rzr.to
+  - www.respawnbyrazer.com
+
+domain_suffix_set:
+  - razer.com
+  - razerzone.com

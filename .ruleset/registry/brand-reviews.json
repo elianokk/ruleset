@@ -1,0 +1,3447 @@
+{
+  "groups": [
+    {
+      "brand": "Acer",
+      "source": "acer",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.acer.com.cn/user-agreement.html"
+      ],
+      "values": [
+        "acer-group.com",
+        "acer.com"
+      ]
+    },
+    {
+      "brand": "Acer",
+      "source": "acer",
+      "kind": "domain",
+      "attrs": [
+        "cn"
+      ],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.acer.com.cn/user-agreement.html"
+      ],
+      "values": [
+        "acer.com.cn"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "BMW M 官网入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bmw-m.com/en/index.html"
+      ],
+      "values": [
+        "bmw-m.com"
+      ],
+      "hosts": [
+        "www.bmw-m.com"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "BMW Motorrad 官网列出的地区站、车型配置与租车入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bmw-motorrad.com/en/home.html"
+      ],
+      "values": [
+        "bmw-motorcycles.vn",
+        "bmw-motorrad.at",
+        "bmw-motorrad.bg",
+        "bmw-motorrad.bh",
+        "bmw-motorrad.bo",
+        "bmw-motorrad.cl",
+        "bmw-motorrad.co",
+        "bmw-motorrad.co.id",
+        "bmw-motorrad.co.kr",
+        "bmw-motorrad.co.nz",
+        "bmw-motorrad.co.th",
+        "bmw-motorrad.co.uk",
+        "bmw-motorrad.com",
+        "bmw-motorrad.com.ar",
+        "bmw-motorrad.com.au",
+        "bmw-motorrad.com.br",
+        "bmw-motorrad.com.do",
+        "bmw-motorrad.com.hr",
+        "bmw-motorrad.com.mx",
+        "bmw-motorrad.com.my",
+        "bmw-motorrad.com.pe",
+        "bmw-motorrad.com.py",
+        "bmw-motorrad.com.tr",
+        "bmw-motorrad.cr",
+        "bmw-motorrad.cz",
+        "bmw-motorrad.de",
+        "bmw-motorrad.dk",
+        "bmw-motorrad.ec",
+        "bmw-motorrad.ee",
+        "bmw-motorrad.es",
+        "bmw-motorrad.fi",
+        "bmw-motorrad.fr",
+        "bmw-motorrad.gr",
+        "bmw-motorrad.gt",
+        "bmw-motorrad.hu",
+        "bmw-motorrad.in",
+        "bmw-motorrad.it",
+        "bmw-motorrad.jp",
+        "bmw-motorrad.lu",
+        "bmw-motorrad.nl",
+        "bmw-motorrad.no",
+        "bmw-motorrad.pa",
+        "bmw-motorrad.pl",
+        "bmw-motorrad.pt",
+        "bmw-motorrad.ro",
+        "bmw-motorrad.rs",
+        "bmw-motorrad.ru",
+        "bmw-motorrad.sa",
+        "bmw-motorrad.se",
+        "bmw-motorrad.si",
+        "bmw-motorrad.sk",
+        "bmw-motorrad.sv",
+        "bmw-motorrad.uy",
+        "bmwmotorcycles.com",
+        "bmwmotorrad.com.ph",
+        "bmwmotorrad.com.sg"
+      ],
+      "hosts": [
+        "configurator.bmw-motorrad.com",
+        "www.bmw-motorcycles.vn",
+        "www.bmw-motorrad.at",
+        "www.bmw-motorrad.bg",
+        "www.bmw-motorrad.bh",
+        "www.bmw-motorrad.bo",
+        "www.bmw-motorrad.cl",
+        "www.bmw-motorrad.co",
+        "www.bmw-motorrad.co.id",
+        "www.bmw-motorrad.co.kr",
+        "www.bmw-motorrad.co.nz",
+        "www.bmw-motorrad.co.th",
+        "www.bmw-motorrad.co.uk",
+        "www.bmw-motorrad.com",
+        "www.bmw-motorrad.com.ar",
+        "www.bmw-motorrad.com.au",
+        "www.bmw-motorrad.com.br",
+        "www.bmw-motorrad.com.do",
+        "www.bmw-motorrad.com.hr",
+        "www.bmw-motorrad.com.mx",
+        "www.bmw-motorrad.com.my",
+        "www.bmw-motorrad.com.pe",
+        "www.bmw-motorrad.com.py",
+        "www.bmw-motorrad.com.tr",
+        "www.bmw-motorrad.cr",
+        "www.bmw-motorrad.cz",
+        "www.bmw-motorrad.de",
+        "www.bmw-motorrad.dk",
+        "www.bmw-motorrad.ec",
+        "www.bmw-motorrad.ee",
+        "www.bmw-motorrad.es",
+        "www.bmw-motorrad.fi",
+        "www.bmw-motorrad.fr",
+        "www.bmw-motorrad.gr",
+        "www.bmw-motorrad.gt",
+        "www.bmw-motorrad.hu",
+        "www.bmw-motorrad.in",
+        "www.bmw-motorrad.it",
+        "www.bmw-motorrad.jp",
+        "www.bmw-motorrad.lu",
+        "www.bmw-motorrad.nl",
+        "www.bmw-motorrad.no",
+        "www.bmw-motorrad.pa",
+        "www.bmw-motorrad.pl",
+        "www.bmw-motorrad.pt",
+        "www.bmw-motorrad.ro",
+        "www.bmw-motorrad.rs",
+        "www.bmw-motorrad.ru",
+        "www.bmw-motorrad.sa",
+        "www.bmw-motorrad.se",
+        "www.bmw-motorrad.si",
+        "www.bmw-motorrad.sk",
+        "www.bmw-motorrad.sv",
+        "www.bmw-motorrad.uy",
+        "www.bmwmotorcycles.com",
+        "www.bmwmotorrad.com.ph",
+        "www.bmwmotorrad.com.sg",
+        "www.rentaride.bmw-motorrad.com"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "BMW 集团全球目录列出的地区站、工厂和金融等服务入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bmwgroup.com/en/company/locations.html"
+      ],
+      "values": [
+        "bmw-carit.de",
+        "bmw-me.com",
+        "bmw.at",
+        "bmw.be",
+        "bmw.bg",
+        "bmw.ca",
+        "bmw.ch",
+        "bmw.co.id",
+        "bmw.co.jp",
+        "bmw.co.kr",
+        "bmw.co.nz",
+        "bmw.co.th",
+        "bmw.co.za",
+        "bmw.com.ar",
+        "bmw.com.au",
+        "bmw.com.br",
+        "bmw.com.mt",
+        "bmw.com.mx",
+        "bmw.com.my",
+        "bmw.com.sg",
+        "bmw.cz",
+        "bmw.dk",
+        "bmw.es",
+        "bmw.fi",
+        "bmw.fr",
+        "bmw.gr",
+        "bmw.hu",
+        "bmw.ie",
+        "bmw.in",
+        "bmw.it",
+        "bmw.nl",
+        "bmw.no",
+        "bmw.pl",
+        "bmw.pt",
+        "bmw.ro",
+        "bmw.se",
+        "bmw.si",
+        "bmw.sk",
+        "bmwgroup-classic.com",
+        "bmwgroup-werke.com",
+        "bmwgroupdesignworks.com",
+        "bmwiventures.com"
+      ],
+      "hosts": [
+        "mibanco.bmw.es",
+        "myfi.bmw.fr",
+        "www.bmw-carit.de",
+        "www.bmw-me.com",
+        "www.bmw.at",
+        "www.bmw.be",
+        "www.bmw.bg",
+        "www.bmw.ca",
+        "www.bmw.ch",
+        "www.bmw.co.id",
+        "www.bmw.co.jp",
+        "www.bmw.co.kr",
+        "www.bmw.co.nz",
+        "www.bmw.co.th",
+        "www.bmw.co.za",
+        "www.bmw.com.ar",
+        "www.bmw.com.au",
+        "www.bmw.com.br",
+        "www.bmw.com.mt",
+        "www.bmw.com.mx",
+        "www.bmw.com.my",
+        "www.bmw.com.sg",
+        "www.bmw.cz",
+        "www.bmw.dk",
+        "www.bmw.es",
+        "www.bmw.fi",
+        "www.bmw.fr",
+        "www.bmw.gr",
+        "www.bmw.hu",
+        "www.bmw.ie",
+        "www.bmw.in",
+        "www.bmw.it",
+        "www.bmw.nl",
+        "www.bmw.no",
+        "www.bmw.pl",
+        "www.bmw.pt",
+        "www.bmw.ro",
+        "www.bmw.se",
+        "www.bmw.si",
+        "www.bmw.sk",
+        "www.bmwgroup-classic.com",
+        "www.bmwgroup-werke.com",
+        "www.bmwgroupdesignworks.com",
+        "www.bmwiventures.com"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "BMW 集团旗下车队管理服务。只收录业务官网。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.alphabet.com/",
+        "https://www.bmwgroup.com/en/company/locations.html"
+      ],
+      "values": [
+        "alphabet.com"
+      ],
+      "hosts": [
+        "www.alphabet.com"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "BMW 集团目录与新闻中心列出的汽车品牌官网和新闻站。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.press.bmwgroup.com/global",
+        "https://www.bmwgroup.com/en/company/locations.html"
+      ],
+      "values": [
+        "rolls-roycemotorcars.com"
+      ],
+      "hosts": [
+        "newsroom.rolls-roycemotorcars.com",
+        "www.rolls-roycemotorcars.com"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "MINI 美国官网列出的集团招聘与 BMW 登录入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.miniusa.com/"
+      ],
+      "values": [
+        "bmwgroup.jobs",
+        "bmwusa.com"
+      ],
+      "hosts": [
+        "login.bmwusa.com",
+        "www.bmwgroup.jobs"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "德国官网及 BMW Welt 参观入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bmw.de/",
+        "https://www.bmwgroup.com/en/company/locations.html"
+      ],
+      "values": [
+        "bmw-welt.com",
+        "bmw.de"
+      ],
+      "hosts": [
+        "www.bmw-welt.com",
+        "www.bmw.de"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "英国官网列出的本地车辆和报价入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bmw.co.uk/"
+      ],
+      "values": [
+        "bmw.co.uk"
+      ],
+      "hosts": [
+        "configure.bmw.co.uk",
+        "offers.bmw.co.uk",
+        "shop.bmw.co.uk",
+        "stock.bmw.co.uk",
+        "usedcars.bmw.co.uk",
+        "www.bmw.co.uk"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.miniusa.com/",
+        "https://www.bmw.com.cn/",
+        "https://www.press.bmwgroup.com/global"
+      ],
+      "values": [
+        "bmw.com",
+        "bmwgroup.com"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "尚缺该域名的直接依据，需区分地区站、活动和独立经销商。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bmwgroup.com/en/company/locations.html"
+      ],
+      "values": [
+        "alfera.com.hk",
+        "alfera.com.my",
+        "alfera.in",
+        "alfera.my",
+        "alphera-finance.co.in",
+        "alphera-finance.com.hk",
+        "alphera-finance.in",
+        "alphera.ca",
+        "alphera.co.in",
+        "alphera.co.nz",
+        "alphera.com",
+        "alphera.com.es",
+        "alphera.com.hk",
+        "alphera.com.my",
+        "alphera.de",
+        "alphera.es",
+        "alphera.ie",
+        "alphera.in",
+        "alphera.my",
+        "alphera.net",
+        "alpherafinance.com.hk",
+        "alpherafinancialservices.es",
+        "alpherafinancialservices.in",
+        "alpherafs.ca",
+        "alpherafs.co.nz",
+        "alpherafs.com.hk",
+        "alpherafs.com.my",
+        "alpherafs.ie",
+        "alpherafs.in",
+        "alpherafs.my",
+        "approvedusedbmw.com",
+        "baltimorebmw.com",
+        "bayareabmw.com",
+        "bmw-abudhabi.com",
+        "bmw-adventskalender.com",
+        "bmw-albania.com",
+        "bmw-antilles.fr",
+        "bmw-art-journey.com",
+        "bmw-arts-design.com",
+        "bmw-asia.com",
+        "bmw-auslieferungszentrum.com",
+        "bmw-authority-vehicles.com",
+        "bmw-bahrain.com",
+        "bmw-businessdrive.com",
+        "bmw-calgary.ca",
+        "bmw-classic.com",
+        "bmw-clubs-international.com",
+        "bmw-connected-drive.com",
+        "bmw-connecteddrive.ae",
+        "bmw-connecteddrive.at",
+        "bmw-connecteddrive.be",
+        "bmw-connecteddrive.bg",
+        "bmw-connecteddrive.ca",
+        "bmw-connecteddrive.ch",
+        "bmw-connecteddrive.co.nz",
+        "bmw-connecteddrive.co.uk",
+        "bmw-connecteddrive.co.za",
+        "bmw-connecteddrive.com",
+        "bmw-connecteddrive.com.au",
+        "bmw-connecteddrive.com.br",
+        "bmw-connecteddrive.com.cy",
+        "bmw-connecteddrive.com.hr",
+        "bmw-connecteddrive.com.kw",
+        "bmw-connecteddrive.com.mt",
+        "bmw-connecteddrive.cz",
+        "bmw-connecteddrive.de",
+        "bmw-connecteddrive.dk",
+        "bmw-connecteddrive.ee",
+        "bmw-connecteddrive.es",
+        "bmw-connecteddrive.fi",
+        "bmw-connecteddrive.fr",
+        "bmw-connecteddrive.gr",
+        "bmw-connecteddrive.hu",
+        "bmw-connecteddrive.ie",
+        "bmw-connecteddrive.it",
+        "bmw-connecteddrive.jp",
+        "bmw-connecteddrive.kr",
+        "bmw-connecteddrive.lt",
+        "bmw-connecteddrive.lu",
+        "bmw-connecteddrive.lv",
+        "bmw-connecteddrive.mx",
+        "bmw-connecteddrive.my",
+        "bmw-connecteddrive.nl",
+        "bmw-connecteddrive.no",
+        "bmw-connecteddrive.pl",
+        "bmw-connecteddrive.pt",
+        "bmw-connecteddrive.ro",
+        "bmw-connecteddrive.ru",
+        "bmw-connecteddrive.se",
+        "bmw-connecteddrive.sg",
+        "bmw-connecteddrive.si",
+        "bmw-connecteddrive.sk",
+        "bmw-connecteddrive.tw",
+        "bmw-corporate-sales.com",
+        "bmw-diplomatic-sales.com",
+        "bmw-driving-center.co.kr",
+        "bmw-drivingexperience.com",
+        "bmw-dubai.com",
+        "bmw-eg.com",
+        "bmw-fleet.net",
+        "bmw-ghana.com",
+        "bmw-golfsport.com",
+        "bmw-group.com",
+        "bmw-group.net",
+        "bmw-grouparchiv.de",
+        "bmw-grouparchives.com",
+        "bmw-gta.ca",
+        "bmw-i-pure-impulse.com",
+        "bmw-i.jp",
+        "bmw-int1.com",
+        "bmw-iraq.com",
+        "bmw-jordan.com",
+        "bmw-konzernarchiv.de",
+        "bmw-ksa.com",
+        "bmw-kuwait.com",
+        "bmw-lao.la",
+        "bmw-lebanon.com",
+        "bmw-m-safetycar.com",
+        "bmw-mdrivetour.com",
+        "bmw-military-sales.com",
+        "bmw-motorcycle.com",
+        "bmw-motorsport.com",
+        "bmw-mountains.com",
+        "bmw-museum.com",
+        "bmw-museum.net",
+        "bmw-nigeria.com",
+        "bmw-oman.com",
+        "bmw-ottawa.ca",
+        "bmw-pakistan.com",
+        "bmw-plant-munich.com",
+        "bmw-pma.com.sg",
+        "bmw-powertrain.com",
+        "bmw-product-highlights.com",
+        "bmw-qatar.com",
+        "bmw-routes.com",
+        "bmw-rp.com",
+        "bmw-rrdays.com",
+        "bmw-saudiarabia.com",
+        "bmw-security-vehicles.com",
+        "bmw-special-sales.com",
+        "bmw-sports.com",
+        "bmw-sudan.com",
+        "bmw-tahiti.com",
+        "bmw-tunisia.com",
+        "bmw-vancouver.ca",
+        "bmw-voli.me",
+        "bmw-welt.net",
+        "bmw-welt.tv",
+        "bmw-werk-berlin.de",
+        "bmw-world.com",
+        "bmw-world.net",
+        "bmw-world.tv",
+        "bmw-worldfinal.com",
+        "bmw-yachtsport.com",
+        "bmw-yeg.ca",
+        "bmw-yemen.com",
+        "bmw.am",
+        "bmw.az",
+        "bmw.ba",
+        "bmw.bb",
+        "bmw.bm",
+        "bmw.bs",
+        "bmw.by",
+        "bmw.cc",
+        "bmw.cl",
+        "bmw.co.ao",
+        "bmw.co.cr",
+        "bmw.co.il",
+        "bmw.co.ke",
+        "bmw.com.bd",
+        "bmw.com.bn",
+        "bmw.com.bo",
+        "bmw.com.co",
+        "bmw.com.cy",
+        "bmw.com.do",
+        "bmw.com.ec",
+        "bmw.com.ge",
+        "bmw.com.gt",
+        "bmw.com.kh",
+        "bmw.com.ky",
+        "bmw.com.mk",
+        "bmw.com.mo",
+        "bmw.com.ni",
+        "bmw.com.pa",
+        "bmw.com.pe",
+        "bmw.com.ph",
+        "bmw.com.py",
+        "bmw.com.sv",
+        "bmw.com.tr",
+        "bmw.com.tw",
+        "bmw.com.uy",
+        "bmw.com.ve",
+        "bmw.cw",
+        "bmw.dz",
+        "bmw.ee",
+        "bmw.gp",
+        "bmw.hn",
+        "bmw.hr",
+        "bmw.ht",
+        "bmw.is",
+        "bmw.kg",
+        "bmw.kz",
+        "bmw.lc",
+        "bmw.lk",
+        "bmw.lt",
+        "bmw.lu",
+        "bmw.lv",
+        "bmw.ly",
+        "bmw.ma",
+        "bmw.md",
+        "bmw.mn",
+        "bmw.mq",
+        "bmw.mu",
+        "bmw.nc",
+        "bmw.ps",
+        "bmw.re",
+        "bmw.rs",
+        "bmw.sn",
+        "bmw.tm",
+        "bmw.tt",
+        "bmw.ua",
+        "bmw.uz",
+        "bmw.vn",
+        "bmwarchiv.at",
+        "bmwarchiv.de",
+        "bmwartjourney.com",
+        "bmwasia.com",
+        "bmwauslieferungszentrum.com",
+        "bmwbikes.com",
+        "bmwbkk.de",
+        "bmwccrc.ca",
+        "bmwcenternet.com",
+        "bmwchampionship.com",
+        "bmwchampionshipusa.com",
+        "bmwcharitygolf.com",
+        "bmwcitychallenge.com",
+        "bmwclassic.com",
+        "bmwcolorado.com",
+        "bmwconnecteddrive.com",
+        "bmwcustomapparel.com",
+        "bmwdcsnet.net",
+        "bmwdealercareers.com",
+        "bmwdealerdirect.com",
+        "bmwdelawarevalley.com",
+        "bmwfilms.com",
+        "bmwgroup-classic-heart.com",
+        "bmwgroup-gaad.com",
+        "bmwgroup-plants.com",
+        "bmwgroup-posdigital.com",
+        "bmwgroup.at",
+        "bmwgroup.net",
+        "bmwgroupclassic.com",
+        "bmwgroupdirect.com",
+        "bmwgroupfs.com",
+        "bmwgroupinfobahn.com",
+        "bmwgroupna.com",
+        "bmwhk.com",
+        "bmwi.ca",
+        "bmwi.jp",
+        "bmwjamaica.com",
+        "bmwlat.com",
+        "bmwlifestyle.ca",
+        "bmwm.com",
+        "bmwmagazine.com",
+        "bmwmagazine.de",
+        "bmwmass.com",
+        "bmwmass.net",
+        "bmwmc.net",
+        "bmwmontreal.ca",
+        "bmwmotorcycleusa.com",
+        "bmwmotorrad.co.kr",
+        "bmwmotorrad.com.au",
+        "bmwmotorradhk.com",
+        "bmwmotorshowblog.com",
+        "bmwmotorsport.com",
+        "bmwmperformance.com",
+        "bmwmuseum.net",
+        "bmwmyanmar.com",
+        "bmwofannapolis.com",
+        "bmwofcentralpa.com",
+        "bmwoftulsa.com",
+        "bmwondemandusa.com",
+        "bmworegon.com",
+        "bmwperformancecenter.com",
+        "bmwpittsburgh.com",
+        "bmwproductnews.com",
+        "bmwsafari.com",
+        "bmwsfl.com",
+        "bmwsfl.net",
+        "bmwshop.ca",
+        "bmwspecialoffers.ca",
+        "bmwsports.com",
+        "bmwstartupgarage.com",
+        "bmwstep.com",
+        "bmwstepconnections.com",
+        "bmwsummerschool.com",
+        "bmwtampabay.com",
+        "bmwusaservice.com",
+        "bmwusatires.com",
+        "bmwusfactory.com",
+        "bmwusrideracademy.com",
+        "bmwvalueservice.com",
+        "bmwwholesaleconnect.com",
+        "bmwworld.com",
+        "bmwworld.net",
+        "bmwworld.tv",
+        "bmwzentrum.com",
+        "brand-protection-team.com",
+        "cencoastbmw.com",
+        "chargenow.com",
+        "chargenowusa.com",
+        "chicagolandbmw.com",
+        "connected-drive.com",
+        "daytonbmw.com",
+        "dealerspeed.net",
+        "desertbmw.com",
+        "dreambmw.ca",
+        "electricluxury.com",
+        "grupobmw.com",
+        "guambmw.com",
+        "hackthedrive.com",
+        "hawaiibmw.com",
+        "iaablog.com",
+        "lasvegasbmw.com",
+        "m-power.com",
+        "minneapolisbmw.com",
+        "minneapolisbmw.net",
+        "motorshowblog.com",
+        "mybmw.ca",
+        "mybmw.com",
+        "newhampshirebmw.com",
+        "nmbmw.com",
+        "ocbmwdealers.com",
+        "offresspecialesbmw.ca",
+        "park-now.com",
+        "parkinfo.com",
+        "pdxbmw.com",
+        "phxbmw.com",
+        "pre-bmwgroup.jobs",
+        "premiumfs.de",
+        "pugetsoundbmw.com",
+        "rentaride.com",
+        "rentaride.de",
+        "rhodeislandbmw.com",
+        "rolls-roycecullinan.com",
+        "rolls-roycemotorcarsna.com",
+        "rrtis.com",
+        "sdcountybmw.com",
+        "shopbmwmotorcycles.com",
+        "shopbmwusa.com",
+        "socalbmw.com",
+        "spiritofecstasy.com",
+        "stlouisbmw.net",
+        "the-m-festival.com",
+        "tristatebmw.com",
+        "vancouverbmwretailers.ca",
+        "washingtondcbmw.com"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "已确认集团车队业务，仍需核对该地区域名与实际经营方。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.alphabet.com/"
+      ],
+      "values": [
+        "alphabet.asia",
+        "alphabet.at",
+        "alphabet.be",
+        "alphabet.biz",
+        "alphabet.ch",
+        "alphabet.co.hu",
+        "alphabet.co.uk",
+        "alphabet.co.za",
+        "alphabet.com.es",
+        "alphabet.com.lv",
+        "alphabet.com.mx",
+        "alphabet.com.pl",
+        "alphabet.com.pt",
+        "alphabet.cz",
+        "alphabet.de",
+        "alphabet.es",
+        "alphabet.eu",
+        "alphabet.fr",
+        "alphabet.info",
+        "alphabet.jp",
+        "alphabet.lt",
+        "alphabet.lu",
+        "alphabet.lv",
+        "alphabet.mx",
+        "alphabet.no",
+        "alphabet.org.uk",
+        "alphabet.pl",
+        "alphabet.pt",
+        "alphabet.uk",
+        "alphabet.us",
+        "alphabetfinance.net"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "未确认该地区或活动域名。暂不按 Motorrad 站点命名推断。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bmw-motorrad.com/en/home.html"
+      ],
+      "values": [
+        "bmw-motorrad-abudhabi.com",
+        "bmw-motorrad-authorities.com",
+        "bmw-motorrad-dubai.com",
+        "bmw-motorrad-motorsport.com",
+        "bmw-motorrad-now-or-never.com",
+        "bmw-motorrad-service-inclusive.com",
+        "bmw-motorrad-test-ride.com",
+        "bmw-motorrad.be",
+        "bmw-motorrad.ca",
+        "bmw-motorrad.ch",
+        "bmw-motorrad.co.za",
+        "bmw-motorrad.dz",
+        "bmw-motorrad.ma",
+        "bmw-motorrad.tw",
+        "bmw-motorrad.ua"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "excluded",
+      "reason": "IANA 登记可确认顶级域管理方。整段匹配超出已核实的业务范围。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.iana.org/domains/root/db/bmw.html"
+      ],
+      "values": [
+        "bmw"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [
+        "cn"
+      ],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.miniusa.com/",
+        "https://www.bmw.com.cn/",
+        "https://www.press.bmwgroup.com/global"
+      ],
+      "values": [
+        "bmw.com.cn"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [
+        "cn"
+      ],
+      "decision": "deferred",
+      "reason": "已确认集团车队业务，仍需核对该地区域名与实际经营方。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.alphabet.com/"
+      ],
+      "values": [
+        "alphabet.com.cn",
+        "alphabet.net.cn"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "mini",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "MINI 加拿大官网、帮助与登录入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.mini.ca/"
+      ],
+      "values": [
+        "mini.ca"
+      ],
+      "hosts": [
+        "faq.mini.ca",
+        "mini.ca",
+        "securelogin.mini.ca",
+        "www.mini.ca"
+      ],
+      "route": "MINI"
+    },
+    {
+      "brand": "BMW",
+      "source": "mini",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "MINI 地区官网，同时纳入 BMW。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.mini.co.uk/"
+      ],
+      "values": [
+        "mini.co.uk"
+      ],
+      "hosts": [
+        "configure.mini.co.uk",
+        "www.mini.co.uk"
+      ],
+      "route": "MINI"
+    },
+    {
+      "brand": "BMW",
+      "source": "mini",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "MINI 地区官网，同时纳入 BMW。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.mini.de/"
+      ],
+      "values": [
+        "mini.de"
+      ],
+      "hosts": [
+        "www.mini.de"
+      ],
+      "route": "MINI"
+    },
+    {
+      "brand": "BMW",
+      "source": "mini",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.miniusa.com/",
+        "https://www.bmw.com.cn/",
+        "https://www.press.bmwgroup.com/global"
+      ],
+      "values": [
+        "mini.com",
+        "miniusa.com"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "mini",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "covered",
+      "reason": "MINI 与 BMW 已通过 mini.com 覆盖该主机及子域。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.mini.com/"
+      ],
+      "values": [
+        "yours-customised.mini.com"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "mini",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "MINI 站点、经销商或活动归属待核实。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [],
+      "values": [
+        "4myminicard.com",
+        "aboutyourmini.com",
+        "atlantaminidealers.com",
+        "greatergothammini.com",
+        "midatlanticbmwmotorcycles.com",
+        "mini-abudhabi.com",
+        "mini-antilles.fr",
+        "mini-bahrain.com",
+        "mini-bosnia.com",
+        "mini-clubs-international.com",
+        "mini-connected.at",
+        "mini-connected.be",
+        "mini-connected.ch",
+        "mini-connected.co.uk",
+        "mini-connected.com",
+        "mini-connected.cz",
+        "mini-connected.de",
+        "mini-connected.dk",
+        "mini-connected.ee",
+        "mini-connected.es",
+        "mini-connected.fi",
+        "mini-connected.fr",
+        "mini-connected.ie",
+        "mini-connected.it",
+        "mini-connected.lt",
+        "mini-connected.lu",
+        "mini-connected.lv",
+        "mini-connected.nl",
+        "mini-connected.no",
+        "mini-connected.pl",
+        "mini-connected.pt",
+        "mini-connected.se",
+        "mini-corporate-sales.com",
+        "mini-coupe.ca",
+        "mini-dubai.com",
+        "mini-e.com",
+        "mini-egypt.com",
+        "mini-georgia.com",
+        "mini-grouparchiv.de",
+        "mini-grouparchive.com",
+        "mini-jordan.com",
+        "mini-ksa.com",
+        "mini-kuwait.com",
+        "mini-lebanon.com",
+        "mini-me.com",
+        "mini-oman.com",
+        "mini-qatar.com",
+        "mini-srilanka.com",
+        "mini-stjohns.ca",
+        "mini-stjohns.com",
+        "mini-tahiti.com",
+        "mini-vietnam.com",
+        "mini-windsor.ca",
+        "mini-windsor.com",
+        "mini.am",
+        "mini.at",
+        "mini.be",
+        "mini.bg",
+        "mini.by",
+        "mini.cc",
+        "mini.ch",
+        "mini.cl",
+        "mini.co.cr",
+        "mini.co.id",
+        "mini.co.il",
+        "mini.co.kr",
+        "mini.co.me",
+        "mini.co.th",
+        "mini.co.za",
+        "mini.com.ar",
+        "mini.com.bn",
+        "mini.com.br",
+        "mini.com.co",
+        "mini.com.cy",
+        "mini.com.do",
+        "mini.com.ec",
+        "mini.com.gr",
+        "mini.com.gt",
+        "mini.com.hr",
+        "mini.com.mk",
+        "mini.com.mo",
+        "mini.com.mt",
+        "mini.com.mx",
+        "mini.com.pa",
+        "mini.com.pe",
+        "mini.com.ph",
+        "mini.com.pl",
+        "mini.com.py",
+        "mini.com.sg",
+        "mini.com.tr",
+        "mini.com.tw",
+        "mini.com.uy",
+        "mini.cz",
+        "mini.dk",
+        "mini.dz",
+        "mini.es",
+        "mini.fi",
+        "mini.fr",
+        "mini.gp",
+        "mini.hu",
+        "mini.ie",
+        "mini.in",
+        "mini.is",
+        "mini.it",
+        "mini.jp",
+        "mini.kz",
+        "mini.lu",
+        "mini.ma",
+        "mini.md",
+        "mini.mq",
+        "mini.mu",
+        "mini.my",
+        "mini.nc",
+        "mini.nl",
+        "mini.no",
+        "mini.pt",
+        "mini.re",
+        "mini.ro",
+        "mini.rs",
+        "mini.ru",
+        "mini.se",
+        "mini.si",
+        "mini.sk",
+        "mini.tm",
+        "mini.tn",
+        "mini.ua",
+        "mini101.ca",
+        "miniargentina.com",
+        "minibrossard.ca",
+        "minibrossard.com",
+        "minicanada.ca",
+        "minicaribbean.com",
+        "miniccrc.ca",
+        "minicooper.ca",
+        "minidealer.com",
+        "minidealernet.com",
+        "minidowntown.ca",
+        "minidowntown.com",
+        "minidrivingexperienceusa.com",
+        "minidurham.ca",
+        "minidurham.com",
+        "minie.com",
+        "minifs.com",
+        "minigeorgian.ca",
+        "minigrandriver.com",
+        "minihalifax.ca",
+        "minihalifax.com",
+        "minihk.com",
+        "miniinvasion.ca",
+        "miniitalianjob.com",
+        "minikelowna.ca",
+        "minikelowna.com",
+        "minilangley.ca",
+        "minilangley.com",
+        "minilat.com",
+        "minilaval.ca",
+        "minilaval.com",
+        "minilondon.ca",
+        "minilondon.co",
+        "minimarkham.ca",
+        "minimarkham.com",
+        "minimoncton.ca",
+        "minimoncton.com",
+        "minimontrealcentre.ca",
+        "minimontroyal.ca",
+        "minimontroyal.com",
+        "minimotoringrewards.com",
+        "minimotoringschool.com",
+        "minimotorsport.com",
+        "mininanaimo.ca",
+        "mininanaimo.com",
+        "minioakville.com",
+        "miniofmonrovia.com",
+        "minipetfriendly.com",
+        "minirichmond.ca",
+        "minirichmond.com",
+        "minisaskatoon.ca",
+        "minisaskatoon.com",
+        "minishop.ca",
+        "minispace.com",
+        "minispecialoffers.ca",
+        "minispygear.com",
+        "ministcatharines.ca",
+        "ministeagathe.com",
+        "ministjohns.ca",
+        "minitakesthestates.com",
+        "minitoronto.ca",
+        "minitroisrivieres.ca",
+        "miniusaservice.com",
+        "miniusatires.com",
+        "minivalueservice.com",
+        "minivancouver.ca",
+        "minivaughanwest.ca",
+        "minivaughanwest.com",
+        "minivictoria.ca",
+        "minivictoria.com",
+        "minivilledequebec.ca",
+        "minivilledequebec.com",
+        "miniwholesaleconnect.com",
+        "miniwidget.ca",
+        "miniwindsor.com",
+        "miniworkshop.com",
+        "miniyaletown.ca",
+        "pugetsoundmini.com",
+        "shopminiusa.com",
+        "southfloridamini.com",
+        "trmini.com",
+        "troisrivieresmini.com"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "mini",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "excluded",
+      "reason": "IANA 登记可确认顶级域管理方。整段匹配超出已核实的业务范围。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.iana.org/domains/root/db/mini.html"
+      ],
+      "values": [
+        "mini"
+      ]
+    },
+    {
+      "brand": "Blender",
+      "source": "blender",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://docs.blender.org/"
+      ],
+      "values": [
+        "blender.org"
+      ]
+    },
+    {
+      "brand": "Blender",
+      "source": "blender",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "作品归属已确认，尚需确认历史独立站的现行用途。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://studio.blender.org/films/"
+      ],
+      "values": [
+        "bigbuckbunny.org",
+        "elephantsdream.org"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "Firestone 北美轮胎站和加拿大站，按官网列出的入口收录。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.firestonetire.com/"
+      ],
+      "values": [
+        "firestonetire.ca",
+        "firestonetire.com"
+      ],
+      "hosts": [
+        "www.firestonetire.ca",
+        "www.firestonetire.com"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "普利司通亚太官网及新加坡站入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bridgestone-asiapacific.com/"
+      ],
+      "values": [
+        "bridgestone-asiapacific.com",
+        "bridgestone.com.sg"
+      ],
+      "hosts": [
+        "www.bridgestone-asiapacific.com",
+        "www.bridgestone.com.sg"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "普利司通北美官网列出的汽车养护门店品牌入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://commercial.bridgestone.com/en-us/who-we-are/about-our-brands/bandag",
+        "https://www.bridgestonetire.com/"
+      ],
+      "values": [
+        "firestonecompleteautocare.com",
+        "hibdontire.com",
+        "tiresplus.com",
+        "wheelworks.net"
+      ],
+      "hosts": [
+        "www.firestonecompleteautocare.com",
+        "www.hibdontire.com",
+        "www.tiresplus.com",
+        "www.wheelworks.net"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "普利司通地区目录和拉美轮胎站列出的当地入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://tires.bridgestone.com.br/pt-br/inicio",
+        "https://tires.bridgestone.com.mx/es-mx/inicio",
+        "https://www.bridgestone.com/products/off_the_road/contact/"
+      ],
+      "values": [
+        "bridgestone.cl",
+        "bridgestone.co.cr",
+        "bridgestone.com.ar",
+        "bridgestone.com.br",
+        "bridgestone.com.co",
+        "bridgestone.com.mx"
+      ],
+      "hosts": [
+        "commercial.bridgestone.com.br",
+        "commercial.bridgestone.com.mx",
+        "tires.bridgestone.cl",
+        "tires.bridgestone.co.cr",
+        "tires.bridgestone.com.ar",
+        "tires.bridgestone.com.br",
+        "tires.bridgestone.com.co",
+        "tires.bridgestone.com.mx",
+        "www.bridgestone.cl",
+        "www.bridgestone.com.br",
+        "www.bridgestone.com.mx"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "普利司通集团工程轮胎联系页列出的地区入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bridgestone.com/products/off_the_road/contact/"
+      ],
+      "values": [
+        "bridgestone-korea.co.kr",
+        "bridgestone.co.id",
+        "bridgestone.co.in",
+        "bridgestone.co.th",
+        "bridgestoneamericas.com",
+        "bridgestonetire.com",
+        "bridgestonetyre.com.my",
+        "firestone.com.ar"
+      ],
+      "hosts": [
+        "www.bridgestone-korea.co.kr",
+        "www.bridgestone.co.id",
+        "www.bridgestone.co.in",
+        "www.bridgestone.co.th",
+        "www.bridgestoneamericas.com",
+        "www.bridgestonetire.com",
+        "www.bridgestonetyre.com.my",
+        "www.firestone.com.ar"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bridgestone.com/",
+        "https://www.bridgestone.co.jp/"
+      ],
+      "values": [
+        "bridgestone.co.jp",
+        "bridgestone.com"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "待核对零售、轮胎品牌或合作业务的实际运营方。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bridgestone.com/products/off_the_road/contact/"
+      ],
+      "values": [
+        "bandag.cc",
+        "bandag.com",
+        "bastropfirestone.com",
+        "blizzak-juken.jp",
+        "bookmybridgestonetyre.com",
+        "bridgestone-bandag.com",
+        "bridgestone-brand.com",
+        "bridgestone-business-service.jp",
+        "bridgestone-plt-eng.com",
+        "bridgestone-tac-oman.com",
+        "bridgestonearena.com",
+        "bridgestonecntc.com",
+        "bridgestonecomercial.com.ar",
+        "bridgestonegz.com",
+        "bridgestonela.com",
+        "bridgestonemarketing.com",
+        "bridgestonemerchandise.com",
+        "bridgestonenationalfleet.com",
+        "bridgestoneperformance.com",
+        "bridgestoneperformancemedia.net",
+        "bridgestonerapiddelivery.com",
+        "bridgestonesyb.com",
+        "bridgestonevan.com",
+        "bridgestonewx.com",
+        "bs-adreview.com",
+        "bsw.co.jp",
+        "bsw.jp",
+        "crossfitfirestone.com",
+        "daytontrucktires.com",
+        "ecoforme.jp",
+        "firestonebpco.com",
+        "firestonecomercial.com.ar",
+        "firestonecomercial.com.br",
+        "firestonedrivestore.com",
+        "firestoneip.com",
+        "firestonerewards.com",
+        "gcrtires.com",
+        "jsbridgestone.com",
+        "menshin-channel.com",
+        "monitrix.net",
+        "mr-tireman.jp",
+        "mybridgestoneeducation.com",
+        "playz.jp",
+        "potenza.jp",
+        "prodrive-japan.com",
+        "store-bridgestonesports.com",
+        "thetread.com"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "excluded",
+      "reason": "IANA 登记可确认顶级域管理方。整段匹配超出已核实的业务范围。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.iana.org/domains/root/db/bridgestone.html"
+      ],
+      "values": [
+        "bridgestone"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "excluded",
+      "reason": "Nokian Tyres 单独经营。现有公司资料不足以把该品牌并入普利司通。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.nokiantyres.com/company/about-us/"
+      ],
+      "values": [
+        "nokiantyres.com"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [
+        "cn"
+      ],
+      "decision": "approved",
+      "reason": "普利司通中国站。集团联系页列出中国公司网址。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bridgestone.com/products/off_the_road/contact/",
+        "https://www.bridgestone.com.cn/aboutbridgestone/introduce/01.html"
+      ],
+      "values": [
+        "bridgestone.com.cn"
+      ],
+      "hosts": [
+        "www.bridgestone.com.cn"
+      ],
+      "route": "mainland"
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [
+        "cn"
+      ],
+      "decision": "deferred",
+      "reason": "缺少该主机服务中国大陆的依据。暂不加入品牌或直连。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [],
+      "values": [
+        "bridgestone.cn"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [
+        "cn"
+      ],
+      "decision": "excluded",
+      "reason": "Nokian Tyres 单独经营。现有公司资料不足以把该品牌并入普利司通。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.nokiantyres.com/company/about-us/"
+      ],
+      "values": [
+        "nokiantyres.cn"
+      ]
+    },
+    {
+      "brand": "Intuit",
+      "source": "intuit",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.intuit.com/",
+        "https://turbotax.intuit.com/",
+        "https://www.turbotax.com/",
+        "https://developer.intuit.com/docs/api/accounting/account",
+        "https://www.intuitbenefits.com/",
+        "https://www.proseries.com/",
+        "https://github.com/intuit/qb-animation-library/blob/5f5b80657dcaf836ebaa60b83e708066c947cbe7/README.md"
+      ],
+      "values": [
+        "creditkarma.com",
+        "intuit.ca",
+        "intuit.com",
+        "intuitbenefits.com",
+        "intuitcdn.net",
+        "mailchimp.com",
+        "proseries.com",
+        "quickbooks.com",
+        "turbotax.com"
+      ]
+    },
+    {
+      "brand": "Intuit",
+      "source": "intuit",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "Intuit 的历史公告提到此地址，尚缺当前支付入口的证据。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://investors.intuit.com/news-events/press-releases/detail/767/new-quickbooks-point-of-sale-goes-mobile-with-gopayment"
+      ],
+      "values": [
+        "gopayment.com"
+      ]
+    },
+    {
+      "brand": "Intuit",
+      "source": "intuit",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "待核对支付、产品或地区服务的实际入口。暂不分配金融线路。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [],
+      "values": [
+        "gopayments.com",
+        "intuit-gopayment.com",
+        "intuit.co.uk",
+        "intuit.com.au",
+        "intuit.fr",
+        "intuitaffiliate.com",
+        "intuitfullservicepayroll.com",
+        "intuitinnovationday.com",
+        "intuitlabs.com",
+        "intuitpayments.com",
+        "myproseries.com",
+        "payroll.com",
+        "quickbook.com.br",
+        "quickbooks.co.uk",
+        "quickbooks.co.za",
+        "quickbooks.com.au",
+        "quickbooks.com.br",
+        "quickbooks.fr",
+        "quickbooks.in",
+        "quickbooks2000.com",
+        "quickbooksenligne.ca",
+        "quickbooksgetconnected.co.za",
+        "quickbooksonline.com",
+        "turbo.com"
+      ]
+    },
+    {
+      "brand": "Intuit",
+      "source": "intuit",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "excluded",
+      "reason": "IANA 登记可确认顶级域管理方。整段匹配超出已核实的业务范围。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.iana.org/domains/root/db/intuit.html"
+      ],
+      "values": [
+        "intuit"
+      ]
+    },
+    {
+      "brand": "Kakao",
+      "source": "kakao",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "Kakao Healthcare 官网列出的健康服务入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.kakaohealthcare.com/"
+      ],
+      "values": [
+        "karechat.ai",
+        "pastahealth.com"
+      ],
+      "hosts": [
+        "connect.pastahealth.com",
+        "pastahealth.com",
+        "www.karechat.ai"
+      ]
+    },
+    {
+      "brand": "Kakao",
+      "source": "kakao",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.kakaocorp.com/page/service/service",
+        "https://www.kakaoenterprise.com/",
+        "https://www.kakaobank.com/",
+        "https://www.kakaopay.com/",
+        "https://www.kakaogamescorp.com/",
+        "https://www.melon.com/",
+        "https://developers.kakao.com/docs/en/reference/firewall",
+        "https://www.kakaomobility.com/",
+        "https://www.kakaohealthcare.com/",
+        "https://www.kakaoinvestment.com/",
+        "https://www.kakaopiccoma.com/",
+        "https://kakaostyle.com/",
+        "https://www.kakaopaysec.com/",
+        "https://www.kakaovx.com/"
+      ],
+      "values": [
+        "daum.net",
+        "daumcdn.net",
+        "kakao.com",
+        "kakaobank.com",
+        "kakaocdn.net",
+        "kakaocloud.com",
+        "kakaocorp.com",
+        "kakaoent.com",
+        "kakaoenterprise.com",
+        "kakaogamescorp.com",
+        "kakaohealthcare.com",
+        "kakaoilaas.com",
+        "kakaoinvestment.com",
+        "kakaomobility.com",
+        "kakaopay.com",
+        "kakaopaysec.com",
+        "kakaopiccoma.com",
+        "kakaostyle.com",
+        "kakaovx.com",
+        "melon.com"
+      ]
+    },
+    {
+      "brand": "Kakao",
+      "source": "kakao",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "需核实当前集团关系和具体服务入口。暂不按产品名分流。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [],
+      "values": [
+        "1thek.com",
+        "antenna.co.kr",
+        "awesomeent.co.kr",
+        "bhent.co.kr",
+        "daumkakao.io",
+        "daumpcbang.com",
+        "dolphiners.com",
+        "fashionbykakao.com",
+        "gleline.com",
+        "istent.co.kr",
+        "jwide.co.kr",
+        "kakao.co.kr",
+        "kakao.vc",
+        "kakaobank.io",
+        "kakaobankcontent.com",
+        "kakaobrain.com",
+        "kakaotalk.jp",
+        "kgslb.com",
+        "kpinsurances.com",
+        "krosspictures.com",
+        "lionhearts.co.kr",
+        "logosfilm.co.kr",
+        "megamon.co.kr",
+        "metabora.io",
+        "msoopent.com",
+        "onkakao.net",
+        "ootbstudio.co.kr",
+        "posty.kr",
+        "sena.co.kr",
+        "shownote.com",
+        "starship-ent.com",
+        "stuidok110.com",
+        "vastenm.com",
+        "zipcine.com"
+      ]
+    },
+    {
+      "brand": "Kakao",
+      "source": "kakao",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "limited",
+      "reason": "Kakao Style 引用的静态资源主机已收录，未扩大到其他业务。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://kakaostyle.com/"
+      ],
+      "values": [
+        "zigzag.kr"
+      ]
+    },
+    {
+      "brand": "Khan Academy",
+      "source": "khanacademy",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://github.com/Khan/perseus/blob/091a0a598898d27a49498c4693eb68f683b57edd/packages/perseus-editor/src/widgets/image-editor/components/image-url-input.tsx",
+        "https://github.com/Khan/live-editor/blob/a994de841d1e3dc9d956cb2d0b5c851b11d04aee/demos/simple/test-audio.json"
+      ],
+      "values": [
+        "kastatic.org",
+        "khanacademy.org"
+      ]
+    },
+    {
+      "brand": "Logitech",
+      "source": "logitech",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.logitech.com/",
+        "https://www.logitechg.com/",
+        "https://www.logi.com/",
+        "https://www.logicool.co.jp/",
+        "https://www.logitech.com/en-us/change-location",
+        "https://www.logitech.com.cn/zh-cn",
+        "https://www.logitechg.com.cn/zh-cn"
+      ],
+      "values": [
+        "logi.com",
+        "logicool.co.jp",
+        "logitech.com",
+        "logitech.com.cn",
+        "logitechg.com",
+        "logitechg.com.cn"
+      ]
+    },
+    {
+      "brand": "Logitech",
+      "source": "logitech",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "已核对上游范围，尚缺能确认该域名当前用途的官方资料。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [],
+      "values": [
+        "logicoolg.com",
+        "logitech.biz",
+        "logitech.fr",
+        "logitech.io",
+        "logitechg.fr",
+        "worldsfastestgamer.net"
+      ]
+    },
+    {
+      "brand": "Logitech",
+      "source": "logitech",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "缺少该主机服务中国大陆的依据。暂不加入品牌或直连。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [],
+      "values": [
+        "logitechio.com.cn"
+      ]
+    },
+    {
+      "brand": "Pearson",
+      "source": "pearson",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "Pearson Places 教育资源入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.pearsonplaces.com.au/"
+      ],
+      "values": [
+        "pearsonplaces.com.au"
+      ],
+      "hosts": [
+        "www.pearsonplaces.com.au"
+      ]
+    },
+    {
+      "brand": "Pearson",
+      "source": "pearson",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "培生官网指向 Connections Education。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.pearson.com/en-ca.html"
+      ],
+      "values": [
+        "connectionseducation.com"
+      ],
+      "hosts": [
+        "www.connectionseducation.com"
+      ]
+    },
+    {
+      "brand": "Pearson",
+      "source": "pearson",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "培生小学课程登录指南列出的入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.pearson.com/uk/content/dam/one-dot-com/one-dot-com/uk/documents/ParentalEngagement/Documents/A1831_AL_Primary_guide.pdf",
+        "https://www.activelearnprimary.co.uk/"
+      ],
+      "values": [
+        "activelearnprimary.co.uk"
+      ],
+      "hosts": [
+        "www.activelearnprimary.co.uk"
+      ]
+    },
+    {
+      "brand": "Pearson",
+      "source": "pearson",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "培生教材列出的 ActiveBook 服务入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/secondary-curriculum/international-gcse/science/International-GCSE-Human-Biology-Student-Book-sample.pdf",
+        "https://www.pearsonactivelearn.com/"
+      ],
+      "values": [
+        "pearsonactivelearn.com"
+      ],
+      "hosts": [
+        "www.pearsonactivelearn.com"
+      ]
+    },
+    {
+      "brand": "Pearson",
+      "source": "pearson",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "培生香港官网引用的教材应用入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.pearson.com.hk/"
+      ],
+      "values": [
+        "ilongman.com"
+      ],
+      "hosts": [
+        "apps.ilongman.com"
+      ]
+    },
+    {
+      "brand": "Pearson",
+      "source": "pearson",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.pearson.com/en-gb.html",
+        "https://www.pearson.com.cn/About/LegalNotice",
+        "https://www.pearsonvue.com/",
+        "https://www.pearsonassessments.com/",
+        "https://www.pearsonpte.com/",
+        "https://www.pearson.com/en-us/schools.html",
+        "https://www.pearsonclinical.com.au/",
+        "https://www.pearsonclinical.ca/",
+        "https://www.connectionsacademy.com/",
+        "https://www.pearson.com.au/",
+        "https://www.pearson.fr/",
+        "https://www.pearsonhighered.com/",
+        "https://www.pearsonclinical.fr/",
+        "https://www.pearsonclinical.de/",
+        "https://www.pearsonclinical.nl/",
+        "https://www.pearsonclinical.es/",
+        "https://www.pearsonclinical.in/",
+        "https://www.talentlens.com/",
+        "https://www.pearsonclinical.be/",
+        "https://www.pearsonclinical.dk/",
+        "https://www.pearsonclinical.no/",
+        "https://www.pearsonclinical.se/",
+        "https://www.pearsonclinical.eu/",
+        "https://www.pearsoned.co.nz/",
+        "https://www.pearson.pl/",
+        "https://www.pearson.com.hk/",
+        "https://www.pearsonelt.com/",
+        "https://www.pearsonassessment.de/",
+        "https://www.pearsonassessment.fr/",
+        "https://www.pearsonassessment.be/",
+        "https://www.pearsonassessment.dk/",
+        "https://www.pearsonassessment.no/",
+        "https://www.pearsonassessment.se/"
+      ],
+      "values": [
+        "connectionsacademy.com",
+        "pearson-intl.com",
+        "pearson.com",
+        "pearson.com.au",
+        "pearson.com.hk",
+        "pearson.fr",
+        "pearson.pl",
+        "pearsonassessment.be",
+        "pearsonassessment.de",
+        "pearsonassessment.dk",
+        "pearsonassessment.fr",
+        "pearsonassessment.no",
+        "pearsonassessment.se",
+        "pearsonassessments.com",
+        "pearsonclinical.be",
+        "pearsonclinical.ca",
+        "pearsonclinical.co.uk",
+        "pearsonclinical.com.au",
+        "pearsonclinical.de",
+        "pearsonclinical.dk",
+        "pearsonclinical.es",
+        "pearsonclinical.eu",
+        "pearsonclinical.fr",
+        "pearsonclinical.in",
+        "pearsonclinical.nl",
+        "pearsonclinical.no",
+        "pearsonclinical.se",
+        "pearsoned.co.nz",
+        "pearsonelt.com",
+        "pearsonhighered.com",
+        "pearsononlineacademy.com",
+        "pearsonschoolsandfecolleges.co.uk",
+        "pearsonvue.com",
+        "talentlens.com"
+      ]
+    },
+    {
+      "brand": "Pearson",
+      "source": "pearson",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "已核对上游范围，尚缺能确认该域名当前用途的官方资料。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [],
+      "values": [
+        "activelearnprimary.com.au",
+        "activeteachonline.com",
+        "addison-wesley.ch",
+        "adobepress.ch",
+        "btec.co.uk",
+        "ciscopress.ch",
+        "connectionslearning.com",
+        "dombosco.com.br",
+        "ecpa.fr",
+        "escapestudios.co.uk",
+        "integral7.com",
+        "internationalconnectionsacademy.com",
+        "longman.ch",
+        "mut.ch",
+        "myhelpinglab.com",
+        "mylogiclab.com",
+        "mypearson.com",
+        "mypearsonenglish.ch",
+        "mypearsonshop.com.mx",
+        "mypearsonshop.mx",
+        "mysocialworklab.com",
+        "netname.com.br",
+        "pearson-anaya.com",
+        "pearson-schule.ch",
+        "pearson-studium.ch",
+        "pearson.ch",
+        "pearson.co.in",
+        "pearson.com.uy",
+        "pearson.es",
+        "pearsonassessment.nl",
+        "pearsoncanada.ca",
+        "pearsoncmg.com",
+        "pearsoncred.com",
+        "pearsoned.com",
+        "pearsoneducacion.net",
+        "pearsoneducationbooks.com",
+        "pearsonelt.ch",
+        "pearsonenespanol.com",
+        "pearsoninstitute.ac.za",
+        "pearsonlongman.ch",
+        "pearsonperu.pe",
+        "pearsonvue.net",
+        "pobl-content.com",
+        "pvue1.com",
+        "pvue2.com",
+        "quatrum.com.br",
+        "stark-verlag.ch",
+        "themathsfactor.com",
+        "xn--pearsonenespaol-brb.com"
+      ]
+    },
+    {
+      "brand": "Pearson",
+      "source": "pearson",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "访问结果未能证实当前由培生运营，待核对地区业务。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [],
+      "values": [
+        "pearson.cl",
+        "pearson.co.jp",
+        "pearson.com.ar",
+        "pearsonclinical.com.br"
+      ]
+    },
+    {
+      "brand": "Pearson",
+      "source": "pearson",
+      "kind": "domain",
+      "attrs": [
+        "cn"
+      ],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.pearson.com/en-gb.html",
+        "https://www.pearson.com.cn/About/LegalNotice",
+        "https://www.pearsonvue.com/",
+        "https://www.pearsonassessments.com/",
+        "https://www.pearsonpte.com/",
+        "https://www.pearson.com/en-us/schools.html",
+        "https://www.pearsonclinical.com.au/",
+        "https://www.pearsonclinical.ca/",
+        "https://www.connectionsacademy.com/",
+        "https://www.pearson.com.au/",
+        "https://www.pearson.fr/",
+        "https://www.pearsonhighered.com/",
+        "https://www.pearsonclinical.fr/",
+        "https://www.pearsonclinical.de/",
+        "https://www.pearsonclinical.nl/",
+        "https://www.pearsonclinical.es/",
+        "https://www.pearsonclinical.in/",
+        "https://www.talentlens.com/",
+        "https://www.pearsonclinical.be/",
+        "https://www.pearsonclinical.dk/",
+        "https://www.pearsonclinical.no/",
+        "https://www.pearsonclinical.se/",
+        "https://www.pearsonclinical.eu/",
+        "https://www.pearsoned.co.nz/",
+        "https://www.pearson.pl/",
+        "https://www.pearson.com.hk/",
+        "https://www.pearsonelt.com/",
+        "https://www.pearsonassessment.de/",
+        "https://www.pearsonassessment.fr/",
+        "https://www.pearsonassessment.be/",
+        "https://www.pearsonassessment.dk/",
+        "https://www.pearsonassessment.no/",
+        "https://www.pearsonassessment.se/"
+      ],
+      "values": [
+        "pearson.com.cn"
+      ]
+    },
+    {
+      "brand": "Razer",
+      "source": "razer",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "Razer 官方产品页指向的 Respawn 站点。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.razer.com/respawn",
+        "https://www.respawnbyrazer.com/"
+      ],
+      "values": [
+        "respawnbyrazer.com"
+      ],
+      "hosts": [
+        "www.respawnbyrazer.com"
+      ]
+    },
+    {
+      "brand": "Razer",
+      "source": "razer",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "Razer 支持文档使用的短链接入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://gold.razer.com/pe/es/help",
+        "https://dl.razer.com/master-guides/RazerSynapse3/COREX-EN.pdf"
+      ],
+      "values": [
+        "rzr.to"
+      ],
+      "hosts": [
+        "rzr.to"
+      ]
+    },
+    {
+      "brand": "Razer",
+      "source": "razer",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.razer.com/",
+        "https://www.razerzone.com/",
+        "https://cn.razerzone.com/"
+      ],
+      "values": [
+        "razer.com"
+      ]
+    },
+    {
+      "brand": "Razer",
+      "source": "razer",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "已核对上游范围，尚缺能确认该域名当前用途的官方资料。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [],
+      "values": [
+        "razerofficial.com",
+        "razersupport.com",
+        "razerzone.jp"
+      ]
+    },
+    {
+      "brand": "Razer",
+      "source": "razer",
+      "kind": "domain",
+      "attrs": [
+        "cn"
+      ],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.razer.com/",
+        "https://www.razerzone.com/",
+        "https://cn.razerzone.com/"
+      ],
+      "values": [
+        "razerzone.com"
+      ]
+    },
+    {
+      "brand": "Razer",
+      "source": "razer",
+      "kind": "domain",
+      "attrs": [
+        "cn"
+      ],
+      "decision": "deferred",
+      "reason": "缺少该主机服务中国大陆的依据。暂不加入品牌或直连。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [],
+      "values": [
+        "razerapi.com",
+        "razersynapse.com"
+      ]
+    },
+    {
+      "brand": "Udemy",
+      "source": "udemy",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://api.github.com/orgs/udemy",
+        "https://github.com/v2fly/domain-list-community/blob/de0da556efcedcde5a4f8e8499207418de689981/data/udemy"
+      ],
+      "values": [
+        "udemy.com",
+        "udemycdn.com"
+      ]
+    },
+    {
+      "brand": "Vercel",
+      "source": "vercel",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "Vercel 官网提供的技能目录入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://vercel.com/"
+      ],
+      "values": [
+        "skills.sh"
+      ],
+      "hosts": [
+        "skills.sh"
+      ]
+    },
+    {
+      "brand": "Vercel",
+      "source": "vercel",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "Vercel 工具栏加载脚本及资源使用的主机。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://vercel.com/docs/vercel-toolbar/managing-toolbar"
+      ],
+      "values": [
+        "vercel.live"
+      ],
+      "hosts": [
+        "vercel.live"
+      ]
+    },
+    {
+      "brand": "Vercel",
+      "source": "vercel",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "Vercel 开发者文档链接的 AI SDK 站点。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://vercel.com/docs/ai-sdk",
+        "https://nextjs.org/"
+      ],
+      "values": [
+        "ai-sdk.dev"
+      ],
+      "hosts": [
+        "ai-sdk.dev"
+      ]
+    },
+    {
+      "brand": "Vercel",
+      "source": "vercel",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://vercel.com/",
+        "https://www.vercel-status.com/",
+        "https://nextjs.org/"
+      ],
+      "values": [
+        "nextjs.org",
+        "vercel-status.com"
+      ]
+    },
+    {
+      "brand": "Vercel",
+      "source": "vercel",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "尚未确认自用主机与客户业务的边界。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [],
+      "values": [
+        "err.sh",
+        "hyper.is",
+        "static.fun",
+        "title.sh",
+        "turborepo.org",
+        "vercel-dns.com",
+        "vercel.blog",
+        "vercel.dev",
+        "vercel.events",
+        "vercel.pub",
+        "vercel.sh",
+        "zeit-world.co.uk",
+        "zeit-world.com",
+        "zeit-world.net",
+        "zeit-world.org",
+        "zeit.co",
+        "zeit.sh",
+        "zeitworld.com"
+      ]
+    },
+    {
+      "brand": "Vercel",
+      "source": "vercel",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "excluded",
+      "reason": "历史部署地址分配给不同客户，不收录整个后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://vercel.com/changelog/urls-are-becoming-consistent",
+        "https://vercel.com/legal/inactivity-policy"
+      ],
+      "values": [
+        "now.sh"
+      ]
+    },
+    {
+      "brand": "Vercel",
+      "source": "vercel",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "excluded",
+      "reason": "客户可部署独立站点。保留各租户原有分流。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://vercel.com/docs/deployments/generated-urls"
+      ],
+      "values": [
+        "vercel.app"
+      ]
+    },
+    {
+      "brand": "Vercel",
+      "source": "vercel",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "limited",
+      "reason": "保留主站、社区、安全与静态资源等已登记主机。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://vercel.com/"
+      ],
+      "values": [
+        "vercel.com"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "沃尔沃卡车市场目录列出的地区入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.volvotrucks.com/en-en/select-market.html"
+      ],
+      "values": [
+        "volvotrucks.ae",
+        "volvotrucks.al",
+        "volvotrucks.am",
+        "volvotrucks.at",
+        "volvotrucks.ba",
+        "volvotrucks.be",
+        "volvotrucks.bg",
+        "volvotrucks.ch",
+        "volvotrucks.cl",
+        "volvotrucks.co.ao",
+        "volvotrucks.co.bw",
+        "volvotrucks.co.il",
+        "volvotrucks.co.mz",
+        "volvotrucks.co.na",
+        "volvotrucks.co.nz",
+        "volvotrucks.co.uk",
+        "volvotrucks.co.za",
+        "volvotrucks.co.zm",
+        "volvotrucks.co.zw",
+        "volvotrucks.com.ar",
+        "volvotrucks.com.au",
+        "volvotrucks.com.bn",
+        "volvotrucks.com.br",
+        "volvotrucks.com.co",
+        "volvotrucks.com.pt",
+        "volvotrucks.com.tr",
+        "volvotrucks.com.tw",
+        "volvotrucks.com.ua",
+        "volvotrucks.cz",
+        "volvotrucks.de",
+        "volvotrucks.dk",
+        "volvotrucks.ee",
+        "volvotrucks.es",
+        "volvotrucks.fi",
+        "volvotrucks.fr",
+        "volvotrucks.ge",
+        "volvotrucks.gr",
+        "volvotrucks.hk",
+        "volvotrucks.hr",
+        "volvotrucks.hu",
+        "volvotrucks.id",
+        "volvotrucks.in",
+        "volvotrucks.it",
+        "volvotrucks.jp",
+        "volvotrucks.kg",
+        "volvotrucks.kr",
+        "volvotrucks.lt",
+        "volvotrucks.lv",
+        "volvotrucks.ma",
+        "volvotrucks.mk",
+        "volvotrucks.mn",
+        "volvotrucks.my",
+        "volvotrucks.nl",
+        "volvotrucks.no",
+        "volvotrucks.pe",
+        "volvotrucks.ph",
+        "volvotrucks.pk",
+        "volvotrucks.pl",
+        "volvotrucks.ps",
+        "volvotrucks.qa",
+        "volvotrucks.ro",
+        "volvotrucks.rs",
+        "volvotrucks.se",
+        "volvotrucks.sg",
+        "volvotrucks.si",
+        "volvotrucks.sk",
+        "volvotrucks.tm",
+        "volvotrucks.tn",
+        "volvotrucks.uy"
+      ],
+      "hosts": [
+        "www.volvotrucks.ae",
+        "www.volvotrucks.al",
+        "www.volvotrucks.am",
+        "www.volvotrucks.at",
+        "www.volvotrucks.ba",
+        "www.volvotrucks.be",
+        "www.volvotrucks.bg",
+        "www.volvotrucks.ch",
+        "www.volvotrucks.cl",
+        "www.volvotrucks.co.ao",
+        "www.volvotrucks.co.bw",
+        "www.volvotrucks.co.il",
+        "www.volvotrucks.co.mz",
+        "www.volvotrucks.co.na",
+        "www.volvotrucks.co.nz",
+        "www.volvotrucks.co.uk",
+        "www.volvotrucks.co.za",
+        "www.volvotrucks.co.zm",
+        "www.volvotrucks.co.zw",
+        "www.volvotrucks.com.ar",
+        "www.volvotrucks.com.au",
+        "www.volvotrucks.com.bn",
+        "www.volvotrucks.com.br",
+        "www.volvotrucks.com.co",
+        "www.volvotrucks.com.pt",
+        "www.volvotrucks.com.tr",
+        "www.volvotrucks.com.tw",
+        "www.volvotrucks.com.ua",
+        "www.volvotrucks.cz",
+        "www.volvotrucks.de",
+        "www.volvotrucks.dk",
+        "www.volvotrucks.ee",
+        "www.volvotrucks.es",
+        "www.volvotrucks.fi",
+        "www.volvotrucks.fr",
+        "www.volvotrucks.ge",
+        "www.volvotrucks.gr",
+        "www.volvotrucks.hk",
+        "www.volvotrucks.hr",
+        "www.volvotrucks.hu",
+        "www.volvotrucks.id",
+        "www.volvotrucks.in",
+        "www.volvotrucks.it",
+        "www.volvotrucks.jp",
+        "www.volvotrucks.kg",
+        "www.volvotrucks.kr",
+        "www.volvotrucks.lt",
+        "www.volvotrucks.lv",
+        "www.volvotrucks.ma",
+        "www.volvotrucks.mk",
+        "www.volvotrucks.mn",
+        "www.volvotrucks.my",
+        "www.volvotrucks.nl",
+        "www.volvotrucks.no",
+        "www.volvotrucks.pe",
+        "www.volvotrucks.ph",
+        "www.volvotrucks.pk",
+        "www.volvotrucks.pl",
+        "www.volvotrucks.ps",
+        "www.volvotrucks.qa",
+        "www.volvotrucks.ro",
+        "www.volvotrucks.rs",
+        "www.volvotrucks.se",
+        "www.volvotrucks.sg",
+        "www.volvotrucks.si",
+        "www.volvotrucks.sk",
+        "www.volvotrucks.tm",
+        "www.volvotrucks.tn",
+        "www.volvotrucks.uy"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "沃尔沃门户列出的金融服务入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.volvo.com/"
+      ],
+      "values": [
+        "vfsco.com"
+      ],
+      "hosts": [
+        "www.vfsco.com"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "沃尔沃集团品牌目录列出的子品牌官网。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.volvogroup.com/en/about-us/brands.html"
+      ],
+      "values": [
+        "volvodefense.com"
+      ],
+      "hosts": [
+        "www.volvodefense.com"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.volvogroup.com/",
+        "https://www.volvogroup.com/en/about-us/brands.html"
+      ],
+      "values": [
+        "volvobuses.com",
+        "volvoce.com",
+        "volvogroup.com",
+        "volvopenta.com",
+        "volvotrucks.com"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "待核对金融服务的本地入口。全球目录未证明这个域名的用途。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.volvofinancialservices.com/en/select-market.html"
+      ],
+      "values": [
+        "vfsco.at",
+        "vfsco.be",
+        "vfsco.bg",
+        "vfsco.ca",
+        "vfsco.ch",
+        "vfsco.cl",
+        "vfsco.co.uk",
+        "vfsco.co.za",
+        "vfsco.com.au",
+        "vfsco.com.br",
+        "vfsco.com.tr",
+        "vfsco.cz",
+        "vfsco.de",
+        "vfsco.dk",
+        "vfsco.ee",
+        "vfsco.es",
+        "vfsco.fi",
+        "vfsco.fr",
+        "vfsco.hu",
+        "vfsco.ie",
+        "vfsco.in",
+        "vfsco.it",
+        "vfsco.jp",
+        "vfsco.kr",
+        "vfsco.lt",
+        "vfsco.lv",
+        "vfsco.mx",
+        "vfsco.nl",
+        "vfsco.no",
+        "vfsco.pe",
+        "vfsco.pl",
+        "vfsco.ro",
+        "vfsco.ru",
+        "vfsco.se",
+        "vfsco.sk",
+        "vfsco.us"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "缺少集团或商用车业务依据，需与乘用车、经销商分开核实。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.volvogroup.com/en/about-us/brands.html"
+      ],
+      "values": [
+        "dynafleetonline.com",
+        "escandinavia-arg.com",
+        "independentoperatorcn.com",
+        "road-crew.com",
+        "udfs.com",
+        "udtrucksmeena.com",
+        "vgcareers.net",
+        "volvo-truck.nl",
+        "volvo.ca",
+        "volvo.se",
+        "volvobrandshop.com",
+        "volvogroup.de",
+        "volvogroup.fr",
+        "volvogroup.jp",
+        "volvogroup.kr",
+        "volvogroup.mx",
+        "volvogroup.nl",
+        "volvogroup.pe",
+        "volvogroup.pl",
+        "volvogroup.ru",
+        "volvogroup.se",
+        "volvogrouptruckcenter.nl",
+        "volvomerchandise.com",
+        "volvopenta.com.br",
+        "volvopenta.de",
+        "volvopenta.es",
+        "volvopenta.fr",
+        "volvopenta.it",
+        "volvopenta.nl",
+        "volvopenta.se",
+        "volvopenta.us",
+        "volvosaatio.fi",
+        "volvospares.com",
+        "volvotruckcenter.be",
+        "volvotruckcenter.dk",
+        "volvotruckcenter.es",
+        "volvotruckcenter.fi",
+        "volvotruckcenter.it",
+        "volvotruckcenter.kr",
+        "volvotruckcenter.kz",
+        "volvotruckcenter.nl",
+        "volvotruckcenter.no",
+        "volvotruckcenter.se",
+        "volvotruckrental.be",
+        "volvotrucks.az",
+        "volvotrucks.by",
+        "volvotrucks.com.kw",
+        "volvotrucks.kz",
+        "volvotrucks.md",
+        "volvotrucks.net",
+        "volvotrucks.ru"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "需区分历史地区域名与现行客车站点。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.volvobuses.com/en/select-market.html"
+      ],
+      "values": [
+        "volvobuses.ca",
+        "volvobuses.co",
+        "volvobuses.com.kw",
+        "volvobuses.dk",
+        "volvobuses.it",
+        "volvobuses.jo",
+        "volvobuses.ma",
+        "volvobuses.om",
+        "volvobuses.pl",
+        "volvobuses.ru",
+        "volvobuses.se"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "excluded",
+      "reason": "IANA 登记可确认顶级域管理方。整段匹配超出已核实的业务范围。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.iana.org/domains/root/db/volvo.html"
+      ],
+      "values": [
+        "volvo"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "limited",
+      "reason": "品牌门户同时列出乘用车和商用业务。只保留集团已用的资源主机。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.volvo.com/",
+        "https://www.volvogroup.com/"
+      ],
+      "values": [
+        "volvo.com"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [
+        "cn"
+      ],
+      "decision": "approved",
+      "reason": "沃尔沃卡车中国站。只让官网入口走外企直连。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.volvotrucks.com/en-en/select-market.html",
+        "https://www.volvotrucks.com.cn/zh-cn/"
+      ],
+      "values": [
+        "volvotrucks.com.cn"
+      ],
+      "hosts": [
+        "www.volvotrucks.com.cn"
+      ],
+      "route": "mainland"
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [
+        "cn"
+      ],
+      "decision": "deferred",
+      "reason": "缺少该主机服务中国大陆的依据。暂不加入品牌或直连。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.volvogroup.com/en/about-us/organization/our-global-presence/volvo-group-china.html"
+      ],
+      "values": [
+        "vfsco.com.cn",
+        "volvo.cn",
+        "volvo.com.cn",
+        "volvogroup.cn",
+        "volvogroup.com.cn"
+      ]
+    },
+    {
+      "brand": "Zendesk",
+      "source": "zendesk",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "尚未确认自用主机与客户业务的边界。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [],
+      "values": [
+        "outbound.io",
+        "zdusercontent.com",
+        "zndsk.com",
+        "zopim.com"
+      ]
+    },
+    {
+      "brand": "Zendesk",
+      "source": "zendesk",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "limited",
+      "reason": "仅保留平台自用主机。不同客户有各自的支持门户。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://support.zendesk.com/hc/en-us/articles/4409381383578-Where-can-I-find-my-Zendesk-subdomain",
+        "https://www.zendesk.com/"
+      ],
+      "values": [
+        "zendesk.com"
+      ]
+    },
+    {
+      "brand": "Zotero",
+      "source": "zotero",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.zotero.org/support/sync",
+        "https://www.zotero.org/"
+      ],
+      "values": [
+        "zotero.org"
+      ]
+    },
+    {
+      "brand": "Zscaler",
+      "source": "zscaler",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "官网列出的云管理入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.zscaler.com/",
+        "https://www.zscaler.jp/"
+      ],
+      "values": [
+        "zscloud.net"
+      ],
+      "hosts": [
+        "admin.zscloud.net"
+      ]
+    },
+    {
+      "brand": "Zscaler",
+      "source": "zscaler",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "catalog",
+      "reason": "沿用品牌目录已批准的后缀。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.zscaler.com/"
+      ],
+      "values": [
+        "zscaler.com"
+      ]
+    },
+    {
+      "brand": "Zscaler",
+      "source": "zscaler",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "deferred",
+      "reason": "尚未确认自用主机与客户业务的边界。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [],
+      "values": [
+        "securecloudtransformation.com",
+        "securitypreview.com",
+        "threatlabz.com",
+        "zdxbeta.net",
+        "zdxcloud.net",
+        "zpagov.net",
+        "zpath.com",
+        "zscaler.jp",
+        "zscalergov.net",
+        "zscalershift.com"
+      ]
+    },
+    {
+      "brand": "Zscaler",
+      "source": "zscaler",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "limited",
+      "reason": "官网列出的管理入口已收录。未扩大至客户业务。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.zscaler.com/"
+      ],
+      "values": [
+        "zscaler.net",
+        "zscalerbeta.net",
+        "zscalerone.net",
+        "zscalerthree.net",
+        "zscalertwo.net"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "Volvo Buses 官网服务菜单列出的各地区客车站。只匹配菜单中的主机。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.volvobuses.com/en/"
+      ],
+      "values": [
+        "volvobuses.at",
+        "volvobuses.be",
+        "volvobuses.ch",
+        "volvobuses.co.nz",
+        "volvobuses.co.uk",
+        "volvobuses.co.za",
+        "volvobuses.com.ar",
+        "volvobuses.com.au",
+        "volvobuses.com.br",
+        "volvobuses.com.pt",
+        "volvobuses.com.tw",
+        "volvobuses.de",
+        "volvobuses.es",
+        "volvobuses.fi",
+        "volvobuses.fr",
+        "volvobuses.hk",
+        "volvobuses.hu",
+        "volvobuses.in",
+        "volvobuses.kr",
+        "volvobuses.mx",
+        "volvobuses.my",
+        "volvobuses.no",
+        "volvobuses.ph",
+        "volvobuses.pk",
+        "volvobuses.sg",
+        "volvobuses.tn",
+        "volvobuses.us"
+      ],
+      "hosts": [
+        "www.volvobuses.at",
+        "www.volvobuses.be",
+        "www.volvobuses.ch",
+        "www.volvobuses.co.nz",
+        "www.volvobuses.co.uk",
+        "www.volvobuses.co.za",
+        "www.volvobuses.com.ar",
+        "www.volvobuses.com.au",
+        "www.volvobuses.com.br",
+        "www.volvobuses.com.pt",
+        "www.volvobuses.com.tw",
+        "www.volvobuses.de",
+        "www.volvobuses.es",
+        "www.volvobuses.fi",
+        "www.volvobuses.fr",
+        "www.volvobuses.hk",
+        "www.volvobuses.hu",
+        "www.volvobuses.in",
+        "www.volvobuses.kr",
+        "www.volvobuses.mx",
+        "www.volvobuses.my",
+        "www.volvobuses.no",
+        "www.volvobuses.ph",
+        "www.volvobuses.pk",
+        "www.volvobuses.sg",
+        "www.volvobuses.tn",
+        "www.volvobuses.us"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "沃尔沃集团地区目录列出的比利时和巴西站。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.volvogroup.com/en/about-us/organization/our-global-presence.html"
+      ],
+      "values": [
+        "volvogroup.be",
+        "volvogroup.com.br"
+      ],
+      "hosts": [
+        "www.volvogroup.be",
+        "www.volvogroup.com.br"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "Bridgestone Golf 官网、商店和门户。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bridgestonegolf.com/en-us/index"
+      ],
+      "values": [
+        "bridgestonegolf.com"
+      ],
+      "hosts": [
+        "portal.bridgestonegolf.com",
+        "shop.bridgestonegolf.com",
+        "www.bridgestonegolf.com"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "普利司通地区轮胎站，核对了站内产品与服务入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bridgestone.com.tw/zh"
+      ],
+      "values": [
+        "bridgestone.com.tw"
+      ],
+      "hosts": [
+        "www.bridgestone.com.tw"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "普利司通地区轮胎站，核对了站内产品与服务入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bridgestone.com.vn/vi"
+      ],
+      "values": [
+        "bridgestone.com.vn"
+      ],
+      "hosts": [
+        "www.bridgestone.com.vn"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "Bridgestone 美国官网列出的奖励兑换入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://tires.bridgestone.com/en-us/index"
+      ],
+      "values": [
+        "bridgestonerewards.com"
+      ],
+      "hosts": [
+        "www.bridgestonerewards.com"
+      ]
+    },
+    {
+      "brand": "Zendesk",
+      "source": "zendesk",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "Zendesk 在线客服页面加载的静态资源主机。保留其他租户的独立范围。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.zendesk.com/service/messaging/live-chat-software/"
+      ],
+      "values": [
+        "zdassets.com"
+      ],
+      "hosts": [
+        "static.zdassets.com"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "普利司通全球产品目录列出的加拿大轮胎站。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.bridgestone.com/products/"
+      ],
+      "values": [
+        "bridgestonetire.ca"
+      ],
+      "hosts": [
+        "www.bridgestonetire.ca"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "凡士通墨西哥官网及其商用轮胎入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.firestone.com.mx/"
+      ],
+      "values": [
+        "bridgestonecomercial.com.mx",
+        "firestone.com.mx",
+        "firestonecomercial.com.mx"
+      ],
+      "hosts": [
+        "www.bridgestonecomercial.com.mx",
+        "www.firestone.com.mx",
+        "www.firestonecomercial.com.mx"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "凡士通巴西官网及其商用轮胎入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.firestone.com.br/"
+      ],
+      "values": [
+        "bridgestonecomercial.com.br",
+        "firestone.com.br"
+      ],
+      "hosts": [
+        "www.bridgestonecomercial.com.br",
+        "www.firestone.com.br"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "凡士通哥伦比亚官网及其商用轮胎入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.firestone.com.co/"
+      ],
+      "values": [
+        "bridgestonecomercial.com.co",
+        "firestone.com.co",
+        "firestonecomercial.com.co"
+      ],
+      "hosts": [
+        "www.bridgestonecomercial.com.co",
+        "www.firestone.com.co",
+        "www.firestonecomercial.com.co"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "凡士通智利官网及其商用轮胎入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.firestone.cl/"
+      ],
+      "values": [
+        "bridgestonecomercial.cl",
+        "firestone.cl",
+        "firestonecomercial.cl"
+      ],
+      "hosts": [
+        "www.bridgestonecomercial.cl",
+        "www.firestone.cl",
+        "www.firestonecomercial.cl"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "凡士通哥斯达黎加官网及其商用轮胎入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.firestone.co.cr/"
+      ],
+      "values": [
+        "bridgestonecomercial.co.cr",
+        "firestone.co.cr",
+        "firestonecomercial.co.cr"
+      ],
+      "hosts": [
+        "www.bridgestonecomercial.co.cr",
+        "www.firestone.co.cr",
+        "www.firestonecomercial.co.cr"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "普利司通日本轮胎站列出的轮毂和门店服务。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://tire.bridgestone.co.jp/"
+      ],
+      "values": [
+        "bs-awh.ne.jp",
+        "carcare-and-tireshop.jp"
+      ],
+      "hosts": [
+        "www.bs-awh.ne.jp",
+        "www.carcare-and-tireshop.jp"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "凡士通信用卡页面列出的 CFNA 官网和登录入口。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://www.firestonecompleteautocare.com/credit-card/",
+        "https://www.cfna.com/"
+      ],
+      "values": [
+        "cfna.com"
+      ],
+      "hosts": [
+        "login.cfna.com",
+        "www.cfna.com"
+      ]
+    },
+    {
+      "brand": "Vercel",
+      "source": "vercel",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "Vercel 品牌商品商店。仅匹配商店根域。",
+      "date": "2026-12-15",
+      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
+      "evidence": [
+        "https://vercel.store/"
+      ],
+      "values": [
+        "vercel.store"
+      ],
+      "hosts": [
+        "vercel.store"
+      ]
+    }
+  ]
+}

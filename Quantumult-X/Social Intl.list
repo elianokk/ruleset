@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 872
+# Rule Count: 870
 
 host,discord-attachments-uploads-prd.storage.googleapis.com,proxy
 host,e122475.dscg.akamaiedge.net,proxy
@@ -67,7 +67,6 @@ host-suffix,codeforaliving.io,proxy
 host-suffix,comments.app,proxy
 host-suffix,como-hackearfacebook.com,proxy
 host-suffix,contest.com,proxy
-host-suffix,crowdtangle.com,proxy
 host-suffix,dacebook.com,proxy
 host-suffix,dis.gd,proxy
 host-suffix,discord-activities.com,proxy
@@ -848,7 +847,6 @@ host-suffix,whatsapp.tv,proxy
 host-suffix,whatsappbrand.com,proxy
 host-suffix,whispersystems.org,proxy
 host-suffix,whyfacebook.com,proxy
-host-suffix,workplace.com,proxy
 host-suffix,workplaceusecases.com,proxy
 host-suffix,worldhack.com,proxy
 host-suffix,www-facebook.com,proxy

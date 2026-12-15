@@ -3,7 +3,7 @@ import hashlib
 import json
 from block_sources import NAMES, PRIVACY
 from blocking import filtered_path
-from build import BuildError, ROOT, STATE, write_if_changed, ancestors, compact
+from build import BuildError, ROOT, STATE, write_if_changed, ancestors, compact, retired_domains, snapshot_domains
 from business_allow import NAME, load, exclude_from_blocking, check_retained, protected_domains
 from pcdn import load as load_rules
 from review import protected_dns
@@ -58,10 +58,9 @@ def check_network(build, rows, groups, protected):
     ads, trackers, hosts, lock = snapshot()
     if lock != build['network']:
         raise BuildError('Network sources changed since build')
-    dead = STATE/'dead.jsonl'
-    excluded = {json.loads(s)['domain'] for s in dead.read_text('utf-8').splitlines() if s.strip()} if dead.exists() else set()
+    excluded = retired_domains(snapshot_domains(), protected)
     source = Source(STATE/'cache/v2fly/data')
-    for name, (ex, su) in route_values(source, hosts, excluded - protected).items():
+    for name, (ex, su) in route_values(source, hosts, excluded).items():
         conflicts = [(n, d) for n, group in groups.items() for d in ex + su if group.matches(d)]
         if conflicts:
             raise BuildError(f'{name} includes a rejected destination: {conflicts[:5]}')

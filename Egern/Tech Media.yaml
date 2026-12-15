@@ -1,7 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 25
+# Updated: 2026/12/15
+# Rule Count: 31
+
+domain_set:
+  - www.cnet.co.kr
+  - www.cnet.de
+  - www.cnetfrance.fr
 
 domain_suffix_set:
   - 9to5google.com
@@ -11,6 +16,7 @@ domain_suffix_set:
   - androidauthority.com
   - androidpolice.com
   - appleinsider.com
+  - cnet.com
   - digitaltrends.com
   - dronedj.com
   - electrek.co
@@ -20,11 +26,13 @@ domain_suffix_set:
   - spaceexplored.com
   - startupschool.org
   - technews.tw
+  - techpowerup.com
   - techradar.com
   - techspot.com
   - thetype.com
   - theverge.com
   - tomsguide.com
+  - tpucdn.com
   - typeisbeautiful.com
   - ycombinator.com
   - zdnet.com

@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 4
+
+DOMAIN,ka-cs-scratchpad-audio.s3.amazonaws.com
+DOMAIN-SUFFIX,kasandbox.org
+DOMAIN-SUFFIX,kastatic.org
+DOMAIN-SUFFIX,khanacademy.org

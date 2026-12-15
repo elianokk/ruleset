@@ -3,18 +3,21 @@ import json
 from ipaddress import ip_network
 from urllib.parse import urlparse
 
-from build import INTL_CATEGORIES, STATE, valid_host, safe_name
+from build import FUNCTIONAL_CATEGORIES, INTL_CATEGORIES, STATE, valid_host, safe_name
 from classification_guard import _current_covers
 
-ALLOWED_CATEGORIES = INTL_CATEGORIES | {'China-Native', 'Standalone'}
+ALLOWED_CATEGORIES = INTL_CATEGORIES | FUNCTIONAL_CATEGORIES | {'China-Native', 'Standalone'}
 ALLOWED_SCOPES = {'service', 'shared', 'international', 'mainland'}
 
 REGISTRY = STATE / 'registry'
 ENDPOINTS = json.loads((REGISTRY / 'service-endpoints.json').read_text('utf-8'))
-# Exact regional services can live inside a shared mainland cloud domain. Never
-# exempt the whole provider or an unrelated future sibling from collision checks.
+# Shared infrastructure needs a specific service host. Never adopt all tenants.
 SHARED_PARENTS = {'aliyuncs.com', 'tencentcloudapi.com', 'klingai.com', 'baidu.com',
                   'baidubce.com', 'bytedance.com', 'deepseek.com', 'bcebos.com'}
+TENANT_ROOTS = {
+    'herokuapp.com', 'fly.dev', 'toolforge.org', 'wmcloud.org', 'wmflabs.org', 'vercel.app', 'now.sh',
+    'pages.dev', 'workers.dev', 'r2.dev', 'trycloudflare.com', 'bitbucket.io',
+}
 REGIONAL_HOSTS = {host.removeprefix('+.') for item in ENDPOINTS for host in item['hosts']
                   if item['scope'] in ('shared', 'international')}
 CN_PAY = 'cn-apple-pay-gateway.apple.com'
@@ -129,7 +132,7 @@ def route(facts, categories, statuses):
         categories[name].add(group)
         for host in item['hosts']:
             kind, value = ('suffix', host[2:]) if host.startswith('+.') else ('exact', host)
-            if not valid_host(name, value) or '.' not in value or value in SHARED_PARENTS:
+            if not valid_host(name, value) or '.' not in value or value in SHARED_PARENTS or value in TENANT_ROOTS:
                 raise ValueError(f'Invalid endpoint: {host}')
             fact = (kind, value, {'source':'reviewed-service', 'url':item['evidence'], 'scope':item['scope']})
             facts[name].append(fact)
@@ -145,6 +148,22 @@ def route(facts, categories, statuses):
             row.update(status='generated', portable_rules=len({(k,v) for k,v,_ in facts[name]}))
 
 
+# Meta retired CrowdTangle on 2024-08-14. Only remove the original service's
+# suffix, never unrelated third-party records or a manually approved host.
+# https://about.fb.com/news/2023/11/new-tools-to-support-independent-research/
+# Meta shut down Workplace on 2026-05-31.
+# https://about.fb.com/news/2021/10/workplace-fifth-birthday/
+RETIRED = {domain: ('facebook', {'Facebook', 'Meta', 'Social Intl'})
+           for domain in ('crowdtangle.com', 'workplace.com')}
+
+
+def retire_services(facts):
+    for host, (origin, names) in RETIRED.items():
+        for name in names & facts.keys():
+            facts[name] = [(k, v, meta) for k, v, meta in facts[name]
+                           if (k, v, meta['source']) != ('suffix', host, origin)]
+
+
 def check_migrations(changes, current, records, *, suffix='.canonical.txt'):
     """Accept only an exact reviewed move whose replacement still covers the old scope."""
     unresolved = []
@@ -154,6 +173,8 @@ def check_migrations(changes, current, records, *, suffix='.canonical.txt'):
         for entry in change['removed']:
             key = ('+.' if entry['kind']=='suffix' else '') + entry['value']
             policy = records.get(source, {})
+            if entry['kind'] == 'suffix' and entry['value'] in RETIRED and source in RETIRED[entry['value']][1]:
+                continue
             if (source in {'Talkatone', 'VoIP'} and entry['kind'] == 'suffix'
                     and policy.get('reason', '').strip() and entry['value'] in policy.get('retire_suffixes', [])):
                 continue

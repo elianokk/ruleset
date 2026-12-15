@@ -1,11 +1,15 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 32
+# Rule Count: 43
 
+host,cf.res.s.zigzag.kr,proxy
+host,connect.pastahealth.com,proxy
 host,fe.kakaopaycdn.com,proxy
 host,kakaotalk.com,proxy
+host,pastahealth.com,proxy
 host,webofficial.kakaogames.com,proxy
+host,www.karechat.ai,proxy
 host-suffix,daum.net,proxy
 host-suffix,daumcdn.net,proxy
 host-suffix,kakao.com,proxy
@@ -16,8 +20,15 @@ host-suffix,kakaocorp.com,proxy
 host-suffix,kakaoent.com,proxy
 host-suffix,kakaoenterprise.com,proxy
 host-suffix,kakaogamescorp.com,proxy
+host-suffix,kakaohealthcare.com,proxy
 host-suffix,kakaoilaas.com,proxy
+host-suffix,kakaoinvestment.com,proxy
+host-suffix,kakaomobility.com,proxy
 host-suffix,kakaopay.com,proxy
+host-suffix,kakaopaysec.com,proxy
+host-suffix,kakaopiccoma.com,proxy
+host-suffix,kakaostyle.com,proxy
+host-suffix,kakaovx.com,proxy
 host-suffix,melon.com,proxy
 ip-cidr,27.0.236.28/32,proxy,no-resolve
 ip-cidr,121.53.88.94/32,proxy,no-resolve

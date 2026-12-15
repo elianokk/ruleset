@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 554
+# Updated: 2026/12/15
+# Rule Count: 552
 
 DOMAIN,fbcdn-a.akamaihd.net
 DOMAIN,hatch.ecto1.ai
@@ -39,7 +39,6 @@ DOMAIN-SUFFIX,china-facebook.com
 DOMAIN-SUFFIX,click-url.com
 DOMAIN-SUFFIX,como-hackearfacebook.com
 DOMAIN-SUFFIX,componentkit.org
-DOMAIN-SUFFIX,crowdtangle.com
 DOMAIN-SUFFIX,customer.prod.willow606.com
 DOMAIN-SUFFIX,dacebook.com
 DOMAIN-SUFFIX,dlfacebook.com
@@ -546,7 +545,6 @@ DOMAIN-SUFFIX,whatsapp.org
 DOMAIN-SUFFIX,whatsapp.tv
 DOMAIN-SUFFIX,whatsappbrand.com
 DOMAIN-SUFFIX,whyfacebook.com
-DOMAIN-SUFFIX,workplace.com
 DOMAIN-SUFFIX,workplaceusecases.com
 DOMAIN-SUFFIX,worldhack.com
 DOMAIN-SUFFIX,www-facebook.com

@@ -1557,6 +1557,10 @@
       [
         "Qualcomm",
         "izatcloud.net"
+      ],
+      [
+        "Razer",
+        "razerzone.com"
       ]
     ]
   },
@@ -1687,7 +1691,7 @@
     "category-wiki-cn"
   ],
   "source_tags": 1561,
-  "generated": 1531,
+  "generated": 1574,
   "empty_no_facts": 22,
   "source_region_conflicts": [
     {
@@ -4978,7 +4982,7 @@
       "output_name": "PayPal",
       "status": "generated",
       "upstream_records": 233,
-      "portable_rules": 233,
+      "portable_rules": 235,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -5258,7 +5262,7 @@
       "output_name": "Braintree",
       "status": "generated",
       "upstream_records": 2,
-      "portable_rules": 2,
+      "portable_rules": 4,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -13556,16 +13560,34 @@
     {
       "brand": "Apple",
       "name": "iCloud",
-      "source_tags": [
-        "icloud"
-      ],
-      "upstream_records": 49,
-      "portable_rules": 50,
+      "source_tags": [],
+      "upstream_records": 6,
+      "portable_rules": 12,
       "unsupported_records": 0,
       "official_hosts": [
         {
           "kind": "suffix",
           "value": "icloud.apple.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "apple-cloudkit.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "apple-livephotoskit.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "gc.apple.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "iwork.apple.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "apple-dns.net"
         }
       ],
       "evidence_url": "https://support.apple.com/zh-cn/101555"
@@ -13933,8 +13955,8 @@
       "brand": "Apple",
       "name": "Apple Account",
       "source_tags": [],
-      "upstream_records": 11,
-      "portable_rules": 16,
+      "upstream_records": 0,
+      "portable_rules": 5,
       "unsupported_records": 0,
       "official_hosts": [
         {
@@ -14068,6 +14090,16 @@
       "unsupported_records": 0,
       "official_hosts": [],
       "evidence_url": null
+    },
+    {
+      "brand": "BMW",
+      "name": "MINI",
+      "source_tags": [],
+      "upstream_records": 3,
+      "portable_rules": 10,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": "https://www.miniusa.com/"
     }
   ],
   "category_sources": {
@@ -14152,7 +14184,7 @@
         "category-scholar-!cn"
       ],
       "source_records": 484,
-      "inline_rules": 186,
+      "inline_rules": 187,
       "named_service_files": 25
     },
     "Cloud Storage": {
@@ -14264,7 +14296,7 @@
         "category-finance"
       ],
       "source_records": 655,
-      "inline_rules": 394,
+      "inline_rules": 395,
       "named_service_files": 14
     },
     "Antivirus": {
@@ -17912,7 +17944,7 @@
     {
       "name": "Kakao",
       "source_tag": "kakao",
-      "source_records": 13,
+      "source_records": 20,
       "product_rules": [
         "KakaoTalk"
       ]
@@ -17920,13 +17952,13 @@
     {
       "name": "Intuit",
       "source_tag": "intuit",
-      "source_records": 6,
+      "source_records": 9,
       "product_rules": []
     },
     {
       "name": "Pearson",
       "source_tag": "pearson",
-      "source_records": 8,
+      "source_records": 35,
       "product_rules": [
         "Pearson CN"
       ]
@@ -17938,6 +17970,89 @@
       "product_rules": [
         "Acer CN"
       ]
+    },
+    {
+      "name": "Logitech",
+      "source_tag": "logitech",
+      "source_records": 6,
+      "product_rules": [
+        "Logitech CN"
+      ]
+    },
+    {
+      "name": "Razer",
+      "source_tag": "razer",
+      "source_records": 2,
+      "product_rules": [
+        "Razer CN"
+      ]
+    },
+    {
+      "name": "Zotero",
+      "source_tag": "zotero",
+      "source_records": 1,
+      "product_rules": []
+    },
+    {
+      "name": "Khan Academy",
+      "source_tag": "khanacademy",
+      "source_records": 2,
+      "product_rules": []
+    },
+    {
+      "name": "Udemy",
+      "source_tag": "udemy",
+      "source_records": 2,
+      "product_rules": []
+    },
+    {
+      "name": "Blender",
+      "source_tag": "blender",
+      "source_records": 1,
+      "product_rules": []
+    },
+    {
+      "name": "Zscaler",
+      "source_tag": "zscaler",
+      "source_records": 1,
+      "product_rules": []
+    },
+    {
+      "name": "BMW",
+      "source_tag": "bmw",
+      "source_records": 5,
+      "product_rules": [
+        "BMW CN",
+        "MINI"
+      ]
+    },
+    {
+      "name": "Volvo",
+      "source_tag": "volvo",
+      "source_records": 5,
+      "product_rules": [
+        "Volvo CN"
+      ]
+    },
+    {
+      "name": "Bridgestone",
+      "source_tag": "bridgestone",
+      "source_records": 2,
+      "product_rules": [
+        "Bridgestone CN"
+      ]
+    },
+    {
+      "name": "Vercel",
+      "source_tag": "vercel",
+      "source_records": 2,
+      "product_rules": []
+    },
+    {
+      "name": "Zendesk",
+      "source_tag": "zendesk",
+      "source_records": 0,
+      "product_rules": []
     }
   ],
   "category_member_build_failures": [],

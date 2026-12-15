@@ -1,6 +1,10 @@
+DOMAIN,cf.res.s.zigzag.kr
+DOMAIN,connect.pastahealth.com
 DOMAIN,fe.kakaopaycdn.com
 DOMAIN,kakaotalk.com
+DOMAIN,pastahealth.com
 DOMAIN,webofficial.kakaogames.com
+DOMAIN,www.karechat.ai
 DOMAIN-SUFFIX,daum.net
 DOMAIN-SUFFIX,daumcdn.net
 DOMAIN-SUFFIX,kakao.com
@@ -11,6 +15,13 @@ DOMAIN-SUFFIX,kakaocorp.com
 DOMAIN-SUFFIX,kakaoent.com
 DOMAIN-SUFFIX,kakaoenterprise.com
 DOMAIN-SUFFIX,kakaogamescorp.com
+DOMAIN-SUFFIX,kakaohealthcare.com
 DOMAIN-SUFFIX,kakaoilaas.com
+DOMAIN-SUFFIX,kakaoinvestment.com
+DOMAIN-SUFFIX,kakaomobility.com
 DOMAIN-SUFFIX,kakaopay.com
+DOMAIN-SUFFIX,kakaopaysec.com
+DOMAIN-SUFFIX,kakaopiccoma.com
+DOMAIN-SUFFIX,kakaostyle.com
+DOMAIN-SUFFIX,kakaovx.com
 DOMAIN-SUFFIX,melon.com

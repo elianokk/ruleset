@@ -1,53 +1,15 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 47
+# Rule Count: 9
 
 domain_suffix_set:
-  - applemx-icloud.com
+  - apple-cloudkit.com
+  - apple-dns.net
+  - apple-livephotoskit.com
+  - gc.apple.com
   - icloud-content.com
-  - icloud-isupport.com
-  - icloud-sandbox.com
   - icloud.apple.com
-  - icloud.ch
   - icloud.com
-  - icloud.com.akadns.net
-  - icloud.com.edgekey.net
-  - icloud.de
-  - icloud.ee
-  - icloud.fi
-  - icloud.fr
-  - icloud.hu
-  - icloud.ie
-  - icloud.is
-  - icloud.jp
-  - icloud.lv
-  - icloud.om
-  - icloud.org
-  - icloud.pt
-  - icloud.ro
-  - icloud.se
-  - icloud.si
-  - icloud.sk
-  - icloud.vn
-  - icloudads.net
-  - icloudbox.net
-  - icloudbrowser.net
-  - icloude.com
-  - icloudhome.com
-  - icloudmail.net
-  - icloudmusic.net
-  - icloudnet.net
-  - icloudo.com
-  - icloudo.de
-  - icloudo.net
-  - icloudos.de
-  - icloudos.net
-  - icloudpay.net
-  - icloudsecure.net
-  - icloudsetup.com
-  - ios-icloud.com
+  - iwork.apple.com
   - me.com
-  - myicloud.net
-  - mylcloud.net
-  - wwwicloud.com

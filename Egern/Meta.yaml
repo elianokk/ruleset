@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 554
+# Updated: 2026/12/15
+# Rule Count: 552
 
 domain_set:
   - fbcdn-a.akamaihd.net
@@ -42,7 +42,6 @@ domain_suffix_set:
   - click-url.com
   - como-hackearfacebook.com
   - componentkit.org
-  - crowdtangle.com
   - customer.prod.willow606.com
   - dacebook.com
   - dlfacebook.com
@@ -549,7 +548,6 @@ domain_suffix_set:
   - whatsapp.tv
   - whatsappbrand.com
   - whyfacebook.com
-  - workplace.com
   - workplaceusecases.com
   - worldhack.com
   - www-facebook.com

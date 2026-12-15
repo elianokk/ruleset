@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "academy.zendesk.com",
+        "static.zdassets.com",
+        "status.zendesk.com",
+        "support.zendesk.com",
+        "web-assets.zendesk.com",
+        "www.zendesk.com",
+        "zendesk.com"
+      ]
+    }
+  ]
+}
