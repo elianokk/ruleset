@@ -1,0 +1,3 @@
+DOMAIN,docs.feedly.com
+DOMAIN,feedly.com
+DOMAIN,s1.feedly.com

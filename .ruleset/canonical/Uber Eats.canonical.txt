@@ -1,0 +1,2 @@
+DOMAIN,merchants.ubereats.com
+DOMAIN,www.ubereats.com

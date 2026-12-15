@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 3
+
+domain_set:
+  - api.qwant.com
+  - help.qwant.com
+  - www.qwant.com

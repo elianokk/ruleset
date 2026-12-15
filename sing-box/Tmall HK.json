@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "merchant.tmall.hk",
+        "rule.tmall.hk",
+        "www.tmall.hk"
+      ]
+    }
+  ]
+}

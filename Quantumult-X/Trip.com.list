@@ -1,0 +1,41 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 36
+
+host,ae.trip.com,proxy
+host,at.trip.com,proxy
+host,au.trip.com,proxy
+host,br.trip.com,proxy
+host,ca.trip.com,proxy
+host,de.trip.com,proxy
+host,dk.trip.com,proxy
+host,es.trip.com,proxy
+host,fi.trip.com,proxy
+host,fr.trip.com,proxy
+host,gr.trip.com,proxy
+host,hk.trip.com,proxy
+host,id.trip.com,proxy
+host,in.trip.com,proxy
+host,it.trip.com,proxy
+host,jp.trip.com,proxy
+host,kr.trip.com,proxy
+host,mx.trip.com,proxy
+host,my.trip.com,proxy
+host,nl.trip.com,proxy
+host,nz.trip.com,proxy
+host,ph.trip.com,proxy
+host,pk.trip.com,proxy
+host,pl.trip.com,proxy
+host,pt.trip.com,proxy
+host,ru.trip.com,proxy
+host,sa.trip.com,proxy
+host,se.trip.com,proxy
+host,sg.trip.com,proxy
+host,th.trip.com,proxy
+host,tr.trip.com,proxy
+host,tw.trip.com,proxy
+host,uk.trip.com,proxy
+host,us.trip.com,proxy
+host,vn.trip.com,proxy
+host,www.trip.com,proxy

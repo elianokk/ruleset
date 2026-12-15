@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "app.setapp.com",
+        "setapp.com",
+        "support.setapp.com"
+      ]
+    }
+  ]
+}

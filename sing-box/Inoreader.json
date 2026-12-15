@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "status.inoreader.com",
+        "www.inoreader.com"
+      ]
+    }
+  ]
+}

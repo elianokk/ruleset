@@ -69,7 +69,7 @@
 | CloudConvert | 1 | 1 | 0 | 0 |
 | Kakao | 27 | 57 | 3 | 37 |
 | Intuit | 9 | 35 | 0 | 26 |
-| Pearson | 43 | 93 | 3 | 58 |
+| Pearson | 44 | 93 | 3 | 58 |
 | Acer | 3 | 3 | 0 | 0 |
 | Logitech | 6 | 13 | 0 | 7 |
 | Razer | 4 | 9 | 0 | 7 |
@@ -78,8 +78,8 @@
 | Udemy | 2 | 2 | 0 | 0 |
 | Blender | 1 | 3 | 0 | 2 |
 | Zscaler | 7 | 17 | 0 | 16 |
-| BMW | 128 | 729 | 0 | 724 |
-| Volvo | 107 | 211 | 0 | 206 |
+| BMW | 136 | 729 | 0 | 724 |
+| Volvo | 109 | 211 | 0 | 206 |
 | Bridgestone | 55 | 98 | 0 | 96 |
 | Vercel | 10 | 27 | 0 | 25 |
 | Zendesk | 7 | 6 | 0 | 6 |

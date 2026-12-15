@@ -1,0 +1,3 @@
+DOMAIN,api.accuweather.com
+DOMAIN,developer.accuweather.com
+DOMAIN,www.accuweather.com

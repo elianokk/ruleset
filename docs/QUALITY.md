@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [构建流程](PIPELINE.md) · [逐项结果](../.ruleset/quality-report.json)
 
-本次核对 8 款客户端的 1,579 份订阅。62 个品牌涵盖登记的 138 项关联产品和区域细则。检查范围包括域名、IPv4 和 IPv6 网段。
+本次核对 8 款客户端的 1,604 份订阅。62 个品牌涵盖登记的 138 项关联产品和区域细则。检查范围包括域名、IPv4 和 IPv6 网段。
 
 ## 哪条规则先匹配
 
@@ -27,10 +27,10 @@
 ## 放行与误拦
 
 - `Business Allow` 的 28 个后缀都在 `Ads` 中。每个后缀分别测试原域名、一级和二级子域名。只启用 `Ads` 时拦截，先启用 `Business Allow` 时按业务线路放行。
-- 9 份拦截规则均未命中 501 个登录、支付、验证码、推送、下载和 DNS 等样本。测试包含关键词和正则表达式，未实际登录或交易。
-- 159 组分流测试核对产品、品牌、业务汇总和直连的匹配顺序。例如，多邻国考试中国站 `englishtest.duolingo.cn` 走外企直连，国际站 `englishtest.duolingo.com` 保留在 Duolingo。
-- 示例中的拦截规则先匹配 6 个统计和追踪主机。例如，`metrics.icloud.com` 命中 Ads，`icloud.com` 仍可正常匹配 iCloud。
-- 单独核对共享托管平台上的 21 个业务主机。把整个平台的后缀加入订阅会中止发布。
+- 9 份拦截规则均未命中 614 个登录、支付、验证码、推送、下载和 DNS 等样本。测试包含关键词和正则表达式，未实际登录或交易。
+- 258 组分流测试核对产品、品牌、业务汇总和直连的匹配顺序。例如，多邻国考试中国站 `englishtest.duolingo.cn` 走外企直连，国际站 `englishtest.duolingo.com` 保留在 Duolingo。
+- 示例中的拦截规则先匹配 9 个统计和追踪主机。例如，`metrics.icloud.com` 命中 Ads，`icloud.com` 仍可正常匹配 iCloud。
+- 单独核对共享托管平台上的 22 个业务主机。把整个平台的后缀加入订阅会中止发布。
 
 ## 本次发布的变化
 
@@ -40,9 +40,9 @@
 
 Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社交，银行、支付、游戏和音乐分别归入对应汇总。Intuit 收录 QuickBooks 接口、TurboTax 和 Mailchimp 等服务。Pearson 和 Acer 各有一份中国区细则。
 
-[品牌审核记录](../.ruleset/registry/brand-reviews.json)涵盖 16 个品牌。原有目录收录 96 个后缀。另从 270 条上游记录中核实了 293 个具体主机。9 条沿用原有主机范围，1 条已有后缀覆盖，9 条排除。
+[品牌审核记录](../.ruleset/registry/brand-reviews.json)涵盖 16 个品牌。原有目录收录 96 个后缀。另从 281 条上游记录中核实了 304 个具体主机。9 条沿用原有主机范围，1 条已有后缀覆盖，9 条排除。
 
-另有 **922 条**缺少依据，暂缓收录。[对照审核记录](../.ruleset/brand-coverage.json)，上游新增 0 条，变更 0 条，移除 0 条。只有来源、归属、匹配范围或属性变化时，已登记的记录才会重新进入复核清单。
+另有 **911 条**缺少依据，暂缓收录。[对照审核记录](../.ruleset/brand-coverage.json)，上游新增 0 条，变更 0 条，移除 0 条。只有来源、归属、匹配范围或属性变化时，已登记的记录才会重新进入复核清单。
 
 `Volvo CN` 和 `Bridgestone CN` 分别匹配 `www.volvotrucks.com.cn` 和 `www.bridgestone.com.cn`。两站均归入对应的品牌总订阅、`Foreign Direct` 和 `China`。
 
@@ -51,6 +51,8 @@ Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社�
 `Zotero` 同时收录在 `Academic`。`Khan Academy` 对托管在 Amazon S3 的课程音频只匹配具体主机。`Udemy` 收录 `udemy.com` 和 `udemycdn.com`，`udemylabs.com` 的用途待核实。
 
 ## 待复核域名
+
+[注册资料](../.ruleset/registry/registration-evidence.json)按 2026-12-15 的查询结果记录。待核对域名中，134 个登记在 Meta 或 Instagram 名下。另有 0 个域名的来源或匹配范围与登记时不同。登记信息无法确认登录、支付等用途。这些域名继续留在复核清单，放行规则不变。
 
 [Meta 已停用 CrowdTangle](https://about.fb.com/news/2023/11/new-tools-to-support-independent-research/)。[Workplace 已于 2026 年 5 月 31 日关闭](https://about.fb.com/news/2021/10/workplace-fifth-birthday/)。`Facebook`、`Meta` 和 `Social Intl` 已移除这两项服务的后缀。[Google 宣布停用 iGoogle](https://blog.google/company-news/inside-google/company-announcements/spring-cleaning-in-summer/)和[消费者版 Google+](https://blog.google/technology/safety-security/expediting-changes-google-plus/)。两份公告都未说明相应域名的现有用途，`igoogle.com` 和 `googleplus.com` 保留在 `Google`，继续复核。
 
@@ -84,20 +86,22 @@ Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社�
 
 ## 上游分组还有哪些缺口
 
-Loyalsoldier `202612142204` 中有 635 个分组在本仓库没有同名订阅或兼容映射。将每组规则与所有客户端订阅的并集比较，得到下表。
+Loyalsoldier `202612142204` 中有 618 个分组在本仓库没有同名订阅或兼容映射。将每组规则与所有客户端订阅的并集比较，得到下表。
 
 | 覆盖情况 | 分组数 |
 | :--- | ---: |
 | 全部覆盖 | 156 |
 | 部分覆盖 | 113 |
-| 未覆盖 | 366 |
+| 仅覆盖更小范围 | 17 |
+| 仅放行或拦截规则匹配部分主机 | 12 |
+| 未覆盖 | 320 |
 | 空分组 | 0 |
 
-其中 1,736 条记录只在拦截规则中匹配，按上游分组分别计数。逐项结果中的 `routed` 单独统计业务和直连订阅。覆盖数无法证明业务分类正确。关键词和正则只比较同类型的原文。[查看 GeoSite 差异](../Geo/DIFFERENCES.md)
+其中 1,736 条记录只在拦截规则中匹配，按上游分组分别计数。表中“仅覆盖更小范围”表示业务或直连规则只匹配部分主机。仅放行或拦截的主机另计。逐项结果中的 `routed` 只统计被业务和直连订阅完整匹配的上游记录。关键词和正则只比较同类型的原文。[查看 GeoSite 差异](../Geo/DIFFERENCES.md)
 
-另有 927 个同名分组。逐组对照对应订阅，完整覆盖 754 组，部分覆盖 168 组，仅覆盖更小范围 5 组，未覆盖 0 组，空分组 0 个。详见 `upstream.same_name`。例如 `Heroku` 只收录选定的官网、控制台和资源主机，未收录整个 `herokuapp.com`。
+另有 944 个同名分组。逐组对照对应订阅，完整覆盖 754 组，部分覆盖 168 组，仅覆盖更小范围 22 组，未覆盖 0 组，空分组 0 个。详见 `upstream.same_name`。例如 `Heroku` 只收录选定的官网、控制台和资源主机，未收录整个 `herokuapp.com`。
 
-同名分组共有 2,794 条差异。每条只计一次，按下表从上到下归类。同一域名在不同分组分别计数。`upstream.gaps` 列出分组和匹配方式，fastoo 只计数量。
+同名分组共有 2,854 条差异。每条只计一次，按下表从上到下归类。同一域名在不同分组分别计数。`upstream.gaps` 列出分组和匹配方式，fastoo 只计数量。
 
 | 差异原因 | 条数 |
 | :--- | ---: |
@@ -108,15 +112,19 @@ Loyalsoldier `202612142204` 中有 635 个分组在本仓库没有同名订阅�
 | 拦截规则已覆盖 | 260 |
 | 直连规则已覆盖 | 327 |
 | 其他业务订阅已覆盖 | 350 |
-| 同名订阅只收录部分主机 | 294 |
-| 共享托管平台 | 12 |
+| 同名订阅只收录部分主机 | 330 |
+| 共享托管平台 | 13 |
 | 不同地区共用入口 | 3 |
 | 品牌审核已排除 | 8 |
-| 品牌审核暂缓收录 | 1,130 |
-| 其他订阅只收录部分主机 | 9 |
+| 品牌审核暂缓收录 | 1,114 |
+| 其他订阅只收录部分主机 | 48 |
 | 其余待核实记录 | 228 |
 
 `PayPal CN` 收录中国区入口，`paypalbeacon.com` 归入 `Telemetry` 和 `Privacy`。[Braintree 两个支付接口](https://developer.paypal.com/braintree/graphql/guides/making_api_calls/)按完整主机名收录在 `Braintree`、`PayPal` 和 `Payments Intl`。
+
+`Air China Intl` 和 `Trip.com` 分别收录国航海外站和携程国际站。国内站沿用原有直连规则。`Ebay` 只补入[香港卖家中心](https://pages.ebay.com.hk/sellercenter/)列出的 `community.ebay.cn`。
+
+`Tailscale` 保留官网、登录、控制和状态页。[不同网络共用 `ts.net`](https://tailscale.com/docs/concepts/tailnet-name)，订阅不匹配整个后缀。`EasyList` 只匹配网站和论坛，不会导入广告过滤列表。
 
 渣打银行的[中国大陆站](https://www.sc.com/cn/)和[香港站](https://www.sc.com/hk/)都用 `www.sc.com`。域名规则无法区分这两个路径，因此 `Banks` 不收录整个 `sc.com`。`doubleclick.net` 下的不同主机分别用于广告和业务放行，不能用整段后缀替代。
 

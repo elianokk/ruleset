@@ -73,7 +73,7 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 | CloudConvert | 1 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CloudConvert.list) | 2026/12/15 |
 | Kakao | 43 | KakaoTalk | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Kakao.list) | 2026/12/15 |
 | Intuit | 9 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Intuit.list) | 2026/12/15 |
-| Pearson | 43 | Pearson CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Pearson.list) | 2026/12/15 |
+| Pearson | 44 | Pearson CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Pearson.list) | 2026/12/15 |
 | Acer | 3 | Acer CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Acer.list) | 2026/12/15 |
 | Logitech | 6 | Logitech CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Logitech.list) | 2026/12/15 |
 | Razer | 4 | Razer CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Razer.list) | 2026/12/15 |
@@ -82,8 +82,8 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 | Udemy | 2 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Udemy.list) | 2026/12/15 |
 | Blender | 1 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Blender.list) | 2026/12/15 |
 | Zscaler | 7 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zscaler.list) | 2026/12/15 |
-| BMW | 128 | BMW CN、MINI | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BMW.list) | 2026/12/15 |
-| Volvo | 107 | Volvo CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Volvo.list) | 2026/12/15 |
+| BMW | 136 | BMW CN、MINI | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BMW.list) | 2026/12/15 |
+| Volvo | 109 | Volvo CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Volvo.list) | 2026/12/15 |
 | Bridgestone | 55 | Bridgestone CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bridgestone.list) | 2026/12/15 |
 | Vercel | 10 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Vercel.list) | 2026/12/15 |
 | Zendesk | 7 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zendesk.list) | 2026/12/15 |
@@ -104,9 +104,9 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Developer | 784 | 开发者平台、代码托管、构建和软件开发服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Developer.list) | 2026/12/15 |
-| E-commerce | 1,200 | 国际电商、零售与购物平台 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/E-commerce.list) | 2026/12/13 |
-| Academic | 465 | 学术出版、论文检索与研究服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Academic.list) | 2026/12/15 |
+| Developer | 791 | 开发者平台、代码托管、构建和软件开发服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Developer.list) | 2026/12/15 |
+| E-commerce | 1,204 | 国际电商、零售与购物平台 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/E-commerce.list) | 2026/12/15 |
+| Academic | 466 | 学术出版、论文检索与研究服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Academic.list) | 2026/12/15 |
 | Cloud Storage | 58 | 网盘、文件同步与云端存储服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Cloud%20Storage.list) | 2026/12/13 |
 | Communication | 304 | 即时通信、协作与社区消息服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Communication.list) | 2026/12/15 |
 | Password Managers | 32 | 密码管理服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Password%20Managers.list) | 2026/12/13 |
@@ -200,6 +200,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | ABC News US | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ABC%20News%20US.list) | 2026/12/11 |
 | Abema | 21 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Abema.list) | 2026/12/11 |
 | ABN AMRO NL | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ABN%20AMRO%20NL.list) | 2026/12/11 |
+| AccuWeather | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/AccuWeather.list) | 2026/12/15 |
 | Ace Money Transfer | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ace%20Money%20Transfer.list) | 2026/12/13 |
 | Acer CN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Acer%20CN.list) | 2026/12/15 |
 | acfun | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/acfun.list) | 2026/12/11 |
@@ -218,6 +219,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Agilebits | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Agilebits.list) | 2026/12/13 |
 | agora | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/agora.list) | 2026/12/11 |
 | aiqicha | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/aiqicha.list) | 2026/12/11 |
+| Air China Intl | 28 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Air%20China%20Intl.list) | 2026/12/15 |
 | Airbnb | 82 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Airbnb.list) | 2026/12/13 |
 | airchina | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/airchina.list) | 2026/12/11 |
 | Airwallex | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Airwallex.list) | 2026/12/13 |
@@ -252,6 +254,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Android | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Android.list) | 2026/12/13 |
 | Anime | 21 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Anime.list) | 2026/12/11 |
 | anker | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/anker.list) | 2026/12/11 |
+| Anker Intl | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Anker%20Intl.list) | 2026/12/15 |
 | Ankr | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ankr.list) | 2026/12/11 |
 | Ant Afu | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ant%20Afu.list) | 2026/12/11 |
 | Ant Bank HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ant%20Bank%20HK.list) | 2026/12/14 |
@@ -414,6 +417,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Cdn77 | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Cdn77.list) | 2026/12/13 |
 | Ceno | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ceno.list) | 2026/12/13 |
 | Cerebras | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Cerebras.list) | 2026/12/11 |
+| CERN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CERN.list) | 2026/12/15 |
 | Certinomis | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Certinomis.list) | 2026/12/13 |
 | Certum | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Certum.list) | 2026/12/13 |
 | Chainlink | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Chainlink.list) | 2026/12/11 |
@@ -480,6 +484,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | CoinGecko | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CoinGecko.list) | 2026/12/11 |
 | CoinMarketCap | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CoinMarketCap.list) | 2026/12/11 |
 | Coinone | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Coinone.list) | 2026/12/11 |
+| Collabora | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Collabora.list) | 2026/12/15 |
 | colorfulclouds | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/colorfulclouds.list) | 2026/12/11 |
 | Comfy | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Comfy.list) | 2026/12/11 |
 | ComfyUI Launcher | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ComfyUI%20Launcher.list) | 2026/12/11 |
@@ -593,7 +598,8 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | EA | 163 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/EA.list) | 2026/12/11 |
 | eastmoney | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/eastmoney.list) | 2026/12/11 |
 | Easy Anti-Cheat | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Easy%20Anti-Cheat.list) | 2026/12/11 |
-| Ebay | 324 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ebay.list) | 2026/12/13 |
+| EasyList | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/EasyList.list) | 2026/12/15 |
+| Ebay | 325 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ebay.list) | 2026/12/15 |
 | Ebuyer | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ebuyer.list) | 2026/12/13 |
 | Eduhk | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Eduhk.list) | 2026/12/13 |
 | Egghead | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Egghead.list) | 2026/12/15 |
@@ -617,6 +623,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | ESET | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ESET.list) | 2026/12/13 |
 | Espn | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Espn.list) | 2026/12/11 |
 | espressif | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/espressif.list) | 2026/12/11 |
+| Espressif Global | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Espressif%20Global.list) | 2026/12/15 |
 | Ethereum | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ethereum.list) | 2026/12/11 |
 | eToro | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/eToro.list) | 2026/12/13 |
 | Eurogamer | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Eurogamer.list) | 2026/12/11 |
@@ -633,9 +640,11 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Farfetch | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Farfetch.list) | 2026/12/13 |
 | Fastlane | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Fastlane.list) | 2026/12/13 |
 | FastSpring | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/FastSpring.list) | 2026/12/11 |
+| FastStone | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/FastStone.list) | 2026/12/15 |
 | Favonis | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Favonis.list) | 2026/12/11 |
 | fcbox | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/fcbox.list) | 2026/12/11 |
 | Fedora | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Fedora.list) | 2026/12/13 |
+| Feedly | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Feedly.list) | 2026/12/15 |
 | Feishu | 84 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Feishu.list) | 2026/12/11 |
 | fengxing | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/fengxing.list) | 2026/12/11 |
 | Fibank | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Fibank.list) | 2026/12/13 |
@@ -702,6 +711,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Gmail | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Gmail.list) | 2026/12/13 |
 | GMX | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/GMX.list) | 2026/12/11 |
 | Godaddy | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Godaddy.list) | 2026/12/13 |
+| GoFundMe | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/GoFundMe.list) | 2026/12/15 |
 | GOG | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/GOG.list) | 2026/12/11 |
 | Golang | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Golang.list) | 2026/12/13 |
 | Goldman Sachs US | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Goldman%20Sachs%20US.list) | 2026/12/14 |
@@ -723,6 +733,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | gracg | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/gracg.list) | 2026/12/11 |
 | Grafanalabs | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Grafanalabs.list) | 2026/12/13 |
 | Grapheneos | 16 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Grapheneos.list) | 2026/12/13 |
+| Gravatar | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Gravatar.list) | 2026/12/15 |
 | gree | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/gree.list) | 2026/12/11 |
 | Groq | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Groq.list) | 2026/12/11 |
 | Ground News | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ground%20News.list) | 2026/12/11 |
@@ -814,6 +825,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Infura | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Infura.list) | 2026/12/11 |
 | ING NL | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ING%20NL.list) | 2026/12/14 |
 | Initium Media | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Initium%20Media.list) | 2026/12/11 |
+| Inoreader | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Inoreader.list) | 2026/12/15 |
 | Instagram | 72 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Instagram.list) | 2026/12/11 |
 | Instarem | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Instarem.list) | 2026/12/13 |
 | Intel CN | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Intel%20CN.list) | 2026/12/13 |
@@ -1004,7 +1016,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | midea | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/midea.list) | 2026/12/11 |
 | Midjourney | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Midjourney.list) | 2026/12/11 |
 | miHoYo | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/miHoYo.list) | 2026/12/11 |
-| MINI | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/MINI.list) | 2026/12/15 |
+| MINI | 14 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/MINI.list) | 2026/12/15 |
 | MiniMax | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/MiniMax.list) | 2026/12/11 |
 | MiniMax Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/MiniMax%20Intl.list) | 2026/12/11 |
 | Miniso | 32 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Miniso.list) | 2026/12/13 |
@@ -1029,11 +1041,13 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Mongodb | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Mongodb.list) | 2026/12/13 |
 | Monzo GB | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Monzo%20GB.list) | 2026/12/13 |
 | moonvy | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/moonvy.list) | 2026/12/11 |
+| Motorola | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Motorola.list) | 2026/12/15 |
 | Mox Bank HK | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Mox%20Bank%20HK.list) | 2026/12/11 |
 | MUBI | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/MUBI.list) | 2026/12/11 |
 | Mudvod | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Mudvod.list) | 2026/12/11 |
 | MUFG JP | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/MUFG%20JP.list) | 2026/12/11 |
 | Muji | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Muji.list) | 2026/12/13 |
+| Musixmatch | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Musixmatch.list) | 2026/12/15 |
 | Myradio | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Myradio.list) | 2026/12/11 |
 | myTV SUPER | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/myTV%20SUPER.list) | 2026/12/11 |
 | N26 DE | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/N26%20DE.list) | 2026/12/11 |
@@ -1096,6 +1110,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | oneplus | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/oneplus.list) | 2026/12/11 |
 | Ookla Speedtest | 19 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ookla%20Speedtest.list) | 2026/12/13 |
 | OP GG | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/OP%20GG.list) | 2026/12/11 |
+| Open Collective | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Open%20Collective.list) | 2026/12/15 |
 | OpenAI | 23 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/OpenAI.list) | 2026/12/12 |
 | OpenCode | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/OpenCode.list) | 2026/12/11 |
 | Openjsfoundation | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Openjsfoundation.list) | 2026/12/13 |
@@ -1107,6 +1122,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Openwrt | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Openwrt.list) | 2026/12/13 |
 | OPPO | 44 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/OPPO.list) | 2026/12/11 |
 | OReilly | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/OReilly.list) | 2026/12/15 |
+| Organic Maps | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Organic%20Maps.list) | 2026/12/15 |
 | Origin | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Origin.list) | 2026/12/11 |
 | oschina | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/oschina.list) | 2026/12/11 |
 | osu | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/osu.list) | 2026/12/11 |
@@ -1194,6 +1210,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Quark CueMe | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Quark%20CueMe.list) | 2026/12/11 |
 | QuickNode | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/QuickNode.list) | 2026/12/13 |
 | Quora | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Quora.list) | 2026/12/11 |
+| Qwant | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Qwant.list) | 2026/12/15 |
 | qweather | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/qweather.list) | 2026/12/11 |
 | Qwen | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Qwen.list) | 2026/12/11 |
 | Rabby | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Rabby.list) | 2026/12/13 |
@@ -1230,6 +1247,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Rockstar Games | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Rockstar%20Games.list) | 2026/12/11 |
 | Roku | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Roku.list) | 2026/12/11 |
 | Rossiyasegodnya | 17 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Rossiyasegodnya.list) | 2026/12/11 |
+| RSSHub | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/RSSHub.list) | 2026/12/15 |
 | Rt | 112 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Rt.list) | 2026/12/11 |
 | Rthk | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Rthk.list) | 2026/12/11 |
 | ruanmei | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ruanmei.list) | 2026/12/11 |
@@ -1278,6 +1296,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Sentry | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Sentry.list) | 2026/12/13 |
 | SeQura | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SeQura.list) | 2026/12/13 |
 | Session Messenger | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Session%20Messenger.list) | 2026/12/11 |
+| Setapp | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Setapp.list) | 2026/12/15 |
 | Setn | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Setn.list) | 2026/12/11 |
 | Sezzle | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Sezzle.list) | 2026/12/13 |
 | SF Express | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SF%20Express.list) | 2026/12/11 |
@@ -1340,6 +1359,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Starling Bank GB | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Starling%20Bank%20GB.list) | 2026/12/11 |
 | Starlink | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Starlink.list) | 2026/12/13 |
 | Starplus | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Starplus.list) | 2026/12/11 |
+| Startpage | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Startpage.list) | 2026/12/15 |
 | starworld | 25 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/starworld.list) | 2026/12/11 |
 | staticfile | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/staticfile.list) | 2026/12/11 |
 | Statuspage | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Statuspage.list) | 2026/12/13 |
@@ -1374,6 +1394,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Tabby | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tabby.list) | 2026/12/13 |
 | taihe | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/taihe.list) | 2026/12/11 |
 | taikang | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/taikang.list) | 2026/12/11 |
+| Tailscale | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tailscale.list) | 2026/12/15 |
 | Taishin Bank TW | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Taishin%20Bank%20TW.list) | 2026/12/14 |
 | Take-Two 2K | 17 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Take-Two%202K.list) | 2026/12/11 |
 | Talkatone | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Talkatone.list) | 2026/12/15 |
@@ -1436,6 +1457,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Tilda | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tilda.list) | 2026/12/13 |
 | Time | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Time.list) | 2026/12/11 |
 | Tmall | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tmall.list) | 2026/12/11 |
+| Tmall HK | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tmall%20HK.list) | 2026/12/15 |
 | Tmdb | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Tmdb.list) | 2026/12/11 |
 | tmtpost | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/tmtpost.list) | 2026/12/11 |
 | Together AI | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Together%20AI.list) | 2026/12/11 |
@@ -1456,6 +1478,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | TransferMate | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TransferMate.list) | 2026/12/13 |
 | Trello | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Trello.list) | 2026/12/13 |
 | Trezor | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Trezor.list) | 2026/12/11 |
+| Trip.com | 36 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Trip.com.list) | 2026/12/15 |
 | TronGrid | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TronGrid.list) | 2026/12/13 |
 | TronLink | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TronLink.list) | 2026/12/13 |
 | TronScan | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TronScan.list) | 2026/12/13 |
@@ -1478,6 +1501,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Typekit | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Typekit.list) | 2026/12/13 |
 | U-NEXT | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/U-NEXT.list) | 2026/12/11 |
 | U.S. Bank US | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/U.S.%20Bank%20US.list) | 2026/12/11 |
+| Uber Eats | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Uber%20Eats.list) | 2026/12/15 |
 | Ubisoft | 31 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ubisoft.list) | 2026/12/11 |
 | UBS CH | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/UBS%20CH.list) | 2026/12/11 |
 | Ubuntu | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ubuntu.list) | 2026/12/13 |
@@ -1629,6 +1653,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | zdns | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/zdns.list) | 2026/12/11 |
 | Zee | 22 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zee.list) | 2026/12/11 |
 | Zeetv | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zeetv.list) | 2026/12/11 |
+| Zeplin | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zeplin.list) | 2026/12/15 |
 | Zerion | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zerion.list) | 2026/12/13 |
 | zhangtao | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/zhangtao.list) | 2026/12/11 |
 | Zhihe AI | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zhihe%20AI.list) | 2026/12/11 |

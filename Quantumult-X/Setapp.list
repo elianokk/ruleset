@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 3
+
+host,app.setapp.com,proxy
+host,setapp.com,proxy
+host,support.setapp.com,proxy

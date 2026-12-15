@@ -1,0 +1,41 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 36
+
+DOMAIN,ae.trip.com
+DOMAIN,at.trip.com
+DOMAIN,au.trip.com
+DOMAIN,br.trip.com
+DOMAIN,ca.trip.com
+DOMAIN,de.trip.com
+DOMAIN,dk.trip.com
+DOMAIN,es.trip.com
+DOMAIN,fi.trip.com
+DOMAIN,fr.trip.com
+DOMAIN,gr.trip.com
+DOMAIN,hk.trip.com
+DOMAIN,id.trip.com
+DOMAIN,in.trip.com
+DOMAIN,it.trip.com
+DOMAIN,jp.trip.com
+DOMAIN,kr.trip.com
+DOMAIN,mx.trip.com
+DOMAIN,my.trip.com
+DOMAIN,nl.trip.com
+DOMAIN,nz.trip.com
+DOMAIN,ph.trip.com
+DOMAIN,pk.trip.com
+DOMAIN,pl.trip.com
+DOMAIN,pt.trip.com
+DOMAIN,ru.trip.com
+DOMAIN,sa.trip.com
+DOMAIN,se.trip.com
+DOMAIN,sg.trip.com
+DOMAIN,th.trip.com
+DOMAIN,tr.trip.com
+DOMAIN,tw.trip.com
+DOMAIN,uk.trip.com
+DOMAIN,us.trip.com
+DOMAIN,vn.trip.com
+DOMAIN,www.trip.com

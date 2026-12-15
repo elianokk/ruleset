@@ -1,9 +1,14 @@
 DOMAIN,configure.mini.co.uk
 DOMAIN,faq.mini.ca
 DOMAIN,mini.ca
+DOMAIN,mini.com.do
+DOMAIN,mini.com.ec
+DOMAIN,mini.com.uy
 DOMAIN,securelogin.mini.ca
 DOMAIN,www.mini.ca
 DOMAIN,www.mini.co.uk
+DOMAIN,www.mini.com.co
+DOMAIN,www.mini.com.pe
 DOMAIN,www.mini.de
 DOMAIN-SUFFIX,mini.com
 DOMAIN-SUFFIX,miniusa.com

@@ -17,6 +17,7 @@ SHARED_PARENTS = {'aliyuncs.com', 'tencentcloudapi.com', 'klingai.com', 'baidu.c
 TENANT_ROOTS = {
     'herokuapp.com', 'fly.dev', 'toolforge.org', 'wmcloud.org', 'wmflabs.org', 'vercel.app', 'now.sh',
     'pages.dev', 'workers.dev', 'r2.dev', 'trycloudflare.com', 'bitbucket.io',
+    'ts.net',  # https://tailscale.com/docs/concepts/tailnet-name
 }
 REGIONAL_HOSTS = {host.removeprefix('+.') for item in ENDPOINTS for host in item['hosts']
                   if item['scope'] in ('shared', 'international')}
@@ -224,6 +225,17 @@ REQUIRED = {
     'Foreign Direct': CN_PAY, 'Apple Pay': CN_PAY, 'Apple': CN_PAY,
 }
 FORBIDDEN = {
+    'Tailscale': 'log.tailscale.com machine.example.ts.net',
+    'AccuWeather': 'advertising.accuweather.com',
+    'Setapp': 'mtga.setapp.com',
+    'Collabora': 'mautic.collaboraoffice.com',
+    'Ebay': 'www.ebay.cn ebayadvertising.cn',
+    'CERN': 'probe.cern',
+    'Air China Intl': 'www.airchina.com.cn',
+    'Trip.com': 'www.ctrip.com',
+    'Anker Intl': 'www.anker.com.cn',
+    'Espressif Global': 'www.espressif.com.cn',
+    'Tmall HK': 'www.tmall.com',
     **dict.fromkeys(('Talkatone', 'VoIP'), 'cohere.com api.cohere.com ip-api.com agkn.com inmobi.com kochava.com mobilefuse.com'),
     'AI Intl': ('themeforest.net envato.com zchat.z.ai bigmodel.cn yuanbao.tencent.com www.kimi.com '
                 'dashscope.aliyuncs.com minimaxi.com api.moonshot.cn qianfan.baidubce.com api.stepfun.com '
@@ -251,6 +263,13 @@ def verify_apple_pay(scopes, apple_cn):
         raise ValueError('Mainland Apple Pay IP leaked into international payments')
 
 
+def check_endpoint_scope(scope, target, kind, host, *, exact_only):
+    if not _current_covers(kind, host, scope):
+        raise ValueError(f'{target}: missing reviewed {kind} {host}')
+    if exact_only and kind == 'exact' and _current_covers('suffix', host, scope):
+        raise ValueError(f'{target}: reviewed host widened to a suffix: {host}')
+
+
 def verify_services(scopes, rows, facts, apple_cn):
     from build import AI_SOURCES, MERGED_SOURCE_TO_OUTPUT, OUTPUT_NAME
     for group, required in ((REQUIRED, True), (FORBIDDEN, False)):
@@ -267,8 +286,11 @@ def verify_services(scopes, rows, facts, apple_cn):
                 raise ValueError(f'AI Intl includes a {item["scope"]} endpoint: {host}')
             for target in (item['name'], item['category']):
                 output = MERGED_SOURCE_TO_OUTPUT.get(target, target)
-                if target != 'Standalone' and not _current_covers(kind, host, scopes[OUTPUT_NAME.get(output,output)]):
-                    raise ValueError(f'{target}: missing reviewed {kind} {host}')
+                if target != 'Standalone':
+                    # Merged AI products and mainland sets can intentionally inherit a parent.
+                    exact_only = item['scope'] in {'shared', 'service'} and item['name'] not in AI_SOURCES
+                    check_endpoint_scope(scopes[OUTPUT_NAME.get(output, output)], target, kind, host,
+                                         exact_only=exact_only)
     verify_apple_pay(scopes, apple_cn)
     report = {}
     for category in sorted(INTL_CATEGORIES | {'Finance'}):

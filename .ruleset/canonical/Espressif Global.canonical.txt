@@ -1,0 +1,7 @@
+DOMAIN,board-manager.espressif.com
+DOMAIN,components.espressif.com
+DOMAIN,developer.espressif.com
+DOMAIN,docs.espressif.com
+DOMAIN,documentation.espressif.com
+DOMAIN,www.esp32.com
+DOMAIN,www.espressif.com

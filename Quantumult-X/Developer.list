@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 784
+# Rule Count: 791
 
 host,amp.akamaized.net,proxy
 host,android.googlesource.com,proxy
@@ -9,19 +9,24 @@ host,appleworldwidedeveloper.hb-api.omtrdc.net,proxy
 host,appleworldwidedeveloper.sc.omtrdc.net,proxy
 host,az764295.vo.msecnd.net,proxy
 host,bingsettingssearch.trafficmanager.net,proxy
+host,board-manager.espressif.com,proxy
 host,builds.dotnet.microsoft.com,proxy
 host,cdn.oreillystatic.com,proxy
 host,community.fly.io,proxy
+host,components.espressif.com,proxy
 host,copilotprodattachments.blob.core.windows.net,proxy
 host,d29vzk4ow07wi7.cloudfront.net,proxy
 host,dashboard.heroku.com,proxy
 host,default.exp-tas.com,proxy
 host,devcenter.heroku.com,proxy
+host,developer.espressif.com,proxy
 host,developer.microsoft.com,proxy
 host,developers.facebook.com,proxy
 host,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com,proxy
 host,docker-pinata-support.s3.amazonaws.com,proxy
+host,docs.espressif.com,proxy
 host,docs.fly.io,proxy
+host,documentation.espressif.com,proxy
 host,dotnetcli.trafficmanager.net,proxy
 host,dtlgalleryint.cloudapp.net,proxy
 host,firebase.googleapis.com,proxy
@@ -82,6 +87,8 @@ host,vscode-sync.trafficmanager.net,proxy
 host,vscode.blob.core.windows.net,proxy
 host,vscode.search.windows.net,proxy
 host,vsmarketplacebadge.apphb.com,proxy
+host,www.esp32.com,proxy
+host,www.espressif.com,proxy
 host,www.heroku.com,proxy
 host,www.herokucdn.com,proxy
 host-suffix,01.org,proxy

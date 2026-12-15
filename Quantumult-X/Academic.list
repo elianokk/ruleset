@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 465
+# Rule Count: 466
 
 host,angle.com.tw,proxy
 host,beck-online.beck.de,proxy
@@ -10,6 +10,7 @@ host,database.asahi.com,proxy
 host,dl.begellhouse.com,proxy
 host,elib.maruzen.co.jp,proxy
 host,firstsearch.oclc.org,proxy
+host,home.cern,proxy
 host,imperial.insendi.com,proxy
 host,medone-education.thieme.com,proxy
 host,muse.jhu.edu,proxy

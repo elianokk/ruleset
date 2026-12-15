@@ -1080,5 +1080,363 @@
       "openweather.co.uk"
     ],
     "evidence": "https://openweathermap.org/api"
+  },
+  {
+    "name": "Air China Intl",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.airchina.ae",
+      "www.airchina.at",
+      "www.airchina.ca",
+      "www.airchina.ch",
+      "www.airchina.co.id",
+      "www.airchina.co.in",
+      "www.airchina.co.th",
+      "www.airchina.co.uk",
+      "www.airchina.com.au",
+      "www.airchina.com.br",
+      "www.airchina.com.my",
+      "www.airchina.com.ph",
+      "www.airchina.com.tw",
+      "www.airchina.de",
+      "www.airchina.dk",
+      "www.airchina.es",
+      "www.airchina.fr",
+      "www.airchina.gr",
+      "www.airchina.hk",
+      "www.airchina.hu",
+      "www.airchina.it",
+      "www.airchina.jp",
+      "www.airchina.kr",
+      "www.airchina.nz",
+      "www.airchina.se",
+      "www.airchina.sg",
+      "www.airchina.us",
+      "www.airchina.vn"
+    ],
+    "evidence": "https://www.airchina.us/US/GB/Home"
+  },
+  {
+    "name": "Anker Intl",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.anker.com",
+      "passport.anker.com",
+      "service.anker.com",
+      "support.anker.com",
+      "www.anker-in.com",
+      "www.ankersolix.com",
+      "www.eufy.com",
+      "www.eufymake.com",
+      "www.soundcore.com"
+    ],
+    "evidence": "https://www.anker.com/"
+  },
+  {
+    "name": "Anker Intl",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "mysecurity.eufylife.com"
+    ],
+    "evidence": "https://www.eufy.com/"
+  },
+  {
+    "name": "Espressif Global",
+    "category": "Developer",
+    "scope": "service",
+    "hosts": [
+      "www.espressif.com",
+      "www.esp32.com",
+      "components.espressif.com",
+      "developer.espressif.com",
+      "docs.espressif.com",
+      "documentation.espressif.com",
+      "board-manager.espressif.com"
+    ],
+    "evidence": "https://www.espressif.com/en"
+  },
+  {
+    "name": "Tmall HK",
+    "category": "E-commerce",
+    "scope": "service",
+    "hosts": [
+      "www.tmall.hk",
+      "merchant.tmall.hk",
+      "rule.tmall.hk"
+    ],
+    "evidence": "https://www.tmall.hk/"
+  },
+  {
+    "name": "Trip.com",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "ae.trip.com",
+      "at.trip.com",
+      "au.trip.com",
+      "br.trip.com",
+      "ca.trip.com",
+      "de.trip.com",
+      "dk.trip.com",
+      "es.trip.com",
+      "fi.trip.com",
+      "fr.trip.com",
+      "gr.trip.com",
+      "hk.trip.com",
+      "id.trip.com",
+      "in.trip.com",
+      "it.trip.com",
+      "jp.trip.com",
+      "kr.trip.com",
+      "mx.trip.com",
+      "my.trip.com",
+      "nl.trip.com",
+      "nz.trip.com",
+      "ph.trip.com",
+      "pk.trip.com",
+      "pl.trip.com",
+      "pt.trip.com",
+      "ru.trip.com",
+      "sa.trip.com",
+      "se.trip.com",
+      "sg.trip.com",
+      "th.trip.com",
+      "tr.trip.com",
+      "tw.trip.com",
+      "uk.trip.com",
+      "us.trip.com",
+      "vn.trip.com",
+      "www.trip.com"
+    ],
+    "evidence": "https://us.trip.com/?locale=en-us"
+  },
+  {
+    "name": "Ebay",
+    "category": "E-commerce",
+    "scope": "service",
+    "hosts": [
+      "community.ebay.cn"
+    ],
+    "evidence": "https://pages.ebay.com.hk/sellercenter/"
+  },
+  {
+    "name": "AccuWeather",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.accuweather.com",
+      "developer.accuweather.com",
+      "api.accuweather.com"
+    ],
+    "evidence": "https://developer.accuweather.com/home"
+  },
+  {
+    "name": "Feedly",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "feedly.com",
+      "docs.feedly.com",
+      "s1.feedly.com"
+    ],
+    "evidence": "https://feedly.com/"
+  },
+  {
+    "name": "Inoreader",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.inoreader.com",
+      "status.inoreader.com"
+    ],
+    "evidence": "https://www.inoreader.com/"
+  },
+  {
+    "name": "RSSHub",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "rsshub.app",
+      "docs.rsshub.app"
+    ],
+    "evidence": "https://docs.rsshub.app/guide/"
+  },
+  {
+    "name": "Startpage",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.startpage.com",
+      "app.startpage.com",
+      "cdn.startpage.com",
+      "support.startpage.com"
+    ],
+    "evidence": "https://www.startpage.com/"
+  },
+  {
+    "name": "Qwant",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.qwant.com",
+      "api.qwant.com",
+      "help.qwant.com"
+    ],
+    "evidence": "https://www.qwant.com/"
+  },
+  {
+    "name": "Organic Maps",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "organicmaps.app",
+      "omaps.app"
+    ],
+    "evidence": "https://organicmaps.app/"
+  },
+  {
+    "name": "Uber Eats",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.ubereats.com",
+      "merchants.ubereats.com"
+    ],
+    "evidence": "https://www.ubereats.com/"
+  },
+  {
+    "name": "CERN",
+    "category": "Academic",
+    "scope": "service",
+    "hosts": [
+      "home.cern"
+    ],
+    "evidence": "https://home.cern/"
+  },
+  {
+    "name": "Collabora",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.collaboraoffice.com"
+    ],
+    "evidence": "https://www.collaboraoffice.com/"
+  },
+  {
+    "name": "Collabora",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.collabora.com"
+    ],
+    "evidence": "https://www.collabora.com/"
+  },
+  {
+    "name": "Motorola",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.motorola.com",
+      "assets.motorola.com",
+      "en-us.support.motorola.com",
+      "help.motorola.com"
+    ],
+    "evidence": "https://www.motorola.com/us/en/homepage"
+  },
+  {
+    "name": "Tailscale",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "tailscale.com",
+      "login.tailscale.com",
+      "controlplane.tailscale.com",
+      "status.tailscale.com"
+    ],
+    "evidence": "https://tailscale.com/docs/reference/faq/firewall-ports"
+  },
+  {
+    "name": "Zeplin",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "zeplin.io"
+    ],
+    "evidence": "https://zeplin.io:443/"
+  },
+  {
+    "name": "Setapp",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "setapp.com",
+      "app.setapp.com",
+      "support.setapp.com"
+    ],
+    "evidence": "https://setapp.com/"
+  },
+  {
+    "name": "FastStone",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.faststone.org"
+    ],
+    "evidence": "https://www.faststone.org/"
+  },
+  {
+    "name": "EasyList",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "easylist.to",
+      "forums.lanik.us"
+    ],
+    "evidence": "https://easylist.to/"
+  },
+  {
+    "name": "Open Collective",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "opencollective.com",
+      "documentation.opencollective.com",
+      "images.opencollective.com"
+    ],
+    "evidence": "https://opencollective.com/"
+  },
+  {
+    "name": "GoFundMe",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.gofundme.com",
+      "support.gofundme.com",
+      "cdn.gofundme.com"
+    ],
+    "evidence": "https://www.gofundme.com/"
+  },
+  {
+    "name": "Musixmatch",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.musixmatch.com",
+      "static.musixmatch.com"
+    ],
+    "evidence": "https://www.musixmatch.com/"
+  },
+  {
+    "name": "Gravatar",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "gravatar.com",
+      "docs.gravatar.com"
+    ],
+    "evidence": "https://gravatar.com/"
   }
 ]

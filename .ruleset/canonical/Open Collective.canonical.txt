@@ -1,0 +1,3 @@
+DOMAIN,documentation.opencollective.com
+DOMAIN,images.opencollective.com
+DOMAIN,opencollective.com

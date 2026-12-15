@@ -1,0 +1,2 @@
+DOMAIN,status.inoreader.com
+DOMAIN,www.inoreader.com

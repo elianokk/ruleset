@@ -592,7 +592,6 @@
         "bmw.bs",
         "bmw.by",
         "bmw.cc",
-        "bmw.cl",
         "bmw.co.ao",
         "bmw.co.cr",
         "bmw.co.il",
@@ -600,7 +599,6 @@
         "bmw.com.bd",
         "bmw.com.bn",
         "bmw.com.bo",
-        "bmw.com.co",
         "bmw.com.cy",
         "bmw.com.do",
         "bmw.com.ec",
@@ -618,7 +616,6 @@
         "bmw.com.sv",
         "bmw.com.tr",
         "bmw.com.tw",
-        "bmw.com.uy",
         "bmw.com.ve",
         "bmw.cw",
         "bmw.dz",
@@ -1100,10 +1097,7 @@
         "mini.com.ar",
         "mini.com.bn",
         "mini.com.br",
-        "mini.com.co",
         "mini.com.cy",
-        "mini.com.do",
-        "mini.com.ec",
         "mini.com.gr",
         "mini.com.gt",
         "mini.com.hr",
@@ -1112,14 +1106,12 @@
         "mini.com.mt",
         "mini.com.mx",
         "mini.com.pa",
-        "mini.com.pe",
         "mini.com.ph",
         "mini.com.pl",
         "mini.com.py",
         "mini.com.sg",
         "mini.com.tr",
         "mini.com.tw",
-        "mini.com.uy",
         "mini.cz",
         "mini.dk",
         "mini.dz",
@@ -2117,7 +2109,6 @@
         "pearson-anaya.com",
         "pearson-schule.ch",
         "pearson-studium.ch",
-        "pearson.ch",
         "pearson.co.in",
         "pearson.com.uy",
         "pearson.es",
@@ -2784,7 +2775,6 @@
         "volvo-truck.nl",
         "volvo.ca",
         "volvo.se",
-        "volvobrandshop.com",
         "volvogroup.de",
         "volvogroup.fr",
         "volvogroup.jp",
@@ -2816,7 +2806,6 @@
         "volvotruckcenter.kz",
         "volvotruckcenter.nl",
         "volvotruckcenter.no",
-        "volvotruckcenter.se",
         "volvotruckrental.be",
         "volvotrucks.az",
         "volvotrucks.by",
@@ -3441,6 +3430,220 @@
       ],
       "hosts": [
         "vercel.store"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "BMW 哥伦比亚地区站展示当地车型和购车服务。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.bmw.com.co/"
+      ],
+      "values": [
+        "bmw.com.co"
+      ],
+      "hosts": [
+        "www.bmw.com.co"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "BMW 乌拉圭地区站展示当地车型和购车服务。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.bmw.com.uy/es/"
+      ],
+      "values": [
+        "bmw.com.uy"
+      ],
+      "hosts": [
+        "www.bmw.com.uy"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "BMW 智利地区站展示当地车型和购车服务。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.bmw.cl/"
+      ],
+      "values": [
+        "bmw.cl"
+      ],
+      "hosts": [
+        "www.bmw.cl"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "mini",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "MINI 哥伦比亚地区站的车型与销售入口。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.mini.com.co/"
+      ],
+      "values": [
+        "mini.com.co"
+      ],
+      "hosts": [
+        "www.mini.com.co"
+      ],
+      "route": "MINI"
+    },
+    {
+      "brand": "BMW",
+      "source": "mini",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "MINI 秘鲁地区站的车型与销售入口。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.mini.com.pe/"
+      ],
+      "values": [
+        "mini.com.pe"
+      ],
+      "hosts": [
+        "www.mini.com.pe"
+      ],
+      "route": "MINI"
+    },
+    {
+      "brand": "BMW",
+      "source": "mini",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "MINI 多米尼加共和国地区站的车型与销售入口。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://mini.com.do/"
+      ],
+      "values": [
+        "mini.com.do"
+      ],
+      "hosts": [
+        "mini.com.do"
+      ],
+      "route": "MINI"
+    },
+    {
+      "brand": "BMW",
+      "source": "mini",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "MINI 厄瓜多尔地区站的车型与销售入口。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://mini.com.ec/"
+      ],
+      "values": [
+        "mini.com.ec"
+      ],
+      "hosts": [
+        "mini.com.ec"
+      ],
+      "route": "MINI"
+    },
+    {
+      "brand": "BMW",
+      "source": "mini",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "MINI 乌拉圭地区站的车型与销售入口。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://mini.com.uy/"
+      ],
+      "values": [
+        "mini.com.uy"
+      ],
+      "hosts": [
+        "mini.com.uy"
+      ],
+      "route": "MINI"
+    },
+    {
+      "brand": "Pearson",
+      "source": "pearson",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "培生瑞士站提供教材和测评服务，页脚注明 Pearson Benelux 瑞士分支。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.pearson.ch/"
+      ],
+      "values": [
+        "pearson.ch"
+      ],
+      "hosts": [
+        "www.pearson.ch"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "沃尔沃集团北美商品店，页脚注明 Volvo Group North America。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.volvobrandshop.com/"
+      ],
+      "values": [
+        "volvobrandshop.com"
+      ],
+      "hosts": [
+        "www.volvobrandshop.com"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "沃尔沃瑞典卡车中心，页脚注明 AB Volvo。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.volvotruckcenter.se/vtc/sv-se/"
+      ],
+      "values": [
+        "volvotruckcenter.se"
+      ],
+      "hosts": [
+        "www.volvotruckcenter.se"
       ]
     }
   ]

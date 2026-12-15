@@ -1,0 +1,4 @@
+DOMAIN,app.startpage.com
+DOMAIN,cdn.startpage.com
+DOMAIN,support.startpage.com
+DOMAIN,www.startpage.com

@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 3
+
+host,documentation.opencollective.com,proxy
+host,images.opencollective.com,proxy
+host,opencollective.com,proxy

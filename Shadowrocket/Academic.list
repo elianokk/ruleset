@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 465
+# Rule Count: 466
 
 DOMAIN,angle.com.tw
 DOMAIN,beck-online.beck.de
@@ -10,6 +10,7 @@ DOMAIN,database.asahi.com
 DOMAIN,dl.begellhouse.com
 DOMAIN,elib.maruzen.co.jp
 DOMAIN,firstsearch.oclc.org
+DOMAIN,home.cern
 DOMAIN,imperial.insendi.com
 DOMAIN,medone-education.thieme.com
 DOMAIN,muse.jhu.edu

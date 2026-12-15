@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 3
+
+DOMAIN,cdn.gofundme.com
+DOMAIN,support.gofundme.com
+DOMAIN,www.gofundme.com

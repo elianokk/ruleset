@@ -5,6 +5,7 @@ DOMAIN,database.asahi.com
 DOMAIN,dl.begellhouse.com
 DOMAIN,elib.maruzen.co.jp
 DOMAIN,firstsearch.oclc.org
+DOMAIN,home.cern
 DOMAIN,imperial.insendi.com
 DOMAIN,medone-education.thieme.com
 DOMAIN,muse.jhu.edu

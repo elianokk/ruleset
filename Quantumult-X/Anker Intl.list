@@ -1,0 +1,15 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 10
+
+host,mysecurity.eufylife.com,proxy
+host,passport.anker.com,proxy
+host,service.anker.com,proxy
+host,support.anker.com,proxy
+host,www.anker-in.com,proxy
+host,www.anker.com,proxy
+host,www.ankersolix.com,proxy
+host,www.eufy.com,proxy
+host,www.eufymake.com,proxy
+host,www.soundcore.com,proxy

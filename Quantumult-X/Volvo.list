@@ -1,10 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 107
+# Rule Count: 109
 
 host,assets.volvo.com,proxy
 host,www.vfsco.com,proxy
+host,www.volvobrandshop.com,proxy
 host,www.volvobuses.at,proxy
 host,www.volvobuses.be,proxy
 host,www.volvobuses.ch,proxy
@@ -35,6 +36,7 @@ host,www.volvobuses.us,proxy
 host,www.volvodefense.com,proxy
 host,www.volvogroup.be,proxy
 host,www.volvogroup.com.br,proxy
+host,www.volvotruckcenter.se,proxy
 host,www.volvotrucks.ae,proxy
 host,www.volvotrucks.al,proxy
 host,www.volvotrucks.am,proxy

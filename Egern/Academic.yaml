@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 465
+# Rule Count: 466
 
 domain_set:
   - angle.com.tw
@@ -11,6 +11,7 @@ domain_set:
   - dl.begellhouse.com
   - elib.maruzen.co.jp
   - firstsearch.oclc.org
+  - home.cern
   - imperial.insendi.com
   - medone-education.thieme.com
   - muse.jhu.edu

@@ -1,0 +1,2 @@
+DOMAIN,docs.rsshub.app
+DOMAIN,rsshub.app

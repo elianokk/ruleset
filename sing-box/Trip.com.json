@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "ae.trip.com",
+        "at.trip.com",
+        "au.trip.com",
+        "br.trip.com",
+        "ca.trip.com",
+        "de.trip.com",
+        "dk.trip.com",
+        "es.trip.com",
+        "fi.trip.com",
+        "fr.trip.com",
+        "gr.trip.com",
+        "hk.trip.com",
+        "id.trip.com",
+        "in.trip.com",
+        "it.trip.com",
+        "jp.trip.com",
+        "kr.trip.com",
+        "mx.trip.com",
+        "my.trip.com",
+        "nl.trip.com",
+        "nz.trip.com",
+        "ph.trip.com",
+        "pk.trip.com",
+        "pl.trip.com",
+        "pt.trip.com",
+        "ru.trip.com",
+        "sa.trip.com",
+        "se.trip.com",
+        "sg.trip.com",
+        "th.trip.com",
+        "tr.trip.com",
+        "tw.trip.com",
+        "uk.trip.com",
+        "us.trip.com",
+        "vn.trip.com",
+        "www.trip.com"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 DOMAIN,assets.volvo.com
 DOMAIN,www.vfsco.com
+DOMAIN,www.volvobrandshop.com
 DOMAIN,www.volvobuses.at
 DOMAIN,www.volvobuses.be
 DOMAIN,www.volvobuses.ch
@@ -30,6 +31,7 @@ DOMAIN,www.volvobuses.us
 DOMAIN,www.volvodefense.com
 DOMAIN,www.volvogroup.be
 DOMAIN,www.volvogroup.com.br
+DOMAIN,www.volvotruckcenter.se
 DOMAIN,www.volvotrucks.ae
 DOMAIN,www.volvotrucks.al
 DOMAIN,www.volvotrucks.am

@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 3
+
+domain_set:
+  - documentation.opencollective.com
+  - images.opencollective.com
+  - opencollective.com

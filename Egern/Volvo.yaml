@@ -1,11 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 107
+# Rule Count: 109
 
 domain_set:
   - assets.volvo.com
   - www.vfsco.com
+  - www.volvobrandshop.com
   - www.volvobuses.at
   - www.volvobuses.be
   - www.volvobuses.ch
@@ -36,6 +37,7 @@ domain_set:
   - www.volvodefense.com
   - www.volvogroup.be
   - www.volvogroup.com.br
+  - www.volvotruckcenter.se
   - www.volvotrucks.ae
   - www.volvotrucks.al
   - www.volvotrucks.am

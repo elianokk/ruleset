@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "controlplane.tailscale.com",
+        "login.tailscale.com",
+        "status.tailscale.com",
+        "tailscale.com"
+      ]
+    }
+  ]
+}

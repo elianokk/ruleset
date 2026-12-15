@@ -1,9 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 324
+# Updated: 2026/12/15
+# Rule Count: 325
 
 domain_set:
+  - community.ebay.cn
   - ebay-25-assets.s3-us-west-1.amazonaws.com
 
 domain_suffix_set:

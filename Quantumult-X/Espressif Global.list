@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 7
+
+host,board-manager.espressif.com,proxy
+host,components.espressif.com,proxy
+host,developer.espressif.com,proxy
+host,docs.espressif.com,proxy
+host,documentation.espressif.com,proxy
+host,www.esp32.com,proxy
+host,www.espressif.com,proxy

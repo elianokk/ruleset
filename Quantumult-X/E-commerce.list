@@ -1,12 +1,16 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 1200
+# Updated: 2026/12/15
+# Rule Count: 1204
 
 host,api-p.videomarket.jp,proxy
+host,community.ebay.cn,proxy
 host,ebay-25-assets.s3-us-west-1.amazonaws.com,proxy
 host,ecapi-pchome.cdn.hinet.net,proxy
 host,funko.my.site.com,proxy
+host,merchant.tmall.hk,proxy
+host,rule.tmall.hk,proxy
+host,www.tmall.hk,proxy
 host-suffix,21centuryaccess.com,proxy
 host-suffix,24.place,proxy
 host-suffix,4ebaytraders.com,proxy

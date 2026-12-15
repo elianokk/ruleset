@@ -1,12 +1,13 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 43
+# Rule Count: 44
 
 DOMAIN,apps.ilongman.com
 DOMAIN,mypte.pearsonpte.com
 DOMAIN,www.activelearnprimary.co.uk
 DOMAIN,www.connectionseducation.com
+DOMAIN,www.pearson.ch
 DOMAIN,www.pearsonactivelearn.com
 DOMAIN,www.pearsonplaces.com.au
 DOMAIN,www.pearsonpte.com

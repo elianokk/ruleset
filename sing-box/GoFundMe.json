@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "cdn.gofundme.com",
+        "support.gofundme.com",
+        "www.gofundme.com"
+      ]
+    }
+  ]
+}

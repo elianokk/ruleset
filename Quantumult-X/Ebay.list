@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 324
+# Updated: 2026/12/15
+# Rule Count: 325
 
+host,community.ebay.cn,proxy
 host,ebay-25-assets.s3-us-west-1.amazonaws.com,proxy
 host-suffix,21centuryaccess.com,proxy
 host-suffix,4ebaytraders.com,proxy

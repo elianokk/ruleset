@@ -1,0 +1,3 @@
+DOMAIN,app.setapp.com
+DOMAIN,setapp.com
+DOMAIN,support.setapp.com

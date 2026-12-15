@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "www.collabora.com",
+        "www.collaboraoffice.com"
+      ]
+    }
+  ]
+}

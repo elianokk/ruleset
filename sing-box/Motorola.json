@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "assets.motorola.com",
+        "en-us.support.motorola.com",
+        "help.motorola.com",
+        "www.motorola.com"
+      ]
+    }
+  ]
+}

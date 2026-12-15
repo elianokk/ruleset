@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 128
+# Rule Count: 136
 
 domain_set:
   - configurator.bmw-motorrad.com
@@ -11,6 +11,9 @@ domain_set:
   - login.bmwusa.com
   - mibanco.bmw.es
   - mini.ca
+  - mini.com.do
+  - mini.com.ec
+  - mini.com.uy
   - myfi.bmw.fr
   - newsroom.rolls-roycemotorcars.com
   - offers.bmw.co.uk
@@ -81,6 +84,7 @@ domain_set:
   - www.bmw.bg
   - www.bmw.ca
   - www.bmw.ch
+  - www.bmw.cl
   - www.bmw.co.id
   - www.bmw.co.jp
   - www.bmw.co.kr
@@ -91,10 +95,12 @@ domain_set:
   - www.bmw.com.ar
   - www.bmw.com.au
   - www.bmw.com.br
+  - www.bmw.com.co
   - www.bmw.com.mt
   - www.bmw.com.mx
   - www.bmw.com.my
   - www.bmw.com.sg
+  - www.bmw.com.uy
   - www.bmw.cz
   - www.bmw.de
   - www.bmw.dk
@@ -124,6 +130,8 @@ domain_set:
   - www.bmwmotorrad.com.sg
   - www.mini.ca
   - www.mini.co.uk
+  - www.mini.com.co
+  - www.mini.com.pe
   - www.mini.de
   - www.rentaride.bmw-motorrad.com
   - www.rolls-roycemotorcars.com

@@ -313,3 +313,63 @@ class ProductScopeTests(unittest.TestCase):
         self.assertFalse(facts['Cisco'])
         for name in ('China', 'China-Native'):
             self.assertEqual(facts[name], [fact(host, 'suffix', 'category-securities-cn')])
+
+
+class RegistrationAndEndpointTests(unittest.TestCase):
+    def test_registration_never_approves_a_new_alias_or_overrides_fastoo(self):
+        host = 'facebok.com'
+        records = {host: ('facebook', 'Meta Platforms, Inc.')}
+        names = ('Facebook', 'Meta', 'Social Intl')
+        facts = {n: [fact(host, 'suffix', 'facebook')] for n in names}
+        scopes = {n: {('suffix', host)} for n in names}
+        review, = quality_report.candidates(scopes, facts, registrations=records)
+        self.assertEqual(review['registrant'], 'Meta Platforms, Inc.')
+        self.assertTrue(review['reason'])
+        self.assertFalse(quality_report.candidates(scopes, facts, managed={host}, registrations=records))
+        self.assertEqual(len(quarantine(facts, {}, {}, [])), len(names))
+
+    def test_registration_cannot_follow_a_source_match_or_destination_change(self):
+        host = 'instagrm.com'
+        names = ('Instagram', 'Meta', 'Social Intl')
+        records = {host: ('instagram', 'Instagram, LLC')}
+        for kind, source, destination in [('exact', 'instagram', names), ('suffix', 'facebook', names),
+                                          ('suffix', 'instagram', names[:2])]:
+            scopes = {n: {(kind, host)} for n in destination}
+            facts = {n: [fact(host, kind, source)] for n in names}
+            review, = quality_report.candidates(scopes, facts, registrations=records)
+            self.assertNotIn('registrant', review)
+            self.assertTrue(review['registration_scope_changed'])
+
+    def test_registrant_conflicts_are_not_silently_overwritten(self):
+        group = dict(source='facebook', organization='Meta Platforms, Inc.', hosts=['facebok.com'])
+        for groups in [[group, group], [dict(group, organization='Instagram, LLC')]]:
+            with self.assertRaises(BuildError):
+                quality_report.registration_snapshot(dict(date='2026-12-15', groups=groups))
+
+    def test_an_exact_service_cannot_expand_to_itself_or_a_parent_suffix(self):
+        from service_policy import check_endpoint_scope
+        host = 'login.tailscale.com'
+        for root in ('tailscale.com', host):
+            with self.assertRaisesRegex(ValueError, 'widened'):
+                check_endpoint_scope({('exact', host), ('suffix', root)}, 'Tailscale', 'exact', host,
+                                     exact_only=True)
+        check_endpoint_scope({('exact', host)}, 'Tailscale', 'exact', host, exact_only=True)
+        for root in ('ts.net', 'cern'):
+            with self.assertRaisesRegex(BuildError, 'unreviewed'):
+                quality_report.check_shared({'Other': {('suffix', root)}})
+
+    def test_unmapped_narrow_evidence_is_not_full_or_unrelated_coverage(self):
+        remote = {'ONE': {(2, 'test.site')}, 'TWO': {(2, 'nottest.site')}, 'THREE': {(3, 'test.site')}}
+        result = classify_upstream({'OTHER': {(3, 'sub.test.site')}}, remote, remote)
+        self.assertEqual(result['groups']['ONE']['status'], 'narrower')
+        self.assertEqual(result['groups']['ONE']['covered'], 0)
+        self.assertEqual(result['counts'], {'narrower': 1, 'none': 2})
+
+    def test_a_blocked_pixel_does_not_imply_any_service_route(self):
+        upstream = {'SITE': {(2, 'example.test')}}
+        base = {'ADS': {(3, 'pixel.example.test')}}
+        policy = classify_upstream(base, upstream, upstream)['groups']['SITE']
+        self.assertEqual((policy['status'], policy['routed']), ('policy_only', 0))
+        base['SITE-APP'] = {(3, 'login.example.test')}
+        row = classify_upstream(base, upstream, upstream)['groups']['SITE']
+        self.assertEqual((row['status'], row['routed']), ('narrower', 0))

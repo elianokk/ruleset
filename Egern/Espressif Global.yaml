@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 7
+
+domain_set:
+  - board-manager.espressif.com
+  - components.espressif.com
+  - developer.espressif.com
+  - docs.espressif.com
+  - documentation.espressif.com
+  - www.esp32.com
+  - www.espressif.com

@@ -917,11 +917,11 @@
   "brand_review": {
     "counts": {
       "catalog": 96,
-      "approved": 270,
+      "approved": 281,
       "limited": 9,
       "covered": 1,
       "excluded": 9,
-      "deferred": 922,
+      "deferred": 911,
       "new": 0,
       "changed": 0,
       "removed": 0

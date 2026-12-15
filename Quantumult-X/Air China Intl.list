@@ -1,0 +1,33 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 28
+
+host,www.airchina.ae,proxy
+host,www.airchina.at,proxy
+host,www.airchina.ca,proxy
+host,www.airchina.ch,proxy
+host,www.airchina.co.id,proxy
+host,www.airchina.co.in,proxy
+host,www.airchina.co.th,proxy
+host,www.airchina.co.uk,proxy
+host,www.airchina.com.au,proxy
+host,www.airchina.com.br,proxy
+host,www.airchina.com.my,proxy
+host,www.airchina.com.ph,proxy
+host,www.airchina.com.tw,proxy
+host,www.airchina.de,proxy
+host,www.airchina.dk,proxy
+host,www.airchina.es,proxy
+host,www.airchina.fr,proxy
+host,www.airchina.gr,proxy
+host,www.airchina.hk,proxy
+host,www.airchina.hu,proxy
+host,www.airchina.it,proxy
+host,www.airchina.jp,proxy
+host,www.airchina.kr,proxy
+host,www.airchina.nz,proxy
+host,www.airchina.se,proxy
+host,www.airchina.sg,proxy
+host,www.airchina.us,proxy
+host,www.airchina.vn,proxy

@@ -1,5 +1,6 @@
 """Check what a client will actually match after merges, filters and region updates."""
 from collections import Counter, defaultdict
+from datetime import date
 from ipaddress import collapse_addresses, ip_network
 import json
 import re
@@ -12,7 +13,7 @@ from business_allow import load as business_allow
 from catalog_audit import read_scopes
 from dns_policy import DOT
 from ip_rules import KAKAO_API_HOSTS
-from service_policy import RETIRED, TENANT_ROOTS
+from service_policy import ENDPOINTS, RETIRED, TENANT_ROOTS
 from routing_quality import (DIRECT, MAIN, PAIRS, VERIFIED, encode, overlaps, owner_rule,
                              policies, risk, verified_use)
 
@@ -120,6 +121,24 @@ for host, category in [('auth.kakaobank.com', 'Banks'), ('www.kakaopay.com', 'Pa
                        ('webofficial.kakaogames.com', 'Games Intl'), ('www.kakaogamescorp.com', 'Games Intl')]:
     CASES.append((host, ['KakaoTalk', *MAIN, 'Kakao', 'China'], [category, 'Kakao']))
 
+# Check both directions. A mainland rule is not a fallback for a global site.
+for local, overseas, domestic_host in [
+    ('airchina', 'Air China Intl', 'www.airchina.com.cn'), ('anker', 'Anker Intl', 'www.anker.com.cn'),
+    ('espressif', 'Espressif Global', 'www.espressif.com.cn'), ('Ctrip', 'Trip.com', 'www.ctrip.com'),
+    ('Tmall', 'Tmall HK', 'www.tmall.com'),
+]:
+    CASES.append((domestic_host, [overseas, local, *DIRECT, 'China'], [local, 'China-Native', 'China']))
+    for item in ENDPOINTS:
+        if item['name'] == overseas:
+            CASES.extend((host, [local, *DIRECT, 'China', *MAIN, overseas], [overseas]) for host in item['hosts'])
+
+for host, product in [('feedly.com', 'Feedly'), ('www.inoreader.com', 'Inoreader'), ('rsshub.app', 'RSSHub'),
+                      ('www.musixmatch.com', 'Musixmatch'), ('easylist.to', 'EasyList'),
+                      ('api.accuweather.com', 'AccuWeather'), ('login.tailscale.com', 'Tailscale'),
+                      ('controlplane.tailscale.com', 'Tailscale'), ('home.cern', 'CERN')]:
+    CASES.append((host, [*DIRECT, *MAIN, product], [product]))
+CASES.append(('community.ebay.cn', [*DIRECT, 'China', 'Ebay', 'E-commerce'], ['Ebay', 'E-commerce']))
+
 TENANTS = {
     **{'probe.' + root: [] for root in sorted(TENANT_ROOTS)},
     'ipgeo.vercel.app': ['IP Check'], 'dropbox.zendesk.com': ['Dropbox', 'Cloud Storage'],
@@ -131,6 +150,9 @@ TENANTS = {
 }
 BLOCKED_CHILDREN = {
     'metrics.icloud.com': ('iCloud', 'Ads', 'Trackers'),
+    'analytics.facebook.com': ('Facebook', 'Ads', 'Analytics'),
+    'pixel.facebook.com': ('Facebook', 'Ads', 'Trackers'),
+    'pixel.facebook.net': ('Facebook', 'Privacy', 'Trackers'),
     'mcs-va.tiktokv.com': ('TikTok', 'Ads', 'Trackers'),
     'ad-instantpage-sg.tiktokv.com.edgekey.net': ('TikTok', 'Privacy', 'Trackers'),
     'mon-boot.tiktokv.com.edgekey.net': ('TikTok', 'Privacy', 'Trackers'),
@@ -166,7 +188,7 @@ def check_payment_and_social(scopes):
 
 def check_shared(scopes):
     for name, scope in scopes.items():
-        for root in (*TENANT_ROOTS, 'zendesk.com', 'intuit', 'vercel.com', 'zscaler.net'):
+        for root in (*TENANT_ROOTS, 'zendesk.com', 'intuit', 'vercel.com', 'zscaler.net', 'cern'):
             if ('suffix', root) in scope:
                 raise BuildError(f'{name}: unreviewed shared or top-level suffix {root}')
     for name, hosts in {'PayPal CN': ['www.paypal.cn', 'objects.paypal.cn'], 'Nike CN': ['www.nike.com.cn'],
@@ -396,11 +418,24 @@ def classify_upstream(base, upstream, unmapped, *, managed=frozenset(), reviews=
     routes = set().union(*(rows for group, rows in base.items() if group not in excluded))
     blockers = set().union(*(base.get(code_for(n), {}) for n in NAMES))
     union = routes | blockers | set(base.get('BUSINESS-ALLOW', {}))
+
+    # A blocked pixel alone must not count as coverage of the service.
+    def roots(records):
+        return {root for kind, host in records if kind in (2, 3) for root in (host, *ancestors(host))}
+
+    limited_routes = roots(routes)
+    limited = limited_routes | roots(blockers) | roots(base.get('BUSINESS-ALLOW', ()))
     groups = {}
     for name in unmapped:
         total = len(upstream[name])
         count = sum(covered(pair, union) for pair in upstream[name])
         status = coverage_status(count, total)
+        if status == 'none':
+            suffixes = {h for k, h in upstream[name] if k == 2}
+            if suffixes & limited_routes:
+                status = 'narrower'
+            elif suffixes & limited:
+                status = 'policy_only'
         routed = sum(covered(pair, routes) for pair in upstream[name])
         blocked_only = sum(covered(pair, blockers) and not covered(pair, routes) for pair in upstream[name])
         groups[name] = {'status': status, 'covered': count, 'total': total,
@@ -412,9 +447,6 @@ def classify_upstream(base, upstream, unmapped, *, managed=frozenset(), reviews=
                  for (brand, source, kind, host, _), (row, _) in (reviews or {}).items()
                  if row['decision'] in ('deferred', 'excluded') and kind in ('domain', 'full')
                  for group in (brand, source)}
-    # A root-only or child match in another subscription cannot cover a suffix.
-    limited = {root for kind, host in union if kind in (2, 3)
-               for root in (host, *ancestors(host))}
     for name in sorted(base.keys() & upstream.keys()):
         total = len(upstream[name])
         missing = sorted(pair for pair in upstream[name] if not covered(pair, base[name]))
@@ -442,11 +474,28 @@ def classify_upstream(base, upstream, unmapped, *, managed=frozenset(), reviews=
             'blocker_only': sum(row['blocker_only'] for row in groups.values())}
 
 
-def candidates(scopes, facts, *, managed=frozenset()):
+def registration_snapshot(data):
+    # Registrant identity does not establish purpose. Never grant a routing or blocker exception.
+    date.fromisoformat(data['date'])
+    allowed = {'facebook': {'Meta Platforms, Inc.'}, 'instagram': {'Meta Platforms, Inc.', 'Instagram, LLC'}}
+    result = {}
+    for group in data['groups']:
+        source = group['source']
+        if group['organization'] not in allowed.get(source, ()):
+            raise BuildError(f'Unexpected registrant for {source}')
+        for host in group['hosts']:
+            if host in result or host.lower() != host or '.' not in host:
+                raise BuildError(f'Invalid or duplicate registration record: {host}')
+            result[host] = (source, group['organization'])
+    return result
+
+
+def candidates(scopes, facts, *, managed=frozenset(), registrations=None):
+    registrations = registrations or {}
     origins = defaultdict(set)
     for name, rows in facts.items():
         for kind, host, meta in rows:
-            if host in VERIFIED:
+            if host in VERIFIED or host in registrations:
                 origins[name, kind, host].add(meta['source'])
     names = defaultdict(list)
     for name, scope in scopes.items():
@@ -459,9 +508,23 @@ def candidates(scopes, facts, *, managed=frozenset()):
                 sources = origins[name, kind, value]
                 if sources and all(verified_use(name, kind, value, source) for source in sources):
                     continue
-            names[value].append(name)
-    return [{'host': host, 'reason': reason, 'subscriptions': sorted(set(names[host]))}
-            for host in sorted(names) if (reason := risk(host))]
+            names[value].append((name, kind))
+    result = []
+    for host, entries in sorted(names.items()):
+        reason = risk(host)
+        if not reason:
+            continue
+        row = {'host': host, 'reason': reason, 'subscriptions': sorted({n for n, _ in entries})}
+        if host in registrations:
+            source, organization = registrations[host]
+            expected = {source.capitalize(), 'Meta', 'Social Intl'}
+            if (set(row['subscriptions']) == expected and
+                    all(k == 'suffix' and origins[n, k, host] == {source} for n, k in entries)):
+                row['registrant'] = organization
+            else:
+                row['registration_scope_changed'] = True
+        result.append(row)
+    return result
 
 
 def apple_product_review(scopes, moves, managed):
@@ -498,7 +561,9 @@ def audit(build, base, upstream, geo):
     regional = json.loads((ROOT / 'region-conflicts.json').read_bytes())['conflicts']
     life = json.loads((STATE / 'lifecycle-report.json').read_bytes())
     managed = snapshot_domains()
-    reviews = candidates(scopes, json.loads((STATE / 'all-facts.json').read_bytes()), managed=managed)
+    snapshot = json.loads((STATE / 'registry/registration-evidence.json').read_bytes())
+    reviews = candidates(scopes, json.loads((STATE / 'all-facts.json').read_bytes()), managed=managed,
+                         registrations=registration_snapshot(snapshot))
     migrations = json.loads((STATE / 'registry/scope-migrations.json').read_bytes())
     retained = apple_product_review(scopes, migrations, managed)
     pending_icloud = sorted(set(retained['iCloud']) - {item['host'] for item in reviews})
@@ -514,6 +579,7 @@ def audit(build, base, upstream, geo):
             'overlaps': checked, 'unused_reviews': len(approved) - len(checked), 'example_order': order,
             'held': held, 'regional_holds': len(regional),
             'regional_quality_holds': [x for x in regional if x['action'] == 'held_for_quality_review'],
+            'registration_date': snapshot['date'],
             'review_candidates': reviews, 'icloud_usage_review': pending_icloud, 'apple_brand_only': retained,
             'brand_pending': {name: len(rows) for name, rows in
                               coverage['unreviewed_brand_rules'].items()},
@@ -535,6 +601,8 @@ def markdown(data):
     retained = data['apple_brand_only']
     suspects = data['review_candidates']
     facebook = sum('Facebook' in r['subscriptions'] for r in suspects)
+    registered = sum('registrant' in r for r in suspects)
+    changed = sum('registration_scope_changed' in r for r in suspects)
     lines = [
         '# 规则质量报告', '',
         '[返回首页](../README.md) · [构建流程](PIPELINE.md) · [逐项结果](../.ruleset/quality-report.json)', '',
@@ -579,6 +647,10 @@ def markdown(data):
         '全球站也在使用 `assets2.razerzone.com`，这个主机仍按品牌分流。`MINI` 可在 `BMW` 前单独指定线路。', '',
         '`Zotero` 同时收录在 `Academic`。`Khan Academy` 对托管在 Amazon S3 的课程音频只匹配具体主机。`Udemy` 收录 `udemy.com` 和 `udemycdn.com`，`udemylabs.com` 的用途待核实。', '',
         '## 待复核域名', '',
+        f"[注册资料](../.ruleset/registry/registration-evidence.json)按 {data['registration_date']} 的查询结果记录。"
+        f'待核对域名中，{registered} 个登记在 Meta 或 Instagram 名下。'
+        f'另有 {changed} 个域名的来源或匹配范围与登记时不同。'
+        '登记信息无法确认登录、支付等用途。这些域名继续留在复核清单，放行规则不变。', '',
         '[Meta 已停用 CrowdTangle](https://about.fb.com/news/2023/11/new-tools-to-support-independent-research/)。'
         '[Workplace 已于 2026 年 5 月 31 日关闭](https://about.fb.com/news/2021/10/workplace-fifth-birthday/)。'
         '`Facebook`、`Meta` 和 `Social Intl` 已移除这两项服务的后缀。'
@@ -619,9 +691,11 @@ def markdown(data):
         '将每组规则与所有客户端订阅的并集比较，得到下表。', '',
         '| 覆盖情况 | 分组数 |', '| :--- | ---: |',
         *(f'| {label} | {totals.get(key, 0)} |' for key, label in
-          [('full', '全部覆盖'), ('partial', '部分覆盖'), ('none', '未覆盖'), ('empty', '空分组')]), '',
+          [('full', '全部覆盖'), ('partial', '部分覆盖'), ('narrower', '仅覆盖更小范围'),
+           ('policy_only', '仅放行或拦截规则匹配部分主机'), ('none', '未覆盖'), ('empty', '空分组')]), '',
         f"其中 {data['upstream']['blocker_only']:,} 条记录只在拦截规则中匹配，按上游分组分别计数。"
-        '逐项结果中的 `routed` 单独统计业务和直连订阅。覆盖数无法证明业务分类正确。'
+        '表中“仅覆盖更小范围”表示业务或直连规则只匹配部分主机。仅放行或拦截的主机另计。'
+        '逐项结果中的 `routed` 只统计被业务和直连订阅完整匹配的上游记录。'
         '关键词和正则只比较同类型的原文。[查看 GeoSite 差异](../Geo/DIFFERENCES.md)', '',
         f"另有 {sum(same.values())} 个同名分组。逐组对照对应订阅，完整覆盖 {same.get('full', 0)} 组，"
         f"部分覆盖 {same.get('partial', 0)} 组，仅覆盖更小范围 {same.get('narrower', 0)} 组，未覆盖 {same.get('none', 0)} 组，空分组 {same.get('empty', 0)} 个。"
@@ -633,6 +707,11 @@ def markdown(data):
         '`PayPal CN` 收录中国区入口，`paypalbeacon.com` 归入 `Telemetry` 和 `Privacy`。'
         '[Braintree 两个支付接口](https://developer.paypal.com/braintree/graphql/guides/making_api_calls/)'
         '按完整主机名收录在 `Braintree`、`PayPal` 和 `Payments Intl`。', '',
+        '`Air China Intl` 和 `Trip.com` 分别收录国航海外站和携程国际站。国内站沿用原有直连规则。'
+        '`Ebay` 只补入[香港卖家中心](https://pages.ebay.com.hk/sellercenter/)列出的 `community.ebay.cn`。', '',
+        '`Tailscale` 保留官网、登录、控制和状态页。'
+        '[不同网络共用 `ts.net`](https://tailscale.com/docs/concepts/tailnet-name)，订阅不匹配整个后缀。'
+        '`EasyList` 只匹配网站和论坛，不会导入广告过滤列表。', '',
         '渣打银行的[中国大陆站](https://www.sc.com/cn/)和[香港站](https://www.sc.com/hk/)都用 `www.sc.com`。'
         '域名规则无法区分这两个路径，因此 `Banks` 不收录整个 `sc.com`。'
         '`doubleclick.net` 下的不同主机分别用于广告和业务放行，不能用整段后缀替代。', '',

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "board-manager.espressif.com",
+        "components.espressif.com",
+        "developer.espressif.com",
+        "docs.espressif.com",
+        "documentation.espressif.com",
+        "www.esp32.com",
+        "www.espressif.com"
+      ]
+    }
+  ]
+}

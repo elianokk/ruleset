@@ -1,0 +1,16 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 10
+
+domain_set:
+  - mysecurity.eufylife.com
+  - passport.anker.com
+  - service.anker.com
+  - support.anker.com
+  - www.anker-in.com
+  - www.anker.com
+  - www.ankersolix.com
+  - www.eufy.com
+  - www.eufymake.com
+  - www.soundcore.com

@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 4
+
+host,assets.motorola.com,proxy
+host,en-us.support.motorola.com,proxy
+host,help.motorola.com,proxy
+host,www.motorola.com,proxy

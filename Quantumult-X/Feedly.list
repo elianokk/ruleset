@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 3
+
+host,docs.feedly.com,proxy
+host,feedly.com,proxy
+host,s1.feedly.com,proxy

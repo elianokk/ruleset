@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "docs.feedly.com",
+        "feedly.com",
+        "s1.feedly.com"
+      ]
+    }
+  ]
+}

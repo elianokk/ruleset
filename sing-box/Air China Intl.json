@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "www.airchina.ae",
+        "www.airchina.at",
+        "www.airchina.ca",
+        "www.airchina.ch",
+        "www.airchina.co.id",
+        "www.airchina.co.in",
+        "www.airchina.co.th",
+        "www.airchina.co.uk",
+        "www.airchina.com.au",
+        "www.airchina.com.br",
+        "www.airchina.com.my",
+        "www.airchina.com.ph",
+        "www.airchina.com.tw",
+        "www.airchina.de",
+        "www.airchina.dk",
+        "www.airchina.es",
+        "www.airchina.fr",
+        "www.airchina.gr",
+        "www.airchina.hk",
+        "www.airchina.hu",
+        "www.airchina.it",
+        "www.airchina.jp",
+        "www.airchina.kr",
+        "www.airchina.nz",
+        "www.airchina.se",
+        "www.airchina.sg",
+        "www.airchina.us",
+        "www.airchina.vn"
+      ]
+    }
+  ]
+}

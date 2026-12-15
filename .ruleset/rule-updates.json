@@ -158,8 +158,12 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Academic": {
-      "sha256": "45ddd95a1a3f4a4348e14c42ae6d2584ea784ae5418db7ffdf317406acb47bf0",
-      "updated_at_utc": "2026-12-15T01:49:44.928560+00:00"
+      "sha256": "25a1189f72a4a66b6b0271e0b56b347fe30e6ce82cc0a71c06729c2d2ec563ea",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
+    },
+    "AccuWeather": {
+      "sha256": "0f0ccadf35be6e148ba84fce490294588bb451327f72cb339ce455e92d0e3247",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "Ace Money Transfer": {
       "sha256": "734af3f77eb52ec526c6d7e0e70e4963b6df6a41bea25a8a62303d7d6293fb09",
@@ -220,6 +224,10 @@
     "Agilebits": {
       "sha256": "a7993ef71fe036ad302c4c619964df22938402a81c783111b1f284fd2cd7e3a9",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+    },
+    "Air China Intl": {
+      "sha256": "2807d9bc8514cd4949752f38aaab4c1601adce075a8f2e58df72602378b1dd6e",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "Airbnb": {
       "sha256": "0a462fd814527c7497583f23c245606addbb1603b84a5977faa0ee6ed20e648f",
@@ -320,6 +328,10 @@
     "Anime": {
       "sha256": "55dea49a19a7c38c4f7584a9a6de77f97dfe162e9b5d3e77ebed06a19bd81927",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Anker Intl": {
+      "sha256": "8e0c7ad77d6fcf7d4a807b68b4ff296c3ed49d22e43756da66e5e12e0e1b3807",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "Ankr": {
       "sha256": "7b4230fe91fcac61d142bbf58c7911d3e78a664d7e3bbca7e92afbb1aa0a90d3",
@@ -494,8 +506,8 @@
       "updated_at_utc": "2026-12-14T01:52:47.160528+00:00"
     },
     "BMW": {
-      "sha256": "7904a1f3a3682c91608fcaa63b2ef8899f73a9d11abcdaf1d3e7012273b03d2a",
-      "updated_at_utc": "2026-12-15T04:29:47.900933+00:00"
+      "sha256": "b3caac4736355a69af57c0d30d65484dff048dc5f3ad890240df97179f9e2cbd",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "BMW CN": {
       "sha256": "5b1163866cc163bc498ec591a3a9b64e08a3dbfa1b5ad9968556a9cc84447bd7",
@@ -829,6 +841,10 @@
       "sha256": "1a028f2adf3503ab9c8acb3bb09ba7f404b46ede49b3e0a55b0f3b7c589b2164",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
+    "CERN": {
+      "sha256": "590b9b12a90300aae687d8a7394a2fec19fcedd09176fdd74cee74095f2e8bfc",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
+    },
     "CIBC CA": {
       "sha256": "e4c90d19478b718487ea72b00bb4a0ff7349a2f0dd2de0fd49685ff3f42325be",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
@@ -1121,6 +1137,10 @@
       "sha256": "3687bafde75b8a7d7b5636ec9b9438179b7c9101259398a6b1f0ac8a4918153f",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
+    "Collabora": {
+      "sha256": "dae83a816204bbf8e5df73b8372c64296f7433b53efdbd5ef896c69410a41016",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
+    },
     "Comfy": {
       "sha256": "49ed55a0fe7bb73ab22f4a9da7e6cff7a352a22bd711be69837ca188618db7bb",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
@@ -1358,8 +1378,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Developer": {
-      "sha256": "d85db78833e2304c1a27f53cb1dba4fc346aff365fdef99a8cb9a8bdab597169",
-      "updated_at_utc": "2026-12-15T05:29:44.759295+00:00"
+      "sha256": "2ee5e9e9a3cfdab60795f2492ea683a54a44a85dce959f6855c9167813f1e838",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "Deviantart": {
       "sha256": "4423c941db499d60758d034e6f6c9b759d8b8090ec4cb83f4760b1dfd64c2ab9",
@@ -1494,8 +1514,8 @@
       "updated_at_utc": "2026-12-14T01:52:47.160528+00:00"
     },
     "E-commerce": {
-      "sha256": "ea708ebd9ad096c158c30a955d64ac2b5648ee87e0cb534c207291d85a700512",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "76fdec6c352068631223e1619e5743f879aaeb5176016d5894e3a980fcb1b64f",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "EA": {
       "sha256": "97290c9cd20a6c7aa174046ebabe4139d56777748c78bfc6c88c43727c27ba83",
@@ -1517,9 +1537,13 @@
       "sha256": "6e6e921c5577ab436d22b48564b764431a2017be3b838d35d2335c67644ee3f2",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "EasyList": {
+      "sha256": "a2ea03b94f1125070733f11e3c43b33906e3f8bb716d1b60f1b474171ddda2fe",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
+    },
     "Ebay": {
-      "sha256": "38a9820c1ab37f3e2daf015034ee2b0704a7c5e5313150ab05b611ff5c952b42",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "b4d225a40289de69d032fe265c0e34a1b8d0ca1e99ccd0f87c588e9fc7c53971",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "Ebuyer": {
       "sha256": "6cce0bdf9e22740593c2afcd128750d60ed7c694921c3e71456ebf7135d56755",
@@ -1601,6 +1625,10 @@
       "sha256": "e6562ae11615c655c7fa9d770d1f44a2b4295e02d2557e3f35507800ef5ede1a",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
+    "Espressif Global": {
+      "sha256": "25b634847dfebf66f74de580b5551750419021ab4d73e1a72ea483a5ed68e67f",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
+    },
     "Ethereum": {
       "sha256": "62ad9703103264e652d7f5986f824c4f13c93a21da304c3fef7649d361fa0df2",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -1653,6 +1681,10 @@
       "sha256": "12e2b202b5510db34d83d6382b1fd4024805ac84d818a0583e67fd25310e7964",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "FastStone": {
+      "sha256": "1f864a1da2c8d3f07048c3c695572a57b0a4e15a12489490e79059655bc3e93c",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
+    },
     "Fastlane": {
       "sha256": "fc1203474821493672fd0c9b4547c2cfb3f97b2ce95aff9cd5ebce71a48d45e4",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
@@ -1668,6 +1700,10 @@
     "Fedora": {
       "sha256": "a5477c3c6ff1158fde5295fd65724d89cf1ab9497ffcb87d695c4188a989c378",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+    },
+    "Feedly": {
+      "sha256": "14b498fed2a2a3ccb60a8ce6f38a9496f442a2eb67909536e710fe602b99116d",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "Feishu": {
       "sha256": "1b5f23bd7ae75c137be010d7750ee151cb7a84b6fe41b99a285ca1220178e3ef",
@@ -1921,6 +1957,10 @@
       "sha256": "d0b550ccd807df25f087d2889d8db0d9ff7e94f080f3b536b523d5ae4e6ef672",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
+    "GoFundMe": {
+      "sha256": "499ca8bc2300801a61a938592fb28a3a37e276725e86e34d63bbc6ff957af135",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
+    },
     "Godaddy": {
       "sha256": "02d17bf70c9472534d426ab670402fdbfbb8dc72b272af1d37bf5b4432d5ad5f",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
@@ -2000,6 +2040,10 @@
     "Grapheneos": {
       "sha256": "32f3e71439eb5641726e7e27ae59f04a5ecd5fe469319a3281241512aa5c286b",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+    },
+    "Gravatar": {
+      "sha256": "cbb6fe2ebcf5cc62a2485a7e3516fa806f53292fdc07b18499cc5fe7f47fc047",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "Groq": {
       "sha256": "8ac7f7c5656b493690d65176e01f050ea7cbc0f5215f64fad736dac3be72524a",
@@ -2276,6 +2320,10 @@
     "Initium Media": {
       "sha256": "75f3c22fdf4c21a5b6a64b5e3692414ae7905a1222977dbb51558f2b0795c5cf",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Inoreader": {
+      "sha256": "5fd7a5e7b5b60fbc18fc2a1ce03228dc5183d9246a34158a2ea43d21e83aafd1",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "Instagram": {
       "sha256": "98d598ddf01e00f1ef6f011c6391a81847c8c96d61ded104a2584e12056d51da",
@@ -2722,8 +2770,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "MINI": {
-      "sha256": "b89b183fee531ae9886d245266b59dabd81ff4916e12568ac4d444233b7f36d9",
-      "updated_at_utc": "2026-12-15T04:29:47.900933+00:00"
+      "sha256": "f0756d84f64407143e11162b0509ed445a70bc175fbd4275bc8f50c57698e9ce",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "MUBI": {
       "sha256": "0facdd6b2fccf36f8ff6ba302bee1b4b6a4f5eee660da4e8ea6c1b520fb7e989",
@@ -2985,6 +3033,10 @@
       "sha256": "0d110cb97c7642cac03790b2891946ff53e681cec3af34695e64f0def8f13ce8",
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
+    "Motorola": {
+      "sha256": "f44b7686eec6b89e2799ded252c632c7e52d9814c9b13d7f6075c391c01c5db5",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
+    },
     "Mox Bank HK": {
       "sha256": "ce7d0a68e2bce62aa955c9b4eec2b9c6cc00fed10785743f52828e2ea3fd2019",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
@@ -3000,6 +3052,10 @@
     "Muji": {
       "sha256": "13137f6c703d2dc74ac49f0b8600418da4baf9e847f5fcb27afe9388296594e9",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+    },
+    "Musixmatch": {
+      "sha256": "56074e0216ec0c126c26edba9645006e815b25c5f747f0921780e608995251ee",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "Myradio": {
       "sha256": "053062e95ace0f2f38548b423376f347817610d3af6d058981ada52ff872dc5d",
@@ -3249,6 +3305,10 @@
       "sha256": "f5a6ff2f25ee619b3d93ac5a1efa0f058daae30f6349b7bbc10c7b621a30c7ce",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
+    "Open Collective": {
+      "sha256": "ceb4e0d5165321e2ad1929d71afcdb7f2b5e6d51daef142afa84696c8e1bbdfb",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
+    },
     "OpenAI": {
       "sha256": "a1f18975f665517a8d0bd98917b6b6542dd462f8bf228fddfd0d908831ed31c6",
       "updated_at_utc": "2026-12-12T01:13:51.618421+00:00"
@@ -3288,6 +3348,10 @@
     "Oracle": {
       "sha256": "a59941a23ed24c32139e1b82f3dad245905bdc01b6e69e90e27542f228b856d4",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+    },
+    "Organic Maps": {
+      "sha256": "0ed4d62fb6537e0b817d47d3af8f264b6f539eae39a2404b4505c8f4c8d3e482",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "Organizations": {
       "sha256": "96bd1578c23a4a2e1a95487d0dea2a04fabf4eaf67189cda9ad9a115c9bb6b41",
@@ -3398,8 +3462,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Pearson": {
-      "sha256": "9d3849b39b56b7d92b0755ea79ebbe0780ff29bd7311664be37df011a133b94c",
-      "updated_at_utc": "2026-12-15T04:29:47.900933+00:00"
+      "sha256": "7b67d1dbc18db77d78bfc3e6c381568f5dcfcbc181537f27228f742e6b49c65c",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "Pearson CN": {
       "sha256": "5027727e878fc2400650dafc81b5b8167ae7db6f1bf602d91cdb7c02fac9a037",
@@ -3597,6 +3661,10 @@
       "sha256": "de473c76451b7f9396f219f5cec4a2fb27b890d8df458ec834e1067969058421",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Qwant": {
+      "sha256": "045665b02b4056733cd6ceb3a97c9dc1e954cef84d4c7e721ff8df88c60dd94e",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
+    },
     "Qwen": {
       "sha256": "f7c3b79cba07848b1a7abe04b33b27fe1d2941bd7c5d3e734f8c2cf3a9f02fc6",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
@@ -3612,6 +3680,10 @@
     "RFI": {
       "sha256": "d558db1d26336c9080bc1a25c8c1a1e1f570f3af096d45633eb3fa24fce297c8",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "RSSHub": {
+      "sha256": "75c66ee3a8b61d8eb358c24f1e7cd9d4019f30b5e2636e9c7a594380b8cfab45",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "RWKV": {
       "sha256": "22479664294aa7ce915224660b4668ca06ee56e6443258cc0b2ff7aae3ab49d6",
@@ -3929,6 +4001,10 @@
       "sha256": "7577cd9a19b04143d53f13be3be2e6efff0e7a887a1814cd1bdff5f0cae33c79",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Setapp": {
+      "sha256": "2ef8911ccf7cadbfc7703f9671eb7edf5771bf151ec46b7502df69aa24006b0a",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
+    },
     "Setn": {
       "sha256": "2c7284d16519980d9cbad010128ad43599c59cf622aeb1a25326e3e0caede1ed",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
@@ -4145,6 +4221,10 @@
       "sha256": "c24933ca68d47261c932cdb61c3b5bf52ad56c2cb2172e34df13e602d2ffd776",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
+    "Startpage": {
+      "sha256": "431f78ff6d3019185660a44ebab6df11cde10f9cb3593330688902c33c0d5ff4",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
+    },
     "Statuspage": {
       "sha256": "2cb353d092d42f4bec36d8334c5fff1ed5d661676d3033319d8ab0a417b2f03c",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
@@ -4264,6 +4344,10 @@
     "Tabby": {
       "sha256": "d4dec2cb76378775524ff4c09b883a013d06116ce59188c2edc2db8f8aa2df03",
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
+    },
+    "Tailscale": {
+      "sha256": "13535761c899c1cb0ba9bb9e4786e49bf8b01ed084395f5578ea3d9b59a4bc49",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "Taishin Bank TW": {
       "sha256": "a8bc49ef8f332c1a4c78a5a779f29c1fef5c3f010f7effcbe42c324a5115b8ad",
@@ -4485,6 +4569,10 @@
       "sha256": "6d054361475bfeffccedabc5cf39b7abe6ee61e7e4569a9c29f21b82bba6c4be",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Tmall HK": {
+      "sha256": "5c24b155dbe438503429435ffdebe4ee9f0f1681e06ccc51344024561e2b4516",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
+    },
     "Tmdb": {
       "sha256": "cfcbc7bed72c001a739d8737a25724801feed218ecea5062868602d7e0a0df40",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
@@ -4548,6 +4636,10 @@
     "Trezor": {
       "sha256": "6cb89d268f2ec225754695fb1763b992dce5bcca3c685228994cef0f38d141fd",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Trip.com": {
+      "sha256": "a4a1c7eea8d8c306618c4941f5a8ba164a7aefbb54c056e570ccc2873b15d042",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "TronGrid": {
       "sha256": "3c32532993795dc64bc8163890c59c9c0b315ee043ccb176102915abe15106aa",
@@ -4636,6 +4728,10 @@
     "USA Today": {
       "sha256": "6478a4744930423edb67459df07f9402e0ddce3287db03f45426ff4ca7eb9524",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Uber Eats": {
+      "sha256": "6c1f79c4d46388293dd589a22939d0a7277bf0a5e73381f30fecde39cb9caf9b",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "Ubisoft": {
       "sha256": "0d5af099aa10b7190a96aa232415a5f8bd511347a5edab75f3abe7314d7503a3",
@@ -4782,8 +4878,8 @@
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Volvo": {
-      "sha256": "bb5112d82e89f293bc41a46f6c05d7c56f9a747030ac88b120e1859d7f95085f",
-      "updated_at_utc": "2026-12-15T05:02:48.743476+00:00"
+      "sha256": "7edbe6e9f30c888463e3078f019893715ec63ea8e61f34bbb37375009f7754e4",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "Volvo CN": {
       "sha256": "034be30236496f87e6335db95ede6420575443c40feba49b4405f3b1e143c87b",
@@ -5092,6 +5188,10 @@
     "Zendesk": {
       "sha256": "e272d8314d4ed0238ed52fab0ee23d94bda8ec13340cf299c0efacedb5439e67",
       "updated_at_utc": "2026-12-15T05:02:48.743476+00:00"
+    },
+    "Zeplin": {
+      "sha256": "49a78405cc528bc74104757fafa101ff1098970aad41913e5b00532f8bcab37f",
+      "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "Zerion": {
       "sha256": "5d4dea9d1cdf756e15c9383b235315fc2e03b1f453110acd2672a2d278081f30",

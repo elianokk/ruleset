@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 3
+
+host,api.qwant.com,proxy
+host,help.qwant.com,proxy
+host,www.qwant.com,proxy

@@ -2,6 +2,7 @@ DOMAIN,apps.ilongman.com
 DOMAIN,mypte.pearsonpte.com
 DOMAIN,www.activelearnprimary.co.uk
 DOMAIN,www.connectionseducation.com
+DOMAIN,www.pearson.ch
 DOMAIN,www.pearsonactivelearn.com
 DOMAIN,www.pearsonplaces.com.au
 DOMAIN,www.pearsonpte.com

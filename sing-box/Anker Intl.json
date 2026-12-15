@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "mysecurity.eufylife.com",
+        "passport.anker.com",
+        "service.anker.com",
+        "support.anker.com",
+        "www.anker-in.com",
+        "www.anker.com",
+        "www.ankersolix.com",
+        "www.eufy.com",
+        "www.eufymake.com",
+        "www.soundcore.com"
+      ]
+    }
+  ]
+}
