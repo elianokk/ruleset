@@ -457,6 +457,9 @@ def main() -> int:
         foreign_roots = set(by_name['Foreign Direct']['suffix'])
         foreign_exacts = set(by_name['Foreign Direct']['exact'])
         foreign_owned = set()
+        from routing_quality import risk
+        from classification_guard import _current_covers
+        previous_native = previous_direct.get('China-Native', set())
         for domain in sorted(source_domains):
             if domain in foreign_exacts or any(p in foreign_roots for p in [domain,*ancestors(domain)]):
                 foreign_owned.add(domain)
@@ -469,7 +472,10 @@ def main() -> int:
             if hit is None and domain in protected_ancestors: hit = protected_ancestors[domain]
             if hit:
                 conflicts.append({'domain': domain, 'protected_rule': hit[1], 'protected_kind': hit[0], 'action': 'held_from_China-Native'})
-            else: add_domains.add(domain)
+            elif not _current_covers('suffix', domain, previous_native) and (reason := risk(domain)):
+                conflicts.append({'domain': domain, 'reason': reason, 'action': 'held_for_quality_review'})
+            else:
+                add_domains.add(domain)
         native = by_name['China-Native']
         native_exact, native_suffix = set(native['exact'])-dead_domains, (set(native['suffix']) | add_domains)-dead_domains
         native_exact = {d for d in native_exact if d not in foreign_exacts and not any(p in foreign_roots for p in [d,*ancestors(d)])}

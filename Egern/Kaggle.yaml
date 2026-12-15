@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 4
+
+domain_suffix_set:
+  - kaggle.com
+  - kaggle.io
+  - kaggle.net
+  - kaggleusercontent.com

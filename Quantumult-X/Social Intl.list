@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 869
+# Updated: 2026/12/15
+# Rule Count: 872
 
 host,discord-attachments-uploads-prd.storage.googleapis.com,proxy
 host,e122475.dscg.akamaiedge.net,proxy
@@ -15,6 +15,7 @@ host,linkedin.sc.omtrdc.net,proxy
 host,live-patreon-marketing.pantheonsite.io,proxy
 host,news.ycombinator.com,proxy
 host,producthunt.com,proxy
+host,talk-apps.kakao.com,proxy
 host,www.producthunt.com,proxy
 host,www.quora.com.cdn.cloudflare.net,proxy
 host-suffix,4cdn.org,proxy
@@ -858,6 +859,7 @@ host-suffix,wwwmfacebook.com,proxy
 host-suffix,x.com,proxy
 host-suffix,zuckerberg.com,proxy
 host-suffix,zuckerberg.net,proxy
+ip-cidr,27.0.236.28/32,proxy,no-resolve
 ip-cidr,91.105.192.0/23,proxy,no-resolve
 ip-cidr,91.108.4.0/22,proxy,no-resolve
 ip-cidr,91.108.8.0/22,proxy,no-resolve
@@ -865,6 +867,7 @@ ip-cidr,91.108.12.0/22,proxy,no-resolve
 ip-cidr,91.108.16.0/22,proxy,no-resolve
 ip-cidr,91.108.20.0/22,proxy,no-resolve
 ip-cidr,91.108.56.0/22,proxy,no-resolve
+ip-cidr,121.53.91.22/32,proxy,no-resolve
 ip-cidr,149.154.160.0/20,proxy,no-resolve
 ip-cidr,185.76.151.0/24,proxy,no-resolve
 ip6-cidr,2001:67c:4e8::/48,proxy,no-resolve

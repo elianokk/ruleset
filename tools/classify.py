@@ -51,13 +51,25 @@ def eligible(r, *, global_scope=False):
         return False
     return global_scope or not (r.id in native_ids or 'cn' in r.attrs or r.value.endswith('.cn') or r.value in reviewed_direct)
 
+pending_brand_rules = {}
+
+
 def brand_ids(brand):
     ids = set(s.resolve(brand['source_tag']))
     for tag in brand.get('exclude_tags', []):
         ids.difference_update(s.resolve(tag))
+    blocked = {s.rules[i].value for i in ids if set(s.rules[i].attrs) & {'ads', 'telemetry'}}
+    if 'reviewed_suffixes' in brand:
+        roots = set(brand['reviewed_suffixes'])
+        if any('.' not in root or not valid_host(brand['name'], root) for root in roots):
+            raise RuntimeError(f"Invalid reviewed suffix for {brand['name']}")
+        if not brand.get('evidence') or any(not u.startswith('https://') for u in brand['evidence']):
+            raise RuntimeError(f"Missing brand evidence: {brand['name']}")
+        reviewed = {i for i in ids if s.rules[i].kind == 'domain' and s.rules[i].value in roots}
+        pending_brand_rules[brand['name']] = sorted({s.rules[i].raw for i in ids - reviewed})
+        ids = reviewed
     # Region is a routing choice, not a reason to lose a known brand domain.
     # A second @cn declaration must not reintroduce the same tagged ad host.
-    blocked = {s.rules[i].value for i in ids if set(s.rules[i].attrs) & {'ads', 'telemetry'}}
     return {i for i in ids if eligible(s.rules[i], global_scope=True) and s.rules[i].value not in blocked}
 
 def normalize(r):
@@ -248,6 +260,18 @@ for tag, name in GAME_TAGS.items():
         covered_tag_categories[tag].add('Games Intl')
         tag_display_names.setdefault(tag, regional_name(name))
 
+def official_hosts(product, name):
+    for host in product.get('hosts', []):
+        kind, value = host.get('kind'), host.get('value', '').lower().rstrip('.')
+        if kind not in {'exact', 'suffix'} or not valid_host(name, value):
+            raise RuntimeError(f'{name} has an invalid official host selector: {host}')
+        evidence_url = host.get('evidence_url', product.get('evidence_url', ''))
+        if not evidence_url.startswith('https://'):
+            raise RuntimeError(f'{name} has a host selector without HTTPS evidence')
+        source = 'audited-service-host' if name == 'iMessage' else 'audited-official-host'
+        yield kind, value, {'source': source, 'url': evidence_url, 'note': product.get('evidence_note', '')}
+
+
 # Brand-specific rules use pinned upstream service tags where available. A small
 # number of Google product entry hosts come from the documented official network
 # requirements; they remain exact, auditable facts rather than inferred roots.
@@ -264,15 +288,7 @@ for product in BRAND_PRODUCTS:
         ids.update(i for i in s.resolve(brand_tag) if under_roots(s.rules[i].value, product['domains']))
     ids = {i for i in ids if eligible(s.rules[i], global_scope=product.get('include_regional_domains', False))}
     vals, unsupported = facts(ids)
-    for host in product.get('hosts', []):
-        kind, value = host.get('kind'), host.get('value', '').lower().rstrip('.')
-        if kind not in {'exact', 'suffix'} or not valid_host(name, value):
-            raise RuntimeError(f'{name} has an invalid official host selector: {host}')
-        evidence_url = product.get('evidence_url', '')
-        if not evidence_url.startswith('https://'):
-            raise RuntimeError(f'{name} has a host selector without HTTPS evidence')
-        vals.append((kind, value, {'source': 'audited-service-host' if name == 'iMessage' else 'audited-official-host', 'url': evidence_url,
-                                   'note': product.get('evidence_note', '')}))
+    vals.extend(official_hosts(product, name))
     if not vals:
         raise RuntimeError(f'{name} has no portable source records')
     services[('Brand Services', name)].extend(vals)
@@ -288,6 +304,21 @@ for product in BRAND_PRODUCTS:
                            'unsupported_records': len(unsupported),
                            'official_hosts': product.get('hosts', []),
                            'evidence_url': product.get('evidence_url')})
+
+# A multi-service brand is not itself a single routing purpose. Select services
+# before building aggregates, using the very same facts as the brand bundle.
+brand_inputs = {}
+for brand in BRANDS:
+    name = brand['name']
+    ids = brand_ids(brand)
+    vals, unsupported = facts(ids)
+    vals.extend(official_hosts(brand, name))
+    brand_inputs[name] = ids, vals, unsupported
+    for category, hosts in brand.get('purposes', {}).items():
+        selected = [v for v in vals if v[1] in hosts]
+        if category not in CATEGORY_NAMES or {v[1] for v in selected} != set(hosts):
+            raise RuntimeError(f'Unknown or missing {name} service for {category}: {hosts}')
+        CATEGORY_INLINE[category].extend(selected)
 
 # Zoom Meetings endpoints belong to Communication. Keep the regional route
 # separately selectable, just as for other international service categories.
@@ -319,6 +350,8 @@ TAG_NAMES.update({
 })
 for tag, inferred in sorted(TAG_CATEGORIES.items()):
     explicit = covered_tag_categories.get(tag, set())
+    if BRAND_NAMES_BY_TAG.get(tag) in pending_brand_rules:
+        continue  # Reviewed multi-service tags use only the selected purposes above.
     if tag in CATEGORY_OVERRIDES:
         assigned = CATEGORY_OVERRIDES[tag]
     elif explicit:
@@ -565,8 +598,7 @@ route(all_facts, category_by_name, requested_status)
 brand_reports = []
 for brand in BRANDS:
     name, root_tag = brand['name'], brand['source_tag']
-    ids = brand_ids(brand)
-    vals, unsupported = facts(ids)
+    ids, vals, unsupported = brand_inputs[name]
     members = set(brand.get('members', [])) | brand_product_names[name]
     # Region rules stay independently routable, even when covered by a global subscription.
     regions = set(brand.get('regional_members', []))
@@ -594,11 +626,14 @@ for brand in BRANDS:
                           'product_candidates': candidates, 'regional_members': sorted(regions),
                           'unsupported_records': len(unsupported), 'unsupported': unsupported, 'products': sorted(members)})
 company_tags = {child for child, _, _ in s.includes['category-companies']}
-coverage = {'brands': brand_reports, 'company_tags': sorted(company_tags),
+coverage = {'brands': brand_reports, 'unreviewed_brand_rules': pending_brand_rules, 'company_tags': sorted(company_tags),
             'brand_candidates': sorted(company_tags - BRAND_NAMES_BY_TAG.keys()),
             'category_candidates': sorted(t for t in s.direct if t.startswith('category-')
                                           and t != 'category-stun' and not any(t in names for names in CATEGORY_SOURCES.values()))}
 (out / 'brand-coverage.json').write_text(json.dumps(coverage, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
+
+from routing_quality import screen
+screen(all_facts, previous_canonical, review_decisions, brand_reports)
 
 pending_canonical = {}
 for name, vals in sorted(all_facts.items()):

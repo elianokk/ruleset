@@ -139,6 +139,14 @@ class HomepageDocumentationTests(unittest.TestCase):
         self.assertIn('放在 **Ads** 前', text)
         self.assertIn('/owner/ruleset/main/DNS/Apple%20DNS%20CN.txt)', text)
 
+    def test_blocking_table_shows_pcdn_after_privacy(self):
+        docs.homepage(self.build, icon_count=1)
+        section = self.page.read_text('utf8').split('<a name="blocking"></a>', 1)[1]
+        main, details = section.split('<details>', 1)
+        self.assertEqual(re.findall(r'^\| \*\*(.*?)\*\* \|', main, re.M),
+                         ['Business Allow', 'Ads', 'Privacy', 'pcdn'])
+        self.assertNotIn('pcdn', details.split('</details>', 1)[0])
+
     def test_each_subscription_row_keeps_all_clients_and_category_banners(self):
         docs.homepage(self.build, icon_count=1)
         text = self.page.read_text('utf8')

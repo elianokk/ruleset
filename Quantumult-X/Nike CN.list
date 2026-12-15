@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 20
+# Updated: 2026/12/15
+# Rule Count: 21
 
+host,www.nike.com.cn,direct
 host-suffix,just-do-it.cn,direct
 host-suffix,nike-shox.cn,direct
 host-suffix,nike.cn,direct

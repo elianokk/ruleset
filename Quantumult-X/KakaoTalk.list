@@ -1,6 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 1
+# Updated: 2026/12/15
+# Rule Count: 4
 
 host,kakaotalk.com,proxy
+host,talk-apps.kakao.com,proxy
+ip-cidr,27.0.236.28/32,proxy,no-resolve
+ip-cidr,121.53.91.22/32,proxy,no-resolve

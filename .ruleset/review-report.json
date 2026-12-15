@@ -1,10 +1,10 @@
 {
   "notifications": "paused",
-  "decisions": 13,
+  "decisions": 21,
   "counts": {
     "domain": {
-      "approve": 10,
-      "defer": 3,
+      "approve": 16,
+      "defer": 5,
       "reject": 0
     },
     "ip": {
@@ -319,6 +319,176 @@
         }
       ],
       "publication_status": "published"
+    },
+    {
+      "id": "service-www.paypal.cn",
+      "kind": "domain",
+      "match": "exact",
+      "value": "www.paypal.cn",
+      "action": "approve",
+      "name": "PayPal CN",
+      "category": "Foreign Direct",
+      "reviewed_at": "2026-12-15",
+      "evidence": [
+        "https://www.paypal.cn/portal/help/article/282?locale.x=zh"
+      ],
+      "reason": "PayPal 中国商户帮助页。国际支付 API 保持原线路。",
+      "target_outputs": [
+        {
+          "name": "PayPal CN",
+          "present": true
+        },
+        {
+          "name": "Foreign Direct",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "id": "service-objects.paypal.cn",
+      "kind": "domain",
+      "match": "exact",
+      "value": "objects.paypal.cn",
+      "action": "approve",
+      "name": "PayPal CN",
+      "category": "Foreign Direct",
+      "reviewed_at": "2026-12-15",
+      "evidence": [
+        "https://objects.paypal.cn/ppcn-martech-infostore/tscp-multi-account-management-operation-guide.pdf"
+      ],
+      "reason": "PayPal 中国商户操作指南的文件主机。",
+      "target_outputs": [
+        {
+          "name": "PayPal CN",
+          "present": true
+        },
+        {
+          "name": "Foreign Direct",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "id": "service-www.nike.com.cn",
+      "kind": "domain",
+      "match": "exact",
+      "value": "www.nike.com.cn",
+      "action": "approve",
+      "name": "Nike CN",
+      "category": "Foreign Direct",
+      "reviewed_at": "2026-12-15",
+      "evidence": [
+        "https://www.nike.com.cn/"
+      ],
+      "reason": "Nike 中国官网。只匹配这个主机。",
+      "target_outputs": [
+        {
+          "name": "Nike CN",
+          "present": true
+        },
+        {
+          "name": "Foreign Direct",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "id": "service-apzones.com",
+      "kind": "domain",
+      "match": "suffix",
+      "value": "apzones.com",
+      "action": "approve",
+      "name": "Apple CN",
+      "category": "Foreign Direct",
+      "reviewed_at": "2026-12-15",
+      "evidence": [
+        "https://support.apple.com/zh-cn/101555"
+      ],
+      "reason": "Apple 将子域列为中国大陆 iCloud 服务。后缀包含根域，根域原属 Apple，本次未查到根域的 A 或 AAAA 记录。",
+      "target_outputs": [
+        {
+          "name": "Apple CN",
+          "present": true
+        },
+        {
+          "name": "Foreign Direct",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "id": "service-www.pearsonpte.com.cn",
+      "kind": "domain",
+      "match": "exact",
+      "value": "www.pearsonpte.com.cn",
+      "action": "approve",
+      "name": "Pearson CN",
+      "category": "Foreign Direct",
+      "reviewed_at": "2026-12-15",
+      "evidence": [
+        "https://www.pearsonpte.com.cn/help-center/"
+      ],
+      "reason": "培生 PTE 中国站。全球报名入口独立归 Pearson。",
+      "target_outputs": [
+        {
+          "name": "Pearson CN",
+          "present": true
+        },
+        {
+          "name": "Foreign Direct",
+          "present": true
+        },
+        {
+          "name": "China",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "id": "service-talk-apps.kakao.com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "talk-apps.kakao.com",
+      "action": "approve",
+      "name": "KakaoTalk",
+      "category": "Social Intl",
+      "reviewed_at": "2026-12-15",
+      "evidence": [
+        "https://developers.kakao.com/docs/en/reference/firewall"
+      ],
+      "reason": "KakaoTalk 通用链接。共享账户和接口只归 Kakao。",
+      "target_outputs": [
+        {
+          "name": "KakaoTalk",
+          "present": true
+        },
+        {
+          "name": "Social Intl",
+          "present": true
+        }
+      ],
+      "publication_status": "published"
     }
   ],
   "deferred": [
@@ -367,12 +537,32 @@
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-httpdns-cn#L22"
       ],
       "reason": "上游 category-httpdns-cn 标注 @ads。属于应用 HTTPDNS 线索，不足以证明是供用户使用的公共解析端点；暂缓直连批准，保留在候选与拦截审核范围。"
+    },
+    {
+      "id": "review-duolingotest.cn",
+      "kind": "domain",
+      "match": "suffix",
+      "value": "duolingotest.cn",
+      "action": "defer",
+      "name": "Duolingo CN",
+      "reviewed_at": "2026-12-15",
+      "reason": "国内补充名单中的根域没有公共 A 或 AAAA 记录。保留当前范围，未核实用途前不归入考试服务。"
+    },
+    {
+      "id": "review-duolingoenglishtest.cn",
+      "kind": "domain",
+      "match": "suffix",
+      "value": "duolingoenglishtest.cn",
+      "action": "defer",
+      "name": "Duolingo CN",
+      "reviewed_at": "2026-12-15",
+      "reason": "国内补充名单中的根域没有公共 A 或 AAAA 记录。保留当前范围，未核实用途前不归入考试服务。"
     }
   ],
   "rejected": [],
-  "event": "push",
-  "run_id": "49304591968",
-  "run_attempt": "1",
+  "event": "local",
+  "run_id": null,
+  "run_attempt": null,
   "category_ip_counts": {
     "AI Intl": 3,
     "Academic": 0,
@@ -388,7 +578,7 @@
     "Crypto": 0,
     "DDNS": 0,
     "Developer": 105,
-    "DoH": 12,
+    "DoH": 15,
     "E-commerce": 0,
     "Emby": 0,
     "Finance": 162,
@@ -403,7 +593,7 @@
     "Password Managers": 0,
     "Payments Intl": 191,
     "Remote Control": 0,
-    "Social Intl": 14,
+    "Social Intl": 16,
     "Speedtest": 0,
     "Tech Media": 0,
     "VoIP": 0,

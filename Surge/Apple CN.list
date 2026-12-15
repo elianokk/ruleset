@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 129
+# Updated: 2026/12/15
+# Rule Count: 130
 
 DOMAIN,a1.mzstatic.com
 DOMAIN,a2.mzstatic.com
@@ -94,6 +94,7 @@ DOMAIN-SUFFIX,applestore.com.cn
 DOMAIN-SUFFIX,appletv4.cn
 DOMAIN-SUFFIX,appletv4.com.cn
 DOMAIN-SUFFIX,appstoreapple.cn
+DOMAIN-SUFFIX,apzones.com
 DOMAIN-SUFFIX,beats1.cn
 DOMAIN-SUFFIX,beats1.com.cn
 DOMAIN-SUFFIX,beats2.com.cn

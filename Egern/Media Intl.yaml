@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 1006
+# Updated: 2026/12/15
+# Rule Count: 1007
 
 domain_set:
   - abematv.akamaized.net
@@ -539,6 +539,7 @@ domain_suffix_set:
   - mediaclip.jp
   - megaphone.fm
   - megogo.net
+  - melon.com
   - metacritic.com
   - mgo-images.com
   - mgo.com

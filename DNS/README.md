@@ -12,7 +12,7 @@
 
 要让上述下载直连，请将 `Google CN` 放在 `Google` 前，策略选 `DIRECT`。如需代理，给 `Google CN` 指定节点。其他 Google 服务仍按各自的规则分流。
 
-DNS Intl 和 DoH 目前列出的域名和 IP 相同，DoT 也使用其中部分域名和相同的公共解析地址。按需选择端点清单即可。要区分协议，还需在客户端指定协议和端口。
+DNS Intl 包含 DoH 和 DoT 的端点，也收录普通解析地址。[Yandex DNS](https://dns.yandex.com/) 的三个主机名同时支持 HTTPS 和 TLS。要区分协议，请在客户端指定协议和端口。
 
 ## 下载与使用
 

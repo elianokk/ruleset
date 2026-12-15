@@ -465,6 +465,28 @@
     "status": "generated"
   },
   {
+    "name": "Acer",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 3,
+    "domain_rules": 3,
+    "path": "canonical/Acer.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Acer CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Acer CN.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Actalis",
     "categories": [
       "Certificates"
@@ -1032,8 +1054,8 @@
       "Foreign Direct"
     ],
     "exact": 63,
-    "suffix": 60,
-    "domain_rules": 123,
+    "suffix": 61,
+    "domain_rules": 124,
     "path": "canonical/Apple CN.canonical.txt",
     "status": "generated"
   },
@@ -1661,8 +1683,8 @@
       "Banks"
     ],
     "exact": 138,
-    "suffix": 564,
-    "domain_rules": 702,
+    "suffix": 565,
+    "domain_rules": 703,
     "path": "canonical/Banks.canonical.txt",
     "status": "generated"
   },
@@ -2705,11 +2727,12 @@
     "categories": [
       "China",
       "China-Native",
-      "Domestic aggregate"
+      "Domestic aggregate",
+      "Foreign Direct"
     ],
-    "exact": 115,
-    "suffix": 8488,
-    "domain_rules": 8603,
+    "exact": 119,
+    "suffix": 8493,
+    "domain_rules": 8612,
     "path": "canonical/China.canonical.txt",
     "status": "generated"
   },
@@ -2932,6 +2955,17 @@
     "suffix": 56,
     "domain_rules": 58,
     "path": "canonical/Cloud Storage.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CloudConvert",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/CloudConvert.canonical.txt",
     "status": "generated"
   },
   {
@@ -3220,6 +3254,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Coupang.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Coursera",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Coursera.canonical.txt",
     "status": "generated"
   },
   {
@@ -4060,6 +4105,28 @@
     "status": "generated"
   },
   {
+    "name": "Duolingo",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Duolingo.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Duolingo CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Duolingo CN.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Dynu",
     "categories": [
       "DDNS"
@@ -4423,6 +4490,17 @@
     "status": "generated"
   },
   {
+    "name": "Evernote",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Evernote.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Exodus",
     "categories": [
       "Crypto"
@@ -4635,6 +4713,17 @@
     "status": "generated"
   },
   {
+    "name": "Figma",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Figma.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Finance",
     "categories": [
       "Finance"
@@ -4795,9 +4884,9 @@
       "Domestic aggregate",
       "Foreign Direct"
     ],
-    "exact": 96,
-    "suffix": 360,
-    "domain_rules": 456,
+    "exact": 100,
+    "suffix": 365,
+    "domain_rules": 465,
     "path": "canonical/Foreign Direct.canonical.txt",
     "status": "generated"
   },
@@ -5037,9 +5126,9 @@
     "categories": [
       "Games Intl"
     ],
-    "exact": 113,
-    "suffix": 809,
-    "domain_rules": 922,
+    "exact": 114,
+    "suffix": 810,
+    "domain_rules": 924,
     "path": "canonical/Games Intl.canonical.txt",
     "status": "generated"
   },
@@ -6316,6 +6405,17 @@
     "status": "generated"
   },
   {
+    "name": "Intuit",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 6,
+    "domain_rules": 6,
+    "path": "canonical/Intuit.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "InvestEngine",
     "categories": [
       "Finance"
@@ -6559,13 +6659,35 @@
     "status": "generated"
   },
   {
+    "name": "Kaggle",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Kaggle.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Kakao",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 3,
+    "suffix": 13,
+    "domain_rules": 16,
+    "path": "canonical/Kakao.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "KakaoTalk",
     "categories": [
       "Social Intl"
     ],
-    "exact": 1,
+    "exact": 2,
     "suffix": 0,
-    "domain_rules": 1,
+    "domain_rules": 2,
     "path": "canonical/KakaoTalk.canonical.txt",
     "status": "generated"
   },
@@ -7485,6 +7607,28 @@
     "status": "generated"
   },
   {
+    "name": "Mapbox",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Mapbox.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Mapbox CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Mapbox CN.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "MarketWatch",
     "categories": [
       "News Intl"
@@ -7622,8 +7766,8 @@
       "Media Intl"
     ],
     "exact": 134,
-    "suffix": 878,
-    "domain_rules": 1012,
+    "suffix": 879,
+    "domain_rules": 1013,
     "path": "canonical/Media Intl.canonical.txt",
     "status": "generated"
   },
@@ -8504,9 +8648,9 @@
     "categories": [
       "Foreign Direct"
     ],
-    "exact": 0,
+    "exact": 1,
     "suffix": 20,
-    "domain_rules": 20,
+    "domain_rules": 21,
     "path": "canonical/Nike CN.canonical.txt",
     "status": "generated"
   },
@@ -9144,9 +9288,9 @@
     "categories": [
       "Foreign Direct"
     ],
-    "exact": 0,
+    "exact": 2,
     "suffix": 12,
-    "domain_rules": 12,
+    "domain_rules": 14,
     "path": "canonical/PayPal CN.canonical.txt",
     "status": "generated"
   },
@@ -9166,9 +9310,9 @@
     "categories": [
       "Payments Intl"
     ],
-    "exact": 42,
-    "suffix": 660,
-    "domain_rules": 702,
+    "exact": 43,
+    "suffix": 661,
+    "domain_rules": 704,
     "path": "canonical/Payments Intl.canonical.txt",
     "status": "generated"
   },
@@ -9225,6 +9369,28 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Peacock.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Pearson",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 3,
+    "suffix": 8,
+    "domain_rules": 11,
+    "path": "canonical/Pearson.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Pearson CN",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 1,
+    "suffix": 1,
+    "domain_rules": 2,
+    "path": "canonical/Pearson CN.canonical.txt",
     "status": "generated"
   },
   {
@@ -10923,9 +11089,9 @@
     "categories": [
       "Social Intl"
     ],
-    "exact": 14,
+    "exact": 15,
     "suffix": 844,
-    "domain_rules": 858,
+    "domain_rules": 859,
     "path": "canonical/Social Intl.canonical.txt",
     "status": "generated"
   },
@@ -11674,8 +11840,8 @@
       "VoIP"
     ],
     "exact": 0,
-    "suffix": 9,
-    "domain_rules": 9,
+    "suffix": 3,
+    "domain_rules": 3,
     "path": "canonical/Talkatone.canonical.txt",
     "status": "generated"
   },
@@ -13011,8 +13177,8 @@
       "VoIP"
     ],
     "exact": 0,
-    "suffix": 9,
-    "domain_rules": 9,
+    "suffix": 3,
+    "domain_rules": 3,
     "path": "canonical/VoIP.canonical.txt",
     "status": "generated"
   },
@@ -14803,6 +14969,17 @@
     "status": "generated"
   },
   {
+    "name": "edX",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/edX.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "espressif",
     "categories": [
       "China-Native"
@@ -15160,8 +15337,8 @@
       "Brand Services"
     ],
     "exact": 0,
-    "suffix": 46,
-    "domain_rules": 46,
+    "suffix": 47,
+    "domain_rules": 47,
     "path": "canonical/iCloud.canonical.txt",
     "status": "generated"
   },

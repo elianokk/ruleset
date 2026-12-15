@@ -471,6 +471,166 @@
       "name": "SpaceX",
       "source_tag": "spacex",
       "members": []
+    },
+    {
+      "name": "Figma",
+      "source_tag": "figma",
+      "members": []
+    },
+    {
+      "name": "Evernote",
+      "source_tag": "evernote",
+      "members": []
+    },
+    {
+      "name": "Coursera",
+      "source_tag": "coursera",
+      "members": []
+    },
+    {
+      "name": "edX",
+      "source_tag": "edx",
+      "members": []
+    },
+    {
+      "name": "Duolingo",
+      "source_tag": "duolingo",
+      "members": []
+    },
+    {
+      "name": "Mapbox",
+      "source_tag": "mapbox",
+      "members": []
+    },
+    {
+      "name": "CloudConvert",
+      "source_tag": "cloudconvert",
+      "members": []
+    },
+    {
+      "name": "Kakao",
+      "source_tag": "kakao",
+      "members": [
+        "KakaoTalk"
+      ],
+      "reviewed_suffixes": [
+        "daum.net",
+        "daumcdn.net",
+        "kakao.com",
+        "kakaobank.com",
+        "kakaocdn.net",
+        "kakaocloud.com",
+        "kakaocorp.com",
+        "kakaoent.com",
+        "kakaoenterprise.com",
+        "kakaogamescorp.com",
+        "kakaoilaas.com",
+        "kakaopay.com",
+        "melon.com"
+      ],
+      "evidence": [
+        "https://www.kakaocorp.com/page/service/service",
+        "https://www.kakaoenterprise.com/",
+        "https://www.kakaobank.com/",
+        "https://www.kakaopay.com/",
+        "https://www.kakaogamescorp.com/",
+        "https://www.melon.com/",
+        "https://developers.kakao.com/docs/en/reference/firewall"
+      ],
+      "purposes": {
+        "Banks": [
+          "kakaobank.com"
+        ],
+        "Payments Intl": [
+          "kakaopay.com",
+          "fe.kakaopaycdn.com"
+        ],
+        "Games Intl": [
+          "kakaogamescorp.com",
+          "webofficial.kakaogames.com"
+        ],
+        "Media Intl": [
+          "melon.com"
+        ]
+      },
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "fe.kakaopaycdn.com",
+          "evidence_url": "https://www.kakaopay.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "webofficial.kakaogames.com",
+          "evidence_url": "https://www.kakaogamescorp.com/"
+        }
+      ]
+    },
+    {
+      "name": "Intuit",
+      "source_tag": "intuit",
+      "members": [],
+      "reviewed_suffixes": [
+        "creditkarma.com",
+        "intuit.ca",
+        "intuit.com",
+        "intuitcdn.net",
+        "mailchimp.com",
+        "turbotax.com"
+      ],
+      "evidence": [
+        "https://www.intuit.com/",
+        "https://turbotax.intuit.com/",
+        "https://www.turbotax.com/",
+        "https://developer.intuit.com/docs/api/accounting/account"
+      ]
+    },
+    {
+      "name": "Pearson",
+      "source_tag": "pearson",
+      "members": [],
+      "reviewed_suffixes": [
+        "pearson-intl.com",
+        "pearson.com",
+        "pearson.com.cn",
+        "pearsonassessments.com",
+        "pearsonclinical.co.uk",
+        "pearsononlineacademy.com",
+        "pearsonschoolsandfecolleges.co.uk",
+        "pearsonvue.com"
+      ],
+      "evidence": [
+        "https://www.pearson.com/en-gb.html",
+        "https://www.pearson.com.cn/About/LegalNotice",
+        "https://www.pearsonvue.com/",
+        "https://www.pearsonassessments.com/",
+        "https://www.pearsonpte.com/"
+      ],
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "www.pearsonpte.com",
+          "evidence_url": "https://www.pearsonpte.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "mypte.pearsonpte.com",
+          "evidence_url": "https://www.pearsonpte.com/"
+        }
+      ]
+    },
+    {
+      "name": "Acer",
+      "source_tag": "acer",
+      "members": [],
+      "reviewed_suffixes": [
+        "acer-group.com",
+        "acer.com",
+        "acer.com.cn"
+      ],
+      "evidence": [
+        "https://www.acer.com.cn/user-agreement.html"
+      ]
     }
   ],
   "products": [
@@ -794,7 +954,15 @@
       "name": "iCloud",
       "tags": [
         "icloud"
-      ]
+      ],
+      "hosts": [
+        {
+          "kind": "suffix",
+          "value": "icloud.apple.com"
+        }
+      ],
+      "evidence_url": "https://support.apple.com/zh-cn/101555",
+      "evidence_note": "Apple 列出的 iCloud 服务子域。后缀也匹配根域，已核对其原有 Apple 归属。中国大陆服务单独归 Apple CN。"
     },
     {
       "brand": "Apple",
@@ -1234,6 +1402,13 @@
       "evidence_note": "会议和通信端点，不包括其他 Microsoft 365 服务。",
       "categories": [
         "Communication"
+      ]
+    },
+    {
+      "brand": "Google",
+      "name": "Kaggle",
+      "tags": [
+        "kaggle"
       ]
     }
   ]

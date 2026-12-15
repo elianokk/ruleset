@@ -24,9 +24,10 @@
     }
   },
   "China-Native": {
-    "reason": "The Kling parent domain also serves the Singapore API. Retain the full scope in Kling AI.",
+    "reason": "The Kling parent domain also serves the Singapore API. Retain the full scope in Kling AI. Duolingo CN is a regional service of a foreign brand. Its .cn suffix must remain in Foreign Direct and China.",
     "moves": {
-      "+.klingai.com": "Kling AI"
+      "+.klingai.com": "Kling AI",
+      "+.duolingo.cn": "Foreign Direct"
     }
   },
   "Crypto": {
@@ -508,5 +509,31 @@
       "+.nab.com.au": "NAB AU",
       "cn-apple-pay-gateway.apple.com": "Apple CN"
     }
+  },
+  "Talkatone": {
+    "reason": "Remove third-party parent domains inherited from data/talkatone. Keep the AI and geolocation services in their own groups. SDK dependencies do not establish ownership of a vendor domain.",
+    "moves": {
+      "+.cohere.com": "Cohere",
+      "+.ip-api.com": "IP Check"
+    },
+    "retire_suffixes": [
+      "agkn.com",
+      "inmobi.com",
+      "kochava.com",
+      "mobilefuse.com"
+    ]
+  },
+  "VoIP": {
+    "reason": "Remove third-party parent domains inherited from data/talkatone. Keep the AI and geolocation services in their own groups. SDK dependencies do not establish ownership of a vendor domain.",
+    "moves": {
+      "+.cohere.com": "Cohere",
+      "+.ip-api.com": "IP Check"
+    },
+    "retire_suffixes": [
+      "agkn.com",
+      "inmobi.com",
+      "kochava.com",
+      "mobilefuse.com"
+    ]
   }
 }

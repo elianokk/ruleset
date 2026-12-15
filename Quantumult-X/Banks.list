@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 702
+# Updated: 2026/12/15
+# Rule Count: 703
 
 host,abnamro.com,proxy
 host,ac.taishinbank.com.tw,proxy
@@ -389,6 +389,7 @@ host-suffix,jumpwork.ru,proxy
 host-suffix,juroku.co.jp,proxy
 host-suffix,k-bnk.ru,proxy
 host-suffix,kagobank.co.jp,proxy
+host-suffix,kakaobank.com,proxy
 host-suffix,kamkombank.ru,proxy
 host-suffix,karafarinbank.ir,proxy
 host-suffix,karmahelp.ru,proxy

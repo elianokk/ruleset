@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 130
+# Updated: 2026/12/15
+# Rule Count: 142
 
 host,5u35p8m9i7.cloudflare-gateway.com,proxy
 host,ada.openbld.net,proxy
@@ -126,6 +126,12 @@ ip-cidr,1.1.1.1/32,proxy,no-resolve
 ip-cidr,8.8.4.4/32,proxy,no-resolve
 ip-cidr,8.8.8.8/32,proxy,no-resolve
 ip-cidr,9.9.9.9/32,proxy,no-resolve
+ip-cidr,77.88.8.1/32,proxy,no-resolve
+ip-cidr,77.88.8.2/32,proxy,no-resolve
+ip-cidr,77.88.8.3/32,proxy,no-resolve
+ip-cidr,77.88.8.7/32,proxy,no-resolve
+ip-cidr,77.88.8.8/32,proxy,no-resolve
+ip-cidr,77.88.8.88/32,proxy,no-resolve
 ip-cidr,149.112.112.112/32,proxy,no-resolve
 ip6-cidr,2001:4860:4860::8844/128,proxy,no-resolve
 ip6-cidr,2001:4860:4860::8888/128,proxy,no-resolve
@@ -133,3 +139,9 @@ ip6-cidr,2606:4700:4700::1001/128,proxy,no-resolve
 ip6-cidr,2606:4700:4700::1111/128,proxy,no-resolve
 ip6-cidr,2620:fe::9/128,proxy,no-resolve
 ip6-cidr,2620:fe::fe/128,proxy,no-resolve
+ip6-cidr,2a02:6b8::feed:ff/128,proxy,no-resolve
+ip6-cidr,2a02:6b8::feed:a11/128,proxy,no-resolve
+ip6-cidr,2a02:6b8::feed:bad/128,proxy,no-resolve
+ip6-cidr,2a02:6b8:0:1::feed:ff/128,proxy,no-resolve
+ip6-cidr,2a02:6b8:0:1::feed:a11/128,proxy,no-resolve
+ip6-cidr,2a02:6b8:0:1::feed:bad/128,proxy,no-resolve

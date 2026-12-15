@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 891
+# Updated: 2026/12/15
+# Rule Count: 893
 
 host,2checkout.com,proxy
 host,adyen.com,proxy
@@ -17,6 +17,7 @@ host,currenxie.com,proxy
 host,dinersclub.com,proxy
 host,discoverglobalnetwork.com,proxy
 host,fastspring.com,proxy
+host,fe.kakaopaycdn.com,proxy
 host,global.jcb,proxy
 host,lemfi.api.crowdin.com,proxy
 host,lemonsqueezy.com,proxy
@@ -150,6 +151,7 @@ host-suffix,instarem.com,proxy
 host-suffix,intercamcashpassport.com.mx,proxy
 host-suffix,issquaredown.com,proxy
 host-suffix,issquareup.com,proxy
+host-suffix,kakaopay.com,proxy
 host-suffix,klarna.com,proxy
 host-suffix,krakenjs.com,proxy
 host-suffix,kriya.co,proxy

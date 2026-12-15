@@ -1,12 +1,8 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 7
+# Updated: 2026/12/15
+# Rule Count: 3
 
-host-suffix,agkn.com,proxy
-host-suffix,cohere.com,proxy
-host-suffix,ip-api.com,proxy
-host-suffix,mobilefuse.com,proxy
 host-suffix,talkatone.com,proxy
 host-suffix,tktn.at,proxy
 host-suffix,tktn.be,proxy

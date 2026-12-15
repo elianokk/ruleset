@@ -264,9 +264,13 @@
   {
     "source_tag": "acer",
     "upstream_records": 3,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Acer"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "acfun",
@@ -3183,9 +3187,13 @@
   {
     "source_tag": "cloudconvert",
     "upstream_records": 1,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "CloudConvert"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "cloudflare",
@@ -3514,9 +3522,13 @@
   {
     "source_tag": "coursera",
     "upstream_records": 4,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Coursera"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "cowlevel",
@@ -4251,9 +4263,13 @@
   {
     "source_tag": "duolingo",
     "upstream_records": 5,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Duolingo"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "duowan",
@@ -4402,9 +4418,13 @@
   {
     "source_tag": "edx",
     "upstream_records": 2,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "edX"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "egghead",
@@ -4671,9 +4691,13 @@
   {
     "source_tag": "evernote",
     "upstream_records": 1,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Evernote"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "f-droid",
@@ -4896,9 +4920,13 @@
   {
     "source_tag": "figma",
     "upstream_records": 1,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Figma"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "filimo",
@@ -6745,9 +6773,13 @@
   {
     "source_tag": "intuit",
     "upstream_records": 35,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Intuit"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "ipip",
@@ -7098,16 +7130,24 @@
   {
     "source_tag": "kaggle",
     "upstream_records": 4,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Services"
+    ],
+    "output_names": [
+      "Kaggle"
+    ],
+    "disposition": "generated-fine-detail"
   },
   {
     "source_tag": "kakao",
     "upstream_records": 57,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Kakao"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "kanzhongguo",
@@ -8038,9 +8078,13 @@
   {
     "source_tag": "mapbox",
     "upstream_records": 2,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Mapbox"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "marvel",
@@ -9699,9 +9743,13 @@
   {
     "source_tag": "pearson",
     "upstream_records": 93,
-    "categories": [],
-    "output_names": [],
-    "disposition": "outside-configured-category-and-direct-scope"
+    "categories": [
+      "Brand Bundles"
+    ],
+    "output_names": [
+      "Pearson"
+    ],
+    "disposition": "generated-brand-bundle"
   },
   {
     "source_tag": "peppy",

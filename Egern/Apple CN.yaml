@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 129
+# Updated: 2026/12/15
+# Rule Count: 130
 
 domain_set:
   - a1.mzstatic.com
@@ -97,6 +97,7 @@ domain_suffix_set:
   - appletv4.cn
   - appletv4.com.cn
   - appstoreapple.cn
+  - apzones.com
   - beats1.cn
   - beats1.com.cn
   - beats2.com.cn

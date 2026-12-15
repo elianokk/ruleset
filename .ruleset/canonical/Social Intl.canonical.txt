@@ -10,6 +10,7 @@ DOMAIN,linkedin.sc.omtrdc.net
 DOMAIN,live-patreon-marketing.pantheonsite.io
 DOMAIN,news.ycombinator.com
 DOMAIN,producthunt.com
+DOMAIN,talk-apps.kakao.com
 DOMAIN,www.producthunt.com
 DOMAIN,www.quora.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,4cdn.org

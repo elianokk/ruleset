@@ -1,7 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 1
+# Updated: 2026/12/15
+# Rule Count: 4
 
 domain_set:
   - kakaotalk.com
+  - talk-apps.kakao.com
+
+ip_cidr_set:
+  - 27.0.236.28/32
+  - 121.53.91.22/32

@@ -1,3 +1,5 @@
+DOMAIN,objects.paypal.cn
+DOMAIN,www.paypal.cn
 DOMAIN-SUFFIX,anfutong.cn
 DOMAIN-SUFFIX,anfutong.com.cn
 DOMAIN-SUFFIX,beibao.cn

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 1006
+# Updated: 2026/12/15
+# Rule Count: 1007
 
 DOMAIN,abematv.akamaized.net
 DOMAIN,agb9r0ad.qllfkl.com
@@ -536,6 +536,7 @@ DOMAIN-SUFFIX,media-imdb.com
 DOMAIN-SUFFIX,mediaclip.jp
 DOMAIN-SUFFIX,megaphone.fm
 DOMAIN-SUFFIX,megogo.net
+DOMAIN-SUFFIX,melon.com
 DOMAIN-SUFFIX,metacritic.com
 DOMAIN-SUFFIX,mgo-images.com
 DOMAIN-SUFFIX,mgo.com

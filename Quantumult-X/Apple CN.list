@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 129
+# Updated: 2026/12/15
+# Rule Count: 130
 
 host,a1.mzstatic.com,direct
 host,a2.mzstatic.com,direct
@@ -94,6 +94,7 @@ host-suffix,applestore.com.cn,direct
 host-suffix,appletv4.cn,direct
 host-suffix,appletv4.com.cn,direct
 host-suffix,appstoreapple.cn,direct
+host-suffix,apzones.com,direct
 host-suffix,beats1.cn,direct
 host-suffix,beats1.com.cn,direct
 host-suffix,beats2.com.cn,direct

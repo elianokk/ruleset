@@ -8,6 +8,8 @@ GitHub Actions 的主任务安排在每天北京时间 03:30，实际启动时�
 
 ## 一次构建会做什么
 
+[规则质量报告](QUALITY.md) 列出跨分类匹配、待复核域名、网段交叉与上游分组覆盖。
+
 构建工具先更新平台 IP 和全国网段，校验缓存后生成 [IP 覆盖表](IP-COVERAGE.md)。处理上游指定版本和 [fastoo](https://www.nodeseek.com/space/6028) 的清单快照时，工具会展开 `include`，按分类、属性和业务区域整理规则。
 
 每次完整构建都会重算全部拦截集合，并核对公共 DNS 端点。`user_rules.yaml` 中的域名及子域同时进入 Ads 和 Business Allow，其他拦截集合排除这些域名。通过检查后，工具生成八款客户端的规则文件、GeoSite、订阅示例和 README。
@@ -27,6 +29,8 @@ GitHub Actions 的主任务安排在每天北京时间 03:30，实际启动时�
 | `.ruleset/cache/` | 最近成功的来源快照及下载元数据 |
 | `.ruleset/source-lock.json` | 来源提交、文件摘要与引用关系 |
 | `.ruleset/brand-coverage.json` | 品牌、关联产品与待核对的上游分类及服务 |
+| `.ruleset/quality-report.json` | 订阅顺序、正常业务样本、网段交叉和上游分组的逐项结果 |
+| `.ruleset/quality-held.json` | 分类时暂缓收录的规则、原因和来源 |
 | `.ruleset/catalog-audit.json` | 最终订阅的品牌漏项、相同内容及直连覆盖变化 |
 | `.ruleset/compiler-input-hashes.json` | 各规则的编译输入及输出 SHA-256 |
 | `.ruleset/rule-updates.json` | 规则内容摘要与上次变化时间，细则表格按北京时间显示 |

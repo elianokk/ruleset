@@ -355,7 +355,8 @@ def homepage(build, icon_count):
         f'<details>\n<summary><strong>{title} · {len(names)}</strong>　<sub>{hint}</sub></summary>\n\n'
         f'{subscriptions(names)}\n\n</details>' for title, hint, names in groups)
     banners = '\n\n'.join(fine_summary(build, *category) for category in MAIN)
-    more_blocks = [n for n in BLOCKS if n not in {'Ads', 'Privacy', 'pcdn'}] + ['pcdn']
+    main_blocks = ['Business Allow', 'Ads', 'Privacy', 'pcdn']
+    more_blocks = [name for name in BLOCKS if name not in main_blocks]
     samples = '　'.join(f'<img src="icons/{quote(name)}.png" width="38" height="38" alt="{name}">'
                        for name in ['Google', 'Apple', 'Microsoft', 'Amazon', 'YouTube', 'ChatGPT', 'Telegram', 'Netflix'])
     text = f"""<a name="top"></a>
@@ -464,13 +465,12 @@ def homepage(build, icon_count):
 
 {ALLOW_GUIDE}
 
-
-{subscriptions(['Business Allow', 'Ads', 'Privacy'])}
+{subscriptions(main_blocks)}
 
 **Privacy** 包含 Trackers、Analytics、Telemetry 和 WinSpy。只拦截其中一类时，单独订阅对应细则即可。
 
 <details>
-<summary><strong>更多拦截规则</strong>　<sub>追踪、统计、遥测、WinSpy、HTTPDNS、Hijacking、pcdn</sub></summary>
+<summary><strong>更多拦截规则</strong>　<sub>追踪、统计、遥测、WinSpy、HTTPDNS、Hijacking</sub></summary>
 
 {subscriptions(more_blocks)}
 
@@ -506,7 +506,7 @@ def homepage(build, icon_count):
 
 {dns_table(build, raw + '/DNS/')}
 
-连接解析器时，使用网络服务表中的 DNS CN、DNS Intl、DoH 或 DoT 规则选择线路。DNS Intl 与 DoH 当前共用端点，DoT 也有重叠。仅凭 IP 无法区分协议，导入规则不会自动开启加密 DNS。
+连接解析器时，使用网络服务表中的 DNS CN、DNS Intl、DoH 或 DoT 规则选择线路。DNS Intl 包含 DoH 和 DoT 的端点。仅凭 IP 无法区分协议，导入规则不会自动开启加密 DNS。
 
 > **DNS Hijacking** 仅用于过滤异常 DNS 应答。不要把它用作全局 IP 拦截表。
 
@@ -761,7 +761,7 @@ def dns_guide(build):
 
 要让上述下载直连，请将 `Google CN` 放在 `Google` 前，策略选 `DIRECT`。如需代理，给 `Google CN` 指定节点。其他 Google 服务仍按各自的规则分流。
 
-DNS Intl 和 DoH 目前列出的域名和 IP 相同，DoT 也使用其中部分域名和相同的公共解析地址。按需选择端点清单即可。要区分协议，还需在客户端指定协议和端口。
+DNS Intl 包含 DoH 和 DoT 的端点，也收录普通解析地址。[Yandex DNS](https://dns.yandex.com/) 的三个主机名同时支持 HTTPS 和 TLS。要区分协议，请在客户端指定协议和端口。
 
 ## 下载与使用
 
@@ -799,6 +799,8 @@ GitHub Actions 的主任务安排在每天北京时间 03:30，实际启动时�
 
 ## 一次构建会做什么
 
+[规则质量报告](QUALITY.md) 列出跨分类匹配、待复核域名、网段交叉与上游分组覆盖。
+
 构建工具先更新平台 IP 和全国网段，校验缓存后生成 [IP 覆盖表](IP-COVERAGE.md)。处理上游指定版本和 [fastoo](https://www.nodeseek.com/space/6028) 的清单快照时，工具会展开 `include`，按分类、属性和业务区域整理规则。
 
 每次完整构建都会重算全部拦截集合，并核对公共 DNS 端点。`user_rules.yaml` 中的域名及子域同时进入 Ads 和 Business Allow，其他拦截集合排除这些域名。通过检查后，工具生成八款客户端的规则文件、GeoSite、订阅示例和 README。
@@ -818,6 +820,8 @@ GitHub Actions 的主任务安排在每天北京时间 03:30，实际启动时�
 | `.ruleset/cache/` | 最近成功的来源快照及下载元数据 |
 | `.ruleset/source-lock.json` | 来源提交、文件摘要与引用关系 |
 | `.ruleset/brand-coverage.json` | 品牌、关联产品与待核对的上游分类及服务 |
+| `.ruleset/quality-report.json` | 订阅顺序、正常业务样本、网段交叉和上游分组的逐项结果 |
+| `.ruleset/quality-held.json` | 分类时暂缓收录的规则、原因和来源 |
 | `.ruleset/catalog-audit.json` | 最终订阅的品牌漏项、相同内容及直连覆盖变化 |
 | `.ruleset/compiler-input-hashes.json` | 各规则的编译输入及输出 SHA-256 |
 | `.ruleset/rule-updates.json` | 规则内容摘要与上次变化时间，细则表格按北京时间显示 |
@@ -888,7 +892,11 @@ GitHub Actions 能访问某个域名，无法说明大陆网络也能直连。�
     example.append('# 如需直连混元国内接口或文心一言，取消对应行的注释，保留订阅内的分流策略。')
     for name in ('Tencent Hunyuan', 'Baidu AI'):
         example.append(f'# {raw}/Quantumult-X/{quote(name, safe="")}.list, tag={name}, update-interval=86400')
-    for name, _, _ in MAIN:
+    # Keep the homepage order independent from first-match routing in this example.
+    order = [name for name, _, _ in MAIN]
+    order.remove('Media Intl')
+    order.insert(order.index('News-Intl'), 'Media Intl')
+    for name in order:
         example.append(f'{raw}/Quantumult-X/{quote(name, safe="")}.list, tag={name}, force-policy=proxy, update-interval=86400')
     example.append(f'{raw}/Quantumult-X/China.list, tag=China, force-policy=direct, update-interval=86400')
     example += ['', '# 只直连本土业务和全国网段时，停用 Foreign Direct 和 China，启用下方 China-Native。',
@@ -970,6 +978,7 @@ def ip_coverage(build):
               '- 如果 AI Intl 和 China 或 China-Native 都能匹配同一域名，排在前面的规则生效。要给某个平台单独选线路，请把该平台的细则放在汇总前。模型共用同一接口时，域名规则无法区分具体模型。',
               '- HomeKit 仅覆盖可见的 `_hap._tcp.local` 发现名称。FaceTime 和 iMessage 的共享推送、身份服务和媒体流无法仅凭域名完全拆开。',
               '- Google 的 IP 清单排除 Google Cloud 客户网段。Amazon 目前仅收录 AWS Chime 会议地址，Cloudflare 仅收录公共解析器地址。',
+              '- Kakao 使用[官方服务地址表](https://developers.kakao.com/docs/en/reference/firewall)中的单个 IPv4 地址。KakaoTalk 和 Social Intl 只收录其中用于聊天通用链接的地址。回调来源网段不参与分流。',
               '- 上游正则单独记录在 [品牌审计](../.ruleset/brand-coverage.json)。两条 Google Play 规则已有品牌后缀覆盖。AWS DNS 的三条模式无法在所有客户端无损表达，未扩大为推测的根域名。',
               '- [品牌与产品核对](../.ruleset/catalog-audit.json) 检查每份已登记的细则是否包含在对应品牌内。未公开地址、动态分配和第三方托管服务可能无法按 IP 识别。']
     save('docs/IP-COVERAGE.md', '\n'.join(lines))

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 921
+# Updated: 2026/12/15
+# Rule Count: 923
 
 DOMAIN,a.ppy.sh
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -107,6 +107,7 @@ DOMAIN,ubistatic8-a.akamaihd.net
 DOMAIN,ubistatic9-a.akamaihd.net
 DOMAIN,videos-rockstargames-com.akamaized.net
 DOMAIN,wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+DOMAIN,webofficial.kakaogames.com
 DOMAIN,www.bandainamco.co.jp
 DOMAIN,www.bandainamcoent.com
 DOMAIN,www.capcom.com
@@ -407,6 +408,7 @@ DOMAIN-SUFFIX,itch.io
 DOMAIN-SUFFIX,itch.zone
 DOMAIN-SUFFIX,joinsquad.com
 DOMAIN-SUFFIX,joyjoy.net
+DOMAIN-SUFFIX,kakaogamescorp.com
 DOMAIN-SUFFIX,kgisystems.com
 DOMAIN-SUFFIX,king.com
 DOMAIN-SUFFIX,kirbysepicyarn.com

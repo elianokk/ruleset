@@ -1687,7 +1687,7 @@
     "category-wiki-cn"
   ],
   "source_tags": 1561,
-  "generated": 1515,
+  "generated": 1531,
   "empty_no_facts": 22,
   "source_region_conflicts": [
     {
@@ -13560,10 +13560,15 @@
         "icloud"
       ],
       "upstream_records": 49,
-      "portable_rules": 49,
+      "portable_rules": 50,
       "unsupported_records": 0,
-      "official_hosts": [],
-      "evidence_url": null
+      "official_hosts": [
+        {
+          "kind": "suffix",
+          "value": "icloud.apple.com"
+        }
+      ],
+      "evidence_url": "https://support.apple.com/zh-cn/101555"
     },
     {
       "brand": "Apple",
@@ -14051,6 +14056,18 @@
         }
       ],
       "evidence_url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges"
+    },
+    {
+      "brand": "Google",
+      "name": "Kaggle",
+      "source_tags": [
+        "kaggle"
+      ],
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": null
     }
   ],
   "category_sources": {
@@ -14067,7 +14084,7 @@
         "category-games-!cn"
       ],
       "source_records": 858,
-      "inline_rules": 39,
+      "inline_rules": 41,
       "named_service_files": 60
     },
     "News Intl": {
@@ -14084,7 +14101,7 @@
         "category-entertainment-ru"
       ],
       "source_records": 2082,
-      "inline_rules": 138,
+      "inline_rules": 139,
       "named_service_files": 154
     },
     "Social Intl": {
@@ -14111,7 +14128,7 @@
         "category-bank-ru"
       ],
       "source_records": 508,
-      "inline_rules": 376,
+      "inline_rules": 377,
       "named_service_files": 2
     },
     "Developer": {
@@ -17479,6 +17496,7 @@
         "Google Scholar",
         "Google Search",
         "Google Trust Services",
+        "Kaggle",
         "Polymer",
         "V8",
         "YouTube",
@@ -17843,6 +17861,82 @@
       "source_records": 2,
       "product_rules": [
         "Starlink"
+      ]
+    },
+    {
+      "name": "Figma",
+      "source_tag": "figma",
+      "source_records": 1,
+      "product_rules": []
+    },
+    {
+      "name": "Evernote",
+      "source_tag": "evernote",
+      "source_records": 1,
+      "product_rules": []
+    },
+    {
+      "name": "Coursera",
+      "source_tag": "coursera",
+      "source_records": 4,
+      "product_rules": []
+    },
+    {
+      "name": "edX",
+      "source_tag": "edx",
+      "source_records": 2,
+      "product_rules": []
+    },
+    {
+      "name": "Duolingo",
+      "source_tag": "duolingo",
+      "source_records": 2,
+      "product_rules": [
+        "Duolingo CN"
+      ]
+    },
+    {
+      "name": "Mapbox",
+      "source_tag": "mapbox",
+      "source_records": 2,
+      "product_rules": [
+        "Mapbox CN"
+      ]
+    },
+    {
+      "name": "CloudConvert",
+      "source_tag": "cloudconvert",
+      "source_records": 1,
+      "product_rules": []
+    },
+    {
+      "name": "Kakao",
+      "source_tag": "kakao",
+      "source_records": 13,
+      "product_rules": [
+        "KakaoTalk"
+      ]
+    },
+    {
+      "name": "Intuit",
+      "source_tag": "intuit",
+      "source_records": 6,
+      "product_rules": []
+    },
+    {
+      "name": "Pearson",
+      "source_tag": "pearson",
+      "source_records": 8,
+      "product_rules": [
+        "Pearson CN"
+      ]
+    },
+    {
+      "name": "Acer",
+      "source_tag": "acer",
+      "source_records": 3,
+      "product_rules": [
+        "Acer CN"
       ]
     }
   ],

@@ -1,0 +1,37 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 32
+
+host,fe.kakaopaycdn.com,proxy
+host,kakaotalk.com,proxy
+host,webofficial.kakaogames.com,proxy
+host-suffix,daum.net,proxy
+host-suffix,daumcdn.net,proxy
+host-suffix,kakao.com,proxy
+host-suffix,kakaobank.com,proxy
+host-suffix,kakaocdn.net,proxy
+host-suffix,kakaocloud.com,proxy
+host-suffix,kakaocorp.com,proxy
+host-suffix,kakaoent.com,proxy
+host-suffix,kakaoenterprise.com,proxy
+host-suffix,kakaogamescorp.com,proxy
+host-suffix,kakaoilaas.com,proxy
+host-suffix,kakaopay.com,proxy
+host-suffix,melon.com,proxy
+ip-cidr,27.0.236.28/32,proxy,no-resolve
+ip-cidr,121.53.88.94/32,proxy,no-resolve
+ip-cidr,121.53.90.6/32,proxy,no-resolve
+ip-cidr,121.53.91.15/32,proxy,no-resolve
+ip-cidr,121.53.91.22/32,proxy,no-resolve
+ip-cidr,121.53.92.5/32,proxy,no-resolve
+ip-cidr,121.53.92.13/32,proxy,no-resolve
+ip-cidr,121.53.223.62/32,proxy,no-resolve
+ip-cidr,121.53.223.108/32,proxy,no-resolve
+ip-cidr,211.183.208.37/32,proxy,no-resolve
+ip-cidr,211.183.209.26/32,proxy,no-resolve
+ip-cidr,211.183.210.25/32,proxy,no-resolve
+ip-cidr,211.183.210.47/32,proxy,no-resolve
+ip-cidr,211.183.211.37/32,proxy,no-resolve
+ip-cidr,211.183.211.45/32,proxy,no-resolve
+ip-cidr,211.249.250.26/32,proxy,no-resolve

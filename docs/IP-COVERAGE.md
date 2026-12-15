@@ -8,7 +8,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 放行和拦截按域名等条件生效。给共享 IP 设置整段放行或拒绝会影响无关业务。解析清单单列在末尾。
 
-## 品牌（8/39 含 IP）
+## 品牌（9/50 含 IP）
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -51,19 +51,30 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Fastly](../sing-box/Fastly.json) | 9 | 0 | 0 | 0 | 0 |
 | [Yahoo](../sing-box/Yahoo.json) | 170 | 0 | 0 | 0 | 0 |
 | [SpaceX](../sing-box/SpaceX.json) | 2 | 0 | 0 | 0 | 0 |
+| [Figma](../sing-box/Figma.json) | 1 | 0 | 0 | 0 | 0 |
+| [Evernote](../sing-box/Evernote.json) | 1 | 0 | 0 | 0 | 0 |
+| [Coursera](../sing-box/Coursera.json) | 4 | 0 | 0 | 0 | 0 |
+| [edX](../sing-box/edX.json) | 2 | 0 | 0 | 0 | 0 |
+| [Duolingo](../sing-box/Duolingo.json) | 2 | 0 | 0 | 0 | 0 |
+| [Mapbox](../sing-box/Mapbox.json) | 2 | 0 | 0 | 0 | 0 |
+| [CloudConvert](../sing-box/CloudConvert.json) | 1 | 0 | 0 | 0 | 0 |
+| [Kakao](../sing-box/Kakao.json) | 16 | 16 | 0 | 16 | 16 |
+| [Intuit](../sing-box/Intuit.json) | 6 | 0 | 0 | 0 | 0 |
+| [Pearson](../sing-box/Pearson.json) | 11 | 0 | 0 | 0 | 0 |
+| [Acer](../sing-box/Acer.json) | 3 | 0 | 0 | 0 | 0 |
 
 ## 八类汇总（3/8 含 IP）
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [AI Intl](../sing-box/AI%20Intl.json) | 392 | 2 | 1 | 3 | 3 |
-| [Games Intl](../sing-box/Games%20Intl.json) | 921 | 0 | 0 | 0 | 0 |
+| [Games Intl](../sing-box/Games%20Intl.json) | 923 | 0 | 0 | 0 | 0 |
 | [News-Intl](../sing-box/News-Intl.json) | 1,297 | 0 | 0 | 0 | 0 |
-| [Media Intl](../sing-box/Media%20Intl.json) | 1,006 | 0 | 0 | 0 | 0 |
-| [Social Intl](../sing-box/Social%20Intl.json) | 855 | 9 | 5 | 14 | 11 |
-| [Payments Intl](../sing-box/Payments%20Intl.json) | 700 | 191 | 0 | 191 | 159 |
+| [Media Intl](../sing-box/Media%20Intl.json) | 1,007 | 0 | 0 | 0 | 0 |
+| [Social Intl](../sing-box/Social%20Intl.json) | 856 | 11 | 5 | 16 | 13 |
+| [Payments Intl](../sing-box/Payments%20Intl.json) | 702 | 191 | 0 | 191 | 159 |
 | [Crypto](../sing-box/Crypto.json) | 315 | 0 | 0 | 0 | 0 |
-| [Banks](../sing-box/Banks.json) | 702 | 0 | 0 | 0 | 0 |
+| [Banks](../sing-box/Banks.json) | 703 | 0 | 0 | 0 | 0 |
 
 ## 业务用途（4/26 含 IP）
 
@@ -88,11 +99,11 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Finance](../sing-box/Finance.json) | 686 | 162 | 0 | 162 | 130 |
 | [Antivirus](../sing-box/Antivirus.json) | 67 | 0 | 0 | 0 | 0 |
 | [DDNS](../sing-box/DDNS.json) | 111 | 0 | 0 | 0 | 0 |
-| [VoIP](../sing-box/VoIP.json) | 7 | 0 | 0 | 0 | 0 |
+| [VoIP](../sing-box/VoIP.json) | 3 | 0 | 0 | 0 | 0 |
 | [Emby](../sing-box/Emby.json) | 83 | 0 | 0 | 0 | 0 |
 | [Certificates](../sing-box/Certificates.json) | 227 | 0 | 0 | 0 | 0 |
 | [CDN](../sing-box/CDN.json) | 160 | 0 | 0 | 0 | 0 |
-| [DoH](../sing-box/DoH.json) | 118 | 6 | 6 | 12 | 12 |
+| [DoH](../sing-box/DoH.json) | 118 | 9 | 6 | 15 | 15 |
 | [NTP](../sing-box/NTP.json) | 90 | 0 | 0 | 0 | 0 |
 | [Organizations](../sing-box/Organizations.json) | 122 | 0 | 0 | 0 | 0 |
 
@@ -115,9 +126,9 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [China](../sing-box/China.json) | 48,143 | 4,150 | 1,296 | 5,446 | 5,431 |
-| [China-Native](../sing-box/China-Native.json) | 47,690 | 4,144 | 1,296 | 5,440 | 5,431 |
-| [Foreign Direct](../sing-box/Foreign%20Direct.json) | 455 | 6 | 0 | 6 | 6 |
+| [China](../sing-box/China.json) | 48,151 | 4,150 | 1,296 | 5,446 | 5,431 |
+| [China-Native](../sing-box/China-Native.json) | 47,689 | 4,144 | 1,296 | 5,440 | 5,431 |
+| [Foreign Direct](../sing-box/Foreign%20Direct.json) | 464 | 6 | 0 | 6 | 6 |
 
 ## 网络服务与 DNS（5/7 含 IP）
 
@@ -127,22 +138,23 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [PrivateTracker](../sing-box/PrivateTracker.json) | 317 | 0 | 0 | 0 | 0 |
 | [STUN](../sing-box/STUN.json) | 359 | 0 | 0 | 0 | 0 |
 | [DNS CN](../sing-box/DNS%20CN.json) | 10 | 5 | 4 | 9 | 9 |
-| [DNS Intl](../sing-box/DNS%20Intl.json) | 118 | 6 | 6 | 12 | 12 |
-| [DoH](../sing-box/DoH.json) | 118 | 6 | 6 | 12 | 12 |
-| [DoT](../sing-box/DoT.json) | 3 | 6 | 6 | 12 | 12 |
+| [DNS Intl](../sing-box/DNS%20Intl.json) | 118 | 12 | 12 | 24 | 23 |
+| [DoH](../sing-box/DoH.json) | 118 | 9 | 6 | 15 | 15 |
+| [DoT](../sing-box/DoT.json) | 6 | 9 | 6 | 15 | 15 |
 
-## 其他含 IP 的服务细则（12/12 含 IP）
+## 其他含 IP 的服务细则（13/13 含 IP）
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [AWS](../sing-box/AWS.json) | 51 | 1 | 1 | 2 | 2 |
 | [Adyen](../sing-box/Adyen.json) | 8 | 11 | 0 | 11 | 11 |
 | [Anthropic](../sing-box/Anthropic.json) | 24 | 2 | 1 | 3 | 3 |
-| [Apple CN](../sing-box/Apple%20CN.json) | 123 | 6 | 0 | 6 | 6 |
+| [Apple CN](../sing-box/Apple%20CN.json) | 124 | 6 | 0 | 6 | 6 |
 | [Apple Pay](../sing-box/Apple%20Pay.json) | 24 | 24 | 0 | 24 | 24 |
 | [Apple Pay Intl](../sing-box/Apple%20Pay%20Intl.json) | 23 | 18 | 0 | 18 | 18 |
 | [GitHub](../sing-box/GitHub.json) | 60 | 104 | 1 | 105 | 74 |
 | [Google Meet](../sing-box/Google%20Meet.json) | 3 | 3 | 3 | 6 | 6 |
+| [KakaoTalk](../sing-box/KakaoTalk.json) | 2 | 2 | 0 | 2 | 2 |
 | [Microsoft Teams](../sing-box/Microsoft%20Teams.json) | 2 | 2 | 7 | 9 | 9 |
 | [Stripe](../sing-box/Stripe.json) | 8 | 162 | 0 | 162 | 130 |
 | [Telegram](../sing-box/Telegram.json) | 19 | 9 | 5 | 14 | 11 |
@@ -168,5 +180,6 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 - 如果 AI Intl 和 China 或 China-Native 都能匹配同一域名，排在前面的规则生效。要给某个平台单独选线路，请把该平台的细则放在汇总前。模型共用同一接口时，域名规则无法区分具体模型。
 - HomeKit 仅覆盖可见的 `_hap._tcp.local` 发现名称。FaceTime 和 iMessage 的共享推送、身份服务和媒体流无法仅凭域名完全拆开。
 - Google 的 IP 清单排除 Google Cloud 客户网段。Amazon 目前仅收录 AWS Chime 会议地址，Cloudflare 仅收录公共解析器地址。
+- Kakao 使用[官方服务地址表](https://developers.kakao.com/docs/en/reference/firewall)中的单个 IPv4 地址。KakaoTalk 和 Social Intl 只收录其中用于聊天通用链接的地址。回调来源网段不参与分流。
 - 上游正则单独记录在 [品牌审计](../.ruleset/brand-coverage.json)。两条 Google Play 规则已有品牌后缀覆盖。AWS DNS 的三条模式无法在所有客户端无损表达，未扩大为推测的根域名。
 - [品牌与产品核对](../.ruleset/catalog-audit.json) 检查每份已登记的细则是否包含在对应品牌内。未公开地址、动态分配和第三方托管服务可能无法按 IP 识别。

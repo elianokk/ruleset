@@ -196,6 +196,8 @@ def build_site(build):
     data = encode(groups)
     if decode(data) != groups:
         raise BuildError('GeoSite protobuf round trip failed')
+    from quality_report import publish
+    publish(build, base, upstream, report, verify=False)
     write_if_changed(SUMMARY, summary(report))
     write_if_changed(DETAIL, gzip.compress(bytes(details), compresslevel=6, mtime=0))
     write_if_changed(REPORT, (json.dumps(report, ensure_ascii=False, indent=2) + '\n').encode())
@@ -238,6 +240,8 @@ def verify_site(build, resource, data):
     if (json.loads(REPORT.read_bytes()) != report or SUMMARY.read_text('utf-8') != summary(report).decode()
             or gzip.decompress(DETAIL.read_bytes()) != details):
         raise BuildError('GeoSite difference audit mismatch')
+    from quality_report import publish
+    publish(build, base, upstream, report, verify=True)
     binary = os.environ.get('MIHOMO_BIN')
     if binary:
         check_mihomo(binary, groups, attrs)

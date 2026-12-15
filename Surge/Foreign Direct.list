@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 461
+# Updated: 2026/12/15
+# Rule Count: 470
 
 DOMAIN,21vbc.com
 DOMAIN,21vbluecloud.com
@@ -79,6 +79,7 @@ DOMAIN,is5.mzstatic.com
 DOMAIN,maps.apple.com
 DOMAIN,mesu.apple.com
 DOMAIN,o365cn.com
+DOMAIN,objects.paypal.cn
 DOMAIN,ocsp.apple.com
 DOMAIN,ocsp.pki.goog
 DOMAIN,ocsp2.apple.com
@@ -99,11 +100,15 @@ DOMAIN,swcdn.apple.com
 DOMAIN,swscan.apple.com
 DOMAIN,updates.cdn-apple.com
 DOMAIN,valid.apple.com
+DOMAIN,www.nike.com.cn
+DOMAIN,www.paypal.cn
+DOMAIN,www.pearsonpte.com.cn
 DOMAIN-SUFFIX,4008-517-517.cn
 DOMAIN-SUFFIX,a2z.org.cn
 DOMAIN-SUFFIX,aadrm.cn
 DOMAIN-SUFFIX,aboutamazon.cn
 DOMAIN-SUFFIX,accdn.com.cn
+DOMAIN-SUFFIX,acer.com.cn
 DOMAIN-SUFFIX,adidas.cn
 DOMAIN-SUFFIX,adidas.com.cn
 DOMAIN-SUFFIX,adidasspecialtysports.cn
@@ -170,6 +175,7 @@ DOMAIN-SUFFIX,appletv4.cn
 DOMAIN-SUFFIX,appletv4.com.cn
 DOMAIN-SUFFIX,appserviceenvironment.cn
 DOMAIN-SUFFIX,appstoreapple.cn
+DOMAIN-SUFFIX,apzones.com
 DOMAIN-SUFFIX,asfiovnxocqpcry.com.cn
 DOMAIN-SUFFIX,assoc-amazon.cn
 DOMAIN-SUFFIX,asus.com.cn
@@ -261,6 +267,7 @@ DOMAIN-SUFFIX,dellmobile.cn
 DOMAIN-SUFFIX,delltechnologies.com.cn
 DOMAIN-SUFFIX,dota2.com.cn
 DOMAIN-SUFFIX,dota2.wmsj.cn
+DOMAIN-SUFFIX,duolingo.cn
 DOMAIN-SUFFIX,dynamics.cn
 DOMAIN-SUFFIX,ecgapp.com.cn
 DOMAIN-SUFFIX,faceshift.cn
@@ -314,6 +321,7 @@ DOMAIN-SUFFIX,macbookair.cn
 DOMAIN-SUFFIX,macbookair.com.cn
 DOMAIN-SUFFIX,management-azure-devices-provisioning.cn
 DOMAIN-SUFFIX,management-azure-devices.cn
+DOMAIN-SUFFIX,mapbox.cn
 DOMAIN-SUFFIX,mastercard.cn
 DOMAIN-SUFFIX,mastercard.com.cn
 DOMAIN-SUFFIX,mcd.cn
@@ -387,6 +395,7 @@ DOMAIN-SUFFIX,paypalcommunity.cn
 DOMAIN-SUFFIX,paypalhere.cn
 DOMAIN-SUFFIX,paypalhere.com.cn
 DOMAIN-SUFFIX,pbiwebcontent.cn
+DOMAIN-SUFFIX,pearson.com.cn
 DOMAIN-SUFFIX,powerapps.cn
 DOMAIN-SUFFIX,powerappsportals.cn
 DOMAIN-SUFFIX,powerautomate.cn

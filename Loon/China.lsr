@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 53589
+# Updated: 2026/12/15
+# Rule Count: 53597
 
 DOMAIN,21vbc.com
 DOMAIN,21vbluecloud.com
@@ -88,6 +88,7 @@ DOMAIN,izattime.qcomgeo2.com
 DOMAIN,maps.apple.com
 DOMAIN,mesu.apple.com
 DOMAIN,o365cn.com
+DOMAIN,objects.paypal.cn
 DOMAIN,ocsp.apple.com
 DOMAIN,ocsp.pki.goog
 DOMAIN,ocsp2.apple.com
@@ -111,6 +112,9 @@ DOMAIN,time.izatcloud.net
 DOMAIN,time.xtracloud.net
 DOMAIN,updates.cdn-apple.com
 DOMAIN,valid.apple.com
+DOMAIN,www.nike.com.cn
+DOMAIN,www.paypal.cn
+DOMAIN,www.pearsonpte.com.cn
 DOMAIN,xtratime.qcomgeo2.com
 DOMAIN,zchat.z.ai
 DOMAIN-SUFFIX,000607.com.cn
@@ -3004,6 +3008,7 @@ DOMAIN-SUFFIX,acegjcygs.com
 DOMAIN-SUFFIX,acentral.cn
 DOMAIN-SUFFIX,acentre.cn
 DOMAIN-SUFFIX,acepanel.net
+DOMAIN-SUFFIX,acer.com.cn
 DOMAIN-SUFFIX,acetaffy.club
 DOMAIN-SUFFIX,acfbd.cn
 DOMAIN-SUFFIX,acftu.net
@@ -4669,6 +4674,7 @@ DOMAIN-SUFFIX,apulis.com.cn
 DOMAIN-SUFFIX,apumiao.com
 DOMAIN-SUFFIX,apwrna.com
 DOMAIN-SUFFIX,apwxivma.com
+DOMAIN-SUFFIX,apzones.com
 DOMAIN-SUFFIX,aqaqzgvaz.com
 DOMAIN-SUFFIX,aqarmtpig.com
 DOMAIN-SUFFIX,aqawzxeg.com
@@ -25359,6 +25365,7 @@ DOMAIN-SUFFIX,maozhuashow.com
 DOMAIN-SUFFIX,map-tencent.cn
 DOMAIN-SUFFIX,map-tencent.com
 DOMAIN-SUFFIX,mapbar.com
+DOMAIN-SUFFIX,mapbox.cn
 DOMAIN-SUFFIX,maplecheck.tech
 DOMAIN-SUFFIX,mapp-test.xyz
 DOMAIN-SUFFIX,mappcloud.com
@@ -29349,6 +29356,7 @@ DOMAIN-SUFFIX,peakpai.cn
 DOMAIN-SUFFIX,peakpai.com
 DOMAIN-SUFFIX,peanutbox.com
 DOMAIN-SUFFIX,peapowtech.com
+DOMAIN-SUFFIX,pearson.com.cn
 DOMAIN-SUFFIX,pearson.mobi
 DOMAIN-SUFFIX,pearsonbox.com
 DOMAIN-SUFFIX,pearvideo.com

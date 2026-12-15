@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 891
+# Updated: 2026/12/15
+# Rule Count: 893
 
 DOMAIN,2checkout.com
 DOMAIN,adyen.com
@@ -17,6 +17,7 @@ DOMAIN,currenxie.com
 DOMAIN,dinersclub.com
 DOMAIN,discoverglobalnetwork.com
 DOMAIN,fastspring.com
+DOMAIN,fe.kakaopaycdn.com
 DOMAIN,global.jcb
 DOMAIN,lemfi.api.crowdin.com
 DOMAIN,lemonsqueezy.com
@@ -150,6 +151,7 @@ DOMAIN-SUFFIX,instarem.com
 DOMAIN-SUFFIX,intercamcashpassport.com.mx
 DOMAIN-SUFFIX,issquaredown.com
 DOMAIN-SUFFIX,issquareup.com
+DOMAIN-SUFFIX,kakaopay.com
 DOMAIN-SUFFIX,klarna.com
 DOMAIN-SUFFIX,krakenjs.com
 DOMAIN-SUFFIX,kriya.co

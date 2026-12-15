@@ -2,6 +2,10 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "objects.paypal.cn",
+        "www.paypal.cn"
+      ],
       "domain_suffix": [
         "anfutong.cn",
         "anfutong.com.cn",

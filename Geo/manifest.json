@@ -221,7 +221,7 @@
     "GeoSite.dat": {
       "source": "repository rules with native attributes and selected Loyalsoldier groups",
       "source_url": "https://github.com/elianokk/ruleset",
-      "version": "c20f2df3d23773a0",
+      "version": "7413684d12dfd81d",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
         "tag": "202612132204",
@@ -230,19 +230,19 @@
       },
       "v2fly_commit": "de0da556efcedcde5a4f8e8499207418de689981",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
-      "sha256": "c20f2df3d23773a0fb8f7d0ef08f5f12f235beab46ceb1cb3f540017499ec89d",
-      "size": 4411864,
+      "sha256": "7413684d12dfd81d85e64cdb5f68fbb463884e4486e280e7d5a63239e420cb31",
+      "size": 4414109,
       "validation": {
-        "service_and_category_groups": 1525,
-        "client_groups": 1520,
-        "domain_records": 228822,
+        "service_and_category_groups": 1541,
+        "client_groups": 1536,
+        "domain_records": 228915,
         "native_attributes": {
           "!cn": 114,
-          "ads": 3384,
-          "cn": 1304,
-          "telemetry": 1147
+          "ads": 3387,
+          "cn": 1308,
+          "telemetry": 1149
         },
-        "tagged_children_restored": 2138,
+        "tagged_children_restored": 2141,
         "aliases": {
           "CN": "CHINA",
           "CATEGORY-ADS-ALL": "ADS",

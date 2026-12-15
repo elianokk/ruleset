@@ -32,6 +32,8 @@ def add_mainland(source, brands, services, facts):
         for rid in sorted(ids):
             record = source.rules[rid]
             value = record.value
+            if 'reviewed_suffixes' in brand and (record.kind != 'domain' or value not in brand['reviewed_suffixes']):
+                continue
             if record.kind not in {'domain', 'full'} or {'!cn', 'ads', 'telemetry'} & set(record.attrs):
                 continue
             regional = value.endswith('.cn')

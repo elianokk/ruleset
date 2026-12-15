@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 6
+
+domain_suffix_set:
+  - creditkarma.com
+  - intuit.ca
+  - intuit.com
+  - intuitcdn.net
+  - mailchimp.com
+  - turbotax.com

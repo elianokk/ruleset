@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 702
+# Updated: 2026/12/15
+# Rule Count: 703
 
 DOMAIN,abnamro.com
 DOMAIN,ac.taishinbank.com.tw
@@ -389,6 +389,7 @@ DOMAIN-SUFFIX,jumpwork.ru
 DOMAIN-SUFFIX,juroku.co.jp
 DOMAIN-SUFFIX,k-bnk.ru
 DOMAIN-SUFFIX,kagobank.co.jp
+DOMAIN-SUFFIX,kakaobank.com
 DOMAIN-SUFFIX,kamkombank.ru
 DOMAIN-SUFFIX,karafarinbank.ir
 DOMAIN-SUFFIX,karmahelp.ru

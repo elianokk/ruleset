@@ -1,0 +1,16 @@
+DOMAIN,fe.kakaopaycdn.com
+DOMAIN,kakaotalk.com
+DOMAIN,webofficial.kakaogames.com
+DOMAIN-SUFFIX,daum.net
+DOMAIN-SUFFIX,daumcdn.net
+DOMAIN-SUFFIX,kakao.com
+DOMAIN-SUFFIX,kakaobank.com
+DOMAIN-SUFFIX,kakaocdn.net
+DOMAIN-SUFFIX,kakaocloud.com
+DOMAIN-SUFFIX,kakaocorp.com
+DOMAIN-SUFFIX,kakaoent.com
+DOMAIN-SUFFIX,kakaoenterprise.com
+DOMAIN-SUFFIX,kakaogamescorp.com
+DOMAIN-SUFFIX,kakaoilaas.com
+DOMAIN-SUFFIX,kakaopay.com
+DOMAIN-SUFFIX,melon.com

@@ -1,0 +1,11 @@
+DOMAIN,mypte.pearsonpte.com
+DOMAIN,www.pearsonpte.com
+DOMAIN,www.pearsonpte.com.cn
+DOMAIN-SUFFIX,pearson-intl.com
+DOMAIN-SUFFIX,pearson.com
+DOMAIN-SUFFIX,pearson.com.cn
+DOMAIN-SUFFIX,pearsonassessments.com
+DOMAIN-SUFFIX,pearsonclinical.co.uk
+DOMAIN-SUFFIX,pearsononlineacademy.com
+DOMAIN-SUFFIX,pearsonschoolsandfecolleges.co.uk
+DOMAIN-SUFFIX,pearsonvue.com

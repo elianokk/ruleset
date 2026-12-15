@@ -2,13 +2,9 @@
   "direct_losses": [],
   "moved_to_blocking": [],
   "missing_products": [],
-  "brands_checked": 39,
-  "products_checked": 126,
+  "brands_checked": 50,
+  "products_checked": 132,
   "identical_subscriptions": [
-    [
-      "DNS Intl",
-      "DoH"
-    ],
     [
       "Talkatone",
       "VoIP"
@@ -1539,6 +1535,13 @@
           "value": "kagobank.co.jp",
           "evidence": [
             "category-bank-jp:36"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "kakaobank.com",
+          "evidence": [
+            "kakao:24"
           ]
         },
         {
@@ -6435,6 +6438,13 @@
       ],
       "aggregate_only": [
         {
+          "kind": "exact",
+          "value": "webofficial.kakaogames.com",
+          "evidence": [
+            "https://www.kakaogamescorp.com/"
+          ]
+        },
+        {
           "kind": "suffix",
           "value": "4gamer.net",
           "evidence": [
@@ -6684,6 +6694,13 @@
           "value": "joinsquad.com",
           "evidence": [
             "category-games-!cn:63"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "kakaogamescorp.com",
+          "evidence": [
+            "kakao:60"
           ]
         },
         {
@@ -7232,6 +7249,13 @@
           "value": "megogo.net",
           "evidence": [
             "category-entertainment:103"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "melon.com",
+          "evidence": [
+            "kakao:48"
           ]
         },
         {
@@ -9108,7 +9132,22 @@
         "Zilch",
         "Zip"
       ],
-      "aggregate_only": []
+      "aggregate_only": [
+        {
+          "kind": "exact",
+          "value": "fe.kakaopaycdn.com",
+          "evidence": [
+            "https://www.kakaopay.com/"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "kakaopay.com",
+          "evidence": [
+            "kakao:74"
+          ]
+        }
+      ]
     },
     "Social Intl": {
       "members": [

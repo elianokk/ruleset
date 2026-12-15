@@ -254,6 +254,13 @@ jobs:
           if build and result == 'success':
               audit = json.loads(Path('.ruleset/geosite-audit.json').read_bytes())
               geo = json.loads(Path('.ruleset/loyalsoldier-sync.json').read_bytes())
+              quality = json.loads(Path('.ruleset/quality-report.json').read_bytes())
+              lines += ['', '### Routing quality',
+                        f"- Reviewed overlaps: {len(quality['overlaps'])}. Normal hosts checked: {len(quality['protection']['normal_hosts'])}.",
+                        f"- Route checks: {len(quality['protection']['cases'])}. Shared tenants: {len(quality['protection']['shared_tenants'])}. Blocked child hosts: {len(quality['protection']['blocked_children'])}.",
+                        f"- Brand records awaiting review: {sum(quality['brand_pending'].values())}.",
+                        f"- Held source records: {len(quality['held'])}. Additional domestic names held for review: {len(quality['regional_quality_holds'])}.",
+                        f"- Existing names to review: {len(quality['review_candidates'])}. Subscription pairs sharing IP ranges: {len(quality['ip']['intersections'])}."]
               changes = audit['release_changes']
               lines += ['', '### GeoSite',
                         f"- Loyalsoldier: `{geo['tag']}` ({geo['mode']}). Brands compared: {audit['brands_checked']}.",

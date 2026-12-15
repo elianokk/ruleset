@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 869
+# Updated: 2026/12/15
+# Rule Count: 872
 
 DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
 DOMAIN,e122475.dscg.akamaiedge.net
@@ -15,6 +15,7 @@ DOMAIN,linkedin.sc.omtrdc.net
 DOMAIN,live-patreon-marketing.pantheonsite.io
 DOMAIN,news.ycombinator.com
 DOMAIN,producthunt.com
+DOMAIN,talk-apps.kakao.com
 DOMAIN,www.producthunt.com
 DOMAIN,www.quora.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,4cdn.org
@@ -858,6 +859,7 @@ DOMAIN-SUFFIX,wwwmfacebook.com
 DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,zuckerberg.com
 DOMAIN-SUFFIX,zuckerberg.net
+IP-CIDR,27.0.236.28/32,no-resolve
 IP-CIDR,91.105.192.0/23,no-resolve
 IP-CIDR,91.108.4.0/22,no-resolve
 IP-CIDR,91.108.8.0/22,no-resolve
@@ -865,6 +867,7 @@ IP-CIDR,91.108.12.0/22,no-resolve
 IP-CIDR,91.108.16.0/22,no-resolve
 IP-CIDR,91.108.20.0/22,no-resolve
 IP-CIDR,91.108.56.0/22,no-resolve
+IP-CIDR,121.53.91.22/32,no-resolve
 IP-CIDR,149.154.160.0/20,no-resolve
 IP-CIDR,185.76.151.0/24,no-resolve
 IP-CIDR6,2001:67c:4e8::/48,no-resolve

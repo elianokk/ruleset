@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 53130
+# Updated: 2026/12/15
+# Rule Count: 53129
 
 host,account-cn.alibabacloud.com,direct
 host,api.alibabacloud.com,direct
@@ -12073,7 +12073,6 @@ host-suffix,duolabaoxian.com,direct
 host-suffix,duolaiding.cn,direct
 host-suffix,duolaiding.net,direct
 host-suffix,duolayouhuo.com,direct
-host-suffix,duolingo.cn,direct
 host-suffix,duolingoenglishtest.cn,direct
 host-suffix,duolingotest.cn,direct
 host-suffix,duolion.cn,direct

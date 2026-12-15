@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 53589
+# Updated: 2026/12/15
+# Rule Count: 53597
 
 domain_set:
   - 21vbc.com
@@ -89,6 +89,7 @@ domain_set:
   - maps.apple.com
   - mesu.apple.com
   - o365cn.com
+  - objects.paypal.cn
   - ocsp.apple.com
   - ocsp.pki.goog
   - ocsp2.apple.com
@@ -112,6 +113,9 @@ domain_set:
   - time.xtracloud.net
   - updates.cdn-apple.com
   - valid.apple.com
+  - www.nike.com.cn
+  - www.paypal.cn
+  - www.pearsonpte.com.cn
   - xtratime.qcomgeo2.com
   - zchat.z.ai
 
@@ -3007,6 +3011,7 @@ domain_suffix_set:
   - acentral.cn
   - acentre.cn
   - acepanel.net
+  - acer.com.cn
   - acetaffy.club
   - acfbd.cn
   - acftu.net
@@ -4672,6 +4677,7 @@ domain_suffix_set:
   - apumiao.com
   - apwrna.com
   - apwxivma.com
+  - apzones.com
   - aqaqzgvaz.com
   - aqarmtpig.com
   - aqawzxeg.com
@@ -25362,6 +25368,7 @@ domain_suffix_set:
   - map-tencent.cn
   - map-tencent.com
   - mapbar.com
+  - mapbox.cn
   - maplecheck.tech
   - mapp-test.xyz
   - mappcloud.com
@@ -29352,6 +29359,7 @@ domain_suffix_set:
   - peakpai.com
   - peanutbox.com
   - peapowtech.com
+  - pearson.com.cn
   - pearson.mobi
   - pearsonbox.com
   - pearvideo.com

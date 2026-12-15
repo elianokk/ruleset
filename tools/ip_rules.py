@@ -106,6 +106,8 @@ def load_china_cidrs(*, offline: bool = False) -> tuple[list[str], dict]:
 # Only client -> service destination lists are accepted here. Egress/webhook
 # allowlists, whole cloud ASNs and one-off DNS answers stay out of routing rules.
 PLATFORM_SOURCES = (
+    {'id': 'kakao-api', 'platform': 'Kakao', 'category': 'Brand Bundles',
+     'url': 'https://developers.kakao.com/docs/en/reference/firewall', 'format': 'kakao-api', 'minimum': 16},
     {'id': 'apple-networks', 'platform': 'Apple', 'category': 'Brand Bundles',
      'url': 'https://support.apple.com/en-us/101555', 'format': 'apple-networks', 'minimum': 4},
     {'id': 'apple-push', 'platform': 'APNs', 'category': 'APNs',
@@ -290,8 +292,48 @@ def validate_networks(values, format):
     return [n.with_prefixlen for n in sorted(networks, key=lambda n: (n.version, int(n.network_address), n.prefixlen))]
 
 
+KAKAO_API_HOSTS = {'kauth', 'kapi', 'dapi', 'accounts', 'auth', 'apps', 'talk-apps'}
+
+
+def kakao_destinations(text):
+    # Only the outbound API table lists destinations. The inbound table is for callbacks.
+    section = text.partition('id="outbound-ip"')[2].partition('id="inbound-ip"')
+    if not section[1] or section[0].count('<table') != 1:
+        raise BuildError('Kakao API destination table missing or ambiguous')
+    rows = re.findall(r'<tr\b[^>]*>(.*?)</tr>', section[0], re.S)
+    endpoints = {}
+    for row in rows:
+        cells = re.findall(r'<td\b[^>]*>(.*?)</td>', row, re.S)
+        if not cells and '<th' in row:
+            continue
+        plain = [' '.join(re.sub('<[^>]+>', ' ', cell).split()) for cell in cells]
+        if len(plain) != 3:
+            raise BuildError('Unexpected Kakao API destination row')
+        purpose, url, addresses = plain
+        match = re.fullmatch(r'https://([a-z-]+)\.kakao\.com', url)
+        if not match or match[1] in endpoints or match[1] not in KAKAO_API_HOSTS:
+            raise BuildError(f'Unexpected or duplicate Kakao API endpoint: {url}')
+        if (match[1] == 'talk-apps') != ('kakao talk universal link' in purpose.lower()):
+            raise BuildError(f'KakaoTalk endpoint purpose changed: {url}')
+        values = addresses.split()
+        if not values or any('/' in v for v in values):
+            raise BuildError(f'Expected single Kakao API addresses: {url}')
+        endpoints[match[1]] = validate_networks(values, 'ipv4')
+        if len(endpoints[match[1]]) != len(values):
+            raise BuildError(f'Duplicate Kakao API address: {url}')
+    if endpoints.keys() != KAKAO_API_HOSTS:
+        raise BuildError('Incomplete Kakao API destination table')
+    talk = endpoints['talk-apps']
+    shared = {v for k, vs in endpoints.items() if k != 'talk-apps' for v in vs}
+    if shared.intersection(talk):
+        raise BuildError('KakaoTalk universal link uses a shared API address')
+    return {'Kakao': validate_networks(shared.union(talk), 'ipv4'), 'KakaoTalk': talk}
+
+
 def extract_destinations(raw, spec):
     text = raw.decode('utf-8-sig')
+    if spec['format'] == 'kakao-api':
+        return validate_destinations(kakao_destinations(text), spec)
     values = parse_platform_cidrs(text, spec['format'])
     result = {spec['platform']: values}
     if spec['format'] == 'office':
@@ -307,6 +349,8 @@ def extract_destinations(raw, spec):
 
 def validate_destinations(result, spec):
     names = {spec['platform']}
+    if spec['format'] == 'kakao-api':
+        names.add('KakaoTalk')
     if spec['format'] == 'office':
         names.add('Microsoft Teams')
     if spec['format'] == 'apple-pay':
@@ -317,6 +361,9 @@ def validate_destinations(result, spec):
         if validate_networks(addresses, spec['format']) != addresses:
             raise BuildError(f'Invalid or duplicate destination addresses: {name}')
     values = result[spec['platform']]
+    if spec['format'] == 'kakao-api' and (any(':' in v or not v.endswith('/32') for v in values)
+            or not 2 <= len(result['KakaoTalk']) < len(values)):
+        raise BuildError('Invalid Kakao destination scope or incomplete KakaoTalk subset')
     if len(values) < spec['minimum']:
         raise BuildError(f"Insufficient destination addresses: {spec['id']}")
     for child in names - {spec['platform']}:

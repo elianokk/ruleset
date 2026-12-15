@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "mypte.pearsonpte.com",
+        "www.pearsonpte.com",
+        "www.pearsonpte.com.cn"
+      ],
+      "domain_suffix": [
+        "pearson-intl.com",
+        "pearson.com",
+        "pearson.com.cn",
+        "pearsonassessments.com",
+        "pearsonclinical.co.uk",
+        "pearsononlineacademy.com",
+        "pearsonschoolsandfecolleges.co.uk",
+        "pearsonvue.com"
+      ]
+    }
+  ]
+}

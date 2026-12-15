@@ -1,7 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 12
+# Updated: 2026/12/15
+# Rule Count: 14
+
+domain_set:
+  - objects.paypal.cn
+  - www.paypal.cn
 
 domain_suffix_set:
   - anfutong.cn

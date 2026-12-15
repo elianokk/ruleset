@@ -86,6 +86,7 @@ DOMAIN,izattime.qcomgeo2.com
 DOMAIN,maps.apple.com
 DOMAIN,mesu.apple.com
 DOMAIN,o365cn.com
+DOMAIN,objects.paypal.cn
 DOMAIN,ocsp.apple.com
 DOMAIN,ocsp.pki.goog
 DOMAIN,ocsp2.apple.com
@@ -111,6 +112,9 @@ DOMAIN,time.izatcloud.net
 DOMAIN,time.xtracloud.net
 DOMAIN,updates.cdn-apple.com
 DOMAIN,valid.apple.com
+DOMAIN,www.nike.com.cn
+DOMAIN,www.paypal.cn
+DOMAIN,www.pearsonpte.com.cn
 DOMAIN,xtratime.qcomgeo2.com
 DOMAIN,zchat.z.ai
 DOMAIN-SUFFIX,0033.cn
@@ -623,6 +627,7 @@ DOMAIN-SUFFIX,acctdns.net
 DOMAIN-SUFFIX,accuratead.cn
 DOMAIN-SUFFIX,accxiaoheihe.com
 DOMAIN-SUFFIX,acepanel.net
+DOMAIN-SUFFIX,acer.com.cn
 DOMAIN-SUFFIX,acetaffy.club
 DOMAIN-SUFFIX,acftu.org
 DOMAIN-SUFFIX,acfun.cn
@@ -1000,6 +1005,7 @@ DOMAIN-SUFFIX,appserviceenvironment.cn
 DOMAIN-SUFFIX,appsimg.com
 DOMAIN-SUFFIX,appstoreapple.cn
 DOMAIN-SUFFIX,appvipshop.com
+DOMAIN-SUFFIX,apzones.com
 DOMAIN-SUFFIX,arcaea.cn
 DOMAIN-SUFFIX,arco.design
 DOMAIN-SUFFIX,ark-doc-resources.cn
@@ -2798,6 +2804,7 @@ DOMAIN-SUFFIX,duoduocdn.com
 DOMAIN-SUFFIX,duokan.com
 DOMAIN-SUFFIX,duokanbox.com
 DOMAIN-SUFFIX,duolabao.com
+DOMAIN-SUFFIX,duolingo.cn
 DOMAIN-SUFFIX,duomai.com
 DOMAIN-SUFFIX,duoshan.com
 DOMAIN-SUFFIX,duoshuo.com
@@ -5108,6 +5115,7 @@ DOMAIN-SUFFIX,maoyun.com
 DOMAIN-SUFFIX,maoyuncloud.cn
 DOMAIN-SUFFIX,maoyuncloud.com
 DOMAIN-SUFFIX,mapbar.com
+DOMAIN-SUFFIX,mapbox.cn
 DOMAIN-SUFFIX,mappcloud.com
 DOMAIN-SUFFIX,markji.com
 DOMAIN-SUFFIX,marscode.cn
@@ -5795,6 +5803,7 @@ DOMAIN-SUFFIX,pddim.com
 DOMAIN-SUFFIX,pddpic.com
 DOMAIN-SUFFIX,pddugc.com
 DOMAIN-SUFFIX,pdnews.cn
+DOMAIN-SUFFIX,pearson.com.cn
 DOMAIN-SUFFIX,pearvideo.com
 DOMAIN-SUFFIX,peccn.com
 DOMAIN-SUFFIX,pedaily.cn

@@ -1,1 +1,2 @@
 DOMAIN,kakaotalk.com
+DOMAIN,talk-apps.kakao.com

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 130
+# Updated: 2026/12/15
+# Rule Count: 133
 
 DOMAIN,5u35p8m9i7.cloudflare-gateway.com
 DOMAIN,ada.openbld.net
@@ -126,6 +126,9 @@ IP-CIDR,1.1.1.1/32,no-resolve
 IP-CIDR,8.8.4.4/32,no-resolve
 IP-CIDR,8.8.8.8/32,no-resolve
 IP-CIDR,9.9.9.9/32,no-resolve
+IP-CIDR,77.88.8.7/32,no-resolve
+IP-CIDR,77.88.8.8/32,no-resolve
+IP-CIDR,77.88.8.88/32,no-resolve
 IP-CIDR,149.112.112.112/32,no-resolve
 IP-CIDR6,2001:4860:4860::8844/128,no-resolve
 IP-CIDR6,2001:4860:4860::8888/128,no-resolve

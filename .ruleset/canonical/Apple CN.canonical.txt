@@ -89,6 +89,7 @@ DOMAIN-SUFFIX,applestore.com.cn
 DOMAIN-SUFFIX,appletv4.cn
 DOMAIN-SUFFIX,appletv4.com.cn
 DOMAIN-SUFFIX,appstoreapple.cn
+DOMAIN-SUFFIX,apzones.com
 DOMAIN-SUFFIX,beats1.cn
 DOMAIN-SUFFIX,beats1.com.cn
 DOMAIN-SUFFIX,beats2.com.cn

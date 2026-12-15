@@ -1,13 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 7
+# Updated: 2026/12/15
+# Rule Count: 3
 
 domain_suffix_set:
-  - agkn.com
-  - cohere.com
-  - ip-api.com
-  - mobilefuse.com
   - talkatone.com
   - tktn.at
   - tktn.be

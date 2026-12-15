@@ -1,12 +1,13 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 46
+# Updated: 2026/12/15
+# Rule Count: 47
 
 host-suffix,applemx-icloud.com,proxy
 host-suffix,icloud-content.com,proxy
 host-suffix,icloud-isupport.com,proxy
 host-suffix,icloud-sandbox.com,proxy
+host-suffix,icloud.apple.com,proxy
 host-suffix,icloud.ch,proxy
 host-suffix,icloud.com,proxy
 host-suffix,icloud.com.akadns.net,proxy

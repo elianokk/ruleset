@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 921
+# Updated: 2026/12/15
+# Rule Count: 923
 
 domain_set:
   - a.ppy.sh
@@ -108,6 +108,7 @@ domain_set:
   - ubistatic9-a.akamaihd.net
   - videos-rockstargames-com.akamaized.net
   - wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+  - webofficial.kakaogames.com
   - www.bandainamco.co.jp
   - www.bandainamcoent.com
   - www.capcom.com
@@ -410,6 +411,7 @@ domain_suffix_set:
   - itch.zone
   - joinsquad.com
   - joyjoy.net
+  - kakaogamescorp.com
   - kgisystems.com
   - king.com
   - kirbysepicyarn.com

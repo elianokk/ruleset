@@ -1,8 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 12
+# Updated: 2026/12/15
+# Rule Count: 14
 
+DOMAIN,objects.paypal.cn
+DOMAIN,www.paypal.cn
 DOMAIN-SUFFIX,anfutong.cn
 DOMAIN-SUFFIX,anfutong.com.cn
 DOMAIN-SUFFIX,beibao.cn

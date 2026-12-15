@@ -3,10 +3,6 @@
   "rules": [
     {
       "domain_suffix": [
-        "agkn.com",
-        "cohere.com",
-        "ip-api.com",
-        "mobilefuse.com",
         "talkatone.com",
         "tktn.at",
         "tktn.be"

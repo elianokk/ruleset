@@ -63,6 +63,10 @@ def route(facts, categories, statuses):
     leave('Kling AI', 'China-Native')
     for name in ('China-Native', 'China'):
         facts[name] = [v for v in facts[name] if v[:2] != ('suffix', 'klingai.com')]
+    # A vendor dependency does not make its entire namespace a VoIP service.
+    for name in ('Talkatone', 'VoIP'):
+        facts[name] = [v for v in facts[name] if v[2]['source'] != 'talkatone'
+                       or v[1] in {'talkatone.com', 'tktn.at', 'tktn.be'}]
     leave('Chime', 'Banks')
     leave('DMM', 'Media Intl')
     for name, groups in list(categories.items()):
@@ -150,6 +154,9 @@ def check_migrations(changes, current, records, *, suffix='.canonical.txt'):
         for entry in change['removed']:
             key = ('+.' if entry['kind']=='suffix' else '') + entry['value']
             policy = records.get(source, {})
+            if (source in {'Talkatone', 'VoIP'} and entry['kind'] == 'suffix'
+                    and policy.get('reason', '').strip() and entry['value'] in policy.get('retire_suffixes', [])):
+                continue
             destination = policy.get('moves', {}).get(key)
             if not policy.get('reason', '').strip() or not destination or destination == source or not _current_covers(entry['kind'], entry['value'], current.get(destination + suffix, set())):
                 missing.append(entry)
@@ -160,6 +167,8 @@ def check_migrations(changes, current, records, *, suffix='.canonical.txt'):
 # Check the output rules, including inheritance via a broader suffix. These examples
 # intentionally do not come from the input selectors they are meant to test.
 REQUIRED = {
+    'Talkatone': 'talkatone.com tktn.at tktn.be', 'VoIP': 'talkatone.com tktn.at tktn.be',
+    'Cohere': 'api.cohere.com', 'IP Check': 'ip-api.com',
     'Alibaba AI Intl': 'qwen.ai dashscope-intl.aliyuncs.com',
     'Tencent Hunyuan': 'hunyuan.ap-beijing.tencentcloudapi.com hunyuan.ap-singapore.tencentcloudapi.com hunyuan.tencentcloudapi.com',
     'ByteDance AI': 'seed.bytedance.com ai.byteplus.com',
@@ -182,6 +191,7 @@ REQUIRED = {
     'Foreign Direct': CN_PAY, 'Apple Pay': CN_PAY, 'Apple': CN_PAY,
 }
 FORBIDDEN = {
+    **dict.fromkeys(('Talkatone', 'VoIP'), 'cohere.com api.cohere.com ip-api.com agkn.com inmobi.com kochava.com mobilefuse.com'),
     'AI Intl': ('themeforest.net envato.com zchat.z.ai bigmodel.cn yuanbao.tencent.com www.kimi.com '
                 'dashscope.aliyuncs.com minimaxi.com api.moonshot.cn qianfan.baidubce.com api.stepfun.com '
                 'www.baidu.com www.tencent.com www.bytedance.com api.deepseek.com cvm.tencentcloudapi.com '

@@ -1,0 +1,19 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 11
+
+domain_set:
+  - mypte.pearsonpte.com
+  - www.pearsonpte.com
+  - www.pearsonpte.com.cn
+
+domain_suffix_set:
+  - pearson-intl.com
+  - pearson.com
+  - pearson.com.cn
+  - pearsonassessments.com
+  - pearsonclinical.co.uk
+  - pearsononlineacademy.com
+  - pearsonschoolsandfecolleges.co.uk
+  - pearsonvue.com

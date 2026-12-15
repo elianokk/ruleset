@@ -1,0 +1,338 @@
+[
+  {
+    "left": "AI Intl",
+    "right": "China-Native",
+    "first": "AI Intl",
+    "reason": "国际专用入口优先于国内云服务后缀",
+    "rules": [
+      [
+        "+.ap-northeast-1.maas.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      [
+        "+.ap-southeast-1.maas.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      [
+        "cn-hongkong.dashscope.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      [
+        "+.cn-hongkong.maas.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      [
+        "coding-intl.dashscope.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      [
+        "dashscope-intl.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      [
+        "dashscope-us.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      [
+        "+.eu-central-1.maas.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      [
+        "hunyuan.ai.intl.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.ap-bangkok.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.ap-hongkong.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.ap-jakarta.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.ap-seoul.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.ap-singapore.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.ap-tokyo.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.eu-frankfurt.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.intl.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.na-ashburn.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.na-siliconvalley.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.sa-saopaulo.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "+.us-east-1.maas.aliyuncs.com",
+        "+.aliyuncs.com"
+      ]
+    ]
+  },
+  {
+    "left": "AI Intl",
+    "right": "China-Native",
+    "first": "AI Intl",
+    "reason": "同一入口由两地共用，按所选订阅顺序分流",
+    "rules": [
+      [
+        "ernie-blog.cdn.bcebos.com",
+        "+.bcebos.com"
+      ],
+      [
+        "ernie.baidu.com",
+        "+.baidu.com"
+      ],
+      [
+        "hunyuan.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "seed.bytedance.com",
+        "+.bytedance.com"
+      ]
+    ]
+  },
+  {
+    "left": "AI Intl",
+    "right": "China-Native",
+    "first": "AI Intl",
+    "reason": "大陆入口保留在合并的 AI 订阅内。需要大陆直连时将具体入口放在 AI 前",
+    "rules": [
+      [
+        "hunyuan.ap-beijing.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.ap-chengdu.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.ap-chongqing.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.ap-guangzhou.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.ap-nanjing.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.ap-shanghai-fsi.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.ap-shanghai.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      [
+        "hunyuan.ap-shenzhen-fsi.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ]
+    ]
+  },
+  {
+    "left": "AI Intl",
+    "right": "China-Native",
+    "first": "AI Intl",
+    "reason": "已合并的 AI 产品保留两种用途，不能据域名推断机房位置",
+    "rules": [
+      [
+        "+.hunyuan.tencent.com",
+        "+.tencent.com"
+      ],
+      [
+        "+.kechuangai.com",
+        "+.kechuangai.com"
+      ],
+      [
+        "+.kling-ai.com",
+        "+.kling-ai.com"
+      ],
+      [
+        "+.yiyan.baidu.com",
+        "+.baidu.com"
+      ]
+    ]
+  },
+  {
+    "left": "Media Intl",
+    "right": "Foreign Direct",
+    "first": "Foreign Direct",
+    "reason": "中国区 App Store 下载入口优先于 iTunes 后缀",
+    "rules": [
+      [
+        "+.itunes.apple.com",
+        "iosapps.itunes.apple.com"
+      ],
+      [
+        "+.itunes.apple.com",
+        "osxapps.itunes.apple.com"
+      ]
+    ]
+  },
+  {
+    "left": "Banks",
+    "right": "China-Native",
+    "first": "Banks",
+    "reason": "俄罗斯站点优先于银行主域名",
+    "rules": [
+      [
+        "+.ru.ccb.com",
+        "+.ccb.com"
+      ]
+    ]
+  },
+  {
+    "left": "AI Intl",
+    "right": "Social Intl",
+    "first": "AI Intl",
+    "reason": "AI 服务可独立于社交平台分流",
+    "rules": [
+      [
+        "genai-hatch-realtime.facebook.com",
+        "+.facebook.com"
+      ],
+      [
+        "+.grok.x.com",
+        "+.x.com"
+      ],
+      [
+        "meta-ai-realtime.facebook.com",
+        "+.facebook.com"
+      ],
+      [
+        "+.poe.com",
+        "+.poe.com"
+      ],
+      [
+        "+.poecdn.net",
+        "+.poecdn.net"
+      ]
+    ]
+  },
+  {
+    "left": "Games Intl",
+    "right": "News-Intl",
+    "first": "Games Intl",
+    "reason": "游戏社区和游戏资讯共用入口，保留双重分类",
+    "rules": [
+      [
+        "+.polygon.com",
+        "+.polygon.com"
+      ]
+    ]
+  },
+  {
+    "left": "Games Intl",
+    "right": "Media Intl",
+    "first": "Games Intl",
+    "reason": "游戏社区和游戏资讯共用入口，保留双重分类",
+    "rules": [
+      [
+        "+.bahamut.akamaized.net",
+        "+.bahamut.akamaized.net"
+      ],
+      [
+        "+.bahamut.com.tw",
+        "+.bahamut.com.tw"
+      ],
+      [
+        "gamer-cds.cdn.hinet.net",
+        "gamer-cds.cdn.hinet.net"
+      ],
+      [
+        "+.gamer.com.tw",
+        "+.gamer.com.tw"
+      ],
+      [
+        "gamer2-cds.cdn.hinet.net",
+        "gamer2-cds.cdn.hinet.net"
+      ]
+    ]
+  },
+  {
+    "left": "News-Intl",
+    "right": "Media Intl",
+    "first": "Media Intl",
+    "reason": "新闻与视频共用平台，按媒体优先场景验证",
+    "rules": [
+      [
+        "+.now-ashare.com",
+        "+.now-ashare.com"
+      ],
+      [
+        "+.now-tv.com",
+        "+.now-tv.com"
+      ],
+      [
+        "+.now.com",
+        "+.now.com"
+      ],
+      [
+        "+.now.com.hk",
+        "+.now.com.hk"
+      ],
+      [
+        "+.nowe.com",
+        "+.nowe.com"
+      ],
+      [
+        "+.nowe.hk",
+        "+.nowe.hk"
+      ]
+    ]
+  },
+  {
+    "left": "News-Intl",
+    "right": "Social Intl",
+    "first": "News-Intl",
+    "reason": "Hacker News 可按资讯或社区分流",
+    "rules": [
+      [
+        "news.ycombinator.com",
+        "news.ycombinator.com"
+      ]
+    ]
+  },
+  {
+    "left": "Media Intl",
+    "right": "Social Intl",
+    "first": "Media Intl",
+    "reason": "LINE 音视频独立于社交服务",
+    "rules": [
+      [
+        "+.linetv.tw",
+        "+.linetv.tw"
+      ],
+      [
+        "music.line.me",
+        "+.line.me"
+      ]
+    ]
+  }
+]

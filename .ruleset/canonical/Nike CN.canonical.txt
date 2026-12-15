@@ -1,3 +1,4 @@
+DOMAIN,www.nike.com.cn
 DOMAIN-SUFFIX,just-do-it.cn
 DOMAIN-SUFFIX,nike-shox.cn
 DOMAIN-SUFFIX,nike.cn

@@ -1,8 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 12
+# Updated: 2026/12/15
+# Rule Count: 14
 
+host,objects.paypal.cn,direct
+host,www.paypal.cn,direct
 host-suffix,anfutong.cn,direct
 host-suffix,anfutong.com.cn,direct
 host-suffix,beibao.cn,direct

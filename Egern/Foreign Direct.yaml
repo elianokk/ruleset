@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 461
+# Updated: 2026/12/15
+# Rule Count: 470
 
 domain_set:
   - 21vbc.com
@@ -80,6 +80,7 @@ domain_set:
   - maps.apple.com
   - mesu.apple.com
   - o365cn.com
+  - objects.paypal.cn
   - ocsp.apple.com
   - ocsp.pki.goog
   - ocsp2.apple.com
@@ -100,6 +101,9 @@ domain_set:
   - swscan.apple.com
   - updates.cdn-apple.com
   - valid.apple.com
+  - www.nike.com.cn
+  - www.paypal.cn
+  - www.pearsonpte.com.cn
 
 domain_suffix_set:
   - 4008-517-517.cn
@@ -107,6 +111,7 @@ domain_suffix_set:
   - aadrm.cn
   - aboutamazon.cn
   - accdn.com.cn
+  - acer.com.cn
   - adidas.cn
   - adidas.com.cn
   - adidasspecialtysports.cn
@@ -173,6 +178,7 @@ domain_suffix_set:
   - appletv4.com.cn
   - appserviceenvironment.cn
   - appstoreapple.cn
+  - apzones.com
   - asfiovnxocqpcry.com.cn
   - assoc-amazon.cn
   - asus.com.cn
@@ -264,6 +270,7 @@ domain_suffix_set:
   - delltechnologies.com.cn
   - dota2.com.cn
   - dota2.wmsj.cn
+  - duolingo.cn
   - dynamics.cn
   - ecgapp.com.cn
   - faceshift.cn
@@ -317,6 +324,7 @@ domain_suffix_set:
   - macbookair.com.cn
   - management-azure-devices-provisioning.cn
   - management-azure-devices.cn
+  - mapbox.cn
   - mastercard.cn
   - mastercard.com.cn
   - mcd.cn
@@ -390,6 +398,7 @@ domain_suffix_set:
   - paypalhere.cn
   - paypalhere.com.cn
   - pbiwebcontent.cn
+  - pearson.com.cn
   - powerapps.cn
   - powerappsportals.cn
   - powerautomate.cn

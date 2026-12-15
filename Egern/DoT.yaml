@@ -1,12 +1,15 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 15
+# Updated: 2026/12/15
+# Rule Count: 21
 
 domain_set:
+  - common.dot.dns.yandex.net
   - dns.google
   - dns.quad9.net
+  - family.dot.dns.yandex.net
   - one.one.one.one
+  - safe.dot.dns.yandex.net
 
 ip_cidr_set:
   - 1.0.0.1/32
@@ -14,6 +17,9 @@ ip_cidr_set:
   - 8.8.4.4/32
   - 8.8.8.8/32
   - 9.9.9.9/32
+  - 77.88.8.7/32
+  - 77.88.8.8/32
+  - 77.88.8.88/32
   - 149.112.112.112/32
   - 2001:4860:4860::8844/128
   - 2001:4860:4860::8888/128

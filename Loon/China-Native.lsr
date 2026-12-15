@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 53130
+# Updated: 2026/12/15
+# Rule Count: 53129
 
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,api.alibabacloud.com
@@ -12073,7 +12073,6 @@ DOMAIN-SUFFIX,duolabaoxian.com
 DOMAIN-SUFFIX,duolaiding.cn
 DOMAIN-SUFFIX,duolaiding.net
 DOMAIN-SUFFIX,duolayouhuo.com
-DOMAIN-SUFFIX,duolingo.cn
 DOMAIN-SUFFIX,duolingoenglishtest.cn
 DOMAIN-SUFFIX,duolingotest.cn
 DOMAIN-SUFFIX,duolion.cn

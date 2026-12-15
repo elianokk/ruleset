@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 53130
+# Updated: 2026/12/15
+# Rule Count: 53129
 
 domain_set:
   - account-cn.alibabacloud.com
@@ -12076,7 +12076,6 @@ domain_suffix_set:
   - duolaiding.cn
   - duolaiding.net
   - duolayouhuo.com
-  - duolingo.cn
   - duolingoenglishtest.cn
   - duolingotest.cn
   - duolion.cn

@@ -1,0 +1,6 @@
+DOMAIN-SUFFIX,creditkarma.com
+DOMAIN-SUFFIX,intuit.ca
+DOMAIN-SUFFIX,intuit.com
+DOMAIN-SUFFIX,intuitcdn.net
+DOMAIN-SUFFIX,mailchimp.com
+DOMAIN-SUFFIX,turbotax.com

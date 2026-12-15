@@ -1,0 +1,7876 @@
+{
+  "rules": 1536,
+  "clients": 8,
+  "brands": 50,
+  "products": 132,
+  "v2fly": "de0da556efcedcde5a4f8e8499207418de689981",
+  "loyalsoldier": "202612132204",
+  "lifecycle": {
+    "date": "2026-12-14",
+    "temporary_records": 48529,
+    "dead_records": 0,
+    "backlog": 0
+  },
+  "overlaps": [
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "+.ap-northeast-1.maas.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "+.ap-southeast-1.maas.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "Games Intl",
+      "right": "Media Intl",
+      "rules": [
+        "+.bahamut.akamaized.net",
+        "+.bahamut.akamaized.net"
+      ],
+      "first": "Games Intl"
+    },
+    {
+      "left": "Games Intl",
+      "right": "Media Intl",
+      "rules": [
+        "+.bahamut.com.tw",
+        "+.bahamut.com.tw"
+      ],
+      "first": "Games Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "cn-hongkong.dashscope.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "+.cn-hongkong.maas.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "coding-intl.dashscope.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "dashscope-intl.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "dashscope-us.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "ernie-blog.cdn.bcebos.com",
+        "+.bcebos.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "ernie.baidu.com",
+        "+.baidu.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "+.eu-central-1.maas.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "Games Intl",
+      "right": "Media Intl",
+      "rules": [
+        "gamer-cds.cdn.hinet.net",
+        "gamer-cds.cdn.hinet.net"
+      ],
+      "first": "Games Intl"
+    },
+    {
+      "left": "Games Intl",
+      "right": "Media Intl",
+      "rules": [
+        "+.gamer.com.tw",
+        "+.gamer.com.tw"
+      ],
+      "first": "Games Intl"
+    },
+    {
+      "left": "Games Intl",
+      "right": "Media Intl",
+      "rules": [
+        "gamer2-cds.cdn.hinet.net",
+        "gamer2-cds.cdn.hinet.net"
+      ],
+      "first": "Games Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "Social Intl",
+      "rules": [
+        "genai-hatch-realtime.facebook.com",
+        "+.facebook.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "Social Intl",
+      "rules": [
+        "+.grok.x.com",
+        "+.x.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.ai.intl.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.ap-bangkok.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.ap-beijing.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.ap-chengdu.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.ap-chongqing.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.ap-guangzhou.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.ap-hongkong.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.ap-jakarta.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.ap-nanjing.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.ap-seoul.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.ap-shanghai-fsi.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.ap-shanghai.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.ap-shenzhen-fsi.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.ap-singapore.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.ap-tokyo.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.eu-frankfurt.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.intl.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.na-ashburn.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.na-siliconvalley.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.sa-saopaulo.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "+.hunyuan.tencent.com",
+        "+.tencent.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "hunyuan.tencentcloudapi.com",
+        "+.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "Media Intl",
+      "right": "Foreign Direct",
+      "rules": [
+        "+.itunes.apple.com",
+        "iosapps.itunes.apple.com"
+      ],
+      "first": "Foreign Direct"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "+.kechuangai.com",
+        "+.kechuangai.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "+.kling-ai.com",
+        "+.kling-ai.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "Media Intl",
+      "right": "Social Intl",
+      "rules": [
+        "+.linetv.tw",
+        "+.linetv.tw"
+      ],
+      "first": "Media Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "Social Intl",
+      "rules": [
+        "meta-ai-realtime.facebook.com",
+        "+.facebook.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "Media Intl",
+      "right": "Social Intl",
+      "rules": [
+        "music.line.me",
+        "+.line.me"
+      ],
+      "first": "Media Intl"
+    },
+    {
+      "left": "News-Intl",
+      "right": "Social Intl",
+      "rules": [
+        "news.ycombinator.com",
+        "news.ycombinator.com"
+      ],
+      "first": "News-Intl"
+    },
+    {
+      "left": "Media Intl",
+      "right": "News-Intl",
+      "rules": [
+        "+.now-ashare.com",
+        "+.now-ashare.com"
+      ],
+      "first": "Media Intl"
+    },
+    {
+      "left": "Media Intl",
+      "right": "News-Intl",
+      "rules": [
+        "+.now-tv.com",
+        "+.now-tv.com"
+      ],
+      "first": "Media Intl"
+    },
+    {
+      "left": "Media Intl",
+      "right": "News-Intl",
+      "rules": [
+        "+.now.com",
+        "+.now.com"
+      ],
+      "first": "Media Intl"
+    },
+    {
+      "left": "Media Intl",
+      "right": "News-Intl",
+      "rules": [
+        "+.now.com.hk",
+        "+.now.com.hk"
+      ],
+      "first": "Media Intl"
+    },
+    {
+      "left": "Media Intl",
+      "right": "News-Intl",
+      "rules": [
+        "+.nowe.com",
+        "+.nowe.com"
+      ],
+      "first": "Media Intl"
+    },
+    {
+      "left": "Media Intl",
+      "right": "News-Intl",
+      "rules": [
+        "+.nowe.hk",
+        "+.nowe.hk"
+      ],
+      "first": "Media Intl"
+    },
+    {
+      "left": "Media Intl",
+      "right": "Foreign Direct",
+      "rules": [
+        "+.itunes.apple.com",
+        "osxapps.itunes.apple.com"
+      ],
+      "first": "Foreign Direct"
+    },
+    {
+      "left": "AI Intl",
+      "right": "Social Intl",
+      "rules": [
+        "+.poe.com",
+        "+.poe.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "Social Intl",
+      "rules": [
+        "+.poecdn.net",
+        "+.poecdn.net"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "Games Intl",
+      "right": "News-Intl",
+      "rules": [
+        "+.polygon.com",
+        "+.polygon.com"
+      ],
+      "first": "Games Intl"
+    },
+    {
+      "left": "Banks",
+      "right": "China-Native",
+      "rules": [
+        "+.ru.ccb.com",
+        "+.ccb.com"
+      ],
+      "first": "Banks"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "seed.bytedance.com",
+        "+.bytedance.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "+.us-east-1.maas.aliyuncs.com",
+        "+.aliyuncs.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "+.yiyan.baidu.com",
+        "+.baidu.com"
+      ],
+      "first": "AI Intl"
+    }
+  ],
+  "unused_reviews": 0,
+  "example_order": [
+    "pcdn",
+    "Ads",
+    "HTTPDNS",
+    "Hijacking",
+    "Privacy",
+    "DNS CN",
+    "APNs",
+    "Foreign Direct",
+    "AI Intl",
+    "Games Intl",
+    "Media Intl",
+    "News-Intl",
+    "Social Intl",
+    "Payments Intl",
+    "Crypto",
+    "Banks",
+    "China"
+  ],
+  "held": [],
+  "regional_holds": 60,
+  "regional_quality_holds": [],
+  "review_candidates": [
+    {
+      "host": "a0pple.net",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "accessfacebookfromschool.com",
+      "reason": "Facebook 访问、安全或支持字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "account-paypal.info",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "account-paypal.net",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "account-paypal.org",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "accountpaypal.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "accountpaypal.net",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "accountpaypal.org",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "acebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "aka-ai.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "aka-ai.net",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akaeai.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akamaa.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akamah.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akamak.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akamam.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akamci.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akami.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akami.net",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akamii.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akamqi.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "amazondevicesupport.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Amazon"
+      ]
+    },
+    {
+      "host": "ap0le.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "aple.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "apole.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "app0le.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "appl-e.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "appl.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "appl4e.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "appla.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "apple-support.akadns.net",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "appleaccount.net",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Apple",
+        "Apple Account"
+      ]
+    },
+    {
+      "host": "appleid-applemx.com",
+      "reason": "Apple 账户名称需核对",
+      "subscriptions": [
+        "Apple",
+        "Apple Account"
+      ]
+    },
+    {
+      "host": "appleid-applemx.us",
+      "reason": "Apple 账户名称需核对",
+      "subscriptions": [
+        "Apple",
+        "Apple Account"
+      ]
+    },
+    {
+      "host": "appleid-iclou.com",
+      "reason": "Apple 账户名称需核对",
+      "subscriptions": [
+        "Apple",
+        "Apple Account"
+      ]
+    },
+    {
+      "host": "appleid-uk.us",
+      "reason": "Apple 账户名称需核对",
+      "subscriptions": [
+        "Apple",
+        "Apple Account"
+      ]
+    },
+    {
+      "host": "appleid.berlin",
+      "reason": "Apple 账户名称需核对",
+      "subscriptions": [
+        "Apple",
+        "Apple Account"
+      ]
+    },
+    {
+      "host": "appleid.com",
+      "reason": "Apple 账户名称需核对",
+      "subscriptions": [
+        "Apple",
+        "Apple Account"
+      ]
+    },
+    {
+      "host": "appleid.hamburg",
+      "reason": "Apple 账户名称需核对",
+      "subscriptions": [
+        "Apple",
+        "Apple Account"
+      ]
+    },
+    {
+      "host": "appleid.hk",
+      "reason": "Apple 账户名称需核对",
+      "subscriptions": [
+        "Apple",
+        "Apple Account"
+      ]
+    },
+    {
+      "host": "applemx-icloud.com",
+      "reason": "iCloud 名称变体",
+      "subscriptions": [
+        "Apple",
+        "iCloud"
+      ]
+    },
+    {
+      "host": "applf.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "applfe.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "applk.cn",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "China",
+        "China-Native"
+      ]
+    },
+    {
+      "host": "applle.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "applw.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "appule.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "appye.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "apyle.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "autodesk-support.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Autodesk"
+      ]
+    },
+    {
+      "host": "ciscon.org",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "China",
+        "China-Native"
+      ]
+    },
+    {
+      "host": "cloudflaresupport.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "CDN",
+        "Cloudflare"
+      ]
+    },
+    {
+      "host": "crowdtangle.com",
+      "reason": "历史产品线索",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "csco.com.cn",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "China",
+        "China-Native"
+      ]
+    },
+    {
+      "host": "dacebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "drobbox.pro",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "News-Intl",
+        "Rt"
+      ]
+    },
+    {
+      "host": "faacebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facbebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facbook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faccebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facdbook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facdebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "face-book.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceabook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebbook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebcook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebdok.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebgook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebhook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebo-ok.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceboak.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebock.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceboik.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebok.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebokk.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebokok.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebolk.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebomok.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceboo.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebooa.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceboob.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebooc.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceboock.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebood.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebooe.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceboof.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebooi.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebooik.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebooik.org",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebooj.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebook-login.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebook-support.org",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebookhome.com",
+      "reason": "历史产品线索",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebooki.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebooklogin.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebooklogin.info",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebookloginhelp.net",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebooks.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebooksafety.com",
+      "reason": "Facebook 访问、安全或支持字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebookw.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebool.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebool.info",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceboom.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceboon.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceboonk.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceboook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceboop.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceboot.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceboox.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebopk.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebpook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebuok.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebvook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebyook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebzook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facecbook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facecbook.org",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facecook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facecook.org",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facedbook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facegbook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceobook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faceook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facerbook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facetook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facevbook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facewbook.co",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facewook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facfebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fackebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facnbook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facrbook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facvebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facwebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facxebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fadebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "faebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fasebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "favebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fbacebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fbsupport-covid.net",
+      "reason": "Facebook 访问、安全或支持字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fcacebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fcebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fdacebook.info",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "feacebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fecebook.net",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "ffacebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fgacebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fmcebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fnacebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fpacebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fqcebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fracebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fscebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "gacebook.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "ggoogle.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "githubsupport.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Developer",
+        "GitHub",
+        "Microsoft"
+      ]
+    },
+    {
+      "host": "gogle.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "googl.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "googlee.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "googleplus.com",
+      "reason": "历史产品线索",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "googlr.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "gooogle.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "howtohackfacebook-account.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "icloud-isupport.com",
+      "reason": "iCloud 名称变体",
+      "subscriptions": [
+        "Apple",
+        "iCloud"
+      ]
+    },
+    {
+      "host": "icloude.com",
+      "reason": "iCloud 名称变体",
+      "subscriptions": [
+        "Apple",
+        "iCloud"
+      ]
+    },
+    {
+      "host": "icloudo.com",
+      "reason": "iCloud 名称变体",
+      "subscriptions": [
+        "Apple",
+        "iCloud"
+      ]
+    },
+    {
+      "host": "icloudo.de",
+      "reason": "iCloud 名称变体",
+      "subscriptions": [
+        "Apple",
+        "iCloud"
+      ]
+    },
+    {
+      "host": "icloudo.net",
+      "reason": "iCloud 名称变体",
+      "subscriptions": [
+        "Apple",
+        "iCloud"
+      ]
+    },
+    {
+      "host": "icloudsecure.net",
+      "reason": "iCloud 名称变体",
+      "subscriptions": [
+        "Apple",
+        "iCloud"
+      ]
+    },
+    {
+      "host": "ids-apple.com",
+      "reason": "Apple 账户名称需核对",
+      "subscriptions": [
+        "Apple",
+        "Apple Account"
+      ]
+    },
+    {
+      "host": "igoogle.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "imstagram.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "instagramlogin.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "instagramm.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "instagramn.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "instagramq.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "instagran.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "instagranm.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "instagrem.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "instagrm.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "instagtram.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "instamgram.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "instangram.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "instgram.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "intagram.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "intell.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Intel"
+      ]
+    },
+    {
+      "host": "ios-icloud.com",
+      "reason": "iCloud 名称变体",
+      "subscriptions": [
+        "Apple",
+        "iCloud"
+      ]
+    },
+    {
+      "host": "ipple.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "login-paypal.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "login-paypal.info",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "mcisco.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Cisco"
+      ]
+    },
+    {
+      "host": "microsoftaccountguard.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Microsoft"
+      ]
+    },
+    {
+      "host": "myappleid.com",
+      "reason": "Apple 账户名称需核对",
+      "subscriptions": [
+        "Apple",
+        "Apple Account"
+      ]
+    },
+    {
+      "host": "myicloud.net",
+      "reason": "iCloud 名称变体",
+      "subscriptions": [
+        "Apple",
+        "iCloud"
+      ]
+    },
+    {
+      "host": "mylcloud.net",
+      "reason": "iCloud 名称变体",
+      "subscriptions": [
+        "Apple",
+        "iCloud"
+      ]
+    },
+    {
+      "host": "openap.cn",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "China",
+        "China-Native"
+      ]
+    },
+    {
+      "host": "pa9pal.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paaypal.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paipal.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "pavpal.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypa1.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypa1.org",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypaal.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypal-activate.com",
+      "reason": "PayPal 激活、登录或服务字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypal-activate.info",
+      "reason": "PayPal 激活、登录或服务字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypal-activate.org",
+      "reason": "PayPal 激活、登录或服务字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypal-login.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypal-login.info",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypal-login.org",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypal-login.us",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypal-secure.net",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypal-secure.org",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypal-service.org",
+      "reason": "PayPal 激活、登录或服务字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypal-signin.com",
+      "reason": "PayPal 激活、登录或服务字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypal-signin.us",
+      "reason": "PayPal 激活、登录或服务字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypal-support.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypali.net",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypalinsuranceservices.org",
+      "reason": "PayPal 激活、登录或服务字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypall.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypalservice.com",
+      "reason": "PayPal 激活、登录或服务字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypalx.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "paypaly.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "payppal.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "payypal.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "ppaypal.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "secure-paypal.info",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "securepaypal.info",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "sigma.run",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "China",
+        "China-Native"
+      ]
+    },
+    {
+      "host": "spacem.cn",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "China",
+        "China-Native"
+      ]
+    },
+    {
+      "host": "spaces.ac.cn",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "China",
+        "China-Native"
+      ]
+    },
+    {
+      "host": "supportfacebook.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "svrsecure-oracle-aia.verisign.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Certificates",
+        "Digicert",
+        "Verisign Pki"
+      ]
+    },
+    {
+      "host": "svrsecure-oracle-crl.verisign.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Certificates",
+        "Digicert",
+        "Verisign Pki"
+      ]
+    },
+    {
+      "host": "svrsecure-oracle-ocsp.verisign.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Certificates",
+        "Digicert",
+        "Verisign Pki"
+      ]
+    },
+    {
+      "host": "tiktokd.net",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Media Intl",
+        "TikTok"
+      ]
+    },
+    {
+      "host": "tiktokd.org",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Media Intl",
+        "TikTok"
+      ]
+    },
+    {
+      "host": "tiktokv.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Media Intl",
+        "TikTok"
+      ]
+    },
+    {
+      "host": "tiktokv.com.edgekey.net",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Media Intl",
+        "TikTok"
+      ]
+    },
+    {
+      "host": "tiktokv.com.edgesuite.net",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Media Intl",
+        "TikTok"
+      ]
+    },
+    {
+      "host": "tiktokv.eu",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Media Intl",
+        "TikTok"
+      ]
+    },
+    {
+      "host": "tiktokv.us",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Media Intl",
+        "TikTok"
+      ]
+    },
+    {
+      "host": "tiktokw.eu",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Media Intl",
+        "TikTok"
+      ]
+    },
+    {
+      "host": "tiktokw.us",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Media Intl",
+        "TikTok"
+      ]
+    },
+    {
+      "host": "workplace.com",
+      "reason": "历史产品线索",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "wwwicloud.com",
+      "reason": "iCloud 名称变体",
+      "subscriptions": [
+        "Apple",
+        "iCloud"
+      ]
+    },
+    {
+      "host": "youtubei.googleapis.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Media Intl",
+        "YouTube"
+      ]
+    },
+    {
+      "host": "youtubemobilesupport.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Google",
+        "Media Intl",
+        "YouTube"
+      ]
+    }
+  ],
+  "icloud_usage_review": [
+    "icloud-sandbox.com",
+    "icloud.ch",
+    "icloud.com.akadns.net",
+    "icloud.com.edgekey.net",
+    "icloud.de",
+    "icloud.ee",
+    "icloud.fi",
+    "icloud.fr",
+    "icloud.hu",
+    "icloud.ie",
+    "icloud.is",
+    "icloud.jp",
+    "icloud.lv",
+    "icloud.om",
+    "icloud.org",
+    "icloud.pt",
+    "icloud.ro",
+    "icloud.se",
+    "icloud.si",
+    "icloud.sk",
+    "icloud.vn",
+    "icloudads.net",
+    "icloudbox.net",
+    "icloudbrowser.net",
+    "icloudhome.com",
+    "icloudmail.net",
+    "icloudmusic.net",
+    "icloudnet.net",
+    "icloudos.de",
+    "icloudos.net",
+    "icloudpay.net",
+    "icloudsetup.com",
+    "me.com"
+  ],
+  "brand_pending": {
+    "Kakao": 44,
+    "Intuit": 29,
+    "Pearson": 85,
+    "Acer": 0
+  },
+  "protection": {
+    "business_suffixes": 28,
+    "normal_hosts": [
+      "account.apple.com",
+      "accounts.google.com",
+      "accounts.kakao.com",
+      "adobelogin.com",
+      "api-m.paypal.com",
+      "api.cohere.com",
+      "api.push.apple.com",
+      "apple-pay-gateway.apple.com",
+      "appleid.apple.com",
+      "appleid.cdn-apple.com",
+      "apps.kakao.com",
+      "apzones.com",
+      "auth.kakao.com",
+      "auth.kakaobank.com",
+      "cdn-apple.com",
+      "challenges.cloudflare.com",
+      "cn-apple-pay-gateway.apple.com",
+      "common.dot.dns.yandex.net",
+      "creditkarma.com",
+      "dapi.kakao.com",
+      "dashscope-intl.aliyuncs.com",
+      "det-api.duolingo.cn",
+      "det-api.duolingo.com",
+      "dmcdn.net",
+      "dns.alidns.com",
+      "dns.cfiec.net",
+      "dns.google",
+      "dns.pub",
+      "dns.quad9.net",
+      "doh-pure.onedns.net",
+      "doh.18bit.cn",
+      "doh.360.cn",
+      "doh.onedns.net",
+      "doh.pub",
+      "dot.pub",
+      "dropbox.zendesk.com",
+      "duolingo.cn",
+      "englishtest-static.duolingo.cn",
+      "englishtest.duolingo.cn",
+      "englishtest.duolingo.com",
+      "family.dot.dns.yandex.net",
+      "fe.kakaopaycdn.com",
+      "gitlab-assets.oss-cn-hongkong.aliyuncs.com",
+      "gsa.apple.com",
+      "hammerandchisel.ssl.zendesk.com",
+      "himalaya-exchange.zendesk.com",
+      "icloud-content.com",
+      "icloud.apple.com",
+      "icloud.com",
+      "icloud.com.cn",
+      "idmsa.apple.com",
+      "iosapps.itunes.apple.com",
+      "ipcdn.apple.com",
+      "ipgeo.vercel.app",
+      "kapi.kakao.com",
+      "kauth.kakao.com",
+      "localization-duostrings.duolingo.cn",
+      "localization-duostrings.duolingo.com",
+      "login.live.com",
+      "login.microsoftonline.com",
+      "mailchimp.com",
+      "music.youtube.com",
+      "mypte.pearsonpte.com",
+      "objects.paypal.cn",
+      "one.one.one.one",
+      "onekey.zendesk.com",
+      "pod-15-sunco-ws.zendesk.com",
+      "push.apple.com",
+      "quickbooks.api.intuit.com",
+      "redotpay.zendesk.com",
+      "safe.dot.dns.yandex.net",
+      "sm2.doh.pub",
+      "supercell.zendesk.com",
+      "swcdn.apple.com",
+      "talk-apps.kakao.com",
+      "telegra.ph",
+      "tiktokv.com",
+      "tiktokv.com.edgekey.net",
+      "tiktokv.us",
+      "tiktokw.us",
+      "tripcdn.cn",
+      "turbotax.intuit.com",
+      "update.microsoft.com",
+      "updates.cdn-apple.com",
+      "webofficial.kakaogames.com",
+      "www.acer-group.com",
+      "www.acer.com",
+      "www.acer.com.cn",
+      "www.kakaogamescorp.com",
+      "www.kakaopay.com",
+      "www.melon.com",
+      "www.nike.com",
+      "www.nike.com.cn",
+      "www.paypal.cn",
+      "www.pearson.com",
+      "www.pearson.com.cn",
+      "www.pearsonpte.com",
+      "www.pearsonpte.com.cn",
+      "www.pearsonvue.com",
+      "www.recaptcha.net",
+      "yonder-insurance.zendesk.com"
+    ],
+    "blocked_children": {
+      "metrics.icloud.com": [
+        "iCloud",
+        "Ads",
+        "Trackers"
+      ],
+      "mcs-va.tiktokv.com": [
+        "TikTok",
+        "Ads",
+        "Trackers"
+      ],
+      "ad-instantpage-sg.tiktokv.com.edgekey.net": [
+        "TikTok",
+        "Privacy",
+        "Trackers"
+      ],
+      "mon-boot.tiktokv.com.edgekey.net": [
+        "TikTok",
+        "Privacy",
+        "Trackers"
+      ],
+      "ad.tiktokv.us": [
+        "TikTok",
+        "Privacy",
+        "Trackers"
+      ],
+      "analytics-ipv6.tiktokw.us": [
+        "TikTok",
+        "Privacy",
+        "Analytics"
+      ]
+    },
+    "shared_tenants": {
+      "ipgeo.vercel.app": [
+        "IP Check"
+      ],
+      "dropbox.zendesk.com": [
+        "Dropbox",
+        "Cloud Storage"
+      ],
+      "hammerandchisel.ssl.zendesk.com": [
+        "Discord",
+        "Communication",
+        "Social Intl"
+      ],
+      "himalaya-exchange.zendesk.com": [
+        "Guo",
+        "News-Intl"
+      ],
+      "onekey.zendesk.com": [
+        "OneKey",
+        "Crypto"
+      ],
+      "pod-15-sunco-ws.zendesk.com": [
+        "RedotPay",
+        "Payments Intl"
+      ],
+      "redotpay.zendesk.com": [
+        "RedotPay",
+        "Payments Intl"
+      ],
+      "supercell.zendesk.com": [
+        "Supercell",
+        "Games Intl"
+      ],
+      "yonder-insurance.zendesk.com": [
+        "Yonder",
+        "Payments Intl"
+      ]
+    },
+    "blockers": [
+      "pcdn",
+      "Ads",
+      "Trackers",
+      "Analytics",
+      "Telemetry",
+      "WinSpy",
+      "HTTPDNS",
+      "Hijacking",
+      "Privacy"
+    ],
+    "cases": [
+      [
+        "dashscope-intl.aliyuncs.com",
+        [
+          "AI Intl",
+          "China-Native"
+        ],
+        [
+          "AI Intl",
+          "China-Native"
+        ]
+      ],
+      [
+        "iosapps.itunes.apple.com",
+        [
+          "Apple CN",
+          "App Store",
+          "Apple"
+        ],
+        [
+          "Apple CN",
+          "App Store",
+          "Apple"
+        ]
+      ],
+      [
+        "api.push.apple.com",
+        [
+          "APNs",
+          "Apple"
+        ],
+        [
+          "APNs",
+          "Apple"
+        ]
+      ],
+      [
+        "cn-apple-pay-gateway.apple.com",
+        [
+          "Payments Intl",
+          "Apple CN",
+          "Apple Pay"
+        ],
+        [
+          "Apple CN",
+          "Apple Pay"
+        ]
+      ],
+      [
+        "apple-pay-gateway.apple.com",
+        [
+          "Apple CN",
+          "Payments Intl",
+          "Apple Pay"
+        ],
+        [
+          "Payments Intl",
+          "Apple Pay"
+        ]
+      ],
+      [
+        "music.youtube.com",
+        [
+          "YouTube Music",
+          "YouTube",
+          "Google"
+        ],
+        [
+          "YouTube Music",
+          "YouTube",
+          "Google"
+        ]
+      ],
+      [
+        "gitlab-assets.oss-cn-hongkong.aliyuncs.com",
+        [
+          "Gitlab",
+          "China"
+        ],
+        [
+          "Gitlab",
+          "China"
+        ]
+      ],
+      [
+        "api.cohere.com",
+        [
+          "Talkatone",
+          "VoIP",
+          "Cohere",
+          "AI Intl"
+        ],
+        [
+          "Cohere",
+          "AI Intl"
+        ]
+      ],
+      [
+        "duolingo.cn",
+        [
+          "China-Native",
+          "Duolingo CN",
+          "Foreign Direct",
+          "China"
+        ],
+        [
+          "Duolingo CN",
+          "Foreign Direct",
+          "China"
+        ]
+      ],
+      [
+        "www.paypal.cn",
+        [
+          "China-Native",
+          "PayPal CN",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "iCloud"
+        ],
+        [
+          "PayPal CN",
+          "Foreign Direct",
+          "China"
+        ]
+      ],
+      [
+        "objects.paypal.cn",
+        [
+          "China-Native",
+          "PayPal CN",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "iCloud"
+        ],
+        [
+          "PayPal CN",
+          "Foreign Direct",
+          "China"
+        ]
+      ],
+      [
+        "www.nike.com.cn",
+        [
+          "China-Native",
+          "Nike CN",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "iCloud"
+        ],
+        [
+          "Nike CN",
+          "Foreign Direct",
+          "China"
+        ]
+      ],
+      [
+        "apzones.com",
+        [
+          "China-Native",
+          "Apple CN",
+          "Foreign Direct",
+          "China",
+          "Apple",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "iCloud"
+        ],
+        [
+          "Apple CN",
+          "Foreign Direct",
+          "China",
+          "Apple"
+        ]
+      ],
+      [
+        "probe.apzones.com",
+        [
+          "China-Native",
+          "Apple CN",
+          "Foreign Direct",
+          "China",
+          "Apple",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "iCloud"
+        ],
+        [
+          "Apple CN",
+          "Foreign Direct",
+          "China",
+          "Apple"
+        ]
+      ],
+      [
+        "icloud.com.cn",
+        [
+          "China-Native",
+          "Apple CN",
+          "Foreign Direct",
+          "China",
+          "Apple",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "iCloud"
+        ],
+        [
+          "Apple CN",
+          "Foreign Direct",
+          "China",
+          "Apple"
+        ]
+      ],
+      [
+        "probe.icloud.com.cn",
+        [
+          "China-Native",
+          "Apple CN",
+          "Foreign Direct",
+          "China",
+          "Apple",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "iCloud"
+        ],
+        [
+          "Apple CN",
+          "Foreign Direct",
+          "China",
+          "Apple"
+        ]
+      ],
+      [
+        "www.pearson.com.cn",
+        [
+          "China-Native",
+          "Pearson CN",
+          "Foreign Direct",
+          "China",
+          "Pearson",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "iCloud"
+        ],
+        [
+          "Pearson CN",
+          "Foreign Direct",
+          "China",
+          "Pearson"
+        ]
+      ],
+      [
+        "www.pearsonpte.com.cn",
+        [
+          "China-Native",
+          "Pearson CN",
+          "Foreign Direct",
+          "China",
+          "Pearson",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "iCloud"
+        ],
+        [
+          "Pearson CN",
+          "Foreign Direct",
+          "China",
+          "Pearson"
+        ]
+      ],
+      [
+        "www.acer.com.cn",
+        [
+          "China-Native",
+          "Acer CN",
+          "Foreign Direct",
+          "China",
+          "Acer",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "iCloud"
+        ],
+        [
+          "Acer CN",
+          "Foreign Direct",
+          "China",
+          "Acer"
+        ]
+      ],
+      [
+        "englishtest.duolingo.cn",
+        [
+          "China-Native",
+          "Duolingo CN",
+          "Foreign Direct",
+          "China",
+          "Duolingo",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "iCloud"
+        ],
+        [
+          "Duolingo CN",
+          "Foreign Direct",
+          "China",
+          "Duolingo"
+        ]
+      ],
+      [
+        "det-api.duolingo.cn",
+        [
+          "China-Native",
+          "Duolingo CN",
+          "Foreign Direct",
+          "China",
+          "Duolingo",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "iCloud"
+        ],
+        [
+          "Duolingo CN",
+          "Foreign Direct",
+          "China",
+          "Duolingo"
+        ]
+      ],
+      [
+        "englishtest-static.duolingo.cn",
+        [
+          "China-Native",
+          "Duolingo CN",
+          "Foreign Direct",
+          "China",
+          "Duolingo",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "iCloud"
+        ],
+        [
+          "Duolingo CN",
+          "Foreign Direct",
+          "China",
+          "Duolingo"
+        ]
+      ],
+      [
+        "localization-duostrings.duolingo.cn",
+        [
+          "China-Native",
+          "Duolingo CN",
+          "Foreign Direct",
+          "China",
+          "Duolingo",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "iCloud"
+        ],
+        [
+          "Duolingo CN",
+          "Foreign Direct",
+          "China",
+          "Duolingo"
+        ]
+      ],
+      [
+        "englishtest.duolingo.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Duolingo"
+        ],
+        [
+          "Duolingo"
+        ]
+      ],
+      [
+        "det-api.duolingo.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Duolingo"
+        ],
+        [
+          "Duolingo"
+        ]
+      ],
+      [
+        "localization-duostrings.duolingo.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Duolingo"
+        ],
+        [
+          "Duolingo"
+        ]
+      ],
+      [
+        "api-m.paypal.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "PayPal",
+          "Payments Intl"
+        ],
+        [
+          "PayPal",
+          "Payments Intl"
+        ]
+      ],
+      [
+        "www.nike.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Nike",
+          "E-commerce"
+        ],
+        [
+          "Nike",
+          "E-commerce"
+        ]
+      ],
+      [
+        "www.pearson.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Pearson"
+        ],
+        [
+          "Pearson"
+        ]
+      ],
+      [
+        "www.pearsonvue.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Pearson"
+        ],
+        [
+          "Pearson"
+        ]
+      ],
+      [
+        "www.pearsonpte.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Pearson"
+        ],
+        [
+          "Pearson"
+        ]
+      ],
+      [
+        "mypte.pearsonpte.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Pearson"
+        ],
+        [
+          "Pearson"
+        ]
+      ],
+      [
+        "www.acer.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Acer"
+        ],
+        [
+          "Acer"
+        ]
+      ],
+      [
+        "www.acer-group.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Acer"
+        ],
+        [
+          "Acer"
+        ]
+      ],
+      [
+        "quickbooks.api.intuit.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Intuit"
+        ],
+        [
+          "Intuit"
+        ]
+      ],
+      [
+        "turbotax.intuit.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Intuit"
+        ],
+        [
+          "Intuit"
+        ]
+      ],
+      [
+        "mailchimp.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Intuit"
+        ],
+        [
+          "Intuit"
+        ]
+      ],
+      [
+        "creditkarma.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Intuit"
+        ],
+        [
+          "Intuit"
+        ]
+      ],
+      [
+        "icloud.apple.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "iCloud",
+          "Apple"
+        ],
+        [
+          "iCloud",
+          "Apple"
+        ]
+      ],
+      [
+        "probe.icloud.apple.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "iCloud",
+          "Apple"
+        ],
+        [
+          "iCloud",
+          "Apple"
+        ]
+      ],
+      [
+        "account.apple.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Apple Account",
+          "Apple"
+        ],
+        [
+          "Apple Account",
+          "Apple"
+        ]
+      ],
+      [
+        "appleid.apple.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Apple Account",
+          "Apple"
+        ],
+        [
+          "Apple Account",
+          "Apple"
+        ]
+      ],
+      [
+        "appleid.cdn-apple.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Apple Account",
+          "Apple"
+        ],
+        [
+          "Apple Account",
+          "Apple"
+        ]
+      ],
+      [
+        "idmsa.apple.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Apple Account",
+          "Apple"
+        ],
+        [
+          "Apple Account",
+          "Apple"
+        ]
+      ],
+      [
+        "gsa.apple.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "Apple Account",
+          "Apple"
+        ],
+        [
+          "Apple Account",
+          "Apple"
+        ]
+      ],
+      [
+        "updates.cdn-apple.com",
+        [
+          "iCloud",
+          "Apple Account",
+          "Apple CDN CN",
+          "Apple CN",
+          "Apple"
+        ],
+        [
+          "Apple CDN CN",
+          "Apple CN",
+          "Apple"
+        ]
+      ],
+      [
+        "appleid.cdn-apple.com",
+        [
+          "iCloud",
+          "Apple"
+        ],
+        [
+          "Apple"
+        ]
+      ],
+      [
+        "cdn-apple.com",
+        [
+          "iCloud",
+          "Apple"
+        ],
+        [
+          "Apple"
+        ]
+      ],
+      [
+        "accounts.kakao.com",
+        [
+          "KakaoTalk",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Kakao",
+          "China"
+        ],
+        [
+          "Kakao"
+        ]
+      ],
+      [
+        "apps.kakao.com",
+        [
+          "KakaoTalk",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Kakao",
+          "China"
+        ],
+        [
+          "Kakao"
+        ]
+      ],
+      [
+        "auth.kakao.com",
+        [
+          "KakaoTalk",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Kakao",
+          "China"
+        ],
+        [
+          "Kakao"
+        ]
+      ],
+      [
+        "dapi.kakao.com",
+        [
+          "KakaoTalk",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Kakao",
+          "China"
+        ],
+        [
+          "Kakao"
+        ]
+      ],
+      [
+        "kapi.kakao.com",
+        [
+          "KakaoTalk",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Kakao",
+          "China"
+        ],
+        [
+          "Kakao"
+        ]
+      ],
+      [
+        "kauth.kakao.com",
+        [
+          "KakaoTalk",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Kakao",
+          "China"
+        ],
+        [
+          "Kakao"
+        ]
+      ],
+      [
+        "talk-apps.kakao.com",
+        [
+          "KakaoTalk",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Kakao",
+          "China"
+        ],
+        [
+          "KakaoTalk",
+          "Social Intl",
+          "Kakao"
+        ]
+      ],
+      [
+        "auth.kakaobank.com",
+        [
+          "KakaoTalk",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Kakao",
+          "China"
+        ],
+        [
+          "Banks",
+          "Kakao"
+        ]
+      ],
+      [
+        "www.kakaopay.com",
+        [
+          "KakaoTalk",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Kakao",
+          "China"
+        ],
+        [
+          "Payments Intl",
+          "Kakao"
+        ]
+      ],
+      [
+        "fe.kakaopaycdn.com",
+        [
+          "KakaoTalk",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Kakao",
+          "China"
+        ],
+        [
+          "Payments Intl",
+          "Kakao"
+        ]
+      ],
+      [
+        "www.melon.com",
+        [
+          "KakaoTalk",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Kakao",
+          "China"
+        ],
+        [
+          "Media Intl",
+          "Kakao"
+        ]
+      ],
+      [
+        "webofficial.kakaogames.com",
+        [
+          "KakaoTalk",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Kakao",
+          "China"
+        ],
+        [
+          "Games Intl",
+          "Kakao"
+        ]
+      ],
+      [
+        "www.kakaogamescorp.com",
+        [
+          "KakaoTalk",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Kakao",
+          "China"
+        ],
+        [
+          "Games Intl",
+          "Kakao"
+        ]
+      ]
+    ]
+  },
+  "national": {
+    "ipv4_count": 4139,
+    "ipv6_count": 1292,
+    "commit": "188fad39574a1f2b200f99810cba4b599821fec2"
+  },
+  "ip": {
+    "sets_checked": 1536,
+    "counts": {
+      "AI Intl": [
+        2,
+        1
+      ],
+      "APNs": [
+        5,
+        4
+      ],
+      "AWS": [
+        1,
+        1
+      ],
+      "Adyen": [
+        11,
+        0
+      ],
+      "Amazon": [
+        1,
+        1
+      ],
+      "Anthropic": [
+        2,
+        1
+      ],
+      "Apple": [
+        30,
+        7
+      ],
+      "Apple CN": [
+        6,
+        0
+      ],
+      "Apple Pay": [
+        24,
+        0
+      ],
+      "Apple Pay Intl": [
+        18,
+        0
+      ],
+      "Atlassian": [
+        22,
+        4
+      ],
+      "China": [
+        4150,
+        1296
+      ],
+      "China-Native": [
+        4144,
+        1296
+      ],
+      "Cisco": [
+        34,
+        3
+      ],
+      "Cloudflare": [
+        2,
+        2
+      ],
+      "Communication": [
+        98,
+        21
+      ],
+      "DNS CN": [
+        5,
+        4
+      ],
+      "DNS Intl": [
+        12,
+        12
+      ],
+      "Developer": [
+        104,
+        1
+      ],
+      "DoH": [
+        9,
+        6
+      ],
+      "DoT": [
+        9,
+        6
+      ],
+      "Finance": [
+        162,
+        0
+      ],
+      "Foreign Direct": [
+        6,
+        0
+      ],
+      "GitHub": [
+        104,
+        1
+      ],
+      "Google": [
+        305,
+        103
+      ],
+      "Google Meet": [
+        3,
+        3
+      ],
+      "Kakao": [
+        16,
+        0
+      ],
+      "KakaoTalk": [
+        2,
+        0
+      ],
+      "Microsoft": [
+        132,
+        58
+      ],
+      "Microsoft Teams": [
+        2,
+        7
+      ],
+      "Payments Intl": [
+        191,
+        0
+      ],
+      "Social Intl": [
+        11,
+        5
+      ],
+      "Stripe": [
+        162,
+        0
+      ],
+      "Telegram": [
+        9,
+        5
+      ],
+      "Webex": [
+        34,
+        3
+      ],
+      "Zoom": [
+        50,
+        3
+      ]
+    },
+    "intersections": [
+      {
+        "left": "AI Intl",
+        "right": "Anthropic",
+        "ipv4": 2,
+        "ipv6": 1,
+        "example": "153.61.224.0/22"
+      },
+      {
+        "left": "APNs",
+        "right": "Apple",
+        "ipv4": 5,
+        "ipv6": 4,
+        "example": "17.57.144.0/22"
+      },
+      {
+        "left": "AWS",
+        "right": "Amazon",
+        "ipv4": 1,
+        "ipv6": 1,
+        "example": "99.77.128.0/18"
+      },
+      {
+        "left": "Adyen",
+        "right": "Payments Intl",
+        "ipv4": 11,
+        "ipv6": 0,
+        "example": "62.146.248.0/21"
+      },
+      {
+        "left": "Apple",
+        "right": "Apple CN",
+        "ipv4": 6,
+        "ipv6": 0,
+        "example": "60.29.205.104/32"
+      },
+      {
+        "left": "Apple",
+        "right": "Apple Pay",
+        "ipv4": 24,
+        "ipv6": 0,
+        "example": "17.32.214.7/32"
+      },
+      {
+        "left": "Apple",
+        "right": "Apple Pay Intl",
+        "ipv4": 18,
+        "ipv6": 0,
+        "example": "17.32.214.7/32"
+      },
+      {
+        "left": "Apple",
+        "right": "China",
+        "ipv4": 6,
+        "ipv6": 0,
+        "example": "60.29.205.104/32"
+      },
+      {
+        "left": "Apple",
+        "right": "China-Native",
+        "ipv4": 6,
+        "ipv6": 0,
+        "example": "60.29.205.104/32"
+      },
+      {
+        "left": "Apple",
+        "right": "Foreign Direct",
+        "ipv4": 6,
+        "ipv6": 0,
+        "example": "60.29.205.104/32"
+      },
+      {
+        "left": "Apple",
+        "right": "Payments Intl",
+        "ipv4": 18,
+        "ipv6": 0,
+        "example": "17.32.214.7/32"
+      },
+      {
+        "left": "Apple CN",
+        "right": "Apple Pay",
+        "ipv4": 6,
+        "ipv6": 0,
+        "example": "60.29.205.104/32"
+      },
+      {
+        "left": "Apple CN",
+        "right": "China",
+        "ipv4": 6,
+        "ipv6": 0,
+        "example": "60.29.205.104/32"
+      },
+      {
+        "left": "Apple CN",
+        "right": "China-Native",
+        "ipv4": 6,
+        "ipv6": 0,
+        "example": "60.29.205.104/32"
+      },
+      {
+        "left": "Apple CN",
+        "right": "Foreign Direct",
+        "ipv4": 6,
+        "ipv6": 0,
+        "example": "60.29.205.104/32"
+      },
+      {
+        "left": "Apple Pay",
+        "right": "Apple Pay Intl",
+        "ipv4": 18,
+        "ipv6": 0,
+        "example": "17.32.214.7/32"
+      },
+      {
+        "left": "Apple Pay",
+        "right": "China",
+        "ipv4": 6,
+        "ipv6": 0,
+        "example": "60.29.205.104/32"
+      },
+      {
+        "left": "Apple Pay",
+        "right": "China-Native",
+        "ipv4": 6,
+        "ipv6": 0,
+        "example": "60.29.205.104/32"
+      },
+      {
+        "left": "Apple Pay",
+        "right": "Foreign Direct",
+        "ipv4": 6,
+        "ipv6": 0,
+        "example": "60.29.205.104/32"
+      },
+      {
+        "left": "Apple Pay",
+        "right": "Payments Intl",
+        "ipv4": 18,
+        "ipv6": 0,
+        "example": "17.32.214.7/32"
+      },
+      {
+        "left": "Apple Pay Intl",
+        "right": "Payments Intl",
+        "ipv4": 18,
+        "ipv6": 0,
+        "example": "17.32.214.7/32"
+      },
+      {
+        "left": "China",
+        "right": "China-Native",
+        "ipv4": 4139,
+        "ipv6": 1292,
+        "example": "1.1.8.0/24"
+      },
+      {
+        "left": "China",
+        "right": "Communication",
+        "ipv4": 10,
+        "ipv6": 0,
+        "example": "101.36.167.0/24"
+      },
+      {
+        "left": "China",
+        "right": "DNS CN",
+        "ipv4": 5,
+        "ipv6": 4,
+        "example": "119.29.29.29/32"
+      },
+      {
+        "left": "China",
+        "right": "Foreign Direct",
+        "ipv4": 6,
+        "ipv6": 0,
+        "example": "60.29.205.104/32"
+      },
+      {
+        "left": "China",
+        "right": "Zoom",
+        "ipv4": 10,
+        "ipv6": 0,
+        "example": "101.36.167.0/24"
+      },
+      {
+        "left": "China-Native",
+        "right": "Communication",
+        "ipv4": 10,
+        "ipv6": 0,
+        "example": "101.36.167.0/24"
+      },
+      {
+        "left": "China-Native",
+        "right": "DNS CN",
+        "ipv4": 5,
+        "ipv6": 4,
+        "example": "119.29.29.29/32"
+      },
+      {
+        "left": "China-Native",
+        "right": "Foreign Direct",
+        "ipv4": 6,
+        "ipv6": 0,
+        "example": "60.29.205.104/32"
+      },
+      {
+        "left": "China-Native",
+        "right": "Zoom",
+        "ipv4": 10,
+        "ipv6": 0,
+        "example": "101.36.167.0/24"
+      },
+      {
+        "left": "Cisco",
+        "right": "Communication",
+        "ipv4": 34,
+        "ipv6": 3,
+        "example": "4.144.190.0/24"
+      },
+      {
+        "left": "Cisco",
+        "right": "Webex",
+        "ipv4": 34,
+        "ipv6": 3,
+        "example": "4.144.190.0/24"
+      },
+      {
+        "left": "Cloudflare",
+        "right": "DNS Intl",
+        "ipv4": 2,
+        "ipv6": 2,
+        "example": "1.0.0.1/32"
+      },
+      {
+        "left": "Cloudflare",
+        "right": "DoH",
+        "ipv4": 2,
+        "ipv6": 2,
+        "example": "1.0.0.1/32"
+      },
+      {
+        "left": "Cloudflare",
+        "right": "DoT",
+        "ipv4": 2,
+        "ipv6": 2,
+        "example": "1.0.0.1/32"
+      },
+      {
+        "left": "Communication",
+        "right": "Google",
+        "ipv4": 3,
+        "ipv6": 3,
+        "example": "74.125.247.128/32"
+      },
+      {
+        "left": "Communication",
+        "right": "Google Meet",
+        "ipv4": 3,
+        "ipv6": 3,
+        "example": "74.125.247.128/32"
+      },
+      {
+        "left": "Communication",
+        "right": "Microsoft",
+        "ipv4": 2,
+        "ipv6": 7,
+        "example": "52.112.0.0/14"
+      },
+      {
+        "left": "Communication",
+        "right": "Microsoft Teams",
+        "ipv4": 2,
+        "ipv6": 7,
+        "example": "52.112.0.0/14"
+      },
+      {
+        "left": "Communication",
+        "right": "Social Intl",
+        "ipv4": 7,
+        "ipv6": 4,
+        "example": "91.105.192.0/23"
+      },
+      {
+        "left": "Communication",
+        "right": "Telegram",
+        "ipv4": 7,
+        "ipv6": 4,
+        "example": "91.105.192.0/23"
+      },
+      {
+        "left": "Communication",
+        "right": "Webex",
+        "ipv4": 34,
+        "ipv6": 3,
+        "example": "4.144.190.0/24"
+      },
+      {
+        "left": "Communication",
+        "right": "Zoom",
+        "ipv4": 50,
+        "ipv6": 3,
+        "example": "3.7.35.0/25"
+      },
+      {
+        "left": "DNS Intl",
+        "right": "DoH",
+        "ipv4": 9,
+        "ipv6": 6,
+        "example": "1.0.0.1/32"
+      },
+      {
+        "left": "DNS Intl",
+        "right": "DoT",
+        "ipv4": 9,
+        "ipv6": 6,
+        "example": "1.0.0.1/32"
+      },
+      {
+        "left": "DNS Intl",
+        "right": "Google",
+        "ipv4": 2,
+        "ipv6": 2,
+        "example": "8.8.4.4/32"
+      },
+      {
+        "left": "Developer",
+        "right": "GitHub",
+        "ipv4": 73,
+        "ipv6": 1,
+        "example": "4.208.26.193/32"
+      },
+      {
+        "left": "Developer",
+        "right": "Microsoft",
+        "ipv4": 73,
+        "ipv6": 1,
+        "example": "4.208.26.193/32"
+      },
+      {
+        "left": "DoH",
+        "right": "DoT",
+        "ipv4": 9,
+        "ipv6": 6,
+        "example": "1.0.0.1/32"
+      },
+      {
+        "left": "DoH",
+        "right": "Google",
+        "ipv4": 2,
+        "ipv6": 2,
+        "example": "8.8.4.4/32"
+      },
+      {
+        "left": "DoT",
+        "right": "Google",
+        "ipv4": 2,
+        "ipv6": 2,
+        "example": "8.8.4.4/32"
+      },
+      {
+        "left": "Finance",
+        "right": "Payments Intl",
+        "ipv4": 130,
+        "ipv6": 0,
+        "example": "13.55.5.15/32"
+      },
+      {
+        "left": "Finance",
+        "right": "Stripe",
+        "ipv4": 130,
+        "ipv6": 0,
+        "example": "13.55.5.15/32"
+      },
+      {
+        "left": "GitHub",
+        "right": "Microsoft",
+        "ipv4": 73,
+        "ipv6": 1,
+        "example": "4.208.26.193/32"
+      },
+      {
+        "left": "Google",
+        "right": "Google Meet",
+        "ipv4": 3,
+        "ipv6": 3,
+        "example": "74.125.247.128/32"
+      },
+      {
+        "left": "Kakao",
+        "right": "KakaoTalk",
+        "ipv4": 2,
+        "ipv6": 0,
+        "example": "27.0.236.28/32"
+      },
+      {
+        "left": "Kakao",
+        "right": "Social Intl",
+        "ipv4": 2,
+        "ipv6": 0,
+        "example": "27.0.236.28/32"
+      },
+      {
+        "left": "KakaoTalk",
+        "right": "Social Intl",
+        "ipv4": 2,
+        "ipv6": 0,
+        "example": "27.0.236.28/32"
+      },
+      {
+        "left": "Microsoft",
+        "right": "Microsoft Teams",
+        "ipv4": 2,
+        "ipv6": 7,
+        "example": "52.112.0.0/14"
+      },
+      {
+        "left": "Payments Intl",
+        "right": "Stripe",
+        "ipv4": 130,
+        "ipv6": 0,
+        "example": "13.55.5.15/32"
+      },
+      {
+        "left": "Social Intl",
+        "right": "Telegram",
+        "ipv4": 7,
+        "ipv6": 4,
+        "example": "91.105.192.0/23"
+      }
+    ]
+  },
+  "upstream": {
+    "counts": {
+      "none": 403,
+      "full": 156,
+      "partial": 113
+    },
+    "groups": {
+      "0X0": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "1337X": {
+        "status": "none",
+        "covered": 0,
+        "total": 10
+      },
+      "18COMIC": {
+        "status": "none",
+        "covered": 0,
+        "total": 52
+      },
+      "2GIS": {
+        "status": "none",
+        "covered": 0,
+        "total": 14
+      },
+      "2KGAMES": {
+        "status": "full",
+        "covered": 6,
+        "total": 6
+      },
+      "4PDA": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "54647": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "928PLUS": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "ACCUWEATHER": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "ADBLOCK": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "ADBLOCKPLUS": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "ADDTOANY": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "ADGUARD": {
+        "status": "none",
+        "covered": 0,
+        "total": 19
+      },
+      "ADJUST": {
+        "status": "full",
+        "covered": 4,
+        "total": 4
+      },
+      "ADOBE-ACTIVATION": {
+        "status": "partial",
+        "covered": 131,
+        "total": 134
+      },
+      "AEROGARD": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "AIRWICK": {
+        "status": "none",
+        "covered": 0,
+        "total": 40
+      },
+      "ALIBABACLOUD": {
+        "status": "partial",
+        "covered": 5,
+        "total": 13
+      },
+      "ALJAZEERA": {
+        "status": "full",
+        "covered": 7,
+        "total": 7
+      },
+      "ALPHABET": {
+        "status": "partial",
+        "covered": 1084,
+        "total": 1097
+      },
+      "AMAZONTRUST": {
+        "status": "full",
+        "covered": 3,
+        "total": 3
+      },
+      "AMPLITUDE": {
+        "status": "partial",
+        "covered": 21,
+        "total": 22
+      },
+      "ANANDTECH": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "ANEXIA": {
+        "status": "none",
+        "covered": 0,
+        "total": 33
+      },
+      "ANNAS-ARCHIVE": {
+        "status": "none",
+        "covered": 0,
+        "total": 8
+      },
+      "ANON-V": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "AP": {
+        "status": "full",
+        "covered": 2,
+        "total": 2
+      },
+      "APARAT": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "APPLE-DEV": {
+        "status": "full",
+        "covered": 47,
+        "total": 47
+      },
+      "APPLE-PKI": {
+        "status": "full",
+        "covered": 8,
+        "total": 8
+      },
+      "APPLE-TVPLUS": {
+        "status": "full",
+        "covered": 8,
+        "total": 8
+      },
+      "APPLE-UPDATE": {
+        "status": "full",
+        "covered": 21,
+        "total": 21
+      },
+      "APTOIDE": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "ARCHIVE": {
+        "status": "full",
+        "covered": 18,
+        "total": 18
+      },
+      "ARCHIVETODAY": {
+        "status": "full",
+        "covered": 7,
+        "total": 7
+      },
+      "ARPHIC": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "ASAHI": {
+        "status": "full",
+        "covered": 7,
+        "total": 7
+      },
+      "ASOBO": {
+        "status": "partial",
+        "covered": 1,
+        "total": 3
+      },
+      "ATT": {
+        "status": "partial",
+        "covered": 5,
+        "total": 135
+      },
+      "AVAXHOME": {
+        "status": "none",
+        "covered": 0,
+        "total": 7
+      },
+      "AVIASALES": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "AVMOO": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "AWEMPIRE": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "BANDWAGONHOST": {
+        "status": "none",
+        "covered": 0,
+        "total": 7
+      },
+      "BDSMHUB": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "BEATS": {
+        "status": "full",
+        "covered": 588,
+        "total": 588
+      },
+      "BEGET": {
+        "status": "none",
+        "covered": 0,
+        "total": 14
+      },
+      "BETBOOM": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "BETTEREXPLAINED": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "BILIBILI-CDN": {
+        "status": "full",
+        "covered": 14,
+        "total": 14
+      },
+      "BILIBILI-GAME": {
+        "status": "full",
+        "covered": 6,
+        "total": 6
+      },
+      "BILIBILI2": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "BITLY": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "BITRIX": {
+        "status": "none",
+        "covered": 0,
+        "total": 11
+      },
+      "BLENDER": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "BLOGSPOT": {
+        "status": "full",
+        "covered": 76,
+        "total": 76
+      },
+      "BLUEARCHIVE": {
+        "status": "full",
+        "covered": 3,
+        "total": 3
+      },
+      "BLURAMS": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "BMW": {
+        "status": "none",
+        "covered": 0,
+        "total": 729
+      },
+      "BOBOPORN": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "BOC": {
+        "status": "full",
+        "covered": 20,
+        "total": 20
+      },
+      "BOHEMIA": {
+        "status": "full",
+        "covered": 9,
+        "total": 9
+      },
+      "BONGACAMS": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "BORNEOSCHEMATICS": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "BOSLIFE": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "BOYLOVE": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "BRAZZERS": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "BRIDGESTONE": {
+        "status": "none",
+        "covered": 0,
+        "total": 98
+      },
+      "BRIGHTCOVE": {
+        "status": "partial",
+        "covered": 4,
+        "total": 14
+      },
+      "BRILLIANT": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "BTDIG": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "BTTZYW": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "BUYMEACOFFEE": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "BYTEDANCE-AI-!CN": {
+        "status": "full",
+        "covered": 7,
+        "total": 7
+      },
+      "CALGONCARBON": {
+        "status": "none",
+        "covered": 0,
+        "total": 19
+      },
+      "CAMWHORES": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "CANVA": {
+        "status": "partial",
+        "covered": 2,
+        "total": 6
+      },
+      "CARROTQUEST": {
+        "status": "partial",
+        "covered": 11,
+        "total": 23
+      },
+      "CASIMAGES": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "CATEGORY-ACG": {
+        "status": "full",
+        "covered": 9,
+        "total": 9
+      },
+      "CATEGORY-ADS": {
+        "status": "partial",
+        "covered": 848,
+        "total": 858
+      },
+      "CATEGORY-ADS-AND-TELEMETRY": {
+        "status": "partial",
+        "covered": 889,
+        "total": 899
+      },
+      "CATEGORY-ADS-IR": {
+        "status": "full",
+        "covered": 7,
+        "total": 7
+      },
+      "CATEGORY-AI-CHAT-!CN": {
+        "status": "partial",
+        "covered": 237,
+        "total": 238
+      },
+      "CATEGORY-AI-CN": {
+        "status": "partial",
+        "covered": 130,
+        "total": 131
+      },
+      "CATEGORY-AI-RU": {
+        "status": "none",
+        "covered": 0,
+        "total": 13
+      },
+      "CATEGORY-ANDROID-APP-DOWNLOAD": {
+        "status": "full",
+        "covered": 11,
+        "total": 11
+      },
+      "CATEGORY-ANTICENSORSHIP": {
+        "status": "partial",
+        "covered": 15,
+        "total": 128
+      },
+      "CATEGORY-ANTIVIRUS": {
+        "status": "partial",
+        "covered": 164,
+        "total": 166
+      },
+      "CATEGORY-AUTOMOBILE-CN": {
+        "status": "full",
+        "covered": 52,
+        "total": 52
+      },
+      "CATEGORY-BANK-CN": {
+        "status": "full",
+        "covered": 60,
+        "total": 60
+      },
+      "CATEGORY-BANK-IR": {
+        "status": "full",
+        "covered": 32,
+        "total": 32
+      },
+      "CATEGORY-BANK-JP": {
+        "status": "full",
+        "covered": 84,
+        "total": 84
+      },
+      "CATEGORY-BANK-MM": {
+        "status": "full",
+        "covered": 30,
+        "total": 30
+      },
+      "CATEGORY-BANK-RU": {
+        "status": "full",
+        "covered": 359,
+        "total": 359
+      },
+      "CATEGORY-BETTING-RU": {
+        "status": "none",
+        "covered": 0,
+        "total": 13
+      },
+      "CATEGORY-BLOG-CN": {
+        "status": "full",
+        "covered": 25,
+        "total": 25
+      },
+      "CATEGORY-BOURSE-IR": {
+        "status": "none",
+        "covered": 0,
+        "total": 48
+      },
+      "CATEGORY-BROWSER-!CN": {
+        "status": "full",
+        "covered": 37,
+        "total": 37
+      },
+      "CATEGORY-CAS": {
+        "status": "partial",
+        "covered": 248,
+        "total": 259
+      },
+      "CATEGORY-CDN-!CN": {
+        "status": "partial",
+        "covered": 193,
+        "total": 197
+      },
+      "CATEGORY-CDN-CN": {
+        "status": "partial",
+        "covered": 98,
+        "total": 99
+      },
+      "CATEGORY-CN-EXPAT": {
+        "status": "partial",
+        "covered": 274,
+        "total": 387
+      },
+      "CATEGORY-COLLABORATE-CN": {
+        "status": "full",
+        "covered": 26,
+        "total": 26
+      },
+      "CATEGORY-COMMUNICATION": {
+        "status": "full",
+        "covered": 160,
+        "total": 160
+      },
+      "CATEGORY-COMPANIES": {
+        "status": "partial",
+        "covered": 7255,
+        "total": 8577
+      },
+      "CATEGORY-CONSENT-MANAGEMENT": {
+        "status": "none",
+        "covered": 0,
+        "total": 14
+      },
+      "CATEGORY-CONTAINER": {
+        "status": "partial",
+        "covered": 9,
+        "total": 10
+      },
+      "CATEGORY-CRYPTOCURRENCY": {
+        "status": "partial",
+        "covered": 246,
+        "total": 247
+      },
+      "CATEGORY-DDNS": {
+        "status": "full",
+        "covered": 111,
+        "total": 111
+      },
+      "CATEGORY-DEV": {
+        "status": "partial",
+        "covered": 703,
+        "total": 705
+      },
+      "CATEGORY-DEV-CN": {
+        "status": "full",
+        "covered": 135,
+        "total": 135
+      },
+      "CATEGORY-DOCUMENTS-CN": {
+        "status": "full",
+        "covered": 23,
+        "total": 23
+      },
+      "CATEGORY-DOH": {
+        "status": "full",
+        "covered": 127,
+        "total": 127
+      },
+      "CATEGORY-ECOMMERCE": {
+        "status": "partial",
+        "covered": 1278,
+        "total": 1330
+      },
+      "CATEGORY-ECOMMERCE-RU": {
+        "status": "full",
+        "covered": 201,
+        "total": 201
+      },
+      "CATEGORY-EDUCATION-CN": {
+        "status": "full",
+        "covered": 214,
+        "total": 214
+      },
+      "CATEGORY-EDUCATION-IR": {
+        "status": "none",
+        "covered": 0,
+        "total": 10
+      },
+      "CATEGORY-EDUCATION-RU": {
+        "status": "none",
+        "covered": 0,
+        "total": 20
+      },
+      "CATEGORY-ELECTRONIC-CN": {
+        "status": "full",
+        "covered": 93,
+        "total": 93
+      },
+      "CATEGORY-EMBY": {
+        "status": "full",
+        "covered": 83,
+        "total": 83
+      },
+      "CATEGORY-ENHANCE-GAMING": {
+        "status": "partial",
+        "covered": 6,
+        "total": 18
+      },
+      "CATEGORY-ENTERPRISE-QUERY-PLATFORM-CN": {
+        "status": "full",
+        "covered": 13,
+        "total": 13
+      },
+      "CATEGORY-ENTERTAINMENT": {
+        "status": "partial",
+        "covered": 2026,
+        "total": 2175
+      },
+      "CATEGORY-ENTERTAINMENT-CN": {
+        "status": "partial",
+        "covered": 741,
+        "total": 742
+      },
+      "CATEGORY-ENTERTAINMENT-RU": {
+        "status": "full",
+        "covered": 35,
+        "total": 35
+      },
+      "CATEGORY-FINANCE": {
+        "status": "partial",
+        "covered": 658,
+        "total": 664
+      },
+      "CATEGORY-FLIGHT-SIMULATOR": {
+        "status": "partial",
+        "covered": 2,
+        "total": 81
+      },
+      "CATEGORY-FOOD-CN": {
+        "status": "full",
+        "covered": 66,
+        "total": 66
+      },
+      "CATEGORY-FORUMS": {
+        "status": "full",
+        "covered": 114,
+        "total": 114
+      },
+      "CATEGORY-FORUMS-IR": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "CATEGORY-FORUMS-RU": {
+        "status": "none",
+        "covered": 0,
+        "total": 11
+      },
+      "CATEGORY-GAME-ACCELERATOR-CN": {
+        "status": "full",
+        "covered": 45,
+        "total": 45
+      },
+      "CATEGORY-GAME-PLATFORMS-DOWNLOAD": {
+        "status": "partial",
+        "covered": 489,
+        "total": 491
+      },
+      "CATEGORY-GAMES": {
+        "status": "partial",
+        "covered": 1068,
+        "total": 1085
+      },
+      "CATEGORY-GAMES-!CN": {
+        "status": "partial",
+        "covered": 871,
+        "total": 887
+      },
+      "CATEGORY-GAMES-CN": {
+        "status": "partial",
+        "covered": 197,
+        "total": 198
+      },
+      "CATEGORY-GOV-IR": {
+        "status": "none",
+        "covered": 0,
+        "total": 29
+      },
+      "CATEGORY-GOV-RU": {
+        "status": "none",
+        "covered": 0,
+        "total": 409
+      },
+      "CATEGORY-HOSPITAL-CN": {
+        "status": "full",
+        "covered": 11,
+        "total": 11
+      },
+      "CATEGORY-HTTPDNS-CN": {
+        "status": "full",
+        "covered": 50,
+        "total": 50
+      },
+      "CATEGORY-INSURANCE-IR": {
+        "status": "none",
+        "covered": 0,
+        "total": 19
+      },
+      "CATEGORY-IP-GEO-DETECT": {
+        "status": "partial",
+        "covered": 1657,
+        "total": 1703
+      },
+      "CATEGORY-IPFS": {
+        "status": "partial",
+        "covered": 2,
+        "total": 21
+      },
+      "CATEGORY-IR": {
+        "status": "partial",
+        "covered": 15,
+        "total": 190
+      },
+      "CATEGORY-LOGISTICS-CN": {
+        "status": "full",
+        "covered": 160,
+        "total": 160
+      },
+      "CATEGORY-MEDIA": {
+        "status": "partial",
+        "covered": 1595,
+        "total": 1598
+      },
+      "CATEGORY-MEDIA-CN": {
+        "status": "full",
+        "covered": 464,
+        "total": 464
+      },
+      "CATEGORY-MEDIA-IR": {
+        "status": "none",
+        "covered": 0,
+        "total": 28
+      },
+      "CATEGORY-MEDIA-RU": {
+        "status": "partial",
+        "covered": 129,
+        "total": 148
+      },
+      "CATEGORY-MEDIA-RU-BLOCKED": {
+        "status": "partial",
+        "covered": 16,
+        "total": 132
+      },
+      "CATEGORY-MEDICINE-RU": {
+        "status": "none",
+        "covered": 0,
+        "total": 45
+      },
+      "CATEGORY-MOBILE-REPAIR": {
+        "status": "none",
+        "covered": 0,
+        "total": 9
+      },
+      "CATEGORY-MOOC-CN": {
+        "status": "full",
+        "covered": 11,
+        "total": 11
+      },
+      "CATEGORY-NETDISK-!CN": {
+        "status": "full",
+        "covered": 59,
+        "total": 59
+      },
+      "CATEGORY-NETDISK-CN": {
+        "status": "full",
+        "covered": 91,
+        "total": 91
+      },
+      "CATEGORY-NETWORK-SECURITY-CN": {
+        "status": "full",
+        "covered": 5,
+        "total": 5
+      },
+      "CATEGORY-NEWS-IR": {
+        "status": "none",
+        "covered": 0,
+        "total": 55
+      },
+      "CATEGORY-NOVEL": {
+        "status": "full",
+        "covered": 3,
+        "total": 3
+      },
+      "CATEGORY-NTP": {
+        "status": "full",
+        "covered": 113,
+        "total": 113
+      },
+      "CATEGORY-NTP-CN": {
+        "status": "full",
+        "covered": 23,
+        "total": 23
+      },
+      "CATEGORY-NTP-JP": {
+        "status": "full",
+        "covered": 28,
+        "total": 28
+      },
+      "CATEGORY-NUMBER-VERIFICATION-CN": {
+        "status": "partial",
+        "covered": 6,
+        "total": 7
+      },
+      "CATEGORY-OLYMPIAD-IN-INFORMATICS": {
+        "status": "full",
+        "covered": 19,
+        "total": 19
+      },
+      "CATEGORY-ORGS": {
+        "status": "full",
+        "covered": 131,
+        "total": 131
+      },
+      "CATEGORY-OUTSOURCE-CN": {
+        "status": "full",
+        "covered": 1,
+        "total": 1
+      },
+      "CATEGORY-PASSWORD-MANAGEMENT": {
+        "status": "full",
+        "covered": 32,
+        "total": 32
+      },
+      "CATEGORY-PAYMENT-IR": {
+        "status": "partial",
+        "covered": 1,
+        "total": 17
+      },
+      "CATEGORY-PORN": {
+        "status": "partial",
+        "covered": 44,
+        "total": 6661
+      },
+      "CATEGORY-PROXY-TUNNELS": {
+        "status": "none",
+        "covered": 0,
+        "total": 16
+      },
+      "CATEGORY-PT": {
+        "status": "partial",
+        "covered": 69,
+        "total": 126
+      },
+      "CATEGORY-PUBLIC-TRACKER": {
+        "status": "partial",
+        "covered": 14,
+        "total": 262
+      },
+      "CATEGORY-REMOTE-CONTROL": {
+        "status": "partial",
+        "covered": 7,
+        "total": 8
+      },
+      "CATEGORY-RETAIL-RU": {
+        "status": "partial",
+        "covered": 4,
+        "total": 82
+      },
+      "CATEGORY-RU": {
+        "status": "partial",
+        "covered": 630,
+        "total": 1180
+      },
+      "CATEGORY-SCHOLAR-!CN": {
+        "status": "full",
+        "covered": 466,
+        "total": 466
+      },
+      "CATEGORY-SCHOLAR-CN": {
+        "status": "full",
+        "covered": 96,
+        "total": 96
+      },
+      "CATEGORY-SCHOLAR-HK": {
+        "status": "full",
+        "covered": 22,
+        "total": 22
+      },
+      "CATEGORY-SCHOLAR-IR": {
+        "status": "full",
+        "covered": 8,
+        "total": 8
+      },
+      "CATEGORY-SCHOLAR-UK": {
+        "status": "full",
+        "covered": 38,
+        "total": 38
+      },
+      "CATEGORY-SECURITIES-CN": {
+        "status": "full",
+        "covered": 171,
+        "total": 171
+      },
+      "CATEGORY-SHOPPING-IR": {
+        "status": "none",
+        "covered": 0,
+        "total": 15
+      },
+      "CATEGORY-SOCIAL-MEDIA-!CN": {
+        "status": "partial",
+        "covered": 625,
+        "total": 627
+      },
+      "CATEGORY-SOCIAL-MEDIA-CN": {
+        "status": "full",
+        "covered": 57,
+        "total": 57
+      },
+      "CATEGORY-SOCIAL-MEDIA-IR": {
+        "status": "none",
+        "covered": 0,
+        "total": 11
+      },
+      "CATEGORY-SPEEDTEST": {
+        "status": "partial",
+        "covered": 325,
+        "total": 329
+      },
+      "CATEGORY-STUN": {
+        "status": "full",
+        "covered": 359,
+        "total": 359
+      },
+      "CATEGORY-TECH-IR": {
+        "status": "partial",
+        "covered": 1,
+        "total": 45
+      },
+      "CATEGORY-TECH-MEDIA": {
+        "status": "partial",
+        "covered": 25,
+        "total": 26
+      },
+      "CATEGORY-TECH-MEDIA-RU": {
+        "status": "none",
+        "covered": 0,
+        "total": 34
+      },
+      "CATEGORY-TELEMETRY": {
+        "status": "full",
+        "covered": 239,
+        "total": 239
+      },
+      "CATEGORY-TM": {
+        "status": "none",
+        "covered": 0,
+        "total": 72
+      },
+      "CATEGORY-TRAVEL-IR": {
+        "status": "none",
+        "covered": 0,
+        "total": 7
+      },
+      "CATEGORY-TRAVEL-RU": {
+        "status": "partial",
+        "covered": 3,
+        "total": 25
+      },
+      "CATEGORY-URLSHORTNER": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "CATEGORY-VOIP": {
+        "status": "partial",
+        "covered": 7,
+        "total": 9
+      },
+      "CATEGORY-VPNSERVICES": {
+        "status": "none",
+        "covered": 0,
+        "total": 69
+      },
+      "CATEGORY-WEB-ARCHIVE": {
+        "status": "full",
+        "covered": 18,
+        "total": 18
+      },
+      "CATEGORY-WIKI-CN": {
+        "status": "full",
+        "covered": 15,
+        "total": 15
+      },
+      "CAVPORN": {
+        "status": "partial",
+        "covered": 1,
+        "total": 3
+      },
+      "CCB": {
+        "status": "partial",
+        "covered": 15,
+        "total": 16
+      },
+      "CDEK": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "CDPROJEKT": {
+        "status": "full",
+        "covered": 7,
+        "total": 7
+      },
+      "CERN": {
+        "status": "none",
+        "covered": 0,
+        "total": 7
+      },
+      "CHATANGO": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "CHATWHORES": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "CHEGG": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "CHINA-LIST": {
+        "status": "partial",
+        "covered": 13149,
+        "total": 107813
+      },
+      "CHINAPOST": {
+        "status": "full",
+        "covered": 20,
+        "total": 20
+      },
+      "CHINAPOWER": {
+        "status": "full",
+        "covered": 1,
+        "total": 1
+      },
+      "CITIC": {
+        "status": "partial",
+        "covered": 15,
+        "total": 17
+      },
+      "CITIZENLAB": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "CLEARASIL": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "CLEARBIT": {
+        "status": "full",
+        "covered": 3,
+        "total": 3
+      },
+      "CLIPS4SALE": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "CLOUDCONE": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "CLOUDINARY": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "CMB": {
+        "status": "partial",
+        "covered": 21,
+        "total": 22
+      },
+      "CNET": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "CODE": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "CODECADEMY": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "CODEFORCES": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "COLLABORA": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "COMFY-UI-LAUNCHER": {
+        "status": "full",
+        "covered": 1,
+        "total": 1
+      },
+      "COMSSONE": {
+        "status": "none",
+        "covered": 0,
+        "total": 9
+      },
+      "CONNECTIVITY-CHECK": {
+        "status": "partial",
+        "covered": 27,
+        "total": 28
+      },
+      "CONTENTFUL": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "COOMER": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "COREL": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "CTEXCEL": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "CUINC": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "CUTTLY": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "CYLINK": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "DECRYPTIPASTORE": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "DEMONOID": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "DETTOL": {
+        "status": "none",
+        "covered": 0,
+        "total": 35
+      },
+      "DIGITALPLAYGROUND": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "DISCOVERYPLUS": {
+        "status": "full",
+        "covered": 3,
+        "total": 3
+      },
+      "DISNEY": {
+        "status": "partial",
+        "covered": 98,
+        "total": 225
+      },
+      "DISQUS": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "DIVAR": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "DLERCLOUD": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "DMIT": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "DRIBBBLE": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "DSN-HOST": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "DUCKDUCKGO": {
+        "status": "partial",
+        "covered": 1,
+        "total": 44
+      },
+      "DUREX": {
+        "status": "none",
+        "covered": 0,
+        "total": 62
+      },
+      "DUYAOSS": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "DW": {
+        "status": "full",
+        "covered": 2,
+        "total": 2
+      },
+      "DYNA": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "EASYLIST": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "ECONOMIST": {
+        "status": "full",
+        "covered": 4,
+        "total": 4
+      },
+      "EGGHEAD": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "EHENTAI": {
+        "status": "none",
+        "covered": 0,
+        "total": 8
+      },
+      "EMBL": {
+        "status": "partial",
+        "covered": 1,
+        "total": 7
+      },
+      "ENFA": {
+        "status": "none",
+        "covered": 0,
+        "total": 31
+      },
+      "ENTERMEDIADB": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "ENVYBOX": {
+        "status": "none",
+        "covered": 0,
+        "total": 21
+      },
+      "EPICGAMES": {
+        "status": "partial",
+        "covered": 30,
+        "total": 33
+      },
+      "EROLABS": {
+        "status": "none",
+        "covered": 0,
+        "total": 13
+      },
+      "ESCAPEFROMTARKOV": {
+        "status": "full",
+        "covered": 3,
+        "total": 3
+      },
+      "ESRI": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "FAMILYMART": {
+        "status": "partial",
+        "covered": 1,
+        "total": 7
+      },
+      "FANDOM": {
+        "status": "partial",
+        "covered": 1,
+        "total": 12
+      },
+      "FANS66": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "FANSTA": {
+        "status": "partial",
+        "covered": 1,
+        "total": 5
+      },
+      "FARONICS": {
+        "status": "none",
+        "covered": 0,
+        "total": 18
+      },
+      "FASTSTONE": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "FEEDLY": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "FFLOGS": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "FILIMO": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "FINISH": {
+        "status": "none",
+        "covered": 0,
+        "total": 41
+      },
+      "FLIBUSTA": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "FLICKR": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "FLYIO": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "FONBET": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "FONTEXPLORER": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "FONTS": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "FONTSHOP": {
+        "status": "partial",
+        "covered": 1,
+        "total": 4
+      },
+      "FONTSINUSE": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "FREECODECAMP": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "FT": {
+        "status": "full",
+        "covered": 22,
+        "total": 22
+      },
+      "FZDM": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "GATEIO": {
+        "status": "full",
+        "covered": 8,
+        "total": 8
+      },
+      "GENOTEK-RU": {
+        "status": "none",
+        "covered": 0,
+        "total": 9
+      },
+      "GEOLOCATION-CN": {
+        "status": "partial",
+        "covered": 5571,
+        "total": 5576
+      },
+      "GETTYIMAGES": {
+        "status": "none",
+        "covered": 0,
+        "total": 25
+      },
+      "GFYCAT": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "GIFFGAFF": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "GIGABYTE": {
+        "status": "partial",
+        "covered": 1,
+        "total": 7
+      },
+      "GISMETEO": {
+        "status": "none",
+        "covered": 0,
+        "total": 7
+      },
+      "GLYPHS": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "GMO-INTERNET": {
+        "status": "partial",
+        "covered": 16,
+        "total": 145
+      },
+      "GOFUNDME": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "GOOGLE-DEEPMIND": {
+        "status": "full",
+        "covered": 57,
+        "total": 57
+      },
+      "GOOGLE-GEMINI": {
+        "status": "full",
+        "covered": 57,
+        "total": 57
+      },
+      "GOOGLE-REGISTRY": {
+        "status": "full",
+        "covered": 13,
+        "total": 13
+      },
+      "GOOGLE-REGISTRY-TLD": {
+        "status": "partial",
+        "covered": 1,
+        "total": 20
+      },
+      "GOOGLEFCM": {
+        "status": "full",
+        "covered": 12,
+        "total": 12
+      },
+      "GRAVATAR": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "GREATFIRE": {
+        "status": "none",
+        "covered": 0,
+        "total": 12
+      },
+      "GROUP-IB": {
+        "status": "none",
+        "covered": 0,
+        "total": 30
+      },
+      "HAITANG": {
+        "status": "none",
+        "covered": 0,
+        "total": 17
+      },
+      "HAMIVIDEO": {
+        "status": "full",
+        "covered": 19,
+        "total": 19
+      },
+      "HAVEIBEENPWNED": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "HBO": {
+        "status": "full",
+        "covered": 65,
+        "total": 65
+      },
+      "HCAPTCHA": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "HDREZKA": {
+        "status": "none",
+        "covered": 0,
+        "total": 16
+      },
+      "HEADHUNTER": {
+        "status": "none",
+        "covered": 0,
+        "total": 8
+      },
+      "HENTAICHEN": {
+        "status": "none",
+        "covered": 0,
+        "total": 6
+      },
+      "HENTAIVN": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "HEROKU": {
+        "status": "none",
+        "covered": 0,
+        "total": 12
+      },
+      "HEYZO": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "HINET": {
+        "status": "partial",
+        "covered": 1,
+        "total": 6
+      },
+      "HITUN": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "HKBN": {
+        "status": "none",
+        "covered": 0,
+        "total": 6
+      },
+      "HKEDCITY": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "HKT": {
+        "status": "none",
+        "covered": 0,
+        "total": 13
+      },
+      "HOOLIGAPPS": {
+        "status": "none",
+        "covered": 0,
+        "total": 8
+      },
+      "HPE": {
+        "status": "partial",
+        "covered": 1,
+        "total": 16
+      },
+      "HUANGHUAGANG": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "HUAWEI-DEV": {
+        "status": "full",
+        "covered": 23,
+        "total": 23
+      },
+      "HUAWEICLOUD": {
+        "status": "partial",
+        "covered": 290,
+        "total": 291
+      },
+      "HUBBLEPHONE": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "HUGGINGFACE": {
+        "status": "full",
+        "covered": 3,
+        "total": 3
+      },
+      "HUMBLEBUNDLE": {
+        "status": "full",
+        "covered": 2,
+        "total": 2
+      },
+      "HUOBI": {
+        "status": "full",
+        "covered": 10,
+        "total": 10
+      },
+      "HURRICANEELECTRIC": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "ICLOUDPRIVATERELAY": {
+        "status": "full",
+        "covered": 3,
+        "total": 3
+      },
+      "IDECO-RU": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "IDG": {
+        "status": "none",
+        "covered": 0,
+        "total": 8
+      },
+      "IINA": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "ILLGAMES": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "ILLUSION": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "ILLUSION-NONOFFICIAL": {
+        "status": "none",
+        "covered": 0,
+        "total": 29
+      },
+      "IMAGEBAM": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "IMAGECURL": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "IMAGESHACK": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "IMAGETWIST": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "IMGBB": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "IMGUR": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "INFRAPEDIA": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "INOREADER": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "INSHOT": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "INSIDER": {
+        "status": "full",
+        "covered": 16,
+        "total": 16
+      },
+      "ISGD": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "ITCHIO": {
+        "status": "full",
+        "covered": 2,
+        "total": 2
+      },
+      "IXBT": {
+        "status": "none",
+        "covered": 0,
+        "total": 9
+      },
+      "IXSYSTEMS": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "JABLE": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "JAPONX": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "JAVBUS": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "JAVCC": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "JAVDB": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "JAVWIDE": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "JIYUKOBO": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "JKF": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "JOHREN": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "JUSTAV": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "JUSTMYSOCKS": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "JWPLAYER": {
+        "status": "none",
+        "covered": 0,
+        "total": 6
+      },
+      "KEMONO": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "KHANACADEMY": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "KINDLE4RSS": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "KINOPUB": {
+        "status": "none",
+        "covered": 0,
+        "total": 19
+      },
+      "KODI": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "KODIK": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "KONACHAN": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "KONTUR": {
+        "status": "partial",
+        "covered": 2,
+        "total": 7
+      },
+      "KUBAKUBA": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "KUROGAMES": {
+        "status": "full",
+        "covered": 13,
+        "total": 13
+      },
+      "KYODONEWS": {
+        "status": "full",
+        "covered": 9,
+        "total": 9
+      },
+      "LANTERN": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "LARACASTS": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "LARK": {
+        "status": "full",
+        "covered": 88,
+        "total": 88
+      },
+      "LARK-GLOBAL": {
+        "status": "full",
+        "covered": 31,
+        "total": 31
+      },
+      "LAVTEAM": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "LETHALHARDCORE": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "LETSENCRYPT": {
+        "status": "full",
+        "covered": 3,
+        "total": 3
+      },
+      "LIBERAPAY": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "LIBGEN": {
+        "status": "none",
+        "covered": 0,
+        "total": 8
+      },
+      "LIFEWIRE": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "LIGASTAVOK": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "LINGUEE": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "LINOTYPE": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "LINUXDO": {
+        "status": "full",
+        "covered": 2,
+        "total": 2
+      },
+      "LISIKU": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "LOCALIZEJS": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "LOGITECH": {
+        "status": "none",
+        "covered": 0,
+        "total": 13
+      },
+      "LOUISVUITTON": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "LTN": {
+        "status": "full",
+        "covered": 2,
+        "total": 2
+      },
+      "LUMION": {
+        "status": "none",
+        "covered": 0,
+        "total": 6
+      },
+      "LYSOL": {
+        "status": "none",
+        "covered": 0,
+        "total": 9
+      },
+      "MADSHI": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "MAGNIT": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "MAILRU": {
+        "status": "partial",
+        "covered": 128,
+        "total": 301
+      },
+      "MAILRU-GROUP": {
+        "status": "partial",
+        "covered": 128,
+        "total": 301
+      },
+      "MAINICHI": {
+        "status": "full",
+        "covered": 10,
+        "total": 10
+      },
+      "MASTERCLASS": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "MCDONALDS": {
+        "status": "partial",
+        "covered": 4,
+        "total": 43
+      },
+      "MEADJOHNSON": {
+        "status": "none",
+        "covered": 0,
+        "total": 6
+      },
+      "MEDUZA": {
+        "status": "partial",
+        "covered": 1,
+        "total": 2
+      },
+      "MEGAFON": {
+        "status": "none",
+        "covered": 0,
+        "total": 17
+      },
+      "MESSENGER": {
+        "status": "full",
+        "covered": 4,
+        "total": 4
+      },
+      "METART": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "MICROSOFT-DEV": {
+        "status": "full",
+        "covered": 80,
+        "total": 80
+      },
+      "MIHOYO-CN": {
+        "status": "partial",
+        "covered": 16,
+        "total": 17
+      },
+      "MIKROTIK": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "MINDBOX": {
+        "status": "partial",
+        "covered": 10,
+        "total": 22
+      },
+      "MINDGEEK": {
+        "status": "partial",
+        "covered": 1,
+        "total": 47
+      },
+      "MINDGEEK-PORN": {
+        "status": "partial",
+        "covered": 1,
+        "total": 46
+      },
+      "MINI": {
+        "status": "none",
+        "covered": 0,
+        "total": 214
+      },
+      "MIRAHEZE": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "MISSAV": {
+        "status": "none",
+        "covered": 0,
+        "total": 7
+      },
+      "MONOTYPE": {
+        "status": "partial",
+        "covered": 1,
+        "total": 14
+      },
+      "MORISAWA": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "MORTEIN": {
+        "status": "none",
+        "covered": 0,
+        "total": 11
+      },
+      "MOSMETRO": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "MOTOROLA": {
+        "status": "none",
+        "covered": 0,
+        "total": 25
+      },
+      "MOVEFREE": {
+        "status": "none",
+        "covered": 0,
+        "total": 7
+      },
+      "MOXING": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "MSI": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "MSN": {
+        "status": "full",
+        "covered": 21,
+        "total": 21
+      },
+      "MTS-RU": {
+        "status": "partial",
+        "covered": 5,
+        "total": 15
+      },
+      "MUCINEX": {
+        "status": "none",
+        "covered": 0,
+        "total": 8
+      },
+      "MUSIXMATCH": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "MVIDEO": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "MXROUTE": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "MYDIRTYHOBBY": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "MYFONTS": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "MYOFFICE-RU": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "MYTVSUPER": {
+        "status": "full",
+        "covered": 1,
+        "total": 1
+      },
+      "MZED": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "N26": {
+        "status": "full",
+        "covered": 3,
+        "total": 3
+      },
+      "N3RO": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "NAVER": {
+        "status": "partial",
+        "covered": 21,
+        "total": 49
+      },
+      "NETCRAZE": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "NETCUP": {
+        "status": "none",
+        "covered": 0,
+        "total": 24
+      },
+      "NETFLAV": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "NETLIFY": {
+        "status": "partial",
+        "covered": 3,
+        "total": 10
+      },
+      "NEURALINK": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "NEWEGG": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "NEWGROUNDS": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "NEXITALLY": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "NEXUSMODS": {
+        "status": "full",
+        "covered": 2,
+        "total": 2
+      },
+      "NGROK": {
+        "status": "none",
+        "covered": 0,
+        "total": 11
+      },
+      "NIC-RU": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "NOIP": {
+        "status": "full",
+        "covered": 83,
+        "total": 83
+      },
+      "NORDVPN": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "NUDEVISTA": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "NUROFEN": {
+        "status": "partial",
+        "covered": 1,
+        "total": 28
+      },
+      "NUTAKU": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "NYAA": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "NYTIMES": {
+        "status": "full",
+        "covered": 9,
+        "total": 9
+      },
+      "OGURY": {
+        "status": "full",
+        "covered": 3,
+        "total": 3
+      },
+      "OKAAPPS": {
+        "status": "partial",
+        "covered": 1,
+        "total": 2
+      },
+      "OP": {
+        "status": "full",
+        "covered": 2,
+        "total": 2
+      },
+      "OPENCOLLECTIVE": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "OPENSOURCEINSIGHTS": {
+        "status": "full",
+        "covered": 4,
+        "total": 4
+      },
+      "OPENWEATHER": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "OPENX": {
+        "status": "full",
+        "covered": 5,
+        "total": 5
+      },
+      "OREILLY": {
+        "status": "none",
+        "covered": 0,
+        "total": 6
+      },
+      "ORGANICMAPS": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "OSKELLY": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "OTPBANK": {
+        "status": "partial",
+        "covered": 1,
+        "total": 12
+      },
+      "OVERCLOCKERS-RU": {
+        "status": "none",
+        "covered": 0,
+        "total": 12
+      },
+      "PANASONIC": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "PAOFUYUN": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "PASTEBIN": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "PAWCHIVE": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "PCCW": {
+        "status": "partial",
+        "covered": 13,
+        "total": 31
+      },
+      "PICACG": {
+        "status": "partial",
+        "covered": 2,
+        "total": 13
+      },
+      "PICSEE": {
+        "status": "none",
+        "covered": 0,
+        "total": 6
+      },
+      "PINGGY": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "PINGPE": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "PINGSX": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "PIRATEBAY": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "PIXHOST": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "PLAYBOY": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "PLAYCOVER": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "PLEX": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "PLUTOTV": {
+        "status": "full",
+        "covered": 2,
+        "total": 2
+      },
+      "POCKETCASTS": {
+        "status": "full",
+        "covered": 2,
+        "total": 2
+      },
+      "POLOCLOUD": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "PORNHUB": {
+        "status": "partial",
+        "covered": 1,
+        "total": 9
+      },
+      "PORNPROS": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "POSITIVE-TECHNOLOGIES": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "POSTIMAGES": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "PRIMEVIDEO": {
+        "status": "full",
+        "covered": 24,
+        "total": 24
+      },
+      "PRIVATE": {
+        "status": "partial",
+        "covered": 8,
+        "total": 133
+      },
+      "PROGRESS": {
+        "status": "none",
+        "covered": 0,
+        "total": 6
+      },
+      "PROJECTMOON": {
+        "status": "full",
+        "covered": 4,
+        "total": 4
+      },
+      "PROJECTPOI": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "PROJECTSEKAI": {
+        "status": "full",
+        "covered": 2,
+        "total": 2
+      },
+      "PSTORAGE": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "PUBMATIC": {
+        "status": "partial",
+        "covered": 1,
+        "total": 2
+      },
+      "PUGPIG": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "PURIKONEJP": {
+        "status": "full",
+        "covered": 4,
+        "total": 4
+      },
+      "QCLOUD": {
+        "status": "partial",
+        "covered": 344,
+        "total": 347
+      },
+      "QUANTIL": {
+        "status": "full",
+        "covered": 1,
+        "total": 1
+      },
+      "QUIP": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "QWANT": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "RAIFFEISENBANK": {
+        "status": "partial",
+        "covered": 1,
+        "total": 16
+      },
+      "RARBG": {
+        "status": "none",
+        "covered": 0,
+        "total": 18
+      },
+      "RAZER": {
+        "status": "none",
+        "covered": 0,
+        "total": 9
+      },
+      "RB": {
+        "status": "partial",
+        "covered": 1,
+        "total": 457
+      },
+      "REABBLE": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "REALITYKINGS": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "REALTYPE": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "REBRANDLY": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "REDTUBE": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "REGRU": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "REMNAWAVE": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "REURL": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "RFERL": {
+        "status": "full",
+        "covered": 30,
+        "total": 30
+      },
+      "RIOT": {
+        "status": "full",
+        "covered": 54,
+        "total": 54
+      },
+      "ROCKSTAR": {
+        "status": "full",
+        "covered": 7,
+        "total": 7
+      },
+      "ROSTELECOM": {
+        "status": "partial",
+        "covered": 6,
+        "total": 13
+      },
+      "RSSHUB": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "RSSHUB-3RD": {
+        "status": "none",
+        "covered": 0,
+        "total": 19
+      },
+      "RUMBLE": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "SB": {
+        "status": "partial",
+        "covered": 2,
+        "total": 8
+      },
+      "SBER": {
+        "status": "partial",
+        "covered": 28,
+        "total": 100
+      },
+      "SBERBANK": {
+        "status": "full",
+        "covered": 18,
+        "total": 18
+      },
+      "SCALEFLEX": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "SCENESOURCE": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "SCP": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "SEGMENT": {
+        "status": "full",
+        "covered": 4,
+        "total": 4
+      },
+      "SEHUATANG": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "SELECTEL": {
+        "status": "none",
+        "covered": 0,
+        "total": 24
+      },
+      "SERVICEPIPE": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "SETAPP": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "SHADOWSOCKSCOM": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "SHARETHIS": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "SHIREYISHUNJIAN": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "SHORTURL": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "SITEPOINT": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "SKILLSHARE": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "SKYENG": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "SKYPERFECT": {
+        "status": "none",
+        "covered": 0,
+        "total": 7
+      },
+      "SLIDESHARE": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "SMARTONE": {
+        "status": "none",
+        "covered": 0,
+        "total": 15
+      },
+      "SMENA": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "SMTIAOJIAOSHI": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "SNAP": {
+        "status": "full",
+        "covered": 9,
+        "total": 9
+      },
+      "SNAPP": {
+        "status": "none",
+        "covered": 0,
+        "total": 18
+      },
+      "SOFTBANK": {
+        "status": "none",
+        "covered": 0,
+        "total": 20
+      },
+      "SOFTETHER": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "SOKOLOV": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "SPACEMAIL": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "SPACESHIP": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "SPANKBANG": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "SPICEWORKS": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "SQUAREUP": {
+        "status": "full",
+        "covered": 12,
+        "total": 12
+      },
+      "SQUIRRELVPN": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "SSRCLOUD": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "ST": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "STACKEXCHANGE": {
+        "status": "full",
+        "covered": 25,
+        "total": 25
+      },
+      "STARBUCKS": {
+        "status": "partial",
+        "covered": 1,
+        "total": 67
+      },
+      "STARTPAGE": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "STEAMINVENTORYHELPER": {
+        "status": "full",
+        "covered": 3,
+        "total": 3
+      },
+      "STEEMIT": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "STREAMABLE": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "STREPSILS": {
+        "status": "none",
+        "covered": 0,
+        "total": 33
+      },
+      "SUPERSONIC": {
+        "status": "full",
+        "covered": 4,
+        "total": 4
+      },
+      "SURFLITE": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "SVP": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "SWAG": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "T2-RU": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "TABOOLA": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "TAILSCALE": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "TAKE-TWO": {
+        "status": "full",
+        "covered": 17,
+        "total": 17
+      },
+      "TBANK-RU": {
+        "status": "full",
+        "covered": 112,
+        "total": 112
+      },
+      "TECHPOWERUP": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "TECHTIMES": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "TED": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "TENCENT-DEV": {
+        "status": "full",
+        "covered": 16,
+        "total": 16
+      },
+      "TENCENT-TME": {
+        "status": "full",
+        "covered": 45,
+        "total": 45
+      },
+      "TEST": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "TEX": {
+        "status": "none",
+        "covered": 0,
+        "total": 4
+      },
+      "THEBORINGCOMPANY": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "THEGUARDIAN": {
+        "status": "full",
+        "covered": 9,
+        "total": 9
+      },
+      "THEINITIUM": {
+        "status": "full",
+        "covered": 2,
+        "total": 2
+      },
+      "THEPORNDUDE": {
+        "status": "none",
+        "covered": 0,
+        "total": 7
+      },
+      "THESCOREGROUP": {
+        "status": "none",
+        "covered": 0,
+        "total": 111
+      },
+      "THETIMES": {
+        "status": "full",
+        "covered": 9,
+        "total": 9
+      },
+      "TIDELIFT": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "TIMEWEB": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "TINYURL": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "TLD-!CN": {
+        "status": "partial",
+        "covered": 58,
+        "total": 817
+      },
+      "TLD-CN": {
+        "status": "partial",
+        "covered": 17,
+        "total": 48
+      },
+      "TLD-OPENNIC": {
+        "status": "none",
+        "covered": 0,
+        "total": 28
+      },
+      "TLD-RU": {
+        "status": "none",
+        "covered": 0,
+        "total": 11
+      },
+      "TOKYO-TOSHOKAN": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "TONEC": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "TOR": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "TORPROJECT": {
+        "status": "full",
+        "covered": 1,
+        "total": 1
+      },
+      "TRACKERNETWORK": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "TRANSLATEWIKI": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "TRANSTELECOM": {
+        "status": "none",
+        "covered": 0,
+        "total": 8
+      },
+      "TRUSTWALLET": {
+        "status": "full",
+        "covered": 1,
+        "total": 1
+      },
+      "TRUYEN-HENTAI": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "TSQUARE": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "TUBE8": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "TUTANOTA": {
+        "status": "none",
+        "covered": 0,
+        "total": 6
+      },
+      "TWILIO": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "TWITTER": {
+        "status": "full",
+        "covered": 24,
+        "total": 24
+      },
+      "TYPENETWORK": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "TYPOGRAPHY": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "UBER": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "UBIQUITI": {
+        "status": "partial",
+        "covered": 8,
+        "total": 13
+      },
+      "UCOZ": {
+        "status": "none",
+        "covered": 0,
+        "total": 37
+      },
+      "UDACITY": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "UDEMY": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "UDN": {
+        "status": "full",
+        "covered": 4,
+        "total": 4
+      },
+      "UNEXT": {
+        "status": "full",
+        "covered": 4,
+        "total": 4
+      },
+      "UNITYCHINA": {
+        "status": "full",
+        "covered": 9,
+        "total": 9
+      },
+      "UU-CHAT": {
+        "status": "none",
+        "covered": 0,
+        "total": 22
+      },
+      "V2RAY": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "VANISH": {
+        "status": "none",
+        "covered": 0,
+        "total": 47
+      },
+      "VATSIM": {
+        "status": "none",
+        "covered": 0,
+        "total": 25
+      },
+      "VEET": {
+        "status": "none",
+        "covered": 0,
+        "total": 45
+      },
+      "VERCEL": {
+        "status": "none",
+        "covered": 0,
+        "total": 27
+      },
+      "VERISIGN": {
+        "status": "none",
+        "covered": 0,
+        "total": 33
+      },
+      "VERIZON": {
+        "status": "none",
+        "covered": 0,
+        "total": 15
+      },
+      "VILAVPN": {
+        "status": "none",
+        "covered": 0,
+        "total": 9
+      },
+      "VIU": {
+        "status": "partial",
+        "covered": 6,
+        "total": 7
+      },
+      "VIXENGROUP": {
+        "status": "none",
+        "covered": 0,
+        "total": 9
+      },
+      "VOANEWS": {
+        "status": "full",
+        "covered": 48,
+        "total": 48
+      },
+      "VOKINO": {
+        "status": "none",
+        "covered": 0,
+        "total": 27
+      },
+      "VOLVO": {
+        "status": "none",
+        "covered": 0,
+        "total": 211
+      },
+      "VPNGATE": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "W3SCHOOLS": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "WBGAMES": {
+        "status": "full",
+        "covered": 6,
+        "total": 6
+      },
+      "WEBTYPE": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "WESTERNDIGITAL": {
+        "status": "none",
+        "covered": 0,
+        "total": 23
+      },
+      "WHOLEFOODSMARKET": {
+        "status": "full",
+        "covered": 7,
+        "total": 7
+      },
+      "WHOOSH": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "WIKIDOT": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "WIKIHOW": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "WIKIMEDIA": {
+        "status": "none",
+        "covered": 0,
+        "total": 18
+      },
+      "WIN-EXTRA": {
+        "status": "partial",
+        "covered": 345,
+        "total": 355
+      },
+      "WIN-SPY": {
+        "status": "partial",
+        "covered": 312,
+        "total": 327
+      },
+      "WIN-UPDATE": {
+        "status": "partial",
+        "covered": 363,
+        "total": 364
+      },
+      "WINDY": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "WINLINE": {
+        "status": "none",
+        "covered": 0,
+        "total": 3
+      },
+      "WISTIA": {
+        "status": "partial",
+        "covered": 1,
+        "total": 3
+      },
+      "WOOLITE": {
+        "status": "none",
+        "covered": 0,
+        "total": 7
+      },
+      "WSJ": {
+        "status": "full",
+        "covered": 13,
+        "total": 13
+      },
+      "X": {
+        "status": "full",
+        "covered": 28,
+        "total": 28
+      },
+      "X5": {
+        "status": "partial",
+        "covered": 4,
+        "total": 35
+      },
+      "XDTY": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "XHAMSTER": {
+        "status": "partial",
+        "covered": 1,
+        "total": 19
+      },
+      "XIAOMI-AI": {
+        "status": "full",
+        "covered": 3,
+        "total": 3
+      },
+      "XIAOMI-IOT": {
+        "status": "full",
+        "covered": 4,
+        "total": 4
+      },
+      "XINGKONGWUXIANMEDIA": {
+        "status": "none",
+        "covered": 0,
+        "total": 19
+      },
+      "XINGRZ": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "XNXX": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "XTOM": {
+        "status": "none",
+        "covered": 0,
+        "total": 12
+      },
+      "XVIDEOS": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "YANDEX": {
+        "status": "partial",
+        "covered": 46,
+        "total": 155
+      },
+      "YOMIURI": {
+        "status": "full",
+        "covered": 13,
+        "total": 13
+      },
+      "YOSTAR": {
+        "status": "full",
+        "covered": 9,
+        "total": 9
+      },
+      "YOUJIZZ": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "YOUPORN": {
+        "status": "none",
+        "covered": 0,
+        "total": 8
+      },
+      "YUNLAOPO": {
+        "status": "none",
+        "covered": 0,
+        "total": 6
+      },
+      "Z3X-TEAM": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "ZENDESK": {
+        "status": "none",
+        "covered": 0,
+        "total": 6
+      },
+      "ZEPLIN": {
+        "status": "none",
+        "covered": 0,
+        "total": 2
+      },
+      "ZHIMEISHE": {
+        "status": "none",
+        "covered": 0,
+        "total": 5
+      },
+      "ZOTERO": {
+        "status": "none",
+        "covered": 0,
+        "total": 1
+      },
+      "ZSCALER": {
+        "status": "none",
+        "covered": 0,
+        "total": 17
+      }
+    }
+  }
+}

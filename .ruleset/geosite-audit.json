@@ -22,7 +22,6 @@
     "54647",
     "928PLUS",
     "ACCUWEATHER",
-    "ACER",
     "ADBLOCK",
     "ADBLOCKPLUS",
     "ADDTOANY",
@@ -230,7 +229,6 @@
     "CLEARBIT",
     "CLIPS4SALE",
     "CLOUDCONE",
-    "CLOUDCONVERT",
     "CLOUDINARY",
     "CMB",
     "CNET",
@@ -244,7 +242,6 @@
     "CONTENTFUL",
     "COOMER",
     "COREL",
-    "COURSERA",
     "CTEXCEL",
     "CUINC",
     "CUTTLY",
@@ -262,14 +259,12 @@
     "DRIBBBLE",
     "DSN-HOST",
     "DUCKDUCKGO",
-    "DUOLINGO",
     "DUREX",
     "DUYAOSS",
     "DW",
     "DYNA",
     "EASYLIST",
     "ECONOMIST",
-    "EDX",
     "EGGHEAD",
     "EHENTAI",
     "EMBL",
@@ -280,7 +275,6 @@
     "EROLABS",
     "ESCAPEFROMTARKOV",
     "ESRI",
-    "EVERNOTE",
     "FAMILYMART",
     "FANDOM",
     "FANS66",
@@ -289,7 +283,6 @@
     "FASTSTONE",
     "FEEDLY",
     "FFLOGS",
-    "FIGMA",
     "FILIMO",
     "FINISH",
     "FLIBUSTA",
@@ -365,7 +358,6 @@
     "INOREADER",
     "INSHOT",
     "INSIDER",
-    "INTUIT",
     "ISGD",
     "ITCHIO",
     "IXBT",
@@ -382,8 +374,6 @@
     "JUSTAV",
     "JUSTMYSOCKS",
     "JWPLAYER",
-    "KAGGLE",
-    "KAKAO",
     "KEMONO",
     "KHANACADEMY",
     "KINDLE4RSS",
@@ -421,7 +411,6 @@
     "MAILRU",
     "MAILRU-GROUP",
     "MAINICHI",
-    "MAPBOX",
     "MASTERCLASS",
     "MCDONALDS",
     "MEADJOHNSON",
@@ -495,7 +484,6 @@
     "PASTEBIN",
     "PAWCHIVE",
     "PCCW",
-    "PEARSON",
     "PICACG",
     "PICSEE",
     "PINGGY",
@@ -698,11 +686,11 @@
     "ZOTERO",
     "ZSCALER"
   ],
-  "brands_checked": 39,
+  "brands_checked": 50,
   "comparisons": {
     "CHINA": {
       "upstream": "CN",
-      "local_records": 48143,
+      "local_records": 48151,
       "upstream_records": 108615,
       "upstream_only": 95296,
       "upstream_decisions": {
@@ -710,9 +698,9 @@
         "review_only": 94604,
         "review_region_conflict": 588
       },
-      "local_only": 19231,
+      "local_only": 19232,
       "local_decisions": {
-        "retain_local": 19231
+        "retain_local": 19232
       }
     },
     "ADS": {
@@ -1133,11 +1121,123 @@
       "upstream_decisions": {},
       "local_only": 0,
       "local_decisions": {}
+    },
+    "FIGMA": {
+      "upstream": "FIGMA",
+      "local_records": 1,
+      "upstream_records": 1,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "EVERNOTE": {
+      "upstream": "EVERNOTE",
+      "local_records": 1,
+      "upstream_records": 1,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "COURSERA": {
+      "upstream": "COURSERA",
+      "local_records": 4,
+      "upstream_records": 4,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "EDX": {
+      "upstream": "EDX",
+      "local_records": 2,
+      "upstream_records": 2,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "DUOLINGO": {
+      "upstream": "DUOLINGO",
+      "local_records": 2,
+      "upstream_records": 5,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "MAPBOX": {
+      "upstream": "MAPBOX",
+      "local_records": 2,
+      "upstream_records": 2,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "CLOUDCONVERT": {
+      "upstream": "CLOUDCONVERT",
+      "local_records": 1,
+      "upstream_records": 1,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "KAKAO": {
+      "upstream": "KAKAO",
+      "local_records": 16,
+      "upstream_records": 57,
+      "upstream_only": 44,
+      "upstream_decisions": {
+        "review_only": 44
+      },
+      "local_only": 3,
+      "local_decisions": {
+        "retain_local": 3
+      }
+    },
+    "INTUIT": {
+      "upstream": "INTUIT",
+      "local_records": 6,
+      "upstream_records": 35,
+      "upstream_only": 29,
+      "upstream_decisions": {
+        "review_only": 29
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "PEARSON": {
+      "upstream": "PEARSON",
+      "local_records": 11,
+      "upstream_records": 93,
+      "upstream_only": 85,
+      "upstream_decisions": {
+        "review_only": 85
+      },
+      "local_only": 3,
+      "local_decisions": {
+        "retain_local": 3
+      }
+    },
+    "ACER": {
+      "upstream": "ACER",
+      "local_records": 3,
+      "upstream_records": 3,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
     }
   },
   "attributes": {
     "36KR": {
       "ads": 1
+    },
+    "ACER": {
+      "cn": 1
     },
     "ACFUN": {
       "ads": 1,
@@ -1282,6 +1382,11 @@
     "DOLA": {
       "!cn": 4
     },
+    "DUOLINGO": {
+      "ads": 3,
+      "cn": 1,
+      "telemetry": 2
+    },
     "DZEN": {
       "ads": 2,
       "telemetry": 1
@@ -1400,6 +1505,9 @@
     "LE": {
       "ads": 4
     },
+    "MAPBOX": {
+      "cn": 1
+    },
     "MEDIA-INTL": {
       "!cn": 36,
       "ads": 5,
@@ -1449,6 +1557,9 @@
     "OZON": {
       "ads": 18,
       "telemetry": 1
+    },
+    "PEARSON": {
+      "cn": 1
     },
     "PEPPY": {
       "telemetry": 1
@@ -1570,5 +1681,5 @@
     }
   },
   "details": "geosite-differences.tsv.gz",
-  "tsv_sha256": "eb7468ec93d5a388fce4a0a7f137c30c3cb1b77d72ba8018d70f810f92511bb6"
+  "tsv_sha256": "7582516eb6fbd422d7adf50e89c7ed24d76e832265f380b99d4bc813dc9c3e8a"
 }

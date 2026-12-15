@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 4
+
+host-suffix,kaggle.com,proxy
+host-suffix,kaggle.io,proxy
+host-suffix,kaggle.net,proxy
+host-suffix,kaggleusercontent.com,proxy

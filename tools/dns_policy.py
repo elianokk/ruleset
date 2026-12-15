@@ -17,10 +17,17 @@ PUBLIC_RESOLVERS = {
 }
 INTERNATIONAL = [ip for values in PUBLIC_RESOLVERS.values() for ip in values] + [
     '9.9.9.9/32', '149.112.112.112/32', '2620:fe::fe/128', '2620:fe::9/128']
+# https://dns.yandex.com/ explicitly pairs the same three hosts with 443 and 853.
+YANDEX_TLS = {f'{mode}.dot.dns.yandex.net' for mode in ('common', 'family', 'safe')}
+INTERNATIONAL += ['77.88.8.8/32', '77.88.8.88/32', '77.88.8.7/32']
+# The alternate DNS addresses are not assumed to support either encrypted protocol.
+RESOLVER_ONLY = ['77.88.8.1/32', '77.88.8.2/32', '77.88.8.3/32',
+                 '2a02:6b8::feed:ff/128', '2a02:6b8::feed:a11/128', '2a02:6b8::feed:bad/128',
+                 '2a02:6b8:0:1::feed:ff/128', '2a02:6b8:0:1::feed:a11/128', '2a02:6b8:0:1::feed:bad/128']
 DNS_IPS = {'DNS CN': ['119.29.29.29/32', '180.184.1.1/32', '180.184.2.2/32', '223.5.5.5/32', '223.6.6.6/32',
                       '2400:3200::1/128', '2400:3200:baba::1/128', '2402:4e00::/128', '2402:4e00:1::/128'],
-           'DNS Intl': INTERNATIONAL, 'DoT': INTERNATIONAL, 'DoH': INTERNATIONAL}
-DOT = {'dns.google', 'one.one.one.one', 'dns.quad9.net'}
+           'DNS Intl': INTERNATIONAL + RESOLVER_ONLY, 'DoT': INTERNATIONAL, 'DoH': INTERNATIONAL}
+DOT = {'dns.google', 'one.one.one.one', 'dns.quad9.net'} | YANDEX_TLS
 
 
 def endpoints(rows):

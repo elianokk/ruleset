@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "creditkarma.com",
+        "intuit.ca",
+        "intuit.com",
+        "intuitcdn.net",
+        "mailchimp.com",
+        "turbotax.com"
+      ]
+    }
+  ]
+}

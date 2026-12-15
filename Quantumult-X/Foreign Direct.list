@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 461
+# Updated: 2026/12/15
+# Rule Count: 470
 
 host,21vbc.com,direct
 host,21vbluecloud.com,direct
@@ -79,6 +79,7 @@ host,is5.mzstatic.com,direct
 host,maps.apple.com,direct
 host,mesu.apple.com,direct
 host,o365cn.com,direct
+host,objects.paypal.cn,direct
 host,ocsp.apple.com,direct
 host,ocsp.pki.goog,direct
 host,ocsp2.apple.com,direct
@@ -99,11 +100,15 @@ host,swcdn.apple.com,direct
 host,swscan.apple.com,direct
 host,updates.cdn-apple.com,direct
 host,valid.apple.com,direct
+host,www.nike.com.cn,direct
+host,www.paypal.cn,direct
+host,www.pearsonpte.com.cn,direct
 host-suffix,4008-517-517.cn,direct
 host-suffix,a2z.org.cn,direct
 host-suffix,aadrm.cn,direct
 host-suffix,aboutamazon.cn,direct
 host-suffix,accdn.com.cn,direct
+host-suffix,acer.com.cn,direct
 host-suffix,adidas.cn,direct
 host-suffix,adidas.com.cn,direct
 host-suffix,adidasspecialtysports.cn,direct
@@ -170,6 +175,7 @@ host-suffix,appletv4.cn,direct
 host-suffix,appletv4.com.cn,direct
 host-suffix,appserviceenvironment.cn,direct
 host-suffix,appstoreapple.cn,direct
+host-suffix,apzones.com,direct
 host-suffix,asfiovnxocqpcry.com.cn,direct
 host-suffix,assoc-amazon.cn,direct
 host-suffix,asus.com.cn,direct
@@ -261,6 +267,7 @@ host-suffix,dellmobile.cn,direct
 host-suffix,delltechnologies.com.cn,direct
 host-suffix,dota2.com.cn,direct
 host-suffix,dota2.wmsj.cn,direct
+host-suffix,duolingo.cn,direct
 host-suffix,dynamics.cn,direct
 host-suffix,ecgapp.com.cn,direct
 host-suffix,faceshift.cn,direct
@@ -314,6 +321,7 @@ host-suffix,macbookair.cn,direct
 host-suffix,macbookair.com.cn,direct
 host-suffix,management-azure-devices-provisioning.cn,direct
 host-suffix,management-azure-devices.cn,direct
+host-suffix,mapbox.cn,direct
 host-suffix,mastercard.cn,direct
 host-suffix,mastercard.com.cn,direct
 host-suffix,mcd.cn,direct
@@ -387,6 +395,7 @@ host-suffix,paypalcommunity.cn,direct
 host-suffix,paypalhere.cn,direct
 host-suffix,paypalhere.com.cn,direct
 host-suffix,pbiwebcontent.cn,direct
+host-suffix,pearson.com.cn,direct
 host-suffix,powerapps.cn,direct
 host-suffix,powerappsportals.cn,direct
 host-suffix,powerautomate.cn,direct

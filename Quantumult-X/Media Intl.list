@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 1006
+# Updated: 2026/12/15
+# Rule Count: 1007
 
 host,abematv.akamaized.net,proxy
 host,agb9r0ad.qllfkl.com,proxy
@@ -536,6 +536,7 @@ host-suffix,media-imdb.com,proxy
 host-suffix,mediaclip.jp,proxy
 host-suffix,megaphone.fm,proxy
 host-suffix,megogo.net,proxy
+host-suffix,melon.com,proxy
 host-suffix,metacritic.com,proxy
 host-suffix,mgo-images.com,proxy
 host-suffix,mgo.com,proxy

@@ -57,6 +57,7 @@
 | [Atlassian](https://ip-ranges.atlassian.com/) | 商业服务入口，排除仅出口的地址 | Atlassian |
 | Zoom Meetings [IPv4](https://assets.zoom.us/docs/ipranges/ZoomMeetings.txt) · [IPv6](https://assets.zoom.us/docs/ipranges/ZoomMeetings-IPv6.txt) | 客户端访问会议服务的目标 | Zoom、Communication |
 | [Anthropic](https://platform.claude.com/docs/en/api/ip-addresses) | inbound 列表，排除工具出口和退役地址 | Anthropic、AI Intl |
+| [Kakao API](https://developers.kakao.com/docs/en/reference/firewall) | 只收录访问官方接口的 IPv4 地址。排除服务器回调来源网段 | Kakao 收录全部目标地址。KakaoTalk 和 Social Intl 只收录聊天通用链接的地址 |
 | [Telegram](https://core.telegram.org/resources/cidr.txt) | 官方双栈列表 | Telegram、Social Intl、Communication |
 | [Stripe](https://stripe.com/files/ips/ips_api.json) | API 目标，不含 Webhook | Stripe、Payments Intl、Finance |
 | [公共 DNS](../tools/dns_policy.py) | 国内、Google、Cloudflare、Quad9 的固定解析地址。地址可由多种 DNS 协议共用 | 国内地址归 DNS CN，国际地址归 DNS Intl、DoH、DoT。Google 和 Cloudflare 各自收录自家地址 |

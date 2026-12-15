@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "www.nike.com.cn"
+      ],
       "domain_suffix": [
         "just-do-it.cn",
         "nike-shox.cn",

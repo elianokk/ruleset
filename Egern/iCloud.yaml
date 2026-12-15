@@ -1,13 +1,14 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 46
+# Updated: 2026/12/15
+# Rule Count: 47
 
 domain_suffix_set:
   - applemx-icloud.com
   - icloud-content.com
   - icloud-isupport.com
   - icloud-sandbox.com
+  - icloud.apple.com
   - icloud.ch
   - icloud.com
   - icloud.com.akadns.net

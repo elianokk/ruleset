@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 921
+# Updated: 2026/12/15
+# Rule Count: 923
 
 host,a.ppy.sh,proxy
 host,a4e8s8k3.map2.ssl.hwcdn.net,proxy
@@ -107,6 +107,7 @@ host,ubistatic8-a.akamaihd.net,proxy
 host,ubistatic9-a.akamaihd.net,proxy
 host,videos-rockstargames-com.akamaized.net,proxy
 host,wb-agora-hydra-file-storage-k1.s3.amazonaws.com,proxy
+host,webofficial.kakaogames.com,proxy
 host,www.bandainamco.co.jp,proxy
 host,www.bandainamcoent.com,proxy
 host,www.capcom.com,proxy
@@ -407,6 +408,7 @@ host-suffix,itch.io,proxy
 host-suffix,itch.zone,proxy
 host-suffix,joinsquad.com,proxy
 host-suffix,joyjoy.net,proxy
+host-suffix,kakaogamescorp.com,proxy
 host-suffix,kgisystems.com,proxy
 host-suffix,king.com,proxy
 host-suffix,kirbysepicyarn.com,proxy

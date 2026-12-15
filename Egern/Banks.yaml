@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 702
+# Updated: 2026/12/15
+# Rule Count: 703
 
 domain_set:
   - abnamro.com
@@ -392,6 +392,7 @@ domain_suffix_set:
   - juroku.co.jp
   - k-bnk.ru
   - kagobank.co.jp
+  - kakaobank.com
   - kamkombank.ru
   - karafarinbank.ir
   - karmahelp.ru

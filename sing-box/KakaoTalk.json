@@ -3,7 +3,12 @@
   "rules": [
     {
       "domain": [
-        "kakaotalk.com"
+        "kakaotalk.com",
+        "talk-apps.kakao.com"
+      ],
+      "ip_cidr": [
+        "27.0.236.28/32",
+        "121.53.91.22/32"
       ]
     }
   ]

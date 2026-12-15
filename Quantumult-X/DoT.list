@@ -1,16 +1,22 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 15
+# Updated: 2026/12/15
+# Rule Count: 21
 
+host,common.dot.dns.yandex.net,proxy
 host,dns.google,proxy
 host,dns.quad9.net,proxy
+host,family.dot.dns.yandex.net,proxy
 host,one.one.one.one,proxy
+host,safe.dot.dns.yandex.net,proxy
 ip-cidr,1.0.0.1/32,proxy,no-resolve
 ip-cidr,1.1.1.1/32,proxy,no-resolve
 ip-cidr,8.8.4.4/32,proxy,no-resolve
 ip-cidr,8.8.8.8/32,proxy,no-resolve
 ip-cidr,9.9.9.9/32,proxy,no-resolve
+ip-cidr,77.88.8.7/32,proxy,no-resolve
+ip-cidr,77.88.8.8/32,proxy,no-resolve
+ip-cidr,77.88.8.88/32,proxy,no-resolve
 ip-cidr,149.112.112.112/32,proxy,no-resolve
 ip6-cidr,2001:4860:4860::8844/128,proxy,no-resolve
 ip6-cidr,2001:4860:4860::8888/128,proxy,no-resolve
