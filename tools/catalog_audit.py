@@ -33,8 +33,8 @@ def audit(scopes, brands, previous, dead, blockers=(), migrations=None):
         entry['removed_count'] = len(entry['removed'])
     losses = [e for e in losses if e['removed_count']]
     if migrations and losses:
-        from service_policy import check_migrations
-        losses = check_migrations(losses, domains, migrations, suffix='')
+        from service_policy import check_migrations, previous_publication
+        losses = check_migrations(losses, domains, migrations, suffix='', previous_v2fly=previous_publication())
     missing = []
     from build import published_members
     for brand in brands:

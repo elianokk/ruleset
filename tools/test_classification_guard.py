@@ -38,6 +38,30 @@ class ClassificationGuardTests(unittest.TestCase):
         current = {'Service.canonical.txt': {('suffix', 'service.example')}}
         self.assertEqual(find_unexplained_shrink(previous, current), [])
 
+    def test_direct_withdrawal_expires_after_the_reviewed_publication(self):
+        from service_policy import check_migrations
+        policy = {'withdrawals': {'+.old.test': {'previous_v2fly': 'before', 'reason': 'upstream removal'}}}
+        for ending in ('', '.canonical.txt'):
+            for name in ('China', 'China-Native', 'Foreign Direct'):
+                filename = name + ending
+                current = {filename: {('suffix', 'keep.test')}}
+                def blocked(kind='suffix', host='old.test', commit='before', scope=current):
+                    changes = find_unexplained_shrink({filename: {(kind, host)}}, scope)
+                    return check_migrations(changes, scope, {name: policy}, suffix=ending, previous_v2fly=commit)
+                self.assertEqual(bool(blocked()), name == 'Foreign Direct')
+                self.assertTrue(blocked(commit='later'))
+                self.assertTrue(blocked(host='other.test'))
+                self.assertTrue(blocked(kind='exact'))
+                self.assertTrue(blocked(scope={}))
+
+    def test_moved_cloud_suffix_must_remain_fully_covered(self):
+        from service_policy import check_migrations
+        rules = {'Drive': {'reason': 'upstream split', 'moves': {'+.api.test': 'Cloud'}}}
+        changes = find_unexplained_shrink({'Drive': {('suffix', 'api.test')}}, {})
+        for kind in ('exact', 'suffix'):
+            result = check_migrations(changes, {'Cloud': {(kind, 'api.test')}}, rules, suffix='')
+            self.assertEqual(bool(result), kind == 'exact')
+
     def test_additions_are_allowed(self):
         previous = {'Service.canonical.txt': {('suffix', 'service.example')}}
         current = {'Service.canonical.txt': {('suffix', 'service.example'), ('exact', 'api.service.example')}}

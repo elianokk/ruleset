@@ -613,7 +613,7 @@ category_by_name = regional_categories
 
 # Explicit human decisions enter the same canonical source as upstream facts.
 apply_domains(all_facts, category_by_name, review_decisions)
-from service_policy import route, check_migrations, retire_services
+from service_policy import route, check_migrations, retire_services, previous_publication
 route(all_facts, category_by_name, requested_status)
 brand_reports = []
 for brand in BRANDS:
@@ -677,7 +677,7 @@ for row in manifest:
 # change must be explicitly reviewed before a named ruleset can lose facts.
 changes = find_unexplained_shrink(previous_canonical, current_canonical)
 migrations = json.loads((ROOT/'scope-migrations.json').read_text('utf-8'))
-shrink_report = check_migrations(changes, current_canonical, migrations)
+shrink_report = check_migrations(changes, current_canonical, migrations, previous_v2fly=previous_publication())
 (out / 'classification-shrink-report.json').write_text(
     json.dumps({'status': 'blocked' if shrink_report else 'passed',
                 'removed_files': len(shrink_report),
@@ -686,6 +686,9 @@ shrink_report = check_migrations(changes, current_canonical, migrations)
     encoding='utf-8', newline='\n',
 )
 if shrink_report:
+    for entry in shrink_report[:12]:
+        sample = ', '.join(f"{r['kind']}:{r['value']}" for r in entry['removed'][:5])
+        print(f"Blocked {entry['file']} ({entry['removed_count']} removals): {sample}", file=sys.stderr)
     raise RuntimeError('classification would remove existing canonical facts; see .ruleset/classification-shrink-report.json')
 for filename, content in pending_canonical.items():
     (canon / filename).write_bytes(content)

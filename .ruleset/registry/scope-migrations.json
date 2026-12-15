@@ -21,6 +21,12 @@
     "reason": "The Kling parent domain also serves the Singapore API. Retain the full scope in Kling AI.",
     "moves": {
       "+.klingai.com": "Kling AI"
+    },
+    "withdrawals": {
+      "+.900.la": {
+        "previous_v2fly": "de0da556efcedcde5a4f8e8499207418de689981",
+        "reason": "V2Fly withdrew this geolocation-cn suffix. No independent mainland route remains. https://github.com/v2fly/domain-list-community/commit/6ae6cfa36920fc2b5f0e63164157b6abb53e6e98"
+      }
     }
   },
   "China-Native": {
@@ -28,6 +34,12 @@
     "moves": {
       "+.klingai.com": "Kling AI",
       "+.duolingo.cn": "Foreign Direct"
+    },
+    "withdrawals": {
+      "+.900.la": {
+        "previous_v2fly": "de0da556efcedcde5a4f8e8499207418de689981",
+        "reason": "V2Fly withdrew this geolocation-cn suffix. No independent mainland route remains. https://github.com/v2fly/domain-list-community/commit/6ae6cfa36920fc2b5f0e63164157b6abb53e6e98"
+      }
     }
   },
   "Crypto": {
@@ -598,6 +610,12 @@
       "+.appleid.hk": "Apple",
       "+.ids-apple.com": "Apple",
       "+.myappleid.com": "Apple"
+    }
+  },
+  "aliyun-drive": {
+    "reason": "V2Fly moved the shared CCP suffix from Drive to Aliyun. Keep it in the cloud subscription. https://github.com/v2fly/domain-list-community/commit/6ae6cfa36920fc2b5f0e63164157b6abb53e6e98",
+    "moves": {
+      "+.alicloudccp.com": "Aliyun"
     }
   }
 }

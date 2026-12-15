@@ -164,8 +164,15 @@ def retire_services(facts):
                            if (k, v, meta['source']) != ('suffix', host, origin)]
 
 
-def check_migrations(changes, current, records, *, suffix='.canonical.txt'):
-    """Accept only an exact reviewed move whose replacement still covers the old scope."""
+def previous_publication():
+    # sync.py replaces the source lock before rendering. The quality report
+    # still identifies the previous verified client snapshot at both gates.
+    published = STATE / 'quality-report.json'
+    return json.loads(published.read_bytes()).get('v2fly') if published.exists() else None
+
+
+def check_migrations(changes, current, records, *, suffix='.canonical.txt', previous_v2fly=None):
+    """Limit withdrawals to one published baseline and require coverage for each migration."""
     unresolved = []
     for change in changes:
         source = change['file'].removesuffix(suffix)
@@ -177,6 +184,11 @@ def check_migrations(changes, current, records, *, suffix='.canonical.txt'):
                 continue
             if (source in {'Talkatone', 'VoIP'} and entry['kind'] == 'suffix'
                     and policy.get('reason', '').strip() and entry['value'] in policy.get('retire_suffixes', [])):
+                continue
+            withdrawal = policy.get('withdrawals', {}).get(key)
+            if (withdrawal and previous_v2fly and previous_v2fly == withdrawal.get('previous_v2fly')
+                    and withdrawal.get('reason', '').strip() and source in {'China-Native', 'China'}
+                    and current.get(change['file']) and entry['kind'] == 'suffix'):
                 continue
             destination = policy.get('moves', {}).get(key)
             if not policy.get('reason', '').strip() or not destination or destination == source or not _current_covers(entry['kind'], entry['value'], current.get(destination + suffix, set())):
