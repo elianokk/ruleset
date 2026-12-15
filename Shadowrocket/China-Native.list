@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 53129
+# Rule Count: 53128
 
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,api.alibabacloud.com
@@ -2301,7 +2301,6 @@ DOMAIN-SUFFIX,8w3.cn
 DOMAIN-SUFFIX,8xf1.cn
 DOMAIN-SUFFIX,8zhw.cn
 DOMAIN-SUFFIX,9-s.cn
-DOMAIN-SUFFIX,900.la
 DOMAIN-SUFFIX,900cha.com
 DOMAIN-SUFFIX,90cc.cn
 DOMAIN-SUFFIX,90kuai.net

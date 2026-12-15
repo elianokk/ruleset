@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 176
+# Updated: 2026/12/15
+# Rule Count: 177
 
 host,yt3.googleusercontent.com,proxy
 host-suffix,ggpht.com,proxy
@@ -10,6 +10,7 @@ host-suffix,wide-youtube.l.google.com,proxy
 host-suffix,withyoutube.com,proxy
 host-suffix,youtu.be,proxy
 host-suffix,youtube,proxy
+host-suffix,youtube-3rd-party.com,proxy
 host-suffix,youtube-nocookie.com,proxy
 host-suffix,youtube-ui.l.google.com,proxy
 host-suffix,youtube.ae,proxy

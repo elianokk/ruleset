@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 395
+# Updated: 2026/12/15
+# Rule Count: 396
 
 domain_set:
   - africa-south1-aiplatform.googleapis.com
@@ -389,6 +389,7 @@ domain_suffix_set:
   - tripo3d.ai
   - turn.livekit.cloud
   - typesafe.ai
+  - undetectable.ai
   - us-east-1.maas.aliyuncs.com
   - vibes.ai
   - windsurf.build

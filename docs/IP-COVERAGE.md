@@ -12,7 +12,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Google](../sing-box/Google.json) | 805 | 305 | 103 | 408 | 398 |
+| [Google](../sing-box/Google.json) | 806 | 305 | 103 | 408 | 398 |
 | [Apple](../sing-box/Apple.json) | 1,428 | 30 | 7 | 37 | 10 |
 | [Amazon](../sing-box/Amazon.json) | 242 | 1 | 1 | 2 | 2 |
 | [Microsoft](../sing-box/Microsoft.json) | 642 | 132 | 58 | 190 | 151 |
@@ -79,10 +79,10 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [AI Intl](../sing-box/AI%20Intl.json) | 392 | 2 | 1 | 3 | 3 |
+| [AI Intl](../sing-box/AI%20Intl.json) | 393 | 2 | 1 | 3 | 3 |
 | [Games Intl](../sing-box/Games%20Intl.json) | 923 | 0 | 0 | 0 | 0 |
 | [News-Intl](../sing-box/News-Intl.json) | 1,297 | 0 | 0 | 0 | 0 |
-| [Media Intl](../sing-box/Media%20Intl.json) | 1,007 | 0 | 0 | 0 | 0 |
+| [Media Intl](../sing-box/Media%20Intl.json) | 1,008 | 0 | 0 | 0 | 0 |
 | [Social Intl](../sing-box/Social%20Intl.json) | 854 | 11 | 5 | 16 | 13 |
 | [Payments Intl](../sing-box/Payments%20Intl.json) | 704 | 191 | 0 | 191 | 159 |
 | [Crypto](../sing-box/Crypto.json) | 315 | 0 | 0 | 0 | 0 |
@@ -125,10 +125,10 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Business Allow](../sing-box/Business%20Allow.json) | 28 | 0 | 0 | 0 | 0 |
 | [pcdn](../sing-box/pcdn.json) | 170 | 0 | 0 | 0 | 0 |
-| [Ads](../sing-box/Ads.json) | 4,520 | 0 | 0 | 0 | 0 |
+| [Ads](../sing-box/Ads.json) | 4,523 | 0 | 0 | 0 | 0 |
 | [Trackers](../sing-box/Trackers.json) | 1,365 | 0 | 0 | 0 | 0 |
 | [Analytics](../sing-box/Analytics.json) | 55 | 0 | 0 | 0 | 0 |
-| [Telemetry](../sing-box/Telemetry.json) | 243 | 0 | 0 | 0 | 0 |
+| [Telemetry](../sing-box/Telemetry.json) | 245 | 0 | 0 | 0 | 0 |
 | [WinSpy](../sing-box/WinSpy.json) | 7 | 0 | 0 | 0 | 0 |
 | [HTTPDNS](../sing-box/HTTPDNS.json) | 47 | 0 | 0 | 0 | 0 |
 | [Hijacking](../sing-box/Hijacking.json) | 2 | 0 | 0 | 0 | 0 |
@@ -138,8 +138,8 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [China](../sing-box/China.json) | 48,157 | 4,150 | 1,296 | 5,446 | 5,431 |
-| [China-Native](../sing-box/China-Native.json) | 47,689 | 4,144 | 1,296 | 5,440 | 5,431 |
+| [China](../sing-box/China.json) | 48,156 | 4,150 | 1,296 | 5,446 | 5,431 |
+| [China-Native](../sing-box/China-Native.json) | 47,688 | 4,144 | 1,296 | 5,440 | 5,431 |
 | [Foreign Direct](../sing-box/Foreign%20Direct.json) | 470 | 6 | 0 | 6 | 6 |
 
 ## 网络服务与 DNS（5/7 含 IP）

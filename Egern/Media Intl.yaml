@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 1007
+# Rule Count: 1008
 
 domain_set:
   - abematv.akamaized.net
@@ -834,6 +834,7 @@ domain_suffix_set:
   - yourfantasybeginsnow.com
   - youtu.be
   - youtube
+  - youtube-3rd-party.com
   - youtube-nocookie.com
   - youtube-ui.l.google.com
   - youtube.ae

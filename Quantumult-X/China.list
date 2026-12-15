@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 53603
+# Rule Count: 53602
 
 host,21vbc.com,direct
 host,21vbluecloud.com,direct
@@ -2405,7 +2405,6 @@ host-suffix,8w3.cn,direct
 host-suffix,8xf1.cn,direct
 host-suffix,8zhw.cn,direct
 host-suffix,9-s.cn,direct
-host-suffix,900.la,direct
 host-suffix,900cha.com,direct
 host-suffix,90cc.cn,direct
 host-suffix,90kuai.net,direct

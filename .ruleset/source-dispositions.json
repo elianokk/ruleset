@@ -543,7 +543,7 @@
   },
   {
     "source_tag": "aliyun",
-    "upstream_records": 89,
+    "upstream_records": 90,
     "categories": [],
     "output_names": [
       "Aliyun"
@@ -552,7 +552,7 @@
   },
   {
     "source_tag": "aliyun-drive",
-    "upstream_records": 6,
+    "upstream_records": 5,
     "categories": [],
     "output_names": [
       "aliyun-drive"
@@ -1975,7 +1975,7 @@
   },
   {
     "source_tag": "category-ads",
-    "upstream_records": 106,
+    "upstream_records": 104,
     "categories": [],
     "output_names": [],
     "disposition": "container-or-out-of-scope"
@@ -2003,7 +2003,7 @@
   },
   {
     "source_tag": "category-ai-!cn",
-    "upstream_records": 62,
+    "upstream_records": 63,
     "categories": [],
     "output_names": [],
     "disposition": "category-container-expanded"
@@ -2409,7 +2409,7 @@
   },
   {
     "source_tag": "category-httpdns-cn",
-    "upstream_records": 50,
+    "upstream_records": 49,
     "categories": [],
     "output_names": [],
     "disposition": "container-or-out-of-scope"
@@ -2763,7 +2763,7 @@
   },
   {
     "source_tag": "category-telemetry",
-    "upstream_records": 0,
+    "upstream_records": 2,
     "categories": [],
     "output_names": [],
     "disposition": "container-or-out-of-scope"
@@ -5374,7 +5374,7 @@
   },
   {
     "source_tag": "geolocation-cn",
-    "upstream_records": 1759,
+    "upstream_records": 1758,
     "categories": [],
     "output_names": [],
     "disposition": "geolocation-container-expanded"
@@ -5621,7 +5621,7 @@
   },
   {
     "source_tag": "google",
-    "upstream_records": 644,
+    "upstream_records": 645,
     "categories": [
       "Brand Bundles"
     ],
@@ -14099,7 +14099,7 @@
   },
   {
     "source_tag": "youtube",
-    "upstream_records": 178,
+    "upstream_records": 179,
     "categories": [
       "Media Intl"
     ],

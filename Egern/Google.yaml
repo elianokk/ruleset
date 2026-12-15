@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 1213
+# Updated: 2026/12/15
+# Rule Count: 1214
 
 domain_set:
   - apps5.oingo.com
@@ -645,6 +645,7 @@ domain_suffix_set:
   - xplr.co
   - youtu.be
   - youtube
+  - youtube-3rd-party.com
   - youtube-nocookie.com
   - youtube.ae
   - youtube.al

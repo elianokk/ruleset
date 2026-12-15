@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 53603
+# Rule Count: 53602
 
 domain_set:
   - 21vbc.com
@@ -2408,7 +2408,6 @@ domain_suffix_set:
   - 8xf1.cn
   - 8zhw.cn
   - 9-s.cn
-  - 900.la
   - 900cha.com
   - 90cc.cn
   - 90kuai.net

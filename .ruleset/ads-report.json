@@ -1,13 +1,13 @@
 {
-  "input_rules": 4525,
+  "input_rules": 4528,
   "input_types": {
-    "DOMAIN": 3576,
+    "DOMAIN": 3579,
     "DOMAIN-SUFFIX": 944,
     "DOMAIN-KEYWORD": 0,
     "DOMAIN-WILDCARD": 4,
     "DOMAIN-REGEX": 1
   },
-  "removed_from_other_rulesets": 454,
+  "removed_from_other_rulesets": 452,
   "affected_rulesets": 37,
   "removed_by_ruleset": {
     "AI Intl": {
@@ -42,13 +42,13 @@
     },
     "China": {
       "exact": 0,
-      "suffix": 127,
-      "total": 127
+      "suffix": 126,
+      "total": 126
     },
     "China-Native": {
       "exact": 0,
-      "suffix": 127,
-      "total": 127
+      "suffix": 126,
+      "total": 126
     },
     "Crypto": {
       "exact": 2,
@@ -196,7 +196,7 @@
       "total": 2
     }
   },
-  "domain_rules": 4520,
+  "domain_rules": 4523,
   "empty_rulesets": [],
   "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
   "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
@@ -949,10 +949,10 @@
       "t.co",
       "target.microsoft.com"
     ],
-    "already_covered": 156,
+    "already_covered": 153,
     "protected": [],
     "covered": 3568,
-    "net_new": 3412
+    "net_new": 3415
   },
   "source_attribute": "@ads",
   "upstream_raw_records": 845,
@@ -966,39 +966,39 @@
       "unrepresented": [],
       "primary": "Ads.yaml",
       "domain_only": "Ads.mrs",
-      "mrs_domain_rules": 4520,
+      "mrs_domain_rules": 4523,
       "additional_rules": 5,
-      "total": 4525
+      "total": 4528
     },
     "Stash": {
       "unrepresented": [],
       "primary": "Ads.yaml",
       "domain_only": "Ads.mrs",
-      "mrs_domain_rules": 4520,
+      "mrs_domain_rules": 4523,
       "additional_rules": 5,
-      "total": 4525
+      "total": 4528
     },
     "Surge": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
-      "total": 4524
+      "total": 4527
     },
     "Loon": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
-      "total": 4524
+      "total": 4527
     },
     "Quantumult-X": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
-      "total": 4524
+      "total": 4527
     },
     "Egern": {
       "unrepresented": [],
-      "total": 4525
+      "total": 4528
     },
     "Shadowrocket": {
       "unrepresented": [
@@ -1008,11 +1008,11 @@
         "DOMAIN-WILDCARD,*pangolin.snssdk.com",
         "DOMAIN-WILDCARD,*video-cn.snssdk.com"
       ],
-      "total": 4520
+      "total": 4523
     },
     "sing-box": {
       "unrepresented": [],
-      "total": 4525
+      "total": 4528
     }
   }
 }

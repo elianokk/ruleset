@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 243
+# Updated: 2026/12/15
+# Rule Count: 245
 
 DOMAIN,analytics-stage.wildberries.ru
 DOMAIN,analytics.mobile.yandex.net
@@ -71,6 +71,7 @@ DOMAIN,tracing-http.megamarket.tech
 DOMAIN,update.crashlytics.com
 DOMAIN,web-analytics.wildberries.ru
 DOMAIN,wlog.kuaishou.com
+DOMAIN-SUFFIX,51.la
 DOMAIN-SUFFIX,adash-c.m.taobao.com
 DOMAIN-SUFFIX,adash-c.ut.taobao.com
 DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com
@@ -157,6 +158,7 @@ DOMAIN-SUFFIX,extlog.snssdk.com
 DOMAIN-SUFFIX,fclog.baidu.com
 DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
 DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
+DOMAIN-SUFFIX,flurry.com
 DOMAIN-SUFFIX,gs.amplitude.com
 DOMAIN-SUFFIX,gs.eu.amplitude.com
 DOMAIN-SUFFIX,h-adashx.ut.ele.me

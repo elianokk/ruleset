@@ -1,8 +1,8 @@
 {
   "input_rules": 1617,
   "input_types": {
-    "DOMAIN": 1429,
-    "DOMAIN-SUFFIX": 188,
+    "DOMAIN": 1427,
+    "DOMAIN-SUFFIX": 190,
     "DOMAIN-KEYWORD": 0,
     "DOMAIN-WILDCARD": 0,
     "DOMAIN-REGEX": 0

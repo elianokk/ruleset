@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
+# Updated: 2026/12/15
 # Rule Count: 1617
 
 DOMAIN,24log.com
@@ -8,7 +8,6 @@ DOMAIN,24pm-affiliation.com
 DOMAIN,2linkpath.com
 DOMAIN,2znp09oa.com
 DOMAIN,4jnzhl0d0.com
-DOMAIN,51.la
 DOMAIN,77tracking.com
 DOMAIN,7cnq.net
 DOMAIN,82o9v830.com
@@ -1036,7 +1035,6 @@ DOMAIN,scissorsstatement.com
 DOMAIN,screechingfurniture.com
 DOMAIN,screechingstocking.com
 DOMAIN,screechingstove.com
-DOMAIN,sdk.51.la
 DOMAIN,secretnot.com
 DOMAIN,secretspiders.com
 DOMAIN,securemetrics.apple.com
@@ -1432,6 +1430,7 @@ DOMAIN,zion-telemetry.api.cnn.io
 DOMAIN,zippingcare.com
 DOMAIN,zlp6s.pw
 DOMAIN,zonewedgeshaft.com
+DOMAIN-SUFFIX,51.la
 DOMAIN-SUFFIX,adash-c.m.taobao.com
 DOMAIN-SUFFIX,adash-c.ut.taobao.com
 DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com
@@ -1523,6 +1522,7 @@ DOMAIN-SUFFIX,extlog.snssdk.com
 DOMAIN-SUFFIX,fclog.baidu.com
 DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
 DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
+DOMAIN-SUFFIX,flurry.com
 DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,gs.amplitude.com
 DOMAIN-SUFFIX,gs.eu.amplitude.com

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 1213
+# Updated: 2026/12/15
+# Rule Count: 1214
 
 host,apps5.oingo.com,proxy
 host,avail.googleflights.net,proxy
@@ -642,6 +642,7 @@ host-suffix,xn--qcka1pmc,proxy
 host-suffix,xplr.co,proxy
 host-suffix,youtu.be,proxy
 host-suffix,youtube,proxy
+host-suffix,youtube-3rd-party.com,proxy
 host-suffix,youtube-nocookie.com,proxy
 host-suffix,youtube.ae,proxy
 host-suffix,youtube.al,proxy

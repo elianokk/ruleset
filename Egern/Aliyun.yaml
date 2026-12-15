@@ -1,12 +1,13 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 63
+# Updated: 2026/12/15
+# Rule Count: 64
 
 domain_suffix_set:
   - alibabadns.com
   - alicdn.com
   - alicloudapi.com
+  - alicloudccp.com
   - alidayu.com
   - alidns.com
   - aligfwaf.com

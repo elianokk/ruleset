@@ -1,13 +1,13 @@
 {
-  "input_rules": 243,
+  "input_rules": 245,
   "input_types": {
     "DOMAIN": 68,
-    "DOMAIN-SUFFIX": 175,
+    "DOMAIN-SUFFIX": 177,
     "DOMAIN-KEYWORD": 0,
     "DOMAIN-WILDCARD": 0,
     "DOMAIN-REGEX": 0
   },
-  "removed_from_other_rulesets": 37,
+  "removed_from_other_rulesets": 39,
   "affected_rulesets": 19,
   "removed_by_ruleset": {
     "AI Intl": {
@@ -37,13 +37,13 @@
     },
     "China": {
       "exact": 0,
-      "suffix": 6,
-      "total": 6
+      "suffix": 7,
+      "total": 7
     },
     "China-Native": {
       "exact": 0,
-      "suffix": 5,
-      "total": 5
+      "suffix": 6,
+      "total": 6
     },
     "Cloudflare": {
       "exact": 0,
@@ -106,7 +106,7 @@
       "total": 1
     }
   },
-  "domain_rules": 243,
+  "domain_rules": 245,
   "empty_rulesets": [],
   "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
   "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
@@ -123,41 +123,41 @@
       "unrepresented": [],
       "primary": "Telemetry.mrs",
       "domain_only": "Telemetry.mrs",
-      "mrs_domain_rules": 243,
+      "mrs_domain_rules": 245,
       "additional_rules": 0,
-      "total": 243
+      "total": 245
     },
     "Stash": {
       "unrepresented": [],
       "primary": "Telemetry.mrs",
       "domain_only": "Telemetry.mrs",
-      "mrs_domain_rules": 243,
+      "mrs_domain_rules": 245,
       "additional_rules": 0,
-      "total": 243
+      "total": 245
     },
     "Surge": {
       "unrepresented": [],
-      "total": 243
+      "total": 245
     },
     "Loon": {
       "unrepresented": [],
-      "total": 243
+      "total": 245
     },
     "Quantumult-X": {
       "unrepresented": [],
-      "total": 243
+      "total": 245
     },
     "Egern": {
       "unrepresented": [],
-      "total": 243
+      "total": 245
     },
     "Shadowrocket": {
       "unrepresented": [],
-      "total": 243
+      "total": 245
     },
     "sing-box": {
       "unrepresented": [],
-      "total": 243
+      "total": 245
     }
   }
 }

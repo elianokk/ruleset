@@ -3,11 +3,11 @@
   "clients": 8,
   "brands": 62,
   "products": 138,
-  "v2fly": "de0da556efcedcde5a4f8e8499207418de689981",
+  "v2fly": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
   "loyalsoldier": "202612142204",
   "lifecycle": {
     "date": "2026-12-15",
-    "temporary_records": 48537,
+    "temporary_records": 48543,
     "dead_records": 0,
     "backlog": 0
   },
@@ -8845,9 +8845,9 @@
       },
       "GEOLOCATION-CN": {
         "status": "partial",
-        "covered": 5571,
+        "covered": 5570,
         "total": 5576,
-        "routed": 5543,
+        "routed": 5542,
         "blocker_only": 28
       },
       "GETTYIMAGES": {
@@ -11368,7 +11368,7 @@
       "blocked": 260,
       "regional": 327,
       "open": 228,
-      "managed": 134,
+      "managed": 135,
       "narrower": 294,
       "other": 350,
       "pattern": 22,
@@ -11521,6 +11521,7 @@
           "suffix:oss-us-west-1.aliyuncs.com"
         ]
       },
+      "ALIYUN-DRIVE": {},
       "AMAZON": {
         "pattern": [
           "regexp:.+\\.awsdns-[0-9][0-9]\\.(co\\.uk|com|net|org)$",
@@ -15036,8 +15037,8 @@
         "total": 89
       },
       "ALIYUN-DRIVE": {
-        "status": "full",
-        "covered": 6,
+        "status": "partial",
+        "covered": 5,
         "total": 6
       },
       "AMAP": {
@@ -19467,8 +19468,8 @@
       }
     },
     "same_name_counts": {
-      "full": 755,
-      "partial": 167,
+      "full": 754,
+      "partial": 168,
       "narrower": 5
     },
     "blocker_only": 1736

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 243
+# Updated: 2026/12/15
+# Rule Count: 245
 
 domain_set:
   - analytics-stage.wildberries.ru
@@ -74,6 +74,7 @@ domain_set:
   - wlog.kuaishou.com
 
 domain_suffix_set:
+  - 51.la
   - adash-c.m.taobao.com
   - adash-c.ut.taobao.com
   - adash-emas.cn-hangzhou.aliyuncs.com
@@ -160,6 +161,7 @@ domain_suffix_set:
   - fclog.baidu.com
   - ffbbbdc6d3c353211fe2ba39c9f744cd.com
   - ffe390afd658c19dcbf707e0597b846d.de
+  - flurry.com
   - gs.amplitude.com
   - gs.eu.amplitude.com
   - h-adashx.ut.ele.me

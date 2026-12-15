@@ -1,9 +1,8 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 6
+# Updated: 2026/12/15
+# Rule Count: 5
 
-host-suffix,alicloudccp.com,direct
 host-suffix,alipan.com,direct
 host-suffix,aliyundrive.cloud,direct
 host-suffix,aliyundrive.com,direct

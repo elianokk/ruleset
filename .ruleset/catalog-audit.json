@@ -334,6 +334,13 @@
           "evidence": [
             "category-ai-!cn:46"
           ]
+        },
+        {
+          "kind": "suffix",
+          "value": "undetectable.ai",
+          "evidence": [
+            "category-ai-!cn:101"
+          ]
         }
       ]
     },

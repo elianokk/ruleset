@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 243
+# Updated: 2026/12/15
+# Rule Count: 245
 
 host,analytics-stage.wildberries.ru,reject
 host,analytics.mobile.yandex.net,reject
@@ -71,6 +71,7 @@ host,tracing-http.megamarket.tech,reject
 host,update.crashlytics.com,reject
 host,web-analytics.wildberries.ru,reject
 host,wlog.kuaishou.com,reject
+host-suffix,51.la,reject
 host-suffix,adash-c.m.taobao.com,reject
 host-suffix,adash-c.ut.taobao.com,reject
 host-suffix,adash-emas.cn-hangzhou.aliyuncs.com,reject
@@ -157,6 +158,7 @@ host-suffix,extlog.snssdk.com,reject
 host-suffix,fclog.baidu.com,reject
 host-suffix,ffbbbdc6d3c353211fe2ba39c9f744cd.com,reject
 host-suffix,ffe390afd658c19dcbf707e0597b846d.de,reject
+host-suffix,flurry.com,reject
 host-suffix,gs.amplitude.com,reject
 host-suffix,gs.eu.amplitude.com,reject
 host-suffix,h-adashx.ut.ele.me,reject

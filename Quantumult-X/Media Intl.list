@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 1007
+# Rule Count: 1008
 
 host,abematv.akamaized.net,proxy
 host,agb9r0ad.qllfkl.com,proxy
@@ -831,6 +831,7 @@ host-suffix,youkuplay.com,proxy
 host-suffix,yourfantasybeginsnow.com,proxy
 host-suffix,youtu.be,proxy
 host-suffix,youtube,proxy
+host-suffix,youtube-3rd-party.com,proxy
 host-suffix,youtube-nocookie.com,proxy
 host-suffix,youtube-ui.l.google.com,proxy
 host-suffix,youtube.ae,proxy

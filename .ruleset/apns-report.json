@@ -1,9 +1,9 @@
 {
   "source_rules": 13,
   "counts": {
-    "IP-CIDR6": 4,
     "DOMAIN-KEYWORD": 0,
     "IP-CIDR": 5,
+    "IP-CIDR6": 4,
     "DOMAIN": 1,
     "DOMAIN-SUFFIX": 3
   },

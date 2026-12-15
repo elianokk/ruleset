@@ -5,7 +5,7 @@
     "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612142204/geosite.dat",
     "sha256": "338ee3a952623c7e8d62e59ee1076bb43f645a124fac749a8e0e66d8687ba196"
   },
-  "v2fly_commit": "de0da556efcedcde5a4f8e8499207418de689981",
+  "v2fly_commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
   "scope": "Coverage by exact/suffix. Keyword and regex compared literally. Review only, no auto-merge.",
   "release_changes": {
     "baseline": "202612132204",
@@ -653,12 +653,12 @@
   "comparisons": {
     "CHINA": {
       "upstream": "CN",
-      "local_records": 48157,
+      "local_records": 48156,
       "upstream_records": 108615,
-      "upstream_only": 95296,
+      "upstream_only": 95297,
       "upstream_decisions": {
-        "already_in_ads": 104,
-        "review_only": 94604,
+        "already_in_ads": 103,
+        "review_only": 94606,
         "review_region_conflict": 588
       },
       "local_only": 19232,
@@ -668,12 +668,12 @@
     },
     "ADS": {
       "upstream": "CATEGORY-ADS-ALL",
-      "local_records": 4525,
+      "local_records": 4528,
       "upstream_records": 214969,
       "upstream_only": 214502,
       "upstream_decisions": {
-        "review_direct_conflict": 886,
-        "review_only": 213616
+        "review_direct_conflict": 885,
+        "review_only": 213617
       },
       "local_only": 678,
       "local_decisions": {
@@ -682,29 +682,31 @@
     },
     "AI-INTL": {
       "upstream": "CATEGORY-AI-!CN",
-      "local_records": 392,
+      "local_records": 393,
       "upstream_records": 239,
       "upstream_only": 15,
       "upstream_decisions": {
         "already_in_ads": 6,
         "review_only": 9
       },
-      "local_only": 168,
+      "local_only": 169,
       "local_decisions": {
-        "retain_local": 168
+        "retain_local": 169
       }
     },
     "GOOGLE": {
       "upstream": "GOOGLE",
-      "local_records": 805,
+      "local_records": 806,
       "upstream_records": 1088,
       "upstream_only": 73,
       "upstream_decisions": {
         "already_in_ads": 70,
         "review_only": 3
       },
-      "local_only": 0,
-      "local_decisions": {}
+      "local_only": 1,
+      "local_decisions": {
+        "retain_local": 1
+      }
     },
     "APPLE": {
       "upstream": "APPLE",
@@ -1339,7 +1341,7 @@
     },
     "ADS": {
       "!cn": 3,
-      "ads": 744,
+      "ads": 745,
       "telemetry": 198
     },
     "AI-INTL": {
@@ -1425,7 +1427,7 @@
     },
     "CATEGORY-ADS-ALL": {
       "!cn": 3,
-      "ads": 744,
+      "ads": 745,
       "telemetry": 198
     },
     "CATEGORY-AI-!CN": {
@@ -1777,5 +1779,5 @@
     }
   },
   "details": "geosite-differences.tsv.gz",
-  "tsv_sha256": "09a979897c49f1ebde966c3cc1934da54d5d2f14d2c3f842ccf42738787e4adc"
+  "tsv_sha256": "45943fa5e937f5e3c0edc98ecd34e452785c3e1c3ba323a77b232cf220672a8a"
 }

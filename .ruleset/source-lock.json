@@ -1,8 +1,8 @@
 {
   "primary": {
     "repository": "v2fly/domain-list-community",
-    "commit": "de0da556efcedcde5a4f8e8499207418de689981",
-    "archive_sha256": "247357ffba8c798624c0783bc3646ddc6f844081161da8fa04d0f5eb74702aca",
+    "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+    "archive_sha256": "8535a3064876ca9f257cd1f5724e10b000f7b73ac043834ec23e607253bcac70",
     "role": "classification-and-discovery",
     "lineage_group": "v2fly_family",
     "traceable": true
@@ -10,8 +10,8 @@
   "discovery_sources": {
     "v2fly": {
       "mode": "fresh",
-      "commit": "de0da556efcedcde5a4f8e8499207418de689981",
-      "changed": false
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "changed": true
     },
     "agh": {
       "mode": "cached",
@@ -491,14 +491,14 @@
       ]
     },
     "classification": "rebuilt",
-    "manual_review_decisions": 21,
+    "manual_review_decisions": 23,
     "event": "push",
-    "run_id": "49431390263",
+    "run_id": "49474858060",
     "run_attempt": "1",
     "new_category_tags": [],
     "dnsmasq": {
       "mode": "fresh",
-      "coverage_missing": 94700,
+      "coverage_missing": 94683,
       "domains": 107832,
       "sha256": "446b9989e451ed1ca9c3d5d78cb8bc7081aa594cd8c255ec4c53c066bbd50582",
       "role": "DNS-only policies and difference report",
@@ -528,8 +528,8 @@
       "common_named_files": 1436,
       "only_in_v2fly_count": 0,
       "only_in_metacube_count": 374,
-      "content_mismatch_count": 86,
-      "candidate_count": 484,
+      "content_mismatch_count": 92,
+      "candidate_count": 490,
       "report": ".ruleset/metacube-diff.json"
     },
     "new_service_candidates": 0

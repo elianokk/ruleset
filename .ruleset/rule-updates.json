@@ -90,8 +90,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "AI Intl": {
-      "sha256": "9bcb3b3308b2841f584d32d34871fd99d478f9f873ea6c8e367a5a93447189e2",
-      "updated_at_utc": "2026-12-14T13:02:56.268069+00:00"
+      "sha256": "141dec2b1aa2ea02db54c833a515d8bcca70bbe4802025f03a0ea1136795e90f",
+      "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
     },
     "AJ Bell": {
       "sha256": "20a777a5f810b210bc6b3d3d684d462f019c781f3a4dfb2772a718697dca2dc6",
@@ -266,8 +266,8 @@
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Aliyun": {
-      "sha256": "d0507c10dc4da14206179847ae77011622a2af79f88dce3589597572a0cb0411",
-      "updated_at_utc": "2026-12-11T06:07:40+00:00"
+      "sha256": "69f5b32daadb25a36616baba9dbcdaa7a2e6d501ebdd1229e38e6bd9286b51d8",
+      "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
     },
     "Ally Bank US": {
       "sha256": "a17b66051402d949cf77c94dd286d6bccda16e231502a09237af788f6cdd245c",
@@ -970,8 +970,8 @@
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
     "China": {
-      "sha256": "5e42298c1dfda9f4e8bf0191dc73509c460b762b8b7476d22923fef64aa156db",
-      "updated_at_utc": "2026-12-15T04:19:20.779148+00:00"
+      "sha256": "7353be9bbca6ee47e0a4d1c49405d79f66654ce012ea3b5654b3ccbd7f340f9a",
+      "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
     },
     "China Construction Bank": {
       "sha256": "2639ec92dfcb19cecd49e2c8a158f08d8f6f2bd497baa637f0b1d6d9a2670f39",
@@ -994,8 +994,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "China-Native": {
-      "sha256": "c3568f97e71a90d7320eafd187593c3be82b7d450e32889e30573716bf753fe3",
-      "updated_at_utc": "2026-12-14T17:07:39.792122+00:00"
+      "sha256": "0b37fad652ef7cf12a4037ac4a42c54b024e7d2e234c300f081e2220ca6acdbb",
+      "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
     },
     "Chip": {
       "sha256": "78c2eae3cec4c7387fdf745c94b302e6975572bfbb9915fe0bb65e349701e46c",
@@ -1938,8 +1938,8 @@
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Google": {
-      "sha256": "756719e2aa8df7673e14e83bfc61cc05e8d498392a5941cca9629254b4f512cc",
-      "updated_at_utc": "2026-12-14T13:02:56.268069+00:00"
+      "sha256": "b14cf37ee8d70977283821f2c1063b2dd077d67811f22965a44bdb24906b4aad",
+      "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
     },
     "Google AI": {
       "sha256": "d7b80237f3c3d763e0ea0d46b3af442126971a046f8474cb0bb8588727904df3",
@@ -2818,8 +2818,8 @@
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Media Intl": {
-      "sha256": "ad9d844b2ef68a1b104c0716b5aeb67b79cf3a34bd80a2452ec61a32963be928",
-      "updated_at_utc": "2026-12-15T00:22:58.706329+00:00"
+      "sha256": "0b4bb17003a6dfc2b26a319440754d383cc9e782948efba40d91eb03235cd3ba",
+      "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
     },
     "Mediachinesegroup": {
       "sha256": "adb6f8a214b5174a2ac896d88248e4e39cd59c45fbb25f0f0434eab9e53b9cc8",
@@ -5046,8 +5046,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "YouTube": {
-      "sha256": "10721aeed141decb3ead157a87ff5b62ffc7c9854350c8a88dfb3f3daf292de1",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "sha256": "e7783726a13bf66b52fc1bf3a321ac6aae6a805ec27346d952a1ba95da1b76f4",
+      "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
     },
     "YouTube Music": {
       "sha256": "7a25f830274dade69d7282042920b60429a3f420fd534ea12fcba2a62f143fc7",
@@ -5182,8 +5182,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "aliyun-drive": {
-      "sha256": "fcd2a148c823e927a0903283083e2a5033c66558d4c54d4ee2fcbe565e215a89",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "sha256": "e56282f97249b42581f618b75fe6792900ba68ca4fc099b713991a53bb1e5094",
+      "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
     },
     "amap": {
       "sha256": "3107413ee9824d901154e575abd2396bd74be38a5a3fec2fc3d2d23951a8bb3b",
@@ -6258,8 +6258,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Ads": {
-      "sha256": "9e1900607be3ded687076b6e0c1714a00c0f7ecdba0b911370e37aec67ca7b6f",
-      "updated_at_utc": "2026-12-14T08:40:40.901448+00:00"
+      "sha256": "94ae7d2a979d24f605b31b970aa1886f500510d1fecdf4795f118d3259498e52",
+      "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
     },
     "Trackers": {
       "sha256": "884c7d3043bfeb9828b71fa8f3e711a76fcf5176ad8bac38ba8b9f805e435f22",
@@ -6270,8 +6270,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Telemetry": {
-      "sha256": "e7f30dbf991f1306040695ddf1f94055ffbd539811a9a5a62a508e8cc96f928f",
-      "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+      "sha256": "08f08a58a513de0d5884febfb7f085cf072194e1efe8f8edf2e4e079a2b4cd61",
+      "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
     },
     "WinSpy": {
       "sha256": "972274dc523302f57438397ab78d268a724cfe656ba4556254d8c6274c7fe023",
@@ -6286,8 +6286,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Privacy": {
-      "sha256": "ccb988f1ae2597e1bc6de0830189318a650b872c99511c01186424484cf1e732",
-      "updated_at_utc": "2026-12-14T08:40:40.901448+00:00"
+      "sha256": "189720485b07519092cddd86c411219d0e622bf6d4f58129f4ebc9f732f47a2f",
+      "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
     },
     "Alibaba AI Intl": {
       "sha256": "28a777d01583621ed8505efa745459948be5cf7664e21c68c73b1c40943a7a06",

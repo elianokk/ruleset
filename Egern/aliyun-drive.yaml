@@ -1,10 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 6
+# Updated: 2026/12/15
+# Rule Count: 5
 
 domain_suffix_set:
-  - alicloudccp.com
   - alipan.com
   - aliyundrive.cloud
   - aliyundrive.com

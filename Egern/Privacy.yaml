@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
+# Updated: 2026/12/15
 # Rule Count: 1617
 
 domain_set:
@@ -9,7 +9,6 @@ domain_set:
   - 2linkpath.com
   - 2znp09oa.com
   - 4jnzhl0d0.com
-  - 51.la
   - 77tracking.com
   - 7cnq.net
   - 82o9v830.com
@@ -1037,7 +1036,6 @@ domain_set:
   - screechingfurniture.com
   - screechingstocking.com
   - screechingstove.com
-  - sdk.51.la
   - secretnot.com
   - secretspiders.com
   - securemetrics.apple.com
@@ -1435,6 +1433,7 @@ domain_set:
   - zonewedgeshaft.com
 
 domain_suffix_set:
+  - 51.la
   - adash-c.m.taobao.com
   - adash-c.ut.taobao.com
   - adash-emas.cn-hangzhou.aliyuncs.com
@@ -1526,6 +1525,7 @@ domain_suffix_set:
   - fclog.baidu.com
   - ffbbbdc6d3c353211fe2ba39c9f744cd.com
   - ffe390afd658c19dcbf707e0597b846d.de
+  - flurry.com
   - google-analytics.com
   - gs.amplitude.com
   - gs.eu.amplitude.com

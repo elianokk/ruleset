@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 4524
+# Updated: 2026/12/15
+# Rule Count: 4527
 
 host,1-1ads.com,reject
 host,101com.com,reject
@@ -29,6 +29,7 @@ host,4dex.io,reject
 host,4info.com,reject
 host,4jnzhl0d0.com,reject
 host,50websads.com,reject
+host,51.la,reject
 host,518ad.com,reject
 host,6sc.co,reject
 host,777partner.com,reject
@@ -1976,6 +1977,7 @@ host,joyoussurprise.com,reject
 host,js-api.otherlevels.com,reject
 host,js-tags.otherlevels.com,reject
 host,js.iterable.com,reject
+host,js.users.51.la,reject
 host,jsecoin.com,reject
 host,jsrdn.com,reject
 host,jubilantglimmer.com,reject
@@ -2840,6 +2842,7 @@ host,screechingfurniture.com,reject
 host,screechingstocking.com,reject
 host,screechingstove.com,reject
 host,scrubswim.com,reject
+host,sdk.51.la,reject
 host,seadform.net,reject
 host,searchmarketing.com,reject
 host,searchramp.com,reject
@@ -3583,7 +3586,6 @@ host-suffix,1a-1791.com,reject
 host-suffix,1rx.io,reject
 host-suffix,2mdn-cn.net,reject
 host-suffix,2mdn.net,reject
-host-suffix,51.la,reject
 host-suffix,7box.vip,reject
 host-suffix,a.adtng.com,reject
 host-suffix,a.alimama.cn,reject
@@ -3948,6 +3950,7 @@ host-suffix,dotserver.douyucdn.cn,reject
 host-suffix,doubleclick-cn.net,reject
 host-suffix,doubleclick.cn,reject
 host-suffix,doubleclick.com,reject
+host-suffix,doubleclick.ne.jp,reject
 host-suffix,drmcmm.baidu.com,reject
 host-suffix,dsp.adfarm1.adition.com,reject
 host-suffix,dt.dbankcloud.ru,reject

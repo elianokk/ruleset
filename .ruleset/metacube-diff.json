@@ -499,7 +499,7 @@
     "zhihu@telemetry",
     "zuoyebang@ads"
   ],
-  "content_mismatch_count": 86,
+  "content_mismatch_count": 92,
   "content_mismatches": [
     {
       "kind": "service",
@@ -519,10 +519,42 @@
     },
     {
       "kind": "service",
+      "name": "aliyun",
+      "v2fly_rules": 90,
+      "metacube_rules": 89,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "alicloudccp.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "aliyun-drive",
+      "v2fly_rules": 5,
+      "metacube_rules": 6,
+      "missing_in_metacube": 0,
+      "only_in_metacube": 1,
+      "missing_preview": [],
+      "metacube_only_preview": [
+        [
+          "domain",
+          "alicloudccp.com"
+        ]
+      ],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
       "name": "alphabet",
-      "v2fly_rules": 1144,
+      "v2fly_rules": 1146,
       "metacube_rules": 1095,
-      "missing_in_metacube": 49,
+      "missing_in_metacube": 51,
       "only_in_metacube": 0,
       "missing_preview": [
         [
@@ -872,9 +904,9 @@
     {
       "kind": "service",
       "name": "google",
-      "v2fly_rules": 1134,
+      "v2fly_rules": 1136,
       "metacube_rules": 1085,
-      "missing_in_metacube": 49,
+      "missing_in_metacube": 51,
       "only_in_metacube": 0,
       "missing_preview": [
         [
@@ -1291,8 +1323,8 @@
       "only_in_metacube": 0,
       "missing_preview": [
         [
-          "regexp",
-          "^(.+\\.)*zh\\.okaapps\\.com$"
+          "domain",
+          "zh.okaapps.com"
         ]
       ],
       "metacube_only_preview": [],
@@ -1680,64 +1712,123 @@
       "unsupported_records": []
     },
     {
-      "kind": "category",
-      "name": "category-ads",
-      "v2fly_rules": 858,
-      "metacube_rules": 857,
+      "kind": "service",
+      "name": "youtube",
+      "v2fly_rules": 179,
+      "metacube_rules": 178,
       "missing_in_metacube": 1,
       "only_in_metacube": 0,
       "missing_preview": [
+        [
+          "domain",
+          "youtube-3rd-party.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-ads",
+      "v2fly_rules": 857,
+      "metacube_rules": 857,
+      "missing_in_metacube": 2,
+      "only_in_metacube": 2,
+      "missing_preview": [
+        [
+          "domain",
+          "doubleclick.ne.jp"
+        ],
         [
           "regexp",
           "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
         ]
       ],
-      "metacube_only_preview": [],
+      "metacube_only_preview": [
+        [
+          "domain",
+          "51.la"
+        ],
+        [
+          "domain",
+          "data.flurry.com"
+        ]
+      ],
       "unsupported_records": []
     },
     {
       "kind": "category",
       "name": "category-ads-all",
-      "v2fly_rules": 918,
+      "v2fly_rules": 917,
       "metacube_rules": 917,
-      "missing_in_metacube": 1,
-      "only_in_metacube": 0,
+      "missing_in_metacube": 2,
+      "only_in_metacube": 2,
       "missing_preview": [
+        [
+          "domain",
+          "doubleclick.ne.jp"
+        ],
         [
           "regexp",
           "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
         ]
       ],
-      "metacube_only_preview": [],
+      "metacube_only_preview": [
+        [
+          "domain",
+          "51.la"
+        ],
+        [
+          "domain",
+          "data.flurry.com"
+        ]
+      ],
       "unsupported_records": []
     },
     {
       "kind": "category",
       "name": "category-ads-and-telemetry",
-      "v2fly_rules": 899,
+      "v2fly_rules": 900,
       "metacube_rules": 898,
-      "missing_in_metacube": 1,
-      "only_in_metacube": 0,
+      "missing_in_metacube": 3,
+      "only_in_metacube": 1,
       "missing_preview": [
+        [
+          "domain",
+          "doubleclick.ne.jp"
+        ],
+        [
+          "domain",
+          "flurry.com"
+        ],
         [
           "regexp",
           "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
         ]
       ],
-      "metacube_only_preview": [],
+      "metacube_only_preview": [
+        [
+          "domain",
+          "data.flurry.com"
+        ]
+      ],
       "unsupported_records": []
     },
     {
       "kind": "category",
       "name": "category-ai-!cn",
-      "v2fly_rules": 239,
+      "v2fly_rules": 240,
       "metacube_rules": 237,
-      "missing_in_metacube": 2,
+      "missing_in_metacube": 3,
       "only_in_metacube": 0,
       "missing_preview": [
         [
           "domain",
           "g.ai"
+        ],
+        [
+          "domain",
+          "undetectable.ai"
         ],
         [
           "regexp",
@@ -1750,14 +1841,18 @@
     {
       "kind": "category",
       "name": "category-ai-chat-!cn",
-      "v2fly_rules": 239,
+      "v2fly_rules": 240,
       "metacube_rules": 237,
-      "missing_in_metacube": 2,
+      "missing_in_metacube": 3,
       "only_in_metacube": 0,
       "missing_preview": [
         [
           "domain",
           "g.ai"
+        ],
+        [
+          "domain",
+          "undetectable.ai"
         ],
         [
           "regexp",
@@ -1854,9 +1949,9 @@
     {
       "kind": "category",
       "name": "category-companies",
-      "v2fly_rules": 8694,
+      "v2fly_rules": 8696,
       "metacube_rules": 8568,
-      "missing_in_metacube": 129,
+      "missing_in_metacube": 131,
       "only_in_metacube": 3,
       "missing_preview": [
         [
@@ -2068,9 +2163,9 @@
     {
       "kind": "category",
       "name": "category-entertainment",
-      "v2fly_rules": 2183,
+      "v2fly_rules": 2184,
       "metacube_rules": 2165,
-      "missing_in_metacube": 18,
+      "missing_in_metacube": 19,
       "only_in_metacube": 0,
       "missing_preview": [
         [
@@ -2303,6 +2398,22 @@
     },
     {
       "kind": "category",
+      "name": "category-httpdns-cn",
+      "v2fly_rules": 49,
+      "metacube_rules": 50,
+      "missing_in_metacube": 0,
+      "only_in_metacube": 1,
+      "missing_preview": [],
+      "metacube_only_preview": [
+        [
+          "domain",
+          "kuaishou.httpdns.pro"
+        ]
+      ],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
       "name": "category-ip-geo-detect",
       "v2fly_rules": 1704,
       "metacube_rules": 1703,
@@ -2458,6 +2569,22 @@
         [
           "domain",
           "sharepointonline.com"
+        ]
+      ],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-netdisk-cn",
+      "v2fly_rules": 90,
+      "metacube_rules": 91,
+      "missing_in_metacube": 0,
+      "only_in_metacube": 1,
+      "missing_preview": [],
+      "metacube_only_preview": [
+        [
+          "domain",
+          "alicloudccp.com"
         ]
       ],
       "unsupported_records": []
@@ -2788,6 +2915,26 @@
     },
     {
       "kind": "category",
+      "name": "category-telemetry",
+      "v2fly_rules": 241,
+      "metacube_rules": 239,
+      "missing_in_metacube": 2,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "51.la"
+        ],
+        [
+          "domain",
+          "flurry.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
       "name": "category-tm",
       "v2fly_rules": 73,
       "metacube_rules": 72,
@@ -2803,6 +2950,6 @@
       "unsupported_records": []
     }
   ],
-  "candidate_count": 484,
+  "candidate_count": 490,
   "candidate_file": ".ruleset/metacube-candidates.jsonl"
 }

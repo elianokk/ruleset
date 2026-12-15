@@ -1564,7 +1564,7 @@
       ]
     ]
   },
-  "raw_records": 41541,
+  "raw_records": 41542,
   "parse_errors": [],
   "category_files_scanned": [
     "category-acg",
@@ -4215,8 +4215,8 @@
       "requested_name": "YouTube",
       "output_name": "YouTube",
       "status": "generated",
-      "upstream_records": 177,
-      "portable_rules": 177,
+      "upstream_records": 178,
+      "portable_rules": 178,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -14107,8 +14107,8 @@
       "source_files": [
         "category-ai-!cn"
       ],
-      "source_records": 239,
-      "inline_rules": 62,
+      "source_records": 240,
+      "inline_rules": 63,
       "named_service_files": 23
     },
     "Games Intl": {
@@ -14132,7 +14132,7 @@
         "category-entertainment",
         "category-entertainment-ru"
       ],
-      "source_records": 2082,
+      "source_records": 2083,
       "inline_rules": 139,
       "named_service_files": 154
     },
@@ -17506,7 +17506,7 @@
     {
       "name": "Google",
       "source_tag": "google",
-      "source_records": 1050,
+      "source_records": 1051,
       "product_rules": [
         "Android",
         "Dart",

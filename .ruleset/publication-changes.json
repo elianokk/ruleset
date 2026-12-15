@@ -1,7 +1,7 @@
 {
   "baseline": "f784053f6716259b9d2dac20ad19f4bb22b73384",
-  "run_id": null,
-  "run_attempt": null,
+  "run_id": "49474858060",
+  "run_attempt": "1",
   "added": [
     "BMW",
     "BMW CN",
@@ -49,6 +49,26 @@
   ],
   "removed": [],
   "rules": {
+    "AI Intl": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "undetectable.ai"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
     "Academic": {
       "added": {
         "count": 1,
@@ -58,6 +78,63 @@
           [
             "domain_suffix",
             "zotero.org"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Ads": {
+      "added": {
+        "count": 4,
+        "ip": 0,
+        "domains": 4,
+        "examples": [
+          [
+            "domain",
+            "51.la"
+          ],
+          [
+            "domain",
+            "js.users.51.la"
+          ],
+          [
+            "domain",
+            "sdk.51.la"
+          ],
+          [
+            "domain_suffix",
+            "doubleclick.ne.jp"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "51.la"
+          ]
+        ]
+      },
+      "large_change": false
+    },
+    "Aliyun": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "alicloudccp.com"
           ]
         ]
       },
@@ -426,10 +503,35 @@
         ]
       },
       "removed": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "900.la"
+          ]
+        ]
+      },
+      "large_change": false
+    },
+    "China-Native": {
+      "added": {
         "count": 0,
         "ip": 0,
         "domains": 0,
         "examples": []
+      },
+      "removed": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "900.la"
+          ]
+        ]
       },
       "large_change": false
     },
@@ -718,6 +820,26 @@
           [
             "domain_suffix",
             "logitechg.com.cn"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Google": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "youtube-3rd-party.com"
           ]
         ]
       },
@@ -1097,6 +1219,26 @@
       },
       "large_change": false
     },
+    "Media Intl": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "youtube-3rd-party.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
     "Meta": {
       "added": {
         "count": 0,
@@ -1389,6 +1531,39 @@
       },
       "large_change": false
     },
+    "Privacy": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain_suffix",
+            "51.la"
+          ],
+          [
+            "domain_suffix",
+            "flurry.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain",
+            "51.la"
+          ],
+          [
+            "domain",
+            "sdk.51.la"
+          ]
+        ]
+      },
+      "large_change": false
+    },
     "Razer": {
       "added": {
         "count": 4,
@@ -1570,6 +1745,30 @@
           [
             "domain_suffix",
             "tpucdn.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Telemetry": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain_suffix",
+            "51.la"
+          ],
+          [
+            "domain_suffix",
+            "flurry.com"
           ]
         ]
       },
@@ -1889,6 +2088,26 @@
       },
       "large_change": false
     },
+    "YouTube": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "youtube-3rd-party.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
     "Zendesk": {
       "added": {
         "count": 7,
@@ -1994,6 +2213,26 @@
         "ip": 0,
         "domains": 0,
         "examples": []
+      },
+      "large_change": false
+    },
+    "aliyun-drive": {
+      "added": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "removed": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "alicloudccp.com"
+          ]
+        ]
       },
       "large_change": false
     },
@@ -2154,7 +2393,7 @@
   "after": {
     "brands": 62,
     "products": 138,
-    "v2fly": "de0da556efcedcde5a4f8e8499207418de689981",
+    "v2fly": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
     "loyalsoldier": "202612142204",
     "national": {
       "ipv4_count": 4139,
