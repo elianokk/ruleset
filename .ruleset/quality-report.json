@@ -4,10 +4,10 @@
   "brands": 50,
   "products": 132,
   "v2fly": "de0da556efcedcde5a4f8e8499207418de689981",
-  "loyalsoldier": "202612132204",
+  "loyalsoldier": "202612142204",
   "lifecycle": {
-    "date": "2026-12-14",
-    "temporary_records": 48529,
+    "date": "2026-12-15",
+    "temporary_records": 48537,
     "dead_records": 0,
     "backlog": 0
   },
@@ -4608,8 +4608,8 @@
       },
       "ALPHABET": {
         "status": "partial",
-        "covered": 1084,
-        "total": 1097
+        "covered": 1085,
+        "total": 1098
       },
       "AMAZONTRUST": {
         "status": "full",
@@ -4928,8 +4928,8 @@
       },
       "CATEGORY-AI-CHAT-!CN": {
         "status": "partial",
-        "covered": 237,
-        "total": 238
+        "covered": 238,
+        "total": 239
       },
       "CATEGORY-AI-CN": {
         "status": "partial",
@@ -4939,7 +4939,7 @@
       "CATEGORY-AI-RU": {
         "status": "none",
         "covered": 0,
-        "total": 13
+        "total": 14
       },
       "CATEGORY-ANDROID-APP-DOWNLOAD": {
         "status": "full",
@@ -4983,8 +4983,8 @@
       },
       "CATEGORY-BANK-RU": {
         "status": "full",
-        "covered": 359,
-        "total": 359
+        "covered": 362,
+        "total": 362
       },
       "CATEGORY-BETTING-RU": {
         "status": "none",
@@ -5038,8 +5038,8 @@
       },
       "CATEGORY-COMPANIES": {
         "status": "partial",
-        "covered": 7255,
-        "total": 8577
+        "covered": 7256,
+        "total": 8578
       },
       "CATEGORY-CONSENT-MANAGEMENT": {
         "status": "none",
@@ -5104,7 +5104,7 @@
       "CATEGORY-EDUCATION-RU": {
         "status": "none",
         "covered": 0,
-        "total": 20
+        "total": 21
       },
       "CATEGORY-ELECTRONIC-CN": {
         "status": "full",
@@ -5143,8 +5143,8 @@
       },
       "CATEGORY-FINANCE": {
         "status": "partial",
-        "covered": 658,
-        "total": 664
+        "covered": 661,
+        "total": 667
       },
       "CATEGORY-FLIGHT-SIMULATOR": {
         "status": "partial",
@@ -5223,8 +5223,8 @@
       },
       "CATEGORY-IP-GEO-DETECT": {
         "status": "partial",
-        "covered": 1657,
-        "total": 1703
+        "covered": 1658,
+        "total": 1704
       },
       "CATEGORY-IPFS": {
         "status": "partial",
@@ -5383,8 +5383,8 @@
       },
       "CATEGORY-RU": {
         "status": "partial",
-        "covered": 630,
-        "total": 1180
+        "covered": 631,
+        "total": 1186
       },
       "CATEGORY-SCHOLAR-!CN": {
         "status": "full",
@@ -5983,13 +5983,13 @@
       },
       "GOOGLE-DEEPMIND": {
         "status": "full",
-        "covered": 57,
-        "total": 57
+        "covered": 58,
+        "total": 58
       },
       "GOOGLE-GEMINI": {
         "status": "full",
-        "covered": 57,
-        "total": 57
+        "covered": 58,
+        "total": 58
       },
       "GOOGLE-REGISTRY": {
         "status": "full",
@@ -7373,8 +7373,8 @@
       },
       "TBANK-RU": {
         "status": "full",
-        "covered": 112,
-        "total": 112
+        "covered": 114,
+        "total": 114
       },
       "TECHPOWERUP": {
         "status": "none",

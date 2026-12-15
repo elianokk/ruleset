@@ -481,7 +481,6 @@
       "Google": [
         "blogspot",
         "google-registry",
-        "kaggle",
         "opensourceinsights"
       ],
       "Apple": [
@@ -492,14 +491,14 @@
       ]
     },
     "classification": "rebuilt",
-    "manual_review_decisions": 13,
+    "manual_review_decisions": 21,
     "event": "push",
-    "run_id": "49304591968",
+    "run_id": "49431390263",
     "run_attempt": "1",
     "new_category_tags": [],
     "dnsmasq": {
       "mode": "fresh",
-      "coverage_missing": 94701,
+      "coverage_missing": 94700,
       "domains": 107832,
       "sha256": "446b9989e451ed1ca9c3d5d78cb8bc7081aa594cd8c255ec4c53c066bbd50582",
       "role": "DNS-only policies and difference report",

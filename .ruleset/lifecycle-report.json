@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "timezone": "Asia/Singapore",
   "event": "push",
-  "run_id": "49304591968",
+  "run_id": "49431390263",
   "run_attempt": "1",
-  "tracked_domains": 48529,
+  "tracked_domains": 48537,
   "tracked_ips": 0,
   "resolver_health": {
     "1.1.1.1": {
@@ -19,15 +19,15 @@
     }
   },
   "probe_skipped_for_resolver_failure": false,
-  "due": 0,
-  "probed": 0,
+  "due": 3071,
+  "probed": 3071,
   "backlog": 0,
   "outcomes": {
-    "success": 0,
-    "fail": 0,
-    "inconclusive": 0
+    "success": 37,
+    "fail": 1375,
+    "inconclusive": 1659
   },
-  "temporary_records": 48529,
+  "temporary_records": 48537,
   "dead_records": 0,
   "newly_dead": 0,
   "recovered": 0,
@@ -88,6 +88,16 @@
       "ipv6": 3,
       "previous_published_count": 6
     },
+    "Kakao": {
+      "ipv4": 16,
+      "ipv6": 0,
+      "previous_published_count": 16
+    },
+    "KakaoTalk": {
+      "ipv4": 2,
+      "ipv6": 0,
+      "previous_published_count": 2
+    },
     "Microsoft": {
       "ipv4": 28,
       "ipv6": 57,
@@ -119,5 +129,8 @@
       "previous_published_count": 53
     }
   },
-  "warnings": []
+  "warnings": [
+    "fail: 1375/3071 in the due sample. Review before retirement.",
+    "inconclusive: 1659/3071 in the due sample. Review before retirement."
+  ]
 }

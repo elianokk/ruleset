@@ -221,21 +221,21 @@
     "GeoSite.dat": {
       "source": "repository rules with native attributes and selected Loyalsoldier groups",
       "source_url": "https://github.com/elianokk/ruleset",
-      "version": "7413684d12dfd81d",
+      "version": "ee022bd210b5ce5a",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
-        "tag": "202612132204",
-        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612132204/geosite.dat",
-        "sha256": "61fbf109bab87f69b73d0afe40b40776945e51bbab8193e1fd794de344bb38e0"
+        "tag": "202612142204",
+        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612142204/geosite.dat",
+        "sha256": "338ee3a952623c7e8d62e59ee1076bb43f645a124fac749a8e0e66d8687ba196"
       },
       "v2fly_commit": "de0da556efcedcde5a4f8e8499207418de689981",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
-      "sha256": "7413684d12dfd81d85e64cdb5f68fbb463884e4486e280e7d5a63239e420cb31",
-      "size": 4414109,
+      "sha256": "ee022bd210b5ce5a443df38700c9704fcaddf7c6db0573bd41b0b01906ea18c6",
+      "size": 4414159,
       "validation": {
         "service_and_category_groups": 1541,
         "client_groups": 1536,
-        "domain_records": 228915,
+        "domain_records": 228918,
         "native_attributes": {
           "!cn": 114,
           "ads": 3387,
@@ -250,12 +250,12 @@
         },
         "imports": {
           "GFW": 4470,
-          "GEOLOCATION-!CN": 27462
+          "GEOLOCATION-!CN": 27465
         }
       }
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
-  "run_id": "49304591968",
+  "run_id": "49431390263",
   "run_attempt": "1"
 }

@@ -1,14 +1,14 @@
 {
   "source": {
     "repository": "Loyalsoldier/v2ray-rules-dat",
-    "tag": "202612132204",
-    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612132204/geosite.dat",
-    "sha256": "61fbf109bab87f69b73d0afe40b40776945e51bbab8193e1fd794de344bb38e0"
+    "tag": "202612142204",
+    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612142204/geosite.dat",
+    "sha256": "338ee3a952623c7e8d62e59ee1076bb43f645a124fac749a8e0e66d8687ba196"
   },
   "v2fly_commit": "de0da556efcedcde5a4f8e8499207418de689981",
   "scope": "Coverage by exact/suffix. Keyword and regex compared literally. Review only, no auto-merge.",
   "release_changes": {
-    "baseline": "202612122204",
+    "baseline": "202612132204",
     "added": [],
     "removed": []
   },
@@ -706,44 +706,42 @@
     "ADS": {
       "upstream": "CATEGORY-ADS-ALL",
       "local_records": 4525,
-      "upstream_records": 213157,
-      "upstream_only": 212690,
+      "upstream_records": 214969,
+      "upstream_only": 214502,
       "upstream_decisions": {
         "review_direct_conflict": 882,
-        "review_only": 211808
+        "review_only": 213620
       },
-      "local_only": 679,
+      "local_only": 678,
       "local_decisions": {
-        "retain_local": 679
+        "retain_local": 678
       }
     },
     "AI-INTL": {
       "upstream": "CATEGORY-AI-!CN",
       "local_records": 392,
-      "upstream_records": 238,
+      "upstream_records": 239,
       "upstream_only": 15,
       "upstream_decisions": {
         "already_in_ads": 6,
         "review_only": 9
       },
-      "local_only": 169,
+      "local_only": 168,
       "local_decisions": {
-        "retain_local": 169
+        "retain_local": 168
       }
     },
     "GOOGLE": {
       "upstream": "GOOGLE",
       "local_records": 805,
-      "upstream_records": 1087,
+      "upstream_records": 1088,
       "upstream_only": 73,
       "upstream_decisions": {
         "already_in_ads": 70,
         "review_only": 3
       },
-      "local_only": 1,
-      "local_decisions": {
-        "retain_local": 1
-      }
+      "local_only": 0,
+      "local_decisions": {}
     },
     "APPLE": {
       "upstream": "APPLE",
@@ -1681,5 +1679,5 @@
     }
   },
   "details": "geosite-differences.tsv.gz",
-  "tsv_sha256": "7582516eb6fbd422d7adf50e89c7ed24d76e832265f380b99d4bc813dc9c3e8a"
+  "tsv_sha256": "4ba965c00cb5e4a0a6feaecd4ff8d5a4ebdfd287629bc221d96197769c5c0813"
 }
