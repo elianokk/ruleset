@@ -38,7 +38,7 @@ const SERVICES = [
 ];
 // PRIORITY 单独决定规则匹配顺序，拦截优先。
 const PRIORITY = [
-  'pcdn', 'Privacy', 'Ads', 'China', '国际AI', 'Apple 推送', '国际银行',
+  'pcdn', 'Privacy', 'Ads', 'China', '国际AI', 'APNs', '国际银行',
   '加密货币', '国际支付', '海外游戏', '海外社交', '国际媒体', 'Apple', 'Google'
 ];
 const OTHER = '兜底策略', STOP = 'REJECT', DIRECT = 'DIRECT';
@@ -177,7 +177,7 @@ function makeGroups(nodes, remote, message) {
       continue;
     }
     const proxies = choices.slice();
-    if (name === 'Apple' || name === 'Apple 推送') proxies.push(DIRECT);
+    if (name === 'Apple' || name === 'APNs') proxies.push(DIRECT);
     apps.push(group(name, key, { proxies, 'default-selected': first || choices[0] }));
   }
 
