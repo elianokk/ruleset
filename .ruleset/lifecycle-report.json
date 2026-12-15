@@ -2,7 +2,7 @@
   "date": "2026-12-15",
   "timezone": "Asia/Singapore",
   "event": "push",
-  "run_id": "49474858060",
+  "run_id": "49495694530",
   "run_attempt": "1",
   "tracked_domains": 3931,
   "managed_by_fastoo": 44611,
@@ -20,11 +20,11 @@
     }
   },
   "probe_skipped_for_resolver_failure": false,
-  "due": 6,
-  "probed": 6,
+  "due": 0,
+  "probed": 0,
   "backlog": 0,
   "outcomes": {
-    "success": 6,
+    "success": 0,
     "fail": 0,
     "inconclusive": 0,
     "delegated": 0
@@ -34,9 +34,7 @@
   "newly_dead": 0,
   "recovered": 0,
   "probe_policy": "Two recursive resolvers must agree on NXDOMAIN; NODATA, timeouts, SERVFAIL and fake-IP answers never count as domain failures. IPs require declared service endpoints. No ICMP ping.",
-  "observations": {
-    "address": 6
-  },
+  "observations": {},
   "rescheduled": 0,
   "retirement_hold": false,
   "reclassified": 0,

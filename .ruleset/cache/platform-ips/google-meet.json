@@ -6,8 +6,8 @@
   "count": 6,
   "sha256": "ef063dbeb2ad5579bf469a0bd96fc9844e256a871c2d8e30e7e22b4027813e00",
   "upstream_sha256": {
-    "https://support.google.com/a/answer/1279090?hl=en": "d9e5396c8cae9de4cbfb42838c068371e08757c21e54033d6036d00590dbb3f0"
+    "https://support.google.com/a/answer/1279090?hl=en": "8dbe38a27d645d26b9cf6c43d71d5a1e4e7e7b41222405ac97cf81b9bd3787fe"
   },
-  "fetched_at_utc": "2026-12-15T05:55:19.712623+00:00",
+  "fetched_at_utc": "2026-12-15T08:16:36.400333+00:00",
   "mode": "fresh"
 }
