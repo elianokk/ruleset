@@ -1846,6 +1846,11 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Push%20to%20Kindle.png"
     },
     {
+      "name": "Push",
+      "file": "Push.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Push.png"
+    },
+    {
       "name": "Python",
       "file": "Python.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Python.png"
