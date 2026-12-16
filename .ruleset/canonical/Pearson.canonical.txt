@@ -4,6 +4,7 @@ DOMAIN,www.activelearnprimary.co.uk
 DOMAIN,www.connectionseducation.com
 DOMAIN,www.pearson.ch
 DOMAIN,www.pearsonactivelearn.com
+DOMAIN,www.pearsoncanada.ca
 DOMAIN,www.pearsonplaces.com.au
 DOMAIN,www.pearsonpte.com
 DOMAIN,www.pearsonpte.com.cn

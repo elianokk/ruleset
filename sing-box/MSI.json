@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "amr.msi.com",
+        "evse.msi.com",
+        "ipc.msi.com",
+        "ruggedtablet.msi.com",
+        "www.msi.com"
+      ]
+    }
+  ]
+}

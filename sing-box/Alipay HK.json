@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "docs.alipay.hk",
+        "render.alipay.hk",
+        "www.alipayhk.com"
+      ]
+    }
+  ]
+}

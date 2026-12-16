@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 44
+# Rule Count: 45
 
 domain_set:
   - apps.ilongman.com
@@ -10,6 +10,7 @@ domain_set:
   - www.connectionseducation.com
   - www.pearson.ch
   - www.pearsonactivelearn.com
+  - www.pearsoncanada.ca
   - www.pearsonplaces.com.au
   - www.pearsonpte.com
   - www.pearsonpte.com.cn

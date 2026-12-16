@@ -1,9 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 112
+# Updated: 2026/12/15
+# Rule Count: 113
 
 domain_set:
+  - 4pda.to
   - bbs.boingboing.net
   - www.quora.com.cdn.cloudflare.net
 

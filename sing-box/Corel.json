@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "account.corel.com",
+        "community.coreldraw.com",
+        "myaccount.corel.com",
+        "support.corel.com",
+        "web.coreldraw.com",
+        "www.corel.com",
+        "www.coreldraw.com"
+      ]
+    }
+  ]
+}

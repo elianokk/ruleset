@@ -82,6 +82,15 @@ class BrandReviewTests(unittest.TestCase):
             with self.subTest(pair=pair), self.assertRaisesRegex(ValueError, 'Unexpected scope'):
                 verify_scopes(index, {'Vercel': scope ^ {pair}})
 
+    def test_pearson_reassigned_domains_stay_out_of_brand(self):
+        reviews = load()
+        for root in ('pearson.cl', 'pearsonclinical.com.br', 'pearson.co.jp'):
+            selected = {k: v for k, v in reviews.items() if k[0] == 'Pearson' and k[3] == root}
+            self.assertEqual([r['decision'] for r, _ in selected.values()], ['excluded'])
+            for host in (root, 'www.' + root):
+                with self.subTest(host=host), self.assertRaisesRegex(ValueError, 'Unexpected scope'):
+                    verify_scopes(selected, {'Pearson': {('exact', host)}})
+
     def test_excluded_root_rejects_child_without_blocking_another_brand(self):
         index = load({'groups': [dict(self.group, decision='excluded', hosts=[])]})
         scope = {('exact', 'customer.example.org')}

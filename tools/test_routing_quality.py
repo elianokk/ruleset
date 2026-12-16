@@ -354,7 +354,7 @@ class RegistrationAndEndpointTests(unittest.TestCase):
                 check_endpoint_scope({('exact', host), ('suffix', root)}, 'Tailscale', 'exact', host,
                                      exact_only=True)
         check_endpoint_scope({('exact', host)}, 'Tailscale', 'exact', host, exact_only=True)
-        for root in ('ts.net', 'cern'):
+        for root in ('ts.net', 'cern', 'panasonic', 'softbank'):
             with self.assertRaisesRegex(BuildError, 'unreviewed'):
                 quality_report.check_shared({'Other': {('suffix', root)}})
 

@@ -1,10 +1,48 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 4
+# Rule Count: 42
 
 domain_set:
+  - ar-me.support.motorola.com
   - assets.motorola.com
+  - de-de.support.motorola.com
+  - en-apac.support.motorola.com
+  - en-au.support.motorola.com
+  - en-ca.support.motorola.com
+  - en-emea.support.motorola.com
+  - en-gb.support.motorola.com
+  - en-in.support.motorola.com
+  - en-me.support.motorola.com
   - en-us.support.motorola.com
+  - es-ar.support.motorola.com
+  - es-es.support.motorola.com
+  - es-latam.support.motorola.com
+  - fr-ca.support.motorola.com
+  - fr-fr.support.motorola.com
   - help.motorola.com
+  - id-id.support.motorola.com
+  - it-it.support.motorola.com
+  - jp-jp.support.motorola.com
+  - ko-kr.support.motorola.com
+  - pl-pl.support.motorola.com
+  - pt-br.support.motorola.com
+  - ro-ro.support.motorola.com
+  - vi-vn.support.motorola.com
+  - www.moto.com
+  - www.motorola.ca
+  - www.motorola.cl
+  - www.motorola.co.jp
+  - www.motorola.co.uk
   - www.motorola.com
+  - www.motorola.com.au
+  - www.motorola.com.co
+  - www.motorola.com.pe
+  - www.motorola.de
+  - www.motorola.es
+  - www.motorola.fr
+  - www.motorola.gr
+  - www.motorola.in
+  - www.motorola.it
+  - www.motorola.vn
+  - zh-asia.support.motorola.com

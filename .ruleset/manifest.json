@@ -44,6 +44,17 @@
     "status": "generated"
   },
   {
+    "name": "2GIS",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 13,
+    "suffix": 0,
+    "domain_rules": 13,
+    "path": "canonical/2GIS.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "2K Games",
     "categories": [
       "Games Intl"
@@ -85,6 +96,17 @@
     "suffix": 63,
     "domain_rules": 63,
     "path": "canonical/4399.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "4PDA",
+    "categories": [
+      "Forums"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/4PDA.canonical.txt",
     "status": "generated"
   },
   {
@@ -447,9 +469,9 @@
     "categories": [
       "Academic"
     ],
-    "exact": 89,
+    "exact": 102,
     "suffix": 377,
-    "domain_rules": 466,
+    "domain_rules": 479,
     "path": "canonical/Academic.canonical.txt",
     "status": "generated"
   },
@@ -741,6 +763,17 @@
     "status": "generated"
   },
   {
+    "name": "Alibaba Cloud Intl",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 7,
+    "suffix": 0,
+    "domain_rules": 7,
+    "path": "canonical/Alibaba Cloud Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Alibaba Model Studio Intl",
     "categories": [
       "AI Intl"
@@ -760,6 +793,17 @@
     "suffix": 3,
     "domain_rules": 3,
     "path": "canonical/Alipay.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Alipay HK",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 3,
+    "suffix": 0,
+    "domain_rules": 3,
+    "path": "canonical/Alipay HK.canonical.txt",
     "status": "generated"
   },
   {
@@ -1450,9 +1494,9 @@
     "categories": [
       "Brand Bundles"
     ],
-    "exact": 131,
+    "exact": 142,
     "suffix": 5,
-    "domain_rules": 136,
+    "domain_rules": 147,
     "path": "canonical/BMW.canonical.txt",
     "status": "generated"
   },
@@ -1843,6 +1887,17 @@
     "status": "generated"
   },
   {
+    "name": "BetterExplained",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/BetterExplained.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Bilibili",
     "categories": [
       "China-Native"
@@ -2210,9 +2265,9 @@
     "categories": [
       "Brand Bundles"
     ],
-    "exact": 53,
+    "exact": 55,
     "suffix": 2,
-    "domain_rules": 55,
+    "domain_rules": 57,
     "path": "canonical/Bridgestone.canonical.txt",
     "status": "generated"
   },
@@ -2452,9 +2507,9 @@
     "categories": [
       "Academic"
     ],
-    "exact": 1,
+    "exact": 10,
     "suffix": 0,
-    "domain_rules": 1,
+    "domain_rules": 10,
     "path": "canonical/CERN.canonical.txt",
     "status": "generated"
   },
@@ -2819,6 +2874,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Checkout.com.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Chegg",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Chegg.canonical.txt",
     "status": "generated"
   },
   {
@@ -3375,6 +3441,17 @@
     "suffix": 7,
     "domain_rules": 7,
     "path": "canonical/Copymanga.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Corel",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 7,
+    "suffix": 0,
+    "domain_rules": 7,
+    "path": "canonical/Corel.canonical.txt",
     "status": "generated"
   },
   {
@@ -4226,6 +4303,17 @@
     "status": "generated"
   },
   {
+    "name": "Dribbble",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 3,
+    "suffix": 0,
+    "domain_rules": 3,
+    "path": "canonical/Dribbble.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Dropbox",
     "categories": [
       "Cloud Storage"
@@ -4329,9 +4417,9 @@
     "categories": [
       "E-commerce"
     ],
-    "exact": 8,
+    "exact": 12,
     "suffix": 1196,
-    "domain_rules": 1204,
+    "domain_rules": 1208,
     "path": "canonical/E-commerce.canonical.txt",
     "status": "generated"
   },
@@ -4641,6 +4729,17 @@
     "suffix": 0,
     "domain_rules": 7,
     "path": "canonical/Espressif Global.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Esri",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 4,
+    "suffix": 0,
+    "domain_rules": 4,
+    "path": "canonical/Esri.canonical.txt",
     "status": "generated"
   },
   {
@@ -5137,9 +5236,9 @@
     "categories": [
       "Forums"
     ],
-    "exact": 2,
+    "exact": 3,
     "suffix": 110,
-    "domain_rules": 112,
+    "domain_rules": 113,
     "path": "canonical/Forums.canonical.txt",
     "status": "generated"
   },
@@ -5460,6 +5559,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Gemini Exchange.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Getty Images",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 5,
+    "suffix": 0,
+    "domain_rules": 5,
+    "path": "canonical/Getty Images.canonical.txt",
     "status": "generated"
   },
   {
@@ -5872,6 +5982,17 @@
     "suffix": 20,
     "domain_rules": 21,
     "path": "canonical/Guo.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "HKEdCity",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 6,
+    "suffix": 0,
+    "domain_rules": 6,
+    "path": "canonical/HKEdCity.canonical.txt",
     "status": "generated"
   },
   {
@@ -6545,6 +6666,17 @@
     "suffix": 3,
     "domain_rules": 4,
     "path": "canonical/Imperialcollege.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "InShot",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/InShot.canonical.txt",
     "status": "generated"
   },
   {
@@ -7864,10 +7996,21 @@
     "categories": [
       "Brand Services"
     ],
-    "exact": 12,
+    "exact": 16,
     "suffix": 2,
-    "domain_rules": 14,
+    "domain_rules": 18,
     "path": "canonical/MINI.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "MSI",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 5,
+    "suffix": 0,
+    "domain_rules": 5,
+    "path": "canonical/MSI.canonical.txt",
     "status": "generated"
   },
   {
@@ -8603,9 +8746,9 @@
     "categories": [
       "Standalone"
     ],
-    "exact": 4,
+    "exact": 42,
     "suffix": 0,
-    "domain_rules": 4,
+    "domain_rules": 42,
     "path": "canonical/Motorola.canonical.txt",
     "status": "generated"
   },
@@ -8916,6 +9059,17 @@
     "suffix": 9,
     "domain_rules": 9,
     "path": "canonical/New York Times.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Newegg",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 4,
+    "suffix": 0,
+    "domain_rules": 4,
+    "path": "canonical/Newegg.canonical.txt",
     "status": "generated"
   },
   {
@@ -9614,6 +9768,17 @@
     "status": "generated"
   },
   {
+    "name": "Panasonic",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 5,
+    "suffix": 0,
+    "domain_rules": 5,
+    "path": "canonical/Panasonic.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "PancakeSwap",
     "categories": [
       "Crypto"
@@ -9805,9 +9970,9 @@
     "categories": [
       "Brand Bundles"
     ],
-    "exact": 9,
+    "exact": 10,
     "suffix": 35,
-    "domain_rules": 44,
+    "domain_rules": 45,
     "path": "canonical/Pearson.canonical.txt",
     "status": "generated"
   },
@@ -11491,6 +11656,17 @@
     "status": "generated"
   },
   {
+    "name": "Skillshare",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 5,
+    "suffix": 0,
+    "domain_rules": 5,
+    "path": "canonical/Skillshare.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Skrill",
     "categories": [
       "Payments Intl"
@@ -11610,6 +11786,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Societe Generale FR.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "SoftBank",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/SoftBank.canonical.txt",
     "status": "generated"
   },
   {
@@ -12496,6 +12683,17 @@
     "status": "generated"
   },
   {
+    "name": "TeX",
+    "categories": [
+      "Academic"
+    ],
+    "exact": 4,
+    "suffix": 0,
+    "domain_rules": 4,
+    "path": "canonical/TeX.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "TeamSpeak",
     "categories": [
       "Communication",
@@ -13185,9 +13383,9 @@
     "categories": [
       "Standalone"
     ],
-    "exact": 36,
+    "exact": 40,
     "suffix": 0,
-    "domain_rules": 36,
+    "domain_rules": 40,
     "path": "canonical/Trip.com.canonical.txt",
     "status": "generated"
   },
@@ -13222,6 +13420,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/TronScan.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "TrueNAS",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 6,
+    "suffix": 0,
+    "domain_rules": 6,
+    "path": "canonical/TrueNAS.canonical.txt",
     "status": "generated"
   },
   {
@@ -13299,6 +13508,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/TuneIn.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Tuta",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 3,
+    "suffix": 0,
+    "domain_rules": 3,
+    "path": "canonical/Tuta.canonical.txt",
     "status": "generated"
   },
   {
@@ -13847,9 +14067,9 @@
     "categories": [
       "Brand Bundles"
     ],
-    "exact": 104,
+    "exact": 109,
     "suffix": 5,
-    "domain_rules": 109,
+    "domain_rules": 114,
     "path": "canonical/Volvo.canonical.txt",
     "status": "generated"
   },
@@ -14160,6 +14380,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Wells Fargo US.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Western Digital",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 4,
+    "suffix": 0,
+    "domain_rules": 4,
+    "path": "canonical/Western Digital.canonical.txt",
     "status": "generated"
   },
   {
@@ -15846,6 +16077,17 @@
     "suffix": 7,
     "domain_rules": 7,
     "path": "canonical/getui.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "giffgaff",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 5,
+    "suffix": 0,
+    "domain_rules": 5,
+    "path": "canonical/giffgaff.canonical.txt",
     "status": "generated"
   },
   {

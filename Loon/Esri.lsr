@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 4
+
+DOMAIN,js.arcgis.com
+DOMAIN,webapps-cdn.esri.com
+DOMAIN,www.arcgis.com
+DOMAIN,www.esri.com

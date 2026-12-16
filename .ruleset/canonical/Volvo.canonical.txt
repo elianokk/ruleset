@@ -31,6 +31,11 @@ DOMAIN,www.volvobuses.us
 DOMAIN,www.volvodefense.com
 DOMAIN,www.volvogroup.be
 DOMAIN,www.volvogroup.com.br
+DOMAIN,www.volvotruckcenter.be
+DOMAIN,www.volvotruckcenter.dk
+DOMAIN,www.volvotruckcenter.es
+DOMAIN,www.volvotruckcenter.fi
+DOMAIN,www.volvotruckcenter.no
 DOMAIN,www.volvotruckcenter.se
 DOMAIN,www.volvotrucks.ae
 DOMAIN,www.volvotrucks.al

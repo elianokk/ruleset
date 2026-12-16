@@ -221,7 +221,7 @@
     "GeoSite.dat": {
       "source": "repository rules with native attributes and selected Loyalsoldier groups",
       "source_url": "https://github.com/elianokk/ruleset",
-      "version": "98275230517be9f0",
+      "version": "d303cf468b43520f",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
         "tag": "202612142204",
@@ -230,12 +230,12 @@
       },
       "v2fly_commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
-      "sha256": "98275230517be9f011c44cd878b4ab2cea70182ec9eeae787aa792d58c242663",
-      "size": 4429873,
+      "sha256": "d303cf468b43520f0d05c46b2d0eb980ec925426599a070bba5c18d3697d911b",
+      "size": 4434384,
       "validation": {
-        "service_and_category_groups": 1609,
-        "client_groups": 1604,
-        "domain_records": 229560,
+        "service_and_category_groups": 1631,
+        "client_groups": 1626,
+        "domain_records": 229746,
         "native_attributes": {
           "!cn": 114,
           "ads": 3389,

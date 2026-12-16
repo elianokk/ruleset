@@ -3,7 +3,7 @@
   "description": "高清图标资源库，主要用于分享与学习交流，切勿用于商业用途。",
   "author": "elianokk",
   "repository": "https://github.com/elianokk/ruleset",
-  "update_date": "2026-12-15",
+  "update_date": "2026-12-16",
   "icons": [
     {
       "name": "1.1.1.1",
@@ -109,6 +109,11 @@
       "name": "Amazon",
       "file": "Amazon.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Amazon.png"
+    },
+    {
+      "name": "AMD",
+      "file": "AMD.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/AMD.png"
     },
     {
       "name": "Americas",
@@ -1101,6 +1106,11 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/InsTrack.png"
     },
     {
+      "name": "Intel",
+      "file": "Intel.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Intel.png"
+    },
+    {
       "name": "Intune",
       "file": "Intune.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Intune.png"
@@ -1386,6 +1396,11 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Meta%20Business%20Suite.png"
     },
     {
+      "name": "Meta",
+      "file": "Meta.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Meta.png"
+    },
+    {
       "name": "MEXC",
       "file": "MEXC.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MEXC.png"
@@ -1514,6 +1529,11 @@
       "name": "Muscle Booster",
       "file": "Muscle Booster.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Muscle%20Booster.png"
+    },
+    {
+      "name": "Muse",
+      "file": "Muse.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Muse.png"
     },
     {
       "name": "Music",
@@ -2074,6 +2094,11 @@
       "name": "Snapseed",
       "file": "Snapseed.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Snapseed.png"
+    },
+    {
+      "name": "SONY",
+      "file": "SONY.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/SONY.png"
     },
     {
       "name": "Sougou Input",

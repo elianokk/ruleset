@@ -1,9 +1,47 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 4
+# Rule Count: 42
 
+host,ar-me.support.motorola.com,proxy
 host,assets.motorola.com,proxy
+host,de-de.support.motorola.com,proxy
+host,en-apac.support.motorola.com,proxy
+host,en-au.support.motorola.com,proxy
+host,en-ca.support.motorola.com,proxy
+host,en-emea.support.motorola.com,proxy
+host,en-gb.support.motorola.com,proxy
+host,en-in.support.motorola.com,proxy
+host,en-me.support.motorola.com,proxy
 host,en-us.support.motorola.com,proxy
+host,es-ar.support.motorola.com,proxy
+host,es-es.support.motorola.com,proxy
+host,es-latam.support.motorola.com,proxy
+host,fr-ca.support.motorola.com,proxy
+host,fr-fr.support.motorola.com,proxy
 host,help.motorola.com,proxy
+host,id-id.support.motorola.com,proxy
+host,it-it.support.motorola.com,proxy
+host,jp-jp.support.motorola.com,proxy
+host,ko-kr.support.motorola.com,proxy
+host,pl-pl.support.motorola.com,proxy
+host,pt-br.support.motorola.com,proxy
+host,ro-ro.support.motorola.com,proxy
+host,vi-vn.support.motorola.com,proxy
+host,www.moto.com,proxy
+host,www.motorola.ca,proxy
+host,www.motorola.cl,proxy
+host,www.motorola.co.jp,proxy
+host,www.motorola.co.uk,proxy
 host,www.motorola.com,proxy
+host,www.motorola.com.au,proxy
+host,www.motorola.com.co,proxy
+host,www.motorola.com.pe,proxy
+host,www.motorola.de,proxy
+host,www.motorola.es,proxy
+host,www.motorola.fr,proxy
+host,www.motorola.gr,proxy
+host,www.motorola.in,proxy
+host,www.motorola.it,proxy
+host,www.motorola.vn,proxy
+host,zh-asia.support.motorola.com,proxy

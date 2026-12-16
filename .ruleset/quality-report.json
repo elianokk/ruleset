@@ -1,5 +1,5 @@
 {
-  "rules": 1604,
+  "rules": 1626,
   "clients": 8,
   "brands": 62,
   "products": 138,
@@ -3073,15 +3073,15 @@
   },
   "brand_review": {
     "catalog": 96,
-    "approved": 281,
+    "approved": 298,
     "limited": 9,
     "covered": 1,
-    "excluded": 9,
-    "deferred": 911,
+    "excluded": 12,
+    "deferred": 891,
     "new": 0,
     "changed": 0,
     "removed": 0,
-    "exact_hosts": 304
+    "exact_hosts": 323
   },
   "protection": {
     "business_suffixes": 28,
@@ -3104,6 +3104,7 @@
       "api.deepl.com",
       "api.push.apple.com",
       "api.zotero.org",
+      "app.tuta.com",
       "apple-pay-gateway.apple.com",
       "appleid.apple.com",
       "appleid.cdn-apple.com",
@@ -3115,6 +3116,7 @@
       "au.trip.com",
       "auth.kakao.com",
       "auth.kakaobank.com",
+      "bmw.com.ec",
       "board-manager.espressif.com",
       "br.trip.com",
       "brilliant.org",
@@ -3124,6 +3126,7 @@
       "challenges.cloudflare.com",
       "checkout.paypal.com",
       "cn-apple-pay-gateway.apple.com",
+      "cn.alibabacloud.com",
       "cn.razerzone.com",
       "codeforces.com",
       "commercial.bridgestone.com.br",
@@ -3155,6 +3158,7 @@
       "dns.google",
       "dns.pub",
       "dns.quad9.net",
+      "docs.alipay.hk",
       "docs.blender.org",
       "docs.espressif.com",
       "docs.fly.io",
@@ -3187,10 +3191,12 @@
       "gitlab-assets.oss-cn-hongkong.aliyuncs.com",
       "gr.trip.com",
       "graph.facebook.com",
+      "group.softbank",
       "gsa.apple.com",
       "hammerandchisel.ssl.zendesk.com",
       "himalaya-exchange.zendesk.com",
       "hk.trip.com",
+      "holdings.panasonic",
       "home.cern",
       "icloud-content.com",
       "icloud.apple.com",
@@ -3229,6 +3235,7 @@
       "merchant.tmall.hk",
       "mibanco.bmw.es",
       "mini.ca",
+      "mini.co.cr",
       "mini.com.do",
       "mini.com.ec",
       "mini.com.uy",
@@ -3247,6 +3254,7 @@
       "offers.bmw.co.uk",
       "one.one.one.one",
       "onekey.zendesk.com",
+      "opendata.cern.ch",
       "openweathermap.org",
       "passport.anker.com",
       "pastahealth.com",
@@ -3361,12 +3369,15 @@
       "www.airchina.sg",
       "www.airchina.us",
       "www.airchina.vn",
+      "www.alibabacloud.com",
+      "www.alibabacloud.com.sg",
       "www.alphabet.com",
       "www.amazon.com",
       "www.anker-in.com",
       "www.anker.com",
       "www.anker.com.cn",
       "www.ankersolix.com",
+      "www.bandag.com",
       "www.bmw-carit.de",
       "www.bmw-m.com",
       "www.bmw-me.com",
@@ -3430,6 +3441,7 @@
       "www.bmw.ca",
       "www.bmw.ch",
       "www.bmw.cl",
+      "www.bmw.co.cr",
       "www.bmw.co.id",
       "www.bmw.co.jp",
       "www.bmw.co.kr",
@@ -3443,9 +3455,14 @@
       "www.bmw.com.br",
       "www.bmw.com.cn",
       "www.bmw.com.co",
+      "www.bmw.com.do",
+      "www.bmw.com.ec",
+      "www.bmw.com.gt",
       "www.bmw.com.mt",
       "www.bmw.com.mx",
       "www.bmw.com.my",
+      "www.bmw.com.pe",
+      "www.bmw.com.ph",
       "www.bmw.com.sg",
       "www.bmw.com.uy",
       "www.bmw.cz",
@@ -3506,7 +3523,11 @@
       "www.codecademy.com",
       "www.connectionsacademy.com",
       "www.connectionseducation.com",
+      "www.ctrip.co.id",
       "www.ctrip.com",
+      "www.ctrip.com.hk",
+      "www.ctrip.my",
+      "www.ctrip.sg",
       "www.esp32.com",
       "www.espressif.com",
       "www.espressif.com.cn",
@@ -3527,6 +3548,7 @@
       "www.firestonetire.ca",
       "www.firestonetire.com",
       "www.freecodecamp.org",
+      "www.gcrtires.com",
       "www.google.com",
       "www.hibdontire.com",
       "www.hsbc.com",
@@ -3549,14 +3571,20 @@
       "www.mastercard.com",
       "www.melon.com",
       "www.mini.ca",
+      "www.mini.cl",
+      "www.mini.co.cr",
       "www.mini.co.uk",
       "www.mini.com",
       "www.mini.com.co",
+      "www.mini.com.gt",
       "www.mini.com.pe",
       "www.mini.de",
       "www.miniusa.com",
+      "www.motorola.co.jp",
+      "www.msi.com",
       "www.musixmatch.com",
       "www.nab.com.au",
+      "www.newegg.com",
       "www.nike.com",
       "www.nike.com.cn",
       "www.paypal.cn",
@@ -3566,6 +3594,7 @@
       "www.pearson.com",
       "www.pearson.com.cn",
       "www.pearsonactivelearn.com",
+      "www.pearsoncanada.ca",
       "www.pearsonclinical.ca",
       "www.pearsonplaces.com.au",
       "www.pearsonpte.com",
@@ -3622,6 +3651,11 @@
       "www.volvogroup.be",
       "www.volvogroup.com",
       "www.volvogroup.com.br",
+      "www.volvotruckcenter.be",
+      "www.volvotruckcenter.dk",
+      "www.volvotruckcenter.es",
+      "www.volvotruckcenter.fi",
+      "www.volvotruckcenter.no",
       "www.volvotruckcenter.se",
       "www.volvotrucks.ae",
       "www.volvotrucks.al",
@@ -8043,6 +8077,90 @@
         ]
       ],
       [
+        "www.ctrip.com.hk",
+        [
+          "Ctrip",
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Trip.com"
+        ],
+        [
+          "Trip.com"
+        ]
+      ],
+      [
+        "www.ctrip.sg",
+        [
+          "Ctrip",
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Trip.com"
+        ],
+        [
+          "Trip.com"
+        ]
+      ],
+      [
+        "www.ctrip.my",
+        [
+          "Ctrip",
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Trip.com"
+        ],
+        [
+          "Trip.com"
+        ]
+      ],
+      [
+        "www.ctrip.co.id",
+        [
+          "Ctrip",
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Trip.com"
+        ],
+        [
+          "Trip.com"
+        ]
+      ],
+      [
         "www.tmall.com",
         [
           "Tmall HK",
@@ -8304,6 +8422,262 @@
           "Ebay",
           "E-commerce"
         ]
+      ],
+      [
+        "www.msi.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "MSI"
+        ],
+        [
+          "MSI"
+        ]
+      ],
+      [
+        "www.newegg.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Newegg",
+          "E-commerce"
+        ],
+        [
+          "Newegg",
+          "E-commerce"
+        ]
+      ],
+      [
+        "opendata.cern.ch",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "CERN",
+          "Academic"
+        ],
+        [
+          "CERN",
+          "Academic"
+        ]
+      ],
+      [
+        "www.motorola.co.jp",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Motorola"
+        ],
+        [
+          "Motorola"
+        ]
+      ],
+      [
+        "www.ctrip.sg",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Trip.com"
+        ],
+        [
+          "Trip.com"
+        ]
+      ],
+      [
+        "www.alibabacloud.com.sg",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Alibaba Cloud Intl"
+        ],
+        [
+          "Alibaba Cloud Intl"
+        ]
+      ],
+      [
+        "www.alibabacloud.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Alibaba Cloud Intl"
+        ],
+        [
+          "Alibaba Cloud Intl"
+        ]
+      ],
+      [
+        "docs.alipay.hk",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Alipay HK"
+        ],
+        [
+          "Alipay HK"
+        ]
+      ],
+      [
+        "app.tuta.com",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Tuta"
+        ],
+        [
+          "Tuta"
+        ]
+      ],
+      [
+        "group.softbank",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "SoftBank"
+        ],
+        [
+          "SoftBank"
+        ]
+      ],
+      [
+        "holdings.panasonic",
+        [
+          "China-Native",
+          "Foreign Direct",
+          "China",
+          "AI Intl",
+          "Banks",
+          "Crypto",
+          "Games Intl",
+          "Media Intl",
+          "News-Intl",
+          "Payments Intl",
+          "Social Intl",
+          "Panasonic"
+        ],
+        [
+          "Panasonic"
+        ]
+      ],
+      [
+        "www.alibabacloud.com.sg",
+        [
+          "Alibaba",
+          "Alibaba Cloud",
+          "Alibaba Cloud Intl"
+        ],
+        [
+          "Alibaba Cloud Intl"
+        ]
+      ],
+      [
+        "www.alibabacloud.com",
+        [
+          "Alibaba",
+          "Alibaba Cloud",
+          "Alibaba Cloud Intl"
+        ],
+        [
+          "Alibaba Cloud Intl"
+        ]
+      ],
+      [
+        "cn.alibabacloud.com",
+        [
+          "Alibaba Cloud Intl",
+          "Alibaba Cloud"
+        ],
+        [
+          "Alibaba Cloud"
+        ]
       ]
     ]
   },
@@ -8313,7 +8687,7 @@
     "commit": "188fad39574a1f2b200f99810cba4b599821fec2"
   },
   "ip": {
-    "sets_checked": 1604,
+    "sets_checked": 1626,
     "counts": {
       "AI Intl": [
         2,
@@ -9200,10 +9574,87 @@
     "unused_reviews": []
   },
   "upstream": {
+    "priority_groups": {
+      "EBAY": 38,
+      "SOFTBANK": 19,
+      "NINTENDO": 10,
+      "ALIBABA": 9,
+      "HEROKU": 9,
+      "MOTOROLA": 9,
+      "AUXGROUP": 7,
+      "CHINATELECOM": 7,
+      "CHINAUNICOM": 5,
+      "GLOBALSIGN": 5,
+      "YAHOO": 5,
+      "BYTEDANCE": 4,
+      "CTRIP": 4,
+      "JD": 4,
+      "OREILLY": 4,
+      "TENCENT": 4,
+      "2GIS": 3,
+      "ADOBE": 3,
+      "BESTBUY": 3,
+      "CERN": 3,
+      "COREL": 3,
+      "DIDI": 3,
+      "FARFETCH": 3,
+      "PLEX": 3,
+      "QWANT": 3,
+      "WIKIMEDIA": 3,
+      "COLLABORA": 2,
+      "DEEPIN": 2,
+      "DIGICERT": 2,
+      "ENTRUST": 2,
+      "HKETGROUP": 2,
+      "INSHOT": 2,
+      "ITIGER": 2,
+      "LINKEDIN": 2,
+      "MINISO": 2,
+      "PANASONIC": 2,
+      "SHOPEE": 2,
+      "STEAM": 2,
+      "TWILIO": 2,
+      "ACCUWEATHER": 1,
+      "BOOKING": 1,
+      "CHEGG": 1,
+      "DEWU": 1,
+      "DRIBBBLE": 1,
+      "DRWEB": 1,
+      "EASTMONEY": 1,
+      "ESPRESSIF": 1,
+      "ESRI": 1,
+      "FLYIO": 1,
+      "FUTU": 1,
+      "GIFFGAFF": 1,
+      "GOG": 1,
+      "GUCCI": 1,
+      "HCAPTCHA": 1,
+      "HKEDCITY": 1,
+      "HM": 1,
+      "HUAWEI": 1,
+      "IFAST": 1,
+      "JETBRAINS": 1,
+      "KASPERSKY": 1,
+      "LONGBRIDGE": 1,
+      "MSI": 1,
+      "MUSIXMATCH": 1,
+      "NEWEGG": 1,
+      "OKX": 1,
+      "PINGAN": 1,
+      "SECTIGO": 1,
+      "SSLCOM": 1,
+      "STARTPAGE": 1,
+      "TAILSCALE": 1,
+      "TEAMVIEWER": 1,
+      "TED": 1,
+      "TEST-IPV6": 1,
+      "THETYPE": 1,
+      "ZEPLIN": 1
+    },
     "counts": {
-      "none": 320,
+      "none": 300,
       "full": 156,
-      "narrower": 17,
+      "narrower": 21,
       "partial": 113,
       "policy_only": 12
     },
@@ -9229,25 +9680,11 @@
         "routed": 0,
         "blocker_only": 0
       },
-      "2GIS": {
-        "status": "none",
-        "covered": 0,
-        "total": 14,
-        "routed": 0,
-        "blocker_only": 0
-      },
       "2KGAMES": {
         "status": "full",
         "covered": 6,
         "total": 6,
         "routed": 6,
-        "blocker_only": 0
-      },
-      "4PDA": {
-        "status": "none",
-        "covered": 0,
-        "total": 1,
-        "routed": 0,
         "blocker_only": 0
       },
       "54647": {
@@ -9534,13 +9971,6 @@
         "status": "none",
         "covered": 0,
         "total": 2,
-        "routed": 0,
-        "blocker_only": 0
-      },
-      "BETTEREXPLAINED": {
-        "status": "none",
-        "covered": 0,
-        "total": 1,
         "routed": 0,
         "blocker_only": 0
       },
@@ -10608,13 +11038,6 @@
         "routed": 0,
         "blocker_only": 0
       },
-      "CHEGG": {
-        "status": "none",
-        "covered": 0,
-        "total": 2,
-        "routed": 0,
-        "blocker_only": 0
-      },
       "CHINA-LIST": {
         "status": "partial",
         "covered": 13166,
@@ -10734,13 +11157,6 @@
         "routed": 0,
         "blocker_only": 0
       },
-      "COREL": {
-        "status": "none",
-        "covered": 0,
-        "total": 5,
-        "routed": 0,
-        "blocker_only": 0
-      },
       "CTEXCEL": {
         "status": "none",
         "covered": 0,
@@ -10833,13 +11249,6 @@
         "blocker_only": 0
       },
       "DMIT": {
-        "status": "none",
-        "covered": 0,
-        "total": 2,
-        "routed": 0,
-        "blocker_only": 0
-      },
-      "DRIBBBLE": {
         "status": "none",
         "covered": 0,
         "total": 2,
@@ -10949,13 +11358,6 @@
         "covered": 3,
         "total": 3,
         "routed": 3,
-        "blocker_only": 0
-      },
-      "ESRI": {
-        "status": "none",
-        "covered": 0,
-        "total": 3,
-        "routed": 0,
         "blocker_only": 0
       },
       "FAMILYMART": {
@@ -11099,7 +11501,7 @@
         "blocker_only": 28
       },
       "GETTYIMAGES": {
-        "status": "none",
+        "status": "narrower",
         "covered": 0,
         "total": 25,
         "routed": 0,
@@ -11109,13 +11511,6 @@
         "status": "policy_only",
         "covered": 0,
         "total": 1,
-        "routed": 0,
-        "blocker_only": 0
-      },
-      "GIFFGAFF": {
-        "status": "none",
-        "covered": 0,
-        "total": 2,
         "routed": 0,
         "blocker_only": 0
       },
@@ -11277,13 +11672,6 @@
         "status": "none",
         "covered": 0,
         "total": 6,
-        "routed": 0,
-        "blocker_only": 0
-      },
-      "HKEDCITY": {
-        "status": "none",
-        "covered": 0,
-        "total": 3,
         "routed": 0,
         "blocker_only": 0
       },
@@ -11455,13 +11843,6 @@
         "routed": 0,
         "blocker_only": 0
       },
-      "INSHOT": {
-        "status": "none",
-        "covered": 0,
-        "total": 3,
-        "routed": 0,
-        "blocker_only": 0
-      },
       "INSIDER": {
         "status": "full",
         "covered": 16,
@@ -11491,7 +11872,7 @@
         "blocker_only": 0
       },
       "IXSYSTEMS": {
-        "status": "none",
+        "status": "narrower",
         "covered": 0,
         "total": 2,
         "routed": 0,
@@ -11952,13 +12333,6 @@
         "routed": 0,
         "blocker_only": 0
       },
-      "MSI": {
-        "status": "none",
-        "covered": 0,
-        "total": 2,
-        "routed": 0,
-        "blocker_only": 0
-      },
       "MSN": {
         "status": "full",
         "covered": 21,
@@ -12082,13 +12456,6 @@
         "status": "none",
         "covered": 0,
         "total": 1,
-        "routed": 0,
-        "blocker_only": 0
-      },
-      "NEWEGG": {
-        "status": "none",
-        "covered": 0,
-        "total": 2,
         "routed": 0,
         "blocker_only": 0
       },
@@ -12243,13 +12610,6 @@
         "status": "none",
         "covered": 0,
         "total": 12,
-        "routed": 0,
-        "blocker_only": 0
-      },
-      "PANASONIC": {
-        "status": "none",
-        "covered": 0,
-        "total": 5,
         "routed": 0,
         "blocker_only": 0
       },
@@ -12701,13 +13061,6 @@
         "routed": 0,
         "blocker_only": 0
       },
-      "SKILLSHARE": {
-        "status": "none",
-        "covered": 0,
-        "total": 1,
-        "routed": 0,
-        "blocker_only": 0
-      },
       "SKYENG": {
         "status": "none",
         "covered": 0,
@@ -12761,13 +13114,6 @@
         "status": "none",
         "covered": 0,
         "total": 18,
-        "routed": 0,
-        "blocker_only": 0
-      },
-      "SOFTBANK": {
-        "status": "none",
-        "covered": 0,
-        "total": 20,
         "routed": 0,
         "blocker_only": 0
       },
@@ -12967,13 +13313,6 @@
         "routed": 0,
         "blocker_only": 0
       },
-      "TEX": {
-        "status": "none",
-        "covered": 0,
-        "total": 4,
-        "routed": 0,
-        "blocker_only": 0
-      },
       "THEBORINGCOMPANY": {
         "status": "none",
         "covered": 0,
@@ -13143,7 +13482,7 @@
         "blocker_only": 0
       },
       "TUTANOTA": {
-        "status": "none",
+        "status": "narrower",
         "covered": 0,
         "total": 6,
         "routed": 0,
@@ -13318,7 +13657,7 @@
         "blocker_only": 0
       },
       "WESTERNDIGITAL": {
-        "status": "none",
+        "status": "narrower",
         "covered": 0,
         "total": 23,
         "routed": 0,
@@ -13536,22 +13875,47 @@
       }
     },
     "gap_counts": {
-      "narrower": 330,
-      "open": 228,
+      "narrower": 402,
+      "open": 235,
       "blocked": 260,
       "regional": 327,
       "managed": 135,
-      "limited_elsewhere": 48,
+      "limited_elsewhere": 59,
       "other": 350,
       "pattern": 22,
       "business": 12,
       "tenant": 13,
-      "deferred": 1114,
-      "excluded": 8,
+      "deferred": 1091,
+      "excluded": 11,
       "retired": 4,
       "shared_region": 3
     },
     "gaps": {
+      "2GIS": {
+        "narrower": [
+          "suffix:2gis.ae",
+          "suffix:2gis.am",
+          "suffix:2gis.az",
+          "suffix:2gis.by",
+          "suffix:2gis.com",
+          "suffix:2gis.ge",
+          "suffix:2gis.kg",
+          "suffix:2gis.kz",
+          "suffix:2gis.ru",
+          "suffix:2gis.tj",
+          "suffix:2gis.uz"
+        ],
+        "open": [
+          "suffix:2gis.com.cy",
+          "suffix:2gis.cz",
+          "suffix:2gis.tech"
+        ]
+      },
+      "4PDA": {
+        "narrower": [
+          "suffix:4pda.to"
+        ]
+      },
       "ACCUWEATHER": {
         "narrower": [
           "suffix:accuweather.com"
@@ -13635,20 +13999,23 @@
           "suffix:aeplatform.ru",
           "suffix:aestatic.net",
           "suffix:alibabacloud.co.in",
+          "suffix:aliexpress.ru",
+          "suffix:alihealth.hk",
+          "suffix:fliggy.hk",
+          "suffix:tmall.ru"
+        ],
+        "narrower": [
+          "suffix:alibabacloud.com"
+        ],
+        "limited_elsewhere": [
           "suffix:alibabacloud.com.au",
           "suffix:alibabacloud.com.hk",
           "suffix:alibabacloud.com.my",
           "suffix:alibabacloud.com.sg",
           "suffix:alibabacloud.com.tw",
           "suffix:alicloud.com",
-          "suffix:aliexpress.ru",
-          "suffix:alihealth.hk",
           "suffix:alipay.hk",
-          "suffix:fliggy.hk",
-          "suffix:tmall.ru"
-        ],
-        "narrower": [
-          "suffix:alibabacloud.com"
+          "suffix:tmall.hk"
         ],
         "other": [
           "suffix:alipaymo.com",
@@ -13673,9 +14040,6 @@
           "suffix:oss-me-east-1.aliyuncs.com",
           "suffix:oss-us-east-1.aliyuncs.com",
           "suffix:oss-us-west-1.aliyuncs.com"
-        ],
-        "limited_elsewhere": [
-          "suffix:tmall.hk"
         ]
       },
       "ALIYUN": {
@@ -14020,6 +14384,11 @@
           "suffix:magnoliaav.com.cn"
         ]
       },
+      "BETTEREXPLAINED": {
+        "narrower": [
+          "suffix:betterexplained.com"
+        ]
+      },
       "BILIBILI": {
         "other": [
           "suffix:bilibili.tv",
@@ -14269,25 +14638,19 @@
           "suffix:bmw.by",
           "suffix:bmw.cc",
           "suffix:bmw.co.ao",
-          "suffix:bmw.co.cr",
           "suffix:bmw.co.il",
           "suffix:bmw.co.ke",
           "suffix:bmw.com.bd",
           "suffix:bmw.com.bn",
           "suffix:bmw.com.bo",
           "suffix:bmw.com.cy",
-          "suffix:bmw.com.do",
-          "suffix:bmw.com.ec",
           "suffix:bmw.com.ge",
-          "suffix:bmw.com.gt",
           "suffix:bmw.com.kh",
           "suffix:bmw.com.ky",
           "suffix:bmw.com.mk",
           "suffix:bmw.com.mo",
           "suffix:bmw.com.ni",
           "suffix:bmw.com.pa",
-          "suffix:bmw.com.pe",
-          "suffix:bmw.com.ph",
           "suffix:bmw.com.py",
           "suffix:bmw.com.sv",
           "suffix:bmw.com.tr",
@@ -14484,8 +14847,6 @@
           "suffix:mini.by",
           "suffix:mini.cc",
           "suffix:mini.ch",
-          "suffix:mini.cl",
-          "suffix:mini.co.cr",
           "suffix:mini.co.id",
           "suffix:mini.co.il",
           "suffix:mini.co.kr",
@@ -14497,7 +14858,6 @@
           "suffix:mini.com.br",
           "suffix:mini.com.cy",
           "suffix:mini.com.gr",
-          "suffix:mini.com.gt",
           "suffix:mini.com.hr",
           "suffix:mini.com.mk",
           "suffix:mini.com.mo",
@@ -14724,6 +15084,7 @@
           "suffix:bmw.ca",
           "suffix:bmw.ch",
           "suffix:bmw.cl",
+          "suffix:bmw.co.cr",
           "suffix:bmw.co.id",
           "suffix:bmw.co.jp",
           "suffix:bmw.co.kr",
@@ -14735,9 +15096,14 @@
           "suffix:bmw.com.au",
           "suffix:bmw.com.br",
           "suffix:bmw.com.co",
+          "suffix:bmw.com.do",
+          "suffix:bmw.com.ec",
+          "suffix:bmw.com.gt",
           "suffix:bmw.com.mt",
           "suffix:bmw.com.mx",
           "suffix:bmw.com.my",
+          "suffix:bmw.com.pe",
+          "suffix:bmw.com.ph",
           "suffix:bmw.com.sg",
           "suffix:bmw.com.uy",
           "suffix:bmw.cz",
@@ -14769,10 +15135,13 @@
           "suffix:bmwmotorrad.com.sg",
           "suffix:bmwusa.com",
           "suffix:mini.ca",
+          "suffix:mini.cl",
+          "suffix:mini.co.cr",
           "suffix:mini.co.uk",
           "suffix:mini.com.co",
           "suffix:mini.com.do",
           "suffix:mini.com.ec",
+          "suffix:mini.com.gt",
           "suffix:mini.com.pe",
           "suffix:mini.com.uy",
           "suffix:mini.de",
@@ -14791,7 +15160,6 @@
       "BRIDGESTONE": {
         "deferred": [
           "suffix:bandag.cc",
-          "suffix:bandag.com",
           "suffix:bastropfirestone.com",
           "suffix:blizzak-juken.jp",
           "suffix:bookmybridgestonetyre.com",
@@ -14827,7 +15195,6 @@
           "suffix:firestonedrivestore.com",
           "suffix:firestoneip.com",
           "suffix:firestonerewards.com",
-          "suffix:gcrtires.com",
           "suffix:jsbridgestone.com",
           "suffix:menshin-channel.com",
           "suffix:monitrix.net",
@@ -14839,12 +15206,8 @@
           "suffix:store-bridgestonesports.com",
           "suffix:thetread.com"
         ],
-        "excluded": [
-          "suffix:bridgestone",
-          "suffix:nokiantyres.cn",
-          "suffix:nokiantyres.com"
-        ],
         "narrower": [
+          "suffix:bandag.com",
           "suffix:bridgestone-asiapacific.com",
           "suffix:bridgestone-korea.co.kr",
           "suffix:bridgestone.cl",
@@ -14887,9 +15250,15 @@
           "suffix:firestonecompleteautocare.com",
           "suffix:firestonetire.ca",
           "suffix:firestonetire.com",
+          "suffix:gcrtires.com",
           "suffix:hibdontire.com",
           "suffix:tiresplus.com",
           "suffix:wheelworks.net"
+        ],
+        "excluded": [
+          "suffix:bridgestone",
+          "suffix:nokiantyres.cn",
+          "suffix:nokiantyres.com"
         ]
       },
       "BYBIT": {
@@ -14973,16 +15342,24 @@
         ]
       },
       "CERN": {
-        "open": [
+        "narrower": [
           "suffix:ams02.space",
+          "suffix:cern",
           "suffix:cern.ch",
-          "suffix:cixp.net",
+          "suffix:cixp.net"
+        ],
+        "open": [
           "suffix:dotcernpilot.info",
           "suffix:ippog.org",
           "suffix:linearcollider.org"
-        ],
+        ]
+      },
+      "CHEGG": {
         "narrower": [
-          "suffix:cern"
+          "suffix:chegg.com"
+        ],
+        "open": [
+          "suffix:cheggcdn.com"
         ]
       },
       "CHINAMOBILE": {
@@ -15048,6 +15425,17 @@
           "suffix:collaboraoffice.com"
         ]
       },
+      "COREL": {
+        "narrower": [
+          "suffix:corel.com",
+          "suffix:coreldraw.com"
+        ],
+        "open": [
+          "suffix:corel.net",
+          "suffix:coreldraw.app",
+          "suffix:corelstore.com"
+        ]
+      },
       "CTRIP": {
         "regional": [
           "suffix:ak-p.tripcdn.com",
@@ -15058,18 +15446,18 @@
           "suffix:aw-p.tripcdn.com",
           "suffix:aw-s.tripcdn.com"
         ],
-        "open": [
+        "limited_elsewhere": [
           "suffix:ctrip.co.id",
-          "suffix:ctrip.co.kr",
-          "suffix:ctrip.co.th",
           "suffix:ctrip.com.hk",
           "suffix:ctrip.my",
           "suffix:ctrip.sg",
+          "suffix:trip.com"
+        ],
+        "open": [
+          "suffix:ctrip.co.kr",
+          "suffix:ctrip.co.th",
           "suffix:ctripbuy.hk",
           "suffix:hhtravel.com.tw"
-        ],
-        "limited_elsewhere": [
-          "suffix:trip.com"
         ]
       },
       "DEEPIN": {
@@ -15108,6 +15496,14 @@
           "suffix:microad.co.jp",
           "suffix:microad.jp",
           "suffix:socdm.com"
+        ]
+      },
+      "DRIBBBLE": {
+        "open": [
+          "suffix:drbl.in"
+        ],
+        "narrower": [
+          "suffix:dribbble.com"
         ]
       },
       "DRWEB": {
@@ -15186,6 +15582,15 @@
           "suffix:esp8266.com"
         ]
       },
+      "ESRI": {
+        "narrower": [
+          "suffix:arcgis.com",
+          "suffix:esri.com"
+        ],
+        "open": [
+          "suffix:arcgisonline.com"
+        ]
+      },
       "FACEBOOK": {
         "retired": [
           "suffix:crowdtangle.com",
@@ -15247,6 +15652,14 @@
         ]
       },
       "GETUI": {},
+      "GIFFGAFF": {
+        "narrower": [
+          "suffix:giffgaff.com"
+        ],
+        "open": [
+          "suffix:giffgaff.design"
+        ]
+      },
       "GITHUB-COPILOT": {
         "blocked": [
           "exact:copilot-telemetry-service.githubusercontent.com",
@@ -15526,6 +15939,15 @@
           "suffix:herokuapp.com"
         ]
       },
+      "HKEDCITY": {
+        "narrower": [
+          "suffix:edcity.hk",
+          "suffix:hkedcity.net"
+        ],
+        "open": [
+          "suffix:hkreadingcity.net"
+        ]
+      },
       "HKETGROUP": {
         "open": [
           "suffix:etnet.com.cn",
@@ -15687,6 +16109,15 @@
       "INOREADER": {
         "narrower": [
           "suffix:inoreader.com"
+        ]
+      },
+      "INSHOT": {
+        "open": [
+          "suffix:inshot.cc",
+          "suffix:inshotapp.com"
+        ],
+        "narrower": [
+          "suffix:inshot.com"
         ]
       },
       "INTUIT": {
@@ -15961,8 +16392,6 @@
           "suffix:mini.by",
           "suffix:mini.cc",
           "suffix:mini.ch",
-          "suffix:mini.cl",
-          "suffix:mini.co.cr",
           "suffix:mini.co.id",
           "suffix:mini.co.il",
           "suffix:mini.co.kr",
@@ -15974,7 +16403,6 @@
           "suffix:mini.com.br",
           "suffix:mini.com.cy",
           "suffix:mini.com.gr",
-          "suffix:mini.com.gt",
           "suffix:mini.com.hr",
           "suffix:mini.com.mk",
           "suffix:mini.com.mo",
@@ -16109,10 +16537,13 @@
         ],
         "narrower": [
           "suffix:mini.ca",
+          "suffix:mini.cl",
+          "suffix:mini.co.cr",
           "suffix:mini.co.uk",
           "suffix:mini.com.co",
           "suffix:mini.com.do",
           "suffix:mini.com.ec",
+          "suffix:mini.com.gt",
           "suffix:mini.com.pe",
           "suffix:mini.com.uy",
           "suffix:mini.de"
@@ -16127,32 +16558,40 @@
       "MOTOROLA": {
         "open": [
           "suffix:hellomoto.com",
+          "suffix:motorola.co",
+          "suffix:motorola.co.id",
+          "suffix:motorola.co.th",
+          "suffix:motorola.com.pr",
+          "suffix:motorola.net",
+          "suffix:motorolacareers.com",
+          "suffix:motorolanews.com",
+          "suffix:motorolasolutions.com"
+        ],
+        "narrower": [
           "suffix:moto.com",
           "suffix:motorola.ca",
           "suffix:motorola.cl",
-          "suffix:motorola.co",
-          "suffix:motorola.co.id",
           "suffix:motorola.co.jp",
-          "suffix:motorola.co.th",
           "suffix:motorola.co.uk",
+          "suffix:motorola.com",
           "suffix:motorola.com.au",
           "suffix:motorola.com.co",
           "suffix:motorola.com.pe",
-          "suffix:motorola.com.pr",
           "suffix:motorola.de",
           "suffix:motorola.es",
           "suffix:motorola.fr",
           "suffix:motorola.gr",
           "suffix:motorola.in",
           "suffix:motorola.it",
-          "suffix:motorola.net",
-          "suffix:motorola.vn",
-          "suffix:motorolacareers.com",
-          "suffix:motorolanews.com",
-          "suffix:motorolasolutions.com"
+          "suffix:motorola.vn"
+        ]
+      },
+      "MSI": {
+        "open": [
+          "suffix:msi.cn"
         ],
         "narrower": [
-          "suffix:motorola.com"
+          "suffix:msi.com"
         ]
       },
       "MUJI": {},
@@ -16175,6 +16614,14 @@
           "regexp:(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
           "regexp:(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
           "regexp:(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
+        ]
+      },
+      "NEWEGG": {
+        "narrower": [
+          "suffix:newegg.com"
+        ],
+        "open": [
+          "suffix:neweggimages.com"
         ]
       },
       "NICEGRAM": {
@@ -16290,6 +16737,17 @@
           "exact:sentry.ppy.sh"
         ]
       },
+      "PANASONIC": {
+        "narrower": [
+          "suffix:panasonic",
+          "suffix:panasonic.com",
+          "suffix:panasonic.jp"
+        ],
+        "open": [
+          "suffix:panasonic.cn",
+          "suffix:technics.com"
+        ]
+      },
       "PAYPAL": {
         "regional": [
           "suffix:anfutong.cn",
@@ -16316,6 +16774,7 @@
           "suffix:ilongman.com",
           "suffix:pearson.ch",
           "suffix:pearsonactivelearn.com",
+          "suffix:pearsoncanada.ca",
           "suffix:pearsonplaces.com.au"
         ],
         "deferred": [
@@ -16344,15 +16803,11 @@
           "suffix:pearson-anaya.com",
           "suffix:pearson-schule.ch",
           "suffix:pearson-studium.ch",
-          "suffix:pearson.cl",
           "suffix:pearson.co.in",
-          "suffix:pearson.co.jp",
           "suffix:pearson.com.ar",
           "suffix:pearson.com.uy",
           "suffix:pearson.es",
           "suffix:pearsonassessment.nl",
-          "suffix:pearsoncanada.ca",
-          "suffix:pearsonclinical.com.br",
           "suffix:pearsoncmg.com",
           "suffix:pearsoncred.com",
           "suffix:pearsoned.com",
@@ -16371,6 +16826,11 @@
           "suffix:stark-verlag.ch",
           "suffix:themathsfactor.com",
           "suffix:xn--pearsonenespaol-brb.com"
+        ],
+        "excluded": [
+          "suffix:pearson.cl",
+          "suffix:pearson.co.jp",
+          "suffix:pearsonclinical.com.br"
         ]
       },
       "PIKPAK": {
@@ -16482,7 +16942,38 @@
           "suffix:us.weibo.com"
         ]
       },
+      "SKILLSHARE": {
+        "narrower": [
+          "suffix:skillshare.com"
+        ]
+      },
       "SNODEHOME": {},
+      "SOFTBANK": {
+        "open": [
+          "suffix:sb-mobile.jp",
+          "suffix:sb-telecom.net",
+          "suffix:softbank-ipo.com",
+          "suffix:softbank-jp.com",
+          "suffix:softbank-robotics.com",
+          "suffix:softbank-telecom.com",
+          "suffix:softbank-telecom.net",
+          "suffix:softbank.jp",
+          "suffix:softbank.tv",
+          "suffix:softbankbb.com",
+          "suffix:softbankbb.net",
+          "suffix:softbankci.com",
+          "suffix:softbankhawksstore.jp",
+          "suffix:softbankmobile.net",
+          "suffix:softbankrobotics.com",
+          "suffix:softbanktelecom.com",
+          "suffix:softbankusa.net",
+          "suffix:softbankventuresasia.com",
+          "suffix:softbankworld.com"
+        ],
+        "narrower": [
+          "suffix:softbank"
+        ]
+      },
       "SPEEDTEST": {
         "pattern": [
           "regexp:^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
@@ -16727,6 +17218,14 @@
           "suffix:testipv6.cn"
         ]
       },
+      "TEX": {
+        "narrower": [
+          "suffix:ctan.org",
+          "suffix:latex-project.org",
+          "suffix:miktex.org",
+          "suffix:tug.org"
+        ]
+      },
       "THETYPE": {
         "open": [
           "suffix:thetype.cloud"
@@ -16901,15 +17400,10 @@
           "suffix:volvopenta.us",
           "suffix:volvosaatio.fi",
           "suffix:volvospares.com",
-          "suffix:volvotruckcenter.be",
-          "suffix:volvotruckcenter.dk",
-          "suffix:volvotruckcenter.es",
-          "suffix:volvotruckcenter.fi",
           "suffix:volvotruckcenter.it",
           "suffix:volvotruckcenter.kr",
           "suffix:volvotruckcenter.kz",
           "suffix:volvotruckcenter.nl",
-          "suffix:volvotruckcenter.no",
           "suffix:volvotruckrental.be",
           "suffix:volvotrucks.az",
           "suffix:volvotrucks.by",
@@ -16953,6 +17447,11 @@
           "suffix:volvodefense.com",
           "suffix:volvogroup.be",
           "suffix:volvogroup.com.br",
+          "suffix:volvotruckcenter.be",
+          "suffix:volvotruckcenter.dk",
+          "suffix:volvotruckcenter.es",
+          "suffix:volvotruckcenter.fi",
+          "suffix:volvotruckcenter.no",
           "suffix:volvotruckcenter.se",
           "suffix:volvotrucks.ae",
           "suffix:volvotrucks.al",
@@ -17173,6 +17672,11 @@
         "covered": 4,
         "total": 4
       },
+      "2GIS": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 14
+      },
       "36KR": {
         "status": "full",
         "covered": 6,
@@ -17187,6 +17691,11 @@
         "status": "full",
         "covered": 3,
         "total": 3
+      },
+      "4PDA": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 1
       },
       "4PLEBS": {
         "status": "full",
@@ -17643,6 +18152,11 @@
         "covered": 6,
         "total": 6
       },
+      "BETTEREXPLAINED": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 1
+      },
       "BILIBILI": {
         "status": "partial",
         "covered": 49,
@@ -17888,6 +18402,11 @@
         "covered": 11,
         "total": 11
       },
+      "CHEGG": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 2
+      },
       "CHESSCOM": {
         "status": "full",
         "covered": 2,
@@ -18082,6 +18601,11 @@
         "status": "full",
         "covered": 7,
         "total": 7
+      },
+      "COREL": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 5
       },
       "COSTCO": {
         "status": "full",
@@ -18373,6 +18897,11 @@
         "covered": 4,
         "total": 4
       },
+      "DRIBBBLE": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 2
+      },
       "DROPBOX": {
         "status": "full",
         "covered": 25,
@@ -18532,6 +19061,11 @@
         "status": "partial",
         "covered": 4,
         "total": 7
+      },
+      "ESRI": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 3
       },
       "ETHEREUM": {
         "status": "full",
@@ -18803,6 +19337,11 @@
         "covered": 2,
         "total": 2
       },
+      "GIFFGAFF": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 2
+      },
       "GIMY": {
         "status": "full",
         "covered": 4,
@@ -19038,6 +19577,11 @@
         "covered": 3,
         "total": 3
       },
+      "HKEDCITY": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 3
+      },
       "HKETGROUP": {
         "status": "partial",
         "covered": 11,
@@ -19247,6 +19791,11 @@
         "status": "narrower",
         "covered": 0,
         "total": 1
+      },
+      "INSHOT": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 3
       },
       "INSTAGRAM": {
         "status": "full",
@@ -19933,6 +20482,11 @@
         "covered": 72,
         "total": 72
       },
+      "MSI": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 2
+      },
       "MUBI": {
         "status": "full",
         "covered": 2,
@@ -19987,6 +20541,11 @@
         "status": "partial",
         "covered": 24,
         "total": 28
+      },
+      "NEWEGG": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 2
       },
       "NEWSCORP": {
         "status": "full",
@@ -20247,6 +20806,11 @@
         "status": "full",
         "covered": 2,
         "total": 2
+      },
+      "PANASONIC": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 5
       },
       "PANDANET": {
         "status": "full",
@@ -20763,6 +21327,11 @@
         "covered": 1,
         "total": 1
       },
+      "SKILLSHARE": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 1
+      },
       "SKY": {
         "status": "full",
         "covered": 13,
@@ -20802,6 +21371,11 @@
         "status": "partial",
         "covered": 2,
         "total": 3
+      },
+      "SOFTBANK": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 20
       },
       "SOGOU": {
         "status": "full",
@@ -21132,6 +21706,11 @@
         "status": "partial",
         "covered": 35,
         "total": 36
+      },
+      "TEX": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 4
       },
       "TGBUS": {
         "status": "full",
@@ -21881,7 +22460,7 @@
     },
     "same_name_counts": {
       "full": 754,
-      "narrower": 22,
+      "narrower": 38,
       "partial": 168
     },
     "blocker_only": 1736

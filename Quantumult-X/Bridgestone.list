@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 55
+# Rule Count: 57
 
 host,commercial.bridgestone.com.br,proxy
 host,commercial.bridgestone.com.mx,proxy
@@ -14,6 +14,7 @@ host,tires.bridgestone.com.ar,proxy
 host,tires.bridgestone.com.br,proxy
 host,tires.bridgestone.com.co,proxy
 host,tires.bridgestone.com.mx,proxy
+host,www.bandag.com,proxy
 host,www.bridgestone-asiapacific.com,proxy
 host,www.bridgestone-korea.co.kr,proxy
 host,www.bridgestone.cl,proxy
@@ -53,6 +54,7 @@ host,www.firestonecomercial.com.mx,proxy
 host,www.firestonecompleteautocare.com,proxy
 host,www.firestonetire.ca,proxy
 host,www.firestonetire.com,proxy
+host,www.gcrtires.com,proxy
 host,www.hibdontire.com,proxy
 host,www.tiresplus.com,proxy
 host,www.wheelworks.net,proxy

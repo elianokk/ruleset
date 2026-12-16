@@ -139,6 +139,19 @@ for host, product in [('feedly.com', 'Feedly'), ('www.inoreader.com', 'Inoreader
     CASES.append((host, [*DIRECT, *MAIN, product], [product]))
 CASES.append(('community.ebay.cn', [*DIRECT, 'China', 'Ebay', 'E-commerce'], ['Ebay', 'E-commerce']))
 
+for host, expected in [
+    ('www.msi.com', ['MSI']), ('www.newegg.com', ['Newegg', 'E-commerce']),
+    ('opendata.cern.ch', ['CERN', 'Academic']), ('www.motorola.co.jp', ['Motorola']),
+    ('www.ctrip.sg', ['Trip.com']), ('www.alibabacloud.com.sg', ['Alibaba Cloud Intl']),
+    ('www.alibabacloud.com', ['Alibaba Cloud Intl']), ('docs.alipay.hk', ['Alipay HK']),
+    ('app.tuta.com', ['Tuta']), ('group.softbank', ['SoftBank']), ('holdings.panasonic', ['Panasonic']),
+]:
+    CASES.append((host, [*DIRECT, 'China', *MAIN, *expected], expected))
+
+for host in ('www.alibabacloud.com.sg', 'www.alibabacloud.com'):
+    CASES.append((host, ['Alibaba', 'Alibaba Cloud', 'Alibaba Cloud Intl'], ['Alibaba Cloud Intl']))
+CASES.append(('cn.alibabacloud.com', ['Alibaba Cloud Intl', 'Alibaba Cloud'], ['Alibaba Cloud']))
+
 TENANTS = {
     **{'probe.' + root: [] for root in sorted(TENANT_ROOTS)},
     'ipgeo.vercel.app': ['IP Check'], 'dropbox.zendesk.com': ['Dropbox', 'Cloud Storage'],
@@ -188,7 +201,8 @@ def check_payment_and_social(scopes):
 
 def check_shared(scopes):
     for name, scope in scopes.items():
-        for root in (*TENANT_ROOTS, 'zendesk.com', 'intuit', 'vercel.com', 'zscaler.net', 'cern'):
+        for root in (*TENANT_ROOTS, 'zendesk.com', 'intuit', 'vercel.com', 'zscaler.net',
+                     'cern', 'panasonic', 'softbank'):
             if ('suffix', root) in scope:
                 raise BuildError(f'{name}: unreviewed shared or top-level suffix {root}')
     for name, hosts in {'PayPal CN': ['www.paypal.cn', 'objects.paypal.cn'], 'Nike CN': ['www.nike.com.cn'],
@@ -468,7 +482,11 @@ def classify_upstream(base, upstream, unmapped, *, managed=frozenset(), reviews=
                     detail[reason].append(('keyword', 'regexp', 'suffix', 'exact')[kind] + ':' + value)
             gaps[name] = dict(detail)
         same_name[name] = {'status': status, 'covered': count, 'total': total}
-    return {'counts': dict(Counter(row['status'] for row in groups.values())), 'groups': groups,
+    # Rank the still-open records only. A partially matched suffix is not a missing service.
+    pending = sorted(((name, len(detail['open'])) for name, detail in gaps.items() if detail.get('open')),
+                     key=lambda item: (-item[1], item[0]))
+    return {'priority_groups': dict(pending),
+            'counts': dict(Counter(row['status'] for row in groups.values())), 'groups': groups,
             'gap_counts': dict(counts), 'gaps': gaps,
             'same_name': same_name, 'same_name_counts': dict(Counter(r['status'] for r in same_name.values())),
             'blocker_only': sum(row['blocker_only'] for row in groups.values())}
@@ -603,6 +621,9 @@ def markdown(data):
     facebook = sum('Facebook' in r['subscriptions'] for r in suspects)
     registered = sum('registrant' in r for r in suspects)
     changed = sum('registration_scope_changed' in r for r in suspects)
+    priority = list(data['upstream']['priority_groups'].items())[:5]
+    unconfirmed = Counter(name for row in suspects if 'registrant' not in row
+                          for name in ('Facebook', 'Instagram', 'PayPal') if name in row['subscriptions'])
     lines = [
         '# 规则质量报告', '',
         '[返回首页](../README.md) · [构建流程](PIPELINE.md) · [逐项结果](../.ruleset/quality-report.json)', '',
@@ -651,6 +672,9 @@ def markdown(data):
         f'待核对域名中，{registered} 个登记在 Meta 或 Instagram 名下。'
         f'另有 {changed} 个域名的来源或匹配范围与登记时不同。'
         '登记信息无法确认登录、支付等用途。这些域名继续留在复核清单，放行规则不变。', '',
+        *(['以下订阅中的候选域名还缺少与当前规则范围一致的登记证据。' +
+           '、'.join(f'{name} {count} 个' for name, count in sorted(unconfirmed.items())) + '。', '']
+          if unconfirmed else []),
         '[Meta 已停用 CrowdTangle](https://about.fb.com/news/2023/11/new-tools-to-support-independent-research/)。'
         '[Workplace 已于 2026 年 5 月 31 日关闭](https://about.fb.com/news/2021/10/workplace-fifth-birthday/)。'
         '`Facebook`、`Meta` 和 `Social Intl` 已移除这两项服务的后缀。'
@@ -704,6 +728,10 @@ def markdown(data):
         '同一域名在不同分组分别计数。`upstream.gaps` 列出分组和匹配方式，fastoo 只计数量。', '',
         '| 差异原因 | 条数 |', '| :--- | ---: |',
         *(f'| {label} | {gaps.get(key, 0):,} |' for key, label in GAP_LABELS.items()), '',
+        *(['按待核实记录数排序，优先检查' + '、'.join(f'`{name}`（{n} 条）' for name, n in priority) + '。', '']
+          if priority else []),
+        '同名分组的待查记录和服务入口的变动见[发布对比](../.ruleset/publication-changes.json)。'
+        '对比范围包括订阅归属、匹配方式和资料链接。网站内容是否仍然有效，需要另行核实。', '',
         '`PayPal CN` 收录中国区入口，`paypalbeacon.com` 归入 `Telemetry` 和 `Privacy`。'
         '[Braintree 两个支付接口](https://developer.paypal.com/braintree/graphql/guides/making_api_calls/)'
         '按完整主机名收录在 `Braintree`、`PayPal` 和 `Payments Intl`。', '',

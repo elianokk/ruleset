@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 55
+# Rule Count: 57
 
 domain_set:
   - commercial.bridgestone.com.br
@@ -15,6 +15,7 @@ domain_set:
   - tires.bridgestone.com.br
   - tires.bridgestone.com.co
   - tires.bridgestone.com.mx
+  - www.bandag.com
   - www.bridgestone-asiapacific.com
   - www.bridgestone-korea.co.kr
   - www.bridgestone.cl
@@ -54,6 +55,7 @@ domain_set:
   - www.firestonecompleteautocare.com
   - www.firestonetire.ca
   - www.firestonetire.com
+  - www.gcrtires.com
   - www.hibdontire.com
   - www.tiresplus.com
   - www.wheelworks.net

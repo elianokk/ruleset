@@ -1,0 +1,18 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 13
+
+host,2gis.ae,proxy
+host,2gis.am,proxy
+host,2gis.az,proxy
+host,2gis.by,proxy
+host,2gis.ge,proxy
+host,2gis.kg,proxy
+host,2gis.kz,proxy
+host,2gis.ru,proxy
+host,2gis.tj,proxy
+host,2gis.uz,proxy
+host,account.2gis.com,proxy
+host,dev.2gis.com,proxy
+host,docs.2gis.com,proxy

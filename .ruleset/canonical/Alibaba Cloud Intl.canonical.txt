@@ -1,0 +1,7 @@
+DOMAIN,www.alibabacloud.com
+DOMAIN,www.alibabacloud.com.au
+DOMAIN,www.alibabacloud.com.hk
+DOMAIN,www.alibabacloud.com.my
+DOMAIN,www.alibabacloud.com.sg
+DOMAIN,www.alibabacloud.com.tw
+DOMAIN,www.alicloud.com

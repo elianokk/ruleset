@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 109
+# Rule Count: 114
 
 DOMAIN,assets.volvo.com
 DOMAIN,www.vfsco.com
@@ -36,6 +36,11 @@ DOMAIN,www.volvobuses.us
 DOMAIN,www.volvodefense.com
 DOMAIN,www.volvogroup.be
 DOMAIN,www.volvogroup.com.br
+DOMAIN,www.volvotruckcenter.be
+DOMAIN,www.volvotruckcenter.dk
+DOMAIN,www.volvotruckcenter.es
+DOMAIN,www.volvotruckcenter.fi
+DOMAIN,www.volvotruckcenter.no
 DOMAIN,www.volvotruckcenter.se
 DOMAIN,www.volvotrucks.ae
 DOMAIN,www.volvotrucks.al

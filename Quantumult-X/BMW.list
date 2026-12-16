@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 136
+# Rule Count: 147
 
+host,bmw.com.ec,proxy
 host,configurator.bmw-motorrad.com,proxy
 host,configure.bmw.co.uk,proxy
 host,configure.mini.co.uk,proxy
@@ -10,6 +11,7 @@ host,faq.mini.ca,proxy
 host,login.bmwusa.com,proxy
 host,mibanco.bmw.es,proxy
 host,mini.ca,proxy
+host,mini.co.cr,proxy
 host,mini.com.do,proxy
 host,mini.com.ec,proxy
 host,mini.com.uy,proxy
@@ -84,6 +86,7 @@ host,www.bmw.bg,proxy
 host,www.bmw.ca,proxy
 host,www.bmw.ch,proxy
 host,www.bmw.cl,proxy
+host,www.bmw.co.cr,proxy
 host,www.bmw.co.id,proxy
 host,www.bmw.co.jp,proxy
 host,www.bmw.co.kr,proxy
@@ -95,9 +98,14 @@ host,www.bmw.com.ar,proxy
 host,www.bmw.com.au,proxy
 host,www.bmw.com.br,proxy
 host,www.bmw.com.co,proxy
+host,www.bmw.com.do,proxy
+host,www.bmw.com.ec,proxy
+host,www.bmw.com.gt,proxy
 host,www.bmw.com.mt,proxy
 host,www.bmw.com.mx,proxy
 host,www.bmw.com.my,proxy
+host,www.bmw.com.pe,proxy
+host,www.bmw.com.ph,proxy
 host,www.bmw.com.sg,proxy
 host,www.bmw.com.uy,proxy
 host,www.bmw.cz,proxy
@@ -128,8 +136,11 @@ host,www.bmwmotorcycles.com,proxy
 host,www.bmwmotorrad.com.ph,proxy
 host,www.bmwmotorrad.com.sg,proxy
 host,www.mini.ca,proxy
+host,www.mini.cl,proxy
+host,www.mini.co.cr,proxy
 host,www.mini.co.uk,proxy
 host,www.mini.com.co,proxy
+host,www.mini.com.gt,proxy
 host,www.mini.com.pe,proxy
 host,www.mini.de,proxy
 host,www.rentaride.bmw-motorrad.com,proxy

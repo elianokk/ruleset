@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 112
+# Updated: 2026/12/15
+# Rule Count: 113
 
+DOMAIN,4pda.to
 DOMAIN,bbs.boingboing.net
 DOMAIN,www.quora.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,18p2p.com

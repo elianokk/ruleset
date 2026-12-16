@@ -33,4 +33,8 @@ DOMAIN,tw.trip.com
 DOMAIN,uk.trip.com
 DOMAIN,us.trip.com
 DOMAIN,vn.trip.com
+DOMAIN,www.ctrip.co.id
+DOMAIN,www.ctrip.com.hk
+DOMAIN,www.ctrip.my
+DOMAIN,www.ctrip.sg
 DOMAIN,www.trip.com

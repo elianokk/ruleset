@@ -9,6 +9,7 @@ DOMAIN,tires.bridgestone.com.ar
 DOMAIN,tires.bridgestone.com.br
 DOMAIN,tires.bridgestone.com.co
 DOMAIN,tires.bridgestone.com.mx
+DOMAIN,www.bandag.com
 DOMAIN,www.bridgestone-asiapacific.com
 DOMAIN,www.bridgestone-korea.co.kr
 DOMAIN,www.bridgestone.cl
@@ -48,6 +49,7 @@ DOMAIN,www.firestonecomercial.com.mx
 DOMAIN,www.firestonecompleteautocare.com
 DOMAIN,www.firestonetire.ca
 DOMAIN,www.firestonetire.com
+DOMAIN,www.gcrtires.com
 DOMAIN,www.hibdontire.com
 DOMAIN,www.tiresplus.com
 DOMAIN,www.wheelworks.net

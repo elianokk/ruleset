@@ -1,0 +1,19 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 13
+
+domain_set:
+  - 2gis.ae
+  - 2gis.am
+  - 2gis.az
+  - 2gis.by
+  - 2gis.ge
+  - 2gis.kg
+  - 2gis.kz
+  - 2gis.ru
+  - 2gis.tj
+  - 2gis.uz
+  - account.2gis.com
+  - dev.2gis.com
+  - docs.2gis.com

@@ -1,9 +1,11 @@
 """Compare final client scopes against the last verified publication, including manual pushes."""
+from collections import defaultdict
 import json
 import os
 from pathlib import Path
 import subprocess
 
+from brand_review import load as load_reviews
 from build import ROOT, STATE, write_if_changed
 
 
@@ -38,6 +40,52 @@ def upstream_changes(before, after):
             'added': sorted(new - old), 'removed': sorted(old - new)}
 
 
+def registry_records(name, data):
+    """Keep all assignments for a host, independent of row order and grouping."""
+    records = defaultdict(set)
+    if name == 'service-endpoints':
+        for row in data:
+            for raw in row['hosts']:
+                kind = 'suffix' if raw.startswith('+.') else 'exact'
+                records[raw.removeprefix('+.')].add((row['name'], row['category'], row['scope'],
+                                                    kind, row['evidence']))
+    elif name == 'brand-reviews':
+        for (brand, source, kind, value, attrs), (row, hosts) in load_reviews(data).items():
+            records[value].add((brand, source, kind, attrs, row['decision'], row.get('route', ''),
+                                tuple(hosts), tuple(sorted(set(row['evidence'])))))
+    elif name == 'registration-evidence':
+        for row in data['groups']:
+            for host in row['hosts']:
+                records[host].add((row['source'], row['organization'], data['evidence'].replace('{HOST}', host)))
+    else:
+        raise ValueError(f'Unknown registry: {name}')
+    return records
+
+
+REGISTRY_FIELDS = {
+    'service-endpoints': ('name', 'category', 'scope', 'kind', 'evidence'),
+    'brand-reviews': ('brand', 'source', 'kind', 'attrs', 'decision', 'route', 'hosts', 'evidence'),
+    'registration-evidence': ('source', 'organization', 'evidence'),
+}
+
+
+def registry_changes(name, before, after):
+    old, new = registry_records(name, before), registry_records(name, after)
+
+    def describe(rows):
+        return [dict(zip(REGISTRY_FIELDS[name], row, strict=True)) for row in sorted(rows)]
+
+    return {key: {'before': describe(old[key]), 'after': describe(new[key])}
+            for key in sorted(old.keys() | new.keys()) if old[key] != new[key]}
+
+
+def pending_changes(before, after):
+    def pending(gaps):
+        return {(name, rule) for name, rows in gaps.items() for rule in rows.get('open', [])}
+    old, new = pending(before), pending(after)
+    return {'added': sorted(new - old), 'left_review': sorted(old - new)}
+
+
 def report():
     base = git('log', '-1', '--format=%H', '--', '.ruleset/last-full-check.json').decode().strip()
     if not base:
@@ -70,6 +118,16 @@ def report():
     # Keep added and removed groups distinct from a local subscription rename.
     lock = '.ruleset/cache/loyalsoldier-geosite/lock.json'
     changes['upstream_groups'] = upstream_changes(prior(lock), json.loads((ROOT / lock).read_bytes()))
+    changes['pending_changes'] = pending_changes(old['upstream']['gaps'], new['upstream']['gaps'])
+    changes['registries'] = {
+        name: registry_changes(name, prior(f'.ruleset/registry/{name}.json'), current(f'registry/{name}'))
+        for name in REGISTRY_FIELDS
+    }
+    changes['new_service_suffixes'] = [
+        {'host': host, 'name': name} for host, diff in changes['registries']['service-endpoints'].items()
+        for name in sorted({r['name'] for r in diff['after'] if r['kind'] == 'suffix'} -
+                           {r['name'] for r in diff['before'] if r['kind'] == 'suffix'})
+    ]
     return changes
 
 
@@ -78,5 +136,7 @@ if __name__ == '__main__':
     write_if_changed(STATE / 'publication-changes.json',
                      (json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode())
     print(f"Compared with {data['baseline']}: {len(data['rules'])} changed subscriptions")
+    if data['new_service_suffixes']:
+        print('::warning::New service suffixes include subdomains. See .ruleset/publication-changes.json')
     if data['large_changes']:
         print('::warning::Large subscription changes. See .ruleset/publication-changes.json')

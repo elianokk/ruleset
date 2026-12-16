@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 136
+# Rule Count: 147
 
+DOMAIN,bmw.com.ec
 DOMAIN,configurator.bmw-motorrad.com
 DOMAIN,configure.bmw.co.uk
 DOMAIN,configure.mini.co.uk
@@ -10,6 +11,7 @@ DOMAIN,faq.mini.ca
 DOMAIN,login.bmwusa.com
 DOMAIN,mibanco.bmw.es
 DOMAIN,mini.ca
+DOMAIN,mini.co.cr
 DOMAIN,mini.com.do
 DOMAIN,mini.com.ec
 DOMAIN,mini.com.uy
@@ -84,6 +86,7 @@ DOMAIN,www.bmw.bg
 DOMAIN,www.bmw.ca
 DOMAIN,www.bmw.ch
 DOMAIN,www.bmw.cl
+DOMAIN,www.bmw.co.cr
 DOMAIN,www.bmw.co.id
 DOMAIN,www.bmw.co.jp
 DOMAIN,www.bmw.co.kr
@@ -95,9 +98,14 @@ DOMAIN,www.bmw.com.ar
 DOMAIN,www.bmw.com.au
 DOMAIN,www.bmw.com.br
 DOMAIN,www.bmw.com.co
+DOMAIN,www.bmw.com.do
+DOMAIN,www.bmw.com.ec
+DOMAIN,www.bmw.com.gt
 DOMAIN,www.bmw.com.mt
 DOMAIN,www.bmw.com.mx
 DOMAIN,www.bmw.com.my
+DOMAIN,www.bmw.com.pe
+DOMAIN,www.bmw.com.ph
 DOMAIN,www.bmw.com.sg
 DOMAIN,www.bmw.com.uy
 DOMAIN,www.bmw.cz
@@ -128,8 +136,11 @@ DOMAIN,www.bmwmotorcycles.com
 DOMAIN,www.bmwmotorrad.com.ph
 DOMAIN,www.bmwmotorrad.com.sg
 DOMAIN,www.mini.ca
+DOMAIN,www.mini.cl
+DOMAIN,www.mini.co.cr
 DOMAIN,www.mini.co.uk
 DOMAIN,www.mini.com.co
+DOMAIN,www.mini.com.gt
 DOMAIN,www.mini.com.pe
 DOMAIN,www.mini.de
 DOMAIN,www.rentaride.bmw-motorrad.com

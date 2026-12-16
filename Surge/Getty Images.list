@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 5
+
+DOMAIN,api.gettyimages.com
+DOMAIN,contributors.gettyimages.com
+DOMAIN,developer.gettyimages.com
+DOMAIN,gettyimages.com
+DOMAIN,www.gettyimages.com

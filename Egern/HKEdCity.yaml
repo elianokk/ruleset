@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 6
+
+domain_set:
+  - parent.edcity.hk
+  - static.edcity.hk
+  - student.edcity.hk
+  - teacher.edcity.hk
+  - www.edcity.hk
+  - www.hkedcity.net

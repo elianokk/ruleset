@@ -1,19 +1,28 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 466
+# Rule Count: 479
 
+host,ams02.space,proxy
 host,angle.com.tw,proxy
 host,beck-online.beck.de,proxy
+host,careers.cern,proxy
+host,cds.cern.ch,proxy
+host,cixp.net,proxy
+host,ctan.org,proxy
 host,databank.worldbank.org,proxy
 host,database.asahi.com,proxy
 host,dl.begellhouse.com,proxy
+host,educational-resources.web.cern.ch,proxy
 host,elib.maruzen.co.jp,proxy
 host,firstsearch.oclc.org,proxy
 host,home.cern,proxy
 host,imperial.insendi.com,proxy
 host,medone-education.thieme.com,proxy
+host,miktex.org,proxy
 host,muse.jhu.edu,proxy
+host,opendata-forum.cern.ch,proxy
+host,opendata.cern.ch,proxy
 host,scholar.google.ae,proxy
 host,scholar.google.at,proxy
 host,scholar.google.be,proxy
@@ -91,7 +100,11 @@ host,scholar.googleusercontent.com,proxy
 host,scholar.l.google.com,proxy
 host,t21.nikkei.co.jp,proxy
 host,t21ipau.nikkei.co.jp,proxy
+host,tug.org,proxy
+host,visit.cern,proxy
 host,wrds-www.wharton.upenn.edu,proxy
+host,www.cixp.net,proxy
+host,www.latex-project.org,proxy
 host-suffix,1lib.cloud,proxy
 host-suffix,1lib.cz,proxy
 host-suffix,1lib.domains,proxy

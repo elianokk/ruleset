@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "js.arcgis.com",
+        "webapps-cdn.esri.com",
+        "www.arcgis.com",
+        "www.esri.com"
+      ]
+    }
+  ]
+}

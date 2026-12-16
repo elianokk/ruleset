@@ -1,0 +1,4 @@
+DOMAIN,ctan.org
+DOMAIN,miktex.org
+DOMAIN,tug.org
+DOMAIN,www.latex-project.org

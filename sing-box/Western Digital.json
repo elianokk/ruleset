@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "support-en.wd.com",
+        "www.wd.com",
+        "www.wdc.com",
+        "www.westerndigital.com"
+      ]
+    }
+  ]
+}

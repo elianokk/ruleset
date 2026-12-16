@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 5
+
+host,club.panasonic.jp,proxy
+host,holdings.panasonic,proxy
+host,jpn.faq.panasonic.com,proxy
+host,panasonic.jp,proxy
+host,www.panasonic.com,proxy

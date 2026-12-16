@@ -1,0 +1,5 @@
+DOMAIN,creator.skillshare.com
+DOMAIN,join.skillshare.com
+DOMAIN,static-web-prod.skillshare.com
+DOMAIN,static.skillshare.com
+DOMAIN,www.skillshare.com

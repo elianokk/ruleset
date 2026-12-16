@@ -1,0 +1,5 @@
+DOMAIN,club.panasonic.jp
+DOMAIN,holdings.panasonic
+DOMAIN,jpn.faq.panasonic.com
+DOMAIN,panasonic.jp
+DOMAIN,www.panasonic.com

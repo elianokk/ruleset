@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "api.gettyimages.com",
+        "contributors.gettyimages.com",
+        "developer.gettyimages.com",
+        "gettyimages.com",
+        "www.gettyimages.com"
+      ]
+    }
+  ]
+}

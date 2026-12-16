@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "4pda.to",
         "bbs.boingboing.net",
         "www.quora.com.cdn.cloudflare.net"
       ],

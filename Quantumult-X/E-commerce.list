@@ -1,15 +1,19 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 1204
+# Rule Count: 1208
 
 host,api-p.videomarket.jp,proxy
 host,community.ebay.cn,proxy
+host,developer.newegg.com,proxy
 host,ebay-25-assets.s3-us-west-1.amazonaws.com,proxy
 host,ecapi-pchome.cdn.hinet.net,proxy
 host,funko.my.site.com,proxy
+host,kb.newegg.com,proxy
 host,merchant.tmall.hk,proxy
 host,rule.tmall.hk,proxy
+host,sellerportal.newegg.com,proxy
+host,www.newegg.com,proxy
 host,www.tmall.hk,proxy
 host-suffix,21centuryaccess.com,proxy
 host-suffix,24.place,proxy

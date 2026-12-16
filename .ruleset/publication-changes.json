@@ -1,37 +1,98 @@
 {
-  "baseline": "5f2a5ee5d1f9435f258489f2ccb288a7bea02f94",
-  "run_id": "49495694530",
-  "run_attempt": "1",
+  "baseline": "35496c22bfd41edd8f3d016692773b6bcad02d33",
+  "run_id": null,
+  "run_attempt": null,
   "added": [
-    "AccuWeather",
-    "Air China Intl",
-    "Anker Intl",
-    "CERN",
-    "Collabora",
-    "EasyList",
-    "Espressif Global",
-    "FastStone",
-    "Feedly",
-    "GoFundMe",
-    "Gravatar",
-    "Inoreader",
-    "Motorola",
-    "Musixmatch",
-    "Open Collective",
-    "Organic Maps",
-    "Qwant",
-    "RSSHub",
-    "Setapp",
-    "Startpage",
-    "Tailscale",
-    "Tmall HK",
-    "Trip.com",
-    "Uber Eats",
-    "Zeplin"
+    "2GIS",
+    "4PDA",
+    "Alibaba Cloud Intl",
+    "Alipay HK",
+    "BetterExplained",
+    "Chegg",
+    "Corel",
+    "Dribbble",
+    "Esri",
+    "Getty Images",
+    "HKEdCity",
+    "InShot",
+    "MSI",
+    "Newegg",
+    "Panasonic",
+    "Skillshare",
+    "SoftBank",
+    "TeX",
+    "TrueNAS",
+    "Tuta",
+    "Western Digital",
+    "giffgaff"
   ],
   "removed": [],
   "rules": {
-    "Academic": {
+    "2GIS": {
+      "added": {
+        "count": 13,
+        "ip": 0,
+        "domains": 13,
+        "examples": [
+          [
+            "domain",
+            "2gis.ae"
+          ],
+          [
+            "domain",
+            "2gis.am"
+          ],
+          [
+            "domain",
+            "2gis.az"
+          ],
+          [
+            "domain",
+            "2gis.by"
+          ],
+          [
+            "domain",
+            "2gis.ge"
+          ],
+          [
+            "domain",
+            "2gis.kg"
+          ],
+          [
+            "domain",
+            "2gis.kz"
+          ],
+          [
+            "domain",
+            "2gis.ru"
+          ],
+          [
+            "domain",
+            "2gis.tj"
+          ],
+          [
+            "domain",
+            "2gis.uz"
+          ],
+          [
+            "domain",
+            "account.2gis.com"
+          ],
+          [
+            "domain",
+            "dev.2gis.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "4PDA": {
       "added": {
         "count": 1,
         "ip": 0,
@@ -39,7 +100,7 @@
         "examples": [
           [
             "domain",
-            "home.cern"
+            "4pda.to"
           ]
         ]
       },
@@ -51,7 +112,115 @@
       },
       "large_change": false
     },
-    "AccuWeather": {
+    "Academic": {
+      "added": {
+        "count": 13,
+        "ip": 0,
+        "domains": 13,
+        "examples": [
+          [
+            "domain",
+            "ams02.space"
+          ],
+          [
+            "domain",
+            "careers.cern"
+          ],
+          [
+            "domain",
+            "cds.cern.ch"
+          ],
+          [
+            "domain",
+            "cixp.net"
+          ],
+          [
+            "domain",
+            "ctan.org"
+          ],
+          [
+            "domain",
+            "educational-resources.web.cern.ch"
+          ],
+          [
+            "domain",
+            "miktex.org"
+          ],
+          [
+            "domain",
+            "opendata-forum.cern.ch"
+          ],
+          [
+            "domain",
+            "opendata.cern.ch"
+          ],
+          [
+            "domain",
+            "tug.org"
+          ],
+          [
+            "domain",
+            "visit.cern"
+          ],
+          [
+            "domain",
+            "www.cixp.net"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Alibaba Cloud Intl": {
+      "added": {
+        "count": 7,
+        "ip": 0,
+        "domains": 7,
+        "examples": [
+          [
+            "domain",
+            "www.alibabacloud.com"
+          ],
+          [
+            "domain",
+            "www.alibabacloud.com.au"
+          ],
+          [
+            "domain",
+            "www.alibabacloud.com.hk"
+          ],
+          [
+            "domain",
+            "www.alibabacloud.com.my"
+          ],
+          [
+            "domain",
+            "www.alibabacloud.com.sg"
+          ],
+          [
+            "domain",
+            "www.alibabacloud.com.tw"
+          ],
+          [
+            "domain",
+            "www.alicloud.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Alipay HK": {
       "added": {
         "count": 3,
         "ip": 0,
@@ -59,135 +228,15 @@
         "examples": [
           [
             "domain",
-            "api.accuweather.com"
+            "docs.alipay.hk"
           ],
           [
             "domain",
-            "developer.accuweather.com"
+            "render.alipay.hk"
           ],
           [
             "domain",
-            "www.accuweather.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Air China Intl": {
-      "added": {
-        "count": 28,
-        "ip": 0,
-        "domains": 28,
-        "examples": [
-          [
-            "domain",
-            "www.airchina.ae"
-          ],
-          [
-            "domain",
-            "www.airchina.at"
-          ],
-          [
-            "domain",
-            "www.airchina.ca"
-          ],
-          [
-            "domain",
-            "www.airchina.ch"
-          ],
-          [
-            "domain",
-            "www.airchina.co.id"
-          ],
-          [
-            "domain",
-            "www.airchina.co.in"
-          ],
-          [
-            "domain",
-            "www.airchina.co.th"
-          ],
-          [
-            "domain",
-            "www.airchina.co.uk"
-          ],
-          [
-            "domain",
-            "www.airchina.com.au"
-          ],
-          [
-            "domain",
-            "www.airchina.com.br"
-          ],
-          [
-            "domain",
-            "www.airchina.com.my"
-          ],
-          [
-            "domain",
-            "www.airchina.com.ph"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Anker Intl": {
-      "added": {
-        "count": 10,
-        "ip": 0,
-        "domains": 10,
-        "examples": [
-          [
-            "domain",
-            "mysecurity.eufylife.com"
-          ],
-          [
-            "domain",
-            "passport.anker.com"
-          ],
-          [
-            "domain",
-            "service.anker.com"
-          ],
-          [
-            "domain",
-            "support.anker.com"
-          ],
-          [
-            "domain",
-            "www.anker-in.com"
-          ],
-          [
-            "domain",
-            "www.anker.com"
-          ],
-          [
-            "domain",
-            "www.ankersolix.com"
-          ],
-          [
-            "domain",
-            "www.eufy.com"
-          ],
-          [
-            "domain",
-            "www.eufymake.com"
-          ],
-          [
-            "domain",
-            "www.soundcore.com"
+            "www.alipayhk.com"
           ]
         ]
       },
@@ -201,41 +250,97 @@
     },
     "BMW": {
       "added": {
-        "count": 8,
+        "count": 11,
         "ip": 0,
-        "domains": 8,
+        "domains": 11,
         "examples": [
           [
             "domain",
-            "mini.com.do"
+            "bmw.com.ec"
           ],
           [
             "domain",
-            "mini.com.ec"
+            "mini.co.cr"
           ],
           [
             "domain",
-            "mini.com.uy"
+            "www.bmw.co.cr"
           ],
           [
             "domain",
-            "www.bmw.cl"
+            "www.bmw.com.do"
           ],
           [
             "domain",
-            "www.bmw.com.co"
+            "www.bmw.com.ec"
           ],
           [
             "domain",
-            "www.bmw.com.uy"
+            "www.bmw.com.gt"
           ],
           [
             "domain",
-            "www.mini.com.co"
+            "www.bmw.com.pe"
           ],
           [
             "domain",
-            "www.mini.com.pe"
+            "www.bmw.com.ph"
+          ],
+          [
+            "domain",
+            "www.mini.cl"
+          ],
+          [
+            "domain",
+            "www.mini.co.cr"
+          ],
+          [
+            "domain",
+            "www.mini.com.gt"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "BetterExplained": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain",
+            "betterexplained.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Bridgestone": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain",
+            "www.bandag.com"
+          ],
+          [
+            "domain",
+            "www.gcrtires.com"
           ]
         ]
       },
@@ -249,13 +354,65 @@
     },
     "CERN": {
       "added": {
+        "count": 9,
+        "ip": 0,
+        "domains": 9,
+        "examples": [
+          [
+            "domain",
+            "ams02.space"
+          ],
+          [
+            "domain",
+            "careers.cern"
+          ],
+          [
+            "domain",
+            "cds.cern.ch"
+          ],
+          [
+            "domain",
+            "cixp.net"
+          ],
+          [
+            "domain",
+            "educational-resources.web.cern.ch"
+          ],
+          [
+            "domain",
+            "opendata-forum.cern.ch"
+          ],
+          [
+            "domain",
+            "opendata.cern.ch"
+          ],
+          [
+            "domain",
+            "visit.cern"
+          ],
+          [
+            "domain",
+            "www.cixp.net"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Chegg": {
+      "added": {
         "count": 1,
         "ip": 0,
         "domains": 1,
         "examples": [
           [
             "domain",
-            "home.cern"
+            "www.chegg.com"
           ]
         ]
       },
@@ -267,31 +424,7 @@
       },
       "large_change": false
     },
-    "Collabora": {
-      "added": {
-        "count": 2,
-        "ip": 0,
-        "domains": 2,
-        "examples": [
-          [
-            "domain",
-            "www.collabora.com"
-          ],
-          [
-            "domain",
-            "www.collaboraoffice.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Developer": {
+    "Corel": {
       "added": {
         "count": 7,
         "ip": 0,
@@ -299,31 +432,59 @@
         "examples": [
           [
             "domain",
-            "board-manager.espressif.com"
+            "account.corel.com"
           ],
           [
             "domain",
-            "components.espressif.com"
+            "community.coreldraw.com"
           ],
           [
             "domain",
-            "developer.espressif.com"
+            "myaccount.corel.com"
           ],
           [
             "domain",
-            "docs.espressif.com"
+            "support.corel.com"
           ],
           [
             "domain",
-            "documentation.espressif.com"
+            "web.coreldraw.com"
           ],
           [
             "domain",
-            "www.esp32.com"
+            "www.corel.com"
           ],
           [
             "domain",
-            "www.espressif.com"
+            "www.coreldraw.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Dribbble": {
+      "added": {
+        "count": 3,
+        "ip": 0,
+        "domains": 3,
+        "examples": [
+          [
+            "domain",
+            "developer.dribbble.com"
+          ],
+          [
+            "domain",
+            "dribbble.com"
+          ],
+          [
+            "domain",
+            "help.dribbble.com"
           ]
         ]
       },
@@ -343,19 +504,19 @@
         "examples": [
           [
             "domain",
-            "community.ebay.cn"
+            "developer.newegg.com"
           ],
           [
             "domain",
-            "merchant.tmall.hk"
+            "kb.newegg.com"
           ],
           [
             "domain",
-            "rule.tmall.hk"
+            "sellerportal.newegg.com"
           ],
           [
             "domain",
-            "www.tmall.hk"
+            "www.newegg.com"
           ]
         ]
       },
@@ -367,19 +528,27 @@
       },
       "large_change": false
     },
-    "EasyList": {
+    "Esri": {
       "added": {
-        "count": 2,
+        "count": 4,
         "ip": 0,
-        "domains": 2,
+        "domains": 4,
         "examples": [
           [
             "domain",
-            "easylist.to"
+            "js.arcgis.com"
           ],
           [
             "domain",
-            "forums.lanik.us"
+            "webapps-cdn.esri.com"
+          ],
+          [
+            "domain",
+            "www.arcgis.com"
+          ],
+          [
+            "domain",
+            "www.esri.com"
           ]
         ]
       },
@@ -391,71 +560,7 @@
       },
       "large_change": false
     },
-    "Ebay": {
-      "added": {
-        "count": 1,
-        "ip": 0,
-        "domains": 1,
-        "examples": [
-          [
-            "domain",
-            "community.ebay.cn"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Espressif Global": {
-      "added": {
-        "count": 7,
-        "ip": 0,
-        "domains": 7,
-        "examples": [
-          [
-            "domain",
-            "board-manager.espressif.com"
-          ],
-          [
-            "domain",
-            "components.espressif.com"
-          ],
-          [
-            "domain",
-            "developer.espressif.com"
-          ],
-          [
-            "domain",
-            "docs.espressif.com"
-          ],
-          [
-            "domain",
-            "documentation.espressif.com"
-          ],
-          [
-            "domain",
-            "www.esp32.com"
-          ],
-          [
-            "domain",
-            "www.espressif.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "FastStone": {
+    "Forums": {
       "added": {
         "count": 1,
         "ip": 0,
@@ -463,7 +568,7 @@
         "examples": [
           [
             "domain",
-            "www.faststone.org"
+            "4pda.to"
           ]
         ]
       },
@@ -475,23 +580,31 @@
       },
       "large_change": false
     },
-    "Feedly": {
+    "Getty Images": {
       "added": {
-        "count": 3,
+        "count": 5,
         "ip": 0,
-        "domains": 3,
+        "domains": 5,
         "examples": [
           [
             "domain",
-            "docs.feedly.com"
+            "api.gettyimages.com"
           ],
           [
             "domain",
-            "feedly.com"
+            "contributors.gettyimages.com"
           ],
           [
             "domain",
-            "s1.feedly.com"
+            "developer.gettyimages.com"
+          ],
+          [
+            "domain",
+            "gettyimages.com"
+          ],
+          [
+            "domain",
+            "www.gettyimages.com"
           ]
         ]
       },
@@ -503,23 +616,35 @@
       },
       "large_change": false
     },
-    "GoFundMe": {
+    "HKEdCity": {
       "added": {
-        "count": 3,
+        "count": 6,
         "ip": 0,
-        "domains": 3,
+        "domains": 6,
         "examples": [
           [
             "domain",
-            "cdn.gofundme.com"
+            "parent.edcity.hk"
           ],
           [
             "domain",
-            "support.gofundme.com"
+            "static.edcity.hk"
           ],
           [
             "domain",
-            "www.gofundme.com"
+            "student.edcity.hk"
+          ],
+          [
+            "domain",
+            "teacher.edcity.hk"
+          ],
+          [
+            "domain",
+            "www.edcity.hk"
+          ],
+          [
+            "domain",
+            "www.hkedcity.net"
           ]
         ]
       },
@@ -531,43 +656,15 @@
       },
       "large_change": false
     },
-    "Gravatar": {
+    "InShot": {
       "added": {
-        "count": 2,
+        "count": 1,
         "ip": 0,
-        "domains": 2,
+        "domains": 1,
         "examples": [
           [
             "domain",
-            "docs.gravatar.com"
-          ],
-          [
-            "domain",
-            "gravatar.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Inoreader": {
-      "added": {
-        "count": 2,
-        "ip": 0,
-        "domains": 2,
-        "examples": [
-          [
-            "domain",
-            "status.inoreader.com"
-          ],
-          [
-            "domain",
-            "www.inoreader.com"
+            "inshot.com"
           ]
         ]
       },
@@ -581,29 +678,61 @@
     },
     "MINI": {
       "added": {
+        "count": 4,
+        "ip": 0,
+        "domains": 4,
+        "examples": [
+          [
+            "domain",
+            "mini.co.cr"
+          ],
+          [
+            "domain",
+            "www.mini.cl"
+          ],
+          [
+            "domain",
+            "www.mini.co.cr"
+          ],
+          [
+            "domain",
+            "www.mini.com.gt"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "MSI": {
+      "added": {
         "count": 5,
         "ip": 0,
         "domains": 5,
         "examples": [
           [
             "domain",
-            "mini.com.do"
+            "amr.msi.com"
           ],
           [
             "domain",
-            "mini.com.ec"
+            "evse.msi.com"
           ],
           [
             "domain",
-            "mini.com.uy"
+            "ipc.msi.com"
           ],
           [
             "domain",
-            "www.mini.com.co"
+            "ruggedtablet.msi.com"
           ],
           [
             "domain",
-            "www.mini.com.pe"
+            "www.msi.com"
           ]
         ]
       },
@@ -617,25 +746,89 @@
     },
     "Motorola": {
       "added": {
+        "count": 38,
+        "ip": 0,
+        "domains": 38,
+        "examples": [
+          [
+            "domain",
+            "ar-me.support.motorola.com"
+          ],
+          [
+            "domain",
+            "de-de.support.motorola.com"
+          ],
+          [
+            "domain",
+            "en-apac.support.motorola.com"
+          ],
+          [
+            "domain",
+            "en-au.support.motorola.com"
+          ],
+          [
+            "domain",
+            "en-ca.support.motorola.com"
+          ],
+          [
+            "domain",
+            "en-emea.support.motorola.com"
+          ],
+          [
+            "domain",
+            "en-gb.support.motorola.com"
+          ],
+          [
+            "domain",
+            "en-in.support.motorola.com"
+          ],
+          [
+            "domain",
+            "en-me.support.motorola.com"
+          ],
+          [
+            "domain",
+            "es-ar.support.motorola.com"
+          ],
+          [
+            "domain",
+            "es-es.support.motorola.com"
+          ],
+          [
+            "domain",
+            "es-latam.support.motorola.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Newegg": {
+      "added": {
         "count": 4,
         "ip": 0,
         "domains": 4,
         "examples": [
           [
             "domain",
-            "assets.motorola.com"
+            "developer.newegg.com"
           ],
           [
             "domain",
-            "en-us.support.motorola.com"
+            "kb.newegg.com"
           ],
           [
             "domain",
-            "help.motorola.com"
+            "sellerportal.newegg.com"
           ],
           [
             "domain",
-            "www.motorola.com"
+            "www.newegg.com"
           ]
         ]
       },
@@ -647,71 +840,31 @@
       },
       "large_change": false
     },
-    "Musixmatch": {
+    "Panasonic": {
       "added": {
-        "count": 2,
+        "count": 5,
         "ip": 0,
-        "domains": 2,
+        "domains": 5,
         "examples": [
           [
             "domain",
-            "static.musixmatch.com"
+            "club.panasonic.jp"
           ],
           [
             "domain",
-            "www.musixmatch.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Open Collective": {
-      "added": {
-        "count": 3,
-        "ip": 0,
-        "domains": 3,
-        "examples": [
-          [
-            "domain",
-            "documentation.opencollective.com"
+            "holdings.panasonic"
           ],
           [
             "domain",
-            "images.opencollective.com"
+            "jpn.faq.panasonic.com"
           ],
           [
             "domain",
-            "opencollective.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Organic Maps": {
-      "added": {
-        "count": 2,
-        "ip": 0,
-        "domains": 2,
-        "examples": [
-          [
-            "domain",
-            "omaps.app"
+            "panasonic.jp"
           ],
           [
             "domain",
-            "organicmaps.app"
+            "www.panasonic.com"
           ]
         ]
       },
@@ -731,7 +884,7 @@
         "examples": [
           [
             "domain",
-            "www.pearson.ch"
+            "www.pearsoncanada.ca"
           ]
         ]
       },
@@ -743,23 +896,31 @@
       },
       "large_change": false
     },
-    "Qwant": {
+    "Skillshare": {
       "added": {
-        "count": 3,
+        "count": 5,
         "ip": 0,
-        "domains": 3,
+        "domains": 5,
         "examples": [
           [
             "domain",
-            "api.qwant.com"
+            "creator.skillshare.com"
           ],
           [
             "domain",
-            "help.qwant.com"
+            "join.skillshare.com"
           ],
           [
             "domain",
-            "www.qwant.com"
+            "static-web-prod.skillshare.com"
+          ],
+          [
+            "domain",
+            "static.skillshare.com"
+          ],
+          [
+            "domain",
+            "www.skillshare.com"
           ]
         ]
       },
@@ -771,19 +932,15 @@
       },
       "large_change": false
     },
-    "RSSHub": {
+    "SoftBank": {
       "added": {
-        "count": 2,
+        "count": 1,
         "ip": 0,
-        "domains": 2,
+        "domains": 1,
         "examples": [
           [
             "domain",
-            "docs.rsshub.app"
-          ],
-          [
-            "domain",
-            "rsshub.app"
+            "group.softbank"
           ]
         ]
       },
@@ -795,35 +952,7 @@
       },
       "large_change": false
     },
-    "Setapp": {
-      "added": {
-        "count": 3,
-        "ip": 0,
-        "domains": 3,
-        "examples": [
-          [
-            "domain",
-            "app.setapp.com"
-          ],
-          [
-            "domain",
-            "setapp.com"
-          ],
-          [
-            "domain",
-            "support.setapp.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Startpage": {
+    "TeX": {
       "added": {
         "count": 4,
         "ip": 0,
@@ -831,79 +960,19 @@
         "examples": [
           [
             "domain",
-            "app.startpage.com"
+            "ctan.org"
           ],
           [
             "domain",
-            "cdn.startpage.com"
+            "miktex.org"
           ],
           [
             "domain",
-            "support.startpage.com"
+            "tug.org"
           ],
           [
             "domain",
-            "www.startpage.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Tailscale": {
-      "added": {
-        "count": 4,
-        "ip": 0,
-        "domains": 4,
-        "examples": [
-          [
-            "domain",
-            "controlplane.tailscale.com"
-          ],
-          [
-            "domain",
-            "login.tailscale.com"
-          ],
-          [
-            "domain",
-            "status.tailscale.com"
-          ],
-          [
-            "domain",
-            "tailscale.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Tmall HK": {
-      "added": {
-        "count": 3,
-        "ip": 0,
-        "domains": 3,
-        "examples": [
-          [
-            "domain",
-            "merchant.tmall.hk"
-          ],
-          [
-            "domain",
-            "rule.tmall.hk"
-          ],
-          [
-            "domain",
-            "www.tmall.hk"
+            "www.latex-project.org"
           ]
         ]
       },
@@ -917,57 +986,25 @@
     },
     "Trip.com": {
       "added": {
-        "count": 36,
+        "count": 4,
         "ip": 0,
-        "domains": 36,
+        "domains": 4,
         "examples": [
           [
             "domain",
-            "ae.trip.com"
+            "www.ctrip.co.id"
           ],
           [
             "domain",
-            "at.trip.com"
+            "www.ctrip.com.hk"
           ],
           [
             "domain",
-            "au.trip.com"
+            "www.ctrip.my"
           ],
           [
             "domain",
-            "br.trip.com"
-          ],
-          [
-            "domain",
-            "ca.trip.com"
-          ],
-          [
-            "domain",
-            "de.trip.com"
-          ],
-          [
-            "domain",
-            "dk.trip.com"
-          ],
-          [
-            "domain",
-            "es.trip.com"
-          ],
-          [
-            "domain",
-            "fi.trip.com"
-          ],
-          [
-            "domain",
-            "fr.trip.com"
-          ],
-          [
-            "domain",
-            "gr.trip.com"
-          ],
-          [
-            "domain",
-            "hk.trip.com"
+            "www.ctrip.sg"
           ]
         ]
       },
@@ -979,19 +1016,63 @@
       },
       "large_change": false
     },
-    "Uber Eats": {
+    "TrueNAS": {
       "added": {
-        "count": 2,
+        "count": 6,
         "ip": 0,
-        "domains": 2,
+        "domains": 6,
         "examples": [
           [
             "domain",
-            "merchants.ubereats.com"
+            "api.truenas.com"
           ],
           [
             "domain",
-            "www.ubereats.com"
+            "apps.truenas.com"
+          ],
+          [
+            "domain",
+            "forums.truenas.com"
+          ],
+          [
+            "domain",
+            "portal.truenas.com"
+          ],
+          [
+            "domain",
+            "support.truenas.com"
+          ],
+          [
+            "domain",
+            "www.truenas.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Tuta": {
+      "added": {
+        "count": 3,
+        "ip": 0,
+        "domains": 3,
+        "examples": [
+          [
+            "domain",
+            "app.tuta.com"
+          ],
+          [
+            "domain",
+            "status.tuta.com"
+          ],
+          [
+            "domain",
+            "tuta.com"
           ]
         ]
       },
@@ -1005,17 +1086,29 @@
     },
     "Volvo": {
       "added": {
-        "count": 2,
+        "count": 5,
         "ip": 0,
-        "domains": 2,
+        "domains": 5,
         "examples": [
           [
             "domain",
-            "www.volvobrandshop.com"
+            "www.volvotruckcenter.be"
           ],
           [
             "domain",
-            "www.volvotruckcenter.se"
+            "www.volvotruckcenter.dk"
+          ],
+          [
+            "domain",
+            "www.volvotruckcenter.es"
+          ],
+          [
+            "domain",
+            "www.volvotruckcenter.fi"
+          ],
+          [
+            "domain",
+            "www.volvotruckcenter.no"
           ]
         ]
       },
@@ -1027,15 +1120,63 @@
       },
       "large_change": false
     },
-    "Zeplin": {
+    "Western Digital": {
       "added": {
-        "count": 1,
+        "count": 4,
         "ip": 0,
-        "domains": 1,
+        "domains": 4,
         "examples": [
           [
             "domain",
-            "zeplin.io"
+            "support-en.wd.com"
+          ],
+          [
+            "domain",
+            "www.wd.com"
+          ],
+          [
+            "domain",
+            "www.wdc.com"
+          ],
+          [
+            "domain",
+            "www.westerndigital.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "giffgaff": {
+      "added": {
+        "count": 5,
+        "ip": 0,
+        "domains": 5,
+        "examples": [
+          [
+            "domain",
+            "community.giffgaff.com"
+          ],
+          [
+            "domain",
+            "help.giffgaff.com"
+          ],
+          [
+            "domain",
+            "publicapi.giffgaff.com"
+          ],
+          [
+            "domain",
+            "static.giffgaff.com"
+          ],
+          [
+            "domain",
+            "www.giffgaff.com"
           ]
         ]
       },
@@ -1060,9 +1201,11 @@
       "commit": "188fad39574a1f2b200f99810cba4b599821fec2"
     },
     "unmapped": {
-      "none": 366,
+      "none": 320,
       "full": 156,
-      "partial": 113
+      "narrower": 17,
+      "partial": 113,
+      "policy_only": 12
     },
     "pending": 269,
     "icloud_pending": 32,
@@ -1080,9 +1223,9 @@
       "commit": "188fad39574a1f2b200f99810cba4b599821fec2"
     },
     "unmapped": {
-      "none": 320,
+      "none": 300,
       "full": 156,
-      "narrower": 17,
+      "narrower": 21,
       "partial": 113,
       "policy_only": 12
     },
@@ -1096,5 +1239,2641 @@
     "current": "202612142204",
     "added": [],
     "removed": []
-  }
+  },
+  "pending_changes": {
+    "added": [
+      [
+        "2GIS",
+        "suffix:2gis.com.cy"
+      ],
+      [
+        "2GIS",
+        "suffix:2gis.cz"
+      ],
+      [
+        "2GIS",
+        "suffix:2gis.tech"
+      ],
+      [
+        "CHEGG",
+        "suffix:cheggcdn.com"
+      ],
+      [
+        "COREL",
+        "suffix:corel.net"
+      ],
+      [
+        "COREL",
+        "suffix:coreldraw.app"
+      ],
+      [
+        "COREL",
+        "suffix:corelstore.com"
+      ],
+      [
+        "DRIBBBLE",
+        "suffix:drbl.in"
+      ],
+      [
+        "ESRI",
+        "suffix:arcgisonline.com"
+      ],
+      [
+        "GIFFGAFF",
+        "suffix:giffgaff.design"
+      ],
+      [
+        "HKEDCITY",
+        "suffix:hkreadingcity.net"
+      ],
+      [
+        "INSHOT",
+        "suffix:inshot.cc"
+      ],
+      [
+        "INSHOT",
+        "suffix:inshotapp.com"
+      ],
+      [
+        "MSI",
+        "suffix:msi.cn"
+      ],
+      [
+        "NEWEGG",
+        "suffix:neweggimages.com"
+      ],
+      [
+        "PANASONIC",
+        "suffix:panasonic.cn"
+      ],
+      [
+        "PANASONIC",
+        "suffix:technics.com"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:sb-mobile.jp"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:sb-telecom.net"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbank-ipo.com"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbank-jp.com"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbank-robotics.com"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbank-telecom.com"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbank-telecom.net"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbank.jp"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbank.tv"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbankbb.com"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbankbb.net"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbankci.com"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbankhawksstore.jp"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbankmobile.net"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbankrobotics.com"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbanktelecom.com"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbankusa.net"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbankventuresasia.com"
+      ],
+      [
+        "SOFTBANK",
+        "suffix:softbankworld.com"
+      ]
+    ],
+    "left_review": [
+      [
+        "ALIBABA",
+        "suffix:alibabacloud.com.au"
+      ],
+      [
+        "ALIBABA",
+        "suffix:alibabacloud.com.hk"
+      ],
+      [
+        "ALIBABA",
+        "suffix:alibabacloud.com.my"
+      ],
+      [
+        "ALIBABA",
+        "suffix:alibabacloud.com.sg"
+      ],
+      [
+        "ALIBABA",
+        "suffix:alibabacloud.com.tw"
+      ],
+      [
+        "ALIBABA",
+        "suffix:alicloud.com"
+      ],
+      [
+        "ALIBABA",
+        "suffix:alipay.hk"
+      ],
+      [
+        "CERN",
+        "suffix:ams02.space"
+      ],
+      [
+        "CERN",
+        "suffix:cern.ch"
+      ],
+      [
+        "CERN",
+        "suffix:cixp.net"
+      ],
+      [
+        "CTRIP",
+        "suffix:ctrip.co.id"
+      ],
+      [
+        "CTRIP",
+        "suffix:ctrip.com.hk"
+      ],
+      [
+        "CTRIP",
+        "suffix:ctrip.my"
+      ],
+      [
+        "CTRIP",
+        "suffix:ctrip.sg"
+      ],
+      [
+        "MOTOROLA",
+        "suffix:moto.com"
+      ],
+      [
+        "MOTOROLA",
+        "suffix:motorola.ca"
+      ],
+      [
+        "MOTOROLA",
+        "suffix:motorola.cl"
+      ],
+      [
+        "MOTOROLA",
+        "suffix:motorola.co.jp"
+      ],
+      [
+        "MOTOROLA",
+        "suffix:motorola.co.uk"
+      ],
+      [
+        "MOTOROLA",
+        "suffix:motorola.com.au"
+      ],
+      [
+        "MOTOROLA",
+        "suffix:motorola.com.co"
+      ],
+      [
+        "MOTOROLA",
+        "suffix:motorola.com.pe"
+      ],
+      [
+        "MOTOROLA",
+        "suffix:motorola.de"
+      ],
+      [
+        "MOTOROLA",
+        "suffix:motorola.es"
+      ],
+      [
+        "MOTOROLA",
+        "suffix:motorola.fr"
+      ],
+      [
+        "MOTOROLA",
+        "suffix:motorola.gr"
+      ],
+      [
+        "MOTOROLA",
+        "suffix:motorola.in"
+      ],
+      [
+        "MOTOROLA",
+        "suffix:motorola.it"
+      ],
+      [
+        "MOTOROLA",
+        "suffix:motorola.vn"
+      ]
+    ]
+  },
+  "registries": {
+    "service-endpoints": {
+      "2gis.ae": {
+        "before": [],
+        "after": [
+          {
+            "name": "2GIS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://2gis.ru/"
+          }
+        ]
+      },
+      "2gis.am": {
+        "before": [],
+        "after": [
+          {
+            "name": "2GIS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://2gis.ru/"
+          }
+        ]
+      },
+      "2gis.az": {
+        "before": [],
+        "after": [
+          {
+            "name": "2GIS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://2gis.ru/"
+          }
+        ]
+      },
+      "2gis.by": {
+        "before": [],
+        "after": [
+          {
+            "name": "2GIS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://2gis.ru/"
+          }
+        ]
+      },
+      "2gis.ge": {
+        "before": [],
+        "after": [
+          {
+            "name": "2GIS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://2gis.ru/"
+          }
+        ]
+      },
+      "2gis.kg": {
+        "before": [],
+        "after": [
+          {
+            "name": "2GIS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://2gis.ru/"
+          }
+        ]
+      },
+      "2gis.kz": {
+        "before": [],
+        "after": [
+          {
+            "name": "2GIS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://2gis.ru/"
+          }
+        ]
+      },
+      "2gis.ru": {
+        "before": [],
+        "after": [
+          {
+            "name": "2GIS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://2gis.ru/"
+          }
+        ]
+      },
+      "2gis.tj": {
+        "before": [],
+        "after": [
+          {
+            "name": "2GIS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://2gis.ru/"
+          }
+        ]
+      },
+      "2gis.uz": {
+        "before": [],
+        "after": [
+          {
+            "name": "2GIS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://2gis.ru/"
+          }
+        ]
+      },
+      "4pda.to": {
+        "before": [],
+        "after": [
+          {
+            "name": "4PDA",
+            "category": "Forums",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://4pda.to/"
+          }
+        ]
+      },
+      "account.2gis.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "2GIS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://dev.2gis.com/"
+          }
+        ]
+      },
+      "account.corel.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Corel",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.coreldraw.com/"
+          }
+        ]
+      },
+      "amr.msi.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "MSI",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.msi.cn/"
+          }
+        ]
+      },
+      "ams02.space": {
+        "before": [],
+        "after": [
+          {
+            "name": "CERN",
+            "category": "Academic",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://ams02.space/"
+          }
+        ]
+      },
+      "api.gettyimages.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Getty Images",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://developers.gettyimages.com/"
+          }
+        ]
+      },
+      "api.truenas.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "TrueNAS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.truenas.com/"
+          }
+        ]
+      },
+      "app.tuta.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Tuta",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://tuta.com/"
+          }
+        ]
+      },
+      "apps.truenas.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "TrueNAS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.truenas.com/"
+          }
+        ]
+      },
+      "ar-me.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "betterexplained.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "BetterExplained",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://betterexplained.com/"
+          }
+        ]
+      },
+      "careers.cern": {
+        "before": [],
+        "after": [
+          {
+            "name": "CERN",
+            "category": "Academic",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://home.cern/"
+          }
+        ]
+      },
+      "cds.cern.ch": {
+        "before": [],
+        "after": [
+          {
+            "name": "CERN",
+            "category": "Academic",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://home.cern/"
+          }
+        ]
+      },
+      "cixp.net": {
+        "before": [],
+        "after": [
+          {
+            "name": "CERN",
+            "category": "Academic",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://www.cixp.net/"
+          }
+        ]
+      },
+      "club.panasonic.jp": {
+        "before": [],
+        "after": [
+          {
+            "name": "Panasonic",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://panasonic.jp/"
+          }
+        ]
+      },
+      "community.coreldraw.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Corel",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.coreldraw.com/"
+          }
+        ]
+      },
+      "community.giffgaff.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "giffgaff",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.giffgaff.com/"
+          }
+        ]
+      },
+      "contributors.gettyimages.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Getty Images",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.istockphoto.com/"
+          }
+        ]
+      },
+      "creator.skillshare.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Skillshare",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://join.skillshare.com/"
+          }
+        ]
+      },
+      "ctan.org": {
+        "before": [],
+        "after": [
+          {
+            "name": "TeX",
+            "category": "Academic",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://ctan.org/"
+          }
+        ]
+      },
+      "de-de.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "dev.2gis.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "2GIS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://dev.2gis.com/"
+          }
+        ]
+      },
+      "developer.dribbble.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Dribbble",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://developer.dribbble.com/"
+          }
+        ]
+      },
+      "developer.gettyimages.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Getty Images",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://developers.gettyimages.com/"
+          }
+        ]
+      },
+      "developer.newegg.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Newegg",
+            "category": "E-commerce",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://developer.newegg.com/"
+          }
+        ]
+      },
+      "docs.2gis.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "2GIS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://dev.2gis.com/"
+          }
+        ]
+      },
+      "docs.alipay.hk": {
+        "before": [],
+        "after": [
+          {
+            "name": "Alipay HK",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.alipayhk.com/"
+          }
+        ]
+      },
+      "dribbble.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Dribbble",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://help.dribbble.com/"
+          }
+        ]
+      },
+      "educational-resources.web.cern.ch": {
+        "before": [],
+        "after": [
+          {
+            "name": "CERN",
+            "category": "Academic",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://home.cern/"
+          }
+        ]
+      },
+      "en-apac.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "en-au.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "en-ca.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "en-emea.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "en-gb.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "en-in.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "en-me.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "es-ar.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "es-es.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "es-latam.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "evse.msi.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "MSI",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.msi.cn/"
+          }
+        ]
+      },
+      "forums.truenas.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "TrueNAS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.truenas.com/"
+          }
+        ]
+      },
+      "fr-ca.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "fr-fr.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "gettyimages.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Getty Images",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://developers.gettyimages.com/"
+          }
+        ]
+      },
+      "group.softbank": {
+        "before": [],
+        "after": [
+          {
+            "name": "SoftBank",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://group.softbank/"
+          }
+        ]
+      },
+      "help.dribbble.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Dribbble",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://help.dribbble.com/"
+          }
+        ]
+      },
+      "help.giffgaff.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "giffgaff",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.giffgaff.com/"
+          }
+        ]
+      },
+      "holdings.panasonic": {
+        "before": [],
+        "after": [
+          {
+            "name": "Panasonic",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://panasonic.jp/"
+          }
+        ]
+      },
+      "id-id.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "inshot.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "InShot",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://inshot.com/"
+          }
+        ]
+      },
+      "ipc.msi.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "MSI",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.msi.cn/"
+          }
+        ]
+      },
+      "it-it.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "join.skillshare.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Skillshare",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://join.skillshare.com/"
+          }
+        ]
+      },
+      "jp-jp.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "jpn.faq.panasonic.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Panasonic",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://panasonic.jp/"
+          }
+        ]
+      },
+      "js.arcgis.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Esri",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.esri.com/"
+          }
+        ]
+      },
+      "kb.newegg.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Newegg",
+            "category": "E-commerce",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://developer.newegg.com/"
+          }
+        ]
+      },
+      "ko-kr.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "miktex.org": {
+        "before": [],
+        "after": [
+          {
+            "name": "TeX",
+            "category": "Academic",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://miktex.org/"
+          }
+        ]
+      },
+      "myaccount.corel.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Corel",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.coreldraw.com/"
+          }
+        ]
+      },
+      "opendata-forum.cern.ch": {
+        "before": [],
+        "after": [
+          {
+            "name": "CERN",
+            "category": "Academic",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://opendata.cern.ch/"
+          }
+        ]
+      },
+      "opendata.cern.ch": {
+        "before": [],
+        "after": [
+          {
+            "name": "CERN",
+            "category": "Academic",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://opendata.cern.ch/"
+          }
+        ]
+      },
+      "panasonic.jp": {
+        "before": [],
+        "after": [
+          {
+            "name": "Panasonic",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://panasonic.jp/"
+          }
+        ]
+      },
+      "parent.edcity.hk": {
+        "before": [],
+        "after": [
+          {
+            "name": "HKEdCity",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.edcity.hk/"
+          }
+        ]
+      },
+      "pl-pl.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "portal.truenas.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "TrueNAS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.truenas.com/"
+          }
+        ]
+      },
+      "pt-br.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "publicapi.giffgaff.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "giffgaff",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.giffgaff.com/"
+          }
+        ]
+      },
+      "render.alipay.hk": {
+        "before": [],
+        "after": [
+          {
+            "name": "Alipay HK",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.alipayhk.com/"
+          }
+        ]
+      },
+      "ro-ro.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "ruggedtablet.msi.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "MSI",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.msi.cn/"
+          }
+        ]
+      },
+      "sellerportal.newegg.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Newegg",
+            "category": "E-commerce",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://developer.newegg.com/"
+          }
+        ]
+      },
+      "static-web-prod.skillshare.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Skillshare",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://join.skillshare.com/"
+          }
+        ]
+      },
+      "static.edcity.hk": {
+        "before": [],
+        "after": [
+          {
+            "name": "HKEdCity",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.edcity.hk/"
+          }
+        ]
+      },
+      "static.giffgaff.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "giffgaff",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.giffgaff.com/"
+          }
+        ]
+      },
+      "static.skillshare.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Skillshare",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://join.skillshare.com/"
+          }
+        ]
+      },
+      "status.tuta.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Tuta",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://tuta.com/"
+          }
+        ]
+      },
+      "student.edcity.hk": {
+        "before": [],
+        "after": [
+          {
+            "name": "HKEdCity",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.edcity.hk/"
+          }
+        ]
+      },
+      "support-en.wd.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Western Digital",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://support-en.wd.com/"
+          }
+        ]
+      },
+      "support.corel.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Corel",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.coreldraw.com/"
+          }
+        ]
+      },
+      "support.truenas.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "TrueNAS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.truenas.com/"
+          }
+        ]
+      },
+      "teacher.edcity.hk": {
+        "before": [],
+        "after": [
+          {
+            "name": "HKEdCity",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.edcity.hk/"
+          }
+        ]
+      },
+      "tug.org": {
+        "before": [],
+        "after": [
+          {
+            "name": "TeX",
+            "category": "Academic",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://tug.org/"
+          }
+        ]
+      },
+      "tuta.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Tuta",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://tuta.com/"
+          }
+        ]
+      },
+      "vi-vn.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "visit.cern": {
+        "before": [],
+        "after": [
+          {
+            "name": "CERN",
+            "category": "Academic",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://home.cern/"
+          }
+        ]
+      },
+      "web.coreldraw.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Corel",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.coreldraw.com/"
+          }
+        ]
+      },
+      "webapps-cdn.esri.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Esri",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.esri.com/"
+          }
+        ]
+      },
+      "www.alibabacloud.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Alibaba Cloud Intl",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.alibabacloud.com/"
+          }
+        ]
+      },
+      "www.alibabacloud.com.au": {
+        "before": [],
+        "after": [
+          {
+            "name": "Alibaba Cloud Intl",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.alibabacloud.com.au/"
+          }
+        ]
+      },
+      "www.alibabacloud.com.hk": {
+        "before": [],
+        "after": [
+          {
+            "name": "Alibaba Cloud Intl",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.alibabacloud.com.hk/"
+          }
+        ]
+      },
+      "www.alibabacloud.com.my": {
+        "before": [],
+        "after": [
+          {
+            "name": "Alibaba Cloud Intl",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.alibabacloud.com.my/"
+          }
+        ]
+      },
+      "www.alibabacloud.com.sg": {
+        "before": [],
+        "after": [
+          {
+            "name": "Alibaba Cloud Intl",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.alibabacloud.com.sg/"
+          }
+        ]
+      },
+      "www.alibabacloud.com.tw": {
+        "before": [],
+        "after": [
+          {
+            "name": "Alibaba Cloud Intl",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.alibabacloud.com.tw/"
+          }
+        ]
+      },
+      "www.alicloud.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Alibaba Cloud Intl",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.alicloud.com/"
+          }
+        ]
+      },
+      "www.alipayhk.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Alipay HK",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.alipayhk.com/"
+          }
+        ]
+      },
+      "www.arcgis.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Esri",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.arcgis.com/"
+          }
+        ]
+      },
+      "www.chegg.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Chegg",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.chegg.org/"
+          }
+        ]
+      },
+      "www.cixp.net": {
+        "before": [],
+        "after": [
+          {
+            "name": "CERN",
+            "category": "Academic",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://www.cixp.net/"
+          }
+        ]
+      },
+      "www.corel.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Corel",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.coreldraw.com/"
+          }
+        ]
+      },
+      "www.coreldraw.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Corel",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.coreldraw.com/"
+          }
+        ]
+      },
+      "www.ctrip.co.id": {
+        "before": [],
+        "after": [
+          {
+            "name": "Trip.com",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.ctrip.co.id/"
+          }
+        ]
+      },
+      "www.ctrip.com.hk": {
+        "before": [],
+        "after": [
+          {
+            "name": "Trip.com",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.ctrip.com.hk/"
+          }
+        ]
+      },
+      "www.ctrip.my": {
+        "before": [],
+        "after": [
+          {
+            "name": "Trip.com",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.ctrip.my/"
+          }
+        ]
+      },
+      "www.ctrip.sg": {
+        "before": [],
+        "after": [
+          {
+            "name": "Trip.com",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.ctrip.sg/"
+          }
+        ]
+      },
+      "www.edcity.hk": {
+        "before": [],
+        "after": [
+          {
+            "name": "HKEdCity",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.edcity.hk/"
+          }
+        ]
+      },
+      "www.esri.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Esri",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.esri.com/"
+          }
+        ]
+      },
+      "www.gettyimages.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Getty Images",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.istockphoto.com/"
+          }
+        ]
+      },
+      "www.giffgaff.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "giffgaff",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.giffgaff.com/"
+          }
+        ]
+      },
+      "www.hkedcity.net": {
+        "before": [],
+        "after": [
+          {
+            "name": "HKEdCity",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.edcity.hk/"
+          }
+        ]
+      },
+      "www.latex-project.org": {
+        "before": [],
+        "after": [
+          {
+            "name": "TeX",
+            "category": "Academic",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://www.latex-project.org/"
+          }
+        ]
+      },
+      "www.moto.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "www.motorola.ca": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.ca/"
+          }
+        ]
+      },
+      "www.motorola.cl": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "www.motorola.co.jp": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.co.jp/"
+          }
+        ]
+      },
+      "www.motorola.co.uk": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.co.uk/"
+          }
+        ]
+      },
+      "www.motorola.com.au": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com.au/"
+          }
+        ]
+      },
+      "www.motorola.com.co": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "www.motorola.com.pe": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "www.motorola.de": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "www.motorola.es": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "www.motorola.fr": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "www.motorola.gr": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.gr/"
+          }
+        ]
+      },
+      "www.motorola.in": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "www.motorola.it": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      },
+      "www.motorola.vn": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.vn/"
+          }
+        ]
+      },
+      "www.msi.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "MSI",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.msi.cn/"
+          }
+        ]
+      },
+      "www.newegg.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Newegg",
+            "category": "E-commerce",
+            "scope": "service",
+            "kind": "exact",
+            "evidence": "https://developer.newegg.com/"
+          }
+        ]
+      },
+      "www.panasonic.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Panasonic",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://panasonic.jp/"
+          }
+        ]
+      },
+      "www.skillshare.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Skillshare",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://join.skillshare.com/"
+          }
+        ]
+      },
+      "www.truenas.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "TrueNAS",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.truenas.com/"
+          }
+        ]
+      },
+      "www.wd.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Western Digital",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.wd.com/"
+          }
+        ]
+      },
+      "www.wdc.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Western Digital",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.wdc.com/"
+          }
+        ]
+      },
+      "www.westerndigital.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Western Digital",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.wd.com/"
+          }
+        ]
+      },
+      "zh-asia.support.motorola.com": {
+        "before": [],
+        "after": [
+          {
+            "name": "Motorola",
+            "category": "Standalone",
+            "scope": "shared",
+            "kind": "exact",
+            "evidence": "https://www.motorola.com/fr/fr/country-selector"
+          }
+        ]
+      }
+    },
+    "brand-reviews": {
+      "bandag.com": {
+        "before": [
+          {
+            "brand": "Bridgestone",
+            "source": "bridgestone",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.bridgestone.com/products/off_the_road/contact/"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "brand": "Bridgestone",
+            "source": "bridgestone",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "",
+            "hosts": [
+              "www.bandag.com"
+            ],
+            "evidence": [
+              "https://www.bandag.com/"
+            ]
+          }
+        ]
+      },
+      "bmw.co.cr": {
+        "before": [
+          {
+            "brand": "BMW",
+            "source": "bmw",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.bmwgroup.com/en/company/locations.html"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "brand": "BMW",
+            "source": "bmw",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "",
+            "hosts": [
+              "www.bmw.co.cr"
+            ],
+            "evidence": [
+              "https://www.bmw.co.cr/"
+            ]
+          }
+        ]
+      },
+      "bmw.com.do": {
+        "before": [
+          {
+            "brand": "BMW",
+            "source": "bmw",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.bmwgroup.com/en/company/locations.html"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "brand": "BMW",
+            "source": "bmw",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "",
+            "hosts": [
+              "www.bmw.com.do"
+            ],
+            "evidence": [
+              "https://www.bmw.com.do/"
+            ]
+          }
+        ]
+      },
+      "bmw.com.ec": {
+        "before": [
+          {
+            "brand": "BMW",
+            "source": "bmw",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.bmwgroup.com/en/company/locations.html"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "brand": "BMW",
+            "source": "bmw",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "",
+            "hosts": [
+              "bmw.com.ec",
+              "www.bmw.com.ec"
+            ],
+            "evidence": [
+              "https://www.bmw.com.ec/"
+            ]
+          }
+        ]
+      },
+      "bmw.com.gt": {
+        "before": [
+          {
+            "brand": "BMW",
+            "source": "bmw",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.bmwgroup.com/en/company/locations.html"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "brand": "BMW",
+            "source": "bmw",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "",
+            "hosts": [
+              "www.bmw.com.gt"
+            ],
+            "evidence": [
+              "https://www.bmw.com.gt/"
+            ]
+          }
+        ]
+      },
+      "bmw.com.pe": {
+        "before": [
+          {
+            "brand": "BMW",
+            "source": "bmw",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.bmwgroup.com/en/company/locations.html"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "brand": "BMW",
+            "source": "bmw",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "",
+            "hosts": [
+              "www.bmw.com.pe"
+            ],
+            "evidence": [
+              "https://www.bmw.com.pe/"
+            ]
+          }
+        ]
+      },
+      "bmw.com.ph": {
+        "before": [
+          {
+            "brand": "BMW",
+            "source": "bmw",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.bmwgroup.com/en/company/locations.html"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "brand": "BMW",
+            "source": "bmw",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "",
+            "hosts": [
+              "www.bmw.com.ph"
+            ],
+            "evidence": [
+              "https://www.bmw.com.ph/"
+            ]
+          }
+        ]
+      },
+      "gcrtires.com": {
+        "before": [
+          {
+            "brand": "Bridgestone",
+            "source": "bridgestone",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.bridgestone.com/products/off_the_road/contact/"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "brand": "Bridgestone",
+            "source": "bridgestone",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "",
+            "hosts": [
+              "www.gcrtires.com"
+            ],
+            "evidence": [
+              "https://www.gcrtires.com/"
+            ]
+          }
+        ]
+      },
+      "mini.cl": {
+        "before": [
+          {
+            "brand": "BMW",
+            "source": "mini",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": []
+          }
+        ],
+        "after": [
+          {
+            "brand": "BMW",
+            "source": "mini",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "MINI",
+            "hosts": [
+              "www.mini.cl"
+            ],
+            "evidence": [
+              "https://www.mini.cl/"
+            ]
+          }
+        ]
+      },
+      "mini.co.cr": {
+        "before": [
+          {
+            "brand": "BMW",
+            "source": "mini",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": []
+          }
+        ],
+        "after": [
+          {
+            "brand": "BMW",
+            "source": "mini",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "MINI",
+            "hosts": [
+              "mini.co.cr",
+              "www.mini.co.cr"
+            ],
+            "evidence": [
+              "https://www.mini.co.cr/"
+            ]
+          }
+        ]
+      },
+      "mini.com.gt": {
+        "before": [
+          {
+            "brand": "BMW",
+            "source": "mini",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": []
+          }
+        ],
+        "after": [
+          {
+            "brand": "BMW",
+            "source": "mini",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "MINI",
+            "hosts": [
+              "www.mini.com.gt"
+            ],
+            "evidence": [
+              "https://www.mini.com.gt/"
+            ]
+          }
+        ]
+      },
+      "pearson.cl": {
+        "before": [
+          {
+            "brand": "Pearson",
+            "source": "pearson",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": []
+          }
+        ],
+        "after": [
+          {
+            "brand": "Pearson",
+            "source": "pearson",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "excluded",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.pearson.cl/"
+            ]
+          }
+        ]
+      },
+      "pearson.co.jp": {
+        "before": [
+          {
+            "brand": "Pearson",
+            "source": "pearson",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": []
+          }
+        ],
+        "after": [
+          {
+            "brand": "Pearson",
+            "source": "pearson",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "excluded",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.pearson.co.jp/"
+            ]
+          }
+        ]
+      },
+      "pearsoncanada.ca": {
+        "before": [
+          {
+            "brand": "Pearson",
+            "source": "pearson",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": []
+          }
+        ],
+        "after": [
+          {
+            "brand": "Pearson",
+            "source": "pearson",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "",
+            "hosts": [
+              "www.pearsoncanada.ca"
+            ],
+            "evidence": [
+              "https://www.pearsoncanada.ca/"
+            ]
+          }
+        ]
+      },
+      "pearsonclinical.com.br": {
+        "before": [
+          {
+            "brand": "Pearson",
+            "source": "pearson",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": []
+          }
+        ],
+        "after": [
+          {
+            "brand": "Pearson",
+            "source": "pearson",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "excluded",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.pearsonclinical.com.br/"
+            ]
+          }
+        ]
+      },
+      "volvotruckcenter.be": {
+        "before": [
+          {
+            "brand": "Volvo",
+            "source": "volvo",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.volvogroup.com/en/about-us/brands.html"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "brand": "Volvo",
+            "source": "volvo",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "",
+            "hosts": [
+              "www.volvotruckcenter.be"
+            ],
+            "evidence": [
+              "https://www.volvotruckcenter.be/"
+            ]
+          }
+        ]
+      },
+      "volvotruckcenter.dk": {
+        "before": [
+          {
+            "brand": "Volvo",
+            "source": "volvo",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.volvogroup.com/en/about-us/brands.html"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "brand": "Volvo",
+            "source": "volvo",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "",
+            "hosts": [
+              "www.volvotruckcenter.dk"
+            ],
+            "evidence": [
+              "https://www.volvotruckcenter.dk/"
+            ]
+          }
+        ]
+      },
+      "volvotruckcenter.es": {
+        "before": [
+          {
+            "brand": "Volvo",
+            "source": "volvo",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.volvogroup.com/en/about-us/brands.html"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "brand": "Volvo",
+            "source": "volvo",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "",
+            "hosts": [
+              "www.volvotruckcenter.es"
+            ],
+            "evidence": [
+              "https://www.volvotruckcenter.es/"
+            ]
+          }
+        ]
+      },
+      "volvotruckcenter.fi": {
+        "before": [
+          {
+            "brand": "Volvo",
+            "source": "volvo",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.volvogroup.com/en/about-us/brands.html"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "brand": "Volvo",
+            "source": "volvo",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "",
+            "hosts": [
+              "www.volvotruckcenter.fi"
+            ],
+            "evidence": [
+              "https://www.volvotruckcenter.fi/"
+            ]
+          }
+        ]
+      },
+      "volvotruckcenter.no": {
+        "before": [
+          {
+            "brand": "Volvo",
+            "source": "volvo",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "deferred",
+            "route": "",
+            "hosts": [],
+            "evidence": [
+              "https://www.volvogroup.com/en/about-us/brands.html"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "brand": "Volvo",
+            "source": "volvo",
+            "kind": "domain",
+            "attrs": [],
+            "decision": "approved",
+            "route": "",
+            "hosts": [
+              "www.volvotruckcenter.no"
+            ],
+            "evidence": [
+              "https://www.volvotruckcenter.no/"
+            ]
+          }
+        ]
+      }
+    },
+    "registration-evidence": {}
+  },
+  "new_service_suffixes": []
 }

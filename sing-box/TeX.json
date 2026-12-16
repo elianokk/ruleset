@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "ctan.org",
+        "miktex.org",
+        "tug.org",
+        "www.latex-project.org"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 4
+
+host,support-en.wd.com,proxy
+host,www.wd.com,proxy
+host,www.wdc.com,proxy
+host,www.westerndigital.com,proxy

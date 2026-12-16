@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 6
+
+domain_set:
+  - api.truenas.com
+  - apps.truenas.com
+  - forums.truenas.com
+  - portal.truenas.com
+  - support.truenas.com
+  - www.truenas.com

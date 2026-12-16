@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 112
+# Updated: 2026/12/15
+# Rule Count: 113
 
+host,4pda.to,proxy
 host,bbs.boingboing.net,proxy
 host,www.quora.com.cdn.cloudflare.net,proxy
 host-suffix,18p2p.com,proxy

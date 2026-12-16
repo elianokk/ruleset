@@ -1,0 +1,1 @@
+DOMAIN,group.softbank

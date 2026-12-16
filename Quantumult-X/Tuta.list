@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 3
+
+host,app.tuta.com,proxy
+host,status.tuta.com,proxy
+host,tuta.com,proxy

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 36
+# Rule Count: 40
 
 DOMAIN,ae.trip.com
 DOMAIN,at.trip.com
@@ -38,4 +38,8 @@ DOMAIN,tw.trip.com
 DOMAIN,uk.trip.com
 DOMAIN,us.trip.com
 DOMAIN,vn.trip.com
+DOMAIN,www.ctrip.co.id
+DOMAIN,www.ctrip.com.hk
+DOMAIN,www.ctrip.my
+DOMAIN,www.ctrip.sg
 DOMAIN,www.trip.com

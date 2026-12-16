@@ -1,0 +1,13 @@
+DOMAIN,2gis.ae
+DOMAIN,2gis.am
+DOMAIN,2gis.az
+DOMAIN,2gis.by
+DOMAIN,2gis.ge
+DOMAIN,2gis.kg
+DOMAIN,2gis.kz
+DOMAIN,2gis.ru
+DOMAIN,2gis.tj
+DOMAIN,2gis.uz
+DOMAIN,account.2gis.com
+DOMAIN,dev.2gis.com
+DOMAIN,docs.2gis.com

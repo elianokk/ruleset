@@ -1,0 +1,4 @@
+DOMAIN,support-en.wd.com
+DOMAIN,www.wd.com
+DOMAIN,www.wdc.com
+DOMAIN,www.westerndigital.com

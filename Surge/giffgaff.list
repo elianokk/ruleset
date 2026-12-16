@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 5
+
+DOMAIN,community.giffgaff.com
+DOMAIN,help.giffgaff.com
+DOMAIN,publicapi.giffgaff.com
+DOMAIN,static.giffgaff.com
+DOMAIN,www.giffgaff.com

@@ -593,25 +593,19 @@
         "bmw.by",
         "bmw.cc",
         "bmw.co.ao",
-        "bmw.co.cr",
         "bmw.co.il",
         "bmw.co.ke",
         "bmw.com.bd",
         "bmw.com.bn",
         "bmw.com.bo",
         "bmw.com.cy",
-        "bmw.com.do",
-        "bmw.com.ec",
         "bmw.com.ge",
-        "bmw.com.gt",
         "bmw.com.kh",
         "bmw.com.ky",
         "bmw.com.mk",
         "bmw.com.mo",
         "bmw.com.ni",
         "bmw.com.pa",
-        "bmw.com.pe",
-        "bmw.com.ph",
         "bmw.com.py",
         "bmw.com.sv",
         "bmw.com.tr",
@@ -1086,8 +1080,6 @@
         "mini.by",
         "mini.cc",
         "mini.ch",
-        "mini.cl",
-        "mini.co.cr",
         "mini.co.id",
         "mini.co.il",
         "mini.co.kr",
@@ -1099,7 +1091,6 @@
         "mini.com.br",
         "mini.com.cy",
         "mini.com.gr",
-        "mini.com.gt",
         "mini.com.hr",
         "mini.com.mk",
         "mini.com.mo",
@@ -1448,7 +1439,6 @@
       ],
       "values": [
         "bandag.cc",
-        "bandag.com",
         "bastropfirestone.com",
         "blizzak-juken.jp",
         "bookmybridgestonetyre.com",
@@ -1483,7 +1473,6 @@
         "firestonedrivestore.com",
         "firestoneip.com",
         "firestonerewards.com",
-        "gcrtires.com",
         "jsbridgestone.com",
         "menshin-channel.com",
         "monitrix.net",
@@ -2113,7 +2102,6 @@
         "pearson.com.uy",
         "pearson.es",
         "pearsonassessment.nl",
-        "pearsoncanada.ca",
         "pearsoncmg.com",
         "pearsoncred.com",
         "pearsoned.com",
@@ -2145,10 +2133,7 @@
       "commit": "de0da556efcedcde5a4f8e8499207418de689981",
       "evidence": [],
       "values": [
-        "pearson.cl",
-        "pearson.co.jp",
-        "pearson.com.ar",
-        "pearsonclinical.com.br"
+        "pearson.com.ar"
       ]
     },
     {
@@ -2797,15 +2782,10 @@
         "volvopenta.us",
         "volvosaatio.fi",
         "volvospares.com",
-        "volvotruckcenter.be",
-        "volvotruckcenter.dk",
-        "volvotruckcenter.es",
-        "volvotruckcenter.fi",
         "volvotruckcenter.it",
         "volvotruckcenter.kr",
         "volvotruckcenter.kz",
         "volvotruckcenter.nl",
-        "volvotruckcenter.no",
         "volvotruckrental.be",
         "volvotrucks.az",
         "volvotrucks.by",
@@ -3644,6 +3624,382 @@
       ],
       "hosts": [
         "www.volvotruckcenter.se"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "BMW 菲律宾地区站展示当地车型。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.bmw.com.ph/"
+      ],
+      "values": [
+        "bmw.com.ph"
+      ],
+      "hosts": [
+        "www.bmw.com.ph"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "BMW 秘鲁地区站展示当地车型。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.bmw.com.pe/"
+      ],
+      "values": [
+        "bmw.com.pe"
+      ],
+      "hosts": [
+        "www.bmw.com.pe"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "BMW 危地马拉地区站展示当地车型。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.bmw.com.gt/"
+      ],
+      "values": [
+        "bmw.com.gt"
+      ],
+      "hosts": [
+        "www.bmw.com.gt"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "BMW 厄瓜多尔地区站展示当地车型。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.bmw.com.ec/"
+      ],
+      "values": [
+        "bmw.com.ec"
+      ],
+      "hosts": [
+        "www.bmw.com.ec",
+        "bmw.com.ec"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "BMW 哥斯达黎加地区站展示当地车型。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.bmw.co.cr/"
+      ],
+      "values": [
+        "bmw.co.cr"
+      ],
+      "hosts": [
+        "www.bmw.co.cr"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "bmw",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "BMW 多米尼加共和国地区站展示当地车型。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.bmw.com.do/"
+      ],
+      "values": [
+        "bmw.com.do"
+      ],
+      "hosts": [
+        "www.bmw.com.do"
+      ]
+    },
+    {
+      "brand": "BMW",
+      "source": "mini",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "MINI 智利地区站展示当地车型。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.mini.cl/"
+      ],
+      "values": [
+        "mini.cl"
+      ],
+      "hosts": [
+        "www.mini.cl"
+      ],
+      "route": "MINI"
+    },
+    {
+      "brand": "BMW",
+      "source": "mini",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "MINI 危地马拉地区站展示当地车型。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.mini.com.gt/"
+      ],
+      "values": [
+        "mini.com.gt"
+      ],
+      "hosts": [
+        "www.mini.com.gt"
+      ],
+      "route": "MINI"
+    },
+    {
+      "brand": "BMW",
+      "source": "mini",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "MINI 哥斯达黎加地区站展示当地车型。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.mini.co.cr/"
+      ],
+      "values": [
+        "mini.co.cr"
+      ],
+      "hosts": [
+        "www.mini.co.cr",
+        "mini.co.cr"
+      ],
+      "route": "MINI"
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "沃尔沃比利时卡车服务中心。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.volvotruckcenter.be/"
+      ],
+      "values": [
+        "volvotruckcenter.be"
+      ],
+      "hosts": [
+        "www.volvotruckcenter.be"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "沃尔沃丹麦卡车服务中心。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.volvotruckcenter.dk/"
+      ],
+      "values": [
+        "volvotruckcenter.dk"
+      ],
+      "hosts": [
+        "www.volvotruckcenter.dk"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "沃尔沃西班牙卡车服务中心。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.volvotruckcenter.es/"
+      ],
+      "values": [
+        "volvotruckcenter.es"
+      ],
+      "hosts": [
+        "www.volvotruckcenter.es"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "沃尔沃芬兰卡车服务中心。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.volvotruckcenter.fi/"
+      ],
+      "values": [
+        "volvotruckcenter.fi"
+      ],
+      "hosts": [
+        "www.volvotruckcenter.fi"
+      ]
+    },
+    {
+      "brand": "Volvo",
+      "source": "volvo",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "沃尔沃挪威卡车服务中心。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.volvotruckcenter.no/"
+      ],
+      "values": [
+        "volvotruckcenter.no"
+      ],
+      "hosts": [
+        "www.volvotruckcenter.no"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "该入口跳转到普利司通商用轮胎官网的 Bandag 品牌页。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.bandag.com/"
+      ],
+      "values": [
+        "bandag.com"
+      ],
+      "hosts": [
+        "www.bandag.com"
+      ]
+    },
+    {
+      "brand": "Bridgestone",
+      "source": "bridgestone",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "该入口跳转到普利司通商用轮胎官网的 GCR 品牌页。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.gcrtires.com/"
+      ],
+      "values": [
+        "gcrtires.com"
+      ],
+      "hosts": [
+        "www.gcrtires.com"
+      ]
+    },
+    {
+      "brand": "Pearson",
+      "source": "pearson",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "approved",
+      "reason": "加拿大站提供 Pearson 官网链接。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.pearsoncanada.ca/"
+      ],
+      "values": [
+        "pearsoncanada.ca"
+      ],
+      "hosts": [
+        "www.pearsoncanada.ca"
+      ]
+    },
+    {
+      "brand": "Pearson",
+      "source": "pearson",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "excluded",
+      "reason": "核查时该入口跳转到博彩内容页面，未确认 Pearson 业务用途。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.pearson.cl/"
+      ],
+      "values": [
+        "pearson.cl"
+      ]
+    },
+    {
+      "brand": "Pearson",
+      "source": "pearson",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "excluded",
+      "reason": "核查时该入口跳转到 IPTV 服务页面，未确认 Pearson 业务用途。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.pearsonclinical.com.br/"
+      ],
+      "values": [
+        "pearsonclinical.com.br"
+      ]
+    },
+    {
+      "brand": "Pearson",
+      "source": "pearson",
+      "kind": "domain",
+      "attrs": [],
+      "decision": "excluded",
+      "reason": "核查时该入口跳转到其他教育机构页面，未确认 Pearson 业务用途。",
+      "date": "2026-12-15",
+      "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+      "evidence": [
+        "https://www.pearson.co.jp/"
+      ],
+      "values": [
+        "pearson.co.jp"
       ]
     }
   ]

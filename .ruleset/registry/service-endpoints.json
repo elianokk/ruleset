@@ -1438,5 +1438,566 @@
       "docs.gravatar.com"
     ],
     "evidence": "https://gravatar.com/"
+  },
+  {
+    "name": "2GIS",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "2gis.ae",
+      "2gis.am",
+      "2gis.az",
+      "2gis.by",
+      "2gis.ge",
+      "2gis.kg",
+      "2gis.kz",
+      "2gis.ru",
+      "2gis.tj",
+      "2gis.uz"
+    ],
+    "evidence": "https://2gis.ru/"
+  },
+  {
+    "name": "2GIS",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "account.2gis.com",
+      "dev.2gis.com",
+      "docs.2gis.com"
+    ],
+    "evidence": "https://dev.2gis.com/"
+  },
+  {
+    "name": "4PDA",
+    "category": "Forums",
+    "scope": "service",
+    "hosts": [
+      "4pda.to"
+    ],
+    "evidence": "https://4pda.to/"
+  },
+  {
+    "name": "BetterExplained",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "betterexplained.com"
+    ],
+    "evidence": "https://betterexplained.com/"
+  },
+  {
+    "name": "Chegg",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.chegg.com"
+    ],
+    "evidence": "https://www.chegg.org/"
+  },
+  {
+    "name": "Corel",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "account.corel.com",
+      "community.coreldraw.com",
+      "myaccount.corel.com",
+      "support.corel.com",
+      "web.coreldraw.com",
+      "www.corel.com",
+      "www.coreldraw.com"
+    ],
+    "evidence": "https://www.coreldraw.com/"
+  },
+  {
+    "name": "Dribbble",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "dribbble.com",
+      "help.dribbble.com"
+    ],
+    "evidence": "https://help.dribbble.com/"
+  },
+  {
+    "name": "Dribbble",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "developer.dribbble.com"
+    ],
+    "evidence": "https://developer.dribbble.com/"
+  },
+  {
+    "name": "Esri",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "js.arcgis.com",
+      "webapps-cdn.esri.com",
+      "www.esri.com"
+    ],
+    "evidence": "https://www.esri.com/"
+  },
+  {
+    "name": "Esri",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.arcgis.com"
+    ],
+    "evidence": "https://www.arcgis.com/"
+  },
+  {
+    "name": "Getty Images",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "api.gettyimages.com",
+      "developer.gettyimages.com",
+      "gettyimages.com"
+    ],
+    "evidence": "https://developers.gettyimages.com/"
+  },
+  {
+    "name": "Getty Images",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "contributors.gettyimages.com",
+      "www.gettyimages.com"
+    ],
+    "evidence": "https://www.istockphoto.com/"
+  },
+  {
+    "name": "giffgaff",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "community.giffgaff.com",
+      "help.giffgaff.com",
+      "publicapi.giffgaff.com",
+      "static.giffgaff.com",
+      "www.giffgaff.com"
+    ],
+    "evidence": "https://www.giffgaff.com/"
+  },
+  {
+    "name": "HKEdCity",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "parent.edcity.hk",
+      "static.edcity.hk",
+      "student.edcity.hk",
+      "teacher.edcity.hk",
+      "www.edcity.hk",
+      "www.hkedcity.net"
+    ],
+    "evidence": "https://www.edcity.hk/"
+  },
+  {
+    "name": "InShot",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "inshot.com"
+    ],
+    "evidence": "https://inshot.com/"
+  },
+  {
+    "name": "TrueNAS",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "api.truenas.com",
+      "apps.truenas.com",
+      "forums.truenas.com",
+      "portal.truenas.com",
+      "support.truenas.com",
+      "www.truenas.com"
+    ],
+    "evidence": "https://www.truenas.com/"
+  },
+  {
+    "name": "Newegg",
+    "category": "E-commerce",
+    "scope": "service",
+    "hosts": [
+      "developer.newegg.com",
+      "kb.newegg.com",
+      "sellerportal.newegg.com",
+      "www.newegg.com"
+    ],
+    "evidence": "https://developer.newegg.com/"
+  },
+  {
+    "name": "Panasonic",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "club.panasonic.jp",
+      "holdings.panasonic",
+      "jpn.faq.panasonic.com",
+      "panasonic.jp",
+      "www.panasonic.com"
+    ],
+    "evidence": "https://panasonic.jp/"
+  },
+  {
+    "name": "Skillshare",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "creator.skillshare.com",
+      "join.skillshare.com",
+      "static-web-prod.skillshare.com",
+      "static.skillshare.com",
+      "www.skillshare.com"
+    ],
+    "evidence": "https://join.skillshare.com/"
+  },
+  {
+    "name": "SoftBank",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "group.softbank"
+    ],
+    "evidence": "https://group.softbank/"
+  },
+  {
+    "name": "TeX",
+    "category": "Academic",
+    "scope": "service",
+    "hosts": [
+      "ctan.org"
+    ],
+    "evidence": "https://ctan.org/"
+  },
+  {
+    "name": "TeX",
+    "category": "Academic",
+    "scope": "service",
+    "hosts": [
+      "www.latex-project.org"
+    ],
+    "evidence": "https://www.latex-project.org/"
+  },
+  {
+    "name": "TeX",
+    "category": "Academic",
+    "scope": "service",
+    "hosts": [
+      "miktex.org"
+    ],
+    "evidence": "https://miktex.org/"
+  },
+  {
+    "name": "TeX",
+    "category": "Academic",
+    "scope": "service",
+    "hosts": [
+      "tug.org"
+    ],
+    "evidence": "https://tug.org/"
+  },
+  {
+    "name": "Tuta",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "app.tuta.com",
+      "status.tuta.com",
+      "tuta.com"
+    ],
+    "evidence": "https://tuta.com/"
+  },
+  {
+    "name": "Western Digital",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.wd.com",
+      "www.westerndigital.com"
+    ],
+    "evidence": "https://www.wd.com/"
+  },
+  {
+    "name": "Western Digital",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.wdc.com"
+    ],
+    "evidence": "https://www.wdc.com/"
+  },
+  {
+    "name": "Western Digital",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "support-en.wd.com"
+    ],
+    "evidence": "https://support-en.wd.com/"
+  },
+  {
+    "name": "Motorola",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "ar-me.support.motorola.com",
+      "de-de.support.motorola.com",
+      "en-apac.support.motorola.com",
+      "en-au.support.motorola.com",
+      "en-ca.support.motorola.com",
+      "en-emea.support.motorola.com",
+      "en-gb.support.motorola.com",
+      "en-in.support.motorola.com",
+      "en-me.support.motorola.com",
+      "es-ar.support.motorola.com",
+      "es-es.support.motorola.com",
+      "es-latam.support.motorola.com",
+      "fr-ca.support.motorola.com",
+      "fr-fr.support.motorola.com",
+      "id-id.support.motorola.com",
+      "it-it.support.motorola.com",
+      "jp-jp.support.motorola.com",
+      "ko-kr.support.motorola.com",
+      "pl-pl.support.motorola.com",
+      "pt-br.support.motorola.com",
+      "ro-ro.support.motorola.com",
+      "vi-vn.support.motorola.com",
+      "www.moto.com",
+      "www.motorola.cl",
+      "www.motorola.com.co",
+      "www.motorola.com.pe",
+      "www.motorola.de",
+      "www.motorola.es",
+      "www.motorola.fr",
+      "www.motorola.in",
+      "www.motorola.it",
+      "zh-asia.support.motorola.com"
+    ],
+    "evidence": "https://www.motorola.com/fr/fr/country-selector"
+  },
+  {
+    "name": "Motorola",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.motorola.co.jp"
+    ],
+    "evidence": "https://www.motorola.co.jp/"
+  },
+  {
+    "name": "Motorola",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.motorola.ca"
+    ],
+    "evidence": "https://www.motorola.ca/"
+  },
+  {
+    "name": "Motorola",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.motorola.vn"
+    ],
+    "evidence": "https://www.motorola.vn/"
+  },
+  {
+    "name": "Motorola",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.motorola.co.uk"
+    ],
+    "evidence": "https://www.motorola.co.uk/"
+  },
+  {
+    "name": "Motorola",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.motorola.com.au"
+    ],
+    "evidence": "https://www.motorola.com.au/"
+  },
+  {
+    "name": "Motorola",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.motorola.gr"
+    ],
+    "evidence": "https://www.motorola.gr/"
+  },
+  {
+    "name": "CERN",
+    "category": "Academic",
+    "scope": "service",
+    "hosts": [
+      "careers.cern",
+      "cds.cern.ch",
+      "educational-resources.web.cern.ch",
+      "visit.cern"
+    ],
+    "evidence": "https://home.cern/"
+  },
+  {
+    "name": "CERN",
+    "category": "Academic",
+    "scope": "service",
+    "hosts": [
+      "opendata-forum.cern.ch",
+      "opendata.cern.ch"
+    ],
+    "evidence": "https://opendata.cern.ch/"
+  },
+  {
+    "name": "CERN",
+    "category": "Academic",
+    "scope": "service",
+    "hosts": [
+      "cixp.net",
+      "www.cixp.net"
+    ],
+    "evidence": "https://www.cixp.net/"
+  },
+  {
+    "name": "CERN",
+    "category": "Academic",
+    "scope": "service",
+    "hosts": [
+      "ams02.space"
+    ],
+    "evidence": "https://ams02.space/"
+  },
+  {
+    "name": "Trip.com",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.ctrip.com.hk"
+    ],
+    "evidence": "https://www.ctrip.com.hk/"
+  },
+  {
+    "name": "Trip.com",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.ctrip.sg"
+    ],
+    "evidence": "https://www.ctrip.sg/"
+  },
+  {
+    "name": "Trip.com",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.ctrip.my"
+    ],
+    "evidence": "https://www.ctrip.my/"
+  },
+  {
+    "name": "Trip.com",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.ctrip.co.id"
+    ],
+    "evidence": "https://www.ctrip.co.id/"
+  },
+  {
+    "name": "Alibaba Cloud Intl",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.alicloud.com"
+    ],
+    "evidence": "https://www.alicloud.com/"
+  },
+  {
+    "name": "Alibaba Cloud Intl",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.alibabacloud.com.au"
+    ],
+    "evidence": "https://www.alibabacloud.com.au/"
+  },
+  {
+    "name": "Alibaba Cloud Intl",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.alibabacloud.com.hk"
+    ],
+    "evidence": "https://www.alibabacloud.com.hk/"
+  },
+  {
+    "name": "Alibaba Cloud Intl",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.alibabacloud.com.tw"
+    ],
+    "evidence": "https://www.alibabacloud.com.tw/"
+  },
+  {
+    "name": "Alibaba Cloud Intl",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.alibabacloud.com.sg"
+    ],
+    "evidence": "https://www.alibabacloud.com.sg/"
+  },
+  {
+    "name": "Alibaba Cloud Intl",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.alibabacloud.com.my"
+    ],
+    "evidence": "https://www.alibabacloud.com.my/"
+  },
+  {
+    "name": "Alipay HK",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "docs.alipay.hk",
+      "render.alipay.hk",
+      "www.alipayhk.com"
+    ],
+    "evidence": "https://www.alipayhk.com/"
+  },
+  {
+    "name": "MSI",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "amr.msi.com",
+      "evse.msi.com",
+      "ipc.msi.com",
+      "ruggedtablet.msi.com",
+      "www.msi.com"
+    ],
+    "evidence": "https://www.msi.cn/"
+  },
+  {
+    "name": "Alibaba Cloud Intl",
+    "category": "Standalone",
+    "scope": "shared",
+    "hosts": [
+      "www.alibabacloud.com"
+    ],
+    "evidence": "https://www.alibabacloud.com/"
   }
 ]

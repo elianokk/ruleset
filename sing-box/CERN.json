@@ -3,7 +3,16 @@
   "rules": [
     {
       "domain": [
-        "home.cern"
+        "ams02.space",
+        "careers.cern",
+        "cds.cern.ch",
+        "cixp.net",
+        "educational-resources.web.cern.ch",
+        "home.cern",
+        "opendata-forum.cern.ch",
+        "opendata.cern.ch",
+        "visit.cern",
+        "www.cixp.net"
       ]
     }
   ]

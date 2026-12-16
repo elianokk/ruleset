@@ -73,7 +73,7 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 | CloudConvert | 1 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/CloudConvert.lsr) | 2026/12/15 |
 | Kakao | 43 | KakaoTalk | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Kakao.lsr) | 2026/12/15 |
 | Intuit | 9 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Intuit.lsr) | 2026/12/15 |
-| Pearson | 44 | Pearson CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Pearson.lsr) | 2026/12/15 |
+| Pearson | 45 | Pearson CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Pearson.lsr) | 2026/12/15 |
 | Acer | 3 | Acer CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Acer.lsr) | 2026/12/15 |
 | Logitech | 6 | Logitech CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Logitech.lsr) | 2026/12/15 |
 | Razer | 4 | Razer CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Razer.lsr) | 2026/12/15 |
@@ -82,9 +82,9 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 | Udemy | 2 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Udemy.lsr) | 2026/12/15 |
 | Blender | 1 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Blender.lsr) | 2026/12/15 |
 | Zscaler | 7 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Zscaler.lsr) | 2026/12/15 |
-| BMW | 136 | BMW CN、MINI | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/BMW.lsr) | 2026/12/15 |
-| Volvo | 109 | Volvo CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Volvo.lsr) | 2026/12/15 |
-| Bridgestone | 55 | Bridgestone CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bridgestone.lsr) | 2026/12/15 |
+| BMW | 147 | BMW CN、MINI | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/BMW.lsr) | 2026/12/15 |
+| Volvo | 114 | Volvo CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Volvo.lsr) | 2026/12/15 |
+| Bridgestone | 57 | Bridgestone CN | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bridgestone.lsr) | 2026/12/15 |
 | Vercel | 10 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Vercel.lsr) | 2026/12/15 |
 | Zendesk | 7 | 品牌服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Zendesk.lsr) | 2026/12/15 |
 
@@ -105,8 +105,8 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
 | Developer | 791 | 开发者平台、代码托管、构建和软件开发服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Developer.lsr) | 2026/12/15 |
-| E-commerce | 1,204 | 国际电商、零售与购物平台 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/E-commerce.lsr) | 2026/12/15 |
-| Academic | 466 | 学术出版、论文检索与研究服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Academic.lsr) | 2026/12/15 |
+| E-commerce | 1,208 | 国际电商、零售与购物平台 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/E-commerce.lsr) | 2026/12/15 |
+| Academic | 479 | 学术出版、论文检索与研究服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Academic.lsr) | 2026/12/15 |
 | Cloud Storage | 58 | 网盘、文件同步与云端存储服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Cloud%20Storage.lsr) | 2026/12/13 |
 | Communication | 304 | 即时通信、协作与社区消息服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Communication.lsr) | 2026/12/15 |
 | Password Managers | 32 | 密码管理服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Password%20Managers.lsr) | 2026/12/13 |
@@ -114,7 +114,7 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 | IP Check | 1,649 | 公网 IP、地理位置与 IPv6 检测 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/IP%20Check.lsr) | 2026/12/14 |
 | Remote Control | 7 | 远程桌面、协助与设备控制 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Remote%20Control.lsr) | 2026/12/13 |
 | Browsers | 37 | 浏览器与浏览器项目服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Browsers.lsr) | 2026/12/13 |
-| Forums | 112 | 论坛、问答与社区讨论 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Forums.lsr) | 2026/12/13 |
+| Forums | 113 | 论坛、问答与社区讨论 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Forums.lsr) | 2026/12/15 |
 | Game Downloads | 467 | 游戏安装包、补丁及客户端更新 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Game%20Downloads.lsr) | 2026/12/13 |
 | Android Downloads | 11 | Android 应用商店与安装包下载 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Android%20Downloads.lsr) | 2026/12/13 |
 | Web Archive | 18 | 网页存档与历史快照 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Web%20Archive.lsr) | 2026/12/13 |
@@ -179,11 +179,13 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | 17zuoye | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/17zuoye.lsr) | 2026/12/11 |
 | 1inch | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/1inch.lsr) | 2026/12/11 |
 | 2Ch | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/2Ch.lsr) | 2026/12/13 |
+| 2GIS | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/2GIS.lsr) | 2026/12/15 |
 | 2K Games | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/2K%20Games.lsr) | 2026/12/11 |
 | 360 Nami AI | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/360%20Nami%20AI.lsr) | 2026/12/11 |
 | 36kr | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/36kr.lsr) | 2026/12/11 |
 | 4399 | 63 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/4399.lsr) | 2026/12/11 |
 | 4chan | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/4chan.lsr) | 2026/12/11 |
+| 4PDA | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/4PDA.lsr) | 2026/12/15 |
 | 4Plebs | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/4Plebs.lsr) | 2026/12/13 |
 | 51job | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/51job.lsr) | 2026/12/11 |
 | 58tongcheng | 47 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/58tongcheng.lsr) | 2026/12/11 |
@@ -233,8 +235,10 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Alibaba | 337 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alibaba.lsr) | 2026/12/13 |
 | Alibaba AI Intl | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alibaba%20AI%20Intl.lsr) | 2026/12/14 |
 | Alibaba Cloud | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alibaba%20Cloud.lsr) | 2026/12/11 |
+| Alibaba Cloud Intl | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alibaba%20Cloud%20Intl.lsr) | 2026/12/15 |
 | aligames | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/aligames.lsr) | 2026/12/11 |
 | Alipay | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alipay.lsr) | 2026/12/11 |
+| Alipay HK | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alipay%20HK.lsr) | 2026/12/15 |
 | Alipay Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alipay%20Intl.lsr) | 2026/12/11 |
 | Alipay MO | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alipay%20MO.lsr) | 2026/12/11 |
 | Aliyun | 64 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Aliyun.lsr) | 2026/12/15 |
@@ -341,6 +345,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | bestore | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/bestore.lsr) | 2026/12/11 |
 | bestv | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/bestv.lsr) | 2026/12/11 |
 | Bethesda | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bethesda.lsr) | 2026/12/11 |
+| BetterExplained | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/BetterExplained.lsr) | 2026/12/15 |
 | Bilibili | 49 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bilibili.lsr) | 2026/12/11 |
 | Bilibili Intl | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bilibili%20Intl.lsr) | 2026/12/11 |
 | Billie | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Billie.lsr) | 2026/12/13 |
@@ -417,7 +422,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Cdn77 | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Cdn77.lsr) | 2026/12/13 |
 | Ceno | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ceno.lsr) | 2026/12/13 |
 | Cerebras | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Cerebras.lsr) | 2026/12/11 |
-| CERN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/CERN.lsr) | 2026/12/15 |
+| CERN | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/CERN.lsr) | 2026/12/15 |
 | Certinomis | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Certinomis.lsr) | 2026/12/13 |
 | Certum | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Certum.lsr) | 2026/12/13 |
 | Chainlink | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Chainlink.lsr) | 2026/12/11 |
@@ -428,6 +433,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Chatterfly | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Chatterfly.lsr) | 2026/12/11 |
 | Checkout.com | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Checkout.com.lsr) | 2026/12/11 |
 | cheetahmobile | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/cheetahmobile.lsr) | 2026/12/11 |
+| Chegg | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Chegg.lsr) | 2026/12/15 |
 | Chesscom | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Chesscom.lsr) | 2026/12/11 |
 | Chime | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Chime.lsr) | 2026/12/13 |
 | China Construction Bank | 14 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China%20Construction%20Bank.lsr) | 2026/12/11 |
@@ -493,6 +499,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Compound | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Compound.lsr) | 2026/12/11 |
 | coolapk | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/coolapk.lsr) | 2026/12/11 |
 | Copymanga | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Copymanga.lsr) | 2026/12/11 |
+| Corel | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Corel.lsr) | 2026/12/15 |
 | Cosmos Network | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Cosmos%20Network.lsr) | 2026/12/13 |
 | Costco | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Costco.lsr) | 2026/12/13 |
 | Coupang | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Coupang.lsr) | 2026/12/13 |
@@ -582,6 +589,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Douyin | 71 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Douyin.lsr) | 2026/12/11 |
 | douyu | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/douyu.lsr) | 2026/12/11 |
 | Dowjones | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Dowjones.lsr) | 2026/12/11 |
+| Dribbble | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Dribbble.lsr) | 2026/12/15 |
 | Dropbox | 25 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Dropbox.lsr) | 2026/12/13 |
 | Drweb | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Drweb.lsr) | 2026/12/13 |
 | Dslreports | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Dslreports.lsr) | 2026/12/13 |
@@ -624,6 +632,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Espn | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Espn.lsr) | 2026/12/11 |
 | espressif | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/espressif.lsr) | 2026/12/11 |
 | Espressif Global | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Espressif%20Global.lsr) | 2026/12/15 |
+| Esri | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Esri.lsr) | 2026/12/15 |
 | Ethereum | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ethereum.lsr) | 2026/12/11 |
 | eToro | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/eToro.lsr) | 2026/12/13 |
 | Eurogamer | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Eurogamer.lsr) | 2026/12/11 |
@@ -695,8 +704,10 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | GeForce NOW | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/GeForce%20NOW.lsr) | 2026/12/11 |
 | Gemfury | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Gemfury.lsr) | 2026/12/13 |
 | Gemini Exchange | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Gemini%20Exchange.lsr) | 2026/12/11 |
+| Getty Images | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Getty%20Images.lsr) | 2026/12/15 |
 | getui | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/getui.lsr) | 2026/12/13 |
 | Ggsel | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ggsel.lsr) | 2026/12/13 |
+| giffgaff | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/giffgaff.lsr) | 2026/12/15 |
 | Gimy | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Gimy.lsr) | 2026/12/11 |
 | Gitbook | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Gitbook.lsr) | 2026/12/13 |
 | gitee | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/gitee.lsr) | 2026/12/11 |
@@ -764,6 +775,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Hinet Eca | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Hinet%20Eca.lsr) | 2026/12/13 |
 | hisense | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/hisense.lsr) | 2026/12/11 |
 | Hkbu | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Hkbu.lsr) | 2026/12/13 |
+| HKEdCity | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/HKEdCity.lsr) | 2026/12/15 |
 | Hketgroup | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Hketgroup.lsr) | 2026/12/11 |
 | Hkgolden | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Hkgolden.lsr) | 2026/12/13 |
 | Hku | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Hku.lsr) | 2026/12/13 |
@@ -826,6 +838,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | ING NL | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ING%20NL.lsr) | 2026/12/14 |
 | Initium Media | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Initium%20Media.lsr) | 2026/12/11 |
 | Inoreader | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Inoreader.lsr) | 2026/12/15 |
+| InShot | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/InShot.lsr) | 2026/12/15 |
 | Instagram | 72 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Instagram.lsr) | 2026/12/11 |
 | Instarem | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Instarem.lsr) | 2026/12/13 |
 | Intel CN | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Intel%20CN.lsr) | 2026/12/13 |
@@ -1016,7 +1029,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | midea | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/midea.lsr) | 2026/12/11 |
 | Midjourney | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Midjourney.lsr) | 2026/12/11 |
 | miHoYo | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/miHoYo.lsr) | 2026/12/11 |
-| MINI | 14 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MINI.lsr) | 2026/12/15 |
+| MINI | 18 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MINI.lsr) | 2026/12/15 |
 | MiniMax | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MiniMax.lsr) | 2026/12/11 |
 | MiniMax Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MiniMax%20Intl.lsr) | 2026/12/11 |
 | Miniso | 32 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Miniso.lsr) | 2026/12/13 |
@@ -1041,8 +1054,9 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Mongodb | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Mongodb.lsr) | 2026/12/13 |
 | Monzo GB | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Monzo%20GB.lsr) | 2026/12/13 |
 | moonvy | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/moonvy.lsr) | 2026/12/11 |
-| Motorola | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Motorola.lsr) | 2026/12/15 |
+| Motorola | 42 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Motorola.lsr) | 2026/12/15 |
 | Mox Bank HK | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Mox%20Bank%20HK.lsr) | 2026/12/11 |
+| MSI | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MSI.lsr) | 2026/12/15 |
 | MUBI | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MUBI.lsr) | 2026/12/11 |
 | Mudvod | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Mudvod.lsr) | 2026/12/11 |
 | MUFG JP | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MUFG%20JP.lsr) | 2026/12/11 |
@@ -1065,6 +1079,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Neteller | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Neteller.lsr) | 2026/12/11 |
 | Netflix | 24 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Netflix.lsr) | 2026/12/11 |
 | New York Times | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/New%20York%20Times.lsr) | 2026/12/11 |
+| Newegg | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Newegg.lsr) | 2026/12/15 |
 | Newscorp | 152 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Newscorp.lsr) | 2026/12/11 |
 | Newsmax | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Newsmax.lsr) | 2026/12/11 |
 | Nexo | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Nexo.lsr) | 2026/12/11 |
@@ -1131,6 +1146,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Ozon | 45 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ozon.lsr) | 2026/12/13 |
 | Paddle | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Paddle.lsr) | 2026/12/11 |
 | Pagecdn | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Pagecdn.lsr) | 2026/12/13 |
+| Panasonic | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Panasonic.lsr) | 2026/12/15 |
 | PancakeSwap | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/PancakeSwap.lsr) | 2026/12/11 |
 | Pandanet | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Pandanet.lsr) | 2026/12/11 |
 | Pandora | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Pandora.lsr) | 2026/12/11 |
@@ -1315,6 +1331,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | sinopec | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/sinopec.lsr) | 2026/12/11 |
 | Siri | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Siri.lsr) | 2026/12/13 |
 | SitePoint | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SitePoint.lsr) | 2026/12/15 |
+| Skillshare | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Skillshare.lsr) | 2026/12/15 |
 | Skrill | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Skrill.lsr) | 2026/12/11 |
 | Sky | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Sky.lsr) | 2026/12/11 |
 | Sky MakerDAO | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Sky%20MakerDAO.lsr) | 2026/12/11 |
@@ -1329,6 +1346,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | snodehome | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/snodehome.lsr) | 2026/12/11 |
 | Societe Generale FR | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Societe%20Generale%20FR.lsr) | 2026/12/14 |
 | SoFi US | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SoFi%20US.lsr) | 2026/12/13 |
+| SoftBank | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SoftBank.lsr) | 2026/12/15 |
 | sogou | 32 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/sogou.lsr) | 2026/12/11 |
 | sohu | 18 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/sohu.lsr) | 2026/12/11 |
 | Solflare | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Solflare.lsr) | 2026/12/13 |
@@ -1434,6 +1452,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Tesla CN | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tesla%20CN.lsr) | 2026/12/11 |
 | Test IPv6 | 35 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Test%20IPv6.lsr) | 2026/12/13 |
 | TestFlight | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TestFlight.lsr) | 2026/12/13 |
+| TeX | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TeX.lsr) | 2026/12/15 |
 | tgbus | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/tgbus.lsr) | 2026/12/11 |
 | The Atlantic | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/The%20Atlantic.lsr) | 2026/12/11 |
 | The Economist | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/The%20Economist.lsr) | 2026/12/11 |
@@ -1478,10 +1497,11 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | TransferMate | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TransferMate.lsr) | 2026/12/13 |
 | Trello | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trello.lsr) | 2026/12/13 |
 | Trezor | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trezor.lsr) | 2026/12/11 |
-| Trip.com | 36 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trip.com.lsr) | 2026/12/15 |
+| Trip.com | 40 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trip.com.lsr) | 2026/12/15 |
 | TronGrid | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TronGrid.lsr) | 2026/12/13 |
 | TronLink | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TronLink.lsr) | 2026/12/13 |
 | TronScan | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TronScan.lsr) | 2026/12/13 |
+| TrueNAS | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TrueNAS.lsr) | 2026/12/15 |
 | Truist US | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Truist%20US.lsr) | 2026/12/11 |
 | Trust Bank SG | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trust%20Bank%20SG.lsr) | 2026/12/11 |
 | Trust Wallet | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trust%20Wallet.lsr) | 2026/12/11 |
@@ -1490,6 +1510,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Tubi | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tubi.lsr) | 2026/12/11 |
 | Tumblr | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tumblr.lsr) | 2026/12/11 |
 | TuneIn | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TuneIn.lsr) | 2026/12/14 |
+| Tuta | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tuta.lsr) | 2026/12/15 |
 | Tvb | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tvb.lsr) | 2026/12/11 |
 | TVB News | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TVB%20News.lsr) | 2026/12/14 |
 | Tvdb | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tvdb.lsr) | 2026/12/11 |
@@ -1578,6 +1599,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | WeLab Bank HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/WeLab%20Bank%20HK.lsr) | 2026/12/11 |
 | Wells Fargo US | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Wells%20Fargo%20US.lsr) | 2026/12/11 |
 | wenshushu | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/wenshushu.lsr) | 2026/12/11 |
+| Western Digital | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Western%20Digital.lsr) | 2026/12/15 |
 | Western Union | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Western%20Union.lsr) | 2026/12/13 |
 | Westpac AU | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Westpac%20AU.lsr) | 2026/12/11 |
 | WeTV | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/WeTV.lsr) | 2026/12/11 |

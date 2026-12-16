@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "creator.skillshare.com",
+        "join.skillshare.com",
+        "static-web-prod.skillshare.com",
+        "static.skillshare.com",
+        "www.skillshare.com"
+      ]
+    }
+  ]
+}

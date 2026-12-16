@@ -3,7 +3,7 @@ import json
 from ipaddress import ip_network
 from urllib.parse import urlparse
 
-from build import FUNCTIONAL_CATEGORIES, INTL_CATEGORIES, STATE, valid_host, safe_name
+from build import DIRECT_CATEGORIES, FUNCTIONAL_CATEGORIES, INTL_CATEGORIES, STATE, valid_host, safe_name
 from classification_guard import _current_covers
 
 ALLOWED_CATEGORIES = INTL_CATEGORIES | FUNCTIONAL_CATEGORIES | {'China-Native', 'Standalone'}
@@ -47,6 +47,15 @@ def news_entry(fact):
     if tag in {'cbs', 'nbcuniversal', 'tvb'}:
         return host in {'cbsnews.com', 'nbcnews.com', 's-nbcnews.com', 'news.tvb.com'}
     return tag not in {'harpercollins', 'reagroup', 'tubi', 'ycombinator', 'mytvsuper'}
+
+
+def check_route_categories(categories):
+    # Standalone makes the entire subscription a proxy target in build.py.
+    for name, groups in categories.items():
+        direct = DIRECT_CATEGORIES.intersection(groups)
+        if direct and 'Standalone' in groups:
+            raise ValueError(f'{name}: Standalone conflicts with {sorted(direct)}. '
+                             'Split international endpoints into a separate subscription.')
 
 
 def route(facts, categories, statuses):
@@ -141,6 +150,7 @@ def route(facts, categories, statuses):
                 facts[group].append(fact)
                 if group == 'China-Native':
                     facts['China'].append(fact)
+    check_route_categories(categories)
     # Seed's bilingual site is separate from the international ModelArk API.
     facts['ByteDance AI Intl'].extend(facts['BytePlus ModelArk'])
     for row in statuses:

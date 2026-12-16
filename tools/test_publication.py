@@ -11,10 +11,10 @@ from build import BuildError, retired_domains
 from daily_refresh import BEIJING, check_published
 from lifecycle import (candidates_for_review, fail_record, held_retirements, observation, probe_domain,
                        restore_delegations, spread_active)
-from publication_changes import change, changed_names, upstream_changes
+from publication_changes import change, changed_names, pending_changes, registry_changes, upstream_changes
 from quality_report import candidates, classify_upstream, ip_reviews
 from routing_quality import verified_use
-from service_policy import check_migrations, retire_services
+from service_policy import check_migrations, check_route_categories, retire_services
 
 
 class PublicationTests(unittest.TestCase):
@@ -31,6 +31,63 @@ class PublicationTests(unittest.TestCase):
                 check_published(now, marker, run | update)
         with self.assertRaises(ValueError):
             check_published(now.replace(hour=6), marker, run)
+
+    def test_split_international_endpoints_before_writing_canonical_files(self):
+        check_route_categories({'Alibaba': {'China-Native', 'E-commerce'}, 'Alibaba Cloud Intl': {'Standalone'}})
+        for label in ('China-Native', 'Foreign Direct', 'China', 'Domestic aggregate'):
+            with self.subTest(label=label), self.assertRaisesRegex(ValueError, 'Alibaba.*Standalone.*' + label):
+                check_route_categories({'Alibaba': {'Standalone', label}})
+
+    def test_endpoint_registry_cannot_add_standalone_to_a_domestic_subscription(self):
+        from collections import defaultdict
+        from service_policy import route
+        endpoint = dict(name='Example Brand', category='Standalone', scope='shared',
+                        hosts=['api.example.test'], evidence='https://example.test')
+        categories = defaultdict(set, {'Example Brand': {'China-Native'}})
+        with patch('service_policy.ENDPOINTS', [endpoint]), self.assertRaisesRegex(
+                ValueError, 'Example Brand.*Standalone.*China-Native'):
+            route(defaultdict(list), categories, [])
+
+    def test_shared_evidence_is_order_independent_and_preserves_each_assignment(self):
+        first = dict(name='One', category='AI Intl', hosts=['api.test', 'docs.test'],
+                     scope='international', evidence='https://one.test')
+        other = dict(first, name='Two', hosts=['api.test'])
+        reordered = [other, dict(first, hosts=['docs.test', 'api.test']), other]
+        self.assertEqual(registry_changes('service-endpoints', [first, other], reordered), {})
+        for update in [dict(evidence='https://two.test'), dict(name='Three'), dict(category='Standalone'),
+                       dict(scope='shared'), dict(hosts=['+.api.test'])]:
+            with self.subTest(update=update):
+                result = registry_changes('service-endpoints', reordered, [first, dict(other, **update)])
+                self.assertEqual(list(result), ['api.test'])
+                self.assertEqual(len(result['api.test']['after']), 2)
+                self.assertNotEqual(result['api.test']['before'], result['api.test']['after'])
+
+    def test_brand_review_decision_and_approved_host_are_diffed(self):
+        from publication_changes import registry_changes
+        row = dict(brand='Brand', source='brand', kind='domain', attrs=[], decision='deferred',
+                   reason='Pending evidence', date='2026-12-15', commit='a' * 40,
+                   evidence=['https://www.example.org/'], values=['example.org'])
+        old = {'groups': [row]}
+        approved = dict(row, decision='approved', hosts=['www.example.org'])
+        diff = registry_changes('brand-reviews', old, {'groups': [approved]})
+        change = diff['example.org']
+        self.assertEqual(change['before'][0]['decision'], 'deferred')
+        self.assertEqual(change['after'][0]['hosts'], ('www.example.org',))
+        self.assertEqual(change['after'][0]['decision'], 'approved')
+
+    def test_registrant_and_source_changes_without_routing_changes(self):
+        row = dict(source='instagram', organization='Instagram, LLC', hosts=['example.org'])
+        old = dict(evidence='https://one.test/{HOST}', groups=[row])
+        for new in [dict(old, evidence='https://two.test/{HOST}'), dict(old, groups=[]),
+                    dict(old, groups=[dict(row, organization='Meta Platforms, Inc.')])]:
+            diff = registry_changes('registration-evidence', old, new)
+            self.assertEqual(diff['example.org']['before'][0]['evidence'], 'https://one.test/example.org')
+
+    def test_same_name_pending_counts_separate_group_transfers(self):
+        key = 'suffix:one.test'
+        old = {'A': {'open': [key]}, 'B': {'blocked': [key]}}
+        new = {'A': {'narrower': [key]}, 'B': {'open': [key]}, 'C': {'regional': [key]}}
+        self.assertEqual(pending_changes(old, new), {'added': [('B', key)], 'left_review': [('A', key)]})
 
     def test_equal_counts_can_hide_a_changed_address(self):
         result = change({('ip_cidr', '192.0.2.1/32')}, {('ip_cidr', '192.0.2.2/32')})

@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "community.giffgaff.com",
+        "help.giffgaff.com",
+        "publicapi.giffgaff.com",
+        "static.giffgaff.com",
+        "www.giffgaff.com"
+      ]
+    }
+  ]
+}

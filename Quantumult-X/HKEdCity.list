@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 6
+
+host,parent.edcity.hk,proxy
+host,static.edcity.hk,proxy
+host,student.edcity.hk,proxy
+host,teacher.edcity.hk,proxy
+host,www.edcity.hk,proxy
+host,www.hkedcity.net,proxy

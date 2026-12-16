@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 44
+# Rule Count: 45
 
 host,apps.ilongman.com,proxy
 host,mypte.pearsonpte.com,proxy
@@ -9,6 +9,7 @@ host,www.activelearnprimary.co.uk,proxy
 host,www.connectionseducation.com,proxy
 host,www.pearson.ch,proxy
 host,www.pearsonactivelearn.com,proxy
+host,www.pearsoncanada.ca,proxy
 host,www.pearsonplaces.com.au,proxy
 host,www.pearsonpte.com,proxy
 host,www.pearsonpte.com.cn,proxy

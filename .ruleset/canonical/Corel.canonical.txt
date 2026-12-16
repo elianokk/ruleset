@@ -1,0 +1,7 @@
+DOMAIN,account.corel.com
+DOMAIN,community.coreldraw.com
+DOMAIN,myaccount.corel.com
+DOMAIN,support.corel.com
+DOMAIN,web.coreldraw.com
+DOMAIN,www.corel.com
+DOMAIN,www.coreldraw.com

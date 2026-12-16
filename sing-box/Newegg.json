@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "developer.newegg.com",
+        "kb.newegg.com",
+        "sellerportal.newegg.com",
+        "www.newegg.com"
+      ]
+    }
+  ]
+}

@@ -1691,7 +1691,7 @@
     "category-wiki-cn"
   ],
   "source_tags": 1561,
-  "generated": 1599,
+  "generated": 1621,
   "empty_no_facts": 22,
   "source_region_conflicts": [
     {
@@ -14096,7 +14096,7 @@
       "name": "MINI",
       "source_tags": [],
       "upstream_records": 3,
-      "portable_rules": 15,
+      "portable_rules": 19,
       "unsupported_records": 0,
       "official_hosts": [],
       "evidence_url": "https://www.miniusa.com/"

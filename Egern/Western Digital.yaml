@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 4
+
+domain_set:
+  - support-en.wd.com
+  - www.wd.com
+  - www.wdc.com
+  - www.westerndigital.com

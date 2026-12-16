@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 4
+
+DOMAIN,developer.newegg.com
+DOMAIN,kb.newegg.com
+DOMAIN,sellerportal.newegg.com
+DOMAIN,www.newegg.com

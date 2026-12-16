@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "parent.edcity.hk",
+        "static.edcity.hk",
+        "student.edcity.hk",
+        "teacher.edcity.hk",
+        "www.edcity.hk",
+        "www.hkedcity.net"
+      ]
+    }
+  ]
+}

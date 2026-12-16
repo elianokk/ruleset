@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 5
+
+domain_set:
+  - amr.msi.com
+  - evse.msi.com
+  - ipc.msi.com
+  - ruggedtablet.msi.com
+  - www.msi.com

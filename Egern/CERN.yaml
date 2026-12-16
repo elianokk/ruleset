@@ -1,7 +1,16 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/15
-# Rule Count: 1
+# Rule Count: 10
 
 domain_set:
+  - ams02.space
+  - careers.cern
+  - cds.cern.ch
+  - cixp.net
+  - educational-resources.web.cern.ch
   - home.cern
+  - opendata-forum.cern.ch
+  - opendata.cern.ch
+  - visit.cern
+  - www.cixp.net

@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 5
+
+DOMAIN,creator.skillshare.com
+DOMAIN,join.skillshare.com
+DOMAIN,static-web-prod.skillshare.com
+DOMAIN,static.skillshare.com
+DOMAIN,www.skillshare.com

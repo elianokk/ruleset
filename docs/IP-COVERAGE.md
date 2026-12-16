@@ -60,7 +60,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [CloudConvert](../sing-box/CloudConvert.json) | 1 | 0 | 0 | 0 | 0 |
 | [Kakao](../sing-box/Kakao.json) | 27 | 16 | 0 | 16 | 16 |
 | [Intuit](../sing-box/Intuit.json) | 9 | 0 | 0 | 0 | 0 |
-| [Pearson](../sing-box/Pearson.json) | 44 | 0 | 0 | 0 | 0 |
+| [Pearson](../sing-box/Pearson.json) | 45 | 0 | 0 | 0 | 0 |
 | [Acer](../sing-box/Acer.json) | 3 | 0 | 0 | 0 | 0 |
 | [Logitech](../sing-box/Logitech.json) | 6 | 0 | 0 | 0 | 0 |
 | [Razer](../sing-box/Razer.json) | 4 | 0 | 0 | 0 | 0 |
@@ -69,9 +69,9 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Udemy](../sing-box/Udemy.json) | 2 | 0 | 0 | 0 | 0 |
 | [Blender](../sing-box/Blender.json) | 1 | 0 | 0 | 0 | 0 |
 | [Zscaler](../sing-box/Zscaler.json) | 7 | 0 | 0 | 0 | 0 |
-| [BMW](../sing-box/BMW.json) | 136 | 0 | 0 | 0 | 0 |
-| [Volvo](../sing-box/Volvo.json) | 109 | 0 | 0 | 0 | 0 |
-| [Bridgestone](../sing-box/Bridgestone.json) | 55 | 0 | 0 | 0 | 0 |
+| [BMW](../sing-box/BMW.json) | 147 | 0 | 0 | 0 | 0 |
+| [Volvo](../sing-box/Volvo.json) | 114 | 0 | 0 | 0 | 0 |
+| [Bridgestone](../sing-box/Bridgestone.json) | 57 | 0 | 0 | 0 | 0 |
 | [Vercel](../sing-box/Vercel.json) | 10 | 0 | 0 | 0 | 0 |
 | [Zendesk](../sing-box/Zendesk.json) | 7 | 0 | 0 | 0 | 0 |
 
@@ -93,8 +93,8 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Developer](../sing-box/Developer.json) | 686 | 104 | 1 | 105 | 74 |
-| [E-commerce](../sing-box/E-commerce.json) | 1,204 | 0 | 0 | 0 | 0 |
-| [Academic](../sing-box/Academic.json) | 466 | 0 | 0 | 0 | 0 |
+| [E-commerce](../sing-box/E-commerce.json) | 1,208 | 0 | 0 | 0 | 0 |
+| [Academic](../sing-box/Academic.json) | 479 | 0 | 0 | 0 | 0 |
 | [Cloud Storage](../sing-box/Cloud%20Storage.json) | 58 | 0 | 0 | 0 | 0 |
 | [Communication](../sing-box/Communication.json) | 185 | 98 | 21 | 119 | 116 |
 | [Password Managers](../sing-box/Password%20Managers.json) | 32 | 0 | 0 | 0 | 0 |
@@ -102,7 +102,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [IP Check](../sing-box/IP%20Check.json) | 1,649 | 0 | 0 | 0 | 0 |
 | [Remote Control](../sing-box/Remote%20Control.json) | 7 | 0 | 0 | 0 | 0 |
 | [Browsers](../sing-box/Browsers.json) | 37 | 0 | 0 | 0 | 0 |
-| [Forums](../sing-box/Forums.json) | 112 | 0 | 0 | 0 | 0 |
+| [Forums](../sing-box/Forums.json) | 113 | 0 | 0 | 0 | 0 |
 | [Game Downloads](../sing-box/Game%20Downloads.json) | 467 | 0 | 0 | 0 | 0 |
 | [Android Downloads](../sing-box/Android%20Downloads.json) | 11 | 0 | 0 | 0 | 0 |
 | [Web Archive](../sing-box/Web%20Archive.json) | 18 | 0 | 0 | 0 | 0 |

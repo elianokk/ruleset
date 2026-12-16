@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 5
+
+host,amr.msi.com,proxy
+host,evse.msi.com,proxy
+host,ipc.msi.com,proxy
+host,ruggedtablet.msi.com,proxy
+host,www.msi.com,proxy

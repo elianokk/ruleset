@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "club.panasonic.jp",
+        "holdings.panasonic",
+        "jpn.faq.panasonic.com",
+        "panasonic.jp",
+        "www.panasonic.com"
+      ]
+    }
+  ]
+}

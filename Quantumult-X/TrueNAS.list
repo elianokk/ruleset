@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/15
+# Rule Count: 6
+
+host,api.truenas.com,proxy
+host,apps.truenas.com,proxy
+host,forums.truenas.com,proxy
+host,portal.truenas.com,proxy
+host,support.truenas.com,proxy
+host,www.truenas.com,proxy

@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "api.truenas.com",
+        "apps.truenas.com",
+        "forums.truenas.com",
+        "portal.truenas.com",
+        "support.truenas.com",
+        "www.truenas.com"
+      ]
+    }
+  ]
+}
