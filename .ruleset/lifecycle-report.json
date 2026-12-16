@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
   "timezone": "Asia/Singapore",
-  "event": "schedule",
-  "run_id": "49758505773",
+  "event": "push",
+  "run_id": "49779126872",
   "run_attempt": "1",
   "tracked_domains": 3931,
   "managed_by_fastoo": 44611,
@@ -20,27 +20,21 @@
     }
   },
   "probe_skipped_for_resolver_failure": false,
-  "due": 249,
-  "probed": 249,
+  "due": 0,
+  "probed": 0,
   "backlog": 0,
   "outcomes": {
-    "success": 1,
-    "fail": 151,
-    "inconclusive": 96,
-    "delegated": 1
+    "success": 0,
+    "fail": 0,
+    "inconclusive": 0,
+    "delegated": 0
   },
   "temporary_records": 48543,
   "dead_records": 0,
   "newly_dead": 0,
   "recovered": 0,
   "probe_policy": "Two recursive resolvers must agree on NXDOMAIN; NODATA, timeouts, SERVFAIL and fake-IP answers never count as domain failures. IPs require declared service endpoints. No ICMP ping.",
-  "observations": {
-    "absent": 151,
-    "uncertain": 80,
-    "delegation_only": 1,
-    "no_address": 16,
-    "address": 1
-  },
+  "observations": {},
   "rescheduled": 0,
   "retirement_hold": false,
   "reclassified": 0,
@@ -95,7 +89,7 @@
     "Google": {
       "ipv4": 299,
       "ipv6": 98,
-      "previous_published_count": 408
+      "previous_published_count": 407
     },
     "Google Meet": {
       "ipv4": 3,
@@ -143,8 +137,5 @@
       "previous_published_count": 53
     }
   },
-  "warnings": [
-    "fail: 151/249 in the due sample. Review before retirement.",
-    "inconclusive: 96/249 in the due sample. Review before retirement."
-  ]
+  "warnings": []
 }

@@ -1,7 +1,7 @@
 {
   "repository": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "commit": "fa9e75a7bee7fd9785e72cb6ecae4066373c3240",
+  "commit": "f8576ad916e75998e4678ac7c372fe2b5b349d58",
   "mode": "fresh",
   "role": "geosite-cross-check-and-omission-probe",
   "lineage_group": "metacubex_aggregate",

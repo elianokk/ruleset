@@ -11,7 +11,7 @@
     "v2fly": {
       "mode": "fresh",
       "commit": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
-      "changed": true
+      "changed": false
     },
     "agh": {
       "mode": "cached",
@@ -492,8 +492,8 @@
     },
     "classification": "rebuilt",
     "manual_review_decisions": 23,
-    "event": "schedule",
-    "run_id": "49758505773",
+    "event": "push",
+    "run_id": "49779126872",
     "run_attempt": "1",
     "new_category_tags": [],
     "dnsmasq": {
@@ -508,19 +508,11 @@
     "sukka": {
       "repository": "SukkaW/Surge",
       "commit": "10ccb71e18961208fdfd985a9e45ffdbe6f8535a",
-      "previous_commit": "102762a0ad4c6be6c749762bf0eba2ac006d09ae",
-      "changed": true,
+      "previous_commit": "10ccb71e18961208fdfd985a9e45ffdbe6f8535a",
+      "changed": false,
       "role": "discovery-and-conflict-signal",
       "traceable": true,
-      "lineage_group": "sukka_editorial",
-      "changed_files": [
-        {
-          "path": "Source/non_ip/reject-drop.conf",
-          "status": "modified",
-          "changes": 3
-        }
-      ],
-      "compare_url": "https://github.com/SukkaW/Surge/compare/102762a0ad4c6be6c749762bf0eba2ac006d09ae...10ccb71e18961208fdfd985a9e45ffdbe6f8535a"
+      "lineage_group": "sukka_editorial"
     },
     "metacube": {
       "repository": "MetaCubeX/meta-rules-dat",
@@ -529,8 +521,8 @@
       "lineage_group": "metacubex_aggregate",
       "independent_confirmation": false,
       "traceable": true,
-      "commit": "fa9e75a7bee7fd9785e72cb6ecae4066373c3240",
-      "previous_commit": "7f884e9a477d37cc3b913c72d71ad0e29da674d7",
+      "commit": "f8576ad916e75998e4678ac7c372fe2b5b349d58",
+      "previous_commit": "fa9e75a7bee7fd9785e72cb6ecae4066373c3240",
       "changed": true,
       "mode": "fresh",
       "common_named_files": 1436,
