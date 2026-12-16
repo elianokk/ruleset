@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
+# Updated: 2026/12/16
 # Rule Count: 317
 
 DOMAIN-SUFFIX,0dayfiles.net
@@ -145,7 +145,7 @@ DOMAIN-SUFFIX,oldtoons.world
 DOMAIN-SUFFIX,onlyencodes.cc
 DOMAIN-SUFFIX,open.cd
 DOMAIN-SUFFIX,orpheus.network
-DOMAIN-SUFFIX,our.kelu.one
+DOMAIN-SUFFIX,our.kelu.ovh
 DOMAIN-SUFFIX,ourbits.club
 DOMAIN-SUFFIX,p.t-baozi.cc
 DOMAIN-SUFFIX,pandapt.net

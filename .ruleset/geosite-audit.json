@@ -1,14 +1,14 @@
 {
   "source": {
     "repository": "Loyalsoldier/v2ray-rules-dat",
-    "tag": "202612142204",
-    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612142204/geosite.dat",
-    "sha256": "338ee3a952623c7e8d62e59ee1076bb43f645a124fac749a8e0e66d8687ba196"
+    "tag": "202612152204",
+    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612152204/geosite.dat",
+    "sha256": "667ed5a15a2697a0202cd929505998cd735953a5e6d00cabce1fe687e5ea77c1"
   },
-  "v2fly_commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
+  "v2fly_commit": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
   "scope": "Coverage by exact/suffix. Keyword and regex compared literally. Review only, no auto-merge.",
   "release_changes": {
-    "baseline": "202612132204",
+    "baseline": "202612142204",
     "added": [],
     "removed": []
   },
@@ -637,11 +637,11 @@
     "CHINA": {
       "upstream": "CN",
       "local_records": 48156,
-      "upstream_records": 108615,
-      "upstream_only": 95297,
+      "upstream_records": 108570,
+      "upstream_only": 95252,
       "upstream_decisions": {
         "already_in_ads": 103,
-        "review_only": 94606,
+        "review_only": 94561,
         "review_region_conflict": 588
       },
       "local_only": 19232,
@@ -652,11 +652,11 @@
     "ADS": {
       "upstream": "CATEGORY-ADS-ALL",
       "local_records": 4528,
-      "upstream_records": 214969,
-      "upstream_only": 214502,
+      "upstream_records": 215328,
+      "upstream_only": 214861,
       "upstream_decisions": {
         "review_direct_conflict": 885,
-        "review_only": 213617
+        "review_only": 213976
       },
       "local_only": 678,
       "local_decisions": {
@@ -666,30 +666,28 @@
     "AI-INTL": {
       "upstream": "CATEGORY-AI-!CN",
       "local_records": 393,
-      "upstream_records": 239,
+      "upstream_records": 240,
       "upstream_only": 15,
       "upstream_decisions": {
         "already_in_ads": 6,
         "review_only": 9
       },
-      "local_only": 169,
+      "local_only": 168,
       "local_decisions": {
-        "retain_local": 169
+        "retain_local": 168
       }
     },
     "GOOGLE": {
       "upstream": "GOOGLE",
       "local_records": 806,
-      "upstream_records": 1088,
-      "upstream_only": 73,
+      "upstream_records": 1090,
+      "upstream_only": 74,
       "upstream_decisions": {
-        "already_in_ads": 70,
+        "already_in_ads": 71,
         "review_only": 3
       },
-      "local_only": 1,
-      "local_decisions": {
-        "retain_local": 1
-      }
+      "local_only": 0,
+      "local_decisions": {}
     },
     "APPLE": {
       "upstream": "APPLE",
@@ -1762,5 +1760,5 @@
     }
   },
   "details": "geosite-differences.tsv.gz",
-  "tsv_sha256": "45943fa5e937f5e3c0edc98ecd34e452785c3e1c3ba323a77b232cf220672a8a"
+  "tsv_sha256": "ecce5c389c8ee36cc42871a6e415e7f3ad3c6cd552a50571fb4be3a3a5a26532"
 }

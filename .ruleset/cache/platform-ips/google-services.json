@@ -3,12 +3,12 @@
   "platform": "Google",
   "category": "Brand Bundles",
   "purpose": "client-to-service destination",
-  "count": 398,
-  "sha256": "01e06f2b92ba6f14b988173e7546e66fab04072d2d25f3bffd43415fbf72734e",
+  "count": 397,
+  "sha256": "dc4b1ef323a644bbe2e6cbd2a8ef43be8cc1029b4806cce3c50a515d4fb313fb",
   "upstream_sha256": {
-    "https://www.gstatic.com/ipranges/goog.json": "4f066eeaea1052990429fce5810e8cd0470d9e9861611d0a50b8cb14cf0d404d",
-    "https://www.gstatic.com/ipranges/cloud.json": "e242f9860a1533f92bbbf943ba3ea0829f694d7ed1de7a714b9a67b54cca460c"
+    "https://www.gstatic.com/ipranges/goog.json": "214748354d28281ecbc1aacb940fcf92028ce23aadb7f873ec6db83098fcb688",
+    "https://www.gstatic.com/ipranges/cloud.json": "3485343ef45d5c852fd174b642e25900eee9baf5d9893dbdd1cb782ec95eac90"
   },
-  "fetched_at_utc": "2026-12-15T08:16:35.767263+00:00",
+  "fetched_at_utc": "2026-12-16T08:57:42.735243+00:00",
   "mode": "fresh"
 }

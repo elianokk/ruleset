@@ -1,8 +1,8 @@
 {
   "v2fly": {
     "mode": "fresh",
-    "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
-    "changed": false
+    "commit": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
+    "changed": true
   },
   "agh": {
     "mode": "cached",
@@ -454,7 +454,7 @@
       "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
     },
     "pt": "pt-plugins/PT-depiler",
-    "commit": "59e4948e928430fcd639e54fe5b720c8a2ce6243",
+    "commit": "0e0d8d8cae83f32e2147d9bd9d79f1e48dc82fb6",
     "counts": {
       "ads": 3582,
       "trackers": 1320,
@@ -464,7 +464,7 @@
     "sha256": {
       "peter-lowe.hosts": "01dd382512a4b53e7fe09073ac9f90fb0cd9131b31d701aa982c8415ca3680e0",
       "peter-lowe-tracking.hosts": "8035679ee79579aa32fe0eb2a38de1a87bc56725cc3e62ca7c60887a75f60d61",
-      "pt-sites.json": "437286527fe20d5ea3f93cf370f1ce5acc3a5a4fdd49ab400d4808f97398fb12"
+      "pt-sites.json": "67531a468ed057d6ef7067565bd3cc4f5bb36a31abf19a525a2691165763e02d"
     }
   },
   "new_brand_candidates": [],
@@ -483,27 +483,35 @@
   },
   "classification": "rebuilt",
   "manual_review_decisions": 23,
-  "event": "push",
-  "run_id": "49495694530",
+  "event": "schedule",
+  "run_id": "49758505773",
   "run_attempt": "1",
   "new_category_tags": [],
   "dnsmasq": {
     "mode": "fresh",
-    "coverage_missing": 94683,
-    "domains": 107832,
-    "sha256": "446b9989e451ed1ca9c3d5d78cb8bc7081aa594cd8c255ec4c53c066bbd50582",
+    "coverage_missing": 94639,
+    "domains": 107788,
+    "sha256": "57553ec7eaf07430769928a3c1efe815a918ee571d690a25e2775020249bd8e7",
     "role": "DNS-only policies and difference report",
     "lineage_group": "dnsmasq_china",
-    "commit": "b44ef0e836079f8064f0ba2e2e23839659795c8a"
+    "commit": "ae239973646a019514822480e7bfb8d8cfd80731"
   },
   "sukka": {
     "repository": "SukkaW/Surge",
-    "commit": "102762a0ad4c6be6c749762bf0eba2ac006d09ae",
+    "commit": "10ccb71e18961208fdfd985a9e45ffdbe6f8535a",
     "previous_commit": "102762a0ad4c6be6c749762bf0eba2ac006d09ae",
-    "changed": false,
+    "changed": true,
     "role": "discovery-and-conflict-signal",
     "traceable": true,
-    "lineage_group": "sukka_editorial"
+    "lineage_group": "sukka_editorial",
+    "changed_files": [
+      {
+        "path": "Source/non_ip/reject-drop.conf",
+        "status": "modified",
+        "changes": 3
+      }
+    ],
+    "compare_url": "https://github.com/SukkaW/Surge/compare/102762a0ad4c6be6c749762bf0eba2ac006d09ae...10ccb71e18961208fdfd985a9e45ffdbe6f8535a"
   },
   "metacube": {
     "repository": "MetaCubeX/meta-rules-dat",
@@ -512,15 +520,15 @@
     "lineage_group": "metacubex_aggregate",
     "independent_confirmation": false,
     "traceable": true,
-    "commit": "7f884e9a477d37cc3b913c72d71ad0e29da674d7",
+    "commit": "fa9e75a7bee7fd9785e72cb6ecae4066373c3240",
     "previous_commit": "7f884e9a477d37cc3b913c72d71ad0e29da674d7",
-    "changed": false,
+    "changed": true,
     "mode": "fresh",
     "common_named_files": 1436,
     "only_in_v2fly_count": 0,
     "only_in_metacube_count": 374,
-    "content_mismatch_count": 92,
-    "candidate_count": 490,
+    "content_mismatch_count": 77,
+    "candidate_count": 484,
     "report": ".ruleset/metacube-diff.json"
   },
   "new_service_candidates": 0

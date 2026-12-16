@@ -600,8 +600,8 @@
     }
   ],
   "rejected": [],
-  "event": "push",
-  "run_id": "49495694530",
+  "event": "schedule",
+  "run_id": "49758505773",
   "run_attempt": "1",
   "category_ip_counts": {
     "AI Intl": 3,

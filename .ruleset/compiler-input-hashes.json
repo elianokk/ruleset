@@ -14800,8 +14800,8 @@
     "output_sha256": "5abed0d33a2b3eb31a0755d68cb37fc0f7543cbfd1378a00e8a34bc6a9a839e5"
   },
   "Google:sing-box": {
-    "input": "262008d6f035b4ff11c884a550f44c279a75b04e8d562cb2e2400fa78a070fec",
-    "output_sha256": "f2f4aac78220f577ef1d7f45a43c42d17804c3b41c11c5e6da0ffb0474c95d0d"
+    "input": "36d427f91469b88af3cddbca78ce5db4bd4e445c233a89ad86126317ea017cbd",
+    "output_sha256": "c782c99fcb102f8bc299785deb17f183c2e170c136adb0198ca073edc11edc4f"
   },
   "Google Account:Mihomo": {
     "input": "8729c98231aa4795a7a9d69f1f476f686e3965464f16fa7b4e867f110f9a5499",
@@ -17428,16 +17428,16 @@
     "output_sha256": "04c6517221f0a71458fe190412ca746eeb1737447ac3519a368143e642d344d1"
   },
   "PrivateTracker:Mihomo": {
-    "input": "61cb306fcade9f201da04393d30628719cf8351fdf930df11c24a0797e81870f",
-    "output_sha256": "cf27b5743a35f217910934f9aae6b08f22dfdd553a51e2de0dd4e0458cf8393b"
+    "input": "d8116efe6fa5f11ee100722914cc9f78f15bea3f8451ecbefdbb4c32e707399b",
+    "output_sha256": "d3fe4aad21a55cd7c2436aeab26f72d76734bff7c25d9415740b8e1f92cc4e4b"
   },
   "PrivateTracker:Stash": {
-    "input": "61cb306fcade9f201da04393d30628719cf8351fdf930df11c24a0797e81870f",
-    "output_sha256": "cf27b5743a35f217910934f9aae6b08f22dfdd553a51e2de0dd4e0458cf8393b"
+    "input": "d8116efe6fa5f11ee100722914cc9f78f15bea3f8451ecbefdbb4c32e707399b",
+    "output_sha256": "d3fe4aad21a55cd7c2436aeab26f72d76734bff7c25d9415740b8e1f92cc4e4b"
   },
   "PrivateTracker:sing-box": {
-    "input": "5e21a08c590027d45f0e2075183c7b02c0d5de307f78759671fbb7f0e61e7652",
-    "output_sha256": "c99419f583345a30f5bb5cceb0e8bc080f3a6ceda4a712afbbc68c8b9192199b"
+    "input": "b4a9ddeb9629f9bf5d4e01533246586cacc54f8f0a9b8dbad248e658ef5e0906",
+    "output_sha256": "8026a1a38f594476f44db71678b8a4576383382290c5a3897a659f1247864c93"
   },
   "Trackers:Mihomo": {
     "input": "b4ac9a8a0b12d95cab48c218238b3ecfac27c862431dbf5ba5e0c2dd1acd1c49",
@@ -17668,12 +17668,12 @@
     "output_sha256": "7c36172f2703e7e3da196b48942593fb449cd88cca9a25154de63630eb06770a"
   },
   "Google-IP:Mihomo": {
-    "input": "487a178231c1da400ddaca056ee060f66ac24bd4b8a9da575c4739903f94a1e6",
-    "output_sha256": "c6416c390ba24c72f091e4c14266603444568fa8c3ee756d1a5a7b61d1f6764f"
+    "input": "c95d26267302432877eb788a3d700c96842978bf3f2a78f0e89f7ac52865d2f3",
+    "output_sha256": "fe8980c4b97ece4a6aae22e564f380c2649fca90347c0d84061f8be115c4ef4b"
   },
   "Google-IP:Stash": {
-    "input": "487a178231c1da400ddaca056ee060f66ac24bd4b8a9da575c4739903f94a1e6",
-    "output_sha256": "c6416c390ba24c72f091e4c14266603444568fa8c3ee756d1a5a7b61d1f6764f"
+    "input": "c95d26267302432877eb788a3d700c96842978bf3f2a78f0e89f7ac52865d2f3",
+    "output_sha256": "fe8980c4b97ece4a6aae22e564f380c2649fca90347c0d84061f8be115c4ef4b"
   },
   "Google Meet:Mihomo": {
     "input": "a7bd3e2e63b988fb3030b10c452c437983c8b8edbefcfd291ccc6b7c905fddb5",

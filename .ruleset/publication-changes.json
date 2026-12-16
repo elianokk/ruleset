@@ -1,1075 +1,99 @@
 {
-  "baseline": "5f2a5ee5d1f9435f258489f2ccb288a7bea02f94",
-  "run_id": "49495694530",
+  "baseline": "35496c22bfd41edd8f3d016692773b6bcad02d33",
+  "run_id": "49758505773",
   "run_attempt": "1",
-  "added": [
-    "AccuWeather",
-    "Air China Intl",
-    "Anker Intl",
-    "CERN",
-    "Collabora",
-    "EasyList",
-    "Espressif Global",
-    "FastStone",
-    "Feedly",
-    "GoFundMe",
-    "Gravatar",
-    "Inoreader",
-    "Motorola",
-    "Musixmatch",
-    "Open Collective",
-    "Organic Maps",
-    "Qwant",
-    "RSSHub",
-    "Setapp",
-    "Startpage",
-    "Tailscale",
-    "Tmall HK",
-    "Trip.com",
-    "Uber Eats",
-    "Zeplin"
-  ],
+  "added": [],
   "removed": [],
   "rules": {
-    "Academic": {
-      "added": {
-        "count": 1,
-        "ip": 0,
-        "domains": 1,
-        "examples": [
-          [
-            "domain",
-            "home.cern"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "AccuWeather": {
-      "added": {
-        "count": 3,
-        "ip": 0,
-        "domains": 3,
-        "examples": [
-          [
-            "domain",
-            "api.accuweather.com"
-          ],
-          [
-            "domain",
-            "developer.accuweather.com"
-          ],
-          [
-            "domain",
-            "www.accuweather.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Air China Intl": {
-      "added": {
-        "count": 28,
-        "ip": 0,
-        "domains": 28,
-        "examples": [
-          [
-            "domain",
-            "www.airchina.ae"
-          ],
-          [
-            "domain",
-            "www.airchina.at"
-          ],
-          [
-            "domain",
-            "www.airchina.ca"
-          ],
-          [
-            "domain",
-            "www.airchina.ch"
-          ],
-          [
-            "domain",
-            "www.airchina.co.id"
-          ],
-          [
-            "domain",
-            "www.airchina.co.in"
-          ],
-          [
-            "domain",
-            "www.airchina.co.th"
-          ],
-          [
-            "domain",
-            "www.airchina.co.uk"
-          ],
-          [
-            "domain",
-            "www.airchina.com.au"
-          ],
-          [
-            "domain",
-            "www.airchina.com.br"
-          ],
-          [
-            "domain",
-            "www.airchina.com.my"
-          ],
-          [
-            "domain",
-            "www.airchina.com.ph"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Anker Intl": {
-      "added": {
-        "count": 10,
-        "ip": 0,
-        "domains": 10,
-        "examples": [
-          [
-            "domain",
-            "mysecurity.eufylife.com"
-          ],
-          [
-            "domain",
-            "passport.anker.com"
-          ],
-          [
-            "domain",
-            "service.anker.com"
-          ],
-          [
-            "domain",
-            "support.anker.com"
-          ],
-          [
-            "domain",
-            "www.anker-in.com"
-          ],
-          [
-            "domain",
-            "www.anker.com"
-          ],
-          [
-            "domain",
-            "www.ankersolix.com"
-          ],
-          [
-            "domain",
-            "www.eufy.com"
-          ],
-          [
-            "domain",
-            "www.eufymake.com"
-          ],
-          [
-            "domain",
-            "www.soundcore.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "BMW": {
-      "added": {
-        "count": 8,
-        "ip": 0,
-        "domains": 8,
-        "examples": [
-          [
-            "domain",
-            "mini.com.do"
-          ],
-          [
-            "domain",
-            "mini.com.ec"
-          ],
-          [
-            "domain",
-            "mini.com.uy"
-          ],
-          [
-            "domain",
-            "www.bmw.cl"
-          ],
-          [
-            "domain",
-            "www.bmw.com.co"
-          ],
-          [
-            "domain",
-            "www.bmw.com.uy"
-          ],
-          [
-            "domain",
-            "www.mini.com.co"
-          ],
-          [
-            "domain",
-            "www.mini.com.pe"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "CERN": {
-      "added": {
-        "count": 1,
-        "ip": 0,
-        "domains": 1,
-        "examples": [
-          [
-            "domain",
-            "home.cern"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Collabora": {
-      "added": {
-        "count": 2,
-        "ip": 0,
-        "domains": 2,
-        "examples": [
-          [
-            "domain",
-            "www.collabora.com"
-          ],
-          [
-            "domain",
-            "www.collaboraoffice.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Developer": {
-      "added": {
-        "count": 7,
-        "ip": 0,
-        "domains": 7,
-        "examples": [
-          [
-            "domain",
-            "board-manager.espressif.com"
-          ],
-          [
-            "domain",
-            "components.espressif.com"
-          ],
-          [
-            "domain",
-            "developer.espressif.com"
-          ],
-          [
-            "domain",
-            "docs.espressif.com"
-          ],
-          [
-            "domain",
-            "documentation.espressif.com"
-          ],
-          [
-            "domain",
-            "www.esp32.com"
-          ],
-          [
-            "domain",
-            "www.espressif.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "E-commerce": {
-      "added": {
-        "count": 4,
-        "ip": 0,
-        "domains": 4,
-        "examples": [
-          [
-            "domain",
-            "community.ebay.cn"
-          ],
-          [
-            "domain",
-            "merchant.tmall.hk"
-          ],
-          [
-            "domain",
-            "rule.tmall.hk"
-          ],
-          [
-            "domain",
-            "www.tmall.hk"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "EasyList": {
-      "added": {
-        "count": 2,
-        "ip": 0,
-        "domains": 2,
-        "examples": [
-          [
-            "domain",
-            "easylist.to"
-          ],
-          [
-            "domain",
-            "forums.lanik.us"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Ebay": {
-      "added": {
-        "count": 1,
-        "ip": 0,
-        "domains": 1,
-        "examples": [
-          [
-            "domain",
-            "community.ebay.cn"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Espressif Global": {
-      "added": {
-        "count": 7,
-        "ip": 0,
-        "domains": 7,
-        "examples": [
-          [
-            "domain",
-            "board-manager.espressif.com"
-          ],
-          [
-            "domain",
-            "components.espressif.com"
-          ],
-          [
-            "domain",
-            "developer.espressif.com"
-          ],
-          [
-            "domain",
-            "docs.espressif.com"
-          ],
-          [
-            "domain",
-            "documentation.espressif.com"
-          ],
-          [
-            "domain",
-            "www.esp32.com"
-          ],
-          [
-            "domain",
-            "www.espressif.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "FastStone": {
-      "added": {
-        "count": 1,
-        "ip": 0,
-        "domains": 1,
-        "examples": [
-          [
-            "domain",
-            "www.faststone.org"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Feedly": {
-      "added": {
-        "count": 3,
-        "ip": 0,
-        "domains": 3,
-        "examples": [
-          [
-            "domain",
-            "docs.feedly.com"
-          ],
-          [
-            "domain",
-            "feedly.com"
-          ],
-          [
-            "domain",
-            "s1.feedly.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "GoFundMe": {
-      "added": {
-        "count": 3,
-        "ip": 0,
-        "domains": 3,
-        "examples": [
-          [
-            "domain",
-            "cdn.gofundme.com"
-          ],
-          [
-            "domain",
-            "support.gofundme.com"
-          ],
-          [
-            "domain",
-            "www.gofundme.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Gravatar": {
-      "added": {
-        "count": 2,
-        "ip": 0,
-        "domains": 2,
-        "examples": [
-          [
-            "domain",
-            "docs.gravatar.com"
-          ],
-          [
-            "domain",
-            "gravatar.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Inoreader": {
-      "added": {
-        "count": 2,
-        "ip": 0,
-        "domains": 2,
-        "examples": [
-          [
-            "domain",
-            "status.inoreader.com"
-          ],
-          [
-            "domain",
-            "www.inoreader.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "MINI": {
+    "Google": {
       "added": {
         "count": 5,
-        "ip": 0,
-        "domains": 5,
+        "ip": 5,
+        "domains": 0,
         "examples": [
           [
-            "domain",
-            "mini.com.do"
+            "ip_cidr",
+            "34.183.179.0/24"
           ],
           [
-            "domain",
-            "mini.com.ec"
+            "ip_cidr",
+            "34.183.208.0/20"
           ],
           [
-            "domain",
-            "mini.com.uy"
+            "ip_cidr",
+            "34.183.224.0/19"
           ],
           [
-            "domain",
-            "www.mini.com.co"
+            "ip_cidr",
+            "34.184.208.0/20"
           ],
           [
-            "domain",
-            "www.mini.com.pe"
+            "ip_cidr",
+            "34.184.224.0/19"
           ]
         ]
       },
       "removed": {
-        "count": 0,
-        "ip": 0,
+        "count": 6,
+        "ip": 6,
         "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Motorola": {
-      "added": {
-        "count": 4,
-        "ip": 0,
-        "domains": 4,
         "examples": [
           [
-            "domain",
-            "assets.motorola.com"
+            "ip_cidr",
+            "34.183.178.0/23"
           ],
           [
-            "domain",
-            "en-us.support.motorola.com"
+            "ip_cidr",
+            "34.183.184.0/21"
           ],
           [
-            "domain",
-            "help.motorola.com"
+            "ip_cidr",
+            "34.183.192.0/18"
           ],
           [
-            "domain",
-            "www.motorola.com"
+            "ip_cidr",
+            "34.184.177.0/24"
+          ],
+          [
+            "ip_cidr",
+            "34.184.184.0/21"
+          ],
+          [
+            "ip_cidr",
+            "34.184.192.0/18"
           ]
         ]
       },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
       "large_change": false
     },
-    "Musixmatch": {
-      "added": {
-        "count": 2,
-        "ip": 0,
-        "domains": 2,
-        "examples": [
-          [
-            "domain",
-            "static.musixmatch.com"
-          ],
-          [
-            "domain",
-            "www.musixmatch.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Open Collective": {
-      "added": {
-        "count": 3,
-        "ip": 0,
-        "domains": 3,
-        "examples": [
-          [
-            "domain",
-            "documentation.opencollective.com"
-          ],
-          [
-            "domain",
-            "images.opencollective.com"
-          ],
-          [
-            "domain",
-            "opencollective.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Organic Maps": {
-      "added": {
-        "count": 2,
-        "ip": 0,
-        "domains": 2,
-        "examples": [
-          [
-            "domain",
-            "omaps.app"
-          ],
-          [
-            "domain",
-            "organicmaps.app"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Pearson": {
+    "PrivateTracker": {
       "added": {
         "count": 1,
         "ip": 0,
         "domains": 1,
         "examples": [
           [
-            "domain",
-            "www.pearson.ch"
+            "domain_suffix",
+            "our.kelu.ovh"
           ]
         ]
       },
       "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Qwant": {
-      "added": {
-        "count": 3,
-        "ip": 0,
-        "domains": 3,
-        "examples": [
-          [
-            "domain",
-            "api.qwant.com"
-          ],
-          [
-            "domain",
-            "help.qwant.com"
-          ],
-          [
-            "domain",
-            "www.qwant.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "RSSHub": {
-      "added": {
-        "count": 2,
-        "ip": 0,
-        "domains": 2,
-        "examples": [
-          [
-            "domain",
-            "docs.rsshub.app"
-          ],
-          [
-            "domain",
-            "rsshub.app"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Setapp": {
-      "added": {
-        "count": 3,
-        "ip": 0,
-        "domains": 3,
-        "examples": [
-          [
-            "domain",
-            "app.setapp.com"
-          ],
-          [
-            "domain",
-            "setapp.com"
-          ],
-          [
-            "domain",
-            "support.setapp.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Startpage": {
-      "added": {
-        "count": 4,
-        "ip": 0,
-        "domains": 4,
-        "examples": [
-          [
-            "domain",
-            "app.startpage.com"
-          ],
-          [
-            "domain",
-            "cdn.startpage.com"
-          ],
-          [
-            "domain",
-            "support.startpage.com"
-          ],
-          [
-            "domain",
-            "www.startpage.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Tailscale": {
-      "added": {
-        "count": 4,
-        "ip": 0,
-        "domains": 4,
-        "examples": [
-          [
-            "domain",
-            "controlplane.tailscale.com"
-          ],
-          [
-            "domain",
-            "login.tailscale.com"
-          ],
-          [
-            "domain",
-            "status.tailscale.com"
-          ],
-          [
-            "domain",
-            "tailscale.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Tmall HK": {
-      "added": {
-        "count": 3,
-        "ip": 0,
-        "domains": 3,
-        "examples": [
-          [
-            "domain",
-            "merchant.tmall.hk"
-          ],
-          [
-            "domain",
-            "rule.tmall.hk"
-          ],
-          [
-            "domain",
-            "www.tmall.hk"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Trip.com": {
-      "added": {
-        "count": 36,
-        "ip": 0,
-        "domains": 36,
-        "examples": [
-          [
-            "domain",
-            "ae.trip.com"
-          ],
-          [
-            "domain",
-            "at.trip.com"
-          ],
-          [
-            "domain",
-            "au.trip.com"
-          ],
-          [
-            "domain",
-            "br.trip.com"
-          ],
-          [
-            "domain",
-            "ca.trip.com"
-          ],
-          [
-            "domain",
-            "de.trip.com"
-          ],
-          [
-            "domain",
-            "dk.trip.com"
-          ],
-          [
-            "domain",
-            "es.trip.com"
-          ],
-          [
-            "domain",
-            "fi.trip.com"
-          ],
-          [
-            "domain",
-            "fr.trip.com"
-          ],
-          [
-            "domain",
-            "gr.trip.com"
-          ],
-          [
-            "domain",
-            "hk.trip.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Uber Eats": {
-      "added": {
-        "count": 2,
-        "ip": 0,
-        "domains": 2,
-        "examples": [
-          [
-            "domain",
-            "merchants.ubereats.com"
-          ],
-          [
-            "domain",
-            "www.ubereats.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Volvo": {
-      "added": {
-        "count": 2,
-        "ip": 0,
-        "domains": 2,
-        "examples": [
-          [
-            "domain",
-            "www.volvobrandshop.com"
-          ],
-          [
-            "domain",
-            "www.volvotruckcenter.se"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Zeplin": {
-      "added": {
         "count": 1,
         "ip": 0,
         "domains": 1,
         "examples": [
           [
-            "domain",
-            "zeplin.io"
+            "domain_suffix",
+            "our.kelu.one"
           ]
         ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
       },
       "large_change": false
     }
   },
   "large_changes": [],
   "before": {
-    "brands": 62,
-    "products": 138,
-    "v2fly": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
-    "loyalsoldier": "202612142204",
-    "national": {
-      "ipv4_count": 4139,
-      "ipv6_count": 1292,
-      "commit": "188fad39574a1f2b200f99810cba4b599821fec2"
-    },
-    "unmapped": {
-      "none": 366,
-      "full": 156,
-      "partial": 113
-    },
-    "pending": 269,
-    "icloud_pending": 32,
-    "held": 0,
-    "shared_ips": 61
-  },
-  "after": {
     "brands": 62,
     "products": 138,
     "v2fly": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
@@ -1091,9 +115,31 @@
     "held": 0,
     "shared_ips": 61
   },
+  "after": {
+    "brands": 62,
+    "products": 138,
+    "v2fly": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
+    "loyalsoldier": "202612152204",
+    "national": {
+      "ipv4_count": 4139,
+      "ipv6_count": 1292,
+      "commit": "188fad39574a1f2b200f99810cba4b599821fec2"
+    },
+    "unmapped": {
+      "none": 320,
+      "full": 157,
+      "narrower": 17,
+      "partial": 112,
+      "policy_only": 12
+    },
+    "pending": 269,
+    "icloud_pending": 32,
+    "held": 0,
+    "shared_ips": 61
+  },
   "upstream_groups": {
     "baseline": "202612142204",
-    "current": "202612142204",
+    "current": "202612152204",
     "added": [],
     "removed": []
   }

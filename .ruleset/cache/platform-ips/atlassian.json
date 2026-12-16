@@ -6,8 +6,8 @@
   "count": 26,
   "sha256": "d2707effcb9fcf6f7f9c16bd4170c5a551c95c7fbaf591954cbfe3a1d90ae4bd",
   "upstream_sha256": {
-    "https://ip-ranges.atlassian.com/": "848c40afbe4f171cd5773f50e386530d0f067f5463a334d5e74e5e6e54b950b7"
+    "https://ip-ranges.atlassian.com/": "b58801cffcd438d5d51a451888d66df1bc90b340ba59f23d7d31bb752eeb5fd0"
   },
-  "fetched_at_utc": "2026-12-15T08:16:37.521481+00:00",
+  "fetched_at_utc": "2026-12-16T08:57:44.663834+00:00",
   "mode": "fresh"
 }

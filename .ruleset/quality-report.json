@@ -3,10 +3,10 @@
   "clients": 8,
   "brands": 62,
   "products": 138,
-  "v2fly": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
-  "loyalsoldier": "202612142204",
+  "v2fly": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
+  "loyalsoldier": "202612152204",
   "lifecycle": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "temporary_records": 48543,
     "dead_records": 0,
     "backlog": 0
@@ -8412,7 +8412,7 @@
         1
       ],
       "Google": [
-        305,
+        304,
         103
       ],
       "Google Meet": [
@@ -9202,9 +9202,9 @@
   "upstream": {
     "counts": {
       "none": 320,
-      "full": 156,
+      "full": 157,
       "narrower": 17,
-      "partial": 113,
+      "partial": 112,
       "policy_only": 12
     },
     "groups": {
@@ -9336,10 +9336,10 @@
       },
       "ALPHABET": {
         "status": "partial",
-        "covered": 1085,
-        "total": 1098,
-        "routed": 1015,
-        "blocker_only": 70
+        "covered": 1087,
+        "total": 1100,
+        "routed": 1016,
+        "blocker_only": 71
       },
       "AMAZONTRUST": {
         "status": "full",
@@ -9735,17 +9735,17 @@
       },
       "CATEGORY-ADS": {
         "status": "partial",
-        "covered": 848,
-        "total": 858,
+        "covered": 847,
+        "total": 857,
         "routed": 459,
-        "blocker_only": 389
+        "blocker_only": 388
       },
       "CATEGORY-ADS-AND-TELEMETRY": {
         "status": "partial",
-        "covered": 889,
-        "total": 899,
+        "covered": 890,
+        "total": 900,
         "routed": 487,
-        "blocker_only": 402
+        "blocker_only": 403
       },
       "CATEGORY-ADS-IR": {
         "status": "full",
@@ -9756,9 +9756,9 @@
       },
       "CATEGORY-AI-CHAT-!CN": {
         "status": "partial",
-        "covered": 238,
-        "total": 239,
-        "routed": 235,
+        "covered": 239,
+        "total": 240,
+        "routed": 236,
         "blocker_only": 3
       },
       "CATEGORY-AI-CN": {
@@ -9910,10 +9910,10 @@
       },
       "CATEGORY-COMPANIES": {
         "status": "partial",
-        "covered": 7274,
-        "total": 8578,
-        "routed": 7066,
-        "blocker_only": 208
+        "covered": 7276,
+        "total": 8585,
+        "routed": 7067,
+        "blocker_only": 209
       },
       "CATEGORY-CONSENT-MANAGEMENT": {
         "status": "none",
@@ -10036,9 +10036,9 @@
       },
       "CATEGORY-ENTERTAINMENT": {
         "status": "partial",
-        "covered": 2026,
-        "total": 2175,
-        "routed": 2020,
+        "covered": 2027,
+        "total": 2176,
+        "routed": 2021,
         "blocker_only": 6
       },
       "CATEGORY-ENTERTAINMENT-CN": {
@@ -10155,10 +10155,10 @@
       },
       "CATEGORY-HTTPDNS-CN": {
         "status": "full",
-        "covered": 50,
-        "total": 50,
+        "covered": 49,
+        "total": 49,
         "routed": 47,
-        "blocker_only": 3
+        "blocker_only": 2
       },
       "CATEGORY-INSURANCE-IR": {
         "status": "none",
@@ -10260,9 +10260,9 @@
       },
       "CATEGORY-NETDISK-CN": {
         "status": "full",
-        "covered": 91,
-        "total": 91,
-        "routed": 91,
+        "covered": 90,
+        "total": 90,
+        "routed": 90,
         "blocker_only": 0
       },
       "CATEGORY-NETWORK-SECURITY-CN": {
@@ -10394,7 +10394,7 @@
       "CATEGORY-RU": {
         "status": "partial",
         "covered": 631,
-        "total": 1186,
+        "total": 1188,
         "routed": 496,
         "blocker_only": 135
       },
@@ -10505,10 +10505,10 @@
       },
       "CATEGORY-TELEMETRY": {
         "status": "full",
-        "covered": 239,
-        "total": 239,
+        "covered": 241,
+        "total": 241,
         "routed": 150,
-        "blocker_only": 89
+        "blocker_only": 91
       },
       "CATEGORY-TM": {
         "status": "narrower",
@@ -10618,7 +10618,7 @@
       "CHINA-LIST": {
         "status": "partial",
         "covered": 13166,
-        "total": 107813,
+        "total": 107769,
         "routed": 13058,
         "blocker_only": 108
       },
@@ -11093,9 +11093,9 @@
       },
       "GEOLOCATION-CN": {
         "status": "partial",
-        "covered": 5570,
-        "total": 5576,
-        "routed": 5542,
+        "covered": 5569,
+        "total": 5574,
+        "routed": 5541,
         "blocker_only": 28
       },
       "GETTYIMAGES": {
@@ -12184,10 +12184,10 @@
         "blocker_only": 3
       },
       "OKAAPPS": {
-        "status": "partial",
-        "covered": 1,
+        "status": "full",
+        "covered": 2,
         "total": 2,
-        "routed": 1,
+        "routed": 2,
         "blocker_only": 0
       },
       "OP": {
@@ -13026,7 +13026,7 @@
       "TIMEWEB": {
         "status": "none",
         "covered": 0,
-        "total": 5,
+        "total": 10,
         "routed": 0,
         "blocker_only": 0
       },
@@ -13538,9 +13538,9 @@
     "gap_counts": {
       "narrower": 330,
       "open": 228,
-      "blocked": 260,
+      "blocked": 261,
       "regional": 327,
-      "managed": 135,
+      "managed": 134,
       "limited_elsewhere": 48,
       "other": 350,
       "pattern": 22,
@@ -13702,7 +13702,6 @@
           "suffix:oss-us-west-1.aliyuncs.com"
         ]
       },
-      "ALIYUN-DRIVE": {},
       "AMAZON": {
         "pattern": [
           "regexp:.+\\.awsdns-[0-9][0-9]\\.(co\\.uk|com|net|org)$",
@@ -15301,6 +15300,7 @@
           "suffix:doubleclick-cn.net",
           "suffix:doubleclick.cn",
           "suffix:doubleclick.com",
+          "suffix:doubleclick.ne.jp",
           "suffix:google-analytics-cn.com",
           "suffix:google-analytics.com",
           "suffix:googleadapis.com",
@@ -17365,13 +17365,13 @@
       },
       "ALIYUN": {
         "status": "partial",
-        "covered": 71,
-        "total": 89
+        "covered": 72,
+        "total": 90
       },
       "ALIYUN-DRIVE": {
-        "status": "partial",
+        "status": "full",
         "covered": 5,
-        "total": 6
+        "total": 5
       },
       "AMAP": {
         "status": "full",
@@ -18885,8 +18885,8 @@
       },
       "GOOGLE": {
         "status": "partial",
-        "covered": 1015,
-        "total": 1088
+        "covered": 1016,
+        "total": 1090
       },
       "GOOGLE-CN": {
         "status": "partial",
@@ -21730,8 +21730,8 @@
       },
       "YOUTUBE": {
         "status": "partial",
-        "covered": 177,
-        "total": 178
+        "covered": 178,
+        "total": 179
       },
       "YOUZAN": {
         "status": "full",
@@ -21880,10 +21880,10 @@
       }
     },
     "same_name_counts": {
-      "full": 754,
+      "full": 755,
       "narrower": 22,
-      "partial": 168
+      "partial": 167
     },
-    "blocker_only": 1736
+    "blocker_only": 1739
   }
 }
