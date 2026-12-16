@@ -6,8 +6,8 @@
   "count": 4,
   "sha256": "2022af21160e5276dbcb8f56ae5635bef22309a067425bd0e936d06f2df8fce0",
   "upstream_sha256": {
-    "https://support.apple.com/en-us/101555": "8b1f7de775e32eddbb89d3562d4483f5893fe8bfc0091059397e3e4156dd5390"
+    "https://support.apple.com/en-us/101555": "ca5601dfe2c6222afb9450e277e53d02167b2f3ff17d70b8897531d3bd00e0b2"
   },
-  "fetched_at_utc": "2026-12-15T08:16:35.273600+00:00",
+  "fetched_at_utc": "2026-12-16T08:57:42.321812+00:00",
   "mode": "fresh"
 }

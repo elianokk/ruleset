@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
+# Updated: 2026/12/16
 # Rule Count: 317
 
 domain_suffix_set:
@@ -146,7 +146,7 @@ domain_suffix_set:
   - onlyencodes.cc
   - open.cd
   - orpheus.network
-  - our.kelu.one
+  - our.kelu.ovh
   - ourbits.club
   - p.t-baozi.cc
   - pandapt.net

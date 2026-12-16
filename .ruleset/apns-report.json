@@ -1,11 +1,11 @@
 {
   "source_rules": 13,
   "counts": {
+    "IP-CIDR6": 4,
     "DOMAIN-SUFFIX": 3,
-    "IP-CIDR": 5,
     "DOMAIN": 1,
     "DOMAIN-KEYWORD": 0,
-    "IP-CIDR6": 4
+    "IP-CIDR": 5
   },
   "policy": "direct",
   "logical_rule_sets": 1,

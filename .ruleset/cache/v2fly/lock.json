@@ -1,7 +1,7 @@
 {
   "repository": "v2fly/domain-list-community",
-  "commit": "0f8b3a25306836ebfe11e09bb056327ca24bf170",
-  "archive_sha256": "8535a3064876ca9f257cd1f5724e10b000f7b73ac043834ec23e607253bcac70",
+  "commit": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
+  "archive_sha256": "4a1d0e4960db1d0ef0a5afe9c622fb8e1559227e8e11c86ccabac9f1d1ec9081",
   "role": "classification-and-discovery",
   "lineage_group": "v2fly_family",
   "traceable": true

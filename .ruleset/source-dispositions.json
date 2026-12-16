@@ -2647,7 +2647,7 @@
   },
   {
     "source_tag": "category-ru",
-    "upstream_records": 77,
+    "upstream_records": 79,
     "categories": [],
     "output_names": [],
     "disposition": "container-or-out-of-scope"
@@ -12475,7 +12475,7 @@
   },
   {
     "source_tag": "timeweb",
-    "upstream_records": 5,
+    "upstream_records": 10,
     "categories": [],
     "output_names": [],
     "disposition": "outside-configured-category-and-direct-scope"

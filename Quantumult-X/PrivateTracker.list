@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
+# Updated: 2026/12/16
 # Rule Count: 317
 
 host-suffix,0dayfiles.net,direct
@@ -145,7 +145,7 @@ host-suffix,oldtoons.world,direct
 host-suffix,onlyencodes.cc,direct
 host-suffix,open.cd,direct
 host-suffix,orpheus.network,direct
-host-suffix,our.kelu.one,direct
+host-suffix,our.kelu.ovh,direct
 host-suffix,ourbits.club,direct
 host-suffix,p.t-baozi.cc,direct
 host-suffix,pandapt.net,direct
