@@ -61,6 +61,11 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Affinity%20Photo.png"
     },
     {
+      "name": "Africa",
+      "file": "Africa.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Africa.png"
+    },
+    {
       "name": "Ai",
       "file": "Ai.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Ai.png"
@@ -109,6 +114,11 @@
       "name": "AMD",
       "file": "AMD.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/AMD.png"
+    },
+    {
+      "name": "Americas",
+      "file": "Americas.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Americas.png"
     },
     {
       "name": "Angel Live",
@@ -204,6 +214,11 @@
       "name": "APTV",
       "file": "APTV.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/APTV.png"
+    },
+    {
+      "name": "Asia",
+      "file": "Asia.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Asia.png"
     },
     {
       "name": "ASUS",
@@ -644,6 +659,11 @@
       "name": "EU",
       "file": "EU.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/EU.png"
+    },
+    {
+      "name": "Europe",
+      "file": "Europe.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Europe.png"
     },
     {
       "name": "Excel 2025",
@@ -1649,6 +1669,11 @@
       "name": "Obsidian_2",
       "file": "Obsidian_2.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Obsidian_2.png"
+    },
+    {
+      "name": "Oceania",
+      "file": "Oceania.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Oceania.png"
     },
     {
       "name": "OKX",
