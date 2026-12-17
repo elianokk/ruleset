@@ -1,9 +1,9 @@
 {
-  "commit": "0e0d8d8cae83f32e2147d9bd9d79f1e48dc82fb6",
+  "commit": "4240b9370d90ceea61c709bd9f4ad1f596beca23",
   "counts": {
-    "ads": 3582,
-    "site_hosts": 327,
-    "sites": 256,
+    "ads": 3581,
+    "site_hosts": 330,
+    "sites": 257,
     "trackers": 1320
   },
   "feeds": {
@@ -13,7 +13,7 @@
   "pt": "pt-plugins/PT-depiler",
   "sha256": {
     "peter-lowe-tracking.hosts": "8035679ee79579aa32fe0eb2a38de1a87bc56725cc3e62ca7c60887a75f60d61",
-    "peter-lowe.hosts": "01dd382512a4b53e7fe09073ac9f90fb0cd9131b31d701aa982c8415ca3680e0",
-    "pt-sites.json": "67531a468ed057d6ef7067565bd3cc4f5bb36a31abf19a525a2691165763e02d"
+    "peter-lowe.hosts": "485741635845c8dcbc6913a011b0abaa47ea8d27b3e041f416858f2a8e9f747a",
+    "pt-sites.json": "40b7ab75ee89febd624533f60fc578d51789248267327c65943cabf793056a04"
   }
 }

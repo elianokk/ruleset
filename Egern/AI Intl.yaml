@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 396
+# Updated: 2026/12/17
+# Rule Count: 398
 
 domain_set:
   - africa-south1-aiplatform.googleapis.com
@@ -357,6 +357,7 @@ domain_suffix_set:
   - openai.com
   - openai.com.cdn.cloudflare.net
   - openai.org
+  - openaifoundation.org
   - openaimerge.com
   - openart.ai
   - openclaw.ai
@@ -383,6 +384,7 @@ domain_suffix_set:
   - spicywriter.com
   - stitch.withgoogle.com
   - syntx.ai
+  - tabbit.ai
   - talkai.info
   - tapnow.ai
   - trae.ai

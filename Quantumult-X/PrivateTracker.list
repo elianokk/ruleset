@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/16
-# Rule Count: 317
+# Updated: 2026/12/17
+# Rule Count: 320
 
 host-suffix,0dayfiles.net,direct
 host-suffix,13city.org,direct
@@ -103,6 +103,7 @@ host-suffix,hdts.ru,direct
 host-suffix,hdvideo.top,direct
 host-suffix,hdwing.org,direct
 host-suffix,hellenic-hd.cc,direct
+host-suffix,hhan.club,direct
 host-suffix,hhanclub.net,direct
 host-suffix,homiehelpdesk.net,direct
 host-suffix,htpt.cc,direct
@@ -217,6 +218,7 @@ host-suffix,rocket-hd.cc,direct
 host-suffix,rousi.pro,direct
 host-suffix,rutracker.net,direct
 host-suffix,rutracker.org,direct
+host-suffix,samaritano.cc,direct
 host-suffix,sbpt.link,direct
 host-suffix,secret-cinema.pw,direct
 host-suffix,secure.torrentday.com,direct
@@ -233,6 +235,7 @@ host-suffix,sportscult.org,direct
 host-suffix,springsunday.net,direct
 host-suffix,star-space.net,direct
 host-suffix,sunnypt.top,direct
+host-suffix,superbits.cc,direct
 host-suffix,superbits.org,direct
 host-suffix,t.ceskeforum.com,direct
 host-suffix,td.findnemo.net,direct

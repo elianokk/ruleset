@@ -1,8 +1,8 @@
 {
   "primary": {
     "repository": "v2fly/domain-list-community",
-    "commit": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
-    "archive_sha256": "4a1d0e4960db1d0ef0a5afe9c622fb8e1559227e8e11c86ccabac9f1d1ec9081",
+    "commit": "345470dac5b0f053cfa7733a93a8fc5858baed67",
+    "archive_sha256": "6bb38c4239d9362d8927773a093645547dc9314944b827fbe48c74ced7f21cde",
     "role": "classification-and-discovery",
     "lineage_group": "v2fly_family",
     "traceable": true
@@ -10,8 +10,8 @@
   "discovery_sources": {
     "v2fly": {
       "mode": "fresh",
-      "commit": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
-      "changed": false
+      "commit": "345470dac5b0f053cfa7733a93a8fc5858baed67",
+      "changed": true
     },
     "agh": {
       "mode": "cached",
@@ -463,17 +463,17 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "0e0d8d8cae83f32e2147d9bd9d79f1e48dc82fb6",
+      "commit": "4240b9370d90ceea61c709bd9f4ad1f596beca23",
       "counts": {
-        "ads": 3582,
+        "ads": 3581,
         "trackers": 1320,
-        "sites": 256,
-        "site_hosts": 327
+        "sites": 257,
+        "site_hosts": 330
       },
       "sha256": {
-        "peter-lowe.hosts": "01dd382512a4b53e7fe09073ac9f90fb0cd9131b31d701aa982c8415ca3680e0",
+        "peter-lowe.hosts": "485741635845c8dcbc6913a011b0abaa47ea8d27b3e041f416858f2a8e9f747a",
         "peter-lowe-tracking.hosts": "8035679ee79579aa32fe0eb2a38de1a87bc56725cc3e62ca7c60887a75f60d61",
-        "pt-sites.json": "67531a468ed057d6ef7067565bd3cc4f5bb36a31abf19a525a2691165763e02d"
+        "pt-sites.json": "40b7ab75ee89febd624533f60fc578d51789248267327c65943cabf793056a04"
       }
     },
     "new_brand_candidates": [],
@@ -492,18 +492,18 @@
     },
     "classification": "rebuilt",
     "manual_review_decisions": 23,
-    "event": "push",
-    "run_id": "49779126872",
+    "event": "schedule",
+    "run_id": "49946358582",
     "run_attempt": "1",
     "new_category_tags": [],
     "dnsmasq": {
       "mode": "fresh",
-      "coverage_missing": 94639,
-      "domains": 107788,
-      "sha256": "57553ec7eaf07430769928a3c1efe815a918ee571d690a25e2775020249bd8e7",
+      "coverage_missing": 94721,
+      "domains": 107877,
+      "sha256": "ff465956aa52629abce144d93235db4068838ca706f7b45781cf52a1872d47cf",
       "role": "DNS-only policies and difference report",
       "lineage_group": "dnsmasq_china",
-      "commit": "ae239973646a019514822480e7bfb8d8cfd80731"
+      "commit": "ba33b9458abd69329224ddc813a0ebf8afbcc652"
     },
     "sukka": {
       "repository": "SukkaW/Surge",
@@ -521,8 +521,8 @@
       "lineage_group": "metacubex_aggregate",
       "independent_confirmation": false,
       "traceable": true,
-      "commit": "f8576ad916e75998e4678ac7c372fe2b5b349d58",
-      "previous_commit": "fa9e75a7bee7fd9785e72cb6ecae4066373c3240",
+      "commit": "ab6b1e7b298350bc45f9cbcb318b98ea392749fe",
+      "previous_commit": "f8576ad916e75998e4678ac7c372fe2b5b349d58",
       "changed": true,
       "mode": "fresh",
       "common_named_files": 1436,
@@ -565,17 +565,17 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "0e0d8d8cae83f32e2147d9bd9d79f1e48dc82fb6",
+      "commit": "4240b9370d90ceea61c709bd9f4ad1f596beca23",
       "counts": {
-        "ads": 3582,
+        "ads": 3581,
         "trackers": 1320,
-        "sites": 256,
-        "site_hosts": 327
+        "sites": 257,
+        "site_hosts": 330
       },
       "sha256": {
-        "peter-lowe.hosts": "01dd382512a4b53e7fe09073ac9f90fb0cd9131b31d701aa982c8415ca3680e0",
+        "peter-lowe.hosts": "485741635845c8dcbc6913a011b0abaa47ea8d27b3e041f416858f2a8e9f747a",
         "peter-lowe-tracking.hosts": "8035679ee79579aa32fe0eb2a38de1a87bc56725cc3e62ca7c60887a75f60d61",
-        "pt-sites.json": "67531a468ed057d6ef7067565bd3cc4f5bb36a31abf19a525a2691165763e02d"
+        "pt-sites.json": "40b7ab75ee89febd624533f60fc578d51789248267327c65943cabf793056a04"
       }
     }
   },

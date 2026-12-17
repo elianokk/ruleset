@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/16
-# Rule Count: 317
+# Updated: 2026/12/17
+# Rule Count: 320
 
 domain_suffix_set:
   - 0dayfiles.net
@@ -104,6 +104,7 @@ domain_suffix_set:
   - hdvideo.top
   - hdwing.org
   - hellenic-hd.cc
+  - hhan.club
   - hhanclub.net
   - homiehelpdesk.net
   - htpt.cc
@@ -218,6 +219,7 @@ domain_suffix_set:
   - rousi.pro
   - rutracker.net
   - rutracker.org
+  - samaritano.cc
   - sbpt.link
   - secret-cinema.pw
   - secure.torrentday.com
@@ -234,6 +236,7 @@ domain_suffix_set:
   - springsunday.net
   - star-space.net
   - sunnypt.top
+  - superbits.cc
   - superbits.org
   - t.ceskeforum.com
   - td.findnemo.net

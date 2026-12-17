@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 4528
+# Updated: 2026/12/17
+# Rule Count: 4527
 
 payload:
   - "DOMAIN,1-1ads.com"
@@ -1954,7 +1954,6 @@ payload:
   - "DOMAIN,internetfuel.com"
   - "DOMAIN,interreklame.de"
   - "DOMAIN,ioam.de"
-  - "DOMAIN,ip.ro"
   - "DOMAIN,iperceptions.com"
   - "DOMAIN,ipredictive.com"
   - "DOMAIN,irchan.com"

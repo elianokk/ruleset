@@ -1,9 +1,9 @@
 {
   "status": "verified",
-  "started_at": "2026-12-16T18:50:28.309002+08:00",
-  "sources_ready_at": "2026-12-16T10:51:39Z",
-  "verified_at": "2026-12-16T18:52:46.026348+08:00",
-  "event": "push",
-  "run_id": "49779126872",
+  "started_at": "2026-12-17T08:58:50.200235+08:00",
+  "sources_ready_at": "2026-12-17T00:59:42Z",
+  "verified_at": "2026-12-17T09:00:34.259944+08:00",
+  "event": "schedule",
+  "run_id": "49946358582",
   "attempt": "1"
 }

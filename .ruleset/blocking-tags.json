@@ -2996,37 +2996,37 @@
       },
       {
         "source": "openai",
-        "line": 26,
+        "line": 27,
         "kind": "full",
         "value": "browser-intake-datadoghq.com"
       },
       {
         "source": "openai",
-        "line": 27,
+        "line": 28,
         "kind": "full",
         "value": "o207216.ingest.sentry.io"
       },
       {
         "source": "openai",
-        "line": 28,
+        "line": 29,
         "kind": "full",
         "value": "o207216.ingest.us.sentry.io"
       },
       {
         "source": "openai",
-        "line": 29,
+        "line": 30,
         "kind": "full",
         "value": "o33249.ingest.sentry.io"
       },
       {
         "source": "openai",
-        "line": 30,
+        "line": 31,
         "kind": "full",
         "value": "o33249.ingest.us.sentry.io"
       },
       {
         "source": "openai",
-        "line": 31,
+        "line": 32,
         "kind": "full",
         "value": "openai.qualtrics.com"
       },
@@ -7538,31 +7538,31 @@
       },
       {
         "source": "openai",
-        "line": 26,
+        "line": 27,
         "kind": "full",
         "value": "browser-intake-datadoghq.com"
       },
       {
         "source": "openai",
-        "line": 27,
+        "line": 28,
         "kind": "full",
         "value": "o207216.ingest.sentry.io"
       },
       {
         "source": "openai",
-        "line": 28,
+        "line": 29,
         "kind": "full",
         "value": "o207216.ingest.us.sentry.io"
       },
       {
         "source": "openai",
-        "line": 29,
+        "line": 30,
         "kind": "full",
         "value": "o33249.ingest.sentry.io"
       },
       {
         "source": "openai",
-        "line": 30,
+        "line": 31,
         "kind": "full",
         "value": "o33249.ingest.us.sentry.io"
       },
@@ -8188,7 +8188,7 @@
   },
   "peter_lowe": {
     "Ads": {
-      "received": 3582,
+      "received": 3581,
       "held": [
         "ads.bing.com",
         "ads.linkedin.com",
@@ -8207,8 +8207,8 @@
       ],
       "already_covered": 153,
       "protected": [],
-      "covered": 3568,
-      "net_new": 3415
+      "covered": 3567,
+      "net_new": 3414
     },
     "Trackers": {
       "received": 1320,

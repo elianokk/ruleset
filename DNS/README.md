@@ -18,7 +18,7 @@ DNS Intl 包含 DoH 和 DoT 的端点，也收录普通解析地址。[Yandex DN
 
 | 解析清单 | 条数 | 文件 |
 | :---: | :---: | :---: |
-| DNS Accelerate CN | 107,647 | [TXT](DNS%20Accelerate%20CN.txt) · [JSON](DNS%20Accelerate%20CN.json) · [MRS](DNS%20Accelerate%20CN.mrs) · [SRS](DNS%20Accelerate%20CN.srs) |
+| DNS Accelerate CN | 107,736 | [TXT](DNS%20Accelerate%20CN.txt) · [JSON](DNS%20Accelerate%20CN.json) · [MRS](DNS%20Accelerate%20CN.mrs) · [SRS](DNS%20Accelerate%20CN.srs) |
 | Apple DNS CN | 161 | [TXT](Apple%20DNS%20CN.txt) · [JSON](Apple%20DNS%20CN.json) · [MRS](Apple%20DNS%20CN.mrs) · [SRS](Apple%20DNS%20CN.srs) |
 | Google DNS CN | 70 | [TXT](Google%20DNS%20CN.txt) · [JSON](Google%20DNS%20CN.json) · [MRS](Google%20DNS%20CN.mrs) · [SRS](Google%20DNS%20CN.srs) |
 | DNS Hijacking | 165 | [CONF](DNS%20Hijacking.conf) |

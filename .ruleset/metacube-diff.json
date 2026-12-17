@@ -1,7 +1,7 @@
 {
   "repository": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "commit": "f8576ad916e75998e4678ac7c372fe2b5b349d58",
+  "commit": "ab6b1e7b298350bc45f9cbcb318b98ea392749fe",
   "mode": "fresh",
   "role": "geosite-cross-check-and-omission-probe",
   "lineage_group": "metacubex_aggregate",
@@ -1338,8 +1338,8 @@
     {
       "kind": "service",
       "name": "openai",
-      "v2fly_rules": 29,
-      "metacube_rules": 28,
+      "v2fly_rules": 30,
+      "metacube_rules": 29,
       "missing_in_metacube": 1,
       "only_in_metacube": 0,
       "missing_preview": [
@@ -1662,8 +1662,8 @@
     {
       "kind": "category",
       "name": "category-ai-!cn",
-      "v2fly_rules": 240,
-      "metacube_rules": 239,
+      "v2fly_rules": 242,
+      "metacube_rules": 241,
       "missing_in_metacube": 1,
       "only_in_metacube": 0,
       "missing_preview": [
@@ -1678,8 +1678,8 @@
     {
       "kind": "category",
       "name": "category-ai-chat-!cn",
-      "v2fly_rules": 240,
-      "metacube_rules": 239,
+      "v2fly_rules": 242,
+      "metacube_rules": 241,
       "missing_in_metacube": 1,
       "only_in_metacube": 0,
       "missing_preview": [
@@ -1848,8 +1848,8 @@
     {
       "kind": "category",
       "name": "category-dev-cn",
-      "v2fly_rules": 148,
-      "metacube_rules": 135,
+      "v2fly_rules": 149,
+      "metacube_rules": 136,
       "missing_in_metacube": 13,
       "only_in_metacube": 0,
       "missing_preview": [

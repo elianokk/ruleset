@@ -79,7 +79,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [AI Intl](../sing-box/AI%20Intl.json) | 393 | 2 | 1 | 3 | 3 |
+| [AI Intl](../sing-box/AI%20Intl.json) | 395 | 2 | 1 | 3 | 3 |
 | [Games Intl](../sing-box/Games%20Intl.json) | 923 | 0 | 0 | 0 | 0 |
 | [News-Intl](../sing-box/News-Intl.json) | 1,297 | 0 | 0 | 0 | 0 |
 | [Media Intl](../sing-box/Media%20Intl.json) | 1,008 | 0 | 0 | 0 | 0 |
@@ -99,7 +99,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Communication](../sing-box/Communication.json) | 185 | 98 | 21 | 119 | 116 |
 | [Password Managers](../sing-box/Password%20Managers.json) | 32 | 0 | 0 | 0 | 0 |
 | [Speedtest](../sing-box/Speedtest.json) | 308 | 0 | 0 | 0 | 0 |
-| [IP Check](../sing-box/IP%20Check.json) | 1,649 | 0 | 0 | 0 | 0 |
+| [IP Check](../sing-box/IP%20Check.json) | 1,650 | 0 | 0 | 0 | 0 |
 | [Remote Control](../sing-box/Remote%20Control.json) | 7 | 0 | 0 | 0 | 0 |
 | [Browsers](../sing-box/Browsers.json) | 37 | 0 | 0 | 0 | 0 |
 | [Forums](../sing-box/Forums.json) | 113 | 0 | 0 | 0 | 0 |
@@ -125,7 +125,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Business Allow](../sing-box/Business%20Allow.json) | 28 | 0 | 0 | 0 | 0 |
 | [pcdn](../sing-box/pcdn.json) | 170 | 0 | 0 | 0 | 0 |
-| [Ads](../sing-box/Ads.json) | 4,523 | 0 | 0 | 0 | 0 |
+| [Ads](../sing-box/Ads.json) | 4,522 | 0 | 0 | 0 | 0 |
 | [Trackers](../sing-box/Trackers.json) | 1,365 | 0 | 0 | 0 | 0 |
 | [Analytics](../sing-box/Analytics.json) | 55 | 0 | 0 | 0 | 0 |
 | [Telemetry](../sing-box/Telemetry.json) | 245 | 0 | 0 | 0 | 0 |
@@ -138,8 +138,8 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [China](../sing-box/China.json) | 48,156 | 4,150 | 1,296 | 5,446 | 5,431 |
-| [China-Native](../sing-box/China-Native.json) | 47,688 | 4,144 | 1,296 | 5,440 | 5,431 |
+| [China](../sing-box/China.json) | 48,158 | 4,145 | 1,297 | 5,442 | 5,427 |
+| [China-Native](../sing-box/China-Native.json) | 47,690 | 4,139 | 1,297 | 5,436 | 5,427 |
 | [Foreign Direct](../sing-box/Foreign%20Direct.json) | 470 | 6 | 0 | 6 | 6 |
 
 ## 网络服务与 DNS（5/7 含 IP）
@@ -147,7 +147,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [APNs](../sing-box/APNs.json) | 4 | 5 | 4 | 9 | 9 |
-| [PrivateTracker](../sing-box/PrivateTracker.json) | 317 | 0 | 0 | 0 | 0 |
+| [PrivateTracker](../sing-box/PrivateTracker.json) | 320 | 0 | 0 | 0 | 0 |
 | [STUN](../sing-box/STUN.json) | 359 | 0 | 0 | 0 | 0 |
 | [DNS CN](../sing-box/DNS%20CN.json) | 10 | 5 | 4 | 9 | 9 |
 | [DNS Intl](../sing-box/DNS%20Intl.json) | 118 | 12 | 12 | 24 | 23 |
@@ -178,7 +178,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 解析清单 | 条数 | 文件 |
 | :---: | :---: | :---: |
-| DNS Accelerate CN | 107,647 | [TXT](../DNS/DNS%20Accelerate%20CN.txt) · [JSON](../DNS/DNS%20Accelerate%20CN.json) · [MRS](../DNS/DNS%20Accelerate%20CN.mrs) · [SRS](../DNS/DNS%20Accelerate%20CN.srs) |
+| DNS Accelerate CN | 107,736 | [TXT](../DNS/DNS%20Accelerate%20CN.txt) · [JSON](../DNS/DNS%20Accelerate%20CN.json) · [MRS](../DNS/DNS%20Accelerate%20CN.mrs) · [SRS](../DNS/DNS%20Accelerate%20CN.srs) |
 | Apple DNS CN | 161 | [TXT](../DNS/Apple%20DNS%20CN.txt) · [JSON](../DNS/Apple%20DNS%20CN.json) · [MRS](../DNS/Apple%20DNS%20CN.mrs) · [SRS](../DNS/Apple%20DNS%20CN.srs) |
 | Google DNS CN | 70 | [TXT](../DNS/Google%20DNS%20CN.txt) · [JSON](../DNS/Google%20DNS%20CN.json) · [MRS](../DNS/Google%20DNS%20CN.mrs) · [SRS](../DNS/Google%20DNS%20CN.srs) |
 | DNS Hijacking | 165 | [CONF](../DNS/DNS%20Hijacking.conf) |

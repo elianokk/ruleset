@@ -70,7 +70,7 @@ Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社�
 
 ## IP 网段交叉
 
-`China-Native` 和 `China` 都保留了来源清单的 4,139 段 IPv4 和 1,292 段 IPv6。`China` 等于 `China-Native` 与 `Foreign Direct` 的并集。
+`China-Native` 和 `China` 都保留了来源清单的 4,134 段 IPv4 和 1,293 段 IPv6。`China` 等于 `China-Native` 与 `Foreign Direct` 的并集。
 
 36 份订阅含有 IP，共有 61 对订阅的地址范围相交。每一对都要核对[交叉原因及允许的服务范围](../.ruleset/registry/ip-overlap-policy.json)。下表列出与本土直连相交的订阅。
 
@@ -88,7 +88,7 @@ Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社�
 
 ## 上游分组还有哪些缺口
 
-Loyalsoldier `202612152204` 中有 602 个分组在本仓库没有同名订阅或兼容映射。将每组规则与所有客户端订阅的并集比较，得到下表。
+Loyalsoldier `202612162203` 中有 602 个分组在本仓库没有同名订阅或兼容映射。将每组规则与所有客户端订阅的并集比较，得到下表。
 
 | 覆盖情况 | 分组数 |
 | :--- | ---: |
@@ -134,4 +134,4 @@ Loyalsoldier `202612152204` 中有 602 个分组在本仓库没有同名订阅�
 
 渣打银行的[中国大陆站](https://www.sc.com/cn/)和[香港站](https://www.sc.com/hk/)都用 `www.sc.com`。域名规则无法区分这两个路径，因此 `Banks` 不收录整个 `sc.com`。`doubleclick.net` 下的不同主机分别用于广告和业务放行，不能用整段后缀替代。
 
-V2Fly `fbb87d2f0aae` · 全国网段 `188fad39574a` · 最近一次[生命周期检查](../.ruleset/lifecycle-report.json) 2026-12-16
+V2Fly `345470dac5b0` · 全国网段 `8ab0c3ed11e3` · 最近一次[生命周期检查](../.ruleset/lifecycle-report.json) 2026-12-17

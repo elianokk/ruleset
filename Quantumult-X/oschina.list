@@ -1,9 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 4
+# Updated: 2026/12/17
+# Rule Count: 5
 
 host-suffix,gitee.com,direct
 host-suffix,gitee.io,direct
 host-suffix,giteeusercontent.com,direct
+host-suffix,moark.com,direct
 host-suffix,oschina.net,direct

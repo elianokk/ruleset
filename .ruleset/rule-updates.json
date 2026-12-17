@@ -98,8 +98,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "AI Intl": {
-      "sha256": "141dec2b1aa2ea02db54c833a515d8bcca70bbe4802025f03a0ea1136795e90f",
-      "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
+      "sha256": "29a040486fbd4e54adfbd69835096888c7a0590a560a0d4343908c7f568a14e2",
+      "updated_at_utc": "2026-12-17T01:00:05.276752+00:00"
     },
     "AJ Bell": {
       "sha256": "20a777a5f810b210bc6b3d3d684d462f019c781f3a4dfb2772a718697dca2dc6",
@@ -1010,8 +1010,8 @@
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
     "China": {
-      "sha256": "7353be9bbca6ee47e0a4d1c49405d79f66654ce012ea3b5654b3ccbd7f340f9a",
-      "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
+      "sha256": "e0d3198b2f7aa3da6d8e22b00154280bcd13dc361e10c32440aca79e5eabc320",
+      "updated_at_utc": "2026-12-17T01:00:05.276752+00:00"
     },
     "China Construction Bank": {
       "sha256": "2639ec92dfcb19cecd49e2c8a158f08d8f6f2bd497baa637f0b1d6d9a2670f39",
@@ -1034,8 +1034,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "China-Native": {
-      "sha256": "0b37fad652ef7cf12a4037ac4a42c54b024e7d2e234c300f081e2220ca6acdbb",
-      "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
+      "sha256": "197d1afdb29730e48d31df194e6160b30ccc4f5a1d01815391d95bc6a08d951f",
+      "updated_at_utc": "2026-12-17T01:00:05.276752+00:00"
     },
     "Chip": {
       "sha256": "78c2eae3cec4c7387fdf745c94b302e6975572bfbb9915fe0bb65e349701e46c",
@@ -2310,8 +2310,8 @@
       "updated_at_utc": "2026-12-14T01:52:47.160528+00:00"
     },
     "IP Check": {
-      "sha256": "c29e69814f3f7f2bf9a7b16af54fc68ce3710f7656015b52e08f84d0a5a83f3e",
-      "updated_at_utc": "2026-12-14T13:02:56.268069+00:00"
+      "sha256": "0d59f0efc40d9579790d9973a518c303705bf585ab443db1c28a1fe77a5d7037",
+      "updated_at_utc": "2026-12-17T01:00:05.276752+00:00"
     },
     "IPIP Intl": {
       "sha256": "cd65cc02f0787b56fb041919cfde7b0a12d423cafbccc179f0e039e15d943b9b",
@@ -3366,8 +3366,8 @@
       "updated_at_utc": "2026-12-15T06:29:26.972619+00:00"
     },
     "OpenAI": {
-      "sha256": "a1f18975f665517a8d0bd98917b6b6542dd462f8bf228fddfd0d908831ed31c6",
-      "updated_at_utc": "2026-12-12T01:13:51.618421+00:00"
+      "sha256": "062c8a29c0f2d89309f49cb060449e298b4f2546c4bb28237699e545783413bd",
+      "updated_at_utc": "2026-12-17T01:00:05.276752+00:00"
     },
     "OpenCode": {
       "sha256": "373326fc03b1d29775ce20d3adaee45cc69dcbb6e445fed3c7be5409b8db0e61",
@@ -5686,8 +5686,8 @@
       "updated_at_utc": "2026-12-15T09:36:35.131628+00:00"
     },
     "gitee": {
-      "sha256": "20468641f921a771d7a478dc365ca72ee29c560979a0627f4f90464f944f433e",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "sha256": "2b76801ad32554334780fbcc4c78115af186dcef76b901ddc88d9b3dee0b472b",
+      "updated_at_utc": "2026-12-17T01:00:05.276752+00:00"
     },
     "gitv": {
       "sha256": "d587aa0e4deca5867481a911662ba4353deb3cd325944ca30e84619ce9f05bc5",
@@ -6018,8 +6018,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "oschina": {
-      "sha256": "ad783280b50a5ef7328d62e175414a826655f754f3aca3c0dc2af0ce007dff99",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "sha256": "bbce317a93b13be1121e1585796aa36cbe25404811a7d402a90bd8d50646a660",
+      "updated_at_utc": "2026-12-17T01:00:05.276752+00:00"
     },
     "osu": {
       "sha256": "86f764e3618143dbcf4be81b5043ddc82e1da8899b57d672df0bc4650060542b",
@@ -6438,16 +6438,16 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "PrivateTracker": {
-      "sha256": "8abcaacb725e57415bce357347d39786b728cb2375f99b471fe2586bc728b82a",
-      "updated_at_utc": "2026-12-16T08:59:02.481560+00:00"
+      "sha256": "9a6d6297f48da9c50be5233529c0aaa92b5ee33f5a921804e93fe86de05bbad8",
+      "updated_at_utc": "2026-12-17T01:00:05.276752+00:00"
     },
     "pcdn": {
       "sha256": "b907406df9b2add4f4a37bf990110f92939a7d98598314b2096582f2c1532162",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Ads": {
-      "sha256": "94ae7d2a979d24f605b31b970aa1886f500510d1fecdf4795f118d3259498e52",
-      "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
+      "sha256": "1e15095b3a5336b6c53f149e8ec19480e3bbd4dfc170a84e61b2479e68090ac5",
+      "updated_at_utc": "2026-12-17T01:00:05.276752+00:00"
     },
     "Trackers": {
       "sha256": "884c7d3043bfeb9828b71fa8f3e711a76fcf5176ad8bac38ba8b9f805e435f22",

@@ -283,8 +283,8 @@
       "AI Intl"
     ],
     "exact": 188,
-    "suffix": 200,
-    "domain_rules": 388,
+    "suffix": 202,
+    "domain_rules": 390,
     "path": "canonical/AI Intl.canonical.txt",
     "status": "generated"
   },
@@ -2918,8 +2918,8 @@
       "Foreign Direct"
     ],
     "exact": 122,
-    "suffix": 8495,
-    "domain_rules": 8617,
+    "suffix": 8498,
+    "domain_rules": 8620,
     "path": "canonical/China.canonical.txt",
     "status": "generated"
   },
@@ -2985,8 +2985,8 @@
       "Domestic aggregate"
     ],
     "exact": 20,
-    "suffix": 8130,
-    "domain_rules": 8150,
+    "suffix": 8133,
+    "domain_rules": 8153,
     "path": "canonical/China-Native.canonical.txt",
     "status": "generated"
   },
@@ -6563,9 +6563,9 @@
     "categories": [
       "IP Check"
     ],
-    "exact": 111,
+    "exact": 112,
     "suffix": 1538,
-    "domain_rules": 1649,
+    "domain_rules": 1650,
     "path": "canonical/IP Check.canonical.txt",
     "status": "generated"
   },
@@ -9531,8 +9531,8 @@
       "AI Intl"
     ],
     "exact": 13,
-    "suffix": 16,
-    "domain_rules": 29,
+    "suffix": 17,
+    "domain_rules": 30,
     "path": "canonical/OpenAI.canonical.txt",
     "status": "generated"
   },
@@ -16096,8 +16096,8 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 3,
-    "domain_rules": 3,
+    "suffix": 4,
+    "domain_rules": 4,
     "path": "canonical/gitee.canonical.txt",
     "status": "generated"
   },
@@ -17021,8 +17021,8 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 4,
-    "domain_rules": 4,
+    "suffix": 5,
+    "domain_rules": 5,
     "path": "canonical/oschina.canonical.txt",
     "status": "generated"
   },

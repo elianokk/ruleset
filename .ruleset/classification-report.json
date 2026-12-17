@@ -1564,7 +1564,7 @@
       ]
     ]
   },
-  "raw_records": 41549,
+  "raw_records": 41555,
   "parse_errors": [],
   "category_files_scanned": [
     "category-acg",
@@ -2702,13 +2702,13 @@
       "requested_name": "OpenAI",
       "output_name": "OpenAI",
       "status": "generated",
-      "upstream_records": 29,
-      "portable_rules": 28,
+      "upstream_records": 30,
+      "portable_rules": 29,
       "unsupported_records": 1,
       "unsupported_preview": [
         {
           "source": "openai",
-          "line": 23,
+          "line": 24,
           "kind": "regexp",
           "value": "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$",
           "raw": "regexp:^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
@@ -14107,8 +14107,8 @@
       "source_files": [
         "category-ai-!cn"
       ],
-      "source_records": 240,
-      "inline_rules": 63,
+      "source_records": 242,
+      "inline_rules": 64,
       "named_service_files": 23
     },
     "Games Intl": {
@@ -14223,8 +14223,8 @@
       "source_files": [
         "category-ip-geo-detect"
       ],
-      "source_records": 1649,
-      "inline_rules": 1613,
+      "source_records": 1650,
+      "inline_rules": 1614,
       "named_service_files": 2
     },
     "Remote Control": {

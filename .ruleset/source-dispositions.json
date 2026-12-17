@@ -2003,7 +2003,7 @@
   },
   {
     "source_tag": "category-ai-!cn",
-    "upstream_records": 63,
+    "upstream_records": 64,
     "categories": [],
     "output_names": [],
     "disposition": "category-container-expanded"
@@ -2017,7 +2017,7 @@
   },
   {
     "source_tag": "category-ai-cn",
-    "upstream_records": 79,
+    "upstream_records": 81,
     "categories": [],
     "output_names": [],
     "disposition": "container-or-out-of-scope"
@@ -2423,7 +2423,7 @@
   },
   {
     "source_tag": "category-ip-geo-detect",
-    "upstream_records": 1666,
+    "upstream_records": 1667,
     "categories": [],
     "output_names": [],
     "disposition": "category-container-expanded"
@@ -5458,7 +5458,7 @@
   },
   {
     "source_tag": "gitee",
-    "upstream_records": 3,
+    "upstream_records": 4,
     "categories": [],
     "output_names": [
       "gitee"
@@ -9440,7 +9440,7 @@
   },
   {
     "source_tag": "openai",
-    "upstream_records": 29,
+    "upstream_records": 30,
     "categories": [
       "AI Intl"
     ],

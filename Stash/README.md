@@ -10,7 +10,7 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 396 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl-IP.mrs) | 2026/12/15 |
+| AI Intl | 398 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl-IP.mrs) | 2026/12/17 |
 | Games Intl | 923 | 国际游戏平台、游戏服务与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Games%20Intl.mrs) | 2026/12/15 |
 | News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/News-Intl.mrs) | 2026/12/14 |
 | Media Intl | 1,008 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Media%20Intl.mrs) | 2026/12/15 |
@@ -111,7 +111,7 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 | Communication | 304 | 即时通信、协作与社区消息服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Communication.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Communication-IP.mrs) | 2026/12/15 |
 | Password Managers | 32 | 密码管理服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Password%20Managers.mrs) | 2026/12/13 |
 | Speedtest | 308 | 网络测速与测速节点 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Speedtest.mrs) | 2026/12/13 |
-| IP Check | 1,649 | 公网 IP、地理位置与 IPv6 检测 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/IP%20Check.mrs) | 2026/12/14 |
+| IP Check | 1,650 | 公网 IP、地理位置与 IPv6 检测 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/IP%20Check.mrs) | 2026/12/17 |
 | Remote Control | 7 | 远程桌面、协助与设备控制 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Remote%20Control.mrs) | 2026/12/13 |
 | Browsers | 37 | 浏览器与浏览器项目服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Browsers.mrs) | 2026/12/13 |
 | Forums | 113 | 论坛、问答与社区讨论 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Forums.mrs) | 2026/12/15 |
@@ -137,8 +137,8 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 53,602 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-IP.mrs) | 2026/12/15 |
-| China-Native | 53,128 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native-IP.mrs) | 2026/12/15 |
+| China | 53,600 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-IP.mrs) | 2026/12/17 |
+| China-Native | 53,126 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native-IP.mrs) | 2026/12/17 |
 | Foreign Direct | 476 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Foreign%20Direct.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Foreign%20Direct-IP.mrs) | 2026/12/15 |
 
 ## 可选网络分流
@@ -147,7 +147,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| PrivateTracker | 317 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/PrivateTracker.mrs) | 2026/12/16 |
+| PrivateTracker | 320 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/PrivateTracker.mrs) | 2026/12/17 |
 | STUN | 359 | 帮助语音、视频和联机应用检查连接，按域名匹配 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/STUN.mrs) | 2026/12/13 |
 
 ## 🛡️ 放行与拦截
@@ -160,7 +160,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | :---: | :---: | :---: | :---: |
 | Business Allow | 28 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Business%20Allow.mrs) | 2026/12/12 |
 | pcdn | 170 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pcdn.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pcdn.mrs) | 2026/12/13 |
-| Ads | 4,523 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.mrs) | 2026/12/15 |
+| Ads | 4,522 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.mrs) | 2026/12/17 |
 | Trackers | 1,365 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trackers.mrs) | 2026/12/14 |
 | Analytics | 55 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Analytics.mrs) | 2026/12/13 |
 | Telemetry | 245 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Telemetry.mrs) | 2026/12/15 |
@@ -710,7 +710,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | giffgaff | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/giffgaff.mrs) | 2026/12/15 |
 | Gimy | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gimy.mrs) | 2026/12/11 |
 | Gitbook | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gitbook.mrs) | 2026/12/13 |
-| gitee | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/gitee.mrs) | 2026/12/11 |
+| gitee | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/gitee.mrs) | 2026/12/17 |
 | GitHub | 165 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GitHub.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GitHub-IP.mrs) | 2026/12/13 |
 | GitHub Copilot | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GitHub%20Copilot.mrs) | 2026/12/11 |
 | Github1S | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Github1S.mrs) | 2026/12/13 |
@@ -1126,7 +1126,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Ookla Speedtest | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ookla%20Speedtest.mrs) | 2026/12/13 |
 | OP GG | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OP%20GG.mrs) | 2026/12/11 |
 | Open Collective | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Open%20Collective.mrs) | 2026/12/15 |
-| OpenAI | 23 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OpenAI.mrs) | 2026/12/12 |
+| OpenAI | 24 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OpenAI.mrs) | 2026/12/17 |
 | OpenCode | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OpenCode.mrs) | 2026/12/11 |
 | Openjsfoundation | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Openjsfoundation.mrs) | 2026/12/13 |
 | Openrec | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Openrec.mrs) | 2026/12/11 |
@@ -1139,7 +1139,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | OReilly | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/OReilly.mrs) | 2026/12/15 |
 | Organic Maps | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Organic%20Maps.mrs) | 2026/12/15 |
 | Origin | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Origin.mrs) | 2026/12/11 |
-| oschina | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/oschina.mrs) | 2026/12/11 |
+| oschina | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/oschina.mrs) | 2026/12/17 |
 | osu | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/osu.mrs) | 2026/12/11 |
 | Oup | 29 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Oup.mrs) | 2026/12/13 |
 | Overcast | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Overcast.mrs) | 2026/12/11 |

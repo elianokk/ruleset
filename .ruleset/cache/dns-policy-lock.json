@@ -1,8 +1,8 @@
 {
-  "commit": "ae239973646a019514822480e7bfb8d8cfd80731",
+  "commit": "ba33b9458abd69329224ddc813a0ebf8afbcc652",
   "repository": "felixonmars/dnsmasq-china-list",
   "sha256": {
-    "dnsmasq-china.conf": "57553ec7eaf07430769928a3c1efe815a918ee571d690a25e2775020249bd8e7",
+    "dnsmasq-china.conf": "ff465956aa52629abce144d93235db4068838ca706f7b45781cf52a1872d47cf",
     "apple.china.conf": "5b85e3febd8067233d86483299f257806428b5d520c65e3da3c0ce9465568f64",
     "google.china.conf": "ac6d5a7f6c034694bcb81dde0350bbed940e47d03a87da0a318afc99780bb7c6",
     "bogus-nxdomain.china.conf": "cc201dbb4c5d301621d24a025ab5b1e3f8c436f2c9f57efeed35e9afc26fa34b"

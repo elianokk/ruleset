@@ -1,7 +1,7 @@
 {
-  "input_rules": 4528,
+  "input_rules": 4527,
   "input_types": {
-    "DOMAIN": 3579,
+    "DOMAIN": 3578,
     "DOMAIN-SUFFIX": 944,
     "DOMAIN-KEYWORD": 0,
     "DOMAIN-WILDCARD": 4,
@@ -196,7 +196,7 @@
       "total": 2
     }
   },
-  "domain_rules": 4523,
+  "domain_rules": 4522,
   "empty_rulesets": [],
   "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
   "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
@@ -932,7 +932,7 @@
     }
   ],
   "peter_lowe": {
-    "received": 3582,
+    "received": 3581,
     "held": [
       "ads.bing.com",
       "ads.linkedin.com",
@@ -951,8 +951,8 @@
     ],
     "already_covered": 153,
     "protected": [],
-    "covered": 3568,
-    "net_new": 3415
+    "covered": 3567,
+    "net_new": 3414
   },
   "source_attribute": "@ads",
   "upstream_raw_records": 845,
@@ -966,39 +966,39 @@
       "unrepresented": [],
       "primary": "Ads.yaml",
       "domain_only": "Ads.mrs",
-      "mrs_domain_rules": 4523,
+      "mrs_domain_rules": 4522,
       "additional_rules": 5,
-      "total": 4528
+      "total": 4527
     },
     "Stash": {
       "unrepresented": [],
       "primary": "Ads.yaml",
       "domain_only": "Ads.mrs",
-      "mrs_domain_rules": 4523,
+      "mrs_domain_rules": 4522,
       "additional_rules": 5,
-      "total": 4528
+      "total": 4527
     },
     "Surge": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
-      "total": 4527
+      "total": 4526
     },
     "Loon": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
-      "total": 4527
+      "total": 4526
     },
     "Quantumult-X": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
-      "total": 4527
+      "total": 4526
     },
     "Egern": {
       "unrepresented": [],
-      "total": 4528
+      "total": 4527
     },
     "Shadowrocket": {
       "unrepresented": [
@@ -1008,11 +1008,11 @@
         "DOMAIN-WILDCARD,*pangolin.snssdk.com",
         "DOMAIN-WILDCARD,*video-cn.snssdk.com"
       ],
-      "total": 4523
+      "total": 4522
     },
     "sing-box": {
       "unrepresented": [],
-      "total": 4528
+      "total": 4527
     }
   }
 }

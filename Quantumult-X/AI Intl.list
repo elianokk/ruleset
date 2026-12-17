@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 396
+# Updated: 2026/12/17
+# Rule Count: 398
 
 host,africa-south1-aiplatform.googleapis.com,proxy
 host,ai.byteplus.com,proxy
@@ -354,6 +354,7 @@ host-suffix,opal.google.com,proxy
 host-suffix,openai.com,proxy
 host-suffix,openai.com.cdn.cloudflare.net,proxy
 host-suffix,openai.org,proxy
+host-suffix,openaifoundation.org,proxy
 host-suffix,openaimerge.com,proxy
 host-suffix,openart.ai,proxy
 host-suffix,openclaw.ai,proxy
@@ -380,6 +381,7 @@ host-suffix,sora.com,proxy
 host-suffix,spicywriter.com,proxy
 host-suffix,stitch.withgoogle.com,proxy
 host-suffix,syntx.ai,proxy
+host-suffix,tabbit.ai,proxy
 host-suffix,talkai.info,proxy
 host-suffix,tapnow.ai,proxy
 host-suffix,trae.ai,proxy

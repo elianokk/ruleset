@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 4528
+# Updated: 2026/12/17
+# Rule Count: 4527
 
 domain_set:
   - 1-1ads.com
@@ -1954,7 +1954,6 @@ domain_set:
   - internetfuel.com
   - interreklame.de
   - ioam.de
-  - ip.ro
   - iperceptions.com
   - ipredictive.com
   - irchan.com

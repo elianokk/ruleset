@@ -1948,7 +1948,6 @@ DOMAIN,internalcondition.com
 DOMAIN,internetfuel.com
 DOMAIN,interreklame.de
 DOMAIN,ioam.de
-DOMAIN,ip.ro
 DOMAIN,iperceptions.com
 DOMAIN,ipredictive.com
 DOMAIN,irchan.com

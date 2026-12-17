@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 4527
+# Updated: 2026/12/17
+# Rule Count: 4526
 
 host,1-1ads.com,reject
 host,101com.com,reject
@@ -1953,7 +1953,6 @@ host,internalcondition.com,reject
 host,internetfuel.com,reject
 host,interreklame.de,reject
 host,ioam.de,reject
-host,ip.ro,reject
 host,iperceptions.com,reject
 host,ipredictive.com,reject
 host,irchan.com,reject

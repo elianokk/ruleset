@@ -10,7 +10,7 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 396 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/AI%20Intl.list) | 2026/12/15 |
+| AI Intl | 398 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/AI%20Intl.list) | 2026/12/17 |
 | Games Intl | 923 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Games%20Intl.list) | 2026/12/15 |
 | News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/News-Intl.list) | 2026/12/14 |
 | Media Intl | 1,008 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Media%20Intl.list) | 2026/12/15 |
@@ -111,7 +111,7 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 | Communication | 304 | 即时通信、协作与社区消息服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Communication.list) | 2026/12/15 |
 | Password Managers | 32 | 密码管理服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Password%20Managers.list) | 2026/12/13 |
 | Speedtest | 308 | 网络测速与测速节点 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Speedtest.list) | 2026/12/13 |
-| IP Check | 1,649 | 公网 IP、地理位置与 IPv6 检测 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/IP%20Check.list) | 2026/12/14 |
+| IP Check | 1,650 | 公网 IP、地理位置与 IPv6 检测 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/IP%20Check.list) | 2026/12/17 |
 | Remote Control | 7 | 远程桌面、协助与设备控制 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Remote%20Control.list) | 2026/12/13 |
 | Browsers | 37 | 浏览器与浏览器项目服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Browsers.list) | 2026/12/13 |
 | Forums | 113 | 论坛、问答与社区讨论 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Forums.list) | 2026/12/15 |
@@ -137,8 +137,8 @@ Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 53,602 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/China.list) | 2026/12/15 |
-| China-Native | 53,128 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/China-Native.list) | 2026/12/15 |
+| China | 53,600 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/China.list) | 2026/12/17 |
+| China-Native | 53,126 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/China-Native.list) | 2026/12/17 |
 | Foreign Direct | 476 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Foreign%20Direct.list) | 2026/12/15 |
 
 ## 可选网络分流
@@ -147,7 +147,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| PrivateTracker | 317 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/PrivateTracker.list) | 2026/12/16 |
+| PrivateTracker | 320 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/PrivateTracker.list) | 2026/12/17 |
 | STUN | 359 | 帮助语音、视频和联机应用检查连接，按域名匹配 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/STUN.list) | 2026/12/13 |
 
 ## 🛡️ 放行与拦截
@@ -160,7 +160,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | :---: | :---: | :---: | :---: |
 | Business Allow | 28 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Business%20Allow.list) | 2026/12/12 |
 | pcdn | 170 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/pcdn.list) | 2026/12/13 |
-| Ads | 4,523 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ads.list) | 2026/12/15 |
+| Ads | 4,522 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ads.list) | 2026/12/17 |
 | Trackers | 1,365 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Trackers.list) | 2026/12/14 |
 | Analytics | 55 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Analytics.list) | 2026/12/13 |
 | Telemetry | 245 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Telemetry.list) | 2026/12/15 |
@@ -710,7 +710,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | giffgaff | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/giffgaff.list) | 2026/12/15 |
 | Gimy | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Gimy.list) | 2026/12/11 |
 | Gitbook | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Gitbook.list) | 2026/12/13 |
-| gitee | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/gitee.list) | 2026/12/11 |
+| gitee | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/gitee.list) | 2026/12/17 |
 | GitHub | 165 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/GitHub.list) | 2026/12/13 |
 | GitHub Copilot | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/GitHub%20Copilot.list) | 2026/12/11 |
 | Github1S | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Github1S.list) | 2026/12/13 |
@@ -1126,7 +1126,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Ookla Speedtest | 19 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ookla%20Speedtest.list) | 2026/12/13 |
 | OP GG | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/OP%20GG.list) | 2026/12/11 |
 | Open Collective | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Open%20Collective.list) | 2026/12/15 |
-| OpenAI | 23 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/OpenAI.list) | 2026/12/12 |
+| OpenAI | 24 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/OpenAI.list) | 2026/12/17 |
 | OpenCode | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/OpenCode.list) | 2026/12/11 |
 | Openjsfoundation | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Openjsfoundation.list) | 2026/12/13 |
 | Openrec | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Openrec.list) | 2026/12/11 |
@@ -1139,7 +1139,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | OReilly | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/OReilly.list) | 2026/12/15 |
 | Organic Maps | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Organic%20Maps.list) | 2026/12/15 |
 | Origin | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Origin.list) | 2026/12/11 |
-| oschina | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/oschina.list) | 2026/12/11 |
+| oschina | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/oschina.list) | 2026/12/17 |
 | osu | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/osu.list) | 2026/12/11 |
 | Oup | 29 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Oup.list) | 2026/12/13 |
 | Overcast | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Overcast.list) | 2026/12/11 |

@@ -3,11 +3,11 @@
   "clients": 8,
   "brands": 62,
   "products": 138,
-  "v2fly": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
-  "loyalsoldier": "202612152204",
+  "v2fly": "345470dac5b0f053cfa7733a93a8fc5858baed67",
+  "loyalsoldier": "202612162203",
   "lifecycle": {
-    "date": "2026-12-16",
-    "temporary_records": 48543,
+    "date": "2026-12-17",
+    "temporary_records": 48545,
     "dead_records": 0,
     "backlog": 0
   },
@@ -8682,9 +8682,9 @@
     ]
   },
   "national": {
-    "ipv4_count": 4139,
-    "ipv6_count": 1292,
-    "commit": "188fad39574a1f2b200f99810cba4b599821fec2"
+    "ipv4_count": 4134,
+    "ipv6_count": 1293,
+    "commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7"
   },
   "ip": {
     "sets_checked": 1626,
@@ -8734,12 +8734,12 @@
         4
       ],
       "China": [
-        4150,
-        1296
+        4145,
+        1297
       ],
       "China-Native": [
-        4144,
-        1296
+        4139,
+        1297
       ],
       "Cisco": [
         34,
@@ -9091,8 +9091,8 @@
       {
         "left": "China",
         "right": "China-Native",
-        "ipv4": 4139,
-        "ipv6": 1292,
+        "ipv4": 4134,
+        "ipv6": 1293,
         "example": "1.1.8.0/24",
         "scope": "region",
         "reason": "全国网段与外企直连共同组成 China。",
@@ -10186,16 +10186,16 @@
       },
       "CATEGORY-AI-CHAT-!CN": {
         "status": "partial",
-        "covered": 239,
-        "total": 240,
-        "routed": 236,
+        "covered": 241,
+        "total": 242,
+        "routed": 238,
         "blocker_only": 3
       },
       "CATEGORY-AI-CN": {
         "status": "partial",
-        "covered": 130,
-        "total": 131,
-        "routed": 130,
+        "covered": 132,
+        "total": 133,
+        "routed": 132,
         "blocker_only": 0
       },
       "CATEGORY-AI-RU": {
@@ -10382,9 +10382,9 @@
       },
       "CATEGORY-DEV-CN": {
         "status": "full",
-        "covered": 135,
-        "total": 135,
-        "routed": 135,
+        "covered": 136,
+        "total": 136,
+        "routed": 136,
         "blocker_only": 0
       },
       "CATEGORY-DOCUMENTS-CN": {
@@ -10599,9 +10599,9 @@
       },
       "CATEGORY-IP-GEO-DETECT": {
         "status": "partial",
-        "covered": 1658,
-        "total": 1704,
-        "routed": 1658,
+        "covered": 1659,
+        "total": 1705,
+        "routed": 1659,
         "blocker_only": 0
       },
       "CATEGORY-IPFS": {
@@ -10795,9 +10795,9 @@
       },
       "CATEGORY-PT": {
         "status": "partial",
-        "covered": 69,
+        "covered": 70,
         "total": 126,
-        "routed": 69,
+        "routed": 70,
         "blocker_only": 0
       },
       "CATEGORY-PUBLIC-TRACKER": {
@@ -10824,7 +10824,7 @@
       "CATEGORY-RU": {
         "status": "partial",
         "covered": 631,
-        "total": 1188,
+        "total": 1190,
         "routed": 496,
         "blocker_only": 135
       },
@@ -11040,9 +11040,9 @@
       },
       "CHINA-LIST": {
         "status": "partial",
-        "covered": 13166,
-        "total": 107769,
-        "routed": 13058,
+        "covered": 13173,
+        "total": 107858,
+        "routed": 13065,
         "blocker_only": 108
       },
       "CHINAPOST": {
@@ -11495,9 +11495,9 @@
       },
       "GEOLOCATION-CN": {
         "status": "partial",
-        "covered": 5569,
-        "total": 5574,
-        "routed": 5541,
+        "covered": 5572,
+        "total": 5577,
+        "routed": 5544,
         "blocker_only": 28
       },
       "GETTYIMAGES": {
@@ -19354,8 +19354,8 @@
       },
       "GITEE": {
         "status": "full",
-        "covered": 3,
-        "total": 3
+        "covered": 4,
+        "total": 4
       },
       "GITHUB": {
         "status": "full",
@@ -20729,8 +20729,8 @@
       },
       "OPENAI": {
         "status": "partial",
-        "covered": 22,
-        "total": 29
+        "covered": 23,
+        "total": 30
       },
       "OPENJSFOUNDATION": {
         "status": "full",
@@ -20784,8 +20784,8 @@
       },
       "OSCHINA": {
         "status": "full",
-        "covered": 4,
-        "total": 4
+        "covered": 5,
+        "total": 5
       },
       "OSU": {
         "status": "partial",
