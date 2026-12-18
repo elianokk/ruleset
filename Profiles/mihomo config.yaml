@@ -1,0 +1,368 @@
+# Mihomo Profile
+# Author: elianokk
+# Repo: https://github.com/elianokk/ruleset
+# Updated: 2026/12/18
+# 如客户端能接管 DNS 设置，请关闭接管 DNS 设置
+proxy-providers:
+  订阅:
+    url: "https://subscription.invalid/replace-me"
+    type: http
+    interval: &daily 86400       # 节点和规则共用更新周期，单位为秒
+    proxy: DIRECT                # 首次用本地网络获取订阅，服务商能看到公网 IP
+    health-check: { enable: false }
+    override: { additional-prefix: "线路 · ", ip-version: ipv4, skip-cert-verify: false }
+    exclude-filter: "(?i)剩余流量|流量剩余|到期时间|下次重置|流量重置|套餐到期|官方网站|订阅更新|官网地址|^(?:expire[ds]?|traffic|剩余|到期|官网|套餐)\\s*[：: ]"
+    exclude-type: "direct|reject|reject-drop|rejectdrop|compatible|pass|passrule|rematch|dns|tailscale|zerotier|easytier"
+
+# 基本设置
+
+mode: rule
+log-level: info                   # 显示命中规则和出口，分享日志前请隐去域名与 IP
+ipv6: false                       # 关闭内核 IPv6。系统网卡仍可能经隧道外的 IPv6 路由联网
+mixed-port: 7890                  # 仅供本机 HTTP / SOCKS 使用
+bind-address: 127.0.0.1
+allow-lan: false
+find-process-mode: "off"
+tcp-concurrent: true
+
+profile:
+  store-selected: true            # 记住每个策略组的选择
+  store-fake-ip: true             # 重启后保留临时地址映射
+
+# 隧道与嗅探
+
+tun:
+  enable: true
+  stack: mips                     # Windows 使用此栈，Apple 由客户端管理
+  auto-route: true
+  auto-detect-interface: true
+  strict-route: true              # 减少 Windows 多网卡 DNS 绕行
+  disable-icmp-forwarding: true
+  dns-hijack: [any:53, tcp://any:53]  # 隧道内的普通 UDP / TCP 查询
+
+sniffer:
+  enable: true
+  parse-pure-ip: true
+  override-destination: true      # 用识别到的域名覆盖目标
+  sniff:
+    HTTP: { ports: [80, 8080] }
+    TLS:  { ports: [443, 8443] }
+    QUIC: { ports: [443] }
+
+# DNS
+
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  use-hosts: false
+  use-system-hosts: false
+  prefer-h3: false
+  respect-rules: false
+
+  # 换上游只改这两行。境外 DNS 与策略组可以走不同的节点
+  nameserver: ["https://8.8.8.8/dns-query#兜底策略"]
+  default-nameserver: &cnDNS ["https://223.5.5.5/dns-query"]
+  proxy-server-nameserver: *cnDNS # 节点域名也用国内 DoH
+
+  # 手填模板用国内 DoH 解析直连目标，保证订阅域名在节点加载前可解析
+  direct-nameserver: *cnDNS
+  direct-nameserver-follow-policy: true
+
+  # 15 项例外交给系统 DNS，可能明文。星号只匹配一层，id6.me 只匹配自身
+  nameserver-policy:
+    &tel10099        "10099.com.cn":         &systemDNS [system]
+    &tel10099Sub     "*.10099.com.cn":       *systemDNS
+    &cmpassport      "cmpassport.com":       *systemDNS
+    &cmpassportSub   "*.cmpassport.com":     *systemDNS
+    &jegotrip        "jegotrip.com.cn":      *systemDNS
+    &jegotripSub     "*.jegotrip.com.cn":    *systemDNS
+    &icitymobile     "icitymobile.mobi":     *systemDNS
+    &icitymobileSub  "*.icitymobile.mobi":   *systemDNS
+    &pingan          "pingan.com.cn":        *systemDNS
+    &pinganSub       "*.pingan.com.cn":      *systemDNS
+    &cmbchina        "cmbchina.com":         *systemDNS
+    &cmbchinaSub     "*.cmbchina.com":       *systemDNS
+    &icbc            "icbc.com.cn":          *systemDNS
+    &icbcSub         "*.icbc.com.cn":        *systemDNS
+    &id6             "id6.me":               *systemDNS
+    "rule-set:China":                        *cnDNS
+
+  # 复用上面的域名，返回真实地址。最后两行仅排除 Fake-IP
+  fake-ip-filter: [
+    *tel10099, *tel10099Sub, *cmpassport, *cmpassportSub,
+    *jegotrip, *jegotripSub, *icitymobile, *icitymobileSub,
+    *pingan, *pinganSub, *cmbchina, *cmbchinaSub,
+    *icbc, *icbcSub, *id6,
+    "+.msftconnecttest.com", "+.msftncsi.com", "localhost.ptlogin2.qq.com",
+    "+.pool.ntp.org", "time.apple.com", "time.windows.com" ]
+
+# 手选组与规则模板
+
+anchors:
+  # 图标 URL 集中定义，策略组引用对应锚点
+  icons:
+    chatgpt:      &iconChatGPT    "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/ChatGPT.png"
+    push:         &iconPush       "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Push.png"
+    apple:        &iconApple      "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Apple.png"
+    google:       &iconGoogle     "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google.png"
+    youtube:      &iconYouTube    "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/YouTube.png"
+    facebook:     &iconFacebook   "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Facebook.png"
+    paypal:       &iconPayPal     "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/PayPal.png"
+    game:         &iconGame       "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Game.png"
+    bitcoin:      &iconBitcoin    "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Bitcoin.png"
+    googleWallet: &iconWallet     "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Wallet.png"
+    locator:      &iconLocator    "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Locator.png"
+    hk:           &iconHK         "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/HK.png"
+    mac:          &iconMAC        "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MAC.png"
+    chn:          &iconCHN        "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/CHN.png"
+    jp:           &iconJP         "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/JP.png"
+    kor:          &iconKOR        "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/KOR.png"
+    sg:           &iconSG         "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/SG.png"
+    usa:          &iconUSA        "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/USA.png"
+    asia:         &iconAsia       "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Asia.png"
+    europe:       &iconEurope     "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Europe.png"
+    americas:     &iconAmericas   "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Americas.png"
+    oceania:      &iconOceania    "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Oceania.png"
+    africa:       &iconAfrica     "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Africa.png"
+    adblocker:    &iconAdBlocker  "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Ad%20Blocker.png"
+    privacy:      &iconPrivacy    "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Privacy.png"
+    totalAdblock: &iconTotalBlock "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Total%20Adblock.png"
+    rules:        &iconRules      "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Rules.png"
+
+  select: &select { type: select, empty-fallback: REJECT }
+  region: &region { <<: *select, use: [订阅] }
+  block:  &block  { <<: *select, proxies: [REJECT, DIRECT] }
+  app: &app
+    <<: *select
+    default-selected: 香港节点   # 无香港线路时请手选有节点的地区
+
+  areas: &areas [香港节点, 澳门节点, 台湾节点, 日本节点, 韩国节点, 新加坡节点, 美国节点, 亚洲节点, 欧洲节点, 美洲节点, 大洋洲节点, 非洲节点]
+  apple-areas: &apple-areas [香港节点, 澳门节点, 台湾节点, 日本节点, 韩国节点, 新加坡节点, 美国节点, 亚洲节点, 欧洲节点, 美洲节点, 大洋洲节点, 非洲节点, DIRECT]
+  fallback: &fallback
+    <<: *region
+    proxies: *areas
+    # 把订阅线路排在固定地区前面，首次下载规则不依赖某个地区有节点
+    filter: "^线路 · \u0060.*"
+
+  # 规则按订阅的周期更新，下载线路独立走兜底策略
+  download:  &download  { type: http, interval: *daily, proxy: 兜底策略 }
+  domain:    &domain    { <<: *download, behavior: domain, format: mrs }
+  ip:        &ip        { <<: *download, behavior: ipcidr, format: mrs }
+  classical: &classical { <<: *download, behavior: classical, format: yaml }
+
+# 策略组
+
+proxy-groups:
+  # 面板按下方顺序显示。规则匹配顺序由 rules 单独控制
+  # 国际AI、APNs 等策略组各自选择地区手选组；同一地区组中的线路选择由引用它的策略组共用
+  - { name: 国际AI,         <<: *app, proxies: *areas,       icon: *iconChatGPT }
+  - { name: APNs,            <<: *app, proxies: *areas,     icon: *iconPush }
+  - { name: Apple,           <<: *app, proxies: *apple-areas,    icon: *iconApple }
+  - { name: Google,          <<: *app, proxies: *areas,   icon: *iconGoogle }
+  - { name: 国际媒体,        <<: *app, proxies: *areas,    icon: *iconYouTube }
+  - { name: 海外社交,        <<: *app, proxies: *areas,   icon: *iconFacebook }
+  - { name: 国际支付,        <<: *app, proxies: *areas, icon: *iconPayPal }
+  - { name: 海外游戏,        <<: *app, proxies: *areas,    icon: *iconGame }
+  - { name: 加密货币,        <<: *app, proxies: *areas,   icon: *iconBitcoin }
+  - { name: 国际银行,        <<: *app, proxies: *areas,    icon: *iconWallet }
+
+  # 兜底策略组可选全部线路和地区，还负责境外 DNS 和规则下载
+  - { name: 兜底策略,       <<: *fallback,  icon: *iconLocator }
+
+  # 七个常用地区手选组。没有候选线路的地区会拒绝连接
+  - name: 香港节点
+    <<: *region
+    icon: *iconHK
+    filter: "(?i)^(?:[^🇦-🇿]*(?:🇭🇰)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|\
+      ⇄))(?:.*(?:香港|港岛|港島|深港|广港|Hong[ _-]?Kong|(?:^|[^a-z0-9])(?:HK|\
+      HKG)(?![a-z]))))"
+  - name: 澳门节点
+    <<: *region
+    icon: *iconMAC
+    filter: "(?i)^(?:[^🇦-🇿]*(?:🇲🇴)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|\
+      ⇄))(?:.*(?:澳门|澳門|Macau|Macao|(?:^|[^a-z0-9])(?:MO|MFM)(?![a-z]))))"
+  - name: 台湾节点
+    <<: *region
+    icon: *iconCHN
+    filter: "(?i)^(?:[^🇦-🇿]*(?:🇹🇼)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|\
+      ⇄))(?:.*(?:台湾|臺灣|台灣|台北|臺北|新北|高雄|Taiwan|Taipei|(?:^|[^a-z0-9])(?:TW|TPE|\
+      KHH)(?![a-z]))))"
+  - name: 日本节点
+    <<: *region
+    icon: *iconJP
+    filter: "(?i)^(?:[^🇦-🇿]*(?:🇯🇵)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|\
+      ⇄))(?:.*(?:日本|东京|東京|大阪|埼玉|川日|沪日|Japan|Tokyo|Osaka|(?:^|[^a-z0-9])(?:JP|\
+      JPN|NRT|HND|KIX|TYO)(?![a-z]))))"
+  - name: 韩国节点
+    <<: *region
+    icon: *iconKOR
+    filter: "(?i)^(?:[^🇦-🇿]*(?:🇰🇷)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|\
+      ⇄))(?:.*(?:韩国|韓國|南韩|首尔|首爾|Korea|Seoul|(?:^|[^a-z0-9])(?:KR|KOR|ICN|\
+      SEL)(?![a-z]))))"
+  - name: 新加坡节点
+    <<: *region
+    icon: *iconSG
+    filter: "(?i)^(?:[^🇦-🇿]*(?:🇸🇬)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|\
+      ⇄))(?:.*(?:新加坡|狮城|獅城|深新|Singapore|(?:^|[^a-z0-9])(?:SG|SGP|\
+      SIN)(?![a-z]))))"
+  - name: 美国节点
+    <<: *region
+    icon: *iconUSA
+    filter: "(?i)^(?:[^🇦-🇿]*(?:🇺🇸)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|\
+      ⇄))(?:.*(?:美国|美國|洛杉矶|洛杉磯|西雅图|圣何塞|纽约|紐約|达拉斯|芝加哥|硅谷|旧金山|\
+      美西|美东|United[ _-]?States|Los Angeles|Seattle|San Jose|New York|San Francisco|(?:^|\
+      [^a-z0-9])(?:US|USA|LAX|SJC|SEA|NYC|JFK|SFO|IAD|DFW|ORD)(?![a-z]))))"
+
+  # 五大洲。单面旗帜优先，AI、SS 和 CN2 等标签不作地区依据
+  - name: 亚洲节点
+    <<: *region
+    icon: *iconAsia
+    filter: "(?i)^(?:[^🇦-🇿]*(?:🇨🇳|🇮🇳|🇦🇪|🇹🇷|🇹🇭|🇮🇩|🇲🇾|🇵🇭|🇻🇳|🇵🇰|🇮🇱|\
+      🇰🇿|🇰🇭|🇳🇵|🇸🇦|🇮🇷|🇮🇶|🇸🇾|🇱🇧|🇯🇴|🇴🇲|🇾🇪|🇶🇦|🇧🇭|🇰🇼|🇧🇩|🇱🇰|🇲🇻|\
+      🇲🇲|🇱🇦|🇧🇳|🇹🇱|🇲🇳|🇺🇿|🇹🇲|🇰🇬|🇹🇯|🇦🇫|🇧🇹|🇨🇾|🇬🇪|🇦🇲|🇦🇿|\
+      🇵🇸)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:中国大陆|中国内地|印度|阿联酋|\
+      迪拜|土耳其|泰国|泰國|印度尼西亚|印尼|马来|馬來|菲律宾|菲律賓|越南|巴基斯坦|以色列|\
+      哈萨克|柬埔寨|尼泊尔|沙特|孟加拉|斯里兰卡|曼谷|雅加达|吉隆坡|马尼拉|孟买|河内|缅甸|\
+      蒙古|亚洲|亞洲|India|Dubai|Turkey|Thailand|Indonesia|Malaysia|Philippines|Vietnam|\
+      Bangkok|Mumbai|Jakarta|Manila|Israel|Asia|(?:^|[^a-z0-9])(?:IND|UAE|THA|MYS|VNM|IDN|\
+      PHL|BKK|KUL|MNL|DXB|BOM)(?![a-z]))|(?:线路 · )?(?:TH|MY|PH|VN|AE|\
+      TR)(?:[-_ ]?[0-9]+)?$))"
+  - name: 欧洲节点
+    <<: *region
+    icon: *iconEurope
+    filter: "(?i)^(?:[^🇦-🇿]*(?:🇬🇧|🇫🇷|🇩🇪|🇳🇱|🇷🇺|🇮🇹|🇨🇭|🇸🇪|🇪🇸|🇵🇹|🇵🇱|\
+      🇮🇪|🇦🇹|🇫🇮|🇩🇰|🇮🇸|🇳🇴|🇺🇦|🇧🇪|🇱🇺|🇲🇨|🇦🇩|🇱🇮|🇸🇲|🇻🇦|🇲🇹|🇬🇷|🇧🇬|\
+      🇷🇴|🇭🇺|🇨🇿|🇸🇰|🇸🇮|🇭🇷|🇧🇦|🇲🇪|🇷🇸|🇲🇰|🇦🇱|🇪🇪|🇱🇻|🇱🇹|🇧🇾|🇲🇩|🇽🇰|\
+      🇬🇬|🇮🇲|🇯🇪|🇬🇮|🇫🇴)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:英国|英國|\
+      伦敦|德国|德國|法兰克福|法国|法國|巴黎|荷兰|荷蘭|阿姆斯特丹|俄罗斯|俄羅斯|莫斯科|\
+      意大利|義大利|瑞士|瑞典|西班牙|葡萄牙|波兰|波蘭|爱尔兰|爱沙尼亚|奥地利|芬兰|丹麦|冰岛|\
+      挪威|乌克兰|比利时|卢森堡|捷克|匈牙利|罗马尼亚|欧洲|歐洲|United Kingdom|Britain|\
+      England|London|Germany|Frankfurt|France|Paris|Netherlands|Amsterdam|Russia|Moscow|\
+      Italy|Switzerland|Sweden|Spain|Poland|Finland|Norway|Iceland|Europe|(?:^|\
+      [^a-z0-9])(?:UK|GBR|DEU|FRA|NLD|RUS|LHR|LON|AMS|CDG|MUC|HEL|WAW|ZRH|SVO)(?![a-z]))|\
+      (?:线路 · )?(?:DE|GB|UK|FR|NL|RU|CH|ES|PL|FI|SE)(?:[-_ ]?[0-9]+)?$))"
+  - name: 美洲节点
+    <<: *region
+    icon: *iconAmericas
+    filter: "(?i)^(?:[^🇦-🇿]*(?:🇨🇦|🇧🇷|🇦🇷|🇲🇽|🇨🇱|🇨🇴|🇵🇪|🇻🇪|🇪🇨|🇧🇴|🇵🇾|\
+      🇺🇾|🇬🇾|🇸🇷|🇬🇫|🇧🇿|🇬🇹|🇭🇳|🇸🇻|🇳🇮|🇨🇷|🇵🇦|🇨🇺|🇭🇹|🇩🇴|🇯🇲|🇹🇹|🇧🇧|\
+      🇧🇸|🇦🇬|🇩🇲|🇬🇩|🇰🇳|🇱🇨|🇻🇨|🇦🇼|🇧🇲|🇵🇷|🇬🇱|🇰🇾|🇨🇼|🇻🇮|🇻🇬|🇹🇨|🇲🇶|\
+      🇬🇵|🇧🇶|🇸🇽|🇧🇱|🇲🇫|🇦🇮|🇲🇸|🇵🇲)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|\
+      ⇄))(?:.*(?:加拿大|多伦多|温哥华|溫哥華|蒙特利尔|巴西|圣保罗|阿根廷|墨西哥|智利|\
+      哥伦比亚|秘鲁|委内瑞拉|巴拿马|哥斯达黎加|美洲|Canada|Toronto|Vancouver|Montreal|\
+      Brazil|Argentina|Mexico|Chile|Colombia|Peru|Americas|(?:^|[^a-z0-9])(?:CAN|BRA|MEX|\
+      ARG|YYZ|YVR|YUL|GRU)(?![a-z]))|(?:线路 · )?(?:CA|BR|MX|AR)(?:[-_ ]?[0-9]+)?$))"
+  - name: 大洋洲节点
+    <<: *region
+    icon: *iconOceania
+    filter: "(?i)^(?:[^🇦-🇿]*(?:🇦🇺|🇳🇿|🇵🇬|🇸🇧|🇻🇺|🇫🇯|🇵🇼|🇫🇲|🇲🇭|🇰🇮|🇼🇸|\
+      🇳🇷|🇹🇻|🇹🇴|🇳🇺|🇨🇰|🇬🇺|🇳🇨|🇵🇫|🇦🇸|🇲🇵|🇹🇰|🇼🇫|🇳🇫)[^🇦-🇿]*$|\
+      (?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:澳大利亚|澳大利亞|澳洲|新西兰|紐西蘭|新西蘭|\
+      悉尼|雪梨|墨尔本|墨爾本|奥克兰|奧克蘭|斐济|关岛|大洋洲|Australia|Sydney|Melbourne|\
+      New Zealand|Auckland|Oceania|Guam|(?:^|[^a-z0-9])(?:AUS|NZL|SYD|MEL|AKL)(?![a-z]))|\
+      (?:线路 · )?(?:AU|NZ)(?:[-_ ]?[0-9]+)?$))"
+  - name: 非洲节点
+    <<: *region
+    icon: *iconAfrica
+    filter: "(?i)^(?:[^🇦-🇿]*(?:🇿🇦|🇪🇬|🇳🇬|🇲🇦|🇩🇿|🇹🇳|🇱🇾|🇸🇩|🇪🇹|🇰🇪|🇹🇿|\
+      🇺🇬|🇦🇴|🇲🇿|🇲🇬|🇨🇲|🇨🇮|🇬🇭|🇸🇳|🇲🇱|🇧🇫|🇳🇪|🇹🇩|🇲🇷|🇬🇳|🇧🇯|🇹🇬|🇬🇦|\
+      🇬🇶|🇨🇫|🇨🇬|🇨🇩|🇷🇼|🇧🇮|🇪🇷|🇩🇯|🇸🇴|🇿🇲|🇿🇼|🇲🇼|🇧🇼|🇳🇦|🇸🇿|🇱🇸|🇬🇲|\
+      🇸🇱|🇱🇷|🇬🇼|🇨🇻|🇸🇹|🇸🇨|🇰🇲|🇲🇺|🇸🇸|🇪🇭|🇾🇹|🇷🇪|🇸🇭)[^🇦-🇿]*$|\
+      (?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:南非|埃及|尼日利亚|摩洛哥|肯尼亚|开罗|\
+      约翰内斯堡|毛里求斯|非洲|Africa|Egypt|Kenya|Nigeria|Morocco|Cairo|Johannesburg|(?:^|\
+      [^a-z0-9])(?:ZAF|EGY|NGA|KEN|JNB|CPT|CAI)(?![a-z]))|(?:线路 · )?(?:ZA|EG|NG|\
+      KE)(?:[-_ ]?[0-9]+)?$))"
+
+  # 三个拦截开关排在末尾，规则仍优先匹配
+  - { name: Ads,            <<: *block,     icon: *iconAdBlocker }
+  - { name: Privacy,        <<: *block,     icon: *iconPrivacy }
+  - { name: pcdn,           <<: *block,     icon: *iconTotalBlock }
+
+  # 隐藏全局模式的保护组。日常使用规则模式
+  - { name: GLOBAL, <<: *select, hidden: true, proxies: [REJECT], icon: *iconRules }
+
+# 分流规则
+
+rules:
+  - IP-CIDR6,::/0,REJECT,no-resolve
+
+  # 三项拦截优先。China 包括大陆本土和外企中国区，固定直连
+  - RULE-SET,pcdn,pcdn
+  - RULE-SET,Privacy,Privacy
+  - RULE-SET,Ads,Ads
+  - RULE-SET,China,DIRECT
+
+  # 先匹配具体服务，再匹配品牌。每个业务规则集连续出现两次
+  # 所选节点不支持 UDP 时，内核跳过第一条，第二条只拒绝本次 UDP 连接
+  # 如果应用改用 TCP 重试，同一域名仍按第一条规则走原策略组
+  - RULE-SET,AI Intl,国际AI
+  - RULE-SET,AI Intl,REJECT
+  - RULE-SET,APNs,APNs
+  - RULE-SET,APNs,REJECT
+  - RULE-SET,Banks,国际银行
+  - RULE-SET,Banks,REJECT
+  - RULE-SET,Crypto,加密货币
+  - RULE-SET,Crypto,REJECT
+  - RULE-SET,Payments Intl,国际支付
+  - RULE-SET,Payments Intl,REJECT
+  - RULE-SET,Games Intl,海外游戏
+  - RULE-SET,Games Intl,REJECT
+  - RULE-SET,Social Intl,海外社交
+  - RULE-SET,Social Intl,REJECT
+  - RULE-SET,Media Intl,国际媒体
+  - RULE-SET,Media Intl,REJECT
+  - RULE-SET,Apple,Apple
+  - RULE-SET,Apple,REJECT
+  - RULE-SET,Google,Google
+  - RULE-SET,Google,REJECT
+
+  # 只查已知目标 IP，不为匹配网段额外解析
+  - RULE-SET,China-IP,DIRECT,no-resolve
+  - RULE-SET,AI Intl-IP,国际AI,no-resolve
+  - RULE-SET,AI Intl-IP,REJECT,no-resolve
+  - RULE-SET,APNs-IP,APNs,no-resolve
+  - RULE-SET,APNs-IP,REJECT,no-resolve
+  - RULE-SET,Payments Intl-IP,国际支付,no-resolve
+  - RULE-SET,Payments Intl-IP,REJECT,no-resolve
+  - RULE-SET,Social Intl-IP,海外社交,no-resolve
+  - RULE-SET,Social Intl-IP,REJECT,no-resolve
+  - RULE-SET,Apple-IP,Apple,no-resolve
+  - RULE-SET,Apple-IP,REJECT,no-resolve
+  - RULE-SET,Google-IP,Google,no-resolve
+  - RULE-SET,Google-IP,REJECT,no-resolve
+
+  # 未命中上方规则的 TCP 和 UDP 连接都走「兜底策略」
+  - NETWORK,TCP,兜底策略
+  - NETWORK,UDP,兜底策略
+
+  # 兜底节点不支持 UDP 时，内核会跳过上一条规则
+  # 此时 MATCH 拒绝本次 UDP 连接，避免回退到直连
+  - MATCH,REJECT
+
+# 规则来源
+
+# 节点就绪后经兜底策略下载。首次未加载成功的名单不会参与分流
+rule-providers:
+  pcdn:              { <<: *classical, url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/pcdn.yaml }
+  Privacy:           { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Privacy.mrs }
+  Ads:               { <<: *domain,    url: https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules-mihomo.mrs }
+  China:             { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China.mrs }
+  China-IP:          { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-IP.mrs }
+  AI Intl:           { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs }
+  AI Intl-IP:        { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl-IP.mrs }
+  APNs:              { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/APNs.mrs }
+  APNs-IP:           { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/APNs-IP.mrs }
+  Banks:             { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Banks.mrs }
+  Crypto:            { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Crypto.mrs }
+  Payments Intl:     { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl.mrs }
+  Payments Intl-IP:  { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl-IP.mrs }
+  Games Intl:        { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Games%20Intl.mrs }
+  Social Intl:       { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl.mrs }
+  Social Intl-IP:    { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl-IP.mrs }
+  Media Intl:        { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Media%20Intl.mrs }
+  Apple:             { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple.mrs }
+  Apple-IP:          { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple-IP.mrs }
+  Google:            { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google.mrs }
+  Google-IP:         { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google-IP.mrs }
