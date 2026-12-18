@@ -19,7 +19,7 @@
 // 可换成「日本节点」「国际AI」「Google」「兜底策略」等已有组名；实际线路由该组当前选择决定
 //
 // DNS 不用跟着每条规则改：direct-nameserver（直连出口解析用的 DNS）已设为 LOCAL_DNS（223.5.5.5 DoH）
-// nameserver（默认 DNS）是 OVERSEAS（默认 1.1.1.1 DoH），查询经「兜底策略」，不会自动跟随「香港节点」
+// nameserver（默认 DNS）是 OVERSEAS（默认 8.8.8.8 DoH），查询经「兜底策略」，不会自动跟随「香港节点」
 // nameserver-policy（按域名选 DNS）优先：15 项例外走 system（系统 DNS），China 走 LOCAL_DNS
 // 其余直连域名用 direct-nameserver；其余代理域名用 nameserver，经「兜底策略」查询
 // DOMAIN-SUFFIX 匹配根域和所有子域；DOMAIN 只匹配完整域名；DOMAIN-KEYWORD 匹配域名中的关键词
