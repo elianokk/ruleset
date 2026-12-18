@@ -8,7 +8,7 @@
 // 以下只是备忘，不会生效。实际添加位置：搜索 routing() 内的 const rules = [
 // 将紧接着的 'IP-CIDR6,::/0,REJECT,no-resolve', ...domains, ...addresses, 拆成下面的写法：
 //   'IP-CIDR6,::/0,REJECT,no-resolve',
-//   'DOMAIN-SUFFIX,omniai.cc,DIRECT',         // omniai.cc 及子域直连
+//   'DOMAIN-SUFFIX,qq.com,DIRECT',         // qq.com 及子域直连
 //   'DOMAIN-SUFFIX,example.com,香港节点',     // example.com 及子域走「香港节点」组
 //   'DOMAIN-SUFFIX,example.com,REJECT',       // 上一条所选节点不支持 UDP 时，拒绝该次 UDP
 //   ...domains, ...addresses,
@@ -29,7 +29,7 @@ const OVERSEAS = '8.8.8.8';     // 境外 DoH，经兜底。可换 1.1.1.1
 const LOCAL_DNS = 'https://223.5.5.5/dns-query'; // 国内 DoH；默认用于启动解析、节点解析和直连解析
 const SYSTEM_EXCEPTIONS = true;  // 仅 15 项走系统 DNS，可能明文
 const LOG = 'info';              // 显示命中规则和出口，分享日志前请隐去域名与 IP
-const STACK = 'mips';            // Windows 旧内核可选 gvisor，Apple 自管隧道
+const STACK = 'gvisor';          // Windows 使用 gvisor；Apple 客户端按平台运行
 const SNIFF = true;              // 嗅探并用识别出的域名覆盖目标
 const MIXED_PORT = 7890;
 const UPDATE = 86400;            // 订阅和规则共用更新周期，单位为秒
@@ -103,6 +103,10 @@ function main(config) {
     const sub = sources[0];
     if (sources.length === 1 && sub && sub.type === 'http' && /^https:\/\//i.test(sub.url)) {
       return subscribe(makeProfile(nodes, true), sub);
+    }
+    const count = Array.isArray(source) ? source.length : Array.isArray(source.proxies) ? source.proxies.length : 0;
+    if (typeof console !== 'undefined') {
+      console.log(`覆写未读取到节点：proxies=${count}, proxy-providers=${sources.length}`);
     }
   }
   return makeProfile(nodes);
@@ -194,7 +198,7 @@ function makeGroups(nodes, remote, message) {
   const regions = [];
   for (const row of REGIONS) {
     const [name, key] = row;
-    if (remote) regions.push(group(name, key, { use: ['订阅'], filter: '(?i)' + areaPattern(row) }));
+    if (remote) regions.push(group(name, key, { use: ['订阅'], filter: areaFilter(row) }));
     else if (buckets.get(name).length) regions.push(group(name, key, { proxies: buckets.get(name) }));
   }
   const names = regions.map(g => g.name);
@@ -213,7 +217,7 @@ function makeGroups(nodes, remote, message) {
 
   // 已展开的订阅先列地区，再列所有线路。远程订阅先列线路，避免首个地区为空卡住规则下载
   const fallback = remote
-    ? { proxies: names, use: ['订阅'], filter: '^线路 · `.*' }
+    ? { proxies: names, use: ['订阅'], filter: '^线路 · ' }
     : { proxies: nodes.length ? [...names, ...nodes.map(n => n.name)] : [STOP],
         'default-selected': nodes.length ? nodes[0].name : STOP };
   return [...apps, group(OTHER, 'Locator', fallback), ...regions, ...blocks,
@@ -358,6 +362,17 @@ function areaPattern(row) {
   const location = '.*(?:' + places + '|(?:^|[^a-z0-9])(?:' + token + ')(?![a-z]))';
   const label = short ? '|(?:线路 · )?(?:' + short + ')(?:[-_ ]?[0-9]+)?$' : '';
   return '^(?:[^🇦-🇿]*(?:' + flags + ')[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:' + location + label + '))';
+}
+
+// 节点集合的 filter 由 Mihomo 正则引擎处理，不支持 JavaScript 的前瞻断言
+function areaFilter(row) {
+  const [, key, codes, places, airport] = row;
+  const flags = codes.split(' ').map(flag).join('|');
+  const short = SHORT_NAMES[key];
+  const tokens = (short ? airport : codes + ' ' + airport).trim().split(/\s+/).join('|');
+  const alternatives = [flags, places, `(^|[^a-z0-9])(${tokens})([^a-z0-9]|$)`];
+  if (short) alternatives.push(`^(线路 · )?(${short})([-_ ]?[0-9]+)?$`);
+  return '(?i)(' + alternatives.join('|') + ')';
 }
 
 const patterns = REGIONS.map(row => new RegExp(areaPattern(row), 'iu'));
