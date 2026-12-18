@@ -17,8 +17,8 @@ proxy-providers:
 # 基本设置
 
 mode: rule
-log-level: info                   # 显示命中规则和出口，分享日志前请隐去域名与 IP
-ipv6: false                       # 关闭内核 IPv6。系统网卡仍可能经隧道外的 IPv6 路由联网
+log-level: info 
+ipv6: false                       # 关闭内核 IPv6
 mixed-port: 7890                  # 仅供本机 HTTP / SOCKS 使用
 bind-address: 127.0.0.1
 allow-lan: false
@@ -62,7 +62,7 @@ dns:
   respect-rules: false
 
   # 换上游只改这两行。境外 DNS 与策略组可以走不同的节点
-  nameserver: ["https://1.1.1.1/dns-query#兜底策略"]
+  nameserver: ["https://8.8.8.8/dns-query#兜底策略"]
   default-nameserver: &cnDNS ["https://223.5.5.5/dns-query"]
   proxy-server-nameserver: *cnDNS # 节点域名也用国内 DoH
 
