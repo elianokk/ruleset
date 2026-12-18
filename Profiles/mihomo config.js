@@ -8,7 +8,7 @@
 // 以下只是备忘，不会生效。实际添加位置：搜索 routing() 内的 const rules = [
 // 将紧接着的 'IP-CIDR6,::/0,REJECT,no-resolve', ...domains, ...addresses, 拆成下面的写法：
 //   'IP-CIDR6,::/0,REJECT,no-resolve',
-//   'DOMAIN-SUFFIX,omniai.cc,DIRECT',         // omniai.cc 及子域直连
+//   'DOMAIN-SUFFIX,qq.com,DIRECT',         // qq.com 及子域直连
 //   'DOMAIN-SUFFIX,example.com,香港节点',     // example.com 及子域走「香港节点」组
 //   'DOMAIN-SUFFIX,example.com,REJECT',       // 上一条所选节点不支持 UDP 时，拒绝该次 UDP
 //   ...domains, ...addresses,
