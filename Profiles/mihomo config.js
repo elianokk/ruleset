@@ -8,7 +8,7 @@
 // 以下只是备忘，不会生效。实际添加位置：搜索 routing() 内的 const rules = [
 // 将紧接着的 'IP-CIDR6,::/0,REJECT,no-resolve', ...domains, ...addresses, 拆成下面的写法：
 //   'IP-CIDR6,::/0,REJECT,no-resolve',
-//   'DOMAIN-SUFFIX,qq.com,DIRECT',         // qq.com 及子域直连
+//   'DOMAIN-SUFFIX,omniai.cc,DIRECT',         // omniai.cc 及子域直连
 //   'DOMAIN-SUFFIX,example.com,香港节点',     // example.com 及子域走「香港节点」组
 //   'DOMAIN-SUFFIX,example.com,REJECT',       // 上一条所选节点不支持 UDP 时，拒绝该次 UDP
 //   ...domains, ...addresses,
@@ -92,27 +92,52 @@ function dnsPolicy(useSystem) {
 }
 
 // 配置入口
-// 只取节点，不继承原订阅的 DNS、监听器或自动选线
+// 保留订阅节点的全部连接参数和节点集合，覆写 DNS、策略组和分流规则
 function main(config) {
-  const source = config || {};
-  let nodes = [];
-  try { nodes = localNodes(source); }
-  catch (error) { if (typeof console !== 'undefined') console.log(error.message); }
-  if (!nodes.length) {
-    const sources = Object.values(source['proxy-providers'] || {});
-    const sub = sources[0];
-    if (sources.length === 1 && sub && sub.type === 'http' && /^https:\/\//i.test(sub.url)) {
-      return subscribe(makeProfile(nodes, true), sub);
-    }
-    const count = Array.isArray(source) ? source.length : Array.isArray(source.proxies) ? source.proxies.length : 0;
-    if (typeof console !== 'undefined') {
-      console.log(`覆写未读取到节点：proxies=${count}, proxy-providers=${sources.length}`);
-    }
+  const source = Array.isArray(config) ? { proxies: config } : config;
+  if (!source || typeof source !== 'object') throw new Error('覆写输入必须是订阅配置对象');
+  const nodes = source.proxies || [];
+  const providers = source['proxy-providers'] || {};
+  if (!Array.isArray(nodes) || typeof providers !== 'object' || Array.isArray(providers)) {
+    throw new Error('订阅格式不正确：proxies 应为数组，proxy-providers 应为对象');
   }
-  return makeProfile(nodes);
+  const names = Object.keys(providers);
+  if (!nodes.length && !names.length) throw new Error('覆写输入没有节点：proxies=0，proxy-providers=0，请检查订阅和覆写顺序');
+  const profile = makeProfile(nodes, names);
+  if (names.length) {
+    profile['proxy-providers'] = Object.fromEntries(Object.entries(providers).map(([name, provider]) => [name, {
+      ...provider,
+      // 未指定集合下载出口时用直连启动，已有的下载出口照常保留
+      proxy: provider.proxy || DIRECT,
+      'health-check': { ...(provider['health-check'] || {}), enable: false }
+    }]));
+  }
+  keepDependencies(source, profile);
+  if (typeof console !== 'undefined') console.log('[Mihomo Profile] 保留订阅节点=' + nodes.length + '，节点集合=' + names.length);
+  return profile;
 }
 
-function makeProfile(nodes, remote = false) {
+// 链式节点、集合下载如引用原订阅的手选组，保留必要的依赖组并隐藏
+function keepDependencies(source, profile) {
+  const originals = new Map((source['proxy-groups'] || []).map(group => [group.name, group]));
+  const groups = profile['proxy-groups'];
+  const used = new Set(groups.map(group => group.name));
+  function keep(name) {
+    if (used.has(name) || !originals.has(name)) return;
+    used.add(name);
+    const group = { ...originals.get(name), hidden: true };
+    groups.push(group);
+    for (const name of group.proxies || []) keep(name);
+  }
+  for (const node of source.proxies || []) keep(node['dialer-proxy']);
+  for (const provider of Object.values(source['proxy-providers'] || {})) {
+    keep(provider.proxy); keep(provider['dialer-proxy']);
+    if (provider.override) keep(provider.override['dialer-proxy']);
+    for (const node of provider.payload || []) keep(node['dialer-proxy']);
+  }
+}
+
+function makeProfile(nodes, providerNames = []) {
   const { rules, providers } = routing();
   return {
     // 关闭内核 IPv6 和下方的 AAAA 解析。Windows 网卡仍可能独立走 IPv6
@@ -143,7 +168,7 @@ function makeProfile(nodes, remote = false) {
       'nameserver-policy': dnsPolicy(SYSTEM_EXCEPTIONS),
       'fake-ip-filter': [...EXCEPTIONS, ...REAL_IP]
     },
-    proxies: nodes, 'proxy-groups': makeGroups(nodes, remote), rules, 'rule-providers': providers
+    proxies: nodes, 'proxy-groups': makeGroups(nodes, providerNames), rules, 'rule-providers': providers
   };
 }
 
@@ -182,7 +207,8 @@ function routing() {
 
 // 手选组
 // 国际AI、APNs 等是策略组：各自选择地区手选组；地区手选组选择线路，同一地区组由引用它的策略组共用
-function makeGroups(nodes, remote, message) {
+function makeGroups(nodes, providerNames) {
+  const remote = providerNames.length > 0;
   const group = (name, key, options) => ({
     name, type: 'select', 'empty-fallback': STOP, icon: icon(key), ...options
   });
@@ -198,7 +224,7 @@ function makeGroups(nodes, remote, message) {
   const regions = [];
   for (const row of REGIONS) {
     const [name, key] = row;
-    if (remote) regions.push(group(name, key, { use: ['订阅'], filter: areaFilter(row) }));
+    if (remote) regions.push(group(name, key, { proxies: buckets.get(name), use: providerNames, filter: '(?i)' + areaPattern(row) }));
     else if (buckets.get(name).length) regions.push(group(name, key, { proxies: buckets.get(name) }));
   }
   const names = regions.map(g => g.name);
@@ -215,80 +241,18 @@ function makeGroups(nodes, remote, message) {
     apps.push(group(name, key, { proxies, 'default-selected': first || choices[0] }));
   }
 
-  // 已展开的订阅先列地区，再列所有线路。远程订阅先列线路，避免首个地区为空卡住规则下载
-  const fallback = remote
-    ? { proxies: names, use: ['订阅'], filter: '^线路 · ' }
-    : { proxies: nodes.length ? [...names, ...nodes.map(n => n.name)] : [STOP],
-        'default-selected': nodes.length ? nodes[0].name : STOP };
+  // 所有具体线路均保留在兜底，无法识别地区的线路也可手选
+  const fallback = { proxies: [...names, ...nodes.map(node => node.name)] };
+  if (nodes.length) fallback['default-selected'] = nodes[0].name;
+  if (remote) {
+    fallback.use = providerNames;
+    // 两段正则用于排序：具体线路在前，地区在后；第二段保留所有候选
+    fallback.filter = '^(?!(?:' + names.join('|') + ')$).*' + String.fromCharCode(96) + '.*';
+  }
   return [...apps, group(OTHER, 'Locator', fallback), ...regions, ...blocks,
     group('GLOBAL', 'Rules', { hidden: true, proxies: [STOP] })];
 }
 
-// 仅有远程节点集合时，让客户端拉取节点
-function combinePattern(existing, required) {
-  const patterns = [existing, required].filter(value => typeof value === 'string' && value);
-  const insensitive = patterns.some(value => value.startsWith('(?i)'));
-  const body = patterns.map(value => value.replace(/^\(\?i\)/, '')).map(value => `(?:${value})`).join('|');
-  return (insensitive ? '(?i)' : '') + body;
-}
-
-function subscribe(profile, source) {
-  const url = source.url;
-  const host = url.split('/')[2].split('@').pop().split(':')[0].toLowerCase().replace(/\.$/, '');
-  const listed = EXCEPTIONS.includes(host) || EXCEPTIONS.includes('*.' + host.slice(host.indexOf('.') + 1));
-  if (!listed && /^[a-z0-9.-]+$/.test(host) && !/^[0-9.]+$/.test(host)) {
-    profile.dns['nameserver-policy'][host] = [LOCAL_DNS];
-  }
-  profile['proxy-providers'] = {
-    订阅: {
-      ...source,
-      type: 'http', url, interval: source.interval || UPDATE, proxy: DIRECT, 'health-check': { enable: false },
-      override: { ...(source.override || {}), 'additional-prefix': '线路 · ', 'ip-version': 'ipv4', 'skip-cert-verify': false },
-      'exclude-filter': combinePattern(source['exclude-filter'], NOTICE),
-      'exclude-type': combinePattern(source['exclude-type'], 'direct|reject|reject-drop|rejectdrop|compatible|pass|passrule|rematch|dns|tailscale|zerotier|easytier')
-    }
-  };
-  delete profile['proxy-providers'].订阅['dialer-proxy'];
-  return profile;
-}
-
-// 节点筛选
-// 跳过套餐提示、链式节点、纯 IPv6 和关闭证书校验的节点
-const NOTICE = '剩余流量|流量剩余|到期时间|下次重置|流量重置|套餐到期|官方网站|订阅更新|官网地址|^(?:expire[ds]?|traffic|剩余|到期|官网|套餐)\\s*[：: ]';
-function localNodes(config) {
-  const raw = Array.isArray(config) ? config : config.proxies;
-  const entries = Array.isArray(raw) ? raw.slice() : [];
-  const providers = config['proxy-providers'] || {};
-  for (const key of Object.keys(providers)) {
-    const p = providers[key];
-    if (!p || p.type !== 'inline' || !Array.isArray(p.payload)) continue;
-    if (p.override || p['dialer-proxy'] || p.filter || p['exclude-filter'] || p['exclude-type']) continue;
-    for (const node of p.payload) entries.push(node);
-  }
-
-  const used = new Set(), nodes = [];
-  const notice = new RegExp(NOTICE, 'i');
-  const types = ('ss ssr socks5 http vmess vless snell trojan hysteria hysteria2 tuic mieru ' +
-    'anytls ssh sudoku masque trusttunnel shadowquic gost-relay wireguard openvpn').split(' ');
-  for (const p of entries) {
-    if (!p || typeof p.name !== 'string' || !p.name.trim() || notice.test(p.name)) continue;
-    if (!types.includes(p.type) || (!p.port && !p.ports)) continue;
-    if (p['dialer-proxy'] || p['x-clash-internal'] || p['interface-name'] || p['routing-mark']) continue;
-    if (typeof p.server !== 'string' || !p.server.trim() || p.server.includes(':') || p['ip-version'] === 'ipv6') continue;
-    if (p.type === 'wireguard' && (p.ipv6 || p.peers || p['remote-dns-resolve'])) continue;
-    if (/^(true|yes|1|on)$/i.test(String(p['skip-cert-verify']))) continue;
-
-    // 统一前缀，防止节点与策略组重名
-    const baseName = '线路 · ' + p.name.trim().replace(/^线路 · /, '').replace(/[\u0000-\u001f\u007f]/g, ' ');
-    let name = baseName, duplicate = 2;
-    while (used.has(name)) name = `${baseName} (${duplicate++})`;
-    used.add(name);
-    nodes.push(Object.assign(Object.create(null), p, {
-      name, 'ip-version': 'ipv4', 'skip-cert-verify': false
-    }));
-  }
-  return nodes;
-}
 // 地区识别
 // 旗帜优先。多面旗帜和无旗中转名仅在兜底中列出，避免把入口当成出口
 const REGIONS = [
@@ -364,16 +328,7 @@ function areaPattern(row) {
   return '^(?:[^🇦-🇿]*(?:' + flags + ')[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:' + location + label + '))';
 }
 
-// 节点集合的 filter 由 Mihomo 正则引擎处理，不支持 JavaScript 的前瞻断言
-function areaFilter(row) {
-  const [, key, codes, places, airport] = row;
-  const flags = codes.split(' ').map(flag).join('|');
-  const short = SHORT_NAMES[key];
-  const tokens = (short ? airport : codes + ' ' + airport).trim().split(/\s+/).join('|');
-  const alternatives = [flags, places, `(^|[^a-z0-9])(${tokens})([^a-z0-9]|$)`];
-  if (short) alternatives.push(`^(线路 · )?(${short})([-_ ]?[0-9]+)?$`);
-  return '(?i)(' + alternatives.join('|') + ')';
-}
+
 
 const patterns = REGIONS.map(row => new RegExp(areaPattern(row), 'iu'));
 function regionFor(name) {
