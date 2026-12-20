@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 18
+# Updated: 2026/12/20
+# Rule Count: 17
 
 domain_set:
   - firebase.googleapis.com
@@ -17,7 +17,6 @@ domain_set:
   - firebaseremoteconfig.googleapis.com
 
 domain_suffix_set:
-  - crashlytics.com
   - firebase.com
   - firebase.dev
   - firebase.google.com

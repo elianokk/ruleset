@@ -1,9 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 832
+# Updated: 2026/12/20
+# Rule Count: 834
 
 host,aurora-customization-usw2.lithium.com,proxy
+host,client.wns.windows.com,proxy
 host,e122475.dscg.akamaiedge.net,proxy
 host,github-api.arkoselabs.com,proxy
 host,github-cloud.s3.amazonaws.com,proxy
@@ -156,7 +157,6 @@ host-suffix,bingsandbox.com,proxy
 host-suffix,bingstatic.com,proxy
 host-suffix,bingvisualsearch.com,proxy
 host-suffix,bingworld.com,proxy
-host-suffix,bizographics.com,proxy
 host-suffix,blazor.net,proxy
 host-suffix,blueaggrestore.com,proxy
 host-suffix,bluecloudprod.com,proxy
@@ -472,6 +472,7 @@ host-suffix,msunlimitedcloudsummit.com,proxy
 host-suffix,mymicrosoft.com,proxy
 host-suffix,myoctocat.com,proxy
 host-suffix,nextechafrica.net,proxy
+host-suffix,notify.windows.com,proxy
 host-suffix,npm.community,proxy
 host-suffix,npmjs.com,proxy
 host-suffix,npmjs.org,proxy
@@ -622,6 +623,7 @@ host-suffix,windowssearch.com,proxy
 host-suffix,windowsupdate.com,proxy
 host-suffix,winhec.com,proxy
 host-suffix,winhec.net,proxy
+host-suffix,wns.windows.com,proxy
 host-suffix,xamarin.com,proxy
 host-suffix,xbox,proxy
 host-suffix,xbox.co,proxy

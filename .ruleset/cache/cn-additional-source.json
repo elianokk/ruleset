@@ -2,10 +2,10 @@
   "declared_lines": 44611,
   "valid_unique_domains": 44611,
   "invalid_lines": 0,
-  "updated": "2026-12-15 19:00:30",
+  "updated": "2026-12-20 04:18:50",
   "invalid_preview": [],
   "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.txt",
-  "sha256": "45dded7f42ca5a3cf5fdf4be1d2d1b443e2c8a5c3bf831ae279df94ddb612f04",
-  "fetched_at": "2026-12-16T08:57:39.554884+00:00",
+  "sha256": "5f98f5721aef606ebe83e5032b5f303ed88757ac0c6e0574866e1bcba70af6de",
+  "fetched_at": "2026-12-20T14:39:30.674111+00:00",
   "mode": "fresh"
 }

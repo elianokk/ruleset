@@ -15,9 +15,9 @@ MAIN = [('AI Intl', 'AI Intl', '国际 AI 平台与开发者服务'),
         ('Banks', 'Banks', '各国和地区的知名银行服务，排除中国大陆')]
 DIRECT = [('China', 'China-Native 与 Foreign Direct 的并集'),
           ('China-Native', '大陆本土业务域名、全国 IPv4 和 IPv6 网段及本土服务地址'),
-          ('Foreign Direct', '外国企业在中国大陆运营的业务域名和已确认的服务地址')]
+          ('Foreign Direct', '外国企业在中国大陆运营的业务域名，以及国外厂商明确要求直连的服务地址')]
 DIRECT_GUIDE = ('只直连大陆本土业务和全国 IPv4、IPv6 网段时，选 **China-Native**。'
-                '还要直连外企中国区业务时，选 **China**。**Foreign Direct** 可单独订阅。')
+                '还要直连外企中国区业务和国外厂商要求直连的服务时，选 **China**。**Foreign Direct** 可单独订阅。')
 GOOGLE_GUIDE = ('**Google AI** 包含 Gemini、AI Studio、NotebookLM、DeepMind、Antigravity 和 AI Platform 等服务。\n\n'
                 '**YouTube Music** 匹配 `music.youtube.com` 和旧入口 `music.google.com`。如需单独分流，请将它放在 '
                 'YouTube、Google 和 Media Intl 前。共用的音视频地址仍由 YouTube 或后续规则匹配。')
@@ -54,6 +54,8 @@ ROUTING_ORDER = ('需要单独分流的产品放在品牌前，例如 Windows Up
                  '如需单独处理阿里云上的 GitLab 静态资源，请将 Gitlab 放在 China 前。\n\n'
                  '订阅多组规则时，建议从上往下排列。\n\n'
                  'Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细则或 Foreign Direct → 产品 → 品牌 → 业务用途 → China。')
+CLIENT_ROUTING_ORDER = ('需要单独分流的产品规则放在品牌和分类前；AI Intl 放在 Foreign Direct 前，Foreign Direct 放在 Media Intl 前；China 作为兜底。'
+                        '同时使用 Foreign Direct 与 China-Native 时，按 Foreign Direct → China-Native 排列。')
 AGGREGATES = ({n for n, _, _ in MAIN} | {n for n, _, _ in FUNCTIONAL_MAIN}
               | set(BRAND_NAMES) | {n for n, _ in DIRECT} | set(BLOCKS) | set(ROUTES) | {'Business Allow'})
 LABELS = {'Quantumult-X': 'Quantumult X'}
@@ -634,7 +636,7 @@ def client_readme(build, client):
               table(build, BRAND_NAMES,
                     descriptions=brand_descriptions(build),
                     client=client, client_page=True),
-              ROUTING_ORDER + '\n\n域名规则无法区分同一主机上的不同网页路径。', GOOGLE_GUIDE,
+              CLIENT_ROUTING_ORDER + '\n\n域名规则无法区分同一主机上的不同网页路径。', GOOGLE_GUIDE,
               '## 🧭 按业务用途',
               table(build, [name for name, _, _ in FUNCTIONAL_MAIN],
                     descriptions={name: description for name, _, description in FUNCTIONAL_MAIN},
@@ -700,12 +702,12 @@ def source_docs(build):
 
 def compatibility(build):
     lines = ['# 规则格式与匹配范围', '[返回首页](../README.md)',
-             '平台细则和汇总规则按完整域名或域名后缀匹配。pcdn、Ads 和 Telemetry 还可能使用关键词、通配符或正则表达式，各客户端支持的范围见下表。',
+             '平台细则和汇总规则按完整域名或域名后缀匹配。pcdn、Ads、Privacy 和 Telemetry 还可能使用关键词、通配符或正则表达式，各客户端支持的范围见下表。',
              '| 客户端 | 规则格式 | 拦截集合主订阅 |', '| --- | --- | --- |']
     for c, ext in CLIENTS.items():
         primary = '提供 YAML 时使用完整 YAML，其余使用 MRS' if c in {'Mihomo', 'Stash'} else ('SRS / JSON' if c == 'sing-box' else ext)
         lines.append(f'| {label(c)} | {ext}' + (' / .json' if c == 'sing-box' else '') + f' | {primary} |')
-    lines += ['Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型。客户端支持正则表达式时，构建工具会把通配符转成带锚点的正则表达式。Surge、Loon 和 Quantumult X 只接收能等价转换的通配符。Shadowrocket 使用已确认支持的通用语法。',
+    lines += ['Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型，并保留 PCDN 的关键词、通配符和正则原式；对应 MRS 只保存域名和后缀。Egern 使用独立的关键词、通配符和正则集合。sing-box 只能使用关键词和正则，因此会把通配符转换为等价正则。Surge、Loon 和 Quantumult X 只接收能等价转换的通配符；Shadowrocket 的高级域名规则能力未在本仓库固定版本中确认，缺失原式会列入报告。',
               '## 订阅迁移',
               '如果你用的是下表中的原订阅，请到对应的客户端页面复制新链接。使用 GeoSite 时，请改用表中的新分组名。',
               '| 原订阅 | 新订阅 | 新 GeoSite 分组 | 覆盖范围 |', '| --- | --- | --- | --- |',
@@ -721,7 +723,7 @@ def compatibility(build):
         report = build['blocking'][name]
         for client, info in report['client_coverage'].items():
             lines.append(f'| {name} | {label(client)} | {report["domain_rules"]:,} | {info["total"]:,} | {len(info["unrepresented"])} |')
-    lines += ['## 无法等价转换的规则', '下列原式只保存在报告里。用更宽的关键词替代会扩大拦截范围。']
+    lines += ['## 客户端无法表达的原式', '下列原式仍保留在 `.ruleset/pcdn.txt` 和对应报告中。客户端无法表达时不使用更宽的关键词替代，避免扩大拦截范围。']
     for name in BLOCKS:
         report = build['blocking'][name]
         for client, info in report['client_coverage'].items():
@@ -729,7 +731,7 @@ def compatibility(build):
                 lines += [f'<details>\n<summary>{name} · {label(client)}：{len(info["unrepresented"])} 条</summary>\n\n```text\n' + '\n'.join(info['unrepresented']) + '\n```\n\n</details>']
     lines += ['## 去重与规则顺序',
               ALLOW_GUIDE,
-              '拦截规则放在平台、品牌和直连规则前。每个拦截集合单独去重。分流文件移除已确认的拦截项，保留业务放行规则和正常使用的父域名。',
+              '拦截规则放在平台、品牌和直连规则前。每个拦截集合单独去重。Ads、pcdn 和 Privacy 的可证明命中会从普通订阅移除；Business Allow 是唯一允许保留的普通重叠。拦截源文件保持完整。',
               '客户端按配置中的先后顺序匹配。需要单独分流的产品或地区细则应排在品牌前，例如先匹配 Apple CN 和 APNs，再匹配 Apple。域名规则无法区分同一主机上的不同网页路径。',
               '关键词和正则可以覆盖很大范围。指定输入中的 `pcdn`、`mcdn`、`hcdn` 关键词会命中 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 等普通域名。构建时会排除可能误拦放行子域的关键词和模式，原式和原因见各组报告。',
               'DNS CN 和 DNS Intl 分别匹配国内和国际解析器。DoH 和 DoT 匹配已知的加密解析服务，HTTPDNS 用于拦截应用内置的解析服务。详见 [DNS 设置](../DNS/README.md)。',
@@ -793,9 +795,9 @@ def supporting_docs(build):
 
 [返回首页](../README.md)
 
-GitHub Actions 的主任务安排在每天北京时间 03:30，实际启动时间以运行记录为准。04:47 再检查一次。如果当天 03:30 之后启动的完整更新已经通过核验并推送到 `main`，就跳过补跑。否则重新执行完整流程。
+GitHub Actions 的主任务每天北京时间 03:30 运行，实际启动时间以运行记录为准。当天只保留这一轮完整更新；若运行失败，下一次调度或手动从 `main` 重新运行。
 
-06:17，独立的只读任务核对 `main` 上的发布记录和 GitHub 的运行结果。分支、工作流、运行编号、重试次数或结果不符时，检查会报错。三次任务都依赖 GitHub 调度，调度延迟时，告警也可能推迟。
+06:17，独立的只读任务核对 `main` 上的发布记录和 GitHub 的运行结果。它同时检查标记是否绑定到刚刚完成的发布提交；分支、工作流、运行编号、重试次数或结果不符时，检查会报错。检查依赖 GitHub 调度，调度延迟时，告警也可能推迟。
 
 只改动 `icons/` 的提交仅更新图标清单和首页数量。仅更新图标、手动跳过测试、上游下载失败后回退到旧快照，都不会写入当天的完整更新记录。
 
@@ -807,7 +809,7 @@ GitHub Actions 的主任务安排在每天北京时间 03:30，实际启动时�
 
 每次完整构建都会重算全部拦截集合，并核对公共 DNS 端点。`user_rules.yaml` 中的域名及子域同时进入 Ads 和 Business Allow，其他拦截集合排除这些域名。通过检查后，工具生成八款客户端的规则文件、GeoSite、订阅示例和 README。
 
-手动运行只可跳过单元测试和新编译文件的可选往返检查。放行、订阅内容、DNS、二进制摘要和 GeoSite 发布核验始终执行。
+手动运行与定时运行都执行完整校验。放行、订阅内容、DNS、编译往返、二进制摘要和 GeoSite 发布核验始终执行。
 
 ### GeoSite 来源与差异复核
 
@@ -902,7 +904,7 @@ GitHub Actions 能访问某个域名，无法说明大陆网络也能直连。�
     example.append('# 以下两项可选。启用后，匹配的站点或 STUN 服务器将看到直连出口地址。')
     for name in ROUTES:
         example.append(f'# {raw}/Quantumult-X/{name}.list, tag={name}, force-policy=direct, update-interval=86400')
-    for name in ('DNS CN', 'APNs', 'Foreign Direct'):
+    for name in ('DNS CN', 'APNs'):
         example.append(f'{raw}/Quantumult-X/{quote(name, safe="")}.list, tag={name}, force-policy=direct, update-interval=86400')
     example.append('# 如需直连混元国内接口或文心一言，取消对应行的注释，保留订阅内的分流策略。')
     for name in ('Tencent Hunyuan', 'Baidu AI'):
@@ -912,6 +914,8 @@ GitHub Actions 能访问某个域名，无法说明大陆网络也能直连。�
     order.remove('Media Intl')
     order.insert(order.index('News-Intl'), 'Media Intl')
     for name in order:
+        if name == 'Media Intl':
+            example.append(f'{raw}/Quantumult-X/Foreign%20Direct.list, tag=Foreign Direct, force-policy=direct, update-interval=86400')
         example.append(f'{raw}/Quantumult-X/{quote(name, safe="")}.list, tag={name}, force-policy=proxy, update-interval=86400')
     example.append(f'{raw}/Quantumult-X/China.list, tag=China, force-policy=direct, update-interval=86400')
     example += ['', '# 只直连本土业务和全国网段时，停用 Foreign Direct 和 China，启用下方 China-Native。',

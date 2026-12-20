@@ -97,16 +97,17 @@ def prepare_all(rows, feeds, *, business_domains=None, source=None):
     source = source or Source(STATE / 'cache' / 'v2fly' / 'data')
     if source.errors:
         raise BuildError('Cannot extract blocking attributes from a source with parse errors')
-    records, agh = collect(source, TYPE_MAP)
+    records, agh, shared_exclusions = collect(source, TYPE_MAP)
     groups = {name: Rules('\n'.join(f'{k},{v}' for k, v in sorted(items)))
               for name, items in records.items() if name not in {'pcdn', 'Privacy'}}
     groups['pcdn'] = load()
-    metadata = {'agh': agh, 'privacy_members': PRIVACY}
+    metadata = {'agh': agh, 'privacy_members': PRIVACY,
+                'Ads': {'shared_root_exclusions': shared_exclusions}}
     for name, attribute in ATTRIBUTES.items():
         tagged = [r for r in source.rules.values() if attribute in r.attrs]
-        metadata[name] = {'attribute': '@' + attribute, 'raw_records': len(tagged),
+        metadata.setdefault(name, {}).update({'attribute': '@' + attribute, 'raw_records': len(tagged),
                           'raw_types': dict(Counter(r.kind for r in tagged)),
-                          'records': [{'source': r.source, 'line': r.line, 'kind': r.kind, 'value': r.value} for r in tagged]}
+                          'records': [{'source': r.source, 'line': r.line, 'kind': r.kind, 'value': r.value} for r in tagged]})
     extra_path = STATE / 'registry' / 'ads-extra.txt'
     extra, info = parse_ads_extra(extra_path.read_text('utf-8-sig'), source_name='registry/ads-extra.txt')
     if extra:
@@ -135,9 +136,14 @@ def prepare_all(rows, feeds, *, business_domains=None, source=None):
     # and silently remove members from Privacy and Telemetry.
     for name in NAMES:
         rules = groups[name]
-        exemptions = filter_group(rules, protected)
+        # PCDN is a purpose-specific blocker whose source must remain intact.
+        # prepare() removes its overlap from ordinary routes; the explicitly
+        # protected Business Allow row is the only ordinary exception.
+        # Other blocker sets still remove protected business hosts as before.
+        exemptions = [] if name == 'pcdn' else filter_group(rules, protected)
         overlap = business_domains if name == 'Ads' else ()
-        report = prepare(rows, rules, name=name, protected=(*NAMES, NAME), overlap_suffixes=overlap)
+        report = prepare(rows, rules, name=name, protected=(*NAMES, NAME),
+                         overlap_suffixes=overlap, allow_domains=business_domains)
         write_if_changed(filtered_path(name), as_text(rules).encode())
         if overlap:
             report['business_suffixes'] = sorted(overlap)

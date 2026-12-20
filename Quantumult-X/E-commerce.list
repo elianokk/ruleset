@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 1208
+# Updated: 2026/12/20
+# Rule Count: 1219
 
 host,api-p.videomarket.jp,proxy
 host,community.ebay.cn,proxy
@@ -184,6 +184,8 @@ host-suffix,airbnb.si,proxy
 host-suffix,airbnb.tools,proxy
 host-suffix,airbnb.travel,proxy
 host-suffix,airmax360.com,proxy
+host-suffix,aliexpress-media.com,proxy
+host-suffix,aliexpress.com,proxy
 host-suffix,allkeyshop.com,proxy
 host-suffix,apiauto.ru,proxy
 host-suffix,appsonebay.net,proxy
@@ -380,7 +382,6 @@ host-suffix,ebay68.com,proxy
 host-suffix,ebaya.com,proxy
 host-suffix,ebayads.com,proxy
 host-suffix,ebayads.net,proxy
-host-suffix,ebayadvertising.com,proxy
 host-suffix,ebayanunsios.net,proxy
 host-suffix,ebayauction.com,proxy
 host-suffix,ebayaustralia.com,proxy
@@ -553,6 +554,8 @@ host-suffix,glitchprod.com,proxy
 host-suffix,glitchproductions.store,proxy
 host-suffix,goldnikeclub.com,proxy
 host-suffix,gonike.com,proxy
+host-suffix,goq.co.jp,proxy
+host-suffix,goqsystem.com,proxy
 host-suffix,gscanada.info,proxy
 host-suffix,gsccdn.com,proxy
 host-suffix,gslink.us,proxy
@@ -686,6 +689,7 @@ host-suffix,kijji.ca,proxy
 host-suffix,kijjiji.ca,proxy
 host-suffix,kinguin.net,proxy
 host-suffix,kobo.com,proxy
+host-suffix,lazada.com,proxy
 host-suffix,letsmoveforabetterworld.com,proxy
 host-suffix,liketwice.com,proxy
 host-suffix,listinganalytics.net,proxy
@@ -1131,7 +1135,14 @@ host-suffix,weldberric.ru,proxy
 host-suffix,wellberes.ru,proxy
 host-suffix,wellberies.ru,proxy
 host-suffix,wellnessinstitute.com,proxy
+host-suffix,wfm.com,proxy
 host-suffix,whisolutions.com,proxy
+host-suffix,wholecitiesfoundation.org,proxy
+host-suffix,wholefoods.com,proxy
+host-suffix,wholefoodsmarket.co.uk,proxy
+host-suffix,wholefoodsmarket.com,proxy
+host-suffix,wholekidsfoundation.org,proxy
+host-suffix,wholeplanetfoundation.org,proxy
 host-suffix,wibes.com,proxy
 host-suffix,wibes.ru,proxy
 host-suffix,widberri.ru,proxy

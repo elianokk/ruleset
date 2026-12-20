@@ -6,8 +6,8 @@
   "count": 3,
   "sha256": "cef62db765c56086d514e7d6029c438bf60bac8d4b41300eea93a4c1f6db3bd6",
   "upstream_sha256": {
-    "https://platform.claude.com/docs/en/api/ip-addresses": "5eeff24be7c358bf77eefb94e111ca6179489d4ee1f588481cc525624f42ba88"
+    "https://platform.claude.com/docs/en/api/ip-addresses": "c0d3821c23d95271c305dd68004b53532f0f7d5c164498904d6145a5bb506fbf"
   },
-  "fetched_at_utc": "2026-12-16T08:57:46.218455+00:00",
+  "fetched_at_utc": "2026-12-20T14:39:59.968328+00:00",
   "mode": "fresh"
 }

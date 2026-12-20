@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 703
+# Updated: 2026/12/20
+# Rule Count: 707
 
 host,abnamro.com,proxy
 host,ac.taishinbank.com.tw,proxy
@@ -228,6 +228,7 @@ host-suffix,cardsmobile.ru,proxy
 host-suffix,cbbank.com.mm,proxy
 host-suffix,cbi.ir,proxy
 host-suffix,cbm.com.mm,proxy
+host-suffix,ccbintl.com.hk,proxy
 host-suffix,ccbseoul.com,proxy
 host-suffix,cdn-tinkoff.ru,proxy
 host-suffix,centraluniversity.ru,proxy
@@ -242,6 +243,8 @@ host-suffix,chugokubank.co.jp,proxy
 host-suffix,cibank.ru,proxy
 host-suffix,cifra-bank.ru,proxy
 host-suffix,citibank.co.jp,proxy
+host-suffix,citics.com.hk,proxy
+host-suffix,cmbi.com.hk,proxy
 host-suffix,cmbwinglungbank.com,proxy
 host-suffix,cmrbank.ru,proxy
 host-suffix,cncbinternational.com,proxy
@@ -252,6 +255,7 @@ host-suffix,cplsb.ru,proxy
 host-suffix,credit-zenit.ru,proxy
 host-suffix,crediteurope.ru,proxy
 host-suffix,creditural.ru,proxy
+host-suffix,csci.hk,proxy
 host-suffix,cu.ru,proxy
 host-suffix,custody.ru,proxy
 host-suffix,daiichibank.co.jp,proxy

@@ -19,6 +19,7 @@
   "client_coverage": {
     "Mihomo": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "primary": "Hijacking.mrs",
       "domain_only": "Hijacking.mrs",
       "mrs_domain_rules": 2,
@@ -27,6 +28,7 @@
     },
     "Stash": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "primary": "Hijacking.mrs",
       "domain_only": "Hijacking.mrs",
       "mrs_domain_rules": 2,
@@ -35,26 +37,32 @@
     },
     "Surge": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 2
     },
     "Loon": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 2
     },
     "Quantumult-X": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 2
     },
     "Egern": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 2
     },
     "Shadowrocket": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 2
     },
     "sing-box": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 2
     }
   }

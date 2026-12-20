@@ -1,2 +1,1 @@
-DOMAIN,docs.lovable.dev
-DOMAIN,lovable.dev
+DOMAIN-SUFFIX,lovable.dev

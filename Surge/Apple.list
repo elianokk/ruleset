@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 1465
+# Updated: 2026/12/19
+# Rule Count: 1467
 
 DOMAIN,apple-relay.cloudflare.com
 DOMAIN,apple-relay.fastly-edge.com
@@ -10,6 +10,7 @@ DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
 DOMAIN,beatselectronicsllc.tt.omtrdc.net
 DOMAIN,cl2.apple.com.edgekey.net.globalredir.akadns.net
 DOMAIN,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net
+DOMAIN,identity.apple.com
 DOMAIN,images.apple.com.edgekey.net.globalredir.akadns.net
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
@@ -1344,6 +1345,7 @@ DOMAIN-SUFFIX,promonsterbeatsbydre.com
 DOMAIN-SUFFIX,prostudiobeatscybersale.com
 DOMAIN-SUFFIX,pullstring.net
 DOMAIN-SUFFIX,push-apple.com.akadns.net
+DOMAIN-SUFFIX,push.apple.com
 DOMAIN-SUFFIX,quatrowireless.com
 DOMAIN-SUFFIX,quicktime.cc
 DOMAIN-SUFFIX,quicktime.com

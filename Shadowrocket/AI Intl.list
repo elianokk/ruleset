@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 396
+# Updated: 2026/12/20
+# Rule Count: 432
 
 DOMAIN,africa-south1-aiplatform.googleapis.com
 DOMAIN,ai.byteplus.com
@@ -28,6 +28,7 @@ DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,api.baiduqianfan.ai
 DOMAIN,api.stepfun.ai
 DOMAIN,api.z.ai
+DOMAIN,apis.google.com
 DOMAIN,apple-relay.apple.com
 DOMAIN,apple-relay.cloudflare.com
 DOMAIN,apple-relay.fastly-edge.com
@@ -54,7 +55,6 @@ DOMAIN,augmentcode.com
 DOMAIN,australia-southeast1-aiplatform.googleapis.com
 DOMAIN,australia-southeast2-aiplatform.googleapis.com
 DOMAIN,bfl.ai
-DOMAIN,bolt.new
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,character.ai
 DOMAIN,chat.z.ai
@@ -63,16 +63,21 @@ DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,cn-hongkong.dashscope.aliyuncs.com
 DOMAIN,coding-intl.dashscope.aliyuncs.com
 DOMAIN,cody.dev
+DOMAIN,content-autofill.googleapis.com
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
+DOMAIN,csp.withgoogle.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,dashscope-intl.aliyuncs.com
 DOMAIN,dashscope-us.aliyuncs.com
 DOMAIN,docs.leonardo.ai
-DOMAIN,docs.lovable.dev
 DOMAIN,docs.wandb.ai
 DOMAIN,docs.z.ai
+DOMAIN,encrypted-tbn0.gstatic.com
+DOMAIN,encrypted-tbn1.gstatic.com
+DOMAIN,encrypted-tbn2.gstatic.com
+DOMAIN,encrypted-tbn3.gstatic.com
 DOMAIN,ernie-blog.cdn.bcebos.com
 DOMAIN,ernie.baidu.com
 DOMAIN,eu-aiplatform.googleapis.com
@@ -91,10 +96,13 @@ DOMAIN,europe-west6-aiplatform.googleapis.com
 DOMAIN,europe-west8-aiplatform.googleapis.com
 DOMAIN,europe-west9-aiplatform.googleapis.com
 DOMAIN,fireworks.ai
+DOMAIN,fonts.googleapis.com
+DOMAIN,fonts.gstatic.com
 DOMAIN,gemini.app.google
 DOMAIN,geminiweb-pa.clients.google.com
 DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN,genai-hatch-realtime.facebook.com
+DOMAIN,googleads.g.doubleclick.net
 DOMAIN,gspe1-ssl.ls.apple.com
 DOMAIN,hatch.ecto1.ai
 DOMAIN,hunyuan.ai.intl.tencentcloudapi.com
@@ -120,13 +128,19 @@ DOMAIN,hunyuan.sa-saopaulo.tencentcloudapi.com
 DOMAIN,hunyuan.tencentcloudapi.com
 DOMAIN,hunyuan3d.ai
 DOMAIN,hy3d.tencent.ai
+DOMAIN,i.ytimg.com
 DOMAIN,ideogram.ai
 DOMAIN,imagine.meta.com
 DOMAIN,inflection.ai
+DOMAIN,jnn-pa.googleapis.com
 DOMAIN,kling.ai
 DOMAIN,leonardo.ai
-DOMAIN,lovable.dev
+DOMAIN,lh3.google.com
+DOMAIN,lh3.googleusercontent.com
+DOMAIN,lh5.googleusercontent.com
 DOMAIN,lumalabs.ai
+DOMAIN,maps.googleapis.com
+DOMAIN,maps.gstatic.com
 DOMAIN,me-central1-aiplatform.googleapis.com
 DOMAIN,me-central2-aiplatform.googleapis.com
 DOMAIN,me-west1-aiplatform.googleapis.com
@@ -137,15 +151,19 @@ DOMAIN,northamerica-northeast1-aiplatform.googleapis.com
 DOMAIN,northamerica-northeast2-aiplatform.googleapis.com
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
+DOMAIN,ogads-pa.clients6.google.com
+DOMAIN,ogs.google.com
 DOMAIN,openai-api.arkoselabs.com
 DOMAIN,openaiapi-site.azureedge.net
 DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicom.imgix.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
+DOMAIN,optimizationguide-pa.googleapis.com
 DOMAIN,pika.art
 DOMAIN,pinecone.io
 DOMAIN,platform.stepfun.ai
+DOMAIN,play.google.com
 DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
@@ -159,12 +177,14 @@ DOMAIN,seed.bytedance.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,southamerica-east1-aiplatform.googleapis.com
 DOMAIN,southamerica-west1-aiplatform.googleapis.com
+DOMAIN,ssl.gstatic.com
 DOMAIN,stability.ai
+DOMAIN,static.doubleclick.net
+DOMAIN,streetviewpixels-pa.googleapis.com
 DOMAIN,studio.stepfun.ai
-DOMAIN,suno.ai
-DOMAIN,suno.com
 DOMAIN,support.character.ai
 DOMAIN,sydney.bing.com
+DOMAIN,td.doubleclick.net
 DOMAIN,together.ai
 DOMAIN,together.xyz
 DOMAIN,udio.com
@@ -181,15 +201,21 @@ DOMAIN,us-west2-aiplatform.googleapis.com
 DOMAIN,us-west3-aiplatform.googleapis.com
 DOMAIN,us-west4-aiplatform.googleapis.com
 DOMAIN,us-west8-aiplatform.googleapis.com
-DOMAIN,v0.app
-DOMAIN,v0.dev
+DOMAIN,waa-pa.clients6.google.com
 DOMAIN,wandb.ai
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,www.augmentcode.com
+DOMAIN,www.google-analytics.com
+DOMAIN,www.google.com
+DOMAIN,www.googleapis.com
+DOMAIN,www.googletagmanager.com
+DOMAIN,www.gstatic.com
 DOMAIN,www.pinecone.io
 DOMAIN,www.together.ai
 DOMAIN,www.udio.com
+DOMAIN,www.youtube.com
+DOMAIN,yt3.ggpht.com
 DOMAIN,z.ai
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.meta.com
@@ -212,6 +238,7 @@ DOMAIN-SUFFIX,ap-southeast-1.maas.aliyuncs.com
 DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,artificialanalysis.ai
 DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,cerebras.ai
 DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,chatbotclaude.com
@@ -322,6 +349,9 @@ DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,liveperson.net
 DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,lovable.app
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lpsnmedia.net
 DOMAIN-SUFFIX,magnific.com
@@ -354,6 +384,7 @@ DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,openclaw.ai
@@ -379,7 +410,10 @@ DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,syntx.ai
+DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,talkai.info
 DOMAIN-SUFFIX,tapnow.ai
 DOMAIN-SUFFIX,trae.ai
@@ -388,6 +422,8 @@ DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,undetectable.ai
 DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com

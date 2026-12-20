@@ -765,6 +765,9 @@
     "name": "Tencent Hunyuan Shared",
     "category": "Standalone",
     "scope": "shared",
+    "also_categories": [
+      "China-Native"
+    ],
     "hosts": [
       "hunyuan.tencentcloudapi.com"
     ],
@@ -1918,7 +1921,7 @@
     "category": "Standalone",
     "scope": "shared",
     "hosts": [
-      "www.alicloud.com"
+      "+.alicloud.com"
     ],
     "evidence": "https://www.alicloud.com/"
   },
@@ -1927,7 +1930,7 @@
     "category": "Standalone",
     "scope": "shared",
     "hosts": [
-      "www.alibabacloud.com.au"
+      "+.alibabacloud.com.au"
     ],
     "evidence": "https://www.alibabacloud.com.au/"
   },
@@ -1936,7 +1939,7 @@
     "category": "Standalone",
     "scope": "shared",
     "hosts": [
-      "www.alibabacloud.com.hk"
+      "+.alibabacloud.com.hk"
     ],
     "evidence": "https://www.alibabacloud.com.hk/"
   },
@@ -1945,7 +1948,7 @@
     "category": "Standalone",
     "scope": "shared",
     "hosts": [
-      "www.alibabacloud.com.tw"
+      "+.alibabacloud.com.tw"
     ],
     "evidence": "https://www.alibabacloud.com.tw/"
   },
@@ -1954,7 +1957,7 @@
     "category": "Standalone",
     "scope": "shared",
     "hosts": [
-      "www.alibabacloud.com.sg"
+      "+.alibabacloud.com.sg"
     ],
     "evidence": "https://www.alibabacloud.com.sg/"
   },
@@ -1963,7 +1966,7 @@
     "category": "Standalone",
     "scope": "shared",
     "hosts": [
-      "www.alibabacloud.com.my"
+      "+.alibabacloud.com.my"
     ],
     "evidence": "https://www.alibabacloud.com.my/"
   },

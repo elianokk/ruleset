@@ -6,17 +6,20 @@ import re
 from collections import Counter
 from http.client import IncompleteRead
 from urllib.error import HTTPError
+from urllib.parse import urlparse
 
-from build import CACHE, BUSINESS_CATALOG, BuildError, write_if_changed
+from build import CACHE, BUSINESS_CATALOG, BuildError, STATE, write_if_changed
 from geo_wire import attribute_key, decode
 
 REPO = 'Loyalsoldier/v2ray-rules-dat'
 LATEST = f'https://api.github.com/repos/{REPO}/releases/latest'
 DIRECTORY = CACHE / 'loyalsoldier-geosite'
+RELEASE_MIGRATIONS = json.loads((STATE / 'registry' / 'geosite-release-migrations.json').read_text('utf-8'))
 MINIMUM = {'CN': 80000, 'CATEGORY-ADS-ALL': 150000, 'GFW': 3000,
            'GEOLOCATION-!CN': 20000, 'CATEGORY-AI-!CN': 150}
 BRANDS = {item['name'].replace(' ', '-').upper(): item['source_tag'].upper() for item in BUSINESS_CATALOG['brands']}
 MAX_BYTES = 32_000_000
+FLOORS = {'groups': 1200, 'unique_records_by_group': 400000, **MINIMUM}
 
 
 def release_url(tag):
@@ -25,20 +28,40 @@ def release_url(tag):
     return f'https://github.com/{REPO}/releases/download/{tag}/geosite.dat'
 
 
-def validate(groups, previous=None):
+def release_transition(previous, release_tag):
+    if not previous or not previous.get('tag') or not release_tag:
+        return None
+    item = next((item for item in RELEASE_MIGRATIONS.get('transitions', [])
+                 if item.get('from_tag') == previous['tag'] and item.get('to_tag') == release_tag), None)
+    if item is None:
+        return None
+    evidence = item.get('evidence')
+    if (not re.fullmatch(r'[0-9a-f]{40}', item.get('source_commit', ''))
+            or not item.get('reason', '').strip() or not item.get('impact', '').strip()
+            or not isinstance(evidence, list) or not evidence
+            or any(urlparse(url).scheme != 'https' or not urlparse(url).hostname for url in evidence)
+            or not isinstance(item.get('brands'), dict)):
+        raise BuildError(f'Invalid Loyalsoldier release transition: {item.get("id", "unknown")}')
+    return item
+
+
+def validate(groups, previous=None, release_tag=None):
     counts = {code: len(records) for code, records in groups.items()}
     attrs = Counter(attribute_key(raw) for group in groups.values() for values in group.values() for raw in values)
     metrics = {'groups': len(groups), 'unique_records_by_group': sum(counts.values()),
                **{k: counts.get(k, 0) for k in MINIMUM},
                **{'@' + k: attrs[k] for k in ('cn', '!cn', 'ads', 'telemetry')}}
-    floors = {'groups': 1200, 'unique_records_by_group': 400000, **MINIMUM}
     old = (previous or {}).get('metrics', {})
     for key, count in metrics.items():
-        if count < max(floors.get(key, 1), old.get(key, 0) * .9):
+        if count < max(FLOORS.get(key, 1), old.get(key, 0) * .9):
             raise BuildError(f'Loyalsoldier {key} incomplete or shrank unexpectedly: {old.get(key)} -> {count}')
+    transition = release_transition(previous, release_tag)
     for brand, tag in BRANDS.items():
         before = (previous or {}).get('inventory', {}).get(tag, 0)
-        if before and counts.get(tag, 0) < before * .9:
+        after = counts.get(tag, 0)
+        allowed = (transition or {}).get('brands', {}).get(tag)
+        if (before and after < before * .9
+                and not (allowed and allowed.get('from') == before and allowed.get('to') == after)):
             raise BuildError(f'Loyalsoldier {brand} shrank unexpectedly: {before} -> {counts.get(tag, 0)}')
     return metrics, dict(sorted(counts.items()))
 
@@ -93,17 +116,22 @@ def sync(fetch, directory=DIRECTORY):
         _, lock = snapshot(directory)
         return {'mode': 'verified-cache', 'tag': lock['tag'], 'error': type(exc).__name__}
     groups = checked(data, asset['size'], sha)
-    metrics, inventory = validate(groups, old)
+    transition = release_transition(old, tag)
+    metrics, inventory = validate(groups, old, release_tag=tag)
     prior = old.get('inventory', inventory)
     changes = {'baseline': old.get('tag'), 'added': sorted(inventory.keys() - prior.keys()),
                'removed': sorted(prior.keys() - inventory.keys())}
     if tag == old.get('tag'):
         changes = old['changes']
+    transition_id = (transition or {}).get('id') or old.get('release_transition')
     lock = {'repository': REPO, 'tag': tag, 'published_at': release['published_at'], 'url': url,
             'sha256': sha, 'size': len(data), 'metrics': metrics, 'changes': changes, 'inventory': inventory}
+    if transition_id:
+        lock['release_transition'] = transition_id
     write_if_changed(cached, data)
     write_if_changed(lock_path, (json.dumps(lock, indent=2) + '\n').encode())
-    return {'mode': 'verified', 'tag': tag, 'sha256': sha, 'added_groups': len(changes['added'])}
+    return {'mode': 'verified', 'tag': tag, 'sha256': sha, 'added_groups': len(changes['added']),
+            **({'release_transition': transition_id} if transition_id else {})}
 
 
 if __name__ == '__main__':

@@ -1,13 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 44
+# Updated: 2026/12/20
+# Rule Count: 43
 
 domain_set:
   - a4e8s8k3.map2.ssl.hwcdn.net
   - f3b7q2p3.ssl.hwcdn.net
   - steambroadcast.akamaized.net
-  - steamcdn-a.akamaihd.net
   - steamcloudsweden.blob.core.windows.net
   - steamcommunity-a.akamaihd.net
   - steamcommunity-a.akamaihd.net.edgesuite.net

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 396
+# Updated: 2026/12/20
+# Rule Count: 395
 
 domain_set:
   - fbcdn-a.akamaihd.net
@@ -365,7 +365,6 @@ domain_suffix_set:
   - i.org
   - internet.org
   - klik.me
-  - liverail.com
   - liverail.tv
   - login-account.net
   - m.me

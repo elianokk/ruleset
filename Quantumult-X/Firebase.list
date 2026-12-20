@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 18
+# Updated: 2026/12/20
+# Rule Count: 17
 
 host,firebase.googleapis.com,proxy
 host,firebaseappcheck.googleapis.com,proxy
@@ -14,7 +14,6 @@ host,firebaseinappmessaging.googleapis.com,proxy
 host,firebaseinstallations.googleapis.com,proxy
 host,firebaseperusertopics-pa.googleapis.com,proxy
 host,firebaseremoteconfig.googleapis.com,proxy
-host-suffix,crashlytics.com,proxy
 host-suffix,firebase.com,proxy
 host-suffix,firebase.dev,proxy
 host-suffix,firebase.google.com,proxy

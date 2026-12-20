@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 53
+# Updated: 2026/12/20
+# Rule Count: 52
 
 domain_suffix_set:
   - acmvalidations.com
@@ -47,7 +47,6 @@ domain_suffix_set:
   - awssecworkshops.com
   - awsstatic.com
   - awsthinkbox.com
-  - awstrack.me
   - awswaf.com
   - cdkworkshop.com
   - cloudfront.com

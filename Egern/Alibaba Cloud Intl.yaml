@@ -1,13 +1,17 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 7
+# Updated: 2026/12/20
+# Rule Count: 9
 
 domain_set:
   - www.alibabacloud.com
-  - www.alibabacloud.com.au
-  - www.alibabacloud.com.hk
-  - www.alibabacloud.com.my
-  - www.alibabacloud.com.sg
-  - www.alibabacloud.com.tw
-  - www.alicloud.com
+
+domain_suffix_set:
+  - alibabacloud.co.in
+  - alibabacloud.com.au
+  - alibabacloud.com.hk
+  - alibabacloud.com.my
+  - alibabacloud.com.sg
+  - alibabacloud.com.tw
+  - alibabacloudsso.com
+  - alicloud.com

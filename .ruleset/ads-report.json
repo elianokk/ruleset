@@ -1,31 +1,51 @@
 {
-  "input_rules": 4528,
+  "input_rules": 4526,
   "input_types": {
-    "DOMAIN": 3579,
-    "DOMAIN-SUFFIX": 944,
+    "DOMAIN": 3578,
+    "DOMAIN-SUFFIX": 943,
     "DOMAIN-KEYWORD": 0,
     "DOMAIN-WILDCARD": 4,
     "DOMAIN-REGEX": 1
   },
-  "removed_from_other_rulesets": 452,
-  "affected_rulesets": 37,
+  "removed_from_other_rulesets": 294,
+  "affected_rulesets": 46,
   "removed_by_ruleset": {
     "AI Intl": {
       "exact": 6,
       "suffix": 0,
       "total": 6
     },
+    "AWS": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
     "AddThis": {
       "exact": 0,
       "suffix": 2,
       "total": 2
     },
+    "Adobe": {
+      "exact": 0,
+      "suffix": 3,
+      "total": 3
+    },
     "Alibaba": {
       "exact": 0,
-      "suffix": 2,
-      "total": 2
+      "suffix": 3,
+      "total": 3
     },
     "Aliyun": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "Amazon": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "Baidu": {
       "exact": 0,
       "suffix": 1,
       "total": 1
@@ -40,30 +60,60 @@
       "suffix": 17,
       "total": 17
     },
+    "CDN": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
     "China": {
       "exact": 0,
-      "suffix": 126,
-      "total": 126
+      "suffix": 81,
+      "total": 81
     },
     "China-Native": {
       "exact": 0,
-      "suffix": 126,
-      "total": 126
+      "suffix": 81,
+      "total": 81
     },
     "Crypto": {
       "exact": 2,
       "suffix": 0,
       "total": 2
     },
+    "Developer": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "E-commerce": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "Ebay": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
     "Facebook": {
+      "exact": 0,
+      "suffix": 2,
+      "total": 2
+    },
+    "Fastly": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
+    "Firebase": {
       "exact": 0,
       "suffix": 1,
       "total": 1
     },
     "Google": {
       "exact": 5,
-      "suffix": 0,
-      "total": 5
+      "suffix": 3,
+      "total": 8
     },
     "Kuaishou": {
       "exact": 0,
@@ -75,12 +125,22 @@
       "suffix": 1,
       "total": 1
     },
+    "LinkedIn": {
+      "exact": 0,
+      "suffix": 1,
+      "total": 1
+    },
     "Media Intl": {
       "exact": 4,
       "suffix": 1,
       "total": 5
     },
     "Meta": {
+      "exact": 0,
+      "suffix": 2,
+      "total": 2
+    },
+    "Microsoft": {
       "exact": 0,
       "suffix": 1,
       "total": 1
@@ -110,20 +170,10 @@
       "suffix": 1,
       "total": 1
     },
-    "QQ": {
-      "exact": 0,
-      "suffix": 43,
-      "total": 43
-    },
     "RedotPay": {
       "exact": 0,
       "suffix": 1,
       "total": 1
-    },
-    "Sina": {
-      "exact": 0,
-      "suffix": 4,
-      "total": 4
     },
     "Snapchat": {
       "exact": 0,
@@ -132,13 +182,13 @@
     },
     "Social Intl": {
       "exact": 0,
-      "suffix": 3,
-      "total": 3
+      "suffix": 5,
+      "total": 5
     },
     "Tencent": {
       "exact": 0,
-      "suffix": 47,
-      "total": 47
+      "suffix": 5,
+      "total": 5
     },
     "Tencent Cloud": {
       "exact": 0,
@@ -151,11 +201,6 @@
       "total": 4
     },
     "VK": {
-      "exact": 0,
-      "suffix": 1,
-      "total": 1
-    },
-    "Weixin": {
       "exact": 0,
       "suffix": 1,
       "total": 1
@@ -196,7 +241,7 @@
       "total": 2
     }
   },
-  "domain_rules": 4523,
+  "domain_rules": 4521,
   "empty_rulesets": [],
   "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
   "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
@@ -364,7 +409,9 @@
       "kind": "DOMAIN-SUFFIX",
       "value": "doubleclick.net",
       "protected_domains": [
-        "googleads.g.doubleclick.net"
+        "googleads.g.doubleclick.net",
+        "static.doubleclick.net",
+        "td.doubleclick.net"
       ],
       "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
@@ -394,6 +441,14 @@
     },
     {
       "kind": "DOMAIN-SUFFIX",
+      "value": "google-analytics.com",
+      "protected_domains": [
+        "www.google-analytics.com"
+      ],
+      "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
+    },
+    {
+      "kind": "DOMAIN-SUFFIX",
       "value": "googleadservices.com",
       "protected_domains": [
         "googleadservices.com"
@@ -412,7 +467,8 @@
       "kind": "DOMAIN-SUFFIX",
       "value": "googletagmanager.com",
       "protected_domains": [
-        "googletagmanager.com"
+        "googletagmanager.com",
+        "www.googletagmanager.com"
       ],
       "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
@@ -442,7 +498,10 @@
         "amazon-adsystem.com",
         "an.facebook.com",
         "analytics.tiktok.com",
+        "apis.google.com",
         "business-api.tiktok.com",
+        "content-autofill.googleapis.com",
+        "csp.withgoogle.com",
         "dns.alidns.com",
         "dns.cfiec.net",
         "dns.iqiyi.com",
@@ -456,17 +515,47 @@
         "dot.pub",
         "e.kuaishou.com",
         "e.qq.com",
+        "encrypted-tbn0.gstatic.com",
+        "encrypted-tbn1.gstatic.com",
+        "encrypted-tbn2.gstatic.com",
+        "encrypted-tbn3.gstatic.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
         "gdt.qq.com",
+        "gemini.google.com",
         "googleads.g.doubleclick.net",
         "googleadservices.com",
         "googlesyndication.com",
         "googletagmanager.com",
         "graph.instagram.com",
+        "i.ytimg.com",
+        "jnn-pa.googleapis.com",
+        "lh3.google.com",
+        "lh3.googleusercontent.com",
+        "lh5.googleusercontent.com",
+        "maps.googleapis.com",
+        "maps.gstatic.com",
         "metacubex.one",
+        "ogads-pa.clients6.google.com",
+        "ogs.google.com",
+        "optimizationguide-pa.googleapis.com",
+        "play.google.com",
         "sc-static.net",
         "sm2.doh.pub",
+        "ssl.gstatic.com",
+        "static.doubleclick.net",
+        "streetviewpixels-pa.googleapis.com",
+        "td.doubleclick.net",
         "tliveapp.com",
-        "tr.facebook.com"
+        "tr.facebook.com",
+        "waa-pa.clients6.google.com",
+        "www.google-analytics.com",
+        "www.google.com",
+        "www.googleapis.com",
+        "www.googletagmanager.com",
+        "www.gstatic.com",
+        "www.youtube.com",
+        "yt3.ggpht.com"
       ],
       "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
@@ -488,7 +577,10 @@
         "amazon-adsystem.com",
         "an.facebook.com",
         "analytics.tiktok.com",
+        "apis.google.com",
         "business-api.tiktok.com",
+        "content-autofill.googleapis.com",
+        "csp.withgoogle.com",
         "dns.alidns.com",
         "dns.cfiec.net",
         "dns.iqiyi.com",
@@ -502,17 +594,47 @@
         "dot.pub",
         "e.kuaishou.com",
         "e.qq.com",
+        "encrypted-tbn0.gstatic.com",
+        "encrypted-tbn1.gstatic.com",
+        "encrypted-tbn2.gstatic.com",
+        "encrypted-tbn3.gstatic.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
         "gdt.qq.com",
+        "gemini.google.com",
         "googleads.g.doubleclick.net",
         "googleadservices.com",
         "googlesyndication.com",
         "googletagmanager.com",
         "graph.instagram.com",
+        "i.ytimg.com",
+        "jnn-pa.googleapis.com",
+        "lh3.google.com",
+        "lh3.googleusercontent.com",
+        "lh5.googleusercontent.com",
+        "maps.googleapis.com",
+        "maps.gstatic.com",
         "metacubex.one",
+        "ogads-pa.clients6.google.com",
+        "ogs.google.com",
+        "optimizationguide-pa.googleapis.com",
+        "play.google.com",
         "sc-static.net",
         "sm2.doh.pub",
+        "ssl.gstatic.com",
+        "static.doubleclick.net",
+        "streetviewpixels-pa.googleapis.com",
+        "td.doubleclick.net",
         "tliveapp.com",
-        "tr.facebook.com"
+        "tr.facebook.com",
+        "waa-pa.clients6.google.com",
+        "www.google-analytics.com",
+        "www.google.com",
+        "www.googleapis.com",
+        "www.googletagmanager.com",
+        "www.gstatic.com",
+        "www.youtube.com",
+        "yt3.ggpht.com"
       ],
       "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
@@ -534,7 +656,10 @@
         "amazon-adsystem.com",
         "an.facebook.com",
         "analytics.tiktok.com",
+        "apis.google.com",
         "business-api.tiktok.com",
+        "content-autofill.googleapis.com",
+        "csp.withgoogle.com",
         "dns.alidns.com",
         "dns.cfiec.net",
         "dns.iqiyi.com",
@@ -548,17 +673,47 @@
         "dot.pub",
         "e.kuaishou.com",
         "e.qq.com",
+        "encrypted-tbn0.gstatic.com",
+        "encrypted-tbn1.gstatic.com",
+        "encrypted-tbn2.gstatic.com",
+        "encrypted-tbn3.gstatic.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
         "gdt.qq.com",
+        "gemini.google.com",
         "googleads.g.doubleclick.net",
         "googleadservices.com",
         "googlesyndication.com",
         "googletagmanager.com",
         "graph.instagram.com",
+        "i.ytimg.com",
+        "jnn-pa.googleapis.com",
+        "lh3.google.com",
+        "lh3.googleusercontent.com",
+        "lh5.googleusercontent.com",
+        "maps.googleapis.com",
+        "maps.gstatic.com",
         "metacubex.one",
+        "ogads-pa.clients6.google.com",
+        "ogs.google.com",
+        "optimizationguide-pa.googleapis.com",
+        "play.google.com",
         "sc-static.net",
         "sm2.doh.pub",
+        "ssl.gstatic.com",
+        "static.doubleclick.net",
+        "streetviewpixels-pa.googleapis.com",
+        "td.doubleclick.net",
         "tliveapp.com",
-        "tr.facebook.com"
+        "tr.facebook.com",
+        "waa-pa.clients6.google.com",
+        "www.google-analytics.com",
+        "www.google.com",
+        "www.googleapis.com",
+        "www.googletagmanager.com",
+        "www.gstatic.com",
+        "www.youtube.com",
+        "yt3.ggpht.com"
       ],
       "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
@@ -580,7 +735,10 @@
         "amazon-adsystem.com",
         "an.facebook.com",
         "analytics.tiktok.com",
+        "apis.google.com",
         "business-api.tiktok.com",
+        "content-autofill.googleapis.com",
+        "csp.withgoogle.com",
         "dns.alidns.com",
         "dns.cfiec.net",
         "dns.iqiyi.com",
@@ -594,17 +752,47 @@
         "dot.pub",
         "e.kuaishou.com",
         "e.qq.com",
+        "encrypted-tbn0.gstatic.com",
+        "encrypted-tbn1.gstatic.com",
+        "encrypted-tbn2.gstatic.com",
+        "encrypted-tbn3.gstatic.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
         "gdt.qq.com",
+        "gemini.google.com",
         "googleads.g.doubleclick.net",
         "googleadservices.com",
         "googlesyndication.com",
         "googletagmanager.com",
         "graph.instagram.com",
+        "i.ytimg.com",
+        "jnn-pa.googleapis.com",
+        "lh3.google.com",
+        "lh3.googleusercontent.com",
+        "lh5.googleusercontent.com",
+        "maps.googleapis.com",
+        "maps.gstatic.com",
         "metacubex.one",
+        "ogads-pa.clients6.google.com",
+        "ogs.google.com",
+        "optimizationguide-pa.googleapis.com",
+        "play.google.com",
         "sc-static.net",
         "sm2.doh.pub",
+        "ssl.gstatic.com",
+        "static.doubleclick.net",
+        "streetviewpixels-pa.googleapis.com",
+        "td.doubleclick.net",
         "tliveapp.com",
-        "tr.facebook.com"
+        "tr.facebook.com",
+        "waa-pa.clients6.google.com",
+        "www.google-analytics.com",
+        "www.google.com",
+        "www.googleapis.com",
+        "www.googletagmanager.com",
+        "www.gstatic.com",
+        "www.youtube.com",
+        "yt3.ggpht.com"
       ],
       "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
@@ -626,7 +814,10 @@
         "amazon-adsystem.com",
         "an.facebook.com",
         "analytics.tiktok.com",
+        "apis.google.com",
         "business-api.tiktok.com",
+        "content-autofill.googleapis.com",
+        "csp.withgoogle.com",
         "dns.alidns.com",
         "dns.cfiec.net",
         "dns.iqiyi.com",
@@ -640,17 +831,47 @@
         "dot.pub",
         "e.kuaishou.com",
         "e.qq.com",
+        "encrypted-tbn0.gstatic.com",
+        "encrypted-tbn1.gstatic.com",
+        "encrypted-tbn2.gstatic.com",
+        "encrypted-tbn3.gstatic.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
         "gdt.qq.com",
+        "gemini.google.com",
         "googleads.g.doubleclick.net",
         "googleadservices.com",
         "googlesyndication.com",
         "googletagmanager.com",
         "graph.instagram.com",
+        "i.ytimg.com",
+        "jnn-pa.googleapis.com",
+        "lh3.google.com",
+        "lh3.googleusercontent.com",
+        "lh5.googleusercontent.com",
+        "maps.googleapis.com",
+        "maps.gstatic.com",
         "metacubex.one",
+        "ogads-pa.clients6.google.com",
+        "ogs.google.com",
+        "optimizationguide-pa.googleapis.com",
+        "play.google.com",
         "sc-static.net",
         "sm2.doh.pub",
+        "ssl.gstatic.com",
+        "static.doubleclick.net",
+        "streetviewpixels-pa.googleapis.com",
+        "td.doubleclick.net",
         "tliveapp.com",
-        "tr.facebook.com"
+        "tr.facebook.com",
+        "waa-pa.clients6.google.com",
+        "www.google-analytics.com",
+        "www.google.com",
+        "www.googleapis.com",
+        "www.googletagmanager.com",
+        "www.gstatic.com",
+        "www.youtube.com",
+        "yt3.ggpht.com"
       ],
       "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
@@ -672,7 +893,10 @@
         "amazon-adsystem.com",
         "an.facebook.com",
         "analytics.tiktok.com",
+        "apis.google.com",
         "business-api.tiktok.com",
+        "content-autofill.googleapis.com",
+        "csp.withgoogle.com",
         "dns.alidns.com",
         "dns.cfiec.net",
         "dns.iqiyi.com",
@@ -686,17 +910,47 @@
         "dot.pub",
         "e.kuaishou.com",
         "e.qq.com",
+        "encrypted-tbn0.gstatic.com",
+        "encrypted-tbn1.gstatic.com",
+        "encrypted-tbn2.gstatic.com",
+        "encrypted-tbn3.gstatic.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
         "gdt.qq.com",
+        "gemini.google.com",
         "googleads.g.doubleclick.net",
         "googleadservices.com",
         "googlesyndication.com",
         "googletagmanager.com",
         "graph.instagram.com",
+        "i.ytimg.com",
+        "jnn-pa.googleapis.com",
+        "lh3.google.com",
+        "lh3.googleusercontent.com",
+        "lh5.googleusercontent.com",
+        "maps.googleapis.com",
+        "maps.gstatic.com",
         "metacubex.one",
+        "ogads-pa.clients6.google.com",
+        "ogs.google.com",
+        "optimizationguide-pa.googleapis.com",
+        "play.google.com",
         "sc-static.net",
         "sm2.doh.pub",
+        "ssl.gstatic.com",
+        "static.doubleclick.net",
+        "streetviewpixels-pa.googleapis.com",
+        "td.doubleclick.net",
         "tliveapp.com",
-        "tr.facebook.com"
+        "tr.facebook.com",
+        "waa-pa.clients6.google.com",
+        "www.google-analytics.com",
+        "www.google.com",
+        "www.googleapis.com",
+        "www.googletagmanager.com",
+        "www.gstatic.com",
+        "www.youtube.com",
+        "yt3.ggpht.com"
       ],
       "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
@@ -718,7 +972,10 @@
         "amazon-adsystem.com",
         "an.facebook.com",
         "analytics.tiktok.com",
+        "apis.google.com",
         "business-api.tiktok.com",
+        "content-autofill.googleapis.com",
+        "csp.withgoogle.com",
         "dns.alidns.com",
         "dns.cfiec.net",
         "dns.iqiyi.com",
@@ -732,17 +989,47 @@
         "dot.pub",
         "e.kuaishou.com",
         "e.qq.com",
+        "encrypted-tbn0.gstatic.com",
+        "encrypted-tbn1.gstatic.com",
+        "encrypted-tbn2.gstatic.com",
+        "encrypted-tbn3.gstatic.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
         "gdt.qq.com",
+        "gemini.google.com",
         "googleads.g.doubleclick.net",
         "googleadservices.com",
         "googlesyndication.com",
         "googletagmanager.com",
         "graph.instagram.com",
+        "i.ytimg.com",
+        "jnn-pa.googleapis.com",
+        "lh3.google.com",
+        "lh3.googleusercontent.com",
+        "lh5.googleusercontent.com",
+        "maps.googleapis.com",
+        "maps.gstatic.com",
         "metacubex.one",
+        "ogads-pa.clients6.google.com",
+        "ogs.google.com",
+        "optimizationguide-pa.googleapis.com",
+        "play.google.com",
         "sc-static.net",
         "sm2.doh.pub",
+        "ssl.gstatic.com",
+        "static.doubleclick.net",
+        "streetviewpixels-pa.googleapis.com",
+        "td.doubleclick.net",
         "tliveapp.com",
-        "tr.facebook.com"
+        "tr.facebook.com",
+        "waa-pa.clients6.google.com",
+        "www.google-analytics.com",
+        "www.google.com",
+        "www.googleapis.com",
+        "www.googletagmanager.com",
+        "www.gstatic.com",
+        "www.youtube.com",
+        "yt3.ggpht.com"
       ],
       "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
@@ -764,7 +1051,10 @@
         "amazon-adsystem.com",
         "an.facebook.com",
         "analytics.tiktok.com",
+        "apis.google.com",
         "business-api.tiktok.com",
+        "content-autofill.googleapis.com",
+        "csp.withgoogle.com",
         "dns.alidns.com",
         "dns.cfiec.net",
         "dns.iqiyi.com",
@@ -778,17 +1068,47 @@
         "dot.pub",
         "e.kuaishou.com",
         "e.qq.com",
+        "encrypted-tbn0.gstatic.com",
+        "encrypted-tbn1.gstatic.com",
+        "encrypted-tbn2.gstatic.com",
+        "encrypted-tbn3.gstatic.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
         "gdt.qq.com",
+        "gemini.google.com",
         "googleads.g.doubleclick.net",
         "googleadservices.com",
         "googlesyndication.com",
         "googletagmanager.com",
         "graph.instagram.com",
+        "i.ytimg.com",
+        "jnn-pa.googleapis.com",
+        "lh3.google.com",
+        "lh3.googleusercontent.com",
+        "lh5.googleusercontent.com",
+        "maps.googleapis.com",
+        "maps.gstatic.com",
         "metacubex.one",
+        "ogads-pa.clients6.google.com",
+        "ogs.google.com",
+        "optimizationguide-pa.googleapis.com",
+        "play.google.com",
         "sc-static.net",
         "sm2.doh.pub",
+        "ssl.gstatic.com",
+        "static.doubleclick.net",
+        "streetviewpixels-pa.googleapis.com",
+        "td.doubleclick.net",
         "tliveapp.com",
-        "tr.facebook.com"
+        "tr.facebook.com",
+        "waa-pa.clients6.google.com",
+        "www.google-analytics.com",
+        "www.google.com",
+        "www.googleapis.com",
+        "www.googletagmanager.com",
+        "www.gstatic.com",
+        "www.youtube.com",
+        "yt3.ggpht.com"
       ],
       "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
@@ -810,7 +1130,10 @@
         "amazon-adsystem.com",
         "an.facebook.com",
         "analytics.tiktok.com",
+        "apis.google.com",
         "business-api.tiktok.com",
+        "content-autofill.googleapis.com",
+        "csp.withgoogle.com",
         "dns.alidns.com",
         "dns.cfiec.net",
         "dns.iqiyi.com",
@@ -824,17 +1147,47 @@
         "dot.pub",
         "e.kuaishou.com",
         "e.qq.com",
+        "encrypted-tbn0.gstatic.com",
+        "encrypted-tbn1.gstatic.com",
+        "encrypted-tbn2.gstatic.com",
+        "encrypted-tbn3.gstatic.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
         "gdt.qq.com",
+        "gemini.google.com",
         "googleads.g.doubleclick.net",
         "googleadservices.com",
         "googlesyndication.com",
         "googletagmanager.com",
         "graph.instagram.com",
+        "i.ytimg.com",
+        "jnn-pa.googleapis.com",
+        "lh3.google.com",
+        "lh3.googleusercontent.com",
+        "lh5.googleusercontent.com",
+        "maps.googleapis.com",
+        "maps.gstatic.com",
         "metacubex.one",
+        "ogads-pa.clients6.google.com",
+        "ogs.google.com",
+        "optimizationguide-pa.googleapis.com",
+        "play.google.com",
         "sc-static.net",
         "sm2.doh.pub",
+        "ssl.gstatic.com",
+        "static.doubleclick.net",
+        "streetviewpixels-pa.googleapis.com",
+        "td.doubleclick.net",
         "tliveapp.com",
-        "tr.facebook.com"
+        "tr.facebook.com",
+        "waa-pa.clients6.google.com",
+        "www.google-analytics.com",
+        "www.google.com",
+        "www.googleapis.com",
+        "www.googletagmanager.com",
+        "www.gstatic.com",
+        "www.youtube.com",
+        "yt3.ggpht.com"
       ],
       "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
@@ -856,7 +1209,10 @@
         "amazon-adsystem.com",
         "an.facebook.com",
         "analytics.tiktok.com",
+        "apis.google.com",
         "business-api.tiktok.com",
+        "content-autofill.googleapis.com",
+        "csp.withgoogle.com",
         "dns.alidns.com",
         "dns.cfiec.net",
         "dns.iqiyi.com",
@@ -870,17 +1226,47 @@
         "dot.pub",
         "e.kuaishou.com",
         "e.qq.com",
+        "encrypted-tbn0.gstatic.com",
+        "encrypted-tbn1.gstatic.com",
+        "encrypted-tbn2.gstatic.com",
+        "encrypted-tbn3.gstatic.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
         "gdt.qq.com",
+        "gemini.google.com",
         "googleads.g.doubleclick.net",
         "googleadservices.com",
         "googlesyndication.com",
         "googletagmanager.com",
         "graph.instagram.com",
+        "i.ytimg.com",
+        "jnn-pa.googleapis.com",
+        "lh3.google.com",
+        "lh3.googleusercontent.com",
+        "lh5.googleusercontent.com",
+        "maps.googleapis.com",
+        "maps.gstatic.com",
         "metacubex.one",
+        "ogads-pa.clients6.google.com",
+        "ogs.google.com",
+        "optimizationguide-pa.googleapis.com",
+        "play.google.com",
         "sc-static.net",
         "sm2.doh.pub",
+        "ssl.gstatic.com",
+        "static.doubleclick.net",
+        "streetviewpixels-pa.googleapis.com",
+        "td.doubleclick.net",
         "tliveapp.com",
-        "tr.facebook.com"
+        "tr.facebook.com",
+        "waa-pa.clients6.google.com",
+        "www.google-analytics.com",
+        "www.google.com",
+        "www.googleapis.com",
+        "www.googletagmanager.com",
+        "www.gstatic.com",
+        "www.youtube.com",
+        "yt3.ggpht.com"
       ],
       "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     },
@@ -902,7 +1288,10 @@
         "amazon-adsystem.com",
         "an.facebook.com",
         "analytics.tiktok.com",
+        "apis.google.com",
         "business-api.tiktok.com",
+        "content-autofill.googleapis.com",
+        "csp.withgoogle.com",
         "dns.alidns.com",
         "dns.cfiec.net",
         "dns.iqiyi.com",
@@ -916,23 +1305,53 @@
         "dot.pub",
         "e.kuaishou.com",
         "e.qq.com",
+        "encrypted-tbn0.gstatic.com",
+        "encrypted-tbn1.gstatic.com",
+        "encrypted-tbn2.gstatic.com",
+        "encrypted-tbn3.gstatic.com",
+        "fonts.googleapis.com",
+        "fonts.gstatic.com",
         "gdt.qq.com",
+        "gemini.google.com",
         "googleads.g.doubleclick.net",
         "googleadservices.com",
         "googlesyndication.com",
         "googletagmanager.com",
         "graph.instagram.com",
+        "i.ytimg.com",
+        "jnn-pa.googleapis.com",
+        "lh3.google.com",
+        "lh3.googleusercontent.com",
+        "lh5.googleusercontent.com",
+        "maps.googleapis.com",
+        "maps.gstatic.com",
         "metacubex.one",
+        "ogads-pa.clients6.google.com",
+        "ogs.google.com",
+        "optimizationguide-pa.googleapis.com",
+        "play.google.com",
         "sc-static.net",
         "sm2.doh.pub",
+        "ssl.gstatic.com",
+        "static.doubleclick.net",
+        "streetviewpixels-pa.googleapis.com",
+        "td.doubleclick.net",
         "tliveapp.com",
-        "tr.facebook.com"
+        "tr.facebook.com",
+        "waa-pa.clients6.google.com",
+        "www.google-analytics.com",
+        "www.google.com",
+        "www.googleapis.com",
+        "www.googletagmanager.com",
+        "www.gstatic.com",
+        "www.youtube.com",
+        "yt3.ggpht.com"
       ],
       "reason": "filtered before adding Business Allow suffixes to Ads; no wider parent inferred"
     }
   ],
   "peter_lowe": {
-    "received": 3582,
+    "received": 3580,
     "held": [
       "ads.bing.com",
       "ads.linkedin.com",
@@ -949,10 +1368,10 @@
       "t.co",
       "target.microsoft.com"
     ],
-    "already_covered": 153,
+    "already_covered": 152,
     "protected": [],
-    "covered": 3568,
-    "net_new": 3415
+    "covered": 3566,
+    "net_new": 3414
   },
   "source_attribute": "@ads",
   "upstream_raw_records": 845,
@@ -964,55 +1383,59 @@
   "client_coverage": {
     "Mihomo": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "primary": "Ads.yaml",
       "domain_only": "Ads.mrs",
-      "mrs_domain_rules": 4523,
+      "mrs_domain_rules": 4521,
       "additional_rules": 5,
-      "total": 4528
+      "total": 4526
     },
     "Stash": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "primary": "Ads.yaml",
       "domain_only": "Ads.mrs",
-      "mrs_domain_rules": 4523,
+      "mrs_domain_rules": 4521,
       "additional_rules": 5,
-      "total": 4528
+      "total": 4526
     },
     "Surge": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
-      "total": 4527
+      "coverage_status": "client-limited",
+      "total": 4525
     },
     "Loon": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
-      "total": 4527
+      "coverage_status": "client-limited",
+      "total": 4525
     },
     "Quantumult-X": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
-      "total": 4527
+      "coverage_status": "client-limited",
+      "total": 4525
     },
     "Egern": {
       "unrepresented": [],
-      "total": 4528
+      "coverage_status": "complete",
+      "total": 4526
     },
     "Shadowrocket": {
       "unrepresented": [
-        "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$",
-        "DOMAIN-WILDCARD,*-ad-sign.byteimg.com",
-        "DOMAIN-WILDCARD,*-tos.pstatp.com",
-        "DOMAIN-WILDCARD,*pangolin.snssdk.com",
-        "DOMAIN-WILDCARD,*video-cn.snssdk.com"
+        "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
-      "total": 4523
+      "coverage_status": "client-limited",
+      "total": 4525
     },
     "sing-box": {
       "unrepresented": [],
-      "total": 4528
+      "coverage_status": "complete",
+      "total": 4526
     }
   }
 }

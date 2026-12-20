@@ -2,7 +2,7 @@
 
 [返回首页](../README.md)
 
-平台细则和汇总规则按完整域名或域名后缀匹配。pcdn、Ads 和 Telemetry 还可能使用关键词、通配符或正则表达式，各客户端支持的范围见下表。
+平台细则和汇总规则按完整域名或域名后缀匹配。pcdn、Ads、Privacy 和 Telemetry 还可能使用关键词、通配符或正则表达式，各客户端支持的范围见下表。
 
 | 客户端 | 规则格式 | 拦截集合主订阅 |
 | :---: | :---: | :---: |
@@ -15,7 +15,7 @@
 | Shadowrocket | .list | .list |
 | sing-box | .srs / .json | SRS / JSON |
 
-Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型。客户端支持正则表达式时，构建工具会把通配符转成带锚点的正则表达式。Surge、Loon 和 Quantumult X 只接收能等价转换的通配符。Shadowrocket 使用已确认支持的通用语法。
+Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型，并保留 PCDN 的关键词、通配符和正则原式；对应 MRS 只保存域名和后缀。Egern 使用独立的关键词、通配符和正则集合。sing-box 只能使用关键词和正则，因此会把通配符转换为等价正则。Surge、Loon 和 Quantumult X 只接收能等价转换的通配符；Shadowrocket 的高级域名规则能力未在本仓库固定版本中确认，缺失原式会列入报告。
 
 ## 订阅迁移
 
@@ -38,30 +38,30 @@ AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI
 
 | 集合 | 客户端 | 域名条数 | 主订阅总条数 | 未收录原式 |
 | :---: | :---: | :---: | :---: | :---: |
-| pcdn | Mihomo | 170 | 209 | 0 |
-| pcdn | Stash | 170 | 209 | 0 |
-| pcdn | Surge | 170 | 208 | 1 |
-| pcdn | Loon | 170 | 208 | 1 |
-| pcdn | Quantumult X | 170 | 208 | 1 |
-| pcdn | Egern | 170 | 209 | 0 |
-| pcdn | Shadowrocket | 170 | 170 | 39 |
-| pcdn | sing-box | 170 | 209 | 0 |
-| Ads | Mihomo | 4,523 | 4,528 | 0 |
-| Ads | Stash | 4,523 | 4,528 | 0 |
-| Ads | Surge | 4,523 | 4,527 | 1 |
-| Ads | Loon | 4,523 | 4,527 | 1 |
-| Ads | Quantumult X | 4,523 | 4,527 | 1 |
-| Ads | Egern | 4,523 | 4,528 | 0 |
-| Ads | Shadowrocket | 4,523 | 4,523 | 5 |
-| Ads | sing-box | 4,523 | 4,528 | 0 |
-| Trackers | Mihomo | 1,365 | 1,365 | 0 |
-| Trackers | Stash | 1,365 | 1,365 | 0 |
-| Trackers | Surge | 1,365 | 1,365 | 0 |
-| Trackers | Loon | 1,365 | 1,365 | 0 |
-| Trackers | Quantumult X | 1,365 | 1,365 | 0 |
-| Trackers | Egern | 1,365 | 1,365 | 0 |
-| Trackers | Shadowrocket | 1,365 | 1,365 | 0 |
-| Trackers | sing-box | 1,365 | 1,365 | 0 |
+| pcdn | Mihomo | 186 | 288 | 0 |
+| pcdn | Stash | 186 | 288 | 0 |
+| pcdn | Surge | 186 | 289 | 1 |
+| pcdn | Loon | 186 | 289 | 1 |
+| pcdn | Quantumult X | 186 | 289 | 1 |
+| pcdn | Egern | 186 | 288 | 0 |
+| pcdn | Shadowrocket | 186 | 289 | 1 |
+| pcdn | sing-box | 186 | 288 | 0 |
+| Ads | Mihomo | 4,521 | 4,526 | 0 |
+| Ads | Stash | 4,521 | 4,526 | 0 |
+| Ads | Surge | 4,521 | 4,525 | 1 |
+| Ads | Loon | 4,521 | 4,525 | 1 |
+| Ads | Quantumult X | 4,521 | 4,525 | 1 |
+| Ads | Egern | 4,521 | 4,526 | 0 |
+| Ads | Shadowrocket | 4,521 | 4,525 | 1 |
+| Ads | sing-box | 4,521 | 4,526 | 0 |
+| Trackers | Mihomo | 1,362 | 1,362 | 0 |
+| Trackers | Stash | 1,362 | 1,362 | 0 |
+| Trackers | Surge | 1,362 | 1,362 | 0 |
+| Trackers | Loon | 1,362 | 1,362 | 0 |
+| Trackers | Quantumult X | 1,362 | 1,362 | 0 |
+| Trackers | Egern | 1,362 | 1,362 | 0 |
+| Trackers | Shadowrocket | 1,362 | 1,362 | 0 |
+| Trackers | sing-box | 1,362 | 1,362 | 0 |
 | Analytics | Mihomo | 55 | 55 | 0 |
 | Analytics | Stash | 55 | 55 | 0 |
 | Analytics | Surge | 55 | 55 | 0 |
@@ -102,24 +102,24 @@ AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI
 | Hijacking | Egern | 2 | 2 | 0 |
 | Hijacking | Shadowrocket | 2 | 2 | 0 |
 | Hijacking | sing-box | 2 | 2 | 0 |
-| Privacy | Mihomo | 1,617 | 1,617 | 0 |
-| Privacy | Stash | 1,617 | 1,617 | 0 |
-| Privacy | Surge | 1,617 | 1,617 | 0 |
-| Privacy | Loon | 1,617 | 1,617 | 0 |
-| Privacy | Quantumult X | 1,617 | 1,617 | 0 |
-| Privacy | Egern | 1,617 | 1,617 | 0 |
-| Privacy | Shadowrocket | 1,617 | 1,617 | 0 |
-| Privacy | sing-box | 1,617 | 1,617 | 0 |
+| Privacy | Mihomo | 1,615 | 1,615 | 0 |
+| Privacy | Stash | 1,615 | 1,615 | 0 |
+| Privacy | Surge | 1,615 | 1,615 | 0 |
+| Privacy | Loon | 1,615 | 1,615 | 0 |
+| Privacy | Quantumult X | 1,615 | 1,615 | 0 |
+| Privacy | Egern | 1,615 | 1,615 | 0 |
+| Privacy | Shadowrocket | 1,615 | 1,615 | 0 |
+| Privacy | sing-box | 1,615 | 1,615 | 0 |
 
-## 无法等价转换的规则
+## 客户端无法表达的原式
 
-下列原式只保存在报告里。用更宽的关键词替代会扩大拦截范围。
+下列原式仍保留在 `.ruleset/pcdn.txt` 和对应报告中。客户端无法表达时不使用更宽的关键词替代，避免扩大拦截范围。
 
 <details>
 <summary>pcdn · Surge：1 条</summary>
 
 ```text
-DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn$
+DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn
 ```
 
 </details>
@@ -128,7 +128,7 @@ DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn$
 <summary>pcdn · Loon：1 条</summary>
 
 ```text
-DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn$
+DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn
 ```
 
 </details>
@@ -137,54 +137,16 @@ DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn$
 <summary>pcdn · Quantumult X：1 条</summary>
 
 ```text
-DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn$
+DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn
 ```
 
 </details>
 
 <details>
-<summary>pcdn · Shadowrocket：39 条</summary>
+<summary>pcdn · Shadowrocket：1 条</summary>
 
 ```text
-DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn$
-DOMAIN-WILDCARD,*-p2p-*.chat.bilibili.com
-DOMAIN-WILDCARD,*-p2p-v2.pull.yximgs.com
-DOMAIN-WILDCARD,*-p2p.pull.yximgs.com
-DOMAIN-WILDCARD,*-pcdn-*.biliapi.net
-DOMAIN-WILDCARD,*.apd-*.teg.tencent-cloud.net
-DOMAIN-WILDCARD,*.config-p2p-*.vcloud.ks-live.com
-DOMAIN-WILDCARD,*.dyp2p-*.douyucdn2.cn
-DOMAIN-WILDCARD,*.gslb.ubeethiesemo.com
-DOMAIN-WILDCARD,*.mountaintoys.cn
-DOMAIN-WILDCARD,*.p2p-punch-*.xxpkg.com
-DOMAIN-WILDCARD,*.p2p.huya.com
-DOMAIN-WILDCARD,*.p2pable-*.douyucdn.cn
-DOMAIN-WILDCARD,*.p2pchunk-*.douyucdn.cn
-DOMAIN-WILDCARD,*.p2ptun.qq.com
-DOMAIN-WILDCARD,*.pcdn.yximgs.com
-DOMAIN-WILDCARD,*.seeds*-darwin.xycdn.com
-DOMAIN-WILDCARD,*.stun*.chat.bilibili.com
-DOMAIN-WILDCARD,*.stun*.douyucdn.cn
-DOMAIN-WILDCARD,*.stun*.qvb.qcloud.com
-DOMAIN-WILDCARD,*.stun.yfp2p.net
-DOMAIN-WILDCARD,*.szbdyd.com
-DOMAIN-WILDCARD,*pcdn*.xxpkg.com
-DOMAIN-WILDCARD,?*-p2p-?*.pull.yximgs.com
-DOMAIN-WILDCARD,?*-p2p.pull.yximgs.com
-DOMAIN-WILDCARD,apd-*.teg.tencent-cloud.net
-DOMAIN-WILDCARD,config-p2p-*.vcloud.ks-live.com
-DOMAIN-WILDCARD,dyp2p-*.douyucdn.cn
-DOMAIN-WILDCARD,dyp2p-*.douyucdn2.cn
-DOMAIN-WILDCARD,p2p-*.douyucdn.cn
-DOMAIN-WILDCARD,p2p-punch-*.xxpkg.com
-DOMAIN-WILDCARD,p2pable-*.douyucdn.cn
-DOMAIN-WILDCARD,p2pchunk-*.douyucdn.cn
-DOMAIN-WILDCARD,p2plive-*.douyucdn.cn
-DOMAIN-WILDCARD,seeds*-darwin.xycdn.com
-DOMAIN-WILDCARD,stun*.chat.bilibili.com
-DOMAIN-WILDCARD,stun*.douyucdn.cn
-DOMAIN-WILDCARD,stun*.qvb.qcloud.com
-DOMAIN-WILDCARD,upos-sz-302*.bilivideo.com
+DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn
 ```
 
 </details>
@@ -217,14 +179,10 @@ DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$
 </details>
 
 <details>
-<summary>Ads · Shadowrocket：5 条</summary>
+<summary>Ads · Shadowrocket：1 条</summary>
 
 ```text
 DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$
-DOMAIN-WILDCARD,*-ad-sign.byteimg.com
-DOMAIN-WILDCARD,*-tos.pstatp.com
-DOMAIN-WILDCARD,*pangolin.snssdk.com
-DOMAIN-WILDCARD,*video-cn.snssdk.com
 ```
 
 </details>
@@ -233,7 +191,7 @@ DOMAIN-WILDCARD,*video-cn.snssdk.com
 
 **Business Allow** 是业务名单，用于保障广告主后台、支付、登录等功能正常运行。**Ads** 已包含名单中的全部域名及其子域。如果启用 Ads 后这些功能受到影响，请把 **Business Allow** 放在 **Ads** 前，按业务需要选择直连或代理。
 
-拦截规则放在平台、品牌和直连规则前。每个拦截集合单独去重。分流文件移除已确认的拦截项，保留业务放行规则和正常使用的父域名。
+拦截规则放在平台、品牌和直连规则前。每个拦截集合单独去重。Ads、pcdn 和 Privacy 的可证明命中会从普通订阅移除；Business Allow 是唯一允许保留的普通重叠。拦截源文件保持完整。
 
 客户端按配置中的先后顺序匹配。需要单独分流的产品或地区细则应排在品牌前，例如先匹配 Apple CN 和 APNs，再匹配 Apple。域名规则无法区分同一主机上的不同网页路径。
 

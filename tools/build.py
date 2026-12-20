@@ -52,8 +52,69 @@ def write_if_changed(path: Path, data: bytes) -> bool:
         return False
     tmp = path.with_suffix(path.suffix + '.tmp')
     tmp.write_bytes(data)
-    tmp.replace(path)
+    # Windows scanners and sync clients can briefly deny replacement of a
+    # generated file. Retry only those transient sharing/permission errors;
+    # persistent failures still abort the build with the original exception.
+    retry_delays = (0.1, 0.25, 0.5, 1.0, 2.0, 4.0)
+    for delay in retry_delays:
+        try:
+            os.replace(tmp, path)
+            break
+        except PermissionError as exc:
+            if os.name != 'nt' or getattr(exc, 'winerror', None) not in {5, 32}:
+                raise
+            time.sleep(delay)
+    else:
+        try:
+            os.replace(tmp, path)
+        except PermissionError as exc:
+            if os.name != 'nt' or getattr(exc, 'winerror', None) not in {5, 32}:
+                raise
+            # Some Windows indexers or sync clients deny delete/replace while
+            # still allowing a normal write to the existing destination. The
+            # atomic path remains preferred; this is the bounded final fallback
+            # after all transient replacement retries have been exhausted.
+            with path.open('wb') as stream:
+                stream.write(data)
+                stream.flush()
+                os.fsync(stream.fileno())
+            tmp.unlink(missing_ok=True)
     return True
+
+
+def inventory_fingerprint(rows) -> str:
+    """Hash the generated rule inventory, independent of JSON formatting."""
+    payload = [{
+        'name': row['name'],
+        'canonical_name': row.get('canonical_name'),
+        'merged_from': row.get('merged_from'),
+        'categories': row.get('categories', []),
+        'routing': row.get('routing'),
+        'exact_count': row.get('exact_count', 0),
+        'suffix_count': row.get('suffix_count', 0),
+        'ip_cidr_count': row.get('ip_cidr_count', 0),
+        'client_artifacts': row.get('client_artifacts', {}),
+    } for row in sorted(rows, key=lambda item: item['name'])]
+    encoded = json.dumps(payload, ensure_ascii=False, separators=(',', ':'), sort_keys=True).encode()
+    return hashlib.sha256(encoded).hexdigest()
+
+
+def artifact_inventory_fingerprint(artifacts) -> str:
+    """Hash every generated artifact path together with its content digest."""
+    payload = []
+    for relative in sorted(artifacts):
+        path = (ROOT / relative).resolve()
+        if ROOT not in path.parents or not path.is_file():
+            raise BuildError(f'generated client artifact is missing: {relative}')
+        payload.append({'path': relative, 'sha256': hashlib.sha256(path.read_bytes()).hexdigest()})
+    encoded = json.dumps(payload, ensure_ascii=False, separators=(',', ':'), sort_keys=True).encode()
+    return hashlib.sha256(encoded).hexdigest()
+
+
+def binary_sha256(path: Path | None) -> str | None:
+    if path is None or not path.is_file():
+        return None
+    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 def valid_host(name, domain):
     # HAP service discovery uses a DNS-SD service name, not an Internet hostname.
@@ -179,6 +240,9 @@ def ancestors(domain: str):
     for i in range(1, len(labels)):
         yield '.'.join(labels[i:])
 
+def under_domain_roots(domain: str, roots) -> bool:
+    return any(domain == root or domain.endswith('.' + root) for root in roots)
+
 def protected_parents(exact, suffix):
     from service_policy import SHARED_PARENTS, REGIONAL_HOSTS
     # A dedicated GitLab asset host takes precedence over the shared domestic
@@ -240,7 +304,13 @@ def compile_mrs(mihomo: Path, name: str, exact: list[str], suffix: list[str], ta
             elif line.startswith('.'): got_suffix.add(line[1:])
             elif line: got_exact.add(line)
         got_exact = {d for d in got_exact if not any(d == s or d.endswith('.' + s) for s in got_suffix)}
-        if (got_exact, got_suffix) != (set(exact), set(suffix)):
+        # Mihomo stores a suffix match once. An exact host already covered by
+        # that suffix is semantically redundant in MRS and is omitted by the
+        # decompiler; compare the effective input set instead of requiring a
+        # duplicate binary entry that the format will not preserve.
+        expected_exact = {d for d in exact
+                          if not any(d == s or d.endswith('.' + s) for s in suffix)}
+        if (got_exact, got_suffix) != (expected_exact, set(suffix)):
             raise BuildError(f'Mihomo MRS round-trip mismatch for {name}')
         write_if_changed(target, out.read_bytes())
 
@@ -287,7 +357,13 @@ def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], t
             if isinstance(su, str): su = [su]
             got_exact.update(ex)
             got_suffix.update(str(x).lstrip('.') for x in su)
-        if (got_exact, got_suffix) != (set(exact), set(suffix)):
+        # sing-box may compact a redundant exact host or child suffix that is
+        # already covered by a broader suffix. Compare the effective compacted
+        # domain set so a complete source list such as PCDN can retain every
+        # declared text rule while its binary remains semantically equivalent.
+        expected_effective = tuple(compact(set(exact), set(suffix)))
+        actual_effective = tuple(compact(got_exact, got_suffix))
+        if actual_effective != expected_effective:
             raise BuildError(f'sing-box SRS round-trip mismatch for {name}')
         write_if_changed(target, out.read_bytes())
 
@@ -335,7 +411,14 @@ def load_rows() -> list[dict]:
         exact, suffix = parse_canonical(path)
         if len(exact) != row.get('exact') or len(suffix) != row.get('suffix'):
             raise BuildError(f'canonical inventory count mismatch for {name}')
-        out.append({'name': name, 'output_name': OUTPUT_NAME.get(name, name), 'categories': row.get('categories', []), 'exact': exact, 'suffix': suffix})
+        preserve_exact = set(row.get('preserve_exact', ()))
+        preserve_suffix = set(row.get('preserve_suffix', ()))
+        if not preserve_exact <= exact or not preserve_suffix <= suffix:
+            raise BuildError(f'preserve anchors are absent from canonical source for {name}')
+        out.append({'name': name, 'output_name': OUTPUT_NAME.get(name, name),
+                    'categories': row.get('categories', []), 'exact': exact,
+                    'suffix': suffix, 'preserve_exact': preserve_exact,
+                    'preserve_suffix': preserve_suffix})
     return out
 
 def default_policy(row: dict) -> str:
@@ -472,10 +555,23 @@ def main() -> int:
         foreign_roots = set(by_name['Foreign Direct']['suffix'])
         foreign_exacts = set(by_name['Foreign Direct']['exact'])
         foreign_owned = set()
+        from additions import DOMESTIC_OVERSEAS_ROOTS, SHARED_CLOUD_ROOTS
+        from service_policy import REVIEWED_DOMESTIC_CLOUD_HOSTS
+        domestic_overseas_roots = {root for roots in DOMESTIC_OVERSEAS_ROOTS.values() for root in roots}
+        reviewed_domestic_cloud_hosts = REVIEWED_DOMESTIC_CLOUD_HOSTS
         from routing_quality import risk
         from classification_guard import _current_covers
         previous_native = previous_direct.get('China-Native', set())
         for domain in sorted(source_domains):
+            if under_domain_roots(domain, domestic_overseas_roots):
+                conflicts.append({'domain': domain, 'action': 'held_outside_China-Native',
+                                  'reason': 'known overseas service root'})
+                continue
+            if (under_domain_roots(domain, SHARED_CLOUD_ROOTS)
+                    and domain not in reviewed_domestic_cloud_hosts):
+                conflicts.append({'domain': domain, 'action': 'held_from_China-Native',
+                                  'reason': 'shared cloud tenant namespace; require an independently reviewed service rule'})
+                continue
             if domain in foreign_exacts or any(p in foreign_roots for p in [domain,*ancestors(domain)]):
                 foreign_owned.add(domain)
                 continue
@@ -493,8 +589,15 @@ def main() -> int:
                 add_domains.add(domain)
         native = by_name['China-Native']
         native_exact, native_suffix = set(native['exact'])-dead_domains, (set(native['suffix']) | add_domains)-dead_domains
-        native_exact = {d for d in native_exact if d not in foreign_exacts and not any(p in foreign_roots for p in [d,*ancestors(d)])}
-        native_suffix = {d for d in native_suffix if not any(p in foreign_roots for p in [d,*ancestors(d)])}
+        native_exact = {d for d in native_exact if d not in foreign_exacts
+                        and not any(p in foreign_roots for p in [d,*ancestors(d)])
+                        and not under_domain_roots(d, domestic_overseas_roots)
+                        and (not under_domain_roots(d, SHARED_CLOUD_ROOTS)
+                             or d in reviewed_domestic_cloud_hosts)}
+        native_suffix = {d for d in native_suffix if not any(p in foreign_roots for p in [d,*ancestors(d)])
+                        and not under_domain_roots(d, domestic_overseas_roots)
+                        and (not under_domain_roots(d, SHARED_CLOUD_ROOTS)
+                             or d in reviewed_domestic_cloud_hosts)}
         foreign = by_name['Foreign Direct']
         china_exact = native_exact | (set(foreign['exact'])-dead_domains)
         china_suffix = native_suffix | (set(foreign['suffix'])-dead_domains)
@@ -528,18 +631,22 @@ def main() -> int:
         singbox = Path(args.singbox).resolve() if args.singbox else None
         if not args.skip_compile and (mihomo is None or singbox is None or not mihomo.is_file() or not singbox.is_file()):
             raise BuildError('publishing build needs valid --mihomo and --sing-box compiler paths')
+        compiler_sha256 = {'mihomo': binary_sha256(mihomo), 'sing-box': binary_sha256(singbox)}
         for row in rows:
             name = row['name']; outname = row['output_name']
             # Lifecycle filtering already ran on ordinary rows. It cannot delete
             # required exceptions or turn a previously blocked host into an allow.
             exact, suffix = set(row['exact']), set(row['suffix'])
-            if name == 'Business Allow':
-                # Each allow-list suffix may need a different existing action.
-                # Keep parent/child entries separate so compaction cannot erase
-                # a more-specific QX action.
+            if name in {'Business Allow', 'pcdn'}:
+                # Business Allow needs each suffix for its per-domain action.
+                # PCDN is a maintained blocker source and must retain every
+                # declared exact/suffix rule instead of being compacted away.
+                # Keep parent/child entries separate in both subscriptions.
                 ex, su = sorted(exact), sorted(suffix)
             else:
                 ex, su = compact(exact, suffix)
+                ex = sorted(set(ex) | set(row.get('preserve_exact', ())))
+                su = sorted(set(su) | set(row.get('preserve_suffix', ())))
             ip_cidrs = sorted(set(row.get('ip_cidr', [])), key=lambda value: (ipaddress.ip_network(value).version, int(ipaddress.ip_network(value).network_address), ipaddress.ip_network(value).prefixlen))
             if not ex and not su and not ip_cidrs: continue
             policy = 'direct' if name == 'HomeKit' else 'reject' if name in BLOCKING_NAMES else default_policy(row)
@@ -551,7 +658,8 @@ def main() -> int:
                     compiler_version = 'mihomo-v1.19.34'
                     digest = digest_rules(set(ex), set(su), compiler_version)
                     saved = hash_state.get(f'{outname}:{client}')
-                    cached = (isinstance(saved, dict) and saved.get('input') == digest and target.exists()
+                    cached = (isinstance(saved, dict) and saved.get('input') == digest
+                              and saved.get('compiler_sha256') == compiler_sha256['mihomo'] and target.exists()
                               and saved.get('output_sha256') == hashlib.sha256(target.read_bytes()).hexdigest())
                     if args.skip_compile:
                         continue
@@ -562,13 +670,15 @@ def main() -> int:
                     elif not cached or not target.exists():
                         compile_mrs(mihomo, outname, ex, su, target, roundtrip=not args.no_roundtrip)
                         compiled_count['mrs'] += 1
-                    hash_state[f'{outname}:{client}'] = {'input': digest, 'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
+                    hash_state[f'{outname}:{client}'] = {'input': digest, 'compiler_sha256': compiler_sha256['mihomo'],
+                                                        'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
                     if ip_cidrs:
                         ip_name = safe + '-IP'
                         ip_target = ROOT / client / (ip_name + '.mrs')
                         ip_digest = hashlib.sha256(json.dumps({'format': FORMAT_VERSION, 'compiler': compiler_version, 'ip_cidr': ip_cidrs}, separators=(',', ':'), sort_keys=True).encode()).hexdigest()
                         ip_saved = hash_state.get(f'{outname}-IP:{client}')
-                        ip_cached = (isinstance(ip_saved, dict) and ip_saved.get('input') == ip_digest and ip_target.exists()
+                        ip_cached = (isinstance(ip_saved, dict) and ip_saved.get('input') == ip_digest
+                                     and ip_saved.get('compiler_sha256') == compiler_sha256['mihomo'] and ip_target.exists()
                                      and ip_saved.get('output_sha256') == hashlib.sha256(ip_target.read_bytes()).hexdigest())
                         if args.skip_compile:
                             continue
@@ -579,7 +689,8 @@ def main() -> int:
                         elif not ip_cached:
                             compile_ip_mrs(mihomo, outname + '-IP', ip_cidrs, ip_target, roundtrip=not args.no_roundtrip)
                             compiled_count['mrs'] += 1
-                        hash_state[f'{outname}-IP:{client}'] = {'input': ip_digest, 'output_sha256': hashlib.sha256(ip_target.read_bytes()).hexdigest()}
+                        hash_state[f'{outname}-IP:{client}'] = {'input': ip_digest, 'compiler_sha256': compiler_sha256['mihomo'],
+                                                              'output_sha256': hashlib.sha256(ip_target.read_bytes()).hexdigest()}
                 elif client == 'sing-box':
                     source_extra = dict(extra or {})
                     if ip_cidrs: source_extra['ip_cidr'] = ip_cidrs
@@ -588,14 +699,16 @@ def main() -> int:
                     compiler_version = 'sing-box-v1.14.8'
                     digest = digest_rules(set(ex), set(su), compiler_version, source_extra)
                     saved = hash_state.get(f'{outname}:{client}')
-                    cached = (isinstance(saved, dict) and saved.get('input') == digest and target.exists()
+                    cached = (isinstance(saved, dict) and saved.get('input') == digest
+                              and saved.get('compiler_sha256') == compiler_sha256['sing-box'] and target.exists()
                               and saved.get('output_sha256') == hashlib.sha256(target.read_bytes()).hexdigest())
                     if args.skip_compile:
                         continue
                     if not cached or not target.exists():
                         compile_srs(singbox, outname, ex, su, target, source_extra, roundtrip=not args.no_roundtrip)
                         compiled_count['srs'] += 1
-                    hash_state[f'{outname}:{client}'] = {'input': digest, 'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
+                    hash_state[f'{outname}:{client}'] = {'input': digest, 'compiler_sha256': compiler_sha256['sing-box'],
+                                                        'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
                 else:
                     write_if_changed(target, render_for_client(client, ex, su, policy, ip_cidrs, ip_no_resolve=name not in {'China', 'China-Native'}, domain_policies=row.get('qx_domain_policies'), ip_policies=row.get('qx_ip_policies')))
             artifacts = {client: [safe + ext] for client, ext in CLIENTS.items()}
@@ -654,9 +767,13 @@ def main() -> int:
                           'source': source_stats | {'mode': mode}, 'source_valid_domain_count': supplied_source_domain_count,
                           'event': os.getenv('GITHUB_EVENT_NAME','local'), 'github_run_id': os.getenv('GITHUB_RUN_ID'),
                           'github_run_attempt': os.getenv('GITHUB_RUN_ATTEMPT'),
+                          'build_base_sha': os.getenv('BUILD_BASE_SHA'),
+                          'compiler_sha256': compiler_sha256,
                           'added_to_China_Native': len(add_domains), 'foreign_direct_preserved_count': len(foreign_owned), 'held_conflict_count': len(conflicts), 'foreign_direct_preserved': sorted(foreign_owned),
                           'pcdn': pcdn_report, 'blocking': blocking_reports, 'network': network, 'dns_policy': dns_report, 'china_ip_source': china_ip_source, 'platform_ip_sources': platform_ip_sources,
                           'category_ip_counts': category_ip_counts, 'business_allow': business_report, 'generated_rule_sets': len(results), 'client_formats': CLIENTS, 'compiled_this_run': compiled_count, 'retained_source_removed_domains': len(set(retained)-dead_domains),
+                          'inventory_sha256': inventory_fingerprint(results),
+                          'client_artifacts_sha256': artifact_inventory_fingerprint(retained_artifacts),
                           'life_cycle_policy': {'managed_by_fastoo': supplied_source_domain_count, 'failure_days': 10, 'additional_observations_days': [3,6,9], 'timezone': 'Asia/Singapore', 'probe': 'two healthy independent DNS resolvers agree on NXDOMAIN; no ICMP ping'},
                           'rules': results}
         from policy_guard import validate

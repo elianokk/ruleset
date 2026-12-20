@@ -5,7 +5,7 @@
 
 host-suffix,dns.weixin.qq.com.cn,direct
 host-suffix,ad.weixin.qq.com,direct
-host-suffix,aedns.weixin.qq.com,proxy
+host-suffix,aedns.weixin.qq.com,direct
 host-suffix,googleads.g.doubleclick.net,proxy
 host-suffix,ad.toutiao.com,direct
 host-suffix,ads-api.tiktok.com,proxy

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/16
-# Rule Count: 317
+# Updated: 2026/12/20
+# Rule Count: 320
 
 host-suffix,0dayfiles.net,direct
 host-suffix,13city.org,direct
@@ -103,6 +103,7 @@ host-suffix,hdts.ru,direct
 host-suffix,hdvideo.top,direct
 host-suffix,hdwing.org,direct
 host-suffix,hellenic-hd.cc,direct
+host-suffix,hhan.club,direct
 host-suffix,hhanclub.net,direct
 host-suffix,homiehelpdesk.net,direct
 host-suffix,htpt.cc,direct
@@ -217,6 +218,7 @@ host-suffix,rocket-hd.cc,direct
 host-suffix,rousi.pro,direct
 host-suffix,rutracker.net,direct
 host-suffix,rutracker.org,direct
+host-suffix,samaritano.cc,direct
 host-suffix,sbpt.link,direct
 host-suffix,secret-cinema.pw,direct
 host-suffix,secure.torrentday.com,direct
@@ -233,6 +235,7 @@ host-suffix,sportscult.org,direct
 host-suffix,springsunday.net,direct
 host-suffix,star-space.net,direct
 host-suffix,sunnypt.top,direct
+host-suffix,superbits.cc,direct
 host-suffix,superbits.org,direct
 host-suffix,t.ceskeforum.com,direct
 host-suffix,td.findnemo.net,direct
@@ -267,6 +270,7 @@ host-suffix,ultrahd.net,direct
 host-suffix,unwalled.me,direct
 host-suffix,upload.cx,direct
 host-suffix,usefultrash.net,direct
+host-suffix,v3x.club,direct
 host-suffix,v6.nexushd.org,direct
 host-suffix,wiiii.dpdns.org,direct
 host-suffix,wintersakura.net,direct
@@ -293,12 +297,11 @@ host-suffix,www.nicept.net,direct
 host-suffix,www.okpt.net,direct
 host-suffix,www.oshen.win,direct
 host-suffix,www.pixelcove.me,direct
-host-suffix,www.ptskit.com,direct
-host-suffix,www.ptskit.org,direct
 host-suffix,www.pttime.org,direct
 host-suffix,www.qingwa.pro,direct
 host-suffix,www.qingwapt.org,direct
 host-suffix,www.skyey2.com,direct
+host-suffix,www.stageabove.top,direct
 host-suffix,www.tangpt.top,direct
 host-suffix,www.tleechreload.org,direct
 host-suffix,www.tlgetin.cc,direct

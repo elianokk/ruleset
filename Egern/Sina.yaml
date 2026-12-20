@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 26
+# Updated: 2026/12/16
+# Rule Count: 27
 
 domain_suffix_set:
   - 97973.com
@@ -25,6 +25,7 @@ domain_suffix_set:
   - wcdn.cn
   - weibo
   - weibo.cn
+  - weibo.com
   - weibo.com.cn
   - weibocdn.com
   - weibopay.com

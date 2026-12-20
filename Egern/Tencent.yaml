@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 557
+# Updated: 2026/12/20
+# Rule Count: 545
 
 domain_suffix_set:
   - 17roco.com
@@ -9,8 +9,6 @@ domain_suffix_set:
   - acctdns.com
   - acctdns.net
   - acimg.cn
-  - ad.weixin.qq.com
-  - aegis.qq.com
   - aireads.cn
   - aitransfy.com
   - alloyteam.com
@@ -107,7 +105,6 @@ domain_suffix_set:
   - doh.pub
   - dot.pub
   - dothework.cn
-  - e.qq.com
   - ectencent.cn
   - ectencent.com.cn
   - edgeone.cool
@@ -151,7 +148,6 @@ domain_suffix_set:
   - gclouddolphin.com
   - gcloudsdk.com
   - gcloudsvcs.com
-  - gdt.qq.com
   - ggoplay.com
   - ggowan.com
   - gitdrone.cn
@@ -162,7 +158,6 @@ domain_suffix_set:
   - goto-game.net.cn
   - goto-game.org
   - gotolink.net
-  - gouhuo.qq.com
   - govqcloud.com
   - gsadds.com
   - gtgres.com
@@ -192,7 +187,6 @@ domain_suffix_set:
   - itopsdk.com
   - ivweb.io
   - jrzk.net.cn
-  - kg.qq.com
   - kgimg.com
   - kglink.cn
   - koowo.cn
@@ -230,9 +224,7 @@ domain_suffix_set:
   - mszdld.com
   - mszdld.net
   - mting.info
-  - music.qq.com
   - my-imcloud.com
-  - my-qcloud.com
   - myapp.com
   - myelasticsearch.com
   - nagcloudcs.com
@@ -255,7 +247,6 @@ domain_suffix_set:
   - pubgno1.cn
   - pubgtool.com
   - qcloud-edumall.com
-  - qcloud.com
   - qcloud.la
   - qcloudapps.com
   - qcloudcdn.com
@@ -286,6 +277,7 @@ domain_suffix_set:
   - qlogo.cn
   - qpic.cn
   - qq.cn.com
+  - qq.com
   - qq.com.cn
   - qq.design
   - qq.wang
@@ -302,9 +294,7 @@ domain_suffix_set:
   - realcybertron.com
   - rmwxgame.com
   - roblox.cn
-  - roblox.qq.com
   - robloxdev.cn
-  - roco.qq.com
   - rongshuxia.com
   - rtx.com.cn
   - rumt-zh.com
@@ -437,7 +427,6 @@ domain_suffix_set:
   - tencentclb.com.cn
   - tencentcloud-aiot.com
   - tencentcloud.com
-  - tencentcloudapi.com
   - tencentcloudclub.com
   - tencentcloudcr.com
   - tencentcloudmarket.com
@@ -544,7 +533,6 @@ domain_suffix_set:
   - xs8.cn
   - xxsy.net
   - xxsypro.com
-  - y.qq.com
   - yeyousg.com
   - yidianliulan.cn
   - yidianliulan.com

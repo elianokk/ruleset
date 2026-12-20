@@ -5,6 +5,7 @@ from urllib.parse import urlparse
 
 from build import DIRECT_CATEGORIES, FUNCTIONAL_CATEGORIES, INTL_CATEGORIES, STATE, valid_host, safe_name
 from classification_guard import _current_covers
+from additions import SHARED_CLOUD_ROOTS
 
 ALLOWED_CATEGORIES = INTL_CATEGORIES | FUNCTIONAL_CATEGORIES | {'China-Native', 'Standalone'}
 ALLOWED_SCOPES = {'service', 'shared', 'international', 'mainland'}
@@ -12,8 +13,7 @@ ALLOWED_SCOPES = {'service', 'shared', 'international', 'mainland'}
 REGISTRY = STATE / 'registry'
 ENDPOINTS = json.loads((REGISTRY / 'service-endpoints.json').read_text('utf-8'))
 # Shared infrastructure needs a specific service host. Never adopt all tenants.
-SHARED_PARENTS = {'aliyuncs.com', 'tencentcloudapi.com', 'klingai.com', 'baidu.com',
-                  'baidubce.com', 'bytedance.com', 'deepseek.com', 'bcebos.com'}
+SHARED_PARENTS = {'klingai.com', 'baidu.com', 'bytedance.com', 'deepseek.com'} | SHARED_CLOUD_ROOTS
 TENANT_ROOTS = {
     'herokuapp.com', 'fly.dev', 'toolforge.org', 'wmcloud.org', 'wmflabs.org', 'vercel.app', 'now.sh',
     'pages.dev', 'workers.dev', 'r2.dev', 'trycloudflare.com', 'bitbucket.io',
@@ -21,6 +21,12 @@ TENANT_ROOTS = {
 }
 REGIONAL_HOSTS = {host.removeprefix('+.') for item in ENDPOINTS for host in item['hosts']
                   if item['scope'] in ('shared', 'international')}
+REVIEWED_DOMESTIC_CLOUD_HOSTS = {
+    host for item in ENDPOINTS
+    if item.get('scope') == 'mainland' or 'China-Native' in item.get('also_categories', [])
+    for host in item['hosts']
+    if not host.startswith('+.')
+}
 CN_PAY = 'cn-apple-pay-gateway.apple.com'
 NON_VIDEO = {'Archiveofourown', 'Copymanga', 'Deviantart', 'Fanfiction', 'Ficbook',
              'Goodreads', 'Manhuagui', 'Pixiv', 'Volmoe', 'Wallhaven', 'Webnovel'}
@@ -129,11 +135,16 @@ def route(facts, categories, statuses):
         categories['Apple Pay Intl'].add('Payments Intl')
         facts['Payments Intl'].extend(facts['Apple Pay Intl'])
     for item in ENDPOINTS:
+        also_categories = item.get('also_categories', [])
         name, group = item['name'], item['category']
         if (group not in ALLOWED_CATEGORIES or group == name or item.get('scope') not in ALLOWED_SCOPES
                 or not valid_host(name, urlparse(item['evidence']).hostname or '')
                 or not item['evidence'].startswith('https://')):
             raise ValueError(f'Invalid service or evidence: {item}')
+        if (not isinstance(also_categories, list) or any(category != 'China-Native' for category in also_categories)
+                or (also_categories and (item['scope'] != 'shared'
+                                         or any(host.startswith('+.') for host in item['hosts'])))):
+            raise ValueError(f'Invalid additional endpoint route for {name}: {also_categories}')
         if (not item.get('hosts') or safe_name(name) != name
                 or (group == 'China-Native') != (item['scope'] == 'mainland')
                 or (group == 'Standalone') != (item['scope'] == 'shared')
@@ -146,9 +157,9 @@ def route(facts, categories, statuses):
                 raise ValueError(f'Invalid endpoint: {host}')
             fact = (kind, value, {'source':'reviewed-service', 'url':item['evidence'], 'scope':item['scope']})
             facts[name].append(fact)
-            if group != 'Standalone':
-                facts[group].append(fact)
-                if group == 'China-Native':
+            for target in ([group] if group != 'Standalone' else []) + also_categories:
+                facts[target].append(fact)
+                if target == 'China-Native':
                     facts['China'].append(fact)
     check_route_categories(categories)
     # Seed's bilingual site is separate from the international ModelArk API.
@@ -184,6 +195,19 @@ def previous_publication():
 
 def check_migrations(changes, current, records, *, suffix='.canonical.txt', previous_v2fly=None):
     """Limit withdrawals to one published baseline and require coverage for each migration."""
+    def valid_retirement_evidence(value):
+        """Require a non-empty list of HTTPS pages for explicit retirements."""
+        if not isinstance(value, list) or not value:
+            return False
+        for raw in value:
+            if not isinstance(raw, str) or not raw.strip():
+                return False
+            parsed = urlparse(raw.strip())
+            if (parsed.scheme != 'https' or not parsed.hostname
+                    or parsed.username or parsed.password):
+                return False
+        return True
+
     unresolved = []
     for change in changes:
         source = change['file'].removesuffix(suffix)
@@ -201,6 +225,16 @@ def check_migrations(changes, current, records, *, suffix='.canonical.txt', prev
                     and withdrawal.get('reason', '').strip() and source in {'China-Native', 'China'}
                     and current.get(change['file']) and entry['kind'] == 'suffix'):
                 continue
+            # A broad shared-cloud parent can be retired from a named brand or
+            # regional aggregate when the audit records the reason, official
+            # evidence and impact. Specific child hosts remain eligible through
+            # their own reviewed service rules.
+            if (withdrawal and withdrawal.get('action') == 'retire'
+                    and withdrawal.get('reason', '').strip()
+                    and valid_retirement_evidence(withdrawal.get('evidence'))
+                    and withdrawal.get('impact', '').strip()
+                    and current.get(change['file']) and entry['kind'] == 'suffix'):
+                continue
             destination = policy.get('moves', {}).get(key)
             if not policy.get('reason', '').strip() or not destination or destination == source or not _current_covers(entry['kind'], entry['value'], current.get(destination + suffix, set())):
                 missing.append(entry)
@@ -211,6 +245,8 @@ def check_migrations(changes, current, records, *, suffix='.canonical.txt', prev
 # Check the output rules, including inheritance via a broader suffix. These examples
 # intentionally do not come from the input selectors they are meant to test.
 REQUIRED = {
+    'AliExpress': 'aliexpress.com aliexpress-media.com',
+    'Lazada': 'lazada.com',
     'Talkatone': 'talkatone.com tktn.at tktn.be', 'VoIP': 'talkatone.com tktn.at tktn.be',
     'Cohere': 'api.cohere.com', 'IP Check': 'ip-api.com',
     'Alibaba AI Intl': 'qwen.ai dashscope-intl.aliyuncs.com',
@@ -235,6 +271,10 @@ REQUIRED = {
     'Foreign Direct': CN_PAY, 'Apple Pay': CN_PAY, 'Apple': CN_PAY,
 }
 FORBIDDEN = {
+    'Tencent': 'qcloud.com myqcloud.com my-qcloud.com tencentcloudapi.com',
+    'Tencent Cloud': 'qcloud.com myqcloud.com my-qcloud.com tencentcloudapi.com',
+    'Baidu': 'bcebos.com baidubce.com',
+    'Alibaba Cloud': 'aliyuncs.com',
     'Tailscale': 'log.tailscale.com machine.example.ts.net',
     'AccuWeather': 'advertising.accuweather.com',
     'Setapp': 'mtga.setapp.com',
@@ -250,13 +290,19 @@ FORBIDDEN = {
     'AI Intl': ('themeforest.net envato.com zchat.z.ai bigmodel.cn yuanbao.tencent.com www.kimi.com '
                 'dashscope.aliyuncs.com minimaxi.com api.moonshot.cn qianfan.baidubce.com api.stepfun.com '
                 'www.baidu.com www.tencent.com www.bytedance.com api.deepseek.com cvm.tencentcloudapi.com '
-                'other.cdn.bcebos.com'),
+                'other.cdn.bcebos.com qcloud.com myqcloud.com my-qcloud.com tencentcloudapi.com '
+                'bcebos.com baidubce.com aliyuncs.com'),
     'News-Intl': 'tubi.tv realestate.com.au housing.com harpercollins.com paramountplus.com peacocktv.com mytvsuper.com startupschool.org',
     'Media Intl': 'chess.com steamdb.info minecraftforge.net optifine.net abcnews.com dmm.com goodreads.com pixiv.net',
     'Payments Intl': CN_PAY + ' www.nab.com.au', 'Apple Pay Intl': CN_PAY, 'Mastercard': 'www.nab.com.au',
     'Crypto': 'wiseid.com wyndlabs.ai', 'Banks': 'chime.com',
     'Finance': 'api3.branch.io cdn.branch.io graphql.datocms.com sdk.fra-01.braze.eu',
-    'China-Native': 'api.baiduqianfan.ai api.stepfun.ai kling.ai app.klingai.com api-singapore.klingai.com',
+    'China-Native': ('api.baiduqianfan.ai api.stepfun.ai kling.ai app.klingai.com api-singapore.klingai.com '
+                    'aliexpress.com aliexpress-media.com lazada.com iq.com tiktok.com tiktokv.com '
+                    'byteoversea.com didiglobal.com qcloud.com myqcloud.com my-qcloud.com '
+                    'tencentcloudapi.com bcebos.com baidubce.com aliyuncs.com dashscope-intl.aliyuncs.com '
+                    'dashscope-us.aliyuncs.com cn-hongkong.dashscope.aliyuncs.com '
+                    'coding-intl.dashscope.aliyuncs.com'),
 }
 
 
@@ -294,7 +340,7 @@ def verify_services(scopes, rows, facts, apple_cn):
             if (item['scope'] in {'mainland', 'shared'} and item['name'] not in AI_SOURCES
                     and _current_covers('exact', host, scopes['AI Intl'])):
                 raise ValueError(f'AI Intl includes a {item["scope"]} endpoint: {host}')
-            for target in (item['name'], item['category']):
+            for target in (item['name'], item['category'], *item.get('also_categories', [])):
                 output = MERGED_SOURCE_TO_OUTPUT.get(target, target)
                 if target != 'Standalone':
                     # Merged AI products and mainland sets can intentionally inherit a parent.

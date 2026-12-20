@@ -23,6 +23,10 @@ EXTRA = {
  ('Qoder', (), ('qoder.com',), 'intl'),
  ('Cloudflare AI Gateway', (), ('gateway.ai.cloudflare.com',), 'intl'),
  ],
+  'E-commerce': [
+   ('AliExpress', (), ('aliexpress.com','aliexpress-media.com'), 'all'),
+   ('Lazada', (), ('lazada.com',), 'all'),
+  ],
  'Games Intl': [
  ('HoYoverse', ('hoyoverse',), (), 'intl'),
  ('GRYPHLINE', ('hypergryph',), (), 'expat'),
@@ -118,8 +122,16 @@ NATIVE_NAMES = {
  'mihoyo-cn':'miHoYo','qcloud':'Tencent Cloud','huaweicloud':'Huawei Cloud',
  'aliyun':'Aliyun','alibabacloud':'Alibaba Cloud','lark':'Feishu',
  'feishu':'Feishu','trae':'Trae','taptap':'TapTap','kurogames':'Kuro Games',
- 'hypergryph':'Hypergryph','volcengine':'Volcengine',
+ 'hypergryph':'Hypergryph','volcengine':'Volcengine','hunantv':'Mango TV',
  'qingtingfm':'QingtingFM','unionpay':'UnionPay','wps':'WPS',
+}
+
+# Parent subscriptions collect the independently routable product bundles.
+# These memberships preserve regional routing in China-Native/Foreign Direct.
+DOMESTIC_BRAND_MEMBERS = {
+ 'Baidu': ('iQIYI',),
+ 'Weibo': ('Weibo CDN',),
+ 'DiDi': ('DiDi Global',),
 }
 
 # Merge source technical-component labels into their platform fine rule.
@@ -180,6 +192,45 @@ DOMESTIC_AI = {
 # Keep mainland Zchat separate from the international Z.ai service.
 GLOBAL_AI_ROOTS = ['z.ai']
 
+# Upstream geolocation files occasionally place overseas services in a
+# mainland company file. Keep those services available through their own
+# purpose subscription, but never let them widen China-Native or China.
+DOMESTIC_OVERSEAS_ROOTS = {
+ 'alibaba': ('aliexpress.com', 'aliexpress-media.com', 'lazada.com'),
+ 'bytedance': ('tiktok.com', 'tiktokv.com', 'byteoversea.com'),
+ 'baidu': ('iq.com',),
+ 'didi': ('didiglobal.com',),
+}
+
+# These are shared cloud namespaces. A bare parent is not a Tencent, Baidu,
+# Alibaba or AI service; specifically reviewed child hosts remain eligible.
+SHARED_CLOUD_ROOTS = {
+ 'aliyuncs.com', 'baidubce.com', 'bcebos.com',
+ 'qcloud.com', 'myqcloud.com', 'my-qcloud.com', 'tencentcloudapi.com',
+ # JD Cloud publishes several infrastructure namespaces beside jdcloud.com.
+ # They are service-provider domains, but their child hostnames can carry
+ # customer tenants and must not be treated as JD retail traffic.
+ 'isvjcloud.com', 'jcloud-cache.com', 'jcloud-cache.net', 'jcloud-cdn.com',
+ 'jcloud-live.com', 'jcloud-oss.com', 'jcloud.com', 'jcloudcache.com',
+ 'jcloudcache.net', 'jcloudcs.com', 'jclouddn.com', 'jclouddns.com',
+ 'jclouddns.net', 'jcloudec.com', 'jcloudedge.com', 'jcloudedge.net',
+ 'jcloudgslb.com', 'jcloudgslb.net', 'jcloudimg.com', 'jcloudimg.net',
+ 'jcloudlb.com', 'jcloudlb.net', 'jcloudlive.com', 'jcloudlv.com',
+ 'jcloudoss.com', 'jcloudresolve.com', 'jcloudresolve.net', 'jcloudss.com',
+ 'jcloudstatic.com', 'jcloudstatic.net', 'jcloudvideo.com', 'jcloudvideo.net',
+ 'jdcache.com', 'jdcdn.com', 'jdcloud-api.com', 'jdcloud-api.net',
+ 'jdcloud-edu.com', 'jdcloud-elite.com', 'jdcloud-elive.com',
+ 'jdcloud-livebuy.com', 'jdcloud-mail.com', 'jdcloud-openapi.com',
+ 'jdcloud-oss.com', 'jdcloud.com', 'jdcloudcache.com', 'jdcloudcache.net',
+ 'jdcloudcdn.com', 'jdcloudcdn.net', 'jdcloudcs.com', 'jdclouddns.com',
+ 'jdclouddns.net', 'jdcloudedge.com', 'jdcloudedge.net', 'jdcloudlb.com',
+ 'jdcloudlb.net', 'jdcloudlive.com', 'jdcloudlive.net', 'jdcloudresolve.com',
+ 'jdcloudresolve.net', 'jdcloudsite.com', 'jdcloudstatic.com',
+ 'jdcloudstatic.net', 'jdcloudstatus.com', 'jdcloudstatus.net',
+ 'jdcloudvideo.com', 'jdcloudvideo.net', 'jdcloudwaf.com',
+ 'jdgslb.com', 'jdgslb.net',
+}
+
 # Existing records selected for dedicated mainland businesses of foreign brands.
 # Brand nationality alone and mainland CDN reachability are never sufficient.
 FOREIGN_CN = {
@@ -214,9 +265,16 @@ DOMESTIC_INLINE_PLATFORMS = {
  'Tmall':['tmall.com','tmall.cn'],
  'Weixin':['weixin.qq.com','weixin.com','weixinbridge.com','weixin110.qq.com'],
  'QQ':['qq.com','qpic.cn','qlogo.cn'],
- 'Weibo':['weibo.cn','weibocdn.com'],
+ 'Weibo':['weibo.com','weibo.cn','weibocdn.com'],
  'China Government':['gov.cn'],
  'China Education':['edu.cn'],
+}
+
+# Reviewed mainland entry points. Overseas child rules stay independently
+# published and must precede these parents; overlap-policy.json lists each pair.
+NATIVE_PARENT_ENTRIES = {
+ 'qq.com': {'source':'tencent', 'evidence':'https://im.qq.com/'},
+ 'weibo.com': {'source':'sina', 'evidence':'https://ir.weibo.com/'},
 }
 
 

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 289
+# Updated: 2026/12/20
+# Rule Count: 286
 
 DOMAIN-SUFFIX,acctdns.com
 DOMAIN-SUFFIX,acctdns.net
@@ -108,7 +108,6 @@ DOMAIN-SUFFIX,m6.run
 DOMAIN-SUFFIX,m9.run
 DOMAIN-SUFFIX,ma.run
 DOMAIN-SUFFIX,my-imcloud.com
-DOMAIN-SUFFIX,my-qcloud.com
 DOMAIN-SUFFIX,myelasticsearch.com
 DOMAIN-SUFFIX,onexmail.com
 DOMAIN-SUFFIX,openapp.run
@@ -121,7 +120,6 @@ DOMAIN-SUFFIX,ovscdns.com
 DOMAIN-SUFFIX,ovscdns.net
 DOMAIN-SUFFIX,pn1waq.com
 DOMAIN-SUFFIX,qcloud-edumall.com
-DOMAIN-SUFFIX,qcloud.com
 DOMAIN-SUFFIX,qcloud.la
 DOMAIN-SUFFIX,qcloudapps.com
 DOMAIN-SUFFIX,qcloudcdn.com
@@ -230,7 +228,6 @@ DOMAIN-SUFFIX,tencentclb.cn
 DOMAIN-SUFFIX,tencentclb.com
 DOMAIN-SUFFIX,tencentclb.com.cn
 DOMAIN-SUFFIX,tencentcloud-aiot.com
-DOMAIN-SUFFIX,tencentcloudapi.com
 DOMAIN-SUFFIX,tencentcloudclub.com
 DOMAIN-SUFFIX,tencentcloudcr.com
 DOMAIN-SUFFIX,tencentcloudmarket.com

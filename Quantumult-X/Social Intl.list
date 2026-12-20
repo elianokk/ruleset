@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 870
+# Updated: 2026/12/20
+# Rule Count: 868
 
 host,discord-attachments-uploads-prd.storage.googleapis.com,proxy
 host,e122475.dscg.akamaiedge.net,proxy
@@ -42,7 +42,6 @@ host-suffix,atdmt2.com,proxy
 host-suffix,atlasdmt.com,proxy
 host-suffix,atlasonepoint.com,proxy
 host-suffix,bigbeans.solutions,proxy
-host-suffix,bizographics.com,proxy
 host-suffix,blogoverflow.com,proxy
 host-suffix,bookstagram.com,proxy
 host-suffix,bsky.app,proxy
@@ -528,7 +527,6 @@ host-suffix,lineshoppingseller.com,proxy
 host-suffix,linetv.tw,proxy
 host-suffix,linkedin.at,proxy
 host-suffix,linkedin.com,proxy
-host-suffix,liverail.com,proxy
 host-suffix,liverail.tv,proxy
 host-suffix,lnkd.in,proxy
 host-suffix,lnstagram-help.com,proxy

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 1465
+# Updated: 2026/12/19
+# Rule Count: 1467
 
 host,apple-relay.cloudflare.com,proxy
 host,apple-relay.fastly-edge.com,proxy
@@ -10,6 +10,7 @@ host,appleworldwidedeveloper.sc.omtrdc.net,proxy
 host,beatselectronicsllc.tt.omtrdc.net,proxy
 host,cl2.apple.com.edgekey.net.globalredir.akadns.net,proxy
 host,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net,proxy
+host,identity.apple.com,proxy
 host,images.apple.com.edgekey.net.globalredir.akadns.net,proxy
 host,notary-submissions-prod.s3-accelerate.amazonaws.com,proxy
 host,notary-submissions-prod.s3.us-west-2.amazonaws.com,proxy
@@ -1344,6 +1345,7 @@ host-suffix,promonsterbeatsbydre.com,proxy
 host-suffix,prostudiobeatscybersale.com,proxy
 host-suffix,pullstring.net,proxy
 host-suffix,push-apple.com.akadns.net,proxy
+host-suffix,push.apple.com,proxy
 host-suffix,quatrowireless.com,proxy
 host-suffix,quicktime.cc,proxy
 host-suffix,quicktime.com,proxy

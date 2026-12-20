@@ -1,10 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 122
+# Updated: 2026/12/20
+# Rule Count: 119
 
 host-suffix,10xfotolia.com,proxy
-host-suffix,2o7.net,proxy
 host-suffix,acrobat.com,proxy
 host-suffix,adbecrsl.com,proxy
 host-suffix,adobe-aemassets-value.com,proxy
@@ -107,8 +106,6 @@ host-suffix,mktorest.com,proxy
 host-suffix,mktroute.com,proxy
 host-suffix,mobilemarketo.com,proxy
 host-suffix,motolia.com,proxy
-host-suffix,omniture.com,proxy
-host-suffix,omtrdc.net,proxy
 host-suffix,pdf.new,proxy
 host-suffix,photolia.net,proxy
 host-suffix,photoshop.com,proxy

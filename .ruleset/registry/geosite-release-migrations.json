@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "transitions": [
+    {
+      "id": "202612152204-to-202612182203-official-dlc-builder",
+      "from_tag": "202612152204",
+      "to_tag": "202612182203",
+      "source_commit": "f2a44bc22869f5f62b2d66276c52459118826725",
+      "reason": "Loyalsoldier switched the official build from Loyalsoldier/domain-list-custom to the v2fly/domain-list-community CLI. The release intentionally drops custom-only entries from brand groups.",
+      "impact": "GeoSite no longer carries those custom-only upstream entries, while the repository's Google and Adobe brand rules retain the verified domains independently.",
+      "evidence": [
+        "https://github.com/Loyalsoldier/v2ray-rules-dat/commit/f2a44bc22869f5f62b2d66276c52459118826725",
+        "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/tag/202612182203"
+      ],
+      "brands": {
+        "ADOBE": {
+          "from": 260,
+          "to": 129
+        },
+        "GOOGLE": {
+          "from": 1090,
+          "to": 970
+        }
+      }
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 1
+# Updated: 2026/12/19
+# Rule Count: 2
 
+DOMAIN,accounts.youtube.com
 DOMAIN-SUFFIX,accounts.google.com

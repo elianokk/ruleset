@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 113
+# Updated: 2026/12/20
+# Rule Count: 146
 
 host,africa-south1-aiplatform.googleapis.com,proxy
 host,ai.google,proxy
@@ -20,6 +20,7 @@ host,alkalimakersuiteapplets.pa.clients6.google.com,proxy
 host,antigravity-pa.googleapis.com,proxy
 host,antigravity.googleapis.com,proxy
 host,antigravity.static.usercontent.goog,proxy
+host,apis.google.com,proxy
 host,appsgenaiserver-pa.clients.google.com,proxy
 host,appsgenaiserver-pa.clients6.google.com,proxy
 host,appsgenaiserver-pa.googleapis.com,proxy
@@ -37,7 +38,13 @@ host,australia-southeast1-aiplatform.googleapis.com,proxy
 host,australia-southeast2-aiplatform.googleapis.com,proxy
 host,cloudaicompanion.googleapis.com,proxy
 host,cloudcode-pa.googleapis.com,proxy
+host,content-autofill.googleapis.com,proxy
+host,csp.withgoogle.com,proxy
 host,daily-cloudcode-pa.googleapis.com,proxy
+host,encrypted-tbn0.gstatic.com,proxy
+host,encrypted-tbn1.gstatic.com,proxy
+host,encrypted-tbn2.gstatic.com,proxy
+host,encrypted-tbn3.gstatic.com,proxy
 host,eu-aiplatform.googleapis.com,proxy
 host,europe-central2-aiplatform.googleapis.com,proxy
 host,europe-north1-aiplatform.googleapis.com,proxy
@@ -53,9 +60,19 @@ host,europe-west4-aiplatform.googleapis.com,proxy
 host,europe-west6-aiplatform.googleapis.com,proxy
 host,europe-west8-aiplatform.googleapis.com,proxy
 host,europe-west9-aiplatform.googleapis.com,proxy
+host,fonts.googleapis.com,proxy
+host,fonts.gstatic.com,proxy
 host,gemini.app.google,proxy
 host,geminiweb-pa.clients.google.com,proxy
 host,geminiweb-pa.clients6.google.com,proxy
+host,googleads.g.doubleclick.net,proxy
+host,i.ytimg.com,proxy
+host,jnn-pa.googleapis.com,proxy
+host,lh3.google.com,proxy
+host,lh3.googleusercontent.com,proxy
+host,lh5.googleusercontent.com,proxy
+host,maps.googleapis.com,proxy
+host,maps.gstatic.com,proxy
 host,me-central1-aiplatform.googleapis.com,proxy
 host,me-central2-aiplatform.googleapis.com,proxy
 host,me-west1-aiplatform.googleapis.com,proxy
@@ -63,8 +80,16 @@ host,northamerica-northeast1-aiplatform.googleapis.com,proxy
 host,northamerica-northeast2-aiplatform.googleapis.com,proxy
 host,notebooklm-pa.googleapis.com,proxy
 host,notebooklm.googleapis.com,proxy
+host,ogads-pa.clients6.google.com,proxy
+host,ogs.google.com,proxy
+host,optimizationguide-pa.googleapis.com,proxy
+host,play.google.com,proxy
 host,southamerica-east1-aiplatform.googleapis.com,proxy
 host,southamerica-west1-aiplatform.googleapis.com,proxy
+host,ssl.gstatic.com,proxy
+host,static.doubleclick.net,proxy
+host,streetviewpixels-pa.googleapis.com,proxy
+host,td.doubleclick.net,proxy
 host,us-aiplatform.googleapis.com,proxy
 host,us-central1-aiplatform.googleapis.com,proxy
 host,us-central2-aiplatform.googleapis.com,proxy
@@ -78,8 +103,16 @@ host,us-west2-aiplatform.googleapis.com,proxy
 host,us-west3-aiplatform.googleapis.com,proxy
 host,us-west4-aiplatform.googleapis.com,proxy
 host,us-west8-aiplatform.googleapis.com,proxy
+host,waa-pa.clients6.google.com,proxy
 host,webchannel-alkalimakersuite-pa.clients.google.com,proxy
 host,webchannel-alkalimakersuite-pa.clients6.google.com,proxy
+host,www.google-analytics.com,proxy
+host,www.google.com,proxy
+host,www.googleapis.com,proxy
+host,www.googletagmanager.com,proxy
+host,www.gstatic.com,proxy
+host,www.youtube.com,proxy
+host,yt3.ggpht.com,proxy
 host-suffix,ai.studio,proxy
 host-suffix,aicode.googleapis.com,proxy
 host-suffix,aida.googleapis.com,proxy

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 791
+# Updated: 2026/12/20
+# Rule Count: 795
 
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
@@ -166,7 +166,6 @@ DOMAIN-SUFFIX,compose-spec.io
 DOMAIN-SUFFIX,conda.io
 DOMAIN-SUFFIX,consul.io
 DOMAIN-SUFFIX,cpan.org
-DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,crates.io
 DOMAIN-SUFFIX,crocoblock.com
 DOMAIN-SUFFIX,cups.org
@@ -182,6 +181,8 @@ DOMAIN-SUFFIX,debian.org
 DOMAIN-SUFFIX,deno.com
 DOMAIN-SUFFIX,deno.land
 DOMAIN-SUFFIX,dependabot.com
+DOMAIN-SUFFIX,deps.dev
+DOMAIN-SUFFIX,deps.info
 DOMAIN-SUFFIX,dev.to
 DOMAIN-SUFFIX,developer.apple.com
 DOMAIN-SUFFIX,developerservices2.apple.com
@@ -465,6 +466,8 @@ DOMAIN-SUFFIX,opengraphprotocol.org
 DOMAIN-SUFFIX,openjsf.org
 DOMAIN-SUFFIX,openresty.org
 DOMAIN-SUFFIX,opensource.guide
+DOMAIN-SUFFIX,opensourceinsight.dev
+DOMAIN-SUFFIX,opensourceinsights.dev
 DOMAIN-SUFFIX,openssl.org
 DOMAIN-SUFFIX,opensuse.org
 DOMAIN-SUFFIX,opentranslatorstothings.org
@@ -555,6 +558,7 @@ DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,serverfault.com
 DOMAIN-SUFFIX,servicetalk.io
 DOMAIN-SUFFIX,sf.net
+DOMAIN-SUFFIX,shadcn.com
 DOMAIN-SUFFIX,shellcheck.net
 DOMAIN-SUFFIX,shields.io
 DOMAIN-SUFFIX,sitepoint.com

@@ -68,6 +68,9 @@ def load(path=None):
                 raise ValueError(f'{ident}: unsafe platform ruleset name')
             if row.get('category') not in CATEGORIES or name in BLOCKED_NAMES:
                 raise ValueError(f'{ident}: choose a platform name and a supported category')
+            if row.get('scope') not in (None, 'mainland', 'global') or (
+                    row.get('scope') == 'global' and row.get('category') != 'Foreign Direct'):
+                raise ValueError(f'{ident}: global direct scope is only valid in Foreign Direct')
             evidence = row.get('evidence')
             if not isinstance(evidence, list) or not evidence or any(
                     not isinstance(url, str) or not url.startswith(('https://', 'http://')) for url in evidence):
@@ -99,8 +102,14 @@ def apply_domains(facts, categories, decisions=None):
             continue
         name, category = row['name'], row['category']
         value = (row['match'], row['value'], {'source':'manual-review', 'decision_id':row['id'],
-                 'reviewed_at':row['reviewed_at'], 'evidence':row['evidence'], 'decision':row['reason']})
-        opposite = INTL if category in {'China-Native', 'Foreign Direct'} else {'China-Native', 'Foreign Direct'}
+                 'reviewed_at':row['reviewed_at'], 'evidence':row['evidence'], 'decision':row['reason'],
+                 'scope':row.get('scope', 'mainland')})
+        if category == 'China-Native':
+            opposite = INTL | {'Foreign Direct'}
+        elif category == 'Foreign Direct':
+            opposite = INTL | {'China-Native'}
+        else:
+            opposite = {'China-Native', 'Foreign Direct'}
         def overlaps(existing):
             ek, ev = existing[:2]
             if ek == 'exact' and value[0] == 'exact': return ev == value[1]
@@ -110,9 +119,9 @@ def apply_domains(facts, categories, decisions=None):
         for other in opposite:
             if any(overlaps(existing) for existing in facts.get(other, [])):
                 raise ValueError(f"{row['id']}: existing opposite-region rule overlaps {row['value']}; review a narrower endpoint instead")
-        existing_categories = categories.get(name, set())
-        if existing_categories and category not in existing_categories:
-            raise ValueError(f"{row['id']}: platform {name} already has a different category")
+        existing_routes = categories.get(name, set()) & CATEGORIES
+        if existing_routes and category not in existing_routes:
+            raise ValueError(f"{row['id']}: platform {name} already has a different route category")
         targets = [name, category]
         if category in {'China-Native', 'Foreign Direct'}:
             targets.append('China')

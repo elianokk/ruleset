@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 160
+# Updated: 2026/12/20
+# Rule Count: 159
 
 domain_suffix_set:
   - ak1.net
@@ -122,7 +122,6 @@ domain_suffix_set:
   - esm.sh
   - every1dns.net
   - fastly-edge.com
-  - fastly-insights.com
   - fastly-terrarium.com
   - fastly.com
   - fastly.io

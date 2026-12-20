@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
+# Updated: 2026/12/20
 # Rule Count: 304
 
 host,discord-attachments-uploads-prd.storage.googleapis.com,proxy

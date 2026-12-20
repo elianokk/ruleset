@@ -2,8 +2,8 @@
   "direct_losses": [],
   "moved_to_blocking": [],
   "missing_products": [],
-  "brands_checked": 62,
-  "products_checked": 138,
+  "brands_checked": 65,
+  "products_checked": 147,
   "identical_subscriptions": [
     [
       "Talkatone",
@@ -94,189 +94,203 @@
           "kind": "suffix",
           "value": "agentclientprotocol.com",
           "evidence": [
-            "category-ai-!cn:57"
+            "category-ai-!cn:73"
           ]
         },
         {
           "kind": "suffix",
           "value": "anythingllm.com",
           "evidence": [
-            "category-ai-!cn:58"
+            "category-ai-!cn:74"
           ]
         },
         {
           "kind": "suffix",
           "value": "arena.ai",
           "evidence": [
-            "category-ai-!cn:59"
+            "category-ai-!cn:75"
           ]
         },
         {
           "kind": "suffix",
           "value": "artificialanalysis.ai",
           "evidence": [
-            "category-ai-!cn:60"
+            "category-ai-!cn:76"
           ]
         },
         {
           "kind": "suffix",
           "value": "chutes.ai",
           "evidence": [
-            "category-ai-!cn:61"
+            "category-ai-!cn:78"
           ]
         },
         {
           "kind": "suffix",
           "value": "clawhub.ai",
           "evidence": [
-            "category-ai-!cn:62"
+            "category-ai-!cn:79"
           ]
         },
         {
           "kind": "suffix",
           "value": "cline.bot",
           "evidence": [
-            "category-ai-!cn:63"
+            "category-ai-!cn:80"
           ]
         },
         {
           "kind": "suffix",
           "value": "commandcode.ai",
           "evidence": [
-            "category-ai-!cn:64"
+            "category-ai-!cn:81"
           ]
         },
         {
           "kind": "suffix",
           "value": "context7.com",
           "evidence": [
-            "category-ai-!cn:65"
+            "category-ai-!cn:82"
           ]
         },
         {
           "kind": "suffix",
           "value": "crewai.com",
           "evidence": [
-            "category-ai-!cn:66"
+            "category-ai-!cn:83"
           ]
         },
         {
           "kind": "suffix",
           "value": "diabrowser.com",
           "evidence": [
-            "category-ai-!cn:68"
+            "category-ai-!cn:85"
           ]
         },
         {
           "kind": "suffix",
           "value": "diabrowser.engineering",
           "evidence": [
-            "category-ai-!cn:69"
+            "category-ai-!cn:86"
           ]
         },
         {
           "kind": "suffix",
           "value": "dreamgen.com",
           "evidence": [
-            "category-ai-!cn:71"
+            "category-ai-!cn:88"
           ]
         },
         {
           "kind": "suffix",
           "value": "duck.ai",
           "evidence": [
-            "category-ai-!cn:72"
+            "category-ai-!cn:89"
           ]
         },
         {
           "kind": "suffix",
           "value": "h2o.ai",
           "evidence": [
-            "category-ai-!cn:74"
+            "category-ai-!cn:91"
           ]
         },
         {
           "kind": "suffix",
           "value": "kiro.dev",
           "evidence": [
-            "category-ai-!cn:75"
+            "category-ai-!cn:92"
           ]
         },
         {
           "kind": "suffix",
           "value": "lmstudio.ai",
           "evidence": [
-            "category-ai-!cn:77"
+            "category-ai-!cn:94"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "lovable.app",
+          "evidence": [
+            "category-ai-!cn:61"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "lovableproject.com",
+          "evidence": [
+            "category-ai-!cn:63"
           ]
         },
         {
           "kind": "suffix",
           "value": "lovart.ai",
           "evidence": [
-            "category-ai-!cn:78"
+            "category-ai-!cn:95"
           ]
         },
         {
           "kind": "suffix",
           "value": "magnific.com",
           "evidence": [
-            "category-ai-!cn:79"
+            "category-ai-!cn:96"
           ]
         },
         {
           "kind": "suffix",
           "value": "mozilla.ai",
           "evidence": [
-            "category-ai-!cn:83"
+            "category-ai-!cn:100"
           ]
         },
         {
           "kind": "suffix",
           "value": "notegpt.io",
           "evidence": [
-            "category-ai-!cn:84"
+            "category-ai-!cn:101"
           ]
         },
         {
           "kind": "suffix",
           "value": "nousresearch.com",
           "evidence": [
-            "category-ai-!cn:85"
+            "category-ai-!cn:102"
           ]
         },
         {
           "kind": "suffix",
           "value": "novelai.net",
           "evidence": [
-            "category-ai-!cn:86"
+            "category-ai-!cn:103"
           ]
         },
         {
           "kind": "suffix",
           "value": "openart.ai",
           "evidence": [
-            "category-ai-!cn:88"
+            "category-ai-!cn:105"
           ]
         },
         {
           "kind": "suffix",
           "value": "openclaw.ai",
           "evidence": [
-            "category-ai-!cn:89"
+            "category-ai-!cn:106"
           ]
         },
         {
           "kind": "suffix",
           "value": "openspec.dev",
           "evidence": [
-            "category-ai-!cn:92"
+            "category-ai-!cn:109"
           ]
         },
         {
           "kind": "suffix",
           "value": "plannotator.ai",
           "evidence": [
-            "category-ai-!cn:93"
+            "category-ai-!cn:110"
           ]
         },
         {
@@ -290,42 +304,49 @@
           "kind": "suffix",
           "value": "sider.ai",
           "evidence": [
-            "category-ai-!cn:95"
+            "category-ai-!cn:112"
           ]
         },
         {
           "kind": "suffix",
           "value": "spicywriter.com",
           "evidence": [
-            "category-ai-!cn:96"
+            "category-ai-!cn:113"
           ]
         },
         {
           "kind": "suffix",
           "value": "syntx.ai",
           "evidence": [
-            "category-ai-!cn:97"
+            "category-ai-!cn:114"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "tabbit.ai",
+          "evidence": [
+            "category-ai-!cn:58"
           ]
         },
         {
           "kind": "suffix",
           "value": "talkai.info",
           "evidence": [
-            "category-ai-!cn:98"
+            "category-ai-!cn:115"
           ]
         },
         {
           "kind": "suffix",
           "value": "tapnow.ai",
           "evidence": [
-            "category-ai-!cn:99"
+            "category-ai-!cn:116"
           ]
         },
         {
           "kind": "suffix",
           "value": "tripo3d.ai",
           "evidence": [
-            "category-ai-!cn:100"
+            "category-ai-!cn:117"
           ]
         },
         {
@@ -339,7 +360,7 @@
           "kind": "suffix",
           "value": "undetectable.ai",
           "evidence": [
-            "category-ai-!cn:101"
+            "category-ai-!cn:118"
           ]
         }
       ]
@@ -360,14 +381,18 @@
         "Bank of Taiwan TW",
         "Barclays GB",
         "Bunq NL",
+        "CCB Intl",
         "CCB KR",
         "CIBC CA",
         "CIMB MY",
         "CITIC Bank International",
+        "CITIC Securities Intl",
+        "CMB International",
         "CMB Wing Lung",
         "CTBC TW",
         "Capital One US",
         "Cathay United Bank TW",
+        "China Securities Intl",
         "Citi HK",
         "Citibank US",
         "Commonwealth Bank AU",
@@ -3660,6 +3685,7 @@
         "Lemonade",
         "Lightyear",
         "Longbridge",
+        "Mastercard",
         "Monese",
         "Moneybox",
         "Moneyfarm",
@@ -3672,6 +3698,7 @@
         "Sberbank RU",
         "Scalable Capital",
         "Schwab",
+        "SoftBank Finance",
         "Stake",
         "Standardchartered",
         "Stripe",
@@ -3680,6 +3707,7 @@
         "Tide",
         "Trade Republic",
         "Trading 212",
+        "Visa",
         "Vivid Money",
         "Wealthify",
         "Webull",
@@ -3688,6 +3716,13 @@
         "eToro"
       ],
       "aggregate_only": [
+        {
+          "kind": "exact",
+          "value": "venmo.s3.amazonaws.com",
+          "evidence": [
+            "paypal:260"
+          ]
+        },
         {
           "kind": "suffix",
           "value": "114bank.co.jp",
@@ -3851,6 +3886,13 @@
         },
         {
           "kind": "suffix",
+          "value": "anfutong.com",
+          "evidence": [
+            "paypal:8"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "ankb.ru",
           "evidence": [
             "category-bank-ru:185"
@@ -3875,6 +3917,13 @@
           "value": "apkbank.ru",
           "evidence": [
             "category-bank-ru:186"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "app-pay.jp",
+          "evidence": [
+            "category-finance:24"
           ]
         },
         {
@@ -4075,6 +4124,13 @@
         },
         {
           "kind": "suffix",
+          "value": "beibao.com",
+          "evidence": [
+            "paypal:11"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "best2pay.net",
           "evidence": [
             "category-bank-ru:164"
@@ -4085,6 +4141,34 @@
           "value": "bfa.ru",
           "evidence": [
             "category-bank-ru:202"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "bill-safe.com",
+          "evidence": [
+            "paypal:13"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "billmelater.com",
+          "evidence": [
+            "paypal:14"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "billmelater.info",
+          "evidence": [
+            "paypal:15"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "billmelater.net",
+          "evidence": [
+            "paypal:16"
           ]
         },
         {
@@ -4131,6 +4215,13 @@
         },
         {
           "kind": "suffix",
+          "value": "bml.info",
+          "evidence": [
+            "paypal:17"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "bmwbank.ru",
           "evidence": [
             "category-bank-ru:205"
@@ -4159,6 +4250,76 @@
         },
         {
           "kind": "suffix",
+          "value": "braintreegateway.com",
+          "evidence": [
+            "paypal:208"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "braintreegateway.tv",
+          "evidence": [
+            "paypal:209"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "braintreepayments.com",
+          "evidence": [
+            "paypal:210"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "braintreepayments.info",
+          "evidence": [
+            "paypal:211"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "braintreepayments.org",
+          "evidence": [
+            "paypal:212"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "braintreepayments.tv",
+          "evidence": [
+            "paypal:213"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "braintreepaymentsolutions.com",
+          "evidence": [
+            "paypal:214"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "braintreeps.com",
+          "evidence": [
+            "paypal:215"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "briantreepayments.net",
+          "evidence": [
+            "paypal:216"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "briantreepayments.tv",
+          "evidence": [
+            "paypal:217"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "broker.ru",
           "evidence": [
             "category-bank-ru:22"
@@ -4180,9 +4341,44 @@
         },
         {
           "kind": "suffix",
+          "value": "buyfast-paysmart.net",
+          "evidence": [
+            "paypal:18"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "bystrobank.ru",
           "evidence": [
             "category-bank-ru:208"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "card.io",
+          "evidence": [
+            "paypal:218"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "cash2.com",
+          "evidence": [
+            "paypal:247"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "cashify.com",
+          "evidence": [
+            "paypal:19"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "cashify.net",
+          "evidence": [
+            "paypal:232"
           ]
         },
         {
@@ -4390,6 +4586,13 @@
         },
         {
           "kind": "suffix",
+          "value": "devtools-paypal.com",
+          "evidence": [
+            "paypal:20"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "domrfbank.ru",
           "evidence": [
             "category-bank-ru:219"
@@ -4460,9 +4663,23 @@
         },
         {
           "kind": "suffix",
+          "value": "experiencebillmelater.com",
+          "evidence": [
+            "paypal:21"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "expobank.ru",
           "evidence": [
             "category-bank-ru:224"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "filipino-music.net",
+          "evidence": [
+            "paypal:248"
           ]
         },
         {
@@ -4497,7 +4714,7 @@
           "kind": "suffix",
           "value": "firstrade.com",
           "evidence": [
-            "category-finance:20"
+            "category-finance:25"
           ]
         },
         {
@@ -4530,9 +4747,16 @@
         },
         {
           "kind": "suffix",
+          "value": "fundpaypal.com",
+          "evidence": [
+            "paypal:22"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "fxcorporate.com",
           "evidence": [
-            "category-finance:21"
+            "category-finance:26"
           ]
         },
         {
@@ -4586,9 +4810,23 @@
         },
         {
           "kind": "suffix",
+          "value": "getbraintree.com",
+          "evidence": [
+            "paypal:219"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "ghbi.ir",
           "evidence": [
             "category-bank-ir:17"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "gmoney.org",
+          "evidence": [
+            "paypal:23"
           ]
         },
         {
@@ -4691,6 +4929,13 @@
         },
         {
           "kind": "suffix",
+          "value": "i-o-u.info",
+          "evidence": [
+            "paypal:24"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "ibamoscow.ru",
           "evidence": [
             "category-bank-ru:233"
@@ -4784,7 +5029,7 @@
           "kind": "suffix",
           "value": "jivara.global",
           "evidence": [
-            "category-finance:22"
+            "category-finance:27"
           ]
         },
         {
@@ -4915,6 +5160,13 @@
         },
         {
           "kind": "suffix",
+          "value": "krakenjs.com",
+          "evidence": [
+            "paypal:222"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "kremlinbank.ru",
           "evidence": [
             "category-bank-ru:240"
@@ -4946,6 +5198,13 @@
           "value": "lanta.ru",
           "evidence": [
             "category-bank-ru:243"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "loanbuilder.com",
+          "evidence": [
+            "paypal:225"
           ]
         },
         {
@@ -5141,7 +5400,7 @@
           "kind": "suffix",
           "value": "mql5.com",
           "evidence": [
-            "category-finance:23"
+            "category-finance:28"
           ]
         },
         {
@@ -5198,6 +5457,20 @@
           "value": "myapelsin.ru",
           "evidence": [
             "category-bank-ru:8"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "mywaytopay.info",
+          "evidence": [
+            "paypal:27"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "mywaytopay.net",
+          "evidence": [
+            "paypal:28"
           ]
         },
         {
@@ -5356,6 +5629,20 @@
         },
         {
           "kind": "suffix",
+          "value": "paily.net",
+          "evidence": [
+            "paypal:31"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paily.org",
+          "evidence": [
+            "paypal:32"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "parsian-bank.com",
           "evidence": [
             "category-bank-ir:23"
@@ -5363,9 +5650,835 @@
         },
         {
           "kind": "suffix",
+          "value": "paydiant.com",
+          "evidence": [
+            "paypal:35"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paylike.com",
+          "evidence": [
+            "paypal:36"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "payment.ru",
           "evidence": [
             "category-bank-ru:85"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-apac.com",
+          "evidence": [
+            "paypal:43"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-apps.com",
+          "evidence": [
+            "paypal:44"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-biz.com",
+          "evidence": [
+            "paypal:45"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-brandcentral.com",
+          "evidence": [
+            "paypal:46"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-business.com",
+          "evidence": [
+            "paypal:47"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-business.net",
+          "evidence": [
+            "paypal:48"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-business.org",
+          "evidence": [
+            "paypal:49"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-cardcash.com",
+          "evidence": [
+            "paypal:50"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-cash.com",
+          "evidence": [
+            "paypal:51"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-center.com",
+          "evidence": [
+            "paypal:52"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-center.info",
+          "evidence": [
+            "paypal:53"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-center.net",
+          "evidence": [
+            "paypal:54"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-center.org",
+          "evidence": [
+            "paypal:55"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-communication.com",
+          "evidence": [
+            "paypal:56"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-communications.com",
+          "evidence": [
+            "paypal:57"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-communications.net",
+          "evidence": [
+            "paypal:58"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-community.com",
+          "evidence": [
+            "paypal:59"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-community.net",
+          "evidence": [
+            "paypal:60"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-comunidad.com",
+          "evidence": [
+            "paypal:61"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-corp.com",
+          "evidence": [
+            "paypal:62"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-donations.com",
+          "evidence": [
+            "paypal:65"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-dynamic.com",
+          "evidence": [
+            "paypal:66"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-engineering.com",
+          "evidence": [
+            "paypal:67"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-europe.com",
+          "evidence": [
+            "paypal:68"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-excelinvoicing.com",
+          "evidence": [
+            "paypal:69"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-exchanges.com",
+          "evidence": [
+            "paypal:70"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-forward.com",
+          "evidence": [
+            "paypal:71"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-galactic.com",
+          "evidence": [
+            "paypal:72"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-gift.com",
+          "evidence": [
+            "paypal:73"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-gifts.com",
+          "evidence": [
+            "paypal:74"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-gpplus.com",
+          "evidence": [
+            "paypal:75"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-here.com",
+          "evidence": [
+            "paypal:76"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-hrsystem.com",
+          "evidence": [
+            "paypal:77"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-innovationlab.com",
+          "evidence": [
+            "paypal:78"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-integration.com",
+          "evidence": [
+            "paypal:79"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-japan.com",
+          "evidence": [
+            "paypal:80"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-knowledge.com",
+          "evidence": [
+            "paypal:81"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-labs.com",
+          "evidence": [
+            "paypal:82"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-latam.com",
+          "evidence": [
+            "paypal:83"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-learning.com",
+          "evidence": [
+            "paypal:84"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-luxury.com",
+          "evidence": [
+            "paypal:89"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-mainstreet.net",
+          "evidence": [
+            "paypal:90"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-marketing.com",
+          "evidence": [
+            "paypal:91"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-media.com",
+          "evidence": [
+            "paypal:92"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-merchantloyalty.com",
+          "evidence": [
+            "paypal:93"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-mobilemoney.com",
+          "evidence": [
+            "paypal:94"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-network.org",
+          "evidence": [
+            "paypal:95"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-online.info",
+          "evidence": [
+            "paypal:98"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-online.net",
+          "evidence": [
+            "paypal:99"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-online.org",
+          "evidence": [
+            "paypal:100"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-optimizer.com",
+          "evidence": [
+            "paypal:101"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-pages.com",
+          "evidence": [
+            "paypal:102"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-photocard.com",
+          "evidence": [
+            "paypal:103"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-plaza.com",
+          "evidence": [
+            "paypal:104"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-portal.com",
+          "evidence": [
+            "paypal:105"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-prepagata.com",
+          "evidence": [
+            "paypal:106"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-prepagata.net",
+          "evidence": [
+            "paypal:107"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-prepaid.com",
+          "evidence": [
+            "paypal:108"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-profile.com",
+          "evidence": [
+            "paypal:109"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-proserv.com",
+          "evidence": [
+            "paypal:110"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-qrshopping.org",
+          "evidence": [
+            "paypal:111"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-recargacelular.com",
+          "evidence": [
+            "paypal:112"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-redeem.com",
+          "evidence": [
+            "paypal:113"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-referral.com",
+          "evidence": [
+            "paypal:114"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-retail.com",
+          "evidence": [
+            "paypal:115"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-scoop.com",
+          "evidence": [
+            "paypal:116"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-search.com",
+          "evidence": [
+            "paypal:117"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-special.com",
+          "evidence": [
+            "paypal:125"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-specialoffers.com",
+          "evidence": [
+            "paypal:126"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-sptam.com",
+          "evidence": [
+            "paypal:127"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-status.com",
+          "evidence": [
+            "paypal:131"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-survey.com",
+          "evidence": [
+            "paypal:129"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-survey.org",
+          "evidence": [
+            "paypal:130"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-team.com",
+          "evidence": [
+            "paypal:132"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal-viewpoints.net",
+          "evidence": [
+            "paypal:133"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal.ca",
+          "evidence": [
+            "paypal:134"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal.com",
+          "evidence": [
+            "paypal:135"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal.com.hk",
+          "evidence": [
+            "paypal:137"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal.com.sg",
+          "evidence": [
+            "paypal:138"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal.hk",
+          "evidence": [
+            "paypal:139"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal.info",
+          "evidence": [
+            "paypal:140"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal.jp",
+          "evidence": [
+            "paypal:141"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal.me",
+          "evidence": [
+            "paypal:142"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal.so",
+          "evidence": [
+            "paypal:145"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypal.us",
+          "evidence": [
+            "paypal:146"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalbenefits.com",
+          "evidence": [
+            "paypal:148"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalbrasil.com",
+          "evidence": [
+            "paypal:149"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalcommunity.com",
+          "evidence": [
+            "paypal:151"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalcommunity.net",
+          "evidence": [
+            "paypal:152"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalcommunity.org",
+          "evidence": [
+            "paypal:153"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalcorp.com",
+          "evidence": [
+            "paypal:154"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalcredit.com",
+          "evidence": [
+            "paypal:155"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalcreditcard.com",
+          "evidence": [
+            "paypal:156"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalgivingfund.org",
+          "evidence": [
+            "paypal:157"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalhere.com",
+          "evidence": [
+            "paypal:159"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalhere.info",
+          "evidence": [
+            "paypal:161"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalhere.net",
+          "evidence": [
+            "paypal:162"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalhere.org",
+          "evidence": [
+            "paypal:163"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalhere.tv",
+          "evidence": [
+            "paypal:164"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalinc.com",
+          "evidence": [
+            "paypal:166"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalindia.com",
+          "evidence": [
+            "paypal:167"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypallabs.com",
+          "evidence": [
+            "paypal:170"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalme.com",
+          "evidence": [
+            "paypal:171"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalnet.net",
+          "evidence": [
+            "paypal:172"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalnet.org",
+          "evidence": [
+            "paypal:173"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalnetwork.info",
+          "evidence": [
+            "paypal:174"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalnetwork.net",
+          "evidence": [
+            "paypal:175"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalnetwork.org",
+          "evidence": [
+            "paypal:176"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalobjects.com",
+          "evidence": [
+            "paypal:177"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalonline.net",
+          "evidence": [
+            "paypal:178"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalonline.org",
+          "evidence": [
+            "paypal:179"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalprepagata.com",
+          "evidence": [
+            "paypal:180"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalprepagata.net",
+          "evidence": [
+            "paypal:181"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalshopping.com",
+          "evidence": [
+            "paypal:183"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalshopping.net",
+          "evidence": [
+            "paypal:184"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "paypalsurvey.com",
+          "evidence": [
+            "paypal:185"
           ]
         },
         {
@@ -5380,6 +6493,13 @@
           "value": "payzonaecom.com",
           "evidence": [
             "category-bank-ru:9"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "pdncommunity.com",
+          "evidence": [
+            "paypal:190"
           ]
         },
         {
@@ -5415,6 +6535,20 @@
           "value": "postbank.ir",
           "evidence": [
             "category-bank-ir:24"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "pp-soc.com",
+          "evidence": [
+            "paypal:191"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "pppds.com",
+          "evidence": [
+            "paypal:193"
           ]
         },
         {
@@ -5478,6 +6612,34 @@
           "value": "pvubank.com",
           "evidence": [
             "category-bank-ru:82"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "pypl.com",
+          "evidence": [
+            "paypal:194"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "pypl.info",
+          "evidence": [
+            "paypal:195"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "pypl.net",
+          "evidence": [
+            "paypal:196"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "pypl.tv",
+          "evidence": [
+            "paypal:197"
           ]
         },
         {
@@ -5618,6 +6780,13 @@
           "value": "ryukyubank.co.jp",
           "evidence": [
             "category-bank-jp:55"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "s-xoom.com",
+          "evidence": [
+            "paypal:249"
           ]
         },
         {
@@ -5797,6 +6966,13 @@
         },
         {
           "kind": "suffix",
+          "value": "simility.com",
+          "evidence": [
+            "paypal:229"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "sinabank.ir",
           "evidence": [
             "category-bank-ir:33"
@@ -5937,6 +7113,13 @@
         },
         {
           "kind": "suffix",
+          "value": "sslpaypal.org",
+          "evidence": [
+            "paypal:200"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "surugabank.co.jp",
           "evidence": [
             "category-bank-jp:72"
@@ -5947,6 +7130,48 @@
           "value": "svoi.ru",
           "evidence": [
             "category-bank-ru:286"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "swiftbank.info",
+          "evidence": [
+            "paypal:233"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "swiftbank.us",
+          "evidence": [
+            "paypal:234"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "swiftcapital.com",
+          "evidence": [
+            "paypal:226"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "swiftfinancial.com",
+          "evidence": [
+            "paypal:235"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "swiftfinancial.info",
+          "evidence": [
+            "paypal:236"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "swiftfinancial.net",
+          "evidence": [
+            "paypal:237"
           ]
         },
         {
@@ -5982,6 +7207,20 @@
           "value": "thbank.ru",
           "evidence": [
             "category-bank-ru:289"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "thepaypalshop.com",
+          "evidence": [
+            "paypal:201"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "theshoppingexpresslane.net",
+          "evidence": [
+            "paypal:202"
           ]
         },
         {
@@ -6065,7 +7304,7 @@
           "kind": "suffix",
           "value": "tradingview.com",
           "evidence": [
-            "category-finance:24"
+            "category-finance:29"
           ]
         },
         {
@@ -6189,6 +7428,41 @@
         },
         {
           "kind": "suffix",
+          "value": "venmo-touch.com",
+          "evidence": [
+            "paypal:240"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "venmo.com",
+          "evidence": [
+            "paypal:241"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "venmo.info",
+          "evidence": [
+            "paypal:242"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "venmo.net",
+          "evidence": [
+            "paypal:243"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "venmo.org",
+          "evidence": [
+            "paypal:244"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "vfbank.ru",
           "evidence": [
             "category-bank-ru:299"
@@ -6266,6 +7540,13 @@
         },
         {
           "kind": "suffix",
+          "value": "webmoneyinfo.com",
+          "evidence": [
+            "paypal:250"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "westernunion.ru",
           "evidence": [
             "category-bank-ru:172"
@@ -6273,9 +7554,72 @@
         },
         {
           "kind": "suffix",
+          "value": "wiremoneytoirelandwithxoomeasierandcheaper.com",
+          "evidence": [
+            "paypal:251"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "www-paypal.info",
+          "evidence": [
+            "paypal:203"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "www-paypal.us",
+          "evidence": [
+            "paypal:204"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "wwwxoom.com",
+          "evidence": [
+            "paypal:252"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "xn--90ab2c.xn--p1ai",
           "evidence": [
             "category-bank-ru:150"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "xoom-experience.com",
+          "evidence": [
+            "paypal:253"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "xoom.com",
+          "evidence": [
+            "paypal:254"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "xoom.io",
+          "evidence": [
+            "paypal:255"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "xoom.us",
+          "evidence": [
+            "paypal:257"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "xoomcom.com",
+          "evidence": [
+            "paypal:258"
           ]
         },
         {

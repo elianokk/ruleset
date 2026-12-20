@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
+# Updated: 2026/12/20
 # Rule Count: 2
 
-DOMAIN,suno.ai
-DOMAIN,suno.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com

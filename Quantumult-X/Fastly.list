@@ -1,10 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 9
+# Updated: 2026/12/20
+# Rule Count: 8
 
 host-suffix,fastly-edge.com,proxy
-host-suffix,fastly-insights.com,proxy
 host-suffix,fastly-terrarium.com,proxy
 host-suffix,fastly.com,proxy
 host-suffix,fastly.io,proxy

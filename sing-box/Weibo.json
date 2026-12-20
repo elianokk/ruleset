@@ -3,7 +3,9 @@
   "rules": [
     {
       "domain_suffix": [
+        "sinaimg.cn",
         "weibo.cn",
+        "weibo.com",
         "weibocdn.com"
       ]
     }

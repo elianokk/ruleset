@@ -1,12 +1,14 @@
 from __future__ import annotations
 
 import datetime as dt
+from email.utils import parsedate_to_datetime
 import hashlib
 import ipaddress
 import json
 import os
 import re
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -17,18 +19,57 @@ RAW_URL = 'https://raw.githubusercontent.com/Loyalsoldier/geoip/{commit}/text/cn
 SNAPSHOT = CACHE / 'loyalsoldier-cn-cidrs.txt'
 METADATA = CACHE / 'loyalsoldier-cn-cidrs.json'
 MIN_NETWORKS = 4_000
+HTTP_ATTEMPTS = 3
+HTTP_RETRYABLE_STATUS = frozenset({408, 425, 429, 500, 502, 503, 504})
+HTTP_RETRY_AFTER_CAP = 60.0
 
 
 def fetch(url: str, *, limit: int) -> bytes:
-    headers = {'User-Agent': 'elianokk-ruleset/1.0', 'Accept': 'application/vnd.github+json' if 'api.github.com' in url else 'text/plain'}
+    headers = {
+        'User-Agent': 'elianokk-ruleset/1.0',
+        'Accept': ('application/vnd.github+json' if 'api.github.com' in url
+                    else 'text/html,application/json,text/plain;q=0.9,*/*;q=0.8'),
+        'Accept-Language': 'en-US,en;q=0.8',
+        'Cache-Control': 'no-cache',
+    }
     if 'api.github.com' in url and os.getenv('GH_TOKEN'):
         headers['Authorization'] = 'Bearer ' + os.environ['GH_TOKEN']
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=90) as response:
-        data = response.read(limit + 1)
-    if len(data) > limit:
-        raise BuildError(f'IP source exceeds {limit} byte safety limit')
-    return data
+
+    for attempt in range(HTTP_ATTEMPTS):
+        req = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=90) as response:
+                data = response.read(limit + 1)
+            if len(data) > limit:
+                raise BuildError(f'IP source exceeds {limit} byte safety limit')
+            return data
+        except urllib.error.HTTPError as exc:
+            retryable = exc.code in HTTP_RETRYABLE_STATUS
+            if not retryable or attempt + 1 >= HTTP_ATTEMPTS:
+                raise
+            time.sleep(_retry_delay(exc, attempt))
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            if attempt + 1 >= HTTP_ATTEMPTS:
+                raise
+            time.sleep(_retry_delay(exc, attempt))
+    raise BuildError(f'unable to fetch IP source: {url}')
+
+
+def _retry_delay(error, attempt: int) -> float:
+    retry_after = getattr(getattr(error, 'headers', None), 'get', lambda *_: None)('Retry-After')
+    if retry_after:
+        try:
+            return min(max(float(retry_after), 0.0), HTTP_RETRY_AFTER_CAP)
+        except (TypeError, ValueError):
+            try:
+                target = parsedate_to_datetime(retry_after)
+                if target.tzinfo is None:
+                    target = target.replace(tzinfo=dt.timezone.utc)
+                now = dt.datetime.now(dt.timezone.utc)
+                return min(max((target - now).total_seconds(), 0.0), HTTP_RETRY_AFTER_CAP)
+            except (TypeError, ValueError, OverflowError):
+                pass
+    return min(float(2 ** attempt), HTTP_RETRY_AFTER_CAP)
 
 
 def parse_cidrs(text: str, *, min_networks: int = MIN_NETWORKS) -> tuple[list[str], dict]:
@@ -177,6 +218,18 @@ def google_services(data):
     return result
 
 
+MICROSOFT_ENDPOINT_SCHEMA = {
+    1: {'service_areas': {'Exchange'}, 'categories': {'Optimize'}},
+    2: {'service_areas': {'Exchange'}, 'categories': {'Allow'}},
+    11: {'service_areas': {'Skype', 'MicrosoftTeams'}, 'categories': {'Optimize'}},
+    12: {'service_areas': {'Skype', 'MicrosoftTeams'}, 'categories': {'Allow'}},
+    31: {'service_areas': {'SharePoint'}, 'categories': {'Optimize'}},
+    46: {'service_areas': {'Common'}, 'categories': {'Allow'}},
+    56: {'service_areas': {'Common'}, 'categories': {'Allow'}},
+    64: {'service_areas': {'Common'}, 'categories': {'Allow'}},
+}
+
+
 def parse_platform_cidrs(text: str, format: str) -> list[str]:
     if format == 'anthropic-inbound':
         import html
@@ -255,9 +308,32 @@ def parse_platform_cidrs(text: str, format: str) -> list[str]:
         values = [str(v) for v in map(ipaddress.ip_network, candidates) if not any(v.overlaps(n) for n in shared)]
     elif format in {'office', 'teams'}:
         ids = {11, 12} if format == 'teams' else {1, 2, 11, 12, 31, 46, 56, 64}
-        services = {row['id']: row for row in json.loads(text) if row['id'] in ids}
-        if ids != set(services) or any(services[i]['serviceArea'] != 'Skype' for i in (11, 12)):
+        payload = json.loads(text)
+        if not isinstance(payload, list):
+            raise BuildError('Microsoft endpoint response is not a list')
+        services = {}
+        for item in payload:
+            if not isinstance(item, dict):
+                continue
+            endpoint_id = item.get('id')
+            if type(endpoint_id) is int and endpoint_id in ids:
+                if endpoint_id in services:
+                    raise BuildError(f'Duplicate Microsoft endpoint ID: {endpoint_id}')
+                services[endpoint_id] = item
+        if ids != set(services):
             raise BuildError('Microsoft endpoint mapping changed')
+        for endpoint_id in sorted(ids):
+            item = services[endpoint_id]
+            schema = MICROSOFT_ENDPOINT_SCHEMA[endpoint_id]
+            if item.get('serviceArea') not in schema['service_areas']:
+                raise BuildError(f'Microsoft endpoint {endpoint_id} serviceArea changed')
+            if item.get('category') not in schema['categories']:
+                raise BuildError(f'Microsoft endpoint {endpoint_id} category changed')
+            addresses = item.get('ips')
+            if (not isinstance(addresses, list) or not addresses
+                    or any(not isinstance(value, str) or not value.strip() for value in addresses)
+                    or len(addresses) != len(set(addresses))):
+                raise BuildError(f'Microsoft endpoint {endpoint_id} IP field changed')
         values = [v for item in services.values() for v in item['ips']]
     elif format == 'atlassian':
         values = [r['cidr'] for r in json.loads(text)['items'] if 'ingress' in r['direction'] and r['perimeter'] == 'commercial']

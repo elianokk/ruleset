@@ -18,6 +18,9 @@ def should_skip(event, now, record, *, cutoff=None):
     run_id, attempt = str(record.get('run_id', '')), str(record.get('attempt', ''))
     if not (run_id.isascii() and run_id.isdigit() and attempt.isascii() and attempt.isdigit()):
         return False
+    published_sha = str(record.get('published_sha', ''))
+    if len(published_sha) != 40 or any(c not in '0123456789abcdef' for c in published_sha):
+        return False
     if record.get('event') not in {'schedule', 'push', 'workflow_dispatch'}:
         return False
     try:
@@ -34,7 +37,7 @@ def should_skip(event, now, record, *, cutoff=None):
         return False
 
 
-def check_published(now, marker, run):
+def check_published(now, marker, run, *, head=None, parent=None):
     # A delayed check before 03:30 belongs to the previous service day.
     local = now.astimezone(BEIJING)
     cutoff = local.replace(hour=3, minute=30, second=0, microsecond=0)
@@ -47,6 +50,15 @@ def check_published(now, marker, run):
             or str(run.get('run_attempt')) != str(marker['attempt'])
             or run.get('conclusion') != 'success'):
         raise ValueError('Publication does not match a successful main build')
+    if head is None:
+        head = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()
+    if parent is None:
+        parent = subprocess.check_output(['git', 'rev-parse', 'HEAD^'], cwd=ROOT, text=True).strip()
+    if (len(head) != 40 or any(c not in '0123456789abcdef' for c in head) or
+            len(parent) != 40 or any(c not in '0123456789abcdef' for c in parent)):
+        raise ValueError('Current main commit identity is invalid')
+    if marker.get('published_sha') != parent:
+        raise ValueError('Publication marker is not bound to the current main publication commit')
 
 
 def check(now):
@@ -118,9 +130,13 @@ def record_success(now):
         raise ValueError(f'Unexpected event for full refresh: {event}')
     verify_inputs(read('sync-report.json'), read('lifecycle-report.json'), read('build-manifest.json'),
                   read('../Geo/manifest.json'), read('loyalsoldier-sync.json'), run_id, attempt)
+    publication = read('publication-changes.json')
+    if (publication.get('run_id') != run_id or publication.get('run_attempt') != attempt or
+            publication.get('provenance', {}).get('status') != 'passed'):
+        raise ValueError('Publication changes are not verified for the current run')
     data = {'status':'verified', 'started_at':os.environ['STARTED_AT'],
             'sources_ready_at':os.environ['SOURCES_READY_AT'], 'verified_at':now.isoformat(),
-            'event':event, 'run_id':run_id, 'attempt':attempt}
+            'event':event, 'run_id':run_id, 'attempt':attempt, 'published_sha': None}
     # This file becomes visible to the next run only if the same git push succeeds.
     MARKER.write_text(json.dumps(data, indent=2)+'\n', encoding='utf8', newline='\n')
 

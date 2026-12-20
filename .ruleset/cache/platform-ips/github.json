@@ -6,8 +6,8 @@
   "count": 105,
   "sha256": "1f728bd299aa63a2604d641d807e113f522956a9b80adfd52235829d077abc48",
   "upstream_sha256": {
-    "https://api.github.com/meta": "a683af226927acebe554df6e9fc639bb13fcf8576757f01d2f0201e0d3b98fbf"
+    "https://api.github.com/meta": "35909e234003dc1dbcc693dc54403ddb36c44cfe37034eca4bc2f59ae171379e"
   },
-  "fetched_at_utc": "2026-12-16T08:57:44.064020+00:00",
+  "fetched_at_utc": "2026-12-20T14:39:50.489300+00:00",
   "mode": "fresh"
 }

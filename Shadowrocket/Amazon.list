@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 244
+# Updated: 2026/12/20
+# Rule Count: 243
 
 DOMAIN,amazonmusic.com
 DOMAIN-SUFFIX,a2z.com
@@ -160,7 +160,6 @@ DOMAIN-SUFFIX,awssecworkshops.com
 DOMAIN-SUFFIX,awsstatic.cn
 DOMAIN-SUFFIX,awsstatic.com
 DOMAIN-SUFFIX,awsthinkbox.com
-DOMAIN-SUFFIX,awstrack.me
 DOMAIN-SUFFIX,awstrust.com
 DOMAIN-SUFFIX,awswaf.com
 DOMAIN-SUFFIX,boxofficemojo.com

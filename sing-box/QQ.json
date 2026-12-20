@@ -3,18 +3,9 @@
   "rules": [
     {
       "domain_suffix": [
-        "ad.weixin.qq.com",
-        "aegis.qq.com",
-        "e.qq.com",
-        "gdt.qq.com",
-        "gouhuo.qq.com",
-        "kg.qq.com",
-        "music.qq.com",
         "qlogo.cn",
         "qpic.cn",
-        "roblox.qq.com",
-        "roco.qq.com",
-        "y.qq.com"
+        "qq.com"
       ]
     }
   ]

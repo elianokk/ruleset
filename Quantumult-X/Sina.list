@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 26
+# Updated: 2026/12/16
+# Rule Count: 27
 
 host-suffix,97973.com,direct
 host-suffix,krcom.cn,direct
@@ -24,6 +24,7 @@ host-suffix,wbimg.com,direct
 host-suffix,wcdn.cn,direct
 host-suffix,weibo,direct
 host-suffix,weibo.cn,direct
+host-suffix,weibo.com,direct
 host-suffix,weibo.com.cn,direct
 host-suffix,weibocdn.com,direct
 host-suffix,weibopay.com,direct

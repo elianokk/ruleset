@@ -1,10 +1,32 @@
 {
-  "rules": 1626,
+  "rules": 1646,
   "clients": 8,
-  "brands": 62,
-  "products": 138,
-  "v2fly": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
-  "loyalsoldier": "202612152204",
+  "brands": 65,
+  "products": 147,
+  "v2fly": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "loyalsoldier": "202612192203",
+  "provenance": {
+    "github_run_id": null,
+    "github_run_attempt": null,
+    "source_sha256": "5f98f5721aef606ebe83e5032b5f303ed88757ac0c6e0574866e1bcba70af6de",
+    "v2fly_commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+    "loyalsoldier_tag": "202612192203",
+    "geosite_sha256": "5432e15b638ea2a1166afe87ffe14deacec2ad221871a1a1aab2594da56bf28b",
+    "build_inventory_sha256": "d181218ff7d1c11c483fb8869008344706a9cadec1f8ea57959e76d56904666b",
+    "client_artifacts_sha256": "91ea2863cb4ddec40f8696cc89bf6bd50a4a1599dbd7fbd52329540d0caba8c5",
+    "build_base_sha": null,
+    "compiler_sha256": {
+      "mihomo": "3252ed9449c0e904fd07452b18366b90da77e14a5696e567de11d7839d6cf4b6",
+      "sing-box": "3d017d140f8036abbadb1d66da82511a79db26312e46b2df03f19ec89f5cec1f"
+    }
+  },
+  "risk_gate": {
+    "baseline_commit": "59f0f66baa6e72c7ca3695089452380594d0986a",
+    "previous": 269,
+    "current": 269,
+    "new": [],
+    "status": "passed"
+  },
   "lifecycle": {
     "date": "2026-12-16",
     "temporary_records": 48543,
@@ -12,24 +34,6 @@
     "backlog": 0
   },
   "overlaps": [
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "+.ap-northeast-1.maas.aliyuncs.com",
-        "+.aliyuncs.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "+.ap-southeast-1.maas.aliyuncs.com",
-        "+.aliyuncs.com"
-      ],
-      "first": "AI Intl"
-    },
     {
       "left": "Games Intl",
       "right": "Media Intl",
@@ -52,60 +56,6 @@
       "left": "AI Intl",
       "right": "China-Native",
       "rules": [
-        "cn-hongkong.dashscope.aliyuncs.com",
-        "+.aliyuncs.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "+.cn-hongkong.maas.aliyuncs.com",
-        "+.aliyuncs.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "coding-intl.dashscope.aliyuncs.com",
-        "+.aliyuncs.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "dashscope-intl.aliyuncs.com",
-        "+.aliyuncs.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "dashscope-us.aliyuncs.com",
-        "+.aliyuncs.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "ernie-blog.cdn.bcebos.com",
-        "+.bcebos.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
         "ernie.baidu.com",
         "+.baidu.com"
       ],
@@ -113,10 +63,19 @@
     },
     {
       "left": "AI Intl",
-      "right": "China-Native",
+      "right": "Foreign Direct",
       "rules": [
-        "+.eu-central-1.maas.aliyuncs.com",
-        "+.aliyuncs.com"
+        "fonts.googleapis.com",
+        "fonts.googleapis.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "Foreign Direct",
+      "rules": [
+        "fonts.gstatic.com",
+        "fonts.gstatic.com"
       ],
       "first": "AI Intl"
     },
@@ -166,29 +125,20 @@
       "first": "AI Intl"
     },
     {
-      "left": "AI Intl",
+      "left": "Social Intl",
       "right": "China-Native",
       "rules": [
-        "hunyuan.ai.intl.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "+.hk.weibo.com",
+        "+.weibo.com"
       ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "hunyuan.ap-bangkok.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
-      ],
-      "first": "AI Intl"
+      "first": "Social Intl"
     },
     {
       "left": "AI Intl",
       "right": "China-Native",
       "rules": [
         "hunyuan.ap-beijing.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-beijing.tencentcloudapi.com"
       ],
       "first": "AI Intl"
     },
@@ -197,7 +147,7 @@
       "right": "China-Native",
       "rules": [
         "hunyuan.ap-chengdu.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-chengdu.tencentcloudapi.com"
       ],
       "first": "AI Intl"
     },
@@ -206,7 +156,7 @@
       "right": "China-Native",
       "rules": [
         "hunyuan.ap-chongqing.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-chongqing.tencentcloudapi.com"
       ],
       "first": "AI Intl"
     },
@@ -215,25 +165,7 @@
       "right": "China-Native",
       "rules": [
         "hunyuan.ap-guangzhou.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "hunyuan.ap-hongkong.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "hunyuan.ap-jakarta.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-guangzhou.tencentcloudapi.com"
       ],
       "first": "AI Intl"
     },
@@ -242,16 +174,7 @@
       "right": "China-Native",
       "rules": [
         "hunyuan.ap-nanjing.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "hunyuan.ap-seoul.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-nanjing.tencentcloudapi.com"
       ],
       "first": "AI Intl"
     },
@@ -260,7 +183,7 @@
       "right": "China-Native",
       "rules": [
         "hunyuan.ap-shanghai-fsi.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-shanghai-fsi.tencentcloudapi.com"
       ],
       "first": "AI Intl"
     },
@@ -269,7 +192,7 @@
       "right": "China-Native",
       "rules": [
         "hunyuan.ap-shanghai.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-shanghai.tencentcloudapi.com"
       ],
       "first": "AI Intl"
     },
@@ -278,70 +201,7 @@
       "right": "China-Native",
       "rules": [
         "hunyuan.ap-shenzhen-fsi.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "hunyuan.ap-singapore.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "hunyuan.ap-tokyo.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "hunyuan.eu-frankfurt.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "hunyuan.intl.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "hunyuan.na-ashburn.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "hunyuan.na-siliconvalley.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "hunyuan.sa-saopaulo.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-shenzhen-fsi.tencentcloudapi.com"
       ],
       "first": "AI Intl"
     },
@@ -359,7 +219,16 @@
       "right": "China-Native",
       "rules": [
         "hunyuan.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.tencentcloudapi.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "Media Intl",
+      "rules": [
+        "i.ytimg.com",
+        "+.ytimg.com"
       ],
       "first": "AI Intl"
     },
@@ -416,6 +285,15 @@
         "+.line.me"
       ],
       "first": "Media Intl"
+    },
+    {
+      "left": "Social Intl",
+      "right": "China-Native",
+      "rules": [
+        "+.my.weibo.com",
+        "+.weibo.com"
+      ],
+      "first": "Social Intl"
     },
     {
       "left": "News-Intl",
@@ -490,6 +368,15 @@
       "first": "Foreign Direct"
     },
     {
+      "left": "Social Intl",
+      "right": "China-Native",
+      "rules": [
+        "+.overseas.weibo.com",
+        "+.weibo.com"
+      ],
+      "first": "Social Intl"
+    },
+    {
       "left": "AI Intl",
       "right": "Social Intl",
       "rules": [
@@ -535,11 +422,56 @@
       "first": "AI Intl"
     },
     {
-      "left": "AI Intl",
+      "left": "Social Intl",
       "right": "China-Native",
       "rules": [
-        "+.us-east-1.maas.aliyuncs.com",
-        "+.aliyuncs.com"
+        "+.sg.weibo.com",
+        "+.weibo.com"
+      ],
+      "first": "Social Intl"
+    },
+    {
+      "left": "Social Intl",
+      "right": "China-Native",
+      "rules": [
+        "+.th.weibo.com",
+        "+.weibo.com"
+      ],
+      "first": "Social Intl"
+    },
+    {
+      "left": "Social Intl",
+      "right": "China-Native",
+      "rules": [
+        "+.tw.weibo.com",
+        "+.weibo.com"
+      ],
+      "first": "Social Intl"
+    },
+    {
+      "left": "Social Intl",
+      "right": "China-Native",
+      "rules": [
+        "+.us.weibo.com",
+        "+.weibo.com"
+      ],
+      "first": "Social Intl"
+    },
+    {
+      "left": "Media Intl",
+      "right": "China-Native",
+      "rules": [
+        "wetv.qq.com",
+        "+.qq.com"
+      ],
+      "first": "Media Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "Media Intl",
+      "rules": [
+        "www.youtube.com",
+        "+.youtube.com"
       ],
       "first": "AI Intl"
     },
@@ -551,9 +483,18 @@
         "+.baidu.com"
       ],
       "first": "AI Intl"
+    },
+    {
+      "left": "AI Intl",
+      "right": "Media Intl",
+      "rules": [
+        "yt3.ggpht.com",
+        "+.ggpht.com"
+      ],
+      "first": "AI Intl"
     }
   ],
-  "unused_reviews": 0,
+  "unused_reviews": 22,
   "example_order": [
     "pcdn",
     "Ads",
@@ -562,9 +503,9 @@
     "Privacy",
     "DNS CN",
     "APNs",
-    "Foreign Direct",
     "AI Intl",
     "Games Intl",
+    "Foreign Direct",
     "Media Intl",
     "News-Intl",
     "Social Intl",
@@ -573,8 +514,279 @@
     "Banks",
     "China"
   ],
-  "held": [],
-  "regional_holds": 60,
+  "held": [
+    [
+      "Finance",
+      "+.account-paypal.info",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.account-paypal.net",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.account-paypal.org",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.accountpaypal.com",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.accountpaypal.net",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.accountpaypal.org",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.login-paypal.com",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.login-paypal.info",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.pa9pal.com",
+      "近似拼写",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paaypal.com",
+      "近似拼写",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paipal.com",
+      "近似拼写",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.pavpal.com",
+      "近似拼写",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypa1.com",
+      "近似拼写",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypa1.org",
+      "近似拼写",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypaal.com",
+      "近似拼写",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-activate.com",
+      "PayPal 激活、登录或服务字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-activate.info",
+      "PayPal 激活、登录或服务字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-activate.org",
+      "PayPal 激活、登录或服务字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-database.com",
+      "PayPal 安全、通知或数据字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-database.us",
+      "PayPal 安全、通知或数据字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-login.com",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-login.info",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-login.org",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-login.us",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-notice.com",
+      "PayPal 安全、通知或数据字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-notify.com",
+      "PayPal 安全、通知或数据字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-secure.net",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-secure.org",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-security.net",
+      "PayPal 安全、通知或数据字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-security.org",
+      "PayPal 安全、通知或数据字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-service.org",
+      "PayPal 激活、登录或服务字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-signin.com",
+      "PayPal 激活、登录或服务字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-signin.us",
+      "PayPal 激活、登录或服务字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypal-support.com",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypali.net",
+      "近似拼写",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypalinsuranceservices.org",
+      "PayPal 激活、登录或服务字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypall.com",
+      "近似拼写",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypalservice.com",
+      "PayPal 激活、登录或服务字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypalx.com",
+      "近似拼写",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.paypaly.com",
+      "近似拼写",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.payppal.com",
+      "近似拼写",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.payypal.com",
+      "近似拼写",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.ppaypal.com",
+      "近似拼写",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.secure-paypal.info",
+      "品牌与登录或支持字样",
+      "paypal"
+    ],
+    [
+      "Finance",
+      "+.securepaypal.info",
+      "品牌与登录或支持字样",
+      "paypal"
+    ]
+  ],
+  "regional_holds": 144,
   "regional_quality_holds": [],
   "registration_date": "2026-12-15",
   "review_candidates": [
@@ -3068,7 +3280,7 @@
     "BMW": 0,
     "Volvo": 0,
     "Bridgestone": 0,
-    "Vercel": 0,
+    "Vercel": 5,
     "Zendesk": 0
   },
   "brand_review": {
@@ -3078,7 +3290,7 @@
     "covered": 1,
     "excluded": 12,
     "deferred": 891,
-    "new": 0,
+    "new": 5,
     "changed": 0,
     "removed": 0,
     "exact_hosts": 323
@@ -3095,6 +3307,7 @@
       "adobelogin.com",
       "ae.trip.com",
       "ai-sdk.dev",
+      "aliexpress.com",
       "api-free.deepl.com",
       "api-m.paypal.com",
       "api-m.sandbox.paypal.com",
@@ -3104,6 +3317,7 @@
       "api.deepl.com",
       "api.push.apple.com",
       "api.zotero.org",
+      "apis.google.com",
       "app.tuta.com",
       "apple-pay-gateway.apple.com",
       "appleid.apple.com",
@@ -3125,6 +3339,7 @@
       "cdn.oreillystatic.com",
       "challenges.cloudflare.com",
       "checkout.paypal.com",
+      "client.wns.windows.com",
       "cn-apple-pay-gateway.apple.com",
       "cn.alibabacloud.com",
       "cn.razerzone.com",
@@ -3140,9 +3355,11 @@
       "configure.mini.co.uk",
       "connect.facebook.net",
       "connect.pastahealth.com",
+      "content-autofill.googleapis.com",
       "controlplane.tailscale.com",
       "creditkarma.com",
       "csco.com.cn",
+      "csp.withgoogle.com",
       "dapi.kakao.com",
       "dashboard.heroku.com",
       "dashscope-intl.aliyuncs.com",
@@ -3150,6 +3367,7 @@
       "det-api.duolingo.cn",
       "det-api.duolingo.com",
       "developer.espressif.com",
+      "disneyaccount.com",
       "dk.trip.com",
       "dl.iina.io",
       "dmcdn.net",
@@ -3174,6 +3392,10 @@
       "easylist.to",
       "en.wikinews.org",
       "en.wikipedia.org",
+      "encrypted-tbn0.gstatic.com",
+      "encrypted-tbn1.gstatic.com",
+      "encrypted-tbn2.gstatic.com",
+      "encrypted-tbn3.gstatic.com",
       "englishtest-static.duolingo.cn",
       "englishtest.duolingo.cn",
       "englishtest.duolingo.com",
@@ -3186,9 +3408,14 @@
       "feedly.com",
       "fi.trip.com",
       "fly.io",
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
       "fr.trip.com",
+      "gateway.notify.windows.com",
+      "gemini.google.com",
       "githubsupport.com",
       "gitlab-assets.oss-cn-hongkong.aliyuncs.com",
+      "googleads.g.doubleclick.net",
       "gr.trip.com",
       "graph.facebook.com",
       "group.softbank",
@@ -3196,8 +3423,10 @@
       "hammerandchisel.ssl.zendesk.com",
       "himalaya-exchange.zendesk.com",
       "hk.trip.com",
+      "hk.weibo.com",
       "holdings.panasonic",
       "home.cern",
+      "i.ytimg.com",
       "icloud-content.com",
       "icloud.apple.com",
       "icloud.com",
@@ -3210,6 +3439,7 @@
       "ipcdn.apple.com",
       "ipgeo.vercel.app",
       "it.trip.com",
+      "jnn-pa.googleapis.com",
       "jp.trip.com",
       "js.hcaptcha.com",
       "ka-cs-scratchpad-audio.s3.amazonaws.com",
@@ -3219,8 +3449,12 @@
       "kauth.kakao.com",
       "kodi.tv",
       "kr.trip.com",
+      "lazada.com",
       "lazer.ppy.sh",
       "learning.oreilly.com",
+      "lh3.google.com",
+      "lh3.googleusercontent.com",
+      "lh5.googleusercontent.com",
       "localization-duostrings.duolingo.cn",
       "localization-duostrings.duolingo.com",
       "login.bmwusa.com",
@@ -3231,6 +3465,8 @@
       "logitechg.com",
       "logitechg.com.cn",
       "mailchimp.com",
+      "maps.googleapis.com",
+      "maps.gstatic.com",
       "me.com",
       "merchant.tmall.hk",
       "mibanco.bmw.es",
@@ -3242,6 +3478,7 @@
       "music.youtube.com",
       "mx.trip.com",
       "my.trip.com",
+      "my.weibo.com",
       "myfi.bmw.fr",
       "mypte.pearsonpte.com",
       "mysecurity.eufylife.com",
@@ -3252,10 +3489,14 @@
       "nz.trip.com",
       "objects.paypal.cn",
       "offers.bmw.co.uk",
+      "ogads-pa.clients6.google.com",
+      "ogs.google.com",
       "one.one.one.one",
       "onekey.zendesk.com",
       "opendata.cern.ch",
       "openweathermap.org",
+      "optimizationguide-pa.googleapis.com",
+      "overseas.weibo.com",
       "passport.anker.com",
       "pastahealth.com",
       "payments.braintree-api.com",
@@ -3263,6 +3504,7 @@
       "ph.trip.com",
       "pk.trip.com",
       "pl.trip.com",
+      "play.google.com",
       "pod-15-sunco-ws.zendesk.com",
       "portal.bridgestonegolf.com",
       "probe.bitbucket.io",
@@ -3280,6 +3522,8 @@
       "probe.workers.dev",
       "pt.trip.com",
       "push.apple.com",
+      "qq.com",
+      "qq.com.example.org",
       "quickbooks.api.intuit.com",
       "quickbooks.com",
       "redotpay.zendesk.com",
@@ -3293,22 +3537,28 @@
       "securelogin.mini.ca",
       "service.anker.com",
       "sg.trip.com",
+      "sg.weibo.com",
       "shop.bmw.co.uk",
       "shop.bridgestonegolf.com",
       "skills.sh",
       "sm2.doh.pub",
+      "ssl.gstatic.com",
       "static.cdninstagram.com",
+      "static.doubleclick.net",
       "static.zdassets.com",
       "status.zendesk.com",
       "stock.bmw.co.uk",
+      "streetviewpixels-pa.googleapis.com",
       "supercell.zendesk.com",
       "support.anker.com",
       "support.apple.com",
       "support.logi.com",
       "swcdn.apple.com",
       "talk-apps.kakao.com",
+      "td.doubleclick.net",
       "telegra.ph",
       "th.trip.com",
+      "th.weibo.com",
       "tiktokv.com",
       "tiktokv.com.edgekey.net",
       "tiktokv.us",
@@ -3324,18 +3574,24 @@
       "tripcdn.cn",
       "turbotax.intuit.com",
       "tw.trip.com",
+      "tw.weibo.com",
       "udemycdn.com",
       "uk.trip.com",
       "update.microsoft.com",
       "updates.cdn-apple.com",
       "us.trip.com",
+      "us.weibo.com",
       "usedcars.bmw.co.uk",
       "vercel.com",
       "vercel.live",
       "vercel.store",
       "vn.trip.com",
+      "waa-pa.clients6.google.com",
       "watch.plex.tv",
       "webofficial.kakaogames.com",
+      "weibo.com",
+      "weixin.qq.com",
+      "wetv.qq.com",
       "www.acer-group.com",
       "www.acer.com",
       "www.acer.com.cn",
@@ -3549,7 +3805,11 @@
       "www.firestonetire.com",
       "www.freecodecamp.org",
       "www.gcrtires.com",
+      "www.google-analytics.com",
       "www.google.com",
+      "www.googleapis.com",
+      "www.googletagmanager.com",
+      "www.gstatic.com",
       "www.hibdontire.com",
       "www.hsbc.com",
       "www.hsbc.com.cn",
@@ -3731,9 +3991,51 @@
       "www.w3schools.com",
       "www.wheelworks.net",
       "www.windy.com",
+      "www.youtube.com",
       "www.zendesk.com",
       "yonder-insurance.zendesk.com",
+      "yt3.ggpht.com",
       "zh.wikipedia.org"
+    ],
+    "gemini_required_hosts": [
+      "apis.google.com",
+      "content-autofill.googleapis.com",
+      "csp.withgoogle.com",
+      "encrypted-tbn0.gstatic.com",
+      "encrypted-tbn1.gstatic.com",
+      "encrypted-tbn2.gstatic.com",
+      "encrypted-tbn3.gstatic.com",
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "gemini.google.com",
+      "googleads.g.doubleclick.net",
+      "i.ytimg.com",
+      "jnn-pa.googleapis.com",
+      "lh3.google.com",
+      "lh3.googleusercontent.com",
+      "lh5.googleusercontent.com",
+      "maps.googleapis.com",
+      "maps.gstatic.com",
+      "ogads-pa.clients6.google.com",
+      "ogs.google.com",
+      "optimizationguide-pa.googleapis.com",
+      "play.google.com",
+      "ssl.gstatic.com",
+      "static.doubleclick.net",
+      "streetviewpixels-pa.googleapis.com",
+      "td.doubleclick.net",
+      "waa-pa.clients6.google.com",
+      "www.google-analytics.com",
+      "www.google.com",
+      "www.googleapis.com",
+      "www.googletagmanager.com",
+      "www.gstatic.com",
+      "www.youtube.com",
+      "yt3.ggpht.com"
+    ],
+    "gemini_ads_overlaps": [
+      "googleads.g.doubleclick.net",
+      "www.googletagmanager.com"
     ],
     "blocked_children": {
       "metrics.icloud.com": [
@@ -3846,14 +4148,91 @@
     ],
     "cases": [
       [
-        "dashscope-intl.aliyuncs.com",
+        "qq.com",
         [
-          "AI Intl",
-          "China-Native"
+          "Media Intl",
+          "Social Intl",
+          "QQ",
+          "Tencent",
+          "China-Native",
+          "China"
         ],
         [
-          "AI Intl",
+          "QQ",
+          "Tencent",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "weixin.qq.com",
+        [
+          "Weixin",
+          "QQ",
+          "Tencent",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Weixin",
+          "QQ",
+          "Tencent",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "wetv.qq.com",
+        [
+          "WeTV",
+          "Media Intl",
+          "QQ",
+          "Tencent",
+          "China-Native",
+          "China"
+        ],
+        [
+          "WeTV",
+          "Media Intl",
+          "QQ",
+          "Tencent",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "weibo.com",
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "qq.com.example.org",
+        [
+          "QQ",
+          "Tencent",
+          "Weibo",
           "China-Native"
+        ],
+        []
+      ],
+      [
+        "dashscope-intl.aliyuncs.com",
+        [
+          "AI Intl"
+        ],
+        [
+          "AI Intl"
         ]
       ],
       [
@@ -3920,12 +4299,10 @@
       [
         "gitlab-assets.oss-cn-hongkong.aliyuncs.com",
         [
-          "Gitlab",
-          "China"
+          "Gitlab"
         ],
         [
-          "Gitlab",
-          "China"
+          "Gitlab"
         ]
       ],
       [
@@ -3952,6 +4329,296 @@
         [
           "Duolingo CN",
           "Foreign Direct",
+          "China"
+        ]
+      ],
+      [
+        "aliexpress.com",
+        [
+          "AliExpress",
+          "E-commerce"
+        ],
+        [
+          "AliExpress",
+          "E-commerce"
+        ]
+      ],
+      [
+        "lazada.com",
+        [
+          "Lazada",
+          "E-commerce"
+        ],
+        [
+          "Lazada",
+          "E-commerce"
+        ]
+      ],
+      [
+        "client.wns.windows.com",
+        [
+          "Foreign Direct",
+          "Windows Push Notifications",
+          "Microsoft",
+          "China"
+        ],
+        [
+          "Foreign Direct",
+          "Windows Push Notifications",
+          "Microsoft",
+          "China"
+        ]
+      ],
+      [
+        "gateway.notify.windows.com",
+        [
+          "Foreign Direct",
+          "Windows Push Notifications",
+          "Microsoft",
+          "China"
+        ],
+        [
+          "Foreign Direct",
+          "Windows Push Notifications",
+          "Microsoft",
+          "China"
+        ]
+      ],
+      [
+        "hk.weibo.com",
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "probe.hk.weibo.com",
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "my.weibo.com",
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "probe.my.weibo.com",
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "overseas.weibo.com",
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "probe.overseas.weibo.com",
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "sg.weibo.com",
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "probe.sg.weibo.com",
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "th.weibo.com",
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "probe.th.weibo.com",
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "tw.weibo.com",
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "probe.tw.weibo.com",
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "us.weibo.com",
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ]
+      ],
+      [
+        "probe.us.weibo.com",
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
+          "China"
+        ],
+        [
+          "Social Intl",
+          "Weibo",
+          "Sina",
+          "China-Native",
           "China"
         ]
       ],
@@ -8682,12 +9349,12 @@
     ]
   },
   "national": {
-    "ipv4_count": 4139,
-    "ipv6_count": 1292,
-    "commit": "188fad39574a1f2b200f99810cba4b599821fec2"
+    "ipv4_count": 4134,
+    "ipv6_count": 1293,
+    "commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7"
   },
   "ip": {
-    "sets_checked": 1626,
+    "sets_checked": 1646,
     "counts": {
       "AI Intl": [
         2,
@@ -8734,12 +9401,12 @@
         4
       ],
       "China": [
-        4150,
-        1296
+        4145,
+        1297
       ],
       "China-Native": [
-        4144,
-        1296
+        4139,
+        1297
       ],
       "Cisco": [
         34,
@@ -9091,8 +9758,8 @@
       {
         "left": "China",
         "right": "China-Native",
-        "ipv4": 4139,
-        "ipv6": 1292,
+        "ipv4": 4134,
+        "ipv6": 1293,
         "example": "1.1.8.0/24",
         "scope": "region",
         "reason": "全国网段与外企直连共同组成 China。",
@@ -9576,21 +10243,21 @@
   "upstream": {
     "priority_groups": {
       "EBAY": 38,
-      "SOFTBANK": 19,
+      "ALIBABA": 24,
+      "ALIYUN": 16,
       "NINTENDO": 10,
-      "ALIBABA": 9,
       "HEROKU": 9,
       "MOTOROLA": 9,
       "AUXGROUP": 7,
       "CHINATELECOM": 7,
       "CHINAUNICOM": 5,
       "GLOBALSIGN": 5,
+      "JD": 5,
       "YAHOO": 5,
       "BYTEDANCE": 4,
       "CTRIP": 4,
-      "JD": 4,
       "OREILLY": 4,
-      "TENCENT": 4,
+      "VERCEL": 4,
       "2GIS": 3,
       "ADOBE": 3,
       "BESTBUY": 3,
@@ -9631,7 +10298,6 @@
       "HCAPTCHA": 1,
       "HKEDCITY": 1,
       "HM": 1,
-      "HUAWEI": 1,
       "IFAST": 1,
       "JETBRAINS": 1,
       "KASPERSKY": 1,
@@ -9647,15 +10313,16 @@
       "TAILSCALE": 1,
       "TEAMVIEWER": 1,
       "TED": 1,
+      "TENCENT": 1,
       "TEST-IPV6": 1,
       "THETYPE": 1,
       "ZEPLIN": 1
     },
     "counts": {
-      "none": 300,
-      "full": 157,
-      "narrower": 21,
-      "partial": 112,
+      "none": 299,
+      "full": 159,
+      "narrower": 22,
+      "partial": 106,
       "policy_only": 12
     },
     "groups": {
@@ -9759,9 +10426,9 @@
       },
       "ALIBABACLOUD": {
         "status": "partial",
-        "covered": 5,
+        "covered": 12,
         "total": 13,
-        "routed": 5,
+        "routed": 12,
         "blocker_only": 0
       },
       "ALJAZEERA": {
@@ -9773,10 +10440,10 @@
       },
       "ALPHABET": {
         "status": "partial",
-        "covered": 1087,
-        "total": 1100,
-        "routed": 1016,
-        "blocker_only": 71
+        "covered": 963,
+        "total": 980,
+        "routed": 891,
+        "blocker_only": 72
       },
       "AMAZONTRUST": {
         "status": "full",
@@ -10009,13 +10676,6 @@
         "routed": 0,
         "blocker_only": 0
       },
-      "BLOGSPOT": {
-        "status": "full",
-        "covered": 76,
-        "total": 76,
-        "routed": 76,
-        "blocker_only": 0
-      },
       "BLUEARCHIVE": {
         "status": "full",
         "covered": 3,
@@ -10165,17 +10825,17 @@
       },
       "CATEGORY-ADS": {
         "status": "partial",
-        "covered": 847,
+        "covered": 846,
         "total": 857,
-        "routed": 459,
-        "blocker_only": 388
+        "routed": 503,
+        "blocker_only": 343
       },
       "CATEGORY-ADS-AND-TELEMETRY": {
         "status": "partial",
-        "covered": 890,
+        "covered": 889,
         "total": 900,
-        "routed": 487,
-        "blocker_only": 403
+        "routed": 529,
+        "blocker_only": 360
       },
       "CATEGORY-ADS-IR": {
         "status": "full",
@@ -10186,16 +10846,16 @@
       },
       "CATEGORY-AI-CHAT-!CN": {
         "status": "partial",
-        "covered": 239,
-        "total": 240,
-        "routed": 236,
+        "covered": 249,
+        "total": 250,
+        "routed": 246,
         "blocker_only": 3
       },
       "CATEGORY-AI-CN": {
         "status": "partial",
-        "covered": 130,
-        "total": 131,
-        "routed": 130,
+        "covered": 132,
+        "total": 133,
+        "routed": 132,
         "blocker_only": 0
       },
       "CATEGORY-AI-RU": {
@@ -10235,9 +10895,9 @@
       },
       "CATEGORY-BANK-CN": {
         "status": "full",
-        "covered": 60,
-        "total": 60,
-        "routed": 60,
+        "covered": 140,
+        "total": 140,
+        "routed": 140,
         "blocker_only": 0
       },
       "CATEGORY-BANK-IR": {
@@ -10263,9 +10923,9 @@
       },
       "CATEGORY-BANK-RU": {
         "status": "full",
-        "covered": 362,
-        "total": 362,
-        "routed": 362,
+        "covered": 360,
+        "total": 360,
+        "routed": 360,
         "blocker_only": 0
       },
       "CATEGORY-BETTING-RU": {
@@ -10305,9 +10965,9 @@
       },
       "CATEGORY-CDN-!CN": {
         "status": "partial",
-        "covered": 193,
+        "covered": 192,
         "total": 197,
-        "routed": 190,
+        "routed": 189,
         "blocker_only": 3
       },
       "CATEGORY-CDN-CN": {
@@ -10319,9 +10979,9 @@
       },
       "CATEGORY-CN-EXPAT": {
         "status": "partial",
-        "covered": 274,
-        "total": 387,
-        "routed": 269,
+        "covered": 272,
+        "total": 386,
+        "routed": 267,
         "blocker_only": 5
       },
       "CATEGORY-COLLABORATE-CN": {
@@ -10340,13 +11000,13 @@
       },
       "CATEGORY-COMPANIES": {
         "status": "partial",
-        "covered": 7276,
-        "total": 8585,
-        "routed": 7067,
-        "blocker_only": 209
+        "covered": 6932,
+        "total": 8243,
+        "routed": 6722,
+        "blocker_only": 210
       },
       "CATEGORY-CONSENT-MANAGEMENT": {
-        "status": "none",
+        "status": "narrower",
         "covered": 0,
         "total": 14,
         "routed": 0,
@@ -10375,16 +11035,16 @@
       },
       "CATEGORY-DEV": {
         "status": "partial",
-        "covered": 703,
-        "total": 705,
-        "routed": 703,
-        "blocker_only": 0
+        "covered": 702,
+        "total": 734,
+        "routed": 700,
+        "blocker_only": 2
       },
       "CATEGORY-DEV-CN": {
         "status": "full",
-        "covered": 135,
-        "total": 135,
-        "routed": 135,
+        "covered": 149,
+        "total": 149,
+        "routed": 149,
         "blocker_only": 0
       },
       "CATEGORY-DOCUMENTS-CN": {
@@ -10404,7 +11064,7 @@
       "CATEGORY-ECOMMERCE": {
         "status": "partial",
         "covered": 1278,
-        "total": 1330,
+        "total": 1331,
         "routed": 1268,
         "blocker_only": 10
       },
@@ -10417,9 +11077,9 @@
       },
       "CATEGORY-EDUCATION-CN": {
         "status": "full",
-        "covered": 214,
-        "total": 214,
-        "routed": 214,
+        "covered": 212,
+        "total": 212,
+        "routed": 212,
         "blocker_only": 0
       },
       "CATEGORY-EDUCATION-IR": {
@@ -10438,9 +11098,9 @@
       },
       "CATEGORY-ELECTRONIC-CN": {
         "status": "full",
-        "covered": 93,
-        "total": 93,
-        "routed": 93,
+        "covered": 97,
+        "total": 97,
+        "routed": 97,
         "blocker_only": 0
       },
       "CATEGORY-EMBY": {
@@ -10466,17 +11126,17 @@
       },
       "CATEGORY-ENTERTAINMENT": {
         "status": "partial",
-        "covered": 2027,
-        "total": 2176,
-        "routed": 2021,
+        "covered": 2146,
+        "total": 2169,
+        "routed": 2140,
         "blocker_only": 6
       },
       "CATEGORY-ENTERTAINMENT-CN": {
         "status": "partial",
-        "covered": 741,
-        "total": 742,
-        "routed": 736,
-        "blocker_only": 5
+        "covered": 968,
+        "total": 969,
+        "routed": 962,
+        "blocker_only": 6
       },
       "CATEGORY-ENTERTAINMENT-RU": {
         "status": "full",
@@ -10487,10 +11147,10 @@
       },
       "CATEGORY-FINANCE": {
         "status": "partial",
-        "covered": 661,
-        "total": 667,
-        "routed": 661,
-        "blocker_only": 0
+        "covered": 1269,
+        "total": 1275,
+        "routed": 1268,
+        "blocker_only": 1
       },
       "CATEGORY-FLIGHT-SIMULATOR": {
         "status": "partial",
@@ -10536,31 +11196,31 @@
       },
       "CATEGORY-GAME-PLATFORMS-DOWNLOAD": {
         "status": "partial",
-        "covered": 489,
+        "covered": 488,
         "total": 491,
-        "routed": 489,
+        "routed": 488,
         "blocker_only": 0
       },
       "CATEGORY-GAMES": {
         "status": "partial",
-        "covered": 1068,
-        "total": 1085,
-        "routed": 1068,
-        "blocker_only": 0
+        "covered": 1181,
+        "total": 1198,
+        "routed": 1180,
+        "blocker_only": 1
       },
       "CATEGORY-GAMES-!CN": {
         "status": "partial",
-        "covered": 871,
-        "total": 887,
-        "routed": 871,
+        "covered": 869,
+        "total": 885,
+        "routed": 869,
         "blocker_only": 0
       },
       "CATEGORY-GAMES-CN": {
         "status": "partial",
-        "covered": 197,
-        "total": 198,
-        "routed": 197,
-        "blocker_only": 0
+        "covered": 312,
+        "total": 313,
+        "routed": 311,
+        "blocker_only": 1
       },
       "CATEGORY-GOV-IR": {
         "status": "none",
@@ -10587,8 +11247,8 @@
         "status": "full",
         "covered": 49,
         "total": 49,
-        "routed": 47,
-        "blocker_only": 2
+        "routed": 45,
+        "blocker_only": 4
       },
       "CATEGORY-INSURANCE-IR": {
         "status": "none",
@@ -10599,9 +11259,9 @@
       },
       "CATEGORY-IP-GEO-DETECT": {
         "status": "partial",
-        "covered": 1658,
-        "total": 1704,
-        "routed": 1658,
+        "covered": 1659,
+        "total": 1705,
+        "routed": 1659,
         "blocker_only": 0
       },
       "CATEGORY-IPFS": {
@@ -10753,9 +11413,9 @@
       },
       "CATEGORY-ORGS": {
         "status": "full",
-        "covered": 131,
-        "total": 131,
-        "routed": 131,
+        "covered": 123,
+        "total": 123,
+        "routed": 123,
         "blocker_only": 0
       },
       "CATEGORY-OUTSOURCE-CN": {
@@ -10795,9 +11455,9 @@
       },
       "CATEGORY-PT": {
         "status": "partial",
-        "covered": 69,
+        "covered": 70,
         "total": 126,
-        "routed": 69,
+        "routed": 70,
         "blocker_only": 0
       },
       "CATEGORY-PUBLIC-TRACKER": {
@@ -10823,16 +11483,16 @@
       },
       "CATEGORY-RU": {
         "status": "partial",
-        "covered": 631,
-        "total": 1188,
-        "routed": 496,
+        "covered": 625,
+        "total": 1177,
+        "routed": 490,
         "blocker_only": 135
       },
       "CATEGORY-SCHOLAR-!CN": {
         "status": "full",
-        "covered": 466,
-        "total": 466,
-        "routed": 466,
+        "covered": 465,
+        "total": 465,
+        "routed": 465,
         "blocker_only": 0
       },
       "CATEGORY-SCHOLAR-CN": {
@@ -10879,16 +11539,16 @@
       },
       "CATEGORY-SOCIAL-MEDIA-!CN": {
         "status": "partial",
-        "covered": 623,
-        "total": 627,
-        "routed": 621,
+        "covered": 619,
+        "total": 625,
+        "routed": 617,
         "blocker_only": 2
       },
       "CATEGORY-SOCIAL-MEDIA-CN": {
         "status": "full",
-        "covered": 57,
-        "total": 57,
-        "routed": 57,
+        "covered": 117,
+        "total": 117,
+        "routed": 117,
         "blocker_only": 0
       },
       "CATEGORY-SOCIAL-MEDIA-IR": {
@@ -10937,8 +11597,8 @@
         "status": "full",
         "covered": 241,
         "total": 241,
-        "routed": 150,
-        "blocker_only": 91
+        "routed": 159,
+        "blocker_only": 82
       },
       "CATEGORY-TM": {
         "status": "narrower",
@@ -11004,10 +11664,10 @@
         "blocker_only": 0
       },
       "CCB": {
-        "status": "partial",
-        "covered": 15,
+        "status": "full",
+        "covered": 16,
         "total": 16,
-        "routed": 15,
+        "routed": 16,
         "blocker_only": 0
       },
       "CDEK": {
@@ -11040,9 +11700,9 @@
       },
       "CHINA-LIST": {
         "status": "partial",
-        "covered": 13166,
-        "total": 107769,
-        "routed": 13058,
+        "covered": 13098,
+        "total": 107792,
+        "routed": 12990,
         "blocker_only": 108
       },
       "CHINAPOST": {
@@ -11060,10 +11720,10 @@
         "blocker_only": 0
       },
       "CITIC": {
-        "status": "partial",
-        "covered": 15,
+        "status": "full",
+        "covered": 17,
         "total": 17,
-        "routed": 15,
+        "routed": 17,
         "blocker_only": 0
       },
       "CITIZENLAB": {
@@ -11109,10 +11769,10 @@
         "blocker_only": 0
       },
       "CMB": {
-        "status": "partial",
-        "covered": 21,
+        "status": "full",
+        "covered": 22,
         "total": 22,
-        "routed": 21,
+        "routed": 22,
         "blocker_only": 0
       },
       "CODE": {
@@ -11218,13 +11878,6 @@
         "covered": 3,
         "total": 3,
         "routed": 3,
-        "blocker_only": 0
-      },
-      "DISNEY": {
-        "status": "partial",
-        "covered": 98,
-        "total": 225,
-        "routed": 98,
         "blocker_only": 0
       },
       "DISQUS": {
@@ -11495,10 +12148,10 @@
       },
       "GEOLOCATION-CN": {
         "status": "partial",
-        "covered": 5569,
-        "total": 5574,
-        "routed": 5541,
-        "blocker_only": 28
+        "covered": 8512,
+        "total": 8596,
+        "routed": 8439,
+        "blocker_only": 73
       },
       "GETTYIMAGES": {
         "status": "narrower",
@@ -11554,13 +12207,6 @@
         "covered": 58,
         "total": 58,
         "routed": 58,
-        "blocker_only": 0
-      },
-      "GOOGLE-REGISTRY": {
-        "status": "full",
-        "covered": 13,
-        "total": 13,
-        "routed": 13,
         "blocker_only": 0
       },
       "GOOGLE-REGISTRY-TLD": {
@@ -11736,6 +12382,13 @@
         "covered": 2,
         "total": 2,
         "routed": 2,
+        "blocker_only": 0
+      },
+      "HUNANTV": {
+        "status": "full",
+        "covered": 13,
+        "total": 13,
+        "routed": 13,
         "blocker_only": 0
       },
       "HUOBI": {
@@ -12167,16 +12820,16 @@
       },
       "MAILRU": {
         "status": "partial",
-        "covered": 128,
-        "total": 301,
-        "routed": 75,
+        "covered": 126,
+        "total": 299,
+        "routed": 73,
         "blocker_only": 53
       },
       "MAILRU-GROUP": {
         "status": "partial",
-        "covered": 128,
-        "total": 301,
-        "routed": 75,
+        "covered": 126,
+        "total": 299,
+        "routed": 73,
         "blocker_only": 53
       },
       "MAINICHI": {
@@ -12191,13 +12844,6 @@
         "covered": 0,
         "total": 1,
         "routed": 0,
-        "blocker_only": 0
-      },
-      "MCDONALDS": {
-        "status": "partial",
-        "covered": 4,
-        "total": 43,
-        "routed": 4,
         "blocker_only": 0
       },
       "MEADJOHNSON": {
@@ -12636,9 +13282,9 @@
       },
       "PCCW": {
         "status": "partial",
-        "covered": 13,
-        "total": 31,
-        "routed": 13,
+        "covered": 12,
+        "total": 30,
+        "routed": 12,
         "blocker_only": 0
       },
       "PICACG": {
@@ -12762,9 +13408,9 @@
       },
       "PRIVATE": {
         "status": "partial",
-        "covered": 8,
+        "covered": 12,
         "total": 133,
-        "routed": 8,
+        "routed": 12,
         "blocker_only": 0
       },
       "PROGRESS": {
@@ -12825,9 +13471,9 @@
       },
       "QCLOUD": {
         "status": "partial",
-        "covered": 344,
+        "covered": 340,
         "total": 347,
-        "routed": 343,
+        "routed": 339,
         "blocker_only": 1
       },
       "QUANTIL": {
@@ -13194,13 +13840,6 @@
         "routed": 25,
         "blocker_only": 0
       },
-      "STARBUCKS": {
-        "status": "partial",
-        "covered": 1,
-        "total": 67,
-        "routed": 1,
-        "blocker_only": 0
-      },
       "STEAMINVENTORYHELPER": {
         "status": "full",
         "covered": 3,
@@ -13280,9 +13919,9 @@
       },
       "TBANK-RU": {
         "status": "full",
-        "covered": 114,
-        "total": 114,
-        "routed": 114,
+        "covered": 112,
+        "total": 112,
+        "routed": 112,
         "blocker_only": 0
       },
       "TECHTIMES": {
@@ -13378,9 +14017,9 @@
       },
       "TLD-!CN": {
         "status": "partial",
-        "covered": 58,
+        "covered": 59,
         "total": 817,
-        "routed": 58,
+        "routed": 59,
         "blocker_only": 0
       },
       "TLD-CN": {
@@ -13875,14 +14514,14 @@
       }
     },
     "gap_counts": {
-      "narrower": 402,
-      "open": 235,
-      "blocked": 261,
-      "regional": 327,
-      "managed": 134,
-      "limited_elsewhere": 59,
-      "other": 350,
-      "pattern": 22,
+      "narrower": 403,
+      "open": 248,
+      "blocked": 220,
+      "regional": 191,
+      "limited_elsewhere": 67,
+      "managed": 206,
+      "other": 480,
+      "pattern": 23,
       "business": 12,
       "tenant": 13,
       "deferred": 1091,
@@ -13938,6 +14577,11 @@
         ]
       },
       "ADOBE": {
+        "limited_elsewhere": [
+          "suffix:2o7.net",
+          "suffix:omniture.com",
+          "suffix:omtrdc.net"
+        ],
         "blocked": [
           "suffix:adobestats.io",
           "suffix:demdex.net",
@@ -13998,55 +14642,54 @@
           "suffix:aedns.ru",
           "suffix:aeplatform.ru",
           "suffix:aestatic.net",
-          "suffix:alibabacloud.co.in",
           "suffix:aliexpress.ru",
           "suffix:alihealth.hk",
+          "suffix:ap-southeast-1.aliyuncs.com",
+          "suffix:cn-hongkong.aliyuncs.com",
           "suffix:fliggy.hk",
+          "suffix:oss-ap-northeast-1.aliyuncs.com",
+          "suffix:oss-ap-northeast-2.aliyuncs.com",
+          "suffix:oss-ap-south-1.aliyuncs.com",
+          "suffix:oss-ap-southeast-1.aliyuncs.com",
+          "suffix:oss-ap-southeast-2.aliyuncs.com",
+          "suffix:oss-ap-southeast-3.aliyuncs.com",
+          "suffix:oss-ap-southeast-5.aliyuncs.com",
+          "suffix:oss-ap-southeast-6.aliyuncs.com",
+          "suffix:oss-ap-southeast-7.aliyuncs.com",
+          "suffix:oss-eu-central-1.aliyuncs.com",
+          "suffix:oss-eu-west-1.aliyuncs.com",
+          "suffix:oss-me-east-1.aliyuncs.com",
+          "suffix:oss-us-east-1.aliyuncs.com",
+          "suffix:oss-us-west-1.aliyuncs.com",
           "suffix:tmall.ru"
         ],
-        "narrower": [
-          "suffix:alibabacloud.com"
-        ],
-        "limited_elsewhere": [
+        "other": [
+          "suffix:alibabacloud.co.in",
           "suffix:alibabacloud.com.au",
           "suffix:alibabacloud.com.hk",
           "suffix:alibabacloud.com.my",
           "suffix:alibabacloud.com.sg",
           "suffix:alibabacloud.com.tw",
           "suffix:alicloud.com",
-          "suffix:alipay.hk",
-          "suffix:tmall.hk"
-        ],
-        "other": [
           "suffix:alipaymo.com",
+          "suffix:lazada.com",
           "suffix:youku.tv",
           "suffix:youkuplay.com"
         ],
-        "regional": [
-          "suffix:ap-southeast-1.aliyuncs.com",
-          "suffix:cn-hongkong.aliyuncs.com",
-          "suffix:oss-ap-northeast-1.aliyuncs.com",
-          "suffix:oss-ap-northeast-2.aliyuncs.com",
-          "suffix:oss-ap-south-1.aliyuncs.com",
-          "suffix:oss-ap-southeast-1.aliyuncs.com",
-          "suffix:oss-ap-southeast-2.aliyuncs.com",
-          "suffix:oss-ap-southeast-3.aliyuncs.com",
-          "suffix:oss-ap-southeast-5.aliyuncs.com",
-          "suffix:oss-ap-southeast-6.aliyuncs.com",
-          "suffix:oss-ap-southeast-7.aliyuncs.com",
+        "narrower": [
+          "suffix:alibabacloud.com"
+        ],
+        "limited_elsewhere": [
+          "suffix:alipay.hk",
           "suffix:oss-cn-hongkong.aliyuncs.com",
-          "suffix:oss-eu-central-1.aliyuncs.com",
-          "suffix:oss-eu-west-1.aliyuncs.com",
-          "suffix:oss-me-east-1.aliyuncs.com",
-          "suffix:oss-us-east-1.aliyuncs.com",
-          "suffix:oss-us-west-1.aliyuncs.com"
+          "suffix:tmall.hk"
         ]
       },
       "ALIYUN": {
         "blocked": [
           "suffix:adash.man.aliyuncs.com"
         ],
-        "regional": [
+        "open": [
           "suffix:ap-southeast-1.aliyuncs.com",
           "suffix:cn-hongkong.aliyuncs.com",
           "suffix:oss-ap-northeast-1.aliyuncs.com",
@@ -14058,12 +14701,14 @@
           "suffix:oss-ap-southeast-5.aliyuncs.com",
           "suffix:oss-ap-southeast-6.aliyuncs.com",
           "suffix:oss-ap-southeast-7.aliyuncs.com",
-          "suffix:oss-cn-hongkong.aliyuncs.com",
           "suffix:oss-eu-central-1.aliyuncs.com",
           "suffix:oss-eu-west-1.aliyuncs.com",
           "suffix:oss-me-east-1.aliyuncs.com",
           "suffix:oss-us-east-1.aliyuncs.com",
           "suffix:oss-us-west-1.aliyuncs.com"
+        ],
+        "limited_elsewhere": [
+          "suffix:oss-cn-hongkong.aliyuncs.com"
         ]
       },
       "AMAZON": {
@@ -14074,6 +14719,9 @@
         ],
         "business": [
           "suffix:amazon-adsystem.com"
+        ],
+        "limited_elsewhere": [
+          "suffix:awstrack.me"
         ],
         "blocked": [
           "suffix:serving-sys.com"
@@ -14162,6 +14810,7 @@
           "exact:init-s01st.push.apple.com",
           "exact:init.ess.apple.com",
           "exact:iosapps.itunes.g.aaplimg.com",
+          "exact:ipcdn.apple.com",
           "exact:iphone-ld.apple.com",
           "exact:iphone-ld.origin-apple.com.akadns.net",
           "exact:is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net",
@@ -14223,6 +14872,11 @@
           "exact:iadsdk.apple.com"
         ]
       },
+      "APPLE-MUSIC": {
+        "other": [
+          "exact:amp-api-edge.media.apple.com"
+        ]
+      },
       "ATLASSIAN": {
         "tenant": [
           "suffix:bitbucket.io"
@@ -14272,6 +14926,9 @@
           "suffix:nwcdinfosec.cn",
           "suffix:route53.cn",
           "suffix:sagemaker.com.cn"
+        ],
+        "limited_elsewhere": [
+          "suffix:awstrack.me"
         ]
       },
       "AWS-CN": {
@@ -14375,7 +15032,11 @@
           "suffix:windowsazurestatus.cn"
         ]
       },
-      "BAIDU": {},
+      "BAIDU": {
+        "blocked": [
+          "suffix:mobads-pre-config.cdn.bcebos.com"
+        ]
+      },
       "BESTBUY": {
         "open": [
           "suffix:bestbuy.cn",
@@ -15272,6 +15933,7 @@
         ],
         "other": [
           "suffix:bytedapm.com",
+          "suffix:byteoversea.com",
           "suffix:cici.com",
           "suffix:ciciai.com",
           "suffix:ciciaicdn.com",
@@ -15316,7 +15978,6 @@
           "suffix:ttoverseaus.net",
           "suffix:ttwstatic.com",
           "exact:bytedance.map.fastly.net",
-          "exact:p16-tiktok-dm-sticker-sign-sg.ibyteimg.com",
           "exact:p16-tiktokcdn-com.akamaized.net"
         ],
         "open": [
@@ -15326,7 +15987,6 @@
           "suffix:ibytedtos.com"
         ],
         "limited_elsewhere": [
-          "suffix:byteoversea.com",
           "suffix:byteoversea.net",
           "suffix:ibyteimg.com"
         ],
@@ -15483,6 +16143,14 @@
           "suffix:digicert.cn"
         ]
       },
+      "DISNEY": {
+        "pattern": [
+          "regexp:^hses[1-7]?\\.akamaized\\.net$"
+        ],
+        "blocked": [
+          "exact:disney.my.sentry.io"
+        ]
+      },
       "DMM": {
         "blocked": [
           "suffix:bluekai.com",
@@ -15564,6 +16232,9 @@
         ],
         "narrower": [
           "suffix:ebay.cn"
+        ],
+        "limited_elsewhere": [
+          "suffix:ebayadvertising.com"
         ]
       },
       "ENTRUST": {
@@ -15597,6 +16268,9 @@
         ],
         "blocked": [
           "suffix:facebookads.com"
+        ],
+        "limited_elsewhere": [
+          "suffix:liverail.com"
         ]
       },
       "FARFETCH": {
@@ -15604,6 +16278,11 @@
           "suffix:farfetch.cn",
           "suffix:farfetch.com.cn",
           "suffix:farfetch.net.cn"
+        ]
+      },
+      "FASTLY": {
+        "limited_elsewhere": [
+          "suffix:fastly-insights.com"
         ]
       },
       "FASTSTONE": {
@@ -15617,10 +16296,15 @@
         ]
       },
       "FIREBASE": {
+        "limited_elsewhere": [
+          "suffix:crashlytics.com"
+        ],
         "blocked": [
           "exact:crashlyticsreports-pa.googleapis.com",
+          "exact:firebase-settings.crashlytics.com",
           "exact:firebaselogging-pa.googleapis.com",
-          "exact:firebaselogging.googleapis.com"
+          "exact:firebaselogging.googleapis.com",
+          "exact:update.crashlytics.com"
         ]
       },
       "FLYIO": {
@@ -15715,7 +16399,6 @@
           "suffix:doubleclick.com",
           "suffix:doubleclick.ne.jp",
           "suffix:google-analytics-cn.com",
-          "suffix:google-analytics.com",
           "suffix:googleadapis.com",
           "suffix:googleads-cn.com",
           "suffix:googleads.com",
@@ -15744,6 +16427,7 @@
           "exact:dartsearch-cn.net",
           "exact:doubleclick-cn.net",
           "exact:doubleclick.net",
+          "exact:firebase-settings.crashlytics.com",
           "exact:google-analytics-cn.com",
           "exact:google-analytics.com",
           "exact:googleadservices-cn.com",
@@ -15757,10 +16441,17 @@
           "exact:googletraveladservices-cn.com",
           "exact:googletraveladservices.com",
           "exact:googlevads-cn.com",
-          "exact:service.urchin.com"
+          "exact:service.urchin.com",
+          "exact:update.crashlytics.com"
         ],
         "limited_elsewhere": [
-          "suffix:doubleclick.net"
+          "suffix:admeld.com",
+          "suffix:apture.com",
+          "suffix:crashlytics.com"
+        ],
+        "narrower": [
+          "suffix:doubleclick.net",
+          "suffix:google-analytics.com"
         ],
         "business": [
           "suffix:googleadservices.com",
@@ -15972,7 +16663,7 @@
         ]
       },
       "HUAWEI": {
-        "regional": [
+        "other": [
           "suffix:ae-ad-1.myhuaweicloud.com",
           "suffix:af-east-201.myhuaweicloud.com",
           "suffix:af-north-1.myhuaweicloud.com",
@@ -15999,6 +16690,7 @@
           "suffix:eu-west-1.myhuaweicloud.com",
           "suffix:eu-west-101.myhuaweicloud.com",
           "suffix:eu-west-201.myhuaweicloud.com",
+          "suffix:huaweicloud-dns.org",
           "suffix:la-north-2.myhuaweicloud.com",
           "suffix:la-north-205.myhuaweicloud.com",
           "suffix:la-south-2.myhuaweicloud.com",
@@ -16021,9 +16713,6 @@
         ],
         "blocked": [
           "suffix:dt.dbankcloud.ru"
-        ],
-        "open": [
-          "suffix:huaweicloud-dns.org"
         ]
       },
       "HYPERGRYPH": {
@@ -16187,7 +16876,8 @@
           "suffix:jd.co.th",
           "suffix:jd.hk",
           "suffix:jd.id",
-          "suffix:jd.ru"
+          "suffix:jd.ru",
+          "suffix:jdcloud-edu.com"
         ]
       },
       "JETBRAINS": {
@@ -16257,6 +16947,9 @@
         ]
       },
       "LINKEDIN": {
+        "limited_elsewhere": [
+          "suffix:bizographics.com"
+        ],
         "open": [
           "suffix:licdn.cn",
           "suffix:linkedin.cn"
@@ -16299,6 +16992,9 @@
         ],
         "blocked": [
           "suffix:facebookads.com"
+        ],
+        "limited_elsewhere": [
+          "suffix:liverail.com"
         ]
       },
       "MICROSOFT": {
@@ -16925,23 +17621,6 @@
         ]
       },
       "SHUQI": {},
-      "SINA": {
-        "blocked": [
-          "suffix:adimg.uve.weibo.com",
-          "suffix:alitui.weibo.com",
-          "suffix:biz.weibo.com",
-          "suffix:click.uve.weibo.com"
-        ],
-        "other": [
-          "suffix:hk.weibo.com",
-          "suffix:my.weibo.com",
-          "suffix:overseas.weibo.com",
-          "suffix:sg.weibo.com",
-          "suffix:th.weibo.com",
-          "suffix:tw.weibo.com",
-          "suffix:us.weibo.com"
-        ]
-      },
       "SKILLSHARE": {
         "narrower": [
           "suffix:skillshare.com"
@@ -16949,9 +17628,10 @@
       },
       "SNODEHOME": {},
       "SOFTBANK": {
-        "open": [
+        "other": [
           "suffix:sb-mobile.jp",
           "suffix:sb-telecom.net",
+          "suffix:softbank",
           "suffix:softbank-ipo.com",
           "suffix:softbank-jp.com",
           "suffix:softbank-robotics.com",
@@ -16969,9 +17649,6 @@
           "suffix:softbankusa.net",
           "suffix:softbankventuresasia.com",
           "suffix:softbankworld.com"
-        ],
-        "narrower": [
-          "suffix:softbank"
         ]
       },
       "SPEEDTEST": {
@@ -17022,6 +17699,9 @@
         "open": [
           "suffix:gstore.val.manlaxy.com",
           "suffix:st.dl.pinyuncloud.com"
+        ],
+        "other": [
+          "exact:steamcdn-a.akamaihd.net"
         ]
       },
       "SWIFT": {
@@ -17080,52 +17760,7 @@
         ]
       },
       "TENCENT": {
-        "blocked": [
-          "suffix:ad.browser.qq.com",
-          "suffix:ad.qq.com",
-          "suffix:ad.qun.qq.com",
-          "suffix:adfilter.imtt.qq.com",
-          "suffix:adnet.qq.com",
-          "suffix:adping.qq.com",
-          "suffix:adpm.app.qq.com",
-          "suffix:adsclick.qq.com",
-          "suffix:adsfile.qq.com",
-          "suffix:adshmmsg.qq.com",
-          "suffix:adslvfile.qq.com",
-          "suffix:adslvseed.qq.com",
-          "suffix:adsmind.apdcdn.tc.qq.com",
-          "suffix:adsqqclick.qq.com",
-          "suffix:adstestview.qq.com",
-          "suffix:adsview.qq.com",
-          "suffix:adsview2.qq.com",
-          "suffix:adv.app.qq.com",
-          "suffix:adver.qq.com",
-          "suffix:beacon.cdn.qq.com",
-          "suffix:beacon.qq.com",
-          "suffix:beaconcdn.qq.com",
-          "suffix:btrace.qq.com",
-          "suffix:bugly.qq.com",
-          "suffix:hq-tracking.qq.com",
-          "suffix:htrace.wetvinfo.com",
-          "suffix:isdspeed.qq.com",
-          "suffix:log.tbs.qq.com",
-          "suffix:mdt.qq.com",
-          "suffix:monitor.uu.qq.com",
-          "suffix:mpush.qq.com",
-          "suffix:mtrace.qq.com",
-          "suffix:pingjs.qq.com",
-          "suffix:pmir.3g.qq.com",
-          "suffix:push.qq.com",
-          "suffix:qqdata.ab.qq.com",
-          "suffix:report.qqweb.qq.com",
-          "suffix:rmonitor.qq.com",
-          "suffix:sngmta.qq.com",
-          "suffix:tajs.qq.com",
-          "suffix:tcss.qq.com",
-          "suffix:trace.qq.com",
-          "suffix:wit.qq.com"
-        ],
-        "regional": [
+        "other": [
           "suffix:ap-bangkok.myqcloud.com",
           "suffix:ap-bangkok.tencentcos.cn",
           "suffix:ap-bangkok.tencentcos.com",
@@ -17169,6 +17804,8 @@
           "suffix:eu-moscow.tencentcos.com.cn",
           "suffix:ger.file.myqcloud.com",
           "suffix:hk.file.myqcloud.com",
+          "suffix:intltencentcos.com",
+          "suffix:levelinfinite.com",
           "suffix:na-ashburn.myqcloud.com",
           "suffix:na-ashburn.tencentcos.cn",
           "suffix:na-ashburn.tencentcos.com",
@@ -17181,24 +17818,22 @@
           "suffix:na-toronto.tencentcos.cn",
           "suffix:na-toronto.tencentcos.com",
           "suffix:na-toronto.tencentcos.com.cn",
+          "suffix:nikke-en.com",
+          "suffix:rumt-sg.com",
+          "suffix:rumt-us.com",
           "suffix:sa-saopaulo.myqcloud.com",
           "suffix:sa-saopaulo.tencentcos.cn",
           "suffix:sa-saopaulo.tencentcos.com",
           "suffix:sa-saopaulo.tencentcos.com.cn",
-          "suffix:sgp.file.myqcloud.com"
+          "suffix:sgp.file.myqcloud.com",
+          "suffix:tencentgames.com",
+          "suffix:webnovel.com"
+        ],
+        "blocked": [
+          "suffix:htrace.wetvinfo.com"
         ],
         "open": [
-          "suffix:intltencentcos.com",
-          "suffix:rumt-sg.com",
-          "suffix:rumt-us.com",
           "suffix:tencent.com.hk"
-        ],
-        "other": [
-          "suffix:levelinfinite.com",
-          "suffix:nikke-en.com",
-          "suffix:tencentgames.com",
-          "suffix:webnovel.com",
-          "exact:wetv.qq.com"
         ]
       },
       "TENCENT-GAMES": {
@@ -17284,6 +17919,15 @@
         "tenant": [
           "suffix:now.sh",
           "suffix:vercel.app"
+        ],
+        "open": [
+          "suffix:turborepo.dev",
+          "suffix:v0.com",
+          "suffix:vercel-insights.com",
+          "suffix:vercel-storage.com"
+        ],
+        "other": [
+          "suffix:v0.app"
         ]
       },
       "VIMEO": {
@@ -17804,8 +18448,8 @@
       },
       "ADOBE": {
         "status": "partial",
-        "covered": 254,
-        "total": 260
+        "covered": 120,
+        "total": 129
       },
       "AFDIAN": {
         "status": "full",
@@ -17864,8 +18508,8 @@
       },
       "ALIBABA": {
         "status": "partial",
-        "covered": 422,
-        "total": 468
+        "covered": 418,
+        "total": 467
       },
       "ALIGAMES": {
         "status": "full",
@@ -17889,8 +18533,8 @@
       },
       "AMAZON": {
         "status": "partial",
-        "covered": 245,
-        "total": 250
+        "covered": 234,
+        "total": 240
       },
       "AMC": {
         "status": "full",
@@ -17964,12 +18608,12 @@
       },
       "APPLE": {
         "status": "partial",
-        "covered": 1670,
-        "total": 1671
+        "covered": 1667,
+        "total": 1668
       },
       "APPLE-CN": {
         "status": "partial",
-        "covered": 49,
+        "covered": 48,
         "total": 165
       },
       "APPLE-INTELLIGENCE": {
@@ -17978,9 +18622,9 @@
         "total": 5
       },
       "APPLE-MUSIC": {
-        "status": "full",
+        "status": "partial",
         "covered": 18,
-        "total": 18
+        "total": 19
       },
       "APPLE-PODCASTS": {
         "status": "full",
@@ -18059,7 +18703,7 @@
       },
       "AWS": {
         "status": "partial",
-        "covered": 51,
+        "covered": 50,
         "total": 80
       },
       "AWS-CN": {
@@ -18084,7 +18728,7 @@
       },
       "BAIDU": {
         "status": "partial",
-        "covered": 130,
+        "covered": 127,
         "total": 132
       },
       "BAISHANCLOUD": {
@@ -18207,6 +18851,11 @@
         "covered": 25,
         "total": 25
       },
+      "BLOGSPOT": {
+        "status": "full",
+        "covered": 76,
+        "total": 76
+      },
       "BLOOMBERG": {
         "status": "full",
         "covered": 61,
@@ -18299,8 +18948,8 @@
       },
       "BYTEDANCE": {
         "status": "partial",
-        "covered": 882,
-        "total": 961
+        "covered": 871,
+        "total": 949
       },
       "C-SPAN": {
         "status": "full",
@@ -18784,7 +19433,7 @@
       },
       "DIDI": {
         "status": "partial",
-        "covered": 8,
+        "covered": 9,
         "total": 12
       },
       "DIGICERT": {
@@ -18821,6 +19470,11 @@
         "status": "full",
         "covered": 3,
         "total": 3
+      },
+      "DISNEY": {
+        "status": "partial",
+        "covered": 221,
+        "total": 223
       },
       "DJI": {
         "status": "full",
@@ -18949,8 +19603,8 @@
       },
       "EA": {
         "status": "full",
-        "covered": 165,
-        "total": 165
+        "covered": 163,
+        "total": 163
       },
       "EASTMONEY": {
         "status": "partial",
@@ -18964,7 +19618,7 @@
       },
       "EBAY": {
         "status": "partial",
-        "covered": 324,
+        "covered": 323,
         "total": 363
       },
       "EBUYER": {
@@ -19089,7 +19743,7 @@
       },
       "FACEBOOK": {
         "status": "partial",
-        "covered": 394,
+        "covered": 393,
         "total": 397
       },
       "FACEBOOK-DEV": {
@@ -19123,8 +19777,8 @@
         "total": 2
       },
       "FASTLY": {
-        "status": "full",
-        "covered": 9,
+        "status": "partial",
+        "covered": 8,
         "total": 9
       },
       "FASTSTONE": {
@@ -19174,7 +19828,7 @@
       },
       "FIREBASE": {
         "status": "partial",
-        "covered": 20,
+        "covered": 17,
         "total": 23
       },
       "FIREFOX": {
@@ -19354,13 +20008,13 @@
       },
       "GITEE": {
         "status": "full",
-        "covered": 3,
-        "total": 3
+        "covered": 4,
+        "total": 4
       },
       "GITHUB": {
         "status": "full",
-        "covered": 66,
-        "total": 66
+        "covered": 64,
+        "total": 64
       },
       "GITHUB-COPILOT": {
         "status": "partial",
@@ -19424,8 +20078,8 @@
       },
       "GOOGLE": {
         "status": "partial",
-        "covered": 1016,
-        "total": 1090
+        "covered": 891,
+        "total": 970
       },
       "GOOGLE-CN": {
         "status": "partial",
@@ -19436,6 +20090,11 @@
         "status": "partial",
         "covered": 8,
         "total": 10
+      },
+      "GOOGLE-REGISTRY": {
+        "status": "full",
+        "covered": 13,
+        "total": 13
       },
       "GOOGLE-SCHOLAR": {
         "status": "partial",
@@ -19448,6 +20107,11 @@
         "total": 12
       },
       "GOPROXY": {
+        "status": "full",
+        "covered": 2,
+        "total": 2
+      },
+      "GOQSYSTEM": {
         "status": "full",
         "covered": 2,
         "total": 2
@@ -19677,11 +20341,6 @@
         "covered": 48,
         "total": 48
       },
-      "HUNANTV": {
-        "status": "full",
-        "covered": 13,
-        "total": 13
-      },
       "HUPU": {
         "status": "full",
         "covered": 5,
@@ -19854,8 +20513,8 @@
       },
       "ITUNES": {
         "status": "partial",
-        "covered": 93,
-        "total": 101
+        "covered": 94,
+        "total": 102
       },
       "IYF": {
         "status": "full",
@@ -19869,7 +20528,7 @@
       },
       "JD": {
         "status": "partial",
-        "covered": 251,
+        "covered": 182,
         "total": 255
       },
       "JETBRAINS": {
@@ -20189,7 +20848,7 @@
       },
       "LINKEDIN": {
         "status": "partial",
-        "covered": 10,
+        "covered": 9,
         "total": 12
       },
       "LINUX": {
@@ -20312,6 +20971,11 @@
         "covered": 4,
         "total": 4
       },
+      "MCDONALDS": {
+        "status": "full",
+        "covered": 43,
+        "total": 43
+      },
       "MDN": {
         "status": "full",
         "covered": 9,
@@ -20354,8 +21018,8 @@
       },
       "META": {
         "status": "partial",
-        "covered": 554,
-        "total": 557
+        "covered": 552,
+        "total": 556
       },
       "META-AI": {
         "status": "full",
@@ -20379,8 +21043,8 @@
       },
       "MICROSOFT": {
         "status": "partial",
-        "covered": 753,
-        "total": 761
+        "covered": 705,
+        "total": 713
       },
       "MICROSOFT-PKI": {
         "status": "full",
@@ -20479,8 +21143,8 @@
       },
       "MOZILLA": {
         "status": "full",
-        "covered": 72,
-        "total": 72
+        "covered": 71,
+        "total": 71
       },
       "MSI": {
         "status": "narrower",
@@ -20729,8 +21393,8 @@
       },
       "OPENAI": {
         "status": "partial",
-        "covered": 22,
-        "total": 29
+        "covered": 23,
+        "total": 30
       },
       "OPENJSFOUNDATION": {
         "status": "full",
@@ -20784,8 +21448,8 @@
       },
       "OSCHINA": {
         "status": "full",
-        "covered": 4,
-        "total": 4
+        "covered": 5,
+        "total": 5
       },
       "OSU": {
         "status": "partial",
@@ -20839,8 +21503,8 @@
       },
       "PCHOME": {
         "status": "full",
-        "covered": 13,
-        "total": 13
+        "covered": 12,
+        "total": 12
       },
       "PEARSON": {
         "status": "partial",
@@ -20849,8 +21513,8 @@
       },
       "PEPPY": {
         "status": "full",
-        "covered": 10,
-        "total": 10
+        "covered": 2,
+        "total": 2
       },
       "PERL": {
         "status": "full",
@@ -21308,8 +21972,8 @@
         "total": 8
       },
       "SINA": {
-        "status": "partial",
-        "covered": 46,
+        "status": "full",
+        "covered": 58,
         "total": 58
       },
       "SINGTAONEWSCORP": {
@@ -21467,6 +22131,11 @@
         "covered": 3,
         "total": 4
       },
+      "STARBUCKS": {
+        "status": "full",
+        "covered": 67,
+        "total": 67
+      },
       "STARFIELDTECH": {
         "status": "full",
         "covered": 1,
@@ -21494,7 +22163,7 @@
       },
       "STEAM": {
         "status": "partial",
-        "covered": 45,
+        "covered": 44,
         "total": 61
       },
       "STEAMUNLOCKED": {
@@ -21674,7 +22343,7 @@
       },
       "TENCENT": {
         "status": "partial",
-        "covered": 564,
+        "covered": 605,
         "total": 689
       },
       "TENCENT-GAMES": {
@@ -21940,7 +22609,7 @@
       "VERCEL": {
         "status": "partial",
         "covered": 2,
-        "total": 27
+        "total": 32
       },
       "VERISIGN-PKI": {
         "status": "full",
@@ -22459,10 +23128,535 @@
       }
     },
     "same_name_counts": {
-      "full": 755,
+      "full": 758,
       "narrower": 38,
-      "partial": 167
+      "partial": 169
     },
-    "blocker_only": 1739
+    "blocker_only": 1697,
+    "review": {
+      "groups_total": 1569,
+      "groups_enumerated": 1569,
+      "groups_reviewed": 1569,
+      "groups_with_disposition": 1569,
+      "decisions": {
+        "audited-hold": 198,
+        "covered-by-local-group": 969,
+        "deferred-coverage-gap": 6,
+        "policy-or-category-scope": 271,
+        "published-detail": 75,
+        "published-optional-route": 1,
+        "published-region-selector": 16,
+        "reviewed-out-of-scope": 33
+      },
+      "official_evidence_not_recorded_for_holds": 0,
+      "review_status_counts": {
+        "complete": 1569
+      },
+      "evidence_status_counts": {
+        "not-required-for-scope": 304,
+        "not-yet-recorded": 1031,
+        "present-in-reviewed-evidence": 234
+      },
+      "audit_status_counts": {
+        "audited": 1365,
+        "audited-hold": 204
+      },
+      "review_checks_required": [
+        "upstream_version_pinned",
+        "source_lines_recorded",
+        "matching_scope_compared",
+        "original_attributes_recorded",
+        "region_markers_extracted",
+        "shared_cloud_screen_completed",
+        "official_use_evidence_recorded",
+        "publication_disposition_recorded"
+      ],
+      "publication_holds": 204
+    },
+    "review_registry": ".ruleset/registry/upstream-group-review.json"
+  },
+  "blocking_review": {
+    "policy": "category-ads-all is a discovery/category source; company roots are not blocked without an @ads fact or reviewed exact host",
+    "ads_all": {
+      "upstream_records": 216795,
+      "covered_by_ads": 465,
+      "not_in_ads": 216330,
+      "missing_preview": [
+        {
+          "kind": "domain",
+          "value": "0.avmarket.rs"
+        },
+        {
+          "kind": "domain",
+          "value": "0.jump.shinyalto.pro"
+        },
+        {
+          "kind": "domain",
+          "value": "0.lift.openhorse.me"
+        },
+        {
+          "kind": "domain",
+          "value": "0.myikas.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0.net.easyjet.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0.nextyourcontent.com"
+        },
+        {
+          "kind": "domain",
+          "value": "00000.uno"
+        },
+        {
+          "kind": "domain",
+          "value": "000491b06a.com"
+        },
+        {
+          "kind": "domain",
+          "value": "000c34b44b.1c3139f0ca.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0017c6c37c.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0019x.com"
+        },
+        {
+          "kind": "domain",
+          "value": "002777.xyz"
+        },
+        {
+          "kind": "domain",
+          "value": "003store.com"
+        },
+        {
+          "kind": "domain",
+          "value": "00427011ae.com"
+        },
+        {
+          "kind": "domain",
+          "value": "005ad66f1d.com"
+        },
+        {
+          "kind": "domain",
+          "value": "006.freecounters.co.uk"
+        },
+        {
+          "kind": "domain",
+          "value": "006cdb072c.57b7c28578.com"
+        },
+        {
+          "kind": "domain",
+          "value": "007bq3y7e5.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0088shop.com"
+        },
+        {
+          "kind": "domain",
+          "value": "009855.com"
+        },
+        {
+          "kind": "domain",
+          "value": "009f45b51c.com"
+        },
+        {
+          "kind": "domain",
+          "value": "00a39e6dfd.com"
+        },
+        {
+          "kind": "domain",
+          "value": "00a4722597.com"
+        },
+        {
+          "kind": "domain",
+          "value": "00c8741ed3.com"
+        },
+        {
+          "kind": "domain",
+          "value": "00k456wyh.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0101011.com"
+        },
+        {
+          "kind": "domain",
+          "value": "010172.com"
+        },
+        {
+          "kind": "domain",
+          "value": "01168nl.com"
+        },
+        {
+          "kind": "domain",
+          "value": "011qt7cln.com"
+        },
+        {
+          "kind": "domain",
+          "value": "014092798f.3d721db5a7.com"
+        },
+        {
+          "kind": "domain",
+          "value": "01466b626e.b173280abe.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0171pjx5q.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0175a3229c.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0186141170.apps.iocnt.de"
+        },
+        {
+          "kind": "domain",
+          "value": "01a3500ed0.3bfff8a34d.com"
+        },
+        {
+          "kind": "domain",
+          "value": "01counter.com"
+        },
+        {
+          "kind": "domain",
+          "value": "01wgskp9y3.com"
+        },
+        {
+          "kind": "domain",
+          "value": "023hysj.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0246cba9d4.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0256d2ea99.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0282ecdaf0.5b4c971817.com"
+        },
+        {
+          "kind": "domain",
+          "value": "029519cbdc.com"
+        },
+        {
+          "kind": "domain",
+          "value": "029d52f978.com"
+        },
+        {
+          "kind": "domain",
+          "value": "02b38ee0a0.fa79b54337.com"
+        },
+        {
+          "kind": "domain",
+          "value": "02e4a0ea60.com"
+        },
+        {
+          "kind": "domain",
+          "value": "02e8b93f0e.com"
+        },
+        {
+          "kind": "domain",
+          "value": "02e8dff099.com"
+        },
+        {
+          "kind": "domain",
+          "value": "02exl1ql2l.com"
+        },
+        {
+          "kind": "domain",
+          "value": "02fd659794.com"
+        },
+        {
+          "kind": "domain",
+          "value": "02ip.ru"
+        },
+        {
+          "kind": "domain",
+          "value": "030363cc95.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0334759680.com"
+        },
+        {
+          "kind": "domain",
+          "value": "033586410b.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0339586393.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0359d12a54.com"
+        },
+        {
+          "kind": "domain",
+          "value": "03850de51d.com"
+        },
+        {
+          "kind": "domain",
+          "value": "039858f297.com"
+        },
+        {
+          "kind": "domain",
+          "value": "039ijdlg8.com"
+        },
+        {
+          "kind": "domain",
+          "value": "03h6fpes.xyz"
+        },
+        {
+          "kind": "domain",
+          "value": "03in08p3r1.com"
+        },
+        {
+          "kind": "domain",
+          "value": "03mhpavj25.com"
+        },
+        {
+          "kind": "domain",
+          "value": "03mnj87wir.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0427d7.se"
+        },
+        {
+          "kind": "domain",
+          "value": "048f3c0516.com"
+        },
+        {
+          "kind": "domain",
+          "value": "049bv1hdzn.com"
+        },
+        {
+          "kind": "domain",
+          "value": "050393f4ec.com"
+        },
+        {
+          "kind": "domain",
+          "value": "05086715f4.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0517fd5e92.com"
+        },
+        {
+          "kind": "domain",
+          "value": "051ss3usg.com"
+        },
+        {
+          "kind": "domain",
+          "value": "054ii.com"
+        },
+        {
+          "kind": "domain",
+          "value": "055479b29b.9a57160d5c.com"
+        },
+        {
+          "kind": "domain",
+          "value": "05867500b2.7a28c1843f.com"
+        },
+        {
+          "kind": "domain",
+          "value": "059f25bd5b.com"
+        },
+        {
+          "kind": "domain",
+          "value": "05b9daf35c.com"
+        },
+        {
+          "kind": "domain",
+          "value": "05f73acfe5.com"
+        },
+        {
+          "kind": "domain",
+          "value": "05fb39c2b8.83ed0abe64.com"
+        },
+        {
+          "kind": "domain",
+          "value": "05tz2e9.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0628ba07b4.com"
+        },
+        {
+          "kind": "domain",
+          "value": "063rpyn37z.com"
+        },
+        {
+          "kind": "domain",
+          "value": "064kk.com"
+        },
+        {
+          "kind": "domain",
+          "value": "066b0fa5eb.64980aaffd.com"
+        },
+        {
+          "kind": "domain",
+          "value": "066b7e895c.com"
+        },
+        {
+          "kind": "domain",
+          "value": "06789.xyz"
+        },
+        {
+          "kind": "domain",
+          "value": "067a2a55c5.2b3de9e8f4.com"
+        },
+        {
+          "kind": "domain",
+          "value": "067oij53m.com"
+        },
+        {
+          "kind": "domain",
+          "value": "06aa7d6d80.com"
+        },
+        {
+          "kind": "domain",
+          "value": "06b36b4508.5813e74b18.com"
+        },
+        {
+          "kind": "domain",
+          "value": "06cp8ypn8j.com"
+        },
+        {
+          "kind": "domain",
+          "value": "06e6611fca.com"
+        },
+        {
+          "kind": "domain",
+          "value": "06evyxnibl.com"
+        },
+        {
+          "kind": "domain",
+          "value": "06f2egypr.com"
+        },
+        {
+          "kind": "domain",
+          "value": "06f864e06a.com"
+        },
+        {
+          "kind": "domain",
+          "value": "06hkgn0jl3.com"
+        },
+        {
+          "kind": "domain",
+          "value": "06t61ogyqt.com"
+        },
+        {
+          "kind": "domain",
+          "value": "07.go.thermofisher.com"
+        },
+        {
+          "kind": "domain",
+          "value": "0704a6c22b.com"
+        },
+        {
+          "kind": "domain",
+          "value": "071kk.com"
+        },
+        {
+          "kind": "domain",
+          "value": "073m.com"
+        },
+        {
+          "kind": "domain",
+          "value": "077ef2133b.com"
+        },
+        {
+          "kind": "domain",
+          "value": "078pwrxpbg.com"
+        }
+      ]
+    },
+    "shared_root_exclusions": [
+      {
+        "source": "category-ads",
+        "line": 111,
+        "kind": "domain",
+        "value": "leanplum.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 134,
+        "kind": "domain",
+        "value": "hubcloud.com.cn",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 73,
+        "kind": "domain",
+        "value": "51y5.net",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 123,
+        "kind": "domain",
+        "value": "static.javhd.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 117,
+        "kind": "domain",
+        "value": "onesignal.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 192,
+        "kind": "domain",
+        "value": "chinaciaf.org",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 221,
+        "kind": "domain",
+        "value": "kuyun.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 191,
+        "kind": "domain",
+        "value": "cnaa123.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 190,
+        "kind": "domain",
+        "value": "china-caa.org",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 193,
+        "kind": "domain",
+        "value": "iabchina.cn",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      }
+    ],
+    "shared_root_exclusion_count": 10,
+    "ordinary_overlap_policy": "Ads, pcdn and Privacy may not overlap ordinary subscriptions; Business Allow is the only ordinary exception"
   }
 }

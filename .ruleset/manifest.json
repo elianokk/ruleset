@@ -282,9 +282,9 @@
     "categories": [
       "AI Intl"
     ],
-    "exact": 188,
-    "suffix": 200,
-    "domain_rules": 388,
+    "exact": 214,
+    "suffix": 210,
+    "domain_rules": 424,
     "path": "canonical/AI Intl.canonical.txt",
     "status": "generated"
   },
@@ -741,13 +741,24 @@
     "status": "generated"
   },
   {
+    "name": "AliExpress",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/AliExpress.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Alibaba",
     "categories": [
       "China-Native"
     ],
     "exact": 4,
-    "suffix": 337,
-    "domain_rules": 341,
+    "suffix": 334,
+    "domain_rules": 338,
     "path": "canonical/Alibaba.canonical.txt",
     "status": "generated"
   },
@@ -767,9 +778,9 @@
     "categories": [
       "Standalone"
     ],
-    "exact": 7,
-    "suffix": 0,
-    "domain_rules": 7,
+    "exact": 1,
+    "suffix": 8,
+    "domain_rules": 9,
     "path": "canonical/Alibaba Cloud Intl.canonical.txt",
     "status": "generated"
   },
@@ -1097,11 +1108,19 @@
     "categories": [
       "Brand Bundles"
     ],
-    "exact": 13,
-    "suffix": 1415,
-    "domain_rules": 1428,
+    "exact": 14,
+    "suffix": 1416,
+    "domain_rules": 1430,
     "path": "canonical/Apple.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_exact": [
+      "identity.apple.com"
+    ],
+    "preserve_suffix": [
+      "courier-push-apple.com.akadns.net",
+      "push-apple.com.akadns.net",
+      "push.apple.com"
+    ]
   },
   {
     "name": "Apple Account",
@@ -1239,11 +1258,12 @@
   {
     "name": "AppleUpdate",
     "categories": [
-      "AppleUpdate Direct"
+      "AppleUpdate Direct",
+      "Brand Services"
     ],
-    "exact": 5,
-    "suffix": 0,
-    "domain_rules": 5,
+    "exact": 1,
+    "suffix": 21,
+    "domain_rules": 22,
     "path": "canonical/AppleUpdate.canonical.txt",
     "status": "generated"
   },
@@ -1595,8 +1615,8 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 82,
-    "domain_rules": 82,
+    "suffix": 90,
+    "domain_rules": 90,
     "path": "canonical/Baidu.canonical.txt",
     "status": "generated"
   },
@@ -1782,8 +1802,8 @@
       "Banks"
     ],
     "exact": 138,
-    "suffix": 565,
-    "domain_rules": 703,
+    "suffix": 569,
+    "domain_rules": 707,
     "path": "canonical/Banks.canonical.txt",
     "status": "generated"
   },
@@ -2118,6 +2138,17 @@
     "status": "generated"
   },
   {
+    "name": "Blogspot",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 76,
+    "domain_rules": 76,
+    "path": "canonical/Blogspot.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Bloomberg",
     "categories": [
       "News Intl"
@@ -2166,8 +2197,8 @@
     "categories": [
       "AI Intl"
     ],
-    "exact": 1,
-    "suffix": 0,
+    "exact": 0,
+    "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Bolt.canonical.txt",
     "status": "generated"
@@ -2470,6 +2501,17 @@
     "status": "generated"
   },
   {
+    "name": "CCB Intl",
+    "categories": [
+      "Banks"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/CCB Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "CCB KR",
     "categories": [
       "Banks"
@@ -2555,6 +2597,28 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/CITIC Bank International.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CITIC Securities Intl",
+    "categories": [
+      "Banks"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/CITIC Securities Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CMB International",
+    "categories": [
+      "Banks"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/CMB International.canonical.txt",
     "status": "generated"
   },
   {
@@ -2917,9 +2981,9 @@
       "Domestic aggregate",
       "Foreign Direct"
     ],
-    "exact": 122,
-    "suffix": 8495,
-    "domain_rules": 8617,
+    "exact": 132,
+    "suffix": 8373,
+    "domain_rules": 8505,
     "path": "canonical/China.canonical.txt",
     "status": "generated"
   },
@@ -2979,14 +3043,25 @@
     "status": "generated"
   },
   {
+    "name": "China Securities Intl",
+    "categories": [
+      "Banks"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/China Securities Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "China-Native",
     "categories": [
       "China-Native",
       "Domestic aggregate"
     ],
-    "exact": 20,
-    "suffix": 8130,
-    "domain_rules": 8150,
+    "exact": 30,
+    "suffix": 8005,
+    "domain_rules": 8035,
     "path": "canonical/China-Native.canonical.txt",
     "status": "generated"
   },
@@ -4032,8 +4107,8 @@
       "Developer"
     ],
     "exact": 88,
-    "suffix": 598,
-    "domain_rules": 686,
+    "suffix": 603,
+    "domain_rules": 691,
     "path": "canonical/Developer.canonical.txt",
     "status": "generated"
   },
@@ -4076,9 +4151,20 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 8,
-    "domain_rules": 8,
+    "suffix": 9,
+    "domain_rules": 9,
     "path": "canonical/DiDi.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "DiDi Global",
+    "categories": [
+      "Foreign Direct"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/DiDi Global.canonical.txt",
     "status": "generated"
   },
   {
@@ -4168,6 +4254,17 @@
     "suffix": 3,
     "domain_rules": 3,
     "path": "canonical/Discovery Plus.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Disney",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 3,
+    "suffix": 218,
+    "domain_rules": 221,
+    "path": "canonical/Disney.canonical.txt",
     "status": "generated"
   },
   {
@@ -4418,8 +4515,8 @@
       "E-commerce"
     ],
     "exact": 12,
-    "suffix": 1196,
-    "domain_rules": 1208,
+    "suffix": 1208,
+    "domain_rules": 1220,
     "path": "canonical/E-commerce.canonical.txt",
     "status": "generated"
   },
@@ -5047,9 +5144,9 @@
     "categories": [
       "Finance"
     ],
-    "exact": 3,
-    "suffix": 684,
-    "domain_rules": 687,
+    "exact": 4,
+    "suffix": 1219,
+    "domain_rules": 1223,
     "path": "canonical/Finance.canonical.txt",
     "status": "generated"
   },
@@ -5215,8 +5312,8 @@
       "Foreign Direct"
     ],
     "exact": 103,
-    "suffix": 368,
-    "domain_rules": 471,
+    "suffix": 371,
+    "domain_rules": 474,
     "path": "canonical/Foreign Direct.canonical.txt",
     "status": "generated"
   },
@@ -5755,11 +5852,23 @@
     "categories": [
       "Brand Bundles"
     ],
-    "exact": 22,
+    "exact": 37,
     "suffix": 789,
-    "domain_rules": 811,
+    "domain_rules": 826,
     "path": "canonical/Google.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_exact": [
+      "accounts.google.com",
+      "accounts.youtube.com",
+      "encrypted-tbn2.gstatic.com",
+      "i.ytimg.com",
+      "rr1---sn-a5msen7z.googlevideo.com",
+      "signaler-pa.clients6.google.com",
+      "waa-pa.clients6.google.com",
+      "www.google.com",
+      "www.youtube.com",
+      "yt3.ggpht.com"
+    ]
   },
   {
     "name": "Google AI",
@@ -5767,9 +5876,9 @@
       "AI Intl",
       "Brand Services"
     ],
-    "exact": 77,
+    "exact": 110,
     "suffix": 36,
-    "domain_rules": 113,
+    "domain_rules": 146,
     "path": "canonical/Google AI.canonical.txt",
     "status": "generated"
   },
@@ -5778,9 +5887,9 @@
     "categories": [
       "Brand Services"
     ],
-    "exact": 0,
+    "exact": 1,
     "suffix": 1,
-    "domain_rules": 1,
+    "domain_rules": 2,
     "path": "canonical/Google Account.canonical.txt",
     "status": "generated"
   },
@@ -5874,6 +5983,17 @@
     "status": "generated"
   },
   {
+    "name": "Google Registry",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 0,
+    "suffix": 13,
+    "domain_rules": 13,
+    "path": "canonical/Google Registry.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Google Scholar",
     "categories": [
       "Academic",
@@ -5905,6 +6025,17 @@
     "suffix": 1,
     "domain_rules": 5,
     "path": "canonical/Google Trust Services.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Goqsystem",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Goqsystem.canonical.txt",
     "status": "generated"
   },
   {
@@ -6393,6 +6524,17 @@
     "status": "generated"
   },
   {
+    "name": "Huawei Cloud Intl",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 0,
+    "suffix": 44,
+    "domain_rules": 44,
+    "path": "canonical/Huawei Cloud Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "HuffPost",
     "categories": [
       "News Intl"
@@ -6563,9 +6705,9 @@
     "categories": [
       "IP Check"
     ],
-    "exact": 111,
+    "exact": 112,
     "suffix": 1538,
-    "domain_rules": 1649,
+    "domain_rules": 1650,
     "path": "canonical/IP Check.canonical.txt",
     "status": "generated"
   },
@@ -6916,8 +7058,8 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 243,
-    "domain_rules": 243,
+    "suffix": 174,
+    "domain_rules": 174,
     "path": "canonical/JD.canonical.txt",
     "status": "generated"
   },
@@ -7574,6 +7716,17 @@
     "status": "generated"
   },
   {
+    "name": "Lazada",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Lazada.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Le Monde",
     "categories": [
       "News Intl"
@@ -7919,9 +8072,9 @@
     "categories": [
       "AI Intl"
     ],
-    "exact": 2,
-    "suffix": 0,
-    "domain_rules": 2,
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/Lovable.canonical.txt",
     "status": "generated"
   },
@@ -8069,6 +8222,17 @@
     "status": "generated"
   },
   {
+    "name": "Mango TV",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 0,
+    "suffix": 7,
+    "domain_rules": 7,
+    "path": "canonical/Mango TV.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Manhuagui",
     "categories": [
       "Standalone"
@@ -8170,6 +8334,7 @@
   {
     "name": "Mastercard",
     "categories": [
+      "Finance",
       "Payments Intl"
     ],
     "exact": 0,
@@ -8256,6 +8421,17 @@
     "status": "generated"
   },
   {
+    "name": "McDonalds",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 43,
+    "domain_rules": 43,
+    "path": "canonical/McDonalds.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "McDonalds CN",
     "categories": [
       "Foreign Direct"
@@ -8272,8 +8448,8 @@
       "Media Intl"
     ],
     "exact": 134,
-    "suffix": 880,
-    "domain_rules": 1014,
+    "suffix": 881,
+    "domain_rules": 1015,
     "path": "canonical/Media Intl.canonical.txt",
     "status": "generated"
   },
@@ -8436,11 +8612,18 @@
     "categories": [
       "Brand Bundles"
     ],
-    "exact": 20,
-    "suffix": 622,
-    "domain_rules": 642,
+    "exact": 21,
+    "suffix": 624,
+    "domain_rules": 645,
     "path": "canonical/Microsoft.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_exact": [
+      "client.wns.windows.com"
+    ],
+    "preserve_suffix": [
+      "notify.windows.com",
+      "wns.windows.com"
+    ]
   },
   {
     "name": "Microsoft CN",
@@ -9526,13 +9709,25 @@
     "status": "generated"
   },
   {
+    "name": "Open Source Insights",
+    "categories": [
+      "Brand Services",
+      "Developer"
+    ],
+    "exact": 0,
+    "suffix": 4,
+    "domain_rules": 4,
+    "path": "canonical/Open Source Insights.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "OpenAI",
     "categories": [
       "AI Intl"
     ],
     "exact": 13,
-    "suffix": 16,
-    "domain_rules": 29,
+    "suffix": 17,
+    "domain_rules": 30,
     "path": "canonical/OpenAI.canonical.txt",
     "status": "generated"
   },
@@ -10423,8 +10618,8 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 55,
-    "domain_rules": 55,
+    "suffix": 3,
+    "domain_rules": 3,
     "path": "canonical/QQ.canonical.txt",
     "status": "generated"
   },
@@ -11617,8 +11812,8 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 30,
-    "domain_rules": 30,
+    "suffix": 27,
+    "domain_rules": 27,
     "path": "canonical/Sina.canonical.txt",
     "status": "generated"
   },
@@ -11797,6 +11992,17 @@
     "suffix": 0,
     "domain_rules": 1,
     "path": "canonical/SoftBank.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "SoftBank Finance",
+    "categories": [
+      "Finance"
+    ],
+    "exact": 0,
+    "suffix": 20,
+    "domain_rules": 20,
+    "path": "canonical/SoftBank Finance.canonical.txt",
     "status": "generated"
   },
   {
@@ -12098,6 +12304,17 @@
     "status": "generated"
   },
   {
+    "name": "Starbucks",
+    "categories": [
+      "Brand Bundles"
+    ],
+    "exact": 0,
+    "suffix": 67,
+    "domain_rules": 67,
+    "path": "canonical/Starbucks.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Starbucks CN",
     "categories": [
       "Foreign Direct"
@@ -12334,8 +12551,8 @@
     "categories": [
       "AI Intl"
     ],
-    "exact": 2,
-    "suffix": 0,
+    "exact": 0,
+    "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Suno.canonical.txt",
     "status": "generated"
@@ -12789,8 +13006,8 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 604,
-    "domain_rules": 604,
+    "suffix": 550,
+    "domain_rules": 550,
     "path": "canonical/Tencent.canonical.txt",
     "status": "generated"
   },
@@ -12800,9 +13017,20 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 290,
-    "domain_rules": 290,
+    "suffix": 287,
+    "domain_rules": 287,
     "path": "canonical/Tencent Cloud.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Tencent Cloud Intl",
+    "categories": [
+      "Standalone"
+    ],
+    "exact": 0,
+    "suffix": 63,
+    "domain_rules": 63,
+    "path": "canonical/Tencent Cloud Intl.canonical.txt",
     "status": "generated"
   },
   {
@@ -13153,8 +13381,8 @@
       "Media Intl"
     ],
     "exact": 6,
-    "suffix": 33,
-    "domain_rules": 39,
+    "suffix": 34,
+    "domain_rules": 40,
     "path": "canonical/TikTok.canonical.txt",
     "status": "generated"
   },
@@ -13900,8 +14128,8 @@
     "categories": [
       "AI Intl"
     ],
-    "exact": 2,
-    "suffix": 0,
+    "exact": 0,
+    "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Vercel v0.canonical.txt",
     "status": "generated"
@@ -13955,6 +14183,7 @@
   {
     "name": "Visa",
     "categories": [
+      "Finance",
       "Payments Intl"
     ],
     "exact": 0,
@@ -14333,9 +14562,20 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 2,
-    "domain_rules": 2,
+    "suffix": 4,
+    "domain_rules": 4,
     "path": "canonical/Weibo.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Weibo CDN",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Weibo CDN.canonical.txt",
     "status": "generated"
   },
   {
@@ -14428,6 +14668,18 @@
     "status": "generated"
   },
   {
+    "name": "Whole Foods Market",
+    "categories": [
+      "Brand Services",
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 7,
+    "domain_rules": 7,
+    "path": "canonical/Whole Foods Market.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Wikimedia",
     "categories": [
       "Organizations"
@@ -14447,6 +14699,18 @@
     "suffix": 99,
     "domain_rules": 99,
     "path": "canonical/Wildberries.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Windows Push Notifications",
+    "categories": [
+      "Brand Services",
+      "Foreign Direct"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Windows Push Notifications.canonical.txt",
     "status": "generated"
   },
   {
@@ -16096,8 +16360,8 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 3,
-    "domain_rules": 3,
+    "suffix": 4,
+    "domain_rules": 4,
     "path": "canonical/gitee.canonical.txt",
     "status": "generated"
   },
@@ -16275,17 +16539,6 @@
     "suffix": 5,
     "domain_rules": 5,
     "path": "canonical/hujiang.canonical.txt",
-    "status": "generated"
-  },
-  {
-    "name": "hunantv",
-    "categories": [
-      "China-Native"
-    ],
-    "exact": 0,
-    "suffix": 7,
-    "domain_rules": 7,
-    "path": "canonical/hunantv.canonical.txt",
     "status": "generated"
   },
   {
@@ -17021,8 +17274,8 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 4,
-    "domain_rules": 4,
+    "suffix": 5,
+    "domain_rules": 5,
     "path": "canonical/oschina.canonical.txt",
     "status": "generated"
   },

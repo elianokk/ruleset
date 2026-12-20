@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 325
+# Updated: 2026/12/20
+# Rule Count: 324
 
 host,community.ebay.cn,proxy
 host,ebay-25-assets.s3-us-west-1.amazonaws.com,proxy
@@ -110,7 +110,6 @@ host-suffix,ebay68.com,proxy
 host-suffix,ebaya.com,proxy
 host-suffix,ebayads.com,proxy
 host-suffix,ebayads.net,proxy
-host-suffix,ebayadvertising.com,proxy
 host-suffix,ebayanunsios.net,proxy
 host-suffix,ebayauction.com,proxy
 host-suffix,ebayaustralia.com,proxy

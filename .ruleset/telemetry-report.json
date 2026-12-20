@@ -7,7 +7,7 @@
     "DOMAIN-WILDCARD": 0,
     "DOMAIN-REGEX": 0
   },
-  "removed_from_other_rulesets": 39,
+  "removed_from_other_rulesets": 34,
   "affected_rulesets": 19,
   "removed_by_ruleset": {
     "AI Intl": {
@@ -17,8 +17,8 @@
     },
     "Alibaba": {
       "exact": 0,
-      "suffix": 2,
-      "total": 2
+      "suffix": 1,
+      "total": 1
     },
     "Anthropic": {
       "exact": 2,
@@ -37,13 +37,13 @@
     },
     "China": {
       "exact": 0,
-      "suffix": 7,
-      "total": 7
+      "suffix": 5,
+      "total": 5
     },
     "China-Native": {
       "exact": 0,
-      "suffix": 6,
-      "total": 6
+      "suffix": 4,
+      "total": 4
     },
     "Cloudflare": {
       "exact": 0,
@@ -121,6 +121,7 @@
   "client_coverage": {
     "Mihomo": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "primary": "Telemetry.mrs",
       "domain_only": "Telemetry.mrs",
       "mrs_domain_rules": 245,
@@ -129,6 +130,7 @@
     },
     "Stash": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "primary": "Telemetry.mrs",
       "domain_only": "Telemetry.mrs",
       "mrs_domain_rules": 245,
@@ -137,26 +139,32 @@
     },
     "Surge": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 245
     },
     "Loon": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 245
     },
     "Quantumult-X": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 245
     },
     "Egern": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 245
     },
     "Shadowrocket": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 245
     },
     "sing-box": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 245
     }
   }

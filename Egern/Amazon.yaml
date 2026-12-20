@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 244
+# Updated: 2026/12/20
+# Rule Count: 243
 
 domain_set:
   - amazonmusic.com
@@ -163,7 +163,6 @@ domain_suffix_set:
   - awsstatic.cn
   - awsstatic.com
   - awsthinkbox.com
-  - awstrack.me
   - awstrust.com
   - awswaf.com
   - boxofficemojo.com

@@ -2,14 +2,8 @@ name: Build and publish rules
 
 on:
   workflow_dispatch:
-    inputs:
-      run_checks:
-        description: 'Run unit tests and optional binary round trips (publication checks always run)'
-        type: boolean
-        default: true
   schedule:
     - cron: '30 19 * * *' # 03:30 Beijing (UTC+8)
-    - cron: '47 20 * * *' # 04:47 Beijing, retry only if needed
   push:
     branches: [main]
     paths:
@@ -44,7 +38,7 @@ permissions:
 
 concurrency:
   group: ruleset-build-main
-  queue: max
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -54,11 +48,25 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       PYTHONUNBUFFERED: '1'
     steps:
+      - name: Require the default branch for publication
+        if: github.ref != 'refs/heads/main'
+        run: |
+          echo 'This workflow may publish only when it runs on refs/heads/main.' >&2
+          exit 1
+
       - name: Checkout main branch
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           ref: main
           fetch-depth: 0
+
+      - name: Refresh checkout from the current main tip
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --prune origin main
+          git reset --hard origin/main
+          echo "BUILD_BASE_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
       - name: Check for a verified daily refresh
         id: daily
@@ -94,16 +102,8 @@ jobs:
         if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         run: python -m pip install --requirement tools/requirements.txt
 
-      - name: Restore pinned compilers
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
-        id: compilers
-        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
-        with:
-          path: ${{ runner.temp }}/ruleset-bin
-          key: ruleset-compilers-${{ runner.os }}-mihomo-1.19.34-sing-box-1.14.8-v1
-
       - name: Download and verify pinned rule compilers
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true' && steps.compilers.outputs.cache-hit != 'true'
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         shell: bash
         run: |
           set -euo pipefail
@@ -141,7 +141,7 @@ jobs:
           echo "SOURCES_READY_AT=$(date --utc +%FT%TZ)" >> "$GITHUB_ENV"
 
       - name: Verify lifecycle and classification invariants
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true' && (github.event_name != 'workflow_dispatch' || inputs.run_checks)
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         run: python -m unittest discover -s tools -p "test_*.py"
 
       - name: Observe due lifecycle entries
@@ -150,12 +150,8 @@ jobs:
 
       - name: Build client formats and dynamic subscriptions
         if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
-        env:
-          SKIP_ROUNDTRIP: ${{ github.event_name == 'workflow_dispatch' && !inputs.run_checks }}
         run: |
-          build_args=()
-          if [ "$SKIP_ROUNDTRIP" = "true" ]; then build_args+=(--no-roundtrip); fi
-          python tools/build.py --offline --mihomo "$MIHOMO_BIN" --sing-box "$SING_BOX_BIN" "${build_args[@]}"
+          python tools/build.py --offline --mihomo "$MIHOMO_BIN" --sing-box "$SING_BOX_BIN"
 
       - name: Pin and validate Loyalsoldier GeoSite release
         if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
@@ -174,7 +170,7 @@ jobs:
         run: python tools/publication_changes.py
 
       - name: Record verified full refresh with the publication
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true' && (github.event_name != 'workflow_dispatch' || inputs.run_checks)
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
         env:
           STARTED_AT: ${{ steps.daily.outputs.started_at }}
         run: python tools/daily_refresh.py record
@@ -184,6 +180,7 @@ jobs:
         run: python tools/docs.py --icons-only
 
       - name: Commit rules, resources and persistent state
+        id: publish
         if: steps.daily.outputs.skip != 'true'
         shell: bash
         run: |
@@ -193,12 +190,51 @@ jobs:
           git add -A
           if git diff --cached --quiet; then
             echo 'No generated changes to publish.'
+            echo 'published=false' >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git commit -m 'chore: refresh rules, resources and persistent state'
-          # A concurrent main update requires a fresh build against its policy.
-          git push origin HEAD:main
-          echo "Published $(git rev-parse HEAD) at $(date --utc +%FT%TZ)" >> "$GITHUB_STEP_SUMMARY"
+          # Never publish a build whose base moved while it was running.
+          # A later manual or scheduled run must rebuild from the new tip.
+          git fetch --no-tags --prune origin main
+          base=$(git rev-parse HEAD^)
+          remote=$(git rev-parse origin/main)
+          if [ "$base" != "$remote" ]; then
+            echo "main advanced during this build: built from $base, remote is $remote" >&2
+            exit 1
+          fi
+          git push --force-with-lease="refs/heads/main:$remote" origin HEAD:main
+          published=$(git ls-remote origin refs/heads/main | awk '{print $1}')
+          local=$(git rev-parse HEAD)
+          test "$published" = "$local"
+          echo "Published $local at $(date --utc +%FT%TZ)" >> "$GITHUB_STEP_SUMMARY"
+          echo 'published=true' >> "$GITHUB_OUTPUT"
+
+      - name: Bind the refresh marker to the published commit
+        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true' && steps.publish.outputs.published == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          published=$(git ls-remote origin refs/heads/main | awk '{print $1}')
+          test "$published" = "$(git rev-parse HEAD)"
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          marker = Path('.ruleset/last-full-check.json')
+          data = json.loads(marker.read_text('utf-8'))
+          data['published_sha'] = subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()
+          marker.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
+          PY
+          git add .ruleset/last-full-check.json
+          git commit -m 'chore: bind refresh marker to published commit'
+          expected=$(git rev-parse HEAD^)
+          test "$expected" = "$published"
+          git fetch --no-tags --prune origin main
+          remote=$(git rev-parse origin/main)
+          test "$remote" = "$published"
+          git push --force-with-lease="refs/heads/main:$published" origin HEAD:main
+          remote=$(git ls-remote origin refs/heads/main | awk '{print $1}')
+          test "$remote" = "$(git rev-parse HEAD)"
 
       - name: Write run summary
         if: always()
@@ -221,7 +257,7 @@ jobs:
               attempt_key = run_key.removesuffix('_id') + '_attempt'
               return data if str(data.get(run_key)) == run_id and str(data.get(attempt_key)) == attempt else None
           lines = [f"## Ruleset run {run_id} (attempt {attempt})", '',
-                   f"- Result: **{result}**", f"- Trigger: `{event}`", f"- Commit: `{os.getenv('GITHUB_SHA', 'local')}`"]
+                   f"- Result: **{result}**", f"- Trigger: `{event}`", f"- Build base: `{os.getenv('BUILD_BASE_SHA', 'local')}`"]
           if os.getenv('SKIPPED') == 'true':
               lines.append('Daily refresh already verified. No duplicate publication.')
           sync = read_current('.ruleset/sync-report.json')
@@ -255,7 +291,7 @@ jobs:
               for r in build.get('rules', []):
                   if r['name'] in build.get('blocking', {}) or r['name'] in {'Business Allow','PrivateTracker','STUN','DNS Intl','China', 'China-Native', 'Foreign Direct', 'DNS CN', 'AI Intl', 'pcdn', 'Ads', 'Telemetry', 'AppleUpdate', 'Airwallex'}:
                       lines.append(f"- {r['name']}: {r['total']:,} rules")
-              lines.append(f"- Ads and optional Business Allow suffixes: {build['business_allow']['count']}; checked reject sets: {len(build['blocking'])}")
+              lines.append(f"- Ads and optional Business Allow suffixes: {build['business_allow']['count']}; checked blocker sets (Ads/PCDN/Privacy included): {len(build['blocking'])}")
               pc = build.get('pcdn', {})
               lines.append(f"- PCDN: {pc.get('domain_rules', 0)} rules; {pc.get('removed_from_other_rulesets', 0)} duplicates removed.")
           if build and result == 'success':

@@ -14,6 +14,7 @@ class DailyRefreshTests(unittest.TestCase):
             'event': 'schedule',
             'run_id': '49150274373',
             'attempt': '1',
+            'published_sha': 'a' * 40,
         }
 
     def test_only_verified_run_after_daily_cutoff_skips_retry(self):

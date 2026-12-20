@@ -1,11 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 8
+# Updated: 2026/12/19
+# Rule Count: 9
 
 host-suffix,didi.cn,direct
 host-suffix,didialift.com,direct
 host-suffix,didichuxing.com,direct
+host-suffix,didiglobal.com,direct
 host-suffix,didistatic.com,direct
 host-suffix,diditaxi.com.cn,direct
 host-suffix,hongyibo.com.cn,direct

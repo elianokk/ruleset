@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
+# Updated: 2026/12/19
 # Rule Count: 55
 
 DOMAIN,analytics-adv.ozon.ru
@@ -33,6 +33,7 @@ DOMAIN,cdn.cognitivetracking.com
 DOMAIN,metrics.21-school.ru
 DOMAIN,sb.scorecardresearch.com
 DOMAIN,ssl-google-analytics.l.google.com
+DOMAIN,ssl.google-analytics.com
 DOMAIN,static.cognitivetracking.com
 DOMAIN,stats.avito.ru
 DOMAIN,stats.dahlmessenger.com
@@ -54,7 +55,6 @@ DOMAIN-SUFFIX,clarity.ms
 DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,collector.github.com
 DOMAIN-SUFFIX,collector.xhamster.com
-DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,metrics.duolingo.com
 DOMAIN-SUFFIX,metrics.viqeo.tv
 DOMAIN-SUFFIX,stats.music.xiaomi.com

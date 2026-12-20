@@ -1,10 +1,27 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 5
+# Updated: 2026/12/20
+# Rule Count: 22
 
-host,appldnld.apple.com,direct
-host,gdmf.apple.com,direct
-host,mesu.apple.com,direct
-host,ns.itunes.apple.com,direct
-host,xp.apple.com,direct
+host,ns.itunes.apple.com,proxy
+host-suffix,appldnld.apple.com,proxy
+host-suffix,configuration.apple.com,proxy
+host-suffix,fcs-keys-pub-prod.cdn-apple.com,proxy
+host-suffix,gdmf-ados.apple.com,proxy
+host-suffix,gdmf.apple.com,proxy
+host-suffix,gg.apple.com,proxy
+host-suffix,gs.apple.com,proxy
+host-suffix,gsra.apple.com,proxy
+host-suffix,ig.apple.com,proxy
+host-suffix,mesu.apple.com,proxy
+host-suffix,oscdn.apple.com,proxy
+host-suffix,osrecovery.apple.com,proxy
+host-suffix,skl.apple.com,proxy
+host-suffix,swcdn.apple.com,proxy
+host-suffix,swdist.apple.com,proxy
+host-suffix,swdownload.apple.com,proxy
+host-suffix,swscan.apple.com,proxy
+host-suffix,updates-http.cdn-apple.com,proxy
+host-suffix,updates.cdn-apple.com,proxy
+host-suffix,wkms-public.apple.com,proxy
+host-suffix,xp.apple.com,proxy

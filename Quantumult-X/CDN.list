@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 160
+# Updated: 2026/12/20
+# Rule Count: 159
 
 host-suffix,ak1.net,proxy
 host-suffix,aka-ai.com,proxy
@@ -121,7 +121,6 @@ host-suffix,esm.run,proxy
 host-suffix,esm.sh,proxy
 host-suffix,every1dns.net,proxy
 host-suffix,fastly-edge.com,proxy
-host-suffix,fastly-insights.com,proxy
 host-suffix,fastly-terrarium.com,proxy
 host-suffix,fastly.com,proxy
 host-suffix,fastly.io,proxy

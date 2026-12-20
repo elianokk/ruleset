@@ -8,7 +8,10 @@ from review import load as load_review, apply_domains
 from classification_guard import find_unexplained_shrink, read_canonical_snapshot
 import brand_review
 import service_map as sm
-from additions import EXTRA, GAME_TAGS, NATIVE_NAMES, MERGE_NATIVE, FOREIGN_CN, DOMESTIC_INLINE_PLATFORMS, DOMESTIC_AI, GLOBAL_AI_ROOTS, regional_name
+from additions import (EXTRA, GAME_TAGS, NATIVE_NAMES, MERGE_NATIVE, FOREIGN_CN,
+                       DOMESTIC_INLINE_PLATFORMS, DOMESTIC_AI, GLOBAL_AI_ROOTS,
+                       NATIVE_PARENT_ENTRIES, DOMESTIC_OVERSEAS_ROOTS, DOMESTIC_BRAND_MEMBERS,
+                       SHARED_CLOUD_ROOTS, regional_name)
 
 import os
 REPO = Path(__file__).resolve().parents[1]
@@ -94,6 +97,24 @@ def normalize(r):
 
 def under_roots(domain, roots):
     return any(domain == root or domain.endswith('.' + root) for root in roots)
+
+
+SCOPED_FACT_SOURCES = {
+    'reviewed-service', 'external-approved', 'manual-review',
+    'audited-official-host', 'audited-service-host',
+}
+
+
+def keep_domestic_fact(fact):
+    """Keep a fact in a mainland route only when its scope is explicit."""
+    kind, value, meta = fact
+    source = meta.get('source', '')
+    if source not in SCOPED_FACT_SOURCES:
+        if kind == 'suffix' and value in SHARED_CLOUD_ROOTS:
+            return False
+        if under_roots(value, DOMESTIC_OVERSEAS_ROOTS.get(source, ())):
+            return False
+    return True
 
 def compact(vals):
     suffixes = {x[1] for x in vals if x[0]=='suffix'}
@@ -284,7 +305,9 @@ def official_hosts(product, name):
         if not evidence_url.startswith('https://'):
             raise RuntimeError(f'{name} has a host selector without HTTPS evidence')
         source = 'audited-service-host' if name == 'iMessage' else 'audited-official-host'
-        yield kind, value, {'source': source, 'url': evidence_url, 'note': product.get('evidence_note', '')}
+        yield kind, value, {'source': source, 'url': evidence_url, 'note': product.get('evidence_note', ''),
+                            'required_allowlist': bool(host.get('allow_when_blocking')),
+                            'preserve_in_brand': bool(host.get('preserve_in_brand'))}
 
 
 # Brand-specific rules use pinned upstream service tags where available. A small
@@ -348,6 +371,14 @@ CATEGORY_OVERRIDES = {
     'bahamut': {'Games Intl', 'Media Intl'},
     'tiktok': {'Media Intl'},
 }
+# Some upstream category files include a broad service tag whose fine bundle
+# contains extra products, blocker endpoints or review candidates. Keep the
+# category's own source records in the aggregate without treating the broad
+# bundle as a full category member. PayPal is the current audited example: its
+# Finance category is narrower than the complete PayPal/Payments subscription.
+CATEGORY_INLINE_ONLY = {
+    'Finance': {'paypal'},
+}
 TAG_NAMES = {'bytedance-ai-!cn':'ByteDance AI Intl','comfy-ui-launcher':'ComfyUI Launcher',
              '2kgames':'2K Games','activision-blizzard':'Activision Blizzard','artstation':'ArtStation',
              'misskey-universe':'Misskey Universe','ok':'OK','bitflyer':'bitFlyer','zb':'ZB',
@@ -355,6 +386,10 @@ TAG_NAMES = {'bytedance-ai-!cn':'ByteDance AI Intl','comfy-ui-launcher':'ComfyUI
              'npr':'NPR','nhk':'NHK','wsj':'The Wall Street Journal','ft':'Financial Times','kucoin':'KuCoin','dmm':'DMM'}
 TAG_NAMES.update({
     'google-trust-services': 'Google Trust Services', 'amazontrust': 'Amazon Trust',
+    # The reviewed group.softbank endpoint is a standalone corporate site.
+    # The upstream softbank tag is a Finance category and must keep a separate
+    # output name so route categories cannot collide on case-insensitive filesystems.
+    'softbank': 'SoftBank Finance',
     'microsoft-pki': 'Microsoft PKI', 'cloudflare-ipfs': 'Cloudflare IPFS',
     'ookla-speedtest': 'Ookla Speedtest', 'openspeedtest': 'OpenSpeedTest',
     'ipip': 'IPIP Intl', 'teamviewer': 'TeamViewer', 'apkmirror': 'APKMirror', 'apkpure': 'APKPure',
@@ -366,6 +401,20 @@ TAG_NAMES.update({
     **BRAND_NAMES_BY_TAG,
 })
 for tag, inferred in sorted(TAG_CATEGORIES.items()):
+    for category, inline_tags in CATEGORY_INLINE_ONLY.items():
+        if tag not in inline_tags or category not in inferred:
+            continue
+        picked = set(s.resolve(tag)) & CATEGORY_RULES[category]
+        vals, unsupported = facts(picked)
+        CATEGORY_INLINE[category].extend(vals)
+        covered_tag_categories[tag].add(category)
+        if unsupported:
+            added_status.append({'category': category, 'requested_name': tag,
+                                 'output_name': category, 'status': 'generated-with-unsupported-records',
+                                 'upstream_records': len(picked), 'portable_rules': len(vals),
+                                 'unsupported_records': len(unsupported),
+                                 'unsupported_preview': unsupported[:20],
+                                 'discovery': 'source-category inline member'})
     explicit = covered_tag_categories.get(tag, set())
     if BRAND_NAMES_BY_TAG.get(tag) in pending_brand_rules:
         continue  # Reviewed multi-service tags use only the selected purposes above.
@@ -447,7 +496,8 @@ for product in BRAND_PRODUCTS:
                                        if v[1] == 'cn-apple-pay-gateway.apple.com')
 foreign_flat=[x for vals in fd_services.values() for x in vals]
 foreign_keys={(x[0],x[1]) for x in foreign_flat}
-cn_native=[x for x in cnvals if (x[0],x[1]) not in foreign_keys and not under_roots(x[1], GLOBAL_AI_ROOTS)]
+cn_native=[x for x in cnvals if (x[0],x[1]) not in foreign_keys
+           and not under_roots(x[1], GLOBAL_AI_ROOTS) and keep_domestic_fact(x)]
 # Do not silently turn the full category-cn-expat into domestic direct; it is an
 # international-service source and is already used by explicit international selectors.
 
@@ -459,13 +509,24 @@ for tag in sorted(closure):
     if tag.startswith('category-') or tag.startswith('geolocation-') or tag not in s.direct or tag in foreign_source_tags: continue
     ids=set(s.resolve(tag)) & set(cn_ids)
     vals, uns = facts(ids, NATIVE_NAMES.get(tag, tag))
-    vals=[v for v in vals if (v[0],v[1]) not in foreign_keys and not under_roots(v[1], GLOBAL_AI_ROOTS)]
+    vals=[v for v in vals if (v[0],v[1]) not in foreign_keys
+          and not under_roots(v[1], GLOBAL_AI_ROOTS) and keep_domestic_fact(v)]
     if vals:
         name = NATIVE_NAMES.get(MERGE_NATIVE.get(tag, tag), NATIVE_NAMES.get(tag, tag))
         cn_fine[name].extend(vals)
 for name, roots in DOMESTIC_INLINE_PLATFORMS.items():
     ids=select([],roots,'all'); vals,_=facts(set(ids)&set(cn_ids),name)
-    vals=[v for v in vals if (v[0],v[1]) not in foreign_keys and not under_roots(v[1], GLOBAL_AI_ROOTS)]
+    # A verified parent establishes these explicitly named narrower product roots.
+    # Do not invent siblings or expand a public-cloud tenant namespace.
+    for root in roots:
+        for parent, review in NATIVE_PARENT_ENTRIES.items():
+            if not root.endswith('.'+parent): continue
+            origins=[v for v in cnvals if v[:2]==('suffix',parent)
+                     and v[2].get('source')==review['source']]
+            vals.extend(('suffix',root,{**v[2],'label':name,'selected_root':root,
+                                        'evidence':review['evidence']}) for v in origins)
+    vals=[v for v in vals if (v[0],v[1]) not in foreign_keys
+          and not under_roots(v[1], GLOBAL_AI_ROOTS) and keep_domestic_fact(v)]
     if vals: cn_fine[name].extend(vals)
 
 # Promote verified China-AI source domains into auditable provider-level rules.
@@ -474,7 +535,7 @@ ai_cn_ids=set(s.resolve('category-ai-cn'))
 for name, roots in DOMESTIC_AI.items():
     ids=set(select([], roots, 'all')) & ai_cn_ids
     vals, unsupported=facts(ids, name)
-    vals=[v for v in vals if not under_roots(v[1], GLOBAL_AI_ROOTS)]
+    vals=[v for v in vals if not under_roots(v[1], GLOBAL_AI_ROOTS) and keep_domestic_fact(v)]
     if vals: cn_fine[name].extend(vals)
     added_status.append({'category':'China-Native','requested_name':name,'output_name':name,
                          'status':'generated' if vals else ('unsupported-only' if unsupported else 'no source/seed'),
@@ -557,7 +618,15 @@ held_native=set()
 region_exceptions=[]
 for fact in cn_native:
     hit=overlap_with_foreign(fact[0],fact[1])
-    if hit and explicit_cn_exception(fact, hit):
+    reviewed_parent = NATIVE_PARENT_ENTRIES.get(fact[1], {})
+    if (hit and fact[0]=='suffix' and fact[2].get('source')==reviewed_parent.get('source')
+            and hit.endswith('.'+fact[1])):
+        region_exceptions.append({'side':'China-Native','kind':fact[0],'value':fact[1],
+                                  'upstream_non_cn_scope':hit,
+                                  'action':'retain reviewed mainland parent; overseas children must take precedence and pass overlap-policy checks',
+                                  'evidence':reviewed_parent['evidence'],'source':fact[2]})
+        native_safe.append(fact)
+    elif hit and explicit_cn_exception(fact, hit):
         region_exceptions.append({'side':'China-Native','kind':fact[0],'value':fact[1],
                                   'upstream_non_cn_scope':hit,
                                   'action':'allow only this explicit @cn exact host; do not broaden it to a suffix or infer other mainland hosts',
@@ -613,9 +682,16 @@ category_by_name = regional_categories
 
 # Explicit human decisions enter the same canonical source as upstream facts.
 apply_domains(all_facts, category_by_name, review_decisions)
+for brand, members in DOMESTIC_BRAND_MEMBERS.items():
+    missing = [member for member in members if not all_facts.get(member)]
+    if not all_facts.get(brand) or missing:
+        raise RuntimeError(f'{brand} brand bundle has missing reviewed members: {missing}')
+    for member in members:
+        all_facts[brand].extend(all_facts[member])
 from service_policy import route, check_migrations, retire_services, previous_publication
 route(all_facts, category_by_name, requested_status)
 brand_reports = []
+brand_anchors = {}
 for brand in BRANDS:
     name, root_tag = brand['name'], brand['source_tag']
     ids, vals, unsupported = brand_inputs[name]
@@ -634,8 +710,15 @@ for brand in BRANDS:
         from apns import load as load_apns
         push = load_apns()
         for source_kind, kind in [('DOMAIN', 'exact'), ('DOMAIN-SUFFIX', 'suffix')]:
-            vals.extend((kind, host, {'source': 'apns.txt'}) for host in sorted(push[source_kind]))
+            vals.extend((kind, host, {'source': 'apns.txt', 'preserve_in_brand': True})
+                        for host in sorted(push[source_kind]))
         members.add('APNs')
+    brand_anchors[name] = {
+        'exact': {value for kind, value, metadata in vals
+                  if kind == 'exact' and metadata.get('preserve_in_brand')},
+        'suffix': {value for kind, value, metadata in vals
+                   if kind == 'suffix' and metadata.get('preserve_in_brand')},
+    }
     if not vals:
         raise RuntimeError(f'{name} brand bundle has no portable source records')
     all_facts[name] = vals
@@ -658,10 +741,26 @@ screen(all_facts, previous_canonical, review_decisions, brand_reports)
 
 pending_canonical = {}
 for name, vals in sorted(all_facts.items()):
-    exact,suffix=compact(vals); p=canon/(safe(name)+'.canonical.txt')
+    exact,suffix=compact(vals)
+    if name in brand_anchors:
+        # Keep small, evidence-backed exact and suffix anchors visible in the
+        # aggregate brand file even when a broader parent also covers them.
+        exact = sorted(set(exact) | brand_anchors[name]['exact'])
+        suffix = sorted(set(suffix) | brand_anchors[name]['suffix'])
+    p=canon/(safe(name)+'.canonical.txt')
     pending_canonical[p.name] = line_text(exact, suffix).encode('utf-8')
     current_canonical[p.name] = {('exact', value) for value in exact} | {('suffix', value) for value in suffix}
-    manifest.append({'name':name,'categories':sorted(category_by_name[name]),'exact':len(exact),'suffix':len(suffix),'domain_rules':len(exact)+len(suffix),'path':p.relative_to(out).as_posix() if p else None,'status':'generated' if exact or suffix else 'empty-no-facts'})
+    manifest_row = {'name':name,'categories':sorted(category_by_name[name]),
+                    'exact':len(exact),'suffix':len(suffix),
+                    'domain_rules':len(exact)+len(suffix),
+                    'path':p.relative_to(out).as_posix() if p else None,
+                    'status':'generated' if exact or suffix else 'empty-no-facts'}
+    anchors = brand_anchors.get(name, {})
+    if anchors.get('exact'):
+        manifest_row['preserve_exact'] = sorted(anchors['exact'])
+    if anchors.get('suffix'):
+        manifest_row['preserve_suffix'] = sorted(anchors['suffix'])
+    manifest.append(manifest_row)
 
 # Validate client-safe output names before writing any canonical file so a
 # naming collision cannot leave a partially updated classification snapshot.
@@ -701,6 +800,21 @@ for stale in canon.glob('*.canonical.txt'):
 (out/'all-facts.json').write_text(json.dumps(all_facts,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8', newline='\n')
 cn_source_tags={s.rules[rid].source for rid in cn_ids if not s.rules[rid].source.startswith(('category-', 'geolocation-'))}
 source_dispositions=[]
+v2fly_lock = json.loads((REPO / '.ruleset' / 'cache' / 'v2fly' / 'lock.json').read_text('utf-8'))
+def line_ranges(values):
+    values = sorted(set(values))
+    if not values:
+        return []
+    ranges = []
+    start = previous = values[0]
+    for value in values[1:]:
+        if value == previous + 1:
+            previous = value
+            continue
+        ranges.append(str(start) if start == previous else f'{start}-{previous}')
+        start = previous = value
+    ranges.append(str(start) if start == previous else f'{start}-{previous}')
+    return ranges
 for tag in sorted(s.direct):
     categories = set(TAG_CATEGORIES.get(tag, set()))
     categories.update(covered_tag_categories.get(tag, set()))
@@ -736,7 +850,24 @@ for tag in sorted(s.direct):
         disposition='china-native-detail'
     else:
         disposition='outside-configured-category-and-direct-scope'
-    source_dispositions.append({'source_tag':tag,'upstream_records':len(s.direct[tag]),'categories':sorted(categories), 'output_names':sorted(output_names), 'disposition':disposition})
+    direct_rules = [s.rules[rid] for rid in s.direct[tag]
+                    if s.rules[rid].source == tag]
+    resolved_rules = [s.rules[rid] for rid in s.resolve(tag)]
+    source_dispositions.append({
+        'source_tag': tag,
+        'upstream_records': len(s.direct[tag]),
+        'resolved_records': len(resolved_rules),
+        'source_repository': v2fly_lock['repository'],
+        'source_commit': v2fly_lock['commit'],
+        'source_url': f"https://github.com/{v2fly_lock['repository']}/blob/{v2fly_lock['commit']}/data/{tag}",
+        'direct_line_ranges': line_ranges([rule.line for rule in direct_rules]),
+        'included_sources': sorted({rule.source for rule in resolved_rules}),
+        'resolved_kind_counts': dict(collections.Counter(rule.kind for rule in resolved_rules)),
+        'resolved_attribute_counts': dict(collections.Counter(attr for rule in resolved_rules for attr in rule.attrs)),
+        'categories': sorted(categories),
+        'output_names': sorted(output_names),
+        'disposition': disposition,
+    })
 (out/'source-dispositions.json').write_text(json.dumps(source_dispositions,ensure_ascii=False,indent=2)+'\n',encoding='utf-8', newline='\n')
 # Explain every empty output; absence in configured sources is not proof of absence in reality.
 status_by_name = collections.defaultdict(list)

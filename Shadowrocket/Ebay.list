@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 325
+# Updated: 2026/12/20
+# Rule Count: 324
 
 DOMAIN,community.ebay.cn
 DOMAIN,ebay-25-assets.s3-us-west-1.amazonaws.com
@@ -110,7 +110,6 @@ DOMAIN-SUFFIX,ebay68.com
 DOMAIN-SUFFIX,ebaya.com
 DOMAIN-SUFFIX,ebayads.com
 DOMAIN-SUFFIX,ebayads.net
-DOMAIN-SUFFIX,ebayadvertising.com
 DOMAIN-SUFFIX,ebayanunsios.net
 DOMAIN-SUFFIX,ebayauction.com
 DOMAIN-SUFFIX,ebayaustralia.com

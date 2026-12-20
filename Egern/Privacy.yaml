@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 1617
+# Updated: 2026/12/20
+# Rule Count: 1615
 
 domain_set:
   - 24log.com
@@ -93,7 +93,6 @@ domain_set:
   - aloofmetal.com
   - aloofvest.com
   - amazingcounters.com
-  - ampscamp.net
   - analytics-adv.ozon.ru
   - analytics-attribution-va.tiktok.com.edgekey.net
   - analytics-exp-i18n.tiktok.com.edgekey.net
@@ -145,7 +144,6 @@ domain_set:
   - analytics.wildberries.ru
   - analytics.xelondigital.com
   - analytics.yahoo.com
-  - analyticsapi.happypancake.net
   - ancientact.com
   - annoyedairport.com
   - annoyingacoustics.com
@@ -394,7 +392,6 @@ domain_set:
   - counter.snackly.co
   - counter.yadro.ru
   - counting.kmindex.ru
-  - cowbelltime.com
   - cozyhillside.com
   - cqcounter.com
   - crashchance.com
@@ -455,7 +452,6 @@ domain_set:
   - dnsdelegation.io
   - dockdigestion.com
   - dogcollarfavourbluff.com
-  - doqpm.click
   - dotmetrics.net
   - dotomi.com
   - doubleclick.com
@@ -499,6 +495,7 @@ domain_set:
   - evencoating.com
   - eventexistence.com
   - events-eu.freshsuccess.com
+  - events-temp.artlist.io
   - events-us.freshsuccess.com
   - events.hotjar.io
   - everesttech.net
@@ -585,6 +582,7 @@ domain_set:
   - go2cloud.org
   - goldstats.com
   - gondolagnome.com
+  - google-analytics.com
   - googleanalytics.com
   - gostats.com
   - grammarbaby.com
@@ -630,9 +628,7 @@ domain_set:
   - hystericalcloth.com
   - i305175.net
   - icptrack.com
-  - icywinter.com
   - ilead.itrack.it
-  - immensehoney.com
   - imp.i312864.net
   - impossibleexpansion.com
   - incoming-telemetry.thunderbird.net
@@ -850,7 +846,6 @@ domain_set:
   - obscenesidewalk.com
   - oceancloudhosts.com
   - offers.gateway-lts450.com
-  - offers.ltsc-has.com
   - offshoregeology.com
   - ojrq.net
   - onclickads.net
@@ -1016,6 +1011,7 @@ domain_set:
   - ruralrobin.com
   - s.appreports.net
   - s.click.aliexpress.com
+  - s.ocado.com
   - s.onlinharshmadia.com
   - s.uuidksinc.net
   - samplesamba.com
@@ -1128,6 +1124,7 @@ domain_set:
   - srv.sayyac.com
   - srvtrck.com
   - ssl-google-analytics.l.google.com
+  - ssl.google-analytics.com
   - sstrk.printemps.com
   - stakingsmile.com
   - stalesummer.com
@@ -1297,6 +1294,7 @@ domain_set:
   - trackedweb.net
   - tracker.bannerflow.com
   - tracker.cdnbye.com
+  - tracker.clawodoo.com
   - tracker.colatv88xb.cc
   - tracker.icerocket.com
   - tracker.metricool.com
@@ -1355,6 +1353,7 @@ domain_set:
   - tsa-f.webex.com
   - tsa.webex.com
   - tumbleicicle.com
+  - tvscipixel.com
   - twelvedawn.com
   - twisty.net
   - typicalteeth.com
@@ -1526,7 +1525,6 @@ domain_suffix_set:
   - ffbbbdc6d3c353211fe2ba39c9f744cd.com
   - ffe390afd658c19dcbf707e0597b846d.de
   - flurry.com
-  - google-analytics.com
   - gs.amplitude.com
   - gs.eu.amplitude.com
   - h-adashx.ut.ele.me

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/16
-# Rule Count: 317
+# Updated: 2026/12/20
+# Rule Count: 320
 
 DOMAIN-SUFFIX,0dayfiles.net
 DOMAIN-SUFFIX,13city.org
@@ -103,6 +103,7 @@ DOMAIN-SUFFIX,hdts.ru
 DOMAIN-SUFFIX,hdvideo.top
 DOMAIN-SUFFIX,hdwing.org
 DOMAIN-SUFFIX,hellenic-hd.cc
+DOMAIN-SUFFIX,hhan.club
 DOMAIN-SUFFIX,hhanclub.net
 DOMAIN-SUFFIX,homiehelpdesk.net
 DOMAIN-SUFFIX,htpt.cc
@@ -217,6 +218,7 @@ DOMAIN-SUFFIX,rocket-hd.cc
 DOMAIN-SUFFIX,rousi.pro
 DOMAIN-SUFFIX,rutracker.net
 DOMAIN-SUFFIX,rutracker.org
+DOMAIN-SUFFIX,samaritano.cc
 DOMAIN-SUFFIX,sbpt.link
 DOMAIN-SUFFIX,secret-cinema.pw
 DOMAIN-SUFFIX,secure.torrentday.com
@@ -233,6 +235,7 @@ DOMAIN-SUFFIX,sportscult.org
 DOMAIN-SUFFIX,springsunday.net
 DOMAIN-SUFFIX,star-space.net
 DOMAIN-SUFFIX,sunnypt.top
+DOMAIN-SUFFIX,superbits.cc
 DOMAIN-SUFFIX,superbits.org
 DOMAIN-SUFFIX,t.ceskeforum.com
 DOMAIN-SUFFIX,td.findnemo.net
@@ -267,6 +270,7 @@ DOMAIN-SUFFIX,ultrahd.net
 DOMAIN-SUFFIX,unwalled.me
 DOMAIN-SUFFIX,upload.cx
 DOMAIN-SUFFIX,usefultrash.net
+DOMAIN-SUFFIX,v3x.club
 DOMAIN-SUFFIX,v6.nexushd.org
 DOMAIN-SUFFIX,wiiii.dpdns.org
 DOMAIN-SUFFIX,wintersakura.net
@@ -293,12 +297,11 @@ DOMAIN-SUFFIX,www.nicept.net
 DOMAIN-SUFFIX,www.okpt.net
 DOMAIN-SUFFIX,www.oshen.win
 DOMAIN-SUFFIX,www.pixelcove.me
-DOMAIN-SUFFIX,www.ptskit.com
-DOMAIN-SUFFIX,www.ptskit.org
 DOMAIN-SUFFIX,www.pttime.org
 DOMAIN-SUFFIX,www.qingwa.pro
 DOMAIN-SUFFIX,www.qingwapt.org
 DOMAIN-SUFFIX,www.skyey2.com
+DOMAIN-SUFFIX,www.stageabove.top
 DOMAIN-SUFFIX,www.tangpt.top
 DOMAIN-SUFFIX,www.tleechreload.org
 DOMAIN-SUFFIX,www.tlgetin.cc

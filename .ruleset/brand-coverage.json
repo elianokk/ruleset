@@ -4,11 +4,7 @@
       "name": "Google",
       "source_tag": "google",
       "source_records": 1051,
-      "product_candidates": [
-        "blogspot",
-        "google-registry",
-        "opensourceinsights"
-      ],
+      "product_candidates": [],
       "regional_members": [
         "Google CN"
       ],
@@ -31,6 +27,7 @@
       ],
       "products": [
         "Android",
+        "Blogspot",
         "Dart",
         "Fastlane",
         "Firebase",
@@ -47,10 +44,12 @@
         "Google News",
         "Google Pay Wallet",
         "Google Play",
+        "Google Registry",
         "Google Scholar",
         "Google Search",
         "Google Trust Services",
         "Kaggle",
+        "Open Source Insights",
         "Polymer",
         "V8",
         "YouTube",
@@ -60,10 +59,8 @@
     {
       "name": "Apple",
       "source_tag": "apple",
-      "source_records": 1703,
-      "product_candidates": [
-        "apple-update"
-      ],
+      "source_records": 1705,
+      "product_candidates": [],
       "regional_members": [
         "Apple CDN CN",
         "Apple CN"
@@ -101,9 +98,7 @@
       "name": "Amazon",
       "source_tag": "amazon",
       "source_records": 251,
-      "product_candidates": [
-        "wholefoodsmarket"
-      ],
+      "product_candidates": [],
       "regional_members": [
         "AWS CN",
         "Amazon CN"
@@ -144,7 +139,8 @@
         "Imdb",
         "Kindle",
         "Prime Video",
-        "Twitch"
+        "Twitch",
+        "Whole Foods Market"
       ]
     },
     {
@@ -178,6 +174,7 @@
         "Mojang",
         "Npmjs",
         "OneDrive",
+        "Windows Push Notifications",
         "Windows Update CN",
         "Xbox"
       ]
@@ -912,6 +909,66 @@
       "unsupported_records": 0,
       "unsupported": [],
       "products": []
+    },
+    {
+      "name": "Disney",
+      "source_tag": "disney",
+      "source_records": 228,
+      "product_candidates": [
+        "abc",
+        "bamtech",
+        "espn",
+        "hotstar",
+        "hulu",
+        "marvel",
+        "nationalgeographic",
+        "starplus"
+      ],
+      "regional_members": [
+        "Disney CN"
+      ],
+      "unsupported_records": 1,
+      "unsupported": [
+        {
+          "source": "hotstar",
+          "line": 7,
+          "kind": "regexp",
+          "value": "^hses[1-7]?\\.akamaized\\.net$",
+          "raw": "regexp:^hses[1-7]?\\.akamaized\\.net$"
+        }
+      ],
+      "products": [
+        "Disney CN",
+        "Disney Plus"
+      ]
+    },
+    {
+      "name": "McDonalds",
+      "source_tag": "mcdonalds",
+      "source_records": 43,
+      "product_candidates": [],
+      "regional_members": [
+        "McDonalds CN"
+      ],
+      "unsupported_records": 0,
+      "unsupported": [],
+      "products": [
+        "McDonalds CN"
+      ]
+    },
+    {
+      "name": "Starbucks",
+      "source_tag": "starbucks",
+      "source_records": 67,
+      "product_candidates": [],
+      "regional_members": [
+        "Starbucks CN"
+      ],
+      "unsupported_records": 0,
+      "unsupported": [],
+      "products": [
+        "Starbucks CN"
+      ]
     }
   ],
   "brand_review": {
@@ -922,11 +979,62 @@
       "covered": 1,
       "excluded": 12,
       "deferred": 891,
-      "new": 0,
+      "new": 5,
       "changed": 0,
       "removed": 0
     },
-    "changes": []
+    "changes": [
+      {
+        "status": "new",
+        "brand": "Vercel",
+        "source": "vercel",
+        "kind": "domain",
+        "value": "turborepo.dev",
+        "attrs": [],
+        "line": 9,
+        "previous": []
+      },
+      {
+        "status": "new",
+        "brand": "Vercel",
+        "source": "vercel",
+        "kind": "domain",
+        "value": "v0.app",
+        "attrs": [],
+        "line": 33,
+        "previous": []
+      },
+      {
+        "status": "new",
+        "brand": "Vercel",
+        "source": "vercel",
+        "kind": "domain",
+        "value": "v0.com",
+        "attrs": [],
+        "line": 34,
+        "previous": []
+      },
+      {
+        "status": "new",
+        "brand": "Vercel",
+        "source": "vercel",
+        "kind": "domain",
+        "value": "vercel-insights.com",
+        "attrs": [],
+        "line": 12,
+        "previous": []
+      },
+      {
+        "status": "new",
+        "brand": "Vercel",
+        "source": "vercel",
+        "kind": "domain",
+        "value": "vercel-storage.com",
+        "attrs": [],
+        "line": 14,
+        "previous": []
+      }
+    ]
   },
   "unreviewed_brand_rules": {
     "Kakao": [],
@@ -943,7 +1051,13 @@
     "BMW": [],
     "Volvo": [],
     "Bridgestone": [],
-    "Vercel": [],
+    "Vercel": [
+      "turborepo.dev",
+      "v0.app",
+      "v0.com",
+      "vercel-insights.com",
+      "vercel-storage.com"
+    ],
     "Zendesk": []
   },
   "company_tags": [

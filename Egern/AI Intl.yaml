@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 396
+# Updated: 2026/12/20
+# Rule Count: 432
 
 domain_set:
   - africa-south1-aiplatform.googleapis.com
@@ -29,6 +29,7 @@ domain_set:
   - api.baiduqianfan.ai
   - api.stepfun.ai
   - api.z.ai
+  - apis.google.com
   - apple-relay.apple.com
   - apple-relay.cloudflare.com
   - apple-relay.fastly-edge.com
@@ -55,7 +56,6 @@ domain_set:
   - australia-southeast1-aiplatform.googleapis.com
   - australia-southeast2-aiplatform.googleapis.com
   - bfl.ai
-  - bolt.new
   - browser-intake-us5-datadoghq.com
   - character.ai
   - chat.z.ai
@@ -64,16 +64,21 @@ domain_set:
   - cn-hongkong.dashscope.aliyuncs.com
   - coding-intl.dashscope.aliyuncs.com
   - cody.dev
+  - content-autofill.googleapis.com
   - copilot-proxy.githubusercontent.com
   - copilot-workspace.githubnext.com
   - copilotprodattachments.blob.core.windows.net
+  - csp.withgoogle.com
   - daily-cloudcode-pa.googleapis.com
   - dashscope-intl.aliyuncs.com
   - dashscope-us.aliyuncs.com
   - docs.leonardo.ai
-  - docs.lovable.dev
   - docs.wandb.ai
   - docs.z.ai
+  - encrypted-tbn0.gstatic.com
+  - encrypted-tbn1.gstatic.com
+  - encrypted-tbn2.gstatic.com
+  - encrypted-tbn3.gstatic.com
   - ernie-blog.cdn.bcebos.com
   - ernie.baidu.com
   - eu-aiplatform.googleapis.com
@@ -92,10 +97,13 @@ domain_set:
   - europe-west8-aiplatform.googleapis.com
   - europe-west9-aiplatform.googleapis.com
   - fireworks.ai
+  - fonts.googleapis.com
+  - fonts.gstatic.com
   - gemini.app.google
   - geminiweb-pa.clients.google.com
   - geminiweb-pa.clients6.google.com
   - genai-hatch-realtime.facebook.com
+  - googleads.g.doubleclick.net
   - gspe1-ssl.ls.apple.com
   - hatch.ecto1.ai
   - hunyuan.ai.intl.tencentcloudapi.com
@@ -121,13 +129,19 @@ domain_set:
   - hunyuan.tencentcloudapi.com
   - hunyuan3d.ai
   - hy3d.tencent.ai
+  - i.ytimg.com
   - ideogram.ai
   - imagine.meta.com
   - inflection.ai
+  - jnn-pa.googleapis.com
   - kling.ai
   - leonardo.ai
-  - lovable.dev
+  - lh3.google.com
+  - lh3.googleusercontent.com
+  - lh5.googleusercontent.com
   - lumalabs.ai
+  - maps.googleapis.com
+  - maps.gstatic.com
   - me-central1-aiplatform.googleapis.com
   - me-central2-aiplatform.googleapis.com
   - me-west1-aiplatform.googleapis.com
@@ -138,15 +152,19 @@ domain_set:
   - northamerica-northeast2-aiplatform.googleapis.com
   - notebooklm-pa.googleapis.com
   - notebooklm.googleapis.com
+  - ogads-pa.clients6.google.com
+  - ogs.google.com
   - openai-api.arkoselabs.com
   - openaiapi-site.azureedge.net
   - openaiassets.blob.core.windows.net
   - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
   - openaicom.imgix.net
   - openaicomproductionae4b.blob.core.windows.net
+  - optimizationguide-pa.googleapis.com
   - pika.art
   - pinecone.io
   - platform.stepfun.ai
+  - play.google.com
   - ppl-ai-file-upload.s3.amazonaws.com
   - pplx-res.cloudinary.com
   - production-copilot-host-westus.webpubsub.azure.com
@@ -160,12 +178,14 @@ domain_set:
   - servd-anthropic-website.b-cdn.net
   - southamerica-east1-aiplatform.googleapis.com
   - southamerica-west1-aiplatform.googleapis.com
+  - ssl.gstatic.com
   - stability.ai
+  - static.doubleclick.net
+  - streetviewpixels-pa.googleapis.com
   - studio.stepfun.ai
-  - suno.ai
-  - suno.com
   - support.character.ai
   - sydney.bing.com
+  - td.doubleclick.net
   - together.ai
   - together.xyz
   - udio.com
@@ -182,15 +202,21 @@ domain_set:
   - us-west3-aiplatform.googleapis.com
   - us-west4-aiplatform.googleapis.com
   - us-west8-aiplatform.googleapis.com
-  - v0.app
-  - v0.dev
+  - waa-pa.clients6.google.com
   - wandb.ai
   - webchannel-alkalimakersuite-pa.clients.google.com
   - webchannel-alkalimakersuite-pa.clients6.google.com
   - www.augmentcode.com
+  - www.google-analytics.com
+  - www.google.com
+  - www.googleapis.com
+  - www.googletagmanager.com
+  - www.gstatic.com
   - www.pinecone.io
   - www.together.ai
   - www.udio.com
+  - www.youtube.com
+  - yt3.ggpht.com
   - z.ai
 
 domain_suffix_set:
@@ -215,6 +241,7 @@ domain_suffix_set:
   - arena.ai
   - artificialanalysis.ai
   - bard.google.com
+  - bolt.new
   - cerebras.ai
   - chat.com
   - chatbotclaude.com
@@ -325,6 +352,9 @@ domain_suffix_set:
   - liveperson.net
   - llama.com
   - lmstudio.ai
+  - lovable.app
+  - lovable.dev
+  - lovableproject.com
   - lovart.ai
   - lpsnmedia.net
   - magnific.com
@@ -357,6 +387,7 @@ domain_suffix_set:
   - openai.com
   - openai.com.cdn.cloudflare.net
   - openai.org
+  - openaifoundation.org
   - openaimerge.com
   - openart.ai
   - openclaw.ai
@@ -382,7 +413,10 @@ domain_suffix_set:
   - sora.com
   - spicywriter.com
   - stitch.withgoogle.com
+  - suno.ai
+  - suno.com
   - syntx.ai
+  - tabbit.ai
   - talkai.info
   - tapnow.ai
   - trae.ai
@@ -391,6 +425,8 @@ domain_suffix_set:
   - typesafe.ai
   - undetectable.ai
   - us-east-1.maas.aliyuncs.com
+  - v0.app
+  - v0.dev
   - vibes.ai
   - windsurf.build
   - windsurf.com

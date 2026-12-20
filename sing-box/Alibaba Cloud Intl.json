@@ -3,13 +3,17 @@
   "rules": [
     {
       "domain": [
-        "www.alibabacloud.com",
-        "www.alibabacloud.com.au",
-        "www.alibabacloud.com.hk",
-        "www.alibabacloud.com.my",
-        "www.alibabacloud.com.sg",
-        "www.alibabacloud.com.tw",
-        "www.alicloud.com"
+        "www.alibabacloud.com"
+      ],
+      "domain_suffix": [
+        "alibabacloud.co.in",
+        "alibabacloud.com.au",
+        "alibabacloud.com.hk",
+        "alibabacloud.com.my",
+        "alibabacloud.com.sg",
+        "alibabacloud.com.tw",
+        "alibabacloudsso.com",
+        "alicloud.com"
       ]
     }
   ]

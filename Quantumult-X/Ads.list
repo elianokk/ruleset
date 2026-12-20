@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 4527
+# Updated: 2026/12/20
+# Rule Count: 4525
 
 host,1-1ads.com,reject
 host,101com.com,reject
@@ -599,6 +599,7 @@ host,ads1.msn.com,reject
 host,ads1.virtual-nights.com,reject
 host,ads10.speedbit.com,reject
 host,ads180.com,reject
+host,ads2-adnow.com,reject
 host,ads2.femmefab.nl,reject
 host,ads2.gamecity.net,reject
 host,ads2.virtual-nights.com,reject
@@ -696,6 +697,7 @@ host,adserversolutions.com,reject
 host,adserverxxl.de,reject
 host,adservice.google.com.mt,reject
 host,adserving.unibet.com,reject
+host,adservingfactory.com,reject
 host,adservingfront.com,reject
 host,adservrs.com,reject
 host,adservrs.com.edgekey.net,reject
@@ -866,7 +868,6 @@ host,alt-r.my.com,reject
 host,amazingcounters.com,reject
 host,amc.yandex.ru,reject
 host,americash.com,reject
-host,ampscamp.net,reject
 host,amung.us,reject
 host,an.mail.ru,reject
 host,analytics-adv.ozon.ru,reject
@@ -905,7 +906,6 @@ host,analytics.vk.ru,reject
 host,analytics.wildberries.ru,reject
 host,analytics.xelondigital.com,reject
 host,analytics.yahoo.com,reject
-host,analyticsapi.happypancake.net,reject
 host,ancientact.com,reject
 host,androiddownload.net,reject
 host,aniview.com,reject
@@ -1366,6 +1366,7 @@ host,communications.melitaltd.com,reject
 host,compactbanner.com,reject
 host,comparereaction.com,reject
 host,compilework.com,reject
+host,comprabanner.it,reject
 host,conditionchange.com,reject
 host,conductrics.com,reject
 host,confiant-integrations.net,reject
@@ -1414,7 +1415,6 @@ host,counter.snackly.co,reject
 host,counter.yadro.ru,reject
 host,counting.kmindex.ru,reject
 host,coupling-media.de,reject
-host,cowbelltime.com,reject
 host,coxmt.com,reject
 host,cozyhillside.com,reject
 host,cpalead.com,reject
@@ -1522,7 +1522,6 @@ host,dockdigestion.com,reject
 host,dogcollarfavourbluff.com,reject
 host,domaining.in,reject
 host,domdex.com,reject
-host,doqpm.click,reject
 host,dotmetrics.net,reject
 host,dotomi.com,reject
 host,doubleclick.de,reject
@@ -1618,6 +1617,7 @@ host,evadavdsp.pro,reject
 host,evencoating.com,reject
 host,eventexistence.com,reject
 host,events-eu.freshsuccess.com,reject
+host,events-temp.artlist.io,reject
 host,events-us.freshsuccess.com,reject
 host,events.hotjar.io,reject
 host,everestads.net,reject
@@ -1788,6 +1788,7 @@ host,goldstats.com,reject
 host,gondolagnome.com,reject
 host,goodcontentservice.top,reject
 host,google-analytics-suite.ozon.ru,reject
+host,google-analytics.com,reject
 host,goqon.com,reject
 host,gostats.com,reject
 host,gothamads.com,reject
@@ -1893,7 +1894,6 @@ host,iad.anm.co.uk,reject
 host,iadnet.com,reject
 host,ibillboard.com,reject
 host,icptrack.com,reject
-host,icywinter.com,reject
 host,id5-sync.com,reject
 host,idealadvertising.net,reject
 host,idevaffiliate.com,reject
@@ -1908,7 +1908,6 @@ host,imagecash.net,reject
 host,images-pw.secureserver.net,reject
 host,img.prohardver.hu,reject
 host,imgpromo.easyrencontre.com,reject
-host,immensehoney.com,reject
 host,imonomy.com,reject
 host,imp.i312864.net,reject
 host,impchkdsp.com,reject
@@ -1953,7 +1952,6 @@ host,internalcondition.com,reject
 host,internetfuel.com,reject
 host,interreklame.de,reject
 host,ioam.de,reject
-host,ip.ro,reject
 host,iperceptions.com,reject
 host,ipredictive.com,reject
 host,irchan.com,reject
@@ -2354,6 +2352,7 @@ host,new-adv.ozon.ru,reject
 host,newads.bangbros.com,reject
 host,newnet.qsrch.com,reject
 host,newnudecash.com,reject
+host,news-bobeho.com,reject
 host,news-cdn.site,reject
 host,newsadsppush.com,reject
 host,newsbotnet.com,reject
@@ -2405,7 +2404,6 @@ host,offer.sponsorpay.com,reject
 host,offerforge.com,reject
 host,offermatica.com,reject
 host,offers.gateway-lts450.com,reject
-host,offers.ltsc-has.com,reject
 host,offshoregeology.com,reject
 host,ogads-pa.googleapis.com,reject
 host,oglasi.posjetnica.com,reject
@@ -2811,6 +2809,7 @@ host,ruralrobin.com,reject
 host,s.appreports.net,reject
 host,s.click.aliexpress.com,reject
 host,s.dmmew.com,reject
+host,s.ocado.com,reject
 host,s.onlinharshmadia.com,reject
 host,s.uuidksinc.net,reject
 host,s20dh7e9dh.com,reject
@@ -2859,7 +2858,6 @@ host,sedotracker.com,reject
 host,segment-cdn.producthunt.com,reject
 host,selectivesummer.com,reject
 host,semasio.net,reject
-host,sendmepixel.com,reject
 host,sentry-ng.g.smailru.net,reject
 host,sentry.dev-my.com,reject
 host,sentry.dev-my.games,reject
@@ -2961,7 +2959,6 @@ host,soicos.com,reject
 host,sombersea.com,reject
 host,sombersquirrel.com,reject
 host,sombersurprise.com,reject
-host,somniture.stuff.co.nz,reject
 host,somoaudience.com,reject
 host,sonobi.com,reject
 host,sourcepoint.vice.com,reject
@@ -3265,6 +3262,7 @@ host,trackedlink.net,reject
 host,trackedweb.net,reject
 host,tracker.bannerflow.com,reject
 host,tracker.cdnbye.com,reject
+host,tracker.clawodoo.com,reject
 host,tracker.colatv88xb.cc,reject
 host,tracker.icerocket.com,reject
 host,tracker.metricool.com,reject
@@ -3353,6 +3351,7 @@ host,tsyndicate.net,reject
 host,tumbleicicle.com,reject
 host,turboadv.com,reject
 host,turn.com,reject
+host,tvscipixel.com,reject
 host,twelvedawn.com,reject
 host,twisty.net,reject
 host,twittad.com,reject
@@ -4009,7 +4008,6 @@ host-suffix,giocdn.com,reject
 host-suffix,gmossp-sp.jp,reject
 host-suffix,go2.global,reject
 host-suffix,google-analytics-cn.com,reject
-host-suffix,google-analytics.com,reject
 host-suffix,googleadapis.com,reject
 host-suffix,googleadapis.l.google.com,reject
 host-suffix,googleads-cn.com,reject

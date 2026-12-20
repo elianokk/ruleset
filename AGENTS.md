@@ -26,3 +26,9 @@ Place `unittest` cases in `tools/test_*.py` and name methods `test_*`. Run `pyth
 ## Commits and pull requests
 
 Use a short imperative subject. Recent commits use `feat:`, `docs:` and `chore:`. In the PR, identify affected subscriptions, link source evidence and related issues, and list the checks you ran. Explain removals or large count changes. Include a preview for visible layout changes.
+
+## Full ruleset review standard
+
+Review every upstream group and brand. For each record, trace the pinned source version, source file and line, original attributes, matching type and scope, previous and current subscription coverage, official use evidence, regional and shared cloud boundaries, the disposition reason, and publication impact. A rule match is evidence of membership only; it does not prove official use. Skip duplicate ownership and lifecycle review for fastoo snapshot entries and exact duplicates from the existing direct list, but still check region, blocking, Business Allow and PCDN conflicts. Preserve PCDN rules and the agh-rules-cn/user_rules.yaml allow rules.
+
+When a host independently qualifies for multiple ordinary subscriptions—brand, product, use, region or direct—retain it in every applicable subscription. `overlap-policy.json` controls first-match priority only; it does not authorize deleting the host from another subscription. Keep Ads, pcdn, Privacy and other blocker contents in their purpose-specific subscriptions, and preserve the established Business Allow precedence for exceptions. Do not publish when provenance, migration evidence, overlap review or same-batch publication checks fail.

@@ -187,6 +187,63 @@
     {
       "name": "Google",
       "source_tag": "google",
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "accounts.google.com",
+          "evidence_url": "https://support.google.com/a/answer/2589954?hl=en",
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "accounts.youtube.com",
+          "evidence_url": "https://support.google.com/work/android/answer/10513641?hl=en",
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "waa-pa.clients6.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "i.ytimg.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "yt3.ggpht.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "www.youtube.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "encrypted-tbn2.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "signaler-pa.clients6.google.com",
+          "evidence_url": "https://github.com/v2fly/domain-list-community/blob/fbb87d2f0aae61a10d7c06287e97bf3ef120f701/data/google#L109",
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "rr1---sn-a5msen7z.googlevideo.com",
+          "evidence_url": "https://github.com/v2fly/domain-list-community/blob/fbb87d2f0aae61a10d7c06287e97bf3ef120f701/data/youtube#L6",
+          "preserve_in_brand": true
+        }
+      ],
+      "evidence_note": "Google 总包保留账号、YouTube、Gemini 官方网络要求和上游固定主机的精确锚点。Gemini 防火墙清单只证明连接依赖，不证明这些主机专属于 Gemini；产品细则仍按 Google Account、Google AI 和 YouTube 分开维护。",
       "members": [
         "Google News",
         "Google Pay Wallet",
@@ -240,6 +297,27 @@
     {
       "name": "Microsoft",
       "source_tag": "microsoft",
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "client.wns.windows.com",
+          "evidence_url": "https://learn.microsoft.com/en-us/windows/apps/develop/notifications/push-notifications/firewall-allowlist-config",
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "suffix",
+          "value": "wns.windows.com",
+          "evidence_url": "https://learn.microsoft.com/en-us/windows/apps/develop/notifications/push-notifications/firewall-allowlist-config",
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "suffix",
+          "value": "notify.windows.com",
+          "evidence_url": "https://learn.microsoft.com/en-us/windows/apps/develop/notifications/push-notifications/firewall-allowlist-config",
+          "preserve_in_brand": true
+        }
+      ],
+      "evidence_note": "Microsoft WNS 的三个官方服务空间锚点进入品牌总包；Windows Push Notifications 仍保留独立细则，并按全球直连策略进入 Foreign Direct。",
       "members": [
         "GitHub Copilot",
         "Microsoft Copilot",
@@ -988,6 +1066,39 @@
           "evidence_url": "https://www.zendesk.com/"
         }
       ]
+    },
+    {
+      "name": "Disney",
+      "source_tag": "disney",
+      "evidence": [
+        "https://thewaltdisneycompany.com/",
+        "https://www.disneyplus.com/",
+        "https://disneyparks.disney.go.com/"
+      ],
+      "evidence_note": "迪士尼品牌总包包含影视、流媒体、乐园与地区业务；Ads、遥测和第三方托管记录由专门规则处理。",
+      "members": [
+        "Disney Plus"
+      ]
+    },
+    {
+      "name": "McDonalds",
+      "source_tag": "mcdonalds",
+      "evidence": [
+        "https://www.mcdonalds.com/",
+        "https://www.mcdonalds.com.cn/"
+      ],
+      "evidence_note": "麦当劳全球品牌总包与中国区细则并行。",
+      "members": []
+    },
+    {
+      "name": "Starbucks",
+      "source_tag": "starbucks",
+      "evidence": [
+        "https://www.starbucks.com/",
+        "https://www.starbucks.com.cn/"
+      ],
+      "evidence_note": "星巴克全球品牌总包与中国区细则并行。",
+      "members": []
     }
   ],
   "products": [
@@ -1205,10 +1316,220 @@
         {
           "kind": "exact",
           "value": "us-west8-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "lh5.googleusercontent.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "www.googleapis.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "ssl.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "fonts.googleapis.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "play.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "ogs.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "www.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true,
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "apis.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "jnn-pa.googleapis.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "waa-pa.clients6.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true,
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "i.ytimg.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true,
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "yt3.ggpht.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true,
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "lh3.googleusercontent.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "maps.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "lh3.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "ogads-pa.clients6.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "csp.withgoogle.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "www.googletagmanager.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "www.youtube.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true,
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "fonts.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "maps.googleapis.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "static.doubleclick.net",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "www.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "gemini.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "td.doubleclick.net",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "googleads.g.doubleclick.net",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "www.google-analytics.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "optimizationguide-pa.googleapis.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "encrypted-tbn0.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "encrypted-tbn1.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "encrypted-tbn2.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true,
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "encrypted-tbn3.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "streetviewpixels-pa.googleapis.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "content-autofill.googleapis.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
         }
       ],
       "evidence_url": "https://aiplatform.googleapis.com/$discovery/rest?version=v1",
-      "evidence_note": "Google AI Platform API v1（20261209）的全球、mTLS 和地区服务地址，排除预发布环境。仅匹配指定主机。"
+      "evidence_note": "包含 AI Platform API v1 的全球和地区服务地址，以及 Google Gemini App 官方防火墙允许列表。新增防火墙主机只表示 Gemini 网络要求，不代表这些端点专供 Gemini 或可独立证明所有权；全部保持精确匹配。"
     },
     {
       "brand": "Google",
@@ -1217,10 +1538,16 @@
         {
           "kind": "suffix",
           "value": "accounts.google.com"
+        },
+        {
+          "kind": "exact",
+          "value": "accounts.youtube.com",
+          "preserve_in_brand": true,
+          "evidence_url": "https://support.google.com/work/android/answer/10513641?hl=en"
         }
       ],
       "evidence_url": "https://support.google.com/a/answer/2589954?hl=en",
-      "evidence_note": "Google Workspace 官方网络要求中的账号与认证入口；登录通常由多个 Google 产品共用。"
+      "evidence_note": "Google Workspace 网络要求提供通用账号入口；Android Enterprise 网络要求还列出 accounts.youtube.com 作为特定认证域。认证通常由多个 Google 产品共用。"
     },
     {
       "brand": "Google",
@@ -1785,6 +2112,79 @@
         "miniusa.com"
       ],
       "evidence_url": "https://www.miniusa.com/"
+    },
+    {
+      "brand": "Microsoft",
+      "name": "Windows Push Notifications",
+      "hosts": [
+        {
+          "kind": "suffix",
+          "value": "wns.windows.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "notify.windows.com"
+        },
+        {
+          "kind": "exact",
+          "value": "client.wns.windows.com",
+          "evidence_url": "https://learn.microsoft.com/en-us/windows/apps/develop/notifications/push-notifications/firewall-allowlist-config",
+          "preserve_in_brand": true
+        }
+      ],
+      "evidence_url": "https://learn.microsoft.com/en-us/windows/apps/develop/notifications/push-notifications/firewall-allowlist-config",
+      "evidence_note": "Microsoft WNS 防火墙要求列出的通知服务主机空间；品牌细则使用明确服务子域，不扩大为 windows.com。全球直连要求另见 Foreign Direct 规则。"
+    },
+    {
+      "brand": "Google",
+      "name": "Blogspot",
+      "tags": [
+        "blogspot"
+      ],
+      "evidence_url": "https://www.blogger.com/",
+      "evidence_note": "Google Blogger 使用 Blogspot 发布域名；保留上游 Blogspot 国家/地区后缀作为独立细则。"
+    },
+    {
+      "brand": "Google",
+      "name": "Google Registry",
+      "tags": [
+        "google-registry"
+      ],
+      "evidence_url": "https://www.registry.google/",
+      "evidence_note": "Google Registry 的域名注册服务及其顶级域名入口。"
+    },
+    {
+      "brand": "Google",
+      "name": "Open Source Insights",
+      "tags": [
+        "opensourceinsights"
+      ],
+      "evidence_url": "https://deps.dev/",
+      "evidence_note": "Google Open Source Insights / deps.dev 的依赖关系与软件供应链分析服务。",
+      "categories": [
+        "Developer"
+      ]
+    },
+    {
+      "brand": "Apple",
+      "name": "AppleUpdate",
+      "tags": [
+        "apple-update"
+      ],
+      "evidence_url": "https://support.apple.com/en-us/101555",
+      "evidence_note": "Apple 软件更新服务；保留上游更新主机与已审核的直连主机。"
+    },
+    {
+      "brand": "Amazon",
+      "name": "Whole Foods Market",
+      "tags": [
+        "wholefoodsmarket"
+      ],
+      "evidence_url": "https://www.wholefoodsmarket.com/",
+      "evidence_note": "Whole Foods Market 是 Amazon 旗下的零售业务；保留其独立细则，同时归入 Amazon 品牌总包。",
+      "categories": [
+        "E-commerce"
+      ]
     }
   ]
 }

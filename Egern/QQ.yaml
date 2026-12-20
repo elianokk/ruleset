@@ -1,18 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/12
-# Rule Count: 12
+# Updated: 2026/12/20
+# Rule Count: 3
 
 domain_suffix_set:
-  - ad.weixin.qq.com
-  - aegis.qq.com
-  - e.qq.com
-  - gdt.qq.com
-  - gouhuo.qq.com
-  - kg.qq.com
-  - music.qq.com
   - qlogo.cn
   - qpic.cn
-  - roblox.qq.com
-  - roco.qq.com
-  - y.qq.com
+  - qq.com

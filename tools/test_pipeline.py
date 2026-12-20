@@ -1,7 +1,7 @@
 import datetime as dt, json, sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from build import parse_source_text, compact, is_domain_overlap, BuildError
+from build import parse_source_text, compact, is_domain_overlap, under_domain_roots, BuildError
 from lifecycle import fail_record
 
 # Input is a domain-only set; comments and duplicates are handled without needing company labels.
@@ -14,6 +14,11 @@ else: raise AssertionError('declared count collapse should fail')
 assert is_domain_overlap('chat.openai.com','DOMAIN-SUFFIX','openai.com')
 assert is_domain_overlap('openai.com','DOMAIN-SUFFIX','chat.openai.com')
 assert not is_domain_overlap('example.cn','DOMAIN-SUFFIX','openai.com')
+assert under_domain_roots('api.didiglobal.com', {'didiglobal.com'})
+assert under_domain_roots('lazada.com', {'lazada.com'})
+assert under_domain_roots('tenant.qcloud.com', {'qcloud.com'})
+assert under_domain_roots('cosbj.myqcloud.com', {'myqcloud.com'})
+assert not under_domain_roots('notdidiglobal.com', {'didiglobal.com'})
 assert compact({'api.example.com'},{'example.com','sub.example.com'})==([],['example.com'])
 start=dt.date(2026,12,1); rec={}
 for offset in range(10):
@@ -56,7 +61,13 @@ if classification_path.exists() and manifest_path.exists() and dispositions_path
     character_status=next((x for x in report.get('requested_status',[]) if x.get('output_name')=='Character AI'),{})
     assert character_status.get('status')=='generated' and character_status.get('portable_rules',0)>=2
     assert not any(line=='DOMAIN-SUFFIX,alibabacloud.com' for line in (repo/'.ruleset'/'canonical'/'China-Native.canonical.txt').read_text(encoding='utf-8').splitlines())
-    assert len(report.get('source_region_exceptions',[]))==4
+    region_exceptions=report.get('source_region_exceptions',[])
+    assert len([r for r in region_exceptions if r.get('value') not in {'qq.com','weibo.com'}])==4
+    assert {'qq.com','weibo.com'} <= {r['value'] for r in region_exceptions}
+    for name,host in [('QQ','qq.com'),('Tencent','qq.com'),('Weixin','weixin.qq.com'),
+                      ('Weibo','weibo.com'),('Sina','weibo.com')]:
+        rules=(repo/'.ruleset'/'canonical'/(name+'.canonical.txt')).read_text(encoding='utf-8').splitlines()
+        assert 'DOMAIN-SUFFIX,'+host in rules, (name,host)
     for name in ('Qwen Intl','Alibaba Model Studio Intl','Kimi Intl','Z.ai','MiniMax Intl',
                  'Tencent Hunyuan Intl','BytePlus ModelArk','Baidu Qianfan Intl','StepFun Intl','Kling AI Intl'):
         assert by_name[name]['domain_rules'] and 'AI Intl' in by_name[name]['categories'], name
@@ -112,9 +123,17 @@ if classification_path.exists() and manifest_path.exists() and dispositions_path
     apple=by_name.get('AppleUpdate',{})
     assert apple.get('domain_rules',0)>0, 'Apple Update ruleset was not generated'
     apple_canonical=(repo/'.ruleset'/'canonical'/'AppleUpdate.canonical.txt').read_text(encoding='utf-8')
-    assert all(f'DOMAIN,{host}' in apple_canonical for host in ('appldnld.apple.com','gdmf.apple.com','mesu.apple.com','ns.itunes.apple.com','xp.apple.com')), 'Apple Update caller-provided hosts are missing'
+    apple_update_suffixes=('appldnld.apple.com','gdmf.apple.com','mesu.apple.com','xp.apple.com')
+    assert all(f'DOMAIN-SUFFIX,{host}' in apple_canonical for host in apple_update_suffixes), 'Apple Update upstream suffix hosts are missing'
+    assert 'DOMAIN,ns.itunes.apple.com' in apple_canonical, 'Apple Update caller-provided exact host is missing'
+    assert all(f'DOMAIN,{host}' not in apple_canonical for host in apple_update_suffixes), 'Apple Update upstream suffix scope was narrowed to exact'
     assert 'Alipay MO' in by_name and 'Alipay Macau' not in by_name
     assert 'Princess Connect JP' in by_name and 'Princess Connect Japan' not in by_name
     assert not any(x['name']=='ClawHub China' for x in manifest)
-    assert all(x['name'].endswith(' CN') for x in manifest if 'Foreign Direct' in x.get('categories',[]) and x['name'] not in ('Foreign Direct','China'))
+    from review import load as load_reviews
+    global_direct = {r['name'] for r in load_reviews() if r.get('action') == 'approve'
+                     and r.get('category') == 'Foreign Direct' and r.get('scope') == 'global'}
+    assert all(x['name'].endswith(' CN') or x['name'] in global_direct
+               for x in manifest if 'Foreign Direct' in x.get('categories',[])
+               and x['name'] not in ('Foreign Direct','China'))
 print(json.dumps({'source_parser':'passed','cross_category_overlap':'passed','lifecycle_10_plus_3_6_9':'passed','classification_accountability':'passed'}))

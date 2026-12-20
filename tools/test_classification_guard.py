@@ -62,6 +62,52 @@ class ClassificationGuardTests(unittest.TestCase):
             result = check_migrations(changes, {'Cloud': {(kind, 'api.test')}}, rules, suffix='')
             self.assertEqual(bool(result), kind == 'exact')
 
+    def test_retired_shared_parent_requires_https_evidence_and_impact(self):
+        from service_policy import check_migrations
+        changes = find_unexplained_shrink(
+            {'Tencent.canonical.txt': {('suffix', 'qcloud.com')}},
+            {'Tencent.canonical.txt': {('suffix', 'api.tencent.com')}},
+        )
+        base = {
+            'withdrawals': {
+                '+.qcloud.com': {
+                    'action': 'retire',
+                    'reason': 'Shared cloud parent may contain unrelated tenants.',
+                    'evidence': ['https://cloud.tencent.com/'],
+                    'impact': 'Specific reviewed Tencent hosts remain.',
+                }
+            }
+        }
+        self.assertEqual(check_migrations(changes, {'Tencent.canonical.txt': {('suffix', 'api.tencent.com')}},
+                                         {'Tencent': base}), [])
+        for bad in (
+            {**base, 'withdrawals': { '+.qcloud.com': {**base['withdrawals']['+.qcloud.com'], 'evidence': ['http://cloud.tencent.com/']} }},
+            {**base, 'withdrawals': { '+.qcloud.com': {**base['withdrawals']['+.qcloud.com'], 'evidence': []} }},
+            {**base, 'withdrawals': { '+.qcloud.com': {**base['withdrawals']['+.qcloud.com'], 'impact': ''} }},
+        ):
+            self.assertTrue(check_migrations(changes, {'Tencent.canonical.txt': {('suffix', 'api.tencent.com')}},
+                                             {'Tencent': bad}))
+
+    def test_retirement_never_exempts_exact_rules_or_empty_outputs(self):
+        from service_policy import check_migrations
+        withdrawal = {
+            'action': 'retire',
+            'reason': 'Shared cloud parent may contain unrelated tenants.',
+            'evidence': ['https://cloud.tencent.com/'],
+            'impact': 'Specific reviewed Tencent hosts remain.',
+        }
+        rules = {'Tencent': {'withdrawals': {'+.qcloud.com': withdrawal, 'qcloud.com': withdrawal}}}
+        exact = find_unexplained_shrink(
+            {'Tencent.canonical.txt': {('exact', 'qcloud.com')}},
+            {'Tencent.canonical.txt': {('suffix', 'api.tencent.com')}},
+        )
+        self.assertTrue(check_migrations(exact, {'Tencent.canonical.txt': {('suffix', 'api.tencent.com')}}, rules))
+        empty = find_unexplained_shrink(
+            {'Tencent.canonical.txt': {('suffix', 'qcloud.com')}},
+            {},
+        )
+        self.assertTrue(check_migrations(empty, {}, rules))
+
     def test_additions_are_allowed(self):
         previous = {'Service.canonical.txt': {('suffix', 'service.example')}}
         current = {'Service.canonical.txt': {('suffix', 'service.example'), ('exact', 'api.service.example')}}

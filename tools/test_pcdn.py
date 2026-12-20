@@ -1,7 +1,7 @@
 import copy, itertools, json, re, tempfile, unittest
 from unittest.mock import patch
 from pathlib import Path
-from pcdn import Rules, load, prepare, regex_globs, render, wildcard_regex
+from pcdn import Rules, load, prepare, regex_globs, render, route_overlaps, within_business_allow, wildcard_regex
 from build import compile_srs, decompiled_values
 
 
@@ -22,19 +22,55 @@ class PcdnTests(unittest.TestCase):
         self.assertFalse(r.matches('a.one.example.com'))
         self.assertFalse(r.matches('one.example.com',suffix=True))
 
-    def test_move_rules_without_removing_broad_parents(self):
-        rules=Rules('DOMAIN-SUFFIX,pcdn.example.com\nDOMAIN-KEYWORD,-p2p-\nDOMAIN-WILDCARD,stun*.example.com\n')
+    def test_blocker_matches_are_removed_from_ordinary_routes(self):
+        rules=Rules('DOMAIN-SUFFIX,pcdn.example.com\nDOMAIN-KEYWORD,chunk.p2p.example.com\nDOMAIN-WILDCARD,stun*.example.com\n')
         source=[{'name':'Example','output_name':'Example','categories':[],
-                 'exact':{'a.pcdn.example.com','a-p2p-b.example.com','stun1.example.com','ok.example.com'},
-                 'suffix':{'example.com','pcdn.example.com','stun2.example.com'}}]
+                 'exact':{'a.pcdn.example.com','a-chunk.p2p.example.com','stun1.example.com','ok.example.com'},
+                 'suffix':{'example.com','pcdn.example.com','p2p.example.com','stun2.example.com'}}]
         rows=copy.deepcopy(source);report=prepare(rows,rules)
-        self.assertEqual(rows[0]['exact'],{'ok.example.com','a-p2p-b.example.com','stun1.example.com'})
-        self.assertEqual(rows[0]['suffix'],{'example.com','stun2.example.com'})
+        self.assertEqual(rows[0]['exact'],{'ok.example.com'})
+        self.assertEqual(rows[0]['suffix'],{'example.com','p2p.example.com'})
         self.assertEqual(rows[-1]['name'],'pcdn')
-        self.assertNotIn('stun1.example.com',rows[-1]['exact'])
-        self.assertEqual(report['removed_from_other_rulesets'],2)
+        self.assertEqual(rows[-1]['exact'],set())
+        self.assertEqual(rows[-1]['suffix'],{'pcdn.example.com'})
+        self.assertEqual(report['removed_from_other_rulesets'],5)
         again=copy.deepcopy(source);self.assertEqual(prepare(again,rules),report)
         self.assertEqual(rows,again)
+
+    def test_business_allow_is_the_only_ordinary_overlap_exception(self):
+        rules=Rules('DOMAIN-SUFFIX,pcdn.example.com\nDOMAIN-SUFFIX,blocked.example.com\n')
+        rows=[
+            {'name':'Ordinary business host','output_name':'Ordinary business host','categories':[],
+             'exact':{'host.pcdn.example.com'},'suffix':{'pcdn.example.com'}},
+            {'name':'Example','output_name':'Example','categories':[],
+             'exact':{'host.blocked.example.com'},'suffix':{'blocked.example.com'}},
+            {'name':'Business Allow','output_name':'Business Allow','categories':[],
+             'exact':{'host.pcdn.example.com'},'suffix':{'pcdn.example.com'}},
+        ]
+        prepare(rows,rules,protected={'Business Allow'},allow_domains={'pcdn.example.com'})
+        self.assertEqual(rows[0]['exact'],{'host.pcdn.example.com'})
+        self.assertEqual(rows[0]['suffix'],{'pcdn.example.com'})
+        self.assertEqual(rows[1]['exact'],set())
+        self.assertEqual(rows[1]['suffix'],set())
+        self.assertEqual(rows[2]['exact'],{'host.pcdn.example.com'})
+        self.assertEqual(rows[2]['suffix'],{'pcdn.example.com'})
+        self.assertTrue(within_business_allow('exact','host.pcdn.example.com',{'pcdn.example.com'}))
+        self.assertFalse(within_business_allow('suffix','example.com',{'pcdn.example.com'}))
+
+    def test_route_overlap_checks_exact_and_direct_pattern_matches(self):
+        rules=Rules('DOMAIN-SUFFIX,blocked.example.com\nDOMAIN-WILDCARD,stun*.example.net\n'
+                    r'DOMAIN-REGEX,.*pcdn.*youku\.com$'+'\n')
+        self.assertTrue(route_overlaps(rules,'exact','x.blocked.example.com'))
+        self.assertTrue(route_overlaps(rules,'suffix','blocked.example.com'))
+        self.assertTrue(route_overlaps(rules,'suffix','stun.example.net'))
+        self.assertFalse(route_overlaps(rules,'suffix','example.net'))
+        self.assertTrue(route_overlaps(rules,'suffix','pcdn.youku.com'))
+        self.assertFalse(route_overlaps(rules,'suffix','youku.com'))
+        self.assertFalse(route_overlaps(rules,'suffix','115.com'))
+        self.assertFalse(route_overlaps(rules,'suffix','unrelated.test'))
+        keyword_rules = Rules('DOMAIN-KEYWORD,pcdn\n')
+        self.assertTrue(route_overlaps(keyword_rules,'exact','ipcdn.apple.com'))
+        self.assertFalse(route_overlaps(keyword_rules,'suffix','example.com'))
 
     def test_keywords_do_not_reclassify_normal_cdn_domains(self):
         rules=load()
@@ -42,6 +78,22 @@ class PcdnTests(unittest.TestCase):
             self.assertTrue(rules.matches(domain))
             self.assertFalse(rules.declared_match(domain))
             self.assertFalse(rules.declared_match(domain,suffix=True))
+
+    def test_exact_blocker_child_does_not_remove_brand_parent_suffix(self):
+        rules = Rules('DOMAIN,click.aliexpress.com\n')
+        self.assertTrue(route_overlaps(rules, 'exact', 'click.aliexpress.com'))
+        self.assertTrue(route_overlaps(rules, 'suffix', 'click.aliexpress.com'))
+        self.assertFalse(route_overlaps(rules, 'suffix', 'aliexpress.com'))
+
+    def test_narrower_suffix_blocker_does_not_remove_brand_parent_suffix(self):
+        rules = Rules('DOMAIN-SUFFIX,ads.youtube.com\n')
+        self.assertTrue(route_overlaps(rules, 'suffix', 'ads.youtube.com'))
+        self.assertFalse(route_overlaps(rules, 'suffix', 'youtube.com'))
+
+    def test_bare_keyword_does_not_remove_unrelated_parent_suffix(self):
+        rules = Rules('DOMAIN-KEYWORD,mcdn\n')
+        self.assertTrue(route_overlaps(rules, 'exact', 'daumcdn.net'))
+        self.assertFalse(route_overlaps(rules, 'suffix', 'daumcdn.net'))
 
     def test_regex_globs_preserve_matching(self):
         hostparts=['a','x','p2p','pcdn','p2p-gslb','p2p1','stun1','prefix','p2p-1','a-p2p-b',
@@ -58,6 +110,16 @@ class PcdnTests(unittest.TestCase):
             for host in hosts:
                 self.assertEqual(bool(re.search(regex,host)),any(g.search(host) for g in translated),(regex,host,globs))
 
+    def test_unescaped_regex_dots_translate_to_single_character_wildcards(self):
+        cases = {
+            r'.*p2p.*qq.com': '*p2p*qq?com*',
+            r'.*pcdn.*biliapi.net': '*pcdn*biliapi?net*',
+            r'.*pcdn.*youku.com': '*pcdn*youku?com*',
+        }
+        for regex, expected in cases.items():
+            with self.subTest(regex=regex):
+                self.assertEqual(regex_globs(regex), [expected])
+
     def test_numeric_regex_is_not_widened(self):
         regex=r'trk-([0-9\-]+)\.douyucdn\.cn'
         self.assertIsNone(regex_globs(regex))
@@ -65,6 +127,17 @@ class PcdnTests(unittest.TestCase):
         self.assertTrue(rules.matches('trk-12-34.douyucdn.cn'))
         self.assertFalse(rules.matches('trk-api.douyucdn.cn'))
         self.assertIn('DOMAIN-REGEX,'+regex,load().text_extra('Quantumult-X')[1])
+
+    def test_shadowrocket_exports_supported_wildcards_without_widening_regex(self):
+        rules=load()
+        lines,missing=rules.text_extra('Shadowrocket')
+        output={line.partition(',')[2] for line in lines if line.startswith('DOMAIN-WILDCARD,')}
+        expected=set(rules.values['DOMAIN-WILDCARD'])
+        for regex in rules.values['DOMAIN-REGEX']:
+            expected.update(regex_globs(regex) or [])
+        self.assertEqual(output,expected)
+        self.assertEqual(len(missing),1)
+        self.assertTrue(missing[0].startswith('DOMAIN-REGEX,trk-'))
 
     def test_payloads_have_no_policy_except_qx(self):
         rules=load()

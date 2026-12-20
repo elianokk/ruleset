@@ -66,7 +66,8 @@ def verify_output_merges(rows, expected, payload, blockers, business_domains, ma
             action = 'direct' if source in {'Tencent Hunyuan', 'Baidu Wenxin'} else 'proxy'
             for key, values in [('exact', exact), ('suffix', suffix)]:
                 for host in item[key] - dead:
-                    if any(group.declared_match(host, suffix=key == 'suffix') and not (
+                    if any((group.declared_match(host, suffix=key == 'suffix') or
+                             (key == 'suffix' and host in group.values['DOMAIN'])) and not (
                             label == 'Ads' and business_domains.intersection([host, *ancestors(host)]))
                            for label, group in blockers.items()):
                         continue
@@ -89,6 +90,21 @@ def verify_output_merges(rows, expected, payload, blockers, business_domains, ma
             _, value, action, *_ = line.split(',')
             if actions.get(value) != action:
                 fail(f'{name}: Quantumult X policy changed for {value}')
+
+
+def verify_client_inventory(build):
+    """Reject client files that are not declared by the current manifest."""
+    allowed = {client: {'README.md'} for client in CLIENTS}
+    allowed['Quantumult-X'].add('订阅示例.conf')
+    for row in build['rules']:
+        for client, files in row.get('client_artifacts', {}).items():
+            allowed.setdefault(client, set()).update(files)
+    for client in CLIENTS:
+        folder = ROOT / client
+        actual = {path.name for path in folder.iterdir() if path.is_file()}
+        orphan = sorted(actual - allowed[client])
+        if orphan:
+            fail(f'{client}: orphan artifacts are not in build manifest: {orphan[:10]}')
 
 
 def main():
@@ -145,6 +161,7 @@ def main():
     verify_business_order(qx_policies)
     domains = snapshot_domains()
     verify_output_merges(platform_rows, expected, payload, blockers, business_domains, domains)
+    verify_client_inventory(build)
     for outname in sorted(wanted_names | {BUSINESS_ALLOW, 'DNS Intl', 'DoT', *ROUTES}):
         safe=safe_name(outname)
         built=expected.get(outname)
@@ -371,6 +388,11 @@ def verify_blocking(build, binary_cache, name):
     from build import digest_rules, render_for_client
     from blocking import filtered_path
     rules=load(filtered_path(name)); report=build['blocking'][name]
+    if name == 'pcdn':
+        source_rules = load(STATE / 'pcdn.txt')
+        if rules.values != source_rules.values:
+            fail('pcdn filtered source changed; PCDN rules must remain intact')
+        rules = source_rules
     if report != json.loads((STATE/(name.lower()+'-report.json')).read_text('utf-8')): fail(name+' report mismatch')
     row=next(r for r in build['rules'] if r['name']==name)
     obj=json.loads((ROOT/'sing-box'/(name+'.json')).read_text('utf-8'))
@@ -386,13 +408,19 @@ def verify_blocking(build, binary_cache, name):
             proof=binary_cache.get(name+':'+client,{})
             compiler='sing-box-v1.14.8' if client=='sing-box' else 'mihomo-v1.19.34'
             digest=digest_rules(set(ex),set(su),compiler,rules.singbox_extra() if client=='sing-box' else None)
-            if proof.get('input')!=digest or proof.get('output_sha256')!=hashlib.sha256(path.read_bytes()).hexdigest():
+            compiler_key = 'sing-box' if client == 'sing-box' else 'mihomo'
+            expected_compiler_sha = build.get('compiler_sha256', {}).get(compiler_key)
+            if (proof.get('input') != digest or proof.get('compiler_sha256') != expected_compiler_sha or
+                    proof.get('output_sha256') != hashlib.sha256(path.read_bytes()).hexdigest()):
                 fail(name+' compiled binary mismatch: '+client)
             if client=='Stash' and path.read_bytes()!=(ROOT/'Mihomo'/(name+'.mrs')).read_bytes(): fail(name+' MRS mismatch')
             if client=='sing-box': continue
             extra,missing=rules.text_extra(client)
-            domains=[f'DOMAIN,{v}' for v in ex]+[f'DOMAIN-SUFFIX,{v}' for v in su]
             coverage=report['client_coverage'][client]
+            expected_status = 'complete' if not missing else 'client-limited'
+            if coverage.get('coverage_status') != expected_status:
+                fail(name+' capability status mismatch: '+client)
+            domains=[f'DOMAIN,{v}' for v in ex]+[f'DOMAIN-SUFFIX,{v}' for v in su]
             if not extra:
                 if coverage.get('primary')!=name+'.mrs':fail('MRS-only blocking coverage mismatch: '+client)
                 continue
@@ -408,6 +436,9 @@ def verify_blocking(build, binary_cache, name):
             continue
         extra,missing=rules.text_extra(client)
         if missing!=report['client_coverage'][client]['unrepresented']:fail(name+' capability report mismatch: '+client)
+        expected_status = 'complete' if not missing else 'client-limited'
+        if report['client_coverage'][client].get('coverage_status') != expected_status:
+            fail(name+' capability status mismatch: '+client)
         baseline=render_for_client(client,ex,su,'reject').decode()
         if client=='Egern':
             baseline_obj=yaml.safe_load(baseline)

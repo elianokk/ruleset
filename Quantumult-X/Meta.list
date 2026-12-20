@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 552
+# Updated: 2026/12/20
+# Rule Count: 551
 
 host,fbcdn-a.akamaihd.net,proxy
 host,hatch.ecto1.ai,proxy
@@ -459,7 +459,6 @@ host-suffix,internet.org,proxy
 host-suffix,intgram.com,proxy
 host-suffix,kingstagram.com,proxy
 host-suffix,klik.me,proxy
-host-suffix,liverail.com,proxy
 host-suffix,liverail.tv,proxy
 host-suffix,llama.com,proxy
 host-suffix,lnstagram-help.com,proxy

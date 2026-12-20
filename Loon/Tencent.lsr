@@ -1,15 +1,13 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 557
+# Updated: 2026/12/20
+# Rule Count: 545
 
 DOMAIN-SUFFIX,17roco.com
 DOMAIN-SUFFIX,97ting.com
 DOMAIN-SUFFIX,acctdns.com
 DOMAIN-SUFFIX,acctdns.net
 DOMAIN-SUFFIX,acimg.cn
-DOMAIN-SUFFIX,ad.weixin.qq.com
-DOMAIN-SUFFIX,aegis.qq.com
 DOMAIN-SUFFIX,aireads.cn
 DOMAIN-SUFFIX,aitransfy.com
 DOMAIN-SUFFIX,alloyteam.com
@@ -106,7 +104,6 @@ DOMAIN-SUFFIX,dnsv5.com
 DOMAIN-SUFFIX,doh.pub
 DOMAIN-SUFFIX,dot.pub
 DOMAIN-SUFFIX,dothework.cn
-DOMAIN-SUFFIX,e.qq.com
 DOMAIN-SUFFIX,ectencent.cn
 DOMAIN-SUFFIX,ectencent.com.cn
 DOMAIN-SUFFIX,edgeone.cool
@@ -150,7 +147,6 @@ DOMAIN-SUFFIX,gcloudcstestonly.com
 DOMAIN-SUFFIX,gclouddolphin.com
 DOMAIN-SUFFIX,gcloudsdk.com
 DOMAIN-SUFFIX,gcloudsvcs.com
-DOMAIN-SUFFIX,gdt.qq.com
 DOMAIN-SUFFIX,ggoplay.com
 DOMAIN-SUFFIX,ggowan.com
 DOMAIN-SUFFIX,gitdrone.cn
@@ -161,7 +157,6 @@ DOMAIN-SUFFIX,goto-game.mobi
 DOMAIN-SUFFIX,goto-game.net.cn
 DOMAIN-SUFFIX,goto-game.org
 DOMAIN-SUFFIX,gotolink.net
-DOMAIN-SUFFIX,gouhuo.qq.com
 DOMAIN-SUFFIX,govqcloud.com
 DOMAIN-SUFFIX,gsadds.com
 DOMAIN-SUFFIX,gtgres.com
@@ -191,7 +186,6 @@ DOMAIN-SUFFIX,ispqcloud.com
 DOMAIN-SUFFIX,itopsdk.com
 DOMAIN-SUFFIX,ivweb.io
 DOMAIN-SUFFIX,jrzk.net.cn
-DOMAIN-SUFFIX,kg.qq.com
 DOMAIN-SUFFIX,kgimg.com
 DOMAIN-SUFFIX,kglink.cn
 DOMAIN-SUFFIX,koowo.cn
@@ -229,9 +223,7 @@ DOMAIN-SUFFIX,mszdld.cn
 DOMAIN-SUFFIX,mszdld.com
 DOMAIN-SUFFIX,mszdld.net
 DOMAIN-SUFFIX,mting.info
-DOMAIN-SUFFIX,music.qq.com
 DOMAIN-SUFFIX,my-imcloud.com
-DOMAIN-SUFFIX,my-qcloud.com
 DOMAIN-SUFFIX,myapp.com
 DOMAIN-SUFFIX,myelasticsearch.com
 DOMAIN-SUFFIX,nagcloudcs.com
@@ -254,7 +246,6 @@ DOMAIN-SUFFIX,pubghelper.com
 DOMAIN-SUFFIX,pubgno1.cn
 DOMAIN-SUFFIX,pubgtool.com
 DOMAIN-SUFFIX,qcloud-edumall.com
-DOMAIN-SUFFIX,qcloud.com
 DOMAIN-SUFFIX,qcloud.la
 DOMAIN-SUFFIX,qcloudapps.com
 DOMAIN-SUFFIX,qcloudcdn.com
@@ -285,6 +276,7 @@ DOMAIN-SUFFIX,qlivecdn.com
 DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qq.cn.com
+DOMAIN-SUFFIX,qq.com
 DOMAIN-SUFFIX,qq.com.cn
 DOMAIN-SUFFIX,qq.design
 DOMAIN-SUFFIX,qq.wang
@@ -301,9 +293,7 @@ DOMAIN-SUFFIX,readnovel.com
 DOMAIN-SUFFIX,realcybertron.com
 DOMAIN-SUFFIX,rmwxgame.com
 DOMAIN-SUFFIX,roblox.cn
-DOMAIN-SUFFIX,roblox.qq.com
 DOMAIN-SUFFIX,robloxdev.cn
-DOMAIN-SUFFIX,roco.qq.com
 DOMAIN-SUFFIX,rongshuxia.com
 DOMAIN-SUFFIX,rtx.com.cn
 DOMAIN-SUFFIX,rumt-zh.com
@@ -436,7 +426,6 @@ DOMAIN-SUFFIX,tencentclb.com
 DOMAIN-SUFFIX,tencentclb.com.cn
 DOMAIN-SUFFIX,tencentcloud-aiot.com
 DOMAIN-SUFFIX,tencentcloud.com
-DOMAIN-SUFFIX,tencentcloudapi.com
 DOMAIN-SUFFIX,tencentcloudclub.com
 DOMAIN-SUFFIX,tencentcloudcr.com
 DOMAIN-SUFFIX,tencentcloudmarket.com
@@ -543,7 +532,6 @@ DOMAIN-SUFFIX,xs.cn
 DOMAIN-SUFFIX,xs8.cn
 DOMAIN-SUFFIX,xxsy.net
 DOMAIN-SUFFIX,xxsypro.com
-DOMAIN-SUFFIX,y.qq.com
 DOMAIN-SUFFIX,yeyousg.com
 DOMAIN-SUFFIX,yidianliulan.cn
 DOMAIN-SUFFIX,yidianliulan.com

@@ -38,6 +38,62 @@ class ChinaCIDRParserTests(unittest.TestCase):
 
 
 class PlatformIPTests(unittest.TestCase):
+    def test_microsoft_endpoint_schema_accepts_teams_rename_but_rejects_unknown_purpose(self):
+        from ip_rules import parse_platform_cidrs
+        rows = [
+            {'id': 11, 'serviceArea': 'MicrosoftTeams', 'category': 'Optimize',
+             'ips': ['52.112.0.0/14']},
+            {'id': 12, 'serviceArea': 'MicrosoftTeams', 'category': 'Allow',
+             'ips': ['52.122.0.0/15']},
+        ]
+        self.assertEqual(
+            parse_platform_cidrs(json.dumps(rows), 'teams'),
+            ['52.112.0.0/14', '52.122.0.0/15'],
+        )
+        for mutation in (
+            lambda item: item.update(serviceArea='UnknownTeams'),
+            lambda item: item.update(category='Optimize'),
+            lambda item: item.update(ips=[]),
+            lambda item: item.pop('ips'),
+        ):
+            changed = json.loads(json.dumps(rows))
+            mutation(changed[1])
+            with self.subTest(changed=changed), self.assertRaises(BuildError):
+                parse_platform_cidrs(json.dumps(changed), 'teams')
+
+    def test_http_fetch_retries_429_and_honors_retry_after(self):
+        from email.message import Message
+        from urllib.error import HTTPError
+        from ip_rules import fetch
+
+        class Response:
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *_):
+                return False
+
+            def read(self, _limit):
+                return b'8.8.8.8/32\n'
+
+        headers = Message()
+        headers['Retry-After'] = '0'
+        failure = HTTPError('https://example.test', 429, 'rate limited', headers, None)
+        with patch('ip_rules.urllib.request.urlopen', side_effect=[failure, Response()]) as opener, \
+             patch('ip_rules.time.sleep') as sleep:
+            self.assertEqual(fetch('https://example.test', limit=100), b'8.8.8.8/32\n')
+        self.assertEqual(opener.call_count, 2)
+        sleep.assert_called_once()
+
+    def test_http_fetch_retries_timeouts_then_raises(self):
+        from ip_rules import fetch
+        with patch('ip_rules.urllib.request.urlopen', side_effect=TimeoutError('timed out')) as opener, \
+             patch('ip_rules.time.sleep') as sleep:
+            with self.assertRaises(TimeoutError):
+                fetch('https://example.test', limit=100)
+        self.assertEqual(opener.call_count, 3)
+        self.assertEqual(sleep.call_count, 2)
+
     def test_anthropic_inbound_does_not_import_outbound_explanations_or_retired_ranges(self):
         from ip_rules import parse_platform_cidrs
         html = ('<h2 id="outbound-ip-addresses">Outbound</h2><pre>160.79.104.0/21</pre>'
@@ -194,6 +250,7 @@ class ServiceCoverageTests(unittest.TestCase):
             fetch.return_value = b'8.8.8.8/32\n9.9.9.9/32\n'
             after, report = load_platform_cidrs(sources=[spec])
             self.assertEqual(before, after)
+            self.assertEqual(report[0]['mode'], 'cached')
             self.assertIn('IPv6', report[0]['latest_attempt_error'])
             snapshot = Path(tmp) / 'platform-ips/test.txt'
             snapshot.write_bytes(snapshot.read_bytes() + b' ')

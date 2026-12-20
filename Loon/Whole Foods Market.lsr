@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/20
+# Rule Count: 7
+
+DOMAIN-SUFFIX,wfm.com
+DOMAIN-SUFFIX,wholecitiesfoundation.org
+DOMAIN-SUFFIX,wholefoods.com
+DOMAIN-SUFFIX,wholefoodsmarket.co.uk
+DOMAIN-SUFFIX,wholefoodsmarket.com
+DOMAIN-SUFFIX,wholekidsfoundation.org
+DOMAIN-SUFFIX,wholeplanetfoundation.org

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 53128
+# Updated: 2026/12/20
+# Rule Count: 53039
 
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,api.alibabacloud.com
@@ -11,7 +11,17 @@ DOMAIN,ctdsb.clouddiffuse.xyz
 DOMAIN,doh.18bit.cn
 DOMAIN,end-api.shallow.ink
 DOMAIN,end.shallow.ink
+DOMAIN,hunyuan.ap-beijing.tencentcloudapi.com
+DOMAIN,hunyuan.ap-chengdu.tencentcloudapi.com
+DOMAIN,hunyuan.ap-chongqing.tencentcloudapi.com
+DOMAIN,hunyuan.ap-guangzhou.tencentcloudapi.com
+DOMAIN,hunyuan.ap-nanjing.tencentcloudapi.com
+DOMAIN,hunyuan.ap-shanghai-fsi.tencentcloudapi.com
+DOMAIN,hunyuan.ap-shanghai.tencentcloudapi.com
+DOMAIN,hunyuan.ap-shenzhen-fsi.tencentcloudapi.com
+DOMAIN,hunyuan.tencentcloudapi.com
 DOMAIN,izattime.qcomgeo2.com
+DOMAIN,qianfan.baidubce.com
 DOMAIN,status.alibabacloud.com
 DOMAIN,time.izatcloud.net
 DOMAIN,time.xtracloud.net
@@ -2998,7 +3008,6 @@ DOMAIN-SUFFIX,ad-98monitor.com
 DOMAIN-SUFFIX,ad-diamond.cn
 DOMAIN-SUFFIX,ad-diamond.com
 DOMAIN-SUFFIX,ad-scope.com.cn
-DOMAIN-SUFFIX,ad.weixin.qq.com
 DOMAIN-SUFFIX,ad64.cn
 DOMAIN-SUFFIX,ad720.com
 DOMAIN-SUFFIX,ad9377.com
@@ -3079,7 +3088,6 @@ DOMAIN-SUFFIX,advadv.cn
 DOMAIN-SUFFIX,advanced-media-cloud.com
 DOMAIN-SUFFIX,advancedcdn.com
 DOMAIN-SUFFIX,advancedos.org.cn
-DOMAIN-SUFFIX,adview.com
 DOMAIN-SUFFIX,advtj.cn
 DOMAIN-SUFFIX,advuser.com
 DOMAIN-SUFFIX,adwangmai.com
@@ -3096,7 +3104,6 @@ DOMAIN-SUFFIX,aedgc.cn
 DOMAIN-SUFFIX,aeeeg.com
 DOMAIN-SUFFIX,aegis-data.cn
 DOMAIN-SUFFIX,aegis-info.com
-DOMAIN-SUFFIX,aegis.qq.com
 DOMAIN-SUFFIX,aegiskey.com
 DOMAIN-SUFFIX,aegmp.com
 DOMAIN-SUFFIX,aeiorekmm.com
@@ -3730,7 +3737,6 @@ DOMAIN-SUFFIX,alibabachengdun.net
 DOMAIN-SUFFIX,alibabacloud-esa.com
 DOMAIN-SUFFIX,alibabacloud-esa.net
 DOMAIN-SUFFIX,alibabacloudagentid.com
-DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,alibabacorp.com
 DOMAIN-SUFFIX,alibabadesign.cn
 DOMAIN-SUFFIX,alibabadesign.com
@@ -3777,9 +3783,7 @@ DOMAIN-SUFFIX,alidns.cn
 DOMAIN-SUFFIX,alidns.com
 DOMAIN-SUFFIX,alidns.net
 DOMAIN-SUFFIX,alienskins.cn
-DOMAIN-SUFFIX,aliexpress-media.com
 DOMAIN-SUFFIX,aliexpress-service.com
-DOMAIN-SUFFIX,aliexpress.com
 DOMAIN-SUFFIX,alifanyi.com
 DOMAIN-SUFFIX,alifenxi.cn
 DOMAIN-SUFFIX,alifiship.com
@@ -3889,7 +3893,6 @@ DOMAIN-SUFFIX,aliyuncds.com
 DOMAIN-SUFFIX,aliyunceng.com
 DOMAIN-SUFFIX,aliyuncorp.com
 DOMAIN-SUFFIX,aliyuncs.cn
-DOMAIN-SUFFIX,aliyuncs.com
 DOMAIN-SUFFIX,aliyuncsas.com
 DOMAIN-SUFFIX,aliyuncsslb.cn
 DOMAIN-SUFFIX,aliyuncsslb.com
@@ -4940,7 +4943,6 @@ DOMAIN-SUFFIX,baidu.mobi
 DOMAIN-SUFFIX,baiduads.com
 DOMAIN-SUFFIX,baiduapp.com
 DOMAIN-SUFFIX,baidubce.cn
-DOMAIN-SUFFIX,baidubce.com
 DOMAIN-SUFFIX,baidubce.com.cn
 DOMAIN-SUFFIX,baidubce.net
 DOMAIN-SUFFIX,baidubce.net.cn
@@ -5302,7 +5304,6 @@ DOMAIN-SUFFIX,bce-cdn.net
 DOMAIN-SUFFIX,bceapp.com
 DOMAIN-SUFFIX,bceappbuilder.com
 DOMAIN-SUFFIX,bcebos.cn
-DOMAIN-SUFFIX,bcebos.com
 DOMAIN-SUFFIX,bcedns.cn
 DOMAIN-SUFFIX,bcedns.com
 DOMAIN-SUFFIX,bcedns.net
@@ -11170,7 +11171,6 @@ DOMAIN-SUFFIX,didiapp.net.cn
 DOMAIN-SUFFIX,didiapp.org.cn
 DOMAIN-SUFFIX,didicallcenter.cn
 DOMAIN-SUFFIX,didichuxing.com
-DOMAIN-SUFFIX,didiglobal.com
 DOMAIN-SUFFIX,didikaihei.cn
 DOMAIN-SUFFIX,didikaihei.com
 DOMAIN-SUFFIX,didimobility.com
@@ -11565,7 +11565,6 @@ DOMAIN-SUFFIX,dnsxv8.net
 DOMAIN-SUFFIX,dnsxv9.com
 DOMAIN-SUFFIX,dnsxv9.net
 DOMAIN-SUFFIX,do-global.cn
-DOMAIN-SUFFIX,do-global.com
 DOMAIN-SUFFIX,do-global.net
 DOMAIN-SUFFIX,do1.com.cn
 DOMAIN-SUFFIX,do1.net.cn
@@ -12337,7 +12336,6 @@ DOMAIN-SUFFIX,e-yao.com.cn
 DOMAIN-SUFFIX,e-yoo.cn
 DOMAIN-SUFFIX,e-yoo.com
 DOMAIN-SUFFIX,e-youngo.com
-DOMAIN-SUFFIX,e.qq.com
 DOMAIN-SUFFIX,e06fy.cn
 DOMAIN-SUFFIX,e0n.cn
 DOMAIN-SUFFIX,e114.so
@@ -15233,7 +15231,6 @@ DOMAIN-SUFFIX,gdsdays.com
 DOMAIN-SUFFIX,gdsmarthome.org.cn
 DOMAIN-SUFFIX,gdsnm.net
 DOMAIN-SUFFIX,gdszsrcw.com
-DOMAIN-SUFFIX,gdt.qq.com
 DOMAIN-SUFFIX,gdtadx.com
 DOMAIN-SUFFIX,gdte.org.cn
 DOMAIN-SUFFIX,gdtengnan.com
@@ -15811,7 +15808,6 @@ DOMAIN-SUFFIX,gotop2p.com
 DOMAIN-SUFFIX,gouche.com.cn
 DOMAIN-SUFFIX,goufw.com
 DOMAIN-SUFFIX,gouhuasuan.shop
-DOMAIN-SUFFIX,gouhuo.qq.com
 DOMAIN-SUFFIX,gouhuo001.com
 DOMAIN-SUFFIX,goup.link
 DOMAIN-SUFFIX,goupchuxing.com
@@ -18400,7 +18396,6 @@ DOMAIN-SUFFIX,huaweiapaas.cn
 DOMAIN-SUFFIX,huaweiapaas.com
 DOMAIN-SUFFIX,huaweicloud-dns.cn
 DOMAIN-SUFFIX,huaweicloud-dns.com
-DOMAIN-SUFFIX,huaweicloud-dns.net
 DOMAIN-SUFFIX,huaweicloud-idme.cn
 DOMAIN-SUFFIX,huaweicloud-idme.com
 DOMAIN-SUFFIX,huaweicloud-koophone.cn
@@ -20238,7 +20233,6 @@ DOMAIN-SUFFIX,istudyinchina.org.cn
 DOMAIN-SUFFIX,istv.cn
 DOMAIN-SUFFIX,isuramcc.com
 DOMAIN-SUFFIX,isurveylink.com
-DOMAIN-SUFFIX,isvjcloud.com
 DOMAIN-SUFFIX,isvjd.com
 DOMAIN-SUFFIX,isvjdcloud.com
 DOMAIN-SUFFIX,isvopenjd.com
@@ -20563,38 +20557,7 @@ DOMAIN-SUFFIX,jchat.io
 DOMAIN-SUFFIX,jchunuo.com
 DOMAIN-SUFFIX,jciafw.com
 DOMAIN-SUFFIX,jcin.com.cn
-DOMAIN-SUFFIX,jcloud-cache.com
-DOMAIN-SUFFIX,jcloud-cache.net
 DOMAIN-SUFFIX,jcloud-cdn.cn
-DOMAIN-SUFFIX,jcloud-cdn.com
-DOMAIN-SUFFIX,jcloud-live.com
-DOMAIN-SUFFIX,jcloud-oss.com
-DOMAIN-SUFFIX,jcloud.com
-DOMAIN-SUFFIX,jcloudcache.com
-DOMAIN-SUFFIX,jcloudcache.net
-DOMAIN-SUFFIX,jcloudcs.com
-DOMAIN-SUFFIX,jclouddn.com
-DOMAIN-SUFFIX,jclouddns.com
-DOMAIN-SUFFIX,jclouddns.net
-DOMAIN-SUFFIX,jcloudec.com
-DOMAIN-SUFFIX,jcloudedge.com
-DOMAIN-SUFFIX,jcloudedge.net
-DOMAIN-SUFFIX,jcloudgslb.com
-DOMAIN-SUFFIX,jcloudgslb.net
-DOMAIN-SUFFIX,jcloudimg.com
-DOMAIN-SUFFIX,jcloudimg.net
-DOMAIN-SUFFIX,jcloudlb.com
-DOMAIN-SUFFIX,jcloudlb.net
-DOMAIN-SUFFIX,jcloudlive.com
-DOMAIN-SUFFIX,jcloudlv.com
-DOMAIN-SUFFIX,jcloudoss.com
-DOMAIN-SUFFIX,jcloudresolve.com
-DOMAIN-SUFFIX,jcloudresolve.net
-DOMAIN-SUFFIX,jcloudss.com
-DOMAIN-SUFFIX,jcloudstatic.com
-DOMAIN-SUFFIX,jcloudstatic.net
-DOMAIN-SUFFIX,jcloudvideo.com
-DOMAIN-SUFFIX,jcloudvideo.net
 DOMAIN-SUFFIX,jclps.com
 DOMAIN-SUFFIX,jcrb.com
 DOMAIN-SUFFIX,jcsjzx.cn
@@ -20623,20 +20586,9 @@ DOMAIN-SUFFIX,jdbbx.com
 DOMAIN-SUFFIX,jdbbx.net
 DOMAIN-SUFFIX,jdburl.cn
 DOMAIN-SUFFIX,jdbusiness.com
-DOMAIN-SUFFIX,jdcache.com
-DOMAIN-SUFFIX,jdcdn.com
 DOMAIN-SUFFIX,jdcfc.cn
-DOMAIN-SUFFIX,jdcloud-api.com
-DOMAIN-SUFFIX,jdcloud-api.net
 DOMAIN-SUFFIX,jdcloud-az-oss.com
 DOMAIN-SUFFIX,jdcloud-az.com
-DOMAIN-SUFFIX,jdcloud-edu.com
-DOMAIN-SUFFIX,jdcloud-elite.com
-DOMAIN-SUFFIX,jdcloud-elive.com
-DOMAIN-SUFFIX,jdcloud-livebuy.com
-DOMAIN-SUFFIX,jdcloud-mail.com
-DOMAIN-SUFFIX,jdcloud-openapi.com
-DOMAIN-SUFFIX,jdcloud-oss.com
 DOMAIN-SUFFIX,jdcloud-scdn.cn
 DOMAIN-SUFFIX,jdcloud-scdn.com
 DOMAIN-SUFFIX,jdcloud-scdn.net
@@ -20651,32 +20603,8 @@ DOMAIN-SUFFIX,jdcloud-scdngslb.net
 DOMAIN-SUFFIX,jdcloud-scdnops.cn
 DOMAIN-SUFFIX,jdcloud-scdnops.com
 DOMAIN-SUFFIX,jdcloud-yd.com
-DOMAIN-SUFFIX,jdcloud.com
-DOMAIN-SUFFIX,jdcloudcache.com
-DOMAIN-SUFFIX,jdcloudcache.net
-DOMAIN-SUFFIX,jdcloudcdn.com
-DOMAIN-SUFFIX,jdcloudcdn.net
 DOMAIN-SUFFIX,jdcloudclb.com
-DOMAIN-SUFFIX,jdcloudcs.com
-DOMAIN-SUFFIX,jdclouddns.com
-DOMAIN-SUFFIX,jdclouddns.net
-DOMAIN-SUFFIX,jdcloudedge.com
-DOMAIN-SUFFIX,jdcloudedge.net
-DOMAIN-SUFFIX,jdcloudlb.com
-DOMAIN-SUFFIX,jdcloudlb.net
-DOMAIN-SUFFIX,jdcloudlive.com
-DOMAIN-SUFFIX,jdcloudlive.net
 DOMAIN-SUFFIX,jdcloudphone.com
-DOMAIN-SUFFIX,jdcloudresolve.com
-DOMAIN-SUFFIX,jdcloudresolve.net
-DOMAIN-SUFFIX,jdcloudsite.com
-DOMAIN-SUFFIX,jdcloudstatic.com
-DOMAIN-SUFFIX,jdcloudstatic.net
-DOMAIN-SUFFIX,jdcloudstatus.com
-DOMAIN-SUFFIX,jdcloudstatus.net
-DOMAIN-SUFFIX,jdcloudvideo.com
-DOMAIN-SUFFIX,jdcloudvideo.net
-DOMAIN-SUFFIX,jdcloudwaf.com
 DOMAIN-SUFFIX,jdctp.com
 DOMAIN-SUFFIX,jdcyyw.com
 DOMAIN-SUFFIX,jdd516.com
@@ -20693,8 +20621,6 @@ DOMAIN-SUFFIX,jdfcloud.com
 DOMAIN-SUFFIX,jdfmgt.com
 DOMAIN-SUFFIX,jdfw1.com
 DOMAIN-SUFFIX,jdglrj.com
-DOMAIN-SUFFIX,jdgslb.com
-DOMAIN-SUFFIX,jdgslb.net
 DOMAIN-SUFFIX,jdh.com
 DOMAIN-SUFFIX,jdhshare01.com
 DOMAIN-SUFFIX,jdhshare02.com
@@ -22398,7 +22324,6 @@ DOMAIN-SUFFIX,kfxinx.com
 DOMAIN-SUFFIX,kfzdzn.cn
 DOMAIN-SUFFIX,kfzimg.com
 DOMAIN-SUFFIX,kg-inc.cn
-DOMAIN-SUFFIX,kg.qq.com
 DOMAIN-SUFFIX,kg5oomkm.com
 DOMAIN-SUFFIX,kgapoggtm.com
 DOMAIN-SUFFIX,kgdache.com
@@ -23554,7 +23479,6 @@ DOMAIN-SUFFIX,lawyee.org
 DOMAIN-SUFFIX,laybortech.com
 DOMAIN-SUFFIX,layervis.com
 DOMAIN-SUFFIX,layfurtech.com
-DOMAIN-SUFFIX,lazada.com
 DOMAIN-SUFFIX,lazhuyun.cn
 DOMAIN-SUFFIX,lazhuyun99.cn
 DOMAIN-SUFFIX,lazhuyun99.com
@@ -26189,6 +26113,7 @@ DOMAIN-SUFFIX,mndqlib.net
 DOMAIN-SUFFIX,mnn.zone
 DOMAIN-SUFFIX,mnppa.org.cn
 DOMAIN-SUFFIX,mnw.cn
+DOMAIN-SUFFIX,moark.com
 DOMAIN-SUFFIX,mob.com
 DOMAIN-SUFFIX,mobaibox.cn
 DOMAIN-SUFFIX,mobaibox.com
@@ -26719,7 +26644,6 @@ DOMAIN-SUFFIX,murluntech.com
 DOMAIN-SUFFIX,muscache.cn
 DOMAIN-SUFFIX,muse-ai.cn
 DOMAIN-SUFFIX,music-z.com
-DOMAIN-SUFFIX,music.qq.com
 DOMAIN-SUFFIX,music100.cn
 DOMAIN-SUFFIX,musicd.cc
 DOMAIN-SUFFIX,musicplusradio.cn
@@ -26793,7 +26717,6 @@ DOMAIN-SUFFIX,my-cpaas.com
 DOMAIN-SUFFIX,my-dns.cn
 DOMAIN-SUFFIX,my-imcloud.com
 DOMAIN-SUFFIX,my-invoice.cn
-DOMAIN-SUFFIX,my-qcloud.com
 DOMAIN-SUFFIX,my-tcloud.com
 DOMAIN-SUFFIX,my1wifi.cn
 DOMAIN-SUFFIX,my37wan.com
@@ -26928,7 +26851,6 @@ DOMAIN-SUFFIX,myhuaweicloud-koodrive.com
 DOMAIN-SUFFIX,myhuaweicloud-obs.cn
 DOMAIN-SUFFIX,myhuaweicloud-obs.com
 DOMAIN-SUFFIX,myhuaweicloud.cn
-DOMAIN-SUFFIX,myhuaweicloud.com
 DOMAIN-SUFFIX,myhwcdn.cn
 DOMAIN-SUFFIX,myhwcdn.com
 DOMAIN-SUFFIX,myhwcloudlive.com
@@ -26986,7 +26908,6 @@ DOMAIN-SUFFIX,mypep.com.cn
 DOMAIN-SUFFIX,mypicc.com.cn
 DOMAIN-SUFFIX,mypjt.com
 DOMAIN-SUFFIX,myqcloud.cn
-DOMAIN-SUFFIX,myqcloud.com
 DOMAIN-SUFFIX,myqcloud.com.cn
 DOMAIN-SUFFIX,myqcloud.net
 DOMAIN-SUFFIX,myqianyan.com
@@ -29905,7 +29826,6 @@ DOMAIN-SUFFIX,qckpswhkt.com
 DOMAIN-SUFFIX,qclivecdn.cn
 DOMAIN-SUFFIX,qclivecdn.com
 DOMAIN-SUFFIX,qcloud-edumall.com
-DOMAIN-SUFFIX,qcloud.com
 DOMAIN-SUFFIX,qcloud.la
 DOMAIN-SUFFIX,qcloudapps.com
 DOMAIN-SUFFIX,qcloudcdn.cn
@@ -30594,6 +30514,7 @@ DOMAIN-SUFFIX,qpriypte.com
 DOMAIN-SUFFIX,qptcrptg.com
 DOMAIN-SUFFIX,qpvuqfha.com
 DOMAIN-SUFFIX,qpzgiymeq.com
+DOMAIN-SUFFIX,qq.com
 DOMAIN-SUFFIX,qq.com.cn
 DOMAIN-SUFFIX,qq.design
 DOMAIN-SUFFIX,qq.travel
@@ -31883,7 +31804,6 @@ DOMAIN-SUFFIX,roay.cn
 DOMAIN-SUFFIX,robam.com
 DOMAIN-SUFFIX,robam.com.cn
 DOMAIN-SUFFIX,roblox.cn
-DOMAIN-SUFFIX,roblox.qq.com
 DOMAIN-SUFFIX,robloxdev.cn
 DOMAIN-SUFFIX,robomaster.com
 DOMAIN-SUFFIX,roboneo.com
@@ -31905,7 +31825,6 @@ DOMAIN-SUFFIX,rocketmq-learning.com
 DOMAIN-SUFFIX,rockjitui.com
 DOMAIN-SUFFIX,rockrobo.com
 DOMAIN-SUFFIX,rockyenglish.com
-DOMAIN-SUFFIX,roco.qq.com
 DOMAIN-SUFFIX,rohschina.cn
 DOMAIN-SUFFIX,roiyerta.com
 DOMAIN-SUFFIX,rollpai.cn
@@ -35624,6 +35543,7 @@ DOMAIN-SUFFIX,t9.pub
 DOMAIN-SUFFIX,t9ii.cn
 DOMAIN-SUFFIX,t9tms.com
 DOMAIN-SUFFIX,ta4kj.com
+DOMAIN-SUFFIX,tabbit.com
 DOMAIN-SUFFIX,tableauxmly.com
 DOMAIN-SUFFIX,taccb.com.cn
 DOMAIN-SUFFIX,tachohkgb.cn
@@ -36433,7 +36353,6 @@ DOMAIN-SUFFIX,tencentcloud.com
 DOMAIN-SUFFIX,tencentcloud.io
 DOMAIN-SUFFIX,tencentcloudadp.com
 DOMAIN-SUFFIX,tencentcloudapi.cn
-DOMAIN-SUFFIX,tencentcloudapi.com
 DOMAIN-SUFFIX,tencentcloudapi.com.cn
 DOMAIN-SUFFIX,tencentcloudapimarket.com
 DOMAIN-SUFFIX,tencentcloudapp.cn
@@ -36596,9 +36515,6 @@ DOMAIN-SUFFIX,tencentcode.com
 DOMAIN-SUFFIX,tencentcomics.com
 DOMAIN-SUFFIX,tencentconsulting.com
 DOMAIN-SUFFIX,tencentcos.cloud
-DOMAIN-SUFFIX,tencentcos.cn
-DOMAIN-SUFFIX,tencentcos.com
-DOMAIN-SUFFIX,tencentcos.com.cn
 DOMAIN-SUFFIX,tencentcos.net
 DOMAIN-SUFFIX,tencentcs.cn
 DOMAIN-SUFFIX,tencentcs.com
@@ -40528,6 +40444,7 @@ DOMAIN-SUFFIX,weibanzhushou.com
 DOMAIN-SUFFIX,weibanzs.cn
 DOMAIN-SUFFIX,weibo
 DOMAIN-SUFFIX,weibo.cn
+DOMAIN-SUFFIX,weibo.com
 DOMAIN-SUFFIX,weibo.com.cn
 DOMAIN-SUFFIX,weibo.tv
 DOMAIN-SUFFIX,weibocdn.com
@@ -42048,7 +41965,6 @@ DOMAIN-SUFFIX,xdkcb.com
 DOMAIN-SUFFIX,xdplt.com
 DOMAIN-SUFFIX,xdqtech.com
 DOMAIN-SUFFIX,xdrcftv.com
-DOMAIN-SUFFIX,xdrig.com
 DOMAIN-SUFFIX,xdrnd.cn
 DOMAIN-SUFFIX,xdrnd.com
 DOMAIN-SUFFIX,xdsre.com
@@ -44127,7 +44043,6 @@ DOMAIN-SUFFIX,xzxyun.com
 DOMAIN-SUFFIX,y-shijie.com
 DOMAIN-SUFFIX,y-world.com
 DOMAIN-SUFFIX,y.js.cn
-DOMAIN-SUFFIX,y.qq.com
 DOMAIN-SUFFIX,y139.net
 DOMAIN-SUFFIX,y2.fit
 DOMAIN-SUFFIX,y2g.cn
@@ -48017,7 +47932,6 @@ IP-CIDR,43.248.108.0/22
 IP-CIDR,43.248.112.0/21
 IP-CIDR,43.248.128.0/20
 IP-CIDR,43.248.184.0/21
-IP-CIDR,43.248.196.0/22
 IP-CIDR,43.248.200.0/21
 IP-CIDR,43.248.232.0/22
 IP-CIDR,43.248.244.0/22
@@ -48067,7 +47981,7 @@ IP-CIDR,43.255.96.0/22
 IP-CIDR,43.255.184.0/22
 IP-CIDR,43.255.192.0/22
 IP-CIDR,43.255.200.0/22
-IP-CIDR,43.255.224.0/21
+IP-CIDR,43.255.224.0/22
 IP-CIDR,44.30.120.0/24
 IP-CIDR,45.40.192.0/18
 IP-CIDR,45.65.20.0/22
@@ -48260,7 +48174,6 @@ IP-CIDR,59.111.18.0/23
 IP-CIDR,59.111.21.0/24
 IP-CIDR,59.111.22.0/24
 IP-CIDR,59.111.24.0/22
-IP-CIDR,59.111.32.0/24
 IP-CIDR,59.111.35.0/24
 IP-CIDR,59.111.40.0/21
 IP-CIDR,59.111.64.0/19
@@ -48735,7 +48648,7 @@ IP-CIDR,103.78.126.0/23
 IP-CIDR,103.78.228.0/22
 IP-CIDR,103.79.24.0/22
 IP-CIDR,103.79.200.0/22
-IP-CIDR,103.79.229.0/24
+IP-CIDR,103.79.228.0/23
 IP-CIDR,103.81.4.0/22
 IP-CIDR,103.81.48.0/22
 IP-CIDR,103.81.120.0/22
@@ -48775,7 +48688,7 @@ IP-CIDR,103.96.8.0/22
 IP-CIDR,103.96.214.0/23
 IP-CIDR,103.96.224.0/23
 IP-CIDR,103.97.60.0/24
-IP-CIDR,103.97.112.0/23
+IP-CIDR,103.97.112.0/22
 IP-CIDR,103.97.144.0/22
 IP-CIDR,103.98.44.0/22
 IP-CIDR,103.98.92.0/22
@@ -48940,9 +48853,10 @@ IP-CIDR,103.198.124.0/22
 IP-CIDR,103.200.136.0/21
 IP-CIDR,103.200.144.0/21
 IP-CIDR,103.200.220.0/22
-IP-CIDR,103.200.224.0/24
+IP-CIDR,103.200.224.0/23
 IP-CIDR,103.200.228.0/24
-IP-CIDR,103.200.232.0/24
+IP-CIDR,103.200.232.0/23
+IP-CIDR,103.200.234.0/24
 IP-CIDR,103.201.192.0/24
 IP-CIDR,103.201.196.0/24
 IP-CIDR,103.201.200.0/24
@@ -49097,7 +49011,6 @@ IP-CIDR,103.239.68.0/22
 IP-CIDR,103.239.152.0/22
 IP-CIDR,103.239.184.0/22
 IP-CIDR,103.239.192.0/22
-IP-CIDR,103.239.204.0/22
 IP-CIDR,103.239.224.0/22
 IP-CIDR,103.239.244.0/22
 IP-CIDR,103.240.16.0/22
@@ -49230,6 +49143,7 @@ IP-CIDR,110.40.16.0/24
 IP-CIDR,110.40.128.0/17
 IP-CIDR,110.41.0.0/16
 IP-CIDR,110.42.0.0/20
+IP-CIDR,110.42.16.0/24
 IP-CIDR,110.42.18.0/23
 IP-CIDR,110.42.20.0/22
 IP-CIDR,110.42.24.0/21
@@ -49280,7 +49194,6 @@ IP-CIDR,110.120.12.0/24
 IP-CIDR,110.152.0.0/14
 IP-CIDR,110.156.0.0/15
 IP-CIDR,110.166.0.0/15
-IP-CIDR,110.172.200.0/21
 IP-CIDR,110.173.8.0/21
 IP-CIDR,110.173.16.0/20
 IP-CIDR,110.173.32.0/20
@@ -49338,7 +49251,15 @@ IP-CIDR,111.235.180.0/23
 IP-CIDR,111.235.182.0/24
 IP-CIDR,112.0.0.0/10
 IP-CIDR,112.64.0.0/14
-IP-CIDR,112.73.118.0/24
+IP-CIDR,112.73.96.0/21
+IP-CIDR,112.73.104.0/24
+IP-CIDR,112.73.106.0/23
+IP-CIDR,112.73.108.0/22
+IP-CIDR,112.73.112.0/23
+IP-CIDR,112.73.115.0/24
+IP-CIDR,112.73.116.0/24
+IP-CIDR,112.73.118.0/23
+IP-CIDR,112.73.120.0/21
 IP-CIDR,112.74.0.0/16
 IP-CIDR,112.80.0.0/12
 IP-CIDR,112.96.0.0/13
@@ -49365,10 +49286,8 @@ IP-CIDR,113.31.192.0/18
 IP-CIDR,113.44.0.0/16
 IP-CIDR,113.45.0.0/18
 IP-CIDR,113.45.64.0/19
-IP-CIDR,113.45.96.0/22
-IP-CIDR,113.45.102.0/23
-IP-CIDR,113.45.104.0/21
-IP-CIDR,113.45.112.0/22
+IP-CIDR,113.45.96.0/20
+IP-CIDR,113.45.112.0/21
 IP-CIDR,113.45.120.0/22
 IP-CIDR,113.45.128.0/17
 IP-CIDR,113.46.0.0/16
@@ -49458,9 +49377,9 @@ IP-CIDR,114.112.136.0/21
 IP-CIDR,114.112.144.0/21
 IP-CIDR,114.112.200.0/21
 IP-CIDR,114.112.208.0/20
-IP-CIDR,114.113.64.0/22
+IP-CIDR,114.113.66.0/24
 IP-CIDR,114.113.88.0/21
-IP-CIDR,114.113.112.0/20
+IP-CIDR,114.113.120.0/21
 IP-CIDR,114.113.144.0/20
 IP-CIDR,114.113.196.0/22
 IP-CIDR,114.113.200.0/24
@@ -49629,6 +49548,7 @@ IP-CIDR,116.218.0.0/18
 IP-CIDR,116.218.64.0/19
 IP-CIDR,116.218.128.0/20
 IP-CIDR,116.218.144.0/21
+IP-CIDR,116.218.152.0/22
 IP-CIDR,116.224.0.0/12
 IP-CIDR,116.242.0.0/16
 IP-CIDR,116.246.0.0/15
@@ -49704,7 +49624,6 @@ IP-CIDR,117.132.0.0/15
 IP-CIDR,117.134.0.0/17
 IP-CIDR,117.134.128.0/18
 IP-CIDR,117.134.212.0/23
-IP-CIDR,117.134.218.0/23
 IP-CIDR,117.134.222.0/23
 IP-CIDR,117.134.232.0/22
 IP-CIDR,117.134.236.0/23
@@ -50177,6 +50096,7 @@ IP-CIDR,122.248.56.0/22
 IP-CIDR,123.4.0.0/14
 IP-CIDR,123.8.0.0/13
 IP-CIDR,123.49.192.0/22
+IP-CIDR,123.49.196.0/24
 IP-CIDR,123.49.231.0/24
 IP-CIDR,123.49.232.0/24
 IP-CIDR,123.49.240.0/24
@@ -50535,6 +50455,7 @@ IP-CIDR,161.163.0.0/21
 IP-CIDR,161.163.28.0/23
 IP-CIDR,161.189.0.0/16
 IP-CIDR,161.207.0.0/16
+IP-CIDR,162.4.168.0/24
 IP-CIDR,162.14.0.0/19
 IP-CIDR,162.14.32.0/21
 IP-CIDR,162.14.43.0/24
@@ -50547,6 +50468,7 @@ IP-CIDR,162.105.0.0/16
 IP-CIDR,163.0.0.0/16
 IP-CIDR,163.47.4.0/22
 IP-CIDR,163.52.28.0/23
+IP-CIDR,163.52.246.0/23
 IP-CIDR,163.53.44.0/22
 IP-CIDR,163.53.60.0/22
 IP-CIDR,163.53.88.0/21
@@ -50658,9 +50580,7 @@ IP-CIDR,180.184.160.0/20
 IP-CIDR,180.184.176.0/21
 IP-CIDR,180.184.184.0/22
 IP-CIDR,180.184.192.0/18
-IP-CIDR,180.186.38.0/23
-IP-CIDR,180.186.40.0/22
-IP-CIDR,180.186.44.0/24
+IP-CIDR,180.186.38.0/24
 IP-CIDR,180.188.16.0/20
 IP-CIDR,180.188.32.0/20
 IP-CIDR,180.200.252.0/22
@@ -50786,8 +50706,7 @@ IP-CIDR,202.47.104.0/21
 IP-CIDR,202.55.27.0/24
 IP-CIDR,202.57.192.0/23
 IP-CIDR,202.57.196.0/22
-IP-CIDR,202.57.200.0/23
-IP-CIDR,202.57.202.0/24
+IP-CIDR,202.57.200.0/22
 IP-CIDR,202.57.204.0/23
 IP-CIDR,202.59.213.0/24
 IP-CIDR,202.59.214.0/23
@@ -51340,16 +51259,7 @@ IP-CIDR,211.102.240.0/21
 IP-CIDR,211.102.248.0/24
 IP-CIDR,211.103.0.0/16
 IP-CIDR,211.136.0.0/13
-IP-CIDR,211.144.9.0/24
-IP-CIDR,211.144.10.0/24
-IP-CIDR,211.144.12.0/22
-IP-CIDR,211.144.16.0/22
-IP-CIDR,211.144.20.0/24
-IP-CIDR,211.144.22.0/24
-IP-CIDR,211.144.24.0/24
-IP-CIDR,211.144.27.0/24
-IP-CIDR,211.144.28.0/23
-IP-CIDR,211.144.32.0/19
+IP-CIDR,211.144.0.0/18
 IP-CIDR,211.144.64.0/19
 IP-CIDR,211.144.96.0/23
 IP-CIDR,211.144.100.0/22
@@ -51897,6 +51807,7 @@ IP-CIDR6,2400:7fc0:a000::/36
 IP-CIDR6,2400:7fc0:bb00::/40
 IP-CIDR6,2400:7fc0:c000::/36
 IP-CIDR6,2400:8200::/32
+IP-CIDR6,2400:89c0:1013::/48
 IP-CIDR6,2400:89c0:1050::/46
 IP-CIDR6,2400:89c0:1130::/44
 IP-CIDR6,2400:89c0:1150::/48
@@ -51943,6 +51854,7 @@ IP-CIDR6,2400:a860:1::/48
 IP-CIDR6,2400:a860:2::/47
 IP-CIDR6,2400:a860:4::/46
 IP-CIDR6,2400:a860:8::/47
+IP-CIDR6,2400:a860:a::/48
 IP-CIDR6,2400:a980::/29
 IP-CIDR6,2400:ae00:1981::/48
 IP-CIDR6,2400:b200::/32
@@ -52992,7 +52904,6 @@ IP-CIDR6,240a:a024::/31
 IP-CIDR6,240a:a026::/32
 IP-CIDR6,240a:a027:1::/48
 IP-CIDR6,240a:a027:2::/47
-IP-CIDR6,240a:a027:190::/48
 IP-CIDR6,240a:a031::/32
 IP-CIDR6,240a:a032::/31
 IP-CIDR6,240a:a034::/30

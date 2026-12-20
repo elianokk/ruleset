@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 53128
+# Updated: 2026/12/20
+# Rule Count: 53039
 
 host,account-cn.alibabacloud.com,direct
 host,api.alibabacloud.com,direct
@@ -11,7 +11,17 @@ host,ctdsb.clouddiffuse.xyz,direct
 host,doh.18bit.cn,direct
 host,end-api.shallow.ink,direct
 host,end.shallow.ink,direct
+host,hunyuan.ap-beijing.tencentcloudapi.com,direct
+host,hunyuan.ap-chengdu.tencentcloudapi.com,direct
+host,hunyuan.ap-chongqing.tencentcloudapi.com,direct
+host,hunyuan.ap-guangzhou.tencentcloudapi.com,direct
+host,hunyuan.ap-nanjing.tencentcloudapi.com,direct
+host,hunyuan.ap-shanghai-fsi.tencentcloudapi.com,direct
+host,hunyuan.ap-shanghai.tencentcloudapi.com,direct
+host,hunyuan.ap-shenzhen-fsi.tencentcloudapi.com,direct
+host,hunyuan.tencentcloudapi.com,direct
 host,izattime.qcomgeo2.com,direct
+host,qianfan.baidubce.com,direct
 host,status.alibabacloud.com,direct
 host,time.izatcloud.net,direct
 host,time.xtracloud.net,direct
@@ -2998,7 +3008,6 @@ host-suffix,ad-98monitor.com,direct
 host-suffix,ad-diamond.cn,direct
 host-suffix,ad-diamond.com,direct
 host-suffix,ad-scope.com.cn,direct
-host-suffix,ad.weixin.qq.com,direct
 host-suffix,ad64.cn,direct
 host-suffix,ad720.com,direct
 host-suffix,ad9377.com,direct
@@ -3079,7 +3088,6 @@ host-suffix,advadv.cn,direct
 host-suffix,advanced-media-cloud.com,direct
 host-suffix,advancedcdn.com,direct
 host-suffix,advancedos.org.cn,direct
-host-suffix,adview.com,direct
 host-suffix,advtj.cn,direct
 host-suffix,advuser.com,direct
 host-suffix,adwangmai.com,direct
@@ -3096,7 +3104,6 @@ host-suffix,aedgc.cn,direct
 host-suffix,aeeeg.com,direct
 host-suffix,aegis-data.cn,direct
 host-suffix,aegis-info.com,direct
-host-suffix,aegis.qq.com,direct
 host-suffix,aegiskey.com,direct
 host-suffix,aegmp.com,direct
 host-suffix,aeiorekmm.com,direct
@@ -3730,7 +3737,6 @@ host-suffix,alibabachengdun.net,direct
 host-suffix,alibabacloud-esa.com,direct
 host-suffix,alibabacloud-esa.net,direct
 host-suffix,alibabacloudagentid.com,direct
-host-suffix,alibabacloudsso.com,direct
 host-suffix,alibabacorp.com,direct
 host-suffix,alibabadesign.cn,direct
 host-suffix,alibabadesign.com,direct
@@ -3777,9 +3783,7 @@ host-suffix,alidns.cn,direct
 host-suffix,alidns.com,direct
 host-suffix,alidns.net,direct
 host-suffix,alienskins.cn,direct
-host-suffix,aliexpress-media.com,direct
 host-suffix,aliexpress-service.com,direct
-host-suffix,aliexpress.com,direct
 host-suffix,alifanyi.com,direct
 host-suffix,alifenxi.cn,direct
 host-suffix,alifiship.com,direct
@@ -3889,7 +3893,6 @@ host-suffix,aliyuncds.com,direct
 host-suffix,aliyunceng.com,direct
 host-suffix,aliyuncorp.com,direct
 host-suffix,aliyuncs.cn,direct
-host-suffix,aliyuncs.com,direct
 host-suffix,aliyuncsas.com,direct
 host-suffix,aliyuncsslb.cn,direct
 host-suffix,aliyuncsslb.com,direct
@@ -4940,7 +4943,6 @@ host-suffix,baidu.mobi,direct
 host-suffix,baiduads.com,direct
 host-suffix,baiduapp.com,direct
 host-suffix,baidubce.cn,direct
-host-suffix,baidubce.com,direct
 host-suffix,baidubce.com.cn,direct
 host-suffix,baidubce.net,direct
 host-suffix,baidubce.net.cn,direct
@@ -5302,7 +5304,6 @@ host-suffix,bce-cdn.net,direct
 host-suffix,bceapp.com,direct
 host-suffix,bceappbuilder.com,direct
 host-suffix,bcebos.cn,direct
-host-suffix,bcebos.com,direct
 host-suffix,bcedns.cn,direct
 host-suffix,bcedns.com,direct
 host-suffix,bcedns.net,direct
@@ -11170,7 +11171,6 @@ host-suffix,didiapp.net.cn,direct
 host-suffix,didiapp.org.cn,direct
 host-suffix,didicallcenter.cn,direct
 host-suffix,didichuxing.com,direct
-host-suffix,didiglobal.com,direct
 host-suffix,didikaihei.cn,direct
 host-suffix,didikaihei.com,direct
 host-suffix,didimobility.com,direct
@@ -11565,7 +11565,6 @@ host-suffix,dnsxv8.net,direct
 host-suffix,dnsxv9.com,direct
 host-suffix,dnsxv9.net,direct
 host-suffix,do-global.cn,direct
-host-suffix,do-global.com,direct
 host-suffix,do-global.net,direct
 host-suffix,do1.com.cn,direct
 host-suffix,do1.net.cn,direct
@@ -12337,7 +12336,6 @@ host-suffix,e-yao.com.cn,direct
 host-suffix,e-yoo.cn,direct
 host-suffix,e-yoo.com,direct
 host-suffix,e-youngo.com,direct
-host-suffix,e.qq.com,direct
 host-suffix,e06fy.cn,direct
 host-suffix,e0n.cn,direct
 host-suffix,e114.so,direct
@@ -15233,7 +15231,6 @@ host-suffix,gdsdays.com,direct
 host-suffix,gdsmarthome.org.cn,direct
 host-suffix,gdsnm.net,direct
 host-suffix,gdszsrcw.com,direct
-host-suffix,gdt.qq.com,direct
 host-suffix,gdtadx.com,direct
 host-suffix,gdte.org.cn,direct
 host-suffix,gdtengnan.com,direct
@@ -15811,7 +15808,6 @@ host-suffix,gotop2p.com,direct
 host-suffix,gouche.com.cn,direct
 host-suffix,goufw.com,direct
 host-suffix,gouhuasuan.shop,direct
-host-suffix,gouhuo.qq.com,direct
 host-suffix,gouhuo001.com,direct
 host-suffix,goup.link,direct
 host-suffix,goupchuxing.com,direct
@@ -18400,7 +18396,6 @@ host-suffix,huaweiapaas.cn,direct
 host-suffix,huaweiapaas.com,direct
 host-suffix,huaweicloud-dns.cn,direct
 host-suffix,huaweicloud-dns.com,direct
-host-suffix,huaweicloud-dns.net,direct
 host-suffix,huaweicloud-idme.cn,direct
 host-suffix,huaweicloud-idme.com,direct
 host-suffix,huaweicloud-koophone.cn,direct
@@ -20238,7 +20233,6 @@ host-suffix,istudyinchina.org.cn,direct
 host-suffix,istv.cn,direct
 host-suffix,isuramcc.com,direct
 host-suffix,isurveylink.com,direct
-host-suffix,isvjcloud.com,direct
 host-suffix,isvjd.com,direct
 host-suffix,isvjdcloud.com,direct
 host-suffix,isvopenjd.com,direct
@@ -20563,38 +20557,7 @@ host-suffix,jchat.io,direct
 host-suffix,jchunuo.com,direct
 host-suffix,jciafw.com,direct
 host-suffix,jcin.com.cn,direct
-host-suffix,jcloud-cache.com,direct
-host-suffix,jcloud-cache.net,direct
 host-suffix,jcloud-cdn.cn,direct
-host-suffix,jcloud-cdn.com,direct
-host-suffix,jcloud-live.com,direct
-host-suffix,jcloud-oss.com,direct
-host-suffix,jcloud.com,direct
-host-suffix,jcloudcache.com,direct
-host-suffix,jcloudcache.net,direct
-host-suffix,jcloudcs.com,direct
-host-suffix,jclouddn.com,direct
-host-suffix,jclouddns.com,direct
-host-suffix,jclouddns.net,direct
-host-suffix,jcloudec.com,direct
-host-suffix,jcloudedge.com,direct
-host-suffix,jcloudedge.net,direct
-host-suffix,jcloudgslb.com,direct
-host-suffix,jcloudgslb.net,direct
-host-suffix,jcloudimg.com,direct
-host-suffix,jcloudimg.net,direct
-host-suffix,jcloudlb.com,direct
-host-suffix,jcloudlb.net,direct
-host-suffix,jcloudlive.com,direct
-host-suffix,jcloudlv.com,direct
-host-suffix,jcloudoss.com,direct
-host-suffix,jcloudresolve.com,direct
-host-suffix,jcloudresolve.net,direct
-host-suffix,jcloudss.com,direct
-host-suffix,jcloudstatic.com,direct
-host-suffix,jcloudstatic.net,direct
-host-suffix,jcloudvideo.com,direct
-host-suffix,jcloudvideo.net,direct
 host-suffix,jclps.com,direct
 host-suffix,jcrb.com,direct
 host-suffix,jcsjzx.cn,direct
@@ -20623,20 +20586,9 @@ host-suffix,jdbbx.com,direct
 host-suffix,jdbbx.net,direct
 host-suffix,jdburl.cn,direct
 host-suffix,jdbusiness.com,direct
-host-suffix,jdcache.com,direct
-host-suffix,jdcdn.com,direct
 host-suffix,jdcfc.cn,direct
-host-suffix,jdcloud-api.com,direct
-host-suffix,jdcloud-api.net,direct
 host-suffix,jdcloud-az-oss.com,direct
 host-suffix,jdcloud-az.com,direct
-host-suffix,jdcloud-edu.com,direct
-host-suffix,jdcloud-elite.com,direct
-host-suffix,jdcloud-elive.com,direct
-host-suffix,jdcloud-livebuy.com,direct
-host-suffix,jdcloud-mail.com,direct
-host-suffix,jdcloud-openapi.com,direct
-host-suffix,jdcloud-oss.com,direct
 host-suffix,jdcloud-scdn.cn,direct
 host-suffix,jdcloud-scdn.com,direct
 host-suffix,jdcloud-scdn.net,direct
@@ -20651,32 +20603,8 @@ host-suffix,jdcloud-scdngslb.net,direct
 host-suffix,jdcloud-scdnops.cn,direct
 host-suffix,jdcloud-scdnops.com,direct
 host-suffix,jdcloud-yd.com,direct
-host-suffix,jdcloud.com,direct
-host-suffix,jdcloudcache.com,direct
-host-suffix,jdcloudcache.net,direct
-host-suffix,jdcloudcdn.com,direct
-host-suffix,jdcloudcdn.net,direct
 host-suffix,jdcloudclb.com,direct
-host-suffix,jdcloudcs.com,direct
-host-suffix,jdclouddns.com,direct
-host-suffix,jdclouddns.net,direct
-host-suffix,jdcloudedge.com,direct
-host-suffix,jdcloudedge.net,direct
-host-suffix,jdcloudlb.com,direct
-host-suffix,jdcloudlb.net,direct
-host-suffix,jdcloudlive.com,direct
-host-suffix,jdcloudlive.net,direct
 host-suffix,jdcloudphone.com,direct
-host-suffix,jdcloudresolve.com,direct
-host-suffix,jdcloudresolve.net,direct
-host-suffix,jdcloudsite.com,direct
-host-suffix,jdcloudstatic.com,direct
-host-suffix,jdcloudstatic.net,direct
-host-suffix,jdcloudstatus.com,direct
-host-suffix,jdcloudstatus.net,direct
-host-suffix,jdcloudvideo.com,direct
-host-suffix,jdcloudvideo.net,direct
-host-suffix,jdcloudwaf.com,direct
 host-suffix,jdctp.com,direct
 host-suffix,jdcyyw.com,direct
 host-suffix,jdd516.com,direct
@@ -20693,8 +20621,6 @@ host-suffix,jdfcloud.com,direct
 host-suffix,jdfmgt.com,direct
 host-suffix,jdfw1.com,direct
 host-suffix,jdglrj.com,direct
-host-suffix,jdgslb.com,direct
-host-suffix,jdgslb.net,direct
 host-suffix,jdh.com,direct
 host-suffix,jdhshare01.com,direct
 host-suffix,jdhshare02.com,direct
@@ -22398,7 +22324,6 @@ host-suffix,kfxinx.com,direct
 host-suffix,kfzdzn.cn,direct
 host-suffix,kfzimg.com,direct
 host-suffix,kg-inc.cn,direct
-host-suffix,kg.qq.com,direct
 host-suffix,kg5oomkm.com,direct
 host-suffix,kgapoggtm.com,direct
 host-suffix,kgdache.com,direct
@@ -23554,7 +23479,6 @@ host-suffix,lawyee.org,direct
 host-suffix,laybortech.com,direct
 host-suffix,layervis.com,direct
 host-suffix,layfurtech.com,direct
-host-suffix,lazada.com,direct
 host-suffix,lazhuyun.cn,direct
 host-suffix,lazhuyun99.cn,direct
 host-suffix,lazhuyun99.com,direct
@@ -26189,6 +26113,7 @@ host-suffix,mndqlib.net,direct
 host-suffix,mnn.zone,direct
 host-suffix,mnppa.org.cn,direct
 host-suffix,mnw.cn,direct
+host-suffix,moark.com,direct
 host-suffix,mob.com,direct
 host-suffix,mobaibox.cn,direct
 host-suffix,mobaibox.com,direct
@@ -26719,7 +26644,6 @@ host-suffix,murluntech.com,direct
 host-suffix,muscache.cn,direct
 host-suffix,muse-ai.cn,direct
 host-suffix,music-z.com,direct
-host-suffix,music.qq.com,direct
 host-suffix,music100.cn,direct
 host-suffix,musicd.cc,direct
 host-suffix,musicplusradio.cn,direct
@@ -26793,7 +26717,6 @@ host-suffix,my-cpaas.com,direct
 host-suffix,my-dns.cn,direct
 host-suffix,my-imcloud.com,direct
 host-suffix,my-invoice.cn,direct
-host-suffix,my-qcloud.com,direct
 host-suffix,my-tcloud.com,direct
 host-suffix,my1wifi.cn,direct
 host-suffix,my37wan.com,direct
@@ -26928,7 +26851,6 @@ host-suffix,myhuaweicloud-koodrive.com,direct
 host-suffix,myhuaweicloud-obs.cn,direct
 host-suffix,myhuaweicloud-obs.com,direct
 host-suffix,myhuaweicloud.cn,direct
-host-suffix,myhuaweicloud.com,direct
 host-suffix,myhwcdn.cn,direct
 host-suffix,myhwcdn.com,direct
 host-suffix,myhwcloudlive.com,direct
@@ -26986,7 +26908,6 @@ host-suffix,mypep.com.cn,direct
 host-suffix,mypicc.com.cn,direct
 host-suffix,mypjt.com,direct
 host-suffix,myqcloud.cn,direct
-host-suffix,myqcloud.com,direct
 host-suffix,myqcloud.com.cn,direct
 host-suffix,myqcloud.net,direct
 host-suffix,myqianyan.com,direct
@@ -29905,7 +29826,6 @@ host-suffix,qckpswhkt.com,direct
 host-suffix,qclivecdn.cn,direct
 host-suffix,qclivecdn.com,direct
 host-suffix,qcloud-edumall.com,direct
-host-suffix,qcloud.com,direct
 host-suffix,qcloud.la,direct
 host-suffix,qcloudapps.com,direct
 host-suffix,qcloudcdn.cn,direct
@@ -30594,6 +30514,7 @@ host-suffix,qpriypte.com,direct
 host-suffix,qptcrptg.com,direct
 host-suffix,qpvuqfha.com,direct
 host-suffix,qpzgiymeq.com,direct
+host-suffix,qq.com,direct
 host-suffix,qq.com.cn,direct
 host-suffix,qq.design,direct
 host-suffix,qq.travel,direct
@@ -31883,7 +31804,6 @@ host-suffix,roay.cn,direct
 host-suffix,robam.com,direct
 host-suffix,robam.com.cn,direct
 host-suffix,roblox.cn,direct
-host-suffix,roblox.qq.com,direct
 host-suffix,robloxdev.cn,direct
 host-suffix,robomaster.com,direct
 host-suffix,roboneo.com,direct
@@ -31905,7 +31825,6 @@ host-suffix,rocketmq-learning.com,direct
 host-suffix,rockjitui.com,direct
 host-suffix,rockrobo.com,direct
 host-suffix,rockyenglish.com,direct
-host-suffix,roco.qq.com,direct
 host-suffix,rohschina.cn,direct
 host-suffix,roiyerta.com,direct
 host-suffix,rollpai.cn,direct
@@ -35624,6 +35543,7 @@ host-suffix,t9.pub,direct
 host-suffix,t9ii.cn,direct
 host-suffix,t9tms.com,direct
 host-suffix,ta4kj.com,direct
+host-suffix,tabbit.com,direct
 host-suffix,tableauxmly.com,direct
 host-suffix,taccb.com.cn,direct
 host-suffix,tachohkgb.cn,direct
@@ -36433,7 +36353,6 @@ host-suffix,tencentcloud.com,direct
 host-suffix,tencentcloud.io,direct
 host-suffix,tencentcloudadp.com,direct
 host-suffix,tencentcloudapi.cn,direct
-host-suffix,tencentcloudapi.com,direct
 host-suffix,tencentcloudapi.com.cn,direct
 host-suffix,tencentcloudapimarket.com,direct
 host-suffix,tencentcloudapp.cn,direct
@@ -36596,9 +36515,6 @@ host-suffix,tencentcode.com,direct
 host-suffix,tencentcomics.com,direct
 host-suffix,tencentconsulting.com,direct
 host-suffix,tencentcos.cloud,direct
-host-suffix,tencentcos.cn,direct
-host-suffix,tencentcos.com,direct
-host-suffix,tencentcos.com.cn,direct
 host-suffix,tencentcos.net,direct
 host-suffix,tencentcs.cn,direct
 host-suffix,tencentcs.com,direct
@@ -40528,6 +40444,7 @@ host-suffix,weibanzhushou.com,direct
 host-suffix,weibanzs.cn,direct
 host-suffix,weibo,direct
 host-suffix,weibo.cn,direct
+host-suffix,weibo.com,direct
 host-suffix,weibo.com.cn,direct
 host-suffix,weibo.tv,direct
 host-suffix,weibocdn.com,direct
@@ -42048,7 +41965,6 @@ host-suffix,xdkcb.com,direct
 host-suffix,xdplt.com,direct
 host-suffix,xdqtech.com,direct
 host-suffix,xdrcftv.com,direct
-host-suffix,xdrig.com,direct
 host-suffix,xdrnd.cn,direct
 host-suffix,xdrnd.com,direct
 host-suffix,xdsre.com,direct
@@ -44127,7 +44043,6 @@ host-suffix,xzxyun.com,direct
 host-suffix,y-shijie.com,direct
 host-suffix,y-world.com,direct
 host-suffix,y.js.cn,direct
-host-suffix,y.qq.com,direct
 host-suffix,y139.net,direct
 host-suffix,y2.fit,direct
 host-suffix,y2g.cn,direct
@@ -48017,7 +47932,6 @@ ip-cidr,43.248.108.0/22,direct
 ip-cidr,43.248.112.0/21,direct
 ip-cidr,43.248.128.0/20,direct
 ip-cidr,43.248.184.0/21,direct
-ip-cidr,43.248.196.0/22,direct
 ip-cidr,43.248.200.0/21,direct
 ip-cidr,43.248.232.0/22,direct
 ip-cidr,43.248.244.0/22,direct
@@ -48067,7 +47981,7 @@ ip-cidr,43.255.96.0/22,direct
 ip-cidr,43.255.184.0/22,direct
 ip-cidr,43.255.192.0/22,direct
 ip-cidr,43.255.200.0/22,direct
-ip-cidr,43.255.224.0/21,direct
+ip-cidr,43.255.224.0/22,direct
 ip-cidr,44.30.120.0/24,direct
 ip-cidr,45.40.192.0/18,direct
 ip-cidr,45.65.20.0/22,direct
@@ -48260,7 +48174,6 @@ ip-cidr,59.111.18.0/23,direct
 ip-cidr,59.111.21.0/24,direct
 ip-cidr,59.111.22.0/24,direct
 ip-cidr,59.111.24.0/22,direct
-ip-cidr,59.111.32.0/24,direct
 ip-cidr,59.111.35.0/24,direct
 ip-cidr,59.111.40.0/21,direct
 ip-cidr,59.111.64.0/19,direct
@@ -48735,7 +48648,7 @@ ip-cidr,103.78.126.0/23,direct
 ip-cidr,103.78.228.0/22,direct
 ip-cidr,103.79.24.0/22,direct
 ip-cidr,103.79.200.0/22,direct
-ip-cidr,103.79.229.0/24,direct
+ip-cidr,103.79.228.0/23,direct
 ip-cidr,103.81.4.0/22,direct
 ip-cidr,103.81.48.0/22,direct
 ip-cidr,103.81.120.0/22,direct
@@ -48775,7 +48688,7 @@ ip-cidr,103.96.8.0/22,direct
 ip-cidr,103.96.214.0/23,direct
 ip-cidr,103.96.224.0/23,direct
 ip-cidr,103.97.60.0/24,direct
-ip-cidr,103.97.112.0/23,direct
+ip-cidr,103.97.112.0/22,direct
 ip-cidr,103.97.144.0/22,direct
 ip-cidr,103.98.44.0/22,direct
 ip-cidr,103.98.92.0/22,direct
@@ -48940,9 +48853,10 @@ ip-cidr,103.198.124.0/22,direct
 ip-cidr,103.200.136.0/21,direct
 ip-cidr,103.200.144.0/21,direct
 ip-cidr,103.200.220.0/22,direct
-ip-cidr,103.200.224.0/24,direct
+ip-cidr,103.200.224.0/23,direct
 ip-cidr,103.200.228.0/24,direct
-ip-cidr,103.200.232.0/24,direct
+ip-cidr,103.200.232.0/23,direct
+ip-cidr,103.200.234.0/24,direct
 ip-cidr,103.201.192.0/24,direct
 ip-cidr,103.201.196.0/24,direct
 ip-cidr,103.201.200.0/24,direct
@@ -49097,7 +49011,6 @@ ip-cidr,103.239.68.0/22,direct
 ip-cidr,103.239.152.0/22,direct
 ip-cidr,103.239.184.0/22,direct
 ip-cidr,103.239.192.0/22,direct
-ip-cidr,103.239.204.0/22,direct
 ip-cidr,103.239.224.0/22,direct
 ip-cidr,103.239.244.0/22,direct
 ip-cidr,103.240.16.0/22,direct
@@ -49230,6 +49143,7 @@ ip-cidr,110.40.16.0/24,direct
 ip-cidr,110.40.128.0/17,direct
 ip-cidr,110.41.0.0/16,direct
 ip-cidr,110.42.0.0/20,direct
+ip-cidr,110.42.16.0/24,direct
 ip-cidr,110.42.18.0/23,direct
 ip-cidr,110.42.20.0/22,direct
 ip-cidr,110.42.24.0/21,direct
@@ -49280,7 +49194,6 @@ ip-cidr,110.120.12.0/24,direct
 ip-cidr,110.152.0.0/14,direct
 ip-cidr,110.156.0.0/15,direct
 ip-cidr,110.166.0.0/15,direct
-ip-cidr,110.172.200.0/21,direct
 ip-cidr,110.173.8.0/21,direct
 ip-cidr,110.173.16.0/20,direct
 ip-cidr,110.173.32.0/20,direct
@@ -49338,7 +49251,15 @@ ip-cidr,111.235.180.0/23,direct
 ip-cidr,111.235.182.0/24,direct
 ip-cidr,112.0.0.0/10,direct
 ip-cidr,112.64.0.0/14,direct
-ip-cidr,112.73.118.0/24,direct
+ip-cidr,112.73.96.0/21,direct
+ip-cidr,112.73.104.0/24,direct
+ip-cidr,112.73.106.0/23,direct
+ip-cidr,112.73.108.0/22,direct
+ip-cidr,112.73.112.0/23,direct
+ip-cidr,112.73.115.0/24,direct
+ip-cidr,112.73.116.0/24,direct
+ip-cidr,112.73.118.0/23,direct
+ip-cidr,112.73.120.0/21,direct
 ip-cidr,112.74.0.0/16,direct
 ip-cidr,112.80.0.0/12,direct
 ip-cidr,112.96.0.0/13,direct
@@ -49365,10 +49286,8 @@ ip-cidr,113.31.192.0/18,direct
 ip-cidr,113.44.0.0/16,direct
 ip-cidr,113.45.0.0/18,direct
 ip-cidr,113.45.64.0/19,direct
-ip-cidr,113.45.96.0/22,direct
-ip-cidr,113.45.102.0/23,direct
-ip-cidr,113.45.104.0/21,direct
-ip-cidr,113.45.112.0/22,direct
+ip-cidr,113.45.96.0/20,direct
+ip-cidr,113.45.112.0/21,direct
 ip-cidr,113.45.120.0/22,direct
 ip-cidr,113.45.128.0/17,direct
 ip-cidr,113.46.0.0/16,direct
@@ -49458,9 +49377,9 @@ ip-cidr,114.112.136.0/21,direct
 ip-cidr,114.112.144.0/21,direct
 ip-cidr,114.112.200.0/21,direct
 ip-cidr,114.112.208.0/20,direct
-ip-cidr,114.113.64.0/22,direct
+ip-cidr,114.113.66.0/24,direct
 ip-cidr,114.113.88.0/21,direct
-ip-cidr,114.113.112.0/20,direct
+ip-cidr,114.113.120.0/21,direct
 ip-cidr,114.113.144.0/20,direct
 ip-cidr,114.113.196.0/22,direct
 ip-cidr,114.113.200.0/24,direct
@@ -49629,6 +49548,7 @@ ip-cidr,116.218.0.0/18,direct
 ip-cidr,116.218.64.0/19,direct
 ip-cidr,116.218.128.0/20,direct
 ip-cidr,116.218.144.0/21,direct
+ip-cidr,116.218.152.0/22,direct
 ip-cidr,116.224.0.0/12,direct
 ip-cidr,116.242.0.0/16,direct
 ip-cidr,116.246.0.0/15,direct
@@ -49704,7 +49624,6 @@ ip-cidr,117.132.0.0/15,direct
 ip-cidr,117.134.0.0/17,direct
 ip-cidr,117.134.128.0/18,direct
 ip-cidr,117.134.212.0/23,direct
-ip-cidr,117.134.218.0/23,direct
 ip-cidr,117.134.222.0/23,direct
 ip-cidr,117.134.232.0/22,direct
 ip-cidr,117.134.236.0/23,direct
@@ -50177,6 +50096,7 @@ ip-cidr,122.248.56.0/22,direct
 ip-cidr,123.4.0.0/14,direct
 ip-cidr,123.8.0.0/13,direct
 ip-cidr,123.49.192.0/22,direct
+ip-cidr,123.49.196.0/24,direct
 ip-cidr,123.49.231.0/24,direct
 ip-cidr,123.49.232.0/24,direct
 ip-cidr,123.49.240.0/24,direct
@@ -50535,6 +50455,7 @@ ip-cidr,161.163.0.0/21,direct
 ip-cidr,161.163.28.0/23,direct
 ip-cidr,161.189.0.0/16,direct
 ip-cidr,161.207.0.0/16,direct
+ip-cidr,162.4.168.0/24,direct
 ip-cidr,162.14.0.0/19,direct
 ip-cidr,162.14.32.0/21,direct
 ip-cidr,162.14.43.0/24,direct
@@ -50547,6 +50468,7 @@ ip-cidr,162.105.0.0/16,direct
 ip-cidr,163.0.0.0/16,direct
 ip-cidr,163.47.4.0/22,direct
 ip-cidr,163.52.28.0/23,direct
+ip-cidr,163.52.246.0/23,direct
 ip-cidr,163.53.44.0/22,direct
 ip-cidr,163.53.60.0/22,direct
 ip-cidr,163.53.88.0/21,direct
@@ -50658,9 +50580,7 @@ ip-cidr,180.184.160.0/20,direct
 ip-cidr,180.184.176.0/21,direct
 ip-cidr,180.184.184.0/22,direct
 ip-cidr,180.184.192.0/18,direct
-ip-cidr,180.186.38.0/23,direct
-ip-cidr,180.186.40.0/22,direct
-ip-cidr,180.186.44.0/24,direct
+ip-cidr,180.186.38.0/24,direct
 ip-cidr,180.188.16.0/20,direct
 ip-cidr,180.188.32.0/20,direct
 ip-cidr,180.200.252.0/22,direct
@@ -50786,8 +50706,7 @@ ip-cidr,202.47.104.0/21,direct
 ip-cidr,202.55.27.0/24,direct
 ip-cidr,202.57.192.0/23,direct
 ip-cidr,202.57.196.0/22,direct
-ip-cidr,202.57.200.0/23,direct
-ip-cidr,202.57.202.0/24,direct
+ip-cidr,202.57.200.0/22,direct
 ip-cidr,202.57.204.0/23,direct
 ip-cidr,202.59.213.0/24,direct
 ip-cidr,202.59.214.0/23,direct
@@ -51340,16 +51259,7 @@ ip-cidr,211.102.240.0/21,direct
 ip-cidr,211.102.248.0/24,direct
 ip-cidr,211.103.0.0/16,direct
 ip-cidr,211.136.0.0/13,direct
-ip-cidr,211.144.9.0/24,direct
-ip-cidr,211.144.10.0/24,direct
-ip-cidr,211.144.12.0/22,direct
-ip-cidr,211.144.16.0/22,direct
-ip-cidr,211.144.20.0/24,direct
-ip-cidr,211.144.22.0/24,direct
-ip-cidr,211.144.24.0/24,direct
-ip-cidr,211.144.27.0/24,direct
-ip-cidr,211.144.28.0/23,direct
-ip-cidr,211.144.32.0/19,direct
+ip-cidr,211.144.0.0/18,direct
 ip-cidr,211.144.64.0/19,direct
 ip-cidr,211.144.96.0/23,direct
 ip-cidr,211.144.100.0/22,direct
@@ -51897,6 +51807,7 @@ ip6-cidr,2400:7fc0:a000::/36,direct
 ip6-cidr,2400:7fc0:bb00::/40,direct
 ip6-cidr,2400:7fc0:c000::/36,direct
 ip6-cidr,2400:8200::/32,direct
+ip6-cidr,2400:89c0:1013::/48,direct
 ip6-cidr,2400:89c0:1050::/46,direct
 ip6-cidr,2400:89c0:1130::/44,direct
 ip6-cidr,2400:89c0:1150::/48,direct
@@ -51943,6 +51854,7 @@ ip6-cidr,2400:a860:1::/48,direct
 ip6-cidr,2400:a860:2::/47,direct
 ip6-cidr,2400:a860:4::/46,direct
 ip6-cidr,2400:a860:8::/47,direct
+ip6-cidr,2400:a860:a::/48,direct
 ip6-cidr,2400:a980::/29,direct
 ip6-cidr,2400:ae00:1981::/48,direct
 ip6-cidr,2400:b200::/32,direct
@@ -52992,7 +52904,6 @@ ip6-cidr,240a:a024::/31,direct
 ip6-cidr,240a:a026::/32,direct
 ip6-cidr,240a:a027:1::/48,direct
 ip6-cidr,240a:a027:2::/47,direct
-ip6-cidr,240a:a027:190::/48,direct
 ip6-cidr,240a:a031::/32,direct
 ip6-cidr,240a:a032::/31,direct
 ip6-cidr,240a:a034::/30,direct

@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "accounts.youtube.com"
+      ],
       "domain_suffix": [
         "accounts.google.com"
       ]

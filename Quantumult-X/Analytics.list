@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
+# Updated: 2026/12/19
 # Rule Count: 55
 
 host,analytics-adv.ozon.ru,reject
@@ -33,6 +33,7 @@ host,cdn.cognitivetracking.com,reject
 host,metrics.21-school.ru,reject
 host,sb.scorecardresearch.com,reject
 host,ssl-google-analytics.l.google.com,reject
+host,ssl.google-analytics.com,reject
 host,static.cognitivetracking.com,reject
 host,stats.avito.ru,reject
 host,stats.dahlmessenger.com,reject
@@ -54,7 +55,6 @@ host-suffix,clarity.ms,reject
 host-suffix,cloudflareinsights.com,reject
 host-suffix,collector.github.com,reject
 host-suffix,collector.xhamster.com,reject
-host-suffix,google-analytics.com,reject
 host-suffix,metrics.duolingo.com,reject
 host-suffix,metrics.viqeo.tv,reject
 host-suffix,stats.music.xiaomi.com,reject

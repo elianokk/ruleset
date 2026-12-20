@@ -239,6 +239,7 @@ DOMAIN-SUFFIX,buzzsprout.com
 DOMAIN-SUFFIX,byspotify.com
 DOMAIN-SUFFIX,bystys.tech
 DOMAIN-SUFFIX,bytedapm.com
+DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,callhulu.com
 DOMAIN-SUFFIX,castro.fm
 DOMAIN-SUFFIX,catchplay.com

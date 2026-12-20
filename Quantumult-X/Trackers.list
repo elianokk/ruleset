@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 1365
+# Updated: 2026/12/20
+# Rule Count: 1362
 
 host,24log.com,reject
 host,24pm-affiliation.com,reject
@@ -94,7 +94,6 @@ host,alluringbucket.com,reject
 host,aloofmetal.com,reject
 host,aloofvest.com,reject
 host,amazingcounters.com,reject
-host,ampscamp.net,reject
 host,analytics-fe.digital-cloud-prem.medallia.eu,reject
 host,analytics-production.hapyak.com,reject
 host,analytics.adpost.org,reject
@@ -127,7 +126,6 @@ host,analytics.swiggy.com,reject
 host,analytics.tempy.email,reject
 host,analytics.xelondigital.com,reject
 host,analytics.yahoo.com,reject
-host,analyticsapi.happypancake.net,reject
 host,ancientact.com,reject
 host,annoyedairport.com,reject
 host,annoyingacoustics.com,reject
@@ -375,7 +373,6 @@ host,counter.search.bg,reject
 host,counter.snackly.co,reject
 host,counter.yadro.ru,reject
 host,counting.kmindex.ru,reject
-host,cowbelltime.com,reject
 host,cozyhillside.com,reject
 host,cqcounter.com,reject
 host,crashchance.com,reject
@@ -433,7 +430,6 @@ host,dmtracking2.alibaba.com,reject
 host,dnsdelegation.io,reject
 host,dockdigestion.com,reject
 host,dogcollarfavourbluff.com,reject
-host,doqpm.click,reject
 host,dotmetrics.net,reject
 host,dotomi.com,reject
 host,doubleclick.com,reject
@@ -476,6 +472,7 @@ host,euros4click.de,reject
 host,evencoating.com,reject
 host,eventexistence.com,reject
 host,events-eu.freshsuccess.com,reject
+host,events-temp.artlist.io,reject
 host,events-us.freshsuccess.com,reject
 host,events.hotjar.io,reject
 host,everesttech.net,reject
@@ -604,9 +601,7 @@ host,hypertracker.com,reject
 host,hystericalcloth.com,reject
 host,i305175.net,reject
 host,icptrack.com,reject
-host,icywinter.com,reject
 host,ilead.itrack.it,reject
-host,immensehoney.com,reject
 host,imp.i312864.net,reject
 host,impossibleexpansion.com,reject
 host,incoming-telemetry.thunderbird.net,reject
@@ -804,7 +799,6 @@ host,obs.sd4823.spglobal.com,reject
 host,obscenesidewalk.com,reject
 host,oceancloudhosts.com,reject
 host,offers.gateway-lts450.com,reject
-host,offers.ltsc-has.com,reject
 host,offshoregeology.com,reject
 host,ojrq.net,reject
 host,onclickads.net,reject
@@ -969,6 +963,7 @@ host,rum.aliyuncs.com,reject
 host,ruralrobin.com,reject
 host,s.appreports.net,reject
 host,s.click.aliexpress.com,reject
+host,s.ocado.com,reject
 host,s.onlinharshmadia.com,reject
 host,s.uuidksinc.net,reject
 host,samplesamba.com,reject
@@ -1225,6 +1220,7 @@ host,trackedlink.net,reject
 host,trackedweb.net,reject
 host,tracker.bannerflow.com,reject
 host,tracker.cdnbye.com,reject
+host,tracker.clawodoo.com,reject
 host,tracker.colatv88xb.cc,reject
 host,tracker.icerocket.com,reject
 host,tracker.metricool.com,reject
@@ -1283,6 +1279,7 @@ host,trust.titanhq.com,reject
 host,tsa-f.webex.com,reject
 host,tsa.webex.com,reject
 host,tumbleicicle.com,reject
+host,tvscipixel.com,reject
 host,twelvedawn.com,reject
 host,twisty.net,reject
 host,typicalteeth.com,reject

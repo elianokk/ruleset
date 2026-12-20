@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 552
+# Updated: 2026/12/20
+# Rule Count: 551
 
 domain_set:
   - fbcdn-a.akamaihd.net
@@ -462,7 +462,6 @@ domain_suffix_set:
   - intgram.com
   - kingstagram.com
   - klik.me
-  - liverail.com
   - liverail.tv
   - llama.com
   - lnstagram-help.com

@@ -1,8 +1,8 @@
 {
-  "input_rules": 1617,
+  "input_rules": 1615,
   "input_types": {
-    "DOMAIN": 1427,
-    "DOMAIN-SUFFIX": 190,
+    "DOMAIN": 1426,
+    "DOMAIN-SUFFIX": 189,
     "DOMAIN-KEYWORD": 0,
     "DOMAIN-WILDCARD": 0,
     "DOMAIN-REGEX": 0
@@ -10,7 +10,7 @@
   "removed_from_other_rulesets": 0,
   "affected_rulesets": 0,
   "removed_by_ruleset": {},
-  "domain_rules": 1617,
+  "domain_rules": 1615,
   "empty_rulesets": [],
   "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
   "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
@@ -25,10 +25,26 @@
       "reason": "business exception wins; broad matches cannot encode a hole"
     },
     {
+      "kind": "DOMAIN",
+      "value": "www.google-analytics.com",
+      "protected_domains": [
+        "www.google-analytics.com"
+      ],
+      "reason": "business exception wins; broad matches cannot encode a hole"
+    },
+    {
       "kind": "DOMAIN-SUFFIX",
       "value": "analytics.tiktok.com",
       "protected_domains": [
         "analytics.tiktok.com"
+      ],
+      "reason": "business exception wins; broad matches cannot encode a hole"
+    },
+    {
+      "kind": "DOMAIN-SUFFIX",
+      "value": "google-analytics.com",
+      "protected_domains": [
+        "www.google-analytics.com"
       ],
       "reason": "business exception wins; broad matches cannot encode a hole"
     }
@@ -36,43 +52,51 @@
   "client_coverage": {
     "Mihomo": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "primary": "Privacy.mrs",
       "domain_only": "Privacy.mrs",
-      "mrs_domain_rules": 1617,
+      "mrs_domain_rules": 1615,
       "additional_rules": 0,
-      "total": 1617
+      "total": 1615
     },
     "Stash": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "primary": "Privacy.mrs",
       "domain_only": "Privacy.mrs",
-      "mrs_domain_rules": 1617,
+      "mrs_domain_rules": 1615,
       "additional_rules": 0,
-      "total": 1617
+      "total": 1615
     },
     "Surge": {
       "unrepresented": [],
-      "total": 1617
+      "coverage_status": "complete",
+      "total": 1615
     },
     "Loon": {
       "unrepresented": [],
-      "total": 1617
+      "coverage_status": "complete",
+      "total": 1615
     },
     "Quantumult-X": {
       "unrepresented": [],
-      "total": 1617
+      "coverage_status": "complete",
+      "total": 1615
     },
     "Egern": {
       "unrepresented": [],
-      "total": 1617
+      "coverage_status": "complete",
+      "total": 1615
     },
     "Shadowrocket": {
       "unrepresented": [],
-      "total": 1617
+      "coverage_status": "complete",
+      "total": 1615
     },
     "sing-box": {
       "unrepresented": [],
-      "total": 1617
+      "coverage_status": "complete",
+      "total": 1615
     }
   }
 }

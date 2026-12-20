@@ -1,8 +1,8 @@
 {
   "input_rules": 55,
   "input_types": {
-    "DOMAIN": 39,
-    "DOMAIN-SUFFIX": 16,
+    "DOMAIN": 40,
+    "DOMAIN-SUFFIX": 15,
     "DOMAIN-KEYWORD": 0,
     "DOMAIN-WILDCARD": 0,
     "DOMAIN-REGEX": 0
@@ -17,10 +17,26 @@
   "broad_match_examples": [],
   "business_exemptions": [
     {
+      "kind": "DOMAIN",
+      "value": "www.google-analytics.com",
+      "protected_domains": [
+        "www.google-analytics.com"
+      ],
+      "reason": "business exception wins; broad matches cannot encode a hole"
+    },
+    {
       "kind": "DOMAIN-SUFFIX",
       "value": "analytics.tiktok.com",
       "protected_domains": [
         "analytics.tiktok.com"
+      ],
+      "reason": "business exception wins; broad matches cannot encode a hole"
+    },
+    {
+      "kind": "DOMAIN-SUFFIX",
+      "value": "google-analytics.com",
+      "protected_domains": [
+        "www.google-analytics.com"
       ],
       "reason": "business exception wins; broad matches cannot encode a hole"
     }
@@ -28,6 +44,7 @@
   "client_coverage": {
     "Mihomo": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "primary": "Analytics.mrs",
       "domain_only": "Analytics.mrs",
       "mrs_domain_rules": 55,
@@ -36,6 +53,7 @@
     },
     "Stash": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "primary": "Analytics.mrs",
       "domain_only": "Analytics.mrs",
       "mrs_domain_rules": 55,
@@ -44,26 +62,32 @@
     },
     "Surge": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 55
     },
     "Loon": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 55
     },
     "Quantumult-X": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 55
     },
     "Egern": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 55
     },
     "Shadowrocket": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 55
     },
     "sing-box": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 55
     }
   }

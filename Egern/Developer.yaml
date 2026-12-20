@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 791
+# Updated: 2026/12/20
+# Rule Count: 795
 
 domain_set:
   - amp.akamaized.net
@@ -169,7 +169,6 @@ domain_suffix_set:
   - conda.io
   - consul.io
   - cpan.org
-  - crashlytics.com
   - crates.io
   - crocoblock.com
   - cups.org
@@ -185,6 +184,8 @@ domain_suffix_set:
   - deno.com
   - deno.land
   - dependabot.com
+  - deps.dev
+  - deps.info
   - dev.to
   - developer.apple.com
   - developerservices2.apple.com
@@ -468,6 +469,8 @@ domain_suffix_set:
   - openjsf.org
   - openresty.org
   - opensource.guide
+  - opensourceinsight.dev
+  - opensourceinsights.dev
   - openssl.org
   - opensuse.org
   - opentranslatorstothings.org
@@ -558,6 +561,7 @@ domain_suffix_set:
   - serverfault.com
   - servicetalk.io
   - sf.net
+  - shadcn.com
   - shellcheck.net
   - shields.io
   - sitepoint.com

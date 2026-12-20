@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/12
-# Rule Count: 23
+# Updated: 2026/12/20
+# Rule Count: 24
 
 host,openai-api.arkoselabs.com,proxy
 host,openaiapi-site.azureedge.net,proxy
@@ -22,6 +22,7 @@ host-suffix,oaiusercontent.com,proxy
 host-suffix,openai.com,proxy
 host-suffix,openai.com.cdn.cloudflare.net,proxy
 host-suffix,openai.org,proxy
+host-suffix,openaifoundation.org,proxy
 host-suffix,openaimerge.com,proxy
 host-suffix,searchgpt.com,proxy
 host-suffix,sora.com,proxy

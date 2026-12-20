@@ -1,4 +1,5 @@
 DOMAIN,aurora-customization-usw2.lithium.com
+DOMAIN,client.wns.windows.com
 DOMAIN,e122475.dscg.akamaiedge.net
 DOMAIN,github-api.arkoselabs.com
 DOMAIN,github-cloud.s3.amazonaws.com
@@ -467,6 +468,7 @@ DOMAIN-SUFFIX,msunlimitedcloudsummit.com
 DOMAIN-SUFFIX,mymicrosoft.com
 DOMAIN-SUFFIX,myoctocat.com
 DOMAIN-SUFFIX,nextechafrica.net
+DOMAIN-SUFFIX,notify.windows.com
 DOMAIN-SUFFIX,npm.community
 DOMAIN-SUFFIX,npmjs.com
 DOMAIN-SUFFIX,npmjs.org
@@ -617,6 +619,7 @@ DOMAIN-SUFFIX,windowssearch.com
 DOMAIN-SUFFIX,windowsupdate.com
 DOMAIN-SUFFIX,winhec.com
 DOMAIN-SUFFIX,winhec.net
+DOMAIN-SUFFIX,wns.windows.com
 DOMAIN-SUFFIX,xamarin.com
 DOMAIN-SUFFIX,xbox
 DOMAIN-SUFFIX,xbox.co

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 243
+# Updated: 2026/12/20
+# Rule Count: 174
 
 host-suffix,1huizhan.com,direct
 host-suffix,3.cn,direct
@@ -103,39 +103,7 @@ host-suffix,duolabao.com,direct
 host-suffix,goselling.com,direct
 host-suffix,healthjd.com,direct
 host-suffix,imdada.cn,direct
-host-suffix,isvjcloud.com,direct
 host-suffix,isvjd.com,direct
-host-suffix,jcloud-cache.com,direct
-host-suffix,jcloud-cache.net,direct
-host-suffix,jcloud-cdn.com,direct
-host-suffix,jcloud-live.com,direct
-host-suffix,jcloud-oss.com,direct
-host-suffix,jcloud.com,direct
-host-suffix,jcloudcache.com,direct
-host-suffix,jcloudcache.net,direct
-host-suffix,jcloudcs.com,direct
-host-suffix,jclouddn.com,direct
-host-suffix,jclouddns.com,direct
-host-suffix,jclouddns.net,direct
-host-suffix,jcloudec.com,direct
-host-suffix,jcloudedge.com,direct
-host-suffix,jcloudedge.net,direct
-host-suffix,jcloudgslb.com,direct
-host-suffix,jcloudgslb.net,direct
-host-suffix,jcloudimg.com,direct
-host-suffix,jcloudimg.net,direct
-host-suffix,jcloudlb.com,direct
-host-suffix,jcloudlb.net,direct
-host-suffix,jcloudlive.com,direct
-host-suffix,jcloudlv.com,direct
-host-suffix,jcloudoss.com,direct
-host-suffix,jcloudresolve.com,direct
-host-suffix,jcloudresolve.net,direct
-host-suffix,jcloudss.com,direct
-host-suffix,jcloudstatic.com,direct
-host-suffix,jcloudstatic.net,direct
-host-suffix,jcloudvideo.com,direct
-host-suffix,jcloudvideo.net,direct
 host-suffix,jclps.com,direct
 host-suffix,jd-app.com,direct
 host-suffix,jd-ex.cn,direct
@@ -148,49 +116,12 @@ host-suffix,jd.com.cn,direct
 host-suffix,jd.shop,direct
 host-suffix,jdallianz.com,direct
 host-suffix,jdbusiness.com,direct
-host-suffix,jdcache.com,direct
-host-suffix,jdcdn.com,direct
-host-suffix,jdcloud-api.com,direct
-host-suffix,jdcloud-api.net,direct
-host-suffix,jdcloud-edu.com,direct
-host-suffix,jdcloud-elite.com,direct
-host-suffix,jdcloud-elive.com,direct
-host-suffix,jdcloud-livebuy.com,direct
-host-suffix,jdcloud-mail.com,direct
-host-suffix,jdcloud-openapi.com,direct
-host-suffix,jdcloud-oss.com,direct
-host-suffix,jdcloud.com,direct
-host-suffix,jdcloudcache.com,direct
-host-suffix,jdcloudcache.net,direct
-host-suffix,jdcloudcdn.com,direct
-host-suffix,jdcloudcdn.net,direct
-host-suffix,jdcloudcs.com,direct
-host-suffix,jdclouddns.com,direct
-host-suffix,jdclouddns.net,direct
-host-suffix,jdcloudedge.com,direct
-host-suffix,jdcloudedge.net,direct
-host-suffix,jdcloudlb.com,direct
-host-suffix,jdcloudlb.net,direct
-host-suffix,jdcloudlive.com,direct
-host-suffix,jdcloudlive.net,direct
-host-suffix,jdcloudresolve.com,direct
-host-suffix,jdcloudresolve.net,direct
-host-suffix,jdcloudsite.com,direct
-host-suffix,jdcloudstatic.com,direct
-host-suffix,jdcloudstatic.net,direct
-host-suffix,jdcloudstatus.com,direct
-host-suffix,jdcloudstatus.net,direct
-host-suffix,jdcloudvideo.com,direct
-host-suffix,jdcloudvideo.net,direct
-host-suffix,jdcloudwaf.com,direct
 host-suffix,jddapeigou.com,direct
 host-suffix,jddebug.com,direct
 host-suffix,jddglobal.com,direct
 host-suffix,jddj.com,direct
 host-suffix,jdemall.com,direct
 host-suffix,jdfw1.com,direct
-host-suffix,jdgslb.com,direct
-host-suffix,jdgslb.net,direct
 host-suffix,jdh.com,direct
 host-suffix,jdindustry.com,direct
 host-suffix,jdjinrong.com,direct

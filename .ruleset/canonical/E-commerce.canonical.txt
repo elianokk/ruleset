@@ -179,6 +179,8 @@ DOMAIN-SUFFIX,airbnb.si
 DOMAIN-SUFFIX,airbnb.tools
 DOMAIN-SUFFIX,airbnb.travel
 DOMAIN-SUFFIX,airmax360.com
+DOMAIN-SUFFIX,aliexpress-media.com
+DOMAIN-SUFFIX,aliexpress.com
 DOMAIN-SUFFIX,allkeyshop.com
 DOMAIN-SUFFIX,apiauto.ru
 DOMAIN-SUFFIX,appsonebay.net
@@ -548,6 +550,8 @@ DOMAIN-SUFFIX,glitchprod.com
 DOMAIN-SUFFIX,glitchproductions.store
 DOMAIN-SUFFIX,goldnikeclub.com
 DOMAIN-SUFFIX,gonike.com
+DOMAIN-SUFFIX,goq.co.jp
+DOMAIN-SUFFIX,goqsystem.com
 DOMAIN-SUFFIX,gscanada.info
 DOMAIN-SUFFIX,gsccdn.com
 DOMAIN-SUFFIX,gslink.us
@@ -681,6 +685,7 @@ DOMAIN-SUFFIX,kijji.ca
 DOMAIN-SUFFIX,kijjiji.ca
 DOMAIN-SUFFIX,kinguin.net
 DOMAIN-SUFFIX,kobo.com
+DOMAIN-SUFFIX,lazada.com
 DOMAIN-SUFFIX,letsmoveforabetterworld.com
 DOMAIN-SUFFIX,liketwice.com
 DOMAIN-SUFFIX,listinganalytics.net
@@ -1126,7 +1131,14 @@ DOMAIN-SUFFIX,weldberric.ru
 DOMAIN-SUFFIX,wellberes.ru
 DOMAIN-SUFFIX,wellberies.ru
 DOMAIN-SUFFIX,wellnessinstitute.com
+DOMAIN-SUFFIX,wfm.com
 DOMAIN-SUFFIX,whisolutions.com
+DOMAIN-SUFFIX,wholecitiesfoundation.org
+DOMAIN-SUFFIX,wholefoods.com
+DOMAIN-SUFFIX,wholefoodsmarket.co.uk
+DOMAIN-SUFFIX,wholefoodsmarket.com
+DOMAIN-SUFFIX,wholekidsfoundation.org
+DOMAIN-SUFFIX,wholeplanetfoundation.org
 DOMAIN-SUFFIX,wibes.com
 DOMAIN-SUFFIX,wibes.ru
 DOMAIN-SUFFIX,widberri.ru

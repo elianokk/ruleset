@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 113
+# Updated: 2026/12/20
+# Rule Count: 146
 
 DOMAIN,africa-south1-aiplatform.googleapis.com
 DOMAIN,ai.google
@@ -20,6 +20,7 @@ DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity.googleapis.com
 DOMAIN,antigravity.static.usercontent.goog
+DOMAIN,apis.google.com
 DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
 DOMAIN,appsgenaiserver-pa.googleapis.com
@@ -37,7 +38,13 @@ DOMAIN,australia-southeast1-aiplatform.googleapis.com
 DOMAIN,australia-southeast2-aiplatform.googleapis.com
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,content-autofill.googleapis.com
+DOMAIN,csp.withgoogle.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,encrypted-tbn0.gstatic.com
+DOMAIN,encrypted-tbn1.gstatic.com
+DOMAIN,encrypted-tbn2.gstatic.com
+DOMAIN,encrypted-tbn3.gstatic.com
 DOMAIN,eu-aiplatform.googleapis.com
 DOMAIN,europe-central2-aiplatform.googleapis.com
 DOMAIN,europe-north1-aiplatform.googleapis.com
@@ -53,9 +60,19 @@ DOMAIN,europe-west4-aiplatform.googleapis.com
 DOMAIN,europe-west6-aiplatform.googleapis.com
 DOMAIN,europe-west8-aiplatform.googleapis.com
 DOMAIN,europe-west9-aiplatform.googleapis.com
+DOMAIN,fonts.googleapis.com
+DOMAIN,fonts.gstatic.com
 DOMAIN,gemini.app.google
 DOMAIN,geminiweb-pa.clients.google.com
 DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,googleads.g.doubleclick.net
+DOMAIN,i.ytimg.com
+DOMAIN,jnn-pa.googleapis.com
+DOMAIN,lh3.google.com
+DOMAIN,lh3.googleusercontent.com
+DOMAIN,lh5.googleusercontent.com
+DOMAIN,maps.googleapis.com
+DOMAIN,maps.gstatic.com
 DOMAIN,me-central1-aiplatform.googleapis.com
 DOMAIN,me-central2-aiplatform.googleapis.com
 DOMAIN,me-west1-aiplatform.googleapis.com
@@ -63,8 +80,16 @@ DOMAIN,northamerica-northeast1-aiplatform.googleapis.com
 DOMAIN,northamerica-northeast2-aiplatform.googleapis.com
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
+DOMAIN,ogads-pa.clients6.google.com
+DOMAIN,ogs.google.com
+DOMAIN,optimizationguide-pa.googleapis.com
+DOMAIN,play.google.com
 DOMAIN,southamerica-east1-aiplatform.googleapis.com
 DOMAIN,southamerica-west1-aiplatform.googleapis.com
+DOMAIN,ssl.gstatic.com
+DOMAIN,static.doubleclick.net
+DOMAIN,streetviewpixels-pa.googleapis.com
+DOMAIN,td.doubleclick.net
 DOMAIN,us-aiplatform.googleapis.com
 DOMAIN,us-central1-aiplatform.googleapis.com
 DOMAIN,us-central2-aiplatform.googleapis.com
@@ -78,8 +103,16 @@ DOMAIN,us-west2-aiplatform.googleapis.com
 DOMAIN,us-west3-aiplatform.googleapis.com
 DOMAIN,us-west4-aiplatform.googleapis.com
 DOMAIN,us-west8-aiplatform.googleapis.com
+DOMAIN,waa-pa.clients6.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
+DOMAIN,www.google-analytics.com
+DOMAIN,www.google.com
+DOMAIN,www.googleapis.com
+DOMAIN,www.googletagmanager.com
+DOMAIN,www.gstatic.com
+DOMAIN,www.youtube.com
+DOMAIN,yt3.ggpht.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aicode.googleapis.com
 DOMAIN-SUFFIX,aida.googleapis.com

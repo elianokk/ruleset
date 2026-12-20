@@ -8,6 +8,18 @@
       "+.themeforest.net": "Envato",
       "ernie-blog.cdn.bcebos.com": "Baidu ERNIE",
       "ernie.baidu.com": "Baidu ERNIE"
+    },
+    "evidence": [
+      "https://www.google.com/supported_domains",
+      "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings"
+    ],
+    "impact": "www.google.com remains in Google, Google AI, and AI Intl because the official Gemini firewall list requires it; ordinary subscription overlap affects first-match priority only.",
+    "retained_overlaps": {
+      "www.google.com": [
+        "Google",
+        "Google AI",
+        "AI Intl"
+      ]
     }
   },
   "Baidu ERNIE Intl": {
@@ -18,29 +30,1371 @@
     }
   },
   "China": {
-    "reason": "The Kling parent domain also serves the Singapore API. Retain the full scope in Kling AI.",
-    "moves": {
-      "+.klingai.com": "Kling AI"
-    },
-    "withdrawals": {
-      "+.900.la": {
-        "previous_v2fly": "de0da556efcedcde5a4f8e8499207418de689981",
-        "reason": "V2Fly withdrew this geolocation-cn suffix. No independent mainland route remains. https://github.com/v2fly/domain-list-community/commit/6ae6cfa36920fc2b5f0e63164157b6abb53e6e98"
-      }
-    }
-  },
-  "China-Native": {
-    "reason": "The Kling parent domain also serves the Singapore API. Retain the full scope in Kling AI. Duolingo CN is a regional service of a foreign brand. Its .cn suffix must remain in Foreign Direct and China.",
+    "reason": "Separate overseas e-commerce roots and shared cloud parent namespaces from domestic aggregates while retaining explicitly reviewed mainland services.",
     "moves": {
       "+.klingai.com": "Kling AI",
-      "+.duolingo.cn": "Foreign Direct"
+      "+.aliexpress-media.com": "AliExpress",
+      "+.aliexpress.com": "AliExpress",
+      "+.lazada.com": "Lazada"
     },
     "withdrawals": {
       "+.900.la": {
         "previous_v2fly": "de0da556efcedcde5a4f8e8499207418de689981",
         "reason": "V2Fly withdrew this geolocation-cn suffix. No independent mainland route remains. https://github.com/v2fly/domain-list-community/commit/6ae6cfa36920fc2b5f0e63164157b6abb53e6e98"
+      },
+      "+.baidubce.com": {
+        "action": "retire",
+        "reason": "Retire shared Baidu Cloud parent suffixes from the Baidu brand and domestic routes. Public cloud parents can contain unrelated tenant traffic; retain only independently classified Baidu service hosts.",
+        "evidence": [
+          "https://cloud.baidu.com/"
+        ],
+        "impact": "The bare shared parent is removed. Named Baidu, ERNIE and Qianfan child hosts remain when independently classified."
+      },
+      "+.bcebos.com": {
+        "action": "retire",
+        "reason": "Retire shared Baidu Cloud parent suffixes from the Baidu brand and domestic routes. Public cloud parents can contain unrelated tenant traffic; retain only independently classified Baidu service hosts.",
+        "evidence": [
+          "https://cloud.baidu.com/"
+        ],
+        "impact": "The bare shared parent is removed. Named Baidu, ERNIE and Qianfan child hosts remain when independently classified."
+      },
+      "+.my-qcloud.com": {
+        "action": "retire",
+        "reason": "Retire shared Tencent Cloud parent suffixes from Tencent, Tencent Cloud and domestic routes. The parents may contain unrelated public-cloud tenants; keep reviewed Tencent products and specific cloud API or storage hosts.",
+        "evidence": [
+          "https://cloud.tencent.com/"
+        ],
+        "impact": "The bare shared parent is removed. Specific Tencent products and reviewed Hunyuan or cloud child hosts remain independently classified."
+      },
+      "+.qcloud.com": {
+        "action": "retire",
+        "reason": "Retire shared Tencent Cloud parent suffixes from Tencent, Tencent Cloud and domestic routes. The parents may contain unrelated public-cloud tenants; keep reviewed Tencent products and specific cloud API or storage hosts.",
+        "evidence": [
+          "https://cloud.tencent.com/"
+        ],
+        "impact": "The bare shared parent is removed. Specific Tencent products and reviewed Hunyuan or cloud child hosts remain independently classified."
+      },
+      "+.tencentcloudapi.com": {
+        "action": "retire",
+        "reason": "Retire shared Tencent Cloud parent suffixes from Tencent, Tencent Cloud and domestic routes. The parents may contain unrelated public-cloud tenants; keep reviewed Tencent products and specific cloud API or storage hosts.",
+        "evidence": [
+          "https://cloud.tencent.com/"
+        ],
+        "impact": "The bare shared parent is removed. Specific Tencent products and reviewed Hunyuan or cloud child hosts remain independently classified."
+      },
+      "+.isvjcloud.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud-cache.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud-cache.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud-cdn.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud-live.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud-oss.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudcache.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudcache.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudcs.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jclouddn.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jclouddns.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jclouddns.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudec.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudedge.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudedge.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudgslb.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudgslb.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudimg.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudimg.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudlb.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudlb.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudlive.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudlv.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudoss.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudresolve.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudresolve.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudss.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudstatic.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudstatic.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudvideo.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudvideo.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcache.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcdn.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-api.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-api.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-edu.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-elite.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-elive.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-livebuy.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-mail.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-openapi.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-oss.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudcache.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudcache.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudcdn.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudcdn.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudcs.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdclouddns.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdclouddns.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudedge.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudedge.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudlb.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudlb.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudlive.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudlive.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudresolve.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudresolve.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudsite.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudstatic.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudstatic.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudstatus.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudstatus.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudvideo.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudvideo.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudwaf.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdgslb.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdgslb.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
       }
-    }
+    },
+    "evidence": [
+      "https://cloud.baidu.com/",
+      "https://cloud.tencent.com/",
+      "https://www.aliexpress.com/",
+      "https://www.lazada.com/"
+    ],
+    "impact": "China keeps its mainland scope and no longer matches AliExpress, Lazada, or broad Baidu and Tencent cloud parents; use the dedicated brand and service rules for those hosts."
+  },
+  "China-Native": {
+    "reason": "Keep China-Native limited to mainland-owned or explicitly reviewed mainland services. Move foreign regional and overseas e-commerce roots to their dedicated subscriptions and retire shared cloud parents.",
+    "moves": {
+      "+.klingai.com": "Kling AI",
+      "+.duolingo.cn": "Foreign Direct",
+      "+.aliexpress-media.com": "AliExpress",
+      "+.aliexpress.com": "AliExpress",
+      "+.lazada.com": "Lazada"
+    },
+    "withdrawals": {
+      "+.900.la": {
+        "previous_v2fly": "de0da556efcedcde5a4f8e8499207418de689981",
+        "reason": "V2Fly withdrew this geolocation-cn suffix. No independent mainland route remains. https://github.com/v2fly/domain-list-community/commit/6ae6cfa36920fc2b5f0e63164157b6abb53e6e98"
+      },
+      "+.baidubce.com": {
+        "action": "retire",
+        "reason": "Retire shared Baidu Cloud parent suffixes from the Baidu brand and domestic routes. Public cloud parents can contain unrelated tenant traffic; retain only independently classified Baidu service hosts.",
+        "evidence": [
+          "https://cloud.baidu.com/"
+        ],
+        "impact": "The bare shared parent is removed. Named Baidu, ERNIE and Qianfan child hosts remain when independently classified."
+      },
+      "+.bcebos.com": {
+        "action": "retire",
+        "reason": "Retire shared Baidu Cloud parent suffixes from the Baidu brand and domestic routes. Public cloud parents can contain unrelated tenant traffic; retain only independently classified Baidu service hosts.",
+        "evidence": [
+          "https://cloud.baidu.com/"
+        ],
+        "impact": "The bare shared parent is removed. Named Baidu, ERNIE and Qianfan child hosts remain when independently classified."
+      },
+      "+.my-qcloud.com": {
+        "action": "retire",
+        "reason": "Retire shared Tencent Cloud parent suffixes from Tencent, Tencent Cloud and domestic routes. The parents may contain unrelated public-cloud tenants; keep reviewed Tencent products and specific cloud API or storage hosts.",
+        "evidence": [
+          "https://cloud.tencent.com/"
+        ],
+        "impact": "The bare shared parent is removed. Specific Tencent products and reviewed Hunyuan or cloud child hosts remain independently classified."
+      },
+      "+.qcloud.com": {
+        "action": "retire",
+        "reason": "Retire shared Tencent Cloud parent suffixes from Tencent, Tencent Cloud and domestic routes. The parents may contain unrelated public-cloud tenants; keep reviewed Tencent products and specific cloud API or storage hosts.",
+        "evidence": [
+          "https://cloud.tencent.com/"
+        ],
+        "impact": "The bare shared parent is removed. Specific Tencent products and reviewed Hunyuan or cloud child hosts remain independently classified."
+      },
+      "+.tencentcloudapi.com": {
+        "action": "retire",
+        "reason": "Retire shared Tencent Cloud parent suffixes from Tencent, Tencent Cloud and domestic routes. The parents may contain unrelated public-cloud tenants; keep reviewed Tencent products and specific cloud API or storage hosts.",
+        "evidence": [
+          "https://cloud.tencent.com/"
+        ],
+        "impact": "The bare shared parent is removed. Specific Tencent products and reviewed Hunyuan or cloud child hosts remain independently classified."
+      },
+      "+.isvjcloud.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud-cache.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud-cache.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud-cdn.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud-live.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud-oss.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudcache.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudcache.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudcs.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jclouddn.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jclouddns.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jclouddns.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudec.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudedge.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudedge.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudgslb.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudgslb.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudimg.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudimg.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudlb.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudlb.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudlive.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudlv.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudoss.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudresolve.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudresolve.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudss.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudstatic.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudstatic.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudvideo.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudvideo.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcache.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcdn.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-api.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-api.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-edu.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-elite.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-elive.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-livebuy.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-mail.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-openapi.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-oss.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudcache.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudcache.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudcdn.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudcdn.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudcs.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdclouddns.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdclouddns.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudedge.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudedge.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudlb.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudlb.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudlive.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudlive.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudresolve.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudresolve.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudsite.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudstatic.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudstatic.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudstatus.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudstatus.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudvideo.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudvideo.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudwaf.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdgslb.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdgslb.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      }
+    },
+    "evidence": [
+      "https://cloud.baidu.com/",
+      "https://cloud.tencent.com/",
+      "https://www.aliexpress.com/",
+      "https://www.lazada.com/"
+    ],
+    "impact": "China-Native retains nationwide mainland CIDRs and reviewed mainland services, while Duolingo CN, AliExpress, Lazada, and broad Baidu and Tencent cloud parents remain outside this route."
   },
   "Crypto": {
     "reason": "Keep identity and general corporate services separate from blockchain products.",
@@ -616,6 +1970,822 @@
     "reason": "V2Fly moved the shared CCP suffix from Drive to Aliyun. Keep it in the cloud subscription. https://github.com/v2fly/domain-list-community/commit/6ae6cfa36920fc2b5f0e63164157b6abb53e6e98",
     "moves": {
       "+.alicloudccp.com": "Aliyun"
+    }
+  },
+  "Alibaba": {
+    "reason": "Split overseas e-commerce brands from the mainland Alibaba bundle. These roots belong to the independently published AliExpress and Lazada rules.",
+    "moves": {
+      "+.aliexpress-media.com": "AliExpress",
+      "+.aliexpress.com": "AliExpress",
+      "+.lazada.com": "Lazada"
+    },
+    "evidence": [
+      "https://www.aliexpress.com/",
+      "https://www.lazada.com/"
+    ],
+    "impact": "Alibaba and domestic aggregates no longer match the global AliExpress/Lazada parent suffixes; use the dedicated brand rules."
+  },
+  "Baidu": {
+    "reason": "Remove broad Baidu Cloud tenant namespaces from the Baidu bundle and domestic routes; retain independently reviewed Baidu service hosts and specific child endpoints.",
+    "withdrawals": {
+      "+.baidubce.com": {
+        "action": "retire",
+        "reason": "Retire shared Baidu Cloud parent suffixes from the Baidu brand and domestic routes. Public cloud parents can contain unrelated tenant traffic; retain only independently classified Baidu service hosts.",
+        "evidence": [
+          "https://cloud.baidu.com/"
+        ],
+        "impact": "The bare shared parent is removed. Named Baidu, ERNIE and Qianfan child hosts remain when independently classified."
+      },
+      "+.bcebos.com": {
+        "action": "retire",
+        "reason": "Retire shared Baidu Cloud parent suffixes from the Baidu brand and domestic routes. Public cloud parents can contain unrelated tenant traffic; retain only independently classified Baidu service hosts.",
+        "evidence": [
+          "https://cloud.baidu.com/"
+        ],
+        "impact": "The bare shared parent is removed. Named Baidu, ERNIE and Qianfan child hosts remain when independently classified."
+      }
+    },
+    "evidence": [
+      "https://cloud.baidu.com/"
+    ],
+    "impact": "Baidu and China routes no longer match the shared baidubce.com or bcebos.com parents. Named Baidu, ERNIE, Qianfan, and other reviewed child hosts remain."
+  },
+  "Tencent": {
+    "reason": "Remove broad Tencent Cloud tenant namespaces from Tencent and domestic routes; retain reviewed Tencent products and specific cloud API or storage hosts.",
+    "withdrawals": {
+      "+.my-qcloud.com": {
+        "action": "retire",
+        "reason": "Retire shared Tencent Cloud parent suffixes from Tencent, Tencent Cloud and domestic routes. The parents may contain unrelated public-cloud tenants; keep reviewed Tencent products and specific cloud API or storage hosts.",
+        "evidence": [
+          "https://cloud.tencent.com/"
+        ],
+        "impact": "The bare shared parent is removed. Specific Tencent products and reviewed Hunyuan or cloud child hosts remain independently classified."
+      },
+      "+.qcloud.com": {
+        "action": "retire",
+        "reason": "Retire shared Tencent Cloud parent suffixes from Tencent, Tencent Cloud and domestic routes. The parents may contain unrelated public-cloud tenants; keep reviewed Tencent products and specific cloud API or storage hosts.",
+        "evidence": [
+          "https://cloud.tencent.com/"
+        ],
+        "impact": "The bare shared parent is removed. Specific Tencent products and reviewed Hunyuan or cloud child hosts remain independently classified."
+      },
+      "+.tencentcloudapi.com": {
+        "action": "retire",
+        "reason": "Retire shared Tencent Cloud parent suffixes from Tencent, Tencent Cloud and domestic routes. The parents may contain unrelated public-cloud tenants; keep reviewed Tencent products and specific cloud API or storage hosts.",
+        "evidence": [
+          "https://cloud.tencent.com/"
+        ],
+        "impact": "The bare shared parent is removed. Specific Tencent products and reviewed Hunyuan or cloud child hosts remain independently classified."
+      }
+    },
+    "evidence": [
+      "https://cloud.tencent.com/"
+    ],
+    "impact": "Tencent and China routes no longer match qcloud.com, myqcloud.com, my-qcloud.com, or tencentcloudapi.com as broad parents. Reviewed Tencent, Hunyuan, and cloud child hosts remain."
+  },
+  "Tencent Cloud": {
+    "reason": "Publish Tencent Cloud through reviewed product and API hosts instead of matching the entire shared tenant namespace.",
+    "withdrawals": {
+      "+.my-qcloud.com": {
+        "action": "retire",
+        "reason": "Retire shared Tencent Cloud parent suffixes from Tencent, Tencent Cloud and domestic routes. The parents may contain unrelated public-cloud tenants; keep reviewed Tencent products and specific cloud API or storage hosts.",
+        "evidence": [
+          "https://cloud.tencent.com/"
+        ],
+        "impact": "The bare shared parent is removed. Specific Tencent products and reviewed Hunyuan or cloud child hosts remain independently classified."
+      },
+      "+.qcloud.com": {
+        "action": "retire",
+        "reason": "Retire shared Tencent Cloud parent suffixes from Tencent, Tencent Cloud and domestic routes. The parents may contain unrelated public-cloud tenants; keep reviewed Tencent products and specific cloud API or storage hosts.",
+        "evidence": [
+          "https://cloud.tencent.com/"
+        ],
+        "impact": "The bare shared parent is removed. Specific Tencent products and reviewed Hunyuan or cloud child hosts remain independently classified."
+      },
+      "+.tencentcloudapi.com": {
+        "action": "retire",
+        "reason": "Retire shared Tencent Cloud parent suffixes from Tencent, Tencent Cloud and domestic routes. The parents may contain unrelated public-cloud tenants; keep reviewed Tencent products and specific cloud API or storage hosts.",
+        "evidence": [
+          "https://cloud.tencent.com/"
+        ],
+        "impact": "The bare shared parent is removed. Specific Tencent products and reviewed Hunyuan or cloud child hosts remain independently classified."
+      }
+    },
+    "evidence": [
+      "https://cloud.tencent.com/"
+    ],
+    "impact": "Tencent Cloud no longer publishes the four shared parent suffixes as one catch-all rule; specific cloud products, APIs, storage hosts, and Hunyuan endpoints remain classified individually."
+  },
+  "hunantv": {
+    "reason": "Rename the Hunan TV upstream selector to its consumer-facing Mango TV name while retaining every source rule in the same domestic detail subscription.",
+    "moves": {
+      "+.hifuntv.com": "Mango TV",
+      "+.hitv.com": "Mango TV",
+      "+.hnbntv.com": "Mango TV",
+      "+.hunaniptv.com": "Mango TV",
+      "+.hunantv.com": "Mango TV",
+      "+.imgo.tv": "Mango TV",
+      "+.mgtv.com": "Mango TV"
+    },
+    "evidence": [
+      "https://www.mgtv.com/",
+      "https://github.com/v2fly/domain-list-community/blob/fbb87d2f0aae61a10d7c06287e97bf3ef120f701/data/hunantv"
+    ],
+    "impact": "The subscription name changes from the upstream file label hunantv to Mango TV; all seven suffix rules remain in the renamed domestic detail and China-Native aggregate."
+  },
+  "JD": {
+    "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+    "evidence": [
+      "https://www.jdcloud.com/",
+      "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+    ],
+    "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence.",
+    "withdrawals": {
+      "+.isvjcloud.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud-cache.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud-cache.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud-cdn.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud-live.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud-oss.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloud.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudcache.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudcache.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudcs.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jclouddn.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jclouddns.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jclouddns.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudec.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudedge.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudedge.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudgslb.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudgslb.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudimg.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudimg.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudlb.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudlb.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudlive.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudlv.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudoss.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudresolve.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudresolve.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudss.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudstatic.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudstatic.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudvideo.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jcloudvideo.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcache.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcdn.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-api.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-api.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-edu.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-elite.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-elive.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-livebuy.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-mail.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-openapi.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud-oss.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloud.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudcache.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudcache.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudcdn.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudcdn.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudcs.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdclouddns.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdclouddns.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudedge.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudedge.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudlb.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudlb.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudlive.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudlive.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudresolve.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudresolve.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudsite.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudstatic.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudstatic.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudstatus.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudstatus.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudvideo.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudvideo.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdcloudwaf.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdgslb.com": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jdgslb.net": {
+        "action": "retire",
+        "reason": "Remove broad JD Cloud infrastructure namespaces from JD and mainland aggregate routes. These suffixes can host customer or partner tenants; retain only narrower, independently reviewed JD service hosts.",
+        "evidence": [
+          "https://www.jdcloud.com/",
+          "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
+        ],
+        "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      }
+    }
+  },
+  "SoftBank": {
+    "reason": "The previous SoftBank output came from the upstream softbank Finance tag. The separately reviewed group.softbank corporate endpoint remains a Standalone subscription; rename the Finance output so both route scopes stay distinct on case-insensitive filesystems.",
+    "moves": {
+      "+.sb-mobile.jp": "SoftBank Finance",
+      "+.sb-telecom.net": "SoftBank Finance",
+      "+.softbank": "SoftBank Finance",
+      "+.softbank-ipo.com": "SoftBank Finance",
+      "+.softbank-jp.com": "SoftBank Finance",
+      "+.softbank-robotics.com": "SoftBank Finance",
+      "+.softbank-telecom.com": "SoftBank Finance",
+      "+.softbank-telecom.net": "SoftBank Finance",
+      "+.softbank.jp": "SoftBank Finance",
+      "+.softbank.tv": "SoftBank Finance",
+      "+.softbankbb.com": "SoftBank Finance",
+      "+.softbankbb.net": "SoftBank Finance",
+      "+.softbankci.com": "SoftBank Finance",
+      "+.softbankhawksstore.jp": "SoftBank Finance",
+      "+.softbankmobile.net": "SoftBank Finance",
+      "+.softbankrobotics.com": "SoftBank Finance",
+      "+.softbanktelecom.com": "SoftBank Finance",
+      "+.softbankusa.net": "SoftBank Finance",
+      "+.softbankventuresasia.com": "SoftBank Finance",
+      "+.softbankworld.com": "SoftBank Finance"
+    },
+    "evidence": [
+      "https://github.com/v2fly/domain-list-community/blob/fbb87d2f0aae61a10d7c06287e97bf3ef120f701/data/softbank",
+      "https://group.softbank/"
+    ],
+    "impact": "SoftBank keeps the reviewed group.softbank standalone endpoint. SoftBank Finance retains all 20 upstream Finance suffixes under its explicit route category."
+  },
+  "Google AI": {
+    "reason": "The official Gemini firewall list includes www.google.com. Keep the host in Google AI and AI Intl while the Google brand subscription also retains it; overlap controls first-match priority only.",
+    "retained_overlaps": {
+      "www.google.com": [
+        "Google",
+        "Google AI",
+        "AI Intl"
+      ]
+    },
+    "evidence": [
+      "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+      "https://www.google.com/supported_domains"
+    ],
+    "impact": "www.google.com remains in all three applicable subscriptions. No membership is removed; client order determines which rule wins."
+  },
+  "Alibaba Cloud Intl": {
+    "reason": "Keep Alibaba Cloud international entry points narrow and preserve the mainland endpoint boundary.",
+    "evidence": [
+      "https://www.alibabacloud.com/",
+      "https://www.alibabacloud.com/help/en/regions-and-zones"
+    ],
+    "impact": "The broad alibabacloud.com suffix is not published because it would also match cn.alibabacloud.com; regional domains and reviewed entry hosts remain available.",
+    "withdrawals": {
+      "+.alibabacloud.com": {
+        "action": "retire",
+        "reason": "The upstream parent contains the explicit mainland endpoint cn.alibabacloud.com. A positive suffix rule would route that mainland service through Alibaba Cloud Intl, so keep the parent held and use regional or exact entry hosts instead.",
+        "evidence": [
+          "https://www.alibabacloud.com/",
+          "https://www.alibabacloud.com/help/en/regions-and-zones"
+        ],
+        "impact": "Alibaba Cloud Intl no longer publishes the broad parent suffix. cn.alibabacloud.com remains in the mainland Alibaba Cloud route; regional international domains remain separate."
+      }
     }
   }
 }

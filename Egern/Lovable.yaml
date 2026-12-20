@@ -1,8 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 2
+# Updated: 2026/12/20
+# Rule Count: 1
 
-domain_set:
-  - docs.lovable.dev
+domain_suffix_set:
   - lovable.dev

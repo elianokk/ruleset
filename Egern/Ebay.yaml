@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 325
+# Updated: 2026/12/20
+# Rule Count: 324
 
 domain_set:
   - community.ebay.cn
@@ -113,7 +113,6 @@ domain_suffix_set:
   - ebaya.com
   - ebayads.com
   - ebayads.net
-  - ebayadvertising.com
   - ebayanunsios.net
   - ebayauction.com
   - ebayaustralia.com

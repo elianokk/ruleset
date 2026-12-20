@@ -36,6 +36,7 @@
   "client_coverage": {
     "Mihomo": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "primary": "HTTPDNS.mrs",
       "domain_only": "HTTPDNS.mrs",
       "mrs_domain_rules": 47,
@@ -44,6 +45,7 @@
     },
     "Stash": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "primary": "HTTPDNS.mrs",
       "domain_only": "HTTPDNS.mrs",
       "mrs_domain_rules": 47,
@@ -52,26 +54,32 @@
     },
     "Surge": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 47
     },
     "Loon": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 47
     },
     "Quantumult-X": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 47
     },
     "Egern": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 47
     },
     "Shadowrocket": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 47
     },
     "sing-box": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 47
     }
   }

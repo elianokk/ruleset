@@ -22,9 +22,10 @@ class PublicationTests(unittest.TestCase):
         now = dt.datetime(2026, 12, 16, 1, tzinfo=BEIJING)
         marker = dict(status='verified', event='push', run_id='8', attempt='2',
                       started_at='2026-12-15T03:30:00+08:00', verified_at='2026-12-15T04:02:00+08:00')
+        marker['published_sha'] = 'a' * 40
         run = dict(event='push', id=8, run_attempt=2, conclusion='success', head_branch='main',
                    path='.github/workflows/build-and-publish.yml')
-        check_published(now, marker, run)
+        check_published(now, marker, run, head='b' * 40, parent='a' * 40)
         for update in ({'id': 9}, {'run_attempt': 1}, {'conclusion': 'failure'},
                        {'path': 'other'}, {'event': 'schedule'}, {'head_branch': 'dev'}):
             with self.subTest(update=update), self.assertRaises(ValueError):

@@ -107,7 +107,7 @@ def fixed_suffix(kind, value):
                 depth -= 1
             elif char == '|' and depth == 0:
                 return None
-    match = re.search(r'((?:\\\.[a-z0-9-]+)+)\$$', value, re.I)
+    match = re.search(r'([a-z0-9-]+(?:\\\.[a-z0-9-]+)+)\$$', value, re.I)
     return match.group(1).replace('\\.', '.').lstrip('.').lower() if match else None
 
 

@@ -1,3 +1,4 @@
++.adobestats.io
 crashlyticsreports-pa.googleapis.com
 firebase-settings.crashlytics.com
 firebaselogging-pa.googleapis.com
@@ -5,13 +6,6 @@ firebaselogging.googleapis.com
 update.crashlytics.com
 sentry.mindbox.ru
 sentry.popmechanic.ru
-+.adobestats.io
-sentry.hetzner.company
-+.analytics.vpc.duolingo.com
-+.metrics.duolingo.com
-incoming.telemetry.mozilla.org
-incoming-telemetry.thunderbird.net
-sentry.iptv.rt.ru
 +.appmetrica.yandex.com
 +.appmetrica.yandex.net
 +.appmetrica.yandex.ru
@@ -36,9 +30,6 @@ mc.yango.com
 +.data.microsoft.com
 +.telemetry.microsoft.com
 +.nelreports.net
-+.in.applicationinsights.azure.com
-dc.applicationinsights.azure.com
-live.applicationinsights.azure.com
 +.cafe.github.com
 +.collector.github.com
 copilot-telemetry-service.githubusercontent.com
@@ -47,6 +38,13 @@ dc.services.visualstudio.com
 rt.services.visualstudio.com
 +.browser.events.data.msn.cn
 +.browser.events.data.msn.com
++.in.applicationinsights.azure.com
+dc.applicationinsights.azure.com
+live.applicationinsights.azure.com
+incoming.telemetry.mozilla.org
+incoming-telemetry.thunderbird.net
+sentry.hetzner.company
+sentry.iptv.rt.ru
 +.apptracer.ru
 +.metrics.viqeo.tv
 sentry-ng.g.smailru.net
@@ -61,3 +59,5 @@ stats.rustore.ru
 stats.telega.info
 +.log.dzen.ru
 stats.vk-portal.net
++.analytics.vpc.duolingo.com
++.metrics.duolingo.com

@@ -107,7 +107,7 @@
       ],
       [
         "hunyuan.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.tencentcloudapi.com"
       ],
       [
         "seed.bytedance.com",
@@ -123,35 +123,35 @@
     "rules": [
       [
         "hunyuan.ap-beijing.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-beijing.tencentcloudapi.com"
       ],
       [
         "hunyuan.ap-chengdu.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-chengdu.tencentcloudapi.com"
       ],
       [
         "hunyuan.ap-chongqing.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-chongqing.tencentcloudapi.com"
       ],
       [
         "hunyuan.ap-guangzhou.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-guangzhou.tencentcloudapi.com"
       ],
       [
         "hunyuan.ap-nanjing.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-nanjing.tencentcloudapi.com"
       ],
       [
         "hunyuan.ap-shanghai-fsi.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-shanghai-fsi.tencentcloudapi.com"
       ],
       [
         "hunyuan.ap-shanghai.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-shanghai.tencentcloudapi.com"
       ],
       [
         "hunyuan.ap-shenzhen-fsi.tencentcloudapi.com",
-        "+.tencentcloudapi.com"
+        "hunyuan.ap-shenzhen-fsi.tencentcloudapi.com"
       ]
     ]
   },
@@ -332,6 +332,106 @@
       [
         "music.line.me",
         "+.line.me"
+      ]
+    ]
+  },
+  {
+    "left": "Media Intl",
+    "right": "China-Native",
+    "first": "Media Intl",
+    "reason": "保留已核大陆本土企业主入口；海外细则先于本土父域匹配，不将整段父域清空。",
+    "evidence": [
+      "https://www.tencent.com/zh-cn/what-we-create/"
+    ],
+    "reviewed_at": "2026-12-16",
+    "rules": [
+      [
+        "wetv.qq.com",
+        "+.qq.com"
+      ]
+    ]
+  },
+  {
+    "left": "Social Intl",
+    "right": "China-Native",
+    "first": "Social Intl",
+    "reason": "保留已核大陆本土企业主入口；海外细则先于本土父域匹配，不将整段父域清空。",
+    "evidence": [
+      "https://ir.weibo.com/"
+    ],
+    "reviewed_at": "2026-12-16",
+    "rules": [
+      [
+        "+.hk.weibo.com",
+        "+.weibo.com"
+      ],
+      [
+        "+.my.weibo.com",
+        "+.weibo.com"
+      ],
+      [
+        "+.overseas.weibo.com",
+        "+.weibo.com"
+      ],
+      [
+        "+.sg.weibo.com",
+        "+.weibo.com"
+      ],
+      [
+        "+.th.weibo.com",
+        "+.weibo.com"
+      ],
+      [
+        "+.tw.weibo.com",
+        "+.weibo.com"
+      ],
+      [
+        "+.us.weibo.com",
+        "+.weibo.com"
+      ]
+    ]
+  },
+  {
+    "left": "AI Intl",
+    "right": "Foreign Direct",
+    "first": "AI Intl",
+    "reason": "Google Gemini 官方防火墙清单要求的 Google 字体主机；保留 Foreign Direct 直连能力，并允许 AI Intl 细则按订阅顺序优先匹配。",
+    "evidence": [
+      "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings"
+    ],
+    "reviewed_at": "2026-12-19",
+    "rules": [
+      [
+        "fonts.googleapis.com",
+        "fonts.googleapis.com"
+      ],
+      [
+        "fonts.gstatic.com",
+        "fonts.gstatic.com"
+      ]
+    ]
+  },
+  {
+    "left": "AI Intl",
+    "right": "Media Intl",
+    "first": "AI Intl",
+    "reason": "Google Gemini 官方防火墙清单要求的 YouTube 图片、头像和入口主机；保留 Media Intl 的 YouTube 覆盖，并允许 Google AI 细则按订阅顺序优先匹配。",
+    "evidence": [
+      "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings"
+    ],
+    "reviewed_at": "2026-12-19",
+    "rules": [
+      [
+        "i.ytimg.com",
+        "+.ytimg.com"
+      ],
+      [
+        "www.youtube.com",
+        "+.youtube.com"
+      ],
+      [
+        "yt3.ggpht.com",
+        "+.ggpht.com"
       ]
     ]
   }

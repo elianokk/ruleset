@@ -20,6 +20,7 @@ def read_scopes(directory, names):
 
 def audit(scopes, brands, previous, dead, blockers=(), migrations=None):
     # IP membership uses canonical networks. Only domains use suffix matching.
+    from pcdn import route_overlaps
     domains = {n: {pair for pair in scope if pair[0] != 'ip'} for n, scope in scopes.items()}
     before = {n: {(k, v) for k, v in scope if k != 'ip' and v not in dead}
               for n, scope in previous.items()}
@@ -27,8 +28,11 @@ def audit(scopes, brands, previous, dead, blockers=(), migrations=None):
     moved = []
     for entry in losses:
         for fact in list(entry['removed']):
-            if any(b.declared_match(fact['value'], suffix=fact['kind']=='suffix') for b in blockers):
-                moved.append({'file':entry['file'], **fact})
+            if any((b.declared_match(fact['value'], suffix=fact['kind']=='suffix')
+                    or (fact['kind'] in {'exact', 'suffix'} and
+                        route_overlaps(b, fact['kind'], fact['value'])))
+                   for b in blockers):
+                moved.append({'file':entry['file'], 'reason': 'blocker_overlap', **fact})
                 entry['removed'].remove(fact)
         entry['removed_count'] = len(entry['removed'])
     losses = [e for e in losses if e['removed_count']]
@@ -65,8 +69,8 @@ def check_routing(directory):
         'Facebook': {'facebook.com', 'fbcdn.net', 'messenger.com', 'm.me'},
         'Communication': {'messenger.com', 'm.me', 'telegram.org', 'whatsapp.com', 'discord.com', 'slack.com', 'line.me', 'zoom.us', 'webex.com'},
         'Gitlab': {'gitlab-assets.oss-cn-hongkong.aliyuncs.com'},
-        'China': {'airbnb.cn', 'miniso.com', 'aliyuncs.com'},
-        'China-Native': {'airbnb.cn', 'miniso.com', 'aliyuncs.com'},
+        'China': {'airbnb.cn', 'miniso.com'},
+        'China-Native': {'airbnb.cn', 'miniso.com'},
     }
     for product, category in [('Google AI', 'AI Intl'), ('YouTube Music', 'Media Intl')]:
         scopes = read_scopes(directory, [product, category])
@@ -77,7 +81,10 @@ def check_routing(directory):
                              'aiplatform.googleapis.com', 'asia-southeast1-aiplatform.googleapis.com'}
     required['YouTube Music'] = {'music.youtube.com', 'music.google.com'}
     excluded = {
-        'Google AI': {'www.google.com', 'oauth2.googleapis.com', 'storage.googleapis.com', 'gemini.com'},
+        # www.google.com is required by the official Gemini firewall list and
+        # is intentionally retained in Google, Google AI and AI Intl.
+        # Overlap policy decides first match; it does not remove membership.
+        'Google AI': {'oauth2.googleapis.com', 'storage.googleapis.com', 'gemini.com'},
         'YouTube Music': {'www.youtube.com', 'youtubei.googleapis.com', 'play.google.com', 'r1.googlevideo.com'},
         'NVIDIA': {'huggingface.co'}, 'Cloudflare': {'workers.dev', 'pages.dev', 'r2.dev'},
         'Communication': {'ton.org', 'toncenter.com', 'facebook.com', 'fbcdn.net'}, 'Apple': {'unrelated.akadns.net'},

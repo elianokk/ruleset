@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 1008
+# Updated: 2026/12/20
+# Rule Count: 1009
 
 host,abematv.akamaized.net,proxy
 host,agb9r0ad.qllfkl.com,proxy
@@ -239,6 +239,7 @@ host-suffix,buzzsprout.com,proxy
 host-suffix,byspotify.com,proxy
 host-suffix,bystys.tech,proxy
 host-suffix,bytedapm.com,proxy
+host-suffix,byteoversea.com,proxy
 host-suffix,callhulu.com,proxy
 host-suffix,castro.fm,proxy
 host-suffix,catchplay.com,proxy

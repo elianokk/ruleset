@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/12
-# Rule Count: 23
+# Updated: 2026/12/20
+# Rule Count: 24
 
 domain_set:
   - openai-api.arkoselabs.com
@@ -25,6 +25,7 @@ domain_suffix_set:
   - openai.com
   - openai.com.cdn.cloudflare.net
   - openai.org
+  - openaifoundation.org
   - openaimerge.com
   - searchgpt.com
   - sora.com

@@ -1,15 +1,13 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 557
+# Updated: 2026/12/20
+# Rule Count: 545
 
 host-suffix,17roco.com,direct
 host-suffix,97ting.com,direct
 host-suffix,acctdns.com,direct
 host-suffix,acctdns.net,direct
 host-suffix,acimg.cn,direct
-host-suffix,ad.weixin.qq.com,direct
-host-suffix,aegis.qq.com,direct
 host-suffix,aireads.cn,direct
 host-suffix,aitransfy.com,direct
 host-suffix,alloyteam.com,direct
@@ -106,7 +104,6 @@ host-suffix,dnsv5.com,direct
 host-suffix,doh.pub,direct
 host-suffix,dot.pub,direct
 host-suffix,dothework.cn,direct
-host-suffix,e.qq.com,direct
 host-suffix,ectencent.cn,direct
 host-suffix,ectencent.com.cn,direct
 host-suffix,edgeone.cool,direct
@@ -150,7 +147,6 @@ host-suffix,gcloudcstestonly.com,direct
 host-suffix,gclouddolphin.com,direct
 host-suffix,gcloudsdk.com,direct
 host-suffix,gcloudsvcs.com,direct
-host-suffix,gdt.qq.com,direct
 host-suffix,ggoplay.com,direct
 host-suffix,ggowan.com,direct
 host-suffix,gitdrone.cn,direct
@@ -161,7 +157,6 @@ host-suffix,goto-game.mobi,direct
 host-suffix,goto-game.net.cn,direct
 host-suffix,goto-game.org,direct
 host-suffix,gotolink.net,direct
-host-suffix,gouhuo.qq.com,direct
 host-suffix,govqcloud.com,direct
 host-suffix,gsadds.com,direct
 host-suffix,gtgres.com,direct
@@ -191,7 +186,6 @@ host-suffix,ispqcloud.com,direct
 host-suffix,itopsdk.com,direct
 host-suffix,ivweb.io,direct
 host-suffix,jrzk.net.cn,direct
-host-suffix,kg.qq.com,direct
 host-suffix,kgimg.com,direct
 host-suffix,kglink.cn,direct
 host-suffix,koowo.cn,direct
@@ -229,9 +223,7 @@ host-suffix,mszdld.cn,direct
 host-suffix,mszdld.com,direct
 host-suffix,mszdld.net,direct
 host-suffix,mting.info,direct
-host-suffix,music.qq.com,direct
 host-suffix,my-imcloud.com,direct
-host-suffix,my-qcloud.com,direct
 host-suffix,myapp.com,direct
 host-suffix,myelasticsearch.com,direct
 host-suffix,nagcloudcs.com,direct
@@ -254,7 +246,6 @@ host-suffix,pubghelper.com,direct
 host-suffix,pubgno1.cn,direct
 host-suffix,pubgtool.com,direct
 host-suffix,qcloud-edumall.com,direct
-host-suffix,qcloud.com,direct
 host-suffix,qcloud.la,direct
 host-suffix,qcloudapps.com,direct
 host-suffix,qcloudcdn.com,direct
@@ -285,6 +276,7 @@ host-suffix,qlivecdn.com,direct
 host-suffix,qlogo.cn,direct
 host-suffix,qpic.cn,direct
 host-suffix,qq.cn.com,direct
+host-suffix,qq.com,direct
 host-suffix,qq.com.cn,direct
 host-suffix,qq.design,direct
 host-suffix,qq.wang,direct
@@ -301,9 +293,7 @@ host-suffix,readnovel.com,direct
 host-suffix,realcybertron.com,direct
 host-suffix,rmwxgame.com,direct
 host-suffix,roblox.cn,direct
-host-suffix,roblox.qq.com,direct
 host-suffix,robloxdev.cn,direct
-host-suffix,roco.qq.com,direct
 host-suffix,rongshuxia.com,direct
 host-suffix,rtx.com.cn,direct
 host-suffix,rumt-zh.com,direct
@@ -436,7 +426,6 @@ host-suffix,tencentclb.com,direct
 host-suffix,tencentclb.com.cn,direct
 host-suffix,tencentcloud-aiot.com,direct
 host-suffix,tencentcloud.com,direct
-host-suffix,tencentcloudapi.com,direct
 host-suffix,tencentcloudclub.com,direct
 host-suffix,tencentcloudcr.com,direct
 host-suffix,tencentcloudmarket.com,direct
@@ -543,7 +532,6 @@ host-suffix,xs.cn,direct
 host-suffix,xs8.cn,direct
 host-suffix,xxsy.net,direct
 host-suffix,xxsypro.com,direct
-host-suffix,y.qq.com,direct
 host-suffix,yeyousg.com,direct
 host-suffix,yidianliulan.cn,direct
 host-suffix,yidianliulan.com,direct

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 396
+# Updated: 2026/12/20
+# Rule Count: 395
 
 DOMAIN,fbcdn-a.akamaihd.net
 DOMAIN-SUFFIX,aboutfacebook.com
@@ -362,7 +362,6 @@ DOMAIN-SUFFIX,httpwwwfacebook.com
 DOMAIN-SUFFIX,i.org
 DOMAIN-SUFFIX,internet.org
 DOMAIN-SUFFIX,klik.me
-DOMAIN-SUFFIX,liverail.com
 DOMAIN-SUFFIX,liverail.tv
 DOMAIN-SUFFIX,login-account.net
 DOMAIN-SUFFIX,m.me

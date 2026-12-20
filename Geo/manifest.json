@@ -3,17 +3,17 @@
   "resources": {
     "Country.mmdb": {
       "source": "Loyalsoldier/geoip",
-      "source_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/188fad39574a1f2b200f99810cba4b599821fec2/Country-without-asn.mmdb",
-      "version": "188fad39574a1f2b200f99810cba4b599821fec2",
-      "repository_commit": "188fad39574a1f2b200f99810cba4b599821fec2",
-      "sha256": "aa97ebc01b3cf53cffc12d1de222f6f6ddb699da209f64c573a105a7c9a22a6c",
-      "upstream_sha256": "aa97ebc01b3cf53cffc12d1de222f6f6ddb699da209f64c573a105a7c9a22a6c",
-      "size": 8435168,
+      "source_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/8ab0c3ed11e36face92230aebb10ef45c22c7df7/Country-without-asn.mmdb",
+      "version": "8ab0c3ed11e36face92230aebb10ef45c22c7df7",
+      "repository_commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7",
+      "sha256": "7b8ffce8e656ca9dbdce14829454b151bff9dc18e0d8a758a0e2688bbf04d052",
+      "upstream_sha256": "7b8ffce8e656ca9dbdce14829454b151bff9dc18e0d8a758a0e2688bbf04d052",
+      "size": 8452424,
       "validation": {
         "database_type": "GeoLite2-Country",
         "ip_version": 6,
-        "node_count": 1399682,
-        "build_epoch": 1797002314,
+        "node_count": 1402558,
+        "build_epoch": 1797466548,
         "samples": {
           "1.1.1.1": {
             "country": {
@@ -203,15 +203,15 @@
     },
     "GeoIP.dat": {
       "source": "Loyalsoldier/geoip",
-      "source_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/188fad39574a1f2b200f99810cba4b599821fec2/geoip.dat",
-      "version": "188fad39574a1f2b200f99810cba4b599821fec2",
-      "repository_commit": "188fad39574a1f2b200f99810cba4b599821fec2",
-      "sha256": "51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013",
-      "upstream_sha256": "51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013",
-      "size": 16644992,
+      "source_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/8ab0c3ed11e36face92230aebb10ef45c22c7df7/geoip.dat",
+      "version": "8ab0c3ed11e36face92230aebb10ef45c22c7df7",
+      "repository_commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7",
+      "sha256": "ccffaf79d3d76e0474ebdf5c9abc33cd6912f68a22898abddf32c8c063f0eeef",
+      "upstream_sha256": "ccffaf79d3d76e0474ebdf5c9abc33cd6912f68a22898abddf32c8c063f0eeef",
+      "size": 16694876,
       "validation": {
         "country_groups": 261,
-        "cidr_records": 1072705,
+        "cidr_records": 1075555,
         "china_group": true
       },
       "license": "Upstream data and component licenses apply; see NOTICE.md and Loyalsoldier/geoip",
@@ -221,41 +221,45 @@
     "GeoSite.dat": {
       "source": "repository rules with native attributes and selected Loyalsoldier groups",
       "source_url": "https://github.com/elianokk/ruleset",
-      "version": "aa1f95a85ec3d9b3",
+      "version": "fb1d8b190b0ce315",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
-        "tag": "202612152204",
-        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612152204/geosite.dat",
-        "sha256": "667ed5a15a2697a0202cd929505998cd735953a5e6d00cabce1fe687e5ea77c1"
+        "tag": "202612192203",
+        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat",
+        "sha256": "5432e15b638ea2a1166afe87ffe14deacec2ad221871a1a1aab2594da56bf28b"
       },
-      "v2fly_commit": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
+      "v2fly_commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
-      "sha256": "aa1f95a85ec3d9b3ca47cb834cd8a5c8cfb795e29b097eacb1576a306d6396b6",
-      "size": 4434501,
+      "sha256": "fb1d8b190b0ce3159cde2d0d2a906890faf23a22b4585bae4c9279dbbfe660ff",
+      "size": 4443305,
       "validation": {
-        "service_and_category_groups": 1631,
-        "client_groups": 1626,
-        "domain_records": 229753,
+        "service_and_category_groups": 1651,
+        "client_groups": 1646,
+        "domain_records": 230328,
         "native_attributes": {
-          "!cn": 114,
-          "ads": 3389,
-          "cn": 1310,
-          "telemetry": 1149
+          "!cn": 123,
+          "ads": 3549,
+          "cn": 1314,
+          "telemetry": 1183
         },
-        "tagged_children_restored": 2141,
+        "tagged_children_restored": 2277,
         "aliases": {
           "CN": "CHINA",
           "CATEGORY-ADS-ALL": "ADS",
           "CATEGORY-AI-!CN": "AI-INTL"
         },
         "imports": {
-          "GFW": 4470,
-          "GEOLOCATION-!CN": 27472
+          "GFW": 4474,
+          "GEOLOCATION-!CN": 26869
         }
-      }
+      },
+      "github_run_id": null,
+      "github_run_attempt": null,
+      "build_inventory_sha256": "d181218ff7d1c11c483fb8869008344706a9cadec1f8ea57959e76d56904666b",
+      "client_artifacts_sha256": "91ea2863cb4ddec40f8696cc89bf6bd50a4a1599dbd7fbd52329540d0caba8c5"
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
-  "run_id": "49758505773",
-  "run_attempt": "1"
+  "run_id": null,
+  "run_attempt": null
 }

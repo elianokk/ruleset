@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
+# Updated: 2026/12/19
 # Rule Count: 55
 
 domain_set:
@@ -34,6 +34,7 @@ domain_set:
   - metrics.21-school.ru
   - sb.scorecardresearch.com
   - ssl-google-analytics.l.google.com
+  - ssl.google-analytics.com
   - static.cognitivetracking.com
   - stats.avito.ru
   - stats.dahlmessenger.com
@@ -57,7 +58,6 @@ domain_suffix_set:
   - cloudflareinsights.com
   - collector.github.com
   - collector.xhamster.com
-  - google-analytics.com
   - metrics.duolingo.com
   - metrics.viqeo.tv
   - stats.music.xiaomi.com

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 289
+# Updated: 2026/12/20
+# Rule Count: 286
 
 domain_suffix_set:
   - acctdns.com
@@ -109,7 +109,6 @@ domain_suffix_set:
   - m9.run
   - ma.run
   - my-imcloud.com
-  - my-qcloud.com
   - myelasticsearch.com
   - onexmail.com
   - openapp.run
@@ -122,7 +121,6 @@ domain_suffix_set:
   - ovscdns.net
   - pn1waq.com
   - qcloud-edumall.com
-  - qcloud.com
   - qcloud.la
   - qcloudapps.com
   - qcloudcdn.com
@@ -231,7 +229,6 @@ domain_suffix_set:
   - tencentclb.com
   - tencentclb.com.cn
   - tencentcloud-aiot.com
-  - tencentcloudapi.com
   - tencentcloudclub.com
   - tencentcloudcr.com
   - tencentcloudmarket.com

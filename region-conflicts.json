@@ -1,12 +1,43 @@
 {
   "source": "https://static-file-global.353355.xyz/rules/cn-additional-list.txt",
-  "held_count": 60,
+  "held_count": 144,
   "conflicts": [
+    {
+      "domain": "alibabacloudsso.com",
+      "protected_rule": "alibabacloudsso.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "aliexpress-media.com",
+      "action": "held_outside_China-Native",
+      "reason": "known overseas service root"
+    },
+    {
+      "domain": "aliexpress.com",
+      "action": "held_outside_China-Native",
+      "reason": "known overseas service root"
+    },
     {
       "domain": "alipayplus.com",
       "protected_rule": "alipayplus.com",
       "protected_kind": "DOMAIN-SUFFIX",
       "action": "held_from_China-Native"
+    },
+    {
+      "domain": "aliyuncs.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "baidubce.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "bcebos.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
     },
     {
       "domain": "ccb.com",
@@ -21,8 +52,19 @@
       "action": "held_from_China-Native"
     },
     {
+      "domain": "didiglobal.com",
+      "action": "held_outside_China-Native",
+      "reason": "known overseas service root"
+    },
+    {
       "domain": "genshinimpact.com",
       "protected_rule": "genshinimpact.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "huaweicloud-dns.net",
+      "protected_rule": "huaweicloud-dns.net",
       "protected_kind": "DOMAIN-SUFFIX",
       "action": "held_from_China-Native"
     },
@@ -297,6 +339,346 @@
       "action": "held_from_China-Native"
     },
     {
+      "domain": "isvjcloud.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloud-cache.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloud-cache.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloud-cdn.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloud-live.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloud-oss.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloud.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudcache.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudcache.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudcs.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jclouddn.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jclouddns.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jclouddns.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudec.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudedge.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudedge.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudgslb.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudgslb.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudimg.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudimg.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudlb.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudlb.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudlive.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudlv.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudoss.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudresolve.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudresolve.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudss.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudstatic.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudstatic.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudvideo.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jcloudvideo.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcache.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcdn.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloud-api.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloud-api.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloud-elite.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloud-elive.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloud-livebuy.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloud-mail.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloud-openapi.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloud-oss.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloud.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudcache.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudcache.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudcdn.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudcdn.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudcs.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdclouddns.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdclouddns.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudedge.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudedge.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudlb.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudlb.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudlive.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudlive.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudresolve.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudresolve.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudsite.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudstatic.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudstatic.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudstatus.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudstatus.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudvideo.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudvideo.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdcloudwaf.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdgslb.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "jdgslb.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
       "domain": "joox.com",
       "protected_rule": "joox.com",
       "protected_kind": "DOMAIN-SUFFIX",
@@ -321,10 +703,31 @@
       "action": "held_from_China-Native"
     },
     {
+      "domain": "my-qcloud.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "myhuaweicloud.com",
+      "protected_rule": "ae-ad-1.myhuaweicloud.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "myqcloud.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
       "domain": "n0vadesktop.com",
       "protected_rule": "n0vadesktop.com",
       "protected_kind": "DOMAIN-SUFFIX",
       "action": "held_from_China-Native"
+    },
+    {
+      "domain": "qcloud.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
     },
     {
       "domain": "qq.com",
@@ -336,6 +739,29 @@
       "domain": "qtlglb.com",
       "protected_rule": "steam.eca.qtlglb.com",
       "protected_kind": "DOMAIN",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "tencentcloudapi.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "tencentcos.cn",
+      "protected_rule": "ap-bangkok.tencentcos.cn",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "tencentcos.com",
+      "protected_rule": "ap-bangkok.tencentcos.com",
+      "protected_kind": "DOMAIN-SUFFIX",
+      "action": "held_from_China-Native"
+    },
+    {
+      "domain": "tencentcos.com.cn",
+      "protected_rule": "ap-bangkok.tencentcos.com.cn",
+      "protected_kind": "DOMAIN-SUFFIX",
       "action": "held_from_China-Native"
     },
     {

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 289
+# Updated: 2026/12/20
+# Rule Count: 286
 
 host-suffix,acctdns.com,direct
 host-suffix,acctdns.net,direct
@@ -108,7 +108,6 @@ host-suffix,m6.run,direct
 host-suffix,m9.run,direct
 host-suffix,ma.run,direct
 host-suffix,my-imcloud.com,direct
-host-suffix,my-qcloud.com,direct
 host-suffix,myelasticsearch.com,direct
 host-suffix,onexmail.com,direct
 host-suffix,openapp.run,direct
@@ -121,7 +120,6 @@ host-suffix,ovscdns.com,direct
 host-suffix,ovscdns.net,direct
 host-suffix,pn1waq.com,direct
 host-suffix,qcloud-edumall.com,direct
-host-suffix,qcloud.com,direct
 host-suffix,qcloud.la,direct
 host-suffix,qcloudapps.com,direct
 host-suffix,qcloudcdn.com,direct
@@ -230,7 +228,6 @@ host-suffix,tencentclb.cn,direct
 host-suffix,tencentclb.com,direct
 host-suffix,tencentclb.com.cn,direct
 host-suffix,tencentcloud-aiot.com,direct
-host-suffix,tencentcloudapi.com,direct
 host-suffix,tencentcloudclub.com,direct
 host-suffix,tencentcloudcr.com,direct
 host-suffix,tencentcloudmarket.com,direct

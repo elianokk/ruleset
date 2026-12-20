@@ -1,10 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 832
+# Updated: 2026/12/20
+# Rule Count: 834
 
 domain_set:
   - aurora-customization-usw2.lithium.com
+  - client.wns.windows.com
   - e122475.dscg.akamaiedge.net
   - github-api.arkoselabs.com
   - github-cloud.s3.amazonaws.com
@@ -159,7 +160,6 @@ domain_suffix_set:
   - bingstatic.com
   - bingvisualsearch.com
   - bingworld.com
-  - bizographics.com
   - blazor.net
   - blueaggrestore.com
   - bluecloudprod.com
@@ -475,6 +475,7 @@ domain_suffix_set:
   - mymicrosoft.com
   - myoctocat.com
   - nextechafrica.net
+  - notify.windows.com
   - npm.community
   - npmjs.com
   - npmjs.org
@@ -625,6 +626,7 @@ domain_suffix_set:
   - windowsupdate.com
   - winhec.com
   - winhec.net
+  - wns.windows.com
   - xamarin.com
   - xbox
   - xbox.co

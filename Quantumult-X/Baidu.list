@@ -1,8 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 80
+# Updated: 2026/12/20
+# Rule Count: 87
 
+host-suffix,71.am,direct
+host-suffix,71edge.com,direct
 host-suffix,91.com,direct
 host-suffix,aipage.com,direct
 host-suffix,antpcdn.com,direct
@@ -15,7 +17,6 @@ host-suffix,baidu.cn,direct
 host-suffix,baidu.com,direct
 host-suffix,baidu.com.cn,direct
 host-suffix,baiduapp.com,direct
-host-suffix,baidubce.com,direct
 host-suffix,baidubcr.com,direct
 host-suffix,baiducontent.com,direct
 host-suffix,baidupcs.com,direct
@@ -28,7 +29,6 @@ host-suffix,baifubao.com,direct
 host-suffix,bce-cdn.cn,direct
 host-suffix,bce-cdn.com,direct
 host-suffix,bce-cdn.net,direct
-host-suffix,bcebos.com,direct
 host-suffix,bcelive.com,direct
 host-suffix,bdcloudapi.com,direct
 host-suffix,bdimg.com,direct
@@ -67,6 +67,8 @@ host-suffix,hao123.com,direct
 host-suffix,hao123img.com,direct
 host-suffix,hao222.com,direct
 host-suffix,haokan.com,direct
+host-suffix,iqiyi.com,direct
+host-suffix,iqiyipic.com,direct
 host-suffix,jomocdn.cn,direct
 host-suffix,jomocdn.net,direct
 host-suffix,jomodns.com,direct
@@ -75,7 +77,12 @@ host-suffix,jomoxc.com,direct
 host-suffix,mipcdn.com,direct
 host-suffix,nuomi.com,direct
 host-suffix,paydxm.com,direct
+host-suffix,pps.tv,direct
+host-suffix,ppsimg.com,direct
+host-suffix,qiyi.com,direct
+host-suffix,qiyipic.com,direct
 host-suffix,quyaoya.com,direct
+host-suffix,qy.net,direct
 host-suffix,shifen.com,direct
 host-suffix,smartapps.cn,direct
 host-suffix,tieba.com,direct

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 552
+# Updated: 2026/12/20
+# Rule Count: 551
 
 DOMAIN,fbcdn-a.akamaihd.net
 DOMAIN,hatch.ecto1.ai
@@ -459,7 +459,6 @@ DOMAIN-SUFFIX,internet.org
 DOMAIN-SUFFIX,intgram.com
 DOMAIN-SUFFIX,kingstagram.com
 DOMAIN-SUFFIX,klik.me
-DOMAIN-SUFFIX,liverail.com
 DOMAIN-SUFFIX,liverail.tv
 DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,lnstagram-help.com

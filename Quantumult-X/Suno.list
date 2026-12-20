@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
+# Updated: 2026/12/20
 # Rule Count: 2
 
-host,suno.ai,proxy
-host,suno.com,proxy
+host-suffix,suno.ai,proxy
+host-suffix,suno.com,proxy

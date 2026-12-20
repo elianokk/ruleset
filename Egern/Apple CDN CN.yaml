@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 37
+# Updated: 2026/12/20
+# Rule Count: 36
 
 domain_set:
   - a1.mzstatic.com
@@ -18,7 +18,6 @@ domain_set:
   - cdn-cn4.apple-mapkit.com
   - download.developer.apple.com
   - iosapps.itunes.apple.com
-  - ipcdn.apple.com
   - is1-ssl.mzstatic.com
   - is1.mzstatic.com
   - is2-ssl.mzstatic.com

@@ -265,6 +265,7 @@ DOMAIN-SUFFIX,dell.com.cn
 DOMAIN-SUFFIX,dellemc.com.cn
 DOMAIN-SUFFIX,dellmobile.cn
 DOMAIN-SUFFIX,delltechnologies.com.cn
+DOMAIN-SUFFIX,didiglobal.com
 DOMAIN-SUFFIX,dota2.com.cn
 DOMAIN-SUFFIX,dota2.wmsj.cn
 DOMAIN-SUFFIX,duolingo.cn
@@ -378,6 +379,7 @@ DOMAIN-SUFFIX,nikerunclub.cn
 DOMAIN-SUFFIX,nikerunclub.com.cn
 DOMAIN-SUFFIX,nikerunning.com.cn
 DOMAIN-SUFFIX,nikestore.cn
+DOMAIN-SUFFIX,notify.windows.com
 DOMAIN-SUFFIX,nvidia.cn
 DOMAIN-SUFFIX,nwcdcloud.cn
 DOMAIN-SUFFIX,nwcdcloud.com.cn
@@ -456,6 +458,7 @@ DOMAIN-SUFFIX,webex.com.cn
 DOMAIN-SUFFIX,windowsazure.cn
 DOMAIN-SUFFIX,windowsazurestatus.cn
 DOMAIN-SUFFIX,wmsjsteam.com
+DOMAIN-SUFFIX,wns.windows.com
 DOMAIN-SUFFIX,xboxlive.cn
 DOMAIN-SUFFIX,xn--bnq297cix3a.cn
 DOMAIN-SUFFIX,xn--czrs0t4phtr3a.cn

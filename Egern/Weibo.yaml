@@ -1,8 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 2
+# Updated: 2026/12/19
+# Rule Count: 4
 
 domain_suffix_set:
+  - sinaimg.cn
   - weibo.cn
+  - weibo.com
   - weibocdn.com

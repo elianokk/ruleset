@@ -76,6 +76,10 @@
       ],
       [
         "Apple",
+        "amp-api-edge.media.apple.com"
+      ],
+      [
+        "Apple",
         "amp-api-edge.music.apple.com"
       ],
       [
@@ -556,6 +560,10 @@
       ],
       [
         "Apple",
+        "sandbox.itunes.apple.com"
+      ],
+      [
+        "Apple",
         "se-edge.itunes.apple.com"
       ],
       [
@@ -845,6 +853,10 @@
       [
         "Dell",
         "platform.dell.com"
+      ],
+      [
+        "Disney",
+        "shanghaidisneyresort.com"
       ],
       [
         "Google",
@@ -1251,6 +1263,10 @@
         "www.recaptcha.net"
       ],
       [
+        "McDonalds",
+        "mcdchina.net"
+      ],
+      [
         "Microsoft",
         "aggresmart.com"
       ],
@@ -1564,7 +1580,7 @@
       ]
     ]
   },
-  "raw_records": 41549,
+  "raw_records": 41575,
   "parse_errors": [],
   "category_files_scanned": [
     "category-acg",
@@ -1690,8 +1706,8 @@
     "category-web-archive",
     "category-wiki-cn"
   ],
-  "source_tags": 1561,
-  "generated": 1621,
+  "source_tags": 1562,
+  "generated": 1641,
   "empty_no_facts": 22,
   "source_region_conflicts": [
     {
@@ -1853,45 +1869,6 @@
     {
       "side": "China-Native",
       "kind": "suffix",
-      "value": "myqcloud.com",
-      "conflicting_international": "ap-bangkok.myqcloud.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "qcloud",
-        "line": 71,
-        "raw": "myqcloud.com",
-        "label": "qcloud"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "weibo.com",
-      "conflicting_international": "hk.weibo.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "sina",
-        "line": 25,
-        "raw": "weibo.com",
-        "label": "sina"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
-      "value": "qq.com",
-      "conflicting_international": "wetv.qq.com",
-      "action": "held; no broadened or invented replacement",
-      "source": {
-        "source": "tencent",
-        "line": 26,
-        "raw": "qq.com",
-        "label": "tencent"
-      }
-    },
-    {
-      "side": "China-Native",
-      "kind": "suffix",
       "value": "cdn20.com",
       "conflicting_international": "licdn.cn.cdn20.com",
       "action": "held; no broadened or invented replacement",
@@ -1980,6 +1957,34 @@
         "line": 14,
         "raw": "full:status.alibabacloud.com @cn",
         "label": "alibabacloud"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "weibo.com",
+      "upstream_non_cn_scope": "hk.weibo.com",
+      "action": "retain reviewed mainland parent; overseas children must take precedence and pass overlap-policy checks",
+      "evidence": "https://ir.weibo.com/",
+      "source": {
+        "source": "sina",
+        "line": 25,
+        "raw": "weibo.com",
+        "label": "sina"
+      }
+    },
+    {
+      "side": "China-Native",
+      "kind": "suffix",
+      "value": "qq.com",
+      "upstream_non_cn_scope": "wetv.qq.com",
+      "action": "retain reviewed mainland parent; overseas children must take precedence and pass overlap-policy checks",
+      "evidence": "https://im.qq.com/",
+      "source": {
+        "source": "tencent",
+        "line": 26,
+        "raw": "qq.com",
+        "label": "tencent"
       }
     }
   ],
@@ -2702,13 +2707,13 @@
       "requested_name": "OpenAI",
       "output_name": "OpenAI",
       "status": "generated",
-      "upstream_records": 29,
-      "portable_rules": 28,
+      "upstream_records": 30,
+      "portable_rules": 29,
       "unsupported_records": 1,
       "unsupported_preview": [
         {
           "source": "openai",
-          "line": 23,
+          "line": 24,
           "kind": "regexp",
           "value": "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$",
           "raw": "regexp:^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
@@ -2880,8 +2885,8 @@
       "requested_name": "Lovable",
       "output_name": "Lovable",
       "status": "generated",
-      "upstream_records": 0,
-      "portable_rules": 2,
+      "upstream_records": 1,
+      "portable_rules": 3,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -2890,7 +2895,7 @@
       "requested_name": "Bolt.new",
       "output_name": "Bolt",
       "status": "generated",
-      "upstream_records": 0,
+      "upstream_records": 1,
       "portable_rules": 1,
       "unsupported_records": 0,
       "unsupported_preview": []
@@ -2900,8 +2905,8 @@
       "requested_name": "Vercel v0",
       "output_name": "Vercel v0",
       "status": "generated",
-      "upstream_records": 0,
-      "portable_rules": 2,
+      "upstream_records": 3,
+      "portable_rules": 4,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -3040,8 +3045,8 @@
       "requested_name": "Suno",
       "output_name": "Suno",
       "status": "generated",
-      "upstream_records": 0,
-      "portable_rules": 3,
+      "upstream_records": 2,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -7047,6 +7052,26 @@
       "unsupported_preview": []
     },
     {
+      "category": "E-commerce",
+      "requested_name": "AliExpress",
+      "output_name": "AliExpress",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
+      "category": "E-commerce",
+      "requested_name": "Lazada",
+      "output_name": "Lazada",
+      "status": "generated",
+      "upstream_records": 1,
+      "portable_rules": 1,
+      "unsupported_records": 0,
+      "unsupported_preview": []
+    },
+    {
       "category": "Games Intl",
       "requested_name": "HoYoverse",
       "output_name": "HoYoverse",
@@ -7821,8 +7846,8 @@
       "requested_name": "unnamed category members",
       "output_name": "Developer",
       "status": "unsupported-only",
-      "upstream_records": 136,
-      "portable_rules": 135,
+      "upstream_records": 137,
+      "portable_rules": 136,
       "unsupported_records": 1,
       "unsupported_preview": [
         {
@@ -9723,6 +9748,17 @@
       "discovery": "source-category member"
     },
     {
+      "category": "E-commerce",
+      "requested_name": "goqsystem",
+      "output_name": "Goqsystem",
+      "status": "generated",
+      "upstream_records": 2,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Developer",
       "requested_name": "grafanalabs",
       "output_name": "Grafanalabs",
@@ -10540,6 +10576,17 @@
       "status": "generated",
       "upstream_records": 10,
       "portable_rules": 10,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Finance",
+      "requested_name": "mastercard",
+      "output_name": "Mastercard",
+      "status": "generated",
+      "upstream_records": 178,
+      "portable_rules": 178,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -11777,6 +11824,17 @@
       "discovery": "source-category member"
     },
     {
+      "category": "Finance",
+      "requested_name": "softbank",
+      "output_name": "SoftBank Finance",
+      "status": "generated",
+      "upstream_records": 20,
+      "portable_rules": 20,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
       "category": "Media Intl",
       "requested_name": "sonemic",
       "output_name": "Sonemic",
@@ -12421,6 +12479,17 @@
       "status": "generated",
       "upstream_records": 6,
       "portable_rules": 6,
+      "unsupported_records": 0,
+      "unsupported_preview": [],
+      "discovery": "source-category member"
+    },
+    {
+      "category": "Finance",
+      "requested_name": "visa",
+      "output_name": "Visa",
+      "status": "generated",
+      "upstream_records": 151,
+      "portable_rules": 151,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -13212,7 +13281,7 @@
       "name": "Google AI",
       "source_tags": [],
       "upstream_records": 0,
-      "portable_rules": 52,
+      "portable_rules": 86,
       "unsupported_records": 0,
       "official_hosts": [
         {
@@ -13422,6 +13491,216 @@
         {
           "kind": "exact",
           "value": "us-west8-aiplatform.googleapis.com"
+        },
+        {
+          "kind": "exact",
+          "value": "lh5.googleusercontent.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "www.googleapis.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "ssl.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "fonts.googleapis.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "play.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "ogs.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "www.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true,
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "apis.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "jnn-pa.googleapis.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "waa-pa.clients6.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true,
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "i.ytimg.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true,
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "yt3.ggpht.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true,
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "lh3.googleusercontent.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "maps.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "lh3.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "ogads-pa.clients6.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "csp.withgoogle.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "www.googletagmanager.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "www.youtube.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true,
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "fonts.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "maps.googleapis.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "static.doubleclick.net",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "www.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "gemini.google.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "td.doubleclick.net",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "googleads.g.doubleclick.net",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "www.google-analytics.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "optimizationguide-pa.googleapis.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "encrypted-tbn0.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "encrypted-tbn1.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "encrypted-tbn2.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true,
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "encrypted-tbn3.gstatic.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "streetviewpixels-pa.googleapis.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
+        },
+        {
+          "kind": "exact",
+          "value": "content-autofill.googleapis.com",
+          "evidence_url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
+          "allow_when_blocking": true
         }
       ],
       "evidence_url": "https://aiplatform.googleapis.com/$discovery/rest?version=v1"
@@ -13431,12 +13710,18 @@
       "name": "Google Account",
       "source_tags": [],
       "upstream_records": 0,
-      "portable_rules": 1,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "official_hosts": [
         {
           "kind": "suffix",
           "value": "accounts.google.com"
+        },
+        {
+          "kind": "exact",
+          "value": "accounts.youtube.com",
+          "preserve_in_brand": true,
+          "evidence_url": "https://support.google.com/work/android/answer/10513641?hl=en"
         }
       ],
       "evidence_url": "https://support.google.com/a/answer/2589954?hl=en"
@@ -14100,6 +14385,91 @@
       "unsupported_records": 0,
       "official_hosts": [],
       "evidence_url": "https://www.miniusa.com/"
+    },
+    {
+      "brand": "Microsoft",
+      "name": "Windows Push Notifications",
+      "source_tags": [],
+      "upstream_records": 0,
+      "portable_rules": 3,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "suffix",
+          "value": "wns.windows.com"
+        },
+        {
+          "kind": "suffix",
+          "value": "notify.windows.com"
+        },
+        {
+          "kind": "exact",
+          "value": "client.wns.windows.com",
+          "evidence_url": "https://learn.microsoft.com/en-us/windows/apps/develop/notifications/push-notifications/firewall-allowlist-config",
+          "preserve_in_brand": true
+        }
+      ],
+      "evidence_url": "https://learn.microsoft.com/en-us/windows/apps/develop/notifications/push-notifications/firewall-allowlist-config"
+    },
+    {
+      "brand": "Google",
+      "name": "Blogspot",
+      "source_tags": [
+        "blogspot"
+      ],
+      "upstream_records": 76,
+      "portable_rules": 76,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": "https://www.blogger.com/"
+    },
+    {
+      "brand": "Google",
+      "name": "Google Registry",
+      "source_tags": [
+        "google-registry"
+      ],
+      "upstream_records": 13,
+      "portable_rules": 13,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": "https://www.registry.google/"
+    },
+    {
+      "brand": "Google",
+      "name": "Open Source Insights",
+      "source_tags": [
+        "opensourceinsights"
+      ],
+      "upstream_records": 4,
+      "portable_rules": 4,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": "https://deps.dev/"
+    },
+    {
+      "brand": "Apple",
+      "name": "AppleUpdate",
+      "source_tags": [
+        "apple-update"
+      ],
+      "upstream_records": 21,
+      "portable_rules": 21,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": "https://support.apple.com/en-us/101555"
+    },
+    {
+      "brand": "Amazon",
+      "name": "Whole Foods Market",
+      "source_tags": [
+        "wholefoodsmarket"
+      ],
+      "upstream_records": 7,
+      "portable_rules": 7,
+      "unsupported_records": 0,
+      "official_hosts": [],
+      "evidence_url": "https://www.wholefoodsmarket.com/"
     }
   ],
   "category_sources": {
@@ -14107,8 +14477,8 @@
       "source_files": [
         "category-ai-!cn"
       ],
-      "source_records": 240,
-      "inline_rules": 63,
+      "source_records": 250,
+      "inline_rules": 72,
       "named_service_files": 23
     },
     "Games Intl": {
@@ -14167,17 +14537,17 @@
       "source_files": [
         "category-dev"
       ],
-      "source_records": 670,
-      "inline_rules": 168,
-      "named_service_files": 80
+      "source_records": 703,
+      "inline_rules": 169,
+      "named_service_files": 81
     },
     "E-commerce": {
       "source_files": [
         "category-ecommerce"
       ],
-      "source_records": 1202,
+      "source_records": 1204,
       "inline_rules": 27,
-      "named_service_files": 42
+      "named_service_files": 43
     },
     "Academic": {
       "source_files": [
@@ -14223,8 +14593,8 @@
       "source_files": [
         "category-ip-geo-detect"
       ],
-      "source_records": 1649,
-      "inline_rules": 1613,
+      "source_records": 1650,
+      "inline_rules": 1614,
       "named_service_files": 2
     },
     "Remote Control": {
@@ -14295,9 +14665,9 @@
       "source_files": [
         "category-finance"
       ],
-      "source_records": 655,
-      "inline_rules": 395,
-      "named_service_files": 14
+      "source_records": 1237,
+      "inline_rules": 957,
+      "named_service_files": 18
     },
     "Antivirus": {
       "source_files": [
@@ -14630,6 +15000,82 @@
     },
     {
       "category": "AI Intl",
+      "name": "GitHub Copilot",
+      "kind": "exact",
+      "value": "api.githubcopilot.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "api.githubcopilot.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "GitHub Copilot",
+      "kind": "exact",
+      "value": "copilot-proxy.githubusercontent.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "copilot-proxy.githubusercontent.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "GitHub Copilot",
+      "kind": "exact",
+      "value": "copilot-telemetry-service.githubusercontent.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "copilot-telemetry-service.githubusercontent.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "GitHub Copilot",
+      "kind": "exact",
+      "value": "copilot-telemetry.githubusercontent.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "copilot-telemetry.githubusercontent.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "GitHub Copilot",
+      "kind": "exact",
+      "value": "copilot-workspace.githubnext.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "copilot-workspace.githubnext.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "GitHub Copilot",
+      "kind": "suffix",
+      "value": "githubcopilot.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "githubcopilot.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Google AI",
+      "kind": "exact",
+      "value": "ai.google",
+      "evidence_url": "https://ai.google/",
+      "decision": "Google AI 官网，仅匹配此主机。",
+      "normalized_value": "ai.google",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
       "name": "Google AI",
       "kind": "exact",
       "value": "ai.google.dev",
@@ -14703,6 +15149,16 @@
       "source_file": "caller-pasted-list-2026-12-13.txt",
       "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
       "normalized_value": "alkalimakersuite-pa.clients6.google.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Google AI",
+      "kind": "exact",
+      "value": "alkalimakersuiteapplets.pa.clients6.google.com",
+      "evidence_url": "https://aistudio.google.com/welcome",
+      "decision": "Google AI Studio 页面列出的应用服务接口，仅匹配此主机。",
+      "normalized_value": "alkalimakersuiteapplets.pa.clients6.google.com",
       "status": "merged-additively"
     },
     {
@@ -14837,6 +15293,16 @@
       "source_file": "caller-pasted-list-2026-12-13.txt",
       "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
       "normalized_value": "geller-pa.googleapis.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "AI Intl",
+      "name": "Google AI",
+      "kind": "exact",
+      "value": "gemini.app.google",
+      "evidence_url": "https://gemini.google.com/",
+      "decision": "Gemini 官网列出的应用入口，仅匹配此主机。",
+      "normalized_value": "gemini.app.google",
       "status": "merged-additively"
     },
     {
@@ -15090,72 +15556,6 @@
       "source_file": "caller-pasted-list-2026-12-13.txt",
       "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
       "normalized_value": "stitch.withgoogle.com",
-      "status": "merged-additively"
-    },
-    {
-      "category": "AI Intl",
-      "name": "GitHub Copilot",
-      "kind": "exact",
-      "value": "api.githubcopilot.com",
-      "repository": "caller-supplied",
-      "source_file": "caller-pasted-list-2026-12-13.txt",
-      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
-      "normalized_value": "api.githubcopilot.com",
-      "status": "merged-additively"
-    },
-    {
-      "category": "AI Intl",
-      "name": "GitHub Copilot",
-      "kind": "exact",
-      "value": "copilot-proxy.githubusercontent.com",
-      "repository": "caller-supplied",
-      "source_file": "caller-pasted-list-2026-12-13.txt",
-      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
-      "normalized_value": "copilot-proxy.githubusercontent.com",
-      "status": "merged-additively"
-    },
-    {
-      "category": "AI Intl",
-      "name": "GitHub Copilot",
-      "kind": "exact",
-      "value": "copilot-telemetry-service.githubusercontent.com",
-      "repository": "caller-supplied",
-      "source_file": "caller-pasted-list-2026-12-13.txt",
-      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
-      "normalized_value": "copilot-telemetry-service.githubusercontent.com",
-      "status": "merged-additively"
-    },
-    {
-      "category": "AI Intl",
-      "name": "GitHub Copilot",
-      "kind": "exact",
-      "value": "copilot-telemetry.githubusercontent.com",
-      "repository": "caller-supplied",
-      "source_file": "caller-pasted-list-2026-12-13.txt",
-      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
-      "normalized_value": "copilot-telemetry.githubusercontent.com",
-      "status": "merged-additively"
-    },
-    {
-      "category": "AI Intl",
-      "name": "GitHub Copilot",
-      "kind": "exact",
-      "value": "copilot-workspace.githubnext.com",
-      "repository": "caller-supplied",
-      "source_file": "caller-pasted-list-2026-12-13.txt",
-      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
-      "normalized_value": "copilot-workspace.githubnext.com",
-      "status": "merged-additively"
-    },
-    {
-      "category": "AI Intl",
-      "name": "GitHub Copilot",
-      "kind": "suffix",
-      "value": "githubcopilot.com",
-      "repository": "caller-supplied",
-      "source_file": "caller-pasted-list-2026-12-13.txt",
-      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
-      "normalized_value": "githubcopilot.com",
       "status": "merged-additively"
     },
     {
@@ -15855,6 +16255,48 @@
     },
     {
       "category": "Banks",
+      "name": "CCB Intl",
+      "kind": "suffix",
+      "value": "ccbintl.com.hk",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/ccb",
+      "source_line": 11,
+      "evidence_url": "https://www.ccbintl.com.hk/",
+      "decision": "Official regional financial entity entry; kept separate from the mainland or neighboring regional bank rule.",
+      "normalized_value": "ccbintl.com.hk",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Banks",
+      "name": "CITIC Securities Intl",
+      "kind": "suffix",
+      "value": "citics.com.hk",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/citic",
+      "source_line": 15,
+      "evidence_url": "https://www.citics.com.hk/",
+      "decision": "Official regional financial entity entry; kept separate from the mainland or neighboring regional bank rule.",
+      "normalized_value": "citics.com.hk",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Banks",
+      "name": "CMB International",
+      "kind": "suffix",
+      "value": "cmbi.com.hk",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/cmb",
+      "source_line": 10,
+      "evidence_url": "https://www.cmbi.com.hk/",
+      "decision": "Official regional financial entity entry; kept separate from the mainland or neighboring regional bank rule.",
+      "normalized_value": "cmbi.com.hk",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Banks",
       "name": "Lunar Bank",
       "kind": "suffix",
       "value": "lunar.app",
@@ -15998,17 +16440,6 @@
     },
     {
       "category": "Crypto",
-      "name": "Bitget",
-      "kind": "suffix",
-      "value": "bitkeep.com",
-      "repository": "caller-supplied",
-      "source_file": "caller-pasted-list-2026-12-13.txt",
-      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
-      "normalized_value": "bitkeep.com",
-      "status": "merged-additively"
-    },
-    {
-      "category": "Crypto",
       "name": "BitMart",
       "kind": "suffix",
       "value": "bitmart.com",
@@ -16016,6 +16447,17 @@
       "source_file": "caller-pasted-list-2026-12-13.txt",
       "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
       "normalized_value": "bitmart.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Crypto",
+      "name": "Bitget",
+      "kind": "suffix",
+      "value": "bitkeep.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "bitkeep.com",
       "status": "merged-additively"
     },
     {
@@ -16537,17 +16979,6 @@
     },
     {
       "category": "Finance Intl",
-      "name": "eToro",
-      "kind": "suffix",
-      "value": "etoro.com",
-      "repository": "caller-supplied",
-      "source_file": "caller-pasted-list-2026-12-13.txt",
-      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
-      "normalized_value": "etoro.com",
-      "status": "merged-additively"
-    },
-    {
-      "category": "Finance Intl",
       "name": "Fidelity UK",
       "kind": "suffix",
       "value": "fidelity.co.uk",
@@ -16910,6 +17341,17 @@
       "status": "merged-additively"
     },
     {
+      "category": "Finance Intl",
+      "name": "eToro",
+      "kind": "suffix",
+      "value": "etoro.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "etoro.com",
+      "status": "merged-additively"
+    },
+    {
       "category": "Payments Intl",
       "name": "Ace Money Transfer",
       "kind": "suffix",
@@ -17230,17 +17672,6 @@
     },
     {
       "category": "Payments Intl",
-      "name": "Sendwave",
-      "kind": "suffix",
-      "value": "sendwave.com",
-      "repository": "caller-supplied",
-      "source_file": "caller-pasted-list-2026-12-13.txt",
-      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
-      "normalized_value": "sendwave.com",
-      "status": "merged-additively"
-    },
-    {
-      "category": "Payments Intl",
       "name": "SeQura",
       "kind": "suffix",
       "value": "sequra.com",
@@ -17248,6 +17679,17 @@
       "source_file": "caller-pasted-list-2026-12-13.txt",
       "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
       "normalized_value": "sequra.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Payments Intl",
+      "name": "Sendwave",
+      "kind": "suffix",
+      "value": "sendwave.com",
+      "repository": "caller-supplied",
+      "source_file": "caller-pasted-list-2026-12-13.txt",
+      "decision": "Added from the caller-provided rule list; original exact/suffix scope preserved.",
+      "normalized_value": "sendwave.com",
       "status": "merged-additively"
     },
     {
@@ -17471,37 +17913,1631 @@
       "status": "merged-additively"
     },
     {
-      "category": "AI Intl",
-      "name": "Google AI",
-      "kind": "exact",
-      "value": "ai.google",
-      "evidence_url": "https://ai.google/",
-      "decision": "Google AI 官网，仅匹配此主机。",
-      "normalized_value": "ai.google",
+      "category": "Standalone",
+      "name": "Alibaba Cloud Intl",
+      "kind": "suffix",
+      "value": "alibabacloud.co.in",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/alibabacloud",
+      "source_line": 1,
+      "evidence_url": "https://www.alibabacloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "alibabacloud.co.in",
       "status": "merged-additively"
     },
     {
-      "category": "AI Intl",
-      "name": "Google AI",
-      "kind": "exact",
-      "value": "gemini.app.google",
-      "evidence_url": "https://gemini.google.com/",
-      "decision": "Gemini 官网列出的应用入口，仅匹配此主机。",
-      "normalized_value": "gemini.app.google",
+      "category": "Standalone",
+      "name": "Alibaba Cloud Intl",
+      "kind": "suffix",
+      "value": "alibabacloud.com.au",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/alibabacloud",
+      "source_line": 3,
+      "evidence_url": "https://www.alibabacloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "alibabacloud.com.au",
       "status": "merged-additively"
     },
     {
-      "category": "AI Intl",
-      "name": "Google AI",
-      "kind": "exact",
-      "value": "alkalimakersuiteapplets.pa.clients6.google.com",
-      "evidence_url": "https://aistudio.google.com/welcome",
-      "decision": "Google AI Studio 页面列出的应用服务接口，仅匹配此主机。",
-      "normalized_value": "alkalimakersuiteapplets.pa.clients6.google.com",
+      "category": "Standalone",
+      "name": "Alibaba Cloud Intl",
+      "kind": "suffix",
+      "value": "alibabacloud.com.hk",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/alibabacloud",
+      "source_line": 4,
+      "evidence_url": "https://www.alibabacloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "alibabacloud.com.hk",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Alibaba Cloud Intl",
+      "kind": "suffix",
+      "value": "alibabacloud.com.my",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/alibabacloud",
+      "source_line": 5,
+      "evidence_url": "https://www.alibabacloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "alibabacloud.com.my",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Alibaba Cloud Intl",
+      "kind": "suffix",
+      "value": "alibabacloud.com.sg",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/alibabacloud",
+      "source_line": 6,
+      "evidence_url": "https://www.alibabacloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "alibabacloud.com.sg",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Alibaba Cloud Intl",
+      "kind": "suffix",
+      "value": "alibabacloud.com.tw",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/alibabacloud",
+      "source_line": 7,
+      "evidence_url": "https://www.alibabacloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "alibabacloud.com.tw",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Alibaba Cloud Intl",
+      "kind": "suffix",
+      "value": "alibabacloudsso.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/alibabacloud",
+      "source_line": 8,
+      "evidence_url": "https://www.alibabacloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "alibabacloudsso.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Alibaba Cloud Intl",
+      "kind": "suffix",
+      "value": "alicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/alibabacloud",
+      "source_line": 9,
+      "evidence_url": "https://www.alibabacloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "alicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "ae-ad-1.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 99,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ae-ad-1.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "af-east-201.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 100,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "af-east-201.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "af-north-1.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 101,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "af-north-1.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "af-south-1.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 102,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "af-south-1.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "af-west-202.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 103,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "af-west-202.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-northeast-201.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 104,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-northeast-201.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-southeast-1.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 105,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-southeast-1.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-southeast-2.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 106,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-southeast-2.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-southeast-201.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 107,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-southeast-201.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-southeast-202.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 108,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-southeast-202.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-southeast-203.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 109,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-southeast-203.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-southeast-3.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 110,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-southeast-3.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-southeast-4.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 111,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-southeast-4.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-southeast-5.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 112,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-southeast-5.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "as-south-0.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 113,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "as-south-0.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "as-south-201.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 114,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "as-south-201.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "as-south-205.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 115,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "as-south-205.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "as-south-207.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 116,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "as-south-207.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "ca-east-201.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 117,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ca-east-201.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "eu-central-201.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 118,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "eu-central-201.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "eu-central-202.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 119,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "eu-central-202.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "eu-north-201.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 120,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "eu-north-201.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "eu-west-0.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 121,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "eu-west-0.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "eu-west-1.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 122,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "eu-west-1.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "eu-west-101.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 123,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "eu-west-101.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "eu-west-201.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 124,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "eu-west-201.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "huaweicloud-dns.net",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 14,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "huaweicloud-dns.net",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "huaweicloud-dns.org",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 15,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "huaweicloud-dns.org",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "la-north-2.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 125,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "la-north-2.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "la-north-205.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 126,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "la-north-205.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "la-south-2.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 127,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "la-south-2.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "me-east-1.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 128,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "me-east-1.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "me-east-205.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 129,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "me-east-205.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "me-east-208.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 130,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "me-east-208.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "me-east-209.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 131,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "me-east-209.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "my-kualalumpur-1.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 132,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "my-kualalumpur-1.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "na-east-0.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 133,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "na-east-0.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "na-mexico-1.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 134,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "na-mexico-1.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "ru-moscow-1.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 135,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ru-moscow-1.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "ru-northwest-2.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 136,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ru-northwest-2.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "ru-northwest-201.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 137,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ru-northwest-201.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "sa-brazil-1.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 138,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "sa-brazil-1.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "tr-west-1.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 139,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "tr-west-1.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Huawei Cloud Intl",
+      "kind": "suffix",
+      "value": "us-east-1.myhuaweicloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/huaweicloud",
+      "source_line": 140,
+      "evidence_url": "https://www.huaweicloud.com/intl/en-us/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "us-east-1.myhuaweicloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-bangkok.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 279,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-bangkok.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-bangkok.tencentcos.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 325,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-bangkok.tencentcos.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-bangkok.tencentcos.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 326,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-bangkok.tencentcos.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-bangkok.tencentcos.com.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 327,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-bangkok.tencentcos.com.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-hongkong.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 274,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-hongkong.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-hongkong.tencentcos.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 300,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-hongkong.tencentcos.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-hongkong.tencentcos.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 301,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-hongkong.tencentcos.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-hongkong.tencentcos.com.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 302,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-hongkong.tencentcos.com.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-jakarta.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 277,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-jakarta.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-jakarta.tencentcos.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 315,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-jakarta.tencentcos.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-jakarta.tencentcos.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 316,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-jakarta.tencentcos.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-jakarta.tencentcos.com.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 317,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-jakarta.tencentcos.com.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-mumbai.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 276,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-mumbai.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-mumbai.tencentcos.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 310,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-mumbai.tencentcos.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-mumbai.tencentcos.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 311,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-mumbai.tencentcos.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-mumbai.tencentcos.com.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 312,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-mumbai.tencentcos.com.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-seoul.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 278,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-seoul.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-seoul.tencentcos.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 320,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-seoul.tencentcos.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-seoul.tencentcos.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 321,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-seoul.tencentcos.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-seoul.tencentcos.com.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 322,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-seoul.tencentcos.com.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-singapore.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 275,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-singapore.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-singapore.tencentcos.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 305,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-singapore.tencentcos.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-singapore.tencentcos.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 306,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-singapore.tencentcos.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-singapore.tencentcos.com.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 307,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-singapore.tencentcos.com.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-tokyo.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 280,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-tokyo.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-tokyo.tencentcos.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 330,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-tokyo.tencentcos.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-tokyo.tencentcos.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 331,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-tokyo.tencentcos.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ap-tokyo.tencentcos.com.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 332,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ap-tokyo.tencentcos.com.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ca.file.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 383,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ca.file.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "cosca.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 372,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "cosca.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "cosger.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 373,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "cosger.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "coshk.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 370,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "coshk.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "cossgp.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 371,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "cossgp.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "eu-frankfurt.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 285,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "eu-frankfurt.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "eu-frankfurt.tencentcos.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 355,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "eu-frankfurt.tencentcos.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "eu-frankfurt.tencentcos.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 356,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "eu-frankfurt.tencentcos.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "eu-frankfurt.tencentcos.com.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 357,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "eu-frankfurt.tencentcos.com.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "eu-moscow.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 286,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "eu-moscow.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "eu-moscow.tencentcos.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 360,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "eu-moscow.tencentcos.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "eu-moscow.tencentcos.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 361,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "eu-moscow.tencentcos.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "eu-moscow.tencentcos.com.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 362,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "eu-moscow.tencentcos.com.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "ger.file.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 384,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "ger.file.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "hk.file.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 381,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "hk.file.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "intltencentcos.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 63,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "intltencentcos.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "na-ashburn.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 282,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "na-ashburn.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "na-ashburn.tencentcos.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 340,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "na-ashburn.tencentcos.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "na-ashburn.tencentcos.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 341,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "na-ashburn.tencentcos.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "na-ashburn.tencentcos.com.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 342,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "na-ashburn.tencentcos.com.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "na-siliconvalley.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 281,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "na-siliconvalley.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "na-siliconvalley.tencentcos.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 335,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "na-siliconvalley.tencentcos.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "na-siliconvalley.tencentcos.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 336,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "na-siliconvalley.tencentcos.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "na-siliconvalley.tencentcos.com.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 337,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "na-siliconvalley.tencentcos.com.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "na-toronto.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 283,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "na-toronto.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "na-toronto.tencentcos.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 345,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "na-toronto.tencentcos.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "na-toronto.tencentcos.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 346,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "na-toronto.tencentcos.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "na-toronto.tencentcos.com.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 347,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "na-toronto.tencentcos.com.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "rumt-sg.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 405,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "rumt-sg.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "rumt-us.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 406,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "rumt-us.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "sa-saopaulo.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 284,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "sa-saopaulo.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "sa-saopaulo.tencentcos.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 350,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "sa-saopaulo.tencentcos.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "sa-saopaulo.tencentcos.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 351,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "sa-saopaulo.tencentcos.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "sa-saopaulo.tencentcos.com.cn",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 352,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "sa-saopaulo.tencentcos.com.cn",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Standalone",
+      "name": "Tencent Cloud Intl",
+      "kind": "suffix",
+      "value": "sgp.file.myqcloud.com",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/qcloud",
+      "source_line": 382,
+      "evidence_url": "https://www.tencentcloud.com/",
+      "decision": "Official upstream record retained as a narrow service or regional entry; shared parent namespaces remain excluded.",
+      "normalized_value": "sgp.file.myqcloud.com",
+      "status": "merged-additively"
+    },
+    {
+      "category": "Banks",
+      "name": "China Securities Intl",
+      "kind": "suffix",
+      "value": "csci.hk",
+      "repository": "v2fly/domain-list-community",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "source_file": ".ruleset/cache/v2fly/data/citic",
+      "source_line": 20,
+      "evidence_url": "https://www.csci.hk/",
+      "decision": "Official China Securities (International) site; kept separate from CITIC Securities Intl and CITIC Bank because csci.hk is a distinct securities group entry.",
+      "normalized_value": "csci.hk",
       "status": "merged-additively"
     }
   ],
-  "source_disposition_count": 1561,
+  "source_disposition_count": 1562,
   "brand_bundles": [
     {
       "name": "Google",
@@ -17509,6 +19545,7 @@
       "source_records": 1051,
       "product_rules": [
         "Android",
+        "Blogspot",
         "Dart",
         "Fastlane",
         "Firebase",
@@ -17525,10 +19562,12 @@
         "Google News",
         "Google Pay Wallet",
         "Google Play",
+        "Google Registry",
         "Google Scholar",
         "Google Search",
         "Google Trust Services",
         "Kaggle",
+        "Open Source Insights",
         "Polymer",
         "V8",
         "YouTube",
@@ -17538,7 +19577,7 @@
     {
       "name": "Apple",
       "source_tag": "apple",
-      "source_records": 1703,
+      "source_records": 1705,
       "product_rules": [
         "APNs",
         "App Store",
@@ -17582,7 +19621,8 @@
         "Imdb",
         "Kindle",
         "Prime Video",
-        "Twitch"
+        "Twitch",
+        "Whole Foods Market"
       ]
     },
     {
@@ -17607,6 +19647,7 @@
         "Mojang",
         "Npmjs",
         "OneDrive",
+        "Windows Push Notifications",
         "Windows Update CN",
         "Xbox"
       ]
@@ -18053,6 +20094,31 @@
       "source_tag": "zendesk",
       "source_records": 0,
       "product_rules": []
+    },
+    {
+      "name": "Disney",
+      "source_tag": "disney",
+      "source_records": 228,
+      "product_rules": [
+        "Disney CN",
+        "Disney Plus"
+      ]
+    },
+    {
+      "name": "McDonalds",
+      "source_tag": "mcdonalds",
+      "source_records": 43,
+      "product_rules": [
+        "McDonalds CN"
+      ]
+    },
+    {
+      "name": "Starbucks",
+      "source_tag": "starbucks",
+      "source_records": 67,
+      "product_rules": [
+        "Starbucks CN"
+      ]
     }
   ],
   "category_member_build_failures": [],

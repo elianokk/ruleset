@@ -4,6 +4,7 @@
     {
       "domain": [
         "aurora-customization-usw2.lithium.com",
+        "client.wns.windows.com",
         "e122475.dscg.akamaiedge.net",
         "github-api.arkoselabs.com",
         "github-cloud.s3.amazonaws.com",
@@ -158,7 +159,6 @@
         "bingstatic.com",
         "bingvisualsearch.com",
         "bingworld.com",
-        "bizographics.com",
         "blazor.net",
         "blueaggrestore.com",
         "bluecloudprod.com",
@@ -474,6 +474,7 @@
         "mymicrosoft.com",
         "myoctocat.com",
         "nextechafrica.net",
+        "notify.windows.com",
         "npm.community",
         "npmjs.com",
         "npmjs.org",
@@ -624,6 +625,7 @@
         "windowsupdate.com",
         "winhec.com",
         "winhec.net",
+        "wns.windows.com",
         "xamarin.com",
         "xbox",
         "xbox.co",

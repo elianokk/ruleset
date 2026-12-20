@@ -1,9 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 832
+# Updated: 2026/12/20
+# Rule Count: 834
 
 DOMAIN,aurora-customization-usw2.lithium.com
+DOMAIN,client.wns.windows.com
 DOMAIN,e122475.dscg.akamaiedge.net
 DOMAIN,github-api.arkoselabs.com
 DOMAIN,github-cloud.s3.amazonaws.com
@@ -156,7 +157,6 @@ DOMAIN-SUFFIX,bingsandbox.com
 DOMAIN-SUFFIX,bingstatic.com
 DOMAIN-SUFFIX,bingvisualsearch.com
 DOMAIN-SUFFIX,bingworld.com
-DOMAIN-SUFFIX,bizographics.com
 DOMAIN-SUFFIX,blazor.net
 DOMAIN-SUFFIX,blueaggrestore.com
 DOMAIN-SUFFIX,bluecloudprod.com
@@ -472,6 +472,7 @@ DOMAIN-SUFFIX,msunlimitedcloudsummit.com
 DOMAIN-SUFFIX,mymicrosoft.com
 DOMAIN-SUFFIX,myoctocat.com
 DOMAIN-SUFFIX,nextechafrica.net
+DOMAIN-SUFFIX,notify.windows.com
 DOMAIN-SUFFIX,npm.community
 DOMAIN-SUFFIX,npmjs.com
 DOMAIN-SUFFIX,npmjs.org
@@ -622,6 +623,7 @@ DOMAIN-SUFFIX,windowssearch.com
 DOMAIN-SUFFIX,windowsupdate.com
 DOMAIN-SUFFIX,winhec.com
 DOMAIN-SUFFIX,winhec.net
+DOMAIN-SUFFIX,wns.windows.com
 DOMAIN-SUFFIX,xamarin.com
 DOMAIN-SUFFIX,xbox
 DOMAIN-SUFFIX,xbox.co

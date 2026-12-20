@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 703
+# Updated: 2026/12/20
+# Rule Count: 707
 
 domain_set:
   - abnamro.com
@@ -231,6 +231,7 @@ domain_suffix_set:
   - cbbank.com.mm
   - cbi.ir
   - cbm.com.mm
+  - ccbintl.com.hk
   - ccbseoul.com
   - cdn-tinkoff.ru
   - centraluniversity.ru
@@ -245,6 +246,8 @@ domain_suffix_set:
   - cibank.ru
   - cifra-bank.ru
   - citibank.co.jp
+  - citics.com.hk
+  - cmbi.com.hk
   - cmbwinglungbank.com
   - cmrbank.ru
   - cncbinternational.com
@@ -255,6 +258,7 @@ domain_suffix_set:
   - credit-zenit.ru
   - crediteurope.ru
   - creditural.ru
+  - csci.hk
   - cu.ru
   - custody.ru
   - daiichibank.co.jp

@@ -2,33 +2,39 @@
 
 [返回首页](../README.md) · [构建流程](PIPELINE.md) · [逐项结果](../.ruleset/quality-report.json)
 
-本次核对 8 款客户端的 1,626 份订阅。62 个品牌涵盖登记的 138 项关联产品和区域细则。检查范围包括域名、IPv4 和 IPv6 网段。
+本次核对 8 款客户端的 1,646 份订阅。65 个品牌涵盖登记的 147 项关联产品和区域细则。检查范围包括域名、IPv4 和 IPv6 网段。
 
 ## 哪条规则先匹配
 
-八类汇总之间有 20 处域名重叠，与两份直连规则另有 40 处重叠。下表按[订阅示例](../Quantumult-X/订阅示例.conf)中启用的顺序核对。示例用 `China` 覆盖 `China-Native`。
+八类汇总之间有 23 处域名重叠，与两份直连规则另有 28 处重叠。下表按[订阅示例](../Quantumult-X/订阅示例.conf)中启用的顺序核对。示例用 `China` 覆盖 `China-Native`。
 
 | 订阅 | 同时匹配 | 优先匹配 | 重叠数 |
 | :--- | :--- | :--- | ---: |
-| AI Intl | China-Native | AI Intl | 37 |
+| AI Intl | China-Native | AI Intl | 15 |
+| AI Intl | Foreign Direct | AI Intl | 2 |
+| AI Intl | Media Intl | AI Intl | 3 |
 | AI Intl | Social Intl | AI Intl | 5 |
 | Banks | China-Native | Banks | 1 |
 | Games Intl | Media Intl | Games Intl | 5 |
 | Games Intl | News-Intl | Games Intl | 1 |
+| Media Intl | China-Native | Media Intl | 1 |
 | Media Intl | Foreign Direct | Foreign Direct | 2 |
 | Media Intl | News-Intl | Media Intl | 6 |
 | Media Intl | Social Intl | Media Intl | 2 |
 | News-Intl | Social Intl | News-Intl | 1 |
+| Social Intl | China-Native | Social Intl | 7 |
 
 例如，`iosapps.itunes.apple.com` 同时匹配外企中国区和媒体规则。示例先匹配 `Foreign Direct`，下载走直连。把 `Media Intl` 放在前面，下载就会走媒体线路。
 
+普通分流订阅之间的重叠命中会保留在每一份适用订阅中；此表只决定首匹配优先级。Ads、pcdn 和 Privacy 的可证明命中会从普通订阅移除，Business Allow 是唯一例外；拦截源文件保持完整。
 每处重叠都须有[审核记录](../.ruleset/registry/overlap-policy.json)。精确域名和后缀分别核对。发现未登记的重叠或示例顺序不符时，发布会停止。
 
 ## 放行与误拦
 
 - `Business Allow` 的 28 个后缀都在 `Ads` 中。每个后缀分别测试原域名、一级和二级子域名。只启用 `Ads` 时拦截，先启用 `Business Allow` 时按业务线路放行。
-- 9 份拦截规则均未命中 648 个登录、支付、验证码、推送、下载和 DNS 等样本。测试包含关键词和正则表达式，未实际登录或交易。
-- 276 组分流测试核对产品、品牌、业务汇总和直连的匹配顺序。例如，多邻国考试中国站 `englishtest.duolingo.cn` 走外企直连，国际站 `englishtest.duolingo.com` 保留在 Duolingo。
+- Google 官方 Gemini 防火墙清单的 34 个主机都在 Google AI、Google 和 AI Intl 中。其中 2 个会命中 Ads；Business Allow 保留这些例外，启用时须排在 Ads 前。
+- 9 份拦截规则均未命中 698 个登录、支付、验证码、推送、下载和 DNS 等样本。测试包含关键词和正则表达式，未实际登录或交易。
+- 299 组分流测试核对产品、品牌、业务汇总和直连的匹配顺序。例如，多邻国考试中国站 `englishtest.duolingo.cn` 走外企直连，国际站 `englishtest.duolingo.com` 保留在 Duolingo。
 - 示例中的拦截规则先匹配 9 个统计和追踪主机。例如，`metrics.icloud.com` 命中 Ads，`icloud.com` 仍可正常匹配 iCloud。
 - 单独核对共享托管平台上的 22 个业务主机。把整个平台的后缀加入订阅会中止发布。
 
@@ -42,7 +48,7 @@ Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社�
 
 [品牌审核记录](../.ruleset/registry/brand-reviews.json)涵盖 16 个品牌。原有目录收录 96 个后缀。另从 298 条上游记录中核实了 323 个具体主机。9 条沿用原有主机范围，1 条已有后缀覆盖，12 条排除。
 
-另有 **891 条**缺少依据，暂缓收录。[对照审核记录](../.ruleset/brand-coverage.json)，上游新增 0 条，变更 0 条，移除 0 条。只有来源、归属、匹配范围或属性变化时，已登记的记录才会重新进入复核清单。
+另有 **891 条**缺少依据，暂缓收录。[对照审核记录](../.ruleset/brand-coverage.json)，上游新增 5 条，变更 0 条，移除 0 条。只有来源、归属、匹配范围或属性变化时，已登记的记录才会重新进入复核清单。
 
 `Volvo CN` 和 `Bridgestone CN` 分别匹配 `www.volvotrucks.com.cn` 和 `www.bridgestone.com.cn`。两站均归入对应的品牌总订阅、`Foreign Direct` 和 `China`。
 
@@ -60,9 +66,11 @@ Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社�
 
 [GitHub 支持邮件](https://docs.github.com/en/support/learning-about-github-support/about-github-support)使用 `githubsupport.com`，[iCloud 邮件](https://support.apple.com/en-us/118230)仍支持 `me.com`。
 
-[分类时暂缓](../.ruleset/quality-held.json) 0 条来源记录。[大陆补充清单](../region-conflicts.json)另有 60 个域名暂缓加入本土直连，其中 0 个因名称需要核实。
+[分类时暂缓](../.ruleset/quality-held.json) 45 条来源记录。[大陆补充清单](../region-conflicts.json)另有 144 个域名暂缓加入本土直连，其中 0 个因名称需要核实。
 
 人工复核清单暂时跳过 fastoo 当前快照中的同名域名。区域冲突和拦截规则仍照常核对。目前有 269 个域名因近似拼写、账户或服务名称、历史产品等原因待核对。其中 117 个见于 Facebook。名称相似只能作为复核线索。
+
+本次风险门禁识别 269 条候选，较上次发布新增 0 条。新增或范围变化的候选不会自动进入发布结果，须先完成来源、用途和匹配范围复核。
 
 [Apple 网络说明](https://support.apple.com/en-us/101555)列出了账户认证、iCloud 和中国区服务的地址。`iCloud` 移出 43 个用途未明的后缀，`Apple Account` 移出 11 个。这些后缀保留在 `Apple`，详见 `apple_brand_only`。其中 32 个未计入前面的名称复核数，另列在 `icloud_usage_review`。
 
@@ -70,7 +78,7 @@ Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社�
 
 ## IP 网段交叉
 
-`China-Native` 和 `China` 都保留了来源清单的 4,139 段 IPv4 和 1,292 段 IPv6。`China` 等于 `China-Native` 与 `Foreign Direct` 的并集。
+`China-Native` 和 `China` 都保留了来源清单的 4,134 段 IPv4 和 1,293 段 IPv6。`China` 等于 `China-Native` 与 `Foreign Direct` 的并集。
 
 36 份订阅含有 IP，共有 61 对订阅的地址范围相交。每一对都要核对[交叉原因及允许的服务范围](../.ruleset/registry/ip-overlap-policy.json)。下表列出与本土直连相交的订阅。
 
@@ -88,41 +96,43 @@ Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社�
 
 ## 上游分组还有哪些缺口
 
-Loyalsoldier `202612152204` 中有 602 个分组在本仓库没有同名订阅或兼容映射。将每组规则与所有客户端订阅的并集比较，得到下表。
+Loyalsoldier `202612192203` 中有 598 个分组在本仓库没有同名订阅或兼容映射。将每组规则与所有客户端订阅的并集比较，得到下表。
+
+固定版本共枚举 1,569 个上游分组；其中 1,569 个已完成当前处置核对，1,569 个均有处置记录。目前 204 个暂缓发布，其中 0 个尚未在台账登记可核验的官方用途证据；另有 0 个来源、用途或边界仍待核实。[查看上游分组逐项台账](../.ruleset/registry/upstream-group-review.json)。
 
 | 覆盖情况 | 分组数 |
 | :--- | ---: |
-| 全部覆盖 | 157 |
-| 部分覆盖 | 112 |
-| 仅覆盖更小范围 | 21 |
+| 全部覆盖 | 159 |
+| 部分覆盖 | 106 |
+| 仅覆盖更小范围 | 22 |
 | 仅放行或拦截规则匹配部分主机 | 12 |
-| 未覆盖 | 300 |
+| 未覆盖 | 299 |
 | 空分组 | 0 |
 
-其中 1,739 条记录只在拦截规则中匹配，按上游分组分别计数。表中“仅覆盖更小范围”表示业务或直连规则只匹配部分主机。仅放行或拦截的主机另计。逐项结果中的 `routed` 只统计被业务和直连订阅完整匹配的上游记录。关键词和正则只比较同类型的原文。[查看 GeoSite 差异](../Geo/DIFFERENCES.md)
+其中 1,697 条记录只在拦截规则中匹配，按上游分组分别计数。表中“仅覆盖更小范围”表示业务或直连规则只匹配部分主机。仅放行或拦截的主机另计。逐项结果中的 `routed` 只统计被业务和直连订阅完整匹配的上游记录。关键词和正则只比较同类型的原文。[查看 GeoSite 差异](../Geo/DIFFERENCES.md)
 
-另有 960 个同名分组。逐组对照对应订阅，完整覆盖 755 组，部分覆盖 167 组，仅覆盖更小范围 38 组，未覆盖 0 组，空分组 0 个。详见 `upstream.same_name`。例如 `Heroku` 只收录选定的官网、控制台和资源主机，未收录整个 `herokuapp.com`。
+另有 965 个同名分组。逐组对照对应订阅，完整覆盖 758 组，部分覆盖 169 组，仅覆盖更小范围 38 组，未覆盖 0 组，空分组 0 个。详见 `upstream.same_name`。例如 `Heroku` 只收录选定的官网、控制台和资源主机，未收录整个 `herokuapp.com`。
 
-同名分组共有 2,924 条差异。每条只计一次，按下表从上到下归类。同一域名在不同分组分别计数。`upstream.gaps` 列出分组和匹配方式，fastoo 只计数量。
+同名分组共有 2,972 条差异。每条只计一次，按下表从上到下归类。同一域名在不同分组分别计数。`upstream.gaps` 列出分组和匹配方式，fastoo 只计数量。
 
 | 差异原因 | 条数 |
 | :--- | ---: |
-| 关键词或正则，需单独比较 | 22 |
-| fastoo 快照，跳过归属复核 | 134 |
+| 关键词或正则，需单独比较 | 23 |
+| fastoo 快照，跳过归属复核 | 206 |
 | 已停用 | 4 |
 | 业务放行名单 | 12 |
-| 拦截规则已覆盖 | 261 |
-| 直连规则已覆盖 | 327 |
-| 其他业务订阅已覆盖 | 350 |
-| 同名订阅只收录部分主机 | 402 |
+| 拦截规则已覆盖 | 220 |
+| 直连规则已覆盖 | 191 |
+| 其他业务订阅已覆盖 | 480 |
+| 同名订阅只收录部分主机 | 403 |
 | 共享托管平台 | 13 |
 | 不同地区共用入口 | 3 |
 | 品牌审核已排除 | 11 |
 | 品牌审核暂缓收录 | 1,091 |
-| 其他订阅只收录部分主机 | 59 |
-| 其余待核实记录 | 235 |
+| 其他订阅只收录部分主机 | 67 |
+| 其余待核实记录 | 248 |
 
-按待核实记录数排序，优先检查`EBAY`（38 条）、`SOFTBANK`（19 条）、`NINTENDO`（10 条）、`ALIBABA`（9 条）、`HEROKU`（9 条）。
+按待核实记录数排序，优先检查`EBAY`（38 条）、`ALIBABA`（24 条）、`ALIYUN`（16 条）、`NINTENDO`（10 条）、`HEROKU`（9 条）。
 
 同名分组的待查记录和服务入口的变动见[发布对比](../.ruleset/publication-changes.json)。对比范围包括订阅归属、匹配方式和资料链接。网站内容是否仍然有效，需要另行核实。
 
@@ -134,4 +144,4 @@ Loyalsoldier `202612152204` 中有 602 个分组在本仓库没有同名订阅�
 
 渣打银行的[中国大陆站](https://www.sc.com/cn/)和[香港站](https://www.sc.com/hk/)都用 `www.sc.com`。域名规则无法区分这两个路径，因此 `Banks` 不收录整个 `sc.com`。`doubleclick.net` 下的不同主机分别用于广告和业务放行，不能用整段后缀替代。
 
-V2Fly `fbb87d2f0aae` · 全国网段 `188fad39574a` · 最近一次[生命周期检查](../.ruleset/lifecycle-report.json) 2026-12-16
+V2Fly `eed93f0164d3` · 全国网段 `8ab0c3ed11e3` · 最近一次[生命周期检查](../.ruleset/lifecycle-report.json) 2026-12-16

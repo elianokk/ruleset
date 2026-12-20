@@ -1,13 +1,13 @@
 {
   "repository": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "commit": "fa9e75a7bee7fd9785e72cb6ecae4066373c3240",
+  "commit": "13d3b149e3000c7cc9c63101414ffaf77469b8f9",
   "mode": "fresh",
   "role": "geosite-cross-check-and-omission-probe",
   "lineage_group": "metacubex_aggregate",
   "independent_confirmation": false,
-  "v2fly_named_files": 1436,
-  "metacube_named_files": 1810,
+  "v2fly_named_files": 1437,
+  "metacube_named_files": 1811,
   "v2fly_category_files": 122,
   "metacube_category_files": 227,
   "only_in_v2fly_categories": [],
@@ -118,7 +118,7 @@
     "category-telemetry@cn",
     "category-telemetry@telemetry"
   ],
-  "common_named_files": 1436,
+  "common_named_files": 1437,
   "common_category_files": 122,
   "only_in_v2fly_count": 0,
   "only_in_metacube_count": 374,
@@ -600,8 +600,8 @@
     {
       "kind": "service",
       "name": "apple",
-      "v2fly_rules": 1706,
-      "metacube_rules": 1671,
+      "v2fly_rules": 1708,
+      "metacube_rules": 1673,
       "missing_in_metacube": 35,
       "only_in_metacube": 0,
       "missing_preview": [
@@ -1338,8 +1338,8 @@
     {
       "kind": "service",
       "name": "openai",
-      "v2fly_rules": 29,
-      "metacube_rules": 28,
+      "v2fly_rules": 30,
+      "metacube_rules": 29,
       "missing_in_metacube": 1,
       "only_in_metacube": 0,
       "missing_preview": [
@@ -1662,8 +1662,8 @@
     {
       "kind": "category",
       "name": "category-ai-!cn",
-      "v2fly_rules": 240,
-      "metacube_rules": 239,
+      "v2fly_rules": 250,
+      "metacube_rules": 249,
       "missing_in_metacube": 1,
       "only_in_metacube": 0,
       "missing_preview": [
@@ -1678,8 +1678,8 @@
     {
       "kind": "category",
       "name": "category-ai-chat-!cn",
-      "v2fly_rules": 240,
-      "metacube_rules": 239,
+      "v2fly_rules": 250,
+      "metacube_rules": 249,
       "missing_in_metacube": 1,
       "only_in_metacube": 0,
       "missing_preview": [
@@ -1738,8 +1738,8 @@
     {
       "kind": "category",
       "name": "category-companies",
-      "v2fly_rules": 8701,
-      "metacube_rules": 8576,
+      "v2fly_rules": 8703,
+      "metacube_rules": 8578,
       "missing_in_metacube": 128,
       "only_in_metacube": 3,
       "missing_preview": [
@@ -1811,8 +1811,8 @@
     {
       "kind": "category",
       "name": "category-dev",
-      "v2fly_rules": 709,
-      "metacube_rules": 705,
+      "v2fly_rules": 742,
+      "metacube_rules": 738,
       "missing_in_metacube": 5,
       "only_in_metacube": 1,
       "missing_preview": [
@@ -1848,8 +1848,8 @@
     {
       "kind": "category",
       "name": "category-dev-cn",
-      "v2fly_rules": 148,
-      "metacube_rules": 135,
+      "v2fly_rules": 149,
+      "metacube_rules": 136,
       "missing_in_metacube": 13,
       "only_in_metacube": 0,
       "missing_preview": [
@@ -1892,8 +1892,8 @@
     {
       "kind": "category",
       "name": "category-ecommerce",
-      "v2fly_rules": 1331,
-      "metacube_rules": 1330,
+      "v2fly_rules": 1333,
+      "metacube_rules": 1332,
       "missing_in_metacube": 1,
       "only_in_metacube": 0,
       "missing_preview": [
@@ -1936,8 +1936,8 @@
     {
       "kind": "category",
       "name": "category-entertainment",
-      "v2fly_rules": 2184,
-      "metacube_rules": 2166,
+      "v2fly_rules": 2186,
+      "metacube_rules": 2168,
       "missing_in_metacube": 18,
       "only_in_metacube": 0,
       "missing_preview": [

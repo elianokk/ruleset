@@ -1,9 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 80
+# Updated: 2026/12/20
+# Rule Count: 87
 
 domain_suffix_set:
+  - 71.am
+  - 71edge.com
   - 91.com
   - aipage.com
   - antpcdn.com
@@ -16,7 +18,6 @@ domain_suffix_set:
   - baidu.com
   - baidu.com.cn
   - baiduapp.com
-  - baidubce.com
   - baidubcr.com
   - baiducontent.com
   - baidupcs.com
@@ -29,7 +30,6 @@ domain_suffix_set:
   - bce-cdn.cn
   - bce-cdn.com
   - bce-cdn.net
-  - bcebos.com
   - bcelive.com
   - bdcloudapi.com
   - bdimg.com
@@ -68,6 +68,8 @@ domain_suffix_set:
   - hao123img.com
   - hao222.com
   - haokan.com
+  - iqiyi.com
+  - iqiyipic.com
   - jomocdn.cn
   - jomocdn.net
   - jomodns.com
@@ -76,7 +78,12 @@ domain_suffix_set:
   - mipcdn.com
   - nuomi.com
   - paydxm.com
+  - pps.tv
+  - ppsimg.com
+  - qiyi.com
+  - qiyipic.com
   - quyaoya.com
+  - qy.net
   - shifen.com
   - smartapps.cn
   - tieba.com

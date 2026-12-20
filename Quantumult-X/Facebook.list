@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 396
+# Updated: 2026/12/20
+# Rule Count: 395
 
 host,fbcdn-a.akamaihd.net,proxy
 host-suffix,aboutfacebook.com,proxy
@@ -362,7 +362,6 @@ host-suffix,httpwwwfacebook.com,proxy
 host-suffix,i.org,proxy
 host-suffix,internet.org,proxy
 host-suffix,klik.me,proxy
-host-suffix,liverail.com,proxy
 host-suffix,liverail.tv,proxy
 host-suffix,login-account.net,proxy
 host-suffix,m.me,proxy

@@ -97,8 +97,38 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(before, (self.root / 'lock.json').read_bytes())
         self.assertIn('CN', decode((self.root / 'geosite.dat').read_bytes()))
 
+    def test_known_official_generator_transition_allows_only_exact_brand_counts(self):
+        previous = {'tag': '202612152204', 'metrics': {},
+                    'inventory': {'ADOBE': 260, 'GOOGLE': 1090}}
+        groups = {
+            'ADOBE': {(2, f'adobe-{n}.example'): () for n in range(129)},
+            'GOOGLE': {(2, f'google-{n}.example'): () for n in range(970)},
+        }
+        floors = {'groups': 0, 'unique_records_by_group': 0,
+                  '@cn': 0, '@!cn': 0, '@ads': 0, '@telemetry': 0}
+        with patch.object(loyal, 'BRANDS', {'ADOBE': 'ADOBE', 'GOOGLE': 'GOOGLE'}), \
+             patch.object(loyal, 'MINIMUM', {}), \
+             patch.object(loyal, 'FLOORS', floors):
+            metrics, inventory = loyal.validate(groups, previous, release_tag='202612182203')
+        self.assertEqual(inventory, {'ADOBE': 129, 'GOOGLE': 970})
+        groups['GOOGLE'].pop((2, 'google-969.example'))
+        with patch.object(loyal, 'BRANDS', {'ADOBE': 'ADOBE', 'GOOGLE': 'GOOGLE'}), \
+             patch.object(loyal, 'MINIMUM', {}), \
+             patch.object(loyal, 'FLOORS', floors):
+            with self.assertRaisesRegex(BuildError, 'GOOGLE shrank unexpectedly'):
+                loyal.validate(groups, previous, release_tag='202612182203')
+
+    def test_release_transition_requires_official_evidence_and_impact(self):
+        previous = {'tag': 'old', 'metrics': {}, 'inventory': {}}
+        bad = {'id': 'bad', 'from_tag': 'old', 'to_tag': 'new',
+               'source_commit': 'not-a-commit', 'reason': 'reason', 'impact': '',
+               'evidence': ['http://example.test'], 'brands': {}}
+        with patch.object(loyal, 'RELEASE_MIGRATIONS', {'transitions': [bad]}):
+            with self.assertRaisesRegex(BuildError, 'Invalid Loyalsoldier release transition'):
+                loyal.release_transition(previous, 'new')
+
     def test_changes_use_prior_release_not_prior_attempt(self):
-        with patch.object(loyal, 'validate', side_effect=lambda groups, old: ({}, {c: len(r) for c, r in groups.items()})):
+        with patch.object(loyal, 'validate', side_effect=lambda groups, old, **_: ({}, {c: len(r) for c, r in groups.items()})):
             loyal.sync(self.fetch, self.root)
             self.tag = '202612132204'
             self.data = encode({'NEW': {(2, 'new.example'): ()}})

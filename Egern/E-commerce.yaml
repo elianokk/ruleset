@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 1208
+# Updated: 2026/12/20
+# Rule Count: 1219
 
 domain_set:
   - api-p.videomarket.jp
@@ -187,6 +187,8 @@ domain_suffix_set:
   - airbnb.tools
   - airbnb.travel
   - airmax360.com
+  - aliexpress-media.com
+  - aliexpress.com
   - allkeyshop.com
   - apiauto.ru
   - appsonebay.net
@@ -383,7 +385,6 @@ domain_suffix_set:
   - ebaya.com
   - ebayads.com
   - ebayads.net
-  - ebayadvertising.com
   - ebayanunsios.net
   - ebayauction.com
   - ebayaustralia.com
@@ -556,6 +557,8 @@ domain_suffix_set:
   - glitchproductions.store
   - goldnikeclub.com
   - gonike.com
+  - goq.co.jp
+  - goqsystem.com
   - gscanada.info
   - gsccdn.com
   - gslink.us
@@ -689,6 +692,7 @@ domain_suffix_set:
   - kijjiji.ca
   - kinguin.net
   - kobo.com
+  - lazada.com
   - letsmoveforabetterworld.com
   - liketwice.com
   - listinganalytics.net
@@ -1134,7 +1138,14 @@ domain_suffix_set:
   - wellberes.ru
   - wellberies.ru
   - wellnessinstitute.com
+  - wfm.com
   - whisolutions.com
+  - wholecitiesfoundation.org
+  - wholefoods.com
+  - wholefoodsmarket.co.uk
+  - wholefoodsmarket.com
+  - wholekidsfoundation.org
+  - wholeplanetfoundation.org
   - wibes.com
   - wibes.ru
   - widberri.ru

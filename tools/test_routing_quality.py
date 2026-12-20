@@ -17,6 +17,86 @@ def fact(value, kind='exact', source='upstream'):
 
 
 class RoutingQualityTests(unittest.TestCase):
+    def test_partial_upstream_detail_is_held_until_coverage_is_reconciled(self):
+        from geosite import KINDS
+        source = {'source_tag': 'testgroup', 'source_repository': 'v2fly/domain-list-community',
+                  'source_commit': 'e' * 40, 'source_url': 'https://example.test/data/testgroup',
+                  'direct_line_ranges': ['1'], 'included_sources': ['testgroup'],
+                  'resolved_kind_counts': {'domain': 1}, 'resolved_attribute_counts': {},
+                  'disposition': 'generated-brand-bundle'}
+        upstream = {'TESTGROUP': {(KINDS.index('domain'), 'uncovered.example')}}
+        geo = {'source': {'tag': 'test'}, 'v2fly_commit': 'e' * 40, 'comparisons': {}}
+        partial = {'groups': {'TESTGROUP': {'status': 'partial', 'covered': 0, 'total': 1,
+                                             'routed': 0, 'blocker_only': 0}}}
+        with patch.object(quality_report, '_catalog_evidence', return_value=({}, {})):
+            row, = quality_report.audit_upstream_groups(upstream, geo, partial, [source])['groups']
+            self.assertEqual(row['candidate_disposition'], 'published-detail')
+            self.assertEqual(row['decision'], 'deferred-coverage-gap')
+            self.assertEqual(row['review_status'], 'incomplete')
+            self.assertEqual(row['publication_action'], 'hold')
+
+            full = {'groups': {'TESTGROUP': {'status': 'full', 'covered': 1, 'total': 1,
+                                              'routed': 1, 'blocker_only': 0}}}
+            row, = quality_report.audit_upstream_groups(upstream, geo, full, [source])['groups']
+            self.assertEqual(row['decision'], 'published-detail')
+            self.assertEqual(row['review_status'], 'complete')
+
+    def test_evidenced_coverage_gap_is_a_reviewed_hold(self):
+        from geosite import KINDS
+        source = {'source_tag': 'testgroup', 'source_repository': 'v2fly/domain-list-community',
+                  'source_commit': 'e' * 40, 'source_url': 'https://example.test/data/testgroup',
+                  'direct_line_ranges': ['1'], 'included_sources': ['testgroup'],
+                  'resolved_kind_counts': {'domain': 1}, 'resolved_attribute_counts': {},
+                  'disposition': 'generated-brand-bundle'}
+        upstream = {'TESTGROUP': {(KINDS.index('domain'), 'uncovered.example')}}
+        geo = {'source': {'tag': 'test'}, 'v2fly_commit': 'e' * 40, 'comparisons': {}}
+        quality = {'groups': {'TESTGROUP': {'status': 'partial', 'covered': 0, 'total': 1,
+                                            'routed': 0, 'blocker_only': 0}}}
+        with patch.object(quality_report, '_catalog_evidence',
+                          return_value=({'testgroup': ['https://official.example']}, {})):
+            row, = quality_report.audit_upstream_groups(upstream, geo, quality, [source])['groups']
+        self.assertEqual(row['decision'], 'deferred-coverage-gap')
+        self.assertEqual(row['audit_status'], 'audited-hold')
+        self.assertEqual(row['review_status'], 'complete')
+        self.assertEqual(row['publication_action'], 'hold')
+
+    def test_official_evidence_can_complete_a_conservative_hold(self):
+        from geosite import KINDS
+        source = {'source_tag': 'brand', 'source_repository': 'v2fly/domain-list-community',
+                  'source_commit': 'b' * 40, 'source_url': 'https://example.test/brand',
+                  'direct_line_ranges': ['1'], 'included_sources': ['brand'],
+                  'resolved_kind_counts': {'domain': 1}, 'resolved_attribute_counts': {},
+                  'disposition': 'outside-configured-category-and-direct-scope'}
+        upstream = {'BRAND': {(KINDS.index('domain'), 'brand.example')}}
+        geo = {'source': {'tag': 'test'}, 'v2fly_commit': 'b' * 40, 'comparisons': {}}
+        quality = {'groups': {'BRAND': {'status': 'none', 'covered': 0, 'total': 1,
+                                        'routed': 0, 'blocker_only': 0}}}
+        with patch.object(quality_report, '_catalog_evidence', return_value=(
+                {'brand': ['https://brand.example/official']}, {})):
+            row, = quality_report.audit_upstream_groups(upstream, geo, quality, [source])['groups']
+        self.assertEqual(row['decision'], 'audited-hold')
+        self.assertEqual(row['audit_status'], 'audited-hold')
+        self.assertEqual(row['review_status'], 'complete')
+        self.assertEqual(row['publication_action'], 'hold')
+
+    def test_included_policy_group_does_not_require_brand_evidence(self):
+        from geosite import KINDS
+        source = {'source_tag': 'included-policy', 'source_repository': 'v2fly/domain-list-community',
+                  'source_commit': 'b' * 40, 'source_url': 'https://example.test/policy',
+                  'direct_line_ranges': ['1'], 'included_sources': ['included-policy'],
+                  'resolved_kind_counts': {'domain': 1}, 'resolved_attribute_counts': {},
+                  'disposition': 'outside-configured-category-and-direct-scope'}
+        upstream = {'INCLUDED-POLICY': {(KINDS.index('domain'), 'policy.example')}}
+        geo = {'source': {'tag': 'test'}, 'v2fly_commit': 'b' * 40, 'comparisons': {}}
+        quality = {'groups': {'INCLUDED-POLICY': {'status': 'none', 'covered': 0, 'total': 1,
+                                                  'routed': 0, 'blocker_only': 0}}}
+        with patch.object(quality_report, 'policy_source_tags', return_value={'included-policy'}), \
+             patch.object(quality_report, '_catalog_evidence', return_value=({}, {})):
+            row, = quality_report.audit_upstream_groups(upstream, geo, quality, [source])['groups']
+        self.assertEqual(row['decision'], 'policy-or-category-scope')
+        self.assertEqual(row['review_status'], 'complete')
+        self.assertEqual(row['evidence_status'], 'not-required-for-scope')
+
     def test_parent_exact_is_not_a_suffix_or_a_partial_label(self):
         scopes = {'AI Intl': {('exact', 'example.test'), ('suffix', 'chat.example.test')},
                   'China-Native': {('exact', 'api.example.test'), ('exact', 'notchat.example.test'),
@@ -32,7 +112,7 @@ class RoutingQualityTests(unittest.TestCase):
         facts['Facebook'].append(fact(host, 'suffix'))
         facts['Meta'] = [('exact', host, {'source': 'manual-review', 'decision_id': 'case'})]
         facts['Apple'] = facts['Meta'][:]
-        held = quarantine(facts, {}, {}, [decision], [{'name': 'Meta', 'products': ['Facebook']}])
+        held = quarantine(facts, {}, [decision], [{'name': 'Meta', 'products': ['Facebook']}])
         self.assertEqual({(n, rule) for n, rule, *_ in held},
                          {('VoIP', host), ('Apple', host), ('Facebook', '+.' + host)})
         self.assertEqual(facts['Facebook'], [fact(host)])
@@ -43,7 +123,7 @@ class RoutingQualityTests(unittest.TestCase):
         before = {'Meta.canonical.txt': {('suffix', host)}, 'Facebook.canonical.txt': {('exact', host)}}
         facts = {'Meta': [fact(host, 'suffix')], 'Facebook': [fact(host), fact(host, 'suffix')],
                  'Social Intl': [fact(host, 'suffix')]}
-        held = quarantine(facts, before, {}, [])
+        held = quarantine(facts, before, [])
         self.assertEqual([h[0] for h in held], ['Facebook', 'Social Intl'])
         self.assertEqual(facts['Facebook'], [fact(host)])
         self.assertTrue(facts['Meta'])
@@ -51,21 +131,22 @@ class RoutingQualityTests(unittest.TestCase):
         self.assertTrue(risk('support-facebook.example'))
         self.assertTrue(risk('workplace.com'))
 
-    def test_merged_ai_overlap_holds_new_origin_and_not_an_independent_source(self):
+    def test_overlapping_subscriptions_retain_each_independently_qualified_match(self):
         host = 'api.example.test'
         facts = {'Baidu Wenxin': [fact(host)], 'Example Brand': [fact(host)],
                  'Other': [fact(host, source='independent')], 'China-Native': [fact('example.test', 'suffix')]}
         before = {'China-Native.canonical.txt': {('suffix', 'example.test')}}
-        held = quarantine(facts, before, {}, [])
-        self.assertEqual([h[0] for h in held], ['Baidu Wenxin', 'Example Brand'])
-        self.assertTrue(facts['China-Native'])
-        self.assertTrue(facts['Other'])
+        held = quarantine(facts, before, [])
+        self.assertEqual(held, [])
+        self.assertEqual(facts['Baidu Wenxin'], [fact(host)])
+        self.assertEqual(facts['Example Brand'], [fact(host)])
+        self.assertEqual(facts['China-Native'], [fact('example.test', 'suffix')])
+        self.assertEqual(facts['Other'], [fact(host, source='independent')])
 
-    def test_output_alias_and_compaction_do_not_trigger_false_hold(self):
+    def test_output_alias_and_compaction_keep_overlapping_subscription_matches(self):
         facts = {'Media Intl': [fact('example.test', 'suffix'), fact('api.example.test')],
                  'News Intl': [fact('example.test', 'suffix')]}
-        allowed = {('Media Intl', 'News-Intl', '+.example.test', '+.example.test'): ('Media Intl', 'review')}
-        self.assertFalse(quarantine(facts, {}, allowed, []))
+        self.assertFalse(quarantine(facts, {}, []))
 
     def test_wrong_example_order_or_new_match_stops_publication(self):
         scopes = {'AI Intl': {('exact', 'api.example.test')}, 'China-Native': {('suffix', 'example.test')}}
@@ -157,7 +238,7 @@ class RoutingQualityTests(unittest.TestCase):
                       'instagramtakiphilesi.test', 'igoogle.com'):
             previous = {'Facebook.canonical.txt': {('suffix', value)}}
             facts = {'Facebook': [fact(value, 'suffix')], 'Meta': [fact(value, 'suffix')]}
-            held = quarantine(facts, previous, {}, [])
+            held = quarantine(facts, previous, [])
             self.assertEqual(len(held), 1)
             self.assertEqual(held[0][0], 'Meta')
             self.assertTrue(facts['Facebook'])
@@ -181,13 +262,15 @@ class RoutingQualityTests(unittest.TestCase):
                 quality_report.check_payment_and_social({**scopes, name: scopes[name] | {('suffix', value)}})
 
     def test_verification_rejects_stale_report_without_repairing_it(self):
-        with tempfile.TemporaryDirectory() as folder, patch.object(quality_report, 'audit', return_value={}), \
+        audit_result = {'_upstream_review_registry': {'schema_version': 1, 'groups': []}}
+        with tempfile.TemporaryDirectory() as folder, patch.object(quality_report, 'audit', side_effect=lambda *args, **kwargs: dict(audit_result)), \
                 patch.object(quality_report, 'markdown', return_value=b'expected'), \
                 patch.object(quality_report, 'PAGE', Path(folder) / 'page.md'), \
-                patch.object(quality_report, 'REPORT', Path(folder) / 'report.json'):
+                patch.object(quality_report, 'REPORT', Path(folder) / 'report.json'), \
+                patch.object(quality_report, 'UPSTREAM_REVIEW', Path(folder) / 'upstream-review.json'):
             quality_report.publish({}, {}, {}, {}, verify=False)
             quality_report.publish({}, {}, {}, {}, verify=True)
-            for target in (quality_report.PAGE, quality_report.REPORT):
+            for target in (quality_report.PAGE, quality_report.REPORT, quality_report.UPSTREAM_REVIEW):
                 with self.subTest(path=target):
                     before = target.read_bytes()
                     target.write_bytes(b'stale')
@@ -202,7 +285,7 @@ class OwnershipChecks(unittest.TestCase):
         facts = {'Telegram': [fact(host, 'suffix', 'telegram'), fact(host, 'suffix', 'unexpected')],
                  'Other': [fact(host, 'suffix', 'telegram')], 'Social Intl': [fact(host, 'exact', 'telegram')]}
         previous = {'Telegram.canonical.txt': {('suffix', host)}}
-        held = quarantine(facts, previous, {}, [])
+        held = quarantine(facts, previous, [])
         self.assertEqual({(n, src) for n, _, _, src in held},
                          {('Telegram', 'unexpected'), ('Other', 'telegram'), ('Social Intl', 'telegram')})
         self.assertEqual(facts['Telegram'], [fact(host, 'suffix', 'telegram')])
@@ -308,7 +391,7 @@ class ProductScopeTests(unittest.TestCase):
         facts = {n: [fact(host, 'suffix', 'category-securities-cn')] for n in ('China', 'China-Native', 'Cisco')}
         facts['China'].append(fact(host, 'exact', 'category-securities-cn'))
         facts['China-Native'].append(fact(host, 'suffix', 'other'))
-        held = quarantine(facts, {}, {}, [])
+        held = quarantine(facts, {}, [])
         self.assertEqual(len(held), 3)
         self.assertFalse(facts['Cisco'])
         for name in ('China', 'China-Native'):
@@ -326,7 +409,7 @@ class RegistrationAndEndpointTests(unittest.TestCase):
         self.assertEqual(review['registrant'], 'Meta Platforms, Inc.')
         self.assertTrue(review['reason'])
         self.assertFalse(quality_report.candidates(scopes, facts, managed={host}, registrations=records))
-        self.assertEqual(len(quarantine(facts, {}, {}, [])), len(names))
+        self.assertEqual(len(quarantine(facts, {}, [])), len(names))
 
     def test_registration_cannot_follow_a_source_match_or_destination_change(self):
         host = 'instagrm.com'

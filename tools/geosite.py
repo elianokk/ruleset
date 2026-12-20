@@ -207,7 +207,11 @@ def build_site(build):
             'source_url': f"https://github.com/{build['repository']}", 'version': sha[:16],
             'supplement': report['source'], 'v2fly_commit': report['v2fly_commit'],
             'license': 'See NOTICE.md for upstream sources, licenses and attribution',
-            'sha256': sha, 'size': len(data), 'validation': validation}
+            'sha256': sha, 'size': len(data), 'validation': validation,
+            'github_run_id': build.get('github_run_id'),
+            'github_run_attempt': build.get('github_run_attempt'),
+            'build_inventory_sha256': build.get('inventory_sha256'),
+            'client_artifacts_sha256': build.get('client_artifacts_sha256')}
 
 
 def verify_site(build, resource, data):
@@ -237,6 +241,11 @@ def verify_site(build, resource, data):
     report, details = differences(base, upstream, lock, attrs)
     if resource['supplement'] != report['source'] or resource['v2fly_commit'] != report['v2fly_commit']:
         raise BuildError('GeoSite manifest provenance mismatch')
+    if (resource.get('github_run_id') != build.get('github_run_id') or
+            resource.get('github_run_attempt') != build.get('github_run_attempt') or
+            resource.get('build_inventory_sha256') != build.get('inventory_sha256') or
+            resource.get('client_artifacts_sha256') != build.get('client_artifacts_sha256')):
+        raise BuildError('GeoSite build inventory provenance mismatch')
     if (json.loads(REPORT.read_bytes()) != report or SUMMARY.read_text('utf-8') != summary(report).decode()
             or gzip.decompress(DETAIL.read_bytes()) != details):
         raise BuildError('GeoSite difference audit mismatch')

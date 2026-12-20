@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 476
+# Updated: 2026/12/20
+# Rule Count: 478
 
 domain_set:
   - 21vbc.com
@@ -67,7 +67,6 @@ domain_set:
   - images-cn-8.ssl-images-amazon.com
   - images-cn.ssl-images-amazon.com
   - iosapps.itunes.apple.com
-  - ipcdn.apple.com
   - is1-ssl.mzstatic.com
   - is1.mzstatic.com
   - is2-ssl.mzstatic.com
@@ -272,6 +271,7 @@ domain_suffix_set:
   - dellemc.com.cn
   - dellmobile.cn
   - delltechnologies.com.cn
+  - didiglobal.com
   - dota2.com.cn
   - dota2.wmsj.cn
   - duolingo.cn
@@ -385,6 +385,7 @@ domain_suffix_set:
   - nikerunclub.com.cn
   - nikerunning.com.cn
   - nikestore.cn
+  - notify.windows.com
   - nvidia.cn
   - nwcdcloud.cn
   - nwcdcloud.com.cn
@@ -463,6 +464,7 @@ domain_suffix_set:
   - windowsazure.cn
   - windowsazurestatus.cn
   - wmsjsteam.com
+  - wns.windows.com
   - xboxlive.cn
   - xn--bnq297cix3a.cn
   - xn--czrs0t4phtr3a.cn

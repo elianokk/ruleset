@@ -19,6 +19,7 @@
   "client_coverage": {
     "Mihomo": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "primary": "WinSpy.mrs",
       "domain_only": "WinSpy.mrs",
       "mrs_domain_rules": 7,
@@ -27,6 +28,7 @@
     },
     "Stash": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "primary": "WinSpy.mrs",
       "domain_only": "WinSpy.mrs",
       "mrs_domain_rules": 7,
@@ -35,26 +37,32 @@
     },
     "Surge": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 7
     },
     "Loon": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 7
     },
     "Quantumult-X": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 7
     },
     "Egern": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 7
     },
     "Shadowrocket": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 7
     },
     "sing-box": {
       "unrepresented": [],
+      "coverage_status": "complete",
       "total": 7
     }
   }

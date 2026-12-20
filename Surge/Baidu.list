@@ -1,8 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 80
+# Updated: 2026/12/20
+# Rule Count: 87
 
+DOMAIN-SUFFIX,71.am
+DOMAIN-SUFFIX,71edge.com
 DOMAIN-SUFFIX,91.com
 DOMAIN-SUFFIX,aipage.com
 DOMAIN-SUFFIX,antpcdn.com
@@ -15,7 +17,6 @@ DOMAIN-SUFFIX,baidu.cn
 DOMAIN-SUFFIX,baidu.com
 DOMAIN-SUFFIX,baidu.com.cn
 DOMAIN-SUFFIX,baiduapp.com
-DOMAIN-SUFFIX,baidubce.com
 DOMAIN-SUFFIX,baidubcr.com
 DOMAIN-SUFFIX,baiducontent.com
 DOMAIN-SUFFIX,baidupcs.com
@@ -28,7 +29,6 @@ DOMAIN-SUFFIX,baifubao.com
 DOMAIN-SUFFIX,bce-cdn.cn
 DOMAIN-SUFFIX,bce-cdn.com
 DOMAIN-SUFFIX,bce-cdn.net
-DOMAIN-SUFFIX,bcebos.com
 DOMAIN-SUFFIX,bcelive.com
 DOMAIN-SUFFIX,bdcloudapi.com
 DOMAIN-SUFFIX,bdimg.com
@@ -67,6 +67,8 @@ DOMAIN-SUFFIX,hao123.com
 DOMAIN-SUFFIX,hao123img.com
 DOMAIN-SUFFIX,hao222.com
 DOMAIN-SUFFIX,haokan.com
+DOMAIN-SUFFIX,iqiyi.com
+DOMAIN-SUFFIX,iqiyipic.com
 DOMAIN-SUFFIX,jomocdn.cn
 DOMAIN-SUFFIX,jomocdn.net
 DOMAIN-SUFFIX,jomodns.com
@@ -75,7 +77,12 @@ DOMAIN-SUFFIX,jomoxc.com
 DOMAIN-SUFFIX,mipcdn.com
 DOMAIN-SUFFIX,nuomi.com
 DOMAIN-SUFFIX,paydxm.com
+DOMAIN-SUFFIX,pps.tv
+DOMAIN-SUFFIX,ppsimg.com
+DOMAIN-SUFFIX,qiyi.com
+DOMAIN-SUFFIX,qiyipic.com
 DOMAIN-SUFFIX,quyaoya.com
+DOMAIN-SUFFIX,qy.net
 DOMAIN-SUFFIX,shifen.com
 DOMAIN-SUFFIX,smartapps.cn
 DOMAIN-SUFFIX,tieba.com

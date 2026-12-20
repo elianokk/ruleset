@@ -89,7 +89,6 @@ DOMAIN,alluringbucket.com
 DOMAIN,aloofmetal.com
 DOMAIN,aloofvest.com
 DOMAIN,amazingcounters.com
-DOMAIN,ampscamp.net
 DOMAIN,analytics-fe.digital-cloud-prem.medallia.eu
 DOMAIN,analytics-production.hapyak.com
 DOMAIN,analytics.adpost.org
@@ -122,7 +121,6 @@ DOMAIN,analytics.swiggy.com
 DOMAIN,analytics.tempy.email
 DOMAIN,analytics.xelondigital.com
 DOMAIN,analytics.yahoo.com
-DOMAIN,analyticsapi.happypancake.net
 DOMAIN,ancientact.com
 DOMAIN,annoyedairport.com
 DOMAIN,annoyingacoustics.com
@@ -370,7 +368,6 @@ DOMAIN,counter.search.bg
 DOMAIN,counter.snackly.co
 DOMAIN,counter.yadro.ru
 DOMAIN,counting.kmindex.ru
-DOMAIN,cowbelltime.com
 DOMAIN,cozyhillside.com
 DOMAIN,cqcounter.com
 DOMAIN,crashchance.com
@@ -428,7 +425,6 @@ DOMAIN,dmtracking2.alibaba.com
 DOMAIN,dnsdelegation.io
 DOMAIN,dockdigestion.com
 DOMAIN,dogcollarfavourbluff.com
-DOMAIN,doqpm.click
 DOMAIN,dotmetrics.net
 DOMAIN,dotomi.com
 DOMAIN,doubleclick.com
@@ -471,6 +467,7 @@ DOMAIN,euros4click.de
 DOMAIN,evencoating.com
 DOMAIN,eventexistence.com
 DOMAIN,events-eu.freshsuccess.com
+DOMAIN,events-temp.artlist.io
 DOMAIN,events-us.freshsuccess.com
 DOMAIN,events.hotjar.io
 DOMAIN,everesttech.net
@@ -599,9 +596,7 @@ DOMAIN,hypertracker.com
 DOMAIN,hystericalcloth.com
 DOMAIN,i305175.net
 DOMAIN,icptrack.com
-DOMAIN,icywinter.com
 DOMAIN,ilead.itrack.it
-DOMAIN,immensehoney.com
 DOMAIN,imp.i312864.net
 DOMAIN,impossibleexpansion.com
 DOMAIN,incoming-telemetry.thunderbird.net
@@ -799,7 +794,6 @@ DOMAIN,obs.sd4823.spglobal.com
 DOMAIN,obscenesidewalk.com
 DOMAIN,oceancloudhosts.com
 DOMAIN,offers.gateway-lts450.com
-DOMAIN,offers.ltsc-has.com
 DOMAIN,offshoregeology.com
 DOMAIN,ojrq.net
 DOMAIN,onclickads.net
@@ -964,6 +958,7 @@ DOMAIN,rum.aliyuncs.com
 DOMAIN,ruralrobin.com
 DOMAIN,s.appreports.net
 DOMAIN,s.click.aliexpress.com
+DOMAIN,s.ocado.com
 DOMAIN,s.onlinharshmadia.com
 DOMAIN,s.uuidksinc.net
 DOMAIN,samplesamba.com
@@ -1220,6 +1215,7 @@ DOMAIN,trackedlink.net
 DOMAIN,trackedweb.net
 DOMAIN,tracker.bannerflow.com
 DOMAIN,tracker.cdnbye.com
+DOMAIN,tracker.clawodoo.com
 DOMAIN,tracker.colatv88xb.cc
 DOMAIN,tracker.icerocket.com
 DOMAIN,tracker.metricool.com
@@ -1278,6 +1274,7 @@ DOMAIN,trust.titanhq.com
 DOMAIN,tsa-f.webex.com
 DOMAIN,tsa.webex.com
 DOMAIN,tumbleicicle.com
+DOMAIN,tvscipixel.com
 DOMAIN,twelvedawn.com
 DOMAIN,twisty.net
 DOMAIN,typicalteeth.com

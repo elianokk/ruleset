@@ -1,11 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 9
+# Updated: 2026/12/20
+# Rule Count: 8
 
 domain_suffix_set:
   - fastly-edge.com
-  - fastly-insights.com
   - fastly-terrarium.com
   - fastly.com
   - fastly.io

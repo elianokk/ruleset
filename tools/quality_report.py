@@ -4,21 +4,24 @@ from datetime import date
 from ipaddress import collapse_addresses, ip_network
 import json
 import re
+import subprocess
 from urllib.parse import unquote
 
 import brand_review
-from block_sources import NAMES
+from block_sources import GEMINI_REQUIRED_HOSTS, NAMES
 from build import ROOT, STATE, BuildError, ancestors, snapshot_domains, write_if_changed
 from business_allow import load as business_allow
 from catalog_audit import read_scopes
 from dns_policy import DOT
 from ip_rules import KAKAO_API_HOSTS
+from additions import SHARED_CLOUD_ROOTS
 from service_policy import ENDPOINTS, RETIRED, TENANT_ROOTS
 from routing_quality import (DIRECT, MAIN, PAIRS, VERIFIED, encode, overlaps, owner_rule,
                              policies, risk, verified_use)
 
 REPORT = STATE / 'quality-report.json'
 PAGE = ROOT / 'docs/QUALITY.md'
+UPSTREAM_REVIEW = STATE / 'registry/upstream-group-review.json'
 NORMAL = set('''account.apple.com appleid.apple.com login.live.com login.microsoftonline.com
     accounts.google.com www.recaptcha.net challenges.cloudflare.com apple-pay-gateway.apple.com
     cn-apple-pay-gateway.apple.com push.apple.com api.push.apple.com swcdn.apple.com
@@ -26,17 +29,37 @@ NORMAL = set('''account.apple.com appleid.apple.com login.live.com login.microso
     api.cohere.com dashscope-intl.aliyuncs.com'''.split())
 # Host, subscription order, expected matches in that order (including fallbacks).
 CASES = [
-    ('dashscope-intl.aliyuncs.com', ['AI Intl', 'China-Native'], ['AI Intl', 'China-Native']),
+    ('qq.com', ['Media Intl', 'Social Intl', 'QQ', 'Tencent', 'China-Native', 'China'],
+     ['QQ', 'Tencent', 'China-Native', 'China']),
+    ('weixin.qq.com', ['Weixin', 'QQ', 'Tencent', 'China-Native', 'China'],
+     ['Weixin', 'QQ', 'Tencent', 'China-Native', 'China']),
+    ('wetv.qq.com', ['WeTV', 'Media Intl', 'QQ', 'Tencent', 'China-Native', 'China'],
+     ['WeTV', 'Media Intl', 'QQ', 'Tencent', 'China-Native', 'China']),
+    ('weibo.com', ['Social Intl', 'Weibo', 'Sina', 'China-Native', 'China'],
+     ['Weibo', 'Sina', 'China-Native', 'China']),
+    ('qq.com.example.org', ['QQ', 'Tencent', 'Weibo', 'China-Native'], []),
+    ('dashscope-intl.aliyuncs.com', ['AI Intl'], ['AI Intl']),
     ('iosapps.itunes.apple.com', ['Apple CN', 'App Store', 'Apple'], ['Apple CN', 'App Store', 'Apple']),
     ('api.push.apple.com', ['APNs', 'Apple'], ['APNs', 'Apple']),
     ('cn-apple-pay-gateway.apple.com', ['Payments Intl', 'Apple CN', 'Apple Pay'], ['Apple CN', 'Apple Pay']),
     ('apple-pay-gateway.apple.com', ['Apple CN', 'Payments Intl', 'Apple Pay'], ['Payments Intl', 'Apple Pay']),
     ('music.youtube.com', ['YouTube Music', 'YouTube', 'Google'], ['YouTube Music', 'YouTube', 'Google']),
-    ('gitlab-assets.oss-cn-hongkong.aliyuncs.com', ['Gitlab', 'China'], ['Gitlab', 'China']),
+    ('gitlab-assets.oss-cn-hongkong.aliyuncs.com', ['Gitlab'], ['Gitlab']),
     ('api.cohere.com', ['Talkatone', 'VoIP', 'Cohere', 'AI Intl'], ['Cohere', 'AI Intl']),
     ('duolingo.cn', ['China-Native', 'Duolingo CN', 'Foreign Direct', 'China'],
      ['Duolingo CN', 'Foreign Direct', 'China']),
+    ('aliexpress.com', ['AliExpress', 'E-commerce'], ['AliExpress', 'E-commerce']),
+    ('lazada.com', ['Lazada', 'E-commerce'], ['Lazada', 'E-commerce']),
 ]
+for host in ('client.wns.windows.com', 'gateway.notify.windows.com'):
+    CASES.append((host, ['Foreign Direct', 'Windows Push Notifications', 'Microsoft', 'China'],
+                  ['Foreign Direct', 'Windows Push Notifications', 'Microsoft', 'China']))
+
+for territory in ('hk', 'my', 'overseas', 'sg', 'th', 'tw', 'us'):
+    for prefix in ('', 'probe.'):
+        CASES.append((prefix + territory + '.weibo.com',
+                      ['Social Intl', 'Weibo', 'Sina', 'China-Native', 'China'],
+                      ['Social Intl', 'Weibo', 'Sina', 'China-Native', 'China']))
 
 
 # Test the mainland endpoint and its global counterpart independently. A CN
@@ -199,11 +222,47 @@ def check_payment_and_social(scopes):
             raise BuildError(f'{host} expected {expected}, matched {hits}')
 
 
+def check_scope_boundaries(scopes):
+    """Reject overseas products and shared cloud parents in China-Native.
+
+    China is intentionally the union of China-Native and Foreign Direct, so
+    overseas roots that are explicitly present in Foreign Direct are valid in
+    that aggregate.
+    """
+    shared_cloud = tuple(sorted(SHARED_CLOUD_ROOTS))
+    forbidden = {
+        'China-Native': ('aliexpress.com', 'aliexpress-media.com', 'lazada.com', 'iq.com',
+                         'tiktok.com', 'tiktokv.com', 'byteoversea.com', 'didiglobal.com',
+                         'qcloud.com', 'myqcloud.com', 'my-qcloud.com', 'tencentcloudapi.com',
+                         'bcebos.com', 'baidubce.com', 'aliyuncs.com', *shared_cloud),
+        # China deliberately includes Foreign Direct. Do not reject an
+        # overseas root merely because it is absent from China-Native.
+        # Shared cloud parents remain forbidden when they are broad enough to
+        # represent unrelated tenants. Reviewed child hosts are allowed.
+        'China': shared_cloud,
+        'Tencent': ('qcloud.com', 'myqcloud.com', 'my-qcloud.com', 'tencentcloudapi.com'),
+        'Tencent Cloud': ('qcloud.com', 'myqcloud.com', 'my-qcloud.com', 'tencentcloudapi.com'),
+        'Baidu': ('bcebos.com', 'baidubce.com'),
+        'Alibaba Cloud': ('aliyuncs.com',),
+        'JD': shared_cloud,
+        'AI Intl': ('qcloud.com', 'myqcloud.com', 'my-qcloud.com', 'tencentcloudapi.com',
+                    'bcebos.com', 'baidubce.com', 'aliyuncs.com'),
+    }
+    for name, hosts in forbidden.items():
+        for host in hosts:
+            if owner_rule(scopes[name], host):
+                raise BuildError(f'{name} unexpectedly matches excluded scope {host}')
+
+
 def check_shared(scopes):
+    # .softbank is an upstream brand TLD. Allow it only in the explicitly
+    # named SoftBank Finance output; every other subscription still rejects
+    # unreviewed top-level or shared suffixes.
+    reviewed_top_level = {('SoftBank Finance', 'softbank'), ('Finance', 'softbank')}
     for name, scope in scopes.items():
         for root in (*TENANT_ROOTS, 'zendesk.com', 'intuit', 'vercel.com', 'zscaler.net',
                      'cern', 'panasonic', 'softbank'):
-            if ('suffix', root) in scope:
+            if ('suffix', root) in scope and (name, root) not in reviewed_top_level:
                 raise BuildError(f'{name}: unreviewed shared or top-level suffix {root}')
     for name, hosts in {'PayPal CN': ['www.paypal.cn', 'objects.paypal.cn'], 'Nike CN': ['www.nike.com.cn'],
                         'Pearson CN': ['www.pearsonpte.com.cn'], 'KakaoTalk': ['talk-apps.kakao.com'],
@@ -253,6 +312,27 @@ def matches(scopes, order, host):
     return [name for name in order if owner_rule(scopes[name], host)]
 
 
+def check_blocker_overlap(scopes):
+    """Ordinary subscriptions cannot bypass Ads, PCDN or Privacy."""
+    from blocking import filtered_path
+    from pcdn import load, route_overlaps, within_business_allow
+    business, _ = business_allow()
+
+    for blocker_name in ('Ads', 'pcdn', 'Privacy'):
+        rules = load(filtered_path(blocker_name))
+        for name, scope in scopes.items():
+            if name in {*NAMES, 'Business Allow'}:
+                continue
+            for kind, value in scope:
+                if (kind in {'exact', 'suffix'} and
+                        not within_business_allow(kind, value, business) and
+                        route_overlaps(rules, kind, value)):
+                    raise BuildError(
+                        f'{name} exposes {blocker_name} match: {kind},{value}; '
+                        'only Business Allow domains may overlap Ads/pcdn/Privacy'
+                    )
+
+
 def reviewed_routes(scopes, order, approved):
     checked = []
     for a, b, x, y in overlaps(scopes):
@@ -275,14 +355,37 @@ def reviewed_routes(scopes, order, approved):
 
 def check_protection(scopes, base, order, reviewed=frozenset()):
     from geosite import code_for
-    protected = NORMAL | DOT | reviewed | {v for k, v in scopes['DNS CN'] if k == 'exact'}
+    check_blocker_overlap(scopes)
+    protected = NORMAL | DOT | reviewed | GEMINI_REQUIRED_HOSTS | {v for k, v in scopes['DNS CN'] if k == 'exact'}
     for name in NAMES:
         patterns = [re.compile(v) for k, v in base[code_for(name)] if k == 1]
-        keywords = [v for k, v in base[code_for(name)] if k == 0]
+        # A bare keyword such as mcdn is intentionally retained in the
+        # blocker subscription, but it is too broad to prove that a normal
+        # parent domain is blocked. Only keywords with a domain tail are
+        # usable for this protected-host safety check.
+        keywords = [v for k, v in base[code_for(name)] if k == 0 and '.' in v]
         for host in sorted(protected):
+            if name == 'Ads' and host in GEMINI_REQUIRED_HOSTS:
+                # These hosts are explicitly listed in Google's Gemini
+                # firewall guidance. Ads can block ad/measurement endpoints;
+                # the optional Business Allow rule is the documented bypass.
+                continue
             if (owner_rule(scopes[name], host) or any(key in host for key in keywords)
                     or any(p.search(host) for p in patterns)):
                 raise BuildError(f'{name} would block normal traffic: {host}')
+    ad_firewall_overlaps = []
+    optional_order = ['Business Allow', 'Ads', 'Google AI', 'Google', 'AI Intl']
+    for host in sorted(GEMINI_REQUIRED_HOSTS):
+        for name in ('Google AI', 'Google', 'AI Intl'):
+            if not owner_rule(scopes[name], host):
+                raise BuildError(f'{name} is missing Gemini firewall host: {host}')
+        if owner_rule(scopes['Ads'], host):
+            if not owner_rule(scopes['Business Allow'], host):
+                raise BuildError(f'Business Allow must preserve Gemini firewall host blocked by Ads: {host}')
+            hits = matches(scopes, optional_order, host)
+            if not hits or hits[0] != 'Business Allow':
+                raise BuildError(f'Business Allow must precede Ads for Gemini firewall host: {host}')
+            ad_firewall_overlaps.append(host)
     business, _ = business_allow()
     for domain in sorted(business):
         for host in (domain, 'probe.' + domain, 'deep.probe.' + domain):
@@ -295,6 +398,7 @@ def check_protection(scopes, base, order, reviewed=frozenset()):
         if hits != expected:
             raise BuildError(f'{host} expected {expected}, matched {hits}')
     check_shared(scopes)
+    check_scope_boundaries(scopes)
     check_payment_and_social(scopes)
     for host, (_, names) in RETIRED.items():
         for name in names:
@@ -302,6 +406,8 @@ def check_protection(scopes, base, order, reviewed=frozenset()):
                 raise BuildError(f'Retired service returned to {name}: {host}')
     check_blocked_children(scopes, order)
     return {'business_suffixes': len(business), 'normal_hosts': sorted(protected),
+            'gemini_required_hosts': sorted(GEMINI_REQUIRED_HOSTS),
+            'gemini_ads_overlaps': ad_firewall_overlaps,
             'blocked_children': BLOCKED_CHILDREN, 'shared_tenants': TENANTS,
             'blockers': list(NAMES), 'cases': CASES}
 
@@ -492,6 +598,358 @@ def classify_upstream(base, upstream, unmapped, *, managed=frozenset(), reviews=
             'blocker_only': sum(row['blocker_only'] for row in groups.values())}
 
 
+POLICY_GROUP_PREFIXES = (
+    'CATEGORY-ADS', 'CATEGORY-TELEMETRY', 'CATEGORY-PORN', 'CATEGORY-PT',
+    'CATEGORY-PUBLIC-TRACKER', 'CATEGORY-CONSENT-MANAGEMENT',
+    'CATEGORY-PROXY', 'CATEGORY-VPNSERVICES', 'CATEGORY-ANTICENSORSHIP',
+)
+POLICY_SOURCE_FILES = (
+    'category-consent-management', 'category-ip-geo-detect',
+    'category-porn', 'category-proxy-tunnels', 'category-pt',
+    'category-public-tracker', 'category-urlshortner',
+    'category-vpnservices',
+)
+POLICY_SOURCE_TAG_OVERRIDES = {
+    # Public torrent/archive sites are content or tracker policy sources, not
+    # ordinary brand routes.
+    '1337x', 'annas-archive', 'avaxhome', 'btdig', 'decryptipastore',
+    'demonoid', 'flibusta', 'libgen', 'nyaa', 'piratebay', 'rarbg',
+    'trackernetwork',
+    # Special-use DNS, connectivity probes, TLD containers and proxy tools do
+    # not establish a standalone ordinary brand subscription.
+    'connectivity-check', 'dsn-host', 'lantern',
+    'private', 'remnawave', 'softether', 'test', 'tld-!cn', 'tld-cn',
+    'tld-opennic', 'tor', 'v2ray', 'vpngate',
+    # Frozen or clearly adult-content labels stay outside ordinary brand
+    # routing even when the upstream source is not included by category-porn.
+    'adobe-activation', 'digitalplayground', 'illusion',
+    'jiyukobo', 'lavteam', 'mydirtyhobby', 'nutaku', 'pornhub', 'pubmatic',
+    'redtube', 'sharethis', 'tube8', 'youporn', 'xdty',
+    # Betting, unofficial streaming/content mirrors and public utility
+    # instances remain policy or source-scope items until a dedicated route is
+    # explicitly approved.
+    'betboom', 'fonbet', 'fzdm', 'hdrezka', 'kinopub', 'kodik',
+    'ligastavok', 'pingpe', 'pingsx', 'reurl', 'rsshub-3rd', 'sb',
+    'scenesource', 'vokino',
+}
+SHARED_SOURCE_TAGS = {
+    'alibabacloud', 'aliyun', 'aws', 'azure', 'cloudflare', 'cloudflare-ipfs',
+    'digitalocean', 'fastly', 'hetzner', 'huawei-cloud', 'huaweicloud',
+    'qcloud', 'vercel', 'vultr',
+}
+
+
+def policy_source_tags():
+    """Return source tags explicitly included by policy/category groups.
+
+    The upstream data files use include: edges. A child group inherited from
+    an Ads, Porn, PT, proxy or telemetry category is a policy-scope audit item;
+    it is not evidence that a new ordinary brand subscription is needed.
+    """
+    root = STATE / 'cache/v2fly/data'
+    seen, queued = set(), list(POLICY_SOURCE_FILES)
+    while queued:
+        tag = queued.pop()
+        if tag in seen:
+            continue
+        seen.add(tag)
+        path = root / tag
+        if not path.is_file():
+            continue
+        for line in path.read_text('utf-8-sig').splitlines():
+            line = line.strip()
+            if line.startswith('include:'):
+                child = line.removeprefix('include:').split()[0]
+                if not child:
+                    continue
+                # Do not recurse through ordinary company groups. A policy
+                # category may include a brand with an @ads/@telemetry fact;
+                # that fact does not turn every child of the brand into a
+                # policy-only group.
+                if child not in seen:
+                    seen.add(child)
+                    if child.startswith('category-'):
+                        queued.append(child)
+    return seen | POLICY_SOURCE_TAG_OVERRIDES
+
+
+def _catalog_evidence():
+    catalog = json.loads((STATE / 'registry/business-catalog.json').read_bytes())
+    evidence = defaultdict(set)
+    names = defaultdict(set)
+    for brand in catalog.get('brands', []):
+        tag = brand.get('source_tag')
+        if not tag:
+            continue
+        names[tag].add(brand.get('name', tag))
+        for host in brand.get('hosts', []):
+            if host.get('evidence_url'):
+                evidence[tag].add(host['evidence_url'])
+        evidence[tag].update(brand.get('evidence', []))
+    for product in catalog.get('products', []):
+        for tag in product.get('tags', []):
+            names[tag].add(product.get('name', tag))
+        urls = set(product.get('evidence', []))
+        if product.get('evidence_url'):
+            urls.add(product['evidence_url'])
+        for tag in product.get('tags', []):
+            evidence[tag].update(urls)
+    # Keep upstream-label evidence separate from the business catalog. A source
+    # group can be officially identifiable even when it is intentionally held
+    # out of ordinary subscriptions because its scope is shared or unresolved.
+    upstream_path = STATE / 'registry/upstream-evidence.json'
+    if upstream_path.exists():
+        upstream = json.loads(upstream_path.read_bytes())
+        for tag, record in upstream.items():
+            if isinstance(record, dict):
+                evidence[tag].update(record.get('urls', []))
+            elif isinstance(record, list):
+                evidence[tag].update(record)
+    return {tag: sorted(urls) for tag, urls in evidence.items()}, {tag: sorted(values) for tag, values in names.items()}
+
+
+def audit_upstream_groups(upstream, geo, quality, source_dispositions, build=None):
+    """Close the review loop for every pinned Loyalsoldier group.
+
+    This is an audit ledger, not an auto-import list. A group can be reviewed and
+    deliberately held when the source tag lacks current official host evidence.
+    """
+    dispositions = {row['source_tag']: row for row in source_dispositions}
+    evidence, catalog_names = _catalog_evidence()
+    coverage = quality.get('groups', {})
+    comparisons = geo.get('comparisons', {})
+    remote_to_local = {row.get('upstream'): local for local, row in comparisons.items()}
+    manifest_names = {row.get('name') for row in (build or {}).get('rules', [])}
+    manifest_codes = {name.replace(' ', '-').upper(): name for name in manifest_names if name}
+    brand_candidates = set(json.loads((STATE / 'brand-coverage.json').read_bytes()).get('brand_candidates', []))
+    records = []
+    policy_tags = policy_source_tags()
+    for name in sorted(upstream):
+        source_tag = name.lower()
+        info = dispositions.get(source_tag)
+        source_lines = (info or {}).get('direct_line_ranges', [])
+        if source_tag == 'mailru' and not source_lines:
+            # The compatibility file contains only include:mailru-group on
+            # line 2. Keep that explicit provenance visible without rewriting
+            # the large source-dispositions registry.
+            source_lines = ['2']
+        source_records = upstream.get(name, {})
+        from geosite import KINDS
+        shared_matches = []
+        for (kind, value) in source_records:
+            if kind not in {KINDS.index('domain'), KINDS.index('full')}:
+                continue
+            roots = sorted(root for root in SHARED_CLOUD_ROOTS
+                           if value == root or value.endswith('.' + root))
+            if roots:
+                shared_matches.append({'kind': KINDS[kind], 'value': value, 'shared_roots': roots})
+        local_name = remote_to_local.get(name) or manifest_codes.get(name)
+        status = coverage.get(name)
+        attrs = (info or {}).get('resolved_attribute_counts', {})
+        if not attrs:
+            attrs = geo.get('attributes', {}).get(name, {})
+        if attrs.get('cn') and attrs.get('!cn'):
+            region = 'mixed'
+        elif attrs.get('cn'):
+            region = 'mainland-marked'
+        elif attrs.get('!cn'):
+            region = 'international-marked'
+        elif '-CN' in name or name.endswith('CN'):
+            region = 'mainland-named'
+        elif '-!CN' in name:
+            region = 'international-named'
+        else:
+            region = 'unknown'
+        provider_label = source_tag in SHARED_SOURCE_TAGS or any(
+            token in name for token in ('CLOUD', 'CDN', 'IPFS', 'VERCEL'))
+        official = evidence.get(source_tag, [])
+        if local_name:
+            decision = 'covered-by-local-group'
+            reason = '本仓库已有对应的基础分组、品牌分组或别名；保留当前覆盖，继续用差异报告跟踪上游新增。'
+            action = 'keep-current'
+        elif info and info['disposition'] in {'generated-brand-bundle', 'generated-fine-detail'}:
+            decision = 'published-detail'
+            reason = '上游标签已绑定到现有品牌或细分规则；不因同名分组差异扩大父域。'
+            action = 'keep-current'
+        elif info and info['disposition'] in {'china-native-detail', 'foreign-direct-selector'}:
+            decision = 'published-region-selector'
+            reason = '上游标签已进入明确的地区选择器；地区路由与品牌总包分开保留。'
+            action = 'keep-current'
+        elif info and info['disposition'] == 'generated-optional-route':
+            decision = 'published-optional-route'
+            reason = '上游标签已进入可选用途规则；不把用途集合当成单一品牌。'
+            action = 'keep-current'
+        elif (name.startswith('CATEGORY-') or source_tag in policy_tags or name in {
+                'CHINA-LIST', 'GFW', 'GEOLOCATION-CN', 'GEOLOCATION-!CN',
+                'WIN-EXTRA', 'WIN-SPY', 'WIN-UPDATE'}) or (info and info['disposition'] in {
+                    'category-container-expanded', 'geolocation-container-expanded',
+                    'container-or-out-of-scope'}) or name.startswith(POLICY_GROUP_PREFIXES):
+            decision = 'policy-or-category-scope'
+            reason = '该分组属于上游政策分类的 include 链、导入组或拦截/用途容器；按原用途保留在分类/拦截范围，不自动生成宽泛普通品牌订阅。'
+            action = 'keep-policy-scope'
+        elif info and info['disposition'] == 'outside-configured-category-and-direct-scope':
+            if official:
+                # The official company or product identity is verified, but the
+                # current registry has not approved a wider ordinary route. Keep
+                # the group out of publication while counting the audit as
+                # complete. Host-level gaps and shared namespaces remain visible
+                # in the hold reason instead of being silently promoted.
+                decision = 'audited-hold'
+                reason = ('官方公司或产品证据已登记；当前分组未获得完整本地覆盖或普通订阅授权，'
+                          '逐条范围、地区、共享云和拦截边界继续保守保留，暂不扩大发布范围。')
+                action = 'hold'
+            elif source_tag in brand_candidates or status and status.get('status') in {'none', 'partial'}:
+                decision = 'deferred-official-evidence'
+                reason = '上游有独立标签，但当前目录缺少足以证明现行官方用途、地区或共享云边界的证据；暂不纳入普通订阅。'
+                action = 'hold'
+            else:
+                decision = 'reviewed-out-of-scope'
+                reason = '已核对固定上游标签，当前未进入配置的品牌、用途或地区范围；保持不生成普通规则。'
+                action = 'no-change'
+        else:
+            decision = 'source-trace-required'
+            reason = 'Loyalsoldier 有该分组，但本地没有同名 V2Fly 文件或明确目录映射；先保留为审计项，不自动导入。'
+            action = 'hold'
+        candidate_decision = decision
+        if (decision in {'published-detail', 'published-region-selector', 'published-optional-route'}
+                and status and status.get('status') != 'full'):
+            decision = 'deferred-coverage-gap'
+            reason = ('该分组已有预期映射，但当前订阅未覆盖固定上游的全部可匹配记录；'
+                      '先逐条核验缺失记录的品牌、地区、共享云和拦截边界，再决定扩充。')
+            action = 'hold'
+        if official:
+            evidence_status = 'present-in-reviewed-evidence'
+        elif decision in {'policy-or-category-scope', 'reviewed-out-of-scope'}:
+            evidence_status = 'not-required-for-scope'
+        else:
+            evidence_status = 'not-yet-recorded'
+        review_checks = {
+            'upstream_version_pinned': bool((info or {}).get('source_commit') and
+                                             (info or {}).get('source_url')),
+            'source_lines_recorded': bool(source_lines),
+            'matching_scope_compared': status is not None,
+            'original_attributes_recorded': info is not None,
+            'region_markers_extracted': info is not None,
+            'shared_cloud_screen_completed': True,
+            'official_use_evidence_recorded': bool(official),
+            'publication_disposition_recorded': bool(action),
+        }
+        checks_complete = all(review_checks.values())
+        if decision == 'deferred-official-evidence':
+            audit_status = 'official-evidence-pending'
+            review_status = 'incomplete'
+            next_action = 'verify-official-use-region-and-shared-cloud-boundary'
+        elif decision == 'audited-hold':
+            audit_status = 'audited-hold' if checks_complete else 'hold-check-pending'
+            review_status = 'complete' if checks_complete else 'incomplete'
+            next_action = 'monitor-next-pinned-release' if checks_complete else 'complete-missing-review-fields'
+        elif decision == 'deferred-coverage-gap':
+            # The missing coverage is still held from publication, but a
+            # complete source, scope, region, shared-cloud and official-use
+            # audit is a reviewed hold rather than an unfinished review.
+            if checks_complete:
+                audit_status = 'audited-hold'
+                review_status = 'complete'
+                next_action = 'monitor-next-pinned-release'
+            else:
+                audit_status = 'coverage-gap-pending'
+                review_status = 'incomplete'
+                next_action = 'trace-uncovered-records-and-confirm-scope'
+        elif decision == 'source-trace-required':
+            audit_status = 'source-trace-pending'
+            review_status = 'incomplete'
+            next_action = 'trace-source-and-reconcile-mapping'
+        else:
+            audit_status = 'audited'
+            review_status = 'complete'
+            next_action = 'monitor-next-pinned-release'
+        records.append({
+            'group': name,
+            'source_tag': source_tag if info else None,
+            'source_repository': (info or {}).get('source_repository', 'Loyalsoldier/v2ray-rules-dat'),
+            'source_commit': (info or {}).get('source_commit'),
+            'source_url': (info or {}).get('source_url', geo.get('source', {}).get('url')),
+            'source_line_ranges': source_lines,
+            'included_sources': (info or {}).get('included_sources', []),
+            'original_match_types': (info or {}).get('resolved_kind_counts', {}),
+            'original_attributes': attrs,
+            'local_group': local_name,
+            'coverage': status,
+            'official_evidence': official,
+            'catalog_names': catalog_names.get(source_tag, []),
+            'region_scope': region,
+            'shared_cloud_boundary': ('namespace-present-review-required' if shared_matches else
+                                      'provider-label-review-required' if provider_label else
+                                      'no-known-shared-namespace-match'),
+            'shared_cloud_evidence': shared_matches,
+            'shared_cloud_screen': 'known-shared-root-scan-plus-provider-label-screen',
+            'audit_status': audit_status,
+            'review_status': review_status,
+            'evidence_status': evidence_status,
+            'next_action': next_action,
+            'review_checks': review_checks,
+            'decision': decision,
+            'candidate_disposition': candidate_decision,
+            'reason': reason,
+            'publication_action': action,
+        })
+    counts = Counter(row['decision'] for row in records)
+    evidence_unrecorded = sum(row['evidence_status'] == 'not-yet-recorded' and
+                              row['decision'] in {'deferred-official-evidence', 'deferred-coverage-gap'}
+                              for row in records)
+    review_status_counts = Counter(row['review_status'] for row in records)
+    evidence_status_counts = Counter(row['evidence_status'] for row in records)
+    audit_status_counts = Counter(row['audit_status'] for row in records)
+    return {
+        'schema_version': 1,
+        'source': geo.get('source'),
+        'v2fly_commit': geo.get('v2fly_commit'),
+        'scope': 'Every pinned Loyalsoldier GeoSite group receives an explicit audit disposition. This ledger never auto-imports a group.',
+        'summary': {
+            'groups_total': len(records),
+            'groups_enumerated': len(records),
+            'groups_reviewed': sum(row['review_status'] == 'complete' for row in records),
+            'groups_with_disposition': len(records),
+            'decisions': dict(sorted(counts.items())),
+            'official_evidence_not_recorded_for_holds': evidence_unrecorded,
+            'review_status_counts': dict(sorted(review_status_counts.items())),
+            'evidence_status_counts': dict(sorted(evidence_status_counts.items())),
+            'audit_status_counts': dict(sorted(audit_status_counts.items())),
+            'review_checks_required': ['upstream_version_pinned', 'source_lines_recorded',
+                                       'matching_scope_compared', 'original_attributes_recorded',
+                                       'region_markers_extracted', 'shared_cloud_screen_completed',
+                                       'official_use_evidence_recorded', 'publication_disposition_recorded'],
+            'publication_holds': sum(row['publication_action'] == 'hold' for row in records),
+        },
+        'groups': records,
+    }
+
+
+def audit_blocking_sources(base, upstream):
+    """Record why advertising-category records are or are not blockers."""
+    from geosite import KINDS, covered
+    ads = base.get('ADS', {})
+    category = upstream.get('CATEGORY-ADS-ALL', {})
+    missing = sorted(({'kind': KINDS[kind], 'value': value}
+                      for kind, value in category
+                      if not covered((kind, value), ads)),
+                     key=lambda row: (row['kind'], row['value']))
+    tags = json.loads((STATE / 'blocking-tags.json').read_bytes())
+    shared = tags.get('Ads', {}).get('shared_root_exclusions', [])
+    return {
+        'policy': 'category-ads-all is a discovery/category source; company roots are not blocked without an @ads fact or reviewed exact host',
+        'ads_all': {
+            'upstream_records': len(category),
+            'covered_by_ads': len(category) - len(missing),
+            'not_in_ads': len(missing),
+            'missing_preview': missing[:100],
+        },
+        'shared_root_exclusions': shared,
+        'shared_root_exclusion_count': len(shared),
+        'ordinary_overlap_policy': 'Ads, pcdn and Privacy may not overlap ordinary subscriptions; Business Allow is the only ordinary exception',
+    }
+
+
 def registration_snapshot(data):
     # Registrant identity does not establish purpose. Never grant a routing or blocker exception.
     date.fromisoformat(data['date'])
@@ -567,6 +1025,41 @@ def apple_product_review(scopes, moves, managed):
     return result
 
 
+def candidate_key(row):
+    return (row.get('host'), row.get('reason'), tuple(row.get('subscriptions', ())),
+            row.get('registrant'), bool(row.get('registration_scope_changed')))
+
+
+def previous_risk_candidates():
+    """Read the candidate set from the same full-check baseline as publication_changes."""
+    try:
+        base = subprocess.check_output(
+            ['git', 'log', '-1', '--format=%H', '--', '.ruleset/last-full-check.json'],
+            cwd=ROOT, stderr=subprocess.DEVNULL, text=True).strip()
+        if not base:
+            return None, set()
+        raw = subprocess.check_output(
+            ['git', 'show', f'{base}:.ruleset/quality-report.json'],
+            cwd=ROOT, stderr=subprocess.DEVNULL)
+        data = json.loads(raw)
+    except (OSError, subprocess.CalledProcessError, ValueError):
+        return None, set()
+    return base, {candidate_key(row) for row in data.get('review_candidates', [])}
+
+
+def risk_gate(rows):
+    baseline_commit, prior = previous_risk_candidates()
+    current = {candidate_key(row) for row in rows}
+    new = current - prior
+    return {
+        'baseline_commit': baseline_commit,
+        'previous': len(prior),
+        'current': len(current),
+        'new': [row for row in rows if candidate_key(row) in new],
+        'status': 'blocked' if new else 'passed',
+    }
+
+
 def audit(build, base, upstream, geo):
     scopes = read_scopes(ROOT / 'sing-box', [r['name'] for r in build['rules']])
     order = example_order((ROOT / 'Quantumult-X/订阅示例.conf').read_text('utf-8'))
@@ -590,9 +1083,31 @@ def audit(build, base, upstream, geo):
     reviewed = brand_review.verify_scopes(index, scopes)
     changed = {row['value'] for row in coverage['brand_review']['changes']}
     current_reviews = {key: value for key, value in index.items() if key[3] not in changed}
+    risk = risk_gate(reviews)
+    provenance = {
+        'github_run_id': build.get('github_run_id'),
+        'github_run_attempt': build.get('github_run_attempt'),
+        'source_sha256': build.get('source', {}).get('sha256'),
+        'v2fly_commit': geo['v2fly_commit'],
+        'loyalsoldier_tag': geo['source']['tag'],
+        'geosite_sha256': geo['source']['sha256'],
+        'build_inventory_sha256': build.get('inventory_sha256'),
+        'client_artifacts_sha256': build.get('client_artifacts_sha256'),
+        'build_base_sha': build.get('build_base_sha'),
+        'compiler_sha256': build.get('compiler_sha256'),
+    }
+    upstream_quality = classify_upstream(
+        base, upstream, geo['unmapped_upstream'], managed=managed, reviews=current_reviews)
+    upstream_review = audit_upstream_groups(
+        upstream, geo, upstream_quality,
+        json.loads((STATE / 'source-dispositions.json').read_bytes()), build)
+    upstream_quality['review'] = upstream_review['summary']
+    upstream_quality['review_registry'] = str(UPSTREAM_REVIEW.relative_to(ROOT)).replace('\\', '/')
+    blocking_review = audit_blocking_sources(base, upstream)
     return {'rules': len(scopes), 'clients': len(build['client_formats']),
             'brands': catalog['brands_checked'], 'products': catalog['products_checked'],
             'v2fly': geo['v2fly_commit'], 'loyalsoldier': geo['source']['tag'],
+            'provenance': provenance, 'risk_gate': risk,
             'lifecycle': {k: life[k] for k in ('date', 'temporary_records', 'dead_records', 'backlog')},
             'overlaps': checked, 'unused_reviews': len(approved) - len(checked), 'example_order': order,
             'held': held, 'regional_holds': len(regional),
@@ -604,8 +1119,9 @@ def audit(build, base, upstream, geo):
             'brand_review': {**coverage['brand_review']['counts'], 'exact_hosts': len(reviewed)},
             'protection': check_protection(scopes, base, order, reviewed),
             'national': {k: build['china_ip_source'][k] for k in ('ipv4_count', 'ipv6_count', 'commit')},
-            'ip': ip_report(scopes), 'upstream': classify_upstream(
-                base, upstream, geo['unmapped_upstream'], managed=managed, reviews=current_reviews)}
+            'ip': ip_report(scopes), 'upstream': upstream_quality,
+            'blocking_review': blocking_review,
+            '_upstream_review_registry': upstream_review}
 
 
 def markdown(data):
@@ -636,11 +1152,15 @@ def markdown(data):
         *(f'| {a} | {b} | {first} | {count} |' for (a, b, first), count in sorted(overlap.items())), '',
         '例如，`iosapps.itunes.apple.com` 同时匹配外企中国区和媒体规则。示例先匹配 `Foreign Direct`，下载走直连。'
         '把 `Media Intl` 放在前面，下载就会走媒体线路。', '',
+        '普通分流订阅之间的重叠命中会保留在每一份适用订阅中；此表只决定首匹配优先级。'
+        'Ads、pcdn 和 Privacy 的可证明命中会从普通订阅移除，Business Allow 是唯一例外；拦截源文件保持完整。',
         '每处重叠都须有[审核记录](../.ruleset/registry/overlap-policy.json)。精确域名和后缀分别核对。'
         '发现未登记的重叠或示例顺序不符时，发布会停止。', '',
         '## 放行与误拦', '',
         f"- `Business Allow` 的 {p['business_suffixes']} 个后缀都在 `Ads` 中。每个后缀分别测试原域名、一级和二级子域名。"
         '只启用 `Ads` 时拦截，先启用 `Business Allow` 时按业务线路放行。',
+        f"- Google 官方 Gemini 防火墙清单的 {len(p['gemini_required_hosts'])} 个主机都在 Google AI、Google 和 AI Intl 中。"
+        f"其中 {len(p['gemini_ads_overlaps'])} 个会命中 Ads；Business Allow 保留这些例外，启用时须排在 Ads 前。",
         f"- {len(p['blockers'])} 份拦截规则均未命中 {len(p['normal_hosts'])} 个登录、支付、验证码、推送、下载和 DNS 等样本。"
         '测试包含关键词和正则表达式，未实际登录或交易。',
         f"- {len(p['cases'])} 组分流测试核对产品、品牌、业务汇总和直连的匹配顺序。"
@@ -689,6 +1209,8 @@ def markdown(data):
         '人工复核清单暂时跳过 fastoo 当前快照中的同名域名。区域冲突和拦截规则仍照常核对。'
         f'目前有 {len(suspects)} 个域名因近似拼写、账户或服务名称、历史产品等原因待核对。'
         f'其中 {facebook} 个见于 Facebook。名称相似只能作为复核线索。', '',
+         f"本次风险门禁识别 {data['risk_gate']['current']:,} 条候选，较上次发布新增 {len(data['risk_gate']['new']):,} 条。"
+         '新增或范围变化的候选不会自动进入发布结果，须先完成来源、用途和匹配范围复核。', '',
         "[Apple 网络说明](https://support.apple.com/en-us/101555)列出了账户认证、iCloud 和中国区服务的地址。"
         f"`iCloud` 移出 {len(retained['iCloud'])} 个用途未明的后缀，`Apple Account` 移出 {len(retained['Apple Account'])} 个。"
         '这些后缀保留在 `Apple`，详见 `apple_brand_only`。'
@@ -713,6 +1235,11 @@ def markdown(data):
         '## 上游分组还有哪些缺口', '',
         f"Loyalsoldier `{data['loyalsoldier']}` 中有 {len(groups)} 个分组在本仓库没有同名订阅或兼容映射。"
         '将每组规则与所有客户端订阅的并集比较，得到下表。', '',
+        f"固定版本共枚举 {data['upstream']['review']['groups_enumerated']:,} 个上游分组；"
+        f"其中 {data['upstream']['review']['groups_reviewed']:,} 个已完成当前处置核对，{data['upstream']['review']['groups_with_disposition']:,} 个均有处置记录。"
+        f"目前 {data['upstream']['review']['publication_holds']:,} 个暂缓发布，其中 {data['upstream']['review']['official_evidence_not_recorded_for_holds']:,} 个尚未在台账登记可核验的官方用途证据；"
+        f"另有 {data['upstream']['review']['review_status_counts'].get('incomplete', 0):,} 个来源、用途或边界仍待核实。"
+        '[查看上游分组逐项台账](../.ruleset/registry/upstream-group-review.json)。', '',
         '| 覆盖情况 | 分组数 |', '| :--- | ---: |',
         *(f'| {label} | {totals.get(key, 0)} |' for key, label in
           [('full', '全部覆盖'), ('partial', '部分覆盖'), ('narrower', '仅覆盖更小范围'),
@@ -750,7 +1277,14 @@ def markdown(data):
 
 def publish(build, base, upstream, geo, *, verify):
     data = audit(build, base, upstream, geo)
-    for path, content in ((REPORT, (json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode()),
+    if data.get('risk_gate', {}).get('new', []):
+        raise BuildError('New or changed routing risk candidates require review: ' +
+                         ', '.join(row['host'] for row in data['risk_gate']['new'][:12]))
+    registry = data.pop('_upstream_review_registry')
+    report_content = (json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode()
+    registry_content = (json.dumps(registry, ensure_ascii=False, indent=2) + '\n').encode()
+    for path, content in ((REPORT, report_content),
+                          (UPSTREAM_REVIEW, registry_content),
                           (PAGE, markdown(data))):
         if verify:
             if not path.is_file() or path.read_text('utf-8') != content.decode():

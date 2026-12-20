@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 476
+# Updated: 2026/12/20
+# Rule Count: 478
 
 host,21vbc.com,direct
 host,21vbluecloud.com,direct
@@ -66,7 +66,6 @@ host,gvt2-cn.com,direct
 host,images-cn-8.ssl-images-amazon.com,direct
 host,images-cn.ssl-images-amazon.com,direct
 host,iosapps.itunes.apple.com,direct
-host,ipcdn.apple.com,direct
 host,is1-ssl.mzstatic.com,direct
 host,is1.mzstatic.com,direct
 host,is2-ssl.mzstatic.com,direct
@@ -269,6 +268,7 @@ host-suffix,dell.com.cn,direct
 host-suffix,dellemc.com.cn,direct
 host-suffix,dellmobile.cn,direct
 host-suffix,delltechnologies.com.cn,direct
+host-suffix,didiglobal.com,direct
 host-suffix,dota2.com.cn,direct
 host-suffix,dota2.wmsj.cn,direct
 host-suffix,duolingo.cn,direct
@@ -382,6 +382,7 @@ host-suffix,nikerunclub.cn,direct
 host-suffix,nikerunclub.com.cn,direct
 host-suffix,nikerunning.com.cn,direct
 host-suffix,nikestore.cn,direct
+host-suffix,notify.windows.com,direct
 host-suffix,nvidia.cn,direct
 host-suffix,nwcdcloud.cn,direct
 host-suffix,nwcdcloud.com.cn,direct
@@ -460,6 +461,7 @@ host-suffix,webex.com.cn,direct
 host-suffix,windowsazure.cn,direct
 host-suffix,windowsazurestatus.cn,direct
 host-suffix,wmsjsteam.com,direct
+host-suffix,wns.windows.com,direct
 host-suffix,xboxlive.cn,direct
 host-suffix,xn--bnq297cix3a.cn,direct
 host-suffix,xn--czrs0t4phtr3a.cn,direct

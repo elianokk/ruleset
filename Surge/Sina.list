@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 26
+# Updated: 2026/12/16
+# Rule Count: 27
 
 DOMAIN-SUFFIX,97973.com
 DOMAIN-SUFFIX,krcom.cn
@@ -24,6 +24,7 @@ DOMAIN-SUFFIX,wbimg.com
 DOMAIN-SUFFIX,wcdn.cn
 DOMAIN-SUFFIX,weibo
 DOMAIN-SUFFIX,weibo.cn
+DOMAIN-SUFFIX,weibo.com
 DOMAIN-SUFFIX,weibo.com.cn
 DOMAIN-SUFFIX,weibocdn.com
 DOMAIN-SUFFIX,weibopay.com

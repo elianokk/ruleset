@@ -2,8 +2,8 @@
 #
 # For more information about this list, see: https://pgl.yoyo.org/adservers/
 # ----
-# last updated:           Sun, 13 Dec 2026 21:29:06 GMT
-# entries:                1320
+# last updated:           Fri, 18 Dec 2026 18:55:06 GMT
+# entries:                1317
 # format:                 hosts (hosts -- in hosts file format)
 # credits:                Peter Lowe - pgl@yoyo.org - https://pgl.yoyo.org/ - https://twitter.com/pgl
 # this URL:               https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1
@@ -93,7 +93,6 @@
 127.0.0.1 aloofmetal.com
 127.0.0.1 aloofvest.com
 127.0.0.1 amazingcounters.com
-127.0.0.1 ampscamp.net
 127.0.0.1 analytics-fe.digital-cloud-prem.medallia.eu
 127.0.0.1 analytics-production.hapyak.com
 127.0.0.1 analytics.adpost.org
@@ -127,7 +126,6 @@
 127.0.0.1 analytics.tiktok.com
 127.0.0.1 analytics.xelondigital.com
 127.0.0.1 analytics.yahoo.com
-127.0.0.1 analyticsapi.happypancake.net
 127.0.0.1 ancientact.com
 127.0.0.1 annoyedairport.com
 127.0.0.1 annoyingacoustics.com
@@ -372,7 +370,6 @@
 127.0.0.1 counter.snackly.co
 127.0.0.1 counter.yadro.ru
 127.0.0.1 counting.kmindex.ru
-127.0.0.1 cowbelltime.com
 127.0.0.1 cozyhillside.com
 127.0.0.1 cqcounter.com
 127.0.0.1 crashchance.com
@@ -430,7 +427,6 @@
 127.0.0.1 dnsdelegation.io
 127.0.0.1 dockdigestion.com
 127.0.0.1 dogcollarfavourbluff.com
-127.0.0.1 doqpm.click
 127.0.0.1 dotmetrics.net
 127.0.0.1 dotomi.com
 127.0.0.1 doubleclick.com
@@ -473,6 +469,7 @@
 127.0.0.1 evencoating.com
 127.0.0.1 eventexistence.com
 127.0.0.1 events-eu.freshsuccess.com
+127.0.0.1 events-temp.artlist.io
 127.0.0.1 events-us.freshsuccess.com
 127.0.0.1 events.hotjar.io
 127.0.0.1 everesttech.net
@@ -601,9 +598,7 @@
 127.0.0.1 hystericalcloth.com
 127.0.0.1 i305175.net
 127.0.0.1 icptrack.com
-127.0.0.1 icywinter.com
 127.0.0.1 ilead.itrack.it
-127.0.0.1 immensehoney.com
 127.0.0.1 imp.i312864.net
 127.0.0.1 impossibleexpansion.com
 127.0.0.1 incoming-telemetry.thunderbird.net
@@ -787,7 +782,6 @@
 127.0.0.1 obscenesidewalk.com
 127.0.0.1 oceancloudhosts.com
 127.0.0.1 offers.gateway-lts450.com
-127.0.0.1 offers.ltsc-has.com
 127.0.0.1 offshoregeology.com
 127.0.0.1 ojrq.net
 127.0.0.1 onclickads.net
@@ -944,6 +938,7 @@
 127.0.0.1 ruralrobin.com
 127.0.0.1 s.appreports.net
 127.0.0.1 s.click.aliexpress.com
+127.0.0.1 s.ocado.com
 127.0.0.1 s.onlinharshmadia.com
 127.0.0.1 s.uuidksinc.net
 127.0.0.1 samplesamba.com
@@ -1201,6 +1196,7 @@
 127.0.0.1 trackedweb.net
 127.0.0.1 tracker.bannerflow.com
 127.0.0.1 tracker.cdnbye.com
+127.0.0.1 tracker.clawodoo.com
 127.0.0.1 tracker.colatv88xb.cc
 127.0.0.1 tracker.icerocket.com
 127.0.0.1 tracker.metricool.com
@@ -1259,6 +1255,7 @@
 127.0.0.1 tsa-f.webex.com
 127.0.0.1 tsa.webex.com
 127.0.0.1 tumbleicicle.com
+127.0.0.1 tvscipixel.com
 127.0.0.1 twelvedawn.com
 127.0.0.1 twisty.net
 127.0.0.1 typicalteeth.com

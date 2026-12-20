@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 53602
+# Updated: 2026/12/20
+# Rule Count: 53515
 
 domain_set:
   - 21vbc.com
@@ -72,10 +72,18 @@ domain_set:
   - gstatic-cn.com
   - gvt1-cn.com
   - gvt2-cn.com
+  - hunyuan.ap-beijing.tencentcloudapi.com
+  - hunyuan.ap-chengdu.tencentcloudapi.com
+  - hunyuan.ap-chongqing.tencentcloudapi.com
+  - hunyuan.ap-guangzhou.tencentcloudapi.com
+  - hunyuan.ap-nanjing.tencentcloudapi.com
+  - hunyuan.ap-shanghai-fsi.tencentcloudapi.com
+  - hunyuan.ap-shanghai.tencentcloudapi.com
+  - hunyuan.ap-shenzhen-fsi.tencentcloudapi.com
+  - hunyuan.tencentcloudapi.com
   - images-cn-8.ssl-images-amazon.com
   - images-cn.ssl-images-amazon.com
   - iosapps.itunes.apple.com
-  - ipcdn.apple.com
   - is1-ssl.mzstatic.com
   - is1.mzstatic.com
   - is2-ssl.mzstatic.com
@@ -98,6 +106,7 @@ domain_set:
   - oscdn.apple.com
   - osxapps.itunes.apple.com
   - pki-goog.l.google.com
+  - qianfan.baidubce.com
   - qualcomm.cn.cdn.cloudflare.net
   - s.mzstatic.com
   - s1.mzstatic.com
@@ -3110,7 +3119,6 @@ domain_suffix_set:
   - ad-diamond.cn
   - ad-diamond.com
   - ad-scope.com.cn
-  - ad.weixin.qq.com
   - ad64.cn
   - ad720.com
   - ad9377.com
@@ -3195,7 +3203,6 @@ domain_suffix_set:
   - advanced-media-cloud.com
   - advancedcdn.com
   - advancedos.org.cn
-  - adview.com
   - advtj.cn
   - advuser.com
   - adwangmai.com
@@ -3212,7 +3219,6 @@ domain_suffix_set:
   - aeeeg.com
   - aegis-data.cn
   - aegis-info.com
-  - aegis.qq.com
   - aegiskey.com
   - aegmp.com
   - aeiorekmm.com
@@ -3849,7 +3855,6 @@ domain_suffix_set:
   - alibabacloud-esa.com
   - alibabacloud-esa.net
   - alibabacloudagentid.com
-  - alibabacloudsso.com
   - alibabacorp.com
   - alibabadesign.cn
   - alibabadesign.com
@@ -3896,9 +3901,7 @@ domain_suffix_set:
   - alidns.com
   - alidns.net
   - alienskins.cn
-  - aliexpress-media.com
   - aliexpress-service.com
-  - aliexpress.com
   - alifanyi.com
   - alifenxi.cn
   - alifiship.com
@@ -4008,7 +4011,6 @@ domain_suffix_set:
   - aliyunceng.com
   - aliyuncorp.com
   - aliyuncs.cn
-  - aliyuncs.com
   - aliyuncsas.com
   - aliyuncsslb.cn
   - aliyuncsslb.com
@@ -5162,7 +5164,6 @@ domain_suffix_set:
   - baiduads.com
   - baiduapp.com
   - baidubce.cn
-  - baidubce.com
   - baidubce.com.cn
   - baidubce.net
   - baidubce.net.cn
@@ -5524,7 +5525,6 @@ domain_suffix_set:
   - bceapp.com
   - bceappbuilder.com
   - bcebos.cn
-  - bcebos.com
   - bcedns.cn
   - bcedns.com
   - bcedns.net
@@ -11833,7 +11833,6 @@ domain_suffix_set:
   - dnsxv9.com
   - dnsxv9.net
   - do-global.cn
-  - do-global.com
   - do-global.net
   - do1.com.cn
   - do1.net.cn
@@ -12608,7 +12607,6 @@ domain_suffix_set:
   - e-yoo.cn
   - e-yoo.com
   - e-youngo.com
-  - e.qq.com
   - e06fy.cn
   - e0n.cn
   - e114.so
@@ -15508,7 +15506,6 @@ domain_suffix_set:
   - gdsmarthome.org.cn
   - gdsnm.net
   - gdszsrcw.com
-  - gdt.qq.com
   - gdtadx.com
   - gdte.org.cn
   - gdtengnan.com
@@ -16092,7 +16089,6 @@ domain_suffix_set:
   - gouche.com.cn
   - goufw.com
   - gouhuasuan.shop
-  - gouhuo.qq.com
   - gouhuo001.com
   - goup.link
   - goupchuxing.com
@@ -18691,7 +18687,6 @@ domain_suffix_set:
   - huaweiapaas.com
   - huaweicloud-dns.cn
   - huaweicloud-dns.com
-  - huaweicloud-dns.net
   - huaweicloud-idme.cn
   - huaweicloud-idme.com
   - huaweicloud-koophone.cn
@@ -20544,7 +20539,6 @@ domain_suffix_set:
   - istv.cn
   - isuramcc.com
   - isurveylink.com
-  - isvjcloud.com
   - isvjd.com
   - isvjdcloud.com
   - isvopenjd.com
@@ -20873,38 +20867,7 @@ domain_suffix_set:
   - jchunuo.com
   - jciafw.com
   - jcin.com.cn
-  - jcloud-cache.com
-  - jcloud-cache.net
   - jcloud-cdn.cn
-  - jcloud-cdn.com
-  - jcloud-live.com
-  - jcloud-oss.com
-  - jcloud.com
-  - jcloudcache.com
-  - jcloudcache.net
-  - jcloudcs.com
-  - jclouddn.com
-  - jclouddns.com
-  - jclouddns.net
-  - jcloudec.com
-  - jcloudedge.com
-  - jcloudedge.net
-  - jcloudgslb.com
-  - jcloudgslb.net
-  - jcloudimg.com
-  - jcloudimg.net
-  - jcloudlb.com
-  - jcloudlb.net
-  - jcloudlive.com
-  - jcloudlv.com
-  - jcloudoss.com
-  - jcloudresolve.com
-  - jcloudresolve.net
-  - jcloudss.com
-  - jcloudstatic.com
-  - jcloudstatic.net
-  - jcloudvideo.com
-  - jcloudvideo.net
   - jclps.com
   - jcrb.com
   - jcsjzx.cn
@@ -20933,20 +20896,9 @@ domain_suffix_set:
   - jdbbx.net
   - jdburl.cn
   - jdbusiness.com
-  - jdcache.com
-  - jdcdn.com
   - jdcfc.cn
-  - jdcloud-api.com
-  - jdcloud-api.net
   - jdcloud-az-oss.com
   - jdcloud-az.com
-  - jdcloud-edu.com
-  - jdcloud-elite.com
-  - jdcloud-elive.com
-  - jdcloud-livebuy.com
-  - jdcloud-mail.com
-  - jdcloud-openapi.com
-  - jdcloud-oss.com
   - jdcloud-scdn.cn
   - jdcloud-scdn.com
   - jdcloud-scdn.net
@@ -20961,32 +20913,8 @@ domain_suffix_set:
   - jdcloud-scdnops.cn
   - jdcloud-scdnops.com
   - jdcloud-yd.com
-  - jdcloud.com
-  - jdcloudcache.com
-  - jdcloudcache.net
-  - jdcloudcdn.com
-  - jdcloudcdn.net
   - jdcloudclb.com
-  - jdcloudcs.com
-  - jdclouddns.com
-  - jdclouddns.net
-  - jdcloudedge.com
-  - jdcloudedge.net
-  - jdcloudlb.com
-  - jdcloudlb.net
-  - jdcloudlive.com
-  - jdcloudlive.net
   - jdcloudphone.com
-  - jdcloudresolve.com
-  - jdcloudresolve.net
-  - jdcloudsite.com
-  - jdcloudstatic.com
-  - jdcloudstatic.net
-  - jdcloudstatus.com
-  - jdcloudstatus.net
-  - jdcloudvideo.com
-  - jdcloudvideo.net
-  - jdcloudwaf.com
   - jdctp.com
   - jdcyyw.com
   - jdd516.com
@@ -21003,8 +20931,6 @@ domain_suffix_set:
   - jdfmgt.com
   - jdfw1.com
   - jdglrj.com
-  - jdgslb.com
-  - jdgslb.net
   - jdh.com
   - jdhshare01.com
   - jdhshare02.com
@@ -22709,7 +22635,6 @@ domain_suffix_set:
   - kfzdzn.cn
   - kfzimg.com
   - kg-inc.cn
-  - kg.qq.com
   - kg5oomkm.com
   - kgapoggtm.com
   - kgdache.com
@@ -23868,7 +23793,6 @@ domain_suffix_set:
   - laybortech.com
   - layervis.com
   - layfurtech.com
-  - lazada.com
   - lazhuyun.cn
   - lazhuyun99.cn
   - lazhuyun99.com
@@ -26537,6 +26461,7 @@ domain_suffix_set:
   - mnn.zone
   - mnppa.org.cn
   - mnw.cn
+  - moark.com
   - mob.com
   - mobaibox.cn
   - mobaibox.com
@@ -27078,7 +27003,6 @@ domain_suffix_set:
   - muscache.cn
   - muse-ai.cn
   - music-z.com
-  - music.qq.com
   - music100.cn
   - musicd.cc
   - musicplusradio.cn
@@ -27152,7 +27076,6 @@ domain_suffix_set:
   - my-dns.cn
   - my-imcloud.com
   - my-invoice.cn
-  - my-qcloud.com
   - my-tcloud.com
   - my1wifi.cn
   - my37wan.com
@@ -27287,7 +27210,6 @@ domain_suffix_set:
   - myhuaweicloud-obs.cn
   - myhuaweicloud-obs.com
   - myhuaweicloud.cn
-  - myhuaweicloud.com
   - myhwcdn.cn
   - myhwcdn.com
   - myhwcloudlive.com
@@ -27345,7 +27267,6 @@ domain_suffix_set:
   - mypicc.com.cn
   - mypjt.com
   - myqcloud.cn
-  - myqcloud.com
   - myqcloud.com.cn
   - myqcloud.net
   - myqianyan.com
@@ -28147,6 +28068,7 @@ domain_suffix_set:
   - notasign.cn
   - note7g.com
   - notepai.cn
+  - notify.windows.com
   - novateam.cn
   - novateamai.cn
   - novelfm.com
@@ -30317,7 +30239,6 @@ domain_suffix_set:
   - qclivecdn.cn
   - qclivecdn.com
   - qcloud-edumall.com
-  - qcloud.com
   - qcloud.la
   - qcloudapps.com
   - qcloudcdn.cn
@@ -31008,6 +30929,7 @@ domain_suffix_set:
   - qptcrptg.com
   - qpvuqfha.com
   - qpzgiymeq.com
+  - qq.com
   - qq.com.cn
   - qq.design
   - qq.travel
@@ -32303,7 +32225,6 @@ domain_suffix_set:
   - robam.com
   - robam.com.cn
   - roblox.cn
-  - roblox.qq.com
   - robloxdev.cn
   - robomaster.com
   - roboneo.com
@@ -32325,7 +32246,6 @@ domain_suffix_set:
   - rockjitui.com
   - rockrobo.com
   - rockyenglish.com
-  - roco.qq.com
   - rohschina.cn
   - roiyerta.com
   - rollpai.cn
@@ -36061,6 +35981,7 @@ domain_suffix_set:
   - t9ii.cn
   - t9tms.com
   - ta4kj.com
+  - tabbit.com
   - tableauxmly.com
   - taccb.com.cn
   - tachohkgb.cn
@@ -36870,7 +36791,6 @@ domain_suffix_set:
   - tencentcloud.io
   - tencentcloudadp.com
   - tencentcloudapi.cn
-  - tencentcloudapi.com
   - tencentcloudapi.com.cn
   - tencentcloudapimarket.com
   - tencentcloudapp.cn
@@ -37033,9 +36953,6 @@ domain_suffix_set:
   - tencentcomics.com
   - tencentconsulting.com
   - tencentcos.cloud
-  - tencentcos.cn
-  - tencentcos.com
-  - tencentcos.com.cn
   - tencentcos.net
   - tencentcs.cn
   - tencentcs.com
@@ -40983,6 +40900,7 @@ domain_suffix_set:
   - weibanzs.cn
   - weibo
   - weibo.cn
+  - weibo.com
   - weibo.com.cn
   - weibo.tv
   - weibocdn.com
@@ -41665,6 +41583,7 @@ domain_suffix_set:
   - wnhvpq.com
   - wnjzshop.com
   - wnread.com
+  - wns.windows.com
   - wnspic.com
   - wnspicbk.com
   - wnsqzone.com
@@ -42507,7 +42426,6 @@ domain_suffix_set:
   - xdplt.com
   - xdqtech.com
   - xdrcftv.com
-  - xdrig.com
   - xdrnd.cn
   - xdrnd.com
   - xdsre.com
@@ -44593,7 +44511,6 @@ domain_suffix_set:
   - y-shijie.com
   - y-world.com
   - y.js.cn
-  - y.qq.com
   - y139.net
   - y2.fit
   - y2g.cn
@@ -48490,7 +48407,6 @@ ip_cidr_set:
   - 43.248.112.0/21
   - 43.248.128.0/20
   - 43.248.184.0/21
-  - 43.248.196.0/22
   - 43.248.200.0/21
   - 43.248.232.0/22
   - 43.248.244.0/22
@@ -48540,7 +48456,7 @@ ip_cidr_set:
   - 43.255.184.0/22
   - 43.255.192.0/22
   - 43.255.200.0/22
-  - 43.255.224.0/21
+  - 43.255.224.0/22
   - 44.30.120.0/24
   - 45.40.192.0/18
   - 45.65.20.0/22
@@ -48733,7 +48649,6 @@ ip_cidr_set:
   - 59.111.21.0/24
   - 59.111.22.0/24
   - 59.111.24.0/22
-  - 59.111.32.0/24
   - 59.111.35.0/24
   - 59.111.40.0/21
   - 59.111.64.0/19
@@ -49214,7 +49129,7 @@ ip_cidr_set:
   - 103.78.228.0/22
   - 103.79.24.0/22
   - 103.79.200.0/22
-  - 103.79.229.0/24
+  - 103.79.228.0/23
   - 103.81.4.0/22
   - 103.81.48.0/22
   - 103.81.120.0/22
@@ -49254,7 +49169,7 @@ ip_cidr_set:
   - 103.96.214.0/23
   - 103.96.224.0/23
   - 103.97.60.0/24
-  - 103.97.112.0/23
+  - 103.97.112.0/22
   - 103.97.144.0/22
   - 103.98.44.0/22
   - 103.98.92.0/22
@@ -49419,9 +49334,10 @@ ip_cidr_set:
   - 103.200.136.0/21
   - 103.200.144.0/21
   - 103.200.220.0/22
-  - 103.200.224.0/24
+  - 103.200.224.0/23
   - 103.200.228.0/24
-  - 103.200.232.0/24
+  - 103.200.232.0/23
+  - 103.200.234.0/24
   - 103.201.192.0/24
   - 103.201.196.0/24
   - 103.201.200.0/24
@@ -49576,7 +49492,6 @@ ip_cidr_set:
   - 103.239.152.0/22
   - 103.239.184.0/22
   - 103.239.192.0/22
-  - 103.239.204.0/22
   - 103.239.224.0/22
   - 103.239.244.0/22
   - 103.240.16.0/22
@@ -49709,6 +49624,7 @@ ip_cidr_set:
   - 110.40.128.0/17
   - 110.41.0.0/16
   - 110.42.0.0/20
+  - 110.42.16.0/24
   - 110.42.18.0/23
   - 110.42.20.0/22
   - 110.42.24.0/21
@@ -49759,7 +49675,6 @@ ip_cidr_set:
   - 110.152.0.0/14
   - 110.156.0.0/15
   - 110.166.0.0/15
-  - 110.172.200.0/21
   - 110.173.8.0/21
   - 110.173.16.0/20
   - 110.173.32.0/20
@@ -49817,7 +49732,15 @@ ip_cidr_set:
   - 111.235.182.0/24
   - 112.0.0.0/10
   - 112.64.0.0/14
-  - 112.73.118.0/24
+  - 112.73.96.0/21
+  - 112.73.104.0/24
+  - 112.73.106.0/23
+  - 112.73.108.0/22
+  - 112.73.112.0/23
+  - 112.73.115.0/24
+  - 112.73.116.0/24
+  - 112.73.118.0/23
+  - 112.73.120.0/21
   - 112.74.0.0/16
   - 112.80.0.0/12
   - 112.96.0.0/13
@@ -49844,10 +49767,8 @@ ip_cidr_set:
   - 113.44.0.0/16
   - 113.45.0.0/18
   - 113.45.64.0/19
-  - 113.45.96.0/22
-  - 113.45.102.0/23
-  - 113.45.104.0/21
-  - 113.45.112.0/22
+  - 113.45.96.0/20
+  - 113.45.112.0/21
   - 113.45.120.0/22
   - 113.45.128.0/17
   - 113.46.0.0/16
@@ -49937,9 +49858,9 @@ ip_cidr_set:
   - 114.112.144.0/21
   - 114.112.200.0/21
   - 114.112.208.0/20
-  - 114.113.64.0/22
+  - 114.113.66.0/24
   - 114.113.88.0/21
-  - 114.113.112.0/20
+  - 114.113.120.0/21
   - 114.113.144.0/20
   - 114.113.196.0/22
   - 114.113.200.0/24
@@ -50108,6 +50029,7 @@ ip_cidr_set:
   - 116.218.64.0/19
   - 116.218.128.0/20
   - 116.218.144.0/21
+  - 116.218.152.0/22
   - 116.224.0.0/12
   - 116.242.0.0/16
   - 116.246.0.0/15
@@ -50183,7 +50105,6 @@ ip_cidr_set:
   - 117.134.0.0/17
   - 117.134.128.0/18
   - 117.134.212.0/23
-  - 117.134.218.0/23
   - 117.134.222.0/23
   - 117.134.232.0/22
   - 117.134.236.0/23
@@ -50656,6 +50577,7 @@ ip_cidr_set:
   - 123.4.0.0/14
   - 123.8.0.0/13
   - 123.49.192.0/22
+  - 123.49.196.0/24
   - 123.49.231.0/24
   - 123.49.232.0/24
   - 123.49.240.0/24
@@ -51014,6 +50936,7 @@ ip_cidr_set:
   - 161.163.28.0/23
   - 161.189.0.0/16
   - 161.207.0.0/16
+  - 162.4.168.0/24
   - 162.14.0.0/19
   - 162.14.32.0/21
   - 162.14.43.0/24
@@ -51026,6 +50949,7 @@ ip_cidr_set:
   - 163.0.0.0/16
   - 163.47.4.0/22
   - 163.52.28.0/23
+  - 163.52.246.0/23
   - 163.53.44.0/22
   - 163.53.60.0/22
   - 163.53.88.0/21
@@ -51137,9 +51061,7 @@ ip_cidr_set:
   - 180.184.176.0/21
   - 180.184.184.0/22
   - 180.184.192.0/18
-  - 180.186.38.0/23
-  - 180.186.40.0/22
-  - 180.186.44.0/24
+  - 180.186.38.0/24
   - 180.188.16.0/20
   - 180.188.32.0/20
   - 180.200.252.0/22
@@ -51265,8 +51187,7 @@ ip_cidr_set:
   - 202.55.27.0/24
   - 202.57.192.0/23
   - 202.57.196.0/22
-  - 202.57.200.0/23
-  - 202.57.202.0/24
+  - 202.57.200.0/22
   - 202.57.204.0/23
   - 202.59.213.0/24
   - 202.59.214.0/23
@@ -51819,16 +51740,7 @@ ip_cidr_set:
   - 211.102.248.0/24
   - 211.103.0.0/16
   - 211.136.0.0/13
-  - 211.144.9.0/24
-  - 211.144.10.0/24
-  - 211.144.12.0/22
-  - 211.144.16.0/22
-  - 211.144.20.0/24
-  - 211.144.22.0/24
-  - 211.144.24.0/24
-  - 211.144.27.0/24
-  - 211.144.28.0/23
-  - 211.144.32.0/19
+  - 211.144.0.0/18
   - 211.144.64.0/19
   - 211.144.96.0/23
   - 211.144.100.0/22
@@ -52376,6 +52288,7 @@ ip_cidr_set:
   - 2400:7fc0:bb00::/40
   - 2400:7fc0:c000::/36
   - 2400:8200::/32
+  - 2400:89c0:1013::/48
   - 2400:89c0:1050::/46
   - 2400:89c0:1130::/44
   - 2400:89c0:1150::/48
@@ -52422,6 +52335,7 @@ ip_cidr_set:
   - 2400:a860:2::/47
   - 2400:a860:4::/46
   - 2400:a860:8::/47
+  - 2400:a860:a::/48
   - 2400:a980::/29
   - 2400:ae00:1981::/48
   - 2400:b200::/32
@@ -53471,7 +53385,6 @@ ip_cidr_set:
   - 240a:a026::/32
   - 240a:a027:1::/48
   - 240a:a027:2::/47
-  - 240a:a027:190::/48
   - 240a:a031::/32
   - 240a:a032::/31
   - 240a:a034::/30

@@ -3,7 +3,7 @@ import json
 from collections import defaultdict
 from itertools import combinations, product
 
-from build import (AI_SOURCES, BUSINESS_CATALOG, INTL_CATEGORIES, OUTPUT_NAME, STATE, compact,
+from build import (BUSINESS_CATALOG, INTL_CATEGORIES, OUTPUT_NAME, STATE,
                    BuildError, ancestors, safe_name, valid_host, write_if_changed)
 from classification_guard import _current_covers
 
@@ -82,6 +82,10 @@ VERIFIED = {
     'lazer.ppy.sh': ('osu', {'osu', 'Peppy', 'Games Intl', 'Organizations'}),
     'me.com': ('icloud', {'Apple', 'iCloud'}),  # https://support.apple.com/en-us/118230
     'icloud-content.com': ('icloud', {'Apple', 'iCloud'}),
+    # Disney Account is a verified Disney service host. Keep it in both the
+    # product detail and the brand bundle instead of quarantining the word
+    # "account" as a possible impersonation lead.
+    'disneyaccount.com': ('disney', {'Disney', 'Disney Plus', 'Media Intl'}),
 }
 
 
@@ -135,8 +139,8 @@ def risk(host):
     return None
 
 
-def quarantine(facts, previous, approved, decisions, brands=()):
-    """Hold only new scope. An approval for a product never clears a different category."""
+def quarantine(facts, previous, decisions, brands=()):
+    """Hold unverified new scope; ordinary overlap never removes a subscription match."""
     old = {p.removesuffix('.canonical.txt'): values for p, values in previous.items()}
     approvals = set()
     inherited = set()
@@ -152,32 +156,6 @@ def quarantine(facts, previous, approved, decisions, brands=()):
     def new(name, pair):
         return not _current_covers(*pair, old.get(safe_name(name), ()))
 
-    # Use the same names, merged AI inputs and suffix compaction as the publisher.
-    origins = defaultdict(lambda: defaultdict(set))
-    for name, values in facts.items():
-        targets = []
-        if name in INTL_CATEGORIES or name in DIRECT:
-            targets.append(OUTPUT_NAME.get(name, name))
-        if name in AI_SOURCES:
-            targets.append('AI Intl')
-        for target in targets:
-            for kind, host, meta in values:
-                origins[target][kind, host].add((name, meta['source']))
-    scopes = {}
-    for name, pairs in origins.items():
-        exact, suffix = compact(*({v for k, v in pairs if k == t} for t in ('exact', 'suffix')))
-        scopes[name] = {('exact', v) for v in exact} | {('suffix', v) for v in suffix}
-
-    pending = {}
-    for a, b, x, y in overlaps(scopes):
-        if (a, b, encode(x), encode(y)) in approved:
-            continue
-        for target, pair in ((a, x), (b, y)):
-            sources = origins[target][pair]
-            if all(new(name, pair) for name, _ in sources):
-                for _, source in sources:
-                    pending[pair, source] = f'新增交叉匹配 {a} / {b}'
-
     held = set()
     for name, values in facts.items():
         keep = []
@@ -187,10 +165,9 @@ def quarantine(facts, previous, approved, decisions, brands=()):
             if host in VERIFIED and not verified_use(name, kind, host, meta['source']):
                 reason = risk(host)
             elif new(name, pair):
-                reason = pending.get((pair, meta['source']))
                 from_decision = (meta.get('source') == 'manual-review' and
                                  (name, meta.get('decision_id'), kind, host) in inherited)
-                if (not reason and not from_decision and (name, kind, host) not in approvals
+                if (not from_decision and (name, kind, host) not in approvals
                         and not verified_use(name, kind, host, meta['source'])):
                     reason = risk(host)
             if reason:
@@ -202,5 +179,5 @@ def quarantine(facts, previous, approved, decisions, brands=()):
 
 
 def screen(facts, previous, decisions, brands):
-    held = quarantine(facts, previous, policies(), decisions, brands)
+    held = quarantine(facts, previous, decisions, brands)
     write_if_changed(STATE / 'quality-held.json', (json.dumps(held, ensure_ascii=False, indent=2) + '\n').encode())

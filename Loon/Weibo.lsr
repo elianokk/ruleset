@@ -1,7 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 2
+# Updated: 2026/12/19
+# Rule Count: 4
 
+DOMAIN-SUFFIX,sinaimg.cn
 DOMAIN-SUFFIX,weibo.cn
+DOMAIN-SUFFIX,weibo.com
 DOMAIN-SUFFIX,weibocdn.com

@@ -1,7 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 2
+# Updated: 2026/12/19
+# Rule Count: 4
 
+host-suffix,sinaimg.cn,direct
 host-suffix,weibo.cn,direct
+host-suffix,weibo.com,direct
 host-suffix,weibocdn.com,direct

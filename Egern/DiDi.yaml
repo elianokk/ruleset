@@ -1,12 +1,13 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 8
+# Updated: 2026/12/19
+# Rule Count: 9
 
 domain_suffix_set:
   - didi.cn
   - didialift.com
   - didichuxing.com
+  - didiglobal.com
   - didistatic.com
   - diditaxi.com.cn
   - hongyibo.com.cn

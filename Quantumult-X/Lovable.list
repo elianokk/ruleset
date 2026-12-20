@@ -1,7 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 2
+# Updated: 2026/12/20
+# Rule Count: 1
 
-host,docs.lovable.dev,proxy
-host,lovable.dev,proxy
+host-suffix,lovable.dev,proxy

@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/20
+# Rule Count: 7
+
+domain_suffix_set:
+  - wfm.com
+  - wholecitiesfoundation.org
+  - wholefoods.com
+  - wholefoodsmarket.co.uk
+  - wholefoodsmarket.com
+  - wholekidsfoundation.org
+  - wholeplanetfoundation.org

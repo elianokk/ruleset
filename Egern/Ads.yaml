@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 4528
+# Updated: 2026/12/20
+# Rule Count: 4526
 
 domain_set:
   - 1-1ads.com
@@ -600,6 +600,7 @@ domain_set:
   - ads1.virtual-nights.com
   - ads10.speedbit.com
   - ads180.com
+  - ads2-adnow.com
   - ads2.femmefab.nl
   - ads2.gamecity.net
   - ads2.virtual-nights.com
@@ -697,6 +698,7 @@ domain_set:
   - adserverxxl.de
   - adservice.google.com.mt
   - adserving.unibet.com
+  - adservingfactory.com
   - adservingfront.com
   - adservrs.com
   - adservrs.com.edgekey.net
@@ -867,7 +869,6 @@ domain_set:
   - amazingcounters.com
   - amc.yandex.ru
   - americash.com
-  - ampscamp.net
   - amung.us
   - an.mail.ru
   - analytics-adv.ozon.ru
@@ -906,7 +907,6 @@ domain_set:
   - analytics.wildberries.ru
   - analytics.xelondigital.com
   - analytics.yahoo.com
-  - analyticsapi.happypancake.net
   - ancientact.com
   - androiddownload.net
   - aniview.com
@@ -1367,6 +1367,7 @@ domain_set:
   - compactbanner.com
   - comparereaction.com
   - compilework.com
+  - comprabanner.it
   - conditionchange.com
   - conductrics.com
   - confiant-integrations.net
@@ -1415,7 +1416,6 @@ domain_set:
   - counter.yadro.ru
   - counting.kmindex.ru
   - coupling-media.de
-  - cowbelltime.com
   - coxmt.com
   - cozyhillside.com
   - cpalead.com
@@ -1523,7 +1523,6 @@ domain_set:
   - dogcollarfavourbluff.com
   - domaining.in
   - domdex.com
-  - doqpm.click
   - dotmetrics.net
   - dotomi.com
   - doubleclick.de
@@ -1619,6 +1618,7 @@ domain_set:
   - evencoating.com
   - eventexistence.com
   - events-eu.freshsuccess.com
+  - events-temp.artlist.io
   - events-us.freshsuccess.com
   - events.hotjar.io
   - everestads.net
@@ -1789,6 +1789,7 @@ domain_set:
   - gondolagnome.com
   - goodcontentservice.top
   - google-analytics-suite.ozon.ru
+  - google-analytics.com
   - goqon.com
   - gostats.com
   - gothamads.com
@@ -1894,7 +1895,6 @@ domain_set:
   - iadnet.com
   - ibillboard.com
   - icptrack.com
-  - icywinter.com
   - id5-sync.com
   - idealadvertising.net
   - idevaffiliate.com
@@ -1909,7 +1909,6 @@ domain_set:
   - images-pw.secureserver.net
   - img.prohardver.hu
   - imgpromo.easyrencontre.com
-  - immensehoney.com
   - imonomy.com
   - imp.i312864.net
   - impchkdsp.com
@@ -1954,7 +1953,6 @@ domain_set:
   - internetfuel.com
   - interreklame.de
   - ioam.de
-  - ip.ro
   - iperceptions.com
   - ipredictive.com
   - irchan.com
@@ -2355,6 +2353,7 @@ domain_set:
   - newads.bangbros.com
   - newnet.qsrch.com
   - newnudecash.com
+  - news-bobeho.com
   - news-cdn.site
   - newsadsppush.com
   - newsbotnet.com
@@ -2406,7 +2405,6 @@ domain_set:
   - offerforge.com
   - offermatica.com
   - offers.gateway-lts450.com
-  - offers.ltsc-has.com
   - offshoregeology.com
   - ogads-pa.googleapis.com
   - oglasi.posjetnica.com
@@ -2812,6 +2810,7 @@ domain_set:
   - s.appreports.net
   - s.click.aliexpress.com
   - s.dmmew.com
+  - s.ocado.com
   - s.onlinharshmadia.com
   - s.uuidksinc.net
   - s20dh7e9dh.com
@@ -2860,7 +2859,6 @@ domain_set:
   - segment-cdn.producthunt.com
   - selectivesummer.com
   - semasio.net
-  - sendmepixel.com
   - sentry-ng.g.smailru.net
   - sentry.dev-my.com
   - sentry.dev-my.games
@@ -2962,7 +2960,6 @@ domain_set:
   - sombersea.com
   - sombersquirrel.com
   - sombersurprise.com
-  - somniture.stuff.co.nz
   - somoaudience.com
   - sonobi.com
   - sourcepoint.vice.com
@@ -3266,6 +3263,7 @@ domain_set:
   - trackedweb.net
   - tracker.bannerflow.com
   - tracker.cdnbye.com
+  - tracker.clawodoo.com
   - tracker.colatv88xb.cc
   - tracker.icerocket.com
   - tracker.metricool.com
@@ -3354,6 +3352,7 @@ domain_set:
   - tumbleicicle.com
   - turboadv.com
   - turn.com
+  - tvscipixel.com
   - twelvedawn.com
   - twisty.net
   - twittad.com
@@ -4012,7 +4011,6 @@ domain_suffix_set:
   - gmossp-sp.jp
   - go2.global
   - google-analytics-cn.com
-  - google-analytics.com
   - googleadapis.com
   - googleadapis.l.google.com
   - googleads-cn.com
@@ -4529,9 +4527,10 @@ domain_suffix_set:
   - zxid-api.mobileservice.cn
   - zxid-m.mobileservice.cn
   - zz.bdstatic.com
+domain_wildcard_set:
+  - "*-ad-sign.byteimg.com"
+  - "*-tos.pstatp.com"
+  - "*pangolin.snssdk.com"
+  - "*video-cn.snssdk.com"
 domain_regex_set:
-  - "^.*\\-ad\\-sign\\.byteimg\\.com$"
-  - "^.*\\-tos\\.pstatp\\.com$"
-  - "^.*pangolin\\.snssdk\\.com$"
-  - "^.*video\\-cn\\.snssdk\\.com$"
   - "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"

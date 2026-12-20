@@ -594,6 +594,7 @@ DOMAIN,ads1.msn.com
 DOMAIN,ads1.virtual-nights.com
 DOMAIN,ads10.speedbit.com
 DOMAIN,ads180.com
+DOMAIN,ads2-adnow.com
 DOMAIN,ads2.femmefab.nl
 DOMAIN,ads2.gamecity.net
 DOMAIN,ads2.virtual-nights.com
@@ -691,6 +692,7 @@ DOMAIN,adserversolutions.com
 DOMAIN,adserverxxl.de
 DOMAIN,adservice.google.com.mt
 DOMAIN,adserving.unibet.com
+DOMAIN,adservingfactory.com
 DOMAIN,adservingfront.com
 DOMAIN,adservrs.com
 DOMAIN,adservrs.com.edgekey.net
@@ -861,7 +863,6 @@ DOMAIN,alt-r.my.com
 DOMAIN,amazingcounters.com
 DOMAIN,amc.yandex.ru
 DOMAIN,americash.com
-DOMAIN,ampscamp.net
 DOMAIN,amung.us
 DOMAIN,an.mail.ru
 DOMAIN,analytics-adv.ozon.ru
@@ -900,7 +901,6 @@ DOMAIN,analytics.vk.ru
 DOMAIN,analytics.wildberries.ru
 DOMAIN,analytics.xelondigital.com
 DOMAIN,analytics.yahoo.com
-DOMAIN,analyticsapi.happypancake.net
 DOMAIN,ancientact.com
 DOMAIN,androiddownload.net
 DOMAIN,aniview.com
@@ -1361,6 +1361,7 @@ DOMAIN,communications.melitaltd.com
 DOMAIN,compactbanner.com
 DOMAIN,comparereaction.com
 DOMAIN,compilework.com
+DOMAIN,comprabanner.it
 DOMAIN,conditionchange.com
 DOMAIN,conductrics.com
 DOMAIN,confiant-integrations.net
@@ -1409,7 +1410,6 @@ DOMAIN,counter.snackly.co
 DOMAIN,counter.yadro.ru
 DOMAIN,counting.kmindex.ru
 DOMAIN,coupling-media.de
-DOMAIN,cowbelltime.com
 DOMAIN,coxmt.com
 DOMAIN,cozyhillside.com
 DOMAIN,cpalead.com
@@ -1517,7 +1517,6 @@ DOMAIN,dockdigestion.com
 DOMAIN,dogcollarfavourbluff.com
 DOMAIN,domaining.in
 DOMAIN,domdex.com
-DOMAIN,doqpm.click
 DOMAIN,dotmetrics.net
 DOMAIN,dotomi.com
 DOMAIN,doubleclick.de
@@ -1613,6 +1612,7 @@ DOMAIN,evadavdsp.pro
 DOMAIN,evencoating.com
 DOMAIN,eventexistence.com
 DOMAIN,events-eu.freshsuccess.com
+DOMAIN,events-temp.artlist.io
 DOMAIN,events-us.freshsuccess.com
 DOMAIN,events.hotjar.io
 DOMAIN,everestads.net
@@ -1783,6 +1783,7 @@ DOMAIN,goldstats.com
 DOMAIN,gondolagnome.com
 DOMAIN,goodcontentservice.top
 DOMAIN,google-analytics-suite.ozon.ru
+DOMAIN,google-analytics.com
 DOMAIN,goqon.com
 DOMAIN,gostats.com
 DOMAIN,gothamads.com
@@ -1888,7 +1889,6 @@ DOMAIN,iad.anm.co.uk
 DOMAIN,iadnet.com
 DOMAIN,ibillboard.com
 DOMAIN,icptrack.com
-DOMAIN,icywinter.com
 DOMAIN,id5-sync.com
 DOMAIN,idealadvertising.net
 DOMAIN,idevaffiliate.com
@@ -1903,7 +1903,6 @@ DOMAIN,imagecash.net
 DOMAIN,images-pw.secureserver.net
 DOMAIN,img.prohardver.hu
 DOMAIN,imgpromo.easyrencontre.com
-DOMAIN,immensehoney.com
 DOMAIN,imonomy.com
 DOMAIN,imp.i312864.net
 DOMAIN,impchkdsp.com
@@ -1948,7 +1947,6 @@ DOMAIN,internalcondition.com
 DOMAIN,internetfuel.com
 DOMAIN,interreklame.de
 DOMAIN,ioam.de
-DOMAIN,ip.ro
 DOMAIN,iperceptions.com
 DOMAIN,ipredictive.com
 DOMAIN,irchan.com
@@ -2349,6 +2347,7 @@ DOMAIN,new-adv.ozon.ru
 DOMAIN,newads.bangbros.com
 DOMAIN,newnet.qsrch.com
 DOMAIN,newnudecash.com
+DOMAIN,news-bobeho.com
 DOMAIN,news-cdn.site
 DOMAIN,newsadsppush.com
 DOMAIN,newsbotnet.com
@@ -2400,7 +2399,6 @@ DOMAIN,offer.sponsorpay.com
 DOMAIN,offerforge.com
 DOMAIN,offermatica.com
 DOMAIN,offers.gateway-lts450.com
-DOMAIN,offers.ltsc-has.com
 DOMAIN,offshoregeology.com
 DOMAIN,ogads-pa.googleapis.com
 DOMAIN,oglasi.posjetnica.com
@@ -2806,6 +2804,7 @@ DOMAIN,ruralrobin.com
 DOMAIN,s.appreports.net
 DOMAIN,s.click.aliexpress.com
 DOMAIN,s.dmmew.com
+DOMAIN,s.ocado.com
 DOMAIN,s.onlinharshmadia.com
 DOMAIN,s.uuidksinc.net
 DOMAIN,s20dh7e9dh.com
@@ -2854,7 +2853,6 @@ DOMAIN,sedotracker.com
 DOMAIN,segment-cdn.producthunt.com
 DOMAIN,selectivesummer.com
 DOMAIN,semasio.net
-DOMAIN,sendmepixel.com
 DOMAIN,sentry-ng.g.smailru.net
 DOMAIN,sentry.dev-my.com
 DOMAIN,sentry.dev-my.games
@@ -2956,7 +2954,6 @@ DOMAIN,soicos.com
 DOMAIN,sombersea.com
 DOMAIN,sombersquirrel.com
 DOMAIN,sombersurprise.com
-DOMAIN,somniture.stuff.co.nz
 DOMAIN,somoaudience.com
 DOMAIN,sonobi.com
 DOMAIN,sourcepoint.vice.com
@@ -3260,6 +3257,7 @@ DOMAIN,trackedlink.net
 DOMAIN,trackedweb.net
 DOMAIN,tracker.bannerflow.com
 DOMAIN,tracker.cdnbye.com
+DOMAIN,tracker.clawodoo.com
 DOMAIN,tracker.colatv88xb.cc
 DOMAIN,tracker.icerocket.com
 DOMAIN,tracker.metricool.com
@@ -3348,6 +3346,7 @@ DOMAIN,tsyndicate.net
 DOMAIN,tumbleicicle.com
 DOMAIN,turboadv.com
 DOMAIN,turn.com
+DOMAIN,tvscipixel.com
 DOMAIN,twelvedawn.com
 DOMAIN,twisty.net
 DOMAIN,twittad.com
@@ -4004,7 +4003,6 @@ DOMAIN-SUFFIX,giocdn.com
 DOMAIN-SUFFIX,gmossp-sp.jp
 DOMAIN-SUFFIX,go2.global
 DOMAIN-SUFFIX,google-analytics-cn.com
-DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,googleadapis.com
 DOMAIN-SUFFIX,googleadapis.l.google.com
 DOMAIN-SUFFIX,googleads-cn.com

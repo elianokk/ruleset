@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 791
+# Updated: 2026/12/20
+# Rule Count: 795
 
 host,amp.akamaized.net,proxy
 host,android.googlesource.com,proxy
@@ -166,7 +166,6 @@ host-suffix,compose-spec.io,proxy
 host-suffix,conda.io,proxy
 host-suffix,consul.io,proxy
 host-suffix,cpan.org,proxy
-host-suffix,crashlytics.com,proxy
 host-suffix,crates.io,proxy
 host-suffix,crocoblock.com,proxy
 host-suffix,cups.org,proxy
@@ -182,6 +181,8 @@ host-suffix,debian.org,proxy
 host-suffix,deno.com,proxy
 host-suffix,deno.land,proxy
 host-suffix,dependabot.com,proxy
+host-suffix,deps.dev,proxy
+host-suffix,deps.info,proxy
 host-suffix,dev.to,proxy
 host-suffix,developer.apple.com,proxy
 host-suffix,developerservices2.apple.com,proxy
@@ -465,6 +466,8 @@ host-suffix,opengraphprotocol.org,proxy
 host-suffix,openjsf.org,proxy
 host-suffix,openresty.org,proxy
 host-suffix,opensource.guide,proxy
+host-suffix,opensourceinsight.dev,proxy
+host-suffix,opensourceinsights.dev,proxy
 host-suffix,openssl.org,proxy
 host-suffix,opensuse.org,proxy
 host-suffix,opentranslatorstothings.org,proxy
@@ -555,6 +558,7 @@ host-suffix,sentry.io,proxy
 host-suffix,serverfault.com,proxy
 host-suffix,servicetalk.io,proxy
 host-suffix,sf.net,proxy
+host-suffix,shadcn.com,proxy
 host-suffix,shellcheck.net,proxy
 host-suffix,shields.io,proxy
 host-suffix,sitepoint.com,proxy

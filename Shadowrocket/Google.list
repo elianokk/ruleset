@@ -1,25 +1,40 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/16
-# Rule Count: 1213
+# Updated: 2026/12/20
+# Rule Count: 1225
 
+DOMAIN,accounts.google.com
+DOMAIN,accounts.youtube.com
 DOMAIN,apps5.oingo.com
 DOMAIN,avail.googleflights.net
+DOMAIN,encrypted-tbn2.gstatic.com
 DOMAIN,gongyichuangyi.net
 DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
+DOMAIN,googleads.g.doubleclick.net
 DOMAIN,googleapis-cn.com
 DOMAIN,googleapps-cn.com
 DOMAIN,googleflights-cn.net
 DOMAIN,gstatic-cn.com
 DOMAIN,gtm.oasisfeng.com
+DOMAIN,i.ytimg.com
 DOMAIN,qiao-cn.com
 DOMAIN,qpx.googleflights.net
 DOMAIN,recaptcha-cn.net
 DOMAIN,recaptcha.net
+DOMAIN,rr1---sn-a5msen7z.googlevideo.com
+DOMAIN,signaler-pa.clients6.google.com
+DOMAIN,static.doubleclick.net
+DOMAIN,td.doubleclick.net
+DOMAIN,waa-pa.clients6.google.com
 DOMAIN,www.destinationurl.com
+DOMAIN,www.google-analytics.com
+DOMAIN,www.google.com
+DOMAIN,www.googletagmanager.com
 DOMAIN,www.pxcc.com
 DOMAIN,www.recaptcha-cn.net
 DOMAIN,www.recaptcha.net
+DOMAIN,www.youtube.com
+DOMAIN,yt3.ggpht.com
 DOMAIN-SUFFIX,0emm.com
 DOMAIN-SUFFIX,1e100.net
 DOMAIN-SUFFIX,1ucrs.com
@@ -27,7 +42,6 @@ DOMAIN-SUFFIX,265.com
 DOMAIN-SUFFIX,466453.com
 DOMAIN-SUFFIX,actifio.com
 DOMAIN-SUFFIX,adgoogle.net
-DOMAIN-SUFFIX,admeld.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,android
 DOMAIN-SUFFIX,android.com
@@ -39,7 +53,6 @@ DOMAIN-SUFFIX,appbridge.ca
 DOMAIN-SUFFIX,appbridge.io
 DOMAIN-SUFFIX,appbridge.it
 DOMAIN-SUFFIX,appspot.com
-DOMAIN-SUFFIX,apture.com
 DOMAIN-SUFFIX,area120.com
 DOMAIN-SUFFIX,asp-cc.com
 DOMAIN-SUFFIX,autodraw.com
@@ -157,7 +170,6 @@ DOMAIN-SUFFIX,cookiechoices.org
 DOMAIN-SUFFIX,coova.com
 DOMAIN-SUFFIX,coova.net
 DOMAIN-SUFFIX,coova.org
-DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,crossmediapanel.com
 DOMAIN-SUFFIX,crr.com
 DOMAIN-SUFFIX,cs4hs.com

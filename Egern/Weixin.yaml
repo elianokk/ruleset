@@ -1,9 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/12
-# Rule Count: 3
+# Updated: 2026/12/20
+# Rule Count: 4
 
 domain_suffix_set:
-  - ad.weixin.qq.com
   - weixin.com
+  - weixin.qq.com
+  - weixin110.qq.com
   - weixinbridge.com

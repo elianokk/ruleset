@@ -1,15 +1,17 @@
 {
   "source": {
     "repository": "Loyalsoldier/v2ray-rules-dat",
-    "tag": "202612152204",
-    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612152204/geosite.dat",
-    "sha256": "667ed5a15a2697a0202cd929505998cd735953a5e6d00cabce1fe687e5ea77c1"
+    "tag": "202612192203",
+    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat",
+    "sha256": "5432e15b638ea2a1166afe87ffe14deacec2ad221871a1a1aab2594da56bf28b"
   },
-  "v2fly_commit": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
+  "v2fly_commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
   "scope": "Coverage by exact/suffix. Keyword and regex compared literally. Review only, no auto-merge.",
   "release_changes": {
-    "baseline": "202612142204",
-    "added": [],
+    "baseline": "202612182203",
+    "added": [
+      "GOQSYSTEM"
+    ],
     "removed": []
   },
   "unmapped_upstream": [
@@ -63,7 +65,6 @@
     "BILIBILI2",
     "BITLY",
     "BITRIX",
-    "BLOGSPOT",
     "BLUEARCHIVE",
     "BLURAMS",
     "BOBOPORN",
@@ -236,7 +237,6 @@
     "DETTOL",
     "DIGITALPLAYGROUND",
     "DISCOVERYPLUS",
-    "DISNEY",
     "DISQUS",
     "DIVAR",
     "DLERCLOUD",
@@ -284,7 +284,6 @@
     "GMO-INTERNET",
     "GOOGLE-DEEPMIND",
     "GOOGLE-GEMINI",
-    "GOOGLE-REGISTRY",
     "GOOGLE-REGISTRY-TLD",
     "GOOGLEFCM",
     "GREATFIRE",
@@ -310,6 +309,7 @@
     "HUBBLEPHONE",
     "HUGGINGFACE",
     "HUMBLEBUNDLE",
+    "HUNANTV",
     "HUOBI",
     "HURRICANEELECTRIC",
     "ICLOUDPRIVATERELAY",
@@ -375,7 +375,6 @@
     "MAILRU-GROUP",
     "MAINICHI",
     "MASTERCLASS",
-    "MCDONALDS",
     "MEADJOHNSON",
     "MEDUZA",
     "MEGAFON",
@@ -518,7 +517,6 @@
     "SSRCLOUD",
     "ST",
     "STACKEXCHANGE",
-    "STARBUCKS",
     "STEAMINVENTORYHELPER",
     "STEEMIT",
     "STREAMABLE",
@@ -616,31 +614,31 @@
     "Z3X-TEAM",
     "ZHIMEISHE"
   ],
-  "brands_checked": 62,
+  "brands_checked": 65,
   "comparisons": {
     "CHINA": {
       "upstream": "CN",
-      "local_records": 48156,
-      "upstream_records": 108570,
-      "upstream_only": 95252,
+      "local_records": 48073,
+      "upstream_records": 108260,
+      "upstream_only": 94937,
       "upstream_decisions": {
-        "already_in_ads": 103,
-        "review_only": 94561,
-        "review_region_conflict": 588
+        "already_in_ads": 71,
+        "review_only": 94687,
+        "review_region_conflict": 179
       },
-      "local_only": 19232,
+      "local_only": 19105,
       "local_decisions": {
-        "retain_local": 19232
+        "retain_local": 19105
       }
     },
     "ADS": {
       "upstream": "CATEGORY-ADS-ALL",
-      "local_records": 4528,
-      "upstream_records": 215328,
-      "upstream_only": 214861,
+      "local_records": 4526,
+      "upstream_records": 216795,
+      "upstream_only": 216330,
       "upstream_decisions": {
-        "review_direct_conflict": 885,
-        "review_only": 213976
+        "review_direct_conflict": 891,
+        "review_only": 215439
       },
       "local_only": 678,
       "local_decisions": {
@@ -649,34 +647,34 @@
     },
     "AI-INTL": {
       "upstream": "CATEGORY-AI-!CN",
-      "local_records": 393,
-      "upstream_records": 240,
+      "local_records": 429,
+      "upstream_records": 250,
       "upstream_only": 15,
       "upstream_decisions": {
         "already_in_ads": 6,
         "review_only": 9
       },
-      "local_only": 168,
+      "local_only": 194,
       "local_decisions": {
-        "retain_local": 168
+        "retain_local": 194
       }
     },
     "GOOGLE": {
       "upstream": "GOOGLE",
-      "local_records": 806,
-      "upstream_records": 1090,
-      "upstream_only": 74,
+      "local_records": 818,
+      "upstream_records": 970,
+      "upstream_only": 79,
       "upstream_decisions": {
-        "already_in_ads": 71,
-        "review_only": 3
+        "already_in_ads": 70,
+        "review_only": 9
       },
       "local_only": 0,
       "local_decisions": {}
     },
     "APPLE": {
       "upstream": "APPLE",
-      "local_records": 1428,
-      "upstream_records": 1671,
+      "local_records": 1430,
+      "upstream_records": 1668,
       "upstream_only": 1,
       "upstream_decisions": {
         "already_in_ads": 1
@@ -688,12 +686,12 @@
     },
     "AMAZON": {
       "upstream": "AMAZON",
-      "local_records": 242,
-      "upstream_records": 250,
-      "upstream_only": 5,
+      "local_records": 241,
+      "upstream_records": 240,
+      "upstream_only": 6,
       "upstream_decisions": {
         "already_in_ads": 2,
-        "review_only": 3
+        "review_only": 4
       },
       "local_only": 9,
       "local_decisions": {
@@ -702,26 +700,26 @@
     },
     "MICROSOFT": {
       "upstream": "MICROSOFT",
-      "local_records": 642,
-      "upstream_records": 761,
+      "local_records": 644,
+      "upstream_records": 713,
       "upstream_only": 8,
       "upstream_decisions": {
         "already_in_ads": 5,
         "review_only": 3
       },
-      "local_only": 9,
+      "local_only": 8,
       "local_decisions": {
-        "retain_local": 9
+        "retain_local": 8
       }
     },
     "META": {
       "upstream": "META",
-      "local_records": 552,
-      "upstream_records": 557,
-      "upstream_only": 3,
+      "local_records": 551,
+      "upstream_records": 556,
+      "upstream_only": 4,
       "upstream_decisions": {
         "already_in_ads": 1,
-        "review_only": 2
+        "review_only": 3
       },
       "local_only": 3,
       "local_decisions": {
@@ -739,12 +737,12 @@
     },
     "ADOBE": {
       "upstream": "ADOBE",
-      "local_records": 122,
-      "upstream_records": 260,
-      "upstream_only": 6,
+      "local_records": 119,
+      "upstream_records": 129,
+      "upstream_only": 9,
       "upstream_decisions": {
         "already_in_ads": 2,
-        "review_only": 4
+        "review_only": 7
       },
       "local_only": 0,
       "local_decisions": {}
@@ -752,7 +750,7 @@
     "MOZILLA": {
       "upstream": "MOZILLA",
       "local_records": 67,
-      "upstream_records": 72,
+      "upstream_records": 71,
       "upstream_only": 0,
       "upstream_decisions": {},
       "local_only": 0,
@@ -1024,10 +1022,12 @@
     },
     "FASTLY": {
       "upstream": "FASTLY",
-      "local_records": 9,
+      "local_records": 8,
       "upstream_records": 9,
-      "upstream_only": 0,
-      "upstream_decisions": {},
+      "upstream_only": 1,
+      "upstream_decisions": {
+        "review_only": 1
+      },
       "local_only": 0,
       "local_decisions": {}
     },
@@ -1269,10 +1269,10 @@
     "VERCEL": {
       "upstream": "VERCEL",
       "local_records": 10,
-      "upstream_records": 27,
-      "upstream_only": 25,
+      "upstream_records": 32,
+      "upstream_only": 30,
       "upstream_decisions": {
-        "review_only": 25
+        "review_only": 30
       },
       "local_only": 0,
       "local_decisions": {}
@@ -1285,6 +1285,36 @@
       "upstream_decisions": {
         "review_only": 6
       },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "DISNEY": {
+      "upstream": "DISNEY",
+      "local_records": 221,
+      "upstream_records": 223,
+      "upstream_only": 2,
+      "upstream_decisions": {
+        "already_in_ads": 1,
+        "review_only": 1
+      },
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "MCDONALDS": {
+      "upstream": "MCDONALDS",
+      "local_records": 43,
+      "upstream_records": 43,
+      "upstream_only": 0,
+      "upstream_decisions": {},
+      "local_only": 0,
+      "local_decisions": {}
+    },
+    "STARBUCKS": {
+      "upstream": "STARBUCKS",
+      "local_records": 67,
+      "upstream_records": 67,
+      "upstream_only": 0,
+      "upstream_decisions": {},
       "local_only": 0,
       "local_decisions": {}
     }
@@ -1306,7 +1336,7 @@
     },
     "ADS": {
       "!cn": 3,
-      "ads": 745,
+      "ads": 744,
       "telemetry": 198
     },
     "AI-INTL": {
@@ -1342,7 +1372,7 @@
     },
     "APPLE": {
       "ads": 4,
-      "cn": 302
+      "cn": 304
     },
     "APPLE-DEVELOPER": {
       "cn": 10
@@ -1367,7 +1397,7 @@
       "telemetry": 3
     },
     "BAIDU": {
-      "ads": 50,
+      "ads": 49,
       "telemetry": 2
     },
     "BING": {
@@ -1392,7 +1422,7 @@
     },
     "CATEGORY-ADS-ALL": {
       "!cn": 3,
-      "ads": 745,
+      "ads": 744,
       "telemetry": 198
     },
     "CATEGORY-AI-!CN": {
@@ -1405,14 +1435,14 @@
       "cn": 7
     },
     "CHINA": {
-      "ads": 380,
+      "ads": 421,
       "cn": 76,
-      "telemetry": 104
+      "telemetry": 114
     },
     "CHINA-NATIVE": {
-      "ads": 374,
+      "ads": 415,
       "cn": 27,
-      "telemetry": 103
+      "telemetry": 113
     },
     "CISCO": {
       "cn": 4
@@ -1424,17 +1454,23 @@
       "cn": 18
     },
     "CN": {
-      "ads": 380,
+      "ads": 421,
       "cn": 76,
-      "telemetry": 104
+      "telemetry": 114
     },
     "DELL": {
       "cn": 7
     },
     "DEVELOPER": {
       "ads": 8,
-      "cn": 14,
-      "telemetry": 11
+      "cn": 12,
+      "telemetry": 9
+    },
+    "DIDI": {
+      "!cn": 1
+    },
+    "DISNEY": {
+      "cn": 1
     },
     "DMM": {
       "ads": 1
@@ -1469,10 +1505,6 @@
       "ads": 3,
       "telemetry": 1
     },
-    "FIREBASE": {
-      "cn": 2,
-      "telemetry": 2
-    },
     "FORUMS": {
       "ads": 2,
       "telemetry": 1
@@ -1502,8 +1534,8 @@
     "GOOGLE": {
       "!cn": 7,
       "ads": 12,
-      "cn": 95,
-      "telemetry": 5
+      "cn": 93,
+      "telemetry": 3
     },
     "GOOGLE-FCM": {
       "!cn": 7
@@ -1525,10 +1557,6 @@
     "HP": {
       "cn": 1
     },
-    "HUNANTV": {
-      "ads": 6,
-      "telemetry": 2
-    },
     "INSTAGRAM": {
       "ads": 2
     },
@@ -1543,7 +1571,7 @@
       "telemetry": 2
     },
     "ITUNES": {
-      "cn": 45
+      "cn": 46
     },
     "JD": {
       "ads": 8,
@@ -1568,10 +1596,13 @@
     "MAPBOX": {
       "cn": 1
     },
+    "MCDONALDS": {
+      "cn": 4
+    },
     "MEDIA-INTL": {
       "!cn": 36,
       "ads": 5,
-      "cn": 54
+      "cn": 55
     },
     "META": {
       "ads": 4
@@ -1643,7 +1674,8 @@
       "cn": 4
     },
     "SINA": {
-      "ads": 20,
+      "!cn": 7,
+      "ads": 24,
       "telemetry": 6
     },
     "SKY": {
@@ -1665,6 +1697,9 @@
     "SPOTIFY": {
       "ads": 3
     },
+    "STARBUCKS": {
+      "cn": 1
+    },
     "STEAM": {
       "cn": 1
     },
@@ -1682,8 +1717,9 @@
       "telemetry": 239
     },
     "TENCENT": {
-      "ads": 27,
-      "telemetry": 5
+      "!cn": 1,
+      "ads": 69,
+      "telemetry": 17
     },
     "TESLA": {
       "cn": 4
@@ -1744,5 +1780,5 @@
     }
   },
   "details": "geosite-differences.tsv.gz",
-  "tsv_sha256": "ecce5c389c8ee36cc42871a6e415e7f3ad3c6cd552a50571fb4be3a3a5a26532"
+  "tsv_sha256": "5ea2ff9bd6f113c89327a197a7592940ebd8a1f29e6c3719fc5bedb4c82733c7"
 }

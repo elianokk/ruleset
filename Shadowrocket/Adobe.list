@@ -1,10 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 122
+# Updated: 2026/12/20
+# Rule Count: 119
 
 DOMAIN-SUFFIX,10xfotolia.com
-DOMAIN-SUFFIX,2o7.net
 DOMAIN-SUFFIX,acrobat.com
 DOMAIN-SUFFIX,adbecrsl.com
 DOMAIN-SUFFIX,adobe-aemassets-value.com
@@ -107,8 +106,6 @@ DOMAIN-SUFFIX,mktorest.com
 DOMAIN-SUFFIX,mktroute.com
 DOMAIN-SUFFIX,mobilemarketo.com
 DOMAIN-SUFFIX,motolia.com
-DOMAIN-SUFFIX,omniture.com
-DOMAIN-SUFFIX,omtrdc.net
 DOMAIN-SUFFIX,pdf.new
 DOMAIN-SUFFIX,photolia.net
 DOMAIN-SUFFIX,photoshop.com

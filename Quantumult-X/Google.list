@@ -1,25 +1,40 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/16
-# Rule Count: 1213
+# Updated: 2026/12/20
+# Rule Count: 1225
 
+host,accounts.google.com,proxy
+host,accounts.youtube.com,proxy
 host,apps5.oingo.com,proxy
 host,avail.googleflights.net,proxy
+host,encrypted-tbn2.gstatic.com,proxy
 host,gongyichuangyi.net,proxy
 host,google-ohttp-relay-safebrowsing.fastly-edge.com,proxy
+host,googleads.g.doubleclick.net,proxy
 host,googleapis-cn.com,proxy
 host,googleapps-cn.com,proxy
 host,googleflights-cn.net,proxy
 host,gstatic-cn.com,proxy
 host,gtm.oasisfeng.com,proxy
+host,i.ytimg.com,proxy
 host,qiao-cn.com,proxy
 host,qpx.googleflights.net,proxy
 host,recaptcha-cn.net,proxy
 host,recaptcha.net,proxy
+host,rr1---sn-a5msen7z.googlevideo.com,proxy
+host,signaler-pa.clients6.google.com,proxy
+host,static.doubleclick.net,proxy
+host,td.doubleclick.net,proxy
+host,waa-pa.clients6.google.com,proxy
 host,www.destinationurl.com,proxy
+host,www.google-analytics.com,proxy
+host,www.google.com,proxy
+host,www.googletagmanager.com,proxy
 host,www.pxcc.com,proxy
 host,www.recaptcha-cn.net,proxy
 host,www.recaptcha.net,proxy
+host,www.youtube.com,proxy
+host,yt3.ggpht.com,proxy
 host-suffix,0emm.com,proxy
 host-suffix,1e100.net,proxy
 host-suffix,1ucrs.com,proxy
@@ -27,7 +42,6 @@ host-suffix,265.com,proxy
 host-suffix,466453.com,proxy
 host-suffix,actifio.com,proxy
 host-suffix,adgoogle.net,proxy
-host-suffix,admeld.com,proxy
 host-suffix,ai.studio,proxy
 host-suffix,android,proxy
 host-suffix,android.com,proxy
@@ -39,7 +53,6 @@ host-suffix,appbridge.ca,proxy
 host-suffix,appbridge.io,proxy
 host-suffix,appbridge.it,proxy
 host-suffix,appspot.com,proxy
-host-suffix,apture.com,proxy
 host-suffix,area120.com,proxy
 host-suffix,asp-cc.com,proxy
 host-suffix,autodraw.com,proxy
@@ -157,7 +170,6 @@ host-suffix,cookiechoices.org,proxy
 host-suffix,coova.com,proxy
 host-suffix,coova.net,proxy
 host-suffix,coova.org,proxy
-host-suffix,crashlytics.com,proxy
 host-suffix,crossmediapanel.com,proxy
 host-suffix,crr.com,proxy
 host-suffix,cs4hs.com,proxy

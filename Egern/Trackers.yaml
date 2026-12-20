@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 1365
+# Updated: 2026/12/20
+# Rule Count: 1362
 
 domain_set:
   - 24log.com
@@ -95,7 +95,6 @@ domain_set:
   - aloofmetal.com
   - aloofvest.com
   - amazingcounters.com
-  - ampscamp.net
   - analytics-fe.digital-cloud-prem.medallia.eu
   - analytics-production.hapyak.com
   - analytics.adpost.org
@@ -128,7 +127,6 @@ domain_set:
   - analytics.tempy.email
   - analytics.xelondigital.com
   - analytics.yahoo.com
-  - analyticsapi.happypancake.net
   - ancientact.com
   - annoyedairport.com
   - annoyingacoustics.com
@@ -376,7 +374,6 @@ domain_set:
   - counter.snackly.co
   - counter.yadro.ru
   - counting.kmindex.ru
-  - cowbelltime.com
   - cozyhillside.com
   - cqcounter.com
   - crashchance.com
@@ -434,7 +431,6 @@ domain_set:
   - dnsdelegation.io
   - dockdigestion.com
   - dogcollarfavourbluff.com
-  - doqpm.click
   - dotmetrics.net
   - dotomi.com
   - doubleclick.com
@@ -477,6 +473,7 @@ domain_set:
   - evencoating.com
   - eventexistence.com
   - events-eu.freshsuccess.com
+  - events-temp.artlist.io
   - events-us.freshsuccess.com
   - events.hotjar.io
   - everesttech.net
@@ -605,9 +602,7 @@ domain_set:
   - hystericalcloth.com
   - i305175.net
   - icptrack.com
-  - icywinter.com
   - ilead.itrack.it
-  - immensehoney.com
   - imp.i312864.net
   - impossibleexpansion.com
   - incoming-telemetry.thunderbird.net
@@ -805,7 +800,6 @@ domain_set:
   - obscenesidewalk.com
   - oceancloudhosts.com
   - offers.gateway-lts450.com
-  - offers.ltsc-has.com
   - offshoregeology.com
   - ojrq.net
   - onclickads.net
@@ -970,6 +964,7 @@ domain_set:
   - ruralrobin.com
   - s.appreports.net
   - s.click.aliexpress.com
+  - s.ocado.com
   - s.onlinharshmadia.com
   - s.uuidksinc.net
   - samplesamba.com
@@ -1226,6 +1221,7 @@ domain_set:
   - trackedweb.net
   - tracker.bannerflow.com
   - tracker.cdnbye.com
+  - tracker.clawodoo.com
   - tracker.colatv88xb.cc
   - tracker.icerocket.com
   - tracker.metricool.com
@@ -1284,6 +1280,7 @@ domain_set:
   - tsa-f.webex.com
   - tsa.webex.com
   - tumbleicicle.com
+  - tvscipixel.com
   - twelvedawn.com
   - twisty.net
   - typicalteeth.com

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 703
+# Updated: 2026/12/20
+# Rule Count: 707
 
 DOMAIN,abnamro.com
 DOMAIN,ac.taishinbank.com.tw
@@ -228,6 +228,7 @@ DOMAIN-SUFFIX,cardsmobile.ru
 DOMAIN-SUFFIX,cbbank.com.mm
 DOMAIN-SUFFIX,cbi.ir
 DOMAIN-SUFFIX,cbm.com.mm
+DOMAIN-SUFFIX,ccbintl.com.hk
 DOMAIN-SUFFIX,ccbseoul.com
 DOMAIN-SUFFIX,cdn-tinkoff.ru
 DOMAIN-SUFFIX,centraluniversity.ru
@@ -242,6 +243,8 @@ DOMAIN-SUFFIX,chugokubank.co.jp
 DOMAIN-SUFFIX,cibank.ru
 DOMAIN-SUFFIX,cifra-bank.ru
 DOMAIN-SUFFIX,citibank.co.jp
+DOMAIN-SUFFIX,citics.com.hk
+DOMAIN-SUFFIX,cmbi.com.hk
 DOMAIN-SUFFIX,cmbwinglungbank.com
 DOMAIN-SUFFIX,cmrbank.ru
 DOMAIN-SUFFIX,cncbinternational.com
@@ -252,6 +255,7 @@ DOMAIN-SUFFIX,cplsb.ru
 DOMAIN-SUFFIX,credit-zenit.ru
 DOMAIN-SUFFIX,crediteurope.ru
 DOMAIN-SUFFIX,creditural.ru
+DOMAIN-SUFFIX,csci.hk
 DOMAIN-SUFFIX,cu.ru
 DOMAIN-SUFFIX,custody.ru
 DOMAIN-SUFFIX,daiichibank.co.jp

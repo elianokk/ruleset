@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 10
+# Updated: 2026/12/20
+# Rule Count: 9
 
 domain_set:
   - e122475.dscg.akamaiedge.net
@@ -9,7 +9,6 @@ domain_set:
   - linkedin.sc.omtrdc.net
 
 domain_suffix_set:
-  - bizographics.com
   - l-0005.dc-msedge.net
   - l-0005.l-msedge.net
   - licdn.com

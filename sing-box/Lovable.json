@@ -2,8 +2,7 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "docs.lovable.dev",
+      "domain_suffix": [
         "lovable.dev"
       ]
     }

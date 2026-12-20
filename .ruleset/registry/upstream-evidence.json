@@ -1,0 +1,1312 @@
+{
+  "alibabacloud": {
+    "urls": [
+      "https://www.alibabacloud.com/",
+      "https://www.alibabacloud.com/help/en/regions-and-zones"
+    ],
+    "note": "Alibaba Cloud 官方国际站和区域列表用于确认 alibabacloud.com、alicloud.com 及区域站点属于云服务商；租户对象存储命名空间仍单独审查。"
+  },
+  "ccb": {
+    "urls": [
+      "https://www.ccb.com/en/",
+      "https://www.ccbintl.com.hk/"
+    ],
+    "note": "建设银行官方国际站与 CCB International 香港站确认国际业务实体；大陆、韩国和香港细则继续分开。"
+  },
+  "citic": {
+    "urls": [
+      "https://www.citics.com.hk/",
+      "https://www.cncbinternational.com/",
+      "https://www.csci.hk/"
+    ],
+    "note": "固定上游 citic 标签混合多个中信金融实体。citics.com.hk 保留为 CITIC Securities Intl；csci.hk 单独归入 China Securities Intl（中信建投国际），不能把两者或 csci.hk 命名为 CITIC Bank。"
+  },
+  "cmb": {
+    "urls": [
+      "https://www.cmbchina.com/",
+      "https://www.cmbi.com.hk/"
+    ],
+    "note": "招商银行与招商证券国际官方站确认国际金融实体；CMB International 不并入 CMB Wing Lung。"
+  },
+  "disney": {
+    "urls": [
+      "https://thewaltdisneycompany.com/",
+      "https://www.disneyplus.com/",
+      "https://disneyparks.disney.go.com/"
+    ],
+    "note": "迪士尼官方公司、Disney+ 和 Disney Parks 页面确认品牌总包包含影视、流媒体、乐园与地区业务；Ads、遥测和第三方托管记录不因此下放。"
+  },
+  "epicgames": {
+    "urls": [
+      "https://www.epicgames.com/site/en-US/home",
+      "https://store.epicgames.com/"
+    ],
+    "note": "Epic Games 官方公司与商店页面确认品牌用途；myqcloud.com 和 Akamai 上的动态 CDN 正则仍需逐客户端表达。"
+  },
+  "huaweicloud": {
+    "urls": [
+      "https://www.huaweicloud.com/intl/en-us/",
+      "https://support.huaweicloud.com/intl/en-us/productdesc-dns/dns_pd_0001.html"
+    ],
+    "note": "华为云国际站和 DNS 产品文档确认国际区域入口；myhuaweicloud.com 裸父域仍按共享云边界处理。"
+  },
+  "mcdonalds": {
+    "urls": [
+      "https://www.mcdonalds.com/",
+      "https://www.mcdonalds.com/us/en-us.html",
+      "https://www.mcdonalds.com.cn/"
+    ],
+    "note": "麦当劳全球站、美国站和中国站确认品牌总包与地区细则；广告和遥测主机继续留在拦截规则。"
+  },
+  "mihoyo-cn": {
+    "urls": [
+      "https://www.mihoyo.com/",
+      "https://www.hoyoverse.com/"
+    ],
+    "note": "米哈游与 HoYoverse 官方站确认品牌用途；Akamai 品牌正则和 log-upload 遥测仍不能直接生成普通规则。"
+  },
+  "qcloud": {
+    "urls": [
+      "https://www.tencentcloud.com/",
+      "https://www.tencentcloud.com/document/product/213/6091",
+      "https://cloud.tencent.com/document/product/436/6224"
+    ],
+    "note": "腾讯云国际站与官方地域、对象存储文档确认区域入口；qcloud.com、myqcloud.com、my-qcloud.com 和 tencentcloudapi.com 裸父域仍禁止整段放行。"
+  },
+  "starbucks": {
+    "urls": [
+      "https://www.starbucks.com/",
+      "https://www.starbucks.com.cn/"
+    ],
+    "note": "星巴克全球站与中国站确认品牌总包和地区细则。"
+  },
+  "viu": {
+    "urls": [
+      "https://www.viu.com/",
+      "https://www.viu.com/ott/"
+    ],
+    "note": "Viu 官方流媒体页面确认品牌用途；NOWE CDN 正则仍保留为客户端表达限制。"
+  },
+  "canva": {
+    "urls": [
+      "https://www.canva.com/help/allowlist-domains/",
+      "https://www.canvastatus.com/",
+      "https://www.affinity.studio/"
+    ],
+    "note": "Canva 官方网络说明、状态页和 Affinity 页面确认产品身份；AWS S3、serifservices.com 及广告/隐私主机仍按逐域和拦截边界审查。"
+  },
+  "gmo-internet": {
+    "urls": [
+      "https://group.gmo/en/",
+      "https://www.globalsign.com/en/"
+    ],
+    "note": "GMO Internet Group 与 GlobalSign 官方页面确认集团和证书服务身份；不能据集团归属证明全部上游域名均由同一业务运营。"
+  },
+  "mailru-group": {
+    "urls": [
+      "https://vk.company/en/"
+    ],
+    "note": "VK Company 官方公司和产品信息确认 VK、Dzen、OK、RuStore 等产品关系；旧服务、CDN 与 vkcloud 租户仍保留独立生命周期和共享云边界。"
+  },
+  "naver": {
+    "urls": [
+      "https://www.navercorp.com/en/",
+      "https://www.lycorp.co.jp/en/ir/"
+    ],
+    "note": "NAVER 与 LY Corporation 官方资料确认 NAVER、LINE 等运营关系；LINE 和共享 CDN 主机不因同组标签直接扩大为 NAVER 独占后缀。"
+  },
+  "yandex": {
+    "urls": [
+      "https://yandex.com/",
+      "https://yandex.com/support/metrica/en/"
+    ],
+    "note": "Yandex 主站和 Metrica 官方帮助确认搜索、云和计量产品身份；遥测、广告和历史服务主机仍按专门规则及现行用途保留。"
+  },
+  "att": {
+    "urls": [
+      "https://about.att.com/newsroom/"
+    ],
+    "note": "AT&T 官方新闻与公司披露确认 AT&T 品牌；DIRECTV 已分离，WatchTV 生命周期和 @cn 端点用途未据集团名外推。"
+  },
+  "pccw": {
+    "urls": [
+      "https://www.pccw.com/",
+      "https://www.pccw.com/privacy/ppstatement/index.page"
+    ],
+    "note": "PCCW 官方站和隐私声明确认 PCCW/HKT/NOW/Viu 业务关系；NOWE CDN、对象存储和子组主机继续逐域审查。"
+  },
+  "westerndigital": {
+    "urls": [
+      "https://investor.wdc.com/news-events/news-releases",
+      "https://www.sandisk.com/"
+    ],
+    "note": "Western Digital 投资者资料和 SanDisk 官方站确认品牌分拆及现行产品关系；旧 WD、SanDisk 和第三方托管端点不自动合并。"
+  },
+  "verisign": {
+    "urls": [
+      "https://www.verisign.com/"
+    ],
+    "note": "Verisign 官方公司与产品页确认注册局、DNS 和安全服务身份；其他共享或地区域名不自动扩入普通规则。"
+  },
+  "verizon": {
+    "urls": [
+      "https://www.verizon.com/about/news"
+    ],
+    "note": "Verizon 官方公司与新闻页确认现行电信品牌；Verizon Media/Oath 已出售，历史记录继续按生命周期和用途保持隔离。"
+  },
+  "uber": {
+    "urls": [
+      "https://www.uber.com/",
+      "https://www.ubereats.com/"
+    ],
+    "note": "Uber 与 Uber Eats 官方页面确认主品牌和服务；uber-assets.com 及辅助 CDN 主机仍需域名级用途证据。"
+  },
+  "selectel": {
+    "urls": [
+      "https://selectel.ru/",
+      "https://docs.selectel.ru/cloud/object-storage/"
+    ],
+    "note": "Selectel 官网和对象存储文档确认云服务商身份；共享 bucket、CDN 和租户命名空间不按父域整体放行。"
+  },
+  "hpe": {
+    "urls": [
+      "https://www.hpe.com/us/en/home.html",
+      "https://docs.aws.amazon.com/AmazonS3/latest/userguide/VirtualHosting.html"
+    ],
+    "note": "HPE 官方站确认品牌身份；AWS S3 虚拟主机文档说明 hpefonts.s3.amazonaws.com 属共享 S3 命名空间，不能据父域证明租户业务归属。"
+  },
+  "snap": {
+    "urls": [
+      "https://forbusiness.snapchat.com/advertising/snap-pixel"
+    ],
+    "note": "Snap Pixel 官方文档确认 sc-static.net 等广告资源用途；广告与隐私命中继续留在拦截规则，Business Allow 只提供已登记例外。"
+  },
+  "alphabet": {
+    "urls": [
+      "https://abc.xyz/"
+    ],
+    "note": "Alphabet 官方公司页确认集团身份；Google、Waymo 等子业务和共享基础设施仍按各自品牌与用途细分，不把 alphabet 标签直接扩成整个 Google 后缀。"
+  },
+  "amplitude": {
+    "urls": [
+      "https://amplitude.com/",
+      "https://www.docs.developers.amplitude.com/"
+    ],
+    "note": "Amplitude 官方产品与开发者文档确认分析平台用途；分析、广告和遥测主机继续接受 Ads/Privacy 边界审查。"
+  },
+  "anexia": {
+    "urls": [
+      "https://www.anexia.com/"
+    ],
+    "note": "Anexia 官方站确认云与托管服务商身份；共享云、客户站点和 CDN 主机不据父域整体放行。"
+  },
+  "bandwagonhost": {
+    "urls": [
+      "https://bandwagonhost.com/"
+    ],
+    "note": "BandwagonHost 官方站确认主机服务身份；实例、客户站点和共享基础设施仍不从服务商标签推导品牌归属。"
+  },
+  "brightcove": {
+    "urls": [
+      "https://www.brightcove.com/"
+    ],
+    "note": "Brightcove 官方站确认视频平台用途；播放器、CDN 与客户租户主机仍需逐域边界审查。"
+  },
+  "carrotquest": {
+    "urls": [
+      "https://www.carrotquest.io/"
+    ],
+    "note": "Carrot quest 官方站确认客户沟通与分析产品用途；营销、分析和追踪主机按拦截规则优先处理。"
+  },
+  "cloudcone": {
+    "urls": [
+      "https://cloudcone.com/"
+    ],
+    "note": "CloudCone 官方站确认云主机服务商身份；租户、对象存储和共享 IP 不按云厂商父域整体放行。"
+  },
+  "duckduckgo": {
+    "urls": [
+      "https://duckduckgo.com/"
+    ],
+    "note": "DuckDuckGo 官方站确认搜索与隐私服务身份；广告、遥测和浏览器资源仍按细分用途处理。"
+  },
+  "fandom": {
+    "urls": [
+      "https://www.fandom.com/"
+    ],
+    "note": "Fandom 官方站确认社区与知识库平台用途；广告、图片 CDN 和用户创建内容主机不因平台标签整体放行。"
+  },
+  "gigabyte": {
+    "urls": [
+      "https://www.gigabyte.com/"
+    ],
+    "note": "GIGABYTE 官方站确认硬件品牌身份；更新、下载、商城和地区站点仍按产品或地区细分。"
+  },
+  "google-registry-tld": {
+    "urls": [
+      "https://registry.google/"
+    ],
+    "note": "Google Registry 官方站确认 .google 等注册局服务身份；注册局、Google 主品牌和客户使用的域名空间保持边界。"
+  },
+  "group-ib": {
+    "urls": [
+      "https://www.group-ib.com/"
+    ],
+    "note": "Group-IB 官方站确认网络安全服务身份；客户托管、报告下载和遥测主机不据品牌标签扩宽。"
+  },
+  "netlify": {
+    "urls": [
+      "https://www.netlify.com/",
+      "https://docs.netlify.com/"
+    ],
+    "note": "Netlify 官网和文档确认部署平台用途；站点租户、CDN 与共享基础设施不按 netlify.com 父域以外的命名空间推导归属。"
+  },
+  "neuralink": {
+    "urls": [
+      "https://neuralink.com/"
+    ],
+    "note": "Neuralink 官方站确认公司品牌身份；上游单条主机保持精确范围，不把相似注册域扩入。"
+  },
+  "regru": {
+    "urls": [
+      "https://www.reg.ru/"
+    ],
+    "note": "REG.RU 官方站确认域名注册和云服务身份；客户域名、托管和共享主机保持租户边界。"
+  },
+  "rostelecom": {
+    "urls": [
+      "https://www.rostelecom.ru/"
+    ],
+    "note": "Rostelecom 官方站确认俄罗斯电信服务身份；地区门户、政府客户和共享 CDN 不据父域整体归并。"
+  },
+  "skyperfect": {
+    "urls": [
+      "https://www.skyperfectv.co.jp/"
+    ],
+    "note": "SKY PerfecTV! 官方站确认日本卫星电视服务身份；频道、支付和第三方视频资源继续逐域审查。"
+  },
+  "smartone": {
+    "urls": [
+      "https://www.smartone.com/"
+    ],
+    "note": "SmarTone 官方站确认香港电信服务身份；香港地区入口与全球第三方服务保持边界。"
+  },
+  "snapp": {
+    "urls": [
+      "https://www.snap.com/",
+      "https://forbusiness.snapchat.com/"
+    ],
+    "note": "Snap 官方公司和业务站确认 Snapchat/Snap 品牌身份；广告资源继续由 Ads 与 Business Allow 规则处理。"
+  },
+  "spaceship": {
+    "urls": [
+      "https://www.spaceship.com/"
+    ],
+    "note": "Spaceship 官方站确认域名注册与托管服务身份；客户域名和共享服务空间不据品牌父域推导。"
+  },
+  "theboringcompany": {
+    "urls": [
+      "https://www.boringcompany.com/"
+    ],
+    "note": "The Boring Company 官方站确认公司品牌身份；只保留上游明确主机，不扩展相似或历史域名。"
+  },
+  "timeweb": {
+    "urls": [
+      "https://timeweb.com/"
+    ],
+    "note": "Timeweb 官方站确认托管服务身份；客户站点、对象存储和共享 CDN 仍按租户边界处理。"
+  },
+  "ubiquiti": {
+    "urls": [
+      "https://ui.com/"
+    ],
+    "note": "Ubiquiti 官方站确认网络设备品牌及 UniFi 服务身份；设备更新、登录和云控制端点继续按细分用途。"
+  },
+  "ucoz": {
+    "urls": [
+      "https://www.ucoz.com/"
+    ],
+    "note": "uCoz 官方站确认网站托管平台身份；用户站点空间不因平台标签整体归入普通品牌规则。"
+  },
+  "xtom": {
+    "urls": [
+      "https://xtom.com/"
+    ],
+    "note": "xTom 官方站确认网络与主机服务商身份；客户租户、IP 和共享基础设施保持独立审查。"
+  },
+  "beget": {
+    "urls": [
+      "https://beget.com/"
+    ],
+    "note": "Beget 官方站确认托管和云服务身份；客户网站、共享主机和 CDN 空间不按服务商标签整体放行。"
+  },
+  "blurams": {
+    "urls": [
+      "https://www.blurams.com/"
+    ],
+    "note": "blurams 官方站确认智能摄像头品牌；设备更新、云端和地区服务主机仍按用途细分。"
+  },
+  "dmit": {
+    "urls": [
+      "https://www.dmit.io/"
+    ],
+    "note": "DMIT 官方站确认主机与网络服务身份；实例、租户和共享 IP 不从品牌父域推导业务归属。"
+  },
+  "envybox": {
+    "urls": [
+      "https://envybox.io/"
+    ],
+    "note": "Envybox 官方站确认在线客服与营销工具身份；营销、分析和追踪端点继续接受 Ads/Privacy 边界审查。"
+  },
+  "faronics": {
+    "urls": [
+      "https://www.faronics.com/"
+    ],
+    "note": "Faronics 官方站确认终端管理软件品牌；下载、更新和遥测主机按产品用途逐域审查。"
+  },
+  "genotek-ru": {
+    "urls": [
+      "https://www.genotek.ru/"
+    ],
+    "note": "Genotek 官方站确认基因检测服务身份；医疗数据、支付和第三方托管端点不因品牌名扩大。"
+  },
+  "headhunter": {
+    "urls": [
+      "https://hh.ru/"
+    ],
+    "note": "HeadHunter 官方站确认招聘平台身份；用户内容、广告和统计主机继续按用途分离。"
+  },
+  "hinet": {
+    "urls": [
+      "https://www.hinet.net/"
+    ],
+    "note": "HiNet 官方站确认台湾电信与网络服务身份；地区门户、邮件和共享基础设施保持边界。"
+  },
+  "hkbn": {
+    "urls": [
+      "https://www.hkbn.net/"
+    ],
+    "note": "HKBN 官方站确认香港电信服务身份；香港地区入口和第三方云服务不自动合并。"
+  },
+  "ideco-ru": {
+    "urls": [
+      "https://ideco.ru/"
+    ],
+    "note": "Ideco 官方站确认网络安全和网关产品身份；下载、更新与客户部署端点按用途审查。"
+  },
+  "ixsystems": {
+    "urls": [
+      "https://www.ixsystems.com/"
+    ],
+    "note": "iXsystems 官方站确认 TrueNAS 等存储产品身份；下载、更新和社区服务保持细分。"
+  },
+  "louisvuitton": {
+    "urls": [
+      "https://www.louisvuitton.com/"
+    ],
+    "note": "Louis Vuitton 官方站确认品牌身份；地区站点、商城、支付和第三方资源不据品牌根域整体推导。"
+  },
+  "megafon": {
+    "urls": [
+      "https://megafon.ru/"
+    ],
+    "note": "MegaFon 官方站确认俄罗斯电信品牌；地区门户、支付与共享 CDN 继续逐域审查。"
+  },
+  "mikrotik": {
+    "urls": [
+      "https://mikrotik.com/"
+    ],
+    "note": "MikroTik 官方站确认网络设备和 RouterOS 服务身份；下载、更新与授权端点按产品细分。"
+  },
+  "mindbox": {
+    "urls": [
+      "https://mindbox.ru/"
+    ],
+    "note": "Mindbox 官方站确认营销自动化平台身份；营销、分析和追踪端点继续按 Ads/Privacy 优先处理。"
+  },
+  "mts-ru": {
+    "urls": [
+      "https://mts.ru/"
+    ],
+    "note": "MTS 官方站确认俄罗斯电信及数字服务品牌；支付、广告、内容和地区服务保持细分。"
+  },
+  "mxroute": {
+    "urls": [
+      "https://mxroute.com/"
+    ],
+    "note": "MXroute 官方站确认邮件托管服务身份；客户域名和邮件租户不从服务商标签整体放行。"
+  },
+  "nic-ru": {
+    "urls": [
+      "https://www.nic.ru/"
+    ],
+    "note": "RU-CENTER 官方站确认域名注册、DNS 与托管服务身份；客户域名和共享空间保持租户边界。"
+  },
+  "progress": {
+    "urls": [
+      "https://www.progress.com/"
+    ],
+    "note": "Progress 官方站确认企业软件与网络产品身份；产品下载、更新和客户租户仍按用途细分。"
+  },
+  "t2-ru": {
+    "urls": [
+      "https://t2.ru/"
+    ],
+    "note": "T2 官方站确认俄罗斯移动通信品牌；地区入口、支付和共享服务端点保持细分。"
+  },
+  "tonec": {
+    "urls": [
+      "https://www.tonec.com/"
+    ],
+    "note": "Tonec 官方站确认 Internet Download Manager 产品身份；更新、授权和下载端点只按明确主机收录。"
+  },
+  "st": {
+    "urls": [
+      "https://www.st.com/",
+      "https://www.stmicroelectronics.com.cn/"
+    ],
+    "note": "STMicroelectronics 官方全球站和中国站确认 ST 标签对应半导体品牌；中国区站点与全球服务保持地区细分。"
+  },
+  "mindgeek": {
+    "urls": [
+      "https://www.aylo.com/"
+    ],
+    "note": "Aylo 官方公司资料用于核对旧 MindGeek 标签的现行生命周期；历史域名和内容站点不因旧集团名自动扩宽，继续保持 hold。"
+  },
+  "adblockplus": {
+    "urls": [
+      "https://adblockplus.org/"
+    ],
+    "note": "Adblock Plus 官方站确认广告拦截软件品牌；品牌官网与 Ads 拦截源保持用途分离。"
+  },
+  "addtoany": {
+    "urls": [
+      "https://www.addtoany.com/"
+    ],
+    "note": "AddToAny 官方站确认网页分享按钮服务；不因分享平台标签扩展第三方社交域名，分析/广告端点继续独立审查。"
+  },
+  "aptoide": {
+    "urls": [
+      "https://www.aptoide.com/"
+    ],
+    "note": "Aptoide 官方站确认独立应用商店与应用分发平台；应用下载 CDN、支付和第三方分析保持细分。"
+  },
+  "buymeacoffee": {
+    "urls": [
+      "https://www.buymeacoffee.com/"
+    ],
+    "note": "Buy Me a Coffee 官方站确认创作者支持、会员和支付平台；支付供应商与创作者自定义域名不随品牌规则扩入。"
+  },
+  "chatango": {
+    "urls": [
+      "https://chatango.com/",
+      "https://chatango.com/help/"
+    ],
+    "note": "Chatango 官方主页和帮助页确认在线聊天平台；用户内容和第三方资源不据平台标签整体扩展。"
+  },
+  "citizenlab": {
+    "urls": [
+      "https://citizenlab.ca/",
+      "https://citizenlab.org/"
+    ],
+    "note": "Citizen Lab 官方站确认互联网安全与人权研究机构；研究项目、镜像和第三方托管主机仍逐域审查。"
+  },
+  "cuttly": {
+    "urls": [
+      "https://cutt.ly/"
+    ],
+    "note": "Cuttly 官方站确认短链接、品牌域名、二维码和点击分析服务；只纳入官方短链域，不扩展用户自定义域名。"
+  },
+  "code": {
+    "urls": [
+      "https://code.org/"
+    ],
+    "note": "Code.org 官方站确认计算机科学教育非营利组织；只匹配 code.org，避免与其他 makecode 或代码站点混淆。"
+  },
+  "glyphs": {
+    "urls": [
+      "https://glyphsapp.com/"
+    ],
+    "note": "Glyphs 官方站确认 Mac 字体编辑器品牌；下载、更新与授权端点按产品细分。"
+  },
+  "haveibeenpwned": {
+    "urls": [
+      "https://haveibeenpwned.com/",
+      "https://pwnedpasswords.com/"
+    ],
+    "note": "官方站确认数据泄露查询与 Pwned Passwords 服务；两个域名均属服务入口，外部安全工具不随品牌扩入。"
+  },
+  "linotype": {
+    "urls": [
+      "https://www.linotype.com/"
+    ],
+    "note": "Linotype 官方字体品牌资料确认历史品牌身份；当前品牌生命周期和跳转归属仍需复核，保持发布 hold。"
+  },
+  "masterclass": {
+    "urls": [
+      "https://www.masterclass.com/"
+    ],
+    "note": "MasterClass 官方站确认在线课程和订阅内容平台；视频 CDN、支付和第三方分析不随品牌规则扩入。"
+  },
+  "mzed": {
+    "urls": [
+      "https://www.mzed.com/"
+    ],
+    "note": "MZed 官方站确认创意类在线课程平台；视频分发和支付端点继续逐域审查。"
+  },
+  "steemit": {
+    "urls": [
+      "https://steemit.com/"
+    ],
+    "note": "Steemit 官方站确认区块链社交发布和内容奖励平台；代币服务和第三方节点不随品牌标签扩展。"
+  },
+  "tidelift": {
+    "urls": [
+      "https://tidelift.com/"
+    ],
+    "note": "Tidelift 官方站确认开源依赖管理平台；客户租户和客户域名保持隔离。"
+  },
+  "typenetwork": {
+    "urls": [
+      "https://typenetwork.com/"
+    ],
+    "note": "Type Network 官方站确认字体设计与发行平台；字体 CDN 和第三方授权站点不自动扩入。"
+  },
+  "typography": {
+    "urls": [
+      "https://www.typography.com/"
+    ],
+    "note": "H&Co / Typography 官方站确认字体设计与授权服务；只匹配官方站点范围。"
+  },
+  "fontsinuse": {
+    "urls": [
+      "https://fontsinuse.com/"
+    ],
+    "note": "Fonts In Use 官方站确认字体使用案例档案服务；外部字体 CDN 和案例中的第三方域名保持隔离。"
+  },
+  "miraheze": {
+    "urls": [
+      "https://miraheze.org/",
+      "https://meta.miraheze.org/"
+    ],
+    "note": "Miraheze 官方站和 Meta 确认免费 Wiki 托管平台；多租户 Wiki 子域是否全量分流仍保守 hold。"
+  },
+  "pastebin": {
+    "urls": [
+      "https://pastebin.com/"
+    ],
+    "note": "Pastebin 官方站确认文本粘贴与分享服务；用户生成内容较多，是否采用全后缀普通路由保持 hold。"
+  },
+  "aerogard": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "airwick": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "calgoncarbon": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "clearasil": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "dettol": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "durex": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "finish": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "lysol": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "meadjohnson": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "mortein": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "movefree": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "mucinex": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "nurofen": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "strepsils": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "vanish": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "adblock": {
+    "urls": [
+      "https://getadblock.com/",
+      "https://adblockcdn.com/"
+    ],
+    "note": "AdBlock 官方站和 CDN 站确认广告拦截软件品牌；品牌官网与 Ads 规则保持用途分离。"
+  },
+  "asobo": {
+    "urls": [
+      "https://www.asobostudio.com/"
+    ],
+    "note": "Asobo Studio 官方站确认游戏开发品牌；Flight Simulator 相关主机、Azure CDN 和 Microsoft 共享基础设施继续细分。"
+  },
+  "aviasales": {
+    "urls": [
+      "https://www.aviasales.com/"
+    ],
+    "note": "Aviasales 官方站确认航班搜索与旅行服务；航空公司、支付和第三方统计主机不随品牌扩入。"
+  },
+  "borneoschematics": {
+    "urls": [
+      "https://borneoschematics.com/"
+    ],
+    "note": "Borneo Schematics 官方站确认电子产品资料服务；下载、广告和第三方资源保持边界。"
+  },
+  "cdek": {
+    "urls": [
+      "https://www.cdek.ru/"
+    ],
+    "note": "CDEK 官方站确认物流服务品牌；地区门户、支付和合作方域名继续逐域审查。"
+  },
+  "contentful": {
+    "urls": [
+      "https://www.contentful.com/"
+    ],
+    "note": "Contentful 官方站确认内容平台服务；客户空间、CDN 和共享云租户不据父域整体放行。"
+  },
+  "ctexcel": {
+    "urls": [
+      "https://www.ctexcel.com/"
+    ],
+    "note": "CTExcel 官方站确认中国电信国际移动通信服务；地区入口、漫游和第三方网络保持细分。"
+  },
+  "dyna": {
+    "urls": [
+      "https://www.dynacw.co.jp/"
+    ],
+    "note": "DynaComware 官方站确认字体与字库服务；下载、授权和地区站点按用途细分。"
+  },
+  "embl": {
+    "urls": [
+      "https://www.embl.org/"
+    ],
+    "note": "EMBL 官方站确认欧洲分子生物学实验室及科研服务；镜像、合作机构和数据 CDN 不自动扩入。"
+  },
+  "enfa": {
+    "urls": [
+      "https://www.enfamil.com/",
+      "https://www.meadjohnson.com/"
+    ],
+    "note": "Enfamil/Mead Johnson 官方站确认婴幼儿营养品牌；地区站、商城和第三方营销主机保持边界。"
+  },
+  "familymart": {
+    "urls": [
+      "https://www.family.co.jp/"
+    ],
+    "note": "FamilyMart 官方站确认便利店品牌；地区站点、支付和供应链服务按地区与用途细分。"
+  },
+  "fflogs": {
+    "urls": [
+      "https://www.fflogs.com/"
+    ],
+    "note": "FF Logs 官方站确认游戏战斗日志服务；用户上传内容、统计和第三方托管主机不随品牌扩展。"
+  },
+  "filimo": {
+    "urls": [
+      "https://www.filimo.com/"
+    ],
+    "note": "Filimo 官方站确认视频流媒体服务；内容 CDN、支付和广告主机继续逐域审查。"
+  },
+  "fontshop": {
+    "urls": [
+      "https://www.fontshop.com/"
+    ],
+    "note": "FontShop 官方站确认字体销售与授权服务；字体 CDN 和铸字厂商站点保持隔离。"
+  },
+  "gismeteo": {
+    "urls": [
+      "https://www.gismeteo.com/"
+    ],
+    "note": "Gismeteo 官方站确认天气服务；地图、广告和第三方数据资源不随品牌父域扩入。"
+  },
+  "greatfire": {
+    "urls": [
+      "https://greatfire.org/"
+    ],
+    "note": "GreatFire 官方站确认互联网审查研究与工具项目；镜像、代理和第三方托管主机保持独立。"
+  },
+  "hkt": {
+    "urls": [
+      "https://www.hkt.com/"
+    ],
+    "note": "HKT 官方站确认香港电信与数字服务品牌；1010、Netvigator、The Club 等子品牌和地区服务保持细分。"
+  },
+  "idg": {
+    "urls": [
+      "https://www.idg.com/"
+    ],
+    "note": "IDG 官方站确认科技媒体与信息服务集团；媒体站、活动和第三方广告主机不自动整体归入。"
+  },
+  "jwplayer": {
+    "urls": [
+      "https://www.jwplayer.com/"
+    ],
+    "note": "JW Player 官方站确认视频播放器与平台服务；客户视频、CDN 和租户主机不据父域推导归属。"
+  },
+  "kontur": {
+    "urls": [
+      "https://kontur.ru/"
+    ],
+    "note": "Kontur 官方站确认俄罗斯企业软件与电子申报服务；客户门户、支付和共享云保持边界。"
+  },
+  "liberapay": {
+    "urls": [
+      "https://liberapay.com/"
+    ],
+    "note": "Liberapay 官方站确认开源创作者捐赠平台；支付供应商和用户页面不随品牌扩入。"
+  },
+  "lifewire": {
+    "urls": [
+      "https://www.lifewire.com/"
+    ],
+    "note": "Lifewire 官方站确认科技媒体品牌；广告、分析和内容 CDN 继续按拦截与用途规则处理。"
+  },
+  "localizejs": {
+    "urls": [
+      "https://localizejs.com/"
+    ],
+    "note": "Localize 官方站确认网站本地化平台；客户站点、脚本 CDN 和共享租户不整体扩展。"
+  },
+  "lumion": {
+    "urls": [
+      "https://lumion.com/"
+    ],
+    "note": "Lumion 官方站确认建筑可视化软件品牌；下载、授权和更新端点按产品细分。"
+  },
+  "magnit": {
+    "urls": [
+      "https://magnit.ru/"
+    ],
+    "note": "Magnit 官方站确认零售品牌；地区站、支付、配送和营销端点保持细分。"
+  },
+  "mailru": {
+    "urls": [
+      "https://vk.company/en/"
+    ],
+    "note": "Mail.ru 是上游兼容别名；VK Company 官方资料确认现行产品关系，旧服务、CDN 和共享云租户仍按 mailru-group 边界处理。"
+  },
+  "meduza": {
+    "urls": [
+      "https://meduza.io/"
+    ],
+    "note": "Meduza 官方站确认媒体品牌；内容 CDN、广告和分析主机继续独立审查。"
+  },
+  "monotype": {
+    "urls": [
+      "https://www.monotype.com/"
+    ],
+    "note": "Monotype 官方站确认字体与设计资源品牌；字体 CDN、授权和客户资源保持细分。"
+  },
+  "morisawa": {
+    "urls": [
+      "https://www.morisawa.co.jp/"
+    ],
+    "note": "Morisawa 官方站确认日本字体与排版品牌；地区站、授权和下载端点逐域审查。"
+  },
+  "mosmetro": {
+    "urls": [
+      "https://mosmetro.ru/"
+    ],
+    "note": "Moscow Metro 官方站确认交通服务；支付、票务和第三方地图资源保持边界。"
+  },
+  "mvideo": {
+    "urls": [
+      "https://www.mvideo.ru/"
+    ],
+    "note": "M.Video 官方站确认俄罗斯电子零售品牌；支付、配送和营销端点按用途细分。"
+  },
+  "myfonts": {
+    "urls": [
+      "https://www.myfonts.com/"
+    ],
+    "note": "MyFonts 官方站确认字体销售平台；Monotype 关联服务、字体 CDN 和第三方铸字厂商不自动合并。"
+  },
+  "myoffice-ru": {
+    "urls": [
+      "https://myoffice.ru/"
+    ],
+    "note": "MyOffice 官方站确认办公软件品牌；下载、更新和企业服务端点按产品细分。"
+  },
+  "netcup": {
+    "urls": [
+      "https://www.netcup.eu/"
+    ],
+    "note": "netcup 官方站确认主机与云服务商身份；客户租户、对象存储和共享 IP 保持边界。"
+  },
+  "oskelly": {
+    "urls": [
+      "https://oskelly.ru/"
+    ],
+    "note": "Oskelly 官方站确认二手奢侈品交易平台；支付、用户内容和物流主机不随品牌扩入。"
+  },
+  "otpbank": {
+    "urls": [
+      "https://www.otpbank.ru/"
+    ],
+    "note": "OTP Bank 官方站确认银行品牌；支付、认证和地区服务按业务主机逐域审查。"
+  },
+  "overclockers-ru": {
+    "urls": [
+      "https://overclockers.ru/"
+    ],
+    "note": "Overclockers.ru 官方站确认硬件科技社区；用户内容、广告和 CDN 继续按用途分离。"
+  },
+  "positive-technologies": {
+    "urls": [
+      "https://www.ptsecurity.com/"
+    ],
+    "note": "Positive Technologies 官方站确认网络安全品牌；下载、更新和客户门户保持细分。"
+  },
+  "polocloud": {
+    "urls": [
+      "https://polocloud.net/"
+    ],
+    "note": "PoloCloud 官方站确认云服务身份；租户、对象存储和共享基础设施不据父域整体放行。"
+  },
+  "pstorage": {
+    "urls": [
+      "https://pstorage.space/"
+    ],
+    "note": "pStorage 官方站确认存储服务身份；用户数据、对象存储和 CDN 命名空间继续逐域审查。"
+  },
+  "quip": {
+    "urls": [
+      "https://quip.com/"
+    ],
+    "note": "Quip 官方站确认协作文档服务；Salesforce 共享认证、API 和客户租户保持独立。"
+  },
+  "raiffeisenbank": {
+    "urls": [
+      "https://www.raiffeisen.ru/"
+    ],
+    "note": "Raiffeisenbank 官方站确认银行品牌；国际集团、支付和认证主机不据名称相似整体合并。"
+  },
+  "realtype": {
+    "urls": [
+      "https://realtype.co.jp/"
+    ],
+    "note": "RealType 官方站确认字体与字形服务；授权、下载和地区资源保持细分。"
+  },
+  "rumble": {
+    "urls": [
+      "https://rumble.com/"
+    ],
+    "note": "Rumble 官方站确认视频平台；视频 CDN、用户内容、广告和统计主机继续逐域审查。"
+  },
+  "servicepipe": {
+    "urls": [
+      "https://servicepipe.ru/"
+    ],
+    "note": "Servicepipe 官方站确认数字欺诈防护服务；客户站点、代理与分析端点不随品牌扩入。"
+  },
+  "skyeng": {
+    "urls": [
+      "https://skyeng.ru/"
+    ],
+    "note": "Skyeng 官方站确认在线教育品牌；课程 CDN、支付和营销主机保持细分。"
+  },
+  "slideshare": {
+    "urls": [
+      "https://www.slideshare.net/"
+    ],
+    "note": "SlideShare 官方站确认演示文稿分享平台；LinkedIn 共享登录、广告和内容 CDN 不自动并入。"
+  },
+  "sokolov": {
+    "urls": [
+      "https://sokolov.ru/"
+    ],
+    "note": "SOKOLOV 官方站确认珠宝零售品牌；商城、支付和配送端点按用途细分。"
+  },
+  "spacemail": {
+    "urls": [
+      "https://spacemail.com/"
+    ],
+    "note": "Spacemail 官方站确认邮件服务；邮箱租户、登录和共享基础设施保持边界。"
+  },
+  "spiceworks": {
+    "urls": [
+      "https://www.spiceworks.com/"
+    ],
+    "note": "Spiceworks 官方站确认 IT 社区与资源平台；广告、分析和用户内容端点按用途分离。"
+  },
+  "streamable": {
+    "urls": [
+      "https://streamable.com/"
+    ],
+    "note": "Streamable 官方站确认视频分享平台；用户内容、CDN 和广告主机不随品牌扩入。"
+  },
+  "techtimes": {
+    "urls": [
+      "https://www.techtimes.com/"
+    ],
+    "note": "Tech Times 官方站确认科技媒体品牌；广告、分析和内容 CDN 继续独立审查。"
+  },
+  "translatewiki": {
+    "urls": [
+      "https://translatewiki.net/"
+    ],
+    "note": "Translatewiki 官方站确认开源翻译协作平台；用户项目、CDN 和第三方服务保持边界。"
+  },
+  "transtelecom": {
+    "urls": [
+      "https://www.transtelecom.ru/"
+    ],
+    "note": "TransTeleCom 官方站确认俄罗斯电信服务；客户网络、地区门户和共享基础设施不自动扩入。"
+  },
+  "vatsim": {
+    "urls": [
+      "https://www.vatsim.net/"
+    ],
+    "note": "VATSIM 官方站确认在线航空模拟网络；语音、联机和社区节点按用途细分。"
+  },
+  "webtype": {
+    "urls": [
+      "https://www.webtype.com/"
+    ],
+    "note": "Webtype 官方站确认网页字体服务；字体 CDN、授权和第三方铸字厂商保持隔离。"
+  },
+  "whoosh": {
+    "urls": [
+      "https://whoosh.bike/"
+    ],
+    "note": "Whoosh 官方站确认共享电动滑板车服务；地图、支付和地区运营端点按业务细分。"
+  },
+  "wikidot": {
+    "urls": [
+      "https://www.wikidot.com/"
+    ],
+    "note": "Wikidot 官方站确认 Wiki 托管平台；多租户站点和用户内容保持租户边界。"
+  },
+  "wikihow": {
+    "urls": [
+      "https://www.wikihow.com/"
+    ],
+    "note": "wikiHow 官方站确认知识内容平台；广告、分析和 CDN 继续按用途处理。"
+  },
+  "winline": {
+    "urls": [
+      "https://winline.ru/"
+    ],
+    "note": "Winline 官方站确认博彩服务品牌；按用途归入政策范围，不自动生成普通品牌放行。"
+  },
+  "wistia": {
+    "urls": [
+      "https://wistia.com/"
+    ],
+    "note": "Wistia 官方站确认企业视频平台；客户视频、CDN 和租户资源不据父域整体放行。"
+  },
+  "x5": {
+    "urls": [
+      "https://www.x5.ru/"
+    ],
+    "note": "X5 官方站确认俄罗斯零售集团；旗下零售品牌、支付、配送和营销端点继续细分。"
+  },
+  "rb": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "veet": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "woolite": {
+    "urls": [
+      "https://www.reckitt.com/our-brands/"
+    ],
+    "note": "Reckitt 官方品牌目录确认该消费品牌的集团归属；地区站点、商城、广告和第三方资源仍逐域审查，不据集团页面扩展父域。"
+  },
+  "anandtech": {
+    "urls": [
+      "https://www.anandtech.com/"
+    ],
+    "note": "AnandTech 官方站确认科技媒体品牌；广告、分析和内容 CDN 继续按用途分离。"
+  },
+  "aparat": {
+    "urls": [
+      "https://www.aparat.com/"
+    ],
+    "note": "Aparat 官方站确认视频分享平台；用户内容、CDN、广告和统计主机保持边界。"
+  },
+  "arphic": {
+    "urls": [
+      "https://www.arphic.com/"
+    ],
+    "note": "Arphic 官方站确认字体与字库品牌；授权、下载和地区资源逐域审查。"
+  },
+  "casimages": {
+    "urls": [
+      "https://casimages.com/"
+    ],
+    "note": "Casimages 官方站确认图片托管服务；用户图片、CDN 和广告主机不随平台父域整体扩入。"
+  },
+  "divar": {
+    "urls": [
+      "https://divar.ir/"
+    ],
+    "note": "Divar 官方站确认伊朗分类信息平台；用户内容、支付和广告资源保持边界。"
+  },
+  "entermediadb": {
+    "urls": [
+      "https://entermediadb.net/",
+      "https://entermediadb.org/"
+    ],
+    "note": "EnterMediaDB 官方站点确认媒体资料数据库用途；镜像、用户内容和第三方资源继续逐域审查。"
+  },
+  "flickr": {
+    "urls": [
+      "https://www.flickr.com/"
+    ],
+    "note": "Flickr 官方站确认图片社区与托管平台；用户图片、CDN、广告和统计端点保持细分。"
+  },
+  "fontexplorer": {
+    "urls": [
+      "https://www.fontexplorer.com/"
+    ],
+    "note": "FontExplorer 官方站确认字体管理软件品牌；下载、更新和授权端点按产品细分。"
+  },
+  "fonts": {
+    "urls": [
+      "https://www.fonts.com/"
+    ],
+    "note": "Fonts.com 官方站确认字体销售与授权服务；字体 CDN、铸字厂商和客户资源不自动扩入。"
+  },
+  "huanghuagang": {
+    "urls": [
+      "https://huanghuagang.org/"
+    ],
+    "note": "上游主域与 Huanghuagang 官方站点名称一致；现行生命周期和镜像用途仍保持保守 hold。"
+  },
+  "hubblephone": {
+    "urls": [
+      "https://hubblephone.com/",
+      "https://tsi.ai/"
+    ],
+    "note": "HubblePhone/TSI 官方历史站点用于确认上游标签线索；品牌生命周期和现行服务状态未完全确认，保持发布 hold。"
+  },
+  "imagebam": {
+    "urls": [
+      "https://imagebam.com/"
+    ],
+    "note": "ImageBam 官方站确认图片托管平台；用户内容、CDN、广告和统计主机继续逐域审查。"
+  },
+  "imagecurl": {
+    "urls": [
+      "https://imagecurl.com/",
+      "https://imagecurl.org/"
+    ],
+    "note": "ImageCurl 官方站点确认图片托管服务；镜像和第三方 CDN 保持边界。"
+  },
+  "imageshack": {
+    "urls": [
+      "https://imageshack.com/"
+    ],
+    "note": "ImageShack 官方站确认图片托管平台；用户内容、CDN 和广告端点不随品牌整体扩入。"
+  },
+  "imagetwist": {
+    "urls": [
+      "https://imagetwist.com/"
+    ],
+    "note": "ImageTwist 官方站确认图片托管服务；用户内容和广告/统计端点继续独立审查。"
+  },
+  "imgbb": {
+    "urls": [
+      "https://imgbb.com/",
+      "https://ibb.co/"
+    ],
+    "note": "ImgBB 官方站确认图片托管服务；短链、用户内容和 CDN 保持平台边界。"
+  },
+  "infrapedia": {
+    "urls": [
+      "https://infrapedia.com/"
+    ],
+    "note": "Infrapedia 官方站确认基础设施资料平台；用户编辑内容、镜像和第三方资源保持边界。"
+  },
+  "isgd": {
+    "urls": [
+      "https://is.gd/"
+    ],
+    "note": "is.gd 官方站确认短链接服务；只纳入官方短链域，不扩展用户目标站点。"
+  },
+  "kindle4rss": {
+    "urls": [
+      "https://kindle4rss.com/"
+    ],
+    "note": "Kindle4RSS 官方站确认 RSS 到 Kindle 服务；邮件、支付和第三方内容源保持边界。"
+  },
+  "madshi": {
+    "urls": [
+      "https://madshi.net/"
+    ],
+    "note": "madshi 官方站确认 Windows 软件与开发工具品牌；下载、更新和授权端点按产品细分。"
+  },
+  "netcraze": {
+    "urls": [
+      "https://netcraze.ru/"
+    ],
+    "note": "Netcraze 官方站确认 CrazeDNS 与网络服务身份；共享解析、客户域名和 CDN 保持边界。"
+  },
+  "picsee": {
+    "urls": [
+      "https://picsee.co/",
+      "https://pics.ee/"
+    ],
+    "note": "PicSee 官方站点确认短链与图片分享服务；用户目标站、图片 CDN 和统计端点不随品牌扩入。"
+  },
+  "pixhost": {
+    "urls": [
+      "https://pixhost.to/"
+    ],
+    "note": "Pixhost 官方站确认图片托管服务；用户内容、CDN 和广告主机继续逐域审查。"
+  },
+  "playcover": {
+    "urls": [
+      "https://playcover.io/"
+    ],
+    "note": "PlayCover 官方站确认 macOS 应用运行工具；Workers/CDN 主机与下载、更新端点保持细分。"
+  },
+  "postimages": {
+    "urls": [
+      "https://postimages.org/"
+    ],
+    "note": "Postimages 官方站确认图片托管服务；postimg.cc 和用户内容保持同一服务边界，外部站点不扩入。"
+  },
+  "pugpig": {
+    "urls": [
+      "https://pugpig.com/"
+    ],
+    "note": "Pugpig 官方站确认数字出版平台；客户出版物、CDN 和租户资源不据父域整体放行。"
+  },
+  "reabble": {
+    "urls": [
+      "https://reabble.com/",
+      "https://reabble.cn/"
+    ],
+    "note": "Reabble 官方站点确认 RSS 阅读服务；中国区与全球入口按地区细分，第三方订阅源保持隔离。"
+  },
+  "rebrandly": {
+    "urls": [
+      "https://www.rebrandly.com/"
+    ],
+    "note": "Rebrandly 官方站确认链接管理与短链服务；rb.gy 与官方控制台保持服务边界，不扩展目标站点。"
+  },
+  "sber": {
+    "urls": [
+      "https://www.sber.ru/",
+      "https://www.sberbank.ru/"
+    ],
+    "note": "Sber 与 Sberbank 官方站确认俄罗斯金融与数字生态；Sber 子品牌、广告/遥测和共享服务继续逐域审查。"
+  },
+  "scaleflex": {
+    "urls": [
+      "https://www.scaleflex.com/"
+    ],
+    "note": "Scaleflex 官方站确认数字资产与图片优化平台；客户租户、CDN 和共享云命名空间保持边界。"
+  },
+  "scp": {
+    "urls": [
+      "https://scp-wiki.net/",
+      "https://scpwiki.com/"
+    ],
+    "note": "SCP Wiki 官方站点确认社区创作内容平台；镜像、用户内容和第三方 CDN 保持边界。"
+  },
+  "smena": {
+    "urls": [
+      "https://smena.cafe/"
+    ],
+    "note": "Smena 官方站确认餐饮/社区服务身份；支付、地图和第三方平台端点按用途细分。"
+  },
+  "svp": {
+    "urls": [
+      "https://svp-team.com/"
+    ],
+    "note": "SVP 官方站确认软件项目身份；下载、更新和第三方托管端点保持细分。"
+  },
+  "tsquare": {
+    "urls": [
+      "https://tsquare.tv/"
+    ],
+    "note": "T-Square 官方站确认视频/媒体服务身份；内容 CDN、广告和统计主机继续独立审查。"
+  },
+  "xingrz": {
+    "urls": [
+      "https://xingrz.me/"
+    ],
+    "note": "上游主域与 XingRZ 官方站点名称一致；个人站点内容和现行用途保持窄范围，不扩展相似域。"
+  },
+  "z3x-team": {
+    "urls": [
+      "https://z3x-team.com/"
+    ],
+    "note": "Z3X-Team 官方站确认设备维修工具品牌；下载、授权和第三方镜像保持边界。"
+  },
+  "0x0": {
+    "urls": [
+      "https://0x0.st/"
+    ],
+    "note": "0x0.st 官方服务入口与上游 0x0 标签的唯一域名一致；只确认服务身份，不扩展其他文件托管或用户内容域名。"
+  }
+}

@@ -1,12 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 44
+# Updated: 2026/12/20
+# Rule Count: 43
 
 host,a4e8s8k3.map2.ssl.hwcdn.net,proxy
 host,f3b7q2p3.ssl.hwcdn.net,proxy
 host,steambroadcast.akamaized.net,proxy
-host,steamcdn-a.akamaihd.net,proxy
 host,steamcloudsweden.blob.core.windows.net,proxy
 host,steamcommunity-a.akamaihd.net,proxy
 host,steamcommunity-a.akamaihd.net.edgesuite.net,proxy

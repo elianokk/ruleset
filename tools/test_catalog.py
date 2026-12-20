@@ -3,6 +3,7 @@ import unittest
 from build import protected_parents
 from catalog_audit import audit
 from ip_rules import attach_platform_cidrs
+from pcdn import Rules
 
 
 class CatalogTests(unittest.TestCase):
@@ -18,6 +19,17 @@ class CatalogTests(unittest.TestCase):
         result = audit(after, [], before, {'retired.test'})
         self.assertEqual(result['status'], 'blocked')
         self.assertEqual(result['direct_losses'][0]['removed'], [{'kind': 'suffix', 'value': 'example.com'}])
+
+    def test_full_ads_suffix_overlap_is_recorded_as_blocker_policy(self):
+        before = {'Example': {('suffix', 'example.com')}}
+        after = {'Example': set()}
+        result = audit(after, [], before, set(), [Rules('DOMAIN-SUFFIX,example.com')])
+        self.assertEqual(result['status'], 'passed')
+        self.assertEqual(result['direct_losses'], [])
+        self.assertEqual(result['moved_to_blocking'], [{
+            'file': 'Example', 'reason': 'blocker_overlap',
+            'kind': 'suffix', 'value': 'example.com'
+        }])
 
     def test_brand_must_cover_each_product_network_and_domain(self):
         brands = [{'name': 'Example', 'products': ['Service']}]

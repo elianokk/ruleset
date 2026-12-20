@@ -63,7 +63,7 @@ class PublicationPolicyTests(unittest.TestCase):
                 self.assertTrue(groups[name].matches('analytics.good.test'), name)
             for name, rules in groups.items():
                 for prefix in ('', 'log.', 'dns.', 'old.', 'foo.', 'ads.'):
-                    self.assertEqual(rules.matches(prefix+'protected.test'), name == 'Ads', name)
+                    self.assertEqual(rules.matches(prefix+'protected.test'), name in {'Ads', 'pcdn'}, name)
 
     def test_ads_requires_every_business_suffix_without_parent_expansion(self):
         allowed = {'ads.example.com', 'nested.ads.example.com'}
@@ -77,6 +77,13 @@ class PublicationPolicyTests(unittest.TestCase):
         policy_guard.verify_group('Ads', rules, {'domain_suffix':['ads.example.com']}, allowed, allowed)
         self.assertTrue(rules.matches('app.nested.ads.example.com'))
         self.assertFalse(rules.matches('login.example.com'))
+
+    def test_ads_allows_required_host_under_business_suffix(self):
+        rules = Rules('DOMAIN-SUFFIX,googletagmanager.com')
+        output = {'domain_suffix': ['googletagmanager.com']}
+        policy_guard.verify_group(
+            'Ads', rules, output, {'googletagmanager.com'}, {'googletagmanager.com'}
+        )
 
     def test_nested_business_route_must_win_before_its_parent(self):
         import verify
@@ -96,6 +103,18 @@ class PublicationPolicyTests(unittest.TestCase):
         with self.assertRaises(BuildError):
             policy_guard.verify_group('Privacy', Rules('DOMAIN-SUFFIX,example.com'),
                                       {'domain_suffix':['example.com']}, {'safe.example.com'})
+
+    def test_ordinary_routes_cannot_overlap_privacy(self):
+        build = {'rules': [{'name': 'Example'}]}
+        blockers = {
+            'Ads': Rules('DOMAIN,unrelated.example'),
+            'pcdn': Rules('DOMAIN,unrelated.example'),
+            'Privacy': Rules('DOMAIN-SUFFIX,tracker.example'),
+        }
+        with patch.object(policy_guard, 'payload', return_value={'domain_suffix': ['tracker.example']}), \
+             patch.object(policy_guard, 'load', return_value=(set(), {})):
+            with self.assertRaisesRegex(BuildError, r'Example still exposes Privacy match'):
+                policy_guard.verify_ordinary_blocker_exclusions(build, blockers)
 
     def test_dropped_or_unrecognized_exception_fails_closed(self):
         with self.assertRaises(BuildError):
@@ -119,15 +138,15 @@ class PublicationPolicyTests(unittest.TestCase):
     def test_manual_workflow_cannot_skip_verification_or_rebase_unchecked_rules(self):
         workflow = yaml.safe_load((ROOT/'.github/workflows/build-and-publish.yml').read_text('utf-8'))
         triggers = workflow.get('on', workflow.get(True))
-        self.assertEqual(triggers['schedule'], [{'cron': '30 19 * * *'}, {'cron': '47 20 * * *'}])
-        self.assertEqual(workflow['concurrency'].get('queue'), 'max')
+        self.assertEqual(triggers['schedule'], [{'cron': '30 19 * * *'}])
+        self.assertFalse(workflow['concurrency'].get('cancel-in-progress'))
         steps = workflow['jobs']['build']['steps']
         gate = next(i for i, s in enumerate(steps) if 'daily_refresh.py gate' in s.get('run',''))
         self.assertLess(gate, next(i for i, s in enumerate(steps) if 'python tools/sync.py' in s.get('run','')))
         index = next(i for i, s in enumerate(steps) if 'python tools/verify.py' in s.get('run',''))
         record = next(i for i, s in enumerate(steps) if 'daily_refresh.py record' in s.get('run',''))
         self.assertLess(index, record)
-        self.assertLess(record, next(i for i, s in enumerate(steps) if 'git push origin HEAD:main' in s.get('run','')))
+        self.assertLess(record, next(i for i, s in enumerate(steps) if 'git push' in s.get('run','')))
         pin = next(i for i, s in enumerate(steps) if 'python tools/loyalsoldier.py' in s.get('run',''))
         geo = next(i for i, s in enumerate(steps) if 'python tools/geo.py' in s.get('run',''))
         self.assertLess(pin, geo)
@@ -147,3 +166,29 @@ class PublicationPolicyTests(unittest.TestCase):
         for host in ('ipcdn.apple.com','tripcdn.cn','steamcdn-a.akamaihd.net','twitchcdn.net','assets.activity.windows.com'):
             self.assertFalse(rules.matches(host))
         self.assertTrue(rules.matches('real.test'))
+
+    def test_domestic_cloud_endpoint_allowlist_is_exact_and_source_backed(self):
+        from service_policy import REVIEWED_DOMESTIC_CLOUD_HOSTS
+        self.assertIn('hunyuan.ap-beijing.tencentcloudapi.com', REVIEWED_DOMESTIC_CLOUD_HOSTS)
+        self.assertIn('hunyuan.tencentcloudapi.com', REVIEWED_DOMESTIC_CLOUD_HOSTS)
+        self.assertNotIn('tencentcloudapi.com', REVIEWED_DOMESTIC_CLOUD_HOSTS)
+
+    def test_brand_service_can_also_have_a_foreign_direct_route(self):
+        from review import apply_domains
+        row = {
+            'id': 'test-wns', 'kind': 'domain', 'match': 'suffix',
+            'value': 'wns.windows.com', 'action': 'approve',
+            'name': 'Windows Push Notifications', 'category': 'Foreign Direct',
+            'scope': 'global', 'reviewed_at': '2026-12-19',
+            'evidence': ['https://learn.microsoft.com/en-us/windows/apps/develop/notifications/push-notifications/firewall-allowlist-config'],
+            'reason': 'WNS endpoint requires direct connectivity.',
+        }
+        facts = {}
+        categories = {'Windows Push Notifications': {'Brand Services'}}
+        apply_domains(facts, categories, [row])
+        self.assertIn(('suffix', 'wns.windows.com'), {tuple(item[:2]) for item in facts['Windows Push Notifications']})
+        self.assertIn(('suffix', 'wns.windows.com'), {tuple(item[:2]) for item in facts['Foreign Direct']})
+        self.assertIn(('suffix', 'wns.windows.com'), {tuple(item[:2]) for item in facts['China']})
+        facts = {'China-Native': [('suffix', 'wns.windows.com', {})]}
+        with self.assertRaisesRegex(ValueError, 'opposite-region rule overlaps'):
+            apply_domains(facts, categories, [row])
