@@ -21,15 +21,15 @@
     }
   },
   "risk_gate": {
-    "baseline_commit": "59f0f66baa6e72c7ca3695089452380594d0986a",
+    "baseline_commit": "d5366fe14d2c190f9466dd9d39f932cd591780d0",
     "previous": 269,
     "current": 269,
     "new": [],
     "status": "passed"
   },
   "lifecycle": {
-    "date": "2026-12-16",
-    "temporary_records": 48543,
+    "date": "2026-12-17",
+    "temporary_records": 48545,
     "dead_records": 0,
     "backlog": 0
   },
