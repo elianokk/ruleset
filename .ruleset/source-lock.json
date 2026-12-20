@@ -491,8 +491,8 @@
     },
     "classification": "rebuilt",
     "manual_review_decisions": 28,
-    "event": "push",
-    "run_id": "50652600840",
+    "event": "schedule",
+    "run_id": "50689525970",
     "run_attempt": "1",
     "new_category_tags": [],
     "dnsmasq": {

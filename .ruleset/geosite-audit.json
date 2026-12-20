@@ -1,16 +1,16 @@
 {
   "source": {
     "repository": "Loyalsoldier/v2ray-rules-dat",
-    "tag": "202612192203",
-    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat",
-    "sha256": "5432e15b638ea2a1166afe87ffe14deacec2ad221871a1a1aab2594da56bf28b"
+    "tag": "202612202206",
+    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612202206/geosite.dat",
+    "sha256": "31d02d843e26c8d2cd99ddd914211b1c78bf70ebfac88ff77d27134ac8685602"
   },
   "v2fly_commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
   "scope": "Coverage by exact/suffix. Keyword and regex compared literally. Review only, no auto-merge.",
   "release_changes": {
-    "baseline": "202612182203",
+    "baseline": "202612192203",
     "added": [
-      "GOQSYSTEM"
+      "MRBEAST"
     ],
     "removed": []
   },
@@ -394,6 +394,7 @@
     "MOSMETRO",
     "MOVEFREE",
     "MOXING",
+    "MRBEAST",
     "MSN",
     "MTS-RU",
     "MUCINEX",
@@ -619,12 +620,12 @@
     "CHINA": {
       "upstream": "CN",
       "local_records": 48076,
-      "upstream_records": 108260,
-      "upstream_only": 94936,
+      "upstream_records": 108167,
+      "upstream_only": 94843,
       "upstream_decisions": {
         "already_in_ads": 71,
-        "review_only": 94686,
-        "review_region_conflict": 179
+        "review_only": 94594,
+        "review_region_conflict": 178
       },
       "local_only": 19105,
       "local_decisions": {
@@ -634,11 +635,11 @@
     "ADS": {
       "upstream": "CATEGORY-ADS-ALL",
       "local_records": 4526,
-      "upstream_records": 216795,
-      "upstream_only": 216330,
+      "upstream_records": 217168,
+      "upstream_only": 216703,
       "upstream_decisions": {
         "review_direct_conflict": 891,
-        "review_only": 215439
+        "review_only": 215812
       },
       "local_only": 678,
       "local_decisions": {
@@ -648,15 +649,15 @@
     "AI-INTL": {
       "upstream": "CATEGORY-AI-!CN",
       "local_records": 429,
-      "upstream_records": 250,
+      "upstream_records": 251,
       "upstream_only": 15,
       "upstream_decisions": {
         "already_in_ads": 6,
         "review_only": 9
       },
-      "local_only": 194,
+      "local_only": 193,
       "local_decisions": {
-        "retain_local": 194
+        "retain_local": 193
       }
     },
     "GOOGLE": {
@@ -1780,5 +1781,5 @@
     }
   },
   "details": "geosite-differences.tsv.gz",
-  "tsv_sha256": "2ea596355830fc0851cbc66b75f26e61a04ee28c7836d6d8fdf2663343b2ed17"
+  "tsv_sha256": "1421ed84b6373ca5460a5a64e9466391d663bef2af1876cd471cf0ad2265c76f"
 }

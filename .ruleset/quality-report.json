@@ -4,24 +4,24 @@
   "brands": 65,
   "products": 147,
   "v2fly": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
-  "loyalsoldier": "202612192203",
+  "loyalsoldier": "202612202206",
   "provenance": {
-    "github_run_id": "50652600840",
+    "github_run_id": "50689525970",
     "github_run_attempt": "1",
     "source_sha256": "5f98f5721aef606ebe83e5032b5f303ed88757ac0c6e0574866e1bcba70af6de",
     "v2fly_commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
-    "loyalsoldier_tag": "202612192203",
-    "geosite_sha256": "5432e15b638ea2a1166afe87ffe14deacec2ad221871a1a1aab2594da56bf28b",
+    "loyalsoldier_tag": "202612202206",
+    "geosite_sha256": "31d02d843e26c8d2cd99ddd914211b1c78bf70ebfac88ff77d27134ac8685602",
     "build_inventory_sha256": "7c427dc4f8fe88eb8eee1af79571ea06580d2771211e0bc3142e43d015301b57",
     "client_artifacts_sha256": "78ee1dbc017817aabf29b1f394e24dd3c92e64ff80be998675373783385746ff",
-    "build_base_sha": "7fb63a8652f0c26f1dc29d9b806f21b41f0d46d1",
+    "build_base_sha": "3249d56797377b0e0a2a478a8e98046e4056be61",
     "compiler_sha256": {
       "mihomo": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
       "sing-box": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886"
     }
   },
   "risk_gate": {
-    "baseline_commit": "d5366fe14d2c190f9466dd9d39f932cd591780d0",
+    "baseline_commit": "3249d56797377b0e0a2a478a8e98046e4056be61",
     "previous": 269,
     "current": 269,
     "new": [],
@@ -10319,7 +10319,7 @@
       "ZEPLIN": 1
     },
     "counts": {
-      "none": 299,
+      "none": 300,
       "full": 159,
       "narrower": 22,
       "partial": 106,
@@ -10846,16 +10846,16 @@
       },
       "CATEGORY-AI-CHAT-!CN": {
         "status": "partial",
-        "covered": 249,
-        "total": 250,
-        "routed": 246,
+        "covered": 250,
+        "total": 251,
+        "routed": 247,
         "blocker_only": 3
       },
       "CATEGORY-AI-CN": {
         "status": "partial",
-        "covered": 132,
-        "total": 133,
-        "routed": 132,
+        "covered": 139,
+        "total": 140,
+        "routed": 139,
         "blocker_only": 0
       },
       "CATEGORY-AI-RU": {
@@ -11001,7 +11001,7 @@
       "CATEGORY-COMPANIES": {
         "status": "partial",
         "covered": 6932,
-        "total": 8243,
+        "total": 8251,
         "routed": 6722,
         "blocker_only": 210
       },
@@ -11126,9 +11126,9 @@
       },
       "CATEGORY-ENTERTAINMENT": {
         "status": "partial",
-        "covered": 2146,
-        "total": 2169,
-        "routed": 2140,
+        "covered": 2168,
+        "total": 2191,
+        "routed": 2162,
         "blocker_only": 6
       },
       "CATEGORY-ENTERTAINMENT-CN": {
@@ -11203,16 +11203,16 @@
       },
       "CATEGORY-GAMES": {
         "status": "partial",
-        "covered": 1181,
-        "total": 1198,
-        "routed": 1180,
+        "covered": 1203,
+        "total": 1220,
+        "routed": 1202,
         "blocker_only": 1
       },
       "CATEGORY-GAMES-!CN": {
         "status": "partial",
-        "covered": 869,
-        "total": 885,
-        "routed": 869,
+        "covered": 891,
+        "total": 907,
+        "routed": 891,
         "blocker_only": 0
       },
       "CATEGORY-GAMES-CN": {
@@ -11700,9 +11700,9 @@
       },
       "CHINA-LIST": {
         "status": "partial",
-        "covered": 13099,
-        "total": 107792,
-        "routed": 12991,
+        "covered": 13102,
+        "total": 107702,
+        "routed": 12994,
         "blocker_only": 108
       },
       "CHINAPOST": {
@@ -12148,9 +12148,9 @@
       },
       "GEOLOCATION-CN": {
         "status": "partial",
-        "covered": 8512,
-        "total": 8596,
-        "routed": 8439,
+        "covered": 8516,
+        "total": 8600,
+        "routed": 8443,
         "blocker_only": 73
       },
       "GETTYIMAGES": {
@@ -12979,6 +12979,13 @@
         "routed": 0,
         "blocker_only": 0
       },
+      "MRBEAST": {
+        "status": "none",
+        "covered": 0,
+        "total": 8,
+        "routed": 0,
+        "blocker_only": 0
+      },
       "MSN": {
         "status": "full",
         "covered": 21,
@@ -13576,9 +13583,9 @@
       },
       "RIOT": {
         "status": "full",
-        "covered": 54,
-        "total": 54,
-        "routed": 54,
+        "covered": 76,
+        "total": 76,
+        "routed": 76,
         "blocker_only": 0
       },
       "ROCKSTAR": {
@@ -14409,9 +14416,9 @@
       },
       "XIAOMI-AI": {
         "status": "full",
-        "covered": 3,
-        "total": 3,
-        "routed": 3,
+        "covered": 5,
+        "total": 5,
+        "routed": 5,
         "blocker_only": 0
       },
       "XIAOMI-IOT": {
@@ -23134,32 +23141,35 @@
     },
     "blocker_only": 1697,
     "review": {
-      "groups_total": 1569,
-      "groups_enumerated": 1569,
+      "groups_total": 1570,
+      "groups_enumerated": 1570,
       "groups_reviewed": 1569,
-      "groups_with_disposition": 1569,
+      "groups_with_disposition": 1570,
       "decisions": {
         "audited-hold": 198,
         "covered-by-local-group": 969,
         "deferred-coverage-gap": 6,
+        "deferred-official-evidence": 1,
         "policy-or-category-scope": 271,
         "published-detail": 75,
         "published-optional-route": 1,
         "published-region-selector": 16,
         "reviewed-out-of-scope": 33
       },
-      "official_evidence_not_recorded_for_holds": 0,
+      "official_evidence_not_recorded_for_holds": 1,
       "review_status_counts": {
-        "complete": 1569
+        "complete": 1569,
+        "incomplete": 1
       },
       "evidence_status_counts": {
         "not-required-for-scope": 304,
-        "not-yet-recorded": 1031,
+        "not-yet-recorded": 1032,
         "present-in-reviewed-evidence": 234
       },
       "audit_status_counts": {
         "audited": 1365,
-        "audited-hold": 204
+        "audited-hold": 204,
+        "official-evidence-pending": 1
       },
       "review_checks_required": [
         "upstream_version_pinned",
@@ -23171,16 +23181,16 @@
         "official_use_evidence_recorded",
         "publication_disposition_recorded"
       ],
-      "publication_holds": 204
+      "publication_holds": 205
     },
     "review_registry": ".ruleset/registry/upstream-group-review.json"
   },
   "blocking_review": {
     "policy": "category-ads-all is a discovery/category source; company roots are not blocked without an @ads fact or reviewed exact host",
     "ads_all": {
-      "upstream_records": 216795,
+      "upstream_records": 217168,
       "covered_by_ads": 465,
-      "not_in_ads": 216330,
+      "not_in_ads": 216703,
       "missing_preview": [
         {
           "kind": "domain",
@@ -23587,23 +23597,9 @@
     "shared_root_exclusions": [
       {
         "source": "category-ads",
-        "line": 111,
+        "line": 191,
         "kind": "domain",
-        "value": "leanplum.com",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 190,
-        "kind": "domain",
-        "value": "china-caa.org",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 123,
-        "kind": "domain",
-        "value": "static.javhd.com",
+        "value": "cnaa123.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
@@ -23611,13 +23607,6 @@
         "line": 221,
         "kind": "domain",
         "value": "kuyun.com",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 191,
-        "kind": "domain",
-        "value": "cnaa123.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
@@ -23643,9 +23632,9 @@
       },
       {
         "source": "category-ads",
-        "line": 134,
+        "line": 111,
         "kind": "domain",
-        "value": "hubcloud.com.cn",
+        "value": "leanplum.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
@@ -23653,6 +23642,27 @@
         "line": 192,
         "kind": "domain",
         "value": "chinaciaf.org",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 190,
+        "kind": "domain",
+        "value": "china-caa.org",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 134,
+        "kind": "domain",
+        "value": "hubcloud.com.cn",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 123,
+        "kind": "domain",
+        "value": "static.javhd.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       }
     ],

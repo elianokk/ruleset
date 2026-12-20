@@ -221,21 +221,21 @@
     "GeoSite.dat": {
       "source": "repository rules with native attributes and selected Loyalsoldier groups",
       "source_url": "https://github.com/elianokk/ruleset",
-      "version": "0785b69113dabcdb",
+      "version": "7075132b2e831526",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
-        "tag": "202612192203",
-        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat",
-        "sha256": "5432e15b638ea2a1166afe87ffe14deacec2ad221871a1a1aab2594da56bf28b"
+        "tag": "202612202206",
+        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612202206/geosite.dat",
+        "sha256": "31d02d843e26c8d2cd99ddd914211b1c78bf70ebfac88ff77d27134ac8685602"
       },
       "v2fly_commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
-      "sha256": "0785b69113dabcdbaf8aa1f8c0151b5e99562237dbd4667ebacca2d9843d3ef2",
-      "size": 4444502,
+      "sha256": "7075132b2e831526f83e20c86ab037024d04bf84f9a0b9730aa9a245cc1aab69",
+      "size": 4445144,
       "validation": {
         "service_and_category_groups": 1651,
         "client_groups": 1646,
-        "domain_records": 230384,
+        "domain_records": 230414,
         "native_attributes": {
           "!cn": 123,
           "ads": 3549,
@@ -250,16 +250,16 @@
         },
         "imports": {
           "GFW": 4474,
-          "GEOLOCATION-!CN": 26869
+          "GEOLOCATION-!CN": 26899
         }
       },
-      "github_run_id": "50652600840",
+      "github_run_id": "50689525970",
       "github_run_attempt": "1",
       "build_inventory_sha256": "7c427dc4f8fe88eb8eee1af79571ea06580d2771211e0bc3142e43d015301b57",
       "client_artifacts_sha256": "78ee1dbc017817aabf29b1f394e24dd3c92e64ff80be998675373783385746ff"
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
-  "run_id": "50652600840",
+  "run_id": "50689525970",
   "run_attempt": "1"
 }

@@ -2,39 +2,42 @@
   "schema_version": 1,
   "source": {
     "repository": "Loyalsoldier/v2ray-rules-dat",
-    "tag": "202612192203",
-    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat",
-    "sha256": "5432e15b638ea2a1166afe87ffe14deacec2ad221871a1a1aab2594da56bf28b"
+    "tag": "202612202206",
+    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612202206/geosite.dat",
+    "sha256": "31d02d843e26c8d2cd99ddd914211b1c78bf70ebfac88ff77d27134ac8685602"
   },
   "v2fly_commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
   "scope": "Every pinned Loyalsoldier GeoSite group receives an explicit audit disposition. This ledger never auto-imports a group.",
   "summary": {
-    "groups_total": 1569,
-    "groups_enumerated": 1569,
+    "groups_total": 1570,
+    "groups_enumerated": 1570,
     "groups_reviewed": 1569,
-    "groups_with_disposition": 1569,
+    "groups_with_disposition": 1570,
     "decisions": {
       "audited-hold": 198,
       "covered-by-local-group": 969,
       "deferred-coverage-gap": 6,
+      "deferred-official-evidence": 1,
       "policy-or-category-scope": 271,
       "published-detail": 75,
       "published-optional-route": 1,
       "published-region-selector": 16,
       "reviewed-out-of-scope": 33
     },
-    "official_evidence_not_recorded_for_holds": 0,
+    "official_evidence_not_recorded_for_holds": 1,
     "review_status_counts": {
-      "complete": 1569
+      "complete": 1569,
+      "incomplete": 1
     },
     "evidence_status_counts": {
       "not-required-for-scope": 304,
-      "not-yet-recorded": 1031,
+      "not-yet-recorded": 1032,
       "present-in-reviewed-evidence": 234
     },
     "audit_status_counts": {
       "audited": 1365,
-      "audited-hold": 204
+      "audited-hold": 204,
+      "official-evidence-pending": 1
     },
     "review_checks_required": [
       "upstream_version_pinned",
@@ -46,7 +49,7 @@
       "official_use_evidence_recorded",
       "publication_disposition_recorded"
     ],
-    "publication_holds": 204
+    "publication_holds": 205
   },
   "groups": [
     {
@@ -1905,12 +1908,12 @@
         "typekit"
       ],
       "original_match_types": {
-        "full": 134,
-        "domain": 126
+        "domain": 126,
+        "full": 134
       },
       "original_attributes": {
-        "cn": 1,
         "ads": 3,
+        "cn": 1,
         "telemetry": 1
       },
       "local_group": "ADOBE",
@@ -2144,8 +2147,8 @@
         "agilebits"
       ],
       "original_match_types": {
-        "full": 1,
-        "domain": 14
+        "domain": 14,
+        "full": 1
       },
       "original_attributes": {},
       "local_group": "Agilebits",
@@ -2641,8 +2644,8 @@
       },
       "original_attributes": {
         "ads": 87,
-        "telemetry": 47,
         "!cn": 39,
+        "telemetry": 47,
         "cn": 4
       },
       "local_group": "Alibaba",
@@ -2967,12 +2970,12 @@
         "alibabacloud"
       ],
       "original_match_types": {
-        "domain": 9,
-        "full": 4
+        "full": 4,
+        "domain": 9
       },
       "original_attributes": {
-        "!cn": 9,
-        "cn": 4
+        "cn": 4,
+        "!cn": 9
       },
       "local_group": null,
       "coverage": {
@@ -3512,9 +3515,9 @@
         "regexp": 2
       },
       "original_attributes": {
-        "cn": 126,
         "!cn": 7,
         "ads": 55,
+        "cn": 126,
         "telemetry": 5
       },
       "local_group": null,
@@ -4627,8 +4630,8 @@
         "apkmirror"
       ],
       "original_match_types": {
-        "full": 1,
-        "domain": 1
+        "domain": 1,
+        "full": 1
       },
       "original_attributes": {},
       "local_group": "APKMirror",
@@ -4755,8 +4758,8 @@
         "swift"
       ],
       "original_match_types": {
-        "domain": 1455,
-        "full": 255
+        "full": 255,
+        "domain": 1455
       },
       "original_attributes": {
         "cn": 304,
@@ -4796,7 +4799,7 @@
       "source_tag": null,
       "source_repository": "Loyalsoldier/v2ray-rules-dat",
       "source_commit": null,
-      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat",
+      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612202206/geosite.dat",
       "source_line_ranges": [],
       "included_sources": [],
       "original_match_types": {},
@@ -5055,8 +5058,8 @@
         "apple-podcasts"
       ],
       "original_match_types": {
-        "full": 2,
-        "domain": 2
+        "domain": 2,
+        "full": 2
       },
       "original_attributes": {
         "cn": 2
@@ -5719,8 +5722,8 @@
         "asobo"
       ],
       "original_match_types": {
-        "domain": 2,
-        "full": 1
+        "full": 1,
+        "domain": 2
       },
       "original_attributes": {},
       "local_group": null,
@@ -7725,8 +7728,8 @@
         "bilibili2"
       ],
       "original_match_types": {
-        "regexp": 1,
-        "domain": 3
+        "domain": 3,
+        "regexp": 1
       },
       "original_attributes": {},
       "local_group": null,
@@ -9894,8 +9897,8 @@
         "full": 33
       },
       "original_attributes": {
-        "!cn": 55,
         "ads": 44,
+        "!cn": 55,
         "telemetry": 12
       },
       "local_group": "ByteDance",
@@ -11518,14 +11521,14 @@
         "youmind"
       ],
       "original_match_types": {
-        "domain": 205,
         "full": 45,
+        "domain": 205,
         "regexp": 1
       },
       "original_attributes": {
-        "!cn": 7,
+        "telemetry": 9,
         "ads": 6,
-        "telemetry": 9
+        "!cn": 7
       },
       "local_group": "AI-INTL",
       "coverage": null,
@@ -11588,21 +11591,21 @@
         "youmind"
       ],
       "original_match_types": {
-        "domain": 205,
         "full": 45,
+        "domain": 205,
         "regexp": 1
       },
       "original_attributes": {
-        "!cn": 7,
+        "telemetry": 9,
         "ads": 6,
-        "telemetry": 9
+        "!cn": 7
       },
       "local_group": null,
       "coverage": {
         "status": "partial",
-        "covered": 249,
-        "total": 250,
-        "routed": 246,
+        "covered": 250,
+        "total": 251,
+        "routed": 247,
         "blocker_only": 3
       },
       "official_evidence": [],
@@ -11697,9 +11700,9 @@
       "local_group": null,
       "coverage": {
         "status": "partial",
-        "covered": 132,
-        "total": 133,
-        "routed": 132,
+        "covered": 139,
+        "total": 140,
+        "routed": 139,
         "blocker_only": 0
       },
       "official_evidence": [],
@@ -13479,13 +13482,13 @@
         "zscaler"
       ],
       "original_match_types": {
-        "domain": 7720,
         "full": 989,
+        "domain": 7720,
         "regexp": 6
       },
       "original_attributes": {
-        "ads": 224,
         "cn": 849,
+        "ads": 224,
         "telemetry": 63,
         "!cn": 16
       },
@@ -13493,7 +13496,7 @@
       "coverage": {
         "status": "partial",
         "covered": 6932,
-        "total": 8243,
+        "total": 8251,
         "routed": 6722,
         "blocker_only": 210
       },
@@ -13851,13 +13854,13 @@
       ],
       "original_match_types": {
         "domain": 647,
-        "full": 96,
-        "regexp": 1
+        "regexp": 1,
+        "full": 96
       },
       "original_attributes": {
         "cn": 25,
-        "ads": 8,
-        "telemetry": 14
+        "telemetry": 14,
+        "ads": 8
       },
       "local_group": null,
       "coverage": {
@@ -15076,17 +15079,17 @@
         "regexp": 10
       },
       "original_attributes": {
-        "!cn": 41,
         "cn": 105,
         "ads": 9,
+        "!cn": 41,
         "telemetry": 4
       },
       "local_group": null,
       "coverage": {
         "status": "partial",
-        "covered": 2146,
-        "total": 2169,
-        "routed": 2140,
+        "covered": 2168,
+        "total": 2191,
+        "routed": 2162,
         "blocker_only": 6
       },
       "official_evidence": [],
@@ -15276,8 +15279,8 @@
         "yy"
       ],
       "original_match_types": {
-        "domain": 945,
         "full": 23,
+        "domain": 945,
         "regexp": 1
       },
       "original_attributes": {
@@ -16038,15 +16041,15 @@
       },
       "original_attributes": {
         "cn": 38,
-        "ads": 4,
-        "telemetry": 4
+        "telemetry": 4,
+        "ads": 4
       },
       "local_group": null,
       "coverage": {
         "status": "partial",
-        "covered": 1181,
-        "total": 1198,
-        "routed": 1180,
+        "covered": 1203,
+        "total": 1220,
+        "routed": 1202,
         "blocker_only": 1
       },
       "official_evidence": [],
@@ -16152,15 +16155,15 @@
       },
       "original_attributes": {
         "cn": 37,
-        "telemetry": 3,
-        "ads": 2
+        "ads": 2,
+        "telemetry": 3
       },
       "local_group": null,
       "coverage": {
         "status": "partial",
-        "covered": 869,
-        "total": 885,
-        "routed": 869,
+        "covered": 891,
+        "total": 907,
+        "routed": 891,
         "blocker_only": 0
       },
       "official_evidence": [],
@@ -16260,12 +16263,12 @@
       ],
       "original_match_types": {
         "domain": 310,
-        "regexp": 1,
-        "full": 2
+        "full": 2,
+        "regexp": 1
       },
       "original_attributes": {
-        "ads": 2,
         "cn": 1,
+        "ads": 2,
         "telemetry": 1
       },
       "local_group": null,
@@ -16621,8 +16624,8 @@
         "test-ipv6"
       ],
       "original_match_types": {
-        "full": 122,
-        "domain": 1583
+        "domain": 1583,
+        "full": 122
       },
       "original_attributes": {
         "cn": 54,
@@ -17894,8 +17897,8 @@
         "category-ntp-jp"
       ],
       "original_match_types": {
-        "full": 74,
-        "domain": 39
+        "domain": 39,
+        "full": 74
       },
       "original_attributes": {
         "cn": 23
@@ -17950,8 +17953,8 @@
         "category-ntp-cn"
       ],
       "original_match_types": {
-        "full": 19,
-        "domain": 4
+        "domain": 4,
+        "full": 19
       },
       "original_attributes": {
         "cn": 23
@@ -18064,9 +18067,9 @@
         "category-number-verification-cn"
       ],
       "original_match_types": {
+        "domain": 1,
         "full": 5,
-        "regexp": 1,
-        "domain": 1
+        "regexp": 1
       },
       "original_attributes": {},
       "local_group": null,
@@ -18932,9 +18935,9 @@
         "full": 236
       },
       "original_attributes": {
+        "cn": 98,
         "ads": 189,
-        "telemetry": 50,
-        "cn": 98
+        "telemetry": 50
       },
       "local_group": null,
       "coverage": {
@@ -19415,8 +19418,8 @@
       },
       "original_attributes": {
         "ads": 21,
-        "telemetry": 1,
-        "cn": 2
+        "cn": 2,
+        "telemetry": 1
       },
       "local_group": null,
       "coverage": {
@@ -19923,8 +19926,8 @@
       "original_attributes": {
         "ads": 198,
         "telemetry": 239,
-        "!cn": 1,
-        "cn": 4
+        "cn": 4,
+        "!cn": 1
       },
       "local_group": null,
       "coverage": {
@@ -20102,8 +20105,8 @@
         "mosmetro"
       ],
       "original_match_types": {
-        "full": 7,
-        "domain": 18
+        "domain": 18,
+        "full": 7
       },
       "original_attributes": {},
       "local_group": null,
@@ -20423,8 +20426,8 @@
         "cavporn"
       ],
       "original_match_types": {
-        "domain": 2,
-        "regexp": 1
+        "regexp": 1,
+        "domain": 2
       },
       "original_attributes": {},
       "local_group": null,
@@ -21289,7 +21292,7 @@
       "source_tag": null,
       "source_repository": "Loyalsoldier/v2ray-rules-dat",
       "source_commit": null,
-      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat",
+      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612202206/geosite.dat",
       "source_line_ranges": [],
       "included_sources": [],
       "original_match_types": {},
@@ -21297,9 +21300,9 @@
       "local_group": null,
       "coverage": {
         "status": "partial",
-        "covered": 13099,
-        "total": 107792,
-        "routed": 12991,
+        "covered": 13102,
+        "total": 107702,
+        "routed": 12994,
         "blocker_only": 108
       },
       "official_evidence": [],
@@ -23672,8 +23675,8 @@
         "regexp": 3
       },
       "original_attributes": {
-        "ads": 460,
         "cn": 80,
+        "ads": 460,
         "telemetry": 122
       },
       "local_group": "CHINA",
@@ -25110,8 +25113,8 @@
         "connectivity-check"
       ],
       "original_match_types": {
-        "full": 17,
-        "domain": 11
+        "domain": 11,
+        "full": 17
       },
       "original_attributes": {
         "cn": 10
@@ -27097,8 +27100,8 @@
         "deribit"
       ],
       "original_match_types": {
-        "domain": 1,
-        "full": 1
+        "full": 1,
+        "domain": 1
       },
       "original_attributes": {},
       "local_group": "Deribit",
@@ -27758,9 +27761,9 @@
         "regexp": 1
       },
       "original_attributes": {
-        "cn": 1,
         "ads": 1,
-        "telemetry": 1
+        "telemetry": 1,
+        "cn": 1
       },
       "local_group": "DISNEY",
       "coverage": null,
@@ -29178,8 +29181,8 @@
         "dw"
       ],
       "original_match_types": {
-        "domain": 1,
-        "full": 1
+        "full": 1,
+        "domain": 1
       },
       "original_attributes": {},
       "local_group": null,
@@ -30836,8 +30839,8 @@
         "espn"
       ],
       "original_match_types": {
-        "full": 3,
-        "domain": 8
+        "domain": 8,
+        "full": 3
       },
       "original_attributes": {},
       "local_group": "Espn",
@@ -31386,8 +31389,8 @@
         "fandom"
       ],
       "original_match_types": {
-        "domain": 11,
-        "full": 1
+        "full": 1,
+        "domain": 11
       },
       "original_attributes": {},
       "local_group": null,
@@ -32318,12 +32321,12 @@
         "firebase"
       ],
       "original_match_types": {
-        "domain": 7,
-        "full": 16
+        "full": 16,
+        "domain": 7
       },
       "original_attributes": {
-        "cn": 3,
-        "telemetry": 5
+        "telemetry": 5,
+        "cn": 3
       },
       "local_group": "Firebase",
       "coverage": null,
@@ -33009,8 +33012,8 @@
         "fontshop"
       ],
       "original_match_types": {
-        "domain": 3,
-        "full": 1
+        "full": 1,
+        "domain": 3
       },
       "original_attributes": {},
       "local_group": null,
@@ -35346,10 +35349,10 @@
         "regexp": 157
       },
       "original_attributes": {
-        "ads": 300,
         "cn": 1129,
-        "telemetry": 93,
-        "!cn": 67
+        "ads": 300,
+        "!cn": 67,
+        "telemetry": 93
       },
       "local_group": null,
       "coverage": null,
@@ -36146,16 +36149,16 @@
         "regexp": 3
       },
       "original_attributes": {
-        "ads": 460,
         "cn": 80,
+        "ads": 460,
         "telemetry": 122
       },
       "local_group": null,
       "coverage": {
         "status": "partial",
-        "covered": 8512,
-        "total": 8596,
-        "routed": 8439,
+        "covered": 8516,
+        "total": 8600,
+        "routed": 8443,
         "blocker_only": 73
       },
       "official_evidence": [],
@@ -36995,7 +36998,7 @@
       "source_tag": null,
       "source_repository": "Loyalsoldier/v2ray-rules-dat",
       "source_commit": null,
-      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat",
+      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612202206/geosite.dat",
       "source_line_ranges": [],
       "included_sources": [],
       "original_match_types": {},
@@ -37184,8 +37187,8 @@
         "gigabyte"
       ],
       "original_match_types": {
-        "full": 3,
-        "domain": 4
+        "domain": 4,
+        "full": 3
       },
       "original_attributes": {
         "cn": 2
@@ -37995,9 +37998,9 @@
         "full": 3
       },
       "original_attributes": {
+        "cn": 1,
         "ads": 1,
-        "telemetry": 1,
-        "cn": 1
+        "telemetry": 1
       },
       "local_group": "GOG",
       "coverage": null,
@@ -38165,9 +38168,9 @@
         "regexp": 2
       },
       "original_attributes": {
-        "cn": 126,
         "!cn": 7,
         "ads": 55,
+        "cn": 126,
         "telemetry": 5
       },
       "local_group": "GOOGLE",
@@ -38210,7 +38213,7 @@
       "source_tag": null,
       "source_repository": "Loyalsoldier/v2ray-rules-dat",
       "source_commit": null,
-      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat",
+      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612202206/geosite.dat",
       "source_line_ranges": [],
       "included_sources": [],
       "original_match_types": {},
@@ -38269,8 +38272,8 @@
         "google-deepmind"
       ],
       "original_match_types": {
-        "domain": 36,
-        "full": 22
+        "full": 22,
+        "domain": 36
       },
       "original_attributes": {},
       "local_group": null,
@@ -38317,8 +38320,8 @@
         "google-deepmind"
       ],
       "original_match_types": {
-        "domain": 36,
-        "full": 22
+        "full": 22,
+        "domain": 36
       },
       "original_attributes": {},
       "local_group": null,
@@ -39523,8 +39526,8 @@
         "hanyi"
       ],
       "original_match_types": {
-        "domain": 5,
-        "full": 2
+        "full": 2,
+        "domain": 5
       },
       "original_attributes": {},
       "local_group": "hanyi",
@@ -41890,8 +41893,8 @@
         "humblebundle"
       ],
       "original_match_types": {
-        "full": 1,
-        "domain": 1
+        "domain": 1,
+        "full": 1
       },
       "original_attributes": {},
       "local_group": null,
@@ -43553,8 +43556,8 @@
         "imperialcollege"
       ],
       "original_match_types": {
-        "domain": 3,
-        "full": 1
+        "full": 1,
+        "domain": 3
       },
       "original_attributes": {},
       "local_group": "Imperialcollege",
@@ -44205,8 +44208,8 @@
       },
       "original_attributes": {
         "ads": 10,
-        "telemetry": 2,
-        "!cn": 1
+        "!cn": 1,
+        "telemetry": 2
       },
       "local_group": "iQIYI",
       "coverage": null,
@@ -44867,8 +44870,8 @@
         "javdb"
       ],
       "original_match_types": {
-        "domain": 4,
-        "regexp": 1
+        "regexp": 1,
+        "domain": 4
       },
       "original_attributes": {},
       "local_group": null,
@@ -46171,8 +46174,8 @@
         "juejin"
       ],
       "original_match_types": {
-        "full": 9,
-        "domain": 3
+        "domain": 3,
+        "full": 9
       },
       "original_attributes": {},
       "local_group": "juejin",
@@ -47157,8 +47160,8 @@
         "kinopoisk"
       ],
       "original_match_types": {
-        "full": 2,
-        "domain": 3
+        "domain": 3,
+        "full": 2
       },
       "original_attributes": {},
       "local_group": "Kinopoisk",
@@ -47526,8 +47529,8 @@
         "kontur"
       ],
       "original_match_types": {
-        "full": 2,
-        "domain": 5
+        "domain": 5,
+        "full": 2
       },
       "original_attributes": {
         "ads": 2,
@@ -48542,8 +48545,8 @@
         "lastfm"
       ],
       "original_match_types": {
-        "domain": 1,
-        "full": 3
+        "full": 3,
+        "domain": 1
       },
       "original_attributes": {},
       "local_group": "Lastfm",
@@ -49387,8 +49390,8 @@
         "likee"
       ],
       "original_match_types": {
-        "full": 23,
-        "domain": 12
+        "domain": 12,
+        "full": 23
       },
       "original_attributes": {},
       "local_group": "Likee",
@@ -52386,8 +52389,8 @@
       },
       "original_attributes": {
         "cn": 189,
-        "ads": 7,
-        "telemetry": 17
+        "telemetry": 17,
+        "ads": 7
       },
       "local_group": "MICROSOFT",
       "coverage": null,
@@ -52438,8 +52441,8 @@
         "full": 22
       },
       "original_attributes": {
-        "cn": 5,
-        "telemetry": 2
+        "telemetry": 2,
+        "cn": 5
       },
       "local_group": null,
       "coverage": {
@@ -52490,8 +52493,8 @@
         "microsoft-pki"
       ],
       "original_match_types": {
-        "full": 5,
-        "domain": 1
+        "domain": 1,
+        "full": 5
       },
       "original_attributes": {},
       "local_group": "Microsoft PKI",
@@ -52580,9 +52583,9 @@
         "regexp": 1
       },
       "original_attributes": {
+        "cn": 1,
         "ads": 2,
-        "telemetry": 2,
-        "cn": 1
+        "telemetry": 2
       },
       "local_group": "miHoYo",
       "coverage": null,
@@ -52636,9 +52639,9 @@
         "regexp": 1
       },
       "original_attributes": {
+        "cn": 1,
         "ads": 1,
-        "telemetry": 1,
-        "cn": 1
+        "telemetry": 1
       },
       "local_group": null,
       "coverage": {
@@ -54071,6 +54074,55 @@
       "publication_action": "keep-current"
     },
     {
+      "group": "MRBEAST",
+      "source_tag": "mrbeast",
+      "source_repository": "v2fly/domain-list-community",
+      "source_commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+      "source_url": "https://github.com/v2fly/domain-list-community/blob/091604b5a3d20aa5793bbb8fc92033f9c9f59208/data/mrbeast",
+      "source_line_ranges": [
+        "2-9"
+      ],
+      "included_sources": [
+        "mrbeast"
+      ],
+      "original_match_types": {
+        "domain": 8
+      },
+      "original_attributes": {},
+      "local_group": null,
+      "coverage": {
+        "status": "none",
+        "covered": 0,
+        "total": 8,
+        "routed": 0,
+        "blocker_only": 0
+      },
+      "official_evidence": [],
+      "catalog_names": [],
+      "region_scope": "unknown",
+      "shared_cloud_boundary": "no-known-shared-namespace-match",
+      "shared_cloud_evidence": [],
+      "shared_cloud_screen": "known-shared-root-scan-plus-provider-label-screen",
+      "audit_status": "official-evidence-pending",
+      "review_status": "incomplete",
+      "evidence_status": "not-yet-recorded",
+      "next_action": "verify-official-use-region-and-shared-cloud-boundary",
+      "review_checks": {
+        "upstream_version_pinned": true,
+        "source_lines_recorded": true,
+        "matching_scope_compared": true,
+        "original_attributes_recorded": true,
+        "region_markers_extracted": true,
+        "shared_cloud_screen_completed": true,
+        "official_use_evidence_recorded": false,
+        "publication_disposition_recorded": true
+      },
+      "decision": "deferred-official-evidence",
+      "candidate_disposition": "deferred-official-evidence",
+      "reason": "上游有独立标签，但当前目录缺少足以证明现行官方用途、地区或共享云边界的证据；暂不纳入普通订阅。",
+      "publication_action": "hold"
+    },
+    {
       "group": "MSI",
       "source_tag": "msi",
       "source_repository": "v2fly/domain-list-community",
@@ -54130,9 +54182,9 @@
         "domain": 21
       },
       "original_attributes": {
-        "cn": 2,
         "ads": 2,
-        "telemetry": 2
+        "telemetry": 2,
+        "cn": 2
       },
       "local_group": null,
       "coverage": {
@@ -55304,8 +55356,8 @@
       },
       "original_attributes": {
         "ads": 13,
-        "telemetry": 4,
-        "!cn": 1
+        "!cn": 1,
+        "telemetry": 4
       },
       "local_group": "NetEase",
       "coverage": null,
@@ -55399,8 +55451,8 @@
         "netflix"
       ],
       "original_match_types": {
-        "regexp": 4,
-        "domain": 24
+        "domain": 24,
+        "regexp": 4
       },
       "original_attributes": {},
       "local_group": "Netflix",
@@ -55444,8 +55496,8 @@
         "netlify"
       ],
       "original_match_types": {
-        "full": 3,
-        "domain": 7
+        "domain": 7,
+        "full": 3
       },
       "original_attributes": {},
       "local_group": null,
@@ -57900,8 +57952,8 @@
         "op"
       ],
       "original_match_types": {
-        "domain": 1,
-        "full": 1
+        "full": 1,
+        "domain": 1
       },
       "original_attributes": {},
       "local_group": null,
@@ -58612,8 +58664,8 @@
         "origin"
       ],
       "original_match_types": {
-        "full": 4,
-        "domain": 5
+        "domain": 5,
+        "full": 4
       },
       "original_attributes": {},
       "local_group": "Origin",
@@ -58944,8 +58996,8 @@
         "ozon"
       ],
       "original_match_types": {
-        "domain": 45,
-        "full": 18
+        "full": 18,
+        "domain": 45
       },
       "original_attributes": {
         "ads": 18,
@@ -59267,8 +59319,8 @@
         "patreon"
       ],
       "original_match_types": {
-        "full": 1,
-        "domain": 3
+        "domain": 3,
+        "full": 1
       },
       "original_attributes": {},
       "local_group": "Patreon",
@@ -59463,9 +59515,9 @@
         "viu"
       ],
       "original_match_types": {
-        "domain": 26,
         "full": 4,
-        "regexp": 1
+        "regexp": 1,
+        "domain": 26
       },
       "original_attributes": {},
       "local_group": null,
@@ -59518,8 +59570,8 @@
         "pchome"
       ],
       "original_match_types": {
-        "domain": 11,
-        "full": 2
+        "full": 2,
+        "domain": 11
       },
       "original_attributes": {},
       "local_group": "Pchome",
@@ -59734,8 +59786,8 @@
         "perplexity"
       ],
       "original_match_types": {
-        "full": 2,
-        "domain": 3
+        "domain": 3,
+        "full": 2
       },
       "original_attributes": {},
       "local_group": "Perplexity",
@@ -59912,8 +59964,8 @@
         "picacg"
       ],
       "original_match_types": {
-        "full": 2,
-        "domain": 11
+        "domain": 11,
+        "full": 2
       },
       "original_attributes": {
         "ads": 2
@@ -61886,8 +61938,8 @@
         "pubg"
       ],
       "original_match_types": {
-        "domain": 3,
-        "full": 1
+        "full": 1,
+        "domain": 3
       },
       "original_attributes": {},
       "local_group": "PUBG",
@@ -64277,9 +64329,9 @@
       "local_group": null,
       "coverage": {
         "status": "full",
-        "covered": 54,
-        "total": 54,
-        "routed": 54,
+        "covered": 76,
+        "total": 76,
+        "routed": 76,
         "blocker_only": 0
       },
       "official_evidence": [],
@@ -64365,8 +64417,8 @@
         "rockstar"
       ],
       "original_match_types": {
-        "domain": 4,
-        "full": 3
+        "full": 3,
+        "domain": 4
       },
       "original_attributes": {},
       "local_group": null,
@@ -64511,8 +64563,8 @@
         "wink"
       ],
       "original_match_types": {
-        "domain": 12,
-        "full": 1
+        "full": 1,
+        "domain": 12
       },
       "original_attributes": {
         "ads": 1,
@@ -67034,8 +67086,8 @@
         "domain": 58
       },
       "original_attributes": {
-        "ads": 24,
         "!cn": 7,
+        "ads": 24,
         "telemetry": 6
       },
       "local_group": "Sina",
@@ -70181,8 +70233,8 @@
         "subscene"
       ],
       "original_match_types": {
-        "full": 1,
-        "domain": 1
+        "domain": 1,
+        "full": 1
       },
       "original_attributes": {},
       "local_group": "Subscene",
@@ -71141,8 +71193,8 @@
         "zynga"
       ],
       "original_match_types": {
-        "domain": 14,
-        "full": 3
+        "full": 3,
+        "domain": 14
       },
       "original_attributes": {},
       "local_group": null,
@@ -71600,8 +71652,8 @@
         "teamviewer"
       ],
       "original_match_types": {
-        "domain": 3,
-        "full": 2
+        "full": 2,
+        "domain": 3
       },
       "original_attributes": {
         "cn": 1
@@ -71981,9 +72033,9 @@
         "full": 1
       },
       "original_attributes": {
-        "!cn": 73,
         "ads": 73,
-        "telemetry": 18
+        "telemetry": 18,
+        "!cn": 73
       },
       "local_group": "Tencent",
       "coverage": null,
@@ -73441,8 +73493,8 @@
         "tiktok"
       ],
       "original_match_types": {
-        "full": 6,
-        "domain": 34
+        "domain": 34,
+        "full": 6
       },
       "original_attributes": {
         "!cn": 40,
@@ -73866,8 +73918,8 @@
         "tmdb"
       ],
       "original_match_types": {
-        "full": 2,
-        "domain": 2
+        "domain": 2,
+        "full": 2
       },
       "original_attributes": {},
       "local_group": "Tmdb",
@@ -77143,8 +77195,8 @@
         "viu"
       ],
       "original_match_types": {
-        "domain": 2,
         "full": 4,
+        "domain": 2,
         "regexp": 1
       },
       "original_attributes": {},
@@ -79152,7 +79204,7 @@
       "source_tag": null,
       "source_repository": "Loyalsoldier/v2ray-rules-dat",
       "source_commit": null,
-      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat",
+      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612202206/geosite.dat",
       "source_line_ranges": [],
       "included_sources": [],
       "original_match_types": {},
@@ -79195,7 +79247,7 @@
       "source_tag": null,
       "source_repository": "Loyalsoldier/v2ray-rules-dat",
       "source_commit": null,
-      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat",
+      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612202206/geosite.dat",
       "source_line_ranges": [],
       "included_sources": [],
       "original_match_types": {},
@@ -79238,7 +79290,7 @@
       "source_tag": null,
       "source_repository": "Loyalsoldier/v2ray-rules-dat",
       "source_commit": null,
-      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat",
+      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612202206/geosite.dat",
       "source_line_ranges": [],
       "included_sources": [],
       "original_match_types": {},
@@ -80691,9 +80743,9 @@
       "local_group": null,
       "coverage": {
         "status": "full",
-        "covered": 3,
-        "total": 3,
-        "routed": 3,
+        "covered": 5,
+        "total": 5,
+        "routed": 5,
         "blocker_only": 0
       },
       "official_evidence": [],
@@ -81929,8 +81981,8 @@
         "full": 1
       },
       "original_attributes": {
-        "ads": 1,
-        "cn": 1
+        "cn": 1,
+        "ads": 1
       },
       "local_group": "YouTube",
       "coverage": null,
