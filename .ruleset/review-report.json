@@ -747,9 +747,9 @@
     }
   ],
   "rejected": [],
-  "event": "local",
-  "run_id": null,
-  "run_attempt": null,
+  "event": "schedule",
+  "run_id": "49946358582",
+  "run_attempt": "1",
   "category_ip_counts": {
     "AI Intl": 3,
     "Academic": 0,
