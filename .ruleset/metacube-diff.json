@@ -6,7 +6,7 @@
   "role": "geosite-cross-check-and-omission-probe",
   "lineage_group": "metacubex_aggregate",
   "independent_confirmation": false,
-  "v2fly_named_files": 1437,
+  "v2fly_named_files": 1438,
   "metacube_named_files": 1811,
   "v2fly_category_files": 122,
   "metacube_category_files": 227,
@@ -120,9 +120,11 @@
   ],
   "common_named_files": 1437,
   "common_category_files": 122,
-  "only_in_v2fly_count": 0,
+  "only_in_v2fly_count": 1,
   "only_in_metacube_count": 374,
-  "only_in_v2fly": [],
+  "only_in_v2fly": [
+    "mrbeast"
+  ],
   "only_in_metacube": [
     "36kr@ads",
     "acer@cn",
@@ -499,7 +501,7 @@
     "zhihu@telemetry",
     "zuoyebang@ads"
   ],
-  "content_mismatch_count": 77,
+  "content_mismatch_count": 80,
   "content_mismatches": [
     {
       "kind": "service",
@@ -1445,6 +1447,50 @@
     },
     {
       "kind": "service",
+      "name": "riot",
+      "v2fly_rules": 76,
+      "metacube_rules": 54,
+      "missing_in_metacube": 22,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "arcane.com"
+        ],
+        [
+          "domain",
+          "bandletale.com"
+        ],
+        [
+          "domain",
+          "competetft.com"
+        ],
+        [
+          "domain",
+          "emea-competitiveops.com"
+        ],
+        [
+          "domain",
+          "hextechmayhem.com"
+        ],
+        [
+          "domain",
+          "playriftbound.com"
+        ],
+        [
+          "domain",
+          "playruneterra.com"
+        ],
+        [
+          "domain",
+          "rdatasrv.net"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
       "name": "rossiyasegodnya",
       "v2fly_rules": 18,
       "metacube_rules": 17,
@@ -1570,9 +1616,9 @@
     {
       "kind": "service",
       "name": "xiaomi",
-      "v2fly_rules": 75,
+      "v2fly_rules": 77,
       "metacube_rules": 72,
-      "missing_in_metacube": 3,
+      "missing_in_metacube": 5,
       "only_in_metacube": 0,
       "missing_preview": [
         [
@@ -1586,6 +1632,34 @@
         [
           "domain",
           "ha.api.io.mi.com"
+        ],
+        [
+          "domain",
+          "mimo.mi.com"
+        ],
+        [
+          "domain",
+          "mimo.xiaomi.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "xiaomi-ai",
+      "v2fly_rules": 5,
+      "metacube_rules": 3,
+      "missing_in_metacube": 2,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "mimo.mi.com"
+        ],
+        [
+          "domain",
+          "mimo.xiaomi.com"
         ]
       ],
       "metacube_only_preview": [],
@@ -1662,11 +1736,15 @@
     {
       "kind": "category",
       "name": "category-ai-!cn",
-      "v2fly_rules": 250,
+      "v2fly_rules": 251,
       "metacube_rules": 249,
-      "missing_in_metacube": 1,
+      "missing_in_metacube": 2,
       "only_in_metacube": 0,
       "missing_preview": [
+        [
+          "domain",
+          "kling.ai"
+        ],
         [
           "regexp",
           "^chatgpt-async-webps-prod-\\s+-\\d+\\.webpubsub\\.azure\\.com$"
@@ -1678,17 +1756,70 @@
     {
       "kind": "category",
       "name": "category-ai-chat-!cn",
-      "v2fly_rules": 250,
+      "v2fly_rules": 251,
       "metacube_rules": 249,
-      "missing_in_metacube": 1,
+      "missing_in_metacube": 2,
       "only_in_metacube": 0,
       "missing_preview": [
+        [
+          "domain",
+          "kling.ai"
+        ],
         [
           "regexp",
           "^chatgpt-async-webps-prod-\\s+-\\d+\\.webpubsub\\.azure\\.com$"
         ]
       ],
       "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-ai-cn",
+      "v2fly_rules": 140,
+      "metacube_rules": 133,
+      "missing_in_metacube": 8,
+      "only_in_metacube": 1,
+      "missing_preview": [
+        [
+          "domain",
+          "hivoice.cn"
+        ],
+        [
+          "domain",
+          "marvis.qq.com"
+        ],
+        [
+          "domain",
+          "mimo.mi.com"
+        ],
+        [
+          "domain",
+          "mimo.xiaomi.com"
+        ],
+        [
+          "domain",
+          "stepfun.com"
+        ],
+        [
+          "domain",
+          "unisound.com"
+        ],
+        [
+          "domain",
+          "wenxin.baidu.com"
+        ],
+        [
+          "domain",
+          "yunzhisheng.cn"
+        ]
+      ],
+      "metacube_only_preview": [
+        [
+          "domain",
+          "yiyan.baidu.com"
+        ]
+      ],
       "unsupported_records": []
     },
     {
@@ -1738,9 +1869,9 @@
     {
       "kind": "category",
       "name": "category-companies",
-      "v2fly_rules": 8703,
+      "v2fly_rules": 8711,
       "metacube_rules": 8578,
-      "missing_in_metacube": 128,
+      "missing_in_metacube": 136,
       "only_in_metacube": 3,
       "missing_preview": [
         [
@@ -1936,9 +2067,9 @@
     {
       "kind": "category",
       "name": "category-entertainment",
-      "v2fly_rules": 2186,
+      "v2fly_rules": 2208,
       "metacube_rules": 2168,
-      "missing_in_metacube": 18,
+      "missing_in_metacube": 40,
       "only_in_metacube": 0,
       "missing_preview": [
         [
@@ -1947,7 +2078,19 @@
         ],
         [
           "domain",
+          "arcane.com"
+        ],
+        [
+          "domain",
+          "bandletale.com"
+        ],
+        [
+          "domain",
           "bluearchive.nexon.com"
+        ],
+        [
+          "domain",
+          "competetft.com"
         ],
         [
           "domain",
@@ -1955,23 +2098,11 @@
         ],
         [
           "domain",
-          "omotenashi.cygames.jp"
+          "emea-competitiveops.com"
         ],
         [
           "domain",
-          "star.api.edge.bamgrid.com"
-        ],
-        [
-          "domain",
-          "star.connections.edge.bamgrid.com"
-        ],
-        [
-          "domain",
-          "star.content.edge.bamgrid.com"
-        ],
-        [
-          "domain",
-          "star.playback.edge.bamgrid.com"
+          "hextechmayhem.com"
         ]
       ],
       "metacube_only_preview": [],
@@ -2024,9 +2155,9 @@
     {
       "kind": "category",
       "name": "category-games",
-      "v2fly_rules": 1203,
+      "v2fly_rules": 1225,
       "metacube_rules": 1081,
-      "missing_in_metacube": 122,
+      "missing_in_metacube": 144,
       "only_in_metacube": 0,
       "missing_preview": [
         [
@@ -2051,15 +2182,15 @@
         ],
         [
           "domain",
+          "arcane.com"
+        ],
+        [
+          "domain",
           "arknights.com"
         ],
         [
           "domain",
           "arknights.com.cn"
-        ],
-        [
-          "domain",
-          "battlecare.net"
         ]
       ],
       "metacube_only_preview": [],
@@ -2068,9 +2199,9 @@
     {
       "kind": "category",
       "name": "category-games-!cn",
-      "v2fly_rules": 890,
+      "v2fly_rules": 912,
       "metacube_rules": 884,
-      "missing_in_metacube": 6,
+      "missing_in_metacube": 28,
       "only_in_metacube": 0,
       "missing_preview": [
         [
@@ -2079,23 +2210,31 @@
         ],
         [
           "domain",
+          "arcane.com"
+        ],
+        [
+          "domain",
+          "bandletale.com"
+        ],
+        [
+          "domain",
           "bluearchive.nexon.com"
         ],
         [
           "domain",
+          "competetft.com"
+        ],
+        [
+          "domain",
+          "emea-competitiveops.com"
+        ],
+        [
+          "domain",
+          "hextechmayhem.com"
+        ],
+        [
+          "domain",
           "omotenashi.cygames.jp"
-        ],
-        [
-          "regexp",
-          "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"
-        ],
-        [
-          "regexp",
-          "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
-        ],
-        [
-          "regexp",
-          "^epicgames-download\\d\\.akamaized\\.net$"
         ]
       ],
       "metacube_only_preview": [],
@@ -2631,6 +2770,6 @@
       "unsupported_records": []
     }
   ],
-  "candidate_count": 484,
+  "candidate_count": 485,
   "candidate_file": ".ruleset/metacube-candidates.jsonl"
 }

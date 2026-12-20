@@ -1,8 +1,8 @@
 {
   "primary": {
     "repository": "v2fly/domain-list-community",
-    "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
-    "archive_sha256": "6dc381d26bbd43ec68af042d0b8e599032ae855c0b5ee0d99f337cb86db3e565",
+    "commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+    "archive_sha256": "c642ceeadeab70637a3e6f76b5c3d2ad4ff295e9c9fd6ca4b08f97b0ae4e637b",
     "role": "classification-and-discovery",
     "lineage_group": "v2fly_family",
     "traceable": true
@@ -10,7 +10,7 @@
   "discovery_sources": {
     "v2fly": {
       "mode": "fresh",
-      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
       "changed": false
     },
     "agh": {
@@ -463,21 +463,32 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "2ab733bdcda30a825f22a166585ebd43a712ef82",
+      "commit": "314ff0c6de5522bb500da22abc7d2bd28dc1e412",
       "counts": {
         "ads": 3580,
         "trackers": 1317,
-        "sites": 258,
-        "site_hosts": 330
+        "sites": 259,
+        "site_hosts": 331
       },
       "sha256": {
         "peter-lowe.hosts": "1ea0f6a5dab6cbbfaa2eb0875e993326644726ff4fc67f7c27843f11b911aa13",
         "peter-lowe-tracking.hosts": "7929a0dab0d399dc6014cfb9283f3d1d3b2f1c9bde0b4a402075a293b0983dd1",
-        "pt-sites.json": "af7bb8b78868434c7d80ce87f64e40c9e073e8140d9abe8d64ea3894dda1f61a"
+        "pt-sites.json": "f2e7766c1a3ed961d522207b3ee56b9154cc4c8fc4dce20cdfe115f959a0e1b8"
       }
     },
     "new_brand_candidates": [],
-    "product_candidates": {},
+    "product_candidates": {
+      "Disney": [
+        "abc",
+        "bamtech",
+        "espn",
+        "hotstar",
+        "hulu",
+        "marvel",
+        "nationalgeographic",
+        "starplus"
+      ]
+    },
     "classification": "rebuilt",
     "manual_review_decisions": 28,
     "event": "local",
@@ -486,12 +497,12 @@
     "new_category_tags": [],
     "dnsmasq": {
       "mode": "fresh",
-      "coverage_missing": 94657,
-      "domains": 107811,
-      "sha256": "1c70c50e9a07109781cadbf79ec9638832ea3c6213bd784f753ec5975ae9bc3c",
+      "coverage_missing": 94558,
+      "domains": 107721,
+      "sha256": "ee69687166dbfb7a489b736de9a9a8caecd90472e9fcacdf4616014ae05f8822",
       "role": "DNS-only policies and difference report",
       "lineage_group": "dnsmasq_china",
-      "commit": "2aec127fbbdd827ef30c363ff1fec4d1c818c650"
+      "commit": "96305152fb56383b94faff21fe5c38002d0864d6"
     },
     "sukka": {
       "repository": "SukkaW/Surge",
@@ -510,17 +521,17 @@
       "independent_confirmation": false,
       "traceable": true,
       "commit": "13d3b149e3000c7cc9c63101414ffaf77469b8f9",
-      "previous_commit": "65cb85b26572d5d803a17fb86fae9a17c3fa2c92",
-      "changed": true,
+      "previous_commit": "13d3b149e3000c7cc9c63101414ffaf77469b8f9",
+      "changed": false,
       "mode": "fresh",
       "common_named_files": 1437,
-      "only_in_v2fly_count": 0,
+      "only_in_v2fly_count": 1,
       "only_in_metacube_count": 374,
-      "content_mismatch_count": 77,
-      "candidate_count": 484,
+      "content_mismatch_count": 80,
+      "candidate_count": 485,
       "report": ".ruleset/metacube-diff.json"
     },
-    "new_service_candidates": 1
+    "new_service_candidates": 2
   },
   "supplementary_sources": {
     "agh": {
@@ -553,17 +564,17 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "2ab733bdcda30a825f22a166585ebd43a712ef82",
+      "commit": "314ff0c6de5522bb500da22abc7d2bd28dc1e412",
       "counts": {
         "ads": 3580,
         "trackers": 1317,
-        "sites": 258,
-        "site_hosts": 330
+        "sites": 259,
+        "site_hosts": 331
       },
       "sha256": {
         "peter-lowe.hosts": "1ea0f6a5dab6cbbfaa2eb0875e993326644726ff4fc67f7c27843f11b911aa13",
         "peter-lowe-tracking.hosts": "7929a0dab0d399dc6014cfb9283f3d1d3b2f1c9bde0b4a402075a293b0983dd1",
-        "pt-sites.json": "af7bb8b78868434c7d80ce87f64e40c9e073e8140d9abe8d64ea3894dda1f61a"
+        "pt-sites.json": "f2e7766c1a3ed961d522207b3ee56b9154cc4c8fc4dce20cdfe115f959a0e1b8"
       }
     }
   },

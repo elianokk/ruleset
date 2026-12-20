@@ -141,6 +141,17 @@ def load_china_cidrs(*, offline: bool = False) -> tuple[list[str], dict]:
                 time.sleep(2 ** attempt)
     if SNAPSHOT.is_file():
         values, stats = parse_cidrs(SNAPSHOT.read_text('utf-8-sig'))
+        fetched_at = prior.get('fetched_at_utc')
+        if not isinstance(fetched_at, str):
+            raise BuildError('China CIDR snapshot has no verified fetch timestamp')
+        try:
+            age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(fetched_at)
+        except (TypeError, ValueError) as exc:
+            raise BuildError('China CIDR snapshot has an invalid fetch timestamp') from exc
+        if age > dt.timedelta(days=14):
+            raise BuildError(f'China CIDR snapshot too old for publishing: {age}')
+        if prior.get('sha256') != stats.get('sha256'):
+            raise BuildError('China CIDR snapshot metadata does not match the saved file')
         return values, prior | stats | {'mode': 'cached', 'latest_attempt_error': failure}
     raise BuildError(f'cannot fetch China CIDRs and no valid snapshot exists: {failure}')
 

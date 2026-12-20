@@ -26,9 +26,6 @@
   "aither.ts": [
     "aither.cc"
   ],
-  "alingpt.ts": [
-    "pt.aling.de"
-  ],
   "alpharatio.ts": [
     "alpharatio.cc"
   ],
@@ -70,6 +67,9 @@
   ],
   "bibliotik.ts": [
     "bibliotik.me"
+  ],
+  "bithdtv.ts": [
+    "www.bit-hdtv.com"
   ],
   "bitporn.ts": [
     "bitporn.eu"
@@ -369,6 +369,9 @@
   ],
   "jptv4us.ts": [
     "jptv4.us"
+  ],
+  "jptvts.ts": [
+    "jptvts.us"
   ],
   "kamept.ts": [
     "kamept.com"

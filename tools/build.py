@@ -509,9 +509,14 @@ def main() -> int:
             from ip_rules import load_platform_cidrs
             _, sources = load_platform_cidrs(offline=args.offline)
             if not args.offline:
-                stale = [r['platform'] for r in sources if r['mode'] != 'fresh']
-                if mode != 'fresh' or china_ip_source['mode'] != 'fresh' or stale:
-                    raise BuildError(f'Incomplete refresh: domains={mode}, China IP={china_ip_source["mode"]}, platform fallback={stale}')
+                stale = [r['platform'] for r in sources if r['mode'] not in {'fresh', 'cached'}]
+                fallback = [r['platform'] for r in sources if r['mode'] == 'cached']
+                if mode != 'fresh' or china_ip_source['mode'] not in {'fresh', 'cached'} or stale:
+                    raise BuildError(f'Incomplete refresh: domains={mode}, China IP={china_ip_source["mode"]}, invalid platform source={stale}')
+                if china_ip_source['mode'] == 'cached':
+                    fallback.append('China IP')
+                if fallback:
+                    print(f'Accepted verified IP snapshot fallback: {fallback}')
             print(json.dumps({'source_mode': mode, 'source_domains': len(source_domains), 'source': source_stats,
                               'china_ip_source': china_ip_source}, ensure_ascii=False))
             return 0

@@ -2754,6 +2754,17 @@
     ],
     "impact": "SoftBank keeps the reviewed group.softbank standalone endpoint. SoftBank Finance retains all 20 upstream Finance suffixes under its explicit route category."
   },
+  "Baidu Wenxin": {
+    "reason": "V2Fly renamed the mainland Wenxin endpoint from yiyan.baidu.com to wenxin.baidu.com. The retired hostname remains covered by the reviewed baidu.com parent in China-Native while the new endpoint is published in Baidu AI.",
+    "moves": {
+      "+.yiyan.baidu.com": "China-Native"
+    },
+    "evidence": [
+      "https://github.com/v2fly/domain-list-community/commit/091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+      "https://wenxin.baidu.com/"
+    ],
+    "impact": "Baidu AI follows the current Wenxin endpoint. The former endpoint is not silently discarded because China-Native still covers it through baidu.com."
+  },
   "Google AI": {
     "reason": "The official Gemini firewall list includes www.google.com. Keep the host in Google AI and AI Intl while the Google brand subscription also retains it; overlap controls first-match priority only.",
     "retained_overlaps": {

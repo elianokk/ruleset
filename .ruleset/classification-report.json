@@ -1580,7 +1580,7 @@
       ]
     ]
   },
-  "raw_records": 41575,
+  "raw_records": 41613,
   "parse_errors": [],
   "category_files_scanned": [
     "category-acg",
@@ -1706,7 +1706,7 @@
     "category-web-archive",
     "category-wiki-cn"
   ],
-  "source_tags": 1562,
+  "source_tags": 1563,
   "generated": 1641,
   "empty_no_facts": 22,
   "source_region_conflicts": [
@@ -3333,8 +3333,8 @@
       "requested_name": "Riot Games",
       "output_name": "Riot Games",
       "status": "generated",
-      "upstream_records": 52,
-      "portable_rules": 52,
+      "upstream_records": 74,
+      "portable_rules": 74,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -14477,15 +14477,15 @@
       "source_files": [
         "category-ai-!cn"
       ],
-      "source_records": 250,
-      "inline_rules": 72,
+      "source_records": 251,
+      "inline_rules": 73,
       "named_service_files": 23
     },
     "Games Intl": {
       "source_files": [
         "category-games-!cn"
       ],
-      "source_records": 858,
+      "source_records": 880,
       "inline_rules": 41,
       "named_service_files": 60
     },
@@ -14502,7 +14502,7 @@
         "category-entertainment",
         "category-entertainment-ru"
       ],
-      "source_records": 2083,
+      "source_records": 2105,
       "inline_rules": 139,
       "named_service_files": 154
     },
@@ -19537,7 +19537,7 @@
       "status": "merged-additively"
     }
   ],
-  "source_disposition_count": 1562,
+  "source_disposition_count": 1563,
   "brand_bundles": [
     {
       "name": "Google",

@@ -6,8 +6,8 @@
   "count": 2,
   "sha256": "b379324df27ca9e46580d31ae625b8a728e98cee1629d89ec07da050b2856525",
   "upstream_sha256": {
-    "https://ip-ranges.amazonaws.com/ip-ranges.json": "187a64e1f59c53f1ff540034f3887f10b39a0fa1f378d83e8827b0c9d1e8cd58"
+    "https://ip-ranges.amazonaws.com/ip-ranges.json": "db33eafe106bae279ca1186fa7faf629eb67e3e7a003c3b7c29ae7e9114497b3"
   },
-  "fetched_at_utc": "2026-12-20T14:39:49.001646+00:00",
+  "fetched_at_utc": "2026-12-20T16:28:07.600483+00:00",
   "mode": "fresh"
 }

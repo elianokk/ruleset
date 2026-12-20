@@ -9,7 +9,6 @@ DOMAIN,a5.mzstatic.com
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,api.alibabacloud.com
 DOMAIN,api.blipsandchitz.me
-DOMAIN,api.stepfun.com
 DOMAIN,app.moegirl.org.cn
 DOMAIN,appldnld.apple.com
 DOMAIN,apps.mzstatic.com
@@ -104,7 +103,6 @@ DOMAIN,officecdn.microsoft.com
 DOMAIN,oscdn.apple.com
 DOMAIN,osxapps.itunes.apple.com
 DOMAIN,pki-goog.l.google.com
-DOMAIN,platform.stepfun.com
 DOMAIN,qianfan.baidubce.com
 DOMAIN,qualcomm.cn.cdn.cloudflare.net
 DOMAIN,s.mzstatic.com
@@ -3680,6 +3678,7 @@ DOMAIN-SUFFIX,hismarttv.com
 DOMAIN-SUFFIX,hitevision-solutions.com
 DOMAIN-SUFFIX,hitv.com
 DOMAIN-SUFFIX,hiu58.cn
+DOMAIN-SUFFIX,hivoice.cn
 DOMAIN-SUFFIX,hiyd.com
 DOMAIN-SUFFIX,hjapi.com
 DOMAIN-SUFFIX,hjfile.cn
@@ -5183,6 +5182,8 @@ DOMAIN-SUFFIX,mijia.tech
 DOMAIN-SUFFIX,mijisou.com
 DOMAIN-SUFFIX,mikecrm.com
 DOMAIN-SUFFIX,mil.cn
+DOMAIN-SUFFIX,mimo.mi.com
+DOMAIN-SUFFIX,mimo.xiaomi.com
 DOMAIN-SUFFIX,minapp.com
 DOMAIN-SUFFIX,mincdn.com
 DOMAIN-SUFFIX,mindspore.cn
@@ -6527,6 +6528,7 @@ DOMAIN-SUFFIX,stdaily.com
 DOMAIN-SUFFIX,steam302.xyz
 DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,steampp.net
+DOMAIN-SUFFIX,stepfun.com
 DOMAIN-SUFFIX,stkfanli.com
 DOMAIN-SUFFIX,sto-express.cn
 DOMAIN-SUFFIX,sto-express.com
@@ -7189,6 +7191,7 @@ DOMAIN-SUFFIX,uniscan.cn
 DOMAIN-SUFFIX,unisdigital.com
 DOMAIN-SUFFIX,unisemicon.com
 DOMAIN-SUFFIX,unisoc.com
+DOMAIN-SUFFIX,unisound.com
 DOMAIN-SUFFIX,unispc.com
 DOMAIN-SUFFIX,uniswdc.com
 DOMAIN-SUFFIX,unity.cn
@@ -8217,6 +8220,7 @@ DOMAIN-SUFFIX,yunxindns.com
 DOMAIN-SUFFIX,yunxinfw.com
 DOMAIN-SUFFIX,yunxiu.com
 DOMAIN-SUFFIX,yunzhijia.com
+DOMAIN-SUFFIX,yunzhisheng.cn
 DOMAIN-SUFFIX,yunzhuxue.com
 DOMAIN-SUFFIX,yupao.com
 DOMAIN-SUFFIX,yupaowang.com

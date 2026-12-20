@@ -717,7 +717,7 @@ def compatibility(build):
               '| ByteDance AI Intl | ByteDance AI | `BYTEDANCE-AI` | 原国际服务、BytePlus ModelArk 和 Seed 共享入口 |',
               'Tencent Hunyuan 和 Kling AI 沿用原链接，匹配范围有所扩大。混元新增国际和共享接口，可灵新增 `kling.ai`。Baidu AI 收录文心和千帆国际服务的入口。',
               'AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI 和 Kling AI。如果这五个平台和其他 AI 服务使用同一条线路，订阅 AI Intl 即可。它也会匹配混元国内接口、Seed、文心和可灵的共享入口。',
-              '在 Quantumult X 中，AI Intl 默认使用 `proxy`。要让混元国内接口或文心一言直连，请将 Tencent Hunyuan 或 Baidu AI 放在 AI Intl 前，不设置 `force-policy`。Baidu AI 仅对 `yiyan.baidu.com` 及其子域使用 `direct`。',
+              '在 Quantumult X 中，AI Intl 默认使用 `proxy`。要让混元国内接口或文心一言直连，请将 Tencent Hunyuan 或 Baidu AI 放在 AI Intl 前，不设置 `force-policy`。Baidu AI 仅对 `wenxin.baidu.com` 及其子域使用 `direct`。',
               '## 各客户端收录了多少条规则', '| 集合 | 客户端 | 域名条数 | 主订阅总条数 | 未收录原式 |', '| --- | --- | ---: | ---: | ---: |']
     for name in BLOCKS:
         report = build['blocking'][name]

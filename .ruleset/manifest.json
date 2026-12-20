@@ -282,8 +282,8 @@
     "categories": [
       "AI Intl"
     ],
-    "exact": 214,
-    "suffix": 210,
+    "exact": 213,
+    "suffix": 211,
     "domain_rules": 424,
     "path": "canonical/AI Intl.canonical.txt",
     "status": "generated"
@@ -2981,9 +2981,9 @@
       "Domestic aggregate",
       "Foreign Direct"
     ],
-    "exact": 132,
-    "suffix": 8373,
-    "domain_rules": 8505,
+    "exact": 130,
+    "suffix": 8379,
+    "domain_rules": 8509,
     "path": "canonical/China.canonical.txt",
     "status": "generated"
   },
@@ -3059,9 +3059,9 @@
       "China-Native",
       "Domestic aggregate"
     ],
-    "exact": 30,
-    "suffix": 8005,
-    "domain_rules": 8035,
+    "exact": 28,
+    "suffix": 8011,
+    "domain_rules": 8039,
     "path": "canonical/China-Native.canonical.txt",
     "status": "generated"
   },
@@ -5553,9 +5553,9 @@
     "categories": [
       "Games Intl"
     ],
-    "exact": 114,
-    "suffix": 810,
-    "domain_rules": 924,
+    "exact": 115,
+    "suffix": 831,
+    "domain_rules": 946,
     "path": "canonical/Games Intl.canonical.txt",
     "status": "generated"
   },
@@ -11103,9 +11103,9 @@
     "categories": [
       "Games Intl"
     ],
-    "exact": 1,
-    "suffix": 51,
-    "domain_rules": 52,
+    "exact": 2,
+    "suffix": 72,
+    "domain_rules": 74,
     "path": "canonical/Riot Games.canonical.txt",
     "status": "generated"
   },
@@ -14952,8 +14952,8 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 64,
-    "domain_rules": 64,
+    "suffix": 66,
+    "domain_rules": 66,
     "path": "canonical/Xiaomi.canonical.txt",
     "status": "generated"
   },

@@ -13,7 +13,7 @@
       "reject": 0
     }
   },
-  "publication_check": "passed",
+  "publication_check": "not-run",
   "applied": [
     {
       "id": "dns-dns.alidns.com",
@@ -28,22 +28,7 @@
       "evidence": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L15"
       ],
-      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。",
-      "target_outputs": [
-        {
-          "name": "DNS CN",
-          "present": true
-        },
-        {
-          "name": "China-Native",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
     },
     {
       "id": "dns-dns.pub",
@@ -60,22 +45,7 @@
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/dnspod#L1",
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/volcengine#L133"
       ],
-      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。",
-      "target_outputs": [
-        {
-          "name": "DNS CN",
-          "present": true
-        },
-        {
-          "name": "China-Native",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
     },
     {
       "id": "dns-doh.pub",
@@ -92,22 +62,7 @@
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L86",
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/dnspod#L13"
       ],
-      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。",
-      "target_outputs": [
-        {
-          "name": "DNS CN",
-          "present": true
-        },
-        {
-          "name": "China-Native",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
     },
     {
       "id": "dns-dot.pub",
@@ -122,22 +77,7 @@
       "evidence": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/dnspod#L14"
       ],
-      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。",
-      "target_outputs": [
-        {
-          "name": "DNS CN",
-          "present": true
-        },
-        {
-          "name": "China-Native",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
     },
     {
       "id": "dns-sm2.doh.pub",
@@ -152,22 +92,7 @@
       "evidence": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L86"
       ],
-      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。",
-      "target_outputs": [
-        {
-          "name": "DNS CN",
-          "present": true
-        },
-        {
-          "name": "China-Native",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
     },
     {
       "id": "dns-dns.cfiec.net",
@@ -182,22 +107,7 @@
       "evidence": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L32"
       ],
-      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。",
-      "target_outputs": [
-        {
-          "name": "DNS CN",
-          "present": true
-        },
-        {
-          "name": "China-Native",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
     },
     {
       "id": "dns-doh.360.cn",
@@ -212,22 +122,7 @@
       "evidence": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L143"
       ],
-      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。",
-      "target_outputs": [
-        {
-          "name": "DNS CN",
-          "present": true
-        },
-        {
-          "name": "China-Native",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "国内 DNS 服务端点作为普通直连规则，明确从广告与遥测拦截中保护；不将全球 category-doh 整体视为国内业务。"
     },
     {
       "id": "dns-doh-pure.onedns.net",
@@ -242,22 +137,7 @@
       "evidence": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L208"
       ],
-      "reason": "公共 DoH 端点，按已收录的国内域名或 .cn 主机精确匹配，保留解析服务。",
-      "target_outputs": [
-        {
-          "name": "DNS CN",
-          "present": true
-        },
-        {
-          "name": "China-Native",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "公共 DoH 端点，按已收录的国内域名或 .cn 主机精确匹配，保留解析服务。"
     },
     {
       "id": "dns-doh.onedns.net",
@@ -272,22 +152,7 @@
       "evidence": [
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L210"
       ],
-      "reason": "公共 DoH 端点，按已收录的国内域名或 .cn 主机精确匹配，保留解析服务。",
-      "target_outputs": [
-        {
-          "name": "DNS CN",
-          "present": true
-        },
-        {
-          "name": "China-Native",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "公共 DoH 端点，按已收录的国内域名或 .cn 主机精确匹配，保留解析服务。"
     },
     {
       "id": "dns-doh.18bit.cn",
@@ -303,22 +168,7 @@
         "https://raw.githubusercontent.com/v2fly/domain-list-community/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/category-doh#L304",
         "https://www.18bit.cn/help-docs/help-docs-chrome.html"
       ],
-      "reason": "公共 DoH 端点，按已收录的国内域名或 .cn 主机精确匹配，保留解析服务。",
-      "target_outputs": [
-        {
-          "name": "DNS CN",
-          "present": true
-        },
-        {
-          "name": "China-Native",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "公共 DoH 端点，按已收录的国内域名或 .cn 主机精确匹配，保留解析服务。"
     },
     {
       "id": "service-www.paypal.cn",
@@ -332,22 +182,7 @@
       "evidence": [
         "https://www.paypal.cn/portal/help/article/282?locale.x=zh"
       ],
-      "reason": "PayPal 中国商户帮助页。国际支付 API 保持原线路。",
-      "target_outputs": [
-        {
-          "name": "PayPal CN",
-          "present": true
-        },
-        {
-          "name": "Foreign Direct",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "PayPal 中国商户帮助页。国际支付 API 保持原线路。"
     },
     {
       "id": "service-objects.paypal.cn",
@@ -361,22 +196,7 @@
       "evidence": [
         "https://objects.paypal.cn/ppcn-martech-infostore/tscp-multi-account-management-operation-guide.pdf"
       ],
-      "reason": "PayPal 中国商户操作指南的文件主机。",
-      "target_outputs": [
-        {
-          "name": "PayPal CN",
-          "present": true
-        },
-        {
-          "name": "Foreign Direct",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "PayPal 中国商户操作指南的文件主机。"
     },
     {
       "id": "service-www.nike.com.cn",
@@ -390,22 +210,7 @@
       "evidence": [
         "https://www.nike.com.cn/"
       ],
-      "reason": "Nike 中国官网。只匹配这个主机。",
-      "target_outputs": [
-        {
-          "name": "Nike CN",
-          "present": true
-        },
-        {
-          "name": "Foreign Direct",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "Nike 中国官网。只匹配这个主机。"
     },
     {
       "id": "service-apzones.com",
@@ -419,22 +224,7 @@
       "evidence": [
         "https://support.apple.com/zh-cn/101555"
       ],
-      "reason": "Apple 将子域列为中国大陆 iCloud 服务。后缀包含根域，根域原属 Apple，本次未查到根域的 A 或 AAAA 记录。",
-      "target_outputs": [
-        {
-          "name": "Apple CN",
-          "present": true
-        },
-        {
-          "name": "Foreign Direct",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "Apple 将子域列为中国大陆 iCloud 服务。后缀包含根域，根域原属 Apple，本次未查到根域的 A 或 AAAA 记录。"
     },
     {
       "id": "service-www.pearsonpte.com.cn",
@@ -448,22 +238,7 @@
       "evidence": [
         "https://www.pearsonpte.com.cn/help-center/"
       ],
-      "reason": "培生 PTE 中国站。全球报名入口独立归 Pearson。",
-      "target_outputs": [
-        {
-          "name": "Pearson CN",
-          "present": true
-        },
-        {
-          "name": "Foreign Direct",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "培生 PTE 中国站。全球报名入口独立归 Pearson。"
     },
     {
       "id": "service-talk-apps.kakao.com",
@@ -477,18 +252,7 @@
       "evidence": [
         "https://developers.kakao.com/docs/en/reference/firewall"
       ],
-      "reason": "KakaoTalk 通用链接。共享账户和接口只归 Kakao。",
-      "target_outputs": [
-        {
-          "name": "KakaoTalk",
-          "present": true
-        },
-        {
-          "name": "Social Intl",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "KakaoTalk 通用链接。共享账户和接口只归 Kakao。"
     },
     {
       "id": "service-cn.razerzone.com",
@@ -503,22 +267,7 @@
         "https://www.razer.com/",
         "https://cn.razerzone.com/"
       ],
-      "reason": "雷蛇中国站。全球站也使用 assets2.razerzone.com，只将中国站主机加入直连。",
-      "target_outputs": [
-        {
-          "name": "Razer CN",
-          "present": true
-        },
-        {
-          "name": "Foreign Direct",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "雷蛇中国站。全球站也使用 assets2.razerzone.com，只将中国站主机加入直连。"
     },
     {
       "id": "service-wns-windows.com",
@@ -533,22 +282,7 @@
       "evidence": [
         "https://learn.microsoft.com/en-us/windows/apps/develop/notifications/push-notifications/firewall-allowlist-config"
       ],
-      "reason": "Microsoft WNS 防火墙要求列出 *.wns.windows.com 并要求客户端与 WNS 建立直连。按明确服务子域做全球直连，不从 DNS 答案推断地域。",
-      "target_outputs": [
-        {
-          "name": "Windows Push Notifications",
-          "present": true
-        },
-        {
-          "name": "Foreign Direct",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "Microsoft WNS 防火墙要求列出 *.wns.windows.com 并要求客户端与 WNS 建立直连。按明确服务子域做全球直连，不从 DNS 答案推断地域。"
     },
     {
       "id": "service-notify-windows.com",
@@ -563,22 +297,7 @@
       "evidence": [
         "https://learn.microsoft.com/en-us/windows/apps/develop/notifications/push-notifications/firewall-allowlist-config"
       ],
-      "reason": "Microsoft WNS 防火墙要求列出 *.notify.windows.com 并要求客户端与 WNS 建立直连。按明确服务子域做全球直连，不从 DNS 答案推断地域。",
-      "target_outputs": [
-        {
-          "name": "Windows Push Notifications",
-          "present": true
-        },
-        {
-          "name": "Foreign Direct",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "Microsoft WNS 防火墙要求列出 *.notify.windows.com 并要求客户端与 WNS 建立直连。按明确服务子域做全球直连，不从 DNS 答案推断地域。"
     },
     {
       "id": "brand-tiktok-byteoversea.com",
@@ -593,18 +312,7 @@
         "https://github.com/v2fly/domain-list-community/blob/fbb87d2f0aae61a10d7c06287e97bf3ef120f701/data/bytedance#L128",
         "https://www.tiktok.com/"
       ],
-      "reason": "按用户要求将 byteoversea.com 归入海外 TikTok 细则，与中国区 ByteDance 分开。上游固定快照标记为 bytedance @!cn；该标签证明来源，不单独证明官方专属用途，也不据此纳入 byteoversea.net。",
-      "target_outputs": [
-        {
-          "name": "TikTok",
-          "present": true
-        },
-        {
-          "name": "Media Intl",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "按用户要求将 byteoversea.com 归入海外 TikTok 细则，与中国区 ByteDance 分开。上游固定快照标记为 bytedance @!cn；该标签证明来源，不单独证明官方专属用途，也不据此纳入 byteoversea.net。"
     },
     {
       "id": "brand-weibo-sinaimg-cn",
@@ -619,22 +327,7 @@
         "https://github.com/v2fly/domain-list-community/blob/fbb87d2f0aae61a10d7c06287e97bf3ef120f701/data/sina#L15",
         "https://weibo.com/"
       ],
-      "reason": "用户将 sinaimg.cn 列为微博社区域名；保留 Sina 原规则，并以 Weibo CDN 细则加入 Weibo 总包。该 CDN 是共享图片基础设施，不据此把整个 Sina 品牌并入 Weibo。",
-      "target_outputs": [
-        {
-          "name": "Weibo CDN",
-          "present": true
-        },
-        {
-          "name": "China-Native",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "用户将 sinaimg.cn 列为微博社区域名；保留 Sina 原规则，并以 Weibo CDN 细则加入 Weibo 总包。该 CDN 是共享图片基础设施，不据此把整个 Sina 品牌并入 Weibo。"
     },
     {
       "id": "brand-didi-didiglobal-com",
@@ -650,22 +343,7 @@
         "https://github.com/v2fly/domain-list-community/blob/fbb87d2f0aae61a10d7c06287e97bf3ef120f701/data/didi#L6",
         "https://www.didiglobal.com/"
       ],
-      "reason": "用户将 didiglobal.com 列为滴滴全球业务域名；固定上游快照标记为 @!cn。将其纳入 DiDi 总包及 Foreign Direct/China 汇总，避免进入 China-Native。国内运营商下的直连可达性仍需用户网络实测。",
-      "target_outputs": [
-        {
-          "name": "DiDi Global",
-          "present": true
-        },
-        {
-          "name": "Foreign Direct",
-          "present": true
-        },
-        {
-          "name": "China",
-          "present": true
-        }
-      ],
-      "publication_status": "published"
+      "reason": "用户将 didiglobal.com 列为滴滴全球业务域名；固定上游快照标记为 @!cn。将其纳入 DiDi 总包及 Foreign Direct/China 汇总，避免进入 China-Native。国内运营商下的直连可达性仍需用户网络实测。"
     }
   ],
   "deferred": [
@@ -747,44 +425,8 @@
     }
   ],
   "rejected": [],
-  "event": "schedule",
-  "run_id": "49946358582",
-  "run_attempt": "1",
-  "category_ip_counts": {
-    "AI Intl": 3,
-    "Academic": 0,
-    "Android Downloads": 0,
-    "Antivirus": 0,
-    "Banks": 0,
-    "Browsers": 0,
-    "CDN": 0,
-    "Certificates": 0,
-    "Cloud Storage": 0,
-    "Communication": 119,
-    "Containers": 0,
-    "Crypto": 0,
-    "DDNS": 0,
-    "Developer": 105,
-    "DoH": 15,
-    "E-commerce": 0,
-    "Emby": 0,
-    "Finance": 162,
-    "Forums": 0,
-    "Game Downloads": 0,
-    "Games Intl": 0,
-    "IP Check": 0,
-    "Media Intl": 0,
-    "NTP": 0,
-    "News Intl": 0,
-    "Organizations": 0,
-    "Password Managers": 0,
-    "Payments Intl": 191,
-    "Remote Control": 0,
-    "Social Intl": 16,
-    "Speedtest": 0,
-    "Tech Media": 0,
-    "VoIP": 0,
-    "Web Archive": 0
-  },
-  "unpublished_approvals": []
+  "event": "local",
+  "run_id": null,
+  "run_attempt": null,
+  "source_commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208"
 }

@@ -154,7 +154,7 @@ DOMESTIC_AI = {
  'Qwen':['qianwen.aliyun.com','qianwen.com','qianwenai.com','tongyi.aliyun.com','tongyi.com'],
  'Ant Afu':['antafu.com','antaq.com'],
  'Happy Horse':['aorizon.cn','happyhorse.cn','happyshrimp.cn','sleeplesshorizon.cn'],
- 'Baidu Wenxin':['yiyan.baidu.com'],
+ 'Baidu Wenxin':['wenxin.baidu.com'],
  'Baidu DuMate':['dumate.cn'],
  'Baidu Miaoda':['miaoda.cn'],
  'MCP World':['mcpworld.com'],
