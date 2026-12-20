@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-21",
   "timezone": "Asia/Singapore",
-  "event": "schedule",
-  "run_id": "49946358582",
+  "event": "push",
+  "run_id": "50652600840",
   "run_attempt": "1",
-  "tracked_domains": 3933,
+  "tracked_domains": 3893,
   "managed_by_fastoo": 44611,
   "tracked_ips": 0,
   "resolver_health": {
@@ -20,25 +20,25 @@
     }
   },
   "probe_skipped_for_resolver_failure": false,
-  "due": 249,
-  "probed": 249,
+  "due": 252,
+  "probed": 252,
   "backlog": 0,
   "outcomes": {
-    "success": 2,
-    "fail": 153,
-    "inconclusive": 94,
+    "success": 12,
+    "fail": 143,
+    "inconclusive": 97,
     "delegated": 0
   },
-  "temporary_records": 48545,
+  "temporary_records": 48558,
   "dead_records": 0,
   "newly_dead": 0,
   "recovered": 0,
   "probe_policy": "Two recursive resolvers must agree on NXDOMAIN; NODATA, timeouts, SERVFAIL and fake-IP answers never count as domain failures. IPs require declared service endpoints. No ICMP ping.",
   "observations": {
-    "absent": 153,
-    "uncertain": 78,
-    "no_address": 16,
-    "address": 2
+    "absent": 143,
+    "uncertain": 80,
+    "no_address": 17,
+    "address": 12
   },
   "rescheduled": 0,
   "retirement_hold": false,
@@ -143,7 +143,7 @@
     }
   },
   "warnings": [
-    "fail: 153/249 in the due sample. Review before retirement.",
-    "inconclusive: 94/249 in the due sample. Review before retirement."
+    "fail: 143/252 in the due sample. Review before retirement.",
+    "inconclusive: 97/252 in the due sample. Review before retirement."
   ]
 }

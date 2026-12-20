@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
+# Updated: 2026/12/21
 # Rule Count: 432
 
 host,africa-south1-aiplatform.googleapis.com,proxy
@@ -133,7 +133,6 @@ host,ideogram.ai,proxy
 host,imagine.meta.com,proxy
 host,inflection.ai,proxy
 host,jnn-pa.googleapis.com,proxy
-host,kling.ai,proxy
 host,leonardo.ai,proxy
 host,lh3.google.com,proxy
 host,lh3.googleusercontent.com,proxy
@@ -341,6 +340,7 @@ host-suffix,kechuangai.com,proxy
 host-suffix,kimi.ai,proxy
 host-suffix,kiro.dev,proxy
 host-suffix,kling-ai.com,proxy
+host-suffix,kling.ai,proxy
 host-suffix,klingai.com,proxy
 host-suffix,labs.google,proxy
 host-suffix,labs.google.com,proxy
@@ -425,10 +425,10 @@ host-suffix,us-east-1.maas.aliyuncs.com,proxy
 host-suffix,v0.app,proxy
 host-suffix,v0.dev,proxy
 host-suffix,vibes.ai,proxy
+host-suffix,wenxin.baidu.com,proxy
 host-suffix,windsurf.build,proxy
 host-suffix,windsurf.com,proxy
 host-suffix,x.ai,proxy
-host-suffix,yiyan.baidu.com,proxy
 host-suffix,youmind.ai,proxy
 host-suffix,youmind.com,proxy
 host-suffix,youmind.site,proxy

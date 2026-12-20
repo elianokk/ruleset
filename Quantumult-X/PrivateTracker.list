@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 320
+# Updated: 2026/12/21
+# Rule Count: 321
 
 host-suffix,0dayfiles.net,direct
 host-suffix,13city.org,direct
@@ -112,6 +112,7 @@ host-suffix,infinityhd.net,direct
 host-suffix,iptorrents.com,direct
 host-suffix,jpopsuki.eu,direct
 host-suffix,jptv4.us,direct
+host-suffix,jptvts.us,direct
 host-suffix,kamept.com,direct
 host-suffix,karagarga.in,direct
 host-suffix,kp.m-team.cc,direct
@@ -164,7 +165,6 @@ host-suffix,pt.1ctrl.cn,direct
 host-suffix,pt.521.best,direct
 host-suffix,pt.525968.xyz,direct
 host-suffix,pt.agsvpt.cn,direct
-host-suffix,pt.aling.de,direct
 host-suffix,pt.btschool.club,direct
 host-suffix,pt.daxiangjiao.org,direct
 host-suffix,pt.eastgame.org,direct
@@ -276,6 +276,7 @@ host-suffix,wiiii.dpdns.org,direct
 host-suffix,wintersakura.net,direct
 host-suffix,world-in-hd.net,direct
 host-suffix,www.agsvpt.com,direct
+host-suffix,www.bit-hdtv.com,direct
 host-suffix,www.cathode-ray.tube,direct
 host-suffix,www.colapt.com,direct
 host-suffix,www.dragonhd.xyz,direct

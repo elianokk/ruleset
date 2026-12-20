@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 50
+# Updated: 2026/12/21
+# Rule Count: 52
 
 host-suffix,account.xiaomi.com,direct
 host-suffix,airstarfinance.net,direct
@@ -19,6 +19,8 @@ host-suffix,mieco.net,direct
 host-suffix,mifile.cn,direct
 host-suffix,migames.com,direct
 host-suffix,mijia.tech,direct
+host-suffix,mimo.mi.com,direct
+host-suffix,mimo.xiaomi.com,direct
 host-suffix,mioffice.cn,direct
 host-suffix,miot-spec.org,direct
 host-suffix,mipay.com,direct

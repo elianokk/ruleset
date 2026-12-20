@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 53039
+# Updated: 2026/12/21
+# Rule Count: 53042
 
 domain_set:
   - account-cn.alibabacloud.com
@@ -17593,6 +17593,7 @@ domain_suffix_set:
   - hiu58.cn
   - hivedone.com
   - hiveshared.com
+  - hivoice.cn
   - hiwaibao.cn
   - hiwaibao.com
   - hiwaibao.net
@@ -38873,6 +38874,7 @@ domain_suffix_set:
   - unisk.cn
   - unismartcity.com
   - unisoc.com
+  - unisound.com
   - unispc.com
   - unisun.online
   - uniswdc.com
@@ -45785,6 +45787,7 @@ domain_suffix_set:
   - yunzhaokao.org.cn
   - yunzhijia.cn
   - yunzhijia.com
+  - yunzhisheng.cn
   - yunzhou-tech.com
   - yunzhoucloud.com
   - yunzhuxue.com

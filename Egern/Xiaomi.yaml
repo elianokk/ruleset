@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 50
+# Updated: 2026/12/21
+# Rule Count: 52
 
 domain_suffix_set:
   - account.xiaomi.com
@@ -20,6 +20,8 @@ domain_suffix_set:
   - mifile.cn
   - migames.com
   - mijia.tech
+  - mimo.mi.com
+  - mimo.xiaomi.com
   - mioffice.cn
   - miot-spec.org
   - mipay.com

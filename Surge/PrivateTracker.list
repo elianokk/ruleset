@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 320
+# Updated: 2026/12/21
+# Rule Count: 321
 
 DOMAIN-SUFFIX,0dayfiles.net
 DOMAIN-SUFFIX,13city.org
@@ -112,6 +112,7 @@ DOMAIN-SUFFIX,infinityhd.net
 DOMAIN-SUFFIX,iptorrents.com
 DOMAIN-SUFFIX,jpopsuki.eu
 DOMAIN-SUFFIX,jptv4.us
+DOMAIN-SUFFIX,jptvts.us
 DOMAIN-SUFFIX,kamept.com
 DOMAIN-SUFFIX,karagarga.in
 DOMAIN-SUFFIX,kp.m-team.cc
@@ -164,7 +165,6 @@ DOMAIN-SUFFIX,pt.1ctrl.cn
 DOMAIN-SUFFIX,pt.521.best
 DOMAIN-SUFFIX,pt.525968.xyz
 DOMAIN-SUFFIX,pt.agsvpt.cn
-DOMAIN-SUFFIX,pt.aling.de
 DOMAIN-SUFFIX,pt.btschool.club
 DOMAIN-SUFFIX,pt.daxiangjiao.org
 DOMAIN-SUFFIX,pt.eastgame.org
@@ -276,6 +276,7 @@ DOMAIN-SUFFIX,wiiii.dpdns.org
 DOMAIN-SUFFIX,wintersakura.net
 DOMAIN-SUFFIX,world-in-hd.net
 DOMAIN-SUFFIX,www.agsvpt.com
+DOMAIN-SUFFIX,www.bit-hdtv.com
 DOMAIN-SUFFIX,www.cathode-ray.tube
 DOMAIN-SUFFIX,www.colapt.com
 DOMAIN-SUFFIX,www.dragonhd.xyz

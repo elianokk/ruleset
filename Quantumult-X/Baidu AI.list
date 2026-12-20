@@ -1,9 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
+# Updated: 2026/12/21
 # Rule Count: 4
 
 host,api.baiduqianfan.ai,proxy
 host,ernie-blog.cdn.bcebos.com,proxy
 host,ernie.baidu.com,proxy
-host-suffix,yiyan.baidu.com,direct
+host-suffix,wenxin.baidu.com,direct

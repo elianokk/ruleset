@@ -83,7 +83,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [AI Intl](../sing-box/AI%20Intl.json) | 429 | 2 | 1 | 3 | 3 |
-| [Games Intl](../sing-box/Games%20Intl.json) | 922 | 0 | 0 | 0 | 0 |
+| [Games Intl](../sing-box/Games%20Intl.json) | 944 | 0 | 0 | 0 | 0 |
 | [News-Intl](../sing-box/News-Intl.json) | 1,297 | 0 | 0 | 0 | 0 |
 | [Media Intl](../sing-box/Media%20Intl.json) | 1,009 | 0 | 0 | 0 | 0 |
 | [Social Intl](../sing-box/Social%20Intl.json) | 852 | 11 | 5 | 16 | 13 |
@@ -141,8 +141,8 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [China](../sing-box/China.json) | 48,073 | 4,145 | 1,297 | 5,442 | 5,427 |
-| [China-Native](../sing-box/China-Native.json) | 47,603 | 4,139 | 1,297 | 5,436 | 5,427 |
+| [China](../sing-box/China.json) | 48,076 | 4,145 | 1,297 | 5,442 | 5,427 |
+| [China-Native](../sing-box/China-Native.json) | 47,606 | 4,139 | 1,297 | 5,436 | 5,427 |
 | [Foreign Direct](../sing-box/Foreign%20Direct.json) | 472 | 6 | 0 | 6 | 6 |
 
 ## 网络服务与 DNS（5/7 含 IP）
@@ -150,7 +150,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [APNs](../sing-box/APNs.json) | 4 | 5 | 4 | 9 | 9 |
-| [PrivateTracker](../sing-box/PrivateTracker.json) | 320 | 0 | 0 | 0 | 0 |
+| [PrivateTracker](../sing-box/PrivateTracker.json) | 321 | 0 | 0 | 0 | 0 |
 | [STUN](../sing-box/STUN.json) | 359 | 0 | 0 | 0 | 0 |
 | [DNS CN](../sing-box/DNS%20CN.json) | 10 | 5 | 4 | 9 | 9 |
 | [DNS Intl](../sing-box/DNS%20Intl.json) | 118 | 12 | 12 | 24 | 23 |
@@ -181,7 +181,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 解析清单 | 条数 | 文件 |
 | :---: | :---: | :---: |
-| DNS Accelerate CN | 107,670 | [TXT](../DNS/DNS%20Accelerate%20CN.txt) · [JSON](../DNS/DNS%20Accelerate%20CN.json) · [MRS](../DNS/DNS%20Accelerate%20CN.mrs) · [SRS](../DNS/DNS%20Accelerate%20CN.srs) |
+| DNS Accelerate CN | 107,580 | [TXT](../DNS/DNS%20Accelerate%20CN.txt) · [JSON](../DNS/DNS%20Accelerate%20CN.json) · [MRS](../DNS/DNS%20Accelerate%20CN.mrs) · [SRS](../DNS/DNS%20Accelerate%20CN.srs) |
 | Apple DNS CN | 161 | [TXT](../DNS/Apple%20DNS%20CN.txt) · [JSON](../DNS/Apple%20DNS%20CN.json) · [MRS](../DNS/Apple%20DNS%20CN.mrs) · [SRS](../DNS/Apple%20DNS%20CN.srs) |
 | Google DNS CN | 70 | [TXT](../DNS/Google%20DNS%20CN.txt) · [JSON](../DNS/Google%20DNS%20CN.json) · [MRS](../DNS/Google%20DNS%20CN.mrs) · [SRS](../DNS/Google%20DNS%20CN.srs) |
 | DNS Hijacking | 165 | [CONF](../DNS/DNS%20Hijacking.conf) |

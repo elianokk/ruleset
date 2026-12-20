@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 53039
+# Updated: 2026/12/21
+# Rule Count: 53042
 
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,api.alibabacloud.com
@@ -17590,6 +17590,7 @@ DOMAIN-SUFFIX,hitv.com
 DOMAIN-SUFFIX,hiu58.cn
 DOMAIN-SUFFIX,hivedone.com
 DOMAIN-SUFFIX,hiveshared.com
+DOMAIN-SUFFIX,hivoice.cn
 DOMAIN-SUFFIX,hiwaibao.cn
 DOMAIN-SUFFIX,hiwaibao.com
 DOMAIN-SUFFIX,hiwaibao.net
@@ -38870,6 +38871,7 @@ DOMAIN-SUFFIX,unisemicon.com
 DOMAIN-SUFFIX,unisk.cn
 DOMAIN-SUFFIX,unismartcity.com
 DOMAIN-SUFFIX,unisoc.com
+DOMAIN-SUFFIX,unisound.com
 DOMAIN-SUFFIX,unispc.com
 DOMAIN-SUFFIX,unisun.online
 DOMAIN-SUFFIX,uniswdc.com
@@ -45782,6 +45784,7 @@ DOMAIN-SUFFIX,yunzhaokao.net
 DOMAIN-SUFFIX,yunzhaokao.org.cn
 DOMAIN-SUFFIX,yunzhijia.cn
 DOMAIN-SUFFIX,yunzhijia.com
+DOMAIN-SUFFIX,yunzhisheng.cn
 DOMAIN-SUFFIX,yunzhou-tech.com
 DOMAIN-SUFFIX,yunzhoucloud.com
 DOMAIN-SUFFIX,yunzhuxue.com

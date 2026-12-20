@@ -3,21 +3,21 @@
   "clients": 8,
   "brands": 65,
   "products": 147,
-  "v2fly": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "v2fly": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
   "loyalsoldier": "202612192203",
   "provenance": {
-    "github_run_id": null,
-    "github_run_attempt": null,
+    "github_run_id": "50652600840",
+    "github_run_attempt": "1",
     "source_sha256": "5f98f5721aef606ebe83e5032b5f303ed88757ac0c6e0574866e1bcba70af6de",
-    "v2fly_commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+    "v2fly_commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
     "loyalsoldier_tag": "202612192203",
     "geosite_sha256": "5432e15b638ea2a1166afe87ffe14deacec2ad221871a1a1aab2594da56bf28b",
-    "build_inventory_sha256": "d181218ff7d1c11c483fb8869008344706a9cadec1f8ea57959e76d56904666b",
-    "client_artifacts_sha256": "91ea2863cb4ddec40f8696cc89bf6bd50a4a1599dbd7fbd52329540d0caba8c5",
-    "build_base_sha": null,
+    "build_inventory_sha256": "7c427dc4f8fe88eb8eee1af79571ea06580d2771211e0bc3142e43d015301b57",
+    "client_artifacts_sha256": "78ee1dbc017817aabf29b1f394e24dd3c92e64ff80be998675373783385746ff",
+    "build_base_sha": "7fb63a8652f0c26f1dc29d9b806f21b41f0d46d1",
     "compiler_sha256": {
-      "mihomo": "3252ed9449c0e904fd07452b18366b90da77e14a5696e567de11d7839d6cf4b6",
-      "sing-box": "3d017d140f8036abbadb1d66da82511a79db26312e46b2df03f19ec89f5cec1f"
+      "mihomo": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
+      "sing-box": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886"
     }
   },
   "risk_gate": {
@@ -28,8 +28,8 @@
     "status": "passed"
   },
   "lifecycle": {
-    "date": "2026-12-17",
-    "temporary_records": 48545,
+    "date": "2026-12-21",
+    "temporary_records": 48558,
     "dead_records": 0,
     "backlog": 0
   },
@@ -458,6 +458,15 @@
       "first": "Social Intl"
     },
     {
+      "left": "AI Intl",
+      "right": "China-Native",
+      "rules": [
+        "+.wenxin.baidu.com",
+        "+.baidu.com"
+      ],
+      "first": "AI Intl"
+    },
+    {
       "left": "Media Intl",
       "right": "China-Native",
       "rules": [
@@ -472,15 +481,6 @@
       "rules": [
         "www.youtube.com",
         "+.youtube.com"
-      ],
-      "first": "AI Intl"
-    },
-    {
-      "left": "AI Intl",
-      "right": "China-Native",
-      "rules": [
-        "+.yiyan.baidu.com",
-        "+.baidu.com"
       ],
       "first": "AI Intl"
     },
@@ -11700,9 +11700,9 @@
       },
       "CHINA-LIST": {
         "status": "partial",
-        "covered": 13098,
+        "covered": 13099,
         "total": 107792,
-        "routed": 12990,
+        "routed": 12991,
         "blocker_only": 108
       },
       "CHINAPOST": {
@@ -23594,16 +23594,9 @@
       },
       {
         "source": "category-ads",
-        "line": 134,
+        "line": 190,
         "kind": "domain",
-        "value": "hubcloud.com.cn",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 73,
-        "kind": "domain",
-        "value": "51y5.net",
+        "value": "china-caa.org",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
@@ -23611,20 +23604,6 @@
         "line": 123,
         "kind": "domain",
         "value": "static.javhd.com",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 117,
-        "kind": "domain",
-        "value": "onesignal.com",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 192,
-        "kind": "domain",
-        "value": "chinaciaf.org",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
@@ -23643,9 +23622,16 @@
       },
       {
         "source": "category-ads",
-        "line": 190,
+        "line": 117,
         "kind": "domain",
-        "value": "china-caa.org",
+        "value": "onesignal.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 73,
+        "kind": "domain",
+        "value": "51y5.net",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
@@ -23653,6 +23639,20 @@
         "line": 193,
         "kind": "domain",
         "value": "iabchina.cn",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 134,
+        "kind": "domain",
+        "value": "hubcloud.com.cn",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 192,
+        "kind": "domain",
+        "value": "chinaciaf.org",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       }
     ],

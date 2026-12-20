@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
+# Updated: 2026/12/21
 # Rule Count: 432
 
 DOMAIN,africa-south1-aiplatform.googleapis.com
@@ -133,7 +133,6 @@ DOMAIN,ideogram.ai
 DOMAIN,imagine.meta.com
 DOMAIN,inflection.ai
 DOMAIN,jnn-pa.googleapis.com
-DOMAIN,kling.ai
 DOMAIN,leonardo.ai
 DOMAIN,lh3.google.com
 DOMAIN,lh3.googleusercontent.com
@@ -341,6 +340,7 @@ DOMAIN-SUFFIX,kechuangai.com
 DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kiro.dev
 DOMAIN-SUFFIX,kling-ai.com
+DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,klingai.com
 DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,labs.google.com
@@ -425,10 +425,10 @@ DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com
 DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
+DOMAIN-SUFFIX,wenxin.baidu.com
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
 DOMAIN-SUFFIX,x.ai
-DOMAIN-SUFFIX,yiyan.baidu.com
 DOMAIN-SUFFIX,youmind.ai
 DOMAIN-SUFFIX,youmind.com
 DOMAIN-SUFFIX,youmind.site

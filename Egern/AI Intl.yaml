@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
+# Updated: 2026/12/21
 # Rule Count: 432
 
 domain_set:
@@ -134,7 +134,6 @@ domain_set:
   - imagine.meta.com
   - inflection.ai
   - jnn-pa.googleapis.com
-  - kling.ai
   - leonardo.ai
   - lh3.google.com
   - lh3.googleusercontent.com
@@ -344,6 +343,7 @@ domain_suffix_set:
   - kimi.ai
   - kiro.dev
   - kling-ai.com
+  - kling.ai
   - klingai.com
   - labs.google
   - labs.google.com
@@ -428,10 +428,10 @@ domain_suffix_set:
   - v0.app
   - v0.dev
   - vibes.ai
+  - wenxin.baidu.com
   - windsurf.build
   - windsurf.com
   - x.ai
-  - yiyan.baidu.com
   - youmind.ai
   - youmind.com
   - youmind.site

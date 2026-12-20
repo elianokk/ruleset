@@ -14,8 +14,8 @@ AI Intl 默认使用 `proxy`。如需直连混元国内入口或文心一言，�
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 432 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AI%20Intl.list) | 2026/12/20 |
-| Games Intl | 922 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Games%20Intl.list) | 2026/12/20 |
+| AI Intl | 432 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AI%20Intl.list) | 2026/12/21 |
+| Games Intl | 944 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Games%20Intl.list) | 2026/12/21 |
 | News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/News-Intl.list) | 2026/12/14 |
 | Media Intl | 1,009 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Media%20Intl.list) | 2026/12/20 |
 | Social Intl | 868 | 国际社交、即时通信与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Social%20Intl.list) | 2026/12/20 |
@@ -140,8 +140,8 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 53,515 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China.list) | 2026/12/20 |
-| China-Native | 53,039 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China-Native.list) | 2026/12/20 |
+| China | 53,518 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China.list) | 2026/12/21 |
+| China-Native | 53,042 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China-Native.list) | 2026/12/21 |
 | Foreign Direct | 478 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Foreign%20Direct.list) | 2026/12/20 |
 
 ## 可选网络分流
@@ -150,7 +150,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。�
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| PrivateTracker | 320 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/PrivateTracker.list) | 2026/12/20 |
+| PrivateTracker | 321 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/PrivateTracker.list) | 2026/12/21 |
 | STUN | 359 | 帮助语音、视频和联机应用检查连接，按域名匹配 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/STUN.list) | 2026/12/13 |
 
 ## 🛡️ 放行与拦截
@@ -320,7 +320,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。�
 | Bahamut | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bahamut.list) | 2026/12/11 |
 | Baichuan | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baichuan.list) | 2026/12/11 |
 | Baidu | 87 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu.list) | 2026/12/20 |
-| Baidu AI | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20AI.list) | 2026/12/14 |
+| Baidu AI | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20AI.list) | 2026/12/21 |
 | Baidu DuMate | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20DuMate.list) | 2026/12/11 |
 | Baidu Faxingbao | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20Faxingbao.list) | 2026/12/11 |
 | Baidu Miaoda | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20Miaoda.list) | 2026/12/11 |
@@ -1272,7 +1272,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。�
 | RFI | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/RFI.list) | 2026/12/11 |
 | Ria Money Transfer | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ria%20Money%20Transfer.list) | 2026/12/13 |
 | Riot CN | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Riot%20CN.list) | 2026/12/11 |
-| Riot Games | 52 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Riot%20Games.list) | 2026/12/11 |
+| Riot Games | 74 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Riot%20Games.list) | 2026/12/21 |
 | Robinhood | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Robinhood.list) | 2026/12/13 |
 | Roblox | 51 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Roblox.list) | 2026/12/11 |
 | Rockstar Games | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Rockstar%20Games.list) | 2026/12/11 |
@@ -1653,7 +1653,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。�
 | xedge | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/xedge.list) | 2026/12/11 |
 | xiaoheihe | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/xiaoheihe.list) | 2026/12/11 |
 | Xiaohongshu | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Xiaohongshu.list) | 2026/12/11 |
-| Xiaomi | 50 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Xiaomi.list) | 2026/12/11 |
+| Xiaomi | 52 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Xiaomi.list) | 2026/12/21 |
 | xiaoyuzhou | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/xiaoyuzhou.list) | 2026/12/11 |
 | Xiezuocat | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Xiezuocat.list) | 2026/12/11 |
 | ximalaya | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ximalaya.list) | 2026/12/20 |

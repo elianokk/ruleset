@@ -1,9 +1,10 @@
 {
   "status": "verified",
-  "started_at": "2026-12-17T08:58:50.200235+08:00",
-  "sources_ready_at": "2026-12-17T00:59:42Z",
-  "verified_at": "2026-12-17T09:00:34.259944+08:00",
-  "event": "schedule",
-  "run_id": "49946358582",
-  "attempt": "1"
+  "started_at": "2026-12-21T00:49:25.191466+08:00",
+  "sources_ready_at": "2026-12-20T16:50:20Z",
+  "verified_at": "2026-12-21T00:55:00.598772+08:00",
+  "event": "push",
+  "run_id": "50652600840",
+  "attempt": "1",
+  "published_sha": null
 }

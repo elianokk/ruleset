@@ -221,21 +221,21 @@
     "GeoSite.dat": {
       "source": "repository rules with native attributes and selected Loyalsoldier groups",
       "source_url": "https://github.com/elianokk/ruleset",
-      "version": "fb1d8b190b0ce315",
+      "version": "0785b69113dabcdb",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
         "tag": "202612192203",
         "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat",
         "sha256": "5432e15b638ea2a1166afe87ffe14deacec2ad221871a1a1aab2594da56bf28b"
       },
-      "v2fly_commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "v2fly_commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
-      "sha256": "fb1d8b190b0ce3159cde2d0d2a906890faf23a22b4585bae4c9279dbbfe660ff",
-      "size": 4443305,
+      "sha256": "0785b69113dabcdbaf8aa1f8c0151b5e99562237dbd4667ebacca2d9843d3ef2",
+      "size": 4444502,
       "validation": {
         "service_and_category_groups": 1651,
         "client_groups": 1646,
-        "domain_records": 230328,
+        "domain_records": 230384,
         "native_attributes": {
           "!cn": 123,
           "ads": 3549,
@@ -253,13 +253,13 @@
           "GEOLOCATION-!CN": 26869
         }
       },
-      "github_run_id": null,
-      "github_run_attempt": null,
-      "build_inventory_sha256": "d181218ff7d1c11c483fb8869008344706a9cadec1f8ea57959e76d56904666b",
-      "client_artifacts_sha256": "91ea2863cb4ddec40f8696cc89bf6bd50a4a1599dbd7fbd52329540d0caba8c5"
+      "github_run_id": "50652600840",
+      "github_run_attempt": "1",
+      "build_inventory_sha256": "7c427dc4f8fe88eb8eee1af79571ea06580d2771211e0bc3142e43d015301b57",
+      "client_artifacts_sha256": "78ee1dbc017817aabf29b1f394e24dd3c92e64ff80be998675373783385746ff"
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
-  "run_id": null,
-  "run_attempt": null
+  "run_id": "50652600840",
+  "run_attempt": "1"
 }

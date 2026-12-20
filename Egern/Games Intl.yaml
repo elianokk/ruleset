@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 922
+# Updated: 2026/12/21
+# Rule Count: 944
 
 domain_set:
   - a.ppy.sh
@@ -57,6 +57,7 @@ domain_set:
   - play.geforcenow.com
   - prd-priconne-redive.akamaized.net
   - prodforza.blob.core.windows.net
+  - riotgamespatcher-a.akamaihd.net
   - roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
   - roblox-poc.global.ssl.fastly.net
   - robloxcorp.s.llnwi.net
@@ -144,6 +145,7 @@ domain_suffix_set:
   - apexlegends.com
   - appget.com
   - appmedia.jp
+  - arcane.com
   - arcraiders.com
   - arma3.com
   - armaplatform.com
@@ -155,6 +157,7 @@ domain_suffix_set:
   - ayudanintendo.com
   - bahamut.akamaized.net
   - bahamut.com.tw
+  - bandletale.com
   - battle.net
   - battlebreakers.com
   - battlefield.com
@@ -220,6 +223,7 @@ domain_suffix_set:
   - cncrivals.com
   - colorfulstage.com
   - commandandconquer.com
+  - competetft.com
   - conquerwithcharacter.com
   - convrgencegame.com
   - crashbandicoot.com
@@ -301,6 +305,7 @@ domain_suffix_set:
   - electronicarts.fr
   - embark-studios.com
   - embark.games
+  - emea-competitiveops.com
   - enlisted.net
   - epicgames.com
   - epicgames.dev
@@ -384,6 +389,7 @@ domain_suffix_set:
   - haydaygame.com
   - heroesofdragonage.com
   - heroesofthestorm.com
+  - hextechmayhem.com
   - hg-cdn.com
   - highmoonstudios.com
   - historyofdota.com
@@ -601,6 +607,8 @@ domain_suffix_set:
   - playnintendo.com
   - playoverwatch.com
   - playparagon.com
+  - playriftbound.com
+  - playruneterra.com
   - playstation
   - playstation.com
   - playstation.net
@@ -661,25 +669,33 @@ domain_suffix_set:
   - rbxinfra.net
   - rbxlabs.com
   - rbxtrk.com
+  - rdatasrv.net
   - reachthefinals.com
   - realityscan.com
   - renovacionxboxlive.com
   - resella.jp
   - resellablue.com
+  - rgmerch.io
   - rgpub.io
   - riot-games.com
+  - riot-store.co.kr
   - riot.com
   - riot.net
+  - riotcdn.com
   - riotcdn.net
+  - riotesports.com
+  - riotesportsdata.com
   - riotforgegames.com
   - riotgames.co.kr
   - riotgames.com
   - riotgames.info
+  - riotgames.io
   - riotgames.jp
   - riotgames.net
   - riotgames.tv
   - riotpin.com
   - riotpoints.com
+  - riotsports.com
   - ro-blox.com
   - roadblocks.com
   - roblocks.com
@@ -743,6 +759,7 @@ domain_suffix_set:
   - snkesports.com
   - snkplaymore.info
   - solidstate.com
+  - songofnunu.com
   - sonyentertainmentnetwork.com
   - spearhead.kr
   - speedhunters.com
@@ -813,12 +830,15 @@ domain_suffix_set:
   - take2games.com
   - taptap.io
   - tarkov.com
+  - teamfighttactics.com
   - teamneedforspeed.com
   - tellmewhygame.com
+  - tellstones.com
   - tencentgames.com
   - tgdaily.co.kr
   - thedreadwolfrises.com
   - thelegendarystarfy.com
+  - themageseeker.com
   - thesims.com
   - thesims3.com
   - thesims4.com
@@ -851,6 +871,7 @@ domain_suffix_set:
   - uo.com
   - uoherald.com
   - uplay.com
+  - valorantesports.com
   - valve.net
   - valvesoftware.com
   - vigorgame.com
@@ -878,6 +899,7 @@ domain_suffix_set:
   - wiisportsresort.com
   - wiiugamepad.com
   - wiivc.net
+  - wildriftesports.com
   - worldflipper.akamaized.net
   - worldflipper.jp
   - worldoftanks.com

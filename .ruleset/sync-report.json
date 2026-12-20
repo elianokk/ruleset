@@ -482,9 +482,9 @@
   },
   "classification": "rebuilt",
   "manual_review_decisions": 28,
-  "event": "local",
-  "run_id": null,
-  "run_attempt": null,
+  "event": "push",
+  "run_id": "50652600840",
+  "run_attempt": "1",
   "new_category_tags": [],
   "dnsmasq": {
     "mode": "fresh",

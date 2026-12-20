@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 53515
+# Updated: 2026/12/21
+# Rule Count: 53518
 
 host,21vbc.com,direct
 host,21vbluecloud.com,direct
@@ -17873,6 +17873,7 @@ host-suffix,hitv.com,direct
 host-suffix,hiu58.cn,direct
 host-suffix,hivedone.com,direct
 host-suffix,hiveshared.com,direct
+host-suffix,hivoice.cn,direct
 host-suffix,hiwaibao.cn,direct
 host-suffix,hiwaibao.com,direct
 host-suffix,hiwaibao.net,direct
@@ -39313,6 +39314,7 @@ host-suffix,unisemicon.com,direct
 host-suffix,unisk.cn,direct
 host-suffix,unismartcity.com,direct
 host-suffix,unisoc.com,direct
+host-suffix,unisound.com,direct
 host-suffix,unispc.com,direct
 host-suffix,unisun.online,direct
 host-suffix,uniswdc.com,direct
@@ -46250,6 +46252,7 @@ host-suffix,yunzhaokao.net,direct
 host-suffix,yunzhaokao.org.cn,direct
 host-suffix,yunzhijia.cn,direct
 host-suffix,yunzhijia.com,direct
+host-suffix,yunzhisheng.cn,direct
 host-suffix,yunzhou-tech.com,direct
 host-suffix,yunzhoucloud.com,direct
 host-suffix,yunzhuxue.com,direct

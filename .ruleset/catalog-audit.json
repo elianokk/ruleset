@@ -94,203 +94,210 @@
           "kind": "suffix",
           "value": "agentclientprotocol.com",
           "evidence": [
-            "category-ai-!cn:73"
+            "category-ai-!cn:76"
           ]
         },
         {
           "kind": "suffix",
           "value": "anythingllm.com",
           "evidence": [
-            "category-ai-!cn:74"
+            "category-ai-!cn:77"
           ]
         },
         {
           "kind": "suffix",
           "value": "arena.ai",
           "evidence": [
-            "category-ai-!cn:75"
+            "category-ai-!cn:78"
           ]
         },
         {
           "kind": "suffix",
           "value": "artificialanalysis.ai",
           "evidence": [
-            "category-ai-!cn:76"
+            "category-ai-!cn:79"
           ]
         },
         {
           "kind": "suffix",
           "value": "chutes.ai",
           "evidence": [
-            "category-ai-!cn:78"
+            "category-ai-!cn:81"
           ]
         },
         {
           "kind": "suffix",
           "value": "clawhub.ai",
           "evidence": [
-            "category-ai-!cn:79"
+            "category-ai-!cn:82"
           ]
         },
         {
           "kind": "suffix",
           "value": "cline.bot",
           "evidence": [
-            "category-ai-!cn:80"
+            "category-ai-!cn:83"
           ]
         },
         {
           "kind": "suffix",
           "value": "commandcode.ai",
           "evidence": [
-            "category-ai-!cn:81"
+            "category-ai-!cn:84"
           ]
         },
         {
           "kind": "suffix",
           "value": "context7.com",
           "evidence": [
-            "category-ai-!cn:82"
+            "category-ai-!cn:85"
           ]
         },
         {
           "kind": "suffix",
           "value": "crewai.com",
           "evidence": [
-            "category-ai-!cn:83"
+            "category-ai-!cn:86"
           ]
         },
         {
           "kind": "suffix",
           "value": "diabrowser.com",
           "evidence": [
-            "category-ai-!cn:85"
+            "category-ai-!cn:88"
           ]
         },
         {
           "kind": "suffix",
           "value": "diabrowser.engineering",
           "evidence": [
-            "category-ai-!cn:86"
+            "category-ai-!cn:89"
           ]
         },
         {
           "kind": "suffix",
           "value": "dreamgen.com",
           "evidence": [
-            "category-ai-!cn:88"
+            "category-ai-!cn:91"
           ]
         },
         {
           "kind": "suffix",
           "value": "duck.ai",
           "evidence": [
-            "category-ai-!cn:89"
+            "category-ai-!cn:92"
           ]
         },
         {
           "kind": "suffix",
           "value": "h2o.ai",
           "evidence": [
-            "category-ai-!cn:91"
+            "category-ai-!cn:94"
           ]
         },
         {
           "kind": "suffix",
           "value": "kiro.dev",
           "evidence": [
-            "category-ai-!cn:92"
+            "category-ai-!cn:95"
           ]
         },
         {
           "kind": "suffix",
-          "value": "lmstudio.ai",
-          "evidence": [
-            "category-ai-!cn:94"
-          ]
-        },
-        {
-          "kind": "suffix",
-          "value": "lovable.app",
+          "value": "kling.ai",
           "evidence": [
             "category-ai-!cn:61"
           ]
         },
         {
           "kind": "suffix",
+          "value": "lmstudio.ai",
+          "evidence": [
+            "category-ai-!cn:97"
+          ]
+        },
+        {
+          "kind": "suffix",
+          "value": "lovable.app",
+          "evidence": [
+            "category-ai-!cn:64"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "lovableproject.com",
           "evidence": [
-            "category-ai-!cn:63"
+            "category-ai-!cn:66"
           ]
         },
         {
           "kind": "suffix",
           "value": "lovart.ai",
           "evidence": [
-            "category-ai-!cn:95"
+            "category-ai-!cn:98"
           ]
         },
         {
           "kind": "suffix",
           "value": "magnific.com",
           "evidence": [
-            "category-ai-!cn:96"
+            "category-ai-!cn:99"
           ]
         },
         {
           "kind": "suffix",
           "value": "mozilla.ai",
           "evidence": [
-            "category-ai-!cn:100"
+            "category-ai-!cn:103"
           ]
         },
         {
           "kind": "suffix",
           "value": "notegpt.io",
           "evidence": [
-            "category-ai-!cn:101"
+            "category-ai-!cn:104"
           ]
         },
         {
           "kind": "suffix",
           "value": "nousresearch.com",
           "evidence": [
-            "category-ai-!cn:102"
+            "category-ai-!cn:105"
           ]
         },
         {
           "kind": "suffix",
           "value": "novelai.net",
           "evidence": [
-            "category-ai-!cn:103"
+            "category-ai-!cn:106"
           ]
         },
         {
           "kind": "suffix",
           "value": "openart.ai",
           "evidence": [
-            "category-ai-!cn:105"
+            "category-ai-!cn:108"
           ]
         },
         {
           "kind": "suffix",
           "value": "openclaw.ai",
           "evidence": [
-            "category-ai-!cn:106"
+            "category-ai-!cn:109"
           ]
         },
         {
           "kind": "suffix",
           "value": "openspec.dev",
           "evidence": [
-            "category-ai-!cn:109"
+            "category-ai-!cn:112"
           ]
         },
         {
           "kind": "suffix",
           "value": "plannotator.ai",
           "evidence": [
-            "category-ai-!cn:110"
+            "category-ai-!cn:113"
           ]
         },
         {
@@ -304,21 +311,21 @@
           "kind": "suffix",
           "value": "sider.ai",
           "evidence": [
-            "category-ai-!cn:112"
+            "category-ai-!cn:115"
           ]
         },
         {
           "kind": "suffix",
           "value": "spicywriter.com",
           "evidence": [
-            "category-ai-!cn:113"
+            "category-ai-!cn:116"
           ]
         },
         {
           "kind": "suffix",
           "value": "syntx.ai",
           "evidence": [
-            "category-ai-!cn:114"
+            "category-ai-!cn:117"
           ]
         },
         {
@@ -332,21 +339,21 @@
           "kind": "suffix",
           "value": "talkai.info",
           "evidence": [
-            "category-ai-!cn:115"
+            "category-ai-!cn:118"
           ]
         },
         {
           "kind": "suffix",
           "value": "tapnow.ai",
           "evidence": [
-            "category-ai-!cn:116"
+            "category-ai-!cn:119"
           ]
         },
         {
           "kind": "suffix",
           "value": "tripo3d.ai",
           "evidence": [
-            "category-ai-!cn:117"
+            "category-ai-!cn:120"
           ]
         },
         {
@@ -360,7 +367,7 @@
           "kind": "suffix",
           "value": "undetectable.ai",
           "evidence": [
-            "category-ai-!cn:118"
+            "category-ai-!cn:121"
           ]
         }
       ]

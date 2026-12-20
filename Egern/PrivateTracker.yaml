@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 320
+# Updated: 2026/12/21
+# Rule Count: 321
 
 domain_suffix_set:
   - 0dayfiles.net
@@ -113,6 +113,7 @@ domain_suffix_set:
   - iptorrents.com
   - jpopsuki.eu
   - jptv4.us
+  - jptvts.us
   - kamept.com
   - karagarga.in
   - kp.m-team.cc
@@ -165,7 +166,6 @@ domain_suffix_set:
   - pt.521.best
   - pt.525968.xyz
   - pt.agsvpt.cn
-  - pt.aling.de
   - pt.btschool.club
   - pt.daxiangjiao.org
   - pt.eastgame.org
@@ -277,6 +277,7 @@ domain_suffix_set:
   - wintersakura.net
   - world-in-hd.net
   - www.agsvpt.com
+  - www.bit-hdtv.com
   - www.cathode-ray.tube
   - www.colapt.com
   - www.dragonhd.xyz

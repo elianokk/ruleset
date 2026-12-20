@@ -5,7 +5,7 @@
     "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat",
     "sha256": "5432e15b638ea2a1166afe87ffe14deacec2ad221871a1a1aab2594da56bf28b"
   },
-  "v2fly_commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "v2fly_commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
   "scope": "Coverage by exact/suffix. Keyword and regex compared literally. Review only, no auto-merge.",
   "release_changes": {
     "baseline": "202612182203",
@@ -618,12 +618,12 @@
   "comparisons": {
     "CHINA": {
       "upstream": "CN",
-      "local_records": 48073,
+      "local_records": 48076,
       "upstream_records": 108260,
-      "upstream_only": 94937,
+      "upstream_only": 94936,
       "upstream_decisions": {
         "already_in_ads": 71,
-        "review_only": 94687,
+        "review_only": 94686,
         "review_region_conflict": 179
       },
       "local_only": 19105,
@@ -1780,5 +1780,5 @@
     }
   },
   "details": "geosite-differences.tsv.gz",
-  "tsv_sha256": "5ea2ff9bd6f113c89327a197a7592940ebd8a1f29e6c3719fc5bedb4c82733c7"
+  "tsv_sha256": "2ea596355830fc0851cbc66b75f26e61a04ee28c7836d6d8fdf2663343b2ed17"
 }
