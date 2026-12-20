@@ -69,6 +69,15 @@ REGISTRY_FIELDS = {
 }
 
 
+def geosite_provenance_matches(resource, loyalsoldier, build):
+    """Check upstream provenance and same-build digests at their manifest levels."""
+    supplement = resource.get('supplement', {})
+    return (supplement.get('tag') == loyalsoldier.get('tag') and
+            supplement.get('sha256') == loyalsoldier.get('sha256') and
+            resource.get('build_inventory_sha256') == build.get('inventory_sha256') and
+            resource.get('client_artifacts_sha256') == build.get('client_artifacts_sha256'))
+
+
 def verify_current_batch(current):
     """Require every publication report to describe the same build run and inputs."""
     build = current('build-manifest')
@@ -115,11 +124,8 @@ def verify_current_batch(current):
             provenance.get('build_base_sha') != build_base or
             provenance.get('compiler_sha256') != build.get('compiler_sha256')):
         raise ValueError('Quality report provenance does not match the current build')
-    geosite = geo.get('resources', {}).get('GeoSite.dat', {}).get('supplement', {})
-    if (geosite.get('tag') != loyalsoldier.get('tag') or
-            geosite.get('sha256') != loyalsoldier.get('sha256') or
-            geosite.get('build_inventory_sha256') != build.get('inventory_sha256') or
-            geosite.get('client_artifacts_sha256') != build.get('client_artifacts_sha256')):
+    geosite = geo.get('resources', {}).get('GeoSite.dat', {})
+    if not geosite_provenance_matches(geosite, loyalsoldier, build):
         raise ValueError('GeoSite manifest provenance does not match the current release')
     return {'status': 'passed', 'github_run_id': run_id, 'github_run_attempt': attempt,
             'v2fly_commit': sync.get('v2fly', {}).get('commit'),

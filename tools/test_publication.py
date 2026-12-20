@@ -18,6 +18,19 @@ from service_policy import check_migrations, check_route_categories, retire_serv
 
 
 class PublicationTests(unittest.TestCase):
+    def test_geosite_provenance_reads_build_digests_from_resource(self):
+        from publication_changes import geosite_provenance_matches
+        resource = {
+            'supplement': {'tag': '202612192203', 'sha256': 'upstream-sha'},
+            'build_inventory_sha256': 'inventory-sha',
+            'client_artifacts_sha256': 'artifacts-sha',
+        }
+        self.assertTrue(geosite_provenance_matches(
+            resource,
+            {'tag': '202612192203', 'sha256': 'upstream-sha'},
+            {'inventory_sha256': 'inventory-sha', 'client_artifacts_sha256': 'artifacts-sha'},
+        ))
+
     def test_verify_published_attempt_even_after_midnight(self):
         now = dt.datetime(2026, 12, 16, 1, tzinfo=BEIJING)
         marker = dict(status='verified', event='push', run_id='8', attempt='2',
