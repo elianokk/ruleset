@@ -1,26 +1,24 @@
 // Mihomo Profile
 // Author: elianokk
 // Repo: https://github.com/elianokk/ruleset
-// Updated: 2026/12/18
+// Updated: 2026/12/21
 // 如客户端能接管 DNS 设置，请关闭接管 DNS 设置
 
 // 添加自定义域名规则
 // 以下只是备忘，不会生效。实际添加位置：搜索 routing() 内的 const rules = [
 // 将紧接着的 'IP-CIDR6,::/0,REJECT,no-resolve', ...domains, ...addresses, 拆成下面的写法：
 //   'IP-CIDR6,::/0,REJECT,no-resolve',
-//   'DOMAIN-SUFFIX,qq.com,DIRECT',         // qq.com 及子域直连
+//   'DOMAIN-SUFFIX,omniai.cc,DIRECT',         // omniai.cc 及子域直连
 //   'DOMAIN-SUFFIX,example.com,香港节点',     // example.com 及子域走「香港节点」组
 //   'DOMAIN-SUFFIX,example.com,REJECT',       // 上一条所选节点不支持 UDP 时，拒绝该次 UDP
 //   ...domains, ...addresses,
 // 按需添加直连规则或成对的代理规则；换成实际域名，保留引号和行尾逗号
 // rules（连接分流规则）按顺序匹配，自定义规则放在 ...domains（现有域名规则）之前才有优先权
 // DIRECT（直连）无需第二条；代理后的 REJECT（拒绝）防止 UDP 落入其他规则，TCP 仍走上一条指定的组
-// 「香港节点」必须存在；已展开订阅没有香港线路时该组不会生成，远程订阅中的地区组也可能为空
-// 可换成「日本节点」「国际AI」「Google」「兜底策略」等已有组名；实际线路由该组当前选择决定
 //
 // DNS 不用跟着每条规则改：direct-nameserver（直连出口解析用的 DNS）已设为 LOCAL_DNS（223.5.5.5 DoH）
 // nameserver（默认 DNS）是 OVERSEAS（默认 8.8.8.8 DoH），查询经「兜底策略」，不会自动跟随「香港节点」
-// nameserver-policy（按域名选 DNS）优先：15 项例外走 system（系统 DNS），China 走 LOCAL_DNS
+// nameserver-policy（按域名选 DNS）优先：15 项例外走 system（系统 DNS），LAN 和 China 走 LOCAL_DNS
 // 其余直连域名用 direct-nameserver；其余代理域名用 nameserver，经「兜底策略」查询
 // DOMAIN-SUFFIX 匹配根域和所有子域；DOMAIN 只匹配完整域名；DOMAIN-KEYWORD 匹配域名中的关键词
 
@@ -34,6 +32,23 @@ const SNIFF = true;              // 嗅探并用识别出的域名覆盖目标
 const MIXED_PORT = 7890;
 const UPDATE = 86400;            // 订阅和规则共用更新周期，单位为秒
 
+// 过滤订阅里的提示信息，不过滤正常节点名中的宽泛词
+const NODE_NOISE_BODY = [
+  '剩余流量', '流量剩余', '距离下次重置', '下次重置', '到期时间', '套餐到期',
+  '流量重置', '已用', '过期', '余额', '官网', '官方网站', '客服', '网站', '网址',
+  '订阅更新', '工单', '邮箱', '联系', '通知', '说明', '教程', '优惠', '福利', '邀请',
+  'expire', 'traffic', 'reset', 'subscription'
+].join('|');
+const NODE_NOISE = '(?i)(?:' + NODE_NOISE_BODY + ')';
+const NODE_NOISE_RE = new RegExp(NODE_NOISE_BODY, 'iu');
+const mergeNoiseFilter = filter => {
+  if (!filter) return NODE_NOISE;
+  return String(filter) + '`' + NODE_NOISE;
+};
+const mergeExcludeType = value => [...new Set([
+  ...(String(value || '').split('|').filter(Boolean)), ...EXCLUDE_TYPES
+])].join('|');
+
 // 图标和规则共用仓库地址。只有 Ads 使用独立来源
 const ROOT = 'https://raw.githubusercontent.com/elianokk/ruleset/main/';
 const ADS_URL = 'https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules-mihomo.mrs';
@@ -45,12 +60,12 @@ const ruleURL = id => id === 'Ads' ? ADS_URL : ROOT + 'Mihomo/' + encodeURICompo
 // SERVICES 决定策略组面板顺序。每行依次为组名、图标、域名名单、可选的 IP 名单
 const SERVICES = [
   ["国际AI",     "ChatGPT",        "AI Intl",        "AI Intl-IP"],
-  ["APNs",        "Push",           "APNs",           "APNs-IP"],
   ["Apple",      "Apple",          "Apple",          "Apple-IP"],
   ["Google",     "Google",         "Google",         "Google-IP"],
   ["国际媒体",   "YouTube",        "Media Intl"],
   ["海外社交",   "Facebook",       "Social Intl",    "Social Intl-IP"],
   ["国际支付",   "PayPal",         "Payments Intl",  "Payments Intl-IP"],
+  ["国际电商",   "Shopee",          "E-commerce"],
   ["海外游戏",   "Game",           "Games Intl"],
   ["加密货币",   "Bitcoin",        "Crypto"],
   ["国际银行",   "Google Wallet",  "Banks"],
@@ -61,13 +76,20 @@ const SERVICES = [
 
 // 地区按 REGIONS 的定义顺序显示；不按策略组单独排序
 
-// PRIORITY 单独决定规则匹配顺序，拦截优先
+// 分流规则顺序：拦截优先，其余业务组自动跟随 SERVICES 的顺序
 const PRIORITY = [
-  'pcdn', 'Privacy', 'Ads', 'China', '国际AI', 'APNs', '国际银行',
-  '加密货币', '国际支付', '海外游戏', '海外社交', '国际媒体', 'Apple', 'Google'
+  'pcdn', 'Privacy', 'Ads', 'China',
+  ...SERVICES.map(([name]) => name).filter(name => !['Ads', 'Privacy', 'pcdn'].includes(name))
 ];
 const OTHER = '兜底策略', STOP = 'REJECT', DIRECT = 'DIRECT';
 const binary = name => ['Ads', 'Privacy', 'pcdn'].includes(name);
+const NODE_PREFIX = '线路 · ';
+const NODE_TYPES = [
+  'direct', 'reject', 'reject-drop', 'rejectdrop', 'compatible', 'pass', 'passrule',
+  'rematch', 'dns', 'tailscale', 'zerotier', 'easytier'
+];
+const NODE_TYPE_SET = new Set(NODE_TYPES);
+const EXCLUDE_TYPES = ['direct', 'reject', 'dns', 'rematch', 'tailscale', 'zerotier', 'easytier'];
 
 // DNS
 // 前七项匹配根域和一层子域，id6.me 仅匹配自身。它们只改变 DNS 出口，不改变连接分流
@@ -81,14 +103,43 @@ EXCEPTIONS.push('id6.me');
 // 联网检测、QQ 登录和校时只排除 Fake-IP
 const REAL_IP = [
   '+.msftconnecttest.com', '+.msftncsi.com', 'localhost.ptlogin2.qq.com',
-  '+.pool.ntp.org', 'time.apple.com', 'time.windows.com'
+  '+.pool.ntp.org', 'time.apple.com', 'time.windows.com',
+  '+.lan', '+.local', '+.home.arpa'
 ];
 
 function dnsPolicy(useSystem) {
   const policy = {};
   for (const host of EXCEPTIONS) policy[host] = [useSystem ? 'system' : LOCAL_DNS];
+  policy['rule-set:LAN'] = [LOCAL_DNS];
   policy['rule-set:China'] = [LOCAL_DNS];
   return policy;
+}
+
+function normalizeNodes(rawNodes) {
+  const nodes = [], renameMap = new Map(), used = new Set();
+  let filtered = 0;
+  for (const raw of rawNodes) {
+    if (!raw || typeof raw !== 'object') {
+      filtered++;
+      continue;
+    }
+    const original = String(raw.name || '').trim();
+    if (!original || NODE_NOISE_RE.test(original) || NODE_TYPE_SET.has(String(raw.type || '').toLowerCase())) {
+      filtered++;
+      continue;
+    }
+    const base = NODE_PREFIX + original.replace(/^线路 · /, '').replace(/[\u0000-\u001f\u007f]/g, ' ');
+    let name = base, index = 2;
+    while (used.has(name)) name = base + ' (' + index++ + ')';
+    used.add(name);
+    if (!renameMap.has(original)) renameMap.set(original, name);
+    nodes.push({ ...raw, name, 'ip-version': 'ipv4' });
+  }
+  for (const node of nodes) {
+    const dialer = node['dialer-proxy'];
+    if (typeof dialer === 'string' && renameMap.has(dialer)) node['dialer-proxy'] = renameMap.get(dialer);
+  }
+  return { nodes, renameMap, filtered };
 }
 
 // 配置入口
@@ -96,38 +147,55 @@ function dnsPolicy(useSystem) {
 function main(config) {
   const source = Array.isArray(config) ? { proxies: config } : config;
   if (!source || typeof source !== 'object') throw new Error('覆写输入必须是订阅配置对象');
-  const nodes = source.proxies || [];
+  const rawNodes = source.proxies || [];
   const providers = source['proxy-providers'] || {};
-  if (!Array.isArray(nodes) || typeof providers !== 'object' || Array.isArray(providers)) {
+  if (!Array.isArray(rawNodes) || typeof providers !== 'object' || Array.isArray(providers)) {
     throw new Error('订阅格式不正确：proxies 应为数组，proxy-providers 应为对象');
   }
   const names = Object.keys(providers);
-  if (!nodes.length && !names.length) throw new Error('覆写输入没有节点：proxies=0，proxy-providers=0，请检查订阅和覆写顺序');
+  const { nodes, renameMap, filtered } = normalizeNodes(rawNodes);
+  if (!nodes.length && !names.length) {
+    throw new Error('覆写输入没有可用节点：proxies=' + rawNodes.length + '，过滤提示节点=' + filtered + '，proxy-providers=' + names.length);
+  }
   const profile = makeProfile(nodes, names);
   if (names.length) {
     profile['proxy-providers'] = Object.fromEntries(Object.entries(providers).map(([name, provider]) => [name, {
       ...provider,
+      override: {
+        ...(provider.override || {}),
+        'additional-prefix': NODE_PREFIX,
+        'ip-version': 'ipv4'
+      },
+      'exclude-filter': mergeNoiseFilter(provider['exclude-filter']),
+      'exclude-type': mergeExcludeType(provider['exclude-type']),
       // 未指定集合下载出口时用直连启动，已有的下载出口照常保留
       proxy: provider.proxy || DIRECT,
       'health-check': { ...(provider['health-check'] || {}), enable: false }
     }]));
   }
-  keepDependencies(source, profile);
-  if (typeof console !== 'undefined') console.log('[Mihomo Profile] 保留订阅节点=' + nodes.length + '，节点集合=' + names.length);
+  keepDependencies(source, profile, renameMap);
+  if (typeof console !== 'undefined') console.log('[Mihomo Profile] 保留订阅节点=' + nodes.length + '，过滤提示节点=' + filtered + '，节点集合=' + names.length);
   return profile;
 }
 
 // 链式节点、集合下载如引用原订阅的手选组，保留必要的依赖组并隐藏
-function keepDependencies(source, profile) {
+function keepDependencies(source, profile, renameMap = new Map()) {
   const originals = new Map((source['proxy-groups'] || []).map(group => [group.name, group]));
   const groups = profile['proxy-groups'];
-  const used = new Set(groups.map(group => group.name));
+  const groupNames = new Set(groups.map(group => group.name));
+  const nodeNames = new Set((profile.proxies || []).map(node => node.name));
+  const builtins = new Set([DIRECT, STOP, 'COMPATIBLE']);
+  const resolve = name => renameMap.get(name) || name;
   function keep(name) {
-    if (used.has(name) || !originals.has(name)) return;
-    used.add(name);
-    const group = { ...originals.get(name), hidden: true };
+    if (!name || groupNames.has(name) || !originals.has(name)) return;
+    const sourceGroup = originals.get(name);
+    const group = { ...sourceGroup, hidden: true };
+    group.proxies = (sourceGroup.proxies || [])
+      .map(resolve)
+      .filter(ref => builtins.has(ref) || nodeNames.has(ref) || groupNames.has(ref) || originals.has(ref));
     groups.push(group);
-    for (const name of group.proxies || []) keep(name);
+    groupNames.add(name);
+    for (const ref of group.proxies) keep(ref);
   }
   for (const node of source.proxies || []) keep(node['dialer-proxy']);
   for (const provider of Object.values(source['proxy-providers'] || {})) {
@@ -144,10 +212,12 @@ function makeProfile(nodes, providerNames = []) {
     mode: 'rule', ipv6: false, 'log-level': LOG,
     'mixed-port': MIXED_PORT, 'allow-lan': false, 'bind-address': '127.0.0.1',
     'find-process-mode': 'off', 'tcp-concurrent': true,
+    'keep-alive-idle': 300, 'keep-alive-interval': 75, 'disable-keep-alive': false,
     profile: { 'store-selected': true, 'store-fake-ip': true },
     tun: {
       enable: true, stack: STACK, 'auto-route': true, 'auto-detect-interface': true,
       'strict-route': true, 'disable-icmp-forwarding': true,
+      'dns-mode': 'hijack',
       'dns-hijack': ['any:53', 'tcp://any:53']  // 仅接管进入隧道的普通 DNS
     },
     sniffer: {
@@ -175,7 +245,12 @@ function makeProfile(nodes, providerNames = []) {
 // 分流规则
 function routing() {
   const providers = {}, domains = [], addresses = [];
-  const download = { type: 'http', interval: UPDATE, proxy: OTHER };
+  const download = { type: 'http', interval: UPDATE, proxy: DIRECT };
+  for (const [id, target] of [['LAN', DIRECT], ['LAN-IP', DIRECT]]) {
+    const ip = id.endsWith('-IP');
+    providers[id] = { ...download, behavior: ip ? 'ipcidr' : 'domain', format: 'mrs', url: ruleURL(id) };
+    (ip ? addresses : domains).push('RULE-SET,' + id + ',' + target + (ip ? ',no-resolve' : ''));
+  }
   for (const group of PRIORITY) {
     const china = group === 'China';
     const ids = china ? ['China', 'China-IP'] : SERVICES.find(row => row[0] === group).slice(2);
@@ -206,7 +281,7 @@ function routing() {
 }
 
 // 手选组
-// 国际AI、APNs 等是策略组：各自选择地区手选组；地区手选组选择线路，同一地区组由引用它的策略组共用
+// 国际AI、Apple 等是策略组：各自选择地区手选组；地区手选组选择线路，同一地区组由引用它的策略组共用
 function makeGroups(nodes, providerNames) {
   const remote = providerNames.length > 0;
   const group = (name, key, options) => ({
@@ -224,7 +299,10 @@ function makeGroups(nodes, providerNames) {
   const regions = [];
   for (const row of REGIONS) {
     const [name, key] = row;
-    if (remote) regions.push(group(name, key, { proxies: buckets.get(name), use: providerNames, filter: '(?i)' + areaPattern(row) }));
+    if (remote) regions.push(group(name, key, {
+      proxies: buckets.get(name), use: providerNames, filter: '(?i)' + areaPattern(row),
+      'exclude-filter': NODE_NOISE
+    }));
     else if (buckets.get(name).length) regions.push(group(name, key, { proxies: buckets.get(name) }));
   }
   const names = regions.map(g => g.name);
@@ -237,17 +315,17 @@ function makeGroups(nodes, providerNames) {
       continue;
     }
     const proxies = choices.slice();
-    if (name === 'Apple' || name === 'APNs') proxies.push(DIRECT);
+    if (name === 'Apple') proxies.push(DIRECT);
     apps.push(group(name, key, { proxies, 'default-selected': first || choices[0] }));
   }
 
   // 所有具体线路均保留在兜底，无法识别地区的线路也可手选
-  const fallback = { proxies: [...names, ...nodes.map(node => node.name)] };
-  if (nodes.length) fallback['default-selected'] = nodes[0].name;
+  const fallback = { proxies: [STOP, ...names, ...nodes.map(node => node.name)], 'default-selected': STOP };
   if (remote) {
     fallback.use = providerNames;
-    // 两段正则用于排序：具体线路在前，地区在后；第二段保留所有候选
-    fallback.filter = '^(?!(?:' + names.join('|') + ')$).*' + String.fromCharCode(96) + '.*';
+    // 远程订阅线路由统一前缀识别，提示信息由 exclude-filter 排除
+    fallback.filter = '^线路 · .+';
+    fallback['exclude-filter'] = NODE_NOISE;
   }
   return [...apps, group(OTHER, 'Locator', fallback), ...regions, ...blocks,
     group('GLOBAL', 'Rules', { hidden: true, proxies: [STOP] })];
