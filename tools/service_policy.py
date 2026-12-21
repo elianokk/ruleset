@@ -235,6 +235,17 @@ def check_migrations(changes, current, records, *, suffix='.canonical.txt', prev
                     and withdrawal.get('impact', '').strip()
                     and current.get(change['file']) and entry['kind'] == 'suffix'):
                 continue
+            # A renamed subscription has no current file under its old name.
+            # Allow an explicit, evidence-backed retirement for a removed old
+            # fact only when the migration names a live replacement file.
+            replacement = withdrawal.get('replacement') if withdrawal else None
+            if (withdrawal and withdrawal.get('action') == 'retire'
+                    and withdrawal.get('source_removed') is True
+                    and replacement and current.get(replacement + suffix)
+                    and withdrawal.get('reason', '').strip()
+                    and valid_retirement_evidence(withdrawal.get('evidence'))
+                    and withdrawal.get('impact', '').strip()):
+                continue
             destination = policy.get('moves', {}).get(key)
             if not policy.get('reason', '').strip() or not destination or destination == source or not _current_covers(entry['kind'], entry['value'], current.get(destination + suffix, set())):
                 missing.append(entry)

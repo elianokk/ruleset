@@ -1,9 +1,0 @@
-# Author: elianokk
-# Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 4
-
-DOMAIN-SUFFIX,weixin.com
-DOMAIN-SUFFIX,weixin.qq.com
-DOMAIN-SUFFIX,weixin110.qq.com
-DOMAIN-SUFFIX,weixinbridge.com

@@ -619,7 +619,7 @@
   "comparisons": {
     "CHINA": {
       "upstream": "CN",
-      "local_records": 48076,
+      "local_records": 48081,
       "upstream_records": 108167,
       "upstream_only": 94843,
       "upstream_decisions": {
@@ -627,9 +627,9 @@
         "review_only": 94594,
         "review_region_conflict": 178
       },
-      "local_only": 19105,
+      "local_only": 19109,
       "local_decisions": {
-        "retain_local": 19105
+        "retain_local": 19109
       }
     },
     "ADS": {
@@ -1781,5 +1781,5 @@
     }
   },
   "details": "geosite-differences.tsv.gz",
-  "tsv_sha256": "1421ed84b6373ca5460a5a64e9466391d663bef2af1876cd471cf0ad2265c76f"
+  "tsv_sha256": "b85dbabe16cccc5e305a206a74f8ad2640778e4da8b927b7f354a32670647fb1"
 }

@@ -1,9 +1,0 @@
-# Author: elianokk
-# Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 4
-
-host-suffix,weixin.com,direct
-host-suffix,weixin.qq.com,direct
-host-suffix,weixin110.qq.com,direct
-host-suffix,weixinbridge.com,direct

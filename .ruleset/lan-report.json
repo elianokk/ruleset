@@ -1,0 +1,10 @@
+{
+  "source": ".ruleset/lan.txt",
+  "sha256": "64e51aa8d7fba9566f74b6c6c9014046c2d520be8e9427ddb27ecc042f4b4db0",
+  "upstream_private_used": false,
+  "exact": 9,
+  "suffix": 115,
+  "ip_cidr": 18,
+  "ip_cidr4": 14,
+  "ip_cidr6": 4
+}

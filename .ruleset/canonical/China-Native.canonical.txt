@@ -18,12 +18,14 @@ DOMAIN,hunyuan.ap-shanghai.tencentcloudapi.com
 DOMAIN,hunyuan.ap-shenzhen-fsi.tencentcloudapi.com
 DOMAIN,hunyuan.tencentcloudapi.com
 DOMAIN,izattime.qcomgeo2.com
+DOMAIN,l.lswld.com
 DOMAIN,qianfan.baidubce.com
 DOMAIN,status.alibabacloud.com
 DOMAIN,storage.moegirl.org.cn
 DOMAIN,time.amazonaws.cn
 DOMAIN,time.izatcloud.net
 DOMAIN,time.xtracloud.net
+DOMAIN,wechatpay.com
 DOMAIN,xtratime.qcomgeo2.com
 DOMAIN,zchat.z.ai
 DOMAIN-SUFFIX,0033.cn

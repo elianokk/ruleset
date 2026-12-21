@@ -64,10 +64,25 @@ if classification_path.exists() and manifest_path.exists() and dispositions_path
     region_exceptions=report.get('source_region_exceptions',[])
     assert len([r for r in region_exceptions if r.get('value') not in {'qq.com','weibo.com'}])==4
     assert {'qq.com','weibo.com'} <= {r['value'] for r in region_exceptions}
-    for name,host in [('QQ','qq.com'),('Tencent','qq.com'),('Weixin','weixin.qq.com'),
+    for name,host in [('QQ','qq.com'),('Tencent','qq.com'),
                       ('Weibo','weibo.com'),('Sina','weibo.com')]:
         rules=(repo/'.ruleset'/'canonical'/(name+'.canonical.txt')).read_text(encoding='utf-8').splitlines()
         assert 'DOMAIN-SUFFIX,'+host in rules, (name,host)
+    wechat = (repo/'.ruleset'/'canonical'/'WeChat.canonical.txt').read_text(encoding='utf-8').splitlines()
+    assert {
+        'DOMAIN-SUFFIX,wechat.com',
+        'DOMAIN-SUFFIX,weixin.com',
+        'DOMAIN,weixin.qq.com',
+        'DOMAIN,api.weixin.qq.com',
+        'DOMAIN,mp.weixin.qq.com',
+        'DOMAIN,open.weixin.qq.com',
+        'DOMAIN,api.mch.weixin.qq.com',
+        'DOMAIN,api2.mch.weixin.qq.com',
+        'DOMAIN,pay.weixin.qq.com',
+        'DOMAIN-SUFFIX,wechatpay.cn',
+    } <= set(wechat)
+    assert 'DOMAIN-SUFFIX,weixinbridge.com' not in wechat
+    assert 'DOMAIN-SUFFIX,weixin110.qq.com' not in wechat
     for name in ('Qwen Intl','Alibaba Model Studio Intl','Kimi Intl','Z.ai','MiniMax Intl',
                  'Tencent Hunyuan Intl','BytePlus ModelArk','Baidu Qianfan Intl','StepFun Intl','Kling AI Intl'):
         assert by_name[name]['domain_rules'] and 'AI Intl' in by_name[name]['categories'], name

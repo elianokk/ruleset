@@ -26,7 +26,7 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
 | Google | 1,225 | Android、Blogspot、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Registry、Google Scholar、Google Search、Google Trust Services、Kaggle、Open Source Insights、Polymer、V8、YouTube、YouTube Music | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Google.yaml) | 2026/12/20 |
-| Apple | 1,467 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple.yaml) | 2026/12/19 |
+| Apple | 1,467 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、Game Center、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple.yaml) | 2026/12/19 |
 | Amazon | 243 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch、Whole Foods Market | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Amazon.yaml) | 2026/12/20 |
 | Microsoft | 834 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Push Notifications、Windows Update CN、Xbox | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Microsoft.yaml) | 2026/12/20 |
 | Meta | 551 | Facebook、Facebook Dev、Instagram、Meta AI、Oculus、Threads、WhatsApp | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Meta.yaml) | 2026/12/20 |
@@ -136,16 +136,17 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 53,518 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China.yaml) | 2026/12/21 |
-| China-Native | 53,042 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China-Native.yaml) | 2026/12/21 |
-| Foreign Direct | 478 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Foreign%20Direct.yaml) | 2026/12/20 |
+| China | 53,576 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China.yaml) | 2026/12/21 |
+| China-Native | 53,096 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China-Native.yaml) | 2026/12/21 |
+| Foreign Direct | 482 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Foreign%20Direct.yaml) | 2026/12/21 |
 
 ## 可选网络分流
 
-PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
+LAN、PrivateTracker 和 STUN 可分别指定线路，均不在 Privacy 中。
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
+| LAN | 142 | 局域网、私网和保留地址，按域名及 IP/CIDR 匹配 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/LAN.yaml) | 2026/12/21 |
 | PrivateTracker | 321 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/PrivateTracker.yaml) | 2026/12/21 |
 | STUN | 359 | 帮助语音、视频和联机应用检查连接，按域名匹配 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/STUN.yaml) | 2026/12/13 |
 
@@ -274,10 +275,10 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | APKMirror | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/APKMirror.yaml) | 2026/12/13 |
 | APKPure | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/APKPure.yaml) | 2026/12/13 |
 | APNs | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/APNs.yaml) | 2026/12/13 |
-| App Store | 18 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/App%20Store.yaml) | 2026/12/13 |
+| App Store | 22 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/App%20Store.yaml) | 2026/12/21 |
 | Apple Account | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20Account.yaml) | 2026/12/15 |
 | Apple CDN CN | 36 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20CDN%20CN.yaml) | 2026/12/20 |
-| Apple CN | 129 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20CN.yaml) | 2026/12/20 |
+| Apple CN | 133 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20CN.yaml) | 2026/12/21 |
 | Apple Developer | 33 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20Developer.yaml) | 2026/12/13 |
 | Apple Intelligence | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20Intelligence.yaml) | 2026/12/11 |
 | Apple Maps | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Apple%20Maps.yaml) | 2026/12/13 |
@@ -701,6 +702,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Fusion Bank HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Fusion%20Bank%20HK.yaml) | 2026/12/11 |
 | Futu | 20 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Futu.yaml) | 2026/12/13 |
 | Gaijin | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Gaijin.yaml) | 2026/12/11 |
+| Game Center | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Game%20Center.yaml) | 2026/12/21 |
 | gamersky | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/gamersky.yaml) | 2026/12/11 |
 | Gamesplanet | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Gamesplanet.yaml) | 2026/12/11 |
 | GameSpot | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/GameSpot.yaml) | 2026/12/14 |
@@ -1457,7 +1459,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Telekom | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Telekom.yaml) | 2026/12/13 |
 | Temp Mail | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Temp%20Mail.yaml) | 2026/12/13 |
 | Temu | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Temu.yaml) | 2026/12/21 |
-| Tencent | 545 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tencent.yaml) | 2026/12/20 |
+| Tencent | 600 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tencent.yaml) | 2026/12/21 |
 | Tencent Cloud | 286 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tencent%20Cloud.yaml) | 2026/12/20 |
 | Tencent Cloud Intl | 63 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tencent%20Cloud%20Intl.yaml) | 2026/12/20 |
 | Tencent Games | 84 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Tencent%20Games.yaml) | 2026/12/20 |
@@ -1615,12 +1617,12 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Webflow | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Webflow.yaml) | 2026/12/13 |
 | Webnovel | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Webnovel.yaml) | 2026/12/11 |
 | Webull | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Webull.yaml) | 2026/12/13 |
+| WeChat | 99 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/WeChat.yaml) | 2026/12/21 |
 | Weibo | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Weibo.yaml) | 2026/12/19 |
 | Weibo CDN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Weibo%20CDN.yaml) | 2026/12/19 |
 | Weibo Intl | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Weibo%20Intl.yaml) | 2026/12/11 |
 | Weights and Biases | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Weights%20and%20Biases.yaml) | 2026/12/14 |
 | weiphone | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/weiphone.yaml) | 2026/12/11 |
-| Weixin | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Weixin.yaml) | 2026/12/20 |
 | WeLab Bank HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/WeLab%20Bank%20HK.yaml) | 2026/12/11 |
 | Wells Fargo US | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Wells%20Fargo%20US.yaml) | 2026/12/11 |
 | wenshushu | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/wenshushu.yaml) | 2026/12/11 |

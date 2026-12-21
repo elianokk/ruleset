@@ -406,6 +406,1656 @@
         "https://www.didiglobal.com/"
       ],
       "reason": "用户将 didiglobal.com 列为滴滴全球业务域名；固定上游快照标记为 @!cn。将其纳入 DiDi 总包及 Foreign Direct/China 汇总，避免进入 China-Native。国内运营商下的直连可达性仍需用户网络实测。"
+    },
+    {
+      "id": "service-wechat-weixin-api",
+      "kind": "domain",
+      "match": "exact",
+      "value": "api.weixin.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://developers.weixin.qq.com/doc/offiaccount/Basic_Information/Access_Overview.html",
+        "https://developers.weixin.qq.com/miniprogram/dev/framework/ability/network.html"
+      ],
+      "reason": "微信官方开发文档使用 api.weixin.qq.com 作为公众号与小程序 API 入口；按精确主机加入合并后的 WeChat 规则，并由 WeChat 成员关系同步到 Tencent、China-Native 和 China。"
+    },
+    {
+      "id": "service-wechat-weixin-root",
+      "kind": "domain",
+      "match": "exact",
+      "value": "weixin.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://weixin.qq.com/",
+        "https://www.tencent.com/products/weixin-wechat/"
+      ],
+      "reason": "weixin.qq.com 是微信官方产品入口；使用精确匹配，避免把同一父域下明确属于 Ads 或 HTTPDNS 的子域名带入普通 WeChat。"
+    },
+    {
+      "id": "service-wechat-weixin-mp",
+      "kind": "domain",
+      "match": "exact",
+      "value": "mp.weixin.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://developers.weixin.qq.com/doc/offiaccount/Basic_Information/Access_Overview.html",
+        "https://weixin.qq.com/"
+      ],
+      "reason": "mp.weixin.qq.com 是微信公众平台官方入口；只加入精确主机，避免把任意 qq.com 子域名扩展为 WeChat。"
+    },
+    {
+      "id": "service-wechat-weixin-open",
+      "kind": "domain",
+      "match": "exact",
+      "value": "open.weixin.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://developers.weixin.qq.com/doc/oplatform/Third-party_Platforms/Third_party_platform_api_overview.html",
+        "https://weixin.qq.com/"
+      ],
+      "reason": "open.weixin.qq.com 是微信开放平台官方入口；按精确主机纳入 WeChat。"
+    },
+    {
+      "id": "service-wechat-pay-api-mch",
+      "kind": "domain",
+      "match": "exact",
+      "value": "api.mch.weixin.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/"
+      ],
+      "reason": "微信支付官方文档对应的商户 API 主机；品牌总规则包含支付服务，但不把它当作公共 DNS、广告或 PCDN。"
+    },
+    {
+      "id": "service-wechat-pay-api2-mch",
+      "kind": "domain",
+      "match": "exact",
+      "value": "api2.mch.weixin.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/"
+      ],
+      "reason": "微信支付官方文档使用的兼容商户 API 主机；保留为精确 WeChat 规则。"
+    },
+    {
+      "id": "service-wechat-pay-web",
+      "kind": "domain",
+      "match": "exact",
+      "value": "pay.weixin.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/"
+      ],
+      "reason": "微信支付官方支付服务入口；按精确主机纳入 WeChat 品牌总规则。"
+    },
+    {
+      "id": "service-wechat-pay-root",
+      "kind": "domain",
+      "match": "suffix",
+      "value": "wechatpay.cn",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/",
+        "https://github.com/v2fly/domain-list-community/blob/091604b5a3d20aa5793bbb8fc92033f9c9f59208/data/tencent#L47"
+      ],
+      "reason": "wechatpay.cn 是腾讯锁定上游中的微信支付根域，并由微信支付官方站点确认产品归属；纳入 WeChat，同时保留 Tencent、China-Native 和 China 的命中。"
+    },
+    {
+      "id": "service-wechat-pay-global-root",
+      "kind": "domain",
+      "match": "exact",
+      "value": "wechatpay.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://wechatpay.com/",
+        "https://www.51miit.com/details/0954d95588a770a53b6a57c88a345093/"
+      ],
+      "reason": "微信支付官方品牌入口；备案信息将 wechatpay.com 标为微信支付，纳入 WeChat 品牌总规则。"
+    },
+    {
+      "id": "service-wechat-pay-tenpay",
+      "kind": "domain",
+      "match": "suffix",
+      "value": "tenpay.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html",
+        "https://tenpay.com/"
+      ],
+      "reason": "微信支付官方网络白名单明确要求 *.tenpay.com；纳入 WeChat 支付依赖，同时保留 Tencent 总规则命中。"
+    },
+    {
+      "id": "service-wechat-pay-log",
+      "kind": "domain",
+      "match": "exact",
+      "value": "log.weixin.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信支付官方网络白名单列出的微信服务主机；保留为精确 WeChat 支付入口。"
+    },
+    {
+      "id": "service-wechat-pay-payapp",
+      "kind": "domain",
+      "match": "exact",
+      "value": "payapp.weixin.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信支付官方网络白名单列出的支付应用主机；按精确主机加入 WeChat。"
+    },
+    {
+      "id": "service-wechat-open-long",
+      "kind": "domain",
+      "match": "exact",
+      "value": "long.open.weixin.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信官方网络白名单列出的开放平台长连接主机；按精确主机加入 WeChat。"
+    },
+    {
+      "id": "service-wechat-open-lp",
+      "kind": "domain",
+      "match": "exact",
+      "value": "lp.open.weixin.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信官方网络白名单列出的开放平台入口；按精确主机加入 WeChat。"
+    },
+    {
+      "id": "service-wechat-pay-ilinklong",
+      "kind": "domain",
+      "match": "exact",
+      "value": "ilinklong.pay.weixin.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信支付官方网络白名单列出的 ilink 长连接主机；按精确主机加入 WeChat。"
+    },
+    {
+      "id": "service-wechat-pay-res",
+      "kind": "domain",
+      "match": "exact",
+      "value": "res.pay.weixin.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信支付官方网络白名单列出的支付资源主机；按精确主机加入 WeChat。"
+    },
+    {
+      "id": "service-wechat-iot-wxpay",
+      "kind": "domain",
+      "match": "exact",
+      "value": "wxpay.iot-tencent.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信支付官方网络白名单列出的专用 IoT 支付主机；只收录精确主机，不放行整个共享 iot-tencent.com。"
+    },
+    {
+      "id": "service-wechat-iot-aeshort",
+      "kind": "domain",
+      "match": "exact",
+      "value": "aeshort.iot-tencent.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信支付官方网络白名单列出的专用 IoT 短连接主机；只收录精确主机。"
+    },
+    {
+      "id": "service-wechat-iot-aelong",
+      "kind": "domain",
+      "match": "exact",
+      "value": "aelong.iot-tencent.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信支付官方网络白名单列出的专用 IoT 长连接主机；只收录精确主机。"
+    },
+    {
+      "id": "service-wechat-iot-aedns",
+      "kind": "domain",
+      "match": "exact",
+      "value": "aedns.iot-tencent.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信支付官方网络白名单列出的专用 IoT DNS 相关主机；只收录精确主机，不影响独立 HTTPDNS 分类。"
+    },
+    {
+      "id": "service-wechat-official-longcloud-weixin-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "longcloud.weixin.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-shortcloud-weixin-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "shortcloud.weixin.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-vectorsdk-map-qq-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "vectorsdk.map.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-tencentmap-wechat-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "tencentmap.wechat.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-lbs-map-qq-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "lbs.map.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-ue-indoorloc-map-qq-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "ue.indoorloc.map.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-apis-map-qq-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "apis.map.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-cc-map-qq-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "cc.map.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-rttgps-map-qq-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "rttgps.map.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-nlp-map-qq-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "nlp.map.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-restlbs-map-qq-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "restlbs.map.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-lbs-gtimg-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "lbs.gtimg.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-indoorroad-map-qq-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "indoorroad.map.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-yun-hl-3g-qq-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "yun-hl.3g.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-up-hl-3g-qq-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "up-hl.3g.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-lbs-map-iot-wechatpay-cn",
+      "kind": "domain",
+      "match": "exact",
+      "value": "lbs.map.iot.wechatpay.cn",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-aiwx-html5-qq-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "aiwx.html5.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-api-pr-weixin-qq-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "api.pr.weixin.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-mmbiz-qpic-cn",
+      "kind": "domain",
+      "match": "exact",
+      "value": "mmbiz.qpic.cn",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-act-weixin-qq-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "act.weixin.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-wx-gtimg-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "wx.gtimg.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-wx-qlogo-cn",
+      "kind": "domain",
+      "match": "exact",
+      "value": "wx.qlogo.cn",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-wxpay-qpic-cn",
+      "kind": "domain",
+      "match": "exact",
+      "value": "wxpay.qpic.cn",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "service-wechat-official-gtimg-wechatpay-cn",
+      "kind": "domain",
+      "match": "exact",
+      "value": "gtimg.wechatpay.cn",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Pay network whitelist names this host as a required WeChat/Weixin service endpoint. Keep only the exact host so shared Tencent parents, Ads, Privacy and HTTPDNS remain independent."
+    },
+    {
+      "id": "ip-wechat-facepay-109.244.148.15-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "109.244.148.15/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-175.24.208.31-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "175.24.208.31/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-121.51.58.140-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "121.51.58.140/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-121.51.50.151-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "121.51.50.151/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-121.51.58.150-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "121.51.58.150/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-175.24.209.113-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "175.24.209.113/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-101.91.34.241-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "101.91.34.241/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-101.227.162.154-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "101.227.162.154/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-120.204.0.142-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "120.204.0.142/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-120.204.10.116-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "120.204.10.116/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-140.207.119.143-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "140.207.119.143/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-180.163.15.172-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "180.163.15.172/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-182.254.78.167-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "182.254.78.167/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-182.254.92.144-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "182.254.92.144/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-203.205.234.42-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "203.205.234.42/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-101.227.162.142-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "101.227.162.142/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-101.227.162.146-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "101.227.162.146/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-101.91.5.198-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "101.91.5.198/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-183.3.224.140-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "183.3.224.140/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "ip-wechat-facepay-2402-4e00-8020-101--2-15b-128",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "2402:4e00:8020:101::2:15b/128",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "The official WeChat Face Pay network document lists this bounded service destination. It is published as a WeChat payment endpoint, not as the Tencent ASN or a shared cloud range.",
+      "purpose": "service-destination"
+    },
+    {
+      "id": "service-wechat-official-wxpay-iot-wechatpay-cn",
+      "kind": "domain",
+      "match": "exact",
+      "value": "wxpay.iot.wechatpay.cn",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的微信服务主机。按精确主机加入合并后的 WeChat 规则；共享 Tencent、Ads、PCDN、Privacy 与 HTTPDNS 范围仍按各自独立规则处理。"
+    },
+    {
+      "id": "service-wechat-official-aelong-iot-wechatpay-cn",
+      "kind": "domain",
+      "match": "exact",
+      "value": "aelong.iot.wechatpay.cn",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的微信服务主机。按精确主机加入合并后的 WeChat 规则；共享 Tencent、Ads、PCDN、Privacy 与 HTTPDNS 范围仍按各自独立规则处理。"
+    },
+    {
+      "id": "service-wechat-official-aeshort-iot-wechatpay-cn",
+      "kind": "domain",
+      "match": "exact",
+      "value": "aeshort.iot.wechatpay.cn",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的微信服务主机。按精确主机加入合并后的 WeChat 规则；共享 Tencent、Ads、PCDN、Privacy 与 HTTPDNS 范围仍按各自独立规则处理。"
+    },
+    {
+      "id": "service-wechat-official-res-servicewechat-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "res.servicewechat.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的微信服务主机。按精确主机加入合并后的 WeChat 规则；共享 Tencent、Ads、PCDN、Privacy 与 HTTPDNS 范围仍按各自独立规则处理。"
+    },
+    {
+      "id": "service-wechat-official-analytics-map-qq-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "analytics.map.qq.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的微信服务主机。按精确主机加入合并后的 WeChat 规则；共享 Tencent、Ads、PCDN、Privacy 与 HTTPDNS 范围仍按各自独立规则处理。"
+    },
+    {
+      "id": "service-wechat-official-l-lswld-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "l.lswld.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的微信服务主机。按精确主机加入合并后的 WeChat 规则；共享 Tencent、Ads、PCDN、Privacy 与 HTTPDNS 范围仍按各自独立规则处理。"
+    },
+    {
+      "id": "service-wechat-official-posts-tenpay-com",
+      "kind": "domain",
+      "match": "exact",
+      "value": "posts.tenpay.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的微信服务主机。按精确主机加入合并后的 WeChat 规则；共享 Tencent、Ads、PCDN、Privacy 与 HTTPDNS 范围仍按各自独立规则处理。"
+    },
+    {
+      "id": "service-wechat-official-mmpaypublicbucketlog-40035",
+      "kind": "domain",
+      "match": "exact",
+      "value": "mmpaypublicbucketlog-40035.sh.gfp.tencent-cloud.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的微信服务主机。按精确主机加入合并后的 WeChat 规则；共享 Tencent、Ads、PCDN、Privacy 与 HTTPDNS 范围仍按各自独立规则处理。"
+    },
+    {
+      "id": "service-wechat-official-mmpaypublicbucketpackage-40035",
+      "kind": "domain",
+      "match": "exact",
+      "value": "mmpaypublicbucketpackage-40035.sh.gfp.tencent-cloud.com",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的微信服务主机。按精确主机加入合并后的 WeChat 规则；共享 Tencent、Ads、PCDN、Privacy 与 HTTPDNS 范围仍按各自独立规则处理。"
+    },
+    {
+      "id": "ip-wechat-facepay-2402-4e00-8020-101--259-128",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "2402:4e00:8020:101::259/128",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-2402-4e00-8020-101--25a-128",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "2402:4e00:8020:101::25a/128",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-2408-80f1-31-50--61-128",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "2408:80f1:31:50::61/128",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-2409-8c1e-8fd0-50--45-128",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "2409:8c1e:8fd0:50::45/128",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-240e-e1-a900-50--44-128",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "240e:e1:a900:50::44/128",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-58.247.204.157-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "58.247.204.157/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-221.181.97.254-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "221.181.97.254/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-116.128.171.168-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "116.128.171.168/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-175.27.6.112-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "175.27.6.112/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-175.27.0.253-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "175.27.0.253/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-101.89.47.182-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "101.89.47.182/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-183.194.238.217-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "183.194.238.217/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-58.246.163.67-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "58.246.163.67/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-175.27.0.14-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "175.27.0.14/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-175.27.0.129-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "175.27.0.129/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-81.69.54.164-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "81.69.54.164/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-101.35.76.45-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "101.35.76.45/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-81.69.216.68-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "81.69.216.68/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-124.223.121.10-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "124.223.121.10/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-183.192.199.140-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "183.192.199.140/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-182.254.92.143-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "182.254.92.143/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-140.207.119.144-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "140.207.119.144/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-120.204.0.143-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "120.204.0.143/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-203.205.234.86-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "203.205.234.86/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-223.167.104.141-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "223.167.104.141/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-180.163.25.147-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "180.163.25.147/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-101.227.162.155-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "101.227.162.155/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-182.254.78.165-32",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "182.254.78.165/32",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-2409-8c1e-8fd0-50--1f-128",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "2409:8c1e:8fd0:50::1f/128",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-2402-4e00-8020-2--89-128",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "2402:4e00:8020:2::89/128",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-240e-e1-a900-50--45-128",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "240e:e1:a900:50::45/128",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-2408-80f1-31-50--2c-128",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "2408:80f1:31:50::2c/128",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "ip-wechat-facepay-2402-4e00-8020-2--8a-128",
+      "kind": "ip",
+      "match": "cidr",
+      "value": "2402:4e00:8020:2::8a/128",
+      "action": "approve",
+      "name": "WeChat",
+      "category": "China-Native",
+      "scope": "mainland",
+      "purpose": "service-destination",
+      "reviewed_at": "2026-12-21",
+      "evidence": [
+        "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
+      ],
+      "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
     }
   ]
 }

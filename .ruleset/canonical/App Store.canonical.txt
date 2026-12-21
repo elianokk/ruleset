@@ -1,6 +1,10 @@
 DOMAIN,apps.mzstatic.com
+DOMAIN,bag.itunes.apple.com
+DOMAIN,fpinit.itunes.apple.com
 DOMAIN,iosapps.itunes.apple.com
 DOMAIN,osxapps.itunes.apple.com
+DOMAIN,play.itunes.apple.com
+DOMAIN,sandbox.itunes.apple.com
 DOMAIN-SUFFIX,app-store.wang
 DOMAIN-SUFFIX,appe-store.com
 DOMAIN-SUFFIX,apple-appstore.cn

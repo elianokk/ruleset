@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 129
+# Updated: 2026/12/21
+# Rule Count: 133
 
 host,a1.mzstatic.com,direct
 host,a2.mzstatic.com,direct
@@ -10,6 +10,7 @@ host,a4.mzstatic.com,direct
 host,a5.mzstatic.com,direct
 host,appldnld.apple.com,direct
 host,apps.mzstatic.com,direct
+host,bag.itunes.apple.com,direct
 host,captive.apple.com,direct
 host,cdn-cn.apple-mapkit.com,direct
 host,cdn-cn1.apple-mapkit.com,direct
@@ -23,6 +24,7 @@ host,cn-apple-pay-gateway.apple.com,direct
 host,crl.apple.com,direct
 host,discussionschinese.apple.com,direct
 host,download.developer.apple.com,direct
+host,fpinit.itunes.apple.com,direct
 host,gs-loc-cn.apple.com,direct
 host,gsp10-ssl-cn.ls.apple.com,direct
 host,gsp11-cn.ls.apple.com,direct
@@ -55,12 +57,14 @@ host,ocsp.apple.com,direct
 host,ocsp2.apple.com,direct
 host,oscdn.apple.com,direct
 host,osxapps.itunes.apple.com,direct
+host,play.itunes.apple.com,direct
 host,s.mzstatic.com,direct
 host,s1.mzstatic.com,direct
 host,s2.mzstatic.com,direct
 host,s3.mzstatic.com,direct
 host,s4.mzstatic.com,direct
 host,s5.mzstatic.com,direct
+host,sandbox.itunes.apple.com,direct
 host,swcdn.apple.com,direct
 host,swscan.apple.com,direct
 host,updates.cdn-apple.com,direct

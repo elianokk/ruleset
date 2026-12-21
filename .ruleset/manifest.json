@@ -1119,9 +1119,9 @@
     "categories": [
       "Brand Services"
     ],
-    "exact": 3,
+    "exact": 7,
     "suffix": 15,
-    "domain_rules": 18,
+    "domain_rules": 22,
     "path": "canonical/App Store.canonical.txt",
     "status": "generated"
   },
@@ -1171,9 +1171,9 @@
     "categories": [
       "Foreign Direct"
     ],
-    "exact": 63,
+    "exact": 67,
     "suffix": 61,
-    "domain_rules": 124,
+    "domain_rules": 128,
     "path": "canonical/Apple CN.canonical.txt",
     "status": "generated"
   },
@@ -3003,9 +3003,9 @@
       "Domestic aggregate",
       "Foreign Direct"
     ],
-    "exact": 130,
+    "exact": 136,
     "suffix": 8379,
-    "domain_rules": 8509,
+    "domain_rules": 8515,
     "path": "canonical/China.canonical.txt",
     "status": "generated"
   },
@@ -3081,9 +3081,9 @@
       "China-Native",
       "Domestic aggregate"
     ],
-    "exact": 28,
+    "exact": 30,
     "suffix": 8011,
-    "domain_rules": 8039,
+    "domain_rules": 8041,
     "path": "canonical/China-Native.canonical.txt",
     "status": "generated"
   },
@@ -5344,9 +5344,9 @@
       "Domestic aggregate",
       "Foreign Direct"
     ],
-    "exact": 103,
+    "exact": 107,
     "suffix": 371,
-    "domain_rules": 474,
+    "domain_rules": 478,
     "path": "canonical/Foreign Direct.canonical.txt",
     "status": "generated"
   },
@@ -5568,6 +5568,17 @@
     "suffix": 13,
     "domain_rules": 13,
     "path": "canonical/Gaijin.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Game Center",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/Game Center.canonical.txt",
     "status": "generated"
   },
   {
@@ -13093,9 +13104,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 2,
     "suffix": 550,
-    "domain_rules": 550,
+    "domain_rules": 552,
     "path": "canonical/Tencent.canonical.txt",
     "status": "generated"
   },
@@ -14589,6 +14600,17 @@
     "status": "generated"
   },
   {
+    "name": "WeChat",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 41,
+    "suffix": 5,
+    "domain_rules": 46,
+    "path": "canonical/WeChat.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "WeLab Bank HK",
     "categories": [
       "Banks"
@@ -14719,17 +14741,6 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Weights and Biases.canonical.txt",
-    "status": "generated"
-  },
-  {
-    "name": "Weixin",
-    "categories": [
-      "China-Native"
-    ],
-    "exact": 0,
-    "suffix": 4,
-    "domain_rules": 4,
-    "path": "canonical/Weixin.canonical.txt",
     "status": "generated"
   },
   {

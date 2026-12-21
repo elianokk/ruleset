@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 129
+# Updated: 2026/12/21
+# Rule Count: 133
 
 domain_set:
   - a1.mzstatic.com
@@ -11,6 +11,7 @@ domain_set:
   - a5.mzstatic.com
   - appldnld.apple.com
   - apps.mzstatic.com
+  - bag.itunes.apple.com
   - captive.apple.com
   - cdn-cn.apple-mapkit.com
   - cdn-cn1.apple-mapkit.com
@@ -24,6 +25,7 @@ domain_set:
   - crl.apple.com
   - discussionschinese.apple.com
   - download.developer.apple.com
+  - fpinit.itunes.apple.com
   - gs-loc-cn.apple.com
   - gsp10-ssl-cn.ls.apple.com
   - gsp11-cn.ls.apple.com
@@ -56,12 +58,14 @@ domain_set:
   - ocsp2.apple.com
   - oscdn.apple.com
   - osxapps.itunes.apple.com
+  - play.itunes.apple.com
   - s.mzstatic.com
   - s1.mzstatic.com
   - s2.mzstatic.com
   - s3.mzstatic.com
   - s4.mzstatic.com
   - s5.mzstatic.com
+  - sandbox.itunes.apple.com
   - swcdn.apple.com
   - swscan.apple.com
   - updates.cdn-apple.com

@@ -189,6 +189,25 @@ class RoutingQualityTests(unittest.TestCase):
         with self.assertRaisesRegex(BuildError, 'IP overlap'):
             ip_report({'AI Intl': {('ip', '2001:db8::/32')}, 'China-Native': {('ip', '2001:db8::1/128')}})
 
+    def test_generated_brand_region_chain_allows_declared_multi_hit_only(self):
+        build = {'rules': [
+            {'name': 'WeChat', 'canonical_name': 'WeChat', 'categories': ['China-Native']},
+            {'name': 'Tencent', 'canonical_name': 'Tencent', 'categories': ['China-Native']},
+            {'name': 'China-Native', 'canonical_name': 'China-Native',
+             'categories': ['China-Native', 'Domestic aggregate']},
+            {'name': 'China', 'canonical_name': 'China',
+             'categories': ['China', 'China-Native', 'Domestic aggregate', 'Foreign Direct']},
+        ]}
+        edges = quality_report.generated_ip_inheritance(build)
+        self.assertTrue({('WeChat', 'Tencent'), ('WeChat', 'China-Native'),
+                         ('WeChat', 'China'), ('Tencent', 'China-Native'),
+                         ('Tencent', 'China')} <= set(edges))
+        shared = ('ip', '203.0.113.7/32')
+        report = ip_report({name: {shared} for name in ('WeChat', 'Tencent', 'China-Native', 'China')}, build)
+        self.assertEqual(len(report['intersections']), 6)
+        with self.assertRaisesRegex(BuildError, 'Unreviewed IP overlap'):
+            ip_report({'WeChat': {shared}, 'Unrelated': {shared}}, build)
+
     def test_plain_resolver_address_is_not_an_encrypted_endpoint(self):
         self.assertTrue(YANDEX_TLS <= DOT)
         self.assertTrue(set(RESOLVER_ONLY) <= set(DNS_IPS['DNS Intl']))

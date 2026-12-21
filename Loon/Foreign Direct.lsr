@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 478
+# Updated: 2026/12/21
+# Rule Count: 482
 
 DOMAIN,21vbc.com
 DOMAIN,21vbluecloud.com
@@ -13,6 +13,7 @@ DOMAIN,a4.mzstatic.com
 DOMAIN,a5.mzstatic.com
 DOMAIN,appldnld.apple.com
 DOMAIN,apps.mzstatic.com
+DOMAIN,bag.itunes.apple.com
 DOMAIN,bj1.api.bing.com
 DOMAIN,captive.apple.com
 DOMAIN,cdn-cn.apple-mapkit.com
@@ -43,6 +44,7 @@ DOMAIN,download.developer.apple.com
 DOMAIN,download.windowsupdate.com
 DOMAIN,fonts.googleapis.com
 DOMAIN,fonts.gstatic.com
+DOMAIN,fpinit.itunes.apple.com
 DOMAIN,googleapis-cn.com
 DOMAIN,googleapps-cn.com
 DOMAIN,gs-loc-cn.apple.com
@@ -87,6 +89,7 @@ DOMAIN,officecdn.microsoft.com
 DOMAIN,oscdn.apple.com
 DOMAIN,osxapps.itunes.apple.com
 DOMAIN,pki-goog.l.google.com
+DOMAIN,play.itunes.apple.com
 DOMAIN,qualcomm.cn.cdn.cloudflare.net
 DOMAIN,s.mzstatic.com
 DOMAIN,s1.mzstatic.com
@@ -96,6 +99,7 @@ DOMAIN,s4.mzstatic.com
 DOMAIN,s5.mzstatic.com
 DOMAIN,samsungcloudcn.com
 DOMAIN,samsunghealthcn.com
+DOMAIN,sandbox.itunes.apple.com
 DOMAIN,swcdn.apple.com
 DOMAIN,swscan.apple.com
 DOMAIN,updates.cdn-apple.com

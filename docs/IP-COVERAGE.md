@@ -141,15 +141,16 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [China](../sing-box/China.json) | 48,076 | 4,145 | 1,297 | 5,442 | 5,427 |
-| [China-Native](../sing-box/China-Native.json) | 47,606 | 4,139 | 1,297 | 5,436 | 5,427 |
-| [Foreign Direct](../sing-box/Foreign%20Direct.json) | 472 | 6 | 0 | 6 | 6 |
+| [China](../sing-box/China.json) | 48,081 | 4,187 | 1,308 | 5,495 | 5,429 |
+| [China-Native](../sing-box/China-Native.json) | 47,607 | 4,181 | 1,308 | 5,489 | 5,429 |
+| [Foreign Direct](../sing-box/Foreign%20Direct.json) | 476 | 6 | 0 | 6 | 6 |
 
-## 网络服务与 DNS（5/7 含 IP）
+## 网络服务与 DNS（6/8 含 IP）
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [APNs](../sing-box/APNs.json) | 4 | 5 | 4 | 9 | 9 |
+| [LAN](../sing-box/LAN.json) | 124 | 14 | 4 | 18 | 18 |
 | [PrivateTracker](../sing-box/PrivateTracker.json) | 321 | 0 | 0 | 0 | 0 |
 | [STUN](../sing-box/STUN.json) | 359 | 0 | 0 | 0 | 0 |
 | [DNS CN](../sing-box/DNS%20CN.json) | 10 | 5 | 4 | 9 | 9 |
@@ -157,14 +158,14 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [DoH](../sing-box/DoH.json) | 118 | 9 | 6 | 15 | 15 |
 | [DoT](../sing-box/DoT.json) | 6 | 9 | 6 | 15 | 15 |
 
-## 其他含 IP 的服务细则（13/13 含 IP）
+## 其他含 IP 的服务细则（15/15 含 IP）
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [AWS](../sing-box/AWS.json) | 50 | 1 | 1 | 2 | 2 |
 | [Adyen](../sing-box/Adyen.json) | 8 | 11 | 0 | 11 | 11 |
 | [Anthropic](../sing-box/Anthropic.json) | 24 | 2 | 1 | 3 | 3 |
-| [Apple CN](../sing-box/Apple%20CN.json) | 123 | 6 | 0 | 6 | 6 |
+| [Apple CN](../sing-box/Apple%20CN.json) | 127 | 6 | 0 | 6 | 6 |
 | [Apple Pay](../sing-box/Apple%20Pay.json) | 24 | 24 | 0 | 24 | 24 |
 | [Apple Pay Intl](../sing-box/Apple%20Pay%20Intl.json) | 23 | 18 | 0 | 18 | 18 |
 | [GitHub](../sing-box/GitHub.json) | 60 | 104 | 1 | 105 | 74 |
@@ -173,6 +174,8 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Microsoft Teams](../sing-box/Microsoft%20Teams.json) | 2 | 2 | 7 | 9 | 9 |
 | [Stripe](../sing-box/Stripe.json) | 8 | 162 | 0 | 162 | 130 |
 | [Telegram](../sing-box/Telegram.json) | 19 | 9 | 5 | 14 | 11 |
+| [Tencent](../sing-box/Tencent.json) | 547 | 42 | 11 | 53 | 50 |
+| [WeChat](../sing-box/WeChat.json) | 46 | 42 | 11 | 53 | 50 |
 | [Webex](../sing-box/Webex.json) | 15 | 34 | 3 | 37 | 37 |
 
 ## DNS 解析策略

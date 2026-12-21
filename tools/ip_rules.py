@@ -609,4 +609,14 @@ def attach_platform_cidrs(rows, by_platform):
             if member not in by_name:
                 raise BuildError(f'{name}: missing brand product {member}')
             merge(name, by_name[member].get('ip_cidr', []))
+    # Mirror the domain-level mainland brand memberships. These are reviewed
+    # product bundles (for example WeChat inside Tencent), not broad ASN joins.
+    from additions import DOMESTIC_BRAND_MEMBERS
+    for parent, members in DOMESTIC_BRAND_MEMBERS.items():
+        if parent not in by_name:
+            continue
+        for member in members:
+            if member not in by_name:
+                raise BuildError(f'{parent}: missing reviewed IP member {member}')
+            merge(parent, by_name[member].get('ip_cidr', []))
     return {n: len(by_name[n].get('ip_cidr', [])) for n in sorted(groups)}

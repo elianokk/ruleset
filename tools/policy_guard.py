@@ -94,11 +94,12 @@ def check_network(build, rows, groups, protected):
         raise BuildError('Network sources changed since build')
     excluded = retired_domains(snapshot_domains(), protected)
     source = Source(STATE/'cache/v2fly/data')
-    for name, (ex, su) in route_values(source, hosts, excluded).items():
+    for name, (ex, su, ip_cidr, _) in route_values(source, hosts, excluded).items():
         conflicts = [(n, d) for n, group in groups.items() for d in ex + su if group.matches(d)]
         if conflicts:
             raise BuildError(f'{name} includes a rejected destination: {conflicts[:5]}')
-        expected = {k: v for k, v in [('domain', ex), ('domain_suffix', su)] if v}
+        expected = {k: v for k, v in [('domain', ex), ('domain_suffix', su),
+                                      ('ip_cidr', ip_cidr)] if v}
         if not expected or rows[name]['routing'] != 'direct' or payload(name) != expected:
             raise BuildError(f'{name}: missing or changed optional routes, check for block conflicts')
     for name, values in [('Ads', ads), ('Trackers', trackers), ('Privacy', trackers)]:
@@ -139,7 +140,7 @@ def validate(build, previous=None):
         groups[name] = rules
     verify_ordinary_blocker_exclusions(build, groups)
     check_network(build, rows, groups, protected)
-    for name in ('PrivateTracker', 'STUN'):
+    for name in ('LAN', 'PrivateTracker', 'STUN'):
         before = next((r['total'] for r in (previous or {}).get('rules', []) if r['name'] == name), 0)
         if rows[name]['total'] < .90 * before:
             raise BuildError(f'{name}: route count shrank by more than 10%')

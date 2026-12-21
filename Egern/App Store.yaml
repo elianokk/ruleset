@@ -1,12 +1,16 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 18
+# Updated: 2026/12/21
+# Rule Count: 22
 
 domain_set:
   - apps.mzstatic.com
+  - bag.itunes.apple.com
+  - fpinit.itunes.apple.com
   - iosapps.itunes.apple.com
   - osxapps.itunes.apple.com
+  - play.itunes.apple.com
+  - sandbox.itunes.apple.com
 
 domain_suffix_set:
   - app-store.wang

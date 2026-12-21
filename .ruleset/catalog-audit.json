@@ -2,8 +2,9 @@
   "direct_losses": [],
   "moved_to_blocking": [],
   "missing_products": [],
+  "redundant_aggregate_rules": [],
   "brands_checked": 65,
-  "products_checked": 147,
+  "products_checked": 148,
   "identical_subscriptions": [
     [
       "Talkatone",

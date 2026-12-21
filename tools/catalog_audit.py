@@ -1,10 +1,58 @@
 """Compare published match scopes, including domains added after classification."""
 import collections
 import json
+from ipaddress import ip_network
 
 from classification_guard import find_unexplained_shrink
 
 DIRECT = ('China', 'China-Native', 'Foreign Direct')
+
+
+def _ancestors(domain):
+    labels = domain.split('.')
+    for index in range(1, len(labels)):
+        yield '.'.join(labels[index:])
+
+
+def _ip_is_covered(value, scope):
+    candidate = ip_network(value, strict=False)
+    for kind, parent in scope:
+        if kind != 'ip':
+            continue
+        container = ip_network(parent, strict=False)
+        if candidate.version == container.version and candidate.subnet_of(container):
+            return True
+    return False
+
+
+def _redundant_brand_rules(scopes, brands, preserve_exact=None):
+    """Find explicit exact hosts hidden by a parent suffix in a brand total.
+
+    A brand total inherits its product and regional members semantically. An
+    exact child rule is therefore redundant when the same total already has a
+    matching parent suffix. Reviewed anchors are the only intentional
+    exceptions; they are carried in the canonical manifest.
+    """
+    preserve_exact = preserve_exact or {}
+    result = []
+    for brand in brands:
+        name = brand['name']
+        scope = scopes.get(name, set())
+        allowed = set(preserve_exact.get(name, ()))
+        suffixes = {value for kind, value in scope if kind == 'suffix'}
+        for kind, value in sorted(scope):
+            if kind != 'exact' or value in allowed:
+                continue
+            parent = next((candidate for candidate in _ancestors(value)
+                           if candidate in suffixes), None)
+            if parent:
+                result.append({
+                    'brand': name,
+                    'kind': kind,
+                    'value': value,
+                    'covered_by': '+.' + parent,
+                })
+    return result
 
 
 def read_scopes(directory, names):
@@ -18,7 +66,8 @@ def read_scopes(directory, names):
     return result
 
 
-def audit(scopes, brands, previous, dead, blockers=(), migrations=None):
+def audit(scopes, brands, previous, dead, blockers=(), migrations=None, *,
+          preserve_exact=None):
     # IP membership uses canonical networks. Only domains use suffix matching.
     from pcdn import route_overlaps
     domains = {n: {pair for pair in scope if pair[0] != 'ip'} for n, scope in scopes.items()}
@@ -43,22 +92,30 @@ def audit(scopes, brands, previous, dead, blockers=(), migrations=None):
     from build import published_members
     for brand in brands:
         name = brand['name']
-        for product in sorted(published_members(brand['products'])):
+        members = set(brand.get('products', ()))
+        members.update(brand.get('regional_members', ()))
+        for product in sorted(published_members(members)):
             if not scopes.get(product) or not scopes.get(name):
                 missing.append({'brand': name, 'product': product, 'reason': 'empty or missing'})
                 continue
             lost = find_unexplained_shrink({product: domains[product]}, {product: domains[name]})
-            ips = sorted(v for k, v in scopes[product] - scopes[name] if k == 'ip')
+            ips = sorted(v for k, v in scopes[product]
+                         if k == 'ip' and not _ip_is_covered(v, scopes[name]))
             if lost or ips:
                 missing.append({'brand': name, 'product': product, 'domains': lost, 'ip_cidr': ips})
+    redundant = _redundant_brand_rules(scopes, brands, preserve_exact)
     groups = collections.defaultdict(list)
     for name, scope in sorted(scopes.items()):
         if scope:
             groups[frozenset(scope)].append(name)
     return {'direct_losses': losses, 'moved_to_blocking': moved, 'missing_products': missing,
-            'brands_checked': len(brands), 'products_checked': sum(len(published_members(b['products'])) for b in brands),
+            'redundant_aggregate_rules': redundant,
+            'brands_checked': len(brands),
+            'products_checked': sum(len(published_members(set(b.get('products', ())) |
+                                                           set(b.get('regional_members', ()))))
+                                    for b in brands),
             'identical_subscriptions': [names for names in groups.values() if len(names) > 1],
-            'status': 'blocked' if losses or missing else 'passed'}
+            'status': 'blocked' if losses or missing or redundant else 'passed'}
 
 
 def check_routing(directory):

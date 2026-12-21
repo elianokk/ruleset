@@ -1,0 +1,2 @@
+DOMAIN,friend.gc.apple.com
+DOMAIN,init.gc.apple.com

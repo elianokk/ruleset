@@ -5,6 +5,7 @@ DOMAIN,a4.mzstatic.com
 DOMAIN,a5.mzstatic.com
 DOMAIN,appldnld.apple.com
 DOMAIN,apps.mzstatic.com
+DOMAIN,bag.itunes.apple.com
 DOMAIN,captive.apple.com
 DOMAIN,cdn-cn.apple-mapkit.com
 DOMAIN,cdn-cn1.apple-mapkit.com
@@ -18,6 +19,7 @@ DOMAIN,cn-apple-pay-gateway.apple.com
 DOMAIN,crl.apple.com
 DOMAIN,discussionschinese.apple.com
 DOMAIN,download.developer.apple.com
+DOMAIN,fpinit.itunes.apple.com
 DOMAIN,gs-loc-cn.apple.com
 DOMAIN,gsp10-ssl-cn.ls.apple.com
 DOMAIN,gsp11-cn.ls.apple.com
@@ -51,12 +53,14 @@ DOMAIN,ocsp.apple.com
 DOMAIN,ocsp2.apple.com
 DOMAIN,oscdn.apple.com
 DOMAIN,osxapps.itunes.apple.com
+DOMAIN,play.itunes.apple.com
 DOMAIN,s.mzstatic.com
 DOMAIN,s1.mzstatic.com
 DOMAIN,s2.mzstatic.com
 DOMAIN,s3.mzstatic.com
 DOMAIN,s4.mzstatic.com
 DOMAIN,s5.mzstatic.com
+DOMAIN,sandbox.itunes.apple.com
 DOMAIN,swcdn.apple.com
 DOMAIN,swscan.apple.com
 DOMAIN,updates.cdn-apple.com

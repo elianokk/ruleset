@@ -265,12 +265,26 @@
       "source_tag": "apple",
       "members": [
         "Apple Intelligence",
+        "App Store",
+        "Apple Account",
+        "Apple Developer",
+        "Apple Maps",
         "Apple Music",
         "Apple News",
+        "Apple Pay",
         "Apple Podcasts",
         "Apple TV Plus",
         "AppleUpdate",
+        "FaceTime",
+        "Game Center",
+        "HomeKit",
+        "iCloud",
+        "iCloud Private Relay",
+        "iMessage",
+        "Siri",
+        "Shazam",
         "Itunes",
+        "TestFlight",
         "Swift"
       ],
       "regional_members": [
@@ -1869,11 +1883,49 @@
         {
           "kind": "suffix",
           "value": "apps.apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "sandbox.itunes.apple.com",
+          "evidence_url": "https://developer.apple.com/documentation/appstorereceipts/verify-receipt"
+        },
+        {
+          "kind": "exact",
+          "value": "bag.itunes.apple.com",
+          "evidence_url": "https://support.apple.com/en-us/101555"
+        },
+        {
+          "kind": "exact",
+          "value": "play.itunes.apple.com",
+          "evidence_url": "https://support.apple.com/en-us/101555"
+        },
+        {
+          "kind": "exact",
+          "value": "fpinit.itunes.apple.com",
+          "evidence_url": "https://support.apple.com/en-us/101555"
         }
       ],
       "evidence_url": "https://support.apple.com/en-us/101555",
-      "evidence_note": "App Store 入口和中国区清单标注的应用下载主机。共用的 iTunes、图片和账户域名不整段纳入。",
+      "evidence_note": "App Store 入口、收据验证和商店服务主机。共用的 iTunes、图片和账户域名不整段纳入；未确认的用户观察主机留在候选审计中。",
       "include_regional_domains": true
+    },
+    {
+      "brand": "Apple",
+      "name": "Game Center",
+      "hosts": [
+        {
+          "kind": "exact",
+          "value": "friend.gc.apple.com",
+          "evidence_url": "https://developer.apple.com/documentation/gamekit"
+        },
+        {
+          "kind": "exact",
+          "value": "init.gc.apple.com",
+          "evidence_url": "https://developer.apple.com/documentation/gamekit"
+        }
+      ],
+      "evidence_url": "https://developer.apple.com/documentation/gamekit",
+      "evidence_note": "Game Center 玩家身份、好友和联机初始化主机。gc.apple.com 的通用服务仍保留在 iCloud，避免把所有共享主机误判为专用游戏流量。"
     },
     {
       "brand": "Apple",

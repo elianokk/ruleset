@@ -1,4 +1,5 @@
 from __future__ import annotations
+import ipaddress
 import json, re, sys, hashlib
 from pathlib import Path
 from build import ROOT, STATE, CLIENTS, OUTPUT_MERGES, MERGE_CATEGORIES, MERGED_SOURCE_TO_OUTPUT, compact, safe_name, ancestors, digest_rules, FORMAT_VERSION, valid_host, retired_domains, snapshot_domains
@@ -7,6 +8,22 @@ from build import ROOT, STATE, CLIENTS, OUTPUT_MERGES, MERGE_CATEGORIES, MERGED_
 def fail(message): raise RuntimeError(message)
 def lines(path):
     return [x.strip() for x in path.read_text('utf-8-sig').splitlines() if x.strip() and not x.lstrip().startswith('#')]
+
+
+def verify_ip_family_order(values, label):
+    """Require canonical IP rules to appear as one IPv4 block, then IPv6."""
+    first_ipv6 = None
+    for position, value in enumerate(values, 1):
+        try:
+            network = ipaddress.ip_network(value, strict=True)
+        except ValueError as exc:
+            fail(f'{label}: invalid CIDR at position {position}: {value} ({exc})')
+        if network.with_prefixlen != value:
+            fail(f'{label}: non-canonical CIDR at position {position}: {value}')
+        if network.version == 6:
+            first_ipv6 = first_ipv6 or position
+        elif first_ipv6 is not None:
+            fail(f'{label}: IPv4 rule at position {position} follows IPv6 at position {first_ipv6}; IPv4 rules must precede IPv6 rules')
 
 
 def verify_business_order(policies):
@@ -123,6 +140,7 @@ def main():
     china_cidrs,china_ip_source=load_china_cidrs(offline=True)
     if build.get('china_ip_source',{}).get('sha256')!=china_ip_source.get('sha256'): fail('China IP source snapshot metadata mismatch')
     from ip_rules import load_platform_cidrs, attach_platform_cidrs
+    from dns_policy import DNS_IPS
     from build import load_rows, merge_output_rows
     platform_networks, sources = load_platform_cidrs(offline=True)
     keys = ('source_url', 'platform', 'sha256', 'upstream_sha256', 'count')
@@ -140,7 +158,16 @@ def main():
     if set(expected) != wanted_names | special_names or len(expected) != len(build['rules']):
         fail(f'build/canonical inventory mismatch: {sorted(set(expected) ^ (wanted_names | special_names))}')
     expected_ips = {r['output_name']: set(r.get('ip_cidr', [])) for r in published}
-    from dns_policy import DNS_IPS
+    # Optional network routes (LAN, PrivateTracker and STUN) are appended by
+    # build.py after the canonical platform rows are loaded. Their source and
+    # rendered contents are checked by policy_guard; include their published
+    # CIDRs here so the inventory count covers the same final rule set.
+    expected_ips.update({r['name']: set(r.get('ip_cidr', []))
+                         for r in build['rules'] if r['name'] not in expected_ips})
+    from network_sources import parse_lan
+    expected_ips['LAN'] = set(parse_lan()[2])
+    expected_ips.update({name: set(cidrs) for name, cidrs in DNS_IPS.items()})
+    expected_ips['APNs'] = set(platform_networks['APNs'])
     expected_ips.update({name: set(cidrs) for name, cidrs in DNS_IPS.items() if name not in expected_ips})
     expected_ips['APNs'] = platform_networks['APNs']
     for name, row in expected.items():
@@ -204,6 +231,11 @@ def main():
                 continue
             if client=='sing-box':
                 rule=portable
+                verify_ip_family_order(list(rule.get('ip_cidr', []) or []), f'sing-box JSON {safe}.json')
+                for key in ('domain', 'domain_suffix', 'ip_cidr'):
+                    values = rule.get(key, []) or []
+                    if len(values) != len(set(values)):
+                        fail(f'sing-box JSON duplicate {key} entry: {safe}.json')
                 if len(set(rule.get('domain',[])))!=built['exact_count'] or len(set(rule.get('domain_suffix',[])))!=built['suffix_count']:
                     fail(f'sing-box JSON domain count mismatch: {safe}.json')
                 if len(set(rule.get('ip_cidr',[])))!=built.get('ip_cidr_count',0): fail(f'sing-box JSON IP count mismatch: {safe}.json')
@@ -228,6 +260,9 @@ def main():
             if actual_count!=built['total']: fail(f'{client}/{path.name}: rule count {actual_count} != {built["total"]}')
             domain_kinds=('DOMAIN,','DOMAIN-SUFFIX,','host,','host-suffix,')
             ip_kinds=('IP-CIDR,','IP-CIDR6,','ip-cidr,','ip6-cidr,')
+            verify_ip_family_order([
+                line.split(',', 2)[1] for line in raw_lines if line.startswith(ip_kinds)
+            ], f'{client} {path.name}')
             positions=[i for i,line in enumerate(raw_lines) if line.startswith(ip_kinds)]
             if outname in {'China', 'China-Native'} and any('no-resolve' in raw_lines[i] for i in positions):
                 fail(f'{client}/{path.name}: national IP rules must allow resolution')
@@ -258,9 +293,9 @@ def main():
                 policies=built.get('qx_domain_policies',{}) | built.get('qx_ip_policies',{})
                 if any(line.split(',')[2]!=policies.get(line.split(',')[1],want_policy) for line in raw_lines): fail(f'QX routing policy mismatch: {path.name}')
             elif client=='Egern':
-                import ipaddress
                 for value in got_ip:
                     if ipaddress.ip_network(value,strict=True).with_prefixlen!=value: fail(f'Egern noncanonical IP: {value}')
+                verify_ip_family_order(list(obj.get('ip_cidr_set', []) or []), f'Egern {safe}.yaml')
     # Every non-conflicting supplied domain must appear in the domestic aggregate.
     conflicts=json.loads((ROOT/'region-conflicts.json').read_text('utf-8'))['conflicts']
     held={r['domain'] for r in conflicts}
@@ -329,6 +364,7 @@ def verify_apns(build):
     cidr4=sorted(source['IP-CIDR'],key=lambda item:(int(__import__('ipaddress').ip_network(item.split(',',1)[0]).network_address),__import__('ipaddress').ip_network(item.split(',',1)[0]).prefixlen))
     cidr6=sorted(source['IP-CIDR6'],key=lambda item:(int(__import__('ipaddress').ip_network(item.split(',',1)[0]).network_address),__import__('ipaddress').ip_network(item.split(',',1)[0]).prefixlen))
     cidrs=[item.split(',',1)[0] for item in cidr4+cidr6]
+    verify_ip_family_order(cidrs, 'APNs source')
     domain_lines=([f'DOMAIN,{value}' for value in sorted(exact)]
                   +[f'DOMAIN-SUFFIX,{value}' for value in sorted(suffix)]
                   +[f'DOMAIN-KEYWORD,{value}' for value in sorted(keywords)])
@@ -361,13 +397,17 @@ def verify_apns(build):
             rule=obj.get('rules',[{}])[0]
             if obj.get('version')!=2 or (set(rule.get('domain',[])),set(rule.get('domain_suffix',[])),set(rule.get('domain_keyword',[])),set(rule.get('ip_cidr',[])))!=(exact,suffix,keywords,set(cidrs)):
                 fail('sing-box APNs JSON does not preserve the combined set')
+            verify_ip_family_order(list(rule.get('ip_cidr', []) or []), 'sing-box APNs.json')
             if not (folder/'APNs.srs').is_file() or not (folder/'APNs.srs').stat().st_size: fail('sing-box APNs SRS missing')
             continue
         if client=='Egern':
             obj=yaml.safe_load(path.read_text('utf-8')) or {}
             wanted_obj={key:sorted(values) for key,values in (
-                ('domain_set',exact),('domain_suffix_set',suffix),('domain_keyword_set',keywords),('ip_cidr_set',set(cidrs))) if values}
+                ('domain_set',exact),('domain_suffix_set',suffix),('domain_keyword_set',keywords)) if values}
+            if cidrs:
+                wanted_obj['ip_cidr_set'] = sorted(cidrs)
             if obj!=wanted_obj: fail('Egern APNs combined YAML mismatch')
+            verify_ip_family_order(list(obj.get('ip_cidr_set', []) or []), 'Egern APNs.yaml')
             continue
         actual=lines(path)
         if client=='Quantumult-X':
@@ -379,6 +419,10 @@ def verify_apns(build):
         else:
             expected_lines=domain_lines+ip_lines
         if actual!=expected_lines: fail(f'{client} APNs file order/content mismatch')
+        verify_ip_family_order([
+            line.split(',', 2)[1] for line in actual
+            if line.startswith(('IP-CIDR,', 'IP-CIDR6,', 'ip-cidr,', 'ip6-cidr,'))
+        ], f'{client} APNs')
         if any('APNs-IP' in p.name for p in folder.glob('APNs-IP'+ext)): fail(f'{client} must use one combined APNs file')
 
 

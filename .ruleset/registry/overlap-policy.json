@@ -192,6 +192,22 @@
       [
         "+.itunes.apple.com",
         "osxapps.itunes.apple.com"
+      ],
+      [
+        "+.itunes.apple.com",
+        "bag.itunes.apple.com"
+      ],
+      [
+        "+.itunes.apple.com",
+        "fpinit.itunes.apple.com"
+      ],
+      [
+        "+.itunes.apple.com",
+        "play.itunes.apple.com"
+      ],
+      [
+        "+.itunes.apple.com",
+        "sandbox.itunes.apple.com"
       ]
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-21T01:46:51.034680+00:00",
+  "built_at_utc": "2026-12-21T08:02:01.688003+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -13,13 +13,13 @@
     "mode": "cached"
   },
   "source_valid_domain_count": 44611,
-  "event": "workflow_dispatch",
-  "github_run_id": "50709534196",
-  "github_run_attempt": "1",
-  "build_base_sha": "68ca3864cc3c449f3be9f337043f2392f65f7d82",
+  "event": "local",
+  "github_run_id": null,
+  "github_run_attempt": null,
+  "build_base_sha": null,
   "compiler_sha256": {
-    "mihomo": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
-    "sing-box": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886"
+    "mihomo": "5a0231811a80b27477ebdee15684b41946d01afbd2114534e9a4b256125ca147",
+    "sing-box": "3d017d140f8036abbadb1d66da82511a79db26312e46b2df03f19ec89f5cec1f"
   },
   "added_to_China_Native": 44455,
   "foreign_direct_preserved_count": 12,
@@ -2509,6 +2509,16 @@
       "peter-lowe-tracking.hosts": "7929a0dab0d399dc6014cfb9283f3d1d3b2f1c9bde0b4a402075a293b0983dd1",
       "peter-lowe.hosts": "1ea0f6a5dab6cbbfaa2eb0875e993326644726ff4fc67f7c27843f11b911aa13",
       "pt-sites.json": "f2e7766c1a3ed961d522207b3ee56b9154cc4c8fc4dce20cdfe115f959a0e1b8"
+    },
+    "lan": {
+      "source": ".ruleset/lan.txt",
+      "sha256": "64e51aa8d7fba9566f74b6c6c9014046c2d520be8e9427ddb27ecc042f4b4db0",
+      "upstream_private_used": false,
+      "exact": 9,
+      "suffix": 115,
+      "ip_cidr": 18,
+      "ip_cidr4": 14,
+      "ip_cidr6": 4
     }
   },
   "dns_policy": {
@@ -2889,7 +2899,10 @@
         "policy": "direct",
         "basis": "ordinary_rule",
         "matched_rulesets": [
-          "Weixin"
+          "China",
+          "China-Native",
+          "QQ",
+          "Tencent"
         ]
       },
       "ads-api.tiktok.com": {
@@ -2944,7 +2957,10 @@
         "policy": "direct",
         "basis": "ordinary_rule",
         "matched_rulesets": [
-          "Weixin"
+          "China",
+          "China-Native",
+          "QQ",
+          "Tencent"
         ]
       },
       "amazon-adsystem.com": {
@@ -3187,7 +3203,7 @@
       ]
     }
   },
-  "generated_rule_sets": 1658,
+  "generated_rule_sets": 1660,
   "client_formats": {
     "Mihomo": ".mrs",
     "Stash": ".mrs",
@@ -3199,12 +3215,12 @@
     "sing-box": ".srs"
   },
   "compiled_this_run": {
-    "mrs": 0,
-    "srs": 0
+    "mrs": 1697,
+    "srs": 1659
   },
   "retained_source_removed_domains": 0,
-  "inventory_sha256": "fc6460fc7417100361a67b108cffbcef89474dd4846975efef32f9b1ae287cc7",
-  "client_artifacts_sha256": "69d3de20e0c85f59ca9927330590652c70eed9413a8b4b8942a2b2a9535f6cb7",
+  "inventory_sha256": "9c944a413f7c5dad3f55527c93928a458c939891abe634852e1bd5598e266536",
+  "client_artifacts_sha256": "56f8478cdfee4f7f7cd9b3e6f6ac168693d887a6107794e495293a250d469f39",
   "life_cycle_policy": {
     "managed_by_fastoo": 44611,
     "failure_days": 10,
@@ -7270,13 +7286,13 @@
         "Brand Services"
       ],
       "routing": "proxy",
-      "exact_count": 3,
+      "exact_count": 7,
       "suffix_count": 15,
-      "domain_count": 18,
+      "domain_count": 22,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 18,
+      "total": 22,
       "client_artifacts": {
         "Mihomo": [
           "App Store.mrs"
@@ -7440,13 +7456,13 @@
         "Foreign Direct"
       ],
       "routing": "direct",
-      "exact_count": 62,
+      "exact_count": 66,
       "suffix_count": 61,
-      "domain_count": 123,
+      "domain_count": 127,
       "ip_cidr_count": 6,
       "ip_cidr4_count": 6,
       "ip_cidr6_count": 0,
-      "total": 129,
+      "total": 133,
       "client_artifacts": {
         "Mihomo": [
           "Apple CN.mrs",
@@ -14132,13 +14148,13 @@
         "Foreign Direct"
       ],
       "routing": "direct",
-      "exact_count": 126,
+      "exact_count": 131,
       "suffix_count": 47950,
-      "domain_count": 48076,
-      "ip_cidr_count": 5442,
-      "ip_cidr4_count": 4145,
-      "ip_cidr6_count": 1297,
-      "total": 53518,
+      "domain_count": 48081,
+      "ip_cidr_count": 5495,
+      "ip_cidr4_count": 4187,
+      "ip_cidr6_count": 1308,
+      "total": 53576,
       "client_artifacts": {
         "Mihomo": [
           "China.mrs",
@@ -14429,13 +14445,13 @@
         "Domestic aggregate"
       ],
       "routing": "direct",
-      "exact_count": 24,
+      "exact_count": 25,
       "suffix_count": 47582,
-      "domain_count": 47606,
-      "ip_cidr_count": 5436,
-      "ip_cidr4_count": 4139,
-      "ip_cidr6_count": 1297,
-      "total": 53042,
+      "domain_count": 47607,
+      "ip_cidr_count": 5489,
+      "ip_cidr4_count": 4181,
+      "ip_cidr6_count": 1308,
+      "total": 53096,
       "client_artifacts": {
         "Mihomo": [
           "China-Native.mrs",
@@ -22852,13 +22868,13 @@
         "Foreign Direct"
       ],
       "routing": "direct",
-      "exact_count": 102,
+      "exact_count": 106,
       "suffix_count": 370,
-      "domain_count": 472,
+      "domain_count": 476,
       "ip_cidr_count": 6,
       "ip_cidr4_count": 6,
       "ip_cidr6_count": 0,
-      "total": 478,
+      "total": 482,
       "client_artifacts": {
         "Mihomo": [
           "Foreign Direct.mrs",
@@ -23726,6 +23742,48 @@
         "sing-box": [
           "Gaijin.srs",
           "Gaijin.json"
+        ]
+      }
+    },
+    {
+      "name": "Game Center",
+      "canonical_name": "Game Center",
+      "categories": [
+        "Brand Services"
+      ],
+      "routing": "proxy",
+      "exact_count": 2,
+      "suffix_count": 0,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "Game Center.mrs"
+        ],
+        "Stash": [
+          "Game Center.mrs"
+        ],
+        "Surge": [
+          "Game Center.list"
+        ],
+        "Loon": [
+          "Game Center.lsr"
+        ],
+        "Quantumult-X": [
+          "Game Center.list"
+        ],
+        "Egern": [
+          "Game Center.yaml"
+        ],
+        "Shadowrocket": [
+          "Game Center.list"
+        ],
+        "sing-box": [
+          "Game Center.srs",
+          "Game Center.json"
         ]
       }
     },
@@ -51676,19 +51734,21 @@
         "China-Native"
       ],
       "routing": "direct",
-      "exact_count": 0,
+      "exact_count": 2,
       "suffix_count": 545,
-      "domain_count": 545,
-      "ip_cidr_count": 0,
-      "ip_cidr4_count": 0,
-      "ip_cidr6_count": 0,
-      "total": 545,
+      "domain_count": 547,
+      "ip_cidr_count": 53,
+      "ip_cidr4_count": 42,
+      "ip_cidr6_count": 11,
+      "total": 600,
       "client_artifacts": {
         "Mihomo": [
-          "Tencent.mrs"
+          "Tencent.mrs",
+          "Tencent-IP.mrs"
         ],
         "Stash": [
-          "Tencent.mrs"
+          "Tencent.mrs",
+          "Tencent-IP.mrs"
         ],
         "Surge": [
           "Tencent.list"
@@ -57260,6 +57320,50 @@
       }
     },
     {
+      "name": "WeChat",
+      "canonical_name": "WeChat",
+      "categories": [
+        "China-Native"
+      ],
+      "routing": "direct",
+      "exact_count": 41,
+      "suffix_count": 5,
+      "domain_count": 46,
+      "ip_cidr_count": 53,
+      "ip_cidr4_count": 42,
+      "ip_cidr6_count": 11,
+      "total": 99,
+      "client_artifacts": {
+        "Mihomo": [
+          "WeChat.mrs",
+          "WeChat-IP.mrs"
+        ],
+        "Stash": [
+          "WeChat.mrs",
+          "WeChat-IP.mrs"
+        ],
+        "Surge": [
+          "WeChat.list"
+        ],
+        "Loon": [
+          "WeChat.lsr"
+        ],
+        "Quantumult-X": [
+          "WeChat.list"
+        ],
+        "Egern": [
+          "WeChat.yaml"
+        ],
+        "Shadowrocket": [
+          "WeChat.list"
+        ],
+        "sing-box": [
+          "WeChat.srs",
+          "WeChat.json"
+        ]
+      }
+    },
+    {
       "name": "WeLab Bank HK",
       "canonical_name": "WeLab Bank HK",
       "categories": [
@@ -57763,48 +57867,6 @@
         "sing-box": [
           "Weights and Biases.srs",
           "Weights and Biases.json"
-        ]
-      }
-    },
-    {
-      "name": "Weixin",
-      "canonical_name": "Weixin",
-      "categories": [
-        "China-Native"
-      ],
-      "routing": "direct",
-      "exact_count": 0,
-      "suffix_count": 4,
-      "domain_count": 4,
-      "ip_cidr_count": 0,
-      "ip_cidr4_count": 0,
-      "ip_cidr6_count": 0,
-      "total": 4,
-      "client_artifacts": {
-        "Mihomo": [
-          "Weixin.mrs"
-        ],
-        "Stash": [
-          "Weixin.mrs"
-        ],
-        "Surge": [
-          "Weixin.list"
-        ],
-        "Loon": [
-          "Weixin.lsr"
-        ],
-        "Quantumult-X": [
-          "Weixin.list"
-        ],
-        "Egern": [
-          "Weixin.yaml"
-        ],
-        "Shadowrocket": [
-          "Weixin.list"
-        ],
-        "sing-box": [
-          "Weixin.srs",
-          "Weixin.json"
         ]
       }
     },
@@ -72254,6 +72316,50 @@
         "sing-box": [
           "DoT.srs",
           "DoT.json"
+        ]
+      }
+    },
+    {
+      "name": "LAN",
+      "canonical_name": "LAN",
+      "categories": [
+        "Connectivity"
+      ],
+      "routing": "direct",
+      "exact_count": 9,
+      "suffix_count": 115,
+      "domain_count": 124,
+      "ip_cidr_count": 18,
+      "ip_cidr4_count": 14,
+      "ip_cidr6_count": 4,
+      "total": 142,
+      "client_artifacts": {
+        "Mihomo": [
+          "LAN.mrs",
+          "LAN-IP.mrs"
+        ],
+        "Stash": [
+          "LAN.mrs",
+          "LAN-IP.mrs"
+        ],
+        "Surge": [
+          "LAN.list"
+        ],
+        "Loon": [
+          "LAN.lsr"
+        ],
+        "Quantumult-X": [
+          "LAN.list"
+        ],
+        "Egern": [
+          "LAN.yaml"
+        ],
+        "Shadowrocket": [
+          "LAN.list"
+        ],
+        "sing-box": [
+          "LAN.srs",
+          "LAN.json"
         ]
       }
     },

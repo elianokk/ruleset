@@ -26,7 +26,7 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
 | Google | 1,225 | Android、Blogspot、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Registry、Google Scholar、Google Search、Google Trust Services、Kaggle、Open Source Insights、Polymer、V8、YouTube、YouTube Music | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google-IP.mrs) | 2026/12/20 |
-| Apple | 1,467 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple-IP.mrs) | 2026/12/19 |
+| Apple | 1,467 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、Game Center、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple-IP.mrs) | 2026/12/19 |
 | Amazon | 243 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch、Whole Foods Market | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Amazon.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Amazon-IP.mrs) | 2026/12/20 |
 | Microsoft | 834 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Push Notifications、Windows Update CN、Xbox | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft-IP.mrs) | 2026/12/20 |
 | Meta | 551 | Facebook、Facebook Dev、Instagram、Meta AI、Oculus、Threads、WhatsApp | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Meta.mrs) | 2026/12/20 |
@@ -136,16 +136,17 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 53,518 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-IP.mrs) | 2026/12/21 |
-| China-Native | 53,042 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-Native.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-Native-IP.mrs) | 2026/12/21 |
-| Foreign Direct | 478 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Foreign%20Direct.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Foreign%20Direct-IP.mrs) | 2026/12/20 |
+| China | 53,576 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-IP.mrs) | 2026/12/21 |
+| China-Native | 53,096 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-Native.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-Native-IP.mrs) | 2026/12/21 |
+| Foreign Direct | 482 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Foreign%20Direct.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Foreign%20Direct-IP.mrs) | 2026/12/21 |
 
 ## 可选网络分流
 
-PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
+LAN、PrivateTracker 和 STUN 可分别指定线路，均不在 Privacy 中。
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
+| LAN | 142 | 局域网、私网和保留地址，按域名及 IP/CIDR 匹配 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LAN.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LAN-IP.mrs) | 2026/12/21 |
 | PrivateTracker | 321 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/PrivateTracker.mrs) | 2026/12/21 |
 | STUN | 359 | 帮助语音、视频和联机应用检查连接，按域名匹配 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/STUN.mrs) | 2026/12/13 |
 
@@ -274,10 +275,10 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | APKMirror | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/APKMirror.mrs) | 2026/12/13 |
 | APKPure | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/APKPure.mrs) | 2026/12/13 |
 | APNs | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/APNs.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/APNs-IP.mrs) | 2026/12/13 |
-| App Store | 18 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/App%20Store.mrs) | 2026/12/13 |
+| App Store | 22 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/App%20Store.mrs) | 2026/12/21 |
 | Apple Account | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Account.mrs) | 2026/12/15 |
 | Apple CDN CN | 36 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20CDN%20CN.mrs) | 2026/12/20 |
-| Apple CN | 129 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20CN.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20CN-IP.mrs) | 2026/12/20 |
+| Apple CN | 133 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20CN.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20CN-IP.mrs) | 2026/12/21 |
 | Apple Developer | 33 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Developer.mrs) | 2026/12/13 |
 | Apple Intelligence | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Intelligence.mrs) | 2026/12/11 |
 | Apple Maps | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Maps.mrs) | 2026/12/13 |
@@ -701,6 +702,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Fusion Bank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Fusion%20Bank%20HK.mrs) | 2026/12/11 |
 | Futu | 20 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Futu.mrs) | 2026/12/13 |
 | Gaijin | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gaijin.mrs) | 2026/12/11 |
+| Game Center | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Game%20Center.mrs) | 2026/12/21 |
 | gamersky | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/gamersky.mrs) | 2026/12/11 |
 | Gamesplanet | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gamesplanet.mrs) | 2026/12/11 |
 | GameSpot | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/GameSpot.mrs) | 2026/12/14 |
@@ -1457,7 +1459,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Telekom | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Telekom.mrs) | 2026/12/13 |
 | Temp Mail | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Temp%20Mail.mrs) | 2026/12/13 |
 | Temu | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Temu.mrs) | 2026/12/21 |
-| Tencent | 545 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent.mrs) | 2026/12/20 |
+| Tencent | 600 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent-IP.mrs) | 2026/12/21 |
 | Tencent Cloud | 286 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Cloud.mrs) | 2026/12/20 |
 | Tencent Cloud Intl | 63 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Cloud%20Intl.mrs) | 2026/12/20 |
 | Tencent Games | 84 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Tencent%20Games.mrs) | 2026/12/20 |
@@ -1615,12 +1617,12 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。
 | Webflow | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Webflow.mrs) | 2026/12/13 |
 | Webnovel | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Webnovel.mrs) | 2026/12/11 |
 | Webull | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Webull.mrs) | 2026/12/13 |
+| WeChat | 99 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WeChat.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WeChat-IP.mrs) | 2026/12/21 |
 | Weibo | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Weibo.mrs) | 2026/12/19 |
 | Weibo CDN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Weibo%20CDN.mrs) | 2026/12/19 |
 | Weibo Intl | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Weibo%20Intl.mrs) | 2026/12/11 |
 | Weights and Biases | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Weights%20and%20Biases.mrs) | 2026/12/14 |
 | weiphone | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/weiphone.mrs) | 2026/12/11 |
-| Weixin | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Weixin.mrs) | 2026/12/20 |
 | WeLab Bank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WeLab%20Bank%20HK.mrs) | 2026/12/11 |
 | Wells Fargo US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Wells%20Fargo%20US.mrs) | 2026/12/11 |
 | wenshushu | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/wenshushu.mrs) | 2026/12/11 |

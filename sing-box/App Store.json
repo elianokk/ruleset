@@ -4,8 +4,12 @@
     {
       "domain": [
         "apps.mzstatic.com",
+        "bag.itunes.apple.com",
+        "fpinit.itunes.apple.com",
         "iosapps.itunes.apple.com",
-        "osxapps.itunes.apple.com"
+        "osxapps.itunes.apple.com",
+        "play.itunes.apple.com",
+        "sandbox.itunes.apple.com"
       ],
       "domain_suffix": [
         "app-store.wang",

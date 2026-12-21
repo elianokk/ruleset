@@ -132,6 +132,7 @@ DOMESTIC_BRAND_MEMBERS = {
  'Baidu': ('iQIYI',),
  'Weibo': ('Weibo CDN',),
  'DiDi': ('DiDi Global',),
+ 'Tencent': ('WeChat',),
 }
 
 # Merge source technical-component labels into their platform fine rule.
@@ -263,7 +264,9 @@ DOMESTIC_INLINE_PLATFORMS = {
  'Alipay':['alipay.com','alipayobjects.com','alipay.cn'],
  'Taobao':['taobao.com','taobaocdn.com','tb.cn'],
  'Tmall':['tmall.com','tmall.cn'],
- 'Weixin':['weixin.qq.com','weixin.com','weixinbridge.com','weixin110.qq.com'],
+ # WeChat is the combined WeChat/Weixin product bundle. Keep shared Tencent
+ # infrastructure and purpose-specific blockers outside this selector.
+ 'WeChat':['wechat.com','wechatpay.cn','weixin.com','servicewechat.com'],
  'QQ':['qq.com','qpic.cn','qlogo.cn'],
  'Weibo':['weibo.com','weibo.cn','weibocdn.com'],
  'China Government':['gov.cn'],

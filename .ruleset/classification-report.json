@@ -1707,7 +1707,7 @@
     "category-wiki-cn"
   ],
   "source_tags": 1563,
-  "generated": 1653,
+  "generated": 1654,
   "empty_no_facts": 22,
   "source_region_conflicts": [
     {
@@ -14146,7 +14146,7 @@
       "name": "App Store",
       "source_tags": [],
       "upstream_records": 14,
-      "portable_rules": 18,
+      "portable_rules": 22,
       "unsupported_records": 0,
       "official_hosts": [
         {
@@ -14164,9 +14164,50 @@
         {
           "kind": "suffix",
           "value": "apps.apple.com"
+        },
+        {
+          "kind": "exact",
+          "value": "sandbox.itunes.apple.com",
+          "evidence_url": "https://developer.apple.com/documentation/appstorereceipts/verify-receipt"
+        },
+        {
+          "kind": "exact",
+          "value": "bag.itunes.apple.com",
+          "evidence_url": "https://support.apple.com/en-us/101555"
+        },
+        {
+          "kind": "exact",
+          "value": "play.itunes.apple.com",
+          "evidence_url": "https://support.apple.com/en-us/101555"
+        },
+        {
+          "kind": "exact",
+          "value": "fpinit.itunes.apple.com",
+          "evidence_url": "https://support.apple.com/en-us/101555"
         }
       ],
       "evidence_url": "https://support.apple.com/en-us/101555"
+    },
+    {
+      "brand": "Apple",
+      "name": "Game Center",
+      "source_tags": [],
+      "upstream_records": 0,
+      "portable_rules": 2,
+      "unsupported_records": 0,
+      "official_hosts": [
+        {
+          "kind": "exact",
+          "value": "friend.gc.apple.com",
+          "evidence_url": "https://developer.apple.com/documentation/gamekit"
+        },
+        {
+          "kind": "exact",
+          "value": "init.gc.apple.com",
+          "evidence_url": "https://developer.apple.com/documentation/gamekit"
+        }
+      ],
+      "evidence_url": "https://developer.apple.com/documentation/gamekit"
     },
     {
       "brand": "Apple",
@@ -20854,6 +20895,7 @@
         "Apple TV Plus",
         "AppleUpdate",
         "FaceTime",
+        "Game Center",
         "HomeKit",
         "Itunes",
         "Shazam",

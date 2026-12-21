@@ -31,8 +31,12 @@ NORMAL = set('''account.apple.com appleid.apple.com login.live.com login.microso
 CASES = [
     ('qq.com', ['Media Intl', 'Social Intl', 'QQ', 'Tencent', 'China-Native', 'China'],
      ['QQ', 'Tencent', 'China-Native', 'China']),
-    ('weixin.qq.com', ['Weixin', 'QQ', 'Tencent', 'China-Native', 'China'],
-     ['Weixin', 'QQ', 'Tencent', 'China-Native', 'China']),
+    ('weixin.qq.com', ['WeChat', 'QQ', 'Tencent', 'China-Native', 'China'],
+     ['WeChat', 'QQ', 'Tencent', 'China-Native', 'China']),
+    ('api.weixin.qq.com', ['WeChat', 'Tencent', 'China-Native', 'China'],
+     ['WeChat', 'Tencent', 'China-Native', 'China']),
+    ('pay.weixin.qq.com', ['WeChat', 'Tencent', 'China-Native', 'China'],
+     ['WeChat', 'Tencent', 'China-Native', 'China']),
     ('wetv.qq.com', ['WeTV', 'Media Intl', 'QQ', 'Tencent', 'China-Native', 'China'],
      ['WeTV', 'Media Intl', 'QQ', 'Tencent', 'China-Native', 'China']),
     ('weibo.com', ['Social Intl', 'Weibo', 'Sina', 'China-Native', 'China'],
@@ -177,6 +181,9 @@ CASES.append(('cn.alibabacloud.com', ['Alibaba Cloud Intl', 'Alibaba Cloud'], ['
 
 TENANTS = {
     **{'probe.' + root: [] for root in sorted(TENANT_ROOTS)},
+    # ts.net is intentionally covered by the repository's LAN subscription;
+    # it is a Tailscale tailnet namespace rather than an ordinary shared host.
+    'probe.ts.net': ['LAN'],
     'ipgeo.vercel.app': ['IP Check'], 'dropbox.zendesk.com': ['Dropbox', 'Cloud Storage'],
     'hammerandchisel.ssl.zendesk.com': ['Discord', 'Communication', 'Social Intl'],
     'himalaya-exchange.zendesk.com': ['Guo', 'News-Intl'], 'onekey.zendesk.com': ['OneKey', 'Crypto'],
@@ -260,6 +267,8 @@ def check_shared(scopes):
     # unreviewed top-level or shared suffixes.
     reviewed_top_level = {('SoftBank Finance', 'softbank'), ('Finance', 'softbank')}
     for name, scope in scopes.items():
+        if name == 'LAN':
+            continue
         for root in (*TENANT_ROOTS, 'zendesk.com', 'intuit', 'vercel.com', 'zscaler.net',
                      'cern', 'panasonic', 'softbank'):
             if ('suffix', root) in scope and (name, root) not in reviewed_top_level:
@@ -430,12 +439,88 @@ def ip_intersections(networks):
     return found
 
 
-def ip_reviews(networks, pairs, rules):
+def generated_ip_inheritance(build):
+    """Return IP overlaps created by the build's own aggregation graph.
+
+    The build intentionally copies service destinations into product, brand,
+    functional, and regional aggregate subscriptions. Those edges are
+    structural provenance, so they must not require a new hand-written overlap
+    row every time a reviewed brand gains an official address.
+    """
+    from additions import DOMESTIC_BRAND_MEMBERS
+    from build import (AI_SOURCES, BUSINESS_CATALOG, FUNCTIONAL_CATEGORIES,
+                       INTL_CATEGORIES, OUTPUT_NAME)
+
+    rows = {row['name']: row for row in build.get('rules', [])}
+    names = set(rows)
+    output = lambda name: OUTPUT_NAME.get(name, name)
+    groups = {output(name) for name in INTL_CATEGORIES} | {
+        output(name) for name in FUNCTIONAL_CATEGORIES if output(name) in names}
+    direct = {'China-Native', 'Foreign Direct'} & names
+    parents = {}
+
+    def add(child, parent):
+        child, parent = output(child), output(parent)
+        if child in names and parent in names and child != parent:
+            parents.setdefault(child, set()).add(parent)
+
+    if 'China' in names:
+        for child in direct:
+            add(child, 'China')
+
+    # Keep this in step with attach_platform_cidrs(): service rows inherit to
+    # their declared category, except brand bundles, which are handled by the
+    # explicit brand membership graph below.
+    for row in rows.values():
+        child = row['name']
+        raw_name = row.get('canonical_name') or child
+        categories = set(row.get('categories', ()))
+        if child in groups | direct | {'China'} or 'Brand Bundles' in categories:
+            continue
+        if raw_name in AI_SOURCES:
+            categories.add('AI Intl')
+        for category in categories & (groups | direct):
+            add(child, category)
+
+    for brand in BUSINESS_CATALOG['brands']:
+        parent = brand['name']
+        members = set(brand.get('members', ()))
+        members.update(product['name'] for product in BUSINESS_CATALOG['products']
+                       if product.get('brand') == parent)
+        members.update(brand.get('regional_members', ()))
+        if output(parent + ' CN') in names:
+            members.add(parent + ' CN')
+        for member in members:
+            add(member, parent)
+
+    for parent, members in DOMESTIC_BRAND_MEMBERS.items():
+        for member in members:
+            add(member, parent)
+
+    # Add transitive edges so a service copied into a brand and then into a
+    # regional aggregate remains recognized as the same inherited destination.
+    changed = True
+    while changed:
+        changed = False
+        for child, direct_parents in list(parents.items()):
+            expanded = set(direct_parents)
+            for parent in direct_parents:
+                expanded.update(parents.get(parent, ()))
+            if not expanded <= direct_parents:
+                parents[child].update(expanded)
+                changed = True
+
+    return {(child, parent): child for child, direct_parents in parents.items()
+            for parent in direct_parents}
+
+
+def ip_reviews(networks, pairs, rules, inherited=None):
     # Compare the actual intersection with its service inventory. Adjacent /32s
     # may already have been merged by the client. Collapse the source too.
     approved = {}
-    for rule in rules:
-        if not rule['reason'].strip() or rule['scope'] not in {'region', 'shared', 'product'}:
+
+    def register(rule):
+        if not rule['reason'].strip() or rule['scope'] not in {'region', 'shared', 'product', 'inherited'}:
             raise BuildError('Invalid IP review')
         bounds = [net for owner in rule['within'] for net in networks.get(owner, [])]
         allowed = {v: set(collapse_addresses(n for n in bounds if n.version == v)) for v in (4, 6)}
@@ -448,13 +533,32 @@ def ip_reviews(networks, pairs, rules):
                 allowed_set = allowed[net.version]
                 if net not in allowed_set and not any(net.subnet_of(limit) for limit in allowed_set):
                     raise BuildError(f'IP overlap beyond reviewed service: {a} / {b} at {net}')
+
+    for rule in rules:
+        register(rule)
+    for (child, parent), narrower in sorted((inherited or {}).items()):
+        key = tuple(sorted((child, parent)))
+        if key in approved:
+            continue
+        register({
+            'scope': 'inherited',
+            'reason': (f'构建器将 {child} 的已审核服务地址继承到 {parent}；'
+                       '品牌、产品、地区和总规则的同时命中属于生成关系。'),
+            'within': [narrower],
+            'pairs': [list(key)],
+        })
+
     missing = pairs.keys() - approved.keys()
     if missing:
         raise BuildError(f'Unreviewed IP overlap: {sorted(missing)}')
     return approved
 
 
-def ip_report(scopes):
+def ip_report(scopes, build=None):
+    # Unit callers may pass a small scope fixture without a build manifest.
+    # The publication gate always supplies the current manifest so generated
+    # aggregation edges are checked there.
+    build = build or {'rules': []}
     networks = {name: [ip_network(v) for k, v in scope if k == 'ip'] for name, scope in scopes.items()}
     counts = {n: [sum(net.version == v for net in nets) for v in (4, 6)]
               for n, nets in sorted(networks.items()) if nets}
@@ -464,6 +568,7 @@ def ip_report(scopes):
         if (not talk or not talk < parent or any(n.version != 4 or n.prefixlen != 32 for n in parent)
                 or not talk <= set(networks['Social Intl'])):
             raise BuildError('Invalid KakaoTalk destination coverage')
+    inherited = generated_ip_inheritance(build)
     pairs = []
     shared_ranges = ip_intersections(networks)
     for (left, right), shared in sorted(shared_ranges.items()):
@@ -472,17 +577,22 @@ def ip_report(scopes):
             if other not in {'KakaoTalk', 'Social Intl'} or any(
                     any(ip.overlaps(net) for net in shared) for ip in parent - talk):
                 raise BuildError(f'Unreviewed Kakao IP overlap with {other}: {shared[0]}')
+        key = tuple(sorted((left, right)))
         if ((left, right) in PAIRS or (right, left) in PAIRS or
-                (left == 'DNS CN' and right in {'DNS Intl', 'DoH', 'DoT'})):
+                (left == 'DNS CN' and right in {'DNS Intl', 'DoH', 'DoT'})) and key not in inherited:
             raise BuildError(f'Review IP overlap before publishing {left} / {right}: {shared[0]}')
         pairs.append({'left': left, 'right': right, 'ipv4': sum(n.version == 4 for n in shared),
                       'ipv6': sum(n.version == 6 for n in shared), 'example': str(shared[0])})
     rules = json.loads((STATE / 'registry/ip-overlap-policy.json').read_bytes())
-    approved = ip_reviews(networks, shared_ranges, rules)
+    approved = ip_reviews(networks, shared_ranges, rules, inherited)
     for pair in pairs:
         row = approved[pair['left'], pair['right']]
         pair.update(scope=row['scope'], reason=row['reason'], within=row['within'])
     return {'sets_checked': len(networks), 'counts': counts, 'intersections': pairs,
+            'generated_inheritance': [
+                {'child': child, 'parent': parent}
+                for child, parent in sorted(inherited)
+            ],
             'unused_reviews': sorted(approved.keys() - shared_ranges.keys())}
 
 
@@ -1119,7 +1229,7 @@ def audit(build, base, upstream, geo):
             'brand_review': {**coverage['brand_review']['counts'], 'exact_hosts': len(reviewed)},
             'protection': check_protection(scopes, base, order, reviewed),
             'national': {k: build['china_ip_source'][k] for k in ('ipv4_count', 'ipv6_count', 'commit')},
-            'ip': ip_report(scopes), 'upstream': upstream_quality,
+            'ip': ip_report(scopes, build), 'upstream': upstream_quality,
             'blocking_review': blocking_review,
             '_upstream_review_registry': upstream_review}
 
@@ -1222,6 +1332,7 @@ def markdown(data):
         '`China` 等于 `China-Native` 与 `Foreign Direct` 的并集。', '',
         f"{len(ip['counts'])} 份订阅含有 IP，共有 {len(ip['intersections'])} 对订阅的地址范围相交。"
         '每一对都要核对[交叉原因及允许的服务范围](../.ruleset/registry/ip-overlap-policy.json)。下表列出与本土直连相交的订阅。', '',
+        f"其中 {len(ip.get('generated_inheritance', []))} 条品牌、产品、地区或总规则继承关系由构建器自动核准；只有不属于生成继承图的共享地址仍需单独登记。",
         '| 另一份订阅 | IPv4 交集 | IPv6 交集 | 示例 |', '| :--- | ---: | ---: | :--- |',
     ]
     for pair in ip['intersections']:

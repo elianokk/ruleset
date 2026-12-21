@@ -2,11 +2,11 @@
 
 [返回首页](../README.md) · [构建流程](PIPELINE.md) · [逐项结果](../.ruleset/quality-report.json)
 
-本次核对 8 款客户端的 1,658 份订阅。65 个品牌涵盖登记的 147 项关联产品和区域细则。检查范围包括域名、IPv4 和 IPv6 网段。
+本次核对 8 款客户端的 1,660 份订阅。65 个品牌涵盖登记的 148 项关联产品和区域细则。检查范围包括域名、IPv4 和 IPv6 网段。
 
 ## 哪条规则先匹配
 
-八类汇总之间有 23 处域名重叠，与两份直连规则另有 28 处重叠。下表按[订阅示例](../Quantumult-X/订阅示例.conf)中启用的顺序核对。示例用 `China` 覆盖 `China-Native`。
+八类汇总之间有 23 处域名重叠，与两份直连规则另有 32 处重叠。下表按[订阅示例](../Quantumult-X/订阅示例.conf)中启用的顺序核对。示例用 `China` 覆盖 `China-Native`。
 
 | 订阅 | 同时匹配 | 优先匹配 | 重叠数 |
 | :--- | :--- | :--- | ---: |
@@ -18,7 +18,7 @@
 | Games Intl | Media Intl | Games Intl | 5 |
 | Games Intl | News-Intl | Games Intl | 1 |
 | Media Intl | China-Native | Media Intl | 1 |
-| Media Intl | Foreign Direct | Foreign Direct | 2 |
+| Media Intl | Foreign Direct | Foreign Direct | 6 |
 | Media Intl | News-Intl | Media Intl | 6 |
 | Media Intl | Social Intl | Media Intl | 2 |
 | News-Intl | Social Intl | News-Intl | 1 |
@@ -33,8 +33,8 @@
 
 - `Business Allow` 的 28 个后缀都在 `Ads` 中。每个后缀分别测试原域名、一级和二级子域名。只启用 `Ads` 时拦截，先启用 `Business Allow` 时按业务线路放行。
 - Google 官方 Gemini 防火墙清单的 34 个主机都在 Google AI、Google 和 AI Intl 中。其中 2 个会命中 Ads；Business Allow 保留这些例外，启用时须排在 Ads 前。
-- 9 份拦截规则均未命中 700 个登录、支付、验证码、推送、下载和 DNS 等样本。测试包含关键词和正则表达式，未实际登录或交易。
-- 299 组分流测试核对产品、品牌、业务汇总和直连的匹配顺序。例如，多邻国考试中国站 `englishtest.duolingo.cn` 走外企直连，国际站 `englishtest.duolingo.com` 保留在 Duolingo。
+- 9 份拦截规则均未命中 702 个登录、支付、验证码、推送、下载和 DNS 等样本。测试包含关键词和正则表达式，未实际登录或交易。
+- 301 组分流测试核对产品、品牌、业务汇总和直连的匹配顺序。例如，多邻国考试中国站 `englishtest.duolingo.cn` 走外企直连，国际站 `englishtest.duolingo.com` 保留在 Duolingo。
 - 示例中的拦截规则先匹配 9 个统计和追踪主机。例如，`metrics.icloud.com` 命中 Ads，`icloud.com` 仍可正常匹配 iCloud。
 - 单独核对共享托管平台上的 22 个业务主机。把整个平台的后缀加入订阅会中止发布。
 
@@ -80,8 +80,9 @@ Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社�
 
 `China-Native` 和 `China` 都保留了来源清单的 4,134 段 IPv4 和 1,293 段 IPv6。`China` 等于 `China-Native` 与 `Foreign Direct` 的并集。
 
-36 份订阅含有 IP，共有 61 对订阅的地址范围相交。每一对都要核对[交叉原因及允许的服务范围](../.ruleset/registry/ip-overlap-policy.json)。下表列出与本土直连相交的订阅。
+39 份订阅含有 IP，共有 66 对订阅的地址范围相交。每一对都要核对[交叉原因及允许的服务范围](../.ruleset/registry/ip-overlap-policy.json)。下表列出与本土直连相交的订阅。
 
+其中 1920 条品牌、产品、地区或总规则继承关系由构建器自动核准；只有不属于生成继承图的共享地址仍需单独登记。
 | 另一份订阅 | IPv4 交集 | IPv6 交集 | 示例 |
 | :--- | ---: | ---: | :--- |
 | Apple | 6 | 0 | `60.29.205.104/32` |
@@ -90,6 +91,8 @@ Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社�
 | Communication | 10 | 0 | `101.36.167.0/24` |
 | DNS CN | 5 | 4 | `119.29.29.29/32` |
 | Foreign Direct | 6 | 0 | `60.29.205.104/32` |
+| Tencent | 40 | 10 | `58.246.163.67/32` |
+| WeChat | 40 | 10 | `58.246.163.67/32` |
 | Zoom | 10 | 0 | `101.36.167.0/24` |
 
 交集按合并相邻网段后的 CIDR 数量统计。相同地址可能出现在多行。如需把某项服务分到其他线路，请把它放在全国网段之前。[查看各订阅的 IP 覆盖](IP-COVERAGE.md)
@@ -103,8 +106,8 @@ Loyalsoldier `202612202206` 中有 599 个分组在本仓库没有同名订阅�
 | 覆盖情况 | 分组数 |
 | :--- | ---: |
 | 全部覆盖 | 159 |
-| 部分覆盖 | 106 |
-| 仅覆盖更小范围 | 22 |
+| 部分覆盖 | 107 |
+| 仅覆盖更小范围 | 21 |
 | 仅放行或拦截规则匹配部分主机 | 12 |
 | 未覆盖 | 300 |
 | 空分组 | 0 |
@@ -123,9 +126,9 @@ Loyalsoldier `202612202206` 中有 599 个分组在本仓库没有同名订阅�
 | 业务放行名单 | 12 |
 | 拦截规则已覆盖 | 220 |
 | 直连规则已覆盖 | 191 |
-| 其他业务订阅已覆盖 | 480 |
+| 其他业务订阅已覆盖 | 481 |
 | 同名订阅只收录部分主机 | 403 |
-| 共享托管平台 | 13 |
+| 共享托管平台 | 12 |
 | 不同地区共用入口 | 3 |
 | 品牌审核已排除 | 11 |
 | 品牌审核暂缓收录 | 1,091 |

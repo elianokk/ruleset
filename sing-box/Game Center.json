@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "friend.gc.apple.com",
+        "init.gc.apple.com"
+      ]
+    }
+  ]
+}

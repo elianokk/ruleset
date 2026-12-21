@@ -2826,5 +2826,68 @@
       "https://www.amazon.com/"
     ],
     "impact": "Amazon Marketplace and E-commerce stop publishing these four roots as standalone marketplace evidence. Amazon retains the upstream brand coverage, while the other 22 marketplace roots remain in Amazon Marketplace and E-commerce."
+  },
+  "Weixin": {
+    "reason": "Rename the old Weixin subscription to the combined WeChat bundle. Confirmed Weixin roots move into WeChat; the former bridge and numeric support suffixes are removed because the audit found no product-specific first-party evidence and the bridge namespace contains separate telemetry/advertising hosts.",
+    "moves": {
+      "+.weixin.com": "WeChat"
+    },
+    "withdrawals": {
+      "+.weixin.qq.com": {
+        "action": "retire",
+        "source_removed": true,
+        "replacement": "WeChat",
+        "reason": "The former suffix would also match ad.weixin.qq.com and dns.weixin.qq.com, which are independently classified as Ads and HTTPDNS. WeChat keeps the exact official root plus the separately approved exact API and payment hosts.",
+        "evidence": [
+          "https://weixin.qq.com/",
+          "https://github.com/v2fly/domain-list-community/blob/091604b5a3d20aa5793bbb8fc92033f9c9f59208/data/category-httpdns-cn#L46-L48",
+          "https://github.com/v2fly/domain-list-community/blob/091604b5a3d20aa5793bbb8fc92033f9c9f59208/data/tencent#L114"
+        ],
+        "impact": "The ordinary WeChat subscription matches the verified root and product endpoints without matching the independent Ads or HTTPDNS child hosts."
+      },
+      "+.weixin110.qq.com": {
+        "action": "retire",
+        "source_removed": true,
+        "replacement": "WeChat",
+        "reason": "The audit could not map weixin110.qq.com to a documented WeChat or Weixin product endpoint. Retaining an unverified legacy suffix would overstate brand coverage.",
+        "evidence": [
+          "https://weixin.qq.com/",
+          "https://www.tencent.com/products/weixin-wechat/"
+        ],
+        "impact": "The old Weixin file is replaced by WeChat; only evidence-backed product and platform hosts are published."
+      },
+      "+.weixinbridge.com": {
+        "action": "retire",
+        "source_removed": true,
+        "replacement": "WeChat",
+        "reason": "weixinbridge.com is a Tencent developer/bridge namespace rather than a confirmed core WeChat product root, and badjs.weixinbridge.com is explicitly tagged ads and telemetry. A suffix rule would bypass the independent blocker subscriptions.",
+        "evidence": [
+          "https://github.com/v2fly/domain-list-community/blob/091604b5a3d20aa5793bbb8fc92033f9c9f59208/data/tencent-dev",
+          "https://www.tencent.com/products/weixin-wechat/"
+        ],
+        "impact": "The bridge namespace remains available only through its independent source classifications; the WeChat product bundle cannot match its telemetry child hosts."
+      }
+    },
+    "evidence": [
+      "https://developers.weixin.qq.com/doc/offiaccount/Basic_Information/Access_Overview.html",
+      "https://www.wechat.com/",
+      "https://pay.wechatpay.cn/"
+    ],
+    "impact": "The published product file becomes WeChat and retains Weixin, WeChat and payment entry points. Tencent, China-Native and China continue to contain the same approved WeChat facts through the existing aggregation path."
+  },
+  "WeChat": {
+    "reason": "Narrow the WeChat parent rule to protect the independently classified Ads and HTTPDNS child hosts.",
+    "withdrawals": {
+      "+.weixin.qq.com": {
+        "action": "retire",
+        "reason": "A suffix rule would match ad.weixin.qq.com and dns.weixin.qq.com, while the verified WeChat root and approved API/payment endpoints remain published as exact rules.",
+        "evidence": [
+          "https://weixin.qq.com/",
+          "https://github.com/v2fly/domain-list-community/blob/091604b5a3d20aa5793bbb8fc92033f9c9f59208/data/category-httpdns-cn#L46-L48",
+          "https://github.com/v2fly/domain-list-community/blob/091604b5a3d20aa5793bbb8fc92033f9c9f59208/data/tencent#L114"
+        ],
+        "impact": "WeChat keeps exact product hosts while Ads and HTTPDNS remain independent blocker subscriptions."
+      }
+    }
   }
 }

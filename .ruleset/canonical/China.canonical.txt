@@ -12,6 +12,7 @@ DOMAIN,api.blipsandchitz.me
 DOMAIN,app.moegirl.org.cn
 DOMAIN,appldnld.apple.com
 DOMAIN,apps.mzstatic.com
+DOMAIN,bag.itunes.apple.com
 DOMAIN,bj1.api.bing.com
 DOMAIN,captive.apple.com
 DOMAIN,cdn-cn.apple-mapkit.com
@@ -48,6 +49,7 @@ DOMAIN,end-api.shallow.ink
 DOMAIN,end.shallow.ink
 DOMAIN,fonts.googleapis.com
 DOMAIN,fonts.gstatic.com
+DOMAIN,fpinit.itunes.apple.com
 DOMAIN,googleapis-cn.com
 DOMAIN,googleapps-cn.com
 DOMAIN,gs-loc-cn.apple.com
@@ -92,6 +94,7 @@ DOMAIN,is4.mzstatic.com
 DOMAIN,is5-ssl.mzstatic.com
 DOMAIN,is5.mzstatic.com
 DOMAIN,izattime.qcomgeo2.com
+DOMAIN,l.lswld.com
 DOMAIN,maps.apple.com
 DOMAIN,mesu.apple.com
 DOMAIN,o365cn.com
@@ -103,6 +106,7 @@ DOMAIN,officecdn.microsoft.com
 DOMAIN,oscdn.apple.com
 DOMAIN,osxapps.itunes.apple.com
 DOMAIN,pki-goog.l.google.com
+DOMAIN,play.itunes.apple.com
 DOMAIN,qianfan.baidubce.com
 DOMAIN,qualcomm.cn.cdn.cloudflare.net
 DOMAIN,s.mzstatic.com
@@ -113,6 +117,7 @@ DOMAIN,s4.mzstatic.com
 DOMAIN,s5.mzstatic.com
 DOMAIN,samsungcloudcn.com
 DOMAIN,samsunghealthcn.com
+DOMAIN,sandbox.itunes.apple.com
 DOMAIN,status.alibabacloud.com
 DOMAIN,storage.moegirl.org.cn
 DOMAIN,swcdn.apple.com
@@ -121,6 +126,7 @@ DOMAIN,time.izatcloud.net
 DOMAIN,time.xtracloud.net
 DOMAIN,updates.cdn-apple.com
 DOMAIN,valid.apple.com
+DOMAIN,wechatpay.com
 DOMAIN,www.bridgestone.com.cn
 DOMAIN,www.nike.com.cn
 DOMAIN,www.paypal.cn

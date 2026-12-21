@@ -23,7 +23,8 @@ GOOGLE_GUIDE = ('**Google AI** 包含 Gemini、AI Studio、NotebookLM、DeepMind
                 'YouTube、Google 和 Media Intl 前。共用的音视频地址仍由 YouTube 或后续规则匹配。')
 from block_sources import NAMES as BLOCKS
 from network_sources import ROUTES
-ROUTE_DESCRIPTIONS = {'PrivateTracker': '私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接',
+ROUTE_DESCRIPTIONS = {'LAN': '局域网、私网和保留地址，按域名及 IP/CIDR 匹配',
+                      'PrivateTracker': '私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接',
                       'STUN': '帮助语音、视频和联机应用检查连接，按域名匹配'}
 BUSINESS_CATALOG = json.loads((STATE / 'registry' / 'business-catalog.json').read_text('utf-8'))
 FUNCTIONAL_MAIN = [(item['name'], item['name'], item['description'])
@@ -498,7 +499,7 @@ def homepage(build, icon_count):
 
 ## 🌐 网络服务与 DNS
 
-**APNs** 匹配 Apple 推送，建议排在 Apple 前。**PrivateTracker** 匹配已收录的私有 BT 站点和 Tracker，不覆盖所有下载连接。**STUN** 匹配语音、视频和联机应用用于检查连接的域名。后两者可按需直连，均独立于 Privacy。
+**LAN** 匹配局域网、私网和保留地址，适合按需直连。**APNs** 匹配 Apple 推送，建议排在 Apple 前。**PrivateTracker** 匹配已收录的私有 BT 站点和 Tracker，不覆盖所有下载连接。**STUN** 匹配语音、视频和联机应用用于检查连接的域名。上述规则均独立于 Privacy。
 
 {subscriptions(NETWORK)}
 
@@ -643,7 +644,7 @@ def client_readme(build, client):
                     client=client, client_page=True),
               '## 🏠 直连集合', DIRECT_GUIDE, table(build, [n for n, _ in DIRECT], client=client, client_page=True),
               '## 可选网络分流',
-              'PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。' + ('这两份文件使用直连策略，示例默认关闭。' if client == 'Quantumult-X' else ''),
+              'LAN、PrivateTracker 和 STUN 可分别指定线路，均不在 Privacy 中。' + ('这三份文件使用直连策略，示例默认关闭。' if client == 'Quantumult-X' else ''),
               table(build, ROUTES, descriptions=ROUTE_DESCRIPTIONS, client=client, client_page=True),
               '## 🛡️ 放行与拦截', BLOCKING_GUIDE,
               table(build, ['Business Allow', *BLOCKS], client=client, client_page=True),
@@ -901,7 +902,7 @@ GitHub Actions 能访问某个域名，无法说明大陆网络也能直连。�
         prefix = '# ' if name in PRIVACY else ''
         example.append(f'{prefix}{raw}/Quantumult-X/{name}.list, tag={name}, force-policy=reject, update-interval=86400')
     example.append('# 如需逐项选择隐私细则，先移除 Privacy，再启用上面相应的注释行。')
-    example.append('# 以下两项可选。启用后，匹配的站点或 STUN 服务器将看到直连出口地址。')
+    example.append('# 以下三项可选。启用后，匹配的局域网、私有 BT 站点或 STUN 服务器将使用直连。')
     for name in ROUTES:
         example.append(f'# {raw}/Quantumult-X/{name}.list, tag={name}, force-policy=direct, update-interval=86400')
     for name in ('DNS CN', 'APNs'):

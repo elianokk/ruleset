@@ -121,6 +121,20 @@ def valid_host(name, domain):
     return (name in {'HomeKit', 'Apple'} and domain == '_hap._tcp.local') or bool(RULE_DOMAIN_RE.fullmatch(domain))
 
 
+def sort_cidrs_ipv4_first(values):
+    """Return canonical CIDRs in stable IPv4-then-IPv6 order."""
+    parsed = []
+    for value in values:
+        network = ipaddress.ip_network(value, strict=True)
+        if network.with_prefixlen != value:
+            raise BuildError(f'non-canonical CIDR: {value}')
+        parsed.append((network, value))
+    return [value for _, value in sorted(
+        parsed,
+        key=lambda item: (item[0].version, int(item[0].network_address), item[0].prefixlen),
+    )]
+
+
 def parse_canonical(path: Path) -> tuple[set[str], set[str]]:
     exact, suffix = set(), set()
     for n, raw in enumerate(path.read_text('utf-8-sig').splitlines(), 1):
@@ -371,7 +385,7 @@ def render_for_client(client: str, exact: list[str], suffix: list[str], policy: 
                      ip_cidr: list[str] | None = None, *, ip_no_resolve: bool = False,
                      domain_policies: dict[str, str] | None = None,
                      ip_policies: dict[str, str] | None = None) -> bytes:
-    ip_cidr = ip_cidr or []
+    ip_cidr = sort_cidrs_ipv4_first(ip_cidr or [])
     ipv4 = [value for value in ip_cidr if ipaddress.ip_network(value).version == 4]
     ipv6 = [value for value in ip_cidr if ipaddress.ip_network(value).version == 6]
     option = ',no-resolve' if ip_no_resolve else ''
@@ -622,7 +636,8 @@ def main() -> int:
         from resolver import Source
         source = Source(CACHE/'v2fly/data')
         ads, trackers, sites, network = snapshot()
-        add_routes(rows, source, sites, dead_domains)
+        lan_report = add_routes(rows, source, sites, dead_domains)
+        network = dict(network, lan=lan_report)
         blocking_rules, blocking_reports = prepare_all(rows, {'Ads': ads, 'Trackers': trackers},
                                                        business_domains=business_domains, source=source)
         rows = merge_output_rows(rows)
@@ -652,7 +667,7 @@ def main() -> int:
                 ex, su = compact(exact, suffix)
                 ex = sorted(set(ex) | set(row.get('preserve_exact', ())))
                 su = sorted(set(su) | set(row.get('preserve_suffix', ())))
-            ip_cidrs = sorted(set(row.get('ip_cidr', [])), key=lambda value: (ipaddress.ip_network(value).version, int(ipaddress.ip_network(value).network_address), ipaddress.ip_network(value).prefixlen))
+            ip_cidrs = sort_cidrs_ipv4_first(set(row.get('ip_cidr', [])))
             if not ex and not su and not ip_cidrs: continue
             policy = 'direct' if name == 'HomeKit' else 'reject' if name in BLOCKING_NAMES else default_policy(row)
             extra = blocking_rules[name].singbox_extra() if name in blocking_rules else None
@@ -742,7 +757,9 @@ def main() -> int:
         coverage = json.loads((STATE / 'brand-coverage.json').read_text('utf-8'))
         scopes = read_scopes(client_dir, [r['name'] for r in results if r.get('canonical_name') or r.get('merged_from')])
         migrations = json.loads((STATE / 'registry/scope-migrations.json').read_bytes())
-        checks = audit(scopes, coverage['brands'], previous_direct, dead_domains, blocking_rules.values(), migrations)
+        preserve_exact = {row['name']: row.get('preserve_exact', ()) for row in rows}
+        checks = audit(scopes, coverage['brands'], previous_direct, dead_domains,
+                       blocking_rules.values(), migrations, preserve_exact=preserve_exact)
         from service_policy import verify_services
         checks['service_groups'] = verify_services(scopes, results, json.loads((STATE/'all-facts.json').read_bytes()), platform_cidrs['Apple CN'])
         write_if_changed(STATE / 'catalog-audit.json', (json.dumps(checks, ensure_ascii=False, indent=2) + '\n').encode())

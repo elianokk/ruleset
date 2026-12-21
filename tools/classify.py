@@ -489,6 +489,21 @@ mainland_report = add_mainland(s, BRANDS, fd_services, facts)
 for service, hosts in review_hosts.items():
     if service.endswith(' CN'):
         fd_services[service].extend(hosts)
+# These App Store hosts are exact upstream `itunes` records marked `@cn`.
+# Keep the regional route narrow: do not promote the entire `itunes.apple.com`
+# suffix or the whole App Store product into Apple CN.
+APPLE_STORE_CN_HOSTS = {
+    'sandbox.itunes.apple.com', 'bag.itunes.apple.com',
+    'play.itunes.apple.com', 'fpinit.itunes.apple.com',
+}
+apple_store_cn_ids = {rid for rid in s.resolve('itunes')
+                      if s.rules[rid].value in APPLE_STORE_CN_HOSTS
+                      and 'cn' in s.rules[rid].attrs}
+for rid in sorted(apple_store_cn_ids):
+    (fact,), _ = facts([rid], 'Apple CN')
+    if not s.rules[rid].value.endswith('.cn'):
+        fact = ('exact', s.rules[rid].value, fact[2])
+    fd_services['Apple CN'].append(fact)
 # The China production gateway is explicitly listed by Apple alongside the global gateway.
 for product in BRAND_PRODUCTS:
     if product['name'] == 'Apple Pay':

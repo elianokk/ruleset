@@ -2,19 +2,22 @@
 import codecs
 import hashlib
 import io
+import ipaddress
 import json
 import re
 import tarfile
 from urllib.parse import urlsplit
 
-from build import BuildError, CACHE, DOMAIN_RE, ROOT, compact, write_if_changed
+from build import BuildError, CACHE, DOMAIN_RE, ROOT, RULE_DOMAIN_RE, compact, write_if_changed
 
-ROUTES = ('PrivateTracker', 'STUN')
+ROUTES = ('LAN', 'PrivateTracker', 'STUN')
 PT = 'pt-plugins/PT-depiler'
 LOWE = 'https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext'
 FEEDS = {'peter-lowe.hosts': LOWE, 'peter-lowe-tracking.hosts': LOWE + '&onlytrackers=1'}
 LICENSE = ROOT/'licenses/pt-depiler-MIT.txt'
 LOCK = CACHE/'network-lock.json'
+LAN_SOURCE = ROOT/'.ruleset/lan.txt'
+LAN_REPORT = ROOT/'.ruleset/lan-report.json'
 # A short link, business console or push SDK can also be marked as a tracker.
 # Hold these exact additions for review. Do not grant blanket suffix exceptions.
 HOLD = {'t.co', 'cs.co', 'cdn.onesignal.com', 'cdn.branch.io', 'ads.bing.com', 'ads.twitter.com',
@@ -26,6 +29,68 @@ def domain(value):
     if not DOMAIN_RE.fullmatch(value) or value.rsplit('.', 1)[-1].isdigit():
         raise BuildError('Invalid host in network source: ' + repr(value))
     return value
+
+
+def lan_domain(value):
+    value = value.strip().lower().rstrip('.')
+    if not RULE_DOMAIN_RE.fullmatch(value):
+        raise BuildError('LAN: invalid host ' + repr(value))
+    return value
+
+
+def parse_lan():
+    if not LAN_SOURCE.is_file():
+        raise BuildError(f'LAN source is missing: {LAN_SOURCE}')
+    exact, suffix, cidrs = set(), set(), set()
+    for number, raw in enumerate(LAN_SOURCE.read_text('utf-8-sig').splitlines(), 1):
+        line = raw.split('#', 1)[0].strip()
+        if not line:
+            continue
+        parts = [part.strip() for part in line.split(',')]
+        if len(parts) < 2:
+            raise BuildError(f'LAN source line {number}: missing value')
+        kind, value = parts[0].upper(), parts[1]
+        if kind in {'DOMAIN', 'DOMAIN-SUFFIX'}:
+            if len(parts) != 2:
+                raise BuildError(f'LAN source line {number}: domain options are not supported')
+            host = lan_domain(value)
+            target = exact if kind == 'DOMAIN' else suffix
+            if host in target:
+                raise BuildError(f'LAN source line {number}: duplicate {kind} {host}')
+            target.add(host)
+            continue
+        if kind in {'IP-CIDR', 'IP-CIDR6'}:
+            if len(parts) not in {2, 3} or (len(parts) == 3 and parts[2].lower() != 'no-resolve'):
+                raise BuildError(f'LAN source line {number}: invalid IP options')
+            try:
+                network = ipaddress.ip_network(value, strict=True)
+            except ValueError as exc:
+                raise BuildError(f'LAN source line {number}: invalid CIDR {value!r}') from exc
+            if (kind == 'IP-CIDR') != (network.version == 4):
+                raise BuildError(f'LAN source line {number}: IP family does not match {kind}')
+            canonical = network.with_prefixlen
+            if canonical in cidrs:
+                raise BuildError(f'LAN source line {number}: duplicate CIDR {canonical}')
+            cidrs.add(canonical)
+            continue
+        raise BuildError(f'LAN source line {number}: unsupported rule type {parts[0]!r}')
+    if not exact and not suffix and not cidrs:
+        raise BuildError('LAN source is empty')
+    ordered_cidrs = sorted(cidrs, key=lambda value: (ipaddress.ip_network(value).version,
+                                                     int(ipaddress.ip_network(value).network_address),
+                                                     ipaddress.ip_network(value).prefixlen))
+    report = {
+        'source': '.ruleset/lan.txt',
+        'sha256': hashlib.sha256(LAN_SOURCE.read_bytes()).hexdigest(),
+        'upstream_private_used': False,
+        'exact': len(exact),
+        'suffix': len(suffix),
+        'ip_cidr': len(ordered_cidrs),
+        'ip_cidr4': sum(ipaddress.ip_network(value).version == 4 for value in ordered_cidrs),
+        'ip_cidr6': sum(ipaddress.ip_network(value).version == 6 for value in ordered_cidrs),
+    }
+    write_if_changed(LAN_REPORT, (json.dumps(report, ensure_ascii=False, indent=2) + '\n').encode())
+    return exact, suffix, ordered_cidrs, report
 
 
 def parse_hosts(data, url):
@@ -153,10 +218,15 @@ def snapshot():
     hosts = {domain(h) for group in sites.values() for h in group}
     if lock['counts'] != {'ads': len(ads), 'trackers': len(trackers), 'sites': len(sites), 'site_hosts': len(hosts)}:
         raise BuildError('Network source count mismatch')
-    return ads, trackers, hosts, lock
+    # LAN is a repository-owned source. Keep its digest in the build snapshot
+    # so a published manifest cannot silently drift from Lan.list. It is not
+    # derived from the upstream `private` PT category.
+    lan_report = parse_lan()[3]
+    return ads, trackers, hosts, dict(lock, lan=lan_report)
 
 
 def route_values(source, hosts, dead):
+    lan_exact, lan_suffix, lan_cidrs, lan_report = parse_lan()
     exact, suffix = set(), set()
     for rid in source.resolve('category-stun'):
         rule = source.rules[rid]
@@ -165,13 +235,19 @@ def route_values(source, hosts, dead):
         (exact if rule.kind == 'full' else suffix).add(domain(rule.value))
     if len(exact | suffix) < 300:
         raise BuildError('STUN source unexpectedly small')
-    return {'STUN': compact(exact - dead, suffix - dead),
-            'PrivateTracker': compact(set(), hosts - dead)}
+    return {
+        'LAN': (sorted(lan_exact), sorted(lan_suffix), lan_cidrs, lan_report),
+        'STUN': (*compact(exact - dead, suffix - dead), set(), None),
+        'PrivateTracker': (*compact(set(), hosts - dead), set(), None),
+    }
 
 
 def add_routes(rows, source, hosts, dead):
     if {r['name'].casefold() for r in rows} & {n.casefold() for n in ROUTES}:
         raise BuildError('Duplicate optional route')
-    for name, (exact, suffix) in route_values(source, hosts, dead).items():
+    reports = route_values(source, hosts, dead)
+    for name, (exact, suffix, ip_cidr, _) in reports.items():
         rows.append({'name': name, 'output_name': name, 'categories': ['Connectivity'],
-                     'routing': 'direct', 'exact': set(exact), 'suffix': set(suffix)})
+                     'routing': 'direct', 'exact': set(exact), 'suffix': set(suffix),
+                     'ip_cidr': set(ip_cidr)})
+    return reports['LAN'][3]

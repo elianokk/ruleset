@@ -120,23 +120,36 @@ class PlatformIPTests(unittest.TestCase):
         rows += [{'name':'Shared service','categories':['Games Intl','Media Intl']},
                  {'name':'Finance-only detail','categories':['Finance Intl'],'ip_cidr':{'9.9.9.9/32'}},
                  {'name':'China','categories':['China'],'ip_cidr':['1.0.1.0/24']}]
-        counts=attach_platform_cidrs(rows,{'Shared service':{'8.8.8.8/32'}})
+        with patch('review.apply_ips'):
+            counts=attach_platform_cidrs(rows,{'Shared service':{'8.8.8.8/32'}})
         self.assertEqual(counts['Games Intl'],1)
         self.assertEqual(counts['Media Intl'],1)
         self.assertEqual(counts['Banks'],0)
-        self.assertEqual(rows[-1]['ip_cidr'],['1.0.1.0/24'])
+        self.assertEqual(set(rows[-1]['ip_cidr']),{'1.0.1.0/24'})
         self.assertEqual(rows[-2]['ip_cidr'],{'9.9.9.9/32'})
         with self.assertRaises(BuildError): attach_platform_cidrs(rows,{'Unclassified service':{'8.8.8.8/32'}})
 
     def test_text_formats_put_platform_ips_after_domains_and_keep_no_resolve(self):
         from build import render_for_client
         for client in ('Quantumult-X','Surge','Loon','Shadowrocket','Egern'):
-            text=render_for_client(client,['api.example.com'],['example.net'],'proxy',['8.8.8.8/32','2607:6bc0::/48'],ip_no_resolve=True).decode()
+            text=render_for_client(client,['api.example.com'],['example.net'],'proxy',['2607:6bc0::/48','8.8.8.8/32','1.1.1.0/24'],ip_no_resolve=True).decode()
             self.assertLess(text.index('example.net'),text.index('8.8.8.8/32'))
+            self.assertLess(text.index('1.1.1.0/24'),text.index('8.8.8.8/32'))
+            self.assertLess(text.index('8.8.8.8/32'),text.index('2607:6bc0::/48'))
             if client!='Egern': self.assertIn('no-resolve',text)
             if client=='Egern': self.assertEqual(text.count('ip_cidr_set:'),1)
         china=render_for_client('Surge',[],[], 'direct',['1.0.1.0/24']).decode()
         self.assertNotIn('no-resolve',china)
+
+    def test_quality_gate_rejects_ipv4_after_ipv6(self):
+        from verify import verify_ip_family_order
+        with self.assertRaisesRegex(RuntimeError, 'position 2.*position 1'):
+            verify_ip_family_order(['2607:6bc0::/48', '8.8.8.8/32'], 'fixture')
+
+    def test_quality_gate_rejects_noncanonical_cidr(self):
+        from verify import verify_ip_family_order
+        with self.assertRaisesRegex(RuntimeError, 'non-canonical CIDR'):
+            verify_ip_family_order(['8.8.8.8'], 'fixture')
 
     def test_compiler_cidr_merging_must_preserve_exact_address_coverage(self):
         from build import canonical_cidr_set
@@ -188,7 +201,7 @@ class ServiceCoverageTests(unittest.TestCase):
                  {'name': 'China-Native', 'categories': ['China-Native', 'Domestic aggregate'], 'ip_cidr': ['1.0.1.0/24', '2400:3200::/32']},
                  {'name': 'Foreign Direct', 'categories': ['Foreign Direct', 'Domestic aggregate']},
                  {'name': 'DNS CN', 'categories': ['China-Native']}]
-        with patch('build.BUSINESS_CATALOG', catalog):
+        with patch('review.apply_ips'), patch('build.BUSINESS_CATALOG', catalog):
             attach_platform_cidrs(rows, {'Brand': {'8.8.8.8/32'}, 'Product': {'9.9.9.9/32'}, 'Brand CN': {'1.2.3.4/32'}})
         ips = {r['name']: set(r.get('ip_cidr', [])) for r in rows}
         self.assertEqual(ips['Brand'], {'8.8.8.8/32', '9.9.9.9/32', '1.2.3.4/32'})

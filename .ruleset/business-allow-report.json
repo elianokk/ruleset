@@ -48,7 +48,10 @@
       "policy": "direct",
       "basis": "ordinary_rule",
       "matched_rulesets": [
-        "Weixin"
+        "China",
+        "China-Native",
+        "QQ",
+        "Tencent"
       ]
     },
     "ads-api.tiktok.com": {
@@ -103,7 +106,10 @@
       "policy": "direct",
       "basis": "ordinary_rule",
       "matched_rulesets": [
-        "Weixin"
+        "China",
+        "China-Native",
+        "QQ",
+        "Tencent"
       ]
     },
     "amazon-adsystem.com": {

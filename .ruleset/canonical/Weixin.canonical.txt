@@ -1,4 +1,0 @@
-DOMAIN-SUFFIX,weixin.com
-DOMAIN-SUFFIX,weixin.qq.com
-DOMAIN-SUFFIX,weixin110.qq.com
-DOMAIN-SUFFIX,weixinbridge.com

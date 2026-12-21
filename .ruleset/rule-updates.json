@@ -386,8 +386,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "App Store": {
-      "sha256": "0ed7cecfdd25f3e40a27e3740a2bb2a91c32eabac47a42f2dfc0787f0c0d1521",
-      "updated_at_utc": "2026-12-13T13:23:38.068680+00:00"
+      "sha256": "7941b05025ee83587f1057d760586500b7a7c22042ac53d0405196051ad14aca",
+      "updated_at_utc": "2026-12-21T06:44:03.204760+00:00"
     },
     "Apple": {
       "sha256": "159ff60b2c3b0e59b362707ae9eeef3eea475206776c889334951fa3e31308ac",
@@ -402,8 +402,8 @@
       "updated_at_utc": "2026-12-20T03:50:21.055742+00:00"
     },
     "Apple CN": {
-      "sha256": "12509070922f8a65c45a69394c5fc71d04d14f75c373510cdbd9b6bd7f3e0065",
-      "updated_at_utc": "2026-12-20T03:50:21.055742+00:00"
+      "sha256": "498c4d34957fbc6077f121a256664f9ffa37dd3efeab78a34f8366f510af30d7",
+      "updated_at_utc": "2026-12-21T06:44:03.204760+00:00"
     },
     "Apple Developer": {
       "sha256": "af9081dec20c53626dd0b92a153de190733728ca4daa29e6161b2d7c08081ad1",
@@ -1038,8 +1038,8 @@
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
     "China": {
-      "sha256": "98f795fe756a11acd37079e572f1315b12e9c10f5175660b7ac9c076cd3e664f",
-      "updated_at_utc": "2026-12-20T16:53:38.687593+00:00"
+      "sha256": "7dc93ebc73820a5ce8fdb86b93cdfa9050b75f7e0ef142a90606308548ff6233",
+      "updated_at_utc": "2026-12-21T06:44:03.204760+00:00"
     },
     "China Construction Bank": {
       "sha256": "2639ec92dfcb19cecd49e2c8a158f08d8f6f2bd497baa637f0b1d6d9a2670f39",
@@ -1066,8 +1066,8 @@
       "updated_at_utc": "2026-12-20T15:06:28.868376+00:00"
     },
     "China-Native": {
-      "sha256": "8e104f920d17b621c7121a451cf05a3f6b8a9f9877b925e8583f092439bc29f2",
-      "updated_at_utc": "2026-12-20T16:53:38.687593+00:00"
+      "sha256": "70aa521ce2ea71954dc6481cfbc3923ce040ea7a03a1e030e8e511570bad75ee",
+      "updated_at_utc": "2026-12-21T04:24:41.391459+00:00"
     },
     "Chip": {
       "sha256": "78c2eae3cec4c7387fdf745c94b302e6975572bfbb9915fe0bb65e349701e46c",
@@ -1866,8 +1866,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Foreign Direct": {
-      "sha256": "abc107bef8dc1750f852bd6611555a489f52dbb3d974db67bc1eda9051f686c7",
-      "updated_at_utc": "2026-12-20T03:50:21.055742+00:00"
+      "sha256": "8176ff83fe0ba9a74b9e1177031d22c462de92ea601f3ab0bf7aeae0e4b11eb4",
+      "updated_at_utc": "2026-12-21T06:44:03.204760+00:00"
     },
     "Formula1": {
       "sha256": "a96f57bd81c2b136620bb368300afc0daee37b0e1ddc8708fc4cc360de904197",
@@ -1948,6 +1948,10 @@
     "Gaijin": {
       "sha256": "844c4ed2c7359d6ae552b31a4cc2b53d3a5b963a2a02333cf76827d4d5773104",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Game Center": {
+      "sha256": "edd4ad9e6a4f3ee3d93f3058f6fa3fc2c76a8256af88a621379bb0fcb08b3929",
+      "updated_at_utc": "2026-12-21T06:44:03.204760+00:00"
     },
     "Game Downloads": {
       "sha256": "39b5f78e184d4ab831ac734040a168c49a7b12b4514b3002edd84fdf06b4ca7e",
@@ -4606,8 +4610,8 @@
       "updated_at_utc": "2026-12-20T18:49:24.519772+00:00"
     },
     "Tencent": {
-      "sha256": "d74d6fd3b62cfae9894e76a33a9c4f35a2e7afe72fe235961ba5f665115d8b4d",
-      "updated_at_utc": "2026-12-20T04:15:09.751264+00:00"
+      "sha256": "6de9dcd762a58c531ca4b657aa132aa0322343ed08a3f7acc7e31373c4ca1c4d",
+      "updated_at_utc": "2026-12-21T04:24:41.391459+00:00"
     },
     "Tencent Cloud": {
       "sha256": "ea97c762cebe9ceee85012ec968a89709c77c09167f9af0d579aaef0af843252",
@@ -5137,6 +5141,10 @@
       "sha256": "d416e2fe6046a37366fe58d881ab3b587361749885f6e5192ecc7f8564456d1c",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
+    "WeChat": {
+      "sha256": "2baa3eb041e1ffebe9f7cf6c759b0d0a7ec5f4cc7af8f465161e9898888d9456",
+      "updated_at_utc": "2026-12-21T04:24:41.391459+00:00"
+    },
     "WeLab Bank HK": {
       "sha256": "1758c1b951831a663eb53cbf7d01a41fffd3cdd32a06c37ccd440c8032098e8b",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
@@ -5184,10 +5192,6 @@
     "Weights and Biases": {
       "sha256": "dddd2b748286a3e917dd72fa77305cf5c41fafa70fa39a581326fa23e03afd3d",
       "updated_at_utc": "2026-12-14T01:52:47.160528+00:00"
-    },
-    "Weixin": {
-      "sha256": "a7b8d44b87f583009a402ff809883f41e28d08824fa621453fae2cc281c244ac",
-      "updated_at_utc": "2026-12-20T04:15:09.751264+00:00"
     },
     "Wells Fargo US": {
       "sha256": "6842a91453de60d19d71ad15d9648e85f2065f3268629cae2ca5cb2319cb7839",
@@ -6560,6 +6564,10 @@
     "DoT": {
       "sha256": "5fb6089f16064cd2e29ae8c4b1839ca37170dcb34a0e7b82c47ba1402b08f7a0",
       "updated_at_utc": "2026-12-14T17:14:05.124416+00:00"
+    },
+    "LAN": {
+      "sha256": "94312602e1e17963c76ae82d2fa2cfb3c227d7f2acc1b37ed42b472ae3654ad3",
+      "updated_at_utc": "2026-12-21T06:44:03.204760+00:00"
     },
     "STUN": {
       "sha256": "1be115e4bd0036702116f07e1a7a85ef79ac2afd920fdf61ff43ebeddb199d5e",
