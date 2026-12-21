@@ -4,7 +4,7 @@
 // Updated: 2026/12/21
 // 如客户端能接管 DNS 设置，请关闭接管 DNS 设置
 
-// 添加自定义域名规则
+// 💡添加自定义域名规则
 // 以下只是备忘，不会生效。实际添加位置：搜索 routing() 内的 const rules = [
 // 将紧接着的 'IP-CIDR6,::/0,REJECT,no-resolve', ...domains, ...addresses, 拆成下面的写法：
 //   'IP-CIDR6,::/0,REJECT,no-resolve',
@@ -15,6 +15,8 @@
 // 按需添加直连规则或成对的代理规则；换成实际域名，保留引号和行尾逗号
 // rules（连接分流规则）按顺序匹配，自定义规则放在 ...domains（现有域名规则）之前才有优先权
 // DIRECT（直连）无需第二条；代理后的 REJECT（拒绝）防止 UDP 落入其他规则，TCP 仍走上一条指定的组
+// 「香港节点」必须存在；已展开订阅没有香港线路时该组不会生成，远程订阅中的地区组也可能为空
+// 可换成「日本节点」「国际AI」「Google」「兜底策略」等已有组名；实际线路由该组当前选择决定
 //
 // DNS 不用跟着每条规则改：direct-nameserver（直连出口解析用的 DNS）已设为 LOCAL_DNS（223.5.5.5 DoH）
 // nameserver（默认 DNS）是 OVERSEAS（默认 8.8.8.8 DoH），查询经「兜底策略」，不会自动跟随「香港节点」
@@ -83,7 +85,6 @@ const PRIORITY = [
 ];
 const OTHER = '兜底策略', STOP = 'REJECT', DIRECT = 'DIRECT';
 const binary = name => ['Ads', 'Privacy', 'pcdn'].includes(name);
-const NODE_PREFIX = '线路 · ';
 const NODE_TYPES = [
   'direct', 'reject', 'reject-drop', 'rejectdrop', 'compatible', 'pass', 'passrule',
   'rematch', 'dns', 'tailscale', 'zerotier', 'easytier'
@@ -128,7 +129,7 @@ function normalizeNodes(rawNodes) {
       filtered++;
       continue;
     }
-    const base = NODE_PREFIX + original.replace(/^线路 · /, '').replace(/[\u0000-\u001f\u007f]/g, ' ');
+    const base = original.replace(/[\u0000-\u001f\u007f]/g, ' ');
     let name = base, index = 2;
     while (used.has(name)) name = base + ' (' + index++ + ')';
     used.add(name);
@@ -163,7 +164,6 @@ function main(config) {
       ...provider,
       override: {
         ...(provider.override || {}),
-        'additional-prefix': NODE_PREFIX,
         'ip-version': 'ipv4'
       },
       'exclude-filter': mergeNoiseFilter(provider['exclude-filter']),
@@ -323,8 +323,7 @@ function makeGroups(nodes, providerNames) {
   const fallback = { proxies: [STOP, ...names, ...nodes.map(node => node.name)], 'default-selected': STOP };
   if (remote) {
     fallback.use = providerNames;
-    // 远程订阅线路由统一前缀识别，提示信息由 exclude-filter 排除
-    fallback.filter = '^线路 · .+';
+    // 提示节点由 exclude-filter 排除
     fallback['exclude-filter'] = NODE_NOISE;
   }
   return [...apps, group(OTHER, 'Locator', fallback), ...regions, ...blocks,
@@ -402,7 +401,7 @@ function areaPattern(row) {
   const short = SHORT_NAMES[key];
   const token = short ? airport : codes + '|' + airport;
   const location = '.*(?:' + places + '|(?:^|[^a-z0-9])(?:' + token + ')(?![a-z]))';
-  const label = short ? '|(?:线路 · )?(?:' + short + ')(?:[-_ ]?[0-9]+)?$' : '';
+  const label = short ? '|(?:' + short + ')(?:[-_ ]?[0-9]+)?$' : '';
   return '^(?:[^🇦-🇿]*(?:' + flags + ')[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:' + location + label + '))';
 }
 
