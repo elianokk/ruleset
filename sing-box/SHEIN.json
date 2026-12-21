@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "open.sheincorp.com",
+        "openapi.sheincorp.cn",
+        "openapi.sheincorp.com"
+      ],
+      "domain_suffix": [
+        "shein.com"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-20T22:38:30.147092+00:00",
+  "built_at_utc": "2026-12-21T00:49:07.040392+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -13,13 +13,13 @@
     "mode": "cached"
   },
   "source_valid_domain_count": 44611,
-  "event": "schedule",
-  "github_run_id": "50689525970",
-  "github_run_attempt": "1",
-  "build_base_sha": "3249d56797377b0e0a2a478a8e98046e4056be61",
+  "event": "local",
+  "github_run_id": null,
+  "github_run_attempt": null,
+  "build_base_sha": null,
   "compiler_sha256": {
-    "mihomo": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
-    "sing-box": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886"
+    "mihomo": "3252ed9449c0e904fd07452b18366b90da77e14a5696e567de11d7839d6cf4b6",
+    "sing-box": "3d017d140f8036abbadb1d66da82511a79db26312e46b2df03f19ec89f5cec1f"
   },
   "added_to_China_Native": 44455,
   "foreign_direct_preserved_count": 12,
@@ -3187,7 +3187,7 @@
       ]
     }
   },
-  "generated_rule_sets": 1646,
+  "generated_rule_sets": 1658,
   "client_formats": {
     "Mihomo": ".mrs",
     "Stash": ".mrs",
@@ -3199,12 +3199,12 @@
     "sing-box": ".srs"
   },
   "compiled_this_run": {
-    "mrs": 0,
+    "mrs": 1692,
     "srs": 0
   },
   "retained_source_removed_domains": 0,
-  "inventory_sha256": "7c427dc4f8fe88eb8eee1af79571ea06580d2771211e0bc3142e43d015301b57",
-  "client_artifacts_sha256": "78ee1dbc017817aabf29b1f394e24dd3c92e64ff80be998675373783385746ff",
+  "inventory_sha256": "fc6460fc7417100361a67b108cffbcef89474dd4846975efef32f9b1ae287cc7",
+  "client_artifacts_sha256": "69d3de20e0c85f59ca9927330590652c70eed9413a8b4b8942a2b2a9535f6cb7",
   "life_cycle_policy": {
     "managed_by_fastoo": 44611,
     "failure_days": 10,
@@ -6336,6 +6336,48 @@
       }
     },
     {
+      "name": "Allegro",
+      "canonical_name": "Allegro",
+      "categories": [
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 1,
+      "suffix_count": 4,
+      "domain_count": 5,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 5,
+      "client_artifacts": {
+        "Mihomo": [
+          "Allegro.mrs"
+        ],
+        "Stash": [
+          "Allegro.mrs"
+        ],
+        "Surge": [
+          "Allegro.list"
+        ],
+        "Loon": [
+          "Allegro.lsr"
+        ],
+        "Quantumult-X": [
+          "Allegro.list"
+        ],
+        "Egern": [
+          "Allegro.yaml"
+        ],
+        "Shadowrocket": [
+          "Allegro.list"
+        ],
+        "sing-box": [
+          "Allegro.srs",
+          "Allegro.json"
+        ]
+      }
+    },
+    {
       "name": "Ally Bank US",
       "canonical_name": "Ally Bank US",
       "categories": [
@@ -6544,6 +6586,48 @@
         "sing-box": [
           "Amazon Luna.srs",
           "Amazon Luna.json"
+        ]
+      }
+    },
+    {
+      "name": "Amazon Marketplace",
+      "canonical_name": "Amazon Marketplace",
+      "categories": [
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 22,
+      "domain_count": 22,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 22,
+      "client_artifacts": {
+        "Mihomo": [
+          "Amazon Marketplace.mrs"
+        ],
+        "Stash": [
+          "Amazon Marketplace.mrs"
+        ],
+        "Surge": [
+          "Amazon Marketplace.list"
+        ],
+        "Loon": [
+          "Amazon Marketplace.lsr"
+        ],
+        "Quantumult-X": [
+          "Amazon Marketplace.list"
+        ],
+        "Egern": [
+          "Amazon Marketplace.yaml"
+        ],
+        "Shadowrocket": [
+          "Amazon Marketplace.list"
+        ],
+        "sing-box": [
+          "Amazon Marketplace.srs",
+          "Amazon Marketplace.json"
         ]
       }
     },
@@ -19822,13 +19906,13 @@
         "E-commerce"
       ],
       "routing": "proxy",
-      "exact_count": 12,
-      "suffix_count": 1207,
-      "domain_count": 1219,
+      "exact_count": 25,
+      "suffix_count": 1278,
+      "domain_count": 1303,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 1219,
+      "total": 1303,
       "client_artifacts": {
         "Mihomo": [
           "E-commerce.mrs"
@@ -21114,6 +21198,48 @@
         "sing-box": [
           "Ethereum.srs",
           "Ethereum.json"
+        ]
+      }
+    },
+    {
+      "name": "Etsy",
+      "canonical_name": "Etsy",
+      "categories": [
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Etsy.mrs"
+        ],
+        "Stash": [
+          "Etsy.mrs"
+        ],
+        "Surge": [
+          "Etsy.list"
+        ],
+        "Loon": [
+          "Etsy.lsr"
+        ],
+        "Quantumult-X": [
+          "Etsy.list"
+        ],
+        "Egern": [
+          "Etsy.yaml"
+        ],
+        "Shadowrocket": [
+          "Etsy.list"
+        ],
+        "sing-box": [
+          "Etsy.srs",
+          "Etsy.json"
         ]
       }
     },
@@ -23226,6 +23352,48 @@
       }
     },
     {
+      "name": "Funko",
+      "canonical_name": "Funko",
+      "categories": [
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 1,
+      "suffix_count": 1,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "Funko.mrs"
+        ],
+        "Stash": [
+          "Funko.mrs"
+        ],
+        "Surge": [
+          "Funko.list"
+        ],
+        "Loon": [
+          "Funko.lsr"
+        ],
+        "Quantumult-X": [
+          "Funko.list"
+        ],
+        "Egern": [
+          "Funko.yaml"
+        ],
+        "Shadowrocket": [
+          "Funko.list"
+        ],
+        "sing-box": [
+          "Funko.srs",
+          "Funko.json"
+        ]
+      }
+    },
+    {
       "name": "Funpay",
       "canonical_name": "Funpay",
       "categories": [
@@ -24402,6 +24570,48 @@
         "sing-box": [
           "Gitlab.srs",
           "Gitlab.json"
+        ]
+      }
+    },
+    {
+      "name": "Glitch Productions",
+      "canonical_name": "Glitch Productions",
+      "categories": [
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 2,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "Glitch Productions.mrs"
+        ],
+        "Stash": [
+          "Glitch Productions.mrs"
+        ],
+        "Surge": [
+          "Glitch Productions.list"
+        ],
+        "Loon": [
+          "Glitch Productions.lsr"
+        ],
+        "Quantumult-X": [
+          "Glitch Productions.list"
+        ],
+        "Egern": [
+          "Glitch Productions.yaml"
+        ],
+        "Shadowrocket": [
+          "Glitch Productions.list"
+        ],
+        "sing-box": [
+          "Glitch Productions.srs",
+          "Glitch Productions.json"
         ]
       }
     },
@@ -34755,6 +34965,48 @@
       }
     },
     {
+      "name": "Mercado Libre",
+      "canonical_name": "Mercado Libre",
+      "categories": [
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 8,
+      "domain_count": 8,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 8,
+      "client_artifacts": {
+        "Mihomo": [
+          "Mercado Libre.mrs"
+        ],
+        "Stash": [
+          "Mercado Libre.mrs"
+        ],
+        "Surge": [
+          "Mercado Libre.list"
+        ],
+        "Loon": [
+          "Mercado Libre.lsr"
+        ],
+        "Quantumult-X": [
+          "Mercado Libre.list"
+        ],
+        "Egern": [
+          "Mercado Libre.yaml"
+        ],
+        "Shadowrocket": [
+          "Mercado Libre.list"
+        ],
+        "sing-box": [
+          "Mercado Libre.srs",
+          "Mercado Libre.json"
+        ]
+      }
+    },
+    {
       "name": "Meta",
       "canonical_name": "Meta",
       "categories": [
@@ -45103,6 +45355,48 @@
       }
     },
     {
+      "name": "SHEIN",
+      "canonical_name": "SHEIN",
+      "categories": [
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 3,
+      "suffix_count": 1,
+      "domain_count": 4,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 4,
+      "client_artifacts": {
+        "Mihomo": [
+          "SHEIN.mrs"
+        ],
+        "Stash": [
+          "SHEIN.mrs"
+        ],
+        "Surge": [
+          "SHEIN.list"
+        ],
+        "Loon": [
+          "SHEIN.lsr"
+        ],
+        "Quantumult-X": [
+          "SHEIN.list"
+        ],
+        "Egern": [
+          "SHEIN.yaml"
+        ],
+        "Shadowrocket": [
+          "SHEIN.list"
+        ],
+        "sing-box": [
+          "SHEIN.srs",
+          "SHEIN.json"
+        ]
+      }
+    },
+    {
       "name": "SMBC JP",
       "canonical_name": "SMBC JP",
       "categories": [
@@ -51334,6 +51628,48 @@
       }
     },
     {
+      "name": "Temu",
+      "canonical_name": "Temu",
+      "categories": [
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Temu.mrs"
+        ],
+        "Stash": [
+          "Temu.mrs"
+        ],
+        "Surge": [
+          "Temu.list"
+        ],
+        "Loon": [
+          "Temu.lsr"
+        ],
+        "Quantumult-X": [
+          "Temu.list"
+        ],
+        "Egern": [
+          "Temu.yaml"
+        ],
+        "Shadowrocket": [
+          "Temu.list"
+        ],
+        "sing-box": [
+          "Temu.srs",
+          "Temu.json"
+        ]
+      }
+    },
+    {
       "name": "Tencent",
       "canonical_name": "Tencent",
       "categories": [
@@ -52679,6 +53015,48 @@
       }
     },
     {
+      "name": "TikTok Shop",
+      "canonical_name": "TikTok Shop",
+      "categories": [
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 9,
+      "suffix_count": 4,
+      "domain_count": 13,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 13,
+      "client_artifacts": {
+        "Mihomo": [
+          "TikTok Shop.mrs"
+        ],
+        "Stash": [
+          "TikTok Shop.mrs"
+        ],
+        "Surge": [
+          "TikTok Shop.list"
+        ],
+        "Loon": [
+          "TikTok Shop.lsr"
+        ],
+        "Quantumult-X": [
+          "TikTok Shop.list"
+        ],
+        "Egern": [
+          "TikTok Shop.yaml"
+        ],
+        "Shadowrocket": [
+          "TikTok Shop.list"
+        ],
+        "sing-box": [
+          "TikTok Shop.srs",
+          "TikTok Shop.json"
+        ]
+      }
+    },
+    {
       "name": "Tilda",
       "canonical_name": "Tilda",
       "categories": [
@@ -52927,6 +53305,48 @@
         "sing-box": [
           "Together AI.srs",
           "Together AI.json"
+        ]
+      }
+    },
+    {
+      "name": "Tokopedia",
+      "canonical_name": "Tokopedia",
+      "categories": [
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Tokopedia.mrs"
+        ],
+        "Stash": [
+          "Tokopedia.mrs"
+        ],
+        "Surge": [
+          "Tokopedia.list"
+        ],
+        "Loon": [
+          "Tokopedia.lsr"
+        ],
+        "Quantumult-X": [
+          "Tokopedia.list"
+        ],
+        "Egern": [
+          "Tokopedia.yaml"
+        ],
+        "Shadowrocket": [
+          "Tokopedia.list"
+        ],
+        "sing-box": [
+          "Tokopedia.srs",
+          "Tokopedia.json"
         ]
       }
     },
@@ -55701,6 +56121,48 @@
         "sing-box": [
           "Vimeo.srs",
           "Vimeo.json"
+        ]
+      }
+    },
+    {
+      "name": "Vinted",
+      "canonical_name": "Vinted",
+      "categories": [
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 1,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Vinted.mrs"
+        ],
+        "Stash": [
+          "Vinted.mrs"
+        ],
+        "Surge": [
+          "Vinted.list"
+        ],
+        "Loon": [
+          "Vinted.lsr"
+        ],
+        "Quantumult-X": [
+          "Vinted.list"
+        ],
+        "Egern": [
+          "Vinted.yaml"
+        ],
+        "Shadowrocket": [
+          "Vinted.list"
+        ],
+        "sing-box": [
+          "Vinted.srs",
+          "Vinted.json"
         ]
       }
     },
@@ -59406,6 +59868,48 @@
         "sing-box": [
           "ZB.srs",
           "ZB.json"
+        ]
+      }
+    },
+    {
+      "name": "Zalando",
+      "canonical_name": "Zalando",
+      "categories": [
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 0,
+      "suffix_count": 28,
+      "domain_count": 28,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 28,
+      "client_artifacts": {
+        "Mihomo": [
+          "Zalando.mrs"
+        ],
+        "Stash": [
+          "Zalando.mrs"
+        ],
+        "Surge": [
+          "Zalando.list"
+        ],
+        "Loon": [
+          "Zalando.lsr"
+        ],
+        "Quantumult-X": [
+          "Zalando.list"
+        ],
+        "Egern": [
+          "Zalando.yaml"
+        ],
+        "Shadowrocket": [
+          "Zalando.list"
+        ],
+        "sing-box": [
+          "Zalando.srs",
+          "Zalando.json"
         ]
       }
     },

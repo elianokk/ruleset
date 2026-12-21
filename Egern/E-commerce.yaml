@@ -1,9 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 1219
+# Updated: 2026/12/21
+# Rule Count: 1303
 
 domain_set:
+  - a.allegroimg.com
   - api-p.videomarket.jp
   - community.ebay.cn
   - developer.newegg.com
@@ -12,8 +13,20 @@ domain_set:
   - funko.my.site.com
   - kb.newegg.com
   - merchant.tmall.hk
+  - open.sheincorp.com
+  - openapi.sheincorp.cn
+  - openapi.sheincorp.com
   - rule.tmall.hk
+  - seller-id.tiktok.com
+  - seller-my.tiktok.com
+  - seller-ph.tiktok.com
+  - seller-sg.tiktok.com
+  - seller-th.tiktok.com
+  - seller-uk.tiktok.com
+  - seller-us.tiktok.com
+  - seller-vn.tiktok.com
   - sellerportal.newegg.com
+  - shop.tiktok.com
   - www.newegg.com
   - www.tmall.hk
 
@@ -189,7 +202,33 @@ domain_suffix_set:
   - airmax360.com
   - aliexpress-media.com
   - aliexpress.com
+  - allegro.cz
+  - allegro.hu
+  - allegro.pl
+  - allegro.sk
   - allkeyshop.com
+  - amazon.ae
+  - amazon.ca
+  - amazon.co.jp
+  - amazon.co.uk
+  - amazon.com
+  - amazon.com.au
+  - amazon.com.be
+  - amazon.com.br
+  - amazon.com.mx
+  - amazon.com.tr
+  - amazon.de
+  - amazon.eg
+  - amazon.es
+  - amazon.fr
+  - amazon.ie
+  - amazon.in
+  - amazon.it
+  - amazon.nl
+  - amazon.pl
+  - amazon.sa
+  - amazon.se
+  - amazon.sg
   - apiauto.ru
   - appsonebay.net
   - asebay.com
@@ -508,6 +547,7 @@ domain_suffix_set:
   - eneba.games
   - epinions.com
   - etradebook.ru
+  - etsy.com
   - eu-consumer-empowerment.com
   - ewisdom.us.kg
   - expertmaker.com
@@ -700,6 +740,14 @@ domain_suffix_set:
   - loveminiso.com.br
   - makeship.com
   - marketexecutive.net
+  - mercadolibre.cl
+  - mercadolibre.com
+  - mercadolibre.com.ar
+  - mercadolibre.com.co
+  - mercadolibre.com.mx
+  - mercadolibre.com.pe
+  - mercadolibre.com.uy
+  - mercadolivre.com.br
   - miadidas.com
   - micoach.com
   - milofetch.com
@@ -1003,6 +1051,7 @@ domain_suffix_set:
   - rwbgeo.ru
   - sale-nikeshoes.com
   - sfunpay.com
+  - shein.com
   - shop.app
   - shopadidas.ca
   - shopadidas.com
@@ -1058,6 +1107,7 @@ domain_suffix_set:
   - technogym.su
   - telebay.com
   - telesell.com
+  - temu.com
   - terapeack.com
   - terapeak.ca
   - terapeak.com
@@ -1073,7 +1123,12 @@ domain_suffix_set:
   - theebayshop.com
   - theopportunityproject.org
   - tiendabestbuy.com
+  - tiktok-shops.com
+  - tiktokglobalshop.com
+  - tiktokglobalshopv.com
+  - tiktokshop.com
   - toget.com.tw
+  - tokopedia.com
   - towerauction.com
   - unbrandedproducts.com
   - vamo.com
@@ -1088,6 +1143,7 @@ domain_suffix_set:
   - viber.me
   - viki.com
   - vildberis.ru
+  - vinted.com
   - vsemrabota.ru
   - w-mt.co
   - waildberies.ru
@@ -1225,3 +1281,31 @@ domain_suffix_set:
   - xxbay.com
   - yibei.org
   - youtooz.com
+  - zalando-lounge.com
+  - zalando.at
+  - zalando.be
+  - zalando.ch
+  - zalando.co.uk
+  - zalando.com
+  - zalando.cz
+  - zalando.de
+  - zalando.dk
+  - zalando.ee
+  - zalando.es
+  - zalando.fi
+  - zalando.fr
+  - zalando.hr
+  - zalando.hu
+  - zalando.ie
+  - zalando.it
+  - zalando.lt
+  - zalando.lu
+  - zalando.lv
+  - zalando.nl
+  - zalando.no
+  - zalando.pl
+  - zalando.pt
+  - zalando.ro
+  - zalando.se
+  - zalando.si
+  - zalando.sk

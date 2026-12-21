@@ -86,6 +86,11 @@ VERIFIED = {
     # product detail and the brand bundle instead of quarantining the word
     # "account" as a possible impersonation lead.
     'disneyaccount.com': ('disney', {'Disney', 'Disney Plus', 'Media Intl'}),
+    # SHEIN Open Platform publishes these exact production API hosts.
+    # The generic name-risk check sees ``openapi`` as a one-edit variant of
+    # ``openai``; official evidence makes that a false positive here.
+    'openapi.sheincorp.com': ('external-approved', {'SHEIN', 'E-commerce'}),
+    'openapi.sheincorp.cn': ('external-approved', {'SHEIN', 'E-commerce'}),
 }
 
 
@@ -93,7 +98,7 @@ def verified_use(name, kind, host, source):
     if host not in VERIFIED:
         return False
     origin, names = VERIFIED[host]
-    expected = 'exact' if host == 'lazer.ppy.sh' else 'suffix'
+    expected = 'exact' if host in {'lazer.ppy.sh', 'openapi.sheincorp.com', 'openapi.sheincorp.cn'} else 'suffix'
     return kind == expected and name in names and source == origin
 
 

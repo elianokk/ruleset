@@ -2798,5 +2798,33 @@
         "impact": "Alibaba Cloud Intl no longer publishes the broad parent suffix. cn.alibabacloud.com remains in the mainland Alibaba Cloud route; regional international domains remain separate."
       }
     }
+  },
+  "Amazon Marketplace": {
+    "reason": "Remove four Amazon country roots from the international e-commerce fine scope after checking the current official marketplace list. Keep the roots in the Amazon brand because the pinned upstream Amazon source still classifies them; do not infer a separate local marketplace from the brand namespace alone.",
+    "moves": {
+      "+.amazon.cl": "Amazon",
+      "+.amazon.com.co": "Amazon",
+      "+.amazon.com.ng": "Amazon",
+      "+.amazon.lu": "Amazon"
+    },
+    "evidence": [
+      "https://sell.amazon.com/global-selling",
+      "https://www.amazon.com/"
+    ],
+    "impact": "Amazon Marketplace and E-commerce stop publishing these four roots as standalone marketplace evidence. Amazon retains the upstream brand coverage, while the other 22 marketplace roots remain in Amazon Marketplace and E-commerce."
+  },
+  "E-commerce": {
+    "reason": "Remove four Amazon country roots from the international e-commerce fine scope after checking the current official marketplace list. Keep the roots in the Amazon brand because the pinned upstream Amazon source still classifies them; do not infer a separate local marketplace from the brand namespace alone.",
+    "moves": {
+      "+.amazon.cl": "Amazon",
+      "+.amazon.com.co": "Amazon",
+      "+.amazon.com.ng": "Amazon",
+      "+.amazon.lu": "Amazon"
+    },
+    "evidence": [
+      "https://sell.amazon.com/global-selling",
+      "https://www.amazon.com/"
+    ],
+    "impact": "Amazon Marketplace and E-commerce stop publishing these four roots as standalone marketplace evidence. Amazon retains the upstream brand coverage, while the other 22 marketplace roots remain in Amazon Marketplace and E-commerce."
   }
 }

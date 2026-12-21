@@ -1,0 +1,5 @@
+DOMAIN,a.allegroimg.com
+DOMAIN-SUFFIX,allegro.cz
+DOMAIN-SUFFIX,allegro.hu
+DOMAIN-SUFFIX,allegro.pl
+DOMAIN-SUFFIX,allegro.sk

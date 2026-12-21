@@ -1,0 +1,7 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/21
+# Rule Count: 2
+
+host,funko.my.site.com,proxy
+host-suffix,funko.com,proxy

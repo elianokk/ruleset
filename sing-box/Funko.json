@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "funko.my.site.com"
+      ],
+      "domain_suffix": [
+        "funko.com"
+      ]
+    }
+  ]
+}

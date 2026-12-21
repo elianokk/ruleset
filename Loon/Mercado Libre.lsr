@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/21
+# Rule Count: 8
+
+DOMAIN-SUFFIX,mercadolibre.cl
+DOMAIN-SUFFIX,mercadolibre.com
+DOMAIN-SUFFIX,mercadolibre.com.ar
+DOMAIN-SUFFIX,mercadolibre.com.co
+DOMAIN-SUFFIX,mercadolibre.com.mx
+DOMAIN-SUFFIX,mercadolibre.com.pe
+DOMAIN-SUFFIX,mercadolibre.com.uy
+DOMAIN-SUFFIX,mercadolivre.com.br

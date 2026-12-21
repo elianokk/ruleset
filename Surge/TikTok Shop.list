@@ -1,0 +1,18 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/21
+# Rule Count: 13
+
+DOMAIN,seller-id.tiktok.com
+DOMAIN,seller-my.tiktok.com
+DOMAIN,seller-ph.tiktok.com
+DOMAIN,seller-sg.tiktok.com
+DOMAIN,seller-th.tiktok.com
+DOMAIN,seller-uk.tiktok.com
+DOMAIN,seller-us.tiktok.com
+DOMAIN,seller-vn.tiktok.com
+DOMAIN,shop.tiktok.com
+DOMAIN-SUFFIX,tiktok-shops.com
+DOMAIN-SUFFIX,tiktokglobalshop.com
+DOMAIN-SUFFIX,tiktokglobalshopv.com
+DOMAIN-SUFFIX,tiktokshop.com

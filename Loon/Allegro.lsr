@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/21
+# Rule Count: 5
+
+DOMAIN,a.allegroimg.com
+DOMAIN-SUFFIX,allegro.cz
+DOMAIN-SUFFIX,allegro.hu
+DOMAIN-SUFFIX,allegro.pl
+DOMAIN-SUFFIX,allegro.sk

@@ -108,7 +108,7 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
 | Developer | 795 | 开发者平台、代码托管、构建和软件开发服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Developer.list) | 2026/12/20 |
-| E-commerce | 1,219 | 国际电商、零售与购物平台 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/E-commerce.list) | 2026/12/20 |
+| E-commerce | 1,303 | 国际电商、零售与购物平台 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/E-commerce.list) | 2026/12/21 |
 | Academic | 479 | 学术出版、论文检索与研究服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Academic.list) | 2026/12/15 |
 | Cloud Storage | 58 | 网盘、文件同步与云端存储服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Cloud%20Storage.list) | 2026/12/13 |
 | Communication | 304 | 即时通信、协作与社区消息服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Communication.list) | 2026/12/20 |
@@ -247,11 +247,13 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。�
 | Alipay MO | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alipay%20MO.list) | 2026/12/11 |
 | Aliyun | 64 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Aliyun.list) | 2026/12/15 |
 | aliyun-drive | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/aliyun-drive.list) | 2026/12/15 |
+| Allegro | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Allegro.list) | 2026/12/21 |
 | Ally Bank US | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ally%20Bank%20US.list) | 2026/12/14 |
 | Alma | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alma.list) | 2026/12/13 |
 | amap | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/amap.list) | 2026/12/11 |
 | Amazon CN | 51 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Amazon%20CN.list) | 2026/12/13 |
 | Amazon Luna | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Amazon%20Luna.list) | 2026/12/11 |
+| Amazon Marketplace | 22 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Amazon%20Marketplace.list) | 2026/12/21 |
 | Amazon Music | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Amazon%20Music.list) | 2026/12/11 |
 | Amazon Pay | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Amazon%20Pay.list) | 2026/12/11 |
 | Amazon Trust | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Amazon%20Trust.list) | 2026/12/13 |
@@ -645,6 +647,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。�
 | Esri | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Esri.list) | 2026/12/15 |
 | Ethereum | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ethereum.list) | 2026/12/11 |
 | eToro | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/eToro.list) | 2026/12/13 |
+| Etsy | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Etsy.list) | 2026/12/21 |
 | Eurogamer | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Eurogamer.list) | 2026/12/11 |
 | Euronews | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Euronews.list) | 2026/12/11 |
 | everbright | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/everbright.list) | 2026/12/11 |
@@ -697,6 +700,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。�
 | Freenode | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Freenode.list) | 2026/12/13 |
 | Freetrade | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Freetrade.list) | 2026/12/13 |
 | Ftv | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ftv.list) | 2026/12/11 |
+| Funko | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Funko.list) | 2026/12/21 |
 | Funpay | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Funpay.list) | 2026/12/13 |
 | Fusion Bank HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Fusion%20Bank%20HK.list) | 2026/12/11 |
 | Futu | 20 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Futu.list) | 2026/12/13 |
@@ -726,6 +730,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。�
 | Github1S | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Github1S.list) | 2026/12/13 |
 | Gitlab | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Gitlab.list) | 2026/12/13 |
 | gitv | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/gitv.list) | 2026/12/11 |
+| Glitch Productions | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Glitch%20Productions.list) | 2026/12/21 |
 | Globalsign | 14 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Globalsign.list) | 2026/12/13 |
 | Globalvoices | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Globalvoices.list) | 2026/12/11 |
 | Globo | 40 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Globo.list) | 2026/12/11 |
@@ -1026,6 +1031,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。�
 | Meituan | 19 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Meituan.list) | 2026/12/11 |
 | meizu | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/meizu.list) | 2026/12/11 |
 | Mempool Space | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Mempool%20Space.list) | 2026/12/11 |
+| Mercado Libre | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Mercado%20Libre.list) | 2026/12/21 |
 | Meta AI | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Meta%20AI.list) | 2026/12/13 |
 | Metabrainz | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Metabrainz.list) | 2026/12/13 |
 | Metacritic | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Metacritic.list) | 2026/12/11 |
@@ -1333,6 +1339,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。�
 | SF Express | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/SF%20Express.list) | 2026/12/11 |
 | shanbay | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/shanbay.list) | 2026/12/11 |
 | Shazam | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Shazam.list) | 2026/12/13 |
+| SHEIN | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/SHEIN.list) | 2026/12/21 |
 | Shinhan Bank KR | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Shinhan%20Bank%20KR.list) | 2026/12/11 |
 | ShiZai AI | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ShiZai%20AI.list) | 2026/12/11 |
 | Shopee | 19 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Shopee.list) | 2026/12/13 |
@@ -1453,6 +1460,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。�
 | Telegram | 33 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Telegram.list) | 2026/12/12 |
 | Telekom | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Telekom.list) | 2026/12/13 |
 | Temp Mail | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Temp%20Mail.list) | 2026/12/13 |
+| Temu | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Temu.list) | 2026/12/21 |
 | Tencent | 545 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent.list) | 2026/12/20 |
 | Tencent Cloud | 286 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent%20Cloud.list) | 2026/12/20 |
 | Tencent Cloud Intl | 63 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent%20Cloud%20Intl.list) | 2026/12/20 |
@@ -1490,6 +1498,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。�
 | Tidal | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tidal.list) | 2026/12/11 |
 | Tide | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tide.list) | 2026/12/13 |
 | TikTok | 36 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TikTok.list) | 2026/12/19 |
+| TikTok Shop | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TikTok%20Shop.list) | 2026/12/21 |
 | Tilda | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tilda.list) | 2026/12/13 |
 | Time | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Time.list) | 2026/12/11 |
 | Tmall | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tmall.list) | 2026/12/11 |
@@ -1497,6 +1506,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。�
 | Tmdb | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tmdb.list) | 2026/12/11 |
 | tmtpost | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/tmtpost.list) | 2026/12/11 |
 | Together AI | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Together%20AI.list) | 2026/12/11 |
+| Tokopedia | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tokopedia.list) | 2026/12/21 |
 | Tokyo Sports | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tokyo%20Sports.list) | 2026/12/11 |
 | TON Network | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TON%20Network.list) | 2026/12/11 |
 | tongcheng | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/tongcheng.list) | 2026/12/11 |
@@ -1571,6 +1581,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。�
 | vgtime | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/vgtime.list) | 2026/12/11 |
 | Viber | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Viber.list) | 2026/12/11 |
 | Vimeo | 16 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Vimeo.list) | 2026/12/11 |
+| Vinted | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Vinted.list) | 2026/12/21 |
 | Visa | 151 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Visa.list) | 2026/12/11 |
 | Visa CN | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Visa%20CN.list) | 2026/12/11 |
 | Visualarts | 14 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Visualarts.list) | 2026/12/11 |
@@ -1690,6 +1701,7 @@ PrivateTracker 和 STUN 可分别指定线路，两者都不在 Privacy 中。�
 | Z Library | 48 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Z%20Library.list) | 2026/12/13 |
 | Z.ai | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Z.ai.list) | 2026/12/14 |
 | ZA Bank HK | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ZA%20Bank%20HK.list) | 2026/12/11 |
+| Zalando | 28 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Zalando.list) | 2026/12/21 |
 | Zaobao | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Zaobao.list) | 2026/12/11 |
 | ZB | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ZB.list) | 2026/12/11 |
 | zdns | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/zdns.list) | 2026/12/11 |

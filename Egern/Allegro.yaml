@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/21
+# Rule Count: 5
+
+domain_set:
+  - a.allegroimg.com
+
+domain_suffix_set:
+  - allegro.cz
+  - allegro.hu
+  - allegro.pl
+  - allegro.sk

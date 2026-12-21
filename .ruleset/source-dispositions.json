@@ -994,9 +994,9 @@
       "full": 134
     },
     "resolved_attribute_counts": {
-      "ads": 3,
       "cn": 1,
-      "telemetry": 1
+      "telemetry": 1,
+      "ads": 3
     },
     "categories": [
       "Brand Bundles"
@@ -1405,8 +1405,8 @@
     },
     "resolved_attribute_counts": {
       "ads": 87,
-      "!cn": 39,
       "telemetry": 47,
+      "!cn": 39,
       "cn": 4
     },
     "categories": [],
@@ -1485,9 +1485,9 @@
       "domain": 90
     },
     "resolved_attribute_counts": {
-      "!cn": 17,
       "ads": 9,
-      "telemetry": 2
+      "telemetry": 2,
+      "!cn": 17
     },
     "categories": [],
     "output_names": [
@@ -1581,10 +1581,10 @@
       "regexp": 2
     },
     "resolved_attribute_counts": {
-      "!cn": 7,
       "ads": 55,
       "cn": 126,
-      "telemetry": 5
+      "telemetry": 5,
+      "!cn": 7
     },
     "categories": [],
     "output_names": [],
@@ -2270,8 +2270,8 @@
       "swift"
     ],
     "resolved_kind_counts": {
-      "full": 255,
-      "domain": 1455
+      "domain": 1455,
+      "full": 255
     },
     "resolved_attribute_counts": {
       "cn": 304,
@@ -2372,8 +2372,8 @@
       "apple-music"
     ],
     "resolved_kind_counts": {
-      "full": 8,
-      "domain": 11
+      "domain": 11,
+      "full": 8
     },
     "resolved_attribute_counts": {
       "cn": 8
@@ -2772,8 +2772,8 @@
       "asobo"
     ],
     "resolved_kind_counts": {
-      "full": 1,
-      "domain": 2
+      "domain": 2,
+      "full": 1
     },
     "resolved_attribute_counts": {},
     "categories": [],
@@ -3862,8 +3862,8 @@
       "binance"
     ],
     "resolved_kind_counts": {
-      "domain": 43,
-      "full": 2
+      "full": 2,
+      "domain": 43
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -4117,8 +4117,8 @@
       "blizzard"
     ],
     "resolved_kind_counts": {
-      "domain": 16,
-      "full": 9
+      "full": 9,
+      "domain": 16
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -5795,8 +5795,8 @@
     "resolved_attribute_counts": {
       "ads": 746,
       "telemetry": 239,
-      "cn": 4,
-      "!cn": 3
+      "!cn": 3,
+      "cn": 4
     },
     "categories": [],
     "output_names": [],
@@ -5873,13 +5873,13 @@
       "youmind"
     ],
     "resolved_kind_counts": {
-      "full": 45,
       "domain": 205,
+      "full": 45,
       "regexp": 1
     },
     "resolved_attribute_counts": {
-      "telemetry": 9,
       "ads": 6,
+      "telemetry": 9,
       "!cn": 7
     },
     "categories": [],
@@ -5921,13 +5921,13 @@
       "youmind"
     ],
     "resolved_kind_counts": {
-      "full": 45,
       "domain": 205,
+      "full": 45,
       "regexp": 1
     },
     "resolved_attribute_counts": {
-      "telemetry": 9,
       "ads": 6,
+      "telemetry": 9,
       "!cn": 7
     },
     "categories": [],
@@ -6116,8 +6116,8 @@
       "symantec"
     ],
     "resolved_kind_counts": {
-      "domain": 68,
-      "full": 98
+      "full": 98,
+      "domain": 68
     },
     "resolved_attribute_counts": {
       "cn": 98
@@ -6929,13 +6929,13 @@
       "zscaler"
     ],
     "resolved_kind_counts": {
-      "full": 989,
       "domain": 7720,
+      "full": 989,
       "regexp": 6
     },
     "resolved_attribute_counts": {
-      "cn": 849,
       "ads": 224,
+      "cn": 849,
       "telemetry": 63,
       "!cn": 16
     },
@@ -7030,8 +7030,8 @@
       "full": 8
     },
     "resolved_attribute_counts": {
-      "cn": 1,
-      "telemetry": 2
+      "telemetry": 2,
+      "cn": 1
     },
     "categories": [],
     "output_names": [],
@@ -7161,13 +7161,13 @@
     ],
     "resolved_kind_counts": {
       "domain": 647,
-      "regexp": 1,
-      "full": 96
+      "full": 96,
+      "regexp": 1
     },
     "resolved_attribute_counts": {
       "cn": 25,
-      "telemetry": 14,
-      "ads": 8
+      "ads": 8,
+      "telemetry": 14
     },
     "categories": [],
     "output_names": [],
@@ -7425,9 +7425,9 @@
       "full": 39
     },
     "resolved_attribute_counts": {
-      "cn": 80,
       "ads": 45,
-      "telemetry": 7
+      "telemetry": 7,
+      "cn": 80
     },
     "categories": [],
     "output_names": [],
@@ -7731,8 +7731,8 @@
       "category-emby"
     ],
     "resolved_kind_counts": {
-      "full": 52,
-      "domain": 31
+      "domain": 31,
+      "full": 52
     },
     "resolved_attribute_counts": {},
     "categories": [],
@@ -8015,8 +8015,8 @@
     },
     "resolved_attribute_counts": {
       "cn": 105,
-      "ads": 9,
       "!cn": 41,
+      "ads": 9,
       "telemetry": 4
     },
     "categories": [],
@@ -8186,8 +8186,8 @@
       "yy"
     ],
     "resolved_kind_counts": {
-      "full": 23,
       "domain": 945,
+      "full": 23,
       "regexp": 1
     },
     "resolved_attribute_counts": {
@@ -8270,8 +8270,8 @@
     },
     "resolved_attribute_counts": {
       "cn": 28,
-      "ads": 3,
-      "telemetry": 2
+      "telemetry": 2,
+      "ads": 3
     },
     "categories": [],
     "output_names": [],
@@ -8660,8 +8660,8 @@
     },
     "resolved_attribute_counts": {
       "cn": 38,
-      "telemetry": 4,
-      "ads": 4
+      "ads": 4,
+      "telemetry": 4
     },
     "categories": [],
     "output_names": [],
@@ -8746,8 +8746,8 @@
     },
     "resolved_attribute_counts": {
       "cn": 37,
-      "ads": 2,
-      "telemetry": 3
+      "telemetry": 3,
+      "ads": 2
     },
     "categories": [],
     "output_names": [],
@@ -9822,8 +9822,8 @@
       "category-ntp-cn"
     ],
     "resolved_kind_counts": {
-      "domain": 4,
-      "full": 19
+      "full": 19,
+      "domain": 4
     },
     "resolved_attribute_counts": {
       "cn": 23
@@ -9880,9 +9880,9 @@
       "category-number-verification-cn"
     ],
     "resolved_kind_counts": {
-      "domain": 1,
+      "regexp": 1,
       "full": 5,
-      "regexp": 1
+      "domain": 1
     },
     "resolved_attribute_counts": {},
     "categories": [],
@@ -10209,8 +10209,8 @@
       "category-public-tracker"
     ],
     "resolved_kind_counts": {
-      "full": 190,
-      "domain": 72
+      "domain": 72,
+      "full": 190
     },
     "resolved_attribute_counts": {},
     "categories": [],
@@ -10232,8 +10232,8 @@
       "teamviewer"
     ],
     "resolved_kind_counts": {
-      "full": 2,
-      "domain": 6
+      "domain": 6,
+      "full": 2
     },
     "resolved_attribute_counts": {
       "cn": 1
@@ -10408,13 +10408,13 @@
       "yandex"
     ],
     "resolved_kind_counts": {
-      "domain": 2252,
-      "full": 236
+      "full": 236,
+      "domain": 2252
     },
     "resolved_attribute_counts": {
-      "cn": 98,
       "ads": 189,
-      "telemetry": 50
+      "telemetry": 50,
+      "cn": 98
     },
     "categories": [],
     "output_names": [],
@@ -10473,8 +10473,8 @@
       "z-library"
     ],
     "resolved_kind_counts": {
-      "domain": 395,
-      "full": 90
+      "full": 90,
+      "domain": 395
     },
     "resolved_attribute_counts": {},
     "categories": [],
@@ -10765,8 +10765,8 @@
     ],
     "resolved_kind_counts": {
       "domain": 326,
-      "regexp": 1,
-      "full": 2
+      "full": 2,
+      "regexp": 1
     },
     "resolved_attribute_counts": {
       "cn": 18,
@@ -10957,10 +10957,10 @@
       "full": 66
     },
     "resolved_attribute_counts": {
-      "ads": 198,
       "telemetry": 239,
-      "cn": 4,
-      "!cn": 1
+      "ads": 198,
+      "!cn": 1,
+      "cn": 4
     },
     "categories": [],
     "output_names": [],
@@ -11169,8 +11169,8 @@
       "category-wiki-cn"
     ],
     "resolved_kind_counts": {
-      "domain": 13,
-      "full": 2
+      "full": 2,
+      "domain": 13
     },
     "resolved_attribute_counts": {},
     "categories": [],
@@ -11192,8 +11192,8 @@
       "cavporn"
     ],
     "resolved_kind_counts": {
-      "regexp": 1,
-      "domain": 2
+      "domain": 2,
+      "regexp": 1
     },
     "resolved_attribute_counts": {},
     "categories": [],
@@ -11945,8 +11945,8 @@
       "webex"
     ],
     "resolved_kind_counts": {
-      "domain": 119,
-      "full": 2
+      "full": 2,
+      "domain": 119
     },
     "resolved_attribute_counts": {
       "cn": 4
@@ -13262,8 +13262,8 @@
       "connectivity-check"
     ],
     "resolved_kind_counts": {
-      "domain": 11,
-      "full": 17
+      "full": 17,
+      "domain": 11
     },
     "resolved_attribute_counts": {
       "cn": 10
@@ -13593,8 +13593,8 @@
       "csis"
     ],
     "resolved_kind_counts": {
-      "full": 1,
-      "domain": 1
+      "domain": 1,
+      "full": 1
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -14332,8 +14332,8 @@
       "deribit"
     ],
     "resolved_kind_counts": {
-      "full": 1,
-      "domain": 1
+      "domain": 1,
+      "full": 1
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -14941,8 +14941,8 @@
       "docker"
     ],
     "resolved_kind_counts": {
-      "full": 2,
-      "domain": 4
+      "domain": 4,
+      "full": 2
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -16666,8 +16666,8 @@
       "fandom"
     ],
     "resolved_kind_counts": {
-      "full": 1,
-      "domain": 11
+      "domain": 11,
+      "full": 1
     },
     "resolved_attribute_counts": {},
     "categories": [],
@@ -17142,12 +17142,12 @@
       "firebase"
     ],
     "resolved_kind_counts": {
-      "full": 16,
-      "domain": 7
+      "domain": 7,
+      "full": 16
     },
     "resolved_attribute_counts": {
-      "telemetry": 5,
-      "cn": 3
+      "cn": 3,
+      "telemetry": 5
     },
     "categories": [
       "Developer"
@@ -17498,8 +17498,8 @@
       "fontshop"
     ],
     "resolved_kind_counts": {
-      "full": 1,
-      "domain": 3
+      "domain": 3,
+      "full": 1
     },
     "resolved_attribute_counts": {},
     "categories": [],
@@ -17592,8 +17592,8 @@
       "forza"
     ],
     "resolved_kind_counts": {
-      "domain": 4,
-      "full": 1
+      "full": 1,
+      "domain": 4
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -19283,8 +19283,8 @@
       "regexp": 157
     },
     "resolved_attribute_counts": {
-      "cn": 1129,
       "ads": 300,
+      "cn": 1129,
       "!cn": 67,
       "telemetry": 93
     },
@@ -20180,8 +20180,8 @@
       "gigabyte"
     ],
     "resolved_kind_counts": {
-      "domain": 4,
-      "full": 3
+      "full": 3,
+      "domain": 4
     },
     "resolved_attribute_counts": {
       "cn": 2
@@ -20616,13 +20616,13 @@
       "gog"
     ],
     "resolved_kind_counts": {
-      "domain": 5,
-      "full": 3
+      "full": 3,
+      "domain": 5
     },
     "resolved_attribute_counts": {
-      "cn": 1,
       "ads": 1,
-      "telemetry": 1
+      "telemetry": 1,
+      "cn": 1
     },
     "categories": [
       "Games Intl",
@@ -20737,10 +20737,10 @@
       "regexp": 2
     },
     "resolved_attribute_counts": {
-      "!cn": 7,
       "ads": 55,
       "cn": 126,
-      "telemetry": 5
+      "telemetry": 5,
+      "!cn": 7
     },
     "categories": [
       "Brand Bundles"
@@ -20828,8 +20828,8 @@
     ],
     "resolved_kind_counts": {
       "domain": 7,
-      "regexp": 2,
-      "full": 1
+      "full": 1,
+      "regexp": 2
     },
     "resolved_attribute_counts": {
       "cn": 3
@@ -21445,8 +21445,8 @@
       "hanyi"
     ],
     "resolved_kind_counts": {
-      "full": 2,
-      "domain": 5
+      "domain": 5,
+      "full": 2
     },
     "resolved_attribute_counts": {},
     "categories": [],
@@ -22131,8 +22131,8 @@
       "homebrew"
     ],
     "resolved_kind_counts": {
-      "domain": 1,
-      "full": 1
+      "full": 1,
+      "domain": 1
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -22676,8 +22676,8 @@
       "humblebundle"
     ],
     "resolved_kind_counts": {
-      "domain": 1,
-      "full": 1
+      "full": 1,
+      "domain": 1
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -23530,8 +23530,8 @@
       "imperialcollege"
     ],
     "resolved_kind_counts": {
-      "full": 1,
-      "domain": 3
+      "domain": 3,
+      "full": 1
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -23892,8 +23892,8 @@
     },
     "resolved_attribute_counts": {
       "ads": 10,
-      "!cn": 1,
-      "telemetry": 2
+      "telemetry": 2,
+      "!cn": 1
     },
     "categories": [],
     "output_names": [
@@ -24268,8 +24268,8 @@
       "domain": 255
     },
     "resolved_attribute_counts": {
-      "!cn": 4,
       "ads": 8,
+      "!cn": 4,
       "telemetry": 1
     },
     "categories": [],
@@ -24348,8 +24348,8 @@
       "jfrog"
     ],
     "resolved_kind_counts": {
-      "full": 1,
-      "domain": 3
+      "domain": 3,
+      "full": 1
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -24650,8 +24650,8 @@
       "juejin"
     ],
     "resolved_kind_counts": {
-      "domain": 3,
-      "full": 9
+      "full": 9,
+      "domain": 3
     },
     "resolved_attribute_counts": {},
     "categories": [],
@@ -24869,8 +24869,8 @@
       "kaspersky"
     ],
     "resolved_kind_counts": {
-      "domain": 36,
-      "full": 96
+      "full": 96,
+      "domain": 36
     },
     "resolved_attribute_counts": {
       "cn": 97
@@ -26579,8 +26579,8 @@
       "litv"
     ],
     "resolved_kind_counts": {
-      "full": 8,
-      "domain": 3
+      "domain": 3,
+      "full": 8
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -27985,12 +27985,12 @@
       "microsoft-dev"
     ],
     "resolved_kind_counts": {
-      "domain": 58,
-      "full": 22
+      "full": 22,
+      "domain": 58
     },
     "resolved_attribute_counts": {
-      "telemetry": 2,
-      "cn": 5
+      "cn": 5,
+      "telemetry": 2
     },
     "categories": [
       "Brand Services",
@@ -28016,8 +28016,8 @@
       "microsoft-pki"
     ],
     "resolved_kind_counts": {
-      "domain": 1,
-      "full": 5
+      "full": 5,
+      "domain": 1
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -28068,9 +28068,9 @@
       "regexp": 1
     },
     "resolved_attribute_counts": {
-      "cn": 1,
       "ads": 2,
-      "telemetry": 2
+      "telemetry": 2,
+      "cn": 1
     },
     "categories": [],
     "output_names": [],
@@ -28891,9 +28891,9 @@
       "domain": 21
     },
     "resolved_attribute_counts": {
+      "cn": 2,
       "ads": 2,
-      "telemetry": 2,
-      "cn": 2
+      "telemetry": 2
     },
     "categories": [],
     "output_names": [],
@@ -29061,8 +29061,8 @@
       "mvideo"
     ],
     "resolved_kind_counts": {
-      "domain": 2,
-      "full": 1
+      "full": 1,
+      "domain": 2
     },
     "resolved_attribute_counts": {},
     "categories": [],
@@ -29465,8 +29465,8 @@
       "domain": 55
     },
     "resolved_attribute_counts": {
-      "ads": 13,
       "!cn": 1,
+      "ads": 13,
       "telemetry": 4
     },
     "categories": [],
@@ -30844,8 +30844,8 @@
     ],
     "resolved_kind_counts": {
       "domain": 19,
-      "regexp": 1,
-      "full": 1
+      "full": 1,
+      "regexp": 1
     },
     "resolved_attribute_counts": {
       "ads": 1
@@ -30902,8 +30902,8 @@
       "openai"
     ],
     "resolved_kind_counts": {
-      "domain": 17,
       "full": 12,
+      "domain": 17,
       "regexp": 1
     },
     "resolved_attribute_counts": {
@@ -30986,8 +30986,8 @@
       "openrec"
     ],
     "resolved_kind_counts": {
-      "full": 1,
-      "domain": 1
+      "domain": 1,
+      "full": 1
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -31257,8 +31257,8 @@
       "origin"
     ],
     "resolved_kind_counts": {
-      "domain": 5,
-      "full": 4
+      "full": 4,
+      "domain": 5
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -31428,8 +31428,8 @@
       "ozon"
     ],
     "resolved_kind_counts": {
-      "full": 18,
-      "domain": 45
+      "domain": 45,
+      "full": 18
     },
     "resolved_attribute_counts": {
       "ads": 18,
@@ -31716,9 +31716,9 @@
       "viu"
     ],
     "resolved_kind_counts": {
+      "domain": 26,
       "full": 4,
-      "regexp": 1,
-      "domain": 26
+      "regexp": 1
     },
     "resolved_attribute_counts": {},
     "categories": [],
@@ -32683,8 +32683,8 @@
       "primevideo"
     ],
     "resolved_kind_counts": {
-      "domain": 14,
-      "full": 10
+      "full": 10,
+      "domain": 14
     },
     "resolved_attribute_counts": {
       "cn": 2
@@ -32948,8 +32948,8 @@
       "pubg"
     ],
     "resolved_kind_counts": {
-      "full": 1,
-      "domain": 3
+      "domain": 3,
+      "full": 1
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -34136,8 +34136,8 @@
       "roblox"
     ],
     "resolved_kind_counts": {
-      "domain": 44,
-      "full": 7
+      "full": 7,
+      "domain": 44
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -34164,8 +34164,8 @@
       "rockstar"
     ],
     "resolved_kind_counts": {
-      "full": 3,
-      "domain": 4
+      "domain": 4,
+      "full": 3
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -34251,8 +34251,8 @@
       "wink"
     ],
     "resolved_kind_counts": {
-      "full": 1,
-      "domain": 12
+      "domain": 12,
+      "full": 1
     },
     "resolved_attribute_counts": {
       "ads": 1,
@@ -36522,8 +36522,8 @@
     ],
     "resolved_kind_counts": {
       "domain": 19,
-      "regexp": 1,
-      "full": 1
+      "full": 1,
+      "regexp": 1
     },
     "resolved_attribute_counts": {
       "ads": 1
@@ -37131,8 +37131,8 @@
       "straitsx"
     ],
     "resolved_kind_counts": {
-      "full": 2,
-      "domain": 1
+      "domain": 1,
+      "full": 2
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -37754,8 +37754,8 @@
       "zynga"
     ],
     "resolved_kind_counts": {
-      "full": 3,
-      "domain": 14
+      "domain": 14,
+      "full": 3
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -38235,8 +38235,8 @@
     },
     "resolved_attribute_counts": {
       "ads": 73,
-      "telemetry": 18,
-      "!cn": 73
+      "!cn": 73,
+      "telemetry": 18
     },
     "categories": [],
     "output_names": [
@@ -39800,8 +39800,8 @@
       "twitch"
     ],
     "resolved_kind_counts": {
-      "full": 27,
-      "domain": 8
+      "domain": 8,
+      "full": 27
     },
     "resolved_attribute_counts": {},
     "categories": [
@@ -40900,8 +40900,8 @@
       "vk"
     ],
     "resolved_kind_counts": {
-      "domain": 43,
-      "full": 9
+      "full": 9,
+      "domain": 43
     },
     "resolved_attribute_counts": {
       "ads": 15,
@@ -42947,8 +42947,8 @@
       "full": 1
     },
     "resolved_attribute_counts": {
-      "ads": 3,
-      "cn": 2
+      "cn": 2,
+      "ads": 3
     },
     "categories": [
       "Brand Bundles"

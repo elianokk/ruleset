@@ -3,7 +3,7 @@
   "description": "高清图标资源库，主要用于分享与学习交流，切勿用于商业用途。",
   "author": "elianokk",
   "repository": "https://github.com/elianokk/ruleset",
-  "update_date": "2026-12-20",
+  "update_date": "2026-12-21",
   "icons": [
     {
       "name": "1.1.1.1",
@@ -86,6 +86,16 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Alibaba%20Cloud.png"
     },
     {
+      "name": "Alibaba",
+      "file": "Alibaba.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Alibaba.png"
+    },
+    {
+      "name": "AliExpress",
+      "file": "AliExpress.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/AliExpress.png"
+    },
+    {
       "name": "AliPay",
       "file": "AliPay.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/AliPay.png"
@@ -96,6 +106,11 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Alist.png"
     },
     {
+      "name": "Allegro",
+      "file": "Allegro.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Allegro.png"
+    },
+    {
       "name": "AMap",
       "file": "AMap.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/AMap.png"
@@ -104,6 +119,11 @@
       "name": "Amazon Music",
       "file": "Amazon Music.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Amazon%20Music.png"
+    },
+    {
+      "name": "Amazon Shopping",
+      "file": "Amazon Shopping.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Amazon%20Shopping.png"
     },
     {
       "name": "Amazon",
@@ -324,6 +344,11 @@
       "name": "Bitget",
       "file": "Bitget.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Bitget.png"
+    },
+    {
+      "name": "Blibli",
+      "file": "Blibli.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Blibli.png"
     },
     {
       "name": "Blinkist",
@@ -631,6 +656,11 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Dynaudio.png"
     },
     {
+      "name": "eBay",
+      "file": "eBay.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/eBay.png"
+    },
+    {
       "name": "Edge",
       "file": "Edge.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Edge.png"
@@ -654,6 +684,11 @@
       "name": "ERNIE Bot",
       "file": "ERNIE Bot.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/ERNIE%20Bot.png"
+    },
+    {
+      "name": "Etsy",
+      "file": "Etsy.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Etsy.png"
     },
     {
       "name": "EU",
@@ -1681,6 +1716,11 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/OKX.png"
     },
     {
+      "name": "OLX",
+      "file": "OLX.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/OLX.png"
+    },
+    {
       "name": "Omynote",
       "file": "Omynote.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Omynote.png"
@@ -2036,9 +2076,19 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Shadowrocket.png"
     },
     {
+      "name": "SHEIN",
+      "file": "SHEIN.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/SHEIN.png"
+    },
+    {
       "name": "Shimo Docs",
       "file": "Shimo Docs.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Shimo%20Docs.png"
+    },
+    {
+      "name": "Shopee",
+      "file": "Shopee.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Shopee.png"
     },
     {
       "name": "Shortcuts",
@@ -2236,6 +2286,11 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Telegram.png"
     },
     {
+      "name": "Temu",
+      "file": "Temu.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Temu.png"
+    },
+    {
       "name": "Tencent Ad",
       "file": "Tencent Ad.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tencent%20Ad.png"
@@ -2324,6 +2379,11 @@
       "name": "Tieba",
       "file": "Tieba.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Tieba.png"
+    },
+    {
+      "name": "TikTok Shop",
+      "file": "TikTok Shop.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/TikTok%20Shop.png"
     },
     {
       "name": "TikTok",
@@ -2481,6 +2541,11 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/VidPlay.png"
     },
     {
+      "name": "Vinted",
+      "file": "Vinted.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Vinted.png"
+    },
+    {
       "name": "VinylPod",
       "file": "VinylPod.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/VinylPod.png"
@@ -2599,6 +2664,11 @@
       "name": "Windows",
       "file": "Windows.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Windows.png"
+    },
+    {
+      "name": "Wish",
+      "file": "Wish.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Wish.png"
     },
     {
       "name": "Word 2025",
@@ -2769,6 +2839,11 @@
       "name": "Yuni",
       "file": "Yuni.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Yuni.png"
+    },
+    {
+      "name": "Zalando",
+      "file": "Zalando.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Zalando.png"
     },
     {
       "name": "Zen",

@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/21
+# Rule Count: 8
+
+host-suffix,mercadolibre.cl,proxy
+host-suffix,mercadolibre.com,proxy
+host-suffix,mercadolibre.com.ar,proxy
+host-suffix,mercadolibre.com.co,proxy
+host-suffix,mercadolibre.com.mx,proxy
+host-suffix,mercadolibre.com.pe,proxy
+host-suffix,mercadolibre.com.uy,proxy
+host-suffix,mercadolivre.com.br,proxy

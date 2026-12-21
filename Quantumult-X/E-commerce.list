@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 1219
+# Updated: 2026/12/21
+# Rule Count: 1303
 
+host,a.allegroimg.com,proxy
 host,api-p.videomarket.jp,proxy
 host,community.ebay.cn,proxy
 host,developer.newegg.com,proxy
@@ -11,8 +12,20 @@ host,ecapi-pchome.cdn.hinet.net,proxy
 host,funko.my.site.com,proxy
 host,kb.newegg.com,proxy
 host,merchant.tmall.hk,proxy
+host,open.sheincorp.com,proxy
+host,openapi.sheincorp.cn,proxy
+host,openapi.sheincorp.com,proxy
 host,rule.tmall.hk,proxy
+host,seller-id.tiktok.com,proxy
+host,seller-my.tiktok.com,proxy
+host,seller-ph.tiktok.com,proxy
+host,seller-sg.tiktok.com,proxy
+host,seller-th.tiktok.com,proxy
+host,seller-uk.tiktok.com,proxy
+host,seller-us.tiktok.com,proxy
+host,seller-vn.tiktok.com,proxy
 host,sellerportal.newegg.com,proxy
+host,shop.tiktok.com,proxy
 host,www.newegg.com,proxy
 host,www.tmall.hk,proxy
 host-suffix,21centuryaccess.com,proxy
@@ -186,7 +199,33 @@ host-suffix,airbnb.travel,proxy
 host-suffix,airmax360.com,proxy
 host-suffix,aliexpress-media.com,proxy
 host-suffix,aliexpress.com,proxy
+host-suffix,allegro.cz,proxy
+host-suffix,allegro.hu,proxy
+host-suffix,allegro.pl,proxy
+host-suffix,allegro.sk,proxy
 host-suffix,allkeyshop.com,proxy
+host-suffix,amazon.ae,proxy
+host-suffix,amazon.ca,proxy
+host-suffix,amazon.co.jp,proxy
+host-suffix,amazon.co.uk,proxy
+host-suffix,amazon.com,proxy
+host-suffix,amazon.com.au,proxy
+host-suffix,amazon.com.be,proxy
+host-suffix,amazon.com.br,proxy
+host-suffix,amazon.com.mx,proxy
+host-suffix,amazon.com.tr,proxy
+host-suffix,amazon.de,proxy
+host-suffix,amazon.eg,proxy
+host-suffix,amazon.es,proxy
+host-suffix,amazon.fr,proxy
+host-suffix,amazon.ie,proxy
+host-suffix,amazon.in,proxy
+host-suffix,amazon.it,proxy
+host-suffix,amazon.nl,proxy
+host-suffix,amazon.pl,proxy
+host-suffix,amazon.sa,proxy
+host-suffix,amazon.se,proxy
+host-suffix,amazon.sg,proxy
 host-suffix,apiauto.ru,proxy
 host-suffix,appsonebay.net,proxy
 host-suffix,asebay.com,proxy
@@ -505,6 +544,7 @@ host-suffix,eneba.com,proxy
 host-suffix,eneba.games,proxy
 host-suffix,epinions.com,proxy
 host-suffix,etradebook.ru,proxy
+host-suffix,etsy.com,proxy
 host-suffix,eu-consumer-empowerment.com,proxy
 host-suffix,ewisdom.us.kg,proxy
 host-suffix,expertmaker.com,proxy
@@ -697,6 +737,14 @@ host-suffix,liveauction.com,proxy
 host-suffix,loveminiso.com.br,proxy
 host-suffix,makeship.com,proxy
 host-suffix,marketexecutive.net,proxy
+host-suffix,mercadolibre.cl,proxy
+host-suffix,mercadolibre.com,proxy
+host-suffix,mercadolibre.com.ar,proxy
+host-suffix,mercadolibre.com.co,proxy
+host-suffix,mercadolibre.com.mx,proxy
+host-suffix,mercadolibre.com.pe,proxy
+host-suffix,mercadolibre.com.uy,proxy
+host-suffix,mercadolivre.com.br,proxy
 host-suffix,miadidas.com,proxy
 host-suffix,micoach.com,proxy
 host-suffix,milofetch.com,proxy
@@ -1000,6 +1048,7 @@ host-suffix,rwbautomation.tech,proxy
 host-suffix,rwbgeo.ru,proxy
 host-suffix,sale-nikeshoes.com,proxy
 host-suffix,sfunpay.com,proxy
+host-suffix,shein.com,proxy
 host-suffix,shop.app,proxy
 host-suffix,shopadidas.ca,proxy
 host-suffix,shopadidas.com,proxy
@@ -1055,6 +1104,7 @@ host-suffix,technogym.ru,proxy
 host-suffix,technogym.su,proxy
 host-suffix,telebay.com,proxy
 host-suffix,telesell.com,proxy
+host-suffix,temu.com,proxy
 host-suffix,terapeack.com,proxy
 host-suffix,terapeak.ca,proxy
 host-suffix,terapeak.com,proxy
@@ -1070,7 +1120,12 @@ host-suffix,thedailysnkr.com,proxy
 host-suffix,theebayshop.com,proxy
 host-suffix,theopportunityproject.org,proxy
 host-suffix,tiendabestbuy.com,proxy
+host-suffix,tiktok-shops.com,proxy
+host-suffix,tiktokglobalshop.com,proxy
+host-suffix,tiktokglobalshopv.com,proxy
+host-suffix,tiktokshop.com,proxy
 host-suffix,toget.com.tw,proxy
+host-suffix,tokopedia.com,proxy
 host-suffix,towerauction.com,proxy
 host-suffix,unbrandedproducts.com,proxy
 host-suffix,vamo.com,proxy
@@ -1085,6 +1140,7 @@ host-suffix,viber.com,proxy
 host-suffix,viber.me,proxy
 host-suffix,viki.com,proxy
 host-suffix,vildberis.ru,proxy
+host-suffix,vinted.com,proxy
 host-suffix,vsemrabota.ru,proxy
 host-suffix,w-mt.co,proxy
 host-suffix,waildberies.ru,proxy
@@ -1222,3 +1278,31 @@ host-suffix,xn--yf1at58a.com,proxy
 host-suffix,xxbay.com,proxy
 host-suffix,yibei.org,proxy
 host-suffix,youtooz.com,proxy
+host-suffix,zalando-lounge.com,proxy
+host-suffix,zalando.at,proxy
+host-suffix,zalando.be,proxy
+host-suffix,zalando.ch,proxy
+host-suffix,zalando.co.uk,proxy
+host-suffix,zalando.com,proxy
+host-suffix,zalando.cz,proxy
+host-suffix,zalando.de,proxy
+host-suffix,zalando.dk,proxy
+host-suffix,zalando.ee,proxy
+host-suffix,zalando.es,proxy
+host-suffix,zalando.fi,proxy
+host-suffix,zalando.fr,proxy
+host-suffix,zalando.hr,proxy
+host-suffix,zalando.hu,proxy
+host-suffix,zalando.ie,proxy
+host-suffix,zalando.it,proxy
+host-suffix,zalando.lt,proxy
+host-suffix,zalando.lu,proxy
+host-suffix,zalando.lv,proxy
+host-suffix,zalando.nl,proxy
+host-suffix,zalando.no,proxy
+host-suffix,zalando.pl,proxy
+host-suffix,zalando.pt,proxy
+host-suffix,zalando.ro,proxy
+host-suffix,zalando.se,proxy
+host-suffix,zalando.si,proxy
+host-suffix,zalando.sk,proxy

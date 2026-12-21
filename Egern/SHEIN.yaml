@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/21
+# Rule Count: 4
+
+domain_set:
+  - open.sheincorp.com
+  - openapi.sheincorp.cn
+  - openapi.sheincorp.com
+
+domain_suffix_set:
+  - shein.com

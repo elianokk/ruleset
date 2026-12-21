@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "a.allegroimg.com"
+      ],
+      "domain_suffix": [
+        "allegro.cz",
+        "allegro.hu",
+        "allegro.pl",
+        "allegro.sk"
+      ]
+    }
+  ]
+}

@@ -1,27 +1,27 @@
 {
-  "rules": 1646,
+  "rules": 1658,
   "clients": 8,
   "brands": 65,
   "products": 147,
   "v2fly": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
   "loyalsoldier": "202612202206",
   "provenance": {
-    "github_run_id": "50689525970",
-    "github_run_attempt": "1",
+    "github_run_id": null,
+    "github_run_attempt": null,
     "source_sha256": "5f98f5721aef606ebe83e5032b5f303ed88757ac0c6e0574866e1bcba70af6de",
     "v2fly_commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
     "loyalsoldier_tag": "202612202206",
     "geosite_sha256": "31d02d843e26c8d2cd99ddd914211b1c78bf70ebfac88ff77d27134ac8685602",
-    "build_inventory_sha256": "7c427dc4f8fe88eb8eee1af79571ea06580d2771211e0bc3142e43d015301b57",
-    "client_artifacts_sha256": "78ee1dbc017817aabf29b1f394e24dd3c92e64ff80be998675373783385746ff",
-    "build_base_sha": "3249d56797377b0e0a2a478a8e98046e4056be61",
+    "build_inventory_sha256": "fc6460fc7417100361a67b108cffbcef89474dd4846975efef32f9b1ae287cc7",
+    "client_artifacts_sha256": "69d3de20e0c85f59ca9927330590652c70eed9413a8b4b8942a2b2a9535f6cb7",
+    "build_base_sha": null,
     "compiler_sha256": {
-      "mihomo": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
-      "sing-box": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886"
+      "mihomo": "3252ed9449c0e904fd07452b18366b90da77e14a5696e567de11d7839d6cf4b6",
+      "sing-box": "3d017d140f8036abbadb1d66da82511a79db26312e46b2df03f19ec89f5cec1f"
     }
   },
   "risk_gate": {
-    "baseline_commit": "3249d56797377b0e0a2a478a8e98046e4056be61",
+    "baseline_commit": "d0292783d6ecca8598e7090056d2fa5fd56a6fe3",
     "previous": 269,
     "current": 269,
     "new": [],
@@ -3493,6 +3493,8 @@
       "ogs.google.com",
       "one.one.one.one",
       "onekey.zendesk.com",
+      "openapi.sheincorp.cn",
+      "openapi.sheincorp.com",
       "opendata.cern.ch",
       "openweathermap.org",
       "optimizationguide-pa.googleapis.com",
@@ -9354,7 +9356,7 @@
     "commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7"
   },
   "ip": {
-    "sets_checked": 1646,
+    "sets_checked": 1658,
     "counts": {
       "AI Intl": [
         2,
@@ -23597,20 +23599,6 @@
     "shared_root_exclusions": [
       {
         "source": "category-ads",
-        "line": 191,
-        "kind": "domain",
-        "value": "cnaa123.com",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 221,
-        "kind": "domain",
-        "value": "kuyun.com",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
         "line": 117,
         "kind": "domain",
         "value": "onesignal.com",
@@ -23625,13 +23613,6 @@
       },
       {
         "source": "category-ads",
-        "line": 193,
-        "kind": "domain",
-        "value": "iabchina.cn",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
         "line": 111,
         "kind": "domain",
         "value": "leanplum.com",
@@ -23639,9 +23620,16 @@
       },
       {
         "source": "category-ads",
-        "line": 192,
+        "line": 123,
         "kind": "domain",
-        "value": "chinaciaf.org",
+        "value": "static.javhd.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 191,
+        "kind": "domain",
+        "value": "cnaa123.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
@@ -23653,16 +23641,30 @@
       },
       {
         "source": "category-ads",
-        "line": 134,
+        "line": 221,
         "kind": "domain",
-        "value": "hubcloud.com.cn",
+        "value": "kuyun.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
         "source": "category-ads",
-        "line": 123,
+        "line": 193,
         "kind": "domain",
-        "value": "static.javhd.com",
+        "value": "iabchina.cn",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 192,
+        "kind": "domain",
+        "value": "chinaciaf.org",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 134,
+        "kind": "domain",
+        "value": "hubcloud.com.cn",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       }
     ],

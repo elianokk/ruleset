@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/21
+# Rule Count: 5
+
+host,a.allegroimg.com,proxy
+host-suffix,allegro.cz,proxy
+host-suffix,allegro.hu,proxy
+host-suffix,allegro.pl,proxy
+host-suffix,allegro.sk,proxy

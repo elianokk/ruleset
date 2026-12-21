@@ -96,7 +96,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Developer](../sing-box/Developer.json) | 690 | 104 | 1 | 105 | 74 |
-| [E-commerce](../sing-box/E-commerce.json) | 1,219 | 0 | 0 | 0 | 0 |
+| [E-commerce](../sing-box/E-commerce.json) | 1,303 | 0 | 0 | 0 | 0 |
 | [Academic](../sing-box/Academic.json) | 479 | 0 | 0 | 0 | 0 |
 | [Cloud Storage](../sing-box/Cloud%20Storage.json) | 58 | 0 | 0 | 0 | 0 |
 | [Communication](../sing-box/Communication.json) | 185 | 98 | 21 | 119 | 116 |

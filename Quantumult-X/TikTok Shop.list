@@ -1,0 +1,18 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/21
+# Rule Count: 13
+
+host,seller-id.tiktok.com,proxy
+host,seller-my.tiktok.com,proxy
+host,seller-ph.tiktok.com,proxy
+host,seller-sg.tiktok.com,proxy
+host,seller-th.tiktok.com,proxy
+host,seller-uk.tiktok.com,proxy
+host,seller-us.tiktok.com,proxy
+host,seller-vn.tiktok.com,proxy
+host,shop.tiktok.com,proxy
+host-suffix,tiktok-shops.com,proxy
+host-suffix,tiktokglobalshop.com,proxy
+host-suffix,tiktokglobalshopv.com,proxy
+host-suffix,tiktokshop.com,proxy

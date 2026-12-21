@@ -1,0 +1,4 @@
+DOMAIN,open.sheincorp.com
+DOMAIN,openapi.sheincorp.cn
+DOMAIN,openapi.sheincorp.com
+DOMAIN-SUFFIX,shein.com

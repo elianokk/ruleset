@@ -1,0 +1,2 @@
+DOMAIN,funko.my.site.com
+DOMAIN-SUFFIX,funko.com

@@ -297,6 +297,10 @@
       "sha256": "69f5b32daadb25a36616baba9dbcdaa7a2e6d501ebdd1229e38e6bd9286b51d8",
       "updated_at_utc": "2026-12-15T05:56:11.598856+00:00"
     },
+    "Allegro": {
+      "sha256": "ab1393daa4983383a586c3f3b970de53ff885980416f2b89384f16f3556f0347",
+      "updated_at_utc": "2026-12-20T18:49:24.519772+00:00"
+    },
     "Ally Bank US": {
       "sha256": "a17b66051402d949cf77c94dd286d6bccda16e231502a09237af788f6cdd245c",
       "updated_at_utc": "2026-12-14T01:52:47.160528+00:00"
@@ -316,6 +320,10 @@
     "Amazon Luna": {
       "sha256": "1b8c61ded374e1559fb50e8bd2528b07e7d3d6e14ef15666c083580237847281",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Amazon Marketplace": {
+      "sha256": "02434b1fd84ea9f2cc9661526a23788724620cfa3649ae2c39189b124a34fb0c",
+      "updated_at_utc": "2026-12-20T19:17:21.799573+00:00"
     },
     "Amazon Music": {
       "sha256": "60794cc06a2a315e56c27857fb2df43e9cbbbb97b23e7cf4ca5d00789e0912ef",
@@ -1578,8 +1586,8 @@
       "updated_at_utc": "2026-12-14T01:52:47.160528+00:00"
     },
     "E-commerce": {
-      "sha256": "ecc3abb9cad38dcc8da221aa2408ba374f0c493f656bcffdb509f24864de51b4",
-      "updated_at_utc": "2026-12-20T03:50:21.055742+00:00"
+      "sha256": "9de7f966a71c693589bff76de2c34c272c69442426efb1910dbc2127c527d411",
+      "updated_at_utc": "2026-12-20T19:17:21.799573+00:00"
     },
     "EA": {
       "sha256": "97290c9cd20a6c7aa174046ebabe4139d56777748c78bfc6c88c43727c27ba83",
@@ -1700,6 +1708,10 @@
     "Ethereum": {
       "sha256": "62ad9703103264e652d7f5986f824c4f13c93a21da304c3fef7649d361fa0df2",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Etsy": {
+      "sha256": "4157c2d06850695d8b0b07510523d456918d1a2af2aea37c6c5fa019a66d3bd0",
+      "updated_at_utc": "2026-12-20T18:49:24.519772+00:00"
     },
     "Eurogamer": {
       "sha256": "1e55ec128e9f8587ff6e4503fa70b072ee683fd9be23375c5ef774265e1ec636",
@@ -1901,6 +1913,10 @@
       "sha256": "2a9b439f536266203838922270cdc0fe87cda0a33be200c2a754d3c0aadd73ec",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
+    "Funko": {
+      "sha256": "2189998dc4f2879ca9bcf00560a5c2e9608dad4bbc3ebb234c7c8e2e152fed2d",
+      "updated_at_utc": "2026-12-20T23:06:43.920935+00:00"
+    },
     "Funpay": {
       "sha256": "9b3870d38f675e7910cc2e6db0cec35c93f2ce425fda53ad0e1a1acc003d2a66",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
@@ -2012,6 +2028,10 @@
     "Gitlab": {
       "sha256": "0a04fe37cecec56e85ea21b6ba9eab711035e1a8e781ea0cec2f1dbca93ef1dc",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+    },
+    "Glitch Productions": {
+      "sha256": "c6184de148e629e94c5a695933bd09a604bbaa75a5fbab19ed55e19f17b2dcdd",
+      "updated_at_utc": "2026-12-20T23:06:43.920935+00:00"
     },
     "Globalsign": {
       "sha256": "575115f4fd9577e28d14690dba2f8bbc4ea9129319ffbf1c855d12e94ab76dfc",
@@ -2997,6 +3017,10 @@
       "sha256": "e1bcfe04a483a1995a47b05934c596d858acb56c0af8254fe9153c950a2ec6f1",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Mercado Libre": {
+      "sha256": "8f326ddc7e44c5596a06ff7b0e410e88023ddc2e1e485395c9661f89d1be319a",
+      "updated_at_utc": "2026-12-20T18:49:24.519772+00:00"
+    },
     "Meta": {
       "sha256": "1787939c347088d7998bad315459b96f0c430c03a300c3c3940d3fd387356568",
       "updated_at_utc": "2026-12-20T03:50:21.055742+00:00"
@@ -3981,6 +4005,10 @@
       "sha256": "397c0921532231dd2cf7e615e08ffe7f6b8d8e4627755be9eb92ab7fccd354d9",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "SHEIN": {
+      "sha256": "156e820bd883fdbca3259f7a0bc0afb8ba47b94e76a3ff39c80b47973e420a85",
+      "updated_at_utc": "2026-12-20T18:49:24.519772+00:00"
+    },
     "SMBC JP": {
       "sha256": "f04b48dcecc278f0d75b1ef77fb420e2d3da110b4566590a516301754a7f5b99",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
@@ -4573,6 +4601,10 @@
       "sha256": "490bbfa51931a7e28afdb98cd8e737ec48a8762c7b6fde4363b0468b946aa664",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
+    "Temu": {
+      "sha256": "c3d38bd521f6c2d766c5dc21270a5a7b61f386c3eda89545f735af0d66d17a03",
+      "updated_at_utc": "2026-12-20T18:49:24.519772+00:00"
+    },
     "Tencent": {
       "sha256": "d74d6fd3b62cfae9894e76a33a9c4f35a2e7afe72fe235961ba5f665115d8b4d",
       "updated_at_utc": "2026-12-20T04:15:09.751264+00:00"
@@ -4701,6 +4733,10 @@
       "sha256": "9bacae486c9d63c9b8928175ae0d6cbabd117241d832694f65629fe89491ee60",
       "updated_at_utc": "2026-12-19T15:09:26.718420+00:00"
     },
+    "TikTok Shop": {
+      "sha256": "2ba95159dd161380e9d6a1ebc23dff9cb7167bff8c65dc9d237fbe522eb8f911",
+      "updated_at_utc": "2026-12-20T18:49:24.519772+00:00"
+    },
     "Tilda": {
       "sha256": "edcc1d1e71855ad65cd4bf456f32389e1e8e59adb0489029ab5950e5944db34d",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
@@ -4724,6 +4760,10 @@
     "Together AI": {
       "sha256": "3a98a0a04fd953cd0a2438fd98e36988099b82cbf7da3a239a1754ce13ef0818",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Tokopedia": {
+      "sha256": "de5870d24c2fd2b49d0525d66ea6f62a5eaffadc3acdbab466ae3d8770f83b35",
+      "updated_at_utc": "2026-12-20T18:49:24.519772+00:00"
     },
     "Tokyo Sports": {
       "sha256": "fe0bb50a91ab3bf2ab27139024527199466f2f34a545f8c407907730ca320f6f",
@@ -4988,6 +5028,10 @@
     "Vimeo": {
       "sha256": "ad6e6e4ae48e57835785b800421a6bb4422f68eb944723024a4f20ee7cc52536",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
+    },
+    "Vinted": {
+      "sha256": "081aaa1dab4d2af310b81965bef9d03df7aa84ddba8433db416d1ef12999954c",
+      "updated_at_utc": "2026-12-20T18:49:24.519772+00:00"
     },
     "Visa": {
       "sha256": "72fa9a9a4635095eeb2451f22ba519d1bb0fdd57055f5524b7b60d343039494f",
@@ -5340,6 +5384,10 @@
     "ZB": {
       "sha256": "c90560d3aab6c413d6d3b09505802e5b2249f78517f4a74b755be8c5056e552f",
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
+    },
+    "Zalando": {
+      "sha256": "a546bfdeb2cc24d48e9287ec3255bfd485007634fe44e96565316970b6306dc3",
+      "updated_at_utc": "2026-12-20T18:49:24.519772+00:00"
     },
     "Zaobao": {
       "sha256": "4377a31d4b4df165513f63dc6de03e0b95f26d24468b236fb60e239df5e4b0cf",

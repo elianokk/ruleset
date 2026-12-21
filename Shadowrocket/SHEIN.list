@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/21
+# Rule Count: 4
+
+DOMAIN,open.sheincorp.com
+DOMAIN,openapi.sheincorp.cn
+DOMAIN,openapi.sheincorp.com
+DOMAIN-SUFFIX,shein.com

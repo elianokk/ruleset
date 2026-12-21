@@ -851,6 +851,17 @@
     "status": "generated"
   },
   {
+    "name": "Allegro",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 1,
+    "suffix": 4,
+    "domain_rules": 5,
+    "path": "canonical/Allegro.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Ally Bank US",
     "categories": [
       "Banks"
@@ -903,6 +914,17 @@
     "suffix": 0,
     "domain_rules": 1,
     "path": "canonical/Amazon Luna.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Amazon Marketplace",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 22,
+    "domain_rules": 22,
+    "path": "canonical/Amazon Marketplace.canonical.txt",
     "status": "generated"
   },
   {
@@ -4514,9 +4536,9 @@
     "categories": [
       "E-commerce"
     ],
-    "exact": 12,
-    "suffix": 1208,
-    "domain_rules": 1220,
+    "exact": 25,
+    "suffix": 1279,
+    "domain_rules": 1304,
     "path": "canonical/E-commerce.canonical.txt",
     "status": "generated"
   },
@@ -4860,6 +4882,17 @@
     "domain_rules": 0,
     "path": "canonical/Etherscan.canonical.txt",
     "status": "empty-no-facts"
+  },
+  {
+    "name": "Etsy",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Etsy.canonical.txt",
+    "status": "generated"
   },
   {
     "name": "Eurogamer",
@@ -5439,6 +5472,17 @@
     "status": "generated"
   },
   {
+    "name": "Funko",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 1,
+    "suffix": 1,
+    "domain_rules": 2,
+    "path": "canonical/Funko.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Funpay",
     "categories": [
       "E-commerce"
@@ -5746,6 +5790,17 @@
     "suffix": 4,
     "domain_rules": 5,
     "path": "canonical/Gitlab.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Glitch Productions",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Glitch Productions.canonical.txt",
     "status": "generated"
   },
   {
@@ -8506,6 +8561,17 @@
     "suffix": 0,
     "domain_rules": 1,
     "path": "canonical/Mempool Space.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Mercado Libre",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 8,
+    "domain_rules": 8,
+    "path": "canonical/Mercado Libre.canonical.txt",
     "status": "generated"
   },
   {
@@ -11287,6 +11353,17 @@
     "status": "generated"
   },
   {
+    "name": "SHEIN",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 3,
+    "suffix": 1,
+    "domain_rules": 4,
+    "path": "canonical/SHEIN.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "SMBC JP",
     "categories": [
       "Banks"
@@ -13001,6 +13078,17 @@
     "status": "generated"
   },
   {
+    "name": "Temu",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Temu.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Tencent",
     "categories": [
       "China-Native"
@@ -13387,6 +13475,17 @@
     "status": "generated"
   },
   {
+    "name": "TikTok Shop",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 9,
+    "suffix": 4,
+    "domain_rules": 13,
+    "path": "canonical/TikTok Shop.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Tilda",
     "categories": [
       "Developer"
@@ -13450,6 +13549,17 @@
     "suffix": 0,
     "domain_rules": 3,
     "path": "canonical/Together AI.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Tokopedia",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Tokopedia.canonical.txt",
     "status": "generated"
   },
   {
@@ -14178,6 +14288,17 @@
     "suffix": 16,
     "domain_rules": 16,
     "path": "canonical/Vimeo.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Vinted",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 1,
+    "domain_rules": 1,
+    "path": "canonical/Vinted.canonical.txt",
     "status": "generated"
   },
   {
@@ -15164,6 +15285,17 @@
     "suffix": 4,
     "domain_rules": 4,
     "path": "canonical/ZB.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Zalando",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 0,
+    "suffix": 28,
+    "domain_rules": 28,
+    "path": "canonical/Zalando.canonical.txt",
     "status": "generated"
   },
   {
