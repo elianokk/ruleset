@@ -551,9 +551,9 @@
     },
     "classification": "rebuilt",
     "manual_review_decisions": 134,
-    "event": "local",
-    "run_id": null,
-    "run_attempt": null,
+    "event": "push",
+    "run_id": "50758259703",
+    "run_attempt": "1",
     "new_category_tags": [],
     "dnsmasq": {
       "mode": "fresh",
