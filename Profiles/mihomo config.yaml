@@ -1,7 +1,7 @@
 # Mihomo Profile
 # Author: elianokk
 # Repo: https://github.com/elianokk/ruleset
-# Updated: 2026/12/18
+# Updated: 2026/12/21
 # 如客户端能接管 DNS 设置，请关闭接管 DNS 设置
 proxy-providers:
   订阅:
@@ -11,8 +11,8 @@ proxy-providers:
     proxy: DIRECT                # 首次用本地网络获取订阅，服务商能看到公网 IP
     health-check: { enable: false }
     override: { additional-prefix: "线路 · ", ip-version: ipv4 }
-    exclude-filter: "(?i)剩余流量|流量剩余|到期时间|下次重置|流量重置|套餐到期|官方网站|订阅更新|官网地址|^(?:expire[ds]?|traffic|剩余|到期|官网|套餐)\\s*[：: ]"
-    exclude-type: "direct|reject|reject-drop|rejectdrop|compatible|pass|passrule|rematch|dns|tailscale|zerotier|easytier"
+    exclude-filter: &nodeNoise "(?i)(?:剩余流量|流量剩余|距离下次重置|下次重置|到期时间|套餐到期|流量重置|已用|过期|余额|官网|官方网站|客服|网站|网址|订阅更新|工单|邮箱|联系|通知|说明|教程|优惠|福利|邀请|expire|traffic|reset|subscription)"
+    exclude-type: "direct|reject|dns|rematch|tailscale|zerotier|easytier"
 
 # 基本设置
 
@@ -24,6 +24,9 @@ bind-address: 127.0.0.1
 allow-lan: false
 find-process-mode: "off"
 tcp-concurrent: true
+keep-alive-idle: 300            # 空闲 300 秒后开始保活探测
+keep-alive-interval: 75         # 保活探测间隔 75 秒
+disable-keep-alive: false       # 启用 TCP 保活
 
 profile:
   store-selected: true            # 记住每个策略组的选择
@@ -38,6 +41,7 @@ tun:
   auto-detect-interface: true
   strict-route: true              # 减少 Windows 多网卡 DNS 绕行
   disable-icmp-forwarding: true
+  dns-mode: hijack                # Apple 按平台处理，仍保留 dns-hijack
   dns-hijack: [any:53, tcp://any:53]  # 隧道内的普通 UDP / TCP 查询
 
 sniffer:
@@ -87,16 +91,18 @@ dns:
     &icbc            "icbc.com.cn":          *systemDNS
     &icbcSub         "*.icbc.com.cn":        *systemDNS
     &id6             "id6.me":               *systemDNS
+    "rule-set:LAN":                          *cnDNS
     "rule-set:China":                        *cnDNS
 
-  # 复用上面的域名，返回真实地址。最后两行仅排除 Fake-IP
+  # 复用上面的域名返回真实地址，其余补充项仅排除 Fake-IP
   fake-ip-filter: [
     *tel10099, *tel10099Sub, *cmpassport, *cmpassportSub,
     *jegotrip, *jegotripSub, *icitymobile, *icitymobileSub,
     *pingan, *pinganSub, *cmbchina, *cmbchinaSub,
     *icbc, *icbcSub, *id6,
     "+.msftconnecttest.com", "+.msftncsi.com", "localhost.ptlogin2.qq.com",
-    "+.pool.ntp.org", "time.apple.com", "time.windows.com" ]
+    "+.pool.ntp.org", "time.apple.com", "time.windows.com",
+    "+.lan", "+.local", "+.home.arpa" ]
 
 # 手选组与规则模板
 
@@ -104,12 +110,12 @@ anchors:
   # 图标 URL 集中定义，策略组引用对应锚点
   icons:
     chatgpt:      &iconChatGPT    "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/ChatGPT.png"
-    push:         &iconPush       "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Push.png"
     apple:        &iconApple      "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Apple.png"
     google:       &iconGoogle     "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google.png"
     youtube:      &iconYouTube    "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/YouTube.png"
     facebook:     &iconFacebook   "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Facebook.png"
     paypal:       &iconPayPal     "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/PayPal.png"
+    shopee:        &iconShopee     "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Shopee.png"
     game:         &iconGame       "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Game.png"
     bitcoin:      &iconBitcoin    "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Bitcoin.png"
     googleWallet: &iconWallet     "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Wallet.png"
@@ -132,22 +138,25 @@ anchors:
     rules:        &iconRules      "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Rules.png"
 
   select: &select { type: select, empty-fallback: REJECT }
-  region: &region { <<: *select, use: [订阅] }
+  region: &region { <<: *select, use: [订阅], exclude-filter: *nodeNoise }
   block:  &block  { <<: *select, proxies: [REJECT, DIRECT] }
   app: &app
     <<: *select
     default-selected: 香港节点   # 无香港线路时请手选有节点的地区
 
   areas: &areas [香港节点, 澳门节点, 台湾节点, 日本节点, 韩国节点, 新加坡节点, 美国节点, 亚洲节点, 欧洲节点, 美洲节点, 大洋洲节点, 非洲节点]
+  fallback-areas: &fallback-areas [REJECT, 香港节点, 澳门节点, 台湾节点, 日本节点, 韩国节点, 新加坡节点, 美国节点, 亚洲节点, 欧洲节点, 美洲节点, 大洋洲节点, 非洲节点]
   apple-areas: &apple-areas [香港节点, 澳门节点, 台湾节点, 日本节点, 韩国节点, 新加坡节点, 美国节点, 亚洲节点, 欧洲节点, 美洲节点, 大洋洲节点, 非洲节点, DIRECT]
   fallback: &fallback
     <<: *region
-    proxies: *areas
-    # 把订阅线路排在固定地区前面，首次下载规则不依赖某个地区有节点
-    filter: "^线路 · \u0060.*"
+    proxies: *fallback-areas
+    default-selected: REJECT       # 没有手选线路前保持拒绝
+    # 兜底同时包含地区组和具体线路，默认先保持拒绝
+    filter: "^线路 · .+"
+    exclude-filter: *nodeNoise
 
-  # 规则按订阅的周期更新，下载线路独立走兜底策略
-  download:  &download  { type: http, interval: *daily, proxy: 兜底策略 }
+  # 规则按订阅的周期更新，直连下载避免首次启动依赖空的兜底策略
+  download:  &download  { type: http, interval: *daily, proxy: DIRECT }
   domain:    &domain    { <<: *download, behavior: domain, format: mrs }
   ip:        &ip        { <<: *download, behavior: ipcidr, format: mrs }
   classical: &classical { <<: *download, behavior: classical, format: yaml }
@@ -156,19 +165,19 @@ anchors:
 
 proxy-groups:
   # 面板按下方顺序显示。规则匹配顺序由 rules 单独控制
-  # 国际AI、APNs 等策略组各自选择地区手选组；同一地区组中的线路选择由引用它的策略组共用
+  # 国际AI、Apple 等策略组各自选择地区手选组；同一地区组中的线路选择由引用它的策略组共用
   - { name: 国际AI,         <<: *app, proxies: *areas,       icon: *iconChatGPT }
-  - { name: APNs,            <<: *app, proxies: *apple-areas,     icon: *iconPush }
   - { name: Apple,           <<: *app, proxies: *apple-areas,    icon: *iconApple }
   - { name: Google,          <<: *app, proxies: *areas,   icon: *iconGoogle }
   - { name: 国际媒体,        <<: *app, proxies: *areas,    icon: *iconYouTube }
   - { name: 海外社交,        <<: *app, proxies: *areas,   icon: *iconFacebook }
   - { name: 国际支付,        <<: *app, proxies: *areas, icon: *iconPayPal }
+  - { name: 国际电商,        <<: *app, proxies: *areas, icon: *iconShopee }
   - { name: 海外游戏,        <<: *app, proxies: *areas,    icon: *iconGame }
   - { name: 加密货币,        <<: *app, proxies: *areas,   icon: *iconBitcoin }
   - { name: 国际银行,        <<: *app, proxies: *areas,    icon: *iconWallet }
 
-  # 兜底策略组可选全部线路和地区，还负责境外 DNS 和规则下载
+  # 兜底策略组可选全部线路和地区，境外 DNS 经其选定出口
   - { name: 兜底策略,       <<: *fallback,  icon: *iconLocator }
 
   # 七个常用地区手选组。没有候选线路的地区会拒绝连接
@@ -288,6 +297,10 @@ proxy-groups:
 rules:
   - IP-CIDR6,::/0,REJECT,no-resolve
 
+  # 局域网、私网和保留地址固定直连
+  - RULE-SET,LAN,DIRECT
+  - RULE-SET,LAN-IP,DIRECT,no-resolve
+
   # 三项拦截优先。China 包括大陆本土和外企中国区，固定直连
   - RULE-SET,pcdn,pcdn
   - RULE-SET,Privacy,Privacy
@@ -299,39 +312,37 @@ rules:
   # 如果应用改用 TCP 重试，同一域名仍按第一条规则走原策略组
   - RULE-SET,AI Intl,国际AI
   - RULE-SET,AI Intl,REJECT
-  - RULE-SET,APNs,APNs
-  - RULE-SET,APNs,REJECT
-  - RULE-SET,Banks,国际银行
-  - RULE-SET,Banks,REJECT
-  - RULE-SET,Crypto,加密货币
-  - RULE-SET,Crypto,REJECT
-  - RULE-SET,Payments Intl,国际支付
-  - RULE-SET,Payments Intl,REJECT
-  - RULE-SET,Games Intl,海外游戏
-  - RULE-SET,Games Intl,REJECT
-  - RULE-SET,Social Intl,海外社交
-  - RULE-SET,Social Intl,REJECT
-  - RULE-SET,Media Intl,国际媒体
-  - RULE-SET,Media Intl,REJECT
   - RULE-SET,Apple,Apple
   - RULE-SET,Apple,REJECT
   - RULE-SET,Google,Google
   - RULE-SET,Google,REJECT
+  - RULE-SET,Media Intl,国际媒体
+  - RULE-SET,Media Intl,REJECT
+  - RULE-SET,Social Intl,海外社交
+  - RULE-SET,Social Intl,REJECT
+  - RULE-SET,Payments Intl,国际支付
+  - RULE-SET,Payments Intl,REJECT
+  - RULE-SET,E-commerce,国际电商
+  - RULE-SET,E-commerce,REJECT
+  - RULE-SET,Games Intl,海外游戏
+  - RULE-SET,Games Intl,REJECT
+  - RULE-SET,Crypto,加密货币
+  - RULE-SET,Crypto,REJECT
+  - RULE-SET,Banks,国际银行
+  - RULE-SET,Banks,REJECT
 
   # 只查已知目标 IP，不为匹配网段额外解析
   - RULE-SET,China-IP,DIRECT,no-resolve
   - RULE-SET,AI Intl-IP,国际AI,no-resolve
   - RULE-SET,AI Intl-IP,REJECT,no-resolve
-  - RULE-SET,APNs-IP,APNs,no-resolve
-  - RULE-SET,APNs-IP,REJECT,no-resolve
-  - RULE-SET,Payments Intl-IP,国际支付,no-resolve
-  - RULE-SET,Payments Intl-IP,REJECT,no-resolve
-  - RULE-SET,Social Intl-IP,海外社交,no-resolve
-  - RULE-SET,Social Intl-IP,REJECT,no-resolve
   - RULE-SET,Apple-IP,Apple,no-resolve
   - RULE-SET,Apple-IP,REJECT,no-resolve
   - RULE-SET,Google-IP,Google,no-resolve
   - RULE-SET,Google-IP,REJECT,no-resolve
+  - RULE-SET,Payments Intl-IP,国际支付,no-resolve
+  - RULE-SET,Payments Intl-IP,REJECT,no-resolve
+  - RULE-SET,Social Intl-IP,海外社交,no-resolve
+  - RULE-SET,Social Intl-IP,REJECT,no-resolve
 
   # 未命中上方规则的 TCP 和 UDP 连接都走「兜底策略」
   - NETWORK,TCP,兜底策略
@@ -343,8 +354,10 @@ rules:
 
 # 规则来源
 
-# 节点就绪后经兜底策略下载。首次未加载成功的名单不会参与分流
+# 规则集经直连下载，首次未加载成功的名单不会参与分流
 rule-providers:
+  LAN:               { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LAN.mrs }
+  LAN-IP:            { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LAN-IP.mrs }
   pcdn:              { <<: *classical, url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/pcdn.yaml }
   Privacy:           { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Privacy.mrs }
   Ads:               { <<: *domain,    url: https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules-mihomo.mrs }
@@ -352,12 +365,11 @@ rule-providers:
   China-IP:          { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-IP.mrs }
   AI Intl:           { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs }
   AI Intl-IP:        { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl-IP.mrs }
-  APNs:              { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/APNs.mrs }
-  APNs-IP:           { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/APNs-IP.mrs }
   Banks:             { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Banks.mrs }
   Crypto:            { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Crypto.mrs }
   Payments Intl:     { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl.mrs }
   Payments Intl-IP:  { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl-IP.mrs }
+  E-commerce:        { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/E-commerce.mrs }
   Games Intl:        { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Games%20Intl.mrs }
   Social Intl:       { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl.mrs }
   Social Intl-IP:    { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl-IP.mrs }
