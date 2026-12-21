@@ -144,6 +144,15 @@ RULES_DATA = {
             "DOMAIN,aisandbox-pa.googleapis.com",
             "DOMAIN-SUFFIX,antigravity-unleash.goog",
             "DOMAIN-SUFFIX,antigravity.google",
+            # https://antigravity.google/docs/business/networking/
+            # Developer tools orchestration (global, regional and mTLS)
+            "DOMAIN,businessaicode.googleapis.com",
+            "DOMAIN,businessaicode.us.rep.googleapis.com",
+            "DOMAIN,businessaicode.eu.rep.googleapis.com",
+            "DOMAIN,businessaicode.mtls.googleapis.com",
+            # App and CLI update checks. Download storage is shared across products.
+            "DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app",
+            "DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app",
             # Antigravity Web & AI Code Assist Endpoints
             "DOMAIN,antigravity.google.com",
             "DOMAIN,aicode.googleapis.com",

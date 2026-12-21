@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
   "timezone": "Asia/Singapore",
-  "event": "schedule",
-  "run_id": "50689525970",
+  "event": "push",
+  "run_id": "50704470959",
   "run_attempt": "1",
   "tracked_domains": 3893,
   "managed_by_fastoo": 44611,

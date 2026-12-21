@@ -1,15 +1,15 @@
 # NAME: AIProviders
 # AUTHOR: zfdang
 # REPO: https://github.com/zfdang/clash-ruleset-ai-providers
-# UPDATED: 2026-11-19 19:44:09
+# UPDATED: 2026-12-21 07:53:10
 # DESCRIPTION: Consolidated ruleset for OpenAI, Anthropic, and Antigravity (Gemini/Google AI)
-# DOMAIN: 56
+# DOMAIN: 62
 # DOMAIN-SUFFIX: 41
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 26
 # IP-CIDR6: 1
 # IP-ASN: 1
-# TOTAL: 126
+# TOTAL: 132
 payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,aicode.googleapis.com
@@ -22,11 +22,17 @@ payload:
   - DOMAIN,anthropic.auth0.com
   - DOMAIN,anthropic.com.cdn.cloudflare.net
   - DOMAIN,anthropic.imgix.net
+  - DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+  - DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
   - DOMAIN,antigravity-pa.googleapis.com
   - DOMAIN,antigravity.google.com
   - DOMAIN,antigravity.googleapis.com
   - DOMAIN,browser-intake-datadoghq.com
   - DOMAIN,browser-intake-us5-datadoghq.com
+  - DOMAIN,businessaicode.eu.rep.googleapis.com
+  - DOMAIN,businessaicode.googleapis.com
+  - DOMAIN,businessaicode.mtls.googleapis.com
+  - DOMAIN,businessaicode.us.rep.googleapis.com
   - DOMAIN,cdn.openaimerge.com
   - DOMAIN,chat.openai.com.cdn.cloudflare.net
   - DOMAIN,client-api.arkoselabs.com

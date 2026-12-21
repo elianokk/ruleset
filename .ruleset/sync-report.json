@@ -334,17 +334,116 @@
     "classification": "purpose-filtered force-block endpoints; watchlist excluded"
   },
   "ai_providers": {
-    "mode": "cached",
-    "changed": false,
+    "mode": "fresh",
+    "changed": true,
     "repository": "zfdang/clash-ruleset-ai-providers",
     "branch": "main",
-    "commit": "9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3",
-    "archive_sha256": "8da46423edfe69f1a322a02fcbd146410bb4d4da3226b46f428075c0b8883e04",
+    "commit": "12b4a91c129cb2dff19fb397a9e53ede0474111e",
+    "archive_sha256": "a3291d74e259021150f32171799d485a686b149688ea29c1d696e6fd6dbcd424",
     "role": "discovery-and-difference-audit",
     "lineage_group": "zfdang_ai_providers_editorial",
     "traceable": true,
     "independent_confirmation": false,
     "providers": {
+      "Anthropic": {
+        "output_name": "Anthropic",
+        "upstream_records": 30,
+        "domain_records": 25,
+        "ip_records": 5,
+        "other_records": 0,
+        "other_rules": [],
+        "missing_domain_records": 0,
+        "approved_domain_records": 0,
+        "candidate_domain_records": 0,
+        "deferred_domain_records": 0,
+        "rejected_domain_records": 0,
+        "missing_domains": []
+      },
+      "Antigravity": {
+        "output_name": "Google AI",
+        "upstream_records": 47,
+        "domain_records": 47,
+        "ip_records": 0,
+        "other_records": 0,
+        "other_rules": [],
+        "missing_domain_records": 7,
+        "approved_domain_records": 0,
+        "candidate_domain_records": 7,
+        "deferred_domain_records": 0,
+        "rejected_domain_records": 0,
+        "missing_domains": [
+          {
+            "payload_index": 9,
+            "raw": "DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app",
+            "kind": "DOMAIN",
+            "value": "antigravity-cli-auto-updater-974169037036.us-central1.run.app",
+            "options": [],
+            "supported": true,
+            "status": "candidate",
+            "output_name": "Google AI"
+          },
+          {
+            "payload_index": 10,
+            "raw": "DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app",
+            "kind": "DOMAIN",
+            "value": "antigravity-hub-auto-updater-974169037036.us-central1.run.app",
+            "options": [],
+            "supported": true,
+            "status": "candidate",
+            "output_name": "Google AI"
+          },
+          {
+            "payload_index": 14,
+            "raw": "DOMAIN,businessaicode.eu.rep.googleapis.com",
+            "kind": "DOMAIN",
+            "value": "businessaicode.eu.rep.googleapis.com",
+            "options": [],
+            "supported": true,
+            "status": "candidate",
+            "output_name": "Google AI"
+          },
+          {
+            "payload_index": 15,
+            "raw": "DOMAIN,businessaicode.googleapis.com",
+            "kind": "DOMAIN",
+            "value": "businessaicode.googleapis.com",
+            "options": [],
+            "supported": true,
+            "status": "candidate",
+            "output_name": "Google AI"
+          },
+          {
+            "payload_index": 16,
+            "raw": "DOMAIN,businessaicode.mtls.googleapis.com",
+            "kind": "DOMAIN",
+            "value": "businessaicode.mtls.googleapis.com",
+            "options": [],
+            "supported": true,
+            "status": "candidate",
+            "output_name": "Google AI"
+          },
+          {
+            "payload_index": 17,
+            "raw": "DOMAIN,businessaicode.us.rep.googleapis.com",
+            "kind": "DOMAIN",
+            "value": "businessaicode.us.rep.googleapis.com",
+            "options": [],
+            "supported": true,
+            "status": "candidate",
+            "output_name": "Google AI"
+          },
+          {
+            "payload_index": 32,
+            "raw": "DOMAIN,oauth2.googleapis.com",
+            "kind": "DOMAIN",
+            "value": "oauth2.googleapis.com",
+            "options": [],
+            "supported": true,
+            "status": "candidate",
+            "output_name": "Google AI"
+          }
+        ]
+      },
       "OpenAI": {
         "output_name": "OpenAI",
         "upstream_records": 55,
@@ -398,45 +497,6 @@
             "output_name": "OpenAI"
           }
         ]
-      },
-      "Anthropic": {
-        "output_name": "Anthropic",
-        "upstream_records": 30,
-        "domain_records": 25,
-        "ip_records": 5,
-        "other_records": 0,
-        "other_rules": [],
-        "missing_domain_records": 0,
-        "approved_domain_records": 0,
-        "candidate_domain_records": 0,
-        "deferred_domain_records": 0,
-        "rejected_domain_records": 0,
-        "missing_domains": []
-      },
-      "Antigravity": {
-        "output_name": "Google AI",
-        "upstream_records": 41,
-        "domain_records": 41,
-        "ip_records": 0,
-        "other_records": 0,
-        "other_rules": [],
-        "missing_domain_records": 1,
-        "approved_domain_records": 0,
-        "candidate_domain_records": 1,
-        "deferred_domain_records": 0,
-        "rejected_domain_records": 0,
-        "missing_domains": [
-          {
-            "payload_index": 26,
-            "raw": "DOMAIN,oauth2.googleapis.com",
-            "kind": "DOMAIN",
-            "value": "oauth2.googleapis.com",
-            "options": [],
-            "supported": true,
-            "status": "candidate",
-            "output_name": "Google AI"
-          }
-        ]
       }
     },
     "ip_candidate_count": 28,
@@ -482,8 +542,8 @@
   },
   "classification": "rebuilt",
   "manual_review_decisions": 28,
-  "event": "schedule",
-  "run_id": "50689525970",
+  "event": "push",
+  "run_id": "50704470959",
   "run_attempt": "1",
   "new_category_tags": [],
   "dnsmasq": {

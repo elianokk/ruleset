@@ -21,9 +21,9 @@
 
 | 规则集名称 | 适用范围 | 条目数 | GitHub 官方直连订阅链接 |
 | :--- | :--- | :---: | :--- |
-| **AIProviders** | **三合一全量合集**（含 OpenAI、Anthropic、Antigravity 全部域名与官方出口 IP） | 126 | `https://raw.githubusercontent.com/zfdang/clash-ruleset-ai-providers/main/AIProviders.yaml` |
+| **AIProviders** | **三合一全量合集**（含 OpenAI、Anthropic、Antigravity 全部域名与官方出口 IP） | 132 | `https://raw.githubusercontent.com/zfdang/clash-ruleset-ai-providers/main/AIProviders.yaml` |
 | **OpenAI** | ChatGPT、Sora、OpenAI API、LiveKit/WebPubSub 租户、专用 CDN、官方 Voice 出口 IP | 55 | `https://raw.githubusercontent.com/zfdang/clash-ruleset-ai-providers/main/OpenAI.yaml` |
-| **Antigravity** | Google Antigravity 编辑器、Gemini、Cloud Code PA、AI Studio、NotebookLM | 41 | `https://raw.githubusercontent.com/zfdang/clash-ruleset-ai-providers/main/Antigravity.yaml` |
+| **Antigravity** | Google Antigravity 编辑器、Gemini、Cloud Code PA、AI Studio、NotebookLM | 47 | `https://raw.githubusercontent.com/zfdang/clash-ruleset-ai-providers/main/Antigravity.yaml` |
 | **Anthropic** | Claude (Web/App)、Anthropic API、Dev/MCP 专用端点、Claude Code 遥测上报、官方 IPv4/IPv6 网段与 ASN | 30 | `https://raw.githubusercontent.com/zfdang/clash-ruleset-ai-providers/main/Anthropic.yaml` |
 
 > 仓库根目录与 `rules/` 子目录下的文件完全一致，您可以按喜好引用。
@@ -148,6 +148,7 @@ rules:
 
 ### 🚀 Antigravity (Google)
 - **后端服务 (Cloud Code PA / 调度服务)**：`DOMAIN,antigravity-pa.googleapis.com`, `DOMAIN,antigravity.googleapis.com`, `DOMAIN,daily-cloudcode-pa.googleapis.com`, `DOMAIN,cloudcode-pa.googleapis.com`, `DOMAIN,cloudaicompanion.googleapis.com`, `DOMAIN,geller-pa.googleapis.com`, `DOMAIN,robinfrontend-pa.googleapis.com`, `DOMAIN,aisandbox-pa.googleapis.com`, `DOMAIN-SUFFIX,antigravity-unleash.goog`, `DOMAIN-SUFFIX,antigravity.google`
+- **企业调度与更新检查**包含下方来源表所列的 4 个 `businessaicode` 主机和 2 个 App / CLI 更新主机，均按完整域名匹配。
 - **推理与辅助接口**：`DOMAIN,antigravity.google.com`, `DOMAIN,aicode.googleapis.com`, `DOMAIN,aida.googleapis.com`, `DOMAIN,alkalicore-pa.clients6.google.com`, `DOMAIN,geminiweb-pa.clients.google.com`, `DOMAIN,geminiweb-pa.clients6.google.com`, `DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com`, `DOMAIN,alkalimakersuite-pa.clients6.google.com`, `DOMAIN,generativelanguage.googleapis.com`, `DOMAIN-SUFFIX,generativeai.google`, `DOMAIN,proactivebackend-pa.googleapis.com`, `DOMAIN,aiplatform.googleapis.com`
 - **官方产品与平台**：`DOMAIN,aistudio.google.com`, `DOMAIN,makersuite.google.com`, `DOMAIN,ai.google.dev`, `DOMAIN-SUFFIX,ai.studio`, `DOMAIN-SUFFIX,jules.google`, `DOMAIN-SUFFIX,gemini.google.com`, `DOMAIN-SUFFIX,gemini.google`, `DOMAIN,gemini.gstatic.com`, `DOMAIN-SUFFIX,bard.google.com`, `DOMAIN-SUFFIX,deepmind.google`, `DOMAIN-SUFFIX,deepmind.com`
 - **NotebookLM 专属端点**：`DOMAIN,notebooklm-pa.googleapis.com`, `DOMAIN,notebooklm.googleapis.com`, `DOMAIN,notebooklm.google.com`, `DOMAIN,labstailwind.pa.googleapis.com`, `DOMAIN-SUFFIX,notebooklm.google`, `DOMAIN-SUFFIX,notebook.google`, `DOMAIN,notebook.google.com`
@@ -216,6 +217,8 @@ rules:
 
 | 条目 / 规则 | 归属分类 | 详细来源与技术依据 |
 | :--- | :--- | :--- |
+| `businessaicode.googleapis.com`, `businessaicode.us.rep.googleapis.com`, `businessaicode.eu.rep.googleapis.com`, `businessaicode.mtls.googleapis.com` | 企业调度 | [Google 官方网络清单](https://antigravity.google/docs/business/networking/)列出的全球、美国、欧洲和 mTLS 调度端点。 |
+| `antigravity-hub-auto-updater-974169037036.us-central1.run.app`, `antigravity-cli-auto-updater-974169037036.us-central1.run.app` | 更新检查 | [Google 官方网络清单](https://antigravity.google/docs/business/networking/)分别列出了 App 和 CLI 的更新主机。下载文件位于共享的 `storage.googleapis.com`，域名规则无法只匹配其下的产品路径，因此该共享主机未纳入。 |
 | `daily-cloudcode-pa.googleapis.com`, `cloudcode-pa.googleapis.com` | IDE 核心调度后端 | Antigravity 官方编辑器本地后台语言服务 (`language_server`) 启动参数中强制指定的云端 PA 通信后端。 |
 | `antigravity-pa.googleapis.com`, `antigravity.googleapis.com`, `antigravity.google.com`, `antigravity.google` | 产品专属服务与域名 | Google 内部为 Antigravity AI 原生编辑器独立配置的服务总线、API 映射端点及 `.google` 顶级域。 |
 | `antigravity-unleash.goog` | 功能灰度与分流 | Antigravity 编辑器内置功能灰度发布（基于 Unleash 系统）专用的 Google `.goog` 顶级域名。 |

@@ -8,6 +8,6 @@
   "upstream_sha256": {
     "https://ip-ranges.amazonaws.com/ip-ranges.json": "db33eafe106bae279ca1186fa7faf629eb67e3e7a003c3b7c29ae7e9114497b3"
   },
-  "fetched_at_utc": "2026-12-20T22:37:37.593882+00:00",
+  "fetched_at_utc": "2026-12-21T01:00:25.219919+00:00",
   "mode": "fresh"
 }

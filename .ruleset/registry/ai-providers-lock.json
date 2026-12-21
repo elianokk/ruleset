@@ -1,8 +1,8 @@
 {
   "repository": "zfdang/clash-ruleset-ai-providers",
   "branch": "main",
-  "commit": "9b7f5fc0ae36c0b6ad6e2eb5587dffbb466094a3",
-  "archive_sha256": "8da46423edfe69f1a322a02fcbd146410bb4d4da3226b46f428075c0b8883e04",
+  "commit": "12b4a91c129cb2dff19fb397a9e53ede0474111e",
+  "archive_sha256": "a3291d74e259021150f32171799d485a686b149688ea29c1d696e6fd6dbcd424",
   "role": "discovery-and-difference-audit",
   "lineage_group": "zfdang_ai_providers_editorial",
   "traceable": true,

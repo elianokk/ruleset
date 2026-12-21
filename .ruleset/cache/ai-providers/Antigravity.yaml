@@ -1,11 +1,11 @@
 # NAME: Antigravity
 # AUTHOR: zfdang
 # REPO: https://github.com/zfdang/clash-ruleset-ai-providers
-# UPDATED: 2026-10-15 09:59:01
+# UPDATED: 2026-12-21 07:53:10
 # DESCRIPTION: Rules for Google Antigravity & Gemini / Google AI Services
-# DOMAIN: 29
+# DOMAIN: 35
 # DOMAIN-SUFFIX: 12
-# TOTAL: 41
+# TOTAL: 47
 payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,aicode.googleapis.com
@@ -15,9 +15,15 @@ payload:
   - DOMAIN,aistudio.google.com
   - DOMAIN,alkalicore-pa.clients6.google.com
   - DOMAIN,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+  - DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
   - DOMAIN,antigravity-pa.googleapis.com
   - DOMAIN,antigravity.google.com
   - DOMAIN,antigravity.googleapis.com
+  - DOMAIN,businessaicode.eu.rep.googleapis.com
+  - DOMAIN,businessaicode.googleapis.com
+  - DOMAIN,businessaicode.mtls.googleapis.com
+  - DOMAIN,businessaicode.us.rep.googleapis.com
   - DOMAIN,cloudaicompanion.googleapis.com
   - DOMAIN,cloudcode-pa.googleapis.com
   - DOMAIN,daily-cloudcode-pa.googleapis.com

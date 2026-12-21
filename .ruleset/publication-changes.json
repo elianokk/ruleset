@@ -1,33 +1,547 @@
 {
-  "baseline": "3249d56797377b0e0a2a478a8e98046e4056be61",
-  "build_base_sha": "3249d56797377b0e0a2a478a8e98046e4056be61",
-  "run_id": "50689525970",
+  "baseline": "d0292783d6ecca8598e7090056d2fa5fd56a6fe3",
+  "build_base_sha": "5490e26a07a95fd28572b02570d625e55e5eaef7",
+  "run_id": "50704470959",
   "run_attempt": "1",
   "provenance": {
     "status": "passed",
-    "github_run_id": "50689525970",
+    "github_run_id": "50704470959",
     "github_run_attempt": "1",
     "v2fly_commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
     "loyalsoldier_tag": "202612202206",
     "source_sha256": "5f98f5721aef606ebe83e5032b5f303ed88757ac0c6e0574866e1bcba70af6de",
-    "build_base_sha": "3249d56797377b0e0a2a478a8e98046e4056be61"
+    "build_base_sha": "5490e26a07a95fd28572b02570d625e55e5eaef7"
   },
-  "added": [],
+  "added": [
+    "Allegro",
+    "Amazon Marketplace",
+    "Etsy",
+    "Funko",
+    "Glitch Productions",
+    "Mercado Libre",
+    "SHEIN",
+    "Temu",
+    "TikTok Shop",
+    "Tokopedia",
+    "Vinted",
+    "Zalando"
+  ],
   "removed": [],
-  "rules": {},
+  "rules": {
+    "Allegro": {
+      "added": {
+        "count": 5,
+        "ip": 0,
+        "domains": 5,
+        "examples": [
+          [
+            "domain",
+            "a.allegroimg.com"
+          ],
+          [
+            "domain_suffix",
+            "allegro.cz"
+          ],
+          [
+            "domain_suffix",
+            "allegro.hu"
+          ],
+          [
+            "domain_suffix",
+            "allegro.pl"
+          ],
+          [
+            "domain_suffix",
+            "allegro.sk"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Amazon Marketplace": {
+      "added": {
+        "count": 22,
+        "ip": 0,
+        "domains": 22,
+        "examples": [
+          [
+            "domain_suffix",
+            "amazon.ae"
+          ],
+          [
+            "domain_suffix",
+            "amazon.ca"
+          ],
+          [
+            "domain_suffix",
+            "amazon.co.jp"
+          ],
+          [
+            "domain_suffix",
+            "amazon.co.uk"
+          ],
+          [
+            "domain_suffix",
+            "amazon.com"
+          ],
+          [
+            "domain_suffix",
+            "amazon.com.au"
+          ],
+          [
+            "domain_suffix",
+            "amazon.com.be"
+          ],
+          [
+            "domain_suffix",
+            "amazon.com.br"
+          ],
+          [
+            "domain_suffix",
+            "amazon.com.mx"
+          ],
+          [
+            "domain_suffix",
+            "amazon.com.tr"
+          ],
+          [
+            "domain_suffix",
+            "amazon.de"
+          ],
+          [
+            "domain_suffix",
+            "amazon.eg"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "E-commerce": {
+      "added": {
+        "count": 84,
+        "ip": 0,
+        "domains": 84,
+        "examples": [
+          [
+            "domain",
+            "a.allegroimg.com"
+          ],
+          [
+            "domain",
+            "open.sheincorp.com"
+          ],
+          [
+            "domain",
+            "openapi.sheincorp.cn"
+          ],
+          [
+            "domain",
+            "openapi.sheincorp.com"
+          ],
+          [
+            "domain",
+            "seller-id.tiktok.com"
+          ],
+          [
+            "domain",
+            "seller-my.tiktok.com"
+          ],
+          [
+            "domain",
+            "seller-ph.tiktok.com"
+          ],
+          [
+            "domain",
+            "seller-sg.tiktok.com"
+          ],
+          [
+            "domain",
+            "seller-th.tiktok.com"
+          ],
+          [
+            "domain",
+            "seller-uk.tiktok.com"
+          ],
+          [
+            "domain",
+            "seller-us.tiktok.com"
+          ],
+          [
+            "domain",
+            "seller-vn.tiktok.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Etsy": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "etsy.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Funko": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain",
+            "funko.my.site.com"
+          ],
+          [
+            "domain_suffix",
+            "funko.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Glitch Productions": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain_suffix",
+            "glitchprod.com"
+          ],
+          [
+            "domain_suffix",
+            "glitchproductions.store"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Mercado Libre": {
+      "added": {
+        "count": 8,
+        "ip": 0,
+        "domains": 8,
+        "examples": [
+          [
+            "domain_suffix",
+            "mercadolibre.cl"
+          ],
+          [
+            "domain_suffix",
+            "mercadolibre.com"
+          ],
+          [
+            "domain_suffix",
+            "mercadolibre.com.ar"
+          ],
+          [
+            "domain_suffix",
+            "mercadolibre.com.co"
+          ],
+          [
+            "domain_suffix",
+            "mercadolibre.com.mx"
+          ],
+          [
+            "domain_suffix",
+            "mercadolibre.com.pe"
+          ],
+          [
+            "domain_suffix",
+            "mercadolibre.com.uy"
+          ],
+          [
+            "domain_suffix",
+            "mercadolivre.com.br"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "SHEIN": {
+      "added": {
+        "count": 4,
+        "ip": 0,
+        "domains": 4,
+        "examples": [
+          [
+            "domain",
+            "open.sheincorp.com"
+          ],
+          [
+            "domain",
+            "openapi.sheincorp.cn"
+          ],
+          [
+            "domain",
+            "openapi.sheincorp.com"
+          ],
+          [
+            "domain_suffix",
+            "shein.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Temu": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "temu.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "TikTok Shop": {
+      "added": {
+        "count": 13,
+        "ip": 0,
+        "domains": 13,
+        "examples": [
+          [
+            "domain",
+            "seller-id.tiktok.com"
+          ],
+          [
+            "domain",
+            "seller-my.tiktok.com"
+          ],
+          [
+            "domain",
+            "seller-ph.tiktok.com"
+          ],
+          [
+            "domain",
+            "seller-sg.tiktok.com"
+          ],
+          [
+            "domain",
+            "seller-th.tiktok.com"
+          ],
+          [
+            "domain",
+            "seller-uk.tiktok.com"
+          ],
+          [
+            "domain",
+            "seller-us.tiktok.com"
+          ],
+          [
+            "domain",
+            "seller-vn.tiktok.com"
+          ],
+          [
+            "domain",
+            "shop.tiktok.com"
+          ],
+          [
+            "domain_suffix",
+            "tiktok-shops.com"
+          ],
+          [
+            "domain_suffix",
+            "tiktokglobalshop.com"
+          ],
+          [
+            "domain_suffix",
+            "tiktokglobalshopv.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Tokopedia": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "tokopedia.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Vinted": {
+      "added": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "vinted.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    },
+    "Zalando": {
+      "added": {
+        "count": 28,
+        "ip": 0,
+        "domains": 28,
+        "examples": [
+          [
+            "domain_suffix",
+            "zalando-lounge.com"
+          ],
+          [
+            "domain_suffix",
+            "zalando.at"
+          ],
+          [
+            "domain_suffix",
+            "zalando.be"
+          ],
+          [
+            "domain_suffix",
+            "zalando.ch"
+          ],
+          [
+            "domain_suffix",
+            "zalando.co.uk"
+          ],
+          [
+            "domain_suffix",
+            "zalando.com"
+          ],
+          [
+            "domain_suffix",
+            "zalando.cz"
+          ],
+          [
+            "domain_suffix",
+            "zalando.de"
+          ],
+          [
+            "domain_suffix",
+            "zalando.dk"
+          ],
+          [
+            "domain_suffix",
+            "zalando.ee"
+          ],
+          [
+            "domain_suffix",
+            "zalando.es"
+          ],
+          [
+            "domain_suffix",
+            "zalando.fi"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    }
+  },
   "large_changes": [],
   "before": {
     "brands": 65,
     "products": 147,
     "v2fly": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
-    "loyalsoldier": "202612192203",
+    "loyalsoldier": "202612202206",
     "national": {
       "ipv4_count": 4134,
       "ipv6_count": 1293,
       "commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7"
     },
     "unmapped": {
-      "none": 299,
+      "none": 300,
       "full": 159,
       "narrower": 22,
       "partial": 106,
@@ -61,11 +575,9 @@
     "shared_ips": 61
   },
   "upstream_groups": {
-    "baseline": "202612192203",
+    "baseline": "202612202206",
     "current": "202612202206",
-    "added": [
-      "MRBEAST"
-    ],
+    "added": [],
     "removed": []
   },
   "pending_changes": {

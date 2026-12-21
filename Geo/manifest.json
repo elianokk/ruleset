@@ -253,13 +253,13 @@
           "GEOLOCATION-!CN": 26899
         }
       },
-      "github_run_id": null,
-      "github_run_attempt": null,
+      "github_run_id": "50704470959",
+      "github_run_attempt": "1",
       "build_inventory_sha256": "fc6460fc7417100361a67b108cffbcef89474dd4846975efef32f9b1ae287cc7",
       "client_artifacts_sha256": "69d3de20e0c85f59ca9927330590652c70eed9413a8b4b8942a2b2a9535f6cb7"
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
-  "run_id": null,
-  "run_attempt": null
+  "run_id": "50704470959",
+  "run_attempt": "1"
 }
