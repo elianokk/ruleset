@@ -10,7 +10,7 @@ proxy-providers:
     interval: &daily 86400       # 节点和规则共用更新周期，单位为秒
     proxy: DIRECT                # 首次用本地网络获取订阅，服务商能看到公网 IP
     health-check: { enable: false }
-    override: { additional-prefix: "线路 · ", ip-version: ipv4 }
+    override: { ip-version: ipv4 }
     exclude-filter: &nodeNoise "(?i)(?:剩余流量|流量剩余|距离下次重置|下次重置|到期时间|套餐到期|流量重置|已用|过期|余额|官网|官方网站|客服|网站|网址|订阅更新|工单|邮箱|联系|通知|说明|教程|优惠|福利|邀请|expire|traffic|reset|subscription)"
     exclude-type: "direct|reject|dns|rematch|tailscale|zerotier|easytier"
 
@@ -152,7 +152,7 @@ anchors:
     proxies: *fallback-areas
     default-selected: REJECT       # 没有手选线路前保持拒绝
     # 兜底同时包含地区组和具体线路，默认先保持拒绝
-    filter: "^线路 · .+"
+
     exclude-filter: *nodeNoise
 
   # 规则按订阅的周期更新，直连下载避免首次启动依赖空的兜底策略
@@ -236,7 +236,7 @@ proxy-groups:
       哈萨克|柬埔寨|尼泊尔|沙特|孟加拉|斯里兰卡|曼谷|雅加达|吉隆坡|马尼拉|孟买|河内|缅甸|\
       蒙古|亚洲|亞洲|India|Dubai|Turkey|Thailand|Indonesia|Malaysia|Philippines|Vietnam|\
       Bangkok|Mumbai|Jakarta|Manila|Israel|Asia|(?:^|[^a-z0-9])(?:IND|UAE|THA|MYS|VNM|IDN|\
-      PHL|BKK|KUL|MNL|DXB|BOM)(?![a-z]))|(?:线路 · )?(?:TH|MY|PH|VN|AE|\
+      PHL|BKK|KUL|MNL|DXB|BOM)(?![a-z]))|(?:TH|MY|PH|VN|AE|\
       TR)(?:[-_ ]?[0-9]+)?$))"
   - name: 欧洲节点
     <<: *region
@@ -251,7 +251,7 @@ proxy-groups:
       England|London|Germany|Frankfurt|France|Paris|Netherlands|Amsterdam|Russia|Moscow|\
       Italy|Switzerland|Sweden|Spain|Poland|Finland|Norway|Iceland|Europe|(?:^|\
       [^a-z0-9])(?:UK|GBR|DEU|FRA|NLD|RUS|LHR|LON|AMS|CDG|MUC|HEL|WAW|ZRH|SVO)(?![a-z]))|\
-      (?:线路 · )?(?:DE|GB|UK|FR|NL|RU|CH|ES|PL|FI|SE)(?:[-_ ]?[0-9]+)?$))"
+      (?:DE|GB|UK|FR|NL|RU|CH|ES|PL|FI|SE)(?:[-_ ]?[0-9]+)?$))"
   - name: 美洲节点
     <<: *region
     icon: *iconAmericas
@@ -262,7 +262,7 @@ proxy-groups:
       ⇄))(?:.*(?:加拿大|多伦多|温哥华|溫哥華|蒙特利尔|巴西|圣保罗|阿根廷|墨西哥|智利|\
       哥伦比亚|秘鲁|委内瑞拉|巴拿马|哥斯达黎加|美洲|Canada|Toronto|Vancouver|Montreal|\
       Brazil|Argentina|Mexico|Chile|Colombia|Peru|Americas|(?:^|[^a-z0-9])(?:CAN|BRA|MEX|\
-      ARG|YYZ|YVR|YUL|GRU)(?![a-z]))|(?:线路 · )?(?:CA|BR|MX|AR)(?:[-_ ]?[0-9]+)?$))"
+      ARG|YYZ|YVR|YUL|GRU)(?![a-z]))|(?:CA|BR|MX|AR)(?:[-_ ]?[0-9]+)?$))"
   - name: 大洋洲节点
     <<: *region
     icon: *iconOceania
@@ -271,7 +271,7 @@ proxy-groups:
       (?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:澳大利亚|澳大利亞|澳洲|新西兰|紐西蘭|新西蘭|\
       悉尼|雪梨|墨尔本|墨爾本|奥克兰|奧克蘭|斐济|关岛|大洋洲|Australia|Sydney|Melbourne|\
       New Zealand|Auckland|Oceania|Guam|(?:^|[^a-z0-9])(?:AUS|NZL|SYD|MEL|AKL)(?![a-z]))|\
-      (?:线路 · )?(?:AU|NZ)(?:[-_ ]?[0-9]+)?$))"
+      (?:AU|NZ)(?:[-_ ]?[0-9]+)?$))"
   - name: 非洲节点
     <<: *region
     icon: *iconAfrica
@@ -281,7 +281,7 @@ proxy-groups:
       🇸🇱|🇱🇷|🇬🇼|🇨🇻|🇸🇹|🇸🇨|🇰🇲|🇲🇺|🇸🇸|🇪🇭|🇾🇹|🇷🇪|🇸🇭)[^🇦-🇿]*$|\
       (?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:南非|埃及|尼日利亚|摩洛哥|肯尼亚|开罗|\
       约翰内斯堡|毛里求斯|非洲|Africa|Egypt|Kenya|Nigeria|Morocco|Cairo|Johannesburg|(?:^|\
-      [^a-z0-9])(?:ZAF|EGY|NGA|KEN|JNB|CPT|CAI)(?![a-z]))|(?:线路 · )?(?:ZA|EG|NG|\
+      [^a-z0-9])(?:ZAF|EGY|NGA|KEN|JNB|CPT|CAI)(?![a-z]))|(?:ZA|EG|NG|\
       KE)(?:[-_ ]?[0-9]+)?$))"
 
   # 三个拦截开关排在末尾，规则仍优先匹配
