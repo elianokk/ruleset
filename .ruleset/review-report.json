@@ -747,8 +747,8 @@
     }
   ],
   "rejected": [],
-  "event": "push",
-  "run_id": "50704470959",
+  "event": "workflow_dispatch",
+  "run_id": "50709534196",
   "run_attempt": "1",
   "category_ip_counts": {
     "AI Intl": 3,

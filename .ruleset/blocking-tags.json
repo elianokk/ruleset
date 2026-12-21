@@ -61,9 +61,37 @@
     "shared_root_exclusions": [
       {
         "source": "category-ads",
+        "line": 190,
+        "kind": "domain",
+        "value": "china-caa.org",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
         "line": 221,
         "kind": "domain",
         "value": "kuyun.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 117,
+        "kind": "domain",
+        "value": "onesignal.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 73,
+        "kind": "domain",
+        "value": "51y5.net",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 191,
+        "kind": "domain",
+        "value": "cnaa123.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
@@ -75,16 +103,9 @@
       },
       {
         "source": "category-ads",
-        "line": 190,
+        "line": 123,
         "kind": "domain",
-        "value": "china-caa.org",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 191,
-        "kind": "domain",
-        "value": "cnaa123.com",
+        "value": "static.javhd.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
@@ -106,27 +127,6 @@
         "line": 111,
         "kind": "domain",
         "value": "leanplum.com",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 123,
-        "kind": "domain",
-        "value": "static.javhd.com",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 73,
-        "kind": "domain",
-        "value": "51y5.net",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 117,
-        "kind": "domain",
-        "value": "onesignal.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       }
     ],

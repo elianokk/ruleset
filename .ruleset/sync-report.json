@@ -334,8 +334,8 @@
     "classification": "purpose-filtered force-block endpoints; watchlist excluded"
   },
   "ai_providers": {
-    "mode": "fresh",
-    "changed": true,
+    "mode": "cached",
+    "changed": false,
     "repository": "zfdang/clash-ruleset-ai-providers",
     "branch": "main",
     "commit": "12b4a91c129cb2dff19fb397a9e53ede0474111e",
@@ -345,6 +345,60 @@
     "traceable": true,
     "independent_confirmation": false,
     "providers": {
+      "OpenAI": {
+        "output_name": "OpenAI",
+        "upstream_records": 55,
+        "domain_records": 31,
+        "ip_records": 23,
+        "other_records": 1,
+        "other_rules": [
+          {
+            "payload_index": 32,
+            "raw": "DOMAIN-KEYWORD,chatgpt-async-webps-prod",
+            "kind": "DOMAIN-KEYWORD",
+            "value": "chatgpt-async-webps-prod",
+            "options": [],
+            "supported": true
+          }
+        ],
+        "missing_domain_records": 3,
+        "approved_domain_records": 0,
+        "candidate_domain_records": 3,
+        "deferred_domain_records": 0,
+        "rejected_domain_records": 0,
+        "missing_domains": [
+          {
+            "payload_index": 4,
+            "raw": "DOMAIN,client-api.arkoselabs.com",
+            "kind": "DOMAIN",
+            "value": "client-api.arkoselabs.com",
+            "options": [],
+            "supported": true,
+            "status": "candidate",
+            "output_name": "OpenAI"
+          },
+          {
+            "payload_index": 18,
+            "raw": "DOMAIN,rum.browser-intake-datadoghq.com",
+            "kind": "DOMAIN",
+            "value": "rum.browser-intake-datadoghq.com",
+            "options": [],
+            "supported": true,
+            "status": "candidate",
+            "output_name": "OpenAI"
+          },
+          {
+            "payload_index": 19,
+            "raw": "DOMAIN,static.cloudflareinsights.com",
+            "kind": "DOMAIN",
+            "value": "static.cloudflareinsights.com",
+            "options": [],
+            "supported": true,
+            "status": "candidate",
+            "output_name": "OpenAI"
+          }
+        ]
+      },
       "Anthropic": {
         "output_name": "Anthropic",
         "upstream_records": 30,
@@ -443,60 +497,6 @@
             "output_name": "Google AI"
           }
         ]
-      },
-      "OpenAI": {
-        "output_name": "OpenAI",
-        "upstream_records": 55,
-        "domain_records": 31,
-        "ip_records": 23,
-        "other_records": 1,
-        "other_rules": [
-          {
-            "payload_index": 32,
-            "raw": "DOMAIN-KEYWORD,chatgpt-async-webps-prod",
-            "kind": "DOMAIN-KEYWORD",
-            "value": "chatgpt-async-webps-prod",
-            "options": [],
-            "supported": true
-          }
-        ],
-        "missing_domain_records": 3,
-        "approved_domain_records": 0,
-        "candidate_domain_records": 3,
-        "deferred_domain_records": 0,
-        "rejected_domain_records": 0,
-        "missing_domains": [
-          {
-            "payload_index": 4,
-            "raw": "DOMAIN,client-api.arkoselabs.com",
-            "kind": "DOMAIN",
-            "value": "client-api.arkoselabs.com",
-            "options": [],
-            "supported": true,
-            "status": "candidate",
-            "output_name": "OpenAI"
-          },
-          {
-            "payload_index": 18,
-            "raw": "DOMAIN,rum.browser-intake-datadoghq.com",
-            "kind": "DOMAIN",
-            "value": "rum.browser-intake-datadoghq.com",
-            "options": [],
-            "supported": true,
-            "status": "candidate",
-            "output_name": "OpenAI"
-          },
-          {
-            "payload_index": 19,
-            "raw": "DOMAIN,static.cloudflareinsights.com",
-            "kind": "DOMAIN",
-            "value": "static.cloudflareinsights.com",
-            "options": [],
-            "supported": true,
-            "status": "candidate",
-            "output_name": "OpenAI"
-          }
-        ]
       }
     },
     "ip_candidate_count": 28,
@@ -542,8 +542,8 @@
   },
   "classification": "rebuilt",
   "manual_review_decisions": 28,
-  "event": "push",
-  "run_id": "50704470959",
+  "event": "workflow_dispatch",
+  "run_id": "50709534196",
   "run_attempt": "1",
   "new_category_tags": [],
   "dnsmasq": {
@@ -571,15 +571,15 @@
     "lineage_group": "metacubex_aggregate",
     "independent_confirmation": false,
     "traceable": true,
-    "commit": "13d3b149e3000c7cc9c63101414ffaf77469b8f9",
+    "commit": "35c897fd08a7e79cdc5b75a8a7a8057baa52284f",
     "previous_commit": "13d3b149e3000c7cc9c63101414ffaf77469b8f9",
-    "changed": false,
+    "changed": true,
     "mode": "fresh",
-    "common_named_files": 1437,
-    "only_in_v2fly_count": 1,
+    "common_named_files": 1438,
+    "only_in_v2fly_count": 0,
     "only_in_metacube_count": 374,
-    "content_mismatch_count": 80,
-    "candidate_count": 485,
+    "content_mismatch_count": 77,
+    "candidate_count": 484,
     "report": ".ruleset/metacube-diff.json"
   },
   "new_service_candidates": 2
