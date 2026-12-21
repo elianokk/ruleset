@@ -436,6 +436,11 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/CBN.png"
     },
     {
+      "name": "CC Emby",
+      "file": "CC Emby.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/CC%20Emby.png"
+    },
+    {
       "name": "ChatGPT (2)",
       "file": "ChatGPT (2).png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/ChatGPT%20%282%29.png"
@@ -449,6 +454,11 @@
       "name": "Cheers",
       "file": "Cheers.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Cheers.png"
+    },
+    {
+      "name": "Chenyu",
+      "file": "Chenyu.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Chenyu.png"
     },
     {
       "name": "ChMirror",
@@ -794,6 +804,11 @@
       "name": "Fr",
       "file": "Fr.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Fr.png"
+    },
+    {
+      "name": "FYMS",
+      "file": "FYMS.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/FYMS.png"
     },
     {
       "name": "Game",
@@ -1646,6 +1661,11 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Node.js.png"
     },
     {
+      "name": "Nonay",
+      "file": "Nonay.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Nonay.png"
+    },
+    {
       "name": "Notability",
       "file": "Notability.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Notability.png"
@@ -1759,6 +1779,11 @@
       "name": "Paramount",
       "file": "Paramount.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Paramount.png"
+    },
+    {
+      "name": "Paul",
+      "file": "Paul.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Paul.png"
     },
     {
       "name": "PayPal (2)",
@@ -2834,6 +2859,11 @@
       "name": "YuanShu Input",
       "file": "YuanShu Input.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/YuanShu%20Input.png"
+    },
+    {
+      "name": "Yuchu",
+      "file": "Yuchu.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Yuchu.png"
     },
     {
       "name": "Yuni",
