@@ -1,207 +1,29 @@
 {
-  "baseline": "1cc0beada8ca8d1242fd5367b6cf03d273f39b4a",
-  "build_base_sha": "a25c18fa73905654dbd0b9177e250b3de4b92d1a",
-  "run_id": "50758259703",
+  "baseline": "fec64ff885ea6424d32408d1159cae43e5ae0c0e",
+  "build_base_sha": "94ba94d950ca74daf9d7d579295885b63955607c",
+  "run_id": "50946823460",
   "run_attempt": "1",
   "provenance": {
     "status": "passed",
-    "github_run_id": "50758259703",
+    "github_run_id": "50946823460",
     "github_run_attempt": "1",
-    "v2fly_commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
-    "loyalsoldier_tag": "202612202206",
+    "v2fly_commit": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
+    "loyalsoldier_tag": "202612212203",
     "source_sha256": "9c0437e964893357b324544ad894236dff05e7257e5e2c5472dde49526d13e97",
-    "build_base_sha": "a25c18fa73905654dbd0b9177e250b3de4b92d1a"
+    "build_base_sha": "94ba94d950ca74daf9d7d579295885b63955607c"
   },
-  "added": [
-    "Game Center",
-    "LAN",
-    "WeChat"
-  ],
-  "removed": [
-    "Weixin"
-  ],
+  "added": [],
+  "removed": [],
   "rules": {
-    "App Store": {
+    "Media Intl": {
       "added": {
-        "count": 4,
+        "count": 1,
         "ip": 0,
-        "domains": 4,
-        "examples": [
-          [
-            "domain",
-            "bag.itunes.apple.com"
-          ],
-          [
-            "domain",
-            "fpinit.itunes.apple.com"
-          ],
-          [
-            "domain",
-            "play.itunes.apple.com"
-          ],
-          [
-            "domain",
-            "sandbox.itunes.apple.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Apple CN": {
-      "added": {
-        "count": 4,
-        "ip": 0,
-        "domains": 4,
-        "examples": [
-          [
-            "domain",
-            "bag.itunes.apple.com"
-          ],
-          [
-            "domain",
-            "fpinit.itunes.apple.com"
-          ],
-          [
-            "domain",
-            "play.itunes.apple.com"
-          ],
-          [
-            "domain",
-            "sandbox.itunes.apple.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "China": {
-      "added": {
-        "count": 58,
-        "ip": 53,
-        "domains": 5,
-        "examples": [
-          [
-            "domain",
-            "bag.itunes.apple.com"
-          ],
-          [
-            "domain",
-            "fpinit.itunes.apple.com"
-          ],
-          [
-            "domain",
-            "l.lswld.com"
-          ],
-          [
-            "domain",
-            "play.itunes.apple.com"
-          ],
-          [
-            "domain",
-            "sandbox.itunes.apple.com"
-          ],
-          [
-            "ip_cidr",
-            "101.227.162.142/32"
-          ],
-          [
-            "ip_cidr",
-            "101.227.162.146/32"
-          ],
-          [
-            "ip_cidr",
-            "101.227.162.154/32"
-          ],
-          [
-            "ip_cidr",
-            "101.227.162.155/32"
-          ],
-          [
-            "ip_cidr",
-            "101.35.76.45/32"
-          ],
-          [
-            "ip_cidr",
-            "101.89.47.182/32"
-          ],
-          [
-            "ip_cidr",
-            "101.91.34.241/32"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "China-Native": {
-      "added": {
-        "count": 54,
-        "ip": 53,
         "domains": 1,
         "examples": [
           [
-            "domain",
-            "l.lswld.com"
-          ],
-          [
-            "ip_cidr",
-            "101.227.162.142/32"
-          ],
-          [
-            "ip_cidr",
-            "101.227.162.146/32"
-          ],
-          [
-            "ip_cidr",
-            "101.227.162.154/32"
-          ],
-          [
-            "ip_cidr",
-            "101.227.162.155/32"
-          ],
-          [
-            "ip_cidr",
-            "101.35.76.45/32"
-          ],
-          [
-            "ip_cidr",
-            "101.89.47.182/32"
-          ],
-          [
-            "ip_cidr",
-            "101.91.34.241/32"
-          ],
-          [
-            "ip_cidr",
-            "101.91.5.198/32"
-          ],
-          [
-            "ip_cidr",
-            "109.244.148.15/32"
-          ],
-          [
-            "ip_cidr",
-            "116.128.171.168/32"
-          ],
-          [
-            "ip_cidr",
-            "120.204.0.142/32"
+            "domain_suffix",
+            "volna.top"
           ]
         ]
       },
@@ -213,51 +35,19 @@
       },
       "large_change": false
     },
-    "Foreign Direct": {
-      "added": {
-        "count": 4,
-        "ip": 0,
-        "domains": 4,
-        "examples": [
-          [
-            "domain",
-            "bag.itunes.apple.com"
-          ],
-          [
-            "domain",
-            "fpinit.itunes.apple.com"
-          ],
-          [
-            "domain",
-            "play.itunes.apple.com"
-          ],
-          [
-            "domain",
-            "sandbox.itunes.apple.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Game Center": {
+    "PrivateTracker": {
       "added": {
         "count": 2,
         "ip": 0,
         "domains": 2,
         "examples": [
           [
-            "domain",
-            "friend.gc.apple.com"
+            "domain_suffix",
+            "animecove.moe"
           ],
           [
-            "domain",
-            "init.gc.apple.com"
+            "domain_suffix",
+            "crumbs.wtf"
           ]
         ]
       },
@@ -266,258 +56,12 @@
         "ip": 0,
         "domains": 0,
         "examples": []
-      },
-      "large_change": false
-    },
-    "LAN": {
-      "added": {
-        "count": 142,
-        "ip": 18,
-        "domains": 124,
-        "examples": [
-          [
-            "domain",
-            "asusrouter.com"
-          ],
-          [
-            "domain",
-            "instant.arubanetworks.com"
-          ],
-          [
-            "domain",
-            "local.adguard.org"
-          ],
-          [
-            "domain",
-            "localhost.weixin.qq.com"
-          ],
-          [
-            "domain",
-            "localhost.work.weixin.qq.com"
-          ],
-          [
-            "domain",
-            "oasisauth.h3c.com"
-          ],
-          [
-            "domain",
-            "router.asus.com"
-          ],
-          [
-            "domain",
-            "setmeup.arubanetworks.com"
-          ],
-          [
-            "domain",
-            "www.asusrouter.com"
-          ],
-          [
-            "domain_suffix",
-            "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa"
-          ],
-          [
-            "domain_suffix",
-            "10.in-addr.arpa"
-          ],
-          [
-            "domain_suffix",
-            "100.100.in-addr.arpa"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Tencent": {
-      "added": {
-        "count": 55,
-        "ip": 53,
-        "domains": 2,
-        "examples": [
-          [
-            "domain",
-            "l.lswld.com"
-          ],
-          [
-            "domain",
-            "wechatpay.com"
-          ],
-          [
-            "ip_cidr",
-            "101.227.162.142/32"
-          ],
-          [
-            "ip_cidr",
-            "101.227.162.146/32"
-          ],
-          [
-            "ip_cidr",
-            "101.227.162.154/32"
-          ],
-          [
-            "ip_cidr",
-            "101.227.162.155/32"
-          ],
-          [
-            "ip_cidr",
-            "101.35.76.45/32"
-          ],
-          [
-            "ip_cidr",
-            "101.89.47.182/32"
-          ],
-          [
-            "ip_cidr",
-            "101.91.34.241/32"
-          ],
-          [
-            "ip_cidr",
-            "101.91.5.198/32"
-          ],
-          [
-            "ip_cidr",
-            "109.244.148.15/32"
-          ],
-          [
-            "ip_cidr",
-            "116.128.171.168/32"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "WeChat": {
-      "added": {
-        "count": 99,
-        "ip": 53,
-        "domains": 46,
-        "examples": [
-          [
-            "domain",
-            "act.weixin.qq.com"
-          ],
-          [
-            "domain",
-            "aedns.iot-tencent.com"
-          ],
-          [
-            "domain",
-            "aelong.iot-tencent.com"
-          ],
-          [
-            "domain",
-            "aeshort.iot-tencent.com"
-          ],
-          [
-            "domain",
-            "aiwx.html5.qq.com"
-          ],
-          [
-            "domain",
-            "analytics.map.qq.com"
-          ],
-          [
-            "domain",
-            "api.mch.weixin.qq.com"
-          ],
-          [
-            "domain",
-            "api.pr.weixin.qq.com"
-          ],
-          [
-            "domain",
-            "api.weixin.qq.com"
-          ],
-          [
-            "domain",
-            "api2.mch.weixin.qq.com"
-          ],
-          [
-            "domain",
-            "apis.map.qq.com"
-          ],
-          [
-            "domain",
-            "cc.map.qq.com"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "Weixin": {
-      "added": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "removed": {
-        "count": 4,
-        "ip": 0,
-        "domains": 4,
-        "examples": [
-          [
-            "domain_suffix",
-            "weixin.com"
-          ],
-          [
-            "domain_suffix",
-            "weixin.qq.com"
-          ],
-          [
-            "domain_suffix",
-            "weixin110.qq.com"
-          ],
-          [
-            "domain_suffix",
-            "weixinbridge.com"
-          ]
-        ]
       },
       "large_change": false
     }
   },
   "large_changes": [],
   "before": {
-    "brands": 65,
-    "products": 147,
-    "v2fly": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
-    "loyalsoldier": "202612202206",
-    "national": {
-      "ipv4_count": 4134,
-      "ipv6_count": 1293,
-      "commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7"
-    },
-    "unmapped": {
-      "none": 300,
-      "full": 159,
-      "narrower": 22,
-      "partial": 106,
-      "policy_only": 12
-    },
-    "pending": 269,
-    "icloud_pending": 32,
-    "held": 45,
-    "shared_ips": 61
-  },
-  "after": {
     "brands": 65,
     "products": 148,
     "v2fly": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
@@ -539,9 +83,31 @@
     "held": 45,
     "shared_ips": 66
   },
+  "after": {
+    "brands": 65,
+    "products": 148,
+    "v2fly": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
+    "loyalsoldier": "202612212203",
+    "national": {
+      "ipv4_count": 4134,
+      "ipv6_count": 1293,
+      "commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7"
+    },
+    "unmapped": {
+      "none": 300,
+      "full": 159,
+      "narrower": 21,
+      "partial": 107,
+      "policy_only": 12
+    },
+    "pending": 269,
+    "icloud_pending": 32,
+    "held": 45,
+    "shared_ips": 66
+  },
   "upstream_groups": {
     "baseline": "202612202206",
-    "current": "202612202206",
+    "current": "202612212203",
     "added": [],
     "removed": []
   },

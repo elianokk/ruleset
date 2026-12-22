@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
-# Rule Count: 321
+# Updated: 2026/12/22
+# Rule Count: 323
 
 domain_suffix_set:
   - 0dayfiles.net
@@ -12,6 +12,7 @@ domain_suffix_set:
   - aither.cc
   - alpharatio.cc
   - animebytes.tv
+  - animecove.moe
   - animez.to
   - anthelion.me
   - audiences.me
@@ -48,6 +49,7 @@ domain_suffix_set:
   - clearjav.com
   - concertos.live
   - crabpt.vip
+  - crumbs.wtf
   - cspt.cc
   - cspt.date
   - cspt.top

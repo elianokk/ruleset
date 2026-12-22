@@ -13,7 +13,7 @@
 | AI Intl | 432 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/AI%20Intl.list) | 2026/12/21 |
 | Games Intl | 944 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Games%20Intl.list) | 2026/12/21 |
 | News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/News-Intl.list) | 2026/12/14 |
-| Media Intl | 1,009 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Media%20Intl.list) | 2026/12/20 |
+| Media Intl | 1,010 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Media%20Intl.list) | 2026/12/22 |
 | Social Intl | 868 | 国际社交、即时通信与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Social%20Intl.list) | 2026/12/20 |
 | Payments Intl | 895 | 国际支付、收单、电子钱包与汇款服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Payments%20Intl.list) | 2026/12/15 |
 | Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Crypto.list) | 2026/12/14 |
@@ -147,7 +147,7 @@ LAN、PrivateTracker 和 STUN 可分别指定线路，均不在 Privacy 中。
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
 | LAN | 142 | 局域网、私网和保留地址，按域名及 IP/CIDR 匹配 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/LAN.list) | 2026/12/21 |
-| PrivateTracker | 321 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/PrivateTracker.list) | 2026/12/21 |
+| PrivateTracker | 323 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/PrivateTracker.list) | 2026/12/22 |
 | STUN | 359 | 帮助语音、视频和联机应用检查连接，按域名匹配 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/STUN.list) | 2026/12/13 |
 
 ## 🛡️ 放行与拦截

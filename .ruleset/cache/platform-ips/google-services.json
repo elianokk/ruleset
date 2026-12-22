@@ -6,9 +6,9 @@
   "count": 397,
   "sha256": "dc4b1ef323a644bbe2e6cbd2a8ef43be8cc1029b4806cce3c50a515d4fb313fb",
   "upstream_sha256": {
-    "https://www.gstatic.com/ipranges/goog.json": "1e2f2e3a3d50a7d89145db1bca0ff332ed282f410a5e5c4edb85b44e135e50af",
-    "https://www.gstatic.com/ipranges/cloud.json": "432aaae3615d7cdff97a16352b0b1181f43e036e72057156c08662977febd713"
+    "https://www.gstatic.com/ipranges/goog.json": "ad12df5d924b3acaed37f89843df91b7638ea431d020282d955b00ce108ce199",
+    "https://www.gstatic.com/ipranges/cloud.json": "2fe61c45dc73e9c6e80c171df1fd7ba292f9a0e3411a94ea50ac5dc9871d6e51"
   },
-  "fetched_at_utc": "2026-12-21T08:25:11.443083+00:00",
+  "fetched_at_utc": "2026-12-22T01:41:28.111693+00:00",
   "mode": "fresh"
 }

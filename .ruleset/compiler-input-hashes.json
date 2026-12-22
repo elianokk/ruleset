@@ -11485,19 +11485,19 @@
     "output_sha256": "b7581f6a61cd7f16a63b82bd36038c49ac34a272f590e72113ac50ef6c576dda"
   },
   "Media Intl:Mihomo": {
-    "input": "dbf8aef8f0a19a17ad206e24df4197aced0cb815d0aab7d505f25dcd4a6ce769",
+    "input": "45f004482823010886d946fd98d411336b1a34a87adb2c198c2ee2485b75172a",
     "compiler_sha256": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
-    "output_sha256": "104b87946881b5e00a76934059d2b220807ae9c34f57c758947d5349a44a6a20"
+    "output_sha256": "ce125b3dbfae7e7c3fafc50d538c6c70eb3273f3faf64b7023c47ebe1e960512"
   },
   "Media Intl:Stash": {
-    "input": "dbf8aef8f0a19a17ad206e24df4197aced0cb815d0aab7d505f25dcd4a6ce769",
+    "input": "45f004482823010886d946fd98d411336b1a34a87adb2c198c2ee2485b75172a",
     "compiler_sha256": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
-    "output_sha256": "104b87946881b5e00a76934059d2b220807ae9c34f57c758947d5349a44a6a20"
+    "output_sha256": "ce125b3dbfae7e7c3fafc50d538c6c70eb3273f3faf64b7023c47ebe1e960512"
   },
   "Media Intl:sing-box": {
-    "input": "c1752c273b0834dd8169cc774e8a79d5f4e07eb8b0a510ad226d61023e8c100b",
+    "input": "b62b581ca066129c882c64dbea1d40faf0fb917a8d4270a08ad795a63a0cee9f",
     "compiler_sha256": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886",
-    "output_sha256": "971d60c30cde66e8d73068bb26a8dfdc4334ff5ab00bf187c428020a0c7029cc"
+    "output_sha256": "4db072707f65864108f8086481c090b1a758e495ceb0574e0186390d242e3d56"
   },
   "Mediachinesegroup:Mihomo": {
     "input": "7b58834db4f2f5209d401acf6dedb226e6357839bbf4d7ade0b8297ab1d0db9e",
@@ -25025,19 +25025,19 @@
     "output_sha256": "04c6517221f0a71458fe190412ca746eeb1737447ac3519a368143e642d344d1"
   },
   "PrivateTracker:Mihomo": {
-    "input": "28d36ae1928775ca211b2221116761670ab1c97804a8683c120dd8231205d87f",
+    "input": "ce217e3ccce80bc3591fba4f1cde9b4137e40236efd4d5cfc8c1f898026e8b92",
     "compiler_sha256": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
-    "output_sha256": "9ba418cd53f8d1be0f1867a27c39c25c52b09c783c0fa160894af935db31b2cc"
+    "output_sha256": "7b8aee28a0e046c07142b65a33f4febf1b510190866132a1945c128fcee05705"
   },
   "PrivateTracker:Stash": {
-    "input": "28d36ae1928775ca211b2221116761670ab1c97804a8683c120dd8231205d87f",
+    "input": "ce217e3ccce80bc3591fba4f1cde9b4137e40236efd4d5cfc8c1f898026e8b92",
     "compiler_sha256": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
-    "output_sha256": "9ba418cd53f8d1be0f1867a27c39c25c52b09c783c0fa160894af935db31b2cc"
+    "output_sha256": "7b8aee28a0e046c07142b65a33f4febf1b510190866132a1945c128fcee05705"
   },
   "PrivateTracker:sing-box": {
-    "input": "c009a7c2aae7798856cf21ad10712e72d6743d753f51088629c89c94f6de2675",
+    "input": "2a71f8d841d2d8581da84c33182b7e43b9ed0fb91f6ddf795ad940e770a4be26",
     "compiler_sha256": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886",
-    "output_sha256": "f590ffe11f301a3573c9a04ed2b9f11eae7c311a3d847a69792cf69e25b90bb3"
+    "output_sha256": "cd1fa99ef8fb83b0dbdc23503b16c2c5eb3eec4a203abb6580b49356f3233f88"
   },
   "pcdn:Mihomo": {
     "input": "2cd14980b9f1d9a65b9e10f80f775e35ee639ef2ddf9eb13d1dd1dacd77d844d",

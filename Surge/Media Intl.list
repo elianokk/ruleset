@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 1009
+# Updated: 2026/12/22
+# Rule Count: 1010
 
 DOMAIN,abematv.akamaized.net
 DOMAIN,agb9r0ad.qllfkl.com
@@ -803,6 +803,7 @@ DOMAIN-SUFFIX,visualarts.gr.jp
 DOMAIN-SUFFIX,viu.com
 DOMAIN-SUFFIX,viu.tv
 DOMAIN-SUFFIX,vod360.net
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,vrv.co
 DOMAIN-SUFFIX,watchespn.com
 DOMAIN-SUFFIX,wbdnbo.net

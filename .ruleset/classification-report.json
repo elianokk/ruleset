@@ -1580,7 +1580,7 @@
       ]
     ]
   },
-  "raw_records": 41613,
+  "raw_records": 41614,
   "parse_errors": [],
   "category_files_scanned": [
     "category-acg",
@@ -14543,8 +14543,8 @@
         "category-entertainment",
         "category-entertainment-ru"
       ],
-      "source_records": 2105,
-      "inline_rules": 139,
+      "source_records": 2106,
+      "inline_rules": 140,
       "named_service_files": 154
     },
     "Social Intl": {

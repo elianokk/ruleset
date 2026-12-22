@@ -499,7 +499,7 @@
     "zhihu@telemetry",
     "zuoyebang@ads"
   ],
-  "content_mismatch_count": 77,
+  "content_mismatch_count": 78,
   "content_mismatches": [
     {
       "kind": "service",
@@ -1944,9 +1944,9 @@
     {
       "kind": "category",
       "name": "category-entertainment",
-      "v2fly_rules": 2208,
+      "v2fly_rules": 2209,
       "metacube_rules": 2190,
-      "missing_in_metacube": 18,
+      "missing_in_metacube": 19,
       "only_in_metacube": 0,
       "missing_preview": [
         [
@@ -2024,6 +2024,22 @@
         [
           "domain",
           "ad.api.mobile.youku.com"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "category",
+      "name": "category-entertainment-ru",
+      "v2fly_rules": 36,
+      "metacube_rules": 35,
+      "missing_in_metacube": 1,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "volna.top"
         ]
       ],
       "metacube_only_preview": [],
@@ -2377,9 +2393,9 @@
     {
       "kind": "category",
       "name": "category-ru",
-      "v2fly_rules": 2473,
+      "v2fly_rules": 2474,
       "metacube_rules": 1190,
-      "missing_in_metacube": 1283,
+      "missing_in_metacube": 1284,
       "only_in_metacube": 0,
       "missing_preview": [
         [

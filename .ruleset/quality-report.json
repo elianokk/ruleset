@@ -3,32 +3,32 @@
   "clients": 8,
   "brands": 65,
   "products": 148,
-  "v2fly": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
-  "loyalsoldier": "202612202206",
+  "v2fly": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
+  "loyalsoldier": "202612212203",
   "provenance": {
-    "github_run_id": "50758259703",
+    "github_run_id": "50946823460",
     "github_run_attempt": "1",
     "source_sha256": "9c0437e964893357b324544ad894236dff05e7257e5e2c5472dde49526d13e97",
-    "v2fly_commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
-    "loyalsoldier_tag": "202612202206",
-    "geosite_sha256": "31d02d843e26c8d2cd99ddd914211b1c78bf70ebfac88ff77d27134ac8685602",
-    "build_inventory_sha256": "9c944a413f7c5dad3f55527c93928a458c939891abe634852e1bd5598e266536",
-    "client_artifacts_sha256": "56f8478cdfee4f7f7cd9b3e6f6ac168693d887a6107794e495293a250d469f39",
-    "build_base_sha": "a25c18fa73905654dbd0b9177e250b3de4b92d1a",
+    "v2fly_commit": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
+    "loyalsoldier_tag": "202612212203",
+    "geosite_sha256": "a5cb3b92ad037a8dd2c7e92e6e73ee108113df53a31ef40dd1fbe4dacb84c376",
+    "build_inventory_sha256": "1fe836e93507f3fa12e6c03687c6ee86115d760fd351c6ac3190a4c40a95a59d",
+    "client_artifacts_sha256": "c622d9ed7f927f511ef5559cdd4f299412e9e42b42e87a22e68904b593e5c1bf",
+    "build_base_sha": "94ba94d950ca74daf9d7d579295885b63955607c",
     "compiler_sha256": {
       "mihomo": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
       "sing-box": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886"
     }
   },
   "risk_gate": {
-    "baseline_commit": "1cc0beada8ca8d1242fd5367b6cf03d273f39b4a",
+    "baseline_commit": "fec64ff885ea6424d32408d1159cae43e5ae0c0e",
     "previous": 269,
     "current": 269,
     "new": [],
     "status": "passed"
   },
   "lifecycle": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "temporary_records": 48601,
     "dead_records": 0,
     "backlog": 0
@@ -26509,9 +26509,9 @@
       },
       "CATEGORY-ENTERTAINMENT": {
         "status": "partial",
-        "covered": 2168,
-        "total": 2191,
-        "routed": 2162,
+        "covered": 2169,
+        "total": 2192,
+        "routed": 2163,
         "blocker_only": 6
       },
       "CATEGORY-ENTERTAINMENT-CN": {
@@ -26523,9 +26523,9 @@
       },
       "CATEGORY-ENTERTAINMENT-RU": {
         "status": "full",
-        "covered": 35,
-        "total": 35,
-        "routed": 35,
+        "covered": 36,
+        "total": 36,
+        "routed": 36,
         "blocker_only": 0
       },
       "CATEGORY-FINANCE": {
@@ -26866,9 +26866,9 @@
       },
       "CATEGORY-RU": {
         "status": "partial",
-        "covered": 625,
-        "total": 1177,
-        "routed": 490,
+        "covered": 626,
+        "total": 1178,
+        "routed": 491,
         "blocker_only": 135
       },
       "CATEGORY-SCHOLAR-!CN": {
@@ -38571,9 +38571,9 @@
   "blocking_review": {
     "policy": "category-ads-all is a discovery/category source; company roots are not blocked without an @ads fact or reviewed exact host",
     "ads_all": {
-      "upstream_records": 217168,
+      "upstream_records": 217549,
       "covered_by_ads": 465,
-      "not_in_ads": 216703,
+      "not_in_ads": 217084,
       "missing_preview": [
         {
           "kind": "domain",
@@ -38980,37 +38980,9 @@
     "shared_root_exclusions": [
       {
         "source": "category-ads",
-        "line": 111,
-        "kind": "domain",
-        "value": "leanplum.com",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 221,
-        "kind": "domain",
-        "value": "kuyun.com",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 117,
-        "kind": "domain",
-        "value": "onesignal.com",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
         "line": 134,
         "kind": "domain",
         "value": "hubcloud.com.cn",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 191,
-        "kind": "domain",
-        "value": "cnaa123.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
@@ -39022,16 +38994,9 @@
       },
       {
         "source": "category-ads",
-        "line": 192,
+        "line": 111,
         "kind": "domain",
-        "value": "chinaciaf.org",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 73,
-        "kind": "domain",
-        "value": "51y5.net",
+        "value": "leanplum.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
@@ -39043,9 +39008,44 @@
       },
       {
         "source": "category-ads",
+        "line": 117,
+        "kind": "domain",
+        "value": "onesignal.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 73,
+        "kind": "domain",
+        "value": "51y5.net",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 221,
+        "kind": "domain",
+        "value": "kuyun.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
         "line": 123,
         "kind": "domain",
         "value": "static.javhd.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 192,
+        "kind": "domain",
+        "value": "chinaciaf.org",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 191,
+        "kind": "domain",
+        "value": "cnaa123.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       }
     ],

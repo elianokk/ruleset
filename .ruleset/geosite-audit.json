@@ -1,17 +1,15 @@
 {
   "source": {
     "repository": "Loyalsoldier/v2ray-rules-dat",
-    "tag": "202612202206",
-    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612202206/geosite.dat",
-    "sha256": "31d02d843e26c8d2cd99ddd914211b1c78bf70ebfac88ff77d27134ac8685602"
+    "tag": "202612212203",
+    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612212203/geosite.dat",
+    "sha256": "a5cb3b92ad037a8dd2c7e92e6e73ee108113df53a31ef40dd1fbe4dacb84c376"
   },
-  "v2fly_commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "v2fly_commit": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
   "scope": "Coverage by exact/suffix. Keyword and regex compared literally. Review only, no auto-merge.",
   "release_changes": {
-    "baseline": "202612192203",
-    "added": [
-      "MRBEAST"
-    ],
+    "baseline": "202612202206",
+    "added": [],
     "removed": []
   },
   "unmapped_upstream": [
@@ -635,11 +633,11 @@
     "ADS": {
       "upstream": "CATEGORY-ADS-ALL",
       "local_records": 4526,
-      "upstream_records": 217168,
-      "upstream_only": 216703,
+      "upstream_records": 217549,
+      "upstream_only": 217084,
       "upstream_decisions": {
         "review_direct_conflict": 891,
-        "review_only": 215812
+        "review_only": 216193
       },
       "local_only": 678,
       "local_decisions": {
@@ -1781,5 +1779,5 @@
     }
   },
   "details": "geosite-differences.tsv.gz",
-  "tsv_sha256": "b85dbabe16cccc5e305a206a74f8ad2640778e4da8b927b7f354a32670647fb1"
+  "tsv_sha256": "39ad528cdba11c19ab5a19f6e72ffbd42a812567a9f3a06e35467b11fec3a335"
 }

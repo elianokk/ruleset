@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
-# Rule Count: 321
+# Updated: 2026/12/22
+# Rule Count: 323
 
 host-suffix,0dayfiles.net,direct
 host-suffix,13city.org,direct
@@ -11,6 +11,7 @@ host-suffix,aidoru-online.me,direct
 host-suffix,aither.cc,direct
 host-suffix,alpharatio.cc,direct
 host-suffix,animebytes.tv,direct
+host-suffix,animecove.moe,direct
 host-suffix,animez.to,direct
 host-suffix,anthelion.me,direct
 host-suffix,audiences.me,direct
@@ -47,6 +48,7 @@ host-suffix,classic.torrentday.com,direct
 host-suffix,clearjav.com,direct
 host-suffix,concertos.live,direct
 host-suffix,crabpt.vip,direct
+host-suffix,crumbs.wtf,direct
 host-suffix,cspt.cc,direct
 host-suffix,cspt.date,direct
 host-suffix,cspt.top,direct
