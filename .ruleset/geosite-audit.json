@@ -1,14 +1,14 @@
 {
   "source": {
     "repository": "Loyalsoldier/v2ray-rules-dat",
-    "tag": "202612212203",
-    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612212203/geosite.dat",
-    "sha256": "a5cb3b92ad037a8dd2c7e92e6e73ee108113df53a31ef40dd1fbe4dacb84c376"
+    "tag": "202612222203",
+    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612222203/geosite.dat",
+    "sha256": "6de2e208199d93ecec3dd6d28a81ae78be4649c3b31605ae70e40ed3d6b47184"
   },
   "v2fly_commit": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
   "scope": "Coverage by exact/suffix. Keyword and regex compared literally. Review only, no auto-merge.",
   "release_changes": {
-    "baseline": "202612202206",
+    "baseline": "202612212203",
     "added": [],
     "removed": []
   },
@@ -618,11 +618,11 @@
     "CHINA": {
       "upstream": "CN",
       "local_records": 48081,
-      "upstream_records": 108167,
-      "upstream_only": 94843,
+      "upstream_records": 108121,
+      "upstream_only": 94797,
       "upstream_decisions": {
         "already_in_ads": 71,
-        "review_only": 94594,
+        "review_only": 94548,
         "review_region_conflict": 178
       },
       "local_only": 19109,
@@ -633,11 +633,11 @@
     "ADS": {
       "upstream": "CATEGORY-ADS-ALL",
       "local_records": 4526,
-      "upstream_records": 217549,
-      "upstream_only": 217084,
+      "upstream_records": 217932,
+      "upstream_only": 217467,
       "upstream_decisions": {
         "review_direct_conflict": 891,
-        "review_only": 216193
+        "review_only": 216576
       },
       "local_only": 678,
       "local_decisions": {
@@ -1779,5 +1779,5 @@
     }
   },
   "details": "geosite-differences.tsv.gz",
-  "tsv_sha256": "39ad528cdba11c19ab5a19f6e72ffbd42a812567a9f3a06e35467b11fec3a335"
+  "tsv_sha256": "d0ab474fce89121bb228aec2a8182205fb881454d5644e8e4f39d9da63f91e17"
 }

@@ -224,9 +224,9 @@
       "version": "682d78306b571b5d",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
-        "tag": "202612212203",
-        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612212203/geosite.dat",
-        "sha256": "a5cb3b92ad037a8dd2c7e92e6e73ee108113df53a31ef40dd1fbe4dacb84c376"
+        "tag": "202612222203",
+        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612222203/geosite.dat",
+        "sha256": "6de2e208199d93ecec3dd6d28a81ae78be4649c3b31605ae70e40ed3d6b47184"
       },
       "v2fly_commit": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
@@ -253,13 +253,13 @@
           "GEOLOCATION-!CN": 26900
         }
       },
-      "github_run_id": "50946823460",
+      "github_run_id": "51202381473",
       "github_run_attempt": "1",
       "build_inventory_sha256": "1fe836e93507f3fa12e6c03687c6ee86115d760fd351c6ac3190a4c40a95a59d",
       "client_artifacts_sha256": "c622d9ed7f927f511ef5559cdd4f299412e9e42b42e87a22e68904b593e5c1bf"
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
-  "run_id": "50946823460",
+  "run_id": "51202381473",
   "run_attempt": "1"
 }

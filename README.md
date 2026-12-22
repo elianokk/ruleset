@@ -464,7 +464,7 @@
 
 | 解析清单 | 条数 | 文件 |
 | --- | --- | --- |
-| DNS Accelerate CN | 107,580 | [TXT](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/DNS%20Accelerate%20CN.txt) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/DNS%20Accelerate%20CN.json) · [MRS](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/DNS%20Accelerate%20CN.mrs) · [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/DNS%20Accelerate%20CN.srs) |
+| DNS Accelerate CN | 107,532 | [TXT](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/DNS%20Accelerate%20CN.txt) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/DNS%20Accelerate%20CN.json) · [MRS](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/DNS%20Accelerate%20CN.mrs) · [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/DNS%20Accelerate%20CN.srs) |
 | Apple DNS CN | 161 | [TXT](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/Apple%20DNS%20CN.txt) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/Apple%20DNS%20CN.json) · [MRS](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/Apple%20DNS%20CN.mrs) · [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/Apple%20DNS%20CN.srs) |
 | Google DNS CN | 70 | [TXT](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/Google%20DNS%20CN.txt) · [JSON](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/Google%20DNS%20CN.json) · [MRS](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/Google%20DNS%20CN.mrs) · [SRS](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/Google%20DNS%20CN.srs) |
 | DNS Hijacking | 165 | [CONF](https://raw.githubusercontent.com/elianokk/ruleset/main/DNS/DNS%20Hijacking.conf) |

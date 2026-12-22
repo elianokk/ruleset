@@ -11,7 +11,7 @@
     "v2fly": {
       "mode": "fresh",
       "commit": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
-      "changed": true
+      "changed": false
     },
     "agh": {
       "mode": "cached",
@@ -523,7 +523,7 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "897aa7a7de27bdf5fc84d43aa6de4df6a628a85a",
+      "commit": "7e7b408f5a36c1a5f57be665a7e4796f8c65a62a",
       "counts": {
         "ads": 3580,
         "trackers": 1317,
@@ -552,17 +552,17 @@
     "classification": "rebuilt",
     "manual_review_decisions": 134,
     "event": "schedule",
-    "run_id": "50946823460",
+    "run_id": "51202381473",
     "run_attempt": "1",
     "new_category_tags": [],
     "dnsmasq": {
       "mode": "fresh",
-      "coverage_missing": 94558,
-      "domains": 107721,
-      "sha256": "ee69687166dbfb7a489b736de9a9a8caecd90472e9fcacdf4616014ae05f8822",
+      "coverage_missing": 94511,
+      "domains": 107673,
+      "sha256": "2dff4aa4bd6a9d90de4d95bb2e741f1192917bc0222c119d60b0b9d7b27fdc74",
       "role": "DNS-only policies and difference report",
       "lineage_group": "dnsmasq_china",
-      "commit": "96305152fb56383b94faff21fe5c38002d0864d6"
+      "commit": "c931d4bc2e986e48a9dba125cbd14ebb8cd77473"
     },
     "sukka": {
       "repository": "SukkaW/Surge",
@@ -580,14 +580,14 @@
       "lineage_group": "metacubex_aggregate",
       "independent_confirmation": false,
       "traceable": true,
-      "commit": "35c897fd08a7e79cdc5b75a8a7a8057baa52284f",
+      "commit": "72a5474a02fc0877e3471fb9fe37c6c9ddc012cd",
       "previous_commit": "35c897fd08a7e79cdc5b75a8a7a8057baa52284f",
-      "changed": false,
+      "changed": true,
       "mode": "fresh",
       "common_named_files": 1438,
       "only_in_v2fly_count": 0,
       "only_in_metacube_count": 374,
-      "content_mismatch_count": 78,
+      "content_mismatch_count": 77,
       "candidate_count": 484,
       "report": ".ruleset/metacube-diff.json"
     },
@@ -624,7 +624,7 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "897aa7a7de27bdf5fc84d43aa6de4df6a628a85a",
+      "commit": "7e7b408f5a36c1a5f57be665a7e4796f8c65a62a",
       "counts": {
         "ads": 3580,
         "trackers": 1317,

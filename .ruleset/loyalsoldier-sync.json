@@ -1,9 +1,9 @@
 {
   "mode": "verified",
-  "tag": "202612212203",
-  "sha256": "a5cb3b92ad037a8dd2c7e92e6e73ee108113df53a31ef40dd1fbe4dacb84c376",
+  "tag": "202612222203",
+  "sha256": "6de2e208199d93ecec3dd6d28a81ae78be4649c3b31605ae70e40ed3d6b47184",
   "added_groups": 0,
   "release_transition": "202612152204-to-202612182203-official-dlc-builder",
-  "run_id": "50946823460",
+  "run_id": "51202381473",
   "run_attempt": "1"
 }

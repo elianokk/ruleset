@@ -1,89 +1,22 @@
 {
-  "baseline": "fec64ff885ea6424d32408d1159cae43e5ae0c0e",
-  "build_base_sha": "94ba94d950ca74daf9d7d579295885b63955607c",
-  "run_id": "50946823460",
+  "baseline": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c",
+  "build_base_sha": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c",
+  "run_id": "51202381473",
   "run_attempt": "1",
   "provenance": {
     "status": "passed",
-    "github_run_id": "50946823460",
+    "github_run_id": "51202381473",
     "github_run_attempt": "1",
     "v2fly_commit": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
-    "loyalsoldier_tag": "202612212203",
-    "source_sha256": "9c0437e964893357b324544ad894236dff05e7257e5e2c5472dde49526d13e97",
-    "build_base_sha": "94ba94d950ca74daf9d7d579295885b63955607c"
+    "loyalsoldier_tag": "202612222203",
+    "source_sha256": "15d2320ccbb44debbfbb42c740904cfce7573c015e18f375f4f039f423b0aed8",
+    "build_base_sha": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
   },
   "added": [],
   "removed": [],
-  "rules": {
-    "Media Intl": {
-      "added": {
-        "count": 1,
-        "ip": 0,
-        "domains": 1,
-        "examples": [
-          [
-            "domain_suffix",
-            "volna.top"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    },
-    "PrivateTracker": {
-      "added": {
-        "count": 2,
-        "ip": 0,
-        "domains": 2,
-        "examples": [
-          [
-            "domain_suffix",
-            "animecove.moe"
-          ],
-          [
-            "domain_suffix",
-            "crumbs.wtf"
-          ]
-        ]
-      },
-      "removed": {
-        "count": 0,
-        "ip": 0,
-        "domains": 0,
-        "examples": []
-      },
-      "large_change": false
-    }
-  },
+  "rules": {},
   "large_changes": [],
   "before": {
-    "brands": 65,
-    "products": 148,
-    "v2fly": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
-    "loyalsoldier": "202612202206",
-    "national": {
-      "ipv4_count": 4134,
-      "ipv6_count": 1293,
-      "commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7"
-    },
-    "unmapped": {
-      "none": 300,
-      "full": 159,
-      "narrower": 21,
-      "partial": 107,
-      "policy_only": 12
-    },
-    "pending": 269,
-    "icloud_pending": 32,
-    "held": 45,
-    "shared_ips": 66
-  },
-  "after": {
     "brands": 65,
     "products": 148,
     "v2fly": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
@@ -105,9 +38,31 @@
     "held": 45,
     "shared_ips": 66
   },
+  "after": {
+    "brands": 65,
+    "products": 148,
+    "v2fly": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
+    "loyalsoldier": "202612222203",
+    "national": {
+      "ipv4_count": 4134,
+      "ipv6_count": 1293,
+      "commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7"
+    },
+    "unmapped": {
+      "none": 300,
+      "full": 159,
+      "narrower": 21,
+      "partial": 107,
+      "policy_only": 12
+    },
+    "pending": 269,
+    "icloud_pending": 32,
+    "held": 45,
+    "shared_ips": 66
+  },
   "upstream_groups": {
-    "baseline": "202612202206",
-    "current": "202612212203",
+    "baseline": "202612212203",
+    "current": "202612222203",
     "added": [],
     "removed": []
   },
