@@ -1,14 +1,14 @@
 // Mihomo Profile
 // Author: elianokk
 // Repo: https://github.com/elianokk/ruleset
-// Updated: 2026/12/21
+// Updated: 2026/12/23
 // 如客户端能接管 DNS 设置，请关闭接管 DNS 设置
 
-// 💡添加自定义域名规则
+// 添加自定义域名规则
 // 以下只是备忘，不会生效。实际添加位置：搜索 routing() 内的 const rules = [
 // 将紧接着的 'IP-CIDR6,::/0,REJECT,no-resolve', ...domains, ...addresses, 拆成下面的写法：
 //   'IP-CIDR6,::/0,REJECT,no-resolve',
-//   'DOMAIN-SUFFIX,qq.com,DIRECT',         // qq.com 及子域直连
+//   'DOMAIN-SUFFIX,omniai.cc,DIRECT',         // omniai.cc 及子域直连
 //   'DOMAIN-SUFFIX,example.com,香港节点',     // example.com 及子域走「香港节点」组
 //   'DOMAIN-SUFFIX,example.com,REJECT',       // 上一条所选节点不支持 UDP 时，拒绝该次 UDP
 //   ...domains, ...addresses,
@@ -29,7 +29,7 @@ const OVERSEAS = '8.8.8.8';     // 境外 DoH，经兜底。可换 1.1.1.1
 const LOCAL_DNS = 'https://223.5.5.5/dns-query'; // 国内 DoH；默认用于启动解析、节点解析和直连解析
 const SYSTEM_EXCEPTIONS = true;  // 仅 15 项走系统 DNS，可能明文
 const LOG = 'info';              // 显示命中规则和出口，分享日志前请隐去域名与 IP
-const STACK = 'gvisor';          // Windows 使用 gvisor；Apple 客户端按平台运行
+const STACK = 'mips';            // Windows 使用此栈，Apple 由客户端管理
 const SNIFF = true;              // 嗅探并用识别出的域名覆盖目标
 const MIXED_PORT = 7890;
 const UPDATE = 86400;            // 订阅和规则共用更新周期，单位为秒
@@ -101,11 +101,11 @@ for (const domain of [
 ]) EXCEPTIONS.push(domain, '*.' + domain);
 EXCEPTIONS.push('id6.me');
 
-// 联网检测、QQ 登录和校时只排除 Fake-IP
+// 以下域名只排除 Fake-IP，DNS 出口仍按原策略选择
 const REAL_IP = [
   '+.msftconnecttest.com', '+.msftncsi.com', 'localhost.ptlogin2.qq.com',
   '+.pool.ntp.org', 'time.apple.com', 'time.windows.com',
-  '+.lan', '+.local', '+.home.arpa'
+  '+.lan', '+.local', '+.home.arpa', '+.market.xiaomi.com'
 ];
 
 function dnsPolicy(useSystem) {
@@ -208,10 +208,12 @@ function keepDependencies(source, profile, renameMap = new Map()) {
 function makeProfile(nodes, providerNames = []) {
   const { rules, providers } = routing();
   return {
-    // 关闭内核 IPv6 和下方的 AAAA 解析。Windows 网卡仍可能独立走 IPv6
+    // 关闭内核 IPv6 和下方的 AAAA 解析。物理网卡仍可能独立走 IPv6，建议关闭网卡 IPv6 通道
     mode: 'rule', ipv6: false, 'log-level': LOG,
     'mixed-port': MIXED_PORT, 'allow-lan': false, 'bind-address': '127.0.0.1',
-    'find-process-mode': 'off', 'tcp-concurrent': true,
+    'find-process-mode': 'always', // 尝试查找每条连接所属的进程
+    'unified-delay': true,        // 统一不同协议的延迟测试方式
+    'tcp-concurrent': true,
     'keep-alive-idle': 300, 'keep-alive-interval': 75, 'disable-keep-alive': false,
     profile: { 'store-selected': true, 'store-fake-ip': true },
     tun: {
@@ -222,6 +224,7 @@ function makeProfile(nodes, providerNames = []) {
     },
     sniffer: {
       enable: SNIFF, 'parse-pure-ip': true, 'override-destination': SNIFF,
+      'skip-domain': ['Mijia Cloud'], // 跳过米家云服务的嗅探
       sniff: {
         HTTP: { ports: [80, 8080] }, TLS: { ports: [443, 8443] }, QUIC: { ports: [443] }
       }
