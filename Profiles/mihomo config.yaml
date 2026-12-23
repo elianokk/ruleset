@@ -1,7 +1,7 @@
 # Mihomo Profile
 # Author: elianokk
 # Repo: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
+# Updated: 2026/12/23
 # 如客户端能接管 DNS 设置，请关闭接管 DNS 设置
 proxy-providers:
   订阅:
@@ -18,11 +18,12 @@ proxy-providers:
 
 mode: rule
 log-level: info                   # 显示命中规则和出口，分享日志前请隐去域名与 IP
-ipv6: false                       # 关闭内核 IPv6。系统网卡仍可能经隧道外的 IPv6 路由联网
+ipv6: false                       # 关闭内核 IPv6。系统网卡仍可能经隧道外的 IPv6 路由联网，建议关闭网卡 IPv6 通道
 mixed-port: 7890                  # 仅供本机 HTTP / SOCKS 使用
 bind-address: 127.0.0.1
 allow-lan: false
-find-process-mode: "off"
+find-process-mode: always         # 尝试查找每条连接所属的进程
+unified-delay: true               # 统一不同协议的延迟测试方式
 tcp-concurrent: true
 keep-alive-idle: 300            # 空闲 300 秒后开始保活探测
 keep-alive-interval: 75         # 保活探测间隔 75 秒
@@ -36,7 +37,7 @@ profile:
 
 tun:
   enable: true
-  stack: gvisor                     # Windows 使用此栈，Apple 由客户端管理
+  stack: mips                     # Windows 使用此栈，Apple 由客户端管理
   auto-route: true
   auto-detect-interface: true
   strict-route: true              # 减少 Windows 多网卡 DNS 绕行
@@ -48,6 +49,7 @@ sniffer:
   enable: true
   parse-pure-ip: true
   override-destination: true      # 用识别到的域名覆盖目标
+  skip-domain: ["Mijia Cloud"]    # 跳过米家云服务的嗅探
   sniff:
     HTTP: { ports: [80, 8080] }
     TLS:  { ports: [443, 8443] }
@@ -102,7 +104,7 @@ dns:
     *icbc, *icbcSub, *id6,
     "+.msftconnecttest.com", "+.msftncsi.com", "localhost.ptlogin2.qq.com",
     "+.pool.ntp.org", "time.apple.com", "time.windows.com",
-    "+.lan", "+.local", "+.home.arpa" ]
+    "+.lan", "+.local", "+.home.arpa", "+.market.xiaomi.com" ]
 
 # 手选组与规则模板
 
