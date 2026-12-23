@@ -1,7 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 3
+# Updated: 2026/12/23
+# Rule Count: 5
+
+domain_set:
+  - chinaxiv.org
+  - sciencechina.cn
 
 domain_suffix_set:
   - csdl.ac.cn

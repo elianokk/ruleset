@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
-# Rule Count: 944
+# Updated: 2026/12/23
+# Rule Count: 946
 
 domain_set:
   - a.ppy.sh
@@ -65,6 +65,7 @@ domain_set:
   - square-enix-games.com
   - square-enix.com
   - steambroadcast.akamaized.net
+  - steamcdn-a.akamaihd.net
   - steamcloudsweden.blob.core.windows.net
   - steamcommunity-a.akamaihd.net
   - steamcommunity-a.akamaihd.net.edgesuite.net
@@ -114,6 +115,7 @@ domain_set:
   - www.capcom.com
   - www.eurogamer.net
   - www.gamespot.com
+  - www.neteasegames.com
   - www.pcgamer.com
   - www.square-enix-games.com
   - www.square-enix.com

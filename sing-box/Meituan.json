@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "mobike.com"
+      ],
       "domain_suffix": [
         "100.me",
         "51ping.com",

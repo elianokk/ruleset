@@ -1,7 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 2
+# Updated: 2026/12/23
+# Rule Count: 1
 
 host-suffix,staticfile.net,direct
-host-suffix,staticfile.org,direct

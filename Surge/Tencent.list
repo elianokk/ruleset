@@ -1,10 +1,74 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
-# Rule Count: 600
+# Updated: 2026/12/23
+# Rule Count: 677
 
+DOMAIN,1302445663.vod2.myqcloud.com
+DOMAIN,assets.wetest.net
+DOMAIN,binaryai.cn
+DOMAIN,carbonxprogram.com
+DOMAIN,cdn-aws.wetest.org
+DOMAIN,cdn.visvise.com.cn
+DOMAIN,chuhai.group
+DOMAIN,clb.intl.tencentcloudapi.com
+DOMAIN,cloudcache.tencentcloudcore.cn
+DOMAIN,cloudcache.tencentcloudcore.com
+DOMAIN,cloudpages.cn
+DOMAIN,codebuddy.net
+DOMAIN,community.wetest.net
+DOMAIN,console.wetest.net
+DOMAIN,costisi.tisi.org
+DOMAIN,cvm.intl.tencentcloudapi.com
+DOMAIN,doc.openhippy.com
+DOMAIN,essbasic.tencentcloudapi.com
+DOMAIN,essurl.cn
+DOMAIN,ex-cloud-gaming.crtrcloud.com
+DOMAIN,file-pub.lexiang-asset.com
+DOMAIN,file-pub.lexiang-asset.net
+DOMAIN,fitgroup.com
+DOMAIN,fusure.com
+DOMAIN,haina.com
+DOMAIN,help-assets.codehub.cn
 DOMAIN,l.lswld.com
+DOMAIN,leshare-static.lexiang-asset.com
+DOMAIN,leshare.work
+DOMAIN,lexiangla.com
+DOMAIN,ludosuperstar.com
+DOMAIN,ludoworld.cn
+DOMAIN,metadata-images.nintendoswitch.com.cn
+DOMAIN,mps.live
+DOMAIN,openhippy.com
+DOMAIN,ows-prod-1253428821.file.myqcloud.com
+DOMAIN,sgrastudio.com
+DOMAIN,static.lexiang-asset.com
+DOMAIN,static.wetest.net
+DOMAIN,tendis.cn
+DOMAIN,tisi.org
+DOMAIN,tiyan.lexiangla.com
+DOMAIN,tquic.net
+DOMAIN,trpc.group
+DOMAIN,visvise.com.cn
+DOMAIN,voovmeeting.com
+DOMAIN,wechat.design
+DOMAIN,wechat.org
 DOMAIN,wechatpay.com
+DOMAIN,wesingapp.com
+DOMAIN,wma.wavecommittee.com
+DOMAIN,wmf.wavecommittee.com
+DOMAIN,wujicode.cn
+DOMAIN,www.binaryai.cn
+DOMAIN,www.fitgroup.com
+DOMAIN,www.fusure.com
+DOMAIN,www.nintendoswitch.com.cn
+DOMAIN,www.qingxuetang.com
+DOMAIN,www.tisi.org
+DOMAIN,www.wavecommittee.com
+DOMAIN,www.wegamedesign.com
+DOMAIN,www.wetest.net
+DOMAIN,www.yfsail.net
+DOMAIN,www.zxgstock.com
+DOMAIN,xima.tv
+DOMAIN,zxgstock.com
 DOMAIN-SUFFIX,17roco.com
 DOMAIN-SUFFIX,97ting.com
 DOMAIN-SUFFIX,acctdns.com
@@ -61,6 +125,19 @@ DOMAIN-SUFFIX,codm.com
 DOMAIN-SUFFIX,computeinit.com
 DOMAIN-SUFFIX,comsenz.com
 DOMAIN-SUFFIX,coolsite.vip
+DOMAIN-SUFFIX,cos-dualstack.ap-shanghai.myqcloud.com
+DOMAIN-SUFFIX,cos-internal.ap-chengdu.tencentcos.cn
+DOMAIN-SUFFIX,cos.ap-beijing-1.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-beijing-fsi.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-beijing.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-chengdu.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-chongqing.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-guangzhou.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-guangzhou.tencentcos.cn
+DOMAIN-SUFFIX,cos.ap-nanjing.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-shanghai-fsi.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-shanghai.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-shenzhen-fsi.myqcloud.com
 DOMAIN-SUFFIX,cosbj.myqcloud.com
 DOMAIN-SUFFIX,coscd.myqcloud.com
 DOMAIN-SUFFIX,cosgz.myqcloud.com

@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "dict.eudic.net",
+        "fanyi.godic.net",
+        "soft.godic.net",
+        "www.eudic.net",
+        "www.frdic.com",
+        "www.godic.net"
+      ]
+    }
+  ]
+}

@@ -2,6 +2,12 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "1302445663.vod2.myqcloud.com",
+        "clb.intl.tencentcloudapi.com",
+        "cvm.intl.tencentcloudapi.com",
+        "mps.live"
+      ],
       "domain_suffix": [
         "ap-bangkok.myqcloud.com",
         "ap-bangkok.tencentcos.cn",

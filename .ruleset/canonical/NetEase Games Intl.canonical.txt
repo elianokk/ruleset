@@ -1,1 +1,2 @@
+DOMAIN,www.neteasegames.com
 DOMAIN-SUFFIX,easebar.com

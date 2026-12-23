@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 18
+# Updated: 2026/12/23
+# Rule Count: 19
 
+host,overseas.pingan.com.hk,proxy
 host-suffix,172.com,direct
 host-suffix,1qianbao.com,direct
 host-suffix,4008000000.com,direct

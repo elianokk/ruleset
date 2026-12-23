@@ -2,6 +2,12 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "iflynote.com",
+        "www.ciqujia.cn",
+        "www.iflydocs.com",
+        "www.xfyousheng.com"
+      ],
       "domain_suffix": [
         "changyan.com",
         "ets100.com",

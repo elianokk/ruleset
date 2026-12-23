@@ -1,1 +1,4 @@
+DOMAIN,didi-food.com
+DOMAIN,didimobility.co.jp
+DOMAIN,www.didi-food.com
 DOMAIN-SUFFIX,didiglobal.com

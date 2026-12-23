@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "www.5ifund.com",
+        "www.ths123.com"
+      ]
+    }
+  ]
+}

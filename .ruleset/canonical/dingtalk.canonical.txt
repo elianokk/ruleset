@@ -1,3 +1,5 @@
+DOMAIN,openplatform-portal.dg-work.cn
+DOMAIN,short.dg-work.cn
 DOMAIN-SUFFIX,ddurl.to
 DOMAIN-SUFFIX,dingding.xin
 DOMAIN-SUFFIX,dingstore.cn

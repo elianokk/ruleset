@@ -1,3 +1,4 @@
+DOMAIN,mobike.com
 DOMAIN-SUFFIX,100.me
 DOMAIN-SUFFIX,51ping.com
 DOMAIN-SUFFIX,baobaoaichi.cn

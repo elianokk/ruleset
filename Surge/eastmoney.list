@@ -1,8 +1,24 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 7
+# Updated: 2026/12/23
+# Rule Count: 23
 
+DOMAIN,95021.com
+DOMAIN,dfcfs.cn
+DOMAIN,dfcfs.com
+DOMAIN,dingqibao.cn
+DOMAIN,dingqibao.com.cn
+DOMAIN,huoqibao.cn
+DOMAIN,huoqibao.com
+DOMAIN,huoqibao.com.cn
+DOMAIN,jy.xzsec.com
+DOMAIN,tiantianfunds.cn
+DOMAIN,www.caifutong.com.cn
+DOMAIN,www.dfcfs.cn
+DOMAIN,www.txjhqh.com
+DOMAIN,www.uufund.cn
+DOMAIN,www.uufund.com
+DOMAIN,zhaiba.com
 DOMAIN-SUFFIX,1234567.com.cn
 DOMAIN-SUFFIX,18.cn
 DOMAIN-SUFFIX,18.com.cn

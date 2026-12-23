@@ -1,9 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 9
+# Updated: 2026/12/23
+# Rule Count: 11
 
 domain_set:
+  - account.alibabacloud.com
+  - home.console.alibabacloud.com
   - www.alibabacloud.com
 
 domain_suffix_set:

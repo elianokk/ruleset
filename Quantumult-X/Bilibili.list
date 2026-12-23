@@ -1,8 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 49
+# Updated: 2026/12/23
+# Rule Count: 52
 
+host,api.bilibili.co,direct
+host,manager.bilibili.co,direct
+host,wsdownload.hdslb.net,direct
 host-suffix,acg.tv,direct
 host-suffix,acgvideo.com,direct
 host-suffix,animetamashi.cn,direct

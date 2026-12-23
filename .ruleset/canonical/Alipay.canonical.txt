@@ -1,3 +1,4 @@
+DOMAIN,openapi.alipaydev.com
 DOMAIN-SUFFIX,alipay.cn
 DOMAIN-SUFFIX,alipay.com
 DOMAIN-SUFFIX,alipayobjects.com

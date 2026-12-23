@@ -1,9 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 134
+# Updated: 2026/12/23
+# Rule Count: 137
 
 DOMAIN,csis-prod.s3.amazonaws.com
+DOMAIN,www.aip.org
+DOMAIN,www.mpg.de
+DOMAIN,www.worldbank.org
 DOMAIN-SUFFIX,acousticbrainz.org
 DOMAIN-SUFFIX,aomedia.org
 DOMAIN-SUFFIX,attestation.app

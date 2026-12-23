@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "www.neteasegames.com"
+      ],
       "domain_suffix": [
         "easebar.com"
       ]

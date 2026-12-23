@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "webank.com",
+        "webankcdn.net",
+        "www.webank.com"
+      ]
+    }
+  ]
+}

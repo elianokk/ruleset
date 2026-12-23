@@ -2,6 +2,10 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "webresource.tripcdn.com",
+        "www.hhtravel.com.tw"
+      ],
       "domain_suffix": [
         "c-ctrip.com",
         "colinker.com",

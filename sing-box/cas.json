@@ -2,6 +2,10 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "chinaxiv.org",
+        "sciencechina.cn"
+      ],
       "domain_suffix": [
         "csdl.ac.cn",
         "iscas.ac.cn",

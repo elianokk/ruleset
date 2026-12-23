@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 304
+# Updated: 2026/12/23
+# Rule Count: 305
 
 DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
 DOMAIN,facetime.apple.com
@@ -10,6 +10,7 @@ DOMAIN,init.ess.apple.com
 DOMAIN,meet.google.com
 DOMAIN,meet.turns.goog
 DOMAIN,workspace.turns.goog
+DOMAIN,www.tawk.to
 DOMAIN-SUFFIX,airhorn.solutions
 DOMAIN-SUFFIX,airhornbot.com
 DOMAIN-SUFFIX,arewereadyyet.com

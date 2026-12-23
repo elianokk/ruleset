@@ -1,8 +1,15 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 286
+# Updated: 2026/12/23
+# Rule Count: 306
 
+DOMAIN,chuhai.group
+DOMAIN,cloudcache.tencentcloudcore.cn
+DOMAIN,cloudcache.tencentcloudcore.com
+DOMAIN,cloudpages.cn
+DOMAIN,codebuddy.net
+DOMAIN,essbasic.tencentcloudapi.com
+DOMAIN,help-assets.codehub.cn
 DOMAIN-SUFFIX,acctdns.com
 DOMAIN-SUFFIX,acctdns.net
 DOMAIN-SUFFIX,aegis.qq.com
@@ -36,6 +43,19 @@ DOMAIN-SUFFIX,cncqcloud.com
 DOMAIN-SUFFIX,computeinit.com
 DOMAIN-SUFFIX,comsenz.com
 DOMAIN-SUFFIX,coolsite.vip
+DOMAIN-SUFFIX,cos-dualstack.ap-shanghai.myqcloud.com
+DOMAIN-SUFFIX,cos-internal.ap-chengdu.tencentcos.cn
+DOMAIN-SUFFIX,cos.ap-beijing-1.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-beijing-fsi.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-beijing.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-chengdu.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-chongqing.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-guangzhou.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-guangzhou.tencentcos.cn
+DOMAIN-SUFFIX,cos.ap-nanjing.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-shanghai-fsi.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-shanghai.myqcloud.com
+DOMAIN-SUFFIX,cos.ap-shenzhen-fsi.myqcloud.com
 DOMAIN-SUFFIX,cosbj.myqcloud.com
 DOMAIN-SUFFIX,coscd.myqcloud.com
 DOMAIN-SUFFIX,cosgz.myqcloud.com

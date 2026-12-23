@@ -6,8 +6,8 @@
   "count": 16,
   "sha256": "05b057e74f356129fcad8930e136dba5370ed9c9eda4e0985d45f134e0e94178",
   "upstream_sha256": {
-    "https://developers.kakao.com/docs/en/reference/firewall": "fc5f1e49ed2ec36508583307f3183b16a4c4bbfcd578b6ea12dc7f2d3d8c8c6d"
+    "https://developers.kakao.com/docs/en/reference/firewall": "dede8a7e63a542ca39c6c6a5273dc7c095bca96a6e6aaf7a1eca233dece09373"
   },
-  "fetched_at_utc": "2026-12-22T23:54:34.640632+00:00",
+  "fetched_at_utc": "2026-12-23T10:59:08.587790+00:00",
   "mode": "fresh"
 }

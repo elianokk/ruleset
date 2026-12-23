@@ -2,6 +2,8 @@ DOMAIN,lemonadefi.app.link
 DOMAIN,standchartbank.sc.omtrdc.net
 DOMAIN,standchartbank.tt.omtrdc.net
 DOMAIN,venmo.s3.amazonaws.com
+DOMAIN,www.metatrader4.com
+DOMAIN,www.metatrader5.com
 DOMAIN-SUFFIX,114bank.co.jp
 DOMAIN-SUFFIX,2w.ru
 DOMAIN-SUFFIX,4c.ru

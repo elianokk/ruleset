@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 7
+
+host,app.abchina.com,direct
+host,eapply.abchina.com,direct
+host,enjoy.abchina.com,direct
+host,ewealth.abchina.com,direct
+host,perbank.abchina.com,direct
+host,vast.abchina.com,direct
+host,www.abchina.com,direct

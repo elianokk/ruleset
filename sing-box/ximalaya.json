@@ -2,6 +2,10 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "www.qingxuetang.com",
+        "xima.tv"
+      ],
       "domain_suffix": [
         "ximalaya.com",
         "xmcdn.com"

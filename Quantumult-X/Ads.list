@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 4525
+# Updated: 2026/12/23
+# Rule Count: 4497
 
 host,1-1ads.com,reject
 host,101com.com,reject
@@ -3620,10 +3620,8 @@ host-suffix,ad.qtfm.cn,reject
 host-suffix,ad.qun.qq.com,reject
 host-suffix,ad.sina.com.cn,reject
 host-suffix,ad.tencentmusic.com,reject
-host-suffix,ad.toutiao.com,reject
 host-suffix,ad.us.sinaimg.cn,reject
 host-suffix,ad.wang502.com,reject
-host-suffix,ad.weixin.qq.com,reject
 host-suffix,ad.xiaomi.com,reject
 host-suffix,ad1.xiaomi.com,reject
 host-suffix,ad8.adfarm1.adition.com,reject
@@ -3686,17 +3684,12 @@ host-suffix,adroll.com,reject
 host-suffix,ads-api-o.api.leiniao.com,reject
 host-suffix,ads-api-t.my7v.com,reject
 host-suffix,ads-api.duolingo.com,reject
-host-suffix,ads-api.tiktok.com,reject
 host-suffix,ads-o.res.leiniao.com,reject
 host-suffix,ads-pixiv.net,reject
-host-suffix,ads-sg.business-tiktok.com,reject
-host-suffix,ads-twitter.com,reject
 host-suffix,ads-union.jd.com,reject
 host-suffix,ads-uo.api.leiniao.com,reject
 host-suffix,ads-ut.api.leiniao.com,reject
-host-suffix,ads-va.business-tiktok.com,reject
 host-suffix,ads.api.my7v.com,reject
-host-suffix,ads.google.com,reject
 host-suffix,ads.huan.tv,reject
 host-suffix,ads.huantest.com,reject
 host-suffix,ads.internal.unity3d.com,reject
@@ -3706,7 +3699,6 @@ host-suffix,ads.sber.ru,reject
 host-suffix,ads.service.kugou.com,reject
 host-suffix,ads.sina.com,reject
 host-suffix,ads.sohu.com,reject
-host-suffix,ads.tiktok.com,reject
 host-suffix,ads.uc.cn,reject
 host-suffix,ads.union.jd.com,reject
 host-suffix,ads.unitychina.cn,reject
@@ -3725,7 +3717,6 @@ host-suffix,adse.ximalaya.com,reject
 host-suffix,adsense.com,reject
 host-suffix,adsensecustomsearchads.com,reject
 host-suffix,adsenseformobileapps.com,reject
-host-suffix,adservice.google.com,reject
 host-suffix,adserviceretry.kglink.cn,reject
 host-suffix,adserviceretry.kugou.com,reject
 host-suffix,adsfile.qq.com,reject
@@ -3773,7 +3764,6 @@ host-suffix,adx.36kr.com,reject
 host-suffix,adx.xiaodutv.com,reject
 host-suffix,adxprtz.com,reject
 host-suffix,adzerk.net,reject
-host-suffix,aedns.weixin.qq.com,reject
 host-suffix,aerserv.com,reject
 host-suffix,afd.baidu.com,reject
 host-suffix,afdconf.baidu.com,reject
@@ -3787,15 +3777,12 @@ host-suffix,alog.umengcloud.com,reject
 host-suffix,alogs.umeng.com,reject
 host-suffix,alogus.umeng.com,reject
 host-suffix,alt-ad.mail.ru,reject
-host-suffix,amazon-adsystem.com,reject
-host-suffix,an.facebook.com,reject
 host-suffix,an.yandex.ru,reject
 host-suffix,analytics-alv.google.com,reject
 host-suffix,analytics-data.io,reject
 host-suffix,analytics.163.com,reject
 host-suffix,analytics.cloud.unity3d.com,reject
 host-suffix,analytics.facebook.com,reject
-host-suffix,analytics.tiktok.com,reject
 host-suffix,analytics.umetrip.com,reject
 host-suffix,analytics.vk.com,reject
 host-suffix,analytics.vpc.duolingo.com,reject
@@ -3860,7 +3847,6 @@ host-suffix,browser.events.data.msn.com,reject
 host-suffix,bs.yandex.ru,reject
 host-suffix,btrace.qq.com,reject
 host-suffix,bugly.qq.com,reject
-host-suffix,business-api.tiktok.com,reject
 host-suffix,business.inveno.com,reject
 host-suffix,byteadverts.com,reject
 host-suffix,bzclk.baidu.com,reject
@@ -3937,12 +3923,10 @@ host-suffix,dianjoy.com,reject
 host-suffix,dianru.com,reject
 host-suffix,dig.bdurl.net,reject
 host-suffix,dis.crieto.com,reject
-host-suffix,dns.iqiyi.com,reject
 host-suffix,dns.jd.com,reject
 host-suffix,dns.qiyipic.iqiyi.com,reject
 host-suffix,dns.weibo.cn,reject
 host-suffix,dns.weixin.qq.com,reject
-host-suffix,dns.weixin.qq.com.cn,reject
 host-suffix,doh.iqiyi.com,reject
 host-suffix,doh.ptqy.gitv.tv,reject
 host-suffix,dotserver.douyucdn.cn,reject
@@ -3958,9 +3942,7 @@ host-suffix,dualstack-logs.amap.com,reject
 host-suffix,duiwai.baidu.com,reject
 host-suffix,dup.baidustatic.com,reject
 host-suffix,e.kuaishou.cn,reject
-host-suffix,e.kuaishou.com,reject
 host-suffix,e.mindbox.ru,reject
-host-suffix,e.qq.com,reject
 host-suffix,e.stat.ykimg.com,reject
 host-suffix,eclick.baidu.com,reject
 host-suffix,ecma.bdimg.com,reject
@@ -3997,7 +3979,6 @@ host-suffix,g.click.taobao.com,reject
 host-suffix,g.mindbox.ru,reject
 host-suffix,g1.tagtic.cn,reject
 host-suffix,g3.letv.com,reject
-host-suffix,gdt.qq.com,reject
 host-suffix,gdtimg.com,reject
 host-suffix,gemini.yahoo.com,reject
 host-suffix,gepush.com,reject
@@ -4012,17 +3993,13 @@ host-suffix,googleadapis.com,reject
 host-suffix,googleadapis.l.google.com,reject
 host-suffix,googleads-cn.com,reject
 host-suffix,googleads.com,reject
-host-suffix,googleads.g.doubleclick.net,reject
 host-suffix,googleadservices-cn.com,reject
-host-suffix,googleadservices.com,reject
 host-suffix,googleadsserving.cn,reject
 host-suffix,googleanalytics.com,reject
 host-suffix,googleoptimize-cn.com,reject
 host-suffix,googleoptimize.com,reject
 host-suffix,googlesyndication-cn.com,reject
-host-suffix,googlesyndication.com,reject
 host-suffix,googletagmanager-cn.com,reject
-host-suffix,googletagmanager.com,reject
 host-suffix,googletagservices-cn.com,reject
 host-suffix,googletagservices.com,reject
 host-suffix,googletraveladservices-cn.com,reject
@@ -4030,7 +4007,6 @@ host-suffix,googletraveladservices.com,reject
 host-suffix,googlevads-cn.com,reject
 host-suffix,gozendata.com,reject
 host-suffix,graph-fallback.instagram.com,reject
-host-suffix,graph.instagram.com,reject
 host-suffix,growingio.com,reject
 host-suffix,gs.amplitude.com,reject
 host-suffix,gs.eu.amplitude.com,reject
@@ -4195,7 +4171,6 @@ host-suffix,mc.yandex.ru,reject
 host-suffix,mcs.snssdk.com,reject
 host-suffix,mdt.qq.com,reject
 host-suffix,mediav.com,reject
-host-suffix,metacubex.one,reject
 host-suffix,metrics.duolingo.com,reject
 host-suffix,metrics.viqeo.tv,reject
 host-suffix,metrika.yandex.com,reject
@@ -4353,7 +4328,6 @@ host-suffix,samsungadhub.com,reject
 host-suffix,samsungads.com,reject
 host-suffix,sbeacon.sina.com.cn,reject
 host-suffix,sbermarketing.ru,reject
-host-suffix,sc-static.net,reject
 host-suffix,sclick.baidu.com,reject
 host-suffix,scorecardresearch.com,reject
 host-suffix,sdkclick.mobile.sina.cn,reject
@@ -4430,7 +4404,6 @@ host-suffix,testads.api.my7v.com,reject
 host-suffix,tfogc.com,reject
 host-suffix,theta.sogoucdn.com,reject
 host-suffix,tjqonline.cn,reject
-host-suffix,tliveapp.com,reject
 host-suffix,tm-banners.gamingadult.com,reject
 host-suffix,tmead.y.qq.com,reject
 host-suffix,tmeadcomm.y.qq.com,reject
@@ -4439,7 +4412,6 @@ host-suffix,toboads.com,reject
 host-suffix,top-fwz1.mail.ru,reject
 host-suffix,touclick.com,reject
 host-suffix,tpstelemetry.tencent.com,reject
-host-suffix,tr.facebook.com,reject
 host-suffix,trace-flow.ru,reject
 host-suffix,trace.qq.com,reject
 host-suffix,track.lc.quark.cn,reject

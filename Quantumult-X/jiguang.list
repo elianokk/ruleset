@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 18
+# Updated: 2026/12/23
+# Rule Count: 17
 
 host-suffix,42r.cn,direct
 host-suffix,5566ua.com,direct
@@ -9,7 +9,6 @@ host-suffix,aurorapush.cn,direct
 host-suffix,e0n.cn,direct
 host-suffix,easytomessage.com,direct
 host-suffix,japps.cn,direct
-host-suffix,jchat.io,direct
 host-suffix,jiguang.cn,direct
 host-suffix,jmlk.co,direct
 host-suffix,jpush.cn,direct

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
-# Rule Count: 1303
+# Updated: 2026/12/23
+# Rule Count: 1304
 
 domain_set:
   - a.allegroimg.com
@@ -27,6 +27,7 @@ domain_set:
   - seller-vn.tiktok.com
   - sellerportal.newegg.com
   - shop.tiktok.com
+  - www.jd.hk
   - www.newegg.com
   - www.tmall.hk
 

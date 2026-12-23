@@ -1,8 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 9
+# Updated: 2026/12/23
+# Rule Count: 11
 
+host,account.alibabacloud.com,proxy
+host,home.console.alibabacloud.com,proxy
 host,www.alibabacloud.com,proxy
 host-suffix,alibabacloud.co.in,proxy
 host-suffix,alibabacloud.com.au,proxy

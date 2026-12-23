@@ -1,4 +1,7 @@
 DOMAIN,csis-prod.s3.amazonaws.com
+DOMAIN,www.aip.org
+DOMAIN,www.mpg.de
+DOMAIN,www.worldbank.org
 DOMAIN-SUFFIX,acousticbrainz.org
 DOMAIN-SUFFIX,aomedia.org
 DOMAIN-SUFFIX,attestation.app

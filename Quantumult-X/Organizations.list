@@ -1,9 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 134
+# Updated: 2026/12/23
+# Rule Count: 137
 
 host,csis-prod.s3.amazonaws.com,proxy
+host,www.aip.org,proxy
+host,www.mpg.de,proxy
+host,www.worldbank.org,proxy
 host-suffix,acousticbrainz.org,proxy
 host-suffix,aomedia.org,proxy
 host-suffix,attestation.app,proxy

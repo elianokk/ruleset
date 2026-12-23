@@ -1,8 +1,8 @@
 {
   "repository": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "commit": "72a5474a02fc0877e3471fb9fe37c6c9ddc012cd",
-  "archive_sha256": "40a2b2a677c674e8011d85b4840ebe984387b445b0ee5865c034ac4b8f9f6f48",
+  "commit": "661ebff55677c4bb771bd7fa71ebd225c1e7e711",
+  "archive_sha256": "9c2a46504807f44064b3e917b3755da89390ae5b1dbe252617b1edc99f2a2b65",
   "lineage_group": "metacubex_aggregate",
   "traceable": true
 }

@@ -1,25 +1,15 @@
 {
-  "input_rules": 288,
+  "input_rules": 281,
   "input_types": {
     "DOMAIN": 16,
     "DOMAIN-SUFFIX": 170,
-    "DOMAIN-KEYWORD": 50,
+    "DOMAIN-KEYWORD": 43,
     "DOMAIN-WILDCARD": 35,
     "DOMAIN-REGEX": 17
   },
-  "removed_from_other_rulesets": 129,
-  "affected_rulesets": 16,
+  "removed_from_other_rulesets": 136,
+  "affected_rulesets": 11,
   "removed_by_ruleset": {
-    "Apple CDN CN": {
-      "exact": 1,
-      "suffix": 0,
-      "total": 1
-    },
-    "Apple CN": {
-      "exact": 1,
-      "suffix": 0,
-      "total": 1
-    },
     "Baidu": {
       "exact": 0,
       "suffix": 2,
@@ -31,29 +21,19 @@
       "total": 1
     },
     "China": {
-      "exact": 1,
-      "suffix": 55,
-      "total": 56
+      "exact": 0,
+      "suffix": 61,
+      "total": 61
     },
     "China-Native": {
       "exact": 0,
-      "suffix": 55,
-      "total": 55
-    },
-    "Foreign Direct": {
-      "exact": 1,
-      "suffix": 0,
-      "total": 1
-    },
-    "Games Intl": {
-      "exact": 1,
-      "suffix": 0,
-      "total": 1
+      "suffix": 61,
+      "total": 61
     },
     "Kuaishou": {
       "exact": 0,
-      "suffix": 1,
-      "total": 1
+      "suffix": 2,
+      "total": 2
     },
     "Media Intl": {
       "exact": 0,
@@ -63,11 +43,6 @@
     "Spotify": {
       "exact": 0,
       "suffix": 1,
-      "total": 1
-    },
-    "Steam": {
-      "exact": 1,
-      "suffix": 0,
       "total": 1
     },
     "snodehome": {
@@ -94,13 +69,8 @@
   "domain_rules": 186,
   "empty_rulesets": [],
   "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
-  "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
-  "broad_match_examples": [
-    "ipcdn.apple.com",
-    "tripcdn.cn",
-    "dmcdn.net",
-    "keepcdn.com"
-  ],
+  "deduplication": "protect verified hosts, then exclude remaining direct matches using every matcher",
+  "broad_match_examples": [],
   "business_exemptions": [],
   "client_coverage": {
     "Mihomo": {
@@ -109,8 +79,8 @@
       "primary": "pcdn.yaml",
       "domain_only": "pcdn.mrs",
       "mrs_domain_rules": 186,
-      "additional_rules": 102,
-      "total": 288
+      "additional_rules": 95,
+      "total": 281
     },
     "Stash": {
       "unrepresented": [],
@@ -118,46 +88,42 @@
       "primary": "pcdn.yaml",
       "domain_only": "pcdn.mrs",
       "mrs_domain_rules": 186,
-      "additional_rules": 102,
-      "total": 288
+      "additional_rules": 95,
+      "total": 281
     },
     "Surge": {
-      "unrepresented": [
-        "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
-      ],
-      "coverage_status": "client-limited",
-      "total": 289
+      "unrepresented": [],
+      "coverage_status": "complete",
+      "total": 341
     },
     "Loon": {
-      "unrepresented": [
-        "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
-      ],
-      "coverage_status": "client-limited",
-      "total": 289
+      "unrepresented": [],
+      "coverage_status": "complete",
+      "total": 341
     },
     "Quantumult-X": {
       "unrepresented": [
         "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
       ],
       "coverage_status": "client-limited",
-      "total": 289
+      "total": 282
     },
     "Egern": {
       "unrepresented": [],
       "coverage_status": "complete",
-      "total": 288
+      "total": 281
     },
     "Shadowrocket": {
       "unrepresented": [
         "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
       ],
       "coverage_status": "client-limited",
-      "total": 289
+      "total": 282
     },
     "sing-box": {
       "unrepresented": [],
       "coverage_status": "complete",
-      "total": 288
+      "total": 281
     }
   }
 }

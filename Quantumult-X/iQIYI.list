@@ -1,8 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 9
+# Updated: 2026/12/23
+# Rule Count: 12
 
+host,m.suike.cn,direct
+host,ppstream.com,direct
+host,suike.cn,direct
 host-suffix,71.am,direct
 host-suffix,71edge.com,direct
 host-suffix,iqiyi.com,direct

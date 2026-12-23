@@ -1,8 +1,16 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 32
+# Updated: 2026/12/23
+# Rule Count: 40
 
+host,ows-prod-1253428821.file.myqcloud.com,direct
+host,prodpublic-1253428821.cos.ap-guangzhou.myqcloud.com,direct
+host,wesingapp.com,proxy
+host,wma.wavecommittee.com,direct
+host,wmf.wavecommittee.com,direct
+host,www.qingxuetang.com,direct
+host,www.wavecommittee.com,direct
+host,xima.tv,direct
 host-suffix,97ting.com,direct
 host-suffix,fanxingliveshow.com,direct
 host-suffix,kg.qq.com,direct

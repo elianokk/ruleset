@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 479
+# Updated: 2026/12/23
+# Rule Count: 482
 
 domain_set:
   - ams02.space
@@ -104,8 +104,11 @@ domain_set:
   - tug.org
   - visit.cern
   - wrds-www.wharton.upenn.edu
+  - www.aip.org
   - www.cixp.net
+  - www.jhu.edu
   - www.latex-project.org
+  - www.mpg.de
 
 domain_suffix_set:
   - 1lib.cloud

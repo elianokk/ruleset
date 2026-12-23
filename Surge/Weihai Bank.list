@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 3
+
+DOMAIN,ebank.whccb.com
+DOMAIN,scfp.whccb.com
+DOMAIN,www.whccb.com

@@ -1,6 +1,6 @@
 {
   "DNS Accelerate CN": {
-    "suffixes": 107532,
+    "suffixes": 107533,
     "files": [
       "DNS Accelerate CN.txt",
       "DNS Accelerate CN.json",
@@ -8,10 +8,10 @@
       "DNS Accelerate CN.srs"
     ],
     "sha256": {
-      "DNS Accelerate CN.txt": "6fa6909bb869cf8cef6e4de43afe35cc47c7573384af534545442c2d3870fa51",
-      "DNS Accelerate CN.json": "4b41c7d38892e5b0674735a2d3a11f6a12608acf4aa9575bc9a70bd6a60f2edb",
-      "DNS Accelerate CN.mrs": "4b8f9d9f63a993abaf7b8633f72eaec5cab0e43dc2d189a0247fb3074d783a54",
-      "DNS Accelerate CN.srs": "3e521c20ddfcf4bb8a698120bd0c93998d2286eb7434ee129297380c81b4732d"
+      "DNS Accelerate CN.txt": "cddd4a3220b5141cf5eae47dc71f06c4d81597489201974730e0dbc9131e868c",
+      "DNS Accelerate CN.json": "8f8b5d161cced0c94bbdfbbdb79b9c955c0b8f23d39e5156b6cfaa86eacc3d34",
+      "DNS Accelerate CN.mrs": "46eb9b4eae23c16cf67815a60490190ac5f5897bfae9a33ee28793f071548e1d",
+      "DNS Accelerate CN.srs": "738806809b5f808e9f029a38b0b78c3b9c705caea9ff1c40db18807cd3999d7c"
     }
   },
   "Apple DNS CN": {

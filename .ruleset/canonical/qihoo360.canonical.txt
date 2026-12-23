@@ -1,3 +1,9 @@
+DOMAIN,3600.com
+DOMAIN,m.3600.com
+DOMAIN,www.3600.com
+DOMAIN,www.360panyun.com
+DOMAIN,www.360panyun.net
+DOMAIN,www.yunpan.com
 DOMAIN-SUFFIX,360-api.cn
 DOMAIN-SUFFIX,360-g.cn
 DOMAIN-SUFFIX,360-g.net

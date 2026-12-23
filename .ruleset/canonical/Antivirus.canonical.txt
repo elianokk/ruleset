@@ -1,5 +1,7 @@
+DOMAIN,antiy.com
 DOMAIN,epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com
 DOMAIN,eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com
+DOMAIN,www.antiy.com
 DOMAIN-SUFFIX,avast.com
 DOMAIN-SUFFIX,avg.com
 DOMAIN-SUFFIX,avira.com

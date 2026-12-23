@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "m.cgbchina.com.cn",
+        "static.95508.com",
+        "www.cgbchina.com.cn",
+        "xyk.cgbchina.com.cn"
+      ]
+    }
+  ]
+}

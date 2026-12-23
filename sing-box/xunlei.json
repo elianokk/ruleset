@@ -2,6 +2,11 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "down.neoimaging.cn",
+        "fontong.com",
+        "www.neoimaging.cn"
+      ],
       "domain_suffix": [
         "00cdn.com",
         "88cdn.com",

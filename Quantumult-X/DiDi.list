@@ -1,8 +1,14 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/19
-# Rule Count: 9
+# Updated: 2026/12/23
+# Rule Count: 15
 
+host,didi-food.com,proxy
+host,didiapp.net.cn,direct
+host,didimobility.co.jp,proxy
+host,didimobility.com,direct
+host,www.didi-food.com,proxy
+host,www.didimobility.com,direct
 host-suffix,didi.cn,direct
 host-suffix,didialift.com,direct
 host-suffix,didichuxing.com,direct

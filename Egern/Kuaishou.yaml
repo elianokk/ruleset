@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 31
+# Updated: 2026/12/23
+# Rule Count: 30
 
 domain_suffix_set:
   - ac.fun
@@ -15,7 +15,6 @@ domain_suffix_set:
   - gifshow.com
   - inkuai.com
   - inkwai.com
-  - ksapisrv.com
   - kskwai.com
   - kspkg.com
   - kuaishou.cn

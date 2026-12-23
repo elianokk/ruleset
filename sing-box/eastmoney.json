@@ -2,6 +2,24 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "95021.com",
+        "dfcfs.cn",
+        "dfcfs.com",
+        "dingqibao.cn",
+        "dingqibao.com.cn",
+        "huoqibao.cn",
+        "huoqibao.com",
+        "huoqibao.com.cn",
+        "jy.xzsec.com",
+        "tiantianfunds.cn",
+        "www.caifutong.com.cn",
+        "www.dfcfs.cn",
+        "www.txjhqh.com",
+        "www.uufund.cn",
+        "www.uufund.com",
+        "zhaiba.com"
+      ],
       "domain_suffix": [
         "1234567.com.cn",
         "18.cn",

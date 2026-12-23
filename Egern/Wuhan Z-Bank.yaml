@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 5
+
+domain_set:
+  - direct.z-bank.com
+  - entlink.z-bank.com
+  - scf.z-bank.com
+  - www.z-bank.com
+  - yqdz.z-bank.com

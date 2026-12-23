@@ -1,3 +1,10 @@
+DOMAIN,bj.58supin.com
+DOMAIN,ddimg.net
+DOMAIN,gongsi.58supin.com
+DOMAIN,gz.58supin.com
+DOMAIN,i.ddimg.net
+DOMAIN,m.58supin.com
+DOMAIN,www.58supin.com
 DOMAIN-SUFFIX,58.com
 DOMAIN-SUFFIX,58.com.cn
 DOMAIN-SUFFIX,5858.com

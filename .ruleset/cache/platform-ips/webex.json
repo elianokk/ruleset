@@ -6,8 +6,8 @@
   "count": 37,
   "sha256": "ac9b1d875756f260f539e494f19ff57278c80996a8e5e37462e98aa60a655609",
   "upstream_sha256": {
-    "https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services": "ad634414e068f676d9b74ef3a16e4f8e5a2376d069ae6ec23649e3c210c3eba8"
+    "https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services": "6613728c969d6eaaed2fc8f430ecbf753f837a7f5e547920071164b741752871"
   },
-  "fetched_at_utc": "2026-12-22T23:54:36.552837+00:00",
+  "fetched_at_utc": "2026-12-23T10:59:11.865065+00:00",
   "mode": "fresh"
 }

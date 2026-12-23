@@ -1,3 +1,9 @@
+DOMAIN,didi-food.com
+DOMAIN,didiapp.net.cn
+DOMAIN,didimobility.co.jp
+DOMAIN,didimobility.com
+DOMAIN,www.didi-food.com
+DOMAIN,www.didimobility.com
 DOMAIN-SUFFIX,didi.cn
 DOMAIN-SUFFIX,didialift.com
 DOMAIN-SUFFIX,didichuxing.com

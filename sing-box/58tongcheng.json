@@ -2,6 +2,15 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "bj.58supin.com",
+        "ddimg.net",
+        "gongsi.58supin.com",
+        "gz.58supin.com",
+        "i.ddimg.net",
+        "m.58supin.com",
+        "www.58supin.com"
+      ],
       "domain_suffix": [
         "58.com",
         "58.com.cn",

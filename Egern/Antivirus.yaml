@@ -1,11 +1,13 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 67
+# Updated: 2026/12/23
+# Rule Count: 69
 
 domain_set:
+  - antiy.com
   - epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com
   - eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com
+  - www.antiy.com
 
 domain_suffix_set:
   - avast.com

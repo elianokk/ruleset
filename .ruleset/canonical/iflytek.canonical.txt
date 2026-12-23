@@ -1,3 +1,7 @@
+DOMAIN,iflynote.com
+DOMAIN,www.ciqujia.cn
+DOMAIN,www.iflydocs.com
+DOMAIN,www.xfyousheng.com
 DOMAIN-SUFFIX,changyan.com
 DOMAIN-SUFFIX,ets100.com
 DOMAIN-SUFFIX,iflyink.com

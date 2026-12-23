@@ -1,3 +1,5 @@
+DOMAIN,account.alibabacloud.com
+DOMAIN,home.console.alibabacloud.com
 DOMAIN,www.alibabacloud.com
 DOMAIN-SUFFIX,alibabacloud.co.in
 DOMAIN-SUFFIX,alibabacloud.com.au

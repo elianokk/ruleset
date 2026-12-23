@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 35
+# Updated: 2026/12/23
+# Rule Count: 34
 
 domain_suffix_set:
   - 16q.cn
@@ -32,7 +32,6 @@ domain_suffix_set:
   - uonline-sh.net
   - xuexi365.com
   - xuexi365.com.cn
-  - xuexi365.net
   - xuexitong.com
   - xxtmail.com
   - ylike.net

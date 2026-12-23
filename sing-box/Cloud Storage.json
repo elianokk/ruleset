@@ -4,7 +4,8 @@
     {
       "domain": [
         "dropbox.zendesk.com",
-        "paper-attachments.s3.amazonaws.com"
+        "paper-attachments.s3.amazonaws.com",
+        "www.seafile.com"
       ],
       "domain_suffix": [
         "1024terabox.com",

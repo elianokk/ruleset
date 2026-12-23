@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "app.abchina.com",
+        "eapply.abchina.com",
+        "enjoy.abchina.com",
+        "ewealth.abchina.com",
+        "perbank.abchina.com",
+        "vast.abchina.com",
+        "www.abchina.com"
+      ]
+    }
+  ]
+}

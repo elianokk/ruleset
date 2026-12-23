@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 24
+# Updated: 2026/12/23
+# Rule Count: 25
 
+DOMAIN,partnerhelp.netflixstudios.com
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,netflix.ca
 DOMAIN-SUFFIX,netflix.com

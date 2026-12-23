@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "openapi.alipaydev.com"
+      ],
       "domain_suffix": [
         "alipay.cn",
         "alipay.com",

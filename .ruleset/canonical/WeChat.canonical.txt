@@ -32,6 +32,8 @@ DOMAIN,rttgps.map.qq.com
 DOMAIN,ue.indoorloc.map.qq.com
 DOMAIN,up-hl.3g.qq.com
 DOMAIN,vectorsdk.map.qq.com
+DOMAIN,wechat.design
+DOMAIN,wechat.org
 DOMAIN,wechatpay.com
 DOMAIN,weixin.qq.com
 DOMAIN,wx.gtimg.com

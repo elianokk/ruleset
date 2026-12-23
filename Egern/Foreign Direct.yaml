@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
-# Rule Count: 482
+# Updated: 2026/12/23
+# Rule Count: 483
 
 domain_set:
   - 21vbc.com
@@ -69,6 +69,7 @@ domain_set:
   - images-cn-8.ssl-images-amazon.com
   - images-cn.ssl-images-amazon.com
   - iosapps.itunes.apple.com
+  - ipcdn.apple.com
   - is1-ssl.mzstatic.com
   - is1.mzstatic.com
   - is2-ssl.mzstatic.com

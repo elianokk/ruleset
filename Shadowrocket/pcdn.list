@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 289
+# Updated: 2026/12/23
+# Rule Count: 282
 
 DOMAIN,cm.bilibili.com
 DOMAIN,data.bilibili.com
@@ -194,17 +194,14 @@ DOMAIN-KEYWORD,-p2p.pull.yximgs.com
 DOMAIN-KEYWORD,bsccdn
 DOMAIN-KEYWORD,cdnbye
 DOMAIN-KEYWORD,cdnnodedns
-DOMAIN-KEYWORD,hcdn
 DOMAIN-KEYWORD,hongboluo
 DOMAIN-KEYWORD,ksapisrv
 DOMAIN-KEYWORD,kuiniuca
 DOMAIN-KEYWORD,lf3-p2p
 DOMAIN-KEYWORD,m-p2p
-DOMAIN-KEYWORD,mcdn
 DOMAIN-KEYWORD,mountaintoys
 DOMAIN-KEYWORD,ndcimgs
 DOMAIN-KEYWORD,nexusedgeio
-DOMAIN-KEYWORD,onething
 DOMAIN-KEYWORD,oppass
 DOMAIN-KEYWORD,p2cdn
 DOMAIN-KEYWORD,p2p-log
@@ -216,13 +213,11 @@ DOMAIN-KEYWORD,p2plog
 DOMAIN-KEYWORD,p2ptun
 DOMAIN-KEYWORD,p2pupdate
 DOMAIN-KEYWORD,p2pupgrade
-DOMAIN-KEYWORD,pcdn
 DOMAIN-KEYWORD,peercdn
 DOMAIN-KEYWORD,pkoplink
 DOMAIN-KEYWORD,ppio
 DOMAIN-KEYWORD,qjsalia
 DOMAIN-KEYWORD,smogfly
-DOMAIN-KEYWORD,smtcdns
 DOMAIN-KEYWORD,szbdyd
 DOMAIN-KEYWORD,tianwenca
 DOMAIN-KEYWORD,uhabo
@@ -230,9 +225,7 @@ DOMAIN-KEYWORD,v-p2p
 DOMAIN-KEYWORD,willcdn
 DOMAIN-KEYWORD,wuchucloud
 DOMAIN-KEYWORD,wuchuyun
-DOMAIN-KEYWORD,wxlivecdn
 DOMAIN-KEYWORD,xxpkg
-DOMAIN-KEYWORD,xycdn
 DOMAIN-KEYWORD,xyp2p
 DOMAIN-KEYWORD,xyydedge
 DOMAIN-KEYWORD,xyydnode

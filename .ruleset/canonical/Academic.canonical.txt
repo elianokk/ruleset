@@ -98,8 +98,11 @@ DOMAIN,t21ipau.nikkei.co.jp
 DOMAIN,tug.org
 DOMAIN,visit.cern
 DOMAIN,wrds-www.wharton.upenn.edu
+DOMAIN,www.aip.org
 DOMAIN,www.cixp.net
+DOMAIN,www.jhu.edu
 DOMAIN,www.latex-project.org
+DOMAIN,www.mpg.de
 DOMAIN-SUFFIX,1lib.cloud
 DOMAIN-SUFFIX,1lib.cz
 DOMAIN-SUFFIX,1lib.domains

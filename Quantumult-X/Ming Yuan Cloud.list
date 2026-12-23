@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 3
+
+host,fdcyun.com,direct
+host,www.mingyuanyun.com,direct
+host,www.mypaas.com,direct

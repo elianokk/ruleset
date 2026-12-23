@@ -1,8 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 174
+# Updated: 2026/12/23
+# Rule Count: 191
 
+host,jdl-oss.s3-cache-accelerate.cn-north-1.jdcloud-oss.com,direct
+host,tjjt360.com,direct
+host,www.jd.hk,proxy
 host-suffix,1huizhan.com,direct
 host-suffix,3.cn,direct
 host-suffix,300hu.com,direct
@@ -143,7 +146,7 @@ host-suffix,jingxi.com,direct
 host-suffix,jingxiaoling.com,direct
 host-suffix,jkcsjd.com,direct
 host-suffix,joyai.com,direct
-host-suffix,joybuy.com,direct
+host-suffix,joybuy.com,proxy
 host-suffix,joybuy.es,direct
 host-suffix,linglonglife.com,direct
 host-suffix,logiseasy.com,direct
@@ -151,12 +154,26 @@ host-suffix,mayshijia.com,direct
 host-suffix,minitiao.com,direct
 host-suffix,missjia.net,direct
 host-suffix,ocwms.com,direct
+host-suffix,oss-internal.cn-east-1.jcloudcs.com,direct
+host-suffix,oss-internal.cn-east-2.jcloudcs.com,direct
+host-suffix,oss-internal.cn-north-1.jcloudcs.com,direct
+host-suffix,oss-internal.cn-south-1.jcloudcs.com,direct
+host-suffix,oss.cn-east-1.jcloudcs.com,direct
+host-suffix,oss.cn-east-2.jcloudcs.com,direct
+host-suffix,oss.cn-north-1.jcloudcs.com,direct
+host-suffix,oss.cn-south-1.jcloudcs.com,direct
 host-suffix,paidaojia.cn,direct
 host-suffix,paipai.com,direct
 host-suffix,prestodb-china.com,direct
 host-suffix,prestodb.net.cn,direct
 host-suffix,qianxun.com,direct
 host-suffix,qingzhouip.com,direct
+host-suffix,s3-internal.cn-north-1.jdcloud-oss.com,direct
+host-suffix,s3.cn-east-1.jcloudcs.com,direct
+host-suffix,s3.cn-east-2.jcloudcs.com,direct
+host-suffix,s3.cn-north-1.jcloudcs.com,direct
+host-suffix,s3.cn-north-1.jdcloud-oss.com,direct
+host-suffix,s3.cn-south-1.jcloudcs.com,direct
 host-suffix,sgsic.com,direct
 host-suffix,toplife.com,direct
 host-suffix,vg.com,direct

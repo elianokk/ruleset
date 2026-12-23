@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/22
-# Rule Count: 1010
+# Updated: 2026/12/23
+# Rule Count: 1011
 
 DOMAIN,abematv.akamaized.net
 DOMAIN,agb9r0ad.qllfkl.com
@@ -130,6 +130,7 @@ DOMAIN,weblivea-hamivideo.cdn.hinet.net
 DOMAIN,webvodad-hamivideo.cdn.hinet.net
 DOMAIN,wetv.qq.com
 DOMAIN,ws.audioscrobbler.com
+DOMAIN,www.himalaya.com
 DOMAIN,www.pandora.com
 DOMAIN,www.tunein.com
 DOMAIN,yt3.googleusercontent.com

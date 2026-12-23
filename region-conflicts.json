@@ -1,7 +1,12 @@
 {
   "source": "https://static-file-global.353355.xyz/rules/cn-additional-list.txt",
-  "held_count": 144,
+  "held_count": 173,
   "conflicts": [
+    {
+      "domain": "126.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
     {
       "domain": "alibabacloudsso.com",
       "protected_rule": "alibabacloudsso.com",
@@ -50,6 +55,36 @@
       "protected_rule": "licdn.cn.cdn20.com",
       "protected_kind": "DOMAIN",
       "action": "held_from_China-Native"
+    },
+    {
+      "domain": "cmecloud.cn",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "ctyun.cn",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "ctyunapi.cn",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "ctyunxs.cn",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "ctyunzos.cn",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "cucloud.cn",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
     },
     {
       "domain": "didiglobal.com",
@@ -339,7 +374,27 @@
       "action": "held_from_China-Native"
     },
     {
+      "domain": "in.th",
+      "action": "held_from_China-Native",
+      "reason": "THNIC public registration suffix"
+    },
+    {
+      "domain": "inspurcloudoss.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
       "domain": "isvjcloud.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "ivolces.cn",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "ivolces.com",
       "action": "held_from_China-Native",
       "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
     },
@@ -685,6 +740,11 @@
       "action": "held_from_China-Native"
     },
     {
+      "domain": "joybuy.com",
+      "action": "held_from_China-Native",
+      "reason": "JD European retail service"
+    },
+    {
       "domain": "kechuangai.com",
       "protected_rule": "kechuangai.com",
       "protected_kind": "DOMAIN-SUFFIX",
@@ -703,15 +763,25 @@
       "action": "held_from_China-Native"
     },
     {
+      "domain": "ksyuncs.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "mps.live",
+      "protected_rule": "mps.live",
+      "protected_kind": "DOMAIN",
+      "action": "held_from_China-Native"
+    },
+    {
       "domain": "my-qcloud.com",
       "action": "held_from_China-Native",
       "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
     },
     {
       "domain": "myhuaweicloud.com",
-      "protected_rule": "ae-ad-1.myhuaweicloud.com",
-      "protected_kind": "DOMAIN-SUFFIX",
-      "action": "held_from_China-Native"
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
     },
     {
       "domain": "myqcloud.com",
@@ -725,7 +795,42 @@
       "action": "held_from_China-Native"
     },
     {
+      "domain": "netease.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
       "domain": "qcloud.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "qingstor.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "qiniuapi.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "qiniucloud.net",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "qiniucs.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "qiniuio.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "qiniup.com",
       "action": "held_from_China-Native",
       "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
     },
@@ -734,6 +839,11 @@
       "protected_rule": "wetv.qq.com",
       "protected_kind": "DOMAIN",
       "action": "held_from_China-Native"
+    },
+    {
+      "domain": "qsstor.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
     },
     {
       "domain": "qtlglb.com",
@@ -748,9 +858,8 @@
     },
     {
       "domain": "tencentcos.cn",
-      "protected_rule": "ap-bangkok.tencentcos.cn",
-      "protected_kind": "DOMAIN-SUFFIX",
-      "action": "held_from_China-Native"
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
     },
     {
       "domain": "tencentcos.com",
@@ -765,10 +874,45 @@
       "action": "held_from_China-Native"
     },
     {
+      "domain": "ucloud.cn",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "ufileos.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "upyun.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "volces.cn",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "volces.com",
+      "action": "held_from_China-Native",
+      "reason": "shared cloud tenant namespace; require an independently reviewed service rule"
+    },
+    {
+      "domain": "voovmeeting.com",
+      "action": "held_from_China-Native",
+      "reason": "International VooV Meeting product"
+    },
+    {
       "domain": "weibo.com",
       "protected_rule": "hk.weibo.com",
       "protected_kind": "DOMAIN-SUFFIX",
       "action": "held_from_China-Native"
+    },
+    {
+      "domain": "wesingapp.com",
+      "action": "held_from_China-Native",
+      "reason": "International WeSing product"
     },
     {
       "domain": "wetv.vip",

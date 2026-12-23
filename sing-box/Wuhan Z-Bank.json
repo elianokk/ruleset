@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "direct.z-bank.com",
+        "entlink.z-bank.com",
+        "scf.z-bank.com",
+        "www.z-bank.com",
+        "yqdz.z-bank.com"
+      ]
+    }
+  ]
+}

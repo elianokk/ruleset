@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 298
+# Updated: 2026/12/23
+# Rule Count: 320
 
 domain_suffix_set:
   - 26r9y.cn
@@ -280,6 +280,28 @@ domain_suffix_set:
   - myhwclouds.net
   - ns95c.cn
   - o7mu8.cn
+  - obs-private.cn-east-3.myhuaweicloud.com
+  - obs-private.cn-north-4.myhuaweicloud.com
+  - obs.cn-east-2.myhuaweicloud.com
+  - obs.cn-east-3.myhuaweicloud.com
+  - obs.cn-east-4.myhuaweicloud.com
+  - obs.cn-east-5.myhuaweicloud.com
+  - obs.cn-north-1.myhuaweicloud.com
+  - obs.cn-north-12.myhuaweicloud.com
+  - obs.cn-north-4.myhuaweicloud.com
+  - obs.cn-north-9.myhuaweicloud.com
+  - obs.cn-south-1.myhuaweicloud.com
+  - obs.cn-south-2.myhuaweicloud.com
+  - obs.cn-south-4.myhuaweicloud.com
+  - obs.cn-southwest-2.myhuaweicloud.com
+  - obs.dualstack.cn-east-3.myhuaweicloud.com
+  - obs.dualstack.cn-east-4.myhuaweicloud.com
+  - obs.dualstack.cn-east-5.myhuaweicloud.com
+  - obs.dualstack.cn-north-12.myhuaweicloud.com
+  - obs.dualstack.cn-north-4.myhuaweicloud.com
+  - obs.dualstack.cn-north-9.myhuaweicloud.com
+  - obs.dualstack.cn-south-1.myhuaweicloud.com
+  - obs.dualstack.cn-southwest-2.myhuaweicloud.com
   - owsgo.com
   - pagescube.cn
   - pagescube.com

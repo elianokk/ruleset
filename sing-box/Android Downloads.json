@@ -3,7 +3,8 @@
   "rules": [
     {
       "domain": [
-        "apkmirror.disqus.com"
+        "apkmirror.disqus.com",
+        "wsdownload.hdslb.net"
       ],
       "domain_suffix": [
         "apkcombo.com",

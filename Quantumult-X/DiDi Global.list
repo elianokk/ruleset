@@ -1,6 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/19
-# Rule Count: 1
+# Updated: 2026/12/23
+# Rule Count: 4
 
+host,didi-food.com,proxy
+host,didimobility.co.jp,proxy
+host,www.didi-food.com,proxy
 host-suffix,didiglobal.com,direct

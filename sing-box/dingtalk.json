@@ -2,6 +2,10 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "openplatform-portal.dg-work.cn",
+        "short.dg-work.cn"
+      ],
       "domain_suffix": [
         "ddurl.to",
         "dingding.xin",

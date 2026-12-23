@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
-# Rule Count: 99
+# Updated: 2026/12/23
+# Rule Count: 101
 
 host,act.weixin.qq.com,direct
 host,aedns.iot-tencent.com,direct
@@ -37,6 +37,8 @@ host,rttgps.map.qq.com,direct
 host,ue.indoorloc.map.qq.com,direct
 host,up-hl.3g.qq.com,direct
 host,vectorsdk.map.qq.com,direct
+host,wechat.design,direct
+host,wechat.org,direct
 host,wechatpay.com,direct
 host,weixin.qq.com,direct
 host,wx.gtimg.com,direct

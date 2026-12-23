@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
-# Rule Count: 944
+# Updated: 2026/12/23
+# Rule Count: 946
 
 DOMAIN,a.ppy.sh
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -64,6 +64,7 @@ DOMAIN,spectator.ppy.sh
 DOMAIN,square-enix-games.com
 DOMAIN,square-enix.com
 DOMAIN,steambroadcast.akamaized.net
+DOMAIN,steamcdn-a.akamaihd.net
 DOMAIN,steamcloudsweden.blob.core.windows.net
 DOMAIN,steamcommunity-a.akamaihd.net
 DOMAIN,steamcommunity-a.akamaihd.net.edgesuite.net
@@ -113,6 +114,7 @@ DOMAIN,www.bandainamcoent.com
 DOMAIN,www.capcom.com
 DOMAIN,www.eurogamer.net
 DOMAIN,www.gamespot.com
+DOMAIN,www.neteasegames.com
 DOMAIN,www.pcgamer.com
 DOMAIN,www.square-enix-games.com
 DOMAIN,www.square-enix.com

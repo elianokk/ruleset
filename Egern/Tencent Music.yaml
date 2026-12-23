@@ -1,7 +1,17 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 32
+# Updated: 2026/12/23
+# Rule Count: 40
+
+domain_set:
+  - ows-prod-1253428821.file.myqcloud.com
+  - prodpublic-1253428821.cos.ap-guangzhou.myqcloud.com
+  - wesingapp.com
+  - wma.wavecommittee.com
+  - wmf.wavecommittee.com
+  - www.qingxuetang.com
+  - www.wavecommittee.com
+  - xima.tv
 
 domain_suffix_set:
   - 97ting.com

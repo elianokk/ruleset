@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 45
+# Updated: 2026/12/23
+# Rule Count: 61
 
 host-suffix,51dzt.com,direct
 host-suffix,cbjq.com,direct
@@ -24,6 +24,22 @@ host-suffix,kingsoft.com,direct
 host-suffix,ks-cdn.com,direct
 host-suffix,ks-cdn1.com,direct
 host-suffix,ks-live.com,direct
+host-suffix,ks3-cn-beijing-internal.ksyuncs.com,direct
+host-suffix,ks3-cn-beijing.ksyuncs.com,direct
+host-suffix,ks3-cn-guangzhou-internal.ksyuncs.com,direct
+host-suffix,ks3-cn-guangzhou.ksyuncs.com,direct
+host-suffix,ks3-cn-ningxia-internal.ksyuncs.com,direct
+host-suffix,ks3-cn-ningxia.ksyuncs.com,direct
+host-suffix,ks3-cn-qinghai-internal.ksyuncs.com,direct
+host-suffix,ks3-cn-qinghai.ksyuncs.com,direct
+host-suffix,ks3-cn-qingyang-internal.ksyuncs.com,direct
+host-suffix,ks3-cn-qingyang.ksyuncs.com,direct
+host-suffix,ks3-cn-shanghai-internal.ksyuncs.com,direct
+host-suffix,ks3-cn-shanghai.ksyuncs.com,direct
+host-suffix,ks3-jr-beijing-internal.ksyuncs.com,direct
+host-suffix,ks3-jr-beijing.ksyuncs.com,direct
+host-suffix,ks3-jr-shanghai-internal.ksyuncs.com,direct
+host-suffix,ks3-jr-shanghai.ksyuncs.com,direct
 host-suffix,ksmobile.com,direct
 host-suffix,ksord.com,direct
 host-suffix,ksosoft.com,direct

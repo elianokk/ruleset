@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 278
+# Updated: 2026/12/23
+# Rule Count: 302
 
 host-suffix,ai-guardrail.com,direct
 host-suffix,ai-guardrail.com.cn,direct
@@ -101,6 +101,30 @@ host-suffix,sms18.com,direct
 host-suffix,speedifyvolcai.com,direct
 host-suffix,speedifyvolcaiv2.com,direct
 host-suffix,szacq.cn,direct
+host-suffix,tos-cn-beijing.ivolces.cn,direct
+host-suffix,tos-cn-beijing.ivolces.com,direct
+host-suffix,tos-cn-beijing.volces.cn,direct
+host-suffix,tos-cn-beijing.volces.com,direct
+host-suffix,tos-cn-guangzhou.ivolces.cn,direct
+host-suffix,tos-cn-guangzhou.ivolces.com,direct
+host-suffix,tos-cn-guangzhou.volces.cn,direct
+host-suffix,tos-cn-guangzhou.volces.com,direct
+host-suffix,tos-cn-shanghai.ivolces.cn,direct
+host-suffix,tos-cn-shanghai.ivolces.com,direct
+host-suffix,tos-cn-shanghai.volces.cn,direct
+host-suffix,tos-cn-shanghai.volces.com,direct
+host-suffix,tos-s3-cn-beijing.ivolces.cn,direct
+host-suffix,tos-s3-cn-beijing.ivolces.com,direct
+host-suffix,tos-s3-cn-beijing.volces.cn,direct
+host-suffix,tos-s3-cn-beijing.volces.com,direct
+host-suffix,tos-s3-cn-guangzhou.ivolces.cn,direct
+host-suffix,tos-s3-cn-guangzhou.ivolces.com,direct
+host-suffix,tos-s3-cn-guangzhou.volces.cn,direct
+host-suffix,tos-s3-cn-guangzhou.volces.com,direct
+host-suffix,tos-s3-cn-shanghai.ivolces.cn,direct
+host-suffix,tos-s3-cn-shanghai.ivolces.com,direct
+host-suffix,tos-s3-cn-shanghai.volces.cn,direct
+host-suffix,tos-s3-cn-shanghai.volces.com,direct
 host-suffix,toutiaopan.com,direct
 host-suffix,toutiaopanapi.com,direct
 host-suffix,ttgslb.com,direct

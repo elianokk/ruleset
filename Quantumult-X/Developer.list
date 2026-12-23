@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 795
+# Updated: 2026/12/23
+# Rule Count: 797
 
 host,amp.akamaized.net,proxy
 host,android.googlesource.com,proxy
@@ -24,8 +24,10 @@ host,developer.microsoft.com,proxy
 host,developers.facebook.com,proxy
 host,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com,proxy
 host,docker-pinata-support.s3.amazonaws.com,proxy
+host,docs.deepin.org,proxy
 host,docs.espressif.com,proxy
 host,docs.fly.io,proxy
+host,docschina.org,proxy
 host,documentation.espressif.com,proxy
 host,dotnetcli.trafficmanager.net,proxy
 host,dtlgalleryint.cloudapp.net,proxy

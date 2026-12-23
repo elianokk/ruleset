@@ -3,8 +3,10 @@
   "rules": [
     {
       "domain": [
+        "antiy.com",
         "epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com",
-        "eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com"
+        "eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com",
+        "www.antiy.com"
       ],
       "domain_suffix": [
         "avast.com",

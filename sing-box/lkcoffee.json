@@ -2,6 +2,11 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "ilucky-fe-outside-oss-prod.luckincdn.com",
+        "web.luckincdn.com",
+        "www.luckincoffee.com"
+      ],
       "domain_suffix": [
         "lkcoffee.com",
         "luckincoffeecdn.com",

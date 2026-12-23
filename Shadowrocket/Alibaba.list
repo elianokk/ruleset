@@ -1,12 +1,19 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 334
+# Updated: 2026/12/23
+# Rule Count: 387
 
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,api.alibabacloud.com
 DOMAIN,cn.alibabacloud.com
+DOMAIN,fusion.design
+DOMAIN,openapi.alipaydev.com
+DOMAIN,openplatform-portal.dg-work.cn
+DOMAIN,short.dg-work.cn
 DOMAIN,status.alibabacloud.com
+DOMAIN,wanwang.com
+DOMAIN,www.net.cn
+DOMAIN,www.yitao.com
 DOMAIN-SUFFIX,11222.cn
 DOMAIN-SUFFIX,1688.com
 DOMAIN-SUFFIX,25pp.com
@@ -123,10 +130,25 @@ DOMAIN-SUFFIX,cdngslb.com
 DOMAIN-SUFFIX,cheng.xin
 DOMAIN-SUFFIX,cloudeagle.cn
 DOMAIN-SUFFIX,cn-beijing.aliyuncs.com
+DOMAIN-SUFFIX,cn-beijing.oss.aliyuncs.com
 DOMAIN-SUFFIX,cn-chengdu.aliyuncs.com
+DOMAIN-SUFFIX,cn-chengdu.oss.aliyuncs.com
 DOMAIN-SUFFIX,cn-guangzhou.aliyuncs.com
+DOMAIN-SUFFIX,cn-guangzhou.oss.aliyuncs.com
+DOMAIN-SUFFIX,cn-hangzhou-finance.oss.aliyuncs.com
 DOMAIN-SUFFIX,cn-hangzhou.aliyuncs.com
+DOMAIN-SUFFIX,cn-hangzhou.oss.aliyuncs.com
+DOMAIN-SUFFIX,cn-heyuan.oss.aliyuncs.com
+DOMAIN-SUFFIX,cn-huhehaote.oss.aliyuncs.com
+DOMAIN-SUFFIX,cn-north-2-gov-1.oss.aliyuncs.com
+DOMAIN-SUFFIX,cn-qingdao.oss.aliyuncs.com
+DOMAIN-SUFFIX,cn-shanghai-finance.oss.aliyuncs.com
 DOMAIN-SUFFIX,cn-shanghai.aliyuncs.com
+DOMAIN-SUFFIX,cn-shanghai.oss.aliyuncs.com
+DOMAIN-SUFFIX,cn-shenzhen-finance.oss.aliyuncs.com
+DOMAIN-SUFFIX,cn-shenzhen.oss.aliyuncs.com
+DOMAIN-SUFFIX,cn-wulanchabu.oss.aliyuncs.com
+DOMAIN-SUFFIX,cn-zhangjiakou.oss.aliyuncs.com
 DOMAIN-SUFFIX,cueme.cn
 DOMAIN-SUFFIX,damai.cn
 DOMAIN-SUFFIX,danniao.com
@@ -246,19 +268,50 @@ DOMAIN-SUFFIX,newstjk.com
 DOMAIN-SUFFIX,nic.xin
 DOMAIN-SUFFIX,npmmirror.com
 DOMAIN-SUFFIX,open-uc.cn
+DOMAIN-SUFFIX,oss-cn-beijing-finance-1-internal.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-beijing-finance-1-pub-internal.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-beijing-finance-1-pub.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-beijing-internal.aliyuncs.com
 DOMAIN-SUFFIX,oss-cn-beijing.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-chengdu-internal.aliyuncs.com
 DOMAIN-SUFFIX,oss-cn-chengdu.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-guangzhou-internal.aliyuncs.com
 DOMAIN-SUFFIX,oss-cn-guangzhou.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-hangzhou-internal.aliyuncs.com
 DOMAIN-SUFFIX,oss-cn-hangzhou.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-heyuan-internal.aliyuncs.com
 DOMAIN-SUFFIX,oss-cn-heyuan.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-huhehaote-internal.aliyuncs.com
 DOMAIN-SUFFIX,oss-cn-huhehaote.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-hzfinance-internal.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-hzfinance.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-hzjbp-a-internal.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-hzjbp-b-internal.aliyuncs.com
 DOMAIN-SUFFIX,oss-cn-nanjing.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-north-2-gov-1-internal.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-north-2-gov-1.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-qingdao-internal.aliyuncs.com
 DOMAIN-SUFFIX,oss-cn-qingdao.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-shanghai-finance-1-internal.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-shanghai-finance-1-pub-internal.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-shanghai-finance-1-pub.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-shanghai-internal.aliyuncs.com
 DOMAIN-SUFFIX,oss-cn-shanghai.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-shenzhen-finance-1-internal.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-shenzhen-internal.aliyuncs.com
 DOMAIN-SUFFIX,oss-cn-shenzhen.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-szfinance-internal.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-szfinance.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-wuhan-lr-internal.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-wuhan-lr.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-wulanchabu-internal.aliyuncs.com
 DOMAIN-SUFFIX,oss-cn-wulanchabu.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-zhangjiakou-internal.aliyuncs.com
 DOMAIN-SUFFIX,oss-cn-zhangjiakou.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-zhongwei-internal.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-zhongwei.aliyuncs.com
 DOMAIN-SUFFIX,oss-enet.aliyuncs.com
+DOMAIN-SUFFIX,oss-rg-china-mainland.aliyuncs.com
 DOMAIN-SUFFIX,pailitao.com
 DOMAIN-SUFFIX,philanthropy.xin
 DOMAIN-SUFFIX,phpwind.com

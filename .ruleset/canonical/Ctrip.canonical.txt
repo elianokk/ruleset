@@ -1,3 +1,5 @@
+DOMAIN,webresource.tripcdn.com
+DOMAIN,www.hhtravel.com.tw
 DOMAIN-SUFFIX,c-ctrip.com
 DOMAIN-SUFFIX,colinker.com
 DOMAIN-SUFFIX,ctrip.cn

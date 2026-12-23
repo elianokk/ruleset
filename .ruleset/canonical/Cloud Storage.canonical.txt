@@ -1,5 +1,6 @@
 DOMAIN,dropbox.zendesk.com
 DOMAIN,paper-attachments.s3.amazonaws.com
+DOMAIN,www.seafile.com
 DOMAIN-SUFFIX,1024terabox.com
 DOMAIN-SUFFIX,1drv.com
 DOMAIN-SUFFIX,1drv.ms

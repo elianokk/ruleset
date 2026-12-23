@@ -1,11 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 113
+# Updated: 2026/12/23
+# Rule Count: 114
 
 domain_set:
   - 4pda.to
   - bbs.boingboing.net
+  - bbs.deepin.org
   - www.quora.com.cdn.cloudflare.net
 
 domain_suffix_set:

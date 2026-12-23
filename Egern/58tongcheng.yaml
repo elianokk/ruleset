@@ -1,7 +1,16 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 47
+# Updated: 2026/12/23
+# Rule Count: 54
+
+domain_set:
+  - bj.58supin.com
+  - ddimg.net
+  - gongsi.58supin.com
+  - gz.58supin.com
+  - i.ddimg.net
+  - m.58supin.com
+  - www.58supin.com
 
 domain_suffix_set:
   - 58.com

@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 6
+
+host,bd.cnnic.cn,direct
+host,cnnic.cn,direct
+host,ipwhois.cnnic.cn,direct
+host,webwhois.cnnic.cn,direct
+host,www.cnnic.cn,direct
+host,www.cnnic.net.cn,direct

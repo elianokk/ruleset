@@ -1,8 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 10
+# Updated: 2026/12/23
+# Rule Count: 29
 
+host-suffix,iovip-cn-east-2.qiniuio.com,direct
+host-suffix,iovip-z0.qiniuio.com,direct
+host-suffix,iovip-z1.qiniuio.com,direct
+host-suffix,iovip-z2.qiniuio.com,direct
 host-suffix,qbox.me,direct
 host-suffix,qiniu.com,direct
 host-suffix,qiniucdn.com,direct
@@ -11,5 +15,20 @@ host-suffix,qiniudns.com,direct
 host-suffix,qiniup.com,direct
 host-suffix,qnsdk.com,direct
 host-suffix,qnssl.com,direct
+host-suffix,rs-cn-east-2.qiniuapi.com,direct
+host-suffix,rs-z0.qiniuapi.com,direct
+host-suffix,rs-z1.qiniuapi.com,direct
+host-suffix,rs-z2.qiniuapi.com,direct
+host-suffix,rsf-cn-east-2.qiniuapi.com,direct
+host-suffix,rsf-z0.qiniuapi.com,direct
+host-suffix,rsf-z1.qiniuapi.com,direct
+host-suffix,rsf-z2.qiniuapi.com,direct
+host-suffix,s3.cn-east-1.qiniucs.com,direct
+host-suffix,s3.cn-east-2.qiniucs.com,direct
+host-suffix,s3.cn-north-1.qiniucs.com,direct
+host-suffix,s3.cn-south-1.qiniucs.com,direct
 host-suffix,staticfile.net,direct
-host-suffix,staticfile.org,direct
+host-suffix,up-cn-east-2.qiniup.com,direct
+host-suffix,up-z0.qiniup.com,direct
+host-suffix,up-z1.qiniup.com,direct
+host-suffix,up-z2.qiniup.com,direct

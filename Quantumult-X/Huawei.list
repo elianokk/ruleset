@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 298
+# Updated: 2026/12/23
+# Rule Count: 320
 
 host-suffix,26r9y.cn,direct
 host-suffix,2gkjr.cn,direct
@@ -279,6 +279,28 @@ host-suffix,myhwclouds.com.cn,direct
 host-suffix,myhwclouds.net,direct
 host-suffix,ns95c.cn,direct
 host-suffix,o7mu8.cn,direct
+host-suffix,obs-private.cn-east-3.myhuaweicloud.com,direct
+host-suffix,obs-private.cn-north-4.myhuaweicloud.com,direct
+host-suffix,obs.cn-east-2.myhuaweicloud.com,direct
+host-suffix,obs.cn-east-3.myhuaweicloud.com,direct
+host-suffix,obs.cn-east-4.myhuaweicloud.com,direct
+host-suffix,obs.cn-east-5.myhuaweicloud.com,direct
+host-suffix,obs.cn-north-1.myhuaweicloud.com,direct
+host-suffix,obs.cn-north-12.myhuaweicloud.com,direct
+host-suffix,obs.cn-north-4.myhuaweicloud.com,direct
+host-suffix,obs.cn-north-9.myhuaweicloud.com,direct
+host-suffix,obs.cn-south-1.myhuaweicloud.com,direct
+host-suffix,obs.cn-south-2.myhuaweicloud.com,direct
+host-suffix,obs.cn-south-4.myhuaweicloud.com,direct
+host-suffix,obs.cn-southwest-2.myhuaweicloud.com,direct
+host-suffix,obs.dualstack.cn-east-3.myhuaweicloud.com,direct
+host-suffix,obs.dualstack.cn-east-4.myhuaweicloud.com,direct
+host-suffix,obs.dualstack.cn-east-5.myhuaweicloud.com,direct
+host-suffix,obs.dualstack.cn-north-12.myhuaweicloud.com,direct
+host-suffix,obs.dualstack.cn-north-4.myhuaweicloud.com,direct
+host-suffix,obs.dualstack.cn-north-9.myhuaweicloud.com,direct
+host-suffix,obs.dualstack.cn-south-1.myhuaweicloud.com,direct
+host-suffix,obs.dualstack.cn-southwest-2.myhuaweicloud.com,direct
 host-suffix,owsgo.com,direct
 host-suffix,pagescube.cn,direct
 host-suffix,pagescube.com,direct

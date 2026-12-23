@@ -2,6 +2,11 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "api.bilibili.co",
+        "manager.bilibili.co",
+        "wsdownload.hdslb.net"
+      ],
       "domain_suffix": [
         "acg.tv",
         "acgvideo.com",

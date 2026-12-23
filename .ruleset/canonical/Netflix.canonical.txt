@@ -1,3 +1,4 @@
+DOMAIN,partnerhelp.netflixstudios.com
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,netflix.ca
 DOMAIN-SUFFIX,netflix.com

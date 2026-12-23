@@ -1,7 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 2
+# Updated: 2026/12/23
+# Rule Count: 4
+
+domain_set:
+  - www.qingxuetang.com
+  - xima.tv
 
 domain_suffix_set:
   - ximalaya.com

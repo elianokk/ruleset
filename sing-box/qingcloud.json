@@ -4,10 +4,23 @@
     {
       "domain_suffix": [
         "frontwize.com",
+        "gd2.qingstor.com",
+        "gd2.qsstor.com",
+        "pek3a.qingstor.com",
+        "pek3a.qsstor.com",
+        "pek3b.qingstor.com",
+        "pek3b.qsstor.com",
         "qingcache.com",
         "qingcloud.com",
         "qingstor.com",
         "routewize.com",
+        "s3.gd2.qingstor.com",
+        "s3.pek3a.qingstor.com",
+        "s3.pek3a.qsstor.com",
+        "s3.pek3b.qingstor.com",
+        "s3.pek3b.qsstor.com",
+        "sh1a.qingstor.com",
+        "sh1a.qsstor.com",
         "yunify.com"
       ]
     }

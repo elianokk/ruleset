@@ -1,8 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 11
+# Updated: 2026/12/23
+# Rule Count: 15
 
+host,iflynote.com,direct
+host,www.ciqujia.cn,direct
+host,www.iflydocs.com,direct
+host,www.xfyousheng.com,direct
 host-suffix,changyan.com,direct
 host-suffix,ets100.com,direct
 host-suffix,iflyink.com,direct

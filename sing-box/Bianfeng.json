@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "gameabc.com",
+        "home.bianfeng.com",
+        "www.bianfeng.com",
+        "www.sweetystory.com"
+      ]
+    }
+  ]
+}

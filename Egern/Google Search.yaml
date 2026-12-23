@@ -1,7 +1,8 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 1
+# Updated: 2026/12/23
+# Rule Count: 2
 
 domain_set:
   - www.google.com
+  - www.google.com.hk

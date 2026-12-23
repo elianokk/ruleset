@@ -1,0 +1,17 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 11
+
+domain_set:
+  - china.caixin.com
+  - companies.caixin.com
+  - corp.caixin.com
+  - cxdata.caixin.com
+  - economy.caixin.com
+  - finance.caixin.com
+  - mobile.caixin.com
+  - stock.caixin.com
+  - weekly.caixin.com
+  - www.caing.com
+  - www.caixin.com

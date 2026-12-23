@@ -2,6 +2,17 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "console.cucloud.cn",
+        "market.cucloud.cn",
+        "support.cucloud.cn",
+        "u.10010.cn",
+        "www.chinaunicom.com.hk",
+        "www.chinaunicombidding.cn",
+        "www.chinaunicomglobal.com",
+        "www.cucloud.cn",
+        "www.cuecp.cn"
+      ],
       "domain_suffix": [
         "10010.com",
         "10010.com.cn",
@@ -12,6 +23,14 @@
         "chinaunicom.com",
         "chinaunicom.com.cn",
         "mychinaunicom.com",
+        "obs-gzgy2-internal.cucloud.cn",
+        "obs-gzgy2.cucloud.cn",
+        "obs-helf-internal.cucloud.cn",
+        "obs-helf.cucloud.cn",
+        "obs-helf9-internal.cucloud.cn",
+        "obs-helf9.cucloud.cn",
+        "obs-nmhhht2-internal.cucloud.cn",
+        "obs-nmhhht2.cucloud.cn",
         "smartont.net",
         "unicom",
         "unicompayment.com",

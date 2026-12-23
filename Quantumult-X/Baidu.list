@@ -1,8 +1,19 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 87
+# Updated: 2026/12/23
+# Rule Count: 111
 
+host,bce-doc-on.cdn.bcebos.com,direct
+host,dumall.com,direct
+host,m.suike.cn,direct
+host,ndstatic.cdn.bcebos.com,direct
+host,paddlepaddle.org.cn,direct
+host,ppstream.com,direct
+host,psstatic.cdn.bcebos.com,direct
+host,sts.bj.baidubce.com,direct
+host,suike.cn,direct
+host,www.dumall.com,direct
+host,www.paddlepaddle.org.cn,direct
 host-suffix,71.am,direct
 host-suffix,71edge.com,direct
 host-suffix,91.com,direct
@@ -30,6 +41,7 @@ host-suffix,bce-cdn.cn,direct
 host-suffix,bce-cdn.com,direct
 host-suffix,bce-cdn.net,direct
 host-suffix,bcelive.com,direct
+host-suffix,bd.bcebos.com,direct
 host-suffix,bdcloudapi.com,direct
 host-suffix,bdimg.com,direct
 host-suffix,bdstatic.com,direct
@@ -40,6 +52,8 @@ host-suffix,bdycdn.net,direct
 host-suffix,bdydns.cn,direct
 host-suffix,bdydns.com,direct
 host-suffix,bdydns.net,direct
+host-suffix,bj.bcebos.com,direct
+host-suffix,cd.bcebos.com,direct
 host-suffix,chuanke.com,direct
 host-suffix,combofin.com,direct
 host-suffix,dlnel.com,direct
@@ -63,6 +77,9 @@ host-suffix,dxmlcfintech.com,direct
 host-suffix,dxmpay.com,direct
 host-suffix,dxmstatic.com,direct
 host-suffix,dxmyqh.com,direct
+host-suffix,fsh.bcebos.com,direct
+host-suffix,fwh.bcebos.com,direct
+host-suffix,gz.bcebos.com,direct
 host-suffix,hao123.com,direct
 host-suffix,hao123img.com,direct
 host-suffix,hao222.com,direct
@@ -83,10 +100,17 @@ host-suffix,qiyi.com,direct
 host-suffix,qiyipic.com,direct
 host-suffix,quyaoya.com,direct
 host-suffix,qy.net,direct
+host-suffix,s3.bd.bcebos.com,direct
+host-suffix,s3.bj.bcebos.com,direct
+host-suffix,s3.fwh.bcebos.com,direct
+host-suffix,s3.gz.bcebos.com,direct
+host-suffix,s3.su.bcebos.com,direct
 host-suffix,shifen.com,direct
 host-suffix,smartapps.cn,direct
+host-suffix,su.bcebos.com,direct
 host-suffix,tieba.com,direct
 host-suffix,tiebaimg.com,direct
 host-suffix,xianfae.com,direct
 host-suffix,xiaodutv.com,direct
 host-suffix,yoojia.com,direct
+host-suffix,yq.bcebos.com,direct

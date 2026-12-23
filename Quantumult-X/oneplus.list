@@ -1,8 +1,33 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 6
+# Updated: 2026/12/23
+# Rule Count: 31
 
+host,account.oneplus.com,direct
+host,accountapi-cn.oneplus.com,direct
+host,accounts.oneplus.com,direct
+host,bbs.oneplus.com,direct
+host,career.oneplus.com,direct
+host,ccp-eu.oneplus.com,proxy
+host,ccp-in.oneplus.com,proxy
+host,chat-in.oneplus.com,proxy
+host,cloud.oneplus.com,direct
+host,id.oneplus.com,direct
+host,lock.oneplus.com,direct
+host,memberapi-cn.oneplus.com,direct
+host,memberapi-eu.oneplus.com,proxy
+host,memberapi-na.oneplus.com,proxy
+host,membershipapi-eu.oneplus.com,proxy
+host,membershipapi-na.oneplus.com,proxy
+host,my.oneplus.com,direct
+host,opsiteapi-cn.oneplus.com,direct
+host,reviewcnapi.oneplus.com,direct
+host,security.oneplus.com,direct
+host,service.oneplus.com,direct
+host,statics.oneplus.com,direct
+host,store.oneplus.com,direct
+host,storeapi-cn.oneplus.com,direct
+host,www.oneplus.com,direct
 host-suffix,h2os.com,direct
 host-suffix,oneplus.cn,direct
 host-suffix,oneplus.net,direct

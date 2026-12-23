@@ -2,6 +2,14 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "didi-food.com",
+        "didiapp.net.cn",
+        "didimobility.co.jp",
+        "didimobility.com",
+        "www.didi-food.com",
+        "www.didimobility.com"
+      ],
       "domain_suffix": [
         "didi.cn",
         "didialift.com",

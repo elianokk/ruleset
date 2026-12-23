@@ -3,6 +3,8 @@
   "rules": [
     {
       "domain": [
+        "account.alibabacloud.com",
+        "home.console.alibabacloud.com",
         "www.alibabacloud.com"
       ],
       "domain_suffix": [

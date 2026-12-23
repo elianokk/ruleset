@@ -2,6 +2,12 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "ludosuperstar.com",
+        "ludoworld.cn",
+        "sgrastudio.com",
+        "www.wegamedesign.com"
+      ],
       "domain_suffix": [
         "17roco.com",
         "anticheatexpert.com",

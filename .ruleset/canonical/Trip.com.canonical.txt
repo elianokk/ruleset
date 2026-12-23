@@ -9,6 +9,7 @@ DOMAIN,es.trip.com
 DOMAIN,fi.trip.com
 DOMAIN,fr.trip.com
 DOMAIN,gr.trip.com
+DOMAIN,group.trip.com
 DOMAIN,hk.trip.com
 DOMAIN,id.trip.com
 DOMAIN,in.trip.com

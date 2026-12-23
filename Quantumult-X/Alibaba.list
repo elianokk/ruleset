@@ -1,12 +1,19 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 334
+# Updated: 2026/12/23
+# Rule Count: 387
 
 host,account-cn.alibabacloud.com,direct
 host,api.alibabacloud.com,direct
 host,cn.alibabacloud.com,direct
+host,fusion.design,direct
+host,openapi.alipaydev.com,direct
+host,openplatform-portal.dg-work.cn,direct
+host,short.dg-work.cn,direct
 host,status.alibabacloud.com,direct
+host,wanwang.com,direct
+host,www.net.cn,direct
+host,www.yitao.com,direct
 host-suffix,11222.cn,direct
 host-suffix,1688.com,direct
 host-suffix,25pp.com,direct
@@ -123,10 +130,25 @@ host-suffix,cdngslb.com,direct
 host-suffix,cheng.xin,direct
 host-suffix,cloudeagle.cn,direct
 host-suffix,cn-beijing.aliyuncs.com,direct
+host-suffix,cn-beijing.oss.aliyuncs.com,direct
 host-suffix,cn-chengdu.aliyuncs.com,direct
+host-suffix,cn-chengdu.oss.aliyuncs.com,direct
 host-suffix,cn-guangzhou.aliyuncs.com,direct
+host-suffix,cn-guangzhou.oss.aliyuncs.com,direct
+host-suffix,cn-hangzhou-finance.oss.aliyuncs.com,direct
 host-suffix,cn-hangzhou.aliyuncs.com,direct
+host-suffix,cn-hangzhou.oss.aliyuncs.com,direct
+host-suffix,cn-heyuan.oss.aliyuncs.com,direct
+host-suffix,cn-huhehaote.oss.aliyuncs.com,direct
+host-suffix,cn-north-2-gov-1.oss.aliyuncs.com,direct
+host-suffix,cn-qingdao.oss.aliyuncs.com,direct
+host-suffix,cn-shanghai-finance.oss.aliyuncs.com,direct
 host-suffix,cn-shanghai.aliyuncs.com,direct
+host-suffix,cn-shanghai.oss.aliyuncs.com,direct
+host-suffix,cn-shenzhen-finance.oss.aliyuncs.com,direct
+host-suffix,cn-shenzhen.oss.aliyuncs.com,direct
+host-suffix,cn-wulanchabu.oss.aliyuncs.com,direct
+host-suffix,cn-zhangjiakou.oss.aliyuncs.com,direct
 host-suffix,cueme.cn,direct
 host-suffix,damai.cn,direct
 host-suffix,danniao.com,direct
@@ -246,19 +268,50 @@ host-suffix,newstjk.com,direct
 host-suffix,nic.xin,direct
 host-suffix,npmmirror.com,direct
 host-suffix,open-uc.cn,direct
+host-suffix,oss-cn-beijing-finance-1-internal.aliyuncs.com,direct
+host-suffix,oss-cn-beijing-finance-1-pub-internal.aliyuncs.com,direct
+host-suffix,oss-cn-beijing-finance-1-pub.aliyuncs.com,direct
+host-suffix,oss-cn-beijing-internal.aliyuncs.com,direct
 host-suffix,oss-cn-beijing.aliyuncs.com,direct
+host-suffix,oss-cn-chengdu-internal.aliyuncs.com,direct
 host-suffix,oss-cn-chengdu.aliyuncs.com,direct
+host-suffix,oss-cn-guangzhou-internal.aliyuncs.com,direct
 host-suffix,oss-cn-guangzhou.aliyuncs.com,direct
+host-suffix,oss-cn-hangzhou-internal.aliyuncs.com,direct
 host-suffix,oss-cn-hangzhou.aliyuncs.com,direct
+host-suffix,oss-cn-heyuan-internal.aliyuncs.com,direct
 host-suffix,oss-cn-heyuan.aliyuncs.com,direct
+host-suffix,oss-cn-huhehaote-internal.aliyuncs.com,direct
 host-suffix,oss-cn-huhehaote.aliyuncs.com,direct
+host-suffix,oss-cn-hzfinance-internal.aliyuncs.com,direct
+host-suffix,oss-cn-hzfinance.aliyuncs.com,direct
+host-suffix,oss-cn-hzjbp-a-internal.aliyuncs.com,direct
+host-suffix,oss-cn-hzjbp-b-internal.aliyuncs.com,direct
 host-suffix,oss-cn-nanjing.aliyuncs.com,direct
+host-suffix,oss-cn-north-2-gov-1-internal.aliyuncs.com,direct
+host-suffix,oss-cn-north-2-gov-1.aliyuncs.com,direct
+host-suffix,oss-cn-qingdao-internal.aliyuncs.com,direct
 host-suffix,oss-cn-qingdao.aliyuncs.com,direct
+host-suffix,oss-cn-shanghai-finance-1-internal.aliyuncs.com,direct
+host-suffix,oss-cn-shanghai-finance-1-pub-internal.aliyuncs.com,direct
+host-suffix,oss-cn-shanghai-finance-1-pub.aliyuncs.com,direct
+host-suffix,oss-cn-shanghai-internal.aliyuncs.com,direct
 host-suffix,oss-cn-shanghai.aliyuncs.com,direct
+host-suffix,oss-cn-shenzhen-finance-1-internal.aliyuncs.com,direct
+host-suffix,oss-cn-shenzhen-internal.aliyuncs.com,direct
 host-suffix,oss-cn-shenzhen.aliyuncs.com,direct
+host-suffix,oss-cn-szfinance-internal.aliyuncs.com,direct
+host-suffix,oss-cn-szfinance.aliyuncs.com,direct
+host-suffix,oss-cn-wuhan-lr-internal.aliyuncs.com,direct
+host-suffix,oss-cn-wuhan-lr.aliyuncs.com,direct
+host-suffix,oss-cn-wulanchabu-internal.aliyuncs.com,direct
 host-suffix,oss-cn-wulanchabu.aliyuncs.com,direct
+host-suffix,oss-cn-zhangjiakou-internal.aliyuncs.com,direct
 host-suffix,oss-cn-zhangjiakou.aliyuncs.com,direct
+host-suffix,oss-cn-zhongwei-internal.aliyuncs.com,direct
+host-suffix,oss-cn-zhongwei.aliyuncs.com,direct
 host-suffix,oss-enet.aliyuncs.com,direct
+host-suffix,oss-rg-china-mainland.aliyuncs.com,direct
 host-suffix,pailitao.com,direct
 host-suffix,philanthropy.xin,direct
 host-suffix,phpwind.com,direct

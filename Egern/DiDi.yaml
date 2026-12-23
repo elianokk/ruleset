@@ -1,7 +1,15 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/19
-# Rule Count: 9
+# Updated: 2026/12/23
+# Rule Count: 15
+
+domain_set:
+  - didi-food.com
+  - didiapp.net.cn
+  - didimobility.co.jp
+  - didimobility.com
+  - www.didi-food.com
+  - www.didimobility.com
 
 domain_suffix_set:
   - didi.cn

@@ -1,8 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 49
+# Updated: 2026/12/23
+# Rule Count: 52
 
+DOMAIN,api.bilibili.co
+DOMAIN,manager.bilibili.co
+DOMAIN,wsdownload.hdslb.net
 DOMAIN-SUFFIX,acg.tv
 DOMAIN-SUFFIX,acgvideo.com
 DOMAIN-SUFFIX,animetamashi.cn

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 289
+# Updated: 2026/12/23
+# Rule Count: 282
 
 host,cm.bilibili.com,reject
 host,data.bilibili.com,reject
@@ -194,17 +194,14 @@ host-keyword,-p2p.pull.yximgs.com,reject
 host-keyword,bsccdn,reject
 host-keyword,cdnbye,reject
 host-keyword,cdnnodedns,reject
-host-keyword,hcdn,reject
 host-keyword,hongboluo,reject
 host-keyword,ksapisrv,reject
 host-keyword,kuiniuca,reject
 host-keyword,lf3-p2p,reject
 host-keyword,m-p2p,reject
-host-keyword,mcdn,reject
 host-keyword,mountaintoys,reject
 host-keyword,ndcimgs,reject
 host-keyword,nexusedgeio,reject
-host-keyword,onething,reject
 host-keyword,oppass,reject
 host-keyword,p2cdn,reject
 host-keyword,p2p-log,reject
@@ -216,13 +213,11 @@ host-keyword,p2plog,reject
 host-keyword,p2ptun,reject
 host-keyword,p2pupdate,reject
 host-keyword,p2pupgrade,reject
-host-keyword,pcdn,reject
 host-keyword,peercdn,reject
 host-keyword,pkoplink,reject
 host-keyword,ppio,reject
 host-keyword,qjsalia,reject
 host-keyword,smogfly,reject
-host-keyword,smtcdns,reject
 host-keyword,szbdyd,reject
 host-keyword,tianwenca,reject
 host-keyword,uhabo,reject
@@ -230,9 +225,7 @@ host-keyword,v-p2p,reject
 host-keyword,willcdn,reject
 host-keyword,wuchucloud,reject
 host-keyword,wuchuyun,reject
-host-keyword,wxlivecdn,reject
 host-keyword,xxpkg,reject
-host-keyword,xycdn,reject
 host-keyword,xyp2p,reject
 host-keyword,xyydedge,reject
 host-keyword,xyydnode,reject

@@ -617,31 +617,31 @@
   "comparisons": {
     "CHINA": {
       "upstream": "CN",
-      "local_records": 48081,
+      "local_records": 48608,
       "upstream_records": 108121,
-      "upstream_only": 94797,
+      "upstream_only": 94820,
       "upstream_decisions": {
         "already_in_ads": 71,
-        "review_only": 94548,
+        "review_only": 94571,
         "review_region_conflict": 178
       },
-      "local_only": 19109,
+      "local_only": 19113,
       "local_decisions": {
-        "retain_local": 19109
+        "retain_local": 19113
       }
     },
     "ADS": {
       "upstream": "CATEGORY-ADS-ALL",
-      "local_records": 4526,
+      "local_records": 4498,
       "upstream_records": 217932,
-      "upstream_only": 217467,
+      "upstream_only": 217480,
       "upstream_decisions": {
-        "review_direct_conflict": 891,
-        "review_only": 216576
+        "review_direct_conflict": 883,
+        "review_only": 216597
       },
-      "local_only": 678,
+      "local_only": 663,
       "local_decisions": {
-        "retain_local": 678
+        "retain_local": 663
       }
     },
     "AI-INTL": {
@@ -660,12 +660,12 @@
     },
     "GOOGLE": {
       "upstream": "GOOGLE",
-      "local_records": 818,
+      "local_records": 819,
       "upstream_records": 970,
       "upstream_only": 79,
       "upstream_decisions": {
-        "already_in_ads": 70,
-        "review_only": 9
+        "already_in_ads": 64,
+        "review_only": 15
       },
       "local_only": 0,
       "local_decisions": {}
@@ -689,8 +689,8 @@
       "upstream_records": 240,
       "upstream_only": 6,
       "upstream_decisions": {
-        "already_in_ads": 2,
-        "review_only": 4
+        "already_in_ads": 1,
+        "review_only": 5
       },
       "local_only": 9,
       "local_decisions": {
@@ -1334,8 +1334,8 @@
       "cn": 1
     },
     "ADS": {
-      "!cn": 3,
-      "ads": 744,
+      "!cn": 2,
+      "ads": 731,
       "telemetry": 198
     },
     "AI-INTL": {
@@ -1420,8 +1420,8 @@
       "cn": 2
     },
     "CATEGORY-ADS-ALL": {
-      "!cn": 3,
-      "ads": 744,
+      "!cn": 2,
+      "ads": 731,
       "telemetry": 198
     },
     "CATEGORY-AI-!CN": {
@@ -1434,12 +1434,12 @@
       "cn": 7
     },
     "CHINA": {
-      "ads": 421,
+      "ads": 415,
       "cn": 76,
       "telemetry": 114
     },
     "CHINA-NATIVE": {
-      "ads": 415,
+      "ads": 409,
       "cn": 27,
       "telemetry": 113
     },
@@ -1453,7 +1453,7 @@
       "cn": 18
     },
     "CN": {
-      "ads": 421,
+      "ads": 415,
       "cn": 76,
       "telemetry": 114
     },
@@ -1779,5 +1779,5 @@
     }
   },
   "details": "geosite-differences.tsv.gz",
-  "tsv_sha256": "d0ab474fce89121bb228aec2a8182205fb881454d5644e8e4f39d9da63f91e17"
+  "tsv_sha256": "496880c4f711d2b070b18a1809bb330240f521f5c28bd3b59a7ec317a0cf0e5b"
 }

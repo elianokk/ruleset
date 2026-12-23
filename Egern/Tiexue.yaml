@@ -1,0 +1,7 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 1
+
+domain_set:
+  - tiexue.net

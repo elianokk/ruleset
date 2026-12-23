@@ -1,13 +1,15 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 1385
+# Updated: 2026/12/23
+# Rule Count: 1387
 
 domain_set:
   - lemonadefi.app.link
   - standchartbank.sc.omtrdc.net
   - standchartbank.tt.omtrdc.net
   - venmo.s3.amazonaws.com
+  - www.metatrader4.com
+  - www.metatrader5.com
 
 domain_suffix_set:
   - 114bank.co.jp

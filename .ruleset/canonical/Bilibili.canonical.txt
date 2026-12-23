@@ -1,3 +1,6 @@
+DOMAIN,api.bilibili.co
+DOMAIN,manager.bilibili.co
+DOMAIN,wsdownload.hdslb.net
 DOMAIN-SUFFIX,acg.tv
 DOMAIN-SUFFIX,acgvideo.com
 DOMAIN-SUFFIX,animetamashi.cn

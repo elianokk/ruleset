@@ -1,3 +1,12 @@
+DOMAIN,console.cucloud.cn
+DOMAIN,market.cucloud.cn
+DOMAIN,support.cucloud.cn
+DOMAIN,u.10010.cn
+DOMAIN,www.chinaunicom.com.hk
+DOMAIN,www.chinaunicombidding.cn
+DOMAIN,www.chinaunicomglobal.com
+DOMAIN,www.cucloud.cn
+DOMAIN,www.cuecp.cn
 DOMAIN-SUFFIX,10010.com
 DOMAIN-SUFFIX,10010.com.cn
 DOMAIN-SUFFIX,10155.com
@@ -7,6 +16,14 @@ DOMAIN-SUFFIX,chinaunicom.cn
 DOMAIN-SUFFIX,chinaunicom.com
 DOMAIN-SUFFIX,chinaunicom.com.cn
 DOMAIN-SUFFIX,mychinaunicom.com
+DOMAIN-SUFFIX,obs-gzgy2-internal.cucloud.cn
+DOMAIN-SUFFIX,obs-gzgy2.cucloud.cn
+DOMAIN-SUFFIX,obs-helf-internal.cucloud.cn
+DOMAIN-SUFFIX,obs-helf.cucloud.cn
+DOMAIN-SUFFIX,obs-helf9-internal.cucloud.cn
+DOMAIN-SUFFIX,obs-helf9.cucloud.cn
+DOMAIN-SUFFIX,obs-nmhhht2-internal.cucloud.cn
+DOMAIN-SUFFIX,obs-nmhhht2.cucloud.cn
 DOMAIN-SUFFIX,smartont.net
 DOMAIN-SUFFIX,unicom
 DOMAIN-SUFFIX,unicompayment.com

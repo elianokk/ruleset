@@ -1,8 +1,14 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 106
+# Updated: 2026/12/23
+# Rule Count: 112
 
+DOMAIN,3600.com
+DOMAIN,m.3600.com
+DOMAIN,www.3600.com
+DOMAIN,www.360panyun.com
+DOMAIN,www.360panyun.net
+DOMAIN,www.yunpan.com
 DOMAIN-SUFFIX,360-api.cn
 DOMAIN-SUFFIX,360-g.cn
 DOMAIN-SUFFIX,360-g.net

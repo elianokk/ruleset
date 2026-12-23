@@ -1,7 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 2
+# Updated: 2026/12/23
+# Rule Count: 4
 
+DOMAIN,www.qingxuetang.com
+DOMAIN,xima.tv
 DOMAIN-SUFFIX,ximalaya.com
 DOMAIN-SUFFIX,xmcdn.com

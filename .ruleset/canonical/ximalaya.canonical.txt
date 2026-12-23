@@ -1,2 +1,4 @@
+DOMAIN,www.qingxuetang.com
+DOMAIN,xima.tv
 DOMAIN-SUFFIX,ximalaya.com
 DOMAIN-SUFFIX,xmcdn.com

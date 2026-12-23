@@ -2,6 +2,19 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "bce-doc-on.cdn.bcebos.com",
+        "dumall.com",
+        "m.suike.cn",
+        "ndstatic.cdn.bcebos.com",
+        "paddlepaddle.org.cn",
+        "ppstream.com",
+        "psstatic.cdn.bcebos.com",
+        "sts.bj.baidubce.com",
+        "suike.cn",
+        "www.dumall.com",
+        "www.paddlepaddle.org.cn"
+      ],
       "domain_suffix": [
         "71.am",
         "71edge.com",
@@ -30,6 +43,7 @@
         "bce-cdn.com",
         "bce-cdn.net",
         "bcelive.com",
+        "bd.bcebos.com",
         "bdcloudapi.com",
         "bdimg.com",
         "bdstatic.com",
@@ -40,6 +54,8 @@
         "bdydns.cn",
         "bdydns.com",
         "bdydns.net",
+        "bj.bcebos.com",
+        "cd.bcebos.com",
         "chuanke.com",
         "combofin.com",
         "dlnel.com",
@@ -63,6 +79,9 @@
         "dxmpay.com",
         "dxmstatic.com",
         "dxmyqh.com",
+        "fsh.bcebos.com",
+        "fwh.bcebos.com",
+        "gz.bcebos.com",
         "hao123.com",
         "hao123img.com",
         "hao222.com",
@@ -83,13 +102,20 @@
         "qiyipic.com",
         "quyaoya.com",
         "qy.net",
+        "s3.bd.bcebos.com",
+        "s3.bj.bcebos.com",
+        "s3.fwh.bcebos.com",
+        "s3.gz.bcebos.com",
+        "s3.su.bcebos.com",
         "shifen.com",
         "smartapps.cn",
+        "su.bcebos.com",
         "tieba.com",
         "tiebaimg.com",
         "xianfae.com",
         "xiaodutv.com",
-        "yoojia.com"
+        "yoojia.com",
+        "yq.bcebos.com"
       ]
     }
   ]

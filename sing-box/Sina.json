@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "javadoc.applinzi.com"
+      ],
       "domain_suffix": [
         "97973.com",
         "krcom.cn",

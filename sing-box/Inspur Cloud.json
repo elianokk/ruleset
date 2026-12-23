@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "oss.cn-north-3.inspurcloudoss.com",
+        "oss.cn-south-1.inspurcloudoss.com"
+      ]
+    }
+  ]
+}

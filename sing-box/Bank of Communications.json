@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "apply.95559.com.cn",
+        "arcs.95559.com.cn",
+        "bocom-gys.bankcomm.com",
+        "ebank.95559.com.cn",
+        "pbank.95559.com.cn"
+      ]
+    }
+  ]
+}

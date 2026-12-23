@@ -21,6 +21,7 @@ DOMAIN,seller-us.tiktok.com
 DOMAIN,seller-vn.tiktok.com
 DOMAIN,sellerportal.newegg.com
 DOMAIN,shop.tiktok.com
+DOMAIN,www.jd.hk
 DOMAIN,www.newegg.com
 DOMAIN,www.tmall.hk
 DOMAIN-SUFFIX,21centuryaccess.com

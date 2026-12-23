@@ -1,0 +1,7 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 2
+
+host,fes.qyerstatic.com,direct
+host,www.qyer.com,direct

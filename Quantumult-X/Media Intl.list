@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/22
-# Rule Count: 1010
+# Updated: 2026/12/23
+# Rule Count: 1011
 
 host,abematv.akamaized.net,proxy
 host,agb9r0ad.qllfkl.com,proxy
@@ -130,6 +130,7 @@ host,weblivea-hamivideo.cdn.hinet.net,proxy
 host,webvodad-hamivideo.cdn.hinet.net,proxy
 host,wetv.qq.com,proxy
 host,ws.audioscrobbler.com,proxy
+host,www.himalaya.com,proxy
 host,www.pandora.com,proxy
 host,www.tunein.com,proxy
 host,yt3.googleusercontent.com,proxy

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 479
+# Updated: 2026/12/23
+# Rule Count: 482
 
 DOMAIN,ams02.space
 DOMAIN,angle.com.tw
@@ -103,8 +103,11 @@ DOMAIN,t21ipau.nikkei.co.jp
 DOMAIN,tug.org
 DOMAIN,visit.cern
 DOMAIN,wrds-www.wharton.upenn.edu
+DOMAIN,www.aip.org
 DOMAIN,www.cixp.net
+DOMAIN,www.jhu.edu
 DOMAIN,www.latex-project.org
+DOMAIN,www.mpg.de
 DOMAIN-SUFFIX,1lib.cloud
 DOMAIN-SUFFIX,1lib.cz
 DOMAIN-SUFFIX,1lib.domains

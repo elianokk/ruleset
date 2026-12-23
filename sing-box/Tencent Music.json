@@ -2,6 +2,16 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "ows-prod-1253428821.file.myqcloud.com",
+        "prodpublic-1253428821.cos.ap-guangzhou.myqcloud.com",
+        "wesingapp.com",
+        "wma.wavecommittee.com",
+        "wmf.wavecommittee.com",
+        "www.qingxuetang.com",
+        "www.wavecommittee.com",
+        "xima.tv"
+      ],
       "domain_suffix": [
         "97ting.com",
         "fanxingliveshow.com",

@@ -1,7 +1,15 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 106
+# Updated: 2026/12/23
+# Rule Count: 112
+
+domain_set:
+  - 3600.com
+  - m.3600.com
+  - www.3600.com
+  - www.360panyun.com
+  - www.360panyun.net
+  - www.yunpan.com
 
 domain_suffix_set:
   - 360-api.cn

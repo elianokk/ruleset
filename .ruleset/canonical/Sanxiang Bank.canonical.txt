@@ -1,0 +1,4 @@
+DOMAIN,corp.csxbank.com
+DOMAIN,ebank.csxbank.com
+DOMAIN,pj.csxbank.com
+DOMAIN,www.csxbank.com

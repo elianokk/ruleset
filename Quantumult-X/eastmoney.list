@@ -1,8 +1,24 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 7
+# Updated: 2026/12/23
+# Rule Count: 23
 
+host,95021.com,direct
+host,dfcfs.cn,direct
+host,dfcfs.com,direct
+host,dingqibao.cn,direct
+host,dingqibao.com.cn,direct
+host,huoqibao.cn,direct
+host,huoqibao.com,direct
+host,huoqibao.com.cn,direct
+host,jy.xzsec.com,direct
+host,tiantianfunds.cn,direct
+host,www.caifutong.com.cn,direct
+host,www.dfcfs.cn,direct
+host,www.txjhqh.com,direct
+host,www.uufund.cn,direct
+host,www.uufund.com,direct
+host,zhaiba.com,direct
 host-suffix,1234567.com.cn,direct
 host-suffix,18.cn,direct
 host-suffix,18.com.cn,direct

@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 5
+
+host,apply.95559.com.cn,direct
+host,arcs.95559.com.cn,direct
+host,bocom-gys.bankcomm.com,direct
+host,ebank.95559.com.cn,direct
+host,pbank.95559.com.cn,direct

@@ -6,8 +6,8 @@
   "count": 85,
   "sha256": "fb542b09e4c3c01389d8de2ec237187ff1fb305265fd9955ceeaad4abdf5ffc6",
   "upstream_sha256": {
-    "https://endpoints.office.com/endpoints/worldwide?clientrequestid=8b2058b0-d2e6-4544-a586-3ad2c108284c": "07b96d0f92897ea0f52d418c0f9a111183ce4d7bf7a1985b522bc00eb3aa8273"
+    "https://endpoints.office.com/endpoints/worldwide?clientrequestid=8b2058b0-d2e6-4544-a586-3ad2c108284c": "d63de88775d1f5556ea36e8891beef8cd79b27500600849e7d6888f9fb62bf1c"
   },
-  "fetched_at_utc": "2026-12-22T23:54:35.890905+00:00",
+  "fetched_at_utc": "2026-12-23T10:59:10.258077+00:00",
   "mode": "fresh"
 }

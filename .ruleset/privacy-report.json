@@ -13,7 +13,7 @@
   "domain_rules": 1615,
   "empty_rulesets": [],
   "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
-  "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
+  "deduplication": "protect verified hosts, then exclude remaining direct matches using every matcher",
   "broad_match_examples": [],
   "business_exemptions": [
     {
@@ -22,7 +22,7 @@
       "protected_domains": [
         "analytics.tiktok.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "service protection takes precedence over this blocker"
     },
     {
       "kind": "DOMAIN",
@@ -30,7 +30,7 @@
       "protected_domains": [
         "www.google-analytics.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "service protection takes precedence over this blocker"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -38,7 +38,7 @@
       "protected_domains": [
         "analytics.tiktok.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "service protection takes precedence over this blocker"
     },
     {
       "kind": "DOMAIN-SUFFIX",
@@ -46,7 +46,7 @@
       "protected_domains": [
         "www.google-analytics.com"
       ],
-      "reason": "business exception wins; broad matches cannot encode a hole"
+      "reason": "service protection takes precedence over this blocker"
     }
   ],
   "client_coverage": {

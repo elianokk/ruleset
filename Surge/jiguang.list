@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 18
+# Updated: 2026/12/23
+# Rule Count: 17
 
 DOMAIN-SUFFIX,42r.cn
 DOMAIN-SUFFIX,5566ua.com
@@ -9,7 +9,6 @@ DOMAIN-SUFFIX,aurorapush.cn
 DOMAIN-SUFFIX,e0n.cn
 DOMAIN-SUFFIX,easytomessage.com
 DOMAIN-SUFFIX,japps.cn
-DOMAIN-SUFFIX,jchat.io
 DOMAIN-SUFFIX,jiguang.cn
 DOMAIN-SUFFIX,jmlk.co
 DOMAIN-SUFFIX,jpush.cn

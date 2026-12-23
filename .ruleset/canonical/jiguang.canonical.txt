@@ -4,7 +4,6 @@ DOMAIN-SUFFIX,aurorapush.cn
 DOMAIN-SUFFIX,e0n.cn
 DOMAIN-SUFFIX,easytomessage.com
 DOMAIN-SUFFIX,japps.cn
-DOMAIN-SUFFIX,jchat.io
 DOMAIN-SUFFIX,jiguang.cn
 DOMAIN-SUFFIX,jmlk.co
 DOMAIN-SUFFIX,jpush.cn

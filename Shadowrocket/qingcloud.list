@@ -1,11 +1,24 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 6
+# Updated: 2026/12/23
+# Rule Count: 19
 
 DOMAIN-SUFFIX,frontwize.com
+DOMAIN-SUFFIX,gd2.qingstor.com
+DOMAIN-SUFFIX,gd2.qsstor.com
+DOMAIN-SUFFIX,pek3a.qingstor.com
+DOMAIN-SUFFIX,pek3a.qsstor.com
+DOMAIN-SUFFIX,pek3b.qingstor.com
+DOMAIN-SUFFIX,pek3b.qsstor.com
 DOMAIN-SUFFIX,qingcache.com
 DOMAIN-SUFFIX,qingcloud.com
 DOMAIN-SUFFIX,qingstor.com
 DOMAIN-SUFFIX,routewize.com
+DOMAIN-SUFFIX,s3.gd2.qingstor.com
+DOMAIN-SUFFIX,s3.pek3a.qingstor.com
+DOMAIN-SUFFIX,s3.pek3a.qsstor.com
+DOMAIN-SUFFIX,s3.pek3b.qingstor.com
+DOMAIN-SUFFIX,s3.pek3b.qsstor.com
+DOMAIN-SUFFIX,sh1a.qingstor.com
+DOMAIN-SUFFIX,sh1a.qsstor.com
 DOMAIN-SUFFIX,yunify.com

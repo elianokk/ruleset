@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 304
+# Updated: 2026/12/23
+# Rule Count: 305
 
 domain_set:
   - discord-attachments-uploads-prd.storage.googleapis.com
@@ -11,6 +11,7 @@ domain_set:
   - meet.google.com
   - meet.turns.goog
   - workspace.turns.goog
+  - www.tawk.to
 
 domain_suffix_set:
   - airhorn.solutions

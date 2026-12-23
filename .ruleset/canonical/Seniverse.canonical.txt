@@ -1,0 +1,2 @@
+DOMAIN,static.sencdn.com
+DOMAIN,www.seniverse.com

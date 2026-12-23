@@ -1,7 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 174
+# Updated: 2026/12/23
+# Rule Count: 191
+
+domain_set:
+  - jdl-oss.s3-cache-accelerate.cn-north-1.jdcloud-oss.com
+  - tjjt360.com
+  - www.jd.hk
 
 domain_suffix_set:
   - 1huizhan.com
@@ -152,12 +157,26 @@ domain_suffix_set:
   - minitiao.com
   - missjia.net
   - ocwms.com
+  - oss-internal.cn-east-1.jcloudcs.com
+  - oss-internal.cn-east-2.jcloudcs.com
+  - oss-internal.cn-north-1.jcloudcs.com
+  - oss-internal.cn-south-1.jcloudcs.com
+  - oss.cn-east-1.jcloudcs.com
+  - oss.cn-east-2.jcloudcs.com
+  - oss.cn-north-1.jcloudcs.com
+  - oss.cn-south-1.jcloudcs.com
   - paidaojia.cn
   - paipai.com
   - prestodb-china.com
   - prestodb.net.cn
   - qianxun.com
   - qingzhouip.com
+  - s3-internal.cn-north-1.jdcloud-oss.com
+  - s3.cn-east-1.jcloudcs.com
+  - s3.cn-east-2.jcloudcs.com
+  - s3.cn-north-1.jcloudcs.com
+  - s3.cn-north-1.jdcloud-oss.com
+  - s3.cn-south-1.jcloudcs.com
   - sgsic.com
   - toplife.com
   - vg.com

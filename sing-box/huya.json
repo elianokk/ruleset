@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "www.peiwanlu.com"
+      ],
       "domain_suffix": [
         "huya.com",
         "msstatic.com"

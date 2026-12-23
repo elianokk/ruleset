@@ -1,8 +1,14 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 13
+# Updated: 2026/12/23
+# Rule Count: 19
 
+host,bbs.deepin.org,direct
+host,deepin.org,direct
+host,docs.deepin.org,direct
+host,linglong.dev,direct
+host,store.linglong.dev,direct
+host,www.deepin.org,direct
 host-suffix,51changxie.com,direct
 host-suffix,51jianxie.cn,direct
 host-suffix,91changxie.com,direct

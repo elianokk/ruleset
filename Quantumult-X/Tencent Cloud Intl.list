@@ -1,8 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 63
+# Updated: 2026/12/23
+# Rule Count: 67
 
+host,1302445663.vod2.myqcloud.com,proxy
+host,clb.intl.tencentcloudapi.com,proxy
+host,cvm.intl.tencentcloudapi.com,proxy
+host,mps.live,proxy
 host-suffix,ap-bangkok.myqcloud.com,proxy
 host-suffix,ap-bangkok.tencentcos.cn,proxy
 host-suffix,ap-bangkok.tencentcos.com,proxy

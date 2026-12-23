@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 40
+# Updated: 2026/12/23
+# Rule Count: 41
 
 host,ae.trip.com,proxy
 host,at.trip.com,proxy
@@ -14,6 +14,7 @@ host,es.trip.com,proxy
 host,fi.trip.com,proxy
 host,fr.trip.com,proxy
 host,gr.trip.com,proxy
+host,group.trip.com,proxy
 host,hk.trip.com,proxy
 host,id.trip.com,proxy
 host,in.trip.com,proxy

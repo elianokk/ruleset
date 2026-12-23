@@ -2,6 +2,14 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "bbs.deepin.org",
+        "deepin.org",
+        "docs.deepin.org",
+        "linglong.dev",
+        "store.linglong.dev",
+        "www.deepin.org"
+      ],
       "domain_suffix": [
         "51changxie.com",
         "51jianxie.cn",

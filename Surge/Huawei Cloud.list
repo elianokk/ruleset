@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 246
+# Updated: 2026/12/23
+# Rule Count: 268
 
 DOMAIN-SUFFIX,26r9y.cn
 DOMAIN-SUFFIX,2gkjr.cn
@@ -235,6 +235,28 @@ DOMAIN-SUFFIX,myhwclouds.com.cn
 DOMAIN-SUFFIX,myhwclouds.net
 DOMAIN-SUFFIX,ns95c.cn
 DOMAIN-SUFFIX,o7mu8.cn
+DOMAIN-SUFFIX,obs-private.cn-east-3.myhuaweicloud.com
+DOMAIN-SUFFIX,obs-private.cn-north-4.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.cn-east-2.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.cn-east-3.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.cn-east-4.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.cn-east-5.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.cn-north-1.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.cn-north-12.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.cn-north-4.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.cn-north-9.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.cn-south-1.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.cn-south-2.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.cn-south-4.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.cn-southwest-2.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.dualstack.cn-east-3.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.dualstack.cn-east-4.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.dualstack.cn-east-5.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.dualstack.cn-north-12.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.dualstack.cn-north-4.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.dualstack.cn-north-9.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.dualstack.cn-south-1.myhuaweicloud.com
+DOMAIN-SUFFIX,obs.dualstack.cn-southwest-2.myhuaweicloud.com
 DOMAIN-SUFFIX,pagescube.cn
 DOMAIN-SUFFIX,pagescube.com
 DOMAIN-SUFFIX,powerapp.io

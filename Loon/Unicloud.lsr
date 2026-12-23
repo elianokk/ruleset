@@ -1,0 +1,24 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 19
+
+DOMAIN-SUFFIX,cn-bj.ufileos.com
+DOMAIN-SUFFIX,cn-gd.ufileos.com
+DOMAIN-SUFFIX,cn-sh2.ufileos.com
+DOMAIN-SUFFIX,cn-wlcb.ufileos.com
+DOMAIN-SUFFIX,internal-cn-bj.ufileos.com
+DOMAIN-SUFFIX,internal-cn-gd-02.ufileos.com
+DOMAIN-SUFFIX,internal-cn-sh2-01.ufileos.com
+DOMAIN-SUFFIX,internal-cn-wlcb.ufileos.com
+DOMAIN-SUFFIX,internal.s3-cn-bj.ufileos.com
+DOMAIN-SUFFIX,internal.s3-cn-gd.ufileos.com
+DOMAIN-SUFFIX,internal.s3-cn-sh2.ufileos.com
+DOMAIN-SUFFIX,internal.s3-cn-wlcb.ufileos.com
+DOMAIN-SUFFIX,oss-cn-north-1-internal.unicloudsrv.com
+DOMAIN-SUFFIX,oss-cn-north-1.unicloudsrv.com
+DOMAIN-SUFFIX,oss-cn-north-2.unicloudsrv.com
+DOMAIN-SUFFIX,s3-cn-bj.ufileos.com
+DOMAIN-SUFFIX,s3-cn-gd.ufileos.com
+DOMAIN-SUFFIX,s3-cn-sh2.ufileos.com
+DOMAIN-SUFFIX,s3-cn-wlcb.ufileos.com

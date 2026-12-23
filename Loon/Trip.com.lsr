@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 40
+# Updated: 2026/12/23
+# Rule Count: 41
 
 DOMAIN,ae.trip.com
 DOMAIN,at.trip.com
@@ -14,6 +14,7 @@ DOMAIN,es.trip.com
 DOMAIN,fi.trip.com
 DOMAIN,fr.trip.com
 DOMAIN,gr.trip.com
+DOMAIN,group.trip.com
 DOMAIN,hk.trip.com
 DOMAIN,id.trip.com
 DOMAIN,in.trip.com

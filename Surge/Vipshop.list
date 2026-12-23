@@ -1,0 +1,15 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 10
+
+DOMAIN,captcha.vip.com
+DOMAIN,fav.vip.com
+DOMAIN,h2.vipstatic.com
+DOMAIN,list.vip.com
+DOMAIN,m.vip.com
+DOMAIN,mlogin.vip.com
+DOMAIN,shop.vipstatic.com
+DOMAIN,www.appsimg.com
+DOMAIN,www.appvipshop.com
+DOMAIN,www.vip.com

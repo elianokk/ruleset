@@ -1,0 +1,6 @@
+DOMAIN,dict.eudic.net
+DOMAIN,fanyi.godic.net
+DOMAIN,soft.godic.net
+DOMAIN,www.eudic.net
+DOMAIN,www.frdic.com
+DOMAIN,www.godic.net

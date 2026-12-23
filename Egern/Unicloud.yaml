@@ -1,0 +1,25 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 19
+
+domain_suffix_set:
+  - cn-bj.ufileos.com
+  - cn-gd.ufileos.com
+  - cn-sh2.ufileos.com
+  - cn-wlcb.ufileos.com
+  - internal-cn-bj.ufileos.com
+  - internal-cn-gd-02.ufileos.com
+  - internal-cn-sh2-01.ufileos.com
+  - internal-cn-wlcb.ufileos.com
+  - internal.s3-cn-bj.ufileos.com
+  - internal.s3-cn-gd.ufileos.com
+  - internal.s3-cn-sh2.ufileos.com
+  - internal.s3-cn-wlcb.ufileos.com
+  - oss-cn-north-1-internal.unicloudsrv.com
+  - oss-cn-north-1.unicloudsrv.com
+  - oss-cn-north-2.unicloudsrv.com
+  - s3-cn-bj.ufileos.com
+  - s3-cn-gd.ufileos.com
+  - s3-cn-sh2.ufileos.com
+  - s3-cn-wlcb.ufileos.com

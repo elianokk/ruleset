@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "hellobike.com",
+        "www.hello-inc.com"
+      ]
+    }
+  ]
+}

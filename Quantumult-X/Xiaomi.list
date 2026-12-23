@@ -1,8 +1,70 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
-# Rule Count: 52
+# Updated: 2026/12/23
+# Rule Count: 114
 
+host,10046.mi.com,direct
+host,accessibility.mi.com,direct
+host,account.mi.com,direct
+host,ams-go.buy.mi.com,direct
+host,ams.buy.mi.com,direct
+host,ams.event.mi.com,direct
+host,app.mi.com,direct
+host,b.mi.com,direct
+host,business.qiye.mi.com,direct
+host,buy.mi.com,direct
+host,career.mi.com,direct
+host,cdn-file.hyperos.mi.com,direct
+host,cdn-font.hyperos.mi.com,direct
+host,chat.kefu.mi.com,direct
+host,cia.hyperos.mi.com,direct
+host,company.mi.com,direct
+host,dev.mi.com,direct
+host,developers.xiaoai.mi.com,direct
+host,event.mi.com,direct
+host,f1.g.mi.com,direct
+host,file.market.xiaomi.com,direct
+host,game.xiaomi.com,direct
+host,go.buy.mi.com,direct
+host,home.mi.com,direct
+host,hr.xiaomi.com,direct
+host,hyperconnect.hyperos.mi.com,direct
+host,hyperos.mi.com,direct
+host,i.mi.com,direct
+host,in-go.buy.mi.com,direct
+host,in.chat.kefu.mi.com,direct
+host,in.event.mi.com,direct
+host,integrity.mi.com,direct
+host,iot.mi.com,direct
+host,ir.mi.com,direct
+host,m.mi.com,direct
+host,mi.cn,direct
+host,mi0.cc,direct
+host,micare.mi.com.cn,direct
+host,mij.cc,direct
+host,mivideo.g.mi.com,direct
+host,openvela.com,direct
+host,order.mi.com,direct
+host,recharge.10046.mi.com,direct
+host,s.mi.cn,direct
+host,s.mi.com,direct
+host,search.mi.com,direct
+host,smartstorage.xiaomi.com,direct
+host,static.g.mi.com,direct
+host,static.mi.com,direct
+host,store.mi.com,direct
+host,t1.g.mi.com,direct
+host,t1.market.xiaomi.com,direct
+host,t3.market.xiaomi.com,direct
+host,tech.mi.com,direct
+host,tp.hd.mi.com,direct
+host,trust.mi.com,direct
+host,utc.xiaomi.com,direct
+host,v12.mi.com,direct
+host,www.mi.com,direct
+host,xiaoai.mi.com,direct
+host,youpin.mi.com,direct
+host,zhushou.xiaomi.com,direct
 host-suffix,account.xiaomi.com,direct
 host-suffix,airstarfinance.net,direct
 host-suffix,cn-ha.mqtt.io.mi.com,direct

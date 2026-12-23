@@ -1,12 +1,14 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 1385
+# Updated: 2026/12/23
+# Rule Count: 1387
 
 host,lemonadefi.app.link,proxy
 host,standchartbank.sc.omtrdc.net,proxy
 host,standchartbank.tt.omtrdc.net,proxy
 host,venmo.s3.amazonaws.com,proxy
+host,www.metatrader4.com,proxy
+host,www.metatrader5.com,proxy
 host-suffix,114bank.co.jp,proxy
 host-suffix,2w.ru,proxy
 host-suffix,4c.ru,proxy

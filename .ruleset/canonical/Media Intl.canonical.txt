@@ -129,6 +129,7 @@ DOMAIN,weblivea-hamivideo.cdn.hinet.net
 DOMAIN,webvodad-hamivideo.cdn.hinet.net
 DOMAIN,wetv.qq.com
 DOMAIN,ws.audioscrobbler.com
+DOMAIN,www.himalaya.com
 DOMAIN,www.pandora.com
 DOMAIN,www.tunein.com
 DOMAIN,yt3.googleusercontent.com

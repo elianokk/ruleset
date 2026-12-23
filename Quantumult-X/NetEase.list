@@ -1,8 +1,20 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 41
+# Updated: 2026/12/23
+# Rule Count: 54
 
+host,126.fm,direct
+host,166cdn.com,direct
+host,www.bobo.com,direct
+host,www.icourse163.cn,direct
+host,www.infiniteborders3kingdoms.com,direct
+host,www.neteasegames.com,proxy
+host,yodao.cn,direct
+host,yodao.info,direct
+host,yodao.net,direct
+host,yodao.org,direct
+host,ytiao.cn,direct
+host,ytiny.cn,direct
 host-suffix,126.com,direct
 host-suffix,126.link,direct
 host-suffix,126.net,direct
@@ -30,6 +42,7 @@ host-suffix,netease-inc.com,direct
 host-suffix,netease.com,direct
 host-suffix,netease.im,direct
 host-suffix,netstatic.net,direct
+host-suffix,nos-eastchina1.126.net,direct
 host-suffix,qiyukf.com,direct
 host-suffix,qiyukf.net,direct
 host-suffix,qiyukf.net.cn,direct

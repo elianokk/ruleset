@@ -29,6 +29,7 @@ DOMAIN,waa-pa.clients6.google.com
 DOMAIN,www.destinationurl.com
 DOMAIN,www.google-analytics.com
 DOMAIN,www.google.com
+DOMAIN,www.google.com.hk
 DOMAIN,www.googletagmanager.com
 DOMAIN,www.pxcc.com
 DOMAIN,www.recaptcha-cn.net

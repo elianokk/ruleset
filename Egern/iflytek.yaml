@@ -1,7 +1,13 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 11
+# Updated: 2026/12/23
+# Rule Count: 15
+
+domain_set:
+  - iflynote.com
+  - www.ciqujia.cn
+  - www.iflydocs.com
+  - www.xfyousheng.com
 
 domain_suffix_set:
   - changyan.com

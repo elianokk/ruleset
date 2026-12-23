@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 288
+# Updated: 2026/12/23
+# Rule Count: 281
 
 domain_set:
   - cm.bilibili.com
@@ -198,17 +198,14 @@ domain_keyword_set:
   - "bsccdn"
   - "cdnbye"
   - "cdnnodedns"
-  - "hcdn"
   - "hongboluo"
   - "ksapisrv"
   - "kuiniuca"
   - "lf3-p2p"
   - "m-p2p"
-  - "mcdn"
   - "mountaintoys"
   - "ndcimgs"
   - "nexusedgeio"
-  - "onething"
   - "oppass"
   - "p2cdn"
   - "p2p-log"
@@ -220,13 +217,11 @@ domain_keyword_set:
   - "p2ptun"
   - "p2pupdate"
   - "p2pupgrade"
-  - "pcdn"
   - "peercdn"
   - "pkoplink"
   - "ppio"
   - "qjsalia"
   - "smogfly"
-  - "smtcdns"
   - "szbdyd"
   - "tianwenca"
   - "uhabo"
@@ -234,9 +229,7 @@ domain_keyword_set:
   - "willcdn"
   - "wuchucloud"
   - "wuchuyun"
-  - "wxlivecdn"
   - "xxpkg"
-  - "xycdn"
   - "xyp2p"
   - "xyydedge"
   - "xyydnode"

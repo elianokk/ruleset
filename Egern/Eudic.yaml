@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 6
+
+domain_set:
+  - dict.eudic.net
+  - fanyi.godic.net
+  - soft.godic.net
+  - www.eudic.net
+  - www.frdic.com
+  - www.godic.net

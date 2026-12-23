@@ -1,9 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 11
+# Updated: 2026/12/23
+# Rule Count: 12
 
 host,apkmirror.disqus.com,proxy
+host,wsdownload.hdslb.net,proxy
 host-suffix,apkcombo.com,proxy
 host-suffix,apkmirror.com,proxy
 host-suffix,apkpure.com,proxy

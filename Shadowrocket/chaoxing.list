@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 35
+# Updated: 2026/12/23
+# Rule Count: 34
 
 DOMAIN-SUFFIX,16q.cn
 DOMAIN-SUFFIX,5read.com
@@ -31,7 +31,6 @@ DOMAIN-SUFFIX,uonline-sh.com
 DOMAIN-SUFFIX,uonline-sh.net
 DOMAIN-SUFFIX,xuexi365.com
 DOMAIN-SUFFIX,xuexi365.com.cn
-DOMAIN-SUFFIX,xuexi365.net
 DOMAIN-SUFFIX,xuexitong.com
 DOMAIN-SUFFIX,xxtmail.com
 DOMAIN-SUFFIX,ylike.net

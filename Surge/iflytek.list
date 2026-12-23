@@ -1,8 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 11
+# Updated: 2026/12/23
+# Rule Count: 15
 
+DOMAIN,iflynote.com
+DOMAIN,www.ciqujia.cn
+DOMAIN,www.iflydocs.com
+DOMAIN,www.xfyousheng.com
 DOMAIN-SUFFIX,changyan.com
 DOMAIN-SUFFIX,ets100.com
 DOMAIN-SUFFIX,iflyink.com

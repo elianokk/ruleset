@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "china.caixin.com",
+        "companies.caixin.com",
+        "corp.caixin.com",
+        "cxdata.caixin.com",
+        "economy.caixin.com",
+        "finance.caixin.com",
+        "mobile.caixin.com",
+        "stock.caixin.com",
+        "weekly.caixin.com",
+        "www.caing.com",
+        "www.caixin.com"
+      ]
+    }
+  ]
+}

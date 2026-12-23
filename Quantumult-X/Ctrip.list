@@ -1,8 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 29
+# Updated: 2026/12/23
+# Rule Count: 31
 
+host,webresource.tripcdn.com,direct
+host,www.hhtravel.com.tw,proxy
 host-suffix,c-ctrip.com,direct
 host-suffix,colinker.com,direct
 host-suffix,ctrip.cn,direct

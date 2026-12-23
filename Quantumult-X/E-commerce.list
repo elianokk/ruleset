@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
-# Rule Count: 1303
+# Updated: 2026/12/23
+# Rule Count: 1304
 
 host,a.allegroimg.com,proxy
 host,api-p.videomarket.jp,proxy
@@ -26,6 +26,7 @@ host,seller-us.tiktok.com,proxy
 host,seller-vn.tiktok.com,proxy
 host,sellerportal.newegg.com,proxy
 host,shop.tiktok.com,proxy
+host,www.jd.hk,proxy
 host,www.newegg.com,proxy
 host,www.tmall.hk,proxy
 host-suffix,21centuryaccess.com,proxy

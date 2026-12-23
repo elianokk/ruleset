@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 5
+
+host,direct.z-bank.com,direct
+host,entlink.z-bank.com,direct
+host,scf.z-bank.com,direct
+host,www.z-bank.com,direct
+host,yqdz.z-bank.com,direct

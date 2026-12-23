@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "images3.jyimg.com",
+        "www.jiayuan.com"
+      ]
+    }
+  ]
+}

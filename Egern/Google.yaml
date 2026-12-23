@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 1225
+# Updated: 2026/12/23
+# Rule Count: 1226
 
 domain_set:
   - accounts.google.com
@@ -30,6 +30,7 @@ domain_set:
   - www.destinationurl.com
   - www.google-analytics.com
   - www.google.com
+  - www.google.com.hk
   - www.googletagmanager.com
   - www.pxcc.com
   - www.recaptcha-cn.net

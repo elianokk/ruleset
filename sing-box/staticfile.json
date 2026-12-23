@@ -3,8 +3,7 @@
   "rules": [
     {
       "domain_suffix": [
-        "staticfile.net",
-        "staticfile.org"
+        "staticfile.net"
       ]
     }
   ]

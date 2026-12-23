@@ -1,7 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 3
+# Updated: 2026/12/23
+# Rule Count: 6
+
+domain_set:
+  - ilucky-fe-outside-oss-prod.luckincdn.com
+  - web.luckincdn.com
+  - www.luckincoffee.com
 
 domain_suffix_set:
   - lkcoffee.com

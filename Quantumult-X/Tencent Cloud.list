@@ -1,8 +1,15 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 286
+# Updated: 2026/12/23
+# Rule Count: 306
 
+host,chuhai.group,direct
+host,cloudcache.tencentcloudcore.cn,direct
+host,cloudcache.tencentcloudcore.com,direct
+host,cloudpages.cn,direct
+host,codebuddy.net,direct
+host,essbasic.tencentcloudapi.com,direct
+host,help-assets.codehub.cn,direct
 host-suffix,acctdns.com,direct
 host-suffix,acctdns.net,direct
 host-suffix,aegis.qq.com,direct
@@ -36,6 +43,19 @@ host-suffix,cncqcloud.com,direct
 host-suffix,computeinit.com,direct
 host-suffix,comsenz.com,direct
 host-suffix,coolsite.vip,direct
+host-suffix,cos-dualstack.ap-shanghai.myqcloud.com,direct
+host-suffix,cos-internal.ap-chengdu.tencentcos.cn,direct
+host-suffix,cos.ap-beijing-1.myqcloud.com,direct
+host-suffix,cos.ap-beijing-fsi.myqcloud.com,direct
+host-suffix,cos.ap-beijing.myqcloud.com,direct
+host-suffix,cos.ap-chengdu.myqcloud.com,direct
+host-suffix,cos.ap-chongqing.myqcloud.com,direct
+host-suffix,cos.ap-guangzhou.myqcloud.com,direct
+host-suffix,cos.ap-guangzhou.tencentcos.cn,direct
+host-suffix,cos.ap-nanjing.myqcloud.com,direct
+host-suffix,cos.ap-shanghai-fsi.myqcloud.com,direct
+host-suffix,cos.ap-shanghai.myqcloud.com,direct
+host-suffix,cos.ap-shenzhen-fsi.myqcloud.com,direct
 host-suffix,cosbj.myqcloud.com,direct
 host-suffix,coscd.myqcloud.com,direct
 host-suffix,cosgz.myqcloud.com,direct

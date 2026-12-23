@@ -1,7 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/16
-# Rule Count: 27
+# Updated: 2026/12/23
+# Rule Count: 28
+
+domain_set:
+  - javadoc.applinzi.com
 
 domain_suffix_set:
   - 97973.com

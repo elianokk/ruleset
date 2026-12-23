@@ -1,8 +1,14 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 845
+# Updated: 2026/12/23
+# Rule Count: 875
 
+DOMAIN,charteasy.visactor.com
+DOMAIN,lf3-static.semi.design
+DOMAIN,lf9-static.semi.design
+DOMAIN,semi.design
+DOMAIN,visactor.com
+DOMAIN,vmind.visactor.com
 DOMAIN-SUFFIX,365yg.com
 DOMAIN-SUFFIX,99uri.cn
 DOMAIN-SUFFIX,99uri.com
@@ -562,6 +568,30 @@ DOMAIN-SUFFIX,thelarkcloud.com
 DOMAIN-SUFFIX,tiapi.cn
 DOMAIN-SUFFIX,tiapi.net
 DOMAIN-SUFFIX,tlbapm.com
+DOMAIN-SUFFIX,tos-cn-beijing.ivolces.cn
+DOMAIN-SUFFIX,tos-cn-beijing.ivolces.com
+DOMAIN-SUFFIX,tos-cn-beijing.volces.cn
+DOMAIN-SUFFIX,tos-cn-beijing.volces.com
+DOMAIN-SUFFIX,tos-cn-guangzhou.ivolces.cn
+DOMAIN-SUFFIX,tos-cn-guangzhou.ivolces.com
+DOMAIN-SUFFIX,tos-cn-guangzhou.volces.cn
+DOMAIN-SUFFIX,tos-cn-guangzhou.volces.com
+DOMAIN-SUFFIX,tos-cn-shanghai.ivolces.cn
+DOMAIN-SUFFIX,tos-cn-shanghai.ivolces.com
+DOMAIN-SUFFIX,tos-cn-shanghai.volces.cn
+DOMAIN-SUFFIX,tos-cn-shanghai.volces.com
+DOMAIN-SUFFIX,tos-s3-cn-beijing.ivolces.cn
+DOMAIN-SUFFIX,tos-s3-cn-beijing.ivolces.com
+DOMAIN-SUFFIX,tos-s3-cn-beijing.volces.cn
+DOMAIN-SUFFIX,tos-s3-cn-beijing.volces.com
+DOMAIN-SUFFIX,tos-s3-cn-guangzhou.ivolces.cn
+DOMAIN-SUFFIX,tos-s3-cn-guangzhou.ivolces.com
+DOMAIN-SUFFIX,tos-s3-cn-guangzhou.volces.cn
+DOMAIN-SUFFIX,tos-s3-cn-guangzhou.volces.com
+DOMAIN-SUFFIX,tos-s3-cn-shanghai.ivolces.cn
+DOMAIN-SUFFIX,tos-s3-cn-shanghai.ivolces.com
+DOMAIN-SUFFIX,tos-s3-cn-shanghai.volces.cn
+DOMAIN-SUFFIX,tos-s3-cn-shanghai.volces.com
 DOMAIN-SUFFIX,toscdn.com
 DOMAIN-SUFFIX,toutiao.com
 DOMAIN-SUFFIX,toutiao11.com

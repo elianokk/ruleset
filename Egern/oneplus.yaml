@@ -1,7 +1,34 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 6
+# Updated: 2026/12/23
+# Rule Count: 31
+
+domain_set:
+  - account.oneplus.com
+  - accountapi-cn.oneplus.com
+  - accounts.oneplus.com
+  - bbs.oneplus.com
+  - career.oneplus.com
+  - ccp-eu.oneplus.com
+  - ccp-in.oneplus.com
+  - chat-in.oneplus.com
+  - cloud.oneplus.com
+  - id.oneplus.com
+  - lock.oneplus.com
+  - memberapi-cn.oneplus.com
+  - memberapi-eu.oneplus.com
+  - memberapi-na.oneplus.com
+  - membershipapi-eu.oneplus.com
+  - membershipapi-na.oneplus.com
+  - my.oneplus.com
+  - opsiteapi-cn.oneplus.com
+  - reviewcnapi.oneplus.com
+  - security.oneplus.com
+  - service.oneplus.com
+  - statics.oneplus.com
+  - store.oneplus.com
+  - storeapi-cn.oneplus.com
+  - www.oneplus.com
 
 domain_suffix_set:
   - h2os.com

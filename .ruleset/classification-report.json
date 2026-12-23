@@ -1707,7 +1707,7 @@
     "category-wiki-cn"
   ],
   "source_tags": 1563,
-  "generated": 1654,
+  "generated": 1985,
   "empty_no_facts": 22,
   "source_region_conflicts": [
     {
@@ -13784,12 +13784,17 @@
       "name": "Google Search",
       "source_tags": [],
       "upstream_records": 0,
-      "portable_rules": 1,
+      "portable_rules": 2,
       "unsupported_records": 0,
       "official_hosts": [
         {
           "kind": "exact",
           "value": "www.google.com"
+        },
+        {
+          "kind": "exact",
+          "value": "www.google.com.hk",
+          "evidence_url": "https://www.google.com.hk/"
         }
       ],
       "evidence_url": "https://www.google.com/supported_domains"

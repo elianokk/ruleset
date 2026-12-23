@@ -1,7 +1,13 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 63
+# Updated: 2026/12/23
+# Rule Count: 67
+
+domain_set:
+  - 1302445663.vod2.myqcloud.com
+  - clb.intl.tencentcloudapi.com
+  - cvm.intl.tencentcloudapi.com
+  - mps.live
 
 domain_suffix_set:
   - ap-bangkok.myqcloud.com

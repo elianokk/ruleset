@@ -1,0 +1,10 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 4
+
+domain_set:
+  - m.cgbchina.com.cn
+  - static.95508.com
+  - www.cgbchina.com.cn
+  - xyk.cgbchina.com.cn

@@ -1,13 +1,68 @@
 [
   {
+    "name": "100BT",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/100BT.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "114 Piaowu",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/114 Piaowu.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "115",
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 1,
     "suffix": 14,
-    "domain_rules": 14,
+    "domain_rules": 15,
     "path": "canonical/115.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "12306",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/12306.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "123Pan",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/123Pan.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "17House",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/17House.canonical.txt",
     "status": "generated"
   },
   {
@@ -22,6 +77,17 @@
     "status": "generated"
   },
   {
+    "name": "1905 Movie",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/1905 Movie.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "1inch",
     "categories": [
       "Crypto"
@@ -30,6 +96,50 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/1inch.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "1ting",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/1ting.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "21 Jingji",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/21 Jingji.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "2265",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/2265.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "263 Cloud Communications",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/263 Cloud Communications.canonical.txt",
     "status": "generated"
   },
   {
@@ -66,6 +176,17 @@
     "status": "generated"
   },
   {
+    "name": "3322 Software",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/3322 Software.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "360 Nami AI",
     "categories": [
       "China-Native"
@@ -88,6 +209,61 @@
     "status": "generated"
   },
   {
+    "name": "37 Games",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/37 Games.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "3733 Games",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/3733 Games.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "39 Health",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/39 Health.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "3DMGame",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/3DMGame.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "3elife",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/3elife.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "4399",
     "categories": [
       "China-Native"
@@ -107,6 +283,17 @@
     "suffix": 0,
     "domain_rules": 1,
     "path": "canonical/4PDA.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "4Paradigm",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/4Paradigm.canonical.txt",
     "status": "generated"
   },
   {
@@ -133,6 +320,17 @@
     "status": "generated"
   },
   {
+    "name": "51Sole",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/51Sole.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "51job",
     "categories": [
       "China-Native"
@@ -144,13 +342,35 @@
     "status": "generated"
   },
   {
+    "name": "53KF",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/53KF.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "58Pic",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/58Pic.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "58tongcheng",
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 7,
     "suffix": 47,
-    "domain_rules": 47,
+    "domain_rules": 54,
     "path": "canonical/58tongcheng.canonical.txt",
     "status": "generated"
   },
@@ -178,6 +398,17 @@
     "status": "generated"
   },
   {
+    "name": "7Moor",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/7Moor.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "7Tv",
     "categories": [
       "Media Intl"
@@ -189,6 +420,17 @@
     "status": "generated"
   },
   {
+    "name": "7k7k",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/7k7k.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "800best",
     "categories": [
       "China-Native"
@@ -197,6 +439,17 @@
     "suffix": 29,
     "domain_rules": 29,
     "path": "canonical/800best.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "8264",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/8264.canonical.txt",
     "status": "generated"
   },
   {
@@ -234,6 +487,28 @@
     "status": "generated"
   },
   {
+    "name": "A5 Webmaster",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/A5 Webmaster.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "A9VG",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/A9VG.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "ABC Australia News",
     "categories": [
       "News Intl"
@@ -253,6 +528,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/ABC News US.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "ABC-CA Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/ABC-CA Fund.canonical.txt",
     "status": "generated"
   },
   {
@@ -388,6 +674,17 @@
     "status": "generated"
   },
   {
+    "name": "APlayBox",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/APlayBox.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "ASUS",
     "categories": [
       "Brand Bundles"
@@ -465,13 +762,24 @@
     "status": "generated"
   },
   {
+    "name": "AcWing",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/AcWing.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Academic",
     "categories": [
       "Academic"
     ],
-    "exact": 102,
+    "exact": 105,
     "suffix": 377,
-    "domain_rules": 479,
+    "domain_rules": 482,
     "path": "canonical/Academic.canonical.txt",
     "status": "generated"
   },
@@ -652,6 +960,28 @@
     "status": "generated"
   },
   {
+    "name": "Agricultural Bank of China",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 7,
+    "suffix": 0,
+    "domain_rules": 7,
+    "path": "canonical/Agricultural Bank of China.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Aipai",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Aipai.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Air China Intl",
     "categories": [
       "Standalone"
@@ -693,6 +1023,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Airwallex.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Aizhan",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Aizhan.canonical.txt",
     "status": "generated"
   },
   {
@@ -741,6 +1082,17 @@
     "status": "generated"
   },
   {
+    "name": "Ali213",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Ali213.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "AliExpress",
     "categories": [
       "E-commerce"
@@ -756,11 +1108,70 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 4,
-    "suffix": 334,
-    "domain_rules": 338,
+    "exact": 11,
+    "suffix": 380,
+    "domain_rules": 391,
     "path": "canonical/Alibaba.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "cn-beijing.oss.aliyuncs.com",
+      "cn-chengdu.oss.aliyuncs.com",
+      "cn-guangzhou.oss.aliyuncs.com",
+      "cn-hangzhou-finance.oss.aliyuncs.com",
+      "cn-hangzhou.oss.aliyuncs.com",
+      "cn-heyuan.oss.aliyuncs.com",
+      "cn-huhehaote.oss.aliyuncs.com",
+      "cn-north-2-gov-1.oss.aliyuncs.com",
+      "cn-qingdao.oss.aliyuncs.com",
+      "cn-shanghai-finance.oss.aliyuncs.com",
+      "cn-shanghai.oss.aliyuncs.com",
+      "cn-shenzhen-finance.oss.aliyuncs.com",
+      "cn-shenzhen.oss.aliyuncs.com",
+      "cn-wulanchabu.oss.aliyuncs.com",
+      "cn-zhangjiakou.oss.aliyuncs.com",
+      "oss-cn-beijing-finance-1-internal.aliyuncs.com",
+      "oss-cn-beijing-finance-1-pub-internal.aliyuncs.com",
+      "oss-cn-beijing-finance-1-pub.aliyuncs.com",
+      "oss-cn-beijing-internal.aliyuncs.com",
+      "oss-cn-beijing.aliyuncs.com",
+      "oss-cn-chengdu-internal.aliyuncs.com",
+      "oss-cn-chengdu.aliyuncs.com",
+      "oss-cn-guangzhou-internal.aliyuncs.com",
+      "oss-cn-guangzhou.aliyuncs.com",
+      "oss-cn-hangzhou-internal.aliyuncs.com",
+      "oss-cn-hangzhou.aliyuncs.com",
+      "oss-cn-heyuan-internal.aliyuncs.com",
+      "oss-cn-heyuan.aliyuncs.com",
+      "oss-cn-huhehaote-internal.aliyuncs.com",
+      "oss-cn-huhehaote.aliyuncs.com",
+      "oss-cn-hzfinance-internal.aliyuncs.com",
+      "oss-cn-hzfinance.aliyuncs.com",
+      "oss-cn-hzjbp-a-internal.aliyuncs.com",
+      "oss-cn-hzjbp-b-internal.aliyuncs.com",
+      "oss-cn-north-2-gov-1-internal.aliyuncs.com",
+      "oss-cn-north-2-gov-1.aliyuncs.com",
+      "oss-cn-qingdao-internal.aliyuncs.com",
+      "oss-cn-qingdao.aliyuncs.com",
+      "oss-cn-shanghai-finance-1-internal.aliyuncs.com",
+      "oss-cn-shanghai-finance-1-pub-internal.aliyuncs.com",
+      "oss-cn-shanghai-finance-1-pub.aliyuncs.com",
+      "oss-cn-shanghai-internal.aliyuncs.com",
+      "oss-cn-shanghai.aliyuncs.com",
+      "oss-cn-shenzhen-finance-1-internal.aliyuncs.com",
+      "oss-cn-shenzhen-internal.aliyuncs.com",
+      "oss-cn-shenzhen.aliyuncs.com",
+      "oss-cn-szfinance-internal.aliyuncs.com",
+      "oss-cn-szfinance.aliyuncs.com",
+      "oss-cn-wuhan-lr-internal.aliyuncs.com",
+      "oss-cn-wuhan-lr.aliyuncs.com",
+      "oss-cn-wulanchabu-internal.aliyuncs.com",
+      "oss-cn-wulanchabu.aliyuncs.com",
+      "oss-cn-zhangjiakou-internal.aliyuncs.com",
+      "oss-cn-zhangjiakou.aliyuncs.com",
+      "oss-cn-zhongwei-internal.aliyuncs.com",
+      "oss-cn-zhongwei.aliyuncs.com",
+      "oss-rg-china-mainland.aliyuncs.com"
+    ]
   },
   {
     "name": "Alibaba Cloud",
@@ -768,19 +1179,78 @@
       "China-Native"
     ],
     "exact": 4,
-    "suffix": 0,
-    "domain_rules": 4,
+    "suffix": 57,
+    "domain_rules": 61,
     "path": "canonical/Alibaba Cloud.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "cn-beijing.oss.aliyuncs.com",
+      "cn-chengdu.oss.aliyuncs.com",
+      "cn-guangzhou.oss.aliyuncs.com",
+      "cn-hangzhou-finance.oss.aliyuncs.com",
+      "cn-hangzhou.oss.aliyuncs.com",
+      "cn-heyuan.oss.aliyuncs.com",
+      "cn-huhehaote.oss.aliyuncs.com",
+      "cn-north-2-gov-1.oss.aliyuncs.com",
+      "cn-qingdao.oss.aliyuncs.com",
+      "cn-shanghai-finance.oss.aliyuncs.com",
+      "cn-shanghai.oss.aliyuncs.com",
+      "cn-shenzhen-finance.oss.aliyuncs.com",
+      "cn-shenzhen.oss.aliyuncs.com",
+      "cn-wulanchabu.oss.aliyuncs.com",
+      "cn-zhangjiakou.oss.aliyuncs.com",
+      "oss-cn-beijing-finance-1-internal.aliyuncs.com",
+      "oss-cn-beijing-finance-1-pub-internal.aliyuncs.com",
+      "oss-cn-beijing-finance-1-pub.aliyuncs.com",
+      "oss-cn-beijing-internal.aliyuncs.com",
+      "oss-cn-beijing.aliyuncs.com",
+      "oss-cn-chengdu-internal.aliyuncs.com",
+      "oss-cn-chengdu.aliyuncs.com",
+      "oss-cn-guangzhou-internal.aliyuncs.com",
+      "oss-cn-guangzhou.aliyuncs.com",
+      "oss-cn-hangzhou-internal.aliyuncs.com",
+      "oss-cn-hangzhou.aliyuncs.com",
+      "oss-cn-heyuan-internal.aliyuncs.com",
+      "oss-cn-heyuan.aliyuncs.com",
+      "oss-cn-huhehaote-internal.aliyuncs.com",
+      "oss-cn-huhehaote.aliyuncs.com",
+      "oss-cn-hzfinance-internal.aliyuncs.com",
+      "oss-cn-hzfinance.aliyuncs.com",
+      "oss-cn-hzjbp-a-internal.aliyuncs.com",
+      "oss-cn-hzjbp-b-internal.aliyuncs.com",
+      "oss-cn-north-2-gov-1-internal.aliyuncs.com",
+      "oss-cn-north-2-gov-1.aliyuncs.com",
+      "oss-cn-qingdao-internal.aliyuncs.com",
+      "oss-cn-qingdao.aliyuncs.com",
+      "oss-cn-shanghai-finance-1-internal.aliyuncs.com",
+      "oss-cn-shanghai-finance-1-pub-internal.aliyuncs.com",
+      "oss-cn-shanghai-finance-1-pub.aliyuncs.com",
+      "oss-cn-shanghai-internal.aliyuncs.com",
+      "oss-cn-shanghai.aliyuncs.com",
+      "oss-cn-shenzhen-finance-1-internal.aliyuncs.com",
+      "oss-cn-shenzhen-internal.aliyuncs.com",
+      "oss-cn-shenzhen.aliyuncs.com",
+      "oss-cn-szfinance-internal.aliyuncs.com",
+      "oss-cn-szfinance.aliyuncs.com",
+      "oss-cn-wuhan-lr-internal.aliyuncs.com",
+      "oss-cn-wuhan-lr.aliyuncs.com",
+      "oss-cn-wulanchabu-internal.aliyuncs.com",
+      "oss-cn-wulanchabu.aliyuncs.com",
+      "oss-cn-zhangjiakou-internal.aliyuncs.com",
+      "oss-cn-zhangjiakou.aliyuncs.com",
+      "oss-cn-zhongwei-internal.aliyuncs.com",
+      "oss-cn-zhongwei.aliyuncs.com",
+      "oss-rg-china-mainland.aliyuncs.com"
+    ]
   },
   {
     "name": "Alibaba Cloud Intl",
     "categories": [
       "Standalone"
     ],
-    "exact": 1,
+    "exact": 3,
     "suffix": 8,
-    "domain_rules": 9,
+    "domain_rules": 11,
     "path": "canonical/Alibaba Cloud Intl.canonical.txt",
     "status": "generated"
   },
@@ -800,9 +1270,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 1,
     "suffix": 3,
-    "domain_rules": 3,
+    "domain_rules": 4,
     "path": "canonical/Alipay.canonical.txt",
     "status": "generated"
   },
@@ -811,9 +1281,9 @@
     "categories": [
       "Standalone"
     ],
-    "exact": 3,
+    "exact": 4,
     "suffix": 0,
-    "domain_rules": 3,
+    "domain_rules": 4,
     "path": "canonical/Alipay HK.canonical.txt",
     "status": "generated"
   },
@@ -844,11 +1314,70 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
-    "suffix": 65,
-    "domain_rules": 65,
+    "exact": 2,
+    "suffix": 111,
+    "domain_rules": 113,
     "path": "canonical/Aliyun.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "cn-beijing.oss.aliyuncs.com",
+      "cn-chengdu.oss.aliyuncs.com",
+      "cn-guangzhou.oss.aliyuncs.com",
+      "cn-hangzhou-finance.oss.aliyuncs.com",
+      "cn-hangzhou.oss.aliyuncs.com",
+      "cn-heyuan.oss.aliyuncs.com",
+      "cn-huhehaote.oss.aliyuncs.com",
+      "cn-north-2-gov-1.oss.aliyuncs.com",
+      "cn-qingdao.oss.aliyuncs.com",
+      "cn-shanghai-finance.oss.aliyuncs.com",
+      "cn-shanghai.oss.aliyuncs.com",
+      "cn-shenzhen-finance.oss.aliyuncs.com",
+      "cn-shenzhen.oss.aliyuncs.com",
+      "cn-wulanchabu.oss.aliyuncs.com",
+      "cn-zhangjiakou.oss.aliyuncs.com",
+      "oss-cn-beijing-finance-1-internal.aliyuncs.com",
+      "oss-cn-beijing-finance-1-pub-internal.aliyuncs.com",
+      "oss-cn-beijing-finance-1-pub.aliyuncs.com",
+      "oss-cn-beijing-internal.aliyuncs.com",
+      "oss-cn-beijing.aliyuncs.com",
+      "oss-cn-chengdu-internal.aliyuncs.com",
+      "oss-cn-chengdu.aliyuncs.com",
+      "oss-cn-guangzhou-internal.aliyuncs.com",
+      "oss-cn-guangzhou.aliyuncs.com",
+      "oss-cn-hangzhou-internal.aliyuncs.com",
+      "oss-cn-hangzhou.aliyuncs.com",
+      "oss-cn-heyuan-internal.aliyuncs.com",
+      "oss-cn-heyuan.aliyuncs.com",
+      "oss-cn-huhehaote-internal.aliyuncs.com",
+      "oss-cn-huhehaote.aliyuncs.com",
+      "oss-cn-hzfinance-internal.aliyuncs.com",
+      "oss-cn-hzfinance.aliyuncs.com",
+      "oss-cn-hzjbp-a-internal.aliyuncs.com",
+      "oss-cn-hzjbp-b-internal.aliyuncs.com",
+      "oss-cn-north-2-gov-1-internal.aliyuncs.com",
+      "oss-cn-north-2-gov-1.aliyuncs.com",
+      "oss-cn-qingdao-internal.aliyuncs.com",
+      "oss-cn-qingdao.aliyuncs.com",
+      "oss-cn-shanghai-finance-1-internal.aliyuncs.com",
+      "oss-cn-shanghai-finance-1-pub-internal.aliyuncs.com",
+      "oss-cn-shanghai-finance-1-pub.aliyuncs.com",
+      "oss-cn-shanghai-internal.aliyuncs.com",
+      "oss-cn-shanghai.aliyuncs.com",
+      "oss-cn-shenzhen-finance-1-internal.aliyuncs.com",
+      "oss-cn-shenzhen-internal.aliyuncs.com",
+      "oss-cn-shenzhen.aliyuncs.com",
+      "oss-cn-szfinance-internal.aliyuncs.com",
+      "oss-cn-szfinance.aliyuncs.com",
+      "oss-cn-wuhan-lr-internal.aliyuncs.com",
+      "oss-cn-wuhan-lr.aliyuncs.com",
+      "oss-cn-wulanchabu-internal.aliyuncs.com",
+      "oss-cn-wulanchabu.aliyuncs.com",
+      "oss-cn-zhangjiakou-internal.aliyuncs.com",
+      "oss-cn-zhangjiakou.aliyuncs.com",
+      "oss-cn-zhongwei-internal.aliyuncs.com",
+      "oss-cn-zhongwei.aliyuncs.com",
+      "oss-rg-china-mainland.aliyuncs.com"
+    ]
   },
   {
     "name": "Allegro",
@@ -1020,9 +1549,9 @@
     "categories": [
       "Android Downloads"
     ],
-    "exact": 1,
+    "exact": 2,
     "suffix": 10,
-    "domain_rules": 11,
+    "domain_rules": 12,
     "path": "canonical/Android Downloads.canonical.txt",
     "status": "generated"
   },
@@ -1097,10 +1626,32 @@
     "categories": [
       "Antivirus"
     ],
-    "exact": 2,
+    "exact": 4,
     "suffix": 65,
-    "domain_rules": 67,
+    "domain_rules": 69,
     "path": "canonical/Antivirus.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Antiy",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 5,
+    "suffix": 0,
+    "domain_rules": 5,
+    "path": "canonical/Antiy.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Aoyou",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Aoyou.canonical.txt",
     "status": "generated"
   },
   {
@@ -1123,6 +1674,28 @@
     "suffix": 15,
     "domain_rules": 22,
     "path": "canonical/App Store.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "AppChina",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/AppChina.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Appinn",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Appinn.canonical.txt",
     "status": "generated"
   },
   {
@@ -1521,6 +2094,17 @@
     "status": "generated"
   },
   {
+    "name": "BJ Infobank",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/BJ Infobank.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "BMO CA",
     "categories": [
       "Banks"
@@ -1576,6 +2160,17 @@
     "status": "generated"
   },
   {
+    "name": "BOB BNS Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/BOB BNS Fund.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "BOCHK HK",
     "categories": [
       "Banks"
@@ -1584,6 +2179,28 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/BOCHK HK.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "BOSS Zhipin",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/BOSS Zhipin.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "BTG Homeinns",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/BTG Homeinns.canonical.txt",
     "status": "generated"
   },
   {
@@ -1636,11 +2253,26 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
-    "suffix": 90,
-    "domain_rules": 90,
+    "exact": 11,
+    "suffix": 103,
+    "domain_rules": 114,
     "path": "canonical/Baidu.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "bd.bcebos.com",
+      "bj.bcebos.com",
+      "cd.bcebos.com",
+      "fsh.bcebos.com",
+      "fwh.bcebos.com",
+      "gz.bcebos.com",
+      "s3.bd.bcebos.com",
+      "s3.bj.bcebos.com",
+      "s3.fwh.bcebos.com",
+      "s3.gz.bcebos.com",
+      "s3.su.bcebos.com",
+      "su.bcebos.com",
+      "yq.bcebos.com"
+    ]
   },
   {
     "name": "Baidu DuMate",
@@ -1720,6 +2352,17 @@
     "status": "generated"
   },
   {
+    "name": "Baihe",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Baihe.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Bamtech",
     "categories": [
       "Media Intl"
@@ -1794,6 +2437,17 @@
     "suffix": 19,
     "domain_rules": 19,
     "path": "canonical/Bank of China.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Bank of Communications",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 5,
+    "suffix": 0,
+    "domain_rules": 5,
+    "path": "canonical/Bank of Communications.canonical.txt",
     "status": "generated"
   },
   {
@@ -1896,6 +2550,17 @@
     "status": "generated"
   },
   {
+    "name": "Beijing Capital Airlines",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Beijing Capital Airlines.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Bestbuy",
     "categories": [
       "E-commerce"
@@ -1940,13 +2605,46 @@
     "status": "generated"
   },
   {
+    "name": "Biancheng",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Biancheng.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Bianews",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Bianews.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Bianfeng",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 4,
+    "suffix": 0,
+    "domain_rules": 4,
+    "path": "canonical/Bianfeng.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Bilibili",
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 3,
     "suffix": 49,
-    "domain_rules": 49,
+    "domain_rules": 52,
     "path": "canonical/Bilibili.canonical.txt",
     "status": "generated"
   },
@@ -2215,6 +2913,17 @@
     "status": "generated"
   },
   {
+    "name": "BokeCC",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/BokeCC.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Bolt",
     "categories": [
       "AI Intl"
@@ -2278,6 +2987,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Bootstrap.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Bosera Funds",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Bosera Funds.canonical.txt",
     "status": "generated"
   },
   {
@@ -2450,11 +3170,37 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
-    "suffix": 865,
-    "domain_rules": 865,
+    "exact": 6,
+    "suffix": 889,
+    "domain_rules": 895,
     "path": "canonical/ByteDance.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "tos-cn-beijing.ivolces.cn",
+      "tos-cn-beijing.ivolces.com",
+      "tos-cn-beijing.volces.cn",
+      "tos-cn-beijing.volces.com",
+      "tos-cn-guangzhou.ivolces.cn",
+      "tos-cn-guangzhou.ivolces.com",
+      "tos-cn-guangzhou.volces.cn",
+      "tos-cn-guangzhou.volces.com",
+      "tos-cn-shanghai.ivolces.cn",
+      "tos-cn-shanghai.ivolces.com",
+      "tos-cn-shanghai.volces.cn",
+      "tos-cn-shanghai.volces.com",
+      "tos-s3-cn-beijing.ivolces.cn",
+      "tos-s3-cn-beijing.ivolces.com",
+      "tos-s3-cn-beijing.volces.cn",
+      "tos-s3-cn-beijing.volces.com",
+      "tos-s3-cn-guangzhou.ivolces.cn",
+      "tos-s3-cn-guangzhou.ivolces.com",
+      "tos-s3-cn-guangzhou.volces.cn",
+      "tos-s3-cn-guangzhou.volces.com",
+      "tos-s3-cn-shanghai.ivolces.cn",
+      "tos-s3-cn-shanghai.ivolces.com",
+      "tos-s3-cn-shanghai.volces.cn",
+      "tos-s3-cn-shanghai.volces.com"
+    ]
   },
   {
     "name": "ByteDance AI Intl",
@@ -2567,6 +3313,17 @@
     "status": "generated"
   },
   {
+    "name": "CECPORT",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/CECPORT.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "CERN",
     "categories": [
       "Academic"
@@ -2586,6 +3343,28 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/CIBC CA.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CICC",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/CICC.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CICC Wealth",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/CICC Wealth.canonical.txt",
     "status": "generated"
   },
   {
@@ -2630,6 +3409,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/CITIC Securities Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CJOL",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/CJOL.canonical.txt",
     "status": "generated"
   },
   {
@@ -2688,6 +3478,17 @@
     "status": "generated"
   },
   {
+    "name": "CNFOL",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/CNFOL.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "CNN",
     "categories": [
       "News Intl"
@@ -2696,6 +3497,50 @@
     "suffix": 9,
     "domain_rules": 9,
     "path": "canonical/CNN.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CNNIC",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 6,
+    "suffix": 0,
+    "domain_rules": 6,
+    "path": "canonical/CNNIC.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CNStock",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/CNStock.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CQVIP",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/CQVIP.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CR173",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/CR173.canonical.txt",
     "status": "generated"
   },
   {
@@ -2710,6 +3555,50 @@
     "status": "generated"
   },
   {
+    "name": "CToutiao",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/CToutiao.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CYTS",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/CYTS.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CZ88",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/CZ88.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "CZTV",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/CZTV.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Cabletv",
     "categories": [
       "News Intl"
@@ -2721,6 +3610,28 @@
     "status": "generated"
   },
   {
+    "name": "Caitong Securities",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Caitong Securities.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Caixin",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 11,
+    "suffix": 0,
+    "domain_rules": 11,
+    "path": "canonical/Caixin.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Cambridge",
     "categories": [
       "Academic"
@@ -2729,6 +3640,17 @@
     "suffix": 6,
     "domain_rules": 6,
     "path": "canonical/Cambridge.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Camera360",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Camera360.canonical.txt",
     "status": "generated"
   },
   {
@@ -2930,6 +3852,17 @@
     "status": "generated"
   },
   {
+    "name": "Changba",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Changba.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Character AI",
     "categories": [
       "AI Intl"
@@ -3003,21 +3936,535 @@
       "Domestic aggregate",
       "Foreign Direct"
     ],
-    "exact": 136,
-    "suffix": 8379,
-    "domain_rules": 8515,
+    "exact": 222,
+    "suffix": 8857,
+    "domain_rules": 9079,
     "path": "canonical/China.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "ah9oss.ctyunxs.cn",
+      "ahoss.xstore.ctyun.cn",
+      "anhui-4.zos.ctyun.cn",
+      "bd.bcebos.com",
+      "beijing-5.zos.ctyun.cn",
+      "bj.bcebos.com",
+      "cd.bcebos.com",
+      "changsha-42-internal.zos.ctyun.cn",
+      "changsha42.zos.ctyun.cn",
+      "chongqing-2.zos.ctyun.cn",
+      "cn-beijing.oss.aliyuncs.com",
+      "cn-bj.ufileos.com",
+      "cn-chengdu.oss.aliyuncs.com",
+      "cn-gd.ufileos.com",
+      "cn-guangzhou.oss.aliyuncs.com",
+      "cn-guiyang1.ufileos.com",
+      "cn-hangzhou-finance.oss.aliyuncs.com",
+      "cn-hangzhou.oss.aliyuncs.com",
+      "cn-heyuan.oss.aliyuncs.com",
+      "cn-huhehaote.oss.aliyuncs.com",
+      "cn-north-2-gov-1.oss.aliyuncs.com",
+      "cn-qingdao.oss.aliyuncs.com",
+      "cn-sh2.ufileos.com",
+      "cn-shanghai-finance.oss.aliyuncs.com",
+      "cn-shanghai.oss.aliyuncs.com",
+      "cn-shenzhen-finance.oss.aliyuncs.com",
+      "cn-shenzhen.oss.aliyuncs.com",
+      "cn-wlcb.ufileos.com",
+      "cn-wulanchabu.oss.aliyuncs.com",
+      "cn-zhangjiakou.oss.aliyuncs.com",
+      "cos-dualstack.ap-shanghai.myqcloud.com",
+      "cos-internal.ap-chengdu.tencentcos.cn",
+      "cos.ap-beijing-1.myqcloud.com",
+      "cos.ap-beijing-fsi.myqcloud.com",
+      "cos.ap-beijing.myqcloud.com",
+      "cos.ap-chengdu.myqcloud.com",
+      "cos.ap-chongqing.myqcloud.com",
+      "cos.ap-guangzhou.myqcloud.com",
+      "cos.ap-guangzhou.tencentcos.cn",
+      "cos.ap-nanjing.myqcloud.com",
+      "cos.ap-shanghai-fsi.myqcloud.com",
+      "cos.ap-shanghai.myqcloud.com",
+      "cos.ap-shenzhen-fsi.myqcloud.com",
+      "cq4oss.ctyunxs.cn",
+      "cq5oss.ctyunxs.cn",
+      "cqoss.xstore.ctyun.cn",
+      "eos-anhui-1-internal.cmecloud.cn",
+      "eos-anhui-1.cmecloud.cn",
+      "eos-beijing-1-internal.cmecloud.cn",
+      "eos-beijing-1.cmecloud.cn",
+      "eos-beijing-2-internal.cmecloud.cn",
+      "eos-beijing-2.cmecloud.cn",
+      "eos-beijing-4-internal.cmecloud.cn",
+      "eos-beijing-4.cmecloud.cn",
+      "eos-beijing-7-internal.cmecloud.cn",
+      "eos-beijing-7.cmecloud.cn",
+      "eos-chengdu-1-internal.cmecloud.cn",
+      "eos-chengdu-1.cmecloud.cn",
+      "eos-chengdu-6-internal.cmecloud.cn",
+      "eos-chengdu-6.cmecloud.cn",
+      "eos-chongqing-1-internal.cmecloud.cn",
+      "eos-chongqing-1.cmecloud.cn",
+      "eos-chongqing-3-internal.cmecloud.cn",
+      "eos-chongqing-3.cmecloud.cn",
+      "eos-dongguan-1-internal.cmecloud.cn",
+      "eos-dongguan-1.cmecloud.cn",
+      "eos-dongguan-7-internal.cmecloud.cn",
+      "eos-dongguan-7.cmecloud.cn",
+      "eos-dongguan-8-internal.cmecloud.cn",
+      "eos-dongguan-8.cmecloud.cn",
+      "eos-fujian-1-internal.cmecloud.cn",
+      "eos-fujian-1.cmecloud.cn",
+      "eos-gansu-1-internal.cmecloud.cn",
+      "eos-gansu-1.cmecloud.cn",
+      "eos-guangxi-1-internal.cmecloud.cn",
+      "eos-guangxi-1.cmecloud.cn",
+      "eos-guangzhou-1-internal.cmecloud.cn",
+      "eos-guangzhou-1.cmecloud.cn",
+      "eos-guiyang-1-internal.cmecloud.cn",
+      "eos-guiyang-1.cmecloud.cn",
+      "eos-guiyang-4-internal.cmecloud.cn",
+      "eos-guiyang-4.cmecloud.cn",
+      "eos-hainan-1-internal.cmecloud.cn",
+      "eos-hainan-1.cmecloud.cn",
+      "eos-hebei-1-internal.cmecloud.cn",
+      "eos-hebei-1.cmecloud.cn",
+      "eos-heilongjiang-1-internal.cmecloud.cn",
+      "eos-heilongjiang-1.cmecloud.cn",
+      "eos-hubei-1-internal.cmecloud.cn",
+      "eos-hubei-1.cmecloud.cn",
+      "eos-huhehaote-1-internal.cmecloud.cn",
+      "eos-huhehaote-1.cmecloud.cn",
+      "eos-huhehaote-6-internal.cmecloud.cn",
+      "eos-huhehaote-6.cmecloud.cn",
+      "eos-hunan-1-internal.cmecloud.cn",
+      "eos-hunan-1.cmecloud.cn",
+      "eos-jiangxi-1-internal.cmecloud.cn",
+      "eos-jiangxi-1.cmecloud.cn",
+      "eos-jilin-1-internal.cmecloud.cn",
+      "eos-jilin-1.cmecloud.cn",
+      "eos-jinan-1-internal.cmecloud.cn",
+      "eos-jinan-1.cmecloud.cn",
+      "eos-liaoning-1-internal.cmecloud.cn",
+      "eos-liaoning-1.cmecloud.cn",
+      "eos-ningbo-1-internal.cmecloud.cn",
+      "eos-ningbo-1.cmecloud.cn",
+      "eos-shanghai-1-internal.cmecloud.cn",
+      "eos-shanghai-1.cmecloud.cn",
+      "eos-shanghai-2-internal.cmecloud.cn",
+      "eos-shanghai-2.cmecloud.cn",
+      "eos-shanxi-1-internal.cmecloud.cn",
+      "eos-shanxi-1.cmecloud.cn",
+      "eos-suzhou-4-internal.cmecloud.cn",
+      "eos-suzhou-4.cmecloud.cn",
+      "eos-tianjin-1-internal.cmecloud.cn",
+      "eos-tianjin-1.cmecloud.cn",
+      "eos-wuxi-1-internal.cmecloud.cn",
+      "eos-wuxi-1.cmecloud.cn",
+      "eos-wuxi-5-internal.cmecloud.cn",
+      "eos-wuxi-5.cmecloud.cn",
+      "eos-xian-1-internal.cmecloud.cn",
+      "eos-xian-1.cmecloud.cn",
+      "eos-xinjiang-1-internal.cmecloud.cn",
+      "eos-xinjiang-1.cmecloud.cn",
+      "eos-yunnan-2-internal.cmecloud.cn",
+      "eos-yunnan-2.cmecloud.cn",
+      "eos-zhengzhou-1-internal.cmecloud.cn",
+      "eos-zhengzhou-1.cmecloud.cn",
+      "eos-zhuzhou-1-internal.cmecloud.cn",
+      "eos-zhuzhou-1.cmecloud.cn",
+      "eos.anhui-2-internal.cmecloud.cn",
+      "eos.anhui-2.cmecloud.cn",
+      "eos.anhui-3-internal.cmecloud.cn",
+      "eos.anhui-3.cmecloud.cn",
+      "eos.beijing-5-internal.cmecloud.cn",
+      "eos.beijing-5.cmecloud.cn",
+      "eos.chengdu-7-internal.cmecloud.cn",
+      "eos.chengdu-7.cmecloud.cn",
+      "eos.fenhu-1-internal.cmecloud.cn",
+      "eos.fenhu-1.cmecloud.cn",
+      "eos.fujian-2-internal.cmecloud.cn",
+      "eos.fujian-2.cmecloud.cn",
+      "eos.fujian-3-internal.cmecloud.cn",
+      "eos.fujian-3.cmecloud.cn",
+      "eos.gansu-2-internal.cmecloud.cn",
+      "eos.gansu-2.cmecloud.cn",
+      "eos.guangxi-2-internal.cmecloud.cn",
+      "eos.guangxi-2.cmecloud.cn",
+      "eos.hebei-2-internal.cmecloud.cn",
+      "eos.hebei-2.cmecloud.cn",
+      "eos.heilongjiang-2-internal.cmecloud.cn",
+      "eos.heilongjiang-2.cmecloud.cn",
+      "eos.hubei-2-internal.cmecloud.cn",
+      "eos.hubei-2.cmecloud.cn",
+      "eos.hubei-3-internal.cmecloud.cn",
+      "eos.hubei-3.cmecloud.cn",
+      "eos.jiangxi-2-internal.cmecloud.cn",
+      "eos.jiangxi-2.cmecloud.cn",
+      "eos.jilin-2-internal.cmecloud.cn",
+      "eos.jilin-2.cmecloud.cn",
+      "eos.jinan-4-internal.cmecloud.cn",
+      "eos.jinan-4.cmecloud.cn",
+      "eos.liaoning-2-internal.cmecloud.cn",
+      "eos.liaoning-2.cmecloud.cn",
+      "eos.ningbo-6-internal.cmecloud.cn",
+      "eos.ningbo-6.cmecloud.cn",
+      "eos.ningxia-1-internal.cmecloud.cn",
+      "eos.ningxia-1.cmecloud.cn",
+      "eos.qinghai-1-internal.cmecloud.cn",
+      "eos.qinghai-1.cmecloud.cn",
+      "eos.shanxi-2-internal.cmecloud.cn",
+      "eos.shanxi-2.cmecloud.cn",
+      "eos.shanxi-3-internal.cmecloud.cn",
+      "eos.shanxi-3.cmecloud.cn",
+      "eos.suzhou-6-internal.cmecloud.cn",
+      "eos.suzhou-6.cmecloud.cn",
+      "eos.xian-2-internal.cmecloud.cn",
+      "eos.xian-2.cmecloud.cn",
+      "eos.xinjiang-2-internal.cmecloud.cn",
+      "eos.xinjiang-2.cmecloud.cn",
+      "eos.xizang-1-internal.cmecloud.cn",
+      "eos.xizang-1.cmecloud.cn",
+      "eos.zhengzhou-4-internal.cmecloud.cn",
+      "eos.zhengzhou-4.cmecloud.cn",
+      "fjoss.xstore.ctyun.cn",
+      "fsh.bcebos.com",
+      "fujian-25.zos.ctyun.cn",
+      "fwh.bcebos.com",
+      "gansu-2.zos.ctyun.cn",
+      "gd2.qingstor.com",
+      "gd2.qsstor.com",
+      "gd5oss.ctyunxs.cn",
+      "gdoss.xstore.ctyun.cn",
+      "gsbyoss.ctyunxs.cn",
+      "gsdxoss.xstore.ctyun.cn",
+      "gsjqoss.ctyunxs.cn",
+      "gsjyoss.ctyunxs.cn",
+      "gsoss.xstore.ctyun.cn",
+      "gsqyoss.xstore.ctyun.cn",
+      "gszyoss.ctyunxs.cn",
+      "guangdong-5.zos.ctyun.cn",
+      "guangxi-5.zos.ctyun.cn",
+      "guizhou-3.zos.ctyun.cn",
+      "gx10oss.ctyunxs.cn",
+      "gxoss.xstore.ctyun.cn",
+      "gz.bcebos.com",
+      "gz9oss.ctyunxs.cn",
+      "gzoss.xstore.ctyun.cn",
+      "hainan-2.zos.ctyun.cn",
+      "hangzhou-2.zos.ctyun.cn",
+      "hangzhou-7-internal.zos.ctyun.cn",
+      "hangzhou7.zos.ctyun.cn",
+      "hb4oss.xstore.ctyun.cn",
+      "hb6oss.xstore.ctyun.cn",
+      "hboss.xstore.ctyun.cn",
+      "hebei-3.zos.ctyun.cn",
+      "heoss.xstore.ctyun.cn",
+      "hi3oss.ctyunxs.cn",
+      "hioss.xstore.ctyun.cn",
+      "hloss.xstore.ctyun.cn",
+      "hn12oss.ctyunxs.cn",
+      "hn13oss.ctyunxs.cn",
+      "hn5oss.xstore.ctyun.cn",
+      "hn6oss.xstore.ctyun.cn",
+      "hn7oss.xstore.ctyun.cn",
+      "hnoss.xstore.ctyun.cn",
+      "huabei-2-internal.zos.ctyun.cn",
+      "huabei-2.zos.ctyun.cn",
+      "huadong-1.ctyunzos.cn",
+      "huanan-2-internal.zos.ctyun.cn",
+      "huanan2.zos.ctyun.cn",
+      "hubei-4.zos.ctyun.cn",
+      "hubei-41-internal.zos.ctyun.cn",
+      "hubei-41.zos.ctyun.cn",
+      "huhehaote-3-internal.zos.ctyun.cn",
+      "huhehaote3.zos.ctyun.cn",
+      "hunan-4.zos.ctyun.cn",
+      "internal-cn-bj.ufileos.com",
+      "internal-cn-gd-02.ufileos.com",
+      "internal-cn-guiyang1.ufileos.com",
+      "internal-cn-sh2-01.ufileos.com",
+      "internal-cn-wlcb.ufileos.com",
+      "internal.s3-cn-bj.ufileos.com",
+      "internal.s3-cn-gd.ufileos.com",
+      "internal.s3-cn-guiyang1.ufileos.com",
+      "internal.s3-cn-sh2.ufileos.com",
+      "internal.s3-cn-wlcb.ufileos.com",
+      "iovip-cn-east-2.qiniuio.com",
+      "iovip-z0.qiniuio.com",
+      "iovip-z1.qiniuio.com",
+      "iovip-z2.qiniuio.com",
+      "jiangsu-10-internal.zos.ctyun.cn",
+      "jiangsu-10.zos.ctyun.cn",
+      "jiujiang-2.zos.ctyun.cn",
+      "jloss.xstore.ctyun.cn",
+      "js6oss.ctyunxs.cn",
+      "jx6oss.ctyunxs.cn",
+      "jxoss.xstore.ctyun.cn",
+      "ks3-cn-beijing-internal.ksyuncs.com",
+      "ks3-cn-beijing.ksyuncs.com",
+      "ks3-cn-guangzhou-internal.ksyuncs.com",
+      "ks3-cn-guangzhou.ksyuncs.com",
+      "ks3-cn-ningxia-internal.ksyuncs.com",
+      "ks3-cn-ningxia.ksyuncs.com",
+      "ks3-cn-qinghai-internal.ksyuncs.com",
+      "ks3-cn-qinghai.ksyuncs.com",
+      "ks3-cn-qingyang-internal.ksyuncs.com",
+      "ks3-cn-qingyang.ksyuncs.com",
+      "ks3-cn-shanghai-internal.ksyuncs.com",
+      "ks3-cn-shanghai.ksyuncs.com",
+      "ks3-jr-beijing-internal.ksyuncs.com",
+      "ks3-jr-beijing.ksyuncs.com",
+      "ks3-jr-shanghai-internal.ksyuncs.com",
+      "ks3-jr-shanghai.ksyuncs.com",
+      "lasa-3.zos.ctyun.cn",
+      "liaoning-5.zos.ctyun.cn",
+      "lnoss.ctyunxs.cn",
+      "nanchang5.zos.ctyun.cn",
+      "nanjing-5.zos.ctyun.cn",
+      "neimeng-6.zos.ctyun.cn",
+      "nm8oss.ctyunxs.cn",
+      "nmoss.xstore.ctyun.cn",
+      "nos-eastchina1.126.net",
+      "nxoss.xstore.ctyun.cn",
+      "obs-gzgy2-internal.cucloud.cn",
+      "obs-gzgy2.cucloud.cn",
+      "obs-helf-internal.cucloud.cn",
+      "obs-helf.cucloud.cn",
+      "obs-helf9-internal.cucloud.cn",
+      "obs-helf9.cucloud.cn",
+      "obs-nmhhht2-internal.cucloud.cn",
+      "obs-nmhhht2.cucloud.cn",
+      "obs-private.cn-east-3.myhuaweicloud.com",
+      "obs-private.cn-north-4.myhuaweicloud.com",
+      "obs.cn-east-2.myhuaweicloud.com",
+      "obs.cn-east-3.myhuaweicloud.com",
+      "obs.cn-east-4.myhuaweicloud.com",
+      "obs.cn-east-5.myhuaweicloud.com",
+      "obs.cn-north-1.myhuaweicloud.com",
+      "obs.cn-north-12.myhuaweicloud.com",
+      "obs.cn-north-4.myhuaweicloud.com",
+      "obs.cn-north-9.myhuaweicloud.com",
+      "obs.cn-south-1.myhuaweicloud.com",
+      "obs.cn-south-2.myhuaweicloud.com",
+      "obs.cn-south-4.myhuaweicloud.com",
+      "obs.cn-southwest-2.myhuaweicloud.com",
+      "obs.dualstack.cn-east-3.myhuaweicloud.com",
+      "obs.dualstack.cn-east-4.myhuaweicloud.com",
+      "obs.dualstack.cn-east-5.myhuaweicloud.com",
+      "obs.dualstack.cn-north-12.myhuaweicloud.com",
+      "obs.dualstack.cn-north-4.myhuaweicloud.com",
+      "obs.dualstack.cn-north-9.myhuaweicloud.com",
+      "obs.dualstack.cn-south-1.myhuaweicloud.com",
+      "obs.dualstack.cn-southwest-2.myhuaweicloud.com",
+      "oos-ahwh.ctyunapi.cn",
+      "oos-gdsz.ctyunapi.cn",
+      "oos-gslz.ctyunapi.cn",
+      "oos-gzgy.ctyunapi.cn",
+      "oos-hazz.ctyunapi.cn",
+      "oos-hbwh.ctyunapi.cn",
+      "oos-hz1.ctyunapi.cn",
+      "oos-js.ctyunapi.cn",
+      "oos-jssz.ctyunapi.cn",
+      "oos-lnsy.ctyunapi.cn",
+      "oos-nm1.ctyunapi.cn",
+      "oos-sccd.ctyunapi.cn",
+      "oos-sdqd.ctyunapi.cn",
+      "oos-sh2.ctyunapi.cn",
+      "oos-sh7.ctyunapi.cn",
+      "oos-tj6.ctyunapi.cn",
+      "oos-xjwlmq.ctyunapi.cn",
+      "oss-cn-beijing-finance-1-internal.aliyuncs.com",
+      "oss-cn-beijing-finance-1-pub-internal.aliyuncs.com",
+      "oss-cn-beijing-finance-1-pub.aliyuncs.com",
+      "oss-cn-beijing-internal.aliyuncs.com",
+      "oss-cn-beijing.aliyuncs.com",
+      "oss-cn-chengdu-internal.aliyuncs.com",
+      "oss-cn-chengdu.aliyuncs.com",
+      "oss-cn-guangzhou-internal.aliyuncs.com",
+      "oss-cn-guangzhou.aliyuncs.com",
+      "oss-cn-hangzhou-internal.aliyuncs.com",
+      "oss-cn-hangzhou.aliyuncs.com",
+      "oss-cn-heyuan-internal.aliyuncs.com",
+      "oss-cn-heyuan.aliyuncs.com",
+      "oss-cn-huhehaote-internal.aliyuncs.com",
+      "oss-cn-huhehaote.aliyuncs.com",
+      "oss-cn-hzfinance-internal.aliyuncs.com",
+      "oss-cn-hzfinance.aliyuncs.com",
+      "oss-cn-hzjbp-a-internal.aliyuncs.com",
+      "oss-cn-hzjbp-b-internal.aliyuncs.com",
+      "oss-cn-north-1-internal.unicloudsrv.com",
+      "oss-cn-north-1.unicloudsrv.com",
+      "oss-cn-north-2-gov-1-internal.aliyuncs.com",
+      "oss-cn-north-2-gov-1.aliyuncs.com",
+      "oss-cn-north-2.unicloudsrv.com",
+      "oss-cn-qingdao-internal.aliyuncs.com",
+      "oss-cn-qingdao.aliyuncs.com",
+      "oss-cn-shanghai-finance-1-internal.aliyuncs.com",
+      "oss-cn-shanghai-finance-1-pub-internal.aliyuncs.com",
+      "oss-cn-shanghai-finance-1-pub.aliyuncs.com",
+      "oss-cn-shanghai-internal.aliyuncs.com",
+      "oss-cn-shanghai.aliyuncs.com",
+      "oss-cn-shenzhen-finance-1-internal.aliyuncs.com",
+      "oss-cn-shenzhen-internal.aliyuncs.com",
+      "oss-cn-shenzhen.aliyuncs.com",
+      "oss-cn-szfinance-internal.aliyuncs.com",
+      "oss-cn-szfinance.aliyuncs.com",
+      "oss-cn-wuhan-lr-internal.aliyuncs.com",
+      "oss-cn-wuhan-lr.aliyuncs.com",
+      "oss-cn-wulanchabu-internal.aliyuncs.com",
+      "oss-cn-wulanchabu.aliyuncs.com",
+      "oss-cn-zhangjiakou-internal.aliyuncs.com",
+      "oss-cn-zhangjiakou.aliyuncs.com",
+      "oss-cn-zhongwei-internal.aliyuncs.com",
+      "oss-cn-zhongwei.aliyuncs.com",
+      "oss-internal.cn-east-1.jcloudcs.com",
+      "oss-internal.cn-east-2.jcloudcs.com",
+      "oss-internal.cn-north-1.jcloudcs.com",
+      "oss-internal.cn-south-1.jcloudcs.com",
+      "oss-rg-china-mainland.aliyuncs.com",
+      "oss.cn-east-1.jcloudcs.com",
+      "oss.cn-east-2.jcloudcs.com",
+      "oss.cn-north-1.jcloudcs.com",
+      "oss.cn-north-3.inspurcloudoss.com",
+      "oss.cn-south-1.inspurcloudoss.com",
+      "oss.cn-south-1.jcloudcs.com",
+      "pek3a.qingstor.com",
+      "pek3a.qsstor.com",
+      "pek3b.qingstor.com",
+      "pek3b.qsstor.com",
+      "qh3oss.xstore.ctyun.cn",
+      "qh4oss.xstore.ctyun.cn",
+      "qhoss.xstore.ctyun.cn",
+      "qinghai-2.zos.ctyun.cn",
+      "qingyang2.zos.ctyun.cn",
+      "rs-cn-east-2.qiniuapi.com",
+      "rs-z0.qiniuapi.com",
+      "rs-z1.qiniuapi.com",
+      "rs-z2.qiniuapi.com",
+      "rsf-cn-east-2.qiniuapi.com",
+      "rsf-z0.qiniuapi.com",
+      "rsf-z1.qiniuapi.com",
+      "rsf-z2.qiniuapi.com",
+      "s3-cn-bj.ufileos.com",
+      "s3-cn-gd.ufileos.com",
+      "s3-cn-guiyang1.ufileos.com",
+      "s3-cn-sh2.ufileos.com",
+      "s3-cn-wlcb.ufileos.com",
+      "s3-internal.cn-north-1.jdcloud-oss.com",
+      "s3.bd.bcebos.com",
+      "s3.bj.bcebos.com",
+      "s3.cn-east-1.jcloudcs.com",
+      "s3.cn-east-1.qiniucs.com",
+      "s3.cn-east-2.jcloudcs.com",
+      "s3.cn-east-2.qiniucs.com",
+      "s3.cn-north-1.jcloudcs.com",
+      "s3.cn-north-1.jdcloud-oss.com",
+      "s3.cn-north-1.qiniucs.com",
+      "s3.cn-south-1.jcloudcs.com",
+      "s3.cn-south-1.qiniucs.com",
+      "s3.fwh.bcebos.com",
+      "s3.gd2.qingstor.com",
+      "s3.gz.bcebos.com",
+      "s3.pek3a.qingstor.com",
+      "s3.pek3a.qsstor.com",
+      "s3.pek3b.qingstor.com",
+      "s3.pek3b.qsstor.com",
+      "s3.su.bcebos.com",
+      "scoss.xstore.ctyun.cn",
+      "sdoss.ctyunxs.cn",
+      "sh1a.qingstor.com",
+      "sh1a.qsstor.com",
+      "shandong-20-internal.zos.ctyun.cn",
+      "shandong-20.zos.ctyun.cn",
+      "shanghai-15-internal.zos.ctyun.cn",
+      "shanghai-7.zos.ctyun.cn",
+      "shanghai-9.zos.ctyun.cn",
+      "shanghai15.zos.ctyun.cn",
+      "shanxi-2.zos.ctyun.cn",
+      "shenyang8.zos.ctyun.cn",
+      "shoss.xstore.ctyun.cn",
+      "sichuan-2.zos.ctyun.cn",
+      "snoss.xstore.ctyun.cn",
+      "snyaoss.xstore.ctyun.cn",
+      "su.bcebos.com",
+      "sx3oss.ctyunxs.cn",
+      "sxoss.xstore.ctyun.cn",
+      "taiyuan-4-internal.zos.ctyun.cn",
+      "taiyuan4.zos.ctyun.cn",
+      "tj3oss.ctyunxs.cn",
+      "tjoss.xstore.ctyun.cn",
+      "tos-cn-beijing.ivolces.cn",
+      "tos-cn-beijing.ivolces.com",
+      "tos-cn-beijing.volces.cn",
+      "tos-cn-beijing.volces.com",
+      "tos-cn-guangzhou.ivolces.cn",
+      "tos-cn-guangzhou.ivolces.com",
+      "tos-cn-guangzhou.volces.cn",
+      "tos-cn-guangzhou.volces.com",
+      "tos-cn-shanghai.ivolces.cn",
+      "tos-cn-shanghai.ivolces.com",
+      "tos-cn-shanghai.volces.cn",
+      "tos-cn-shanghai.volces.com",
+      "tos-s3-cn-beijing.ivolces.cn",
+      "tos-s3-cn-beijing.ivolces.com",
+      "tos-s3-cn-beijing.volces.cn",
+      "tos-s3-cn-beijing.volces.com",
+      "tos-s3-cn-guangzhou.ivolces.cn",
+      "tos-s3-cn-guangzhou.ivolces.com",
+      "tos-s3-cn-guangzhou.volces.cn",
+      "tos-s3-cn-guangzhou.volces.com",
+      "tos-s3-cn-shanghai.ivolces.cn",
+      "tos-s3-cn-shanghai.ivolces.com",
+      "tos-s3-cn-shanghai.volces.cn",
+      "tos-s3-cn-shanghai.volces.com",
+      "ufile.cn-north-02.ucloud.cn",
+      "up-cn-east-2.qiniup.com",
+      "up-z0.qiniup.com",
+      "up-z1.qiniup.com",
+      "up-z2.qiniup.com",
+      "wuhu-4-internal.zos.ctyun.cn",
+      "wuhu4.zos.ctyun.cn",
+      "wulumuqi-7.zos.ctyun.cn",
+      "wulumuqi27.zos.ctyun.cn",
+      "xiamen3.zos.ctyun.cn",
+      "xian-5.zos.ctyun.cn",
+      "xian-7-internal.zos.ctyun.cn",
+      "xian7.zos.ctyun.cn",
+      "xinan-1-internal.zos.ctyun.cn",
+      "xinan-2-internal.zos.ctyun.cn",
+      "xinan1.zos.ctyun.cn",
+      "xinan2.zos.ctyun.cn",
+      "xjoss.ctyunxs.cn",
+      "xzoss.xstore.ctyun.cn",
+      "ynoss.xstore.ctyun.cn",
+      "yq.bcebos.com",
+      "yunnan-2.zos.ctyun.cn",
+      "zhengzhou-5-internal.zos.ctyun.cn",
+      "zhengzhou5.zos.ctyun.cn",
+      "zhongwei16.zos.ctyun.cn",
+      "zj4oss.ctyunxs.cn"
+    ]
   },
   {
     "name": "China Construction Bank",
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 1,
     "suffix": 14,
-    "domain_rules": 14,
+    "domain_rules": 15,
     "path": "canonical/China Construction Bank.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "China Eastern Airlines",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/China Eastern Airlines.canonical.txt",
     "status": "generated"
   },
   {
@@ -3043,6 +4490,28 @@
     "status": "generated"
   },
   {
+    "name": "China Guangfa Bank",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 4,
+    "suffix": 0,
+    "domain_rules": 4,
+    "path": "canonical/China Guangfa Bank.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "China Industrial Securities Global Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/China Industrial Securities Global Fund.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "China Merchants Bank",
     "categories": [
       "China-Native"
@@ -3051,6 +4520,17 @@
     "suffix": 20,
     "domain_rules": 20,
     "path": "canonical/China Merchants Bank.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "China PPP Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/China PPP Fund.canonical.txt",
     "status": "generated"
   },
   {
@@ -3065,6 +4545,28 @@
     "status": "generated"
   },
   {
+    "name": "China Resources Yuanta Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/China Resources Yuanta Fund.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "China Securities Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/China Securities Fund.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "China Securities Intl",
     "categories": [
       "Banks"
@@ -3076,15 +4578,573 @@
     "status": "generated"
   },
   {
+    "name": "China Southern Airlines",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/China Southern Airlines.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "China Southern Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/China Southern Fund.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "China United Airlines",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/China United Airlines.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "China Youth Online",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/China Youth Online.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "China-Native",
     "categories": [
       "China-Native",
       "Domestic aggregate"
     ],
-    "exact": 30,
-    "suffix": 8011,
-    "domain_rules": 8041,
+    "exact": 116,
+    "suffix": 8489,
+    "domain_rules": 8605,
     "path": "canonical/China-Native.canonical.txt",
+    "status": "generated",
+    "preserve_suffix": [
+      "ah9oss.ctyunxs.cn",
+      "ahoss.xstore.ctyun.cn",
+      "anhui-4.zos.ctyun.cn",
+      "bd.bcebos.com",
+      "beijing-5.zos.ctyun.cn",
+      "bj.bcebos.com",
+      "cd.bcebos.com",
+      "changsha-42-internal.zos.ctyun.cn",
+      "changsha42.zos.ctyun.cn",
+      "chongqing-2.zos.ctyun.cn",
+      "cn-beijing.oss.aliyuncs.com",
+      "cn-bj.ufileos.com",
+      "cn-chengdu.oss.aliyuncs.com",
+      "cn-gd.ufileos.com",
+      "cn-guangzhou.oss.aliyuncs.com",
+      "cn-guiyang1.ufileos.com",
+      "cn-hangzhou-finance.oss.aliyuncs.com",
+      "cn-hangzhou.oss.aliyuncs.com",
+      "cn-heyuan.oss.aliyuncs.com",
+      "cn-huhehaote.oss.aliyuncs.com",
+      "cn-north-2-gov-1.oss.aliyuncs.com",
+      "cn-qingdao.oss.aliyuncs.com",
+      "cn-sh2.ufileos.com",
+      "cn-shanghai-finance.oss.aliyuncs.com",
+      "cn-shanghai.oss.aliyuncs.com",
+      "cn-shenzhen-finance.oss.aliyuncs.com",
+      "cn-shenzhen.oss.aliyuncs.com",
+      "cn-wlcb.ufileos.com",
+      "cn-wulanchabu.oss.aliyuncs.com",
+      "cn-zhangjiakou.oss.aliyuncs.com",
+      "cos-dualstack.ap-shanghai.myqcloud.com",
+      "cos-internal.ap-chengdu.tencentcos.cn",
+      "cos.ap-beijing-1.myqcloud.com",
+      "cos.ap-beijing-fsi.myqcloud.com",
+      "cos.ap-beijing.myqcloud.com",
+      "cos.ap-chengdu.myqcloud.com",
+      "cos.ap-chongqing.myqcloud.com",
+      "cos.ap-guangzhou.myqcloud.com",
+      "cos.ap-guangzhou.tencentcos.cn",
+      "cos.ap-nanjing.myqcloud.com",
+      "cos.ap-shanghai-fsi.myqcloud.com",
+      "cos.ap-shanghai.myqcloud.com",
+      "cos.ap-shenzhen-fsi.myqcloud.com",
+      "cq4oss.ctyunxs.cn",
+      "cq5oss.ctyunxs.cn",
+      "cqoss.xstore.ctyun.cn",
+      "eos-anhui-1-internal.cmecloud.cn",
+      "eos-anhui-1.cmecloud.cn",
+      "eos-beijing-1-internal.cmecloud.cn",
+      "eos-beijing-1.cmecloud.cn",
+      "eos-beijing-2-internal.cmecloud.cn",
+      "eos-beijing-2.cmecloud.cn",
+      "eos-beijing-4-internal.cmecloud.cn",
+      "eos-beijing-4.cmecloud.cn",
+      "eos-beijing-7-internal.cmecloud.cn",
+      "eos-beijing-7.cmecloud.cn",
+      "eos-chengdu-1-internal.cmecloud.cn",
+      "eos-chengdu-1.cmecloud.cn",
+      "eos-chengdu-6-internal.cmecloud.cn",
+      "eos-chengdu-6.cmecloud.cn",
+      "eos-chongqing-1-internal.cmecloud.cn",
+      "eos-chongqing-1.cmecloud.cn",
+      "eos-chongqing-3-internal.cmecloud.cn",
+      "eos-chongqing-3.cmecloud.cn",
+      "eos-dongguan-1-internal.cmecloud.cn",
+      "eos-dongguan-1.cmecloud.cn",
+      "eos-dongguan-7-internal.cmecloud.cn",
+      "eos-dongguan-7.cmecloud.cn",
+      "eos-dongguan-8-internal.cmecloud.cn",
+      "eos-dongguan-8.cmecloud.cn",
+      "eos-fujian-1-internal.cmecloud.cn",
+      "eos-fujian-1.cmecloud.cn",
+      "eos-gansu-1-internal.cmecloud.cn",
+      "eos-gansu-1.cmecloud.cn",
+      "eos-guangxi-1-internal.cmecloud.cn",
+      "eos-guangxi-1.cmecloud.cn",
+      "eos-guangzhou-1-internal.cmecloud.cn",
+      "eos-guangzhou-1.cmecloud.cn",
+      "eos-guiyang-1-internal.cmecloud.cn",
+      "eos-guiyang-1.cmecloud.cn",
+      "eos-guiyang-4-internal.cmecloud.cn",
+      "eos-guiyang-4.cmecloud.cn",
+      "eos-hainan-1-internal.cmecloud.cn",
+      "eos-hainan-1.cmecloud.cn",
+      "eos-hebei-1-internal.cmecloud.cn",
+      "eos-hebei-1.cmecloud.cn",
+      "eos-heilongjiang-1-internal.cmecloud.cn",
+      "eos-heilongjiang-1.cmecloud.cn",
+      "eos-hubei-1-internal.cmecloud.cn",
+      "eos-hubei-1.cmecloud.cn",
+      "eos-huhehaote-1-internal.cmecloud.cn",
+      "eos-huhehaote-1.cmecloud.cn",
+      "eos-huhehaote-6-internal.cmecloud.cn",
+      "eos-huhehaote-6.cmecloud.cn",
+      "eos-hunan-1-internal.cmecloud.cn",
+      "eos-hunan-1.cmecloud.cn",
+      "eos-jiangxi-1-internal.cmecloud.cn",
+      "eos-jiangxi-1.cmecloud.cn",
+      "eos-jilin-1-internal.cmecloud.cn",
+      "eos-jilin-1.cmecloud.cn",
+      "eos-jinan-1-internal.cmecloud.cn",
+      "eos-jinan-1.cmecloud.cn",
+      "eos-liaoning-1-internal.cmecloud.cn",
+      "eos-liaoning-1.cmecloud.cn",
+      "eos-ningbo-1-internal.cmecloud.cn",
+      "eos-ningbo-1.cmecloud.cn",
+      "eos-shanghai-1-internal.cmecloud.cn",
+      "eos-shanghai-1.cmecloud.cn",
+      "eos-shanghai-2-internal.cmecloud.cn",
+      "eos-shanghai-2.cmecloud.cn",
+      "eos-shanxi-1-internal.cmecloud.cn",
+      "eos-shanxi-1.cmecloud.cn",
+      "eos-suzhou-4-internal.cmecloud.cn",
+      "eos-suzhou-4.cmecloud.cn",
+      "eos-tianjin-1-internal.cmecloud.cn",
+      "eos-tianjin-1.cmecloud.cn",
+      "eos-wuxi-1-internal.cmecloud.cn",
+      "eos-wuxi-1.cmecloud.cn",
+      "eos-wuxi-5-internal.cmecloud.cn",
+      "eos-wuxi-5.cmecloud.cn",
+      "eos-xian-1-internal.cmecloud.cn",
+      "eos-xian-1.cmecloud.cn",
+      "eos-xinjiang-1-internal.cmecloud.cn",
+      "eos-xinjiang-1.cmecloud.cn",
+      "eos-yunnan-2-internal.cmecloud.cn",
+      "eos-yunnan-2.cmecloud.cn",
+      "eos-zhengzhou-1-internal.cmecloud.cn",
+      "eos-zhengzhou-1.cmecloud.cn",
+      "eos-zhuzhou-1-internal.cmecloud.cn",
+      "eos-zhuzhou-1.cmecloud.cn",
+      "eos.anhui-2-internal.cmecloud.cn",
+      "eos.anhui-2.cmecloud.cn",
+      "eos.anhui-3-internal.cmecloud.cn",
+      "eos.anhui-3.cmecloud.cn",
+      "eos.beijing-5-internal.cmecloud.cn",
+      "eos.beijing-5.cmecloud.cn",
+      "eos.chengdu-7-internal.cmecloud.cn",
+      "eos.chengdu-7.cmecloud.cn",
+      "eos.fenhu-1-internal.cmecloud.cn",
+      "eos.fenhu-1.cmecloud.cn",
+      "eos.fujian-2-internal.cmecloud.cn",
+      "eos.fujian-2.cmecloud.cn",
+      "eos.fujian-3-internal.cmecloud.cn",
+      "eos.fujian-3.cmecloud.cn",
+      "eos.gansu-2-internal.cmecloud.cn",
+      "eos.gansu-2.cmecloud.cn",
+      "eos.guangxi-2-internal.cmecloud.cn",
+      "eos.guangxi-2.cmecloud.cn",
+      "eos.hebei-2-internal.cmecloud.cn",
+      "eos.hebei-2.cmecloud.cn",
+      "eos.heilongjiang-2-internal.cmecloud.cn",
+      "eos.heilongjiang-2.cmecloud.cn",
+      "eos.hubei-2-internal.cmecloud.cn",
+      "eos.hubei-2.cmecloud.cn",
+      "eos.hubei-3-internal.cmecloud.cn",
+      "eos.hubei-3.cmecloud.cn",
+      "eos.jiangxi-2-internal.cmecloud.cn",
+      "eos.jiangxi-2.cmecloud.cn",
+      "eos.jilin-2-internal.cmecloud.cn",
+      "eos.jilin-2.cmecloud.cn",
+      "eos.jinan-4-internal.cmecloud.cn",
+      "eos.jinan-4.cmecloud.cn",
+      "eos.liaoning-2-internal.cmecloud.cn",
+      "eos.liaoning-2.cmecloud.cn",
+      "eos.ningbo-6-internal.cmecloud.cn",
+      "eos.ningbo-6.cmecloud.cn",
+      "eos.ningxia-1-internal.cmecloud.cn",
+      "eos.ningxia-1.cmecloud.cn",
+      "eos.qinghai-1-internal.cmecloud.cn",
+      "eos.qinghai-1.cmecloud.cn",
+      "eos.shanxi-2-internal.cmecloud.cn",
+      "eos.shanxi-2.cmecloud.cn",
+      "eos.shanxi-3-internal.cmecloud.cn",
+      "eos.shanxi-3.cmecloud.cn",
+      "eos.suzhou-6-internal.cmecloud.cn",
+      "eos.suzhou-6.cmecloud.cn",
+      "eos.xian-2-internal.cmecloud.cn",
+      "eos.xian-2.cmecloud.cn",
+      "eos.xinjiang-2-internal.cmecloud.cn",
+      "eos.xinjiang-2.cmecloud.cn",
+      "eos.xizang-1-internal.cmecloud.cn",
+      "eos.xizang-1.cmecloud.cn",
+      "eos.zhengzhou-4-internal.cmecloud.cn",
+      "eos.zhengzhou-4.cmecloud.cn",
+      "fjoss.xstore.ctyun.cn",
+      "fsh.bcebos.com",
+      "fujian-25.zos.ctyun.cn",
+      "fwh.bcebos.com",
+      "gansu-2.zos.ctyun.cn",
+      "gd2.qingstor.com",
+      "gd2.qsstor.com",
+      "gd5oss.ctyunxs.cn",
+      "gdoss.xstore.ctyun.cn",
+      "gsbyoss.ctyunxs.cn",
+      "gsdxoss.xstore.ctyun.cn",
+      "gsjqoss.ctyunxs.cn",
+      "gsjyoss.ctyunxs.cn",
+      "gsoss.xstore.ctyun.cn",
+      "gsqyoss.xstore.ctyun.cn",
+      "gszyoss.ctyunxs.cn",
+      "guangdong-5.zos.ctyun.cn",
+      "guangxi-5.zos.ctyun.cn",
+      "guizhou-3.zos.ctyun.cn",
+      "gx10oss.ctyunxs.cn",
+      "gxoss.xstore.ctyun.cn",
+      "gz.bcebos.com",
+      "gz9oss.ctyunxs.cn",
+      "gzoss.xstore.ctyun.cn",
+      "hainan-2.zos.ctyun.cn",
+      "hangzhou-2.zos.ctyun.cn",
+      "hangzhou-7-internal.zos.ctyun.cn",
+      "hangzhou7.zos.ctyun.cn",
+      "hb4oss.xstore.ctyun.cn",
+      "hb6oss.xstore.ctyun.cn",
+      "hboss.xstore.ctyun.cn",
+      "hebei-3.zos.ctyun.cn",
+      "heoss.xstore.ctyun.cn",
+      "hi3oss.ctyunxs.cn",
+      "hioss.xstore.ctyun.cn",
+      "hloss.xstore.ctyun.cn",
+      "hn12oss.ctyunxs.cn",
+      "hn13oss.ctyunxs.cn",
+      "hn5oss.xstore.ctyun.cn",
+      "hn6oss.xstore.ctyun.cn",
+      "hn7oss.xstore.ctyun.cn",
+      "hnoss.xstore.ctyun.cn",
+      "huabei-2-internal.zos.ctyun.cn",
+      "huabei-2.zos.ctyun.cn",
+      "huadong-1.ctyunzos.cn",
+      "huanan-2-internal.zos.ctyun.cn",
+      "huanan2.zos.ctyun.cn",
+      "hubei-4.zos.ctyun.cn",
+      "hubei-41-internal.zos.ctyun.cn",
+      "hubei-41.zos.ctyun.cn",
+      "huhehaote-3-internal.zos.ctyun.cn",
+      "huhehaote3.zos.ctyun.cn",
+      "hunan-4.zos.ctyun.cn",
+      "internal-cn-bj.ufileos.com",
+      "internal-cn-gd-02.ufileos.com",
+      "internal-cn-guiyang1.ufileos.com",
+      "internal-cn-sh2-01.ufileos.com",
+      "internal-cn-wlcb.ufileos.com",
+      "internal.s3-cn-bj.ufileos.com",
+      "internal.s3-cn-gd.ufileos.com",
+      "internal.s3-cn-guiyang1.ufileos.com",
+      "internal.s3-cn-sh2.ufileos.com",
+      "internal.s3-cn-wlcb.ufileos.com",
+      "iovip-cn-east-2.qiniuio.com",
+      "iovip-z0.qiniuio.com",
+      "iovip-z1.qiniuio.com",
+      "iovip-z2.qiniuio.com",
+      "jiangsu-10-internal.zos.ctyun.cn",
+      "jiangsu-10.zos.ctyun.cn",
+      "jiujiang-2.zos.ctyun.cn",
+      "jloss.xstore.ctyun.cn",
+      "js6oss.ctyunxs.cn",
+      "jx6oss.ctyunxs.cn",
+      "jxoss.xstore.ctyun.cn",
+      "ks3-cn-beijing-internal.ksyuncs.com",
+      "ks3-cn-beijing.ksyuncs.com",
+      "ks3-cn-guangzhou-internal.ksyuncs.com",
+      "ks3-cn-guangzhou.ksyuncs.com",
+      "ks3-cn-ningxia-internal.ksyuncs.com",
+      "ks3-cn-ningxia.ksyuncs.com",
+      "ks3-cn-qinghai-internal.ksyuncs.com",
+      "ks3-cn-qinghai.ksyuncs.com",
+      "ks3-cn-qingyang-internal.ksyuncs.com",
+      "ks3-cn-qingyang.ksyuncs.com",
+      "ks3-cn-shanghai-internal.ksyuncs.com",
+      "ks3-cn-shanghai.ksyuncs.com",
+      "ks3-jr-beijing-internal.ksyuncs.com",
+      "ks3-jr-beijing.ksyuncs.com",
+      "ks3-jr-shanghai-internal.ksyuncs.com",
+      "ks3-jr-shanghai.ksyuncs.com",
+      "lasa-3.zos.ctyun.cn",
+      "liaoning-5.zos.ctyun.cn",
+      "lnoss.ctyunxs.cn",
+      "nanchang5.zos.ctyun.cn",
+      "nanjing-5.zos.ctyun.cn",
+      "neimeng-6.zos.ctyun.cn",
+      "nm8oss.ctyunxs.cn",
+      "nmoss.xstore.ctyun.cn",
+      "nos-eastchina1.126.net",
+      "nxoss.xstore.ctyun.cn",
+      "obs-gzgy2-internal.cucloud.cn",
+      "obs-gzgy2.cucloud.cn",
+      "obs-helf-internal.cucloud.cn",
+      "obs-helf.cucloud.cn",
+      "obs-helf9-internal.cucloud.cn",
+      "obs-helf9.cucloud.cn",
+      "obs-nmhhht2-internal.cucloud.cn",
+      "obs-nmhhht2.cucloud.cn",
+      "obs-private.cn-east-3.myhuaweicloud.com",
+      "obs-private.cn-north-4.myhuaweicloud.com",
+      "obs.cn-east-2.myhuaweicloud.com",
+      "obs.cn-east-3.myhuaweicloud.com",
+      "obs.cn-east-4.myhuaweicloud.com",
+      "obs.cn-east-5.myhuaweicloud.com",
+      "obs.cn-north-1.myhuaweicloud.com",
+      "obs.cn-north-12.myhuaweicloud.com",
+      "obs.cn-north-4.myhuaweicloud.com",
+      "obs.cn-north-9.myhuaweicloud.com",
+      "obs.cn-south-1.myhuaweicloud.com",
+      "obs.cn-south-2.myhuaweicloud.com",
+      "obs.cn-south-4.myhuaweicloud.com",
+      "obs.cn-southwest-2.myhuaweicloud.com",
+      "obs.dualstack.cn-east-3.myhuaweicloud.com",
+      "obs.dualstack.cn-east-4.myhuaweicloud.com",
+      "obs.dualstack.cn-east-5.myhuaweicloud.com",
+      "obs.dualstack.cn-north-12.myhuaweicloud.com",
+      "obs.dualstack.cn-north-4.myhuaweicloud.com",
+      "obs.dualstack.cn-north-9.myhuaweicloud.com",
+      "obs.dualstack.cn-south-1.myhuaweicloud.com",
+      "obs.dualstack.cn-southwest-2.myhuaweicloud.com",
+      "oos-ahwh.ctyunapi.cn",
+      "oos-gdsz.ctyunapi.cn",
+      "oos-gslz.ctyunapi.cn",
+      "oos-gzgy.ctyunapi.cn",
+      "oos-hazz.ctyunapi.cn",
+      "oos-hbwh.ctyunapi.cn",
+      "oos-hz1.ctyunapi.cn",
+      "oos-js.ctyunapi.cn",
+      "oos-jssz.ctyunapi.cn",
+      "oos-lnsy.ctyunapi.cn",
+      "oos-nm1.ctyunapi.cn",
+      "oos-sccd.ctyunapi.cn",
+      "oos-sdqd.ctyunapi.cn",
+      "oos-sh2.ctyunapi.cn",
+      "oos-sh7.ctyunapi.cn",
+      "oos-tj6.ctyunapi.cn",
+      "oos-xjwlmq.ctyunapi.cn",
+      "oss-cn-beijing-finance-1-internal.aliyuncs.com",
+      "oss-cn-beijing-finance-1-pub-internal.aliyuncs.com",
+      "oss-cn-beijing-finance-1-pub.aliyuncs.com",
+      "oss-cn-beijing-internal.aliyuncs.com",
+      "oss-cn-beijing.aliyuncs.com",
+      "oss-cn-chengdu-internal.aliyuncs.com",
+      "oss-cn-chengdu.aliyuncs.com",
+      "oss-cn-guangzhou-internal.aliyuncs.com",
+      "oss-cn-guangzhou.aliyuncs.com",
+      "oss-cn-hangzhou-internal.aliyuncs.com",
+      "oss-cn-hangzhou.aliyuncs.com",
+      "oss-cn-heyuan-internal.aliyuncs.com",
+      "oss-cn-heyuan.aliyuncs.com",
+      "oss-cn-huhehaote-internal.aliyuncs.com",
+      "oss-cn-huhehaote.aliyuncs.com",
+      "oss-cn-hzfinance-internal.aliyuncs.com",
+      "oss-cn-hzfinance.aliyuncs.com",
+      "oss-cn-hzjbp-a-internal.aliyuncs.com",
+      "oss-cn-hzjbp-b-internal.aliyuncs.com",
+      "oss-cn-north-1-internal.unicloudsrv.com",
+      "oss-cn-north-1.unicloudsrv.com",
+      "oss-cn-north-2-gov-1-internal.aliyuncs.com",
+      "oss-cn-north-2-gov-1.aliyuncs.com",
+      "oss-cn-north-2.unicloudsrv.com",
+      "oss-cn-qingdao-internal.aliyuncs.com",
+      "oss-cn-qingdao.aliyuncs.com",
+      "oss-cn-shanghai-finance-1-internal.aliyuncs.com",
+      "oss-cn-shanghai-finance-1-pub-internal.aliyuncs.com",
+      "oss-cn-shanghai-finance-1-pub.aliyuncs.com",
+      "oss-cn-shanghai-internal.aliyuncs.com",
+      "oss-cn-shanghai.aliyuncs.com",
+      "oss-cn-shenzhen-finance-1-internal.aliyuncs.com",
+      "oss-cn-shenzhen-internal.aliyuncs.com",
+      "oss-cn-shenzhen.aliyuncs.com",
+      "oss-cn-szfinance-internal.aliyuncs.com",
+      "oss-cn-szfinance.aliyuncs.com",
+      "oss-cn-wuhan-lr-internal.aliyuncs.com",
+      "oss-cn-wuhan-lr.aliyuncs.com",
+      "oss-cn-wulanchabu-internal.aliyuncs.com",
+      "oss-cn-wulanchabu.aliyuncs.com",
+      "oss-cn-zhangjiakou-internal.aliyuncs.com",
+      "oss-cn-zhangjiakou.aliyuncs.com",
+      "oss-cn-zhongwei-internal.aliyuncs.com",
+      "oss-cn-zhongwei.aliyuncs.com",
+      "oss-internal.cn-east-1.jcloudcs.com",
+      "oss-internal.cn-east-2.jcloudcs.com",
+      "oss-internal.cn-north-1.jcloudcs.com",
+      "oss-internal.cn-south-1.jcloudcs.com",
+      "oss-rg-china-mainland.aliyuncs.com",
+      "oss.cn-east-1.jcloudcs.com",
+      "oss.cn-east-2.jcloudcs.com",
+      "oss.cn-north-1.jcloudcs.com",
+      "oss.cn-north-3.inspurcloudoss.com",
+      "oss.cn-south-1.inspurcloudoss.com",
+      "oss.cn-south-1.jcloudcs.com",
+      "pek3a.qingstor.com",
+      "pek3a.qsstor.com",
+      "pek3b.qingstor.com",
+      "pek3b.qsstor.com",
+      "qh3oss.xstore.ctyun.cn",
+      "qh4oss.xstore.ctyun.cn",
+      "qhoss.xstore.ctyun.cn",
+      "qinghai-2.zos.ctyun.cn",
+      "qingyang2.zos.ctyun.cn",
+      "rs-cn-east-2.qiniuapi.com",
+      "rs-z0.qiniuapi.com",
+      "rs-z1.qiniuapi.com",
+      "rs-z2.qiniuapi.com",
+      "rsf-cn-east-2.qiniuapi.com",
+      "rsf-z0.qiniuapi.com",
+      "rsf-z1.qiniuapi.com",
+      "rsf-z2.qiniuapi.com",
+      "s3-cn-bj.ufileos.com",
+      "s3-cn-gd.ufileos.com",
+      "s3-cn-guiyang1.ufileos.com",
+      "s3-cn-sh2.ufileos.com",
+      "s3-cn-wlcb.ufileos.com",
+      "s3-internal.cn-north-1.jdcloud-oss.com",
+      "s3.bd.bcebos.com",
+      "s3.bj.bcebos.com",
+      "s3.cn-east-1.jcloudcs.com",
+      "s3.cn-east-1.qiniucs.com",
+      "s3.cn-east-2.jcloudcs.com",
+      "s3.cn-east-2.qiniucs.com",
+      "s3.cn-north-1.jcloudcs.com",
+      "s3.cn-north-1.jdcloud-oss.com",
+      "s3.cn-north-1.qiniucs.com",
+      "s3.cn-south-1.jcloudcs.com",
+      "s3.cn-south-1.qiniucs.com",
+      "s3.fwh.bcebos.com",
+      "s3.gd2.qingstor.com",
+      "s3.gz.bcebos.com",
+      "s3.pek3a.qingstor.com",
+      "s3.pek3a.qsstor.com",
+      "s3.pek3b.qingstor.com",
+      "s3.pek3b.qsstor.com",
+      "s3.su.bcebos.com",
+      "scoss.xstore.ctyun.cn",
+      "sdoss.ctyunxs.cn",
+      "sh1a.qingstor.com",
+      "sh1a.qsstor.com",
+      "shandong-20-internal.zos.ctyun.cn",
+      "shandong-20.zos.ctyun.cn",
+      "shanghai-15-internal.zos.ctyun.cn",
+      "shanghai-7.zos.ctyun.cn",
+      "shanghai-9.zos.ctyun.cn",
+      "shanghai15.zos.ctyun.cn",
+      "shanxi-2.zos.ctyun.cn",
+      "shenyang8.zos.ctyun.cn",
+      "shoss.xstore.ctyun.cn",
+      "sichuan-2.zos.ctyun.cn",
+      "snoss.xstore.ctyun.cn",
+      "snyaoss.xstore.ctyun.cn",
+      "su.bcebos.com",
+      "sx3oss.ctyunxs.cn",
+      "sxoss.xstore.ctyun.cn",
+      "taiyuan-4-internal.zos.ctyun.cn",
+      "taiyuan4.zos.ctyun.cn",
+      "tj3oss.ctyunxs.cn",
+      "tjoss.xstore.ctyun.cn",
+      "tos-cn-beijing.ivolces.cn",
+      "tos-cn-beijing.ivolces.com",
+      "tos-cn-beijing.volces.cn",
+      "tos-cn-beijing.volces.com",
+      "tos-cn-guangzhou.ivolces.cn",
+      "tos-cn-guangzhou.ivolces.com",
+      "tos-cn-guangzhou.volces.cn",
+      "tos-cn-guangzhou.volces.com",
+      "tos-cn-shanghai.ivolces.cn",
+      "tos-cn-shanghai.ivolces.com",
+      "tos-cn-shanghai.volces.cn",
+      "tos-cn-shanghai.volces.com",
+      "tos-s3-cn-beijing.ivolces.cn",
+      "tos-s3-cn-beijing.ivolces.com",
+      "tos-s3-cn-beijing.volces.cn",
+      "tos-s3-cn-beijing.volces.com",
+      "tos-s3-cn-guangzhou.ivolces.cn",
+      "tos-s3-cn-guangzhou.ivolces.com",
+      "tos-s3-cn-guangzhou.volces.cn",
+      "tos-s3-cn-guangzhou.volces.com",
+      "tos-s3-cn-shanghai.ivolces.cn",
+      "tos-s3-cn-shanghai.ivolces.com",
+      "tos-s3-cn-shanghai.volces.cn",
+      "tos-s3-cn-shanghai.volces.com",
+      "ufile.cn-north-02.ucloud.cn",
+      "up-cn-east-2.qiniup.com",
+      "up-z0.qiniup.com",
+      "up-z1.qiniup.com",
+      "up-z2.qiniup.com",
+      "wuhu-4-internal.zos.ctyun.cn",
+      "wuhu4.zos.ctyun.cn",
+      "wulumuqi-7.zos.ctyun.cn",
+      "wulumuqi27.zos.ctyun.cn",
+      "xiamen3.zos.ctyun.cn",
+      "xian-5.zos.ctyun.cn",
+      "xian-7-internal.zos.ctyun.cn",
+      "xian7.zos.ctyun.cn",
+      "xinan-1-internal.zos.ctyun.cn",
+      "xinan-2-internal.zos.ctyun.cn",
+      "xinan1.zos.ctyun.cn",
+      "xinan2.zos.ctyun.cn",
+      "xjoss.ctyunxs.cn",
+      "xzoss.xstore.ctyun.cn",
+      "ynoss.xstore.ctyun.cn",
+      "yq.bcebos.com",
+      "yunnan-2.zos.ctyun.cn",
+      "zhengzhou-5-internal.zos.ctyun.cn",
+      "zhengzhou5.zos.ctyun.cn",
+      "zhongwei16.zos.ctyun.cn",
+      "zj4oss.ctyunxs.cn"
+    ]
+  },
+  {
+    "name": "Chinese MOOC",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Chinese MOOC.canonical.txt",
     "status": "generated"
   },
   {
@@ -3096,6 +5156,61 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Chip.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Chiphell",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Chiphell.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Chongdiantou",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Chongdiantou.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Chongqing Fumin Bank",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/Chongqing Fumin Bank.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Chuancai Securities",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Chuancai Securities.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Chuangke Jiangren",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Chuangke Jiangren.canonical.txt",
     "status": "generated"
   },
   {
@@ -3235,9 +5350,9 @@
     "categories": [
       "Cloud Storage"
     ],
-    "exact": 2,
+    "exact": 3,
     "suffix": 56,
-    "domain_rules": 58,
+    "domain_rules": 59,
     "path": "canonical/Cloud Storage.canonical.txt",
     "status": "generated"
   },
@@ -3376,6 +5491,17 @@
     "status": "generated"
   },
   {
+    "name": "Cofool",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Cofool.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Cohere",
     "categories": [
       "AI Intl"
@@ -3490,9 +5616,9 @@
     "categories": [
       "Communication"
     ],
-    "exact": 7,
+    "exact": 8,
     "suffix": 178,
-    "domain_rules": 185,
+    "domain_rules": 186,
     "path": "canonical/Communication.canonical.txt",
     "status": "generated"
   },
@@ -3699,9 +5825,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 2,
     "suffix": 29,
-    "domain_rules": 29,
+    "domain_rules": 31,
     "path": "canonical/Ctrip.canonical.txt",
     "status": "generated"
   },
@@ -3860,6 +5986,17 @@
     "status": "generated"
   },
   {
+    "name": "DD373",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/DD373.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "DDNS",
     "categories": [
       "DDNS"
@@ -3868,6 +6005,17 @@
     "suffix": 111,
     "domain_rules": 111,
     "path": "canonical/DDNS.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "DDOOO",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/DDOOO.canonical.txt",
     "status": "generated"
   },
   {
@@ -3915,6 +6063,17 @@
     "status": "generated"
   },
   {
+    "name": "DZSC",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/DZSC.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Dailymail",
     "categories": [
       "News Intl"
@@ -3934,6 +6093,17 @@
     "suffix": 3,
     "domain_rules": 3,
     "path": "canonical/Dailymotion.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Dalongyun",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Dalongyun.canonical.txt",
     "status": "generated"
   },
   {
@@ -3959,6 +6129,28 @@
     "status": "generated"
   },
   {
+    "name": "Dangbei",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Dangbei.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "DaoCloud",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/DaoCloud.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Dart",
     "categories": [
       "Developer"
@@ -3967,6 +6159,28 @@
     "suffix": 3,
     "domain_rules": 3,
     "path": "canonical/Dart.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Dazhihui",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Dazhihui.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Dazhong News",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Dazhong News.canonical.txt",
     "status": "generated"
   },
   {
@@ -4000,6 +6214,17 @@
     "suffix": 3,
     "domain_rules": 3,
     "path": "canonical/Debian.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "DedeCMS",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/DedeCMS.canonical.txt",
     "status": "generated"
   },
   {
@@ -4128,9 +6353,9 @@
     "categories": [
       "Developer"
     ],
-    "exact": 88,
+    "exact": 90,
     "suffix": 603,
-    "domain_rules": 691,
+    "domain_rules": 693,
     "path": "canonical/Developer.canonical.txt",
     "status": "generated"
   },
@@ -4168,13 +6393,24 @@
     "status": "generated"
   },
   {
+    "name": "Dgtle",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Dgtle.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "DiDi",
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 6,
     "suffix": 9,
-    "domain_rules": 9,
+    "domain_rules": 15,
     "path": "canonical/DiDi.canonical.txt",
     "status": "generated"
   },
@@ -4183,10 +6419,43 @@
     "categories": [
       "Foreign Direct"
     ],
-    "exact": 0,
+    "exact": 3,
     "suffix": 1,
-    "domain_rules": 1,
+    "domain_rules": 4,
     "path": "canonical/DiDi Global.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Diandian Data",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Diandian Data.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Diandian Kaihei",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/Diandian Kaihei.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Dida365",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Dida365.canonical.txt",
     "status": "generated"
   },
   {
@@ -4231,6 +6500,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Diners Club.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Dingxiang",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Dingxiang.canonical.txt",
     "status": "generated"
   },
   {
@@ -4312,6 +6592,17 @@
     "status": "generated"
   },
   {
+    "name": "DiyiYou",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/DiyiYou.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Dlsite",
     "categories": [
       "Media Intl"
@@ -4345,6 +6636,39 @@
     "status": "generated"
   },
   {
+    "name": "DoNews",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/DoNews.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Doc88",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Doc88.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Docin",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Docin.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Docker",
     "categories": [
       "Developer"
@@ -4353,6 +6677,17 @@
     "suffix": 4,
     "domain_rules": 6,
     "path": "canonical/Docker.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "DocsChina",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/DocsChina.canonical.txt",
     "status": "generated"
   },
   {
@@ -4375,6 +6710,28 @@
     "suffix": 4,
     "domain_rules": 4,
     "path": "canonical/Dola.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Dongao",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Dongao.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Dongguan Radio and Television",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Dongguan Radio and Television.canonical.txt",
     "status": "generated"
   },
   {
@@ -4419,6 +6776,17 @@
     "suffix": 4,
     "domain_rules": 4,
     "path": "canonical/Dowjones.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Downxia",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Downxia.canonical.txt",
     "status": "generated"
   },
   {
@@ -4499,6 +6867,28 @@
     "status": "generated"
   },
   {
+    "name": "Duote",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Duote.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Duxiu",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Duxiu.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Dynu",
     "categories": [
       "DDNS"
@@ -4536,9 +6926,9 @@
     "categories": [
       "E-commerce"
     ],
-    "exact": 25,
+    "exact": 26,
     "suffix": 1279,
-    "domain_rules": 1304,
+    "domain_rules": 1305,
     "path": "canonical/E-commerce.canonical.txt",
     "status": "generated"
   },
@@ -4587,6 +6977,28 @@
     "status": "generated"
   },
   {
+    "name": "Easou",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Easou.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Eastday",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Eastday.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Easy Anti-Cheat",
     "categories": [
       "Games Intl"
@@ -4617,6 +7029,17 @@
     "suffix": 323,
     "domain_rules": 325,
     "path": "canonical/Ebay.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Ebrun",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Ebrun.canonical.txt",
     "status": "generated"
   },
   {
@@ -4661,6 +7084,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/EleBank HK.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Elecfans",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Elecfans.canonical.txt",
     "status": "generated"
   },
   {
@@ -4785,6 +7219,17 @@
     "status": "generated"
   },
   {
+    "name": "Eolink",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Eolink.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Epic Games",
     "categories": [
       "Games Intl"
@@ -4815,6 +7260,17 @@
     "suffix": 68,
     "domain_rules": 68,
     "path": "canonical/Epochmediagroup.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Erji",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Erji.canonical.txt",
     "status": "generated"
   },
   {
@@ -4892,6 +7348,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Etsy.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Eudic",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 6,
+    "suffix": 0,
+    "domain_rules": 6,
+    "path": "canonical/Eudic.canonical.txt",
     "status": "generated"
   },
   {
@@ -5007,6 +7474,17 @@
     "status": "generated"
   },
   {
+    "name": "Faloo",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Faloo.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Falungong",
     "categories": [
       "News Intl"
@@ -5026,6 +7504,28 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Fanfiction.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Fang",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Fang.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Fanli",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Fanli.canonical.txt",
     "status": "generated"
   },
   {
@@ -5173,13 +7673,24 @@
     "status": "generated"
   },
   {
+    "name": "FinalShell",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/FinalShell.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Finance",
     "categories": [
       "Finance"
     ],
-    "exact": 4,
+    "exact": 6,
     "suffix": 1219,
-    "domain_rules": 1223,
+    "domain_rules": 1225,
     "path": "canonical/Finance.canonical.txt",
     "status": "generated"
   },
@@ -5351,6 +7862,17 @@
     "status": "generated"
   },
   {
+    "name": "Foresight Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Foresight Fund.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Formula1",
     "categories": [
       "Media Intl"
@@ -5366,9 +7888,9 @@
     "categories": [
       "Forums"
     ],
-    "exact": 3,
+    "exact": 4,
     "suffix": 110,
-    "domain_rules": 113,
+    "domain_rules": 114,
     "path": "canonical/Forums.canonical.txt",
     "status": "generated"
   },
@@ -5381,6 +7903,17 @@
     "suffix": 4,
     "domain_rules": 5,
     "path": "canonical/Forza.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "FounderType",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/FounderType.canonical.txt",
     "status": "generated"
   },
   {
@@ -5472,6 +8005,17 @@
     "status": "generated"
   },
   {
+    "name": "Fuanda Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Fuanda Fund.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Funko",
     "categories": [
       "E-commerce"
@@ -5549,6 +8093,17 @@
     "status": "generated"
   },
   {
+    "name": "GX Airlines",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/GX Airlines.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "GXS Bank SG",
     "categories": [
       "Banks"
@@ -5608,9 +8163,9 @@
     "categories": [
       "Games Intl"
     ],
-    "exact": 115,
+    "exact": 116,
     "suffix": 831,
-    "domain_rules": 946,
+    "domain_rules": 947,
     "path": "canonical/Games Intl.canonical.txt",
     "status": "generated"
   },
@@ -5648,6 +8203,28 @@
     "status": "generated"
   },
   {
+    "name": "Gaodun",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Gaodun.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Gaoxiao Job",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Gaoxiao Job.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Garena",
     "categories": [
       "Games Intl"
@@ -5667,6 +8244,17 @@
     "suffix": 8,
     "domain_rules": 8,
     "path": "canonical/Gate IO.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Gcores",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Gcores.canonical.txt",
     "status": "generated"
   },
   {
@@ -5722,6 +8310,17 @@
     "suffix": 0,
     "domain_rules": 5,
     "path": "canonical/Getty Images.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Gfan",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Gfan.canonical.txt",
     "status": "generated"
   },
   {
@@ -5918,9 +8517,9 @@
     "categories": [
       "Brand Bundles"
     ],
-    "exact": 37,
+    "exact": 38,
     "suffix": 789,
-    "domain_rules": 826,
+    "domain_rules": 827,
     "path": "canonical/Google.canonical.txt",
     "status": "generated",
     "preserve_exact": [
@@ -5932,8 +8531,198 @@
       "signaler-pa.clients6.google.com",
       "waa-pa.clients6.google.com",
       "www.google.com",
+      "www.google.com.hk",
       "www.youtube.com",
       "yt3.ggpht.com"
+    ],
+    "preserve_suffix": [
+      "google.ad",
+      "google.ae",
+      "google.al",
+      "google.am",
+      "google.as",
+      "google.at",
+      "google.az",
+      "google.ba",
+      "google.be",
+      "google.bf",
+      "google.bg",
+      "google.bi",
+      "google.bj",
+      "google.bs",
+      "google.bt",
+      "google.by",
+      "google.ca",
+      "google.cat",
+      "google.cd",
+      "google.cf",
+      "google.cg",
+      "google.ch",
+      "google.ci",
+      "google.cl",
+      "google.cm",
+      "google.cn",
+      "google.co.ao",
+      "google.co.bw",
+      "google.co.ck",
+      "google.co.cr",
+      "google.co.id",
+      "google.co.il",
+      "google.co.in",
+      "google.co.jp",
+      "google.co.ke",
+      "google.co.kr",
+      "google.co.ls",
+      "google.co.ma",
+      "google.co.mz",
+      "google.co.nz",
+      "google.co.th",
+      "google.co.tz",
+      "google.co.ug",
+      "google.co.uk",
+      "google.co.uz",
+      "google.co.ve",
+      "google.co.vi",
+      "google.co.za",
+      "google.co.zm",
+      "google.co.zw",
+      "google.com",
+      "google.com.af",
+      "google.com.ag",
+      "google.com.ar",
+      "google.com.au",
+      "google.com.bd",
+      "google.com.bh",
+      "google.com.bn",
+      "google.com.bo",
+      "google.com.br",
+      "google.com.bz",
+      "google.com.co",
+      "google.com.cu",
+      "google.com.cy",
+      "google.com.do",
+      "google.com.ec",
+      "google.com.eg",
+      "google.com.et",
+      "google.com.fj",
+      "google.com.gh",
+      "google.com.gi",
+      "google.com.gt",
+      "google.com.hk",
+      "google.com.jm",
+      "google.com.kh",
+      "google.com.kw",
+      "google.com.lb",
+      "google.com.ly",
+      "google.com.mm",
+      "google.com.mt",
+      "google.com.mx",
+      "google.com.my",
+      "google.com.na",
+      "google.com.ng",
+      "google.com.ni",
+      "google.com.np",
+      "google.com.om",
+      "google.com.pa",
+      "google.com.pe",
+      "google.com.pg",
+      "google.com.ph",
+      "google.com.pk",
+      "google.com.pr",
+      "google.com.py",
+      "google.com.qa",
+      "google.com.sa",
+      "google.com.sb",
+      "google.com.sg",
+      "google.com.sl",
+      "google.com.sv",
+      "google.com.tj",
+      "google.com.tr",
+      "google.com.tw",
+      "google.com.ua",
+      "google.com.uy",
+      "google.com.vc",
+      "google.com.vn",
+      "google.cv",
+      "google.cz",
+      "google.de",
+      "google.dj",
+      "google.dk",
+      "google.dm",
+      "google.dz",
+      "google.ee",
+      "google.es",
+      "google.fi",
+      "google.fm",
+      "google.fr",
+      "google.ga",
+      "google.ge",
+      "google.gg",
+      "google.gl",
+      "google.gm",
+      "google.gr",
+      "google.gy",
+      "google.hn",
+      "google.hr",
+      "google.ht",
+      "google.hu",
+      "google.ie",
+      "google.im",
+      "google.iq",
+      "google.is",
+      "google.it",
+      "google.je",
+      "google.jo",
+      "google.kg",
+      "google.ki",
+      "google.kz",
+      "google.la",
+      "google.li",
+      "google.lk",
+      "google.lt",
+      "google.lu",
+      "google.lv",
+      "google.md",
+      "google.me",
+      "google.mg",
+      "google.mk",
+      "google.ml",
+      "google.mn",
+      "google.mu",
+      "google.mv",
+      "google.mw",
+      "google.ne",
+      "google.nl",
+      "google.no",
+      "google.nr",
+      "google.nu",
+      "google.pl",
+      "google.pn",
+      "google.ps",
+      "google.pt",
+      "google.ro",
+      "google.rs",
+      "google.ru",
+      "google.rw",
+      "google.sc",
+      "google.se",
+      "google.sh",
+      "google.si",
+      "google.sk",
+      "google.sm",
+      "google.sn",
+      "google.so",
+      "google.sr",
+      "google.st",
+      "google.td",
+      "google.tg",
+      "google.tl",
+      "google.tm",
+      "google.tn",
+      "google.to",
+      "google.tt",
+      "google.vu",
+      "google.ws"
     ]
   },
   {
@@ -6076,9 +8865,9 @@
     "categories": [
       "Brand Services"
     ],
-    "exact": 1,
+    "exact": 2,
     "suffix": 0,
-    "domain_rules": 1,
+    "domain_rules": 2,
     "path": "canonical/Google Search.canonical.txt",
     "status": "generated"
   },
@@ -6138,6 +8927,28 @@
     "status": "generated"
   },
   {
+    "name": "Great Wall Securities",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Great Wall Securities.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "GreenTree Hotels",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/GreenTree Hotels.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Groq",
     "categories": [
       "AI Intl"
@@ -6157,6 +8968,39 @@
     "suffix": 0,
     "domain_rules": 1,
     "path": "canonical/Ground News.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Guanaitong",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Guanaitong.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Guangdong Talent",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Guangdong Talent.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Gubei Water Town",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Gubei Water Town.canonical.txt",
     "status": "generated"
   },
   {
@@ -6182,6 +9026,39 @@
     "status": "generated"
   },
   {
+    "name": "Guorong Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Guorong Fund.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Guosheng Securities",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Guosheng Securities.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Gwdang",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Gwdang.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "HKEdCity",
     "categories": [
       "Standalone"
@@ -6190,6 +9067,17 @@
     "suffix": 0,
     "domain_rules": 6,
     "path": "canonical/HKEdCity.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "HNTV",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/HNTV.canonical.txt",
     "status": "generated"
   },
   {
@@ -6315,6 +9203,28 @@
     "status": "generated"
   },
   {
+    "name": "HaoFenShu",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/HaoFenShu.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Haoyisheng",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/Haoyisheng.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Happy Horse",
     "categories": [
       "China-Native"
@@ -6392,6 +9302,17 @@
     "status": "generated"
   },
   {
+    "name": "HelloBike",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/HelloBike.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Heroku",
     "categories": [
       "Developer"
@@ -6411,6 +9332,17 @@
     "suffix": 14,
     "domain_rules": 14,
     "path": "canonical/Hetzner.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Hexun",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Hexun.canonical.txt",
     "status": "generated"
   },
   {
@@ -6502,6 +9434,17 @@
     "status": "generated"
   },
   {
+    "name": "HollyCRM",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/HollyCRM.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "HomeKit",
     "categories": [
       "Brand Services"
@@ -6535,6 +9478,17 @@
     "status": "generated"
   },
   {
+    "name": "Homekoo",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Homekoo.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Hong Kong Free Press",
     "categories": [
       "News Intl"
@@ -6543,6 +9497,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Hong Kong Free Press.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Hongde Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Hongde Fund.canonical.txt",
     "status": "generated"
   },
   {
@@ -6557,6 +9522,17 @@
     "status": "generated"
   },
   {
+    "name": "Hongta Securities",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Hongta Securities.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Hotstar",
     "categories": [
       "Media Intl"
@@ -6568,15 +9544,83 @@
     "status": "generated"
   },
   {
+    "name": "Howbuy",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Howbuy.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Huanqiu",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Huanqiu.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Huashang Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Huashang Fund.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Huatu",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Huatu.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Huawei",
     "categories": [
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 298,
-    "domain_rules": 298,
+    "suffix": 320,
+    "domain_rules": 320,
     "path": "canonical/Huawei.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "obs-private.cn-east-3.myhuaweicloud.com",
+      "obs-private.cn-north-4.myhuaweicloud.com",
+      "obs.cn-east-2.myhuaweicloud.com",
+      "obs.cn-east-3.myhuaweicloud.com",
+      "obs.cn-east-4.myhuaweicloud.com",
+      "obs.cn-east-5.myhuaweicloud.com",
+      "obs.cn-north-1.myhuaweicloud.com",
+      "obs.cn-north-12.myhuaweicloud.com",
+      "obs.cn-north-4.myhuaweicloud.com",
+      "obs.cn-north-9.myhuaweicloud.com",
+      "obs.cn-south-1.myhuaweicloud.com",
+      "obs.cn-south-2.myhuaweicloud.com",
+      "obs.cn-south-4.myhuaweicloud.com",
+      "obs.cn-southwest-2.myhuaweicloud.com",
+      "obs.dualstack.cn-east-3.myhuaweicloud.com",
+      "obs.dualstack.cn-east-4.myhuaweicloud.com",
+      "obs.dualstack.cn-east-5.myhuaweicloud.com",
+      "obs.dualstack.cn-north-12.myhuaweicloud.com",
+      "obs.dualstack.cn-north-4.myhuaweicloud.com",
+      "obs.dualstack.cn-north-9.myhuaweicloud.com",
+      "obs.dualstack.cn-south-1.myhuaweicloud.com",
+      "obs.dualstack.cn-southwest-2.myhuaweicloud.com"
+    ]
   },
   {
     "name": "Huawei Cloud",
@@ -6584,10 +9628,34 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 246,
-    "domain_rules": 246,
+    "suffix": 268,
+    "domain_rules": 268,
     "path": "canonical/Huawei Cloud.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "obs-private.cn-east-3.myhuaweicloud.com",
+      "obs-private.cn-north-4.myhuaweicloud.com",
+      "obs.cn-east-2.myhuaweicloud.com",
+      "obs.cn-east-3.myhuaweicloud.com",
+      "obs.cn-east-4.myhuaweicloud.com",
+      "obs.cn-east-5.myhuaweicloud.com",
+      "obs.cn-north-1.myhuaweicloud.com",
+      "obs.cn-north-12.myhuaweicloud.com",
+      "obs.cn-north-4.myhuaweicloud.com",
+      "obs.cn-north-9.myhuaweicloud.com",
+      "obs.cn-south-1.myhuaweicloud.com",
+      "obs.cn-south-2.myhuaweicloud.com",
+      "obs.cn-south-4.myhuaweicloud.com",
+      "obs.cn-southwest-2.myhuaweicloud.com",
+      "obs.dualstack.cn-east-3.myhuaweicloud.com",
+      "obs.dualstack.cn-east-4.myhuaweicloud.com",
+      "obs.dualstack.cn-east-5.myhuaweicloud.com",
+      "obs.dualstack.cn-north-12.myhuaweicloud.com",
+      "obs.dualstack.cn-north-4.myhuaweicloud.com",
+      "obs.dualstack.cn-north-9.myhuaweicloud.com",
+      "obs.dualstack.cn-south-1.myhuaweicloud.com",
+      "obs.dualstack.cn-southwest-2.myhuaweicloud.com"
+    ]
   },
   {
     "name": "Huawei Cloud Intl",
@@ -6623,6 +9691,17 @@
     "status": "generated"
   },
   {
+    "name": "Huize",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Huize.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Hulu",
     "categories": [
       "Media Intl"
@@ -6642,6 +9721,17 @@
     "suffix": 1,
     "domain_rules": 2,
     "path": "canonical/Humble Bundle.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Hwabao Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Hwabao Fund.canonical.txt",
     "status": "generated"
   },
   {
@@ -6708,6 +9798,17 @@
     "suffix": 45,
     "domain_rules": 45,
     "path": "canonical/ICBC Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "IDCquan",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/IDCquan.canonical.txt",
     "status": "generated"
   },
   {
@@ -6778,6 +9879,17 @@
     "status": "generated"
   },
   {
+    "name": "IP138",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/IP138.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "IPIP Intl",
     "categories": [
       "IP Check"
@@ -6786,6 +9898,61 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/IPIP Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "IT Sky",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/IT Sky.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "IT168",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/IT168.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "ITMop",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/ITMop.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "IYingDi",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/IYingDi.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Ibaotu",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Ibaotu.canonical.txt",
     "status": "generated"
   },
   {
@@ -6941,6 +10108,21 @@
     "domain_rules": 2,
     "path": "canonical/Inoreader.canonical.txt",
     "status": "generated"
+  },
+  {
+    "name": "Inspur Cloud",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 0,
+    "suffix": 2,
+    "domain_rules": 2,
+    "path": "canonical/Inspur Cloud.canonical.txt",
+    "status": "generated",
+    "preserve_suffix": [
+      "oss.cn-north-3.inspurcloudoss.com",
+      "oss.cn-south-1.inspurcloudoss.com"
+    ]
   },
   {
     "name": "Instagram",
@@ -7123,11 +10305,54 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
-    "suffix": 174,
-    "domain_rules": 174,
+    "exact": 3,
+    "suffix": 188,
+    "domain_rules": 191,
     "path": "canonical/JD.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "oss-internal.cn-east-1.jcloudcs.com",
+      "oss-internal.cn-east-2.jcloudcs.com",
+      "oss-internal.cn-north-1.jcloudcs.com",
+      "oss-internal.cn-south-1.jcloudcs.com",
+      "oss.cn-east-1.jcloudcs.com",
+      "oss.cn-east-2.jcloudcs.com",
+      "oss.cn-north-1.jcloudcs.com",
+      "oss.cn-south-1.jcloudcs.com",
+      "s3-internal.cn-north-1.jdcloud-oss.com",
+      "s3.cn-east-1.jcloudcs.com",
+      "s3.cn-east-2.jcloudcs.com",
+      "s3.cn-north-1.jcloudcs.com",
+      "s3.cn-north-1.jdcloud-oss.com",
+      "s3.cn-south-1.jcloudcs.com"
+    ]
+  },
+  {
+    "name": "JD Cloud",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 0,
+    "suffix": 14,
+    "domain_rules": 14,
+    "path": "canonical/JD Cloud.canonical.txt",
+    "status": "generated",
+    "preserve_suffix": [
+      "oss-internal.cn-east-1.jcloudcs.com",
+      "oss-internal.cn-east-2.jcloudcs.com",
+      "oss-internal.cn-north-1.jcloudcs.com",
+      "oss-internal.cn-south-1.jcloudcs.com",
+      "oss.cn-east-1.jcloudcs.com",
+      "oss.cn-east-2.jcloudcs.com",
+      "oss.cn-north-1.jcloudcs.com",
+      "oss.cn-south-1.jcloudcs.com",
+      "s3-internal.cn-north-1.jdcloud-oss.com",
+      "s3.cn-east-1.jcloudcs.com",
+      "s3.cn-east-2.jcloudcs.com",
+      "s3.cn-north-1.jcloudcs.com",
+      "s3.cn-north-1.jdcloud-oss.com",
+      "s3.cn-south-1.jcloudcs.com"
+    ]
   },
   {
     "name": "JOOX",
@@ -7149,6 +10374,17 @@
     "suffix": 0,
     "domain_rules": 3,
     "path": "canonical/JPMorgan Chase US.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Jandan",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Jandan.canonical.txt",
     "status": "generated"
   },
   {
@@ -7219,6 +10455,94 @@
     "status": "generated"
   },
   {
+    "name": "Jia.com",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Jia.com.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Jiangsu Broadcasting Corporation",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Jiangsu Broadcasting Corporation.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Jianguoyun",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Jianguoyun.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Jiaodong Online",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Jiaodong Online.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Jiayuan",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/Jiayuan.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Jinjiang Literature City",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Jinjiang Literature City.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Jinri Shici",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Jinri Shici.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Jiqizhixin",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Jiqizhixin.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Jira",
     "categories": [
       "Brand Services"
@@ -7227,6 +10551,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Jira.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Job910",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Job910.canonical.txt",
     "status": "generated"
   },
   {
@@ -7241,6 +10576,28 @@
     "status": "generated"
   },
   {
+    "name": "Jumei",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Jumei.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Juneyao Air",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Juneyao Air.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Jupiter Crypto",
     "categories": [
       "Crypto"
@@ -7252,6 +10609,17 @@
     "status": "generated"
   },
   {
+    "name": "Juxia",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Juxia.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "KB Bank KR",
     "categories": [
       "Banks"
@@ -7260,6 +10628,17 @@
     "suffix": 0,
     "domain_rules": 1,
     "path": "canonical/KB Bank KR.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "KF5",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/KF5.canonical.txt",
     "status": "generated"
   },
   {
@@ -7473,6 +10852,17 @@
     "status": "generated"
   },
   {
+    "name": "Kingdee",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Kingdee.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Kingkonglive",
     "categories": [
       "Media Intl"
@@ -7539,6 +10929,17 @@
     "status": "generated"
   },
   {
+    "name": "Knews",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Knews.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Kodi",
     "categories": [
       "Standalone"
@@ -7558,6 +10959,17 @@
     "suffix": 19,
     "domain_rules": 19,
     "path": "canonical/Konami.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Kongfz",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Kongfz.canonical.txt",
     "status": "generated"
   },
   {
@@ -7727,6 +11139,28 @@
     "status": "generated"
   },
   {
+    "name": "Lanhu",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Lanhu.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Laomaotao",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Laomaotao.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Laracasts",
     "categories": [
       "Developer"
@@ -7815,6 +11249,83 @@
     "status": "generated"
   },
   {
+    "name": "Ledu",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Ledu.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "LeiGod",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/LeiGod.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Leidian Emulator",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Leidian Emulator.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Leikeji",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Leikeji.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Leiphone",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Leiphone.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Leiting Games",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Leiting Games.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Leju",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Leju.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "LemFi",
     "categories": [
       "Payments Intl"
@@ -7889,6 +11400,28 @@
     "suffix": 3,
     "domain_rules": 3,
     "path": "canonical/LibLib AI.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "LibVideo",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/LibVideo.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Libaclub",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Libaclub.canonical.txt",
     "status": "generated"
   },
   {
@@ -8013,6 +11546,17 @@
     "status": "generated"
   },
   {
+    "name": "Linsn",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Linsn.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Linux",
     "categories": [
       "Developer"
@@ -8032,6 +11576,28 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Linux DO.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Liulishuo",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 3,
+    "suffix": 0,
+    "domain_rules": 3,
+    "path": "canonical/Liulishuo.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Live800",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Live800.canonical.txt",
     "status": "generated"
   },
   {
@@ -8065,6 +11631,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Livi Bank HK.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Lixinger",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Lixinger.canonical.txt",
     "status": "generated"
   },
   {
@@ -8134,6 +11711,17 @@
     "status": "generated"
   },
   {
+    "name": "Loupan",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Loupan.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Lovable",
     "categories": [
       "AI Intl"
@@ -8156,6 +11744,17 @@
     "status": "generated"
   },
   {
+    "name": "Lucky Air",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Lucky Air.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Luma Labs",
     "categories": [
       "AI Intl"
@@ -8175,6 +11774,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Lunar Bank.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "MBAlib",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/MBAlib.canonical.txt",
     "status": "generated"
   },
   {
@@ -8266,6 +11876,17 @@
     "status": "generated"
   },
   {
+    "name": "MageEdu",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/MageEdu.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Mailcom",
     "categories": [
       "Communication"
@@ -8307,6 +11928,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Manhuagui.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Manmanbuy",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Manmanbuy.canonical.txt",
     "status": "generated"
   },
   {
@@ -8373,6 +12005,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/MarketWatch.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Mars Era",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Mars Era.canonical.txt",
     "status": "generated"
   },
   {
@@ -8487,6 +12130,17 @@
     "status": "generated"
   },
   {
+    "name": "Mayi HR",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Mayi HR.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "McDonalds",
     "categories": [
       "Brand Bundles"
@@ -8513,9 +12167,9 @@
     "categories": [
       "Media Intl"
     ],
-    "exact": 134,
+    "exact": 135,
     "suffix": 882,
-    "domain_rules": 1016,
+    "domain_rules": 1017,
     "path": "canonical/Media Intl.canonical.txt",
     "status": "generated"
   },
@@ -8553,13 +12207,46 @@
     "status": "generated"
   },
   {
+    "name": "Meifang",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Meifang.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Meiqia",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Meiqia.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Meishi China",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Meishi China.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Meituan",
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 1,
     "suffix": 19,
-    "domain_rules": 19,
+    "domain_rules": 20,
     "path": "canonical/Meituan.canonical.txt",
     "status": "generated"
   },
@@ -8771,6 +12458,28 @@
     "status": "generated"
   },
   {
+    "name": "MikeCRM",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/MikeCRM.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Ming Yuan Cloud",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 3,
+    "suffix": 0,
+    "domain_rules": 3,
+    "path": "canonical/Ming Yuan Cloud.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "MiniMax",
     "categories": [
       "China-Native"
@@ -8914,6 +12623,17 @@
     "status": "generated"
   },
   {
+    "name": "Moka HR",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Moka HR.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Momo",
     "categories": [
       "E-commerce"
@@ -9035,6 +12755,17 @@
     "status": "generated"
   },
   {
+    "name": "Mubu",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Mubu.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Mudvod",
     "categories": [
       "Media Intl"
@@ -9065,6 +12796,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Musixmatch.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "MyDrivers",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/MyDrivers.canonical.txt",
     "status": "generated"
   },
   {
@@ -9271,20 +13013,23 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
-    "suffix": 42,
-    "domain_rules": 42,
+    "exact": 12,
+    "suffix": 43,
+    "domain_rules": 55,
     "path": "canonical/NetEase.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "nos-eastchina1.126.net"
+    ]
   },
   {
     "name": "NetEase Games Intl",
     "categories": [
       "Games Intl"
     ],
-    "exact": 0,
+    "exact": 1,
     "suffix": 1,
-    "domain_rules": 1,
+    "domain_rules": 2,
     "path": "canonical/NetEase Games Intl.canonical.txt",
     "status": "generated"
   },
@@ -9304,9 +13049,9 @@
     "categories": [
       "Media Intl"
     ],
-    "exact": 0,
+    "exact": 1,
     "suffix": 24,
-    "domain_rules": 24,
+    "domain_rules": 25,
     "path": "canonical/Netflix.canonical.txt",
     "status": "generated"
   },
@@ -9668,9 +13413,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 25,
     "suffix": 44,
-    "domain_rules": 44,
+    "domain_rules": 69,
     "path": "canonical/OPPO.canonical.txt",
     "status": "generated"
   },
@@ -9708,6 +13453,28 @@
     "status": "generated"
   },
   {
+    "name": "Oeeee",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Oeeee.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Offcn",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Offcn.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Okko",
     "categories": [
       "Media Intl"
@@ -9716,6 +13483,17 @@
     "suffix": 4,
     "domain_rules": 4,
     "path": "canonical/Okko.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Oldboy Education",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Oldboy Education.canonical.txt",
     "status": "generated"
   },
   {
@@ -9761,6 +13539,28 @@
     "suffix": 3,
     "domain_rules": 4,
     "path": "canonical/OneKey.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Oneyac",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Oneyac.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Onlinedown",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Onlinedown.canonical.txt",
     "status": "generated"
   },
   {
@@ -9908,6 +13708,17 @@
     "status": "generated"
   },
   {
+    "name": "Oray",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Oray.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Organic Maps",
     "categories": [
       "Standalone"
@@ -9923,10 +13734,32 @@
     "categories": [
       "Organizations"
     ],
-    "exact": 1,
+    "exact": 4,
     "suffix": 133,
-    "domain_rules": 134,
+    "domain_rules": 137,
     "path": "canonical/Organizations.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Orient Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Orient Fund.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Orient Securities Asset Management",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Orient Securities Asset Management.canonical.txt",
     "status": "generated"
   },
   {
@@ -9993,6 +13826,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/PC Gamer.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "PKULaw",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/PKULaw.canonical.txt",
     "status": "generated"
   },
   {
@@ -10081,6 +13925,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Pandora.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Panorama Network",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Panorama Network.canonical.txt",
     "status": "generated"
   },
   {
@@ -10304,6 +14159,17 @@
     "status": "generated"
   },
   {
+    "name": "Pharmacodia",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Pharmacodia.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Phemex",
     "categories": [
       "Crypto"
@@ -10312,6 +14178,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Phemex.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Pigai",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Pigai.canonical.txt",
     "status": "generated"
   },
   {
@@ -10359,6 +14236,28 @@
     "status": "generated"
   },
   {
+    "name": "PingPlusPlus",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/PingPlusPlus.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "PingWest",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/PingWest.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Pinkcore",
     "categories": [
       "Games Intl"
@@ -10378,6 +14277,17 @@
     "suffix": 52,
     "domain_rules": 52,
     "path": "canonical/Pinterest.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Pintu360",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Pintu360.canonical.txt",
     "status": "generated"
   },
   {
@@ -10701,6 +14611,83 @@
     "status": "generated"
   },
   {
+    "name": "Qianlima",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Qianlima.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Qianzhan",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Qianzhan.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Qiaobutang",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Qiaobutang.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Qichamao",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Qichamao.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Qiche Dashi",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Qiche Dashi.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Qingdao Metro",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Qingdao Metro.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Qingdao News",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Qingdao News.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "QingtingFM",
     "categories": [
       "China-Native"
@@ -10709,6 +14696,17 @@
     "suffix": 3,
     "domain_rules": 3,
     "path": "canonical/QingtingFM.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Qizuang",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Qizuang.canonical.txt",
     "status": "generated"
   },
   {
@@ -10778,6 +14776,17 @@
     "status": "generated"
   },
   {
+    "name": "Qudong",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Qudong.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "QuickNode",
     "categories": [
       "Crypto"
@@ -10786,6 +14795,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/QuickNode.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Qunjielong",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Qunjielong.canonical.txt",
     "status": "generated"
   },
   {
@@ -10834,6 +14854,17 @@
     "status": "generated"
   },
   {
+    "name": "Qyer",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/Qyer.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "RBC CA",
     "categories": [
       "Banks"
@@ -10875,6 +14906,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/RSSHub.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "RUC Reprint Publications",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/RUC Reprint Publications.canonical.txt",
     "status": "generated"
   },
   {
@@ -11231,6 +15273,17 @@
     "status": "generated"
   },
   {
+    "name": "Rong360",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Rong360.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Rossiyasegodnya",
     "categories": [
       "News Intl"
@@ -11284,6 +15337,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Ruleoflaw.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Runoob",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Runoob.canonical.txt",
     "status": "generated"
   },
   {
@@ -11364,6 +15428,28 @@
     "status": "generated"
   },
   {
+    "name": "SFACG",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/SFACG.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "SGamer",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/SGamer.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "SHEIN",
     "categories": [
       "E-commerce"
@@ -11394,6 +15480,28 @@
     "suffix": 4,
     "domain_rules": 4,
     "path": "canonical/SNK.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "SOJSON",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/SOJSON.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "SSE InfoNet",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/SSE InfoNet.canonical.txt",
     "status": "generated"
   },
   {
@@ -11504,6 +15612,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Santander.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Sanxiang Bank",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 4,
+    "suffix": 0,
+    "domain_rules": 4,
+    "path": "canonical/Sanxiang Bank.canonical.txt",
     "status": "generated"
   },
   {
@@ -11618,6 +15737,17 @@
     "status": "generated"
   },
   {
+    "name": "ScoreGG",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/ScoreGG.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Scotiabank CA",
     "categories": [
       "Banks"
@@ -11662,6 +15792,17 @@
     "status": "generated"
   },
   {
+    "name": "Securities Times",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Securities Times.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Sega",
     "categories": [
       "Games Intl"
@@ -11681,6 +15822,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Sendwave.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Seniverse",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/Seniverse.canonical.txt",
     "status": "generated"
   },
   {
@@ -11794,6 +15946,39 @@
     "status": "generated"
   },
   {
+    "name": "Shanghai Metro",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Shanghai Metro.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Shanghai Securities",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Shanghai Securities.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Shanshui Hotel",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Shanshui Hotel.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Shazam",
     "categories": [
       "Brand Services",
@@ -11803,6 +15988,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Shazam.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Shengqu Games",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Shengqu Games.canonical.txt",
     "status": "generated"
   },
   {
@@ -11817,6 +16013,17 @@
     "status": "generated"
   },
   {
+    "name": "Shimo Docs",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Shimo Docs.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Shinhan Bank KR",
     "categories": [
       "Banks"
@@ -11825,6 +16032,17 @@
     "suffix": 0,
     "domain_rules": 1,
     "path": "canonical/Shinhan Bank KR.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Shixiseng",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Shixiseng.canonical.txt",
     "status": "generated"
   },
   {
@@ -11861,6 +16079,28 @@
     "status": "generated"
   },
   {
+    "name": "Shouqi Car Rental",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Shouqi Car Rental.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Shouyou",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Shouyou.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Showtimeanytime",
     "categories": [
       "Media Intl"
@@ -11872,6 +16112,28 @@
     "status": "generated"
   },
   {
+    "name": "Shuidichou",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Shuidichou.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Shumen Mobile",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Shumen Mobile.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Shunjing AI",
     "categories": [
       "China-Native"
@@ -11880,6 +16142,28 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Shunjing AI.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Shunqi",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Shunqi.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Sichuan Airlines",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Sichuan Airlines.canonical.txt",
     "status": "generated"
   },
   {
@@ -11899,9 +16183,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 1,
     "suffix": 27,
-    "domain_rules": 27,
+    "domain_rules": 28,
     "path": "canonical/Sina.canonical.txt",
     "status": "generated"
   },
@@ -11914,6 +16198,17 @@
     "suffix": 18,
     "domain_rules": 18,
     "path": "canonical/Singtaonewscorp.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Sinovation Ventures",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Sinovation Ventures.canonical.txt",
     "status": "generated"
   },
   {
@@ -12039,6 +16334,17 @@
     "status": "generated"
   },
   {
+    "name": "Snimay",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Snimay.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "SoFi US",
     "categories": [
       "Banks"
@@ -12072,6 +16378,17 @@
     "status": "generated"
   },
   {
+    "name": "Sofreight",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Sofreight.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "SoftBank",
     "categories": [
       "Standalone"
@@ -12102,6 +16419,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Solflare.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Solidot",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Solidot.canonical.txt",
     "status": "generated"
   },
   {
@@ -12270,6 +16598,17 @@
     "status": "generated"
   },
   {
+    "name": "Spring Tour",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Spring Tour.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Springer",
     "categories": [
       "Academic"
@@ -12311,6 +16650,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Sslcom.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Sspai",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Sspai.canonical.txt",
     "status": "generated"
   },
   {
@@ -12557,6 +16907,17 @@
     "status": "generated"
   },
   {
+    "name": "Stockstar",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Stockstar.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Straits Times",
     "categories": [
       "News Intl"
@@ -12643,6 +17004,17 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Suno.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "SuperMap",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/SuperMap.canonical.txt",
     "status": "generated"
   },
   {
@@ -12855,6 +17227,17 @@
     "status": "generated"
   },
   {
+    "name": "Taixin Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Taixin Fund.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Take-Two 2K",
     "categories": [
       "Games Intl"
@@ -12988,6 +17371,17 @@
     "status": "generated"
   },
   {
+    "name": "Te5",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Te5.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "TeX",
     "categories": [
       "Academic"
@@ -13104,31 +17498,61 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 2,
-    "suffix": 550,
-    "domain_rules": 552,
+    "exact": 66,
+    "suffix": 563,
+    "domain_rules": 629,
     "path": "canonical/Tencent.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "cos-dualstack.ap-shanghai.myqcloud.com",
+      "cos-internal.ap-chengdu.tencentcos.cn",
+      "cos.ap-beijing-1.myqcloud.com",
+      "cos.ap-beijing-fsi.myqcloud.com",
+      "cos.ap-beijing.myqcloud.com",
+      "cos.ap-chengdu.myqcloud.com",
+      "cos.ap-chongqing.myqcloud.com",
+      "cos.ap-guangzhou.myqcloud.com",
+      "cos.ap-guangzhou.tencentcos.cn",
+      "cos.ap-nanjing.myqcloud.com",
+      "cos.ap-shanghai-fsi.myqcloud.com",
+      "cos.ap-shanghai.myqcloud.com",
+      "cos.ap-shenzhen-fsi.myqcloud.com"
+    ]
   },
   {
     "name": "Tencent Cloud",
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
-    "suffix": 287,
-    "domain_rules": 287,
+    "exact": 7,
+    "suffix": 300,
+    "domain_rules": 307,
     "path": "canonical/Tencent Cloud.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "cos-dualstack.ap-shanghai.myqcloud.com",
+      "cos-internal.ap-chengdu.tencentcos.cn",
+      "cos.ap-beijing-1.myqcloud.com",
+      "cos.ap-beijing-fsi.myqcloud.com",
+      "cos.ap-beijing.myqcloud.com",
+      "cos.ap-chengdu.myqcloud.com",
+      "cos.ap-chongqing.myqcloud.com",
+      "cos.ap-guangzhou.myqcloud.com",
+      "cos.ap-guangzhou.tencentcos.cn",
+      "cos.ap-nanjing.myqcloud.com",
+      "cos.ap-shanghai-fsi.myqcloud.com",
+      "cos.ap-shanghai.myqcloud.com",
+      "cos.ap-shenzhen-fsi.myqcloud.com"
+    ]
   },
   {
     "name": "Tencent Cloud Intl",
     "categories": [
       "Standalone"
     ],
-    "exact": 0,
+    "exact": 4,
     "suffix": 63,
-    "domain_rules": 63,
+    "domain_rules": 67,
     "path": "canonical/Tencent Cloud Intl.canonical.txt",
     "status": "generated"
   },
@@ -13137,9 +17561,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 4,
     "suffix": 84,
-    "domain_rules": 84,
+    "domain_rules": 88,
     "path": "canonical/Tencent Games.canonical.txt",
     "status": "generated"
   },
@@ -13192,9 +17616,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 8,
     "suffix": 32,
-    "domain_rules": 32,
+    "domain_rules": 40,
     "path": "canonical/Tencent Music.canonical.txt",
     "status": "generated"
   },
@@ -13442,6 +17866,17 @@
     "status": "generated"
   },
   {
+    "name": "Tianfeng Securities",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Tianfeng Securities.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Tiangong AI",
     "categories": [
       "China-Native"
@@ -13450,6 +17885,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Tiangong AI.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Tianqi.com",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Tianqi.com.canonical.txt",
     "status": "generated"
   },
   {
@@ -13472,6 +17918,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Tide.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Tiexue",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Tiexue.canonical.txt",
     "status": "generated"
   },
   {
@@ -13585,6 +18042,17 @@
     "status": "generated"
   },
   {
+    "name": "Tonghuashun",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/Tonghuashun.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Tonhub",
     "categories": [
       "Crypto"
@@ -13604,6 +18072,28 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Tonkeeper.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "TopHub",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/TopHub.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "TopThink",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/TopThink.canonical.txt",
     "status": "generated"
   },
   {
@@ -13732,9 +18222,9 @@
     "categories": [
       "Standalone"
     ],
-    "exact": 40,
+    "exact": 41,
     "suffix": 0,
-    "domain_rules": 40,
+    "domain_rules": 41,
     "path": "canonical/Trip.com.canonical.txt",
     "status": "generated"
   },
@@ -13835,6 +18325,28 @@
     "suffix": 4,
     "domain_rules": 4,
     "path": "canonical/Tubi.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "TuguaiShou",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/TuguaiShou.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Tujia",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Tujia.canonical.txt",
     "status": "generated"
   },
   {
@@ -13992,6 +18504,17 @@
     "status": "generated"
   },
   {
+    "name": "UOJ",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/UOJ.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "USA Today",
     "categories": [
       "News Intl"
@@ -14000,6 +18523,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/USA Today.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "UUU9",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/UUU9.canonical.txt",
     "status": "generated"
   },
   {
@@ -14067,6 +18601,38 @@
     "domain_rules": 2,
     "path": "canonical/Udio.canonical.txt",
     "status": "generated"
+  },
+  {
+    "name": "Unicloud",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 0,
+    "suffix": 19,
+    "domain_rules": 19,
+    "path": "canonical/Unicloud.canonical.txt",
+    "status": "generated",
+    "preserve_suffix": [
+      "cn-bj.ufileos.com",
+      "cn-gd.ufileos.com",
+      "cn-sh2.ufileos.com",
+      "cn-wlcb.ufileos.com",
+      "internal-cn-bj.ufileos.com",
+      "internal-cn-gd-02.ufileos.com",
+      "internal-cn-sh2-01.ufileos.com",
+      "internal-cn-wlcb.ufileos.com",
+      "internal.s3-cn-bj.ufileos.com",
+      "internal.s3-cn-gd.ufileos.com",
+      "internal.s3-cn-sh2.ufileos.com",
+      "internal.s3-cn-wlcb.ufileos.com",
+      "oss-cn-north-1-internal.unicloudsrv.com",
+      "oss-cn-north-1.unicloudsrv.com",
+      "oss-cn-north-2.unicloudsrv.com",
+      "s3-cn-bj.ufileos.com",
+      "s3-cn-gd.ufileos.com",
+      "s3-cn-sh2.ufileos.com",
+      "s3-cn-wlcb.ufileos.com"
+    ]
   },
   {
     "name": "UnionPay",
@@ -14143,6 +18709,17 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Upbit.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Urumqi Air",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Urumqi Air.canonical.txt",
     "status": "generated"
   },
   {
@@ -14313,6 +18890,17 @@
     "status": "generated"
   },
   {
+    "name": "Vipshop",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 10,
+    "suffix": 0,
+    "domain_rules": 10,
+    "path": "canonical/Vipshop.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Visa",
     "categories": [
       "Finance",
@@ -14391,6 +18979,17 @@
     "status": "generated"
   },
   {
+    "name": "Vobao",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Vobao.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Vodafone",
     "categories": [
       "Certificates"
@@ -14407,10 +19006,36 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 279,
-    "domain_rules": 279,
+    "suffix": 303,
+    "domain_rules": 303,
     "path": "canonical/Volcengine.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "tos-cn-beijing.ivolces.cn",
+      "tos-cn-beijing.ivolces.com",
+      "tos-cn-beijing.volces.cn",
+      "tos-cn-beijing.volces.com",
+      "tos-cn-guangzhou.ivolces.cn",
+      "tos-cn-guangzhou.ivolces.com",
+      "tos-cn-guangzhou.volces.cn",
+      "tos-cn-guangzhou.volces.com",
+      "tos-cn-shanghai.ivolces.cn",
+      "tos-cn-shanghai.ivolces.com",
+      "tos-cn-shanghai.volces.cn",
+      "tos-cn-shanghai.volces.com",
+      "tos-s3-cn-beijing.ivolces.cn",
+      "tos-s3-cn-beijing.ivolces.com",
+      "tos-s3-cn-beijing.volces.cn",
+      "tos-s3-cn-beijing.volces.com",
+      "tos-s3-cn-guangzhou.ivolces.cn",
+      "tos-s3-cn-guangzhou.ivolces.com",
+      "tos-s3-cn-guangzhou.volces.cn",
+      "tos-s3-cn-guangzhou.volces.com",
+      "tos-s3-cn-shanghai.ivolces.cn",
+      "tos-s3-cn-shanghai.ivolces.com",
+      "tos-s3-cn-shanghai.volces.cn",
+      "tos-s3-cn-shanghai.volces.com"
+    ]
   },
   {
     "name": "Volmoe",
@@ -14545,6 +19170,17 @@
     "status": "generated"
   },
   {
+    "name": "WallstreetCN",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/WallstreetCN.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Walmart",
     "categories": [
       "E-commerce"
@@ -14600,13 +19236,24 @@
     "status": "generated"
   },
   {
+    "name": "WeBank",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 3,
+    "suffix": 0,
+    "domain_rules": 3,
+    "path": "canonical/WeBank.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "WeChat",
     "categories": [
       "China-Native"
     ],
-    "exact": 41,
+    "exact": 43,
     "suffix": 5,
-    "domain_rules": 46,
+    "domain_rules": 48,
     "path": "canonical/WeChat.canonical.txt",
     "status": "generated"
   },
@@ -14744,6 +19391,28 @@
     "status": "generated"
   },
   {
+    "name": "Weihai Bank",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 3,
+    "suffix": 0,
+    "domain_rules": 3,
+    "path": "canonical/Weihai Bank.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "WeiyangX",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/WeiyangX.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Wells Fargo US",
     "categories": [
       "Banks"
@@ -14755,6 +19424,28 @@
     "status": "generated"
   },
   {
+    "name": "Wenjuan",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Wenjuan.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Wenzhou News",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Wenzhou News.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Western Digital",
     "categories": [
       "Standalone"
@@ -14763,6 +19454,17 @@
     "suffix": 0,
     "domain_rules": 4,
     "path": "canonical/Western Digital.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Western Securities",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Western Securities.canonical.txt",
     "status": "generated"
   },
   {
@@ -14935,6 +19637,28 @@
     "status": "generated"
   },
   {
+    "name": "Womai",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Womai.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "WonderCV",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/WonderCV.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Wordpress",
     "categories": [
       "Developer"
@@ -14950,10 +19674,21 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 1,
     "suffix": 3,
-    "domain_rules": 3,
+    "domain_rules": 4,
     "path": "canonical/WorkBuddy.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Worktile",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Worktile.canonical.txt",
     "status": "generated"
   },
   {
@@ -14976,6 +19711,28 @@
     "suffix": 0,
     "domain_rules": 1,
     "path": "canonical/Worldpay.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Wufan Games",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Wufan Games.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Wuhan Z-Bank",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 5,
+    "suffix": 0,
+    "domain_rules": 5,
+    "path": "canonical/Wuhan Z-Bank.canonical.txt",
     "status": "generated"
   },
   {
@@ -15045,6 +19802,28 @@
     "status": "generated"
   },
   {
+    "name": "XWBank",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/XWBank.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Xbiao",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Xbiao.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Xbox",
     "categories": [
       "Brand Services",
@@ -15068,6 +19847,28 @@
     "status": "empty-no-facts"
   },
   {
+    "name": "Xiachufang",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Xiachufang.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Xiaoe Tech",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Xiaoe Tech.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Xiaohongshu",
     "categories": [
       "China-Native"
@@ -15083,9 +19884,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 62,
     "suffix": 66,
-    "domain_rules": 66,
+    "domain_rules": 128,
     "path": "canonical/Xiaomi.canonical.txt",
     "status": "generated"
   },
@@ -15101,6 +19902,28 @@
     "status": "generated"
   },
   {
+    "name": "Xinhuanet",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Xinhuanet.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Xinrenxinshi",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Xinrenxinshi.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Xoom",
     "categories": [
       "Payments Intl"
@@ -15112,6 +19935,50 @@
     "status": "generated"
   },
   {
+    "name": "XuetangX",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/XuetangX.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Xunyou",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Xunyou.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "YCGame",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/YCGame.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "YJBYS",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/YJBYS.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "YNOproject",
     "categories": [
       "Games Intl"
@@ -15120,6 +19987,28 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/YNOproject.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "YPPPT",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/YPPPT.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "YXSSP",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/YXSSP.canonical.txt",
     "status": "generated"
   },
   {
@@ -15145,6 +20034,17 @@
     "status": "generated"
   },
   {
+    "name": "Yaozh",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Yaozh.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Yazui AI",
     "categories": [
       "China-Native"
@@ -15167,6 +20067,50 @@
     "status": "generated"
   },
   {
+    "name": "YeePay",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/YeePay.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Yeshen",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Yeshen.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Yesky",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Yesky.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Yicai",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Yicai.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Yomiuri Shimbun",
     "categories": [
       "News Intl"
@@ -15186,6 +20130,17 @@
     "suffix": 2,
     "domain_rules": 4,
     "path": "canonical/Yonder.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Yoozoo",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Yoozoo.canonical.txt",
     "status": "generated"
   },
   {
@@ -15255,6 +20210,72 @@
     "status": "generated"
   },
   {
+    "name": "Youxiake",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Youxiake.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Youxiniao",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Youxiniao.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "YsePay",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/YsePay.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Yuekai Securities",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Yuekai Securities.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Yupoo",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Yupoo.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Yuque",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Yuque.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Z Library",
     "categories": [
       "Academic"
@@ -15288,6 +20309,17 @@
     "status": "generated"
   },
   {
+    "name": "ZAKER",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/ZAKER.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "ZB",
     "categories": [
       "Crypto"
@@ -15296,6 +20328,17 @@
     "suffix": 4,
     "domain_rules": 4,
     "path": "canonical/ZB.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "ZSXQ",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/ZSXQ.canonical.txt",
     "status": "generated"
   },
   {
@@ -15376,6 +20419,50 @@
     "status": "generated"
   },
   {
+    "name": "Zhanqi TV",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Zhanqi TV.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Zhaopin",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Zhaopin.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Zhenai",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Zhenai.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Zhidx",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Zhidx.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Zhihe AI",
     "categories": [
       "China-Native"
@@ -15409,6 +20496,50 @@
     "status": "generated"
   },
   {
+    "name": "Zhiyuanhui",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Zhiyuanhui.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Zhong Ou Asset Management",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Zhong Ou Asset Management.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Zhonghai Fund",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Zhonghai Fund.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Zhongshan Securities",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Zhongshan Securities.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Zilch",
     "categories": [
       "Payments Intl"
@@ -15439,6 +20570,17 @@
     "suffix": 13,
     "domain_rules": 13,
     "path": "canonical/Zoho.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Zongheng",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Zongheng.canonical.txt",
     "status": "generated"
   },
   {
@@ -15486,6 +20628,17 @@
     "status": "generated"
   },
   {
+    "name": "Zuowen8",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Zuowen8.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Zynga",
     "categories": [
       "Games Intl"
@@ -15505,6 +20658,17 @@
     "suffix": 5,
     "domain_rules": 5,
     "path": "canonical/aamgame.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "aardio",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/aardio.canonical.txt",
     "status": "generated"
   },
   {
@@ -15853,9 +21017,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 2,
     "suffix": 3,
-    "domain_rules": 3,
+    "domain_rules": 5,
     "path": "canonical/cas.canonical.txt",
     "status": "generated"
   },
@@ -15887,8 +21051,8 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 35,
-    "domain_rules": 35,
+    "suffix": 34,
+    "domain_rules": 34,
     "path": "canonical/chaoxing.canonical.txt",
     "status": "generated"
   },
@@ -15919,11 +21083,151 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
-    "suffix": 38,
-    "domain_rules": 38,
+    "exact": 3,
+    "suffix": 176,
+    "domain_rules": 179,
     "path": "canonical/chinamobile.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "eos-anhui-1-internal.cmecloud.cn",
+      "eos-anhui-1.cmecloud.cn",
+      "eos-beijing-1-internal.cmecloud.cn",
+      "eos-beijing-1.cmecloud.cn",
+      "eos-beijing-2-internal.cmecloud.cn",
+      "eos-beijing-2.cmecloud.cn",
+      "eos-beijing-4-internal.cmecloud.cn",
+      "eos-beijing-4.cmecloud.cn",
+      "eos-beijing-7-internal.cmecloud.cn",
+      "eos-beijing-7.cmecloud.cn",
+      "eos-chengdu-1-internal.cmecloud.cn",
+      "eos-chengdu-1.cmecloud.cn",
+      "eos-chengdu-6-internal.cmecloud.cn",
+      "eos-chengdu-6.cmecloud.cn",
+      "eos-chongqing-1-internal.cmecloud.cn",
+      "eos-chongqing-1.cmecloud.cn",
+      "eos-chongqing-3-internal.cmecloud.cn",
+      "eos-chongqing-3.cmecloud.cn",
+      "eos-dongguan-1-internal.cmecloud.cn",
+      "eos-dongguan-1.cmecloud.cn",
+      "eos-dongguan-7-internal.cmecloud.cn",
+      "eos-dongguan-7.cmecloud.cn",
+      "eos-dongguan-8-internal.cmecloud.cn",
+      "eos-dongguan-8.cmecloud.cn",
+      "eos-fujian-1-internal.cmecloud.cn",
+      "eos-fujian-1.cmecloud.cn",
+      "eos-gansu-1-internal.cmecloud.cn",
+      "eos-gansu-1.cmecloud.cn",
+      "eos-guangxi-1-internal.cmecloud.cn",
+      "eos-guangxi-1.cmecloud.cn",
+      "eos-guangzhou-1-internal.cmecloud.cn",
+      "eos-guangzhou-1.cmecloud.cn",
+      "eos-guiyang-1-internal.cmecloud.cn",
+      "eos-guiyang-1.cmecloud.cn",
+      "eos-guiyang-4-internal.cmecloud.cn",
+      "eos-guiyang-4.cmecloud.cn",
+      "eos-hainan-1-internal.cmecloud.cn",
+      "eos-hainan-1.cmecloud.cn",
+      "eos-hebei-1-internal.cmecloud.cn",
+      "eos-hebei-1.cmecloud.cn",
+      "eos-heilongjiang-1-internal.cmecloud.cn",
+      "eos-heilongjiang-1.cmecloud.cn",
+      "eos-hubei-1-internal.cmecloud.cn",
+      "eos-hubei-1.cmecloud.cn",
+      "eos-huhehaote-1-internal.cmecloud.cn",
+      "eos-huhehaote-1.cmecloud.cn",
+      "eos-huhehaote-6-internal.cmecloud.cn",
+      "eos-huhehaote-6.cmecloud.cn",
+      "eos-hunan-1-internal.cmecloud.cn",
+      "eos-hunan-1.cmecloud.cn",
+      "eos-jiangxi-1-internal.cmecloud.cn",
+      "eos-jiangxi-1.cmecloud.cn",
+      "eos-jilin-1-internal.cmecloud.cn",
+      "eos-jilin-1.cmecloud.cn",
+      "eos-jinan-1-internal.cmecloud.cn",
+      "eos-jinan-1.cmecloud.cn",
+      "eos-liaoning-1-internal.cmecloud.cn",
+      "eos-liaoning-1.cmecloud.cn",
+      "eos-ningbo-1-internal.cmecloud.cn",
+      "eos-ningbo-1.cmecloud.cn",
+      "eos-shanghai-1-internal.cmecloud.cn",
+      "eos-shanghai-1.cmecloud.cn",
+      "eos-shanghai-2-internal.cmecloud.cn",
+      "eos-shanghai-2.cmecloud.cn",
+      "eos-shanxi-1-internal.cmecloud.cn",
+      "eos-shanxi-1.cmecloud.cn",
+      "eos-suzhou-4-internal.cmecloud.cn",
+      "eos-suzhou-4.cmecloud.cn",
+      "eos-tianjin-1-internal.cmecloud.cn",
+      "eos-tianjin-1.cmecloud.cn",
+      "eos-wuxi-1-internal.cmecloud.cn",
+      "eos-wuxi-1.cmecloud.cn",
+      "eos-wuxi-5-internal.cmecloud.cn",
+      "eos-wuxi-5.cmecloud.cn",
+      "eos-xian-1-internal.cmecloud.cn",
+      "eos-xian-1.cmecloud.cn",
+      "eos-xinjiang-1-internal.cmecloud.cn",
+      "eos-xinjiang-1.cmecloud.cn",
+      "eos-yunnan-2-internal.cmecloud.cn",
+      "eos-yunnan-2.cmecloud.cn",
+      "eos-zhengzhou-1-internal.cmecloud.cn",
+      "eos-zhengzhou-1.cmecloud.cn",
+      "eos-zhuzhou-1-internal.cmecloud.cn",
+      "eos-zhuzhou-1.cmecloud.cn",
+      "eos.anhui-2-internal.cmecloud.cn",
+      "eos.anhui-2.cmecloud.cn",
+      "eos.anhui-3-internal.cmecloud.cn",
+      "eos.anhui-3.cmecloud.cn",
+      "eos.beijing-5-internal.cmecloud.cn",
+      "eos.beijing-5.cmecloud.cn",
+      "eos.chengdu-7-internal.cmecloud.cn",
+      "eos.chengdu-7.cmecloud.cn",
+      "eos.fenhu-1-internal.cmecloud.cn",
+      "eos.fenhu-1.cmecloud.cn",
+      "eos.fujian-2-internal.cmecloud.cn",
+      "eos.fujian-2.cmecloud.cn",
+      "eos.fujian-3-internal.cmecloud.cn",
+      "eos.fujian-3.cmecloud.cn",
+      "eos.gansu-2-internal.cmecloud.cn",
+      "eos.gansu-2.cmecloud.cn",
+      "eos.guangxi-2-internal.cmecloud.cn",
+      "eos.guangxi-2.cmecloud.cn",
+      "eos.hebei-2-internal.cmecloud.cn",
+      "eos.hebei-2.cmecloud.cn",
+      "eos.heilongjiang-2-internal.cmecloud.cn",
+      "eos.heilongjiang-2.cmecloud.cn",
+      "eos.hubei-2-internal.cmecloud.cn",
+      "eos.hubei-2.cmecloud.cn",
+      "eos.hubei-3-internal.cmecloud.cn",
+      "eos.hubei-3.cmecloud.cn",
+      "eos.jiangxi-2-internal.cmecloud.cn",
+      "eos.jiangxi-2.cmecloud.cn",
+      "eos.jilin-2-internal.cmecloud.cn",
+      "eos.jilin-2.cmecloud.cn",
+      "eos.jinan-4-internal.cmecloud.cn",
+      "eos.jinan-4.cmecloud.cn",
+      "eos.liaoning-2-internal.cmecloud.cn",
+      "eos.liaoning-2.cmecloud.cn",
+      "eos.ningbo-6-internal.cmecloud.cn",
+      "eos.ningbo-6.cmecloud.cn",
+      "eos.ningxia-1-internal.cmecloud.cn",
+      "eos.ningxia-1.cmecloud.cn",
+      "eos.qinghai-1-internal.cmecloud.cn",
+      "eos.qinghai-1.cmecloud.cn",
+      "eos.shanxi-2-internal.cmecloud.cn",
+      "eos.shanxi-2.cmecloud.cn",
+      "eos.shanxi-3-internal.cmecloud.cn",
+      "eos.shanxi-3.cmecloud.cn",
+      "eos.suzhou-6-internal.cmecloud.cn",
+      "eos.suzhou-6.cmecloud.cn",
+      "eos.xian-2-internal.cmecloud.cn",
+      "eos.xian-2.cmecloud.cn",
+      "eos.xinjiang-2-internal.cmecloud.cn",
+      "eos.xinjiang-2.cmecloud.cn",
+      "eos.xizang-1-internal.cmecloud.cn",
+      "eos.xizang-1.cmecloud.cn",
+      "eos.zhengzhou-4-internal.cmecloud.cn",
+      "eos.zhengzhou-4.cmecloud.cn"
+    ]
   },
   {
     "name": "chinanews",
@@ -15952,11 +21256,149 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
-    "suffix": 15,
-    "domain_rules": 15,
+    "exact": 4,
+    "suffix": 151,
+    "domain_rules": 155,
     "path": "canonical/chinatelecom.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "ah9oss.ctyunxs.cn",
+      "ahoss.xstore.ctyun.cn",
+      "anhui-4.zos.ctyun.cn",
+      "beijing-5.zos.ctyun.cn",
+      "changsha-42-internal.zos.ctyun.cn",
+      "changsha42.zos.ctyun.cn",
+      "chongqing-2.zos.ctyun.cn",
+      "cq4oss.ctyunxs.cn",
+      "cq5oss.ctyunxs.cn",
+      "cqoss.xstore.ctyun.cn",
+      "fjoss.xstore.ctyun.cn",
+      "fujian-25.zos.ctyun.cn",
+      "gansu-2.zos.ctyun.cn",
+      "gd5oss.ctyunxs.cn",
+      "gdoss.xstore.ctyun.cn",
+      "gsbyoss.ctyunxs.cn",
+      "gsdxoss.xstore.ctyun.cn",
+      "gsjqoss.ctyunxs.cn",
+      "gsjyoss.ctyunxs.cn",
+      "gsoss.xstore.ctyun.cn",
+      "gsqyoss.xstore.ctyun.cn",
+      "gszyoss.ctyunxs.cn",
+      "guangdong-5.zos.ctyun.cn",
+      "guangxi-5.zos.ctyun.cn",
+      "guizhou-3.zos.ctyun.cn",
+      "gx10oss.ctyunxs.cn",
+      "gxoss.xstore.ctyun.cn",
+      "gz9oss.ctyunxs.cn",
+      "gzoss.xstore.ctyun.cn",
+      "hainan-2.zos.ctyun.cn",
+      "hangzhou-2.zos.ctyun.cn",
+      "hangzhou-7-internal.zos.ctyun.cn",
+      "hangzhou7.zos.ctyun.cn",
+      "hb4oss.xstore.ctyun.cn",
+      "hb6oss.xstore.ctyun.cn",
+      "hboss.xstore.ctyun.cn",
+      "hebei-3.zos.ctyun.cn",
+      "heoss.xstore.ctyun.cn",
+      "hi3oss.ctyunxs.cn",
+      "hioss.xstore.ctyun.cn",
+      "hloss.xstore.ctyun.cn",
+      "hn12oss.ctyunxs.cn",
+      "hn13oss.ctyunxs.cn",
+      "hn5oss.xstore.ctyun.cn",
+      "hn6oss.xstore.ctyun.cn",
+      "hn7oss.xstore.ctyun.cn",
+      "hnoss.xstore.ctyun.cn",
+      "huabei-2-internal.zos.ctyun.cn",
+      "huabei-2.zos.ctyun.cn",
+      "huadong-1.ctyunzos.cn",
+      "huanan-2-internal.zos.ctyun.cn",
+      "huanan2.zos.ctyun.cn",
+      "hubei-4.zos.ctyun.cn",
+      "hubei-41-internal.zos.ctyun.cn",
+      "hubei-41.zos.ctyun.cn",
+      "huhehaote-3-internal.zos.ctyun.cn",
+      "huhehaote3.zos.ctyun.cn",
+      "hunan-4.zos.ctyun.cn",
+      "jiangsu-10-internal.zos.ctyun.cn",
+      "jiangsu-10.zos.ctyun.cn",
+      "jiujiang-2.zos.ctyun.cn",
+      "jloss.xstore.ctyun.cn",
+      "js6oss.ctyunxs.cn",
+      "jx6oss.ctyunxs.cn",
+      "jxoss.xstore.ctyun.cn",
+      "lasa-3.zos.ctyun.cn",
+      "liaoning-5.zos.ctyun.cn",
+      "lnoss.ctyunxs.cn",
+      "nanchang5.zos.ctyun.cn",
+      "nanjing-5.zos.ctyun.cn",
+      "neimeng-6.zos.ctyun.cn",
+      "nm8oss.ctyunxs.cn",
+      "nmoss.xstore.ctyun.cn",
+      "nxoss.xstore.ctyun.cn",
+      "oos-ahwh.ctyunapi.cn",
+      "oos-gdsz.ctyunapi.cn",
+      "oos-gslz.ctyunapi.cn",
+      "oos-gzgy.ctyunapi.cn",
+      "oos-hazz.ctyunapi.cn",
+      "oos-hbwh.ctyunapi.cn",
+      "oos-hz1.ctyunapi.cn",
+      "oos-js.ctyunapi.cn",
+      "oos-jssz.ctyunapi.cn",
+      "oos-lnsy.ctyunapi.cn",
+      "oos-nm1.ctyunapi.cn",
+      "oos-sccd.ctyunapi.cn",
+      "oos-sdqd.ctyunapi.cn",
+      "oos-sh2.ctyunapi.cn",
+      "oos-sh7.ctyunapi.cn",
+      "oos-tj6.ctyunapi.cn",
+      "oos-xjwlmq.ctyunapi.cn",
+      "qh3oss.xstore.ctyun.cn",
+      "qh4oss.xstore.ctyun.cn",
+      "qhoss.xstore.ctyun.cn",
+      "qinghai-2.zos.ctyun.cn",
+      "qingyang2.zos.ctyun.cn",
+      "scoss.xstore.ctyun.cn",
+      "sdoss.ctyunxs.cn",
+      "shandong-20-internal.zos.ctyun.cn",
+      "shandong-20.zos.ctyun.cn",
+      "shanghai-15-internal.zos.ctyun.cn",
+      "shanghai-7.zos.ctyun.cn",
+      "shanghai-9.zos.ctyun.cn",
+      "shanghai15.zos.ctyun.cn",
+      "shanxi-2.zos.ctyun.cn",
+      "shenyang8.zos.ctyun.cn",
+      "shoss.xstore.ctyun.cn",
+      "sichuan-2.zos.ctyun.cn",
+      "snoss.xstore.ctyun.cn",
+      "snyaoss.xstore.ctyun.cn",
+      "sx3oss.ctyunxs.cn",
+      "sxoss.xstore.ctyun.cn",
+      "taiyuan-4-internal.zos.ctyun.cn",
+      "taiyuan4.zos.ctyun.cn",
+      "tj3oss.ctyunxs.cn",
+      "tjoss.xstore.ctyun.cn",
+      "wuhu-4-internal.zos.ctyun.cn",
+      "wuhu4.zos.ctyun.cn",
+      "wulumuqi-7.zos.ctyun.cn",
+      "wulumuqi27.zos.ctyun.cn",
+      "xiamen3.zos.ctyun.cn",
+      "xian-5.zos.ctyun.cn",
+      "xian-7-internal.zos.ctyun.cn",
+      "xian7.zos.ctyun.cn",
+      "xinan-1-internal.zos.ctyun.cn",
+      "xinan-2-internal.zos.ctyun.cn",
+      "xinan1.zos.ctyun.cn",
+      "xinan2.zos.ctyun.cn",
+      "xjoss.ctyunxs.cn",
+      "xzoss.xstore.ctyun.cn",
+      "ynoss.xstore.ctyun.cn",
+      "yunnan-2.zos.ctyun.cn",
+      "zhengzhou-5-internal.zos.ctyun.cn",
+      "zhengzhou5.zos.ctyun.cn",
+      "zhongwei16.zos.ctyun.cn",
+      "zj4oss.ctyunxs.cn"
+    ]
   },
   {
     "name": "chinatower",
@@ -15974,11 +21416,21 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
-    "suffix": 20,
-    "domain_rules": 20,
+    "exact": 9,
+    "suffix": 28,
+    "domain_rules": 37,
     "path": "canonical/chinaunicom.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "obs-gzgy2-internal.cucloud.cn",
+      "obs-gzgy2.cucloud.cn",
+      "obs-helf-internal.cucloud.cn",
+      "obs-helf.cucloud.cn",
+      "obs-helf9-internal.cucloud.cn",
+      "obs-helf9.cucloud.cn",
+      "obs-nmhhht2-internal.cucloud.cn",
+      "obs-nmhhht2.cucloud.cn"
+    ]
   },
   {
     "name": "chinaz",
@@ -16040,9 +21492,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 1,
     "suffix": 2,
-    "domain_rules": 2,
+    "domain_rules": 3,
     "path": "canonical/coding.canonical.txt",
     "status": "generated"
   },
@@ -16107,10 +21559,148 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 67,
-    "domain_rules": 67,
+    "suffix": 203,
+    "domain_rules": 203,
     "path": "canonical/ctyun.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "ah9oss.ctyunxs.cn",
+      "ahoss.xstore.ctyun.cn",
+      "anhui-4.zos.ctyun.cn",
+      "beijing-5.zos.ctyun.cn",
+      "changsha-42-internal.zos.ctyun.cn",
+      "changsha42.zos.ctyun.cn",
+      "chongqing-2.zos.ctyun.cn",
+      "cq4oss.ctyunxs.cn",
+      "cq5oss.ctyunxs.cn",
+      "cqoss.xstore.ctyun.cn",
+      "fjoss.xstore.ctyun.cn",
+      "fujian-25.zos.ctyun.cn",
+      "gansu-2.zos.ctyun.cn",
+      "gd5oss.ctyunxs.cn",
+      "gdoss.xstore.ctyun.cn",
+      "gsbyoss.ctyunxs.cn",
+      "gsdxoss.xstore.ctyun.cn",
+      "gsjqoss.ctyunxs.cn",
+      "gsjyoss.ctyunxs.cn",
+      "gsoss.xstore.ctyun.cn",
+      "gsqyoss.xstore.ctyun.cn",
+      "gszyoss.ctyunxs.cn",
+      "guangdong-5.zos.ctyun.cn",
+      "guangxi-5.zos.ctyun.cn",
+      "guizhou-3.zos.ctyun.cn",
+      "gx10oss.ctyunxs.cn",
+      "gxoss.xstore.ctyun.cn",
+      "gz9oss.ctyunxs.cn",
+      "gzoss.xstore.ctyun.cn",
+      "hainan-2.zos.ctyun.cn",
+      "hangzhou-2.zos.ctyun.cn",
+      "hangzhou-7-internal.zos.ctyun.cn",
+      "hangzhou7.zos.ctyun.cn",
+      "hb4oss.xstore.ctyun.cn",
+      "hb6oss.xstore.ctyun.cn",
+      "hboss.xstore.ctyun.cn",
+      "hebei-3.zos.ctyun.cn",
+      "heoss.xstore.ctyun.cn",
+      "hi3oss.ctyunxs.cn",
+      "hioss.xstore.ctyun.cn",
+      "hloss.xstore.ctyun.cn",
+      "hn12oss.ctyunxs.cn",
+      "hn13oss.ctyunxs.cn",
+      "hn5oss.xstore.ctyun.cn",
+      "hn6oss.xstore.ctyun.cn",
+      "hn7oss.xstore.ctyun.cn",
+      "hnoss.xstore.ctyun.cn",
+      "huabei-2-internal.zos.ctyun.cn",
+      "huabei-2.zos.ctyun.cn",
+      "huadong-1.ctyunzos.cn",
+      "huanan-2-internal.zos.ctyun.cn",
+      "huanan2.zos.ctyun.cn",
+      "hubei-4.zos.ctyun.cn",
+      "hubei-41-internal.zos.ctyun.cn",
+      "hubei-41.zos.ctyun.cn",
+      "huhehaote-3-internal.zos.ctyun.cn",
+      "huhehaote3.zos.ctyun.cn",
+      "hunan-4.zos.ctyun.cn",
+      "jiangsu-10-internal.zos.ctyun.cn",
+      "jiangsu-10.zos.ctyun.cn",
+      "jiujiang-2.zos.ctyun.cn",
+      "jloss.xstore.ctyun.cn",
+      "js6oss.ctyunxs.cn",
+      "jx6oss.ctyunxs.cn",
+      "jxoss.xstore.ctyun.cn",
+      "lasa-3.zos.ctyun.cn",
+      "liaoning-5.zos.ctyun.cn",
+      "lnoss.ctyunxs.cn",
+      "nanchang5.zos.ctyun.cn",
+      "nanjing-5.zos.ctyun.cn",
+      "neimeng-6.zos.ctyun.cn",
+      "nm8oss.ctyunxs.cn",
+      "nmoss.xstore.ctyun.cn",
+      "nxoss.xstore.ctyun.cn",
+      "oos-ahwh.ctyunapi.cn",
+      "oos-gdsz.ctyunapi.cn",
+      "oos-gslz.ctyunapi.cn",
+      "oos-gzgy.ctyunapi.cn",
+      "oos-hazz.ctyunapi.cn",
+      "oos-hbwh.ctyunapi.cn",
+      "oos-hz1.ctyunapi.cn",
+      "oos-js.ctyunapi.cn",
+      "oos-jssz.ctyunapi.cn",
+      "oos-lnsy.ctyunapi.cn",
+      "oos-nm1.ctyunapi.cn",
+      "oos-sccd.ctyunapi.cn",
+      "oos-sdqd.ctyunapi.cn",
+      "oos-sh2.ctyunapi.cn",
+      "oos-sh7.ctyunapi.cn",
+      "oos-tj6.ctyunapi.cn",
+      "oos-xjwlmq.ctyunapi.cn",
+      "qh3oss.xstore.ctyun.cn",
+      "qh4oss.xstore.ctyun.cn",
+      "qhoss.xstore.ctyun.cn",
+      "qinghai-2.zos.ctyun.cn",
+      "qingyang2.zos.ctyun.cn",
+      "scoss.xstore.ctyun.cn",
+      "sdoss.ctyunxs.cn",
+      "shandong-20-internal.zos.ctyun.cn",
+      "shandong-20.zos.ctyun.cn",
+      "shanghai-15-internal.zos.ctyun.cn",
+      "shanghai-7.zos.ctyun.cn",
+      "shanghai-9.zos.ctyun.cn",
+      "shanghai15.zos.ctyun.cn",
+      "shanxi-2.zos.ctyun.cn",
+      "shenyang8.zos.ctyun.cn",
+      "shoss.xstore.ctyun.cn",
+      "sichuan-2.zos.ctyun.cn",
+      "snoss.xstore.ctyun.cn",
+      "snyaoss.xstore.ctyun.cn",
+      "sx3oss.ctyunxs.cn",
+      "sxoss.xstore.ctyun.cn",
+      "taiyuan-4-internal.zos.ctyun.cn",
+      "taiyuan4.zos.ctyun.cn",
+      "tj3oss.ctyunxs.cn",
+      "tjoss.xstore.ctyun.cn",
+      "wuhu-4-internal.zos.ctyun.cn",
+      "wuhu4.zos.ctyun.cn",
+      "wulumuqi-7.zos.ctyun.cn",
+      "wulumuqi27.zos.ctyun.cn",
+      "xiamen3.zos.ctyun.cn",
+      "xian-5.zos.ctyun.cn",
+      "xian-7-internal.zos.ctyun.cn",
+      "xian7.zos.ctyun.cn",
+      "xinan-1-internal.zos.ctyun.cn",
+      "xinan-2-internal.zos.ctyun.cn",
+      "xinan1.zos.ctyun.cn",
+      "xinan2.zos.ctyun.cn",
+      "xjoss.ctyunxs.cn",
+      "xzoss.xstore.ctyun.cn",
+      "ynoss.xstore.ctyun.cn",
+      "yunnan-2.zos.ctyun.cn",
+      "zhengzhou-5-internal.zos.ctyun.cn",
+      "zhengzhou5.zos.ctyun.cn",
+      "zhongwei16.zos.ctyun.cn",
+      "zj4oss.ctyunxs.cn"
+    ]
   },
   {
     "name": "dYdX",
@@ -16161,9 +21751,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 6,
     "suffix": 13,
-    "domain_rules": 13,
+    "domain_rules": 19,
     "path": "canonical/deepin.canonical.txt",
     "status": "generated"
   },
@@ -16205,9 +21795,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 2,
     "suffix": 11,
-    "domain_rules": 11,
+    "domain_rules": 13,
     "path": "canonical/dingtalk.canonical.txt",
     "status": "generated"
   },
@@ -16326,9 +21916,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 16,
     "suffix": 7,
-    "domain_rules": 7,
+    "domain_rules": 23,
     "path": "canonical/eastmoney.canonical.txt",
     "status": "generated"
   },
@@ -16711,9 +22301,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 1,
     "suffix": 2,
-    "domain_rules": 2,
+    "domain_rules": 3,
     "path": "canonical/huya.canonical.txt",
     "status": "generated"
   },
@@ -16762,6 +22352,39 @@
     "status": "generated"
   },
   {
+    "name": "iGao7",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/iGao7.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "iHeima",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/iHeima.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "iMOOC",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/iMOOC.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "iMessage",
     "categories": [
       "Brand Services",
@@ -16778,9 +22401,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 3,
     "suffix": 9,
-    "domain_rules": 9,
+    "domain_rules": 12,
     "path": "canonical/iQIYI.canonical.txt",
     "status": "generated"
   },
@@ -16793,6 +22416,17 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/iQIYI Intl.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "iRanshao",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/iRanshao.canonical.txt",
     "status": "generated"
   },
   {
@@ -16811,9 +22445,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 4,
     "suffix": 11,
-    "domain_rules": 11,
+    "domain_rules": 15,
     "path": "canonical/iflytek.canonical.txt",
     "status": "generated"
   },
@@ -16838,6 +22472,17 @@
     "domain_rules": 0,
     "path": "canonical/imToken.canonical.txt",
     "status": "empty-no-facts"
+  },
+  {
+    "name": "indienova",
+    "categories": [
+      "China-Native"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/indienova.canonical.txt",
+    "status": "generated"
   },
   {
     "name": "intsig",
@@ -16911,8 +22556,8 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 18,
-    "domain_rules": 18,
+    "suffix": 17,
+    "domain_rules": 17,
     "path": "canonical/jiguang.canonical.txt",
     "status": "generated"
   },
@@ -17021,10 +22666,28 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 45,
-    "domain_rules": 45,
+    "suffix": 61,
+    "domain_rules": 61,
     "path": "canonical/kingsoft.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "ks3-cn-beijing-internal.ksyuncs.com",
+      "ks3-cn-beijing.ksyuncs.com",
+      "ks3-cn-guangzhou-internal.ksyuncs.com",
+      "ks3-cn-guangzhou.ksyuncs.com",
+      "ks3-cn-ningxia-internal.ksyuncs.com",
+      "ks3-cn-ningxia.ksyuncs.com",
+      "ks3-cn-qinghai-internal.ksyuncs.com",
+      "ks3-cn-qinghai.ksyuncs.com",
+      "ks3-cn-qingyang-internal.ksyuncs.com",
+      "ks3-cn-qingyang.ksyuncs.com",
+      "ks3-cn-shanghai-internal.ksyuncs.com",
+      "ks3-cn-shanghai.ksyuncs.com",
+      "ks3-jr-beijing-internal.ksyuncs.com",
+      "ks3-jr-beijing.ksyuncs.com",
+      "ks3-jr-shanghai-internal.ksyuncs.com",
+      "ks3-jr-shanghai.ksyuncs.com"
+    ]
   },
   {
     "name": "koolearn",
@@ -17207,9 +22870,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 3,
     "suffix": 3,
-    "domain_rules": 3,
+    "domain_rules": 6,
     "path": "canonical/lkcoffee.canonical.txt",
     "status": "generated"
   },
@@ -17405,9 +23068,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 25,
     "suffix": 6,
-    "domain_rules": 6,
+    "domain_rules": 31,
     "path": "canonical/oneplus.canonical.txt",
     "status": "generated"
   },
@@ -17472,9 +23135,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 1,
     "suffix": 18,
-    "domain_rules": 18,
+    "domain_rules": 19,
     "path": "canonical/pingan.canonical.txt",
     "status": "generated"
   },
@@ -17538,9 +23201,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 6,
     "suffix": 110,
-    "domain_rules": 110,
+    "domain_rules": 116,
     "path": "canonical/qihoo360.canonical.txt",
     "status": "generated"
   },
@@ -17561,10 +23224,25 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 6,
-    "domain_rules": 6,
+    "suffix": 19,
+    "domain_rules": 19,
     "path": "canonical/qingcloud.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "gd2.qingstor.com",
+      "gd2.qsstor.com",
+      "pek3a.qingstor.com",
+      "pek3a.qsstor.com",
+      "pek3b.qingstor.com",
+      "pek3b.qsstor.com",
+      "s3.gd2.qingstor.com",
+      "s3.pek3a.qingstor.com",
+      "s3.pek3a.qsstor.com",
+      "s3.pek3b.qingstor.com",
+      "s3.pek3b.qsstor.com",
+      "sh1a.qingstor.com",
+      "sh1a.qsstor.com"
+    ]
   },
   {
     "name": "qiniu",
@@ -17572,10 +23250,32 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 10,
-    "domain_rules": 10,
+    "suffix": 29,
+    "domain_rules": 29,
     "path": "canonical/qiniu.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "iovip-cn-east-2.qiniuio.com",
+      "iovip-z0.qiniuio.com",
+      "iovip-z1.qiniuio.com",
+      "iovip-z2.qiniuio.com",
+      "rs-cn-east-2.qiniuapi.com",
+      "rs-z0.qiniuapi.com",
+      "rs-z1.qiniuapi.com",
+      "rs-z2.qiniuapi.com",
+      "rsf-cn-east-2.qiniuapi.com",
+      "rsf-z0.qiniuapi.com",
+      "rsf-z1.qiniuapi.com",
+      "rsf-z2.qiniuapi.com",
+      "s3.cn-east-1.qiniucs.com",
+      "s3.cn-east-2.qiniucs.com",
+      "s3.cn-north-1.qiniucs.com",
+      "s3.cn-south-1.qiniucs.com",
+      "up-cn-east-2.qiniup.com",
+      "up-z0.qiniup.com",
+      "up-z1.qiniup.com",
+      "up-z2.qiniup.com"
+    ]
   },
   {
     "name": "qixin",
@@ -17792,8 +23492,8 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 2,
-    "domain_rules": 2,
+    "suffix": 1,
+    "domain_rules": 1,
     "path": "canonical/staticfile.canonical.txt",
     "status": "generated"
   },
@@ -18023,10 +23723,32 @@
       "China-Native"
     ],
     "exact": 0,
-    "suffix": 54,
-    "domain_rules": 54,
+    "suffix": 74,
+    "domain_rules": 74,
     "path": "canonical/ucloud.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "cn-bj.ufileos.com",
+      "cn-gd.ufileos.com",
+      "cn-guiyang1.ufileos.com",
+      "cn-sh2.ufileos.com",
+      "cn-wlcb.ufileos.com",
+      "internal-cn-gd-02.ufileos.com",
+      "internal-cn-guiyang1.ufileos.com",
+      "internal-cn-sh2-01.ufileos.com",
+      "internal-cn-wlcb.ufileos.com",
+      "internal.s3-cn-bj.ufileos.com",
+      "internal.s3-cn-gd.ufileos.com",
+      "internal.s3-cn-guiyang1.ufileos.com",
+      "internal.s3-cn-sh2.ufileos.com",
+      "internal.s3-cn-wlcb.ufileos.com",
+      "s3-cn-bj.ufileos.com",
+      "s3-cn-gd.ufileos.com",
+      "s3-cn-guiyang1.ufileos.com",
+      "s3-cn-sh2.ufileos.com",
+      "s3-cn-wlcb.ufileos.com",
+      "ufile.cn-north-02.ucloud.cn"
+    ]
   },
   {
     "name": "umeng",
@@ -18264,9 +23986,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 2,
     "suffix": 2,
-    "domain_rules": 2,
+    "domain_rules": 4,
     "path": "canonical/ximalaya.canonical.txt",
     "status": "generated"
   },
@@ -18297,9 +24019,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 3,
     "suffix": 13,
-    "domain_rules": 13,
+    "domain_rules": 16,
     "path": "canonical/xunlei.canonical.txt",
     "status": "generated"
   },

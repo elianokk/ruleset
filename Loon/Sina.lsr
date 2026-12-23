@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/16
-# Rule Count: 27
+# Updated: 2026/12/23
+# Rule Count: 28
 
+DOMAIN,javadoc.applinzi.com
 DOMAIN-SUFFIX,97973.com
 DOMAIN-SUFFIX,krcom.cn
 DOMAIN-SUFFIX,picself.cn

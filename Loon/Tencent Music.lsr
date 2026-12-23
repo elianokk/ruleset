@@ -1,8 +1,16 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 32
+# Updated: 2026/12/23
+# Rule Count: 40
 
+DOMAIN,ows-prod-1253428821.file.myqcloud.com
+DOMAIN,prodpublic-1253428821.cos.ap-guangzhou.myqcloud.com
+DOMAIN,wesingapp.com
+DOMAIN,wma.wavecommittee.com
+DOMAIN,wmf.wavecommittee.com
+DOMAIN,www.qingxuetang.com
+DOMAIN,www.wavecommittee.com
+DOMAIN,xima.tv
 DOMAIN-SUFFIX,97ting.com
 DOMAIN-SUFFIX,fanxingliveshow.com
 DOMAIN-SUFFIX,kg.qq.com

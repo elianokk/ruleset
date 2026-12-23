@@ -1,0 +1,11 @@
+DOMAIN,china.caixin.com
+DOMAIN,companies.caixin.com
+DOMAIN,corp.caixin.com
+DOMAIN,cxdata.caixin.com
+DOMAIN,economy.caixin.com
+DOMAIN,finance.caixin.com
+DOMAIN,mobile.caixin.com
+DOMAIN,stock.caixin.com
+DOMAIN,weekly.caixin.com
+DOMAIN,www.caing.com
+DOMAIN,www.caixin.com

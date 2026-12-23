@@ -1,7 +1,8 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 2
+# Updated: 2026/12/23
+# Rule Count: 3
 
+host,www.peiwanlu.com,direct
 host-suffix,huya.com,direct
 host-suffix,msstatic.com,direct

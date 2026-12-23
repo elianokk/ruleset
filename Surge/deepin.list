@@ -1,8 +1,14 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 13
+# Updated: 2026/12/23
+# Rule Count: 19
 
+DOMAIN,bbs.deepin.org
+DOMAIN,deepin.org
+DOMAIN,docs.deepin.org
+DOMAIN,linglong.dev
+DOMAIN,store.linglong.dev
+DOMAIN,www.deepin.org
 DOMAIN-SUFFIX,51changxie.com
 DOMAIN-SUFFIX,51jianxie.cn
 DOMAIN-SUFFIX,91changxie.com

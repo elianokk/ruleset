@@ -1,8 +1,14 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 106
+# Updated: 2026/12/23
+# Rule Count: 112
 
+host,3600.com,direct
+host,m.3600.com,direct
+host,www.3600.com,direct
+host,www.360panyun.com,direct
+host,www.360panyun.net,direct
+host,www.yunpan.com,direct
 host-suffix,360-api.cn,direct
 host-suffix,360-g.cn,direct
 host-suffix,360-g.net,direct

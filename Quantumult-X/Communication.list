@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 304
+# Updated: 2026/12/23
+# Rule Count: 305
 
 host,discord-attachments-uploads-prd.storage.googleapis.com,proxy
 host,facetime.apple.com,proxy
@@ -10,6 +10,7 @@ host,init.ess.apple.com,proxy
 host,meet.google.com,proxy
 host,meet.turns.goog,proxy
 host,workspace.turns.goog,proxy
+host,www.tawk.to,proxy
 host-suffix,airhorn.solutions,proxy
 host-suffix,airhornbot.com,proxy
 host-suffix,arewereadyyet.com,proxy

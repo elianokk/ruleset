@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 45
+# Updated: 2026/12/23
+# Rule Count: 61
 
 DOMAIN-SUFFIX,51dzt.com
 DOMAIN-SUFFIX,cbjq.com
@@ -24,6 +24,22 @@ DOMAIN-SUFFIX,kingsoft.com
 DOMAIN-SUFFIX,ks-cdn.com
 DOMAIN-SUFFIX,ks-cdn1.com
 DOMAIN-SUFFIX,ks-live.com
+DOMAIN-SUFFIX,ks3-cn-beijing-internal.ksyuncs.com
+DOMAIN-SUFFIX,ks3-cn-beijing.ksyuncs.com
+DOMAIN-SUFFIX,ks3-cn-guangzhou-internal.ksyuncs.com
+DOMAIN-SUFFIX,ks3-cn-guangzhou.ksyuncs.com
+DOMAIN-SUFFIX,ks3-cn-ningxia-internal.ksyuncs.com
+DOMAIN-SUFFIX,ks3-cn-ningxia.ksyuncs.com
+DOMAIN-SUFFIX,ks3-cn-qinghai-internal.ksyuncs.com
+DOMAIN-SUFFIX,ks3-cn-qinghai.ksyuncs.com
+DOMAIN-SUFFIX,ks3-cn-qingyang-internal.ksyuncs.com
+DOMAIN-SUFFIX,ks3-cn-qingyang.ksyuncs.com
+DOMAIN-SUFFIX,ks3-cn-shanghai-internal.ksyuncs.com
+DOMAIN-SUFFIX,ks3-cn-shanghai.ksyuncs.com
+DOMAIN-SUFFIX,ks3-jr-beijing-internal.ksyuncs.com
+DOMAIN-SUFFIX,ks3-jr-beijing.ksyuncs.com
+DOMAIN-SUFFIX,ks3-jr-shanghai-internal.ksyuncs.com
+DOMAIN-SUFFIX,ks3-jr-shanghai.ksyuncs.com
 DOMAIN-SUFFIX,ksmobile.com
 DOMAIN-SUFFIX,ksord.com
 DOMAIN-SUFFIX,ksosoft.com

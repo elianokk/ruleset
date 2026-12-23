@@ -1,7 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 18
+# Updated: 2026/12/23
+# Rule Count: 19
+
+domain_set:
+  - overseas.pingan.com.hk
 
 domain_suffix_set:
   - 172.com

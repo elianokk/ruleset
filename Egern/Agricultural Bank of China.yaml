@@ -1,0 +1,13 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 7
+
+domain_set:
+  - app.abchina.com
+  - eapply.abchina.com
+  - enjoy.abchina.com
+  - ewealth.abchina.com
+  - perbank.abchina.com
+  - vast.abchina.com
+  - www.abchina.com

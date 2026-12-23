@@ -1,20 +1,39 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 54
+# Updated: 2026/12/23
+# Rule Count: 74
 
 domain_suffix_set:
   - apimkt.net
   - cdndo.com
   - clk1.cn
   - clk1.top
+  - cn-bj.ufileos.com
+  - cn-gd.ufileos.com
+  - cn-guiyang1.ufileos.com
+  - cn-sh2.ufileos.com
+  - cn-wlcb.ufileos.com
   - ecloud-gdu.com
   - fshark.cn
   - globalrdp.cn
   - globalssh.cn
+  - internal-cn-gd-02.ufileos.com
+  - internal-cn-guiyang1.ufileos.com
+  - internal-cn-sh2-01.ufileos.com
+  - internal-cn-wlcb.ufileos.com
+  - internal.s3-cn-bj.ufileos.com
+  - internal.s3-cn-gd.ufileos.com
+  - internal.s3-cn-guiyang1.ufileos.com
+  - internal.s3-cn-sh2.ufileos.com
+  - internal.s3-cn-wlcb.ufileos.com
   - iprdp.net
   - ipssh.net
   - me1.ltd
+  - s3-cn-bj.ufileos.com
+  - s3-cn-gd.ufileos.com
+  - s3-cn-guiyang1.ufileos.com
+  - s3-cn-sh2.ufileos.com
+  - s3-cn-wlcb.ufileos.com
   - slk1.net
   - u-cdn.net
   - ucgslb.cn
@@ -44,6 +63,7 @@ domain_suffix_set:
   - ucnaming.info
   - ucnaming.net
   - uewaf.com
+  - ufile.cn-north-02.ucloud.cn
   - ufileos.com
   - ugslb.cn
   - ugslb.com

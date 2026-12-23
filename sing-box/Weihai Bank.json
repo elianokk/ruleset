@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "ebank.whccb.com",
+        "scfp.whccb.com",
+        "www.whccb.com"
+      ]
+    }
+  ]
+}

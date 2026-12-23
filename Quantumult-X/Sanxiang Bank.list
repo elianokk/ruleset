@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 4
+
+host,corp.csxbank.com,direct
+host,ebank.csxbank.com,direct
+host,pj.csxbank.com,direct
+host,www.csxbank.com,direct

@@ -5,6 +5,7 @@ DOMAIN,init.ess.apple.com
 DOMAIN,meet.google.com
 DOMAIN,meet.turns.goog
 DOMAIN,workspace.turns.goog
+DOMAIN,www.tawk.to
 DOMAIN-SUFFIX,airhorn.solutions
 DOMAIN-SUFFIX,airhornbot.com
 DOMAIN-SUFFIX,arewereadyyet.com

@@ -1,6 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 1
+# Updated: 2026/12/23
+# Rule Count: 2
 
 host,www.google.com,proxy
+host,www.google.com.hk,proxy

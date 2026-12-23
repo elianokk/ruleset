@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 31
+# Updated: 2026/12/23
+# Rule Count: 30
 
 DOMAIN-SUFFIX,ac.fun
 DOMAIN-SUFFIX,acfun.cn
@@ -14,7 +14,6 @@ DOMAIN-SUFFIX,eckwai.com
 DOMAIN-SUFFIX,gifshow.com
 DOMAIN-SUFFIX,inkuai.com
 DOMAIN-SUFFIX,inkwai.com
-DOMAIN-SUFFIX,ksapisrv.com
 DOMAIN-SUFFIX,kskwai.com
 DOMAIN-SUFFIX,kspkg.com
 DOMAIN-SUFFIX,kuaishou.cn

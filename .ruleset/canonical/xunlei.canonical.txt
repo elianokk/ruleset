@@ -1,3 +1,6 @@
+DOMAIN,down.neoimaging.cn
+DOMAIN,fontong.com
+DOMAIN,www.neoimaging.cn
 DOMAIN-SUFFIX,00cdn.com
 DOMAIN-SUFFIX,88cdn.com
 DOMAIN-SUFFIX,8uri.cn

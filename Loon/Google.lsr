@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 1225
+# Updated: 2026/12/23
+# Rule Count: 1226
 
 DOMAIN,accounts.google.com
 DOMAIN,accounts.youtube.com
@@ -29,6 +29,7 @@ DOMAIN,waa-pa.clients6.google.com
 DOMAIN,www.destinationurl.com
 DOMAIN,www.google-analytics.com
 DOMAIN,www.google.com
+DOMAIN,www.google.com.hk
 DOMAIN,www.googletagmanager.com
 DOMAIN,www.pxcc.com
 DOMAIN,www.recaptcha-cn.net

@@ -1,0 +1,2 @@
+DOMAIN,tuwan.com
+DOMAIN,www.tuwanjun.com

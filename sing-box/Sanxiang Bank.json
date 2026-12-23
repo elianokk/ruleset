@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "corp.csxbank.com",
+        "ebank.csxbank.com",
+        "pj.csxbank.com",
+        "www.csxbank.com"
+      ]
+    }
+  ]
+}

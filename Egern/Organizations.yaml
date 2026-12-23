@@ -1,10 +1,13 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 134
+# Updated: 2026/12/23
+# Rule Count: 137
 
 domain_set:
   - csis-prod.s3.amazonaws.com
+  - www.aip.org
+  - www.mpg.de
+  - www.worldbank.org
 
 domain_suffix_set:
   - acousticbrainz.org

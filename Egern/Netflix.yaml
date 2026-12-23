@@ -1,7 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 24
+# Updated: 2026/12/23
+# Rule Count: 25
+
+domain_set:
+  - partnerhelp.netflixstudios.com
 
 domain_suffix_set:
   - fast.com

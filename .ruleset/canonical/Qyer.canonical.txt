@@ -1,0 +1,2 @@
+DOMAIN,fes.qyerstatic.com
+DOMAIN,www.qyer.com

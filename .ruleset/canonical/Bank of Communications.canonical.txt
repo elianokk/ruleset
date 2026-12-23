@@ -1,0 +1,5 @@
+DOMAIN,apply.95559.com.cn
+DOMAIN,arcs.95559.com.cn
+DOMAIN,bocom-gys.bankcomm.com
+DOMAIN,ebank.95559.com.cn
+DOMAIN,pbank.95559.com.cn

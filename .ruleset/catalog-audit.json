@@ -1,6 +1,79 @@
 {
   "direct_losses": [],
-  "moved_to_blocking": [],
+  "moved_to_blocking": [
+    {
+      "file": "China",
+      "reason": "blocker_overlap",
+      "kind": "suffix",
+      "value": "bsccdn.com"
+    },
+    {
+      "file": "China",
+      "reason": "blocker_overlap",
+      "kind": "suffix",
+      "value": "hongboluo.com"
+    },
+    {
+      "file": "China",
+      "reason": "blocker_overlap",
+      "kind": "suffix",
+      "value": "ksapisrv.com"
+    },
+    {
+      "file": "China",
+      "reason": "blocker_overlap",
+      "kind": "suffix",
+      "value": "mountaintoys.com"
+    },
+    {
+      "file": "China",
+      "reason": "blocker_overlap",
+      "kind": "suffix",
+      "value": "yfcdn.cn"
+    },
+    {
+      "file": "China",
+      "reason": "blocker_overlap",
+      "kind": "suffix",
+      "value": "yfcloud.work"
+    },
+    {
+      "file": "China-Native",
+      "reason": "blocker_overlap",
+      "kind": "suffix",
+      "value": "bsccdn.com"
+    },
+    {
+      "file": "China-Native",
+      "reason": "blocker_overlap",
+      "kind": "suffix",
+      "value": "hongboluo.com"
+    },
+    {
+      "file": "China-Native",
+      "reason": "blocker_overlap",
+      "kind": "suffix",
+      "value": "ksapisrv.com"
+    },
+    {
+      "file": "China-Native",
+      "reason": "blocker_overlap",
+      "kind": "suffix",
+      "value": "mountaintoys.com"
+    },
+    {
+      "file": "China-Native",
+      "reason": "blocker_overlap",
+      "kind": "suffix",
+      "value": "yfcdn.cn"
+    },
+    {
+      "file": "China-Native",
+      "reason": "blocker_overlap",
+      "kind": "suffix",
+      "value": "yfcloud.work"
+    }
+  ],
   "missing_products": [],
   "redundant_aggregate_rules": [],
   "brands_checked": 65,
@@ -3729,6 +3802,20 @@
           "value": "venmo.s3.amazonaws.com",
           "evidence": [
             "paypal:260"
+          ]
+        },
+        {
+          "kind": "exact",
+          "value": "www.metatrader4.com",
+          "evidence": [
+            "https://www.metatrader4.com/"
+          ]
+        },
+        {
+          "kind": "exact",
+          "value": "www.metatrader5.com",
+          "evidence": [
+            "https://www.metatrader5.com/"
           ]
         },
         {
@@ -8414,6 +8501,13 @@
         "myTV SUPER"
       ],
       "aggregate_only": [
+        {
+          "kind": "exact",
+          "value": "www.himalaya.com",
+          "evidence": [
+            "https://www.himalaya.com/tw"
+          ]
+        },
         {
           "kind": "suffix",
           "value": "24h.tv",

@@ -1,8 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 174
+# Updated: 2026/12/23
+# Rule Count: 191
 
+DOMAIN,jdl-oss.s3-cache-accelerate.cn-north-1.jdcloud-oss.com
+DOMAIN,tjjt360.com
+DOMAIN,www.jd.hk
 DOMAIN-SUFFIX,1huizhan.com
 DOMAIN-SUFFIX,3.cn
 DOMAIN-SUFFIX,300hu.com
@@ -151,12 +154,26 @@ DOMAIN-SUFFIX,mayshijia.com
 DOMAIN-SUFFIX,minitiao.com
 DOMAIN-SUFFIX,missjia.net
 DOMAIN-SUFFIX,ocwms.com
+DOMAIN-SUFFIX,oss-internal.cn-east-1.jcloudcs.com
+DOMAIN-SUFFIX,oss-internal.cn-east-2.jcloudcs.com
+DOMAIN-SUFFIX,oss-internal.cn-north-1.jcloudcs.com
+DOMAIN-SUFFIX,oss-internal.cn-south-1.jcloudcs.com
+DOMAIN-SUFFIX,oss.cn-east-1.jcloudcs.com
+DOMAIN-SUFFIX,oss.cn-east-2.jcloudcs.com
+DOMAIN-SUFFIX,oss.cn-north-1.jcloudcs.com
+DOMAIN-SUFFIX,oss.cn-south-1.jcloudcs.com
 DOMAIN-SUFFIX,paidaojia.cn
 DOMAIN-SUFFIX,paipai.com
 DOMAIN-SUFFIX,prestodb-china.com
 DOMAIN-SUFFIX,prestodb.net.cn
 DOMAIN-SUFFIX,qianxun.com
 DOMAIN-SUFFIX,qingzhouip.com
+DOMAIN-SUFFIX,s3-internal.cn-north-1.jdcloud-oss.com
+DOMAIN-SUFFIX,s3.cn-east-1.jcloudcs.com
+DOMAIN-SUFFIX,s3.cn-east-2.jcloudcs.com
+DOMAIN-SUFFIX,s3.cn-north-1.jcloudcs.com
+DOMAIN-SUFFIX,s3.cn-north-1.jdcloud-oss.com
+DOMAIN-SUFFIX,s3.cn-south-1.jcloudcs.com
 DOMAIN-SUFFIX,sgsic.com
 DOMAIN-SUFFIX,toplife.com
 DOMAIN-SUFFIX,vg.com

@@ -20,12 +20,12 @@ GeoSite 分组名使用大写字母，空格换成连字符。例如，Google AI
 | 常用写法 | 匹配范围 |
 | :---: | :---: |
 | `geosite:cn` | 与 `CHINA` 一致，含本土和外企中国区直连域名 |
-| `geosite:category-ads-all` | 与 `ADS` 一致，默认包含 Business Allow 的所有域名和子域 |
+| `geosite:category-ads-all` | 与 `ADS` 一致，排除业务必需清单覆盖的域名及其子域 |
 | `geosite:category-ai-!cn` | 与本仓库 `AI-INTL` 一致，包含混元等平台的国内和共享入口 |
 | `geosite:gfw`、`geosite:geolocation-!cn` | 两个独立的上游分组，按需启用。品牌中国区和直连例外应放在它们之前 |
 | `geosite:google@cn`、`geosite:apple@cn` | 在对应品牌范围内只选带 `cn` 属性的记录。需要本仓库中国区细则时使用 `GOOGLE-CN`、`APPLE-CN` |
 
-选用 `ADS` 时，将它设为拒绝，放在品牌和直连汇总之前。`ADS` 已包含业务名单中的域名及其子域。若广告主后台、支付或登录受影响，请把 `BUSINESS-ALLOW` 放在 `ADS` 前，按业务选择直连或代理。同一组的两个名称选一个即可。
+选用 `ADS` 时，将它设为拒绝，放在品牌和直连汇总之前。即使不启用 `BUSINESS-ALLOW`，`ADS` 也不会拦截名单覆盖的域名及其子域。如需单独分流，可启用 `BUSINESS-ALLOW`，按业务选择直连或代理。同一组的两个名称选一个即可。
 
 `@cn`、`@!cn`、`@ads`、`@telemetry` 来自 V2Fly 和对应的上游分组。只有已收录且有来源依据的记录才保留标签。部分子域会单独列出，便于按标签筛选。按品牌属性筛选的结果可能与本仓库的地区细则不同。
 

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/22
-# Rule Count: 1010
+# Updated: 2026/12/23
+# Rule Count: 1011
 
 domain_set:
   - abematv.akamaized.net
@@ -131,6 +131,7 @@ domain_set:
   - webvodad-hamivideo.cdn.hinet.net
   - wetv.qq.com
   - ws.audioscrobbler.com
+  - www.himalaya.com
   - www.pandora.com
   - www.tunein.com
   - yt3.googleusercontent.com

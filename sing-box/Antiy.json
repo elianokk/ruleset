@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "antiy.cn",
+        "antiy.com",
+        "avlsec.com",
+        "www.antiy.com",
+        "www.avlyun.com"
+      ]
+    }
+  ]
+}

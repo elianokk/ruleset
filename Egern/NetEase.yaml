@@ -1,7 +1,21 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 41
+# Updated: 2026/12/23
+# Rule Count: 54
+
+domain_set:
+  - 126.fm
+  - 166cdn.com
+  - www.bobo.com
+  - www.icourse163.cn
+  - www.infiniteborders3kingdoms.com
+  - www.neteasegames.com
+  - yodao.cn
+  - yodao.info
+  - yodao.net
+  - yodao.org
+  - ytiao.cn
+  - ytiny.cn
 
 domain_suffix_set:
   - 126.com
@@ -31,6 +45,7 @@ domain_suffix_set:
   - netease.com
   - netease.im
   - netstatic.net
+  - nos-eastchina1.126.net
   - qiyukf.com
   - qiyukf.net
   - qiyukf.net.cn

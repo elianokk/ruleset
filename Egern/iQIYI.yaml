@@ -1,7 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 9
+# Updated: 2026/12/23
+# Rule Count: 12
+
+domain_set:
+  - m.suike.cn
+  - ppstream.com
+  - suike.cn
 
 domain_suffix_set:
   - 71.am

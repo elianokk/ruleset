@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "codebuddy.net"
+      ],
       "domain_suffix": [
         "codebuddy.cn",
         "workbuddy.cn",

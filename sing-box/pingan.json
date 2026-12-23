@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "overseas.pingan.com.hk"
+      ],
       "domain_suffix": [
         "172.com",
         "1qianbao.com",

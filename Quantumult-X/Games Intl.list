@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
-# Rule Count: 944
+# Updated: 2026/12/23
+# Rule Count: 946
 
 host,a.ppy.sh,proxy
 host,a4e8s8k3.map2.ssl.hwcdn.net,proxy
@@ -64,6 +64,7 @@ host,spectator.ppy.sh,proxy
 host,square-enix-games.com,proxy
 host,square-enix.com,proxy
 host,steambroadcast.akamaized.net,proxy
+host,steamcdn-a.akamaihd.net,proxy
 host,steamcloudsweden.blob.core.windows.net,proxy
 host,steamcommunity-a.akamaihd.net,proxy
 host,steamcommunity-a.akamaihd.net.edgesuite.net,proxy
@@ -113,6 +114,7 @@ host,www.bandainamcoent.com,proxy
 host,www.capcom.com,proxy
 host,www.eurogamer.net,proxy
 host,www.gamespot.com,proxy
+host,www.neteasegames.com,proxy
 host,www.pcgamer.com,proxy
 host,www.square-enix-games.com,proxy
 host,www.square-enix.com,proxy

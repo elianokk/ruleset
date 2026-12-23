@@ -2,6 +2,15 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "chuhai.group",
+        "cloudcache.tencentcloudcore.cn",
+        "cloudcache.tencentcloudcore.com",
+        "cloudpages.cn",
+        "codebuddy.net",
+        "essbasic.tencentcloudapi.com",
+        "help-assets.codehub.cn"
+      ],
       "domain_suffix": [
         "acctdns.com",
         "acctdns.net",
@@ -36,6 +45,19 @@
         "computeinit.com",
         "comsenz.com",
         "coolsite.vip",
+        "cos-dualstack.ap-shanghai.myqcloud.com",
+        "cos-internal.ap-chengdu.tencentcos.cn",
+        "cos.ap-beijing-1.myqcloud.com",
+        "cos.ap-beijing-fsi.myqcloud.com",
+        "cos.ap-beijing.myqcloud.com",
+        "cos.ap-chengdu.myqcloud.com",
+        "cos.ap-chongqing.myqcloud.com",
+        "cos.ap-guangzhou.myqcloud.com",
+        "cos.ap-guangzhou.tencentcos.cn",
+        "cos.ap-nanjing.myqcloud.com",
+        "cos.ap-shanghai-fsi.myqcloud.com",
+        "cos.ap-shanghai.myqcloud.com",
+        "cos.ap-shenzhen-fsi.myqcloud.com",
         "cosbj.myqcloud.com",
         "coscd.myqcloud.com",
         "cosgz.myqcloud.com",

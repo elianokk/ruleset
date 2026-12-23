@@ -15,7 +15,9 @@
 | Shadowrocket | .list | .list |
 | sing-box | .srs / .json | SRS / JSON |
 
-Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型，并保留 PCDN 的关键词、通配符和正则原式；对应 MRS 只保存域名和后缀。Egern 使用独立的关键词、通配符和正则集合。sing-box 只能使用关键词和正则，因此会把通配符转换为等价正则。Surge、Loon 和 Quantumult X 只接收能等价转换的通配符；Shadowrocket 的高级域名规则能力未在本仓库固定版本中确认，缺失原式会列入报告。
+Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型，可保留 PCDN 经业务复核后发布的关键词、通配符和正则原式。对应 MRS 只保存域名和后缀。Egern 使用独立的关键词、通配符和正则集合。sing-box 只能使用关键词和正则，因此会把通配符转换为等价正则。Surge、Loon 和 Quantumult X 只接收能等价转换的通配符；Shadowrocket 的高级域名规则能力未在本仓库固定版本中确认，缺失原式会列入报告。
+
+本仓库的 Ads 独立保护业务名单。Profiles 中的两份 Mihomo 示例使用第三方 Ads，其拦截范围由对方维护。如需使用本仓库的保护规则，请选用 Mihomo/Ads.yaml 和 classical 类型。
 
 ## 订阅迁移
 
@@ -38,22 +40,22 @@ AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI
 
 | 集合 | 客户端 | 域名条数 | 主订阅总条数 | 未收录原式 |
 | :---: | :---: | :---: | :---: | :---: |
-| pcdn | Mihomo | 186 | 288 | 0 |
-| pcdn | Stash | 186 | 288 | 0 |
-| pcdn | Surge | 186 | 289 | 1 |
-| pcdn | Loon | 186 | 289 | 1 |
-| pcdn | Quantumult X | 186 | 289 | 1 |
-| pcdn | Egern | 186 | 288 | 0 |
-| pcdn | Shadowrocket | 186 | 289 | 1 |
-| pcdn | sing-box | 186 | 288 | 0 |
-| Ads | Mihomo | 4,521 | 4,526 | 0 |
-| Ads | Stash | 4,521 | 4,526 | 0 |
-| Ads | Surge | 4,521 | 4,525 | 1 |
-| Ads | Loon | 4,521 | 4,525 | 1 |
-| Ads | Quantumult X | 4,521 | 4,525 | 1 |
-| Ads | Egern | 4,521 | 4,526 | 0 |
-| Ads | Shadowrocket | 4,521 | 4,525 | 1 |
-| Ads | sing-box | 4,521 | 4,526 | 0 |
+| pcdn | Mihomo | 186 | 281 | 0 |
+| pcdn | Stash | 186 | 281 | 0 |
+| pcdn | Surge | 186 | 341 | 0 |
+| pcdn | Loon | 186 | 341 | 0 |
+| pcdn | Quantumult X | 186 | 282 | 1 |
+| pcdn | Egern | 186 | 281 | 0 |
+| pcdn | Shadowrocket | 186 | 282 | 1 |
+| pcdn | sing-box | 186 | 281 | 0 |
+| Ads | Mihomo | 4,493 | 4,498 | 0 |
+| Ads | Stash | 4,493 | 4,498 | 0 |
+| Ads | Surge | 4,493 | 4,497 | 1 |
+| Ads | Loon | 4,493 | 4,497 | 1 |
+| Ads | Quantumult X | 4,493 | 4,497 | 1 |
+| Ads | Egern | 4,493 | 4,498 | 0 |
+| Ads | Shadowrocket | 4,493 | 4,497 | 1 |
+| Ads | sing-box | 4,493 | 4,498 | 0 |
 | Trackers | Mihomo | 1,362 | 1,362 | 0 |
 | Trackers | Stash | 1,362 | 1,362 | 0 |
 | Trackers | Surge | 1,362 | 1,362 | 0 |
@@ -116,24 +118,6 @@ AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI
 下列原式仍保留在 `.ruleset/pcdn.txt` 和对应报告中。客户端无法表达时不使用更宽的关键词替代，避免扩大拦截范围。
 
 <details>
-<summary>pcdn · Surge：1 条</summary>
-
-```text
-DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn
-```
-
-</details>
-
-<details>
-<summary>pcdn · Loon：1 条</summary>
-
-```text
-DOMAIN-REGEX,trk-([0-9\-]+)\.douyucdn\.cn
-```
-
-</details>
-
-<details>
 <summary>pcdn · Quantumult X：1 条</summary>
 
 ```text
@@ -189,13 +173,15 @@ DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$
 
 ## 去重与规则顺序
 
-**Business Allow** 是业务名单，用于保障广告主后台、支付、登录等功能正常运行。**Ads** 已包含名单中的全部域名及其子域。如果启用 Ads 后这些功能受到影响，请把 **Business Allow** 放在 **Ads** 前，按业务需要选择直连或代理。
+**Business Allow** 收录用户指定的业务必需域名，涵盖广告主后台、支付、登录等服务。即使不启用 **Business Allow**，**Ads** 也不会拦截名单覆盖的域名及其子域。如需单独分流，可启用这份名单，按业务需要选择直连或代理。
 
-拦截规则放在平台、品牌和直连规则前。每个拦截集合单独去重。Ads、pcdn 和 Privacy 的可证明命中会从普通订阅移除；Business Allow 是唯一允许保留的普通重叠。拦截源文件保持完整。
+有证据表明主机用于正常业务时，保留该主机的普通分流规则。仅凭地域或品牌名单不能撤销拦截。在 Ads、pcdn、Privacy 等订阅中，凡是命中该主机的拦截规则都整条移除，包括精确域名、域名后缀、关键词、通配符和正则表达式。未命中受保护主机的独立子域拦截规则仍然保留。
+
+例如，若已确认 `login.example.com` 用于登录，就移除会拦截它的整条 `DOMAIN-SUFFIX,example.com` 规则。单独拦截 `ads.example.com` 的规则仍然生效。
+
+每个拦截集合单独去重。将拦截规则放在平台、品牌和直连规则前，让独立的子域拦截先于普通父域规则生效。
 
 客户端按配置中的先后顺序匹配。需要单独分流的产品或地区细则应排在品牌前，例如先匹配 Apple CN 和 APNs，再匹配 Apple。域名规则无法区分同一主机上的不同网页路径。
-
-关键词和正则可以覆盖很大范围。指定输入中的 `pcdn`、`mcdn`、`hcdn` 关键词会命中 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 等普通域名。构建时会排除可能误拦放行子域的关键词和模式，原式和原因见各组报告。
 
 DNS CN 和 DNS Intl 分别匹配国内和国际解析器。DoH 和 DoT 匹配已知的加密解析服务，HTTPDNS 用于拦截应用内置的解析服务。详见 [DNS 设置](../DNS/README.md)。
 

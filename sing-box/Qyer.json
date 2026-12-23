@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "fes.qyerstatic.com",
+        "www.qyer.com"
+      ]
+    }
+  ]
+}

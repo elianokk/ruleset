@@ -1,6 +1,6 @@
 {
   "role": "discovery-only",
-  "missing_count": 94511,
+  "missing_count": 94512,
   "domains": [
     "0.xn--czrs0t",
     "0.xn--unup4y",
@@ -71473,6 +71473,7 @@
     "staticaa.com",
     "staticdn.net",
     "staticec.com",
+    "staticfile.org",
     "staticmeow.com",
     "statics.cc",
     "staticsdd.com",

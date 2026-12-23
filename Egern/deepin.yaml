@@ -1,7 +1,15 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 13
+# Updated: 2026/12/23
+# Rule Count: 19
+
+domain_set:
+  - bbs.deepin.org
+  - deepin.org
+  - docs.deepin.org
+  - linglong.dev
+  - store.linglong.dev
+  - www.deepin.org
 
 domain_suffix_set:
   - 51changxie.com

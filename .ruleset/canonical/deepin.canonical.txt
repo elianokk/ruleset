@@ -1,3 +1,9 @@
+DOMAIN,bbs.deepin.org
+DOMAIN,deepin.org
+DOMAIN,docs.deepin.org
+DOMAIN,linglong.dev
+DOMAIN,store.linglong.dev
+DOMAIN,www.deepin.org
 DOMAIN-SUFFIX,51changxie.com
 DOMAIN-SUFFIX,51jianxie.cn
 DOMAIN-SUFFIX,91changxie.com

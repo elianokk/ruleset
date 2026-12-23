@@ -1,8 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 84
+# Updated: 2026/12/23
+# Rule Count: 88
 
+DOMAIN,ludosuperstar.com
+DOMAIN,ludoworld.cn
+DOMAIN,sgrastudio.com
+DOMAIN,www.wegamedesign.com
 DOMAIN-SUFFIX,17roco.com
 DOMAIN-SUFFIX,anticheatexpert.com
 DOMAIN-SUFFIX,battlecare.net

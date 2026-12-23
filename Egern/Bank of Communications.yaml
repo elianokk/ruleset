@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 5
+
+domain_set:
+  - apply.95559.com.cn
+  - arcs.95559.com.cn
+  - bocom-gys.bankcomm.com
+  - ebank.95559.com.cn
+  - pbank.95559.com.cn

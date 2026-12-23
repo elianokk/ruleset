@@ -1,0 +1,20 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 14
+
+domain_suffix_set:
+  - oss-internal.cn-east-1.jcloudcs.com
+  - oss-internal.cn-east-2.jcloudcs.com
+  - oss-internal.cn-north-1.jcloudcs.com
+  - oss-internal.cn-south-1.jcloudcs.com
+  - oss.cn-east-1.jcloudcs.com
+  - oss.cn-east-2.jcloudcs.com
+  - oss.cn-north-1.jcloudcs.com
+  - oss.cn-south-1.jcloudcs.com
+  - s3-internal.cn-north-1.jdcloud-oss.com
+  - s3.cn-east-1.jcloudcs.com
+  - s3.cn-east-2.jcloudcs.com
+  - s3.cn-north-1.jcloudcs.com
+  - s3.cn-north-1.jdcloud-oss.com
+  - s3.cn-south-1.jcloudcs.com

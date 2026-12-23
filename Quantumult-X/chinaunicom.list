@@ -1,8 +1,17 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 20
+# Updated: 2026/12/23
+# Rule Count: 37
 
+host,console.cucloud.cn,direct
+host,market.cucloud.cn,direct
+host,support.cucloud.cn,direct
+host,u.10010.cn,direct
+host,www.chinaunicom.com.hk,proxy
+host,www.chinaunicombidding.cn,direct
+host,www.chinaunicomglobal.com,proxy
+host,www.cucloud.cn,direct
+host,www.cuecp.cn,direct
 host-suffix,10010.com,direct
 host-suffix,10010.com.cn,direct
 host-suffix,10155.com,direct
@@ -12,6 +21,14 @@ host-suffix,chinaunicom.cn,direct
 host-suffix,chinaunicom.com,direct
 host-suffix,chinaunicom.com.cn,direct
 host-suffix,mychinaunicom.com,direct
+host-suffix,obs-gzgy2-internal.cucloud.cn,direct
+host-suffix,obs-gzgy2.cucloud.cn,direct
+host-suffix,obs-helf-internal.cucloud.cn,direct
+host-suffix,obs-helf.cucloud.cn,direct
+host-suffix,obs-helf9-internal.cucloud.cn,direct
+host-suffix,obs-helf9.cucloud.cn,direct
+host-suffix,obs-nmhhht2-internal.cucloud.cn,direct
+host-suffix,obs-nmhhht2.cucloud.cn,direct
 host-suffix,smartont.net,direct
 host-suffix,unicom,direct
 host-suffix,unicompayment.com,direct

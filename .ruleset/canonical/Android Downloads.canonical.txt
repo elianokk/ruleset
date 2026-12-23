@@ -1,4 +1,5 @@
 DOMAIN,apkmirror.disqus.com
+DOMAIN,wsdownload.hdslb.net
 DOMAIN-SUFFIX,apkcombo.com
 DOMAIN-SUFFIX,apkmirror.com
 DOMAIN-SUFFIX,apkpure.com

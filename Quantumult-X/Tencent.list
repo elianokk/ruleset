@@ -1,10 +1,74 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
-# Rule Count: 600
+# Updated: 2026/12/23
+# Rule Count: 677
 
+host,1302445663.vod2.myqcloud.com,proxy
+host,assets.wetest.net,direct
+host,binaryai.cn,direct
+host,carbonxprogram.com,direct
+host,cdn-aws.wetest.org,direct
+host,cdn.visvise.com.cn,direct
+host,chuhai.group,direct
+host,clb.intl.tencentcloudapi.com,proxy
+host,cloudcache.tencentcloudcore.cn,direct
+host,cloudcache.tencentcloudcore.com,direct
+host,cloudpages.cn,direct
+host,codebuddy.net,direct
+host,community.wetest.net,direct
+host,console.wetest.net,direct
+host,costisi.tisi.org,direct
+host,cvm.intl.tencentcloudapi.com,proxy
+host,doc.openhippy.com,direct
+host,essbasic.tencentcloudapi.com,direct
+host,essurl.cn,direct
+host,ex-cloud-gaming.crtrcloud.com,direct
+host,file-pub.lexiang-asset.com,direct
+host,file-pub.lexiang-asset.net,direct
+host,fitgroup.com,direct
+host,fusure.com,direct
+host,haina.com,direct
+host,help-assets.codehub.cn,direct
 host,l.lswld.com,direct
+host,leshare-static.lexiang-asset.com,direct
+host,leshare.work,direct
+host,lexiangla.com,direct
+host,ludosuperstar.com,direct
+host,ludoworld.cn,direct
+host,metadata-images.nintendoswitch.com.cn,direct
+host,mps.live,proxy
+host,openhippy.com,direct
+host,ows-prod-1253428821.file.myqcloud.com,direct
+host,sgrastudio.com,direct
+host,static.lexiang-asset.com,direct
+host,static.wetest.net,direct
+host,tendis.cn,direct
+host,tisi.org,direct
+host,tiyan.lexiangla.com,direct
+host,tquic.net,direct
+host,trpc.group,direct
+host,visvise.com.cn,direct
+host,voovmeeting.com,proxy
+host,wechat.design,direct
+host,wechat.org,direct
 host,wechatpay.com,direct
+host,wesingapp.com,proxy
+host,wma.wavecommittee.com,direct
+host,wmf.wavecommittee.com,direct
+host,wujicode.cn,direct
+host,www.binaryai.cn,direct
+host,www.fitgroup.com,direct
+host,www.fusure.com,direct
+host,www.nintendoswitch.com.cn,direct
+host,www.qingxuetang.com,direct
+host,www.tisi.org,direct
+host,www.wavecommittee.com,direct
+host,www.wegamedesign.com,direct
+host,www.wetest.net,direct
+host,www.yfsail.net,direct
+host,www.zxgstock.com,direct
+host,xima.tv,direct
+host,zxgstock.com,direct
 host-suffix,17roco.com,direct
 host-suffix,97ting.com,direct
 host-suffix,acctdns.com,direct
@@ -61,6 +125,19 @@ host-suffix,codm.com,direct
 host-suffix,computeinit.com,direct
 host-suffix,comsenz.com,direct
 host-suffix,coolsite.vip,direct
+host-suffix,cos-dualstack.ap-shanghai.myqcloud.com,direct
+host-suffix,cos-internal.ap-chengdu.tencentcos.cn,direct
+host-suffix,cos.ap-beijing-1.myqcloud.com,direct
+host-suffix,cos.ap-beijing-fsi.myqcloud.com,direct
+host-suffix,cos.ap-beijing.myqcloud.com,direct
+host-suffix,cos.ap-chengdu.myqcloud.com,direct
+host-suffix,cos.ap-chongqing.myqcloud.com,direct
+host-suffix,cos.ap-guangzhou.myqcloud.com,direct
+host-suffix,cos.ap-guangzhou.tencentcos.cn,direct
+host-suffix,cos.ap-nanjing.myqcloud.com,direct
+host-suffix,cos.ap-shanghai-fsi.myqcloud.com,direct
+host-suffix,cos.ap-shanghai.myqcloud.com,direct
+host-suffix,cos.ap-shenzhen-fsi.myqcloud.com,direct
 host-suffix,cosbj.myqcloud.com,direct
 host-suffix,coscd.myqcloud.com,direct
 host-suffix,cosgz.myqcloud.com,direct

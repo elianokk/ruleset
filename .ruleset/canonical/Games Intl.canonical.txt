@@ -110,6 +110,7 @@ DOMAIN,www.bandainamcoent.com
 DOMAIN,www.capcom.com
 DOMAIN,www.eurogamer.net
 DOMAIN,www.gamespot.com
+DOMAIN,www.neteasegames.com
 DOMAIN,www.pcgamer.com
 DOMAIN,www.square-enix-games.com
 DOMAIN,www.square-enix.com

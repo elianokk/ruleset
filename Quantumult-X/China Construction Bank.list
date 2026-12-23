@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 14
+# Updated: 2026/12/23
+# Rule Count: 15
 
+host,bj.jiayuan.ccbhome.cn,direct
 host-suffix,ccb-life.com.cn,direct
 host-suffix,ccb.cn,direct
 host-suffix,ccb.com,direct

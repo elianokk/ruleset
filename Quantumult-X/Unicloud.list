@@ -1,0 +1,24 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 19
+
+host-suffix,cn-bj.ufileos.com,direct
+host-suffix,cn-gd.ufileos.com,direct
+host-suffix,cn-sh2.ufileos.com,direct
+host-suffix,cn-wlcb.ufileos.com,direct
+host-suffix,internal-cn-bj.ufileos.com,direct
+host-suffix,internal-cn-gd-02.ufileos.com,direct
+host-suffix,internal-cn-sh2-01.ufileos.com,direct
+host-suffix,internal-cn-wlcb.ufileos.com,direct
+host-suffix,internal.s3-cn-bj.ufileos.com,direct
+host-suffix,internal.s3-cn-gd.ufileos.com,direct
+host-suffix,internal.s3-cn-sh2.ufileos.com,direct
+host-suffix,internal.s3-cn-wlcb.ufileos.com,direct
+host-suffix,oss-cn-north-1-internal.unicloudsrv.com,direct
+host-suffix,oss-cn-north-1.unicloudsrv.com,direct
+host-suffix,oss-cn-north-2.unicloudsrv.com,direct
+host-suffix,s3-cn-bj.ufileos.com,direct
+host-suffix,s3-cn-gd.ufileos.com,direct
+host-suffix,s3-cn-sh2.ufileos.com,direct
+host-suffix,s3-cn-wlcb.ufileos.com,direct

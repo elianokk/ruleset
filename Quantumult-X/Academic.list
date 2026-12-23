@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 479
+# Updated: 2026/12/23
+# Rule Count: 482
 
 host,ams02.space,proxy
 host,angle.com.tw,proxy
@@ -103,8 +103,11 @@ host,t21ipau.nikkei.co.jp,proxy
 host,tug.org,proxy
 host,visit.cern,proxy
 host,wrds-www.wharton.upenn.edu,proxy
+host,www.aip.org,proxy
 host,www.cixp.net,proxy
+host,www.jhu.edu,proxy
 host,www.latex-project.org,proxy
+host,www.mpg.de,proxy
 host-suffix,1lib.cloud,proxy
 host-suffix,1lib.cz,proxy
 host-suffix,1lib.domains,proxy

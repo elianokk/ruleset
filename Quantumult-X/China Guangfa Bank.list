@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 4
+
+host,m.cgbchina.com.cn,direct
+host,static.95508.com,direct
+host,www.cgbchina.com.cn,direct
+host,xyk.cgbchina.com.cn,direct

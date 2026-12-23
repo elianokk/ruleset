@@ -11,7 +11,7 @@
 | [SukkaW/Surge](https://github.com/SukkaW/Surge) | 提交与变更文件的发现、冲突信号 | 读取提交与变更文件记录 |
 | [Peter Lowe](https://pgl.yoyo.org/adservers/) | Ads 与隐私追踪补充 | 完整 hosts 清单按主机匹配，`onlytrackers=1` 子集补入 Trackers 和 Privacy。去重、放行与暂缓新增的记录见 `.ruleset/blocking-tags.json` |
 | [PT-depiler](https://github.com/pt-plugins/PT-depiler) | PrivateTracker | 仅使用有效标记的私有站点及 Tracker 地址，排除公开站点和旧址 |
-| [DMaiGit/agh-rules-cn](https://github.com/DMaiGit/agh-rules-cn) | Ads / Telemetry 变化发现与业务放行审计 | `rules.txt` 按用途筛选，`watchlist.txt` 仅观察。`user_rules.yaml` 的域名后缀同时写入 Business Allow 和 Ads。`business_allow.yaml` 仅供复核，不沿用其中的策略名 |
+| [DMaiGit/agh-rules-cn](https://github.com/DMaiGit/agh-rules-cn) | Ads / Telemetry 变化发现与业务放行审计 | `rules.txt` 按用途筛选，`watchlist.txt` 仅观察。Business Allow 的全部域名后缀均来自用户业务必需清单 `user_rules.yaml`。构建时完整保留这份名单，不将其中的后缀写入 Ads。`business_allow.yaml` 仅供复核，不沿用其中的策略名 |
 | [zfdang/clash-ruleset-ai-providers](https://github.com/zfdang/clash-ruleset-ai-providers) | AI 平台域名差异与 IP 候选发现 | 收录已确认属于 OpenAI、Anthropic、Antigravity 的专属域名，IP 另列为候选 |
 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 独立 DNS 策略 | 通用、Apple、Google 加速及异常应答过滤 |
 | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) | Country.mmdb、GeoIP.dat、China CIDR | Country-without-asn.mmdb、增强版 geoip.dat 和 text/cn.txt 取自同一提交 |
@@ -48,7 +48,7 @@ Ads 收录带 `@ads` 的条目、筛选后的 `category-ads` 记录和补充规�
 
 构建工具展开 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 `include` 后，与 V2Fly 逐文件比对。独有文件和域名差异只进入候选清单。同源转载只算一份证据。
 
-`agh-rules-cn` 的 `rules.txt` 按主机用途筛选。`user_rules.yaml` 中的域名和子域同时进入 Ads 和 Business Allow，其他拦截集合排除这些域名。构建时会移除并记录与放行项冲突的父域。`business_allow.yaml` 仅供复核。
+有证据表明主机用于正常业务时，保留该主机的普通分流规则。仅凭地域或品牌名单不能撤销拦截。在 Ads、pcdn、Privacy 等订阅中，凡是命中该主机的拦截规则都整条移除，包括精确域名、域名后缀、关键词、通配符和正则表达式。未命中受保护主机的独立子域拦截规则仍然保留。
 
 AI 服务商的出口 IP 单独存入 `ai-ip-candidates.json`，供后续复核。
 

@@ -1,10 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 58
+# Updated: 2026/12/23
+# Rule Count: 59
 
 DOMAIN,dropbox.zendesk.com
 DOMAIN,paper-attachments.s3.amazonaws.com
+DOMAIN,www.seafile.com
 DOMAIN-SUFFIX,1024terabox.com
 DOMAIN-SUFFIX,1drv.com
 DOMAIN-SUFFIX,1drv.ms

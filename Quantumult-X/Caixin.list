@@ -1,0 +1,16 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 11
+
+host,china.caixin.com,direct
+host,companies.caixin.com,direct
+host,corp.caixin.com,direct
+host,cxdata.caixin.com,direct
+host,economy.caixin.com,direct
+host,finance.caixin.com,direct
+host,mobile.caixin.com,direct
+host,stock.caixin.com,direct
+host,weekly.caixin.com,direct
+host,www.caing.com,direct
+host,www.caixin.com,direct

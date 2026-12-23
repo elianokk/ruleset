@@ -1,6 +1,7 @@
 {
   "status": "passed",
-  "optional_allow_and_ads_suffixes": 28,
+  "protected_business_suffixes": 28,
+  "verified_exact_hosts": 2000,
   "protected_dns": 10,
   "checked": [
     "pcdn",

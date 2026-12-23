@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 795
+# Updated: 2026/12/23
+# Rule Count: 797
 
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
@@ -24,8 +24,10 @@ DOMAIN,developer.microsoft.com
 DOMAIN,developers.facebook.com
 DOMAIN,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 DOMAIN,docker-pinata-support.s3.amazonaws.com
+DOMAIN,docs.deepin.org
 DOMAIN,docs.espressif.com
 DOMAIN,docs.fly.io
+DOMAIN,docschina.org
 DOMAIN,documentation.espressif.com
 DOMAIN,dotnetcli.trafficmanager.net
 DOMAIN,dtlgalleryint.cloudapp.net

@@ -1,0 +1,11 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 5
+
+domain_set:
+  - antiy.cn
+  - antiy.com
+  - avlsec.com
+  - www.antiy.com
+  - www.avlyun.com

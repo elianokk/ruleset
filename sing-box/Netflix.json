@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "partnerhelp.netflixstudios.com"
+      ],
       "domain_suffix": [
         "fast.com",
         "netflix.ca",

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 36
+# Updated: 2026/12/23
+# Rule Count: 37
 
 host,a1.mzstatic.com,direct
 host,a2.mzstatic.com,direct
@@ -17,6 +17,7 @@ host,cdn-cn3.apple-mapkit.com,direct
 host,cdn-cn4.apple-mapkit.com,direct
 host,download.developer.apple.com,direct
 host,iosapps.itunes.apple.com,direct
+host,ipcdn.apple.com,direct
 host,is1-ssl.mzstatic.com,direct
 host,is1.mzstatic.com,direct
 host,is2-ssl.mzstatic.com,direct

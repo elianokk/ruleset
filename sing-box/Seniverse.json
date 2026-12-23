@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "static.sencdn.com",
+        "www.seniverse.com"
+      ]
+    }
+  ]
+}

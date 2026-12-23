@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 3
+# Updated: 2026/12/23
+# Rule Count: 4
 
+host,codebuddy.net,direct
 host-suffix,codebuddy.cn,direct
 host-suffix,workbuddy.cn,direct
 host-suffix,workbuddy.host,direct

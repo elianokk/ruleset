@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 31
+# Updated: 2026/12/23
+# Rule Count: 30
 
 host-suffix,ac.fun,direct
 host-suffix,acfun.cn,direct
@@ -14,7 +14,6 @@ host-suffix,eckwai.com,direct
 host-suffix,gifshow.com,direct
 host-suffix,inkuai.com,direct
 host-suffix,inkwai.com,direct
-host-suffix,ksapisrv.com,direct
 host-suffix,kskwai.com,direct
 host-suffix,kspkg.com,direct
 host-suffix,kuaishou.cn,direct

@@ -1,0 +1,12 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 6
+
+domain_set:
+  - bd.cnnic.cn
+  - cnnic.cn
+  - ipwhois.cnnic.cn
+  - webwhois.cnnic.cn
+  - www.cnnic.cn
+  - www.cnnic.net.cn

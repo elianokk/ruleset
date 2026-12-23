@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/16
-# Rule Count: 27
+# Updated: 2026/12/23
+# Rule Count: 28
 
+host,javadoc.applinzi.com,direct
 host-suffix,97973.com,direct
 host-suffix,krcom.cn,direct
 host-suffix,picself.cn,direct

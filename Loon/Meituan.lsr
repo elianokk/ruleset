@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 19
+# Updated: 2026/12/23
+# Rule Count: 20
 
+DOMAIN,mobike.com
 DOMAIN-SUFFIX,100.me
 DOMAIN-SUFFIX,51ping.com
 DOMAIN-SUFFIX,baobaoaichi.cn

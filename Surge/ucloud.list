@@ -1,19 +1,38 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 54
+# Updated: 2026/12/23
+# Rule Count: 74
 
 DOMAIN-SUFFIX,apimkt.net
 DOMAIN-SUFFIX,cdndo.com
 DOMAIN-SUFFIX,clk1.cn
 DOMAIN-SUFFIX,clk1.top
+DOMAIN-SUFFIX,cn-bj.ufileos.com
+DOMAIN-SUFFIX,cn-gd.ufileos.com
+DOMAIN-SUFFIX,cn-guiyang1.ufileos.com
+DOMAIN-SUFFIX,cn-sh2.ufileos.com
+DOMAIN-SUFFIX,cn-wlcb.ufileos.com
 DOMAIN-SUFFIX,ecloud-gdu.com
 DOMAIN-SUFFIX,fshark.cn
 DOMAIN-SUFFIX,globalrdp.cn
 DOMAIN-SUFFIX,globalssh.cn
+DOMAIN-SUFFIX,internal-cn-gd-02.ufileos.com
+DOMAIN-SUFFIX,internal-cn-guiyang1.ufileos.com
+DOMAIN-SUFFIX,internal-cn-sh2-01.ufileos.com
+DOMAIN-SUFFIX,internal-cn-wlcb.ufileos.com
+DOMAIN-SUFFIX,internal.s3-cn-bj.ufileos.com
+DOMAIN-SUFFIX,internal.s3-cn-gd.ufileos.com
+DOMAIN-SUFFIX,internal.s3-cn-guiyang1.ufileos.com
+DOMAIN-SUFFIX,internal.s3-cn-sh2.ufileos.com
+DOMAIN-SUFFIX,internal.s3-cn-wlcb.ufileos.com
 DOMAIN-SUFFIX,iprdp.net
 DOMAIN-SUFFIX,ipssh.net
 DOMAIN-SUFFIX,me1.ltd
+DOMAIN-SUFFIX,s3-cn-bj.ufileos.com
+DOMAIN-SUFFIX,s3-cn-gd.ufileos.com
+DOMAIN-SUFFIX,s3-cn-guiyang1.ufileos.com
+DOMAIN-SUFFIX,s3-cn-sh2.ufileos.com
+DOMAIN-SUFFIX,s3-cn-wlcb.ufileos.com
 DOMAIN-SUFFIX,slk1.net
 DOMAIN-SUFFIX,u-cdn.net
 DOMAIN-SUFFIX,ucgslb.cn
@@ -43,6 +62,7 @@ DOMAIN-SUFFIX,ucnaming.com
 DOMAIN-SUFFIX,ucnaming.info
 DOMAIN-SUFFIX,ucnaming.net
 DOMAIN-SUFFIX,uewaf.com
+DOMAIN-SUFFIX,ufile.cn-north-02.ucloud.cn
 DOMAIN-SUFFIX,ufileos.com
 DOMAIN-SUFFIX,ugslb.cn
 DOMAIN-SUFFIX,ugslb.com

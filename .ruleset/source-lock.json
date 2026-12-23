@@ -20,7 +20,7 @@
       "branch": "main",
       "commit": "01f6aae8be822cb2477370ce0503d088b742196a",
       "archive_sha256": "b7fd5c89db0d5a2e3da7f08c428881e4cf749f5599200857dc87006c7b11f39f",
-      "role": "user_rules feed Ads and optional Business Allow; reviewed force-block hosts; business_allow is audit only",
+      "role": "user_rules protect services from blockers and supply optional Business Allow; reviewed force-block hosts; business_allow is audit only",
       "lineage_group": "agh_rules_cn_editorial",
       "traceable": true,
       "independent_confirmation": false,
@@ -523,7 +523,7 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "7e7b408f5a36c1a5f57be665a7e4796f8c65a62a",
+      "commit": "e1be2099b5e7a9d56c2e0329b82f8a6b3b21003c",
       "counts": {
         "ads": 3580,
         "trackers": 1317,
@@ -551,13 +551,13 @@
     },
     "classification": "rebuilt",
     "manual_review_decisions": 134,
-    "event": "schedule",
-    "run_id": "51202381473",
+    "event": "push",
+    "run_id": "51315262566",
     "run_attempt": "1",
     "new_category_tags": [],
     "dnsmasq": {
       "mode": "fresh",
-      "coverage_missing": 94511,
+      "coverage_missing": 94512,
       "domains": 107673,
       "sha256": "2dff4aa4bd6a9d90de4d95bb2e741f1192917bc0222c119d60b0b9d7b27fdc74",
       "role": "DNS-only policies and difference report",
@@ -566,12 +566,60 @@
     },
     "sukka": {
       "repository": "SukkaW/Surge",
-      "commit": "4e354535da5f65ece23e562b2cbe07b15b2ce7dc",
+      "commit": "6a37ea1f7d1d811d64b80344f5f65b47c1efb5d8",
       "previous_commit": "4e354535da5f65ece23e562b2cbe07b15b2ce7dc",
-      "changed": false,
+      "changed": true,
       "role": "discovery-and-conflict-signal",
       "traceable": true,
-      "lineage_group": "sukka_editorial"
+      "lineage_group": "sukka_editorial",
+      "changed_files": [
+        {
+          "path": "Build/build-domestic-cdn-download.ts",
+          "status": "added",
+          "changes": 119
+        },
+        {
+          "path": "Build/build-domestic-direct-lan-ruleset-dns-mapping-module.ts",
+          "status": "modified",
+          "changes": 37
+        },
+        {
+          "path": "Build/build-sgmodule-always-realip.ts",
+          "status": "modified",
+          "changes": 4
+        },
+        {
+          "path": "Build/index.ts",
+          "status": "modified",
+          "changes": 2
+        },
+        {
+          "path": "Build/validate-domestic.ts",
+          "status": "modified",
+          "changes": 3
+        },
+        {
+          "path": "Source/domainset/domestic_cdn_download.conf",
+          "status": "added",
+          "changes": 163
+        },
+        {
+          "path": "Source/non_ip/direct.ts",
+          "status": "modified",
+          "changes": 40
+        },
+        {
+          "path": "Source/non_ip/domestic.ts",
+          "status": "modified",
+          "changes": 146
+        },
+        {
+          "path": "Source/non_ip/domestic_cdn.conf",
+          "status": "modified",
+          "changes": 8
+        }
+      ],
+      "compare_url": "https://github.com/SukkaW/Surge/compare/4e354535da5f65ece23e562b2cbe07b15b2ce7dc...6a37ea1f7d1d811d64b80344f5f65b47c1efb5d8"
     },
     "metacube": {
       "repository": "MetaCubeX/meta-rules-dat",
@@ -580,8 +628,8 @@
       "lineage_group": "metacubex_aggregate",
       "independent_confirmation": false,
       "traceable": true,
-      "commit": "72a5474a02fc0877e3471fb9fe37c6c9ddc012cd",
-      "previous_commit": "35c897fd08a7e79cdc5b75a8a7a8057baa52284f",
+      "commit": "661ebff55677c4bb771bd7fa71ebd225c1e7e711",
+      "previous_commit": "72a5474a02fc0877e3471fb9fe37c6c9ddc012cd",
       "changed": true,
       "mode": "fresh",
       "common_named_files": 1438,
@@ -624,7 +672,7 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "7e7b408f5a36c1a5f57be665a7e4796f8c65a62a",
+      "commit": "e1be2099b5e7a9d56c2e0329b82f8a6b3b21003c",
       "counts": {
         "ads": 3580,
         "trackers": 1317,

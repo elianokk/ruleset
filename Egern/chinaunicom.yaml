@@ -1,7 +1,18 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 20
+# Updated: 2026/12/23
+# Rule Count: 37
+
+domain_set:
+  - console.cucloud.cn
+  - market.cucloud.cn
+  - support.cucloud.cn
+  - u.10010.cn
+  - www.chinaunicom.com.hk
+  - www.chinaunicombidding.cn
+  - www.chinaunicomglobal.com
+  - www.cucloud.cn
+  - www.cuecp.cn
 
 domain_suffix_set:
   - 10010.com
@@ -13,6 +24,14 @@ domain_suffix_set:
   - chinaunicom.com
   - chinaunicom.com.cn
   - mychinaunicom.com
+  - obs-gzgy2-internal.cucloud.cn
+  - obs-gzgy2.cucloud.cn
+  - obs-helf-internal.cucloud.cn
+  - obs-helf.cucloud.cn
+  - obs-helf9-internal.cucloud.cn
+  - obs-helf9.cucloud.cn
+  - obs-nmhhht2-internal.cucloud.cn
+  - obs-nmhhht2.cucloud.cn
   - smartont.net
   - unicom
   - unicompayment.com

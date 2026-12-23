@@ -1,12 +1,25 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 6
+# Updated: 2026/12/23
+# Rule Count: 19
 
 domain_suffix_set:
   - frontwize.com
+  - gd2.qingstor.com
+  - gd2.qsstor.com
+  - pek3a.qingstor.com
+  - pek3a.qsstor.com
+  - pek3b.qingstor.com
+  - pek3b.qsstor.com
   - qingcache.com
   - qingcloud.com
   - qingstor.com
   - routewize.com
+  - s3.gd2.qingstor.com
+  - s3.pek3a.qingstor.com
+  - s3.pek3a.qsstor.com
+  - s3.pek3b.qingstor.com
+  - s3.pek3b.qsstor.com
+  - sh1a.qingstor.com
+  - sh1a.qsstor.com
   - yunify.com

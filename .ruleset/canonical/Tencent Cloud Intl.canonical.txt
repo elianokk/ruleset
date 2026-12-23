@@ -1,3 +1,7 @@
+DOMAIN,1302445663.vod2.myqcloud.com
+DOMAIN,clb.intl.tencentcloudapi.com
+DOMAIN,cvm.intl.tencentcloudapi.com
+DOMAIN,mps.live
 DOMAIN-SUFFIX,ap-bangkok.myqcloud.com
 DOMAIN-SUFFIX,ap-bangkok.tencentcos.cn
 DOMAIN-SUFFIX,ap-bangkok.tencentcos.com

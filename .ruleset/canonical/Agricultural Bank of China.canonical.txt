@@ -1,0 +1,7 @@
+DOMAIN,app.abchina.com
+DOMAIN,eapply.abchina.com
+DOMAIN,enjoy.abchina.com
+DOMAIN,ewealth.abchina.com
+DOMAIN,perbank.abchina.com
+DOMAIN,vast.abchina.com
+DOMAIN,www.abchina.com

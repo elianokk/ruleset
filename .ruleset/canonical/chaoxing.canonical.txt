@@ -26,7 +26,6 @@ DOMAIN-SUFFIX,uonline-sh.com
 DOMAIN-SUFFIX,uonline-sh.net
 DOMAIN-SUFFIX,xuexi365.com
 DOMAIN-SUFFIX,xuexi365.com.cn
-DOMAIN-SUFFIX,xuexi365.net
 DOMAIN-SUFFIX,xuexitong.com
 DOMAIN-SUFFIX,xxtmail.com
 DOMAIN-SUFFIX,ylike.net

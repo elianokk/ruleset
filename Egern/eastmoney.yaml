@@ -1,7 +1,25 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 7
+# Updated: 2026/12/23
+# Rule Count: 23
+
+domain_set:
+  - 95021.com
+  - dfcfs.cn
+  - dfcfs.com
+  - dingqibao.cn
+  - dingqibao.com.cn
+  - huoqibao.cn
+  - huoqibao.com
+  - huoqibao.com.cn
+  - jy.xzsec.com
+  - tiantianfunds.cn
+  - www.caifutong.com.cn
+  - www.dfcfs.cn
+  - www.txjhqh.com
+  - www.uufund.cn
+  - www.uufund.com
+  - zhaiba.com
 
 domain_suffix_set:
   - 1234567.com.cn

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 18
+# Updated: 2026/12/23
+# Rule Count: 17
 
 domain_suffix_set:
   - 42r.cn
@@ -10,7 +10,6 @@ domain_suffix_set:
   - e0n.cn
   - easytomessage.com
   - japps.cn
-  - jchat.io
   - jiguang.cn
   - jmlk.co
   - jpush.cn

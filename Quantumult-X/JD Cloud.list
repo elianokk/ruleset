@@ -1,0 +1,19 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 14
+
+host-suffix,oss-internal.cn-east-1.jcloudcs.com,direct
+host-suffix,oss-internal.cn-east-2.jcloudcs.com,direct
+host-suffix,oss-internal.cn-north-1.jcloudcs.com,direct
+host-suffix,oss-internal.cn-south-1.jcloudcs.com,direct
+host-suffix,oss.cn-east-1.jcloudcs.com,direct
+host-suffix,oss.cn-east-2.jcloudcs.com,direct
+host-suffix,oss.cn-north-1.jcloudcs.com,direct
+host-suffix,oss.cn-south-1.jcloudcs.com,direct
+host-suffix,s3-internal.cn-north-1.jdcloud-oss.com,direct
+host-suffix,s3.cn-east-1.jcloudcs.com,direct
+host-suffix,s3.cn-east-2.jcloudcs.com,direct
+host-suffix,s3.cn-north-1.jcloudcs.com,direct
+host-suffix,s3.cn-north-1.jdcloud-oss.com,direct
+host-suffix,s3.cn-south-1.jcloudcs.com,direct

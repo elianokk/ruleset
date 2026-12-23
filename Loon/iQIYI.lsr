@@ -1,8 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 9
+# Updated: 2026/12/23
+# Rule Count: 12
 
+DOMAIN,m.suike.cn
+DOMAIN,ppstream.com
+DOMAIN,suike.cn
 DOMAIN-SUFFIX,71.am
 DOMAIN-SUFFIX,71edge.com
 DOMAIN-SUFFIX,iqiyi.com

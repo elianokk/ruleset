@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "tuwan.com",
+        "www.tuwanjun.com"
+      ]
+    }
+  ]
+}

@@ -13,7 +13,7 @@
   "domain_rules": 7,
   "empty_rulesets": [],
   "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
-  "deduplication": "explicit exact/suffix rules only; keyword or regex matches do not infer ownership",
+  "deduplication": "protect verified hosts, then exclude remaining direct matches using every matcher",
   "broad_match_examples": [],
   "business_exemptions": [],
   "client_coverage": {

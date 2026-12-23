@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "fdcyun.com",
+        "www.mingyuanyun.com",
+        "www.mypaas.com"
+      ]
+    }
+  ]
+}

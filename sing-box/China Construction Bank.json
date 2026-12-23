@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "bj.jiayuan.ccbhome.cn"
+      ],
       "domain_suffix": [
         "ccb-life.com.cn",
         "ccb.cn",

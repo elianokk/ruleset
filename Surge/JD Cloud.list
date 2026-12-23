@@ -1,0 +1,19 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+# Rule Count: 14
+
+DOMAIN-SUFFIX,oss-internal.cn-east-1.jcloudcs.com
+DOMAIN-SUFFIX,oss-internal.cn-east-2.jcloudcs.com
+DOMAIN-SUFFIX,oss-internal.cn-north-1.jcloudcs.com
+DOMAIN-SUFFIX,oss-internal.cn-south-1.jcloudcs.com
+DOMAIN-SUFFIX,oss.cn-east-1.jcloudcs.com
+DOMAIN-SUFFIX,oss.cn-east-2.jcloudcs.com
+DOMAIN-SUFFIX,oss.cn-north-1.jcloudcs.com
+DOMAIN-SUFFIX,oss.cn-south-1.jcloudcs.com
+DOMAIN-SUFFIX,s3-internal.cn-north-1.jdcloud-oss.com
+DOMAIN-SUFFIX,s3.cn-east-1.jcloudcs.com
+DOMAIN-SUFFIX,s3.cn-east-2.jcloudcs.com
+DOMAIN-SUFFIX,s3.cn-north-1.jcloudcs.com
+DOMAIN-SUFFIX,s3.cn-north-1.jdcloud-oss.com
+DOMAIN-SUFFIX,s3.cn-south-1.jcloudcs.com

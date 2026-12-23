@@ -1,3 +1,7 @@
+DOMAIN,ludosuperstar.com
+DOMAIN,ludoworld.cn
+DOMAIN,sgrastudio.com
+DOMAIN,www.wegamedesign.com
 DOMAIN-SUFFIX,17roco.com
 DOMAIN-SUFFIX,anticheatexpert.com
 DOMAIN-SUFFIX,battlecare.net

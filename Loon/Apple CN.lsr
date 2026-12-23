@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
-# Rule Count: 133
+# Updated: 2026/12/23
+# Rule Count: 134
 
 DOMAIN,a1.mzstatic.com
 DOMAIN,a2.mzstatic.com
@@ -41,6 +41,7 @@ DOMAIN,gspe19-cn.ls.apple.com
 DOMAIN,gspe79-cn-ssl.ls.apple.com
 DOMAIN,gspe85-cn-ssl.ls.apple.com
 DOMAIN,iosapps.itunes.apple.com
+DOMAIN,ipcdn.apple.com
 DOMAIN,is1-ssl.mzstatic.com
 DOMAIN,is1.mzstatic.com
 DOMAIN,is2-ssl.mzstatic.com

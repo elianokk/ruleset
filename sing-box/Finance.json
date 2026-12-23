@@ -6,7 +6,9 @@
         "lemonadefi.app.link",
         "standchartbank.sc.omtrdc.net",
         "standchartbank.tt.omtrdc.net",
-        "venmo.s3.amazonaws.com"
+        "venmo.s3.amazonaws.com",
+        "www.metatrader4.com",
+        "www.metatrader5.com"
       ],
       "domain_suffix": [
         "114bank.co.jp",

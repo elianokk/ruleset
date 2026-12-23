@@ -1,8 +1,15 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 47
+# Updated: 2026/12/23
+# Rule Count: 54
 
+host,bj.58supin.com,direct
+host,ddimg.net,direct
+host,gongsi.58supin.com,direct
+host,gz.58supin.com,direct
+host,i.ddimg.net,direct
+host,m.58supin.com,direct
+host,www.58supin.com,direct
 host-suffix,58.com,direct
 host-suffix,58.com.cn,direct
 host-suffix,5858.com,direct

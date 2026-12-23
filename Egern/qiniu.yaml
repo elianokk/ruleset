@@ -1,9 +1,13 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 10
+# Updated: 2026/12/23
+# Rule Count: 29
 
 domain_suffix_set:
+  - iovip-cn-east-2.qiniuio.com
+  - iovip-z0.qiniuio.com
+  - iovip-z1.qiniuio.com
+  - iovip-z2.qiniuio.com
   - qbox.me
   - qiniu.com
   - qiniucdn.com
@@ -12,5 +16,20 @@ domain_suffix_set:
   - qiniup.com
   - qnsdk.com
   - qnssl.com
+  - rs-cn-east-2.qiniuapi.com
+  - rs-z0.qiniuapi.com
+  - rs-z1.qiniuapi.com
+  - rs-z2.qiniuapi.com
+  - rsf-cn-east-2.qiniuapi.com
+  - rsf-z0.qiniuapi.com
+  - rsf-z1.qiniuapi.com
+  - rsf-z2.qiniuapi.com
+  - s3.cn-east-1.qiniucs.com
+  - s3.cn-east-2.qiniucs.com
+  - s3.cn-north-1.qiniucs.com
+  - s3.cn-south-1.qiniucs.com
   - staticfile.net
-  - staticfile.org
+  - up-cn-east-2.qiniup.com
+  - up-z0.qiniup.com
+  - up-z1.qiniup.com
+  - up-z2.qiniup.com

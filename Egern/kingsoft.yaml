@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 45
+# Updated: 2026/12/23
+# Rule Count: 61
 
 domain_suffix_set:
   - 51dzt.com
@@ -25,6 +25,22 @@ domain_suffix_set:
   - ks-cdn.com
   - ks-cdn1.com
   - ks-live.com
+  - ks3-cn-beijing-internal.ksyuncs.com
+  - ks3-cn-beijing.ksyuncs.com
+  - ks3-cn-guangzhou-internal.ksyuncs.com
+  - ks3-cn-guangzhou.ksyuncs.com
+  - ks3-cn-ningxia-internal.ksyuncs.com
+  - ks3-cn-ningxia.ksyuncs.com
+  - ks3-cn-qinghai-internal.ksyuncs.com
+  - ks3-cn-qinghai.ksyuncs.com
+  - ks3-cn-qingyang-internal.ksyuncs.com
+  - ks3-cn-qingyang.ksyuncs.com
+  - ks3-cn-shanghai-internal.ksyuncs.com
+  - ks3-cn-shanghai.ksyuncs.com
+  - ks3-jr-beijing-internal.ksyuncs.com
+  - ks3-jr-beijing.ksyuncs.com
+  - ks3-jr-shanghai-internal.ksyuncs.com
+  - ks3-jr-shanghai.ksyuncs.com
   - ksmobile.com
   - ksord.com
   - ksosoft.com

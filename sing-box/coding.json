@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "help-assets.codehub.cn"
+      ],
       "domain_suffix": [
         "coding.me",
         "coding.net"

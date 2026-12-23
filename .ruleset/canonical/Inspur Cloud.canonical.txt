@@ -1,0 +1,2 @@
+DOMAIN-SUFFIX,oss.cn-north-3.inspurcloudoss.com
+DOMAIN-SUFFIX,oss.cn-south-1.inspurcloudoss.com
