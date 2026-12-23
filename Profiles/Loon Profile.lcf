@@ -1,0 +1,168 @@
+# Loon Profile
+# Author: elianokk
+# Repo: https://github.com/elianokk/ruleset
+# Updated: 2026/12/23
+
+[General]
+# 仅使用 IPv4，保留 IPv6 虚拟接口
+ip-mode = v4-only
+ipv6-vif = always
+interface-mode = auto
+allow-wifi-access = false
+
+# 网络检测
+test-timeout = 5
+internet-test-url = http://connectivitycheck.platform.hicloud.com/generate_204
+proxy-test-url = http://www.gstatic.com/generate_204
+
+# 局域网 HTTP 代理例外
+skip-proxy = 192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,localhost,*.local
+
+# 识别 TLS 域名，切换策略时断开旧连接
+sni-sniffing = true
+disconnect-on-policy-change = true
+
+# 禁用 STUN，节点不支持 UDP 时拒绝该次请求
+disable-stun = true
+udp-fallback-mode = REJECT
+
+# 在 DNS 阶段拦截域名时返回空应答
+domain-reject-mode = DNS
+dns-reject-mode = NOANSWER
+
+# 接管 UDP 53 查询，默认使用 Google DoH
+hijack-dns = *:53
+doh-server = https://8.8.8.8/dns-query
+
+# 返回真实 IP 的域名
+real-ip = 10099.com.cn,*.10099.com.cn,cmpassport.com,*.cmpassport.com,jegotrip.com.cn,*.jegotrip.com.cn,icitymobile.mobi,*.icitymobile.mobi,pingan.com.cn,*.pingan.com.cn,cmbchina.com,*.cmbchina.com,icbc.com.cn,*.icbc.com.cn,id6.me,msftconnecttest.com,*.msftconnecttest.com,msftncsi.com,*.msftncsi.com,localhost.ptlogin2.qq.com,pool.ntp.org,*.pool.ntp.org,time.apple.com,time.windows.com,lan,*.lan,local,*.local,home.arpa,*.home.arpa,market.xiaomi.com,*.market.xiaomi.com
+
+# IP 归属地和自治系统数据库
+geoip-url = https://raw.githubusercontent.com/elianokk/ruleset/main/Geo/Country.mmdb
+ipasn-url = https://raw.githubusercontent.com/elianokk/ruleset/main/Geo/ASN.mmdb
+
+# Sub-Store 订阅解析器
+resource-parser = https://raw.githubusercontent.com/sub-store-org/Sub-Store/release/sub-store-parser.loon.min.js
+
+[Host]
+# 以下域名使用系统 DNS，查询可能为明文
+10099.com.cn         = server:system
+*.10099.com.cn       = server:system
+cmpassport.com       = server:system
+*.cmpassport.com     = server:system
+jegotrip.com.cn      = server:system
+*.jegotrip.com.cn    = server:system
+icitymobile.mobi     = server:system
+*.icitymobile.mobi   = server:system
+pingan.com.cn        = server:system
+*.pingan.com.cn      = server:system
+cmbchina.com         = server:system
+*.cmbchina.com       = server:system
+icbc.com.cn          = server:system
+*.icbc.com.cn        = server:system
+id6.me               = server:system
+
+[Proxy]
+
+[Remote Proxy]
+# 订阅示例，替换订阅地址后去掉行首的 #
+# 我的订阅 = https://example.com/sub,parser-enabled=true,server-dns="https://223.5.5.5/dns-query",enabled=true
+
+[Remote Filter]
+# 排除流量、到期和重置等提示
+有效线路  = NameRegex,FilterKey="(?i)^(?!.*(?:剩余流量|流量剩余|下次重置|到期时间|套餐到期|流量重置|已用|过期|余额|官网|客服|网站|网址|订阅更新|工单|邮箱|联系|通知|说明|教程|优惠|福利|邀请|expire|traffic|reset|subscription)).+$"
+
+# 常用地区
+香港筛选  = NameRegex,FilterKey="(?i)^(?!.*(?:剩余流量|流量剩余|下次重置|到期时间|套餐到期|流量重置|已用|过期|余额|官网|客服|网站|网址|订阅更新|工单|邮箱|联系|通知|说明|教程|优惠|福利|邀请|expire|traffic|reset|subscription))(?:[^🇦-🇿]*(?:🇭🇰)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:香港|港岛|港島|深港|广港|Hong[ _-]?Kong|(?:^|[^a-z0-9])(?:HK|HKG)(?![a-z]))))"
+澳门筛选  = NameRegex,FilterKey="(?i)^(?!.*(?:剩余流量|流量剩余|下次重置|到期时间|套餐到期|流量重置|已用|过期|余额|官网|客服|网站|网址|订阅更新|工单|邮箱|联系|通知|说明|教程|优惠|福利|邀请|expire|traffic|reset|subscription))(?:[^🇦-🇿]*(?:🇲🇴)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:澳门|澳門|Macau|Macao|(?:^|[^a-z0-9])(?:MO|MFM)(?![a-z]))))"
+台湾筛选  = NameRegex,FilterKey="(?i)^(?!.*(?:剩余流量|流量剩余|下次重置|到期时间|套餐到期|流量重置|已用|过期|余额|官网|客服|网站|网址|订阅更新|工单|邮箱|联系|通知|说明|教程|优惠|福利|邀请|expire|traffic|reset|subscription))(?:[^🇦-🇿]*(?:🇹🇼)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:台湾|臺灣|台灣|台北|臺北|新北|高雄|Taiwan|Taipei|(?:^|[^a-z0-9])(?:TW|TPE|KHH)(?![a-z]))))"
+日本筛选  = NameRegex,FilterKey="(?i)^(?!.*(?:剩余流量|流量剩余|下次重置|到期时间|套餐到期|流量重置|已用|过期|余额|官网|客服|网站|网址|订阅更新|工单|邮箱|联系|通知|说明|教程|优惠|福利|邀请|expire|traffic|reset|subscription))(?:[^🇦-🇿]*(?:🇯🇵)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:日本|东京|東京|大阪|埼玉|川日|沪日|Japan|Tokyo|Osaka|(?:^|[^a-z0-9])(?:JP|JPN|NRT|HND|KIX|TYO)(?![a-z]))))"
+韩国筛选  = NameRegex,FilterKey="(?i)^(?!.*(?:剩余流量|流量剩余|下次重置|到期时间|套餐到期|流量重置|已用|过期|余额|官网|客服|网站|网址|订阅更新|工单|邮箱|联系|通知|说明|教程|优惠|福利|邀请|expire|traffic|reset|subscription))(?:[^🇦-🇿]*(?:🇰🇷)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:韩国|韓國|南韩|首尔|首爾|Korea|Seoul|(?:^|[^a-z0-9])(?:KR|KOR|ICN|SEL)(?![a-z]))))"
+新加坡筛选 = NameRegex,FilterKey="(?i)^(?!.*(?:剩余流量|流量剩余|下次重置|到期时间|套餐到期|流量重置|已用|过期|余额|官网|客服|网站|网址|订阅更新|工单|邮箱|联系|通知|说明|教程|优惠|福利|邀请|expire|traffic|reset|subscription))(?:[^🇦-🇿]*(?:🇸🇬)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:新加坡|狮城|獅城|深新|Singapore|(?:^|[^a-z0-9])(?:SG|SGP|SIN)(?![a-z]))))"
+美国筛选  = NameRegex,FilterKey="(?i)^(?!.*(?:剩余流量|流量剩余|下次重置|到期时间|套餐到期|流量重置|已用|过期|余额|官网|客服|网站|网址|订阅更新|工单|邮箱|联系|通知|说明|教程|优惠|福利|邀请|expire|traffic|reset|subscription))(?:[^🇦-🇿]*(?:🇺🇸)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:美国|美國|洛杉矶|洛杉磯|西雅图|圣何塞|纽约|紐約|达拉斯|芝加哥|硅谷|旧金山|美西|美东|United[ _-]?States|Los Angeles|Seattle|San Jose|New York|San Francisco|(?:^|[^a-z0-9])(?:US|USA|LAX|SJC|SEA|NYC|JFK|SFO|IAD|DFW|ORD)(?![a-z]))))"
+
+# 五大洲
+亚洲筛选  = NameRegex,FilterKey="(?i)^(?!.*(?:剩余流量|流量剩余|下次重置|到期时间|套餐到期|流量重置|已用|过期|余额|官网|客服|网站|网址|订阅更新|工单|邮箱|联系|通知|说明|教程|优惠|福利|邀请|expire|traffic|reset|subscription))(?:[^🇦-🇿]*(?:🇨🇳|🇮🇳|🇦🇪|🇹🇷|🇹🇭|🇮🇩|🇲🇾|🇵🇭|🇻🇳|🇵🇰|🇮🇱|🇰🇿|🇰🇭|🇳🇵|🇸🇦|🇮🇷|🇮🇶|🇸🇾|🇱🇧|🇯🇴|🇴🇲|🇾🇪|🇶🇦|🇧🇭|🇰🇼|🇧🇩|🇱🇰|🇲🇻|🇲🇲|🇱🇦|🇧🇳|🇹🇱|🇲🇳|🇺🇿|🇹🇲|🇰🇬|🇹🇯|🇦🇫|🇧🇹|🇨🇾|🇬🇪|🇦🇲|🇦🇿|🇵🇸)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:中国大陆|中国内地|印度|阿联酋|迪拜|土耳其|泰国|泰國|印度尼西亚|印尼|马来|馬來|菲律宾|菲律賓|越南|巴基斯坦|以色列|哈萨克|柬埔寨|尼泊尔|沙特|孟加拉|斯里兰卡|曼谷|雅加达|吉隆坡|马尼拉|孟买|河内|缅甸|蒙古|亚洲|亞洲|India|Dubai|Turkey|Thailand|Indonesia|Malaysia|Philippines|Vietnam|Bangkok|Mumbai|Jakarta|Manila|Israel|Asia|(?:^|[^a-z0-9])(?:IND|UAE|THA|MYS|VNM|IDN|PHL|BKK|KUL|MNL|DXB|BOM)(?![a-z]))|(?:TH|MY|PH|VN|AE|TR)(?:[-_ ]?[0-9]+)?$))"
+欧洲筛选  = NameRegex,FilterKey="(?i)^(?!.*(?:剩余流量|流量剩余|下次重置|到期时间|套餐到期|流量重置|已用|过期|余额|官网|客服|网站|网址|订阅更新|工单|邮箱|联系|通知|说明|教程|优惠|福利|邀请|expire|traffic|reset|subscription))(?:[^🇦-🇿]*(?:🇬🇧|🇫🇷|🇩🇪|🇳🇱|🇷🇺|🇮🇹|🇨🇭|🇸🇪|🇪🇸|🇵🇹|🇵🇱|🇮🇪|🇦🇹|🇫🇮|🇩🇰|🇮🇸|🇳🇴|🇺🇦|🇧🇪|🇱🇺|🇲🇨|🇦🇩|🇱🇮|🇸🇲|🇻🇦|🇲🇹|🇬🇷|🇧🇬|🇷🇴|🇭🇺|🇨🇿|🇸🇰|🇸🇮|🇭🇷|🇧🇦|🇲🇪|🇷🇸|🇲🇰|🇦🇱|🇪🇪|🇱🇻|🇱🇹|🇧🇾|🇲🇩|🇽🇰|🇬🇬|🇮🇲|🇯🇪|🇬🇮|🇫🇴)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:英国|英國|伦敦|德国|德國|法兰克福|法国|法國|巴黎|荷兰|荷蘭|阿姆斯特丹|俄罗斯|俄羅斯|莫斯科|意大利|義大利|瑞士|瑞典|西班牙|葡萄牙|波兰|波蘭|爱尔兰|爱沙尼亚|奥地利|芬兰|丹麦|冰岛|挪威|乌克兰|比利时|卢森堡|捷克|匈牙利|罗马尼亚|欧洲|歐洲|United Kingdom|Britain|England|London|Germany|Frankfurt|France|Paris|Netherlands|Amsterdam|Russia|Moscow|Italy|Switzerland|Sweden|Spain|Poland|Finland|Norway|Iceland|Europe|(?:^|[^a-z0-9])(?:UK|GBR|DEU|FRA|NLD|RUS|LHR|LON|AMS|CDG|MUC|HEL|WAW|ZRH|SVO)(?![a-z]))|(?:DE|GB|UK|FR|NL|RU|CH|ES|PL|FI|SE)(?:[-_ ]?[0-9]+)?$))"
+美洲筛选  = NameRegex,FilterKey="(?i)^(?!.*(?:剩余流量|流量剩余|下次重置|到期时间|套餐到期|流量重置|已用|过期|余额|官网|客服|网站|网址|订阅更新|工单|邮箱|联系|通知|说明|教程|优惠|福利|邀请|expire|traffic|reset|subscription))(?:[^🇦-🇿]*(?:🇨🇦|🇧🇷|🇦🇷|🇲🇽|🇨🇱|🇨🇴|🇵🇪|🇻🇪|🇪🇨|🇧🇴|🇵🇾|🇺🇾|🇬🇾|🇸🇷|🇬🇫|🇧🇿|🇬🇹|🇭🇳|🇸🇻|🇳🇮|🇨🇷|🇵🇦|🇨🇺|🇭🇹|🇩🇴|🇯🇲|🇹🇹|🇧🇧|🇧🇸|🇦🇬|🇩🇲|🇬🇩|🇰🇳|🇱🇨|🇻🇨|🇦🇼|🇧🇲|🇵🇷|🇬🇱|🇰🇾|🇨🇼|🇻🇮|🇻🇬|🇹🇨|🇲🇶|🇬🇵|🇧🇶|🇸🇽|🇧🇱|🇲🇫|🇦🇮|🇲🇸|🇵🇲)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:加拿大|多伦多|温哥华|溫哥華|蒙特利尔|巴西|圣保罗|阿根廷|墨西哥|智利|哥伦比亚|秘鲁|委内瑞拉|巴拿马|哥斯达黎加|美洲|Canada|Toronto|Vancouver|Montreal|Brazil|Argentina|Mexico|Chile|Colombia|Peru|Americas|(?:^|[^a-z0-9])(?:CAN|BRA|MEX|ARG|YYZ|YVR|YUL|GRU)(?![a-z]))|(?:CA|BR|MX|AR)(?:[-_ ]?[0-9]+)?$))"
+大洋洲筛选 = NameRegex,FilterKey="(?i)^(?!.*(?:剩余流量|流量剩余|下次重置|到期时间|套餐到期|流量重置|已用|过期|余额|官网|客服|网站|网址|订阅更新|工单|邮箱|联系|通知|说明|教程|优惠|福利|邀请|expire|traffic|reset|subscription))(?:[^🇦-🇿]*(?:🇦🇺|🇳🇿|🇵🇬|🇸🇧|🇻🇺|🇫🇯|🇵🇼|🇫🇲|🇲🇭|🇰🇮|🇼🇸|🇳🇷|🇹🇻|🇹🇴|🇳🇺|🇨🇰|🇬🇺|🇳🇨|🇵🇫|🇦🇸|🇲🇵|🇹🇰|🇼🇫|🇳🇫)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:澳大利亚|澳大利亞|澳洲|新西兰|紐西蘭|新西蘭|悉尼|雪梨|墨尔本|墨爾本|奥克兰|奧克蘭|斐济|关岛|大洋洲|Australia|Sydney|Melbourne|New Zealand|Auckland|Oceania|Guam|(?:^|[^a-z0-9])(?:AUS|NZL|SYD|MEL|AKL)(?![a-z]))|(?:AU|NZ)(?:[-_ ]?[0-9]+)?$))"
+非洲筛选  = NameRegex,FilterKey="(?i)^(?!.*(?:剩余流量|流量剩余|下次重置|到期时间|套餐到期|流量重置|已用|过期|余额|官网|客服|网站|网址|订阅更新|工单|邮箱|联系|通知|说明|教程|优惠|福利|邀请|expire|traffic|reset|subscription))(?:[^🇦-🇿]*(?:🇿🇦|🇪🇬|🇳🇬|🇲🇦|🇩🇿|🇹🇳|🇱🇾|🇸🇩|🇪🇹|🇰🇪|🇹🇿|🇺🇬|🇦🇴|🇲🇿|🇲🇬|🇨🇲|🇨🇮|🇬🇭|🇸🇳|🇲🇱|🇧🇫|🇳🇪|🇹🇩|🇲🇷|🇬🇳|🇧🇯|🇹🇬|🇬🇦|🇬🇶|🇨🇫|🇨🇬|🇨🇩|🇷🇼|🇧🇮|🇪🇷|🇩🇯|🇸🇴|🇿🇲|🇿🇼|🇲🇼|🇧🇼|🇳🇦|🇸🇿|🇱🇸|🇬🇲|🇸🇱|🇱🇷|🇬🇼|🇨🇻|🇸🇹|🇸🇨|🇰🇲|🇲🇺|🇸🇸|🇪🇭|🇾🇹|🇷🇪|🇸🇭)[^🇦-🇿]*$|(?!.*(?:[🇦-🇿]|→|->|⇒|↔|⇄))(?:.*(?:南非|埃及|尼日利亚|摩洛哥|肯尼亚|开罗|约翰内斯堡|毛里求斯|非洲|Africa|Egypt|Kenya|Nigeria|Morocco|Cairo|Johannesburg|(?:^|[^a-z0-9])(?:ZAF|EGY|NGA|KEN|JNB|CPT|CAI)(?![a-z]))|(?:ZA|EG|NG|KE)(?:[-_ ]?[0-9]+)?$))"
+
+[Proxy Group]
+# 业务策略组
+国际AI    = select,香港节点,澳门节点,台湾节点,日本节点,韩国节点,新加坡节点,美国节点,亚洲节点,欧洲节点,美洲节点,大洋洲节点,非洲节点,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/ChatGPT.png
+Apple     = select,香港节点,澳门节点,台湾节点,日本节点,韩国节点,新加坡节点,美国节点,亚洲节点,欧洲节点,美洲节点,大洋洲节点,非洲节点,DIRECT,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Apple.png
+Google    = select,香港节点,澳门节点,台湾节点,日本节点,韩国节点,新加坡节点,美国节点,亚洲节点,欧洲节点,美洲节点,大洋洲节点,非洲节点,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google.png
+国际媒体  = select,香港节点,澳门节点,台湾节点,日本节点,韩国节点,新加坡节点,美国节点,亚洲节点,欧洲节点,美洲节点,大洋洲节点,非洲节点,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/YouTube.png
+海外社交  = select,香港节点,澳门节点,台湾节点,日本节点,韩国节点,新加坡节点,美国节点,亚洲节点,欧洲节点,美洲节点,大洋洲节点,非洲节点,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Facebook.png
+国际支付  = select,香港节点,澳门节点,台湾节点,日本节点,韩国节点,新加坡节点,美国节点,亚洲节点,欧洲节点,美洲节点,大洋洲节点,非洲节点,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/PayPal.png
+国际电商  = select,香港节点,澳门节点,台湾节点,日本节点,韩国节点,新加坡节点,美国节点,亚洲节点,欧洲节点,美洲节点,大洋洲节点,非洲节点,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Shopee.png
+海外游戏  = select,香港节点,澳门节点,台湾节点,日本节点,韩国节点,新加坡节点,美国节点,亚洲节点,欧洲节点,美洲节点,大洋洲节点,非洲节点,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Game.png
+加密货币  = select,香港节点,澳门节点,台湾节点,日本节点,韩国节点,新加坡节点,美国节点,亚洲节点,欧洲节点,美洲节点,大洋洲节点,非洲节点,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Bitcoin.png
+国际银行  = select,香港节点,澳门节点,台湾节点,日本节点,韩国节点,新加坡节点,美国节点,亚洲节点,欧洲节点,美洲节点,大洋洲节点,非洲节点,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Google%20Wallet.png
+
+# 兜底策略可选地区或具体线路，REJECT 拒绝未匹配的请求
+兜底策略  = select,REJECT,香港节点,澳门节点,台湾节点,日本节点,韩国节点,新加坡节点,美国节点,亚洲节点,欧洲节点,美洲节点,大洋洲节点,非洲节点,有效线路,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Locator.png
+
+# 地区手选组
+香港节点  = select,香港筛选,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/HK.png
+澳门节点  = select,澳门筛选,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/MAC.png
+台湾节点  = select,台湾筛选,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/CHN.png
+日本节点  = select,日本筛选,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/JP.png
+韩国节点  = select,韩国筛选,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/KOR.png
+新加坡节点 = select,新加坡筛选,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/SG.png
+美国节点  = select,美国筛选,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/USA.png
+亚洲节点  = select,亚洲筛选,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Asia.png
+欧洲节点  = select,欧洲筛选,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Europe.png
+美洲节点  = select,美洲筛选,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Americas.png
+大洋洲节点 = select,大洋洲筛选,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Oceania.png
+非洲节点  = select,非洲筛选,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Africa.png
+
+# 拦截策略组，选择 DIRECT 放行并直连
+Ads       = select,REJECT,DIRECT,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Ad%20Blocker.png
+Privacy   = select,REJECT,DIRECT,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Privacy.png
+pcdn      = select,REJECT,DIRECT,img-url=https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Total%20Adblock.png
+
+[Proxy Chain]
+
+[Rule]
+# 拒绝目标地址为 IPv6 的连接
+IP-CIDR6,::/0,REJECT,no-resolve
+
+# 自定义域名示例，取消注释后生效
+# DOMAIN-SUFFIX,qq.com,DIRECT
+# DOMAIN-SUFFIX,example.com,香港节点
+
+FINAL,兜底策略
+
+[Remote Rule]
+# 局域网直连、拦截规则和中国区直连
+https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/LAN.lsr,policy=DIRECT,tag=LAN,enabled=true
+https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/pcdn.lsr,policy=pcdn,tag=pcdn,enabled=true
+https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Privacy.lsr,policy=Privacy,tag=Privacy,enabled=true
+https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list,policy=Ads,tag=Ads,enabled=true
+https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China.lsr,policy=DIRECT,tag=China,enabled=true
+
+# 业务分流
+https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/AI%20Intl.lsr,policy=国际AI,tag=国际AI,enabled=true
+https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Apple.lsr,policy=Apple,tag=Apple,enabled=true
+https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Google.lsr,policy=Google,tag=Google,enabled=true
+https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Media%20Intl.lsr,policy=国际媒体,tag=国际媒体,enabled=true
+https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Social%20Intl.lsr,policy=海外社交,tag=海外社交,enabled=true
+https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Payments%20Intl.lsr,policy=国际支付,tag=国际支付,enabled=true
+https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/E-commerce.lsr,policy=国际电商,tag=国际电商,enabled=true
+https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Games%20Intl.lsr,policy=海外游戏,tag=海外游戏,enabled=true
+https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Crypto.lsr,policy=加密货币,tag=加密货币,enabled=true
+https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Banks.lsr,policy=国际银行,tag=国际银行,enabled=true
+
+[Rewrite]
+
+[Script]
+
+[Plugin]
+
+[Mitm]
+hostname =
+ca-p12 =
+ca-passphrase =
+skip-server-cert-verify = false
