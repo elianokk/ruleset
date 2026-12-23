@@ -63,7 +63,7 @@ icbc.com.cn          = server:system
 id6.me               = server:system
 
 [Proxy]
-# Tailscale access for MCP. No Internet exit node is selected.
+# Tailscale access for MCP. No Internet exit node is selected.（配置Tailscale节点）
 Tailscale MCP = tailscale,hostname=loon-mcp-iphone,allow-inbound=true,exit-node=none
 
 [Remote Proxy]
