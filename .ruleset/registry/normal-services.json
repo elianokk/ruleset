@@ -1,0 +1,4297 @@
+[
+  {
+    "host": "lilithimage.lilithcdn.com",
+    "evidence": "https://www.lilith.com/",
+    "reason": "莉莉丝游戏官网页脚二维码 img 的路径是 /allgames-official-web/lilith/pc/cn/qr-code.webp，lilithcdn 含 hcdn。",
+    "keyword": "hcdn",
+    "source_line": 192,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "imagev2.xmcdn.com",
+    "evidence": "https://www.ximalaya.com/",
+    "reason": "喜马拉雅首页下载二维码直接加载该主机的 PNG 标识。只证明网页图片，未涉及 pcdn.xmcdn.com。",
+    "keyword": "mcdn",
+    "source_line": 198,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "t1.daumcdn.net",
+    "evidence": "https://www.daum.net/",
+    "reason": "Daum 首页引用 /top/favicon/ 下的图标及 /top/static/font/ 下的字体样式。",
+    "keyword": "mcdn",
+    "source_line": 198,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "downloads.intercomcdn.com",
+    "evidence": "https://www.intercom.com/help/en/articles/3894-using-intercom-with-content-security-policy",
+    "reason": "Intercom 官方内容安全策略文档包含下载资源主机，页面标识图片也从此主机加载。",
+    "keyword": "mcdn",
+    "source_line": 198,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "s2.dmcdn.net",
+    "evidence": "https://api.dailymotion.com/videos?limit=1&fields=thumbnail_url,title",
+    "reason": "Dailymotion 官方公开视频列表的 thumbnail_url 返回此主机的 /v/ 缩略图。结果会随视频变化，取样已记录。",
+    "keyword": "mcdn",
+    "source_line": 198,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "bcmcdn.com",
+    "evidence": "https://bcmcdn.com/",
+    "reason": "根站 HTTPS 返回点猫科技（编程猫）官网首页，含公司介绍、编程教育产品及创作社区入口。",
+    "keyword": "mcdn",
+    "source_line": 198,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "www.onething.net",
+    "evidence": "https://www.onething.net/",
+    "reason": "网心科技中文官网提供公开的公司介绍与产品导航，www.onethingcloud.com 也将平台介绍链接到该主机。官网访问和节点流量须分开判断。",
+    "keyword": "onething",
+    "source_line": 202,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "static.onethingai.com",
+    "evidence": "https://www.onethingai.com/",
+    "reason": "网心 OneThingAI 官网的背景视频 source 明示 /video/20260916/banner_vedio.mp4。",
+    "keyword": "onething",
+    "source_line": 202,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "www.onethingtech.net",
+    "evidence": "https://www.onethingtech.net/",
+    "reason": "网心英文官网展示企业及产品资料，含 OneThingAI 页面导航和中文站切换。",
+    "keyword": "onething",
+    "source_line": 202,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "www.onethingcloud.com",
+    "evidence": "https://www.onethingcloud.com/",
+    "reason": "网心云首页含帮助中心、售后工单、私人云存储介绍等正常浏览入口。证据限官网页面，不适用于节点业务。",
+    "keyword": "onething",
+    "source_line": 202,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "sedl.360tpcdn.com",
+    "evidence": "https://www.360.cn/",
+    "reason": "360 官网浏览器下载链接指向该主机 /cse/360csex_setup.exe，属于公开安装包下载。",
+    "keyword": "pcdn",
+    "source_line": 214,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "staticweb.keepcdn.com",
+    "evidence": "https://www.gotokeep.com/",
+    "reason": "Keep 官网加载 /staticShow/js/common/ 下的网页通用脚本。",
+    "keyword": "pcdn",
+    "source_line": 214,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "ws-s.tripcdn.cn",
+    "evidence": "https://www.ctrip.com/",
+    "reason": "携程中文官网 script 引用 /ares/api/cc 加载 zh-CN 本地化资源。",
+    "keyword": "pcdn",
+    "source_line": 214,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "dimg04.tripcdn.com",
+    "evidence": "https://www.trip.com/",
+    "reason": "Trip.com 自动转至日文首页，酒店预订入口图片使用该主机 /images/ 下的 PNG。",
+    "keyword": "pcdn",
+    "source_line": 214,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "513a5ef5e6237be3bfce2984af130c68.v.smtcdns.com",
+    "evidence": "https://www.lilith.com/",
+    "reason": "莉莉丝游戏官网序列化正文中的视频 source 指向此主机的 /om.tc.qq.com/ 路径，属于嵌入视频资源引用。仅证明该引用，不推定整个共享域用途或链接仍可播放。",
+    "keyword": "smtcdns",
+    "source_line": 220,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "pull-l1.wxlivecdn.com",
+    "evidence": "https://github.com/gtoxlili/wechat-finder-dlna/blob/07271abdb5707cf8074483a33c2519b457ccc669/README_CN.md#L59-L72",
+    "reason": "视频号投屏项目的接收示例列出此主机的 m3u8 播放地址。该主机 HTTPS 返回 MC_VCLOUD_LIVE，双解析指向 dcloudlive.com。另有 SRS 社区推流记录佐证域族用途。属项目记录和服务端交叉证据，非腾讯声明，首页 404，未播放。",
+    "keyword": "wxlivecdn",
+    "source_line": 228,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "pull-m1.wxlivecdn.com",
+    "evidence": "https://github.com/ltaoo/wx_channels_download/blob/6a1e5483bdbea84035f9d19210d5e69fd1d9e94e/docs/public/openapi/channels/live_profile.json#L169-L174",
+    "reason": "视频号项目的 liveCdnUrl 与 streamUrl 样例均引用该 FLV 主机。独立项目在播放器适配中精确识别它，实测该主机 HTTPS 返回 MC_VCLOUD_LIVE，双解析均经 qlivecdn.com。样例路径已脱敏，未播放。",
+    "keyword": "wxlivecdn",
+    "source_line": 228,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "img1.dxycdn.com",
+    "evidence": "https://www.dxy.cn/",
+    "reason": "丁香园官网页脚「用药助手 App」图片直接引用 /t/s7/2024/0911/750/6142779184552073381.png，dxycdn 命中 xycdn 子串。",
+    "keyword": "xycdn",
+    "source_line": 230,
+    "source_commit": "7fad1820ba20c4be886e4bd5cfc411d9ab7b7a2c"
+  },
+  {
+    "host": "10046.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城链接小米移动及充值服务。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "126.fm",
+    "targets": [
+      "NetEase"
+    ],
+    "evidence": "https://126.fm/",
+    "reason": "有道短链接说明页署网易版权，仅证明页面用途。",
+    "ids": [
+      "NetEase.list:7"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "1302445663.vod2.myqcloud.com",
+    "targets": [
+      "Tencent Cloud Intl",
+      "Tencent"
+    ],
+    "evidence": "https://www.tencentcloud.com/",
+    "reason": "腾讯云国际门户案例板块的视频标签直接指定这一 VOD 租户主机，限该站展示视频。",
+    "ids": [
+      "China.list:2404",
+      "Tencent.list:853"
+    ],
+    "rounds": [
+      3
+    ],
+    "international": true
+  },
+  {
+    "host": "166cdn.com",
+    "targets": [
+      "NetEase"
+    ],
+    "evidence": "https://166cdn.com/",
+    "reason": "该主机首页为网易公司介绍，未据此认定CDN节点。",
+    "ids": [
+      "NetEase.list:32"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "3600.com",
+    "targets": [
+      "qihoo360"
+    ],
+    "evidence": "https://lianmeng.360.cn/hao360_agreement.html",
+    "reason": "360 导航联盟服务协议在首页保护及禁止劫持条款中逐名列出该导航主机，仅据协议收录，未验证当前可达性。",
+    "ids": [
+      "360.list:13"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "95021.com",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://95021.com/",
+    "reason": "东方财富旗下天天基金网主页展示基金销售平台。www 的隐藏框架用途未单独证实。",
+    "ids": [
+      "EastMoney.list:5"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "accessibility.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://hyperos.mi.com/",
+    "reason": "澎湃 OS 官网无障碍服务导航。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "account.alibabacloud.com",
+    "targets": [
+      "Alibaba Cloud Intl"
+    ],
+    "evidence": "https://www.alibabacloud.com/",
+    "reason": "阿里云国际站反馈入口使用此账号登录主机，和 account-cn 分开。",
+    "ids": [
+      "China.list:363",
+      "Alibaba.list:38"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "account.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://terms.miui.com/doc/privacy/en.html",
+    "reason": "小米官方说明将此主机列为账号管理入口。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "account.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/cn",
+    "reason": "一加中国官网及其列出的账号、论坛和 Plus Lock 入口。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "accountapi-cn.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/cn/store",
+    "reason": "一加中国商城明确配置商城、账号、会员、评价及站点接口，限这些主机。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "accounts.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/in",
+    "reason": "一加印度官网明确配置会员资料页面，沿用一加与 OPPO 组合，仅品牌归类。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "ams-go.buy.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/uk/",
+    "reason": "小米英国商城配置该购物服务主机，仅判品牌。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "ams.buy.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/de/",
+    "reason": "小米德国商城学生优惠活动和积分中心链接，仅判品牌。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "ams.event.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/de/",
+    "reason": "小米德国商城学生优惠活动和积分中心链接，仅判品牌。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "antiy.com",
+    "targets": [
+      "Antivirus"
+    ],
+    "evidence": "https://antiy.com/",
+    "reason": "安天实验室官网明确介绍反病毒引擎及其检测服务，仅收官网。",
+    "ids": [
+      "AnTianKeJi.list:3"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "api.bilibili.co",
+    "targets": [
+      "Bilibili"
+    ],
+    "evidence": "https://s1.hdslb.com/bfs/seed/jinkela/header-v2/header.js",
+    "reason": "哔哩哔哩官方页头脚本的 SAPI 配置指向此主机。只确认接口配置，不推断各接口已发起请求。",
+    "ids": [
+      "BiliBili.list:76",
+      "ChinaMedia.list:92"
+    ],
+    "rounds": [
+      3,
+      4
+    ]
+  },
+  {
+    "host": "app.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://game.xiaomi.com/",
+    "reason": "小米游戏中心直接使用的脚本、缩略图、视频、安装包以及应用商店入口，排除统计与预取配置。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "assets.wetest.net",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://www.wetest.net/",
+    "reason": "腾讯旗下 WeTest 官网加载产品前端脚本，不纳入客户测试资产。",
+    "ids": [
+      "Tencent.list:2356"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "b.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城直接列出的企业服务入口。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "bbs.deepin.org",
+    "targets": [
+      "deepin",
+      "Forums"
+    ],
+    "evidence": "https://docs.deepin.org/",
+    "reason": "deepin 开发者平台把提交建议的互动入口链接至该论坛。",
+    "ids": [
+      "China.list:1118",
+      "Deepin.list:6"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "bbs.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/cn",
+    "reason": "一加中国官网及其列出的账号、论坛和 Plus Lock 入口。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "bce-doc-on.cdn.bcebos.com",
+    "targets": [
+      "Baidu"
+    ],
+    "evidence": "https://cloud.baidu.com/",
+    "reason": "百度官网页面直接引用此资源主机，用于百度智能云文档下的产品介绍视频。排除其他存储桶及上报 SDK。",
+    "ids": [
+      "Baidu.list:76",
+      "China.list:519"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "binaryai.cn",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://www.binaryai.cn/files/zh/BinaryAI-TermsOfService.html",
+    "reason": "腾讯 BinaryAI 服务协议第 2.2 节指定网页服务主机，根页转入该产品官网。",
+    "ids": [
+      "Tencent.list:99"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "bj.58supin.com",
+    "targets": [
+      "58tongcheng"
+    ],
+    "evidence": "https://gz.58supin.com/",
+    "reason": "五八赶集优才署名的速聘站及其北京职位、城市选择、移动端与公司栏目入口。",
+    "ids": [
+      "58TongCheng.list:18"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "bj.jiayuan.ccbhome.cn",
+    "targets": [
+      "China Construction Bank"
+    ],
+    "evidence": "https://www1.ccb.com/cn/home/indexv3.html",
+    "reason": "建设银行官网“建融家园”链接指向该北京住房服务入口，限该主机。",
+    "ids": [
+      "CCB.list:12"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "business.qiye.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城直接列出的企业服务入口。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "buy.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/hk/",
+    "reason": "小米香港官网直接列出积分中心、购物和服务中心入口，仅判品牌。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "carbonxprogram.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://carbonxprogram.com/",
+    "reason": "碳寻计划官网介绍腾讯发起的 CarbonX 项目。",
+    "ids": [
+      "Tencent.list:134"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "career.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/global/about/",
+    "reason": "小米全球站列出的招聘、投资者关系、影像大赛和信任中心入口。仅标品牌，不判断地区。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "career.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.cn/",
+    "reason": "一加中国站“加入我们”链接。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "ccp-eu.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/uk",
+    "reason": "一加英国站会员服务和客服配置，仅作品牌分类，不推定线路。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ],
+    "international": true
+  },
+  {
+    "host": "ccp-in.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/in",
+    "reason": "一加印度官网在线客服脚本和客服入口，仅指对应品牌客服，不扩至其他平台。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ],
+    "international": true
+  },
+  {
+    "host": "cdn-aws.wetest.org",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://www.wetest.net/",
+    "reason": "WeTest 官方产品页、控制台链接及页面直接引用的菜单图标、展示图片，排除客户测试内容。",
+    "ids": [
+      "Tencent.list:2357"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "cdn-file.hyperos.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://hyperos.mi.com/continuity",
+    "reason": "小米跨端智联官网的演示视频与客户端安装包链接。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "cdn-font.hyperos.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.xiaomiev.com/",
+    "reason": "小米汽车官网直接加载澎湃 OS 字体样式。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "cdn.visvise.com.cn",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://visvise.com.cn/",
+    "reason": "腾讯 VISVISE 官网直接引用页脚标志图片，已排除仅 DNS 预取的情况。",
+    "ids": [
+      "Tencent.list:2256"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "charteasy.visactor.com",
+    "targets": [
+      "ByteDance"
+    ],
+    "evidence": "https://visactor.com/",
+    "reason": "字节开源 VisActor 官网、图表助手链接及官网明示的智能助手接口配置。",
+    "ids": [
+      "ByteDance.list:312"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "chat-in.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/in",
+    "reason": "一加印度官网在线客服脚本和客服入口，仅指对应品牌客服，不扩至其他平台。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ],
+    "international": true
+  },
+  {
+    "host": "chat.kefu.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城在线客服链接配置。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "chinaxiv.org",
+    "targets": [
+      "cas"
+    ],
+    "evidence": "https://chinaxiv.org/",
+    "reason": "中科院文献情报中心论文预发布平台，不含独立合作机构。",
+    "ids": [
+      "CAS.list:9"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "chuhai.group",
+    "targets": [
+      "Tencent",
+      "Tencent Cloud"
+    ],
+    "evidence": "https://chuhai.group/",
+    "reason": "腾讯云出海生态联盟官网，仅联盟入口，不含伙伴站。",
+    "ids": [
+      "Tencent.list:169"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "cia.hyperos.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://hyperos.mi.com/",
+    "reason": "澎湃 OS 首页直接加载产品展示图片。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "clb.intl.tencentcloudapi.com",
+    "targets": [
+      "Tencent Cloud Intl",
+      "Tencent"
+    ],
+    "evidence": "https://www.tencentcloud.com/document/product/214/33830",
+    "reason": "腾讯云国际站 DescribeLoadBalancers 查询负载均衡实例 的请求示例明确指定这一 Host。仅国际接口，不推导大陆直连。",
+    "ids": [
+      "China.list:3003",
+      "Tencent.list:1597"
+    ],
+    "rounds": [
+      3
+    ],
+    "international": true
+  },
+  {
+    "host": "cloud.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/cn/about",
+    "reason": "一加中国站列出登录脚本、商城登出、订单与云服务链接，仅指官网配置。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "cloudcache.tencentcloudcore.cn",
+    "targets": [
+      "Tencent",
+      "Tencent Cloud"
+    ],
+    "evidence": "https://cloud.tencent.com/document/product/1141/44970",
+    "reason": "腾讯云文档前端在资源加载失败时将 .cn 与 .com 的 cloudcache 主机互设为重试地址，限静态资源备用入口。",
+    "ids": [
+      "Tencent.list:1607"
+    ],
+    "rounds": [
+      3,
+      4
+    ]
+  },
+  {
+    "host": "cloudcache.tencentcloudcore.com",
+    "targets": [
+      "Tencent",
+      "Tencent Cloud"
+    ],
+    "evidence": "https://cloud.tencent.com/document/product/1141/44970",
+    "reason": "腾讯云文档前端在资源加载失败时将 .cn 与 .com 的 cloudcache 主机互设为重试地址，限静态资源备用入口。",
+    "ids": [
+      "Tencent.list:1608"
+    ],
+    "rounds": [
+      3,
+      4
+    ]
+  },
+  {
+    "host": "cloudpages.cn",
+    "targets": [
+      "Tencent",
+      "Tencent Cloud"
+    ],
+    "evidence": "https://cloudpages.cn/home",
+    "reason": "腾讯云建站 CloudPages 的产品首页，不含客户站点和上传资源。",
+    "ids": [
+      "Tencent.list:184"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "codebuddy.net",
+    "targets": [
+      "Tencent",
+      "Tencent Cloud",
+      "WorkBuddy"
+    ],
+    "evidence": "https://www.codebuddy.ai/",
+    "reason": "官方 CodeBuddy 站点配置识别此域，实测入口到腾讯云代码助手 WorkBuddy Code，仅此产品入口。",
+    "ids": [
+      "Tencent.list:208"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "community.wetest.net",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://community.wetest.net/n/partners/",
+    "reason": "WeTest 合作伙伴页介绍腾讯旗下测试平台，限官方社区。",
+    "ids": [
+      "Tencent.list:2356"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "company.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/global/about/",
+    "reason": "小米全球站列出的招聘、投资者关系、影像大赛和信任中心入口。仅标品牌，不判断地区。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "console.wetest.net",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://www.wetest.net/",
+    "reason": "WeTest 官方产品页、控制台链接及页面直接引用的菜单图标、展示图片，排除客户测试内容。",
+    "ids": [
+      "Tencent.list:2356"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "costisi.tisi.org",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://tisi.org/",
+    "reason": "腾讯研究院官网、首页导航及站点图标，页面有腾讯版权署名。",
+    "ids": [
+      "Tencent.list:1956"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "cvm.intl.tencentcloudapi.com",
+    "targets": [
+      "Tencent Cloud Intl",
+      "Tencent"
+    ],
+    "evidence": "https://www.tencentcloud.com/document/product/213/33258",
+    "reason": "腾讯云国际站 DescribeInstances 查询云服务器实例 的请求示例明确指定这一 Host。仅国际接口，不推导大陆直连。",
+    "ids": [
+      "China.list:3003",
+      "Tencent.list:1597"
+    ],
+    "rounds": [
+      3
+    ],
+    "international": true
+  },
+  {
+    "host": "ddimg.net",
+    "targets": [
+      "58tongcheng"
+    ],
+    "evidence": "https://diandao.org/",
+    "reason": "点到首页自述为 58 同城旗下平台，使用此主机提供首页样式表及点到标识。",
+    "ids": [
+      "58TongCheng.list:37"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "deepin.org",
+    "targets": [
+      "deepin"
+    ],
+    "evidence": "https://deepin.org/",
+    "reason": "项目根主机重定向至 www.deepin.org/index/zh 操作系统官网。",
+    "ids": [
+      "China.list:1118",
+      "Deepin.list:6"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "dev.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://dev.mi.com/xiaomihyperos",
+    "reason": "澎湃 OS 开发者平台及其小爱同学开发者入口。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "developers.xiaoai.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://dev.mi.com/xiaomihyperos",
+    "reason": "澎湃 OS 开发者平台及其小爱同学开发者入口。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "dfcfs.cn",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://dfcfs.cn/home",
+    "reason": "东方财富证券官网展示开户、证券交易和基金理财入口，限站点。",
+    "ids": [
+      "EastMoney.list:9"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "dfcfs.com",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://dfcfs.com/",
+    "reason": "东方财富信息股份有限公司署名的产品落地页。",
+    "ids": [
+      "EastMoney.list:10"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "didi-food.com",
+    "targets": [
+      "DiDi Global",
+      "DiDi"
+    ],
+    "evidence": "https://didi-food.com/",
+    "reason": "DiDi Food 英文站展示点餐、商户配送与骑手服务，确认海外外卖入口，限所见主机。",
+    "ids": [
+      "DiDi.list:4",
+      "China.list:1137"
+    ],
+    "rounds": [
+      3
+    ],
+    "international": true
+  },
+  {
+    "host": "didiapp.net.cn",
+    "targets": [
+      "DiDi"
+    ],
+    "evidence": "https://didiapp.net.cn/",
+    "reason": "小桔商城首页署名北京小桔科技集团，标明备案号。",
+    "ids": [
+      "DiDi.list:8"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "didimobility.co.jp",
+    "targets": [
+      "DiDi Global",
+      "DiDi"
+    ],
+    "evidence": "https://didimobility.co.jp/aboutus/",
+    "reason": "DiDi 日本运营公司的介绍页明确在日本提供出租车叫车服务。",
+    "ids": [
+      "DiDi.list:12",
+      "China.list:1142"
+    ],
+    "rounds": [
+      3
+    ],
+    "international": true
+  },
+  {
+    "host": "didimobility.com",
+    "targets": [
+      "DiDi"
+    ],
+    "evidence": "https://didimobility.com/",
+    "reason": "根页自身配置标注滴滴官网、北京小桔科技与京ICP备12043664号-17。",
+    "ids": [
+      "DiDi.list:13"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "dingqibao.cn",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://www.caifutong.com.cn/",
+    "reason": "东方财富财富通官网配置逐名列出该主机与备案号，另有根页署名交叉核验。仅识别品牌，不推断交易接口。",
+    "ids": [
+      "EastMoney.list:12"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "dingqibao.com.cn",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://www.caifutong.com.cn/",
+    "reason": "东方财富财富通官网配置逐名列出该主机与备案号，另有根页署名交叉核验。仅识别品牌，不推断交易接口。",
+    "ids": [
+      "EastMoney.list:14"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "doc.openhippy.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://github.com/Tencent/Hippy",
+    "reason": "腾讯 Hippy 官方项目明确链接该主机的框架开发文档。",
+    "ids": [
+      "Tencent.list:898"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "docs.deepin.org",
+    "targets": [
+      "deepin",
+      "Developer"
+    ],
+    "evidence": "https://www.deepin.org/",
+    "reason": "deepin 项目首页链接指向 DTK 开发套件文档。",
+    "ids": [
+      "China.list:1118",
+      "Deepin.list:6"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "docschina.org",
+    "targets": [
+      "Developer"
+    ],
+    "evidence": "https://docschina.org/",
+    "reason": "印记中文首页说明为 Web 前端开发者提供开发文档，限文档站。",
+    "ids": [
+      "China.list:1177"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "down.neoimaging.cn",
+    "targets": [
+      "xunlei"
+    ],
+    "evidence": "https://www.neoimaging.cn/",
+    "reason": "光影魔术手官网声明迅雷旗下软件并提供安装包下载，排除第三方下载站。",
+    "ids": [
+      "Xunlei.list:17"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "dumall.com",
+    "targets": [
+      "Baidu"
+    ],
+    "evidence": "https://dumall.com/",
+    "reason": "根页直接展示小度商城及百度智能硬件销售用途，限该品牌产品入口。",
+    "ids": [
+      "Baidu.list:130"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "essbasic.tencentcloudapi.com",
+    "targets": [
+      "Tencent Cloud",
+      "Tencent"
+    ],
+    "evidence": "https://cloud.tencent.com/document/api/1420/98671",
+    "reason": "腾讯电子签第三方应用集成接口以此为请求域名，官方示例用于创建小程序批量签署链接。",
+    "ids": [
+      "China.list:3003",
+      "Tencent.list:1597"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "essurl.cn",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://cloud.tencent.com/document/api/1420/98671",
+    "reason": "腾讯电子签批量签署接口的返回示例使用本主机跳转到签署小程序。仅匹配短链入口。",
+    "ids": [
+      "Tencent.list:439"
+    ],
+    "rounds": [
+      3,
+      4
+    ]
+  },
+  {
+    "host": "event.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/global/about/",
+    "reason": "小米全球站列出的招聘、投资者关系、影像大赛和信任中心入口。仅标品牌，不判断地区。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "ex-cloud-gaming.crtrcloud.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://ex-cloud-gaming.crtrcloud.com:443/crtrcloud/index.html",
+    "reason": "云渲染官网标注腾讯版权、地址和联系方式，不推及客户或云游戏实例。",
+    "ids": [
+      "Tencent.list:234"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "f1.g.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://game.xiaomi.com/",
+    "reason": "小米游戏中心直接使用的脚本、缩略图、视频、安装包以及应用商店入口，排除统计与预取配置。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "file-pub.lexiang-asset.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://lexiang.tencent.com/",
+    "reason": "重新获取的腾讯乐享官网将两主机明确配置为站点 SDK 来源，仅限脚本配置。",
+    "ids": [
+      "Tencent.list:765"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "file-pub.lexiang-asset.net",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://lexiang.tencent.com/",
+    "reason": "腾讯乐享官网在站点 SDK 加载分支显式指定 /common/site/site-sdk/latest/site-sdk.js 备用地址。",
+    "ids": [
+      "Tencent.list:766"
+    ],
+    "rounds": [
+      3,
+      4
+    ]
+  },
+  {
+    "host": "file.market.xiaomi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://app.mi.com/",
+    "reason": "小米应用商店页面直接加载这些主机的应用缩略图。",
+    "ids": [
+      "XiaoMi.list:118",
+      "China.list:3407"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "fitgroup.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://fitgroup.com/",
+    "reason": "腾讯金融科技 FiT 主页，排除外部金融机构。",
+    "ids": [
+      "Tencent.list:455"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "fontong.com",
+    "targets": [
+      "xunlei"
+    ],
+    "evidence": "https://fontong.com/",
+    "reason": "迅雷网文化署名的迅雷产品中心。",
+    "ids": [
+      "Xunlei.list:9"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "fusion.design",
+    "targets": [
+      "Alibaba"
+    ],
+    "evidence": "https://github.com/alibaba-fusion",
+    "reason": "Alibaba Fusion Design 官方组织明确列出设计系统项目站。",
+    "ids": [
+      "Alibaba.list:365"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "fusure.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://fusure.com/",
+    "reason": "FuSure 再保险公司介绍页直接列出腾讯关系，仅公司站点。",
+    "ids": [
+      "Tencent.list:469"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "game.xiaomi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城直接链接米家、游戏及智能存储站点。",
+    "ids": [
+      "XiaoMi.list:118",
+      "China.list:3407"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "go.buy.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/hk/",
+    "reason": "小米香港官网直接列出积分中心、购物和服务中心入口，仅判品牌。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "gongsi.58supin.com",
+    "targets": [
+      "58tongcheng"
+    ],
+    "evidence": "https://gz.58supin.com/",
+    "reason": "五八赶集优才署名的速聘站及其北京职位、城市选择、移动端与公司栏目入口。",
+    "ids": [
+      "58TongCheng.list:18"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "gz.58supin.com",
+    "targets": [
+      "58tongcheng"
+    ],
+    "evidence": "https://gz.58supin.com/",
+    "reason": "五八赶集优才署名的速聘站及其北京职位、城市选择、移动端与公司栏目入口。",
+    "ids": [
+      "58TongCheng.list:18"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "haina.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://open.tencent.com/",
+    "reason": "腾讯开放平台将该入口标为腾讯海纳物业解决方案。",
+    "ids": [
+      "Tencent.list:636"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "help-assets.codehub.cn",
+    "targets": [
+      "Tencent",
+      "Tencent Cloud",
+      "coding"
+    ],
+    "evidence": "https://coding.net/",
+    "reason": "腾讯云 CODING DevOps 官网使用此主机的站点图标和前端资源，限代码托管及开发平台资源。",
+    "ids": [
+      "Tencent.list:211"
+    ],
+    "rounds": [
+      3,
+      4
+    ]
+  },
+  {
+    "host": "home.console.alibabacloud.com",
+    "targets": [
+      "Alibaba Cloud Intl"
+    ],
+    "evidence": "https://www.alibabacloud.com/",
+    "reason": "阿里云国际站的快捷入口直接链接云控制台首页。排除中国站及租户地址。",
+    "ids": [
+      "China.list:363",
+      "Alibaba.list:38"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "home.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城直接链接米家、游戏及智能存储站点。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "hr.xiaomi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米官方页脚招聘、技术、投资者关系与高校合作导航。",
+    "ids": [
+      "XiaoMi.list:118",
+      "China.list:3407"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "huoqibao.cn",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://huoqibao.cn/",
+    "reason": "东方财富财富通站点脚本按该主机列名，根页有对应的版权与备案，仅作品牌展示，不推定交易服务。",
+    "ids": [
+      "EastMoney.list:21"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "huoqibao.com",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://huoqibao.com/",
+    "reason": "东方财富财富通站点脚本按该主机列名，根页有对应的版权与备案，仅作品牌展示，不推定交易服务。",
+    "ids": [
+      "EastMoney.list:22"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "huoqibao.com.cn",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://huoqibao.com.cn/",
+    "reason": "东方财富财富通站点脚本按该主机列名，根页有对应的版权与备案，仅作品牌展示，不推定交易服务。",
+    "ids": [
+      "EastMoney.list:23"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "hyperconnect.hyperos.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://hyperos.mi.com/continuity",
+    "reason": "小米跨端智联官网的演示视频与客户端安装包链接。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "hyperos.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城直接链接澎湃 OS、云服务、IoT、有品及小爱开放平台各自的产品入口。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "i.ddimg.net",
+    "targets": [
+      "58tongcheng"
+    ],
+    "evidence": "https://diandao.org/",
+    "reason": "点到首页自述为 58 同城旗下平台，使用此主机提供服务项目配图。",
+    "ids": [
+      "58TongCheng.list:37"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "i.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城直接链接澎湃 OS、云服务、IoT、有品及小爱开放平台各自的产品入口。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "id.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/cn/about",
+    "reason": "一加中国站列出登录脚本、商城登出、订单与云服务链接，仅指官网配置。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "ilucky-fe-outside-oss-prod.luckincdn.com",
+    "targets": [
+      "lkcoffee"
+    ],
+    "evidence": "https://www.luckincoffee.com/",
+    "reason": "瑞幸官网及页面直接加载的品牌图标、视频文件，限站内展示资源。",
+    "ids": [
+      "China.list:2214"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "in-go.buy.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/in/",
+    "reason": "小米印度官网购物、换新、商品页面与客服配置，仅判品牌。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "in.chat.kefu.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/in/",
+    "reason": "小米印度官网购物、换新、商品页面与客服配置，仅判品牌。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "in.event.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/in/",
+    "reason": "小米印度官网购物、换新、商品页面与客服配置，仅判品牌。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "integrity.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/us/",
+    "reason": "小米美国站明确链接集团诚信合规站，仅判品牌。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "iot.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城直接链接澎湃 OS、云服务、IoT、有品及小爱开放平台各自的产品入口。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "ir.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米官方页脚招聘、技术、投资者关系与高校合作导航。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "javadoc.applinzi.com",
+    "targets": [
+      "Sina"
+    ],
+    "evidence": "https://github.com/sinacloud/sinacloud-sdk-java/blob/84e6d0c443698fbf1638355185b748fbc0478d7f/README.md#L25",
+    "reason": "新浪云 Java SDK 固定版本直接列出 API 手册地址，仅文档站，不扩至平台应用。",
+    "ids": [
+      "Sina.list:13"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "jy.xzsec.com",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://www.eastmoney.com/",
+    "reason": "东方财富门户“股票交易”链接指向此证券交易主机的 /Trade/Buy。",
+    "ids": [
+      "EastMoney.list:30"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "leshare-static.lexiang-asset.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://leshare.work/home",
+    "reason": "腾讯乐享官网、官网预加载的脚本及产品体验入口，排除企业内容。",
+    "ids": [
+      "Tencent.list:765"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "leshare.work",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://leshare.work/home",
+    "reason": "腾讯乐享官网、官网预加载的脚本及产品体验入口，排除企业内容。",
+    "ids": [
+      "Tencent.list:763"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "lexiangla.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://lexiang.tencent.com/",
+    "reason": "腾讯乐享登录按钮指向该主机的 /ens 入口。",
+    "ids": [
+      "Tencent.list:768"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "lf3-static.semi.design",
+    "targets": [
+      "ByteDance"
+    ],
+    "evidence": "https://semi.design/en-US/start/introduction",
+    "reason": "字节设计团队与抖音前端维护 Semi Design，官网及对应图标、样式文件仅作项目用途。",
+    "ids": [
+      "ByteDance.list:250"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "lf9-static.semi.design",
+    "targets": [
+      "ByteDance"
+    ],
+    "evidence": "https://semi.design/en-US/start/introduction",
+    "reason": "字节设计团队与抖音前端维护 Semi Design，官网及对应图标、样式文件仅作项目用途。",
+    "ids": [
+      "ByteDance.list:250"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "linglong.dev",
+    "targets": [
+      "deepin"
+    ],
+    "evidence": "https://www.deepin.org/zh/linux-system-distribution-deepin-23-preview-released/",
+    "reason": "deepin 发布说明将此主机列为自研玲珑的官网，当前页面亦为玲珑 Linux 应用介绍。",
+    "ids": [
+      "Deepin.list:7"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "lock.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/cn",
+    "reason": "一加中国官网及其列出的账号、论坛和 Plus Lock 入口。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "ludosuperstar.com",
+    "targets": [
+      "Tencent",
+      "Tencent Games"
+    ],
+    "evidence": "https://ludosuperstar.com/",
+    "reason": "Ludo World 介绍与下载站标明 Tencent Games，仅收录该站，未判具体区域。",
+    "ids": [
+      "Tencent.list:787"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "ludoworld.cn",
+    "targets": [
+      "Tencent",
+      "Tencent Games"
+    ],
+    "evidence": "https://ludoworld.cn/",
+    "reason": "Ludo World 介绍与下载站标明 Tencent Games，另有同款游戏官网交叉链接。",
+    "ids": [
+      "Tencent.list:788"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "m.3600.com",
+    "targets": [
+      "qihoo360"
+    ],
+    "evidence": "https://hao.360.com/shouji.html",
+    "reason": "360 安全网址官方手机版帮助明确要求输入此确切主机，仅限该导航入口，未验证当前可达性。",
+    "ids": [
+      "360.list:13"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "m.58supin.com",
+    "targets": [
+      "58tongcheng"
+    ],
+    "evidence": "https://gz.58supin.com/",
+    "reason": "五八赶集优才署名的速聘站及其北京职位、城市选择、移动端与公司栏目入口。",
+    "ids": [
+      "58TongCheng.list:18"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "m.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城售后服务价格查询链接。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "m.suike.cn",
+    "targets": [
+      "Baidu",
+      "iQIYI"
+    ],
+    "evidence": "https://suike.cn/pcw",
+    "reason": "爱奇艺随刻官网直接链接的移动视频页面，沿用百度与爱奇艺归类。",
+    "ids": [
+      "ChinaMedia.list:288",
+      "iQIYI.list:38"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "manager.bilibili.co",
+    "targets": [
+      "Bilibili"
+    ],
+    "evidence": "https://s1.hdslb.com/bfs/static/player/main/core.9ba60fbf.js",
+    "reason": "官方播放器把互动视频的审核请求指向 /x/stein/edgeinfo_v2/audit。保留现有地域覆盖。",
+    "ids": [
+      "BiliBili.list:76",
+      "ChinaMedia.list:92"
+    ],
+    "rounds": [
+      3,
+      4
+    ]
+  },
+  {
+    "host": "memberapi-cn.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/cn/store",
+    "reason": "一加中国商城明确配置商城、账号、会员、评价及站点接口，限这些主机。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "memberapi-eu.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/uk",
+    "reason": "一加英国站会员服务和客服配置，仅作品牌分类，不推定线路。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ],
+    "international": true
+  },
+  {
+    "host": "memberapi-na.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/cn",
+    "reason": "一加官网源代码明确列为会员服务接口，仅作品牌分类，不根据主机名判定服务地域。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ],
+    "international": true
+  },
+  {
+    "host": "membershipapi-eu.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/uk",
+    "reason": "一加英国站会员服务和客服配置，仅作品牌分类，不推定线路。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ],
+    "international": true
+  },
+  {
+    "host": "membershipapi-na.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/cn",
+    "reason": "一加官网源代码明确列为会员服务接口，仅作品牌分类，不根据主机名判定服务地域。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ],
+    "international": true
+  },
+  {
+    "host": "metadata-images.nintendoswitch.com.cn",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://www.nintendoswitch.com.cn/",
+    "reason": "腾讯 Nintendo Switch 国行官网及公告配图，仅收录国行展示，不纳入国际 Nintendo。",
+    "ids": [
+      "Tencent.list:873"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "mi.cn",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://mi.cn/",
+    "reason": "该主机直接提供小米商城页面，含小米产品、账号及售后导航。",
+    "ids": [
+      "XiaoMi.list:57"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "mi0.cc",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://mi0.cc/",
+    "reason": "小米科技署名的短域名接入主页，限小米入口，不将跳转目标归入品牌。",
+    "ids": [
+      "XiaoMi.list:60"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "micare.mi.com.cn",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城保障服务入口。",
+    "ids": [
+      "XiaoMi.list:59"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "mij.cc",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://mij.cc/",
+    "reason": "小米科技署名的短域名接入主页，限小米入口，不将跳转目标归入品牌。",
+    "ids": [
+      "XiaoMi.list:70"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "mivideo.g.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://game.xiaomi.com/",
+    "reason": "小米游戏中心直接使用的脚本、缩略图、视频、安装包以及应用商店入口，排除统计与预取配置。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "mobike.com",
+    "targets": [
+      "Meituan"
+    ],
+    "evidence": "https://mobike.com/",
+    "reason": "摩拜站点明确引导通过美团 App 用车，仅保留该业务入口。",
+    "ids": [
+      "China.list:2347"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "mps.live",
+    "targets": [
+      "Tencent",
+      "Tencent Cloud Intl"
+    ],
+    "evidence": "https://www.tencentcloud.com/products/mps",
+    "reason": "腾讯云国际站媒体处理产品页直接链接该主机的编码演示，限官网与演示，不涵盖客户视频。",
+    "ids": [
+      "Tencent.list:828"
+    ],
+    "rounds": [
+      4
+    ],
+    "international": true
+  },
+  {
+    "host": "my.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/cn/about",
+    "reason": "一加中国站列出登录脚本、商城登出、订单与云服务链接，仅指官网配置。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "ndstatic.cdn.bcebos.com",
+    "targets": [
+      "Baidu"
+    ],
+    "evidence": "https://pan.baidu.com/",
+    "reason": "百度官网页面直接引用此资源主机，用于百度网盘的浏览器兼容性提示图片。排除其他存储桶及上报 SDK。",
+    "ids": [
+      "Baidu.list:76",
+      "China.list:519"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "openapi.alipaydev.com",
+    "targets": [
+      "Alibaba",
+      "Alipay"
+    ],
+    "evidence": "https://github.com/alipay/alipay-sdk-python-all/blob/master/alipay/aop/api/AlipayClientConfig.py",
+    "reason": "支付宝官方 Python SDK 明确配置此沙箱网关，仅开发调试用途，不当作生产交易接口。",
+    "ids": [
+      "AliPay.list:13"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "openhippy.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://openhippy.com/home",
+    "reason": "Hippy 框架官网链接腾讯项目列出的同一开发文档，限项目官网。",
+    "ids": [
+      "Tencent.list:898"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "openplatform-portal.dg-work.cn",
+    "targets": [
+      "Alibaba",
+      "dingtalk"
+    ],
+    "evidence": "https://openplatform-portal.dg-work.cn/devPage/",
+    "reason": "专有钉钉开放平台转入钉钉统一登录，登录页引用该静态图标主机，不扩至租户。",
+    "ids": [
+      "DingTalk.list:3"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "openvela.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://dev.mi.com/xiaomihyperos",
+    "reason": "小米澎湃 OS 官方开发者平台直接链接 openvela 项目活动。",
+    "ids": [
+      "XiaoMi.list:97"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "opsiteapi-cn.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/cn/store",
+    "reason": "一加中国商城明确配置商城、账号、会员、评价及站点接口，限这些主机。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "order.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城导航中的登录入口。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "overseas.pingan.com.hk",
+    "targets": [
+      "pingan"
+    ],
+    "evidence": "https://group.pingan.com/",
+    "reason": "中国平安集团官网直接列出平安保险海外控股香港公司入口，限子公司站点。",
+    "ids": [
+      "China.list:2552"
+    ],
+    "rounds": [
+      3
+    ],
+    "international": true
+  },
+  {
+    "host": "ows-prod-1253428821.file.myqcloud.com",
+    "targets": [
+      "Tencent Music",
+      "Tencent"
+    ],
+    "evidence": "https://www.tencentmusic.com/",
+    "reason": "腾讯音乐集团官网直接引用该特定存储桶，内容为预加载的全民 K 歌、酷我及酷狗产品图片。不扩展到同地域其他桶。",
+    "ids": [
+      "China.list:2404",
+      "Tencent.list:853"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "paddlepaddle.org.cn",
+    "targets": [
+      "Baidu"
+    ],
+    "evidence": "https://github.com/PaddlePaddle/Paddle",
+    "reason": "飞桨官方代码仓库将该主机用于文档入口，百度智能云公告确认项目。",
+    "ids": [
+      "Baidu.list:189"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "partnerhelp.netflixstudios.com",
+    "targets": [
+      "Netflix"
+    ],
+    "evidence": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/53288006720915-Originator-Studio-Dub-Script-User-Guide",
+    "reason": "Netflix 合作伙伴帮助中心的配音脚本制作指南，限 Netflix 品牌支持站，不加入 Media Intl 或推断播放线路。",
+    "ids": [
+      "Netflix.list:30"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "ppstream.com",
+    "targets": [
+      "Baidu",
+      "iQIYI"
+    ],
+    "evidence": "https://ppstream.com/",
+    "reason": "爱奇艺服务协议第 1.4 条列名，本次访问根主机到达 suike.cn/pcw 爱奇艺随刻视频社区。仅匹配根主机。",
+    "ids": [
+      "ChinaMedia.list:267",
+      "iQIYI.list:28"
+    ],
+    "rounds": [
+      3,
+      4
+    ]
+  },
+  {
+    "host": "prodpublic-1253428821.cos.ap-guangzhou.myqcloud.com",
+    "targets": [
+      "Tencent Music",
+      "Tencent"
+    ],
+    "evidence": "https://www.tencentmusic.com/",
+    "reason": "腾讯音乐集团官网直接引用该特定存储桶，内容为集团标志文件 /public/tme_logo/TME_LOGO_CN.png。不扩展到同地域其他桶。",
+    "ids": [
+      "China.list:2404",
+      "Tencent.list:853"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "psstatic.cdn.bcebos.com",
+    "targets": [
+      "Baidu"
+    ],
+    "evidence": "https://www.baidu.com/more",
+    "reason": "百度官网页面直接引用此资源主机，用于产品大全的产品图标。排除其他存储桶及上报 SDK。",
+    "ids": [
+      "Baidu.list:76",
+      "China.list:519"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "recharge.10046.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城链接小米移动及充值服务。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "reviewcnapi.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/cn/store",
+    "reason": "一加中国商城明确配置商城、账号、会员、评价及站点接口，限这些主机。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "s.mi.cn",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/",
+    "reason": "小米官方网站导航直接使用该短链，仅指入口，不外推目的站。",
+    "ids": [
+      "XiaoMi.list:57"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "s.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/global/discover/",
+    "reason": "小米全球站导航中的短链主机，仅收入口。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "sciencechina.cn",
+    "targets": [
+      "cas"
+    ],
+    "evidence": "https://las.ac.cn/",
+    "reason": "中科院文献情报中心的数据库导航直接列出的 ScienceChina 检索入口。",
+    "ids": [
+      "CAS.list:39"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "search.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城搜索表单直接提交到该主机。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "security.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/in",
+    "reason": "一加印度官方页脚将该站列为 OneSRC 安全响应中心，仅品牌站点。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "semi.design",
+    "targets": [
+      "ByteDance"
+    ],
+    "evidence": "https://semi.design/en-US/start/introduction",
+    "reason": "字节设计团队与抖音前端维护 Semi Design，官网及对应图标、样式文件仅作项目用途。",
+    "ids": [
+      "ByteDance.list:250"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "service.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/global",
+    "reason": "一加全球站直接链接售后服务，沿用仓库一加与 OPPO 品牌组合，不改变地区规则。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "sgrastudio.com",
+    "targets": [
+      "Tencent",
+      "Tencent Games"
+    ],
+    "evidence": "https://sgrastudio.com/",
+    "reason": "银之心工作室官网明确隶属腾讯北极光游戏工作室群。",
+    "ids": [
+      "Tencent.list:1195"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "short.dg-work.cn",
+    "targets": [
+      "Alibaba",
+      "dingtalk"
+    ],
+    "evidence": "https://openplatform-portal.dg-work.cn/devPage/",
+    "reason": "专有钉钉开放平台转入钉钉统一登录，登录页引用该静态图标主机，不扩至租户。",
+    "ids": [
+      "DingTalk.list:3"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "smartstorage.xiaomi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城直接链接米家、游戏及智能存储站点。",
+    "ids": [
+      "XiaoMi.list:118",
+      "China.list:3407"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "static.g.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://game.xiaomi.com/",
+    "reason": "小米游戏中心直接使用的脚本、缩略图、视频、安装包以及应用商店入口，排除统计与预取配置。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "static.lexiang-asset.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://lexiang.tencent.com/",
+    "reason": "腾讯乐享官网预载此主机 /koala/ 下的 manifest、vendors 和应用脚本。",
+    "ids": [
+      "Tencent.list:765"
+    ],
+    "rounds": [
+      3,
+      4
+    ]
+  },
+  {
+    "host": "static.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米官网问题反馈入口。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "static.wetest.net",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://www.wetest.net/",
+    "reason": "WeTest 官方产品页、控制台链接及页面直接引用的菜单图标、展示图片，排除客户测试内容。",
+    "ids": [
+      "Tencent.list:2356"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "statics.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://service.oneplus.com/",
+    "reason": "一加全球售后页的产品使用教程图标资源。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "store.linglong.dev",
+    "targets": [
+      "deepin"
+    ],
+    "evidence": "https://www.deepin.org/zh/linux-system-distribution-deepin-23-preview-released/",
+    "reason": "deepin 发布说明列出玲珑商店，实页为 Linux 应用目录与发布文件。",
+    "ids": [
+      "Deepin.list:7"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "store.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/in/",
+    "reason": "小米印度官网购物、换新、商品页面与客服配置，仅判品牌。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "store.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/cn/about",
+    "reason": "一加中国站列出登录脚本、商城登出、订单与云服务链接，仅指官网配置。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "storeapi-cn.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/cn/store",
+    "reason": "一加中国商城明确配置商城、账号、会员、评价及站点接口，限这些主机。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "sts.bj.baidubce.com",
+    "targets": [
+      "Baidu"
+    ],
+    "evidence": "https://intl.cloud.baidu.com/en/doc/IAM/s/7jwvyc9dr-intl-en",
+    "reason": "百度智能云 IAM 文档明确将此 Host 列为北京的 STS 接口，限身份服务，不包含 BOS 租户。",
+    "ids": [
+      "Baidu.list:37",
+      "China.list:489"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "suike.cn",
+    "targets": [
+      "Baidu",
+      "iQIYI"
+    ],
+    "evidence": "https://suike.cn/",
+    "reason": "爱奇艺服务协议第 1.4 条列名，本次访问根主机到达 suike.cn/pcw 爱奇艺随刻视频社区。仅匹配根主机。",
+    "ids": [
+      "ChinaMedia.list:288",
+      "iQIYI.list:38"
+    ],
+    "rounds": [
+      3,
+      4
+    ]
+  },
+  {
+    "host": "t1.g.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://game.xiaomi.com/",
+    "reason": "小米游戏中心直接使用的脚本、缩略图、视频、安装包以及应用商店入口，排除统计与预取配置。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "t1.market.xiaomi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://app.mi.com/",
+    "reason": "小米应用商店页面直接加载这些主机的应用缩略图。",
+    "ids": [
+      "XiaoMi.list:118",
+      "China.list:3407"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "t3.market.xiaomi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://app.mi.com/",
+    "reason": "小米应用商店页面直接加载这些主机的应用缩略图。",
+    "ids": [
+      "XiaoMi.list:118",
+      "China.list:3407"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "tech.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米官方页脚招聘、技术、投资者关系与高校合作导航。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "tendis.cn",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://github.com/Tencent/Tendis",
+    "reason": "腾讯 Tendis 项目代码仓库列出的中文文档入口。",
+    "ids": [
+      "Tencent.list:1907"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "tiantianfunds.cn",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://tiantianfunds.cn/",
+    "reason": "东方财富财富通站点脚本按该主机列名，根页有对应的版权与备案，仅作品牌展示，不推定交易服务。",
+    "ids": [
+      "EastMoney.list:26"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "tisi.org",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://tisi.org/",
+    "reason": "腾讯研究院官网、首页导航及站点图标，页面有腾讯版权署名。",
+    "ids": [
+      "Tencent.list:1956"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "tiyan.lexiangla.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://leshare.work/home",
+    "reason": "腾讯乐享官网、官网预加载的脚本及产品体验入口，排除企业内容。",
+    "ids": [
+      "Tencent.list:768"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "tjjt360.com",
+    "targets": [
+      "JD"
+    ],
+    "evidence": "https://tjjt360.com/",
+    "reason": "京东保险经纪官网展示保险产品并有京东保险经纪版权声明，不扩至合作保险机构。",
+    "ids": [
+      "China.list:3067"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "tp.hd.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.xiaomiyoupin.com/",
+    "reason": "小米有品页面直接加载时间戳脚本。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "tquic.net",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://github.com/Tencent/tquic",
+    "reason": "腾讯 TQUIC 官方项目列出的协议库文档，仅收录项目站。",
+    "ids": [
+      "Tencent.list:2117"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "trpc.group",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://trpc.group/",
+    "reason": "腾讯署名的 tRPC 框架官网，不含其他部署方。",
+    "ids": [
+      "Tencent.list:2121"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "trust.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/global/about/",
+    "reason": "小米全球站列出的招聘、投资者关系、影像大赛和信任中心入口。仅标品牌，不判断地区。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "u.10010.cn",
+    "targets": [
+      "chinaunicom"
+    ],
+    "evidence": "https://www.chinaunicom.com.cn/",
+    "reason": "中国联通官网业务导航使用的短链，仅限该入口。",
+    "ids": [
+      "ChinaUnicom.list:3"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "utc.xiaomi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米官方页脚招聘、技术、投资者关系与高校合作导航。",
+    "ids": [
+      "XiaoMi.list:118",
+      "China.list:3407"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "v12.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/hk/",
+    "reason": "小米香港官网直接列出积分中心、购物和服务中心入口，仅判品牌。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "visactor.com",
+    "targets": [
+      "ByteDance"
+    ],
+    "evidence": "https://visactor.com/",
+    "reason": "字节开源 VisActor 官网、图表助手链接及官网明示的智能助手接口配置。",
+    "ids": [
+      "ByteDance.list:312"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "visvise.com.cn",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://visvise.com.cn/",
+    "reason": "腾讯署名的 VISVISE 游戏制作工具官网，不依据相近拼写扩域。",
+    "ids": [
+      "Tencent.list:2256"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "vmind.visactor.com",
+    "targets": [
+      "ByteDance"
+    ],
+    "evidence": "https://visactor.com/",
+    "reason": "字节开源 VisActor 官网、图表助手链接及官网明示的智能助手接口配置。",
+    "ids": [
+      "ByteDance.list:312"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "voovmeeting.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://mps.live/",
+    "reason": "腾讯 MPS 官网直接链接并标明 Tencent VooV Meeting，限国际会议产品站。",
+    "ids": [
+      "Tencent.list:2291"
+    ],
+    "rounds": [
+      4
+    ],
+    "international": true
+  },
+  {
+    "host": "wanwang.com",
+    "targets": [
+      "Alibaba",
+      "Aliyun"
+    ],
+    "evidence": "https://wanwang.com/",
+    "reason": "万网官网明确介绍阿里云旗下域名注册服务，不含客户注册域名。",
+    "ids": [
+      "Alibaba.list:1203"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "web.luckincdn.com",
+    "targets": [
+      "lkcoffee"
+    ],
+    "evidence": "https://www.luckincoffee.com/",
+    "reason": "瑞幸官网及页面直接加载的品牌图标、视频文件，限站内展示资源。",
+    "ids": [
+      "China.list:2214"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "wechat.design",
+    "targets": [
+      "Tencent",
+      "WeChat"
+    ],
+    "evidence": "https://weixin.qq.com/",
+    "reason": "微信官网列出的微信设计团队品牌资源入口。",
+    "ids": [
+      "Tencent.list:2312"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "wechat.org",
+    "targets": [
+      "Tencent",
+      "WeChat"
+    ],
+    "evidence": "https://wechat.org/",
+    "reason": "微信版本与下载页面，页脚腾讯署名。",
+    "ids": [
+      "Tencent.list:2314"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "wesingapp.com",
+    "targets": [
+      "Tencent",
+      "Tencent Music"
+    ],
+    "evidence": "https://play.google.com/store/apps/details?hl=en&id=com.tencent.wesing",
+    "reason": "腾讯音乐香港在 WeSing 应用商店官方开发者栏列明该站，限海外产品入口。",
+    "ids": [
+      "Tencent.list:2353"
+    ],
+    "rounds": [
+      4
+    ],
+    "international": true
+  },
+  {
+    "host": "wma.wavecommittee.com",
+    "targets": [
+      "Tencent",
+      "Tencent Music"
+    ],
+    "evidence": "https://www.wavecommittee.com/",
+    "reason": "腾讯音乐署名的浪潮评委会官网及奖项、论坛导航入口。",
+    "ids": [
+      "Tencent.list:2304"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "wmf.wavecommittee.com",
+    "targets": [
+      "Tencent",
+      "Tencent Music"
+    ],
+    "evidence": "https://www.wavecommittee.com/",
+    "reason": "腾讯音乐署名的浪潮评委会官网及奖项、论坛导航入口。",
+    "ids": [
+      "Tencent.list:2304"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "wsdownload.hdslb.net",
+    "targets": [
+      "Bilibili",
+      "Android Downloads"
+    ],
+    "evidence": "https://app.bilibili.com/",
+    "reason": "哔哩哔哩下载中心的贴吧渠道跳转到 /app/iBiliPlayer-tieba.apk，限该下载主机。",
+    "ids": [
+      "BiliBili.list:109",
+      "ChinaMedia.list:125"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "wujicode.cn",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://wujicode.cn/",
+    "reason": "腾讯无极官网直接介绍可视化开发平台，不包含第三方应用。",
+    "ids": [
+      "Tencent.list:2388"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.3600.com",
+    "targets": [
+      "qihoo360"
+    ],
+    "evidence": "https://lianmeng.360.cn/hao360_agreement.html",
+    "reason": "360 导航联盟服务协议在首页保护及禁止劫持条款中逐名列出该导航主机，仅据协议收录，未验证当前可达性。",
+    "ids": [
+      "360.list:13"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.360panyun.com",
+    "targets": [
+      "qihoo360"
+    ],
+    "evidence": "https://www.360panyun.com/",
+    "reason": "磐云官网标明三六零安服及防护产品，仅产品介绍页，不含接入客户。",
+    "ids": [
+      "360.list:53"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.360panyun.net",
+    "targets": [
+      "qihoo360"
+    ],
+    "evidence": "https://www.360panyun.net/",
+    "reason": "磐云官网标明三六零安服及防护产品，仅产品介绍页，不含接入客户。",
+    "ids": [
+      "360.list:54"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.58supin.com",
+    "targets": [
+      "58tongcheng"
+    ],
+    "evidence": "https://gz.58supin.com/",
+    "reason": "五八赶集优才署名的速聘站及其北京职位、城市选择、移动端与公司栏目入口。",
+    "ids": [
+      "58TongCheng.list:18"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.aip.org",
+    "targets": [
+      "Academic",
+      "Organizations"
+    ],
+    "evidence": "https://www.aip.org/about-aip",
+    "reason": "美国物理联合会官网介绍非营利科研组织及物理学研究服务，只收机构官网。",
+    "ids": [
+      "China.list:339"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.alipay.hk",
+    "targets": [
+      "Alipay HK"
+    ],
+    "evidence": "https://www.alipay.hk/",
+    "reason": "该入口直接跳转至 AlipayHK 香港钱包消费者官网 /zh/shoppers/，限香港站。",
+    "ids": [
+      "China.list:395",
+      "Alibaba.list:107",
+      "AliPay.list:10"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.antiy.com",
+    "targets": [
+      "Antivirus"
+    ],
+    "evidence": "https://www.antiy.com/",
+    "reason": "安天实验室 www 站点同样展示反病毒引擎和相关服务。与根入口分别验证。",
+    "ids": [
+      "AnTianKeJi.list:3"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.binaryai.cn",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://www.binaryai.cn/doc/en/introduction",
+    "reason": "BinaryAI 产品文档明确由腾讯安全科恩实验室开发。",
+    "ids": [
+      "Tencent.list:99"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.bobo.com",
+    "targets": [
+      "NetEase"
+    ],
+    "evidence": "https://www.bobo.com/",
+    "reason": "网易小蜜蜂官网介绍社区应用并署名上海网易蜜蜂文化传媒。",
+    "ids": [
+      "China.list:596"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.caifutong.com.cn",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://www.caifutong.com.cn/",
+    "reason": "东方财富财富通落地页按域名列产品名称与公司备案，仅展示入口。",
+    "ids": [
+      "EastMoney.list:6"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.chinamobile.com",
+    "targets": [
+      "chinamobile"
+    ],
+    "evidence": "https://mail.10086.cn/help/contact.html",
+    "reason": "中国移动 139 邮箱官方联系页将此主机标为公司网站。仅据官方链接收录，未确认终点可达性。",
+    "ids": [
+      "ChinaMobile.list:9",
+      "China.list:792"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.chinatelecomglobal.com",
+    "targets": [
+      "chinatelecom"
+    ],
+    "evidence": "https://www.chinatelecomglobal.com/",
+    "reason": "China Telecom Global 国际通信服务官网，限品牌门户，不推导大陆地域。",
+    "ids": [
+      "China.list:802",
+      "ChinaTelecom.list:24"
+    ],
+    "rounds": [
+      3
+    ],
+    "international": true
+  },
+  {
+    "host": "www.chinaunicom.com.hk",
+    "targets": [
+      "chinaunicom"
+    ],
+    "evidence": "https://www.chinaunicom.com.hk/en/global/contactus.php",
+    "reason": "中国联通香港上市公司官网联系方式页面。限香港公司站，不据此推导内地直连。",
+    "ids": [
+      "China.list:805",
+      "ChinaUnicom.list:11"
+    ],
+    "rounds": [
+      3
+    ],
+    "international": true
+  },
+  {
+    "host": "www.chinaunicombidding.cn",
+    "targets": [
+      "chinaunicom"
+    ],
+    "evidence": "https://www.chinaunicom.com.cn/",
+    "reason": "中国联通官网明确标注采购与招标网入口。",
+    "ids": [
+      "ChinaUnicom.list:12"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.chinaunicomglobal.com",
+    "targets": [
+      "chinaunicom"
+    ],
+    "evidence": "https://www.chinaunicom.com.hk/en/global/contactus.php",
+    "reason": "联通香港官网列出的国际业务入口，本次跳转到 China Unicom Global U PLUS 门户。",
+    "ids": [
+      "China.list:806",
+      "ChinaUnicom.list:13"
+    ],
+    "rounds": [
+      3
+    ],
+    "international": true
+  },
+  {
+    "host": "www.cmi.chinamobile.com",
+    "targets": [
+      "chinamobile"
+    ],
+    "evidence": "https://www.cmi.chinamobile.com/",
+    "reason": "中国移动国际有限公司企业官网，仅品牌归类，不据此判定大陆业务或线路。",
+    "ids": [
+      "ChinaMobile.list:9",
+      "China.list:792"
+    ],
+    "rounds": [
+      4
+    ],
+    "international": true
+  },
+  {
+    "host": "www.ctexcel.ca",
+    "targets": [
+      "chinatelecom"
+    ],
+    "evidence": "https://www.ctexcel.ca/newversion/home",
+    "reason": "中国电信 CTExcel 加拿大站套餐服务，官网脚本明确加拿大运营方。",
+    "ids": [
+      "China.list:1046",
+      "ChinaTelecom.list:35"
+    ],
+    "rounds": [
+      3
+    ],
+    "international": true
+  },
+  {
+    "host": "www.ctexcel.com",
+    "targets": [
+      "chinatelecom"
+    ],
+    "evidence": "https://www.chinatelecomglobal.com/",
+    "reason": "中国电信国际官网链接至该主机的 /uk/ 英国移动通信业务入口，限品牌站。",
+    "ids": [
+      "China.list:1047",
+      "ChinaTelecom.list:36"
+    ],
+    "rounds": [
+      3
+    ],
+    "international": true
+  },
+  {
+    "host": "www.ctexcel.com.hk",
+    "targets": [
+      "chinatelecom"
+    ],
+    "evidence": "https://www.ctexcel.com.hk/",
+    "reason": "中国电信 CTExcel 香港站的移动通信及储值卡服务，限香港门户。",
+    "ids": [
+      "China.list:1048",
+      "ChinaTelecom.list:37"
+    ],
+    "rounds": [
+      3
+    ],
+    "international": true
+  },
+  {
+    "host": "www.cuecp.cn",
+    "targets": [
+      "chinaunicom"
+    ],
+    "evidence": "https://www.cuecp.cn/",
+    "reason": "联通官网列出的合作方自服务门户，落地页标题一致。",
+    "ids": [
+      "ChinaUnicom.list:16"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.deepin.org",
+    "targets": [
+      "deepin"
+    ],
+    "evidence": "https://www.deepin.org/zh/download/",
+    "reason": "deepin 操作系统项目的官方下载页，限官网，不扩大到第三方镜像。",
+    "ids": [
+      "China.list:1118",
+      "Deepin.list:6"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.dfcfs.cn",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://www.dfcfs.cn/",
+    "reason": "www 入口的东方财富证券开户页面有 18.cn 署名。",
+    "ids": [
+      "EastMoney.list:9"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.didi-food.com",
+    "targets": [
+      "DiDi Global",
+      "DiDi"
+    ],
+    "evidence": "https://www.didi-food.com/en-US",
+    "reason": "DiDi Food 英文站展示点餐、商户配送与骑手服务，确认海外外卖入口，限所见主机。",
+    "ids": [
+      "DiDi.list:4",
+      "China.list:1137"
+    ],
+    "rounds": [
+      3
+    ],
+    "international": true
+  },
+  {
+    "host": "www.didimobility.com",
+    "targets": [
+      "DiDi"
+    ],
+    "evidence": "https://www.didi.cn/",
+    "reason": "页面配置明确标注滴滴官网、北京小桔科技及京ICP备12043664号-17。",
+    "ids": [
+      "DiDi.list:13"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.dumall.com",
+    "targets": [
+      "Baidu"
+    ],
+    "evidence": "https://www.dumall.com/",
+    "reason": "小度商城明确说明承载百度智能硬件及周边销售，仅作百度硬件商城入口，不推定百度持有站点。",
+    "ids": [
+      "Baidu.list:130"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.fitgroup.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://zxgstock.com/",
+    "reason": "腾讯自选股官网明确将该地址标注为腾讯金融科技。",
+    "ids": [
+      "Tencent.list:455"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.fusure.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://www.fusure.com/",
+    "reason": "FuSure 再保险公司官网说明腾讯子公司身份，仅官网。",
+    "ids": [
+      "Tencent.list:469"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.himalaya.com",
+    "targets": [
+      "Media Intl"
+    ],
+    "evidence": "https://www.himalaya.com/tw",
+    "reason": "喜马拉雅国际版台湾站提供有声内容和节目目录。区别 ximalaya 国内版。",
+    "ids": [
+      "Himalaya.list:4"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.hk.chinamobile.com",
+    "targets": [
+      "chinamobile"
+    ],
+    "evidence": "https://www.hk.chinamobile.com/upload/onlineshop/2025-12-10/Prepaid-Registration-Process-Tutorial-TC.pdf",
+    "reason": "中国移动香港官网发布储值卡实名登记教程，限香港品牌网站，不推定大陆业务及线路。",
+    "ids": [
+      "ChinaMobile.list:9",
+      "China.list:792"
+    ],
+    "rounds": [
+      4
+    ],
+    "international": true
+  },
+  {
+    "host": "www.icourse163.cn",
+    "targets": [
+      "NetEase"
+    ],
+    "evidence": "https://www.icourse163.cn/",
+    "reason": "中国大学 MOOC 的网易课程平台页面。",
+    "ids": [
+      "NetEase.list:59"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.infiniteborders3kingdoms.com",
+    "targets": [
+      "NetEase"
+    ],
+    "evidence": "https://sanguo.163.com/cn/",
+    "reason": "网易游戏《万民长歌：三国》中国站的 og:url 指定该主机，不推断国际版。",
+    "ids": [
+      "NetEase.list:65"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.jd.hk",
+    "targets": [
+      "JD",
+      "E-commerce"
+    ],
+    "evidence": "https://www.jd.hk/",
+    "reason": "京东全球购官网提供跨境购物，限商城主机，不据网站后缀推定直连地域。",
+    "ids": [
+      "China.list:1869"
+    ],
+    "rounds": [
+      3
+    ],
+    "international": true
+  },
+  {
+    "host": "www.jhu.edu",
+    "targets": [
+      "Academic"
+    ],
+    "evidence": "https://www.jhu.edu/about/",
+    "reason": "约翰斯·霍普金斯大学介绍页说明研究型大学的科研职能，区别已覆盖的 muse.jhu.edu。",
+    "ids": [
+      "China.list:1926"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.luckincoffee.com",
+    "targets": [
+      "lkcoffee"
+    ],
+    "evidence": "https://www.luckincoffee.com/",
+    "reason": "瑞幸官网及页面直接加载的品牌图标、视频文件，限站内展示资源。",
+    "ids": [
+      "China.list:2215"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.metatrader4.com",
+    "targets": [
+      "Finance"
+    ],
+    "evidence": "https://www.metatrader4.com/",
+    "reason": "MetaTrader 4 交易平台官方网站提供产品介绍及下载，不外推经纪商服务器。",
+    "ids": [
+      "China.list:2300"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.metatrader5.com",
+    "targets": [
+      "Finance"
+    ],
+    "evidence": "https://www.metatrader5.com/",
+    "reason": "MetaTrader 5 交易平台官方网站提供交易软件及产品说明，排除第三方经纪商。",
+    "ids": [
+      "China.list:2301"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城标明小米官网入口。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.mpg.de",
+    "targets": [
+      "Academic",
+      "Organizations"
+    ],
+    "evidence": "https://www.mpg.de/facts-and-figures",
+    "reason": "马克斯·普朗克学会官网列明学会与基础研究所的职能及科研统计。",
+    "ids": [
+      "China.list:2366"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.neoimaging.cn",
+    "targets": [
+      "xunlei"
+    ],
+    "evidence": "https://www.neoimaging.cn/",
+    "reason": "光影魔术手官网声明迅雷旗下软件并提供安装包下载，排除第三方下载站。",
+    "ids": [
+      "Xunlei.list:17"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.net.cn",
+    "targets": [
+      "Alibaba",
+      "Aliyun"
+    ],
+    "evidence": "https://www.tmall.hk/",
+    "reason": "天猫国际官网直接标为万网，旧记录转向阿里云万网注册服务。",
+    "ids": [
+      "Alibaba.list:1210"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.neteasegames.com",
+    "targets": [
+      "NetEase Games Intl",
+      "NetEase",
+      "Games Intl"
+    ],
+    "evidence": "https://www.neteasegames.com/",
+    "reason": "网易游戏国际官网提供英文和日文游戏目录、试玩及产品链接，限国际游戏门户。",
+    "ids": [
+      "NetEase.list:81"
+    ],
+    "rounds": [
+      3
+    ],
+    "international": true
+  },
+  {
+    "host": "www.nintendoswitch.com.cn",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://www.nintendoswitch.com.cn/",
+    "reason": "腾讯 Nintendo Switch 国行官网及公告配图，仅收录国行展示，不纳入国际 Nintendo。",
+    "ids": [
+      "Tencent.list:873"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.oneplus.com",
+    "targets": [
+      "oneplus",
+      "OPPO"
+    ],
+    "evidence": "https://www.oneplus.com/cn",
+    "reason": "一加中国官网及其列出的账号、论坛和 Plus Lock 入口。",
+    "ids": [
+      "China.list:2478"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.paddlepaddle.org.cn",
+    "targets": [
+      "Baidu"
+    ],
+    "evidence": "https://cloud.baidu.com/support/news?action=detail&id=2700",
+    "reason": "百度智能云公告直接链接飞桨框架官网。",
+    "ids": [
+      "Baidu.list:189"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.peiwanlu.com",
+    "targets": [
+      "huya"
+    ],
+    "evidence": "https://www.peiwanlu.com/",
+    "reason": "小鹿电竞官网署名广州虎牙信息科技有限公司，按虎牙产品收录，不沿用附件的腾讯分类。",
+    "ids": [
+      "Tencent.list:918"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.qingxuetang.com",
+    "targets": [
+      "Tencent",
+      "Tencent Music",
+      "ximalaya"
+    ],
+    "evidence": "https://www.ximalaya.com/",
+    "reason": "喜马拉雅官网标明企业版入口，沿用仓库对喜马拉雅、腾讯音乐和腾讯的共同分类。",
+    "ids": [
+      "Himalaya.list:6"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.seafile.com",
+    "targets": [
+      "Cloud Storage"
+    ],
+    "evidence": "https://www.seafile.com/en/home/",
+    "reason": "Seafile 官方产品页介绍文件同步、共享及云服务，不覆盖自行部署的实例。",
+    "ids": [
+      "China.list:2758"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.tawk.to",
+    "targets": [
+      "Communication"
+    ],
+    "evidence": "https://www.tawk.to/features/",
+    "reason": "tawk.to 官网展示与网站访客实时聊天的客服产品，仅此产品页主机，不含各站嵌入脚本。",
+    "ids": [
+      "China.list:2953"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.tisi.org",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://tisi.org/",
+    "reason": "腾讯研究院官网、首页导航及站点图标，页面有腾讯版权署名。",
+    "ids": [
+      "Tencent.list:1956"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.txjhqh.com",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://www.txjhqh.com/",
+    "reason": "东方财富期货开户引导与软件下载页回链官方期货站。",
+    "ids": [
+      "EastMoney.list:27"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.uufund.cn",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://www.uufund.cn/",
+    "reason": "优优私募页面署名东方财富证券并列出 18.cn 合作地址。仅确认私募平台，不外推基金管理人。",
+    "ids": [
+      "EastMoney.list:28"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.uufund.com",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://www.uufund.com/",
+    "reason": "优优私募页面署名东方财富证券并列出 18.cn 合作地址。仅确认私募平台，不外推基金管理人。",
+    "ids": [
+      "EastMoney.list:29"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.wavecommittee.com",
+    "targets": [
+      "Tencent",
+      "Tencent Music"
+    ],
+    "evidence": "https://www.wavecommittee.com/",
+    "reason": "腾讯音乐署名的浪潮评委会官网及奖项、论坛导航入口。",
+    "ids": [
+      "Tencent.list:2304"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.wegamedesign.com",
+    "targets": [
+      "Tencent",
+      "Tencent Games"
+    ],
+    "evidence": "https://www.wegamedesign.com/",
+    "reason": "腾讯 WeGame 设计规范和游戏运营设计团队官网。",
+    "ids": [
+      "Tencent.list:2333"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.wetest.net",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://www.wetest.net/",
+    "reason": "WeTest 官方产品页、控制台链接及页面直接引用的菜单图标、展示图片，排除客户测试内容。",
+    "ids": [
+      "Tencent.list:2356"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.worldbank.org",
+    "targets": [
+      "Organizations"
+    ],
+    "evidence": "https://www.worldbank.org/en/about",
+    "reason": "世界银行集团官方网站介绍发展机构使命，限组织门户，不将此网页归入银行零售或文献检索。",
+    "ids": [
+      "China.list:3352"
+    ],
+    "rounds": [
+      3
+    ]
+  },
+  {
+    "host": "www.yfsail.net",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://www.yfsail.net/index",
+    "reason": "官网明确介绍腾讯云帆出海产品，不含接入客户。",
+    "ids": [
+      "Tencent.list:2452"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.yitao.com",
+    "targets": [
+      "Alibaba"
+    ],
+    "evidence": "https://www.yitao.com/",
+    "reason": "一淘官网明确介绍阿里巴巴旗下购物返利平台。",
+    "ids": [
+      "Alibaba.list:1248"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.yunpan.com",
+    "targets": [
+      "qihoo360"
+    ],
+    "evidence": "https://yunpan.360.cn/",
+    "reason": "360 云盘官网链接产品帮助与技能页面。",
+    "ids": [
+      "360.list:259",
+      "China.list:3581"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "www.zxgstock.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://zxgstock.com/",
+    "reason": "腾讯自选股官网及其规范网页地址，排除合作券商。",
+    "ids": [
+      "Tencent.list:2500"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "xiaoai.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城直接链接澎湃 OS、云服务、IoT、有品及小爱开放平台各自的产品入口。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "xima.tv",
+    "targets": [
+      "Tencent",
+      "Tencent Music",
+      "ximalaya"
+    ],
+    "evidence": "https://www.ximalaya.com/helper/questionPage?questionId=722",
+    "reason": "喜马拉雅主播帮助中心用两个该主机短链接分享节目案例。仅收分享入口，按现有 ximalaya、腾讯音乐和腾讯三层品牌关系保留重叠。",
+    "ids": [
+      "Himalaya.list:9"
+    ],
+    "rounds": [
+      3,
+      4
+    ]
+  },
+  {
+    "host": "yodao.cn",
+    "targets": [
+      "NetEase"
+    ],
+    "evidence": "https://yodao.cn/",
+    "reason": "该主机首页列出网易有道词典、翻译等产品，仅确认入口。",
+    "ids": [
+      "NetEase.list:98"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "yodao.info",
+    "targets": [
+      "NetEase"
+    ],
+    "evidence": "https://yodao.info/",
+    "reason": "该主机首页列出网易有道词典、翻译等产品，仅确认入口。",
+    "ids": [
+      "NetEase.list:101"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "yodao.net",
+    "targets": [
+      "NetEase"
+    ],
+    "evidence": "https://yodao.net/",
+    "reason": "该主机首页列出网易有道词典、翻译等产品，仅确认入口。",
+    "ids": [
+      "NetEase.list:102"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "yodao.org",
+    "targets": [
+      "NetEase"
+    ],
+    "evidence": "https://yodao.org/",
+    "reason": "该主机首页列出网易有道词典、翻译等产品，仅确认入口。",
+    "ids": [
+      "NetEase.list:103"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "youpin.mi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://www.mi.com/shop",
+    "reason": "小米商城直接链接澎湃 OS、云服务、IoT、有品及小爱开放平台各自的产品入口。",
+    "ids": [
+      "XiaoMi.list:58",
+      "China.list:2305"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "ytiao.cn",
+    "targets": [
+      "NetEase"
+    ],
+    "evidence": "https://ytiao.cn/",
+    "reason": "该主机首页列出网易有道词典、翻译等产品，仅确认入口。",
+    "ids": [
+      "NetEase.list:106"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "ytiny.cn",
+    "targets": [
+      "NetEase"
+    ],
+    "evidence": "https://ytiny.cn/",
+    "reason": "该主机首页列出网易有道词典、翻译等产品，仅确认入口。",
+    "ids": [
+      "NetEase.list:107"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "zhaiba.com",
+    "targets": [
+      "eastmoney"
+    ],
+    "evidence": "https://disc.static.szse.cn/disc/disk02/finalpage/2021-04-02/3922bb78-16d5-491f-adf9-5a30c0241b1f.PDF#page=156",
+    "reason": "东方财富经深交所披露的主要域名表第 7 项列出此主机，根页实测为署名东方财富网的财富生活频道。",
+    "ids": [
+      "EastMoney.list:31"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "zhushou.xiaomi.com",
+    "targets": [
+      "Xiaomi"
+    ],
+    "evidence": "https://app.mi.com/",
+    "reason": "小米应用商店页脚的手机助手入口。",
+    "ids": [
+      "XiaoMi.list:118",
+      "China.list:3407"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "zxgstock.com",
+    "targets": [
+      "Tencent"
+    ],
+    "evidence": "https://zxgstock.com/",
+    "reason": "腾讯自选股官网及其规范网页地址，排除合作券商。",
+    "ids": [
+      "Tencent.list:2500"
+    ],
+    "rounds": [
+      4
+    ]
+  },
+  {
+    "host": "jdl-oss.s3-cache-accelerate.cn-north-1.jdcloud-oss.com",
+    "targets": [
+      "JD"
+    ],
+    "evidence": "https://www.jdl.com/",
+    "reason": "京东物流首页加载该专用桶的 /static 资源。京东云 PHP SDK 端点表将 cn-north-1 标为北京。仅该物流资源主机，不含其他客户桶或商城交易。",
+    "ids": [
+      "JingDong.list:161",
+      "ChinaMax.list:2828"
+    ]
+  },
+  {
+    "host": "www.hhtravel.com.tw",
+    "targets": [
+      "Ctrip"
+    ],
+    "evidence": "https://www.hhtravel.com.tw/",
+    "reason": "前轮记录此入口跳到 vacations.ctrip.com/tangram/hhtravel 鸿鹄逸游。仅计携程跨境旅游入口，不推定支付、接入地或整域。",
+    "ids": [
+      "XieCheng.list:18",
+      "ChinaMax.list:2503"
+    ],
+    "international": true
+  },
+  {
+    "host": "www.ciqujia.cn",
+    "targets": [
+      "iflytek"
+    ],
+    "evidence": "https://www.ciqujia.cn/",
+    "reason": "讯飞词曲家官网列出词曲采买、出售及讯飞音乐代理发行。限该产品站，不含其他交易、发行或统计主机。",
+    "ids": [
+      "iFlytek.list:24"
+    ]
+  },
+  {
+    "host": "www.iflydocs.com",
+    "targets": [
+      "iflytek"
+    ],
+    "evidence": "https://www.xunfei.cn/",
+    "reason": "科大讯飞官方商城导航把该精确网址标为讯飞文档。仅产品入口，不推到共享文件或存储服务。",
+    "ids": [
+      "iFlytek.list:58",
+      "ChinaMax.list:51365"
+    ]
+  },
+  {
+    "host": "iflynote.com",
+    "targets": [
+      "iflytek"
+    ],
+    "evidence": "https://www.xunfei.cn/",
+    "reason": "科大讯飞官方商城导航将 https://iflynote.com/home 标为讯飞语记。只收根主机，不增 www 或笔记数据域名。",
+    "ids": [
+      "iFlytek.list:62",
+      "ChinaMax.list:51371"
+    ]
+  },
+  {
+    "host": "www.xfyousheng.com",
+    "targets": [
+      "iflytek"
+    ],
+    "evidence": "https://www.xfyousheng.com/",
+    "reason": "讯飞有声官网列出资讯、小说和文字朗读应用。仅产品官网，不含第三方统计或其他内容域名。",
+    "ids": [
+      "iFlytek.list:131",
+      "ChinaMax.list:96430"
+    ]
+  },
+  {
+    "host": "group.trip.com",
+    "targets": [
+      "Trip.com"
+    ],
+    "evidence": "https://group.trip.com/",
+    "reason": "携程官网列出该入口，Trip.com Group 官网站点展示旗下品牌、管理层和投资者信息，页脚标有新加坡运营方。仅集团门户，排除预订和支付推断。",
+    "ids": [
+      "XieCheng.list:28",
+      "ChinaMax.list:3989"
+    ],
+    "international": true
+  },
+  {
+    "host": "webresource.tripcdn.com",
+    "targets": [
+      "Ctrip"
+    ],
+    "evidence": "https://vacations.ctrip.com/tangram/hhtravel?ctm_ref=vactang_page_5872",
+    "reason": "携程鸿鹄逸游页面以 tripServiceWorkerSrc 指定该精确主机下的 nfesServiceworker 脚本。仅覆盖页面资源入口，不扩大到其他地区、SDK 或整个 tripcdn.com。",
+    "ids": [
+      "XieCheng.list:29",
+      "ChinaMax.list:3990"
+    ]
+  }
+]

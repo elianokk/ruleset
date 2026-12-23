@@ -1908,12 +1908,12 @@
         "typekit"
       ],
       "original_match_types": {
-        "full": 134,
-        "domain": 126
+        "domain": 126,
+        "full": 134
       },
       "original_attributes": {
-        "telemetry": 1,
         "ads": 3,
+        "telemetry": 1,
         "cn": 1
       },
       "local_group": "ADOBE",
@@ -2645,8 +2645,8 @@
       "original_attributes": {
         "ads": 87,
         "telemetry": 47,
-        "cn": 4,
-        "!cn": 39
+        "!cn": 39,
+        "cn": 4
       },
       "local_group": "Alibaba",
       "coverage": null,
@@ -2970,12 +2970,12 @@
         "alibabacloud"
       ],
       "original_match_types": {
-        "domain": 9,
-        "full": 4
+        "full": 4,
+        "domain": 9
       },
       "original_attributes": {
-        "!cn": 9,
-        "cn": 4
+        "cn": 4,
+        "!cn": 9
       },
       "local_group": null,
       "coverage": {
@@ -3074,8 +3074,8 @@
         "domain": 90
       },
       "original_attributes": {
-        "ads": 9,
         "!cn": 17,
+        "ads": 9,
         "telemetry": 2
       },
       "local_group": "Aliyun",
@@ -3515,10 +3515,10 @@
         "regexp": 2
       },
       "original_attributes": {
-        "cn": 126,
         "ads": 55,
-        "!cn": 7,
-        "telemetry": 5
+        "cn": 126,
+        "telemetry": 5,
+        "!cn": 7
       },
       "local_group": null,
       "coverage": {
@@ -3526,7 +3526,7 @@
         "covered": 963,
         "total": 980,
         "routed": 891,
-        "blocker_only": 72
+        "blocker_only": 66
       },
       "official_evidence": [
         "https://abc.xyz/"
@@ -4022,8 +4022,8 @@
         "android"
       ],
       "original_match_types": {
-        "full": 1,
-        "domain": 3
+        "domain": 3,
+        "full": 1
       },
       "original_attributes": {},
       "local_group": "Android",
@@ -4311,8 +4311,8 @@
         "anthropic"
       ],
       "original_match_types": {
-        "domain": 18,
-        "full": 3
+        "full": 3,
+        "domain": 18
       },
       "original_attributes": {
         "telemetry": 2
@@ -4630,8 +4630,8 @@
         "apkmirror"
       ],
       "original_match_types": {
-        "domain": 1,
-        "full": 1
+        "full": 1,
+        "domain": 1
       },
       "original_attributes": {},
       "local_group": "APKMirror",
@@ -4859,8 +4859,8 @@
         "swift"
       ],
       "original_match_types": {
-        "full": 15,
-        "domain": 32
+        "domain": 32,
+        "full": 15
       },
       "original_attributes": {
         "cn": 14
@@ -4959,8 +4959,8 @@
         "apple-music"
       ],
       "original_match_types": {
-        "full": 8,
-        "domain": 11
+        "domain": 11,
+        "full": 8
       },
       "original_attributes": {
         "cn": 8
@@ -5058,8 +5058,8 @@
         "apple-podcasts"
       ],
       "original_match_types": {
-        "domain": 2,
-        "full": 2
+        "full": 2,
+        "domain": 2
       },
       "original_attributes": {
         "cn": 2
@@ -5628,8 +5628,8 @@
         "asahi"
       ],
       "original_match_types": {
-        "domain": 6,
-        "full": 1
+        "full": 1,
+        "domain": 6
       },
       "original_attributes": {},
       "local_group": null,
@@ -6590,8 +6590,8 @@
         "bahamut"
       ],
       "original_match_types": {
-        "domain": 3,
-        "full": 2
+        "full": 2,
+        "domain": 3
       },
       "original_attributes": {},
       "local_group": "Bahamut",
@@ -7728,8 +7728,8 @@
         "bilibili2"
       ],
       "original_match_types": {
-        "regexp": 1,
-        "domain": 3
+        "domain": 3,
+        "regexp": 1
       },
       "original_attributes": {},
       "local_group": null,
@@ -7832,8 +7832,8 @@
         "full": 2
       },
       "original_attributes": {
-        "ads": 1,
-        "cn": 8
+        "cn": 8,
+        "ads": 1
       },
       "local_group": "Bing",
       "coverage": null,
@@ -9435,8 +9435,8 @@
         "brightcove"
       ],
       "original_match_types": {
-        "full": 3,
-        "domain": 11
+        "domain": 11,
+        "full": 3
       },
       "original_attributes": {},
       "local_group": null,
@@ -9897,8 +9897,8 @@
         "full": 33
       },
       "original_attributes": {
-        "ads": 44,
         "!cn": 55,
+        "ads": 44,
         "telemetry": 12
       },
       "local_group": "ByteDance",
@@ -10464,8 +10464,8 @@
         "carrotquest"
       ],
       "original_match_types": {
-        "domain": 12,
-        "full": 11
+        "full": 11,
+        "domain": 12
       },
       "original_attributes": {
         "ads": 11
@@ -10839,7 +10839,7 @@
         "covered": 846,
         "total": 857,
         "routed": 503,
-        "blocker_only": 343
+        "blocker_only": 339
       },
       "official_evidence": [],
       "catalog_names": [],
@@ -11365,8 +11365,8 @@
       "original_attributes": {
         "ads": 746,
         "telemetry": 239,
-        "!cn": 3,
-        "cn": 4
+        "cn": 4,
+        "!cn": 3
       },
       "local_group": null,
       "coverage": {
@@ -11374,7 +11374,7 @@
         "covered": 889,
         "total": 900,
         "routed": 529,
-        "blocker_only": 360
+        "blocker_only": 356
       },
       "official_evidence": [],
       "catalog_names": [],
@@ -11521,14 +11521,14 @@
         "youmind"
       ],
       "original_match_types": {
-        "domain": 205,
         "full": 45,
+        "domain": 205,
         "regexp": 1
       },
       "original_attributes": {
-        "!cn": 7,
+        "telemetry": 9,
         "ads": 6,
-        "telemetry": 9
+        "!cn": 7
       },
       "local_group": "AI-INTL",
       "coverage": null,
@@ -11591,14 +11591,14 @@
         "youmind"
       ],
       "original_match_types": {
-        "domain": 205,
         "full": 45,
+        "domain": 205,
         "regexp": 1
       },
       "original_attributes": {
-        "!cn": 7,
+        "telemetry": 9,
         "ads": 6,
-        "telemetry": 9
+        "!cn": 7
       },
       "local_group": null,
       "coverage": {
@@ -11881,7 +11881,7 @@
         "covered": 15,
         "total": 128,
         "routed": 14,
-        "blocker_only": 1
+        "blocker_only": 0
       },
       "official_evidence": [],
       "catalog_names": [],
@@ -11926,8 +11926,8 @@
         "symantec"
       ],
       "original_match_types": {
-        "domain": 68,
-        "full": 98
+        "full": 98,
+        "domain": 68
       },
       "original_attributes": {
         "cn": 98
@@ -12586,8 +12586,8 @@
         "wisekey"
       ],
       "original_match_types": {
-        "domain": 232,
-        "full": 27
+        "full": 27,
+        "domain": 232
       },
       "original_attributes": {
         "cn": 31
@@ -12727,9 +12727,9 @@
       "local_group": null,
       "coverage": {
         "status": "partial",
-        "covered": 98,
+        "covered": 97,
         "total": 99,
-        "routed": 96,
+        "routed": 95,
         "blocker_only": 2
       },
       "official_evidence": [],
@@ -13498,7 +13498,7 @@
         "covered": 6932,
         "total": 8251,
         "routed": 6722,
-        "blocker_only": 210
+        "blocker_only": 203
       },
       "official_evidence": [],
       "catalog_names": [],
@@ -13667,8 +13667,8 @@
         "full": 8
       },
       "original_attributes": {
-        "cn": 1,
-        "telemetry": 2
+        "telemetry": 2,
+        "cn": 1
       },
       "local_group": null,
       "coverage": {
@@ -13853,8 +13853,8 @@
         "wordpress"
       ],
       "original_match_types": {
-        "domain": 647,
         "full": 96,
+        "domain": 647,
         "regexp": 1
       },
       "original_attributes": {
@@ -14238,8 +14238,8 @@
         "full": 39
       },
       "original_attributes": {
-        "cn": 80,
         "ads": 45,
+        "cn": 80,
         "telemetry": 7
       },
       "local_group": null,
@@ -15079,8 +15079,8 @@
         "regexp": 10
       },
       "original_attributes": {
-        "cn": 105,
         "!cn": 41,
+        "cn": 105,
         "ads": 9,
         "telemetry": 4
       },
@@ -15291,9 +15291,9 @@
       "local_group": null,
       "coverage": {
         "status": "partial",
-        "covered": 968,
+        "covered": 967,
         "total": 969,
-        "routed": 962,
+        "routed": 961,
         "blocker_only": 6
       },
       "official_evidence": [],
@@ -15565,9 +15565,9 @@
         "domain": 66
       },
       "original_attributes": {
+        "cn": 5,
         "ads": 4,
-        "telemetry": 4,
-        "cn": 5
+        "telemetry": 4
       },
       "local_group": null,
       "coverage": {
@@ -16149,14 +16149,14 @@
         "zynga"
       ],
       "original_match_types": {
-        "domain": 811,
         "full": 98,
+        "domain": 811,
         "regexp": 3
       },
       "original_attributes": {
         "cn": 37,
-        "ads": 2,
-        "telemetry": 3
+        "telemetry": 3,
+        "ads": 2
       },
       "local_group": null,
       "coverage": {
@@ -16268,8 +16268,8 @@
       },
       "original_attributes": {
         "ads": 2,
-        "cn": 1,
-        "telemetry": 1
+        "telemetry": 1,
+        "cn": 1
       },
       "local_group": null,
       "coverage": {
@@ -16439,8 +16439,8 @@
         "category-hospital-cn"
       ],
       "original_match_types": {
-        "full": 2,
-        "domain": 9
+        "domain": 9,
+        "full": 2
       },
       "original_attributes": {},
       "local_group": null,
@@ -16628,8 +16628,8 @@
         "full": 122
       },
       "original_attributes": {
-        "cn": 54,
-        "!cn": 1
+        "!cn": 1,
+        "cn": 54
       },
       "local_group": null,
       "coverage": {
@@ -17571,8 +17571,8 @@
         "category-mooc-cn"
       ],
       "original_match_types": {
-        "domain": 8,
-        "full": 3
+        "full": 3,
+        "domain": 8
       },
       "original_attributes": {},
       "local_group": null,
@@ -17897,8 +17897,8 @@
         "category-ntp-jp"
       ],
       "original_match_types": {
-        "domain": 39,
-        "full": 74
+        "full": 74,
+        "domain": 39
       },
       "original_attributes": {
         "cn": 23
@@ -18181,8 +18181,8 @@
         "ruleoflaw"
       ],
       "original_match_types": {
-        "domain": 121,
-        "full": 10
+        "full": 10,
+        "domain": 121
       },
       "original_attributes": {
         "telemetry": 1
@@ -18699,8 +18699,8 @@
         "teamviewer"
       ],
       "original_match_types": {
-        "domain": 6,
-        "full": 2
+        "full": 2,
+        "domain": 6
       },
       "original_attributes": {
         "cn": 1
@@ -18931,8 +18931,8 @@
         "yandex"
       ],
       "original_match_types": {
-        "domain": 2253,
-        "full": 236
+        "full": 236,
+        "domain": 2253
       },
       "original_attributes": {
         "cn": 98,
@@ -19596,13 +19596,13 @@
       ],
       "original_match_types": {
         "domain": 326,
-        "full": 2,
-        "regexp": 1
+        "regexp": 1,
+        "full": 2
       },
       "original_attributes": {
         "cn": 18,
-        "!cn": 1,
-        "ads": 1
+        "ads": 1,
+        "!cn": 1
       },
       "local_group": null,
       "coverage": {
@@ -19920,8 +19920,8 @@
         "zhihu"
       ],
       "original_match_types": {
-        "full": 66,
-        "domain": 175
+        "domain": 175,
+        "full": 66
       },
       "original_attributes": {
         "ads": 198,
@@ -20105,8 +20105,8 @@
         "mosmetro"
       ],
       "original_match_types": {
-        "domain": 18,
-        "full": 7
+        "full": 7,
+        "domain": 18
       },
       "original_attributes": {},
       "local_group": null,
@@ -20426,8 +20426,8 @@
         "cavporn"
       ],
       "original_match_types": {
-        "regexp": 1,
-        "domain": 2
+        "domain": 2,
+        "regexp": 1
       },
       "original_attributes": {},
       "local_group": null,
@@ -21300,9 +21300,9 @@
       "local_group": null,
       "coverage": {
         "status": "partial",
-        "covered": 13104,
+        "covered": 13091,
         "total": 107654,
-        "routed": 12996,
+        "routed": 12983,
         "blocker_only": 108
       },
       "official_evidence": [],
@@ -25793,7 +25793,7 @@
       },
       "local_group": null,
       "coverage": {
-        "status": "none",
+        "status": "narrower",
         "covered": 0,
         "total": 5,
         "routed": 0,
@@ -28232,8 +28232,8 @@
         "docker"
       ],
       "original_match_types": {
-        "domain": 4,
-        "full": 2
+        "full": 2,
+        "domain": 4
       },
       "original_attributes": {},
       "local_group": "Docker",
@@ -28990,9 +28990,9 @@
         "domain": 5
       },
       "original_attributes": {
-        "cn": 1,
         "ads": 3,
-        "telemetry": 2
+        "telemetry": 2,
+        "cn": 1
       },
       "local_group": "DUOLINGO",
       "coverage": null,
@@ -29181,8 +29181,8 @@
         "dw"
       ],
       "original_match_types": {
-        "full": 1,
-        "domain": 1
+        "domain": 1,
+        "full": 1
       },
       "original_attributes": {},
       "local_group": null,
@@ -32321,8 +32321,8 @@
         "firebase"
       ],
       "original_match_types": {
-        "full": 16,
-        "domain": 7
+        "domain": 7,
+        "full": 16
       },
       "original_attributes": {
         "telemetry": 5,
@@ -33298,8 +33298,8 @@
         "fqnovel"
       ],
       "original_match_types": {
-        "domain": 30,
-        "full": 17
+        "full": 17,
+        "domain": 30
       },
       "original_attributes": {
         "ads": 15,
@@ -34102,8 +34102,8 @@
         "geetest"
       ],
       "original_match_types": {
-        "domain": 1,
-        "full": 1
+        "full": 1,
+        "domain": 1
       },
       "original_attributes": {},
       "local_group": "geetest",
@@ -35345,14 +35345,14 @@
       ],
       "original_match_types": {
         "domain": 24582,
-        "full": 1448,
-        "regexp": 157
+        "regexp": 157,
+        "full": 1448
       },
       "original_attributes": {
         "cn": 1129,
+        "!cn": 67,
         "ads": 300,
-        "telemetry": 93,
-        "!cn": 67
+        "telemetry": 93
       },
       "local_group": null,
       "coverage": null,
@@ -36156,9 +36156,9 @@
       "local_group": null,
       "coverage": {
         "status": "partial",
-        "covered": 8516,
+        "covered": 8513,
         "total": 8600,
-        "routed": 8443,
+        "routed": 8440,
         "blocker_only": 73
       },
       "official_evidence": [],
@@ -37187,8 +37187,8 @@
         "gigabyte"
       ],
       "original_match_types": {
-        "full": 3,
-        "domain": 4
+        "domain": 4,
+        "full": 3
       },
       "original_attributes": {
         "cn": 2
@@ -37998,9 +37998,9 @@
         "full": 3
       },
       "original_attributes": {
-        "cn": 1,
         "ads": 1,
-        "telemetry": 1
+        "telemetry": 1,
+        "cn": 1
       },
       "local_group": "GOG",
       "coverage": null,
@@ -38168,10 +38168,10 @@
         "regexp": 2
       },
       "original_attributes": {
-        "cn": 126,
         "ads": 55,
-        "!cn": 7,
-        "telemetry": 5
+        "cn": 126,
+        "telemetry": 5,
+        "!cn": 7
       },
       "local_group": "GOOGLE",
       "coverage": null,
@@ -38180,7 +38180,8 @@
         "https://github.com/v2fly/domain-list-community/blob/fbb87d2f0aae61a10d7c06287e97bf3ef120f701/data/youtube#L6",
         "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings",
         "https://support.google.com/a/answer/2589954?hl=en",
-        "https://support.google.com/work/android/answer/10513641?hl=en"
+        "https://support.google.com/work/android/answer/10513641?hl=en",
+        "https://www.google.com.hk/"
       ],
       "catalog_names": [
         "Google"
@@ -41111,8 +41112,8 @@
         "hotstar"
       ],
       "original_match_types": {
-        "domain": 5,
-        "regexp": 1
+        "regexp": 1,
+        "domain": 5
       },
       "original_attributes": {},
       "local_group": "Hotstar",
@@ -43556,8 +43557,8 @@
         "imperialcollege"
       ],
       "original_match_types": {
-        "full": 1,
-        "domain": 3
+        "domain": 3,
+        "full": 1
       },
       "original_attributes": {},
       "local_group": "Imperialcollege",
@@ -44975,8 +44976,8 @@
         "domain": 255
       },
       "original_attributes": {
-        "ads": 8,
         "!cn": 4,
+        "ads": 8,
         "telemetry": 1
       },
       "local_group": "JD",
@@ -45594,8 +45595,8 @@
         "jfrog"
       ],
       "original_match_types": {
-        "full": 1,
-        "domain": 3
+        "domain": 3,
+        "full": 1
       },
       "original_attributes": {},
       "local_group": "Jfrog",
@@ -46174,8 +46175,8 @@
         "juejin"
       ],
       "original_match_types": {
-        "full": 9,
-        "domain": 3
+        "domain": 3,
+        "full": 9
       },
       "original_attributes": {},
       "local_group": "juejin",
@@ -47160,8 +47161,8 @@
         "kinopoisk"
       ],
       "original_match_types": {
-        "domain": 3,
-        "full": 2
+        "full": 2,
+        "domain": 3
       },
       "original_attributes": {},
       "local_group": "Kinopoisk",
@@ -49390,8 +49391,8 @@
         "likee"
       ],
       "original_match_types": {
-        "domain": 12,
-        "full": 23
+        "full": 23,
+        "domain": 12
       },
       "original_attributes": {},
       "local_group": "Likee",
@@ -50737,8 +50738,8 @@
         "vk"
       ],
       "original_match_types": {
-        "full": 48,
-        "domain": 253
+        "domain": 253,
+        "full": 48
       },
       "original_attributes": {
         "ads": 70,
@@ -50815,8 +50816,8 @@
         "vk"
       ],
       "original_match_types": {
-        "full": 48,
-        "domain": 253
+        "domain": 253,
+        "full": 48
       },
       "original_attributes": {
         "ads": 70,
@@ -52389,8 +52390,8 @@
       },
       "original_attributes": {
         "cn": 189,
-        "telemetry": 17,
-        "ads": 7
+        "ads": 7,
+        "telemetry": 17
       },
       "local_group": "MICROSOFT",
       "coverage": null,
@@ -52493,8 +52494,8 @@
         "microsoft-pki"
       ],
       "original_match_types": {
-        "domain": 1,
-        "full": 5
+        "full": 5,
+        "domain": 1
       },
       "original_attributes": {},
       "local_group": "Microsoft PKI",
@@ -52583,9 +52584,9 @@
         "regexp": 1
       },
       "original_attributes": {
+        "cn": 1,
         "ads": 2,
-        "telemetry": 2,
-        "cn": 1
+        "telemetry": 2
       },
       "local_group": "miHoYo",
       "coverage": null,
@@ -52639,9 +52640,9 @@
         "regexp": 1
       },
       "original_attributes": {
+        "cn": 1,
         "ads": 1,
-        "telemetry": 1,
-        "cn": 1
+        "telemetry": 1
       },
       "local_group": null,
       "coverage": {
@@ -54037,12 +54038,12 @@
         "mozilla"
       ],
       "original_match_types": {
-        "domain": 70,
-        "full": 7
+        "full": 7,
+        "domain": 70
       },
       "original_attributes": {
-        "telemetry": 2,
-        "ads": 2
+        "ads": 2,
+        "telemetry": 2
       },
       "local_group": "MOZILLA",
       "coverage": null,
@@ -54182,9 +54183,9 @@
         "domain": 21
       },
       "original_attributes": {
-        "cn": 2,
         "ads": 2,
-        "telemetry": 2
+        "telemetry": 2,
+        "cn": 2
       },
       "local_group": null,
       "coverage": {
@@ -54516,8 +54517,8 @@
         "mvideo"
       ],
       "original_match_types": {
-        "full": 1,
-        "domain": 2
+        "domain": 2,
+        "full": 1
       },
       "original_attributes": {},
       "local_group": null,
@@ -55356,8 +55357,8 @@
       },
       "original_attributes": {
         "ads": 13,
-        "telemetry": 4,
-        "!cn": 1
+        "!cn": 1,
+        "telemetry": 4
       },
       "local_group": "NetEase",
       "coverage": null,
@@ -57906,8 +57907,8 @@
       ],
       "original_match_types": {
         "domain": 19,
-        "full": 1,
-        "regexp": 1
+        "regexp": 1,
+        "full": 1
       },
       "original_attributes": {
         "ads": 1
@@ -58005,8 +58006,8 @@
         "openai"
       ],
       "original_match_types": {
-        "domain": 17,
         "full": 12,
+        "domain": 17,
         "regexp": 1
       },
       "original_attributes": {
@@ -58153,8 +58154,8 @@
         "openrec"
       ],
       "original_match_types": {
-        "domain": 1,
-        "full": 1
+        "full": 1,
+        "domain": 1
       },
       "original_attributes": {},
       "local_group": "Openrec",
@@ -59516,8 +59517,8 @@
       ],
       "original_match_types": {
         "domain": 26,
-        "regexp": 1,
-        "full": 4
+        "full": 4,
+        "regexp": 1
       },
       "original_attributes": {},
       "local_group": null,
@@ -59570,8 +59571,8 @@
         "pchome"
       ],
       "original_match_types": {
-        "domain": 11,
-        "full": 2
+        "full": 2,
+        "domain": 11
       },
       "original_attributes": {},
       "local_group": "Pchome",
@@ -60069,8 +60070,8 @@
         "pikpak"
       ],
       "original_match_types": {
-        "full": 1,
-        "domain": 6
+        "domain": 6,
+        "full": 1
       },
       "original_attributes": {
         "ads": 1,
@@ -60352,8 +60353,8 @@
         "pingsx"
       ],
       "original_match_types": {
-        "full": 1,
-        "domain": 1
+        "domain": 1,
+        "full": 1
       },
       "original_attributes": {},
       "local_group": null,
@@ -61433,8 +61434,8 @@
         "primevideo"
       ],
       "original_match_types": {
-        "domain": 14,
-        "full": 10
+        "full": 10,
+        "domain": 14
       },
       "original_attributes": {
         "cn": 2
@@ -61938,8 +61939,8 @@
         "pubg"
       ],
       "original_match_types": {
-        "full": 1,
-        "domain": 3
+        "domain": 3,
+        "full": 1
       },
       "original_attributes": {},
       "local_group": "PUBG",
@@ -63028,8 +63029,8 @@
         "quora"
       ],
       "original_match_types": {
-        "domain": 5,
-        "full": 1
+        "full": 1,
+        "domain": 5
       },
       "original_attributes": {},
       "local_group": "Quora",
@@ -67086,8 +67087,8 @@
         "domain": 58
       },
       "original_attributes": {
-        "ads": 24,
         "!cn": 7,
+        "ads": 24,
         "telemetry": 6
       },
       "local_group": "Sina",
@@ -68867,8 +68868,8 @@
       ],
       "original_match_types": {
         "domain": 19,
-        "full": 1,
-        "regexp": 1
+        "regexp": 1,
+        "full": 1
       },
       "original_attributes": {
         "ads": 1
@@ -68966,8 +68967,8 @@
         "spotify"
       ],
       "original_match_types": {
-        "full": 10,
-        "domain": 18
+        "domain": 18,
+        "full": 10
       },
       "original_attributes": {
         "ads": 3
@@ -69436,8 +69437,8 @@
         "standardchartered"
       ],
       "original_match_types": {
-        "domain": 2,
-        "full": 2
+        "full": 2,
+        "domain": 2
       },
       "original_attributes": {},
       "local_group": "Standardchartered",
@@ -69764,8 +69765,8 @@
         "steam"
       ],
       "original_match_types": {
-        "domain": 42,
-        "full": 19
+        "full": 19,
+        "domain": 42
       },
       "original_attributes": {
         "cn": 17
@@ -69998,8 +69999,8 @@
         "straitsx"
       ],
       "original_match_types": {
-        "domain": 1,
-        "full": 2
+        "full": 2,
+        "domain": 1
       },
       "original_attributes": {},
       "local_group": "Straitsx",
@@ -71193,8 +71194,8 @@
         "zynga"
       ],
       "original_match_types": {
-        "full": 3,
-        "domain": 14
+        "domain": 14,
+        "full": 3
       },
       "original_attributes": {},
       "local_group": null,
@@ -71652,8 +71653,8 @@
         "teamviewer"
       ],
       "original_match_types": {
-        "full": 2,
-        "domain": 3
+        "domain": 3,
+        "full": 2
       },
       "original_attributes": {
         "cn": 1
@@ -72033,9 +72034,9 @@
         "full": 1
       },
       "original_attributes": {
+        "!cn": 73,
         "ads": 73,
-        "telemetry": 18,
-        "!cn": 73
+        "telemetry": 18
       },
       "local_group": "Tencent",
       "coverage": null,
@@ -73918,8 +73919,8 @@
         "tmdb"
       ],
       "original_match_types": {
-        "domain": 2,
-        "full": 2
+        "full": 2,
+        "domain": 2
       },
       "original_attributes": {},
       "local_group": "Tmdb",
@@ -75211,8 +75212,8 @@
         "twitch"
       ],
       "original_match_types": {
-        "full": 27,
-        "domain": 8
+        "domain": 8,
+        "full": 27
       },
       "original_attributes": {},
       "local_group": "Twitch",
@@ -77195,9 +77196,9 @@
         "viu"
       ],
       "original_match_types": {
+        "regexp": 1,
         "full": 4,
-        "domain": 2,
-        "regexp": 1
+        "domain": 2
       },
       "original_attributes": {},
       "local_group": null,
@@ -77347,8 +77348,8 @@
         "vk"
       ],
       "original_match_types": {
-        "domain": 43,
-        "full": 9
+        "full": 9,
+        "domain": 43
       },
       "original_attributes": {
         "ads": 15,
@@ -80694,8 +80695,8 @@
       },
       "original_attributes": {
         "ads": 21,
-        "telemetry": 8,
-        "!cn": 2
+        "!cn": 2,
+        "telemetry": 8
       },
       "local_group": "Xiaomi",
       "coverage": null,
@@ -81981,8 +81982,8 @@
         "full": 1
       },
       "original_attributes": {
-        "cn": 1,
-        "ads": 1
+        "ads": 1,
+        "cn": 1
       },
       "local_group": "YouTube",
       "coverage": null,

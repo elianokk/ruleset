@@ -38,6 +38,15 @@
       "+.lazada.com": "Lazada"
     },
     "withdrawals": {
+      "+.in.th": {
+        "action": "retire",
+        "reason": "THNIC offers .in.th to independent registrants. The fastoo entry at cn-additional-list.txt:18302 (SHA-256 9c0437e964893357b324544ad894236dff05e7257e5e2c5472dde49526d13e97) cannot establish a mainland route for all registrants.",
+        "evidence": [
+          "https://www.thnic.co.th/en/inth",
+          "https://publicsuffix.org/list/public_suffix_list.dat"
+        ],
+        "impact": "Remove only +.in.th from China. Independently justified children and existing stats.in.th blockers remain eligible."
+      },
       "+.900.la": {
         "previous_v2fly": "de0da556efcedcde5a4f8e8499207418de689981",
         "reason": "V2Fly withdrew this geolocation-cn suffix. No independent mainland route remains. https://github.com/v2fly/domain-list-community/commit/6ae6cfa36920fc2b5f0e63164157b6abb53e6e98"
@@ -702,6 +711,293 @@
           "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
         ],
         "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jchat.io": {
+        "action": "retire",
+        "reason": "The Jiguang list at jiguang:8 labels jchat.io. The current site, terms and privacy policy identify EDN Technology Company Limited (Vietnam, 3801058649) as the service operator. No independent mainland scope was found for this source suffix.",
+        "evidence": [
+          "https://jchat.io/en",
+          "https://jchat.io/dieu-khoan-su-dung",
+          "https://jchat.io/chinh-sach-quyen-rieng-tu",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/jiguang#L8"
+        ],
+        "impact": "Withdraw only the jiguang-sourced +.jchat.io rule in China. Preserve exact rules, narrower child hosts and independent sources. No new region or blocker is assigned."
+      },
+      "+.mps.live": {
+        "action": "retire",
+        "reason": "Tencent Cloud links to the exact hostname mps.live as its international MPS demo. A fastoo entry (cn-additional-list.txt:24553) does not establish mainland routing for every subdomain.",
+        "evidence": [
+          "https://www.tencentcloud.com/products/mps"
+        ],
+        "impact": "Remove the blanket mainland suffix in China. Keep the exact demo endpoint in Tencent Cloud Intl and Tencent. No customer domain is added."
+      },
+      "+.staticfile.org": {
+        "action": "retire",
+        "reason": "Staticfile announces the .org domain is no longer maintained and requests migration to staticfile.net. Retire the old service suffix from staticfile:2 and its inherited routes. This is not a finding of DNS failure.",
+        "evidence": [
+          "https://staticfile.org/",
+          "https://www.staticfile.org/",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/staticfile#L2"
+        ],
+        "impact": "Remove +.staticfile.org from China. Keep staticfile.net, independent hosts and all blocks. Do not restore the old suffix via the supplementary list."
+      },
+      "+.joybuy.com": {
+        "action": "retire",
+        "reason": "JD identifies Joybuy as its European retail platform. Its country selector is for European markets. Neither jd:212 nor cn-additional-list.txt:19954 supports a blanket mainland route.",
+        "evidence": [
+          "https://www.joybuy.com/country-selection",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/jd#L212"
+        ],
+        "impact": "Remove +.joybuy.com from China. Retain the JD suffix and use its international Quantumult X policy. Keep joybuy.cn and joybuy.es unchanged."
+      },
+      "+.voovmeeting.com": {
+        "action": "retire",
+        "reason": "Tencent identifies VooV Meeting as its international meeting product. The reviewed international endpoint in normal-services.json conflicts with the blanket mainland route from cn-additional-list.txt:37284.",
+        "evidence": [
+          "https://mps.live/",
+          "https://voovmeeting.com/"
+        ],
+        "impact": "Remove +.voovmeeting.com from China. Keep the reviewed exact Tencent endpoint and its proxy action. Preserve meeting.qq.com."
+      },
+      "+.wesingapp.com": {
+        "action": "retire",
+        "reason": "The WeSing app publisher identifies this website for its international karaoke product. The reviewed international endpoint in normal-services.json conflicts with the blanket mainland route from cn-additional-list.txt:38192.",
+        "evidence": [
+          "https://play.google.com/store/apps/details?hl=en&id=com.tencent.wesing",
+          "https://www.wesingapp.com/"
+        ],
+        "impact": "Remove +.wesingapp.com from China. Keep the reviewed exact Tencent and Tencent Music endpoints and their proxy actions. No change to mainland karaoke domains."
+      },
+      "+.ivolces.cn": {
+        "action": "retire",
+        "reason": "火山引擎 TOS 官方资料只确认部分端点的大陆地域。ivolces.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docs.volcengine.com/docs/torch-object-storage/regions-and-endpoints?lang=zh",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/volcengine#L77",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L18890"
+        ],
+        "impact": "China 撤销 +.ivolces.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ivolces.com": {
+        "action": "retire",
+        "reason": "火山引擎 TOS 官方资料只确认部分端点的大陆地域。ivolces.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docs.volcengine.com/docs/torch-object-storage/regions-and-endpoints?lang=zh",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/volcengine#L78",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L18891"
+        ],
+        "impact": "China 撤销 +.ivolces.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.volces.cn": {
+        "action": "retire",
+        "reason": "火山引擎 TOS 官方资料只确认部分端点的大陆地域。volces.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docs.volcengine.com/docs/torch-object-storage/regions-and-endpoints?lang=zh",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/volcengine#L184",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L37200"
+        ],
+        "impact": "China 撤销 +.volces.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.volces.com": {
+        "action": "retire",
+        "reason": "火山引擎 TOS 官方资料只确认部分端点的大陆地域。volces.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docs.volcengine.com/docs/torch-object-storage/regions-and-endpoints?lang=zh",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/volcengine#L185",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L37201"
+        ],
+        "impact": "China 撤销 +.volces.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.126.net": {
+        "action": "retire",
+        "reason": "网易 NOS 官方资料只确认部分端点的大陆地域。126.net 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://repo.maven.apache.org/maven2/com/netease/cloud/nos-sdk-java-publiccloud/1.3.1/nos-sdk-java-publiccloud-1.3.1-sources.jar",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/netease#L3",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L326"
+        ],
+        "impact": "China 撤销 +.126.net 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.netease.com": {
+        "action": "retire",
+        "reason": "网易 NOS 官方资料只确认部分端点的大陆地域。netease.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://repo.maven.apache.org/maven2/com/netease/cloud/nos-sdk-java-publiccloud/1.3.1/nos-sdk-java-publiccloud-1.3.1-sources.jar",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/netease#L26",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L25368"
+        ],
+        "impact": "China 撤销 +.netease.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ksyuncs.com": {
+        "action": "retire",
+        "reason": "金山云 KS3 官方资料只确认部分端点的大陆地域。ksyuncs.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docs.ksyun.com/documents/6761",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L21200"
+        ],
+        "impact": "China 撤销 +.ksyuncs.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.qiniuapi.com": {
+        "action": "retire",
+        "reason": "七牛 Kodo 官方资料只确认部分端点的大陆地域。qiniuapi.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://developer.qiniu.com/products/kodo/2-region-endpoint-fq",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L28231"
+        ],
+        "impact": "China 撤销 +.qiniuapi.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.qiniucloud.net": {
+        "action": "retire",
+        "reason": "七牛 Kodo 官方资料只确认部分端点的大陆地域。qiniucloud.net 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://developer.qiniu.com/products/kodo/2-region-endpoint-fq",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L28236"
+        ],
+        "impact": "China 撤销 +.qiniucloud.net 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.qiniucs.com": {
+        "action": "retire",
+        "reason": "七牛 Kodo 官方资料只确认部分端点的大陆地域。qiniucs.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://developer.qiniu.com/products/kodo/2-region-endpoint-fq",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L28237"
+        ],
+        "impact": "China 撤销 +.qiniucs.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.qiniuio.com": {
+        "action": "retire",
+        "reason": "七牛 Kodo 官方资料只确认部分端点的大陆地域。qiniuio.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://developer.qiniu.com/products/kodo/2-region-endpoint-fq",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L28247"
+        ],
+        "impact": "China 撤销 +.qiniuio.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.qiniup.com": {
+        "action": "retire",
+        "reason": "七牛 Kodo 官方资料只确认部分端点的大陆地域。qiniup.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://developer.qiniu.com/products/kodo/2-region-endpoint-fq",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/qiniu#L8",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L28251"
+        ],
+        "impact": "China 撤销 +.qiniup.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ucloud.cn": {
+        "action": "retire",
+        "reason": "UCloud US3 官方资料只确认部分端点的大陆地域。ucloud.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docs.ucloud.cn/ufile/introduction/region",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/ucloud#L20",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L36079"
+        ],
+        "impact": "China 撤销 +.ucloud.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ufileos.com": {
+        "action": "retire",
+        "reason": "UCloud US3 官方资料只确认部分端点的大陆地域。ufileos.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docs.ucloud.cn/ufile/introduction/region",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/ucloud#L41",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L36167"
+        ],
+        "impact": "China 撤销 +.ufileos.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.qingstor.com": {
+        "action": "retire",
+        "reason": "青云 QingStor 官方资料只确认部分端点的大陆地域。qingstor.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docsv4.qingcloud.com/user_guide/storage/object_storage/intro/product/#_endpoint",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/qingcloud#L4",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L28193"
+        ],
+        "impact": "China 撤销 +.qingstor.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.qsstor.com": {
+        "action": "retire",
+        "reason": "青云 QingStor 官方资料只确认部分端点的大陆地域。qsstor.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docsv4.qingcloud.com/user_guide/storage/object_storage/intro/product/#_endpoint",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L28593"
+        ],
+        "impact": "China 撤销 +.qsstor.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ctyun.cn": {
+        "action": "retire",
+        "reason": "天翼云 官方资料只确认部分端点的大陆地域。ctyun.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://www.ctyun.cn/document/10026735/11093379",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/ctyun#L42",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L9253"
+        ],
+        "impact": "China 撤销 +.ctyun.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ctyunapi.cn": {
+        "action": "retire",
+        "reason": "天翼云 官方资料只确认部分端点的大陆地域。ctyunapi.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://www.ctyun.cn/document/10026735/11093379",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L9256"
+        ],
+        "impact": "China 撤销 +.ctyunapi.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ctyunxs.cn": {
+        "action": "retire",
+        "reason": "天翼云 官方资料只确认部分端点的大陆地域。ctyunxs.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://www.ctyun.cn/document/10026735/11093379",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/ctyun#L52",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L9268"
+        ],
+        "impact": "China 撤销 +.ctyunxs.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ctyunzos.cn": {
+        "action": "retire",
+        "reason": "天翼云 官方资料只确认部分端点的大陆地域。ctyunzos.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://www.ctyun.cn/document/10026735/11093379",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/ctyun#L53",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L9269"
+        ],
+        "impact": "China 撤销 +.ctyunzos.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.cmecloud.cn": {
+        "action": "retire",
+        "reason": "移动云 官方资料只确认部分端点的大陆地域。cmecloud.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://ecloud.10086.cn/op-help-center/doc/article/48082",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/chinamobile#L45",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L8312"
+        ],
+        "impact": "China 撤销 +.cmecloud.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.cucloud.cn": {
+        "action": "retire",
+        "reason": "联通云 官方资料只确认部分端点的大陆地域。cucloud.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://support.cucloud.cn/document/127/572/133.html?arcid=2361&id=133",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L9292"
+        ],
+        "impact": "China 撤销 +.cucloud.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.inspurcloudoss.com": {
+        "action": "retire",
+        "reason": "浪潮云 官方资料只确认部分端点的大陆地域。inspurcloudoss.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://console1.cloud.inspur.com/document/oss/5-API/5.2-api-http-headers.html",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L18486"
+        ],
+        "impact": "China 撤销 +.inspurcloudoss.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.upyun.com": {
+        "action": "retire",
+        "reason": "又拍云 REST 域名按网络线路选择，S3 不支持指定地域。排除不能证明地域的共享入口。",
+        "evidence": [
+          "https://help.upyun.com/knowledge-base/rest_api/",
+          "https://help.upyun.com/knowledge-base/s3-api/",
+          "https://www.upyun.com/"
+        ],
+        "impact": "China 取消整域直连，保留官网、控制台等精确业务和 upai 品牌。"
       }
     },
     "evidence": [
@@ -722,6 +1018,15 @@
       "+.lazada.com": "Lazada"
     },
     "withdrawals": {
+      "+.in.th": {
+        "action": "retire",
+        "reason": "THNIC offers .in.th to independent registrants. The fastoo entry at cn-additional-list.txt:18302 (SHA-256 9c0437e964893357b324544ad894236dff05e7257e5e2c5472dde49526d13e97) cannot establish a mainland route for all registrants.",
+        "evidence": [
+          "https://www.thnic.co.th/en/inth",
+          "https://publicsuffix.org/list/public_suffix_list.dat"
+        ],
+        "impact": "Remove only +.in.th from China-Native. Independently justified children and existing stats.in.th blockers remain eligible."
+      },
       "+.900.la": {
         "previous_v2fly": "de0da556efcedcde5a4f8e8499207418de689981",
         "reason": "V2Fly withdrew this geolocation-cn suffix. No independent mainland route remains. https://github.com/v2fly/domain-list-community/commit/6ae6cfa36920fc2b5f0e63164157b6abb53e6e98"
@@ -1386,6 +1691,293 @@
           "https://security-jsrc.s3.cn-north-1.jdcloud-oss.com/JSRC-V9.1.pdf"
         ],
         "impact": "JD retail and China-Native no longer match the shared JD Cloud parent suffixes. A future JD Cloud endpoint must be added as an exact or narrowly scoped reviewed host with region evidence."
+      },
+      "+.jchat.io": {
+        "action": "retire",
+        "reason": "The Jiguang list at jiguang:8 labels jchat.io. The current site, terms and privacy policy identify EDN Technology Company Limited (Vietnam, 3801058649) as the service operator. No independent mainland scope was found for this source suffix.",
+        "evidence": [
+          "https://jchat.io/en",
+          "https://jchat.io/dieu-khoan-su-dung",
+          "https://jchat.io/chinh-sach-quyen-rieng-tu",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/jiguang#L8"
+        ],
+        "impact": "Withdraw only the jiguang-sourced +.jchat.io rule in China-Native. Preserve exact rules, narrower child hosts and independent sources. No new region or blocker is assigned."
+      },
+      "+.mps.live": {
+        "action": "retire",
+        "reason": "Tencent Cloud links to the exact hostname mps.live as its international MPS demo. A fastoo entry (cn-additional-list.txt:24553) does not establish mainland routing for every subdomain.",
+        "evidence": [
+          "https://www.tencentcloud.com/products/mps"
+        ],
+        "impact": "Remove the blanket mainland suffix in China-Native. Keep the exact demo endpoint in Tencent Cloud Intl and Tencent. No customer domain is added."
+      },
+      "+.staticfile.org": {
+        "action": "retire",
+        "reason": "Staticfile announces the .org domain is no longer maintained and requests migration to staticfile.net. Retire the old service suffix from staticfile:2 and its inherited routes. This is not a finding of DNS failure.",
+        "evidence": [
+          "https://staticfile.org/",
+          "https://www.staticfile.org/",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/staticfile#L2"
+        ],
+        "impact": "Remove +.staticfile.org from China-Native. Keep staticfile.net, independent hosts and all blocks. Do not restore the old suffix via the supplementary list."
+      },
+      "+.joybuy.com": {
+        "action": "retire",
+        "reason": "JD identifies Joybuy as its European retail platform. Its country selector is for European markets. Neither jd:212 nor cn-additional-list.txt:19954 supports a blanket mainland route.",
+        "evidence": [
+          "https://www.joybuy.com/country-selection",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/jd#L212"
+        ],
+        "impact": "Remove +.joybuy.com from China-Native. Retain the JD suffix and use its international Quantumult X policy. Keep joybuy.cn and joybuy.es unchanged."
+      },
+      "+.voovmeeting.com": {
+        "action": "retire",
+        "reason": "Tencent identifies VooV Meeting as its international meeting product. The reviewed international endpoint in normal-services.json conflicts with the blanket mainland route from cn-additional-list.txt:37284.",
+        "evidence": [
+          "https://mps.live/",
+          "https://voovmeeting.com/"
+        ],
+        "impact": "Remove +.voovmeeting.com from China-Native. Keep the reviewed exact Tencent endpoint and its proxy action. Preserve meeting.qq.com."
+      },
+      "+.wesingapp.com": {
+        "action": "retire",
+        "reason": "The WeSing app publisher identifies this website for its international karaoke product. The reviewed international endpoint in normal-services.json conflicts with the blanket mainland route from cn-additional-list.txt:38192.",
+        "evidence": [
+          "https://play.google.com/store/apps/details?hl=en&id=com.tencent.wesing",
+          "https://www.wesingapp.com/"
+        ],
+        "impact": "Remove +.wesingapp.com from China-Native. Keep the reviewed exact Tencent and Tencent Music endpoints and their proxy actions. No change to mainland karaoke domains."
+      },
+      "+.ivolces.cn": {
+        "action": "retire",
+        "reason": "火山引擎 TOS 官方资料只确认部分端点的大陆地域。ivolces.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docs.volcengine.com/docs/torch-object-storage/regions-and-endpoints?lang=zh",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/volcengine#L77",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L18890"
+        ],
+        "impact": "China-Native 撤销 +.ivolces.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ivolces.com": {
+        "action": "retire",
+        "reason": "火山引擎 TOS 官方资料只确认部分端点的大陆地域。ivolces.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docs.volcengine.com/docs/torch-object-storage/regions-and-endpoints?lang=zh",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/volcengine#L78",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L18891"
+        ],
+        "impact": "China-Native 撤销 +.ivolces.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.volces.cn": {
+        "action": "retire",
+        "reason": "火山引擎 TOS 官方资料只确认部分端点的大陆地域。volces.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docs.volcengine.com/docs/torch-object-storage/regions-and-endpoints?lang=zh",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/volcengine#L184",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L37200"
+        ],
+        "impact": "China-Native 撤销 +.volces.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.volces.com": {
+        "action": "retire",
+        "reason": "火山引擎 TOS 官方资料只确认部分端点的大陆地域。volces.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docs.volcengine.com/docs/torch-object-storage/regions-and-endpoints?lang=zh",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/volcengine#L185",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L37201"
+        ],
+        "impact": "China-Native 撤销 +.volces.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.126.net": {
+        "action": "retire",
+        "reason": "网易 NOS 官方资料只确认部分端点的大陆地域。126.net 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://repo.maven.apache.org/maven2/com/netease/cloud/nos-sdk-java-publiccloud/1.3.1/nos-sdk-java-publiccloud-1.3.1-sources.jar",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/netease#L3",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L326"
+        ],
+        "impact": "China-Native 撤销 +.126.net 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.netease.com": {
+        "action": "retire",
+        "reason": "网易 NOS 官方资料只确认部分端点的大陆地域。netease.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://repo.maven.apache.org/maven2/com/netease/cloud/nos-sdk-java-publiccloud/1.3.1/nos-sdk-java-publiccloud-1.3.1-sources.jar",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/netease#L26",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L25368"
+        ],
+        "impact": "China-Native 撤销 +.netease.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ksyuncs.com": {
+        "action": "retire",
+        "reason": "金山云 KS3 官方资料只确认部分端点的大陆地域。ksyuncs.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docs.ksyun.com/documents/6761",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L21200"
+        ],
+        "impact": "China-Native 撤销 +.ksyuncs.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.qiniuapi.com": {
+        "action": "retire",
+        "reason": "七牛 Kodo 官方资料只确认部分端点的大陆地域。qiniuapi.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://developer.qiniu.com/products/kodo/2-region-endpoint-fq",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L28231"
+        ],
+        "impact": "China-Native 撤销 +.qiniuapi.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.qiniucloud.net": {
+        "action": "retire",
+        "reason": "七牛 Kodo 官方资料只确认部分端点的大陆地域。qiniucloud.net 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://developer.qiniu.com/products/kodo/2-region-endpoint-fq",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L28236"
+        ],
+        "impact": "China-Native 撤销 +.qiniucloud.net 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.qiniucs.com": {
+        "action": "retire",
+        "reason": "七牛 Kodo 官方资料只确认部分端点的大陆地域。qiniucs.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://developer.qiniu.com/products/kodo/2-region-endpoint-fq",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L28237"
+        ],
+        "impact": "China-Native 撤销 +.qiniucs.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.qiniuio.com": {
+        "action": "retire",
+        "reason": "七牛 Kodo 官方资料只确认部分端点的大陆地域。qiniuio.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://developer.qiniu.com/products/kodo/2-region-endpoint-fq",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L28247"
+        ],
+        "impact": "China-Native 撤销 +.qiniuio.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.qiniup.com": {
+        "action": "retire",
+        "reason": "七牛 Kodo 官方资料只确认部分端点的大陆地域。qiniup.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://developer.qiniu.com/products/kodo/2-region-endpoint-fq",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/qiniu#L8",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L28251"
+        ],
+        "impact": "China-Native 撤销 +.qiniup.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ucloud.cn": {
+        "action": "retire",
+        "reason": "UCloud US3 官方资料只确认部分端点的大陆地域。ucloud.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docs.ucloud.cn/ufile/introduction/region",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/ucloud#L20",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L36079"
+        ],
+        "impact": "China-Native 撤销 +.ucloud.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ufileos.com": {
+        "action": "retire",
+        "reason": "UCloud US3 官方资料只确认部分端点的大陆地域。ufileos.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docs.ucloud.cn/ufile/introduction/region",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/ucloud#L41",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L36167"
+        ],
+        "impact": "China-Native 撤销 +.ufileos.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.qingstor.com": {
+        "action": "retire",
+        "reason": "青云 QingStor 官方资料只确认部分端点的大陆地域。qingstor.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docsv4.qingcloud.com/user_guide/storage/object_storage/intro/product/#_endpoint",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/qingcloud#L4",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L28193"
+        ],
+        "impact": "China-Native 撤销 +.qingstor.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.qsstor.com": {
+        "action": "retire",
+        "reason": "青云 QingStor 官方资料只确认部分端点的大陆地域。qsstor.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://docsv4.qingcloud.com/user_guide/storage/object_storage/intro/product/#_endpoint",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L28593"
+        ],
+        "impact": "China-Native 撤销 +.qsstor.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ctyun.cn": {
+        "action": "retire",
+        "reason": "天翼云 官方资料只确认部分端点的大陆地域。ctyun.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://www.ctyun.cn/document/10026735/11093379",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/ctyun#L42",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L9253"
+        ],
+        "impact": "China-Native 撤销 +.ctyun.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ctyunapi.cn": {
+        "action": "retire",
+        "reason": "天翼云 官方资料只确认部分端点的大陆地域。ctyunapi.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://www.ctyun.cn/document/10026735/11093379",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L9256"
+        ],
+        "impact": "China-Native 撤销 +.ctyunapi.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ctyunxs.cn": {
+        "action": "retire",
+        "reason": "天翼云 官方资料只确认部分端点的大陆地域。ctyunxs.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://www.ctyun.cn/document/10026735/11093379",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/ctyun#L52",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L9268"
+        ],
+        "impact": "China-Native 撤销 +.ctyunxs.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.ctyunzos.cn": {
+        "action": "retire",
+        "reason": "天翼云 官方资料只确认部分端点的大陆地域。ctyunzos.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://www.ctyun.cn/document/10026735/11093379",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/ctyun#L53",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L9269"
+        ],
+        "impact": "China-Native 撤销 +.ctyunzos.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.cmecloud.cn": {
+        "action": "retire",
+        "reason": "移动云 官方资料只确认部分端点的大陆地域。cmecloud.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://ecloud.10086.cn/op-help-center/doc/article/48082",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/chinamobile#L45",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L8312"
+        ],
+        "impact": "China-Native 撤销 +.cmecloud.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.cucloud.cn": {
+        "action": "retire",
+        "reason": "联通云 官方资料只确认部分端点的大陆地域。cucloud.cn 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://support.cucloud.cn/document/127/572/133.html?arcid=2361&id=133",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L9292"
+        ],
+        "impact": "China-Native 撤销 +.cucloud.cn 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.inspurcloudoss.com": {
+        "action": "retire",
+        "reason": "浪潮云 官方资料只确认部分端点的大陆地域。inspurcloudoss.com 整域会把其他租户、地域或未分区入口一起直连。",
+        "evidence": [
+          "https://console1.cloud.inspur.com/document/oss/5-API/5.2-api-http-headers.html",
+          "https://github.com/elianokk/ruleset/blob/77226afd8e7e5af53ab84cb18b8da1634bb65590/.ruleset/cache/cn-additional-list.txt#L18486"
+        ],
+        "impact": "China-Native 撤销 +.inspurcloudoss.com 整域，保留 mainland-storage.json 明列的大陆端点和独立业务记录。品牌订阅和子域拦截独立判断。"
+      },
+      "+.upyun.com": {
+        "action": "retire",
+        "reason": "又拍云 REST 域名按网络线路选择，S3 不支持指定地域。排除不能证明地域的共享入口。",
+        "evidence": [
+          "https://help.upyun.com/knowledge-base/rest_api/",
+          "https://help.upyun.com/knowledge-base/s3-api/",
+          "https://www.upyun.com/"
+        ],
+        "impact": "China-Native 取消整域直连，保留官网、控制台等精确业务和 upai 品牌。"
       }
     },
     "evidence": [
@@ -2889,5 +3481,67 @@
         "impact": "WeChat keeps exact product hosts while Ads and HTTPDNS remain independent blocker subscriptions."
       }
     }
+  },
+  "jiguang": {
+    "reason": "Limit Jiguang coverage to domains with a current Jiguang service basis.",
+    "withdrawals": {
+      "+.jchat.io": {
+        "action": "retire",
+        "reason": "The Jiguang list at jiguang:8 labels jchat.io. The current site, terms and privacy policy identify EDN Technology Company Limited (Vietnam, 3801058649) as the service operator. No independent mainland scope was found for this source suffix.",
+        "evidence": [
+          "https://jchat.io/en",
+          "https://jchat.io/dieu-khoan-su-dung",
+          "https://jchat.io/chinh-sach-quyen-rieng-tu",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/jiguang#L8"
+        ],
+        "impact": "Withdraw only the jiguang-sourced +.jchat.io rule in jiguang. Preserve exact rules, narrower child hosts and independent sources. No new region or blocker is assigned."
+      }
+    }
+  },
+  "qiniu": {
+    "withdrawals": {
+      "+.staticfile.org": {
+        "action": "retire",
+        "reason": "Staticfile announces the .org domain is no longer maintained and requests migration to staticfile.net. Retire the old service suffix from staticfile:2 and its inherited routes. This is not a finding of DNS failure.",
+        "evidence": [
+          "https://staticfile.org/",
+          "https://www.staticfile.org/",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/staticfile#L2"
+        ],
+        "impact": "Remove +.staticfile.org from qiniu. Keep staticfile.net, independent hosts and all blocks. Do not restore the old suffix via the supplementary list."
+      }
+    },
+    "reason": "Withdraw only the reviewed source suffix. Retain independently supported services."
+  },
+  "staticfile": {
+    "withdrawals": {
+      "+.staticfile.org": {
+        "action": "retire",
+        "reason": "Staticfile announces the .org domain is no longer maintained and requests migration to staticfile.net. Retire the old service suffix from staticfile:2 and its inherited routes. This is not a finding of DNS failure.",
+        "evidence": [
+          "https://staticfile.org/",
+          "https://www.staticfile.org/",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/staticfile#L2"
+        ],
+        "impact": "Remove +.staticfile.org from staticfile. Keep staticfile.net, independent hosts and all blocks. Do not restore the old suffix via the supplementary list."
+      }
+    },
+    "reason": "Withdraw only the reviewed source suffix. Retain independently supported services."
+  },
+  "chaoxing": {
+    "withdrawals": {
+      "+.xuexi365.net": {
+        "action": "retire",
+        "reason": "The apex and www landing page identify the sports service Kuailong, including schedules and live channels. The education site references xuexi365.com, a different namespace. The broad brand assertion from chaoxing:29 captures the unrelated service.",
+        "evidence": [
+          "https://xuexi365.net/",
+          "https://www.xuexi365.net/",
+          "https://www.superlib.com/",
+          "https://github.com/v2fly/domain-list-community/blob/e94a158378ed32c15e3870bdee757fbfb4f4a62b/data/chaoxing#L29"
+        ],
+        "impact": "Remove +.xuexi365.net from chaoxing. Withdraw the Chaoxing brand suffix only. Keep the independent regional scope (cn-additional-list.txt:40979), xuexi365.com and xuexi365.com.cn. No finding of transfer or retirement."
+      }
+    },
+    "reason": "Withdraw only the reviewed source suffix. Retain independently supported services."
   }
 }

@@ -91,6 +91,9 @@ VERIFIED = {
     # ``openai``; official evidence makes that a false positive here.
     'openapi.sheincorp.com': ('external-approved', {'SHEIN', 'E-commerce'}),
     'openapi.sheincorp.cn': ('external-approved', {'SHEIN', 'E-commerce'}),
+    'openapi.alipaydev.com': ('verified-service', {'Alipay', 'Alibaba'}),
+    # The bank's domestic portal links to the commemorative coin reservation form.
+    'apply.95559.com.cn': ('reviewed-service', {'Bank of Communications', 'China-Native', 'China'}),
 }
 
 
@@ -98,7 +101,9 @@ def verified_use(name, kind, host, source):
     if host not in VERIFIED:
         return False
     origin, names = VERIFIED[host]
-    expected = 'exact' if host in {'lazer.ppy.sh', 'openapi.sheincorp.com', 'openapi.sheincorp.cn'} else 'suffix'
+    exact = {'lazer.ppy.sh', 'openapi.sheincorp.com', 'openapi.sheincorp.cn',
+             'openapi.alipaydev.com', 'apply.95559.com.cn'}
+    expected = 'exact' if host in exact else 'suffix'
     return kind == expected and name in names and source == origin
 
 

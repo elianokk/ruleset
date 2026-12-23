@@ -42,8 +42,8 @@ def load(path=None):
                 network = ipaddress.ip_network(value, strict=True)
             except ValueError as exc:
                 raise ValueError(f'{ident}: CIDR must be canonical') from exc
-            if action == 'approve' and (not network.is_global or not network.network_address.is_global
-                                        or not network.broadcast_address.is_global or network.prefixlen == 0):
+            from ip_rules import public_destination
+            if action == 'approve' and not public_destination(network):
                 raise ValueError(f'{ident}: only public, bounded destination CIDRs may be approved')
             row['value'] = network.with_prefixlen
         elif match == 'asn' and value.isdecimal() and int(value) > 0:

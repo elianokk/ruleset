@@ -2,6 +2,7 @@ from __future__ import annotations
 import ipaddress
 import json, re, sys, hashlib
 from pathlib import Path
+from pcdn import excluded_route
 from build import ROOT, STATE, CLIENTS, OUTPUT_MERGES, MERGE_CATEGORIES, MERGED_SOURCE_TO_OUTPUT, compact, safe_name, ancestors, digest_rules, FORMAT_VERSION, valid_host, retired_domains, snapshot_domains
 
 
@@ -27,19 +28,36 @@ def verify_ip_family_order(values, label):
 
 
 def verify_business_order(policies):
-    def suffix_rules(name):
-        return [tuple(line.split(',')[1:]) for line in lines(ROOT / 'Quantumult-X' / (name + '.list'))
-                if line.startswith('host-suffix,')]
+    from business_allow import exclude_from_blocking
+    from pcdn import Rules
 
-    def first_match(host, rules):
-        return next((policy for suffix, policy in rules if host == suffix or host.endswith('.' + suffix)), None)
+    folder = ROOT / 'Quantumult-X'
+    kinds = {'host': 'DOMAIN', 'host-suffix': 'DOMAIN-SUFFIX',
+             'host-keyword': 'DOMAIN-KEYWORD', 'host-wildcard': 'DOMAIN-WILDCARD'}
+    ads = []
+    for line in lines(folder / 'Ads.list'):
+        kind, value, action = line.split(',')
+        if kind not in kinds or action != 'reject':
+            fail(f'Unexpected Quantumult X Ads rule: {line}')
+        ads.append(f'{kinds[kind]},{value}')
+    # Check the full subtree, including children not covered by the three probes.
+    conflicts = exclude_from_blocking(Rules('\n'.join(ads)), set(policies), strict=True)
+    if conflicts:
+        fail(f'Quantumult X Ads blocks business traffic: {conflicts[0]}')
 
-    ads = suffix_rules('Ads')
-    enabled = suffix_rules('Business Allow') + ads
+    enabled = []
+    for line in lines(folder / 'Business Allow.list'):
+        kind, value, action = line.split(',')
+        if kind != 'host-suffix' or policies.get(value) != action:
+            fail(f'Unexpected Quantumult X business route: {line}')
+        enabled.append((value, action))
+    if len(enabled) != len(policies) or dict(enabled) != policies:
+        fail('Missing or duplicate Quantumult X business route')
     for domain in policies:
         for host in (domain, 'probe.' + domain, 'deep.probe.' + domain):
             expected = next(policies[d] for d in [host, *ancestors(host)] if d in policies)
-            if first_match(host, ads) != 'reject' or first_match(host, enabled) != expected:
+            actual = next(action for suffix, action in enabled if host == suffix or host.endswith('.' + suffix))
+            if actual != expected:
                 fail(f'Quantumult X business precedence failed for {host}')
 
 
@@ -55,7 +73,11 @@ def verify_direct(payload, national):
         fail('Foreign Direct inherited the national IP list')
     if set(china.get('ip_cidr', [])) != combined('ip_cidr'):
         fail('China IPs differ from China-Native + Foreign Direct')
-    domains = compact(combined('domain'), combined('domain_suffix'))
+    from service_policy import MAINLAND_OSS_SUFFIXES
+    exact, suffix = compact(combined('domain'), combined('domain_suffix'))
+    # Both aggregates keep reviewed child endpoints (e.g. a regional S3 endpoint).
+    anchors = MAINLAND_OSS_SUFFIXES.intersection(native.get('domain_suffix', []))
+    domains = exact, sorted(set(suffix) | anchors)
     if domains != (sorted(china.get('domain', [])), sorted(china.get('domain_suffix', []))):
         fail('China domains differ from China-Native + Foreign Direct')
 
@@ -83,10 +105,7 @@ def verify_output_merges(rows, expected, payload, blockers, business_domains, ma
             action = 'direct' if source in {'Tencent Hunyuan', 'Baidu Wenxin'} else 'proxy'
             for key, values in [('exact', exact), ('suffix', suffix)]:
                 for host in item[key] - dead:
-                    if any((group.declared_match(host, suffix=key == 'suffix') or
-                             (key == 'suffix' and host in group.values['DOMAIN'])) and not (
-                            label == 'Ads' and business_domains.intersection([host, *ancestors(host)]))
-                           for label, group in blockers.items()):
+                    if excluded_route(blockers.values(), key, host):
                         continue
                     if not _current_covers(key, host, group):
                         fail(f'{source}: {category} scope mismatch for {host}')
@@ -110,18 +129,25 @@ def verify_output_merges(rows, expected, payload, blockers, business_domains, ma
 
 
 def verify_client_inventory(build):
-    """Reject client files that are not declared by the current manifest."""
+    """Check the inventory and the actual final bytes, including text headers."""
+    from build import artifact_inventory_fingerprint, inventory_fingerprint
+    if inventory_fingerprint(build['rules']) != build.get('inventory_sha256'):
+        fail('inventory_sha256 mismatch: rule metadata differs from the build manifest')
+    artifacts = set()
     allowed = {client: {'README.md'} for client in CLIENTS}
     allowed['Quantumult-X'].add('订阅示例.conf')
     for row in build['rules']:
         for client, files in row.get('client_artifacts', {}).items():
             allowed.setdefault(client, set()).update(files)
+            artifacts.update(f'{client}/{filename}' for filename in files)
     for client in CLIENTS:
         folder = ROOT / client
         actual = {path.name for path in folder.iterdir() if path.is_file()}
         orphan = sorted(actual - allowed[client])
         if orphan:
             fail(f'{client}: orphan artifacts are not in build manifest: {orphan[:10]}')
+    if artifact_inventory_fingerprint(artifacts) != build.get('client_artifacts_sha256'):
+        fail('client_artifacts_sha256 mismatch: client files differ from the build manifest')
 
 
 def main():
@@ -151,7 +177,11 @@ def main():
     platform_rows = load_rows()
     verify_direct(payload, china_cidrs)
     next(r for r in platform_rows if r['name'] == 'China-Native')['ip_cidr'] = china_cidrs
-    category_counts = attach_platform_cidrs(platform_rows, platform_networks)
+    reviews = json.loads((STATE / 'registry/china-cidr-additions.json').read_bytes())
+    category_counts = attach_platform_cidrs(platform_rows, platform_networks, national_reviews=reviews['records'])
+    native = next(r for r in platform_rows if r['name'] == 'China-Native')
+    if native['reviewed_gaps'] != build['china_ip_source'].get('reviewed_gaps'):
+        fail('Reviewed mainland address additions differ from the audited gaps')
     if category_counts != build.get('category_ip_counts'): fail('Category IP aggregation report mismatch')
     published = merge_output_rows(platform_rows)
     wanted_names = {r['output_name'] for r in published if r['output_name'] not in empty or r.get('merged_from')}
@@ -181,6 +211,8 @@ def main():
     business_domains, business_metadata = load_business_allow()
     business_report=build.get('business_allow',{})
     if business_report.get('source_sha256') != business_metadata['source_sha256']: fail('Business exception snapshot mismatch')
+    if business_report.get('requires_allow_for_ads') is not False:
+        fail('Ads must work independently of Business Allow')
     business_built=expected.get(BUSINESS_ALLOW,{})
     qx_policies=business_built.get('qx_domain_policies',{})
     report_policies={domain:entry.get('policy') for domain,entry in business_report.get('routing_decisions',{}).items()}
@@ -198,14 +230,12 @@ def main():
         portable=source_obj['rules'][0]
         want_exact=set(portable.get('domain',[]));want_suffix=set(portable.get('domain_suffix',[]))
         want_ip=set(portable.get('ip_cidr',[]))
-        for group, blocker in blockers.items():
-            for values, suffix in ((want_exact, False), (want_suffix, True)):
-                for domain in values:
-                    if not blocker.declared_match(domain, suffix=suffix):
-                        continue
-                    if group == 'Ads' and business_domains.intersection([domain, *ancestors(domain)]):
-                        continue
-                    fail(f'{group} domain reappeared in {outname}: {domain}')
+        if outname in {'China-Native', 'China', 'Tencent'} and {'in.th', 'th'} & want_suffix:
+            fail(f'{outname} captures independent .in.th registrants')
+        for kind, values in (('exact', want_exact), ('suffix', want_suffix)):
+            for domain in values:
+                if excluded_route(blockers.values(), kind, domain):
+                    fail(f'Blocked {kind} reappeared in {outname}: {domain}')
         for client,ext in CLIENTS.items():
             path=ROOT/client/(safe+ext)
             if not path.is_file() or path.stat().st_size==0: fail(f'missing or empty artifact: {path.relative_to(ROOT)}')
@@ -304,9 +334,7 @@ def main():
     suffixes={x.split(',')[1] for x in rule_lines if x.startswith('host-suffix,')}
     exacts={x.split(',')[1] for x in rule_lines if x.startswith('host,')}
     foreign=set(build.get('foreign_direct_preserved', []))
-    blocked_sets=[json.loads((ROOT/'sing-box'/(name+'.json')).read_text('utf-8'))['rules'][0] for name in NAMES]
-    blocked_exact={d for b in blocked_sets for d in b.get('domain', [])}; blocked_suffix={d for b in blocked_sets for d in b.get('domain_suffix', [])}
-    blocked={d for d in domains if d in blocked_exact or any(a in blocked_suffix for a in [d,*ancestors(d)])}
+    blocked = {d for d in domains if excluded_route(blockers.values(), 'suffix', d)}
     missing={d for d in domains-held-foreign-blocked if d not in exacts and not any(a in suffixes for a in [d,*ancestors(d)])}
     if missing: fail(f'{len(missing)} source domains missing from China-Native; examples: {sorted(missing)[:10]}')
     icon=json.loads((ROOT/'icons'/'icons.json').read_text('utf-8'))
@@ -327,7 +355,7 @@ def main():
         verify_blocking(build, binary_cache, name)
     verify_geo(build)
     print(json.dumps({'generated_rulesets':len(build['rules']),'client_directories':len(CLIENTS),'text_artifacts_verified':True,
-                      'sing_box_json_verified':True,'China_Native_source_domains_present':len(domains-held-foreign-blocked), 'PCDN_source_domains_excluded':len(blocked),
+                      'sing_box_json_verified':True,'China_Native_source_domains_present':len(domains-held-foreign-blocked), 'blocked_source_domains_excluded':len(blocked),
                       'icons_verified':len(icon['icons']),'date':build['built_at_utc']},ensure_ascii=False))
 def verify_geo(build):
     from geo import inspect_geoip, inspect_mmdb
@@ -433,10 +461,12 @@ def verify_blocking(build, binary_cache, name):
     from blocking import filtered_path
     rules=load(filtered_path(name)); report=build['blocking'][name]
     if name == 'pcdn':
+        from business_allow import exclude_from_blocking, load as load_allow, protected_domains, verified_service_hosts
         source_rules = load(STATE / 'pcdn.txt')
-        if rules.values != source_rules.values:
-            fail('pcdn filtered source changed; PCDN rules must remain intact')
-        rules = source_rules
+        exemptions = exclude_from_blocking(source_rules, protected_domains(load_allow()[0]),
+                                           exact_hosts=verified_service_hosts())
+        if rules.values != source_rules.values or report['business_exemptions'] != exemptions:
+            fail('PCDN differs from source after verified service exclusions')
     if report != json.loads((STATE/(name.lower()+'-report.json')).read_text('utf-8')): fail(name+' report mismatch')
     row=next(r for r in build['rules'] if r['name']==name)
     obj=json.loads((ROOT/'sing-box'/(name+'.json')).read_text('utf-8'))

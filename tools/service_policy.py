@@ -1,17 +1,68 @@
 """Route products by purpose, independently of the parent company's scope."""
+import hashlib
 import json
 from ipaddress import ip_network
 from urllib.parse import urlparse
 
-from build import DIRECT_CATEGORIES, FUNCTIONAL_CATEGORIES, INTL_CATEGORIES, STATE, valid_host, safe_name
+from build import BUSINESS_CATALOG, DIRECT_CATEGORIES, FUNCTIONAL_CATEGORIES, INTL_CATEGORIES, STATE, valid_host, safe_name, under_domain_roots
 from classification_guard import _current_covers
 from additions import SHARED_CLOUD_ROOTS
+from business_allow import normal_services
 
 ALLOWED_CATEGORIES = INTL_CATEGORIES | FUNCTIONAL_CATEGORIES | {'China-Native', 'Standalone'}
 ALLOWED_SCOPES = {'service', 'shared', 'international', 'mainland'}
 
 REGISTRY = STATE / 'registry'
 ENDPOINTS = json.loads((REGISTRY / 'service-endpoints.json').read_text('utf-8'))
+NORMAL_SERVICES = normal_services()
+
+
+# Preserve the reviewed Google list in its original order. Verify the exact
+# dotted, LF-terminated source before using it for either build or verification.
+GOOGLE_SOURCE = next(b['regional_suffixes'] for b in BUSINESS_CATALOG['brands'] if b['name'] == 'Google')
+GOOGLE_REGIONS = tuple(GOOGLE_SOURCE['values'])
+
+
+def google_region_facts():
+    raw = ''.join(f'.{host}\n' for host in GOOGLE_REGIONS).encode('ascii')
+    if (GOOGLE_SOURCE['evidence_url'] != 'https://www.google.com/supported_domains'
+            or hashlib.sha256(raw).hexdigest() != GOOGLE_SOURCE['sha256']
+            or not GOOGLE_REGIONS or len(set(GOOGLE_REGIONS)) != len(GOOGLE_REGIONS)):
+        raise ValueError('Google: invalid reviewed supported_domains snapshot')
+    for line, host in enumerate(GOOGLE_REGIONS, 1):
+        if not host.startswith('google.') or not valid_host('Google', host):
+            raise ValueError(f'Google: invalid regional domain {host}')
+        yield 'suffix', host, {'source': 'audited-official-host', 'url': GOOGLE_SOURCE['evidence_url'],
+                               'line': line, 'raw': '.' + host, 'reviewed_at': GOOGLE_SOURCE['reviewed_at'],
+                               'preserve_in_brand': True}
+
+
+def verify_google_regions(scope):
+    for kind, host, _ in google_region_facts():
+        if (kind, host) not in scope:
+            raise ValueError(f'Google: missing brand suffix {host}')
+        parent = host.partition('.')[2]
+        if _current_covers('suffix', parent, scope):
+            raise ValueError(f'Google: regional suffix widened to {parent} or its parent')
+    for host in ('google.com.jp', 'www.google.com.jp', 'notgoogle.co.jp', 'google.co.jp.invalid'):
+        if _current_covers('exact', host, scope):
+            raise ValueError(f'Google: unreviewed regional match {host}')
+
+
+def add_verified_hosts(facts):
+    # Evidence is specific to a host and to the named subscriptions. Neither a
+    # regional category nor an entire parent suffix is inferred from a brand.
+    destinations = {item['name'] for item in ENDPOINTS} | {k for k, v in facts.items() if v}
+    for row in NORMAL_SERVICES:
+        host = row['host']
+        for name in row.get('targets', ()):
+            if name not in destinations or not valid_host(name, host):
+                raise ValueError(f'Unknown service or invalid exact host: {name} / {host}')
+            facts.setdefault(name, []).append(('exact', host, {'source': 'verified-service',
+                                                               'url': row['evidence'], 'refs': row['ids'],
+                                                               'decision': row['reason']}))
+
+
 # Shared infrastructure needs a specific service host. Never adopt all tenants.
 SHARED_PARENTS = {'klingai.com', 'baidu.com', 'bytedance.com', 'deepseek.com'} | SHARED_CLOUD_ROOTS
 TENANT_ROOTS = {
@@ -25,8 +76,56 @@ REVIEWED_DOMESTIC_CLOUD_HOSTS = {
     host for item in ENDPOINTS
     if item.get('scope') == 'mainland' or 'China-Native' in item.get('also_categories', [])
     for host in item['hosts']
-    if not host.startswith('+.')
+    if not host.startswith('+.') and under_domain_roots(host, SHARED_CLOUD_ROOTS)
 }
+# Regional storage evidence is independent of tenant ownership and blocker exceptions.
+STORAGE = json.loads((REGISTRY / 'mainland-storage.json').read_text('utf-8'))
+STORAGE_ROOTS = {root for row in STORAGE for root in row['roots']}
+STORAGE_EXCLUDED = {host for row in STORAGE for host in row['exclude']}
+STORAGE_TARGETS = ('China-Native', 'China')
+
+
+def storage_facts(rows):
+    for row in rows:
+        source = urlparse(row['source'])
+        if (source.scheme != 'https' or not source.hostname or (not row['regions'] and not row['exclude'])
+                or bool(row['targets']) != bool(row['regions']) or not row['note'].strip()
+                or row['match'] != 'suffix'):
+            raise ValueError(f'Incomplete storage evidence: {row["provider"]}')
+        for region, hosts in row['regions'].items():
+            if not region.strip() or not hosts:
+                raise ValueError(f'Empty storage region: {row["provider"]}')
+            for host in hosts:
+                if (not valid_host('China', host) or host in STORAGE_ROOTS
+                        or not any(host.endswith('.' + root) for root in row['roots'])
+                        or any(host == x or host.endswith('.' + x) or x.endswith('.' + host)
+                               for x in STORAGE_EXCLUDED)):
+                    raise ValueError(f'Invalid mainland storage suffix: {host}')
+                yield row, region, host
+
+
+MAINLAND_OSS_SUFFIXES = {host for _, _, host in storage_facts(STORAGE)}
+
+
+def covers_storage_tenant(target, host):
+    return any(target in row['targets'] and host.endswith('.' + endpoint)
+               for row, _, endpoint in storage_facts(STORAGE))
+
+
+def route_storage(facts, categories):
+    # Filter before compaction so a shared parent cannot absorb a reviewed child.
+    for target in STORAGE_TARGETS:
+        facts[target] = [fact for fact in facts[target]
+                         if not (fact[0] == 'suffix' and fact[1] in STORAGE_ROOTS)]
+    for row, region, host in storage_facts(STORAGE):
+        fact = ('suffix', host, {'source': 'reviewed-storage', 'url': row['source'],
+                                 'provider': row['provider'], 'region': region, 'scope': 'mainland'})
+        for target in (*STORAGE_TARGETS, *row['targets']):
+            facts[target].append(fact)
+            if target not in STORAGE_TARGETS:
+                categories[target].add('China-Native')
+
+
 CN_PAY = 'cn-apple-pay-gateway.apple.com'
 NON_VIDEO = {'Archiveofourown', 'Copymanga', 'Deviantart', 'Fanfiction', 'Ficbook',
              'Goodreads', 'Manhuagui', 'Pixiv', 'Volmoe', 'Wallhaven', 'Webnovel'}
@@ -161,6 +260,7 @@ def route(facts, categories, statuses):
                 facts[target].append(fact)
                 if target == 'China-Native':
                     facts['China'].append(fact)
+    route_storage(facts, categories)
     check_route_categories(categories)
     # Seed's bilingual site is separate from the international ModelArk API.
     facts['ByteDance AI Intl'].extend(facts['BytePlus ModelArk'])
@@ -179,8 +279,26 @@ RETIRED = {domain: ('facebook', {'Facebook', 'Meta', 'Social Intl'})
            for domain in ('crowdtangle.com', 'workplace.com')}
 
 
+# Each withdrawal names the originating upstream tag and affected subscriptions.
+# Keep these distinct from RETIRED so migration evidence remains mandatory.
+REGIONAL_HOLDS = {
+    'in.th': 'THNIC public registration suffix',
+    'ms': 'Montserrat country-code top-level domain (IANA)',
+    'staticfile.org': 'Staticfile directs users to staticfile.net',
+    'joybuy.com': 'JD European retail service',
+    'voovmeeting.com': 'International VooV Meeting product',
+    'wesingapp.com': 'International WeSing product',
+}
+WITHDRAWN_SUFFIXES = {
+    'jchat.io': ('jiguang', {'jiguang', 'China-Native', 'China'}),
+    'staticfile.org': ('staticfile', {'staticfile', 'qiniu', 'China-Native', 'China'}),
+    'xuexi365.net': ('chaoxing', {'chaoxing'}),
+    'joybuy.com': ('jd', {'China-Native', 'China'}),
+}
+
+
 def retire_services(facts):
-    for host, (origin, names) in RETIRED.items():
+    for host, (origin, names) in (RETIRED | WITHDRAWN_SUFFIXES).items():
         for name in names & facts.keys():
             facts[name] = [(k, v, meta) for k, v, meta in facts[name]
                            if (k, v, meta['source']) != ('suffix', host, origin)]
@@ -256,6 +374,9 @@ def check_migrations(changes, current, records, *, suffix='.canonical.txt', prev
 # Check the output rules, including inheritance via a broader suffix. These examples
 # intentionally do not come from the input selectors they are meant to test.
 REQUIRED = {
+    'Google': 'accounts.google.com www.google.com.hk',
+    'Google Search': 'www.google.com www.google.com.hk',
+    '115': 'uplb.115.com up-file.115.com fhnfile.oss-cn-shenzhen.aliyuncs.com',
     'AliExpress': 'aliexpress.com aliexpress-media.com',
     'Lazada': 'lazada.com',
     'Talkatone': 'talkatone.com tktn.at tktn.be', 'VoIP': 'talkatone.com tktn.at tktn.be',
@@ -339,11 +460,45 @@ def check_endpoint_scope(scope, target, kind, host, *, exact_only):
 
 def verify_services(scopes, rows, facts, apple_cn):
     from build import AI_SOURCES, MERGED_SOURCE_TO_OUTPUT, OUTPUT_NAME
+    for row, _, endpoint in storage_facts(STORAGE):
+        for target in (*STORAGE_TARGETS, *row['targets']):
+            if ('suffix', endpoint) not in scopes[target]:
+                raise ValueError(f'{target}: missing mainland storage suffix {endpoint}')
+        if _current_covers('exact', endpoint, scopes['115']):
+            raise ValueError(f'115 widened to shared storage: {endpoint}')
+    for target in STORAGE_TARGETS:
+        for host in STORAGE_ROOTS | STORAGE_EXCLUDED:
+            if _current_covers('exact', host, scopes[target]):
+                raise ValueError(f'{target}: unexpected shared or non-mainland storage {host}')
+        for kind, host in scopes[target]:
+            if kind == 'suffix' and under_domain_roots(host, STORAGE_ROOTS) and host not in MAINLAND_OSS_SUFFIXES:
+                raise ValueError(f'{target}: unreviewed storage suffix {host}')
+    for host in REVIEWED_DOMESTIC_CLOUD_HOSTS:
+        for target in ('China-Native', 'China'):
+            check_endpoint_scope(scopes[target], target, 'exact', host,
+                                 exact_only=not under_domain_roots(host, MAINLAND_OSS_SUFFIXES))
+    check_endpoint_scope(scopes['115'], '115', 'exact', 'fhnfile.oss-cn-shenzhen.aliyuncs.com', exact_only=True)
+    verify_google_regions(scopes['Google'])
+    for host, (_, names) in WITHDRAWN_SUFFIXES.items():
+        for name in names:
+            if ('suffix', host) in scopes[name]:
+                raise ValueError(f'{name}: withdrawn suffix returned: {host}')
+    for name in ('China-Native', 'China'):
+        for host in REGIONAL_HOLDS:
+            if _current_covers('suffix', host, scopes[name]):
+                raise ValueError(f'{name}: unexpected regional suffix {host}')
     for group, required in ((REQUIRED, True), (FORBIDDEN, False)):
         for name, hosts in group.items():
             for host in hosts.split():
                 if _current_covers('exact', host, scopes[name]) != required:
                     raise ValueError(f'{name}: unexpected match for {host}, expected {required}')
+    for row in NORMAL_SERVICES:
+        for name in row.get('targets', ()):
+            # A product's exact tenant and its cloud provider's regional rule
+            # have separate evidence. Only the named provider may inherit it.
+            tenant = row['host']
+            exact_only = not under_domain_roots(tenant, MAINLAND_OSS_SUFFIXES) or not covers_storage_tenant(name, tenant)
+            check_endpoint_scope(scopes[name], name, 'exact', tenant, exact_only=exact_only)
     for item in ENDPOINTS:
         for raw in item['hosts']:
             host = raw.removeprefix('+.')
@@ -367,6 +522,12 @@ def verify_services(scopes, rows, facts, apple_cn):
         details = set()
         for member in members:
             expected = scopes[member]
+            # The partner help site is not a playback endpoint.
+            if (member, category) == ('Netflix', 'Media Intl'):
+                support = 'partnerhelp.netflixstudios.com'
+                if _current_covers('exact', support, group):
+                    raise ValueError('Netflix production support leaked into Media Intl')
+                expected = expected - {('exact', support)}
             missing = [(k, v) for k, v in expected if not _current_covers(k, v, group)]
             if not expected or missing:
                 raise ValueError(f'{name} does not cover {member}: {missing[:4]}')

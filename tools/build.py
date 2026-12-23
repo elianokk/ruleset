@@ -395,7 +395,7 @@ def render_for_client(client: str, exact: list[str], suffix: list[str], policy: 
         policies = domain_policies or {}
         if any(value not in {'direct', 'proxy', 'reject'} for value in policies.values()):
             raise BuildError('Quantumult X domain policy map contains an invalid action')
-        ordered_suffix = sorted(suffix, key=lambda d: (-d.count('.'), d)) if domain_policies is not None else suffix
+        ordered_suffix = sorted(suffix, key=lambda d: (-d.count('.'), d)) if policy == 'mixed' else suffix
         lines = [f'host,{d},{policies.get(d, policy)}' for d in exact] + [f'host-suffix,{d},{policies.get(d, policy)}' for d in ordered_suffix]
         if ip_policies is not None and (set(ip_policies) != set(ip_cidr) or not set(ip_policies.values()) <= {'direct', 'proxy'}):
             raise BuildError('Quantumult X IP policy map is incomplete or invalid')
@@ -551,7 +551,9 @@ def main() -> int:
         by_name['China-Native']['ip_cidr'] = china_cidrs
         from ip_rules import load_platform_cidrs, attach_platform_cidrs
         platform_cidrs, platform_ip_sources = load_platform_cidrs(offline=args.offline)
-        category_ip_counts = attach_platform_cidrs(rows, platform_cidrs)
+        national_reviews = json.loads((STATE / 'registry/china-cidr-additions.json').read_bytes())
+        category_ip_counts = attach_platform_cidrs(rows, platform_cidrs, national_reviews=national_reviews['records'])
+        china_ip_source['reviewed_gaps'] = by_name['China-Native']['reviewed_gaps']
         from review import decisions_report
         review_report = decisions_report(rows)
         unpublished = [row['id'] for row in review_report['applied'] if row.get('publication_status') != 'published']
@@ -575,19 +577,26 @@ def main() -> int:
         foreign_exacts = set(by_name['Foreign Direct']['exact'])
         foreign_owned = set()
         from additions import DOMESTIC_OVERSEAS_ROOTS, SHARED_CLOUD_ROOTS
-        from service_policy import REVIEWED_DOMESTIC_CLOUD_HOSTS
+        from service_policy import (MAINLAND_OSS_SUFFIXES, REGIONAL_HOLDS, REVIEWED_DOMESTIC_CLOUD_HOSTS,
+                                    STORAGE_ROOTS)
+        shared_suffix_roots = SHARED_CLOUD_ROOTS | STORAGE_ROOTS
         domestic_overseas_roots = {root for roots in DOMESTIC_OVERSEAS_ROOTS.values() for root in roots}
         reviewed_domestic_cloud_hosts = REVIEWED_DOMESTIC_CLOUD_HOSTS
         from routing_quality import risk
         from classification_guard import _current_covers
         previous_native = previous_direct.get('China-Native', set())
         for domain in sorted(source_domains):
+            # Hold only the reviewed root. Independent children are evaluated normally.
+            if domain in REGIONAL_HOLDS:
+                conflicts.append({'domain': domain, 'action': 'held_from_China-Native',
+                                  'reason': REGIONAL_HOLDS[domain]})
+                continue
             if under_domain_roots(domain, domestic_overseas_roots):
                 conflicts.append({'domain': domain, 'action': 'held_outside_China-Native',
                                   'reason': 'known overseas service root'})
                 continue
-            if (under_domain_roots(domain, SHARED_CLOUD_ROOTS)
-                    and domain not in reviewed_domestic_cloud_hosts):
+            # A reviewed tenant authorizes an exact match only. This feed adds suffixes.
+            if under_domain_roots(domain, shared_suffix_roots):
                 conflicts.append({'domain': domain, 'action': 'held_from_China-Native',
                                   'reason': 'shared cloud tenant namespace; require an independently reviewed service rule'})
                 continue
@@ -615,8 +624,7 @@ def main() -> int:
                              or d in reviewed_domestic_cloud_hosts)}
         native_suffix = {d for d in native_suffix if not any(p in foreign_roots for p in [d,*ancestors(d)])
                         and not under_domain_roots(d, domestic_overseas_roots)
-                        and (not under_domain_roots(d, SHARED_CLOUD_ROOTS)
-                             or d in reviewed_domestic_cloud_hosts)}
+                        and (d in MAINLAND_OSS_SUFFIXES or not under_domain_roots(d, shared_suffix_roots))}
         foreign = by_name['Foreign Direct']
         china_exact = native_exact | (set(foreign['exact'])-dead_domains)
         china_suffix = native_suffix | (set(foreign['suffix'])-dead_domains)
@@ -652,6 +660,8 @@ def main() -> int:
         if not args.skip_compile and (mihomo is None or singbox is None or not mihomo.is_file() or not singbox.is_file()):
             raise BuildError('publishing build needs valid --mihomo and --sing-box compiler paths')
         compiler_sha256 = {'mihomo': binary_sha256(mihomo), 'sing-box': binary_sha256(singbox)}
+        from service_policy import NORMAL_SERVICES
+        international_hosts = {r['host'] for r in NORMAL_SERVICES if r.get('international')}
         for row in rows:
             name = row['name']; outname = row['output_name']
             # Lifecycle filtering already ran on ordinary rows. It cannot delete
@@ -665,11 +675,18 @@ def main() -> int:
                 ex, su = sorted(exact), sorted(suffix)
             else:
                 ex, su = compact(exact, suffix)
-                ex = sorted(set(ex) | set(row.get('preserve_exact', ())))
-                su = sorted(set(su) | set(row.get('preserve_suffix', ())))
+                ex = sorted(set(ex) | (set(row.get('preserve_exact', ())) & exact))
+                su = sorted(set(su) | (set(row.get('preserve_suffix', ())) & suffix))
             ip_cidrs = sort_cidrs_ipv4_first(set(row.get('ip_cidr', [])))
             if not ex and not su and not ip_cidrs: continue
             policy = 'direct' if name == 'HomeKit' else 'reject' if name in BLOCKING_NAMES else default_policy(row)
+            # A brand file can include overseas products. Only the reviewed
+            # exact host gets an override. Regional rules keep their own policy.
+            overseas = international_hosts.intersection(ex)
+            if name == 'JD' and 'joybuy.com' in su:
+                overseas.add('joybuy.com')
+            if policy == 'direct' and name not in DIRECT and overseas:
+                row['qx_domain_policies'] = {d: 'proxy' if d in overseas else 'direct' for d in ex + su}
             extra = blocking_rules[name].singbox_extra() if name in blocking_rules else None
             safe = safe_name(outname)
             for client, ext in CLIENTS.items():
@@ -789,20 +806,22 @@ def main() -> int:
                           'source': source_stats | {'mode': mode}, 'source_valid_domain_count': supplied_source_domain_count,
                           'event': os.getenv('GITHUB_EVENT_NAME','local'), 'github_run_id': os.getenv('GITHUB_RUN_ID'),
                           'github_run_attempt': os.getenv('GITHUB_RUN_ATTEMPT'),
-                          'build_base_sha': os.getenv('BUILD_BASE_SHA'),
+                          'build_base_sha': os.getenv('BUILD_BASE_SHA') or subprocess.check_output(
+                              ['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),
                           'compiler_sha256': compiler_sha256,
                           'added_to_China_Native': len(add_domains), 'foreign_direct_preserved_count': len(foreign_owned), 'held_conflict_count': len(conflicts), 'foreign_direct_preserved': sorted(foreign_owned),
                           'pcdn': pcdn_report, 'blocking': blocking_reports, 'network': network, 'dns_policy': dns_report, 'china_ip_source': china_ip_source, 'platform_ip_sources': platform_ip_sources,
                           'category_ip_counts': category_ip_counts, 'business_allow': business_report, 'generated_rule_sets': len(results), 'client_formats': CLIENTS, 'compiled_this_run': compiled_count, 'retained_source_removed_domains': len(set(retained)-dead_domains),
                           'inventory_sha256': inventory_fingerprint(results),
-                          'client_artifacts_sha256': artifact_inventory_fingerprint(retained_artifacts),
                           'life_cycle_policy': {'managed_by_fastoo': supplied_source_domain_count, 'failure_days': 10, 'additional_observations_days': [3,6,9], 'timezone': 'Asia/Singapore', 'probe': 'two healthy independent DNS resolvers agree on NXDOMAIN; no ICMP ping'},
                           'rules': results}
         from policy_guard import validate
         validate(build_manifest, previous_manifest)
-        write_if_changed(STATE / 'build-manifest.json', (json.dumps(build_manifest, ensure_ascii=False, indent=2) + '\n').encode())
         from docs import generate
         generate(build_manifest)
+        # Documentation adds headers to text subscriptions. Hash the final bytes.
+        build_manifest['client_artifacts_sha256'] = artifact_inventory_fingerprint(retained_artifacts)
+        write_if_changed(STATE / 'build-manifest.json', (json.dumps(build_manifest, ensure_ascii=False, indent=2) + '\n').encode())
         print(json.dumps({'source_mode': mode, 'source_domains': len(source_domains), 'added_to_China_Native': len(add_domains), 'foreign_direct_preserved_count': len(foreign_owned),
                           'held_for_conflict': len(conflicts), 'rule_sets': len(results), 'repository': repo, 'compiled_this_run': compiled_count}, ensure_ascii=False))
         return 0

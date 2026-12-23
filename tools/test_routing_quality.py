@@ -17,6 +17,15 @@ def fact(value, kind='exact', source='upstream'):
 
 
 class RoutingQualityTests(unittest.TestCase):
+    def test_lookalike_clearance_is_bound_to_exact_host_origin_and_business(self):
+        from routing_quality import verified_use
+        for host, origin, target in [('apply.95559.com.cn', 'reviewed-service', 'Bank of Communications'),
+                                     ('openapi.alipaydev.com', 'verified-service', 'Alipay')]:
+            self.assertTrue(verified_use(target, 'exact', host, origin))
+            self.assertFalse(verified_use(target, 'suffix', host, origin))
+            self.assertFalse(verified_use(target, 'exact', host, 'other'))
+            self.assertFalse(verified_use('Other', 'exact', host, origin))
+
     def test_partial_upstream_detail_is_held_until_coverage_is_reconciled(self):
         from geosite import KINDS
         source = {'source_tag': 'testgroup', 'source_repository': 'v2fly/domain-list-community',
@@ -268,7 +277,7 @@ class RoutingQualityTests(unittest.TestCase):
         endpoints = {('exact', 'payments.' + env + 'braintree-api.com') for env in ('', 'sandbox.')}
         scopes = {name: set(endpoints) for name in ('Braintree', 'PayPal', 'Payments Intl')}
         scopes.update({'Banks': set(), 'PayPal CN': set(), 'Facebook': set(),
-                       'Ads': {('suffix', 'facebookads.com'), ('suffix', 'graph.instagram.com')}})
+                       'Ads': {('suffix', 'facebookads.com')}})
         for name in ('Privacy', 'Telemetry'):
             scopes[name] = {('suffix', 'paypalbeacon.com')}
         for name in ('Business Allow', 'Instagram', 'Meta', 'Social Intl'):

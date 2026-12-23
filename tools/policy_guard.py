@@ -3,9 +3,9 @@ import hashlib
 import json
 from block_sources import NAMES, PRIVACY
 from blocking import filtered_path
-from build import BuildError, ROOT, STATE, write_if_changed, ancestors, compact, retired_domains, snapshot_domains
-from business_allow import NAME, load, exclude_from_blocking, check_retained, protected_domains
-from pcdn import load as load_rules, route_overlaps, within_business_allow
+from build import BuildError, ROOT, STATE, write_if_changed, ancestors, retired_domains, snapshot_domains
+from business_allow import NAME, load, exclude_from_blocking, check_retained, protected_domains, verified_service_hosts
+from pcdn import load as load_rules, route_overlaps
 from review import protected_dns
 
 
@@ -16,31 +16,10 @@ def payload(name):
     return data['rules'][0]
 
 
-def verify_group(name, rules, output, protected, business=()):
+def verify_group(name, rules, output, protected, exact_hosts=()):
     from copy import deepcopy
     checked = deepcopy(rules)
-    if name == 'Ads':
-        expected_suffixes = set(compact(set(), set(business))[1])
-        missing = expected_suffixes - checked.values['DOMAIN-SUFFIX']
-        if missing:
-            raise BuildError(f'Ads lost Business Allow suffixes: {sorted(missing)[:5]}')
-        # Only the exact approved suffixes are exempt from the overlap guard.
-        checked.values['DOMAIN-SUFFIX'].difference_update(expected_suffixes)
-        # Business Allow is intentionally rendered into Ads so clients that
-        # load only the blocking subscription still retain the user's
-        # approved service exceptions. A required service beneath one of
-        # those approved suffixes is therefore an intentional overlap.
-        business_hosts = set(business)
-        for host in protected_domains(set()):
-            if any(host == domain or host.endswith('.' + domain)
-                   for domain in business_hosts):
-                continue
-            if rules.declared_match(host):
-                raise BuildError(f'Ads overlaps required service: {host}')
-    # PCDN keeps every source rule, including entries that overlap Business
-    # Allow. Ordinary subscriptions are checked separately below and may not
-    # overlap Ads or PCDN. Other blocker subscriptions retain the strict guard.
-    conflicts = [] if name == 'pcdn' else exclude_from_blocking(checked, protected, strict=True)
+    conflicts = exclude_from_blocking(checked, protected, strict=name != 'pcdn', exact_hosts=exact_hosts)
     if conflicts:
         raise BuildError(f'{name} overlaps mandatory exception: {conflicts[0]}')
     expected = {k: sorted(rules.values[t]) for k, t in [('domain','DOMAIN'), ('domain_suffix','DOMAIN-SUFFIX')]
@@ -50,25 +29,17 @@ def verify_group(name, rules, output, protected, business=()):
 
 
 def verify_ordinary_blocker_exclusions(build, blockers):
-    """Reject blocker matches that survived in an ordinary subscription.
-
-    Business Allow domains are deliberately exempt: they are the explicit
-    per-domain exceptions that may coexist with the blocker subscriptions.
-    """
+    """Blockers are filtered first, so no direct overlap may survive."""
     ordinary = {row['name'] for row in build['rules']} - set(NAMES) - {NAME}
-    business_domains, _ = load()
     for name in sorted(ordinary):
         source = payload(name)
         for blocker_name in ('Ads', 'pcdn', 'Privacy'):
             rules = blockers[blocker_name]
             for kind, key in (('exact', 'domain'), ('suffix', 'domain_suffix')):
                 for value in source.get(key, ()) or ():
-                    if within_business_allow(kind, value, business_domains):
-                        continue
                     if route_overlaps(rules, kind, value):
                         raise BuildError(
-                            f'{name} still exposes {blocker_name} match: {kind},{value}; '
-                            'only Business Allow domains may overlap Ads/pcdn/Privacy'
+                            f'{name} still exposes {blocker_name} match: {kind},{value}'
                         )
 
 
@@ -86,7 +57,7 @@ def inventory(build):
             raise BuildError(f'{client}: orphan or missing rule files: {sorted(expected ^ actual)[:8]}')
 
 
-def check_network(build, rows, groups, protected):
+def check_network(build, rows, groups, protected, exact_hosts):
     from network_sources import HOLD, snapshot, route_values
     from resolver import Source
     ads, trackers, hosts, lock = snapshot()
@@ -104,7 +75,7 @@ def check_network(build, rows, groups, protected):
             raise BuildError(f'{name}: missing or changed optional routes, check for block conflicts')
     for name, values in [('Ads', ads), ('Trackers', trackers), ('Privacy', trackers)]:
         missing = [h for h in sorted(values - HOLD) if not groups[name].declared_match(h)
-                   and not protected.intersection([h, *ancestors(h)])]
+                   and h not in exact_hosts and not protected.intersection([h, *ancestors(h)])]
         if missing:
             raise BuildError(f'{name} missing Peter Lowe hosts: {missing[:5]}')
 
@@ -124,10 +95,11 @@ def validate(build, previous=None):
     if reject != set(NAMES) or set(build['blocking']) != reject:
         raise BuildError('Unverified or missing reject set: ' + repr(reject ^ set(NAMES)))
     protected = protected_domains(domains)
+    exact_hosts = verified_service_hosts()
     groups = {}
     for name in NAMES:
         rules = load_rules(filtered_path(name))
-        verify_group(name, rules, payload(name), protected, domains)
+        verify_group(name, rules, payload(name), protected, exact_hosts)
         before = (previous or {}).get('blocking', {}).get(name, {}).get('domain_rules', 0)
         # A new mandatory exception can intentionally remove a parent or a
         # previously blocked child. Don't count that as upstream data loss.
@@ -139,7 +111,7 @@ def validate(build, previous=None):
             raise BuildError(f'{name}: unexpected loss of blocking domains from {before} to {rows[name]["domain_count"]}')
         groups[name] = rules
     verify_ordinary_blocker_exclusions(build, groups)
-    check_network(build, rows, groups, protected)
+    check_network(build, rows, groups, protected, exact_hosts)
     for name in ('LAN', 'PrivateTracker', 'STUN'):
         before = next((r['total'] for r in (previous or {}).get('rules', []) if r['name'] == name), 0)
         if rows[name]['total'] < .90 * before:
@@ -170,7 +142,7 @@ def validate(build, previous=None):
         for filename, sha in report.get('sha256', {}).items():
             if hashlib.sha256((ROOT/'DNS'/filename).read_bytes()).hexdigest() != sha:
                 raise BuildError('DNS policy contents changed: ' + filename)
-    result = {'status': 'passed', 'optional_allow_and_ads_suffixes': len(domains), 'protected_dns': len(protected_dns()),
+    result = {'status': 'passed', 'protected_business_suffixes': len(domains), 'verified_exact_hosts': len(exact_hosts), 'protected_dns': len(protected_dns()),
               'checked': list(NAMES), 'source_sha256': metadata['source_sha256']}
     write_if_changed(STATE/'policy-check.json', (json.dumps(result, indent=2)+'\n').encode())
     return groups

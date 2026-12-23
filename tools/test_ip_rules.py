@@ -12,29 +12,59 @@ from build import BuildError
 
 class ChinaCIDRParserTests(unittest.TestCase):
     def test_accepts_and_deduplicates_ipv4_ipv6(self):
-        values, stats = parse_cidrs('192.0.2.0/24\n2001:db8::/32\n192.0.2.0/24\n', min_networks=2)
-        self.assertEqual(values, ['192.0.2.0/24', '2001:db8::/32'])
+        values, stats = parse_cidrs('1.1.1.0/24\n2400::/32\n1.1.1.0/24\n', min_networks=2)
+        self.assertEqual(values, ['1.1.1.0/24', '2400::/32'])
         self.assertEqual(stats['network_count'], 2)
         self.assertEqual(stats['ipv4_count'], 1)
         self.assertEqual(stats['ipv6_count'], 1)
 
     def test_rejects_host_bits_in_cidr(self):
         with self.assertRaises(BuildError):
-            parse_cidrs('192.0.2.1/24\n2001:db8::/32\n', min_networks=1)
+            parse_cidrs('1.1.1.1/24\n2400::/32\n', min_networks=1)
 
     def test_normalizes_single_ip_addresses_to_host_prefixes(self):
-        values, _ = parse_cidrs('192.0.2.1\n2001:db8::1\n', min_networks=1)
-        self.assertEqual(values, ['192.0.2.1/32', '2001:db8::1/128'])
+        values, _ = parse_cidrs('1.1.1.1\n2400::1\n', min_networks=1)
+        self.assertEqual(values, ['1.1.1.1/32', '2400::1/128'])
 
     def test_requires_ipv4_and_ipv6(self):
         with self.assertRaises(BuildError):
-            parse_cidrs('192.0.2.0/24\n198.51.100.0/24\n', min_networks=1)
+            parse_cidrs('1.1.1.0/24\n8.8.8.0/24\n', min_networks=1)
 
     def test_minimum_count_protects_against_empty_or_truncated_source(self):
         with self.assertRaises(BuildError):
-            parse_cidrs('192.0.2.0/24\n2001:db8::/32\n', min_networks=3)
+            parse_cidrs('1.1.1.0/24\n2400::/32\n', min_networks=3)
 
+    def test_reject_non_public_and_mapped_addresses_in_both_loaders(self):
+        from ip_rules import validate_networks
+        for cidr in ('::ffff:198.18.5.138/128', '::ffff:8.8.8.8/128', '224.0.0.1/32',
+                     '192.88.99.1/32', '198.16.0.0/13', '198.18.6.83/32', 'ff02::1/128'):
+            with self.subTest(cidr=cidr):
+                with self.assertRaisesRegex(BuildError, 'non-public'):
+                    parse_cidrs(cidr, min_networks=1)
+                with self.assertRaisesRegex(BuildError, 'non-public'):
+                    validate_networks([cidr], 'cidrs')
 
+    def test_reviewed_additions_only_fill_uncovered_addresses(self):
+        from ip_rules import national_additions
+        ranges = [[1, '1.1.1.0', '1.1.1.255', 'CN']]
+        record = dict(cidr='1.1.1.0/24', source_cidr='1.1.1.0/24', scope='mainland-geography-only',
+                      ids=['example:1'], reason='test', origin_asn=1,
+                      observed={'regional_sources': {'first': ranges, 'second': ranges}},
+                      evidence=['https://rdap.apnic.net/ip/1.1.1.0/24',
+                                'https://stat.ripe.net/data/routing-status/data.json?resource=1.1.1.0/24',
+                                'https://api.routeviews.org/prefix/1.1.1.0/24'])
+        self.assertEqual(national_additions(['1.1.1.0/25'], [record]), ['1.1.1.128/25'])
+        self.assertFalse(national_additions(['1.1.0.0/16'], [record]))
+        self.assertFalse(national_additions(['1.1.1.0/25', '1.1.1.128/25'], [record]))
+        for invalid in (dict(scope='brand'), dict(cidr='1.1.0.0/16'), dict(evidence=[]),
+                        dict(evidence=['https://a.test/', 'https://b.test/']),
+                        dict(observed={'regional_sources': {'first': ranges, 'second': []}}),
+                        dict(observed={'regional_sources': {'first': ranges,
+                             'second': [[1, '1.1.1.1', '1.1.1.255', 'CN']]}})):
+            with self.assertRaises(BuildError):
+                national_additions([], [record | invalid])
+        with self.assertRaises(BuildError):
+            national_additions([], [record, record])
 
 
 class PlatformIPTests(unittest.TestCase):
@@ -171,6 +201,15 @@ class DirectPublicationTests(unittest.TestCase):
     def test_union_accepts_compacted_domains(self):
         from verify import verify_direct
         verify_direct(self.rules.__getitem__, self.national)
+
+    def test_union_preserves_only_documented_regional_children(self):
+        from verify import verify_direct
+        for name in ('China-Native', 'China'):
+            self.rules[name]['domain_suffix'].extend(['bj.bcebos.com', 's3.bj.bcebos.com'])
+        verify_direct(self.rules.__getitem__, self.national)
+        self.rules['China']['domain_suffix'].remove('s3.bj.bcebos.com')
+        with self.assertRaisesRegex(RuntimeError, 'China domains differ'):
+            verify_direct(self.rules.__getitem__, self.national)
 
     def test_publication_rejects_misplaced_networks_and_incomplete_union(self):
         from verify import verify_direct

@@ -86,12 +86,6 @@ class Rules:
         if not any(self.values.values()): raise ValueError('empty PCDN rules')
         self.patterns = [(k, v, re.compile(wildcard_regex(v) if k == 'DOMAIN-WILDCARD' else v))
                          for k in ('DOMAIN-WILDCARD', 'DOMAIN-REGEX') for v in sorted(self.values[k])]
-        self.bounded_keywords = tuple(v for v in self.values['DOMAIN-KEYWORD']
-                                      if v.count('.') >= 2 and re.fullmatch(r'[a-z0-9.-]+', v))
-        bounded_patterns = [re.escape(v) for v in sorted(self.bounded_keywords, key=len, reverse=True)]
-        self.bounded_keyword_pattern = re.compile('|'.join(bounded_patterns)) if bounded_patterns else None
-        all_patterns = [f'(?:{compiled.pattern})' for _, _, compiled in self.patterns]
-        self.pattern = re.compile('|'.join(all_patterns)) if all_patterns else None
 
     @functools.lru_cache(maxsize=None)
     def matches(self, domain, suffix=False):
@@ -109,7 +103,6 @@ class Rules:
         from build import ancestors
         if not suffix and domain in self.values['DOMAIN']: return True
         return any(p in self.values['DOMAIN-SUFFIX'] for p in [domain, *ancestors(domain)])
-
 
     def singbox_extra(self):
         regex = self.values['DOMAIN-REGEX'] | {wildcard_regex(v) for v in self.values['DOMAIN-WILDCARD']}
@@ -132,6 +125,14 @@ class Rules:
         keywords = sorted(self.values['DOMAIN-KEYWORD'])
         wildcards = set(self.values['DOMAIN-WILDCARD']); missing = []
         for regex in sorted(self.values['DOMAIN-REGEX']):
+            if client in {'Surge', 'Loon'} and regex == r'trk-([0-9\-]+)\.douyucdn\.cn':
+                # Loon documents character classes from build 1008+; Surge's
+                # current domain-rule grammar documents the same [..] form.
+                # One DNS label has at most 63 octets, including the literal trk-.
+                # Keep both ends open like the source search, never the digit run.
+                wildcards.update('*trk-' + '[0-9-]' * n + '.douyucdn.cn*'
+                                 for n in range(1, 63 - len('trk-') + 1))
+                continue
             globs = regex_globs(regex)
             if globs is None: missing.append('DOMAIN-REGEX,' + regex)
             else: wildcards.update(globs)
@@ -148,12 +149,6 @@ class Rules:
                 [f'DOMAIN-WILDCARD,{v}' for v in sorted(wildcards)], missing)
 
 
-def within_business_allow(kind, value, domains):
-    if kind not in {'exact', 'suffix'}:
-        raise ValueError(f'unsupported route kind: {kind}')
-    return any(value == domain or value.endswith('.' + domain) for domain in domains)
-
-
 def route_overlaps(rules, kind, value):
     """Return whether a normal exact/suffix route would admit a blocker hit.
 
@@ -166,32 +161,13 @@ def route_overlaps(rules, kind, value):
     """
     if kind not in {'exact', 'suffix'}:
         raise ValueError(f'unsupported route kind: {kind}')
-    # A bare keyword removes an exact route that actually contains the
-    # keyword. It must not erase every parent suffix that could contain a
-    # future matching child; only a scoped keyword that directly matches the
-    # suffix root can do that safely.
-    explicit_match = (rules.declared_match(value) if kind == 'exact'
-                      else rules.declared_match(value, suffix=True)
-                      or value in rules.values['DOMAIN'])
-    keyword_match = (kind == 'exact' and
-                     any(keyword in value for keyword in rules.values['DOMAIN-KEYWORD']))
-    if kind == 'suffix' and rules.bounded_keyword_pattern:
-        keyword_match = bool(rules.bounded_keyword_pattern.search(value))
-    pattern_match = bool(rules.bounded_keyword_pattern and
-                         rules.bounded_keyword_pattern.search(value))
-    pattern_match = pattern_match or bool(rules.pattern and rules.pattern.search(value))
-    if explicit_match or keyword_match or pattern_match:
-        return True
-    if kind == 'exact':
-        return False
+    # Both route types admit the literal host. Test that host against the
+    # live matchers after exemptions, without inventing matching children.
+    return rules.matches(value)
 
-    # Do not infer that a pattern terminal suffix is itself a blocked
-    # namespace. A pattern such as p2p*.qq.com blocks matching hosts under
-    # qq.com but does not make the entire qq.com brand route invalid. The
-    # pattern was already tested against the candidate suffix root above;
-    # broader parent routes remain so the blocker subscription can take
-    # precedence for its narrower children.
-    return False
+
+def excluded_route(blockers, kind, value):
+    return any(route_overlaps(group, kind, value) for group in blockers)
 
 
 def load(path=None):
@@ -199,34 +175,23 @@ def load(path=None):
     return Rules((path or STATE / 'pcdn.txt').read_text('utf-8-sig'))
 
 
-def prepare(rows, rules, name='pcdn', protected=(), overlap_suffixes=(), allow_domains=()):
+def prepare(rows, rules, name='pcdn', protected=()):
     from build import compact
     exact, suffix = set(rules.values['DOMAIN']), set(rules.values['DOMAIN-SUFFIX'])
     removed = {}
-    # A blocker must not be bypassed by an ordinary route. Remove every
-    # provable exact/suffix overlap from ordinary rows, while leaving the
-    # explicitly protected Business Allow row and the blocker rows intact.
-    # The blocker source itself is still published in full below.
+    # Proven service conflicts have already been removed from the blockers.
+    # Remaining direct matches lack that evidence and cannot be ordinary routes.
     for row in rows:
         if row['name'] in protected:
             continue
         ex = {d for d in row['exact']
-              if route_overlaps(rules, 'exact', d) and not within_business_allow('exact', d, allow_domains)}
+              if route_overlaps(rules, 'exact', d)}
         su = {d for d in row['suffix']
-              if route_overlaps(rules, 'suffix', d) and not within_business_allow('suffix', d, allow_domains)}
+              if route_overlaps(rules, 'suffix', d)}
         row['exact'].difference_update(ex); row['suffix'].difference_update(su)
         if ex or su:
             removed[row['output_name']] = {'exact': len(ex), 'suffix': len(su), 'total': len(ex) + len(su)}
-    # Append intentional overlaps only after removing ordinary block matches.
-    # A Business Allow suffix must remain available when Ads is enabled.
-    if overlap_suffixes:
-        additions = compact(set(), set(overlap_suffixes))[1]
-        suffix.update(additions)
-        rules.values['DOMAIN-SUFFIX'].update(additions)
-        rules.matches.cache_clear()
-    # PCDN is a maintained source list. Preserve every declared exact and
-    # suffix rule; ordinary route compaction would hide source entries and
-    # make the published blocker incomplete.
+    # Preserve every remaining PCDN rule, including explicit child rules.
     ex, su = (sorted(exact), sorted(suffix)) if name == 'pcdn' else compact(exact, suffix)
     rows.append({'name': name, 'output_name': name, 'categories': ['PCDN' if name == 'pcdn' else name], 'exact': set(ex), 'suffix': set(su)})
     return {'input_rules': sum(map(len, rules.values.values())),
@@ -236,7 +201,7 @@ def prepare(rows, rules, name='pcdn', protected=(), overlap_suffixes=(), allow_d
             'domain_rules': len(ex) + len(su),
             'empty_rulesets': [r['output_name'] for r in rows if not r['exact'] and not r['suffix']],
             'precedence': 'Business Allow > blocking > regional exceptions > product > brand > general routes',
-            'deduplication': 'explicit exact/suffix rules only; keyword or regex matches do not infer ownership',
+            'deduplication': 'protect verified hosts, then exclude remaining direct matches using every matcher',
             'broad_match_examples': [d for d in ['ipcdn.apple.com','tripcdn.cn','dmcdn.net','keepcdn.com'] if rules.matches(d)]}
 
 

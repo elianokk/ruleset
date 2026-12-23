@@ -1,5 +1,27 @@
 [
   {
+    "name": "115",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "fhnfile.oss-cn-shenzhen.aliyuncs.com",
+      "up-file.115.com"
+    ],
+    "evidence": "https://open.115.com/doc/115开放平台/API列表/文件管理/文件上传/上传流程.md?raw=true",
+    "reason": "115 官方上传流程列出 fhnfile 和 up-file.115.com。网页上传记录显示预上传后连接 fhnfile 的深圳 OSS 主机。只确认此完整主机，不扩展到其他存储桶或地域。",
+    "region_evidence": "https://help.aliyun.com/zh/oss/user-guide/regions-and-endpoints"
+  },
+  {
+    "name": "115",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "uplb.115.com"
+    ],
+    "evidence": "https://cdnassets.115.com/ajax/ossUpload.js",
+    "reason": "115 网页上传组件调用该主机的 /3.0/sampleinitupload.php，保留与实际上传一致的直连策略。"
+  },
+  {
     "category": "AI Intl",
     "name": "Alibaba Model Studio Intl",
     "scope": "international",
@@ -2002,5 +2024,5386 @@
       "www.alibabacloud.com"
     ],
     "evidence": "https://www.alibabacloud.com/"
+  },
+  {
+    "name": "100BT",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.100bt.com"
+    ],
+    "evidence": "https://www.100bt.com/",
+    "reason": "百田网页面列出游戏、小说、漫画、动画等娱乐产品，页脚标示广州百田信息科技有限公司。",
+    "ids": [
+      "China.list:30"
+    ]
+  },
+  {
+    "name": "114 Piaowu",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.114piaowu.com"
+    ],
+    "evidence": "https://www.114piaowu.com/",
+    "reason": "114票务网页面说明其提供火车票、机票、汽车票等查询和预订服务，并标示南京铁行网络科技有限公司。",
+    "ids": [
+      "China.list:35"
+    ]
+  },
+  {
+    "name": "12306",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "kyfw.12306.cn"
+    ],
+    "evidence": "https://kyfw.12306.cn/otn/leftTicket/init",
+    "reason": "12306 客运服务页面提供余票、车次和席别查询及购票信息预填，限定该客运服务主机。",
+    "ids": [
+      "12306.list:2"
+    ]
+  },
+  {
+    "name": "12306",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.12306.cn"
+    ],
+    "evidence": "https://www.12306.cn/index/",
+    "reason": "中国铁路 12306 客运官网提供车次查询、购票及官方应用说明，只收客运主页，保留独立广告拦截。",
+    "ids": [
+      "12306.list:2"
+    ]
+  },
+  {
+    "name": "123Pan",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.123pan.com"
+    ],
+    "evidence": "https://www.123pan.com/",
+    "reason": "123 云盘官网展示存储与文件下载服务，仅纳入官方网站，不延伸到用户分享主机。",
+    "ids": [
+      "China.list:47"
+    ]
+  },
+  {
+    "name": "17House",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.17house.com"
+    ],
+    "evidence": "https://www.17house.com/",
+    "reason": "一起装修网家装服务和装修案例。",
+    "ids": [
+      "China.list:72"
+    ]
+  },
+  {
+    "name": "1905 Movie",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.1905.com"
+    ],
+    "evidence": "https://www.1905.com/",
+    "reason": "1905 电影网电影资讯及视频。",
+    "ids": [
+      "China.list:82"
+    ]
+  },
+  {
+    "name": "1ting",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.1ting.com"
+    ],
+    "evidence": "https://www.1ting.com/",
+    "reason": "一听音乐网歌曲、专辑和歌词。",
+    "ids": [
+      "China.list:86"
+    ]
+  },
+  {
+    "name": "21 Jingji",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.21jingji.com"
+    ],
+    "evidence": "https://www.21jingji.com/",
+    "reason": "21经济网／21世纪经济报道官方网站。",
+    "ids": [
+      "China.list:89"
+    ]
+  },
+  {
+    "name": "2265",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.2265.com"
+    ],
+    "evidence": "https://www.2265.com/",
+    "reason": "2265 安卓软件和游戏下载。",
+    "ids": [
+      "China.list:90"
+    ]
+  },
+  {
+    "name": "263 Cloud Communications",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.263.net"
+    ],
+    "evidence": "https://www.263.net/",
+    "reason": "263 云通信企业邮箱及会议服务。",
+    "ids": [
+      "China.list:95"
+    ]
+  },
+  {
+    "name": "3322 Software",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.32r.com"
+    ],
+    "evidence": "https://www.32r.com/",
+    "reason": "3322 软件下载站，首页提供电脑及移动应用下载。",
+    "ids": [
+      "China.list:103"
+    ]
+  },
+  {
+    "name": "37 Games",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.37.com"
+    ],
+    "evidence": "https://www.37.com/smd/aboutus/",
+    "reason": "37 游戏《神魔斗》网站提供游戏攻略、充值与客服导航。",
+    "ids": [
+      "China.list:150"
+    ]
+  },
+  {
+    "name": "3733 Games",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "open.3733.com"
+    ],
+    "evidence": "https://open.3733.com/document/basicServices",
+    "reason": "3733 游戏开发者文档介绍平台基础服务，仅收该开放平台文档主机。",
+    "ids": [
+      "China.list:151"
+    ]
+  },
+  {
+    "name": "39 Health",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.39.net"
+    ],
+    "evidence": "https://www.39.net/",
+    "reason": "39 健康网的公司介绍列明 www 入口及健康资讯服务，仅收网站。",
+    "ids": [
+      "China.list:161"
+    ]
+  },
+  {
+    "name": "3DMGame",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.3dmgame.com"
+    ],
+    "evidence": "https://www.3dmgame.com/s/about.html",
+    "reason": "3DM 游戏资讯与社区。",
+    "ids": [
+      "China.list:164"
+    ]
+  },
+  {
+    "name": "3elife",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.3elife.net"
+    ],
+    "evidence": "https://www.3elife.net/",
+    "reason": "三易生活科技媒体，仅收所列官网主机。",
+    "ids": [
+      "China.list:165"
+    ]
+  },
+  {
+    "name": "4Paradigm",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.4paradigm.com"
+    ],
+    "evidence": "https://www.4paradigm.com/",
+    "reason": "第四范式企业人工智能服务。",
+    "ids": [
+      "China.list:187"
+    ]
+  },
+  {
+    "name": "51Sole",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.51sole.com"
+    ],
+    "evidence": "https://www.51sole.com/",
+    "reason": "搜了网商业搜索与营销平台。",
+    "ids": [
+      "China.list:210"
+    ]
+  },
+  {
+    "name": "53KF",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.53kf.com"
+    ],
+    "evidence": "https://www.53kf.com/",
+    "reason": "53 快服在线客服系统。",
+    "ids": [
+      "China.list:219"
+    ]
+  },
+  {
+    "name": "58Pic",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.58pic.com"
+    ],
+    "evidence": "https://www.58pic.com/",
+    "reason": "千图网设计素材与图库，仅收所列官网主机。",
+    "ids": [
+      "China.list:235"
+    ]
+  },
+  {
+    "name": "7k7k",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.7k7k.com"
+    ],
+    "evidence": "https://www.7k7k.com/",
+    "reason": "7k7k 在线小游戏，仅收所列官网主机。",
+    "ids": [
+      "China.list:264"
+    ]
+  },
+  {
+    "name": "7Moor",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.7moor.com"
+    ],
+    "evidence": "https://www.7moor.com/",
+    "reason": "容联七陌在线客服系统，仅收所列官网主机。",
+    "ids": [
+      "China.list:265"
+    ]
+  },
+  {
+    "name": "8264",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.8264.com"
+    ],
+    "evidence": "https://www.8264.com/",
+    "reason": "8264 户外运动与旅行交流。",
+    "ids": [
+      "China.list:271"
+    ]
+  },
+  {
+    "name": "A5 Webmaster",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.admin5.com"
+    ],
+    "evidence": "https://www.admin5.com/",
+    "reason": "A5 站长网资讯与站长服务。",
+    "ids": [
+      "China.list:318"
+    ]
+  },
+  {
+    "name": "A9VG",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.a9vg.com"
+    ],
+    "evidence": "https://www.a9vg.com/",
+    "reason": "A9VG 电玩部落游戏资讯和论坛。",
+    "ids": [
+      "China.list:299"
+    ]
+  },
+  {
+    "name": "aardio",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "aardio.com"
+    ],
+    "evidence": "https://aardio.com/",
+    "reason": "aardio 官网介绍开发工具及语言。",
+    "ids": [
+      "China.list:301"
+    ]
+  },
+  {
+    "name": "ABC-CA Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.abc-ca.com"
+    ],
+    "evidence": "https://www.abc-ca.com/",
+    "reason": "农银汇理基金门户入口，仅收所列官网主机。",
+    "ids": [
+      "China.list:302"
+    ]
+  },
+  {
+    "name": "AcWing",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.acwing.com"
+    ],
+    "evidence": "https://www.acwing.com/",
+    "reason": "AcWing 课程与编程学习平台。",
+    "ids": [
+      "China.list:316"
+    ]
+  },
+  {
+    "name": "Agricultural Bank of China",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "app.abchina.com"
+    ],
+    "evidence": "https://www.abchina.com.cn/cn/",
+    "reason": "农业银行中文站链接该主机的 /branch/ 网点服务页面。",
+    "ids": [
+      "ABC.list:3",
+      "China.list:303"
+    ]
+  },
+  {
+    "name": "Agricultural Bank of China",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "eapply.abchina.com"
+    ],
+    "evidence": "https://www.abchina.com.cn/cn/",
+    "reason": "农业银行中文站的网点预约链接指向该主机的 /branch/queue/defaultquery。",
+    "ids": [
+      "ABC.list:3",
+      "China.list:303"
+    ]
+  },
+  {
+    "name": "Agricultural Bank of China",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "enjoy.abchina.com"
+    ],
+    "evidence": "https://www.abchina.com.cn/cn/",
+    "reason": "农业银行中文门户的生活缴费服务链接指向该主机的 /jf-pc/ 页面。",
+    "ids": [
+      "ABC.list:3",
+      "China.list:303"
+    ]
+  },
+  {
+    "name": "Agricultural Bank of China",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "ewealth.abchina.com"
+    ],
+    "evidence": "https://www.abchina.com.cn/cn/",
+    "reason": "农业银行中文站链接该主机的外汇牌价列表 /ForeignExchange/ListPrice/。",
+    "ids": [
+      "ABC.list:3",
+      "China.list:303"
+    ]
+  },
+  {
+    "name": "Agricultural Bank of China",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "perbank.abchina.com"
+    ],
+    "evidence": "https://www.abchina.com.cn/cn/",
+    "reason": "中国农业银行境内门户仍引用的个人网银主机，限该入口。",
+    "ids": [
+      "ABC.list:3",
+      "China.list:303"
+    ]
+  },
+  {
+    "name": "Agricultural Bank of China",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "vast.abchina.com"
+    ],
+    "evidence": "https://www.abchina.com.cn/cn/",
+    "reason": "中国农业银行中文站将该主机列为农行数字乡村平台。",
+    "ids": [
+      "ABC.list:3",
+      "China.list:303"
+    ]
+  },
+  {
+    "name": "Agricultural Bank of China",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.abchina.com"
+    ],
+    "evidence": "https://www.abchina.com/cn/aboutABC/ContactUs/",
+    "reason": "中国农业银行联系页列明的门户旧入口，迁移公告保留兼容访问，未将其当作新域名。",
+    "ids": [
+      "ABC.list:3",
+      "China.list:303"
+    ]
+  },
+  {
+    "name": "Aipai",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.aipai.com"
+    ],
+    "evidence": "https://www.aipai.com/",
+    "reason": "爱拍视频剪辑和录屏产品页。",
+    "ids": [
+      "China.list:341"
+    ]
+  },
+  {
+    "name": "Aizhan",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.aizhan.com"
+    ],
+    "evidence": "https://www.aizhan.com/",
+    "reason": "爱站网站分析工具，仅收所列官网主机。",
+    "ids": [
+      "China.list:353"
+    ]
+  },
+  {
+    "name": "Ali213",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.ali213.net"
+    ],
+    "evidence": "https://www.ali213.net/",
+    "reason": "游侠网游戏资讯、下载及社区。",
+    "ids": [
+      "China.list:357"
+    ]
+  },
+  {
+    "name": "Antiy",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "antiy.cn"
+    ],
+    "evidence": "https://antiy.cn/",
+    "reason": "安天集团中文官网介绍威胁检测与防御产品并链接移动安全站，仅收集团站。",
+    "ids": [
+      "AnTianKeJi.list:2"
+    ]
+  },
+  {
+    "name": "Antiy",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "antiy.com"
+    ],
+    "evidence": "https://antiy.com/",
+    "reason": "安天实验室中文官网介绍反病毒引擎，补品牌细分，保留第三轮 Antivirus 的独立用途。",
+    "ids": [
+      "AnTianKeJi.list:3"
+    ]
+  },
+  {
+    "name": "Antiy",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "avlsec.com"
+    ],
+    "evidence": "https://avlsec.com/",
+    "reason": "安天集团官网指向该安天移动安全官网，页面介绍移动终端防护。",
+    "ids": [
+      "AnTianKeJi.list:7"
+    ]
+  },
+  {
+    "name": "Antiy",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.antiy.com"
+    ],
+    "evidence": "https://www.antiy.com/",
+    "reason": "安天实验室独立核实的 www 官网页面介绍反病毒产品，保留第三轮 Antivirus 的独立用途。",
+    "ids": [
+      "AnTianKeJi.list:3"
+    ]
+  },
+  {
+    "name": "Antiy",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.avlyun.com"
+    ],
+    "evidence": "https://www.avlyun.com/",
+    "reason": "安天移动安全产品站说明与安天集团的关系，仅收产品展示站。",
+    "ids": [
+      "AnTianKeJi.list:9"
+    ]
+  },
+  {
+    "name": "Aoyou",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.aoyou.com"
+    ],
+    "evidence": "https://www.aoyou.com/index.html",
+    "reason": "遨游网佛山站介绍佛山出发的旅游线路和度假预订。",
+    "ids": [
+      "China.list:447"
+    ]
+  },
+  {
+    "name": "APlayBox",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "aplaybox.com"
+    ],
+    "evidence": "https://aplaybox.com/",
+    "reason": "模之屋三维模型创作与分享社区。",
+    "ids": [
+      "China.list:460"
+    ]
+  },
+  {
+    "name": "AppChina",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.appchina.com"
+    ],
+    "evidence": "https://www.appchina.com/aboutus.html",
+    "reason": "应用汇官方介绍列明应用平台域名。",
+    "ids": [
+      "China.list:462"
+    ]
+  },
+  {
+    "name": "Appinn",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.appinn.com"
+    ],
+    "evidence": "https://www.appinn.com/about/",
+    "reason": "小众软件官方介绍列明站点名称和域名。",
+    "ids": [
+      "China.list:464"
+    ]
+  },
+  {
+    "name": "Baihe",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "help.baihe.com"
+    ],
+    "evidence": "https://help.baihe.com/ql/index.php?action=list&cat=574&listid=28",
+    "reason": "百合网帮助中心明确平台域名。",
+    "ids": [
+      "China.list:499"
+    ]
+  },
+  {
+    "name": "Bank of Communications",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "apply.95559.com.cn"
+    ],
+    "evidence": "https://www.bankcomm.com/BankCommSite/default.shtml",
+    "reason": "交通银行门户直接链接人民币纪念币预约入口，限定境内预约业务。",
+    "ids": [
+      "BOCOM.list:2"
+    ]
+  },
+  {
+    "name": "Bank of Communications",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "arcs.95559.com.cn"
+    ],
+    "evidence": "https://www.bankcomm.com/BankCommSite/default.shtml",
+    "reason": "交通银行门户直接列出的智慧交易链服务入口，未扩展至境外分行或离岸网银。",
+    "ids": [
+      "BOCOM.list:2"
+    ]
+  },
+  {
+    "name": "Bank of Communications",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "bocom-gys.bankcomm.com"
+    ],
+    "evidence": "https://www.bankcomm.com/BankCommSite/default.shtml",
+    "reason": "交行官网采购公告旁明确链接交银供应商门户，仅收采购入口，排除全球集团主页和离岸网银。",
+    "ids": [
+      "BOCOM.list:4",
+      "China.list:509"
+    ]
+  },
+  {
+    "name": "Bank of Communications",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "ebank.95559.com.cn"
+    ],
+    "evidence": "https://www.bankcomm.com/BankCommSite/default.shtml",
+    "reason": "交通银行中文站企业业务区明确链接该主机的上门服务客户申请。",
+    "ids": [
+      "BOCOM.list:2"
+    ]
+  },
+  {
+    "name": "Bank of Communications",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "pbank.95559.com.cn"
+    ],
+    "evidence": "https://www.bankcomm.com/BankCommSite/default.shtml",
+    "reason": "交通银行中文站个人业务区的基金定投入口指向该主机。",
+    "ids": [
+      "BOCOM.list:2"
+    ]
+  },
+  {
+    "name": "Beijing Capital Airlines",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "jdair.net"
+    ],
+    "evidence": "https://jdair.net/",
+    "reason": "首都航空官网提供航班查询、订票和网上值机服务。",
+    "ids": [
+      "China.list:1873"
+    ]
+  },
+  {
+    "name": "Biancheng",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.biancheng.net"
+    ],
+    "evidence": "https://www.biancheng.net/",
+    "reason": "编程帮在线编程教程，仅收所列官网主机。",
+    "ids": [
+      "China.list:545"
+    ]
+  },
+  {
+    "name": "Bianews",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.bianews.com"
+    ],
+    "evidence": "https://www.bianews.com/",
+    "reason": "鞭牛士资讯页及应用入口。",
+    "ids": [
+      "China.list:546"
+    ]
+  },
+  {
+    "name": "Bianfeng",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "gameabc.com"
+    ],
+    "evidence": "https://gameabc.com/",
+    "reason": "边锋游戏大厅官方下载站，署名杭州边锋网络，浙B2-20090273-1，仅收官网。",
+    "ids": [
+      "BianFeng.list:32",
+      "China.list:1406"
+    ]
+  },
+  {
+    "name": "Bianfeng",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "home.bianfeng.com"
+    ],
+    "evidence": "https://home.bianfeng.com/about/",
+    "reason": "边锋网络关于页列杭州边锋网络技术有限公司及游戏导航。",
+    "ids": [
+      "BianFeng.list:27"
+    ]
+  },
+  {
+    "name": "Bianfeng",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.bianfeng.com"
+    ],
+    "evidence": "https://home.bianfeng.com/about/",
+    "reason": "边锋网络关于页明确链接的品牌主站。",
+    "ids": [
+      "BianFeng.list:27"
+    ]
+  },
+  {
+    "name": "Bianfeng",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.sweetystory.com"
+    ],
+    "evidence": "https://www.sweetystory.com/",
+    "reason": "掌心官网页脚署名杭州边锋网络，浙B2-20090273-51，按当前展示产品收录。",
+    "ids": [
+      "BianFeng.list:75"
+    ]
+  },
+  {
+    "name": "BJ Infobank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.bjinfobank.com"
+    ],
+    "evidence": "https://www.bjinfobank.com/indexShow.do?method=index",
+    "reason": "中国资讯行 INFOBANK 数据库服务。",
+    "ids": [
+      "China.list:585"
+    ]
+  },
+  {
+    "name": "BOB BNS Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.bobbns.com"
+    ],
+    "evidence": "https://www.bobbns.com/",
+    "reason": "中加基金官网标明中加基金管理有限公司，互联网产品及客户服务仅收本网站。",
+    "ids": [
+      "China.list:595"
+    ]
+  },
+  {
+    "name": "BokeCC",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.bokecc.com"
+    ],
+    "evidence": "https://www.bokecc.com/",
+    "reason": "www.bokecc.com 第一方页面介绍“获得场景视频”企业直播、云课堂和云点播。",
+    "ids": [
+      "China.list:610"
+    ]
+  },
+  {
+    "name": "Bosera Funds",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.bosera.com"
+    ],
+    "evidence": "https://www.bosera.com/index.html",
+    "reason": "www.bosera.com 第一方页面提供博时基金产品、信息披露和基金管理公司公告。",
+    "ids": [
+      "China.list:614"
+    ]
+  },
+  {
+    "name": "BOSS Zhipin",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.bosszhipin.com"
+    ],
+    "evidence": "https://www.bosszhipin.com/",
+    "reason": "BOSS 直聘官网提供职位信息和招聘沟通入口。",
+    "ids": [
+      "China.list:615"
+    ]
+  },
+  {
+    "name": "BTG Homeinns",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.bthhotels.com"
+    ],
+    "evidence": "https://www.bthhotels.com/",
+    "reason": "www.bthhotels.com 第一方页面明确首旅酒店集团、酒店品牌及预订。",
+    "ids": [
+      "China.list:621"
+    ]
+  },
+  {
+    "name": "Caitong Securities",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.ctsec.com"
+    ],
+    "evidence": "https://www.ctsec.com/",
+    "reason": "财通证券官网展示财富管理、投资银行和公司动态。",
+    "ids": [
+      "China.list:1067"
+    ]
+  },
+  {
+    "name": "Caixin",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "china.caixin.com"
+    ],
+    "evidence": "https://www.caixin.com/hot/hexungupiao.html",
+    "reason": "财新网政经频道使用该主机。",
+    "ids": [
+      "CaiXinChuanMei.list:4",
+      "China.list:655"
+    ]
+  },
+  {
+    "name": "Caixin",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "companies.caixin.com"
+    ],
+    "evidence": "https://www.caixin.com/hot/hexungupiao.html",
+    "reason": "财新网公司频道使用该主机发布企业新闻。",
+    "ids": [
+      "CaiXinChuanMei.list:4",
+      "China.list:655"
+    ]
+  },
+  {
+    "name": "Caixin",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "corp.caixin.com"
+    ],
+    "evidence": "https://corp.caixin.com/aboutus/",
+    "reason": "财新传媒公司介绍页面，限定公司官网主机。",
+    "ids": [
+      "CaiXinChuanMei.list:4",
+      "China.list:655"
+    ]
+  },
+  {
+    "name": "Caixin",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "cxdata.caixin.com"
+    ],
+    "evidence": "https://www.caixin.com/hot/hexungupiao.html",
+    "reason": "财新网数据通和大盘脉搏入口共同指向该主机。",
+    "ids": [
+      "CaiXinChuanMei.list:4",
+      "China.list:655"
+    ]
+  },
+  {
+    "name": "Caixin",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "economy.caixin.com"
+    ],
+    "evidence": "https://www.caixin.com/hot/hexungupiao.html",
+    "reason": "财新网中文导航的经济频道及经济报道链接指向该站。",
+    "ids": [
+      "CaiXinChuanMei.list:4",
+      "China.list:655"
+    ]
+  },
+  {
+    "name": "Caixin",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "finance.caixin.com"
+    ],
+    "evidence": "https://www.caixin.com/hot/hexungupiao.html",
+    "reason": "财新网中文导航的金融频道及金融报道链接指向该站。",
+    "ids": [
+      "CaiXinChuanMei.list:4",
+      "China.list:655"
+    ]
+  },
+  {
+    "name": "Caixin",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "mobile.caixin.com"
+    ],
+    "evidence": "https://www.caixin.com/hot/hexungupiao.html",
+    "reason": "财新网列出的应用下载入口，未扩展到安装包分发平台。",
+    "ids": [
+      "CaiXinChuanMei.list:4",
+      "China.list:655"
+    ]
+  },
+  {
+    "name": "Caixin",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "stock.caixin.com"
+    ],
+    "evidence": "https://www.caixin.com/hot/hexungupiao.html",
+    "reason": "财新网沪深股市栏目链接到该主机。",
+    "ids": [
+      "CaiXinChuanMei.list:4",
+      "China.list:655"
+    ]
+  },
+  {
+    "name": "Caixin",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "weekly.caixin.com"
+    ],
+    "evidence": "https://www.caixin.com/hot/hexungupiao.html",
+    "reason": "财新网中文导航将周刊入口指向该站。",
+    "ids": [
+      "CaiXinChuanMei.list:4",
+      "China.list:655"
+    ]
+  },
+  {
+    "name": "Caixin",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.caing.com"
+    ],
+    "evidence": "https://www.caixin.com/hot/hexungupiao.html",
+    "reason": "财新传媒反侵权公告第 7 号点名的旧入口，底稿复核其仍转至财新网。",
+    "ids": [
+      "CaiXinChuanMei.list:3"
+    ]
+  },
+  {
+    "name": "Caixin",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.caixin.com"
+    ],
+    "evidence": "https://www.caixin.com/",
+    "reason": "财新网国内新闻与订阅入口，未纳入海外版本。",
+    "ids": [
+      "CaiXinChuanMei.list:4",
+      "China.list:655"
+    ]
+  },
+  {
+    "name": "Camera360",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "camera360.com"
+    ],
+    "evidence": "https://camera360.com/",
+    "reason": "camera360.com 第一方页面明确品果科技、相机360等视觉创意产品，版权为成都品果科技有限公司。",
+    "ids": [
+      "China.list:661"
+    ]
+  },
+  {
+    "name": "CECPORT",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.cecport.com"
+    ],
+    "evidence": "https://www.cecport.com/invest",
+    "reason": "中电港公司介绍和公开材料列出此网站，限公司主站。",
+    "ids": [
+      "China.list:746"
+    ]
+  },
+  {
+    "name": "Changba",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "changba.com"
+    ],
+    "evidence": "https://changba.com/policy6.html",
+    "reason": "唱吧服务政策介绍网站和应用功能，仅收其网站主机。",
+    "ids": [
+      "China.list:763"
+    ]
+  },
+  {
+    "name": "China Eastern Airlines",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.ceair.com"
+    ],
+    "evidence": "https://www.ceair.com/zh/cny/home",
+    "reason": "中国东方航空公司资料列为航空运输服务入口，复核到中文人民币站，排除全球站。",
+    "ids": [
+      "China.list:742"
+    ]
+  },
+  {
+    "name": "China Guangfa Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "m.cgbchina.com.cn"
+    ],
+    "evidence": "https://www.cgbchina.com.cn/",
+    "reason": "广发银行官网移动设备访问分支明确将门户转到此主机。",
+    "ids": [
+      "CGB.list:4"
+    ]
+  },
+  {
+    "name": "China Guangfa Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "static.95508.com"
+    ],
+    "evidence": "https://static.95508.com/corporbank/corporlogin.jsp",
+    "reason": "广发银行企业网银在此主机提供登录页并链接广发官网，补足同值 China 行的分类证据。",
+    "ids": [
+      "CGB.list:2",
+      "China.list:283"
+    ]
+  },
+  {
+    "name": "China Guangfa Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.cgbchina.com.cn"
+    ],
+    "evidence": "https://www.cgbchina.com.cn/Info/17718993",
+    "reason": "广发银行采购公告由此主机发布，企业网银还链接到广发银行网站。",
+    "ids": [
+      "CGB.list:4"
+    ]
+  },
+  {
+    "name": "China Guangfa Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "xyk.cgbchina.com.cn"
+    ],
+    "evidence": "https://www.cgbchina.com.cn/",
+    "reason": "广发银行官网的信用卡页面移动访问分支明确指定此主机。",
+    "ids": [
+      "CGB.list:4"
+    ]
+  },
+  {
+    "name": "China Industrial Securities Global Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.xqfunds.com"
+    ],
+    "evidence": "https://www.xqfunds.com/",
+    "reason": "兴证全球基金官网提供基金、机构客户和账户查询入口。",
+    "ids": [
+      "China.list:3444"
+    ]
+  },
+  {
+    "name": "China PPP Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "cpppf.org"
+    ],
+    "evidence": "https://cpppf.org/",
+    "reason": "中国政企合作基金公开公司概况及公司治理资料。",
+    "ids": [
+      "China.list:1027"
+    ]
+  },
+  {
+    "name": "China Resources Yuanta Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.cryuantafund.com"
+    ],
+    "evidence": "https://www.cryuantafund.com/",
+    "reason": "华润元大基金公司官网提供公募基金、专户理财及客户服务。",
+    "ids": [
+      "China.list:1033"
+    ]
+  },
+  {
+    "name": "China Securities Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.cfund108.com"
+    ],
+    "evidence": "https://www.cfund108.com/",
+    "reason": "中信建投基金中文主站展示公司品牌，披露材料也列出此主机，排除中信建投国际。",
+    "ids": [
+      "China.list:755"
+    ]
+  },
+  {
+    "name": "China Southern Airlines",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "csair.com"
+    ],
+    "evidence": "https://csair.com/",
+    "reason": "中国南方航空官网提供机票和航班查询、机票预订。",
+    "ids": [
+      "China.list:1034"
+    ]
+  },
+  {
+    "name": "China Southern Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.nffund.com"
+    ],
+    "evidence": "https://www.nffund.com/",
+    "reason": "南方基金管理股份有限公司门户。",
+    "ids": [
+      "China.list:2433"
+    ]
+  },
+  {
+    "name": "China United Airlines",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.flycua.com"
+    ],
+    "evidence": "https://www.flycua.com/",
+    "reason": "中国联合航空官网介绍低价机票服务，只收该门户。",
+    "ids": [
+      "China.list:1346"
+    ]
+  },
+  {
+    "name": "China Youth Online",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "cyol.com"
+    ],
+    "evidence": "https://cyol.com/",
+    "reason": "中国青年报中青在线门户发布新闻和专题报道。",
+    "ids": [
+      "China.list:1073"
+    ]
+  },
+  {
+    "name": "Chinese MOOC",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.chinesemooc.org"
+    ],
+    "evidence": "https://www.chinesemooc.org/",
+    "reason": "华文慕课在线课程平台，仅收所列官网主机。",
+    "ids": [
+      "China.list:816"
+    ]
+  },
+  {
+    "name": "Chiphell",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.chiphell.com"
+    ],
+    "evidence": "https://www.chiphell.com/",
+    "reason": "Chiphell 用户体验交流社区，页面引用本站静态资源。",
+    "ids": [
+      "China.list:817"
+    ]
+  },
+  {
+    "name": "Chongdiantou",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.chongdiantou.com"
+    ],
+    "evidence": "https://www.chongdiantou.com/archives/198748.html",
+    "reason": "充电头网自述该域和 cdt.cn 均可访问本站。",
+    "ids": [
+      "China.list:819"
+    ]
+  },
+  {
+    "name": "Chongqing Fumin Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.fbank.com"
+    ],
+    "evidence": "https://www.fbank.com/",
+    "reason": "重庆富民银行官网展示境内银行业务，仅收该门户主机。",
+    "ids": [
+      "China.list:1311"
+    ]
+  },
+  {
+    "name": "Chongqing Fumin Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "wwwp.fbank.com"
+    ],
+    "evidence": "https://www.fbank.com/",
+    "reason": "重庆富民银行官网从该主机加载站点图标，仅证品牌资源。",
+    "ids": [
+      "China.list:1311"
+    ]
+  },
+  {
+    "name": "Chuancai Securities",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.cczq.com"
+    ],
+    "evidence": "https://www.cczq.com/",
+    "reason": "www.cczq.com 第一方明确川财证券、官方渠道警示和川财证券有限责任公司版权。",
+    "ids": [
+      "China.list:682"
+    ]
+  },
+  {
+    "name": "Chuangke Jiangren",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.ckjr001.com"
+    ],
+    "evidence": "https://www.ckjr001.com/",
+    "reason": "厦门创匠运营的创客匠人官网展示知识店铺服务，仅纳入厂商主页，排除客户店铺和租户。",
+    "ids": [
+      "CKJR.list:4"
+    ]
+  },
+  {
+    "name": "CICC",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.cicc.com"
+    ],
+    "evidence": "https://www.cicc.com/",
+    "reason": "中国国际金融股份有限公司中文官网，限该公司站点，不包括海外分支站。",
+    "ids": [
+      "China.list:835"
+    ]
+  },
+  {
+    "name": "CICC Wealth",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.ciccwm.com"
+    ],
+    "evidence": "https://www.ciccwm.com/ciccwmweb/",
+    "reason": "中金财富服务网站，仅收所列官网主机。",
+    "ids": [
+      "China.list:836"
+    ]
+  },
+  {
+    "name": "CJOL",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.cjol.com"
+    ],
+    "evidence": "https://www.cjol.com/aboutus/agreement-rms.html",
+    "reason": "人才热线用户协议列明招聘网站。",
+    "ids": [
+      "China.list:849"
+    ]
+  },
+  {
+    "name": "CNFOL",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "cnfol.com"
+    ],
+    "evidence": "https://cnfol.com/",
+    "reason": "中金在线财经资讯门户，与中金公司的企业网站分开。",
+    "ids": [
+      "China.list:987"
+    ]
+  },
+  {
+    "name": "CNNIC",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "bd.cnnic.cn"
+    ],
+    "evidence": "https://www.cnnic.cn/",
+    "reason": "中国互联网络信息中心中文站链接的中国互联网基础资源大数据平台。",
+    "ids": [
+      "CNNIC.list:14"
+    ]
+  },
+  {
+    "name": "CNNIC",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "cnnic.cn"
+    ],
+    "evidence": "https://cnnic.cn/",
+    "reason": "中国互联网络信息中心官方门户，提供统计报告和域名服务导航。",
+    "ids": [
+      "CNNIC.list:14"
+    ]
+  },
+  {
+    "name": "CNNIC",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "ipwhois.cnnic.cn"
+    ],
+    "evidence": "https://www.cnnic.cn/",
+    "reason": "中心首页的 IP 查询分支将地址提交到此 WHOIS 查询站，未包含被查询地址。",
+    "ids": [
+      "CNNIC.list:14"
+    ]
+  },
+  {
+    "name": "CNNIC",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "webwhois.cnnic.cn"
+    ],
+    "evidence": "https://www.cnnic.cn/",
+    "reason": "CNNIC 官网域名查询表单提交至该主机的 /WhoisServlet，限 WHOIS 服务。",
+    "ids": [
+      "CNNIC.list:14"
+    ]
+  },
+  {
+    "name": "CNNIC",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.cnnic.cn"
+    ],
+    "evidence": "https://www.cnnic.cn/",
+    "reason": "中国互联网络信息中心主站提供研究报告、域名和 IP 查询。",
+    "ids": [
+      "CNNIC.list:14"
+    ]
+  },
+  {
+    "name": "CNNIC",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.cnnic.net.cn"
+    ],
+    "evidence": "https://www.cnnic.net.cn/n4/2026/0930/c326-11686.html",
+    "reason": "CNNIC 中文门户引用的中心文章发布站，只收该站。",
+    "ids": [
+      "CNNIC.list:17"
+    ]
+  },
+  {
+    "name": "CNStock",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.cnstock.com"
+    ],
+    "evidence": "https://www.cnstock.com/",
+    "reason": "上海证券报旗下中国证券网新闻门户。",
+    "ids": [
+      "China.list:997"
+    ]
+  },
+  {
+    "name": "Cofool",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "cofool.com"
+    ],
+    "evidence": "https://cofool.com/",
+    "reason": "叩富网站提供模拟炒股及模拟比赛信息。",
+    "ids": [
+      "China.list:1009"
+    ]
+  },
+  {
+    "name": "CQVIP",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.cqvip.com"
+    ],
+    "evidence": "https://www.cqvip.com/",
+    "reason": "维普网列有科研辅助和个人文献产品入口。",
+    "ids": [
+      "China.list:1029"
+    ]
+  },
+  {
+    "name": "CR173",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.cr173.com"
+    ],
+    "evidence": "https://www.cr173.com/",
+    "reason": "官网标明西西软件园下载。",
+    "ids": [
+      "China.list:1030"
+    ]
+  },
+  {
+    "name": "CToutiao",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.ctoutiao.com"
+    ],
+    "evidence": "https://www.ctoutiao.com/",
+    "reason": "创头条面向国内创业者发布创业新闻和资讯。",
+    "ids": [
+      "China.list:1055"
+    ]
+  },
+  {
+    "name": "CYTS",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.cyts.com"
+    ],
+    "evidence": "https://www.cyts.com/",
+    "reason": "中青旅集团门户介绍公司沿革和旅游业务。",
+    "ids": [
+      "China.list:1074"
+    ]
+  },
+  {
+    "name": "CZ88",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "cz88.net"
+    ],
+    "evidence": "https://cz88.net/",
+    "reason": "纯真网络官网介绍国内 IP 地理位置库、离线库和工具产品，只收产品站。",
+    "ids": [
+      "China.list:1075"
+    ]
+  },
+  {
+    "name": "CZTV",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.cztv.com"
+    ],
+    "evidence": "https://www.cztv.com/",
+    "reason": "新蓝网介绍浙江广播电视集团新媒体及广播电视节目资源。",
+    "ids": [
+      "China.list:1076"
+    ]
+  },
+  {
+    "name": "Dalongyun",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.dalongyun.com"
+    ],
+    "evidence": "https://www.dalongyun.com/",
+    "reason": "大龙云电脑官网介绍云游戏和云电脑，未扩展至用户实例。",
+    "ids": [
+      "China.list:1085"
+    ]
+  },
+  {
+    "name": "Dangbei",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.dangbei.com"
+    ],
+    "evidence": "https://www.dangbei.com/",
+    "reason": "当贝官网提供投影仪、电视软件及应用市场的产品导航。",
+    "ids": [
+      "China.list:1088"
+    ]
+  },
+  {
+    "name": "DaoCloud",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "daocloud.io"
+    ],
+    "evidence": "https://daocloud.io/",
+    "reason": "道客 DaoCloud 官网页面介绍算力操作系统，限厂商主页，排除云租户和部署实例。",
+    "ids": [
+      "China.list:1094"
+    ]
+  },
+  {
+    "name": "Dazhihui",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "finchina.com"
+    ],
+    "evidence": "https://finchina.com/",
+    "reason": "大智慧财汇企业产品主页，仅收所见产品站。",
+    "ids": [
+      "China.list:1338"
+    ]
+  },
+  {
+    "name": "Dazhong News",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "dzwww.com"
+    ],
+    "evidence": "https://dzwww.com/",
+    "reason": "大众网提供地方新闻和时政报道。",
+    "ids": [
+      "China.list:1237"
+    ]
+  },
+  {
+    "name": "DD373",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.dd373.com"
+    ],
+    "evidence": "https://www.dd373.com/",
+    "reason": "官网标明嘟嘟网络游戏交易。",
+    "ids": [
+      "China.list:1111"
+    ]
+  },
+  {
+    "name": "DDOOO",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.ddooo.com"
+    ],
+    "evidence": "https://www.ddooo.com/",
+    "reason": "多多软件站提供软件、单机游戏及下载分类。",
+    "ids": [
+      "China.list:1113"
+    ]
+  },
+  {
+    "name": "DedeCMS",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.dedecms.com"
+    ],
+    "evidence": "https://www.dedecms.com/",
+    "reason": "织梦官网提供 DedeCMS 内容管理系统的产品及服务信息。",
+    "ids": [
+      "China.list:1115"
+    ]
+  },
+  {
+    "name": "Dgtle",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.dgtle.com"
+    ],
+    "evidence": "https://www.dgtle.com/",
+    "reason": "数字尾巴中文社区提供数码产品文章、视频和众测栏目。",
+    "ids": [
+      "China.list:1129"
+    ]
+  },
+  {
+    "name": "Diandian Data",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.diandian.com"
+    ],
+    "evidence": "https://www.diandian.com/",
+    "reason": "点点数据提供移动应用和游戏的查询分析服务。",
+    "ids": [
+      "China.list:1132"
+    ]
+  },
+  {
+    "name": "Diandian Kaihei",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "tuwan.com"
+    ],
+    "evidence": "https://tuwan.com/",
+    "reason": "官网展示点点开黑游戏服务，限该主机。",
+    "ids": [
+      "China.list:3130"
+    ]
+  },
+  {
+    "name": "Diandian Kaihei",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.tuwanjun.com"
+    ],
+    "evidence": "https://www.tuwanjun.com/",
+    "reason": "官网展示点点开黑游戏服务，限该主机。",
+    "ids": [
+      "China.list:3131"
+    ]
+  },
+  {
+    "name": "Dida365",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "dida365.com"
+    ],
+    "evidence": "https://dida365.com/",
+    "reason": "dida365.com 展示DIDA 待办与日历。",
+    "ids": [
+      "China.list:1136"
+    ]
+  },
+  {
+    "name": "Dingxiang",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.dingxiang-inc.com"
+    ],
+    "evidence": "https://www.dingxiang-inc.com/",
+    "reason": "顶象官网介绍业务安全产品，仅收厂商官网，不含客户站点和风控接口。",
+    "ids": [
+      "China.list:1149"
+    ]
+  },
+  {
+    "name": "DiyiYou",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.diyiyou.com"
+    ],
+    "evidence": "https://www.diyiyou.com/",
+    "reason": "第一手游网提供手游新闻、排行榜和下载导航。",
+    "ids": [
+      "China.list:1153"
+    ]
+  },
+  {
+    "name": "Doc88",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.doc88.com"
+    ],
+    "evidence": "https://www.doc88.com/",
+    "reason": "道客巴巴提供在线文档阅读和分享服务。",
+    "ids": [
+      "China.list:1172"
+    ]
+  },
+  {
+    "name": "Docin",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.docin.com"
+    ],
+    "evidence": "https://www.docin.com/",
+    "reason": "豆丁网提供文档分享和阅读服务。",
+    "ids": [
+      "China.list:1174"
+    ]
+  },
+  {
+    "name": "DocsChina",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "docschina.org"
+    ],
+    "evidence": "https://docschina.org/",
+    "reason": "印记中文项目主页提供中文前端开发文档，保留第三轮 Developer 用途。",
+    "ids": [
+      "China.list:1177"
+    ]
+  },
+  {
+    "name": "DoNews",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.donews.com"
+    ],
+    "evidence": "https://www.donews.com/",
+    "reason": "DoNews 提供国内科技、商业资讯及专题报道。",
+    "ids": [
+      "China.list:1181"
+    ]
+  },
+  {
+    "name": "Dongao",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.dongao.com"
+    ],
+    "evidence": "https://www.dongao.com/",
+    "reason": "东奥会计在线提供会计考试学习与培训栏目。",
+    "ids": [
+      "China.list:1182"
+    ]
+  },
+  {
+    "name": "Dongguan Radio and Television",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.sun0769.com"
+    ],
+    "evidence": "https://www.sun0769.com/",
+    "reason": "官网 www 入口用于东莞广播电视台本地资讯。",
+    "ids": [
+      "China.list:2904"
+    ]
+  },
+  {
+    "name": "Downxia",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.downxia.com"
+    ],
+    "evidence": "https://www.downxia.com/",
+    "reason": "当下软件园展示软件与下载信息。",
+    "ids": [
+      "China.list:1204"
+    ]
+  },
+  {
+    "name": "Duote",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.duote.com"
+    ],
+    "evidence": "https://www.duote.com/",
+    "reason": "官网标明多特软件站，仅收所列官网主机。",
+    "ids": [
+      "China.list:1224"
+    ]
+  },
+  {
+    "name": "Duxiu",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.duxiu.com"
+    ],
+    "evidence": "https://www.duxiu.com/login.jsp",
+    "reason": "读秀学术搜索登录入口，仅收该产品门户。",
+    "ids": [
+      "China.list:1226"
+    ]
+  },
+  {
+    "name": "DZSC",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.dzsc.com"
+    ],
+    "evidence": "https://www.dzsc.com/",
+    "reason": "维库电子市场网提供电子元器件和行业信息。",
+    "ids": [
+      "China.list:1235"
+    ]
+  },
+  {
+    "name": "Easou",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.easou.com"
+    ],
+    "evidence": "https://www.easou.com/",
+    "reason": "宜搜科技首页设有音乐和阅读导航。",
+    "ids": [
+      "China.list:1240"
+    ]
+  },
+  {
+    "name": "Eastday",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "eastday.com"
+    ],
+    "evidence": "https://eastday.com/",
+    "reason": "东方网发布上海地方新闻、热点及国内报道。",
+    "ids": [
+      "China.list:1241"
+    ]
+  },
+  {
+    "name": "Ebrun",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.ebrun.com"
+    ],
+    "evidence": "https://www.ebrun.com/",
+    "reason": "亿邦动力提供电商行业资讯、知识和会展服务。",
+    "ids": [
+      "China.list:1254"
+    ]
+  },
+  {
+    "name": "Elecfans",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.elecfans.com"
+    ],
+    "evidence": "https://www.elecfans.com/",
+    "reason": "电子发烧友网站提供电子技术资讯和行业内容。",
+    "ids": [
+      "China.list:1269"
+    ]
+  },
+  {
+    "name": "Eolink",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.eolink.com"
+    ],
+    "evidence": "https://www.eolink.com/",
+    "reason": "www.eolink.com 展示Eolink 接口管理。",
+    "ids": [
+      "China.list:1281"
+    ]
+  },
+  {
+    "name": "Erji",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.erji.net"
+    ],
+    "evidence": "https://www.erji.net/forum.php",
+    "reason": "官网标明耳机大家坛，仅收所列官网主机。",
+    "ids": [
+      "China.list:1283"
+    ]
+  },
+  {
+    "name": "Eudic",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "dict.eudic.net"
+    ],
+    "evidence": "https://www.eudic.net/v4/en/app/eudic",
+    "reason": "欧路词典产品页链接该主机的应用权限说明。",
+    "ids": [
+      "China.list:1289"
+    ]
+  },
+  {
+    "name": "Eudic",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "fanyi.godic.net"
+    ],
+    "evidence": "https://www.godic.net/",
+    "reason": "欧路软件的德语助手网站链接该主机提供德语在线翻译。",
+    "ids": [
+      "China.list:1454"
+    ]
+  },
+  {
+    "name": "Eudic",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "soft.godic.net"
+    ],
+    "evidence": "https://www.godic.net/",
+    "reason": "欧路软件的德语助手网站链接此软件产品页。",
+    "ids": [
+      "China.list:1454"
+    ]
+  },
+  {
+    "name": "Eudic",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.eudic.net"
+    ],
+    "evidence": "https://www.eudic.net/v4/en/app/eudic",
+    "reason": "欧路词典中文产品页介绍英汉词典与翻译功能，已复核此 HTTPS 页面。",
+    "ids": [
+      "China.list:1289"
+    ]
+  },
+  {
+    "name": "Eudic",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.frdic.com"
+    ],
+    "evidence": "https://www.eudic.net/v4/en/app/eudic",
+    "reason": "欧路词典官网将功能介绍指向法语助手主站，另有中文法语词典底稿。",
+    "ids": [
+      "China.list:1360"
+    ]
+  },
+  {
+    "name": "Eudic",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.godic.net"
+    ],
+    "evidence": "https://www.godic.net/",
+    "reason": "德语助手在线词典页面署名欧路软件，并链接欧路词典服务。",
+    "ids": [
+      "China.list:1454"
+    ]
+  },
+  {
+    "name": "Faloo",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.faloo.com"
+    ],
+    "evidence": "https://www.faloo.com/",
+    "reason": "官网标明飞卢小说阅读，仅收所列官网主机。",
+    "ids": [
+      "China.list:1302"
+    ]
+  },
+  {
+    "name": "Fang",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "gz.fang.com"
+    ],
+    "evidence": "https://gz.fang.com/",
+    "reason": "房天下广州站展示广州房地产和新房信息，限该地区网页。",
+    "ids": [
+      "China.list:1304"
+    ]
+  },
+  {
+    "name": "Fanli",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.fanli.com"
+    ],
+    "evidence": "https://www.fanli.com/",
+    "reason": "返利网展示商品优惠和购物信息。",
+    "ids": [
+      "China.list:1306"
+    ]
+  },
+  {
+    "name": "FinalShell",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.hostbuf.com"
+    ],
+    "evidence": "https://www.hostbuf.com/",
+    "reason": "FinalShell 官网提供客户端介绍、配置与更新日志，仅收产品站，排除远程连接目标。",
+    "ids": [
+      "China.list:1602"
+    ]
+  },
+  {
+    "name": "Foresight Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.foresightfund.com"
+    ],
+    "evidence": "https://www.foresightfund.com/",
+    "reason": "睿远基金官网介绍投资机构及基金客户端，列明客服渠道。",
+    "ids": [
+      "China.list:1352"
+    ]
+  },
+  {
+    "name": "FounderType",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.foundertype.com"
+    ],
+    "evidence": "https://www.foundertype.com/",
+    "reason": "方正字库提供字体下载、字库案例及定制服务入口。",
+    "ids": [
+      "China.list:1354"
+    ]
+  },
+  {
+    "name": "Fuanda Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.fadfunds.com"
+    ],
+    "evidence": "https://www.fadfunds.com/",
+    "reason": "富安达基金官网提供公司介绍、投研体系和客户服务栏目。",
+    "ids": [
+      "China.list:1301"
+    ]
+  },
+  {
+    "name": "Gaodun",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.gaodun.com"
+    ],
+    "evidence": "https://www.gaodun.com/",
+    "reason": "高顿教育提供升学和职业教育信息。",
+    "ids": [
+      "China.list:1416"
+    ]
+  },
+  {
+    "name": "Gaoxiao Job",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.gaoxiaojob.com"
+    ],
+    "evidence": "https://www.gaoxiaojob.com/",
+    "reason": "高校人才网提供高校招聘和高层次人才求职信息。",
+    "ids": [
+      "China.list:1418"
+    ]
+  },
+  {
+    "name": "Gcores",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.gcores.com"
+    ],
+    "evidence": "https://www.gcores.com/",
+    "reason": "机核网提供游戏文化内容及社区入口。",
+    "ids": [
+      "China.list:1426"
+    ]
+  },
+  {
+    "name": "Gfan",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "gfan.com"
+    ],
+    "evidence": "https://gfan.com/",
+    "reason": "机锋网提供移动终端、智能汽车和数码科技报道。",
+    "ids": [
+      "China.list:1436"
+    ]
+  },
+  {
+    "name": "Great Wall Securities",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "cgws.com"
+    ],
+    "evidence": "https://cgws.com/cczq/sygg/",
+    "reason": "长城证券官网的公告栏目使用此主机，仅收已核实的网页入口。",
+    "ids": [
+      "China.list:757"
+    ]
+  },
+  {
+    "name": "GreenTree Hotels",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.998.com"
+    ],
+    "evidence": "https://www.998.com/shtml/99/zh/index.html",
+    "reason": "格林酒店集团预订入口，仅收所列官网主机。",
+    "ids": [
+      "China.list:292"
+    ]
+  },
+  {
+    "name": "Guanaitong",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.guanaitong.com"
+    ],
+    "evidence": "https://www.guanaitong.com/",
+    "reason": "中智关爱通提供企业员工福利平台服务。",
+    "ids": [
+      "China.list:1488"
+    ]
+  },
+  {
+    "name": "Guangdong Talent",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.gdrc.com"
+    ],
+    "evidence": "https://www.gdrc.com/",
+    "reason": "www.gdrc.com 展示广东人才招聘。",
+    "ids": [
+      "China.list:1429"
+    ]
+  },
+  {
+    "name": "Gubei Water Town",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.wtown.com"
+    ],
+    "evidence": "https://www.wtown.com/pc/",
+    "reason": "古北水镇官网提供景区地图、景点介绍及园区公告。",
+    "ids": [
+      "China.list:3363"
+    ]
+  },
+  {
+    "name": "Guorong Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.gowinamc.com"
+    ],
+    "evidence": "https://www.gowinamc.com/",
+    "reason": "国融基金官网提供账户注册、交易登录及客户服务。",
+    "ids": [
+      "China.list:1472"
+    ]
+  },
+  {
+    "name": "Guosheng Securities",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.gszq.com"
+    ],
+    "evidence": "https://www.gszq.com/home",
+    "reason": "国盛证券官网展示公司及证券服务信息。",
+    "ids": [
+      "China.list:1479"
+    ]
+  },
+  {
+    "name": "Gwdang",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "gwdang.com"
+    ],
+    "evidence": "https://gwdang.com/",
+    "reason": "购物党官网提供商品价格比较服务。",
+    "ids": [
+      "China.list:1501"
+    ]
+  },
+  {
+    "name": "GX Airlines",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.gxairlines.com"
+    ],
+    "evidence": "https://www.gxairlines.com/stdair/homepage",
+    "reason": "北部湾航空官网介绍国内机票预订与航班查询服务。",
+    "ids": [
+      "China.list:1502"
+    ]
+  },
+  {
+    "name": "HaoFenShu",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.haofenshu.com"
+    ],
+    "evidence": "https://www.haofenshu.com/",
+    "reason": "好分数门户提供学生成绩分析、试题解析及教师服务。",
+    "ids": [
+      "China.list:1521"
+    ]
+  },
+  {
+    "name": "HaoFenShu",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.yunxiao.com"
+    ],
+    "evidence": "https://www.yunxiao.com/",
+    "reason": "好分数精准教学平台提供阅卷、考试分析和题库服务。",
+    "ids": [
+      "China.list:3584"
+    ]
+  },
+  {
+    "name": "Haoyisheng",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "cmechina.net"
+    ],
+    "evidence": "https://cmechina.net/",
+    "reason": "好医生继续医学教育平台入口，与同品牌中文官网合并收录。",
+    "ids": [
+      "China.list:957"
+    ]
+  },
+  {
+    "name": "Haoyisheng",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.haoyisheng.com"
+    ],
+    "evidence": "https://www.haoyisheng.com/",
+    "reason": "好医生官网展示品牌和医学教育产品，仅收该网站。",
+    "ids": [
+      "China.list:1529"
+    ]
+  },
+  {
+    "name": "HelloBike",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "hellobike.com"
+    ],
+    "evidence": "https://hellobike.com/",
+    "reason": "哈啰原品牌域的页面仍展示哈啰出行，与 hello-inc 的官网合并在同一细分。",
+    "ids": [
+      "China.list:1549"
+    ]
+  },
+  {
+    "name": "HelloBike",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.hello-inc.com"
+    ],
+    "evidence": "https://www.hello-inc.com/",
+    "reason": "哈啰官网介绍骑行、顺风车、租车等国内出行服务。",
+    "ids": [
+      "China.list:1548"
+    ]
+  },
+  {
+    "name": "Hexun",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.hexun.com"
+    ],
+    "evidence": "https://www.hexun.com/",
+    "reason": "官网标明和讯网，仅收所列官网主机。",
+    "ids": [
+      "China.list:1556"
+    ]
+  },
+  {
+    "name": "HNTV",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.hntv.tv"
+    ],
+    "evidence": "https://www.hntv.tv/",
+    "reason": "官网标明河南广播电视台大象网。",
+    "ids": [
+      "China.list:1588"
+    ]
+  },
+  {
+    "name": "HollyCRM",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.hollycrm.com"
+    ],
+    "evidence": "https://www.hollycrm.com/",
+    "reason": "合力亿捷官网介绍客户联络和在线客服产品。",
+    "ids": [
+      "China.list:1591"
+    ]
+  },
+  {
+    "name": "Homekoo",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.homekoo.com"
+    ],
+    "evidence": "https://www.homekoo.com/",
+    "reason": "官网标明尚品宅配家具商城。",
+    "ids": [
+      "China.list:1593"
+    ]
+  },
+  {
+    "name": "Hongde Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.hongdefund.com"
+    ],
+    "evidence": "https://www.hongdefund.com/",
+    "reason": "泓德基金管理有限公司官网展示公司及产品信息。",
+    "ids": [
+      "China.list:1595"
+    ]
+  },
+  {
+    "name": "Hongta Securities",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.hongtastock.com"
+    ],
+    "evidence": "https://www.hongtastock.com/",
+    "reason": "红塔证券官网展示合格投资者承诺函和公司身份。",
+    "ids": [
+      "China.list:1598"
+    ]
+  },
+  {
+    "name": "Howbuy",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.howbuy.com"
+    ],
+    "evidence": "https://www.howbuy.com/",
+    "reason": "官网标明好买财富基金服务。",
+    "ids": [
+      "China.list:1607"
+    ]
+  },
+  {
+    "name": "Huanqiu",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "huanqiu.com"
+    ],
+    "evidence": "https://huanqiu.com/",
+    "reason": "环球网新闻门户提供国内、财经、产业与地方栏目。",
+    "ids": [
+      "China.list:1615"
+    ]
+  },
+  {
+    "name": "Huashang Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "hsfund.com"
+    ],
+    "evidence": "https://hsfund.com/",
+    "reason": "华商基金站提供天利宝、理财与基金产品信息。",
+    "ids": [
+      "China.list:1609"
+    ]
+  },
+  {
+    "name": "Huatu",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.huatu.com"
+    ],
+    "evidence": "https://www.huatu.com/",
+    "reason": "官网标明华图教育公务员培训。",
+    "ids": [
+      "China.list:1617"
+    ]
+  },
+  {
+    "name": "Huize",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.huize.com"
+    ],
+    "evidence": "https://www.huize.com/",
+    "reason": "慧择保险网提供互联网保险产品信息。",
+    "ids": [
+      "China.list:1637"
+    ]
+  },
+  {
+    "name": "Hwabao Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.fsfund.com"
+    ],
+    "evidence": "https://www.fsfund.com/",
+    "reason": "华宝基金门户提供基金超市、专户理财和客户服务。",
+    "ids": [
+      "China.list:1366"
+    ]
+  },
+  {
+    "name": "Ibaotu",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "ibaotu.com"
+    ],
+    "evidence": "https://ibaotu.com/",
+    "reason": "包图网提供正版商用图片、视频、音乐等设计素材。",
+    "ids": [
+      "China.list:1669"
+    ]
+  },
+  {
+    "name": "IDCquan",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.idcquan.com"
+    ],
+    "evidence": "https://www.idcquan.com/",
+    "reason": "中国 IDC 圈提供数据中心行业新闻和产业资讯。",
+    "ids": [
+      "China.list:1734"
+    ]
+  },
+  {
+    "name": "iGao7",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.igao7.com"
+    ],
+    "evidence": "https://www.igao7.com/",
+    "reason": "官网标明爱搞机数码评测。",
+    "ids": [
+      "China.list:1749"
+    ]
+  },
+  {
+    "name": "iHeima",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "iheima.com"
+    ],
+    "evidence": "https://iheima.com/",
+    "reason": "i黑马发布创业、创新和科技行业资讯。",
+    "ids": [
+      "China.list:1754"
+    ]
+  },
+  {
+    "name": "iMOOC",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.imooc.com"
+    ],
+    "evidence": "https://www.imooc.com/",
+    "reason": "慕课网提供编程课程、实战课和学习路径。",
+    "ids": [
+      "China.list:1770"
+    ]
+  },
+  {
+    "name": "indienova",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "indienova.com"
+    ],
+    "evidence": "https://indienova.com/",
+    "reason": "indienova.com 展示indienova 独立游戏社区。",
+    "ids": [
+      "China.list:1775"
+    ]
+  },
+  {
+    "name": "IP138",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "ip138.com"
+    ],
+    "evidence": "https://ip138.com/",
+    "reason": "IP138 首页提供地址归属地、邮政编码和号码归属地查询。",
+    "ids": [
+      "China.list:1784"
+    ]
+  },
+  {
+    "name": "iRanshao",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "iranshao.com"
+    ],
+    "evidence": "https://iranshao.com/",
+    "reason": "爱燃烧提供马拉松、越野赛事、训练和装备资讯。",
+    "ids": [
+      "China.list:1796"
+    ]
+  },
+  {
+    "name": "IT Sky",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.itsk.com"
+    ],
+    "evidence": "https://www.itsk.com/",
+    "reason": "IT 天空提供系统部署和驱动工具的产品导航。",
+    "ids": [
+      "China.list:1812"
+    ]
+  },
+  {
+    "name": "IT168",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.it168.com"
+    ],
+    "evidence": "https://www.it168.com/",
+    "reason": "官网标明盛拓优讯 IT168。",
+    "ids": [
+      "China.list:1805"
+    ]
+  },
+  {
+    "name": "ITMop",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.itmop.com"
+    ],
+    "evidence": "https://www.itmop.com/",
+    "reason": "IT 猫扑提供电脑和移动应用分类、下载与教程。",
+    "ids": [
+      "China.list:1810"
+    ]
+  },
+  {
+    "name": "IYingDi",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "iyingdi.com"
+    ],
+    "evidence": "https://iyingdi.com/",
+    "reason": "旅法师营地官网展示玩家社区、卡牌游戏及赛事栏目，仅收社区首页。",
+    "ids": [
+      "China.list:1819"
+    ]
+  },
+  {
+    "name": "Jandan",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "jandan.net"
+    ],
+    "evidence": "https://jandan.net/",
+    "reason": "煎蛋网提供中文网络资讯、热榜和社区内容。",
+    "ids": [
+      "China.list:1827"
+    ]
+  },
+  {
+    "name": "Jia.com",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.jia.com"
+    ],
+    "evidence": "https://www.jia.com/",
+    "reason": "齐家网展示家装平台、装修公司与齐家应用下载。",
+    "ids": [
+      "China.list:1927"
+    ]
+  },
+  {
+    "name": "Jiangsu Broadcasting Corporation",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "jsbc.com"
+    ],
+    "evidence": "https://jsbc.com/",
+    "reason": "江苏广播电视总台机构介绍及总台动态。",
+    "ids": [
+      "China.list:1985"
+    ]
+  },
+  {
+    "name": "Jianguoyun",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.jianguoyun.com"
+    ],
+    "evidence": "https://www.jianguoyun.com/",
+    "reason": "坚果云门户提供文档同步与团队协作，仅收厂商官网。",
+    "ids": [
+      "China.list:1930"
+    ]
+  },
+  {
+    "name": "Jiaodong Online",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.jiaodong.net"
+    ],
+    "evidence": "https://www.jiaodong.net/",
+    "reason": "胶东在线烟台新闻门户，页面标注烟台市融媒体中心。",
+    "ids": [
+      "China.list:1936"
+    ]
+  },
+  {
+    "name": "Jiayuan",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "images3.jyimg.com"
+    ],
+    "evidence": "https://www.jiayuan.com/",
+    "reason": "世纪佳缘官网引用的图片资源主机，不纳入其他图片分发域。",
+    "ids": [
+      "China.list:2004"
+    ]
+  },
+  {
+    "name": "Jiayuan",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.jiayuan.com"
+    ],
+    "evidence": "https://www.jiayuan.com/",
+    "reason": "世纪佳缘婚恋交友入口，仅收所列官网主机。",
+    "ids": [
+      "China.list:1942"
+    ]
+  },
+  {
+    "name": "Jinjiang Literature City",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.jjwxc.net"
+    ],
+    "evidence": "https://www.jjwxc.net/",
+    "reason": "晋江文学城小说阅读及作品库入口。",
+    "ids": [
+      "China.list:1969"
+    ]
+  },
+  {
+    "name": "Jinri Shici",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.jinrishici.com"
+    ],
+    "evidence": "https://www.jinrishici.com/",
+    "reason": "今日诗词推荐服务及开放接口文档。",
+    "ids": [
+      "China.list:1958"
+    ]
+  },
+  {
+    "name": "Jiqizhixin",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "jiqizhixin.com"
+    ],
+    "evidence": "https://jiqizhixin.com/",
+    "reason": "机器之心数据服务介绍与访问入口。",
+    "ids": [
+      "China.list:1964"
+    ]
+  },
+  {
+    "name": "Job910",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.job910.com"
+    ],
+    "evidence": "https://www.job910.com/",
+    "reason": "万行教师人才网提供招聘与简历投递服务。",
+    "ids": [
+      "China.list:1975"
+    ]
+  },
+  {
+    "name": "Jumei",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "jumei.com"
+    ],
+    "evidence": "https://jumei.com/",
+    "reason": "聚美优品关于页及商品优惠信息。",
+    "ids": [
+      "China.list:1997"
+    ]
+  },
+  {
+    "name": "Juneyao Air",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.juneyaoair.com"
+    ],
+    "evidence": "https://www.juneyaoair.com/home",
+    "reason": "吉祥航空客运官网首页，仅收该站点，未纳入其他资源域。",
+    "ids": [
+      "China.list:1998"
+    ]
+  },
+  {
+    "name": "Juxia",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.juxia.com"
+    ],
+    "evidence": "https://www.juxia.com/",
+    "reason": "聚侠网游戏攻略、手游和应用资讯。",
+    "ids": [
+      "China.list:2000"
+    ]
+  },
+  {
+    "name": "KF5",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.kf5.com"
+    ],
+    "evidence": "https://www.kf5.com/about.html",
+    "reason": "成都逸创云客服的 KF5 官网介绍客服产品，未收录下属客户工单站。",
+    "ids": [
+      "China.list:2029"
+    ]
+  },
+  {
+    "name": "Kingdee",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.kingdee.com"
+    ],
+    "evidence": "https://www.kingdee.com/company/",
+    "reason": "金蝶集团公司页介绍企业管理软件及 SaaS 业务，限金蝶中文官网。",
+    "ids": [
+      "China.list:2032"
+    ]
+  },
+  {
+    "name": "Knews",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.kankanews.com"
+    ],
+    "evidence": "https://www.kankanews.com/aboutcn/products.html",
+    "reason": "看看新闻的产品介绍页明确其为上海广播电视台电视新闻中心客户端，限官网。",
+    "ids": [
+      "China.list:2015"
+    ]
+  },
+  {
+    "name": "Kongfz",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.kongfz.com"
+    ],
+    "evidence": "https://www.kongfz.com/help/aboutus.php",
+    "reason": "孔夫子旧书网官网介绍古旧图书交易、书店和拍卖业务。",
+    "ids": [
+      "China.list:2039"
+    ]
+  },
+  {
+    "name": "Lanhu",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "lanhuapp.com"
+    ],
+    "evidence": "https://lanhuapp.com/",
+    "reason": "蓝湖主页展示蓝湖设计交付和团队在线协作产品。",
+    "ids": [
+      "China.list:2103"
+    ]
+  },
+  {
+    "name": "Laomaotao",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.laomaotao.net"
+    ],
+    "evidence": "https://www.laomaotao.net/",
+    "reason": "老毛桃官网标注品牌网址并提供下载导航，限本站。",
+    "ids": [
+      "China.list:2126"
+    ]
+  },
+  {
+    "name": "Ledu",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.ledu.com"
+    ],
+    "evidence": "https://www.ledu.com/",
+    "reason": "乐都网主页提供网页游戏平台、游戏运营、账号和充值服务，并标注杭州妙珠网络科技有限公司。",
+    "ids": [
+      "China.list:2143"
+    ]
+  },
+  {
+    "name": "Leidian Emulator",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "help.ldmnq.com"
+    ],
+    "evidence": "https://help.ldmnq.com/docs/eXiTV3xo/800187326",
+    "reason": "雷电模拟器官方帮助中心提供产品命令行指南，仅收国内文档主机。",
+    "ids": [
+      "China.list:2138"
+    ]
+  },
+  {
+    "name": "LeiGod",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.leigod.com"
+    ],
+    "evidence": "https://www.leigod.com/about.html",
+    "reason": "公司介绍列明雷神加速器由雷神（武汉）信息技术有限公司提供，仅收产品官网。",
+    "ids": [
+      "China.list:2145"
+    ]
+  },
+  {
+    "name": "Leikeji",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.leikeji.com"
+    ],
+    "evidence": "https://www.leikeji.com/about",
+    "reason": "雷科技关于页说明其为科技新媒体机构，运营雷科技、小雷哔哔、电车通等科技内容产品。",
+    "ids": [
+      "China.list:2146"
+    ]
+  },
+  {
+    "name": "Leiphone",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.leiphone.com"
+    ],
+    "evidence": "https://www.leiphone.com/us/index",
+    "reason": "雷峰网公司介绍页说明其智能技术媒体和信息服务业务。",
+    "ids": [
+      "China.list:2147"
+    ]
+  },
+  {
+    "name": "Leiting Games",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "home.leiting.com"
+    ],
+    "evidence": "https://home.leiting.com/event.html",
+    "reason": "雷霆游戏关于页说明其为吉比特旗下游戏运营平台。",
+    "ids": [
+      "China.list:2148"
+    ]
+  },
+  {
+    "name": "Leju",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.leju.com"
+    ],
+    "evidence": "https://www.leju.com/bj/",
+    "reason": "乐居北京站新房和房价信息，限所示地区页。",
+    "ids": [
+      "China.list:2149"
+    ]
+  },
+  {
+    "name": "Libaclub",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.libaclub.com"
+    ],
+    "evidence": "https://www.libaclub.com/",
+    "reason": "篱笆网家庭生活、房产及装修社区。",
+    "ids": [
+      "China.list:2166"
+    ]
+  },
+  {
+    "name": "LibVideo",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.libvideo.com"
+    ],
+    "evidence": "https://www.libvideo.com/",
+    "reason": "该站页面自称“知识视界”视频教育资源库，列出教育分类与视频内容，并注明运营公司及备案信息。",
+    "ids": [
+      "China.list:21"
+    ]
+  },
+  {
+    "name": "Linsn",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.linsn.com"
+    ],
+    "evidence": "https://www.linsn.com/",
+    "reason": "灵星雨官网介绍LED显示系统软硬件与控制产品，并明确列出官方网站 www.linsn.com。",
+    "ids": [
+      "China.list:2178"
+    ]
+  },
+  {
+    "name": "Liulishuo",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "lingome.liulishuo.com"
+    ],
+    "evidence": "https://lingome.liulishuo.com/user_service_agreement",
+    "reason": "流利说官方用户协议列明上海运营主体和产品，限协议发布主机。",
+    "ids": [
+      "China.list:2182"
+    ]
+  },
+  {
+    "name": "Liulishuo",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "llsapp.com"
+    ],
+    "evidence": "https://llsapp.com/",
+    "reason": "流利说英语学习产品及课程入口。",
+    "ids": [
+      "China.list:2194"
+    ]
+  },
+  {
+    "name": "Liulishuo",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "llscdn.com"
+    ],
+    "evidence": "https://llscdn.com/",
+    "reason": "流利说英语课程展示页面，根主机独立核实，未按域名推断整个 CDN。",
+    "ids": [
+      "China.list:2195"
+    ]
+  },
+  {
+    "name": "Live800",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.live800.com"
+    ],
+    "evidence": "https://www.live800.com/about/index.html",
+    "reason": "Live800 官网介绍成都天润金铠甲科技研发的客服系统，未扩至客户站点。",
+    "ids": [
+      "China.list:2184"
+    ]
+  },
+  {
+    "name": "Lixinger",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.lixinger.com"
+    ],
+    "evidence": "https://www.lixinger.com/marketing/disclaimer",
+    "reason": "理杏仁官网说明证券数据和算法服务，限定已核实的门户。",
+    "ids": [
+      "China.list:2187"
+    ]
+  },
+  {
+    "name": "Loupan",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.loupan.com"
+    ],
+    "evidence": "https://www.loupan.com/",
+    "reason": "楼盘网房产信息与城市代理服务。",
+    "ids": [
+      "China.list:2207"
+    ]
+  },
+  {
+    "name": "Lucky Air",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.luckyair.net"
+    ],
+    "evidence": "https://www.luckyair.net/m/modules/content/pages/content/index?id=642fb6a623ce2f2aaa4b6f7d",
+    "reason": "云南祥鹏航空隐私政策列出本官方网站及运营主体，限所列官网主机。",
+    "ids": [
+      "China.list:2217"
+    ]
+  },
+  {
+    "name": "MageEdu",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.magedu.com"
+    ],
+    "evidence": "https://www.magedu.com/",
+    "reason": "马哥教育官网介绍 Linux 云计算和开发运维课程。",
+    "ids": [
+      "China.list:2245"
+    ]
+  },
+  {
+    "name": "Manmanbuy",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "help.manmanbuy.com"
+    ],
+    "evidence": "https://help.manmanbuy.com/",
+    "reason": "慢慢买帮助中心说明商品比价与历史价格查询业务，限帮助站点。",
+    "ids": [
+      "China.list:2255"
+    ]
+  },
+  {
+    "name": "Mars Era",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.hxsd.com"
+    ],
+    "evidence": "https://www.hxsd.com/",
+    "reason": "火星时代提供数字艺术设计教育培训信息。",
+    "ids": [
+      "China.list:1662"
+    ]
+  },
+  {
+    "name": "Mayi HR",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.mayihr.com"
+    ],
+    "evidence": "https://www.mayihr.com/solution/about-2",
+    "reason": "蚂蚁 HR 官网列明运营主体上海微聘信息科技有限公司及人力资源业务。",
+    "ids": [
+      "China.list:2267"
+    ]
+  },
+  {
+    "name": "MBAlib",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.mbalib.com"
+    ],
+    "evidence": "https://www.mbalib.com/",
+    "reason": "MBA 智库中文主页提供管理百科和学习资源。",
+    "ids": [
+      "China.list:2269"
+    ]
+  },
+  {
+    "name": "Meifang",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.meifang.com"
+    ],
+    "evidence": "https://www.meifang.com/about/fzlc/",
+    "reason": "美房网发展历程记录启用的官方网站和房产信息业务。",
+    "ids": [
+      "China.list:2283"
+    ]
+  },
+  {
+    "name": "Meiqia",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.meiqia.com"
+    ],
+    "evidence": "https://www.meiqia.com/about",
+    "reason": "成都美洽网络科技有限公司的公司介绍页展示客服产品，限厂商站点。",
+    "ids": [
+      "China.list:2288"
+    ]
+  },
+  {
+    "name": "Meishi China",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.meishichina.com"
+    ],
+    "evidence": "https://www.meishichina.com/",
+    "reason": "美食天下菜谱、食材及社区入口。",
+    "ids": [
+      "China.list:2289"
+    ]
+  },
+  {
+    "name": "MikeCRM",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.mikecrm.com"
+    ],
+    "evidence": "https://www.mikecrm.com/about",
+    "reason": "麦客 CRM 官网说明在线表单和信息收集服务，未纳入客户表单地址。",
+    "ids": [
+      "China.list:2325"
+    ]
+  },
+  {
+    "name": "Ming Yuan Cloud",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "fdcyun.com"
+    ],
+    "evidence": "https://fdcyun.com/",
+    "reason": "明源云运维产品站展示环境监控与应用巡检服务，仅限产品站。",
+    "ids": [
+      "China.list:1312"
+    ]
+  },
+  {
+    "name": "Ming Yuan Cloud",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.mingyuanyun.com"
+    ],
+    "evidence": "https://www.mingyuanyun.com/",
+    "reason": "明源云地产与资产管理解决方案展示页。",
+    "ids": [
+      "China.list:2328"
+    ]
+  },
+  {
+    "name": "Ming Yuan Cloud",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.mypaas.com"
+    ],
+    "evidence": "https://www.mypaas.com/",
+    "reason": "明源云不动产运营解决方案页，未核实下属客户站点。",
+    "ids": [
+      "China.list:2403"
+    ]
+  },
+  {
+    "name": "Moka HR",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.mokahr.com"
+    ],
+    "evidence": "https://www.mokahr.com/about",
+    "reason": "Moka 官网介绍人力资源管理平台，限定公司主页，排除客户招聘子站。",
+    "ids": [
+      "China.list:2358"
+    ]
+  },
+  {
+    "name": "Mubu",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "mubu.com"
+    ],
+    "evidence": "https://mubu.com/home",
+    "reason": "幕布大纲笔记和思维导图产品页面。",
+    "ids": [
+      "China.list:2380"
+    ]
+  },
+  {
+    "name": "MyDrivers",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.mydrivers.com"
+    ],
+    "evidence": "https://www.mydrivers.com/contact/Company.html",
+    "reason": "快科技公司页明确自述科技资讯、产品测评及驱动服务。",
+    "ids": [
+      "China.list:2395"
+    ]
+  },
+  {
+    "name": "Oeeee",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.oeeee.com"
+    ],
+    "evidence": "https://www.oeeee.com/",
+    "reason": "奥一网提供地方新闻、数字报及政经栏目，页面标明广东运营主体。",
+    "ids": [
+      "China.list:2462"
+    ]
+  },
+  {
+    "name": "Offcn",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.offcn.com"
+    ],
+    "evidence": "https://www.offcn.com/",
+    "reason": "中公教育公务员考试培训及报名信息入口。",
+    "ids": [
+      "China.list:2463"
+    ]
+  },
+  {
+    "name": "Oldboy Education",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.oldboyedu.com"
+    ],
+    "evidence": "https://www.oldboyedu.com/",
+    "reason": "老男孩教育培训站，旧专项核对了课程和校区资料。",
+    "ids": [
+      "China.list:2473"
+    ]
+  },
+  {
+    "name": "Oneyac",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.oneyac.com"
+    ],
+    "evidence": "https://www.oneyac.com/page/comp_about.html",
+    "reason": "唯样商城公司介绍列出厦门唯样科技有限公司及电子元器件业务。",
+    "ids": [
+      "China.list:2482"
+    ]
+  },
+  {
+    "name": "Onlinedown",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.onlinedown.net"
+    ],
+    "evidence": "https://www.onlinedown.net/",
+    "reason": "华军软件园软件下载及发布入口。",
+    "ids": [
+      "China.list:2483"
+    ]
+  },
+  {
+    "name": "Oray",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.oray.com"
+    ],
+    "evidence": "https://www.oray.com/",
+    "reason": "贝锐门户介绍花生壳和向日葵产品，限公司站，未扩展至动态域名、用户终端。",
+    "ids": [
+      "China.list:2502"
+    ]
+  },
+  {
+    "name": "Orient Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.orient-fund.com"
+    ],
+    "evidence": "https://www.orient-fund.com/",
+    "reason": "东方基金管理股份有限公司服务首页。",
+    "ids": [
+      "China.list:2503"
+    ]
+  },
+  {
+    "name": "Orient Securities Asset Management",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.dfham.com"
+    ],
+    "evidence": "https://www.dfham.com/",
+    "reason": "官网标明上海东方证券资产管理。",
+    "ids": [
+      "China.list:1124"
+    ]
+  },
+  {
+    "name": "Panorama Network",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.p5w.net"
+    ],
+    "evidence": "https://www.p5w.net/",
+    "reason": "全景网资本市场信息及企业服务页。",
+    "ids": [
+      "China.list:2523"
+    ]
+  },
+  {
+    "name": "Pharmacodia",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "pharmacodia.com"
+    ],
+    "evidence": "https://pharmacodia.com/",
+    "reason": "药渡官网介绍药械数据平台及临床试验追踪服务。",
+    "ids": [
+      "China.list:2541"
+    ]
+  },
+  {
+    "name": "Pigai",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.pigai.org"
+    ],
+    "evidence": "https://www.pigai.org/",
+    "reason": "批改网提供英文作文自动评分和逐句反馈。",
+    "ids": [
+      "China.list:2548"
+    ]
+  },
+  {
+    "name": "PingPlusPlus",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.pingxx.com"
+    ],
+    "evidence": "https://www.pingxx.com/",
+    "reason": "Ping++ 官网展示聚合支付和分账接口方案，仅收厂商主页。",
+    "ids": [
+      "China.list:2555"
+    ]
+  },
+  {
+    "name": "PingWest",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.pingwest.com"
+    ],
+    "evidence": "https://www.pingwest.com/",
+    "reason": "品玩的科技报道与内容平台。",
+    "ids": [
+      "China.list:2554"
+    ]
+  },
+  {
+    "name": "Pintu360",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.pintu360.com"
+    ],
+    "evidence": "https://www.pintu360.com/",
+    "reason": "品途网科技资讯门户，仅收所列官网主机。",
+    "ids": [
+      "China.list:2556"
+    ]
+  },
+  {
+    "name": "PKULaw",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.pkulaw.com"
+    ],
+    "evidence": "https://www.pkulaw.com/",
+    "reason": "北大法宝法律法规数据库检索入口。",
+    "ids": [
+      "China.list:2561"
+    ]
+  },
+  {
+    "name": "Qianlima",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.qianlima.com"
+    ],
+    "evidence": "https://www.qianlima.com/",
+    "reason": "千里马招标网发布招投标采购信息。",
+    "ids": [
+      "China.list:2631"
+    ]
+  },
+  {
+    "name": "Qianzhan",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.qianzhan.com"
+    ],
+    "evidence": "https://www.qianzhan.com/",
+    "reason": "前瞻网提供行业分析及研究报告。",
+    "ids": [
+      "China.list:2633"
+    ]
+  },
+  {
+    "name": "Qiaobutang",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "cv.qiaobutang.com"
+    ],
+    "evidence": "https://cv.qiaobutang.com/",
+    "reason": "乔布简历模板和求职指导。",
+    "ids": [
+      "China.list:2634"
+    ]
+  },
+  {
+    "name": "Qichamao",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.qichamao.com"
+    ],
+    "evidence": "https://www.qichamao.com/usercenter/preLogin",
+    "reason": "企查猫企业工商与信用信息查询。",
+    "ids": [
+      "China.list:2636"
+    ]
+  },
+  {
+    "name": "Qiche Dashi",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.qcds.com"
+    ],
+    "evidence": "https://www.qcds.com/",
+    "reason": "汽车大师连接用户、技师和维修培训。",
+    "ids": [
+      "China.list:2588"
+    ]
+  },
+  {
+    "name": "Qingdao Metro",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "qd-metro.com"
+    ],
+    "evidence": "https://qd-metro.com/",
+    "reason": "青岛地铁集团及轨道交通公告入口。",
+    "ids": [
+      "China.list:2608"
+    ]
+  },
+  {
+    "name": "Qingdao News",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.qingdaonews.com"
+    ],
+    "evidence": "https://www.qingdaonews.com/",
+    "reason": "青岛新闻网地方资讯门户。",
+    "ids": [
+      "China.list:2649"
+    ]
+  },
+  {
+    "name": "Qizuang",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.qizuang.com"
+    ],
+    "evidence": "https://www.qizuang.com/",
+    "reason": "齐装网装修服务和装修公司查询。",
+    "ids": [
+      "China.list:2668"
+    ]
+  },
+  {
+    "name": "Qudong",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.qudong.com"
+    ],
+    "evidence": "https://www.qudong.com/",
+    "reason": "驱动中国科技与消费电子资讯网站。",
+    "ids": [
+      "China.list:2690"
+    ]
+  },
+  {
+    "name": "Qunjielong",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.qunjielong.com"
+    ],
+    "evidence": "https://www.qunjielong.com/",
+    "reason": "群接龙提供社群接龙服务。",
+    "ids": [
+      "China.list:2694"
+    ]
+  },
+  {
+    "name": "Qyer",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "fes.qyerstatic.com"
+    ],
+    "evidence": "https://www.qyer.com/",
+    "reason": "穷游网中文主页引用该主机的站点图标，仅收此静态主机。",
+    "ids": [
+      "China.list:2699"
+    ]
+  },
+  {
+    "name": "Qyer",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.qyer.com"
+    ],
+    "evidence": "https://www.qyer.com/",
+    "reason": "穷游网中文旅行攻略和分享社区，限该平台主页。",
+    "ids": [
+      "China.list:2698"
+    ]
+  },
+  {
+    "name": "Rong360",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.rong360.com"
+    ],
+    "evidence": "https://www.rong360.com/",
+    "reason": "融360金融信息搜索服务。",
+    "ids": [
+      "China.list:2719"
+    ]
+  },
+  {
+    "name": "RUC Reprint Publications",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.rdfybk.com"
+    ],
+    "evidence": "https://www.rdfybk.com/",
+    "reason": "人大复印报刊资料数据库入口。",
+    "ids": [
+      "China.list:2705"
+    ]
+  },
+  {
+    "name": "Runoob",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.runoob.com"
+    ],
+    "evidence": "https://www.runoob.com/",
+    "reason": "菜鸟教程提供程序设计学习资料。",
+    "ids": [
+      "China.list:2732"
+    ]
+  },
+  {
+    "name": "Sanxiang Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "corp.csxbank.com"
+    ],
+    "evidence": "https://www.csxbank.com/",
+    "reason": "三湘银行门户明确列出的企业网银登录主机。",
+    "ids": [
+      "China.list:1045"
+    ]
+  },
+  {
+    "name": "Sanxiang Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "ebank.csxbank.com"
+    ],
+    "evidence": "https://www.csxbank.com/",
+    "reason": "三湘银行门户将个人网银登录指向该主机的 /pbank/ 页面。",
+    "ids": [
+      "China.list:1045"
+    ]
+  },
+  {
+    "name": "Sanxiang Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "pj.csxbank.com"
+    ],
+    "evidence": "https://www.csxbank.com/",
+    "reason": "三湘银行门户的易秒贴入口链接至此主机。",
+    "ids": [
+      "China.list:1045"
+    ]
+  },
+  {
+    "name": "Sanxiang Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.csxbank.com"
+    ],
+    "evidence": "https://www.csxbank.com/",
+    "reason": "湖南三湘银行官网入口，限定所列 www 主机。",
+    "ids": [
+      "China.list:1045"
+    ]
+  },
+  {
+    "name": "ScoreGG",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.scoregg.com"
+    ],
+    "evidence": "https://www.scoregg.com/",
+    "reason": "Score 电竞赛事数据和社区。",
+    "ids": [
+      "China.list:2754"
+    ]
+  },
+  {
+    "name": "Securities Times",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "stcn.com"
+    ],
+    "evidence": "https://stcn.com/",
+    "reason": "证券时报中文门户提供资本市场信息披露和财经报道。",
+    "ids": [
+      "China.list:2897"
+    ]
+  },
+  {
+    "name": "Seniverse",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "static.sencdn.com"
+    ],
+    "evidence": "https://www.seniverse.com/",
+    "reason": "心知天气官网的品牌标识使用此主机的 /brand/logo/ 图片。",
+    "ids": [
+      "China.list:2763"
+    ]
+  },
+  {
+    "name": "Seniverse",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.seniverse.com"
+    ],
+    "evidence": "https://www.seniverse.com/",
+    "reason": "心知天气提供气象数据和 API 服务。",
+    "ids": [
+      "China.list:2764"
+    ]
+  },
+  {
+    "name": "SFACG",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "sfacg.com"
+    ],
+    "evidence": "https://sfacg.com/",
+    "reason": "菠萝包轻小说原创文学与阅读平台。",
+    "ids": [
+      "China.list:2772"
+    ]
+  },
+  {
+    "name": "SGamer",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.sgamer.com"
+    ],
+    "evidence": "https://www.sgamer.com/",
+    "reason": "超级玩家游戏资讯门户，仅收所列官网主机。",
+    "ids": [
+      "China.list:2775"
+    ]
+  },
+  {
+    "name": "Shanghai Metro",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.shmetro.com"
+    ],
+    "evidence": "https://www.shmetro.com/",
+    "reason": "上海地铁官网提供运营服务、线路建设和地铁新闻。",
+    "ids": [
+      "China.list:2801"
+    ]
+  },
+  {
+    "name": "Shanghai Securities",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.shzq.com"
+    ],
+    "evidence": "https://www.shzq.com/",
+    "reason": "上海证券网站列明个人金融、分支机构和信息披露栏目。",
+    "ids": [
+      "China.list:2814"
+    ]
+  },
+  {
+    "name": "Shanshui Hotel",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "shanshuihotel.com"
+    ],
+    "evidence": "https://shanshuihotel.com/",
+    "reason": "中青旅山水酒店集团及酒店业务。",
+    "ids": [
+      "China.list:2784"
+    ]
+  },
+  {
+    "name": "Shengqu Games",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.sdo.com"
+    ],
+    "evidence": "https://www.sdo.com/",
+    "reason": "盛趣游戏在线产品运营和通行证入口。",
+    "ids": [
+      "China.list:2757"
+    ]
+  },
+  {
+    "name": "Shimo Docs",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "shimo.im"
+    ],
+    "evidence": "https://shimo.im/",
+    "reason": "石墨文档提供在线多人协作办公。",
+    "ids": [
+      "China.list:2799"
+    ]
+  },
+  {
+    "name": "Shixiseng",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.shixiseng.com"
+    ],
+    "evidence": "https://www.shixiseng.com/",
+    "reason": "实习僧实习和校园招聘平台。",
+    "ids": [
+      "China.list:2800"
+    ]
+  },
+  {
+    "name": "Shouqi Car Rental",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "izuche.com"
+    ],
+    "evidence": "https://izuche.com/",
+    "reason": "首汽租车网站提供企业长租、车队和车辆管理服务。",
+    "ids": [
+      "China.list:1823"
+    ]
+  },
+  {
+    "name": "Shouyou",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.shouyou.com"
+    ],
+    "evidence": "https://www.17173.com/",
+    "reason": "17173 站点地图的手机游戏链接指向该主机，前序底稿核为冠游时空手游网。",
+    "ids": [
+      "17173.list:52"
+    ]
+  },
+  {
+    "name": "Shuidichou",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.shuidichou.com"
+    ],
+    "evidence": "https://www.shuidichou.com/",
+    "reason": "水滴筹官网展示大病救助筹款平台，未纳入已终止的互助项目。",
+    "ids": [
+      "China.list:2806"
+    ]
+  },
+  {
+    "name": "Shumen Mobile",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.shumensy.com"
+    ],
+    "evidence": "https://www.shumensy.com/",
+    "reason": "蜀门手游站提供活动、游戏客户端下载及用户协议入口。",
+    "ids": [
+      "China.list:2808"
+    ]
+  },
+  {
+    "name": "Shunqi",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.11467.com"
+    ],
+    "evidence": "https://www.11467.com/",
+    "reason": "顺企网页面说明其为企业黄页及供求信息发布平台，并提供企业查询、产品供应和推广服务。",
+    "ids": [
+      "China.list:32"
+    ]
+  },
+  {
+    "name": "Sichuan Airlines",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.sichuanair.com"
+    ],
+    "evidence": "https://www.sichuanair.com/",
+    "reason": "官网展示四川航空机票预订，限该主机。",
+    "ids": [
+      "China.list:2816"
+    ]
+  },
+  {
+    "name": "Sinovation Ventures",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "chuangxin.com"
+    ],
+    "evidence": "https://chuangxin.com/",
+    "reason": "创新工场官网及企业业务介绍。",
+    "ids": [
+      "China.list:823"
+    ]
+  },
+  {
+    "name": "Snimay",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.snimay.com"
+    ],
+    "evidence": "https://www.snimay.com/",
+    "reason": "诗尼曼商城展示全屋定制家具产品。",
+    "ids": [
+      "China.list:2841"
+    ]
+  },
+  {
+    "name": "Sofreight",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.sofreight.com"
+    ],
+    "evidence": "https://www.sofreight.com/",
+    "reason": "官网展示搜航海运报价与订舱，限该主机。",
+    "ids": [
+      "China.list:2848"
+    ]
+  },
+  {
+    "name": "SOJSON",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.sojson.com"
+    ],
+    "evidence": "https://www.sojson.com/",
+    "reason": "官网展示JSON格式化工具，限该主机。",
+    "ids": [
+      "China.list:2857"
+    ]
+  },
+  {
+    "name": "Solidot",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.solidot.org"
+    ],
+    "evidence": "https://www.solidot.org/",
+    "reason": "Solidot 奇客资讯网提供科技新闻和文章栏目。",
+    "ids": [
+      "China.list:2860"
+    ]
+  },
+  {
+    "name": "Spring Tour",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.springtour.com"
+    ],
+    "evidence": "https://www.springtour.com/",
+    "reason": "官网展示春秋旅游预订，限该主机。",
+    "ids": [
+      "China.list:2882"
+    ]
+  },
+  {
+    "name": "SSE InfoNet",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.sseinfo.com"
+    ],
+    "evidence": "https://www.sseinfo.com/",
+    "reason": "上证所信息网络公司提供上市公司公告及行情服务介绍。",
+    "ids": [
+      "China.list:2885"
+    ]
+  },
+  {
+    "name": "Sspai",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "sspai.com"
+    ],
+    "evidence": "https://sspai.com/",
+    "reason": "少数派中文站提供数字生活、效率工具和应用内容。",
+    "ids": [
+      "China.list:2889"
+    ]
+  },
+  {
+    "name": "Stockstar",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.stockstar.com"
+    ],
+    "evidence": "https://www.stockstar.com/",
+    "reason": "官网 www 入口用于证券之星行情资讯。",
+    "ids": [
+      "China.list:2899"
+    ]
+  },
+  {
+    "name": "SuperMap",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.supermap.com"
+    ],
+    "evidence": "https://www.supermap.com/",
+    "reason": "官网展示超图地理信息软件，限该主机。",
+    "ids": [
+      "China.list:2915"
+    ]
+  },
+  {
+    "name": "Taixin Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.ftfund.com"
+    ],
+    "evidence": "https://www.ftfund.com/",
+    "reason": "泰信基金官网列明基金产品、信息披露与客户服务。",
+    "ids": [
+      "China.list:1368"
+    ]
+  },
+  {
+    "name": "Te5",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.te5.com"
+    ],
+    "evidence": "https://www.te5.com/",
+    "reason": "特玩网提供游戏资讯和新闻栏目。",
+    "ids": [
+      "China.list:2979"
+    ]
+  },
+  {
+    "name": "Tianfeng Securities",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.tfzq.com"
+    ],
+    "evidence": "https://www.tfzq.com/",
+    "reason": "天风证券官网提供公司介绍、新闻与公告栏目。",
+    "ids": [
+      "China.list:3037"
+    ]
+  },
+  {
+    "name": "Tianqi.com",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.tianqi.com"
+    ],
+    "evidence": "https://www.tianqi.com/",
+    "reason": "官网展示天气预报查询，限该主机。",
+    "ids": [
+      "China.list:3049"
+    ]
+  },
+  {
+    "name": "Tiexue",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "tiexue.net"
+    ],
+    "evidence": "https://tiexue.net/",
+    "reason": "铁血网导航列出铁血读书、老兵公益等品牌服务。",
+    "ids": [
+      "China.list:3055"
+    ]
+  },
+  {
+    "name": "Tonghuashun",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.5ifund.com"
+    ],
+    "evidence": "https://www.5ifund.com/",
+    "reason": "同花顺基金销售和理财平台，限面向国内客户的官网。",
+    "ids": [
+      "China.list:242"
+    ]
+  },
+  {
+    "name": "Tonghuashun",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.ths123.com"
+    ],
+    "evidence": "https://www.ths123.com/",
+    "reason": "浙江同花顺云软件有限公司官网，按同花顺品牌归并，限公司展示页。",
+    "ids": [
+      "China.list:3041"
+    ]
+  },
+  {
+    "name": "TopHub",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "tophub.today"
+    ],
+    "evidence": "https://tophub.today/",
+    "reason": "今日热榜官网提供中文榜单聚合、专题与简报，排除榜单链接的第三方站点。",
+    "ids": [
+      "China.list:3091"
+    ]
+  },
+  {
+    "name": "TopThink",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.topthink.com"
+    ],
+    "evidence": "https://www.topthink.com/",
+    "reason": "顶想云提供企业人工智能产品介绍，仅收厂商官网。",
+    "ids": [
+      "China.list:3093"
+    ]
+  },
+  {
+    "name": "TuguaiShou",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "818ps.com"
+    ],
+    "evidence": "https://818ps.com/",
+    "reason": "图怪兽在线图片设计，仅收所列官网主机。",
+    "ids": [
+      "China.list:270"
+    ]
+  },
+  {
+    "name": "Tujia",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.tujia.com"
+    ],
+    "evidence": "https://www.tujia.com/",
+    "reason": "途家网介绍民宿预订服务及客户端入口。",
+    "ids": [
+      "China.list:3127"
+    ]
+  },
+  {
+    "name": "UOJ",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "uoj.ac"
+    ],
+    "evidence": "https://uoj.ac/",
+    "reason": "官网展示UOJ在线评测，限该主机。",
+    "ids": [
+      "China.list:3201"
+    ]
+  },
+  {
+    "name": "Urumqi Air",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "urumqi-air.com"
+    ],
+    "evidence": "https://urumqi-air.com/",
+    "reason": "官网展示乌鲁木齐航空，限该主机。",
+    "ids": [
+      "China.list:3212"
+    ]
+  },
+  {
+    "name": "UUU9",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.uuu9.com"
+    ],
+    "evidence": "https://www.uuu9.com/",
+    "reason": "游久网发布游戏资讯、单机游戏和专题内容。",
+    "ids": [
+      "China.list:3216"
+    ]
+  },
+  {
+    "name": "Vipshop",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "captcha.vip.com"
+    ],
+    "evidence": "https://www.vip.com/",
+    "reason": "唯品会官网直接加载该主机的 /getbootstrap 验证组件。",
+    "ids": [
+      "VipShop.list:4",
+      "China.list:3244"
+    ]
+  },
+  {
+    "name": "Vipshop",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "fav.vip.com"
+    ],
+    "evidence": "https://www.vip.com/",
+    "reason": "唯品会主站的已收藏提示链接到该主机的 /brand 收藏页面。",
+    "ids": [
+      "VipShop.list:4",
+      "China.list:3244"
+    ]
+  },
+  {
+    "name": "Vipshop",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "h2.vipstatic.com"
+    ],
+    "evidence": "https://m.vip.com/v3/index.html",
+    "reason": "唯品会移动站从该主机加载首页样式和移动版前端脚本。",
+    "ids": [
+      "VipShop.list:5"
+    ]
+  },
+  {
+    "name": "Vipshop",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "list.vip.com"
+    ],
+    "evidence": "https://www.vip.com/",
+    "reason": "唯品会主站使用该主机的品牌商品列表链接。",
+    "ids": [
+      "VipShop.list:4",
+      "China.list:3244"
+    ]
+  },
+  {
+    "name": "Vipshop",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "m.vip.com"
+    ],
+    "evidence": "https://m.vip.com/v3/index.html",
+    "reason": "唯品会移动商城首页直接引用品牌静态资源，限定移动站。",
+    "ids": [
+      "VipShop.list:4",
+      "China.list:3244"
+    ]
+  },
+  {
+    "name": "Vipshop",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "mlogin.vip.com"
+    ],
+    "evidence": "https://m.vip.com/v3/index.html",
+    "reason": "唯品会移动商城从该主机加载登录界面的样式和脚本。",
+    "ids": [
+      "VipShop.list:4",
+      "China.list:3244"
+    ]
+  },
+  {
+    "name": "Vipshop",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "shop.vipstatic.com"
+    ],
+    "evidence": "https://www.vip.com/",
+    "reason": "唯品会商城加载该主机的 /css/public/shop/ 样式及静态资源。",
+    "ids": [
+      "VipShop.list:5"
+    ]
+  },
+  {
+    "name": "Vipshop",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.appsimg.com"
+    ],
+    "evidence": "https://www.appsimg.com/",
+    "reason": "唯品会展示页列广州唯品会电子商务有限公司及粤ICP备08114786号，仅收该页面主机。",
+    "ids": [
+      "VipShop.list:2"
+    ]
+  },
+  {
+    "name": "Vipshop",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.appvipshop.com"
+    ],
+    "evidence": "https://www.appvipshop.com/",
+    "reason": "唯品会品牌展示页列广州唯品会电子商务有限公司及粤ICP备08114786号，不外推应用接口。",
+    "ids": [
+      "VipShop.list:3"
+    ]
+  },
+  {
+    "name": "Vipshop",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.vip.com"
+    ],
+    "evidence": "https://www.vip.com/",
+    "reason": "唯品会商城展示品牌特卖商品，官方年报同时列明自营渠道。",
+    "ids": [
+      "VipShop.list:4",
+      "China.list:3244"
+    ]
+  },
+  {
+    "name": "Vobao",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.vobao.com"
+    ],
+    "evidence": "https://www.vobao.com/index.html",
+    "reason": "官网展示沃保保险平台，限该主机。",
+    "ids": [
+      "China.list:3252"
+    ]
+  },
+  {
+    "name": "WallstreetCN",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "wallstreetcn.com"
+    ],
+    "evidence": "https://wallstreetcn.com/",
+    "reason": "官网展示华尔街见闻财经资讯，限该主机。",
+    "ids": [
+      "China.list:3261"
+    ]
+  },
+  {
+    "name": "WeBank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "webank.com"
+    ],
+    "evidence": "https://webank.com/",
+    "reason": "微众银行主页展示小微企业和个人数字银行服务，限制在门户主机。",
+    "ids": [
+      "China.list:3281"
+    ]
+  },
+  {
+    "name": "WeBank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "webankcdn.net"
+    ],
+    "evidence": "https://webankcdn.net/",
+    "reason": "微众银行页面列明深圳营业场所、客服与版权，并链接微众银行官网，限根主机，不扩大到 CDN 子域。",
+    "ids": [
+      "China.list:3282"
+    ]
+  },
+  {
+    "name": "WeBank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.webank.com"
+    ],
+    "evidence": "https://webank.com/",
+    "reason": "微众银行主页将 www 站列为官方入口，webankcdn.net 的官网跳转也指向该主机。",
+    "ids": [
+      "China.list:3281"
+    ]
+  },
+  {
+    "name": "Weihai Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "ebank.whccb.com"
+    ],
+    "evidence": "https://www.whccb.com/",
+    "reason": "威海银行官网将外汇牌价查询链接至该个人网银主机。",
+    "ids": [
+      "China.list:3317"
+    ]
+  },
+  {
+    "name": "Weihai Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "scfp.whccb.com"
+    ],
+    "evidence": "https://www.whccb.com/",
+    "reason": "威海银行官网将该入口明确列为链e宝供应链金融平台。",
+    "ids": [
+      "China.list:3317"
+    ]
+  },
+  {
+    "name": "Weihai Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.whccb.com"
+    ],
+    "evidence": "https://www.whccb.com/",
+    "reason": "威海银行官网首页及境内银行业务导航。",
+    "ids": [
+      "China.list:3317"
+    ]
+  },
+  {
+    "name": "WeiyangX",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.weiyangx.com"
+    ],
+    "evidence": "https://www.weiyangx.com/",
+    "reason": "官网展示未央网金融资讯，限该主机。",
+    "ids": [
+      "China.list:3301"
+    ]
+  },
+  {
+    "name": "Wenjuan",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.wenjuan.com"
+    ],
+    "evidence": "https://www.wenjuan.com/",
+    "reason": "问卷网展示在线问卷、调研和测评服务，排除客户问卷子站。",
+    "ids": [
+      "China.list:3304"
+    ]
+  },
+  {
+    "name": "Wenzhou News",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.66wz.com"
+    ],
+    "evidence": "https://www.66wz.com/",
+    "reason": "温州新闻网新闻服务，仅收所列官网主机。",
+    "ids": [
+      "China.list:248"
+    ]
+  },
+  {
+    "name": "Western Securities",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "west95582.com"
+    ],
+    "evidence": "https://west95582.com/",
+    "reason": "官网展示西部证券，限该主机。",
+    "ids": [
+      "China.list:3309"
+    ]
+  },
+  {
+    "name": "Womai",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "womai.com"
+    ],
+    "evidence": "https://womai.com/",
+    "reason": "官网展示中粮我买网，限该主机。",
+    "ids": [
+      "China.list:3346"
+    ]
+  },
+  {
+    "name": "WonderCV",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.wondercv.com"
+    ],
+    "evidence": "https://www.wondercv.com/",
+    "reason": "官网展示超级简历制作，限该主机。",
+    "ids": [
+      "China.list:3347"
+    ]
+  },
+  {
+    "name": "Worktile",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "worktile.com"
+    ],
+    "evidence": "https://worktile.com/",
+    "reason": "官网展示Worktile项目协作，限该主机。",
+    "ids": [
+      "China.list:3351"
+    ]
+  },
+  {
+    "name": "Wufan Games",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.5fun.com"
+    ],
+    "evidence": "https://www.5fun.com/",
+    "reason": "悟饭游戏厅客户端下载，仅收所列官网主机。",
+    "ids": [
+      "China.list:240"
+    ]
+  },
+  {
+    "name": "Wuhan Z-Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "direct.z-bank.com"
+    ],
+    "evidence": "https://www.z-bank.com/",
+    "reason": "众邦银行官网链接企业直通平台 /eibs/。",
+    "ids": [
+      "China.list:3602"
+    ]
+  },
+  {
+    "name": "Wuhan Z-Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "entlink.z-bank.com"
+    ],
+    "evidence": "https://www.z-bank.com/",
+    "reason": "众邦银行官网将企业网银登录及企业统一服务入口指向此主机。",
+    "ids": [
+      "China.list:3602"
+    ]
+  },
+  {
+    "name": "Wuhan Z-Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "scf.z-bank.com"
+    ],
+    "evidence": "https://www.z-bank.com/",
+    "reason": "众邦银行官网列出的供应链平台入口，仅收该平台主机。",
+    "ids": [
+      "China.list:3602"
+    ]
+  },
+  {
+    "name": "Wuhan Z-Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.z-bank.com"
+    ],
+    "evidence": "https://www.z-bank.com/",
+    "reason": "武汉众邦银行中文门户，限定 www 主页，未据域名扩展网银服务。",
+    "ids": [
+      "China.list:3602"
+    ]
+  },
+  {
+    "name": "Wuhan Z-Bank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "yqdz.z-bank.com"
+    ],
+    "evidence": "https://www.z-bank.com/",
+    "reason": "众邦银行服务专区的电子对账链接指向该主机的 /echeck/。",
+    "ids": [
+      "China.list:3602"
+    ]
+  },
+  {
+    "name": "Xbiao",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.xbiao.com"
+    ],
+    "evidence": "https://www.xbiao.com/",
+    "reason": "官网展示腕表之家，限该主机。",
+    "ids": [
+      "China.list:3377"
+    ]
+  },
+  {
+    "name": "Xiachufang",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.xiachufang.com"
+    ],
+    "evidence": "https://www.xiachufang.com/",
+    "reason": "官网展示下厨房菜谱，限该主机。",
+    "ids": [
+      "China.list:3390"
+    ]
+  },
+  {
+    "name": "Xiaoe Tech",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.xiaoe-tech.com"
+    ],
+    "evidence": "https://www.xiaoe-tech.com/",
+    "reason": "官网 www 入口用于小鹅通营销平台。",
+    "ids": [
+      "China.list:3399"
+    ]
+  },
+  {
+    "name": "Xinhuanet",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.xinhuanet.com"
+    ],
+    "evidence": "https://www.xinhuanet.com/",
+    "reason": "新华网主站提供中文新闻及专题栏目。",
+    "ids": [
+      "China.list:3423"
+    ]
+  },
+  {
+    "name": "Xinrenxinshi",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.xinrenxinshi.com"
+    ],
+    "evidence": "https://www.xinrenxinshi.com/",
+    "reason": "官网展示薪人薪事人力资源管理，限该主机。",
+    "ids": [
+      "China.list:3424"
+    ]
+  },
+  {
+    "name": "XuetangX",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.xuetangx.com"
+    ],
+    "evidence": "https://www.xuetangx.com/",
+    "reason": "学堂在线官网介绍清华大学发起的慕课平台和在线课程。",
+    "ids": [
+      "China.list:3453"
+    ]
+  },
+  {
+    "name": "Xunyou",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.xunyou.com"
+    ],
+    "evidence": "https://www.xunyou.com/",
+    "reason": "迅游官网介绍网游加速器产品，未将加速节点纳入。",
+    "ids": [
+      "China.list:3461"
+    ]
+  },
+  {
+    "name": "XWBank",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "xwbank.com"
+    ],
+    "evidence": "https://xwbank.com/",
+    "reason": "官网展示新网银行存贷款，限该主机。",
+    "ids": [
+      "China.list:3462"
+    ]
+  },
+  {
+    "name": "Yaozh",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.yaozh.com"
+    ],
+    "evidence": "https://www.yaozh.com/",
+    "reason": "官网展示药智网医药数据，限该主机。",
+    "ids": [
+      "China.list:3474"
+    ]
+  },
+  {
+    "name": "YCGame",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.ycgame.com"
+    ],
+    "evidence": "https://www.ycgame.com/",
+    "reason": "云蟾游戏门户展示游戏产品、研发和企业信息。",
+    "ids": [
+      "China.list:3477"
+    ]
+  },
+  {
+    "name": "YeePay",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.yeepay.com"
+    ],
+    "evidence": "https://www.yeepay.com/",
+    "reason": "官网 www 入口用于易宝支付。",
+    "ids": [
+      "China.list:3482"
+    ]
+  },
+  {
+    "name": "Yeshen",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.yeshen.com"
+    ],
+    "evidence": "https://www.yeshen.com/",
+    "reason": "官网展示夜神安卓模拟器，限该主机。",
+    "ids": [
+      "China.list:3483"
+    ]
+  },
+  {
+    "name": "Yesky",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.yesky.com"
+    ],
+    "evidence": "https://www.yesky.com/",
+    "reason": "天极网提供手机、电脑、家电等科技产品资讯。",
+    "ids": [
+      "China.list:3485"
+    ]
+  },
+  {
+    "name": "Yicai",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.yicai.com"
+    ],
+    "evidence": "https://www.yicai.com/",
+    "reason": "官网 www 入口用于第一财经。",
+    "ids": [
+      "China.list:3495"
+    ]
+  },
+  {
+    "name": "YJBYS",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.yjbys.com"
+    ],
+    "evidence": "https://www.yjbys.com/",
+    "reason": "官网 www 入口用于应届毕业生网。",
+    "ids": [
+      "China.list:3524"
+    ]
+  },
+  {
+    "name": "Yoozoo",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.youzu.com"
+    ],
+    "evidence": "https://www.youzu.com/",
+    "reason": "官网展示游族网络游戏平台，限该主机。",
+    "ids": [
+      "China.list:3550"
+    ]
+  },
+  {
+    "name": "Youxiake",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.youxiake.com"
+    ],
+    "evidence": "https://www.youxiake.com/",
+    "reason": "游侠客提供主题旅行、订单管理和旅行社区服务。",
+    "ids": [
+      "China.list:3543"
+    ]
+  },
+  {
+    "name": "Youxiniao",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.youxiniao.com"
+    ],
+    "evidence": "https://www.youxiniao.com/",
+    "reason": "官网展示游戏鸟手游下载，限该主机。",
+    "ids": [
+      "China.list:3547"
+    ]
+  },
+  {
+    "name": "YPPPT",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.ypppt.com"
+    ],
+    "evidence": "https://www.ypppt.com/",
+    "reason": "官网展示演示文稿模板下载，限该主机。",
+    "ids": [
+      "China.list:3554"
+    ]
+  },
+  {
+    "name": "YsePay",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "ysepay.com"
+    ],
+    "evidence": "https://ysepay.com/",
+    "reason": "银盛支付网站提供商户收款和行业支付方案。",
+    "ids": [
+      "China.list:3557"
+    ]
+  },
+  {
+    "name": "Yuekai Securities",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "ykzq.com"
+    ],
+    "evidence": "https://ykzq.com/",
+    "reason": "粤开证券官网提供手机开户、软件下载和营业网点查询。",
+    "ids": [
+      "China.list:3526"
+    ]
+  },
+  {
+    "name": "Yupoo",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "yupoo.com"
+    ],
+    "evidence": "https://yupoo.com/",
+    "reason": "又拍图片管家官网提供图片管理服务，未扩展至用户相册。",
+    "ids": [
+      "China.list:3586"
+    ]
+  },
+  {
+    "name": "Yuque",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.yuque.com"
+    ],
+    "evidence": "https://www.yuque.com/",
+    "reason": "语雀中文文档协作官网，未纳入用户空间及其子域。",
+    "ids": [
+      "China.list:3587"
+    ]
+  },
+  {
+    "name": "YXSSP",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.yxssp.com"
+    ],
+    "evidence": "https://www.yxssp.com/",
+    "reason": "异星软件空间的中文网站介绍软件和应用，仅收该信息站，不推定安装包托管。",
+    "ids": [
+      "China.list:22"
+    ]
+  },
+  {
+    "name": "ZAKER",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.myzaker.com"
+    ],
+    "evidence": "https://www.myzaker.com/",
+    "reason": "ZAKER 新闻与应用下载入口。",
+    "ids": [
+      "China.list:2410"
+    ]
+  },
+  {
+    "name": "Zhanqi TV",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.zhanqi.tv"
+    ],
+    "evidence": "https://www.zhanqi.tv/",
+    "reason": "官网展示战旗游戏直播，限该主机。",
+    "ids": [
+      "China.list:3628"
+    ]
+  },
+  {
+    "name": "Zhaopin",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.zhaopin.com"
+    ],
+    "evidence": "https://www.zhaopin.com/",
+    "reason": "智联招聘首页提供国内职位和人才信息。",
+    "ids": [
+      "China.list:3632"
+    ]
+  },
+  {
+    "name": "Zhenai",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.zhenai.com"
+    ],
+    "evidence": "https://www.zhenai.com//",
+    "reason": "珍爱网提供婚恋交友、注册登录和公司介绍。",
+    "ids": [
+      "China.list:3634"
+    ]
+  },
+  {
+    "name": "Zhidx",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "zhidx.com"
+    ],
+    "evidence": "https://zhidx.com/",
+    "reason": "智东西提供智能产业报道和创新服务。",
+    "ids": [
+      "China.list:3637"
+    ]
+  },
+  {
+    "name": "Zhiyuanhui",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "zyh365.com"
+    ],
+    "evidence": "https://zyh365.com/",
+    "reason": "志愿汇提供志愿服务组织入驻及应用下载。",
+    "ids": [
+      "China.list:3695"
+    ]
+  },
+  {
+    "name": "Zhong Ou Asset Management",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.zofund.com"
+    ],
+    "evidence": "https://www.zofund.com/",
+    "reason": "官网展示中欧基金，限该主机。",
+    "ids": [
+      "China.list:3677"
+    ]
+  },
+  {
+    "name": "Zhonghai Fund",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.zhfund.com"
+    ],
+    "evidence": "https://www.zhfund.com/",
+    "reason": "中海基金官网列明旗下基金及客户账户入口。",
+    "ids": [
+      "China.list:3635"
+    ]
+  },
+  {
+    "name": "Zhongshan Securities",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.zszq.com"
+    ],
+    "evidence": "https://www.zszq.com/",
+    "reason": "官网 www 入口用于中山证券。",
+    "ids": [
+      "China.list:3683"
+    ]
+  },
+  {
+    "name": "Zongheng",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "zongheng.com"
+    ],
+    "evidence": "https://zongheng.com/",
+    "reason": "纵横中文网提供小说书库、作品榜单和阅读频道。",
+    "ids": [
+      "China.list:3678"
+    ]
+  },
+  {
+    "name": "ZSXQ",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.zsxq.com"
+    ],
+    "evidence": "https://www.zsxq.com/",
+    "reason": "知识星球门户提供社群发现、收费说明和网页登录。",
+    "ids": [
+      "China.list:3682"
+    ]
+  },
+  {
+    "name": "Zuowen8",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "www.zuowen8.com"
+    ],
+    "evidence": "https://www.zuowen8.com/",
+    "reason": "官网 www 入口用于作文吧。",
+    "ids": [
+      "China.list:3690"
+    ]
+  },
+  {
+    "name": "ctyun",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "console.ctyun.cn",
+      "console2.ctyun.cn",
+      "market.ctyun.cn",
+      "static.ctyun.cn",
+      "www.ctyun.cn"
+    ],
+    "evidence": "https://www.ctyun.cn/",
+    "reason": "官方站点及其页面列出的业务和静态资源主机。共享云整域退出地域直连，独立保留这些具体主机。"
+  },
+  {
+    "name": "ucloud",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "console.ucloud.cn",
+      "developer.ucloud.cn",
+      "docs.ucloud.cn",
+      "passport.ucloud.cn",
+      "static.ucloud.cn",
+      "www-s.ucloud.cn",
+      "www.ucloud.cn"
+    ],
+    "evidence": "https://www.ucloud.cn/",
+    "reason": "官方站点及其页面列出的业务和静态资源主机。共享云整域退出地域直连，独立保留这些具体主机。"
+  },
+  {
+    "name": "chinaunicom",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "console.cucloud.cn",
+      "market.cucloud.cn",
+      "support.cucloud.cn",
+      "www.cucloud.cn"
+    ],
+    "evidence": "https://www.cucloud.cn/",
+    "reason": "官方站点及其页面列出的业务和静态资源主机。共享云整域退出地域直连，独立保留这些具体主机。"
+  },
+  {
+    "name": "NetEase",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "cms-bucket.ws.126.net",
+      "ir.netease.com",
+      "static.ws.126.net",
+      "www.netease.com"
+    ],
+    "evidence": "https://www.netease.com/",
+    "reason": "官方站点及其页面列出的业务和静态资源主机。共享云整域退出地域直连，独立保留这些具体主机。"
+  },
+  {
+    "name": "NetEase",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "p1.music.126.net",
+      "p3.music.126.net",
+      "p5.music.126.net",
+      "p6.music.126.net",
+      "s1.music.126.net",
+      "s2.music.126.net",
+      "s3.music.126.net",
+      "s4.music.126.net",
+      "s5.music.126.net"
+    ],
+    "evidence": "https://music.163.com/",
+    "reason": "官方站点及其页面列出的业务和静态资源主机。共享云整域退出地域直连，独立保留这些具体主机。"
+  },
+  {
+    "name": "upai",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "console.upyun.com",
+      "help.upyun.com",
+      "kefu.upyun.com",
+      "opentalk.upyun.com",
+      "tech.upyun.com",
+      "www.upyun.com"
+    ],
+    "evidence": "https://www.upyun.com/",
+    "reason": "官方站点及其页面列出的业务和静态资源主机。共享云整域退出地域直连，独立保留这些具体主机。"
+  },
+  {
+    "name": "NetEase",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "img1.cache.netease.com",
+      "img2.cache.netease.com",
+      "img3.cache.netease.com",
+      "img4.cache.netease.com",
+      "img6.cache.netease.com",
+      "open-image.ws.126.net",
+      "plus-cms-bucket.ws.126.net"
+    ],
+    "evidence": "https://open.163.com/",
+    "reason": "保留官网网页实际使用的网易图片与课程资源精确主机，不扩展到其他租户。"
+  },
+  {
+    "name": "NetEase",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "acstatic-dun.126.net",
+      "cmc.stu.126.net",
+      "mc.stu.126.net",
+      "s.stu.126.net"
+    ],
+    "evidence": "https://www.icourse163.org/",
+    "reason": "保留官网网页实际使用的网易图片与课程资源精确主机，不扩展到其他租户。"
+  },
+  {
+    "name": "NetEase",
+    "category": "China-Native",
+    "scope": "mainland",
+    "hosts": [
+      "img5.cache.netease.com",
+      "nimg.ws.126.net"
+    ],
+    "evidence": "https://news.163.com/",
+    "reason": "保留官网网页实际使用的网易图片与课程资源精确主机，不扩展到其他租户。"
   }
 ]

@@ -24,8 +24,7 @@ ANALYTICS = {'api.amplitude.com', 'api2.amplitude.com', 'api.mixpanel.com', 'api
              'static.cognitivetracking.com', 'cdn.cognitivetracking.com', 'analytics.google.com',
              'ssl.google-analytics.com', 'www.google-analytics.com', 'app-measurement.com'}
 WIN = {'events.data.microsoft.com', 'js.monitor.azure.com'}
-# Firewall-listed application hosts are offered in Business Allow. Ads may
-# still block an advertising or measurement endpoint when Business Allow is off.
+# Verified firewall hosts must work even without Business Allow.
 # Keep the reviewed host set beside its first-party evidence in the catalog.
 def required_service_hosts():
     catalog = json.loads((STATE / 'registry/business-catalog.json').read_text('utf-8'))
@@ -43,7 +42,7 @@ def required_service_hosts():
 GEMINI_REQUIRED_HOSTS = required_service_hosts()
 # Microsoft 365 endpoint 156 requires activity.windows.com and its children.
 # Source: https://learn.microsoft.com/microsoft-365/enterprise/urls-and-ip-address-ranges
-REQUIRED_SERVICES = {'activity.windows.com'} | GEMINI_REQUIRED_HOSTS
+REQUIRED_SUFFIXES = {'activity.windows.com'}
 # Local exact hosts supplement the two tagged sources. Never use an ad path
 # on a shared web host as permission to block the entire site.
 EXACT = {

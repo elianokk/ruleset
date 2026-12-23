@@ -12,3 +12,5 @@ DNS/*.srs binary
 .ruleset/cache/pt-sites.json text eol=lf
 licenses/pt-depiler-MIT.txt text eol=lf
 .ruleset/cache/loyalsoldier-geosite/*.dat binary
+.ruleset/registry/upstream-evidence.json whitespace=cr-at-eol
+"Profiles/mihomo config.js" whitespace=cr-at-eol

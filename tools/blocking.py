@@ -62,13 +62,15 @@ def as_text(rules):
     return ''.join(f'{kind},{v}\n' for kind, values in rules.values.items() for v in sorted(values))
 
 
-def filter_group(rules, protected):
-    from business_allow import exclude_from_blocking
+def filter_group(rules, protected, exact_hosts=()):
+    from business_allow import exclude_from_blocking, fixed_suffix
+    # Remove rules hitting actual hosts before deriving portable alternatives.
+    # Otherwise a removed keyword could survive as a newly invented wildcard.
+    removed = exclude_from_blocking(rules, protected, exact_hosts=exact_hosts)
     # Filter the *uncompacted* source. Removing a conflicting parent after
     # compaction would silently lose the independently blocked siblings.
     # A bare substring is unbounded. Retain scoped host patterns from it
     # when the source supplied a sufficiently specific domain tail.
-    from business_allow import fixed_suffix
     additions = set()
     for value in rules.values['DOMAIN-KEYWORD']:
         if value.count('.') >= 2 and re.fullmatch(r'[a-z0-9.-]+', value):
@@ -79,7 +81,7 @@ def filter_group(rules, protected):
     if additions:
         bounded = Rules(as_text(rules) + ''.join(f'{k},{v}\n' for k, v in sorted(additions)))
         rules.values, rules.patterns = bounded.values, bounded.patterns
-    removed = exclude_from_blocking(rules, protected, strict=True)
+    removed.extend(exclude_from_blocking(rules, protected, strict=True))
     ex, su = compact(rules.values['DOMAIN'], rules.values['DOMAIN-SUFFIX'])
     rules.values['DOMAIN'], rules.values['DOMAIN-SUFFIX'] = set(ex), set(su)
     if not ex and not su:
@@ -87,12 +89,15 @@ def filter_group(rules, protected):
     return removed
 
 
-def prepare_all(rows, feeds, *, business_domains=None, source=None):
+def prepare_all(rows, feeds, *, business_domains=None, source=None, exact_hosts=None):
     from business_allow import load as load_allow, NAME, protected_domains
     if business_domains is None:
         business_domains, _ = load_allow()
     if not business_domains:
         raise BuildError('missing business exceptions')
+    from business_allow import exclude_from_blocking, verified_service_hosts
+    if exact_hosts is None:
+        exact_hosts = verified_service_hosts()
     protected = protected_domains(business_domains)
     source = source or Source(STATE / 'cache' / 'v2fly' / 'data')
     if source.errors:
@@ -121,10 +126,7 @@ def prepare_all(rows, feeds, *, business_domains=None, source=None):
         lowe[name] = {'received': len(hosts), 'held': sorted(hosts & HOLD)}
         rules = groups[name]
         baseline = Rules(as_text(rules))
-        filter_group(baseline, protected)
-        if name == 'Ads':
-            # A host already provided by Business Allow is not a Peter Lowe addition.
-            baseline.values['DOMAIN-SUFFIX'].update(business_domains)
+        filter_group(baseline, protected, exact_hosts)
         lowe[name]['already_covered'] = sum(baseline.declared_match(h) for h in eligible)
         rules.values['DOMAIN'].update(eligible)
     groups['Privacy'] = Rules(''.join(as_text(groups[n]) for n in PRIVACY))
@@ -136,19 +138,14 @@ def prepare_all(rows, feeds, *, business_domains=None, source=None):
     # and silently remove members from Privacy and Telemetry.
     for name in NAMES:
         rules = groups[name]
-        # PCDN is a purpose-specific blocker whose source must remain intact.
-        # prepare() removes its overlap from ordinary routes; the explicitly
-        # protected Business Allow row is the only ordinary exception.
-        # Other blocker sets still remove protected business hosts as before.
-        exemptions = [] if name == 'pcdn' else filter_group(rules, protected)
-        overlap = business_domains if name == 'Ads' else ()
-        report = prepare(rows, rules, name=name, protected=(*NAMES, NAME),
-                         overlap_suffixes=overlap, allow_domains=business_domains)
+        # Evaluate actual PCDN matches before publishing. Unrelated keywords
+        # and narrower child rules remain independent of the approved hosts.
+        if name == 'pcdn':
+            exemptions = exclude_from_blocking(rules, protected, exact_hosts=exact_hosts)
+        else:
+            exemptions = filter_group(rules, protected, exact_hosts)
+        report = prepare(rows, rules, name=name, protected=(*NAMES, NAME))
         write_if_changed(filtered_path(name), as_text(rules).encode())
-        if overlap:
-            report['business_suffixes'] = sorted(overlap)
-            for item in exemptions:
-                item['reason'] = 'filtered before adding Business Allow suffixes to Ads; no wider parent inferred'
         report['business_exemptions'] = exemptions
         if name in feeds:
             lowe[name]['protected'] = sorted(h for h in feeds[name] - HOLD if not rules.declared_match(h))

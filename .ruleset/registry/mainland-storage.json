@@ -1,0 +1,1653 @@
+[
+  {
+    "provider": "阿里云 OSS",
+    "targets": [
+      "Aliyun",
+      "Alibaba Cloud",
+      "Alibaba"
+    ],
+    "source": "https://help.aliyun.com/zh/oss/user-guide/regions-and-endpoints",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "aliyuncs.com"
+    ],
+    "regions": {
+      "华东 1（杭州） cn-hangzhou": [
+        "oss-cn-hangzhou.aliyuncs.com",
+        "oss-cn-hangzhou-internal.aliyuncs.com",
+        "cn-hangzhou.oss.aliyuncs.com"
+      ],
+      "华东 2（上海） cn-shanghai": [
+        "oss-cn-shanghai.aliyuncs.com",
+        "oss-cn-shanghai-internal.aliyuncs.com",
+        "cn-shanghai.oss.aliyuncs.com"
+      ],
+      "华中 1（武汉-本地地域） cn-wuhan-lr": [
+        "oss-cn-wuhan-lr.aliyuncs.com",
+        "oss-cn-wuhan-lr-internal.aliyuncs.com"
+      ],
+      "华北 1（青岛） cn-qingdao": [
+        "oss-cn-qingdao.aliyuncs.com",
+        "oss-cn-qingdao-internal.aliyuncs.com",
+        "cn-qingdao.oss.aliyuncs.com"
+      ],
+      "华北 2（北京） cn-beijing": [
+        "oss-cn-beijing.aliyuncs.com",
+        "oss-cn-beijing-internal.aliyuncs.com",
+        "cn-beijing.oss.aliyuncs.com"
+      ],
+      "华北 3（张家口） cn-zhangjiakou": [
+        "oss-cn-zhangjiakou.aliyuncs.com",
+        "oss-cn-zhangjiakou-internal.aliyuncs.com",
+        "cn-zhangjiakou.oss.aliyuncs.com"
+      ],
+      "华北 5（呼和浩特） cn-huhehaote": [
+        "oss-cn-huhehaote.aliyuncs.com",
+        "oss-cn-huhehaote-internal.aliyuncs.com",
+        "cn-huhehaote.oss.aliyuncs.com"
+      ],
+      "华北 6（乌兰察布） cn-wulanchabu": [
+        "oss-cn-wulanchabu.aliyuncs.com",
+        "oss-cn-wulanchabu-internal.aliyuncs.com",
+        "cn-wulanchabu.oss.aliyuncs.com"
+      ],
+      "华南 1（深圳） cn-shenzhen": [
+        "oss-cn-shenzhen.aliyuncs.com",
+        "oss-cn-shenzhen-internal.aliyuncs.com",
+        "cn-shenzhen.oss.aliyuncs.com"
+      ],
+      "华南 2（河源） cn-heyuan": [
+        "oss-cn-heyuan.aliyuncs.com",
+        "oss-cn-heyuan-internal.aliyuncs.com",
+        "cn-heyuan.oss.aliyuncs.com"
+      ],
+      "华南 3（广州） cn-guangzhou": [
+        "oss-cn-guangzhou.aliyuncs.com",
+        "oss-cn-guangzhou-internal.aliyuncs.com",
+        "cn-guangzhou.oss.aliyuncs.com"
+      ],
+      "西南 1（成都） cn-chengdu": [
+        "oss-cn-chengdu.aliyuncs.com",
+        "oss-cn-chengdu-internal.aliyuncs.com",
+        "cn-chengdu.oss.aliyuncs.com"
+      ],
+      "西北 2（中卫） cn-zhongwei": [
+        "oss-cn-zhongwei.aliyuncs.com",
+        "oss-cn-zhongwei-internal.aliyuncs.com"
+      ],
+      "无地域属性 rg-china-mainland": [
+        "oss-rg-china-mainland.aliyuncs.com"
+      ],
+      "华东 1 金融云 cn-hangzhou-finance": [
+        "oss-cn-hzjbp-a-internal.aliyuncs.com",
+        "oss-cn-hzjbp-b-internal.aliyuncs.com"
+      ],
+      "华东 2 金融云 cn-shanghai-finance-1": [
+        "oss-cn-shanghai-finance-1-internal.aliyuncs.com"
+      ],
+      "华南 1 金融云 cn-shenzhen-finance-1": [
+        "oss-cn-shenzhen-finance-1-internal.aliyuncs.com"
+      ],
+      "华北 2 金融云（邀测） cn-beijing-finance-1": [
+        "oss-cn-beijing-finance-1-internal.aliyuncs.com"
+      ],
+      "杭州金融云外网 cn-hangzhou-finance": [
+        "oss-cn-hzfinance.aliyuncs.com",
+        "oss-cn-hzfinance-internal.aliyuncs.com",
+        "cn-hangzhou-finance.oss.aliyuncs.com"
+      ],
+      "上海金融云外网 cn-shanghai-finance-1": [
+        "oss-cn-shanghai-finance-1-pub.aliyuncs.com",
+        "oss-cn-shanghai-finance-1-pub-internal.aliyuncs.com",
+        "cn-shanghai-finance.oss.aliyuncs.com"
+      ],
+      "深圳金融云外网 cn-shenzhen-finance-1": [
+        "oss-cn-szfinance.aliyuncs.com",
+        "oss-cn-szfinance-internal.aliyuncs.com",
+        "cn-shenzhen-finance.oss.aliyuncs.com"
+      ],
+      "北京金融云外网 cn-beijing-finance-1": [
+        "oss-cn-beijing-finance-1-pub.aliyuncs.com",
+        "oss-cn-beijing-finance-1-pub-internal.aliyuncs.com"
+      ],
+      "华北 2 阿里政务云 1 cn-north-2-gov-1": [
+        "oss-cn-north-2-gov-1.aliyuncs.com",
+        "oss-cn-north-2-gov-1-internal.aliyuncs.com",
+        "cn-north-2-gov-1.oss.aliyuncs.com"
+      ]
+    },
+    "exclude": [
+      "cn-hongkong.oss.aliyuncs.com",
+      "oss-accelerate-overseas.aliyuncs.com",
+      "oss-accelerate.aliyuncs.com",
+      "oss-ap-southeast-1.aliyuncs.com",
+      "oss-cn-hongkong-internal.aliyuncs.com",
+      "oss-cn-hongkong.aliyuncs.com",
+      "oss-cn-nanjing.aliyuncs.com",
+      "oss-us-west-1.aliyuncs.com"
+    ],
+    "note": "按官方地域表逐项登记中国内地普通、金融云、政务云的外网、内网和双栈 OSS 端点。无地域属性入口仅收录明确在中国内地存储数据的 rg-china-mainland。仅声明存储基础设施的地域和服务，不推定各租户归属，不豁免拦截。 https://help.aliyun.com/zh/oss/user-guide/region-attribute-of-buckets#1082a5f1d47ne 。南京仅见上游来源，未列入本次地域表。"
+  },
+  {
+    "provider": "腾讯云 COS",
+    "targets": [
+      "Tencent Cloud",
+      "Tencent"
+    ],
+    "source": "https://cloud.tencent.com/document/product/436/6224",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "myqcloud.com",
+      "tencentcos.cn"
+    ],
+    "regions": {
+      "北京一区": [
+        "cos.ap-beijing-1.myqcloud.com"
+      ],
+      "北京": [
+        "cos.ap-beijing.myqcloud.com"
+      ],
+      "南京": [
+        "cos.ap-nanjing.myqcloud.com"
+      ],
+      "上海": [
+        "cos.ap-shanghai.myqcloud.com",
+        "cos-dualstack.ap-shanghai.myqcloud.com"
+      ],
+      "广州": [
+        "cos.ap-guangzhou.myqcloud.com",
+        "cos.ap-guangzhou.tencentcos.cn"
+      ],
+      "成都": [
+        "cos.ap-chengdu.myqcloud.com",
+        "cos-internal.ap-chengdu.tencentcos.cn"
+      ],
+      "重庆": [
+        "cos.ap-chongqing.myqcloud.com"
+      ],
+      "深圳金融": [
+        "cos.ap-shenzhen-fsi.myqcloud.com"
+      ],
+      "上海金融": [
+        "cos.ap-shanghai-fsi.myqcloud.com"
+      ],
+      "北京金融": [
+        "cos.ap-beijing-fsi.myqcloud.com"
+      ]
+    },
+    "exclude": [
+      "cos-internal.accelerate.tencentcos.cn",
+      "cos.accelerate.myqcloud.com",
+      "cos.ap-bangkok.myqcloud.com",
+      "cos.ap-hongkong.myqcloud.com",
+      "cos.ap-jakarta.myqcloud.com",
+      "cos.ap-osaka.myqcloud.com",
+      "cos.ap-seoul.myqcloud.com",
+      "cos.ap-singapore.myqcloud.com",
+      "cos.ap-tokyo.myqcloud.com",
+      "cos.eu-frankfurt.myqcloud.com",
+      "cos.me-saudi-arabia.myqcloud.com",
+      "cos.na-ashburn.myqcloud.com",
+      "cos.na-siliconvalley.myqcloud.com",
+      "cos.sa-saopaulo.myqcloud.com"
+    ],
+    "note": "主表中国大陆 10 个默认域名，去掉桶名和 APPID。北京一区已售罄，三处金融云独立计。默认地址可供同地域内网及 S3 兼容访问。另收上海双栈 https://cloud.tencent.com/document/product/436/40543 、成都智能体桶文档列出的内网地址 https://www.tencentcloud.com/zh/document/product/436/81520 、广州对象标签文档的对象访问示例 https://cloud.tencent.com/document/product/436/78142 。其余地域不套用模板。已停止维护的历史版域名未计入。排除香港、境外及两种全球加速。"
+  },
+  {
+    "provider": "火山引擎 TOS",
+    "targets": [
+      "Volcengine",
+      "ByteDance"
+    ],
+    "source": "https://docs.volcengine.com/docs/torch-object-storage/regions-and-endpoints?lang=zh",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "ivolces.cn",
+      "ivolces.com",
+      "volces.cn",
+      "volces.com"
+    ],
+    "regions": {
+      "北京": [
+        "tos-cn-beijing.ivolces.com",
+        "tos-cn-beijing.volces.com",
+        "tos-s3-cn-beijing.ivolces.com",
+        "tos-s3-cn-beijing.volces.com",
+        "tos-cn-beijing.ivolces.cn",
+        "tos-cn-beijing.volces.cn",
+        "tos-s3-cn-beijing.ivolces.cn",
+        "tos-s3-cn-beijing.volces.cn"
+      ],
+      "广州": [
+        "tos-cn-guangzhou.ivolces.com",
+        "tos-cn-guangzhou.volces.com",
+        "tos-s3-cn-guangzhou.ivolces.com",
+        "tos-s3-cn-guangzhou.volces.com",
+        "tos-cn-guangzhou.ivolces.cn",
+        "tos-cn-guangzhou.volces.cn",
+        "tos-s3-cn-guangzhou.ivolces.cn",
+        "tos-s3-cn-guangzhou.volces.cn"
+      ],
+      "上海": [
+        "tos-cn-shanghai.ivolces.com",
+        "tos-cn-shanghai.volces.com",
+        "tos-s3-cn-shanghai.ivolces.com",
+        "tos-s3-cn-shanghai.volces.com",
+        "tos-cn-shanghai.ivolces.cn",
+        "tos-cn-shanghai.volces.cn",
+        "tos-s3-cn-shanghai.ivolces.cn",
+        "tos-s3-cn-shanghai.volces.cn"
+      ]
+    },
+    "exclude": [
+      "tos-accelerate.volces.com",
+      "tos-ap-southeast-1.ivolces.com",
+      "tos-ap-southeast-1.volces.com",
+      "tos-ap-southeast-3.ivolces.com",
+      "tos-ap-southeast-3.volces.com",
+      "tos-cn-hongkong.ivolces.com",
+      "tos-cn-hongkong.volces.com",
+      "tos-s3-accelerate.volces.com",
+      "tos-s3-ap-southeast-1.ivolces.com",
+      "tos-s3-ap-southeast-1.volces.com",
+      "tos-s3-ap-southeast-3.ivolces.com",
+      "tos-s3-ap-southeast-3.volces.com",
+      "tos-s3-cn-hongkong.ivolces.com",
+      "tos-s3-cn-hongkong.volces.com"
+    ],
+    "note": "主表与 CN 备用表 https://docs.volcengine.com/docs/torch-object-storage/accessing-tos-using-c-ndomain-names?lang=zh 各列北京、广州、上海三地的标准及 S3 内外网地址，每地共 8 项。排除香港、柔佛、雅加达和传输加速。智驾专区需逐桶查看，未确认独立双栈域名。TOS Vectors 是向量桶专用接口，未并入普通对象存储。"
+  },
+  {
+    "provider": "网易 NOS",
+    "targets": [
+      "NetEase"
+    ],
+    "source": "https://repo.maven.apache.org/maven2/com/netease/cloud/nos-sdk-java-publiccloud/1.3.1/nos-sdk-java-publiccloud-1.3.1-sources.jar",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "126.net",
+      "netease.com"
+    ],
+    "regions": {
+      "华东1": [
+        "nos-eastchina1.126.net"
+      ]
+    },
+    "exclude": [
+      "nos.netease.com"
+    ],
+    "note": "网易云 NOS Java SDK 的 NOS_HOST_NAME 与 Python SDK 默认地址一致。网易智企·数帆署名的历史教程明确指向华东1公网后缀 https://www.cnblogs.com/163yun/p/9540869.html 。参考 https://pypi.org/project/nos-python-sdk/ 。仅核实这一项，未将旧版通用入口或其他分区加入。"
+  },
+  {
+    "provider": "华为云 OBS",
+    "targets": [
+      "Huawei Cloud",
+      "Huawei"
+    ],
+    "source": "https://support.huaweicloud.com/usermanual-obs/obs_41_0003.html",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "myhuaweicloud.com"
+    ],
+    "regions": {
+      "华北-北京四": [
+        "obs.cn-north-4.myhuaweicloud.com",
+        "obs.dualstack.cn-north-4.myhuaweicloud.com",
+        "obs-private.cn-north-4.myhuaweicloud.com"
+      ],
+      "华北-乌兰察布一": [
+        "obs.cn-north-9.myhuaweicloud.com",
+        "obs.dualstack.cn-north-9.myhuaweicloud.com"
+      ],
+      "华北三": [
+        "obs.cn-north-12.myhuaweicloud.com",
+        "obs.dualstack.cn-north-12.myhuaweicloud.com"
+      ],
+      "华东-上海一": [
+        "obs.cn-east-3.myhuaweicloud.com",
+        "obs.dualstack.cn-east-3.myhuaweicloud.com",
+        "obs-private.cn-east-3.myhuaweicloud.com"
+      ],
+      "华东-青岛": [
+        "obs.cn-east-5.myhuaweicloud.com",
+        "obs.dualstack.cn-east-5.myhuaweicloud.com"
+      ],
+      "华东二": [
+        "obs.cn-east-4.myhuaweicloud.com",
+        "obs.dualstack.cn-east-4.myhuaweicloud.com"
+      ],
+      "华南-广州": [
+        "obs.cn-south-1.myhuaweicloud.com",
+        "obs.dualstack.cn-south-1.myhuaweicloud.com"
+      ],
+      "华南-广州-友好用户环境": [
+        "obs.cn-south-4.myhuaweicloud.com"
+      ],
+      "西南-贵阳一": [
+        "obs.cn-southwest-2.myhuaweicloud.com",
+        "obs.dualstack.cn-southwest-2.myhuaweicloud.com"
+      ],
+      "华北-北京一": [
+        "obs.cn-north-1.myhuaweicloud.com"
+      ],
+      "华南-深圳": [
+        "obs.cn-south-2.myhuaweicloud.com"
+      ],
+      "华东-上海二": [
+        "obs.cn-east-2.myhuaweicloud.com"
+      ]
+    },
+    "exclude": [
+      "obs.af-north-1.myhuaweicloud.com",
+      "obs.af-south-1.myhuaweicloud.com",
+      "obs.ap-southeast-1.myhuaweicloud.com",
+      "obs.ap-southeast-2.myhuaweicloud.com",
+      "obs.ap-southeast-3.myhuaweicloud.com",
+      "obs.ap-southeast-4.myhuaweicloud.com",
+      "obs.ap-southeast-5.myhuaweicloud.com",
+      "obs.dualstack.af-south-1.myhuaweicloud.com",
+      "obs.dualstack.ap-southeast-1.myhuaweicloud.com",
+      "obs.dualstack.ap-southeast-2.myhuaweicloud.com",
+      "obs.dualstack.ap-southeast-5.myhuaweicloud.com",
+      "obs.dualstack.la-south-2.myhuaweicloud.com",
+      "obs.dualstack.me-east-1.myhuaweicloud.com",
+      "obs.dualstack.tr-west-1.myhuaweicloud.com",
+      "obs.la-north-2.myhuaweicloud.com",
+      "obs.la-south-2.myhuaweicloud.com",
+      "obs.me-east-1.myhuaweicloud.com",
+      "obs.na-mexico-1.myhuaweicloud.com",
+      "obs.sa-brazil-1.myhuaweicloud.com",
+      "obs.tr-west-1.myhuaweicloud.com"
+    ],
+    "note": "《OBS访问规则》表3列大陆普通端点 9 个及双栈 8 个，广州友好用户环境的双栈需工单确认。北京一、上海二、深圳另据官方分地域 OBS 下载地址 https://support.huaweicloud.com/bestpractice-bms/bms_bp_2004.html 。北京四、上海一另有专线端点 https://support.huaweicloud.com/bestpractice-obs/obs_05_2203.html ，需申请开通。表3至表7的香港和海外端点均排除。未从模板扩展其他区域。"
+  },
+  {
+    "provider": "百度智能云 BOS",
+    "targets": [
+      "Baidu"
+    ],
+    "source": "https://cloud.baidu.com/doc/BOS/s/akrqd2wcx",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "bcebos.com"
+    ],
+    "regions": {
+      "华北-北京": [
+        "bj.bcebos.com",
+        "s3.bj.bcebos.com"
+      ],
+      "华北-保定": [
+        "bd.bcebos.com",
+        "s3.bd.bcebos.com"
+      ],
+      "华东-苏州": [
+        "su.bcebos.com",
+        "s3.su.bcebos.com"
+      ],
+      "华南-广州": [
+        "gz.bcebos.com",
+        "s3.gz.bcebos.com"
+      ],
+      "西南-成都": [
+        "cd.bcebos.com"
+      ],
+      "阳泉": [
+        "yq.bcebos.com"
+      ],
+      "华中-武汉": [
+        "fwh.bcebos.com",
+        "s3.fwh.bcebos.com"
+      ],
+      "华东金融-上海": [
+        "fsh.bcebos.com"
+      ]
+    },
+    "exclude": [
+      "cdn.bcebos.com",
+      "hkg.bcebos.com",
+      "s3.hkg.bcebos.com"
+    ],
+    "note": "《Region与Endpoint》收录 7 个大陆端点，另据 https://cloud.baidu.com/doc/BOS/s/Ck1rk80hn 补上海金融，该行未见于主表。S3 按 https://cloud.baidu.com/doc/BOS/s/xjwvyq9l4 收北京、广州、苏州、保定、武汉，5 个均被同地域普通后缀覆盖，保留明细。未见独立内网或双栈域名表。香港和官方 CDN 后缀排除，加速说明见 https://cloud.baidu.com/doc/BOS/s/Sk1rlemy9 。"
+  },
+  {
+    "provider": "京东云 OSS",
+    "targets": [
+      "JD Cloud",
+      "JD"
+    ],
+    "source": "https://github.com/jdcloudcom/cn-update/blob/8e6b489706c7a6872194678f5beb10a9761f69eb/documentation/Storage-and-CDN/Object-Storage-Service/API-Reference/Introduction/Basic-Concepts.md#L53-L62",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "jcloudcs.com",
+      "jdcloud-oss.com"
+    ],
+    "regions": {
+      "华北-北京": [
+        "oss.cn-north-1.jcloudcs.com",
+        "oss-internal.cn-north-1.jcloudcs.com",
+        "s3.cn-north-1.jcloudcs.com",
+        "s3.cn-north-1.jdcloud-oss.com",
+        "s3-internal.cn-north-1.jdcloud-oss.com"
+      ],
+      "华东-宿迁": [
+        "oss.cn-east-1.jcloudcs.com",
+        "oss-internal.cn-east-1.jcloudcs.com",
+        "s3.cn-east-1.jcloudcs.com"
+      ],
+      "华东-上海": [
+        "oss.cn-east-2.jcloudcs.com",
+        "oss-internal.cn-east-2.jcloudcs.com",
+        "s3.cn-east-2.jcloudcs.com"
+      ],
+      "华南-广州": [
+        "oss.cn-south-1.jcloudcs.com",
+        "oss-internal.cn-south-1.jcloudcs.com",
+        "s3.cn-south-1.jcloudcs.com"
+      ]
+    },
+    "exclude": [
+      "s3-cache-accelerate.cn-north-1.jdcloud-oss.com"
+    ],
+    "note": "京东云 cn-update 官方 OSS 旧文档明列四地公网和内网，S3 见 https://github.com/jdcloudcom/cn-update/blob/8e6b489706c7a6872194678f5beb10a9761f69eb/documentation/Storage-and-CDN/Object-Storage-Service/API-Reference-S3-Compatible/Regions-And-Endpoints.md#L7-L12 。共 12 个 jcloudcs.com 历史端点，当前可用性待核。北京 cn-north-1 的新域名由 JD 官方插件 https://github.com/jd-opensource/velero-plugin-for-jdcloud/blob/26b09ab7b93ace5e2853364e19f0987851edc34b/README.md#L151 和迁移工具 https://github.com/jd-opensource/oss_pipe/blob/c3f5fcb3f12eb8e6777cdf4452708e6640fb6e00/docs/s3proxy%E9%80%82%E9%85%8D.md#L85-L89 分别给出公网、内网。其他地域未按模板拼接，所据表未列境外或加速反例。"
+  },
+  {
+    "provider": "金山云 KS3",
+    "targets": [
+      "kingsoft"
+    ],
+    "source": "https://docs.ksyun.com/documents/6761",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "ksyuncs.com"
+    ],
+    "regions": {
+      "中国（北京）": [
+        "ks3-cn-beijing.ksyuncs.com",
+        "ks3-cn-beijing-internal.ksyuncs.com"
+      ],
+      "中国（上海）": [
+        "ks3-cn-shanghai.ksyuncs.com",
+        "ks3-cn-shanghai-internal.ksyuncs.com"
+      ],
+      "中国（广州）": [
+        "ks3-cn-guangzhou.ksyuncs.com",
+        "ks3-cn-guangzhou-internal.ksyuncs.com"
+      ],
+      "中国（青海）": [
+        "ks3-cn-qinghai.ksyuncs.com",
+        "ks3-cn-qinghai-internal.ksyuncs.com"
+      ],
+      "中国（庆阳）": [
+        "ks3-cn-qingyang.ksyuncs.com",
+        "ks3-cn-qingyang-internal.ksyuncs.com"
+      ],
+      "中国（宁夏）": [
+        "ks3-cn-ningxia.ksyuncs.com",
+        "ks3-cn-ningxia-internal.ksyuncs.com"
+      ],
+      "金融专区（北京）": [
+        "ks3-jr-beijing.ksyuncs.com",
+        "ks3-jr-beijing-internal.ksyuncs.com"
+      ],
+      "金融专区（上海）": [
+        "ks3-jr-shanghai.ksyuncs.com",
+        "ks3-jr-shanghai-internal.ksyuncs.com"
+      ]
+    },
+    "exclude": [
+      "ks3-accelerate.ksyuncs.com",
+      "ks3-sgp-internal.ksyuncs.com",
+      "ks3-sgp.ksyuncs.com"
+    ],
+    "note": "主表列 6 个大陆普通地域及北京、上海两个金融专区，分别收外网和内网。金融专区需单独申请，政务专区未列具体域名。https://docs.ksyun.com/documents/6762 说明北京、上海、广州支持双栈，未逐项列出独立双栈主机。排除新加坡和 https://docs.ksyun.com/documents/44347 所列传输加速域名。"
+  },
+  {
+    "provider": "七牛 Kodo",
+    "targets": [
+      "qiniu"
+    ],
+    "source": "https://developer.qiniu.com/products/kodo/2-region-endpoint-fq",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "qiniuapi.com",
+      "qiniucloud.net",
+      "qiniucs.com",
+      "qiniuio.com",
+      "qiniup.com"
+    ],
+    "regions": {
+      "华东-浙江": [
+        "up-z0.qiniup.com",
+        "iovip-z0.qiniuio.com",
+        "rs-z0.qiniuapi.com",
+        "rsf-z0.qiniuapi.com",
+        "s3.cn-east-1.qiniucs.com"
+      ],
+      "华东-浙江2": [
+        "up-cn-east-2.qiniup.com",
+        "iovip-cn-east-2.qiniuio.com",
+        "rs-cn-east-2.qiniuapi.com",
+        "rsf-cn-east-2.qiniuapi.com",
+        "s3.cn-east-2.qiniucs.com"
+      ],
+      "华北-河北": [
+        "up-z1.qiniup.com",
+        "iovip-z1.qiniuio.com",
+        "rs-z1.qiniuapi.com",
+        "rsf-z1.qiniuapi.com",
+        "s3.cn-north-1.qiniucs.com"
+      ],
+      "华南-广东": [
+        "up-z2.qiniup.com",
+        "iovip-z2.qiniuio.com",
+        "rs-z2.qiniuapi.com",
+        "rsf-z2.qiniuapi.com",
+        "s3.cn-south-1.qiniucs.com"
+      ]
+    },
+    "exclude": [
+      "api-ap-southeast-2.qiniuapi.com",
+      "api-ap-southeast-3.qiniuapi.com",
+      "api.qiniuapi.com",
+      "iovip-ap-southeast-2.qiniuio.com",
+      "iovip-ap-southeast-3.qiniuio.com",
+      "iovip-as0.qiniuio.com",
+      "iovip-na0.qiniuio.com",
+      "rs-ap-southeast-2.qiniuapi.com",
+      "rs-ap-southeast-3.qiniuapi.com",
+      "rs-as0.qiniuapi.com",
+      "rs-na0.qiniuapi.com",
+      "rsf-ap-southeast-2.qiniuapi.com",
+      "rsf-ap-southeast-3.qiniuapi.com",
+      "rsf-as0.qiniuapi.com",
+      "rsf-na0.qiniuapi.com",
+      "s3.ap-southeast-1.qiniucloud.net",
+      "s3.ap-southeast-1.qiniucs.com",
+      "s3.ap-southeast-2.qiniucloud.net",
+      "s3.ap-southeast-2.qiniucs.com",
+      "s3.ap-southeast-3.qiniucloud.net",
+      "s3.ap-southeast-3.qiniucs.com",
+      "s3.cn-east-1.qiniucloud.net",
+      "s3.cn-east-2.qiniucloud.net",
+      "s3.cn-north-1.qiniucloud.net",
+      "s3.cn-south-1.qiniucloud.net",
+      "s3.us-north-1.qiniucloud.net",
+      "s3.us-north-1.qiniucs.com",
+      "uc.qiniuapi.com",
+      "up-ap-southeast-2.qiniup.com",
+      "up-ap-southeast-3.qiniup.com",
+      "up-as0.qiniup.com",
+      "up-na0.qiniup.com",
+      "upload-na0.qiniup.com",
+      "upload-z1.qiniup.com",
+      "upload-z2.qiniup.com",
+      "upload.qiniup.com"
+    ],
+    "note": "《存储区域》按行取源站上传、下载、对象管理和对象列举。华东-浙江2 已转存量运营。S3 只取 https://developer.qiniu.com/products/kodo/development-guidelines/aws-s3-compatible/0-s3-access-domainname 的访问 Endpoint 列。排除共享管理和计量、境外、仅供 CNAME 解析的地址及加速上传相关示例。未列出的内网、双栈地址不补写。"
+  },
+  {
+    "provider": "UCloud US3",
+    "targets": [
+      "ucloud"
+    ],
+    "source": "https://docs.ucloud.cn/ufile/introduction/region",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "ucloud.cn",
+      "ufileos.com"
+    ],
+    "regions": {
+      "华北（北京2）": [
+        "cn-bj.ufileos.com",
+        "ufile.cn-north-02.ucloud.cn",
+        "s3-cn-bj.ufileos.com",
+        "internal.s3-cn-bj.ufileos.com"
+      ],
+      "华北（乌兰察布）": [
+        "cn-wlcb.ufileos.com",
+        "internal-cn-wlcb.ufileos.com",
+        "s3-cn-wlcb.ufileos.com",
+        "internal.s3-cn-wlcb.ufileos.com"
+      ],
+      "上海": [
+        "cn-sh2.ufileos.com",
+        "internal-cn-sh2-01.ufileos.com",
+        "s3-cn-sh2.ufileos.com",
+        "internal.s3-cn-sh2.ufileos.com"
+      ],
+      "华南（广州）": [
+        "cn-gd.ufileos.com",
+        "internal-cn-gd-02.ufileos.com",
+        "s3-cn-gd.ufileos.com",
+        "internal.s3-cn-gd.ufileos.com"
+      ],
+      "贵阳": [
+        "cn-guiyang1.ufileos.com",
+        "internal-cn-guiyang1.ufileos.com",
+        "s3-cn-guiyang1.ufileos.com",
+        "internal.s3-cn-guiyang1.ufileos.com"
+      ]
+    },
+    "exclude": [
+      "afr-nigeria.ufileos.com",
+      "api.ucloud.cn",
+      "bra-saopaulo.ufileos.com",
+      "ge-fra.ufileos.com",
+      "hk.ufileos.com",
+      "idn-jakarta.ufileos.com",
+      "ind-mumbai.ufileos.com",
+      "internal-afr-nigeria.ufileos.com",
+      "internal-bra-saopaulo.ufileos.com",
+      "internal-ge-fra.ufileos.com",
+      "internal-hk-01.ufileos.com",
+      "internal-idn-jakarta-01.ufileos.com",
+      "internal-ind-mumbai.ufileos.com",
+      "internal-jpn-tky.ufileos.com",
+      "internal-kr-seoul.ufileos.com",
+      "internal-kz-ala.ufileos.com",
+      "internal-pk-khi.ufileos.com",
+      "internal-rus-mosc.ufileos.com",
+      "internal-sg-01.ufileos.com",
+      "internal-th-bkk.ufileos.com",
+      "internal-tw-tp.ufileos.com",
+      "internal-uae-dubai.ufileos.com",
+      "internal-uk-london.ufileos.com",
+      "internal-us-ca-01.ufileos.com",
+      "internal-us-den.ufileos.com",
+      "internal-us-ws.ufileos.com",
+      "internal-vn-sng.ufileos.com",
+      "internal.s3-afr-nigeria.ufileos.com",
+      "internal.s3-bra-saopaulo.ufileos.com",
+      "internal.s3-ge-fra.ufileos.com",
+      "internal.s3-hk.ufileos.com",
+      "internal.s3-idn-jakarta.ufileos.com",
+      "internal.s3-ind-mumbai.ufileos.com",
+      "internal.s3-jpn-tky.ufileos.com",
+      "internal.s3-kr-seoul.ufileos.com",
+      "internal.s3-kz-ala.ufileos.com",
+      "internal.s3-pk-khi.ufileos.com",
+      "internal.s3-rus-mosc.ufileos.com",
+      "internal.s3-sg.ufileos.com",
+      "internal.s3-th-bkk.ufileos.com",
+      "internal.s3-tw-tp.ufileos.com",
+      "internal.s3-uae-dubai.ufileos.com",
+      "internal.s3-uk-london.ufileos.com",
+      "internal.s3-us-ca.ufileos.com",
+      "internal.s3-us-den.ufileos.com",
+      "internal.s3-us-ws.ufileos.com",
+      "internal.s3-vn-sng.ufileos.com",
+      "jpn-tky.ufileos.com",
+      "kr-seoul.ufileos.com",
+      "kz-ala.ufileos.com",
+      "pk-khi.ufileos.com",
+      "rus-mosc.ufileos.com",
+      "s3-afr-nigeria.ufileos.com",
+      "s3-bra-saopaulo.ufileos.com",
+      "s3-ge-fra.ufileos.com",
+      "s3-hk.ufileos.com",
+      "s3-idn-jakarta.ufileos.com",
+      "s3-ind-mumbai.ufileos.com",
+      "s3-jpn-tky.ufileos.com",
+      "s3-kr-seoul.ufileos.com",
+      "s3-kz-ala.ufileos.com",
+      "s3-pk-khi.ufileos.com",
+      "s3-rus-mosc.ufileos.com",
+      "s3-sg.ufileos.com",
+      "s3-th-bkk.ufileos.com",
+      "s3-tw-tp.ufileos.com",
+      "s3-uae-dubai.ufileos.com",
+      "s3-uk-london.ufileos.com",
+      "s3-us-ca.ufileos.com",
+      "s3-us-den.ufileos.com",
+      "s3-us-ws.ufileos.com",
+      "s3-vn-sng.ufileos.com",
+      "sg.ufileos.com",
+      "th-bkk.ufileos.com",
+      "tw-tp.ufileos.com",
+      "uae-dubai.ufileos.com",
+      "uk-london.ufileos.com",
+      "us-ca.ufileos.com",
+      "us-den.ufileos.com",
+      "us-ws.ufileos.com",
+      "vn-sng.ufileos.com"
+    ],
+    "note": "《地域和域名》原表 https://docs.ucloud.cn/ufile/introduction/region.md 。按 US3 外网、US3 内网、S3 外网、S3 内网排列，S3 与协议说明逐项复核。上海合列原表的华东（上海2）和上海。香港、台湾（台北）、海外及共享管理接口排除。工具示例 ufile.cn-north-04.ucloud.cn 未列明地域，暂缓收录。未见单列双栈域名。"
+  },
+  {
+    "provider": "青云 QingStor",
+    "targets": [
+      "qingcloud"
+    ],
+    "source": "https://docsv4.qingcloud.com/user_guide/storage/object_storage/intro/product/#_endpoint",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "qingstor.com",
+      "qsstor.com"
+    ],
+    "regions": {
+      "北京3区-A": [
+        "pek3a.qsstor.com",
+        "pek3a.qingstor.com",
+        "s3.pek3a.qsstor.com",
+        "s3.pek3a.qingstor.com"
+      ],
+      "北京3区-B": [
+        "pek3b.qsstor.com",
+        "pek3b.qingstor.com",
+        "s3.pek3b.qsstor.com",
+        "s3.pek3b.qingstor.com"
+      ],
+      "上海1区-A": [
+        "sh1a.qsstor.com",
+        "sh1a.qingstor.com"
+      ],
+      "广东2区-A": [
+        "gd2.qsstor.com",
+        "gd2.qingstor.com",
+        "s3.gd2.qingstor.com"
+      ]
+    },
+    "exclude": [],
+    "note": "官网 Endpoint 表剥离桶名及路径。按表中 Zone ID 关联 https://qsstor.com/?location&lang=zh-cn 两次返回的 endpoint，保留两组地域后缀。另收录官网原文给出的 5 个 S3 主机，逐条出处见 qiniu-evidence.md。未展开模板。全局入口无地域，企业域名需工单获取。GET Service 示例 pek3.qsstor.com 的 pek3 为表中 Region ID，和 Zone ID 不一致，待核。"
+  },
+  {
+    "provider": "天翼云",
+    "targets": [
+      "ctyun",
+      "chinatelecom"
+    ],
+    "source": "https://www.ctyun.cn/document/10026735/11093379",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "ctyun.cn",
+      "ctyunapi.cn",
+      "ctyunxs.cn",
+      "ctyunzos.cn"
+    ],
+    "regions": {
+      "上海36": [
+        "shanghai-9.zos.ctyun.cn"
+      ],
+      "华东1": [
+        "huadong-1.ctyunzos.cn",
+        "jiangsu-10-internal.zos.ctyun.cn",
+        "jiangsu-10.zos.ctyun.cn"
+      ],
+      "青岛20": [
+        "shandong-20.zos.ctyun.cn",
+        "shandong-20-internal.zos.ctyun.cn"
+      ],
+      "南宁23": [
+        "guangxi-5.zos.ctyun.cn"
+      ],
+      "武汉41": [
+        "hubei-41.zos.ctyun.cn",
+        "hubei-41-internal.zos.ctyun.cn"
+      ],
+      "华北2": [
+        "huabei-2.zos.ctyun.cn",
+        "huabei-2-internal.zos.ctyun.cn"
+      ],
+      "西南1": [
+        "xinan1.zos.ctyun.cn",
+        "xinan-1-internal.zos.ctyun.cn"
+      ],
+      "长沙42": [
+        "changsha42.zos.ctyun.cn",
+        "changsha-42-internal.zos.ctyun.cn"
+      ],
+      "南昌5": [
+        "nanchang5.zos.ctyun.cn"
+      ],
+      "华南2": [
+        "huanan2.zos.ctyun.cn",
+        "huanan-2-internal.zos.ctyun.cn"
+      ],
+      "西安7": [
+        "xian7.zos.ctyun.cn",
+        "xian-7-internal.zos.ctyun.cn"
+      ],
+      "上海15": [
+        "shanghai15.zos.ctyun.cn",
+        "shanghai-15-internal.zos.ctyun.cn"
+      ],
+      "太原4": [
+        "taiyuan4.zos.ctyun.cn",
+        "taiyuan-4-internal.zos.ctyun.cn"
+      ],
+      "沈阳8": [
+        "shenyang8.zos.ctyun.cn"
+      ],
+      "芜湖4": [
+        "wuhu4.zos.ctyun.cn",
+        "wuhu-4-internal.zos.ctyun.cn"
+      ],
+      "郑州5": [
+        "zhengzhou5.zos.ctyun.cn",
+        "zhengzhou-5-internal.zos.ctyun.cn"
+      ],
+      "西南2-贵州": [
+        "xinan2.zos.ctyun.cn",
+        "xinan-2-internal.zos.ctyun.cn"
+      ],
+      "杭州7": [
+        "hangzhou7.zos.ctyun.cn",
+        "hangzhou-7-internal.zos.ctyun.cn"
+      ],
+      "庆阳2": [
+        "qingyang2.zos.ctyun.cn"
+      ],
+      "呼和浩特3": [
+        "huhehaote3.zos.ctyun.cn",
+        "huhehaote-3-internal.zos.ctyun.cn"
+      ],
+      "乌鲁木齐7": [
+        "wulumuqi-7.zos.ctyun.cn"
+      ],
+      "上海7": [
+        "shanghai-7.zos.ctyun.cn",
+        "oos-sh7.ctyunapi.cn"
+      ],
+      "重庆2": [
+        "chongqing-2.zos.ctyun.cn"
+      ],
+      "成都4": [
+        "sichuan-2.zos.ctyun.cn"
+      ],
+      "拉萨3": [
+        "lasa-3.zos.ctyun.cn"
+      ],
+      "九江": [
+        "jiujiang-2.zos.ctyun.cn"
+      ],
+      "内蒙6": [
+        "neimeng-6.zos.ctyun.cn"
+      ],
+      "西安5": [
+        "xian-5.zos.ctyun.cn"
+      ],
+      "合肥2": [
+        "anhui-4.zos.ctyun.cn"
+      ],
+      "海口2": [
+        "hainan-2.zos.ctyun.cn"
+      ],
+      "昆明2": [
+        "yunnan-2.zos.ctyun.cn"
+      ],
+      "广州6": [
+        "guangdong-5.zos.ctyun.cn"
+      ],
+      "杭州2": [
+        "hangzhou-2.zos.ctyun.cn"
+      ],
+      "北京5": [
+        "beijing-5.zos.ctyun.cn"
+      ],
+      "南京5": [
+        "nanjing-5.zos.ctyun.cn"
+      ],
+      "晋中": [
+        "shanxi-2.zos.ctyun.cn"
+      ],
+      "武汉4": [
+        "hubei-4.zos.ctyun.cn"
+      ],
+      "辽阳1": [
+        "liaoning-5.zos.ctyun.cn"
+      ],
+      "郴州2": [
+        "hunan-4.zos.ctyun.cn"
+      ],
+      "贵州3": [
+        "guizhou-3.zos.ctyun.cn"
+      ],
+      "西宁2": [
+        "qinghai-2.zos.ctyun.cn"
+      ],
+      "福州25": [
+        "fujian-25.zos.ctyun.cn"
+      ],
+      "厦门3": [
+        "xiamen3.zos.ctyun.cn"
+      ],
+      "兰州2": [
+        "gansu-2.zos.ctyun.cn"
+      ],
+      "乌鲁木齐27": [
+        "wulumuqi27.zos.ctyun.cn"
+      ],
+      "石家庄20": [
+        "hebei-3.zos.ctyun.cn"
+      ],
+      "中卫5": [
+        "zhongwei16.zos.ctyun.cn"
+      ],
+      "郑州": [
+        "oos-hazz.ctyunapi.cn"
+      ],
+      "沈阳": [
+        "oos-lnsy.ctyunapi.cn"
+      ],
+      "四川成都": [
+        "oos-sccd.ctyunapi.cn"
+      ],
+      "乌鲁木齐": [
+        "oos-xjwlmq.ctyunapi.cn"
+      ],
+      "甘肃兰州": [
+        "oos-gslz.ctyunapi.cn"
+      ],
+      "山东青岛": [
+        "oos-sdqd.ctyunapi.cn"
+      ],
+      "贵州贵阳": [
+        "oos-gzgy.ctyunapi.cn"
+      ],
+      "湖北武汉": [
+        "oos-hbwh.ctyunapi.cn"
+      ],
+      "安徽芜湖": [
+        "oos-ahwh.ctyunapi.cn"
+      ],
+      "广东深圳": [
+        "oos-gdsz.ctyunapi.cn"
+      ],
+      "江苏苏州": [
+        "oos-jssz.ctyunapi.cn"
+      ],
+      "上海2": [
+        "oos-sh2.ctyunapi.cn"
+      ],
+      "内蒙古1": [
+        "oos-nm1.ctyunapi.cn"
+      ],
+      "杭州1": [
+        "oos-hz1.ctyunapi.cn"
+      ],
+      "天津6": [
+        "oos-tj6.ctyunapi.cn"
+      ],
+      "江苏": [
+        "oos-js.ctyunapi.cn"
+      ],
+      "安徽资源池1区": [
+        "ahoss.xstore.ctyun.cn"
+      ],
+      "安徽资源池9区": [
+        "ah9oss.ctyunxs.cn"
+      ],
+      "重庆资源池1区": [
+        "cqoss.xstore.ctyun.cn"
+      ],
+      "重庆资源池4区": [
+        "cq4oss.ctyunxs.cn"
+      ],
+      "重庆资源池11区": [
+        "cq5oss.ctyunxs.cn"
+      ],
+      "福建资源池1区": [
+        "fjoss.xstore.ctyun.cn"
+      ],
+      "甘肃资源池1区": [
+        "gsoss.xstore.ctyun.cn"
+      ],
+      "甘肃白银1区资源池": [
+        "gsbyoss.ctyunxs.cn"
+      ],
+      "甘肃定西资源池1区": [
+        "gsdxoss.xstore.ctyun.cn"
+      ],
+      "甘肃嘉峪关资源池1区": [
+        "gsjyoss.ctyunxs.cn"
+      ],
+      "甘肃酒泉资源池1区": [
+        "gsjqoss.ctyunxs.cn"
+      ],
+      "甘肃庆阳资源池1区": [
+        "gsqyoss.xstore.ctyun.cn"
+      ],
+      "甘肃张掖资源池1区": [
+        "gszyoss.ctyunxs.cn"
+      ],
+      "广东资源池1区": [
+        "gdoss.xstore.ctyun.cn"
+      ],
+      "广东资源池13区": [
+        "gd5oss.ctyunxs.cn"
+      ],
+      "广西资源池1区": [
+        "gxoss.xstore.ctyun.cn"
+      ],
+      "广西资源池8区": [
+        "gx10oss.ctyunxs.cn"
+      ],
+      "贵州资源池1区": [
+        "gzoss.xstore.ctyun.cn"
+      ],
+      "贵州资源池11区": [
+        "gz9oss.ctyunxs.cn"
+      ],
+      "海南资源池1区": [
+        "hioss.xstore.ctyun.cn"
+      ],
+      "海南资源池2区": [
+        "hi3oss.ctyunxs.cn"
+      ],
+      "河北资源池1区": [
+        "heoss.xstore.ctyun.cn"
+      ],
+      "黑龙江资源池1区": [
+        "hloss.xstore.ctyun.cn"
+      ],
+      "湖北资源池1区": [
+        "hboss.xstore.ctyun.cn"
+      ],
+      "湖北资源池4区": [
+        "hb6oss.xstore.ctyun.cn"
+      ],
+      "湖北资源池5区": [
+        "hb4oss.xstore.ctyun.cn"
+      ],
+      "湖南资源池1区": [
+        "hnoss.xstore.ctyun.cn"
+      ],
+      "湖南资源池10区": [
+        "hn5oss.xstore.ctyun.cn"
+      ],
+      "湖南资源池11区": [
+        "hn6oss.xstore.ctyun.cn"
+      ],
+      "湖南资源池12区": [
+        "hn7oss.xstore.ctyun.cn"
+      ],
+      "湖南资源池13区": [
+        "hn13oss.ctyunxs.cn"
+      ],
+      "湖南资源池16区": [
+        "hn12oss.ctyunxs.cn"
+      ],
+      "吉林资源池1区": [
+        "jloss.xstore.ctyun.cn"
+      ],
+      "江苏资源池10区": [
+        "js6oss.ctyunxs.cn"
+      ],
+      "江西资源池1区": [
+        "jxoss.xstore.ctyun.cn"
+      ],
+      "江西资源池4区": [
+        "jx6oss.ctyunxs.cn"
+      ],
+      "辽宁资源池1区": [
+        "lnoss.ctyunxs.cn"
+      ],
+      "内蒙古资源池1区": [
+        "nmoss.xstore.ctyun.cn"
+      ],
+      "内蒙古资源池11区": [
+        "nm8oss.ctyunxs.cn"
+      ],
+      "宁夏资源池1区": [
+        "nxoss.xstore.ctyun.cn"
+      ],
+      "青海资源池": [
+        "qhoss.xstore.ctyun.cn"
+      ],
+      "青海资源池2区": [
+        "qh3oss.xstore.ctyun.cn"
+      ],
+      "青海资源池3区": [
+        "qh4oss.xstore.ctyun.cn"
+      ],
+      "山东资源池2区": [
+        "sdoss.ctyunxs.cn"
+      ],
+      "山西资源池1区": [
+        "sxoss.xstore.ctyun.cn"
+      ],
+      "山西资源池2区": [
+        "sx3oss.ctyunxs.cn"
+      ],
+      "陕西延安资源池1区": [
+        "snyaoss.xstore.ctyun.cn"
+      ],
+      "陕西资源池1区": [
+        "snoss.xstore.ctyun.cn"
+      ],
+      "上海资源池1区": [
+        "shoss.xstore.ctyun.cn"
+      ],
+      "四川资源池1区": [
+        "scoss.xstore.ctyun.cn"
+      ],
+      "天津资源池1区": [
+        "tjoss.xstore.ctyun.cn"
+      ],
+      "天津资源池2区": [
+        "tj3oss.ctyunxs.cn"
+      ],
+      "西藏资源池1区": [
+        "xzoss.xstore.ctyun.cn"
+      ],
+      "新疆资源池1区": [
+        "xjoss.ctyunxs.cn"
+      ],
+      "云南资源池1区": [
+        "ynoss.xstore.ctyun.cn"
+      ],
+      "浙江资源池6区": [
+        "zj4oss.ctyunxs.cn"
+      ]
+    },
+    "exclude": [
+      "hk2.zos.esurfingcloud.com",
+      "oos-cn.ctyunapi.cn",
+      "oos-cn2.ctyunapi.cn",
+      "oos-cnhk-hqnet.ctyunapi.cn",
+      "oos-cnhk-nqnet.ctyunapi.cn",
+      "zos-global.ctapi.ctyun.cn"
+    ],
+    "note": "ZOS《查询地域和Endpoint》按两表收录外网与内网域名，去除协议和端口。杭州7重复行合并，香港2排除，内网仅给 IP 的不录。经典版 I 型另据 https://www.ctyun.cn/document/10026693/10027878 三张地区表，只收 OOS API，排除香港及跨地域统一入口、统计、跟踪和 IAM。 华东1另有 https://www.ctyun.cn/document/10026735/10172670 的地域示例表明确列出 jiangsu-10.zos.ctyun.cn。CT-XStor 取 https://www.ctyun.cn/document/10306929/10133028 的 56 个对象存储协议区域节点，含义见 https://www.ctyun.cn/document/10306929/10135793 。排除全局管理节点。OBS 须向企业管理员获取终端节点，见 https://www.ctyun.cn/document/10000101/10006591 。ZOS 旧域名预计自 2027-01-01 起逐步下线，届时需复核，未按新域名模板推算，见 https://www.ctyun.cn/notice/detail/11094449"
+  },
+  {
+    "provider": "移动云",
+    "targets": [
+      "chinamobile"
+    ],
+    "source": "https://ecloud.10086.cn/op-help-center/doc/article/48082",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "cmecloud.cn"
+    ],
+    "regions": {
+      "华东 - 上海 1": [
+        "eos-shanghai-1.cmecloud.cn",
+        "eos-shanghai-1-internal.cmecloud.cn"
+      ],
+      "华东 - 上海 2": [
+        "eos-shanghai-2.cmecloud.cn",
+        "eos-shanghai-2-internal.cmecloud.cn"
+      ],
+      "华东 - 苏州": [
+        "eos-wuxi-1.cmecloud.cn",
+        "eos-wuxi-1-internal.cmecloud.cn"
+      ],
+      "华东 - 苏州 2": [
+        "eos-suzhou-4.cmecloud.cn",
+        "eos-suzhou-4-internal.cmecloud.cn"
+      ],
+      "华东 - 苏州 3": [
+        "eos.fenhu-1.cmecloud.cn",
+        "eos.fenhu-1-internal.cmecloud.cn"
+      ],
+      "华东 - 无锡": [
+        "eos-wuxi-5.cmecloud.cn",
+        "eos-wuxi-5-internal.cmecloud.cn"
+      ],
+      "华东 - 杭州": [
+        "eos-ningbo-1.cmecloud.cn",
+        "eos-ningbo-1-internal.cmecloud.cn"
+      ],
+      "华东 - 杭州 2": [
+        "eos.ningbo-6.cmecloud.cn",
+        "eos.ningbo-6-internal.cmecloud.cn"
+      ],
+      "华东 - 济南": [
+        "eos-jinan-1.cmecloud.cn",
+        "eos-jinan-1-internal.cmecloud.cn"
+      ],
+      "华东 - 济南 2": [
+        "eos.jinan-4.cmecloud.cn",
+        "eos.jinan-4-internal.cmecloud.cn"
+      ],
+      "华南 - 广州 2": [
+        "eos-guangzhou-1.cmecloud.cn",
+        "eos-guangzhou-1-internal.cmecloud.cn"
+      ],
+      "华南 - 广州 3": [
+        "eos-dongguan-1.cmecloud.cn",
+        "eos-dongguan-1-internal.cmecloud.cn"
+      ],
+      "华南 - 广州 5": [
+        "eos-dongguan-7.cmecloud.cn",
+        "eos-dongguan-7-internal.cmecloud.cn"
+      ],
+      "华南 - 广州 6": [
+        "eos-dongguan-8.cmecloud.cn",
+        "eos-dongguan-8-internal.cmecloud.cn"
+      ],
+      "西南 - 成都": [
+        "eos-chengdu-1.cmecloud.cn",
+        "eos-chengdu-1-internal.cmecloud.cn"
+      ],
+      "西南 - 成都 2": [
+        "eos-chengdu-6.cmecloud.cn",
+        "eos-chengdu-6-internal.cmecloud.cn"
+      ],
+      "西南 - 成都 3": [
+        "eos.chengdu-7.cmecloud.cn",
+        "eos.chengdu-7-internal.cmecloud.cn"
+      ],
+      "西南 - 贵阳": [
+        "eos-guiyang-1.cmecloud.cn",
+        "eos-guiyang-1-internal.cmecloud.cn"
+      ],
+      "西南 - 贵阳 2": [
+        "eos-guiyang-4.cmecloud.cn",
+        "eos-guiyang-4-internal.cmecloud.cn"
+      ],
+      "西南 - 重庆": [
+        "eos-chongqing-1.cmecloud.cn",
+        "eos-chongqing-1-internal.cmecloud.cn"
+      ],
+      "西南 - 重庆 2": [
+        "eos-chongqing-3.cmecloud.cn",
+        "eos-chongqing-3-internal.cmecloud.cn"
+      ],
+      "西北 - 西安": [
+        "eos-xian-1.cmecloud.cn",
+        "eos-xian-1-internal.cmecloud.cn"
+      ],
+      "西北 - 西安2": [
+        "eos.xian-2.cmecloud.cn",
+        "eos.xian-2-internal.cmecloud.cn"
+      ],
+      "华北 - 北京 1": [
+        "eos-beijing-1.cmecloud.cn",
+        "eos-beijing-1-internal.cmecloud.cn"
+      ],
+      "华北 - 北京 2": [
+        "eos-beijing-2.cmecloud.cn",
+        "eos-beijing-2-internal.cmecloud.cn"
+      ],
+      "华北 - 北京 3": [
+        "eos-beijing-4.cmecloud.cn",
+        "eos-beijing-4-internal.cmecloud.cn"
+      ],
+      "华北 - 北京 6": [
+        "eos-beijing-7.cmecloud.cn",
+        "eos-beijing-7-internal.cmecloud.cn"
+      ],
+      "华北 - 北京 7": [
+        "eos.beijing-5.cmecloud.cn",
+        "eos.beijing-5-internal.cmecloud.cn"
+      ],
+      "华北 - 呼和浩特": [
+        "eos-huhehaote-1.cmecloud.cn",
+        "eos-huhehaote-1-internal.cmecloud.cn"
+      ],
+      "华北 - 呼和浩特 2": [
+        "eos-huhehaote-6.cmecloud.cn",
+        "eos-huhehaote-6-internal.cmecloud.cn"
+      ],
+      "华中 - 长沙 1": [
+        "eos-hunan-1.cmecloud.cn",
+        "eos-hunan-1-internal.cmecloud.cn"
+      ],
+      "华中 - 长沙 2": [
+        "eos-zhuzhou-1.cmecloud.cn",
+        "eos-zhuzhou-1-internal.cmecloud.cn"
+      ],
+      "华中 - 郑州": [
+        "eos-zhengzhou-1.cmecloud.cn",
+        "eos-zhengzhou-1-internal.cmecloud.cn"
+      ],
+      "华中 - 郑州 2": [
+        "eos.zhengzhou-4.cmecloud.cn",
+        "eos.zhengzhou-4-internal.cmecloud.cn"
+      ],
+      "福建 - 厦门 3": [
+        "eos.fujian-3.cmecloud.cn",
+        "eos.fujian-3-internal.cmecloud.cn"
+      ],
+      "天津 - 天津": [
+        "eos-tianjin-1.cmecloud.cn",
+        "eos-tianjin-1-internal.cmecloud.cn"
+      ],
+      "吉林 - 长春": [
+        "eos-jilin-1.cmecloud.cn",
+        "eos-jilin-1-internal.cmecloud.cn"
+      ],
+      "吉林 - 长春 2": [
+        "eos.jilin-2.cmecloud.cn",
+        "eos.jilin-2-internal.cmecloud.cn"
+      ],
+      "湖北 - 襄阳": [
+        "eos-hubei-1.cmecloud.cn",
+        "eos-hubei-1-internal.cmecloud.cn"
+      ],
+      "湖北 - 襄阳 2": [
+        "eos.hubei-2.cmecloud.cn",
+        "eos.hubei-2-internal.cmecloud.cn"
+      ],
+      "湖北 - 武汉": [
+        "eos.hubei-3.cmecloud.cn",
+        "eos.hubei-3-internal.cmecloud.cn"
+      ],
+      "江西 - 南昌": [
+        "eos-jiangxi-1.cmecloud.cn",
+        "eos-jiangxi-1-internal.cmecloud.cn"
+      ],
+      "江西 - 南昌 2": [
+        "eos.jiangxi-2.cmecloud.cn",
+        "eos.jiangxi-2-internal.cmecloud.cn"
+      ],
+      "甘肃 - 兰州": [
+        "eos-gansu-1.cmecloud.cn",
+        "eos-gansu-1-internal.cmecloud.cn"
+      ],
+      "甘肃 - 兰州 2": [
+        "eos.gansu-2.cmecloud.cn",
+        "eos.gansu-2-internal.cmecloud.cn"
+      ],
+      "山西 - 太原": [
+        "eos-shanxi-1.cmecloud.cn",
+        "eos-shanxi-1-internal.cmecloud.cn"
+      ],
+      "山西 - 太原 2": [
+        "eos.shanxi-2.cmecloud.cn",
+        "eos.shanxi-2-internal.cmecloud.cn"
+      ],
+      "山西 - 太原 3": [
+        "eos.shanxi-3.cmecloud.cn",
+        "eos.shanxi-3-internal.cmecloud.cn"
+      ],
+      "辽宁 - 沈阳": [
+        "eos-liaoning-1.cmecloud.cn",
+        "eos-liaoning-1-internal.cmecloud.cn"
+      ],
+      "辽宁 - 沈阳 2": [
+        "eos.liaoning-2.cmecloud.cn",
+        "eos.liaoning-2-internal.cmecloud.cn"
+      ],
+      "云南 - 昆明 2": [
+        "eos-yunnan-2.cmecloud.cn",
+        "eos-yunnan-2-internal.cmecloud.cn"
+      ],
+      "河北 - 石家庄": [
+        "eos-hebei-1.cmecloud.cn",
+        "eos-hebei-1-internal.cmecloud.cn"
+      ],
+      "河北 - 石家庄 2": [
+        "eos.hebei-2.cmecloud.cn",
+        "eos.hebei-2-internal.cmecloud.cn"
+      ],
+      "福建 - 厦门": [
+        "eos-fujian-1.cmecloud.cn",
+        "eos-fujian-1-internal.cmecloud.cn"
+      ],
+      "福建 - 厦门 2": [
+        "eos.fujian-2.cmecloud.cn",
+        "eos.fujian-2-internal.cmecloud.cn"
+      ],
+      "华东 - 苏州 6": [
+        "eos.suzhou-6.cmecloud.cn",
+        "eos.suzhou-6-internal.cmecloud.cn"
+      ],
+      "广西 - 南宁": [
+        "eos-guangxi-1.cmecloud.cn",
+        "eos-guangxi-1-internal.cmecloud.cn"
+      ],
+      "广西 - 南宁 2": [
+        "eos.guangxi-2.cmecloud.cn",
+        "eos.guangxi-2-internal.cmecloud.cn"
+      ],
+      "安徽 - 淮南": [
+        "eos-anhui-1.cmecloud.cn",
+        "eos-anhui-1-internal.cmecloud.cn"
+      ],
+      "安徽 - 淮南 2": [
+        "eos.anhui-2.cmecloud.cn",
+        "eos.anhui-2-internal.cmecloud.cn"
+      ],
+      "安徽 - 淮南 3": [
+        "eos.anhui-3.cmecloud.cn",
+        "eos.anhui-3-internal.cmecloud.cn"
+      ],
+      "海南 - 海口": [
+        "eos-hainan-1.cmecloud.cn",
+        "eos-hainan-1-internal.cmecloud.cn"
+      ],
+      "黑龙江 - 哈尔滨": [
+        "eos-heilongjiang-1.cmecloud.cn",
+        "eos-heilongjiang-1-internal.cmecloud.cn"
+      ],
+      "黑龙江 - 哈尔滨 2": [
+        "eos.heilongjiang-2.cmecloud.cn",
+        "eos.heilongjiang-2-internal.cmecloud.cn"
+      ],
+      "新疆 - 昌吉": [
+        "eos-xinjiang-1.cmecloud.cn",
+        "eos-xinjiang-1-internal.cmecloud.cn"
+      ],
+      "新疆 - 昌吉 2": [
+        "eos.xinjiang-2.cmecloud.cn",
+        "eos.xinjiang-2-internal.cmecloud.cn"
+      ],
+      "宁夏 - 中卫": [
+        "eos.ningxia-1.cmecloud.cn",
+        "eos.ningxia-1-internal.cmecloud.cn"
+      ],
+      "青海 - 海东": [
+        "eos.qinghai-1.cmecloud.cn",
+        "eos.qinghai-1-internal.cmecloud.cn"
+      ],
+      "西藏 - 拉萨": [
+        "eos.xizang-1.cmecloud.cn",
+        "eos.xizang-1-internal.cmecloud.cn"
+      ]
+    },
+    "exclude": [],
+    "note": "对象存储 EOS《地域和访问域名》全局资源池 35 行、省资源池 34 行，逐行收录外网与内网。全局资源池内每行均标有具体地域。苏州对应 eos-wuxi-1、杭州对应 eos-ningbo-1 等按原表保留。未收录独立的向量桶域名或按规则拼写的变体。"
+  },
+  {
+    "provider": "联通云",
+    "targets": [
+      "chinaunicom"
+    ],
+    "source": "https://support.cucloud.cn/document/127/572/133.html?arcid=2361&id=133",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "cucloud.cn"
+    ],
+    "regions": {
+      "廊坊二区": [
+        "obs-helf.cucloud.cn",
+        "obs-helf-internal.cucloud.cn"
+      ],
+      "呼和浩特基地二区": [
+        "obs-nmhhht2.cucloud.cn",
+        "obs-nmhhht2-internal.cucloud.cn"
+      ],
+      "贵阳基地二区": [
+        "obs-gzgy2.cucloud.cn",
+        "obs-gzgy2-internal.cucloud.cn"
+      ],
+      "廊坊九区": [
+        "obs-helf9.cucloud.cn",
+        "obs-helf9-internal.cucloud.cn"
+      ]
+    },
+    "exclude": [],
+    "note": "对象存储 OSS《存储空间所属地域》文章 2361 的部分行业云 Region 和 Endpoint 对照表，按外网、内网顺序收录。其余地域需查看实际桶概览，未据 SDK 及日志补全。上海 FAQ 7044 仅示例桶 URL，未拆出后缀。"
+  },
+  {
+    "provider": "浪潮云",
+    "targets": [
+      "Inspur Cloud"
+    ],
+    "source": "https://console1.cloud.inspur.com/document/oss/5-API/5.2-api-http-headers.html",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "inspurcloudoss.com"
+    ],
+    "regions": {
+      "华北三": [
+        "oss.cn-north-3.inspurcloudoss.com"
+      ],
+      "华南一": [
+        "oss.cn-south-1.inspurcloudoss.com"
+      ]
+    },
+    "exclude": [],
+    "note": "对象存储 OSS《调用方式》请求结构第 2 节“服务地址”，仅列华北三、华南一。没有按命名规律扩展内网、其他地域或桶域名。"
+  },
+  {
+    "provider": "紫光云",
+    "targets": [
+      "Unicloud"
+    ],
+    "source": "https://docs.ziguang.unicloud.com/zh/docs/ufile/introduction/region",
+    "reviewed_at": "2026-12-23",
+    "match": "suffix",
+    "roots": [
+      "ufileos.com",
+      "unicloudsrv.com"
+    ],
+    "regions": {
+      "North China(Beijing2)": [
+        "cn-bj.ufileos.com",
+        "internal-cn-bj.ufileos.com",
+        "s3-cn-bj.ufileos.com",
+        "internal.s3-cn-bj.ufileos.com"
+      ],
+      "North China(Wlcb)": [
+        "cn-wlcb.ufileos.com",
+        "internal-cn-wlcb.ufileos.com",
+        "s3-cn-wlcb.ufileos.com",
+        "internal.s3-cn-wlcb.ufileos.com"
+      ],
+      "East China(Shanghai2)": [
+        "cn-sh2.ufileos.com",
+        "internal-cn-sh2-01.ufileos.com"
+      ],
+      "South China(Guangzhou)": [
+        "cn-gd.ufileos.com",
+        "internal-cn-gd-02.ufileos.com",
+        "s3-cn-gd.ufileos.com",
+        "internal.s3-cn-gd.ufileos.com"
+      ],
+      "Shanghai": [
+        "s3-cn-sh2.ufileos.com",
+        "internal.s3-cn-sh2.ufileos.com"
+      ],
+      "天津": [
+        "oss-cn-north-1.unicloudsrv.com",
+        "oss-cn-north-1-internal.unicloudsrv.com"
+      ],
+      "北京": [
+        "oss-cn-north-2.unicloudsrv.com"
+      ]
+    },
+    "exclude": [
+      "afr-nigeria.ufileos.com",
+      "bra-saopaulo.ufileos.com",
+      "ge-fra.ufileos.com",
+      "hk.ufileos.com",
+      "idn-jakarta.ufileos.com",
+      "ind-mumbai.ufileos.com",
+      "internal-afr-nigeria.ufileos.com",
+      "internal-bra-saopaulo.ufileos.com",
+      "internal-ge-fra.ufileos.com",
+      "internal-hk-01.ufileos.com",
+      "internal-idn-jakarta-01.ufileos.com",
+      "internal-ind-mumbai.ufileos.com",
+      "internal-jpn-tky.ufileos.com",
+      "internal-kr-seoul.ufileos.com",
+      "internal-rus-mosc.ufileos.com",
+      "internal-sg-01.ufileos.com",
+      "internal-th-bkk.ufileos.com",
+      "internal-tw-tp.ufileos.com",
+      "internal-uae-dubai.ufileos.com",
+      "internal-uk-london.ufileos.com",
+      "internal-us-ca-01.ufileos.com",
+      "internal-us-ws.ufileos.com",
+      "internal-vn-sng.ufileos.com",
+      "internal.s3-afr-nigeria.ufileos.com",
+      "internal.s3-bra-saopaulo.ufileos.com",
+      "internal.s3-ge-fra.ufileos.com",
+      "internal.s3-hk.ufileos.com",
+      "internal.s3-idn-jakarta.ufileos.com",
+      "internal.s3-ind-mumbai.ufileos.com",
+      "internal.s3-jpn-tky.ufileos.com",
+      "internal.s3-kr-seoul.ufileos.com",
+      "internal.s3-rus-mosc.ufileos.com",
+      "internal.s3-sg.ufileos.com",
+      "internal.s3-th-bkk.ufileos.com",
+      "internal.s3-tw-tp.ufileos.com",
+      "internal.s3-uae-dubai.ufileos.com",
+      "internal.s3-uk-london.ufileos.com",
+      "internal.s3-us-ca.ufileos.com",
+      "internal.s3-us-ws.ufileos.com",
+      "internal.s3-vn-sng.ufileos.com",
+      "jpn-tky.ufileos.com",
+      "kr-seoul.ufileos.com",
+      "rus-mosc.ufileos.com",
+      "s3-afr-nigeria.ufileos.com",
+      "s3-bra-saopaulo.ufileos.com",
+      "s3-ge-fra.ufileos.com",
+      "s3-hk.ufileos.com",
+      "s3-idn-jakarta.ufileos.com",
+      "s3-ind-mumbai.ufileos.com",
+      "s3-jpn-tky.ufileos.com",
+      "s3-kr-seoul.ufileos.com",
+      "s3-rus-mosc.ufileos.com",
+      "s3-sg.ufileos.com",
+      "s3-th-bkk.ufileos.com",
+      "s3-tw-tp.ufileos.com",
+      "s3-uae-dubai.ufileos.com",
+      "s3-uk-london.ufileos.com",
+      "s3-us-ca.ufileos.com",
+      "s3-us-ws.ufileos.com",
+      "s3-vn-sng.ufileos.com",
+      "sg.ufileos.com",
+      "th-bkk.ufileos.com",
+      "tw-tp.ufileos.com",
+      "uae-dubai.ufileos.com",
+      "uk-london.ufileos.com",
+      "us-ca.ufileos.com",
+      "us-ws.ufileos.com",
+      "vn-sng.ufileos.com"
+    ],
+    "note": "US3 和 S3 两张官方表各取前四行大陆地域，保留原文对上海的不同标注。香港、台湾及海外端点列入 exclude。UOS 天津外网与内网见 https://www.unicloud.com/document/show-18822039.html ，北京端点见 Java SDK 明确标注北京的 endpoint 示例 https://www.unicloud.com/document/show-30093329.html 。未推算北京其他接入方式或其他节点。"
+  },
+  {
+    "provider": "又拍云",
+    "source": "https://help.upyun.com/knowledge-base/rest_api/",
+    "regions": {},
+    "exclude": [
+      "s3.api.upyun.com",
+      "v0.api.upyun.com",
+      "v0.ftp.upyun.com",
+      "v1.api.upyun.com",
+      "v1.ftp.upyun.com",
+      "v2.api.upyun.com",
+      "v2.ftp.upyun.com",
+      "v3.api.upyun.com",
+      "v3.ftp.upyun.com"
+    ],
+    "note": "REST、FORM 和 FTP/FTPS 的 v0 至 v3 分别表示智能选路、电信、联通、移动，不能确定存储地域。https://help.upyun.com/knowledge-base/s3-api/ 仅列共享入口并明确不支持配置区域。未查到大陆地域与专属端点的官方对照表，留空待核。",
+    "roots": [
+      "upyun.com"
+    ],
+    "match": "suffix",
+    "targets": [],
+    "reviewed_at": "2026-12-23"
+  }
+]

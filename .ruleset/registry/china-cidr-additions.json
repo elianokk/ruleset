@@ -1,0 +1,314 @@
+{
+  "source": "ChinaIPs.list",
+  "sha256": "df86c63447642c63a12e6b448cd13225ace86a4207cce24f7b90e7242b332781",
+  "sources": {
+    "dbip-country4.gzip": {
+      "url": "https://github.com/sapics/ip-location-db/releases/download/latest/dbip-country-ipv4.csv",
+      "sha256": "939069c666b51088e3dcc5d5859cf553bd3066d6ef425c1fa36b96abb14eaa62",
+      "received": "2026-12-23T05:01:54.034446+00:00"
+    },
+    "geolite2-country4.gzip": {
+      "url": "https://github.com/sapics/ip-location-db/releases/download/latest/geolite2-country-ipv4.csv",
+      "sha256": "3d208503eb0d13cad6d74fe5286484cbc7b6f99f54476a75f229247f1b0c2f0b",
+      "received": "2026-12-23T05:11:48.841842+00:00"
+    },
+    "server-country4.gzip": {
+      "url": "https://github.com/sapics/ip-location-db/releases/download/latest/server-country-ipv4.csv",
+      "sha256": "2453cb99ed2654719d62437d44ab59b977a6b2630e0b82068efbac1ad1f06ea1",
+      "received": "2026-12-23T05:01:54.097413+00:00"
+    },
+    "iplocate.gzip": {
+      "url": "https://media.githubusercontent.com/media/iplocate/ip-address-databases/efa9425d34fa35d9b8841f36850ac65a4e416769/ip-to-country/ip-to-country.mmdb",
+      "sha256": "f56f98f94b3e92af9267c235d664b0a70b2c243368f30be513735c617f4553c5",
+      "received": "2026-12-23T05:06:24.527539+00:00"
+    }
+  },
+  "records": [
+    {
+      "cidr": "43.241.168.0/22",
+      "ids": [
+        "ChinaIPs.list:12374"
+      ],
+      "source_cidr": "43.241.168.0/21",
+      "scope": "mainland-geography-only",
+      "origin_asn": 56048,
+      "reason": "原 /21 查询仅返回 APNIC /8，已分别查两段 /22。均为 NEWLANDCLOUD 登记，由北京移动 AS56048 经 AS9808 宣告，四库全段 CN，gaoyifan 当期 china46 已收录。RIPEstat 自 12 月 18 日可见，晚于仓库上游快照生成。城市不作推定，共享云仅按地域，保持两段独立。",
+      "baseline_commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7",
+      "review_as_of": "2026-12-23",
+      "evidence": [
+        "https://rdap.apnic.net/ip/43.241.168.0/22",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=43.241.168.0/22",
+        "https://api.routeviews.org/prefix/43.241.168.0/22"
+      ],
+      "observed": {
+        "peers": 175,
+        "upstreams": {
+          "9808": 175
+        },
+        "regional_sources": {
+          "dbip-country4": [
+            [
+              52340,
+              "43.241.168.0",
+              "43.241.187.255",
+              "CN"
+            ]
+          ],
+          "geolite2-country4": [
+            [
+              40501,
+              "43.241.168.0",
+              "43.241.187.255",
+              "CN"
+            ]
+          ],
+          "server-country4": [
+            [
+              25717,
+              "43.241.168.0",
+              "43.241.187.255",
+              "CN"
+            ]
+          ],
+          "iplocate": [
+            [
+              "43.241.168.0/21",
+              "43.241.168.0",
+              "43.241.175.255",
+              "CN"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "cidr": "43.241.172.0/22",
+      "ids": [
+        "ChinaIPs.list:12374"
+      ],
+      "source_cidr": "43.241.168.0/21",
+      "scope": "mainland-geography-only",
+      "origin_asn": 56048,
+      "reason": "原 /21 查询仅返回 APNIC /8，已分别查两段 /22。均为 NEWLANDCLOUD 登记，由北京移动 AS56048 经 AS9808 宣告，四库全段 CN，gaoyifan 当期 china46 已收录。RIPEstat 自 12 月 18 日可见，晚于仓库上游快照生成。城市不作推定，共享云仅按地域，保持两段独立。",
+      "baseline_commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7",
+      "review_as_of": "2026-12-23",
+      "evidence": [
+        "https://rdap.apnic.net/ip/43.241.172.0/22",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=43.241.172.0/22",
+        "https://api.routeviews.org/prefix/43.241.172.0/22"
+      ],
+      "observed": {
+        "peers": 175,
+        "upstreams": {
+          "9808": 175
+        },
+        "regional_sources": {
+          "dbip-country4": [
+            [
+              52340,
+              "43.241.168.0",
+              "43.241.187.255",
+              "CN"
+            ]
+          ],
+          "geolite2-country4": [
+            [
+              40501,
+              "43.241.168.0",
+              "43.241.187.255",
+              "CN"
+            ]
+          ],
+          "server-country4": [
+            [
+              25717,
+              "43.241.168.0",
+              "43.241.187.255",
+              "CN"
+            ]
+          ],
+          "iplocate": [
+            [
+              "43.241.168.0/21",
+              "43.241.168.0",
+              "43.241.175.255",
+              "CN"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "cidr": "43.241.176.0/22",
+      "ids": [
+        "ChinaIPs.list:12375"
+      ],
+      "source_cidr": "43.241.176.0/21",
+      "scope": "mainland-geography-only",
+      "origin_asn": 56048,
+      "reason": "原 /21 的后半 43.241.180.0/22 已由全国源覆盖。缺口单独登记 NEWLANDCLOUD，由北京移动 AS56048 经 AS9808 精确宣告，与 12374 两个子段同日出现。DB-IP、GeoLite2、IPLocate、server-country 覆盖全段 CN，gaoyifan 已纳入。只补前半段，城市与租户不推断。",
+      "baseline_commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7",
+      "review_as_of": "2026-12-23",
+      "evidence": [
+        "https://rdap.apnic.net/ip/43.241.176.0/22",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=43.241.176.0/22",
+        "https://api.routeviews.org/prefix/43.241.176.0/22"
+      ],
+      "observed": {
+        "peers": 175,
+        "upstreams": {
+          "9808": 175
+        },
+        "regional_sources": {
+          "dbip-country4": [
+            [
+              52340,
+              "43.241.168.0",
+              "43.241.187.255",
+              "CN"
+            ]
+          ],
+          "geolite2-country4": [
+            [
+              40501,
+              "43.241.168.0",
+              "43.241.187.255",
+              "CN"
+            ]
+          ],
+          "server-country4": [
+            [
+              25717,
+              "43.241.168.0",
+              "43.241.187.255",
+              "CN"
+            ]
+          ],
+          "iplocate": [
+            [
+              "43.241.176.0/21",
+              "43.241.176.0",
+              "43.241.183.255",
+              "CN"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "cidr": "103.60.32.0/22",
+      "ids": [
+        "ChinaIPs.list:2849"
+      ],
+      "source_cidr": "103.60.32.0/22",
+      "scope": "mainland-geography-only",
+      "origin_asn": 109,
+      "reason": "思科中国登记。AS109 是全球网络，本段精确路由在起源前分别连接上海电信 AS4812 和上海联通 AS17621。DB-IP、GeoLite2 均定位上海，另两库全段 CN。仅按此 /22 判区，不扩到 Webex 或全球 AS109。",
+      "baseline_commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7",
+      "review_as_of": "2026-12-23",
+      "evidence": [
+        "https://rdap.apnic.net/ip/103.60.32.0/22",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=103.60.32.0/22",
+        "https://api.routeviews.org/prefix/103.60.32.0/22"
+      ],
+      "observed": {
+        "peers": 180,
+        "upstreams": {
+          "4812": 128,
+          "17621": 52
+        },
+        "regional_sources": {
+          "dbip-country4": [
+            [
+              149790,
+              "103.60.32.0",
+              "103.60.35.255",
+              "CN"
+            ]
+          ],
+          "geolite2-country4": [
+            [
+              140583,
+              "103.60.32.0",
+              "103.60.35.255",
+              "CN"
+            ]
+          ],
+          "server-country4": [
+            [
+              108719,
+              "103.60.32.0",
+              "103.60.35.255",
+              "CN"
+            ]
+          ],
+          "iplocate": [
+            [
+              "103.60.32.0/22",
+              "103.60.32.0",
+              "103.60.35.255",
+              "CN"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "cidr": "103.118.173.0/24",
+      "ids": [
+        "ChinaIPs.list:772"
+      ],
+      "source_cidr": "103.118.173.0/24",
+      "scope": "mainland-geography-only",
+      "origin_asn": 135577,
+      "reason": "SAP 中国登记与 AS135577 SAP_DC_SHA 对应。精确 /24 的 RouteViews 路径在起源前均为上海移动 AS24400，DB-IP 定位上海，其他地域库全段 CN。仅建议地域补充，不推断 SAP 产品独占。",
+      "baseline_commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7",
+      "review_as_of": "2026-12-23",
+      "evidence": [
+        "https://rdap.apnic.net/ip/103.118.173.0/24",
+        "https://stat.ripe.net/data/routing-status/data.json?resource=103.118.173.0/24",
+        "https://api.routeviews.org/prefix/103.118.173.0/24"
+      ],
+      "observed": {
+        "peers": 183,
+        "upstreams": {
+          "24400": 183
+        },
+        "regional_sources": {
+          "dbip-country4": [
+            [
+              153971,
+              "103.118.173.0",
+              "103.118.173.255",
+              "CN"
+            ]
+          ],
+          "geolite2-country4": [
+            [
+              144619,
+              "103.118.173.0",
+              "103.118.173.255",
+              "CN"
+            ]
+          ],
+          "server-country4": [
+            [
+              112585,
+              "103.118.173.0",
+              "103.118.173.255",
+              "CN"
+            ]
+          ],
+          "iplocate": [
+            [
+              "103.118.173.0/24",
+              "103.118.173.0",
+              "103.118.173.255",
+              "CN"
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

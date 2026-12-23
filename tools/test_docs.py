@@ -76,6 +76,7 @@ class MRSSubscriptionTableTests(unittest.TestCase):
                 self.assertNotIn(f'| {docs.label(client)} | 更新时间 |', text)
                 self.assertIn('[↓ 底部](#bottom)', text)
                 self.assertIn('[↑ 顶部](#top)', text)
+                self.assertIn(docs.ALLOW_GUIDE, text)
                 self.assertEqual(text.count('<a name="top"></a>'), 1)
                 self.assertEqual(text.count('<a name="bottom"></a>'), 1)
                 for removed in ('[特别鸣谢]', '[更新与缓存]', '[授权]'):
@@ -135,8 +136,10 @@ class HomepageDocumentationTests(unittest.TestCase):
             self.assertIn(f'src="icons/{icon}.png"', text)
         for icon in ('YouTube%20Music', 'Notion'):
             self.assertNotIn(f'src="icons/{icon}.png"', text)
-        self.assertIn('**Business Allow** 是业务名单', text)
-        self.assertIn('放在 **Ads** 前', text)
+        self.assertIn('**Business Allow** 收录用户指定的业务必需域名', text)
+        self.assertIn('即使不启用 **Business Allow**，**Ads** 也不会拦截名单覆盖的域名及其子域', text)
+        self.assertIn('如需单独分流，可启用这份名单', text)
+        self.assertNotIn('放在 **Ads** 前', text)
         self.assertIn('/owner/ruleset/main/DNS/Apple%20DNS%20CN.txt)', text)
 
     def test_blocking_table_shows_pcdn_after_privacy(self):
@@ -193,6 +196,43 @@ class HomepageDocumentationTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'expected one icon count'):
                 docs.update_icon_count(42)
             self.assertEqual(self.page.read_bytes(), text.encode())
+
+
+class BlockingDocumentationTests(unittest.TestCase):
+    def test_compatibility_keeps_independent_subdomain_blocks(self):
+        blocking = {name: {'client_coverage': {}} for name in docs.BLOCKS}
+        with patch.object(docs, 'save') as save:
+            docs.compatibility({'blocking': blocking})
+        text = save.call_args.args[1]
+        self.assertIn(docs.ALLOW_GUIDE, text)
+        self.assertIn('有证据表明主机用于正常业务', text)
+        self.assertIn('仅凭地域或品牌名单不能撤销拦截', text)
+        self.assertIn('命中该主机的拦截规则都整条移除', text)
+        self.assertIn('精确域名、域名后缀、关键词、通配符和正则表达式', text)
+        self.assertIn('移除会拦截它的整条 `DOMAIN-SUFFIX,example.com` 规则', text)
+        self.assertIn('单独拦截 `ads.example.com` 的规则仍然生效', text)
+        self.assertNotIn('PCDN 保留全部关键词', text)
+
+    def test_business_list_is_preserved_without_feeding_ads(self):
+        with patch.object(docs, 'save') as save:
+            docs.supporting_docs({'repository': 'owner/ruleset'})
+        pages = dict(call.args for call in save.call_args_list)
+        for text in (docs.source_table(), pages['docs/PIPELINE.md']):
+            self.assertIn('全部域名后缀均来自用户业务必需清单 `user_rules.yaml`', text)
+            self.assertIn('完整保留这份名单，不将其中的后缀写入 Ads', text)
+        self.assertIn(docs.BLOCKING_REVIEW, pages['docs/PIPELINE.md'])
+        example = pages['Quantumult-X/订阅示例.conf']
+        self.assertIn('不启用 Business Allow 时，Ads 也不会拦截', example)
+        self.assertRegex(example, r'(?m)^# .*tag=Business Allow,')
+        self.assertRegex(example, r'(?m)^https://.*tag=Ads, force-policy=reject,')
+
+    def test_geosite_ads_alias_excludes_business_domains(self):
+        with patch.object(docs, 'save') as save:
+            docs.geo_readme()
+        text = save.call_args.args[1]
+        self.assertIn('`geosite:category-ads-all` | 与 `ADS` 一致，排除业务必需清单覆盖的域名及其子域', text)
+        self.assertIn('即使不启用 `BUSINESS-ALLOW`，`ADS` 也不会拦截', text)
+        self.assertIn('如需单独分流，可启用 `BUSINESS-ALLOW`', text)
 
 
 if __name__ == '__main__':

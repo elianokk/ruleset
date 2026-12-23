@@ -352,6 +352,9 @@ for brand in BRANDS:
     ids = brand_ids(brand)
     vals, unsupported = facts(ids)
     vals.extend(official_hosts(brand, name))
+    if name == 'Google':
+        from service_policy import google_region_facts
+        vals.extend(google_region_facts())
     vals.extend(review_hosts.get(name, []))
     brand_inputs[name] = ids, vals, unsupported
     for category, hosts in brand.get('purposes', {}).items():
@@ -697,13 +700,15 @@ category_by_name = regional_categories
 
 # Explicit human decisions enter the same canonical source as upstream facts.
 apply_domains(all_facts, category_by_name, review_decisions)
+from service_policy import add_verified_hosts
+add_verified_hosts(all_facts)
 for brand, members in DOMESTIC_BRAND_MEMBERS.items():
     missing = [member for member in members if not all_facts.get(member)]
     if not all_facts.get(brand) or missing:
         raise RuntimeError(f'{brand} brand bundle has missing reviewed members: {missing}')
     for member in members:
         all_facts[brand].extend(all_facts[member])
-from service_policy import route, check_migrations, retire_services, previous_publication
+from service_policy import route, check_migrations, retire_services, previous_publication, REVIEWED_DOMESTIC_CLOUD_HOSTS
 route(all_facts, category_by_name, requested_status)
 brand_reports = []
 brand_anchors = {}
@@ -757,6 +762,14 @@ screen(all_facts, previous_canonical, review_decisions, brand_reports)
 pending_canonical = {}
 for name, vals in sorted(all_facts.items()):
     exact,suffix=compact(vals)
+    if name in ('China-Native', 'China'):
+        # Build drops shared cloud suffixes. They cannot stand in for a reviewed tenant.
+        tenants = {host for kind, host, _ in vals if kind == 'exact' and host in REVIEWED_DOMESTIC_CLOUD_HOSTS}
+        exact = sorted(set(exact) | tenants)
+    # Preserve explicitly documented regional endpoints even inside broader brand scopes.
+    storage = {host for kind, host, meta in vals if meta['source'] == 'reviewed-storage'}
+    if storage:
+        brand_anchors.setdefault(name, {'exact': set(), 'suffix': set()})['suffix'].update(storage)
     if name in brand_anchors:
         # Keep small, evidence-backed exact and suffix anchors visible in the
         # aggregate brand file even when a broader parent also covers them.

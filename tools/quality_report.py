@@ -222,7 +222,7 @@ def check_payment_and_social(scopes):
     for host, expected, excluded in [
         ('paypalbeacon.com', ['Privacy', 'Telemetry'], ['PayPal', 'Payments Intl', 'PayPal CN']),
         ('facebookads.com', ['Ads'], ['Facebook', 'Meta', 'Social Intl']),
-        ('graph.instagram.com', ['Ads', 'Business Allow', 'Instagram', 'Meta', 'Social Intl'], []),
+        ('graph.instagram.com', ['Business Allow', 'Instagram', 'Meta', 'Social Intl'], ['Ads']),
     ]:
         hits = matches(scopes, expected + excluded, host)
         if hits != expected:
@@ -238,7 +238,7 @@ def check_scope_boundaries(scopes):
     """
     shared_cloud = tuple(sorted(SHARED_CLOUD_ROOTS))
     forbidden = {
-        'China-Native': ('aliexpress.com', 'aliexpress-media.com', 'lazada.com', 'iq.com',
+        'China-Native': ('aliexpress.com', 'aliexpress-media.com', 'lazada.com', 'iq.com', 'in.th',
                          'tiktok.com', 'tiktokv.com', 'byteoversea.com', 'didiglobal.com',
                          'qcloud.com', 'myqcloud.com', 'my-qcloud.com', 'tencentcloudapi.com',
                          'bcebos.com', 'baidubce.com', 'aliyuncs.com', *shared_cloud),
@@ -246,7 +246,7 @@ def check_scope_boundaries(scopes):
         # overseas root merely because it is absent from China-Native.
         # Shared cloud parents remain forbidden when they are broad enough to
         # represent unrelated tenants. Reviewed child hosts are allowed.
-        'China': shared_cloud,
+        'China': (*shared_cloud, 'in.th'),
         'Tencent': ('qcloud.com', 'myqcloud.com', 'my-qcloud.com', 'tencentcloudapi.com'),
         'Tencent Cloud': ('qcloud.com', 'myqcloud.com', 'my-qcloud.com', 'tencentcloudapi.com'),
         'Baidu': ('bcebos.com', 'baidubce.com'),
@@ -324,8 +324,7 @@ def matches(scopes, order, host):
 def check_blocker_overlap(scopes):
     """Ordinary subscriptions cannot bypass Ads, PCDN or Privacy."""
     from blocking import filtered_path
-    from pcdn import load, route_overlaps, within_business_allow
-    business, _ = business_allow()
+    from pcdn import load, route_overlaps
 
     for blocker_name in ('Ads', 'pcdn', 'Privacy'):
         rules = load(filtered_path(blocker_name))
@@ -334,11 +333,9 @@ def check_blocker_overlap(scopes):
                 continue
             for kind, value in scope:
                 if (kind in {'exact', 'suffix'} and
-                        not within_business_allow(kind, value, business) and
                         route_overlaps(rules, kind, value)):
                     raise BuildError(
-                        f'{name} exposes {blocker_name} match: {kind},{value}; '
-                        'only Business Allow domains may overlap Ads/pcdn/Privacy'
+                        f'{name} exposes {blocker_name} match: {kind},{value}'
                     )
 
 
@@ -365,43 +362,25 @@ def reviewed_routes(scopes, order, approved):
 def check_protection(scopes, base, order, reviewed=frozenset()):
     from geosite import code_for
     check_blocker_overlap(scopes)
-    protected = NORMAL | DOT | reviewed | GEMINI_REQUIRED_HOSTS | {v for k, v in scopes['DNS CN'] if k == 'exact'}
+    from business_allow import verified_service_hosts
+    protected = NORMAL | DOT | reviewed | GEMINI_REQUIRED_HOSTS | verified_service_hosts()
+    protected.update(v for k, v in scopes['DNS CN'] if k == 'exact')
     for name in NAMES:
         patterns = [re.compile(v) for k, v in base[code_for(name)] if k == 1]
-        # A bare keyword such as mcdn is intentionally retained in the
-        # blocker subscription, but it is too broad to prove that a normal
-        # parent domain is blocked. Only keywords with a domain tail are
-        # usable for this protected-host safety check.
-        keywords = [v for k, v in base[code_for(name)] if k == 0 and '.' in v]
+        keywords = [v for k, v in base[code_for(name)] if k == 0]
         for host in sorted(protected):
-            if name == 'Ads' and host in GEMINI_REQUIRED_HOSTS:
-                # These hosts are explicitly listed in Google's Gemini
-                # firewall guidance. Ads can block ad/measurement endpoints;
-                # the optional Business Allow rule is the documented bypass.
-                continue
             if (owner_rule(scopes[name], host) or any(key in host for key in keywords)
                     or any(p.search(host) for p in patterns)):
                 raise BuildError(f'{name} would block normal traffic: {host}')
-    ad_firewall_overlaps = []
-    optional_order = ['Business Allow', 'Ads', 'Google AI', 'Google', 'AI Intl']
     for host in sorted(GEMINI_REQUIRED_HOSTS):
         for name in ('Google AI', 'Google', 'AI Intl'):
             if not owner_rule(scopes[name], host):
                 raise BuildError(f'{name} is missing Gemini firewall host: {host}')
-        if owner_rule(scopes['Ads'], host):
-            if not owner_rule(scopes['Business Allow'], host):
-                raise BuildError(f'Business Allow must preserve Gemini firewall host blocked by Ads: {host}')
-            hits = matches(scopes, optional_order, host)
-            if not hits or hits[0] != 'Business Allow':
-                raise BuildError(f'Business Allow must precede Ads for Gemini firewall host: {host}')
-            ad_firewall_overlaps.append(host)
     business, _ = business_allow()
     for domain in sorted(business):
         for host in (domain, 'probe.' + domain, 'deep.probe.' + domain):
-            for enabled, expected in ((order, 'Ads'), (['Business Allow', *order], 'Business Allow')):
-                hits = matches(scopes, enabled, host)
-                if not hits or hits[0] != expected:
-                    raise BuildError(f'{host} expected {expected}, matched {hits}')
+            if matches(scopes, NAMES, host) or not owner_rule(scopes['Business Allow'], host):
+                raise BuildError(f'Business host must work without optional routing: {host}')
     for host, sequence, expected in CASES:
         hits = matches(scopes, sequence, host)
         if hits != expected:
@@ -416,7 +395,6 @@ def check_protection(scopes, base, order, reviewed=frozenset()):
     check_blocked_children(scopes, order)
     return {'business_suffixes': len(business), 'normal_hosts': sorted(protected),
             'gemini_required_hosts': sorted(GEMINI_REQUIRED_HOSTS),
-            'gemini_ads_overlaps': ad_firewall_overlaps,
             'blocked_children': BLOCKED_CHILDREN, 'shared_tenants': TENANTS,
             'blockers': list(NAMES), 'cases': CASES}
 
@@ -1056,7 +1034,7 @@ def audit_blocking_sources(base, upstream):
         },
         'shared_root_exclusions': shared,
         'shared_root_exclusion_count': len(shared),
-        'ordinary_overlap_policy': 'Ads, pcdn and Privacy may not overlap ordinary subscriptions; Business Allow is the only ordinary exception',
+        'ordinary_overlap_policy': 'Remove blockers matching verified services first, then exclude unresolved blocker hits from ordinary subscriptions',
     }
 
 
@@ -1140,25 +1118,30 @@ def candidate_key(row):
             row.get('registrant'), bool(row.get('registration_scope_changed')))
 
 
-def previous_risk_candidates():
-    """Read the candidate set from the same full-check baseline as publication_changes."""
+def previous_risk_candidates(build_base_sha):
+    """Read the last full check visible at this build's immutable Git baseline."""
+    if (not isinstance(build_base_sha, str) or len(build_base_sha) != 40 or
+            any(char not in '0123456789abcdef' for char in build_base_sha)):
+        raise BuildError('Risk baseline requires a full build_base_sha from the build manifest')
     try:
+        marker_path = '.ruleset/last-full-check.json'
         base = subprocess.check_output(
-            ['git', 'log', '-1', '--format=%H', '--', '.ruleset/last-full-check.json'],
+            ['git', 'log', '-1', '--format=%H', build_base_sha, '--', marker_path],
             cwd=ROOT, stderr=subprocess.DEVNULL, text=True).strip()
         if not base:
-            return None, set()
+            raise BuildError('No committed full-check marker at build baseline ' + build_base_sha)
         raw = subprocess.check_output(
             ['git', 'show', f'{base}:.ruleset/quality-report.json'],
             cwd=ROOT, stderr=subprocess.DEVNULL)
         data = json.loads(raw)
-    except (OSError, subprocess.CalledProcessError, ValueError):
-        return None, set()
+    except (OSError, subprocess.CalledProcessError, ValueError) as exc:
+        raise BuildError('Cannot read risk baseline at ' + build_base_sha +
+                         '; require complete Git history and a valid quality report') from exc
     return base, {candidate_key(row) for row in data.get('review_candidates', [])}
 
 
-def risk_gate(rows):
-    baseline_commit, prior = previous_risk_candidates()
+def risk_gate(rows, build_base_sha):
+    baseline_commit, prior = previous_risk_candidates(build_base_sha)
     current = {candidate_key(row) for row in rows}
     new = current - prior
     return {
@@ -1193,7 +1176,7 @@ def audit(build, base, upstream, geo):
     reviewed = brand_review.verify_scopes(index, scopes)
     changed = {row['value'] for row in coverage['brand_review']['changes']}
     current_reviews = {key: value for key, value in index.items() if key[3] not in changed}
-    risk = risk_gate(reviews)
+    risk = risk_gate(reviews, build.get('build_base_sha'))
     provenance = {
         'github_run_id': build.get('github_run_id'),
         'github_run_attempt': build.get('github_run_attempt'),
@@ -1228,7 +1211,7 @@ def audit(build, base, upstream, geo):
                               coverage['unreviewed_brand_rules'].items()},
             'brand_review': {**coverage['brand_review']['counts'], 'exact_hosts': len(reviewed)},
             'protection': check_protection(scopes, base, order, reviewed),
-            'national': {k: build['china_ip_source'][k] for k in ('ipv4_count', 'ipv6_count', 'commit')},
+            'national': {k: build['china_ip_source'][k] for k in ('ipv4_count', 'ipv6_count', 'commit', 'reviewed_gaps')},
             'ip': ip_report(scopes, build), 'upstream': upstream_quality,
             'blocking_review': blocking_review,
             '_upstream_review_registry': upstream_review}
@@ -1263,15 +1246,14 @@ def markdown(data):
         '例如，`iosapps.itunes.apple.com` 同时匹配外企中国区和媒体规则。示例先匹配 `Foreign Direct`，下载走直连。'
         '把 `Media Intl` 放在前面，下载就会走媒体线路。', '',
         '普通分流订阅之间的重叠命中会保留在每一份适用订阅中；此表只决定首匹配优先级。'
-        'Ads、pcdn 和 Privacy 的可证明命中会从普通订阅移除，Business Allow 是唯一例外；拦截源文件保持完整。',
+        '先移除命中已核实正常服务的拦截规则。仅有品牌或地域收录的域名仍须避开拦截规则。',
         '每处重叠都须有[审核记录](../.ruleset/registry/overlap-policy.json)。精确域名和后缀分别核对。'
         '发现未登记的重叠或示例顺序不符时，发布会停止。', '',
         '## 放行与误拦', '',
-        f"- `Business Allow` 的 {p['business_suffixes']} 个后缀都在 `Ads` 中。每个后缀分别测试原域名、一级和二级子域名。"
-        '只启用 `Ads` 时拦截，先启用 `Business Allow` 时按业务线路放行。',
-        f"- Google 官方 Gemini 防火墙清单的 {len(p['gemini_required_hosts'])} 个主机都在 Google AI、Google 和 AI Intl 中。"
-        f"其中 {len(p['gemini_ads_overlaps'])} 个会命中 Ads；Business Allow 保留这些例外，启用时须排在 Ads 前。",
-        f"- {len(p['blockers'])} 份拦截规则均未命中 {len(p['normal_hosts'])} 个登录、支付、验证码、推送、下载和 DNS 等样本。"
+        f"- 已从 Ads 排除 Business Allow 的 {p['business_suffixes']} 个业务后缀，分别检查原域名、一级和二级子域名。"
+        '无需启用可选的业务分流名单即可避开 Ads 拦截。',
+        f"- Google 官方 Gemini 防火墙清单的 {len(p['gemini_required_hosts'])} 个主机都在 Google AI、Google 和 AI Intl 中。",
+        f"- 使用 {len(p['normal_hosts'])} 个正常业务样本检查 {len(p['blockers'])} 份拦截规则，均未命中。"
         '测试包含关键词和正则表达式，未实际登录或交易。',
         f"- {len(p['cases'])} 组分流测试核对产品、品牌、业务汇总和直连的匹配顺序。"
         '例如，多邻国考试中国站 `englishtest.duolingo.cn` 走外企直连，国际站 `englishtest.duolingo.com` 保留在 Duolingo。',
@@ -1329,6 +1311,7 @@ def markdown(data):
         '中国区 iCloud 仍归 `Apple CN`，共用下载域名 `cdn-apple.com` 继续单独分流。', '',
         '## IP 网段交叉', '',
         f"`China-Native` 和 `China` 都保留了来源清单的 {cn['ipv4_count']:,} 段 IPv4 和 {cn['ipv6_count']:,} 段 IPv6。"
+        f"本次另外补入 {len(cn['reviewed_gaps'])} 段经地域核验且尚未覆盖的地址，详见[补充依据](../.ruleset/registry/china-cidr-additions.json)。"
         '`China` 等于 `China-Native` 与 `Foreign Direct` 的并集。', '',
         f"{len(ip['counts'])} 份订阅含有 IP，共有 {len(ip['intersections'])} 对订阅的地址范围相交。"
         '每一对都要核对[交叉原因及允许的服务范围](../.ruleset/registry/ip-overlap-policy.json)。下表列出与本土直连相交的订阅。', '',
@@ -1368,7 +1351,7 @@ def markdown(data):
         *(f'| {label} | {gaps.get(key, 0):,} |' for key, label in GAP_LABELS.items()), '',
         *(['按待核实记录数排序，优先检查' + '、'.join(f'`{name}`（{n} 条）' for name, n in priority) + '。', '']
           if priority else []),
-        '同名分组的待查记录和服务入口的变动见[发布对比](../.ruleset/publication-changes.json)。'
+        '同名分组的待查记录、正常业务主机、服务入口和补充网段的变动见[发布对比](../.ruleset/publication-changes.json)。'
         '对比范围包括订阅归属、匹配方式和资料链接。网站内容是否仍然有效，需要另行核实。', '',
         '`PayPal CN` 收录中国区入口，`paypalbeacon.com` 归入 `Telemetry` 和 `Privacy`。'
         '[Braintree 两个支付接口](https://developer.paypal.com/braintree/graphql/guides/making_api_calls/)'

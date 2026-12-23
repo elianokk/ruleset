@@ -179,7 +179,7 @@
     "urls": [
       "https://forbusiness.snapchat.com/advertising/snap-pixel"
     ],
-    "note": "Snap Pixel 官方文档确认 sc-static.net 等广告资源用途；广告与隐私命中继续留在拦截规则，Business Allow 只提供已登记例外。"
+    "note": "Snap Pixel 官方文档确认 sc-static.net 的广告资源用途。该后缀也在业务必需名单中，已从拦截订阅排除。Business Allow 可用于指定线路。"
   },
   "alphabet": {
     "urls": [
@@ -296,7 +296,7 @@
       "https://www.snap.com/",
       "https://forbusiness.snapchat.com/"
     ],
-    "note": "Snap 官方公司和业务站确认 Snapchat/Snap 品牌身份；广告资源继续由 Ads 与 Business Allow 规则处理。"
+    "note": "Snap 官方公司和业务站确认 Snapchat/Snap 品牌身份。已登记的业务必需后缀免于拦截，其他广告资源仍按 Ads 处理。"
   },
   "spaceship": {
     "urls": [

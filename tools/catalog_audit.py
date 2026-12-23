@@ -77,10 +77,7 @@ def audit(scopes, brands, previous, dead, blockers=(), migrations=None, *,
     moved = []
     for entry in losses:
         for fact in list(entry['removed']):
-            if any((b.declared_match(fact['value'], suffix=fact['kind']=='suffix')
-                    or (fact['kind'] in {'exact', 'suffix'} and
-                        route_overlaps(b, fact['kind'], fact['value'])))
-                   for b in blockers):
+            if any(route_overlaps(b, fact['kind'], fact['value']) for b in blockers):
                 moved.append({'file':entry['file'], 'reason': 'blocker_overlap', **fact})
                 entry['removed'].remove(fact)
         entry['removed_count'] = len(entry['removed'])

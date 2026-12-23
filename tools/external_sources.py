@@ -256,7 +256,7 @@ def sync_agh(fetch: Callable[[str, int], bytes]) -> tuple[dict, dict]:
     old_watch = set(previous.get('watch_domains', []))
     report = {
         **lock,
-        'role': 'user_rules feed Ads and optional Business Allow; reviewed force-block hosts; business_allow is audit only',
+        'role': 'user_rules protect services from blockers and supply optional Business Allow; reviewed force-block hosts; business_allow is audit only',
         'block_count': len(block_domains),
         'watch_count': len(watch_domains),
         'allow_count': len(allow_domains),

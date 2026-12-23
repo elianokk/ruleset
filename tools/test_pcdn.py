@@ -1,7 +1,8 @@
 import copy, itertools, json, re, tempfile, unittest
+from fnmatch import fnmatchcase
 from unittest.mock import patch
 from pathlib import Path
-from pcdn import Rules, load, prepare, regex_globs, render, route_overlaps, within_business_allow, wildcard_regex
+from pcdn import Rules, load, prepare, regex_globs, render, route_overlaps, wildcard_regex
 from build import compile_srs, decompiled_values
 
 
@@ -37,25 +38,15 @@ class PcdnTests(unittest.TestCase):
         again=copy.deepcopy(source);self.assertEqual(prepare(again,rules),report)
         self.assertEqual(rows,again)
 
-    def test_business_allow_is_the_only_ordinary_overlap_exception(self):
-        rules=Rules('DOMAIN-SUFFIX,pcdn.example.com\nDOMAIN-SUFFIX,blocked.example.com\n')
-        rows=[
-            {'name':'Ordinary business host','output_name':'Ordinary business host','categories':[],
-             'exact':{'host.pcdn.example.com'},'suffix':{'pcdn.example.com'}},
-            {'name':'Example','output_name':'Example','categories':[],
-             'exact':{'host.blocked.example.com'},'suffix':{'blocked.example.com'}},
-            {'name':'Business Allow','output_name':'Business Allow','categories':[],
-             'exact':{'host.pcdn.example.com'},'suffix':{'pcdn.example.com'}},
-        ]
-        prepare(rows,rules,protected={'Business Allow'},allow_domains={'pcdn.example.com'})
-        self.assertEqual(rows[0]['exact'],{'host.pcdn.example.com'})
-        self.assertEqual(rows[0]['suffix'],{'pcdn.example.com'})
-        self.assertEqual(rows[1]['exact'],set())
-        self.assertEqual(rows[1]['suffix'],set())
-        self.assertEqual(rows[2]['exact'],{'host.pcdn.example.com'})
-        self.assertEqual(rows[2]['suffix'],{'pcdn.example.com'})
-        self.assertTrue(within_business_allow('exact','host.pcdn.example.com',{'pcdn.example.com'}))
-        self.assertFalse(within_business_allow('suffix','example.com',{'pcdn.example.com'}))
+    def test_verified_service_removes_blocker_without_losing_child_or_sibling(self):
+        from business_allow import exclude_from_blocking
+        rules = Rules('DOMAIN-SUFFIX,example.com\nDOMAIN,ads.example.com\n'
+                      'DOMAIN-SUFFIX,pcdn.example.com\nDOMAIN,unrelated.test')
+        removed = exclude_from_blocking(rules, set(), exact_hosts={'www.example.com'})
+        self.assertEqual([r['value'] for r in removed], ['example.com'])
+        self.assertFalse(rules.matches('www.example.com'))
+        for host in ('ads.example.com', 'p2p.pcdn.example.com', 'unrelated.test'):
+            self.assertTrue(rules.matches(host))
 
     def test_route_overlap_checks_exact_and_direct_pattern_matches(self):
         rules=Rules('DOMAIN-SUFFIX,blocked.example.com\nDOMAIN-WILDCARD,stun*.example.net\n'
@@ -72,10 +63,12 @@ class PcdnTests(unittest.TestCase):
         self.assertTrue(route_overlaps(keyword_rules,'exact','ipcdn.apple.com'))
         self.assertFalse(route_overlaps(keyword_rules,'suffix','example.com'))
 
-    def test_keywords_do_not_reclassify_normal_cdn_domains(self):
+    def test_unrelated_cdn_hosts_do_not_match_pcdn(self):
         rules=load()
+        for child in ('pcdn.xmcdn.com', 'hcdn.video.qq.com'):
+            self.assertTrue(rules.matches(child), child)
         for domain in ['ipcdn.apple.com','tripcdn.cn','dmcdn.net','keepcdn.com']:
-            self.assertTrue(rules.matches(domain))
+            self.assertFalse(rules.matches(domain))
             self.assertFalse(rules.declared_match(domain))
             self.assertFalse(rules.declared_match(domain,suffix=True))
 
@@ -90,10 +83,31 @@ class PcdnTests(unittest.TestCase):
         self.assertTrue(route_overlaps(rules, 'suffix', 'ads.youtube.com'))
         self.assertFalse(route_overlaps(rules, 'suffix', 'youtube.com'))
 
-    def test_bare_keyword_does_not_remove_unrelated_parent_suffix(self):
+    def test_bare_keyword_removes_matching_roots_but_not_unrelated_parents(self):
         rules = Rules('DOMAIN-KEYWORD,mcdn\n')
         self.assertTrue(route_overlaps(rules, 'exact', 'daumcdn.net'))
-        self.assertFalse(route_overlaps(rules, 'suffix', 'daumcdn.net'))
+        self.assertTrue(route_overlaps(rules, 'suffix', 'daumcdn.net'))
+        self.assertFalse(route_overlaps(rules, 'suffix', 'daum.net'))
+
+    def test_keyword_removal_requires_evidence_not_membership(self):
+        from business_allow import exclude_from_blocking
+        rules = Rules('DOMAIN-KEYWORD,pcdn\nDOMAIN-KEYWORD,hcdn\nDOMAIN,edge.tripcdn.com')
+        rows = [{'name': 'Brand', 'output_name': 'Brand', 'exact': {'ipcdn.apple.com'},
+                 'suffix': {'apple.com', 'tripcdn.com', 'qhcdn.com'}}]
+        exclude_from_blocking(rules, set(), exact_hosts={'images.tripcdn.com'})
+        prepare(rows, rules)
+        self.assertEqual(rows[0]['suffix'], {'apple.com', 'tripcdn.com'})
+        self.assertEqual(rows[0]['exact'], {'ipcdn.apple.com'})
+        self.assertEqual(rules.values['DOMAIN-KEYWORD'], {'hcdn'})
+        self.assertTrue(rules.matches('edge.tripcdn.com'))
+
+    def test_exempted_patterns_are_not_used_after_filtering(self):
+        from business_allow import exclude_from_blocking
+        rules = Rules('DOMAIN-WILDCARD,*promo.example.org\nDOMAIN-KEYWORD,ads.example.org')
+        self.assertTrue(route_overlaps(rules, 'suffix', 'promo.example.org'))
+        exclude_from_blocking(rules, {'example.org'}, strict=True)
+        for value in ('promo.example.org', 'ads.example.org'):
+            self.assertFalse(route_overlaps(rules, 'suffix', value))
 
     def test_regex_globs_preserve_matching(self):
         hostparts=['a','x','p2p','pcdn','p2p-gslb','p2p1','stun1','prefix','p2p-1','a-p2p-b',
@@ -127,6 +141,26 @@ class PcdnTests(unittest.TestCase):
         self.assertTrue(rules.matches('trk-12-34.douyucdn.cn'))
         self.assertFalse(rules.matches('trk-api.douyucdn.cn'))
         self.assertIn('DOMAIN-REGEX,'+regex,load().text_extra('Quantumult-X')[1])
+
+    def test_tracker_globs_match_only_the_original_dns_label_range(self):
+        regex = r'trk-([0-9\-]+)\.douyucdn\.cn'
+        rule = 'DOMAIN-REGEX,' + regex
+        rules = Rules(rule)
+        for client in ('Surge', 'Loon'):
+            lines, missing = rules.text_extra(client)
+            self.assertEqual(missing, [], client)
+            self.assertEqual(len(set(lines)), 59)
+            self.assertTrue(all(line.startswith('DOMAIN-WILDCARD,') for line in lines))
+            globs = [line.split(',', 1)[1] for line in lines]
+            hosts = ['trk-' + '1' * n + '.douyucdn.cn' for n in range(1, 60)]
+            hosts += ['a.pretrk-09-87.douyucdn.cn.example', 'trk--0.douyucdn.cn',
+                      'trk-.douyucdn.cn', 'trk-api.douyucdn.cn', 'trk-1a2.douyucdn.cn',
+                      'trk-1.2.douyucdn.cn', 'trk-1xdouyucdn.cn', 'trk-1.douyucdnxcn']
+            for host in hosts:
+                self.assertEqual(any(fnmatchcase(host, g) for g in globs),
+                                 bool(re.search(regex, host)), (client, host))
+        for client in ('Quantumult-X', 'Shadowrocket'):
+            self.assertEqual(rules.text_extra(client), ([], [rule]))
 
     def test_shadowrocket_exports_supported_wildcards_without_widening_regex(self):
         rules=load()

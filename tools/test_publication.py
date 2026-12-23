@@ -18,6 +18,112 @@ from service_policy import check_migrations, check_route_categories, retire_serv
 
 
 class PublicationTests(unittest.TestCase):
+    def test_inventory_verifies_final_text_headers_and_rule_metadata(self):
+        import build
+        import docs
+        import verify
+
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder).resolve()
+            for client in build.CLIENTS:
+                (root / client).mkdir()
+            path = root / 'Surge' / 'Sample.list'
+            path.write_bytes(b'DOMAIN,sample.example\n')
+            rows = [{'name': 'Sample', 'total': 1, 'exact_count': 1,
+                     'client_artifacts': {'Surge': [path.name]}}]
+            manifest = {'rules': rows, 'repository': 'owner/ruleset',
+                        'inventory_sha256': build.inventory_fingerprint(rows)}
+            with patch.object(build, 'ROOT', root), patch.object(docs, 'ROOT', root), patch.object(verify, 'ROOT', root):
+                files = {'Surge/Sample.list'}
+                manifest['client_artifacts_sha256'] = build.artifact_inventory_fingerprint(files)
+                docs.write_text_rule_headers(manifest)
+                with self.assertRaisesRegex(RuntimeError, 'client_artifacts_sha256'):
+                    verify.verify_client_inventory(manifest)
+                manifest['client_artifacts_sha256'] = build.artifact_inventory_fingerprint(files)
+                docs.write_text_rule_headers(manifest)
+                verify.verify_client_inventory(manifest)
+                rows[0]['exact_count'] = 2
+                with self.assertRaisesRegex(RuntimeError, 'inventory_sha256'):
+                    verify.verify_client_inventory(manifest)
+
+    def test_service_and_network_changes_include_evidence_and_scope(self):
+        host = dict(host='a.example', keyword='example', reason='website', evidence='https://a.example/')
+        added = registry_changes('normal-services', [], [host])
+        self.assertEqual(added['a.example']['after'][0]['keyword'], 'example')
+        self.assertIn('a.example', registry_changes('normal-services', [host], [dict(host, international=True)]))
+        net = dict(cidr='1.1.1.0/24', source_cidr='1.1.0.0/16', scope='mainland-geography-only',
+                   origin_asn=1, evidence=['https://a.example/'], reason='test')
+        diff = registry_changes('china-cidr-additions', {'records': [net]}, {'records': []})
+        self.assertEqual(diff['1.1.1.0/24']['before'][0]['source_cidr'], '1.1.0.0/16')
+
+    def test_risk_gate_baseline_stays_stable_after_marker_commit(self):
+        import subprocess
+        import quality_report
+
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            state = root / '.ruleset'
+            state.mkdir()
+
+            def git(*args):
+                return subprocess.check_output(['git', *args], cwd=root, text=True).strip()
+
+            git('init', '-q')
+            git('config', 'user.name', 'Ruleset test')
+            git('config', 'user.email', 'ruleset-test@example.invalid')
+            marker = state / 'last-full-check.json'
+            report = state / 'quality-report.json'
+            marker.write_text(json.dumps({'published_sha': '0' * 40}), encoding='utf-8')
+            report.write_text(json.dumps({'review_candidates': [{'host': 'old.example'}]}), encoding='utf-8')
+            git('add', '.')
+            git('commit', '-qm', 'previous full check')
+            previous = git('rev-parse', 'HEAD')
+
+            report.write_text(json.dumps({'review_candidates': [{'host': 'current.example'}]}), encoding='utf-8')
+            git('add', '.')
+            git('commit', '-qm', 'published build')
+            published = git('rev-parse', 'HEAD')
+
+            with patch.object(quality_report, 'ROOT', root), patch.object(quality_report, 'STATE', state):
+                before_marker = quality_report.previous_risk_candidates(previous)
+                marker.write_text(json.dumps({'published_sha': published}), encoding='utf-8')
+                git('add', '.')
+                git('commit', '-qm', 'bind marker to published build')
+                after_marker = quality_report.previous_risk_candidates(previous)
+                marker_commit = git('rev-parse', 'HEAD')
+                (root / 'pending-build-input').write_text('changed', encoding='utf-8')
+                during_build = quality_report.previous_risk_candidates(previous)
+                git('add', '.')
+                git('commit', '-qm', 'unrelated change after publication')
+                after_unrelated = quality_report.previous_risk_candidates(previous)
+                next_build = quality_report.previous_risk_candidates(marker_commit)
+                known = quality_report.risk_gate([{'host': 'current.example'}], marker_commit)
+                new = quality_report.risk_gate([{'host': 'new.example'}], marker_commit)
+
+            self.assertEqual(before_marker, (previous, {('old.example', None, (), None, False)}))
+            self.assertEqual(after_marker, before_marker)
+            self.assertEqual(during_build, before_marker)
+            self.assertEqual(after_unrelated, before_marker)
+            self.assertEqual(next_build, (marker_commit, {('current.example', None, (), None, False)}))
+            self.assertEqual(known['status'], 'passed')
+            self.assertEqual(new['status'], 'blocked')
+
+    def test_risk_baseline_rejects_missing_or_symbolic_build_revision(self):
+        from quality_report import previous_risk_candidates
+        for revision in (None, '', 'HEAD', '--all', 'a' * 39, 'g' * 40):
+            with self.subTest(revision=revision), self.assertRaisesRegex(BuildError, 'build_base_sha'):
+                previous_risk_candidates(revision)
+
+    def test_risk_baseline_cannot_ignore_missing_history_or_corrupt_report(self):
+        import subprocess
+        from quality_report import previous_risk_candidates
+        with patch('quality_report.subprocess.check_output', side_effect=subprocess.CalledProcessError(128, 'git')):
+            with self.assertRaisesRegex(BuildError, 'complete Git history'):
+                previous_risk_candidates('a' * 40)
+        with patch('quality_report.subprocess.check_output', side_effect=['b' * 40, b'{']):
+            with self.assertRaisesRegex(BuildError, 'valid quality report'):
+                previous_risk_candidates('a' * 40)
+
     def test_geosite_provenance_reads_build_digests_from_resource(self):
         from publication_changes import geosite_provenance_matches
         resource = {
@@ -75,6 +181,16 @@ class PublicationTests(unittest.TestCase):
                 self.assertEqual(list(result), ['api.test'])
                 self.assertEqual(len(result['api.test']['after']), 2)
                 self.assertNotEqual(result['api.test']['before'], result['api.test']['after'])
+
+    def test_storage_registry_distinguishes_operators_and_held_roots(self):
+        item = dict(provider='one', regions={'北京': ['bj.example.com']}, match='suffix',
+                    roots=['example.com'], exclude=['hk.example.com'], targets=['One'],
+                    source='https://example.com/', note='Official region table')
+        other = dict(item, provider='two', targets=['Two'])
+        diff = registry_changes('mainland-storage', [], [item, other])
+        self.assertEqual(len(diff['bj.example.com']['after']), 2)
+        self.assertEqual(diff['hk.example.com']['after'][0]['kind'], 'exclude')
+        self.assertFalse(registry_changes('mainland-storage', [item, other], [other, item]))
 
     def test_brand_review_decision_and_approved_host_are_diffed(self):
         from publication_changes import registry_changes

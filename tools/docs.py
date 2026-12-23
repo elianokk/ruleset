@@ -46,15 +46,20 @@ def brand_descriptions(build):
             for name, products in BRAND_MEMBERS.items()}
 
 
-ALLOW_GUIDE = ('**Business Allow** 是业务名单，用于保障广告主后台、支付、登录等功能正常运行。'
-               '**Ads** 已包含名单中的全部域名及其子域。如果启用 Ads 后这些功能受到影响，请把 **Business Allow** '
-               '放在 **Ads** 前，按业务需要选择直连或代理。')
+ALLOW_GUIDE = ('**Business Allow** 收录用户指定的业务必需域名，涵盖广告主后台、支付、登录等服务。'
+               '即使不启用 **Business Allow**，**Ads** 也不会拦截名单覆盖的域名及其子域。'
+               '如需单独分流，可启用这份名单，按业务需要选择直连或代理。')
+ALLOW_SOURCE = ('Business Allow 的全部域名后缀均来自用户业务必需清单 `user_rules.yaml`。'
+                '构建时完整保留这份名单，不将其中的后缀写入 Ads。')
+BLOCKING_REVIEW = ('有证据表明主机用于正常业务时，保留该主机的普通分流规则。仅凭地域或品牌名单不能撤销拦截。'
+                   '在 Ads、pcdn、Privacy 等订阅中，凡是命中该主机的拦截规则都整条移除，包括精确域名、域名后缀、关键词、通配符和正则表达式。'
+                   '未命中受保护主机的独立子域拦截规则仍然保留。')
 BLOCKING_GUIDE = (ALLOW_GUIDE + '\n\n**Ads** 只能过滤部分广告。**Privacy** 包含 Trackers、Analytics、Telemetry 和 WinSpy。'
                   '只需要其中一类时，单独订阅对应的细则即可。')
 ROUTING_ORDER = ('需要单独分流的产品放在品牌前，例如 Windows Update CN → Microsoft、Twitch → Amazon。'
                  '如需单独处理阿里云上的 GitLab 静态资源，请将 Gitlab 放在 China 前。\n\n'
                  '订阅多组规则时，建议从上往下排列。\n\n'
-                 'Business Allow → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细则或 Foreign Direct → 产品 → 品牌 → 业务用途 → China。')
+                 'Business Allow（可选） → 拦截规则 → DNS 端点、APNs、HomeKit → 中国区细则或 Foreign Direct → 产品 → 品牌 → 业务用途 → China。')
 CLIENT_ROUTING_ORDER = ('需要单独分流的产品规则放在品牌和分类前；AI Intl 放在 Foreign Direct 前，Foreign Direct 放在 Media Intl 前；China 作为兜底。'
                         '同时使用 Foreign Direct 与 China-Native 时，按 Foreign Direct → China-Native 排列。')
 AGGREGATES = ({n for n, _, _ in MAIN} | {n for n, _, _ in FUNCTIONAL_MAIN}
@@ -303,7 +308,7 @@ def update_icon_count(count):
 
 
 def source_table():
-    return '''| 来源 | 当前用途 | 标签或内容 |
+    return f'''| 来源 | 当前用途 | 标签或内容 |
 | --- | --- | --- |
 | [V2Fly domain-list-community](https://github.com/v2fly/domain-list-community) | 社区分类、变化发现、品牌细则及拦截标签 | `category-*`、服务文件、`@cn`、`@!cn`、`@ads`、`@telemetry` |
 | [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) | GeoSite 原生属性、GFW 与 GEOLOCATION-!CN | 国内、广告、国际 AI 与品牌差异只供复核，见[差异报告](../Geo/DIFFERENCES.md) |
@@ -312,7 +317,7 @@ def source_table():
 | [SukkaW/Surge](https://github.com/SukkaW/Surge) | 提交与变更文件的发现、冲突信号 | 读取提交与变更文件记录 |
 | [Peter Lowe](https://pgl.yoyo.org/adservers/) | Ads 与隐私追踪补充 | 完整 hosts 清单按主机匹配，`onlytrackers=1` 子集补入 Trackers 和 Privacy。去重、放行与暂缓新增的记录见 `.ruleset/blocking-tags.json` |
 | [PT-depiler](https://github.com/pt-plugins/PT-depiler) | PrivateTracker | 仅使用有效标记的私有站点及 Tracker 地址，排除公开站点和旧址 |
-| [DMaiGit/agh-rules-cn](https://github.com/DMaiGit/agh-rules-cn) | Ads / Telemetry 变化发现与业务放行审计 | `rules.txt` 按用途筛选，`watchlist.txt` 仅观察。`user_rules.yaml` 的域名后缀同时写入 Business Allow 和 Ads。`business_allow.yaml` 仅供复核，不沿用其中的策略名 |
+| [DMaiGit/agh-rules-cn](https://github.com/DMaiGit/agh-rules-cn) | Ads / Telemetry 变化发现与业务放行审计 | `rules.txt` 按用途筛选，`watchlist.txt` 仅观察。{ALLOW_SOURCE}`business_allow.yaml` 仅供复核，不沿用其中的策略名 |
 | [zfdang/clash-ruleset-ai-providers](https://github.com/zfdang/clash-ruleset-ai-providers) | AI 平台域名差异与 IP 候选发现 | 收录已确认属于 OpenAI、Anthropic、Antigravity 的专属域名，IP 另列为候选 |
 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 独立 DNS 策略 | 通用、Apple、Google 加速及异常应答过滤 |
 | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) | Country.mmdb、GeoIP.dat、China CIDR | Country-without-asn.mmdb、增强版 geoip.dat 和 text/cn.txt 取自同一提交 |
@@ -681,7 +686,7 @@ def source_docs(build):
              '同步时读取 [SukkaW/Surge](https://github.com/SukkaW/Surge) 的提交和文件变更记录。构建工具根据 [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) 单独生成解析策略，并记录覆盖范围的差异。',
              '上游提交、校验值和来源关系见 [.ruleset/source-lock.json](../.ruleset/source-lock.json)。复核域名归属时，还要看官方说明、技术关联和实测结果。社区分类本身无法证明域名归属。',
              '构建工具展开 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 `include` 后，与 V2Fly 逐文件比对。独有文件和域名差异只进入候选清单。同源转载只算一份证据。',
-             '`agh-rules-cn` 的 `rules.txt` 按主机用途筛选。`user_rules.yaml` 中的域名和子域同时进入 Ads 和 Business Allow，其他拦截集合排除这些域名。构建时会移除并记录与放行项冲突的父域。`business_allow.yaml` 仅供复核。',
+             BLOCKING_REVIEW,
              'AI 服务商的出口 IP 单独存入 `ai-ip-candidates.json`，供后续复核。',
              '[授权与署名](../NOTICE.md) · [PCDN 组件授权](../licenses/pcdn/NOTICE.md)']
     save('docs/SOURCES.md', '\n\n'.join(_paragraph_blocks(lines)))
@@ -708,7 +713,8 @@ def compatibility(build):
     for c, ext in CLIENTS.items():
         primary = '提供 YAML 时使用完整 YAML，其余使用 MRS' if c in {'Mihomo', 'Stash'} else ('SRS / JSON' if c == 'sing-box' else ext)
         lines.append(f'| {label(c)} | {ext}' + (' / .json' if c == 'sing-box' else '') + f' | {primary} |')
-    lines += ['Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型，并保留 PCDN 的关键词、通配符和正则原式；对应 MRS 只保存域名和后缀。Egern 使用独立的关键词、通配符和正则集合。sing-box 只能使用关键词和正则，因此会把通配符转换为等价正则。Surge、Loon 和 Quantumult X 只接收能等价转换的通配符；Shadowrocket 的高级域名规则能力未在本仓库固定版本中确认，缺失原式会列入报告。',
+    lines += ['Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型，可保留 PCDN 经业务复核后发布的关键词、通配符和正则原式。对应 MRS 只保存域名和后缀。Egern 使用独立的关键词、通配符和正则集合。sing-box 只能使用关键词和正则，因此会把通配符转换为等价正则。Surge、Loon 和 Quantumult X 只接收能等价转换的通配符；Shadowrocket 的高级域名规则能力未在本仓库固定版本中确认，缺失原式会列入报告。',
+              '本仓库的 Ads 独立保护业务名单。Profiles 中的两份 Mihomo 示例使用第三方 Ads，其拦截范围由对方维护。如需使用本仓库的保护规则，请选用 Mihomo/Ads.yaml 和 classical 类型。',
               '## 订阅迁移',
               '如果你用的是下表中的原订阅，请到对应的客户端页面复制新链接。使用 GeoSite 时，请改用表中的新分组名。',
               '| 原订阅 | 新订阅 | 新 GeoSite 分组 | 覆盖范围 |', '| --- | --- | --- | --- |',
@@ -732,9 +738,10 @@ def compatibility(build):
                 lines += [f'<details>\n<summary>{name} · {label(client)}：{len(info["unrepresented"])} 条</summary>\n\n```text\n' + '\n'.join(info['unrepresented']) + '\n```\n\n</details>']
     lines += ['## 去重与规则顺序',
               ALLOW_GUIDE,
-              '拦截规则放在平台、品牌和直连规则前。每个拦截集合单独去重。Ads、pcdn 和 Privacy 的可证明命中会从普通订阅移除；Business Allow 是唯一允许保留的普通重叠。拦截源文件保持完整。',
+              BLOCKING_REVIEW,
+              '例如，若已确认 `login.example.com` 用于登录，就移除会拦截它的整条 `DOMAIN-SUFFIX,example.com` 规则。单独拦截 `ads.example.com` 的规则仍然生效。',
+              '每个拦截集合单独去重。将拦截规则放在平台、品牌和直连规则前，让独立的子域拦截先于普通父域规则生效。',
               '客户端按配置中的先后顺序匹配。需要单独分流的产品或地区细则应排在品牌前，例如先匹配 Apple CN 和 APNs，再匹配 Apple。域名规则无法区分同一主机上的不同网页路径。',
-              '关键词和正则可以覆盖很大范围。指定输入中的 `pcdn`、`mcdn`、`hcdn` 关键词会命中 `ipcdn.apple.com`、`tripcdn.cn`、`dmcdn.net` 等普通域名。构建时会排除可能误拦放行子域的关键词和模式，原式和原因见各组报告。',
               'DNS CN 和 DNS Intl 分别匹配国内和国际解析器。DoH 和 DoT 匹配已知的加密解析服务，HTTPDNS 用于拦截应用内置的解析服务。详见 [DNS 设置](../DNS/README.md)。',
               '[PCDN 报告](../.ruleset/pcdn-report.json) · [Ads 报告](../.ruleset/ads-report.json) · [Telemetry 报告](../.ruleset/telemetry-report.json)']
     save('docs/COMPATIBILITY.md', '\n\n'.join(_paragraph_blocks(lines)))
@@ -792,7 +799,7 @@ DNS Intl 包含 DoH 和 DoT 的端点，也收录普通解析地址。[Yandex DN
 def supporting_docs(build):
     repo = build['repository']
     _, raw = urls(repo)
-    save('docs/PIPELINE.md', '''# 自动更新、缓存与生命周期
+    save('docs/PIPELINE.md', f'''# 自动更新、缓存与生命周期
 
 [返回首页](../README.md)
 
@@ -808,7 +815,11 @@ GitHub Actions 的主任务每天北京时间 03:30 运行，实际启动时间�
 
 构建工具先更新平台 IP 和全国网段，校验缓存后生成 [IP 覆盖表](IP-COVERAGE.md)。处理上游指定版本和 [fastoo](https://www.nodeseek.com/space/6028) 的清单快照时，工具会展开 `include`，按分类、属性和业务区域整理规则。
 
-每次完整构建都会重算全部拦截集合，并核对公共 DNS 端点。`user_rules.yaml` 中的域名及子域同时进入 Ads 和 Business Allow，其他拦截集合排除这些域名。通过检查后，工具生成八款客户端的规则文件、GeoSite、订阅示例和 README。
+每次完整构建都会重算全部拦截集合，并核对公共 DNS 端点。{ALLOW_SOURCE}即使不启用 Business Allow，Ads 也不会拦截名单覆盖的域名及其子域。
+
+{BLOCKING_REVIEW}
+
+通过检查后，工具生成八款客户端的规则文件、GeoSite、订阅示例和 README。
 
 手动运行与定时运行都执行完整校验。放行、订阅内容、DNS、编译往返、二进制摘要和 GeoSite 发布核验始终执行。
 
@@ -895,7 +906,7 @@ GitHub Actions 能访问某个域名，无法说明大陆网络也能直连。�
 支持图标订阅的客户端可导入 JSON 清单。只需要一张图标时，复制该条目的 `url`。
 ''')
     example = ['# Quantumult X 远程规则订阅示例', '# proxy 对应本机已有代理策略；直连使用 direct，拦截使用 reject。', '', '[filter_remote]']
-    example.append('# 仅拦广告时无需启用 Business Allow。广告投放或需要优先放行业务域名时，可取消下一行的注释，保留各域名原有的直连或代理策略。')
+    example.append('# 不启用 Business Allow 时，Ads 也不会拦截名单覆盖的域名及其子域。如需单独分流，可取消下一行的注释，沿用各域名的直连或代理策略。')
     example.append(f'# {raw}/Quantumult-X/Business%20Allow.list, tag=Business Allow, update-interval=86400')
     from block_sources import PRIVACY
     for name in BLOCKS:
@@ -948,12 +959,12 @@ GeoSite 分组名使用大写字母，空格换成连字符。例如，Google AI
 | 常用写法 | 匹配范围 |
 | --- | --- |
 | `geosite:cn` | 与 `CHINA` 一致，含本土和外企中国区直连域名 |
-| `geosite:category-ads-all` | 与 `ADS` 一致，默认包含 Business Allow 的所有域名和子域 |
+| `geosite:category-ads-all` | 与 `ADS` 一致，排除业务必需清单覆盖的域名及其子域 |
 | `geosite:category-ai-!cn` | 与本仓库 `AI-INTL` 一致，包含混元等平台的国内和共享入口 |
 | `geosite:gfw`、`geosite:geolocation-!cn` | 两个独立的上游分组，按需启用。品牌中国区和直连例外应放在它们之前 |
 | `geosite:google@cn`、`geosite:apple@cn` | 在对应品牌范围内只选带 `cn` 属性的记录。需要本仓库中国区细则时使用 `GOOGLE-CN`、`APPLE-CN` |
 
-选用 `ADS` 时，将它设为拒绝，放在品牌和直连汇总之前。`ADS` 已包含业务名单中的域名及其子域。若广告主后台、支付或登录受影响，请把 `BUSINESS-ALLOW` 放在 `ADS` 前，按业务选择直连或代理。同一组的两个名称选一个即可。
+选用 `ADS` 时，将它设为拒绝，放在品牌和直连汇总之前。即使不启用 `BUSINESS-ALLOW`，`ADS` 也不会拦截名单覆盖的域名及其子域。如需单独分流，可启用 `BUSINESS-ALLOW`，按业务选择直连或代理。同一组的两个名称选一个即可。
 
 `@cn`、`@!cn`、`@ads`、`@telemetry` 来自 V2Fly 和对应的上游分组。只有已收录且有来源依据的记录才保留标签。部分子域会单独列出，便于按标签筛选。按品牌属性筛选的结果可能与本仓库的地区细则不同。
 

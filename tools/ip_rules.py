@@ -12,7 +12,8 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-from build import CACHE, BuildError, write_if_changed
+from build import CACHE, STATE, BuildError, write_if_changed
+from network_sources import parse_lan
 
 API_URL = 'https://api.github.com/repos/Loyalsoldier/geoip/commits/release'
 RAW_URL = 'https://raw.githubusercontent.com/Loyalsoldier/geoip/{commit}/text/cn.txt'
@@ -72,6 +73,69 @@ def _retry_delay(error, attempt: int) -> float:
     return min(float(2 ** attempt), HTTP_RETRY_AFTER_CAP)
 
 
+# is_global alone accepts multicast and some IPv4-mapped addresses. Check
+# intersections, including special ranges entirely inside a broad candidate.
+NON_PUBLIC = tuple(map(ipaddress.ip_network, [*parse_lan()[2], '::ffff:0:0/96',
+                                              '2001:2::/48', '2001:db8::/32', '3fff::/20']))
+
+
+def public_destination(net):
+    return (net.prefixlen > 0 and net.network_address.is_global and net.broadcast_address.is_global
+            and not any(net.version == reserved.version and net.overlaps(reserved) for reserved in NON_PUBLIC))
+
+
+def confirmed_mainland_range(net, row):
+    sources = row.get('observed', {}).get('regional_sources', {})
+    expected = {f'https://rdap.apnic.net/ip/{net}',
+                f'https://stat.ripe.net/data/routing-status/data.json?resource={net}',
+                f'https://api.routeviews.org/prefix/{net}'}
+    if not expected.issubset(row.get('evidence', ())) or len(sources) < 2:
+        return False
+    for ranges in sources.values():
+        cursor = int(net.network_address)
+        for _, start, end, country in ranges:
+            first, last = ipaddress.ip_address(start), ipaddress.ip_address(end)
+            if (country != 'CN' or first.version != net.version or last.version != net.version
+                    or first > last or int(first) > cursor):
+                return False
+            cursor = max(cursor, int(last) + 1)
+        if cursor <= int(net.broadcast_address):
+            return False
+    return True
+
+
+def national_additions(existing, records):
+    """Add only the remaining portions of independently reviewed CN prefixes."""
+    prior = list(map(ipaddress.ip_network, existing))
+    reviewed = []
+    additions = []
+    for row in records:
+        net = ipaddress.ip_network(row['cidr'])
+        parent = ipaddress.ip_network(row['source_cidr'])
+        if (row['scope'] != 'mainland-geography-only' or not public_destination(net)
+                or net.version != parent.version or not net.subnet_of(parent)
+                or not row['reason'].strip() or not row['ids'] or not row['origin_asn']
+                or not confirmed_mainland_range(net, row)
+                or any(net.version == other.version and net.overlaps(other) for other in reviewed)):
+            raise BuildError(f'Invalid or overlapping mainland CIDR review: {net}')
+        reviewed.append(net)
+        pending = [net]
+        for old in prior:
+            if old.version != net.version or not net.overlaps(old):
+                continue
+            remaining = []
+            for part in pending:
+                if not part.overlaps(old):
+                    remaining.append(part)
+                elif old.subnet_of(part):
+                    remaining.extend(part.address_exclude(old))
+            pending = remaining
+            if not pending:
+                break
+        additions.extend(pending)
+    return [str(net) for net in sorted(additions, key=lambda net: (net.version, net))]
+
+
 def parse_cidrs(text: str, *, min_networks: int = MIN_NETWORKS) -> tuple[list[str], dict]:
     networks: set[ipaddress._BaseNetwork] = set()
     invalid: list[str] = []
@@ -84,6 +148,8 @@ def parse_cidrs(text: str, *, min_networks: int = MIN_NETWORKS) -> tuple[list[st
         except ValueError:
             invalid.append(f'{number}:{line[:100]}')
             continue
+        if not public_destination(network):
+            raise BuildError(f'China CIDR source includes a non-public destination at line {number}: {network}')
         networks.add(network)
     if invalid:
         raise BuildError(f'China CIDR source contains {len(invalid)} invalid/non-canonical lines; first: {invalid[:5]}')
@@ -108,6 +174,9 @@ def load_china_cidrs(*, offline: bool = False) -> tuple[list[str], dict]:
         if not SNAPSHOT.is_file():
             raise BuildError('--offline requested but no successful China CIDR snapshot exists')
         values, stats = parse_cidrs(SNAPSHOT.read_text('utf-8-sig'))
+        if (prior.get('sha256') != stats['sha256'] or not re.fullmatch(r'[0-9a-f]{40}', prior.get('commit', ''))
+                or prior.get('source_url') != RAW_URL.format(commit=prior['commit'])):
+            raise BuildError('China CIDR snapshot does not match its pinned metadata')
         return values, prior | stats | {'mode': 'cached'}
 
     failure = None
@@ -367,7 +436,7 @@ def validate_networks(values, format):
             network = ipaddress.ip_network(value, strict=True)
         except ValueError as exc:
             raise BuildError(f'Invalid platform CIDR {value!r}') from exc
-        if network.prefixlen == 0 or not network.is_global or not network.network_address.is_global or not network.broadcast_address.is_global:
+        if not public_destination(network):
             raise BuildError(f'Platform IP source includes a non-public network: {value}')
         if format in {'ipv4', 'ipv6'} and network.version != int(format[-1]):
             raise BuildError(f'Wrong address family in {format} source')
@@ -541,7 +610,7 @@ def load_platform_cidrs(*, offline=False, sources=PLATFORM_SOURCES):
     return by_platform, report
 
 
-def attach_platform_cidrs(rows, by_platform):
+def attach_platform_cidrs(rows, by_platform, *, national_reviews=()):
     from review import apply_ips
     from build import INTL_CATEGORIES, FUNCTIONAL_CATEGORIES, PROXY_CATEGORIES, BUSINESS_CATALOG, AI_SOURCES
     from dns_policy import DNS_IPS, PUBLIC_RESOLVERS
@@ -588,6 +657,10 @@ def attach_platform_cidrs(rows, by_platform):
             if (category, member['name']) == ('Payments Intl', 'Apple Pay'):
                 cidrs = set(cidrs) - set(by_platform.get('Apple CN', ()))
             merge(category, cidrs)
+    if 'China-Native' in by_name:
+        native = by_name['China-Native']
+        native['reviewed_gaps'] = national_additions(native.get('ip_cidr', ()), national_reviews)
+        merge('China-Native', native['reviewed_gaps'])
     if 'China' in by_name:
         for name in direct:
             merge('China', by_name[name].get('ip_cidr', []))
