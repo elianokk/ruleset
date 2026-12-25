@@ -1,16 +1,16 @@
 {
-  "baseline": "959acf11c191ddb4e47b3a7b9e411cf32a291d02",
-  "build_base_sha": "417833ae37c3ecadee462557a73347da223f025d",
-  "run_id": "51742946233",
+  "baseline": "ca3c341d327bd492b2e5cb05c536c580cd91e5cf",
+  "build_base_sha": "75bbc104323b6c1a6b594c7cd0ff6bcd44745125",
+  "run_id": "51764680768",
   "run_attempt": "1",
   "provenance": {
     "status": "passed",
-    "github_run_id": "51742946233",
+    "github_run_id": "51764680768",
     "github_run_attempt": "1",
     "v2fly_commit": "917468fbb21e051cbb6402a8a8fd6ae9a65ebf04",
-    "loyalsoldier_tag": "202612250103",
+    "loyalsoldier_tag": "202612250714",
     "source_sha256": "91f4d4a931984a736bbad88034ebff78ad8ff6e8cde83a4e69a494c67bdc32de",
-    "build_base_sha": "417833ae37c3ecadee462557a73347da223f025d"
+    "build_base_sha": "75bbc104323b6c1a6b594c7cd0ff6bcd44745125"
   },
   "added": [],
   "removed": [],
@@ -19,7 +19,7 @@
   "before": {
     "brands": 65,
     "products": 148,
-    "v2fly": "b5a7d40b2d852bd5021a053bd6149c6c6a0db18c",
+    "v2fly": "917468fbb21e051cbb6402a8a8fd6ae9a65ebf04",
     "loyalsoldier": "202612250103",
     "national": {
       "ipv4_count": 4111,
@@ -46,7 +46,7 @@
     "brands": 65,
     "products": 148,
     "v2fly": "917468fbb21e051cbb6402a8a8fd6ae9a65ebf04",
-    "loyalsoldier": "202612250103",
+    "loyalsoldier": "202612250714",
     "national": {
       "ipv4_count": 4111,
       "ipv6_count": 1293,
@@ -70,7 +70,7 @@
   },
   "upstream_groups": {
     "baseline": "202612250103",
-    "current": "202612250103",
+    "current": "202612250714",
     "added": [],
     "removed": []
   },

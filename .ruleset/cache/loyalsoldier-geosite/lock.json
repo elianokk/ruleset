@@ -1,15 +1,15 @@
 {
   "repository": "Loyalsoldier/v2ray-rules-dat",
-  "tag": "202612250103",
-  "published_at": "2026-12-25T01:04:26Z",
-  "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612250103/geosite.dat",
-  "sha256": "900a15a65b2ad76ca394c39cae624cfe7d53e9fb81e2f5d7b7259d61fd565a2a",
-  "size": 12652020,
+  "tag": "202612250714",
+  "published_at": "2026-12-25T07:15:46Z",
+  "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612250714/geosite.dat",
+  "sha256": "6e1aba1934b5871b3279639f865c25cfbbb7948391620a43eccaa74130dbef99",
+  "size": 12654482,
   "metrics": {
     "groups": 1571,
-    "unique_records_by_group": 587338,
+    "unique_records_by_group": 587439,
     "CN": 108059,
-    "CATEGORY-ADS-ALL": 218347,
+    "CATEGORY-ADS-ALL": 218448,
     "GFW": 4474,
     "GEOLOCATION-!CN": 26905,
     "CATEGORY-AI-!CN": 254,
@@ -19,10 +19,8 @@
     "@telemetry": 1356
   },
   "changes": {
-    "baseline": "202612222203",
-    "added": [
-      "GREATFIRE-ANALYZER"
-    ],
+    "baseline": "202612250103",
+    "added": [],
     "removed": []
   },
   "inventory": {
@@ -237,7 +235,7 @@
     "CATCHPLAY": 2,
     "CATEGORY-ACG": 9,
     "CATEGORY-ADS": 857,
-    "CATEGORY-ADS-ALL": 218347,
+    "CATEGORY-ADS-ALL": 218448,
     "CATEGORY-ADS-AND-TELEMETRY": 900,
     "CATEGORY-ADS-IR": 7,
     "CATEGORY-AI-!CN": 254,
