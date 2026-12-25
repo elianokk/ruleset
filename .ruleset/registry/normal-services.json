@@ -4293,5 +4293,68 @@
       "XieCheng.list:29",
       "ChinaMax.list:3990"
     ]
+  },
+  {
+    "host": "aiot-coap.aqara.cn",
+    "targets": [
+      "China-Native",
+      "China"
+    ],
+    "evidence": "https://opendoc.aqara.com/en/docs/developmanual/apiIntroduction/APIUsageGuide.html",
+    "reason": "Aqara regional endpoint table identifies this exact host for mainland device CoAP. Do not add aqara.cn or other Aqara hosts.",
+    "ids": [
+      "LvMiLianChuang.list:2"
+    ]
+  },
+  {
+    "host": "open-cn.aqara.com",
+    "targets": [
+      "China-Native",
+      "China"
+    ],
+    "evidence": "https://opendoc.aqara.com/en/docs/developmanual/apiIntroduction/APIUsageGuide.html",
+    "reason": "Aqara API documentation identifies the mainland open-cn endpoint. Keep the host exact and separate from overseas endpoints.",
+    "ids": [
+      "LvMiLianChuang.list:3",
+      "ChinaMax.list:15961"
+    ]
+  },
+  {
+    "host": "www.volvocars.com.cn",
+    "targets": [
+      "Foreign Direct",
+      "China"
+    ],
+    "evidence": "https://www.volvocars.com.cn/zh-cn/v/legal/test-drive-privacy/",
+    "reason": "Volvo Cars China identifies this exact mainland-facing entry and its local test-drive and customer services. Follow the Foreign Direct route for this host only.",
+    "ids": [
+      "Geely.list:48"
+    ]
+  },
+  {
+    "host": "vm.jdcloud-api.com",
+    "targets": [
+      "JD Cloud"
+    ],
+    "evidence": "https://raw.githubusercontent.com/jdcloud-api/jdcloud-sdk-go/master/services/vm/client/VmClient.go",
+    "reason": "京东云 Go SDK 的 NewVmClient 直接指定该 VM API。仅加入京东云，未证明是大陆专用入口，不继承大陆存储端点的直连策略，不扩至零售和地区子域。",
+    "ids": [
+      "JingDong.list:153",
+      "ChinaMax.list:2820"
+    ],
+    "international": true
+  },
+  {
+    "host": "ppg.kwai-pro.com",
+    "targets": [
+      "Kuaishou"
+    ],
+    "evidence": "https://ppg.kwai-pro.com/doodle/UykYkUVf.html",
+    "reason": "Kwai 创作者奖励政策页，仅保留该海外业务主机。不含其他日志、上报或广告域名。",
+    "ids": [
+      "KuaiShou.list:324",
+      "ChinaMax.list:109765"
+    ],
+    "international": true
   }
 ]

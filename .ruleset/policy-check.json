@@ -1,7 +1,7 @@
 {
   "status": "passed",
   "protected_business_suffixes": 28,
-  "verified_exact_hosts": 2000,
+  "verified_exact_hosts": 2017,
   "protected_dns": 10,
   "checked": [
     "pcdn",

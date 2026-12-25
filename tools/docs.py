@@ -3,7 +3,10 @@ import argparse, datetime as dt, hashlib, html, json, os, re, subprocess
 from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
-from build import ROOT, STATE, SOURCE_URL, CLIENTS, published_members, write_if_changed
+from block_sources import NAMES as BLOCKS, PRIVACY
+from build import (BUSINESS_CATALOG, CLIENTS, ROOT, SOURCE_URL, STATE, published_members,
+                   safe_name, write_if_changed)
+from network_sources import ROUTES
 
 MAIN = [('AI Intl', 'AI Intl', '国际 AI 平台与开发者服务'),
         ('Games Intl', 'Games Intl', '国际游戏平台、游戏服务与社区'),
@@ -21,12 +24,9 @@ DIRECT_GUIDE = ('只直连大陆本土业务和全国 IPv4、IPv6 网段时，�
 GOOGLE_GUIDE = ('**Google AI** 包含 Gemini、AI Studio、NotebookLM、DeepMind、Antigravity 和 AI Platform 等服务。\n\n'
                 '**YouTube Music** 匹配 `music.youtube.com` 和旧入口 `music.google.com`。如需单独分流，请将它放在 '
                 'YouTube、Google 和 Media Intl 前。共用的音视频地址仍由 YouTube 或后续规则匹配。')
-from block_sources import NAMES as BLOCKS
-from network_sources import ROUTES
 ROUTE_DESCRIPTIONS = {'LAN': '局域网、私网和保留地址，按域名及 IP/CIDR 匹配',
                       'PrivateTracker': '私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接',
                       'STUN': '帮助语音、视频和联机应用检查连接，按域名匹配'}
-BUSINESS_CATALOG = json.loads((STATE / 'registry' / 'business-catalog.json').read_text('utf-8'))
 FUNCTIONAL_MAIN = [(item['name'], item['name'], item['description'])
                    for item in BUSINESS_CATALOG['functional_categories']]
 BRAND_NAMES = [item['name'] for item in BUSINESS_CATALOG['brands']]
@@ -54,8 +54,11 @@ ALLOW_SOURCE = ('Business Allow 的全部域名后缀均来自用户业务必需
 BLOCKING_REVIEW = ('有证据表明主机用于正常业务时，保留该主机的普通分流规则。仅凭地域或品牌名单不能撤销拦截。'
                    '在 Ads、pcdn、Privacy 等订阅中，凡是命中该主机的拦截规则都整条移除，包括精确域名、域名后缀、关键词、通配符和正则表达式。'
                    '未命中受保护主机的独立子域拦截规则仍然保留。')
+BILIBILI_GUIDE = ('B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **pcdn**。'
+                  '`mcdn.bilivideo.com` 及其子域仍由 **pcdn** 拦截。'
+                  '自行搭配订阅时，请同时启用本仓库的 **Ads**，继续拦截 `data.bilibili.com` 和 `dataflow.biliapi.com` 两个上报地址。')
 BLOCKING_GUIDE = (ALLOW_GUIDE + '\n\n**Ads** 只能过滤部分广告。**Privacy** 包含 Trackers、Analytics、Telemetry 和 WinSpy。'
-                  '只需要其中一类时，单独订阅对应的细则即可。')
+                  '只需要其中一类时，单独订阅对应的细则即可。\n\n' + BILIBILI_GUIDE)
 ROUTING_ORDER = ('需要单独分流的产品放在品牌前，例如 Windows Update CN → Microsoft、Twitch → Amazon。'
                  '如需单独处理阿里云上的 GitLab 静态资源，请将 Gitlab 放在 China 前。\n\n'
                  '订阅多组规则时，建议从上往下排列。\n\n'
@@ -145,32 +148,31 @@ def urls(repo):
     return server, f'https://raw.githubusercontent.com/{repo}/main'
 
 
-def subscription(build, client, name, *, compact=False, client_page=False):
+def subscription(build, client, name, *, compact=False, client_page=False, rows=None):
     _, raw = urls(build['repository'])
-    base = f'{raw}/{client}/{quote(name, safe="")}'
-    row = rows_by_name(build).get(name, {})
-    artifacts = row.get('client_artifacts', {}).get(client, [])
 
-    def link(url, text):
+    def link(filename, text):
         visible = 'RAW Link' if client_page and client not in {'Mihomo', 'Stash', 'sing-box'} else text
-        return f'[{visible}]({url})'
+        return f'[{visible}]({raw}/{client}/{quote(filename, safe="")})'
 
-    if client in {'Mihomo', 'Stash'} and len(artifacts) == 2 and all(item.endswith('.mrs') for item in artifacts):
-        ip_files = [item for item in artifacts if item.endswith('-IP.mrs')]
-        domain_files = [item for item in artifacts if item not in ip_files]
-        if len(ip_files) != 1 or len(domain_files) != 1:
-            raise ValueError(f'{client}/{name}: expected one domain MRS and one IP MRS artifact')
-        domain_base = f'{raw}/{client}/{quote(domain_files[0], safe="")}'
-        ip_base = f'{raw}/{client}/{quote(ip_files[0], safe="")}'
-        return f'{link(domain_base, "DOMAIN")} | {link(ip_base, "IP-CIDR")}'
-    if client in {'Mihomo', 'Stash'} and name in BLOCKS and build['blocking'][name]['client_coverage'][client].get('additional_rules'):
-        return f'{link(base + ".yaml", "YAML")} · {link(base + ".mrs", "MRS 域名")}'
-    ext = CLIENTS[client]
-    text = 'DOMAIN' if compact and client in {'Mihomo', 'Stash'} else (ext.removeprefix('.') if compact else '订阅')
-    result = link(base + ext, text)
     if client == 'sing-box':
-        result = f'{link(base + ".srs", ".srs")} · {link(base + ".json", ".json")}'
-    return result
+        return f'{link(name + ".srs", ".srs")} · {link(name + ".json", ".json")}'
+    ext = CLIENTS[client]
+    if client in {'Mihomo', 'Stash'}:
+        if rows is None:
+            rows = rows_by_name(build)
+        artifacts = rows.get(name, {}).get('client_artifacts', {}).get(client, [])
+        if len(artifacts) == 2 and all(item.endswith('.mrs') for item in artifacts):
+            stem = safe_name(name)
+            domain, ip = stem + '.mrs', stem + '-IP.mrs'
+            if set(artifacts) != {domain, ip}:
+                raise ValueError(f'{client}/{name}: expected {domain} and {ip}, got {artifacts}')
+            return f'{link(domain, "DOMAIN")} | {link(ip, "IP-CIDR")}'
+        if name in BLOCKS and build['blocking'][name]['client_coverage'][client].get('additional_rules'):
+            return f'{link(name + ".yaml", "YAML")} · {link(name + ".mrs", "MRS 域名")}'
+        return link(name + ext, 'DOMAIN' if compact else '订阅')
+    return link(name + ext, ext.removeprefix('.') if compact else '订阅')
+
 
 def rows_by_name(build):
     return {r['name']: r for r in build['rules']}
@@ -189,22 +191,20 @@ def table(build, names, *, descriptions=None, client=None, client_page=False):
     for name in names:
         if name not in rows:
             continue
-        cols = [name, f'{rows[name]["total"]:,}']
+        count = text_rule_count(build, rows[name], client) if client else rows[name]['total']
+        cols = [name, f'{count:,}']
         if descriptions:
             cols.append(descriptions.get(name, ''))
-        cols.extend(subscription(build, c, name, compact=True, client_page=client_page) for c in clients)
+        cols.extend(subscription(build, c, name, compact=True, client_page=client_page, rows=rows) for c in clients)
         cols.append(build.get('rule_update_dates', {}).get(name, '—'))
         # A raw pipe inside a cell is interpreted as a new Markdown column.
         result.append('| ' + ' | '.join(markdown_cell(value) for value in cols) + ' |')
     return '\n'.join(result)
 
+
 def fine_rows(build, category=None):
     return sorted((r for r in build['rules'] if r['name'] not in AGGREGATES and
                    (category is None or category in r['categories'])), key=lambda r: r['name'].casefold())
-
-
-def display_category(category):
-    return category
 
 
 def category_asset(name):
@@ -213,7 +213,7 @@ def category_asset(name):
 
 def category_banners():
     for (name, category, description), (background, accent) in zip(MAIN, CATEGORY_COLORS):
-        heading = html.escape(CATEGORY_EMOJI[category] + ' ' + display_category(category))
+        heading = html.escape(CATEGORY_EMOJI[category] + ' ' + category)
         description = html.escape(description)
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img">\n'
                f'<title>{heading}：{description}</title>\n'
@@ -231,7 +231,7 @@ def fine_summary(build, name, category, description):
     # A picture keeps GitHub from wrapping the SVG in an original-image link.
     # Both the SVG and the native details marker therefore toggle the summary.
     return (f'<details>\n'
-            f'<summary><picture><img src="{asset}" alt="{html.escape(display_category(category), quote=True)}" width="94%" align="middle"></picture></summary>\n\n'
+            f'<summary><picture><img src="{asset}" alt="{html.escape(category, quote=True)}" width="94%" align="middle"></picture></summary>\n\n'
             f'<sub>{names}</sub>\n\n</details>')
 
 
@@ -244,11 +244,11 @@ def rule_file_counts(build):
         if client == 'sing-box':
             extensions.add('.json')
         files = [p for p in (ROOT / client).iterdir() if p.is_file() and p.suffix in extensions]
-        by_client[client] = {'files': len(files), 'formats': dict(sorted(Counter(p.suffix for p in files).items()))}
-    for client, detail in by_client.items():
-        folder = ROOT / client
-        rule_files = [p for p in folder.iterdir() if p.is_file() and p.suffix in ({CLIENTS[client], '.yaml'} if client in {'Mihomo','Stash'} else ({CLIENTS[client], '.json'} if client == 'sing-box' else {CLIENTS[client]}))]
-        detail['rule_sets'] = len({p.stem for p in rule_files})
+        by_client[client] = {
+            'files': len(files),
+            'formats': dict(sorted(Counter(p.suffix for p in files).items())),
+            'rule_sets': len({p.stem for p in files}),
+        }
     result = {'rule_sets': by_client.get('Quantumult-X', {}).get('rule_sets', 0), 'rule_files': sum(r['files'] for r in by_client.values()),
               'count_source': 'Quantumult-X actual subscription files', 'clients': by_client, 'scope': 'rule subscription files in eight client directories; excludes README, examples, icons and Geo data'}
     save('.ruleset/rule-file-counts.json', json.dumps(result, ensure_ascii=False, indent=2))
@@ -270,8 +270,8 @@ def client_grid():
     return '\n'.join([*rows, '</table>', '</div>'])
 
 
-def home_link(build, client, name):
-    links = subscription(build, client, name, compact=True)
+def home_link(build, client, name, *, rows=None):
+    links = subscription(build, client, name, compact=True, rows=rows)
     if '[YAML](' in links:
         links = links.replace(' · ', '<br>')
     return (links.replace('[DOMAIN](', '[DOM](').replace('[IP-CIDR](', '[IP](')
@@ -301,10 +301,15 @@ def icons(repo, date):
 def update_icon_count(count):
     # An icons-only run must leave hand edits and rule tables untouched.
     page = ROOT / 'README.md'
-    text, matches = re.subn(r'(?<=<sub>)[0-9,]+(?= 枚图标)', f'{count:,}', page.read_bytes().decode('utf-8'))
-    if matches != 1:
-        raise ValueError(f'README.md: expected one icon count, found {matches}')
-    write_if_changed(page, text.encode('utf-8'))
+    text = page.read_bytes().decode('utf-8')
+    matches = list(re.finditer(r'(?<=<sub>)[0-9,]+(?= 枚图标)', text))
+    if len(matches) != 1:
+        raise ValueError(f'README.md: expected one icon count, found {len(matches)}')
+    match = matches[0]
+    if not re.fullmatch(r'[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+', match[0]):
+        raise ValueError(f'README.md: expected one icon count, found invalid number {match[0]!r}')
+    updated = text[:match.start()] + f'{count:,}' + text[match.end():]
+    write_if_changed(page, updated.encode('utf-8'))
 
 
 def source_table():
@@ -340,11 +345,15 @@ def homepage(build, icon_count):
                  '| :--- | ---: | ' + ' | '.join([':---:'] * len(CLIENTS)) + ' |']
         for name in names:
             row = rows[name]
-            links = ' | '.join(home_link(build, client, name) for client in CLIENTS)
+            links = ' | '.join(home_link(build, client, name, rows=rows) for client in CLIENTS)
             lines.append(f'| **{name}** | {row["total"]:,} | {links} |')
         return '\n'.join(lines)
 
-    categories = {name: desc for name, _, desc in FUNCTIONAL_MAIN}
+    categories = {}
+    for name, _, description in FUNCTIONAL_MAIN:
+        if name in categories:
+            raise ValueError(f'Homepage business categories: duplicate {name}')
+        categories[name] = description
     groups = [
         ('开发与学习', '代码托管、学术研究、容器、网页存档、科技资讯、开放组织',
          ['Developer', 'Academic', 'Containers', 'Web Archive', 'Tech Media', 'Organizations']),
@@ -371,7 +380,7 @@ def homepage(build, icon_count):
 
 <h1 align="center">ruleset</h1>
 
-<p align="center"><strong>分流规则 · Geo 数据 · 共享图标</strong><br><sub>{len(CLIENTS)} 款客户端 · {len(BRAND_NAMES)} 个品牌 · {len(FUNCTIONAL_MAIN)} 类业务 · 每天 03:30 更新</sub></p>
+<p align="center"><strong>分流规则 · Geo 数据 · 共享图标</strong><br><sub>{len(CLIENTS)} 款客户端 · {len(BRAND_NAMES)} 个品牌 · {len(FUNCTIONAL_MAIN)} 类业务 · 北京时间每天 03:30 检查更新</sub></p>
 
 <p align="center">
   <a href="{server}/{repo}/actions/workflows/build-and-publish.yml"><img src="{server}/{repo}/actions/workflows/build-and-publish.yml/badge.svg" alt="构建状态"></a>
@@ -475,6 +484,8 @@ def homepage(build, icon_count):
 
 {subscriptions(main_blocks)}
 
+{BILIBILI_GUIDE}
+
 **Privacy** 包含 Trackers、Analytics、Telemetry 和 WinSpy。只拦截其中一类时，单独订阅对应细则即可。
 
 <details>
@@ -539,11 +550,11 @@ def homepage(build, icon_count):
 
 <p align="center">{samples}</p>
 
-<p align="center"><strong><a href="{raw}/icons/icons.json">订阅图标库 ↗</a></strong>　·　<a href="docs/ICONS.md">使用说明</a><br><sub>{icon_count:,} 枚图标　·　1024 × 1024　·　仅供学习交流，请勿用于商业用途</sub></p>
+<p align="center"><strong><a href="{raw}/icons/icons.json">订阅图标库 ↗</a></strong>　·　<a href="docs/ICONS.md">使用说明</a><br><sub>{icon_count:,} 枚图标　·　多数为 1024 × 1024　·　仅供学习交流，请勿用于商业用途</sub></p>
 
 ## 🧰 维护与构建
 
-每天 **03:30**，GitHub Actions 自动检查上游变化，核对分类、地址和格式，验证通过后发布。规则内容未变时复用已有文件。
+GitHub Actions 计划在北京时间每天 **03:30** 检查更新。完整构建通过校验后才会发布。
 
 <details>
 <summary><strong>查看来源复核与失效判定方法</strong></summary>
@@ -652,15 +663,19 @@ def client_readme(build, client):
               'LAN、PrivateTracker 和 STUN 可分别指定线路，均不在 Privacy 中。' + ('这三份文件使用直连策略，示例默认关闭。' if client == 'Quantumult-X' else ''),
               table(build, ROUTES, descriptions=ROUTE_DESCRIPTIONS, client=client, client_page=True),
               '## 🛡️ 放行与拦截', BLOCKING_GUIDE,
+              '下表按主订阅统计条数。' + ('同时提供 YAML 和 MRS 时，YAML 使用 `classical`，MRS 只含域名规则。'
+                                      if client in {'Mihomo', 'Stash'} else ''),
               table(build, ['Business Allow', *BLOCKS], client=client, client_page=True),
               '[DNS 加速清单与异常应答过滤](../DNS/README.md) 仅用于解析设置。',
               '## 📋 平台细则',
               '| 细则 | 规则条数 | 订阅 | 更新时间 |', '| :---: | :---: | :---: | :---: |']
+    rows = rows_by_name(build)
     for row in fine_rows(build):
-        link = markdown_cell(subscription(build, client, row['name'], compact=True, client_page=True))
+        link = markdown_cell(subscription(build, client, row['name'], compact=True, client_page=True, rows=rows))
         lines.append(f'| {row["name"]} | {row["total"]:,} | {link} | {build["rule_update_dates"][row["name"]]} |')
     lines += ['<a name="bottom"></a>', '[↑ 顶部](#top) · [返回首页](../README.md)']
     save(f'{client}/README.md', '\n\n'.join(_paragraph_blocks(lines)))
+
 
 def source_docs(build):
     from resolver import Source
@@ -679,6 +694,7 @@ def source_docs(build):
              f'| `@!cn` | 标记海外区域的属性 | {attrs["!cn"]} |',
              '| `@-!cn` | 展开 `include` 时排除带 `!cn` 属性的记录 | — |',
              '`category-*` 文件列出分类成员，服务文件提供平台规则，`@...` 标记单条记录的属性。已命名的服务生成独立细则，未命名的域名保留在汇总中。无法归类的记录会注明处理状态。\n\nAds 收录带 `@ads` 的条目、筛选后的 `category-ads` 记录和补充规则。公司主站即使列在 `category-ads-all` 中，也不会仅凭所属行业被拦截。',
+             'B 站的两条上报规则从 [pcdn](../.ruleset/pcdn.txt) 移入 [Ads 补充清单](../.ruleset/registry/ads-extra.txt)。[查看匹配示例与订阅迁移](COMPATIBILITY.md#订阅迁移)。',
              '## 国内补充与业务边界',
              f'[fastoo](https://www.nodeseek.com/space/6028) 维护的[域名清单]({SOURCE_URL}) 用于核对 China-Native。本次快照包含 {build["source_valid_domain_count"]:,} 个不同的域名。构建工具会将清单与已有规则、国际业务例外比对，暂缓收录[存在冲突的域名](../region-conflicts.json)，保留外企直连归属，其余域名经过拦截规则过滤后补入 China-Native。当前快照中的域名[暂停 DNS 复查和失效剔除](PIPELINE.md#如何判定直连域名失效)。平台细则沿用原有分类。',
              '例如 `z.ai` 的国际业务与 `zchat.z.ai` 的大陆业务分别处理。域名注册主体、备案、IP 所在地和实际业务区域分别记录，不能用其中一项替代全部判断。',
@@ -707,15 +723,18 @@ def source_docs(build):
 
 
 def compatibility(build):
+    _, raw = urls(build['repository'])
     lines = ['# 规则格式与匹配范围', '[返回首页](../README.md)',
-             '平台细则和汇总规则按完整域名或域名后缀匹配。pcdn、Ads、Privacy 和 Telemetry 还可能使用关键词、通配符或正则表达式，各客户端支持的范围见下表。',
+             '域名规则可按完整域名或后缀匹配。例如，Google AI 和 AI Intl 都保留了 `generativelanguage.googleapis.com` 等 8 个接口的后缀规则。假设请求发往 `test.generativelanguage.googleapis.com`，后缀规则能匹配它，精确规则只匹配 `generativelanguage.googleapis.com` 本身。',
              '| 客户端 | 规则格式 | 拦截集合主订阅 |', '| --- | --- | --- |']
     for c, ext in CLIENTS.items():
         primary = '提供 YAML 时使用完整 YAML，其余使用 MRS' if c in {'Mihomo', 'Stash'} else ('SRS / JSON' if c == 'sing-box' else ext)
         lines.append(f'| {label(c)} | {ext}' + (' / .json' if c == 'sing-box' else '') + f' | {primary} |')
-    lines += ['Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型，可保留 PCDN 经业务复核后发布的关键词、通配符和正则原式。对应 MRS 只保存域名和后缀。Egern 使用独立的关键词、通配符和正则集合。sing-box 只能使用关键词和正则，因此会把通配符转换为等价正则。Surge、Loon 和 Quantumult X 只接收能等价转换的通配符；Shadowrocket 的高级域名规则能力未在本仓库固定版本中确认，缺失原式会列入报告。',
-              '本仓库的 Ads 独立保护业务名单。Profiles 中的两份 Mihomo 示例使用第三方 Ads，其拦截范围由对方维护。如需使用本仓库的保护规则，请选用 Mihomo/Ads.yaml 和 classical 类型。',
-              '## 订阅迁移',
+    lines += ['Mihomo 和 Stash 的 Ads、pcdn 提供两种格式。完整 YAML 使用 `classical`，保留关键词、通配符和正则表达式。MRS 只收录精确域名和域名后缀。',
+              'Egern 分别保存关键词、通配符和正则表达式。生成 sing-box 订阅时，工具把通配符转成正则。生成 Surge、Loon、Quantumult X 和 Shadowrocket 订阅时，工具尝试把正则转成通配符。同一条正则可能展开为多条规则，因此各客户端的条数会有差异。',
+              f'[Profiles](../Profiles/) 中的两份 Mihomo 示例和 Loon 示例沿用第三方 AdRules，并单独匹配下文的两个 B 站上报地址。Mihomo 按 Ads 组的选择处理，Loon 用本地规则拒绝。要使用本仓库的业务放行名单，Mihomo 请选用 [Ads.yaml]({raw}/Mihomo/Ads.yaml) 并设置 `behavior: classical`，Loon 请选用 [Ads.lsr]({raw}/Loon/Ads.lsr)。',
+              '## 订阅迁移', BILIBILI_GUIDE,
+              '这两条 Ads 规则只匹配上报地址本身。`upos-sz-302kodo.bilivideo.com` 和 `upos-sz-302ppio.bilivideo.com` 仍在 pcdn 中。',
               '如果你用的是下表中的原订阅，请到对应的客户端页面复制新链接。使用 GeoSite 时，请改用表中的新分组名。',
               '| 原订阅 | 新订阅 | 新 GeoSite 分组 | 覆盖范围 |', '| --- | --- | --- | --- |',
               '| Facebook Messenger | Facebook | `FACEBOOK` | Facebook 主站和 Messenger。Communication 仍只收录其中的 Messenger 域名 |',
@@ -730,7 +749,7 @@ def compatibility(build):
         report = build['blocking'][name]
         for client, info in report['client_coverage'].items():
             lines.append(f'| {name} | {label(client)} | {report["domain_rules"]:,} | {info["total"]:,} | {len(info["unrepresented"])} |')
-    lines += ['## 客户端无法表达的原式', '下列原式仍保留在 `.ruleset/pcdn.txt` 和对应报告中。客户端无法表达时不使用更宽的关键词替代，避免扩大拦截范围。']
+    lines += ['## 各客户端订阅中略过的原式', '下列原式来自 [pcdn](../.ruleset/pcdn.txt) 和 [Ads](../.ruleset/Ads.txt)。本仓库在对应客户端的订阅中略过这些规则，避免用更宽的关键词误拦其他域名。']
     for name in BLOCKS:
         report = build['blocking'][name]
         for client, info in report['client_coverage'].items():
@@ -803,11 +822,11 @@ def supporting_docs(build):
 
 [返回首页](../README.md)
 
-GitHub Actions 的主任务每天北京时间 03:30 运行，实际启动时间以运行记录为准。当天只保留这一轮完整更新；若运行失败，下一次调度或手动从 `main` 重新运行。
+[构建任务](../.github/workflows/build-and-publish.yml) 计划在北京时间每天 03:30 运行。如果当天 03:30 起已启动过完整更新，定时任务会核对发布标记和 GitHub 运行记录。只有标记指向 `main` 最新提交的父提交，且 GitHub 确认对应构建成功时，才会跳过本轮。查询失败时会重新构建。
 
-06:17，独立的只读任务核对 `main` 上的发布记录和 GitHub 的运行结果。它同时检查标记是否绑定到刚刚完成的发布提交；分支、工作流、运行编号、重试次数或结果不符时，检查会报错。检查依赖 GitHub 调度，调度延迟时，告警也可能推迟。
+从 `main` 手动运行会执行完整构建。推送改动命中工作流列出的路径时也会触发构建。若提交只涉及 `icons/`，任务只更新图标清单和首页数量，不写入完整更新记录。
 
-只改动 `icons/` 的提交仅更新图标清单和首页数量。仅更新图标、手动跳过测试、上游下载失败后回退到旧快照，都不会写入当天的完整更新记录。
+北京时间每天 06:17，[只读日检](../.github/workflows/check-publication.yml) 核对[发布标记](../.ruleset/last-full-check.json)和对应的 GitHub 运行记录。它检查更新时间、发布提交、分支、工作流、触发方式、运行编号、重试次数和成功状态。实际启动时间取决于 GitHub 调度。构建失败后，可从 `main` 手动重跑构建，成功后再运行日检。
 
 ## 一次构建会做什么
 
@@ -819,9 +838,9 @@ GitHub Actions 的主任务每天北京时间 03:30 运行，实际启动时间�
 
 {BLOCKING_REVIEW}
 
-通过检查后，工具生成八款客户端的规则文件、GeoSite、订阅示例和 README。
+工具先生成八款客户端的规则文件、订阅示例、README 和 GeoSite，再核对放行规则、订阅内容、DNS、编译结果和二进制文件摘要。
 
-手动运行与定时运行都执行完整校验。放行、订阅内容、DNS、编译往返、二进制摘要和 GeoSite 发布核验始终执行。
+发布前，工具将本次产物与上次通过验证的版本对比。发布后，工作流另提交一次标记，把 `published_sha` 设为刚发布的提交编号。若必需的来源更新失败、DNS 复查因解析器异常而跳过，或报告来自其他运行，完整构建会报错。
 
 ### GeoSite 来源与差异复核
 
@@ -870,7 +889,7 @@ GitHub Actions 的主任务每天北京时间 03:30 运行，实际启动时间�
 
 如果本次新增失败至少 30 条，且占全部检查的三分之一或以上，工具会暂停本次剔除，次日复查。若同时有至少 100 条记录在最后一次复查时失败，首次遇到这批记录时也会暂缓。此后若仍达到 100 条，每次最多处理 99 条已暂缓且再次失败的记录，其余留到次日。
 
-只有多个独立且工作正常的 DNS 解析器都返回 `NXDOMAIN`，才算域名解析失败。超时、`SERVFAIL`、缺少 A 记录、HTTP 403 或 404、`ping` 失败都不足以判定域名失效。仅对明确标注端口的 IP 端点检查 TCP 连接。
+解析器健康检查未通过时，本轮暂停复查，保留已有记录。落在 `198.18.0.0/15` 的 Fake-IP 应答无法证明域名失效。只有多个独立且工作正常的 DNS 解析器都返回 `NXDOMAIN`，才算域名解析失败。超时、`SERVFAIL`、缺少 A 记录、HTTP 403 或 404、`ping` 失败都不足以判定域名失效。仅对明确标注端口的 IP 端点检查 TCP 连接。
 
 只查到 NS 记录时，工具会标记为 `delegated`。这表示域名有 DNS 托管信息，网页能否打开还要看具体服务。例如，多邻国英语考试中国站使用 `englishtest.duolingo.cn`，不能从另一个根域名的 NS 记录推断考试入口是否可用。
 
@@ -884,7 +903,7 @@ GitHub Actions 能访问某个域名，无法说明大陆网络也能直连。�
 
 [返回首页](../README.md)
 
-复制下方链接即可订阅 1024 × 1024 像素的图标。
+复制下方链接即可订阅图标库。多数图标为 1024 × 1024 像素。
 
 > [{raw}/icons/icons.json]({raw}/icons/icons.json)
 
@@ -908,7 +927,6 @@ GitHub Actions 能访问某个域名，无法说明大陆网络也能直连。�
     example = ['# Quantumult X 远程规则订阅示例', '# proxy 对应本机已有代理策略；直连使用 direct，拦截使用 reject。', '', '[filter_remote]']
     example.append('# 不启用 Business Allow 时，Ads 也不会拦截名单覆盖的域名及其子域。如需单独分流，可取消下一行的注释，沿用各域名的直连或代理策略。')
     example.append(f'# {raw}/Quantumult-X/Business%20Allow.list, tag=Business Allow, update-interval=86400')
-    from block_sources import PRIVACY
     for name in BLOCKS:
         prefix = '# ' if name in PRIVACY else ''
         example.append(f'{prefix}{raw}/Quantumult-X/{name}.list, tag={name}, force-policy=reject, update-interval=86400')

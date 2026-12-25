@@ -16,6 +16,7 @@ from dns_policy import DOT
 from ip_rules import KAKAO_API_HOSTS
 from additions import SHARED_CLOUD_ROOTS
 from service_policy import ENDPOINTS, RETIRED, TENANT_ROOTS
+from review import valid_evidence_url
 from routing_quality import (DIRECT, MAIN, PAIRS, VERIFIED, encode, overlaps, owner_rule,
                              policies, risk, verified_use)
 
@@ -735,13 +736,9 @@ def policy_source_tags():
     it is not evidence that a new ordinary brand subscription is needed.
     """
     root = STATE / 'cache/v2fly/data'
-    seen, queued = set(), list(POLICY_SOURCE_FILES)
+    seen, queued = set(POLICY_SOURCE_FILES), list(POLICY_SOURCE_FILES)
     while queued:
-        tag = queued.pop()
-        if tag in seen:
-            continue
-        seen.add(tag)
-        path = root / tag
+        path = root / queued.pop()
         if not path.is_file():
             continue
         for line in path.read_text('utf-8-sig').splitlines():
@@ -802,9 +799,16 @@ def audit_upstream_groups(upstream, geo, quality, source_dispositions, build=Non
     This is an audit ledger, not an auto-import list. A group can be reviewed and
     deliberately held when the source tag lacks current official host evidence.
     """
-    dispositions = {row['source_tag']: row for row in source_dispositions}
+    dispositions = {}
+    for row in source_dispositions:
+        tag = row['source_tag']
+        if not row.get('source_commit') or row['source_commit'] != geo.get('v2fly_commit'):
+            raise BuildError(f'Upstream review for {tag} does not match the pinned V2Fly commit')
+        if tag in dispositions:
+            raise BuildError(f'Duplicate upstream disposition for {tag}')
+        dispositions[tag] = row
     evidence, catalog_names = _catalog_evidence()
-    coverage = quality.get('groups', {})
+    coverage = quality.get('groups', {}) | quality.get('same_name', {})
     comparisons = geo.get('comparisons', {})
     remote_to_local = {row.get('upstream'): local for local, row in comparisons.items()}
     manifest_names = {row.get('name') for row in (build or {}).get('rules', [])}
@@ -833,6 +837,15 @@ def audit_upstream_groups(upstream, geo, quality, source_dispositions, build=Non
                 shared_matches.append({'kind': KINDS[kind], 'value': value, 'shared_roots': roots})
         local_name = remote_to_local.get(name) or manifest_codes.get(name)
         status = coverage.get(name)
+        if status is None and name in remote_to_local:
+            comparison = comparisons[local_name]
+            total = len(source_records)
+            missing = comparison.get('upstream_only')
+            if (comparison.get('upstream_records') != total or type(missing) is not int
+                    or not 0 <= missing <= total):
+                raise BuildError(f'Invalid GeoSite comparison for {local_name} and {name}')
+            count = total - missing
+            status = {'status': coverage_status(count, total), 'covered': count, 'total': total}
         attrs = (info or {}).get('resolved_attribute_counts', {})
         if not attrs:
             attrs = geo.get('attributes', {}).get(name, {})
@@ -842,15 +855,17 @@ def audit_upstream_groups(upstream, geo, quality, source_dispositions, build=Non
             region = 'mainland-marked'
         elif attrs.get('!cn'):
             region = 'international-marked'
-        elif '-CN' in name or name.endswith('CN'):
-            region = 'mainland-named'
         elif '-!CN' in name:
             region = 'international-named'
+        elif '-CN' in name or name.endswith('CN'):
+            region = 'mainland-named'
         else:
             region = 'unknown'
         provider_label = source_tag in SHARED_SOURCE_TAGS or any(
             token in name for token in ('CLOUD', 'CDN', 'IPFS', 'VERCEL'))
         official = evidence.get(source_tag, [])
+        if not all(map(valid_evidence_url, official)):
+            raise BuildError(f'Invalid upstream evidence for {source_tag}')
         if local_name:
             decision = 'covered-by-local-group'
             reason = '本仓库已有对应的基础分组、品牌分组或别名；保留当前覆盖，继续用差异报告跟踪上游新增。'
@@ -900,7 +915,7 @@ def audit_upstream_groups(upstream, geo, quality, source_dispositions, build=Non
             action = 'hold'
         candidate_decision = decision
         if (decision in {'published-detail', 'published-region-selector', 'published-optional-route'}
-                and status and status.get('status') != 'full'):
+                and (not status or status.get('status') != 'full')):
             decision = 'deferred-coverage-gap'
             reason = ('该分组已有预期映射，但当前订阅未覆盖固定上游的全部可匹配记录；'
                       '先逐条核验缺失记录的品牌、地区、共享云和拦截边界，再决定扩充。')
@@ -915,42 +930,28 @@ def audit_upstream_groups(upstream, geo, quality, source_dispositions, build=Non
             'upstream_version_pinned': bool((info or {}).get('source_commit') and
                                              (info or {}).get('source_url')),
             'source_lines_recorded': bool(source_lines),
-            'matching_scope_compared': status is not None,
+            'matching_scope_compared': bool(status),
             'original_attributes_recorded': info is not None,
             'region_markers_extracted': info is not None,
             'shared_cloud_screen_completed': True,
             'official_use_evidence_recorded': bool(official),
             'publication_disposition_recorded': bool(action),
         }
-        checks_complete = all(review_checks.values())
-        if decision == 'deferred-official-evidence':
-            audit_status = 'official-evidence-pending'
-            review_status = 'incomplete'
-            next_action = 'verify-official-use-region-and-shared-cloud-boundary'
-        elif decision == 'audited-hold':
-            audit_status = 'audited-hold' if checks_complete else 'hold-check-pending'
-            review_status = 'complete' if checks_complete else 'incomplete'
-            next_action = 'monitor-next-pinned-release' if checks_complete else 'complete-missing-review-fields'
-        elif decision == 'deferred-coverage-gap':
-            # The missing coverage is still held from publication, but a
-            # complete source, scope, region, shared-cloud and official-use
-            # audit is a reviewed hold rather than an unfinished review.
-            if checks_complete:
-                audit_status = 'audited-hold'
-                review_status = 'complete'
-                next_action = 'monitor-next-pinned-release'
-            else:
-                audit_status = 'coverage-gap-pending'
-                review_status = 'incomplete'
-                next_action = 'trace-uncovered-records-and-confirm-scope'
-        elif decision == 'source-trace-required':
-            audit_status = 'source-trace-pending'
-            review_status = 'incomplete'
-            next_action = 'trace-source-and-reconcile-mapping'
-        else:
-            audit_status = 'audited'
+        required = review_checks.copy()
+        if evidence_status == 'not-required-for-scope':
+            del required['official_use_evidence_recorded']
+        if all(required.values()):
             review_status = 'complete'
+            audit_status = 'audited-hold' if action == 'hold' else 'audited'
             next_action = 'monitor-next-pinned-release'
+        else:
+            review_status = 'incomplete'
+            audit_status, next_action = {
+                'deferred-official-evidence': ('official-evidence-pending', 'verify-official-use-region-and-shared-cloud-boundary'),
+                'audited-hold': ('hold-check-pending', 'complete-missing-review-fields'),
+                'deferred-coverage-gap': ('coverage-gap-pending', 'trace-uncovered-records-and-confirm-scope'),
+                'source-trace-required': ('source-trace-pending', 'trace-source-and-reconcile-mapping'),
+            }.get(decision, ('review-check-pending', 'complete-missing-review-fields'))
         records.append({
             'group': name,
             'source_tag': source_tag if info else None,
@@ -1222,6 +1223,7 @@ def markdown(data):
     direct = sum(r['right'] in DIRECT for r in data['overlaps'])
     review = data['brand_review']
     p, ip, cn = data['protection'], data['ip'], data['national']
+    inherited_pairs = sum(pair['scope'] == 'inherited' for pair in ip['intersections'])
     groups, totals = data['upstream']['groups'], data['upstream']['counts']
     same = data['upstream']['same_name_counts']
     gaps = data['upstream']['gap_counts']
@@ -1292,7 +1294,8 @@ def markdown(data):
         '`Facebook`、`Meta` 和 `Social Intl` 已移除这两项服务的后缀。'
         '[Google 宣布停用 iGoogle](https://blog.google/company-news/inside-google/company-announcements/spring-cleaning-in-summer/)'
         '和[消费者版 Google+](https://blog.google/technology/safety-security/expediting-changes-google-plus/)。'
-        '两份公告都未说明相应域名的现有用途，`igoogle.com` 和 `googleplus.com` 保留在 `Google`，继续复核。', '',
+        '`igoogle.com` 保持原有范围，继续复核。Google+ 只保留跳转到 Google Workspace 公告的 '
+        '`googleplus.com` 和 `www.googleplus.com` 两个精确入口，其他子域不再随父域归入 `Google`。', '',
         '[GitHub 支持邮件](https://docs.github.com/en/support/learning-about-github-support/about-github-support)使用 `githubsupport.com`，'
         '[iCloud 邮件](https://support.apple.com/en-us/118230)仍支持 `me.com`。', '',
         f"[分类时暂缓](../.ruleset/quality-held.json) {len(data['held'])} 条来源记录。"
@@ -1314,8 +1317,8 @@ def markdown(data):
         f"本次另外补入 {len(cn['reviewed_gaps'])} 段经地域核验且尚未覆盖的地址，详见[补充依据](../.ruleset/registry/china-cidr-additions.json)。"
         '`China` 等于 `China-Native` 与 `Foreign Direct` 的并集。', '',
         f"{len(ip['counts'])} 份订阅含有 IP，共有 {len(ip['intersections'])} 对订阅的地址范围相交。"
-        '每一对都要核对[交叉原因及允许的服务范围](../.ruleset/registry/ip-overlap-policy.json)。下表列出与本土直连相交的订阅。', '',
-        f"其中 {len(ip.get('generated_inheritance', []))} 条品牌、产品、地区或总规则继承关系由构建器自动核准；只有不属于生成继承图的共享地址仍需单独登记。",
+        f"其中 {inherited_pairs} 对按继承关系核准，其余按[登记的用途和服务范围](../.ruleset/registry/ip-overlap-policy.json)核对。", '',
+        '下表列出与 China-Native 网段相交的其他订阅，汇总规则 China 除外。', '',
         '| 另一份订阅 | IPv4 交集 | IPv6 交集 | 示例 |', '| :--- | ---: | ---: | :--- |',
     ]
     for pair in ip['intersections']:
@@ -1329,10 +1332,12 @@ def markdown(data):
         '## 上游分组还有哪些缺口', '',
         f"Loyalsoldier `{data['loyalsoldier']}` 中有 {len(groups)} 个分组在本仓库没有同名订阅或兼容映射。"
         '将每组规则与所有客户端订阅的并集比较，得到下表。', '',
-        f"固定版本共枚举 {data['upstream']['review']['groups_enumerated']:,} 个上游分组；"
-        f"其中 {data['upstream']['review']['groups_reviewed']:,} 个已完成当前处置核对，{data['upstream']['review']['groups_with_disposition']:,} 个均有处置记录。"
-        f"目前 {data['upstream']['review']['publication_holds']:,} 个暂缓发布，其中 {data['upstream']['review']['official_evidence_not_recorded_for_holds']:,} 个尚未在台账登记可核验的官方用途证据；"
-        f"另有 {data['upstream']['review']['review_status_counts'].get('incomplete', 0):,} 个来源、用途或边界仍待核实。"
+        f"本次核对了 {data['upstream']['review']['groups_enumerated']:,} 个上游分组，每组都记录了处理决定。"
+        f"其中 {data['upstream']['review']['groups_reviewed']:,} 个分组的复核资料齐全，"
+        f"{data['upstream']['review']['review_status_counts'].get('incomplete', 0):,} 个仍需补充来源、匹配范围或官方用途等证据。"
+        '现有订阅即使覆盖了全部上游规则，也不能据此确认这些地址的官方用途。', '',
+        f"另按发布决定统计，{data['upstream']['review']['publication_holds']:,} 个分组暂缓发布，"
+        f"其中 {data['upstream']['review']['official_evidence_not_recorded_for_holds']:,} 个尚未登记官方用途证据。"
         '[查看上游分组逐项台账](../.ruleset/registry/upstream-group-review.json)。', '',
         '| 覆盖情况 | 分组数 |', '| :--- | ---: |',
         *(f'| {label} | {totals.get(key, 0)} |' for key, label in
@@ -1353,6 +1358,9 @@ def markdown(data):
           if priority else []),
         '同名分组的待查记录、正常业务主机、服务入口和补充网段的变动见[发布对比](../.ruleset/publication-changes.json)。'
         '对比范围包括订阅归属、匹配方式和资料链接。网站内容是否仍然有效，需要另行核实。', '',
+        '[PayPal Developer](https://developer.paypal.com/community/videos/watch/?videoId=GWqy2R-0sbY) '
+        '列出的收款技术支持入口为 `www.paypal-support.com`。`PayPal` 和 `Payments Intl` 只匹配该主机，'
+        '不包含 `paypal-support.com` 裸域及其他子域。', '',
         '`PayPal CN` 收录中国区入口，`paypalbeacon.com` 归入 `Telemetry` 和 `Privacy`。'
         '[Braintree 两个支付接口](https://developer.paypal.com/braintree/graphql/guides/making_api_calls/)'
         '按完整主机名收录在 `Braintree`、`PayPal` 和 `Payments Intl`。', '',

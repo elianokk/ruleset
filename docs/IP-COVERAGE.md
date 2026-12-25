@@ -12,7 +12,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Google](../sing-box/Google.json) | 819 | 304 | 103 | 407 | 397 |
+| [Google](../sing-box/Google.json) | 820 | 304 | 103 | 407 | 397 |
 | [Apple](../sing-box/Apple.json) | 1,430 | 30 | 7 | 37 | 10 |
 | [Amazon](../sing-box/Amazon.json) | 241 | 1 | 1 | 2 | 2 |
 | [Microsoft](../sing-box/Microsoft.json) | 644 | 132 | 58 | 190 | 151 |
@@ -72,7 +72,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [BMW](../sing-box/BMW.json) | 147 | 0 | 0 | 0 | 0 |
 | [Volvo](../sing-box/Volvo.json) | 114 | 0 | 0 | 0 | 0 |
 | [Bridgestone](../sing-box/Bridgestone.json) | 57 | 0 | 0 | 0 | 0 |
-| [Vercel](../sing-box/Vercel.json) | 10 | 0 | 0 | 0 | 0 |
+| [Vercel](../sing-box/Vercel.json) | 12 | 0 | 0 | 0 | 0 |
 | [Zendesk](../sing-box/Zendesk.json) | 7 | 0 | 0 | 0 | 0 |
 | [Disney](../sing-box/Disney.json) | 221 | 0 | 0 | 0 | 0 |
 | [McDonalds](../sing-box/McDonalds.json) | 43 | 0 | 0 | 0 | 0 |
@@ -95,8 +95,8 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Developer](../sing-box/Developer.json) | 692 | 104 | 1 | 105 | 74 |
-| [E-commerce](../sing-box/E-commerce.json) | 1,304 | 0 | 0 | 0 | 0 |
+| [Developer](../sing-box/Developer.json) | 694 | 104 | 1 | 105 | 74 |
+| [E-commerce](../sing-box/E-commerce.json) | 1,308 | 0 | 0 | 0 | 0 |
 | [Academic](../sing-box/Academic.json) | 482 | 0 | 0 | 0 | 0 |
 | [Cloud Storage](../sing-box/Cloud%20Storage.json) | 59 | 0 | 0 | 0 | 0 |
 | [Communication](../sing-box/Communication.json) | 186 | 98 | 21 | 119 | 116 |
@@ -127,8 +127,8 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Business Allow](../sing-box/Business%20Allow.json) | 28 | 0 | 0 | 0 | 0 |
-| [pcdn](../sing-box/pcdn.json) | 186 | 0 | 0 | 0 | 0 |
-| [Ads](../sing-box/Ads.json) | 4,493 | 0 | 0 | 0 | 0 |
+| [pcdn](../sing-box/pcdn.json) | 182 | 0 | 0 | 0 | 0 |
+| [Ads](../sing-box/Ads.json) | 4,495 | 0 | 0 | 0 | 0 |
 | [Trackers](../sing-box/Trackers.json) | 1,362 | 0 | 0 | 0 | 0 |
 | [Analytics](../sing-box/Analytics.json) | 55 | 0 | 0 | 0 | 0 |
 | [Telemetry](../sing-box/Telemetry.json) | 245 | 0 | 0 | 0 | 0 |
@@ -141,9 +141,9 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [China](../sing-box/China.json) | 48,608 | 4,192 | 1,308 | 5,500 | 5,432 |
-| [China-Native](../sing-box/China-Native.json) | 48,133 | 4,186 | 1,308 | 5,494 | 5,432 |
-| [Foreign Direct](../sing-box/Foreign%20Direct.json) | 477 | 6 | 0 | 6 | 6 |
+| [China](../sing-box/China.json) | 48,611 | 4,192 | 1,308 | 5,500 | 5,432 |
+| [China-Native](../sing-box/China-Native.json) | 48,135 | 4,186 | 1,308 | 5,494 | 5,432 |
+| [Foreign Direct](../sing-box/Foreign%20Direct.json) | 478 | 6 | 0 | 6 | 6 |
 
 ## 网络服务与 DNS（6/8 含 IP）
 

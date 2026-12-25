@@ -211,4 +211,5 @@ def collect(source, mapping):
             if r.value.startswith(('pixel.', 'track.', 'tracking.', 'tracker.', 'beacon.', 'beacons.')):
                 groups['Trackers'].add(item)
     stats = add_agh(groups, (STATE/'cache/agh-rules-cn/rules.txt').read_text('utf-8-sig'))
+    shared_exclusions.sort(key=lambda row: (row['source'], row['line']))
     return groups, stats, shared_exclusions

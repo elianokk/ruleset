@@ -1,6 +1,11 @@
 from __future__ import annotations
-import argparse, datetime as dt, hashlib, ipaddress, json, os, re, shutil, socket, subprocess, sys, tempfile, time, urllib.request
+import argparse, datetime as dt, hashlib, ipaddress, json, os, re, subprocess, sys, tempfile, time, urllib.request
+from functools import partial
+from http.client import HTTPException, IncompleteRead
+from urllib.error import HTTPError
 from pathlib import Path
+from typing import Iterable
+from uuid import uuid4
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE = ROOT / '.ruleset'
@@ -9,6 +14,8 @@ CANON = STATE / 'canonical'
 MANIFEST = STATE / 'manifest.json'
 SOURCE_URL = 'https://static-file-global.353355.xyz/rules/cn-additional-list.txt'
 FORMAT_VERSION = 'ruleset-domain-build-v4'
+MIHOMO_VERSION = 'mihomo-v1.19.34'
+SING_BOX_VERSION = 'sing-box-v1.14.8'
 CLIENTS = {
     'Mihomo': '.mrs', 'Stash': '.mrs', 'Surge': '.list', 'Loon': '.lsr',
     'Quantumult-X': '.list', 'Egern': '.yaml', 'Shadowrocket': '.list',
@@ -43,43 +50,51 @@ DOMAIN_RE = re.compile(r'(?=.{1,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)
 
 class BuildError(RuntimeError): pass
 
+
+def valid_revision(commit: object) -> bool:
+    return isinstance(commit, str) and re.fullmatch(r'[0-9a-f]{40}', commit) is not None
+
+
+def valid_sha256(value: object) -> bool:
+    return isinstance(value, str) and re.fullmatch(r'[0-9a-f]{64}', value) is not None
+
+
 def safe_name(name: str) -> str:
     return re.sub(r'[<>:"/\\|?*]', '-', name).strip().rstrip('.')
 
-def write_if_changed(path: Path, data: bytes) -> bool:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    if path.exists() and path.read_bytes() == data:
-        return False
-    tmp = path.with_suffix(path.suffix + '.tmp')
-    tmp.write_bytes(data)
-    # Windows scanners and sync clients can briefly deny replacement of a
-    # generated file. Retry only those transient sharing/permission errors;
-    # persistent failures still abort the build with the original exception.
-    retry_delays = (0.1, 0.25, 0.5, 1.0, 2.0, 4.0)
-    for delay in retry_delays:
+
+def _retry_file_lock(operation, *args):
+    # A Windows read via Python's file object can report EACCES without winerror.
+    for delay in (0.05, 0.1, 0.25, 0.5, 1.0, 2.0, 4.0):
         try:
-            os.replace(tmp, path)
-            break
+            return operation(*args)
         except PermissionError as exc:
-            if os.name != 'nt' or getattr(exc, 'winerror', None) not in {5, 32}:
+            if os.name != 'nt' or getattr(exc, 'winerror', None) not in {None, 5, 32}:
                 raise
             time.sleep(delay)
-    else:
-        try:
-            os.replace(tmp, path)
-        except PermissionError as exc:
-            if os.name != 'nt' or getattr(exc, 'winerror', None) not in {5, 32}:
-                raise
-            # Some Windows indexers or sync clients deny delete/replace while
-            # still allowing a normal write to the existing destination. The
-            # atomic path remains preferred; this is the bounded final fallback
-            # after all transient replacement retries have been exhausted.
-            with path.open('wb') as stream:
-                stream.write(data)
-                stream.flush()
-                os.fsync(stream.fileno())
-            tmp.unlink(missing_ok=True)
-    return True
+    return operation(*args)
+
+
+def write_if_changed(path: Path, data: bytes) -> bool:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        if _retry_file_lock(path.read_bytes) == data:
+            return False
+    except FileNotFoundError:
+        pass
+    # Each writer owns its staging file. Never truncate a working artifact
+    # when Windows keeps the destination open past the retry deadline.
+    pending = path.with_name(f'.{uuid4().hex}.tmp')
+    stream = pending.open('xb')  # Use the normal output permissions and process umask.
+    try:
+        with stream:
+            stream.write(data)
+        if os.name != 'nt' and path.exists():
+            pending.chmod(path.stat().st_mode & 0o777)
+        _retry_file_lock(os.replace, pending, path)
+        return True
+    finally:
+        pending.unlink(missing_ok=True)
 
 
 def inventory_fingerprint(rows) -> str:
@@ -116,6 +131,20 @@ def binary_sha256(path: Path | None) -> str | None:
         return None
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
+
+def binary_matches(path, proof, digest, compiler_sha):
+    """A cached artifact is usable only for these inputs and this exact compiler."""
+    return (isinstance(proof, dict) and proof.get('input') == digest
+            and valid_sha256(compiler_sha)
+            and proof.get('compiler_sha256') == compiler_sha
+            and bool(proof.get('output_sha256')) and proof['output_sha256'] == binary_sha256(path))
+
+
+def digest_ip_mrs(ordered_cidrs):
+    payload = {'format': FORMAT_VERSION, 'compiler': MIHOMO_VERSION, 'ip_cidr': ordered_cidrs}
+    return hashlib.sha256(json.dumps(payload, separators=(',', ':'), sort_keys=True).encode()).hexdigest()
+
+
 def valid_host(name, domain):
     # HAP service discovery uses a DNS-SD service name, not an Internet hostname.
     return (name in {'HomeKit', 'Apple'} and domain == '_hap._tcp.local') or bool(RULE_DOMAIN_RE.fullmatch(domain))
@@ -135,19 +164,31 @@ def sort_cidrs_ipv4_first(values):
     )]
 
 
-def parse_canonical(path: Path) -> tuple[set[str], set[str]]:
-    exact, suffix = set(), set()
-    for n, raw in enumerate(path.read_text('utf-8-sig').splitlines(), 1):
+def parse_canonical_lines(lines: Iterable[str], *, source: Path | None = None,
+                          shorthand=True) -> set[tuple[str, str]]:
+    """Keep exact/suffix scope. A malformed baseline must never shrink silently."""
+    name = source.name.removesuffix('.canonical.txt') if source else ''
+    facts = set()
+    for number, raw in enumerate(lines, 1):
         line = raw.strip()
-        if not line or line.startswith('#'): continue
-        bits = line.split(',', 1)
-        if len(bits) != 2 or bits[0] not in {'DOMAIN', 'DOMAIN-SUFFIX'}:
-            raise BuildError(f'{path}:{n}: invalid canonical rule: {raw!r}')
-        domain = bits[1].strip().lower().rstrip('.')
-        if not valid_host(path.name.removesuffix('.canonical.txt'), domain):
-            raise BuildError(f'{path}:{n}: invalid domain: {domain!r}')
-        (exact if bits[0] == 'DOMAIN' else suffix).add(domain)
-    return exact, suffix
+        if not line or line.startswith('#'):
+            continue
+        rule, sep, value = line.partition(',')
+        if shorthand and not sep:
+            rule = 'DOMAIN-SUFFIX' if line.startswith('+.') else 'DOMAIN'
+            value = line.removeprefix('+.')
+        if rule not in {'DOMAIN', 'DOMAIN-SUFFIX'}:
+            raise BuildError(f'{source or "canonical"}:{number}: invalid canonical rule: {raw!r}')
+        value = value.strip().lower().rstrip('.')
+        if not valid_host(name, value):
+            raise BuildError(f'{source or "canonical"}:{number}: invalid domain: {value!r}')
+        facts.add(('exact' if rule == 'DOMAIN' else 'suffix', value))
+    return facts
+
+
+def parse_canonical(path: Path) -> tuple[set[str], set[str]]:
+    facts = parse_canonical_lines(path.read_text('utf-8-sig').splitlines(), source=path, shorthand=False)
+    return {v for k, v in facts if k == 'exact'}, {v for k, v in facts if k == 'suffix'}
 
 def parse_source_text(text: str, *, min_domains: int = 10000) -> tuple[set[str], dict]:
     exact, invalid = set(), []
@@ -180,8 +221,22 @@ def parse_source_text(text: str, *, min_domains: int = 10000) -> tuple[set[str],
         raise BuildError(f'source count {len(exact)} is far below declared total {declared}')
     return exact, {'declared_lines': declared, 'valid_unique_domains': len(exact), 'invalid_lines': len(invalid), 'updated': updated, 'invalid_preview': invalid[:20]}
 
+def read_source_snapshot(url=None):
+    path = CACHE / 'cn-additional-list.txt'
+    raw = path.read_bytes()
+    metadata = json.loads((CACHE / 'cn-additional-source.json').read_bytes())
+    if not metadata.get('url') or (url is not None and metadata['url'] != url):
+        raise BuildError(f'{path}: source URL mismatch')
+    # Git can check out a text file with CRLF on Windows.
+    digest = metadata.get('sha256')
+    if digest != hashlib.sha256(raw).hexdigest() and digest != hashlib.sha256(raw.replace(b'\r\n', b'\n')).hexdigest():
+        raise BuildError(f'{path}: snapshot sha256 mismatch')
+    domains, stats = parse_source_text(raw.decode('utf-8-sig'))
+    return domains, metadata | stats
+
+
 def snapshot_domains():
-    return parse_source_text((CACHE / 'cn-additional-list.txt').read_text('utf-8-sig'))[0]
+    return read_source_snapshot()[0]
 
 
 def retired_domains(managed, protected):
@@ -202,47 +257,56 @@ def retired_domains(managed, protected):
     return retired - managed - protected
 
 
+def check_content_length(data: bytes, length: str | None) -> None:
+    if length is not None:
+        missing = int(length) - len(data)
+        if missing > 0:
+            raise IncompleteRead(data, missing)
+
+
 def fetch_source(url: str) -> tuple[set[str], dict, str]:
     CACHE.mkdir(parents=True, exist_ok=True)
     snapshot = CACHE / 'cn-additional-list.txt'
     metadata_path = CACHE / 'cn-additional-source.json'
-    failure = None
+    saved = read_source_snapshot() if snapshot.exists() else None
+    req = urllib.request.Request(url, headers={'User-Agent': 'ruleset-actions/1.0', 'Accept': 'text/plain'})
     for attempt in range(3):
         try:
-            req = urllib.request.Request(url, headers={'User-Agent': 'ruleset-actions/1.0', 'Accept': 'text/plain'})
             with urllib.request.urlopen(req, timeout=45) as resp:
                 raw = resp.read(15_000_001)
-                if len(raw) > 15_000_000: raise BuildError('source exceeds 15 MB safety limit')
-            text = raw.decode('utf-8-sig')
-            domains, stats = parse_source_text(text)
-            if snapshot.exists():
-                previous, _ = parse_source_text(snapshot.read_text('utf-8-sig'))
-                if len(domains) < len(previous) * 0.90:
-                    raise BuildError('source count dropped more than 10%; keep the last successful snapshot')
-                retained_path = CACHE / 'cn-additional-retained.json'
-                retained = json.loads(retained_path.read_text('utf-8')) if retained_path.exists() else {}
-                for value in previous - domains:
-                    retained.setdefault(value, {'first_removed_at': dt.datetime.now(dt.timezone.utc).date().isoformat(), 'reason': 'source_removed_not_dead'})
-                for value in domains: retained.pop(value, None)
-                write_if_changed(retained_path, (json.dumps(retained, ensure_ascii=False, indent=2)+'\n').encode())
-            digest = hashlib.sha256(raw).hexdigest()
-            stats.update({'url': url, 'sha256': digest, 'fetched_at': dt.datetime.now(dt.timezone.utc).isoformat(), 'mode': 'fresh'})
-            write_if_changed(snapshot, raw)
-            write_if_changed(metadata_path, (json.dumps(stats, ensure_ascii=False, indent=2) + '\n').encode())
-            return domains, stats, 'fresh'
-        except Exception as exc:
-            failure = str(exc)
-            if attempt < 2: time.sleep(2 ** attempt)
-    if snapshot.exists():
-        raw = snapshot.read_bytes()
-        try:
+                length = getattr(resp, 'headers', {}).get('Content-Length')
+            if len(raw) > 15_000_000:
+                raise BuildError('source exceeds 15 MB safety limit')
+            check_content_length(raw, length)
             domains, stats = parse_source_text(raw.decode('utf-8-sig'))
-            old = json.loads(metadata_path.read_text('utf-8')) if metadata_path.exists() else {}
-            old.update({'url': url, 'fallback_reason': failure, 'mode': 'cached'})
-            return domains, old | stats, 'cached'
-        except Exception as exc:
-            raise BuildError(f'network fetch failed ({failure}) and saved snapshot is invalid ({exc})') from exc
-    raise BuildError(f'cannot fetch source and no successful snapshot exists: {failure}')
+            if saved and len(domains) < len(saved[0]) * 0.90:
+                raise BuildError('source count dropped more than 10%; keep the last successful snapshot')
+            break
+        except (OSError, HTTPException, ValueError, BuildError) as exc:
+            if isinstance(exc, HTTPError):
+                exc.close()
+            if attempt < 2:
+                time.sleep(2 ** attempt)
+                continue
+            if not saved or saved[1]['url'] != url:
+                raise BuildError(f'cannot fetch source and no matching snapshot exists: {exc}') from exc
+            return saved[0], saved[1] | {'fallback_reason': str(exc), 'mode': 'cached'}, 'cached'
+
+    # Local I/O failures must stop the build, even if older files are readable.
+    now = dt.datetime.now(dt.timezone.utc)
+    if saved:
+        retained_path = CACHE / 'cn-additional-retained.json'
+        retained = json.loads(retained_path.read_bytes()) if retained_path.exists() else {}
+        for value in sorted(saved[0] - domains):
+            retained.setdefault(value, {'first_removed_at': now.date().isoformat(), 'reason': 'source_removed_not_dead'})
+        for value in domains:
+            retained.pop(value, None)
+        write_if_changed(retained_path, (json.dumps(retained, ensure_ascii=False, indent=2) + '\n').encode())
+    stats.update(url=url, sha256=hashlib.sha256(raw).hexdigest(), fetched_at=now.isoformat(), mode='fresh')
+    write_if_changed(snapshot, raw)
+    write_if_changed(metadata_path, (json.dumps(stats, ensure_ascii=False, indent=2) + '\n').encode())
+    return domains, stats, 'fresh'
+
 
 def is_domain_overlap(candidate: str, kind: str, domain: str) -> bool:
     if candidate == domain: return True
@@ -317,14 +381,9 @@ def compile_mrs(mihomo: Path, name: str, exact: list[str], suffix: list[str], ta
             if line.startswith('+.'): got_suffix.add(line[2:])
             elif line.startswith('.'): got_suffix.add(line[1:])
             elif line: got_exact.add(line)
-        got_exact = {d for d in got_exact if not any(d == s or d.endswith('.' + s) for s in got_suffix)}
-        # Mihomo stores a suffix match once. An exact host already covered by
-        # that suffix is semantically redundant in MRS and is omitted by the
-        # decompiler; compare the effective input set instead of requiring a
-        # duplicate binary entry that the format will not preserve.
-        expected_exact = {d for d in exact
-                          if not any(d == s or d.endswith('.' + s) for s in suffix)}
-        if (got_exact, got_suffix) != (expected_exact, set(suffix)):
+        # Exact hosts duplicated by a suffix can disappear on round-trip.
+        # Keep every declared suffix, including explicitly preserved children.
+        if got_suffix != set(suffix) or compact(got_exact, got_suffix)[0] != compact(set(exact), got_suffix)[0]:
             raise BuildError(f'Mihomo MRS round-trip mismatch for {name}')
         write_if_changed(target, out.read_bytes())
 
@@ -334,7 +393,7 @@ def canonical_cidr_set(values):
             for network in ipaddress.collapse_addresses(n for n in networks if n.version == version)}
 
 
-def compile_ip_mrs(mihomo: Path, name: str, cidrs: list[str], target: Path, roundtrip=True) -> None:
+def compile_ip_mrs(mihomo: Path, name: str, cidrs: list[str], target: Path, roundtrip=True, *, exact_cidrs=False) -> None:
     with tempfile.TemporaryDirectory(prefix='ruleset-mrs-ip-') as td:
         td = Path(td); src = td / 'input.txt'; decoded = td / 'roundtrip.txt'; out = td / 'result.mrs'
         src.write_text('\n'.join(cidrs) + '\n', encoding='utf-8')
@@ -342,7 +401,8 @@ def compile_ip_mrs(mihomo: Path, name: str, cidrs: list[str], target: Path, roun
         if roundtrip:
             run([mihomo, 'convert-ruleset', 'ipcidr', 'mrs', out, decoded])
             got = {ipaddress.ip_network(line.strip(), strict=True).with_prefixlen for line in decoded.read_text('utf-8').splitlines() if line.strip()}
-            if canonical_cidr_set(got) != canonical_cidr_set(cidrs): raise BuildError(f'Mihomo IP MRS round-trip mismatch for {name}')
+            if got != set(cidrs) and (exact_cidrs or canonical_cidr_set(got) != canonical_cidr_set(cidrs)):
+                raise BuildError(f'Mihomo IP MRS round-trip mismatch for {name}')
         write_if_changed(target, out.read_bytes())
 
 def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], target: Path, extra=None, roundtrip=True) -> None:
@@ -363,14 +423,8 @@ def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], t
             found = decompiled_values(obj, key)
             matches = (canonical_cidr_set(found) == canonical_cidr_set(values)) if key == 'ip_cidr' else found == set(values)
             if not matches: raise BuildError(f'sing-box SRS {key} round-trip mismatch for {name}')
-        got_exact, got_suffix = set(), set()
-        for rule in obj.get('rules', []):
-            ex = rule.get('domain', []) or []
-            su = rule.get('domain_suffix', []) or []
-            if isinstance(ex, str): ex = [ex]
-            if isinstance(su, str): su = [su]
-            got_exact.update(ex)
-            got_suffix.update(str(x).lstrip('.') for x in su)
+        got_exact = decompiled_values(obj, 'domain')
+        got_suffix = {host.lstrip('.') for host in decompiled_values(obj, 'domain_suffix')}
         # sing-box may compact a redundant exact host or child suffix that is
         # already covered by a broader suffix. Compare the effective compacted
         # domain set so a complete source list such as PCDN can retain every
@@ -508,12 +562,7 @@ def main() -> int:
     args = ap.parse_args()
     try:
         if args.offline:
-            snapshot = CACHE / 'cn-additional-list.txt'
-            if not snapshot.exists(): raise BuildError('--offline requested but no source snapshot is saved')
-            source_domains, source_stats = parse_source_text(snapshot.read_text('utf-8-sig'))
-            metadata_path = CACHE / 'cn-additional-source.json'
-            if metadata_path.exists():
-                source_stats = json.loads(metadata_path.read_text('utf-8')) | source_stats
+            source_domains, source_stats = read_source_snapshot(args.source_url)
             mode = 'cached'
         else:
             source_domains, source_stats, mode = fetch_source(args.source_url)
@@ -660,6 +709,29 @@ def main() -> int:
         if not args.skip_compile and (mihomo is None or singbox is None or not mihomo.is_file() or not singbox.is_file()):
             raise BuildError('publishing build needs valid --mihomo and --sing-box compiler paths')
         compiler_sha256 = {'mihomo': binary_sha256(mihomo), 'sing-box': binary_sha256(singbox)}
+
+        def save_binary(client, name, target, digest, compile_rule):
+            if args.skip_compile:
+                return
+            key = f'{name}:{client}'
+            compiler = 'sing-box' if client == 'sing-box' else 'mihomo'
+            sha = compiler_sha256[compiler]
+            if client == 'Stash':
+                # Always copy the verified Mihomo result, including on cache hits.
+                source = ROOT / 'Mihomo' / target.name
+                if not source.is_file():
+                    raise BuildError(f'Mihomo compiler output missing for {name}')
+                content = source.read_bytes()
+                write_if_changed(target, content)
+                output_sha = hashlib.sha256(content).hexdigest()
+            elif binary_matches(target, hash_state.get(key), digest, sha):
+                return
+            else:
+                compile_rule(target=target, roundtrip=not args.no_roundtrip)
+                compiled_count[target.suffix[1:]] += 1
+                output_sha = binary_sha256(target)
+            hash_state[key] = {'input': digest, 'compiler_sha256': sha, 'output_sha256': output_sha}
+
         from service_policy import NORMAL_SERVICES
         international_hosts = {r['host'] for r in NORMAL_SERVICES if r.get('international')}
         for row in rows:
@@ -692,60 +764,20 @@ def main() -> int:
             for client, ext in CLIENTS.items():
                 target = ROOT / client / (safe + ext)
                 if client in {'Mihomo', 'Stash'}:
-                    compiler_version = 'mihomo-v1.19.34'
-                    digest = digest_rules(set(ex), set(su), compiler_version)
-                    saved = hash_state.get(f'{outname}:{client}')
-                    cached = (isinstance(saved, dict) and saved.get('input') == digest
-                              and saved.get('compiler_sha256') == compiler_sha256['mihomo'] and target.exists()
-                              and saved.get('output_sha256') == hashlib.sha256(target.read_bytes()).hexdigest())
-                    if args.skip_compile:
-                        continue
-                    if client == 'Stash':
-                        src_mrs = ROOT / 'Mihomo' / (safe + '.mrs')
-                        if not src_mrs.exists(): raise BuildError(f'Mihomo compiler output missing for {outname}')
-                        write_if_changed(target, src_mrs.read_bytes())
-                    elif not cached or not target.exists():
-                        compile_mrs(mihomo, outname, ex, su, target, roundtrip=not args.no_roundtrip)
-                        compiled_count['mrs'] += 1
-                    hash_state[f'{outname}:{client}'] = {'input': digest, 'compiler_sha256': compiler_sha256['mihomo'],
-                                                        'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
+                    digest = digest_rules(set(ex), set(su), MIHOMO_VERSION)
+                    save_binary(client, outname, target, digest, partial(compile_mrs, mihomo, outname, ex, su))
                     if ip_cidrs:
-                        ip_name = safe + '-IP'
-                        ip_target = ROOT / client / (ip_name + '.mrs')
-                        ip_digest = hashlib.sha256(json.dumps({'format': FORMAT_VERSION, 'compiler': compiler_version, 'ip_cidr': ip_cidrs}, separators=(',', ':'), sort_keys=True).encode()).hexdigest()
-                        ip_saved = hash_state.get(f'{outname}-IP:{client}')
-                        ip_cached = (isinstance(ip_saved, dict) and ip_saved.get('input') == ip_digest
-                                     and ip_saved.get('compiler_sha256') == compiler_sha256['mihomo'] and ip_target.exists()
-                                     and ip_saved.get('output_sha256') == hashlib.sha256(ip_target.read_bytes()).hexdigest())
-                        if args.skip_compile:
-                            continue
-                        if client == 'Stash':
-                            source_ip = ROOT / 'Mihomo' / (ip_name + '.mrs')
-                            if not source_ip.is_file(): raise BuildError(f'Mihomo compiler output missing for {outname} IP rules')
-                            write_if_changed(ip_target, source_ip.read_bytes())
-                        elif not ip_cached:
-                            compile_ip_mrs(mihomo, outname + '-IP', ip_cidrs, ip_target, roundtrip=not args.no_roundtrip)
-                            compiled_count['mrs'] += 1
-                        hash_state[f'{outname}-IP:{client}'] = {'input': ip_digest, 'compiler_sha256': compiler_sha256['mihomo'],
-                                                              'output_sha256': hashlib.sha256(ip_target.read_bytes()).hexdigest()}
+                        ip_target = target.with_name(safe + '-IP.mrs')
+                        save_binary(client, outname + '-IP', ip_target, digest_ip_mrs(ip_cidrs),
+                                    partial(compile_ip_mrs, mihomo, outname + '-IP', ip_cidrs))
                 elif client == 'sing-box':
                     source_extra = dict(extra or {})
                     if ip_cidrs: source_extra['ip_cidr'] = ip_cidrs
                     source_json = {'version': 2, 'rules': [{**({'domain': ex} if ex else {}), **({'domain_suffix': su} if su else {}), **source_extra}]}
                     write_if_changed(ROOT / client / (safe + '.json'), (json.dumps(source_json, ensure_ascii=False, indent=2) + '\n').encode())
-                    compiler_version = 'sing-box-v1.14.8'
-                    digest = digest_rules(set(ex), set(su), compiler_version, source_extra)
-                    saved = hash_state.get(f'{outname}:{client}')
-                    cached = (isinstance(saved, dict) and saved.get('input') == digest
-                              and saved.get('compiler_sha256') == compiler_sha256['sing-box'] and target.exists()
-                              and saved.get('output_sha256') == hashlib.sha256(target.read_bytes()).hexdigest())
-                    if args.skip_compile:
-                        continue
-                    if not cached or not target.exists():
-                        compile_srs(singbox, outname, ex, su, target, source_extra, roundtrip=not args.no_roundtrip)
-                        compiled_count['srs'] += 1
-                    hash_state[f'{outname}:{client}'] = {'input': digest, 'compiler_sha256': compiler_sha256['sing-box'],
-                                                        'output_sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
+                    digest = digest_rules(set(ex), set(su), SING_BOX_VERSION, source_extra)
+                    save_binary(client, outname, target, digest,
+                                partial(compile_srs, singbox, outname, ex, su, extra=source_extra))
                 else:
                     write_if_changed(target, render_for_client(client, ex, su, policy, ip_cidrs, ip_no_resolve=name not in {'China', 'China-Native'}, domain_policies=row.get('qx_domain_policies'), ip_policies=row.get('qx_ip_policies')))
             artifacts = {client: [safe + ext] for client, ext in CLIENTS.items()}

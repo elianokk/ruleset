@@ -1,18 +1,19 @@
 from __future__ import annotations
 
+from collections import Counter
 import datetime as dt
 from email.utils import parsedate_to_datetime
 import hashlib
 import ipaddress
 import json
+import math
 import os
 import re
 import time
 import urllib.error
 import urllib.request
-from pathlib import Path
 
-from build import CACHE, STATE, BuildError, write_if_changed
+from build import CACHE, BuildError, valid_revision, valid_sha256, write_if_changed
 from network_sources import parse_lan
 
 API_URL = 'https://api.github.com/repos/Loyalsoldier/geoip/commits/release'
@@ -45,22 +46,25 @@ def fetch(url: str, *, limit: int) -> bytes:
                 raise BuildError(f'IP source exceeds {limit} byte safety limit')
             return data
         except urllib.error.HTTPError as exc:
-            retryable = exc.code in HTTP_RETRYABLE_STATUS
-            if not retryable or attempt + 1 >= HTTP_ATTEMPTS:
-                raise
-            time.sleep(_retry_delay(exc, attempt))
-        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            with exc:
+                if exc.code not in HTTP_RETRYABLE_STATUS or attempt + 1 >= HTTP_ATTEMPTS:
+                    raise
+                delay = _retry_delay(exc, attempt)
+        except OSError as exc:
             if attempt + 1 >= HTTP_ATTEMPTS:
                 raise
-            time.sleep(_retry_delay(exc, attempt))
+            delay = _retry_delay(exc, attempt)
+        time.sleep(delay)
     raise BuildError(f'unable to fetch IP source: {url}')
 
 
 def _retry_delay(error, attempt: int) -> float:
-    retry_after = getattr(getattr(error, 'headers', None), 'get', lambda *_: None)('Retry-After')
+    retry_after = (getattr(error, 'headers', None) or {}).get('Retry-After')
     if retry_after:
         try:
-            return min(max(float(retry_after), 0.0), HTTP_RETRY_AFTER_CAP)
+            seconds = float(retry_after)
+            if math.isfinite(seconds):
+                return min(max(seconds, 0.0), HTTP_RETRY_AFTER_CAP)
         except (TypeError, ValueError):
             try:
                 target = parsedate_to_datetime(retry_after)
@@ -167,28 +171,46 @@ def parse_cidrs(text: str, *, min_networks: int = MIN_NETWORKS) -> tuple[list[st
     return [n.with_prefixlen for n in ordered], stats
 
 
+def _check_snapshot_age(info, label):
+    try:
+        fetched_at = dt.datetime.fromisoformat(info.get('fetched_at_utc'))
+        age = dt.datetime.now(dt.timezone.utc) - fetched_at
+    except (TypeError, ValueError) as exc:
+        raise BuildError(f'{label} has an invalid fetch timestamp') from exc
+    if age < dt.timedelta(0):
+        raise BuildError(f'{label} has a future fetch timestamp')
+    if age > dt.timedelta(days=14):
+        raise BuildError(f'{label} too old for publishing: {age}')
+
+
+def _verified_china_snapshot(prior):
+    values, stats = parse_cidrs(SNAPSHOT.read_text('utf-8-sig'))
+    commit = prior.get('commit')
+    if (prior.get('sha256') != stats['sha256'] or not valid_revision(commit)
+            or prior.get('source_url') != RAW_URL.format(commit=commit)):
+        raise BuildError('China CIDR snapshot does not match its pinned metadata')
+    return values, prior | stats | {'mode': 'cached'}
+
+
 def load_china_cidrs(*, offline: bool = False) -> tuple[list[str], dict]:
     CACHE.mkdir(parents=True, exist_ok=True)
     prior = json.loads(METADATA.read_text('utf-8')) if METADATA.exists() else {}
     if offline:
         if not SNAPSHOT.is_file():
             raise BuildError('--offline requested but no successful China CIDR snapshot exists')
-        values, stats = parse_cidrs(SNAPSHOT.read_text('utf-8-sig'))
-        if (prior.get('sha256') != stats['sha256'] or not re.fullmatch(r'[0-9a-f]{40}', prior.get('commit', ''))
-                or prior.get('source_url') != RAW_URL.format(commit=prior['commit'])):
-            raise BuildError('China CIDR snapshot does not match its pinned metadata')
-        return values, prior | stats | {'mode': 'cached'}
+        return _verified_china_snapshot(prior)
 
     failure = None
-    for attempt in range(3):
+    for attempt in range(HTTP_ATTEMPTS):
         try:
             revision = json.loads(fetch(API_URL, limit=2_000_000))
             commit = revision.get('sha', '')
-            if not re.fullmatch(r'[0-9a-f]{40}', commit):
+            if not valid_revision(commit):
                 raise BuildError('Loyalsoldier geoip API returned an invalid commit SHA')
             url = RAW_URL.format(commit=commit)
             raw = fetch(url, limit=10_000_000)
-            text = raw.decode('utf-8-sig')
+            # Match Path.read_text's universal newlines without altering the saved bytes.
+            text = raw.decode('utf-8-sig').replace('\r\n', '\n').replace('\r', '\n')
             values, stats = parse_cidrs(text)
             old_count = prior.get('network_count')
             if isinstance(old_count, int) and len(values) < old_count * 0.90:
@@ -206,22 +228,12 @@ def load_china_cidrs(*, offline: bool = False) -> tuple[list[str], dict]:
             return values, info
         except Exception as exc:
             failure = str(exc)
-            if attempt < 2:
+            if attempt + 1 < HTTP_ATTEMPTS:
                 time.sleep(2 ** attempt)
     if SNAPSHOT.is_file():
-        values, stats = parse_cidrs(SNAPSHOT.read_text('utf-8-sig'))
-        fetched_at = prior.get('fetched_at_utc')
-        if not isinstance(fetched_at, str):
-            raise BuildError('China CIDR snapshot has no verified fetch timestamp')
-        try:
-            age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(fetched_at)
-        except (TypeError, ValueError) as exc:
-            raise BuildError('China CIDR snapshot has an invalid fetch timestamp') from exc
-        if age > dt.timedelta(days=14):
-            raise BuildError(f'China CIDR snapshot too old for publishing: {age}')
-        if prior.get('sha256') != stats.get('sha256'):
-            raise BuildError('China CIDR snapshot metadata does not match the saved file')
-        return values, prior | stats | {'mode': 'cached', 'latest_attempt_error': failure}
+        values, info = _verified_china_snapshot(prior)
+        _check_snapshot_age(info, 'China CIDR snapshot')
+        return values, info | {'latest_attempt_error': failure}
     raise BuildError(f'cannot fetch China CIDRs and no valid snapshot exists: {failure}')
 
 # Only client -> service destination lists are accepted here. Egress/webhook
@@ -387,7 +399,7 @@ def parse_platform_cidrs(text: str, format: str) -> list[str]:
         candidates = set().union(*(obj[k] for k in ('web', 'api', 'git', 'packages')))
         values = [str(v) for v in map(ipaddress.ip_network, candidates) if not any(v.overlaps(n) for n in shared)]
     elif format in {'office', 'teams'}:
-        ids = {11, 12} if format == 'teams' else {1, 2, 11, 12, 31, 46, 56, 64}
+        ids = {11, 12} if format == 'teams' else set(MICROSOFT_ENDPOINT_SCHEMA)
         payload = json.loads(text)
         if not isinstance(payload, list):
             raise BuildError('Microsoft endpoint response is not a list')
@@ -557,9 +569,10 @@ def snapshot_info(spec, result, hashes, fetched_at):
 
 def check_shrinkage(before, result):
     for name, previous in before.items():
+        prior = Counter(ipaddress.ip_network(v).version for v in previous)
+        current = Counter(ipaddress.ip_network(v).version for v in result.get(name, []))
         for version in (4, 6):
-            old = sum(ipaddress.ip_network(v).version == version for v in previous)
-            new = sum(ipaddress.ip_network(v).version == version for v in result.get(name, []))
+            old, new = prior[version], current[version]
             if new < old * .8:
                 raise BuildError(f'Platform IPv{version} source unexpectedly shrank: {name} ({old} -> {new})')
 
@@ -582,7 +595,9 @@ def load_platform_cidrs(*, offline=False, sources=PLATFORM_SOURCES):
             before = validate_destinations(json.loads(raw), spec)
             hashes = prior.get('upstream_sha256', {})
             urls = {spec['url'], spec.get('exclude_url', spec['url'])}
-            if (set(hashes) != urls or any(not re.fullmatch('[0-9a-f]{64}', v) for v in hashes.values())
+            if (not isinstance(hashes, dict) or set(hashes) != urls
+                    or not isinstance(prior.get('fetched_at_utc'), str)
+                    or any(not valid_sha256(v) for v in hashes.values())
                     or prior != snapshot_info(spec, before, hashes, prior['fetched_at_utc'])):
                 raise BuildError(f"Invalid platform IP metadata: {spec['id']}")
         result, info = before, prior | {'mode': 'cached'}
@@ -601,9 +616,7 @@ def load_platform_cidrs(*, offline=False, sources=PLATFORM_SOURCES):
                 write_if_changed(snapshot, snapshot_data(result))
                 write_if_changed(metadata, (json.dumps(info, indent=2) + '\n').encode())
         if info['mode'] == 'cached' and (not offline or os.getenv('GITHUB_ACTIONS') == 'true'):
-            age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(info['fetched_at_utc'])
-            if age > dt.timedelta(days=14):
-                raise BuildError(f"Platform IP snapshot too old for publishing: {spec['id']}")
+            _check_snapshot_age(info, f"Platform IP snapshot {spec['id']}")
         for name, values in result.items():
             by_platform.setdefault(name, set()).update(values)
         report.append(info)

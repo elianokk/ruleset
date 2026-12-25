@@ -13,7 +13,13 @@ def vint(n):
     return bytes(result)
 
 
+def _check_field_number(n):
+    if not 1 <= n < 1 << 29:
+        raise ValueError('invalid protobuf field number')
+
+
 def fld(n, value):
+    _check_field_number(n)
     return vint((n << 3) | 2) + vint(len(value)) + value
 
 
@@ -35,8 +41,8 @@ def fields(data):
     while offset < len(data):
         key, offset = read_varint(offset)
         wire = key & 7
-        if key < 8:
-            raise ValueError('invalid protobuf field number')
+        number = key >> 3
+        _check_field_number(number)
         if wire == 0:
             value, offset = read_varint(offset)
         else:
@@ -50,7 +56,7 @@ def fields(data):
                 raise ValueError('truncated protobuf field')
             value = data[offset:offset + size]
             offset += size
-        yield key >> 3, wire, value
+        yield number, wire, value
 
 
 # v2fly/v2ray-core app/router/routercommon/common.proto. Keep attributes

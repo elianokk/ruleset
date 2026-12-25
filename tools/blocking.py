@@ -4,7 +4,7 @@ import json
 import re
 from collections import Counter
 from build import BuildError, STATE, compact, write_if_changed
-from pcdn import Rules, load, prepare, render
+from pcdn import KINDS, Rules, load, prepare, render
 from resolver import Source
 
 from block_sources import NAMES, collect, PRIVACY
@@ -18,7 +18,6 @@ def parse_ads_extra(text: str, *, source_name: str = 'ads-extra.txt'):
     """Parse the caller-maintained supplemental Ads list with strict action checks."""
     from build import BuildError, RULE_DOMAIN_RE
 
-    allowed = {'DOMAIN', 'DOMAIN-SUFFIX', 'DOMAIN-KEYWORD', 'DOMAIN-WILDCARD', 'DOMAIN-REGEX'}
     normalized = set()
     input_lines = 0
     for number, raw in enumerate(text.splitlines(), 1):
@@ -27,7 +26,7 @@ def parse_ads_extra(text: str, *, source_name: str = 'ads-extra.txt'):
             continue
         parts = [part.strip() for part in line.split(',')]
         kind = parts[0].upper()
-        if kind not in allowed or len(parts) not in (2, 3) or not parts[1]:
+        if kind not in KINDS or len(parts) not in (2, 3) or not parts[1]:
             raise BuildError(f'{source_name}:{number}: unsupported supplemental Ads rule')
         if len(parts) == 3 and parts[2].upper() != 'REJECT':
             raise BuildError(f'{source_name}:{number}: Ads action must be REJECT')
@@ -78,9 +77,8 @@ def filter_group(rules, protected, exact_hosts=()):
     for value in rules.values['DOMAIN-REGEX']:
         if not value.endswith('$') and fixed_suffix('DOMAIN-REGEX', value + '$'):
             additions.add(('DOMAIN-REGEX', value + '$'))
-    if additions:
-        bounded = Rules(as_text(rules) + ''.join(f'{k},{v}\n' for k, v in sorted(additions)))
-        rules.values, rules.patterns = bounded.values, bounded.patterns
+    for kind, value in sorted(additions):
+        rules.add(kind, value)
     removed.extend(exclude_from_blocking(rules, protected, strict=True))
     ex, su = compact(rules.values['DOMAIN'], rules.values['DOMAIN-SUFFIX'])
     rules.values['DOMAIN'], rules.values['DOMAIN-SUFFIX'] = set(ex), set(su)
@@ -128,7 +126,8 @@ def prepare_all(rows, feeds, *, business_domains=None, source=None, exact_hosts=
         baseline = Rules(as_text(rules))
         filter_group(baseline, protected, exact_hosts)
         lowe[name]['already_covered'] = sum(baseline.declared_match(h) for h in eligible)
-        rules.values['DOMAIN'].update(eligible)
+        for host in eligible:
+            rules.add('DOMAIN', host)
     groups['Privacy'] = Rules(''.join(as_text(groups[n]) for n in PRIVACY))
     metadata['peter_lowe'] = lowe
     reports = {}

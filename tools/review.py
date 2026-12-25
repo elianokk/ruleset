@@ -4,13 +4,28 @@ import datetime as dt
 import ipaddress
 import json
 from pathlib import Path
+from urllib.parse import urlsplit
+
+from block_sources import NAMES as BLOCKING_NAMES
 
 STATE = Path(__file__).resolve().parents[1] / '.ruleset'
 INTL = {'AI Intl', 'Games Intl', 'News Intl', 'Media Intl', 'Social Intl', 'Payments Intl', 'Crypto', 'Banks'}
 CATEGORIES = INTL | {'China-Native', 'Foreign Direct'}
-from block_sources import NAMES as BLOCKING_NAMES
 BLOCKED_NAMES = CATEGORIES | {'China', 'Business Allow', *BLOCKING_NAMES}
 WINDOWS_RESERVED = {'CON', 'PRN', 'AUX', 'NUL', *(f'COM{i}' for i in range(1, 10)), *(f'LPT{i}' for i in range(1, 10))}
+
+
+def valid_evidence_url(url, *, https_only=False):
+    if not isinstance(url, str) or any(c.isspace() for c in url):
+        return False
+    try:
+        parsed = urlsplit(url)
+        # Reading the port also validates its syntax and range.
+        if parsed.port == 0 or parsed.username is not None or not parsed.hostname:
+            return False
+    except ValueError:
+        return False
+    return parsed.scheme == 'https' or (not https_only and parsed.scheme == 'http')
 
 
 def load(path=None):
@@ -72,8 +87,7 @@ def load(path=None):
                     row.get('scope') == 'global' and row.get('category') != 'Foreign Direct'):
                 raise ValueError(f'{ident}: global direct scope is only valid in Foreign Direct')
             evidence = row.get('evidence')
-            if not isinstance(evidence, list) or not evidence or any(
-                    not isinstance(url, str) or not url.startswith(('https://', 'http://')) for url in evidence):
+            if not isinstance(evidence, list) or not evidence or not all(map(valid_evidence_url, evidence)):
                 raise ValueError(f'{ident}: approval requires traceable evidence URLs')
             if kind == 'ip' and row.get('purpose') != 'service-destination':
                 raise ValueError(f'{ident}: IP approval requires purpose=service-destination')
@@ -122,10 +136,7 @@ def apply_domains(facts, categories, decisions=None):
         existing_routes = categories.get(name, set()) & CATEGORIES
         if existing_routes and category not in existing_routes:
             raise ValueError(f"{row['id']}: platform {name} already has a different route category")
-        targets = [name, category]
-        if category in {'China-Native', 'Foreign Direct'}:
-            targets.append('China')
-        for target in targets:
+        for target in _decision_targets(row):
             facts.setdefault(target, []).append(value)
             categories.setdefault(target, set()).add(category)
 
@@ -137,10 +148,7 @@ def apply_ips(rows, decisions=None):
         if item['action'] != 'approve' or item['kind'] != 'ip':
             continue
         name, category = item['name'], item['category']
-        targets = [name, category]
-        if category in {'China-Native', 'Foreign Direct'}:
-            targets.append('China')
-        for target in targets:
+        for target in _decision_targets(item):
             row = by_name.get(target)
             if row is None:
                 row = {'name':target, 'output_name':target, 'categories':[category], 'exact':set(), 'suffix':set()}
@@ -158,17 +166,16 @@ def protected_dns():
 
 
 def _decision_targets(decision):
-    targets = [decision.get('name'), decision.get('category')]
-    if decision.get('category') in {'China-Native', 'Foreign Direct'}:
+    targets = [decision['name'], decision['category']]
+    if decision['category'] in {'China-Native', 'Foreign Direct'}:
         targets.append('China')
-    return list(dict.fromkeys(name for name in targets if name))
+    return targets
 
 
 def _domain_is_covered(target, decision):
     value = decision['value']
-    if decision['match'] == 'exact':
-        return value in target.get('exact', set()) or any(
-            value == suffix or value.endswith('.' + suffix) for suffix in target.get('suffix', set()))
+    if decision['match'] == 'exact' and value in target.get('exact', set()):
+        return True
     suffixes = target.get('suffix', set())
     return value in suffixes or any(value.endswith('.' + suffix) for suffix in suffixes)
 
@@ -176,6 +183,7 @@ def _domain_is_covered(target, decision):
 def decisions_report(rows=None):
     decisions = load()
     approved, deferred, rejected = [], [], []
+    publication_check = 'not-run' if rows is None else 'passed'
     by_name = {row['name']: row for row in rows} if rows is not None else {}
     for decision in decisions:
         if decision['action'] == 'approve':
@@ -194,6 +202,8 @@ def decisions_report(rows=None):
                     outputs.append({'name': name, 'present': present})
                 item['target_outputs'] = outputs
                 item['publication_status'] = 'published' if all(x['present'] for x in outputs) else 'missing'
+                if item['publication_status'] == 'missing':
+                    publication_check = 'failed'
             approved.append(item)
         elif decision['action'] == 'defer':
             deferred.append(dict(decision))
@@ -203,5 +213,5 @@ def decisions_report(rows=None):
             'counts': {kind: {action: sum(r['kind'] == kind and r['action'] == action for r in decisions)
                               for action in ('approve', 'defer', 'reject')}
                        for kind in ('domain', 'ip')},
-            'publication_check': 'passed' if rows is not None else 'not-run',
+            'publication_check': publication_check,
             'applied': approved, 'deferred': deferred, 'rejected': rejected}

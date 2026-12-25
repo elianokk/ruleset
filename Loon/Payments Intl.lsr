@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
+# Updated: 2026/12/25
 # Rule Count: 895
 
 DOMAIN,2checkout.com
@@ -44,6 +44,7 @@ DOMAIN,www.lemonsqueezy.com
 DOMAIN,www.neteller.com
 DOMAIN,www.paddle.com
 DOMAIN,www.payoneer.com
+DOMAIN,www.paypal-support.com
 DOMAIN,www.skrill.com
 DOMAIN,www.verifone.com
 DOMAIN,yonder-insurance.zendesk.com
@@ -380,7 +381,6 @@ DOMAIN-SUFFIX,paypal-special.com
 DOMAIN-SUFFIX,paypal-specialoffers.com
 DOMAIN-SUFFIX,paypal-sptam.com
 DOMAIN-SUFFIX,paypal-status.com
-DOMAIN-SUFFIX,paypal-support.com
 DOMAIN-SUFFIX,paypal-survey.com
 DOMAIN-SUFFIX,paypal-survey.org
 DOMAIN-SUFFIX,paypal-team.com

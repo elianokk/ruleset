@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-23T11:00:50.846597+00:00",
+  "built_at_utc": "2026-12-25T05:43:49.133888+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -13,13 +13,13 @@
     "mode": "cached"
   },
   "source_valid_domain_count": 44611,
-  "event": "push",
-  "github_run_id": "51315262566",
-  "github_run_attempt": "1",
-  "build_base_sha": "eb13fde6735f2ffdbe0740f9542cbd21f50f0052",
+  "event": "local",
+  "github_run_id": null,
+  "github_run_attempt": null,
+  "build_base_sha": "a6bbc8039de8270b640d231883d0483847617ba8",
   "compiler_sha256": {
-    "mihomo": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
-    "sing-box": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886"
+    "mihomo": "3252ed9449c0e904fd07452b18366b90da77e14a5696e567de11d7839d6cf4b6",
+    "sing-box": "3d017d140f8036abbadb1d66da82511a79db26312e46b2df03f19ec89f5cec1f"
   },
   "added_to_China_Native": 44426,
   "foreign_direct_preserved_count": 12,
@@ -39,13 +39,13 @@
     "wmsjsteam.com"
   ],
   "pcdn": {
-    "input_rules": 281,
+    "input_rules": 272,
     "input_types": {
-      "DOMAIN": 16,
-      "DOMAIN-SUFFIX": 170,
+      "DOMAIN": 13,
+      "DOMAIN-SUFFIX": 169,
       "DOMAIN-KEYWORD": 43,
-      "DOMAIN-WILDCARD": 35,
-      "DOMAIN-REGEX": 17
+      "DOMAIN-WILDCARD": 34,
+      "DOMAIN-REGEX": 13
     },
     "removed_from_other_rulesets": 136,
     "affected_rulesets": 11,
@@ -106,7 +106,7 @@
         "total": 3
       }
     },
-    "domain_rules": 186,
+    "domain_rules": 182,
     "empty_rulesets": [],
     "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
     "deduplication": "protect verified hosts, then exclude remaining direct matches using every matcher",
@@ -118,64 +118,64 @@
         "coverage_status": "complete",
         "primary": "pcdn.yaml",
         "domain_only": "pcdn.mrs",
-        "mrs_domain_rules": 186,
-        "additional_rules": 95,
-        "total": 281
+        "mrs_domain_rules": 182,
+        "additional_rules": 90,
+        "total": 272
       },
       "Stash": {
         "unrepresented": [],
         "coverage_status": "complete",
         "primary": "pcdn.yaml",
         "domain_only": "pcdn.mrs",
-        "mrs_domain_rules": 186,
-        "additional_rules": 95,
-        "total": 281
+        "mrs_domain_rules": 182,
+        "additional_rules": 90,
+        "total": 272
       },
       "Surge": {
         "unrepresented": [],
         "coverage_status": "complete",
-        "total": 341
+        "total": 331
       },
       "Loon": {
         "unrepresented": [],
         "coverage_status": "complete",
-        "total": 341
+        "total": 331
       },
       "Quantumult-X": {
         "unrepresented": [
           "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
         ],
         "coverage_status": "client-limited",
-        "total": 282
+        "total": 272
       },
       "Egern": {
         "unrepresented": [],
         "coverage_status": "complete",
-        "total": 281
+        "total": 272
       },
       "Shadowrocket": {
         "unrepresented": [
           "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
         ],
         "coverage_status": "client-limited",
-        "total": 282
+        "total": 272
       },
       "sing-box": {
         "unrepresented": [],
         "coverage_status": "complete",
-        "total": 281
+        "total": 272
       }
     }
   },
   "blocking": {
     "pcdn": {
-      "input_rules": 281,
+      "input_rules": 272,
       "input_types": {
-        "DOMAIN": 16,
-        "DOMAIN-SUFFIX": 170,
+        "DOMAIN": 13,
+        "DOMAIN-SUFFIX": 169,
         "DOMAIN-KEYWORD": 43,
-        "DOMAIN-WILDCARD": 35,
-        "DOMAIN-REGEX": 17
+        "DOMAIN-WILDCARD": 34,
+        "DOMAIN-REGEX": 13
       },
       "removed_from_other_rulesets": 136,
       "affected_rulesets": 11,
@@ -236,7 +236,7 @@
           "total": 3
         }
       },
-      "domain_rules": 186,
+      "domain_rules": 182,
       "empty_rulesets": [],
       "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
       "deduplication": "protect verified hosts, then exclude remaining direct matches using every matcher",
@@ -248,59 +248,59 @@
           "coverage_status": "complete",
           "primary": "pcdn.yaml",
           "domain_only": "pcdn.mrs",
-          "mrs_domain_rules": 186,
-          "additional_rules": 95,
-          "total": 281
+          "mrs_domain_rules": 182,
+          "additional_rules": 90,
+          "total": 272
         },
         "Stash": {
           "unrepresented": [],
           "coverage_status": "complete",
           "primary": "pcdn.yaml",
           "domain_only": "pcdn.mrs",
-          "mrs_domain_rules": 186,
-          "additional_rules": 95,
-          "total": 281
+          "mrs_domain_rules": 182,
+          "additional_rules": 90,
+          "total": 272
         },
         "Surge": {
           "unrepresented": [],
           "coverage_status": "complete",
-          "total": 341
+          "total": 331
         },
         "Loon": {
           "unrepresented": [],
           "coverage_status": "complete",
-          "total": 341
+          "total": 331
         },
         "Quantumult-X": {
           "unrepresented": [
             "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
           ],
           "coverage_status": "client-limited",
-          "total": 282
+          "total": 272
         },
         "Egern": {
           "unrepresented": [],
           "coverage_status": "complete",
-          "total": 281
+          "total": 272
         },
         "Shadowrocket": {
           "unrepresented": [
             "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
           ],
           "coverage_status": "client-limited",
-          "total": 282
+          "total": 272
         },
         "sing-box": {
           "unrepresented": [],
           "coverage_status": "complete",
-          "total": 281
+          "total": 272
         }
       }
     },
     "Ads": {
-      "input_rules": 4498,
+      "input_rules": 4500,
       "input_types": {
-        "DOMAIN": 3578,
+        "DOMAIN": 3580,
         "DOMAIN-SUFFIX": 915,
         "DOMAIN-KEYWORD": 0,
         "DOMAIN-WILDCARD": 4,
@@ -540,7 +540,7 @@
           "total": 2
         }
       },
-      "domain_rules": 4493,
+      "domain_rules": 4495,
       "empty_rulesets": [],
       "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
       "deduplication": "protect verified hosts, then exclude remaining direct matches using every matcher",
@@ -1191,56 +1191,56 @@
           "coverage_status": "complete",
           "primary": "Ads.yaml",
           "domain_only": "Ads.mrs",
-          "mrs_domain_rules": 4493,
+          "mrs_domain_rules": 4495,
           "additional_rules": 5,
-          "total": 4498
+          "total": 4500
         },
         "Stash": {
           "unrepresented": [],
           "coverage_status": "complete",
           "primary": "Ads.yaml",
           "domain_only": "Ads.mrs",
-          "mrs_domain_rules": 4493,
+          "mrs_domain_rules": 4495,
           "additional_rules": 5,
-          "total": 4498
+          "total": 4500
         },
         "Surge": {
           "unrepresented": [
             "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
           ],
           "coverage_status": "client-limited",
-          "total": 4497
+          "total": 4499
         },
         "Loon": {
           "unrepresented": [
             "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
           ],
           "coverage_status": "client-limited",
-          "total": 4497
+          "total": 4499
         },
         "Quantumult-X": {
           "unrepresented": [
             "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
           ],
           "coverage_status": "client-limited",
-          "total": 4497
+          "total": 4499
         },
         "Egern": {
           "unrepresented": [],
           "coverage_status": "complete",
-          "total": 4498
+          "total": 4500
         },
         "Shadowrocket": {
           "unrepresented": [
             "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
           ],
           "coverage_status": "client-limited",
-          "total": 4497
+          "total": 4499
         },
         "sing-box": {
           "unrepresented": [],
           "coverage_status": "complete",
-          "total": 4498
+          "total": 4500
         }
       }
     },
@@ -3249,7 +3249,7 @@
       ]
     }
   },
-  "generated_rule_sets": 1991,
+  "generated_rule_sets": 1999,
   "client_formats": {
     "Mihomo": ".mrs",
     "Stash": ".mrs",
@@ -3261,11 +3261,11 @@
     "sing-box": ".srs"
   },
   "compiled_this_run": {
-    "mrs": 414,
-    "srs": 413
+    "mrs": 0,
+    "srs": 0
   },
   "retained_source_removed_domains": 0,
-  "inventory_sha256": "5ef52469567ceb17579279f0707bdd2f63b30c6e0437d403fc3324b4ee96b771",
+  "inventory_sha256": "7e9f946eeb072a09c5fc865a7c89c448d4c9e43d23893d46569961fd0279c79f",
   "life_cycle_policy": {
     "managed_by_fastoo": 44611,
     "failure_days": 10,
@@ -11874,6 +11874,90 @@
       }
     },
     {
+      "name": "Beast Games",
+      "canonical_name": "Beast Games",
+      "categories": [
+        "Brand Services"
+      ],
+      "routing": "proxy",
+      "exact_count": 2,
+      "suffix_count": 0,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "Beast Games.mrs"
+        ],
+        "Stash": [
+          "Beast Games.mrs"
+        ],
+        "Surge": [
+          "Beast Games.list"
+        ],
+        "Loon": [
+          "Beast Games.lsr"
+        ],
+        "Quantumult-X": [
+          "Beast Games.list"
+        ],
+        "Egern": [
+          "Beast Games.yaml"
+        ],
+        "Shadowrocket": [
+          "Beast Games.list"
+        ],
+        "sing-box": [
+          "Beast Games.srs",
+          "Beast Games.json"
+        ]
+      }
+    },
+    {
+      "name": "Beast Philanthropy",
+      "canonical_name": "Beast Philanthropy",
+      "categories": [
+        "Brand Services"
+      ],
+      "routing": "proxy",
+      "exact_count": 2,
+      "suffix_count": 0,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "Beast Philanthropy.mrs"
+        ],
+        "Stash": [
+          "Beast Philanthropy.mrs"
+        ],
+        "Surge": [
+          "Beast Philanthropy.list"
+        ],
+        "Loon": [
+          "Beast Philanthropy.lsr"
+        ],
+        "Quantumult-X": [
+          "Beast Philanthropy.list"
+        ],
+        "Egern": [
+          "Beast Philanthropy.yaml"
+        ],
+        "Shadowrocket": [
+          "Beast Philanthropy.list"
+        ],
+        "sing-box": [
+          "Beast Philanthropy.srs",
+          "Beast Philanthropy.json"
+        ]
+      }
+    },
+    {
       "name": "Behance",
       "canonical_name": "Behance",
       "categories": [
@@ -16923,13 +17007,13 @@
         "Foreign Direct"
       ],
       "routing": "direct",
-      "exact_count": 194,
+      "exact_count": 197,
       "suffix_count": 48414,
-      "domain_count": 48608,
+      "domain_count": 48611,
       "ip_cidr_count": 5500,
       "ip_cidr4_count": 4192,
       "ip_cidr6_count": 1308,
-      "total": 54108,
+      "total": 54111,
       "client_artifacts": {
         "Mihomo": [
           "China.mrs",
@@ -17640,13 +17724,13 @@
         "Domestic aggregate"
       ],
       "routing": "direct",
-      "exact_count": 87,
+      "exact_count": 89,
       "suffix_count": 48046,
-      "domain_count": 48133,
+      "domain_count": 48135,
       "ip_cidr_count": 5494,
       "ip_cidr4_count": 4186,
       "ip_cidr6_count": 1308,
-      "total": 53627,
+      "total": 53629,
       "client_artifacts": {
         "Mihomo": [
           "China-Native.mrs",
@@ -22263,13 +22347,13 @@
         "Developer"
       ],
       "routing": "proxy",
-      "exact_count": 90,
+      "exact_count": 92,
       "suffix_count": 602,
-      "domain_count": 692,
+      "domain_count": 694,
       "ip_cidr_count": 105,
       "ip_cidr4_count": 104,
       "ip_cidr6_count": 1,
-      "total": 797,
+      "total": 799,
       "client_artifacts": {
         "Mihomo": [
           "Developer.mrs",
@@ -24475,13 +24559,13 @@
         "E-commerce"
       ],
       "routing": "proxy",
-      "exact_count": 26,
+      "exact_count": 30,
       "suffix_count": 1278,
-      "domain_count": 1304,
+      "domain_count": 1308,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 1304,
+      "total": 1308,
       "client_artifacts": {
         "Mihomo": [
           "E-commerce.mrs"
@@ -26907,6 +26991,49 @@
       }
     },
     {
+      "name": "Feastables",
+      "canonical_name": "Feastables",
+      "categories": [
+        "Brand Services",
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 1,
+      "suffix_count": 0,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Feastables.mrs"
+        ],
+        "Stash": [
+          "Feastables.mrs"
+        ],
+        "Surge": [
+          "Feastables.list"
+        ],
+        "Loon": [
+          "Feastables.lsr"
+        ],
+        "Quantumult-X": [
+          "Feastables.list"
+        ],
+        "Egern": [
+          "Feastables.yaml"
+        ],
+        "Shadowrocket": [
+          "Feastables.list"
+        ],
+        "sing-box": [
+          "Feastables.srs",
+          "Feastables.json"
+        ]
+      }
+    },
+    {
       "name": "Fedora",
       "canonical_name": "Fedora",
       "categories": [
@@ -27883,13 +28010,13 @@
         "Foreign Direct"
       ],
       "routing": "direct",
-      "exact_count": 107,
+      "exact_count": 108,
       "suffix_count": 370,
-      "domain_count": 477,
+      "domain_count": 478,
       "ip_cidr_count": 6,
       "ip_cidr4_count": 6,
       "ip_cidr6_count": 0,
-      "total": 483,
+      "total": 484,
       "client_artifacts": {
         "Mihomo": [
           "Foreign Direct.mrs",
@@ -30409,13 +30536,13 @@
         "Brand Bundles"
       ],
       "routing": "proxy",
-      "exact_count": 33,
-      "suffix_count": 786,
-      "domain_count": 819,
+      "exact_count": 35,
+      "suffix_count": 785,
+      "domain_count": 820,
       "ip_cidr_count": 407,
       "ip_cidr4_count": 304,
       "ip_cidr6_count": 103,
-      "total": 1226,
+      "total": 1227,
       "client_artifacts": {
         "Mihomo": [
           "Google.mrs",
@@ -36491,13 +36618,13 @@
         "China-Native"
       ],
       "routing": "direct",
-      "exact_count": 0,
+      "exact_count": 1,
       "suffix_count": 14,
-      "domain_count": 14,
+      "domain_count": 15,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 14,
+      "total": 15,
       "client_artifacts": {
         "Mihomo": [
           "JD Cloud.mrs"
@@ -36524,6 +36651,23 @@
           "JD Cloud.srs",
           "JD Cloud.json"
         ]
+      },
+      "qx_domain_policies": {
+        "vm.jdcloud-api.com": "proxy",
+        "oss-internal.cn-east-1.jcloudcs.com": "direct",
+        "oss-internal.cn-east-2.jcloudcs.com": "direct",
+        "oss-internal.cn-north-1.jcloudcs.com": "direct",
+        "oss-internal.cn-south-1.jcloudcs.com": "direct",
+        "oss.cn-east-1.jcloudcs.com": "direct",
+        "oss.cn-east-2.jcloudcs.com": "direct",
+        "oss.cn-north-1.jcloudcs.com": "direct",
+        "oss.cn-south-1.jcloudcs.com": "direct",
+        "s3-internal.cn-north-1.jdcloud-oss.com": "direct",
+        "s3.cn-east-1.jcloudcs.com": "direct",
+        "s3.cn-east-2.jcloudcs.com": "direct",
+        "s3.cn-north-1.jcloudcs.com": "direct",
+        "s3.cn-north-1.jdcloud-oss.com": "direct",
+        "s3.cn-south-1.jcloudcs.com": "direct"
       }
     },
     {
@@ -37322,6 +37466,48 @@
         "sing-box": [
           "Job910.srs",
           "Job910.json"
+        ]
+      }
+    },
+    {
+      "name": "JoyBuy",
+      "canonical_name": "JoyBuy",
+      "categories": [
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 1,
+      "suffix_count": 0,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "JoyBuy.mrs"
+        ],
+        "Stash": [
+          "JoyBuy.mrs"
+        ],
+        "Surge": [
+          "JoyBuy.list"
+        ],
+        "Loon": [
+          "JoyBuy.lsr"
+        ],
+        "Quantumult-X": [
+          "JoyBuy.list"
+        ],
+        "Egern": [
+          "JoyBuy.yaml"
+        ],
+        "Shadowrocket": [
+          "JoyBuy.list"
+        ],
+        "sing-box": [
+          "JoyBuy.srs",
+          "JoyBuy.json"
         ]
       }
     },
@@ -38933,13 +39119,13 @@
         "China-Native"
       ],
       "routing": "direct",
-      "exact_count": 0,
+      "exact_count": 1,
       "suffix_count": 30,
-      "domain_count": 30,
+      "domain_count": 31,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 30,
+      "total": 31,
       "client_artifacts": {
         "Mihomo": [
           "Kuaishou.mrs"
@@ -38966,6 +39152,39 @@
           "Kuaishou.srs",
           "Kuaishou.json"
         ]
+      },
+      "qx_domain_policies": {
+        "ppg.kwai-pro.com": "proxy",
+        "ac.fun": "direct",
+        "acfun.cn": "direct",
+        "acfun.net": "direct",
+        "acfunchina.cn": "direct",
+        "acfunchina.com": "direct",
+        "acfunchina.net": "direct",
+        "aixifan.com": "direct",
+        "eckwai.com": "direct",
+        "gifshow.com": "direct",
+        "inkuai.com": "direct",
+        "inkwai.com": "direct",
+        "kskwai.com": "direct",
+        "kspkg.com": "direct",
+        "kuaishou.cn": "direct",
+        "kuaishou.com": "direct",
+        "kuaishouapps.com": "direct",
+        "kuaishoupay.com": "direct",
+        "kuaishouzt.com": "direct",
+        "kwaicdn.com": "direct",
+        "kwaishop.com": "direct",
+        "kwaixiaodian.com": "direct",
+        "kwaiying.com": "direct",
+        "kwaizt.com": "direct",
+        "kwimgs.com": "direct",
+        "mojidoc.com": "direct",
+        "qingque.cn": "direct",
+        "viviv.com": "direct",
+        "wskwai.com": "direct",
+        "wsukwai.com": "direct",
+        "yximgs.com": "direct"
       }
     },
     {
@@ -41822,6 +42041,49 @@
         "sing-box": [
           "Lunar Bank.srs",
           "Lunar Bank.json"
+        ]
+      }
+    },
+    {
+      "name": "Lunchly",
+      "canonical_name": "Lunchly",
+      "categories": [
+        "Brand Services",
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 1,
+      "suffix_count": 0,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "Lunchly.mrs"
+        ],
+        "Stash": [
+          "Lunchly.mrs"
+        ],
+        "Surge": [
+          "Lunchly.list"
+        ],
+        "Loon": [
+          "Lunchly.lsr"
+        ],
+        "Quantumult-X": [
+          "Lunchly.list"
+        ],
+        "Egern": [
+          "Lunchly.yaml"
+        ],
+        "Shadowrocket": [
+          "Lunchly.list"
+        ],
+        "sing-box": [
+          "Lunchly.srs",
+          "Lunchly.json"
         ]
       }
     },
@@ -45483,6 +45745,133 @@
         "sing-box": [
           "Mozilla.srs",
           "Mozilla.json"
+        ]
+      }
+    },
+    {
+      "name": "MrBeast",
+      "canonical_name": "MrBeast",
+      "categories": [
+        "Brand Services",
+        "E-commerce"
+      ],
+      "routing": "proxy",
+      "exact_count": 1,
+      "suffix_count": 0,
+      "domain_count": 1,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 1,
+      "client_artifacts": {
+        "Mihomo": [
+          "MrBeast.mrs"
+        ],
+        "Stash": [
+          "MrBeast.mrs"
+        ],
+        "Surge": [
+          "MrBeast.list"
+        ],
+        "Loon": [
+          "MrBeast.lsr"
+        ],
+        "Quantumult-X": [
+          "MrBeast.list"
+        ],
+        "Egern": [
+          "MrBeast.yaml"
+        ],
+        "Shadowrocket": [
+          "MrBeast.list"
+        ],
+        "sing-box": [
+          "MrBeast.srs",
+          "MrBeast.json"
+        ]
+      }
+    },
+    {
+      "name": "MrBeast Burger",
+      "canonical_name": "MrBeast Burger",
+      "categories": [
+        "Brand Services"
+      ],
+      "routing": "proxy",
+      "exact_count": 2,
+      "suffix_count": 0,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "MrBeast Burger.mrs"
+        ],
+        "Stash": [
+          "MrBeast Burger.mrs"
+        ],
+        "Surge": [
+          "MrBeast Burger.list"
+        ],
+        "Loon": [
+          "MrBeast Burger.lsr"
+        ],
+        "Quantumult-X": [
+          "MrBeast Burger.list"
+        ],
+        "Egern": [
+          "MrBeast Burger.yaml"
+        ],
+        "Shadowrocket": [
+          "MrBeast Burger.list"
+        ],
+        "sing-box": [
+          "MrBeast Burger.srs",
+          "MrBeast Burger.json"
+        ]
+      }
+    },
+    {
+      "name": "MrBeast Jobs",
+      "canonical_name": "MrBeast Jobs",
+      "categories": [
+        "Brand Services"
+      ],
+      "routing": "proxy",
+      "exact_count": 2,
+      "suffix_count": 0,
+      "domain_count": 2,
+      "ip_cidr_count": 0,
+      "ip_cidr4_count": 0,
+      "ip_cidr6_count": 0,
+      "total": 2,
+      "client_artifacts": {
+        "Mihomo": [
+          "MrBeast Jobs.mrs"
+        ],
+        "Stash": [
+          "MrBeast Jobs.mrs"
+        ],
+        "Surge": [
+          "MrBeast Jobs.list"
+        ],
+        "Loon": [
+          "MrBeast Jobs.lsr"
+        ],
+        "Quantumult-X": [
+          "MrBeast Jobs.list"
+        ],
+        "Egern": [
+          "MrBeast Jobs.yaml"
+        ],
+        "Shadowrocket": [
+          "MrBeast Jobs.list"
+        ],
+        "sing-box": [
+          "MrBeast Jobs.srs",
+          "MrBeast Jobs.json"
         ]
       }
     },
@@ -50244,8 +50633,8 @@
         "Payments Intl"
       ],
       "routing": "proxy",
-      "exact_count": 3,
-      "suffix_count": 231,
+      "exact_count": 4,
+      "suffix_count": 230,
       "domain_count": 234,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
@@ -50370,8 +50759,8 @@
         "Payments Intl"
       ],
       "routing": "proxy",
-      "exact_count": 45,
-      "suffix_count": 659,
+      "exact_count": 46,
+      "suffix_count": 658,
       "domain_count": 704,
       "ip_cidr_count": 191,
       "ip_cidr4_count": 191,
@@ -68576,13 +68965,13 @@
         "Brand Bundles"
       ],
       "routing": "proxy",
-      "exact_count": 8,
+      "exact_count": 10,
       "suffix_count": 2,
-      "domain_count": 10,
+      "domain_count": 12,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 10,
+      "total": 12,
       "client_artifacts": {
         "Mihomo": [
           "Vercel.mrs"
@@ -87876,13 +88265,13 @@
         "PCDN"
       ],
       "routing": "reject",
-      "exact_count": 16,
-      "suffix_count": 170,
-      "domain_count": 186,
+      "exact_count": 13,
+      "suffix_count": 169,
+      "domain_count": 182,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 186,
+      "total": 182,
       "client_artifacts": {
         "Mihomo": [
           "pcdn.mrs",
@@ -87920,13 +88309,13 @@
         "Ads"
       ],
       "routing": "reject",
-      "exact_count": 3578,
+      "exact_count": 3580,
       "suffix_count": 915,
-      "domain_count": 4493,
+      "domain_count": 4495,
       "ip_cidr_count": 0,
       "ip_cidr4_count": 0,
       "ip_cidr6_count": 0,
-      "total": 4493,
+      "total": 4495,
       "client_artifacts": {
         "Mihomo": [
           "Ads.mrs",
@@ -88609,5 +88998,5 @@
       }
     }
   ],
-  "client_artifacts_sha256": "4986d2b03bd2f48635f2609af192a472b01d665637113b1d84c4313912e5659a"
+  "client_artifacts_sha256": "20c0b47da8ed23cc727301ad4432ba3c51297aabda9c5a2b24971b2fb6bf1f61"
 }

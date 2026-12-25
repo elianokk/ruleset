@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 483
+# Updated: 2026/12/25
+# Rule Count: 484
 
 DOMAIN,21vbc.com
 DOMAIN,21vbluecloud.com
@@ -109,6 +109,7 @@ DOMAIN,www.bridgestone.com.cn
 DOMAIN,www.nike.com.cn
 DOMAIN,www.paypal.cn
 DOMAIN,www.pearsonpte.com.cn
+DOMAIN,www.volvocars.com.cn
 DOMAIN,www.volvotrucks.com.cn
 DOMAIN-SUFFIX,4008-517-517.cn
 DOMAIN-SUFFIX,a2z.org.cn

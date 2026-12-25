@@ -1,7 +1,7 @@
 {
-  "input_rules": 4498,
+  "input_rules": 4500,
   "input_types": {
-    "DOMAIN": 3578,
+    "DOMAIN": 3580,
     "DOMAIN-SUFFIX": 915,
     "DOMAIN-KEYWORD": 0,
     "DOMAIN-WILDCARD": 4,
@@ -241,7 +241,7 @@
       "total": 2
     }
   },
-  "domain_rules": 4493,
+  "domain_rules": 4495,
   "empty_rulesets": [],
   "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
   "deduplication": "protect verified hosts, then exclude remaining direct matches using every matcher",
@@ -892,56 +892,56 @@
       "coverage_status": "complete",
       "primary": "Ads.yaml",
       "domain_only": "Ads.mrs",
-      "mrs_domain_rules": 4493,
+      "mrs_domain_rules": 4495,
       "additional_rules": 5,
-      "total": 4498
+      "total": 4500
     },
     "Stash": {
       "unrepresented": [],
       "coverage_status": "complete",
       "primary": "Ads.yaml",
       "domain_only": "Ads.mrs",
-      "mrs_domain_rules": 4493,
+      "mrs_domain_rules": 4495,
       "additional_rules": 5,
-      "total": 4498
+      "total": 4500
     },
     "Surge": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
       "coverage_status": "client-limited",
-      "total": 4497
+      "total": 4499
     },
     "Loon": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
       "coverage_status": "client-limited",
-      "total": 4497
+      "total": 4499
     },
     "Quantumult-X": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
       "coverage_status": "client-limited",
-      "total": 4497
+      "total": 4499
     },
     "Egern": {
       "unrepresented": [],
       "coverage_status": "complete",
-      "total": 4498
+      "total": 4500
     },
     "Shadowrocket": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
       "coverage_status": "client-limited",
-      "total": 4497
+      "total": 4499
     },
     "sing-box": {
       "unrepresented": [],
       "coverage_status": "complete",
-      "total": 4498
+      "total": 4500
     }
   }
 }

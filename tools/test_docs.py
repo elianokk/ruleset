@@ -41,6 +41,11 @@ class MRSSubscriptionTableTests(unittest.TestCase):
         self.assertNotIn('RAW Link', value)
         self.assertIn('China-IP.mrs', value)
 
+    def test_mixed_mrs_rejects_an_ip_file_from_another_subscription(self):
+        self.build['rules'][0]['client_artifacts']['Mihomo'] = ['China.mrs', 'Other-IP.mrs']
+        with self.assertRaisesRegex(ValueError, 'Mihomo/China'):
+            subscription(self.build, 'Mihomo', 'China')
+
     def test_mrs_table_pipe_stays_inside_subscription_cell(self):
         rendered = table(self.build, ['China'], client='Mihomo', client_page=True)
         row = next(line for line in rendered.splitlines() if line.startswith('| China |'))
@@ -120,7 +125,7 @@ class HomepageDocumentationTests(unittest.TestCase):
         text = self.page.read_text('utf8')
         self.assertNotIn('<img', text.split('<h1', 1)[0])
         self.assertIn('分流规则 · Geo 数据 · 共享图标', text)
-        self.assertIn('每天 03:30 更新', text)
+        self.assertIn('北京时间每天 03:30 检查更新', text)
         nav = next(line for line in text.splitlines() if 'href="#intl"' in line)
         anchors = ['intl', 'brands', 'business', 'blocking', 'direct', 'network', 'geo', 'icons']
         self.assertEqual(re.findall(r'href="#(\w+)"', nav), anchors)
@@ -171,6 +176,13 @@ class HomepageDocumentationTests(unittest.TestCase):
                 docs.homepage(self.build, icon_count=0)
         self.assertFalse(self.page.exists())
 
+    def test_duplicate_business_category_fails_before_writing(self):
+        duplicate = [('Developer', 'Developer', 'duplicate description')]
+        with patch.object(docs, 'FUNCTIONAL_MAIN', docs.FUNCTIONAL_MAIN + duplicate):
+            with self.assertRaisesRegex(ValueError, 'duplicate.*Developer'):
+                docs.homepage(self.build, icon_count=0)
+        self.assertFalse(self.page.exists())
+
     def test_icon_only_run_tracks_additions_and_removals_without_reformatting(self):
         folder = self.page.parent / 'icons'
         folder.mkdir()
@@ -190,6 +202,13 @@ class HomepageDocumentationTests(unittest.TestCase):
             if expected == 2:
                 image.unlink()
 
+    def test_malformed_icon_count_leaves_hand_edits_alone(self):
+        original = '<sub>1,,234 枚图标</sub>'.encode()
+        self.page.write_bytes(original)
+        with self.assertRaisesRegex(ValueError, 'expected one icon count'):
+            docs.update_icon_count(42)
+        self.assertEqual(self.page.read_bytes(), original)
+
     def test_ambiguous_or_missing_count_leaves_readme_alone(self):
         for text in ('没有统计', '<sub>1 枚图标</sub>' * 2):
             self.page.write_bytes(text.encode())
@@ -199,10 +218,25 @@ class HomepageDocumentationTests(unittest.TestCase):
 
 
 class BlockingDocumentationTests(unittest.TestCase):
+    def test_blocker_count_matches_each_clients_primary_subscription(self):
+        build = {
+            'repository': 'owner/ruleset',
+            'rules': [{'name': 'pcdn', 'total': 2}],
+            'blocking': {'pcdn': {'client_coverage': {
+                'Mihomo': {'total': 3, 'additional_rules': 1},
+                'Loon': {'total': 5},
+                'Quantumult-X': {'total': 2, 'unrepresented': ['one regex']},
+            }}},
+        }
+        for client, count in [('Mihomo', 3), ('Loon', 5), ('Quantumult-X', 2)]:
+            with self.subTest(client=client):
+                page = table(build, ['pcdn'], client=client, client_page=True)
+                self.assertIn(f'| pcdn | {count} |', page)
+
     def test_compatibility_keeps_independent_subdomain_blocks(self):
         blocking = {name: {'client_coverage': {}} for name in docs.BLOCKS}
         with patch.object(docs, 'save') as save:
-            docs.compatibility({'blocking': blocking})
+            docs.compatibility({'repository': 'owner/ruleset', 'blocking': blocking})
         text = save.call_args.args[1]
         self.assertIn(docs.ALLOW_GUIDE, text)
         self.assertIn('有证据表明主机用于正常业务', text)

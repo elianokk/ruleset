@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 4498
+# Updated: 2026/12/25
+# Rule Count: 4500
 
 domain_set:
   - 1-1ads.com
@@ -1472,7 +1472,9 @@ domain_set:
   - darngavel.com
   - dartsearch-cn.net
   - dash.kryon.one
+  - data.bilibili.com
   - data.hailuo.ai
+  - dataflow.biliapi.com
   - datapickles.com
   - datenow.link
   - daybreaklights.com

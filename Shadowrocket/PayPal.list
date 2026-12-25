@@ -1,11 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
+# Updated: 2026/12/25
 # Rule Count: 234
 
 DOMAIN,payments.braintree-api.com
 DOMAIN,payments.sandbox.braintree-api.com
 DOMAIN,venmo.s3.amazonaws.com
+DOMAIN,www.paypal-support.com
 DOMAIN-SUFFIX,account-paypal.info
 DOMAIN-SUFFIX,account-paypal.net
 DOMAIN-SUFFIX,account-paypal.org
@@ -147,7 +148,6 @@ DOMAIN-SUFFIX,paypal-special.com
 DOMAIN-SUFFIX,paypal-specialoffers.com
 DOMAIN-SUFFIX,paypal-sptam.com
 DOMAIN-SUFFIX,paypal-status.com
-DOMAIN-SUFFIX,paypal-support.com
 DOMAIN-SUFFIX,paypal-survey.com
 DOMAIN-SUFFIX,paypal-survey.org
 DOMAIN-SUFFIX,paypal-team.com

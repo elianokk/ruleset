@@ -4,7 +4,7 @@ import ipaddress
 import json
 import re
 from build import (BuildError, CACHE, ROOT, STATE, RULE_DOMAIN_RE, compact, compile_mrs,
-                   compile_srs, write_if_changed)
+                   compile_srs, valid_revision, write_if_changed)
 
 FILES = {'DNS Accelerate CN': ('dnsmasq-china.conf', 90000),
          'Apple DNS CN': ('apple.china.conf', 100), 'Google DNS CN': ('google.china.conf', 70),
@@ -53,22 +53,29 @@ def parse(name, raw):
         line = line.partition('#')[0].strip()
         if not line:
             continue
-        if name == 'DNS Hijacking' and line.startswith('bogus-nxdomain='):
-            result.add(str(ipaddress.ip_address(line.partition('=')[2])))
+        domain = None
+        if name == 'DNS Hijacking':
+            if not line.startswith('bogus-nxdomain='):
+                raise BuildError(f'{filename}:{number} invalid DNS policy')
+            address = line.partition('=')[2]
         else:
             match = re.fullmatch(r'server=/([^/]+)/([^/]+)', line)
-            if name == 'DNS Hijacking' or not match or not RULE_DOMAIN_RE.fullmatch(match[1].lower()):
+            if not match or not RULE_DOMAIN_RE.fullmatch(match[1].lower()):
                 raise BuildError(f'{filename}:{number} invalid DNS policy')
-            ipaddress.ip_address(match[2])
-            result.add(match[1].lower())
+            domain, address = match[1].lower(), match[2]
+        try:
+            ip = ipaddress.ip_address(address)
+        except ValueError as exc:
+            raise BuildError(f'{filename}:{number} invalid DNS address: {address!r}') from exc
+        result.add(domain or str(ip))
     if len(result) < minimum:
         raise BuildError(f'{filename} has only {len(result)} entries')
     return result
 
 
 def sync(fetch):
-    commit = json.loads(fetch(f'https://api.github.com/repos/{SOURCE}/commits/master'))['sha']
-    if not re.fullmatch('[a-f0-9]{40}', commit):
+    commit = json.loads(fetch(f'https://api.github.com/repos/{SOURCE}/commits/master')).get('sha')
+    if not valid_revision(commit):
         raise BuildError('invalid dnsmasq revision')
     pending = {}
     for name, (filename, _) in FILES.items():
@@ -91,7 +98,9 @@ def policy_values(name, blockers):
     filename, _ = FILES[name]
     raw = (CACHE/filename).read_bytes()
     lock = json.loads((CACHE/'dns-policy-lock.json').read_text('utf-8'))
-    if hashlib.sha256(raw).hexdigest() != lock['sha256'][filename]:
+    if (not isinstance(lock, dict) or lock.get('repository') != SOURCE
+            or not valid_revision(lock.get('commit')) or not isinstance(lock.get('sha256'), dict)
+            or hashlib.sha256(raw).hexdigest() != lock['sha256'].get(filename)):
         raise BuildError('DNS policy snapshot mismatch: ' + filename)
     values = parse(name, raw)
     if name == 'DNS Hijacking':

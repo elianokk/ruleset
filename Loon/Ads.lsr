@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 4497
+# Updated: 2026/12/25
+# Rule Count: 4499
 
 DOMAIN,1-1ads.com
 DOMAIN,101com.com
@@ -1471,7 +1471,9 @@ DOMAIN,dapper.net
 DOMAIN,darngavel.com
 DOMAIN,dartsearch-cn.net
 DOMAIN,dash.kryon.one
+DOMAIN,data.bilibili.com
 DOMAIN,data.hailuo.ai
+DOMAIN,dataflow.biliapi.com
 DOMAIN,datapickles.com
 DOMAIN,datenow.link
 DOMAIN,daybreaklights.com

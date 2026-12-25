@@ -1,10 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 53627
+# Updated: 2026/12/25
+# Rule Count: 53629
 
 host,account-cn.alibabacloud.com,direct
 host,acstatic-dun.126.net,direct
+host,aiot-coap.aqara.cn,direct
 host,antiy.cn,direct
 host,antiy.com,direct
 host,api.alibabacloud.com,direct
@@ -51,6 +52,7 @@ host,market.ctyun.cn,direct
 host,market.cucloud.cn,direct
 host,mc.stu.126.net,direct
 host,nimg.ws.126.net,direct
+host,open-cn.aqara.com,direct
 host,open-image.ws.126.net,direct
 host,opentalk.upyun.com,direct
 host,p1.music.126.net,direct

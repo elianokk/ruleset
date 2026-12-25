@@ -312,5 +312,7 @@ REGIONAL_NAME_ALIASES = {
  'PNC':'PNC US', 'Truist':'Truist US', 'Goldman Sachs Marcus':'Goldman Sachs US',
  'Ally Bank':'Ally Bank US', 'SoFi':'SoFi US', 'Citibank US':'Citibank US'
 }
+
+
 def regional_name(name):
- return REGIONAL_NAME_ALIASES.get(name, name)
+    return REGIONAL_NAME_ALIASES.get(name, name)

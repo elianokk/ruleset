@@ -1,11 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
+# Updated: 2026/12/25
 # Rule Count: 234
 
 host,payments.braintree-api.com,proxy
 host,payments.sandbox.braintree-api.com,proxy
 host,venmo.s3.amazonaws.com,proxy
+host,www.paypal-support.com,proxy
 host-suffix,account-paypal.info,proxy
 host-suffix,account-paypal.net,proxy
 host-suffix,account-paypal.org,proxy
@@ -147,7 +148,6 @@ host-suffix,paypal-special.com,proxy
 host-suffix,paypal-specialoffers.com,proxy
 host-suffix,paypal-sptam.com,proxy
 host-suffix,paypal-status.com,proxy
-host-suffix,paypal-support.com,proxy
 host-suffix,paypal-survey.com,proxy
 host-suffix,paypal-survey.org,proxy
 host-suffix,paypal-team.com,proxy

@@ -2,7 +2,7 @@
 
 [返回首页](../README.md)
 
-复制下方链接即可订阅 1024 × 1024 像素的图标。
+复制下方链接即可订阅图标库。多数图标为 1024 × 1024 像素。
 
 > [https://raw.githubusercontent.com/elianokk/ruleset/main/icons/icons.json](https://raw.githubusercontent.com/elianokk/ruleset/main/icons/icons.json)
 

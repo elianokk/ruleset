@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 54108
+# Updated: 2026/12/25
+# Rule Count: 54111
 
 domain_set:
   - 21vbc.com
@@ -14,6 +14,7 @@ domain_set:
   - a5.mzstatic.com
   - account-cn.alibabacloud.com
   - acstatic-dun.126.net
+  - aiot-coap.aqara.cn
   - antiy.cn
   - antiy.com
   - api.alibabacloud.com
@@ -136,6 +137,7 @@ domain_set:
   - ocsp.pki.goog
   - ocsp2.apple.com
   - officecdn.microsoft.com
+  - open-cn.aqara.com
   - open-image.ws.126.net
   - opentalk.upyun.com
   - oscdn.apple.com
@@ -194,6 +196,7 @@ domain_set:
   - www.sweetystory.com
   - www.ucloud.cn
   - www.upyun.com
+  - www.volvocars.com.cn
   - www.volvotrucks.com.cn
   - www.yxssp.com
   - xtratime.qcomgeo2.com

@@ -6,6 +6,7 @@ from urllib.parse import urlparse
 
 from build import BUSINESS_CATALOG, DIRECT_CATEGORIES, FUNCTIONAL_CATEGORIES, INTL_CATEGORIES, STATE, valid_host, safe_name, under_domain_roots
 from classification_guard import _current_covers
+from review import valid_evidence_url
 from additions import SHARED_CLOUD_ROOTS
 from business_allow import normal_services
 
@@ -53,6 +54,8 @@ def add_verified_hosts(facts):
     # Evidence is specific to a host and to the named subscriptions. Neither a
     # regional category nor an entire parent suffix is inferred from a brand.
     destinations = {item['name'] for item in ENDPOINTS} | {k for k, v in facts.items() if v}
+    # Storage providers get their regional suffixes later in route_storage.
+    destinations.update(name for provider in STORAGE for name in provider['targets'])
     for row in NORMAL_SERVICES:
         host = row['host']
         for name in row.get('targets', ()):
@@ -294,6 +297,8 @@ WITHDRAWN_SUFFIXES = {
     'staticfile.org': ('staticfile', {'staticfile', 'qiniu', 'China-Native', 'China'}),
     'xuexi365.net': ('chaoxing', {'chaoxing'}),
     'joybuy.com': ('jd', {'China-Native', 'China'}),
+    'paypal-support.com': ('paypal', {'PayPal', 'Payments Intl'}),
+    'googleplus.com': ('google', {'Google'}),
 }
 
 
@@ -314,17 +319,8 @@ def previous_publication():
 def check_migrations(changes, current, records, *, suffix='.canonical.txt', previous_v2fly=None):
     """Limit withdrawals to one published baseline and require coverage for each migration."""
     def valid_retirement_evidence(value):
-        """Require a non-empty list of HTTPS pages for explicit retirements."""
-        if not isinstance(value, list) or not value:
-            return False
-        for raw in value:
-            if not isinstance(raw, str) or not raw.strip():
-                return False
-            parsed = urlparse(raw.strip())
-            if (parsed.scheme != 'https' or not parsed.hostname
-                    or parsed.username or parsed.password):
-                return False
-        return True
+        return isinstance(value, list) and bool(value) and all(
+            valid_evidence_url(url, https_only=True) for url in value)
 
     unresolved = []
     for change in changes:

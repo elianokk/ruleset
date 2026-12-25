@@ -2539,6 +2539,28 @@
     "status": "generated"
   },
   {
+    "name": "Beast Games",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/Beast Games.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Beast Philanthropy",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/Beast Philanthropy.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Behance",
     "categories": [
       "Brand Services"
@@ -3936,9 +3958,9 @@
       "Domestic aggregate",
       "Foreign Direct"
     ],
-    "exact": 222,
+    "exact": 225,
     "suffix": 8857,
-    "domain_rules": 9079,
+    "domain_rules": 9082,
     "path": "canonical/China.canonical.txt",
     "status": "generated",
     "preserve_suffix": [
@@ -4627,9 +4649,9 @@
       "China-Native",
       "Domestic aggregate"
     ],
-    "exact": 116,
+    "exact": 118,
     "suffix": 8489,
-    "domain_rules": 8605,
+    "domain_rules": 8607,
     "path": "canonical/China-Native.canonical.txt",
     "status": "generated",
     "preserve_suffix": [
@@ -6353,9 +6375,9 @@
     "categories": [
       "Developer"
     ],
-    "exact": 90,
+    "exact": 92,
     "suffix": 603,
-    "domain_rules": 693,
+    "domain_rules": 695,
     "path": "canonical/Developer.canonical.txt",
     "status": "generated"
   },
@@ -6926,9 +6948,9 @@
     "categories": [
       "E-commerce"
     ],
-    "exact": 26,
+    "exact": 30,
     "suffix": 1279,
-    "domain_rules": 1305,
+    "domain_rules": 1309,
     "path": "canonical/E-commerce.canonical.txt",
     "status": "generated"
   },
@@ -7596,6 +7618,18 @@
     "status": "generated"
   },
   {
+    "name": "Feastables",
+    "categories": [
+      "Brand Services",
+      "E-commerce"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Feastables.canonical.txt",
+    "status": "generated"
+  },
+  {
     "name": "Fedora",
     "categories": [
       "Developer"
@@ -7855,9 +7889,9 @@
       "Domestic aggregate",
       "Foreign Direct"
     ],
-    "exact": 107,
+    "exact": 108,
     "suffix": 371,
-    "domain_rules": 478,
+    "domain_rules": 479,
     "path": "canonical/Foreign Direct.canonical.txt",
     "status": "generated"
   },
@@ -8517,21 +8551,23 @@
     "categories": [
       "Brand Bundles"
     ],
-    "exact": 38,
-    "suffix": 789,
-    "domain_rules": 827,
+    "exact": 40,
+    "suffix": 788,
+    "domain_rules": 828,
     "path": "canonical/Google.canonical.txt",
     "status": "generated",
     "preserve_exact": [
       "accounts.google.com",
       "accounts.youtube.com",
       "encrypted-tbn2.gstatic.com",
+      "googleplus.com",
       "i.ytimg.com",
       "rr1---sn-a5msen7z.googlevideo.com",
       "signaler-pa.clients6.google.com",
       "waa-pa.clients6.google.com",
       "www.google.com",
       "www.google.com.hk",
+      "www.googleplus.com",
       "www.youtube.com",
       "yt3.ggpht.com"
     ],
@@ -10332,9 +10368,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 1,
     "suffix": 14,
-    "domain_rules": 14,
+    "domain_rules": 15,
     "path": "canonical/JD Cloud.canonical.txt",
     "status": "generated",
     "preserve_suffix": [
@@ -10562,6 +10598,17 @@
     "suffix": 0,
     "domain_rules": 1,
     "path": "canonical/Job910.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "JoyBuy",
+    "categories": [
+      "E-commerce"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/JoyBuy.canonical.txt",
     "status": "generated"
   },
   {
@@ -11021,9 +11068,9 @@
     "categories": [
       "China-Native"
     ],
-    "exact": 0,
+    "exact": 1,
     "suffix": 35,
-    "domain_rules": 35,
+    "domain_rules": 36,
     "path": "canonical/Kuaishou.canonical.txt",
     "status": "generated"
   },
@@ -11774,6 +11821,18 @@
     "suffix": 1,
     "domain_rules": 1,
     "path": "canonical/Lunar Bank.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "Lunchly",
+    "categories": [
+      "Brand Services",
+      "E-commerce"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/Lunchly.canonical.txt",
     "status": "generated"
   },
   {
@@ -12752,6 +12811,40 @@
     "suffix": 65,
     "domain_rules": 67,
     "path": "canonical/Mozilla.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "MrBeast",
+    "categories": [
+      "Brand Services",
+      "E-commerce"
+    ],
+    "exact": 1,
+    "suffix": 0,
+    "domain_rules": 1,
+    "path": "canonical/MrBeast.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "MrBeast Burger",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/MrBeast Burger.canonical.txt",
+    "status": "generated"
+  },
+  {
+    "name": "MrBeast Jobs",
+    "categories": [
+      "Brand Services"
+    ],
+    "exact": 2,
+    "suffix": 0,
+    "domain_rules": 2,
+    "path": "canonical/MrBeast Jobs.canonical.txt",
     "status": "generated"
   },
   {
@@ -13998,8 +14091,8 @@
     "categories": [
       "Payments Intl"
     ],
-    "exact": 3,
-    "suffix": 232,
+    "exact": 4,
+    "suffix": 231,
     "domain_rules": 235,
     "path": "canonical/PayPal.canonical.txt",
     "status": "generated"
@@ -14031,8 +14124,8 @@
     "categories": [
       "Payments Intl"
     ],
-    "exact": 45,
-    "suffix": 661,
+    "exact": 46,
+    "suffix": 660,
     "domain_rules": 706,
     "path": "canonical/Payments Intl.canonical.txt",
     "status": "generated"
@@ -18815,11 +18908,15 @@
     "categories": [
       "Brand Bundles"
     ],
-    "exact": 8,
+    "exact": 10,
     "suffix": 2,
-    "domain_rules": 10,
+    "domain_rules": 12,
     "path": "canonical/Vercel.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_exact": [
+      "turborepo.dev",
+      "v0.app"
+    ]
   },
   {
     "name": "Vercel v0",

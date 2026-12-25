@@ -441,6 +441,18 @@
           "value": "rr1---sn-a5msen7z.googlevideo.com",
           "evidence_url": "https://github.com/v2fly/domain-list-community/blob/fbb87d2f0aae61a10d7c06287e97bf3ef120f701/data/youtube#L6",
           "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "googleplus.com",
+          "evidence_url": "https://googleplus.com/",
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "www.googleplus.com",
+          "evidence_url": "https://www.googleplus.com/",
+          "preserve_in_brand": true
         }
       ],
       "evidence_note": "Google 总包保留账号、YouTube、Gemini 官方网络要求和上游固定主机的精确锚点。Gemini 防火墙清单只证明连接依赖，不证明这些主机专属于 Gemini；产品细则仍按 Google Account、Google AI 和 YouTube 分开维护。",
@@ -1236,8 +1248,26 @@
           "kind": "exact",
           "value": "security.vercel.com",
           "evidence_url": "https://vercel.com/"
+        },
+        {
+          "kind": "exact",
+          "value": "turborepo.dev",
+          "evidence_url": "https://raw.githubusercontent.com/vercel/turborepo/main/README.md",
+          "preserve_in_brand": true
+        },
+        {
+          "kind": "exact",
+          "value": "v0.app",
+          "evidence_url": "https://vercel.com/blog/v0-app",
+          "preserve_in_brand": true
         }
-      ]
+      ],
+      "purposes": {
+        "Developer": [
+          "turborepo.dev",
+          "v0.app"
+        ]
+      }
     },
     {
       "name": "Zendesk",

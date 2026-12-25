@@ -1,13 +1,15 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 10
+# Updated: 2026/12/25
+# Rule Count: 12
 
 host,ai-sdk.dev,proxy
 host,assets.vercel.com,proxy
 host,community.vercel.com,proxy
 host,security.vercel.com,proxy
 host,skills.sh,proxy
+host,turborepo.dev,proxy
+host,v0.app,proxy
 host,vercel.com,proxy
 host,vercel.live,proxy
 host,vercel.store,proxy

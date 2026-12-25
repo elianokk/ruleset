@@ -1,154 +1,290 @@
-import datetime as dt, json, sys
+import datetime as dt
+import json
+import unittest
+from copy import deepcopy
 from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parent))
-from build import parse_source_text, compact, is_domain_overlap, under_domain_roots, BuildError
-from lifecycle import fail_record
+from unittest.mock import patch
 
-# Input is a domain-only set; comments and duplicates are handled without needing company labels.
-text='# Total Lines: 10002 | Updated: 2026-12-10 13:48:53\n'+'\n'.join(f'd{i}.example.com' for i in range(10001))+'\nd1.example.com\n'
-domains,meta=parse_source_text(text,min_domains=10000)
-assert len(domains)==10001 and meta['declared_lines']==10002
-try: parse_source_text('# Total Lines: 3\na.example.com\n',min_domains=1)
-except BuildError: pass
-else: raise AssertionError('declared count collapse should fail')
-assert is_domain_overlap('chat.openai.com','DOMAIN-SUFFIX','openai.com')
-assert is_domain_overlap('openai.com','DOMAIN-SUFFIX','chat.openai.com')
-assert not is_domain_overlap('example.cn','DOMAIN-SUFFIX','openai.com')
-assert under_domain_roots('api.didiglobal.com', {'didiglobal.com'})
-assert under_domain_roots('lazada.com', {'lazada.com'})
-assert under_domain_roots('tenant.qcloud.com', {'qcloud.com'})
-assert under_domain_roots('cosbj.myqcloud.com', {'myqcloud.com'})
-assert not under_domain_roots('notdidiglobal.com', {'didiglobal.com'})
-assert compact({'api.example.com'},{'example.com','sub.example.com'})==([],['example.com'])
-start=dt.date(2026,12,1); rec={}
-for offset in range(10):
-    day=start+dt.timedelta(days=offset)
-    rec,dead=fail_record('no-such-domain.invalid',rec,day,'NXDOMAIN')
-    assert not dead
-assert rec['failure_streak']==10 and rec['next_check_at']==(start+dt.timedelta(days=12)).isoformat()
-for offset in (12,15):
-    rec,dead=fail_record('no-such-domain.invalid',rec,start+dt.timedelta(days=offset),'NXDOMAIN')
-    assert not dead
-rec,dead=fail_record('no-such-domain.invalid',rec,start+dt.timedelta(days=18),'NXDOMAIN')
-assert dead and rec['observation_failures']==3
-# Classification output is a build gate: a named category member cannot vanish silently.
-repo=Path(__file__).resolve().parents[1]
-classification_path=repo/'.ruleset'/'classification-report.json'
-manifest_path=repo/'.ruleset'/'manifest.json'
-dispositions_path=repo/'.ruleset'/'source-dispositions.json'
-if classification_path.exists() and manifest_path.exists() and dispositions_path.exists():
-    report=json.loads(classification_path.read_text(encoding='utf-8'))
-    manifest=json.loads(manifest_path.read_text(encoding='utf-8'))
-    dispositions=json.loads(dispositions_path.read_text(encoding='utf-8'))
-    shrink_path=repo/'.ruleset'/'classification-shrink-report.json'
-    if shrink_path.exists():
-        shrink=json.loads(shrink_path.read_text(encoding='utf-8'))
-        assert shrink.get('status') == 'passed', 'classification attempted an unreviewed shrink'
-        assert shrink.get('removed_facts', 0) == 0, 'canonical facts were removed by classification'
-    by_name={x['name']:x for x in manifest}
-    assert len(dispositions)==report['source_tags'], 'some upstream files lack a disposition'
-    assert not report.get('category_member_build_failures'), 'a named category member failed classification'
-    assert not any(x.get('reason_code') in {'unexplained-empty', 'source-present-unresolved'} for x in report.get('empty_items', [])), 'a source-backed empty ruleset was not accounted for'
-    assert by_name.get('BBC',{}).get('domain_rules',0)>0, 'BBC upstream category members were cleared'
-    assert by_name.get('Apple Intelligence',{}).get('categories')==['AI Intl']
-    empty_by_name={x['name']:x for x in report.get('empty_items',[])}
-    assert by_name.get('Alibaba Cloud',{}).get('domain_rules',0)>0
-    assert 'Alibaba Cloud' not in empty_by_name
-    character_ai=by_name.get('Character AI',{})
-    assert character_ai.get('domain_rules',0)>=2, 'Character AI endpoint seed was not generated'
-    character_rules=set((repo/'.ruleset'/'canonical'/'Character AI.canonical.txt').read_text(encoding='utf-8').splitlines())
-    assert {'DOMAIN,character.ai','DOMAIN,support.character.ai'} <= character_rules
-    character_status=next((x for x in report.get('requested_status',[]) if x.get('output_name')=='Character AI'),{})
-    assert character_status.get('status')=='generated' and character_status.get('portable_rules',0)>=2
-    assert not any(line=='DOMAIN-SUFFIX,alibabacloud.com' for line in (repo/'.ruleset'/'canonical'/'China-Native.canonical.txt').read_text(encoding='utf-8').splitlines())
-    region_exceptions=report.get('source_region_exceptions',[])
-    assert len([r for r in region_exceptions if r.get('value') not in {'qq.com','weibo.com'}])==4
-    assert {'qq.com','weibo.com'} <= {r['value'] for r in region_exceptions}
-    for name,host in [('QQ','qq.com'),('Tencent','qq.com'),
-                      ('Weibo','weibo.com'),('Sina','weibo.com')]:
-        rules=(repo/'.ruleset'/'canonical'/(name+'.canonical.txt')).read_text(encoding='utf-8').splitlines()
-        assert 'DOMAIN-SUFFIX,'+host in rules, (name,host)
-    wechat = (repo/'.ruleset'/'canonical'/'WeChat.canonical.txt').read_text(encoding='utf-8').splitlines()
-    assert {
-        'DOMAIN-SUFFIX,wechat.com',
-        'DOMAIN-SUFFIX,weixin.com',
-        'DOMAIN,weixin.qq.com',
-        'DOMAIN,api.weixin.qq.com',
-        'DOMAIN,mp.weixin.qq.com',
-        'DOMAIN,open.weixin.qq.com',
-        'DOMAIN,api.mch.weixin.qq.com',
-        'DOMAIN,api2.mch.weixin.qq.com',
-        'DOMAIN,pay.weixin.qq.com',
-        'DOMAIN-SUFFIX,wechatpay.cn',
-    } <= set(wechat)
-    assert 'DOMAIN-SUFFIX,weixinbridge.com' not in wechat
-    assert 'DOMAIN-SUFFIX,weixin110.qq.com' not in wechat
-    for name in ('Qwen Intl','Alibaba Model Studio Intl','Kimi Intl','Z.ai','MiniMax Intl',
-                 'Tencent Hunyuan Intl','BytePlus ModelArk','Baidu Qianfan Intl','StepFun Intl','Kling AI Intl'):
-        assert by_name[name]['domain_rules'] and 'AI Intl' in by_name[name]['categories'], name
-    for name in ('Tencent Hunyuan','Baidu Qianfan','StepFun'):
-        assert 'China-Native' in by_name[name]['categories'], name
-    for name in ('DeepSeek Global','ByteDance Seed','Baidu ERNIE','Kling AI Media','Tencent Hunyuan Shared'):
-        assert by_name[name]['categories']==['Standalone'], name
-    alibaba_cloud=(repo/'.ruleset'/'canonical'/'Alibaba Cloud.canonical.txt').read_text(encoding='utf-8')
-    assert all(f'DOMAIN,{d}' in alibaba_cloud for d in ('account-cn.alibabacloud.com','api.alibabacloud.com','cn.alibabacloud.com','status.alibabacloud.com'))
-    assert by_name.get('Bahamut',{}).get('categories')==['Games Intl','Media Intl']
-    for category in ('AI Intl','Games Intl','News Intl','Media Intl','Social Intl','Payments Intl','Crypto','Banks'):
-        assert by_name.get(category,{}).get('domain_rules',0)>0, f'empty category aggregate: {category}'
-    business_catalog=json.loads((repo/'.ruleset'/'registry'/'business-catalog.json').read_text(encoding='utf-8'))
-    functional_names=[item['name'] for item in business_catalog['functional_categories']]
-    for category in functional_names:
-        assert by_name.get(category,{}).get('domain_rules',0)>0, f'empty functional category: {category}'
-    brand_rows={item['name']:item for item in business_catalog['brands']}
-    assert {'Google','Apple','Amazon','Microsoft','Meta','NVIDIA','Cloudflare'} <= brand_rows.keys()
-    for brand in brand_rows:
-        row=by_name.get(brand,{})
-        assert row.get('domain_rules',0)>0, f'empty brand bundle: {brand}'
-        assert 'Brand Bundles' in row.get('categories', []), f'incorrect brand category: {brand}'
-        assert not any(name.casefold()==(brand+' all').casefold() for name in by_name), f'unwanted All suffix for {brand}'
-        for member in brand_rows[brand]['members']:
-            assert by_name.get(member,{}).get('domain_rules',0)>0, f'missing brand product detail: {brand} / {member}'
-    for product in business_catalog['products']:
-        assert by_name.get(product['name'],{}).get('domain_rules',0)>0, f'empty brand product rule: {product["name"]}'
-    assert 'YouTube Music' in brand_rows['Google']['members']
-    assert 'Media Intl' in by_name['YouTube Music']['categories']
-    assert 'Google Music' not in by_name
-    google_account=(repo/'.ruleset'/'canonical'/'Google Account.canonical.txt').read_text(encoding='utf-8').splitlines()
-    google_drive=(repo/'.ruleset'/'canonical'/'Google Drive.canonical.txt').read_text(encoding='utf-8').splitlines()
-    google_search=(repo/'.ruleset'/'canonical'/'Google Search.canonical.txt').read_text(encoding='utf-8').splitlines()
-    assert 'DOMAIN-SUFFIX,accounts.google.com' in google_account
-    assert 'DOMAIN-SUFFIX,drive.google.com' in google_drive
-    assert 'DOMAIN,www.google.com' in google_search
-    brand_coverage=json.loads((repo/'.ruleset'/'brand-coverage.json').read_text(encoding='utf-8'))
-    assert {item['name'] for item in brand_coverage['brands']}==set(brand_rows)
-    apple_detail = {'App Store', 'Siri', 'TestFlight', 'Apple Pay', 'Apple Maps', 'Apple Account',
-                    'FaceTime', 'iMessage', 'HomeKit', 'Shazam', 'Apple Podcasts', 'APNs'}
-    assert apple_detail <= set(next(b['products'] for b in brand_coverage['brands'] if b['name'] == 'Apple'))
-    assert not {'Gemini', 'Google Gemini', 'Messenger'} & by_name.keys()
-    assert 'AI Intl' in by_name['Google AI']['categories']
-    assert 'Google AI' in next(b['products'] for b in brand_coverage['brands'] if b['name'] == 'Google')
-    for service in ('Telegram', 'WhatsApp', 'Slack', 'Discord', 'LINE', 'Facebook Messenger'):
-        assert {'Communication', 'Social Intl'} <= set(by_name[service]['categories']), service
-    assert by_name.get('TikTok',{}).get('categories')==['Media Intl']
-    assert by_name.get('JPMorgan Chase US',{}).get('categories')==['Banks']
-    airwallex=by_name.get('Airwallex',{})
-    assert airwallex.get('categories')==['Payments Intl'] and airwallex.get('domain_rules',0)>0, 'Airwallex classification was dropped'
-    airwallex_canonical=(repo/'.ruleset'/'canonical'/'Airwallex.canonical.txt').read_text(encoding='utf-8')
-    assert 'DOMAIN-SUFFIX,airwallex.com' in airwallex_canonical, 'Airwallex root was not generated'
-    apple=by_name.get('AppleUpdate',{})
-    assert apple.get('domain_rules',0)>0, 'Apple Update ruleset was not generated'
-    apple_canonical=(repo/'.ruleset'/'canonical'/'AppleUpdate.canonical.txt').read_text(encoding='utf-8')
-    apple_update_suffixes=('appldnld.apple.com','gdmf.apple.com','mesu.apple.com','xp.apple.com')
-    assert all(f'DOMAIN-SUFFIX,{host}' in apple_canonical for host in apple_update_suffixes), 'Apple Update upstream suffix hosts are missing'
-    assert 'DOMAIN,ns.itunes.apple.com' in apple_canonical, 'Apple Update caller-provided exact host is missing'
-    assert all(f'DOMAIN,{host}' not in apple_canonical for host in apple_update_suffixes), 'Apple Update upstream suffix scope was narrowed to exact'
-    assert 'Alipay MO' in by_name and 'Alipay Macau' not in by_name
-    assert 'Princess Connect JP' in by_name and 'Princess Connect Japan' not in by_name
-    assert not any(x['name']=='ClawHub China' for x in manifest)
-    from review import load as load_reviews
-    global_direct = {r['name'] for r in load_reviews() if r.get('action') == 'approve'
-                     and r.get('category') == 'Foreign Direct' and r.get('scope') == 'global'}
-    assert all(x['name'].endswith(' CN') or x['name'] in global_direct
-               for x in manifest if 'Foreign Direct' in x.get('categories',[])
-               and x['name'] not in ('Foreign Direct','China'))
-print(json.dumps({'source_parser':'passed','cross_category_overlap':'passed','lifecycle_10_plus_3_6_9':'passed','classification_accountability':'passed'}))
+from build import BuildError, compact, is_domain_overlap, parse_source_text, under_domain_roots
+from lifecycle import fail_record, held_retirements, probe_domain, read_jsonl, resolver_health
+
+
+class PipelineTests(unittest.TestCase):
+    def test_source_parser(self):
+        text = ('# Total Lines: 10002 | Updated: 2026-12-10 13:48:53\n'
+                + '\n'.join(f'd{i}.example.com' for i in range(10001)) + '\nd1.example.com\n')
+        domains, meta = parse_source_text(text, min_domains=10000)
+        self.assertEqual(len(domains), 10001)
+        self.assertEqual(meta['declared_lines'], 10002)
+        with self.assertRaises(BuildError):
+            parse_source_text('# Total Lines: 3\na.example.com\n', min_domains=1)
+
+    def test_cross_category_overlap(self):
+        self.assertTrue(is_domain_overlap('chat.openai.com', 'DOMAIN-SUFFIX', 'openai.com'))
+        self.assertTrue(is_domain_overlap('openai.com', 'DOMAIN-SUFFIX', 'chat.openai.com'))
+        self.assertFalse(is_domain_overlap('example.cn', 'DOMAIN-SUFFIX', 'openai.com'))
+        self.assertTrue(under_domain_roots('api.didiglobal.com', {'didiglobal.com'}))
+        self.assertTrue(under_domain_roots('lazada.com', {'lazada.com'}))
+        self.assertTrue(under_domain_roots('tenant.qcloud.com', {'qcloud.com'}))
+        self.assertTrue(under_domain_roots('cosbj.myqcloud.com', {'myqcloud.com'}))
+        self.assertFalse(under_domain_roots('notdidiglobal.com', {'didiglobal.com'}))
+        self.assertEqual(compact({'api.example.com'}, {'example.com', 'sub.example.com'}), ([], ['example.com']))
+
+    def test_nxdomain_for_alias_target_cannot_retire_the_alias(self):
+        import dns.message
+        import dns.rcode
+        import dns.resolver
+        import dns.rrset
+
+        query = dns.message.make_query('alias.invalid.', 'A')
+        name = query.question[0].name
+        reply = dns.message.make_response(query)
+        reply.set_rcode(dns.rcode.NXDOMAIN)
+        missing = dns.resolver.NXDOMAIN(qnames=[name], responses={name: reply})
+        with patch('dns.resolver.Resolver.resolve', side_effect=missing):
+            self.assertEqual(probe_domain('alias.invalid')[0], 'fail')
+            reply.answer.append(dns.rrset.from_text(name, 60, 'IN', 'CNAME', 'missing.invalid.'))
+            self.assertEqual(probe_domain('alias.invalid')[0], 'inconclusive')
+
+    def test_failure_requires_two_distinct_resolvers(self):
+        with patch('lifecycle.query', return_value=('nxdomain', 'NXDOMAIN')):
+            for servers in ([], ['1.1.1.1'], ['1.1.1.1', '1.1.1.1']):
+                with self.subTest(servers=servers), patch('lifecycle.RESOLVERS', servers):
+                    self.assertEqual(probe_domain('test.invalid')[0], 'inconclusive')
+            self.assertEqual(probe_domain('test.invalid')[0], 'fail')
+
+    def failed_days(self, days):
+        rec = {}
+        for day in days:
+            rec, dead = fail_record('test.invalid', rec, dt.date(2026, 12, day), 'NXDOMAIN')
+            self.assertFalse(dead)
+        return rec
+
+    def test_early_or_repeated_checks_do_not_advance_failure_evidence(self):
+        rec = self.failed_days(range(19, 29))
+        for day in (27, 28, 29, 30):
+            with self.subTest(day=day):
+                before = deepcopy(rec)
+                rec, dead = fail_record('test.invalid', rec, dt.date(2026, 12, day), 'NXDOMAIN')
+                self.assertFalse(dead)
+                self.assertEqual(rec, before)
+        rec, dead = fail_record('test.invalid', rec, dt.date(2026, 12, 31), 'NXDOMAIN')
+        self.assertFalse(dead)
+        self.assertEqual(rec['observation_failures'], 1)
+        self.assertEqual(rec['next_check_at'], '2027-01-03')
+
+    def test_late_observation_keeps_day_six_and_nine_anchored_to_qualification(self):
+        rec = self.failed_days(range(1, 11))
+        # No conclusive result on Dec 13. Only the Dec 14 retry provides evidence.
+        rec, dead = fail_record('test.invalid', rec, dt.date(2026, 12, 14), 'NXDOMAIN')
+        self.assertFalse(dead)
+        self.assertEqual(rec['next_check_at'], '2026-12-16')
+        rec, dead = fail_record('test.invalid', rec, dt.date(2026, 12, 16), 'NXDOMAIN')
+        self.assertFalse(dead)
+        self.assertEqual(rec['next_check_at'], '2026-12-19')
+        rec, dead = fail_record('test.invalid', rec, dt.date(2026, 12, 19), 'NXDOMAIN')
+        self.assertTrue(dead)
+        self.assertEqual([x['date'] for x in rec['observations']], ['2026-12-14', '2026-12-16', '2026-12-19'])
+
+    def test_stale_schedule_cannot_turn_day_seven_into_final_observation(self):
+        rec = self.failed_days((*range(1, 11), 13, 16))
+        for invalid in ('2026-12-17', 'invalid', None):
+            with self.subTest(next_check_at=invalid):
+                record = dict(rec, observations=rec['observations'].copy(), next_check_at=invalid)
+                record, dead = fail_record('test.invalid', record, dt.date(2026, 12, 17), 'NXDOMAIN')
+                self.assertFalse(dead)
+                self.assertEqual(len(record['observations']), 2)
+
+    def test_duplicate_lifecycle_rows_cannot_overwrite_history(self):
+        lines = ('{"domain":"test.invalid","last_result":"success"}\n'
+                 '{"kind":"domain","value":"test.invalid","last_result":"fail"}\n')
+        with patch.object(Path, 'exists', return_value=True), patch.object(Path, 'read_text', return_value=lines):
+            with self.assertRaisesRegex(ValueError, 'temporary.jsonl:2.*domain:test.invalid'):
+                read_jsonl(Path('temporary.jsonl'))
+
+    def test_dns_error_marks_resolver_unhealthy_instead_of_aborting_the_check(self):
+        import dns.resolver
+
+        with patch('dns.resolver.Resolver.resolve', side_effect=dns.resolver.YXDOMAIN()):
+            self.assertEqual(resolver_health('1.1.1.1'), {
+                'healthy': False, 'positive': 'inconclusive', 'negative': 'inconclusive',
+            })
+
+    def test_conflicting_active_and_dead_records_stop_before_probing(self):
+        import lifecycle
+
+        row = {'kind': 'domain', 'value': 'test.invalid'}
+        active = {'domain:test.invalid': dict(row, status='active')}
+        dead = {'domain:test.invalid': dict(row, status='dead')}
+        with (patch('lifecycle.snapshot_domains', return_value=set()),
+              patch('lifecycle.read_jsonl', side_effect=[active, dead]),
+              patch('lifecycle.load_rows', return_value=[]),
+              patch('lifecycle.resolver_health', side_effect=AssertionError('unexpected health check')),
+              patch('lifecycle.write_if_changed') as write):
+            with self.assertRaisesRegex(ValueError, 'domain:test.invalid'):
+                lifecycle.main()
+            write.assert_not_called()
+
+    def test_duplicate_observation_dates_cannot_supply_two_failures(self):
+        record = dict(domain='test.invalid', first_failure_at='2026-12-01', failure_streak=10,
+                      qualified_at='2026-12-10',
+                      last_checked_at='2026-12-16', observation_failures=2,
+                      observations=[{'date': '2026-12-13'}, {'date': '2026-12-13'}])
+        with (patch.object(Path, 'exists', return_value=True),
+              patch.object(Path, 'read_text', return_value=json.dumps(record))):
+            with self.assertRaisesRegex(ValueError, 'temporary.jsonl:1.*observation'):
+                read_jsonl(Path('temporary.jsonl'))
+
+    def test_dead_rechecks_are_neither_new_failures_nor_pending_retirements(self):
+        rows = {str(i): dict(status='dead', last_result='fail', observations=[{}, {}, {}])
+                for i in range(100)}
+        rows['pending'] = dict(status='temporary', last_result='fail', observations=[{}, {}])
+        outcomes = {key: ('fail', []) for key in rows}
+        self.assertEqual(held_retirements(outcomes, rows), (set(), None))
+
+    def test_invalid_failure_dates_cannot_qualify_for_retirement(self):
+        row = dict(domain='test.invalid', first_failure_at='2026-12-01', last_result='fail',
+                   last_checked_at='2026-12-09', failure_streak=9, observations=[])
+        for change in (dict(first_failure_at='2026-12-05'), dict(failure_streak=11),
+                       dict(failure_streak=10, qualified_at='2026-12-09')):
+            with (self.subTest(change=change), patch.object(Path, 'exists', return_value=True),
+                  patch.object(Path, 'read_text', return_value=json.dumps(row | change)),
+                  self.assertRaisesRegex(ValueError, 'temporary.jsonl:1.*failure')):
+                read_jsonl(Path('temporary.jsonl'))
+
+    def test_lifecycle_10_plus_3_6_9(self):
+        rec = self.failed_days(range(1, 11))
+        self.assertEqual(rec['failure_streak'], 10)
+        self.assertEqual(rec['next_check_at'], '2026-12-13')
+        for day in (13, 16, 19):
+            rec, dead = fail_record('test.invalid', rec, dt.date(2026, 12, day), 'NXDOMAIN')
+            self.assertEqual(dead, day == 19)
+        self.assertEqual(rec['observation_failures'], 3)
+
+    def test_classification_accountability(self):
+        state = Path(__file__).resolve().parents[1] / '.ruleset'
+        classification_path = state / 'classification-report.json'
+        manifest_path = state / 'manifest.json'
+        dispositions_path = state / 'source-dispositions.json'
+        if not all(path.exists() for path in (classification_path, manifest_path, dispositions_path)):
+            self.skipTest('Classification reports unavailable')
+
+        def canonical(name):
+            return set((state / 'canonical' / (name + '.canonical.txt')).read_text('utf-8').splitlines())
+
+        report = json.loads(classification_path.read_bytes())
+        manifest = json.loads(manifest_path.read_bytes())
+        dispositions = json.loads(dispositions_path.read_bytes())
+        shrink_path = state / 'classification-shrink-report.json'
+        if shrink_path.exists():
+            shrink = json.loads(shrink_path.read_bytes())
+            self.assertEqual(shrink.get('status'), 'passed', 'classification attempted an unreviewed shrink')
+            self.assertEqual(shrink.get('removed_facts', 0), 0, 'canonical facts were removed by classification')
+        by_name = {row['name']: row for row in manifest}
+
+        def require_domains(name, minimum=1):
+            self.assertGreaterEqual(by_name.get(name, {}).get('domain_rules', 0), minimum, name)
+
+        self.assertEqual(len(dispositions), report['source_tags'], 'some upstream files lack a disposition')
+        self.assertFalse(report.get('category_member_build_failures'), 'a named category member failed classification')
+        empty = report.get('empty_items', [])
+        self.assertFalse([row for row in empty if row.get('reason_code') in {
+            'unexplained-empty', 'source-present-unresolved'}], 'unaccounted source-backed empty ruleset')
+        require_domains('BBC')
+        self.assertEqual(by_name['Apple Intelligence']['categories'], ['AI Intl'])
+        require_domains('Alibaba Cloud')
+        self.assertNotIn('Alibaba Cloud', {row['name'] for row in empty})
+        require_domains('Character AI', 2)
+        self.assertLessEqual({'DOMAIN,character.ai', 'DOMAIN,support.character.ai'}, canonical('Character AI'))
+        status = next((x for x in report.get('requested_status', []) if x.get('output_name') == 'Character AI'), {})
+        self.assertEqual(status.get('status'), 'generated')
+        self.assertGreaterEqual(status.get('portable_rules', 0), 2)
+        self.assertNotIn('DOMAIN-SUFFIX,alibabacloud.com', canonical('China-Native'))
+        region_exceptions = report.get('source_region_exceptions', [])
+        self.assertEqual(sum(r.get('value') not in {'qq.com', 'weibo.com'} for r in region_exceptions), 4)
+        self.assertLessEqual({'qq.com', 'weibo.com'}, {r['value'] for r in region_exceptions})
+        for name, host in [('QQ', 'qq.com'), ('Tencent', 'qq.com'), ('Weibo', 'weibo.com'), ('Sina', 'weibo.com')]:
+            self.assertIn('DOMAIN-SUFFIX,' + host, canonical(name), name)
+        wechat = canonical('WeChat')
+        self.assertLessEqual({
+            'DOMAIN-SUFFIX,wechat.com', 'DOMAIN-SUFFIX,weixin.com', 'DOMAIN,weixin.qq.com',
+            'DOMAIN,api.weixin.qq.com', 'DOMAIN,mp.weixin.qq.com', 'DOMAIN,open.weixin.qq.com',
+            'DOMAIN,api.mch.weixin.qq.com', 'DOMAIN,api2.mch.weixin.qq.com', 'DOMAIN,pay.weixin.qq.com',
+            'DOMAIN-SUFFIX,wechatpay.cn',
+        }, wechat)
+        self.assertNotIn('DOMAIN-SUFFIX,weixinbridge.com', wechat)
+        self.assertNotIn('DOMAIN-SUFFIX,weixin110.qq.com', wechat)
+        for name in ('Qwen Intl', 'Alibaba Model Studio Intl', 'Kimi Intl', 'Z.ai', 'MiniMax Intl',
+                     'Tencent Hunyuan Intl', 'BytePlus ModelArk', 'Baidu Qianfan Intl', 'StepFun Intl', 'Kling AI Intl'):
+            require_domains(name)
+            self.assertIn('AI Intl', by_name[name]['categories'], name)
+        for name in ('Tencent Hunyuan', 'Baidu Qianfan', 'StepFun'):
+            self.assertIn('China-Native', by_name[name]['categories'], name)
+        for name in ('DeepSeek Global', 'ByteDance Seed', 'Baidu ERNIE', 'Kling AI Media', 'Tencent Hunyuan Shared'):
+            self.assertEqual(by_name[name]['categories'], ['Standalone'], name)
+        alibaba_cloud = canonical('Alibaba Cloud')
+        for host in ('account-cn.alibabacloud.com', 'api.alibabacloud.com', 'cn.alibabacloud.com', 'status.alibabacloud.com'):
+            self.assertIn('DOMAIN,' + host, alibaba_cloud)
+        self.assertEqual(by_name['Bahamut']['categories'], ['Games Intl', 'Media Intl'])
+        for category in ('AI Intl', 'Games Intl', 'News Intl', 'Media Intl', 'Social Intl', 'Payments Intl', 'Crypto', 'Banks'):
+            require_domains(category)
+        catalog = json.loads((state / 'registry' / 'business-catalog.json').read_bytes())
+        for item in catalog['functional_categories']:
+            require_domains(item['name'])
+        brands = {item['name']: item for item in catalog['brands']}
+        self.assertLessEqual({'Google', 'Apple', 'Amazon', 'Microsoft', 'Meta', 'NVIDIA', 'Cloudflare'}, brands.keys())
+        folded_names = {name.casefold() for name in by_name}
+        for name, brand in brands.items():
+            require_domains(name)
+            self.assertIn('Brand Bundles', by_name[name]['categories'], name)
+            self.assertNotIn((name + ' all').casefold(), folded_names)
+            for member in brand['members']:
+                require_domains(member)
+        for product in catalog['products']:
+            require_domains(product['name'])
+        self.assertIn('YouTube Music', brands['Google']['members'])
+        self.assertIn('Media Intl', by_name['YouTube Music']['categories'])
+        self.assertNotIn('Google Music', by_name)
+        self.assertIn('DOMAIN-SUFFIX,accounts.google.com', canonical('Google Account'))
+        self.assertIn('DOMAIN-SUFFIX,drive.google.com', canonical('Google Drive'))
+        self.assertIn('DOMAIN,www.google.com', canonical('Google Search'))
+        coverage = json.loads((state / 'brand-coverage.json').read_bytes())
+        products = {}
+        for item in coverage['brands']:
+            products.setdefault(item['name'], set(item['products']))
+        self.assertEqual(set(products), set(brands))
+        apple_detail = {'App Store', 'Siri', 'TestFlight', 'Apple Pay', 'Apple Maps', 'Apple Account',
+                        'FaceTime', 'iMessage', 'HomeKit', 'Shazam', 'Apple Podcasts', 'APNs'}
+        self.assertLessEqual(apple_detail, products['Apple'])
+        self.assertFalse({'Gemini', 'Google Gemini', 'Messenger'} & by_name.keys())
+        self.assertIn('AI Intl', by_name['Google AI']['categories'])
+        self.assertIn('Google AI', products['Google'])
+        for service in ('Telegram', 'WhatsApp', 'Slack', 'Discord', 'LINE', 'Facebook Messenger'):
+            self.assertLessEqual({'Communication', 'Social Intl'}, set(by_name[service]['categories']), service)
+        self.assertEqual(by_name['TikTok']['categories'], ['Media Intl'])
+        self.assertEqual(by_name['JPMorgan Chase US']['categories'], ['Banks'])
+        require_domains('Airwallex')
+        self.assertEqual(by_name['Airwallex']['categories'], ['Payments Intl'])
+        self.assertIn('DOMAIN-SUFFIX,airwallex.com', canonical('Airwallex'))
+        require_domains('AppleUpdate')
+        apple_update = canonical('AppleUpdate')
+        for host in ('appldnld.apple.com', 'gdmf.apple.com', 'mesu.apple.com', 'xp.apple.com'):
+            self.assertIn('DOMAIN-SUFFIX,' + host, apple_update)
+            self.assertNotIn('DOMAIN,' + host, apple_update)
+        self.assertIn('DOMAIN,ns.itunes.apple.com', apple_update)
+        self.assertIn('Alipay MO', by_name)
+        self.assertNotIn('Alipay Macau', by_name)
+        self.assertIn('Princess Connect JP', by_name)
+        self.assertNotIn('Princess Connect Japan', by_name)
+        self.assertNotIn('ClawHub China', by_name)
+        from review import load as load_reviews
+        global_direct = {r['name'] for r in load_reviews() if r.get('action') == 'approve'
+                         and r.get('category') == 'Foreign Direct' and r.get('scope') == 'global'}
+        for item in manifest:
+            name = item['name']
+            if 'Foreign Direct' in item.get('categories', []) and name not in ('Foreign Direct', 'China'):
+                self.assertTrue(name.endswith(' CN') or name in global_direct, name)
+
+
+if __name__ == '__main__':
+    unittest.main()

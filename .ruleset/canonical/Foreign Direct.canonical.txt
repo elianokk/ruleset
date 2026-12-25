@@ -104,6 +104,7 @@ DOMAIN,www.bridgestone.com.cn
 DOMAIN,www.nike.com.cn
 DOMAIN,www.paypal.cn
 DOMAIN,www.pearsonpte.com.cn
+DOMAIN,www.volvocars.com.cn
 DOMAIN,www.volvotrucks.com.cn
 DOMAIN-SUFFIX,4008-517-517.cn
 DOMAIN-SUFFIX,a2z.org.cn

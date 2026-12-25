@@ -1,3 +1,4 @@
+DOMAIN,vm.jdcloud-api.com
 DOMAIN-SUFFIX,oss-internal.cn-east-1.jcloudcs.com
 DOMAIN-SUFFIX,oss-internal.cn-east-2.jcloudcs.com
 DOMAIN-SUFFIX,oss-internal.cn-north-1.jcloudcs.com

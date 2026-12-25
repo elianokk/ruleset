@@ -43,6 +43,16 @@ class CatalogTests(unittest.TestCase):
         del current['Service']
         self.assertEqual(audit(current, brands, {}, set())['status'], 'blocked')
 
+    def test_brand_exact_duplicate_of_same_suffix_requires_an_explicit_anchor(self):
+        host = 'example.com'
+        scopes = {'Example': {('exact', host), ('suffix', host)}}
+        brands = [{'name': 'Example'}]
+        result = audit(scopes, brands, {}, set())
+        self.assertEqual(result['status'], 'blocked')
+        self.assertEqual(result['redundant_aggregate_rules'][0]['covered_by'], '+.example.com')
+        preserved = audit(scopes, brands, {}, set(), preserve_exact={'Example': {host}})
+        self.assertEqual(preserved['status'], 'passed')
+
     def test_identical_subscription_report_distinguishes_exact_and_suffix(self):
         scopes = {'One': {('suffix', 'example.com')}, 'Two': {('suffix', 'example.com')},
                   'Three': {('exact', 'example.com')}}

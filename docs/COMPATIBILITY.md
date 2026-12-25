@@ -2,7 +2,7 @@
 
 [返回首页](../README.md)
 
-平台细则和汇总规则按完整域名或域名后缀匹配。pcdn、Ads、Privacy 和 Telemetry 还可能使用关键词、通配符或正则表达式，各客户端支持的范围见下表。
+域名规则可按完整域名或后缀匹配。例如，Google AI 和 AI Intl 都保留了 `generativelanguage.googleapis.com` 等 8 个接口的后缀规则。假设请求发往 `test.generativelanguage.googleapis.com`，后缀规则能匹配它，精确规则只匹配 `generativelanguage.googleapis.com` 本身。
 
 | 客户端 | 规则格式 | 拦截集合主订阅 |
 | :---: | :---: | :---: |
@@ -15,11 +15,17 @@
 | Shadowrocket | .list | .list |
 | sing-box | .srs / .json | SRS / JSON |
 
-Mihomo 和 Stash 的完整 YAML 使用 `classical` 类型，可保留 PCDN 经业务复核后发布的关键词、通配符和正则原式。对应 MRS 只保存域名和后缀。Egern 使用独立的关键词、通配符和正则集合。sing-box 只能使用关键词和正则，因此会把通配符转换为等价正则。Surge、Loon 和 Quantumult X 只接收能等价转换的通配符；Shadowrocket 的高级域名规则能力未在本仓库固定版本中确认，缺失原式会列入报告。
+Mihomo 和 Stash 的 Ads、pcdn 提供两种格式。完整 YAML 使用 `classical`，保留关键词、通配符和正则表达式。MRS 只收录精确域名和域名后缀。
 
-本仓库的 Ads 独立保护业务名单。Profiles 中的两份 Mihomo 示例使用第三方 Ads，其拦截范围由对方维护。如需使用本仓库的保护规则，请选用 Mihomo/Ads.yaml 和 classical 类型。
+Egern 分别保存关键词、通配符和正则表达式。生成 sing-box 订阅时，工具把通配符转成正则。生成 Surge、Loon、Quantumult X 和 Shadowrocket 订阅时，工具尝试把正则转成通配符。同一条正则可能展开为多条规则，因此各客户端的条数会有差异。
+
+[Profiles](../Profiles/) 中的两份 Mihomo 示例和 Loon 示例沿用第三方 AdRules，并单独匹配下文的两个 B 站上报地址。Mihomo 按 Ads 组的选择处理，Loon 用本地规则拒绝。要使用本仓库的业务放行名单，Mihomo 请选用 [Ads.yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ads.yaml) 并设置 `behavior: classical`，Loon 请选用 [Ads.lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ads.lsr)。
 
 ## 订阅迁移
+
+B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **pcdn**。`mcdn.bilivideo.com` 及其子域仍由 **pcdn** 拦截。自行搭配订阅时，请同时启用本仓库的 **Ads**，继续拦截 `data.bilibili.com` 和 `dataflow.biliapi.com` 两个上报地址。
+
+这两条 Ads 规则只匹配上报地址本身。`upos-sz-302kodo.bilivideo.com` 和 `upos-sz-302ppio.bilivideo.com` 仍在 pcdn 中。
 
 如果你用的是下表中的原订阅，请到对应的客户端页面复制新链接。使用 GeoSite 时，请改用表中的新分组名。
 
@@ -40,22 +46,22 @@ AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI
 
 | 集合 | 客户端 | 域名条数 | 主订阅总条数 | 未收录原式 |
 | :---: | :---: | :---: | :---: | :---: |
-| pcdn | Mihomo | 186 | 281 | 0 |
-| pcdn | Stash | 186 | 281 | 0 |
-| pcdn | Surge | 186 | 341 | 0 |
-| pcdn | Loon | 186 | 341 | 0 |
-| pcdn | Quantumult X | 186 | 282 | 1 |
-| pcdn | Egern | 186 | 281 | 0 |
-| pcdn | Shadowrocket | 186 | 282 | 1 |
-| pcdn | sing-box | 186 | 281 | 0 |
-| Ads | Mihomo | 4,493 | 4,498 | 0 |
-| Ads | Stash | 4,493 | 4,498 | 0 |
-| Ads | Surge | 4,493 | 4,497 | 1 |
-| Ads | Loon | 4,493 | 4,497 | 1 |
-| Ads | Quantumult X | 4,493 | 4,497 | 1 |
-| Ads | Egern | 4,493 | 4,498 | 0 |
-| Ads | Shadowrocket | 4,493 | 4,497 | 1 |
-| Ads | sing-box | 4,493 | 4,498 | 0 |
+| pcdn | Mihomo | 182 | 272 | 0 |
+| pcdn | Stash | 182 | 272 | 0 |
+| pcdn | Surge | 182 | 331 | 0 |
+| pcdn | Loon | 182 | 331 | 0 |
+| pcdn | Quantumult X | 182 | 272 | 1 |
+| pcdn | Egern | 182 | 272 | 0 |
+| pcdn | Shadowrocket | 182 | 272 | 1 |
+| pcdn | sing-box | 182 | 272 | 0 |
+| Ads | Mihomo | 4,495 | 4,500 | 0 |
+| Ads | Stash | 4,495 | 4,500 | 0 |
+| Ads | Surge | 4,495 | 4,499 | 1 |
+| Ads | Loon | 4,495 | 4,499 | 1 |
+| Ads | Quantumult X | 4,495 | 4,499 | 1 |
+| Ads | Egern | 4,495 | 4,500 | 0 |
+| Ads | Shadowrocket | 4,495 | 4,499 | 1 |
+| Ads | sing-box | 4,495 | 4,500 | 0 |
 | Trackers | Mihomo | 1,362 | 1,362 | 0 |
 | Trackers | Stash | 1,362 | 1,362 | 0 |
 | Trackers | Surge | 1,362 | 1,362 | 0 |
@@ -113,9 +119,9 @@ AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI
 | Privacy | Shadowrocket | 1,615 | 1,615 | 0 |
 | Privacy | sing-box | 1,615 | 1,615 | 0 |
 
-## 客户端无法表达的原式
+## 各客户端订阅中略过的原式
 
-下列原式仍保留在 `.ruleset/pcdn.txt` 和对应报告中。客户端无法表达时不使用更宽的关键词替代，避免扩大拦截范围。
+下列原式来自 [pcdn](../.ruleset/pcdn.txt) 和 [Ads](../.ruleset/Ads.txt)。本仓库在对应客户端的订阅中略过这些规则，避免用更宽的关键词误拦其他域名。
 
 <details>
 <summary>pcdn · Quantumult X：1 条</summary>

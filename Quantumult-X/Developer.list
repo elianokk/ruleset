@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 797
+# Updated: 2026/12/25
+# Rule Count: 799
 
 host,amp.akamaized.net,proxy
 host,android.googlesource.com,proxy
@@ -84,6 +84,8 @@ host,psg-int-eastus.cloudapp.net,proxy
 host,rink.hockeyapp.net,proxy
 host,signup.heroku.com,proxy
 host,sundry-star-net-geo.trafficmanager.net,proxy
+host,turborepo.dev,proxy
+host,v0.app,proxy
 host,vscode-sync-insiders.trafficmanager.net,proxy
 host,vscode-sync.trafficmanager.net,proxy
 host,vscode.blob.core.windows.net,proxy

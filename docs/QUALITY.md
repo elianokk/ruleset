@@ -2,7 +2,7 @@
 
 [返回首页](../README.md) · [构建流程](PIPELINE.md) · [逐项结果](../.ruleset/quality-report.json)
 
-本次核对 8 款客户端的 1,991 份订阅。65 个品牌涵盖登记的 148 项关联产品和区域细则。检查范围包括域名、IPv4 和 IPv6 网段。
+本次核对 8 款客户端的 1,999 份订阅。65 个品牌涵盖登记的 148 项关联产品和区域细则。检查范围包括域名、IPv4 和 IPv6 网段。
 
 ## 哪条规则先匹配
 
@@ -33,7 +33,7 @@
 
 - 已从 Ads 排除 Business Allow 的 28 个业务后缀，分别检查原域名、一级和二级子域名。无需启用可选的业务分流名单即可避开 Ads 拦截。
 - Google 官方 Gemini 防火墙清单的 34 个主机都在 Google AI、Google 和 AI Intl 中。
-- 使用 2179 个正常业务样本检查 9 份拦截规则，均未命中。测试包含关键词和正则表达式，未实际登录或交易。
+- 使用 2196 个正常业务样本检查 9 份拦截规则，均未命中。测试包含关键词和正则表达式，未实际登录或交易。
 - 301 组分流测试核对产品、品牌、业务汇总和直连的匹配顺序。例如，多邻国考试中国站 `englishtest.duolingo.cn` 走外企直连，国际站 `englishtest.duolingo.com` 保留在 Duolingo。
 - 示例中的拦截规则先匹配 9 个统计和追踪主机。例如，`metrics.icloud.com` 命中 Ads，`icloud.com` 仍可正常匹配 iCloud。
 - 单独核对共享托管平台上的 22 个业务主机。把整个平台的后缀加入订阅会中止发布。
@@ -60,17 +60,17 @@ Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社�
 
 [注册资料](../.ruleset/registry/registration-evidence.json)按 2026-12-15 的查询结果记录。待核对域名中，134 个登记在 Meta 或 Instagram 名下。另有 0 个域名的来源或匹配范围与登记时不同。登记信息无法确认登录、支付等用途。这些域名继续留在复核清单，放行规则不变。
 
-以下订阅中的候选域名还缺少与当前规则范围一致的登记证据。Facebook 8 个、Instagram 1 个、PayPal 45 个。
+以下订阅中的候选域名还缺少与当前规则范围一致的登记证据。Facebook 8 个、Instagram 1 个、PayPal 44 个。
 
-[Meta 已停用 CrowdTangle](https://about.fb.com/news/2023/11/new-tools-to-support-independent-research/)。[Workplace 已于 2026 年 5 月 31 日关闭](https://about.fb.com/news/2021/10/workplace-fifth-birthday/)。`Facebook`、`Meta` 和 `Social Intl` 已移除这两项服务的后缀。[Google 宣布停用 iGoogle](https://blog.google/company-news/inside-google/company-announcements/spring-cleaning-in-summer/)和[消费者版 Google+](https://blog.google/technology/safety-security/expediting-changes-google-plus/)。两份公告都未说明相应域名的现有用途，`igoogle.com` 和 `googleplus.com` 保留在 `Google`，继续复核。
+[Meta 已停用 CrowdTangle](https://about.fb.com/news/2023/11/new-tools-to-support-independent-research/)。[Workplace 已于 2026 年 5 月 31 日关闭](https://about.fb.com/news/2021/10/workplace-fifth-birthday/)。`Facebook`、`Meta` 和 `Social Intl` 已移除这两项服务的后缀。[Google 宣布停用 iGoogle](https://blog.google/company-news/inside-google/company-announcements/spring-cleaning-in-summer/)和[消费者版 Google+](https://blog.google/technology/safety-security/expediting-changes-google-plus/)。`igoogle.com` 保持原有范围，继续复核。Google+ 只保留跳转到 Google Workspace 公告的 `googleplus.com` 和 `www.googleplus.com` 两个精确入口，其他子域不再随父域归入 `Google`。
 
 [GitHub 支持邮件](https://docs.github.com/en/support/learning-about-github-support/about-github-support)使用 `githubsupport.com`，[iCloud 邮件](https://support.apple.com/en-us/118230)仍支持 `me.com`。
 
 [分类时暂缓](../.ruleset/quality-held.json) 45 条来源记录。[大陆补充清单](../region-conflicts.json)另有 173 个域名暂缓加入本土直连，其中 0 个因名称需要核实。
 
-人工复核清单暂时跳过 fastoo 当前快照中的同名域名。区域冲突和拦截规则仍照常核对。目前有 269 个域名因近似拼写、账户或服务名称、历史产品等原因待核对。其中 117 个见于 Facebook。名称相似只能作为复核线索。
+人工复核清单暂时跳过 fastoo 当前快照中的同名域名。区域冲突和拦截规则仍照常核对。目前有 268 个域名因近似拼写、账户或服务名称、历史产品等原因待核对。其中 117 个见于 Facebook。名称相似只能作为复核线索。
 
-本次风险门禁识别 269 条候选，较上次发布新增 0 条。新增或范围变化的候选不会自动进入发布结果，须先完成来源、用途和匹配范围复核。
+本次风险门禁识别 268 条候选，较上次发布新增 0 条。新增或范围变化的候选不会自动进入发布结果，须先完成来源、用途和匹配范围复核。
 
 [Apple 网络说明](https://support.apple.com/en-us/101555)列出了账户认证、iCloud 和中国区服务的地址。`iCloud` 移出 43 个用途未明的后缀，`Apple Account` 移出 11 个。这些后缀保留在 `Apple`，详见 `apple_brand_only`。其中 32 个未计入前面的名称复核数，另列在 `icloud_usage_review`。
 
@@ -80,9 +80,10 @@ Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社�
 
 `China-Native` 和 `China` 都保留了来源清单的 4,134 段 IPv4 和 1,293 段 IPv6。本次另外补入 5 段经地域核验且尚未覆盖的地址，详见[补充依据](../.ruleset/registry/china-cidr-additions.json)。`China` 等于 `China-Native` 与 `Foreign Direct` 的并集。
 
-39 份订阅含有 IP，共有 66 对订阅的地址范围相交。每一对都要核对[交叉原因及允许的服务范围](../.ruleset/registry/ip-overlap-policy.json)。下表列出与本土直连相交的订阅。
+39 份订阅含有 IP，共有 66 对订阅的地址范围相交。其中 5 对按继承关系核准，其余按[登记的用途和服务范围](../.ruleset/registry/ip-overlap-policy.json)核对。
 
-其中 2582 条品牌、产品、地区或总规则继承关系由构建器自动核准；只有不属于生成继承图的共享地址仍需单独登记。
+下表列出与 China-Native 网段相交的其他订阅，汇总规则 China 除外。
+
 | 另一份订阅 | IPv4 交集 | IPv6 交集 | 示例 |
 | :--- | ---: | ---: | :--- |
 | Apple | 6 | 0 | `60.29.205.104/32` |
@@ -99,9 +100,11 @@ Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社�
 
 ## 上游分组还有哪些缺口
 
-Loyalsoldier `202612222203` 中有 599 个分组在本仓库没有同名订阅或兼容映射。将每组规则与所有客户端订阅的并集比较，得到下表。
+Loyalsoldier `202612222203` 中有 598 个分组在本仓库没有同名订阅或兼容映射。将每组规则与所有客户端订阅的并集比较，得到下表。
 
-固定版本共枚举 1,570 个上游分组；其中 1,569 个已完成当前处置核对，1,570 个均有处置记录。目前 205 个暂缓发布，其中 1 个尚未在台账登记可核验的官方用途证据；另有 1 个来源、用途或边界仍待核实。[查看上游分组逐项台账](../.ruleset/registry/upstream-group-review.json)。
+本次核对了 1,570 个上游分组，每组都记录了处理决定。其中 521 个分组的复核资料齐全，1,049 个仍需补充来源、匹配范围或官方用途等证据。现有订阅即使覆盖了全部上游规则，也不能据此确认这些地址的官方用途。
+
+另按发布决定统计，204 个分组暂缓发布，其中 0 个尚未登记官方用途证据。[查看上游分组逐项台账](../.ruleset/registry/upstream-group-review.json)。
 
 | 覆盖情况 | 分组数 |
 | :--- | ---: |
@@ -109,14 +112,14 @@ Loyalsoldier `202612222203` 中有 599 个分组在本仓库没有同名订阅�
 | 部分覆盖 | 107 |
 | 仅覆盖更小范围 | 22 |
 | 仅放行或拦截规则匹配部分主机 | 12 |
-| 未覆盖 | 299 |
+| 未覆盖 | 298 |
 | 空分组 | 0 |
 
 其中 1,675 条记录只在拦截规则中匹配，按上游分组分别计数。表中“仅覆盖更小范围”表示业务或直连规则只匹配部分主机。仅放行或拦截的主机另计。逐项结果中的 `routed` 只统计被业务和直连订阅完整匹配的上游记录。关键词和正则只比较同类型的原文。[查看 GeoSite 差异](../Geo/DIFFERENCES.md)
 
-另有 965 个同名分组。逐组对照对应订阅，完整覆盖 754 组，部分覆盖 173 组，仅覆盖更小范围 38 组，未覆盖 0 组，空分组 0 个。详见 `upstream.same_name`。例如 `Heroku` 只收录选定的官网、控制台和资源主机，未收录整个 `herokuapp.com`。
+另有 966 个同名分组。逐组对照对应订阅，完整覆盖 754 组，部分覆盖 173 组，仅覆盖更小范围 39 组，未覆盖 0 组，空分组 0 个。详见 `upstream.same_name`。例如 `Heroku` 只收录选定的官网、控制台和资源主机，未收录整个 `herokuapp.com`。
 
-同名分组共有 2,975 条差异。每条只计一次，按下表从上到下归类。同一域名在不同分组分别计数。`upstream.gaps` 列出分组和匹配方式，fastoo 只计数量。
+同名分组共有 2,985 条差异。每条只计一次，按下表从上到下归类。同一域名在不同分组分别计数。`upstream.gaps` 列出分组和匹配方式，fastoo 只计数量。
 
 | 差异原因 | 条数 |
 | :--- | ---: |
@@ -127,17 +130,19 @@ Loyalsoldier `202612222203` 中有 599 个分组在本仓库没有同名订阅�
 | 拦截规则已覆盖 | 220 |
 | 直连规则已覆盖 | 191 |
 | 其他业务订阅已覆盖 | 479 |
-| 同名订阅只收录部分主机 | 415 |
+| 同名订阅只收录部分主机 | 419 |
 | 共享托管平台 | 12 |
 | 不同地区共用入口 | 3 |
 | 品牌审核已排除 | 11 |
 | 品牌审核暂缓收录 | 1,091 |
-| 其他订阅只收录部分主机 | 67 |
+| 其他订阅只收录部分主机 | 73 |
 | 其余待核实记录 | 239 |
 
 按待核实记录数排序，优先检查`EBAY`（38 条）、`ALIBABA`（24 条）、`ALIYUN`（16 条）、`NINTENDO`（10 条）、`HEROKU`（9 条）。
 
 同名分组的待查记录、正常业务主机、服务入口和补充网段的变动见[发布对比](../.ruleset/publication-changes.json)。对比范围包括订阅归属、匹配方式和资料链接。网站内容是否仍然有效，需要另行核实。
+
+[PayPal Developer](https://developer.paypal.com/community/videos/watch/?videoId=GWqy2R-0sbY) 列出的收款技术支持入口为 `www.paypal-support.com`。`PayPal` 和 `Payments Intl` 只匹配该主机，不包含 `paypal-support.com` 裸域及其他子域。
 
 `PayPal CN` 收录中国区入口，`paypalbeacon.com` 归入 `Telemetry` 和 `Privacy`。[Braintree 两个支付接口](https://developer.paypal.com/braintree/graphql/guides/making_api_calls/)按完整主机名收录在 `Braintree`、`PayPal` 和 `Payments Intl`。
 

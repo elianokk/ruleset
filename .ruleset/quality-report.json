@@ -1,29 +1,29 @@
 {
-  "rules": 1991,
+  "rules": 1999,
   "clients": 8,
   "brands": 65,
   "products": 148,
   "v2fly": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
   "loyalsoldier": "202612222203",
   "provenance": {
-    "github_run_id": "51315262566",
-    "github_run_attempt": "1",
+    "github_run_id": null,
+    "github_run_attempt": null,
     "source_sha256": "b5a935b4da79f8457e4da2c2675c1643c05a9b159c6fb5d896ee0963aa869594",
     "v2fly_commit": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
     "loyalsoldier_tag": "202612222203",
     "geosite_sha256": "6de2e208199d93ecec3dd6d28a81ae78be4649c3b31605ae70e40ed3d6b47184",
-    "build_inventory_sha256": "5ef52469567ceb17579279f0707bdd2f63b30c6e0437d403fc3324b4ee96b771",
-    "client_artifacts_sha256": "4986d2b03bd2f48635f2609af192a472b01d665637113b1d84c4313912e5659a",
-    "build_base_sha": "eb13fde6735f2ffdbe0740f9542cbd21f50f0052",
+    "build_inventory_sha256": "7e9f946eeb072a09c5fc865a7c89c448d4c9e43d23893d46569961fd0279c79f",
+    "client_artifacts_sha256": "20c0b47da8ed23cc727301ad4432ba3c51297aabda9c5a2b24971b2fb6bf1f61",
+    "build_base_sha": "a6bbc8039de8270b640d231883d0483847617ba8",
     "compiler_sha256": {
-      "mihomo": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
-      "sing-box": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886"
+      "mihomo": "3252ed9449c0e904fd07452b18366b90da77e14a5696e567de11d7839d6cf4b6",
+      "sing-box": "3d017d140f8036abbadb1d66da82511a79db26312e46b2df03f19ec89f5cec1f"
     }
   },
   "risk_gate": {
-    "baseline_commit": "62d2fef0a1fb1f065b22e05abce33138afd530f5",
+    "baseline_commit": "0f0b95e4009fd7ae8e3a7e2aa860d821c7850cce",
     "previous": 269,
-    "current": 269,
+    "current": 268,
     "new": [],
     "status": "passed"
   },
@@ -2918,14 +2918,6 @@
       ]
     },
     {
-      "host": "paypal-support.com",
-      "reason": "品牌与登录或支持字样",
-      "subscriptions": [
-        "PayPal",
-        "Payments Intl"
-      ]
-    },
-    {
       "host": "paypali.net",
       "reason": "近似拼写",
       "subscriptions": [
@@ -3394,6 +3386,7 @@
       "ai-sdk.dev",
       "ai.byteplus.com",
       "ai.google",
+      "aiot-coap.aqara.cn",
       "aiplatform.eu.rep.googleapis.com",
       "aiplatform.googleapis.com",
       "aiplatform.mtls.googleapis.com",
@@ -3797,6 +3790,7 @@
       "fav.vip.com",
       "fdcyun.com",
       "fe.kakaopaycdn.com",
+      "feastables.com",
       "feedly.com",
       "fes.qyerstatic.com",
       "fhnfile.oss-cn-shenzhen.aliyuncs.com",
@@ -3844,6 +3838,7 @@
       "go.buy.mi.com",
       "gongsi.58supin.com",
       "googleads.g.doubleclick.net",
+      "googleplus.com",
       "gql.ted.com",
       "gr.trip.com",
       "graph.facebook.com",
@@ -3983,6 +3978,7 @@
       "jiqizhixin.com",
       "jnn-pa.googleapis.com",
       "join.skillshare.com",
+      "joybuy.es",
       "jp-jp.support.motorola.com",
       "jp.trip.com",
       "jpn.faq.panasonic.com",
@@ -4060,6 +4056,7 @@
       "ludoworld.cn",
       "lumalabs.ai",
       "luna.amazon.com",
+      "lunchly.com",
       "m.3600.com",
       "m.58supin.com",
       "m.bmo.com",
@@ -4119,6 +4116,7 @@
       "mox.com",
       "mp.weixin.qq.com",
       "mps.live",
+      "mrbeast.store",
       "mubu.com",
       "music.amazon.com",
       "music.google.com",
@@ -4163,6 +4161,7 @@
       "online.lloydsbank.co.uk",
       "onlinebanking.pnc.com",
       "onlinebusiness.lloydsbank.co.uk",
+      "open-cn.aqara.com",
       "open-image.ws.126.net",
       "open.3733.com",
       "open.sheincorp.com",
@@ -4241,6 +4240,7 @@
       "portal.truenas.com",
       "posb.com.sg",
       "posts.tenpay.com",
+      "ppg.kwai-pro.com",
       "ppstream.com",
       "probe.bitbucket.io",
       "probe.fly.dev",
@@ -4484,6 +4484,7 @@
       "trustbank.sg",
       "tug.org",
       "tunein.com",
+      "turborepo.dev",
       "turbotax.intuit.com",
       "tuta.com",
       "tuwan.com",
@@ -4535,6 +4536,7 @@
       "visactor.com",
       "visit.cern",
       "visvise.com.cn",
+      "vm.jdcloud-api.com",
       "vmind.visactor.com",
       "vn.trip.com",
       "voovmeeting.com",
@@ -4687,6 +4689,8 @@
       "www.bangkokbank.com",
       "www.bankofamerica.com",
       "www.barclays.co.uk",
+      "www.beastgames.com",
+      "www.beastphilanthropy.org",
       "www.biancheng.net",
       "www.bianews.com",
       "www.bianfeng.com",
@@ -5006,6 +5010,7 @@
       "www.google.com",
       "www.google.com.hk",
       "www.googleapis.com",
+      "www.googleplus.com",
       "www.googletagmanager.com",
       "www.gowinamc.com",
       "www.gstatic.com",
@@ -5152,6 +5157,8 @@
       "www.motorola.it",
       "www.motorola.vn",
       "www.mpg.de",
+      "www.mrbeastburger.com",
+      "www.mrbeastjobs.com",
       "www.msi.com",
       "www.musixmatch.com",
       "www.mydrivers.com",
@@ -5188,6 +5195,7 @@
       "www.panasonic.com",
       "www.pandora.com",
       "www.payoneer.com",
+      "www.paypal-support.com",
       "www.paypal.cn",
       "www.paypal.com",
       "www.paypal.com.cn",
@@ -5340,6 +5348,7 @@
       "www.volvobuses.sg",
       "www.volvobuses.tn",
       "www.volvobuses.us",
+      "www.volvocars.com.cn",
       "www.volvodefense.com",
       "www.volvogroup.be",
       "www.volvogroup.com",
@@ -10906,7 +10915,7 @@
     ]
   },
   "ip": {
-    "sets_checked": 1991,
+    "sets_checked": 1999,
     "counts": {
       "AI Intl": [
         2,
@@ -14652,6 +14661,10 @@
         "parent": "China-Native"
       },
       {
+        "child": "Feastables",
+        "parent": "E-commerce"
+      },
+      {
         "child": "Fedora",
         "parent": "Developer"
       },
@@ -15796,6 +15809,10 @@
         "parent": "China-Native"
       },
       {
+        "child": "JoyBuy",
+        "parent": "E-commerce"
+      },
+      {
         "child": "Jquery",
         "parent": "Developer"
       },
@@ -16328,6 +16345,10 @@
         "parent": "Banks"
       },
       {
+        "child": "Lunchly",
+        "parent": "E-commerce"
+      },
+      {
         "child": "MBAlib",
         "parent": "China"
       },
@@ -16742,6 +16763,10 @@
       {
         "child": "Mox Bank HK",
         "parent": "Banks"
+      },
+      {
+        "child": "MrBeast",
+        "parent": "E-commerce"
       },
       {
         "child": "Mubu",
@@ -30603,6 +30628,10 @@
       ],
       [
         "E-commerce",
+        "Feastables"
+      ],
+      [
+        "E-commerce",
         "Flowwow"
       ],
       [
@@ -30643,7 +30672,15 @@
       ],
       [
         "E-commerce",
+        "JoyBuy"
+      ],
+      [
+        "E-commerce",
         "Lazada"
+      ],
+      [
+        "E-commerce",
+        "Lunchly"
       ],
       [
         "E-commerce",
@@ -30656,6 +30693,10 @@
       [
         "E-commerce",
         "Momo"
+      ],
+      [
+        "E-commerce",
+        "MrBeast"
       ],
       [
         "E-commerce",
@@ -32413,7 +32454,6 @@
       "BYTEDANCE": 4,
       "JD": 4,
       "OREILLY": 4,
-      "VERCEL": 4,
       "2GIS": 3,
       "ADOBE": 3,
       "BESTBUY": 3,
@@ -32425,6 +32465,7 @@
       "FARFETCH": 3,
       "PLEX": 3,
       "QWANT": 3,
+      "VERCEL": 3,
       "WIKIMEDIA": 3,
       "COLLABORA": 2,
       "DIGICERT": 2,
@@ -32462,6 +32503,7 @@
       "JIGUANG": 1,
       "KASPERSKY": 1,
       "LONGBRIDGE": 1,
+      "MRBEAST": 1,
       "MSI": 1,
       "MUSIXMATCH": 1,
       "NEWEGG": 1,
@@ -32480,7 +32522,7 @@
       "ZEPLIN": 1
     },
     "counts": {
-      "none": 299,
+      "none": 298,
       "full": 159,
       "narrower": 22,
       "partial": 107,
@@ -32601,9 +32643,9 @@
       },
       "ALPHABET": {
         "status": "partial",
-        "covered": 963,
+        "covered": 962,
         "total": 980,
-        "routed": 891,
+        "routed": 890,
         "blocker_only": 66
       },
       "AMAZONTRUST": {
@@ -33161,9 +33203,9 @@
       },
       "CATEGORY-COMPANIES": {
         "status": "partial",
-        "covered": 6932,
+        "covered": 6931,
         "total": 8251,
-        "routed": 6722,
+        "routed": 6721,
         "blocker_only": 203
       },
       "CATEGORY-CONSENT-MANAGEMENT": {
@@ -33308,9 +33350,9 @@
       },
       "CATEGORY-FINANCE": {
         "status": "partial",
-        "covered": 1269,
+        "covered": 1268,
         "total": 1275,
-        "routed": 1268,
+        "routed": 1267,
         "blocker_only": 1
       },
       "CATEGORY-FLIGHT-SIMULATOR": {
@@ -35140,13 +35182,6 @@
         "routed": 0,
         "blocker_only": 0
       },
-      "MRBEAST": {
-        "status": "none",
-        "covered": 0,
-        "total": 8,
-        "routed": 0,
-        "blocker_only": 0
-      },
       "MSN": {
         "status": "full",
         "covered": 21,
@@ -36682,11 +36717,11 @@
       }
     },
     "gap_counts": {
-      "narrower": 415,
+      "narrower": 419,
       "open": 239,
       "blocked": 220,
       "regional": 191,
-      "limited_elsewhere": 67,
+      "limited_elsewhere": 73,
       "managed": 208,
       "other": 479,
       "pattern": 23,
@@ -38629,7 +38664,8 @@
         ],
         "narrower": [
           "suffix:doubleclick.net",
-          "suffix:google-analytics.com"
+          "suffix:google-analytics.com",
+          "suffix:googleplus.com"
         ],
         "business": [
           "suffix:googleadservices.com",
@@ -39467,6 +39503,22 @@
           "suffix:motorola.vn"
         ]
       },
+      "MRBEAST": {
+        "limited_elsewhere": [
+          "suffix:beastgames.com",
+          "suffix:beastphilanthropy.org",
+          "suffix:feastables.com",
+          "suffix:lunchly.com",
+          "suffix:mrbeastburger.com",
+          "suffix:mrbeastjobs.com"
+        ],
+        "narrower": [
+          "suffix:mrbeast.store"
+        ],
+        "open": [
+          "suffix:themostdangerousgames.com"
+        ]
+      },
       "MSI": {
         "open": [
           "suffix:msi.cn"
@@ -39643,6 +39695,9 @@
           "suffix:paypalhere.com.cn",
           "suffix:xn--bnq297cix3a.cn",
           "suffix:xoom.net.cn"
+        ],
+        "narrower": [
+          "suffix:paypal-support.com"
         ],
         "blocked": [
           "suffix:paypalbeacon.com"
@@ -40084,6 +40139,7 @@
         "narrower": [
           "suffix:ai-sdk.dev",
           "suffix:skills.sh",
+          "suffix:turborepo.dev",
           "suffix:vercel.com",
           "suffix:vercel.live",
           "suffix:vercel.store"
@@ -40112,14 +40168,13 @@
           "suffix:now.sh",
           "suffix:vercel.app"
         ],
+        "other": [
+          "suffix:v0.app"
+        ],
         "open": [
-          "suffix:turborepo.dev",
           "suffix:v0.com",
           "suffix:vercel-insights.com",
           "suffix:vercel-storage.com"
-        ],
-        "other": [
-          "suffix:v0.app"
         ]
       },
       "VIMEO": {
@@ -42270,7 +42325,7 @@
       },
       "GOOGLE": {
         "status": "partial",
-        "covered": 891,
+        "covered": 890,
         "total": 970
       },
       "GOOGLE-CN": {
@@ -43338,6 +43393,11 @@
         "covered": 71,
         "total": 71
       },
+      "MRBEAST": {
+        "status": "narrower",
+        "covered": 0,
+        "total": 8
+      },
       "MSI": {
         "status": "narrower",
         "covered": 0,
@@ -43685,7 +43745,7 @@
       },
       "PAYPAL": {
         "status": "partial",
-        "covered": 232,
+        "covered": 231,
         "total": 245
       },
       "PBS": {
@@ -45321,40 +45381,39 @@
     },
     "same_name_counts": {
       "full": 754,
-      "narrower": 38,
+      "narrower": 39,
       "partial": 173
     },
     "blocker_only": 1675,
     "review": {
       "groups_total": 1570,
       "groups_enumerated": 1570,
-      "groups_reviewed": 1569,
+      "groups_reviewed": 521,
       "groups_with_disposition": 1570,
       "decisions": {
         "audited-hold": 198,
-        "covered-by-local-group": 969,
+        "covered-by-local-group": 970,
         "deferred-coverage-gap": 6,
-        "deferred-official-evidence": 1,
         "policy-or-category-scope": 271,
         "published-detail": 75,
         "published-optional-route": 1,
         "published-region-selector": 16,
         "reviewed-out-of-scope": 33
       },
-      "official_evidence_not_recorded_for_holds": 1,
+      "official_evidence_not_recorded_for_holds": 0,
       "review_status_counts": {
-        "complete": 1569,
-        "incomplete": 1
+        "complete": 521,
+        "incomplete": 1049
       },
       "evidence_status_counts": {
         "not-required-for-scope": 304,
-        "not-yet-recorded": 1032,
-        "present-in-reviewed-evidence": 234
+        "not-yet-recorded": 1031,
+        "present-in-reviewed-evidence": 235
       },
       "audit_status_counts": {
-        "audited": 1365,
+        "audited": 317,
         "audited-hold": 204,
-        "official-evidence-pending": 1
+        "review-check-pending": 1049
       },
       "review_checks_required": [
         "upstream_version_pinned",
@@ -45366,7 +45425,7 @@
         "official_use_evidence_recorded",
         "publication_disposition_recorded"
       ],
-      "publication_holds": 205
+      "publication_holds": 204
     },
     "review_registry": ".ruleset/registry/upstream-group-review.json"
   },
@@ -45782,27 +45841,6 @@
     "shared_root_exclusions": [
       {
         "source": "category-ads",
-        "line": 123,
-        "kind": "domain",
-        "value": "static.javhd.com",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 134,
-        "kind": "domain",
-        "value": "hubcloud.com.cn",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 117,
-        "kind": "domain",
-        "value": "onesignal.com",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
         "line": 73,
         "kind": "domain",
         "value": "51y5.net",
@@ -45817,6 +45855,27 @@
       },
       {
         "source": "category-ads",
+        "line": 117,
+        "kind": "domain",
+        "value": "onesignal.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 123,
+        "kind": "domain",
+        "value": "static.javhd.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 134,
+        "kind": "domain",
+        "value": "hubcloud.com.cn",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
         "line": 190,
         "kind": "domain",
         "value": "china-caa.org",
@@ -45824,9 +45883,9 @@
       },
       {
         "source": "category-ads",
-        "line": 193,
+        "line": 191,
         "kind": "domain",
-        "value": "iabchina.cn",
+        "value": "cnaa123.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
@@ -45838,16 +45897,16 @@
       },
       {
         "source": "category-ads",
-        "line": 221,
+        "line": 193,
         "kind": "domain",
-        "value": "kuyun.com",
+        "value": "iabchina.cn",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
         "source": "category-ads",
-        "line": 191,
+        "line": 221,
         "kind": "domain",
-        "value": "cnaa123.com",
+        "value": "kuyun.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       }
     ],

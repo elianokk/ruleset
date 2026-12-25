@@ -1,6 +1,6 @@
 from __future__ import annotations
-import functools, json, re
-from pathlib import Path
+import json
+import re
 
 KINDS = ('DOMAIN', 'DOMAIN-SUFFIX', 'DOMAIN-KEYWORD', 'DOMAIN-WILDCARD', 'DOMAIN-REGEX')
 
@@ -70,39 +70,74 @@ def regex_globs(value):
 
 class Rules:
     def __init__(self, text):
+        self._matches = {}
         self.values = {k: set() for k in KINDS}
+        self._patterns = {}
         for n, raw in enumerate(text.splitlines(), 1):
             if not raw.strip(): continue
-            kind, sep, value = raw.strip().partition(',')
-            if not sep or kind not in self.values or not value or (',' in value and kind != 'DOMAIN-REGEX'):
-                raise ValueError(f'invalid PCDN rule at line {n}')
-            if kind != 'DOMAIN-REGEX':
-                value = value.lower()
-            if kind in {'DOMAIN', 'DOMAIN-SUFFIX'}:
-                from build import RULE_DOMAIN_RE
-                if not RULE_DOMAIN_RE.fullmatch(value): raise ValueError(f'invalid PCDN domain at line {n}')
-            if kind == 'DOMAIN-REGEX': re.compile(value)
-            self.values[kind].add(value)
-        if not any(self.values.values()): raise ValueError('empty PCDN rules')
-        self.patterns = [(k, v, re.compile(wildcard_regex(v) if k == 'DOMAIN-WILDCARD' else v))
-                         for k in ('DOMAIN-WILDCARD', 'DOMAIN-REGEX') for v in sorted(self.values[k])]
+            kind, _, value = raw.strip().partition(',')
+            try:
+                self.add(kind, value)
+            except (ValueError, re.error) as exc:
+                raise ValueError(f'invalid PCDN rule at line {n}: {exc}') from exc
+        if not any(self.values.values()):
+            raise ValueError('empty PCDN rules')
 
-    @functools.lru_cache(maxsize=None)
-    def matches(self, domain, suffix=False):
+    def add(self, kind, value):
+        if (kind not in self.values or not isinstance(value, str) or not value.strip()
+                or (',' in value and kind != 'DOMAIN-REGEX')):
+            raise ValueError(f'invalid {kind} value {value!r}')
+        if kind != 'DOMAIN-REGEX':
+            value = value.lower()
+        if kind in {'DOMAIN', 'DOMAIN-SUFFIX'}:
+            from build import RULE_DOMAIN_RE
+            if not RULE_DOMAIN_RE.fullmatch(value):
+                raise ValueError(f'invalid domain {value!r}')
+        if kind in {'DOMAIN-WILDCARD', 'DOMAIN-REGEX'}:
+            pattern = wildcard_regex(value) if kind == 'DOMAIN-WILDCARD' else value
+            self._patterns[kind, value] = re.compile(pattern)
+        self.values[kind].add(value)
+        self._matches.clear()
+
+    def remove(self, entries):
+        for key in entries:
+            kind, value = key
+            self.values[kind].discard(value)
+            self._patterns.pop(key, None)
+        self._matches.clear()
+
+    def _declared(self, domain, suffix):
         from build import ancestors
-        if not suffix and domain in self.values['DOMAIN']: return True
-        if any(p in self.values['DOMAIN-SUFFIX'] for p in [domain, *ancestors(domain)]): return True
-        if any(k in domain for k in self.values['DOMAIN-KEYWORD']): return True
-        for kind, value, compiled in self.patterns:
-            closed = value.startswith('*') if kind == 'DOMAIN-WILDCARD' else (
-                not value.startswith('^') or value.startswith(('^.*', '^(.+)')))
-            if (not suffix or closed) and compiled.search(domain): return True
-        return False
+        if not suffix and domain in self.values['DOMAIN']:
+            yield 'DOMAIN', domain
+        for candidate in (domain, *ancestors(domain)):
+            if candidate in self.values['DOMAIN-SUFFIX']:
+                yield 'DOMAIN-SUFFIX', candidate
 
     def declared_match(self, domain, suffix=False):
-        from build import ancestors
-        if not suffix and domain in self.values['DOMAIN']: return True
-        return any(p in self.values['DOMAIN-SUFFIX'] for p in [domain, *ancestors(domain)])
+        return any(self._declared(domain, suffix))
+
+    def matching_rules(self, domain, suffix=False):
+        """Return all hits for exemptions. Ordinary routing stops at the first hit."""
+        yield from self._declared(domain, suffix)
+        for keyword in self.values['DOMAIN-KEYWORD']:
+            if keyword in domain:
+                yield 'DOMAIN-KEYWORD', keyword
+        for (kind, value), pattern in self._patterns.items():
+            if suffix:
+                closed = value.startswith('*') if kind == 'DOMAIN-WILDCARD' else (
+                    not value.startswith('^') or value.startswith(('^.*', '^(.+)')))
+                if not closed:
+                    continue
+            if pattern.search(domain):
+                yield kind, value
+
+    def matches(self, domain, suffix=False):
+        if suffix:
+            return any(self.matching_rules(domain, suffix=True))
+        if domain not in self._matches:
+            self._matches[domain] = any(self.matching_rules(domain))
+        return self._matches[domain]
 
     def singbox_extra(self):
         regex = self.values['DOMAIN-REGEX'] | {wildcard_regex(v) for v in self.values['DOMAIN-WILDCARD']}
@@ -136,12 +171,6 @@ class Rules:
             globs = regex_globs(regex)
             if globs is None: missing.append('DOMAIN-REGEX,' + regex)
             else: wildcards.update(globs)
-        if client == 'Shadowrocket':
-            # Shadowrocket added DOMAIN-WILDCARD in version 2.2.65. Retain
-            # exact wildcard translations; report regexes that cannot be
-            # represented without widening their match scope.
-            return ([f'DOMAIN-KEYWORD,{v}' for v in keywords] +
-                    [f'DOMAIN-WILDCARD,{v}' for v in sorted(wildcards)], missing)
         if client == 'Quantumult-X':
             return ([f'host-keyword,{v},reject' for v in keywords] +
                     [f'host-wildcard,{v},reject' for v in sorted(wildcards)], missing)

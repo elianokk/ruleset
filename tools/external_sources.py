@@ -1,6 +1,6 @@
-from __future__ import annotations
-
 """Adapters for supplementary upstreams that must not silently replace V2Fly facts."""
+
+from __future__ import annotations
 
 import hashlib
 import ipaddress
@@ -8,6 +8,8 @@ import io
 import json
 import re
 import tarfile
+import tempfile
+from contextlib import contextmanager
 from pathlib import Path, PurePosixPath
 from typing import Callable, Iterable
 
@@ -16,15 +18,16 @@ try:
 except ImportError:  # pragma: no cover - CI installs PyYAML from requirements.txt
     yaml = None
 
-from build import CANON, CACHE, ROOT, STATE, RULE_DOMAIN_RE, write_if_changed
+from build import CANON, CACHE, STATE, RULE_DOMAIN_RE, ancestors, valid_revision, write_if_changed
 
 AGH_REPOSITORY = 'DMaiGit/agh-rules-cn'
 AI_REPOSITORY = 'zfdang/clash-ruleset-ai-providers'
 AGH_FILES = ('rules.txt', 'user_rules.yaml', 'watchlist.txt', 'business_allow.yaml', 'gen-own-ruleset.py')
 AI_FILES = ('AIProviders.yaml', 'OpenAI.yaml', 'Anthropic.yaml', 'Antigravity.yaml', 'scripts/build.py', 'README.md')
 AI_OUTPUT_NAMES = {'OpenAI': 'OpenAI', 'Anthropic': 'Anthropic', 'Antigravity': 'Google AI'}
-AI_RULE_KINDS = {'DOMAIN', 'DOMAIN-SUFFIX', 'DOMAIN-KEYWORD', 'DOMAIN-REGEX', 'IP-CIDR', 'IP-CIDR6', 'IP-ASN'}
+AI_DOMAIN_RULE_KINDS = {'DOMAIN', 'DOMAIN-SUFFIX'}
 AI_IP_RULE_KINDS = {'IP-CIDR', 'IP-CIDR6', 'IP-ASN'}
+AI_RULE_KINDS = AI_DOMAIN_RULE_KINDS | AI_IP_RULE_KINDS | {'DOMAIN-KEYWORD', 'DOMAIN-REGEX'}
 
 
 def _safe_member_path(name: str) -> PurePosixPath:
@@ -55,31 +58,44 @@ def extract_named_files(archive: bytes, names: Iterable[str]) -> dict[str, bytes
     return found
 
 
-def _commit(fetch: Callable[[str, int], bytes], repository: str, branch: str) -> str:
-    data = json.loads(fetch(f'https://api.github.com/repos/{repository}/commits/{branch}', 2_000_000))
-    sha = data.get('sha')
-    if not isinstance(sha, str) or not re.fullmatch(r'[0-9a-f]{40}', sha):
+def fetch_commit(fetch, repository: str, branch: str, limit=None) -> str:
+    url = f'https://api.github.com/repos/{repository}/commits/{branch}'
+    data = json.loads(fetch(url) if limit is None else fetch(url, limit))
+    sha = data.get('sha') if isinstance(data, dict) else None
+    if not valid_revision(sha):
         raise ValueError(f'invalid commit response for {repository}@{branch}')
     return sha
 
 
+def matches_text(path: Path, data: bytes) -> bool:
+    # Git can check out text as CRLF even when the source archive uses LF.
+    return path.read_bytes().replace(b'\r\n', b'\n') == data.replace(b'\r\n', b'\n')
+
+
+@contextmanager
 def _snapshot(fetch: Callable[[str, int], bytes], repository: str, branch: str,
-              cache_dir: Path, files: Iterable[str]) -> tuple[dict, dict[str, bytes]]:
+              cache_dir: Path, files: Iterable[str]):
+    """Keep candidate bytes in memory until the caller accepts the source."""
     lock_path = STATE / 'registry' / (('agh-lock.json' if repository == AGH_REPOSITORY else 'ai-providers-lock.json'))
     previous = json.loads(lock_path.read_text('utf-8')) if lock_path.exists() else {}
-    commit = _commit(fetch, repository, branch)
-    present = {name: (cache_dir / name).read_bytes() for name in files if (cache_dir / name).is_file()}
-    changed = commit != previous.get('commit') or set(present) != set(files)
-    archive_sha = previous.get('archive_sha256')
-    extracted = present
+    commit = fetch_commit(fetch, repository, branch, 2_000_000)
+    names = tuple(files)
+    archive_path = cache_dir / 'source.tar.gz'
+    changed = (commit != previous.get('commit') or not archive_path.is_file()
+               or not all((cache_dir / name).is_file() for name in names))
     if changed:
         archive = fetch(f'https://codeload.github.com/{repository}/tar.gz/{commit}', 80_000_000)
-        extracted = extract_named_files(archive, files)
-        cache_dir.mkdir(parents=True, exist_ok=True)
+    else:
+        archive = archive_path.read_bytes()
+    archive_sha = hashlib.sha256(archive).hexdigest()
+    if not changed and (previous.get('repository') != repository or previous.get('branch') != branch
+                        or previous.get('archive_sha256') != archive_sha):
+        raise ValueError(f'{repository}: archive does not match the source lock')
+    extracted = extract_named_files(archive, names)
+    if not changed:
         for name, content in extracted.items():
-            write_if_changed(cache_dir / name, content)
-        write_if_changed(cache_dir / 'source.tar.gz', archive)
-        archive_sha = hashlib.sha256(archive).hexdigest()
+            if not matches_text(cache_dir / name, content):
+                raise ValueError(f'{repository}: cached {name} differs from the pinned archive')
     lock = {
         'repository': repository,
         'branch': branch,
@@ -90,8 +106,12 @@ def _snapshot(fetch: Callable[[str, int], bytes], repository: str, branch: str,
         'traceable': True,
         'independent_confirmation': False,
     }
+    yield {'mode': 'fresh' if changed else 'cached', 'changed': changed, **lock}, extracted
+    if changed:
+        for name, content in extracted.items():
+            write_if_changed(cache_dir / name, content)
+        write_if_changed(archive_path, archive)
     write_if_changed(lock_path, (json.dumps(lock, ensure_ascii=False, indent=2) + '\n').encode())
-    return {'mode': 'fresh' if changed else 'cached', 'changed': changed, **lock}, extracted
 
 
 def _agh_domain(rule: str) -> str | None:
@@ -140,8 +160,8 @@ def parse_business_allow(text: str) -> list[dict]:
 def _parse_yaml_rules(text: str) -> list[dict]:
     if yaml is None:
         raise RuntimeError('PyYAML is required to parse AI provider snapshots')
-    document = yaml.safe_load(text) or {}
-    payload = document.get('payload') or []
+    document = yaml.safe_load(text)
+    payload = document.get('payload') if isinstance(document, dict) else None
     if not isinstance(payload, list):
         raise ValueError('AI provider payload must be a list')
     rows = []
@@ -151,7 +171,7 @@ def _parse_yaml_rules(text: str) -> list[dict]:
         kind, separator, remainder = raw.partition(',')
         if not separator:
             raise ValueError(f'AI provider rule {index} has no value: {raw}')
-        if kind in {'IP-CIDR', 'IP-CIDR6', 'IP-ASN'}:
+        if kind in AI_IP_RULE_KINDS:
             bits = [part.strip() for part in remainder.split(',')]
             value, options = bits[0], bits[1:]
             if kind == 'IP-ASN':
@@ -165,7 +185,7 @@ def _parse_yaml_rules(text: str) -> list[dict]:
                 value = network.with_prefixlen
         else:
             value, options = remainder.strip(), []
-            if kind in {'DOMAIN', 'DOMAIN-SUFFIX'}:
+            if kind in AI_DOMAIN_RULE_KINDS:
                 value = value.lower().rstrip('.')
                 if not RULE_DOMAIN_RE.fullmatch(value):
                     raise ValueError(f'invalid domain rule at payload item {index}: {raw}')
@@ -207,17 +227,20 @@ def _canonical_values(path: Path) -> tuple[set[str], set[str]]:
 
 
 def _covered_domain(kind: str, value: str, exact: set[str], suffix: set[str]) -> bool:
-    if kind == 'DOMAIN':
-        return value in exact or any(value == s or value.endswith('.' + s) for s in suffix)
-    if kind == 'DOMAIN-SUFFIX':
-        return any(value == s or value.endswith('.' + s) for s in suffix)
-    return False
+    if kind == 'DOMAIN' and value in exact:
+        return True
+    return kind in AI_DOMAIN_RULE_KINDS and (value in suffix or any(p in suffix for p in ancestors(value)))
 
 
 def _partition_ai_rows(rows: list[dict]) -> tuple[list[dict], list[dict], list[dict]]:
-    domains = [row for row in rows if row['kind'] in {'DOMAIN', 'DOMAIN-SUFFIX'}]
-    ips = [row for row in rows if row['kind'] in AI_IP_RULE_KINDS]
-    other = [row for row in rows if row['kind'] not in {'DOMAIN', 'DOMAIN-SUFFIX'} | AI_IP_RULE_KINDS]
+    domains, ips, other = [], [], []
+    for row in rows:
+        if row['kind'] in AI_DOMAIN_RULE_KINDS:
+            domains.append(row)
+        elif row['kind'] in AI_IP_RULE_KINDS:
+            ips.append(row)
+        else:
+            other.append(row)
     return domains, ips, other
 
 
@@ -235,21 +258,23 @@ def sync_agh(fetch: Callable[[str, int], bytes]) -> tuple[dict, dict]:
     from business_allow import load as load_allow, check_retained
     allow_path = cache_dir / 'user_rules.yaml'
     previous_allow = load_allow(allow_path)[1] if allow_path.is_file() else {}
-    lock, files = _snapshot(fetch, AGH_REPOSITORY, 'main', cache_dir, AGH_FILES)
-    required, _ = load_allow(cache_dir / 'user_rules.yaml')
-    check_retained(required, previous_allow)
-    previous_build = STATE / 'build-manifest.json'
-    if previous_build.exists():
-        check_retained(required, json.loads(previous_build.read_text('utf-8')).get('business_allow', {}))
-    rows = parse_agh_rules(files['rules.txt'].decode('utf-8'))
-    watch = parse_agh_rules(files['watchlist.txt'].decode('utf-8'))
-    allow = parse_agh_rules(files['user_rules.yaml'].decode('utf-8'))
-    business_allow = parse_business_allow(files['business_allow.yaml'].decode('utf-8'))
-    block_domains = {row['domain'] for row in rows}
-    watch_domains = {row['domain'] for row in watch}
-    allow_domains = {row['domain'] for row in allow}
-    if not block_domains or not watch_domains or not allow_domains:
-        raise ValueError('AGH snapshot is unexpectedly empty; refusing to publish a misleading diff')
+    with _snapshot(fetch, AGH_REPOSITORY, 'main', cache_dir, AGH_FILES) as (lock, files):
+        with tempfile.TemporaryDirectory() as td:
+            candidate = Path(td) / 'user_rules.yaml'
+            candidate.write_bytes(files['user_rules.yaml'])
+            required, _ = load_allow(candidate)
+        check_retained(required, previous_allow)
+        previous_build = STATE / 'build-manifest.json'
+        if previous_build.exists():
+            check_retained(required, json.loads(previous_build.read_text('utf-8')).get('business_allow', {}))
+        rows = parse_agh_rules(files['rules.txt'].decode('utf-8'))
+        watch = parse_agh_rules(files['watchlist.txt'].decode('utf-8'))
+        business_allow = parse_business_allow(files['business_allow.yaml'].decode('utf-8'))
+        block_domains = {row['domain'] for row in rows}
+        watch_domains = {row['domain'] for row in watch}
+        allow_domains = required
+        if not block_domains or not watch_domains or not allow_domains:
+            raise ValueError('AGH snapshot is unexpectedly empty; refusing to publish a misleading diff')
     previous_path = STATE / 'agh-diff.json'
     previous = json.loads(previous_path.read_text('utf-8')) if previous_path.exists() else {}
     old_block = set(previous.get('block_domains', []))
@@ -278,36 +303,37 @@ def sync_agh(fetch: Callable[[str, int], bytes]) -> tuple[dict, dict]:
 def sync_ai(fetch: Callable[[str, int], bytes]) -> tuple[dict, dict]:
     from review import status_for
     cache_dir = CACHE / 'ai-providers'
-    lock, files = _snapshot(fetch, AI_REPOSITORY, 'main', cache_dir, AI_FILES)
-    providers = parse_ai_provider_files(files)
+    with _snapshot(fetch, AI_REPOSITORY, 'main', cache_dir, AI_FILES) as (lock, files):
+        providers = parse_ai_provider_files(files)
     approved = _approved_keys()
     report = {**lock, 'providers': {}}
     ip_candidates = []
     for provider, rows in providers.items():
         output_name = AI_OUTPUT_NAMES.get(provider)
+        domain_rows, ip_rows, other_rows = _partition_ai_rows(rows)
+        summary = {
+            'output_name': output_name,
+            'upstream_records': len(rows),
+            'domain_records': len(domain_rows),
+            'ip_records': len(ip_rows),
+            'other_records': len(other_rows),
+            'other_rules': other_rows,
+        }
         if output_name is None:
             report['providers'][provider] = {
-                'output_name': None,
-                'upstream_records': len(rows),
-                'domain_records': sum(row['kind'] in {'DOMAIN', 'DOMAIN-SUFFIX'} for row in rows),
-                'ip_records': sum(row['kind'] in AI_IP_RULE_KINDS for row in rows),
-                'other_records': sum(row['kind'] not in {'DOMAIN', 'DOMAIN-SUFFIX'} and not row['kind'] in AI_IP_RULE_KINDS for row in rows),
-                'missing_domain_records': sum(row['kind'] in {'DOMAIN', 'DOMAIN-SUFFIX'} for row in rows),
+                **summary,
+                'missing_domain_records': len(domain_rows),
                 'approved_domain_records': 0,
-                'candidate_domain_records': sum(row['kind'] in {'DOMAIN', 'DOMAIN-SUFFIX'} for row in rows),
-                'missing_domains': [{**row, 'status': 'candidate; unknown provider file'} for row in rows
-                                    if row['kind'] in {'DOMAIN', 'DOMAIN-SUFFIX'}],
-                'other_rules': [row for row in rows if row['kind'] not in {'DOMAIN', 'DOMAIN-SUFFIX'} | AI_IP_RULE_KINDS],
+                'candidate_domain_records': len(domain_rows),
+                'missing_domains': [{**row, 'status': 'candidate; unknown provider file'} for row in domain_rows],
                 'status': 'candidate-only; provider file requires mapping before publication',
             }
-            for row in rows:
-                if row['kind'] in AI_IP_RULE_KINDS:
-                    ip_candidates.append({'provider': provider, 'output_name': None, **row,
-                                          'status': 'candidate-only; unknown provider file'})
+            for row in ip_rows:
+                ip_candidates.append({'provider': provider, 'output_name': None, **row,
+                                      'status': 'candidate-only; unknown provider file'})
             continue
         canonical = CANON / (output_name + '.canonical.txt')
         exact, suffix = _canonical_values(canonical)
-        domain_rows, ip_rows, other_rows = _partition_ai_rows(rows)
         missing = []
         for row in domain_rows:
             if not _covered_domain(row['kind'], row['value'], exact, suffix):
@@ -322,12 +348,7 @@ def sync_ai(fetch: Callable[[str, int], bytes]) -> tuple[dict, dict]:
             ip_candidates.append({'provider': provider, 'output_name': output_name, **row,
                                   'status': status_for('ip', ip_match, output_name, row['value'])})
         report['providers'][provider] = {
-            'output_name': output_name,
-            'upstream_records': len(rows),
-            'domain_records': len(domain_rows),
-            'ip_records': len(ip_rows),
-            'other_records': len(other_rows),
-            'other_rules': other_rows,
+            **summary,
             'missing_domain_records': len(missing),
             'approved_domain_records': sum(x['status'] == 'approved' for x in missing),
             'candidate_domain_records': sum(x['status'] == 'candidate' for x in missing),

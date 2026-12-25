@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 483
+# Updated: 2026/12/25
+# Rule Count: 484
 
 domain_set:
   - 21vbc.com
@@ -110,6 +110,7 @@ domain_set:
   - www.nike.com.cn
   - www.paypal.cn
   - www.pearsonpte.com.cn
+  - www.volvocars.com.cn
   - www.volvotrucks.com.cn
 
 domain_suffix_set:

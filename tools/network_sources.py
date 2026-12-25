@@ -8,10 +8,14 @@ import re
 import tarfile
 from urllib.parse import urlsplit
 
-from build import BuildError, CACHE, DOMAIN_RE, ROOT, RULE_DOMAIN_RE, compact, write_if_changed
+from build import (BuildError, CACHE, DOMAIN_RE, ROOT, RULE_DOMAIN_RE,
+                   compact, valid_revision, write_if_changed)
 
 ROUTES = ('LAN', 'PrivateTracker', 'STUN')
 PT = 'pt-plugins/PT-depiler'
+# PT-depiler d2ad8e31, src/packages/site/definitions/vultu.ts:64 lists the root.
+# Hold the new suffix pending review of the Vultr spelling match and subdomain scope.
+PT_HOLD = {'vultu.org'}
 LOWE = 'https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext'
 FEEDS = {'peter-lowe.hosts': LOWE, 'peter-lowe-tracking.hosts': LOWE + '&onlytrackers=1'}
 LICENSE = ROOT/'licenses/pt-depiler-MIT.txt'
@@ -42,7 +46,8 @@ def parse_lan():
     if not LAN_SOURCE.is_file():
         raise BuildError(f'LAN source is missing: {LAN_SOURCE}')
     exact, suffix, cidrs = set(), set(), set()
-    for number, raw in enumerate(LAN_SOURCE.read_text('utf-8-sig').splitlines(), 1):
+    data = LAN_SOURCE.read_bytes()
+    for number, raw in enumerate(data.decode('utf-8-sig').splitlines(), 1):
         line = raw.split('#', 1)[0].strip()
         if not line:
             continue
@@ -68,26 +73,23 @@ def parse_lan():
                 raise BuildError(f'LAN source line {number}: invalid CIDR {value!r}') from exc
             if (kind == 'IP-CIDR') != (network.version == 4):
                 raise BuildError(f'LAN source line {number}: IP family does not match {kind}')
-            canonical = network.with_prefixlen
-            if canonical in cidrs:
-                raise BuildError(f'LAN source line {number}: duplicate CIDR {canonical}')
-            cidrs.add(canonical)
+            if network in cidrs:
+                raise BuildError(f'LAN source line {number}: duplicate CIDR {network.with_prefixlen}')
+            cidrs.add(network)
             continue
         raise BuildError(f'LAN source line {number}: unsupported rule type {parts[0]!r}')
     if not exact and not suffix and not cidrs:
         raise BuildError('LAN source is empty')
-    ordered_cidrs = sorted(cidrs, key=lambda value: (ipaddress.ip_network(value).version,
-                                                     int(ipaddress.ip_network(value).network_address),
-                                                     ipaddress.ip_network(value).prefixlen))
+    ordered_cidrs = [net.with_prefixlen for net in sorted(cidrs, key=ipaddress.get_mixed_type_key)]
     report = {
         'source': '.ruleset/lan.txt',
-        'sha256': hashlib.sha256(LAN_SOURCE.read_bytes()).hexdigest(),
+        'sha256': hashlib.sha256(data).hexdigest(),
         'upstream_private_used': False,
         'exact': len(exact),
         'suffix': len(suffix),
         'ip_cidr': len(ordered_cidrs),
-        'ip_cidr4': sum(ipaddress.ip_network(value).version == 4 for value in ordered_cidrs),
-        'ip_cidr6': sum(ipaddress.ip_network(value).version == 6 for value in ordered_cidrs),
+        'ip_cidr4': sum(net.version == 4 for net in cidrs),
+        'ip_cidr6': sum(net.version == 6 for net in cidrs),
     }
     write_if_changed(LAN_REPORT, (json.dumps(report, ensure_ascii=False, indent=2) + '\n').encode())
     return exact, suffix, ordered_cidrs, report
@@ -134,15 +136,23 @@ def private_hosts(src):
     if dead not in ([], ['false']):
         raise BuildError('PT-depiler: invalid status')
     fields = re.findall(r'^  (urls|trackerUrls): \[(.*?)\],', src, re.M | re.S)
-    if [k for k, _ in fields].count('urls') != 1 or len(fields) != len(re.findall(r'^\s*(?:urls|trackerUrls):', src, re.M)):
+    names = [name for name, _ in fields]
+    if (names.count('urls') != 1 or names.count('trackerUrls') > 1
+            or len(fields) != len(re.findall(r'^\s*(?:urls|trackerUrls):', src, re.M))):
         raise BuildError('PT-depiler: unsupported URL field')
     result = set()
     for _, body in fields:
         body = re.sub(r'(?<=,)\s*//[^\n]*', '', body)
         for url in json.loads('[' + body.strip().removesuffix(',') + ']'):
+            if not isinstance(url, str):
+                raise BuildError('PT-depiler: expected a URL string')
             if url.startswith(('uggc:', 'uggcf:')):
                 url = codecs.decode(url, 'rot13')
-            parts = urlsplit(url)
+            try:
+                parts = urlsplit(url)
+                _ = parts.port  # urlsplit defers port validation until access.
+            except ValueError as exc:
+                raise BuildError('PT-depiler: invalid URL') from exc
             if parts.scheme not in ('http', 'https') or not parts.hostname or parts.username is not None:
                 raise BuildError('PT-depiler: invalid URL')
             result.add(domain(parts.hostname))
@@ -178,12 +188,42 @@ def encoded(data):
     return (json.dumps(data, indent=2, sort_keys=True) + '\n').encode()
 
 
+def _read_lock():
+    lock = json.loads(LOCK.read_bytes())
+    if (not isinstance(lock, dict) or lock.get('feeds') != FEEDS or lock.get('pt') != PT
+            or not valid_revision(lock.get('commit'))):
+        raise BuildError('Network source identity or revision mismatch')
+    counts = lock.get('counts')
+    if (not isinstance(counts, dict) or counts.keys() != {'ads', 'trackers', 'sites', 'site_hosts'}
+            or any(type(count) is not int or count <= 0 for count in counts.values())):
+        raise BuildError('Invalid network source counts')
+    return lock
+
+
+def _network_counts(ads, trackers, sites):
+    hosts = {domain(host) for group in sites.values() for host in group}
+    return hosts, {'ads': len(ads), 'trackers': len(trackers), 'sites': len(sites), 'site_hosts': len(hosts)}
+
+
+def _digests(files):
+    return {name: hashlib.sha256(data).hexdigest() for name, data in files.items()}
+
+
+def _network_report(lock, hosts):
+    # Holds are derived from the current hosts and policy, never from a cached report.
+    report = lock.copy()
+    report.pop('private_tracker_held', None)
+    if held := sorted(hosts & PT_HOLD):
+        report['private_tracker_held'] = held
+    return report
+
+
 def sync(fetch):
-    previous = json.loads(LOCK.read_bytes()) if LOCK.exists() else {}
+    previous = _read_lock() if LOCK.exists() else {}
     files = {f: fetch(url).replace(b'\r\n', b'\n') for f, url in FEEDS.items()}
     ads, trackers = parse_feeds(files)
     commit = json.loads(fetch(f'https://api.github.com/repos/{PT}/commits/master'))['sha']
-    if not re.fullmatch('[a-f0-9]{40}', commit):
+    if not valid_revision(commit):
         raise BuildError('Invalid PT-depiler revision')
     if commit == previous.get('commit') and LICENSE.is_file() and (CACHE/'pt-sites.json').is_file():
         # The commit is immutable. Read the pinned extraction only after validating its digest.
@@ -194,35 +234,34 @@ def sync(fetch):
     else:
         sites, license_text = parse_archive(fetch(f'https://codeload.github.com/{PT}/tar.gz/{commit}'))
     files['pt-sites.json'] = encoded(sites)
-    counts = {'ads': len(ads), 'trackers': len(trackers), 'sites': len(sites),
-              'site_hosts': len(set().union(*sites.values()))}
+    hosts, counts = _network_counts(ads, trackers, sites)
     for key, count in counts.items():
-        if count < previous.get('counts', {}).get(key, 0) * .90:
+        if previous and count < previous['counts'][key] * .90:
             raise BuildError('Network source shrank over 10%: ' + key)
     lock = {'feeds': FEEDS, 'pt': PT, 'commit': commit, 'counts': counts,
-            'sha256': {f: hashlib.sha256(data).hexdigest() for f, data in files.items()}}
+            'sha256': _digests(files)}
     for f, data in files.items():
         write_if_changed(CACHE/f, data)
     write_if_changed(LICENSE, license_text)
     write_if_changed(LOCK, encoded(lock))
-    return lock
+    return _network_report(lock, hosts)
 
 
 def snapshot():
-    lock = json.loads(LOCK.read_bytes())
+    lock = _read_lock()
     files = {f: (CACHE/f).read_bytes() for f in [*FEEDS, 'pt-sites.json']}
-    if lock['sha256'] != {f: hashlib.sha256(data).hexdigest() for f, data in files.items()}:
+    if lock.get('sha256') != _digests(files):
         raise BuildError('Network source snapshot mismatch')
     ads, trackers = parse_feeds(files)
     sites = json.loads(files['pt-sites.json'])
-    hosts = {domain(h) for group in sites.values() for h in group}
-    if lock['counts'] != {'ads': len(ads), 'trackers': len(trackers), 'sites': len(sites), 'site_hosts': len(hosts)}:
+    hosts, counts = _network_counts(ads, trackers, sites)
+    if lock['counts'] != counts:
         raise BuildError('Network source count mismatch')
     # LAN is a repository-owned source. Keep its digest in the build snapshot
     # so a published manifest cannot silently drift from Lan.list. It is not
     # derived from the upstream `private` PT category.
     lan_report = parse_lan()[3]
-    return ads, trackers, hosts, dict(lock, lan=lan_report)
+    return ads, trackers, hosts, dict(_network_report(lock, hosts), lan=lan_report)
 
 
 def route_values(source, hosts, dead):
@@ -238,7 +277,7 @@ def route_values(source, hosts, dead):
     return {
         'LAN': (sorted(lan_exact), sorted(lan_suffix), lan_cidrs, lan_report),
         'STUN': (*compact(exact - dead, suffix - dead), set(), None),
-        'PrivateTracker': (*compact(set(), hosts - dead), set(), None),
+        'PrivateTracker': (*compact(set(), hosts - dead - PT_HOLD), set(), None),
     }
 
 

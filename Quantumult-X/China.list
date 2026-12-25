@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 54108
+# Updated: 2026/12/25
+# Rule Count: 54111
 
 host,21vbc.com,direct
 host,21vbluecloud.com,direct
@@ -13,6 +13,7 @@ host,a4.mzstatic.com,direct
 host,a5.mzstatic.com,direct
 host,account-cn.alibabacloud.com,direct
 host,acstatic-dun.126.net,direct
+host,aiot-coap.aqara.cn,direct
 host,antiy.cn,direct
 host,antiy.com,direct
 host,api.alibabacloud.com,direct
@@ -135,6 +136,7 @@ host,ocsp.apple.com,direct
 host,ocsp.pki.goog,direct
 host,ocsp2.apple.com,direct
 host,officecdn.microsoft.com,direct
+host,open-cn.aqara.com,direct
 host,open-image.ws.126.net,direct
 host,opentalk.upyun.com,direct
 host,oscdn.apple.com,direct
@@ -193,6 +195,7 @@ host,www.shouyou.com,direct
 host,www.sweetystory.com,direct
 host,www.ucloud.cn,direct
 host,www.upyun.com,direct
+host,www.volvocars.com.cn,direct
 host,www.volvotrucks.com.cn,direct
 host,www.yxssp.com,direct
 host,xtratime.qcomgeo2.com,direct

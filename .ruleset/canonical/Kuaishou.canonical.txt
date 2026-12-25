@@ -1,3 +1,4 @@
+DOMAIN,ppg.kwai-pro.com
 DOMAIN-SUFFIX,ac.fun
 DOMAIN-SUFFIX,acfun.cn
 DOMAIN-SUFFIX,acfun.net

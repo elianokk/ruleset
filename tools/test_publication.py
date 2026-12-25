@@ -137,6 +137,63 @@ class PublicationTests(unittest.TestCase):
             {'inventory_sha256': 'inventory-sha', 'client_artifacts_sha256': 'artifacts-sha'},
         ))
 
+    def test_missing_geosite_provenance_on_both_sides_is_not_a_match(self):
+        from publication_changes import geosite_provenance_matches
+        for key in ('tag', 'sha256', 'inventory_sha256', 'client_artifacts_sha256'):
+            with self.subTest(key=key):
+                upstream = {'tag': 'v1', 'sha256': 'upstream'}
+                build = {'inventory_sha256': 'inventory', 'client_artifacts_sha256': 'files'}
+                del (upstream if key in upstream else build)[key]
+                resource = {'supplement': upstream, 'build_inventory_sha256': build.get('inventory_sha256'),
+                            'client_artifacts_sha256': build.get('client_artifacts_sha256')}
+                self.assertFalse(geosite_provenance_matches(resource, upstream, build))
+
+    def test_blocked_current_quality_is_reported_before_reading_git_history(self):
+        from publication_changes import report
+
+        build = dict(build_base_sha='a' * 40, github_run_id='42', github_run_attempt='1')
+        risk = dict(status='blocked', new=[{'host': 'pending.example'}])
+        reports = {'build-manifest.json': build, 'quality-report.json': {'risk_gate': risk}}
+
+        def read(path):
+            return json.dumps(reports.get(path.name, {})).encode()
+
+        env = dict(GITHUB_RUN_ID='42', GITHUB_RUN_ATTEMPT='1', BUILD_BASE_SHA='a' * 40)
+        with patch('os.environ', env), patch.object(Path, 'read_bytes', read), \
+                patch('publication_changes.git', return_value=b''), self.assertRaisesRegex(ValueError, 'risk gate'):
+            report()
+
+    def test_current_batch_rejects_incomplete_or_stale_provenance(self):
+        from publication_changes import verify_current_batch
+
+        run = dict(run_id='42', run_attempt='2')
+        identity = dict(github_run_id='42', github_run_attempt='2')
+        base = 'a' * 40
+        upstream = dict(run, tag='v1', sha256='upstream')
+        compilers = {'mihomo': 'one', 'sing-box': 'two'}
+        build = dict(identity, build_base_sha=base, source={'sha256': 'source'}, compiler_sha256=compilers,
+                     inventory_sha256='inventory', client_artifacts_sha256='artifacts')
+        site = dict(identity, supplement={'tag': 'v1', 'sha256': 'upstream'}, v2fly_commit='commit',
+                    build_inventory_sha256='inventory', client_artifacts_sha256='artifacts')
+        provenance = dict(identity, build_base_sha=base, source_sha256='source', compiler_sha256=compilers,
+                          v2fly_commit='commit', loyalsoldier_tag='v1', geosite_sha256='upstream',
+                          build_inventory_sha256='inventory', client_artifacts_sha256='artifacts')
+        reports = {'build-manifest': build, 'quality-report': {'provenance': provenance, 'risk_gate': {'status': 'passed', 'new': []}},
+                   'sync-report': dict(run, v2fly={'commit': 'commit'}), 'loyalsoldier-sync': upstream}
+        geo = dict(run, resources={'GeoSite.dat': site})
+        env = dict(GITHUB_RUN_ID='42', GITHUB_RUN_ATTEMPT='2', BUILD_BASE_SHA=base)
+        with patch('os.environ', env), patch.object(Path, 'read_bytes', side_effect=lambda: json.dumps(geo).encode()):
+            self.assertEqual(verify_current_batch(reports.__getitem__)['status'], 'passed')
+            for fields, update in ((site, {'github_run_attempt': '1'}), (site, {'v2fly_commit': 'old'}),
+                                   (compilers, {'sing-box': None}), (upstream, {'run_attempt': '1'})):
+                with self.subTest(update=update), patch.dict(fields, update), self.assertRaises(ValueError):
+                    verify_current_batch(reports.__getitem__)
+            with patch.dict(env, BUILD_BASE_SHA=''), self.assertRaisesRegex(ValueError, 'baseline'):
+                verify_current_batch(reports.__getitem__)
+            with patch.dict(build['source'], sha256=None), patch.dict(provenance, source_sha256=None):
+                with self.assertRaises(ValueError):
+                    verify_current_batch(reports.__getitem__)
+
     def test_verify_published_attempt_even_after_midnight(self):
         now = dt.datetime(2026, 12, 16, 1, tzinfo=BEIJING)
         marker = dict(status='verified', event='push', run_id='8', attempt='2',
@@ -145,10 +202,12 @@ class PublicationTests(unittest.TestCase):
         run = dict(event='push', id=8, run_attempt=2, conclusion='success', head_branch='main',
                    path='.github/workflows/build-and-publish.yml')
         check_published(now, marker, run, head='b' * 40, parent='a' * 40)
+        with self.assertRaises(ValueError):
+            check_published(now.replace(tzinfo=None), marker, run, head='b' * 40, parent='a' * 40)
         for update in ({'id': 9}, {'run_attempt': 1}, {'conclusion': 'failure'},
                        {'path': 'other'}, {'event': 'schedule'}, {'head_branch': 'dev'}):
             with self.subTest(update=update), self.assertRaises(ValueError):
-                check_published(now, marker, run | update)
+                check_published(now, marker, run | update, head='b' * 40, parent='a' * 40)
         with self.assertRaises(ValueError):
             check_published(now.replace(hour=6), marker, run)
 

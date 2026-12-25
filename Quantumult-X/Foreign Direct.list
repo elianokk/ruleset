@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 483
+# Updated: 2026/12/25
+# Rule Count: 484
 
 host,21vbc.com,direct
 host,21vbluecloud.com,direct
@@ -109,6 +109,7 @@ host,www.bridgestone.com.cn,direct
 host,www.nike.com.cn,direct
 host,www.paypal.cn,direct
 host,www.pearsonpte.com.cn,direct
+host,www.volvocars.com.cn,direct
 host,www.volvotrucks.com.cn,direct
 host-suffix,4008-517-517.cn,direct
 host-suffix,a2z.org.cn,direct

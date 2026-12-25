@@ -2056,6 +2056,21 @@
         "https://pay.wechatpay.cn/wiki/doc/wxfacepay/faq/network.html"
       ],
       "reason": "微信刷脸支付官方网络白名单列出的 WeChat 服务目的地址。仅按官方文档发布的 /32 或 /128 精确地址收录，不扩展为 Tencent ASN、云厂商网段或 DNS 解析结果。"
+    },
+    {
+      "id": "paypal-support-www-20261223",
+      "kind": "domain",
+      "match": "exact",
+      "value": "www.paypal-support.com",
+      "action": "approve",
+      "name": "PayPal",
+      "category": "Payments Intl",
+      "reviewed_at": "2026-12-23",
+      "evidence": [
+        "https://developer.paypal.com/community/videos/watch/?videoId=GWqy2R-0sbY",
+        "https://developer.paypal.com/community/videos/watch/?videoId=LGh5-r3lo5M"
+      ],
+      "reason": "PayPal Developer identifies this exact host as payment-integration technical support. Account help remains on paypal.com. Do not include other paypal-support.com subdomains."
     }
   ]
 }

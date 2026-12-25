@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "vm.jdcloud-api.com"
+      ],
       "domain_suffix": [
         "oss-internal.cn-east-1.jcloudcs.com",
         "oss-internal.cn-east-2.jcloudcs.com",

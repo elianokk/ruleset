@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 1304
+# Updated: 2026/12/25
+# Rule Count: 1308
 
 host,a.allegroimg.com,proxy
 host,api-p.videomarket.jp,proxy
@@ -9,9 +9,13 @@ host,community.ebay.cn,proxy
 host,developer.newegg.com,proxy
 host,ebay-25-assets.s3-us-west-1.amazonaws.com,proxy
 host,ecapi-pchome.cdn.hinet.net,proxy
+host,feastables.com,proxy
 host,funko.my.site.com,proxy
+host,joybuy.es,proxy
 host,kb.newegg.com,proxy
+host,lunchly.com,proxy
 host,merchant.tmall.hk,proxy
+host,mrbeast.store,proxy
 host,open.sheincorp.com,proxy
 host,openapi.sheincorp.cn,proxy
 host,openapi.sheincorp.com,proxy

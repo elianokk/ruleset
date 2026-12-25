@@ -32,7 +32,7 @@ const LOG = 'info';              // 显示命中规则和出口，分享日志�
 const STACK = 'mips';            // Windows 使用此栈，Apple 由客户端管理
 const SNIFF = true;              // 嗅探并用识别出的域名覆盖目标
 const MIXED_PORT = 7890;
-const UPDATE = 86400;            // 订阅和规则共用更新周期，单位为秒
+const UPDATE = 86400;            // 规则更新周期，单位为秒
 
 // 过滤订阅里的提示信息，不过滤正常节点名中的宽泛词
 const NODE_NOISE_BODY = [
@@ -197,7 +197,7 @@ function keepDependencies(source, profile, renameMap = new Map()) {
     groupNames.add(name);
     for (const ref of group.proxies) keep(ref);
   }
-  for (const node of source.proxies || []) keep(node['dialer-proxy']);
+  for (const node of profile.proxies) keep(node['dialer-proxy']);
   for (const provider of Object.values(source['proxy-providers'] || {})) {
     keep(provider.proxy); keep(provider['dialer-proxy']);
     if (provider.override) keep(provider.override['dialer-proxy']);
@@ -249,27 +249,31 @@ function makeProfile(nodes, providerNames = []) {
 function routing() {
   const providers = {}, domains = [], addresses = [];
   const download = { type: 'http', interval: UPDATE, proxy: DIRECT };
-  for (const [id, target] of [['LAN', DIRECT], ['LAN-IP', DIRECT]]) {
+  function addRuleSet(id, policy, addReject = false) {
     const ip = id.endsWith('-IP');
-    providers[id] = { ...download, behavior: ip ? 'ipcidr' : 'domain', format: 'mrs', url: ruleURL(id) };
-    (ip ? addresses : domains).push('RULE-SET,' + id + ',' + target + (ip ? ',no-resolve' : ''));
+    const behavior = ip ? 'ipcidr' : id === 'pcdn' ? 'classical' : 'domain';
+    providers[id] = { ...download, behavior, format: ruleFormat(id), url: ruleURL(id) };
+    // 先匹配域名，再匹配已知的目标 IP
+    const list = ip ? addresses : domains;
+    const rule = target => `RULE-SET,${id},${target}${ip ? ',no-resolve' : ''}`;
+    list.push(rule(policy));
+    // 策略组对应的两条规则使用同一份名单
+    // 所选节点不支持 UDP 时，内核跳过第一条，第二条只拒绝本次 UDP 连接
+    // 如果应用改用 TCP 重试，同一域名仍按第一条规则走原策略组
+    if (addReject) list.push(rule(STOP));
   }
+
+  for (const id of ['LAN', 'LAN-IP']) addRuleSet(id, DIRECT);
   for (const group of PRIORITY) {
     const china = group === 'China';
-    const ids = china ? ['China', 'China-IP'] : SERVICES.find(row => row[0] === group).slice(2);
-    for (const id of ids) {
-      const ip = id.endsWith('-IP');
-      const behavior = ip ? 'ipcidr' : id === 'pcdn' ? 'classical' : 'domain';
-      providers[id] = { ...download, behavior, format: ruleFormat(id), url: ruleURL(id) };
-      // 先匹配域名，再匹配已知的目标 IP
-      const list = ip ? addresses : domains;
-      const rule = target => `RULE-SET,${id},${target}${ip ? ',no-resolve' : ''}`;
-      list.push(rule(china ? DIRECT : group));
-      // 策略组对应的两条规则使用同一份名单
-      // 所选节点不支持 UDP 时，内核跳过第一条，第二条只拒绝本次 UDP 连接
-      // 如果应用改用 TCP 重试，同一域名仍按第一条规则走原策略组
-      if (!china && !binary(group)) list.push(rule(STOP));
+    // 仅 JoyBuy 西班牙站裸域优先于 China，节点不支持 UDP 时拒绝本次连接。
+    if (china) {
+      const commerce = SERVICES.find(row => row[2] === 'E-commerce');
+      if (commerce) domains.push('DOMAIN,joybuy.es,' + commerce[0], 'DOMAIN,joybuy.es,' + STOP);
     }
+    const ids = china ? ['China', 'China-IP'] : SERVICES.find(row => row[0] === group).slice(2);
+    for (const id of ids) addRuleSet(id, china ? DIRECT : group, !china && !binary(group));
+    if (group === 'Ads') domains.push('DOMAIN,data.bilibili.com,Ads', 'DOMAIN,dataflow.biliapi.com,Ads');
   }
   const rules = [
     // 仅能拒绝已进入内核、且目标仍为 IPv6 地址的连接
@@ -309,7 +313,7 @@ function makeGroups(nodes, providerNames) {
     else if (buckets.get(name).length) regions.push(group(name, key, { proxies: buckets.get(name) }));
   }
   const names = regions.map(g => g.name);
-  // 如果整份订阅都无法识别地区，策略组仍可经兜底选线。空订阅由兜底拒绝
+  // 无法识别地区时，策略组使用兜底选线。没有可用节点且未配置节点集合时，覆写会提前终止
   const choices = names.length ? names : [OTHER];
   const apps = [], blocks = [];
   for (const [name, key] of SERVICES) {

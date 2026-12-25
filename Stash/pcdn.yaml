@@ -1,12 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 281
+# Updated: 2026/12/25
+# Rule Count: 272
 
 payload:
-  - "DOMAIN,cm.bilibili.com"
-  - "DOMAIN,data.bilibili.com"
-  - "DOMAIN,dataflow.biliapi.com"
   - "DOMAIN,livewebbs2pcdn.msstatic.com"
   - "DOMAIN,p2p.huya.com"
   - "DOMAIN,p2p.qq.com"
@@ -27,7 +24,6 @@ payload:
   - "DOMAIN-SUFFIX,atm.youku.com"
   - "DOMAIN-SUFFIX,bjfesdk.douyucdn.cn"
   - "DOMAIN-SUFFIX,bsccdn.net"
-  - "DOMAIN-SUFFIX,bvc.bilivideo.com"
   - "DOMAIN-SUFFIX,bvmlt.top"
   - "DOMAIN-SUFFIX,cachecdn.v.iqiyi.com"
   - "DOMAIN-SUFFIX,cdndns.kwd.inkuai.com"
@@ -234,7 +230,6 @@ payload:
   - "DOMAIN-KEYWORD,yfcloud"
   - "DOMAIN-KEYWORD,yfp2p"
   - "DOMAIN-WILDCARD,*-p2p-*.chat.bilibili.com"
-  - "DOMAIN-WILDCARD,*-pcdn-*.biliapi.net"
   - "DOMAIN-WILDCARD,*.apd-*.teg.tencent-cloud.net"
   - "DOMAIN-WILDCARD,*.config-p2p-*.vcloud.ks-live.com"
   - "DOMAIN-WILDCARD,*.dyp2p-*.douyucdn2.cn"
@@ -252,6 +247,7 @@ payload:
   - "DOMAIN-WILDCARD,*.stun*.qvb.qcloud.com"
   - "DOMAIN-WILDCARD,*.stun.yfp2p.net"
   - "DOMAIN-WILDCARD,*.szbdyd.com"
+  - "DOMAIN-WILDCARD,*pcdn*.biliapi.net"
   - "DOMAIN-WILDCARD,*pcdn*.xxpkg.com"
   - "DOMAIN-WILDCARD,apd-*.teg.tencent-cloud.net"
   - "DOMAIN-WILDCARD,config-p2p-*.vcloud.ks-live.com"
@@ -267,13 +263,9 @@ payload:
   - "DOMAIN-WILDCARD,stun*.chat.bilibili.com"
   - "DOMAIN-WILDCARD,stun*.douyucdn.cn"
   - "DOMAIN-WILDCARD,stun*.qvb.qcloud.com"
-  - "DOMAIN-WILDCARD,upos-sz-302*.bilivideo.com"
-  - "DOMAIN-REGEX,(cn-.*\\.bilivideo\\.(com|cn))"
   - "DOMAIN-REGEX,.*p2p.*douyucdn\\.cn"
   - "DOMAIN-REGEX,.*p2p.*qq.com"
   - "DOMAIN-REGEX,.*p2p.*qq\\.com"
-  - "DOMAIN-REGEX,.*pcdn.*biliapi.net"
-  - "DOMAIN-REGEX,.*pcdn.*biliapi\\.net"
   - "DOMAIN-REGEX,.*pcdn.*youku.com"
   - "DOMAIN-REGEX,.*pcdn.*youku\\.com"
   - "DOMAIN-REGEX,^(.+)-p2p-(.+)\\.pull\\.yximgs\\.com$"
@@ -281,7 +273,6 @@ payload:
   - "DOMAIN-REGEX,^(.+)-p2p\\.pull\\.yximgs\\.com$"
   - "DOMAIN-REGEX,^.*p2p.*douyucdn\\.cn$"
   - "DOMAIN-REGEX,^.*p2p.*qq\\.com$"
-  - "DOMAIN-REGEX,^.*pcdn.*biliapi\\.net$"
   - "DOMAIN-REGEX,^.*pcdn.*youku\\.com$"
   - "DOMAIN-REGEX,p2p.*gslb"
   - "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"

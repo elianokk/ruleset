@@ -1,4 +1,5 @@
 .ruleset/cache/platform-ips/*.txt text eol=lf
+.ruleset/lan.txt text eol=lf
 Geo/*.dat binary
 Geo/*.mmdb binary
 Mihomo/*.mrs binary

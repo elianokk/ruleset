@@ -1,7 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 30
+# Updated: 2026/12/25
+# Rule Count: 31
+
+domain_set:
+  - ppg.kwai-pro.com
 
 domain_suffix_set:
   - ac.fun

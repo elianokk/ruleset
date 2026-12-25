@@ -3,9 +3,6 @@
   "rules": [
     {
       "domain": [
-        "cm.bilibili.com",
-        "data.bilibili.com",
-        "dataflow.biliapi.com",
         "livewebbs2pcdn.msstatic.com",
         "p2p.huya.com",
         "p2p.qq.com",
@@ -28,7 +25,6 @@
         "atm.youku.com",
         "bjfesdk.douyucdn.cn",
         "bsccdn.net",
-        "bvc.bilivideo.com",
         "bvmlt.top",
         "cachecdn.v.iqiyi.com",
         "cdndns.kwd.inkuai.com",
@@ -238,19 +234,15 @@
         "yfp2p"
       ],
       "domain_regex": [
-        "(cn-.*\\.bilivideo\\.(com|cn))",
         ".*p2p.*douyucdn\\.cn",
         ".*p2p.*qq.com",
         ".*p2p.*qq\\.com",
-        ".*pcdn.*biliapi.net",
-        ".*pcdn.*biliapi\\.net",
         ".*pcdn.*youku.com",
         ".*pcdn.*youku\\.com",
         "^(.+)-p2p-(.+)\\.pull\\.yximgs\\.com$",
         "^(.+)-p2p-pull\\.(video|live)-voip\\.com$",
         "^(.+)-p2p\\.pull\\.yximgs\\.com$",
         "^.*\\-p2p\\-.*\\.chat\\.bilibili\\.com$",
-        "^.*\\-pcdn\\-.*\\.biliapi\\.net$",
         "^.*\\.apd\\-.*\\.teg\\.tencent\\-cloud\\.net$",
         "^.*\\.config\\-p2p\\-.*\\.vcloud\\.ks\\-live\\.com$",
         "^.*\\.dyp2p\\-.*\\.douyucdn2\\.cn$",
@@ -270,8 +262,8 @@
         "^.*\\.szbdyd\\.com$",
         "^.*p2p.*douyucdn\\.cn$",
         "^.*p2p.*qq\\.com$",
+        "^.*pcdn.*\\.biliapi\\.net$",
         "^.*pcdn.*\\.xxpkg\\.com$",
-        "^.*pcdn.*biliapi\\.net$",
         "^.*pcdn.*youku\\.com$",
         "^apd\\-.*\\.teg\\.tencent\\-cloud\\.net$",
         "^config\\-p2p\\-.*\\.vcloud\\.ks\\-live\\.com$",
@@ -287,7 +279,6 @@
         "^stun.*\\.chat\\.bilibili\\.com$",
         "^stun.*\\.douyucdn\\.cn$",
         "^stun.*\\.qvb\\.qcloud\\.com$",
-        "^upos\\-sz\\-302.*\\.bilivideo\\.com$",
         "p2p.*gslb",
         "trk-([0-9\\-]+)\\.douyucdn\\.cn"
       ]

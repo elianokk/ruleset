@@ -1,7 +1,7 @@
 # Round 13 Actions、构建、provenance 与同批次发布审计
 
 审计时点：2026-12-19
-实际工作树：C:/Users/靓仔刘刘/.codex/worktrees/ruleset-main/ruleset
+实际工作树：~/.codex/worktrees/ruleset-main/ruleset
 审计范围：.github/workflows/build-and-publish.yml、tools/daily_refresh.py、tools/publication_changes.py、tools/quality_report.py、tools/verify.py，以及 build、GeoSite、锁定文件、报告和分支发布链。
 写入边界：本次只新增本文件，没有修改生产规则、生成产物、锁定文件或工作流。
 

@@ -1,7 +1,7 @@
 # Round 14：政策、内容与网络工具组旁路审计
 
 审计日期：2026-12-20。
-实际工作树：C:/Users/靓仔刘刘/.codex/worktrees/ruleset-main/ruleset。
+实际工作树：~/.codex/worktrees/ruleset-main/ruleset。
 写入边界：本轮只新增本研究文件；不修改生产规则、registry、canonical、客户端产物、工作流，不重建，不推送。
 
 ## 1. 固定审计快照

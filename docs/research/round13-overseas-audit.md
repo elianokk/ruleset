@@ -1,6 +1,6 @@
 # Round 13 海外品牌与细分订阅全量审计
 
-审计日期：2026-12-19。实际工作树：C:/Users/靓仔刘刘/.codex/worktrees/ruleset-main/ruleset。
+审计日期：2026-12-19。实际工作树：~/.codex/worktrees/ruleset-main/ruleset。
 
 本文件是证据审计报告。本轮只写本文件，没有改动生产规则、registry、canonical 或任何客户端订阅。
 
@@ -25,7 +25,7 @@
 - [Fact] 27/62 个品牌不一致，35/62 个品牌一致。下表只记录审计口径缺口，不把新增解析记录自动视为可发布记录；固定源文件的逐条行号、属性和匹配范围仍以第 3 节为准，deferred 记录仍以第 7 节为准。
 - [Inference] brand-coverage.json 的 source_records 是旧生成结果或与当前固定快照不一致的中间产物；在重新生成 coverage 前，不能用它单独判断上游是否没有该记录。
 
-| 品牌 / source tag | coverage.json | 固定快照展开 | 差异 | 审计处置 |
+| 品牌 / source tag | brand-coverage.json | 固定快照展开 | 差异 | 审计处置 |
 |---|---:|---:|---:|---|
 | Google / google | 1,051 | 1,136 | +85 | 以第 3 节固定行号审计；不因差异扩大订阅。 |
 | Apple / apple | 1,703 | 1,708 | +5 | 以第 3 节固定行号审计；APNs 另按特殊资源统计。 |
@@ -1449,6 +1449,8 @@ DEFER：anexia, bandwagonhost, beget, cloudcone, dmit, envybox, genotek-ru, hubb
 
 ### 本轮关键网络与共享云来源
 
+| 编号 | 来源 | 链接 | 证据范围 |
+|---|---|---|---|
 | G1 | Google Gemini App firewall settings | [knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings](https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings) | Gemini 连接所需主机；不证明专属用途。 |
 | G2 | Google Android Enterprise network requirements | [support.google.com/work/android/answer/10513641](https://support.google.com/work/android/answer/10513641) | 账户认证与 Android 企业网络要求。 |
 | A1 | Apple products on enterprise networks | [support.apple.com/en-us/101555](https://support.apple.com/en-us/101555) | APNs、账户与企业网络主机要求。 |

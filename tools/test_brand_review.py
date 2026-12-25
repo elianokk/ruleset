@@ -48,9 +48,20 @@ class BrandReviewTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'flagged'):
                 exact_facts(self.index, {'Brand': [replace(self.row, attrs=(attr,))]})
 
+    def test_flagged_rules_respect_match_type_for_reviewed_hosts(self):
+        for kind, value in [('full', 'www.example.org'), ('keyword', 'www.example'),
+                            ('regexp', r'^www[.]example[.]org$')]:
+            record = replace(self.row, kind=kind, value=value, attrs=('ads',))
+            with self.subTest(kind=kind), self.assertRaisesRegex(ValueError, 'flagged'):
+                exact_facts(self.index, {'Brand': [record]})
+        root_only = replace(self.row, kind='full', attrs=('telemetry',))
+        facts = exact_facts(self.index, {'Brand': [root_only]})
+        self.assertEqual(facts['Brand'][0][:2], ('exact', 'www.example.org'))
+
     def test_invalid_scope_or_evidence_is_rejected(self):
         for change in [{'hosts': ['www.notexample.org']}, {'hosts': []}, {'decision': 'excluded'},
-                       {'route': 'mainland'}, {'evidence': ['http://example.org']}, {'attrs': ['ads']}]:
+                       {'route': 'mainland'}, {'evidence': ['http://example.org']},
+                       {'evidence': ['https://bad host/']}, {'attrs': ['ads']}]:
             with self.subTest(change=change), self.assertRaises(ValueError):
                 load({'groups': [dict(self.group, **change)]})
         with self.assertRaisesRegex(ValueError, 'Duplicate'):

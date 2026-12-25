@@ -1,0 +1,2 @@
+DOMAIN,mrbeastburger.com
+DOMAIN,www.mrbeastburger.com

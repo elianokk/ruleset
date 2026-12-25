@@ -7,7 +7,7 @@ from pathlib import Path
 SOURCE = Path(__file__).resolve().parents[1] / '.ruleset' / 'apns.txt'
 DOMAIN_KINDS = ('DOMAIN', 'DOMAIN-SUFFIX', 'DOMAIN-KEYWORD')
 IP_KINDS = ('IP-CIDR', 'IP-CIDR6')
-KINDS = set(DOMAIN_KINDS + IP_KINDS)
+KINDS = DOMAIN_KINDS + IP_KINDS
 
 
 def load() -> dict[str, set[str]]:
@@ -21,7 +21,7 @@ def load() -> dict[str, set[str]]:
             raise ValueError(f'{SOURCE}:{number}: unsupported rule: {raw}')
         if kind in DOMAIN_KINDS:
             value = value.lower().rstrip('.')
-            if not value or any(ch.isspace() for ch in value):
+            if not value or ',' in value or any(ch.isspace() for ch in value):
                 raise ValueError(f'{SOURCE}:{number}: invalid domain rule')
             if kind != 'DOMAIN-KEYWORD':
                 from build import RULE_DOMAIN_RE
@@ -29,14 +29,21 @@ def load() -> dict[str, set[str]]:
                     raise ValueError(f'{SOURCE}:{number}: invalid domain: {value}')
             rules[kind].add(value)
             continue
-        cidr, _, option = value.partition(',')
-        network = ipaddress.ip_network(cidr, strict=True)
+        cidr, sep, option = value.partition(',')
+        try:
+            network = ipaddress.ip_network(cidr, strict=True)
+        except ValueError as exc:
+            raise ValueError(f'{SOURCE}:{number}: invalid CIDR: {cidr}') from exc
         expected_version = 4 if kind == 'IP-CIDR' else 6
         if network.version != expected_version:
             raise ValueError(f'{SOURCE}:{number}: address family mismatch')
-        if option and option != 'no-resolve':
+        if sep and option != 'no-resolve':
             raise ValueError(f'{SOURCE}:{number}: unsupported IP option: {option}')
-        rules[kind].add(network.with_prefixlen + (',' + option if option else ''))
+        prefix = network.with_prefixlen
+        alternate = prefix if option else prefix + ',no-resolve'
+        if alternate in rules[kind]:
+            raise ValueError(f'{SOURCE}:{number}: conflicting IP options for {prefix}')
+        rules[kind].add(prefix + sep + option)
     if not any(rules.values()):
         raise ValueError('APNs source is empty')
     if not any(rules[kind] for kind in DOMAIN_KINDS) or not any(rules[kind] for kind in IP_KINDS):
@@ -45,28 +52,11 @@ def load() -> dict[str, set[str]]:
 
 
 def _sorted_cidrs(values: set[str]) -> list[str]:
-    return sorted(values, key=lambda item: (
-        ipaddress.ip_network(item.split(',', 1)[0]).version,
-        int(ipaddress.ip_network(item.split(',', 1)[0]).network_address),
-        ipaddress.ip_network(item.split(',', 1)[0]).prefixlen,
-    ))
+    def sort_key(item):
+        network = ipaddress.ip_network(item.partition(',')[0])
+        return network.version, network
 
-
-def _compile_ip_mrs(mihomo: Path, values: list[str], target: Path, name: str, *, roundtrip: bool) -> None:
-    import tempfile
-    from build import run, write_if_changed
-    with tempfile.TemporaryDirectory(prefix='ruleset-ip-mrs-') as temp_dir:
-        temp = Path(temp_dir)
-        source, binary, decoded = temp / 'input.txt', temp / 'result.mrs', temp / 'roundtrip.txt'
-        source.write_text('\n'.join(values) + '\n', encoding='utf-8')
-        run([mihomo, 'convert-ruleset', 'ipcidr', 'text', source, binary])
-        if roundtrip:
-            run([mihomo, 'convert-ruleset', 'ipcidr', 'mrs', binary, decoded])
-            got = {ipaddress.ip_network(line.strip(), strict=True).with_prefixlen
-                   for line in decoded.read_text('utf-8').splitlines() if line.strip()}
-            if got != set(values):
-                raise RuntimeError(f'Mihomo IP MRS round-trip mismatch for {name}')
-        write_if_changed(target, binary.read_bytes())
+    return sorted(values, key=sort_key)
 
 
 def _domain_lines(exact: set[str], suffix: set[str], keywords: set[str]) -> list[str]:
@@ -76,7 +66,7 @@ def _domain_lines(exact: set[str], suffix: set[str], keywords: set[str]) -> list
 
 
 def render(root: Path, mihomo: Path | None, singbox: Path | None, roundtrip=True, skip_compile=False):
-    from build import CLIENTS, write_if_changed, compile_mrs, compile_srs, safe_name
+    from build import CLIENTS, write_if_changed, compile_mrs, compile_ip_mrs, compile_srs, safe_name
 
     rules = load()
     exact = set(rules['DOMAIN'])
@@ -107,7 +97,7 @@ def render(root: Path, mihomo: Path | None, singbox: Path | None, roundtrip=True
             if not skip_compile:
                 if client == 'Mihomo':
                     compile_mrs(mihomo, 'APNs', sorted(exact), sorted(suffix), domain_path, roundtrip=roundtrip)
-                    _compile_ip_mrs(mihomo, cidrs, ip_path, 'APNs-IP', roundtrip=roundtrip)
+                    compile_ip_mrs(mihomo, 'APNs-IP', cidrs, ip_path, roundtrip=roundtrip, exact_cidrs=True)
                 else:
                     write_if_changed(domain_path, (root / 'Mihomo' / 'APNs.mrs').read_bytes())
                     write_if_changed(ip_path, (root / 'Mihomo' / 'APNs-IP.mrs').read_bytes())

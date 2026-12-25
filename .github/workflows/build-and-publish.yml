@@ -35,6 +35,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: ruleset-build-main
@@ -68,30 +69,14 @@ jobs:
           git reset --hard origin/main
           echo "BUILD_BASE_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
-      - name: Check for a verified daily refresh
+      - name: Select full build, icon update or verified daily skip
         id: daily
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
         run: python3 tools/daily_refresh.py gate
 
-      - name: Detect icon-only changes
-        if: steps.daily.outputs.skip != 'true'
-        id: scope
-        env:
-          EVENT_NAME: ${{ github.event_name }}
-          BEFORE_SHA: ${{ github.event.before }}
-        run: |
-          python - <<'PY'
-          import os, subprocess
-          before = os.getenv('BEFORE_SHA', '')
-          only_icons = False
-          if os.environ['EVENT_NAME'] == 'push' and before and set(before) != {'0'}:
-              files = subprocess.check_output(['git', 'diff', '--name-only', before, 'HEAD'], text=True).splitlines()
-              only_icons = bool(files) and all(p.startswith('icons/') for p in files)
-          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
-              f.write('icons_only=' + str(only_icons).lower() + '\n')
-          print('Icon-only run:', only_icons)
-          PY
-
       - name: Set up Python
+        if: steps.daily.outputs.mode == 'full' || steps.daily.outputs.mode == 'icons'
         uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
@@ -99,11 +84,11 @@ jobs:
           cache-dependency-path: tools/requirements.txt
 
       - name: Install pinned dependencies
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.mode == 'full'
         run: python -m pip install --requirement tools/requirements.txt
 
       - name: Download and verify pinned rule compilers
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.mode == 'full'
         shell: bash
         run: |
           set -euo pipefail
@@ -121,7 +106,7 @@ jobs:
           dpkg-deb -x "$RUNNER_TEMP/sing-box.deb" "$RUNNER_TEMP/ruleset-bin/sing-box"
 
       - name: Locate compilers
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.mode == 'full'
         shell: bash
         run: |
           set -euo pipefail
@@ -131,57 +116,59 @@ jobs:
           echo "SING_BOX_BIN=$RUNNER_TEMP/ruleset-bin/sing-box/usr/bin/sing-box" >> "$GITHUB_ENV"
 
       - name: Refresh and validate domain and destination IP sources
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.mode == 'full'
         run: python tools/build.py --fetch-only
 
       - name: Synchronize traceable community sources and classify changes
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.mode == 'full'
         run: |
           python tools/sync.py
           echo "SOURCES_READY_AT=$(date --utc +%FT%TZ)" >> "$GITHUB_ENV"
 
       - name: Verify lifecycle and classification invariants
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.mode == 'full'
         run: python -m unittest discover -s tools -p "test_*.py"
 
       - name: Observe due lifecycle entries
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.mode == 'full'
         run: python tools/lifecycle.py
 
       - name: Build client formats and dynamic subscriptions
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.mode == 'full'
         run: |
           python tools/build.py --offline --mihomo "$MIHOMO_BIN" --sing-box "$SING_BOX_BIN"
 
       - name: Pin and validate Loyalsoldier GeoSite release
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.mode == 'full'
         run: python tools/loyalsoldier.py
 
       - name: Build Geo databases with provenance and checksums
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.mode == 'full'
         run: python tools/geo.py
 
       - name: Verify mandatory exceptions and all published artifacts
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.mode == 'full'
         run: python tools/verify.py
 
       - name: Compare with the previous verified publication
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
+        if: steps.daily.outputs.mode == 'full'
         run: python tools/publication_changes.py
 
       - name: Record verified full refresh with the publication
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true'
+        id: record
+        if: steps.daily.outputs.mode == 'full'
         env:
           STARTED_AT: ${{ steps.daily.outputs.started_at }}
         run: python tools/daily_refresh.py record
 
       - name: Update icons only
-        if: steps.scope.outputs.icons_only == 'true'
+        id: icons
+        if: steps.daily.outputs.mode == 'icons'
         run: python tools/docs.py --icons-only
 
       - name: Commit rules, resources and persistent state
         id: publish
-        if: steps.daily.outputs.skip != 'true'
+        if: steps.record.outcome == 'success' || steps.icons.outcome == 'success'
         shell: bash
         run: |
           set -euo pipefail
@@ -190,7 +177,6 @@ jobs:
           git add -A
           if git diff --cached --quiet; then
             echo 'No generated changes to publish.'
-            echo 'published=false' >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git commit -m 'chore: refresh rules, resources and persistent state'
@@ -208,31 +194,22 @@ jobs:
           local=$(git rev-parse HEAD)
           test "$published" = "$local"
           echo "Published $local at $(date --utc +%FT%TZ)" >> "$GITHUB_STEP_SUMMARY"
-          echo 'published=true' >> "$GITHUB_OUTPUT"
+          echo "published_sha=$published" >> "$GITHUB_OUTPUT"
 
       - name: Bind the refresh marker to the published commit
-        if: steps.daily.outputs.skip != 'true' && steps.scope.outputs.icons_only != 'true' && steps.publish.outputs.published == 'true'
+        if: steps.record.outcome == 'success' && steps.publish.outputs.published_sha != ''
+        env:
+          PUBLISHED_SHA: ${{ steps.publish.outputs.published_sha }}
         shell: bash
         run: |
           set -euo pipefail
-          published=$(git ls-remote origin refs/heads/main | awk '{print $1}')
-          test "$published" = "$(git rev-parse HEAD)"
-          python - <<'PY'
-          import json, subprocess
-          from pathlib import Path
-          marker = Path('.ruleset/last-full-check.json')
-          data = json.loads(marker.read_text('utf-8'))
-          data['published_sha'] = subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()
-          marker.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
-          PY
+          python tools/daily_refresh.py bind
           git add .ruleset/last-full-check.json
           git commit -m 'chore: bind refresh marker to published commit'
-          expected=$(git rev-parse HEAD^)
-          test "$expected" = "$published"
+          test "$(git rev-parse HEAD^)" = "$PUBLISHED_SHA"
           git fetch --no-tags --prune origin main
-          remote=$(git rev-parse origin/main)
-          test "$remote" = "$published"
-          git push --force-with-lease="refs/heads/main:$published" origin HEAD:main
+          test "$(git rev-parse origin/main)" = "$PUBLISHED_SHA"
+          git push --force-with-lease="refs/heads/main:$PUBLISHED_SHA" origin HEAD:main
           remote=$(git ls-remote origin refs/heads/main | awk '{print $1}')
           test "$remote" = "$(git rev-parse HEAD)"
 
@@ -240,96 +217,15 @@ jobs:
         if: always()
         env:
           RUN_RESULT: ${{ job.status }}
-          SKIPPED: ${{ steps.daily.outputs.skip }}
+          RUN_MODE: ${{ steps.daily.outputs.mode }}
         run: |
-          python - <<'PY'
-          import json, os
-          from pathlib import Path
-          run_id = os.getenv('GITHUB_RUN_ID')
-          attempt = os.getenv('GITHUB_RUN_ATTEMPT')
-          event = os.getenv('GITHUB_EVENT_NAME', 'unknown')
-          result = os.getenv('RUN_RESULT', 'unknown')
-          def read_current(path, run_key='run_id'):
-              p = Path(path)
-              if not p.exists():
-                  return None
-              data = json.loads(p.read_text())
-              attempt_key = run_key.removesuffix('_id') + '_attempt'
-              return data if str(data.get(run_key)) == run_id and str(data.get(attempt_key)) == attempt else None
-          lines = [f"## Ruleset run {run_id} (attempt {attempt})", '',
-                   f"- Result: **{result}**", f"- Trigger: `{event}`", f"- Build base: `{os.getenv('BUILD_BASE_SHA', 'local')}`"]
-          if os.getenv('SKIPPED') == 'true':
-              lines.append('Daily refresh already verified. No duplicate publication.')
-          sync = read_current('.ruleset/sync-report.json')
-          if sync:
-              lines += ['', '### Sources and classification',
-                        f"- V2Fly: `{sync.get('v2fly', {}).get('mode', 'unknown')}` at `{sync.get('v2fly', {}).get('commit', 'unknown')}`",
-                        f"- AGH: `{sync.get('agh', {}).get('mode', 'unknown')}`; AI list: `{sync.get('ai_providers', {}).get('mode', 'unknown')}`",
-                        f"- Classification: `{sync.get('classification', 'unknown')}`; new V2Fly service-tag groups: {sync.get('new_service_candidates', 0)}; new category tags: {len(sync.get('new_category_tags', []))}"]
-              meta = sync.get('metacube', {})
-              ai = sync.get('ai_providers', {})
-              providers = ai.get('providers', {})
-              ai_domains = sum(row.get('candidate_domain_records', 0) for row in providers.values())
-              agh = sync.get('agh', {})
-              dnsmasq = sync.get('dnsmasq', {})
-              lines += [f"- MetaCubeX difference groups: {meta.get('candidate_count', 0)}; AI missing-domain candidates: {ai_domains}; AI IP candidates: {ai.get('ip_candidate_status_counts', {}).get('candidate', ai.get('ip_candidate_count', 0))}",
-                        f"- DNS acceleration coverage hints: {dnsmasq.get('coverage_missing', 'unavailable')}; separate DNS policies; AGH additions: {len(agh.get('new_block_domains', []))} block and {len(agh.get('new_watch_domains', []))} watch signals"]
-          review = read_current('.ruleset/review-report.json')
-          if review:
-              counts = review.get('counts', {})
-              def action_counts(kind):
-                  values = counts.get(kind, {})
-                  return ', '.join(f"{action}={values.get(action, 0)}" for action in ('approve', 'defer', 'reject'))
-              lines += ['', '### Review decisions',
-                        f"- Domain: {action_counts('domain')}; IP: {action_counts('ip')}",
-                        f"- Approved decisions in outputs: {review.get('publication_check', 'not-run')}",
-                        f"- Notifications: `{review.get('notifications', 'paused')}`"]
-          build = read_current('.ruleset/build-manifest.json', 'github_run_id')
-          if build:
-              lines += ['', '### Build', f"- Rule files generated: {build.get('generated_rule_sets', 0)}",
-                        f"- Compiled this run: `{json.dumps(build.get('compiled_this_run', {}), sort_keys=True)}`"]
-              for r in build.get('rules', []):
-                  if r['name'] in build.get('blocking', {}) or r['name'] in {'Business Allow','PrivateTracker','STUN','DNS Intl','China', 'China-Native', 'Foreign Direct', 'DNS CN', 'AI Intl', 'pcdn', 'Ads', 'Telemetry', 'AppleUpdate', 'Airwallex'}:
-                      lines.append(f"- {r['name']}: {r['total']:,} rules")
-              lines.append(f"- Ads and optional Business Allow suffixes: {build['business_allow']['count']}; checked blocker sets (Ads/PCDN/Privacy included): {len(build['blocking'])}")
-              pc = build.get('pcdn', {})
-              lines.append(f"- PCDN: {pc.get('domain_rules', 0)} rules; {pc.get('removed_from_other_rulesets', 0)} duplicates removed.")
-          if build and result == 'success':
-              audit = json.loads(Path('.ruleset/geosite-audit.json').read_bytes())
-              geo = json.loads(Path('.ruleset/loyalsoldier-sync.json').read_bytes())
-              quality = json.loads(Path('.ruleset/quality-report.json').read_bytes())
-              lines += ['', '### Routing quality',
-                        f"- Reviewed overlaps: {len(quality['overlaps'])}. Normal hosts checked: {len(quality['protection']['normal_hosts'])}.",
-                        f"- Route checks: {len(quality['protection']['cases'])}. Shared tenants: {len(quality['protection']['shared_tenants'])}. Blocked child hosts: {len(quality['protection']['blocked_children'])}.",
-                        f"- Brand review vs registry: {quality['brand_review']['new']} new, {quality['brand_review']['changed']} changed, {quality['brand_review']['removed']} removed.",
-                        f"- Brand decisions: {quality['brand_review']['approved']} narrowed to {quality['brand_review']['exact_hosts']} exact hosts, {quality['brand_review']['limited']} kept narrow, {quality['brand_review']['covered']} covered, {quality['brand_review']['excluded']} excluded, {quality['brand_review']['deferred']} awaiting evidence.",
-                        f"- Held source records: {len(quality['held'])}. Additional domestic names held for review: {len(quality['regional_quality_holds'])}.",
-                        f"- Upstream coverage by group: unmapped {quality['upstream']['counts']}, same name {quality['upstream']['same_name_counts']}.",
-                        f"- Apple aliases retained outside product subscriptions: {sum(map(len, quality['apple_brand_only'].values()))}. Additional iCloud reviews: {len(quality['icloud_usage_review'])}.",
-                        f"- Existing names to review: {len(quality['review_candidates'])}. Subscription pairs sharing IP ranges: {len(quality['ip']['intersections'])}."]
-              delta = read_current('.ruleset/publication-changes.json')
-              if delta:
-                  lines += ['', '### Changes since the previous full publication',
-                            f"- Baseline: `{delta['baseline']}`. Changed subscriptions: {len(delta['rules'])}.",
-                            f"- New: {len(delta['added'])}. Removed: {len(delta['removed'])}. Large changes: {len(delta['large_changes'])}.",
-                            f"- Blocker-only entries across unmapped groups: {quality['upstream']['blocker_only']:,}.",
-                            '- Details: `.ruleset/publication-changes.json`']
-              changes = audit['release_changes']
-              lines += ['', '### GeoSite',
-                        f"- Loyalsoldier: `{geo['tag']}` ({geo['mode']}). Brands compared: {audit['brands_checked']}.",
-                        f"- Release changes: +{len(changes['added'])} / -{len(changes['removed'])}. Unmapped codes: {len(audit['unmapped_upstream'])}."]
-              for key in ('CHINA', 'ADS', 'AI-INTL'):
-                  counts = audit['comparisons'][key]
-                  lines.append(f"- {key}: upstream only {counts['upstream_only']:,}, local only {counts['local_only']:,}. Review only.")
-          lifecycle = read_current('.ruleset/lifecycle-report.json')
-          if lifecycle:
-              for warning in lifecycle.get('warnings', []):
-                  lines.append(f'- **Warning** {warning}')
-              lines += ['', '### Lifecycle',
-                        f"- DNS review: {lifecycle['tracked_domains']} domains. Skipped {lifecycle['managed_by_fastoo']} current fastoo entries.",
-                        f"- Probed: {lifecycle.get('probed', 0)}; success: {lifecycle.get('outcomes', {}).get('success', 0)}; failure: {lifecycle.get('outcomes', {}).get('fail', 0)}; inconclusive: {lifecycle.get('outcomes', {}).get('inconclusive', 0)}; NS only: {lifecycle.get('outcomes', {}).get('delegated', 0)}",
-                        f"- Due: {lifecycle.get('due', 0)}; backlog: {lifecycle.get('backlog', 0)}; temporary: {lifecycle.get('temporary_records', 0)}; confirmed dead: {lifecycle.get('dead_records', 0)}; recovered: {lifecycle.get('recovered', 0)}",
-                        f"- IP tracked: {lifecycle.get('tracked_ips', 0)}; IPs are probed only when an explicit service endpoint is registered; ICMP ping is not used."]
-          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
-              f.write('\n'.join(lines) + '\n')
-          print('Run summary written:', run_id, event, result)
+          if [ ! -f tools/run_summary.py ] || ! python3 tools/run_summary.py; then
+            result=${RUN_RESULT:-unknown}
+            if [ "$result" = success ]; then result=unverified; fi
+            {
+              printf '## Ruleset run %s (attempt %s)\n\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT"
+              printf -- '- Result: **%s**\n- Trigger: `%s`\n- Build base: `%s`\n' \
+                "$result" "$GITHUB_EVENT_NAME" "${BUILD_BASE_SHA:-unknown}"
+              echo '- Detailed summary unavailable.'
+            } >> "$GITHUB_STEP_SUMMARY" || echo '::warning::Unable to write run summary.'
+          fi

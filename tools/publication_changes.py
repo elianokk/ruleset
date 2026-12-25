@@ -7,6 +7,7 @@ import subprocess
 
 from brand_review import load as load_reviews
 from build import ROOT, STATE, write_if_changed
+from daily_refresh import publication_inputs, verify_run_reports
 
 
 def git(*args):
@@ -91,67 +92,43 @@ REGISTRY_FIELDS = {
 
 def geosite_provenance_matches(resource, loyalsoldier, build):
     """Check upstream provenance and same-build digests at their manifest levels."""
-    supplement = resource.get('supplement', {})
-    return (supplement.get('tag') == loyalsoldier.get('tag') and
-            supplement.get('sha256') == loyalsoldier.get('sha256') and
-            resource.get('build_inventory_sha256') == build.get('inventory_sha256') and
-            resource.get('client_artifacts_sha256') == build.get('client_artifacts_sha256'))
+    supplement = resource.get('supplement') or {}
+    return all(isinstance(expected, str) and expected and actual == expected for actual, expected in (
+        (supplement.get('tag'), loyalsoldier.get('tag')),
+        (supplement.get('sha256'), loyalsoldier.get('sha256')),
+        (resource.get('build_inventory_sha256'), build.get('inventory_sha256')),
+        (resource.get('client_artifacts_sha256'), build.get('client_artifacts_sha256')),
+    ))
 
 
 def verify_current_batch(current):
     """Require every publication report to describe the same build run and inputs."""
     build = current('build-manifest')
     quality = current('quality-report')
+    risk = quality.get('risk_gate') or {}
+    if risk.get('status') != 'passed' or risk.get('new') != []:
+        raise ValueError('Quality risk gate has not passed for the current build')
     sync = current('sync-report')
     geo = json.loads((ROOT / 'Geo/manifest.json').read_bytes())
     loyalsoldier = current('loyalsoldier-sync')
-    run_id = build.get('github_run_id')
-    attempt = build.get('github_run_attempt')
-    build_base = build.get('build_base_sha')
-    expected_base = os.getenv('BUILD_BASE_SHA')
-    expected_run = os.getenv('GITHUB_RUN_ID')
-    expected_attempt = os.getenv('GITHUB_RUN_ATTEMPT')
-    if not (isinstance(run_id, str) and run_id.isascii() and run_id.isdigit()
-            and isinstance(attempt, str) and attempt.isascii() and attempt.isdigit()):
-        raise ValueError('Build manifest is missing a valid GitHub run identity')
-    if not (expected_run and expected_run.isascii() and expected_run.isdigit()
-            and expected_attempt and expected_attempt.isascii() and expected_attempt.isdigit()):
-        raise ValueError('Publication check requires the current GitHub run identity')
-    if str(run_id) != expected_run:
-        raise ValueError('Build manifest belongs to a different GitHub run')
-    if str(attempt) != expected_attempt:
-        raise ValueError('Build manifest belongs to a different GitHub attempt')
-    if not (isinstance(build_base, str) and len(build_base) == 40 and all(c in '0123456789abcdef' for c in build_base)):
-        raise ValueError('Build manifest is missing the actual main build baseline SHA')
-    if expected_base and build_base != expected_base:
-        raise ValueError('Build manifest baseline does not match the checked-out main SHA')
-    for name, report in (('sync', sync), ('Geo', geo), ('Loyalsoldier', loyalsoldier)):
-        if not (isinstance(report.get('run_id'), str) and report.get('run_id').isascii()
-                and report.get('run_id').isdigit() and str(report.get('run_id')) == str(run_id)):
-            raise ValueError(f'{name} report belongs to a different GitHub run')
-        if not (isinstance(report.get('run_attempt'), str) and report.get('run_attempt').isascii()
-                and report.get('run_attempt').isdigit() and str(report.get('run_attempt')) == str(attempt)):
-            raise ValueError(f'{name} report belongs to a different GitHub attempt')
-    provenance = quality.get('provenance', {})
-    if (provenance.get('github_run_id') != run_id or
-            provenance.get('github_run_attempt') != attempt or
-            provenance.get('source_sha256') != build.get('source', {}).get('sha256') or
-            provenance.get('v2fly_commit') != sync.get('v2fly', {}).get('commit') or
-            provenance.get('loyalsoldier_tag') != loyalsoldier.get('tag') or
-            provenance.get('geosite_sha256') != loyalsoldier.get('sha256') or
-            provenance.get('build_inventory_sha256') != build.get('inventory_sha256') or
-            provenance.get('client_artifacts_sha256') != build.get('client_artifacts_sha256') or
-            provenance.get('build_base_sha') != build_base or
-            provenance.get('compiler_sha256') != build.get('compiler_sha256')):
-        raise ValueError('Quality report provenance does not match the current build')
-    geosite = geo.get('resources', {}).get('GeoSite.dat', {})
-    if not geosite_provenance_matches(geosite, loyalsoldier, build):
+    verify_run_reports(os.getenv('GITHUB_RUN_ID'), os.getenv('GITHUB_RUN_ATTEMPT'),
+                       build=build, sync=sync, geo=geo, loyalsoldier=loyalsoldier)
+    inputs = publication_inputs(build, sync, loyalsoldier)
+    compilers = build.get('compiler_sha256')
+    if not isinstance(compilers, dict) or not all(compilers.get(name) for name in ('mihomo', 'sing-box')):
+        raise ValueError('Build manifest is missing compiler digests')
+    expected = dict(inputs, geosite_sha256=loyalsoldier.get('sha256'), compiler_sha256=compilers,
+                    build_inventory_sha256=build.get('inventory_sha256'),
+                    client_artifacts_sha256=build.get('client_artifacts_sha256'))
+    provenance = quality.get('provenance') or {}
+    for key, value in expected.items():
+        if provenance.get(key) != value:
+            raise ValueError(f'Quality report provenance does not match the current build: {key}')
+    geosite = geo.get('resources', {}).get('GeoSite.dat') or {}
+    if (any(geosite.get(key) != inputs[key] for key in ('github_run_id', 'github_run_attempt', 'v2fly_commit')) or
+            not geosite_provenance_matches(geosite, loyalsoldier, build)):
         raise ValueError('GeoSite manifest provenance does not match the current release')
-    return {'status': 'passed', 'github_run_id': run_id, 'github_run_attempt': attempt,
-            'v2fly_commit': sync.get('v2fly', {}).get('commit'),
-            'loyalsoldier_tag': loyalsoldier.get('tag'),
-            'source_sha256': build.get('source', {}).get('sha256'),
-            'build_base_sha': build_base}
+    return {'status': 'passed', **inputs}
 
 
 def registry_changes(name, before, after):
@@ -172,25 +149,25 @@ def pending_changes(before, after):
 
 
 def report():
-    build = json.loads((STATE / 'build-manifest.json').read_bytes())
-    revision = build.get('build_base_sha')
-    if (not isinstance(revision, str) or len(revision) != 40 or
-            any(char not in '0123456789abcdef' for char in revision)):
-        raise ValueError('Publication comparison requires the full build_base_sha')
+    def current(name):
+        return json.loads((STATE / (name + '.json')).read_bytes())
+
+    reports = {name: current(name) for name in ('build-manifest', 'quality-report', 'sync-report', 'loyalsoldier-sync')}
+    provenance = verify_current_batch(reports.__getitem__)
+    new = reports['quality-report']
+    revision = provenance['build_base_sha']
     base = git('log', '-1', '--format=%H', revision, '--', '.ruleset/last-full-check.json').decode().strip()
     if not base:
         raise ValueError('Cannot compare publications without a committed full-check marker')
+    if new['risk_gate'].get('baseline_commit') != base:
+        raise ValueError('Quality risk baseline does not match the publication baseline')
+
     def prior(path):
         return json.loads(git('show', f'{base}:{path}'))
-    def current(name):
-        return json.loads((STATE / (name + '.json')).read_bytes())
+
     old = prior('.ruleset/quality-report.json')
-    new = current('quality-report')
-    provenance = verify_current_batch(current)
-    if new.get('risk_gate', {}).get('baseline_commit') != base:
-        raise ValueError('Quality risk baseline does not match the publication baseline')
     old_files = {r['name'] for r in prior('.ruleset/build-manifest.json')['rules']}
-    new_files = {r['name'] for r in current('build-manifest')['rules']}
+    new_files = {r['name'] for r in reports['build-manifest']['rules']}
     updates = {}
     for name in sorted(changed_names(base, old_files, new_files)):
         path = f'sing-box/{name}.json'
@@ -199,14 +176,13 @@ def report():
         if before != after:
             updates[name] = change(before, after)
     changes = {'baseline': base, 'build_base_sha': provenance['build_base_sha'],
-               'run_id': os.getenv('GITHUB_RUN_ID'),
-               'run_attempt': os.getenv('GITHUB_RUN_ATTEMPT'),
+               'run_id': provenance['github_run_id'], 'run_attempt': provenance['github_run_attempt'],
                'provenance': provenance,
                'added': sorted(new_files - old_files), 'removed': sorted(old_files - new_files),
-               'rules': updates, 'large_changes': [k for k,v in updates.items() if v['large_change']],
+               'rules': updates, 'large_changes': [k for k, v in updates.items() if v['large_change']],
                'before': {}, 'after': {}}
     for key, data in [('before', old), ('after', new)]:
-        changes[key] = {k: data[k] for k in ('brands','products','v2fly','loyalsoldier','national')}
+        changes[key] = {k: data[k] for k in ('brands', 'products', 'v2fly', 'loyalsoldier', 'national')}
         changes[key].update(unmapped=data['upstream']['counts'], pending=len(data['review_candidates']),
                             icloud_pending=len(data['icloud_usage_review']), held=len(data['held']),
                             shared_ips=len(data['ip']['intersections']))
@@ -222,15 +198,13 @@ def report():
         path = f'.ruleset/registry/{name}.json'
         before = initial[name] if name in initial and path not in previous_paths else prior(path)
         changes['registries'][name] = registry_changes(name, before, current(f'registry/{name}'))
-    changes['new_service_suffixes'] = [
-        {'host': host, 'name': name} for host, diff in changes['registries']['service-endpoints'].items()
-        for name in sorted({r['name'] for r in diff['after'] if r['kind'] == 'suffix'} -
-                           {r['name'] for r in diff['before'] if r['kind'] == 'suffix'})
-    ]
-    for host, diff in changes['registries']['mainland-storage'].items():
-        old_providers = {r['provider'] for r in diff['before'] if r['kind'] == 'suffix'}
-        added = {r['provider'] for r in diff['after'] if r['kind'] == 'suffix'} - old_providers
-        changes['new_service_suffixes'].extend({'host': host, 'name': name} for name in sorted(added))
+    changes['new_service_suffixes'] = []
+    for registry, field in (('service-endpoints', 'name'), ('mainland-storage', 'provider')):
+        for host, diff in changes['registries'][registry].items():
+            previous = {row[field] for row in diff['before'] if row['kind'] == 'suffix'}
+            current_names = {row[field] for row in diff['after'] if row['kind'] == 'suffix'}
+            changes['new_service_suffixes'].extend(
+                {'host': host, 'name': name} for name in sorted(current_names - previous))
     return changes
 
 

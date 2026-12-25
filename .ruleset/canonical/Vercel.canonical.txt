@@ -3,6 +3,8 @@ DOMAIN,assets.vercel.com
 DOMAIN,community.vercel.com
 DOMAIN,security.vercel.com
 DOMAIN,skills.sh
+DOMAIN,turborepo.dev
+DOMAIN,v0.app
 DOMAIN,vercel.com
 DOMAIN,vercel.live
 DOMAIN,vercel.store

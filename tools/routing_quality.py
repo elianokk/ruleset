@@ -27,20 +27,27 @@ def owner_rule(scope, host):
 
 def overlaps(scopes):
     # Use the narrower rule as the witness. A shared parent must be a suffix.
-    owners = defaultdict(dict)
+    owners = defaultdict(set)
     for name in (*MAIN, *DIRECT):
         for kind, host in scopes.get(name, ()):
             if kind in ('exact', 'suffix'):
-                owners[host][name] = kind
-    for host, matches in sorted(owners.items()):
-        names = set(matches)
+                owners[host].add(name)
+    for host, explicit_owners in sorted(owners.items()):
+        names = set(explicit_owners)
         for parent in ancestors(host):
-            names.update(n for n, k in owners.get(parent, {}).items() if k == 'suffix')
+            names.update(name for name in owners.get(parent, ()) if ('suffix', parent) in scopes[name])
         if len(names) < 2:
             continue
+        # An explicit exact anchor and a suffix at the same host need separate reviews.
+        rules = {}
+        for name in names:
+            scope = scopes[name]
+            explicit = [(kind, host) for kind in ('exact', 'suffix') if (kind, host) in scope]
+            rules[name] = explicit or [owner_rule(scope, host)]
         for left, right in PAIRS:
-            if left in names and right in names and (left in matches or right in matches):
-                yield left, right, owner_rule(scopes[left], host), owner_rule(scopes[right], host)
+            if left in names and right in names and (left in explicit_owners or right in explicit_owners):
+                for left_rule, right_rule in product(rules[left], rules[right]):
+                    yield left, right, left_rule, right_rule
 
 
 def policies():

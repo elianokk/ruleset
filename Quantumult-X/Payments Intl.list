@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
+# Updated: 2026/12/25
 # Rule Count: 895
 
 host,2checkout.com,proxy
@@ -44,6 +44,7 @@ host,www.lemonsqueezy.com,proxy
 host,www.neteller.com,proxy
 host,www.paddle.com,proxy
 host,www.payoneer.com,proxy
+host,www.paypal-support.com,proxy
 host,www.skrill.com,proxy
 host,www.verifone.com,proxy
 host,yonder-insurance.zendesk.com,proxy
@@ -380,7 +381,6 @@ host-suffix,paypal-special.com,proxy
 host-suffix,paypal-specialoffers.com,proxy
 host-suffix,paypal-sptam.com,proxy
 host-suffix,paypal-status.com,proxy
-host-suffix,paypal-support.com,proxy
 host-suffix,paypal-survey.com,proxy
 host-suffix,paypal-survey.org,proxy
 host-suffix,paypal-team.com,proxy

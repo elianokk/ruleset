@@ -817,6 +817,14 @@
       "sha256": "bf7ed077251bf8071e80d2ddd1bfe261e8a1a2944cb087bbf1887f41b5417178",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Beast Games": {
+      "sha256": "b22fa3521cbbe5e524ba1082f3ba86ae696c1acbb09892045bc3e601d7df5102",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
+    },
+    "Beast Philanthropy": {
+      "sha256": "4fb8b3a1d094500d4035440dbd7e220a20262c595b83b8d506a86b62b21b6c66",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
+    },
     "Behance": {
       "sha256": "d7080b078be79180e33ddfea8a3d3bb22aa00e8aed02967c21065f211d9c5b84",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
@@ -1298,8 +1306,8 @@
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
     "China": {
-      "sha256": "62a56347a433472d9b8a58f4645eb98211f4acd64579422e7ccc7891f19ab71c",
-      "updated_at_utc": "2026-12-23T11:00:50.846597+00:00"
+      "sha256": "7f35d582faf34f811f57908a18f2ac1a80643ccbfede26104b3506d0fcfadbe0",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
     },
     "China Construction Bank": {
       "sha256": "d796531a228c3d7bad4a76e7a4a825ac29fcb74b4eefc06bd86da1c09107085b",
@@ -1366,8 +1374,8 @@
       "updated_at_utc": "2026-12-23T11:00:50.846597+00:00"
     },
     "China-Native": {
-      "sha256": "67b20bcd6ad604d313a2d14d01753f06b222e5e7f1c01567ec2da11ced7e392e",
-      "updated_at_utc": "2026-12-23T11:00:50.846597+00:00"
+      "sha256": "d85ddbd06b62143060613882fd7843890c3e0cc82f3d8ff334f037a81b5b4aef",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
     },
     "Chinese MOOC": {
       "sha256": "a2d3c4bef56a2a5420ed012fbe178eb6d256c3f1fa604e3e1440422b43410de5",
@@ -1802,8 +1810,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Developer": {
-      "sha256": "df2c60e19320b2f719bac489de7404dc0a6bc7de184a685a4060b115e42c5e14",
-      "updated_at_utc": "2026-12-23T11:00:50.846597+00:00"
+      "sha256": "7fd150aea535da97579e0eb92f29b11a55279fa2dabfe06075730882824ecd3f",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
     },
     "Deviantart": {
       "sha256": "4423c941db499d60758d034e6f6c9b759d8b8090ec4cb83f4760b1dfd64c2ab9",
@@ -2010,8 +2018,8 @@
       "updated_at_utc": "2026-12-14T01:52:47.160528+00:00"
     },
     "E-commerce": {
-      "sha256": "6fc9dcc6e742bba97552065f7dfd4dcaf33c5f89d2c31b5ab576b161acdd352d",
-      "updated_at_utc": "2026-12-23T11:00:50.846597+00:00"
+      "sha256": "864c41931c54abbc6ab9ca224b2c4d8539bd1e31b4ee7afeac1a365df9335e05",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
     },
     "EA": {
       "sha256": "97290c9cd20a6c7aa174046ebabe4139d56777748c78bfc6c88c43727c27ba83",
@@ -2241,6 +2249,10 @@
       "sha256": "3ab44cb722dd5f802b34fe8c9cbb7a8713a5ff20c9e1e76efa71eebb81abf058",
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
+    "Feastables": {
+      "sha256": "af926f443dc44fb325cd00f3a11e4e7dd8c10994c12bb40caa4eb0b054346e7d",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
+    },
     "Fedora": {
       "sha256": "a5477c3c6ff1158fde5295fd65724d89cf1ab9497ffcb87d695c4188a989c378",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
@@ -2334,8 +2346,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Foreign Direct": {
-      "sha256": "6e6bd31add09d7f5e0ab1e61a79beafc18d975e335770f77b0100166e074b3eb",
-      "updated_at_utc": "2026-12-23T11:00:50.846597+00:00"
+      "sha256": "c4a459530fe1131aa5961e79024d692767657caa9b370f81260c25960bc12d1d",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
     },
     "Foresight Fund": {
       "sha256": "0269060a12ce91d161000285d8601ebb331eb59fc891c527ebda7a1483772975",
@@ -2574,8 +2586,8 @@
       "updated_at_utc": "2026-12-11T12:34:12.810747+00:00"
     },
     "Google": {
-      "sha256": "dbab765af91c888d71444e6975de6a8c895272c274a5f4d2454330c8bab173ab",
-      "updated_at_utc": "2026-12-23T11:00:50.846597+00:00"
+      "sha256": "3b9857c435bda107c67efe3b1d3655e7a643157cb6c219e42303e1c36206ca9c",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
     },
     "Google AI": {
       "sha256": "5d228b791a566942195fc7719e35db07e64f24b225be58412c9881d0892a3a45",
@@ -3134,8 +3146,8 @@
       "updated_at_utc": "2026-12-23T11:00:50.846597+00:00"
     },
     "JD Cloud": {
-      "sha256": "762695b90d03d407b4d82aeae5650687951ef02327802f9faca4221058c02b3a",
-      "updated_at_utc": "2026-12-23T11:00:50.846597+00:00"
+      "sha256": "70a1dc22844d79e5f7cb8ec08e19143b75b000e7019cdf57a03410c5a2fb4900",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
     },
     "JOOX": {
       "sha256": "6ab8cd46f63e6a577abcadba1c920bc2479b0fc147ecd52697666b9c8b00e5b7",
@@ -3212,6 +3224,10 @@
     "Job910": {
       "sha256": "0be478fa06d157c9d6292ecaf2816cdd5a8a5d8de376b1a493f70684034c8296",
       "updated_at_utc": "2026-12-23T11:00:50.846597+00:00"
+    },
+    "JoyBuy": {
+      "sha256": "a7427bfe8d2a968c3437d9ce9d1aa769ce4db97b2b33b72b17a2f343775ab309",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
     },
     "Jquery": {
       "sha256": "71acc5afa6d99f32d3c66f1df8d0fd2151e81355133bc1693c3a298f687ab9c6",
@@ -3366,8 +3382,8 @@
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
     "Kuaishou": {
-      "sha256": "c288dd48b0176e64008982b85fa7fa2e669fb6259d2fc130e9bc1296b69d4af7",
-      "updated_at_utc": "2026-12-23T11:00:50.846597+00:00"
+      "sha256": "9411f5aee7090548a235f28d645a52d263700aa066c8d3d24220c910ec8d818b",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
     },
     "Kubernetes": {
       "sha256": "64fd4e3d1209ca888128c03dcec68877224c6f531ebdadd51de10786b4e82b25",
@@ -3640,6 +3656,10 @@
     "Lunar Bank": {
       "sha256": "7fbea7bd4cad6f28ef9a70cbd7bbfe339d0c1a478b18ab4c10fd9c30147b6e19",
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
+    },
+    "Lunchly": {
+      "sha256": "ad7ec9d237757f4f7441f5086dd8635a5af75a64e190d7b823c14efebf1aa633",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
     },
     "MBAlib": {
       "sha256": "1739c702ae55423549e96a2d6dcdc59c6c01e8eab8be20458a042614e661c9f3",
@@ -3988,6 +4008,18 @@
     "Mozilla": {
       "sha256": "fd55048e8e7bc25df9bc0b16ce78501a6b83e555d86f924e9e215ad7d0e517c0",
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
+    },
+    "MrBeast": {
+      "sha256": "88900a06bf00808c2571560816d622919ea3f6d10a78aab78b9adf1707df8713",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
+    },
+    "MrBeast Burger": {
+      "sha256": "3eb8766f57547c687fd773149ef95be177949d0d2b34cfcb9146ff6c4e238e7b",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
+    },
+    "MrBeast Jobs": {
+      "sha256": "7663cb638983d1c8589eeca8aa0c61740b62c062fb1e1edde6755ee8ec250faf",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
     },
     "Mubu": {
       "sha256": "407b6ec98282c258d11183d2e525f897a02b7803007d620f5355b06fecb07bc6",
@@ -4430,8 +4462,8 @@
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
     "PayPal": {
-      "sha256": "925cd91a7672b21f4a5bb23cdecc16f4b3aef86e3883a2c7483852ff02702833",
-      "updated_at_utc": "2026-12-15T05:29:44.759295+00:00"
+      "sha256": "d329a9a56090cd72be1478b4f0748ebec01e29229b06945d9e7b2c686bd3600c",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
     },
     "PayPal CN": {
       "sha256": "a09adabe4f56cf7e8cdc1a757eca540f33cf03b61cceeb108c1e46d36a061853",
@@ -4442,8 +4474,8 @@
       "updated_at_utc": "2026-12-12T17:45:54.677176+00:00"
     },
     "Payments Intl": {
-      "sha256": "26e96e1266064c7654c4f19c109b72e16b6cd483ad8ebd328aa5f77f93967e89",
-      "updated_at_utc": "2026-12-15T05:29:44.759295+00:00"
+      "sha256": "022e9dd2e4db85d743316b7b3f4845fe3bcc6f1dcc750a1f077246e29dc10fb5",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
     },
     "Payoneer": {
       "sha256": "53ec5388619324b684457f6615eddca743fb7801b9b86c65485d4dd5a32ce857",
@@ -6110,8 +6142,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "Vercel": {
-      "sha256": "5646addf259008a801471cc8a3e400ff235f2e40cf0195a7f658476a948beb81",
-      "updated_at_utc": "2026-12-15T05:29:44.759295+00:00"
+      "sha256": "77eec69d35a8747361e16bc390a43aca1d1eefacc15dd3e5267f55a82a6237f0",
+      "updated_at_utc": "2026-12-25T03:10:46.946641+00:00"
     },
     "Vercel v0": {
       "sha256": "401849f72581ebf6c2e99c8ecaf36d63bd2591a19eb12d2d3768f928a820132d",
@@ -7902,12 +7934,12 @@
       "updated_at_utc": "2026-12-22T01:42:45.487457+00:00"
     },
     "pcdn": {
-      "sha256": "539e08fb9f3fdba354e13f737e7e51550e92d2505ec2afa981f6591ba3a09287",
-      "updated_at_utc": "2026-12-23T11:00:50.846597+00:00"
+      "sha256": "92acb6eed839f7041b4b5d769ff847af69ef627f13750d207531793d0cc1b17b",
+      "updated_at_utc": "2026-12-25T04:50:21.475122+00:00"
     },
     "Ads": {
-      "sha256": "230fb02c4f4174fdfbb4253e939d637a57cf4c77edbf59e74da967de50d6b4f7",
-      "updated_at_utc": "2026-12-23T11:00:50.846597+00:00"
+      "sha256": "ba937f1c11af1d95b9633da39c2293100a2f5ef1ad67bd4d3b1a0a0b5645a725",
+      "updated_at_utc": "2026-12-25T04:50:21.475122+00:00"
     },
     "Trackers": {
       "sha256": "38b6a89aca63eabeb89e08941a1c2e1941845d11a4d9a6a10bf34891cfd4524b",

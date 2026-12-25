@@ -1,11 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 53627
+# Updated: 2026/12/25
+# Rule Count: 53629
 
 domain_set:
   - account-cn.alibabacloud.com
   - acstatic-dun.126.net
+  - aiot-coap.aqara.cn
   - antiy.cn
   - antiy.com
   - api.alibabacloud.com
@@ -52,6 +53,7 @@ domain_set:
   - market.cucloud.cn
   - mc.stu.126.net
   - nimg.ws.126.net
+  - open-cn.aqara.com
   - open-image.ws.126.net
   - opentalk.upyun.com
   - p1.music.126.net

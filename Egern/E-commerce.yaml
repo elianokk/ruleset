@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 1304
+# Updated: 2026/12/25
+# Rule Count: 1308
 
 domain_set:
   - a.allegroimg.com
@@ -10,9 +10,13 @@ domain_set:
   - developer.newegg.com
   - ebay-25-assets.s3-us-west-1.amazonaws.com
   - ecapi-pchome.cdn.hinet.net
+  - feastables.com
   - funko.my.site.com
+  - joybuy.es
   - kb.newegg.com
+  - lunchly.com
   - merchant.tmall.hk
+  - mrbeast.store
   - open.sheincorp.com
   - openapi.sheincorp.cn
   - openapi.sheincorp.com

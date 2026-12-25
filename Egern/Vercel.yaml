@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 10
+# Updated: 2026/12/25
+# Rule Count: 12
 
 domain_set:
   - ai-sdk.dev
@@ -9,6 +9,8 @@ domain_set:
   - community.vercel.com
   - security.vercel.com
   - skills.sh
+  - turborepo.dev
+  - v0.app
   - vercel.com
   - vercel.live
   - vercel.store

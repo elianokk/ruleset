@@ -17,6 +17,8 @@ from resolver import Source
 
 ALIASES = {'CN': 'CHINA', 'CATEGORY-ADS-ALL': 'ADS', 'CATEGORY-AI-!CN': 'AI-INTL'}
 IMPORTS = ('GFW', 'GEOLOCATION-!CN')
+REQUIRED_ATTRIBUTES = (('GOOGLE', 'cn'), ('APPLE', 'cn'), ('GOOGLE', '!cn'),
+                       ('ADS', 'ads'), ('TELEMETRY', 'telemetry'))
 FIELDS = ('domain_keyword', 'domain_regex', 'domain_suffix', 'domain')
 KINDS = ('keyword', 'regexp', 'domain', 'full')
 REPORT = STATE / 'geosite-audit.json'
@@ -35,8 +37,13 @@ def client_groups(build):
         if code in groups or code in ALIASES or code in IMPORTS or code == 'GEMINI':
             raise BuildError('Reserved or duplicate GeoSite code: ' + code)
         obj = json.loads((ROOT / 'sing-box' / (row['name'] + '.json')).read_bytes())
-        records = {(kind, value): () for rule in obj['rules'] for kind, key in enumerate(FIELDS)
-                   for value in rule.get(key, [])}
+        records = {}
+        for rule in obj['rules']:
+            for kind, key in enumerate(FIELDS):
+                values = rule.get(key, [])
+                if not isinstance(values, list) or not all(isinstance(v, str) and v for v in values):
+                    raise BuildError(f"Invalid sing-box list for {row['name']}: {key}")
+                records.update(((kind, value), ()) for value in values)
         groups[code] = records
     return groups
 
@@ -109,6 +116,12 @@ def stats(groups, base):
             'native_attributes': dict(sorted(totals.items())),
             'tagged_children_restored': sum(len(groups[c]) - len(base[c]) for c in base),
             'aliases': ALIASES, 'imports': {c: len(groups[c]) for c in IMPORTS}}, attrs
+
+
+def require_native_attributes(attrs):
+    for code, key in REQUIRED_ATTRIBUTES:
+        if not attrs.get(code, {}).get(key):
+            raise BuildError(f'Missing native GeoSite attributes: {code}@{key}')
 
 
 def differences(base, upstream, lock, attrs):
@@ -187,11 +200,19 @@ def summary(report):
     return ('\n'.join(lines) + '\n').encode()
 
 
+def _build_provenance(build):
+    return {'github_run_id': build.get('github_run_id'),
+            'github_run_attempt': build.get('github_run_attempt'),
+            'build_inventory_sha256': build.get('inventory_sha256'),
+            'client_artifacts_sha256': build.get('client_artifacts_sha256')}
+
+
 def build_site(build):
     upstream, lock = snapshot()
     base = client_groups(build)
     groups = compose(base, upstream)
     validation, attrs = stats(groups, base)
+    require_native_attributes(attrs)
     report, details = differences(base, upstream, lock, attrs)
     data = encode(groups)
     if decode(data) != groups:
@@ -207,11 +228,7 @@ def build_site(build):
             'source_url': f"https://github.com/{build['repository']}", 'version': sha[:16],
             'supplement': report['source'], 'v2fly_commit': report['v2fly_commit'],
             'license': 'See NOTICE.md for upstream sources, licenses and attribution',
-            'sha256': sha, 'size': len(data), 'validation': validation,
-            'github_run_id': build.get('github_run_id'),
-            'github_run_attempt': build.get('github_run_attempt'),
-            'build_inventory_sha256': build.get('inventory_sha256'),
-            'client_artifacts_sha256': build.get('client_artifacts_sha256')}
+            'sha256': sha, 'size': len(data), 'validation': validation, **_build_provenance(build)}
 
 
 def verify_site(build, resource, data):
@@ -235,16 +252,11 @@ def verify_site(build, resource, data):
     validation, attrs = stats(groups, base)
     if resource['validation'] != validation or resource['size'] != len(data):
         raise BuildError('GeoSite manifest totals differ')
-    for code, key in [('GOOGLE','cn'), ('APPLE','cn'), ('ADS','ads'), ('TELEMETRY','telemetry'), ('GOOGLE','!cn')]:
-        if not attrs[code].get(key):
-            raise BuildError(f'Missing native GeoSite attributes: {code}@{key}')
+    require_native_attributes(attrs)
     report, details = differences(base, upstream, lock, attrs)
     if resource['supplement'] != report['source'] or resource['v2fly_commit'] != report['v2fly_commit']:
         raise BuildError('GeoSite manifest provenance mismatch')
-    if (resource.get('github_run_id') != build.get('github_run_id') or
-            resource.get('github_run_attempt') != build.get('github_run_attempt') or
-            resource.get('build_inventory_sha256') != build.get('inventory_sha256') or
-            resource.get('client_artifacts_sha256') != build.get('client_artifacts_sha256')):
+    if any(resource.get(key) != value for key, value in _build_provenance(build).items()):
         raise BuildError('GeoSite build inventory provenance mismatch')
     if (json.loads(REPORT.read_bytes()) != report or SUMMARY.read_text('utf-8') != summary(report).decode()
             or gzip.decompress(DETAIL.read_bytes()) != details):
@@ -261,8 +273,7 @@ def check_mihomo(binary, groups, attrs):
     # protobuf still might not be usable by the client's actual matcher.
     selectors = ['BUSINESS-ALLOW', 'ADS', 'GOOGLE-AI', *map(code_for, OUTPUT_MERGES), *ALIASES, *IMPORTS]
     counts = {code.lower(): len(groups[code]) for code in selectors}
-    for code, key in [('GOOGLE', 'cn'), ('APPLE', 'cn'), ('GOOGLE', '!cn'),
-                      ('ADS', 'ads'), ('TELEMETRY', 'telemetry')]:
+    for code, key in REQUIRED_ATTRIBUTES:
         counts[code.lower() + '@' + key] = attrs[code][key]
     with tempfile.TemporaryDirectory() as directory:
         path = Path(directory)

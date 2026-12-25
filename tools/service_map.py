@@ -1,6 +1,4 @@
 """Explicit service selectors. Select existing upstream records only; no guessed domains added."""
-from pathlib import Path
-import json,re
 # original name | file basename | upstream file tags | existing-domain roots | mode
 DATA=r'''
 OpenAI|OpenAI|openai||intl
@@ -411,14 +409,42 @@ Westpac|Westpac||westpac.com.au|intl
 NAB|NAB||nab.com.au|intl
 Macquarie|Macquarie||macquarie.com.au|intl
 '''
-MAP={}
-for line in DATA.strip().splitlines():
-    fields=[f.strip() for f in line.split('|')]
-    if len(fields)!=5:raise ValueError(line)
-    orig,name,tags,domains,mode=fields
-    MAP[orig]={'name':name,'tags':tags.split(),'domains':domains.split(),'mode':mode or 'intl'}
-EXCLUDE={'Chime':'附件更正：金融科技平台，不按银行实体发布','Mercury':'附件更正：金融科技平台，不按银行实体发布','公共 IPFS 网关':'通用 IPFS 网关不等于加密资产专用服务；保留候选而非自动归入 Crypto','Xbox Cloud Gaming':'使用 Xbox 细则；现有共享 Xbox Live 域名不能证明云游戏专用','Amex National Bank':'共享 American Express 主域，无法与支付网关按域名可靠拆分','Shop Pay':'shop.app 同时为通用购物服务，不能整域当支付专用','NHK World':'nhk.or.jp 同时包含新闻与非新闻节目，需专用新闻端点证据','Standard Chartered':'sc.com 同时承载大陆与海外路径，仅域名规则无法排除 /cn','Apple Music':'apple-music 混有国区共享服务端点；当前来源不足以证明每条为国际业务专用','Apple Pay':'支付网关可能跨地区共用，当前来源不能排除中国大陆业务','Google Pay / Google Wallet':'支付/钱包共享主机边界需核验，当前不以推测端点补齐','Samsung Pay':'跨地区共享端点，缺少海外独立业务证据','American Express':'品牌主域同时有银行与支付，缺少专用端点','LINE Music':'仅有上级 LINE 通用域，需音乐专用端点','PBS NewsHour':'新闻与非新闻共用 pbs.org，来源只含整域，路径无法转域名规则','CBC News':'/news 路径无法转域名规则','ABC Australia':'/news 路径无法转域名规则','TD Bank US':'/us 路径无法区分 TD 全球主域','TD Canada':'/ca 路径无法区分 TD 全球主域','渣打香港':'/hk 与 /cn 共用 sc.com，域名规则无法拆分'}
 
-def safe_name(n):
-    n=re.sub(r'[<>:"/\\|?*]','-',n).strip().rstrip('.')
-    return n
+
+def parse_selectors(lines):
+    selectors = {}
+    for line in lines:
+        fields = [field.strip() for field in line.split('|')]
+        if len(fields) != 5:
+            raise ValueError(f'Invalid service selector: {line}')
+        original, name, tags, domains, mode = fields
+        if original in selectors:
+            raise ValueError(f'Duplicate service selector: {original}')
+        selectors[original] = {'name': name, 'tags': tags.split(), 'domains': domains.split(),
+                               'mode': mode or 'intl'}
+    return selectors
+
+
+MAP = parse_selectors(DATA.strip().splitlines())
+EXCLUDE = {
+    'Chime': '附件更正：金融科技平台，不按银行实体发布',
+    'Mercury': '附件更正：金融科技平台，不按银行实体发布',
+    '公共 IPFS 网关': '通用 IPFS 网关不等于加密资产专用服务；保留候选而非自动归入 Crypto',
+    'Xbox Cloud Gaming': '使用 Xbox 细则；现有共享 Xbox Live 域名不能证明云游戏专用',
+    'Amex National Bank': '共享 American Express 主域，无法与支付网关按域名可靠拆分',
+    'Shop Pay': 'shop.app 同时为通用购物服务，不能整域当支付专用',
+    'NHK World': 'nhk.or.jp 同时包含新闻与非新闻节目，需专用新闻端点证据',
+    'Standard Chartered': 'sc.com 同时承载大陆与海外路径，仅域名规则无法排除 /cn',
+    'Apple Music': 'apple-music 混有国区共享服务端点；当前来源不足以证明每条为国际业务专用',
+    'Apple Pay': '支付网关可能跨地区共用，当前来源不能排除中国大陆业务',
+    'Google Pay / Google Wallet': '支付/钱包共享主机边界需核验，当前不以推测端点补齐',
+    'Samsung Pay': '跨地区共享端点，缺少海外独立业务证据',
+    'American Express': '品牌主域同时有银行与支付，缺少专用端点',
+    'LINE Music': '仅有上级 LINE 通用域，需音乐专用端点',
+    'PBS NewsHour': '新闻与非新闻共用 pbs.org，来源只含整域，路径无法转域名规则',
+    'CBC News': '/news 路径无法转域名规则',
+    'ABC Australia': '/news 路径无法转域名规则',
+    'TD Bank US': '/us 路径无法区分 TD 全球主域',
+    'TD Canada': '/ca 路径无法区分 TD 全球主域',
+    '渣打香港': '/hk 与 /cn 共用 sc.com，域名规则无法拆分',
+}

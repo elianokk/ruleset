@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 1226
+# Updated: 2026/12/25
+# Rule Count: 1227
 
 host,accounts.google.com,proxy
 host,accounts.youtube.com,proxy
@@ -14,6 +14,7 @@ host,googleads.g.doubleclick.net,proxy
 host,googleapis-cn.com,proxy
 host,googleapps-cn.com,proxy
 host,googleflights-cn.net,proxy
+host,googleplus.com,proxy
 host,gstatic-cn.com,proxy
 host,gtm.oasisfeng.com,proxy
 host,i.ytimg.com,proxy
@@ -30,6 +31,7 @@ host,www.destinationurl.com,proxy
 host,www.google-analytics.com,proxy
 host,www.google.com,proxy
 host,www.google.com.hk,proxy
+host,www.googleplus.com,proxy
 host,www.googletagmanager.com,proxy
 host,www.pxcc.com,proxy
 host,www.recaptcha-cn.net,proxy
@@ -475,7 +477,6 @@ host-suffix,googlemaps.com,proxy
 host-suffix,googlepagecreator.com,proxy
 host-suffix,googlephotos.com,proxy
 host-suffix,googleplay.com,proxy
-host-suffix,googleplus.com,proxy
 host-suffix,googlesource.com,proxy
 host-suffix,googlestore.com,proxy
 host-suffix,googlesverige.com,proxy

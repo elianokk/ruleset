@@ -130,6 +130,9 @@ IP-CIDR6,::/0,REJECT,no-resolve
 # DOMAIN-SUFFIX,qq.com,DIRECT
 # DOMAIN-SUFFIX,example.com,香港节点
 
+# 仅拦截两处 B 站上报地址，独立于远程广告订阅
+DOMAIN,data.bilibili.com,REJECT
+DOMAIN,dataflow.biliapi.com,REJECT
 FINAL,兜底策略
 
 [Remote Rule]
@@ -138,6 +141,7 @@ https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/LAN.lsr,policy=DIRE
 https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/pcdn.lsr,policy=REJECT,tag=pcdn,enabled=true
 https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Privacy.lsr,policy=REJECT,tag=Privacy,enabled=true
 https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list,policy=REJECT,tag=Ads,enabled=true
+https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/JoyBuy.lsr,policy=国际电商,tag=JoyBuy,enabled=true
 https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China.lsr,policy=DIRECT,tag=China,enabled=true
 
 # 业务分流

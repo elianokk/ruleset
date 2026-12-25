@@ -1,11 +1,11 @@
 {
-  "input_rules": 281,
+  "input_rules": 272,
   "input_types": {
-    "DOMAIN": 16,
-    "DOMAIN-SUFFIX": 170,
+    "DOMAIN": 13,
+    "DOMAIN-SUFFIX": 169,
     "DOMAIN-KEYWORD": 43,
-    "DOMAIN-WILDCARD": 35,
-    "DOMAIN-REGEX": 17
+    "DOMAIN-WILDCARD": 34,
+    "DOMAIN-REGEX": 13
   },
   "removed_from_other_rulesets": 136,
   "affected_rulesets": 11,
@@ -66,7 +66,7 @@
       "total": 3
     }
   },
-  "domain_rules": 186,
+  "domain_rules": 182,
   "empty_rulesets": [],
   "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
   "deduplication": "protect verified hosts, then exclude remaining direct matches using every matcher",
@@ -78,52 +78,52 @@
       "coverage_status": "complete",
       "primary": "pcdn.yaml",
       "domain_only": "pcdn.mrs",
-      "mrs_domain_rules": 186,
-      "additional_rules": 95,
-      "total": 281
+      "mrs_domain_rules": 182,
+      "additional_rules": 90,
+      "total": 272
     },
     "Stash": {
       "unrepresented": [],
       "coverage_status": "complete",
       "primary": "pcdn.yaml",
       "domain_only": "pcdn.mrs",
-      "mrs_domain_rules": 186,
-      "additional_rules": 95,
-      "total": 281
+      "mrs_domain_rules": 182,
+      "additional_rules": 90,
+      "total": 272
     },
     "Surge": {
       "unrepresented": [],
       "coverage_status": "complete",
-      "total": 341
+      "total": 331
     },
     "Loon": {
       "unrepresented": [],
       "coverage_status": "complete",
-      "total": 341
+      "total": 331
     },
     "Quantumult-X": {
       "unrepresented": [
         "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
       ],
       "coverage_status": "client-limited",
-      "total": 282
+      "total": 272
     },
     "Egern": {
       "unrepresented": [],
       "coverage_status": "complete",
-      "total": 281
+      "total": 272
     },
     "Shadowrocket": {
       "unrepresented": [
         "DOMAIN-REGEX,trk-([0-9\\-]+)\\.douyucdn\\.cn"
       ],
       "coverage_status": "client-limited",
-      "total": 282
+      "total": 272
     },
     "sing-box": {
       "unrepresented": [],
       "coverage_status": "complete",
-      "total": 281
+      "total": 272
     }
   }
 }

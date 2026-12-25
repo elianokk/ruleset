@@ -1,11 +1,42 @@
+import json
+import os
+import subprocess
+import sys
 from pathlib import Path
 import unittest
-from classification_guard import find_unexplained_shrink, parse_canonical_lines, pending_brand_entries
+from classification_guard import (find_unexplained_shrink, parse_canonical_lines, pending_brand_entries,
+                                  read_canonical_snapshot)
 from resolver import Source
 from tempfile import TemporaryDirectory
 
 
 class ClassificationGuardTests(unittest.TestCase):
+    def test_resolver_cli_uses_the_selected_snapshot_from_any_directory(self):
+        with TemporaryDirectory() as folder:
+            data = Path(folder, 'data')
+            data.mkdir()
+            for tag in ('geolocation-cn', 'geolocation-!cn', 'category-cn-expat'):
+                (data / tag).write_text('example.test')
+            output = subprocess.check_output(
+                [sys.executable, str(Path(__file__).resolve().with_name('resolver.py'))],
+                cwd=folder, env={**os.environ, 'RULESET_DLC_DIR': folder}, timeout=20)
+        self.assertEqual(json.loads(output), {'tags': 3, 'raw_rules': 3, 'parse_errors': [],
+                                             'cn_rules': 1, 'intl_rules': 1, 'expat_rules': 1})
+
+    def test_duplicate_service_cannot_replace_an_existing_selector(self):
+        from service_map import parse_selectors
+        entries = ['Search|Search|search||intl', 'Search|Search||other.example|all']
+        with self.assertRaisesRegex(ValueError, 'Duplicate service.*Search'):
+            parse_selectors(entries)
+
+    def test_misspelled_region_cannot_silently_select_every_market(self):
+        with TemporaryDirectory() as folder:
+            Path(folder, 'service').write_text('local.example @cn\nworld.example @!cn\n')
+            source = Source(folder)
+        self.assertEqual(source.select(['service'], mode='intl'), {'service:2'})
+        with self.assertRaisesRegex(ValueError, 'int1'):
+            source.select(['service'], mode='int1')
+
     def test_brand_review_skips_managed_hosts_even_with_tags_or_comments(self):
         entries = ['Example.cn @cn', 'full:example.cn # secondary source',
                    'api.example.cn', 'keyword:example.cn']
@@ -14,6 +45,29 @@ class ClassificationGuardTests(unittest.TestCase):
             records = Source(folder).rules.values()
         self.assertEqual(pending_brand_entries(records, {'example.cn'}), entries[2:])
         self.assertEqual(pending_brand_entries(records, set()), sorted(entries))
+
+    def test_classifier_stops_on_bad_source_before_loading_unrelated_categories(self):
+        with TemporaryDirectory() as folder:
+            data = Path(folder) / 'data'
+            data.mkdir()
+            (data / 'google-deepmind').write_text('valid.example\nunknown:broken.example\n')
+            result = subprocess.run(
+                [sys.executable, str(Path(__file__).with_name('classify.py'))],
+                env={**os.environ, 'RULESET_DLC_DIR': folder},
+                capture_output=True, text=True, encoding='utf-8', timeout=20,
+            )
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('google-deepmind:2', result.stderr)
+        self.assertIn('unknown type', result.stderr)
+
+    def test_invalid_baseline_cannot_disappear_before_shrink_checks(self):
+        from build import BuildError
+        with TemporaryDirectory() as folder:
+            path = Path(folder, 'Google AI.canonical.txt')
+            for bad in ('DOMAIN-SUFIX,api.example', 'DOMAIN-SUFFIX,', 'DOMAIN,bad host'):
+                path.write_text('DOMAIN,valid.example\n' + bad, encoding='utf8')
+                with self.subTest(bad=bad), self.assertRaisesRegex(BuildError, 'Google AI.canonical.txt:2'):
+                    read_canonical_snapshot(path.parent)
 
     def test_preserves_match_type_when_comparing(self):
         self.assertEqual(
@@ -80,13 +134,14 @@ class ClassificationGuardTests(unittest.TestCase):
         }
         self.assertEqual(check_migrations(changes, {'Tencent.canonical.txt': {('suffix', 'api.tencent.com')}},
                                          {'Tencent': base}), [])
-        for bad in (
-            {**base, 'withdrawals': { '+.qcloud.com': {**base['withdrawals']['+.qcloud.com'], 'evidence': ['http://cloud.tencent.com/']} }},
-            {**base, 'withdrawals': { '+.qcloud.com': {**base['withdrawals']['+.qcloud.com'], 'evidence': []} }},
-            {**base, 'withdrawals': { '+.qcloud.com': {**base['withdrawals']['+.qcloud.com'], 'impact': ''} }},
-        ):
-            self.assertTrue(check_migrations(changes, {'Tencent.canonical.txt': {('suffix', 'api.tencent.com')}},
-                                             {'Tencent': bad}))
+        for field, value in [('evidence', ['http://cloud.tencent.com/']), ('evidence', []),
+                             ('evidence', ['https://cloud.tencent.com:bad/']),
+                             ('evidence', ['https://cloud.tencent.com/not a link']),
+                             ('evidence', ['https://[invalid']), ('impact', '')]:
+            policy = {**base['withdrawals']['+.qcloud.com'], field: value}
+            with self.subTest(field=field, value=value):
+                self.assertTrue(check_migrations(changes, {'Tencent.canonical.txt': {('suffix', 'api.tencent.com')}},
+                                                 {'Tencent': {'withdrawals': {'+.qcloud.com': policy}}}))
 
     def test_retirement_never_exempts_exact_rules_or_empty_outputs(self):
         from service_policy import check_migrations

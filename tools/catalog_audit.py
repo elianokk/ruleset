@@ -8,12 +8,6 @@ from classification_guard import find_unexplained_shrink
 DIRECT = ('China', 'China-Native', 'Foreign Direct')
 
 
-def _ancestors(domain):
-    labels = domain.split('.')
-    for index in range(1, len(labels)):
-        yield '.'.join(labels[index:])
-
-
 def _ip_is_covered(value, scope):
     candidate = ip_network(value, strict=False)
     for kind, parent in scope:
@@ -33,6 +27,7 @@ def _redundant_brand_rules(scopes, brands, preserve_exact=None):
     matching parent suffix. Reviewed anchors are the only intentional
     exceptions; they are carried in the canonical manifest.
     """
+    from build import ancestors
     preserve_exact = preserve_exact or {}
     result = []
     for brand in brands:
@@ -43,7 +38,7 @@ def _redundant_brand_rules(scopes, brands, preserve_exact=None):
         for kind, value in sorted(scope):
             if kind != 'exact' or value in allowed:
                 continue
-            parent = next((candidate for candidate in _ancestors(value)
+            parent = next((candidate for candidate in (value, *ancestors(value))
                            if candidate in suffixes), None)
             if parent:
                 result.append({
@@ -86,12 +81,14 @@ def audit(scopes, brands, previous, dead, blockers=(), migrations=None, *,
         from service_policy import check_migrations, previous_publication
         losses = check_migrations(losses, domains, migrations, suffix='', previous_v2fly=previous_publication())
     missing = []
+    products_checked = 0
     from build import published_members
     for brand in brands:
         name = brand['name']
         members = set(brand.get('products', ()))
         members.update(brand.get('regional_members', ()))
         for product in sorted(published_members(members)):
+            products_checked += 1
             if not scopes.get(product) or not scopes.get(name):
                 missing.append({'brand': name, 'product': product, 'reason': 'empty or missing'})
                 continue
@@ -108,9 +105,7 @@ def audit(scopes, brands, previous, dead, blockers=(), migrations=None, *,
     return {'direct_losses': losses, 'moved_to_blocking': moved, 'missing_products': missing,
             'redundant_aggregate_rules': redundant,
             'brands_checked': len(brands),
-            'products_checked': sum(len(published_members(set(b.get('products', ())) |
-                                                           set(b.get('regional_members', ()))))
-                                    for b in brands),
+            'products_checked': products_checked,
             'identical_subscriptions': [names for names in groups.values() if len(names) > 1],
             'status': 'blocked' if losses or missing or redundant else 'passed'}
 
@@ -126,10 +121,6 @@ def check_routing(directory):
         'China': {'airbnb.cn', 'miniso.com'},
         'China-Native': {'airbnb.cn', 'miniso.com'},
     }
-    for product, category in [('Google AI', 'AI Intl'), ('YouTube Music', 'Media Intl')]:
-        scopes = read_scopes(directory, [product, category])
-        if find_unexplained_shrink({product: scopes[product]}, {product: scopes[category]}):
-            raise ValueError(f'{category} is missing {product} domains')
     required['Google AI'] = {'gemini.google.com', 'aistudio.google.com', 'notebooklm.google.com',
                              'deepmind.google', 'antigravity.google', 'generativelanguage.googleapis.com',
                              'aiplatform.googleapis.com', 'asia-southeast1-aiplatform.googleapis.com'}
@@ -144,7 +135,11 @@ def check_routing(directory):
         'Communication': {'ton.org', 'toncenter.com', 'facebook.com', 'fbcdn.net'}, 'Apple': {'unrelated.akadns.net'},
         'E-commerce': {'airbnb.cn', 'miniso.com'}, 'ByteDance': {'tiktok.com'},
     }
-    scopes = read_scopes(directory, required.keys() | excluded.keys())
+    categories = {'Google AI': 'AI Intl', 'YouTube Music': 'Media Intl'}
+    scopes = read_scopes(directory, required.keys() | excluded.keys() | set(categories.values()))
+    for product, category in categories.items():
+        if find_unexplained_shrink({product: scopes[product]}, {product: scopes[category]}):
+            raise ValueError(f'{category} is missing {product} domains')
     for name, values in required.items():
         expected = {('exact' if name in {'Gitlab', 'Google AI', 'YouTube Music'} else 'suffix', v) for v in values}
         lost = find_unexplained_shrink({name: expected}, scopes)

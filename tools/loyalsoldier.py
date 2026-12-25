@@ -62,12 +62,18 @@ def validate(groups, previous=None, release_tag=None):
         allowed = (transition or {}).get('brands', {}).get(tag)
         if (before and after < before * .9
                 and not (allowed and allowed.get('from') == before and allowed.get('to') == after)):
-            raise BuildError(f'Loyalsoldier {brand} shrank unexpectedly: {before} -> {counts.get(tag, 0)}')
+            raise BuildError(f'Loyalsoldier {brand} shrank unexpectedly: {before} -> {after}')
     return metrics, dict(sorted(counts.items()))
 
 
+def _check_size(size):
+    if type(size) is not int or not 0 < size <= MAX_BYTES:
+        raise BuildError('Invalid Loyalsoldier GeoSite size')
+
+
 def checked(data, size, digest):
-    if not 0 < size <= MAX_BYTES or len(data) != size or hashlib.sha256(data).hexdigest() != digest:
+    _check_size(size)
+    if len(data) != size or hashlib.sha256(data).hexdigest() != digest:
         raise BuildError('Loyalsoldier GeoSite size or SHA-256 mismatch')
     return decode(data, upstream=True)
 
@@ -93,6 +99,7 @@ def sync(fetch, directory=DIRECTORY):
             raise BuildError('Invalid or rolled-back Loyalsoldier GeoSite release')
         assets = {a['name']: a for a in release['assets']}
         asset = assets['geosite.dat']
+        _check_size(asset.get('size'))
         if (asset['browser_download_url'] != url or
                 assets['geosite.dat.sha256sum']['browser_download_url'] != url + '.sha256sum'):
             raise BuildError('Unexpected release asset URL')
@@ -111,19 +118,25 @@ def sync(fetch, directory=DIRECTORY):
             data = fetch(url, limit=MAX_BYTES)
     except (OSError, IncompleteRead) as exc:
         # Never mask a bad checksum, malformed release or semantic regression.
-        if not old or (isinstance(exc, HTTPError) and exc.code not in (403, 429) and exc.code < 500):
+        if isinstance(exc, HTTPError):
+            exc.close()
+            if exc.code not in (403, 429) and exc.code < 500:
+                raise
+        if not old:
             raise
         _, lock = snapshot(directory)
         return {'mode': 'verified-cache', 'tag': lock['tag'], 'error': type(exc).__name__}
     groups = checked(data, asset['size'], sha)
-    transition = release_transition(old, tag)
     metrics, inventory = validate(groups, old, release_tag=tag)
-    prior = old.get('inventory', inventory)
-    changes = {'baseline': old.get('tag'), 'added': sorted(inventory.keys() - prior.keys()),
-               'removed': sorted(prior.keys() - inventory.keys())}
     if tag == old.get('tag'):
         changes = old['changes']
-    transition_id = (transition or {}).get('id') or old.get('release_transition')
+    else:
+        prior = old.get('inventory', inventory)
+        changes = {'baseline': old.get('tag'), 'added': sorted(inventory.keys() - prior.keys()),
+                   'removed': sorted(prior.keys() - inventory.keys())}
+    # A retry compares against the previous release, never the previous attempt.
+    transition = release_transition({'tag': changes['baseline']}, tag)
+    transition_id = (transition or {}).get('id')
     lock = {'repository': REPO, 'tag': tag, 'published_at': release['published_at'], 'url': url,
             'sha256': sha, 'size': len(data), 'metrics': metrics, 'changes': changes, 'inventory': inventory}
     if transition_id:
@@ -136,7 +149,6 @@ def sync(fetch, directory=DIRECTORY):
 
 if __name__ == '__main__':
     from sync import fetch
-    from build import STATE
     report = sync(fetch)
     report.update(run_id=os.getenv('GITHUB_RUN_ID'), run_attempt=os.getenv('GITHUB_RUN_ATTEMPT'))
     write_if_changed(STATE / 'loyalsoldier-sync.json', (json.dumps(report, indent=2) + '\n').encode())

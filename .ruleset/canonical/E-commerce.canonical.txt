@@ -4,9 +4,13 @@ DOMAIN,community.ebay.cn
 DOMAIN,developer.newegg.com
 DOMAIN,ebay-25-assets.s3-us-west-1.amazonaws.com
 DOMAIN,ecapi-pchome.cdn.hinet.net
+DOMAIN,feastables.com
 DOMAIN,funko.my.site.com
+DOMAIN,joybuy.es
 DOMAIN,kb.newegg.com
+DOMAIN,lunchly.com
 DOMAIN,merchant.tmall.hk
+DOMAIN,mrbeast.store
 DOMAIN,open.sheincorp.com
 DOMAIN,openapi.sheincorp.cn
 DOMAIN,openapi.sheincorp.com

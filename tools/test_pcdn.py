@@ -15,6 +15,30 @@ class PcdnTests(unittest.TestCase):
         self.assertNotIn('kwaicdn',rules.values['DOMAIN-KEYWORD'])
         self.assertNotIn('volcvideo',rules.values['DOMAIN-KEYWORD'])
 
+    def test_finished_snapshots_are_not_kept_alive_by_matches(self):
+        import gc
+        import weakref
+
+        rules = Rules('DOMAIN,one.example')
+        self.assertTrue(rules.matches('one.example'))
+        previous = weakref.ref(rules)
+        del rules
+        gc.collect()
+        self.assertIsNone(previous())
+
+    def test_generated_rules_validate_like_source_rules_and_refresh_matches(self):
+        rules = Rules('DOMAIN,one.example')
+        host = 'two.example'
+        self.assertFalse(rules.matches(host))
+        for kind, value in [('DOMAIN-KEYWORD', ''), ('DOMAIN-REGEX', ''), ('DOMAIN', 'not a host'),
+                            ('DOMAIN-SUFFIX', 'two.example,REJECT'), ('UNKNOWN', 'two')]:
+            with self.subTest(kind=kind), self.assertRaises(ValueError):
+                rules.add(kind, value)
+        rules.add('DOMAIN', 'TWO.EXAMPLE')
+        self.assertTrue(rules.matches(host))
+        rules.remove([('DOMAIN', host)])
+        self.assertFalse(rules.matches(host))
+
     def test_suffix_boundaries(self):
         r=Rules('DOMAIN-SUFFIX,pcdn.example.com\nDOMAIN,one.example.com\n')
         self.assertTrue(r.matches('a.pcdn.example.com'))
@@ -71,6 +95,59 @@ class PcdnTests(unittest.TestCase):
             self.assertFalse(rules.matches(domain))
             self.assertFalse(rules.declared_match(domain))
             self.assertFalse(rules.declared_match(domain,suffix=True))
+
+    def test_bilivideo_cn_prefix_alone_is_not_pcdn(self):
+        rules = load()
+        for host in ('cn-edge.bilivideo.com', 'cn-edge.bilivideo.cn',
+                     'cn-edge.bilivideo.com.example.org'):
+            self.assertFalse(rules.matches(host), host)
+        self.assertTrue(rules.matches('cn-edge.mcdn.bilivideo.com'))
+
+    def test_bilibili_playback_and_pcdn_boundaries(self):
+        rules = load()
+        for host in ('cn-hbwh-cm-01-01.bilivideo.com', 'upos-sz-mirrorhw.bilivideo.com',
+                     'bvc.bilivideo.com', 'video.bvc.bilivideo.com', 'cm.bilibili.com',
+                     'upos-sz-302edge.bilivideo.com', 'pcdn.biliapi.net.example.org',
+                     'pcdn.notbiliapi.net', 'pcdn.biliapixnet', 'api.biliapi.net'):
+            with self.subTest(normal=host):
+                self.assertFalse(rules.matches(host))
+        for host in ('xy120x241x225x16xy.mcdn.bilivideo.cn', 'upos-sz-302ppio.bilivideo.com',
+                     'upos-sz-302kodo.bilivideo.com', 'pcdn.biliapi.net', 'x-pcdn-1.biliapi.net',
+                     'cdn.pcdn.biliapi.net', 'a.pcdn.x.biliapi.net'):
+            with self.subTest(pcdn=host):
+                self.assertTrue(rules.matches(host))
+        for name in ('kodo', 'ppio'):
+            self.assertTrue(rules.declared_match(f'upos-sz-302{name}.bilivideo.com'))
+
+    def test_bilibili_reporting_stays_blocked_by_ads_only_at_the_original_hosts(self):
+        from blocking import parse_ads_extra
+        from build import STATE
+
+        pcdn = load()
+        ads, _ = parse_ads_extra((STATE / 'registry/ads-extra.txt').read_text('utf-8-sig'))
+        for host in ('data.bilibili.com', 'dataflow.biliapi.com'):
+            with self.subTest(host=host):
+                self.assertFalse(pcdn.matches(host))
+                self.assertTrue(ads.declared_match(host))
+                self.assertFalse(ads.matches('child.' + host))
+
+    def test_coverage_counts_converted_rules_and_mrs_only_subscriptions(self):
+        from verify import verify_blocking_coverage
+
+        domain = Rules('DOMAIN,one.example.com')
+        patterns = Rules(r'DOMAIN-REGEX,edge\.(com|cn)')
+        complete = {'coverage_status': 'complete', 'unrepresented': []}
+        for client, rules, fields in [
+            ('Mihomo', domain, dict(primary='sample.mrs', domain_only='sample.mrs',
+                                    mrs_domain_rules=1, additional_rules=0, total=1)),
+            ('sing-box', patterns, dict(total=1)),
+            ('Loon', patterns, dict(total=2)),
+        ]:
+            with self.subTest(client=client):
+                report = complete | fields
+                verify_blocking_coverage('sample', client, rules, report)
+                with self.assertRaisesRegex(RuntimeError, f'sample {client}.*total'):
+                    verify_blocking_coverage('sample', client, rules, report | {'total': 0})
 
     def test_exact_blocker_child_does_not_remove_brand_parent_suffix(self):
         rules = Rules('DOMAIN,click.aliexpress.com\n')

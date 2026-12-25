@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 797
+# Updated: 2026/12/25
+# Rule Count: 799
 
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
@@ -84,6 +84,8 @@ DOMAIN,psg-int-eastus.cloudapp.net
 DOMAIN,rink.hockeyapp.net
 DOMAIN,signup.heroku.com
 DOMAIN,sundry-star-net-geo.trafficmanager.net
+DOMAIN,turborepo.dev
+DOMAIN,v0.app
 DOMAIN,vscode-sync-insiders.trafficmanager.net
 DOMAIN,vscode-sync.trafficmanager.net
 DOMAIN,vscode.blob.core.windows.net

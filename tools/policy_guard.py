@@ -43,8 +43,31 @@ def verify_ordinary_blocker_exclusions(build, blockers):
                         )
 
 
+def _dns_reports(build):
+    from dns_policy import FILES
+    reports = build.get('dns_policy', {})
+    differences = FILES.keys() ^ reports.keys()
+    if differences:
+        raise BuildError(f'DNS policies incomplete or unexpected: {sorted(differences)}')
+    return reports.items()
+
+
 def inventory(build):
     from build import CLIENTS
+    # Publication verifies compiled outputs. Test-only builds may skip compilation.
+    for name, report in _dns_reports(build):
+        extensions = ('.conf',) if name == 'DNS Hijacking' else ('.txt', '.json', '.mrs', '.srs')
+        expected = {name + extension for extension in extensions}
+        files, hashes = report.get('files'), report.get('sha256')
+        if (not isinstance(files, list) or not all(isinstance(filename, str) for filename in files)
+                or not isinstance(hashes, dict)):
+            raise BuildError(f'{name}: expected a DNS file list and a SHA-256 map')
+        declared = set(files)
+        if len(files) != len(declared):
+            raise BuildError(f'{name}: duplicate DNS file in inventory')
+        differences = (expected ^ declared) | (expected ^ hashes.keys())
+        if differences:
+            raise BuildError(f'{name}: DNS file inventory or hashes differ: {sorted(differences)}')
     for client, ext in CLIENTS.items():
         allowed = {ext}
         if client in {'Mihomo', 'Stash'}:
@@ -100,10 +123,10 @@ def validate(build, previous=None):
     for name in NAMES:
         rules = load_rules(filtered_path(name))
         verify_group(name, rules, payload(name), protected, exact_hosts)
-        before = (previous or {}).get('blocking', {}).get(name, {}).get('domain_rules', 0)
         # A new mandatory exception can intentionally remove a parent or a
         # previously blocked child. Don't count that as upstream data loss.
         old_report = (previous or {}).get('blocking', {}).get(name, {})
+        before = old_report.get('domain_rules', 0)
         prior_exempt = {(e['kind'], e['value']) for e in old_report.get('business_exemptions', [])}
         added_exempt = {(e['kind'], e['value']) for e in build['blocking'][name]['business_exemptions']
                         if e['kind'] in {'DOMAIN', 'DOMAIN-SUFFIX'}} - prior_exempt
@@ -124,25 +147,29 @@ def validate(build, previous=None):
                     continue
                 if kind not in {'DOMAIN','DOMAIN-SUFFIX'} or not privacy.declared_match(value, kind=='DOMAIN-SUFFIX'):
                     raise BuildError(f'Privacy lost {name}: {value}')
-    for name, hosts in {'DNS CN': protected_dns(), 'China': protected_dns(),
-                        'Apple CN': {'captive.apple.com', 'ocsp.apple.com'},
-                        'Google CN': {'google.cn', 'googleapis.cn'}, 'Amazon CN': {'amazon.cn'},
-                        'Bing CN': {'cn.bing.com'}, 'Windows Update CN': {'download.windowsupdate.com'},
-                        'Zoom CN': {'zoom.com.cn'}}.items():
-        for route in {name,'China'}:
-            obj = payload(route)
-            suffixes = set(obj.get('domain_suffix', []))
-            for host in hosts:
-                if host not in obj.get('domain', []) and not suffixes.intersection([host, *ancestors(host)]):
-                    raise BuildError(f'{route} lost regional exception {host}')
-    from dns_policy import FILES
-    if set(build['dns_policy']) != set(FILES):
-        raise BuildError('DNS policies incomplete')
-    for name, report in build['dns_policy'].items():
+    dns_hosts = protected_dns()
+    regional = {
+        'DNS CN': dns_hosts,
+        'Apple CN': {'captive.apple.com', 'ocsp.apple.com'},
+        'Google CN': {'google.cn', 'googleapis.cn'},
+        'Amazon CN': {'amazon.cn'},
+        'Bing CN': {'cn.bing.com'},
+        'Windows Update CN': {'download.windowsupdate.com'},
+        'Zoom CN': {'zoom.com.cn'},
+    }
+    regional['China'] = set().union(*regional.values())
+    for route, hosts in regional.items():
+        obj = payload(route)
+        exact = set(obj.get('domain', ()))
+        suffixes = set(obj.get('domain_suffix', ()))
+        for host in sorted(hosts):
+            if host not in exact and suffixes.isdisjoint((host, *ancestors(host))):
+                raise BuildError(f'{route} lost regional exception {host}')
+    for name, report in _dns_reports(build):
         for filename, sha in report.get('sha256', {}).items():
             if hashlib.sha256((ROOT/'DNS'/filename).read_bytes()).hexdigest() != sha:
                 raise BuildError('DNS policy contents changed: ' + filename)
-    result = {'status': 'passed', 'protected_business_suffixes': len(domains), 'verified_exact_hosts': len(exact_hosts), 'protected_dns': len(protected_dns()),
+    result = {'status': 'passed', 'protected_business_suffixes': len(domains), 'verified_exact_hosts': len(exact_hosts), 'protected_dns': len(dns_hosts),
               'checked': list(NAMES), 'source_sha256': metadata['source_sha256']}
     write_if_changed(STATE/'policy-check.json', (json.dumps(result, indent=2)+'\n').encode())
     return groups

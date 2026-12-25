@@ -1,9 +1,11 @@
 from __future__ import annotations
 import ipaddress
 import json, re, sys, hashlib
-from pathlib import Path
 from pcdn import excluded_route
-from build import ROOT, STATE, CLIENTS, OUTPUT_MERGES, MERGE_CATEGORIES, MERGED_SOURCE_TO_OUTPUT, compact, safe_name, ancestors, digest_rules, FORMAT_VERSION, valid_host, retired_domains, snapshot_domains
+from build import (ROOT, STATE, CLIENTS, OUTPUT_MERGES, MERGE_CATEGORIES, MERGED_SOURCE_TO_OUTPUT,
+                   MIHOMO_VERSION, SING_BOX_VERSION, compact, safe_name, ancestors, digest_rules,
+                   binary_matches, digest_ip_mrs, sort_cidrs_ipv4_first, valid_host, retired_domains,
+                   read_source_snapshot)
 
 
 def fail(message): raise RuntimeError(message)
@@ -198,8 +200,6 @@ def main():
     expected_ips['LAN'] = set(parse_lan()[2])
     expected_ips.update({name: set(cidrs) for name, cidrs in DNS_IPS.items()})
     expected_ips['APNs'] = set(platform_networks['APNs'])
-    expected_ips.update({name: set(cidrs) for name, cidrs in DNS_IPS.items() if name not in expected_ips})
-    expected_ips['APNs'] = platform_networks['APNs']
     for name, row in expected.items():
         cidrs = expected_ips.get(name, set())
         ipv6 = sum(':' in v for v in cidrs)
@@ -218,7 +218,9 @@ def main():
     report_policies={domain:entry.get('policy') for domain,entry in business_report.get('routing_decisions',{}).items()}
     if set(qx_policies)!=business_domains or qx_policies!=report_policies: fail('Business routing decisions disagree with source/audit report')
     verify_business_order(qx_policies)
-    domains = snapshot_domains()
+    domains, source = read_source_snapshot()
+    if any(build['source'].get(key) != source[key] for key in ('url', 'sha256')):
+        fail('Domain snapshot does not match the build manifest')
     verify_output_merges(platform_rows, expected, payload, blockers, business_domains, domains)
     verify_client_inventory(build)
     for outname in sorted(wanted_names | {BUSINESS_ALLOW, 'DNS Intl', 'DoT', *ROUTES}):
@@ -240,22 +242,19 @@ def main():
             path=ROOT/client/(safe+ext)
             if not path.is_file() or path.stat().st_size==0: fail(f'missing or empty artifact: {path.relative_to(ROOT)}')
             if client in {'Mihomo','Stash'}:
-                proof=binary_cache.get(f'{outname}:{client}',{})
-                if not isinstance(proof,dict) or proof.get('output_sha256')!=hashlib.sha256(path.read_bytes()).hexdigest():
-                    fail(f'binary artifact integrity mismatch: {client}/{path.name}')
-                expected_input=digest_rules(want_exact,want_suffix,'mihomo-v1.19.34')
-                if proof.get('input')!=expected_input: fail(f'MRS input cache mismatch: {client}/{path.name}')
+                compiler_sha = build['compiler_sha256']['mihomo']
+                proof = binary_cache.get(f'{outname}:{client}')
+                if not binary_matches(path, proof, digest_rules(want_exact, want_suffix, MIHOMO_VERSION), compiler_sha):
+                    fail(f'MRS input, compiler or output mismatch: {client}/{path.name}')
                 if client=='Stash' and path.read_bytes()!=(ROOT/'Mihomo'/(safe+'.mrs')).read_bytes():
                     fail(f'Stash MRS mismatch: {path.name}')
                 ip_path=ROOT/client/(safe+'-IP.mrs')
                 ip_proof=binary_cache.get(f'{outname}-IP:{client}',{})
                 if want_ip:
                     if not ip_path.is_file() or not ip_path.stat().st_size: fail(f'missing IP MRS: {client}/{ip_path.name}')
-                    if ip_proof.get('output_sha256')!=hashlib.sha256(ip_path.read_bytes()).hexdigest(): fail(f'IP MRS integrity mismatch: {client}/{ip_path.name}')
-                    import ipaddress
-                    ordered_ip=sorted(want_ip,key=lambda value:(ipaddress.ip_network(value).version,int(ipaddress.ip_network(value).network_address),ipaddress.ip_network(value).prefixlen))
-                    expected_ip_input=hashlib.sha256(json.dumps({'format':FORMAT_VERSION,'compiler':'mihomo-v1.19.34','ip_cidr':ordered_ip},separators=(',',':'),sort_keys=True).encode()).hexdigest()
-                    if ip_proof.get('input')!=expected_ip_input: fail(f'IP MRS input cache mismatch: {client}/{ip_path.name}')
+                    expected_input = digest_ip_mrs(sort_cidrs_ipv4_first(want_ip))
+                    if not binary_matches(ip_path, ip_proof, expected_input, compiler_sha):
+                        fail(f'IP MRS input, compiler or output mismatch: {client}/{ip_path.name}')
                     if client=='Stash' and ip_path.read_bytes()!=(ROOT/'Mihomo'/(safe+'-IP.mrs')).read_bytes(): fail(f'Stash IP MRS mismatch: {ip_path.name}')
                 elif ip_path.exists(): fail(f'unexpected orphan IP MRS: {client}/{ip_path.name}')
                 continue
@@ -272,8 +271,10 @@ def main():
                 srs=ROOT/client/(safe+'.srs')
                 if not srs.is_file() or not srs.stat().st_size: fail(f'missing sing-box SRS for {outname}')
                 proof=binary_cache.get(f'{outname}:sing-box',{})
-                if proof.get('input')!=digest_rules(want_exact,want_suffix,'sing-box-v1.14.8', {'ip_cidr':portable['ip_cidr']} if want_ip else {}): fail(f'sing-box SRS input mismatch: {safe}')
-                if proof.get('output_sha256')!=hashlib.sha256(srs.read_bytes()).hexdigest(): fail(f'sing-box SRS integrity mismatch: {safe}.srs')
+                extra = {'ip_cidr': portable['ip_cidr']} if want_ip else {}
+                expected_input = digest_rules(want_exact, want_suffix, SING_BOX_VERSION, extra)
+                if not binary_matches(srs, proof, expected_input, build['compiler_sha256']['sing-box']):
+                    fail(f'SRS input, compiler or output mismatch: {safe}.srs')
                 continue
             raw_lines=lines(path)
             if client=='Egern':
@@ -304,7 +305,6 @@ def main():
                     if kind in {'DOMAIN','DOMAIN-SUFFIX'}:
                         if not valid_host(outname, value): fail(f'{client}/{path.name}: malformed domain')
                     elif kind in {'IP-CIDR','IP-CIDR6'}:
-                        import ipaddress
                         network=ipaddress.ip_network(value,strict=True)
                         if (kind=='IP-CIDR') != (network.version==4): fail(f'{client}/{path.name}: IP family mismatch')
                     else: fail(f'{client}/{path.name}: unsupported rule syntax: {line}')
@@ -314,7 +314,6 @@ def main():
                     if parts[0] in {'host','host-suffix'}:
                         if len(parts)!=3 or parts[2] not in {'direct','proxy'} or not valid_host(outname, parts[1]): fail(f'QX malformed domain rule: {line}')
                     elif parts[0] in {'ip-cidr','ip6-cidr'}:
-                        import ipaddress
                         if len(parts)<3 or parts[2] not in {'direct','proxy'}: fail(f'QX malformed IP rule: {line}')
                         network=ipaddress.ip_network(parts[1],strict=True)
                         if (parts[0]=='ip-cidr') != (network.version==4): fail(f'QX IP family mismatch: {line}')
@@ -389,8 +388,11 @@ def verify_apns(build):
     from apns import load as load_apns
     source=load_apns()
     exact=set(source['DOMAIN']);suffix=set(source['DOMAIN-SUFFIX']);keywords=set(source['DOMAIN-KEYWORD'])
-    cidr4=sorted(source['IP-CIDR'],key=lambda item:(int(__import__('ipaddress').ip_network(item.split(',',1)[0]).network_address),__import__('ipaddress').ip_network(item.split(',',1)[0]).prefixlen))
-    cidr6=sorted(source['IP-CIDR6'],key=lambda item:(int(__import__('ipaddress').ip_network(item.split(',',1)[0]).network_address),__import__('ipaddress').ip_network(item.split(',',1)[0]).prefixlen))
+    def network(item):
+        return ipaddress.ip_network(item.partition(',')[0])
+
+    cidr4 = sorted(source['IP-CIDR'], key=network)
+    cidr6 = sorted(source['IP-CIDR6'], key=network)
     cidrs=[item.split(',',1)[0] for item in cidr4+cidr6]
     verify_ip_family_order(cidrs, 'APNs source')
     domain_lines=([f'DOMAIN,{value}' for value in sorted(exact)]
@@ -454,10 +456,29 @@ def verify_apns(build):
         if any('APNs-IP' in p.name for p in folder.glob('APNs-IP'+ext)): fail(f'{client} must use one combined APNs file')
 
 
+def verify_blocking_coverage(name, client, rules, coverage):
+    """Validate the report against the rules as represented by this client."""
+    extra, missing = (rules.singbox_extra(), []) if client == 'sing-box' else rules.text_extra(client)
+    domain_count = len(rules.values['DOMAIN']) + len(rules.values['DOMAIN-SUFFIX'])
+    additional = sum(map(len, extra.values())) if isinstance(extra, dict) else len(extra)
+    expected = {
+        'unrepresented': missing,
+        'coverage_status': 'client-limited' if missing else 'complete',
+        'total': domain_count + additional,
+    }
+    if client in {'Mihomo', 'Stash'}:
+        expected.update(primary=name + ('.yaml' if extra else '.mrs'), domain_only=name + '.mrs',
+                        mrs_domain_rules=domain_count, additional_rules=additional)
+    for field, value in expected.items():
+        if coverage.get(field) != value:
+            fail(f'{name} {client} coverage mismatch for {field}: expected {value}, got {coverage.get(field)}')
+    return extra
+
+
 def verify_blocking(build, binary_cache, name):
     import yaml
     from pcdn import load
-    from build import digest_rules, render_for_client
+    from build import render_for_client
     from blocking import filtered_path
     rules=load(filtered_path(name)); report=build['blocking'][name]
     if name == 'pcdn':
@@ -478,41 +499,24 @@ def verify_blocking(build, binary_cache, name):
     for client,ext in CLIENTS.items():
         path=ROOT/client/(name+ext)
         if not path.is_file() or not path.stat().st_size: fail(name+' output missing: '+client)
+        extra = verify_blocking_coverage(name, client, rules, report['client_coverage'].get(client, {}))
         if client in {'Mihomo','Stash','sing-box'}:
             proof=binary_cache.get(name+':'+client,{})
-            compiler='sing-box-v1.14.8' if client=='sing-box' else 'mihomo-v1.19.34'
-            digest=digest_rules(set(ex),set(su),compiler,rules.singbox_extra() if client=='sing-box' else None)
+            compiler = SING_BOX_VERSION if client == 'sing-box' else MIHOMO_VERSION
+            digest=digest_rules(set(ex),set(su),compiler,extra if client=='sing-box' else None)
             compiler_key = 'sing-box' if client == 'sing-box' else 'mihomo'
             expected_compiler_sha = build.get('compiler_sha256', {}).get(compiler_key)
-            if (proof.get('input') != digest or proof.get('compiler_sha256') != expected_compiler_sha or
-                    proof.get('output_sha256') != hashlib.sha256(path.read_bytes()).hexdigest()):
+            if not binary_matches(path, proof, digest, expected_compiler_sha):
                 fail(name+' compiled binary mismatch: '+client)
             if client=='Stash' and path.read_bytes()!=(ROOT/'Mihomo'/(name+'.mrs')).read_bytes(): fail(name+' MRS mismatch')
             if client=='sing-box': continue
-            extra,missing=rules.text_extra(client)
-            coverage=report['client_coverage'][client]
-            expected_status = 'complete' if not missing else 'client-limited'
-            if coverage.get('coverage_status') != expected_status:
-                fail(name+' capability status mismatch: '+client)
-            domains=[f'DOMAIN,{v}' for v in ex]+[f'DOMAIN-SUFFIX,{v}' for v in su]
             if not extra:
-                if coverage.get('primary')!=name+'.mrs':fail('MRS-only blocking coverage mismatch: '+client)
                 continue
+            domains = [f'DOMAIN,{v}' for v in ex] + [f'DOMAIN-SUFFIX,{v}' for v in su]
             primary=ROOT/client/(name+'.yaml')
             got=yaml.safe_load(primary.read_text('utf-8'))
             if got!={'payload':domains+extra}:fail(name+' complete classical rules mismatch: '+client)
-            coverage=report['client_coverage'][client]
-            if coverage.get('primary')!=name+'.yaml' or coverage.get('total')!=len(domains)+len(extra):
-                fail(name+' complete coverage report mismatch: '+client)
-            for line in extra:
-                kind,value=line.split(',',1)
-                if kind=='DOMAIN-REGEX':re.compile(value)
             continue
-        extra,missing=rules.text_extra(client)
-        if missing!=report['client_coverage'][client]['unrepresented']:fail(name+' capability report mismatch: '+client)
-        expected_status = 'complete' if not missing else 'client-limited'
-        if report['client_coverage'][client].get('coverage_status') != expected_status:
-            fail(name+' capability status mismatch: '+client)
         baseline=render_for_client(client,ex,su,'reject').decode()
         if client=='Egern':
             baseline_obj=yaml.safe_load(baseline)

@@ -1,7 +1,7 @@
 # 第十四轮品牌批次只读审计
 
 审计日期：2026-12-20  
-审计工作树：C:/Users/靓仔刘刘/.codex/worktrees/ruleset-main/ruleset  
+审计工作树：~/.codex/worktrees/ruleset-main/ruleset
 审计边界：只读核查；本文件是旁路研究记录。没有修改 .ruleset/registry、canonical、客户端产物、工作流或锁文件，也没有推送。
 
 ## 0. 审计口径
@@ -500,43 +500,43 @@
 
 | 编号 | 适用组 | 官方 URL |
 |---|---|---|
-| U01 | Adobe / Adobe Activation | https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html；https://www.adobe.com/creativecloud.html |
+| U01 | Adobe / Adobe Activation | <https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html> · <https://www.adobe.com/creativecloud.html> |
 | U02 | Alphabet | https://abc.xyz/ |
-| U03 | Amplitude | https://amplitude.com/；https://www.docs.developers.amplitude.com/ |
+| U03 | Amplitude | <https://amplitude.com/> · <https://www.docs.developers.amplitude.com/> |
 | U04 | Anexia | https://www.anexia.com/ |
 | U05 | AT&T | https://about.att.com/newsroom/ |
 | U06 | BandwagonHost | https://bandwagonhost.com/ |
-| U07 | Canva / Affinity | https://www.canva.com/help/allowlist-domains/；https://www.canvastatus.com/；https://www.affinity.studio/ |
-| U08 | Carrot quest | https://www.carrotquest.io/；https://help.carrotquest.io/ |
+| U07 | Canva / Affinity | <https://www.canva.com/help/allowlist-domains/> · <https://www.canvastatus.com/> · <https://www.affinity.studio/> |
+| U08 | Carrot quest | <https://www.carrotquest.io/> · <https://help.carrotquest.io/> |
 | U09 | CloudCone | https://cloudcone.com/ |
-| U10 | DuckDuckGo | https://duckduckgo.com/；https://duck.ai/；https://spreadprivacy.com/ |
+| U10 | DuckDuckGo | <https://duckduckgo.com/> · <https://duck.ai/> · <https://spreadprivacy.com/> |
 | U11 | Fandom | https://www.fandom.com/ |
-| U12 | GIGABYTE / AORUS | https://www.gigabyte.com/；https://www.aorus.com/ |
+| U12 | GIGABYTE / AORUS | <https://www.gigabyte.com/> · <https://www.aorus.com/> |
 | U13 | Google Registry | https://www.registry.google/for-partners/ |
-| U14 | Group-IB / F.A.C.C.T. 边界 | https://www.group-ib.com/；https://www.facct.ru/ |
-| U15 | HPE / AWS 共享云说明 | https://www.hpe.com/us/en/home.html；https://docs.aws.amazon.com/AmazonS3/latest/userguide/VirtualHosting.html |
-| U16 | VK / Mail.ru Group | https://vk.company/en/；https://vk.company/en/products/ |
-| U17 | NAVER / LINE 边界 | https://www.navercorp.com/en/；https://www.lycorp.co.jp/en/ir/ |
-| U18 | Netlify | https://www.netlify.com/；https://docs.netlify.com/ |
+| U14 | Group-IB / F.A.C.C.T. 边界 | <https://www.group-ib.com/> · <https://www.facct.ru/> |
+| U15 | HPE / AWS 共享云说明 | <https://www.hpe.com/us/en/home.html> · <https://docs.aws.amazon.com/AmazonS3/latest/userguide/VirtualHosting.html> |
+| U16 | VK / Mail.ru Group | <https://vk.company/en/> · <https://vk.company/en/products/> |
+| U17 | NAVER / LINE 边界 | <https://www.navercorp.com/en/> · <https://www.lycorp.co.jp/en/ir/> |
+| U18 | Netlify | <https://www.netlify.com/> · <https://docs.netlify.com/> |
 | U19 | Neuralink | https://neuralink.com/ |
-| U20 | PCCW / HKT / NOW / Viu | https://www.pccw.com/；https://www.hkt.com/；https://www.now.com/；https://www.viu.com/ |
-| U21 | REG.RU | https://www.reg.ru/；https://www.reg.ru/cloud/ |
-| U22 | Rostelecom / Wink | https://www.rostelecom.ru/；https://wink.ru/ |
-| U23 | Selectel / VScale | https://selectel.ru/；https://docs.selectel.ru/cloud/object-storage/；https://vscale.io/ |
-| U24 | SKY Perfect JSAT | https://www.skyperfectv.co.jp/；https://www.skyperfectjsat.space/ |
-| U25 | SmarTone | https://www.smartone.com/；https://smartoneholdings.com/ |
-| U26 | Snap | https://snap.com/；https://developers.snap.com/snap-kit/；https://forbusiness.snapchat.com/advertising/snap-pixel |
+| U20 | PCCW / HKT / NOW / Viu | <https://www.pccw.com/> · <https://www.hkt.com/> · <https://www.now.com/> · <https://www.viu.com/> |
+| U21 | REG.RU | <https://www.reg.ru/> · <https://www.reg.ru/cloud/> |
+| U22 | Rostelecom / Wink | <https://www.rostelecom.ru/> · <https://wink.ru/> |
+| U23 | Selectel / VScale | <https://selectel.ru/> · <https://docs.selectel.ru/cloud/object-storage/> · <https://vscale.io/> |
+| U24 | SKY Perfect JSAT | <https://www.skyperfectv.co.jp/> · <https://www.skyperfectjsat.space/> |
+| U25 | SmarTone | <https://www.smartone.com/> · <https://smartoneholdings.com/> |
+| U26 | Snap | <https://snap.com/> · <https://developers.snap.com/snap-kit/> · <https://forbusiness.snapchat.com/advertising/snap-pixel> |
 | U27 | Spaceship / SpaceMail | https://www.spaceship.com/ |
 | U28 | The Boring Company | https://www.boringcompany.com/ |
-| U29 | Timeweb | https://timeweb.com/；https://timeweb.cloud/ |
-| U30 | Uber | https://www.uber.com/；https://www.ubereats.com/ |
-| U31 | Ubiquiti | https://ui.com/；https://help.ui.com/ |
-| U32 | uCoz / uKit | https://www.ucoz.com/；https://www.ukit.com/ |
-| U33 | Verisign | https://www.verisign.com/；https://www.verisign.com/domain-name-services/ |
-| U34 | Verizon | https://www.verizon.com/about/；https://www.verizon.com/about/news/ |
-| U35 | Western Digital / SanDisk | https://investor.wdc.com/news-events/news-releases；https://www.sandisk.com/ |
+| U29 | Timeweb | <https://timeweb.com/> · <https://timeweb.cloud/> |
+| U30 | Uber | <https://www.uber.com/> · <https://www.ubereats.com/> |
+| U31 | Ubiquiti | <https://ui.com/> · <https://help.ui.com/> |
+| U32 | uCoz / uKit | <https://www.ucoz.com/> · <https://www.ukit.com/> |
+| U33 | Verisign | <https://www.verisign.com/> · <https://www.verisign.com/domain-name-services/> |
+| U34 | Verizon | <https://www.verizon.com/about/> · <https://www.verizon.com/about/news/> |
+| U35 | Western Digital / SanDisk | <https://investor.wdc.com/news-events/news-releases> · <https://www.sandisk.com/> |
 | U36 | xTom | https://xtom.com/ |
-| U37 | Yandex | https://yandex.com/；https://yandex.com/company/；https://yandex.com/support/metrica/en/ |
+| U37 | Yandex | <https://yandex.com/> · <https://yandex.com/company/> · <https://yandex.com/support/metrica/en/> |
 
 ## 5. 可直接合并的 evidence JSON 片段
 

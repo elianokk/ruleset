@@ -162,50 +162,32 @@ def fixed_suffix(kind, value):
 
 
 def exclude_from_blocking(rules, domains, *, strict=False, exact_hosts=()):
-    from pcdn import wildcard_regex
+    # Exact service hosts exempt matching rules only. A protected suffix also
+    # covers descendants, even if its own root does not match a pattern.
+    hits = {}
+    domains = set(domains)
+    for host in domains.union(exact_hosts):
+        for key in rules.matching_rules(host):
+            hits.setdefault(key, set()).add(host)
     removed = []
-    # Exact service evidence protects only that destination. In particular,
-    # a valid portal must not exempt independent tracking or P2P children.
-    exact_hits = {}
-    for host in exact_hosts:
-        for candidate in [host, *ancestors(host)]:
-            if candidate in rules.values['DOMAIN-SUFFIX']:
-                exact_hits.setdefault(('DOMAIN-SUFFIX', candidate), set()).add(host)
-        if host in rules.values['DOMAIN']:
-            exact_hits.setdefault(('DOMAIN', host), set()).add(host)
-        for key in rules.values['DOMAIN-KEYWORD']:
-            if key in host:
-                exact_hits.setdefault(('DOMAIN-KEYWORD', key), set()).add(host)
-        for kind, value, pattern in rules.patterns:
-            if pattern.search(host):
-                exact_hits.setdefault((kind, value), set()).add(host)
     for kind, values in rules.values.items():
         for value in sorted(values):
-            if kind == 'DOMAIN':
-                conflicts = [d for d in domains if value == d or value.endswith('.' + d)]
-            elif kind == 'DOMAIN-SUFFIX':
-                conflicts = [d for d in domains if value == d or value.endswith('.' + d) or d.endswith('.' + value)]
-            elif kind == 'DOMAIN-KEYWORD':
-                # A keyword cannot conflict merely because an allowed domain exists.
-                conflicts = [d for d in domains if value in d]
+            conflicts = hits.get((kind, value), set())
+            if kind in {'DOMAIN', 'DOMAIN-SUFFIX'}:
+                conflicts.update(d for d in domains if value.endswith('.' + d))
             else:
-                pattern = re.compile(wildcard_regex(value) if kind == 'DOMAIN-WILDCARD' else value)
                 tail = fixed_suffix(kind, value)
-                conflicts = [d for d in domains if pattern.search(d) or (tail and
-                             (tail == d or tail.endswith('.' + d) or (strict and d.endswith('.' + tail))))]
-            # Any keyword or open-ended regex may match an arbitrary child of
-            # an allowed suffix. Such expressions are not portable exceptions.
-            if strict and (kind == 'DOMAIN-KEYWORD' or (kind in {'DOMAIN-WILDCARD', 'DOMAIN-REGEX'} and not tail)):
-                conflicts = sorted(domains)
-            conflicts.extend(exact_hits.get((kind, value), ()))
+                if tail:
+                    conflicts.update(d for d in domains if tail == d or tail.endswith('.' + d)
+                                     or (strict and d.endswith('.' + tail)))
+                elif strict:
+                    # A keyword or open-ended pattern could match any child.
+                    conflicts.update(domains)
             if conflicts:
                 removed.append({'kind': kind, 'value': value,
-                                'protected_domains': sorted(set(conflicts)),
+                                'protected_domains': sorted(conflicts),
                                 'reason': 'service protection takes precedence over this blocker'})
-        values.difference_update(r['value'] for r in removed if r['kind'] == kind)
-    removed_keys = {(row['kind'], row['value']) for row in removed}
-    rules.patterns = [item for item in rules.patterns if (item[0], item[1]) not in removed_keys]
-    rules.matches.cache_clear()
+    rules.remove((row['kind'], row['value']) for row in removed)
     return removed
 
 

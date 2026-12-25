@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 4498
+# Updated: 2026/12/25
+# Rule Count: 4500
 
 payload:
   - "DOMAIN,1-1ads.com"
@@ -1472,7 +1472,9 @@ payload:
   - "DOMAIN,darngavel.com"
   - "DOMAIN,dartsearch-cn.net"
   - "DOMAIN,dash.kryon.one"
+  - "DOMAIN,data.bilibili.com"
   - "DOMAIN,data.hailuo.ai"
+  - "DOMAIN,dataflow.biliapi.com"
   - "DOMAIN,datapickles.com"
   - "DOMAIN,datenow.link"
   - "DOMAIN,daybreaklights.com"

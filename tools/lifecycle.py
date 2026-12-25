@@ -1,14 +1,23 @@
 from __future__ import annotations
 from collections import Counter
-import concurrent.futures,datetime as dt,hashlib,ipaddress,json,os,socket,sys
+import concurrent.futures
+import datetime as dt
+import hashlib
+import ipaddress
+import json
+import os
+import socket
+import sys
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
-import dns.exception,dns.resolver
+import dns.exception
+import dns.resolver
 from build import STATE, CACHE, snapshot_domains, write_if_changed, load_rows, DIRECT_CATEGORIES
 
 TEMP=STATE/'temporary.jsonl';DEAD=STATE/'dead.jsonl'
 MAX_PROBES=int(os.getenv('RULESET_MAX_DNS_PROBES','5000'))
 WORKERS=int(os.getenv('RULESET_DNS_WORKERS','48'))
-RESOLVERS=['1.1.1.1','8.8.8.8']
+RESOLVERS = ['1.1.1.1', '8.8.8.8']
+FAKE_IP_RANGE = ipaddress.ip_network('198.18.0.0/15')
 OBSERVATION_DAYS=(3,6,9)
 FAILURE_DAYS=10
 ACTIVE_RECHECK_DAYS=30
@@ -19,23 +28,81 @@ def today():
     try: zone = ZoneInfo('Asia/Singapore')
     except ZoneInfoNotFoundError: zone = dt.timezone(dt.timedelta(hours=8))
     return dt.datetime.now(zone).date()
+
+
 def read_jsonl(path):
-    rows={}
-    if path.exists():
-        for n,line in enumerate(path.read_text('utf-8-sig').splitlines(),1):
-            if not line.strip():continue
-            row=json.loads(line);kind=row.get('kind','domain');value=row.get('value',row.get('domain'))
-            if kind not in {'domain','ip'} or not value:raise ValueError(f'invalid lifecycle entry {path}:{n}')
-            rows[f'{kind}:{value}']=row|{'kind':kind,'value':value}
+    rows = {}
+    if not path.exists():
+        return rows
+    for number, line in enumerate(path.read_text('utf-8-sig').splitlines(), 1):
+        if not line.strip():
+            continue
+        try:
+            row = json.loads(line)
+        except json.JSONDecodeError as exc:
+            raise ValueError(f'{path}:{number}: {exc}') from exc
+        if not isinstance(row, dict):
+            raise ValueError(f'{path}:{number}: invalid lifecycle entry')
+        kind = row.get('kind', 'domain')
+        value = row.get('value', row.get('domain'))
+        if kind not in ('domain', 'ip') or not isinstance(value, str) or not value.strip():
+            raise ValueError(f'{path}:{number}: invalid lifecycle entry')
+        key = f'{kind}:{value}'
+        if key in rows:
+            raise ValueError(f'{path}:{number}: duplicate lifecycle entry {key}')
+        try:
+            _validate_history(row)
+        except (KeyError, TypeError, ValueError) as exc:
+            raise ValueError(f'{path}:{number}: invalid failure history for {key}: {exc}') from exc
+        rows[key] = row | {'kind': kind, 'value': value}
     return rows
+
 
 def write_jsonl(path,rows):
     data=''.join(json.dumps(rows[key],ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n' for key in sorted(rows))
     write_if_changed(path,data.encode())
-def due_date(record,day):
-    raw=record.get('next_check_at')
-    try:return dt.date.fromisoformat(raw) if raw else day
-    except (ValueError,TypeError):return day
+
+
+def _validate_history(record):
+    streak = record.get('failure_streak', 0)
+    if type(streak) is not int or not 0 <= streak <= FAILURE_DAYS:
+        raise ValueError('invalid failure streak')
+    observations = record.get('observations', [])
+    if (not isinstance(observations, list) or len(observations) > len(OBSERVATION_DAYS)
+            or record.get('observation_failures', len(observations)) != len(observations)):
+        raise ValueError('inconsistent observation count')
+    if streak < FAILURE_DAYS and (observations or record.get('qualified_at')):
+        raise ValueError('observation before qualification')
+    if not streak:
+        return
+    first = dt.date.fromisoformat(record['first_failure_at'])
+    last = dt.date.fromisoformat(record['last_checked_at'])
+    previous = dt.date.fromisoformat(record['qualified_at']) if streak == FAILURE_DAYS else last
+    if (previous - first).days + 1 != streak:
+        raise ValueError('failure dates do not match the streak')
+    for index, item in enumerate(observations):
+        date = dt.date.fromisoformat(item['date'])
+        if date <= previous or date < observation_date(record, index):
+            raise ValueError(f'out-of-order or premature observation on {date}')
+        previous = date
+    if previous > last:
+        raise ValueError('check after last_checked_at')
+
+
+def observation_date(record, index):
+    return dt.date.fromisoformat(record['qualified_at']) + dt.timedelta(days=OBSERVATION_DAYS[index])
+
+
+def due_date(record, day):
+    try:
+        due = dt.date.fromisoformat(record.get('next_check_at'))
+    except (ValueError, TypeError):
+        due = day
+    index = len(record.get('observations', []))
+    if record.get('qualified_at') and index < len(OBSERVATION_DAYS):
+        due = max(due, observation_date(record, index))
+    return due
+
 
 def restore_delegations(rows):
     # Reclassify the recorded evidence without claiming a new DNS observation.
@@ -102,9 +169,10 @@ def observation(result, evidence):
 
 
 def held_retirements(outcomes, rows):
-    failures = [k for k, (state, _) in outcomes.items() if state == 'fail']
+    failures = [k for k, (state, _) in outcomes.items()
+                if state == 'fail' and rows.get(k, {}).get('status') != 'dead']
     fresh = sum(rows.get(k, {}).get('last_result') != 'fail' for k in failures)
-    final = [k for k in failures if len(rows.get(k, {}).get('observations', [])) >= 2]
+    final = [k for k in failures if len(rows.get(k, {}).get('observations', [])) == len(OBSERVATION_DAYS) - 1]
     if fresh >= 30 and fresh * 3 >= len(outcomes):
         return set(final), 'new_failures'
     if len(final) < 100:
@@ -114,16 +182,29 @@ def held_retirements(outcomes, rows):
     return set(final) - {k for _, k in ready[:99]}, 'large_batch'
 
 
-def query(domain,server,rdtype):
-    resolver=dns.resolver.Resolver(configure=False);resolver.nameservers=[server];resolver.timeout=1.8;resolver.lifetime=2.5
+def query(domain, server, rdtype):
+    resolver = dns.resolver.Resolver(configure=False)
+    resolver.nameservers = [server]
+    resolver.timeout = 1.8
+    resolver.lifetime = 2.5
     try:
-        answer=resolver.resolve(domain,rdtype,search=False)
-        ips=[a.address for a in answer if hasattr(a,'address')]
-        if any(ipaddress.ip_address(v) in ipaddress.ip_network('198.18.0.0/15') for v in ips):return 'inconclusive','fake_ip_range'
-        return 'active',','.join(str(a) for a in answer)[:160]
-    except dns.resolver.NXDOMAIN:return 'nxdomain','NXDOMAIN'
-    except dns.resolver.NoAnswer:return 'noanswer','NOERROR_NODATA'
-    except (dns.resolver.NoNameservers,dns.exception.Timeout,OSError) as exc:return 'inconclusive',type(exc).__name__
+        answer = resolver.resolve(domain, rdtype, search=False)
+        if any(ipaddress.ip_address(a.address) in FAKE_IP_RANGE for a in answer if hasattr(a, 'address')):
+            return 'inconclusive', 'fake_ip_range'
+        return 'active', ','.join(map(str, answer))[:160]
+    except dns.resolver.NXDOMAIN as exc:
+        # An alias can exist even when its target returns NXDOMAIN.
+        try:
+            responses = exc.responses()
+        except KeyError:
+            responses = {}
+        if not responses or any(reply.answer for reply in responses.values()):
+            return 'inconclusive', 'ambiguous_nxdomain'
+        return 'nxdomain', 'NXDOMAIN'
+    except dns.resolver.NoAnswer:
+        return 'noanswer', 'NOERROR_NODATA'
+    except (dns.exception.DNSException, OSError) as exc:
+        return 'inconclusive', type(exc).__name__
 
 def resolver_health(server):
     positive=query('example.com',server,'A')[0]
@@ -133,7 +214,8 @@ def resolver_health(server):
 def probe_domain(domain):
     observations = []
     delegated = False
-    for server in RESOLVERS:
+    servers = dict.fromkeys(RESOLVERS)
+    for server in servers:
         for rdtype in ('A', 'AAAA', 'CNAME', 'NS'):
             state, detail = query(domain, server, rdtype)
             observations.append({'resolver': server, 'type': rdtype, 'result': state, 'detail': detail})
@@ -146,7 +228,7 @@ def probe_domain(domain):
                 break
     if delegated:
         return 'delegated', observations
-    if len(observations) == len(RESOLVERS) and all(x['result'] == 'nxdomain' for x in observations):
+    if len(servers) >= 2 and all(x['result'] == 'nxdomain' for x in observations):
         return 'fail', observations
     return 'inconclusive', observations
 
@@ -165,35 +247,44 @@ def probe_ip(value):
         except OSError as exc:observations.append({'port':port,'result':'failed','error':str(exc)[:100]})
     return 'fail',observations
 
-def fail_record(domain,rec,day,detail,hold=False):
-    # Failure evidence is recorded at most once per Asia/Singapore natural day.
-    last=rec.get('last_checked_at')
-    if last==day.isoformat():return rec,False
-    previously_qualified=int(rec.get('failure_streak',0))>=FAILURE_DAYS
-    if previously_qualified:
-        pass
-    elif rec.get('last_result')=='fail' and last==(day-dt.timedelta(days=1)).isoformat():
-        rec['failure_streak']=int(rec.get('failure_streak',0))+1
-    else:
-        rec.update({'failure_streak':1,'first_failure_at':day.isoformat(),'observation_failures':0,'observations':[]})
-    rec.update({'domain':domain,'kind':rec.get('kind','domain'),'value':domain,'last_result':'fail','last_error':detail,
-                'last_checked_at':day.isoformat(),'status':'temporary'})
-    if rec['failure_streak']<FAILURE_DAYS:
-        rec['next_check_at']=(day+dt.timedelta(days=1)).isoformat();return rec,False
-    if not previously_qualified:
-        rec['qualified_at']=day.isoformat();rec['next_check_at']=(day+dt.timedelta(days=3)).isoformat();return rec,False
-    observations=rec.setdefault('observations',[])
-    if len(observations) >= 2 and hold:
-        rec.setdefault('retirement_held_at', day.isoformat())
-        rec['next_check_at'] = (day + dt.timedelta(days=1)).isoformat()
+def fail_record(domain, rec, day, detail, hold=False):
+    # Count at most one due check per Asia/Singapore natural day.
+    last = rec.get('last_checked_at')
+    if (last and dt.date.fromisoformat(last) >= day) or due_date(rec, day) > day:
+        return rec, False
+    stamp = day.isoformat()
+    tomorrow = day + dt.timedelta(days=1)
+    streak = int(rec.get('failure_streak', 0))
+    previous_result = rec.get('last_result')
+    rec.update(domain=domain, value=domain, kind=rec.get('kind', 'domain'), status='temporary',
+               last_result='fail', last_error=detail, last_checked_at=stamp, next_check_at=tomorrow.isoformat())
+    if streak < FAILURE_DAYS:
+        if previous_result == 'fail' and last == (day - dt.timedelta(days=1)).isoformat():
+            streak += 1
+        else:
+            streak = 1
+            rec.update(first_failure_at=stamp, observation_failures=0, observations=[])
+        rec['failure_streak'] = streak
+        if streak == FAILURE_DAYS:
+            rec['qualified_at'] = stamp
+            rec['next_check_at'] = observation_date(rec, 0).isoformat()
+        return rec, False
+
+    observations = rec.setdefault('observations', [])
+    if hold and len(observations) == len(OBSERVATION_DAYS) - 1:
+        rec.setdefault('retirement_held_at', stamp)
         return rec, False
     rec.pop('retirement_held_at', None)
-    observations.append({'date':day.isoformat(),'evidence':detail})
-    rec['observation_failures']=len(observations)
-    if len(observations)==3:
-        rec.update({'status':'dead','marked_dead_at':day.isoformat(),'next_check_at':(day+dt.timedelta(days=DEAD_RECHECK_DAYS)).isoformat()})
-        return rec,True
-    rec['next_check_at']=(day+dt.timedelta(days=3)).isoformat();return rec,False
+    observations.append({'date': stamp, 'evidence': detail})
+    rec['observation_failures'] = len(observations)
+    if len(observations) == len(OBSERVATION_DAYS):
+        rec.update(status='dead', marked_dead_at=stamp,
+                   next_check_at=(day + dt.timedelta(days=DEAD_RECHECK_DAYS)).isoformat())
+        return rec, True
+    # A late retry supplies just one observation. Keep later dates anchored to day ten.
+    rec['next_check_at'] = max(tomorrow, observation_date(rec, len(observations))).isoformat()
+    return rec, False
+
 
 def health_warnings(counts, healthy, backlog):
     warnings = []
@@ -213,17 +304,23 @@ def main():
     retained_path = CACHE / 'cn-additional-retained.json'
     retained = json.loads(retained_path.read_bytes()) if retained_path.exists() else {}
     temp, dead, day = read_jsonl(TEMP), read_jsonl(DEAD), today()
+    conflicts = temp.keys() & dead.keys()
+    if conflicts:
+        raise ValueError(f'Duplicate lifecycle entry in {TEMP} and {DEAD}: {min(conflicts)}')
     registry = STATE / 'registry' / 'ip-endpoints.json'
     ips = json.loads(registry.read_bytes()) if registry.exists() else {}
     candidates = candidates_for_review(managed, retained, load_rows(), ips, dead)
     tracked = {key: temp[key] for key in candidates if key in temp}
     moved = spread_active(tracked, day)
     restored = restore_delegations(tracked)
-    health = {server: resolver_health(server) for server in RESOLVERS}
-    due=[key for key in candidates if due_date(temp.get(key) or dead.get(key,{}),day)<=day]
+    health = {server: resolver_health(server) for server in dict.fromkeys(RESOLVERS)}
+    records = tracked | dead
+    schedule = {key: due_date(records.get(key, {}), day) for key in candidates}
+    due = [key for key, date in schedule.items() if date <= day]
     # Existing failures have priority so the 10-day sequence is not broken by new entries.
-    due.sort(key=lambda key:(0 if (temp.get(key) or {}).get('last_result')=='fail' else 1,due_date(temp.get(key) or dead.get(key,{}),day),hashlib.sha256(key.encode()).digest()))
-    healthy=all(v['healthy'] for v in health.values())
+    due.sort(key=lambda key: (tracked.get(key, {}).get('last_result') != 'fail',
+                              schedule[key], hashlib.sha256(key.encode()).digest()))
+    healthy = len(health) >= 2 and all(v['healthy'] for v in health.values())
     selected=due[:MAX_PROBES] if healthy else []
     outcomes={}
     with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as pool:
@@ -234,7 +331,7 @@ def main():
             except Exception as exc:outcomes[key]=('inconclusive',[{'error':str(exc)[:120]}])
     counts = Counter(success=0, fail=0, inconclusive=0, delegated=0)
     details = Counter()
-    held, hold_reason = held_retirements(outcomes, temp)
+    held, hold_reason = held_retirements(outcomes, records)
     newly_dead = recovered = 0
     # Independent public source inventories track CIDR changes, without probing
     # arbitrary ports or treating an entire subnet as a single live host.
@@ -244,10 +341,11 @@ def main():
     inventory = {name:{'ipv4':sum(':' not in x for x in ranges), 'ipv6':sum(':' in x for x in ranges),
                        'previous_published_count':previous_ips.get(name)} for name,ranges in sorted(platform_ips.items())}
     for key,(result,evidence) in sorted(outcomes.items()):
-        details[observation(result, evidence)] += 1
-        kind,value=key.split(':',1);counts[result]+=1
-        rec=temp.get(key) or dead.get(key) or {'kind':kind,'value':value,'domain':value,'created_at':day.isoformat()}
+        kind, value = key.split(':', 1)
+        counts[result] += 1
+        rec = records.get(key) or {'kind': kind, 'value': value, 'domain': value, 'created_at': day.isoformat()}
         rec['dns_observation'] = observation(result, evidence)
+        details[rec['dns_observation']] += 1
         if result in ('success', 'delegated'):
             rec.pop('last_error', None)
             rec.pop('qualified_at', None)

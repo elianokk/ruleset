@@ -33,7 +33,7 @@
 
 `China-Native` 和 `China` 都包含 `text/cn.txt` 中的全国网段。当前条数、来源提交和 SHA-256 见[网段快照](../.ruleset/cache/loyalsoldier-cn-cidrs.json)。
 
-构建工具逐行检查 CIDR 格式，去重后按 IP 版本、网络地址和前缀长度排序。清单必须同时包含 IPv4 和 IPv6，条数须达到最低要求。若条数比上次成功快照减少超过 10%，构建停止并保留原快照。离线构建只读取带有来源提交和 SHA-256 的缓存。
+构建工具逐行检查 CIDR 格式，去重后按 IP 版本、网络地址和前缀长度排序。清单必须同时包含 IPv4 和 IPv6，条数须达到最低要求。若网段数比上次成功快照减少超过 10%，工具会拒绝新快照并重试。重试仍失败时，只能沿用 14 天内且通过校验的缓存。离线构建只读取带有来源提交和 SHA-256 的缓存。
 
 ### `GeoSite.dat`
 
@@ -47,7 +47,7 @@
 | --- | --- | --- |
 | [Apple 企业网络](https://support.apple.com/en-us/101555) | Apple 品牌地址，包括 `17.0.0.0/8` 和三段 IPv6，范围扩大须复核 | Apple |
 | [APNs](https://support.apple.com/en-us/102266) | 与仓库推送清单逐条核对 | APNs、Apple |
-| [Apple Pay](https://developer.apple.com/documentation/applepayontheweb/setting-up-your-server) | 网站服务器访问的生产支付网关，不含测试与商户验证出口 | Apple Pay、Apple、Payments Intl。中国区网关另进 Apple CN 和 Foreign Direct |
+| [Apple Pay](https://developer.apple.com/documentation/applepayontheweb/setting-up-your-server) | 网站服务器访问的生产支付网关，不含测试与商户验证出口 | Apple Pay 和 Apple 收录全球及中国区网关。Payments Intl 只收录全球网关，中国区网关另归 Apple CN 和 Foreign Direct |
 | [Google 默认服务地址](https://support.google.com/a/answer/10026322?hl=en) | 同一版本的 [Google 地址](https://www.gstatic.com/ipranges/goog.json) 扣除 [Cloud 租户地址](https://www.gstatic.com/ipranges/cloud.json) | Google |
 | [Google Meet](https://support.google.com/a/answer/1279090?hl=en) | Workspace 和个人用户的媒体服务 | Google Meet、Google、Communication |
 | [AWS](https://ip-ranges.amazonaws.com/ip-ranges.json) | 只用 `CHIME_MEETINGS` 服务，排除 EC2 等租户地址 | AWS、Amazon |
@@ -60,7 +60,7 @@
 | [Kakao API](https://developers.kakao.com/docs/en/reference/firewall) | 只收录访问官方接口的 IPv4 地址。排除服务器回调来源网段 | Kakao 收录全部目标地址。KakaoTalk 和 Social Intl 只收录聊天通用链接的地址 |
 | [Telegram](https://core.telegram.org/resources/cidr.txt) | 官方双栈列表 | Telegram、Social Intl、Communication |
 | [Stripe](https://stripe.com/files/ips/ips_api.json) | API 目标，不含 Webhook | Stripe、Payments Intl、Finance |
-| [公共 DNS](../tools/dns_policy.py) | 国内、Google、Cloudflare、Quad9 的固定解析地址。地址可由多种 DNS 协议共用 | 国内地址归 DNS CN，国际地址归 DNS Intl、DoH、DoT。Google 和 Cloudflare 各自收录自家地址 |
+| [公共 DNS](../tools/dns_policy.py) | 国内解析器及 Google、Cloudflare、Quad9、Yandex 的固定地址 | 国内地址归 DNS CN，国际地址归 DNS Intl。除 Yandex 的 9 个备用地址外，国际地址也归 DoH 和 DoT。Google 和 Cloudflare 各自收录自家地址 |
 
 ### 地址如何归类
 
@@ -109,8 +109,8 @@
 
 - 逐客户端核对域名、IP、条数、文件数量及规则顺序。单独检查 APNs 的合并和拆分结果、原始条数，以及 MRS 无法表达的条目。
 - 核对 Geo 文件的 SHA-256、MMDB 和 DAT 结构、GeoSite 分组及样本。
-- 定时构建还会运行单元测试，并将新编译的 MRS 和 SRS 解码后与原规则比对。相邻网段可以合并，覆盖范围扩大或缩小都会导致检查失败。
+- 每次完整构建都会运行单元测试，并将新编译的 MRS 和 SRS 解码后与原规则比对。相邻网段可以合并，覆盖范围扩大或缩小都会导致检查失败。
 
-手动运行时可以跳过单元测试和新编译文件的解码比对。`tools/verify.py` 始终会在完整构建发布前运行，任何一项失败都会阻止提交。检查范围见[自动更新与缓存](PIPELINE.md)。
+从 `main` 手动运行也会执行上述检查。`tools/verify.py` 始终会在完整构建发布前运行，任何一项失败都会阻止提交。检查范围见[自动更新与缓存](PIPELINE.md)。
 
 这些检查能发现文件损坏、意外清空和输入输出不一致。判断大陆网络能否直连，仍需在当地网络实测。

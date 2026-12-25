@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "ppg.kwai-pro.com"
+      ],
       "domain_suffix": [
         "ac.fun",
         "acfun.cn",

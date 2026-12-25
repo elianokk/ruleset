@@ -3,10 +3,12 @@ from collections import Counter, defaultdict
 from datetime import date
 import json
 import re
-from urllib.parse import urlsplit
 
+from blocking import TYPE_MAP
 from build import BUSINESS_CATALOG, STATE, valid_host
 from classification_guard import _current_covers, pending_brand_entries
+from pcdn import Rules
+from review import valid_evidence_url
 
 REGISTRY = STATE / 'registry' / 'brand-reviews.json'
 ACTIONS = ('catalog', 'approved', 'limited', 'covered', 'excluded', 'deferred')
@@ -24,7 +26,7 @@ def load(data=None):
             raise ValueError(f'Invalid brand decision: {group}')
         links = group['evidence']
         if (not links and action != 'deferred') or any(
-                urlsplit(u).scheme != 'https' or not urlsplit(u).hostname for u in links):
+                not valid_evidence_url(u, https_only=True) for u in links):
             raise ValueError(f'Invalid evidence for {brand}: {links}')
         hosts = group.get('hosts', [])
         if bool(hosts) != (action == 'approved') or (group.get('route') and not hosts):
@@ -94,12 +96,14 @@ def reconcile(index, records, managed):
 
 def exact_facts(index, records):
     facts = defaultdict(list)
-    blocked = {r.value for rows in records.values() for r in rows if set(r.attrs) & {'ads', 'telemetry'}}
+    flagged = {f'{TYPE_MAP[r.kind]},{r.value}' for rows in records.values() for r in rows
+               if set(r.attrs) & {'ads', 'telemetry'}}
+    blocked = Rules('\n'.join(sorted(flagged))) if flagged else None
     for (brand, source, _, value, _), (group, hosts) in index.items():
         if brand not in records:
             raise ValueError(f'Invalid reviewed brand: {brand}')
         for host in hosts:
-            if any(host == root or host.endswith('.' + root) for root in blocked):
+            if blocked and blocked.matches(host):
                 raise ValueError(f'Upstream flagged an approved host: {brand} {host}')
             target = {'mainland': brand + ' CN', 'MINI': 'MINI'}.get(group.get('route'), brand)
             facts[target].append(('exact', host, {'source': 'audited-official-host', 'url': group['evidence'][0],

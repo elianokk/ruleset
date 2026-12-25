@@ -1,11 +1,13 @@
-import unittest
+import json
 import tempfile
+import unittest
 from pathlib import Path
 from ipaddress import ip_network
 from unittest.mock import patch
 
+import policy_guard
 import quality_report
-from build import ROOT, BuildError
+from build import CLIENTS, ROOT, BuildError
 from dns_policy import DNS_IPS, RESOLVER_ONLY, YANDEX_TLS, DOT
 from quality_report import (classify_upstream, check_protection, example_order,
                             ip_intersections, ip_report, reviewed_routes)
@@ -14,6 +16,12 @@ from routing_quality import MAIN, overlaps, quarantine, risk
 
 def fact(value, kind='exact', source='upstream'):
     return kind, value, {'source': source}
+
+
+def brand_disposition():
+    return {'source_tag': 'brand', 'source_commit': 'a' * 40,
+            'source_url': 'https://example.test/brand', 'direct_line_ranges': ['1'],
+            'disposition': 'generated-brand-bundle'}
 
 
 class RoutingQualityTests(unittest.TestCase):
@@ -26,67 +34,119 @@ class RoutingQualityTests(unittest.TestCase):
             self.assertFalse(verified_use(target, 'exact', host, 'other'))
             self.assertFalse(verified_use('Other', 'exact', host, origin))
 
-    def test_partial_upstream_detail_is_held_until_coverage_is_reconciled(self):
+    def audit_detail(self, coverage=None, *, evidence=(), disposition='generated-brand-bundle', tag='testgroup'):
         from geosite import KINDS
-        source = {'source_tag': 'testgroup', 'source_repository': 'v2fly/domain-list-community',
+        source = {'source_tag': tag, 'source_repository': 'v2fly/domain-list-community',
                   'source_commit': 'e' * 40, 'source_url': 'https://example.test/data/testgroup',
                   'direct_line_ranges': ['1'], 'included_sources': ['testgroup'],
                   'resolved_kind_counts': {'domain': 1}, 'resolved_attribute_counts': {},
-                  'disposition': 'generated-brand-bundle'}
-        upstream = {'TESTGROUP': {(KINDS.index('domain'), 'uncovered.example')}}
+                  'disposition': disposition}
+        upstream = {tag.upper(): {(KINDS.index('domain'), 'uncovered.example')}}
         geo = {'source': {'tag': 'test'}, 'v2fly_commit': 'e' * 40, 'comparisons': {}}
-        partial = {'groups': {'TESTGROUP': {'status': 'partial', 'covered': 0, 'total': 1,
-                                             'routed': 0, 'blocker_only': 0}}}
-        with patch.object(quality_report, '_catalog_evidence', return_value=({}, {})):
-            row, = quality_report.audit_upstream_groups(upstream, geo, partial, [source])['groups']
-            self.assertEqual(row['candidate_disposition'], 'published-detail')
-            self.assertEqual(row['decision'], 'deferred-coverage-gap')
-            self.assertEqual(row['review_status'], 'incomplete')
-            self.assertEqual(row['publication_action'], 'hold')
+        quality = {'groups': {tag.upper(): coverage}} if coverage else {}
+        with tempfile.TemporaryDirectory() as folder, patch.object(quality_report, 'STATE', Path(folder)):
+            registry = Path(folder) / 'registry'
+            registry.mkdir()
+            (Path(folder) / 'brand-coverage.json').write_text('{}', encoding='utf-8')
+            (registry / 'business-catalog.json').write_text('{}', encoding='utf-8')
+            (registry / 'upstream-evidence.json').write_text(json.dumps({tag: evidence}), encoding='utf-8')
+            row, = quality_report.audit_upstream_groups(upstream, geo, quality, [source])['groups']
+        return row
 
-            full = {'groups': {'TESTGROUP': {'status': 'full', 'covered': 1, 'total': 1,
-                                              'routed': 1, 'blocker_only': 0}}}
-            row, = quality_report.audit_upstream_groups(upstream, geo, full, [source])['groups']
-            self.assertEqual(row['decision'], 'published-detail')
-            self.assertEqual(row['review_status'], 'complete')
+    def test_upstream_excluded_region_is_not_a_mainland_label(self):
+        for tag, expected in [('category-browser-!cn', 'international-named'), ('tld-!cn', 'international-named'),
+                              ('category-browser-cn', 'mainland-named'), ('cn', 'mainland-named')]:
+            with self.subTest(tag=tag):
+                self.assertEqual(self.audit_detail(tag=tag)['region_scope'], expected)
+
+    def test_same_name_ledger_records_narrower_hosts_without_promoting_the_suffix(self):
+        upstream = {'BRAND': {(2, 'example.org')}}
+        quality = classify_upstream({'BRAND': {(3, 'api.example.org')}}, upstream, [])
+        ledger = quality_report.audit_upstream_groups(
+            upstream, {'v2fly_commit': 'a' * 40}, quality, [brand_disposition()],
+            {'rules': [{'name': 'Brand'}]})
+        row, = ledger['groups']
+        self.assertEqual(row['coverage'], {'status': 'narrower', 'covered': 0, 'total': 1})
+        self.assertTrue(row['review_checks']['matching_scope_compared'])
+        self.assertEqual(row['publication_action'], 'keep-current')
+
+    def test_alias_ledger_uses_the_mapped_group_comparison(self):
+        upstream = {'BRAND': {(2, 'example.org'), (3, 'api.example.net')}}
+        geo = {'v2fly_commit': 'a' * 40, 'comparisons': {
+            'LOCAL': {'upstream': 'BRAND', 'upstream_records': 2, 'upstream_only': 1}}}
+        ledger = quality_report.audit_upstream_groups(upstream, geo, {}, [brand_disposition()])
+        row, = ledger['groups']
+        self.assertEqual(row['local_group'], 'LOCAL')
+        self.assertEqual(row['coverage'], {'status': 'partial', 'covered': 1, 'total': 2})
+        self.assertEqual(row['review_status'], 'incomplete')
+
+    def test_partial_upstream_detail_is_held_until_coverage_is_reconciled(self):
+        row = self.audit_detail({'status': 'partial', 'covered': 0, 'total': 1, 'routed': 0, 'blocker_only': 0})
+        self.assertEqual(row['candidate_disposition'], 'published-detail')
+        self.assertEqual(row['decision'], 'deferred-coverage-gap')
+        self.assertEqual(row['review_status'], 'incomplete')
+        self.assertEqual(row['publication_action'], 'hold')
+
+    def test_full_matching_does_not_prove_official_use(self):
+        coverage = {'status': 'full', 'covered': 1, 'total': 1, 'routed': 1, 'blocker_only': 0}
+        row = self.audit_detail(coverage)
+        self.assertEqual(row['decision'], 'published-detail')
+        self.assertEqual(row['review_status'], 'incomplete')
+        self.assertEqual(row['publication_action'], 'keep-current')
+        reviewed = self.audit_detail(coverage, evidence=['https://brand.example/product'])
+        self.assertEqual(reviewed['review_status'], 'complete')
+
+    def test_expected_detail_without_coverage_cannot_pass_review(self):
+        row = self.audit_detail()
+        self.assertEqual(row['decision'], 'deferred-coverage-gap')
+        self.assertEqual(row['review_status'], 'incomplete')
+        self.assertEqual(row['publication_action'], 'hold')
+
+    def test_upstream_review_rejects_dispositions_from_another_revision(self):
+        source = brand_disposition()
+        geo = {'v2fly_commit': 'b' * 40}
+        with self.assertRaisesRegex(BuildError, 'brand'):
+            quality_report.audit_upstream_groups({'BRAND': {(2, 'brand.example')}}, geo, {}, [source])
+
+    def test_duplicate_source_tag_must_not_replace_a_previous_disposition(self):
+        source = brand_disposition()
+        other = dict(source, disposition='outside-configured-category-and-direct-scope')
+        with self.assertRaisesRegex(BuildError, 'Duplicate.*brand'):
+            quality_report.audit_upstream_groups({'BRAND': {(2, 'brand.example')}},
+                                                 {'v2fly_commit': source['source_commit']}, {}, [source, other])
 
     def test_evidenced_coverage_gap_is_a_reviewed_hold(self):
-        from geosite import KINDS
-        source = {'source_tag': 'testgroup', 'source_repository': 'v2fly/domain-list-community',
-                  'source_commit': 'e' * 40, 'source_url': 'https://example.test/data/testgroup',
-                  'direct_line_ranges': ['1'], 'included_sources': ['testgroup'],
-                  'resolved_kind_counts': {'domain': 1}, 'resolved_attribute_counts': {},
-                  'disposition': 'generated-brand-bundle'}
-        upstream = {'TESTGROUP': {(KINDS.index('domain'), 'uncovered.example')}}
-        geo = {'source': {'tag': 'test'}, 'v2fly_commit': 'e' * 40, 'comparisons': {}}
-        quality = {'groups': {'TESTGROUP': {'status': 'partial', 'covered': 0, 'total': 1,
-                                            'routed': 0, 'blocker_only': 0}}}
-        with patch.object(quality_report, '_catalog_evidence',
-                          return_value=({'testgroup': ['https://official.example']}, {})):
-            row, = quality_report.audit_upstream_groups(upstream, geo, quality, [source])['groups']
+        row = self.audit_detail({'status': 'partial', 'covered': 0, 'total': 1, 'routed': 0, 'blocker_only': 0},
+                                evidence=['https://official.example'])
         self.assertEqual(row['decision'], 'deferred-coverage-gap')
         self.assertEqual(row['audit_status'], 'audited-hold')
         self.assertEqual(row['review_status'], 'complete')
         self.assertEqual(row['publication_action'], 'hold')
 
+    def test_empty_evidence_url_cannot_complete_an_upstream_review(self):
+        with self.assertRaisesRegex(BuildError, 'evidence.*testgroup'):
+            self.audit_detail({'status': 'none'}, evidence=['https://'],
+                              disposition='outside-configured-category-and-direct-scope')
+
     def test_official_evidence_can_complete_a_conservative_hold(self):
-        from geosite import KINDS
-        source = {'source_tag': 'brand', 'source_repository': 'v2fly/domain-list-community',
-                  'source_commit': 'b' * 40, 'source_url': 'https://example.test/brand',
-                  'direct_line_ranges': ['1'], 'included_sources': ['brand'],
-                  'resolved_kind_counts': {'domain': 1}, 'resolved_attribute_counts': {},
-                  'disposition': 'outside-configured-category-and-direct-scope'}
-        upstream = {'BRAND': {(KINDS.index('domain'), 'brand.example')}}
-        geo = {'source': {'tag': 'test'}, 'v2fly_commit': 'b' * 40, 'comparisons': {}}
-        quality = {'groups': {'BRAND': {'status': 'none', 'covered': 0, 'total': 1,
-                                        'routed': 0, 'blocker_only': 0}}}
-        with patch.object(quality_report, '_catalog_evidence', return_value=(
-                {'brand': ['https://brand.example/official']}, {})):
-            row, = quality_report.audit_upstream_groups(upstream, geo, quality, [source])['groups']
+        row = self.audit_detail({'status': 'none', 'covered': 0, 'total': 1, 'routed': 0, 'blocker_only': 0},
+                                evidence=['https://brand.example/official'],
+                                disposition='outside-configured-category-and-direct-scope')
         self.assertEqual(row['decision'], 'audited-hold')
         self.assertEqual(row['audit_status'], 'audited-hold')
         self.assertEqual(row['review_status'], 'complete')
         self.assertEqual(row['publication_action'], 'hold')
+
+    def test_policy_includes_follow_nested_categories_once_and_stop_at_brands(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(quality_report, 'STATE', Path(folder)):
+            data = Path(folder) / 'cache/v2fly/data'
+            data.mkdir(parents=True)
+            (data / 'category-pt').write_text('include:category-test\n', encoding='utf-8')
+            (data / 'category-test').write_text('include:category-pt\ninclude:test-brand @ads\n', encoding='utf-8')
+            (data / 'test-brand').write_text('include:test-product\n', encoding='utf-8')
+            tags = quality_report.policy_source_tags()
+        self.assertIn('test-brand', tags)
+        self.assertNotIn('test-product', tags)
 
     def test_included_policy_group_does_not_require_brand_evidence(self):
         from geosite import KINDS
@@ -112,6 +172,17 @@ class RoutingQualityTests(unittest.TestCase):
                                    ('exact', 'api.chat.example.test')}}
         self.assertEqual(list(overlaps(scopes)), [('AI Intl', 'China-Native',
                          ('suffix', 'chat.example.test'), ('exact', 'api.chat.example.test'))])
+
+    def test_exact_anchor_does_not_hide_an_unreviewed_suffix_overlap(self):
+        host = 'service.example'
+        scopes = {'AI Intl': {('exact', host), ('suffix', host)},
+                  'China-Native': {('suffix', host)}}
+        approved = {('AI Intl', 'China-Native', host, '+.' + host): ('AI Intl', 'exact only')}
+        with self.assertRaisesRegex(BuildError, 'Unreviewed published overlap'):
+            reviewed_routes(scopes, ['AI Intl', 'China-Native'], approved)
+        scopes['China-Native'] = {('exact', 'api.service.example')}
+        self.assertEqual(list(overlaps(scopes)), [
+            ('AI Intl', 'China-Native', ('suffix', host), ('exact', 'api.service.example'))])
 
     def test_approval_is_scoped_to_name_category_kind_and_known_brand(self):
         host = 'faceboook.example'
@@ -216,6 +287,53 @@ class RoutingQualityTests(unittest.TestCase):
         self.assertEqual(len(report['intersections']), 6)
         with self.assertRaisesRegex(BuildError, 'Unreviewed IP overlap'):
             ip_report({'WeChat': {shared}, 'Unrelated': {shared}}, build)
+
+    def dns_build(self):
+        root = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.enterContext(patch.object(policy_guard, 'ROOT', root))
+        for client in CLIENTS:
+            (root / client).mkdir()
+        reports = json.loads((ROOT / '.ruleset/dns-policy-report.json').read_bytes())
+        return {'rules': [], 'dns_policy': reports}
+
+    def test_publication_inventory_requires_a_digest_for_every_dns_file(self):
+        build = self.dns_build()
+        policy_guard.inventory(build)
+        del build['dns_policy']['Apple DNS CN']['sha256']['Apple DNS CN.txt']
+        with self.assertRaisesRegex(BuildError, 'Apple DNS CN'):
+            policy_guard.inventory(build)
+
+    def test_publication_inventory_rejects_dns_file_and_digest_removed_together(self):
+        build = self.dns_build()
+        for name, report in build['dns_policy'].items():
+            for filename in report['files']:
+                files = report['files'].copy()
+                hashes = report['sha256'].copy()
+                files.remove(filename)
+                del hashes[filename]
+                with self.subTest(omitted=filename), patch.dict(report, files=files, sha256=hashes):
+                    with self.assertRaisesRegex(BuildError, name):
+                        policy_guard.inventory(build)
+
+    def test_publication_inventory_rejects_a_missing_dns_policy(self):
+        build = self.dns_build()
+        del build['dns_policy']['DNS Hijacking']
+        with self.assertRaisesRegex(BuildError, 'DNS Hijacking'):
+            policy_guard.inventory(build)
+
+    def test_publication_inventory_rejects_duplicate_dns_filenames(self):
+        build = self.dns_build()
+        build['dns_policy']['Google DNS CN']['files'].append('Google DNS CN.srs')
+        with self.assertRaisesRegex(BuildError, 'Google DNS CN'):
+            policy_guard.inventory(build)
+
+    def test_dns_inventory_requires_a_file_list_and_a_digest_map(self):
+        build = self.dns_build()
+        report = build['dns_policy']['Apple DNS CN']
+        for field, invalid in [('sha256', report['files']), ('files', report['sha256']), ('files', [None])]:
+            with self.subTest(field=field, invalid_type=type(invalid).__name__), patch.dict(report, {field: invalid}):
+                with self.assertRaisesRegex(BuildError, 'Apple DNS CN'):
+                    policy_guard.inventory(build)
 
     def test_plain_resolver_address_is_not_an_encrypted_endpoint(self):
         self.assertTrue(YANDEX_TLS <= DOT)

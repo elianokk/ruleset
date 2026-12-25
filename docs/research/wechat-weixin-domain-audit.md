@@ -1,7 +1,7 @@
 # WeChat / Weixin official domain and IP evidence audit
 
 **Checked:** 2026-12-21.
-**Worktree:** C:/Users/靓仔刘刘/.codex/worktrees/ruleset-main/ruleset at 1cc0beada8ca8d1242fd5367b6cf03d273f39b4a.
+**Worktree:** ~/.codex/worktrees/ruleset-main/ruleset at 1cc0beada8ca8d1242fd5367b6cf03d273f39b4a.
 **Scope:** evidence audit against the current worktree, the pinned V2Fly source, and first-party Tencent/WeChat material. The resulting implementation renames the subscription to WeChat and publishes the approved domain/IP decisions.
 
 ## Decision standard

@@ -20,6 +20,19 @@ class SupplementalAdsTests(unittest.TestCase):
         self.assertEqual(report['input_lines'], 3)
         self.assertEqual(report['unique_rules'], 2)
 
+    def test_shared_root_exclusions_follow_source_lines(self):
+        from tempfile import TemporaryDirectory
+        from block_sources import collect
+        from blocking import TYPE_MAP
+        from resolver import Source
+
+        with TemporaryDirectory() as folder:
+            for name in ('category-ads', 'category-telemetry', 'category-httpdns-cn'):
+                Path(folder, name).write_text('onesignal.com\nleanplum.com\nkuyun.com\n', encoding='utf8')
+            _, _, excluded = collect(Source(folder), TYPE_MAP)
+        positions = [(row['source'], row['line']) for row in excluded]
+        self.assertEqual(positions, [('category-ads', n) for n in (1, 2, 3)])
+
     def test_non_reject_action_fails_closed(self):
         with self.assertRaises(BuildError):
             parse_ads_extra('DOMAIN-SUFFIX,example.com,DIRECT')

@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 14
+# Updated: 2026/12/25
+# Rule Count: 15
 
+host,vm.jdcloud-api.com,proxy
 host-suffix,oss-internal.cn-east-1.jcloudcs.com,direct
 host-suffix,oss-internal.cn-east-2.jcloudcs.com,direct
 host-suffix,oss-internal.cn-north-1.jcloudcs.com,direct

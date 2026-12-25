@@ -13,6 +13,7 @@ DOMAIN,googleads.g.doubleclick.net
 DOMAIN,googleapis-cn.com
 DOMAIN,googleapps-cn.com
 DOMAIN,googleflights-cn.net
+DOMAIN,googleplus.com
 DOMAIN,gstatic-cn.com
 DOMAIN,gtm.oasisfeng.com
 DOMAIN,i.ytimg.com
@@ -30,6 +31,7 @@ DOMAIN,www.destinationurl.com
 DOMAIN,www.google-analytics.com
 DOMAIN,www.google.com
 DOMAIN,www.google.com.hk
+DOMAIN,www.googleplus.com
 DOMAIN,www.googletagmanager.com
 DOMAIN,www.pxcc.com
 DOMAIN,www.recaptcha-cn.net
@@ -478,7 +480,6 @@ DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,googlepagecreator.com
 DOMAIN-SUFFIX,googlephotos.com
 DOMAIN-SUFFIX,googleplay.com
-DOMAIN-SUFFIX,googleplus.com
 DOMAIN-SUFFIX,googlesource.com
 DOMAIN-SUFFIX,googlestore.com
 DOMAIN-SUFFIX,googlesverige.com

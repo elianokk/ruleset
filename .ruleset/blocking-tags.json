@@ -61,27 +61,6 @@
     "shared_root_exclusions": [
       {
         "source": "category-ads",
-        "line": 123,
-        "kind": "domain",
-        "value": "static.javhd.com",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 134,
-        "kind": "domain",
-        "value": "hubcloud.com.cn",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
-        "line": 117,
-        "kind": "domain",
-        "value": "onesignal.com",
-        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
-      },
-      {
-        "source": "category-ads",
         "line": 73,
         "kind": "domain",
         "value": "51y5.net",
@@ -96,6 +75,27 @@
       },
       {
         "source": "category-ads",
+        "line": 117,
+        "kind": "domain",
+        "value": "onesignal.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 123,
+        "kind": "domain",
+        "value": "static.javhd.com",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
+        "line": 134,
+        "kind": "domain",
+        "value": "hubcloud.com.cn",
+        "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
+      },
+      {
+        "source": "category-ads",
         "line": 190,
         "kind": "domain",
         "value": "china-caa.org",
@@ -103,9 +103,9 @@
       },
       {
         "source": "category-ads",
-        "line": 193,
+        "line": 191,
         "kind": "domain",
-        "value": "iabchina.cn",
+        "value": "cnaa123.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
@@ -117,16 +117,16 @@
       },
       {
         "source": "category-ads",
-        "line": 221,
+        "line": 193,
         "kind": "domain",
-        "value": "kuyun.com",
+        "value": "iabchina.cn",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       },
       {
         "source": "category-ads",
-        "line": 191,
+        "line": 221,
         "kind": "domain",
-        "value": "cnaa123.com",
+        "value": "kuyun.com",
         "reason": "shared root is not blocked from category membership alone; requires an @ads fact or a reviewed exact host"
       }
     ],
@@ -5211,9 +5211,9 @@
     ],
     "supplemental": {
       "source": "registry/ads-extra.txt",
-      "input_lines": 393,
-      "unique_rules": 393,
-      "sha256": "f15334580853e69e3cd491bd951ca9fca038b4448b98022f006dc631d95e8247",
+      "input_lines": 395,
+      "unique_rules": 395,
+      "sha256": "2c274533db210d7f127fd08b555b9fe8b33fd73ca739290ff43d14b8e511053e",
       "rules": [
         {
           "kind": "DOMAIN",
@@ -5222,6 +5222,14 @@
         {
           "kind": "DOMAIN",
           "value": "apicdn.viglink.com"
+        },
+        {
+          "kind": "DOMAIN",
+          "value": "data.bilibili.com"
+        },
+        {
+          "kind": "DOMAIN",
+          "value": "dataflow.biliapi.com"
         },
         {
           "kind": "DOMAIN",

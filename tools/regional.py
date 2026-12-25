@@ -22,14 +22,18 @@ APPLE_CDN = {'ipcdn.apple.com', 'appldnld.apple.com', 'mesu.apple.com', 'swcdn.a
              'osxapps.itunes.apple.com', 'download.developer.apple.com'}
 
 
+def brand_source_ids(source, brand):
+    ids = set(source.resolve(brand['source_tag']))
+    for tag in brand.get('exclude_tags', []):
+        ids.difference_update(source.resolve(tag))
+    return ids
+
+
 def add_mainland(source, brands, services, facts):
     held = set()
     for brand in brands:
         name = brand['name']
-        ids = set(source.resolve(brand['source_tag']))
-        for tag in brand.get('exclude_tags', []):
-            ids.difference_update(source.resolve(tag))
-        for rid in sorted(ids):
+        for rid in sorted(brand_source_ids(source, brand)):
             record = source.rules[rid]
             value = record.value
             if 'reviewed_suffixes' in brand and (record.kind != 'domain' or value not in brand['reviewed_suffixes']):

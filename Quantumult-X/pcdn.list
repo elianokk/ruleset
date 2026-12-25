@@ -1,11 +1,8 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 282
+# Updated: 2026/12/25
+# Rule Count: 272
 
-host,cm.bilibili.com,reject
-host,data.bilibili.com,reject
-host,dataflow.biliapi.com,reject
 host,livewebbs2pcdn.msstatic.com,reject
 host,p2p.huya.com,reject
 host,p2p.qq.com,reject
@@ -26,7 +23,6 @@ host-suffix,alphawebzzz.com,reject
 host-suffix,atm.youku.com,reject
 host-suffix,bjfesdk.douyucdn.cn,reject
 host-suffix,bsccdn.net,reject
-host-suffix,bvc.bilivideo.com,reject
 host-suffix,bvmlt.top,reject
 host-suffix,cachecdn.v.iqiyi.com,reject
 host-suffix,cdndns.kwd.inkuai.com,reject
@@ -233,7 +229,6 @@ host-keyword,yfcdn,reject
 host-keyword,yfcloud,reject
 host-keyword,yfp2p,reject
 host-wildcard,*-p2p-*.chat.bilibili.com,reject
-host-wildcard,*-pcdn-*.biliapi.net,reject
 host-wildcard,*.apd-*.teg.tencent-cloud.net,reject
 host-wildcard,*.config-p2p-*.vcloud.ks-live.com,reject
 host-wildcard,*.dyp2p-*.douyucdn2.cn,reject
@@ -251,18 +246,14 @@ host-wildcard,*.stun*.douyucdn.cn,reject
 host-wildcard,*.stun*.qvb.qcloud.com,reject
 host-wildcard,*.stun.yfp2p.net,reject
 host-wildcard,*.szbdyd.com,reject
-host-wildcard,*cn-*.bilivideo.cn*,reject
-host-wildcard,*cn-*.bilivideo.com*,reject
 host-wildcard,*p2p*douyucdn.cn,reject
 host-wildcard,*p2p*douyucdn.cn*,reject
 host-wildcard,*p2p*gslb*,reject
 host-wildcard,*p2p*qq.com,reject
 host-wildcard,*p2p*qq.com*,reject
 host-wildcard,*p2p*qq?com*,reject
+host-wildcard,*pcdn*.biliapi.net,reject
 host-wildcard,*pcdn*.xxpkg.com,reject
-host-wildcard,*pcdn*biliapi.net,reject
-host-wildcard,*pcdn*biliapi.net*,reject
-host-wildcard,*pcdn*biliapi?net*,reject
 host-wildcard,*pcdn*youku.com,reject
 host-wildcard,*pcdn*youku.com*,reject
 host-wildcard,*pcdn*youku?com*,reject
@@ -284,4 +275,3 @@ host-wildcard,seeds*-darwin.xycdn.com,reject
 host-wildcard,stun*.chat.bilibili.com,reject
 host-wildcard,stun*.douyucdn.cn,reject
 host-wildcard,stun*.qvb.qcloud.com,reject
-host-wildcard,upos-sz-302*.bilivideo.com,reject

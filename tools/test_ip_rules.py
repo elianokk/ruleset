@@ -44,6 +44,40 @@ class ChinaCIDRParserTests(unittest.TestCase):
                 with self.assertRaisesRegex(BuildError, 'non-public'):
                     validate_networks([cidr], 'cidrs')
 
+    def test_failed_refresh_rejects_china_snapshot_with_mismatched_revision(self):
+        import datetime as dt
+        import ip_rules
+
+        metadata = json.loads(ip_rules.METADATA.read_text('utf-8'))
+        metadata['fetched_at_utc'] = dt.datetime.now(dt.timezone.utc).isoformat()
+        metadata['source_url'] = ip_rules.RAW_URL.format(commit='0' * 40)
+        with (patch('ip_rules.METADATA') as saved, patch('ip_rules.CACHE'),
+              patch('ip_rules.fetch', side_effect=TimeoutError('timed out')),
+              patch('ip_rules.time.sleep'), patch('ip_rules.write_if_changed') as write):
+            saved.read_text.return_value = json.dumps(metadata)
+            with self.assertRaisesRegex(BuildError, 'pinned metadata'):
+                ip_rules.load_china_cidrs()
+            write.assert_not_called()
+
+    def test_crlf_china_snapshot_survives_offline_reload(self):
+        import ip_rules
+
+        text = ip_rules.SNAPSHOT.read_text('utf-8-sig')
+        raw = text.replace('\n', '\r\n').encode()
+        revision = json.dumps({'sha': '1' * 40}).encode()
+        with (patch('ip_rules.SNAPSHOT') as snapshot, patch('ip_rules.METADATA') as saved,
+              patch('ip_rules.CACHE'), patch('ip_rules.write_if_changed') as write,
+              patch('ip_rules.fetch', side_effect=[revision, raw]), patch('ip_rules.time.sleep')):
+            saved.exists.return_value = False
+            fresh, info = ip_rules.load_china_cidrs()
+            write.assert_any_call(snapshot, raw)
+            saved.exists.return_value = True
+            saved.read_text.return_value = json.dumps(info)
+            snapshot.read_text.return_value = text
+            cached, metadata = ip_rules.load_china_cidrs(offline=True)
+            self.assertEqual(cached, fresh)
+            self.assertEqual(metadata['sha256'], info['sha256'])
+
     def test_reviewed_additions_only_fill_uncovered_addresses(self):
         from ip_rules import national_additions
         ranges = [[1, '1.1.1.0', '1.1.1.255', 'CN']]
@@ -91,6 +125,72 @@ class PlatformIPTests(unittest.TestCase):
             with self.subTest(changed=changed), self.assertRaises(BuildError):
                 parse_platform_cidrs(json.dumps(changed), 'teams')
 
+    def test_invalid_retry_after_uses_backoff_and_closes_terminal_errors(self):
+        from urllib.error import HTTPError
+        from ip_rules import fetch
+
+        failures = [HTTPError('https://example.test', code, 'failure', {'Retry-After': 'NaN'}, None)
+                    for code in (429, 503, 404)]
+        with (patch('ip_rules.urllib.request.urlopen', side_effect=failures),
+              patch('ip_rules.time.sleep') as sleep):
+            with self.assertRaises(HTTPError) as raised:
+                fetch('https://example.test', limit=100)
+        self.assertIs(raised.exception, failures[-1])
+        self.assertTrue(all(error.closed for error in failures))
+        self.assertEqual([call.args[0] for call in sleep.call_args_list], [1.0, 2.0])
+
+    def test_dns_policy_rejects_invalid_ip_with_source_line(self):
+        import dns_policy
+
+        for name, raw in (('Google DNS CN', b'server=/example.com/999.8.8.8'),
+                          ('DNS Hijacking', b'bogus-nxdomain=invalid')):
+            filename, _ = dns_policy.FILES[name]
+            with self.subTest(name=name), self.assertRaisesRegex(BuildError, filename + ':2'):
+                dns_policy.parse(name, b'# comment\n' + raw)
+
+    def test_dns_snapshot_requires_pinned_repository_and_revision(self):
+        import dns_policy
+
+        lock = json.loads((dns_policy.CACHE / 'dns-policy-lock.json').read_text('utf-8'))
+        for changed in ({'repository': 'other/source'}, {'commit': 'unknown'}):
+            with (self.subTest(changed=changed),
+                  patch.object(Path, 'read_text', return_value=json.dumps(lock | changed)),
+                  self.assertRaisesRegex(BuildError, 'DNS policy')):
+                dns_policy.policy_values('DNS Hijacking', [])
+
+    def test_publication_fallback_rejects_future_or_naive_snapshot_time(self):
+        import ip_rules
+
+        spec = next(item for item in ip_rules.PLATFORM_SOURCES if item['id'] == 'zoom-v4')
+        saved = json.loads((ip_rules.CACHE / 'platform-ips' / 'zoom-v4.json').read_text('utf-8'))
+        for stamp in ('2999-12-31T00:00:00+00:00', '2026-12-16T00:00:00', 'not-a-date'):
+            with (self.subTest(stamp=stamp), patch.object(Path, 'mkdir'),
+                  patch.object(Path, 'read_text', return_value=json.dumps(dict(saved, fetched_at_utc=stamp))),
+                  patch('os.environ', {'GITHUB_ACTIONS': 'true'}),
+                  self.assertRaisesRegex(BuildError, 'zoom-v4.*timestamp')):
+                ip_rules.load_platform_cidrs(sources=[spec], offline=True)
+
+    def test_apns_rejects_conflicting_options_for_the_same_cidr(self):
+        import apns
+
+        data = ('DOMAIN,example.com\nIP-CIDR,17.1.2.3,no-resolve\n'
+                'IP-CIDR,17.1.2.3/32\n')
+        with patch('apns.SOURCE') as source:
+            source.read_text.return_value = data
+            with self.assertRaisesRegex(ValueError, ':3:.*17.1.2.3/32'):
+                apns.load()
+            source.read_text.return_value = data.replace('/32\n', '/32,no-resolve\n')
+            self.assertEqual(apns.load()['IP-CIDR'], {'17.1.2.3/32,no-resolve'})
+
+    def test_apns_rejects_unexpected_fields_and_identifies_the_bad_line(self):
+        import apns
+
+        with patch('apns.SOURCE') as source:
+            for line in ('DOMAIN-KEYWORD,push,direct', 'IP-CIDR,17.1.2.3/32,', 'IP-CIDR,17.1.2.3/24'):
+                source.read_text.return_value = 'DOMAIN,example.com\nIP-CIDR,17.0.0.0/8\n' + line
+                with self.subTest(line=line), self.assertRaisesRegex(ValueError, ':3:'):
+                    apns.load()
+
     def test_http_fetch_retries_429_and_honors_retry_after(self):
         from email.message import Message
         from urllib.error import HTTPError
@@ -112,8 +212,9 @@ class PlatformIPTests(unittest.TestCase):
         with patch('ip_rules.urllib.request.urlopen', side_effect=[failure, Response()]) as opener, \
              patch('ip_rules.time.sleep') as sleep:
             self.assertEqual(fetch('https://example.test', limit=100), b'8.8.8.8/32\n')
+        self.assertTrue(failure.closed)
         self.assertEqual(opener.call_count, 2)
-        sleep.assert_called_once()
+        sleep.assert_called_once_with(0.0)
 
     def test_http_fetch_retries_timeouts_then_raises(self):
         from ip_rules import fetch

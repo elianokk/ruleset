@@ -2466,6 +2466,18 @@
     "moves": {
       "+.nab.com.au": "NAB AU",
       "cn-apple-pay-gateway.apple.com": "Apple CN"
+    },
+    "withdrawals": {
+      "+.paypal-support.com": {
+        "action": "retire",
+        "reason": "PayPal Developer identifies www.paypal-support.com as technical support for payment integrations and directs account help to paypal.com. Other subdomains are unverified.",
+        "evidence": [
+          "https://developer.paypal.com/community/videos/watch/?videoId=GWqy2R-0sbY",
+          "https://developer.paypal.com/community/videos/watch/?videoId=LGh5-r3lo5M",
+          "https://developer.paypal.com/api/nvp-soap/ipn/IPNTesting"
+        ],
+        "impact": "Remove +.paypal-support.com from this subscription and keep only www.paypal-support.com in the PayPal and Payments Intl subscriptions."
+      }
     }
   },
   "Talkatone": {
@@ -3543,5 +3555,49 @@
       }
     },
     "reason": "Withdraw only the reviewed source suffix. Retain independently supported services."
+  },
+  "Google": {
+    "reason": "Narrow the retired Google+ source suffix to the two reviewed redirect entry hosts.",
+    "withdrawals": {
+      "+.googleplus.com": {
+        "action": "retire",
+        "reason": "Google+ consumer services and Currents have ended. The reviewed entry hosts redirect to Google Workspace notices, so preserve only the exact root and www entry hosts.",
+        "evidence": [
+          "https://blog.google/technology/safety-security/expediting-changes-google-plus/",
+          "https://workspaceupdates.googleblog.com/2023/04/new-community-features-for-google-chat-and-an-update-currents%20.html",
+          "https://googleplus.com/",
+          "https://www.googleplus.com/"
+        ],
+        "impact": "Remove +.googleplus.com from Google and retain exact googleplus.com and www.googleplus.com only. Do not add Social Intl or alter redirect destinations."
+      }
+    },
+    "evidence": [
+      "https://blog.google/technology/safety-security/expediting-changes-google-plus/",
+      "https://workspaceupdates.googleblog.com/2023/04/new-community-features-for-google-chat-and-an-update-currents%20.html",
+      "https://googleplus.com/",
+      "https://www.googleplus.com/"
+    ],
+    "impact": "Remove +.googleplus.com from Google and retain exact googleplus.com and www.googleplus.com only. Do not add Social Intl or alter redirect destinations."
+  },
+  "PayPal": {
+    "reason": "Keep the verified technical-support entry host while retiring unverified child scope.",
+    "withdrawals": {
+      "+.paypal-support.com": {
+        "action": "retire",
+        "reason": "PayPal Developer identifies www.paypal-support.com as technical support for payment integrations and directs account help to paypal.com. Other subdomains are unverified.",
+        "evidence": [
+          "https://developer.paypal.com/community/videos/watch/?videoId=GWqy2R-0sbY",
+          "https://developer.paypal.com/community/videos/watch/?videoId=LGh5-r3lo5M",
+          "https://developer.paypal.com/api/nvp-soap/ipn/IPNTesting"
+        ],
+        "impact": "Remove +.paypal-support.com from this subscription and keep only www.paypal-support.com in the PayPal and Payments Intl subscriptions."
+      }
+    },
+    "evidence": [
+      "https://developer.paypal.com/community/videos/watch/?videoId=GWqy2R-0sbY",
+      "https://developer.paypal.com/community/videos/watch/?videoId=LGh5-r3lo5M",
+      "https://developer.paypal.com/api/nvp-soap/ipn/IPNTesting"
+    ],
+    "impact": "Remove +.paypal-support.com from this subscription and keep only www.paypal-support.com in the PayPal and Payments Intl subscriptions."
   }
 }

@@ -1,5 +1,6 @@
 from pathlib import Path
-from typing import Iterable
+
+from build import parse_canonical_lines
 
 
 def pending_brand_entries(records, managed):
@@ -7,34 +8,12 @@ def pending_brand_entries(records, managed):
     return sorted({r.raw for r in records if r.kind not in {'domain', 'full'} or r.value not in managed})
 
 
-def parse_canonical_lines(lines: Iterable[str]) -> set[tuple[str, str]]:
-    """Return canonical facts with their exact/suffix match type preserved."""
-    facts: set[tuple[str, str]] = set()
-    for raw in lines:
-        line = raw.strip()
-        if not line or line.startswith('#'):
-            continue
-        if line.startswith('+.'):
-            kind, value = 'suffix', line[2:].strip()
-        elif ',' in line:
-            rule_kind, value = (part.strip() for part in line.split(',', 1))
-            kind = {'DOMAIN': 'exact', 'DOMAIN-SUFFIX': 'suffix'}.get(rule_kind)
-            if kind is None:
-                continue
-        else:
-            kind, value = 'exact', line
-        value = value.lower().rstrip('.')
-        if value:
-            facts.add((kind, value))
-    return facts
-
-
 def read_canonical_snapshot(directory: Path) -> dict[str, set[tuple[str, str]]]:
     """Read all existing canonical files before a classification run."""
     if not directory.is_dir():
         return {}
     return {
-        path.name: parse_canonical_lines(path.read_text('utf-8-sig').splitlines())
+        path.name: parse_canonical_lines(path.read_text('utf-8-sig').splitlines(), source=path)
         for path in directory.glob('*.canonical.txt')
         if path.is_file()
     }

@@ -7405,5 +7405,15 @@
     ],
     "evidence": "https://news.163.com/",
     "reason": "保留官网网页实际使用的网易图片与课程资源精确主机，不扩展到其他租户。"
+  },
+  {
+    "name": "JoyBuy",
+    "category": "E-commerce",
+    "scope": "service",
+    "hosts": [
+      "joybuy.es"
+    ],
+    "evidence": "https://www.joybuy.com/country-selection",
+    "reason": "JingDong.list:218, ChinaMax.list:2916, v2fly data/jd:213. Only the reviewed Spanish retail entry precedes China. Keep the independent JD and China suffixes for other hosts."
   }
 ]

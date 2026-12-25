@@ -1,5 +1,6 @@
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,acstatic-dun.126.net
+DOMAIN,aiot-coap.aqara.cn
 DOMAIN,antiy.cn
 DOMAIN,antiy.com
 DOMAIN,api.alibabacloud.com
@@ -61,6 +62,7 @@ DOMAIN,market.cucloud.cn
 DOMAIN,mc.stu.126.net
 DOMAIN,mubu.com
 DOMAIN,nimg.ws.126.net
+DOMAIN,open-cn.aqara.com
 DOMAIN,open-image.ws.126.net
 DOMAIN,opentalk.upyun.com
 DOMAIN,p1.music.126.net

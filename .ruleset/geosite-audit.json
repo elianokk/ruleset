@@ -392,7 +392,6 @@
     "MOSMETRO",
     "MOVEFREE",
     "MOXING",
-    "MRBEAST",
     "MSN",
     "MTS-RU",
     "MUCINEX",
@@ -617,7 +616,7 @@
   "comparisons": {
     "CHINA": {
       "upstream": "CN",
-      "local_records": 48608,
+      "local_records": 48611,
       "upstream_records": 108121,
       "upstream_only": 94820,
       "upstream_decisions": {
@@ -632,16 +631,16 @@
     },
     "ADS": {
       "upstream": "CATEGORY-ADS-ALL",
-      "local_records": 4498,
+      "local_records": 4500,
       "upstream_records": 217932,
       "upstream_only": 217480,
       "upstream_decisions": {
         "review_direct_conflict": 883,
         "review_only": 216597
       },
-      "local_only": 663,
+      "local_only": 664,
       "local_decisions": {
-        "retain_local": 663
+        "retain_local": 664
       }
     },
     "AI-INTL": {
@@ -660,12 +659,12 @@
     },
     "GOOGLE": {
       "upstream": "GOOGLE",
-      "local_records": 819,
+      "local_records": 820,
       "upstream_records": 970,
-      "upstream_only": 79,
+      "upstream_only": 80,
       "upstream_decisions": {
         "already_in_ads": 64,
-        "review_only": 15
+        "review_only": 16
       },
       "local_only": 0,
       "local_decisions": {}
@@ -1267,7 +1266,7 @@
     },
     "VERCEL": {
       "upstream": "VERCEL",
-      "local_records": 10,
+      "local_records": 12,
       "upstream_records": 32,
       "upstream_only": 30,
       "upstream_decisions": {
@@ -1779,5 +1778,5 @@
     }
   },
   "details": "geosite-differences.tsv.gz",
-  "tsv_sha256": "496880c4f711d2b070b18a1809bb330240f521f5c28bd3b59a7ec317a0cf0e5b"
+  "tsv_sha256": "83576906a068a31ae2434384430153e1c11600c1c9ec2530f39d7e09fc60ebe8"
 }

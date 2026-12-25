@@ -1,12 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 281
+# Updated: 2026/12/25
+# Rule Count: 272
 
 domain_set:
-  - cm.bilibili.com
-  - data.bilibili.com
-  - dataflow.biliapi.com
   - livewebbs2pcdn.msstatic.com
   - p2p.huya.com
   - p2p.qq.com
@@ -29,7 +26,6 @@ domain_suffix_set:
   - atm.youku.com
   - bjfesdk.douyucdn.cn
   - bsccdn.net
-  - bvc.bilivideo.com
   - bvmlt.top
   - cachecdn.v.iqiyi.com
   - cdndns.kwd.inkuai.com
@@ -238,7 +234,6 @@ domain_keyword_set:
   - "yfp2p"
 domain_wildcard_set:
   - "*-p2p-*.chat.bilibili.com"
-  - "*-pcdn-*.biliapi.net"
   - "*.apd-*.teg.tencent-cloud.net"
   - "*.config-p2p-*.vcloud.ks-live.com"
   - "*.dyp2p-*.douyucdn2.cn"
@@ -256,6 +251,7 @@ domain_wildcard_set:
   - "*.stun*.qvb.qcloud.com"
   - "*.stun.yfp2p.net"
   - "*.szbdyd.com"
+  - "*pcdn*.biliapi.net"
   - "*pcdn*.xxpkg.com"
   - "apd-*.teg.tencent-cloud.net"
   - "config-p2p-*.vcloud.ks-live.com"
@@ -271,14 +267,10 @@ domain_wildcard_set:
   - "stun*.chat.bilibili.com"
   - "stun*.douyucdn.cn"
   - "stun*.qvb.qcloud.com"
-  - "upos-sz-302*.bilivideo.com"
 domain_regex_set:
-  - "(cn-.*\\.bilivideo\\.(com|cn))"
   - ".*p2p.*douyucdn\\.cn"
   - ".*p2p.*qq.com"
   - ".*p2p.*qq\\.com"
-  - ".*pcdn.*biliapi.net"
-  - ".*pcdn.*biliapi\\.net"
   - ".*pcdn.*youku.com"
   - ".*pcdn.*youku\\.com"
   - "^(.+)-p2p-(.+)\\.pull\\.yximgs\\.com$"
@@ -286,7 +278,6 @@ domain_regex_set:
   - "^(.+)-p2p\\.pull\\.yximgs\\.com$"
   - "^.*p2p.*douyucdn\\.cn$"
   - "^.*p2p.*qq\\.com$"
-  - "^.*pcdn.*biliapi\\.net$"
   - "^.*pcdn.*youku\\.com$"
   - "p2p.*gslb"
   - "trk-([0-9\\-]+)\\.douyucdn\\.cn"

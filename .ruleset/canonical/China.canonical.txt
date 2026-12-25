@@ -8,6 +8,7 @@ DOMAIN,a4.mzstatic.com
 DOMAIN,a5.mzstatic.com
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,acstatic-dun.126.net
+DOMAIN,aiot-coap.aqara.cn
 DOMAIN,antiy.cn
 DOMAIN,antiy.com
 DOMAIN,api.alibabacloud.com
@@ -145,6 +146,7 @@ DOMAIN,ocsp.apple.com
 DOMAIN,ocsp.pki.goog
 DOMAIN,ocsp2.apple.com
 DOMAIN,officecdn.microsoft.com
+DOMAIN,open-cn.aqara.com
 DOMAIN,open-image.ws.126.net
 DOMAIN,opentalk.upyun.com
 DOMAIN,oscdn.apple.com
@@ -216,6 +218,7 @@ DOMAIN,www.shouyou.com
 DOMAIN,www.sweetystory.com
 DOMAIN,www.ucloud.cn
 DOMAIN,www.upyun.com
+DOMAIN,www.volvocars.com.cn
 DOMAIN,www.volvotrucks.com.cn
 DOMAIN,www.yxssp.com
 DOMAIN,xtratime.qcomgeo2.com

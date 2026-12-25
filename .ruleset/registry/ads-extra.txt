@@ -1,5 +1,7 @@
 DOMAIN,ads.nicovideo.jp
 DOMAIN,apicdn.viglink.com
+DOMAIN,data.bilibili.com
+DOMAIN,dataflow.biliapi.com
 DOMAIN,mc.viglink.com
 DOMAIN,ns2.viglink.com
 DOMAIN,ns3.viglink.com

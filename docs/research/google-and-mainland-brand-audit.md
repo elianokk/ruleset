@@ -1,6 +1,6 @@
 # Google and mainland brand host audit
 
-**Checked:** 2026-12-19. **Scope:** current local worktree at C:/Users/靓仔刘刘/.codex/worktrees/ruleset-main/ruleset, including uncommitted canonical drafts. This describes the worktree, not remote or published subscriptions.
+**Checked:** 2026-12-19. **Scope:** current local worktree at ~/.codex/worktrees/ruleset-main/ruleset, including uncommitted canonical drafts. This describes the worktree, not remote or published subscriptions.
 
 ## Method and evidence boundary
 
@@ -179,4 +179,4 @@ The V2Fly Alibaba label and Alibaba bundle placement are list membership, not le
 - The exact subscription version and effective policy order loaded by the user's client; local text rules and compiler hashes do not establish device runtime behavior.
 - The broad global brand audit is incomplete: brand-coverage.json reports 1,211 upstream brand records, including 891 deferred, and 78 upstream company tags without a mapped brand. These need source, use, region, and overlap disposition.
 
-The local follow-up updates the overlap registry, Google host classification, generated client artifacts, AGENTS.md, and audit documents. PCDN source remains .ruleset/pcdn.txt (209 input rules). The preserved user allowlist is .ruleset/cache/agh-rules-cn/user_rules.yaml with SHA-256 a32a585cd35fb09f78952960c5df08b37fb5d038bf158624dd5f6430a9f151f. No GitHub push has occurred; verification status is listed in the chat.
+The local follow-up updates the overlap registry, Google host classification, generated client artifacts, AGENTS.md, and audit documents. PCDN source remains .ruleset/pcdn.txt (209 input rules). The preserved user allowlist is .ruleset/cache/agh-rules-cn/user_rules.yaml with SHA-256 a32a585cd35fb09f78952960c5df08b37fb5d038bf158624ddf5b6430a9f151f. No GitHub push has occurred; verification status is listed in the chat.

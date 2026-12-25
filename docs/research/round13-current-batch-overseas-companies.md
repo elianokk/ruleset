@@ -1,6 +1,6 @@
 # Round 13：海外品牌候选固定快照复核（当前批次）
 
-审计日期：2026-12-20。工作树：C:/Users/靓仔刘刘/.codex/worktrees/ruleset-main/ruleset。本报告仅新增研究文档；不改生产规则、registry 或生成产物。
+审计日期：2026-12-20。工作树：~/.codex/worktrees/ruleset-main/ruleset。本报告仅新增研究文档；不改生产规则、registry 或生成产物。
 
 ## 阶段结论
 
@@ -136,7 +136,7 @@ Snap 官方 Snap Pixel 文档确认 sc-static.net 的广告像素用途；它也
 ### alibabacloud — 13 条展开源记录
 
 | 固定源文件:行 | 原始记录 | 上游类型/属性 | 当前普通命中 | 过滤交集 / BA | 官方证据状态 | 建议处置 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | [alibabacloud:1](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/alibabacloud#L1) | alibabacloud.co.in @!cn | domain→后缀 / @!cn | — | — | S01 无该域名的逐域官方用途证据 | 国际品牌/细分候选；区域和端点用途未逐域确认，先 HOLD |
 | [alibabacloud:2](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/alibabacloud#L2) | alibabacloud.com @!cn | domain→后缀 / @!cn | Alibaba partial, Alibaba Cloud partial, Alibaba Cloud Intl partial, China partial, China-Native partial | — | S01 根域/产品页直接确认 | 国际品牌/细分候选；区域和端点用途未逐域确认，先 HOLD |
 | [alibabacloud:3](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/alibabacloud#L3) | alibabacloud.com.au @!cn | domain→后缀 / @!cn | Alibaba Cloud Intl partial | — | S01 无该域名的逐域官方用途证据 | 国际品牌/细分候选；区域和端点用途未逐域确认，先 HOLD |
@@ -154,7 +154,7 @@ Snap 官方 Snap Pixel 文档确认 sc-static.net 的广告像素用途；它也
 ### canva — 6 条展开源记录
 
 | 固定源文件:行 | 原始记录 | 上游类型/属性 | 当前普通命中 | 过滤交集 / BA | 官方证据状态 | 建议处置 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | [canva:2](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/canva#L2) | affinity.api.serifservices.com | domain→后缀 / — | — | — | S02 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
 | [canva:3](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/canva#L3) | affinity.studio | domain→后缀 / — | — | — | S02 根域/产品页直接确认 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
 | [canva:4](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/canva#L4) | affinity-beta.s3.amazonaws.com | domain→后缀 / — | AWS full, Amazon full | — | 共享 s3.amazonaws.com；租户归属未知（S02） | HOLD：共享云/CDN s3.amazonaws.com；单个 tenant 不证明品牌所有权 |
@@ -165,7 +165,7 @@ Snap 官方 Snap Pixel 文档确认 sc-static.net 的广告像素用途；它也
 ### gmo-internet — 157 条展开源记录
 
 | 固定源文件:行 | 原始记录 | 上游类型/属性 | 当前普通命中 | 过滤交集 / BA | 官方证据状态 | 建议处置 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | [globalsign:1](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/globalsign#L1) | alphassl.com @cn | domain→后缀 / @cn | — | — | S03 无该域名的逐域官方用途证据 | 中国地区直连候选；仍需官方逐域用途/地区依据，先 HOLD |
 | [globalsign:2](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/globalsign#L2) | easy-signing.com @cn | domain→后缀 / @cn | — | — | S03 无该域名的逐域官方用途证据 | 中国地区直连候选；仍需官方逐域用途/地区依据，先 HOLD |
 | [globalsign:3](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/globalsign#L3) | globalsign-media.com | domain→后缀 / — | Certificates full, Globalsign full | — | S03 无该域名的逐域官方用途证据 | 保留当前命中的窄范围；上游行不证明品牌用途，不向父域扩张 |
@@ -327,7 +327,7 @@ Snap 官方 Snap Pixel 文档确认 sc-static.net 的广告像素用途；它也
 ### mailru-group — 301 条展开源记录
 
 | 固定源文件:行 | 原始记录 | 上游类型/属性 | 当前普通命中 | 过滤交集 / BA | 官方证据状态 | 建议处置 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | [dzen:1](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/dzen#L1) | dzen.ru | domain→后缀 / — | Dzen full, Forums full | Ads {'Ads': 'partial'}, Privacy {'Privacy': 'partial'}；无 BA | — 根域/产品页直接确认 | BLOCK：当前普通订阅与 blocker 重叠；移出普通范围，保留 blocker |
 | [dzen:4](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/dzen#L4) | log.dzen.ru @ads @telemetry | domain→后缀 / @ads @telemetry | Dzen full, Forums full | Ads {'Ads': 'full'}, Privacy {'Privacy': 'full'}；无 BA | — 官方命名空间；用途未逐域确认 | BLOCK：当前普通订阅与 blocker 重叠；移出普通范围，保留 blocker |
 | [dzen:5](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/dzen#L5) | ms.dzen.ru @ads | domain→后缀 / @ads | Dzen full, Forums full | Ads {'Ads': 'full'}；无 BA | — 官方命名空间；用途未逐域确认 | BLOCK：当前普通订阅与 blocker 重叠；移出普通范围，保留 blocker |
@@ -633,7 +633,7 @@ Snap 官方 Snap Pixel 文档确认 sc-static.net 的广告像素用途；它也
 ### naver — 50 条展开源记录
 
 | 固定源文件:行 | 原始记录 | 上游类型/属性 | 当前普通命中 | 过滤交集 / BA | 官方证据状态 | 建议处置 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | [line:1](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/line#L1) | gcld-line.com | domain→后缀 / — | Communication full, LINE full, Social Intl full | — | S05 无该域名的逐域官方用途证据 | 保留当前命中的窄范围；上游行不证明品牌用途，不向父域扩张 |
 | [line:2](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/line#L2) | lin.ee | domain→后缀 / — | Communication full, LINE full, Social Intl full | — | S05 无该域名的逐域官方用途证据 | 保留当前命中的窄范围；上游行不证明品牌用途，不向父域扩张 |
 | [line:3](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/line#L3) | line-apps-beta.com | domain→后缀 / — | Communication full, LINE full, Social Intl full | — | S05 无该域名的逐域官方用途证据 | 保留当前命中的窄范围；上游行不证明品牌用途，不向父域扩张 |
@@ -688,7 +688,7 @@ Snap 官方 Snap Pixel 文档确认 sc-static.net 的广告像素用途；它也
 ### yandex — 157 条展开源记录
 
 | 固定源文件:行 | 原始记录 | 上游类型/属性 | 当前普通命中 | 过滤交集 / BA | 官方证据状态 | 建议处置 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | [kinopoisk:1](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/kinopoisk#L1) | kinopoisk.ru | domain→后缀 / — | Kinopoisk full, Media Intl full | — | S06 无该域名的逐域官方用途证据 | 保留当前命中的窄范围；上游行不证明品牌用途，不向父域扩张 |
 | [kinopoisk:2](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/kinopoisk#L2) | kinopoisk-ru.clstorage.net | domain→后缀 / — | Kinopoisk full, Media Intl full | — | S06 无该域名的逐域官方用途证据 | 保留当前命中的窄范围；上游行不证明品牌用途，不向父域扩张 |
 | [kinopoisk:3](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/kinopoisk#L3) | kp.yandex.net | domain→后缀 / — | Kinopoisk full, Media Intl full | — | S06 无该域名的逐域官方用途证据 | 保留当前命中的窄范围；上游行不证明品牌用途，不向父域扩张 |
@@ -850,7 +850,7 @@ Snap 官方 Snap Pixel 文档确认 sc-static.net 的广告像素用途；它也
 ### att — 135 条展开源记录
 
 | 固定源文件:行 | 原始记录 | 上游类型/属性 | 当前普通命中 | 过滤交集 / BA | 官方证据状态 | 建议处置 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | [att:4](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/att#L4) | accbusiness.com | domain→后缀 / — | — | — | S07 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
 | [att:5](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/att#L5) | atandt.com | domain→后缀 / — | — | — | S07 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
 | [att:6](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/att#L6) | att-bundles.com | domain→后缀 / — | — | — | S07 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
@@ -990,7 +990,7 @@ Snap 官方 Snap Pixel 文档确认 sc-static.net 的广告像素用途；它也
 ### pccw — 31 条展开源记录
 
 | 固定源文件:行 | 原始记录 | 上游类型/属性 | 当前普通命中 | 过滤交集 / BA | 官方证据状态 | 建议处置 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | [hkt:2](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/hkt#L2) | hkt | domain→后缀 / — | — | — | S08 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
 | [hkt:4](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/hkt#L4) | 1010.com.hk | domain→后缀 / — | — | — | S08 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
 | [hkt:5](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/hkt#L5) | esmarthealth.com | domain→后缀 / — | — | — | S08 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
@@ -1026,7 +1026,7 @@ Snap 官方 Snap Pixel 文档确认 sc-static.net 的广告像素用途；它也
 ### westerndigital — 23 条展开源记录
 
 | 固定源文件:行 | 原始记录 | 上游类型/属性 | 当前普通命中 | 过滤交集 / BA | 官方证据状态 | 建议处置 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | [westerndigital:1](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/westerndigital#L1) | g-technology.com | domain→后缀 / — | — | — | S09 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
 | [westerndigital:2](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/westerndigital#L2) | sandisk.ae | domain→后缀 / — | — | — | S09 无该域名的逐域官方用途证据 | WDC out-of-scope；SanDisk 独立核验/地区细则 |
 | [westerndigital:3](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/westerndigital#L3) | sandisk.it | domain→后缀 / — | — | — | S09 无该域名的逐域官方用途证据 | WDC out-of-scope；SanDisk 独立核验/地区细则 |
@@ -1054,7 +1054,7 @@ Snap 官方 Snap Pixel 文档确认 sc-static.net 的广告像素用途；它也
 ### verisign — 33 条展开源记录
 
 | 固定源文件:行 | 原始记录 | 上游类型/属性 | 当前普通命中 | 过滤交集 / BA | 官方证据状态 | 建议处置 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | [verisign:1](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/verisign#L1) | verisign.asia | domain→后缀 / — | — | — | S10 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
 | [verisign:2](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/verisign#L2) | verisign.biz | domain→后缀 / — | — | — | S10 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
 | [verisign:3](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/verisign#L3) | verisign.ch | domain→后缀 / — | — | — | S10 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
@@ -1092,7 +1092,7 @@ Snap 官方 Snap Pixel 文档确认 sc-static.net 的广告像素用途；它也
 ### verizon — 15 条展开源记录
 
 | 固定源文件:行 | 原始记录 | 上游类型/属性 | 当前普通命中 | 过滤交集 / BA | 官方证据状态 | 建议处置 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | [verizon:2](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/verizon#L2) | oath.cloud | domain→后缀 / — | — | — | S11 无该域名的逐域官方用途证据 | 当前 Verizon out-of-scope 候选；媒体资产已出售，逐域确认接手方 |
 | [verizon:3](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/verizon#L3) | oath.com | domain→后缀 / — | — | — | S11 无该域名的逐域官方用途证据 | 当前 Verizon out-of-scope 候选；媒体资产已出售，逐域确认接手方 |
 | [verizon:4](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/verizon#L4) | ouroath.com | domain→后缀 / — | — | — | S11 无该域名的逐域官方用途证据 | 当前 Verizon out-of-scope 候选；媒体资产已出售，逐域确认接手方 |
@@ -1112,7 +1112,7 @@ Snap 官方 Snap Pixel 文档确认 sc-static.net 的广告像素用途；它也
 ### uber — 3 条展开源记录
 
 | 固定源文件:行 | 原始记录 | 上游类型/属性 | 当前普通命中 | 过滤交集 / BA | 官方证据状态 | 建议处置 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | [uber:1](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/uber#L1) | uber-assets.com | domain→后缀 / — | — | — | S12 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
 | [uber:2](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/uber#L2) | uber.com | domain→后缀 / — | — | Ads {'Ads': 'partial'}, Privacy {'Privacy': 'partial'}；无 BA | S12 根域/产品页直接确认 | 拦截用途；只留 Ads/Privacy/PCDN 订阅 |
 | [uber:3](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/uber#L3) | ubereats.com | domain→后缀 / — | Uber Eats partial | — | S12 根域/产品页直接确认 | 保留当前命中的窄范围；上游行不证明品牌用途，不向父域扩张 |
@@ -1120,7 +1120,7 @@ Snap 官方 Snap Pixel 文档确认 sc-static.net 的广告像素用途；它也
 ### selectel — 24 条展开源记录
 
 | 固定源文件:行 | 原始记录 | 上游类型/属性 | 当前普通命中 | 过滤交集 / BA | 官方证据状态 | 建议处置 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | [selectel:1](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/selectel#L1) | chipcore.com | domain→后缀 / — | — | — | S13 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
 | [selectel:2](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/selectel#L2) | chipcore.ru | domain→后缀 / — | — | — | S13 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
 | [selectel:3](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/selectel#L3) | haicomdc.com | domain→后缀 / — | — | — | S13 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
@@ -1149,7 +1149,7 @@ Snap 官方 Snap Pixel 文档确认 sc-static.net 的广告像素用途；它也
 ### hpe — 16 条展开源记录
 
 | 固定源文件:行 | 原始记录 | 上游类型/属性 | 当前普通命中 | 过滤交集 / BA | 官方证据状态 | 建议处置 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | [hpe:2](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/hpe#L2) | greenlakeaas.com | domain→后缀 / — | — | — | S14 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
 | [hpe:3](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/hpe#L3) | greenlakehybridcloud.com | domain→后缀 / — | — | — | S14 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
 | [hpe:4](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/hpe#L4) | hewlett-packard.asia | domain→后缀 / — | — | — | S14 无该域名的逐域官方用途证据 | HOLD：无当前覆盖且无逐域官方用途证据；不自动新增 |
@@ -1170,7 +1170,7 @@ Snap 官方 Snap Pixel 文档确认 sc-static.net 的广告像素用途；它也
 ### snap — 9 条展开源记录
 
 | 固定源文件:行 | 原始记录 | 上游类型/属性 | 当前普通命中 | 过滤交集 / BA | 官方证据状态 | 建议处置 |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | [snap:1](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/snap#L1) | snapads.com @ads | domain→后缀 / @ads | Snapchat full, Social Intl full | Ads {'Ads': 'full'}；无 BA | S15 固定拦截属性 + 本地 blocker | BLOCK：当前普通订阅与 blocker 重叠；移出普通范围，保留 blocker |
 | [snap:3](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/snap#L3) | sc-cdn.net | domain→后缀 / — | Snapchat full, Social Intl full | — | S15 无该域名的逐域官方用途证据 | 保留当前命中的窄范围；上游行不证明品牌用途，不向父域扩张 |
 | [snap:4](https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/snap#L4) | sc-gw.com | domain→后缀 / — | Snapchat full, Social Intl full | — | S15 无该域名的逐域官方用途证据 | 保留当前命中的窄范围；上游行不证明品牌用途，不向父域扩张 |

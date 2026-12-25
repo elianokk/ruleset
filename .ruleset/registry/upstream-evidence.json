@@ -1308,5 +1308,21 @@
       "https://0x0.st/"
     ],
     "note": "0x0.st 官方服务入口与上游 0x0 标签的唯一域名一致；只确认服务身份，不扩展其他文件托管或用户内容域名。"
+  },
+  "mrbeast": {
+    "urls": [
+      "https://beastgames.com/",
+      "https://www.beastgames.com/",
+      "https://beastphilanthropy.org/",
+      "https://www.beastphilanthropy.org/",
+      "https://feastables.com/",
+      "https://lunchly.com/",
+      "https://mrbeast.store/",
+      "https://mrbeastburger.com/",
+      "https://www.mrbeastburger.com/",
+      "https://mrbeastjobs.com/",
+      "https://www.mrbeastjobs.com/"
+    ],
+    "note": "固定 V2Fly e94a158378ed 的 data/mrbeast 第 2 至 8 行仅按官网入口精确收录。MrBeast 订阅仅含 mrbeast.store，节目、公益、食品、餐饮和招聘按独立项目收录。只有 feastables.com、lunchly.com、mrbeast.store 同时进入 E-commerce。第 9 行 themostdangerousgames.com 暂缓，不收父后缀、其他子域或共享平台。"
   }
 }

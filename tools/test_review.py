@@ -59,6 +59,11 @@ class ReviewDecisionTests(unittest.TestCase):
         for rows in cases:
             with self.subTest(rows=rows),self.assertRaises(ValueError): self.read(rows)
 
+    def test_approval_needs_a_host_in_every_evidence_url(self):
+        for url in ('https://', 'http:///source', 'https://bad host/path'):
+            with self.subTest(url=url), self.assertRaisesRegex(ValueError, 'evidence'):
+                self.read([domain(evidence=['https://example.com', url])])
+
     def test_opposite_region_cannot_silently_reclassify_existing_source(self):
         facts={'AI Intl':[('suffix','service.example.com',{'source':'upstream'})]}
         before=copy.deepcopy(facts)
@@ -94,6 +99,7 @@ class ReviewDecisionTests(unittest.TestCase):
         output_rows.pop()
         with patch.object(review,'load',return_value=rows):
             report=review.decisions_report(output_rows)
+        self.assertEqual(report['publication_check'], 'failed')
         self.assertEqual(report['applied'][0]['publication_status'],'missing')
         self.assertEqual(report['applied'][0]['target_outputs'][-1],{'name':'AI Intl','present':False})
 
