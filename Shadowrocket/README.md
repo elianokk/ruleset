@@ -10,13 +10,13 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 432 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/AI%20Intl.list) | 2026/12/21 |
+| AI Intl | 434 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/AI%20Intl.list) | 2026/12/25 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Games%20Intl.list) | 2026/12/23 |
 | News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/News-Intl.list) | 2026/12/14 |
-| Media Intl | 1,011 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Media%20Intl.list) | 2026/12/23 |
-| Social Intl | 868 | 国际社交、即时通信与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Social%20Intl.list) | 2026/12/20 |
+| Media Intl | 1,012 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Media%20Intl.list) | 2026/12/25 |
+| Social Intl | 869 | 国际社交、即时通信与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Social%20Intl.list) | 2026/12/25 |
 | Payments Intl | 895 | 国际支付、收单、电子钱包与汇款服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Payments%20Intl.list) | 2026/12/25 |
-| Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Crypto.list) | 2026/12/14 |
+| Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Crypto.list) | 2026/12/25 |
 | Banks | 707 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Banks.list) | 2026/12/20 |
 
 AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 重叠时，排在前面的规则生效。
@@ -25,7 +25,7 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Google | 1,227 | Android、Blogspot、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Registry、Google Scholar、Google Search、Google Trust Services、Kaggle、Open Source Insights、Polymer、V8、YouTube、YouTube Music | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google.list) | 2026/12/25 |
+| Google | 1,228 | Android、Blogspot、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Registry、Google Scholar、Google Search、Google Trust Services、Kaggle、Open Source Insights、Polymer、V8、YouTube、YouTube Music | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google.list) | 2026/12/25 |
 | Apple | 1,467 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、Game Center、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Apple.list) | 2026/12/19 |
 | Amazon | 243 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch、Whole Foods Market | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Amazon.list) | 2026/12/20 |
 | Microsoft | 834 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Push Notifications、Windows Update CN、Xbox | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Microsoft.list) | 2026/12/20 |
@@ -113,7 +113,7 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 | IP Check | 1,650 | 公网 IP、地理位置与 IPv6 检测 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/IP%20Check.list) | 2026/12/20 |
 | Remote Control | 7 | 远程桌面、协助与设备控制 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Remote%20Control.list) | 2026/12/13 |
 | Browsers | 37 | 浏览器与浏览器项目服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Browsers.list) | 2026/12/13 |
-| Forums | 114 | 论坛、问答与社区讨论 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Forums.list) | 2026/12/23 |
+| Forums | 115 | 论坛、问答与社区讨论 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Forums.list) | 2026/12/25 |
 | Game Downloads | 467 | 游戏安装包、补丁及客户端更新 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Game%20Downloads.list) | 2026/12/13 |
 | Android Downloads | 12 | Android 应用商店与安装包下载 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Android%20Downloads.list) | 2026/12/23 |
 | Web Archive | 18 | 网页存档与历史快照 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Web%20Archive.list) | 2026/12/20 |
@@ -136,8 +136,8 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 54,111 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/China.list) | 2026/12/25 |
-| China-Native | 53,629 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/China-Native.list) | 2026/12/25 |
+| China | 54,085 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/China.list) | 2026/12/25 |
+| China-Native | 53,603 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/China-Native.list) | 2026/12/25 |
 | Foreign Direct | 484 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Foreign%20Direct.list) | 2026/12/25 |
 
 ## 可选网络分流
@@ -401,7 +401,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Bilibili | 52 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bilibili.list) | 2026/12/23 |
 | Bilibili Intl | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bilibili%20Intl.list) | 2026/12/11 |
 | Billie | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Billie.list) | 2026/12/13 |
-| Binance | 46 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Binance.list) | 2026/12/13 |
+| Binance | 47 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Binance.list) | 2026/12/25 |
 | Bing | 32 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bing.list) | 2026/12/13 |
 | Bing CN | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bing%20CN.list) | 2026/12/13 |
 | Birdeye | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Birdeye.list) | 2026/12/13 |
@@ -873,7 +873,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Goldman Sachs US | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Goldman%20Sachs%20US.list) | 2026/12/14 |
 | Goodreads | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Goodreads.list) | 2026/12/11 |
 | Google Account | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google%20Account.list) | 2026/12/19 |
-| Google AI | 146 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google%20AI.list) | 2026/12/20 |
+| Google AI | 148 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google%20AI.list) | 2026/12/25 |
 | Google CN | 21 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google%20CN.list) | 2026/12/13 |
 | Google Docs | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google%20Docs.list) | 2026/12/13 |
 | Google Drive | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Google%20Drive.list) | 2026/12/13 |
@@ -1509,7 +1509,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Readthedocs | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Readthedocs.list) | 2026/12/13 |
 | Reagroup | 32 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Reagroup.list) | 2026/12/11 |
 | Realclear | 17 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Realclear.list) | 2026/12/11 |
-| Reddit | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Reddit.list) | 2026/12/11 |
+| Reddit | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Reddit.list) | 2026/12/25 |
 | Redhat | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Redhat.list) | 2026/12/13 |
 | Redis | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Redis.list) | 2026/12/13 |
 | Rednote Intl | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Rednote%20Intl.list) | 2026/12/11 |

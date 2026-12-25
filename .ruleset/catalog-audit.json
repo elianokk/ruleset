@@ -8521,6 +8521,13 @@
         },
         {
           "kind": "suffix",
+          "value": "delta-dubbing.online",
+          "evidence": [
+            "category-entertainment-ru:17"
+          ]
+        },
+        {
+          "kind": "suffix",
           "value": "edgedatg.com",
           "evidence": [
             "abc:6"
@@ -8558,21 +8565,21 @@
           "kind": "suffix",
           "value": "ivi.ru",
           "evidence": [
-            "category-entertainment-ru:17"
+            "category-entertainment-ru:18"
           ]
         },
         {
           "kind": "suffix",
           "value": "ivi.tv",
           "evidence": [
-            "category-entertainment-ru:18"
+            "category-entertainment-ru:19"
           ]
         },
         {
           "kind": "suffix",
           "value": "ivicdn.tv",
           "evidence": [
-            "category-entertainment-ru:19"
+            "category-entertainment-ru:20"
           ]
         },
         {
@@ -8712,14 +8719,14 @@
           "kind": "suffix",
           "value": "premier.one",
           "evidence": [
-            "category-entertainment-ru:20"
+            "category-entertainment-ru:21"
           ]
         },
         {
           "kind": "suffix",
           "value": "promodj.com",
           "evidence": [
-            "category-entertainment-ru:27"
+            "category-entertainment-ru:28"
           ]
         },
         {
@@ -8747,14 +8754,14 @@
           "kind": "suffix",
           "value": "smotreshka.tv",
           "evidence": [
-            "category-entertainment-ru:21"
+            "category-entertainment-ru:22"
           ]
         },
         {
           "kind": "suffix",
           "value": "start.ru",
           "evidence": [
-            "category-entertainment-ru:22"
+            "category-entertainment-ru:23"
           ]
         },
         {
@@ -8775,21 +8782,21 @@
           "kind": "suffix",
           "value": "tvigle.ru",
           "evidence": [
-            "category-entertainment-ru:23"
+            "category-entertainment-ru:24"
           ]
         },
         {
           "kind": "suffix",
           "value": "viju.ru",
           "evidence": [
-            "category-entertainment-ru:24"
+            "category-entertainment-ru:25"
           ]
         },
         {
           "kind": "suffix",
           "value": "volna.top",
           "evidence": [
-            "category-entertainment-ru:28"
+            "category-entertainment-ru:29"
           ]
         },
         {

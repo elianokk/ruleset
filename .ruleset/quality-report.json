@@ -3,21 +3,21 @@
   "clients": 8,
   "brands": 65,
   "products": 148,
-  "v2fly": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
-  "loyalsoldier": "202612222203",
+  "v2fly": "b5a7d40b2d852bd5021a053bd6149c6c6a0db18c",
+  "loyalsoldier": "202612250103",
   "provenance": {
-    "github_run_id": null,
-    "github_run_attempt": null,
-    "source_sha256": "b5a935b4da79f8457e4da2c2675c1643c05a9b159c6fb5d896ee0963aa869594",
-    "v2fly_commit": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
-    "loyalsoldier_tag": "202612222203",
-    "geosite_sha256": "6de2e208199d93ecec3dd6d28a81ae78be4649c3b31605ae70e40ed3d6b47184",
-    "build_inventory_sha256": "7e9f946eeb072a09c5fc865a7c89c448d4c9e43d23893d46569961fd0279c79f",
-    "client_artifacts_sha256": "20c0b47da8ed23cc727301ad4432ba3c51297aabda9c5a2b24971b2fb6bf1f61",
-    "build_base_sha": "a6bbc8039de8270b640d231883d0483847617ba8",
+    "github_run_id": "51734821019",
+    "github_run_attempt": "1",
+    "source_sha256": "91f4d4a931984a736bbad88034ebff78ad8ff6e8cde83a4e69a494c67bdc32de",
+    "v2fly_commit": "b5a7d40b2d852bd5021a053bd6149c6c6a0db18c",
+    "loyalsoldier_tag": "202612250103",
+    "geosite_sha256": "900a15a65b2ad76ca394c39cae624cfe7d53e9fb81e2f5d7b7259d61fd565a2a",
+    "build_inventory_sha256": "d3b0809742c2995ad22cc074526e3745181432dd748ed47020272274a71e6be1",
+    "client_artifacts_sha256": "131a1151f82905024975365e7765eef2ef49a518832efd86ed335c0e4fe9e98d",
+    "build_base_sha": "c017bd3642ab7d1427e0290c18510c26124e672d",
     "compiler_sha256": {
-      "mihomo": "3252ed9449c0e904fd07452b18366b90da77e14a5696e567de11d7839d6cf4b6",
-      "sing-box": "3d017d140f8036abbadb1d66da82511a79db26312e46b2df03f19ec89f5cec1f"
+      "mihomo": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
+      "sing-box": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886"
     }
   },
   "risk_gate": {
@@ -28,8 +28,8 @@
     "status": "passed"
   },
   "lifecycle": {
-    "date": "2026-12-23",
-    "temporary_records": 49683,
+    "date": "2026-12-25",
+    "temporary_records": 49688,
     "dead_records": 0,
     "backlog": 0
   },
@@ -3308,7 +3308,7 @@
     "BMW": 0,
     "Volvo": 0,
     "Bridgestone": 0,
-    "Vercel": 5,
+    "Vercel": 7,
     "Zendesk": 0
   },
   "brand_review": {
@@ -3318,7 +3318,7 @@
     "covered": 1,
     "excluded": 12,
     "deferred": 891,
-    "new": 5,
+    "new": 7,
     "changed": 0,
     "removed": 0,
     "exact_hosts": 323
@@ -10903,13 +10903,10 @@
     ]
   },
   "national": {
-    "ipv4_count": 4134,
+    "ipv4_count": 4111,
     "ipv6_count": 1293,
-    "commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7",
+    "commit": "59a496cc9dccc27246a0642106218d0defd6a7fe",
     "reviewed_gaps": [
-      "43.241.168.0/22",
-      "43.241.172.0/22",
-      "43.241.176.0/22",
       "103.60.32.0/22",
       "103.118.173.0/24"
     ]
@@ -10962,11 +10959,11 @@
         4
       ],
       "China": [
-        4192,
+        4166,
         1308
       ],
       "China-Native": [
-        4186,
+        4160,
         1308
       ],
       "Cisco": [
@@ -11331,7 +11328,7 @@
       {
         "left": "China",
         "right": "China-Native",
-        "ipv4": 4139,
+        "ipv4": 4115,
         "ipv6": 1293,
         "example": "1.1.8.0/24",
         "scope": "region",
@@ -32450,6 +32447,7 @@
       "MOTOROLA": 9,
       "AUXGROUP": 7,
       "GLOBALSIGN": 5,
+      "VERCEL": 5,
       "YAHOO": 5,
       "BYTEDANCE": 4,
       "JD": 4,
@@ -32465,7 +32463,6 @@
       "FARFETCH": 3,
       "PLEX": 3,
       "QWANT": 3,
-      "VERCEL": 3,
       "WIKIMEDIA": 3,
       "COLLABORA": 2,
       "DIGICERT": 2,
@@ -32525,7 +32522,7 @@
       "none": 298,
       "full": 159,
       "narrower": 22,
-      "partial": 107,
+      "partial": 108,
       "policy_only": 12
     },
     "groups": {
@@ -32643,9 +32640,9 @@
       },
       "ALPHABET": {
         "status": "partial",
-        "covered": 962,
-        "total": 980,
-        "routed": 890,
+        "covered": 963,
+        "total": 981,
+        "routed": 891,
         "blocker_only": 66
       },
       "AMAZONTRUST": {
@@ -33049,9 +33046,9 @@
       },
       "CATEGORY-AI-CHAT-!CN": {
         "status": "partial",
-        "covered": 250,
-        "total": 251,
-        "routed": 247,
+        "covered": 253,
+        "total": 254,
+        "routed": 250,
         "blocker_only": 3
       },
       "CATEGORY-AI-CN": {
@@ -33203,9 +33200,9 @@
       },
       "CATEGORY-COMPANIES": {
         "status": "partial",
-        "covered": 6931,
-        "total": 8251,
-        "routed": 6721,
+        "covered": 6932,
+        "total": 8252,
+        "routed": 6722,
         "blocker_only": 203
       },
       "CATEGORY-CONSENT-MANAGEMENT": {
@@ -33224,9 +33221,9 @@
       },
       "CATEGORY-CRYPTOCURRENCY": {
         "status": "partial",
-        "covered": 246,
-        "total": 247,
-        "routed": 241,
+        "covered": 247,
+        "total": 248,
+        "routed": 242,
         "blocker_only": 5
       },
       "CATEGORY-DDNS": {
@@ -33239,7 +33236,7 @@
       "CATEGORY-DEV": {
         "status": "partial",
         "covered": 702,
-        "total": 734,
+        "total": 736,
         "routed": 700,
         "blocker_only": 2
       },
@@ -33329,9 +33326,9 @@
       },
       "CATEGORY-ENTERTAINMENT": {
         "status": "partial",
-        "covered": 2169,
-        "total": 2192,
-        "routed": 2163,
+        "covered": 2170,
+        "total": 2193,
+        "routed": 2164,
         "blocker_only": 6
       },
       "CATEGORY-ENTERTAINMENT-CN": {
@@ -33343,9 +33340,9 @@
       },
       "CATEGORY-ENTERTAINMENT-RU": {
         "status": "full",
-        "covered": 36,
-        "total": 36,
-        "routed": 36,
+        "covered": 37,
+        "total": 37,
+        "routed": 37,
         "blocker_only": 0
       },
       "CATEGORY-FINANCE": {
@@ -33371,9 +33368,9 @@
       },
       "CATEGORY-FORUMS": {
         "status": "full",
-        "covered": 114,
-        "total": 114,
-        "routed": 114,
+        "covered": 115,
+        "total": 115,
+        "routed": 115,
         "blocker_only": 0
       },
       "CATEGORY-FORUMS-IR": {
@@ -33666,7 +33663,7 @@
       "CATEGORY-PUBLIC-TRACKER": {
         "status": "partial",
         "covered": 14,
-        "total": 262,
+        "total": 269,
         "routed": 14,
         "blocker_only": 0
       },
@@ -33686,9 +33683,9 @@
       },
       "CATEGORY-RU": {
         "status": "partial",
-        "covered": 626,
-        "total": 1178,
-        "routed": 491,
+        "covered": 627,
+        "total": 1179,
+        "routed": 492,
         "blocker_only": 135
       },
       "CATEGORY-SCHOLAR-!CN": {
@@ -33904,7 +33901,7 @@
       "CHINA-LIST": {
         "status": "partial",
         "covered": 13091,
-        "total": 107654,
+        "total": 107592,
         "routed": 12983,
         "blocker_only": 108
       },
@@ -34400,16 +34397,16 @@
       },
       "GOOGLE-DEEPMIND": {
         "status": "full",
-        "covered": 58,
-        "total": 58,
-        "routed": 58,
+        "covered": 61,
+        "total": 61,
+        "routed": 61,
         "blocker_only": 0
       },
       "GOOGLE-GEMINI": {
         "status": "full",
-        "covered": 58,
-        "total": 58,
-        "routed": 58,
+        "covered": 61,
+        "total": 61,
+        "routed": 61,
         "blocker_only": 0
       },
       "GOOGLE-REGISTRY-TLD": {
@@ -34432,6 +34429,13 @@
         "total": 12,
         "routed": 0,
         "blocker_only": 0
+      },
+      "GREATFIRE-ANALYZER": {
+        "status": "partial",
+        "covered": 2868,
+        "total": 37951,
+        "routed": 2845,
+        "blocker_only": 21
       },
       "GROUP-IB": {
         "status": "none",
@@ -36718,7 +36722,7 @@
     },
     "gap_counts": {
       "narrower": 419,
-      "open": 239,
+      "open": 241,
       "blocked": 220,
       "regional": 191,
       "limited_elsewhere": 73,
@@ -40173,8 +40177,10 @@
         ],
         "open": [
           "suffix:v0.com",
+          "suffix:vercel-analytics.com",
           "suffix:vercel-insights.com",
-          "suffix:vercel-storage.com"
+          "suffix:vercel-storage.com",
+          "suffix:vercel.link"
         ]
       },
       "VIMEO": {
@@ -41055,8 +41061,8 @@
       },
       "BINANCE": {
         "status": "partial",
-        "covered": 43,
-        "total": 45
+        "covered": 44,
+        "total": 46
       },
       "BING": {
         "status": "partial",
@@ -42325,8 +42331,8 @@
       },
       "GOOGLE": {
         "status": "partial",
-        "covered": 890,
-        "total": 970
+        "covered": 891,
+        "total": 971
       },
       "GOOGLE-CN": {
         "status": "partial",
@@ -43995,8 +44001,8 @@
       },
       "REDDIT": {
         "status": "full",
-        "covered": 12,
-        "total": 12
+        "covered": 13,
+        "total": 13
       },
       "REDHAT": {
         "status": "full",
@@ -44861,7 +44867,7 @@
       "VERCEL": {
         "status": "partial",
         "covered": 2,
-        "total": 32
+        "total": 34
       },
       "VERISIGN-PKI": {
         "status": "full",
@@ -45384,12 +45390,12 @@
       "narrower": 39,
       "partial": 173
     },
-    "blocker_only": 1675,
+    "blocker_only": 1696,
     "review": {
-      "groups_total": 1570,
-      "groups_enumerated": 1570,
+      "groups_total": 1571,
+      "groups_enumerated": 1571,
       "groups_reviewed": 521,
-      "groups_with_disposition": 1570,
+      "groups_with_disposition": 1571,
       "decisions": {
         "audited-hold": 198,
         "covered-by-local-group": 970,
@@ -45398,22 +45404,24 @@
         "published-detail": 75,
         "published-optional-route": 1,
         "published-region-selector": 16,
-        "reviewed-out-of-scope": 33
+        "reviewed-out-of-scope": 33,
+        "source-trace-required": 1
       },
       "official_evidence_not_recorded_for_holds": 0,
       "review_status_counts": {
         "complete": 521,
-        "incomplete": 1049
+        "incomplete": 1050
       },
       "evidence_status_counts": {
         "not-required-for-scope": 304,
-        "not-yet-recorded": 1031,
+        "not-yet-recorded": 1032,
         "present-in-reviewed-evidence": 235
       },
       "audit_status_counts": {
         "audited": 317,
         "audited-hold": 204,
-        "review-check-pending": 1049
+        "review-check-pending": 1049,
+        "source-trace-pending": 1
       },
       "review_checks_required": [
         "upstream_version_pinned",
@@ -45425,16 +45433,16 @@
         "official_use_evidence_recorded",
         "publication_disposition_recorded"
       ],
-      "publication_holds": 204
+      "publication_holds": 205
     },
     "review_registry": ".ruleset/registry/upstream-group-review.json"
   },
   "blocking_review": {
     "policy": "category-ads-all is a discovery/category source; company roots are not blocked without an @ads fact or reviewed exact host",
     "ads_all": {
-      "upstream_records": 217932,
+      "upstream_records": 218347,
       "covered_by_ads": 452,
-      "not_in_ads": 217480,
+      "not_in_ads": 217895,
       "missing_preview": [
         {
           "kind": "domain",

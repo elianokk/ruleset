@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/25
-# Rule Count: 1227
+# Rule Count: 1228
 
 DOMAIN,accounts.google.com
 DOMAIN,accounts.youtube.com
@@ -45,6 +45,7 @@ DOMAIN-SUFFIX,265.com
 DOMAIN-SUFFIX,466453.com
 DOMAIN-SUFFIX,actifio.com
 DOMAIN-SUFFIX,adgoogle.net
+DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,android
 DOMAIN-SUFFIX,android.com

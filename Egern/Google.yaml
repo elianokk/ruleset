@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/25
-# Rule Count: 1227
+# Rule Count: 1228
 
 domain_set:
   - accounts.google.com
@@ -48,6 +48,7 @@ domain_suffix_set:
   - 466453.com
   - actifio.com
   - adgoogle.net
+  - ai.dev
   - ai.studio
   - android
   - android.com

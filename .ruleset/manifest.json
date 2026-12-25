@@ -569,8 +569,8 @@
       "AI Intl"
     ],
     "exact": 213,
-    "suffix": 211,
-    "domain_rules": 424,
+    "suffix": 213,
+    "domain_rules": 426,
     "path": "canonical/AI Intl.canonical.txt",
     "status": "generated"
   },
@@ -2698,8 +2698,8 @@
       "Crypto"
     ],
     "exact": 2,
-    "suffix": 46,
-    "domain_rules": 48,
+    "suffix": 47,
+    "domain_rules": 49,
     "path": "canonical/Binance.canonical.txt",
     "status": "generated"
   },
@@ -5815,8 +5815,8 @@
       "Crypto"
     ],
     "exact": 37,
-    "suffix": 282,
-    "domain_rules": 319,
+    "suffix": 283,
+    "domain_rules": 320,
     "path": "canonical/Crypto.canonical.txt",
     "status": "generated"
   },
@@ -7923,8 +7923,8 @@
       "Forums"
     ],
     "exact": 4,
-    "suffix": 110,
-    "domain_rules": 114,
+    "suffix": 111,
+    "domain_rules": 115,
     "path": "canonical/Forums.canonical.txt",
     "status": "generated"
   },
@@ -8552,8 +8552,8 @@
       "Brand Bundles"
     ],
     "exact": 40,
-    "suffix": 788,
-    "domain_rules": 828,
+    "suffix": 789,
+    "domain_rules": 829,
     "path": "canonical/Google.canonical.txt",
     "status": "generated",
     "preserve_exact": [
@@ -8768,8 +8768,8 @@
       "Brand Services"
     ],
     "exact": 110,
-    "suffix": 36,
-    "domain_rules": 146,
+    "suffix": 38,
+    "domain_rules": 148,
     "path": "canonical/Google AI.canonical.txt",
     "status": "generated"
   },
@@ -12227,8 +12227,8 @@
       "Media Intl"
     ],
     "exact": 135,
-    "suffix": 882,
-    "domain_rules": 1017,
+    "suffix": 883,
+    "domain_rules": 1018,
     "path": "canonical/Media Intl.canonical.txt",
     "status": "generated"
   },
@@ -15173,8 +15173,8 @@
       "Social Intl"
     ],
     "exact": 0,
-    "suffix": 12,
-    "domain_rules": 12,
+    "suffix": 13,
+    "domain_rules": 13,
     "path": "canonical/Reddit.canonical.txt",
     "status": "generated"
   },
@@ -16454,8 +16454,8 @@
       "Social Intl"
     ],
     "exact": 15,
-    "suffix": 842,
-    "domain_rules": 857,
+    "suffix": 843,
+    "domain_rules": 858,
     "path": "canonical/Social Intl.canonical.txt",
     "status": "generated"
   },

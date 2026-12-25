@@ -10,60 +10,6 @@
   "traceable": true,
   "independent_confirmation": false,
   "providers": {
-    "OpenAI": {
-      "output_name": "OpenAI",
-      "upstream_records": 55,
-      "domain_records": 31,
-      "ip_records": 23,
-      "other_records": 1,
-      "other_rules": [
-        {
-          "payload_index": 32,
-          "raw": "DOMAIN-KEYWORD,chatgpt-async-webps-prod",
-          "kind": "DOMAIN-KEYWORD",
-          "value": "chatgpt-async-webps-prod",
-          "options": [],
-          "supported": true
-        }
-      ],
-      "missing_domain_records": 3,
-      "approved_domain_records": 0,
-      "candidate_domain_records": 3,
-      "deferred_domain_records": 0,
-      "rejected_domain_records": 0,
-      "missing_domains": [
-        {
-          "payload_index": 4,
-          "raw": "DOMAIN,client-api.arkoselabs.com",
-          "kind": "DOMAIN",
-          "value": "client-api.arkoselabs.com",
-          "options": [],
-          "supported": true,
-          "status": "candidate",
-          "output_name": "OpenAI"
-        },
-        {
-          "payload_index": 18,
-          "raw": "DOMAIN,rum.browser-intake-datadoghq.com",
-          "kind": "DOMAIN",
-          "value": "rum.browser-intake-datadoghq.com",
-          "options": [],
-          "supported": true,
-          "status": "candidate",
-          "output_name": "OpenAI"
-        },
-        {
-          "payload_index": 19,
-          "raw": "DOMAIN,static.cloudflareinsights.com",
-          "kind": "DOMAIN",
-          "value": "static.cloudflareinsights.com",
-          "options": [],
-          "supported": true,
-          "status": "candidate",
-          "output_name": "OpenAI"
-        }
-      ]
-    },
     "Anthropic": {
       "output_name": "Anthropic",
       "upstream_records": 30,
@@ -160,6 +106,60 @@
           "supported": true,
           "status": "candidate",
           "output_name": "Google AI"
+        }
+      ]
+    },
+    "OpenAI": {
+      "output_name": "OpenAI",
+      "upstream_records": 55,
+      "domain_records": 31,
+      "ip_records": 23,
+      "other_records": 1,
+      "other_rules": [
+        {
+          "payload_index": 32,
+          "raw": "DOMAIN-KEYWORD,chatgpt-async-webps-prod",
+          "kind": "DOMAIN-KEYWORD",
+          "value": "chatgpt-async-webps-prod",
+          "options": [],
+          "supported": true
+        }
+      ],
+      "missing_domain_records": 3,
+      "approved_domain_records": 0,
+      "candidate_domain_records": 3,
+      "deferred_domain_records": 0,
+      "rejected_domain_records": 0,
+      "missing_domains": [
+        {
+          "payload_index": 4,
+          "raw": "DOMAIN,client-api.arkoselabs.com",
+          "kind": "DOMAIN",
+          "value": "client-api.arkoselabs.com",
+          "options": [],
+          "supported": true,
+          "status": "candidate",
+          "output_name": "OpenAI"
+        },
+        {
+          "payload_index": 18,
+          "raw": "DOMAIN,rum.browser-intake-datadoghq.com",
+          "kind": "DOMAIN",
+          "value": "rum.browser-intake-datadoghq.com",
+          "options": [],
+          "supported": true,
+          "status": "candidate",
+          "output_name": "OpenAI"
+        },
+        {
+          "payload_index": 19,
+          "raw": "DOMAIN,static.cloudflareinsights.com",
+          "kind": "DOMAIN",
+          "value": "static.cloudflareinsights.com",
+          "options": [],
+          "supported": true,
+          "status": "candidate",
+          "output_name": "OpenAI"
         }
       ]
     }

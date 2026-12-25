@@ -1,13 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
-# Rule Count: 432
+# Updated: 2026/12/25
+# Rule Count: 434
 
 domain_set:
   - africa-south1-aiplatform.googleapis.com
   - ai.byteplus.com
   - ai.google
-  - ai.google.dev
   - aicode.clients.google.com
   - aicode.clients6.google.com
   - aiplatform.eu.rep.googleapis.com
@@ -18,6 +17,7 @@ domain_set:
   - alkalicore-pa.clients6.google.com
   - alkalimakersuite-pa.clients.google.com
   - alkalimakersuite-pa.clients6.google.com
+  - alkalimakersuiteapplets.pa.clients.google.com
   - alkalimakersuiteapplets.pa.clients6.google.com
   - anthropic-com.ghost.io
   - anthropic.auth0.com
@@ -220,6 +220,8 @@ domain_set:
 
 domain_suffix_set:
   - agentclientprotocol.com
+  - ai.dev
+  - ai.google.dev
   - ai.meta.com
   - ai.studio
   - aicode.googleapis.com

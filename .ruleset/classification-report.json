@@ -1580,7 +1580,7 @@
       ]
     ]
   },
-  "raw_records": 41614,
+  "raw_records": 41629,
   "parse_errors": [],
   "category_files_scanned": [
     "category-acg",
@@ -2735,8 +2735,8 @@
       "requested_name": "Google AI",
       "output_name": "Google AI",
       "status": "generated",
-      "upstream_records": 58,
-      "portable_rules": 58,
+      "upstream_records": 61,
+      "portable_rules": 61,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -4876,8 +4876,8 @@
       "requested_name": "Reddit",
       "output_name": "Reddit",
       "status": "generated",
-      "upstream_records": 12,
-      "portable_rules": 12,
+      "upstream_records": 13,
+      "portable_rules": 13,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -5376,8 +5376,8 @@
       "requested_name": "Binance",
       "output_name": "Binance",
       "status": "generated",
-      "upstream_records": 45,
-      "portable_rules": 45,
+      "upstream_records": 46,
+      "portable_rules": 46,
       "unsupported_records": 0,
       "unsupported_preview": []
     },
@@ -11476,8 +11476,8 @@
       "requested_name": "reddit",
       "output_name": "Reddit",
       "status": "generated",
-      "upstream_records": 12,
-      "portable_rules": 12,
+      "upstream_records": 13,
+      "portable_rules": 13,
       "unsupported_records": 0,
       "unsupported_preview": [],
       "discovery": "source-category member"
@@ -14523,7 +14523,7 @@
       "source_files": [
         "category-ai-!cn"
       ],
-      "source_records": 251,
+      "source_records": 254,
       "inline_rules": 73,
       "named_service_files": 23
     },
@@ -14548,8 +14548,8 @@
         "category-entertainment",
         "category-entertainment-ru"
       ],
-      "source_records": 2106,
-      "inline_rules": 140,
+      "source_records": 2107,
+      "inline_rules": 141,
       "named_service_files": 154
     },
     "Social Intl": {
@@ -14564,7 +14564,7 @@
       "source_files": [
         "category-cryptocurrency"
       ],
-      "source_records": 246,
+      "source_records": 247,
       "inline_rules": 97,
       "named_service_files": 25
     },
@@ -14583,7 +14583,7 @@
       "source_files": [
         "category-dev"
       ],
-      "source_records": 703,
+      "source_records": 705,
       "inline_rules": 171,
       "named_service_files": 81
     },
@@ -14663,8 +14663,8 @@
       "source_files": [
         "category-forums"
       ],
-      "source_records": 112,
-      "inline_rules": 41,
+      "source_records": 113,
+      "inline_rules": 42,
       "named_service_files": 24
     },
     "Game Downloads": {
@@ -21178,7 +21178,7 @@
     {
       "name": "Google",
       "source_tag": "google",
-      "source_records": 1051,
+      "source_records": 1054,
       "product_rules": [
         "Android",
         "Blogspot",

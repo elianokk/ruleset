@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 315
+# Updated: 2026/12/25
+# Rule Count: 316
 
 domain_set:
   - alchemyapi.io
@@ -69,6 +69,7 @@ domain_suffix_set:
   - binance.vision
   - binanceapi.com
   - binancecnt.com
+  - binancefuture.com
   - binanceru.net
   - binancezh.be
   - binancezh.biz

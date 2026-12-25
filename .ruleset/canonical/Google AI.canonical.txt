@@ -1,6 +1,5 @@
 DOMAIN,africa-south1-aiplatform.googleapis.com
 DOMAIN,ai.google
-DOMAIN,ai.google.dev
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
 DOMAIN,aiplatform.eu.rep.googleapis.com
@@ -11,6 +10,7 @@ DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
 DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity.googleapis.com
@@ -108,6 +108,8 @@ DOMAIN,www.googletagmanager.com
 DOMAIN,www.gstatic.com
 DOMAIN,www.youtube.com
 DOMAIN,yt3.ggpht.com
+DOMAIN-SUFFIX,ai.dev
+DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aicode.googleapis.com
 DOMAIN-SUFFIX,aida.googleapis.com

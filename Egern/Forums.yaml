@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 114
+# Updated: 2026/12/25
+# Rule Count: 115
 
 domain_set:
   - 4pda.to
@@ -100,6 +100,7 @@ domain_suffix_set:
   - redditspace.com
   - redditstatic.com
   - redditstatus.com
+  - reddituploads.com
   - rutracker.cc
   - rutracker.cr
   - rutracker.me

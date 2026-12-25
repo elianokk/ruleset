@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 868
+# Updated: 2026/12/25
+# Rule Count: 869
 
 host,discord-attachments-uploads-prd.storage.googleapis.com,proxy
 host,e122475.dscg.akamaiedge.net,proxy
@@ -680,6 +680,7 @@ host-suffix,redditmedia.com,proxy
 host-suffix,redditspace.com,proxy
 host-suffix,redditstatic.com,proxy
 host-suffix,redditstatus.com,proxy
+host-suffix,reddituploads.com,proxy
 host-suffix,redkix.com,proxy
 host-suffix,rednote.com,proxy
 host-suffix,rednote.com.my,proxy

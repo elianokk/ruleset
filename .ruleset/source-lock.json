@@ -1,8 +1,8 @@
 {
   "primary": {
     "repository": "v2fly/domain-list-community",
-    "commit": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
-    "archive_sha256": "94c6cb23a7e02a3c5fbefc076d4175afcdc67f5ac97c060caea74b33cece898c",
+    "commit": "b5a7d40b2d852bd5021a053bd6149c6c6a0db18c",
+    "archive_sha256": "45a0183354140b74f21aaa91f052d22e396199e8911bf47d2647cb2f07b78021",
     "role": "classification-and-discovery",
     "lineage_group": "v2fly_family",
     "traceable": true
@@ -10,8 +10,8 @@
   "discovery_sources": {
     "v2fly": {
       "mode": "fresh",
-      "commit": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
-      "changed": false
+      "commit": "b5a7d40b2d852bd5021a053bd6149c6c6a0db18c",
+      "changed": true
     },
     "agh": {
       "mode": "cached",
@@ -354,60 +354,6 @@
       "traceable": true,
       "independent_confirmation": false,
       "providers": {
-        "OpenAI": {
-          "output_name": "OpenAI",
-          "upstream_records": 55,
-          "domain_records": 31,
-          "ip_records": 23,
-          "other_records": 1,
-          "other_rules": [
-            {
-              "payload_index": 32,
-              "raw": "DOMAIN-KEYWORD,chatgpt-async-webps-prod",
-              "kind": "DOMAIN-KEYWORD",
-              "value": "chatgpt-async-webps-prod",
-              "options": [],
-              "supported": true
-            }
-          ],
-          "missing_domain_records": 3,
-          "approved_domain_records": 0,
-          "candidate_domain_records": 3,
-          "deferred_domain_records": 0,
-          "rejected_domain_records": 0,
-          "missing_domains": [
-            {
-              "payload_index": 4,
-              "raw": "DOMAIN,client-api.arkoselabs.com",
-              "kind": "DOMAIN",
-              "value": "client-api.arkoselabs.com",
-              "options": [],
-              "supported": true,
-              "status": "candidate",
-              "output_name": "OpenAI"
-            },
-            {
-              "payload_index": 18,
-              "raw": "DOMAIN,rum.browser-intake-datadoghq.com",
-              "kind": "DOMAIN",
-              "value": "rum.browser-intake-datadoghq.com",
-              "options": [],
-              "supported": true,
-              "status": "candidate",
-              "output_name": "OpenAI"
-            },
-            {
-              "payload_index": 19,
-              "raw": "DOMAIN,static.cloudflareinsights.com",
-              "kind": "DOMAIN",
-              "value": "static.cloudflareinsights.com",
-              "options": [],
-              "supported": true,
-              "status": "candidate",
-              "output_name": "OpenAI"
-            }
-          ]
-        },
         "Anthropic": {
           "output_name": "Anthropic",
           "upstream_records": 30,
@@ -506,6 +452,60 @@
               "output_name": "Google AI"
             }
           ]
+        },
+        "OpenAI": {
+          "output_name": "OpenAI",
+          "upstream_records": 55,
+          "domain_records": 31,
+          "ip_records": 23,
+          "other_records": 1,
+          "other_rules": [
+            {
+              "payload_index": 32,
+              "raw": "DOMAIN-KEYWORD,chatgpt-async-webps-prod",
+              "kind": "DOMAIN-KEYWORD",
+              "value": "chatgpt-async-webps-prod",
+              "options": [],
+              "supported": true
+            }
+          ],
+          "missing_domain_records": 3,
+          "approved_domain_records": 0,
+          "candidate_domain_records": 3,
+          "deferred_domain_records": 0,
+          "rejected_domain_records": 0,
+          "missing_domains": [
+            {
+              "payload_index": 4,
+              "raw": "DOMAIN,client-api.arkoselabs.com",
+              "kind": "DOMAIN",
+              "value": "client-api.arkoselabs.com",
+              "options": [],
+              "supported": true,
+              "status": "candidate",
+              "output_name": "OpenAI"
+            },
+            {
+              "payload_index": 18,
+              "raw": "DOMAIN,rum.browser-intake-datadoghq.com",
+              "kind": "DOMAIN",
+              "value": "rum.browser-intake-datadoghq.com",
+              "options": [],
+              "supported": true,
+              "status": "candidate",
+              "output_name": "OpenAI"
+            },
+            {
+              "payload_index": 19,
+              "raw": "DOMAIN,static.cloudflareinsights.com",
+              "kind": "DOMAIN",
+              "value": "static.cloudflareinsights.com",
+              "options": [],
+              "supported": true,
+              "status": "candidate",
+              "output_name": "OpenAI"
+            }
+          ]
         }
       },
       "ip_candidate_count": 28,
@@ -523,18 +523,21 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "e1be2099b5e7a9d56c2e0329b82f8a6b3b21003c",
+      "commit": "d2ad8e3164b7c331710b0890520f0176df7e81f2",
       "counts": {
         "ads": 3580,
         "trackers": 1317,
-        "sites": 261,
-        "site_hosts": 333
+        "sites": 262,
+        "site_hosts": 334
       },
       "sha256": {
         "peter-lowe.hosts": "1ea0f6a5dab6cbbfaa2eb0875e993326644726ff4fc67f7c27843f11b911aa13",
         "peter-lowe-tracking.hosts": "7929a0dab0d399dc6014cfb9283f3d1d3b2f1c9bde0b4a402075a293b0983dd1",
-        "pt-sites.json": "2bccd2cb93dd415bbebe64d7737b7af2091ca6eba1957369c916c7218a2fbfbc"
-      }
+        "pt-sites.json": "500ca4f1ac1d08fe0e49a4704babb16ce566f26fe7cb0b6fabf25b7939bf1747"
+      },
+      "private_tracker_held": [
+        "vultu.org"
+      ]
     },
     "new_brand_candidates": [],
     "product_candidates": {
@@ -550,76 +553,61 @@
       ]
     },
     "classification": "rebuilt",
-    "manual_review_decisions": 134,
+    "manual_review_decisions": 135,
     "event": "push",
-    "run_id": "51315262566",
+    "run_id": "51734821019",
     "run_attempt": "1",
     "new_category_tags": [],
     "dnsmasq": {
       "mode": "fresh",
-      "coverage_missing": 94512,
-      "domains": 107673,
-      "sha256": "2dff4aa4bd6a9d90de4d95bb2e741f1192917bc0222c119d60b0b9d7b27fdc74",
+      "coverage_missing": 94450,
+      "domains": 107611,
+      "sha256": "480cb73504d5de7fd02d697e7b861a2de1e566f098666d1b23f40e88fa9dc300",
       "role": "DNS-only policies and difference report",
       "lineage_group": "dnsmasq_china",
-      "commit": "c931d4bc2e986e48a9dba125cbd14ebb8cd77473"
+      "commit": "cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f"
     },
     "sukka": {
       "repository": "SukkaW/Surge",
-      "commit": "6a37ea1f7d1d811d64b80344f5f65b47c1efb5d8",
-      "previous_commit": "4e354535da5f65ece23e562b2cbe07b15b2ce7dc",
+      "commit": "3bc445468a464fa053597723f87e7747972a81dd",
+      "previous_commit": "6a37ea1f7d1d811d64b80344f5f65b47c1efb5d8",
       "changed": true,
       "role": "discovery-and-conflict-signal",
       "traceable": true,
       "lineage_group": "sukka_editorial",
       "changed_files": [
         {
-          "path": "Build/build-domestic-cdn-download.ts",
-          "status": "added",
-          "changes": 119
-        },
-        {
-          "path": "Build/build-domestic-direct-lan-ruleset-dns-mapping-module.ts",
-          "status": "modified",
-          "changes": 37
-        },
-        {
-          "path": "Build/build-sgmodule-always-realip.ts",
+          "path": "Build/build-public.ts",
           "status": "modified",
           "changes": 4
         },
         {
-          "path": "Build/index.ts",
+          "path": "Source/domainset/cdn.conf",
+          "status": "modified",
+          "changes": 1
+        },
+        {
+          "path": "Source/non_ip/ai.conf",
+          "status": "modified",
+          "changes": 1
+        },
+        {
+          "path": "package.json",
+          "status": "modified",
+          "changes": 14
+        },
+        {
+          "path": "packages/split-tunnel/test/ruleset.test.ts",
           "status": "modified",
           "changes": 2
         },
         {
-          "path": "Build/validate-domestic.ts",
+          "path": "pnpm-lock.yaml",
           "status": "modified",
-          "changes": 3
-        },
-        {
-          "path": "Source/domainset/domestic_cdn_download.conf",
-          "status": "added",
-          "changes": 163
-        },
-        {
-          "path": "Source/non_ip/direct.ts",
-          "status": "modified",
-          "changes": 40
-        },
-        {
-          "path": "Source/non_ip/domestic.ts",
-          "status": "modified",
-          "changes": 146
-        },
-        {
-          "path": "Source/non_ip/domestic_cdn.conf",
-          "status": "modified",
-          "changes": 8
+          "changes": 244
         }
       ],
-      "compare_url": "https://github.com/SukkaW/Surge/compare/4e354535da5f65ece23e562b2cbe07b15b2ce7dc...6a37ea1f7d1d811d64b80344f5f65b47c1efb5d8"
+      "compare_url": "https://github.com/SukkaW/Surge/compare/6a37ea1f7d1d811d64b80344f5f65b47c1efb5d8...3bc445468a464fa053597723f87e7747972a81dd"
     },
     "metacube": {
       "repository": "MetaCubeX/meta-rules-dat",
@@ -628,15 +616,15 @@
       "lineage_group": "metacubex_aggregate",
       "independent_confirmation": false,
       "traceable": true,
-      "commit": "661ebff55677c4bb771bd7fa71ebd225c1e7e711",
-      "previous_commit": "72a5474a02fc0877e3471fb9fe37c6c9ddc012cd",
+      "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+      "previous_commit": "661ebff55677c4bb771bd7fa71ebd225c1e7e711",
       "changed": true,
       "mode": "fresh",
       "common_named_files": 1438,
       "only_in_v2fly_count": 0,
-      "only_in_metacube_count": 374,
-      "content_mismatch_count": 77,
-      "candidate_count": 484,
+      "only_in_metacube_count": 387,
+      "content_mismatch_count": 85,
+      "candidate_count": 492,
       "report": ".ruleset/metacube-diff.json"
     },
     "new_service_candidates": 2
@@ -672,18 +660,21 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "e1be2099b5e7a9d56c2e0329b82f8a6b3b21003c",
+      "commit": "d2ad8e3164b7c331710b0890520f0176df7e81f2",
       "counts": {
         "ads": 3580,
         "trackers": 1317,
-        "sites": 261,
-        "site_hosts": 333
+        "sites": 262,
+        "site_hosts": 334
       },
       "sha256": {
         "peter-lowe.hosts": "1ea0f6a5dab6cbbfaa2eb0875e993326644726ff4fc67f7c27843f11b911aa13",
         "peter-lowe-tracking.hosts": "7929a0dab0d399dc6014cfb9283f3d1d3b2f1c9bde0b4a402075a293b0983dd1",
-        "pt-sites.json": "2bccd2cb93dd415bbebe64d7737b7af2091ca6eba1957369c916c7218a2fbfbc"
-      }
+        "pt-sites.json": "500ca4f1ac1d08fe0e49a4704babb16ce566f26fe7cb0b6fabf25b7939bf1747"
+      },
+      "private_tracker_held": [
+        "vultu.org"
+      ]
     }
   },
   "excluded": [

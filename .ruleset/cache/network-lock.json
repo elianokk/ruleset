@@ -1,9 +1,9 @@
 {
-  "commit": "e1be2099b5e7a9d56c2e0329b82f8a6b3b21003c",
+  "commit": "d2ad8e3164b7c331710b0890520f0176df7e81f2",
   "counts": {
     "ads": 3580,
-    "site_hosts": 333,
-    "sites": 261,
+    "site_hosts": 334,
+    "sites": 262,
     "trackers": 1317
   },
   "feeds": {
@@ -14,6 +14,6 @@
   "sha256": {
     "peter-lowe-tracking.hosts": "7929a0dab0d399dc6014cfb9283f3d1d3b2f1c9bde0b4a402075a293b0983dd1",
     "peter-lowe.hosts": "1ea0f6a5dab6cbbfaa2eb0875e993326644726ff4fc67f7c27843f11b911aa13",
-    "pt-sites.json": "2bccd2cb93dd415bbebe64d7737b7af2091ca6eba1957369c916c7218a2fbfbc"
+    "pt-sites.json": "500ca4f1ac1d08fe0e49a4704babb16ce566f26fe7cb0b6fabf25b7939bf1747"
   }
 }

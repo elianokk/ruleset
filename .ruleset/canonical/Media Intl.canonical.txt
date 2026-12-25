@@ -271,6 +271,7 @@ DOMAIN-SUFFIX,daznfeeds.com
 DOMAIN-SUFFIX,daznplayer.com
 DOMAIN-SUFFIX,daznservices.com
 DOMAIN-SUFFIX,deezer.com
+DOMAIN-SUFFIX,delta-dubbing.online
 DOMAIN-SUFFIX,disco-api.com
 DOMAIN-SUFFIX,discomax.com
 DOMAIN-SUFFIX,discoveryplus.com

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/25
-# Rule Count: 1227
+# Rule Count: 1228
 
 host,accounts.google.com,proxy
 host,accounts.youtube.com,proxy
@@ -45,6 +45,7 @@ host-suffix,265.com,proxy
 host-suffix,466453.com,proxy
 host-suffix,actifio.com,proxy
 host-suffix,adgoogle.net,proxy
+host-suffix,ai.dev,proxy
 host-suffix,ai.studio,proxy
 host-suffix,android,proxy
 host-suffix,android.com,proxy

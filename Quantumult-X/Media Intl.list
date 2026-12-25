@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 1011
+# Updated: 2026/12/25
+# Rule Count: 1012
 
 host,abematv.akamaized.net,proxy
 host,agb9r0ad.qllfkl.com,proxy
@@ -271,6 +271,7 @@ host-suffix,daznfeeds.com,proxy
 host-suffix,daznplayer.com,proxy
 host-suffix,daznservices.com,proxy
 host-suffix,deezer.com,proxy
+host-suffix,delta-dubbing.online,proxy
 host-suffix,disco-api.com,proxy
 host-suffix,discomax.com,proxy
 host-suffix,discoveryplus.com,proxy

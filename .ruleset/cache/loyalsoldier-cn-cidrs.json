@@ -1,12 +1,12 @@
 {
-  "network_count": 5427,
-  "ipv4_count": 4134,
+  "network_count": 5404,
+  "ipv4_count": 4111,
   "ipv6_count": 1293,
-  "sha256": "ab01c19a9e27616dd9ce8695e19718b97f3d6b83f81d1f7c8a932b124db3a9e9",
+  "sha256": "94176ac1bee29f219139c7a942d266ce8c79c4c115ba2497e68fff09258cbb3d",
   "source": "Loyalsoldier/geoip clash-ipcidr cn set",
-  "source_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/8ab0c3ed11e36face92230aebb10ef45c22c7df7/text/cn.txt",
+  "source_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/59a496cc9dccc27246a0642106218d0defd6a7fe/text/cn.txt",
   "repository": "https://github.com/Loyalsoldier/geoip",
-  "commit": "8ab0c3ed11e36face92230aebb10ef45c22c7df7",
-  "fetched_at_utc": "2026-12-23T10:59:06.862976+00:00",
+  "commit": "59a496cc9dccc27246a0642106218d0defd6a7fe",
+  "fetched_at_utc": "2026-12-25T05:51:27.120691+00:00",
   "mode": "fresh"
 }

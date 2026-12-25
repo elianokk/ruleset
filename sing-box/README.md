@@ -10,13 +10,13 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 432 | 国际 AI 平台与开发者服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.json) | 2026/12/21 |
+| AI Intl | 434 | 国际 AI 平台与开发者服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.json) | 2026/12/25 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.json) | 2026/12/23 |
 | News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.json) | 2026/12/14 |
-| Media Intl | 1,011 | 国际影视、音乐、播客与非新闻直播 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.json) | 2026/12/23 |
-| Social Intl | 868 | 国际社交、即时通信与社区 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.json) | 2026/12/20 |
+| Media Intl | 1,012 | 国际影视、音乐、播客与非新闻直播 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.json) | 2026/12/25 |
+| Social Intl | 869 | 国际社交、即时通信与社区 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.json) | 2026/12/25 |
 | Payments Intl | 895 | 国际支付、收单、电子钱包与汇款服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.json) | 2026/12/25 |
-| Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Crypto.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Crypto.json) | 2026/12/14 |
+| Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Crypto.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Crypto.json) | 2026/12/25 |
 | Banks | 707 | 各国和地区的知名银行服务，排除中国大陆 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks.json) | 2026/12/20 |
 
 AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 重叠时，排在前面的规则生效。
@@ -25,7 +25,7 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Google | 1,227 | Android、Blogspot、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Registry、Google Scholar、Google Search、Google Trust Services、Kaggle、Open Source Insights、Polymer、V8、YouTube、YouTube Music | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google.json) | 2026/12/25 |
+| Google | 1,228 | Android、Blogspot、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Registry、Google Scholar、Google Search、Google Trust Services、Kaggle、Open Source Insights、Polymer、V8、YouTube、YouTube Music | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google.json) | 2026/12/25 |
 | Apple | 1,467 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、Game Center、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple.json) | 2026/12/19 |
 | Amazon | 243 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch、Whole Foods Market | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Amazon.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Amazon.json) | 2026/12/20 |
 | Microsoft | 834 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Push Notifications、Windows Update CN、Xbox | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Microsoft.json) | 2026/12/20 |
@@ -113,7 +113,7 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 | IP Check | 1,650 | 公网 IP、地理位置与 IPv6 检测 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IP%20Check.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/IP%20Check.json) | 2026/12/20 |
 | Remote Control | 7 | 远程桌面、协助与设备控制 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Remote%20Control.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Remote%20Control.json) | 2026/12/13 |
 | Browsers | 37 | 浏览器与浏览器项目服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Browsers.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Browsers.json) | 2026/12/13 |
-| Forums | 114 | 论坛、问答与社区讨论 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Forums.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Forums.json) | 2026/12/23 |
+| Forums | 115 | 论坛、问答与社区讨论 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Forums.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Forums.json) | 2026/12/25 |
 | Game Downloads | 467 | 游戏安装包、补丁及客户端更新 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Game%20Downloads.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Game%20Downloads.json) | 2026/12/13 |
 | Android Downloads | 12 | Android 应用商店与安装包下载 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Android%20Downloads.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Android%20Downloads.json) | 2026/12/23 |
 | Web Archive | 18 | 网页存档与历史快照 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Web%20Archive.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Web%20Archive.json) | 2026/12/20 |
@@ -136,8 +136,8 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 54,111 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.json) | 2026/12/25 |
-| China-Native | 53,629 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China-Native.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China-Native.json) | 2026/12/25 |
+| China | 54,085 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China.json) | 2026/12/25 |
+| China-Native | 53,603 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China-Native.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/China-Native.json) | 2026/12/25 |
 | Foreign Direct | 484 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Foreign%20Direct.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Foreign%20Direct.json) | 2026/12/25 |
 
 ## 可选网络分流
@@ -401,7 +401,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Bilibili | 52 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bilibili.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bilibili.json) | 2026/12/23 |
 | Bilibili Intl | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bilibili%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bilibili%20Intl.json) | 2026/12/11 |
 | Billie | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Billie.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Billie.json) | 2026/12/13 |
-| Binance | 46 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Binance.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Binance.json) | 2026/12/13 |
+| Binance | 47 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Binance.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Binance.json) | 2026/12/25 |
 | Bing | 32 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bing.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bing.json) | 2026/12/13 |
 | Bing CN | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bing%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bing%20CN.json) | 2026/12/13 |
 | Birdeye | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Birdeye.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Birdeye.json) | 2026/12/13 |
@@ -873,7 +873,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Goldman Sachs US | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Goldman%20Sachs%20US.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Goldman%20Sachs%20US.json) | 2026/12/14 |
 | Goodreads | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Goodreads.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Goodreads.json) | 2026/12/11 |
 | Google Account | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Account.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Account.json) | 2026/12/19 |
-| Google AI | 146 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20AI.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20AI.json) | 2026/12/20 |
+| Google AI | 148 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20AI.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20AI.json) | 2026/12/25 |
 | Google CN | 21 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20CN.json) | 2026/12/13 |
 | Google Docs | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Docs.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Docs.json) | 2026/12/13 |
 | Google Drive | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Drive.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Drive.json) | 2026/12/13 |
@@ -1509,7 +1509,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Readthedocs | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Readthedocs.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Readthedocs.json) | 2026/12/13 |
 | Reagroup | 32 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Reagroup.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Reagroup.json) | 2026/12/11 |
 | Realclear | 17 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Realclear.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Realclear.json) | 2026/12/11 |
-| Reddit | 12 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Reddit.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Reddit.json) | 2026/12/11 |
+| Reddit | 13 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Reddit.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Reddit.json) | 2026/12/25 |
 | Redhat | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Redhat.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Redhat.json) | 2026/12/13 |
 | Redis | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Redis.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Redis.json) | 2026/12/13 |
 | Rednote Intl | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Rednote%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Rednote%20Intl.json) | 2026/12/11 |

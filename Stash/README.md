@@ -10,13 +10,13 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 432 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl-IP.mrs) | 2026/12/21 |
+| AI Intl | 434 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl-IP.mrs) | 2026/12/25 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Games%20Intl.mrs) | 2026/12/23 |
 | News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/News-Intl.mrs) | 2026/12/14 |
-| Media Intl | 1,011 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Media%20Intl.mrs) | 2026/12/23 |
-| Social Intl | 868 | 国际社交、即时通信与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Social%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Social%20Intl-IP.mrs) | 2026/12/20 |
+| Media Intl | 1,012 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Media%20Intl.mrs) | 2026/12/25 |
+| Social Intl | 869 | 国际社交、即时通信与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Social%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Social%20Intl-IP.mrs) | 2026/12/25 |
 | Payments Intl | 895 | 国际支付、收单、电子钱包与汇款服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Payments%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Payments%20Intl-IP.mrs) | 2026/12/25 |
-| Crypto | 315 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Crypto.mrs) | 2026/12/14 |
+| Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Crypto.mrs) | 2026/12/25 |
 | Banks | 707 | 各国和地区的知名银行服务，排除中国大陆 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Banks.mrs) | 2026/12/20 |
 
 AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 重叠时，排在前面的规则生效。
@@ -25,7 +25,7 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Google | 1,227 | Android、Blogspot、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Registry、Google Scholar、Google Search、Google Trust Services、Kaggle、Open Source Insights、Polymer、V8、YouTube、YouTube Music | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google-IP.mrs) | 2026/12/25 |
+| Google | 1,228 | Android、Blogspot、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Registry、Google Scholar、Google Search、Google Trust Services、Kaggle、Open Source Insights、Polymer、V8、YouTube、YouTube Music | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google-IP.mrs) | 2026/12/25 |
 | Apple | 1,467 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、Game Center、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Apple-IP.mrs) | 2026/12/19 |
 | Amazon | 243 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch、Whole Foods Market | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Amazon.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Amazon-IP.mrs) | 2026/12/20 |
 | Microsoft | 834 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Push Notifications、Windows Update CN、Xbox | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Microsoft.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Microsoft-IP.mrs) | 2026/12/20 |
@@ -113,7 +113,7 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 | IP Check | 1,650 | 公网 IP、地理位置与 IPv6 检测 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/IP%20Check.mrs) | 2026/12/20 |
 | Remote Control | 7 | 远程桌面、协助与设备控制 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Remote%20Control.mrs) | 2026/12/13 |
 | Browsers | 37 | 浏览器与浏览器项目服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Browsers.mrs) | 2026/12/13 |
-| Forums | 114 | 论坛、问答与社区讨论 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Forums.mrs) | 2026/12/23 |
+| Forums | 115 | 论坛、问答与社区讨论 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Forums.mrs) | 2026/12/25 |
 | Game Downloads | 467 | 游戏安装包、补丁及客户端更新 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Game%20Downloads.mrs) | 2026/12/13 |
 | Android Downloads | 12 | Android 应用商店与安装包下载 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Android%20Downloads.mrs) | 2026/12/23 |
 | Web Archive | 18 | 网页存档与历史快照 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Web%20Archive.mrs) | 2026/12/20 |
@@ -136,8 +136,8 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 54,111 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-IP.mrs) | 2026/12/25 |
-| China-Native | 53,629 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native-IP.mrs) | 2026/12/25 |
+| China | 54,085 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-IP.mrs) | 2026/12/25 |
+| China-Native | 53,603 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native-IP.mrs) | 2026/12/25 |
 | Foreign Direct | 484 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Foreign%20Direct.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Foreign%20Direct-IP.mrs) | 2026/12/25 |
 
 ## 可选网络分流
@@ -401,7 +401,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Bilibili | 52 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bilibili.mrs) | 2026/12/23 |
 | Bilibili Intl | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bilibili%20Intl.mrs) | 2026/12/11 |
 | Billie | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Billie.mrs) | 2026/12/13 |
-| Binance | 46 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Binance.mrs) | 2026/12/13 |
+| Binance | 47 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Binance.mrs) | 2026/12/25 |
 | Bing | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bing.mrs) | 2026/12/13 |
 | Bing CN | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bing%20CN.mrs) | 2026/12/13 |
 | Birdeye | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Birdeye.mrs) | 2026/12/13 |
@@ -873,7 +873,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Goldman Sachs US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Goldman%20Sachs%20US.mrs) | 2026/12/14 |
 | Goodreads | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Goodreads.mrs) | 2026/12/11 |
 | Google Account | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Account.mrs) | 2026/12/19 |
-| Google AI | 146 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20AI.mrs) | 2026/12/20 |
+| Google AI | 148 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20AI.mrs) | 2026/12/25 |
 | Google CN | 21 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20CN.mrs) | 2026/12/13 |
 | Google Docs | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Docs.mrs) | 2026/12/13 |
 | Google Drive | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Google%20Drive.mrs) | 2026/12/13 |
@@ -1509,7 +1509,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Readthedocs | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Readthedocs.mrs) | 2026/12/13 |
 | Reagroup | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Reagroup.mrs) | 2026/12/11 |
 | Realclear | 17 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Realclear.mrs) | 2026/12/11 |
-| Reddit | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Reddit.mrs) | 2026/12/11 |
+| Reddit | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Reddit.mrs) | 2026/12/25 |
 | Redhat | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Redhat.mrs) | 2026/12/13 |
 | Redis | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Redis.mrs) | 2026/12/13 |
 | Rednote Intl | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Rednote%20Intl.mrs) | 2026/12/11 |

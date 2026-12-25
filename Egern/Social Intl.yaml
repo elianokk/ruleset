@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 868
+# Updated: 2026/12/25
+# Rule Count: 869
 
 domain_set:
   - discord-attachments-uploads-prd.storage.googleapis.com
@@ -683,6 +683,7 @@ domain_suffix_set:
   - redditspace.com
   - redditstatic.com
   - redditstatus.com
+  - reddituploads.com
   - redkix.com
   - rednote.com
   - rednote.com.my

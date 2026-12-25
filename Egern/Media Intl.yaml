@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 1011
+# Updated: 2026/12/25
+# Rule Count: 1012
 
 domain_set:
   - abematv.akamaized.net
@@ -274,6 +274,7 @@ domain_suffix_set:
   - daznplayer.com
   - daznservices.com
   - deezer.com
+  - delta-dubbing.online
   - disco-api.com
   - discomax.com
   - discoveryplus.com

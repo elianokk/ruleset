@@ -46,6 +46,7 @@ DOMAIN-SUFFIX,466453.com
 DOMAIN-SUFFIX,actifio.com
 DOMAIN-SUFFIX,adgoogle.net
 DOMAIN-SUFFIX,admeld.com
+DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,android
 DOMAIN-SUFFIX,android.com

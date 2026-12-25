@@ -3,7 +3,7 @@
     {
       "name": "Google",
       "source_tag": "google",
-      "source_records": 1051,
+      "source_records": 1054,
       "product_candidates": [],
       "regional_members": [
         "Google CN"
@@ -980,7 +980,7 @@
       "covered": 1,
       "excluded": 12,
       "deferred": 891,
-      "new": 5,
+      "new": 7,
       "changed": 0,
       "removed": 0
     },
@@ -1002,7 +1002,7 @@
         "kind": "domain",
         "value": "v0.app",
         "attrs": [],
-        "line": 33,
+        "line": 35,
         "previous": []
       },
       {
@@ -1012,7 +1012,17 @@
         "kind": "domain",
         "value": "v0.com",
         "attrs": [],
-        "line": 34,
+        "line": 36,
+        "previous": []
+      },
+      {
+        "status": "new",
+        "brand": "Vercel",
+        "source": "vercel",
+        "kind": "domain",
+        "value": "vercel-analytics.com",
+        "attrs": [],
+        "line": 11,
         "previous": []
       },
       {
@@ -1022,7 +1032,7 @@
         "kind": "domain",
         "value": "vercel-insights.com",
         "attrs": [],
-        "line": 12,
+        "line": 13,
         "previous": []
       },
       {
@@ -1032,7 +1042,17 @@
         "kind": "domain",
         "value": "vercel-storage.com",
         "attrs": [],
-        "line": 14,
+        "line": 15,
+        "previous": []
+      },
+      {
+        "status": "new",
+        "brand": "Vercel",
+        "source": "vercel",
+        "kind": "domain",
+        "value": "vercel.link",
+        "attrs": [],
+        "line": 21,
         "previous": []
       }
     ]
@@ -1056,8 +1076,10 @@
       "turborepo.dev",
       "v0.app",
       "v0.com",
+      "vercel-analytics.com",
       "vercel-insights.com",
-      "vercel-storage.com"
+      "vercel-storage.com",
+      "vercel.link"
     ],
     "Zendesk": []
   },

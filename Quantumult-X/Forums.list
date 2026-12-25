@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 114
+# Updated: 2026/12/25
+# Rule Count: 115
 
 host,4pda.to,proxy
 host,bbs.boingboing.net,proxy
@@ -97,6 +97,7 @@ host-suffix,redditmedia.com,proxy
 host-suffix,redditspace.com,proxy
 host-suffix,redditstatic.com,proxy
 host-suffix,redditstatus.com,proxy
+host-suffix,reddituploads.com,proxy
 host-suffix,rutracker.cc,proxy
 host-suffix,rutracker.cr,proxy
 host-suffix,rutracker.me,proxy

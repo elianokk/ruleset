@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 46
+# Updated: 2026/12/25
+# Rule Count: 47
 
 host-suffix,binance.cc,proxy
 host-suffix,binance.charity,proxy
@@ -18,6 +18,7 @@ host-suffix,binance.us,proxy
 host-suffix,binance.vision,proxy
 host-suffix,binanceapi.com,proxy
 host-suffix,binancecnt.com,proxy
+host-suffix,binancefuture.com,proxy
 host-suffix,binanceru.net,proxy
 host-suffix,binancezh.be,proxy
 host-suffix,binancezh.biz,proxy

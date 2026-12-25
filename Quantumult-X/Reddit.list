@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 12
+# Updated: 2026/12/25
+# Rule Count: 13
 
 host-suffix,redd.it,proxy
 host-suffix,reddit.app.link,proxy
@@ -15,3 +15,4 @@ host-suffix,redditmedia.com,proxy
 host-suffix,redditspace.com,proxy
 host-suffix,redditstatic.com,proxy
 host-suffix,redditstatus.com,proxy
+host-suffix,reddituploads.com,proxy
