@@ -1,10 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 2
+# Updated: 2026/12/25
+# Rule Count: 4
 
 domain_set:
   - geetest.datasink.sensorsdata.cn
 
 domain_suffix_set:
   - geetest.com
+  - geevisit.com
+  - gsensebot.com

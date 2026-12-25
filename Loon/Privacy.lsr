@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 1615
+# Updated: 2026/12/25
+# Rule Count: 1612
 
 DOMAIN,24log.com
 DOMAIN,24pm-affiliation.com
@@ -52,7 +52,6 @@ DOMAIN,adformdsp.net
 DOMAIN,adktrack124.xyz
 DOMAIN,adlooxtracking.com
 DOMAIN,adme2.click
-DOMAIN,ads-impressions.com
 DOMAIN,ads-sg.business-tiktok.com.edgesuite.net
 DOMAIN,ads-ttp2.tiktokw.eu.edgesuite.net
 DOMAIN,ads-ttp2.us.tiktok.com
@@ -71,7 +70,6 @@ DOMAIN,adtrk1.com
 DOMAIN,adventurousamount.com
 DOMAIN,advertracker.com
 DOMAIN,aerialapps.com
-DOMAIN,affectionknit.com
 DOMAIN,affiliatetracking.com
 DOMAIN,affiliatetracking.net
 DOMAIN,afflnx.com
@@ -205,6 +203,7 @@ DOMAIN,birthdaybelief.com
 DOMAIN,bizzclick.com
 DOMAIN,bleachbubble.com
 DOMAIN,blogcounter.de
+DOMAIN,bluenest.net
 DOMAIN,blushingbeast.com
 DOMAIN,blushingbread.com
 DOMAIN,boilingmadsoup.com
@@ -257,7 +256,6 @@ DOMAIN,chalkdream.com
 DOMAIN,chargecracker.com
 DOMAIN,chartbeat.com
 DOMAIN,chartbeat.net
-DOMAIN,checkmyimp.com
 DOMAIN,cherriescare.com
 DOMAIN,childlikecrowd.com
 DOMAIN,chillingtofu.com
@@ -404,7 +402,6 @@ DOMAIN,crystalboulevard.com
 DOMAIN,curbminers.com
 DOMAIN,curiousmetal.com
 DOMAIN,curveshore.com
-DOMAIN,cushiondrum.com
 DOMAIN,customerevents.netflix.com
 DOMAIN,customers.kameleoon.com
 DOMAIN,cutechin.com
@@ -798,7 +795,6 @@ DOMAIN,motionlessmeeting.com
 DOMAIN,mousestats.com
 DOMAIN,movemeal.com
 DOMAIN,mtrcs.samba.tv
-DOMAIN,mtrtb.com
 DOMAIN,munchkin.marketo.net
 DOMAIN,mundanenail.com
 DOMAIN,mushroomgods.com
@@ -1070,6 +1066,7 @@ DOMAIN,shinystat.com
 DOMAIN,shiveringspot.com
 DOMAIN,shiverscissors.com
 DOMAIN,shockinggrass.com
+DOMAIN,shredform.com
 DOMAIN,shrillspoon.com
 DOMAIN,shxtrk.com
 DOMAIN,sicksmash.com
@@ -1381,7 +1378,6 @@ DOMAIN,vgnp3trk.com
 DOMAIN,vibrantsundown.com
 DOMAIN,video-stats.video.google.com
 DOMAIN,vilenexus.com
-DOMAIN,virtualvincent.com
 DOMAIN,volatilevessel.com
 DOMAIN,voluumtrk2.com
 DOMAIN,vtrk.dv.tech
@@ -1404,6 +1400,7 @@ DOMAIN,whisperingsummit.com
 DOMAIN,wholepagecache.com
 DOMAIN,wickedreports.com
 DOMAIN,widget.educationdynamics.com
+DOMAIN,wikiquotations.com
 DOMAIN,wirecomic.com
 DOMAIN,witch-counter.de
 DOMAIN,wittypopcorn.com

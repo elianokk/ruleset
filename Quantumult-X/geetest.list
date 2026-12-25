@@ -1,7 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 2
+# Updated: 2026/12/25
+# Rule Count: 4
 
 host,geetest.datasink.sensorsdata.cn,direct
 host-suffix,geetest.com,direct
+host-suffix,geevisit.com,direct
+host-suffix,gsensebot.com,direct

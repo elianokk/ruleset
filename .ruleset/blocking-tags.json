@@ -8268,7 +8268,7 @@
   },
   "peter_lowe": {
     "Ads": {
-      "received": 3580,
+      "received": 3571,
       "held": [
         "ads.bing.com",
         "ads.linkedin.com",
@@ -8296,11 +8296,11 @@
         "googlesyndication.com",
         "googletagmanager.com"
       ],
-      "covered": 3558,
-      "net_new": 3414
+      "covered": 3549,
+      "net_new": 3405
     },
     "Trackers": {
-      "received": 1317,
+      "received": 1314,
       "held": [
         "c.apple.com",
         "cs.co",
@@ -8312,8 +8312,8 @@
       "protected": [
         "analytics.tiktok.com"
       ],
-      "covered": 1311,
-      "net_new": 1306
+      "covered": 1308,
+      "net_new": 1303
     }
   }
 }

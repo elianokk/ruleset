@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/25
-# Rule Count: 4499
+# Rule Count: 4490
 
 DOMAIN,1-1ads.com
 DOMAIN,101com.com
@@ -333,10 +333,8 @@ DOMAIN,ads-dev.pinterest.com
 DOMAIN,ads-game-187f4.firebaseapp.com
 DOMAIN,ads-gate.wildberries.ru
 DOMAIN,ads-img.mozilla.org
-DOMAIN,ads-impressions.com
 DOMAIN,ads-integration.rustore.ru
 DOMAIN,ads-media.wildberries.ru
-DOMAIN,ads-monitor.xyz
 DOMAIN,ads.365.mk
 DOMAIN,ads.5ci.lt
 DOMAIN,ads.73dpi.com
@@ -593,7 +591,6 @@ DOMAIN,ads.yango.com
 DOMAIN,ads.yimg.com
 DOMAIN,ads.yldmgrimg.net
 DOMAIN,ads.yumenetworks.com
-DOMAIN,ads.zorvec.name
 DOMAIN,ads1-adnow.com
 DOMAIN,ads1.msn.com
 DOMAIN,ads1.virtual-nights.com
@@ -822,7 +819,6 @@ DOMAIN,adzestocp.com
 DOMAIN,aerialapps.com
 DOMAIN,af-ad.co.uk
 DOMAIN,affec.tv
-DOMAIN,affectionknit.com
 DOMAIN,affili.net
 DOMAIN,affiliate.1800flowers.com
 DOMAIN,affiliate.dtiserv.com
@@ -960,7 +956,6 @@ DOMAIN,aromamirror.com
 DOMAIN,as.webmd.com
 DOMAIN,as2.adserverhd.com
 DOMAIN,aserv.motorsgate.com
-DOMAIN,asewlfjqwlflkew.com
 DOMAIN,askdriver.com
 DOMAIN,aso1.net
 DOMAIN,assets1.exgfnetwork.com
@@ -1122,6 +1117,7 @@ DOMAIN,bloodhound.spotify.com
 DOMAIN,blueconic.com
 DOMAIN,blueconic.net
 DOMAIN,bluelithium.com
+DOMAIN,bluenest.net
 DOMAIN,bluewhaleweb.com
 DOMAIN,blushingbeast.com
 DOMAIN,blushingbread.com
@@ -1234,7 +1230,6 @@ DOMAIN,chargecracker.com
 DOMAIN,chart.dk
 DOMAIN,chartbeat.com
 DOMAIN,chartbeat.net
-DOMAIN,checkmyimp.com
 DOMAIN,checkstat.nl
 DOMAIN,cherriescare.com
 DOMAIN,childlikecrowd.com
@@ -1447,7 +1442,6 @@ DOMAIN,curbminers.com
 DOMAIN,curiousmetal.com
 DOMAIN,curtaincows.com
 DOMAIN,curveshore.com
-DOMAIN,cushiondrum.com
 DOMAIN,customad.cnn.com
 DOMAIN,customads.co
 DOMAIN,customerevents.netflix.com
@@ -1504,7 +1498,6 @@ DOMAIN,direct-promo.pro
 DOMAIN,directaclick.com
 DOMAIN,directorym.com
 DOMAIN,discountclick.com
-DOMAIN,discover-tech.io
 DOMAIN,discreetfield.com
 DOMAIN,disney.my.sentry.io
 DOMAIN,displayvertising.com
@@ -2292,7 +2285,6 @@ DOMAIN,mrskincash.com
 DOMAIN,mstrlytcs.com
 DOMAIN,mtrcs.samba.tv
 DOMAIN,mtree.com
-DOMAIN,mtrtb.com
 DOMAIN,munchkin.marketo.net
 DOMAIN,mundanenail.com
 DOMAIN,mushroomgods.com
@@ -2317,7 +2309,6 @@ DOMAIN,mysketchpad.com
 DOMAIN,mystat-in.net
 DOMAIN,mystat.pl
 DOMAIN,mytop-in.net
-DOMAIN,myweb3id.io
 DOMAIN,n69.com
 DOMAIN,naj.sk
 DOMAIN,nakedly.ai
@@ -2540,7 +2531,6 @@ DOMAIN,pixel.yandex.com
 DOMAIN,placed.com
 DOMAIN,placeframe.com
 DOMAIN,placidactivity.com
-DOMAIN,platc-tester.com
 DOMAIN,plausible.avris.it
 DOMAIN,plausibleio.workers.dev
 DOMAIN,play4traffic.com
@@ -2903,6 +2893,7 @@ DOMAIN,shiveringspot.com
 DOMAIN,shiverscissors.com
 DOMAIN,shockinggrass.com
 DOMAIN,shoppingads.com
+DOMAIN,shredform.com
 DOMAIN,shrillspoon.com
 DOMAIN,shxtrk.com
 DOMAIN,sicksmash.com
@@ -3424,7 +3415,6 @@ DOMAIN,videoegg.com
 DOMAIN,vidora.com
 DOMAIN,view4cash.de
 DOMAIN,vilenexus.com
-DOMAIN,virtualvincent.com
 DOMAIN,visiblemeasures.com
 DOMAIN,visistat.com
 DOMAIN,visitbox.de
@@ -3490,6 +3480,7 @@ DOMAIN,widget.educationdynamics.com
 DOMAIN,widget.privy.com
 DOMAIN,widgets.teads-xo.com
 DOMAIN,wikia-ads.wikia.com
+DOMAIN,wikiquotations.com
 DOMAIN,win.iqm.com
 DOMAIN,window.nixnet.cz
 DOMAIN,wintricksbanner.googlepages.com

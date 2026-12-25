@@ -8,9 +8,11 @@
   "independent_confirmation": false,
   "v2fly_named_files": 1438,
   "metacube_named_files": 1825,
-  "v2fly_category_files": 122,
+  "v2fly_category_files": 123,
   "metacube_category_files": 227,
-  "only_in_v2fly_categories": [],
+  "only_in_v2fly_categories": [
+    "category-captcha"
+  ],
   "only_in_metacube_categories": [
     "category-ads-all@!cn",
     "category-ads-all@ads",
@@ -512,7 +514,7 @@
     "zhihu@telemetry",
     "zuoyebang@ads"
   ],
-  "content_mismatch_count": 85,
+  "content_mismatch_count": 86,
   "content_mismatches": [
     {
       "kind": "service",
@@ -941,6 +943,26 @@
         [
           "regexp",
           "^epicgames-download\\d\\.akamaized\\.net$"
+        ]
+      ],
+      "metacube_only_preview": [],
+      "unsupported_records": []
+    },
+    {
+      "kind": "service",
+      "name": "geetest",
+      "v2fly_rules": 4,
+      "metacube_rules": 2,
+      "missing_in_metacube": 2,
+      "only_in_metacube": 0,
+      "missing_preview": [
+        [
+          "domain",
+          "geevisit.com"
+        ],
+        [
+          "domain",
+          "gsensebot.com"
         ]
       ],
       "metacube_only_preview": [],

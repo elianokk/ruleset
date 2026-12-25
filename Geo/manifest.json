@@ -221,21 +221,21 @@
     "GeoSite.dat": {
       "source": "repository rules with native attributes and selected Loyalsoldier groups",
       "source_url": "https://github.com/elianokk/ruleset",
-      "version": "bc5b528477bb3742",
+      "version": "13d1fd36644d5e16",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
         "tag": "202612250714",
         "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612250714/geosite.dat",
         "sha256": "6e1aba1934b5871b3279639f865c25cfbbb7948391620a43eccaa74130dbef99"
       },
-      "v2fly_commit": "917468fbb21e051cbb6402a8a8fd6ae9a65ebf04",
+      "v2fly_commit": "2c22408bf551d648cad456c14499ca7a508e8952",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
-      "sha256": "bc5b528477bb37427ccf8f4e2db65a952535f6e1f12c3e11e21bc92f0df44784",
-      "size": 4551624,
+      "sha256": "13d1fd36644d5e16a3d37702c26ba6410ed40b80b66f0f0dd0c23fdd5eb15b3f",
+      "size": 4551137,
       "validation": {
         "service_and_category_groups": 2004,
         "client_groups": 1999,
-        "domain_records": 233908,
+        "domain_records": 233886,
         "native_attributes": {
           "!cn": 121,
           "ads": 3505,
@@ -253,13 +253,13 @@
           "GEOLOCATION-!CN": 26905
         }
       },
-      "github_run_id": "51764680768",
+      "github_run_id": "51783807328",
       "github_run_attempt": "1",
-      "build_inventory_sha256": "d3b0809742c2995ad22cc074526e3745181432dd748ed47020272274a71e6be1",
-      "client_artifacts_sha256": "131a1151f82905024975365e7765eef2ef49a518832efd86ed335c0e4fe9e98d"
+      "build_inventory_sha256": "731e6e08c58b19f351ae9edfdb72327583563e4531009a80fd60ec86e46750fb",
+      "client_artifacts_sha256": "e230a2e3aef8133f2b5f52035881d24f6c28a064df893400c9becb2b36b1be1b"
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
-  "run_id": "51764680768",
+  "run_id": "51783807328",
   "run_attempt": "1"
 }

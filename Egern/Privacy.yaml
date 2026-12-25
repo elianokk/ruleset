@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 1615
+# Updated: 2026/12/25
+# Rule Count: 1612
 
 domain_set:
   - 24log.com
@@ -53,7 +53,6 @@ domain_set:
   - adktrack124.xyz
   - adlooxtracking.com
   - adme2.click
-  - ads-impressions.com
   - ads-sg.business-tiktok.com.edgesuite.net
   - ads-ttp2.tiktokw.eu.edgesuite.net
   - ads-ttp2.us.tiktok.com
@@ -72,7 +71,6 @@ domain_set:
   - adventurousamount.com
   - advertracker.com
   - aerialapps.com
-  - affectionknit.com
   - affiliatetracking.com
   - affiliatetracking.net
   - afflnx.com
@@ -206,6 +204,7 @@ domain_set:
   - bizzclick.com
   - bleachbubble.com
   - blogcounter.de
+  - bluenest.net
   - blushingbeast.com
   - blushingbread.com
   - boilingmadsoup.com
@@ -258,7 +257,6 @@ domain_set:
   - chargecracker.com
   - chartbeat.com
   - chartbeat.net
-  - checkmyimp.com
   - cherriescare.com
   - childlikecrowd.com
   - chillingtofu.com
@@ -405,7 +403,6 @@ domain_set:
   - curbminers.com
   - curiousmetal.com
   - curveshore.com
-  - cushiondrum.com
   - customerevents.netflix.com
   - customers.kameleoon.com
   - cutechin.com
@@ -799,7 +796,6 @@ domain_set:
   - mousestats.com
   - movemeal.com
   - mtrcs.samba.tv
-  - mtrtb.com
   - munchkin.marketo.net
   - mundanenail.com
   - mushroomgods.com
@@ -1071,6 +1067,7 @@ domain_set:
   - shiveringspot.com
   - shiverscissors.com
   - shockinggrass.com
+  - shredform.com
   - shrillspoon.com
   - shxtrk.com
   - sicksmash.com
@@ -1382,7 +1379,6 @@ domain_set:
   - vibrantsundown.com
   - video-stats.video.google.com
   - vilenexus.com
-  - virtualvincent.com
   - volatilevessel.com
   - voluumtrk2.com
   - vtrk.dv.tech
@@ -1405,6 +1401,7 @@ domain_set:
   - wholepagecache.com
   - wickedreports.com
   - widget.educationdynamics.com
+  - wikiquotations.com
   - wirecomic.com
   - witch-counter.de
   - wittypopcorn.com

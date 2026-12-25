@@ -1,48 +1,230 @@
 {
-  "baseline": "ca3c341d327bd492b2e5cb05c536c580cd91e5cf",
-  "build_base_sha": "75bbc104323b6c1a6b594c7cd0ff6bcd44745125",
-  "run_id": "51764680768",
+  "baseline": "4c5b5c7eace0411fee00e8198440219cc31bd04e",
+  "build_base_sha": "641d2523dda6143f585c5e6e9fa0b80a9d671356",
+  "run_id": "51783807328",
   "run_attempt": "1",
   "provenance": {
     "status": "passed",
-    "github_run_id": "51764680768",
+    "github_run_id": "51783807328",
     "github_run_attempt": "1",
-    "v2fly_commit": "917468fbb21e051cbb6402a8a8fd6ae9a65ebf04",
+    "v2fly_commit": "2c22408bf551d648cad456c14499ca7a508e8952",
     "loyalsoldier_tag": "202612250714",
     "source_sha256": "91f4d4a931984a736bbad88034ebff78ad8ff6e8cde83a4e69a494c67bdc32de",
-    "build_base_sha": "75bbc104323b6c1a6b594c7cd0ff6bcd44745125"
+    "build_base_sha": "641d2523dda6143f585c5e6e9fa0b80a9d671356"
   },
   "added": [],
   "removed": [],
-  "rules": {},
+  "rules": {
+    "Ads": {
+      "added": {
+        "count": 3,
+        "ip": 0,
+        "domains": 3,
+        "examples": [
+          [
+            "domain",
+            "bluenest.net"
+          ],
+          [
+            "domain",
+            "shredform.com"
+          ],
+          [
+            "domain",
+            "wikiquotations.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 12,
+        "ip": 0,
+        "domains": 12,
+        "examples": [
+          [
+            "domain",
+            "ads-impressions.com"
+          ],
+          [
+            "domain",
+            "ads-monitor.xyz"
+          ],
+          [
+            "domain",
+            "ads.zorvec.name"
+          ],
+          [
+            "domain",
+            "affectionknit.com"
+          ],
+          [
+            "domain",
+            "asewlfjqwlflkew.com"
+          ],
+          [
+            "domain",
+            "checkmyimp.com"
+          ],
+          [
+            "domain",
+            "cushiondrum.com"
+          ],
+          [
+            "domain",
+            "discover-tech.io"
+          ],
+          [
+            "domain",
+            "mtrtb.com"
+          ],
+          [
+            "domain",
+            "myweb3id.io"
+          ],
+          [
+            "domain",
+            "platc-tester.com"
+          ],
+          [
+            "domain",
+            "virtualvincent.com"
+          ]
+        ]
+      },
+      "large_change": false
+    },
+    "Privacy": {
+      "added": {
+        "count": 3,
+        "ip": 0,
+        "domains": 3,
+        "examples": [
+          [
+            "domain",
+            "bluenest.net"
+          ],
+          [
+            "domain",
+            "shredform.com"
+          ],
+          [
+            "domain",
+            "wikiquotations.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 6,
+        "ip": 0,
+        "domains": 6,
+        "examples": [
+          [
+            "domain",
+            "ads-impressions.com"
+          ],
+          [
+            "domain",
+            "affectionknit.com"
+          ],
+          [
+            "domain",
+            "checkmyimp.com"
+          ],
+          [
+            "domain",
+            "cushiondrum.com"
+          ],
+          [
+            "domain",
+            "mtrtb.com"
+          ],
+          [
+            "domain",
+            "virtualvincent.com"
+          ]
+        ]
+      },
+      "large_change": false
+    },
+    "Trackers": {
+      "added": {
+        "count": 3,
+        "ip": 0,
+        "domains": 3,
+        "examples": [
+          [
+            "domain",
+            "bluenest.net"
+          ],
+          [
+            "domain",
+            "shredform.com"
+          ],
+          [
+            "domain",
+            "wikiquotations.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 6,
+        "ip": 0,
+        "domains": 6,
+        "examples": [
+          [
+            "domain",
+            "ads-impressions.com"
+          ],
+          [
+            "domain",
+            "affectionknit.com"
+          ],
+          [
+            "domain",
+            "checkmyimp.com"
+          ],
+          [
+            "domain",
+            "cushiondrum.com"
+          ],
+          [
+            "domain",
+            "mtrtb.com"
+          ],
+          [
+            "domain",
+            "virtualvincent.com"
+          ]
+        ]
+      },
+      "large_change": false
+    },
+    "geetest": {
+      "added": {
+        "count": 2,
+        "ip": 0,
+        "domains": 2,
+        "examples": [
+          [
+            "domain_suffix",
+            "geevisit.com"
+          ],
+          [
+            "domain_suffix",
+            "gsensebot.com"
+          ]
+        ]
+      },
+      "removed": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "large_change": false
+    }
+  },
   "large_changes": [],
   "before": {
-    "brands": 65,
-    "products": 148,
-    "v2fly": "917468fbb21e051cbb6402a8a8fd6ae9a65ebf04",
-    "loyalsoldier": "202612250103",
-    "national": {
-      "ipv4_count": 4111,
-      "ipv6_count": 1293,
-      "commit": "59a496cc9dccc27246a0642106218d0defd6a7fe",
-      "reviewed_gaps": [
-        "103.60.32.0/22",
-        "103.118.173.0/24"
-      ]
-    },
-    "unmapped": {
-      "none": 298,
-      "full": 159,
-      "narrower": 22,
-      "partial": 108,
-      "policy_only": 12
-    },
-    "pending": 268,
-    "icloud_pending": 32,
-    "held": 45,
-    "shared_ips": 66
-  },
-  "after": {
     "brands": 65,
     "products": 148,
     "v2fly": "917468fbb21e051cbb6402a8a8fd6ae9a65ebf04",
@@ -66,10 +248,38 @@
     "pending": 268,
     "icloud_pending": 32,
     "held": 45,
+    "registered_services": 0,
+    "shared_ips": 66
+  },
+  "after": {
+    "brands": 65,
+    "products": 148,
+    "v2fly": "2c22408bf551d648cad456c14499ca7a508e8952",
+    "loyalsoldier": "202612250714",
+    "national": {
+      "ipv4_count": 4111,
+      "ipv6_count": 1293,
+      "commit": "59a496cc9dccc27246a0642106218d0defd6a7fe",
+      "reviewed_gaps": [
+        "103.60.32.0/22",
+        "103.118.173.0/24"
+      ]
+    },
+    "unmapped": {
+      "none": 298,
+      "full": 159,
+      "narrower": 22,
+      "partial": 108,
+      "policy_only": 12
+    },
+    "pending": 85,
+    "icloud_pending": 7,
+    "held": 45,
+    "registered_services": 208,
     "shared_ips": 66
   },
   "upstream_groups": {
-    "baseline": "202612250103",
+    "baseline": "202612250714",
     "current": "202612250714",
     "added": [],
     "removed": []
@@ -82,7 +292,748 @@
     "service-endpoints": {},
     "mainland-storage": {},
     "brand-reviews": {},
-    "registration-evidence": {},
+    "registration-evidence": {
+      "a0pple.net": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/a0pple.net"
+          }
+        ]
+      },
+      "amazondevicesupport.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "amazon",
+            "organization": "Amazon Technologies, Inc.",
+            "evidence": "https://rdap.markmonitor.com/rdap/domain/amazondevicesupport.com"
+          }
+        ]
+      },
+      "ap0le.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/ap0le.com"
+          }
+        ]
+      },
+      "aple.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/aple.com"
+          }
+        ]
+      },
+      "apole.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/apole.com"
+          }
+        ]
+      },
+      "app0le.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/app0le.com"
+          }
+        ]
+      },
+      "appl-e.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/appl-e.com"
+          }
+        ]
+      },
+      "appl.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/appl.com"
+          }
+        ]
+      },
+      "appl4e.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/appl4e.com"
+          }
+        ]
+      },
+      "appla.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/appla.com"
+          }
+        ]
+      },
+      "appleaccount.net": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/appleaccount.net"
+          }
+        ]
+      },
+      "appleid-applemx.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/appleid-applemx.com"
+          }
+        ]
+      },
+      "appleid-applemx.us": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.nic.us/appleid-applemx.us"
+          }
+        ]
+      },
+      "appleid-iclou.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/appleid-iclou.com"
+          }
+        ]
+      },
+      "appleid-uk.us": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.nic.us/appleid-uk.us"
+          }
+        ]
+      },
+      "appleid.berlin": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/appleid.berlin"
+          }
+        ]
+      },
+      "appleid.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/appleid.com"
+          }
+        ]
+      },
+      "appleid.hamburg": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/appleid.hamburg"
+          }
+        ]
+      },
+      "appleid.hk": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.hkirc.hk/appleid.hk"
+          }
+        ]
+      },
+      "applemx-icloud.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/applemx-icloud.com"
+          }
+        ]
+      },
+      "applf.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/applf.com"
+          }
+        ]
+      },
+      "applfe.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/applfe.com"
+          }
+        ]
+      },
+      "applle.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/applle.com"
+          }
+        ]
+      },
+      "applw.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/applw.com"
+          }
+        ]
+      },
+      "appule.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/appule.com"
+          }
+        ]
+      },
+      "appye.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/appye.com"
+          }
+        ]
+      },
+      "apyle.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/apyle.com"
+          }
+        ]
+      },
+      "autodesk-support.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "autodesk",
+            "organization": "Autodesk, Inc.",
+            "evidence": "https://rdap.cscglobal.com/dbs/rdap-api/v1/domain/autodesk-support.com"
+          }
+        ]
+      },
+      "icloud-isupport.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloud-isupport.com"
+          }
+        ]
+      },
+      "icloud-sandbox.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloud-sandbox.com"
+          }
+        ]
+      },
+      "icloud.de": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "https://webwhois.denic.de/?lang=en&query=icloud.de"
+          }
+        ]
+      },
+      "icloud.ee": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.tld.ee/icloud.ee"
+          }
+        ]
+      },
+      "icloud.fi": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "https://rdap.fi/rdap/rdap/domain/icloud.fi"
+          }
+        ]
+      },
+      "icloud.fr": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple France",
+            "evidence": "https://rdap.nic.fr/domain/icloud.fr"
+          }
+        ]
+      },
+      "icloud.hu": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Distribution International",
+            "evidence": "https://info.domain.hu/webwhois/en/domain/icloud.hu"
+          }
+        ]
+      },
+      "icloud.ie": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Distribution International Limited",
+            "evidence": "whois://whois.weare.ie/icloud.ie"
+          }
+        ]
+      },
+      "icloud.is": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "https://rdap.isnic.is/rdap/domain/icloud.is"
+          }
+        ]
+      },
+      "icloud.lv": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.nic.lv/icloud.lv"
+          }
+        ]
+      },
+      "icloud.om": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.registry.om/icloud.om"
+          }
+        ]
+      },
+      "icloud.org": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloud.org"
+          }
+        ]
+      },
+      "icloud.pt": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.dns.pt/icloud.pt"
+          }
+        ]
+      },
+      "icloud.se": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "https://internetstiftelsen.se/en/search-domains/?domain=icloud.se"
+          }
+        ]
+      },
+      "icloud.sk": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.sk-nic.sk/icloud.sk"
+          }
+        ]
+      },
+      "icloudads.net": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloudads.net"
+          }
+        ]
+      },
+      "icloudbox.net": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloudbox.net"
+          }
+        ]
+      },
+      "icloudbrowser.net": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloudbrowser.net"
+          }
+        ]
+      },
+      "icloude.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloude.com"
+          }
+        ]
+      },
+      "icloudhome.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloudhome.com"
+          }
+        ]
+      },
+      "icloudmail.net": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloudmail.net"
+          }
+        ]
+      },
+      "icloudmusic.net": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloudmusic.net"
+          }
+        ]
+      },
+      "icloudnet.net": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloudnet.net"
+          }
+        ]
+      },
+      "icloudo.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloudo.com"
+          }
+        ]
+      },
+      "icloudo.de": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "https://webwhois.denic.de/?lang=en&query=icloudo.de"
+          }
+        ]
+      },
+      "icloudo.net": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloudo.net"
+          }
+        ]
+      },
+      "icloudos.de": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "https://webwhois.denic.de/?lang=en&query=icloudos.de"
+          }
+        ]
+      },
+      "icloudos.net": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloudos.net"
+          }
+        ]
+      },
+      "icloudpay.net": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloudpay.net"
+          }
+        ]
+      },
+      "icloudsecure.net": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloudsecure.net"
+          }
+        ]
+      },
+      "icloudsetup.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/icloudsetup.com"
+          }
+        ]
+      },
+      "ids-apple.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/ids-apple.com"
+          }
+        ]
+      },
+      "intell.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "intel",
+            "organization": "Intel Corporation",
+            "evidence": "https://rdap.markmonitor.com/rdap/domain/intell.com"
+          }
+        ]
+      },
+      "ios-icloud.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/ios-icloud.com"
+          }
+        ]
+      },
+      "ipple.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/ipple.com"
+          }
+        ]
+      },
+      "mcisco.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "cisco",
+            "organization": "Cisco Technology Inc.",
+            "evidence": "https://rdap.markmonitor.com/rdap/domain/mcisco.com"
+          }
+        ]
+      },
+      "microsoftaccountguard.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "microsoft",
+            "organization": "Microsoft Corporation",
+            "evidence": "whois://whois.comlaude.com/microsoftaccountguard.com"
+          }
+        ]
+      },
+      "myappleid.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "apple",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/myappleid.com"
+          }
+        ]
+      },
+      "myicloud.net": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/myicloud.net"
+          }
+        ]
+      },
+      "mylcloud.net": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/mylcloud.net"
+          }
+        ]
+      },
+      "tiktokd.net": {
+        "before": [],
+        "after": [
+          {
+            "source": "tiktok",
+            "organization": "TikTok Pte. Ltd.",
+            "evidence": "https://rdap.gandi.net/domain/tiktokd.net"
+          }
+        ]
+      },
+      "tiktokd.org": {
+        "before": [],
+        "after": [
+          {
+            "source": "tiktok",
+            "organization": "TikTok Pte. Ltd.",
+            "evidence": "https://rdap.gandi.net/domain/tiktokd.org"
+          }
+        ]
+      },
+      "tiktokv.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "tiktok",
+            "organization": "TIKTOK LTD",
+            "evidence": "https://rdap.gandi.net/domain/tiktokv.com"
+          }
+        ]
+      },
+      "tiktokv.us": {
+        "before": [],
+        "after": [
+          {
+            "source": "tiktok",
+            "organization": "Tiktok Inc.",
+            "evidence": "whois://whois.nic.us/tiktokv.us"
+          }
+        ]
+      },
+      "tiktokw.us": {
+        "before": [],
+        "after": [
+          {
+            "source": "tiktok",
+            "organization": "Tiktok Inc.",
+            "evidence": "whois://whois.nic.us/tiktokw.us"
+          }
+        ]
+      },
+      "wwwicloud.com": {
+        "before": [],
+        "after": [
+          {
+            "source": "icloud",
+            "organization": "Apple Inc.",
+            "evidence": "whois://whois.comlaude.com/wwwicloud.com"
+          }
+        ]
+      }
+    },
     "normal-services": {},
     "china-cidr-additions": {}
   },

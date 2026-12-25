@@ -1,10 +1,10 @@
 {
-  "commit": "d2ad8e3164b7c331710b0890520f0176df7e81f2",
+  "commit": "a8e0c69941446c01546cbd35cfb30c18ef4cf0ac",
   "counts": {
-    "ads": 3580,
+    "ads": 3571,
     "site_hosts": 334,
     "sites": 262,
-    "trackers": 1317
+    "trackers": 1314
   },
   "feeds": {
     "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1",
@@ -12,8 +12,8 @@
   },
   "pt": "pt-plugins/PT-depiler",
   "sha256": {
-    "peter-lowe-tracking.hosts": "7929a0dab0d399dc6014cfb9283f3d1d3b2f1c9bde0b4a402075a293b0983dd1",
-    "peter-lowe.hosts": "1ea0f6a5dab6cbbfaa2eb0875e993326644726ff4fc67f7c27843f11b911aa13",
+    "peter-lowe-tracking.hosts": "6fc82594d88787045350c4cd89517f7ba41a09fb167f0137f7476d5c63715935",
+    "peter-lowe.hosts": "2474378733b729f381f33b9d13843b84eebba9b1a967ea1f22dc64d9fa6be252",
     "pt-sites.json": "500ca4f1ac1d08fe0e49a4704babb16ce566f26fe7cb0b6fabf25b7939bf1747"
   }
 }

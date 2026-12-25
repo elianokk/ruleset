@@ -1580,7 +1580,7 @@
       ]
     ]
   },
-  "raw_records": 41629,
+  "raw_records": 41677,
   "parse_errors": [],
   "category_files_scanned": [
     "category-acg",
@@ -1605,6 +1605,7 @@
     "category-blog-cn",
     "category-bourse-ir",
     "category-browser-!cn",
+    "category-captcha",
     "category-cas",
     "category-cdn-!cn",
     "category-cdn-cn",
@@ -1706,7 +1707,7 @@
     "category-web-archive",
     "category-wiki-cn"
   ],
-  "source_tags": 1563,
+  "source_tags": 1564,
   "generated": 1993,
   "empty_no_facts": 22,
   "source_region_conflicts": [
@@ -21173,7 +21174,7 @@
       "status": "merged-additively"
     }
   ],
-  "source_disposition_count": 1563,
+  "source_disposition_count": 1564,
   "brand_bundles": [
     {
       "name": "Google",

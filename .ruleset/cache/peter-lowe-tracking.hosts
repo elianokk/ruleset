@@ -3,7 +3,7 @@
 # For more information about this list, see: https://pgl.yoyo.org/adservers/
 # ----
 # last updated:           Fri, 18 Dec 2026 18:55:06 GMT
-# entries:                1317
+# entries:                1314
 # format:                 hosts (hosts -- in hosts file format)
 # credits:                Peter Lowe - pgl@yoyo.org - https://pgl.yoyo.org/ - https://twitter.com/pgl
 # this URL:               https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1
@@ -59,7 +59,6 @@
 127.0.0.1 adktrack124.xyz
 127.0.0.1 adlooxtracking.com
 127.0.0.1 adme2.click
-127.0.0.1 ads-impressions.com
 127.0.0.1 ads.samsung.com
 127.0.0.1 ads.smartclick.com
 127.0.0.1 adsmartracker.com
@@ -71,7 +70,6 @@
 127.0.0.1 adventurousamount.com
 127.0.0.1 advertracker.com
 127.0.0.1 aerialapps.com
-127.0.0.1 affectionknit.com
 127.0.0.1 affiliatetracking.com
 127.0.0.1 affiliatetracking.net
 127.0.0.1 afflnx.com
@@ -187,6 +185,7 @@
 127.0.0.1 bizzclick.com
 127.0.0.1 bleachbubble.com
 127.0.0.1 blogcounter.de
+127.0.0.1 bluenest.net
 127.0.0.1 blushingbeast.com
 127.0.0.1 blushingbread.com
 127.0.0.1 boilingmadsoup.com
@@ -238,7 +237,6 @@
 127.0.0.1 chargecracker.com
 127.0.0.1 chartbeat.com
 127.0.0.1 chartbeat.net
-127.0.0.1 checkmyimp.com
 127.0.0.1 cherriescare.com
 127.0.0.1 childlikecrowd.com
 127.0.0.1 chillingtofu.com
@@ -384,7 +382,6 @@
 127.0.0.1 curbminers.com
 127.0.0.1 curiousmetal.com
 127.0.0.1 curveshore.com
-127.0.0.1 cushiondrum.com
 127.0.0.1 customerevents.netflix.com
 127.0.0.1 customers.kameleoon.com
 127.0.0.1 cutechin.com
@@ -741,7 +738,6 @@
 127.0.0.1 mousestats.com
 127.0.0.1 movemeal.com
 127.0.0.1 mtrcs.samba.tv
-127.0.0.1 mtrtb.com
 127.0.0.1 munchkin.marketo.net
 127.0.0.1 mundanenail.com
 127.0.0.1 mushroomgods.com
@@ -983,6 +979,7 @@
 127.0.0.1 shiveringspot.com
 127.0.0.1 shiverscissors.com
 127.0.0.1 shockinggrass.com
+127.0.0.1 shredform.com
 127.0.0.1 shrillspoon.com
 127.0.0.1 shxtrk.com
 127.0.0.1 sicksmash.com
@@ -1283,7 +1280,6 @@
 127.0.0.1 vibrantsundown.com
 127.0.0.1 video-stats.video.google.com
 127.0.0.1 vilenexus.com
-127.0.0.1 virtualvincent.com
 127.0.0.1 volatilevessel.com
 127.0.0.1 voluumtrk2.com
 127.0.0.1 vtrk.dv.tech
@@ -1305,6 +1301,7 @@
 127.0.0.1 wholepagecache.com
 127.0.0.1 wickedreports.com
 127.0.0.1 widget.educationdynamics.com
+127.0.0.1 wikiquotations.com
 127.0.0.1 wirecomic.com
 127.0.0.1 witch-counter.de
 127.0.0.1 wittypopcorn.com

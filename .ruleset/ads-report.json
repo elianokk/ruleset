@@ -1,7 +1,7 @@
 {
-  "input_rules": 4500,
+  "input_rules": 4491,
   "input_types": {
-    "DOMAIN": 3580,
+    "DOMAIN": 3571,
     "DOMAIN-SUFFIX": 915,
     "DOMAIN-KEYWORD": 0,
     "DOMAIN-WILDCARD": 4,
@@ -241,7 +241,7 @@
       "total": 2
     }
   },
-  "domain_rules": 4495,
+  "domain_rules": 4486,
   "empty_rulesets": [],
   "precedence": "Business Allow > blocking > regional exceptions > product > brand > general routes",
   "deduplication": "protect verified hosts, then exclude remaining direct matches using every matcher",
@@ -848,7 +848,7 @@
     }
   ],
   "peter_lowe": {
-    "received": 3580,
+    "received": 3571,
     "held": [
       "ads.bing.com",
       "ads.linkedin.com",
@@ -876,8 +876,8 @@
       "googlesyndication.com",
       "googletagmanager.com"
     ],
-    "covered": 3558,
-    "net_new": 3414
+    "covered": 3549,
+    "net_new": 3405
   },
   "source_attribute": "@ads",
   "upstream_raw_records": 845,
@@ -892,56 +892,56 @@
       "coverage_status": "complete",
       "primary": "Ads.yaml",
       "domain_only": "Ads.mrs",
-      "mrs_domain_rules": 4495,
+      "mrs_domain_rules": 4486,
       "additional_rules": 5,
-      "total": 4500
+      "total": 4491
     },
     "Stash": {
       "unrepresented": [],
       "coverage_status": "complete",
       "primary": "Ads.yaml",
       "domain_only": "Ads.mrs",
-      "mrs_domain_rules": 4495,
+      "mrs_domain_rules": 4486,
       "additional_rules": 5,
-      "total": 4500
+      "total": 4491
     },
     "Surge": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
       "coverage_status": "client-limited",
-      "total": 4499
+      "total": 4490
     },
     "Loon": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
       "coverage_status": "client-limited",
-      "total": 4499
+      "total": 4490
     },
     "Quantumult-X": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
       "coverage_status": "client-limited",
-      "total": 4499
+      "total": 4490
     },
     "Egern": {
       "unrepresented": [],
       "coverage_status": "complete",
-      "total": 4500
+      "total": 4491
     },
     "Shadowrocket": {
       "unrepresented": [
         "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$"
       ],
       "coverage_status": "client-limited",
-      "total": 4499
+      "total": 4490
     },
     "sing-box": {
       "unrepresented": [],
       "coverage_status": "complete",
-      "total": 4500
+      "total": 4491
     }
   }
 }

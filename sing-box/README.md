@@ -164,14 +164,14 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | :---: | :---: | :---: | :---: |
 | Business Allow | 28 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Business%20Allow.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Business%20Allow.json) | 2026/12/12 |
 | pcdn | 272 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/pcdn.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/pcdn.json) | 2026/12/25 |
-| Ads | 4,500 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ads.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ads.json) | 2026/12/25 |
-| Trackers | 1,362 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Trackers.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Trackers.json) | 2026/12/20 |
+| Ads | 4,491 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ads.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ads.json) | 2026/12/25 |
+| Trackers | 1,359 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Trackers.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Trackers.json) | 2026/12/25 |
 | Analytics | 55 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Analytics.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Analytics.json) | 2026/12/19 |
 | Telemetry | 245 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Telemetry.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Telemetry.json) | 2026/12/15 |
 | WinSpy | 7 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WinSpy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WinSpy.json) | 2026/12/13 |
 | HTTPDNS | 47 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HTTPDNS.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HTTPDNS.json) | 2026/12/13 |
 | Hijacking | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hijacking.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hijacking.json) | 2026/12/13 |
-| Privacy | 1,615 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Privacy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Privacy.json) | 2026/12/20 |
+| Privacy | 1,612 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Privacy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Privacy.json) | 2026/12/25 |
 
 [DNS 加速清单与异常应答过滤](../DNS/README.md) 仅用于解析设置。
 
@@ -843,7 +843,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Gate IO | 8 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gate%20IO.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gate%20IO.json) | 2026/12/11 |
 | Gcores | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gcores.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gcores.json) | 2026/12/23 |
 | GeckoTerminal | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GeckoTerminal.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GeckoTerminal.json) | 2026/12/13 |
-| geetest | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/geetest.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/geetest.json) | 2026/12/11 |
+| geetest | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/geetest.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/geetest.json) | 2026/12/25 |
 | GeForce NOW | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GeForce%20NOW.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GeForce%20NOW.json) | 2026/12/11 |
 | Gemfury | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gemfury.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gemfury.json) | 2026/12/13 |
 | Gemini Exchange | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gemini%20Exchange.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gemini%20Exchange.json) | 2026/12/11 |

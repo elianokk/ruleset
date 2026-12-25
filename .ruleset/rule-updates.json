@@ -7146,8 +7146,8 @@
       "updated_at_utc": "2026-12-11T03:53:22+00:00"
     },
     "geetest": {
-      "sha256": "9ca79c4c661054d156fbe70febb08ece3e056a2f527fe06dab45bd7336a85939",
-      "updated_at_utc": "2026-12-11T03:53:22+00:00"
+      "sha256": "44f3690489c477a91f031cb991bf70e0633c7cf98a62d07f4b143ccb1c962f3e",
+      "updated_at_utc": "2026-12-25T12:19:59.858373+00:00"
     },
     "getui": {
       "sha256": "6e2f969272d864d946d3d7293347ef7477e2b7574d4415feb03bf057f038b51f",
@@ -7938,12 +7938,12 @@
       "updated_at_utc": "2026-12-25T04:50:21.475122+00:00"
     },
     "Ads": {
-      "sha256": "ba937f1c11af1d95b9633da39c2293100a2f5ef1ad67bd4d3b1a0a0b5645a725",
-      "updated_at_utc": "2026-12-25T04:50:21.475122+00:00"
+      "sha256": "6644d618fea68b5cfe981a88f262c4f3b7c61303492471d5f2a8c6a5ceec6a7a",
+      "updated_at_utc": "2026-12-25T12:19:59.858373+00:00"
     },
     "Trackers": {
-      "sha256": "38b6a89aca63eabeb89e08941a1c2e1941845d11a4d9a6a10bf34891cfd4524b",
-      "updated_at_utc": "2026-12-20T01:30:45.320835+00:00"
+      "sha256": "b844f05d5b2e4fae4e26cdd9bf751d5772ffe3a525347769ddda971ba0c257af",
+      "updated_at_utc": "2026-12-25T12:19:59.858373+00:00"
     },
     "Analytics": {
       "sha256": "c35aac5d61a664963a147798609dd34dcebab698cb2b4e31abc746befff56903",
@@ -7966,8 +7966,8 @@
       "updated_at_utc": "2026-12-13T10:41:46.071199+00:00"
     },
     "Privacy": {
-      "sha256": "9949e1aa16db352dc74e3725783556fd82b37e65eba70662eebc5bab5d01678f",
-      "updated_at_utc": "2026-12-20T01:30:45.320835+00:00"
+      "sha256": "904488819227c45bcb0cc20e3df92e06fa3faa70110ca0d90a55116c4bd4e5c9",
+      "updated_at_utc": "2026-12-25T12:19:59.858373+00:00"
     },
     "Alibaba AI Intl": {
       "sha256": "28a777d01583621ed8505efa745459948be5cf7664e21c68c73b1c40943a7a06",

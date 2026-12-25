@@ -3959,8 +3959,8 @@
       "Foreign Direct"
     ],
     "exact": 225,
-    "suffix": 8857,
-    "domain_rules": 9082,
+    "suffix": 8859,
+    "domain_rules": 9084,
     "path": "canonical/China.canonical.txt",
     "status": "generated",
     "preserve_suffix": [
@@ -4650,8 +4650,8 @@
       "Domestic aggregate"
     ],
     "exact": 118,
-    "suffix": 8489,
-    "domain_rules": 8607,
+    "suffix": 8491,
+    "domain_rules": 8609,
     "path": "canonical/China-Native.canonical.txt",
     "status": "generated",
     "preserve_suffix": [
@@ -22157,8 +22157,8 @@
       "China-Native"
     ],
     "exact": 1,
-    "suffix": 1,
-    "domain_rules": 2,
+    "suffix": 3,
+    "domain_rules": 4,
     "path": "canonical/geetest.canonical.txt",
     "status": "generated"
   },

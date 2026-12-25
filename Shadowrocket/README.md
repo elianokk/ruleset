@@ -164,14 +164,14 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | :---: | :---: | :---: | :---: |
 | Business Allow | 28 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Business%20Allow.list) | 2026/12/12 |
 | pcdn | 272 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/pcdn.list) | 2026/12/25 |
-| Ads | 4,499 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ads.list) | 2026/12/25 |
-| Trackers | 1,362 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Trackers.list) | 2026/12/20 |
+| Ads | 4,490 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ads.list) | 2026/12/25 |
+| Trackers | 1,359 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Trackers.list) | 2026/12/25 |
 | Analytics | 55 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Analytics.list) | 2026/12/19 |
 | Telemetry | 245 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Telemetry.list) | 2026/12/15 |
 | WinSpy | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/WinSpy.list) | 2026/12/13 |
 | HTTPDNS | 47 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/HTTPDNS.list) | 2026/12/13 |
 | Hijacking | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Hijacking.list) | 2026/12/13 |
-| Privacy | 1,615 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Privacy.list) | 2026/12/20 |
+| Privacy | 1,612 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Privacy.list) | 2026/12/25 |
 
 [DNS 加速清单与异常应答过滤](../DNS/README.md) 仅用于解析设置。
 
@@ -843,7 +843,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Gate IO | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Gate%20IO.list) | 2026/12/11 |
 | Gcores | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Gcores.list) | 2026/12/23 |
 | GeckoTerminal | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/GeckoTerminal.list) | 2026/12/13 |
-| geetest | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/geetest.list) | 2026/12/11 |
+| geetest | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/geetest.list) | 2026/12/25 |
 | GeForce NOW | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/GeForce%20NOW.list) | 2026/12/11 |
 | Gemfury | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Gemfury.list) | 2026/12/13 |
 | Gemini Exchange | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Gemini%20Exchange.list) | 2026/12/11 |

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 1615
+# Updated: 2026/12/25
+# Rule Count: 1612
 
 host,24log.com,reject
 host,24pm-affiliation.com,reject
@@ -52,7 +52,6 @@ host,adformdsp.net,reject
 host,adktrack124.xyz,reject
 host,adlooxtracking.com,reject
 host,adme2.click,reject
-host,ads-impressions.com,reject
 host,ads-sg.business-tiktok.com.edgesuite.net,reject
 host,ads-ttp2.tiktokw.eu.edgesuite.net,reject
 host,ads-ttp2.us.tiktok.com,reject
@@ -71,7 +70,6 @@ host,adtrk1.com,reject
 host,adventurousamount.com,reject
 host,advertracker.com,reject
 host,aerialapps.com,reject
-host,affectionknit.com,reject
 host,affiliatetracking.com,reject
 host,affiliatetracking.net,reject
 host,afflnx.com,reject
@@ -205,6 +203,7 @@ host,birthdaybelief.com,reject
 host,bizzclick.com,reject
 host,bleachbubble.com,reject
 host,blogcounter.de,reject
+host,bluenest.net,reject
 host,blushingbeast.com,reject
 host,blushingbread.com,reject
 host,boilingmadsoup.com,reject
@@ -257,7 +256,6 @@ host,chalkdream.com,reject
 host,chargecracker.com,reject
 host,chartbeat.com,reject
 host,chartbeat.net,reject
-host,checkmyimp.com,reject
 host,cherriescare.com,reject
 host,childlikecrowd.com,reject
 host,chillingtofu.com,reject
@@ -404,7 +402,6 @@ host,crystalboulevard.com,reject
 host,curbminers.com,reject
 host,curiousmetal.com,reject
 host,curveshore.com,reject
-host,cushiondrum.com,reject
 host,customerevents.netflix.com,reject
 host,customers.kameleoon.com,reject
 host,cutechin.com,reject
@@ -798,7 +795,6 @@ host,motionlessmeeting.com,reject
 host,mousestats.com,reject
 host,movemeal.com,reject
 host,mtrcs.samba.tv,reject
-host,mtrtb.com,reject
 host,munchkin.marketo.net,reject
 host,mundanenail.com,reject
 host,mushroomgods.com,reject
@@ -1070,6 +1066,7 @@ host,shinystat.com,reject
 host,shiveringspot.com,reject
 host,shiverscissors.com,reject
 host,shockinggrass.com,reject
+host,shredform.com,reject
 host,shrillspoon.com,reject
 host,shxtrk.com,reject
 host,sicksmash.com,reject
@@ -1381,7 +1378,6 @@ host,vgnp3trk.com,reject
 host,vibrantsundown.com,reject
 host,video-stats.video.google.com,reject
 host,vilenexus.com,reject
-host,virtualvincent.com,reject
 host,volatilevessel.com,reject
 host,voluumtrk2.com,reject
 host,vtrk.dv.tech,reject
@@ -1404,6 +1400,7 @@ host,whisperingsummit.com,reject
 host,wholepagecache.com,reject
 host,wickedreports.com,reject
 host,widget.educationdynamics.com,reject
+host,wikiquotations.com,reject
 host,wirecomic.com,reject
 host,witch-counter.de,reject
 host,wittypopcorn.com,reject

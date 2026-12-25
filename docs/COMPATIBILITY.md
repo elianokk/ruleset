@@ -54,22 +54,22 @@ AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI
 | pcdn | Egern | 182 | 272 | 0 |
 | pcdn | Shadowrocket | 182 | 272 | 1 |
 | pcdn | sing-box | 182 | 272 | 0 |
-| Ads | Mihomo | 4,495 | 4,500 | 0 |
-| Ads | Stash | 4,495 | 4,500 | 0 |
-| Ads | Surge | 4,495 | 4,499 | 1 |
-| Ads | Loon | 4,495 | 4,499 | 1 |
-| Ads | Quantumult X | 4,495 | 4,499 | 1 |
-| Ads | Egern | 4,495 | 4,500 | 0 |
-| Ads | Shadowrocket | 4,495 | 4,499 | 1 |
-| Ads | sing-box | 4,495 | 4,500 | 0 |
-| Trackers | Mihomo | 1,362 | 1,362 | 0 |
-| Trackers | Stash | 1,362 | 1,362 | 0 |
-| Trackers | Surge | 1,362 | 1,362 | 0 |
-| Trackers | Loon | 1,362 | 1,362 | 0 |
-| Trackers | Quantumult X | 1,362 | 1,362 | 0 |
-| Trackers | Egern | 1,362 | 1,362 | 0 |
-| Trackers | Shadowrocket | 1,362 | 1,362 | 0 |
-| Trackers | sing-box | 1,362 | 1,362 | 0 |
+| Ads | Mihomo | 4,486 | 4,491 | 0 |
+| Ads | Stash | 4,486 | 4,491 | 0 |
+| Ads | Surge | 4,486 | 4,490 | 1 |
+| Ads | Loon | 4,486 | 4,490 | 1 |
+| Ads | Quantumult X | 4,486 | 4,490 | 1 |
+| Ads | Egern | 4,486 | 4,491 | 0 |
+| Ads | Shadowrocket | 4,486 | 4,490 | 1 |
+| Ads | sing-box | 4,486 | 4,491 | 0 |
+| Trackers | Mihomo | 1,359 | 1,359 | 0 |
+| Trackers | Stash | 1,359 | 1,359 | 0 |
+| Trackers | Surge | 1,359 | 1,359 | 0 |
+| Trackers | Loon | 1,359 | 1,359 | 0 |
+| Trackers | Quantumult X | 1,359 | 1,359 | 0 |
+| Trackers | Egern | 1,359 | 1,359 | 0 |
+| Trackers | Shadowrocket | 1,359 | 1,359 | 0 |
+| Trackers | sing-box | 1,359 | 1,359 | 0 |
 | Analytics | Mihomo | 55 | 55 | 0 |
 | Analytics | Stash | 55 | 55 | 0 |
 | Analytics | Surge | 55 | 55 | 0 |
@@ -110,14 +110,14 @@ AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI
 | Hijacking | Egern | 2 | 2 | 0 |
 | Hijacking | Shadowrocket | 2 | 2 | 0 |
 | Hijacking | sing-box | 2 | 2 | 0 |
-| Privacy | Mihomo | 1,615 | 1,615 | 0 |
-| Privacy | Stash | 1,615 | 1,615 | 0 |
-| Privacy | Surge | 1,615 | 1,615 | 0 |
-| Privacy | Loon | 1,615 | 1,615 | 0 |
-| Privacy | Quantumult X | 1,615 | 1,615 | 0 |
-| Privacy | Egern | 1,615 | 1,615 | 0 |
-| Privacy | Shadowrocket | 1,615 | 1,615 | 0 |
-| Privacy | sing-box | 1,615 | 1,615 | 0 |
+| Privacy | Mihomo | 1,612 | 1,612 | 0 |
+| Privacy | Stash | 1,612 | 1,612 | 0 |
+| Privacy | Surge | 1,612 | 1,612 | 0 |
+| Privacy | Loon | 1,612 | 1,612 | 0 |
+| Privacy | Quantumult X | 1,612 | 1,612 | 0 |
+| Privacy | Egern | 1,612 | 1,612 | 0 |
+| Privacy | Shadowrocket | 1,612 | 1,612 | 0 |
+| Privacy | sing-box | 1,612 | 1,612 | 0 |
 
 ## 各客户端订阅中略过的原式
 

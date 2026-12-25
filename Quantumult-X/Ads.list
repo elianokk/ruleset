@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/25
-# Rule Count: 4499
+# Rule Count: 4490
 
 host,1-1ads.com,reject
 host,101com.com,reject
@@ -333,10 +333,8 @@ host,ads-dev.pinterest.com,reject
 host,ads-game-187f4.firebaseapp.com,reject
 host,ads-gate.wildberries.ru,reject
 host,ads-img.mozilla.org,reject
-host,ads-impressions.com,reject
 host,ads-integration.rustore.ru,reject
 host,ads-media.wildberries.ru,reject
-host,ads-monitor.xyz,reject
 host,ads.365.mk,reject
 host,ads.5ci.lt,reject
 host,ads.73dpi.com,reject
@@ -593,7 +591,6 @@ host,ads.yango.com,reject
 host,ads.yimg.com,reject
 host,ads.yldmgrimg.net,reject
 host,ads.yumenetworks.com,reject
-host,ads.zorvec.name,reject
 host,ads1-adnow.com,reject
 host,ads1.msn.com,reject
 host,ads1.virtual-nights.com,reject
@@ -822,7 +819,6 @@ host,adzestocp.com,reject
 host,aerialapps.com,reject
 host,af-ad.co.uk,reject
 host,affec.tv,reject
-host,affectionknit.com,reject
 host,affili.net,reject
 host,affiliate.1800flowers.com,reject
 host,affiliate.dtiserv.com,reject
@@ -960,7 +956,6 @@ host,aromamirror.com,reject
 host,as.webmd.com,reject
 host,as2.adserverhd.com,reject
 host,aserv.motorsgate.com,reject
-host,asewlfjqwlflkew.com,reject
 host,askdriver.com,reject
 host,aso1.net,reject
 host,assets1.exgfnetwork.com,reject
@@ -1122,6 +1117,7 @@ host,bloodhound.spotify.com,reject
 host,blueconic.com,reject
 host,blueconic.net,reject
 host,bluelithium.com,reject
+host,bluenest.net,reject
 host,bluewhaleweb.com,reject
 host,blushingbeast.com,reject
 host,blushingbread.com,reject
@@ -1234,7 +1230,6 @@ host,chargecracker.com,reject
 host,chart.dk,reject
 host,chartbeat.com,reject
 host,chartbeat.net,reject
-host,checkmyimp.com,reject
 host,checkstat.nl,reject
 host,cherriescare.com,reject
 host,childlikecrowd.com,reject
@@ -1447,7 +1442,6 @@ host,curbminers.com,reject
 host,curiousmetal.com,reject
 host,curtaincows.com,reject
 host,curveshore.com,reject
-host,cushiondrum.com,reject
 host,customad.cnn.com,reject
 host,customads.co,reject
 host,customerevents.netflix.com,reject
@@ -1504,7 +1498,6 @@ host,direct-promo.pro,reject
 host,directaclick.com,reject
 host,directorym.com,reject
 host,discountclick.com,reject
-host,discover-tech.io,reject
 host,discreetfield.com,reject
 host,disney.my.sentry.io,reject
 host,displayvertising.com,reject
@@ -2292,7 +2285,6 @@ host,mrskincash.com,reject
 host,mstrlytcs.com,reject
 host,mtrcs.samba.tv,reject
 host,mtree.com,reject
-host,mtrtb.com,reject
 host,munchkin.marketo.net,reject
 host,mundanenail.com,reject
 host,mushroomgods.com,reject
@@ -2317,7 +2309,6 @@ host,mysketchpad.com,reject
 host,mystat-in.net,reject
 host,mystat.pl,reject
 host,mytop-in.net,reject
-host,myweb3id.io,reject
 host,n69.com,reject
 host,naj.sk,reject
 host,nakedly.ai,reject
@@ -2540,7 +2531,6 @@ host,pixel.yandex.com,reject
 host,placed.com,reject
 host,placeframe.com,reject
 host,placidactivity.com,reject
-host,platc-tester.com,reject
 host,plausible.avris.it,reject
 host,plausibleio.workers.dev,reject
 host,play4traffic.com,reject
@@ -2903,6 +2893,7 @@ host,shiveringspot.com,reject
 host,shiverscissors.com,reject
 host,shockinggrass.com,reject
 host,shoppingads.com,reject
+host,shredform.com,reject
 host,shrillspoon.com,reject
 host,shxtrk.com,reject
 host,sicksmash.com,reject
@@ -3424,7 +3415,6 @@ host,videoegg.com,reject
 host,vidora.com,reject
 host,view4cash.de,reject
 host,vilenexus.com,reject
-host,virtualvincent.com,reject
 host,visiblemeasures.com,reject
 host,visistat.com,reject
 host,visitbox.de,reject
@@ -3490,6 +3480,7 @@ host,widget.educationdynamics.com,reject
 host,widget.privy.com,reject
 host,widgets.teads-xo.com,reject
 host,wikia-ads.wikia.com,reject
+host,wikiquotations.com,reject
 host,win.iqm.com,reject
 host,window.nixnet.cz,reject
 host,wintricksbanner.googlepages.com,reject

@@ -164,14 +164,14 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | :---: | :---: | :---: | :---: |
 | Business Allow | 28 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Business%20Allow.mrs) | 2026/12/12 |
 | pcdn | 272 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pcdn.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pcdn.mrs) | 2026/12/25 |
-| Ads | 4,500 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.mrs) | 2026/12/25 |
-| Trackers | 1,362 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trackers.mrs) | 2026/12/20 |
+| Ads | 4,491 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.mrs) | 2026/12/25 |
+| Trackers | 1,359 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trackers.mrs) | 2026/12/25 |
 | Analytics | 55 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Analytics.mrs) | 2026/12/19 |
 | Telemetry | 245 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Telemetry.mrs) | 2026/12/15 |
 | WinSpy | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/WinSpy.mrs) | 2026/12/13 |
 | HTTPDNS | 47 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/HTTPDNS.mrs) | 2026/12/13 |
 | Hijacking | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Hijacking.mrs) | 2026/12/13 |
-| Privacy | 1,615 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Privacy.mrs) | 2026/12/20 |
+| Privacy | 1,612 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Privacy.mrs) | 2026/12/25 |
 
 [DNS 加速清单与异常应答过滤](../DNS/README.md) 仅用于解析设置。
 
@@ -843,7 +843,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Gate IO | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gate%20IO.mrs) | 2026/12/11 |
 | Gcores | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gcores.mrs) | 2026/12/23 |
 | GeckoTerminal | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GeckoTerminal.mrs) | 2026/12/13 |
-| geetest | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/geetest.mrs) | 2026/12/11 |
+| geetest | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/geetest.mrs) | 2026/12/25 |
 | GeForce NOW | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/GeForce%20NOW.mrs) | 2026/12/11 |
 | Gemfury | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gemfury.mrs) | 2026/12/13 |
 | Gemini Exchange | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Gemini%20Exchange.mrs) | 2026/12/11 |
