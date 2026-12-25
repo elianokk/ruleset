@@ -58,9 +58,9 @@ Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社�
 
 ## 待复核域名
 
-[注册资料](../.ruleset/registry/registration-evidence.json)按 2026-12-15 的查询结果记录。待核对域名中，134 个登记在 Meta 或 Instagram 名下。另有 0 个域名的来源或匹配范围与登记时不同。登记信息无法确认登录、支付等用途。这些域名继续留在复核清单，放行规则不变。
+按[逐组登记资料](../.ruleset/registry/registration-evidence.json)核对至 2026-12-25，已有 208 个域名按注册主体确认现有服务归属，列在 `registered_services`。这项确认只适用于登记的来源、属性、后缀和订阅组合。单凭注册信息不会新增产品、直连或业务放行。当前有 0 个域名因来源、属性或匹配范围改变需要重审。
 
-以下订阅中的候选域名还缺少与当前规则范围一致的登记证据。Facebook 8 个、Instagram 1 个、PayPal 44 个。
+下列订阅仍有名称候选待审，按订阅统计。补查到持有人后，登录或支付等用途仍需单独核对。Facebook 8 个、Instagram 1 个、PayPal 44 个。
 
 [Meta 已停用 CrowdTangle](https://about.fb.com/news/2023/11/new-tools-to-support-independent-research/)。[Workplace 已于 2026 年 5 月 31 日关闭](https://about.fb.com/news/2021/10/workplace-fifth-birthday/)。`Facebook`、`Meta` 和 `Social Intl` 已移除这两项服务的后缀。[Google 宣布停用 iGoogle](https://blog.google/company-news/inside-google/company-announcements/spring-cleaning-in-summer/)和[消费者版 Google+](https://blog.google/technology/safety-security/expediting-changes-google-plus/)。`igoogle.com` 保持原有范围，继续复核。Google+ 只保留跳转到 Google Workspace 公告的 `googleplus.com` 和 `www.googleplus.com` 两个精确入口，其他子域不再随父域归入 `Google`。
 
@@ -68,11 +68,11 @@ Kakao 的共享登录和 API 归品牌总订阅。KakaoTalk 通用链接归社�
 
 [分类时暂缓](../.ruleset/quality-held.json) 45 条来源记录。[大陆补充清单](../region-conflicts.json)另有 173 个域名暂缓加入本土直连，其中 0 个因名称需要核实。
 
-人工复核清单暂时跳过 fastoo 当前快照中的同名域名。区域冲突和拦截规则仍照常核对。目前有 268 个域名因近似拼写、账户或服务名称、历史产品等原因待核对。其中 117 个见于 Facebook。名称相似只能作为复核线索。
+人工复核清单暂时跳过 fastoo 当前快照中的同名域名。区域冲突和拦截规则仍照常核对。目前有 85 个域名因近似拼写、账户或服务名称、历史产品等原因待核对。其中 8 个见于 Facebook。名称相似只能作为复核线索。
 
-本次风险门禁识别 268 条候选，较上次发布新增 0 条。新增或范围变化的候选不会自动进入发布结果，须先完成来源、用途和匹配范围复核。
+本次风险门禁识别 85 条候选，较上次发布新增 0 条。新增或范围变化的候选不会自动进入发布结果，须先完成来源、用途和匹配范围复核。
 
-[Apple 网络说明](https://support.apple.com/en-us/101555)列出了账户认证、iCloud 和中国区服务的地址。`iCloud` 移出 43 个用途未明的后缀，`Apple Account` 移出 11 个。这些后缀保留在 `Apple`，详见 `apple_brand_only`。其中 32 个未计入前面的名称复核数，另列在 `icloud_usage_review`。
+[Apple 网络说明](https://support.apple.com/en-us/101555)列出了账户认证、iCloud 和中国区服务的地址。`iCloud` 移出 43 个用途未明的后缀，`Apple Account` 移出 11 个。这些后缀保留在 `Apple`，详见 `apple_brand_only`。其中 7 个仍缺主体或用途证据，且未计入前面的名称复核数，另列在 `icloud_usage_review`。
 
 `iCloud` 覆盖 CloudKit、Live Photos、iWork 和相关 DNS。CloudKit 也用于 macOS 应用公证。`Apple Account` 只匹配五个登录主机。中国区 iCloud 仍归 `Apple CN`，共用下载域名 `cdn-apple.com` 继续单独分流。
 

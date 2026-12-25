@@ -510,6 +510,13 @@ class PublicationTests(unittest.TestCase):
             diff = registry_changes('registration-evidence', old, new)
             self.assertEqual(diff['example.org']['before'][0]['evidence'], 'https://one.test/example.org')
 
+    def test_registration_evidence_per_provider(self):
+        row = dict(source='apple', organization='Apple Inc.', hosts=['appleid.hk'])
+        old = dict(evidence='https://one.test/{HOST}', groups=[row])
+        new = dict(old, groups=[dict(row, evidence='whois://whois.hkirc.hk/{HOST}')])
+        diff = registry_changes('registration-evidence', old, new)
+        self.assertEqual(diff['appleid.hk']['after'][0]['evidence'], 'whois://whois.hkirc.hk/appleid.hk')
+
     def test_same_name_pending_counts_separate_group_transfers(self):
         key = 'suffix:one.test'
         old = {'A': {'open': [key]}, 'B': {'blocked': [key]}}

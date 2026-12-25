@@ -737,7 +737,7 @@ class RegistrationAndEndpointTests(unittest.TestCase):
         host = 'facebok.com'
         records = {host: ('facebook', 'Meta Platforms, Inc.')}
         names = ('Facebook', 'Meta', 'Social Intl')
-        facts = {n: [fact(host, 'suffix', 'facebook')] for n in names}
+        facts = {n: [('suffix', host, {'source': 'facebook', 'raw': host})] for n in names}
         scopes = {n: {('suffix', host)} for n in names}
         review, = quality_report.candidates(scopes, facts, registrations=records)
         self.assertEqual(review['registrant'], 'Meta Platforms, Inc.')
@@ -752,7 +752,7 @@ class RegistrationAndEndpointTests(unittest.TestCase):
         for kind, source, destination in [('exact', 'instagram', names), ('suffix', 'facebook', names),
                                           ('suffix', 'instagram', names[:2])]:
             scopes = {n: {(kind, host)} for n in destination}
-            facts = {n: [fact(host, kind, source)] for n in names}
+            facts = {n: [(kind, host, {'source': source, 'raw': host})] for n in names}
             review, = quality_report.candidates(scopes, facts, registrations=records)
             self.assertNotIn('registrant', review)
             self.assertTrue(review['registration_scope_changed'])
@@ -761,7 +761,75 @@ class RegistrationAndEndpointTests(unittest.TestCase):
         group = dict(source='facebook', organization='Meta Platforms, Inc.', hosts=['facebok.com'])
         for groups in [[group, group], [dict(group, organization='Instagram, LLC')]]:
             with self.assertRaises(BuildError):
-                quality_report.registration_snapshot(dict(date='2026-12-15', groups=groups))
+                quality_report.registration_snapshot(dict(
+                    date='2026-12-15', evidence='https://example.org/{HOST}', groups=groups))
+
+    def test_ownership_only_resolves_the_registered_service(self):
+        host = 'facebok.com'
+        other = 'faceboook.com'
+        names = ('Facebook', 'Meta', 'Social Intl')
+        scopes = {n: {('suffix', host), ('suffix', other)} for n in names}
+        facts = {n: [('suffix', host, {'source': 'facebook', 'raw': host})] for n in names}
+        snapshot = dict(date='2026-12-25', evidence='https://example.org/{HOST}', groups=[
+            dict(source='facebook', organization='Meta Platforms, Inc.', hosts=[host])])
+        approved, pending = quality_report.ownership_review(scopes, facts, set(), snapshot)
+        self.assertEqual([r['host'] for r in approved], [host])
+        self.assertEqual([r['host'] for r in pending], [other])
+        self.assertEqual(approved[0]['subscriptions'], list(names))
+        self.assertFalse(quality_report.verified_use('Facebook', 'suffix', host, 'facebook'))
+        self.assertEqual(len(quarantine(facts, {}, [])), len(names))
+
+    def test_company_registration_does_not_approve_product_scope(self):
+        host = 'icloud.fi'
+        snapshot = dict(date='2026-12-25', groups=[dict(source='icloud', organization='Apple Inc.',
+                        hosts=[host], evidence='https://rdap.fi/rdap/rdap/domain/{HOST}')])
+        scopes = {'Apple': {('suffix', host)}}
+        facts = {'Apple': [('suffix', host, {'source': 'icloud', 'raw': host})]}
+        approved, pending = quality_report.ownership_review(scopes, facts, set(), snapshot)
+        self.assertEqual([r['host'] for r in approved], [host])
+        self.assertFalse(pending)
+        scopes['iCloud'] = scopes['Apple']
+        facts['iCloud'] = facts['Apple']
+        approved, pending = quality_report.ownership_review(scopes, facts, set(), snapshot)
+        self.assertFalse(approved)
+        self.assertTrue(pending[0]['registration_scope_changed'])
+        self.assertTrue(pending[0]['reason'])
+        with patch.object(quality_report, 'previous_risk_candidates', return_value=('base', set())):
+            self.assertEqual(quality_report.risk_gate(pending, 'base')['status'], 'blocked')
+
+    def test_region_change_or_mixed_sources_reopen_registration(self):
+        host = 'tiktokv.com'
+        snapshot = dict(date='2026-12-25', evidence='https://example.org/{HOST}', groups=[
+            dict(source='tiktok', organization='TIKTOK LTD', hosts=[host])])
+        scopes = {n: {('suffix', host)} for n in ('TikTok', 'Media Intl')}
+        facts = {n: [('suffix', host, {'source': 'tiktok', 'raw': host + ' @!cn'})] for n in scopes}
+        approved, pending = quality_report.ownership_review(scopes, facts, set(), snapshot)
+        self.assertEqual([r['host'] for r in approved], [host])
+        self.assertFalse(pending)
+        for modified in ({'source': 'tiktok', 'raw': host + ' @cn'}, {'source': 'tiktok'},
+                         {'source': 'other', 'raw': host + ' @!cn'}):
+            with self.subTest(modified=modified):
+                mixed = {'TikTok': facts['TikTok'] + [('suffix', host, modified)]}
+                approved, pending = quality_report.ownership_review(scopes, facts | mixed, set(), snapshot)
+                self.assertFalse(approved)
+                self.assertTrue(pending[0]['registration_scope_changed'])
+
+    def test_registration_requires_domain_evidence_without_shared_subdomains(self):
+        group = dict(source='apple', organization='Apple Inc.', hosts=['appleid.com'])
+        snapshot = dict(date='2026-12-25', groups=[group])
+        denic = 'https://webwhois.denic.de/?lang=en&query={HOST}'
+        domain = dict(group, hosts=['icloudo.de'], source='icloud', evidence=denic)
+        self.assertEqual(quality_report.registration_snapshot(dict(snapshot, groups=[domain])),
+                         {'icloudo.de': ('icloud', 'Apple Inc.')})
+        for bad in (None, '', 'https://{HOST}', 'https://bad:0/{HOST}', 'https://example.org/abc{HOST}',
+                    'https://example.org/#/{HOST}', 'http://example.org/{HOST}', 'https://example.org/no-host',
+                    'https://example.org/{HOST}/{HOST}'):
+            with self.assertRaises(BuildError):
+                quality_report.registration_snapshot(dict(snapshot, evidence=bad))
+        for host in ('tenant.akadns.net', 'AppleID.com', 'com', '-test.com', 'test-.net', 'appleid.com/path'):
+            with self.assertRaises(BuildError):
+                quality_report.registration_snapshot(dict(snapshot, evidence='whois://whois.example.org/{HOST}',
+                                                           groups=[dict(group, hosts=[host])]))
 
     def test_an_exact_service_cannot_expand_to_itself_or_a_parent_suffix(self):
         from service_policy import check_endpoint_scope

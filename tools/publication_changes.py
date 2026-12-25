@@ -65,8 +65,9 @@ def registry_records(name, data):
                                 tuple(hosts), tuple(sorted(set(row['evidence'])))))
     elif name == 'registration-evidence':
         for row in data['groups']:
+            template = row.get('evidence') or data['evidence']
             for host in row['hosts']:
-                records[host].add((row['source'], row['organization'], data['evidence'].replace('{HOST}', host)))
+                records[host].add((row['source'], row['organization'], template.replace('{HOST}', host)))
     elif name == 'normal-services':
         for row in data:
             records[row['host']].add((tuple(sorted(row.get('targets', ()))), row.get('keyword', ''),
@@ -185,6 +186,7 @@ def report():
         changes[key] = {k: data[k] for k in ('brands', 'products', 'v2fly', 'loyalsoldier', 'national')}
         changes[key].update(unmapped=data['upstream']['counts'], pending=len(data['review_candidates']),
                             icloud_pending=len(data['icloud_usage_review']), held=len(data['held']),
+                            registered_services=len(data.get('registered_services', [])),
                             shared_ips=len(data['ip']['intersections']))
     # Keep added and removed groups distinct from a local subscription rename.
     lock = '.ruleset/cache/loyalsoldier-geosite/lock.json'

@@ -1116,17 +1116,39 @@ def audit_blocking_sources(base, upstream):
     }
 
 
+# These registrations resolve ownership of existing suffixes only. They never
+# create a route, prove login or payment use, or change blocking precedence.
+REGISTRATION_SCOPES = {
+    'facebook': ({'Meta Platforms, Inc.'}, {'Facebook', 'Meta', 'Social Intl'}),
+    'instagram': ({'Meta Platforms, Inc.', 'Instagram, LLC'}, {'Instagram', 'Meta', 'Social Intl'}),
+    'apple': ({'Apple Inc.'}, {'Apple'}),
+    'icloud': ({'Apple Inc.', 'Apple France', 'Apple Distribution International',
+                'Apple Distribution International Limited'}, {'Apple'}),
+    'amazon': ({'Amazon Technologies, Inc.'}, {'Amazon'}),
+    'autodesk': ({'Autodesk, Inc.'}, {'Autodesk'}),
+    'intel': ({'Intel Corporation'}, {'Intel'}),
+    'microsoft': ({'Microsoft Corporation'}, {'Microsoft'}),
+    'cisco': ({'Cisco Technology Inc.'}, {'Cisco'}),
+    'tiktok': ({'TikTok Pte. Ltd.', 'TIKTOK LTD', 'Tiktok Inc.'}, {'TikTok', 'Media Intl'}),
+}
+
+
 def registration_snapshot(data):
-    # Registrant identity does not establish purpose. Never grant a routing or blocker exception.
     date.fromisoformat(data['date'])
-    allowed = {'facebook': {'Meta Platforms, Inc.'}, 'instagram': {'Meta Platforms, Inc.', 'Instagram, LLC'}}
     result = {}
     for group in data['groups']:
         source = group['source']
-        if group['organization'] not in allowed.get(source, ()):
+        if source not in REGISTRATION_SCOPES or group['organization'] not in REGISTRATION_SCOPES[source][0]:
             raise BuildError(f'Unexpected registrant for {source}')
+        date.fromisoformat(group.get('date', data['date']))
+        evidence = group.get('evidence', data.get('evidence'))
+        if (not isinstance(evidence, str) or evidence.count('{HOST}') != 1 or
+                not re.fullmatch(r'(?:https|whois)://[^/?#]+/[^#]*\{HOST\}', evidence) or
+                not evidence.endswith(('/{HOST}', '={HOST}')) or
+                not valid_evidence_url(evidence.replace('whois://', 'https://', 1), https_only=True)):
+            raise BuildError(f'Missing domain registration evidence for {source}')
         for host in group['hosts']:
-            if host in result or host.lower() != host or '.' not in host:
+            if host in result or not re.fullmatch(r'[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?[.][a-z]{2,63}', host):
                 raise BuildError(f'Invalid or duplicate registration record: {host}')
             result[host] = (source, group['organization'])
     return result
@@ -1135,10 +1157,13 @@ def registration_snapshot(data):
 def candidates(scopes, facts, *, managed=frozenset(), registrations=None):
     registrations = registrations or {}
     origins = defaultdict(set)
+    registered_origins = defaultdict(set)
     for name, rows in facts.items():
         for kind, host, meta in rows:
-            if host in VERIFIED or host in registrations:
+            if host in VERIFIED:
                 origins[name, kind, host].add(meta['source'])
+            if host in registrations:
+                registered_origins[name, kind, host].add((meta['source'], meta.get('raw')))
     names = defaultdict(list)
     for name, scope in scopes.items():
         if name in NAMES or name == 'Business Allow':
@@ -1154,19 +1179,34 @@ def candidates(scopes, facts, *, managed=frozenset(), registrations=None):
     result = []
     for host, entries in sorted(names.items()):
         reason = risk(host)
-        if not reason:
+        if not reason and host not in registrations:
             continue
         row = {'host': host, 'reason': reason, 'subscriptions': sorted({n for n, _ in entries})}
         if host in registrations:
             source, organization = registrations[host]
-            expected = {source.capitalize(), 'Meta', 'Social Intl'}
+            expected = REGISTRATION_SCOPES[source][1]
+            raw = host + (' @!cn' if source == 'tiktok' else '')
             if (set(row['subscriptions']) == expected and
-                    all(k == 'suffix' and origins[n, k, host] == {source} for n, k in entries)):
+                    all(k == 'suffix' and registered_origins[n, k, host] == {(source, raw)}
+                        for n, k in entries)):
                 row['registrant'] = organization
+                row['reason'] = reason or '仅确认现有品牌归属，具体用途未核实'
             else:
                 row['registration_scope_changed'] = True
+                row['reason'] = reason or '登记时的来源、属性或范围已变化'
         result.append(row)
     return result
+
+
+def ownership_review(scopes, facts, managed, snapshot):
+    rows = candidates(scopes, facts, managed=managed, registrations=registration_snapshot(snapshot))
+    confirmed, pending = [], []
+    for row in rows:
+        if 'registrant' in row:
+            confirmed.append(row)
+        else:
+            pending.append(row)
+    return confirmed, pending
 
 
 def apple_product_review(scopes, moves, managed):
@@ -1244,11 +1284,11 @@ def audit(build, base, upstream, geo):
     life = json.loads((STATE / 'lifecycle-report.json').read_bytes())
     managed = snapshot_domains()
     snapshot = json.loads((STATE / 'registry/registration-evidence.json').read_bytes())
-    reviews = candidates(scopes, json.loads((STATE / 'all-facts.json').read_bytes()), managed=managed,
-                         registrations=registration_snapshot(snapshot))
+    confirmed, reviews = ownership_review(
+        scopes, json.loads((STATE / 'all-facts.json').read_bytes()), managed, snapshot)
     migrations = json.loads((STATE / 'registry/scope-migrations.json').read_bytes())
     retained = apple_product_review(scopes, migrations, managed)
-    pending_icloud = sorted(set(retained['iCloud']) - {item['host'] for item in reviews})
+    pending_icloud = sorted(set(retained['iCloud']) - {item['host'] for item in reviews + confirmed})
     coverage = json.loads((STATE / 'brand-coverage.json').read_bytes())
     index = brand_review.load()
     reviewed = brand_review.verify_scopes(index, scopes)
@@ -1283,7 +1323,7 @@ def audit(build, base, upstream, geo):
             'overlaps': checked, 'unused_reviews': len(approved) - len(checked), 'example_order': order,
             'held': held, 'regional_holds': len(regional),
             'regional_quality_holds': [x for x in regional if x['action'] == 'held_for_quality_review'],
-            'registration_date': snapshot['date'],
+            'registration_date': snapshot['date'], 'registered_services': confirmed,
             'review_candidates': reviews, 'icloud_usage_review': pending_icloud, 'apple_brand_only': retained,
             'brand_pending': {name: len(rows) for name, rows in
                               coverage['unreviewed_brand_rules'].items()},
@@ -1307,10 +1347,10 @@ def markdown(data):
     retained = data['apple_brand_only']
     suspects = data['review_candidates']
     facebook = sum('Facebook' in r['subscriptions'] for r in suspects)
-    registered = sum('registrant' in r for r in suspects)
+    registered = len(data['registered_services'])
     changed = sum('registration_scope_changed' in r for r in suspects)
     priority = list(data['upstream']['priority_groups'].items())[:5]
-    unconfirmed = Counter(name for row in suspects if 'registrant' not in row
+    unconfirmed = Counter(name for row in suspects
                           for name in ('Facebook', 'Instagram', 'PayPal') if name in row['subscriptions'])
     lines = [
         '# 规则质量报告', '',
@@ -1359,11 +1399,11 @@ def markdown(data):
         '全球站也在使用 `assets2.razerzone.com`，这个主机仍按品牌分流。`MINI` 可在 `BMW` 前单独指定线路。', '',
         '`Zotero` 同时收录在 `Academic`。`Khan Academy` 对托管在 Amazon S3 的课程音频只匹配具体主机。`Udemy` 收录 `udemy.com` 和 `udemycdn.com`，`udemylabs.com` 的用途待核实。', '',
         '## 待复核域名', '',
-        f"[注册资料](../.ruleset/registry/registration-evidence.json)按 {data['registration_date']} 的查询结果记录。"
-        f'待核对域名中，{registered} 个登记在 Meta 或 Instagram 名下。'
-        f'另有 {changed} 个域名的来源或匹配范围与登记时不同。'
-        '登记信息无法确认登录、支付等用途。这些域名继续留在复核清单，放行规则不变。', '',
-        *(['以下订阅中的候选域名还缺少与当前规则范围一致的登记证据。' +
+        f"按[逐组登记资料](../.ruleset/registry/registration-evidence.json)核对至 {data['registration_date']}，"
+        f'已有 {registered} 个域名按注册主体确认现有服务归属，列在 `registered_services`。'
+        '这项确认只适用于登记的来源、属性、后缀和订阅组合。单凭注册信息不会新增产品、直连或业务放行。'
+        f'当前有 {changed} 个域名因来源、属性或匹配范围改变需要重审。', '',
+        *(['下列订阅仍有名称候选待审，按订阅统计。补查到持有人后，登录或支付等用途仍需单独核对。' +
            '、'.join(f'{name} {count} 个' for name, count in sorted(unconfirmed.items())) + '。', '']
           if unconfirmed else []),
         '[Meta 已停用 CrowdTangle](https://about.fb.com/news/2023/11/new-tools-to-support-independent-research/)。'
@@ -1386,7 +1426,7 @@ def markdown(data):
         "[Apple 网络说明](https://support.apple.com/en-us/101555)列出了账户认证、iCloud 和中国区服务的地址。"
         f"`iCloud` 移出 {len(retained['iCloud'])} 个用途未明的后缀，`Apple Account` 移出 {len(retained['Apple Account'])} 个。"
         '这些后缀保留在 `Apple`，详见 `apple_brand_only`。'
-        f"其中 {len(data['icloud_usage_review'])} 个未计入前面的名称复核数，另列在 `icloud_usage_review`。", '',
+        f"其中 {len(data['icloud_usage_review'])} 个仍缺主体或用途证据，且未计入前面的名称复核数，另列在 `icloud_usage_review`。", '',
         '`iCloud` 覆盖 CloudKit、Live Photos、iWork 和相关 DNS。CloudKit 也用于 macOS 应用公证。`Apple Account` 只匹配五个登录主机。'
         '中国区 iCloud 仍归 `Apple CN`，共用下载域名 `cdn-apple.com` 继续单独分流。', '',
         '## IP 网段交叉', '',

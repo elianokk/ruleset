@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-25",
   "evidence": "https://rdap.registrarsec.com/rdap/domain/{HOST}",
   "groups": [
     {
@@ -152,6 +152,248 @@
         "instamgram.com",
         "instangram.com",
         "theinstagramhack.com"
+      ]
+    },
+    {
+      "source": "amazon",
+      "organization": "Amazon Technologies, Inc.",
+      "evidence": "https://rdap.markmonitor.com/rdap/domain/{HOST}",
+      "hosts": [
+        "amazondevicesupport.com"
+      ]
+    },
+    {
+      "source": "apple",
+      "organization": "Apple Inc.",
+      "evidence": "whois://whois.comlaude.com/{HOST}",
+      "hosts": [
+        "a0pple.net",
+        "ap0le.com",
+        "aple.com",
+        "apole.com",
+        "app0le.com",
+        "appl-e.com",
+        "appl.com",
+        "appl4e.com",
+        "appla.com",
+        "appleaccount.net",
+        "appleid-applemx.com",
+        "appleid-iclou.com",
+        "appleid.berlin",
+        "appleid.com",
+        "appleid.hamburg",
+        "applf.com",
+        "applfe.com",
+        "applle.com",
+        "applw.com",
+        "appule.com",
+        "appye.com",
+        "apyle.com",
+        "ids-apple.com",
+        "ipple.com",
+        "myappleid.com"
+      ]
+    },
+    {
+      "source": "apple",
+      "organization": "Apple Inc.",
+      "evidence": "whois://whois.hkirc.hk/{HOST}",
+      "hosts": [
+        "appleid.hk"
+      ]
+    },
+    {
+      "source": "apple",
+      "organization": "Apple Inc.",
+      "evidence": "whois://whois.nic.us/{HOST}",
+      "hosts": [
+        "appleid-applemx.us",
+        "appleid-uk.us"
+      ]
+    },
+    {
+      "source": "autodesk",
+      "organization": "Autodesk, Inc.",
+      "evidence": "https://rdap.cscglobal.com/dbs/rdap-api/v1/domain/{HOST}",
+      "hosts": [
+        "autodesk-support.com"
+      ]
+    },
+    {
+      "source": "cisco",
+      "organization": "Cisco Technology Inc.",
+      "evidence": "https://rdap.markmonitor.com/rdap/domain/{HOST}",
+      "hosts": [
+        "mcisco.com"
+      ]
+    },
+    {
+      "source": "icloud",
+      "organization": "Apple Distribution International",
+      "evidence": "https://info.domain.hu/webwhois/en/domain/{HOST}",
+      "hosts": [
+        "icloud.hu"
+      ]
+    },
+    {
+      "source": "icloud",
+      "organization": "Apple Distribution International Limited",
+      "evidence": "whois://whois.weare.ie/{HOST}",
+      "hosts": [
+        "icloud.ie"
+      ]
+    },
+    {
+      "source": "icloud",
+      "organization": "Apple France",
+      "evidence": "https://rdap.nic.fr/domain/{HOST}",
+      "hosts": [
+        "icloud.fr"
+      ]
+    },
+    {
+      "source": "icloud",
+      "organization": "Apple Inc.",
+      "evidence": "https://internetstiftelsen.se/en/search-domains/?domain={HOST}",
+      "hosts": [
+        "icloud.se"
+      ]
+    },
+    {
+      "source": "icloud",
+      "organization": "Apple Inc.",
+      "evidence": "https://rdap.fi/rdap/rdap/domain/{HOST}",
+      "hosts": [
+        "icloud.fi"
+      ]
+    },
+    {
+      "source": "icloud",
+      "organization": "Apple Inc.",
+      "evidence": "https://rdap.isnic.is/rdap/domain/{HOST}",
+      "hosts": [
+        "icloud.is"
+      ]
+    },
+    {
+      "source": "icloud",
+      "organization": "Apple Inc.",
+      "evidence": "https://webwhois.denic.de/?lang=en&query={HOST}",
+      "hosts": [
+        "icloud.de",
+        "icloudo.de",
+        "icloudos.de"
+      ]
+    },
+    {
+      "source": "icloud",
+      "organization": "Apple Inc.",
+      "evidence": "whois://whois.comlaude.com/{HOST}",
+      "hosts": [
+        "applemx-icloud.com",
+        "icloud-isupport.com",
+        "icloud-sandbox.com",
+        "icloud.org",
+        "icloudads.net",
+        "icloudbox.net",
+        "icloudbrowser.net",
+        "icloude.com",
+        "icloudhome.com",
+        "icloudmail.net",
+        "icloudmusic.net",
+        "icloudnet.net",
+        "icloudo.com",
+        "icloudo.net",
+        "icloudos.net",
+        "icloudpay.net",
+        "icloudsecure.net",
+        "icloudsetup.com",
+        "ios-icloud.com",
+        "myicloud.net",
+        "mylcloud.net",
+        "wwwicloud.com"
+      ]
+    },
+    {
+      "source": "icloud",
+      "organization": "Apple Inc.",
+      "evidence": "whois://whois.dns.pt/{HOST}",
+      "hosts": [
+        "icloud.pt"
+      ]
+    },
+    {
+      "source": "icloud",
+      "organization": "Apple Inc.",
+      "evidence": "whois://whois.nic.lv/{HOST}",
+      "hosts": [
+        "icloud.lv"
+      ]
+    },
+    {
+      "source": "icloud",
+      "organization": "Apple Inc.",
+      "evidence": "whois://whois.registry.om/{HOST}",
+      "hosts": [
+        "icloud.om"
+      ]
+    },
+    {
+      "source": "icloud",
+      "organization": "Apple Inc.",
+      "evidence": "whois://whois.sk-nic.sk/{HOST}",
+      "hosts": [
+        "icloud.sk"
+      ]
+    },
+    {
+      "source": "icloud",
+      "organization": "Apple Inc.",
+      "evidence": "whois://whois.tld.ee/{HOST}",
+      "hosts": [
+        "icloud.ee"
+      ]
+    },
+    {
+      "source": "intel",
+      "organization": "Intel Corporation",
+      "evidence": "https://rdap.markmonitor.com/rdap/domain/{HOST}",
+      "hosts": [
+        "intell.com"
+      ]
+    },
+    {
+      "source": "microsoft",
+      "organization": "Microsoft Corporation",
+      "evidence": "whois://whois.comlaude.com/{HOST}",
+      "hosts": [
+        "microsoftaccountguard.com"
+      ]
+    },
+    {
+      "source": "tiktok",
+      "organization": "TIKTOK LTD",
+      "evidence": "https://rdap.gandi.net/domain/{HOST}",
+      "hosts": [
+        "tiktokv.com"
+      ]
+    },
+    {
+      "source": "tiktok",
+      "organization": "TikTok Pte. Ltd.",
+      "evidence": "https://rdap.gandi.net/domain/{HOST}",
+      "hosts": [
+        "tiktokd.net",
+        "tiktokd.org"
+      ]
+    },
+    {
+      "source": "tiktok",
+      "organization": "Tiktok Inc.",
+      "evidence": "whois://whois.nic.us/{HOST}",
+      "hosts": [
+        "tiktokv.us",
+        "tiktokw.us"
       ]
     }
   ]

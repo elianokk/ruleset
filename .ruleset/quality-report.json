@@ -23,7 +23,7 @@
   "risk_gate": {
     "baseline_commit": "ca3c341d327bd492b2e5cb05c536c580cd91e5cf",
     "previous": 268,
-    "current": 268,
+    "current": 85,
     "new": [],
     "status": "passed"
   },
@@ -824,14 +824,15 @@
   ],
   "regional_holds": 173,
   "regional_quality_holds": [],
-  "registration_date": "2026-12-15",
-  "review_candidates": [
+  "registration_date": "2026-12-25",
+  "registered_services": [
     {
       "host": "a0pple.net",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "accessfacebookfromschool.com",
@@ -842,54 +843,6 @@
         "Social Intl"
       ],
       "registrant": "Meta Platforms, Inc."
-    },
-    {
-      "host": "account-paypal.info",
-      "reason": "品牌与登录或支持字样",
-      "subscriptions": [
-        "PayPal",
-        "Payments Intl"
-      ]
-    },
-    {
-      "host": "account-paypal.net",
-      "reason": "品牌与登录或支持字样",
-      "subscriptions": [
-        "PayPal",
-        "Payments Intl"
-      ]
-    },
-    {
-      "host": "account-paypal.org",
-      "reason": "品牌与登录或支持字样",
-      "subscriptions": [
-        "PayPal",
-        "Payments Intl"
-      ]
-    },
-    {
-      "host": "accountpaypal.com",
-      "reason": "品牌与登录或支持字样",
-      "subscriptions": [
-        "PayPal",
-        "Payments Intl"
-      ]
-    },
-    {
-      "host": "accountpaypal.net",
-      "reason": "品牌与登录或支持字样",
-      "subscriptions": [
-        "PayPal",
-        "Payments Intl"
-      ]
-    },
-    {
-      "host": "accountpaypal.org",
-      "reason": "品牌与登录或支持字样",
-      "subscriptions": [
-        "PayPal",
-        "Payments Intl"
-      ]
     },
     {
       "host": "acebook.com",
@@ -942,304 +895,220 @@
       "registrant": "Meta Platforms, Inc."
     },
     {
-      "host": "aka-ai.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Akamai",
-        "CDN"
-      ]
-    },
-    {
-      "host": "aka-ai.net",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Akamai",
-        "CDN"
-      ]
-    },
-    {
-      "host": "akaeai.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Akamai",
-        "CDN"
-      ]
-    },
-    {
-      "host": "akamaa.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Akamai",
-        "CDN"
-      ]
-    },
-    {
-      "host": "akamah.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Akamai",
-        "CDN"
-      ]
-    },
-    {
-      "host": "akamak.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Akamai",
-        "CDN"
-      ]
-    },
-    {
-      "host": "akamam.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Akamai",
-        "CDN"
-      ]
-    },
-    {
-      "host": "akamci.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Akamai",
-        "CDN"
-      ]
-    },
-    {
-      "host": "akami.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Akamai",
-        "CDN"
-      ]
-    },
-    {
-      "host": "akami.net",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Akamai",
-        "CDN"
-      ]
-    },
-    {
-      "host": "akamii.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Akamai",
-        "CDN"
-      ]
-    },
-    {
-      "host": "akamqi.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Akamai",
-        "CDN"
-      ]
-    },
-    {
       "host": "amazondevicesupport.com",
       "reason": "品牌与登录或支持字样",
       "subscriptions": [
         "Amazon"
-      ]
+      ],
+      "registrant": "Amazon Technologies, Inc."
     },
     {
       "host": "ap0le.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "aple.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "apole.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "app0le.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "appl-e.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "appl.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "appl4e.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "appla.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
-    },
-    {
-      "host": "apple-support.akadns.net",
-      "reason": "品牌与登录或支持字样",
-      "subscriptions": [
-        "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "appleaccount.net",
       "reason": "品牌与登录或支持字样",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "appleid-applemx.com",
       "reason": "Apple 账户名称需核对",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "appleid-applemx.us",
       "reason": "Apple 账户名称需核对",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "appleid-iclou.com",
       "reason": "Apple 账户名称需核对",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "appleid-uk.us",
       "reason": "Apple 账户名称需核对",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "appleid.berlin",
       "reason": "Apple 账户名称需核对",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "appleid.com",
       "reason": "Apple 账户名称需核对",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "appleid.hamburg",
       "reason": "Apple 账户名称需核对",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "appleid.hk",
       "reason": "Apple 账户名称需核对",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "applemx-icloud.com",
       "reason": "iCloud 名称变体",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "applf.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "applfe.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "applle.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "applw.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "appule.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "appye.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "apyle.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "autodesk-support.com",
       "reason": "品牌与登录或支持字样",
       "subscriptions": [
         "Autodesk"
-      ]
-    },
-    {
-      "host": "cloudflaresupport.com",
-      "reason": "品牌与登录或支持字样",
-      "subscriptions": [
-        "CDN",
-        "Cloudflare"
-      ]
+      ],
+      "registrant": "Autodesk, Inc."
     },
     {
       "host": "como-hackearfacebook.com",
@@ -1260,14 +1129,6 @@
         "Social Intl"
       ],
       "registrant": "Meta Platforms, Inc."
-    },
-    {
-      "host": "drobbox.pro",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "News-Intl",
-        "Rt"
-      ]
     },
     {
       "host": "faacebook.com",
@@ -1590,15 +1451,6 @@
       "registrant": "Meta Platforms, Inc."
     },
     {
-      "host": "facebooik.org",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Facebook",
-        "Meta",
-        "Social Intl"
-      ]
-    },
-    {
       "host": "facebooj.com",
       "reason": "近似拼写",
       "subscriptions": [
@@ -1617,15 +1469,6 @@
         "Social Intl"
       ],
       "registrant": "Meta Platforms, Inc."
-    },
-    {
-      "host": "facebook-support.org",
-      "reason": "品牌与登录或支持字样",
-      "subscriptions": [
-        "Facebook",
-        "Meta",
-        "Social Intl"
-      ]
     },
     {
       "host": "facebookhome.com",
@@ -1656,15 +1499,6 @@
         "Social Intl"
       ],
       "registrant": "Meta Platforms, Inc."
-    },
-    {
-      "host": "facebooklogin.info",
-      "reason": "品牌与登录或支持字样",
-      "subscriptions": [
-        "Facebook",
-        "Meta",
-        "Social Intl"
-      ]
     },
     {
       "host": "facebookloginhelp.net",
@@ -1725,15 +1559,6 @@
         "Social Intl"
       ],
       "registrant": "Meta Platforms, Inc."
-    },
-    {
-      "host": "facebool.info",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Facebook",
-        "Meta",
-        "Social Intl"
-      ]
     },
     {
       "host": "faceboom.com",
@@ -1876,15 +1701,6 @@
       "registrant": "Meta Platforms, Inc."
     },
     {
-      "host": "facecbook.org",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Facebook",
-        "Meta",
-        "Social Intl"
-      ]
-    },
-    {
       "host": "facecook.com",
       "reason": "近似拼写",
       "subscriptions": [
@@ -1893,15 +1709,6 @@
         "Social Intl"
       ],
       "registrant": "Meta Platforms, Inc."
-    },
-    {
-      "host": "facecook.org",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Facebook",
-        "Meta",
-        "Social Intl"
-      ]
     },
     {
       "host": "facedbook.com",
@@ -1982,15 +1789,6 @@
         "Social Intl"
       ],
       "registrant": "Meta Platforms, Inc."
-    },
-    {
-      "host": "facewbook.co",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Facebook",
-        "Meta",
-        "Social Intl"
-      ]
     },
     {
       "host": "facewook.com",
@@ -2153,15 +1951,6 @@
       "registrant": "Meta Platforms, Inc."
     },
     {
-      "host": "fdacebook.info",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Facebook",
-        "Meta",
-        "Social Intl"
-      ]
-    },
-    {
       "host": "feacebook.com",
       "reason": "近似拼写",
       "subscriptions": [
@@ -2272,55 +2061,6 @@
       "registrant": "Meta Platforms, Inc."
     },
     {
-      "host": "ggoogle.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Google"
-      ]
-    },
-    {
-      "host": "gogle.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Google"
-      ]
-    },
-    {
-      "host": "googl.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Google"
-      ]
-    },
-    {
-      "host": "googlee.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Google"
-      ]
-    },
-    {
-      "host": "googleplus.com",
-      "reason": "历史产品线索",
-      "subscriptions": [
-        "Google"
-      ]
-    },
-    {
-      "host": "googlr.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Google"
-      ]
-    },
-    {
-      "host": "gooogle.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Google"
-      ]
-    },
-    {
       "host": "hackerfacebook.com",
       "reason": "社交品牌仿写或账号服务字样",
       "subscriptions": [
@@ -2395,56 +2135,256 @@
       "reason": "iCloud 名称变体",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloud-sandbox.com",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloud.de",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloud.ee",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloud.fi",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloud.fr",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple France"
+    },
+    {
+      "host": "icloud.hu",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Distribution International"
+    },
+    {
+      "host": "icloud.ie",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Distribution International Limited"
+    },
+    {
+      "host": "icloud.is",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloud.lv",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloud.om",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloud.org",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloud.pt",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloud.se",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloud.sk",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloudads.net",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloudbox.net",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloudbrowser.net",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "icloude.com",
       "reason": "iCloud 名称变体",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloudhome.com",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloudmail.net",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloudmusic.net",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloudnet.net",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "icloudo.com",
       "reason": "iCloud 名称变体",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "icloudo.de",
       "reason": "iCloud 名称变体",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "icloudo.net",
       "reason": "iCloud 名称变体",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloudos.de",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloudos.net",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloudpay.net",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "icloudsecure.net",
       "reason": "iCloud 名称变体",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "icloudsetup.com",
+      "reason": "仅确认现有品牌归属，具体用途未核实",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "ids-apple.com",
       "reason": "Apple 账户名称需核对",
       "subscriptions": [
         "Apple"
-      ]
-    },
-    {
-      "host": "igoogle.com",
-      "reason": "历史产品线索",
-      "subscriptions": [
-        "Google"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "imstagram.com",
@@ -2475,15 +2415,6 @@
         "Social Intl"
       ],
       "registrant": "Instagram, LLC"
-    },
-    {
-      "host": "instagramhilesi.org",
-      "reason": "社交品牌仿写或账号服务字样",
-      "subscriptions": [
-        "Instagram",
-        "Meta",
-        "Social Intl"
-      ]
     },
     {
       "host": "instagramlogin.com",
@@ -2640,21 +2571,24 @@
       "reason": "近似拼写",
       "subscriptions": [
         "Intel"
-      ]
+      ],
+      "registrant": "Intel Corporation"
     },
     {
       "host": "ios-icloud.com",
       "reason": "iCloud 名称变体",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "ipple.com",
       "reason": "近似拼写",
       "subscriptions": [
         "Apple"
-      ]
+      ],
+      "registrant": "Apple Inc."
     },
     {
       "host": "lnstagram-help.com",
@@ -2665,6 +2599,475 @@
         "Social Intl"
       ],
       "registrant": "Instagram, LLC"
+    },
+    {
+      "host": "mcisco.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Cisco"
+      ],
+      "registrant": "Cisco Technology Inc."
+    },
+    {
+      "host": "microsoftaccountguard.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Microsoft"
+      ],
+      "registrant": "Microsoft Corporation"
+    },
+    {
+      "host": "myappleid.com",
+      "reason": "Apple 账户名称需核对",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "myicloud.net",
+      "reason": "iCloud 名称变体",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "mylcloud.net",
+      "reason": "iCloud 名称变体",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "supportfacebook.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ],
+      "registrant": "Meta Platforms, Inc."
+    },
+    {
+      "host": "theinstagramhack.com",
+      "reason": "社交品牌仿写或账号服务字样",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ],
+      "registrant": "Meta Platforms, Inc."
+    },
+    {
+      "host": "tiktokd.net",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Media Intl",
+        "TikTok"
+      ],
+      "registrant": "TikTok Pte. Ltd."
+    },
+    {
+      "host": "tiktokd.org",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Media Intl",
+        "TikTok"
+      ],
+      "registrant": "TikTok Pte. Ltd."
+    },
+    {
+      "host": "tiktokv.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Media Intl",
+        "TikTok"
+      ],
+      "registrant": "TIKTOK LTD"
+    },
+    {
+      "host": "tiktokv.us",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Media Intl",
+        "TikTok"
+      ],
+      "registrant": "Tiktok Inc."
+    },
+    {
+      "host": "tiktokw.us",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Media Intl",
+        "TikTok"
+      ],
+      "registrant": "Tiktok Inc."
+    },
+    {
+      "host": "www-facebook.com",
+      "reason": "社交品牌仿写或账号服务字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ],
+      "registrant": "Meta Platforms, Inc."
+    },
+    {
+      "host": "wwwfacebok.com",
+      "reason": "社交品牌仿写或账号服务字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ],
+      "registrant": "Meta Platforms, Inc."
+    },
+    {
+      "host": "wwwfacebook.com",
+      "reason": "社交品牌仿写或账号服务字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ],
+      "registrant": "Meta Platforms, Inc."
+    },
+    {
+      "host": "wwwicloud.com",
+      "reason": "iCloud 名称变体",
+      "subscriptions": [
+        "Apple"
+      ],
+      "registrant": "Apple Inc."
+    },
+    {
+      "host": "wwwinstagram.com",
+      "reason": "社交品牌仿写或账号服务字样",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ],
+      "registrant": "Instagram, LLC"
+    },
+    {
+      "host": "wwwmfacebook.com",
+      "reason": "社交品牌仿写或账号服务字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ],
+      "registrant": "Meta Platforms, Inc."
+    }
+  ],
+  "review_candidates": [
+    {
+      "host": "account-paypal.info",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "account-paypal.net",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "account-paypal.org",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "accountpaypal.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "accountpaypal.net",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "accountpaypal.org",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "PayPal",
+        "Payments Intl"
+      ]
+    },
+    {
+      "host": "aka-ai.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "aka-ai.net",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akaeai.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akamaa.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akamah.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akamak.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akamam.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akamci.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akami.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akami.net",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akamii.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "akamqi.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Akamai",
+        "CDN"
+      ]
+    },
+    {
+      "host": "apple-support.akadns.net",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Apple"
+      ]
+    },
+    {
+      "host": "cloudflaresupport.com",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "CDN",
+        "Cloudflare"
+      ]
+    },
+    {
+      "host": "drobbox.pro",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "News-Intl",
+        "Rt"
+      ]
+    },
+    {
+      "host": "facebooik.org",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebook-support.org",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebooklogin.info",
+      "reason": "品牌与登录或支持字样",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facebool.info",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facecbook.org",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facecook.org",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "facewbook.co",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "fdacebook.info",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Facebook",
+        "Meta",
+        "Social Intl"
+      ]
+    },
+    {
+      "host": "ggoogle.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "gogle.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "googl.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "googlee.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "googleplus.com",
+      "reason": "历史产品线索",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "googlr.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "gooogle.com",
+      "reason": "近似拼写",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "igoogle.com",
+      "reason": "历史产品线索",
+      "subscriptions": [
+        "Google"
+      ]
+    },
+    {
+      "host": "instagramhilesi.org",
+      "reason": "社交品牌仿写或账号服务字样",
+      "subscriptions": [
+        "Instagram",
+        "Meta",
+        "Social Intl"
+      ]
     },
     {
       "host": "login-paypal.com",
@@ -2680,41 +3083,6 @@
       "subscriptions": [
         "PayPal",
         "Payments Intl"
-      ]
-    },
-    {
-      "host": "mcisco.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Cisco"
-      ]
-    },
-    {
-      "host": "microsoftaccountguard.com",
-      "reason": "品牌与登录或支持字样",
-      "subscriptions": [
-        "Microsoft"
-      ]
-    },
-    {
-      "host": "myappleid.com",
-      "reason": "Apple 账户名称需核对",
-      "subscriptions": [
-        "Apple"
-      ]
-    },
-    {
-      "host": "myicloud.net",
-      "reason": "iCloud 名称变体",
-      "subscriptions": [
-        "Apple"
-      ]
-    },
-    {
-      "host": "mylcloud.net",
-      "reason": "iCloud 名称变体",
-      "subscriptions": [
-        "Apple"
       ]
     },
     {
@@ -3006,16 +3374,6 @@
       ]
     },
     {
-      "host": "supportfacebook.com",
-      "reason": "品牌与登录或支持字样",
-      "subscriptions": [
-        "Facebook",
-        "Meta",
-        "Social Intl"
-      ],
-      "registrant": "Meta Platforms, Inc."
-    },
-    {
       "host": "svrsecure-oracle-aia.verisign.com",
       "reason": "品牌与登录或支持字样",
       "subscriptions": [
@@ -3043,40 +3401,6 @@
       ]
     },
     {
-      "host": "theinstagramhack.com",
-      "reason": "社交品牌仿写或账号服务字样",
-      "subscriptions": [
-        "Instagram",
-        "Meta",
-        "Social Intl"
-      ],
-      "registrant": "Meta Platforms, Inc."
-    },
-    {
-      "host": "tiktokd.net",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Media Intl",
-        "TikTok"
-      ]
-    },
-    {
-      "host": "tiktokd.org",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Media Intl",
-        "TikTok"
-      ]
-    },
-    {
-      "host": "tiktokv.com",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Media Intl",
-        "TikTok"
-      ]
-    },
-    {
       "host": "tiktokv.com.edgekey.net",
       "reason": "近似拼写",
       "subscriptions": [
@@ -3101,85 +3425,12 @@
       ]
     },
     {
-      "host": "tiktokv.us",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Media Intl",
-        "TikTok"
-      ]
-    },
-    {
       "host": "tiktokw.eu",
       "reason": "近似拼写",
       "subscriptions": [
         "Media Intl",
         "TikTok"
       ]
-    },
-    {
-      "host": "tiktokw.us",
-      "reason": "近似拼写",
-      "subscriptions": [
-        "Media Intl",
-        "TikTok"
-      ]
-    },
-    {
-      "host": "www-facebook.com",
-      "reason": "社交品牌仿写或账号服务字样",
-      "subscriptions": [
-        "Facebook",
-        "Meta",
-        "Social Intl"
-      ],
-      "registrant": "Meta Platforms, Inc."
-    },
-    {
-      "host": "wwwfacebok.com",
-      "reason": "社交品牌仿写或账号服务字样",
-      "subscriptions": [
-        "Facebook",
-        "Meta",
-        "Social Intl"
-      ],
-      "registrant": "Meta Platforms, Inc."
-    },
-    {
-      "host": "wwwfacebook.com",
-      "reason": "社交品牌仿写或账号服务字样",
-      "subscriptions": [
-        "Facebook",
-        "Meta",
-        "Social Intl"
-      ],
-      "registrant": "Meta Platforms, Inc."
-    },
-    {
-      "host": "wwwicloud.com",
-      "reason": "iCloud 名称变体",
-      "subscriptions": [
-        "Apple"
-      ]
-    },
-    {
-      "host": "wwwinstagram.com",
-      "reason": "社交品牌仿写或账号服务字样",
-      "subscriptions": [
-        "Instagram",
-        "Meta",
-        "Social Intl"
-      ],
-      "registrant": "Instagram, LLC"
-    },
-    {
-      "host": "wwwmfacebook.com",
-      "reason": "社交品牌仿写或账号服务字样",
-      "subscriptions": [
-        "Facebook",
-        "Meta",
-        "Social Intl"
-      ],
-      "registrant": "Meta Platforms, Inc."
     },
     {
       "host": "youtubei.googleapis.com",
@@ -3200,38 +3451,13 @@
     }
   ],
   "icloud_usage_review": [
-    "icloud-sandbox.com",
     "icloud.ch",
     "icloud.com.akadns.net",
     "icloud.com.edgekey.net",
-    "icloud.de",
-    "icloud.ee",
-    "icloud.fi",
-    "icloud.fr",
-    "icloud.hu",
-    "icloud.ie",
-    "icloud.is",
     "icloud.jp",
-    "icloud.lv",
-    "icloud.om",
-    "icloud.org",
-    "icloud.pt",
     "icloud.ro",
-    "icloud.se",
     "icloud.si",
-    "icloud.sk",
-    "icloud.vn",
-    "icloudads.net",
-    "icloudbox.net",
-    "icloudbrowser.net",
-    "icloudhome.com",
-    "icloudmail.net",
-    "icloudmusic.net",
-    "icloudnet.net",
-    "icloudos.de",
-    "icloudos.net",
-    "icloudpay.net",
-    "icloudsetup.com"
+    "icloud.vn"
   ],
   "apple_brand_only": {
     "iCloud": [

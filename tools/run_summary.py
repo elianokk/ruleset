@@ -88,7 +88,8 @@ def routing_quality(report, build, sync, upstream):
         f"- Upstream coverage by group: unmapped {upstream['counts']}, same name {upstream['same_name_counts']}.",
         f"- Apple aliases retained outside product subscriptions: {sum(map(len, report['apple_brand_only'].values()))}. "
         f"Additional iCloud reviews: {len(report['icloud_usage_review'])}.",
-        f"- Existing names to review: {len(report['review_candidates'])}. "
+        f"- Existing services confirmed by registrant: {len(report.get('registered_services', []))}. "
+        f"Existing names to review: {len(report['review_candidates'])}. "
         f"Subscription pairs sharing IP ranges: {len(report['ip']['intersections'])}.",
     ]
 
