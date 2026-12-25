@@ -6,8 +6,9 @@ import tempfile
 from pathlib import Path
 from unittest.mock import patch
 
-from ip_rules import parse_cidrs
 from build import BuildError
+from ip_rules import (extract_destinations, load_platform_cidrs, parse_cidrs,
+                      parse_platform_cidrs, validate_destinations)
 
 
 class ChinaCIDRParserTests(unittest.TestCase):
@@ -102,8 +103,98 @@ class ChinaCIDRParserTests(unittest.TestCase):
 
 
 class PlatformIPTests(unittest.TestCase):
+    def test_apple_ownership_and_push_ranges_stay_within_their_sections(self):
+        ranges = ['17.0.0.0/8', '2403:300::/32', '2620:149::/32', '2a01:b740::/32']
+        page = 'For IPv4, you can allow outbound connections to ' + ' '.join(ranges) + ' HTTP proxy 8.8.8.8/32'
+        self.assertEqual(parse_platform_cidrs(page, 'apple-networks'), ranges)
+        with self.assertRaisesRegex(BuildError, 'ownership'):
+            parse_platform_cidrs(page.replace('/8', '/9'), 'apple-networks')
+
+        spec = {'id': 'push', 'platform': 'APNs', 'format': 'apple-push', 'minimum': 2}
+        push = 'these network ranges on IPv4 or IPv6: 17.1.0.0/16 2620:149::/48 Learn more 8.8.8.8/32'
+        with tempfile.TemporaryDirectory() as tmp, patch('apns.SOURCE', Path(tmp) / 'apns.txt') as source:
+            source.write_text('DOMAIN,example.com\nIP-CIDR,17.1.0.0/16,no-resolve\nIP-CIDR6,2620:149::/48\n')
+            self.assertEqual(extract_destinations(push.encode(), spec)['APNs'], ['17.1.0.0/16', '2620:149::/48'])
+            for old, new, error in [('Learn more', '', 'section changed'), ('/48', '/47', 'broad APNs'),
+                                    ('17.1.', '17.2.', 'ranges differ')]:
+                with self.subTest(old=old), self.assertRaisesRegex(BuildError, error):
+                    extract_destinations(push.replace(old, new).encode(), spec)
+
+    def test_kakao_rejects_partial_rows_duplicate_addresses_and_incomplete_talk_subset(self):
+        spec = {'id': 'kakao', 'platform': 'Kakao', 'format': 'kakao-api', 'minimum': 8}
+        rows = ['<tr><th>Service</th><th>URL</th><th>IPs</th></tr>']
+        for i, host in enumerate(('kauth', 'kapi', 'dapi', 'accounts', 'auth', 'apps', 'talk-apps'), 1):
+            purpose = 'Kakao Talk universal link' if host == 'talk-apps' else 'API'
+            rows.append(f'<tr><td>{purpose}</td><td>https://{host}.kakao.com</td>'
+                        f'<td>121.53.90.{i} 211.183.211.{i}</td></tr>')
+        page = '<div id="outbound-ip"><table>' + ''.join(rows) + '</table><div id="inbound-ip">'
+        result = extract_destinations(page.encode(), spec)
+        self.assertEqual(result['KakaoTalk'], ['121.53.90.7/32', '211.183.211.7/32'])
+        for old, new, error in [('<td>API</td>', '', 'destination row'),
+                                ('211.183.211.1', '121.53.90.1', 'Duplicate'),
+                                ('211.183.211.7', '', 'incomplete KakaoTalk')]:
+            with self.subTest(old=old), self.assertRaisesRegex(BuildError, error):
+                extract_destinations(page.replace(old, new).encode(), spec)
+
+    def test_text_source_boundaries_and_invalid_encoding(self):
+        spec = {'id': 'text', 'platform': 'Service', 'format': 'cidrs', 'minimum': 2}
+        raw = b'\xef\xbb\xbf# header\n2400::/24\n8.0.0.0/12 # edge\n'
+        self.assertEqual(extract_destinations(raw, spec)['Service'], ['8.0.0.0/12', '2400::/24'])
+        for data, error in [(b'\xff', 'text'), (b'# empty', 'no destination'),
+                            (b'8.0.0.0/11', 'broad'), (b'2400::/23', 'broad')]:
+            with self.subTest(data=data), self.assertRaisesRegex(BuildError, error):
+                extract_destinations(data, spec)
+        with self.assertRaisesRegex(BuildError, 'Unknown platform'):
+            parse_platform_cidrs('8.8.8.8', 'unsupported')
+
+    def test_office_extracts_only_teams_endpoints_for_the_child(self):
+        rows = [{'id': endpoint, 'serviceArea': area, 'category': category, 'ips': [f'8.8.8.{endpoint}']}
+                for endpoint, area, category in [(1, 'Exchange', 'Optimize'), (2, 'Exchange', 'Allow'),
+                                                 (11, 'Skype', 'Optimize'), (12, 'MicrosoftTeams', 'Allow'),
+                                                 (31, 'SharePoint', 'Optimize'), (46, 'Common', 'Allow'),
+                                                 (56, 'Common', 'Allow'), (64, 'Common', 'Allow')]]
+        spec = {'platform': 'Microsoft', 'id': 'office', 'format': 'office', 'minimum': 8}
+        data = json.dumps([None, {'id': 99}, *rows]).encode()
+        result = extract_destinations(data, spec)
+        self.assertEqual(result['Microsoft Teams'], ['8.8.8.11/32', '8.8.8.12/32'])
+        self.assertEqual(len(result['Microsoft']), 8)
+        for invalid, message in [({}, 'not a list'), (rows[:-1], 'mapping'), (rows + rows[:1], 'Duplicate')]:
+            with self.subTest(message=message), self.assertRaisesRegex(BuildError, message):
+                extract_destinations(json.dumps(invalid).encode(), spec)
+        for mutation, error in [({'Unrelated': []}, 'Unexpected platform'),
+                                ({'Microsoft Teams': ['8.8.8.99/32']}, 'outside parent'),
+                                ({'Microsoft Teams': result['Microsoft Teams'] * 2}, 'duplicate'),
+                                ({'Microsoft Teams': None}, 'Microsoft Teams')]:
+            with self.subTest(error=error), self.assertRaisesRegex(BuildError, error):
+                validate_destinations(result | mutation, spec)
+        with self.assertRaisesRegex(BuildError, 'Insufficient'):
+            extract_destinations(data, spec | {'minimum': 9})
+
+    def test_rejects_malformed_platform_feeds_before_converting_addresses(self):
+        github = {'web': [134744072], 'api': [], 'git': [], 'packages': [],
+                  'pages': ['1.1.1.1'], 'shared_ingress': ['9.9.9.9']}
+        for source, text in [('github', json.dumps(github)), ('stripe-api', '{'),
+                             ('google-services', '{}'), ('aws-chime', '[]'),
+                             ('atlassian', json.dumps({'items': [None]})),
+                             ('apple-push', 'these network ranges on IPv4 or IPv6: 17.1.2.3/24 Learn more')]:
+            with self.subTest(source=source), self.assertRaises(BuildError):
+                parse_platform_cidrs(text, source)
+
+    def test_adyen_requires_ipv4_and_validates_each_supplied_family(self):
+        ipv4 = {'public_cidr_ipv4': ['8.8.8.8']}
+        ipv6 = {'public_cidr_ipv6': ['2400::/32']}
+
+        def parse(prefixes):
+            return parse_platform_cidrs(json.dumps({'ip_prefixes': prefixes}), 'adyen')
+
+        self.assertEqual(parse(ipv4), ['8.8.8.8/32'])
+        self.assertEqual(parse(ipv4 | ipv6), ['8.8.8.8/32', '2400::/32'])
+        for invalid in (None, ipv6, ipv4 | {'public_cidr_ipv6': []},
+                        ipv4 | {'public_cidr_ipv6': ['8.8.8.8']}, {'public_cidr_ipv4': [123]}):
+            with self.subTest(prefixes=invalid), self.assertRaises(BuildError):
+                parse(invalid)
+
     def test_microsoft_endpoint_schema_accepts_teams_rename_but_rejects_unknown_purpose(self):
-        from ip_rules import parse_platform_cidrs
         rows = [
             {'id': 11, 'serviceArea': 'MicrosoftTeams', 'category': 'Optimize',
              'ips': ['52.112.0.0/14']},
@@ -157,18 +248,6 @@ class PlatformIPTests(unittest.TestCase):
                   patch.object(Path, 'read_text', return_value=json.dumps(lock | changed)),
                   self.assertRaisesRegex(BuildError, 'DNS policy')):
                 dns_policy.policy_values('DNS Hijacking', [])
-
-    def test_publication_fallback_rejects_future_or_naive_snapshot_time(self):
-        import ip_rules
-
-        spec = next(item for item in ip_rules.PLATFORM_SOURCES if item['id'] == 'zoom-v4')
-        saved = json.loads((ip_rules.CACHE / 'platform-ips' / 'zoom-v4.json').read_text('utf-8'))
-        for stamp in ('2999-12-31T00:00:00+00:00', '2026-12-16T00:00:00', 'not-a-date'):
-            with (self.subTest(stamp=stamp), patch.object(Path, 'mkdir'),
-                  patch.object(Path, 'read_text', return_value=json.dumps(dict(saved, fetched_at_utc=stamp))),
-                  patch('os.environ', {'GITHUB_ACTIONS': 'true'}),
-                  self.assertRaisesRegex(BuildError, 'zoom-v4.*timestamp')):
-                ip_rules.load_platform_cidrs(sources=[spec], offline=True)
 
     def test_apns_rejects_conflicting_options_for_the_same_cidr(self):
         import apns
@@ -226,21 +305,20 @@ class PlatformIPTests(unittest.TestCase):
         self.assertEqual(sleep.call_count, 2)
 
     def test_anthropic_inbound_does_not_import_outbound_explanations_or_retired_ranges(self):
-        from ip_rules import parse_platform_cidrs
         html = ('<h2 id="outbound-ip-addresses">Outbound</h2><pre>160.79.104.0/21</pre>'
                 '<h2 id="inbound-ip-addresses">Inbound</h2><pre><code>160.79.104.0/23\n153.61.224.0/22</code></pre>'
                 '<p>The inbound /23 is part of outbound 160.79.104.0/21.</p><pre><code>2607:6bc0::/48</code></pre>'
                 '<h2 id="retired">Retired</h2><pre>34.162.46.92/32</pre>')
         self.assertEqual(set(parse_platform_cidrs(html,'anthropic-inbound')), {'160.79.104.0/23','153.61.224.0/22','2607:6bc0::/48'})
-        with self.assertRaises(BuildError): parse_platform_cidrs('<h2>changed layout</h2>','anthropic-inbound')
+        for invalid in ('<h2>changed layout</h2>', html.replace('<pre>', '<p>')):
+            with self.subTest(invalid=invalid), self.assertRaises(BuildError):
+                parse_platform_cidrs(invalid, 'anthropic-inbound')
 
     def test_stripe_only_imports_api_not_webhook_or_egress_lists(self):
-        from ip_rules import parse_platform_cidrs
         self.assertEqual(parse_platform_cidrs('{"API":["13.112.224.240"],"WEBHOOKS":["1.1.1.1"]}','stripe-api'),['13.112.224.240/32'])
         with self.assertRaises(BuildError): parse_platform_cidrs('{"WEBHOOKS":["1.1.1.1"]}','stripe-api')
 
     def test_rejects_invalid_noncanonical_and_private_platform_ips(self):
-        from ip_rules import parse_platform_cidrs
         for value in ('10.0.0.0/8','160.79.104.1/23','0.0.0.0/0','not-a-cidr'):
             with self.subTest(value=value), self.assertRaises(BuildError): parse_platform_cidrs(value,'cidrs')
 
@@ -287,6 +365,86 @@ class PlatformIPTests(unittest.TestCase):
         self.assertEqual(canonical_cidr_set(['8.8.8.0/32','8.8.8.1/32','2607:6bc0::/48']), canonical_cidr_set(['8.8.8.0/31','2607:6bc0::/48']))
         self.assertNotEqual(canonical_cidr_set(['8.8.8.0/32']),canonical_cidr_set(['8.8.8.0/31']))
         self.assertNotEqual(canonical_cidr_set(['8.8.8.0/31']),canonical_cidr_set(['8.8.8.1/32']))
+
+
+class PlatformBatchTests(unittest.TestCase):
+    def setUp(self):
+        cache = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.enterContext(patch('ip_rules.CACHE', cache))
+        self.folder = cache / 'platform-ips'
+        self.fetch = self.enterContext(patch('ip_rules.fetch'))
+        self.v4 = {'id': 'v4', 'format': 'ipv4', 'platform': 'Meetings', 'category': 'Communication',
+                   'url': 'https://example.test/v4', 'minimum': 1}
+        self.v6 = dict(self.v4, id='v6', format='ipv6', url='https://example.test/v6')
+
+    def test_google_rejects_ambiguous_or_mislabeled_cloud_prefixes(self):
+        public = [{'ipv4Prefix': '8.8.8.0/24'}, {'ipv6Prefix': '2001:4860::/32'}]
+        cloud = [{'ipv4Prefix': '8.8.8.0/25'}, {'ipv6Prefix': '2001:4860:8000::/33'}]
+        for invalid in [{'ipv4Prefix': '8.8.8.0/25', 'ipv6Prefix': '2001:4860::/48'},
+                        {'ipv4Prefix': '2001:4860::/48'}, {'ipv6Prefix': '8.8.8.0/25'}, {}]:
+            data = {'all': dict(syncToken='same', prefixes=public),
+                    'cloud': dict(syncToken='same', prefixes=cloud + [invalid])}
+            with self.subTest(invalid=invalid), self.assertRaisesRegex(BuildError, 'Google'):
+                parse_platform_cidrs(json.dumps(data), 'google-services')
+
+    def test_google_requires_complete_matching_cloud_exclusions(self):
+        spec = dict(self.v4, format='google-services', exclude_url='https://example.test/cloud')
+
+        def source(v4, v6, count):
+            return {'syncToken': 'same', 'prefixes': [{'ipv4Prefix': v4}] * (count - 1) + [{'ipv6Prefix': v6}]}
+
+        public = source('8.8.8.0/24', '2001:4860::/32', 100)
+        cloud = source('8.8.8.0/25', '2001:4860::/33', 800)
+        for rows, error in [([], 'Missing IPv4 or IPv6'), ([None], 'Google'),
+                            ([{'ipv4Prefix': '9.9.9.0/24'}], 'outside published'),
+                            (cloud['prefixes'][1:], 'Incomplete Google')]:
+            data = {'all': public, 'cloud': dict(cloud, prefixes=rows)}
+            with self.subTest(error=error), self.assertRaisesRegex(BuildError, error):
+                extract_destinations(json.dumps(data).encode(), spec)
+        self.fetch.side_effect = [json.dumps(item).encode() for item in (public, cloud)]
+        result, report = load_platform_cidrs(sources=[spec])
+        self.assertEqual(result['Meetings'], {'8.8.8.128/25', '2001:4860:8000::/33'})
+        self.assertEqual(set(report[0]['upstream_sha256']), {spec['url'], spec['exclude_url']})
+
+    def test_publication_rejects_future_naive_and_stale_snapshots(self):
+        self.fetch.return_value = b'8.8.8.8'
+        load_platform_cidrs(sources=[self.v4])
+        metadata = self.folder / 'v4.json'
+        info = json.loads(metadata.read_text('utf-8'))
+        for stamp, error in [('2999-12-31T00:00:00+00:00', 'future'), ('2026-12-16T00:00:00', 'invalid'),
+                             ('not-a-date', 'invalid'), ('2000-01-01T00:00:00+00:00', 'too old')]:
+            metadata.write_text(json.dumps(dict(info, fetched_at_utc=stamp)), encoding='utf-8')
+            with (self.subTest(stamp=stamp), patch('os.environ', {'GITHUB_ACTIONS': 'true'}),
+                  self.assertRaisesRegex(BuildError, 'v4.*' + error)):
+                load_platform_cidrs(sources=[self.v4], offline=True)
+
+    def test_same_platform_sources_merge_but_refresh_and_fallback_independently(self):
+        sources = [self.v4, self.v6]
+        self.fetch.side_effect = [b'8.8.8.8', b'2400::1', b'9.9.9.9', b'1.1.1.1']
+        load_platform_cidrs(sources=sources)
+        values, report = load_platform_cidrs(sources=sources)
+        self.assertEqual(values, {'Meetings': {'9.9.9.9/32', '2400::1/128'}})
+        self.assertEqual([row['mode'] for row in report], ['fresh', 'cached'])
+        self.assertIn('Wrong address family', report[1]['latest_attempt_error'])
+        self.assertEqual(load_platform_cidrs(offline=True, sources=sources[::-1])[0], values)
+
+    def test_invalid_snapshot_pair_identifies_affected_source(self):
+        with self.assertRaisesRegex(BuildError, 'Missing.*v4'):
+            load_platform_cidrs(offline=True, sources=[self.v4])
+        self.fetch.return_value = b'8.8.8.8'
+        load_platform_cidrs(sources=[self.v4])
+        metadata = self.folder / 'v4.json'
+        info = json.loads(metadata.read_text('utf-8'))
+        for raw in ('[]', '{', json.dumps(info | {'count': 2})):
+            metadata.write_text(raw, encoding='utf-8')
+            with self.subTest(raw=raw), self.assertRaisesRegex(BuildError, 'metadata.*v4'):
+                load_platform_cidrs(offline=True, sources=[self.v4])
+
+    def test_failed_first_fetch_does_not_borrow_another_family_snapshot(self):
+        self.fetch.side_effect = [b'8.8.8.8', TimeoutError('timed out')]
+        with self.assertRaisesRegex(BuildError, 'without a snapshot: v6: timed out'):
+            load_platform_cidrs(sources=[self.v4, self.v6])
+        self.assertFalse((self.folder / 'v6.txt').exists())
 
 
 class DirectPublicationTests(unittest.TestCase):
@@ -352,15 +510,19 @@ class ServiceCoverageTests(unittest.TestCase):
         self.assertEqual(ips['China'], ips['China-Native'] | ips['Foreign Direct'])
 
     def test_apple_pay_uses_only_production_and_keeps_chinese_gateway_separate(self):
-        from ip_rules import parse_platform_cidrs
         data = ('Listing 1. Apple Pay IP addresses and domain names for production.\n```other\n'
                 'apple-pay-gateway.apple.com (Global) 17.1.2.3/32\n'
                 'cn-apple-pay-gateway.apple.com (China Region) 60.29.205.104/32\n```\n'
                 'Listing 2. Sandbox\n```other\n17.5.6.7/32\n```')
-        self.assertEqual(parse_platform_cidrs(data, 'apple-pay'), ['17.1.2.3/32', '60.29.205.104/32'])
-        self.assertEqual(parse_platform_cidrs(data, 'apple-pay-cn'), ['60.29.205.104/32'])
-        with self.assertRaises(BuildError):
-            parse_platform_cidrs(data.replace('China Region', 'other'), 'apple-pay')
+        spec = {'id': 'pay', 'platform': 'Apple Pay', 'format': 'apple-pay', 'minimum': 2}
+        self.assertEqual(extract_destinations(data.encode(), spec), {
+            'Apple Pay': ['17.1.2.3/32', '60.29.205.104/32'], 'Apple CN': ['60.29.205.104/32']})
+        for old, new, error in [('Listing 1.', 'Listing 2.', 'listing missing'),
+                                ('China Region', 'other', 'gateway missing'),
+                                ('17.1.2.3/32', '17.1.2.0/24', 'range change'),
+                                ('17.1.2.3/32', '2620:149::/32', 'range change')]:
+            with self.subTest(new=new), self.assertRaisesRegex(BuildError, error):
+                parse_platform_cidrs(data.replace(old, new), 'apple-pay')
 
     def test_google_excludes_cloud_tenants_from_both_address_families(self):
         from ip_rules import google_services
@@ -373,10 +535,12 @@ class ServiceCoverageTests(unittest.TestCase):
             google_services(data)
 
     def test_github_pages_subnet_and_other_shared_infrastructure_are_excluded(self):
-        from ip_rules import parse_platform_cidrs
         github = {'web': ['185.199.108.0/22'], 'api': ['8.8.8.8/32'], 'git': ['1.1.1.1/32'],
                   'packages': [], 'shared_ingress': ['1.1.1.0/24'], 'pages': ['185.199.108.153/32'], 'actions': ['9.9.9.9']}
         self.assertEqual(parse_platform_cidrs(json.dumps(github), 'github'), ['8.8.8.8/32'])
+        for field in ('pages', 'shared_ingress'):
+            with self.subTest(field=field), self.assertRaisesRegex(BuildError, 'exclusions missing'):
+                parse_platform_cidrs(json.dumps(github | {field: []}), 'github')
         aws = {'prefixes': [{'service': 'EC2', 'ip_prefix': '8.8.8.0/24'},
                             {'service': 'CHIME_MEETINGS', 'ip_prefix': '99.77.128.0/18'}], 'ipv6_prefixes': []}
         self.assertEqual(parse_platform_cidrs(json.dumps(aws), 'aws-chime'), ['99.77.128.0/18'])
@@ -385,17 +549,17 @@ class ServiceCoverageTests(unittest.TestCase):
         self.assertEqual(parse_platform_cidrs(json.dumps(atlassian), 'atlassian'), ['8.8.8.8/32'])
 
     def test_meeting_tables_have_boundaries_and_do_not_accept_unrelated_ranges(self):
-        from ip_rules import parse_platform_cidrs
         header = 'IPv4 Subnets for Media Services 4.152.214.0/24* IPv6 Address Ranges for Media Services '
         body = '2402:2500::/34 * Azure data centers 8.8.8.0/24'
         self.assertEqual(parse_platform_cidrs(header + body, 'webex'), ['4.152.214.0/24', '2402:2500::/34'])
         with self.assertRaises(BuildError):
             parse_platform_cidrs(header + '2402:2500::/34', 'webex')
+        meet = 'Allow access to Meet 8.8.8.0/24 workspace.turns.goog meet.turns.goog 9.9.9.9/32'
+        self.assertEqual(parse_platform_cidrs(meet, 'google-meet'), ['8.8.8.0/24'])
         with self.assertRaises(BuildError):
             parse_platform_cidrs('Allow access to Meet 8.8.8.0/24', 'google-meet')
 
     def test_failed_refresh_cannot_replace_snapshot_or_lose_ipv6(self):
-        from ip_rules import load_platform_cidrs
         spec = {'id': 'test', 'category': 'AI Intl', 'platform': 'Service', 'url': 'https://example.org', 'format': 'cidrs', 'minimum': 1}
         with tempfile.TemporaryDirectory() as tmp, patch('ip_rules.CACHE', Path(tmp)), patch('ip_rules.fetch') as fetch:
             fetch.return_value = b'8.8.8.8/32\n2001:4860::/32\n'

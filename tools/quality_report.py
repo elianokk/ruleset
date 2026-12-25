@@ -499,7 +499,8 @@ def ip_reviews(networks, pairs, rules, inherited=None):
     approved = {}
 
     def register(rule):
-        if not rule['reason'].strip() or rule['scope'] not in {'region', 'shared', 'product', 'inherited'}:
+        if (not isinstance(rule, dict) or not isinstance(rule.get('reason'), str) or not rule['reason'].strip()
+                or rule.get('scope') not in ('region', 'shared', 'product', 'inherited')):
             raise BuildError('Invalid IP review')
         bounds = [net for owner in rule['within'] for net in networks.get(owner, [])]
         allowed = {v: set(collapse_addresses(n for n in bounds if n.version == v)) for v in (4, 6)}
@@ -743,42 +744,47 @@ def policy_source_tags():
             continue
         for line in path.read_text('utf-8-sig').splitlines():
             line = line.strip()
-            if line.startswith('include:'):
-                child = line.removeprefix('include:').split()[0]
-                if not child:
-                    continue
-                # Do not recurse through ordinary company groups. A policy
-                # category may include a brand with an @ads/@telemetry fact;
-                # that fact does not turn every child of the brand into a
-                # policy-only group.
-                if child not in seen:
-                    seen.add(child)
-                    if child.startswith('category-'):
-                        queued.append(child)
+            if not line.startswith('include:'):
+                continue
+            fields = line.removeprefix('include:').partition('#')[0].split()
+            if not fields or fields[0].startswith('@'):
+                continue
+            child = fields[0]
+            if child in seen:
+                continue
+            seen.add(child)
+            # A brand included for @ads or @telemetry does not make all its
+            # children policy-only. Follow nested categories only.
+            if child.startswith('category-'):
+                queued.append(child)
     return seen | POLICY_SOURCE_TAG_OVERRIDES
 
 
-def _catalog_evidence():
+def _catalog_evidence(source_tags):
     catalog = json.loads((STATE / 'registry/business-catalog.json').read_bytes())
     evidence = defaultdict(set)
     names = defaultdict(set)
+
+    def add_urls(tag, urls):
+        if tag not in source_tags:
+            return
+        if not isinstance(urls, list) or not all(map(valid_evidence_url, urls)):
+            raise BuildError(f'Invalid upstream evidence for {tag}')
+        evidence[tag].update(urls)
+
     for brand in catalog.get('brands', []):
         tag = brand.get('source_tag')
         if not tag:
             continue
         names[tag].add(brand.get('name', tag))
-        for host in brand.get('hosts', []):
-            if host.get('evidence_url'):
-                evidence[tag].add(host['evidence_url'])
-        evidence[tag].update(brand.get('evidence', []))
+        add_urls(tag, brand.get('evidence', []))
+        add_urls(tag, [host['evidence_url'] for host in brand.get('hosts', []) if host.get('evidence_url')])
     for product in catalog.get('products', []):
         for tag in product.get('tags', []):
             names[tag].add(product.get('name', tag))
-        urls = set(product.get('evidence', []))
-        if product.get('evidence_url'):
-            urls.add(product['evidence_url'])
-        for tag in product.get('tags', []):
-            evidence[tag].update(urls)
+            add_urls(tag, product.get('evidence', []))
+            if product.get('evidence_url'):
+                add_urls(tag, [product['evidence_url']])
     # Keep upstream-label evidence separate from the business catalog. A source
     # group can be officially identifiable even when it is intentionally held
     # out of ordinary subscriptions because its scope is shared or unresolved.
@@ -786,11 +792,230 @@ def _catalog_evidence():
     if upstream_path.exists():
         upstream = json.loads(upstream_path.read_bytes())
         for tag, record in upstream.items():
-            if isinstance(record, dict):
-                evidence[tag].update(record.get('urls', []))
-            elif isinstance(record, list):
-                evidence[tag].update(record)
+            add_urls(tag, record.get('urls', []) if isinstance(record, dict) else record)
     return {tag: sorted(urls) for tag, urls in evidence.items()}, {tag: sorted(values) for tag, values in names.items()}
+
+
+def _index_dispositions(source_dispositions, commit):
+    dispositions = {}
+    for index, row in enumerate(source_dispositions, 1):
+        if not isinstance(row, dict) or any(
+                not isinstance(row.get(key), str) or not row[key].strip() for key in ('source_tag', 'disposition')):
+            raise BuildError(f'Invalid upstream disposition at row {index}: expected source_tag and disposition')
+        tag = row['source_tag']
+        if not row.get('source_commit') or row['source_commit'] != commit:
+            raise BuildError(f'Upstream review for {tag} does not match the pinned V2Fly commit')
+        if tag in dispositions:
+            raise BuildError(f'Duplicate upstream disposition for {tag}')
+        dispositions[tag] = row
+    return dispositions
+
+
+def _checked_coverage(name, row, total, *, same_name):
+    if not isinstance(row, dict):
+        raise BuildError(f'Invalid upstream coverage for {name}')
+    covered, reported = row.get('covered'), row.get('total')
+    if (type(reported) is not int or reported != total
+            or type(covered) is not int or not 0 <= covered <= total):
+        raise BuildError(f'Invalid upstream coverage for {name}')
+    expected = coverage_status(covered, total)
+    label = row.get('status')
+    # A narrower child or blocker-only match never covers the entire suffix.
+    if expected == 'none' and (label == 'narrower' or (not same_name and label == 'policy_only')):
+        return row
+    if label != expected:
+        raise BuildError(f'Invalid upstream coverage for {name}')
+    return row
+
+
+def _alias_coverage(name, local_name, comparison, total, direct):
+    missing = comparison.get('upstream_only')
+    reported = comparison.get('upstream_records')
+    if (type(reported) is not int or reported != total
+            or type(missing) is not int or not 0 <= missing <= total
+            or (direct is not None and direct['covered'] != total - missing)):
+        raise BuildError(f'Invalid GeoSite comparison for {local_name} and {name}')
+    if direct is not None:
+        return direct
+    count = total - missing
+    return {'status': coverage_status(count, total), 'covered': count, 'total': total}
+
+
+def _coverage_index(upstream, quality, comparisons):
+    coverage, local_names = {}, {}
+    for section in ('groups', 'same_name'):
+        for name, row in quality.get(section, {}).items():
+            if name not in upstream:
+                continue
+            status = _checked_coverage(name, row, len(upstream[name]), same_name=section == 'same_name')
+            if name in coverage and any(coverage[name][key] != status[key] for key in ('status', 'covered')):
+                raise BuildError(f'Conflicting upstream coverage for {name}')
+            coverage[name] = status
+    for local, comparison in comparisons.items():
+        name = comparison.get('upstream')
+        if name in upstream:
+            coverage[name] = _alias_coverage(name, local, comparison, len(upstream[name]), coverage.get(name))
+            local_names[name] = local
+    return coverage, local_names
+
+
+def _region_scope(name, attrs):
+    if attrs.get('cn'):
+        return 'mixed' if attrs.get('!cn') else 'mainland-marked'
+    if attrs.get('!cn'):
+        return 'international-marked'
+    if '-!CN' in name:
+        return 'international-named'
+    if '-CN' in name or name.endswith('CN'):
+        return 'mainland-named'
+    return 'unknown'
+
+
+def _shared_cloud_screen(name, source_records):
+    from geosite import KINDS
+
+    domain_kinds = {KINDS.index('domain'), KINDS.index('full')}
+    shared_matches = []
+    for kind, value in source_records:
+        if kind not in domain_kinds:
+            continue
+        roots = sorted(root for root in SHARED_CLOUD_ROOTS
+                       if value == root or value.endswith('.' + root))
+        if roots:
+            shared_matches.append({'kind': KINDS[kind], 'value': value, 'shared_roots': roots})
+    if shared_matches:
+        boundary = 'namespace-present-review-required'
+    elif name.lower() in SHARED_SOURCE_TAGS or any(token in name for token in ('CLOUD', 'CDN', 'IPFS', 'VERCEL')):
+        boundary = 'provider-label-review-required'
+    else:
+        boundary = 'no-known-shared-namespace-match'
+    return {'shared_cloud_boundary': boundary, 'shared_cloud_evidence': shared_matches,
+            'shared_cloud_screen': 'known-shared-root-scan-plus-provider-label-screen'}
+
+
+_UPSTREAM_OUTCOMES = {
+    'covered-by-local-group': ('keep-current',
+        '本仓库已有对应的基础分组、品牌分组或别名；保留当前覆盖，继续用差异报告跟踪上游新增。'),
+    'published-detail': ('keep-current',
+        '上游标签已绑定到现有品牌或细分规则；不因同名分组差异扩大父域。'),
+    'published-region-selector': ('keep-current',
+        '上游标签已进入明确的地区选择器；地区路由与品牌总包分开保留。'),
+    'published-optional-route': ('keep-current',
+        '上游标签已进入可选用途规则；不把用途集合当成单一品牌。'),
+    'policy-or-category-scope': ('keep-policy-scope',
+        '该分组属于上游政策分类的 include 链、导入组或拦截/用途容器；按原用途保留在分类/拦截范围，不自动生成宽泛普通品牌订阅。'),
+    'audited-hold': ('hold',
+        '官方公司或产品证据已登记；当前分组未获得完整本地覆盖或普通订阅授权，逐条范围、地区、共享云和拦截边界继续保守保留，暂不扩大发布范围。'),
+    'deferred-official-evidence': ('hold',
+        '上游有独立标签，但当前目录缺少足以证明现行官方用途、地区或共享云边界的证据；暂不纳入普通订阅。'),
+    'reviewed-out-of-scope': ('no-change',
+        '已核对固定上游标签，当前未进入配置的品牌、用途或地区范围；保持不生成普通规则。'),
+    'source-trace-required': ('hold',
+        'Loyalsoldier 有该分组，但本地没有同名 V2Fly 文件或明确目录映射；先保留为审计项，不自动导入。'),
+    'deferred-coverage-gap': ('hold',
+        '该分组已有预期映射，但当前订阅未覆盖固定上游的全部可匹配记录；先逐条核验缺失记录的品牌、地区、共享云和拦截边界，再决定扩充。'),
+}
+
+
+def _candidate_disposition(name, disposition, local_name, status, official, policy_tags, brand_candidates):
+    if local_name:
+        return 'covered-by-local-group'
+    if disposition in {'generated-brand-bundle', 'generated-fine-detail'}:
+        return 'published-detail'
+    if disposition in {'china-native-detail', 'foreign-direct-selector'}:
+        return 'published-region-selector'
+    if disposition == 'generated-optional-route':
+        return 'published-optional-route'
+    if (name.startswith('CATEGORY-') or name.lower() in policy_tags or name.startswith(POLICY_GROUP_PREFIXES)
+            or name in {'CHINA-LIST', 'GFW', 'GEOLOCATION-CN', 'GEOLOCATION-!CN', 'WIN-EXTRA', 'WIN-SPY', 'WIN-UPDATE'}
+            or disposition in {'category-container-expanded', 'geolocation-container-expanded', 'container-or-out-of-scope'}):
+        return 'policy-or-category-scope'
+    if disposition != 'outside-configured-category-and-direct-scope':
+        return 'source-trace-required'
+    # Official identity alone does not authorize a wider ordinary route.
+    if official:
+        return 'audited-hold'
+    if name.lower() in brand_candidates or status in {'none', 'partial'}:
+        return 'deferred-official-evidence'
+    return 'reviewed-out-of-scope'
+
+
+def _review_fields(info, source_lines, status, official, candidate):
+    decision = candidate
+    if (candidate in {'published-detail', 'published-region-selector', 'published-optional-route'}
+            and (not status or status.get('status') != 'full')):
+        decision = 'deferred-coverage-gap'
+    action, reason = _UPSTREAM_OUTCOMES[decision]
+    if official:
+        evidence_status = 'present-in-reviewed-evidence'
+    elif decision in {'policy-or-category-scope', 'reviewed-out-of-scope'}:
+        evidence_status = 'not-required-for-scope'
+    else:
+        evidence_status = 'not-yet-recorded'
+    repository = info.get('source_repository')
+    kinds = info.get('resolved_kind_counts')
+    attributes_recorded = isinstance(info.get('resolved_attribute_counts'), dict)
+    review_checks = {
+        'upstream_version_pinned': bool(isinstance(repository, str) and repository.strip()
+                                        and info.get('source_commit') and info.get('source_url')),
+        'source_lines_recorded': bool(source_lines),
+        'matching_scope_compared': bool(status),
+        'original_attributes_recorded': attributes_recorded and isinstance(kinds, dict) and bool(kinds),
+        'region_markers_extracted': attributes_recorded,
+        'shared_cloud_screen_completed': True,
+        'official_use_evidence_recorded': bool(official),
+        'publication_disposition_recorded': bool(action),
+    }
+    required = review_checks.copy()
+    if evidence_status == 'not-required-for-scope':
+        del required['official_use_evidence_recorded']
+    if all(required.values()):
+        review_status = 'complete'
+        audit_status = 'audited-hold' if action == 'hold' else 'audited'
+        next_action = 'monitor-next-pinned-release'
+    else:
+        review_status = 'incomplete'
+        audit_status, next_action = {
+            'deferred-official-evidence': ('official-evidence-pending', 'verify-official-use-region-and-shared-cloud-boundary'),
+            'audited-hold': ('hold-check-pending', 'complete-missing-review-fields'),
+            'deferred-coverage-gap': ('coverage-gap-pending', 'trace-uncovered-records-and-confirm-scope'),
+            'source-trace-required': ('source-trace-pending', 'trace-source-and-reconcile-mapping'),
+        }.get(decision, ('review-check-pending', 'complete-missing-review-fields'))
+    return {
+        'audit_status': audit_status,
+        'review_status': review_status,
+        'evidence_status': evidence_status,
+        'next_action': next_action,
+        'review_checks': review_checks,
+        'decision': decision,
+        'candidate_disposition': candidate,
+        'reason': reason,
+        'publication_action': action,
+    }
+
+
+def _upstream_summary(records):
+    def counts(field):
+        return dict(sorted(Counter(row[field] for row in records).items()))
+
+    return {
+        'groups_total': len(records),
+        'groups_enumerated': len(records),
+        'groups_reviewed': sum(row['review_status'] == 'complete' for row in records),
+        'groups_with_disposition': len(records),
+        'decisions': counts('decision'),
+        'official_evidence_not_recorded_for_holds': sum(
+            row['evidence_status'] == 'not-yet-recorded' and
+            row['decision'] in {'deferred-official-evidence', 'deferred-coverage-gap'} for row in records),
+        'review_status_counts': counts('review_status'),
+        'evidence_status_counts': counts('evidence_status'),
+        'audit_status_counts': counts('audit_status'),
+        'review_checks_required': ['upstream_version_pinned', 'source_lines_recorded',
+                                   'matching_scope_compared', 'original_attributes_recorded',
+                                   'region_markers_extracted', 'shared_cloud_screen_completed',
+                                   'official_use_evidence_recorded', 'publication_disposition_recorded'],
+        'publication_holds': sum(row['publication_action'] == 'hold' for row in records),
+    }
 
 
 def audit_upstream_groups(upstream, geo, quality, source_dispositions, build=None):
@@ -799,217 +1024,55 @@ def audit_upstream_groups(upstream, geo, quality, source_dispositions, build=Non
     This is an audit ledger, not an auto-import list. A group can be reviewed and
     deliberately held when the source tag lacks current official host evidence.
     """
-    dispositions = {}
-    for row in source_dispositions:
-        tag = row['source_tag']
-        if not row.get('source_commit') or row['source_commit'] != geo.get('v2fly_commit'):
-            raise BuildError(f'Upstream review for {tag} does not match the pinned V2Fly commit')
-        if tag in dispositions:
-            raise BuildError(f'Duplicate upstream disposition for {tag}')
-        dispositions[tag] = row
-    evidence, catalog_names = _catalog_evidence()
-    coverage = quality.get('groups', {}) | quality.get('same_name', {})
-    comparisons = geo.get('comparisons', {})
-    remote_to_local = {row.get('upstream'): local for local, row in comparisons.items()}
+    from geosite import code_for
+
+    dispositions = _index_dispositions(source_dispositions, geo.get('v2fly_commit'))
+    evidence, catalog_names = _catalog_evidence({name.lower() for name in upstream})
+    coverage, remote_to_local = _coverage_index(upstream, quality, geo.get('comparisons', {}))
     manifest_names = {row.get('name') for row in (build or {}).get('rules', [])}
-    manifest_codes = {name.replace(' ', '-').upper(): name for name in manifest_names if name}
+    manifest_codes = {code_for(name): name for name in manifest_names if name}
     brand_candidates = set(json.loads((STATE / 'brand-coverage.json').read_bytes()).get('brand_candidates', []))
     records = []
     policy_tags = policy_source_tags()
     for name in sorted(upstream):
         source_tag = name.lower()
-        info = dispositions.get(source_tag)
-        source_lines = (info or {}).get('direct_line_ranges', [])
+        info = dispositions.get(source_tag, {})
+        source_lines = info.get('direct_line_ranges', [])
         if source_tag == 'mailru' and not source_lines:
             # The compatibility file contains only include:mailru-group on
             # line 2. Keep that explicit provenance visible without rewriting
             # the large source-dispositions registry.
             source_lines = ['2']
-        source_records = upstream.get(name, {})
-        from geosite import KINDS
-        shared_matches = []
-        for (kind, value) in source_records:
-            if kind not in {KINDS.index('domain'), KINDS.index('full')}:
-                continue
-            roots = sorted(root for root in SHARED_CLOUD_ROOTS
-                           if value == root or value.endswith('.' + root))
-            if roots:
-                shared_matches.append({'kind': KINDS[kind], 'value': value, 'shared_roots': roots})
         local_name = remote_to_local.get(name) or manifest_codes.get(name)
         status = coverage.get(name)
-        if status is None and name in remote_to_local:
-            comparison = comparisons[local_name]
-            total = len(source_records)
-            missing = comparison.get('upstream_only')
-            if (comparison.get('upstream_records') != total or type(missing) is not int
-                    or not 0 <= missing <= total):
-                raise BuildError(f'Invalid GeoSite comparison for {local_name} and {name}')
-            count = total - missing
-            status = {'status': coverage_status(count, total), 'covered': count, 'total': total}
-        attrs = (info or {}).get('resolved_attribute_counts', {})
-        if not attrs:
-            attrs = geo.get('attributes', {}).get(name, {})
-        if attrs.get('cn') and attrs.get('!cn'):
-            region = 'mixed'
-        elif attrs.get('cn'):
-            region = 'mainland-marked'
-        elif attrs.get('!cn'):
-            region = 'international-marked'
-        elif '-!CN' in name:
-            region = 'international-named'
-        elif '-CN' in name or name.endswith('CN'):
-            region = 'mainland-named'
-        else:
-            region = 'unknown'
-        provider_label = source_tag in SHARED_SOURCE_TAGS or any(
-            token in name for token in ('CLOUD', 'CDN', 'IPFS', 'VERCEL'))
+        attrs = info.get('resolved_attribute_counts') or geo.get('attributes', {}).get(name, {})
         official = evidence.get(source_tag, [])
-        if not all(map(valid_evidence_url, official)):
-            raise BuildError(f'Invalid upstream evidence for {source_tag}')
-        if local_name:
-            decision = 'covered-by-local-group'
-            reason = '本仓库已有对应的基础分组、品牌分组或别名；保留当前覆盖，继续用差异报告跟踪上游新增。'
-            action = 'keep-current'
-        elif info and info['disposition'] in {'generated-brand-bundle', 'generated-fine-detail'}:
-            decision = 'published-detail'
-            reason = '上游标签已绑定到现有品牌或细分规则；不因同名分组差异扩大父域。'
-            action = 'keep-current'
-        elif info and info['disposition'] in {'china-native-detail', 'foreign-direct-selector'}:
-            decision = 'published-region-selector'
-            reason = '上游标签已进入明确的地区选择器；地区路由与品牌总包分开保留。'
-            action = 'keep-current'
-        elif info and info['disposition'] == 'generated-optional-route':
-            decision = 'published-optional-route'
-            reason = '上游标签已进入可选用途规则；不把用途集合当成单一品牌。'
-            action = 'keep-current'
-        elif (name.startswith('CATEGORY-') or source_tag in policy_tags or name in {
-                'CHINA-LIST', 'GFW', 'GEOLOCATION-CN', 'GEOLOCATION-!CN',
-                'WIN-EXTRA', 'WIN-SPY', 'WIN-UPDATE'}) or (info and info['disposition'] in {
-                    'category-container-expanded', 'geolocation-container-expanded',
-                    'container-or-out-of-scope'}) or name.startswith(POLICY_GROUP_PREFIXES):
-            decision = 'policy-or-category-scope'
-            reason = '该分组属于上游政策分类的 include 链、导入组或拦截/用途容器；按原用途保留在分类/拦截范围，不自动生成宽泛普通品牌订阅。'
-            action = 'keep-policy-scope'
-        elif info and info['disposition'] == 'outside-configured-category-and-direct-scope':
-            if official:
-                # The official company or product identity is verified, but the
-                # current registry has not approved a wider ordinary route. Keep
-                # the group out of publication while counting the audit as
-                # complete. Host-level gaps and shared namespaces remain visible
-                # in the hold reason instead of being silently promoted.
-                decision = 'audited-hold'
-                reason = ('官方公司或产品证据已登记；当前分组未获得完整本地覆盖或普通订阅授权，'
-                          '逐条范围、地区、共享云和拦截边界继续保守保留，暂不扩大发布范围。')
-                action = 'hold'
-            elif source_tag in brand_candidates or status and status.get('status') in {'none', 'partial'}:
-                decision = 'deferred-official-evidence'
-                reason = '上游有独立标签，但当前目录缺少足以证明现行官方用途、地区或共享云边界的证据；暂不纳入普通订阅。'
-                action = 'hold'
-            else:
-                decision = 'reviewed-out-of-scope'
-                reason = '已核对固定上游标签，当前未进入配置的品牌、用途或地区范围；保持不生成普通规则。'
-                action = 'no-change'
-        else:
-            decision = 'source-trace-required'
-            reason = 'Loyalsoldier 有该分组，但本地没有同名 V2Fly 文件或明确目录映射；先保留为审计项，不自动导入。'
-            action = 'hold'
-        candidate_decision = decision
-        if (decision in {'published-detail', 'published-region-selector', 'published-optional-route'}
-                and (not status or status.get('status') != 'full')):
-            decision = 'deferred-coverage-gap'
-            reason = ('该分组已有预期映射，但当前订阅未覆盖固定上游的全部可匹配记录；'
-                      '先逐条核验缺失记录的品牌、地区、共享云和拦截边界，再决定扩充。')
-            action = 'hold'
-        if official:
-            evidence_status = 'present-in-reviewed-evidence'
-        elif decision in {'policy-or-category-scope', 'reviewed-out-of-scope'}:
-            evidence_status = 'not-required-for-scope'
-        else:
-            evidence_status = 'not-yet-recorded'
-        review_checks = {
-            'upstream_version_pinned': bool((info or {}).get('source_commit') and
-                                             (info or {}).get('source_url')),
-            'source_lines_recorded': bool(source_lines),
-            'matching_scope_compared': bool(status),
-            'original_attributes_recorded': info is not None,
-            'region_markers_extracted': info is not None,
-            'shared_cloud_screen_completed': True,
-            'official_use_evidence_recorded': bool(official),
-            'publication_disposition_recorded': bool(action),
-        }
-        required = review_checks.copy()
-        if evidence_status == 'not-required-for-scope':
-            del required['official_use_evidence_recorded']
-        if all(required.values()):
-            review_status = 'complete'
-            audit_status = 'audited-hold' if action == 'hold' else 'audited'
-            next_action = 'monitor-next-pinned-release'
-        else:
-            review_status = 'incomplete'
-            audit_status, next_action = {
-                'deferred-official-evidence': ('official-evidence-pending', 'verify-official-use-region-and-shared-cloud-boundary'),
-                'audited-hold': ('hold-check-pending', 'complete-missing-review-fields'),
-                'deferred-coverage-gap': ('coverage-gap-pending', 'trace-uncovered-records-and-confirm-scope'),
-                'source-trace-required': ('source-trace-pending', 'trace-source-and-reconcile-mapping'),
-            }.get(decision, ('review-check-pending', 'complete-missing-review-fields'))
+        candidate = _candidate_disposition(name, info.get('disposition'), local_name, (status or {}).get('status'),
+                                           official, policy_tags, brand_candidates)
         records.append({
             'group': name,
             'source_tag': source_tag if info else None,
-            'source_repository': (info or {}).get('source_repository', 'Loyalsoldier/v2ray-rules-dat'),
-            'source_commit': (info or {}).get('source_commit'),
-            'source_url': (info or {}).get('source_url', geo.get('source', {}).get('url')),
+            'source_repository': info.get('source_repository', 'Loyalsoldier/v2ray-rules-dat'),
+            'source_commit': info.get('source_commit'),
+            'source_url': info.get('source_url', geo.get('source', {}).get('url')),
             'source_line_ranges': source_lines,
-            'included_sources': (info or {}).get('included_sources', []),
-            'original_match_types': (info or {}).get('resolved_kind_counts', {}),
+            'included_sources': info.get('included_sources', []),
+            'original_match_types': info.get('resolved_kind_counts', {}),
             'original_attributes': attrs,
             'local_group': local_name,
             'coverage': status,
             'official_evidence': official,
             'catalog_names': catalog_names.get(source_tag, []),
-            'region_scope': region,
-            'shared_cloud_boundary': ('namespace-present-review-required' if shared_matches else
-                                      'provider-label-review-required' if provider_label else
-                                      'no-known-shared-namespace-match'),
-            'shared_cloud_evidence': shared_matches,
-            'shared_cloud_screen': 'known-shared-root-scan-plus-provider-label-screen',
-            'audit_status': audit_status,
-            'review_status': review_status,
-            'evidence_status': evidence_status,
-            'next_action': next_action,
-            'review_checks': review_checks,
-            'decision': decision,
-            'candidate_disposition': candidate_decision,
-            'reason': reason,
-            'publication_action': action,
+            'region_scope': _region_scope(name, attrs),
+            **_shared_cloud_screen(name, upstream[name]),
+            **_review_fields(info, source_lines, status, official, candidate),
         })
-    counts = Counter(row['decision'] for row in records)
-    evidence_unrecorded = sum(row['evidence_status'] == 'not-yet-recorded' and
-                              row['decision'] in {'deferred-official-evidence', 'deferred-coverage-gap'}
-                              for row in records)
-    review_status_counts = Counter(row['review_status'] for row in records)
-    evidence_status_counts = Counter(row['evidence_status'] for row in records)
-    audit_status_counts = Counter(row['audit_status'] for row in records)
     return {
         'schema_version': 1,
         'source': geo.get('source'),
         'v2fly_commit': geo.get('v2fly_commit'),
         'scope': 'Every pinned Loyalsoldier GeoSite group receives an explicit audit disposition. This ledger never auto-imports a group.',
-        'summary': {
-            'groups_total': len(records),
-            'groups_enumerated': len(records),
-            'groups_reviewed': sum(row['review_status'] == 'complete' for row in records),
-            'groups_with_disposition': len(records),
-            'decisions': dict(sorted(counts.items())),
-            'official_evidence_not_recorded_for_holds': evidence_unrecorded,
-            'review_status_counts': dict(sorted(review_status_counts.items())),
-            'evidence_status_counts': dict(sorted(evidence_status_counts.items())),
-            'audit_status_counts': dict(sorted(audit_status_counts.items())),
-            'review_checks_required': ['upstream_version_pinned', 'source_lines_recorded',
-                                       'matching_scope_compared', 'original_attributes_recorded',
-                                       'region_markers_extracted', 'shared_cloud_screen_completed',
-                                       'official_use_evidence_recorded', 'publication_disposition_recorded'],
-            'publication_holds': sum(row['publication_action'] == 'hold' for row in records),
-        },
+        'summary': _upstream_summary(records),
         'groups': records,
     }
 

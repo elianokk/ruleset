@@ -6,7 +6,8 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from resolver import Source
 from regional import add_mainland, brand_source_ids
-from build import compact, safe_name, snapshot_domains, under_domain_roots, valid_host, write_if_changed
+from build import (check_output_names, compact, safe_name, snapshot_domains, under_domain_roots,
+                   valid_host, write_if_changed, write_json)
 from review import load as load_review, apply_domains
 from classification_guard import find_unexplained_shrink, read_canonical_snapshot
 import brand_review
@@ -221,6 +222,7 @@ CATEGORY_SOURCES = {
     'Banks': sorted(n for n in s.direct if n.startswith('category-bank-') and n != 'category-bank-cn'),
 }
 CATEGORY_SOURCES.update(FUNCTIONAL_CATEGORIES)
+CATEGORY_TAGS = {tag for tags in CATEGORY_SOURCES.values() for tag in tags}
 CATEGORY_NAMES = list(CATEGORY_SOURCES) + ['Payments Intl']
 CATEGORY_RULES = {}
 CATEGORY_MANUAL_MEMBERS = {'Games Intl': {'bahamut'}}
@@ -485,10 +487,13 @@ cn_native=[x for x in cnvals if (x[0],x[1]) not in foreign_keys
 
 # Domestic fine rules: all named source tags with facts in geolocation-cn, plus selected inline groups.
 cn_fine = collections.defaultdict(list)
-foreign_source_tags = {tag for spec in FOREIGN_CN.values() for tag in spec.get('tags', [])}
+foreign_names = collections.defaultdict(set)
+for name, spec in FOREIGN_CN.items():
+    for tag in spec.get('tags', []):
+        foreign_names[tag].add(regional_name(name))
 closure = s.closure('geolocation-cn')
 for tag in sorted(closure):
-    if tag.startswith('category-') or tag.startswith('geolocation-') or tag not in s.direct or tag in foreign_source_tags: continue
+    if tag.startswith('category-') or tag.startswith('geolocation-') or tag not in s.direct or tag in foreign_names: continue
     ids=set(s.resolve(tag)) & set(cn_ids)
     vals, uns = facts(ids, NATIVE_NAMES.get(tag, tag))
     vals=[v for v in vals if (v[0],v[1]) not in foreign_keys
@@ -717,12 +722,13 @@ company_tags = {child for child, _, _ in s.includes['category-companies']}
 coverage = {'brands': brand_reports, 'brand_review': review_report, 'unreviewed_brand_rules': pending_brand_rules, 'company_tags': sorted(company_tags),
             'brand_candidates': sorted(company_tags - BRAND_NAMES_BY_TAG.keys()),
             'category_candidates': sorted(t for t in s.direct if t.startswith('category-')
-                                          and t != 'category-stun' and not any(t in names for names in CATEGORY_SOURCES.values()))}
+                                          and t != 'category-stun' and t not in CATEGORY_TAGS)}
 
 from routing_quality import screen
 retire_services(all_facts)
 screen(all_facts, previous_canonical, review_decisions, brand_reports)
 
+check_output_names(all_facts)
 pending_canonical = {}
 for name, vals in sorted(all_facts.items()):
     exact, suffix = compact({host for kind, host, _ in vals if kind == 'exact'},
@@ -746,7 +752,7 @@ for name, vals in sorted(all_facts.items()):
     manifest_row = {'name':name,'categories':sorted(category_by_name[name]),
                     'exact':len(exact),'suffix':len(suffix),
                     'domain_rules':len(exact)+len(suffix),
-                    'path':p.relative_to(out).as_posix() if p else None,
+                    'path': p.relative_to(out).as_posix(),
                     'status':'generated' if exact or suffix else 'empty-no-facts'}
     anchors = brand_anchors.get(name, {})
     if anchors.get('exact'):
@@ -755,43 +761,31 @@ for name, vals in sorted(all_facts.items()):
         manifest_row['preserve_suffix'] = sorted(anchors['suffix'])
     manifest.append(manifest_row)
 
-# Validate client-safe output names before writing any canonical file so a
-# naming collision cannot leave a partially updated classification snapshot.
-folded_names={}
-for row in manifest:
-    folded=safe_name(row['name']).casefold()
-    previous=folded_names.get(folded)
-    if previous and previous != row['name']:
-        raise RuntimeError(f'case-insensitive output-name collision: {previous!r} vs {row["name"]!r}')
-    folded_names[folded]=row['name']
-
 # Never publish a silent shrink.  A source deletion or an overly broad classifier
 # change must be explicitly reviewed before a named ruleset can lose facts.
 changes = find_unexplained_shrink(previous_canonical, current_canonical)
 migrations = json.loads((ROOT/'scope-migrations.json').read_text('utf-8'))
 shrink_report = check_migrations(changes, current_canonical, migrations, previous_v2fly=previous_publication())
-(out / 'classification-shrink-report.json').write_text(
-    json.dumps({'status': 'blocked' if shrink_report else 'passed',
-                'removed_files': len(shrink_report),
-                'removed_facts': sum(item['removed_count'] for item in shrink_report),
-                'items': shrink_report}, ensure_ascii=False, indent=2) + '\n',
-    encoding='utf-8', newline='\n',
-)
+write_json(out / 'classification-shrink-report.json', {
+    'status': 'blocked' if shrink_report else 'passed',
+    'removed_files': len(shrink_report),
+    'removed_facts': sum(item['removed_count'] for item in shrink_report),
+    'items': shrink_report,
+})
 if shrink_report:
     for entry in shrink_report[:12]:
         sample = ', '.join(f"{r['kind']}:{r['value']}" for r in entry['removed'][:5])
         print(f"Blocked {entry['file']} ({entry['removed_count']} removals): {sample}", file=sys.stderr)
     raise RuntimeError('classification would remove existing canonical facts; see .ruleset/classification-shrink-report.json')
-write_if_changed(out / 'brand-coverage.json', (json.dumps(coverage, ensure_ascii=False, indent=2) + '\n').encode())
+write_json(out / 'brand-coverage.json', coverage)
 for filename, content in pending_canonical.items():
     write_if_changed(canon / filename, content)
-
-
-(out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8', newline='\n')
-expected_canonical={row['path'].split('/',1)[1] for row in manifest}
+write_json(out / 'manifest.json', manifest)
 for stale in canon.glob('*.canonical.txt'):
-    if stale.name not in expected_canonical: stale.unlink()
-(out/'all-facts.json').write_text(json.dumps(all_facts,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8', newline='\n')
+    if stale.name not in pending_canonical:
+        stale.unlink()
+write_json(out / 'all-facts.json', all_facts, compact=True)
+
 cn_source_tags={s.rules[rid].source for rid in cn_ids if not s.rules[rid].source.startswith(('category-', 'geolocation-'))}
 source_dispositions=[]
 v2fly_lock = json.loads((REPO / '.ruleset' / 'cache' / 'v2fly' / 'lock.json').read_text('utf-8'))
@@ -819,9 +813,7 @@ for tag in sorted(s.direct):
         output_names.add(regional_name(tag_display_names[tag]))
     if tag in TAG_NAMES:
         output_names.add(regional_name(TAG_NAMES[tag]))
-    if tag in foreign_source_tags:
-        for name, spec in FOREIGN_CN.items():
-            if tag in spec.get('tags', []): output_names.add(regional_name(name))
+    output_names.update(foreign_names.get(tag, ()))
     if tag in cn_source_tags and not tag.startswith(('category-', 'geolocation-')):
         output_names.add(regional_name(NATIVE_NAMES.get(MERGE_NATIVE.get(tag, tag), NATIVE_NAMES.get(tag, tag))))
     if tag == 'category-stun':
@@ -829,7 +821,12 @@ for tag in sorted(s.direct):
         output_names.add('STUN')
         disposition='generated-optional-route'
     elif tag.startswith('category-') or tag.startswith('geolocation-'):
-        disposition='category-container-expanded' if tag in {n for names in CATEGORY_SOURCES.values() for n in names} else ('geolocation-container-expanded' if tag == 'geolocation-cn' else 'container-or-out-of-scope')
+        if tag in CATEGORY_TAGS:
+            disposition = 'category-container-expanded'
+        elif tag == 'geolocation-cn':
+            disposition = 'geolocation-container-expanded'
+        else:
+            disposition = 'container-or-out-of-scope'
     elif tag in BRAND_NAMES_BY_TAG:
         categories.add('Brand Bundles')
         output_names.add(BRAND_NAMES_BY_TAG[tag])
@@ -838,7 +835,7 @@ for tag in sorted(s.direct):
         disposition='generated-fine-detail'
     elif tag in TAG_CATEGORIES:
         disposition='retained-in-category-aggregate'
-    elif tag in foreign_source_tags:
+    elif tag in foreign_names:
         disposition='foreign-direct-selector'
     elif tag in cn_source_tags:
         disposition='china-native-detail'
@@ -863,7 +860,7 @@ for tag in sorted(s.direct):
         'output_names': sorted(output_names),
         'disposition': disposition,
     })
-(out/'source-dispositions.json').write_text(json.dumps(source_dispositions,ensure_ascii=False,indent=2)+'\n',encoding='utf-8', newline='\n')
+write_json(out / 'source-dispositions.json', source_dispositions)
 # Explain every empty output; absence in configured sources is not proof of absence in reality.
 status_by_name = collections.defaultdict(list)
 for item in requested_status + added_status:
@@ -937,7 +934,7 @@ empty_status_legend = {
     'source-present-unresolved': '有上游记录，但没有可安全输出的规则；需要审查对应来源与冲突。',
     'unexplained-empty': '当前数据无法解释空产物；必须进入审查清单，不能视为已核实无域名。'
 }
-(out/'classification-report.json').write_text(json.dumps({
+write_json(out / 'classification-report.json', {
     'mainland_brands':mainland_report,
     'raw_records':len(s.rules),'parse_errors':s.errors,
     'category_files_scanned':sorted(n for n in s.direct if n.startswith('category-')),
@@ -958,5 +955,5 @@ empty_status_legend = {
     'category_member_build_failures':[x for x in added_status if x.get('discovery') == 'source-category member' and x.get('status') != 'generated'],
     'source_lineage':'v2fly_family','source_evidence':'pinned-commit-and-line',
     'note':'Category files provide candidates. Reviewed product and regional boundaries apply to both inline and named records, and every named source file receives an explicit disposition. selector_record_hits can overlap across selectors and is not a unique-domain count.'
-},ensure_ascii=False,indent=2)+'\n',encoding='utf-8', newline='\n')
+})
 print(json.dumps({'generated':sum(r['status']=='generated' for r in manifest),'canonical_entries':len(manifest),'parse_errors':len(s.errors),'categories_scanned':sum(n.startswith('category-') for n in s.direct)},ensure_ascii=False))

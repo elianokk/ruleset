@@ -1,9 +1,12 @@
+import hashlib
 import io
 import json
 import os
+import subprocess
 import tarfile
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 from urllib.error import HTTPError
@@ -12,12 +15,24 @@ from build import BuildError
 from resolver import Source
 from sync import fetch, resolve_metacube_file
 from external_sources import parse_agh_rules, parse_business_allow, _parse_yaml_rules, _covered_domain, _partition_ai_rows, sync_ai
+import build
+import dns_policy
 import external_sources
+import network_sources
 import review
 import sync
 
 
 class FetchTests(unittest.TestCase):
+    def test_oversized_download_is_rejected_and_closed_at_the_size_boundary(self):
+        limit = 4
+        with patch('urllib.request.urlopen', return_value=io.BytesIO(b'abcd')):
+            self.assertEqual(fetch('https://example.test/source', limit), b'abcd')
+        response = io.BytesIO(b'abcde')
+        with patch('urllib.request.urlopen', return_value=response), self.assertRaisesRegex(ValueError, 'oversized'):
+            fetch('https://example.test/source', limit)
+        self.assertTrue(response.closed)
+
     def test_fetch_retries_a_truncated_response_before_returning_bytes(self):
         short = io.BytesIO(b'part')
         short.headers = {'Content-Length': '8'}
@@ -182,9 +197,286 @@ def upstream_fetch(files, commit='a' * 40):
     return fetch_source
 
 
+class SyncTests(unittest.TestCase):
+    def setUp(self):
+        root = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.state = root / '.ruleset'
+        self.cache = self.state / 'cache'
+        self.primary = self.cache / 'v2fly'
+        self.enterContext(patch.multiple(sync, ROOT=root, STATE=self.state, CACHE=self.cache,
+                                         MIN_V2FLY_FILES=2, MIN_GEOSITE_FILES=1))
+        self.enterContext(patch.object(review, 'STATE', self.state))
+        self.enterContext(patch.multiple(external_sources, STATE=self.state, CACHE=self.cache,
+                                         CANON=self.state / 'canonical'))
+        self.sources = {}
+        self.enterContext(patch.object(sync, 'fetch', self.download))
+        self.enterContext(patch.object(build, 'CACHE', self.cache))
+        self.enterContext(patch.multiple(network_sources, CACHE=self.cache, LOCK=self.cache / 'network-lock.json',
+                                         LICENSE=root / 'licenses/pt-depiler-MIT.txt'))
+        self.enterContext(patch.multiple(dns_policy, CACHE=self.cache,
+                                         FILES={'DNS Accelerate CN': ('dnsmasq-china.conf', 1)}))
+        self.classifier = self.enterContext(patch('subprocess.run', return_value=subprocess.CompletedProcess([], 0)))
+        self.enterContext(redirect_stdout(io.StringIO()))
+
+    def download(self, url, limit=None):
+        if url in self.sources:
+            return self.sources[url]
+        for key, response in self.sources.items():
+            if key in url:
+                return response(url) if callable(response) else response
+        raise TimeoutError('offline: ' + url)
+
+    @staticmethod
+    def manifest_rows():
+        return [{'name': name, 'status': 'generated', 'exact': count, 'suffix': 0, 'domain_rules': count}
+                for name, count in (('China-Native', 1), ('Foreign Direct', 1), ('China', 2))]
+
+    def prepare_sync(self):
+        self.cache.mkdir(parents=True)
+        domains = b''.join(f'd{i}.example\n'.encode() for i in range(10000))
+        (self.cache / 'cn-additional-list.txt').write_bytes(domains)
+        (self.cache / 'cn-additional-source.json').write_text(json.dumps({
+            'url': 'https://example.test', 'sha256': hashlib.sha256(domains).hexdigest()}))
+        (self.state / 'manifest.json').write_text(json.dumps(self.manifest_rows()))
+        (self.state / 'brand-coverage.json').write_text(json.dumps({
+            'company_tags': [], 'brand_review': {}, 'brand_candidates': ['service'], 'brands': []}))
+        sites = {f'src/packages/site/definitions/{i}.ts': b'  type: "private",\n  urls: ["https://pt.example"],'
+                 for i in range(220)}
+        for url, count in zip(network_sources.FEEDS.values(), (3000, 1000)):
+            hosts = ''.join(f'127.0.0.1 ad{i}.example\n' for i in range(count))
+            self.sources[url] = f'# entries: {count}\n# this URL: {url}\n{hosts}'.encode()
+        self.sources.update({
+            '/LICENSE': b'MIT License',
+            'v2fly/domain-list-community': upstream_fetch({
+                'data/service': b'full:old.example @cn', 'data/category-one': b'include:service',
+                'docs/data/ignored': b'not:a-rule', 'README.md': b''}),
+            'MetaCubeX/meta-rules-dat': upstream_fetch({'geo/geosite/service.list': b'# service\nnew.example'}),
+            external_sources.AGH_REPOSITORY: upstream_fetch({
+                'rules.txt': b'||ad.example^', 'watchlist.txt': b'||watch.example^',
+                'user_rules.yaml': b'@@||keep.example^', 'business_allow.yaml': b'rules: []',
+                'gen-own-ruleset.py': b''}),
+            external_sources.AI_REPOSITORY: upstream_fetch({key: b'payload: []' for key in external_sources.AI_FILES}),
+            network_sources.PT: upstream_fetch({**sites, 'LICENSE': b'MIT License'}),
+            'accelerated-domains.china.conf': b'server=/only.example/192.0.2.1\n',
+            dns_policy.SOURCE: b'{"sha":"' + b'c' * 40 + b'"}',
+        })
+
+    def test_broken_optional_audit_does_not_mask_outage_or_discard_pinned_lock(self):
+        self.prepare_sync()
+        sync.main()
+        path = self.state / 'source-lock.json'
+        pinned = json.loads(path.read_bytes())['supplementary_sources']['ai_providers']
+        del self.sources[external_sources.AI_REPOSITORY]
+        (self.state / 'ai-providers-diff.json').write_bytes(b'{')
+        sync.main()
+        lock = json.loads(path.read_bytes())
+        report = lock['discovery_sources']['ai_providers']
+        self.assertEqual(report['mode'], 'unavailable')
+        self.assertIn('offline', report['error'])
+        self.assertIsNone(report['cached_commit'])
+        self.assertEqual(report['retained_lock'], pinned)
+        self.assertEqual(lock['supplementary_sources']['ai_providers'], pinned)
+
+    def assert_rejected_output(self, filename, output, reason):
+        self.prepare_sync()
+        path = self.state / filename
+
+        def classify(args, **kwargs):
+            if output is None:
+                path.unlink()
+            else:
+                path.write_bytes(output)
+            return subprocess.CompletedProcess(args, 0)
+
+        self.classifier.side_effect = classify
+        with self.assertRaisesRegex(RuntimeError, reason):
+            sync.main()
+        self.assertFalse((self.state / 'classification-input-hash.txt').exists())
+        self.assertFalse((self.state / 'source-lock.json').exists())
+
+    def test_successful_classifier_must_leave_a_manifest(self):
+        self.assert_rejected_output('manifest.json', None, 'manifest.json')
+
+    def test_successful_classifier_cannot_leave_an_empty_manifest(self):
+        self.assert_rejected_output('manifest.json', b'[]', 'manifest.json')
+
+    def test_manifest_rejects_non_records_even_with_all_required_aggregates(self):
+        rows = self.manifest_rows() + [None]
+        self.assert_rejected_output('manifest.json', json.dumps(rows).encode(), 'manifest.json.*4')
+
+    def test_manifest_requires_all_three_generated_aggregates(self):
+        rows = self.manifest_rows()
+        rows[1].update(status='empty-no-facts', exact=0, domain_rules=0)
+        self.assert_rejected_output('manifest.json', json.dumps(rows).encode(), 'manifest.json.*Foreign Direct')
+
+    def test_successful_classifier_must_report_company_tags_and_review(self):
+        self.assert_rejected_output('brand-coverage.json', b'{"brands": [], "brand_candidates": []}', 'company_tags')
+
+    def test_successful_classifier_must_report_candidates_and_brands(self):
+        self.assert_rejected_output('brand-coverage.json', b'{"company_tags": [], "brand_review": {}}', 'brand_candidates')
+
+    def test_successful_classifier_cannot_leave_a_truncated_manifest(self):
+        self.assert_rejected_output('manifest.json', b'[', 'manifest.json')
+
+    def test_matching_fingerprint_requires_readable_outputs_before_reuse(self):
+        self.prepare_sync()
+        sync.main()
+        sync.main()  # Stabilize the cached source reports before damaging only the outputs.
+        coverage = self.state / 'brand-coverage.json'
+        original = coverage.read_bytes()
+        manifest = self.state / 'manifest.json'
+        original_manifest = manifest.read_bytes()
+        missing_review = json.loads(original)
+        del missing_review['brand_review']
+
+        def repair(args, **kwargs):
+            coverage.write_bytes(original)
+            manifest.write_bytes(original_manifest)
+            return subprocess.CompletedProcess(args, 0)
+
+        self.classifier.side_effect = repair
+        for path, content in ((coverage, b'{'), (coverage, json.dumps(missing_review).encode()),
+                              (manifest, b'{}'), (manifest, b'[]'),
+                              (manifest, json.dumps(self.manifest_rows()[:-1]).encode()),
+                              (manifest, json.dumps(self.manifest_rows() + [None]).encode())):
+            with self.subTest(file=path.name, content=content):
+                path.write_bytes(content)
+                sync.main()
+                report = json.loads((self.state / 'sync-report.json').read_bytes())
+                self.assertEqual(report['classification'], 'rebuilt')
+                self.assertEqual(coverage.read_bytes(), original)
+                self.assertEqual(manifest.read_bytes(), original_manifest)
+
+    def test_rejected_update_keeps_the_pinned_files_and_candidate_origin(self):
+        self.prepare_sync()
+        sync.main()
+        previous = {p: p.read_bytes() for p in self.primary.rglob('*') if p.is_file()}
+        self.sources['v2fly/domain-list-community'] = upstream_fetch({
+            'data/service': b'full:bad/name', 'data/replacement': b'new.example'}, 'b' * 40)
+        sync.main()
+        report = json.loads((self.state / 'sync-report.json').read_bytes())
+        self.assertEqual(report['v2fly']['mode'], 'cached')
+        self.assertIn('invalid domain', report['v2fly']['fetch_error'])
+        self.assertEqual(report['new_category_tags'], ['category-one'])
+        self.assertEqual(json.loads((self.state / 'candidates.jsonl').read_bytes()), {
+            'service_tag': 'service', 'status': 'candidate', 'origin_commit': 'a' * 40,
+            'lineage_group': 'v2fly_family', 'traceable': True,
+            'records': [{'type': 'full', 'value': 'old.example', 'attrs': ['cn']}]})
+        self.assertEqual({p: p.read_bytes() for p in self.primary.rglob('*') if p.is_file()}, previous)
+
+    def test_offline_requires_both_the_pinned_archive_and_exact_file_set(self):
+        self.prepare_sync()
+        sync.main()
+        del self.sources['v2fly/domain-list-community']
+        archive = self.primary / 'source.tar.gz'
+        original = archive.read_bytes()
+        archive.write_bytes(b'truncated')
+        with self.assertRaisesRegex(TimeoutError, 'v2fly'):
+            sync.main()
+        archive.write_bytes(original)
+        extra = self.primary / 'data/unpinned'
+        extra.write_bytes(b'extra.example')
+        with self.assertRaisesRegex(TimeoutError, 'v2fly'):
+            sync.main()
+        self.assertTrue(extra.exists())
+
+    def test_required_sources_and_classifier_fail_without_advancing_sync_reports(self):
+        self.prepare_sync()
+        sync.main()
+        outputs = [self.state / name for name in ('sync-report.json', 'source-lock.json',
+                                                   'classification-input-hash.txt')]
+        previous = [path.read_bytes() for path in outputs]
+        (self.state / 'pcdn.txt').write_bytes(b'changed.example')
+        agh = self.sources.pop(external_sources.AGH_REPOSITORY)
+        with self.assertRaisesRegex(RuntimeError, 'user_rules.yaml') as error:
+            sync.main()
+        self.assertIsInstance(error.exception.__cause__, TimeoutError)
+        self.sources[external_sources.AGH_REPOSITORY] = agh
+        self.classifier.return_value.returncode = 1
+        with self.assertRaisesRegex(RuntimeError, 'classification failed'):
+            sync.main()
+        self.assertEqual([path.read_bytes() for path in outputs], previous)
+        self.classifier.return_value.returncode = 0
+        self.sources['accelerated-domains.china.conf'] = b'server=/bad.example/not-an-ip'
+        with self.assertRaisesRegex(RuntimeError, 'DNS snapshot validation') as error:
+            sync.main()
+        self.assertIsInstance(error.exception.__cause__, BuildError)
+        self.assertEqual([path.read_bytes() for path in outputs[:2]], previous[:2])
+
+    def test_unchanged_inputs_reuse_classification_and_refresh_discovery_only(self):
+        self.prepare_sync()
+        self.sources['SukkaW/Surge/commits'] = json.dumps({'sha': 'a' * 40}).encode()
+        canonical = self.state / 'canonical'
+        canonical.mkdir()
+        (canonical / 'service.canonical.txt').write_bytes(b'DOMAIN-SUFFIX,owned.example\nDOMAIN,exact.example\n')
+        self.sources['accelerated-domains.china.conf'] += b'server=/api.owned.example/192.0.2.1\n'
+        sync.main()
+        sync.main()  # AGH and AI reports change once from fresh to cached.
+        self.sources['SukkaW/Surge/commits'] = json.dumps({'sha': 'b' * 40}).encode()
+        self.sources['SukkaW/Surge/compare'] = b'{"files":[{"filename":"a","status":"added","changes":3}]}'
+        self.classifier.return_value.returncode = 1
+        sync.main()
+        report = json.loads((self.state / 'sync-report.json').read_bytes())
+        self.assertEqual(report['classification'], 'reused-unchanged')
+        self.assertFalse(report['v2fly']['changed'])
+        self.assertEqual(report['metacube']['content_mismatch_count'], 1)
+        self.assertEqual(report['sukka']['changed_files'], [{'path': 'a', 'status': 'added', 'changes': 3}])
+        missing = json.loads((self.state / 'dnsmasq-coverage-missing.json').read_bytes())
+        self.assertEqual(missing, {'role': 'discovery-only', 'missing_count': 1, 'domains': ['only.example']})
+
+    def test_staging_disk_failure_is_not_an_upstream_outage(self):
+        self.prepare_sync()
+        sync.main()
+        pinned = (self.state / 'source-lock.json').read_bytes()
+        self.sources['v2fly/domain-list-community'] = upstream_fetch({
+            'data/service': b'new.example', 'data/other': b'other.example'}, 'b' * 40)
+        write = Path.write_bytes
+
+        def fail_staging(path, data):
+            if path.name == 'service':
+                raise OSError('disk full')
+            return write(path, data)
+
+        with patch.object(Path, 'write_bytes', fail_staging), self.assertRaisesRegex(OSError, 'disk full'):
+            sync.main()
+        self.assertEqual((self.state / 'source-lock.json').read_bytes(), pinned)
+        self.assertEqual((self.primary / 'data/service').read_bytes(), b'full:old.example @cn')
+
+    def test_only_a_complete_refresh_can_remove_a_previous_service(self):
+        self.prepare_sync()
+        sync.main()
+        old = self.primary / 'data/service'
+        updated = {'data/replacement': b'new.example'}
+        self.sources['v2fly/domain-list-community'] = upstream_fetch(updated, 'b' * 40)
+        sync.main()
+        self.assertEqual(old.read_bytes(), b'full:old.example @cn')
+        self.assertFalse((self.primary / 'data/replacement').exists())
+        updated['data/category-one'] = b'include:replacement'
+        self.sources['v2fly/domain-list-community'] = upstream_fetch(updated, 'c' * 40)
+        sync.main()
+        self.assertFalse(old.exists())
+        self.assertEqual((self.primary / 'data/replacement').read_bytes(), b'new.example')
+        self.assertEqual(json.loads((self.primary / 'lock.json').read_bytes())['commit'], 'c' * 40)
+
+    def test_offline_cache_with_matching_digest_still_requires_parseable_rules(self):
+        files = {'data/service': b'full:invalid/domain', 'data/category-one': b'include:service'}
+        archive = upstream_fetch(files)('archive')
+        lock = {'repository': 'v2fly/domain-list-community', 'commit': 'a' * 40,
+                'archive_sha256': hashlib.sha256(archive).hexdigest()}
+        (self.primary / 'data').mkdir(parents=True)
+        for path, data in files.items():
+            (self.primary / path).write_bytes(data)
+        (self.primary / 'source.tar.gz').write_bytes(archive)
+        (self.primary / 'lock.json').write_text(json.dumps(lock))
+        with self.assertRaisesRegex(ValueError, 'upstream parse errors.*service'):
+            sync.main()
+        self.assertFalse((self.state / 'source-lock.json').exists())
+
+
 class SupplementarySourceTests(unittest.TestCase):
     def setUp(self):
         self.root = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.enterContext(patch.object(review, 'STATE', self.root))
         self.enterContext(patch.object(external_sources, 'STATE', self.root))
         self.enterContext(patch.object(external_sources, 'CACHE', self.root / 'cache'))
         self.enterContext(patch.object(external_sources, 'CANON', self.root / 'canonical'))

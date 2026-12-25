@@ -7,11 +7,6 @@ from external_sources import parse_agh_rules
 
 PRIVACY = ('Trackers', 'Analytics', 'Telemetry', 'WinSpy')
 NAMES = ('pcdn', 'Ads', *PRIVACY, 'HTTPDNS', 'Hijacking', 'Privacy')
-CATEGORY_ADS_ALL_REVIEW = STATE / 'registry' / 'category-ads-all-review.json'
-CATEGORY_ADS_ALL_ACTIONS = {
-    'covered', 'include_ads', 'exclude_shared_root',
-    'exclude_protected_service', 'defer_official_evidence',
-}
 # The advertising industry list includes companies' public websites. Even the
 # narrower ad-serving list has shared push, application and association roots.
 SHARED = {'onesignal.com', 'china-caa.org', 'cnaa123.com', 'chinaciaf.org', 'iabchina.cn',
@@ -58,97 +53,6 @@ EXACT = {
 # Reviewed intersection of the local ads corpus and the Hijacking list. No
 # shared IP ranges or operating-system detection endpoints are imported.
 HIJACK = {'tuia.cn', 'tjqonline.cn'}
-
-
-def load_category_ads_all_review(source):
-    """Load the fixed category-ads-all ledger and verify every source record."""
-    try:
-        data = json.loads(CATEGORY_ADS_ALL_REVIEW.read_text('utf-8'))
-        lock = json.loads((STATE / 'cache' / 'v2fly' / 'lock.json').read_text('utf-8'))
-    except (OSError, json.JSONDecodeError) as exc:
-        raise BuildError(f'Cannot read category-ads-all review ledger: {exc}') from exc
-
-    source_info = data.get('source', {})
-    if (source_info.get('repository') != 'v2fly/domain-list-community' or
-            source_info.get('file') != 'category-ads-all' or
-            source_info.get('commit') != lock.get('commit')):
-        raise BuildError('category-ads-all review ledger is not pinned to the current V2Fly snapshot')
-    if data.get('schema_version') != 1:
-        raise BuildError('Unsupported category-ads-all review ledger schema')
-
-    resolved = source.resolve('category-ads-all')
-    rows = data.get('records')
-    if not isinstance(rows, list):
-        raise BuildError('category-ads-all review ledger has no records list')
-    by_id = {}
-    for row in rows:
-        rid = row.get('id')
-        if not isinstance(rid, str) or rid in by_id or rid not in source.rules:
-            raise BuildError(f'Invalid category-ads-all review record id: {rid!r}')
-        rule = source.rules[rid]
-        if (row.get('source') != rule.source or row.get('line') != rule.line or
-                row.get('kind') != rule.kind or row.get('value') != rule.value or
-                tuple(row.get('attributes', ())) != rule.attrs):
-            raise BuildError(f'category-ads-all review record does not match source: {rid}')
-        if row.get('action') not in CATEGORY_ADS_ALL_ACTIONS or not row.get('reason'):
-            raise BuildError(f'Invalid category-ads-all review action: {rid}')
-        by_id[rid] = row
-    extra = sorted(set(by_id) - set(resolved))
-    if extra:
-        raise BuildError('category-ads-all review coverage mismatch: ' +
-                         f'missing=[] extra={extra[:5]}')
-    return data, by_id
-
-
-def _category_record_covered(rule, represented):
-    if hasattr(represented, 'declared_match'):
-        if rule.kind == 'domain':
-            return represented.declared_match(rule.value, suffix=True)
-        if rule.kind == 'full':
-            return represented.declared_match(rule.value)
-        mapped = {'keyword': 'DOMAIN-KEYWORD', 'regexp': 'DOMAIN-REGEX'}[rule.kind]
-        return rule.value in represented.values[mapped]
-    from geosite import KINDS, covered
-    return covered((KINDS.index(rule.kind), rule.value), represented)
-
-
-def audit_category_ads_all(source, represented, review=None):
-    """Require an explicit disposition for every unrepresented category member."""
-    review = review or load_category_ads_all_review(source)
-    _, decisions = review
-    missing = []
-    actions = {}
-    for rid in sorted(source.resolve('category-ads-all')):
-        rule = source.rules[rid]
-        if _category_record_covered(rule, represented):
-            if rid in decisions and decisions[rid].get('action') != 'covered':
-                raise BuildError(f'category-ads-all record became covered but is still marked excluded: {rid}')
-            action = 'covered'
-        else:
-            decision = decisions.get(rid)
-            if not decision:
-                raise BuildError(f'category-ads-all record has no disposition: {rid}')
-            action = decision['action']
-            if action == 'covered':
-                raise BuildError(f'category-ads-all record is marked covered but absent from Ads: {rid}')
-            if action == 'include_ads':
-                raise BuildError(f'category-ads-all record requested for Ads but is absent: {rid}')
-            if action == 'exclude_shared_root' and (rule.value not in SHARED or 'ads' in rule.attrs):
-                raise BuildError(f'Invalid shared-root exclusion: {rid}')
-            missing.append({
-                'id': rid, 'source': rule.source, 'line': rule.line,
-                'kind': rule.kind, 'value': rule.value, 'attributes': list(rule.attrs),
-                'action': action, 'reason': decision['reason'],
-            })
-        actions[action] = actions.get(action, 0) + 1
-    return {
-        'source': review[0]['source'],
-        'resolved_records': len(source.resolve('category-ads-all')),
-        'covered_by_ads': len(source.resolve('category-ads-all')) - len(missing),
-        'not_in_ads': len(missing),
-        'actions': dict(sorted(actions.items())),
-        'missing': missing,
-    }
 
 
 def add_agh(groups, text):

@@ -46,6 +46,88 @@ class PublicationTests(unittest.TestCase):
                 with self.assertRaisesRegex(RuntimeError, 'inventory_sha256'):
                     verify.verify_client_inventory(manifest)
 
+    def test_inventory_rejects_duplicate_or_unrelated_files_even_with_matching_hashes(self):
+        import build
+        import verify
+
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder).resolve()
+            for client in build.CLIENTS:
+                (root / client).mkdir()
+            (root / 'Surge' / 'Sample.list').write_bytes(b'DOMAIN,sample.example\n')
+            with patch.object(build, 'ROOT', root), patch.object(verify, 'ROOT', root):
+                digest = build.artifact_inventory_fingerprint({'Surge/Sample.list'})
+                for name, files in [('Sample', ['Sample.list'] * 2), ('Other', ['Sample.list'])]:
+                    rows = [{'name': name, 'client_artifacts': {'Surge': files}}]
+                    manifest = dict(rules=rows, inventory_sha256=build.inventory_fingerprint(rows),
+                                    client_artifacts_sha256=digest)
+                    with self.subTest(name=name), self.assertRaisesRegex(RuntimeError, 'Surge/Sample.list'):
+                        verify.verify_client_inventory(manifest)
+
+    def test_ordinary_sing_box_rule_cannot_hide_an_extra_match_or_a_wrong_total(self):
+        import verify
+
+        built = dict(name='Sample', exact_count=1, suffix_count=0, ip_cidr_count=0, total=1)
+        source = {'domain': ['api.example']}
+        for change in [{'domain_keyword': ['example']}, {'domain': 'x'}, {'domain': ['a', 'a']},
+                       {'domain_suffix': [False]}, {'ip_cidr': None}]:
+            with self.subTest(change=change), self.assertRaisesRegex(RuntimeError, 'Sample'):
+                verify.verify_portable_rule(built, source | change)
+        with self.assertRaisesRegex(RuntimeError, 'Sample'):
+            verify.verify_portable_rule(dict(built, total=2), source)
+        verify.verify_portable_rule(built, source)
+
+    def test_text_artifact_rejects_duplicate_yaml_domains(self):
+        import verify
+
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'Sample.yaml'
+            built = dict(name='Sample', routing='direct', total=1)
+            source = {'domain': ['example.test']}
+            path.write_text('domain_set: [example.test, example.test]\n')
+            with self.assertRaisesRegex(RuntimeError, 'Egern/Sample.yaml'):
+                verify.verify_text_artifact('Egern', path, built, source)
+            path.write_text('domain_set: [example.test]\n')
+            verify.verify_text_artifact('Egern', path, built, source)
+
+    def test_egern_requires_unique_domain_sections_before_ips(self):
+        import verify
+
+        source = {'domain': ['sample.test'], 'ip_cidr': ['192.0.2.1/32']}
+        built = dict(name='Sample', routing='direct', total=2)
+        domains = 'domain_set: [sample.test]\n'
+        ips = 'ip_cidr_set: [192.0.2.1/32]\n'
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'Sample.yaml'
+            for invalid in (ips + domains, 'domain_set: [other.test]\n' + domains + ips):
+                path.write_text(invalid)
+                with self.subTest(yaml=invalid), self.assertRaisesRegex(RuntimeError, 'Egern/Sample.yaml'):
+                    verify.verify_text_artifact('Egern', path, built, source)
+            path.write_text(domains + ips)
+            verify.verify_text_artifact('Egern', path, built, source)
+
+    def test_text_artifact_rejects_unexpected_options_and_wrong_actions(self):
+        import verify
+
+        source = {'domain': ['sample.test'], 'ip_cidr': ['192.0.2.1/32']}
+        built = dict(name='Sample', routing='direct', total=2)
+        with tempfile.TemporaryDirectory() as folder:
+            for client, domain, ip in [
+                ('Surge', 'DOMAIN,sample.test', 'IP-CIDR,192.0.2.1/32,no-resolve'),
+                ('Quantumult-X', 'host,sample.test,direct', 'ip-cidr,192.0.2.1/32,direct,no-resolve'),
+            ]:
+                path = Path(folder) / 'Sample.list'
+                path.write_text(f'{domain}\n{ip}\n')
+                verify.verify_text_artifact(client, path, built, source)
+                invalid = [(domain + ',extra', ip), (domain, ip + ',extra'), (ip, domain),
+                           (domain, ip.removesuffix(',no-resolve')), (domain, ip.replace('cidr', 'cidr6').replace('CIDR', 'CIDR6'))]
+                if client == 'Quantumult-X':
+                    invalid.append((domain.replace('direct', 'proxy'), ip))
+                for first, second in invalid:
+                    path.write_text(f'{first}\n{second}\n')
+                    with self.subTest(client=client, lines=(first, second)), self.assertRaises(RuntimeError):
+                        verify.verify_text_artifact(client, path, built, source)
+
     def test_service_and_network_changes_include_evidence_and_scope(self):
         host = dict(host='a.example', keyword='example', reason='website', evidence='https://a.example/')
         added = registry_changes('normal-services', [], [host])

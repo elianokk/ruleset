@@ -63,6 +63,15 @@ def safe_name(name: str) -> str:
     return re.sub(r'[<>:"/\\|?*]', '-', name).strip().rstrip('.')
 
 
+def check_output_names(names: Iterable[str]) -> None:
+    occupied = {}
+    for name in names:
+        filename = safe_name(name).casefold()
+        if filename in occupied:
+            raise BuildError(f'{name}: output collides with {occupied[filename]}')
+        occupied[filename] = name
+
+
 def _retry_file_lock(operation, *args):
     # A Windows read via Python's file object can report EACCES without winerror.
     for delay in (0.05, 0.1, 0.25, 0.5, 1.0, 2.0, 4.0):
@@ -97,6 +106,12 @@ def write_if_changed(path: Path, data: bytes) -> bool:
         pending.unlink(missing_ok=True)
 
 
+def write_json(path: Path, value, *, compact=False) -> None:
+    options = {'separators': (',', ':')} if compact else {'indent': 2}
+    encoded = json.dumps(value, ensure_ascii=False, **options) + '\n'
+    write_if_changed(path, encoded.encode('utf-8'))
+
+
 def inventory_fingerprint(rows) -> str:
     """Hash the generated rule inventory, independent of JSON formatting."""
     payload = [{
@@ -112,6 +127,32 @@ def inventory_fingerprint(rows) -> str:
     } for row in sorted(rows, key=lambda item: item['name'])]
     encoded = json.dumps(payload, ensure_ascii=False, separators=(',', ':'), sort_keys=True).encode()
     return hashlib.sha256(encoded).hexdigest()
+
+
+def client_files(name, *, has_extra=False, has_ips=False):
+    safe = safe_name(name)
+    files = {client: [safe + ext] for client, ext in CLIENTS.items()}
+    files['sing-box'].append(safe + '.json')
+    for client in ('Mihomo', 'Stash'):
+        if has_extra:
+            files[client].append(safe + '.yaml')
+        if has_ips:
+            files[client].append(safe + '-IP.mrs')
+    return files
+
+
+def artifact_paths(rows):
+    """Check ownership before using a manifest to hash or remove generated files."""
+    paths = set()
+    for row in rows:
+        allowed = client_files(row['name'], has_extra=True, has_ips=True)
+        for client, filenames in row.get('client_artifacts', {}).items():
+            for filename in filenames:
+                path = f'{client}/{filename}'
+                if filename not in allowed.get(client, ()) or path in paths:
+                    raise BuildError(f'{row["name"]}: unexpected or duplicate artifact {path}')
+                paths.add(path)
+    return paths
 
 
 def artifact_inventory_fingerprint(artifacts) -> str:
@@ -244,7 +285,8 @@ def retired_domains(managed, protected):
     path = STATE / 'dead.jsonl'
     retired = set()
     if path.exists():
-        for n, line in enumerate(path.read_text('utf-8-sig').splitlines(), 1):
+        # JSONL uses physical newlines. U+2028 can occur inside a JSON string.
+        for n, line in enumerate(path.read_text('utf-8-sig').split('\n'), 1):
             if not line.strip():
                 continue
             record = json.loads(line)
@@ -301,10 +343,10 @@ def fetch_source(url: str) -> tuple[set[str], dict, str]:
             retained.setdefault(value, {'first_removed_at': now.date().isoformat(), 'reason': 'source_removed_not_dead'})
         for value in domains:
             retained.pop(value, None)
-        write_if_changed(retained_path, (json.dumps(retained, ensure_ascii=False, indent=2) + '\n').encode())
+        write_json(retained_path, retained)
     stats.update(url=url, sha256=hashlib.sha256(raw).hexdigest(), fetched_at=now.isoformat(), mode='fresh')
     write_if_changed(snapshot, raw)
-    write_if_changed(metadata_path, (json.dumps(stats, ensure_ascii=False, indent=2) + '\n').encode())
+    write_json(metadata_path, stats)
     return domains, stats, 'fresh'
 
 
@@ -345,7 +387,7 @@ def compact(exact: set[str], suffix: set[str]) -> tuple[list[str], list[str]]:
     keep_exact = {d for d in exact if not any(parent in keep_suffix for parent in [d, *ancestors(d)])}
     return sorted(keep_exact), sorted(keep_suffix)
 
-def digest_rules(exact: set[str], suffix: set[str], compiler: str, extra=None, ip_cidr=None) -> str:
+def digest_rules(exact: Iterable[str], suffix: Iterable[str], compiler: str, extra=None, ip_cidr=None) -> str:
     payload = {'format': FORMAT_VERSION, 'compiler': compiler, 'domain': sorted(exact), 'domain_suffix': sorted(suffix)}
     if extra: payload['extra'] = extra
     if ip_cidr: payload['ip_cidr'] = sorted(ip_cidr)
@@ -444,16 +486,17 @@ def render_for_client(client: str, exact: list[str], suffix: list[str], policy: 
     ipv6 = [value for value in ip_cidr if ipaddress.ip_network(value).version == 6]
     option = ',no-resolve' if ip_no_resolve else ''
     if client == 'Quantumult-X':
-        if domain_policies is not None and (set(exact) | set(suffix)) - domain_policies.keys():
-            raise BuildError('Quantumult X domain policy map is incomplete')
         policies = domain_policies or {}
+        if (policy == 'mixed' or domain_policies is not None) and (set(exact) | set(suffix)) - policies.keys():
+            raise BuildError('Quantumult X domain policy map is incomplete')
         if any(value not in {'direct', 'proxy', 'reject'} for value in policies.values()):
             raise BuildError('Quantumult X domain policy map contains an invalid action')
         ordered_suffix = sorted(suffix, key=lambda d: (-d.count('.'), d)) if policy == 'mixed' else suffix
         lines = [f'host,{d},{policies.get(d, policy)}' for d in exact] + [f'host-suffix,{d},{policies.get(d, policy)}' for d in ordered_suffix]
-        if ip_policies is not None and (set(ip_policies) != set(ip_cidr) or not set(ip_policies.values()) <= {'direct', 'proxy'}):
-            raise BuildError('Quantumult X IP policy map is incomplete or invalid')
         routes = ip_policies or {}
+        if (policy == 'mixed' or ip_policies is not None) and (
+                routes.keys() != set(ip_cidr) or not set(routes.values()) <= {'direct', 'proxy'}):
+            raise BuildError('Quantumult X IP policy map is incomplete or invalid')
         lines += [f'ip-cidr,{value},{routes.get(value, policy)}{option}' for value in ipv4]
         lines += [f'ip6-cidr,{value},{routes.get(value, policy)}{option}' for value in ipv6]
     elif client in {'Surge', 'Loon', 'Shadowrocket'}:
@@ -472,12 +515,16 @@ def load_rows() -> list[dict]:
     rows = json.loads(MANIFEST.read_text('utf-8-sig'))
     out = []
     for row in rows:
-        if row.get('status') != 'generated': continue
-        if row.get('domain_rules', 0) <= 0: continue
-        name = row['name']; path = CANON / (safe_name(name) + '.canonical.txt')
+        if row.get('status') != 'generated':
+            continue
+        name = row['name']
+        counts = tuple(row.get(key) for key in ('exact', 'suffix', 'domain_rules'))
+        if any(type(count) is not int for count in counts) or counts[2] <= 0:
+            raise BuildError(f'invalid canonical inventory count for {name}')
+        path = CANON / (safe_name(name) + '.canonical.txt')
         if not path.is_file(): raise BuildError(f'missing canonical source for {name}: {path.name}')
         exact, suffix = parse_canonical(path)
-        if len(exact) != row.get('exact') or len(suffix) != row.get('suffix'):
+        if counts != (len(exact), len(suffix), len(exact) + len(suffix)):
             raise BuildError(f'canonical inventory count mismatch for {name}')
         preserve_exact = set(row.get('preserve_exact', ()))
         preserve_suffix = set(row.get('preserve_suffix', ()))
@@ -510,13 +557,10 @@ def merge_output_rows(rows: list[dict]) -> list[dict]:
         aggregate[key] = set(aggregate.get(key, ()))
     result = [aggregate if row['name'] == 'AI Intl' else row
               for row in rows if row['name'] not in MERGED_SOURCE_TO_OUTPUT]
-    occupied = {row['output_name'].casefold() for row in result}
     for target, sources in OUTPUT_MERGES.items():
         missing = sorted(set(sources) - by_name.keys())
         if missing:
             raise BuildError(f'{target}: missing merge inputs: {missing}')
-        if target.casefold() in occupied:
-            raise BuildError(f'{target}: merged output collides with an unrelated rule')
         row = {'name': target, 'output_name': target, 'categories': [MERGE_CATEGORIES[target]],
                'exact': set(), 'suffix': set(), 'ip_cidr': set(), 'merged_from': list(sources)}
         policies = {}
@@ -547,7 +591,229 @@ def merge_output_rows(rows: list[dict]) -> list[dict]:
             for key in ('exact', 'suffix', 'ip_cidr'):
                 aggregate[key].update(row[key])
         result.append(row)
+    # Mihomo and Stash store IP ranges in a separate file beside the domain file.
+    names = [row['output_name'] for row in result]
+    names.extend(row['output_name'] + '-IP' for row in result if row.get('ip_cidr'))
+    # APNs is rendered separately, after the ordinary subscriptions.
+    check_output_names([*names, 'APNs', 'APNs-IP'])
     return result
+
+
+def verify_refresh(offline, mode, china_ip_source):
+    from ip_rules import load_platform_cidrs
+    _, sources = load_platform_cidrs(offline=offline)
+    if not offline:
+        stale = [r['platform'] for r in sources if r['mode'] not in {'fresh', 'cached'}]
+        fallback = [r['platform'] for r in sources if r['mode'] == 'cached']
+        if mode != 'fresh' or china_ip_source['mode'] not in {'fresh', 'cached'} or stale:
+            raise BuildError(f'Incomplete refresh: domains={mode}, China IP={china_ip_source["mode"]}, invalid platform source={stale}')
+        if china_ip_source['mode'] == 'cached':
+            fallback.append('China IP')
+        if fallback:
+            print(f'Accepted verified IP snapshot fallback: {fallback}')
+
+
+def apply_domestic_routes(rows, by_name, source_domains, dead_domains, previous_native):
+    """Merge the regional feeds without overriding independent international routes."""
+    # Global brand bundles include mainland products. They cannot, by
+    # themselves, veto a domestic decision made from a regional source.
+    international = [r for r in rows if 'Brand Bundles' not in r['categories'] and set(r['categories']) & PROXY_CATEGORIES]
+    intl_exact = {d for r in international for d in r['exact']}
+    intl_suffix = {d for r in international for d in r['suffix']}
+    protected_ancestors = protected_parents(intl_exact, intl_suffix)
+    add_domains, conflicts = set(), []
+    foreign_roots = set(by_name['Foreign Direct']['suffix'])
+    foreign_exacts = set(by_name['Foreign Direct']['exact'])
+    foreign_owned = set()
+    from additions import DOMESTIC_OVERSEAS_ROOTS, SHARED_CLOUD_ROOTS
+    from service_policy import (MAINLAND_OSS_SUFFIXES, REGIONAL_HOLDS, REVIEWED_DOMESTIC_CLOUD_HOSTS,
+                                STORAGE_ROOTS)
+    shared_suffix_roots = SHARED_CLOUD_ROOTS | STORAGE_ROOTS
+    domestic_overseas_roots = {root for roots in DOMESTIC_OVERSEAS_ROOTS.values() for root in roots}
+    from routing_quality import risk
+    from classification_guard import _current_covers
+
+    def covered_by_foreign_suffix(domain):
+        return any(parent in foreign_roots for parent in (domain, *ancestors(domain)))
+
+    for domain in sorted(source_domains):
+        # Hold only the reviewed root. Independent children are evaluated normally.
+        if domain in REGIONAL_HOLDS:
+            conflicts.append({'domain': domain, 'action': 'held_from_China-Native',
+                              'reason': REGIONAL_HOLDS[domain]})
+            continue
+        if under_domain_roots(domain, domestic_overseas_roots):
+            conflicts.append({'domain': domain, 'action': 'held_outside_China-Native',
+                              'reason': 'known overseas service root'})
+            continue
+        # A reviewed tenant authorizes an exact match only. This feed adds suffixes.
+        if under_domain_roots(domain, shared_suffix_roots):
+            conflicts.append({'domain': domain, 'action': 'held_from_China-Native',
+                              'reason': 'shared cloud tenant namespace; require an independently reviewed service rule'})
+            continue
+        if domain in foreign_exacts or covered_by_foreign_suffix(domain):
+            foreign_owned.add(domain)
+            continue
+        hit = next((('DOMAIN-SUFFIX', parent) for parent in (domain, *ancestors(domain))
+                    if parent in intl_suffix), None)
+        if hit is None:
+            hit = ('DOMAIN', domain) if domain in intl_exact else protected_ancestors.get(domain)
+        if hit:
+            conflicts.append({'domain': domain, 'protected_rule': hit[1], 'protected_kind': hit[0], 'action': 'held_from_China-Native'})
+        elif not _current_covers('suffix', domain, previous_native) and (reason := risk(domain)):
+            conflicts.append({'domain': domain, 'reason': reason, 'action': 'held_for_quality_review'})
+        else:
+            add_domains.add(domain)
+    native = by_name['China-Native']
+    native_exact, native_suffix = set(native['exact'])-dead_domains, (set(native['suffix']) | add_domains)-dead_domains
+    native_exact = {d for d in native_exact if d not in foreign_exacts
+                    and not covered_by_foreign_suffix(d)
+                    and not under_domain_roots(d, domestic_overseas_roots)
+                    and (not under_domain_roots(d, SHARED_CLOUD_ROOTS)
+                         or d in REVIEWED_DOMESTIC_CLOUD_HOSTS)}
+    native_suffix = {d for d in native_suffix if not covered_by_foreign_suffix(d)
+                    and not under_domain_roots(d, domestic_overseas_roots)
+                    and (d in MAINLAND_OSS_SUFFIXES or not under_domain_roots(d, shared_suffix_roots))}
+    foreign = by_name['Foreign Direct']
+    china_exact = native_exact | (set(foreign['exact'])-dead_domains)
+    china_suffix = native_suffix | (set(foreign['suffix'])-dead_domains)
+    for row in rows:
+        row['exact'] = set(row['exact']) - dead_domains
+        row['suffix'] = set(row['suffix']) - dead_domains
+    by_name['China-Native'].update(exact=native_exact, suffix=native_suffix)
+    by_name['China'].update(exact=china_exact, suffix=china_suffix)
+    return add_domains, foreign_owned, conflicts
+
+
+def check_approvals(rows, category_ip_counts):
+    from review import decisions_report
+    review_report = decisions_report(rows)
+    unpublished = [row['id'] for row in review_report['applied'] if row.get('publication_status') != 'published']
+    review_report.update({'event':os.getenv('GITHUB_EVENT_NAME','local'), 'run_id':os.getenv('GITHUB_RUN_ID'),
+                          'run_attempt':os.getenv('GITHUB_RUN_ATTEMPT'), 'category_ip_counts':category_ip_counts,
+                          'unpublished_approvals':unpublished,
+                          'publication_check':'failed' if unpublished else 'passed'})
+    write_json(STATE/'review-report.json', review_report)
+    if unpublished:
+        raise BuildError('approved human decisions missing from generated outputs: ' + ', '.join(unpublished))
+
+
+def subscription_domains(row):
+    """Compact ordinary rules but preserve reviewed anchors and per-domain exceptions."""
+    exact, suffix = set(row['exact']), set(row['suffix'])
+    if row['name'] in {'Business Allow', 'pcdn'}:
+        return sorted(exact), sorted(suffix)
+    ex, su = compact(exact, suffix)
+    return (sorted(set(ex) | exact.intersection(row.get('preserve_exact', ()))),
+            sorted(set(su) | suffix.intersection(row.get('preserve_suffix', ()))))
+
+
+def render_subscriptions(rows, blocking_rules, mihomo, singbox, hash_state, compiler_sha256, args):
+    from blocking import NAMES as BLOCKING_NAMES
+    from catalog_audit import DIRECT
+    from service_policy import NORMAL_SERVICES
+    results = []
+    compiled_count = {'mrs': 0, 'srs': 0}
+
+    def save_binary(client, name, target, digest, compile_rule):
+        if args.skip_compile:
+            return
+        key = f'{name}:{client}'
+        compiler = 'sing-box' if client == 'sing-box' else 'mihomo'
+        sha = compiler_sha256[compiler]
+        if client == 'Stash':
+            # Always copy the verified Mihomo result, including on cache hits.
+            source = ROOT / 'Mihomo' / target.name
+            if not source.is_file():
+                raise BuildError(f'Mihomo compiler output missing for {name}')
+            content = source.read_bytes()
+            write_if_changed(target, content)
+            output_sha = hashlib.sha256(content).hexdigest()
+        elif binary_matches(target, hash_state.get(key), digest, sha):
+            return
+        else:
+            compile_rule(target=target, roundtrip=not args.no_roundtrip)
+            compiled_count[target.suffix[1:]] += 1
+            output_sha = binary_sha256(target)
+        hash_state[key] = {'input': digest, 'compiler_sha256': sha, 'output_sha256': output_sha}
+
+    international_hosts = {r['host'] for r in NORMAL_SERVICES if r.get('international')}
+    for row in rows:
+        name, outname = row['name'], row['output_name']
+        ex, su = subscription_domains(row)
+        ip_cidrs = sort_cidrs_ipv4_first(set(row.get('ip_cidr', [])))
+        if not ex and not su and not ip_cidrs:
+            continue
+        policy = 'direct' if name == 'HomeKit' else 'reject' if name in BLOCKING_NAMES else default_policy(row)
+        # A brand file can include overseas products. Only the reviewed
+        # exact host gets an override. Regional rules keep their own policy.
+        overseas = international_hosts.intersection(ex)
+        if name == 'JD' and 'joybuy.com' in su:
+            overseas.add('joybuy.com')
+        if policy == 'direct' and name not in DIRECT and overseas:
+            row['qx_domain_policies'] = {d: 'proxy' if d in overseas else 'direct' for d in ex + su}
+        extra = blocking_rules[name].singbox_extra() if name in blocking_rules else None
+        safe = safe_name(outname)
+        mrs_digest = digest_rules(ex, su, MIHOMO_VERSION)
+        ip_digest = digest_ip_mrs(ip_cidrs) if ip_cidrs else None
+        for client, ext in CLIENTS.items():
+            target = ROOT / client / (safe + ext)
+            if client in {'Mihomo', 'Stash'}:
+                save_binary(client, outname, target, mrs_digest, partial(compile_mrs, mihomo, outname, ex, su))
+                if ip_cidrs:
+                    ip_target = target.with_name(safe + '-IP.mrs')
+                    save_binary(client, outname + '-IP', ip_target, ip_digest,
+                                partial(compile_ip_mrs, mihomo, outname + '-IP', ip_cidrs))
+            elif client == 'sing-box':
+                source_extra = dict(extra or {})
+                if ip_cidrs:
+                    source_extra['ip_cidr'] = ip_cidrs
+                source_json = {'version': 2, 'rules': [{**({'domain': ex} if ex else {}), **({'domain_suffix': su} if su else {}), **source_extra}]}
+                write_json(ROOT / client / (safe + '.json'), source_json)
+                digest = digest_rules(ex, su, SING_BOX_VERSION, source_extra)
+                save_binary(client, outname, target, digest,
+                            partial(compile_srs, singbox, outname, ex, su, extra=source_extra))
+            else:
+                text = render_for_client(client, ex, su, policy, ip_cidrs,
+                                         ip_no_resolve=name not in {'China', 'China-Native'},
+                                         domain_policies=row.get('qx_domain_policies'),
+                                         ip_policies=row.get('qx_ip_policies'))
+                write_if_changed(target, text)
+        artifacts = client_files(outname, has_extra=bool(extra), has_ips=bool(ip_cidrs))
+        ipv6 = sum(':' in value for value in ip_cidrs)
+        results.append({'name': outname, 'canonical_name': None if row.get('merged_from') else name,
+                        **({'merged_from': row['merged_from']} if 'merged_from' in row else {}),
+                        'categories': row['categories'], 'routing': policy,
+                        'exact_count': len(ex), 'suffix_count': len(su), 'domain_count': len(ex)+len(su),
+                        'ip_cidr_count': len(ip_cidrs),
+                        'ip_cidr4_count': len(ip_cidrs) - ipv6,
+                        'ip_cidr6_count': ipv6,
+                        'total': len(ex)+len(su)+len(ip_cidrs), 'client_artifacts': artifacts,
+                        **({'qx_ip_policies': row['qx_ip_policies']} if row.get('qx_ip_policies') else {}),
+                        **({'qx_domain_policies': row['qx_domain_policies']} if row.get('qx_domain_policies') else {})})
+    return results, compiled_count
+
+
+def remove_obsolete_files(previous, results, hash_state):
+    retained = artifact_paths(results)
+    # Older manifests didn't record per-client files.
+    previous = [row if row.get('client_artifacts') else dict(row, client_artifacts=client_files(row['name']))
+                for row in previous]
+    obsolete = {ROOT / path for path in artifact_paths(previous)}
+    obsolete.difference_update(ROOT / path for path in retained)
+    for path in sorted(obsolete):
+        path.unlink(missing_ok=True)
+    # A rule may keep its domain file but lose its separate IP file.
+    active = set()
+    for row in results:
+        name = row['name']
+        for client in ('Mihomo', 'Stash', 'sing-box'):
+            active.add(f'{name}:{client}')
+            if client != 'sing-box' and row.get('ip_cidr_count'):
+                active.add(f'{name}-IP:{client}')
+    for key in hash_state.keys() - active:
+        del hash_state[key]
+    return retained
 
 
 def main() -> int:
@@ -569,17 +835,7 @@ def main() -> int:
         from ip_rules import load_china_cidrs
         china_cidrs, china_ip_source = load_china_cidrs(offline=args.offline)
         if args.fetch_only:
-            from ip_rules import load_platform_cidrs
-            _, sources = load_platform_cidrs(offline=args.offline)
-            if not args.offline:
-                stale = [r['platform'] for r in sources if r['mode'] not in {'fresh', 'cached'}]
-                fallback = [r['platform'] for r in sources if r['mode'] == 'cached']
-                if mode != 'fresh' or china_ip_source['mode'] not in {'fresh', 'cached'} or stale:
-                    raise BuildError(f'Incomplete refresh: domains={mode}, China IP={china_ip_source["mode"]}, invalid platform source={stale}')
-                if china_ip_source['mode'] == 'cached':
-                    fallback.append('China IP')
-                if fallback:
-                    print(f'Accepted verified IP snapshot fallback: {fallback}')
+            verify_refresh(args.offline, mode, china_ip_source)
             print(json.dumps({'source_mode': mode, 'source_domains': len(source_domains), 'source': source_stats,
                               'china_ip_source': china_ip_source}, ensure_ascii=False))
             return 0
@@ -597,98 +853,26 @@ def main() -> int:
         previous_direct = read_scopes(client_dir, DIRECT) if (STATE / 'build-manifest.json').exists() else {}
         rows = load_rows()
         by_name = {r['name']: r for r in rows}
+        for required in ('China-Native', 'Foreign Direct', 'China'):
+            if required not in by_name:
+                raise BuildError(f'required aggregate absent from manifest: {required}')
         by_name['China-Native']['ip_cidr'] = china_cidrs
         from ip_rules import load_platform_cidrs, attach_platform_cidrs
         platform_cidrs, platform_ip_sources = load_platform_cidrs(offline=args.offline)
         national_reviews = json.loads((STATE / 'registry/china-cidr-additions.json').read_bytes())
         category_ip_counts = attach_platform_cidrs(rows, platform_cidrs, national_reviews=national_reviews['records'])
         china_ip_source['reviewed_gaps'] = by_name['China-Native']['reviewed_gaps']
-        from review import decisions_report
-        review_report = decisions_report(rows)
-        unpublished = [row['id'] for row in review_report['applied'] if row.get('publication_status') != 'published']
-        review_report.update({'event':os.getenv('GITHUB_EVENT_NAME','local'), 'run_id':os.getenv('GITHUB_RUN_ID'),
-                              'run_attempt':os.getenv('GITHUB_RUN_ATTEMPT'), 'category_ip_counts':category_ip_counts,
-                              'unpublished_approvals':unpublished,
-                              'publication_check':'failed' if unpublished else 'passed'})
-        write_if_changed(STATE/'review-report.json',(json.dumps(review_report,ensure_ascii=False,indent=2)+'\n').encode())
-        if unpublished:
-            raise BuildError('approved human decisions missing from generated outputs: ' + ', '.join(unpublished))
-        for required in ('China-Native', 'Foreign Direct', 'China'):
-            if required not in by_name: raise BuildError(f'required aggregate absent from manifest: {required}')
-        # Global brand bundles include mainland products. They cannot, by
-        # themselves, veto a domestic decision made from a regional source.
-        international = [r for r in rows if 'Brand Bundles' not in r['categories'] and set(r['categories']) & PROXY_CATEGORIES]
-        intl_exact = {d for r in international for d in r['exact']}
-        intl_suffix = {d for r in international for d in r['suffix']}
-        protected_ancestors = protected_parents(intl_exact, intl_suffix)
-        add_domains, conflicts = set(), []
-        foreign_roots = set(by_name['Foreign Direct']['suffix'])
-        foreign_exacts = set(by_name['Foreign Direct']['exact'])
-        foreign_owned = set()
-        from additions import DOMESTIC_OVERSEAS_ROOTS, SHARED_CLOUD_ROOTS
-        from service_policy import (MAINLAND_OSS_SUFFIXES, REGIONAL_HOLDS, REVIEWED_DOMESTIC_CLOUD_HOSTS,
-                                    STORAGE_ROOTS)
-        shared_suffix_roots = SHARED_CLOUD_ROOTS | STORAGE_ROOTS
-        domestic_overseas_roots = {root for roots in DOMESTIC_OVERSEAS_ROOTS.values() for root in roots}
-        reviewed_domestic_cloud_hosts = REVIEWED_DOMESTIC_CLOUD_HOSTS
-        from routing_quality import risk
-        from classification_guard import _current_covers
-        previous_native = previous_direct.get('China-Native', set())
-        for domain in sorted(source_domains):
-            # Hold only the reviewed root. Independent children are evaluated normally.
-            if domain in REGIONAL_HOLDS:
-                conflicts.append({'domain': domain, 'action': 'held_from_China-Native',
-                                  'reason': REGIONAL_HOLDS[domain]})
-                continue
-            if under_domain_roots(domain, domestic_overseas_roots):
-                conflicts.append({'domain': domain, 'action': 'held_outside_China-Native',
-                                  'reason': 'known overseas service root'})
-                continue
-            # A reviewed tenant authorizes an exact match only. This feed adds suffixes.
-            if under_domain_roots(domain, shared_suffix_roots):
-                conflicts.append({'domain': domain, 'action': 'held_from_China-Native',
-                                  'reason': 'shared cloud tenant namespace; require an independently reviewed service rule'})
-                continue
-            if domain in foreign_exacts or any(p in foreign_roots for p in [domain,*ancestors(domain)]):
-                foreign_owned.add(domain)
-                continue
-            hit = None
-            for parent in [domain, *ancestors(domain)]:
-                if parent in intl_suffix:
-                    hit = ('DOMAIN-SUFFIX', parent); break
-            if hit is None and domain in intl_exact: hit = ('DOMAIN', domain)
-            if hit is None and domain in protected_ancestors: hit = protected_ancestors[domain]
-            if hit:
-                conflicts.append({'domain': domain, 'protected_rule': hit[1], 'protected_kind': hit[0], 'action': 'held_from_China-Native'})
-            elif not _current_covers('suffix', domain, previous_native) and (reason := risk(domain)):
-                conflicts.append({'domain': domain, 'reason': reason, 'action': 'held_for_quality_review'})
-            else:
-                add_domains.add(domain)
-        native = by_name['China-Native']
-        native_exact, native_suffix = set(native['exact'])-dead_domains, (set(native['suffix']) | add_domains)-dead_domains
-        native_exact = {d for d in native_exact if d not in foreign_exacts
-                        and not any(p in foreign_roots for p in [d,*ancestors(d)])
-                        and not under_domain_roots(d, domestic_overseas_roots)
-                        and (not under_domain_roots(d, SHARED_CLOUD_ROOTS)
-                             or d in reviewed_domestic_cloud_hosts)}
-        native_suffix = {d for d in native_suffix if not any(p in foreign_roots for p in [d,*ancestors(d)])
-                        and not under_domain_roots(d, domestic_overseas_roots)
-                        and (d in MAINLAND_OSS_SUFFIXES or not under_domain_roots(d, shared_suffix_roots))}
-        foreign = by_name['Foreign Direct']
-        china_exact = native_exact | (set(foreign['exact'])-dead_domains)
-        china_suffix = native_suffix | (set(foreign['suffix'])-dead_domains)
-        for row in rows:
-            row['exact'] = set(row['exact']) - dead_domains
-            row['suffix'] = set(row['suffix']) - dead_domains
-        by_name['China-Native'].update(exact=native_exact, suffix=native_suffix)
-        by_name['China'].update(exact=china_exact, suffix=china_suffix)
+        check_approvals(rows, category_ip_counts)
+        add_domains, foreign_owned, conflicts = apply_domestic_routes(
+            rows, by_name, source_domains, dead_domains, previous_direct.get('China-Native', set()))
+
         previous_manifest_path = STATE / 'build-manifest.json'
         previous_manifest = json.loads(previous_manifest_path.read_text('utf-8')) if previous_manifest_path.exists() else {}
         check_retained(business_domains, previous_manifest.get('business_allow', {}))
         business_decisions = add_normal_rules(rows, business_domains)
         from dns_policy import publish as publish_dns, endpoints
         endpoints(rows)
-        from blocking import NAMES as BLOCKING_NAMES, prepare_all, render_all
+        from blocking import prepare_all, render_all
         from network_sources import snapshot, add_routes
         from resolver import Source
         source = Source(CACHE/'v2fly/data')
@@ -700,8 +884,6 @@ def main() -> int:
         rows = merge_output_rows(rows)
         business_report = save_report(business_metadata, {name: info.get('business_exemptions', []) for name, info in blocking_reports.items()}, business_decisions)
         pcdn_report = blocking_reports['pcdn']
-        results = []
-        compiled_count = {'mrs': 0, 'srs': 0}
         hash_state_path = STATE / 'compiler-input-hashes.json'
         hash_state = json.loads(hash_state_path.read_text('utf-8')) if hash_state_path.exists() else {}
         mihomo = Path(args.mihomo).resolve() if args.mihomo else None
@@ -710,94 +892,8 @@ def main() -> int:
             raise BuildError('publishing build needs valid --mihomo and --sing-box compiler paths')
         compiler_sha256 = {'mihomo': binary_sha256(mihomo), 'sing-box': binary_sha256(singbox)}
 
-        def save_binary(client, name, target, digest, compile_rule):
-            if args.skip_compile:
-                return
-            key = f'{name}:{client}'
-            compiler = 'sing-box' if client == 'sing-box' else 'mihomo'
-            sha = compiler_sha256[compiler]
-            if client == 'Stash':
-                # Always copy the verified Mihomo result, including on cache hits.
-                source = ROOT / 'Mihomo' / target.name
-                if not source.is_file():
-                    raise BuildError(f'Mihomo compiler output missing for {name}')
-                content = source.read_bytes()
-                write_if_changed(target, content)
-                output_sha = hashlib.sha256(content).hexdigest()
-            elif binary_matches(target, hash_state.get(key), digest, sha):
-                return
-            else:
-                compile_rule(target=target, roundtrip=not args.no_roundtrip)
-                compiled_count[target.suffix[1:]] += 1
-                output_sha = binary_sha256(target)
-            hash_state[key] = {'input': digest, 'compiler_sha256': sha, 'output_sha256': output_sha}
-
-        from service_policy import NORMAL_SERVICES
-        international_hosts = {r['host'] for r in NORMAL_SERVICES if r.get('international')}
-        for row in rows:
-            name = row['name']; outname = row['output_name']
-            # Lifecycle filtering already ran on ordinary rows. It cannot delete
-            # required exceptions or turn a previously blocked host into an allow.
-            exact, suffix = set(row['exact']), set(row['suffix'])
-            if name in {'Business Allow', 'pcdn'}:
-                # Business Allow needs each suffix for its per-domain action.
-                # PCDN is a maintained blocker source and must retain every
-                # declared exact/suffix rule instead of being compacted away.
-                # Keep parent/child entries separate in both subscriptions.
-                ex, su = sorted(exact), sorted(suffix)
-            else:
-                ex, su = compact(exact, suffix)
-                ex = sorted(set(ex) | (set(row.get('preserve_exact', ())) & exact))
-                su = sorted(set(su) | (set(row.get('preserve_suffix', ())) & suffix))
-            ip_cidrs = sort_cidrs_ipv4_first(set(row.get('ip_cidr', [])))
-            if not ex and not su and not ip_cidrs: continue
-            policy = 'direct' if name == 'HomeKit' else 'reject' if name in BLOCKING_NAMES else default_policy(row)
-            # A brand file can include overseas products. Only the reviewed
-            # exact host gets an override. Regional rules keep their own policy.
-            overseas = international_hosts.intersection(ex)
-            if name == 'JD' and 'joybuy.com' in su:
-                overseas.add('joybuy.com')
-            if policy == 'direct' and name not in DIRECT and overseas:
-                row['qx_domain_policies'] = {d: 'proxy' if d in overseas else 'direct' for d in ex + su}
-            extra = blocking_rules[name].singbox_extra() if name in blocking_rules else None
-            safe = safe_name(outname)
-            for client, ext in CLIENTS.items():
-                target = ROOT / client / (safe + ext)
-                if client in {'Mihomo', 'Stash'}:
-                    digest = digest_rules(set(ex), set(su), MIHOMO_VERSION)
-                    save_binary(client, outname, target, digest, partial(compile_mrs, mihomo, outname, ex, su))
-                    if ip_cidrs:
-                        ip_target = target.with_name(safe + '-IP.mrs')
-                        save_binary(client, outname + '-IP', ip_target, digest_ip_mrs(ip_cidrs),
-                                    partial(compile_ip_mrs, mihomo, outname + '-IP', ip_cidrs))
-                elif client == 'sing-box':
-                    source_extra = dict(extra or {})
-                    if ip_cidrs: source_extra['ip_cidr'] = ip_cidrs
-                    source_json = {'version': 2, 'rules': [{**({'domain': ex} if ex else {}), **({'domain_suffix': su} if su else {}), **source_extra}]}
-                    write_if_changed(ROOT / client / (safe + '.json'), (json.dumps(source_json, ensure_ascii=False, indent=2) + '\n').encode())
-                    digest = digest_rules(set(ex), set(su), SING_BOX_VERSION, source_extra)
-                    save_binary(client, outname, target, digest,
-                                partial(compile_srs, singbox, outname, ex, su, extra=source_extra))
-                else:
-                    write_if_changed(target, render_for_client(client, ex, su, policy, ip_cidrs, ip_no_resolve=name not in {'China', 'China-Native'}, domain_policies=row.get('qx_domain_policies'), ip_policies=row.get('qx_ip_policies')))
-            artifacts = {client: [safe + ext] for client, ext in CLIENTS.items()}
-            artifacts['sing-box'].append(safe + '.json')
-            if extra:
-                for client in ('Mihomo', 'Stash'):
-                    artifacts[client].append(safe + '.yaml')
-            if ip_cidrs:
-                for client in ('Mihomo', 'Stash'):
-                    artifacts[client].append(safe + '-IP.mrs')
-            results.append({'name': outname, 'canonical_name': None if row.get('merged_from') else name,
-                            **({'merged_from': row['merged_from']} if 'merged_from' in row else {}),
-                            'categories': row['categories'], 'routing': policy,
-                            'exact_count': len(ex), 'suffix_count': len(su), 'domain_count': len(ex)+len(su),
-                            'ip_cidr_count': len(ip_cidrs),
-                            'ip_cidr4_count': sum(ipaddress.ip_network(value).version == 4 for value in ip_cidrs),
-                            'ip_cidr6_count': sum(ipaddress.ip_network(value).version == 6 for value in ip_cidrs),
-                            'total': len(ex)+len(su)+len(ip_cidrs), 'client_artifacts': artifacts,
-                            **({'qx_ip_policies': row['qx_ip_policies']} if row.get('qx_ip_policies') else {}),
-                            **({'qx_domain_policies': row['qx_domain_policies']} if row.get('qx_domain_policies') else {})})
+        results, compiled_count = render_subscriptions(rows, blocking_rules, mihomo, singbox, hash_state,
+                                                        compiler_sha256, args)
         render_all(ROOT, blocking_rules, blocking_reports)
         dns_report = publish_dns(tuple(blocking_rules.values()), mihomo, singbox, args.skip_compile)
         from apns import render as render_apns
@@ -811,28 +907,12 @@ def main() -> int:
                        blocking_rules.values(), migrations, preserve_exact=preserve_exact)
         from service_policy import verify_services
         checks['service_groups'] = verify_services(scopes, results, json.loads((STATE/'all-facts.json').read_bytes()), platform_cidrs['Apple CN'])
-        write_if_changed(STATE / 'catalog-audit.json', (json.dumps(checks, ensure_ascii=False, indent=2) + '\n').encode())
+        write_json(STATE / 'catalog-audit.json', checks)
         if checks['status'] != 'passed':
             raise BuildError('lost domestic coverage or missing product rules; see .ruleset/catalog-audit.json')
-        current_names = {r['name'] for r in results}
-        retained_artifacts = {f'{client}/{filename}' for row in results for client, files in row.get('client_artifacts', {}).items() for filename in files}
-        for old in previous_manifest.get('rules', []):
-            for client, filenames in old.get('client_artifacts', {}).items():
-                for filename in filenames:
-                    obsolete = ROOT / client / filename
-                    if obsolete.is_file() and obsolete.relative_to(ROOT).as_posix() not in retained_artifacts:
-                        obsolete.unlink()
-            if old['name'] in current_names: continue
-            safe = safe_name(old['name'])
-            for client, ext in CLIENTS.items():
-                for suffix in ([ext, '.json'] if client == 'sing-box' else [ext]):
-                    obsolete = ROOT / client / (safe + suffix)
-                    if obsolete.is_file() and obsolete.relative_to(ROOT).as_posix() not in retained_artifacts: obsolete.unlink()
-                hash_state.pop(f'{old["name"]}:{client}', None)
-                hash_state.pop(f'{old["name"]}-IP:{client}', None)
-        write_if_changed(hash_state_path, (json.dumps(hash_state, ensure_ascii=False, indent=2) + '\n').encode())
-        write_if_changed(ROOT / 'region-conflicts.json', (json.dumps({'source': args.source_url, 'held_count': len(conflicts), 'conflicts': conflicts}, ensure_ascii=False, indent=2) + '\n').encode())
-        now = dt.datetime.now(dt.timezone.utc).date().isoformat()
+        retained_artifacts = remove_obsolete_files(previous_manifest.get('rules', []), results, hash_state)
+        write_json(hash_state_path, hash_state)
+        write_json(ROOT / 'region-conflicts.json', {'source': args.source_url, 'held_count': len(conflicts), 'conflicts': conflicts})
         repo = os.getenv('GITHUB_REPOSITORY', 'elianokk/ruleset')
         build_manifest = {'built_at_utc': dt.datetime.now(dt.timezone.utc).isoformat(), 'repository': repo,
                           'source': source_stats | {'mode': mode}, 'source_valid_domain_count': supplied_source_domain_count,
@@ -853,7 +933,7 @@ def main() -> int:
         generate(build_manifest)
         # Documentation adds headers to text subscriptions. Hash the final bytes.
         build_manifest['client_artifacts_sha256'] = artifact_inventory_fingerprint(retained_artifacts)
-        write_if_changed(STATE / 'build-manifest.json', (json.dumps(build_manifest, ensure_ascii=False, indent=2) + '\n').encode())
+        write_json(STATE / 'build-manifest.json', build_manifest)
         print(json.dumps({'source_mode': mode, 'source_domains': len(source_domains), 'added_to_China_Native': len(add_domains), 'foreign_direct_preserved_count': len(foreign_owned),
                           'held_for_conflict': len(conflicts), 'rule_sets': len(results), 'repository': repo, 'compiled_this_run': compiled_count}, ensure_ascii=False))
         return 0

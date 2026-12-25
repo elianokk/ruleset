@@ -1,5 +1,6 @@
 from __future__ import annotations
 from collections import Counter
+from contextlib import ExitStack
 import concurrent.futures
 import datetime as dt
 import hashlib
@@ -11,22 +12,25 @@ import sys
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import dns.exception
 import dns.resolver
-from build import STATE, CACHE, snapshot_domains, write_if_changed, load_rows, DIRECT_CATEGORIES
+from build import CACHE, DIRECT_CATEGORIES, STATE, load_rows, snapshot_domains, write_if_changed
 
-TEMP=STATE/'temporary.jsonl';DEAD=STATE/'dead.jsonl'
-MAX_PROBES=int(os.getenv('RULESET_MAX_DNS_PROBES','5000'))
-WORKERS=int(os.getenv('RULESET_DNS_WORKERS','48'))
+TEMP = STATE / 'temporary.jsonl'
+DEAD = STATE / 'dead.jsonl'
+MAX_PROBES = int(os.getenv('RULESET_MAX_DNS_PROBES', '5000'))
+WORKERS = int(os.getenv('RULESET_DNS_WORKERS', '48'))
 RESOLVERS = ['1.1.1.1', '8.8.8.8']
 FAKE_IP_RANGE = ipaddress.ip_network('198.18.0.0/15')
-OBSERVATION_DAYS=(3,6,9)
-FAILURE_DAYS=10
-ACTIVE_RECHECK_DAYS=30
-DEAD_RECHECK_DAYS=90
+OBSERVATION_DAYS = (3, 6, 9)
+FAILURE_DAYS = 10
+ACTIVE_RECHECK_DAYS = 30
+DEAD_RECHECK_DAYS = 90
 
 
 def today():
-    try: zone = ZoneInfo('Asia/Singapore')
-    except ZoneInfoNotFoundError: zone = dt.timezone(dt.timedelta(hours=8))
+    try:
+        zone = ZoneInfo('Asia/Singapore')
+    except ZoneInfoNotFoundError:
+        zone = dt.timezone(dt.timedelta(hours=8))
     return dt.datetime.now(zone).date()
 
 
@@ -34,7 +38,8 @@ def read_jsonl(path):
     rows = {}
     if not path.exists():
         return rows
-    for number, line in enumerate(path.read_text('utf-8-sig').splitlines(), 1):
+    temporary = path.name == TEMP.name
+    for number, line in enumerate(path.read_text('utf-8-sig').split('\n'), 1):
         if not line.strip():
             continue
         try:
@@ -51,26 +56,52 @@ def read_jsonl(path):
         if key in rows:
             raise ValueError(f'{path}:{number}: duplicate lifecycle entry {key}')
         try:
-            _validate_history(row)
+            _validate_history(row, temporary=temporary)
         except (KeyError, TypeError, ValueError) as exc:
             raise ValueError(f'{path}:{number}: invalid failure history for {key}: {exc}') from exc
         rows[key] = row | {'kind': kind, 'value': value}
     return rows
 
 
-def write_jsonl(path,rows):
-    data=''.join(json.dumps(rows[key],ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n' for key in sorted(rows))
-    write_if_changed(path,data.encode())
+def _jsonl_bytes(rows):
+    return ''.join(
+        json.dumps(rows[key], ensure_ascii=False, sort_keys=True, separators=(',', ':')) + '\n'
+        for key in sorted(rows)
+    ).encode()
 
 
-def _validate_history(record):
+def write_jsonl(path, rows):
+    write_if_changed(path, _jsonl_bytes(rows))
+
+
+def _save_run(temp, dead, report):
+    # Moving an entry changes both histories. Undo completed writes if a later one fails.
+    with ExitStack() as rollback:
+        for path, rows in ((TEMP, temp), (DEAD, dead)):
+            previous = path.read_bytes() if path.exists() else None
+            if write_if_changed(path, _jsonl_bytes(rows)):
+                if previous is None:
+                    rollback.callback(path.unlink, missing_ok=True)
+                else:
+                    rollback.callback(write_if_changed, path, previous)
+        data = json.dumps(report, ensure_ascii=False, indent=2) + '\n'
+        write_if_changed(STATE / 'lifecycle-report.json', data.encode())
+        rollback.pop_all()
+
+
+def _validate_history(record, *, temporary):
     streak = record.get('failure_streak', 0)
     if type(streak) is not int or not 0 <= streak <= FAILURE_DAYS:
         raise ValueError('invalid failure streak')
     observations = record.get('observations', [])
-    if (not isinstance(observations, list) or len(observations) > len(OBSERVATION_DAYS)
-            or record.get('observation_failures', len(observations)) != len(observations)):
+    if not isinstance(observations, list):
         raise ValueError('inconsistent observation count')
+    count = record.get('observation_failures', len(observations))
+    if type(count) is not int or count != len(observations) or count > len(OBSERVATION_DAYS):
+        raise ValueError('inconsistent observation count')
+    # Legacy dead entries may omit status. A temporary file can never hold the final check.
+    if count == len(OBSERVATION_DAYS) and (temporary or record.get('status', 'dead') != 'dead'):
+        raise ValueError('completed observations belong in the dead list')
     if streak < FAILURE_DAYS and (observations or record.get('qualified_at')):
         raise ValueError('observation before qualification')
     if not streak:
@@ -206,10 +237,13 @@ def query(domain, server, rdtype):
     except (dns.exception.DNSException, OSError) as exc:
         return 'inconclusive', type(exc).__name__
 
+
 def resolver_health(server):
-    positive=query('example.com',server,'A')[0]
-    negative=query('ruleset-canary-never-exists.invalid',server,'A')[0]
-    return {'healthy':positive=='active' and negative=='nxdomain','positive':positive,'negative':negative}
+    positive = query('example.com', server, 'A')[0]
+    negative = query('ruleset-canary-never-exists.invalid', server, 'A')[0]
+    return {'healthy': positive == 'active' and negative == 'nxdomain',
+            'positive': positive, 'negative': negative}
+
 
 def probe_domain(domain):
     observations = []
@@ -233,19 +267,29 @@ def probe_domain(domain):
     return 'inconclusive', observations
 
 
-def probe_ip(value):
-    # A bare IP has no universal liveness protocol. Only an explicitly configured
-    # service endpoint may accumulate failures; a closed arbitrary 80/443 port is not proof.
-    config=STATE/'registry'/'ip-endpoints.json'
-    endpoints=json.loads(config.read_text('utf-8')).get(value,[]) if config.exists() else []
-    if not endpoints:return 'inconclusive',[{'reason':'no_declared_service_endpoint'}]
-    observations=[]
+def _ip_endpoints():
+    path = STATE / 'registry' / 'ip-endpoints.json'
+    return json.loads(path.read_bytes()) if path.exists() else {}
+
+
+def probe_ip(value, *, registry=None):
+    if registry is None:
+        registry = _ip_endpoints()
+    endpoints = registry.get(value, [])
+    # Validate the whole list before trying even the first declared port.
+    if not isinstance(endpoints, list) or any(type(port) is not int or not 1 <= port <= 65535 for port in endpoints):
+        return 'inconclusive', [{'error': 'invalid service endpoints: expected a list of integer ports 1-65535'}]
+    if not endpoints:
+        return 'inconclusive', [{'reason': 'no_declared_service_endpoint'}]
+    observations = []
     for port in endpoints:
         try:
-            with socket.create_connection((value,int(port)),timeout=3):pass
-            return 'success',[{'port':port,'result':'tcp_connected'}]
-        except OSError as exc:observations.append({'port':port,'result':'failed','error':str(exc)[:100]})
-    return 'fail',observations
+            with socket.create_connection((value, port), timeout=3):
+                return 'success', [{'port': port, 'result': 'tcp_connected'}]
+        except OSError as exc:
+            observations.append({'port': port, 'result': 'failed', 'error': str(exc)[:100]})
+    return 'fail', observations
+
 
 def fail_record(domain, rec, day, detail, hold=False):
     # Count at most one due check per Asia/Singapore natural day.
@@ -299,6 +343,86 @@ def health_warnings(counts, healthy, backlog):
     return warnings
 
 
+def _due_checks(candidates, records, tracked, day):
+    schedule = {key: due_date(records.get(key, {}), day) for key in candidates}
+    # Existing failures have priority so new entries do not break a 10-day sequence.
+    return sorted((key for key, date in schedule.items() if date <= day), key=lambda key: (
+        tracked.get(key, {}).get('last_result') != 'fail', schedule[key], hashlib.sha256(key.encode()).digest()
+    ))
+
+
+def _probe_due(selected, ips):
+    outcomes = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        pending = {}
+        for key in selected:
+            kind, value = key.split(':', 1)
+            if kind == 'ip':
+                future = pool.submit(probe_ip, value, registry=ips)
+            else:
+                future = pool.submit(probe_domain, value)
+            pending[future] = key
+        for future in concurrent.futures.as_completed(pending):
+            key = pending[future]
+            try:
+                outcomes[key] = future.result()
+            except Exception as exc:
+                outcomes[key] = 'inconclusive', [{'error': str(exc)[:120]}]
+    return outcomes
+
+
+def _network_inventory():
+    # Track CIDR changes independently, without probing arbitrary addresses.
+    from ip_rules import load_platform_cidrs
+    platform_ips, _ = load_platform_cidrs(offline=True)
+    manifest = json.loads((STATE / 'build-manifest.json').read_bytes())
+    previous = {row['name']: row['ip_cidr_count'] for row in manifest['rules']}
+    return {name: {'ipv4': sum(':' not in x for x in ranges),
+                   'ipv6': sum(':' in x for x in ranges),
+                   'previous_published_count': previous.get(name)}
+            for name, ranges in sorted(platform_ips.items())}
+
+
+def _record_success(rec, day, result, evidence):
+    for field in ('last_error', 'qualified_at', 'retirement_held_at', 'last_inconclusive', 'marked_dead_at'):
+        rec.pop(field, None)
+    rec.update(status='delegated' if result == 'delegated' else 'active', last_result=result,
+               last_checked_at=day.isoformat(), last_evidence=evidence, failure_streak=0,
+               first_failure_at=None, observations=[], observation_failures=0,
+               next_check_at=(day + dt.timedelta(days=ACTIVE_RECHECK_DAYS)).isoformat())
+
+
+def _apply_outcomes(outcomes, temp, dead, held, day):
+    counts = Counter(success=0, fail=0, inconclusive=0, delegated=0)
+    details = Counter()
+    newly_dead = recovered = 0
+    for key, (result, evidence) in sorted(outcomes.items()):
+        kind, value = key.split(':', 1)
+        counts[result] += 1
+        was_dead = key in dead
+        current = dead if was_dead else temp
+        rec = current.setdefault(key, {'kind': kind, 'value': value, 'domain': value, 'created_at': day.isoformat()})
+        rec['dns_observation'] = observation(result, evidence)
+        details[rec['dns_observation']] += 1
+        if result in ('success', 'delegated'):
+            _record_success(rec, day, result, evidence)
+            if was_dead:
+                temp[key] = dead.pop(key)
+                recovered += 1
+        elif result == 'fail' and was_dead:
+            rec.update(status='dead', last_checked_at=day.isoformat(), last_evidence=evidence,
+                       next_check_at=(day + dt.timedelta(days=DEAD_RECHECK_DAYS)).isoformat())
+        elif result == 'fail':
+            _, confirmed = fail_record(value, rec, day, evidence, hold=key in held)
+            if confirmed:
+                dead[key] = temp.pop(key)
+                newly_dead += 1
+        else:
+            rec.update(last_attempt_at=day.isoformat(), last_inconclusive=evidence,
+                       next_check_at=(day + dt.timedelta(days=1)).isoformat())
+    return counts, details, newly_dead, recovered
+
+
 def main():
     managed = snapshot_domains()
     retained_path = CACHE / 'cn-additional-retained.json'
@@ -307,88 +431,46 @@ def main():
     conflicts = temp.keys() & dead.keys()
     if conflicts:
         raise ValueError(f'Duplicate lifecycle entry in {TEMP} and {DEAD}: {min(conflicts)}')
-    registry = STATE / 'registry' / 'ip-endpoints.json'
-    ips = json.loads(registry.read_bytes()) if registry.exists() else {}
+    ips = _ip_endpoints()
     candidates = candidates_for_review(managed, retained, load_rows(), ips, dead)
     tracked = {key: temp[key] for key in candidates if key in temp}
     moved = spread_active(tracked, day)
     restored = restore_delegations(tracked)
     health = {server: resolver_health(server) for server in dict.fromkeys(RESOLVERS)}
-    records = tracked | dead
-    schedule = {key: due_date(records.get(key, {}), day) for key in candidates}
-    due = [key for key, date in schedule.items() if date <= day]
-    # Existing failures have priority so the 10-day sequence is not broken by new entries.
-    due.sort(key=lambda key: (tracked.get(key, {}).get('last_result') != 'fail',
-                              schedule[key], hashlib.sha256(key.encode()).digest()))
     healthy = len(health) >= 2 and all(v['healthy'] for v in health.values())
-    selected=due[:MAX_PROBES] if healthy else []
-    outcomes={}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as pool:
-        fs={pool.submit(probe_ip if key.startswith('ip:') else probe_domain,key.split(':',1)[1]):key for key in selected}
-        for f in concurrent.futures.as_completed(fs):
-            key=fs[f]
-            try:outcomes[key]=f.result()
-            except Exception as exc:outcomes[key]=('inconclusive',[{'error':str(exc)[:120]}])
-    counts = Counter(success=0, fail=0, inconclusive=0, delegated=0)
-    details = Counter()
+    records = tracked | dead
+    due = _due_checks(candidates, records, tracked, day)
+    outcomes = _probe_due(due[:MAX_PROBES], ips) if healthy else {}
     held, hold_reason = held_retirements(outcomes, records)
-    newly_dead = recovered = 0
-    # Independent public source inventories track CIDR changes, without probing
-    # arbitrary ports or treating an entire subnet as a single live host.
-    from ip_rules import load_platform_cidrs
-    platform_ips, _ = load_platform_cidrs(offline=True)
-    previous_ips = {row['name']:row['ip_cidr_count'] for row in json.loads((STATE/'build-manifest.json').read_bytes())['rules']}
-    inventory = {name:{'ipv4':sum(':' not in x for x in ranges), 'ipv6':sum(':' in x for x in ranges),
-                       'previous_published_count':previous_ips.get(name)} for name,ranges in sorted(platform_ips.items())}
-    for key,(result,evidence) in sorted(outcomes.items()):
-        kind, value = key.split(':', 1)
-        counts[result] += 1
-        rec = records.get(key) or {'kind': kind, 'value': value, 'domain': value, 'created_at': day.isoformat()}
-        rec['dns_observation'] = observation(result, evidence)
-        details[rec['dns_observation']] += 1
-        if result in ('success', 'delegated'):
-            rec.pop('last_error', None)
-            rec.pop('qualified_at', None)
-            rec.pop('retirement_held_at', None)
-            rec.pop('last_inconclusive', None)
-            if key in dead:recovered+=1
-            dead.pop(key,None)
-            rec.update({'status':'delegated' if result == 'delegated' else 'active','last_result':result,'last_checked_at':day.isoformat(),'last_evidence':evidence,
-                        'failure_streak':0,'first_failure_at':None,'observations':[],'observation_failures':0,
-                        'next_check_at':(day+dt.timedelta(days=ACTIVE_RECHECK_DAYS)).isoformat()})
-            rec.pop('marked_dead_at',None);temp[key]=rec
-        elif result=='fail':
-            was_dead=key in dead
-            if was_dead:
-                rec.update({'status':'dead','last_checked_at':day.isoformat(),'last_evidence':evidence,'next_check_at':(day+dt.timedelta(days=DEAD_RECHECK_DAYS)).isoformat()})
-                dead[key]=rec
-            else:
-                rec,confirmed=fail_record(value,rec,day,evidence,hold=key in held)
-                if confirmed:temp.pop(key,None);dead[key]=rec;newly_dead+=1
-                else:temp[key]=rec
-        else:
-            rec.update({'last_attempt_at':day.isoformat(),'last_inconclusive':evidence,'next_check_at':(day+dt.timedelta(days=1)).isoformat()})
-            if key in dead:dead[key]=rec
-            else:temp[key]=rec
-    write_jsonl(TEMP,temp);write_jsonl(DEAD,dead)
-    report={'date':day.isoformat(),'timezone':'Asia/Singapore','event':os.getenv('GITHUB_EVENT_NAME','local'),
-            'run_id':os.getenv('GITHUB_RUN_ID'),'run_attempt':os.getenv('GITHUB_RUN_ATTEMPT'),
-            'tracked_domains':sum(k.startswith('domain:') for k in candidates), 'managed_by_fastoo':len(managed),
-            'tracked_ips':sum(k.startswith('ip:') for k in candidates),
-            'resolver_health':health,'probe_skipped_for_resolver_failure':not healthy,'due':len(due),'probed':len(outcomes),
-            'backlog':len(due)-len(outcomes),'outcomes':counts,'temporary_records':len(temp),'dead_records':len(dead),
-            'newly_dead':newly_dead,'recovered':recovered,'probe_policy':'Two recursive resolvers must agree on NXDOMAIN; NODATA, timeouts, SERVFAIL and fake-IP answers never count as domain failures. IPs require declared service endpoints. No ICMP ping.'}
-    report.update(observations=dict(details), rescheduled=moved, retirement_hold=bool(held), reclassified=restored,
-                  held_retirements=len(held), hold_reason=hold_reason)
-    report['source_networks'] = inventory
-    report['warnings'] = health_warnings(counts, healthy, report['backlog'])
+    inventory = _network_inventory()
+    counts, details, newly_dead, recovered = _apply_outcomes(outcomes, temp, dead, held, day)
+    backlog = len(due) - len(outcomes)
+    report = {
+        'date': day.isoformat(), 'timezone': 'Asia/Singapore', 'event': os.getenv('GITHUB_EVENT_NAME', 'local'),
+        'run_id': os.getenv('GITHUB_RUN_ID'), 'run_attempt': os.getenv('GITHUB_RUN_ATTEMPT'),
+        'tracked_domains': sum(k.startswith('domain:') for k in candidates), 'managed_by_fastoo': len(managed),
+        'tracked_ips': sum(k.startswith('ip:') for k in candidates),
+        'resolver_health': health, 'probe_skipped_for_resolver_failure': not healthy,
+        'due': len(due), 'probed': len(outcomes), 'backlog': backlog, 'outcomes': counts,
+        'temporary_records': len(temp), 'dead_records': len(dead), 'newly_dead': newly_dead, 'recovered': recovered,
+        'probe_policy': ('Two recursive resolvers must agree on NXDOMAIN; NODATA, timeouts, SERVFAIL and fake-IP '
+                         'answers never count as domain failures. IPs require declared service endpoints. '
+                         'No ICMP ping.'),
+        'observations': dict(details), 'rescheduled': moved, 'retirement_hold': bool(held), 'reclassified': restored,
+        'held_retirements': len(held), 'hold_reason': hold_reason, 'source_networks': inventory,
+        'warnings': health_warnings(counts, healthy, backlog),
+    }
     if hold_reason:
         report['warnings'].append(f'{hold_reason}: {len(held)} final decisions deferred for another check.')
     for warning in report['warnings']:
         print(f'::warning::{warning}')
-    write_if_changed(STATE/'lifecycle-report.json',(json.dumps(report,ensure_ascii=False,indent=2)+'\n').encode())
-    print(json.dumps(report,ensure_ascii=False))
+    _save_run(temp, dead, report)
+    print(json.dumps(report, ensure_ascii=False))
 
-if __name__=='__main__':
-    try:main()
-    except Exception as exc:print('LIFECYCLE FAILED: '+str(exc),file=sys.stderr);sys.exit(1)
+
+if __name__ == '__main__':
+    try:
+        main()
+    except Exception as exc:
+        print('LIFECYCLE FAILED: ' + str(exc), file=sys.stderr)
+        sys.exit(1)

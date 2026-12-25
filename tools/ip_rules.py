@@ -4,6 +4,7 @@ from collections import Counter
 import datetime as dt
 from email.utils import parsedate_to_datetime
 import hashlib
+import html
 import ipaddress
 import json
 import math
@@ -286,11 +287,28 @@ PLATFORM_SOURCES = (
 def google_services(data):
     # Google publishes customer allocations separately. A missing or mismatched
     # exclusion list must never expand this route to all of Google Cloud.
+    if not isinstance(data, dict) or not all(isinstance(data.get(k), dict) for k in ('all', 'cloud')):
+        raise BuildError('Missing Google service or Cloud snapshot')
     all_ips, cloud = data['all'], data['cloud']
     if not all_ips.get('syncToken') or all_ips['syncToken'] != cloud.get('syncToken'):
         raise BuildError('Google service and Cloud snapshots differ in revision')
+
     def prefixes(source):
-        return [ipaddress.ip_network(item.get('ipv4Prefix') or item['ipv6Prefix']) for item in source['prefixes']]
+        rows = source.get('prefixes')
+        if not isinstance(rows, list) or any(not isinstance(item, dict) for item in rows):
+            raise BuildError('Invalid Google IP prefixes')
+        networks = []
+        for item in rows:
+            keys = item.keys() & {'ipv4Prefix', 'ipv6Prefix'}
+            if len(keys) != 1:
+                raise BuildError('Expected one address family per Google prefix')
+            key, = keys
+            network = _platform_network(item[key])
+            if key != f'ipv{network.version}Prefix':
+                raise BuildError(f'Wrong address family in Google {key}')
+            networks.append(network)
+        return networks
+
     public, tenants = prefixes(all_ips), prefixes(cloud)
     result = []
     for version in (4, 6):
@@ -323,8 +341,85 @@ MICROSOFT_ENDPOINT_SCHEMA = {
 
 
 def parse_platform_cidrs(text: str, format: str) -> list[str]:
+    try:
+        values = _platform_values(text, format)
+    except (KeyError, TypeError, json.JSONDecodeError) as exc:
+        raise BuildError(f'Invalid {format} IP source: {exc}') from exc
+    return validate_networks(values, format)
+
+
+def _microsoft_addresses(payload, format):
+    ids = {11, 12} if format == 'teams' else set(MICROSOFT_ENDPOINT_SCHEMA)
+    if not isinstance(payload, list):
+        raise BuildError('Microsoft endpoint response is not a list')
+    services = {}
+    for item in payload:
+        if not isinstance(item, dict):
+            continue
+        endpoint_id = item.get('id')
+        if type(endpoint_id) is int and endpoint_id in ids:
+            if endpoint_id in services:
+                raise BuildError(f'Duplicate Microsoft endpoint ID: {endpoint_id}')
+            services[endpoint_id] = item
+    if ids != set(services):
+        raise BuildError('Microsoft endpoint mapping changed')
+    for endpoint_id in sorted(ids):
+        item = services[endpoint_id]
+        schema = MICROSOFT_ENDPOINT_SCHEMA[endpoint_id]
+        if item.get('serviceArea') not in schema['service_areas']:
+            raise BuildError(f'Microsoft endpoint {endpoint_id} serviceArea changed')
+        if item.get('category') not in schema['categories']:
+            raise BuildError(f'Microsoft endpoint {endpoint_id} category changed')
+        addresses = item.get('ips')
+        if (not isinstance(addresses, list) or not addresses
+                or any(not isinstance(value, str) or not value.strip() for value in addresses)
+                or len(addresses) != len(set(addresses))):
+            raise BuildError(f'Microsoft endpoint {endpoint_id} IP field changed')
+    return [v for item in services.values() for v in item['ips']]
+
+
+def _adyen_addresses(payload):
+    prefixes = payload.get('ip_prefixes') if isinstance(payload, dict) else None
+    if not isinstance(prefixes, dict):
+        raise BuildError('Adyen ip_prefixes missing or invalid')
+    values = []
+    for version in (4, 6):
+        key = f'public_cidr_ipv{version}'
+        if version == 6 and key not in prefixes:
+            continue
+        ranges = prefixes.get(key)
+        if not isinstance(ranges, list) or not ranges:
+            raise BuildError(f'Adyen {key} missing or empty')
+        values.extend(validate_networks(ranges, f'ipv{version}'))
+    return values
+
+
+def _document_addresses(text, format):
+    plain = ' '.join(html.unescape(re.sub('<[^>]+>', ' ', text)).split())
+    if format == 'webex':
+        media = plain.partition('IPv4 Subnets for Media Services ')[2]
+        v4, marker, rest = media.partition('IPv6 Address Ranges for Media Services ')
+        v6, end, _ = rest.partition('* Azure data centers')
+        if not marker or not end or not v4.strip() or not v6.strip():
+            raise BuildError('Webex media subnet table changed')
+        return [v.rstrip('*') for v in (v4 + ' ' + v6).split()]
+    if format == 'apple-networks':
+        section = plain.partition('For IPv4, you can allow outbound connections to ')[2].partition('HTTP proxy')[0]
+    elif format == 'apple-push':
+        marker = 'network ranges on IPv4 or IPv6:'
+        section = plain.partition('following ' + marker)[2] or plain.partition('these ' + marker)[2]
+        if 'Learn more' not in section:
+            raise BuildError('Apple push network section changed')
+        section = section.partition('Published Date')[0].partition('Learn more')[0]
+    else:
+        section, end, _ = plain.partition('Allow access to Meet')[2].partition('meet.turns.goog')
+        if not end or 'workspace.turns.goog' not in section:
+            raise BuildError('Google Meet media section changed')
+    return re.findall(r'(?<![\w.:])[\da-fA-F:.]+/\d{1,3}\b', section)
+
+
+def _platform_values(text, format):
     if format == 'anthropic-inbound':
-        import html
         section = re.search(r'<h2\b[^>]*\bid=["\']inbound-ip-addresses["\'][^>]*>.*?(?=<h2\b)', text, re.S | re.I)
         if not section:
             raise BuildError('Anthropic inbound IP section is missing; refusing to use outbound or retired ranges')
@@ -334,47 +429,14 @@ def parse_platform_cidrs(text: str, format: str) -> list[str]:
         plain = html.unescape(re.sub(r'<[^>]+>', ' ', ' '.join(blocks)))
         values = re.findall(r'(?<![\w.:])(?:\d{1,3}(?:\.\d{1,3}){3}|[0-9A-Fa-f]*:[0-9A-Fa-f:]+)/\d{1,3}(?![\w/])', plain)
     elif format == 'adyen':
-        prefixes = json.loads(text)['ip_prefixes']
-        values = []
-        for version in (4, 6):
-            key = f'public_cidr_ipv{version}'
-            if version == 6 and key not in prefixes:
-                continue
-            ranges = prefixes.get(key)
-            if not isinstance(ranges, list) or not ranges:
-                raise BuildError(f'Adyen {key} missing or empty')
-            values.extend(validate_networks(ranges, f'ipv{version}'))
+        values = _adyen_addresses(json.loads(text))
     elif format == 'stripe-api':
         obj = json.loads(text)
         values = obj.get('API') if isinstance(obj, dict) else None
         if not isinstance(values, list) or not values:
             raise BuildError('Stripe official API address list is missing or empty')
-    elif format in {'apple-networks', 'apple-push', 'google-meet'}:
-        import html
-        plain = ' '.join(html.unescape(re.sub('<[^>]+>', ' ', text)).split())
-        if format == 'apple-networks':
-            section = plain.partition('For IPv4, you can allow outbound connections to ')[2].partition('HTTP proxy')[0]
-        elif format == 'apple-push':
-            section = plain.partition('following network ranges on IPv4 or IPv6:')[2] or plain.partition('these network ranges on IPv4 or IPv6:')[2]
-            section = section.split('Published Date')[0].split('Learn more')[0]
-        else:
-            section = plain.partition('Allow access to Meet')[2].partition('meet.turns.goog')[0]
-        if format == 'google-meet' and ('workspace.turns.goog' not in section or 'meet.turns.goog' not in plain.partition('Allow access to Meet')[2]):
-            raise BuildError('Google Meet media section changed')
-        if format == 'apple-push' and 'Learn more' not in plain.partition('network ranges on IPv4 or IPv6:')[2]:
-            raise BuildError('Apple push network section changed')
-        values = re.findall(r'(?<![\w.:])[\da-fA-F:.]+/\d{1,3}\b', section)
-        if format == 'apple-push' and any(ipaddress.ip_network(v).prefixlen < (16 if '.' in v else 48) for v in values):
-            raise BuildError('Unexpected broad APNs ranges')
-    elif format == 'webex':
-        import html
-        plain = ' '.join(html.unescape(re.sub('<[^>]+>', ' ', text)).split())
-        media = plain.partition('IPv4 Subnets for Media Services ')[2]
-        v4, marker, rest = media.partition('IPv6 Address Ranges for Media Services ')
-        v6, end, _ = rest.partition('* Azure data centers')
-        if not marker or not end or not v4.strip() or not v6.strip():
-            raise BuildError('Webex media subnet table changed')
-        values = [v.rstrip('*') for v in (v4 + ' ' + v6).split()]
+    elif format in {'apple-networks', 'apple-push', 'google-meet', 'webex'}:
+        values = _document_addresses(text, format)
     elif format in {'apple-pay', 'apple-pay-cn'}:
         production = text.partition('Listing 1. Apple Pay IP addresses and domain names for production.')[2].split('```other')
         if len(production) < 2 or '```' not in production[1]:
@@ -383,8 +445,6 @@ def parse_platform_cidrs(text: str, format: str) -> list[str]:
         if not marker or 'apple-pay-gateway.apple.com (Global)' not in global_part:
             raise BuildError('Apple Pay gateway missing')
         values = re.findall(r'[\da-fA-F:.]+/\d+', cn if format == 'apple-pay-cn' else global_part + cn)
-        if any(not v.endswith(('/32','/128')) for v in values):
-            raise BuildError('Review Apple Pay gateway range change')
     elif format == 'google-services':
         values = google_services(json.loads(text))
     elif format == 'aws-chime':
@@ -393,40 +453,13 @@ def parse_platform_cidrs(text: str, format: str) -> list[str]:
                   for r in obj[key] if r['service'] == 'CHIME_MEETINGS']
     elif format == 'github':
         obj = json.loads(text)
-        shared = [ipaddress.ip_network(v) for v in obj['shared_ingress'] + obj['pages']]
+        shared = [_platform_network(v) for v in obj['shared_ingress'] + obj['pages']]
         if not obj['shared_ingress'] or not obj['pages']:
             raise BuildError('GitHub shared endpoint exclusions missing')
         candidates = set().union(*(obj[k] for k in ('web', 'api', 'git', 'packages')))
-        values = [str(v) for v in map(ipaddress.ip_network, candidates) if not any(v.overlaps(n) for n in shared)]
+        values = [str(v) for v in map(_platform_network, candidates) if not any(v.overlaps(n) for n in shared)]
     elif format in {'office', 'teams'}:
-        ids = {11, 12} if format == 'teams' else set(MICROSOFT_ENDPOINT_SCHEMA)
-        payload = json.loads(text)
-        if not isinstance(payload, list):
-            raise BuildError('Microsoft endpoint response is not a list')
-        services = {}
-        for item in payload:
-            if not isinstance(item, dict):
-                continue
-            endpoint_id = item.get('id')
-            if type(endpoint_id) is int and endpoint_id in ids:
-                if endpoint_id in services:
-                    raise BuildError(f'Duplicate Microsoft endpoint ID: {endpoint_id}')
-                services[endpoint_id] = item
-        if ids != set(services):
-            raise BuildError('Microsoft endpoint mapping changed')
-        for endpoint_id in sorted(ids):
-            item = services[endpoint_id]
-            schema = MICROSOFT_ENDPOINT_SCHEMA[endpoint_id]
-            if item.get('serviceArea') not in schema['service_areas']:
-                raise BuildError(f'Microsoft endpoint {endpoint_id} serviceArea changed')
-            if item.get('category') not in schema['categories']:
-                raise BuildError(f'Microsoft endpoint {endpoint_id} category changed')
-            addresses = item.get('ips')
-            if (not isinstance(addresses, list) or not addresses
-                    or any(not isinstance(value, str) or not value.strip() for value in addresses)
-                    or len(addresses) != len(set(addresses))):
-                raise BuildError(f'Microsoft endpoint {endpoint_id} IP field changed')
-        values = [v for item in services.values() for v in item['ips']]
+        values = _microsoft_addresses(json.loads(text), format)
     elif format == 'atlassian':
         values = [r['cidr'] for r in json.loads(text)['items'] if 'ingress' in r['direction'] and r['perimeter'] == 'commercial']
     elif format in {'cidrs', 'ipv4', 'ipv6'}:
@@ -434,7 +467,16 @@ def parse_platform_cidrs(text: str, format: str) -> list[str]:
         values = [value for value in values if value]
     else:
         raise BuildError(f'Unknown platform IP source format: {format}')
-    return validate_networks(values, format)
+    return values
+
+
+def _platform_network(value):
+    if not isinstance(value, str):
+        raise BuildError('Platform IP source contains a non-string entry')
+    try:
+        return ipaddress.ip_network(value, strict=True)
+    except ValueError as exc:
+        raise BuildError(f'Invalid platform CIDR {value!r}') from exc
 
 
 def validate_networks(values, format):
@@ -442,14 +484,13 @@ def validate_networks(values, format):
         raise BuildError('Apple ownership ranges changed, review before widening')
     networks = set()
     for value in values:
-        if not isinstance(value, str):
-            raise BuildError('Platform IP source contains a non-string entry')
-        try:
-            network = ipaddress.ip_network(value, strict=True)
-        except ValueError as exc:
-            raise BuildError(f'Invalid platform CIDR {value!r}') from exc
+        network = _platform_network(value)
+        if format == 'apple-push' and network.prefixlen < (16 if network.version == 4 else 48):
+            raise BuildError('Unexpected broad APNs ranges')
         if not public_destination(network):
             raise BuildError(f'Platform IP source includes a non-public network: {value}')
+        if format in {'apple-pay', 'apple-pay-cn'} and network.prefixlen != network.max_prefixlen:
+            raise BuildError('Review Apple Pay gateway range change')
         if format in {'ipv4', 'ipv6'} and network.version != int(format[-1]):
             raise BuildError(f'Wrong address family in {format} source')
         if format != 'apple-networks' and network.prefixlen < (12 if network.version == 4 else 24):
@@ -498,16 +539,24 @@ def kakao_destinations(text):
     return {'Kakao': validate_networks(shared.union(talk), 'ipv4'), 'KakaoTalk': talk}
 
 
+_PLATFORM_SUBSETS = {
+    'office': ('Microsoft Teams', 'teams'),
+    'apple-pay': ('Apple CN', 'apple-pay-cn'),
+}
+
+
 def extract_destinations(raw, spec):
-    text = raw.decode('utf-8-sig')
+    try:
+        text = raw.decode('utf-8-sig')
+    except UnicodeDecodeError as exc:
+        raise BuildError(f"Invalid UTF-8 in platform IP source: {spec['id']}") from exc
     if spec['format'] == 'kakao-api':
         return validate_destinations(kakao_destinations(text), spec)
     values = parse_platform_cidrs(text, spec['format'])
     result = {spec['platform']: values}
-    if spec['format'] == 'office':
-        result['Microsoft Teams'] = parse_platform_cidrs(text, 'teams')
-    if spec['format'] == 'apple-pay':
-        result['Apple CN'] = parse_platform_cidrs(text, 'apple-pay-cn')
+    if spec['format'] in _PLATFORM_SUBSETS:
+        child, child_format = _PLATFORM_SUBSETS[spec['format']]
+        result[child] = parse_platform_cidrs(text, child_format)
     if spec['format'] == 'google-services':
         data = json.loads(text)
         if len(data['cloud']['prefixes']) < 800 or len(data['all']['prefixes']) < 100:
@@ -519,14 +568,12 @@ def validate_destinations(result, spec):
     names = {spec['platform']}
     if spec['format'] == 'kakao-api':
         names.add('KakaoTalk')
-    if spec['format'] == 'office':
-        names.add('Microsoft Teams')
-    if spec['format'] == 'apple-pay':
-        names.add('Apple CN')
-    if set(result) != names:
+    if spec['format'] in _PLATFORM_SUBSETS:
+        names.add(_PLATFORM_SUBSETS[spec['format']][0])
+    if not isinstance(result, dict) or set(result) != names:
         raise BuildError(f"Unexpected platform IP destinations: {spec['id']}")
     for name, addresses in result.items():
-        if validate_networks(addresses, spec['format']) != addresses:
+        if not isinstance(addresses, list) or validate_networks(addresses, spec['format']) != addresses:
             raise BuildError(f'Invalid or duplicate destination addresses: {name}')
     values = result[spec['platform']]
     if spec['format'] == 'kakao-api' and (any(':' in v or not v.endswith('/32') for v in values)
@@ -577,6 +624,30 @@ def check_shrinkage(before, result):
                 raise BuildError(f'Platform IPv{version} source unexpectedly shrank: {name} ({old} -> {new})')
 
 
+def _read_platform_snapshot(spec, snapshot, metadata):
+    if not snapshot.is_file() or not metadata.is_file():
+        raise BuildError(f"Missing platform IP snapshot: {spec['id']}")
+    raw = snapshot.read_bytes()
+    invalid = f"Invalid platform IP metadata: {spec['id']}"
+    try:
+        prior = json.loads(metadata.read_text('utf-8'))
+    except ValueError as exc:
+        raise BuildError(invalid) from exc
+    if not isinstance(prior, dict):
+        raise BuildError(invalid)
+    if hashlib.sha256(raw).hexdigest() != prior.get('sha256'):
+        raise BuildError(f"Corrupted platform IP snapshot: {spec['id']}")
+    before = validate_destinations(json.loads(raw), spec)
+    hashes = prior.get('upstream_sha256', {})
+    urls = {spec['url'], spec.get('exclude_url', spec['url'])}
+    if (not isinstance(hashes, dict) or set(hashes) != urls
+            or not isinstance(prior.get('fetched_at_utc'), str)
+            or any(not valid_sha256(v) for v in hashes.values())
+            or prior != snapshot_info(spec, before, hashes, prior['fetched_at_utc'])):
+        raise BuildError(invalid)
+    return before, prior
+
+
 def load_platform_cidrs(*, offline=False, sources=PLATFORM_SOURCES):
     folder = CACHE / 'platform-ips'
     folder.mkdir(parents=True, exist_ok=True)
@@ -586,20 +657,7 @@ def load_platform_cidrs(*, offline=False, sources=PLATFORM_SOURCES):
         metadata = folder / (spec['id'] + '.json')
         before, prior = {}, {}
         if offline or snapshot.exists() or metadata.exists():
-            if not snapshot.is_file() or not metadata.is_file():
-                raise BuildError(f"Missing platform IP snapshot: {spec['id']}")
-            raw = snapshot.read_bytes()
-            prior = json.loads(metadata.read_text('utf-8'))
-            if hashlib.sha256(raw).hexdigest() != prior.get('sha256'):
-                raise BuildError(f"Corrupted platform IP snapshot: {spec['id']}")
-            before = validate_destinations(json.loads(raw), spec)
-            hashes = prior.get('upstream_sha256', {})
-            urls = {spec['url'], spec.get('exclude_url', spec['url'])}
-            if (not isinstance(hashes, dict) or set(hashes) != urls
-                    or not isinstance(prior.get('fetched_at_utc'), str)
-                    or any(not valid_sha256(v) for v in hashes.values())
-                    or prior != snapshot_info(spec, before, hashes, prior['fetched_at_utc'])):
-                raise BuildError(f"Invalid platform IP metadata: {spec['id']}")
+            before, prior = _read_platform_snapshot(spec, snapshot, metadata)
         result, info = before, prior | {'mode': 'cached'}
         if not offline:
             try:

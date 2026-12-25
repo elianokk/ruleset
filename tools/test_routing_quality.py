@@ -20,7 +20,9 @@ def fact(value, kind='exact', source='upstream'):
 
 def brand_disposition():
     return {'source_tag': 'brand', 'source_commit': 'a' * 40,
+            'source_repository': 'v2fly/domain-list-community',
             'source_url': 'https://example.test/brand', 'direct_line_ranges': ['1'],
+            'resolved_kind_counts': {'domain': 1}, 'resolved_attribute_counts': {},
             'disposition': 'generated-brand-bundle'}
 
 
@@ -34,23 +36,30 @@ class RoutingQualityTests(unittest.TestCase):
             self.assertFalse(verified_use(target, 'exact', host, 'other'))
             self.assertFalse(verified_use('Other', 'exact', host, origin))
 
-    def audit_detail(self, coverage=None, *, evidence=(), disposition='generated-brand-bundle', tag='testgroup'):
+    def audit_state(self, *, catalog=None, evidence=None, candidates=()):
+        state = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.enterContext(patch.object(quality_report, 'STATE', state))
+        registry = state / 'registry'
+        registry.mkdir()
+        (state / 'brand-coverage.json').write_text(json.dumps({'brand_candidates': candidates}), encoding='utf-8')
+        (registry / 'business-catalog.json').write_text(json.dumps(catalog or {}), encoding='utf-8')
+        if evidence is not None:
+            (registry / 'upstream-evidence.json').write_text(json.dumps(evidence), encoding='utf-8')
+        return state
+
+    def audit_detail(self, coverage=None, *, evidence=(), disposition='generated-brand-bundle', tag='testgroup',
+                     hosts=('uncovered.example',)):
         from geosite import KINDS
         source = {'source_tag': tag, 'source_repository': 'v2fly/domain-list-community',
                   'source_commit': 'e' * 40, 'source_url': 'https://example.test/data/testgroup',
                   'direct_line_ranges': ['1'], 'included_sources': ['testgroup'],
-                  'resolved_kind_counts': {'domain': 1}, 'resolved_attribute_counts': {},
+                  'resolved_kind_counts': {'domain': len(hosts)}, 'resolved_attribute_counts': {},
                   'disposition': disposition}
-        upstream = {tag.upper(): {(KINDS.index('domain'), 'uncovered.example')}}
+        upstream = {tag.upper(): {(KINDS.index('domain'), host) for host in hosts}}
         geo = {'source': {'tag': 'test'}, 'v2fly_commit': 'e' * 40, 'comparisons': {}}
         quality = {'groups': {tag.upper(): coverage}} if coverage else {}
-        with tempfile.TemporaryDirectory() as folder, patch.object(quality_report, 'STATE', Path(folder)):
-            registry = Path(folder) / 'registry'
-            registry.mkdir()
-            (Path(folder) / 'brand-coverage.json').write_text('{}', encoding='utf-8')
-            (registry / 'business-catalog.json').write_text('{}', encoding='utf-8')
-            (registry / 'upstream-evidence.json').write_text(json.dumps({tag: evidence}), encoding='utf-8')
-            row, = quality_report.audit_upstream_groups(upstream, geo, quality, [source])['groups']
+        self.audit_state(evidence={tag: evidence})
+        row, = quality_report.audit_upstream_groups(upstream, geo, quality, [source])['groups']
         return row
 
     def test_upstream_excluded_region_is_not_a_mainland_label(self):
@@ -59,7 +68,25 @@ class RoutingQualityTests(unittest.TestCase):
             with self.subTest(tag=tag):
                 self.assertEqual(self.audit_detail(tag=tag)['region_scope'], expected)
 
+    def test_review_requires_source_metadata_but_accepts_explicitly_empty_attributes(self):
+        self.audit_state(evidence={'brand': ['https://brand.example/official']})
+        upstream = {'BRAND': {(2, 'brand.example')}}
+        geo = {'v2fly_commit': 'a' * 40}
+        quality = classify_upstream(upstream, upstream, [])
+        source = brand_disposition()
+        row, = quality_report.audit_upstream_groups(upstream, geo, quality, [source])['groups']
+        self.assertEqual(row['review_status'], 'complete')
+        self.assertEqual(row['original_attributes'], {})
+        for field in ('source_repository', 'resolved_kind_counts', 'resolved_attribute_counts'):
+            with self.subTest(field=field):
+                incomplete = source.copy()
+                del incomplete[field]
+                ledger = quality_report.audit_upstream_groups(upstream, geo, quality, [incomplete])
+                self.assertEqual(ledger['groups'][0]['review_status'], 'incomplete')
+                self.assertEqual(ledger['summary']['groups_reviewed'], 0)
+
     def test_same_name_ledger_records_narrower_hosts_without_promoting_the_suffix(self):
+        self.audit_state()
         upstream = {'BRAND': {(2, 'example.org')}}
         quality = classify_upstream({'BRAND': {(3, 'api.example.org')}}, upstream, [])
         ledger = quality_report.audit_upstream_groups(
@@ -70,7 +97,60 @@ class RoutingQualityTests(unittest.TestCase):
         self.assertTrue(row['review_checks']['matching_scope_compared'])
         self.assertEqual(row['publication_action'], 'keep-current')
 
+    def test_audit_rejects_inconsistent_coverage_before_accepting_full_review(self):
+        self.audit_state(evidence={'brand': ['https://brand.example/official']})
+        upstream = {'BRAND': {(2, 'brand.example')}}
+        geo = {'v2fly_commit': 'a' * 40}
+        for section in ('groups', 'same_name'):
+            for label, covered, total in [('full', 0, 1), ('partial', 0, 1), ('none', 1, 1),
+                                          ('full', 2, 2), ('full', True, 1), ('none', 0, 1.0),
+                                          ('narrower', 1, 1), ('empty', 0, 1), ('partial', -1, 1)]:
+                status = {'status': label, 'covered': covered, 'total': total}
+                with self.subTest(section=section, status=status), self.assertRaisesRegex(BuildError, 'BRAND'):
+                    quality_report.audit_upstream_groups(upstream, geo, {section: {'BRAND': status}},
+                                                         [brand_disposition()])
+
+    def test_alias_ledger_rejects_non_integer_or_impossible_counts(self):
+        self.audit_state()
+        upstream = {'BRAND': {(2, 'example.org')}}
+        for total, missing in [(True, 0), (1.0, 0), (2, 0), (1, False), (1, -1), (1, 2), (1, None)]:
+            comparison = {'upstream': 'BRAND', 'upstream_records': total, 'upstream_only': missing}
+            geo = {'v2fly_commit': 'a' * 40, 'comparisons': {'LOCAL': comparison}}
+            with self.subTest(total=total, missing=missing), self.assertRaisesRegex(
+                    BuildError, 'Invalid GeoSite comparison for LOCAL and BRAND'):
+                quality_report.audit_upstream_groups(upstream, geo, {}, [brand_disposition()])
+
+    def test_conflicting_coverage_sources_cannot_overwrite_each_other(self):
+        self.audit_state()
+        upstream = {'BRAND': {(2, 'example.org')}}
+        quality = classify_upstream(upstream, upstream, [])
+        quality['groups']['BRAND'] = {'status': 'none', 'covered': 0, 'total': 1}
+        geo = {'v2fly_commit': 'a' * 40}
+        with self.assertRaisesRegex(BuildError, 'BRAND'):
+            quality_report.audit_upstream_groups(upstream, geo, quality, [brand_disposition()])
+        geo['comparisons'] = {
+            'FIRST': {'upstream': 'BRAND', 'upstream_records': 1, 'upstream_only': 1},
+            'SECOND': {'upstream': 'BRAND', 'upstream_records': 1, 'upstream_only': 0},
+        }
+        with self.assertRaisesRegex(BuildError, 'BRAND'):
+            quality_report.audit_upstream_groups(upstream, geo, {}, [brand_disposition()])
+
+    def test_direct_coverage_cannot_mask_conflicting_geosite_counts(self):
+        self.audit_state()
+        upstream = {'BRAND': {(2, 'example.org')}}
+        quality = classify_upstream(upstream, upstream, [])
+        for local in ('BRAND', 'LOCAL'):
+            comparison = {'upstream': 'BRAND', 'upstream_records': 1, 'upstream_only': 0}
+            geo = {'v2fly_commit': 'a' * 40, 'comparisons': {local: comparison}}
+            row, = quality_report.audit_upstream_groups(upstream, geo, quality, [brand_disposition()])['groups']
+            self.assertEqual(row['coverage'], {'status': 'full', 'covered': 1, 'total': 1})
+            for missing in (1, False):
+                comparison['upstream_only'] = missing
+                with self.subTest(local=local, missing=missing), self.assertRaisesRegex(BuildError, 'GeoSite.*BRAND'):
+                    quality_report.audit_upstream_groups(upstream, geo, quality, [brand_disposition()])
+
     def test_alias_ledger_uses_the_mapped_group_comparison(self):
+        self.audit_state()
         upstream = {'BRAND': {(2, 'example.org'), (3, 'api.example.net')}}
         geo = {'v2fly_commit': 'a' * 40, 'comparisons': {
             'LOCAL': {'upstream': 'BRAND', 'upstream_records': 2, 'upstream_only': 1}}}
@@ -80,8 +160,48 @@ class RoutingQualityTests(unittest.TestCase):
         self.assertEqual(row['coverage'], {'status': 'partial', 'covered': 1, 'total': 2})
         self.assertEqual(row['review_status'], 'incomplete')
 
+    def test_missing_source_and_missing_official_evidence_require_different_follow_up(self):
+        self.audit_state(candidates=['candidate'])
+        upstream = {name: {(2, 'example.org')} for name in ('UNKNOWN', 'CANDIDATE', 'OUTSIDE')}
+        upstream['GAP'] = {(2, 'uncovered.example')}
+        sources = [dict(brand_disposition(), source_tag=tag, disposition='outside-configured-category-and-direct-scope')
+                   for tag in ('candidate', 'gap', 'outside')]
+        quality = classify_upstream({'OTHER': {(2, 'example.org')}}, upstream, upstream)
+        ledger = quality_report.audit_upstream_groups(upstream, {'v2fly_commit': 'a' * 40}, quality, sources)
+        candidate, gap, outside, unknown = ledger['groups']
+        for row in (candidate, gap):
+            self.assertEqual(row['decision'], 'deferred-official-evidence')
+            self.assertEqual(row['audit_status'], 'official-evidence-pending')
+        self.assertEqual(outside['decision'], 'reviewed-out-of-scope')
+        self.assertEqual(outside['publication_action'], 'no-change')
+        self.assertIsNone(unknown['source_tag'])
+        self.assertEqual(unknown['decision'], 'source-trace-required')
+        self.assertEqual(unknown['next_action'], 'trace-source-and-reconcile-mapping')
+        self.assertEqual(ledger['summary']['publication_holds'], 3)
+        self.assertEqual(ledger['summary']['official_evidence_not_recorded_for_holds'], 2)
+        self.assertEqual(ledger['summary']['groups_reviewed'], 1)
+
+    def test_catalog_and_source_evidence_merge_only_for_the_matching_tag(self):
+        host, product, source = ('https://brand.example/' + path for path in ('host', 'product', 'source'))
+        catalog = {
+            'brands': [{'name': 'No tag'}, {'source_tag': 'brand', 'name': 'Brand',
+                                            'hosts': [{}, {'evidence_url': host}]}],
+            'products': [{'tags': ['brand'], 'name': 'App', 'evidence_url': product},
+                         {'tags': ['other'], 'name': 'Other', 'evidence_url': 'https://other.example/'}],
+        }
+        self.audit_state(catalog=catalog, evidence={'brand': {'urls': [source, host]}})
+        upstream = {'BRAND': {(3, 'tenant.qcloud.com'), (2, 'notqcloud.com'), (0, 'qcloud.com')}}
+        geo = {'v2fly_commit': 'a' * 40, 'attributes': {'BRAND': {'!cn': 1, 'cn': 2}}}
+        row, = quality_report.audit_upstream_groups(upstream, geo, {}, [brand_disposition()])['groups']
+        self.assertEqual(row['official_evidence'], [host, product, source])
+        self.assertEqual(row['catalog_names'], ['App', 'Brand'])
+        self.assertEqual(row['region_scope'], 'mixed')
+        self.assertEqual(row['shared_cloud_evidence'], [
+            {'kind': 'full', 'value': 'tenant.qcloud.com', 'shared_roots': ['qcloud.com']}])
+
     def test_partial_upstream_detail_is_held_until_coverage_is_reconciled(self):
-        row = self.audit_detail({'status': 'partial', 'covered': 0, 'total': 1, 'routed': 0, 'blocker_only': 0})
+        row = self.audit_detail({'status': 'partial', 'covered': 1, 'total': 2, 'routed': 1, 'blocker_only': 0},
+                                hosts=('covered.example', 'uncovered.example'))
         self.assertEqual(row['candidate_disposition'], 'published-detail')
         self.assertEqual(row['decision'], 'deferred-coverage-gap')
         self.assertEqual(row['review_status'], 'incomplete')
@@ -108,6 +228,15 @@ class RoutingQualityTests(unittest.TestCase):
         with self.assertRaisesRegex(BuildError, 'brand'):
             quality_report.audit_upstream_groups({'BRAND': {(2, 'brand.example')}}, geo, {}, [source])
 
+    def test_malformed_disposition_cannot_silently_lose_its_source(self):
+        self.audit_state()
+        source = brand_disposition()
+        for row in (None, {}, dict(source, source_tag=' '), dict(source, source_tag=['brand']),
+                    dict(source, disposition=None), dict(source, disposition='  ')):
+            with self.subTest(row=row), self.assertRaisesRegex(BuildError, 'Invalid upstream disposition'):
+                quality_report.audit_upstream_groups({'BRAND': {(2, 'brand.example')}},
+                                                     {'v2fly_commit': source['source_commit']}, {}, [row])
+
     def test_duplicate_source_tag_must_not_replace_a_previous_disposition(self):
         source = brand_disposition()
         other = dict(source, disposition='outside-configured-category-and-direct-scope')
@@ -116,12 +245,29 @@ class RoutingQualityTests(unittest.TestCase):
                                                  {'v2fly_commit': source['source_commit']}, {}, [source, other])
 
     def test_evidenced_coverage_gap_is_a_reviewed_hold(self):
-        row = self.audit_detail({'status': 'partial', 'covered': 0, 'total': 1, 'routed': 0, 'blocker_only': 0},
-                                evidence=['https://official.example'])
+        row = self.audit_detail({'status': 'partial', 'covered': 1, 'total': 2, 'routed': 1, 'blocker_only': 0},
+                                hosts=('covered.example', 'uncovered.example'), evidence=['https://official.example'])
         self.assertEqual(row['decision'], 'deferred-coverage-gap')
         self.assertEqual(row['audit_status'], 'audited-hold')
         self.assertEqual(row['review_status'], 'complete')
         self.assertEqual(row['publication_action'], 'hold')
+
+    def test_malformed_evidence_cannot_be_ignored_or_count_as_official_use(self):
+        url = 'https://brand.example/official'
+        for record in (url, None, {'urls': {url: True}}, {'urls': None}, [url, None], [[url]]):
+            with self.subTest(record=record), self.assertRaisesRegex(BuildError, 'Invalid upstream evidence for testgroup'):
+                self.audit_detail({'status': 'none'}, evidence=record,
+                                  disposition='outside-configured-category-and-direct-scope')
+
+    def test_catalog_evidence_must_be_urls_not_object_keys(self):
+        url = 'https://brand.example/official'
+        for catalog in ({'brands': [{'source_tag': 'brand', 'evidence': {url: False}}]},
+                        {'products': [{'tags': ['brand'], 'evidence': {url: False}}]},
+                        {'brands': [{'source_tag': 'brand', 'hosts': [{'evidence_url': [url]}]}]}):
+            with self.subTest(catalog=catalog), self.assertRaisesRegex(BuildError, 'Invalid upstream evidence for brand'):
+                self.audit_state(catalog=catalog)
+                quality_report.audit_upstream_groups({'BRAND': {(2, 'brand.example')}},
+                                                     {'v2fly_commit': 'a' * 40}, {}, [brand_disposition()])
 
     def test_empty_evidence_url_cannot_complete_an_upstream_review(self):
         with self.assertRaisesRegex(BuildError, 'evidence.*testgroup'):
@@ -137,31 +283,34 @@ class RoutingQualityTests(unittest.TestCase):
         self.assertEqual(row['review_status'], 'complete')
         self.assertEqual(row['publication_action'], 'hold')
 
+    def test_empty_policy_includes_do_not_hide_the_next_valid_group(self):
+        data = self.audit_state() / 'cache/v2fly/data'
+        data.mkdir(parents=True)
+        (data / 'category-pt').write_text(
+            'include:   \ninclude: # missing group\ninclude: @ads\ninclude:valid-brand @ads\n', encoding='utf-8')
+        tags = quality_report.policy_source_tags()
+        self.assertIn('valid-brand', tags)
+        self.assertTrue(tags.isdisjoint({'', '#', '@ads'}))
+
     def test_policy_includes_follow_nested_categories_once_and_stop_at_brands(self):
-        with tempfile.TemporaryDirectory() as folder, patch.object(quality_report, 'STATE', Path(folder)):
-            data = Path(folder) / 'cache/v2fly/data'
-            data.mkdir(parents=True)
-            (data / 'category-pt').write_text('include:category-test\n', encoding='utf-8')
-            (data / 'category-test').write_text('include:category-pt\ninclude:test-brand @ads\n', encoding='utf-8')
-            (data / 'test-brand').write_text('include:test-product\n', encoding='utf-8')
-            tags = quality_report.policy_source_tags()
+        data = self.audit_state() / 'cache/v2fly/data'
+        data.mkdir(parents=True)
+        (data / 'category-pt').write_text('include:category-test\n', encoding='utf-8')
+        (data / 'category-test').write_text('include:category-pt\ninclude:test-brand @ads\n', encoding='utf-8')
+        (data / 'test-brand').write_text('include:test-product\n', encoding='utf-8')
+        tags = quality_report.policy_source_tags()
         self.assertIn('test-brand', tags)
         self.assertNotIn('test-product', tags)
 
     def test_included_policy_group_does_not_require_brand_evidence(self):
-        from geosite import KINDS
-        source = {'source_tag': 'included-policy', 'source_repository': 'v2fly/domain-list-community',
-                  'source_commit': 'b' * 40, 'source_url': 'https://example.test/policy',
-                  'direct_line_ranges': ['1'], 'included_sources': ['included-policy'],
-                  'resolved_kind_counts': {'domain': 1}, 'resolved_attribute_counts': {},
-                  'disposition': 'outside-configured-category-and-direct-scope'}
-        upstream = {'INCLUDED-POLICY': {(KINDS.index('domain'), 'policy.example')}}
-        geo = {'source': {'tag': 'test'}, 'v2fly_commit': 'b' * 40, 'comparisons': {}}
-        quality = {'groups': {'INCLUDED-POLICY': {'status': 'none', 'covered': 0, 'total': 1,
-                                                  'routed': 0, 'blocker_only': 0}}}
-        with patch.object(quality_report, 'policy_source_tags', return_value={'included-policy'}), \
-             patch.object(quality_report, '_catalog_evidence', return_value=({}, {})):
-            row, = quality_report.audit_upstream_groups(upstream, geo, quality, [source])['groups']
+        data = self.audit_state() / 'cache/v2fly/data'
+        data.mkdir(parents=True)
+        (data / 'category-pt').write_text('include:included-policy\n', encoding='utf-8')
+        source = dict(brand_disposition(), source_tag='included-policy',
+                      disposition='outside-configured-category-and-direct-scope')
+        upstream = {'INCLUDED-POLICY': {(2, 'policy.example')}}
+        quality = classify_upstream({}, upstream, upstream)
+        row, = quality_report.audit_upstream_groups(upstream, {'v2fly_commit': 'a' * 40}, quality, [source])['groups']
         self.assertEqual(row['decision'], 'policy-or-category-scope')
         self.assertEqual(row['review_status'], 'complete')
         self.assertEqual(row['evidence_status'], 'not-required-for-scope')
@@ -254,6 +403,24 @@ class RoutingQualityTests(unittest.TestCase):
             with self.subTest(name=name), self.assertRaisesRegex(BuildError, 'must use'):
                 example_order(text.replace(f'tag={name}, force-policy={original}', f'tag={name}, force-policy={wrong}'))
 
+    def test_duplicate_subscription_cannot_change_priority_through_url_encoding(self):
+        first = 'https://example.test/Ads.list, force-policy=reject'
+        with self.assertRaisesRegex(BuildError, 'Invalid Quantumult X subscription: Ads.list'):
+            example_order(first + '\n' + first.replace('Ads', '%41ds'))
+
+    def test_ordinary_route_cannot_expose_a_filtered_blocker_match(self):
+        import blocking
+        state = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.enterContext(patch.object(blocking, 'STATE', state))
+        for name, rule in [('Ads', 'DOMAIN,ads.example'), ('pcdn', 'DOMAIN-SUFFIX,peer.example'),
+                           ('Privacy', 'DOMAIN-WILDCARD,*.track.example')]:
+            blocking.filtered_path(name).write_text(rule + '\n', encoding='utf-8')
+        safe = {'Business Allow': {('exact', 'ads.example')}, 'Brand': {('exact', 'notpeer.example')}}
+        quality_report.check_blocker_overlap(safe)
+        for name, host in [('Ads', 'ads.example'), ('pcdn', 'cdn.peer.example'), ('Privacy', 'app.track.example')]:
+            with self.subTest(host=host), self.assertRaisesRegex(BuildError, f'Brand exposes {name} match'):
+                quality_report.check_blocker_overlap({**safe, 'Brand': {('exact', host)}})
+
     def test_normal_traffic_checks_regex_and_keyword_not_just_domains(self):
         for rule in [(1, r'^account\.apple\.com$'), (0, 'account.apple'), (2, 'apple.com')]:
             scopes = {'DNS CN': set(), 'Ads': {('suffix', rule[1])} if rule[0] == 2 else set()}
@@ -268,6 +435,18 @@ class RoutingQualityTests(unittest.TestCase):
         self.assertEqual(list(map(str, pairs['A', 'B'])), raw['B'])
         with self.assertRaisesRegex(BuildError, 'IP overlap'):
             ip_report({'AI Intl': {('ip', '2001:db8::/32')}, 'China-Native': {('ip', '2001:db8::1/128')}})
+
+    def test_ip_review_needs_a_reason_and_one_approval_per_distinct_pair(self):
+        net = ip_network('192.0.2.7/32')
+        networks = {'A': [net], 'B': [net]}
+        pairs = ip_intersections(networks)
+        rule = {'scope': 'product', 'reason': 'Shared login', 'within': ['A'], 'pairs': [['A', 'B']]}
+        for change in ({'reason': '  '}, {'reason': None}, {'scope': 'unknown'}):
+            with self.subTest(change=change), self.assertRaisesRegex(BuildError, 'Invalid IP review'):
+                quality_report.ip_reviews(networks, pairs, [rule | change])
+        for invalid in ([['A', 'A']], [['A', 'B'], ['B', 'A']]):
+            with self.subTest(pairs=invalid), self.assertRaisesRegex(BuildError, 'Duplicate IP review'):
+                quality_report.ip_reviews(networks, pairs, [dict(rule, pairs=invalid)])
 
     def test_generated_brand_region_chain_allows_declared_multi_hit_only(self):
         build = {'rules': [
@@ -466,6 +645,9 @@ class OwnershipChecks(unittest.TestCase):
         chat, shared = ('ip', '121.53.91.22/32'), ('ip', '121.53.91.15/32')
         scopes = {'KakaoTalk': {chat}, 'Kakao': {chat, shared}, 'Social Intl': {chat}}
         self.assertEqual(len(ip_report(scopes)['intersections']), 3)
+        for group, invalid in [('KakaoTalk', {chat, shared}), ('Social Intl', {shared})]:
+            with self.subTest(group=group), self.assertRaisesRegex(BuildError, 'Invalid KakaoTalk destination coverage'):
+                ip_report({**scopes, group: invalid})
         scopes['Social Intl'].add(('ip', '121.53.91.0/24'))
         with self.assertRaisesRegex(BuildError, 'Kakao IP overlap'):
             ip_report(scopes)
@@ -501,6 +683,12 @@ class ProductScopeTests(unittest.TestCase):
         for scope in (set(), {('exact', 'alias.test')}, {('suffix', 'test')}):
             with self.subTest(scope=scope), self.assertRaisesRegex(BuildError, 'lost migrated'):
                 quality_report.apple_product_review({**self.scopes, 'Apple': scope}, self.moves, set())
+
+    def test_managed_alias_still_requires_a_suffix_move_to_apple(self):
+        for key, target in [('alias.test', 'Apple'), ('+.alias.test', 'Other')]:
+            self.moves['iCloud']['moves'] = {key: target}
+            with self.subTest(key=key, target=target), self.assertRaisesRegex(BuildError, 'Unexpected product migration'):
+                quality_report.apple_product_review(self.scopes, self.moves, {'alias.test'})
 
     def test_managed_alias_skips_review_but_product_drift_still_fails(self):
         managed = {'alias.test'}

@@ -99,10 +99,33 @@ class AiMergeTests(unittest.TestCase):
                 for value in self.rows[source][key]:
                     self.assertIn(f',{value},{policy}\n', text)
 
+    def test_quantumult_mixed_rules_need_explicit_actions(self):
+        for exact, cidrs in [(['api.example'], []), ([], ['192.0.2.1/32'])]:
+            with self.subTest(exact=exact), self.assertRaisesRegex(BuildError, 'policy map'):
+                render_for_client('Quantumult-X', exact, [], 'mixed', cidrs)
+
     def test_missing_source_is_not_silently_ignored(self):
         del self.rows['Kling AI Media']
         with self.assertRaisesRegex(BuildError, 'Kling AI Media'):
             self.merge()
+
+    def test_distinct_names_cannot_overwrite_the_same_client_file(self):
+        for name in ('Foo/Bar', 'foo-bar'):
+            self.rows[name] = dict(self.rows['AI Intl'], name=name, output_name=name)
+        with self.assertRaisesRegex(BuildError, 'collides'):
+            self.merge()
+
+    def test_ip_companion_file_cannot_replace_a_named_rule(self):
+        self.rows['Baidu AI-IP'] = dict(self.rows['AI Intl'], name='Baidu AI-IP', output_name='Baidu AI-IP')
+        with self.assertRaisesRegex(BuildError, 'collides'):
+            self.merge()
+
+    def test_separately_rendered_apns_files_are_reserved(self):
+        for name in ('apns', 'APNs-IP'):
+            self.rows[name] = dict(self.rows['AI Intl'], name=name, output_name=name)
+            with self.subTest(name=name), self.assertRaisesRegex(BuildError, 'collides'):
+                self.merge()
+            del self.rows[name]
 
     def test_output_collision(self):
         self.rows['Baidu AI'] = {'name': 'Baidu AI', 'output_name': 'Baidu AI'}

@@ -5,6 +5,7 @@ from pathlib import Path
 from resolver import Source
 from build import (ROOT, STATE, CACHE, ancestors, check_content_length, snapshot_domains,
                    valid_revision, write_if_changed)
+from catalog_audit import DIRECT
 from external_sources import fetch_commit, matches_text, sync_agh, sync_ai
 
 
@@ -138,10 +139,26 @@ def _save_rule_files(directory, entries, archive, lock_path, lock):
     write_if_changed(lock_path, (json.dumps(lock, indent=2) + '\n').encode())
 
 
+def _read_json(path, default):
+    try:
+        return json.loads(path.read_text('utf-8'))
+    except FileNotFoundError:
+        return default
+
+
+def _write_report(name, report):
+    write_if_changed(STATE / name, (json.dumps(report, ensure_ascii=False, indent=2) + '\n').encode())
+
+
+def _write_candidates(path, candidates):
+    lines = (json.dumps(row, ensure_ascii=False, separators=(',', ':')) + '\n' for row in candidates)
+    write_if_changed(path, ''.join(lines).encode())
+
+
 def sync_metacube(source):
     cache=CACHE/'metacube'; geosite=cache/'geosite'; cache.mkdir(parents=True,exist_ok=True)
     lock_path=STATE/'registry'/'metacube-lock.json'
-    before=json.loads(lock_path.read_text('utf-8')) if lock_path.exists() else {}
+    before = _read_json(lock_path, {})
     record={'repository':'MetaCubeX/meta-rules-dat','branch':'meta','role':'geosite-cross-check-and-omission-probe',
             'lineage_group':'metacubex_aggregate','independent_confirmation':False,'traceable':True}
     try:
@@ -198,8 +215,7 @@ def sync_metacube(source):
                                         'reason': reason, 'lineage_group': record['lineage_group'],
                                         'independent_confirmation': False, 'rules': [list(v) for v in sorted(values)],
                                         'unsupported': unsupported[:100]})
-    candidate_path=STATE/'metacube-candidates.jsonl'
-    write_if_changed(candidate_path,(''.join(json.dumps(x,ensure_ascii=False,separators=(',',':'))+'\n' for x in metacube_candidates)).encode())
+    _write_candidates(STATE / 'metacube-candidates.jsonl', metacube_candidates)
     report={'repository':'MetaCubeX/meta-rules-dat','branch':'meta','commit':commit,'mode':record['mode'],
             'role':record['role'],'lineage_group':record['lineage_group'],'independent_confirmation':False,
             'v2fly_named_files':len(v2fly_files),'metacube_named_files':len(meta_service_files),
@@ -208,161 +224,250 @@ def sync_metacube(source):
             'common_named_files':len(common),'common_category_files':len(common_categories),'only_in_v2fly_count':len(only_v2fly),'only_in_metacube_count':len(only_meta),
             'only_in_v2fly':only_v2fly,'only_in_metacube':only_meta,'content_mismatch_count':len(mismatches),
             'content_mismatches':mismatches,'candidate_count':len(metacube_candidates),'candidate_file':'.ruleset/metacube-candidates.jsonl'}
-    write_if_changed(STATE/'metacube-diff.json',(json.dumps(report,ensure_ascii=False,indent=2)+'\n').encode())
+    _write_report('metacube-diff.json', report)
     record.update({'common_named_files':len(common),'only_in_v2fly_count':len(only_v2fly),
                    'only_in_metacube_count':len(only_meta),'content_mismatch_count':len(mismatches),
                    'candidate_count':len(metacube_candidates),
                    'report':'.ruleset/metacube-diff.json'})
     return record
 
-def main():
-    from review import load as load_review, decisions_report
-    review_decisions = load_review()
-    cache=CACHE/'v2fly'; cache.mkdir(parents=True,exist_ok=True)
-    lock_path=cache/'lock.json'
-    old=json.loads(lock_path.read_text('utf-8')) if lock_path.exists() else {}
-    data_dir = cache / 'data'
+
+def _validated_source(directory):
+    source = Source(directory)
+    if source.errors:
+        raise ValueError('upstream parse errors: ' + repr(source.errors[:3]))
+    return source
+
+
+def _cached_ai_commit():
+    try:
+        cached = json.loads((STATE / 'ai-providers-diff.json').read_text('utf-8'))
+    except (FileNotFoundError, ValueError):
+        return None
+    return cached.get('commit') if isinstance(cached, dict) else None
+
+
+def _sync_v2fly():
     repository = 'v2fly/domain-list-community'
-    report = {}
+    cache = CACHE / 'v2fly'
+    data_dir = cache / 'data'
+    lock_path = cache / 'lock.json'
+    lock = _read_json(lock_path, {})
+
+    def cached(error):
+        if not _cache_matches(data_dir, lock, repository):
+            raise error
+        status = {'mode': 'cached', 'commit': lock['commit'], 'fetch_error': str(error)}
+        return _validated_source(data_dir), lock, status
+
     try:
         commit = fetch_commit(fetch, repository, 'master')
-        changed = commit != old.get('commit') or not _cache_matches(data_dir, old, repository)
+        changed = commit != lock.get('commit') or not _cache_matches(data_dir, lock, repository)
         if changed:
             archive = fetch(f'https://codeload.github.com/{repository}/tar.gz/{commit}')
             entries = _rule_files(archive, 'data')
-            # Parse the complete candidate snapshot before promoting it.
-            with tempfile.TemporaryDirectory() as td:
-                for name, data in entries.items():
-                    (Path(td) / name).write_bytes(data)
-                parsed = Source(td)
-                if parsed.errors:
-                    raise ValueError('upstream parse errors: ' + repr(parsed.errors[:3]))
     except Exception as exc:
-        if not _cache_matches(data_dir, old, repository):
-            raise
-        report['v2fly'] = {'mode': 'cached', 'commit': old['commit'], 'fetch_error': str(exc)}
-    else:
-        if changed:
-            old = {'repository': repository, 'commit': commit, 'archive_sha256': hashlib.sha256(archive).hexdigest(),
-                   'role': 'classification-and-discovery', 'lineage_group': 'v2fly_family', 'traceable': True}
-            _save_rule_files(data_dir, entries, archive, lock_path, old)
-        report['v2fly'] = {'mode': 'fresh', 'commit': commit, 'changed': changed}
-    source = Source(data_dir)
-    metacube_record=sync_metacube(source)
-    source_lock_path = STATE / 'source-lock.json'
-    previous_source_lock = json.loads(source_lock_path.read_text('utf-8')) if source_lock_path.exists() else {}
-    supplementary_locks = dict(previous_source_lock.get('supplementary_sources', {}))
-    for key, fn, report_name in (
-        ('agh', sync_agh, 'agh-diff.json'),
-        ('ai_providers', sync_ai, 'ai-providers-diff.json'),
-    ):
-        try:
-            supplementary_report, supplementary_lock = fn(fetch)
-            report[key] = supplementary_report
-            supplementary_locks[key] = supplementary_lock
-        except Exception as exc:
-            if key == 'agh':
-                raise RuntimeError('Cannot verify current user_rules.yaml and AGH snapshot; publishing stopped') from exc
-            cached_path = STATE / report_name
-            cached = json.loads(cached_path.read_text('utf-8')) if cached_path.exists() else {}
-            report[key] = {
-                'mode': 'unavailable',
-                'error': str(exc),
-                'role': 'supplementary audit only; existing rules are retained',
-                'cached_commit': cached.get('commit'),
-            }
-            if key in supplementary_locks:
-                report[key]['retained_lock'] = supplementary_locks[key]
+        return cached(exc)
+
+    if changed:
+        # Reject bad upstream rules, but propagate local staging and write failures.
+        with tempfile.TemporaryDirectory() as td:
+            for name, data in entries.items():
+                (Path(td) / name).write_bytes(data)
+            try:
+                _validated_source(td)
+            except ValueError as exc:
+                return cached(exc)
+        lock = {'repository': repository, 'commit': commit, 'archive_sha256': hashlib.sha256(archive).hexdigest(),
+                'role': 'classification-and-discovery', 'lineage_group': 'v2fly_family', 'traceable': True}
+        _save_rule_files(data_dir, entries, archive, lock_path, lock)
+    return _validated_source(data_dir), lock, {'mode': 'fresh', 'commit': commit, 'changed': changed}
+
+
+def _sync_supplementary(report):
     from network_sources import sync as sync_network
-    report['network'] = supplementary_locks['network'] = sync_network(fetch)
-    inputs = hashlib.sha256()
-    inputs.update(old['commit'].encode())
-    fingerprint_paths=list((ROOT/'tools').glob('*.py')) + [p for p in (STATE/'registry').iterdir() if p.is_file()]
-    fingerprint_paths.extend(p for p in [
-        CACHE/'cn-additional-list.txt', STATE/'metacube-diff.json', STATE/'metacube-candidates.jsonl',
-        STATE/'agh-diff.json', STATE/'ai-providers-diff.json', STATE/'ai-ip-candidates.json',
-        CACHE/'agh-rules-cn/user_rules.yaml', CACHE/'agh-rules-cn/rules.txt', STATE/'pcdn.txt',
-        STATE/'registry'/'external-approved.json', STATE/'apns.txt',
+
+    previous = _read_json(STATE / 'source-lock.json', {})
+    locks = previous.get('supplementary_sources', {})
+    try:
+        report['agh'], locks['agh'] = sync_agh(fetch)
+    except Exception as exc:
+        raise RuntimeError('Cannot verify current user_rules.yaml and AGH snapshot; publishing stopped') from exc
+    try:
+        report['ai_providers'], locks['ai_providers'] = sync_ai(fetch)
+    except Exception as exc:
+        audit = {'mode': 'unavailable', 'error': str(exc),
+                 'role': 'supplementary audit only; existing rules are retained',
+                 'cached_commit': _cached_ai_commit()}
+        if 'ai_providers' in locks:
+            audit['retained_lock'] = locks['ai_providers']
+        report['ai_providers'] = audit
+    report['network'] = locks['network'] = sync_network(fetch)
+    return locks
+
+
+def _classification_fingerprint(commit):
+    inputs = hashlib.sha256(commit.encode())
+    paths = list((ROOT / 'tools').glob('*.py'))
+    paths.extend(p for p in (STATE / 'registry').iterdir() if p.is_file())
+    paths.extend(p for p in [
+        CACHE / 'cn-additional-list.txt', STATE / 'metacube-diff.json', STATE / 'metacube-candidates.jsonl',
+        STATE / 'agh-diff.json', STATE / 'ai-providers-diff.json', STATE / 'ai-ip-candidates.json',
+        CACHE / 'agh-rules-cn/user_rules.yaml', CACHE / 'agh-rules-cn/rules.txt', STATE / 'pcdn.txt',
+        STATE / 'registry' / 'external-approved.json', STATE / 'apns.txt',
     ] if p.is_file())
-    for path in sorted(fingerprint_paths):
-        if path.name in {'known-tags.json','sukka-lock.json'}: continue
-        inputs.update(path.name.encode()); inputs.update(path.read_bytes())
-    fingerprint = inputs.hexdigest()
-    stamp = STATE/'classification-input-hash.txt'
-    coverage_path = STATE/'brand-coverage.json'
-    prior = json.loads(coverage_path.read_text('utf-8')) if coverage_path.exists() else {}
-    should_classify = not stamp.exists() or stamp.read_text().strip()!=fingerprint or not (STATE/'manifest.json').exists()
-    if 'company_tags' not in prior or 'brand_review' not in prior:
-        should_classify = True
-    if should_classify:
-        env=os.environ.copy();env['RULESET_DLC_DIR']=str(cache)
-        run=subprocess.run([sys.executable,str(ROOT/'tools'/'classify.py')],cwd=ROOT,env=env)
-        if run.returncode: raise RuntimeError('classification failed; generated output will not be published')
-        write_if_changed(stamp, (fingerprint+'\n').encode())
-    coverage = json.loads(coverage_path.read_text('utf-8'))
-    report['new_brand_candidates'] = sorted(set(coverage['brand_candidates']) - set(prior.get('company_tags', [])))
-    report['product_candidates'] = {b['name']: b['product_candidates'] for b in coverage['brands'] if b['product_candidates']}
-    report['classification'] = 'rebuilt' if should_classify else 'reused-unchanged'
-    report['manual_review_decisions'] = len(review_decisions)
-    report['event'] = os.getenv('GITHUB_EVENT_NAME','local')
-    report['run_id'] = os.getenv('GITHUB_RUN_ID')
-    report['run_attempt'] = os.getenv('GITHUB_RUN_ATTEMPT')
-    license_path = ROOT/'licenses'/'v2fly-domain-list-community-MIT.txt'
-    if not license_path.exists():
-        write_if_changed(license_path, fetch('https://raw.githubusercontent.com/v2fly/domain-list-community/'+old['commit']+'/LICENSE'))
-    baseline_path=STATE/'registry'/'known-tags.json'
-    baseline=json.loads(baseline_path.read_text('utf-8')) if baseline_path.exists() else []
-    candidates=[]
-    new_tags = set(source.direct) - set(baseline)
-    report['new_category_tags'] = sorted(tag for tag in new_tags if tag.startswith('category-'))
-    for tag in sorted(new_tags):
-        if tag.startswith('category-') or tag.startswith('geolocation-'): continue
-        values=[{'type':source.rules[i].kind,'value':source.rules[i].value,'attrs':source.rules[i].attrs} for i in sorted(source.direct[tag])]
-        candidates.append({'service_tag':tag,'status':'candidate','origin_commit':old['commit'],'lineage_group':'v2fly_family','traceable':True,'records':values})
-    write_if_changed(STATE/'candidates.jsonl',(''.join(json.dumps(x,ensure_ascii=False,separators=(',',':'))+'\n' for x in candidates)).encode())
-    review_report = decisions_report()
-    review_report.update({'event':os.getenv('GITHUB_EVENT_NAME','local'), 'run_id':os.getenv('GITHUB_RUN_ID'),
-                          'run_attempt':os.getenv('GITHUB_RUN_ATTEMPT'), 'source_commit':old['commit']})
-    write_if_changed(STATE/'review-report.json',(json.dumps(review_report,ensure_ascii=False,indent=2)+'\n').encode())
-    # This coverage source contributes a difference report; DNS acceleration is not route ownership.
+    for path in sorted(paths):
+        if path.name not in {'known-tags.json', 'sukka-lock.json'}:
+            inputs.update(path.name.encode())
+            inputs.update(path.read_bytes())
+    return inputs.hexdigest()
+
+
+def _classification_json(name):
+    try:
+        return _read_json(STATE / name, None)
+    except (ValueError, IsADirectoryError):
+        return None
+
+
+def _classification_error(coverage):
+    manifest = _classification_json('manifest.json')
+    if not isinstance(manifest, list) or not manifest:
+        return 'missing or invalid manifest.json'
+    missing = set(DIRECT)
+    for index, row in enumerate(manifest, 1):
+        if not isinstance(row, dict) or not isinstance(row.get('name'), str) or not row['name'].strip():
+            return f'manifest.json: invalid record {index}'
+        if row.get('status') == 'generated':
+            missing.discard(row['name'])
+    if missing:
+        return 'manifest.json: missing generated aggregates: ' + ', '.join(sorted(missing))
+    if not isinstance(coverage, dict):
+        return 'missing or invalid brand-coverage.json'
+    fields = {'company_tags': list, 'brand_review': dict, 'brand_candidates': list, 'brands': list}
+    for name, expected in fields.items():
+        if not isinstance(coverage.get(name), expected):
+            return f'brand-coverage.json: missing or invalid {name}'
+    return None
+
+
+def _classify(commit):
+    fingerprint = _classification_fingerprint(commit)
+    stamp = STATE / 'classification-input-hash.txt'
+    prior = _classification_json('brand-coverage.json')
+    reuse = (stamp.is_file() and stamp.read_text().strip() == fingerprint
+             and _classification_error(prior) is None)
+    coverage = prior
+    if not reuse:
+        env = dict(os.environ, RULESET_DLC_DIR=str(CACHE / 'v2fly'))
+        run = subprocess.run([sys.executable, str(ROOT / 'tools' / 'classify.py')], cwd=ROOT, env=env)
+        if run.returncode:
+            raise RuntimeError('classification failed; generated output will not be published')
+        coverage = _classification_json('brand-coverage.json')
+        if error := _classification_error(coverage):
+            raise RuntimeError(f'incomplete classification output: {error}')
+    tags = prior.get('company_tags') if isinstance(prior, dict) else None
+    result = {
+        'new_brand_candidates': sorted(set(coverage['brand_candidates']) - set(tags if isinstance(tags, list) else [])),
+        'product_candidates': {b['name']: b['product_candidates'] for b in coverage['brands'] if b['product_candidates']},
+        'classification': 'reused-unchanged' if reuse else 'rebuilt',
+    }
+    if not reuse:
+        write_if_changed(stamp, (fingerprint + '\n').encode())
+    return result
+
+
+def _new_candidates(source, commit):
+    baseline = _read_json(STATE / 'registry' / 'known-tags.json', [])
+    new_tags = sorted(set(source.direct) - set(baseline))
+    categories = [tag for tag in new_tags if tag.startswith('category-')]
+    candidates = []
+    for tag in new_tags:
+        if tag.startswith(('category-', 'geolocation-')):
+            continue
+        rules = (source.rules[i] for i in sorted(source.direct[tag]))
+        values = [{'type': rule.kind, 'value': rule.value, 'attrs': rule.attrs} for rule in rules]
+        candidates.append({'service_tag': tag, 'status': 'candidate', 'origin_commit': commit,
+                           'lineage_group': 'v2fly_family', 'traceable': True, 'records': values})
+    _write_candidates(STATE / 'candidates.jsonl', candidates)
+    return categories, len(candidates)
+
+
+def _sync_dns():
+    # DNS acceleration contributes a difference report only, never route ownership.
     try:
         from dns_policy import sync as sync_dns
-        lock_dns = sync_dns(fetch)
-        raw=(CACHE/'dnsmasq-china.conf').read_bytes()
-        names=set()
-        for line in raw.decode('utf-8').splitlines():
-            if line.startswith('server=/'): names.add(line.split('/')[1].lower())
+        lock = sync_dns(fetch)
+        raw = (CACHE / 'dnsmasq-china.conf').read_bytes()
+        names = {line.split('/')[1].lower() for line in raw.decode('utf-8').splitlines() if line.startswith('server=/')}
         covered = snapshot_domains()
-        for path in (STATE/'canonical').glob('*.canonical.txt'):
+        for path in (STATE / 'canonical').glob('*.canonical.txt'):
             for line in path.read_text('utf-8').splitlines():
-                if line.startswith('DOMAIN-SUFFIX,'): covered.add(line.split(',',1)[1])
-        missing = sorted(d for d in names if not any(a in covered for a in [d,*ancestors(d)]))
-        write_if_changed(STATE/'dnsmasq-coverage-missing.json', (json.dumps({'role':'discovery-only','missing_count':len(missing),'domains':missing},ensure_ascii=False,indent=2)+'\n').encode())
-        report['dnsmasq']={'mode':'fresh','coverage_missing':len(missing),'domains':len(names),'sha256':hashlib.sha256(raw).hexdigest(),'role':'DNS-only policies and difference report','lineage_group':'dnsmasq_china','commit':lock_dns['commit']}
+                if line.startswith('DOMAIN-SUFFIX,'):
+                    covered.add(line.split(',', 1)[1])
+        missing = sorted(d for d in names if d not in covered and not any(a in covered for a in ancestors(d)))
+        _write_report('dnsmasq-coverage-missing.json', {
+            'role': 'discovery-only', 'missing_count': len(missing), 'domains': missing})
+        return {'mode': 'fresh', 'coverage_missing': len(missing), 'domains': len(names),
+                'sha256': hashlib.sha256(raw).hexdigest(), 'role': 'DNS-only policies and difference report',
+                'lineage_group': 'dnsmasq_china', 'commit': lock['commit']}
     except Exception as exc:
         raise RuntimeError('DNS snapshot validation failed, publishing stopped') from exc
-    try:
-        commit = fetch_commit(fetch, 'SukkaW/Surge', 'master')
-        previous=STATE/'registry'/'sukka-lock.json'
-        before=json.loads(previous.read_text('utf-8')) if previous.exists() else {}
-        record={'repository':'SukkaW/Surge','commit':commit,'previous_commit':before.get('commit'),
-                'changed':commit!=before.get('commit'),'role':'discovery-and-conflict-signal','traceable':True,'lineage_group':'sukka_editorial'}
-        if before.get('commit') and before['commit'] != commit:
-            comparison=json.loads(fetch('https://api.github.com/repos/SukkaW/Surge/compare/'+before['commit']+'...'+commit))
-            record['changed_files']=[{'path':x['filename'],'status':x['status'],'changes':x['changes']} for x in comparison.get('files',[])]
-            record['compare_url']=comparison.get('html_url')
-        write_if_changed(previous,(json.dumps({'commit':commit},indent=2)+'\n').encode())
-        report['sukka']=record
-    except Exception as exc:report['sukka']={'mode':'unavailable','error':str(exc),'role':'discovery-and-conflict-signal'}
-    report['metacube']=metacube_record
-    report['new_service_candidates']=len(candidates)
-    write_if_changed(STATE/'sync-report.json',(json.dumps(report,ensure_ascii=False,indent=2)+'\n').encode())
-    # Keep first-build review history separate from the current pinned upstream.
-    lock={'primary':old,'discovery_sources':report,'supplementary_sources':supplementary_locks,
-          'excluded':['blackmatrix7/ios_rule_script']}
-    write_if_changed(STATE/'source-lock.json',(json.dumps(lock,ensure_ascii=False,indent=2)+'\n').encode())
-    print(json.dumps({'source_sync':report['v2fly'],'new_candidates':len(candidates)},ensure_ascii=False))
 
-if __name__=='__main__':
-    try:main()
-    except Exception as exc:print('SOURCE SYNC FAILED: '+str(exc),file=sys.stderr);sys.exit(1)
+
+def _sync_sukka():
+    role = 'discovery-and-conflict-signal'
+    repository = 'SukkaW/Surge'
+    try:
+        commit = fetch_commit(fetch, repository, 'master')
+        path = STATE / 'registry' / 'sukka-lock.json'
+        before = _read_json(path, {}).get('commit')
+        record = {'repository': repository, 'commit': commit, 'previous_commit': before,
+                  'changed': commit != before, 'role': role, 'traceable': True, 'lineage_group': 'sukka_editorial'}
+        if before and before != commit:
+            comparison = json.loads(fetch(f'https://api.github.com/repos/{repository}/compare/{before}...{commit}'))
+            record['changed_files'] = [{'path': item['filename'], 'status': item['status'], 'changes': item['changes']}
+                                       for item in comparison.get('files', [])]
+            record['compare_url'] = comparison.get('html_url')
+        _write_report('registry/sukka-lock.json', {'commit': commit})
+        return record
+    except Exception as exc:
+        return {'mode': 'unavailable', 'error': str(exc), 'role': role}
+
+
+def main():
+    from review import load as load_review, decisions_report
+
+    review_decisions = load_review()
+    source, primary, status = _sync_v2fly()
+    commit = primary['commit']
+    report = {'v2fly': status}
+    metacube = sync_metacube(source)
+    supplementary = _sync_supplementary(report)
+    report.update(_classify(commit))
+    report['manual_review_decisions'] = len(review_decisions)
+    event = {'event': os.getenv('GITHUB_EVENT_NAME', 'local'), 'run_id': os.getenv('GITHUB_RUN_ID'),
+             'run_attempt': os.getenv('GITHUB_RUN_ATTEMPT')}
+    report.update(event)
+    license_path = ROOT / 'licenses' / 'v2fly-domain-list-community-MIT.txt'
+    if not license_path.exists():
+        write_if_changed(license_path, fetch(f'https://raw.githubusercontent.com/{primary["repository"]}/{commit}/LICENSE'))
+    report['new_category_tags'], count = _new_candidates(source, commit)
+    _write_report('review-report.json', {**decisions_report(), **event, 'source_commit': commit})
+    report['dnsmasq'] = _sync_dns()
+    report['sukka'] = _sync_sukka()
+    report['metacube'] = metacube
+    report['new_service_candidates'] = count
+    _write_report('sync-report.json', report)
+    # Keep first-build review history separate from the current pinned upstream.
+    _write_report('source-lock.json', {'primary': primary, 'discovery_sources': report,
+                                       'supplementary_sources': supplementary, 'excluded': ['blackmatrix7/ios_rule_script']})
+    print(json.dumps({'source_sync': status, 'new_candidates': count}, ensure_ascii=False))
+
+
+if __name__ == '__main__':
+    try:
+        main()
+    except Exception as exc:
+        print('SOURCE SYNC FAILED: ' + str(exc), file=sys.stderr)
+        sys.exit(1)

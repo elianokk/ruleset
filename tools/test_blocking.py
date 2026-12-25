@@ -33,6 +33,16 @@ class SupplementalAdsTests(unittest.TestCase):
         positions = [(row['source'], row['line']) for row in excluded]
         self.assertEqual(positions, [('category-ads', n) for n in (1, 2, 3)])
 
+    def test_ad_category_is_a_discovery_source_and_does_not_widen_exact_hosts(self):
+        from quality_report import audit_blocking_sources
+
+        base = {'ADS': {(3, 'sample.test'), (2, 'tracker.test')}}
+        upstream = {'CATEGORY-ADS-ALL': {(2, 'sample.test'), (3, 'child.tracker.test'), (3, 'sample.test')}}
+        report = audit_blocking_sources(base, upstream)['ads_all']
+        self.assertEqual(report['covered_by_ads'], 2)
+        self.assertEqual(report['missing_preview'], [{'kind': 'domain', 'value': 'sample.test'}])
+        self.assertEqual(base['ADS'], {(3, 'sample.test'), (2, 'tracker.test')})
+
     def test_non_reject_action_fails_closed(self):
         with self.assertRaises(BuildError):
             parse_ads_extra('DOMAIN-SUFFIX,example.com,DIRECT')

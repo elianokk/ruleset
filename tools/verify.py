@@ -132,16 +132,15 @@ def verify_output_merges(rows, expected, payload, blockers, business_domains, ma
 
 def verify_client_inventory(build):
     """Check the inventory and the actual final bytes, including text headers."""
-    from build import artifact_inventory_fingerprint, inventory_fingerprint
+    from build import artifact_inventory_fingerprint, artifact_paths, inventory_fingerprint
     if inventory_fingerprint(build['rules']) != build.get('inventory_sha256'):
         fail('inventory_sha256 mismatch: rule metadata differs from the build manifest')
-    artifacts = set()
+    artifacts = artifact_paths(build['rules'])
     allowed = {client: {'README.md'} for client in CLIENTS}
     allowed['Quantumult-X'].add('订阅示例.conf')
-    for row in build['rules']:
-        for client, files in row.get('client_artifacts', {}).items():
-            allowed.setdefault(client, set()).update(files)
-            artifacts.update(f'{client}/{filename}' for filename in files)
+    for path in artifacts:
+        client, filename = path.split('/')
+        allowed[client].add(filename)
     for client in CLIENTS:
         folder = ROOT / client
         actual = {path.name for path in folder.iterdir() if path.is_file()}
@@ -150,6 +149,123 @@ def verify_client_inventory(build):
             fail(f'{client}: orphan artifacts are not in build manifest: {orphan[:10]}')
     if artifact_inventory_fingerprint(artifacts) != build.get('client_artifacts_sha256'):
         fail('client_artifacts_sha256 mismatch: client files differ from the build manifest')
+
+
+def verify_egern(path, expected):
+    import yaml
+    # A normal dictionary comparison hides duplicate keys and ignores section order.
+    loader = yaml.SafeLoader(path.read_bytes())
+    try:
+        node = loader.get_single_node()
+        if (not isinstance(node, yaml.MappingNode) or [key.value for key, _ in node.value] != list(expected)
+                or loader.construct_document(node) != expected):
+            fail(f'Egern/{path.name}: unexpected fields, values or rule order')
+    finally:
+        loader.dispose()
+
+
+def verify_text_artifact(client, path, built, portable):
+    outname = built['name']
+    if client == 'Egern':
+        expected = {key + '_set': portable[key] for key in ('domain', 'domain_suffix', 'ip_cidr')
+                    if portable.get(key)}
+        verify_egern(path, expected)
+        verify_ip_family_order(portable.get('ip_cidr', ()), f'Egern/{path.name}')
+        return
+    label = f'{client}/{path.name}'
+    qx = client == 'Quantumult-X'
+    exact, suffix, ipv4, ipv6 = (('host', 'host-suffix', 'ip-cidr', 'ip6-cidr') if qx else
+                                 ('DOMAIN', 'DOMAIN-SUFFIX', 'IP-CIDR', 'IP-CIDR6'))
+    policies = built.get('qx_domain_policies', {}) | built.get('qx_ip_policies', {})
+    ip_options = [] if outname in {'China', 'China-Native'} else ['no-resolve']
+    actual = {'domain': [], 'domain_suffix': [], 'ip_cidr': []}
+    for line in lines(path):
+        kind, separator, rest = line.partition(',')
+        value, *options = rest.split(',')
+        if not separator or not value:
+            fail(f'{label}: malformed rule: {line}')
+        if qx:
+            action = policies.get(value, built['routing'])
+            if action not in {'direct', 'proxy'} or options[:1] != [action]:
+                fail(f'{label}: routing policy mismatch: {line}')
+            options = options[1:]
+        if kind in (exact, suffix):
+            if options or not valid_host(outname, value):
+                fail(f'{label}: malformed domain: {line}')
+            if actual['ip_cidr']:
+                fail(f'{label}: IP rules must follow domain rules')
+            actual['domain' if kind == exact else 'domain_suffix'].append(value)
+        elif kind in (ipv4, ipv6):
+            if options != ip_options or (kind == ipv6) != (':' in value):
+                fail(f'{label}: IP family or resolution option mismatch: {line}')
+            actual['ip_cidr'].append(value)
+        else:
+            fail(f'{label}: unsupported rule syntax: {line}')
+    verify_ip_family_order(actual['ip_cidr'], label)
+    for key, values in actual.items():
+        expected = portable.get(key, ())
+        if len(values) != len(expected) or set(values) != set(expected):
+            fail(f'{label}: {key} count or values differ from sing-box')
+
+
+def verify_portable_rule(built, rule):
+    name = built['name']
+    counts = {'domain': 'exact_count', 'domain_suffix': 'suffix_count', 'ip_cidr': 'ip_cidr_count'}
+    if not isinstance(rule, dict) or rule.keys() - counts.keys():
+        fail(f'{name}: unexpected sing-box fields for ordinary routing')
+    total = 0
+    for key, count_field in counts.items():
+        values = rule.get(key, [])
+        if not isinstance(values, list) or not all(isinstance(v, str) and v for v in values):
+            fail(f'{name}: invalid sing-box {key} list')
+        if len(values) != len(set(values)) or len(values) != built.get(count_field, 0):
+            fail(f'{name}: duplicate or miscounted sing-box {key} entries')
+        total += len(values)
+    if total != built['total']:
+        fail(f'{name}: sing-box total differs from the build manifest')
+    verify_ip_family_order(rule.get('ip_cidr', ()), f'sing-box JSON {name}.json')
+
+
+def verify_subscription(built, portable, blockers, binary_cache, compilers):
+    name = built['name']
+    safe = safe_name(name)
+    verify_portable_rule(built, portable)
+    exact = set(portable.get('domain', ()))
+    suffix = set(portable.get('domain_suffix', ()))
+    cidrs = portable.get('ip_cidr', [])
+    if name in {'China-Native', 'China', 'Tencent'} and {'in.th', 'th'} & suffix:
+        fail(f'{name} captures independent .in.th registrants')
+    for kind, values in (('exact', exact), ('suffix', suffix)):
+        for domain in values:
+            if excluded_route(blockers.values(), kind, domain):
+                fail(f'Blocked {kind} reappeared in {name}: {domain}')
+
+    def verify_binary(client, path, key, digest):
+        compiler = 'sing-box' if client == 'sing-box' else 'mihomo'
+        proof = binary_cache.get(f'{key}:{client}')
+        if not path.is_file() or not path.stat().st_size:
+            fail(f'missing or empty artifact: {client}/{path.name}')
+        if not binary_matches(path, proof, digest, compilers[compiler]):
+            fail(f'input, compiler or binary mismatch: {client}/{path.name}')
+        if client == 'Stash' and path.read_bytes() != (ROOT / 'Mihomo' / path.name).read_bytes():
+            fail(f'Stash MRS mismatch: {path.name}')
+
+    mrs = digest_rules(exact, suffix, MIHOMO_VERSION)
+    ip_mrs = digest_ip_mrs(sort_cidrs_ipv4_first(cidrs)) if cidrs else None
+    for client, ext in CLIENTS.items():
+        path = ROOT / client / (safe + ext)
+        if client in {'Mihomo', 'Stash'}:
+            verify_binary(client, path, name, mrs)
+            ip_path = path.with_name(safe + '-IP.mrs')
+            if ip_mrs:
+                verify_binary(client, ip_path, name + '-IP', ip_mrs)
+            elif ip_path.exists():
+                fail(f'unexpected orphan IP MRS: {client}/{ip_path.name}')
+        elif client == 'sing-box':
+            extra = {'ip_cidr': cidrs} if cidrs else {}
+            verify_binary(client, path, name, digest_rules(exact, suffix, SING_BOX_VERSION, extra))
+        else:
+            verify_text_artifact(client, path, built, portable)
 
 
 def main():
@@ -223,108 +339,8 @@ def main():
         fail('Domain snapshot does not match the build manifest')
     verify_output_merges(platform_rows, expected, payload, blockers, business_domains, domains)
     verify_client_inventory(build)
-    for outname in sorted(wanted_names | {BUSINESS_ALLOW, 'DNS Intl', 'DoT', *ROUTES}):
-        safe=safe_name(outname)
-        built=expected.get(outname)
-        if not built: fail(f'missing build manifest entry: {outname}')
-        source_obj=json.loads((ROOT/'sing-box'/(safe+'.json')).read_text('utf-8'))
-        if source_obj.get('version')!=2 or not source_obj.get('rules'): fail(f'invalid sing-box JSON: {safe}.json')
-        portable=source_obj['rules'][0]
-        want_exact=set(portable.get('domain',[]));want_suffix=set(portable.get('domain_suffix',[]))
-        want_ip=set(portable.get('ip_cidr',[]))
-        if outname in {'China-Native', 'China', 'Tencent'} and {'in.th', 'th'} & want_suffix:
-            fail(f'{outname} captures independent .in.th registrants')
-        for kind, values in (('exact', want_exact), ('suffix', want_suffix)):
-            for domain in values:
-                if excluded_route(blockers.values(), kind, domain):
-                    fail(f'Blocked {kind} reappeared in {outname}: {domain}')
-        for client,ext in CLIENTS.items():
-            path=ROOT/client/(safe+ext)
-            if not path.is_file() or path.stat().st_size==0: fail(f'missing or empty artifact: {path.relative_to(ROOT)}')
-            if client in {'Mihomo','Stash'}:
-                compiler_sha = build['compiler_sha256']['mihomo']
-                proof = binary_cache.get(f'{outname}:{client}')
-                if not binary_matches(path, proof, digest_rules(want_exact, want_suffix, MIHOMO_VERSION), compiler_sha):
-                    fail(f'MRS input, compiler or output mismatch: {client}/{path.name}')
-                if client=='Stash' and path.read_bytes()!=(ROOT/'Mihomo'/(safe+'.mrs')).read_bytes():
-                    fail(f'Stash MRS mismatch: {path.name}')
-                ip_path=ROOT/client/(safe+'-IP.mrs')
-                ip_proof=binary_cache.get(f'{outname}-IP:{client}',{})
-                if want_ip:
-                    if not ip_path.is_file() or not ip_path.stat().st_size: fail(f'missing IP MRS: {client}/{ip_path.name}')
-                    expected_input = digest_ip_mrs(sort_cidrs_ipv4_first(want_ip))
-                    if not binary_matches(ip_path, ip_proof, expected_input, compiler_sha):
-                        fail(f'IP MRS input, compiler or output mismatch: {client}/{ip_path.name}')
-                    if client=='Stash' and ip_path.read_bytes()!=(ROOT/'Mihomo'/(safe+'-IP.mrs')).read_bytes(): fail(f'Stash IP MRS mismatch: {ip_path.name}')
-                elif ip_path.exists(): fail(f'unexpected orphan IP MRS: {client}/{ip_path.name}')
-                continue
-            if client=='sing-box':
-                rule=portable
-                verify_ip_family_order(list(rule.get('ip_cidr', []) or []), f'sing-box JSON {safe}.json')
-                for key in ('domain', 'domain_suffix', 'ip_cidr'):
-                    values = rule.get(key, []) or []
-                    if len(values) != len(set(values)):
-                        fail(f'sing-box JSON duplicate {key} entry: {safe}.json')
-                if len(set(rule.get('domain',[])))!=built['exact_count'] or len(set(rule.get('domain_suffix',[])))!=built['suffix_count']:
-                    fail(f'sing-box JSON domain count mismatch: {safe}.json')
-                if len(set(rule.get('ip_cidr',[])))!=built.get('ip_cidr_count',0): fail(f'sing-box JSON IP count mismatch: {safe}.json')
-                srs=ROOT/client/(safe+'.srs')
-                if not srs.is_file() or not srs.stat().st_size: fail(f'missing sing-box SRS for {outname}')
-                proof=binary_cache.get(f'{outname}:sing-box',{})
-                extra = {'ip_cidr': portable['ip_cidr']} if want_ip else {}
-                expected_input = digest_rules(want_exact, want_suffix, SING_BOX_VERSION, extra)
-                if not binary_matches(srs, proof, expected_input, build['compiler_sha256']['sing-box']):
-                    fail(f'SRS input, compiler or output mismatch: {safe}.srs')
-                continue
-            raw_lines=lines(path)
-            if client=='Egern':
-                import yaml
-                obj=yaml.safe_load(path.read_text('utf-8')) or {}
-                got_exact=set(obj.get('domain_set',[]));got_suffix=set(obj.get('domain_suffix_set',[]));got_ip=set(obj.get('ip_cidr_set',[]))
-                actual_count=len(got_exact)+len(got_suffix)+len(obj.get('domain_keyword_set',[]))+len(obj.get('domain_regex_set',[]))+len(got_ip)
-            else:
-                got_exact={x.split(',')[1] for x in raw_lines if x.startswith(('DOMAIN,','host,'))}
-                got_suffix={x.split(',')[1] for x in raw_lines if x.startswith(('DOMAIN-SUFFIX,','host-suffix,'))}
-                got_ip={x.split(',')[1] for x in raw_lines if x.startswith(('IP-CIDR,','IP-CIDR6,','ip-cidr,','ip6-cidr,'))}
-                actual_count=len(raw_lines)
-            if (got_exact,got_suffix,got_ip)!=(want_exact,want_suffix,want_ip): fail(f'{client}/{path.name}: domain/IP semantic set mismatch')
-            if actual_count!=built['total']: fail(f'{client}/{path.name}: rule count {actual_count} != {built["total"]}')
-            domain_kinds=('DOMAIN,','DOMAIN-SUFFIX,','host,','host-suffix,')
-            ip_kinds=('IP-CIDR,','IP-CIDR6,','ip-cidr,','ip6-cidr,')
-            verify_ip_family_order([
-                line.split(',', 2)[1] for line in raw_lines if line.startswith(ip_kinds)
-            ], f'{client} {path.name}')
-            positions=[i for i,line in enumerate(raw_lines) if line.startswith(ip_kinds)]
-            if outname in {'China', 'China-Native'} and any('no-resolve' in raw_lines[i] for i in positions):
-                fail(f'{client}/{path.name}: national IP rules must allow resolution')
-            domain_positions=[i for i,line in enumerate(raw_lines) if line.startswith(domain_kinds)]
-            if positions and domain_positions and min(positions)<max(domain_positions): fail(f'{client}/{path.name}: IP rules must follow domain rules')
-            if client in {'Surge','Shadowrocket','Loon'}:
-                for line in raw_lines:
-                    kind,value,*options=line.split(',')
-                    if kind in {'DOMAIN','DOMAIN-SUFFIX'}:
-                        if not valid_host(outname, value): fail(f'{client}/{path.name}: malformed domain')
-                    elif kind in {'IP-CIDR','IP-CIDR6'}:
-                        network=ipaddress.ip_network(value,strict=True)
-                        if (kind=='IP-CIDR') != (network.version==4): fail(f'{client}/{path.name}: IP family mismatch')
-                    else: fail(f'{client}/{path.name}: unsupported rule syntax: {line}')
-            elif client=='Quantumult-X':
-                for line in raw_lines:
-                    parts=line.split(',')
-                    if parts[0] in {'host','host-suffix'}:
-                        if len(parts)!=3 or parts[2] not in {'direct','proxy'} or not valid_host(outname, parts[1]): fail(f'QX malformed domain rule: {line}')
-                    elif parts[0] in {'ip-cidr','ip6-cidr'}:
-                        if len(parts)<3 or parts[2] not in {'direct','proxy'}: fail(f'QX malformed IP rule: {line}')
-                        network=ipaddress.ip_network(parts[1],strict=True)
-                        if (parts[0]=='ip-cidr') != (network.version==4): fail(f'QX IP family mismatch: {line}')
-                    else: fail(f'QX unsupported rule syntax: {line}')
-                want_policy='direct' if built['routing']=='direct' else 'proxy'
-                policies=built.get('qx_domain_policies',{}) | built.get('qx_ip_policies',{})
-                if any(line.split(',')[2]!=policies.get(line.split(',')[1],want_policy) for line in raw_lines): fail(f'QX routing policy mismatch: {path.name}')
-            elif client=='Egern':
-                for value in got_ip:
-                    if ipaddress.ip_network(value,strict=True).with_prefixlen!=value: fail(f'Egern noncanonical IP: {value}')
-                verify_ip_family_order(list(obj.get('ip_cidr_set', []) or []), f'Egern {safe}.yaml')
+    for name in sorted(wanted_names | {BUSINESS_ALLOW, 'DNS Intl', 'DoT', *ROUTES}):
+        verify_subscription(expected[name], payload(name), blockers, binary_cache, build['compiler_sha256'])
     # Every non-conflicting supplied domain must appear in the domestic aggregate.
     conflicts=json.loads((ROOT/'region-conflicts.json').read_text('utf-8'))['conflicts']
     held={r['domain'] for r in conflicts}
@@ -356,6 +372,8 @@ def main():
     print(json.dumps({'generated_rulesets':len(build['rules']),'client_directories':len(CLIENTS),'text_artifacts_verified':True,
                       'sing_box_json_verified':True,'China_Native_source_domains_present':len(domains-held-foreign-blocked), 'blocked_source_domains_excluded':len(blocked),
                       'icons_verified':len(icon['icons']),'date':build['built_at_utc']},ensure_ascii=False))
+
+
 def verify_geo(build):
     from geo import inspect_geoip, inspect_mmdb
     folder=ROOT/'Geo'
@@ -384,7 +402,6 @@ def verify_geo(build):
 
 
 def verify_apns(build):
-    import yaml
     from apns import load as load_apns
     source=load_apns()
     exact=set(source['DOMAIN']);suffix=set(source['DOMAIN-SUFFIX']);keywords=set(source['DOMAIN-KEYWORD'])
@@ -431,13 +448,12 @@ def verify_apns(build):
             if not (folder/'APNs.srs').is_file() or not (folder/'APNs.srs').stat().st_size: fail('sing-box APNs SRS missing')
             continue
         if client=='Egern':
-            obj=yaml.safe_load(path.read_text('utf-8')) or {}
             wanted_obj={key:sorted(values) for key,values in (
                 ('domain_set',exact),('domain_suffix_set',suffix),('domain_keyword_set',keywords)) if values}
             if cidrs:
                 wanted_obj['ip_cidr_set'] = sorted(cidrs)
-            if obj!=wanted_obj: fail('Egern APNs combined YAML mismatch')
-            verify_ip_family_order(list(obj.get('ip_cidr_set', []) or []), 'Egern APNs.yaml')
+            verify_egern(path, wanted_obj)
+            verify_ip_family_order(wanted_obj.get('ip_cidr_set', ()), 'Egern APNs.yaml')
             continue
         actual=lines(path)
         if client=='Quantumult-X':
@@ -521,7 +537,7 @@ def verify_blocking(build, binary_cache, name):
         if client=='Egern':
             baseline_obj=yaml.safe_load(baseline)
             baseline_obj.update({k+'_set':v for k,v in extra.items()})
-            if yaml.safe_load(path.read_text('utf-8'))!=baseline_obj:fail(name+' Egern semantic mismatch')
+            verify_egern(path, baseline_obj)
         elif lines(path)!=[line.strip() for line in (baseline+''.join(v+'\n' for v in extra)).splitlines() if line.strip()]:
             fail(name+' text semantic mismatch: '+client)
     example=(ROOT/'Quantumult-X'/'订阅示例.conf').read_text('utf-8')
