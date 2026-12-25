@@ -1,7 +1,7 @@
 # Mihomo Profile
 # Author: elianokk
 # Repo: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
+# Updated: 2026/12/25
 # 如客户端能接管 DNS 设置，请关闭接管 DNS 设置
 proxy-providers:
   订阅:
@@ -18,7 +18,7 @@ proxy-providers:
 
 mode: rule
 log-level: info                   # 显示命中规则和出口，分享日志前请隐去域名与 IP
-ipv6: false                       # 关闭内核 IPv6。系统网卡仍可能经隧道外的 IPv6 路由联网，建议关闭网卡 IPv6 通道
+ipv6: false                       # 关闭内核 IPv6。系统网卡仍可能经隧道外的 IPv6 路由联网
 mixed-port: 7890                  # 仅供本机 HTTP / SOCKS 使用
 bind-address: 127.0.0.1
 allow-lan: false
@@ -157,8 +157,8 @@ anchors:
 
     exclude-filter: *nodeNoise
 
-  # 规则按订阅的周期更新，直连下载避免首次启动依赖空的兜底策略
-  download:  &download  { type: http, interval: *daily, proxy: DIRECT }
+  # 规则按订阅的周期更新，首次下载前请在「兜底策略」中选好可用节点
+  download:  &download  { type: http, interval: *daily, proxy: 兜底策略 }
   domain:    &domain    { <<: *download, behavior: domain, format: mrs }
   ip:        &ip        { <<: *download, behavior: ipcidr, format: mrs }
   classical: &classical { <<: *download, behavior: classical, format: yaml }
@@ -307,11 +307,6 @@ rules:
   - RULE-SET,pcdn,pcdn
   - RULE-SET,Privacy,Privacy
   - RULE-SET,Ads,Ads
-  - DOMAIN,data.bilibili.com,Ads
-  - DOMAIN,dataflow.biliapi.com,Ads
-  # 仅 JoyBuy 西班牙站裸域优先于 China，子域保持原有分流
-  - DOMAIN,joybuy.es,国际电商
-  - DOMAIN,joybuy.es,REJECT
   - RULE-SET,China,DIRECT
 
   # 先匹配具体服务，再匹配品牌。每个业务规则集连续出现两次
@@ -361,7 +356,7 @@ rules:
 
 # 规则来源
 
-# 规则集经直连下载，首次未加载成功的名单不会参与分流
+# 规则集经「兜底策略」下载，首次未加载成功的名单不会参与分流
 rule-providers:
   LAN:               { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LAN.mrs }
   LAN-IP:            { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LAN-IP.mrs }
