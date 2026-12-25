@@ -152,4 +152,4 @@ Loyalsoldier `202612250103` 中有 599 个分组在本仓库没有同名订阅�
 
 渣打银行的[中国大陆站](https://www.sc.com/cn/)和[香港站](https://www.sc.com/hk/)都用 `www.sc.com`。域名规则无法区分这两个路径，因此 `Banks` 不收录整个 `sc.com`。`doubleclick.net` 下的不同主机分别用于广告和业务放行，不能用整段后缀替代。
 
-V2Fly `b5a7d40b2d85` · 全国网段 `59a496cc9dcc` · 最近一次[生命周期检查](../.ruleset/lifecycle-report.json) 2026-12-25
+V2Fly `917468fbb21e` · 全国网段 `59a496cc9dcc` · 最近一次[生命周期检查](../.ruleset/lifecycle-report.json) 2026-12-25

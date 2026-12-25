@@ -1,8 +1,8 @@
 {
   "primary": {
     "repository": "v2fly/domain-list-community",
-    "commit": "b5a7d40b2d852bd5021a053bd6149c6c6a0db18c",
-    "archive_sha256": "45a0183354140b74f21aaa91f052d22e396199e8911bf47d2647cb2f07b78021",
+    "commit": "917468fbb21e051cbb6402a8a8fd6ae9a65ebf04",
+    "archive_sha256": "470f98c72eda58c7427c11cf02a6f7ab0ca6aaa6570172c9054e22f0c04941ed",
     "role": "classification-and-discovery",
     "lineage_group": "v2fly_family",
     "traceable": true
@@ -10,7 +10,7 @@
   "discovery_sources": {
     "v2fly": {
       "mode": "fresh",
-      "commit": "b5a7d40b2d852bd5021a053bd6149c6c6a0db18c",
+      "commit": "917468fbb21e051cbb6402a8a8fd6ae9a65ebf04",
       "changed": true
     },
     "agh": {
@@ -555,7 +555,7 @@
     "classification": "rebuilt",
     "manual_review_decisions": 135,
     "event": "push",
-    "run_id": "51734821019",
+    "run_id": "51742946233",
     "run_attempt": "1",
     "new_category_tags": [],
     "dnsmasq": {
@@ -570,44 +570,11 @@
     "sukka": {
       "repository": "SukkaW/Surge",
       "commit": "3bc445468a464fa053597723f87e7747972a81dd",
-      "previous_commit": "6a37ea1f7d1d811d64b80344f5f65b47c1efb5d8",
-      "changed": true,
+      "previous_commit": "3bc445468a464fa053597723f87e7747972a81dd",
+      "changed": false,
       "role": "discovery-and-conflict-signal",
       "traceable": true,
-      "lineage_group": "sukka_editorial",
-      "changed_files": [
-        {
-          "path": "Build/build-public.ts",
-          "status": "modified",
-          "changes": 4
-        },
-        {
-          "path": "Source/domainset/cdn.conf",
-          "status": "modified",
-          "changes": 1
-        },
-        {
-          "path": "Source/non_ip/ai.conf",
-          "status": "modified",
-          "changes": 1
-        },
-        {
-          "path": "package.json",
-          "status": "modified",
-          "changes": 14
-        },
-        {
-          "path": "packages/split-tunnel/test/ruleset.test.ts",
-          "status": "modified",
-          "changes": 2
-        },
-        {
-          "path": "pnpm-lock.yaml",
-          "status": "modified",
-          "changes": 244
-        }
-      ],
-      "compare_url": "https://github.com/SukkaW/Surge/compare/6a37ea1f7d1d811d64b80344f5f65b47c1efb5d8...3bc445468a464fa053597723f87e7747972a81dd"
+      "lineage_group": "sukka_editorial"
     },
     "metacube": {
       "repository": "MetaCubeX/meta-rules-dat",
@@ -617,8 +584,8 @@
       "independent_confirmation": false,
       "traceable": true,
       "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
-      "previous_commit": "661ebff55677c4bb771bd7fa71ebd225c1e7e711",
-      "changed": true,
+      "previous_commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+      "changed": false,
       "mode": "fresh",
       "common_named_files": 1438,
       "only_in_v2fly_count": 0,

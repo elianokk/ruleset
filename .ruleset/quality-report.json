@@ -3,26 +3,26 @@
   "clients": 8,
   "brands": 65,
   "products": 148,
-  "v2fly": "b5a7d40b2d852bd5021a053bd6149c6c6a0db18c",
+  "v2fly": "917468fbb21e051cbb6402a8a8fd6ae9a65ebf04",
   "loyalsoldier": "202612250103",
   "provenance": {
-    "github_run_id": "51734821019",
+    "github_run_id": "51742946233",
     "github_run_attempt": "1",
     "source_sha256": "91f4d4a931984a736bbad88034ebff78ad8ff6e8cde83a4e69a494c67bdc32de",
-    "v2fly_commit": "b5a7d40b2d852bd5021a053bd6149c6c6a0db18c",
+    "v2fly_commit": "917468fbb21e051cbb6402a8a8fd6ae9a65ebf04",
     "loyalsoldier_tag": "202612250103",
     "geosite_sha256": "900a15a65b2ad76ca394c39cae624cfe7d53e9fb81e2f5d7b7259d61fd565a2a",
     "build_inventory_sha256": "d3b0809742c2995ad22cc074526e3745181432dd748ed47020272274a71e6be1",
     "client_artifacts_sha256": "131a1151f82905024975365e7765eef2ef49a518832efd86ed335c0e4fe9e98d",
-    "build_base_sha": "c017bd3642ab7d1427e0290c18510c26124e672d",
+    "build_base_sha": "417833ae37c3ecadee462557a73347da223f025d",
     "compiler_sha256": {
       "mihomo": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
       "sing-box": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886"
     }
   },
   "risk_gate": {
-    "baseline_commit": "0f0b95e4009fd7ae8e3a7e2aa860d821c7850cce",
-    "previous": 269,
+    "baseline_commit": "959acf11c191ddb4e47b3a7b9e411cf32a291d02",
+    "previous": 268,
     "current": 268,
     "new": [],
     "status": "passed"
