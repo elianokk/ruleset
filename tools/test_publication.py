@@ -17,6 +17,52 @@ from routing_quality import verified_use
 from service_policy import check_migrations, check_route_categories, retire_services
 
 
+class PushArtifactTests(unittest.TestCase):
+    def setUp(self):
+        import apns
+        import verify
+
+        root = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.enterContext(patch.object(verify, 'ROOT', root))
+        self.enterContext(patch.object(verify, 'STATE', root / '.ruleset'))
+        source = root / 'apns.txt'
+        source.write_text('DOMAIN,push.example\nDOMAIN-KEYWORD,notify\nIP-CIDR,192.0.2.1/32,no-resolve\n')
+        self.enterContext(patch.object(apns, 'SOURCE', source))
+        self.manifest = {'rules': apns.render(root, None, None, skip_compile=True)}
+        for client in ('Mihomo', 'Stash', 'sing-box'):
+            for name in self.manifest['rules'][0]['client_artifacts'][client]:
+                if name.endswith(('.srs', '.mrs')):
+                    path = root / client / name
+                    path.parent.mkdir(exist_ok=True)
+                    path.write_bytes(b'compiled')
+        self.source = root / 'sing-box/APNs.json'
+        self.report = root / '.ruleset/apns-report.json'
+
+    def test_only_one_combined_push_rule_can_be_published(self):
+        import verify
+
+        verify.verify_apns(self.manifest)
+        source = json.loads(self.source.read_bytes())
+        rule, = source['rules']
+        for rules in [[], [rule, {'domain': ['extra.example']}], [rule | {'port': [80]}],
+                      [rule | {'domain': ['push.example'] * 2}], [rule | {'domain_keyword': []}]]:
+            self.source.write_text(json.dumps(source | {'rules': rules}))
+            with self.subTest(rules=rules), self.assertRaisesRegex(RuntimeError, 'APNs JSON'):
+                verify.verify_apns(self.manifest)
+
+    def test_push_report_cannot_hide_counts_or_mrs_limitations(self):
+        import verify
+
+        report = json.loads(self.report.read_bytes())
+        self.report.write_text(json.dumps(report | {'source_rules': 0}))
+        with self.assertRaisesRegex(RuntimeError, 'source count'):
+            verify.verify_apns(self.manifest)
+        report['formats']['Stash']['unrepresented'] = []
+        self.report.write_text(json.dumps(report))
+        with self.assertRaisesRegex(RuntimeError, 'Stash.*keyword'):
+            verify.verify_apns(self.manifest)
+
+
 class PublicationTests(unittest.TestCase):
     def test_inventory_verifies_final_text_headers_and_rule_metadata(self):
         import build
@@ -63,6 +109,111 @@ class PublicationTests(unittest.TestCase):
                                     client_artifacts_sha256=digest)
                     with self.subTest(name=name), self.assertRaisesRegex(RuntimeError, 'Surge/Sample.list'):
                         verify.verify_client_inventory(manifest)
+
+    def test_inventory_does_not_accept_orphans_or_missing_artifacts(self):
+        import build
+        import verify
+
+        root = Path(self.enterContext(tempfile.TemporaryDirectory())).resolve()
+        for client in build.CLIENTS:
+            (root / client).mkdir()
+        rows = [{'name': 'Sample', 'client_artifacts': {'Surge': ['Sample.list']}}]
+        manifest = dict(rules=rows, inventory_sha256=build.inventory_fingerprint(rows))
+        with patch.object(build, 'ROOT', root), patch.object(verify, 'ROOT', root):
+            with self.assertRaisesRegex(BuildError, 'missing.*Surge/Sample.list'):
+                verify.verify_client_inventory(manifest)
+            (root / 'Surge/Old.list').write_bytes(b'DOMAIN,old.example\n')
+            with self.assertRaisesRegex(RuntimeError, 'orphan.*Old.list'):
+                verify.verify_client_inventory(manifest)
+
+    def test_compiler_proofs_cannot_hide_missing_conflicting_or_obsolete_files(self):
+        import build
+        import hashlib
+        import verify
+
+        root = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.enterContext(patch.object(verify, 'ROOT', root))
+        built = dict(name='Sample', exact_count=1, total=1, routing='direct')
+        portable = {'domain': ['api.example']}
+        proofs = {}
+        compiler = {'mihomo': 'a' * 64}
+        digest = build.digest_rules(['api.example'], [], build.MIHOMO_VERSION)
+
+        def expect_failure(reason):
+            with self.assertRaisesRegex(RuntimeError, reason):
+                verify.verify_subscription(built, portable, {}, proofs, compiler)
+
+        expect_failure('missing or empty.*Mihomo')
+        for client in ('Mihomo', 'Stash'):
+            path = root / client / 'Sample.mrs'
+            path.parent.mkdir()
+            path.write_bytes(client.encode())
+            expect_failure('binary mismatch: ' + client)
+            proofs['Sample:' + client] = dict(input=digest, compiler_sha256=compiler['mihomo'],
+                                               output_sha256=hashlib.sha256(client.encode()).hexdigest())
+        expect_failure('Stash MRS mismatch')
+        (root / 'Mihomo/Sample-IP.mrs').write_bytes(b'obsolete ranges')
+        expect_failure('orphan IP MRS')
+
+    def test_regional_and_blocker_boundaries_precede_binary_checks(self):
+        import verify
+        from pcdn import Rules
+
+        blocked = {'Ads': Rules('DOMAIN-SUFFIX,ads.example')}
+        for suffix, reason in [('in.th', 'independent'), ('ads.example', 'Blocked suffix')]:
+            built = dict(name='China', suffix_count=1, total=1)
+            with self.subTest(suffix=suffix), self.assertRaisesRegex(RuntimeError, reason):
+                verify.verify_subscription(built, {'domain_suffix': [suffix]}, blocked, {}, {})
+
+    def test_geo_uses_the_locked_release_and_checks_the_actual_bytes(self):
+        import verify
+        import hashlib
+
+        root = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.enterContext(patch.object(verify, 'ROOT', root))
+        geo = root / 'Geo'
+        geo.mkdir()
+        resources = {}
+        commit = 'a' * 40
+        for name in ('Country.mmdb', 'GeoIP.dat', 'GeoSite.dat', 'ASN.mmdb'):
+            (geo / name).write_bytes(name.encode())
+            resources[name] = {'sha256': hashlib.sha256(name.encode()).hexdigest()}
+        for name, file in [('Country.mmdb', 'Country-without-asn.mmdb'), ('GeoIP.dat', 'geoip.dat')]:
+            resources[name].update(source='Loyalsoldier/geoip', repository_commit=commit,
+                                   upstream_sha256=resources[name]['sha256'],
+                                   source_url=f'https://raw.githubusercontent.com/Loyalsoldier/geoip/{commit}/{file}')
+        resources['ASN.mmdb']['source'] = 'DB-IP Lite ASN'
+        for name, change, revision, message in [
+            ('GeoSite.dat', {'sha256': '0' * 64}, commit, 'checksum mismatch'),
+            ('GeoIP.dat', {}, 'main', 'invalid locked'),
+            ('GeoIP.dat', {'repository_commit': 'b' * 40}, commit, 'locked Loyalsoldier'),
+            ('Country.mmdb', {'source_url': 'https://other.example'}, commit, 'source URL'),
+            ('GeoIP.dat', {'upstream_sha256': '0' * 64}, commit, 'upstream checksum'),
+            ('ASN.mmdb', {'source': 'unknown'}, commit, 'ASN.mmdb source'),
+        ]:
+            with self.subTest(change=change, name=name), patch.dict(resources[name], change):
+                (geo / 'manifest.json').write_text(json.dumps({'resources': resources}))
+                with self.assertRaisesRegex(RuntimeError, message):
+                    verify.verify_geo({'china_ip_source': {'commit': revision}})
+
+    def test_ip_inventory_checks_family_counts_and_actual_ranges_including_empty_sets(self):
+        from verify import verify_ip_inventory
+
+        cidrs = ['192.0.2.0/24', '2001:db8::/48']
+        counts = dict(ip_cidr_count=2, ip_cidr4_count=1, ip_cidr6_count=1)
+        rows = {'Platform': counts, 'Empty': {}}
+        expected = {'Platform': set(cidrs)}
+        rules = {'Platform': {'ip_cidr': cidrs}, 'Empty': {}}
+        verify_ip_inventory(rows, expected, rules.__getitem__)
+        for change in [{'ip_cidr_count': 1}, {'ip_cidr4_count': True}, {'ip_cidr6_count': 0}]:
+            with (self.subTest(change=change), patch.dict(counts, change),
+                  self.assertRaisesRegex(RuntimeError, 'Unexpected IP counts: Platform')):
+                verify_ip_inventory(rows, expected, rules.__getitem__)
+        for name, addresses in [('Platform', [cidrs[0], '2001:db8:1::/48']), ('Empty', cidrs),
+                                ('Platform', cidrs + cidrs)]:
+            with (self.subTest(name=name), patch.dict(rules[name], ip_cidr=addresses),
+                  self.assertRaisesRegex(RuntimeError, 'source mismatch: ' + name)):
+                verify_ip_inventory(rows, expected, rules.__getitem__)
 
     def test_ordinary_sing_box_rule_cannot_hide_an_extra_match_or_a_wrong_total(self):
         import verify
@@ -119,7 +270,7 @@ class PublicationTests(unittest.TestCase):
                 path = Path(folder) / 'Sample.list'
                 path.write_text(f'{domain}\n{ip}\n')
                 verify.verify_text_artifact(client, path, built, source)
-                invalid = [(domain + ',extra', ip), (domain, ip + ',extra'), (ip, domain),
+                invalid = [('DOMAIN', ip), (domain, domain), (domain + ',extra', ip), (domain, ip + ',extra'), (ip, domain),
                            (domain, ip.removesuffix(',no-resolve')), (domain, ip.replace('cidr', 'cidr6').replace('CIDR', 'CIDR6'))]
                 if client == 'Quantumult-X':
                     invalid.append((domain.replace('direct', 'proxy'), ip))

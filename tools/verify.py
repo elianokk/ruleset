@@ -63,6 +63,18 @@ def verify_business_order(policies):
                 fail(f'Quantumult X business precedence failed for {host}')
 
 
+def verify_ip_inventory(expected, expected_ips, payload):
+    for name, row in expected.items():
+        cidrs = expected_ips.get(name, set())
+        ipv6 = sum(':' in v for v in cidrs)
+        counts = tuple(row.get(k, 0) for k in ('ip_cidr_count', 'ip_cidr4_count', 'ip_cidr6_count'))
+        if any(type(count) is not int for count in counts) or counts != (len(cidrs), len(cidrs) - ipv6, ipv6):
+            fail('Unexpected IP counts: ' + name)
+        actual = payload(name).get('ip_cidr', [])
+        if not isinstance(actual, list) or len(actual) != len(cidrs) or set(actual) != cidrs:
+            fail('Platform/category IP source mismatch: ' + name)
+
+
 def verify_direct(payload, national):
     native, foreign, china = map(payload, ('China-Native', 'Foreign Direct', 'China'))
     for name, rule in [('China-Native', native), ('China', china)]:
@@ -101,7 +113,7 @@ def verify_output_merges(rows, expected, payload, blockers, business_domains, ma
         built = expected[name]
         if built.get('merged_from') != list(sources) or built['categories'] != [category]:
             fail(f'{name}: incorrect sources or category')
-        exact, suffix, actions = set(), set(), {}
+        exact, suffix, addresses, actions = set(), set(), set(), {}
         for source in sources:
             item = inputs[source]
             action = 'direct' if source in {'Tencent Hunyuan', 'Baidu Wenxin'} else 'proxy'
@@ -116,9 +128,12 @@ def verify_output_merges(rows, expected, payload, blockers, business_domains, ma
                     values.add(host)
                     actions[host] = action
             for cidr in item.get('ip_cidr', ()):
+                addresses.add(cidr)
                 actions[cidr] = action
         rule = payload(name)
-        if set(rule.get('ip_cidr', ())) - set(payload(category).get('ip_cidr', ())):
+        if set(rule.get('ip_cidr', ())) != addresses:
+            fail(f'{name}: output differs from the IP source union')
+        if addresses - set(payload(category).get('ip_cidr', ())):
             fail(f'{name}: {category} is missing IP ranges')
         ex, su = compact(exact, suffix)
         if (ex, su) != (sorted(rule.get('domain', [])), sorted(rule.get('domain_suffix', []))):
@@ -316,14 +331,7 @@ def main():
     expected_ips['LAN'] = set(parse_lan()[2])
     expected_ips.update({name: set(cidrs) for name, cidrs in DNS_IPS.items()})
     expected_ips['APNs'] = set(platform_networks['APNs'])
-    for name, row in expected.items():
-        cidrs = expected_ips.get(name, set())
-        ipv6 = sum(':' in v for v in cidrs)
-        counts = tuple(row.get(k, 0) for k in ('ip_cidr_count', 'ip_cidr4_count', 'ip_cidr6_count'))
-        if counts != (len(cidrs), len(cidrs) - ipv6, ipv6):
-            fail('Unexpected IP counts: ' + name)
-        if cidrs and set(payload(name).get('ip_cidr', [])) != cidrs:
-            fail('Platform/category IP source mismatch: ' + name)
+    verify_ip_inventory(expected, expected_ips, payload)
     business_domains, business_metadata = load_business_allow()
     business_report=build.get('business_allow',{})
     if business_report.get('source_sha256') != business_metadata['source_sha256']: fail('Business exception snapshot mismatch')
@@ -441,17 +449,17 @@ def verify_apns(build):
         if not path.is_file() or not path.stat().st_size: fail(f'missing APNs artifact: {client}/{path.name}')
         if client=='sing-box':
             obj=json.loads((folder/'APNs.json').read_text('utf-8'))
-            rule=obj.get('rules',[{}])[0]
-            if obj.get('version')!=2 or (set(rule.get('domain',[])),set(rule.get('domain_suffix',[])),set(rule.get('domain_keyword',[])),set(rule.get('ip_cidr',[])))!=(exact,suffix,keywords,set(cidrs)):
+            expected_rule = {key: sorted(values) for key, values in (
+                ('domain', exact), ('domain_suffix', suffix)) if values}
+            expected_rule.update(domain_keyword=sorted(keywords), ip_cidr=cidrs)
+            if obj != {'version': 2, 'rules': [expected_rule]}:
                 fail('sing-box APNs JSON does not preserve the combined set')
-            verify_ip_family_order(list(rule.get('ip_cidr', []) or []), 'sing-box APNs.json')
             if not (folder/'APNs.srs').is_file() or not (folder/'APNs.srs').stat().st_size: fail('sing-box APNs SRS missing')
             continue
         if client=='Egern':
             wanted_obj={key:sorted(values) for key,values in (
                 ('domain_set',exact),('domain_suffix_set',suffix),('domain_keyword_set',keywords)) if values}
-            if cidrs:
-                wanted_obj['ip_cidr_set'] = sorted(cidrs)
+            wanted_obj['ip_cidr_set'] = sorted(cidrs)
             verify_egern(path, wanted_obj)
             verify_ip_family_order(wanted_obj.get('ip_cidr_set', ()), 'Egern APNs.yaml')
             continue
@@ -540,16 +548,28 @@ def verify_blocking(build, binary_cache, name):
             verify_egern(path, baseline_obj)
         elif lines(path)!=[line.strip() for line in (baseline+''.join(v+'\n' for v in extra)).splitlines() if line.strip()]:
             fail(name+' text semantic mismatch: '+client)
-    example=(ROOT/'Quantumult-X'/'订阅示例.conf').read_text('utf-8')
-    if name == 'Ads':
-        optional = [line for line in example.splitlines() if '/Business%20Allow.list' in line]
-        if len(optional) != 1 or not optional[0].startswith('# ') or 'force-policy=' in optional[0]:
+    example = ROOT / 'Quantumult-X' / '订阅示例.conf'
+    verify_qx_example(example.read_text('utf-8').splitlines(), name)
+
+
+def verify_qx_example(example, name):
+    from quality_report import qx_subscriptions
+
+    entries = list(qx_subscriptions(example))
+    previous = -1
+    for route in ('Business Allow', name, 'Foreign Direct', 'China'):
+        matches = [(i, row) for i, row in enumerate(entries) if row[0] == route]
+        if len(matches) != 1:
+            fail(f'QX requires exactly one {route} subscription in the example')
+        position, (_, optional, enabled, actions) = matches[0]
+        if route == 'Business Allow' and (not optional or actions):
             fail('QX Business Allow must be optional and preserve per-domain routing')
-        if not any('/Ads.list,' in line and 'force-policy=reject' in line and not line.startswith('#')
-                   for line in example.splitlines()):
+        if route == 'Ads' and (not enabled or actions != ['reject']):
             fail('QX Ads must be enabled with reject in the example')
-    if not example.index('/Business%20Allow.list') < example.index('/'+name+'.list') < example.index('/Foreign%20Direct.list') < example.index('/China.list'):
-        fail('QX must place optional Business Allow before blocking and CN exceptions before broad routes')
+        if position <= previous:
+            fail('QX must place optional Business Allow before blocking and CN exceptions before broad routes')
+        previous = position
+
 
 if __name__=='__main__':
     try: main()

@@ -148,6 +148,60 @@ class PublicationPolicyTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, 'duplicate'):
                 verify.verify_business_order({'business.test': 'direct'})
 
+    def test_quantumult_rejects_wrong_business_and_ad_actions(self):
+        import verify
+
+        folder = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.enterContext(patch.object(verify, 'ROOT', folder))
+        qx = folder / 'Quantumult-X'
+        qx.mkdir()
+        for action, allow, reason in [('direct', 'direct', 'Ads rule'), ('reject', 'proxy', 'business route')]:
+            (qx / 'Ads.list').write_text('host,ads.example,' + action)
+            (qx / 'Business Allow.list').write_text('host-suffix,shop.example,' + allow)
+            with self.subTest(action=action), self.assertRaisesRegex(RuntimeError, reason):
+                verify.verify_business_order({'shop.example': 'direct'})
+
+    def test_subscription_example_requires_an_active_ads_rule_and_the_reviewed_order(self):
+        from verify import verify_qx_example
+
+        allow = '# https://example/Business%20Allow.list, tag=Business Allow'
+        ads = 'https://example/Ads.list, tag=Ads, force-policy=reject'
+        foreign = 'https://example/Foreign%20Direct.list, tag=Foreign Direct'
+        china = 'https://example/China.list, tag=China'
+        verify_qx_example([allow, ads, foreign, china], 'Ads')
+        for lines, reason in [
+            ([allow[2:], ads, foreign, china], 'optional'),
+            ([allow + ', force-policy=direct', ads, foreign, china], 'optional'),
+            ([allow, '  # ' + ads, foreign, china], 'enabled'),
+            ([allow, '; ' + ads, foreign, china], 'exactly one Ads'),
+            ([allow, '// ' + ads, foreign, china], 'exactly one Ads'),
+            ([allow, ads + ', enabled=false', foreign, china], 'enabled'),
+            ([allow, ads.replace('Ads.list', 'Ads.txt'), foreign, china], 'Invalid Quantumult X subscription'),
+            ([ads, allow, foreign, china], 'before'),
+            ([allow, ads + '-drop', foreign, china], 'enabled'),
+            ([allow, ads, ads.replace('Ads.list', '%41ds.list'), foreign, china], 'exactly one Ads'),
+            ([allow, ads, ads, foreign, china], 'exactly one Ads'),
+            ([allow, ads, china, foreign], 'before'),
+            ([allow, ads, china], 'exactly one Foreign'),
+        ]:
+            with self.subTest(lines=lines), self.assertRaisesRegex(RuntimeError, reason):
+                verify_qx_example(lines, 'Ads')
+
+    def test_enabling_optional_business_rules_selects_the_reviewed_route_before_ads(self):
+        from quality_report import qx_subscriptions, matches
+
+        example = (ROOT / 'Quantumult-X/订阅示例.conf').read_text('utf-8')
+        enabled = [line.removeprefix('# ') if '/Business%20Allow.list,' in line else line
+                   for line in example.splitlines()]
+        order = [name for name, _, active, _ in qx_subscriptions(enabled) if active]
+        self.assertLess(order.index('Business Allow'), order.index('Ads'))
+        scopes = {name: set() for name in order}
+        scopes['Business Allow'] = {('suffix', 'shop.example')}
+        scopes['Ads'] = {('suffix', 'ads.example')}
+        scopes['China'] = {('suffix', 'example')}
+        self.assertEqual(matches(scopes, order, 'api.shop.example')[0], 'Business Allow')
+        self.assertEqual(matches(scopes, order, 'api.ads.example')[0], 'Ads')
+
     def test_nested_business_route_must_win_before_its_parent(self):
         import verify
         policies = {'example.com': 'direct', 'login.example.com': 'proxy'}

@@ -297,19 +297,33 @@ def check_blocked_children(scopes, order):
             raise BuildError(f'{host} must match {first} before {product}, keep {detail} and {parent}: {hits}')
 
 
+def qx_subscriptions(lines):
+    """Read the generated example, including opt-in subscriptions and explicit switches."""
+    for line in lines:
+        url, *options = (part.strip() for part in line.split(','))
+        optional = url.startswith('# ')
+        url = url.removeprefix('# ').strip()
+        if not url.startswith('https://'):
+            continue
+        filename = unquote(url.rsplit('/', 1)[-1])
+        if not filename.endswith('.list'):
+            raise BuildError(f'Invalid Quantumult X subscription: {filename}')
+        fields = [tuple(part.strip() for part in opt.split('=', 1)) for opt in options if '=' in opt]
+        switches = [value.lower() for key, value in fields if key.lower() == 'enabled']
+        enabled = not optional and switches in ([], ['true'])
+        actions = [value for key, value in fields if key.lower() == 'force-policy']
+        yield filename.removesuffix('.list'), optional, enabled, actions
+
+
 def example_order(text):
     result = []
-    for line in text.splitlines():
-        if not line.strip().startswith('https://'):
+    for name, _, enabled, actions in qx_subscriptions(text.splitlines()):
+        if not enabled:
             continue
-        url, *options = (part.strip() for part in line.split(','))
-        filename = unquote(url.rsplit('/', 1)[-1])
-        name = filename.removesuffix('.list')
-        if name in result or not filename.endswith('.list'):
-            raise BuildError(f'Invalid Quantumult X subscription: {filename}')
+        if name in result:
+            raise BuildError(f'Invalid Quantumult X subscription: {name}.list')
         expected = 'proxy' if name in MAIN else 'reject' if name in NAMES else 'direct'
-        actions = [opt for opt in options if opt.startswith('force-policy=')]
-        if actions != ['force-policy=' + expected]:
+        if actions != [expected]:
             raise BuildError(f'Quantumult X example: {name} must use {expected}, found {actions}')
         result.append(name)
     required = {*MAIN, 'Foreign Direct', 'China', 'DNS CN', 'APNs', 'Ads', 'pcdn', 'Privacy', 'HTTPDNS', 'Hijacking'}

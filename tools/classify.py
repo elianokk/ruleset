@@ -7,9 +7,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from resolver import Source
 from regional import add_mainland, brand_source_ids
 from build import (check_output_names, compact, safe_name, snapshot_domains, under_domain_roots,
-                   valid_host, write_if_changed, write_json)
+                   write_if_changed, write_json)
 from review import load as load_review, apply_domains
-from classification_guard import find_unexplained_shrink, read_canonical_snapshot
+from classification_guard import (approved_host_facts, catalog_brand_names, empty_reason,
+                                  official_hosts, read_canonical_snapshot, reviewed_suffixes,
+                                  verify_classification_scope)
 import brand_review
 import service_map as sm
 from additions import (EXTRA, GAME_TAGS, NATIVE_NAMES, MERGE_NATIVE, FOREIGN_CN,
@@ -31,18 +33,7 @@ FUNCTIONAL_CATEGORIES = {item['name']: item['sources'] for item in business_cata
 BRANDS = business_catalog['brands']
 BRAND_PRODUCTS = business_catalog['products']
 BRAND_PRODUCT_TAGS = {tag for item in BRAND_PRODUCTS for tag in item.get('tags', [])}
-BRAND_NAMES_BY_TAG = {item['source_tag']: item['name'] for item in BRANDS}
-if len(set(BRAND_NAMES_BY_TAG.values())) != len(BRANDS):
-    raise RuntimeError('business catalog has duplicate brand names')
-if len(BRAND_NAMES_BY_TAG) != len(BRANDS):
-    raise RuntimeError('business catalog has duplicate brand source tags')
-for tag in BRAND_NAMES_BY_TAG:
-    if tag not in s.direct:
-        raise RuntimeError(f'brand source tag is missing from the pinned snapshot: {tag}')
-for product in BRAND_PRODUCTS:
-    missing = sorted(set(product.get('tags', [])) - set(s.direct))
-    if missing:
-        raise RuntimeError(f'{product["name"]} references missing source tags: {missing}')
+BRAND_NAMES_BY_TAG = catalog_brand_names(BRANDS, BRAND_PRODUCTS, s.direct.keys())
 
 # Business expansions share one eligibility check. Keep manual direct decisions,
 # regional endpoints and shared hosting outside the new international selectors.
@@ -75,15 +66,7 @@ def brand_ids(brand):
     ids = brand_source_ids(s, brand)
     blocked = {s.rules[i].value for i in ids if set(s.rules[i].attrs) & {'ads', 'telemetry'}}
     if 'reviewed_suffixes' in brand:
-        roots = set(brand['reviewed_suffixes'])
-        if any('.' not in root or not valid_host(brand['name'], root) for root in roots):
-            raise RuntimeError(f"Invalid reviewed suffix for {brand['name']}")
-        if not brand.get('evidence') or any(not u.startswith('https://') for u in brand['evidence']):
-            raise RuntimeError(f"Missing brand evidence: {brand['name']}")
-        registered = {key[3] for key, (group, _) in review_index.items()
-                      if key[0] == brand['name'] and group['decision'] == 'catalog'}
-        if roots != registered:
-            raise RuntimeError(f"Review registry differs from {brand['name']} catalog: {sorted(roots ^ registered)}")
+        roots = reviewed_suffixes(brand, review_index)
         ids = {i for i in ids if s.rules[i].kind == 'domain' and s.rules[i].value in roots}
     # Region is a routing choice, not a reason to lose a known brand domain.
     # A second @cn declaration must not reintroduce the same tagged ad host.
@@ -151,10 +134,7 @@ for item in requested:
     ids = s.select(spec['tags'], spec['domains'], spec['mode'])
     vals, unsupported = facts(ids)
     if not ids and original not in sm.EXCLUDE:
-        for d in spec['domains']:
-            if '/' not in d and d in approved:
-                for host in approved[d]['hosts']:
-                    vals.append(('exact', host, {'source':'audited-official-host','url':approved[d]['evidence_url']}))
+        vals.extend(approved_host_facts(spec['domains'], approved))
     if original in sm.EXCLUDE: vals = []
     output_name = regional_name(spec['name'])
     services[(category, output_name)].extend(vals)
@@ -176,10 +156,7 @@ for cat, entries in EXTRA.items():
             record_coverage(tags, cat, regional_name(name))
         else:
             # Approved hosts can seed the service without covering its upstream tags.
-            for d in roots:
-                if d in approved:
-                    for host in approved[d]['hosts']:
-                        vals.append(('exact', host, {'source':'audited-official-host','url':approved[d]['evidence_url']}))
+            vals.extend(approved_host_facts(roots, approved))
         services[(cat, name)].extend(vals)
         added_status.append({'category':cat,'requested_name':name,'output_name':name,'status':'generated' if vals else ('unsupported-only' if unsupported else 'no source/seed'),'upstream_records':len(ids),'portable_rules':len(vals),'unsupported_records':len(unsupported),'unsupported_preview':unsupported[:50]})
 for tag, name in GAME_TAGS.items():
@@ -261,20 +238,6 @@ for category, source_names in CATEGORY_SOURCES.items():
                              'unsupported_preview': inline_unsupported[:30]})
 
 auto_generated_tags = set()
-
-
-def official_hosts(product, name):
-    for host in product.get('hosts', []):
-        kind, value = host.get('kind'), host.get('value', '').lower().rstrip('.')
-        if kind not in {'exact', 'suffix'} or not valid_host(name, value):
-            raise RuntimeError(f'{name} has an invalid official host selector: {host}')
-        evidence_url = host.get('evidence_url', product.get('evidence_url', ''))
-        if not evidence_url.startswith('https://'):
-            raise RuntimeError(f'{name} has a host selector without HTTPS evidence')
-        source = 'audited-service-host' if name == 'iMessage' else 'audited-official-host'
-        yield kind, value, {'source': source, 'url': evidence_url, 'note': product.get('evidence_note', ''),
-                            'required_allowlist': bool(host.get('allow_when_blocking')),
-                            'preserve_in_brand': bool(host.get('preserve_in_brand'))}
 
 
 # Brand-specific rules use pinned upstream service tags where available. A small
@@ -470,9 +433,7 @@ apple_store_cn_ids = {rid for rid in s.resolve('itunes')
                       and 'cn' in s.rules[rid].attrs}
 for rid in sorted(apple_store_cn_ids):
     (fact,), _ = facts([rid], 'Apple CN')
-    if not s.rules[rid].value.endswith('.cn'):
-        fact = ('exact', s.rules[rid].value, fact[2])
-    fd_services['Apple CN'].append(fact)
+    fd_services['Apple CN'].append(('exact', s.rules[rid].value, fact[2]))
 # The China production gateway is explicitly listed by Apple alongside the global gateway.
 for product in BRAND_PRODUCTS:
     if product['name'] == 'Apple Pay':
@@ -678,7 +639,7 @@ for brand, members in DOMESTIC_BRAND_MEMBERS.items():
         raise RuntimeError(f'{brand} brand bundle has missing reviewed members: {missing}')
     for member in members:
         all_facts[brand].extend(all_facts[member])
-from service_policy import route, check_migrations, retire_services, previous_publication, REVIEWED_DOMESTIC_CLOUD_HOSTS
+from service_policy import route, retire_services, previous_publication, REVIEWED_DOMESTIC_CLOUD_HOSTS
 route(all_facts, category_by_name, requested_status)
 brand_reports = []
 brand_anchors = {}
@@ -763,20 +724,9 @@ for name, vals in sorted(all_facts.items()):
 
 # Never publish a silent shrink.  A source deletion or an overly broad classifier
 # change must be explicitly reviewed before a named ruleset can lose facts.
-changes = find_unexplained_shrink(previous_canonical, current_canonical)
-migrations = json.loads((ROOT/'scope-migrations.json').read_text('utf-8'))
-shrink_report = check_migrations(changes, current_canonical, migrations, previous_v2fly=previous_publication())
-write_json(out / 'classification-shrink-report.json', {
-    'status': 'blocked' if shrink_report else 'passed',
-    'removed_files': len(shrink_report),
-    'removed_facts': sum(item['removed_count'] for item in shrink_report),
-    'items': shrink_report,
-})
-if shrink_report:
-    for entry in shrink_report[:12]:
-        sample = ', '.join(f"{r['kind']}:{r['value']}" for r in entry['removed'][:5])
-        print(f"Blocked {entry['file']} ({entry['removed_count']} removals): {sample}", file=sys.stderr)
-    raise RuntimeError('classification would remove existing canonical facts; see .ruleset/classification-shrink-report.json')
+migrations = json.loads((ROOT / 'scope-migrations.json').read_bytes())
+verify_classification_scope(previous_canonical, current_canonical, migrations, previous_publication(),
+                            out / 'classification-shrink-report.json')
 write_json(out / 'brand-coverage.json', coverage)
 for filename, content in pending_canonical.items():
     write_if_changed(canon / filename, content)
@@ -884,20 +834,7 @@ for manifest_row in manifest:
                  if c.get('source', {}).get('source') in source_tags
                  or c.get('source', {}).get('label') in source_tags]
     selector_record_hits = sum(row.get('upstream_records', 0) for row in matching_status)
-    has_hold = any(s.startswith('excluded/held:') for s in statuses)
-    has_candidate_records = source_records > 0 or selector_record_hits > 0
-    if has_hold and has_candidate_records:
-        reason_code = 'held-with-candidates'
-    elif has_hold:
-        reason_code = 'held-no-source-seed'
-    elif any(s == 'unsupported-only' for s in statuses):
-        reason_code = 'unsupported-only'
-    elif has_candidate_records:
-        reason_code = 'source-present-unresolved'
-    elif any(s == 'no source/seed' for s in statuses):
-        reason_code = 'no-source-seed'
-    else:
-        reason_code = 'unexplained-empty'
+    reason_code = empty_reason(statuses, source_records + selector_record_hits)
     source_selectors = []
     for row in matching_status:
         spec = sm.MAP.get(row.get('requested_name', ''))

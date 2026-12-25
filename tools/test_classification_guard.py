@@ -60,9 +60,72 @@ class ClassificationGuardTests(unittest.TestCase):
         self.assertIn('google-deepmind:2', result.stderr)
         self.assertIn('unknown type', result.stderr)
 
+    def test_catalog_distinguishes_duplicate_tags_from_duplicate_brand_names(self):
+        from classification_guard import catalog_brand_names
+
+        brands = [dict(name='One', source_tag='one'), dict(name='Two', source_tag='two')]
+        tags = {'one', 'two'}
+        self.assertEqual(catalog_brand_names(brands, [], tags), {'one': 'One', 'two': 'Two'})
+        for change, reason in [({'name': 'One'}, 'duplicate brand names'),
+                               ({'source_tag': 'one'}, 'duplicate brand source tags'),
+                               ({'source_tag': 'gone'}, 'missing.*gone')]:
+            with self.subTest(change=change), self.assertRaisesRegex(RuntimeError, reason):
+                catalog_brand_names([brands[0], brands[1] | change], [], tags)
+        with self.assertRaisesRegex(RuntimeError, 'Mail.*missing.*gone'):
+            catalog_brand_names(brands, [dict(name='Mail', tags=['gone'])], tags)
+
+    def test_official_selectors_require_a_host_and_a_usable_evidence_url(self):
+        from classification_guard import official_hosts
+
+        product = {'evidence_url': 'https://docs.example/network'}
+        host = dict(kind='exact', value='Push.Example.', preserve_in_brand=True)
+        for change, reason in [({'kind': 'keyword'}, 'invalid official host'),
+                               ({'value': None}, 'invalid official host'),
+                               ({'value': '*.example'}, 'invalid official host'),
+                               ({'evidence_url': 'https://'}, 'HTTPS evidence'),
+                               ({'evidence_url': 'https://docs.example:bad'}, 'HTTPS evidence')]:
+            with self.subTest(change=change), self.assertRaisesRegex(RuntimeError, reason):
+                list(official_hosts(product | {'hosts': [host | change]}, 'iMessage'))
+        for field in ('allow_when_blocking', 'preserve_in_brand'):
+            with self.subTest(field=field), self.assertRaisesRegex(RuntimeError, field):
+                list(official_hosts(product | {'hosts': [host | {field: 'false'}]}, 'iMessage'))
+        result, = official_hosts(product | {'hosts': [host]}, 'iMessage')
+        self.assertEqual(result[:2], ('exact', 'push.example'))
+        self.assertEqual(result[2]['source'], 'audited-service-host')
+        self.assertEqual(result[2]['url'], product['evidence_url'])
+        self.assertTrue(result[2]['preserve_in_brand'])
+
+    def test_reviewed_suffixes_must_match_the_catalog_decision(self):
+        from classification_guard import reviewed_suffixes
+
+        brand = dict(name='Shop', reviewed_suffixes=['shop.example'], evidence=['https://shop.example'])
+        registry = {('Shop', 'shop', 'domain', 'shop.example', ()): ({'decision': 'catalog'}, [])}
+        self.assertEqual(reviewed_suffixes(brand, registry), {'shop.example'})
+        exact_only = {('Shop', 'shop', 'full', 'shop.example', ()): ({'decision': 'catalog'}, [])}
+        with self.assertRaisesRegex(RuntimeError, 'registry differs'):
+            reviewed_suffixes(brand, exact_only)
+        for change, reason in [({'reviewed_suffixes': ['com']}, 'Invalid reviewed suffix'),
+                               ({'reviewed_suffixes': ['other.example']}, 'registry differs'),
+                               ({'evidence': ['https:///missing']}, 'Missing brand evidence')]:
+            with self.subTest(change=change), self.assertRaisesRegex(RuntimeError, reason):
+                reviewed_suffixes(brand | change, registry)
+
+    def test_seed_fallback_is_limited_to_reviewed_exact_hosts(self):
+        from classification_guard import approved_host_facts
+
+        entry = dict(hosts=['app.example'], scope='exact_host_only', evidence_url='https://docs.example')
+        roots = ['unknown.example', 'example', 'example/path']
+        self.assertEqual(list(approved_host_facts(roots, {'example': entry, 'example/path': entry})), [
+            ('exact', 'app.example', {'source': 'audited-official-host', 'url': 'https://docs.example'})])
+        for change in [{'scope': 'suffix'}, {'hosts': []}, {'hosts': ['*.example']},
+                       {'hosts': 'app.example'}, {'evidence_url': 'https://'}]:
+            with self.subTest(change=change), self.assertRaisesRegex(RuntimeError, 'example'):
+                list(approved_host_facts(roots, {'example': entry | change}))
+
     def test_invalid_baseline_cannot_disappear_before_shrink_checks(self):
         from build import BuildError
         with TemporaryDirectory() as folder:
+            self.assertEqual(read_canonical_snapshot(Path(folder, 'first-run')), {})
             path = Path(folder, 'Google AI.canonical.txt')
             for bad in ('DOMAIN-SUFIX,api.example', 'DOMAIN-SUFFIX,', 'DOMAIN,bad host'):
                 path.write_text('DOMAIN,valid.example\n' + bad, encoding='utf8')
@@ -74,6 +137,41 @@ class ClassificationGuardTests(unittest.TestCase):
             parse_canonical_lines(['example.com', '+.example.org', '# comment']),
             {('exact', 'example.com'), ('suffix', 'example.org')},
         )
+
+    def test_unreviewed_shrink_records_the_lost_scope_before_stopping(self):
+        import io
+        from contextlib import redirect_stderr
+        from classification_guard import verify_classification_scope
+
+        old = {'Sample.canonical.txt': {('suffix', 'api.example')}}
+        new = {'Sample.canonical.txt': {('exact', 'api.example')}}
+        with TemporaryDirectory() as folder:
+            report = Path(folder, 'classification-shrink-report.json')
+            errors = io.StringIO()
+            with redirect_stderr(errors), self.assertRaisesRegex(RuntimeError, 'classification would remove'):
+                verify_classification_scope(old, new, {}, None, report)
+            self.assertIn('Sample.canonical.txt (1 removals): suffix:api.example', errors.getvalue())
+            result = json.loads(report.read_bytes())
+            self.assertEqual(result['status'], 'blocked')
+            self.assertEqual(result['removed_facts'], 1)
+            self.assertEqual(result['items'][0]['removed'], [{'kind': 'suffix', 'value': 'api.example'}])
+            verify_classification_scope(new, old, {}, None, report)
+            self.assertEqual(json.loads(report.read_bytes())['status'], 'passed')
+
+    def test_empty_output_distinguishes_held_unsupported_and_unexplained_records(self):
+        from classification_guard import empty_reason
+
+        held = 'excluded/held: missing regional review'
+        for statuses, count, expected in [
+            ([held, 'unsupported-only'], 1, 'held-with-candidates'),
+            ([held], 0, 'held-no-source-seed'),
+            (['unsupported-only'], 1, 'unsupported-only'),
+            (['no source/seed'], 1, 'source-present-unresolved'),
+            (['no source/seed'], 0, 'no-source-seed'),
+            ([], 0, 'unexplained-empty'),
+        ]:
+            with self.subTest(statuses=statuses, count=count):
+                self.assertEqual(empty_reason(statuses, count), expected)
 
     def test_blocks_removed_named_facts_and_empty_file(self):
         previous = {

@@ -104,6 +104,69 @@ class AiMergeTests(unittest.TestCase):
             with self.subTest(exact=exact), self.assertRaisesRegex(BuildError, 'policy map'):
                 render_for_client('Quantumult-X', exact, [], 'mixed', cidrs)
 
+    def test_merge_cannot_silently_override_input_routes(self):
+        for field, value in [('routing', 'reject'), ('qx_domain_policies', {'host.example': 'direct'}),
+                             ('qx_ip_policies', {'192.0.2.2/32': 'direct'})]:
+            with self.subTest(field=field), self.assertRaisesRegex(BuildError, 'unsupported routing'):
+                inputs = [row | {field: value} if name == 'Qwen Intl' else row
+                          for name, row in self.rows.items()]
+                merge_output_rows(inputs)
+
+    def test_ambiguous_and_empty_merge_inputs_stop_the_build(self):
+        with self.assertRaisesRegex(BuildError, 'duplicate input'):
+            merge_output_rows([*self.rows.values(), self.rows['AI Intl']])
+        for source in AI_MERGES['Kling AI']:
+            self.rows[source].update(exact=set(), suffix=set(), ip_cidr=[])
+        with self.assertRaisesRegex(BuildError, 'Kling AI.*empty'):
+            self.merge()
+
+    def test_same_address_cannot_be_both_direct_and_proxied(self):
+        self.rows['Tencent Hunyuan Shared']['ip_cidr'] = self.rows['Tencent Hunyuan']['ip_cidr']
+        with self.assertRaisesRegex(BuildError, 'conflicting routes'):
+            self.merge()
+
+    def test_published_bundle_must_preserve_source_ips_and_policies(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        import verify
+
+        merged = self.merge()
+        payloads = {name: {'domain': sorted(row['exact']), 'domain_suffix': sorted(row['suffix']),
+                           'ip_cidr': sorted(row['ip_cidr'])} for name, row in merged.items()}
+        payloads['Social Intl'] = payloads['Facebook'].copy()
+        payloads['Communication'] = payloads['Facebook'].copy()
+        root = Path(self.enterContext(TemporaryDirectory()))
+        self.enterContext(patch.object(verify, 'ROOT', root))
+        folder = root / 'Quantumult-X'
+        folder.mkdir()
+        for name in OUTPUT_MERGES:
+            row, rule = merged[name], payloads[name]
+            text = render_for_client('Quantumult-X', rule['domain'], rule['domain_suffix'],
+                                     row.get('routing', 'proxy'), rule['ip_cidr'],
+                                     domain_policies=row.get('qx_domain_policies'),
+                                     ip_policies=row.get('qx_ip_policies'))
+            (folder / (name + '.list')).write_bytes(text)
+
+        def check():
+            verify.verify_output_merges(list(self.rows.values()), merged, payloads.__getitem__, {}, set(), set())
+
+        check()
+        for target, field, reason in [('Baidu AI', 'ip_cidr', 'IP source union'),
+                                      ('AI Intl', 'ip_cidr', 'missing IP ranges'),
+                                      ('Social Intl', 'domain', 'scope mismatch'),
+                                      ('Communication', 'domain', 'no longer covers Messenger'),
+                                      ('Facebook', 'domain_suffix', 'filtered source union')]:
+            with (self.subTest(target=target, field=field), patch.dict(payloads[target], {field: []}),
+                  self.assertRaisesRegex(RuntimeError, reason)):
+                check()
+        with patch.dict(merged['Facebook'], merged_from=[]), self.assertRaisesRegex(RuntimeError, 'incorrect sources'):
+            check()
+        path = folder / 'Baidu AI.list'
+        path.write_bytes(path.read_bytes().replace(b',direct', b',proxy'))
+        with self.assertRaisesRegex(RuntimeError, 'policy changed'):
+            check()
+
     def test_missing_source_is_not_silently_ignored(self):
         del self.rows['Kling AI Media']
         with self.assertRaisesRegex(BuildError, 'Kling AI Media'):

@@ -300,10 +300,16 @@ def retired_domains(managed, protected):
 
 
 def check_content_length(data: bytes, length: str | None) -> None:
-    if length is not None:
-        missing = int(length) - len(data)
-        if missing > 0:
-            raise IncompleteRead(data, missing)
+    if length is None:
+        return
+    length = length.strip(' \t')
+    if not length.isascii() or not length.isdecimal():
+        raise HTTPException(f'invalid Content-Length: {length!r}')
+    missing = int(length) - len(data)
+    if missing > 0:
+        raise IncompleteRead(data, missing)
+    if missing < 0:
+        raise HTTPException(f'received {len(data)} bytes, exceeding Content-Length {length}')
 
 
 def fetch_source(url: str) -> tuple[set[str], dict, str]:
@@ -320,7 +326,16 @@ def fetch_source(url: str) -> tuple[set[str], dict, str]:
             if len(raw) > 15_000_000:
                 raise BuildError('source exceeds 15 MB safety limit')
             check_content_length(raw, length)
-            domains, stats = parse_source_text(raw.decode('utf-8-sig'))
+            text = raw.decode('utf-8-sig')
+            domains, stats = parse_source_text(text)
+            # HTTPResponse caps reads at Content-Length. A short header can leave
+            # a syntactically valid prefix in place of a previously known host.
+            if saved and saved[1]['url'] == url and not text.endswith(('\r', '\n')):
+                previous = snapshot.read_text('utf-8-sig')
+                received = text.replace('\r\n', '\n')
+                last = received.rsplit('\n', 1)[-1].strip().lower().rstrip('.')
+                if last in domains - saved[0] and previous.startswith(received):
+                    raise BuildError(f'possible incomplete final domain: {last}')
             if saved and len(domains) < len(saved[0]) * 0.90:
                 raise BuildError('source count dropped more than 10%; keep the last successful snapshot')
             break
@@ -567,7 +582,7 @@ def merge_output_rows(rows: list[dict]) -> list[dict]:
         for source in sources:
             item = by_name[source]
             action = default_policy(item)
-            if action not in {'direct', 'proxy'} or item.get('qx_domain_policies'):
+            if action not in {'direct', 'proxy'} or item.get('qx_domain_policies') or item.get('qx_ip_policies'):
                 raise BuildError(f'{target}: unsupported routing in {source}')
             for key in ('exact', 'suffix', 'ip_cidr'):
                 for value in item.get(key, ()):
@@ -827,6 +842,11 @@ def main() -> int:
     ap.add_argument('--skip-compile', action='store_true', help='tests only; never use in publishing workflow')
     args = ap.parse_args()
     try:
+        mihomo = Path(args.mihomo).resolve() if args.mihomo else None
+        singbox = Path(args.singbox).resolve() if args.singbox else None
+        if not (args.fetch_only or args.skip_compile) and not all(
+                path and path.is_file() for path in (mihomo, singbox)):
+            raise BuildError('publishing build needs valid --mihomo and --sing-box compiler paths')
         if args.offline:
             source_domains, source_stats = read_source_snapshot(args.source_url)
             mode = 'cached'
@@ -886,10 +906,6 @@ def main() -> int:
         pcdn_report = blocking_reports['pcdn']
         hash_state_path = STATE / 'compiler-input-hashes.json'
         hash_state = json.loads(hash_state_path.read_text('utf-8')) if hash_state_path.exists() else {}
-        mihomo = Path(args.mihomo).resolve() if args.mihomo else None
-        singbox = Path(args.singbox).resolve() if args.singbox else None
-        if not args.skip_compile and (mihomo is None or singbox is None or not mihomo.is_file() or not singbox.is_file()):
-            raise BuildError('publishing build needs valid --mihomo and --sing-box compiler paths')
         compiler_sha256 = {'mihomo': binary_sha256(mihomo), 'sing-box': binary_sha256(singbox)}
 
         results, compiled_count = render_subscriptions(rows, blocking_rules, mihomo, singbox, hash_state,
