@@ -14,7 +14,8 @@ def fetch(url, limit=25_000_000):
     headers = {'User-Agent': 'ruleset-source-sync/1.0', 'Accept': 'application/vnd.github+json' if api else '*/*'}
     if api and os.getenv('GH_TOKEN'):
         headers['Authorization'] = 'Bearer ' + os.environ['GH_TOKEN']
-    for attempt in range(3):
+    retries = 2
+    while True:
         try:
             request = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(request, timeout=40) as response:
@@ -27,8 +28,9 @@ def fetch(url, limit=25_000_000):
         except (OSError, HTTPException) as exc:
             if isinstance(exc, urllib.error.HTTPError):
                 exc.close()
-            if attempt == 2:
+            if not retries:
                 raise
+            retries -= 1
 
 
 def parse_metacube_list(text):

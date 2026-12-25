@@ -33,8 +33,6 @@ def parse_ads_extra(text: str, *, source_name: str = 'ads-extra.txt'):
         value = parts[1] if kind == 'DOMAIN-REGEX' else parts[1].lower().rstrip('.')
         if kind in {'DOMAIN', 'DOMAIN-SUFFIX'} and not RULE_DOMAIN_RE.fullmatch(value):
             raise BuildError(f'{source_name}:{number}: invalid domain {value!r}')
-        if kind == 'DOMAIN-KEYWORD' and any(char in value for char in ',\r\n'):
-            raise BuildError(f'{source_name}:{number}: invalid keyword')
         if kind == 'DOMAIN-REGEX':
             try:
                 re.compile(value)
@@ -44,8 +42,6 @@ def parse_ads_extra(text: str, *, source_name: str = 'ads-extra.txt'):
             raise BuildError(f'{source_name}:{number}: invalid wildcard')
         normalized.add((kind, value))
         input_lines += 1
-    if input_lines and not normalized:
-        raise BuildError(f'{source_name}: no valid rules')
     rules = Rules('\n'.join(f'{kind},{value}' for kind, value in sorted(normalized))) if normalized else None
     metadata = {'source': source_name, 'input_lines': input_lines, 'unique_rules': len(normalized),
                 'sha256': hashlib.sha256(text.encode('utf-8')).hexdigest(),

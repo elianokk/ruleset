@@ -38,7 +38,8 @@ def fetch(url: str, *, limit: int) -> bytes:
     if 'api.github.com' in url and os.getenv('GH_TOKEN'):
         headers['Authorization'] = 'Bearer ' + os.environ['GH_TOKEN']
 
-    for attempt in range(HTTP_ATTEMPTS):
+    attempt = 0
+    while True:
         req = urllib.request.Request(url, headers=headers)
         try:
             with urllib.request.urlopen(req, timeout=90) as response:
@@ -46,17 +47,15 @@ def fetch(url: str, *, limit: int) -> bytes:
             if len(data) > limit:
                 raise BuildError(f'IP source exceeds {limit} byte safety limit')
             return data
-        except urllib.error.HTTPError as exc:
-            with exc:
-                if exc.code not in HTTP_RETRYABLE_STATUS or attempt + 1 >= HTTP_ATTEMPTS:
-                    raise
-                delay = _retry_delay(exc, attempt)
         except OSError as exc:
+            if isinstance(exc, urllib.error.HTTPError):
+                exc.close()
+                if exc.code not in HTTP_RETRYABLE_STATUS:
+                    raise
             if attempt + 1 >= HTTP_ATTEMPTS:
                 raise
-            delay = _retry_delay(exc, attempt)
-        time.sleep(delay)
-    raise BuildError(f'unable to fetch IP source: {url}')
+            time.sleep(_retry_delay(exc, attempt))
+            attempt += 1
 
 
 def _retry_delay(error, attempt: int) -> float:

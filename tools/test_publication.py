@@ -290,10 +290,14 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(diff['1.1.1.0/24']['before'][0]['source_cidr'], '1.1.0.0/16')
 
     def test_risk_gate_baseline_stays_stable_after_marker_commit(self):
+        import os
         import subprocess
         import quality_report
 
-        with tempfile.TemporaryDirectory() as folder:
+        with tempfile.TemporaryDirectory() as folder, patch.dict(os.environ):
+            # A caller's GIT_DIR or GIT_WORK_TREE overrides cwd, even for git init.
+            for key in subprocess.check_output(['git', 'rev-parse', '--local-env-vars'], text=True).splitlines():
+                os.environ.pop(key, None)
             root = Path(folder)
             state = root / '.ruleset'
             state.mkdir()
@@ -302,6 +306,7 @@ class PublicationTests(unittest.TestCase):
                 return subprocess.check_output(['git', *args], cwd=root, text=True).strip()
 
             git('init', '-q')
+            self.assertEqual(Path(git('rev-parse', '--show-toplevel')).resolve(), root.resolve())
             git('config', 'user.name', 'Ruleset test')
             git('config', 'user.email', 'ruleset-test@example.invalid')
             marker = state / 'last-full-check.json'

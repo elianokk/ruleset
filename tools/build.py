@@ -318,7 +318,8 @@ def fetch_source(url: str) -> tuple[set[str], dict, str]:
     metadata_path = CACHE / 'cn-additional-source.json'
     saved = read_source_snapshot() if snapshot.exists() else None
     req = urllib.request.Request(url, headers={'User-Agent': 'ruleset-actions/1.0', 'Accept': 'text/plain'})
-    for attempt in range(3):
+    attempt = 0
+    while True:
         try:
             with urllib.request.urlopen(req, timeout=45) as resp:
                 raw = resp.read(15_000_001)
@@ -344,6 +345,7 @@ def fetch_source(url: str) -> tuple[set[str], dict, str]:
                 exc.close()
             if attempt < 2:
                 time.sleep(2 ** attempt)
+                attempt += 1
                 continue
             if not saved or saved[1]['url'] != url:
                 raise BuildError(f'cannot fetch source and no matching snapshot exists: {exc}') from exc
@@ -478,8 +480,11 @@ def compile_srs(singbox: Path, name: str, exact: list[str], suffix: list[str], t
         obj = json.loads(decoded.read_text('utf-8'))
         for key, values in (extra or {}).items():
             found = decompiled_values(obj, key)
-            matches = (canonical_cidr_set(found) == canonical_cidr_set(values)) if key == 'ip_cidr' else found == set(values)
-            if not matches: raise BuildError(f'sing-box SRS {key} round-trip mismatch for {name}')
+            normalize = canonical_cidr_set if key == 'ip_cidr' else set
+            expected, actual = normalize(values), normalize(found)
+            if expected != actual:
+                raise BuildError(f'sing-box SRS {key} round-trip mismatch for {name}: '
+                                 f'missing {sorted(expected - actual)[:3]}, unexpected {sorted(actual - expected)[:3]}')
         got_exact = decompiled_values(obj, 'domain')
         got_suffix = {host.lstrip('.') for host in decompiled_values(obj, 'domain_suffix')}
         # sing-box may compact a redundant exact host or child suffix that is

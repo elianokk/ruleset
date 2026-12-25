@@ -49,8 +49,7 @@ def extract_named_files(archive: bytes, names: Iterable[str]) -> dict[str, bytes
             short = path.parts[-1] if len(path.parts) == 1 else '/'.join(path.parts[1:])
             if short not in wanted:
                 continue
-            stream = tar.extractfile(member)
-            if stream is not None:
+            with tar.extractfile(member) as stream:
                 found[short] = stream.read()
     missing = sorted(wanted - set(found))
     if missing:
