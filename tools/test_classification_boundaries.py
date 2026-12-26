@@ -62,6 +62,7 @@ class ClassifierTests(unittest.TestCase):
         self.enterContext(patch.object(review, 'STATE', self.state))
         self.enterContext(patch.object(brand_review, 'REGISTRY', self.registry / 'brand-reviews.json'))
         self.enterContext(patch.object(build, 'snapshot_domains', return_value=set()))
+        self.enterContext(patch.object(build, 'LIFECYCLE_EXCEPTIONS', {}))
         self.enterContext(patch.multiple(policy, STATE=self.state, NORMAL_SERVICES=[], ENDPOINTS=[], STORAGE=[]))
         self.enterContext(patch.object(service_map, 'MAP', service_map.parse_selectors(['Search|Search|search||'])))
         self.enterContext(patch.multiple(
@@ -87,6 +88,14 @@ class ClassifierTests(unittest.TestCase):
         with patch.object(Path, 'resolve', fixture_path), patch.object(sys, 'path', sys.path.copy()), \
                 redirect_stdout(StringIO()):
             return runpy.run_path(str(script))
+
+    def test_local_suffix_survives_an_upstream_removal_in_the_target_only(self):
+        host = 'reserved.vendor.example'
+        with patch.dict(build.LIFECYCLE_EXCEPTIONS, {host: dict(match='suffix', targets=['Vendor'], reason='manual')}):
+            result = self.classify(brands=[dict(name='Vendor', source_tag='vendor')])
+        self.assertIn(('suffix', host), result['current_canonical']['Vendor.canonical.txt'])
+        self.assertFalse(any(('suffix', host) in rules for name, rules in result['current_canonical'].items()
+                             if name != 'Vendor.canonical.txt'))
 
     def test_invalid_catalog_cannot_replace_previous_outputs(self):
         brand = dict(name='Vendor', source_tag='vendor')

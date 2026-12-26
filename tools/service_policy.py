@@ -455,7 +455,8 @@ def check_endpoint_scope(scope, target, kind, host, *, exact_only):
 
 
 def verify_services(scopes, rows, facts, apple_cn):
-    from build import AI_SOURCES, MERGED_SOURCE_TO_OUTPUT, OUTPUT_NAME
+    from build import AI_SOURCES, MERGED_SOURCE_TO_OUTPUT, OUTPUT_NAME, verify_lifecycle_exceptions
+    verify_lifecycle_exceptions(scopes)
     for row, _, endpoint in storage_facts(STORAGE):
         for target in (*STORAGE_TARGETS, *row['targets']):
             if ('suffix', endpoint) not in scopes[target]:

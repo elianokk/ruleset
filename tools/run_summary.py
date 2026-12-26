@@ -159,6 +159,13 @@ def lifecycle(report):
         f"inconclusive: {outcomes['inconclusive']}; NS only: {outcomes['delegated']}",
         f"- Due: {report['due']}; backlog: {report['backlog']}; temporary: {report['temporary_records']}; "
         f"confirmed dead: {report['dead_records']}; recovered: {report['recovered']}",
+        *(f"- {name}: {sum(group.values())} checked, {group.get('fail', 0)} failed, "
+          f"{group.get('inconclusive', 0)} inconclusive"
+          for name, group in report.get('sample_groups', {}).items()),
+        f"- DNS retries: {report.get('retry_count', 0)}. Observation changes: "
+        f"{sum(report.get('observation_changes', {}).values())}. Manual reviews: {len(report.get('manual_review', {}))}.",
+        f"- Exempt domains: {len(report.get('exempt_domains', []))}. "
+        f"Monitored storage endpoints: {len(report.get('storage_monitored', []))}.",
         f"- IP tracked: {report['tracked_ips']}; IPs are probed only when an explicit service endpoint is registered; "
         'ICMP ping is not used.',
     ]

@@ -6,8 +6,8 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from resolver import Source
 from regional import add_mainland, brand_source_ids
-from build import (check_output_names, compact, safe_name, snapshot_domains, under_domain_roots,
-                   write_if_changed, write_json)
+from build import (check_output_names, compact, preserve_lifecycle_exceptions, safe_name, snapshot_domains,
+                   under_domain_roots, write_if_changed, write_json)
 from review import load as load_review, apply_domains
 from classification_guard import (approved_host_facts, catalog_brand_names, empty_reason,
                                   official_hosts, read_canonical_snapshot, reviewed_suffixes,
@@ -687,6 +687,7 @@ coverage = {'brands': brand_reports, 'brand_review': review_report, 'unreviewed_
 
 from routing_quality import screen
 retire_services(all_facts)
+preserve_lifecycle_exceptions(all_facts, brand_anchors)
 screen(all_facts, previous_canonical, review_decisions, brand_reports)
 
 check_output_names(all_facts)

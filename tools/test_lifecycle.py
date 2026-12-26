@@ -14,6 +14,7 @@ import dns.rcode
 import dns.resolver
 import dns.rrset
 
+import build
 import lifecycle
 
 
@@ -29,6 +30,116 @@ def resolve(domain, rdtype, *, search):
     if domain == 'example.com':
         return dns.rrset.from_text('example.com.', 60, 'IN', 'A', '192.0.2.1')
     raise missing_domain(domain)
+
+
+class LifecyclePolicyTests(unittest.TestCase):
+    def test_exempt_suffix_does_not_protect_siblings_or_children(self):
+        pin = 'cn-hangzhou.aliyuncs.com'
+        others = {'cn-beijing.aliyuncs.com', 'ecs.' + pin, 'aliyuncs.com'}
+        hosts = others | {pin}
+        keys = lifecycle.candidates_for_review(set(), hosts, [], {}, {'domain:' + pin: {}})
+        self.assertEqual(keys, {'domain:' + name for name in others})
+        with tempfile.TemporaryDirectory() as tmp, patch.object(build, 'STATE', Path(tmp)):
+            lifecycle.write_jsonl(Path(tmp) / 'dead.jsonl', {s: {'domain': s} for s in hosts})
+            self.assertEqual(build.retired_domains(set(), set()), others)
+        key = 'domain:' + pin
+        temp = {key: {'observations': [{}, {}]}}
+        lifecycle._apply_outcomes({key: ('fail', [])}, temp, {}, set(), dt.date(2026, 12, 26), suffixes={pin})
+        self.assertEqual(temp, {key: {'observations': [{}, {}]}})
+        scopes = {n: {('suffix', pin)} for n in ('Alibaba', 'Aliyun')}
+        build.verify_lifecycle_exceptions(scopes)
+        for target in scopes:
+            with self.subTest(target=target), self.assertRaisesRegex(ValueError, target):
+                build.verify_lifecycle_exceptions(scopes | {target: {('exact', pin), ('suffix', 'aliyuncs.com')}})
+
+    def test_upstream_removal_cannot_drop_or_widen_hangzhou(self):
+        host = 'cn-hangzhou.aliyuncs.com'
+        facts = {'Alibaba': [('suffix', host, {'source': 'aliyun'})], 'Aliyun': [], 'China': []}
+        anchors = {}
+        build.preserve_lifecycle_exceptions(facts, anchors)
+        build.preserve_lifecycle_exceptions(facts, anchors)
+        self.assertFalse(facts['China'])
+        self.assertEqual(facts['Alibaba'], [('suffix', host, {'source': 'aliyun'})])
+        self.assertEqual([row[:2] for row in facts['Aliyun']], [('suffix', host)])
+        for name in ('Alibaba', 'Aliyun'):
+            self.assertEqual(anchors[name]['suffix'], {host})
+            row = dict(name=name, exact=set(), suffix={'aliyuncs.com', host}, preserve_suffix=anchors[name]['suffix'])
+            self.assertIn(host, build.subscription_domains(row)[1])
+
+    def test_review_is_not_a_one_day_hold_and_recovery_clears_it(self):
+        suffix, exact = 'domain:zone.invalid', 'domain:api.zone.invalid'
+        temp, dead, day = {}, {}, dt.date(2026, 12, 26)
+        failures = {key: ('fail', [{'detail': 'NXDOMAIN'}]) for key in (suffix, exact)}
+        for offset in [*range(10), 12, 15, 18]:
+            lifecycle._apply_outcomes(failures, temp, dead, set(), day + dt.timedelta(days=offset),
+                                      suffixes={'zone.invalid'})
+        self.assertEqual(set(dead), {exact})
+        self.assertEqual(len(temp[suffix]['observations']), 2)
+        self.assertIn('review_since', temp[suffix])
+        later = day + dt.timedelta(days=25)
+        lifecycle._apply_outcomes({suffix: failures[suffix]}, temp, dead, set(), later, suffixes={'zone.invalid'})
+        self.assertEqual(set(dead), {exact})
+        self.assertEqual(temp[suffix]['next_check_at'], (later + dt.timedelta(days=7)).isoformat())
+        lifecycle._apply_outcomes({suffix: ('success', [])}, temp, dead, set(), later + dt.timedelta(days=7))
+        self.assertNotIn('review_since', temp[suffix])
+        self.assertEqual(temp[suffix]['failure_streak'], 0)
+
+    def test_storage_and_repeated_nodata_use_weekly_checks(self):
+        storage = 'domain:ks3-cn-beijing-internal.ksyuncs.com'
+        empty, first = 'domain:a.invalid', 'domain:b.invalid'
+        temp = {empty: {'dns_observation': 'no_address'}}
+        nodata = ('inconclusive', [{'result': 'noanswer'}])
+        outcomes = {storage: ('fail', []), empty: nodata, first: nodata}
+        lifecycle._apply_outcomes(outcomes, temp, {}, set(), dt.date(2026, 12, 26))
+        self.assertNotIn('failure_streak', temp[storage])
+        self.assertEqual(temp[storage]['next_check_at'], '2027-01-02')
+        self.assertEqual(temp[empty]['next_check_at'], '2027-01-02')
+        self.assertEqual(temp[first]['next_check_at'], '2026-12-27')
+
+    def test_retry_is_selective_and_cannot_add_a_failure(self):
+        keys = ['domain:' + x + '.invalid' for x in ['slow', 'recovered', 'empty', 'alias', 'fake']]
+        results = {k: ('inconclusive', [{'detail': d}]) for k, d in zip(keys, [
+            'LifetimeTimeout', 'NoNameservers', 'NOERROR_NODATA', 'ambiguous_nxdomain', 'fake_ip_range'])}
+
+        def again(domain, *, lifetime):
+            self.assertEqual(lifetime, 5.0)
+            return ('success' if domain == 'recovered.invalid' else 'fail'), [{'detail': 'second'}]
+
+        with patch.object(lifecycle, 'probe_domain', side_effect=again) as probe:
+            retries = lifecycle.retry_transient(results)
+        self.assertEqual(probe.call_count, 2)
+        self.assertEqual(set(retries), set(keys[:2]))
+        self.assertEqual(results[keys[0]][0], 'inconclusive')
+        self.assertEqual(results[keys[1]][0], 'success')
+        self.assertEqual(retries[keys[1]]['first'][0]['detail'], 'NoNameservers')
+        self.assertEqual(retries[keys[0]]['retry_result'], 'fail')
+
+    def test_rechecks_are_not_new_failures(self):
+        outcomes = {str(i): ('fail', []) for i in range(147)}
+        records = {k: {'dns_observation': 'absent'} for k in outcomes}
+        groups, changes = lifecycle.sample_groups(outcomes, records)
+        self.assertEqual(groups['recheck']['fail'], 147)
+        self.assertFalse(changes)
+        self.assertFalse(lifecycle.health_warnings(groups['first'] + groups['routine'], True, 0))
+
+    def test_cname_target_and_resolver_error_code_are_retained(self):
+        exc = missing_domain('alias.invalid')
+        name, reply = next(iter(exc.responses().items()))
+        reply.answer.append(dns.rrset.from_text(name, 60, 'IN', 'CNAME', 'target.invalid.'))
+        # Parse wire data to rebuild the DNS message index after appending the RRset.
+        exc = dns.resolver.NXDOMAIN(qnames=[name], responses={name: dns.message.from_wire(reply.to_wire())})
+        other = dns.message.make_response(dns.message.make_query('alias.invalid.', 'A'))
+        other.set_rcode(dns.rcode.SERVFAIL)
+        error = dns.resolver.NoNameservers(request=dns.message.make_query('alias.invalid.', 'A'),
+                                           errors=[('8.8.8.8', False, 53, 'SERVFAIL', other)])
+        with patch('dns.resolver.Resolver.resolve', side_effect=[exc, error]):
+            result, evidence = lifecycle.probe_domain('alias.invalid')
+        self.assertEqual(result, 'inconclusive')
+        self.assertEqual(evidence[0]['negative_name'], 'target.invalid.')
+        self.assertEqual(evidence[0]['aliases'], ['target.invalid.'])
+        self.assertEqual(evidence[0]['rcode'], 'NXDOMAIN')
+        self.assertEqual(evidence[1]['rcode'], 'SERVFAIL')
+        self.assertGreaterEqual(evidence[1]['elapsed_ms'], 0)
 
 
 class LifecycleRunTests(unittest.TestCase):
@@ -51,7 +162,8 @@ class LifecycleRunTests(unittest.TestCase):
         self.enterContext(redirect_stdout(io.StringIO()))
 
     def pending_retirement(self):
-        self.retained.write_bytes(b'["old.invalid"]')
+        # Retained source entries become suffix rules. Exercise automatic retirement with an exact host.
+        lifecycle.load_rows.return_value = [dict(categories=['China'], exact={'old.invalid'}, suffix=set())]
         row = dict(domain='old.invalid', status='temporary', first_failure_at='2026-12-01',
                    failure_streak=10, qualified_at='2026-12-10', last_checked_at='2026-12-16',
                    last_result='fail', observations=[{'date': '2026-12-13'}, {'date': '2026-12-16'}])
@@ -187,12 +299,13 @@ class LifecycleRunTests(unittest.TestCase):
 
     def test_failure_wave_defers_final_retirement_and_reports_the_retry(self):
         self.pending_retirement()
-        hosts = ['old.invalid'] + [f'new{i}.invalid' for i in range(99)]
+        self.enterContext(patch.object(lifecycle, 'MAX_PROBES', 101))
+        hosts = [f'new{i}.invalid' for i in range(100)]
         self.retained.write_text(json.dumps(hosts), encoding='utf8')
         lifecycle.main()
         report = json.loads(self.report.read_bytes())
         self.assertEqual((report['hold_reason'], report['held_retirements']), ('new_failures', 1))
-        self.assertIn('fail: 100/100 in the due sample. Review before retirement.', report['warnings'])
+        self.assertIn('fail: 100/100 among first and routine checks. Review before retirement.', report['warnings'])
         self.assertIn('new_failures: 1 final decisions deferred for another check.', report['warnings'])
         pending = lifecycle.read_jsonl(self.temp)['domain:old.invalid']
         self.assertEqual((len(pending['observations']), pending['next_check_at']), (2, '2026-12-20'))

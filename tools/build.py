@@ -280,6 +280,40 @@ def snapshot_domains():
     return read_source_snapshot()[0]
 
 
+def load_lifecycle_exceptions(path):
+    exceptions = {}
+    for entry in json.loads(path.read_bytes()):
+        host, targets = entry['value'], entry['targets']
+        if (not DOMAIN_RE.fullmatch(host) or host in exceptions or entry['match'] not in ('suffix', 'exact')
+                or not isinstance(targets, list) or not targets or not all(isinstance(t, str) and t for t in targets)
+                or not entry['reason'].strip()):
+            raise BuildError(f'Invalid lifecycle exception for {host}')
+        exceptions[host] = entry
+    return exceptions
+
+
+LIFECYCLE_EXCEPTIONS = load_lifecycle_exceptions(STATE / 'registry' / 'lifecycle-exceptions.json')
+
+
+def preserve_lifecycle_exceptions(facts, anchors):
+    # An upstream removal cannot override a local decision for that target and match type.
+    for host, entry in LIFECYCLE_EXCEPTIONS.items():
+        kind = entry['match']
+        for target in entry['targets']:
+            if target not in facts:
+                raise BuildError(f'Unknown lifecycle exception target: {target}')
+            if not any(k == kind and v == host for k, v, _ in facts[target]):
+                facts[target].append((kind, host, {'source': 'lifecycle-exceptions.json', 'note': entry['reason']}))
+            anchors.setdefault(target, {'exact': set(), 'suffix': set()})[kind].add(host)
+
+
+def verify_lifecycle_exceptions(scopes):
+    for host, entry in LIFECYCLE_EXCEPTIONS.items():
+        for target in entry['targets']:
+            if (entry['match'], host) not in scopes.get(target, set()):
+                raise ValueError(f"{target}: missing protected {entry['match']} {host}")
+
+
 def retired_domains(managed, protected):
     """Keep old observations for audit, but only apply retirements we own."""
     path = STATE / 'dead.jsonl'
@@ -296,7 +330,8 @@ def retired_domains(managed, protected):
             if not host:
                 raise BuildError(f'{path}:{n}: missing retired domain')
             retired.add(host)
-    return retired - managed - protected
+    from service_policy import MAINLAND_OSS_SUFFIXES
+    return retired.difference(managed, protected, LIFECYCLE_EXCEPTIONS, MAINLAND_OSS_SUFFIXES)
 
 
 def check_content_length(data: bytes, length: str | None) -> None:

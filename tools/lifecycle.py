@@ -9,10 +9,15 @@ import json
 import os
 import socket
 import sys
+import time
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import dns.exception
+import dns.rcode
+import dns.rdatatype
 import dns.resolver
-from build import CACHE, DIRECT_CATEGORIES, STATE, load_rows, snapshot_domains, write_if_changed
+from build import (CACHE, DIRECT_CATEGORIES, LIFECYCLE_EXCEPTIONS, STATE, load_rows,
+                   snapshot_domains, write_if_changed)
+from service_policy import MAINLAND_OSS_SUFFIXES
 
 TEMP = STATE / 'temporary.jsonl'
 DEAD = STATE / 'dead.jsonl'
@@ -24,6 +29,10 @@ OBSERVATION_DAYS = (3, 6, 9)
 FAILURE_DAYS = 10
 ACTIVE_RECHECK_DAYS = 30
 DEAD_RECHECK_DAYS = 90
+REVIEW_DAYS = 7
+RETRY_LIMIT = 128
+RETRY_WORKERS = 12
+RETRY_LIFETIME = 5.0
 
 
 def today():
@@ -156,6 +165,7 @@ def candidates_for_review(managed, retained, direct_rows, ips, dead):
             domains.update(row['exact'], row['suffix'])
     candidates = set(dead) | {f'ip:{ip}' for ip in ips} | {f'domain:{host}' for host in domains}
     candidates.difference_update(f'domain:{host}' for host in managed)
+    candidates.difference_update(f'domain:{host}' for host in LIFECYCLE_EXCEPTIONS)
     return candidates
 
 
@@ -213,29 +223,70 @@ def held_retirements(outcomes, rows):
     return set(final) - {k for _, k in ready[:99]}, 'large_batch'
 
 
-def query(domain, server, rdtype):
+def _response_details(reply):
+    if reply is None:
+        return {}
+    data = {'rcode': dns.rcode.to_text(reply.rcode())}
+    if reply.answer:
+        data['answer_types'] = [dns.rdatatype.to_text(rr.rdtype) for rr in reply.answer]
+        aliases = [str(item.target) for rr in reply.answer
+                   if rr.rdtype in (dns.rdatatype.CNAME, dns.rdatatype.DNAME) for item in rr]
+        if aliases:
+            data['aliases'] = aliases
+    if reply.rcode() == dns.rcode.NXDOMAIN:
+        data['negative_name'] = str(reply.canonical_name())
+    errors = reply.extended_errors()
+    if errors:
+        data['ede_codes'] = [int(err.code) for err in errors]
+    return data
+
+
+def query(domain, server, rdtype, *, lifetime=2.5, metadata=None):
     resolver = dns.resolver.Resolver(configure=False)
     resolver.nameservers = [server]
     resolver.timeout = 1.8
-    resolver.lifetime = 2.5
+    resolver.lifetime = lifetime
+    info = metadata if metadata is not None else {}
+    started = time.monotonic()
     try:
         answer = resolver.resolve(domain, rdtype, search=False)
+        info.update(_response_details(getattr(answer, 'response', None)))
         if any(ipaddress.ip_address(a.address) in FAKE_IP_RANGE for a in answer if hasattr(a, 'address')):
             return 'inconclusive', 'fake_ip_range'
         return 'active', ','.join(map(str, answer))[:160]
     except dns.resolver.NXDOMAIN as exc:
-        # An alias can exist even when its target returns NXDOMAIN.
         try:
             responses = exc.responses()
         except KeyError:
             responses = {}
-        if not responses or any(reply.answer for reply in responses.values()):
+        if not responses:
+            info['ambiguity'] = 'missing_response'
+            return 'inconclusive', 'ambiguous_nxdomain'
+        info.update(_response_details(next(iter(responses.values()))))
+        if any(reply.answer or reply.rcode() != dns.rcode.NXDOMAIN for reply in responses.values()):
+            info['ambiguity'] = 'answer_present' if any(r.answer for r in responses.values()) else 'rcode_mismatch'
             return 'inconclusive', 'ambiguous_nxdomain'
         return 'nxdomain', 'NXDOMAIN'
-    except dns.resolver.NoAnswer:
+    except dns.resolver.NoAnswer as exc:
+        info.update(_response_details(exc.kwargs.get('response')))
         return 'noanswer', 'NOERROR_NODATA'
     except (dns.exception.DNSException, OSError) as exc:
+        # Keep protocol diagnostics, never the full exception text or raw DNS packets.
+        errors = []
+        for _, tcp, _, error, reply in getattr(exc, 'kwargs', {}).get('errors', ()):
+            detail = _response_details(reply)
+            if isinstance(error, BaseException):
+                detail['error'] = type(error).__name__
+            elif not detail and error in ('SERVFAIL', 'REFUSED', 'FORMERR', 'NOTIMP'):
+                detail['rcode'] = error
+            errors.append({'transport': 'tcp' if tcp else 'udp', **detail})
+        if errors:
+            info['errors'] = errors
+            if 'rcode' in errors[-1]:
+                info['rcode'] = errors[-1]['rcode']
         return 'inconclusive', type(exc).__name__
+    finally:
+        info['elapsed_ms'] = round((time.monotonic() - started) * 1000)
 
 
 def resolver_health(server):
@@ -245,14 +296,15 @@ def resolver_health(server):
             'positive': positive, 'negative': negative}
 
 
-def probe_domain(domain):
+def probe_domain(domain, *, lifetime=2.5):
     observations = []
     delegated = False
     servers = dict.fromkeys(RESOLVERS)
     for server in servers:
         for rdtype in ('A', 'AAAA', 'CNAME', 'NS'):
-            state, detail = query(domain, server, rdtype)
-            observations.append({'resolver': server, 'type': rdtype, 'result': state, 'detail': detail})
+            info = {'resolver': server, 'type': rdtype}
+            state, detail = query(domain, server, rdtype, lifetime=lifetime, metadata=info)
+            observations.append(dict(info, result=state, detail=detail))
             if state == 'active':
                 if rdtype != 'NS':
                     return 'success', observations
@@ -292,6 +344,8 @@ def probe_ip(value, *, registry=None):
 
 
 def fail_record(domain, rec, day, detail, hold=False):
+    if rec.get('kind', 'domain') == 'domain' and domain in LIFECYCLE_EXCEPTIONS:
+        return rec, False
     # Count at most one due check per Asia/Singapore natural day.
     last = rec.get('last_checked_at')
     if (last and dt.date.fromisoformat(last) >= day) or due_date(rec, day) > day:
@@ -337,7 +391,7 @@ def health_warnings(counts, healthy, backlog):
     checked = sum(counts.values())
     for key in ('fail', 'inconclusive'):
         if checked >= 100 and counts[key] * 3 >= checked:
-            warnings.append(f'{key}: {counts[key]}/{checked} in the due sample. Review before retirement.')
+            warnings.append(f'{key}: {counts[key]}/{checked} among first and routine checks. Review before retirement.')
     if backlog:
         warnings.append(f'{backlog} pending observations.')
     return warnings
@@ -351,16 +405,17 @@ def _due_checks(candidates, records, tracked, day):
     ))
 
 
-def _probe_due(selected, ips):
+def _probe_due(selected, ips, *, retry=False):
     outcomes = {}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as pool:
+    workers = min(WORKERS, RETRY_WORKERS) if retry else WORKERS
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
         pending = {}
         for key in selected:
             kind, value = key.split(':', 1)
             if kind == 'ip':
                 future = pool.submit(probe_ip, value, registry=ips)
             else:
-                future = pool.submit(probe_domain, value)
+                future = pool.submit(probe_domain, value, lifetime=RETRY_LIFETIME if retry else 2.5)
             pending[future] = key
         for future in concurrent.futures.as_completed(pending):
             key = pending[future]
@@ -369,6 +424,48 @@ def _probe_due(selected, ips):
             except Exception as exc:
                 outcomes[key] = 'inconclusive', [{'error': str(exc)[:120]}]
     return outcomes
+
+
+def _transient(evidence):
+    details = {e.get('detail') for e in evidence}
+    if details.intersection({'fake_ip_range', 'ambiguous_nxdomain'}):
+        return False
+    return bool(details.intersection({'Timeout', 'TimeoutError', 'LifetimeTimeout', 'NoNameservers',
+                                      'ConnectionError', 'OSError', 'NXDOMAIN'}))
+
+
+def retry_transient(outcomes):
+    # A second, smaller worker pool runs only after all initial queries finish.
+    keys = sorted(k for k, (state, evidence) in outcomes.items()
+                  if k.startswith('domain:') and state == 'inconclusive' and _transient(evidence)
+                  and k[7:] not in MAINLAND_OSS_SUFFIXES)
+    trials = _probe_due(keys[:RETRY_LIMIT], {}, retry=True) if keys else {}
+    retries = {}
+    for key, (state, evidence) in trials.items():
+        retries[key] = {'first': outcomes[key][1], 'retry_result': state, 'retry': evidence}
+        # A retry can resolve uncertainty but cannot turn it into a day of failure.
+        if state in ('success', 'delegated'):
+            outcomes[key] = state, evidence
+    return retries
+
+
+def sample_groups(outcomes, records):
+    groups = {name: Counter() for name in ('first', 'routine', 'recheck')}
+    changed = Counter()
+    for key, (state, evidence) in outcomes.items():
+        row = records.get(key, {})
+        previous = row.get('dns_observation')
+        if previous in ('absent', 'uncertain', 'no_address') or row.get('last_result') == 'fail':
+            group = 'recheck'
+        elif previous or row.get('last_checked_at'):
+            group = 'routine'
+        else:
+            group = 'first'
+        groups[group][state] += 1
+        current = observation(state, evidence)
+        if previous and previous != current:
+            changed[f'{previous}->{current}'] += 1
+    return groups, changed
 
 
 def _network_inventory():
@@ -384,7 +481,8 @@ def _network_inventory():
 
 
 def _record_success(rec, day, result, evidence):
-    for field in ('last_error', 'qualified_at', 'retirement_held_at', 'last_inconclusive', 'marked_dead_at'):
+    for field in ('last_error', 'qualified_at', 'retirement_held_at', 'last_inconclusive', 'marked_dead_at',
+                  'review_since', 'monitor_evidence'):
         rec.pop(field, None)
     rec.update(status='delegated' if result == 'delegated' else 'active', last_result=result,
                last_checked_at=day.isoformat(), last_evidence=evidence, failure_streak=0,
@@ -392,16 +490,23 @@ def _record_success(rec, day, result, evidence):
                next_check_at=(day + dt.timedelta(days=ACTIVE_RECHECK_DAYS)).isoformat())
 
 
-def _apply_outcomes(outcomes, temp, dead, held, day):
+def _apply_outcomes(outcomes, temp, dead, held, day, *, suffixes=(), retries=None):
     counts = Counter(success=0, fail=0, inconclusive=0, delegated=0)
     details = Counter()
     newly_dead = recovered = 0
     for key, (result, evidence) in sorted(outcomes.items()):
         kind, value = key.split(':', 1)
+        if kind == 'domain' and value in LIFECYCLE_EXCEPTIONS:
+            continue
         counts[result] += 1
         was_dead = key in dead
         current = dead if was_dead else temp
         rec = current.setdefault(key, {'kind': kind, 'value': value, 'domain': value, 'created_at': day.isoformat()})
+        previous = rec.get('dns_observation')
+        if retries and key in retries:
+            rec['last_retry'] = dict(retries[key], date=day.isoformat())
+        else:
+            rec.pop('last_retry', None)
         rec['dns_observation'] = observation(result, evidence)
         details[rec['dns_observation']] += 1
         if result in ('success', 'delegated'):
@@ -409,17 +514,29 @@ def _apply_outcomes(outcomes, temp, dead, held, day):
             if was_dead:
                 temp[key] = dead.pop(key)
                 recovered += 1
+        elif kind == 'domain' and value in MAINLAND_OSS_SUFFIXES:
+            # Public answers cannot establish retirement of an internal or bucket endpoint.
+            rec.update(last_attempt_at=day.isoformat(), monitor_evidence=evidence,
+                       next_check_at=(day + dt.timedelta(days=REVIEW_DAYS)).isoformat())
         elif result == 'fail' and was_dead:
             rec.update(status='dead', last_checked_at=day.isoformat(), last_evidence=evidence,
                        next_check_at=(day + dt.timedelta(days=DEAD_RECHECK_DAYS)).isoformat())
         elif result == 'fail':
-            _, confirmed = fail_record(value, rec, day, evidence, hold=key in held)
+            final_check = len(rec.get('observations', [])) == len(OBSERVATION_DAYS) - 1
+            review = 'review_since' in rec or (kind == 'domain' and value in suffixes and final_check)
+            _, confirmed = fail_record(value, rec, day, evidence, hold=review or key in held)
+            if review:
+                rec.pop('retirement_held_at', None)
+                rec.setdefault('review_since', day.isoformat())
+                rec['next_check_at'] = (day + dt.timedelta(days=REVIEW_DAYS)).isoformat()
             if confirmed:
                 dead[key] = temp.pop(key)
                 newly_dead += 1
         else:
+            repeat_empty = previous == rec['dns_observation'] == 'no_address'
+            days = REVIEW_DAYS if repeat_empty or 'review_since' in rec else 1
             rec.update(last_attempt_at=day.isoformat(), last_inconclusive=evidence,
-                       next_check_at=(day + dt.timedelta(days=1)).isoformat())
+                       next_check_at=(day + dt.timedelta(days=days)).isoformat())
     return counts, details, newly_dead, recovered
 
 
@@ -432,7 +549,10 @@ def main():
     if conflicts:
         raise ValueError(f'Duplicate lifecycle entry in {TEMP} and {DEAD}: {min(conflicts)}')
     ips = _ip_endpoints()
-    candidates = candidates_for_review(managed, retained, load_rows(), ips, dead)
+    routes = load_rows()
+    candidates = candidates_for_review(managed, retained, routes, ips, dead)
+    # A retirement removes a value from every subscription, even if it is exact elsewhere.
+    suffixes = set(retained) | {host for row in routes for host in row['suffix']}
     tracked = {key: temp[key] for key in candidates if key in temp}
     moved = spread_active(tracked, day)
     restored = restore_delegations(tracked)
@@ -441,9 +561,19 @@ def main():
     records = tracked | dead
     due = _due_checks(candidates, records, tracked, day)
     outcomes = _probe_due(due[:MAX_PROBES], ips) if healthy else {}
-    held, hold_reason = held_retirements(outcomes, records)
+    retries = retry_transient(outcomes)
+    groups, changes = sample_groups(outcomes, records)
+    # Monitoring alone must not create a wave of new failures.
+    eligible = {k: v for k, v in outcomes.items()
+                if not (k.startswith('domain:') and k[7:] in MAINLAND_OSS_SUFFIXES)}
+    held, hold_reason = held_retirements(eligible, records)
     inventory = _network_inventory()
-    counts, details, newly_dead, recovered = _apply_outcomes(outcomes, temp, dead, held, day)
+    counts, details, newly_dead, recovered = _apply_outcomes(
+        outcomes, temp, dead, held, day, suffixes=suffixes, retries=retries)
+    reviews = {key: row['review_since'] for key, row in sorted(tracked.items()) if 'review_since' in row}
+    held.difference_update(reviews)
+    if hold_reason == 'large_batch' and not held:
+        hold_reason = None
     backlog = len(due) - len(outcomes)
     report = {
         'date': day.isoformat(), 'timezone': 'Asia/Singapore', 'event': os.getenv('GITHUB_EVENT_NAME', 'local'),
@@ -455,11 +585,20 @@ def main():
         'temporary_records': len(temp), 'dead_records': len(dead), 'newly_dead': newly_dead, 'recovered': recovered,
         'probe_policy': ('Two recursive resolvers must agree on NXDOMAIN; NODATA, timeouts, SERVFAIL and fake-IP '
                          'answers never count as domain failures. IPs require declared service endpoints. '
-                         'No ICMP ping.'),
+                         'Suffix retirement requires review. Registered storage is monitored only. No ICMP ping.'),
         'observations': dict(details), 'rescheduled': moved, 'retirement_hold': bool(held), 'reclassified': restored,
         'held_retirements': len(held), 'hold_reason': hold_reason, 'source_networks': inventory,
-        'warnings': health_warnings(counts, healthy, backlog),
+        'exempt_domains': sorted(LIFECYCLE_EXCEPTIONS),
+        'sample_groups': groups, 'observation_changes': changes,
+        'retry_count': len(retries),
+        'retry_outcomes': Counter(item['retry_result'] for item in retries.values()),
+        'storage_monitored': sorted(k[7:] for k in outcomes if k.startswith('domain:')
+                                    and k[7:] in MAINLAND_OSS_SUFFIXES),
+        'manual_review': reviews,
+        'warnings': health_warnings(groups['first'] + groups['routine'], healthy, backlog),
     }
+    if reviews:
+        report['warnings'].append(f'{len(reviews)} suffixes require manual review. No automatic retirement.')
     if hold_reason:
         report['warnings'].append(f'{hold_reason}: {len(held)} final decisions deferred for another check.')
     for warning in report['warnings']:

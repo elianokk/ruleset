@@ -1,0 +1,11 @@
+[
+  {
+    "value": "cn-hangzhou.aliyuncs.com",
+    "match": "suffix",
+    "targets": [
+      "Alibaba",
+      "Aliyun"
+    ],
+    "reason": "指定保留杭州地域后缀。跳过生命周期探测和退役，维持两个既有订阅中的后缀匹配。"
+  }
+]
