@@ -600,9 +600,9 @@ class LifecycleTests(unittest.TestCase):
                                   (['noanswer']*3+['active', 'active'], 'address'),
                                   (['noanswer']*4+['active'], 'address'),
                                   (['noanswer']*8, 'no_address'),
-                                  (['noanswer']*2+['active'], 'alias'),
-                                  (['noanswer','active'], 'address'),
-                                  (['nxdomain','inconclusive'], 'uncertain'),
+                                  (['noanswer']*2+['active', 'nxdomain'], 'alias'),
+                                  (['noanswer', 'active', 'nxdomain'], 'address'),
+                                  (['nxdomain', 'inconclusive', 'inconclusive'], 'uncertain'),
                                   (['nxdomain']*2, 'absent')]:
             with patch('lifecycle.query', side_effect=[(x, '') for x in answers]):
                 self.assertEqual(observation(*probe_domain('test.invalid')), expected)

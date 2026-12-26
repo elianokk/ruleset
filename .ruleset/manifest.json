@@ -1555,7 +1555,10 @@
     "suffix": 10,
     "domain_rules": 12,
     "path": "canonical/Android Downloads.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_exact": [
+      "wsdownload.hdslb.net"
+    ]
   },
   {
     "name": "Anime",
@@ -2450,7 +2453,10 @@
     "suffix": 0,
     "domain_rules": 5,
     "path": "canonical/Bank of Communications.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_exact": [
+      "ebank.95559.com.cn"
+    ]
   },
   {
     "name": "Bank of East Asia HK",
@@ -2670,7 +2676,10 @@
     "suffix": 49,
     "domain_rules": 52,
     "path": "canonical/Bilibili.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_exact": [
+      "wsdownload.hdslb.net"
+    ]
   },
   {
     "name": "Bilibili Intl",
@@ -4155,6 +4164,7 @@
       "fujian-25.zos.ctyun.cn",
       "fwh.bcebos.com",
       "gansu-2.zos.ctyun.cn",
+      "gcable.com.cn",
       "gd2.qingstor.com",
       "gd2.qsstor.com",
       "gd5oss.ctyunxs.cn",
@@ -4192,6 +4202,7 @@
       "hn6oss.xstore.ctyun.cn",
       "hn7oss.xstore.ctyun.cn",
       "hnoss.xstore.ctyun.cn",
+      "homekoo.com",
       "huabei-2-internal.zos.ctyun.cn",
       "huabei-2.zos.ctyun.cn",
       "huadong-1.ctyunzos.cn",
@@ -4203,6 +4214,7 @@
       "huhehaote-3-internal.zos.ctyun.cn",
       "huhehaote3.zos.ctyun.cn",
       "hunan-4.zos.ctyun.cn",
+      "iachina.cn",
       "internal-cn-bj.ufileos.com",
       "internal-cn-gd-02.ufileos.com",
       "internal-cn-guiyang1.ufileos.com",
@@ -4249,6 +4261,7 @@
       "nm8oss.ctyunxs.cn",
       "nmoss.xstore.ctyun.cn",
       "nos-eastchina1.126.net",
+      "notify.windows.com",
       "nxoss.xstore.ctyun.cn",
       "obs-gzgy2-internal.cucloud.cn",
       "obs-gzgy2.cucloud.cn",
@@ -4361,6 +4374,7 @@
       "qhoss.xstore.ctyun.cn",
       "qinghai-2.zos.ctyun.cn",
       "qingyang2.zos.ctyun.cn",
+      "qizuang.com",
       "rs-cn-east-2.qiniuapi.com",
       "rs-z0.qiniuapi.com",
       "rs-z1.qiniuapi.com",
@@ -4846,6 +4860,7 @@
       "fujian-25.zos.ctyun.cn",
       "fwh.bcebos.com",
       "gansu-2.zos.ctyun.cn",
+      "gcable.com.cn",
       "gd2.qingstor.com",
       "gd2.qsstor.com",
       "gd5oss.ctyunxs.cn",
@@ -4883,6 +4898,7 @@
       "hn6oss.xstore.ctyun.cn",
       "hn7oss.xstore.ctyun.cn",
       "hnoss.xstore.ctyun.cn",
+      "homekoo.com",
       "huabei-2-internal.zos.ctyun.cn",
       "huabei-2.zos.ctyun.cn",
       "huadong-1.ctyunzos.cn",
@@ -4894,6 +4910,7 @@
       "huhehaote-3-internal.zos.ctyun.cn",
       "huhehaote3.zos.ctyun.cn",
       "hunan-4.zos.ctyun.cn",
+      "iachina.cn",
       "internal-cn-bj.ufileos.com",
       "internal-cn-gd-02.ufileos.com",
       "internal-cn-guiyang1.ufileos.com",
@@ -5052,6 +5069,7 @@
       "qhoss.xstore.ctyun.cn",
       "qinghai-2.zos.ctyun.cn",
       "qingyang2.zos.ctyun.cn",
+      "qizuang.com",
       "rs-cn-east-2.qiniuapi.com",
       "rs-z0.qiniuapi.com",
       "rs-z1.qiniuapi.com",
@@ -7895,7 +7913,10 @@
     "suffix": 371,
     "domain_rules": 479,
     "path": "canonical/Foreign Direct.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "notify.windows.com"
+    ]
   },
   {
     "name": "Foresight Fund",
@@ -14957,7 +14978,10 @@
     "suffix": 0,
     "domain_rules": 2,
     "path": "canonical/Qyer.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_exact": [
+      "fes.qyerstatic.com"
+    ]
   },
   {
     "name": "RBC CA",
@@ -19644,7 +19668,10 @@
     "suffix": 2,
     "domain_rules": 2,
     "path": "canonical/Windows Push Notifications.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "notify.windows.com"
+    ]
   },
   {
     "name": "Windows Update CN",
@@ -21175,7 +21202,10 @@
     "suffix": 9,
     "domain_rules": 9,
     "path": "canonical/chinabroadnet.canonical.txt",
-    "status": "generated"
+    "status": "generated",
+    "preserve_suffix": [
+      "gcable.com.cn"
+    ]
   },
   {
     "name": "chinamobile",

@@ -295,23 +295,58 @@ def load_lifecycle_exceptions(path):
 LIFECYCLE_EXCEPTIONS = load_lifecycle_exceptions(STATE / 'registry' / 'lifecycle-exceptions.json')
 
 
-def preserve_lifecycle_exceptions(facts, anchors):
+def load_lifecycle_review(path):
+    report = json.loads(path.read_bytes())
+    if not all(valid_revision(report.get(key)) for key in ('publication', 'upstream')):
+        raise BuildError('Unpinned lifecycle review')
+    result = {}
+    for row in report['entries']:
+        host, kind, policy = row['value'], row['match'], row['policy']
+        child, targets = row.get('representative'), row.get('targets', [])
+        if (not DOMAIN_RE.fullmatch(host) or host in result or host in LIFECYCLE_EXCEPTIONS
+                or kind not in ('exact', 'suffix')
+                or policy not in ('priority', 'manual', 'preserve', 'storage', 'blocker', 'observe')
+                or not all(row.get(field) for field in ('finding', 'reason', 'source', 'published'))
+                or (policy == 'preserve') != bool(targets)
+                or not isinstance(targets, list) or len(set(targets)) != len(targets)
+                or any(not isinstance(t, str) or not t.strip() for t in targets)
+                or (targets and not row.get('evidence'))
+                or (child is not None and (policy != 'preserve' or kind != 'suffix'
+                                           or not DOMAIN_RE.fullmatch(child) or not child.endswith('.' + host)))):
+            raise BuildError(f'Invalid lifecycle review for {host}')
+        result[host] = row
+    return result
+
+
+LIFECYCLE_REVIEW = load_lifecycle_review(STATE / 'registry' / 'lifecycle-review.json')
+PRESERVED_SERVICES = {host: row for host, row in LIFECYCLE_REVIEW.items() if row['policy'] == 'preserve'}
+REVIEW_HOLDS = {host for host, row in LIFECYCLE_REVIEW.items()
+                if row['policy'] in ('priority', 'manual', 'preserve')}
+
+
+def preserve_lifecycle_exceptions(facts, anchors, *, services=False):
     # An upstream removal cannot override a local decision for that target and match type.
-    for host, entry in LIFECYCLE_EXCEPTIONS.items():
+    registry = PRESERVED_SERVICES if services else LIFECYCLE_EXCEPTIONS
+    source = 'lifecycle-review.json' if services else 'lifecycle-exceptions.json'
+    for host, entry in registry.items():
         kind = entry['match']
         for target in entry['targets']:
             if target not in facts:
                 raise BuildError(f'Unknown lifecycle exception target: {target}')
             if not any(k == kind and v == host for k, v, _ in facts[target]):
-                facts[target].append((kind, host, {'source': 'lifecycle-exceptions.json', 'note': entry['reason']}))
+                facts[target].append((kind, host, {'source': source, 'note': entry['reason']}))
             anchors.setdefault(target, {'exact': set(), 'suffix': set()})[kind].add(host)
 
 
-def verify_lifecycle_exceptions(scopes):
-    for host, entry in LIFECYCLE_EXCEPTIONS.items():
+def verify_lifecycle_exceptions(scopes, *, services=False):
+    registry = PRESERVED_SERVICES if services else LIFECYCLE_EXCEPTIONS
+    for host, entry in registry.items():
         for target in entry['targets']:
             if (entry['match'], host) not in scopes.get(target, set()):
                 raise ValueError(f"{target}: missing protected {entry['match']} {host}")
+            if entry['match'] == 'exact' and any(
+                    ('suffix', root) in scopes[target] for root in (host, *ancestors(host))):
+                raise ValueError(f'{target}: protected exact host widened to suffix: {host}')
 
 
 def retired_domains(managed, protected):
@@ -331,7 +366,7 @@ def retired_domains(managed, protected):
                 raise BuildError(f'{path}:{n}: missing retired domain')
             retired.add(host)
     from service_policy import MAINLAND_OSS_SUFFIXES
-    return retired.difference(managed, protected, LIFECYCLE_EXCEPTIONS, MAINLAND_OSS_SUFFIXES)
+    return retired.difference(managed, protected, LIFECYCLE_EXCEPTIONS, MAINLAND_OSS_SUFFIXES, REVIEW_HOLDS)
 
 
 def check_content_length(data: bytes, length: str | None) -> None:

@@ -166,6 +166,16 @@ def lifecycle(report):
         f"{sum(report.get('observation_changes', {}).values())}. Manual reviews: {len(report.get('manual_review', {}))}.",
         f"- Exempt domains: {len(report.get('exempt_domains', []))}. "
         f"Monitored storage endpoints: {len(report.get('storage_monitored', []))}.",
+        f"- Pending human review: {sum(r['policy'] == 'priority' for r in report.get('review_queue', {}).values())} "
+        f"priority, {sum(r['policy'] == 'manual' for r in report.get('review_queue', {}).values())} exact. "
+        f"Protected services: {len(report.get('preserved_services', []))}. "
+        f"Block-only exclusions: {len(report.get('block_only', []))}.",
+        f"- DNSSEC issues: {report.get('dns_issues', {}).get('dnssec', 0)}. "
+        f"Refused: {report.get('dns_issues', {}).get('refused', 0)}. "
+        f"IPv6 answers: {len(report.get('ipv6_fallbacks', []))}. "
+        f"Representative hosts checked: {len(report.get('representatives', {}))}.",
+        f"- AliDNS secondary checks: {report.get('auxiliary_queries', 0)} domains, "
+        f"{len(report.get('auxiliary_addresses', []))} with addresses (diagnostic only).",
         f"- IP tracked: {report['tracked_ips']}; IPs are probed only when an explicit service endpoint is registered; "
         'ICMP ping is not used.',
     ]

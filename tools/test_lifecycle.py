@@ -132,13 +132,14 @@ class LifecyclePolicyTests(unittest.TestCase):
         other.set_rcode(dns.rcode.SERVFAIL)
         error = dns.resolver.NoNameservers(request=dns.message.make_query('alias.invalid.', 'A'),
                                            errors=[('8.8.8.8', False, 53, 'SERVFAIL', other)])
-        with patch('dns.resolver.Resolver.resolve', side_effect=[exc, error]):
+        with patch('dns.resolver.Resolver.resolve', side_effect=[exc, exc, error, error]):
             result, evidence = lifecycle.probe_domain('alias.invalid')
         self.assertEqual(result, 'inconclusive')
         self.assertEqual(evidence[0]['negative_name'], 'target.invalid.')
         self.assertEqual(evidence[0]['aliases'], ['target.invalid.'])
         self.assertEqual(evidence[0]['rcode'], 'NXDOMAIN')
-        self.assertEqual(evidence[1]['rcode'], 'SERVFAIL')
+        self.assertEqual([item['type'] for item in evidence], ['A', 'AAAA', 'A', 'AAAA'])
+        self.assertEqual(evidence[2]['rcode'], 'SERVFAIL')
         self.assertGreaterEqual(evidence[1]['elapsed_ms'], 0)
 
 
@@ -324,7 +325,8 @@ class LifecycleRunTests(unittest.TestCase):
                 self.assertFalse(self.report.exists())
 
     def test_nxdomain_without_a_response_is_not_independent_failure_evidence(self):
-        self.dns.side_effect = [missing_domain('old.invalid'), dns.resolver.NXDOMAIN()]
+        self.dns.side_effect = [missing_domain('old.invalid'), dns.resolver.NXDOMAIN(),
+                                dns.resolver.NXDOMAIN()]
         state, evidence = lifecycle.probe_domain('old.invalid')
         self.assertEqual(state, 'inconclusive')
         self.assertEqual(evidence[-1]['detail'], 'ambiguous_nxdomain')

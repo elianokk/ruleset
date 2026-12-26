@@ -688,6 +688,7 @@ coverage = {'brands': brand_reports, 'brand_review': review_report, 'unreviewed_
 from routing_quality import screen
 retire_services(all_facts)
 preserve_lifecycle_exceptions(all_facts, brand_anchors)
+preserve_lifecycle_exceptions(all_facts, brand_anchors, services=True)
 screen(all_facts, previous_canonical, review_decisions, brand_reports)
 
 check_output_names(all_facts)

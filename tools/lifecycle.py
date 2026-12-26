@@ -7,6 +7,7 @@ import hashlib
 import ipaddress
 import json
 import os
+import re
 import socket
 import sys
 import time
@@ -15,8 +16,8 @@ import dns.exception
 import dns.rcode
 import dns.rdatatype
 import dns.resolver
-from build import (CACHE, DIRECT_CATEGORIES, LIFECYCLE_EXCEPTIONS, STATE, load_rows,
-                   snapshot_domains, write_if_changed)
+from build import (CACHE, DIRECT_CATEGORIES, LIFECYCLE_EXCEPTIONS, LIFECYCLE_REVIEW,
+                   PRESERVED_SERVICES, REVIEW_HOLDS, STATE, load_rows, snapshot_domains, write_if_changed)
 from service_policy import MAINLAND_OSS_SUFFIXES
 
 TEMP = STATE / 'temporary.jsonl'
@@ -33,6 +34,15 @@ REVIEW_DAYS = 7
 RETRY_LIMIT = 128
 RETRY_WORKERS = 12
 RETRY_LIFETIME = 5.0
+AUXILIARY = '223.5.5.5'
+AUX_WORKERS = 6
+AUX_LIMIT = 128
+DNSSEC_ERRORS = {1, 2, *range(5, 13)}  # RFC 8914 validation and key/signature errors
+PRIORITY = {host for host, row in LIFECYCLE_REVIEW.items() if row['policy'] == 'priority'}
+MANUAL = {host for host, row in LIFECYCLE_REVIEW.items() if row['policy'] == 'manual'}
+BLOCK_ONLY = {host for host, row in LIFECYCLE_REVIEW.items() if row['policy'] == 'blocker'}
+REPRESENTATIVES = {host: row['representative'] for host, row in PRESERVED_SERVICES.items()
+                   if 'representative' in row}
 
 
 def today():
@@ -166,6 +176,7 @@ def candidates_for_review(managed, retained, direct_rows, ips, dead):
     candidates = set(dead) | {f'ip:{ip}' for ip in ips} | {f'domain:{host}' for host in domains}
     candidates.difference_update(f'domain:{host}' for host in managed)
     candidates.difference_update(f'domain:{host}' for host in LIFECYCLE_EXCEPTIONS)
+    candidates.difference_update(f'domain:{host}' for host in BLOCK_ONLY)
     return candidates
 
 
@@ -204,9 +215,11 @@ def observation(result, evidence):
         return 'delegation_only'
     if result == 'inconclusive':
         return 'no_address' if evidence and all(x.get('result') == 'noanswer' for x in evidence) else 'uncertain'
+    if any(x.get('type') in ('A', 'AAAA') and x.get('result') == 'active' for x in evidence):
+        return 'address'
     if any(x.get('type') == 'CNAME' and x.get('result') == 'active' for x in evidence):
         return 'alias'
-    return 'address' if any(x.get('type') in ('A', 'AAAA') for x in evidence) else 'endpoint'
+    return 'endpoint'
 
 
 def held_retirements(outcomes, rows):
@@ -238,12 +251,15 @@ def _response_details(reply):
     errors = reply.extended_errors()
     if errors:
         data['ede_codes'] = [int(err.code) for err in errors]
+        if any(re.search(r'(?<![a-z0-9_.-])REFUSED(?![a-z0-9_.-])', err.text or '', re.I) for err in errors):
+            data['upstream_refused'] = True
     return data
 
 
 def query(domain, server, rdtype, *, lifetime=2.5, metadata=None):
     resolver = dns.resolver.Resolver(configure=False)
     resolver.nameservers = [server]
+    resolver.use_edns(edns=0, payload=1232)
     resolver.timeout = 1.8
     resolver.lifetime = lifetime
     info = metadata if metadata is not None else {}
@@ -296,23 +312,55 @@ def resolver_health(server):
             'positive': positive, 'negative': negative}
 
 
+def dns_issue(evidence):
+    # dnspython carries the response to each failed attempt inside NoNameservers.
+    details = [detail for item in evidence for detail in (item, *item.get('errors', []))]
+    codes = {code for item in details for code in item.get('ede_codes', [])}
+    if codes & DNSSEC_ERRORS:
+        return 'dnssec'
+    if any(item.get('detail') == 'fake_ip_range' for item in details):
+        return 'special_address'
+    if any(item.get('detail') == 'ambiguous_nxdomain' for item in details):
+        return 'alias_negative' if any(item.get('aliases') for item in details) else 'ambiguous_negative'
+    if any(item.get('rcode') == 'REFUSED' or item.get('upstream_refused') for item in details):
+        return 'refused'
+    if 22 in codes:
+        return 'unreachable_authority'
+    return None
+
+
+def _server_checks(domain, server, lifetime, *, addresses_only=False):
+    evidence = []
+    for rdtype in (('A', 'AAAA') if addresses_only else ('A', 'AAAA', 'CNAME', 'NS')):
+        info = {'resolver': server, 'type': rdtype}
+        state, detail = query(domain, server, rdtype, lifetime=lifetime, metadata=info)
+        evidence.append(dict(info, result=state, detail=detail))
+        if state == 'active' or detail == 'fake_ip_range':
+            break
+        if rdtype == 'A' and state == 'nxdomain':
+            break  # An unambiguous name error covers all record types.
+        if rdtype == 'AAAA' and any(item['result'] != 'noanswer' for item in evidence):
+            break  # Look up aliases and delegation only after two clean NODATA answers.
+    return evidence
+
+
 def probe_domain(domain, *, lifetime=2.5):
-    observations = []
-    delegated = False
     servers = dict.fromkeys(RESOLVERS)
-    for server in servers:
-        for rdtype in ('A', 'AAAA', 'CNAME', 'NS'):
-            info = {'resolver': server, 'type': rdtype}
-            state, detail = query(domain, server, rdtype, lifetime=lifetime, metadata=info)
-            observations.append(dict(info, result=state, detail=detail))
-            if state == 'active':
-                if rdtype != 'NS':
-                    return 'success', observations
-                delegated = True
-                break
-            if rdtype == 'A' and state != 'noanswer':
-                break
-    if delegated:
+    observations = [item for server in servers for item in _server_checks(domain, server, lifetime)]
+    # Both primary resolvers must be heard before accepting any positive answer.
+    issue = dns_issue(observations)
+    if issue == 'dnssec':
+        return 'inconclusive', observations
+    active = {item['type'] for item in observations if item['result'] == 'active'}
+    if active and (domain in PRIORITY or domain in MANUAL):
+        # A single resolver or an alias cannot establish recovery for a disputed name.
+        confirmed = {item['resolver'] for item in observations
+                     if item['type'] in ('A', 'AAAA') and item['result'] == 'active'}
+        if len(confirmed) < 2:
+            return 'inconclusive', observations
+    if active & {'A', 'AAAA'} or ('CNAME' in active and not issue):
+        return 'success', observations
+    if 'NS' in active:
         return 'delegated', observations
     if len(servers) >= 2 and all(x['result'] == 'nxdomain' for x in observations):
         return 'fail', observations
@@ -344,7 +392,8 @@ def probe_ip(value, *, registry=None):
 
 
 def fail_record(domain, rec, day, detail, hold=False):
-    if rec.get('kind', 'domain') == 'domain' and domain in LIFECYCLE_EXCEPTIONS:
+    if rec.get('kind', 'domain') == 'domain' and (domain in LIFECYCLE_EXCEPTIONS or domain in REVIEW_HOLDS
+                                              or domain in MAINLAND_OSS_SUFFIXES or domain in BLOCK_ONLY):
         return rec, False
     # Count at most one due check per Asia/Singapore natural day.
     last = rec.get('last_checked_at')
@@ -401,7 +450,8 @@ def _due_checks(candidates, records, tracked, day):
     schedule = {key: due_date(records.get(key, {}), day) for key in candidates}
     # Existing failures have priority so new entries do not break a 10-day sequence.
     return sorted((key for key, date in schedule.items() if date <= day), key=lambda key: (
-        tracked.get(key, {}).get('last_result') != 'fail', schedule[key], hashlib.sha256(key.encode()).digest()
+        tracked.get(key, {}).get('last_result') != 'fail', key[7:] not in PRIORITY, key[7:] not in MANUAL,
+        schedule[key], hashlib.sha256(key.encode()).digest()
     ))
 
 
@@ -436,17 +486,78 @@ def _transient(evidence):
 
 def retry_transient(outcomes):
     # A second, smaller worker pool runs only after all initial queries finish.
-    keys = sorted(k for k, (state, evidence) in outcomes.items()
-                  if k.startswith('domain:') and state == 'inconclusive' and _transient(evidence)
-                  and k[7:] not in MAINLAND_OSS_SUFFIXES)
+    keys = sorted((k for k, (state, evidence) in outcomes.items()
+                   if k.startswith('domain:') and state == 'inconclusive' and _transient(evidence)
+                   and dns_issue(evidence) != 'dnssec' and k[7:] not in MAINLAND_OSS_SUFFIXES), key=_priority)
     trials = _probe_due(keys[:RETRY_LIMIT], {}, retry=True) if keys else {}
     retries = {}
     for key, (state, evidence) in trials.items():
         retries[key] = {'first': outcomes[key][1], 'retry_result': state, 'retry': evidence}
         # A retry can resolve uncertainty but cannot turn it into a day of failure.
-        if state in ('success', 'delegated'):
+        if dns_issue(evidence) == 'dnssec':
+            outcomes[key] = 'inconclusive', evidence
+        elif state in ('success', 'delegated'):
             outcomes[key] = state, evidence
     return retries
+
+
+def _priority(key):
+    return (key[7:] not in PRIORITY, key[7:] not in MANUAL, key)
+
+
+def supplemental_checks(outcomes):
+    # Registered examples are separate evidence. Never substitute a child for its parent.
+    children = {key: REPRESENTATIVES[key[7:]] for key, (state, _) in outcomes.items()
+                if state != 'success' and key.startswith('domain:') and key[7:] in REPRESENTATIVES}
+    examples = _probe_due(['domain:' + host for host in children.values()], {}) if children else {}
+    checks = {key: {'representative': {'host': host, 'result': examples['domain:' + host][0],
+                                        'evidence': examples['domain:' + host][1]}}
+              for key, host in children.items()}
+    selected = sorted((k for k, (state, _) in outcomes.items()
+                       if k.startswith('domain:') and k[7:] not in MAINLAND_OSS_SUFFIXES
+                       and (state == 'inconclusive' or (k[7:] in REVIEW_HOLDS and state == 'fail'))),
+                      key=_priority)
+    if not selected:
+        return checks, None
+    try:
+        health = resolver_health(AUXILIARY)
+    except Exception as exc:
+        return checks, {'healthy': False, 'error': type(exc).__name__}
+    if not health['healthy']:
+        return checks, health
+    # A third view is diagnostic only. It has no vote in recovery or retirement.
+    with concurrent.futures.ThreadPoolExecutor(max_workers=min(WORKERS, AUX_WORKERS)) as pool:
+        futures = {pool.submit(_server_checks, key[7:], AUXILIARY, 2.5, addresses_only=True): key
+                   for key in selected[:AUX_LIMIT]}
+        for future in concurrent.futures.as_completed(futures):
+            try:
+                evidence = future.result()
+            except Exception as exc:
+                evidence = [{'error': type(exc).__name__}]
+            checks.setdefault(futures[future], {})['auxiliary'] = evidence
+    return checks, health
+
+
+def review_status(outcomes, records, checks):
+    queue = {}
+    for host in sorted(PRIORITY | MANUAL):
+        key = 'domain:' + host
+        row = records.get(key, {})
+        queue[host] = {'policy': LIFECYCLE_REVIEW[host]['policy'], 'finding': LIFECYCLE_REVIEW[host]['finding'],
+                       'result': outcomes[key][0] if key in outcomes else None,
+                       'next_check_at': row.get('next_check_at'), 'last_issue': row.get('dns_issue')}
+    return {
+        'review_queue': queue,
+        'dns_issues': Counter(issue for _, evidence in outcomes.values() if (issue := dns_issue(evidence))),
+        'ipv6_fallbacks': sorted(key[7:] for key, (state, evidence) in outcomes.items()
+                                 if state == 'success' and any(item.get('type') == 'AAAA' and
+                                                               item.get('result') == 'active' for item in evidence)),
+        'representatives': {key[7:]: {'host': entry['host'], 'result': entry['result']}
+                            for key, check in sorted(checks.items()) if (entry := check.get('representative'))},
+        'auxiliary_queries': sum('auxiliary' in check for check in checks.values()),
+        'auxiliary_addresses': sorted(k[7:] for k, check in checks.items()
+                                      if any(item.get('result') == 'active' for item in check.get('auxiliary', []))),
+    }
 
 
 def sample_groups(outcomes, records):
@@ -490,19 +601,26 @@ def _record_success(rec, day, result, evidence):
                next_check_at=(day + dt.timedelta(days=ACTIVE_RECHECK_DAYS)).isoformat())
 
 
-def _apply_outcomes(outcomes, temp, dead, held, day, *, suffixes=(), retries=None):
+def _apply_outcomes(outcomes, temp, dead, held, day, *, suffixes=(), retries=None, checks=None):
     counts = Counter(success=0, fail=0, inconclusive=0, delegated=0)
     details = Counter()
     newly_dead = recovered = 0
     for key, (result, evidence) in sorted(outcomes.items()):
         kind, value = key.split(':', 1)
-        if kind == 'domain' and value in LIFECYCLE_EXCEPTIONS:
+        if kind == 'domain' and (value in LIFECYCLE_EXCEPTIONS or value in BLOCK_ONLY):
             continue
         counts[result] += 1
         was_dead = key in dead
         current = dead if was_dead else temp
         rec = current.setdefault(key, {'kind': kind, 'value': value, 'domain': value, 'created_at': day.isoformat()})
         previous = rec.get('dns_observation')
+        previous_issue = rec.pop('dns_issue', None)
+        issue = dns_issue(evidence) if kind == 'domain' and result == 'inconclusive' else None
+        if issue:
+            rec['dns_issue'] = issue
+        rec.pop('supplemental', None)
+        if checks and key in checks:
+            rec['supplemental'] = dict(checks[key], date=day.isoformat())
         if retries and key in retries:
             rec['last_retry'] = dict(retries[key], date=day.isoformat())
         else:
@@ -514,10 +632,14 @@ def _apply_outcomes(outcomes, temp, dead, held, day, *, suffixes=(), retries=Non
             if was_dead:
                 temp[key] = dead.pop(key)
                 recovered += 1
-        elif kind == 'domain' and value in MAINLAND_OSS_SUFFIXES:
-            # Public answers cannot establish retirement of an internal or bucket endpoint.
+        elif kind == 'domain' and (value in MAINLAND_OSS_SUFFIXES or value in REVIEW_HOLDS):
+            # Do not advance or erase failure history while ownership or service scope is under review.
+            child = rec.get('supplemental', {}).get('representative', {})
+            days = ACTIVE_RECHECK_DAYS if child.get('result') == 'success' else REVIEW_DAYS
+            if value in PRIORITY and issue != 'dnssec' and not (previous_issue == issue == 'refused'):
+                days = 1
             rec.update(last_attempt_at=day.isoformat(), monitor_evidence=evidence,
-                       next_check_at=(day + dt.timedelta(days=REVIEW_DAYS)).isoformat())
+                       next_check_at=(day + dt.timedelta(days=days)).isoformat())
         elif result == 'fail' and was_dead:
             rec.update(status='dead', last_checked_at=day.isoformat(), last_evidence=evidence,
                        next_check_at=(day + dt.timedelta(days=DEAD_RECHECK_DAYS)).isoformat())
@@ -534,7 +656,9 @@ def _apply_outcomes(outcomes, temp, dead, held, day, *, suffixes=(), retries=Non
                 newly_dead += 1
         else:
             repeat_empty = previous == rec['dns_observation'] == 'no_address'
-            days = REVIEW_DAYS if repeat_empty or 'review_since' in rec else 1
+            weekly = (repeat_empty or 'review_since' in rec or issue == 'dnssec'
+                      or previous_issue == issue == 'refused')
+            days = REVIEW_DAYS if weekly else 1
             rec.update(last_attempt_at=day.isoformat(), last_inconclusive=evidence,
                        next_check_at=(day + dt.timedelta(days=days)).isoformat())
     return counts, details, newly_dead, recovered
@@ -562,14 +686,15 @@ def main():
     due = _due_checks(candidates, records, tracked, day)
     outcomes = _probe_due(due[:MAX_PROBES], ips) if healthy else {}
     retries = retry_transient(outcomes)
+    checks, aux_health = supplemental_checks(outcomes)
     groups, changes = sample_groups(outcomes, records)
     # Monitoring alone must not create a wave of new failures.
     eligible = {k: v for k, v in outcomes.items()
-                if not (k.startswith('domain:') and k[7:] in MAINLAND_OSS_SUFFIXES)}
+                if not (k.startswith('domain:') and (k[7:] in MAINLAND_OSS_SUFFIXES or k[7:] in REVIEW_HOLDS))}
     held, hold_reason = held_retirements(eligible, records)
     inventory = _network_inventory()
     counts, details, newly_dead, recovered = _apply_outcomes(
-        outcomes, temp, dead, held, day, suffixes=suffixes, retries=retries)
+        outcomes, temp, dead, held, day, suffixes=suffixes, retries=retries, checks=checks)
     reviews = {key: row['review_since'] for key, row in sorted(tracked.items()) if 'review_since' in row}
     held.difference_update(reviews)
     if hold_reason == 'large_batch' and not held:
@@ -589,6 +714,9 @@ def main():
         'observations': dict(details), 'rescheduled': moved, 'retirement_hold': bool(held), 'reclassified': restored,
         'held_retirements': len(held), 'hold_reason': hold_reason, 'source_networks': inventory,
         'exempt_domains': sorted(LIFECYCLE_EXCEPTIONS),
+        'preserved_services': sorted(PRESERVED_SERVICES), 'block_only': sorted(BLOCK_ONLY),
+        'auxiliary_resolver': AUXILIARY, 'auxiliary_health': aux_health,
+        **review_status(outcomes, temp | dead, checks),
         'sample_groups': groups, 'observation_changes': changes,
         'retry_count': len(retries),
         'retry_outcomes': Counter(item['retry_result'] for item in retries.values()),
@@ -597,6 +725,8 @@ def main():
         'manual_review': reviews,
         'warnings': health_warnings(groups['first'] + groups['routine'], healthy, backlog),
     }
+    if aux_health and not aux_health['healthy']:
+        report['warnings'].append('Auxiliary resolver unavailable. Only primary results were used.')
     if reviews:
         report['warnings'].append(f'{len(reviews)} suffixes require manual review. No automatic retirement.')
     if hold_reason:

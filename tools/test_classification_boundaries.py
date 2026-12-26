@@ -63,6 +63,7 @@ class ClassifierTests(unittest.TestCase):
         self.enterContext(patch.object(brand_review, 'REGISTRY', self.registry / 'brand-reviews.json'))
         self.enterContext(patch.object(build, 'snapshot_domains', return_value=set()))
         self.enterContext(patch.object(build, 'LIFECYCLE_EXCEPTIONS', {}))
+        self.enterContext(patch.object(build, 'PRESERVED_SERVICES', {}))
         self.enterContext(patch.multiple(policy, STATE=self.state, NORMAL_SERVICES=[], ENDPOINTS=[], STORAGE=[]))
         self.enterContext(patch.object(service_map, 'MAP', service_map.parse_selectors(['Search|Search|search||'])))
         self.enterContext(patch.multiple(

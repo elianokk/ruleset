@@ -1,0 +1,1307 @@
+{
+  "reviewed_at": "2026-12-26",
+  "publication": "592155d7a9d88d02b3076ffd33e3a5ecddb814f0",
+  "upstream": "2c22408bf551d648cad456c14499ca7a508e8952",
+  "entries": [
+    {
+      "value": "eeyy.com",
+      "match": "suffix",
+      "policy": "priority",
+      "finding": "DNSSEC 验证失败",
+      "reason": "保留验证。待验证恢复后再看实际业务，不将验证失败视为域名不存在。",
+      "source": "data/geolocation-cn#L1612",
+      "published": "China.lsr#L13143 ｜ China-Native.lsr#L12868",
+      "observed_a": {
+        "Google": "SERVFAIL / SERVFAIL",
+        "Cloudflare": "SERVFAIL / SERVFAIL",
+        "AliDNS": "无数据"
+      },
+      "ede": {
+        "Google": "10",
+        "Cloudflare": "9"
+      }
+    },
+    {
+      "value": "gucheng.com",
+      "match": "suffix",
+      "policy": "priority",
+      "finding": "DNSSEC 验证失败",
+      "reason": "仅阿里返回 IPv4，别名指向其他域名。未核实目标与原业务关系，优先核验归属。",
+      "source": "data/geolocation-cn#L1685",
+      "published": "China.lsr#L16787 ｜ China-Native.lsr#L16500",
+      "observed_a": {
+        "Google": "SERVFAIL / SERVFAIL / SERVFAIL",
+        "Cloudflare": "SERVFAIL / SERVFAIL / SERVFAIL",
+        "AliDNS": "有 IPv4 / 有 IPv4"
+      },
+      "ede": {
+        "Google": "0,10",
+        "Cloudflare": "9"
+      }
+    },
+    {
+      "value": "kkzj.com",
+      "match": "suffix",
+      "policy": "priority",
+      "finding": "DNSSEC 验证失败",
+      "reason": "仅阿里有 IPv4 答复。保留 DNSSEC 验证，不以单方地址计为恢复。",
+      "source": "data/geolocation-cn#L1823",
+      "published": "China.lsr#L23117 ｜ China-Native.lsr#L22800",
+      "observed_a": {
+        "Google": "SERVFAIL / SERVFAIL / SERVFAIL",
+        "Cloudflare": "SERVFAIL / SERVFAIL / SERVFAIL",
+        "AliDNS": "有 IPv4 / 有 IPv4"
+      },
+      "ede": {
+        "Google": "10",
+        "Cloudflare": "9"
+      }
+    },
+    {
+      "value": "win8.net",
+      "match": "suffix",
+      "policy": "priority",
+      "finding": "DNSSEC 验证失败",
+      "reason": "保留验证。待验证恢复后再看实际业务，不将验证失败视为域名不存在。",
+      "source": "data/geolocation-cn#L2181",
+      "published": "China.lsr#L41916 ｜ China-Native.lsr#L41457",
+      "observed_a": {
+        "Google": "SERVFAIL / SERVFAIL",
+        "Cloudflare": "SERVFAIL / SERVFAIL",
+        "AliDNS": "无数据"
+      },
+      "ede": {
+        "Google": "10",
+        "Cloudflare": "9"
+      }
+    },
+    {
+      "value": "zhaodanji.com",
+      "match": "suffix",
+      "policy": "priority",
+      "finding": "DNSSEC 验证失败",
+      "reason": "保留验证。待验证恢复后再看实际业务，不将验证失败视为域名不存在。",
+      "source": "data/geolocation-cn#L2315",
+      "published": "China.lsr#L47429 ｜ China-Native.lsr#L46954",
+      "observed_a": {
+        "Google": "SERVFAIL / SERVFAIL",
+        "Cloudflare": "SERVFAIL / SERVFAIL",
+        "AliDNS": "无数据"
+      },
+      "ede": {
+        "Google": "10",
+        "Cloudflare": "9"
+      }
+    },
+    {
+      "value": "91yunxiao.com",
+      "match": "suffix",
+      "policy": "priority",
+      "finding": "仅一家返回地址",
+      "reason": "阿里两次返回不同的 IPv4 地址，其他两家均失败。尚无证据证明这些地址对应原教育服务。",
+      "source": "data/category-education-cn#L85",
+      "published": "China.lsr#L2562 ｜ China-Native.lsr#L2453",
+      "observed_a": {
+        "Google": "SERVFAIL / SERVFAIL / SERVFAIL",
+        "Cloudflare": "SERVFAIL / SERVFAIL / SERVFAIL",
+        "AliDNS": "有 IPv4 / 有 IPv4"
+      },
+      "ede": {
+        "Google": "22,23",
+        "Cloudflare": "22,23"
+      }
+    },
+    {
+      "value": "dgjy.net",
+      "match": "suffix",
+      "policy": "priority",
+      "finding": "仅一家返回地址",
+      "reason": "阿里最初 A 失败但 AAAA 有结果，末次两者均有地址。Google 与 Cloudflare 均失败。建议补查 IPv6。",
+      "source": "data/category-education-cn#L124",
+      "published": "China.lsr#L11399 ｜ China-Native.lsr#L11129",
+      "evidence": [
+        "https://www.dgjy.net/"
+      ],
+      "observed_a": {
+        "Google": "SERVFAIL / SERVFAIL / SERVFAIL",
+        "Cloudflare": "SERVFAIL / SERVFAIL / SERVFAIL",
+        "AliDNS": "SERVFAIL / SERVFAIL / 有 IPv4"
+      },
+      "ede": {
+        "Google": "22",
+        "Cloudflare": "22"
+      }
+    },
+    {
+      "value": "ozonabc.com",
+      "match": "suffix",
+      "policy": "priority",
+      "finding": "别名链返回 NXDOMAIN",
+      "reason": "别名包含 domainexpired，Verisign 注册记录所列到期日为 2027-11-19。未确认原业务仍在运营，不能仅凭别名认定已过期。",
+      "source": "data/geolocation-cn#L2378",
+      "published": "China.lsr#L29444 ｜ China-Native.lsr#L29048",
+      "evidence": [
+        "https://rdap.verisign.com/com/v1/domain/ozonabc.com"
+      ],
+      "observed_a": {
+        "Google": "CNAME → NXDOMAIN",
+        "Cloudflare": "CNAME → NXDOMAIN",
+        "AliDNS": "CNAME → NXDOMAIN"
+      }
+    },
+    {
+      "value": "skyworthbox.com",
+      "match": "suffix",
+      "policy": "priority",
+      "finding": "别名链返回 NXDOMAIN",
+      "reason": "CNAME 目标形似 IPv4，实际为域名别名，不能当作 A 地址。核查产品实际主机。",
+      "source": "data/skyworth#L3",
+      "published": "China.lsr#L35178 ｜ China-Native.lsr#L34747 ｜ skyworth.lsr#L9",
+      "observed_a": {
+        "Google": "CNAME → NXDOMAIN",
+        "Cloudflare": "CNAME → NXDOMAIN",
+        "AliDNS": "CNAME → NXDOMAIN"
+      }
+    },
+    {
+      "value": "aldwx.com",
+      "match": "suffix",
+      "policy": "priority",
+      "finding": "否定答复不稳定",
+      "reason": "Google 从 NXDOMAIN 变为 SERVFAIL，Cloudflare 持续失败，阿里返回 NXDOMAIN。",
+      "source": "data/geolocation-cn#L1412",
+      "published": "China.lsr#L3889 ｜ China-Native.lsr#L3770",
+      "observed_a": {
+        "Google": "NXDOMAIN / SERVFAIL",
+        "Cloudflare": "SERVFAIL / SERVFAIL / SERVFAIL",
+        "AliDNS": "NXDOMAIN / NXDOMAIN"
+      },
+      "ede": {
+        "Google": "22,23",
+        "Cloudflare": "20,22,23"
+      }
+    },
+    {
+      "value": "bigfunapp.cn",
+      "match": "suffix",
+      "policy": "priority",
+      "finding": "否定答复不稳定",
+      "reason": "Google 与 Cloudflare 先报 SERVFAIL，后报 NXDOMAIN，再转回 SERVFAIL。跨日复查。",
+      "source": "data/bilibili#L20",
+      "published": "Bilibili.lsr#L17 ｜ China.lsr#L6037 ｜ China-Native.lsr#L5805",
+      "observed_a": {
+        "Google": "SERVFAIL / NXDOMAIN / SERVFAIL",
+        "Cloudflare": "SERVFAIL / NXDOMAIN / SERVFAIL",
+        "AliDNS": "NXDOMAIN / SERVFAIL"
+      },
+      "ede": {
+        "Google": "22,23",
+        "Cloudflare": "22,23"
+      }
+    },
+    {
+      "value": "cn.bing.net",
+      "match": "exact",
+      "policy": "manual",
+      "finding": "四类记录无数据",
+      "reason": "上游标注 @cn，本库只发布精确主机。cn.bing.com 无法代替本主机作可用性证据。",
+      "source": "data/bing#L41",
+      "published": "Bing CN.lsr#L8 ｜ China.lsr#L39 ｜ Foreign Direct.lsr#L29 ｜ Microsoft CN.lsr#L11"
+    },
+    {
+      "value": "cn.mm.bing.net",
+      "match": "exact",
+      "policy": "manual",
+      "finding": "四类记录无数据",
+      "reason": "上游标注 @cn，本库只发布精确主机。未取得微软当前使用它的独立证据。",
+      "source": "data/bing#L42",
+      "published": "Bing CN.lsr#L9 ｜ China.lsr#L41 ｜ Foreign Direct.lsr#L31 ｜ Microsoft CN.lsr#L12"
+    },
+    {
+      "value": "ditu.live.com",
+      "match": "exact",
+      "policy": "manual",
+      "finding": "四类记录无数据",
+      "reason": "上游标注 @cn，可能属旧入口。父后缀覆盖无法代替当前产品及地区订阅。",
+      "source": "data/bing#L43",
+      "published": "Bing CN.lsr#L10 ｜ China.lsr#L57 ｜ Foreign Direct.lsr#L39 ｜ Microsoft CN.lsr#L15"
+    },
+    {
+      "value": "javadoc.applinzi.com",
+      "match": "exact",
+      "policy": "manual",
+      "finding": "权威无响应或超时",
+      "reason": "新浪云固定版本 SDK 文档中列出该主机。仅能证明历史引用，需要核实当前文档地址。",
+      "source": ".ruleset/registry/normal-services.json#L1732",
+      "published": "Sina.lsr#L6",
+      "evidence": [
+        "https://github.com/sinacloud/sinacloud-sdk-java/blob/84e6d0c443698fbf1638355185b748fbc0478d7f/README.md#L25",
+        "https://raw.githubusercontent.com/sinacloud/sinacloud-sdk-java/84e6d0c443698fbf1638355185b748fbc0478d7f/README.md"
+      ]
+    },
+    {
+      "value": "fes.qyerstatic.com",
+      "match": "exact",
+      "policy": "preserve",
+      "finding": "别名链返回 NXDOMAIN",
+      "reason": "穷游主页仍引用，阿里两次通过另一条别名链取得 IPv4。保留精确范围，不扩大到整个 CDN。",
+      "source": ".ruleset/registry/service-endpoints.json#L5745",
+      "published": "Qyer.lsr#L6",
+      "targets": [
+        "Qyer"
+      ],
+      "evidence": [
+        "https://www.qyer.com/"
+      ]
+    },
+    {
+      "value": "gcable.com.cn",
+      "match": "suffix",
+      "policy": "preserve",
+      "finding": "别名链返回 NXDOMAIN",
+      "reason": "官网 www 主机仍返回页面，三家均解析到地址。保留覆盖该子域的后缀。",
+      "source": "data/chinabroadnet#L11",
+      "published": "China.lsr#L15655 ｜ China-Native.lsr#L15377 ｜ chinabroadnet.lsr#L10",
+      "targets": [
+        "China",
+        "China-Native",
+        "chinabroadnet"
+      ],
+      "representative": "www.gcable.com.cn",
+      "evidence": [
+        "https://www.gcable.com.cn/"
+      ]
+    },
+    {
+      "value": "homekoo.com",
+      "match": "suffix",
+      "policy": "preserve",
+      "finding": "别名链返回 NXDOMAIN",
+      "reason": "官网 www 主机仍返回页面，三家均解析到地址。保留覆盖该子域的后缀。",
+      "source": "data/geolocation-cn#L1730",
+      "published": "China.lsr#L18408 ｜ China-Native.lsr#L18119",
+      "targets": [
+        "China",
+        "China-Native"
+      ],
+      "representative": "www.homekoo.com",
+      "evidence": [
+        "https://www.homekoo.com/"
+      ]
+    },
+    {
+      "value": "qizuang.com",
+      "match": "suffix",
+      "policy": "preserve",
+      "finding": "别名链返回 NXDOMAIN",
+      "reason": "官网 www 主机仍返回页面，三家均解析到地址。保留覆盖该子域的后缀。",
+      "source": "data/geolocation-cn#L2009",
+      "published": "China.lsr#L31259 ｜ China-Native.lsr#L30843",
+      "targets": [
+        "China",
+        "China-Native"
+      ],
+      "representative": "www.qizuang.com",
+      "evidence": [
+        "https://www.qizuang.com/"
+      ]
+    },
+    {
+      "value": "wsdownload.hdslb.net",
+      "match": "exact",
+      "policy": "preserve",
+      "finding": "别名链返回 NXDOMAIN",
+      "reason": "哔哩哔哩下载中心仍含此主机，三方均无有效链尾地址。保留精确范围，核对下载入口是否已替换。",
+      "source": ".ruleset/registry/normal-services.json#L3119",
+      "published": "Android Downloads.lsr#L7 ｜ Bilibili.lsr#L8",
+      "targets": [
+        "Android Downloads",
+        "Bilibili"
+      ],
+      "evidence": [
+        "https://app.bilibili.com/"
+      ]
+    },
+    {
+      "value": "ebank.95559.com.cn",
+      "match": "exact",
+      "policy": "preserve",
+      "finding": "四类记录无数据",
+      "reason": "交通银行官网的“上门服务客户申请”仍链接该主机。未登录或测试交易。",
+      "source": ".ruleset/registry/service-endpoints.json#L2717",
+      "published": "Bank of Communications.lsr#L9",
+      "targets": [
+        "Bank of Communications"
+      ],
+      "evidence": [
+        "https://www.bankcomm.com/BankCommSite/default.shtml"
+      ]
+    },
+    {
+      "value": "iachina.cn",
+      "match": "suffix",
+      "policy": "preserve",
+      "finding": "四类记录无数据",
+      "reason": "中国保险行业协会官网的 www 主机能解析。保留后缀覆盖。",
+      "source": "data/geolocation-cn#L64",
+      "published": "China.lsr#L19572 ｜ China-Native.lsr#L19278",
+      "targets": [
+        "China",
+        "China-Native"
+      ],
+      "representative": "www.iachina.cn",
+      "evidence": [
+        "https://www.iachina.cn/"
+      ]
+    },
+    {
+      "value": "notify.windows.com",
+      "match": "suffix",
+      "policy": "preserve",
+      "finding": "四类记录无数据",
+      "reason": "微软 WNS 防火墙清单明列 *.notify.windows.com。保留服务子域，裸域可无地址。",
+      "source": ".ruleset/registry/review-decisions.json#L353",
+      "published": "China.lsr#L28403 ｜ Foreign Direct.lsr#L391 ｜ Microsoft.lsr#L475 ｜ Windows Push Notifications.lsr#L6",
+      "targets": [
+        "China",
+        "Foreign Direct",
+        "Microsoft",
+        "Windows Push Notifications"
+      ],
+      "evidence": [
+        "https://learn.microsoft.com/en-us/windows/apps/develop/notifications/push-notifications/firewall-allowlist-config"
+      ]
+    },
+    {
+      "value": "ks3-cn-beijing-internal.ksyuncs.com",
+      "match": "suffix",
+      "policy": "storage",
+      "finding": "KS3 内网端点",
+      "reason": "金山云 KS3 中国（北京），见 mainland-storage.json。KS3 内网端点，不能从地址段推断用户客户端接管了 DNS。 只观察，异常按周复查，不累计退役证据。",
+      "source": ".ruleset/registry/mainland-storage.json#L474",
+      "published": "China.lsr#L23377 ｜ China-Native.lsr#L23060 ｜ kingsoft.lsr#L27",
+      "evidence": [
+        "https://docs.ksyun.com/documents/6761"
+      ]
+    },
+    {
+      "value": "ks3-cn-guangzhou-internal.ksyuncs.com",
+      "match": "suffix",
+      "policy": "storage",
+      "finding": "KS3 内网端点",
+      "reason": "金山云 KS3 中国（广州），见 mainland-storage.json。KS3 内网端点，不能从地址段推断用户客户端接管了 DNS。 只观察，异常按周复查，不累计退役证据。",
+      "source": ".ruleset/registry/mainland-storage.json#L482",
+      "published": "China.lsr#L23379 ｜ China-Native.lsr#L23062 ｜ kingsoft.lsr#L29",
+      "evidence": [
+        "https://docs.ksyun.com/documents/6761"
+      ]
+    },
+    {
+      "value": "ks3-cn-ningxia-internal.ksyuncs.com",
+      "match": "suffix",
+      "policy": "storage",
+      "finding": "KS3 内网端点",
+      "reason": "金山云 KS3 中国（宁夏），见 mainland-storage.json。KS3 内网端点，不能从地址段推断用户客户端接管了 DNS。 只观察，异常按周复查，不累计退役证据。",
+      "source": ".ruleset/registry/mainland-storage.json#L494",
+      "published": "China.lsr#L23381 ｜ China-Native.lsr#L23064 ｜ kingsoft.lsr#L31",
+      "evidence": [
+        "https://docs.ksyun.com/documents/6761"
+      ]
+    },
+    {
+      "value": "ks3-cn-qinghai-internal.ksyuncs.com",
+      "match": "suffix",
+      "policy": "storage",
+      "finding": "KS3 内网端点",
+      "reason": "金山云 KS3 中国（青海），见 mainland-storage.json。KS3 内网端点，不能从地址段推断用户客户端接管了 DNS。 只观察，异常按周复查，不累计退役证据。",
+      "source": ".ruleset/registry/mainland-storage.json#L486",
+      "published": "China.lsr#L23383 ｜ China-Native.lsr#L23066 ｜ kingsoft.lsr#L33",
+      "evidence": [
+        "https://docs.ksyun.com/documents/6761"
+      ]
+    },
+    {
+      "value": "ks3-cn-qingyang-internal.ksyuncs.com",
+      "match": "suffix",
+      "policy": "storage",
+      "finding": "KS3 内网端点",
+      "reason": "金山云 KS3 中国（庆阳），见 mainland-storage.json。KS3 内网端点，不能从地址段推断用户客户端接管了 DNS。 只观察，异常按周复查，不累计退役证据。",
+      "source": ".ruleset/registry/mainland-storage.json#L490",
+      "published": "China.lsr#L23385 ｜ China-Native.lsr#L23068 ｜ kingsoft.lsr#L35",
+      "evidence": [
+        "https://docs.ksyun.com/documents/6761"
+      ]
+    },
+    {
+      "value": "ks3-cn-shanghai-internal.ksyuncs.com",
+      "match": "suffix",
+      "policy": "storage",
+      "finding": "KS3 内网端点",
+      "reason": "金山云 KS3 中国（上海），见 mainland-storage.json。KS3 内网端点，不能从地址段推断用户客户端接管了 DNS。 只观察，异常按周复查，不累计退役证据。",
+      "source": ".ruleset/registry/mainland-storage.json#L478",
+      "published": "China.lsr#L23387 ｜ China-Native.lsr#L23070 ｜ kingsoft.lsr#L37",
+      "evidence": [
+        "https://docs.ksyun.com/documents/6761"
+      ]
+    },
+    {
+      "value": "cn-bj.ufileos.com",
+      "match": "suffix",
+      "policy": "storage",
+      "finding": "四类记录无数据",
+      "reason": "UCloud US3 华北（北京2） ｜ 紫光云 North China(Beijing2)，见 mainland-storage.json。 只观察，异常按周复查，不累计退役证据。",
+      "source": ".ruleset/registry/mainland-storage.json#L611 ｜ .ruleset/registry/mainland-storage.json#L1525",
+      "published": "China.lsr#L9474 ｜ China-Native.lsr#L9209 ｜ Unicloud.lsr#L6 ｜ ucloud.lsr#L10",
+      "evidence": [
+        "https://docs.ucloud.cn/ufile/introduction/region",
+        "https://docs.ziguang.unicloud.com/zh/docs/ufile/introduction/region"
+      ]
+    },
+    {
+      "value": "cn-gd.ufileos.com",
+      "match": "suffix",
+      "policy": "storage",
+      "finding": "四类记录无数据",
+      "reason": "UCloud US3 华南（广州） ｜ 紫光云 South China(Guangzhou)，见 mainland-storage.json。 只观察，异常按周复查，不累计退役证据。",
+      "source": ".ruleset/registry/mainland-storage.json#L629 ｜ .ruleset/registry/mainland-storage.json#L1541",
+      "published": "China.lsr#L9487 ｜ China-Native.lsr#L9222 ｜ Unicloud.lsr#L7 ｜ ucloud.lsr#L11",
+      "evidence": [
+        "https://docs.ucloud.cn/ufile/introduction/region",
+        "https://docs.ziguang.unicloud.com/zh/docs/ufile/introduction/region"
+      ]
+    },
+    {
+      "value": "cn-sh2.ufileos.com",
+      "match": "suffix",
+      "policy": "storage",
+      "finding": "四类记录无数据",
+      "reason": "UCloud US3 上海 ｜ 紫光云 East China(Shanghai2)，见 mainland-storage.json。 只观察，异常按周复查，不累计退役证据。",
+      "source": ".ruleset/registry/mainland-storage.json#L623 ｜ .ruleset/registry/mainland-storage.json#L1537",
+      "published": "China.lsr#L9499 ｜ China-Native.lsr#L9234 ｜ Unicloud.lsr#L8 ｜ ucloud.lsr#L13",
+      "evidence": [
+        "https://docs.ucloud.cn/ufile/introduction/region",
+        "https://docs.ziguang.unicloud.com/zh/docs/ufile/introduction/region"
+      ]
+    },
+    {
+      "value": "cn-wlcb.ufileos.com",
+      "match": "suffix",
+      "policy": "storage",
+      "finding": "四类记录无数据",
+      "reason": "UCloud US3 华北（乌兰察布） ｜ 紫光云 North China(Wlcb)，见 mainland-storage.json。 只观察，异常按周复查，不累计退役证据。",
+      "source": ".ruleset/registry/mainland-storage.json#L617 ｜ .ruleset/registry/mainland-storage.json#L1531",
+      "published": "China.lsr#L9504 ｜ China-Native.lsr#L9239 ｜ Unicloud.lsr#L9 ｜ ucloud.lsr#L14",
+      "evidence": [
+        "https://docs.ucloud.cn/ufile/introduction/region",
+        "https://docs.ziguang.unicloud.com/zh/docs/ufile/introduction/region"
+      ]
+    },
+    {
+      "value": "adash.man.aliyuncs.com",
+      "match": "suffix",
+      "policy": "blocker",
+      "finding": "别名链返回 NXDOMAIN",
+      "reason": "已在 Ads、Privacy、Telemetry 发布，维持拦截。",
+      "source": "data/aliyun#L88",
+      "published": "Ads.lsr#L3626 ｜ Privacy.lsr#L1434 ｜ Telemetry.lsr#L79"
+    },
+    {
+      "value": "ad.intl.xiaomi.com",
+      "match": "suffix",
+      "policy": "blocker",
+      "finding": "四类记录无数据",
+      "reason": "实际仅在 Ads 发布，没有加入 Xiaomi 或中国直连。",
+      "source": "data/xiaomi#L66",
+      "published": "Ads.lsr#L3605"
+    },
+    {
+      "value": "tjqonline.cn",
+      "match": "suffix",
+      "policy": "blocker",
+      "finding": "四类记录无数据",
+      "reason": "实际在 Ads 和 Hijacking 发布，维持拦截。",
+      "source": "data/xiaomi#L82",
+      "published": "Ads.lsr#L4399 ｜ Hijacking.lsr#L6"
+    },
+    {
+      "value": "qtmojo.com",
+      "match": "suffix",
+      "policy": "blocker",
+      "finding": "权威无响应或超时",
+      "reason": "只出现在 Ads。维持现有拦截范围。",
+      "source": "data/geolocation-cn#L2016",
+      "published": "Ads.lsr#L4288"
+    },
+    {
+      "value": "52z.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L1353",
+      "published": "China.lsr#L1927 ｜ China-Native.lsr#L1818"
+    },
+    {
+      "value": "55bbs.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L1357",
+      "published": "China.lsr#L1956 ｜ China-Native.lsr#L1847"
+    },
+    {
+      "value": "95095.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/alibaba#L29",
+      "published": "Alibaba.lsr#L23 ｜ China.lsr#L2636 ｜ China-Native.lsr#L2527"
+    },
+    {
+      "value": "akcdn.com.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/akamai#L68",
+      "published": "Akamai.lsr#L73 ｜ Akamai CN.lsr#L7 ｜ China.lsr#L3837 ｜ Foreign Direct.lsr#L124"
+    },
+    {
+      "value": "alikmd.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/alibaba#L55",
+      "published": "Alibaba.lsr#L64 ｜ China.lsr#L3992 ｜ China-Native.lsr#L3871"
+    },
+    {
+      "value": "alitianji.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/alibaba#L73",
+      "published": "Alibaba.lsr#L86 ｜ China.lsr#L4052 ｜ China-Native.lsr#L3931"
+    },
+    {
+      "value": "b3itech.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/azure#L74",
+      "published": "Azure CN.lsr#L46 ｜ China.lsr#L5146 ｜ Foreign Direct.lsr#L229 ｜ Microsoft.lsr#L141 ｜ Microsoft CN.lsr#L57"
+    },
+    {
+      "value": "bdeglb.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/volcengine#L11",
+      "published": "ByteDance.lsr#L53 ｜ China.lsr#L5660 ｜ China-Native.lsr#L5436 ｜ Volcengine.lsr#L16"
+    },
+    {
+      "value": "bdegtm.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/volcengine#L14",
+      "published": "ByteDance.lsr#L56 ｜ China.lsr#L5663 ｜ China-Native.lsr#L5439 ｜ Volcengine.lsr#L19"
+    },
+    {
+      "value": "bihu.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L1452",
+      "published": "China.lsr#L6047 ｜ China-Native.lsr#L5815"
+    },
+    {
+      "value": "citv.net.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L15",
+      "published": "China.lsr#L8886 ｜ China-Native.lsr#L8633 ｜ cctv.lsr#L20"
+    },
+    {
+      "value": "cnms.net.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L17",
+      "published": "China.lsr#L9627 ｜ China-Native.lsr#L9362 ｜ cctv.lsr#L22"
+    },
+    {
+      "value": "coindog.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L1530",
+      "published": "China.lsr#L9795 ｜ China-Native.lsr#L9530"
+    },
+    {
+      "value": "dajie.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L1554",
+      "published": "China.lsr#L10788 ｜ China-Native.lsr#L10522"
+    },
+    {
+      "value": "downcc.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L1591",
+      "published": "China.lsr#L12155 ｜ China-Native.lsr#L11883"
+    },
+    {
+      "value": "downyi.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L1593",
+      "published": "China.lsr#L12161 ｜ China-Native.lsr#L11889"
+    },
+    {
+      "value": "gjgbdszt.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L22",
+      "published": "China.lsr#L16018 ｜ China-Native.lsr#L15738 ｜ cctv.lsr#L27"
+    },
+    {
+      "value": "gjgbdszt.com.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L23",
+      "published": "China.lsr#L16019 ｜ China-Native.lsr#L15739 ｜ cctv.lsr#L28"
+    },
+    {
+      "value": "gjgbdszt.net.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L24",
+      "published": "China.lsr#L16020 ｜ China-Native.lsr#L15740 ｜ cctv.lsr#L29"
+    },
+    {
+      "value": "hackinn.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L1699",
+      "published": "China.lsr#L17234 ｜ China-Native.lsr#L16947"
+    },
+    {
+      "value": "intelrealsense.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/intel#L205",
+      "published": "China.lsr#L20550 ｜ Foreign Direct.lsr#L314 ｜ Intel.lsr#L214 ｜ Intel CN.lsr#L8"
+    },
+    {
+      "value": "lingshoujia.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/alibaba#L193",
+      "published": "Alibaba.lsr#L242 ｜ China.lsr#L24773 ｜ China-Native.lsr#L24455"
+    },
+    {
+      "value": "lvmama.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L1882",
+      "published": "China.lsr#L25243 ｜ China-Native.lsr#L24920"
+    },
+    {
+      "value": "msidlabpbmc.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/azure#L106",
+      "published": "Azure CN.lsr#L62 ｜ China.lsr#L27180 ｜ Foreign Direct.lsr#L366 ｜ Microsoft.lsr#L454 ｜ Microsoft CN.lsr#L94"
+    },
+    {
+      "value": "o365files.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/microsoft#L221",
+      "published": "China.lsr#L28597 ｜ Foreign Direct.lsr#L397 ｜ Microsoft.lsr#L483 ｜ Microsoft CN.lsr#L98"
+    },
+    {
+      "value": "phpwind.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/alibaba#L124",
+      "published": "Alibaba.lsr#L317 ｜ China.lsr#L29881 ｜ China-Native.lsr#L29477"
+    },
+    {
+      "value": "phpwind.net",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/alibaba#L125",
+      "published": "Alibaba.lsr#L318 ｜ China.lsr#L29882 ｜ China-Native.lsr#L29478"
+    },
+    {
+      "value": "shang360.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L2040",
+      "published": "China.lsr#L34242 ｜ China-Native.lsr#L33814"
+    },
+    {
+      "value": "taobao.net",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "Google 曾提示别名或委派循环、解析次数过多等可能，同时记录拒答。无法认定发生循环。",
+      "source": "data/alibaba#L197",
+      "published": "Alibaba.lsr#L342 ｜ China.lsr#L36654 ｜ China-Native.lsr#L36213"
+    },
+    {
+      "value": "taobizhong.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/alibaba#L200",
+      "published": "Alibaba.lsr#L345 ｜ China.lsr#L36660 ｜ China-Native.lsr#L36219"
+    },
+    {
+      "value": "teslamotors.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/tesla#L7",
+      "published": "China.lsr#L37680 ｜ Foreign Direct.lsr#L451 ｜ Tesla.lsr#L12 ｜ Tesla CN.lsr#L8"
+    },
+    {
+      "value": "tmalltv.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/alibaba#L210",
+      "published": "Alibaba.lsr#L357 ｜ China.lsr#L38375 ｜ China-Native.lsr#L37930"
+    },
+    {
+      "value": "toplife.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/jd#L227",
+      "published": "China.lsr#L38577 ｜ China-Native.lsr#L38132 ｜ JD.lsr#L178"
+    },
+    {
+      "value": "tvcc.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L34",
+      "published": "China.lsr#L39222 ｜ China-Native.lsr#L38774 ｜ cctv.lsr#L39"
+    },
+    {
+      "value": "tvcc.com.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L35",
+      "published": "China.lsr#L39223 ｜ China-Native.lsr#L38775 ｜ cctv.lsr#L40"
+    },
+    {
+      "value": "vaptcha.net",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "0.vaptcha.net 三方均未解析。未能独立验证它目前是否为官方接入点，此样本仅作参考。",
+      "source": "data/vaptcha#L2",
+      "published": "China.lsr#L40173 ｜ China-Native.lsr#L39721 ｜ vaptcha.lsr#L7",
+      "evidence": [
+        "https://en.vaptcha.com/document/faq.html"
+      ]
+    },
+    {
+      "value": "volcmcdnalias1.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/volcengine#L228",
+      "published": "ByteDance.lsr#L782 ｜ China.lsr#L40748 ｜ China-Native.lsr#L40290 ｜ Volcengine.lsr#L256"
+    },
+    {
+      "value": "volcmcdnalias2.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/volcengine#L229",
+      "published": "ByteDance.lsr#L783 ｜ China.lsr#L40749 ｜ China-Native.lsr#L40291 ｜ Volcengine.lsr#L257"
+    },
+    {
+      "value": "webex.com.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "另查公开站点 www.webex.com.cn，三方也都未返回可用地址。需核对思科中国区接入要求。",
+      "source": "data/webex#L11",
+      "published": "China.lsr#L41328 ｜ Cisco.lsr#L118 ｜ Cisco CN.lsr#L9 ｜ Foreign Direct.lsr#L466",
+      "evidence": [
+        "https://www.webex.com.cn/"
+      ]
+    },
+    {
+      "value": "xfdown.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L2213",
+      "published": "China.lsr#L42998 ｜ China-Native.lsr#L42534"
+    },
+    {
+      "value": "xiami.fm",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/alibaba#L228",
+      "published": "Alibaba.lsr#L376 ｜ China.lsr#L43138 ｜ China-Native.lsr#L42674"
+    },
+    {
+      "value": "xiazaiba.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L2227",
+      "published": "China.lsr#L43511 ｜ China-Native.lsr#L43047"
+    },
+    {
+      "value": "xinlingshou.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/alibaba#L137",
+      "published": "Alibaba.lsr#L379 ｜ China.lsr#L43739 ｜ China-Native.lsr#L43275"
+    },
+    {
+      "value": "xn--fiq53l6wcx3kp9bc7joo6apn8a.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L44",
+      "published": "China.lsr#L44485 ｜ China-Native.lsr#L44019 ｜ cctv.lsr#L41"
+    },
+    {
+      "value": "xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L45",
+      "published": "China.lsr#L44486 ｜ China-Native.lsr#L44020 ｜ cctv.lsr#L42"
+    },
+    {
+      "value": "xn--fiq53l90et9fpncc7joo6apn8a.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L46",
+      "published": "China.lsr#L44487 ｜ China-Native.lsr#L44021 ｜ cctv.lsr#L43"
+    },
+    {
+      "value": "xn--kprv4ewxfr9cpxcc7joo6apn8a.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L47",
+      "published": "China.lsr#L44490 ｜ China-Native.lsr#L44023 ｜ cctv.lsr#L44"
+    },
+    {
+      "value": "xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L48",
+      "published": "China.lsr#L44491 ｜ China-Native.lsr#L44024 ｜ cctv.lsr#L45"
+    },
+    {
+      "value": "zggbdszt.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L38",
+      "published": "China.lsr#L47324 ｜ China-Native.lsr#L46849 ｜ cctv.lsr#L48"
+    },
+    {
+      "value": "zggbdszt.com.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L39",
+      "published": "China.lsr#L47325 ｜ China-Native.lsr#L46850 ｜ cctv.lsr#L49"
+    },
+    {
+      "value": "zggbdszt.net.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L40",
+      "published": "China.lsr#L47326 ｜ China-Native.lsr#L46851 ｜ cctv.lsr#L50"
+    },
+    {
+      "value": "zygbdszt.net.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "上游拒答",
+      "reason": "同一上游组的多个名称同时出现拒答。按组核对权威托管和用途，不能据此批量退役。",
+      "source": "data/cctv#L41",
+      "published": "China.lsr#L48506 ｜ China-Native.lsr#L48030 ｜ cctv.lsr#L51"
+    },
+    {
+      "value": "51ctocdn.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "别名链返回 NXDOMAIN",
+      "reason": "保留现有后缀，复核当前业务子域或别名指向，不能以链尾缺失直接退役原名。",
+      "source": "data/geolocation-cn#L413",
+      "published": "China.lsr#L1683 ｜ China-Native.lsr#L1574"
+    },
+    {
+      "value": "cyctapp.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "别名链返回 NXDOMAIN",
+      "reason": "保留现有后缀，复核当前业务子域或别名指向，不能以链尾缺失直接退役原名。",
+      "source": "data/geolocation-cn#L654",
+      "published": "China.lsr#L10598 ｜ China-Native.lsr#L10332"
+    },
+    {
+      "value": "cyctapp.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "别名链返回 NXDOMAIN",
+      "reason": "保留现有后缀，复核当前业务子域或别名指向，不能以链尾缺失直接退役原名。",
+      "source": "data/geolocation-cn#L655",
+      "published": "China.lsr#L10599 ｜ China-Native.lsr#L10333"
+    },
+    {
+      "value": "gzyctyxgs.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "别名链返回 NXDOMAIN",
+      "reason": "保留现有后缀，复核当前业务子域或别名指向，不能以链尾缺失直接退役原名。",
+      "source": "data/geolocation-cn#L657",
+      "published": "China.lsr#L17147 ｜ China-Native.lsr#L16860"
+    },
+    {
+      "value": "matpool.net",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "别名链返回 NXDOMAIN",
+      "reason": "保留现有后缀，复核当前业务子域或别名指向，不能以链尾缺失直接退役原名。",
+      "source": "data/8btc#L5",
+      "published": "8btc.lsr#L10 ｜ China.lsr#L25691 ｜ China-Native.lsr#L25360"
+    },
+    {
+      "value": "shopss.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "别名链返回 NXDOMAIN",
+      "reason": "保留现有后缀，复核当前业务子域或别名指向，不能以链尾缺失直接退役原名。",
+      "source": "data/jushuitan#L18",
+      "published": "China.lsr#L34670 ｜ China-Native.lsr#L34240 ｜ jushuitan.lsr#L23"
+    },
+    {
+      "value": "yangct.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "别名链返回 NXDOMAIN",
+      "reason": "保留现有后缀，复核当前业务子域或别名指向，不能以链尾缺失直接退役原名。",
+      "source": "data/geolocation-cn#L658",
+      "published": "China.lsr#L45105 ｜ China-Native.lsr#L44631"
+    },
+    {
+      "value": "frontier-lark-lb-v3.lf.bytelb.net",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "四类记录无数据",
+      "reason": "固定上游注释指向字节负载均衡。待核实飞书实际连接，不扩到共享父域。",
+      "source": "data/lark-global#L1",
+      "published": "Feishu.lsr#L50"
+    },
+    {
+      "value": "game234.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "四类记录无数据",
+      "reason": "连续空答复时按周复查，核对实际业务子域。",
+      "source": "data/geolocation-cn#L1651",
+      "published": "China.lsr#L15453 ｜ China-Native.lsr#L15175"
+    },
+    {
+      "value": "larksuite.com.ttdns1.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "四类记录无数据",
+      "reason": "上游为飞书相关域名，范围位于共享服务内。不扩大到父域，待核对服务链。",
+      "source": "data/lark-global#L23",
+      "published": "ByteDance.lsr#L463 ｜ China.lsr#L24091 ｜ China-Native.lsr#L23774 ｜ Feishu.lsr#L76"
+    },
+    {
+      "value": "larksuite.com.ttdns2.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "四类记录无数据",
+      "reason": "上游为飞书相关域名，范围位于共享服务内。不扩大到父域，待核对服务链。",
+      "source": "data/lark-global#L24",
+      "published": "ByteDance.lsr#L464 ｜ China.lsr#L24092 ｜ China-Native.lsr#L23775 ｜ Feishu.lsr#L77"
+    },
+    {
+      "value": "lenovo.com.cdn.cloudflare.net",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "四类记录无数据",
+      "reason": "名称位于共享 CDN 下，未取得当前业务引用。保留原范围，不扩至整个 CDN。",
+      "source": "data/lenovo#L88",
+      "published": "China.lsr#L24394 ｜ China-Native.lsr#L24076 ｜ lenovo.lsr#L28"
+    },
+    {
+      "value": "oppocolor.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "四类记录无数据",
+      "reason": "连续空答复时按周复查，核对实际业务子域。",
+      "source": "data/oppo#L24",
+      "published": "China.lsr#L29109 ｜ China-Native.lsr#L28714 ｜ OPPO.lsr#L57"
+    },
+    {
+      "value": "oppocoloros.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "四类记录无数据",
+      "reason": "连续空答复时按周复查，核对实际业务子域。",
+      "source": "data/oppo#L25",
+      "published": "China.lsr#L29110 ｜ China-Native.lsr#L28715 ｜ OPPO.lsr#L58"
+    },
+    {
+      "value": "qhres.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "四类记录无数据",
+      "reason": "本轮静态页面未能独立核实具体资源子域。保留原范围，后续看实际资源请求。",
+      "source": "data/qihoo360#L63",
+      "published": "China.lsr#L30861 ｜ China-Native.lsr#L30445 ｜ qihoo360.lsr#L78"
+    },
+    {
+      "value": "shuoshuokong.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "四类记录无数据",
+      "reason": "连续空答复时按周复查，核对实际业务子域。",
+      "source": "data/geolocation-cn#L2062",
+      "published": "China.lsr#L34838 ｜ China-Native.lsr#L34408"
+    },
+    {
+      "value": "xzking.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "四类记录无数据",
+      "reason": "连续空答复时按周复查，核对实际业务子域。",
+      "source": "data/geolocation-cn#L2248",
+      "published": "China.lsr#L45029 ｜ China-Native.lsr#L44558"
+    },
+    {
+      "value": "berui.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L1445",
+      "published": "China.lsr#L5873 ｜ China-Native.lsr#L5641"
+    },
+    {
+      "value": "chashebao.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L1485",
+      "published": "China.lsr#L8175 ｜ China-Native.lsr#L7929"
+    },
+    {
+      "value": "cnca.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L524",
+      "published": "China.lsr#L9532 ｜ China-Native.lsr#L9267"
+    },
+    {
+      "value": "deepinos.org",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/geolocation-cn#L1570",
+      "published": "China.lsr#L11244 ｜ China-Native.lsr#L10978"
+    },
+    {
+      "value": "gogokid.com.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/bytedance#L341",
+      "published": "ByteDance.lsr#L359 ｜ China.lsr#L16202 ｜ China-Native.lsr#L15921"
+    },
+    {
+      "value": "jdpaydns.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/jd#L199",
+      "published": "China.lsr#L21254 ｜ China-Native.lsr#L20941 ｜ JD.lsr#L136"
+    },
+    {
+      "value": "jzagile.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/category-education-cn#L170",
+      "published": "China.lsr#L22490 ｜ China-Native.lsr#L22176"
+    },
+    {
+      "value": "jztvnews.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/category-media-cn#L334",
+      "published": "China.lsr#L22512 ｜ China-Native.lsr#L22198"
+    },
+    {
+      "value": "larkmeetings.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "固定上游注释列为会议用途。需要现行会议服务清单或实际调用确认。",
+      "source": "data/lark-global#L7",
+      "published": "ByteDance.lsr#L449 ｜ China.lsr#L24077 ｜ China-Native.lsr#L23760 ｜ Feishu.lsr#L61"
+    },
+    {
+      "value": "larkmeetings.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "固定上游注释列为会议用途。需要现行会议服务清单或实际调用确认。",
+      "source": "data/lark-global#L8",
+      "published": "ByteDance.lsr#L450 ｜ China.lsr#L24078 ｜ China-Native.lsr#L23761 ｜ Feishu.lsr#L62"
+    },
+    {
+      "value": "larkrooms.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "固定上游注释列为会议用途。需要现行会议服务清单或实际调用确认。",
+      "source": "data/lark-global#L19",
+      "published": "ByteDance.lsr#L460 ｜ China.lsr#L24088 ｜ China-Native.lsr#L23771 ｜ Feishu.lsr#L73"
+    },
+    {
+      "value": "larkrooms.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "固定上游注释列为会议用途。需要现行会议服务清单或实际调用确认。",
+      "source": "data/lark-global#L20",
+      "published": "ByteDance.lsr#L461 ｜ China.lsr#L24089 ｜ China-Native.lsr#L23772 ｜ Feishu.lsr#L74"
+    },
+    {
+      "value": "pacmantwo.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/bytedance#L190",
+      "published": "ByteDance.lsr#L514 ｜ China.lsr#L29473 ｜ China-Native.lsr#L29077"
+    },
+    {
+      "value": "tekkenthree.com",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "保留现有范围，跨日复核。尚无独立证据证明全部相关业务停用。",
+      "source": "data/bytedance#L203",
+      "published": "ByteDance.lsr#L565 ｜ China.lsr#L37153 ｜ China-Native.lsr#L36712"
+    },
+    {
+      "value": "tesla.com.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "与 tesla.cn 分属不同域名，其他站点仍可用无法证明本后缀的现状。",
+      "source": "data/tesla#L4",
+      "published": "China.lsr#L37679 ｜ Foreign Direct.lsr#L450 ｜ Tesla.lsr#L9 ｜ Tesla CN.lsr#L7"
+    },
+    {
+      "value": "teslamotors.com.cn",
+      "match": "suffix",
+      "policy": "observe",
+      "finding": "权威无响应或超时",
+      "reason": "核对旧版车机和服务依赖，保持 Tesla 与 Tesla CN 现有范围。",
+      "source": "data/tesla#L9",
+      "published": "China.lsr#L37681 ｜ Foreign Direct.lsr#L452 ｜ Tesla.lsr#L14 ｜ Tesla CN.lsr#L9"
+    }
+  ]
+}
