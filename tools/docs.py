@@ -732,7 +732,7 @@ def compatibility(build):
         lines.append(f'| {label(c)} | {ext}' + (' / .json' if c == 'sing-box' else '') + f' | {primary} |')
     lines += ['Mihomo 和 Stash 的 Ads、pcdn 提供两种格式。完整 YAML 使用 `classical`，保留关键词、通配符和正则表达式。MRS 只收录精确域名和域名后缀。',
               'Egern 分别保存关键词、通配符和正则表达式。生成 sing-box 订阅时，工具把通配符转成正则。生成 Surge、Loon、Quantumult X 和 Shadowrocket 订阅时，工具尝试把正则转成通配符。同一条正则可能展开为多条规则，因此各客户端的条数会有差异。',
-              f'[Profiles](../Profiles/) 中的两份 Mihomo 示例和 Loon 示例沿用第三方 AdRules，并单独匹配下文的两个 B 站上报地址。Mihomo 按 Ads 组的选择处理，Loon 用本地规则拒绝。要使用本仓库的业务放行名单，Mihomo 请选用 [Ads.yaml]({raw}/Mihomo/Ads.yaml) 并设置 `behavior: classical`，Loon 请选用 [Ads.lsr]({raw}/Loon/Ads.lsr)。',
+              f'使用本仓库的广告拦截规则时，Mihomo 请选用 [Ads.yaml]({raw}/Mihomo/Ads.yaml) 并设置 `behavior: classical`，Loon 请选用 [Ads.lsr]({raw}/Loon/Ads.lsr)。',
               '## 订阅迁移', BILIBILI_GUIDE,
               '这两条 Ads 规则只匹配上报地址本身。`upos-sz-302kodo.bilivideo.com` 和 `upos-sz-302ppio.bilivideo.com` 仍在 pcdn 中。',
               '如果你用的是下表中的原订阅，请到对应的客户端页面复制新链接。使用 GeoSite 时，请改用表中的新分组名。',
@@ -822,9 +822,11 @@ def supporting_docs(build):
 
 [返回首页](../README.md)
 
-[构建任务](../.github/workflows/build-and-publish.yml) 计划在北京时间每天 03:30 运行。如果当天 03:30 起已启动过完整更新，定时任务会核对发布标记和 GitHub 运行记录。只有标记指向 `main` 最新提交的父提交，且 GitHub 确认对应构建成功时，才会跳过本轮。查询失败时会重新构建。
+[构建任务](../.github/workflows/build-and-publish.yml) 计划在北京时间每天 03:30 运行。如果当天 03:30 起已启动过完整更新，定时任务会核对发布标记和 GitHub 运行记录。核对时会跳过仅改动 `Profiles/` 的提交。如果最近一次发布后只写入了对应的发布标记，且 GitHub 确认该构建成功，任务就会跳过本轮。查询失败时会重新构建。
 
-从 `main` 手动运行会执行完整构建。推送改动命中工作流列出的路径时也会触发构建。若提交只涉及 `icons/`，任务只更新图标清单和首页数量，不写入完整更新记录。
+`Profiles/` 仅临时存放个人配置。构建和日检不读取或执行这些文件。`Mihomo/` 和 `Loon/` 中的规则订阅仍参与发布和验证。
+
+从 `main` 手动运行会执行完整构建。推送改动命中工作流列出的路径时也会触发构建。排除临时配置后，若改动只涉及 `icons/`，任务只更新图标清单和首页数量，不写入完整更新记录。
 
 北京时间每天 06:17，[只读日检](../.github/workflows/check-publication.yml) 核对[发布标记](../.ruleset/last-full-check.json)和对应的 GitHub 运行记录。它检查更新时间、发布提交、分支、工作流、触发方式、运行编号、重试次数和成功状态。实际启动时间取决于 GitHub 调度。构建失败后，可从 `main` 手动重跑构建，成功后再运行日检。
 

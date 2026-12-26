@@ -19,7 +19,7 @@ Mihomo 和 Stash 的 Ads、pcdn 提供两种格式。完整 YAML 使用 `classic
 
 Egern 分别保存关键词、通配符和正则表达式。生成 sing-box 订阅时，工具把通配符转成正则。生成 Surge、Loon、Quantumult X 和 Shadowrocket 订阅时，工具尝试把正则转成通配符。同一条正则可能展开为多条规则，因此各客户端的条数会有差异。
 
-[Profiles](../Profiles/) 中的两份 Mihomo 示例和 Loon 示例沿用第三方 AdRules，并单独匹配下文的两个 B 站上报地址。Mihomo 按 Ads 组的选择处理，Loon 用本地规则拒绝。要使用本仓库的业务放行名单，Mihomo 请选用 [Ads.yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ads.yaml) 并设置 `behavior: classical`，Loon 请选用 [Ads.lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ads.lsr)。
+使用本仓库的广告拦截规则时，Mihomo 请选用 [Ads.yaml](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ads.yaml) 并设置 `behavior: classical`，Loon 请选用 [Ads.lsr](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ads.lsr)。
 
 ## 订阅迁移
 

@@ -1,7 +1,5 @@
 import json
 from pathlib import Path
-import shutil
-import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -20,10 +18,6 @@ from pcdn import Rules
 def canonical(name):
     source = ROOT / f'.ruleset/canonical/{name}.canonical.txt'
     return parse_canonical_lines(source.read_text('utf-8-sig').splitlines(), source=source, shorthand=False)
-
-
-def mihomo_profile():
-    return yaml.safe_load((ROOT / 'Profiles/mihomo config.yaml').read_bytes())
 
 
 class PublicationPolicyTests(unittest.TestCase):
@@ -256,6 +250,7 @@ class PublicationPolicyTests(unittest.TestCase):
         workflow = yaml.safe_load((ROOT/'.github/workflows/build-and-publish.yml').read_text('utf-8'))
         triggers = workflow.get('on', workflow.get(True))
         self.assertEqual(triggers['schedule'], [{'cron': '30 19 * * *'}])
+        self.assertNotIn('Profiles/**', triggers['push']['paths'])
         self.assertFalse(workflow['concurrency'].get('cancel-in-progress'))
         steps = workflow['jobs']['build']['steps']
         gate = next(i for i, s in enumerate(steps) if 'daily_refresh.py gate' in s.get('run',''))
@@ -298,7 +293,7 @@ class PublicationPolicyTests(unittest.TestCase):
         self.assertEqual(workflow['permissions'], {'contents': 'read', 'actions': 'read'})
         checkout, check = workflow['jobs']['check']['steps']
         self.assertEqual(checkout['with']['ref'], 'main')
-        self.assertGreaterEqual(checkout['with']['fetch-depth'], 2)
+        self.assertEqual(checkout['with']['fetch-depth'], 0)
         self.assertFalse(checkout['with']['persist-credentials'])
         self.assertIn('tools/daily_refresh.py check', check['run'])
         self.assertFalse(check.get('continue-on-error'))
@@ -399,58 +394,21 @@ class PublicationPolicyTests(unittest.TestCase):
             for host in ('not' + root, root + '.invalid', 'www.' + root + '.invalid'):
                 self.assertFalse(_current_covers('exact', host, scope), host)
 
-    def test_profiles_keep_bilibili_reporting_blocked_when_external_ads_lacks_both_hosts(self):
-        rules = mihomo_profile()['rules']
-        loon = (ROOT / 'Profiles/Loon Profile.lcf').read_text('utf-8').splitlines()
-        local = loon[loon.index('[Rule]') + 1:loon.index('FINAL,兜底策略')]
-        for host in ('data.bilibili.com', 'dataflow.biliapi.com'):
-            self.assertIn(f'DOMAIN,{host},Ads', rules[:rules.index('RULE-SET,China,DIRECT')])
-            self.assertIn(f'DOMAIN,{host},REJECT', local)
-            self.assertFalse(any(rule.startswith(f'DOMAIN-SUFFIX,{host},') for rule in rules + local))
-
-    def test_profiles_route_joybuy_root_between_blockers_and_china(self):
-        rules = mihomo_profile()['rules']
-        entry = rules.index('DOMAIN,joybuy.es,国际电商')
-        for name in ('pcdn', 'Privacy', 'Ads'):
-            self.assertLess(rules.index(f'RULE-SET,{name},{name}'), entry)
-        self.assertEqual(rules[entry + 1], 'DOMAIN,joybuy.es,REJECT')
-        self.assertLess(entry + 1, rules.index('RULE-SET,China,DIRECT'))
-        self.assertFalse(any(r.startswith('DOMAIN-SUFFIX,joybuy.es,') for r in rules))
+    def test_joybuy_keeps_exact_commerce_and_independent_regional_membership(self):
         self.assertEqual(canonical('JoyBuy'), {('exact', 'joybuy.es')})
         self.assertIn(('exact', 'joybuy.es'), canonical('E-commerce'))
         for name in ('JD', 'China', 'China-Native'):
             self.assertIn(('suffix', 'joybuy.es'), canonical(name))
 
-        loon = (ROOT / 'Profiles/Loon Profile.lcf').read_text('utf-8').splitlines()
-        remote = loon[loon.index('[Remote Rule]') + 1:]
-        base = 'https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/'
-        entry = remote.index(base + 'JoyBuy.lsr,policy=国际电商,tag=JoyBuy,enabled=true')
-        for name in ('pcdn', 'Privacy', 'Ads'):
-            self.assertTrue(any(f',tag={name},enabled=true' in line for line in remote[:entry]))
-        self.assertLess(entry, remote.index(base + 'China.lsr,policy=DIRECT,tag=China,enabled=true'))
-
-    def test_mihomo_uses_china_and_google_subscriptions_before_fallback(self):
-        from service_policy import verify_google_regions
-        config = mihomo_profile()
-        rules, providers = config['rules'], config['rule-providers']
-        for name in ('China', 'Google'):
-            self.assertEqual(providers[name]['behavior'], 'domain')
-            self.assertTrue(providers[name]['url'].endswith(f'/Mihomo/{name}.mrs'))
-        china = rules.index('RULE-SET,China,DIRECT')
-        google = rules.index('RULE-SET,Google,Google')
-        self.assertLess(china, google)
-        self.assertLess(rules.index('RULE-SET,AI Intl,国际AI'), google)
-        self.assertEqual(rules[google + 1], 'RULE-SET,Google,REJECT')
-        self.assertLess(google, rules.index('NETWORK,TCP,兜底策略'))
+    def test_china_covers_upload_hosts_without_claiming_all_aliyun_storage(self):
         china_scope = canonical('China')
         for host in ('uplb.115.com', 'up-file.115.com', 'fhnfile.oss-cn-shenzhen.aliyuncs.com'):
             self.assertTrue(_current_covers('exact', host, china_scope), host)
-            self.assertNotIn(f'DOMAIN,{host},DIRECT', rules)
         self.assertFalse(_current_covers('suffix', 'aliyuncs.com', china_scope))
-        self.assertFalse(any(r.startswith('DOMAIN-SUFFIX,') and 'aliyuncs.com' in r for r in rules))
+
+    def test_google_subscription_includes_reviewed_regional_suffixes(self):
+        from service_policy import verify_google_regions
         verify_google_regions(canonical('Google'))
-        self.assertNotIn('Google Regions', providers)
-        self.assertFalse(any('Google Regions' in rule for rule in rules))
 
     def test_reviewed_entries_do_not_expand_to_unverified_subdomains(self):
         for name, host in [('PayPal', 'paypal-support.com'), ('Payments Intl', 'paypal-support.com'),
@@ -477,41 +435,6 @@ class PublicationPolicyTests(unittest.TestCase):
         for name, host in [('JD Cloud', 'vm.jdcloud-api.com'), ('Kuaishou', 'ppg.kwai-pro.com')]:
             self.assertIn(('exact', host), canonical(name))
             self.assertFalse(_current_covers('exact', host, native | china | canonical('JD')))
-
-    def run_mihomo_override(self, config):
-        if not shutil.which('node'):
-            self.skipTest('Node.js required to execute the Mihomo override')
-        profile = ROOT / 'Profiles/mihomo config.js'
-        script = """
-            const fs = require('fs');
-            const code = fs.readFileSync(process.argv[1], 'utf8');
-            const main = new Function('console', code + ';return main')({log() {}});
-            const config = JSON.parse(fs.readFileSync(0, 'utf8'));
-            process.stdout.write(JSON.stringify(main(config)));
-        """
-        return json.loads(subprocess.check_output(['node', '-e', script, str(profile)],
-                                                 input=json.dumps(config).encode(), timeout=10))
-
-    def test_mihomo_only_keeps_groups_needed_by_surviving_nodes(self):
-        generated = self.run_mihomo_override({
-            'proxies': [None, {'name': '剩余流量', 'dialer-proxy': 'unused'},
-                        {'name': 'HK01', 'dialer-proxy': 'relay'}, {'name': 'JP02'}],
-            'proxy-groups': [{'name': 'unused', 'type': 'select', 'proxies': ['剩余流量']},
-                             {'name': 'relay', 'type': 'select', 'proxies': ['JP02']}],
-        })
-        groups = {group['name']: group for group in generated['proxy-groups']}
-        self.assertNotIn('unused', list(groups))
-        self.assertEqual(groups['relay']['proxies'], ['JP02'])
-        self.assertEqual([node['name'] for node in generated['proxies']], ['HK01', 'JP02'])
-
-    def test_mihomo_override_and_yaml_have_same_domain_order(self):
-        generated = self.run_mihomo_override([{'name': 'HK01'}])
-        expected = mihomo_profile()
-        self.assertEqual(generated['rule-providers'], expected['rule-providers'])
-
-        def domain_rules(rules):
-            return [rule for rule in rules if not rule.endswith(',no-resolve')]
-        self.assertEqual(domain_rules(generated['rules']), domain_rules(expected['rules']))
 
     def test_brand_service_can_also_have_a_foreign_direct_route(self):
         from review import apply_domains

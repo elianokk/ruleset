@@ -11,6 +11,7 @@ BEIJING = dt.timezone(dt.timedelta(hours=8))
 ROOT = Path(__file__).resolve().parents[1]
 STATE = ROOT / '.ruleset'
 MARKER = STATE / 'last-full-check.json'
+PUBLICATION_PATHS = ('.', ':(top,exclude)Profiles/')
 EVENTS = ('schedule', 'push', 'workflow_dispatch')
 
 
@@ -50,7 +51,10 @@ def should_skip(event, now, record, *, cutoff=None):
 
 
 def publication_parent():
-    return subprocess.check_output(['git', 'rev-parse', 'HEAD^'], cwd=ROOT, text=True).strip()
+    # Skip temporary uploads on main. A mixed commit still invalidates the marker.
+    return subprocess.check_output([
+        'git', 'log', '-1', '--first-parent', '--format=%P', 'HEAD', '--', *PUBLICATION_PATHS,
+    ], cwd=ROOT, text=True).strip()
 
 
 def check_published(now, marker, run=None, *, head=None, parent=None):
@@ -98,7 +102,9 @@ def icons_only(event, before):
     if event != 'push' or not valid_commit(before):
         return False
     # Keep both sides of moves and raw paths, including non-ASCII icon names.
-    paths = subprocess.check_output(['git', 'diff', '--no-renames', '--name-only', '-z', before, 'HEAD'], cwd=ROOT)
+    paths = subprocess.check_output([
+        'git', 'diff', '--no-renames', '--name-only', '-z', before, 'HEAD', '--', *PUBLICATION_PATHS,
+    ], cwd=ROOT)
     return bool(paths) and all(path.startswith(b'icons/') for path in paths.split(b'\0') if path)
 
 

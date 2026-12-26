@@ -61,7 +61,7 @@ class DailyRefreshTests(unittest.TestCase):
         def local_only(command, **kwargs):
             if command == ['git', 'rev-parse', 'HEAD']:
                 return 'b' * 40
-            if command == ['git', 'rev-parse', 'HEAD^']:
+            if command[:2] == ['git', 'log']:
                 return 'c' * 40
             self.fail(f'Unexpected command for invalid marker: {command}')
 
@@ -74,7 +74,7 @@ class DailyRefreshTests(unittest.TestCase):
         def command(args, **kwargs):
             if args == ['git', 'rev-parse', 'HEAD']:
                 return 'b' * 40
-            if args == ['git', 'rev-parse', 'HEAD^']:
+            if args[:2] == ['git', 'log']:
                 return parent
             self.assertEqual(args, ['gh', 'api', 'repos/{owner}/{repo}/actions/runs/49150274373/attempts/1'])
             if isinstance(response, Exception):
@@ -152,6 +152,53 @@ class DailyRefreshTests(unittest.TestCase):
                 bind(self.now)
             bind(self.now)
             self.assertEqual(json.loads(marker.read_bytes()), dict(original, published_sha='b' * 40))
+
+    def test_temporary_config_commits_do_not_invalidate_a_verified_publication(self):
+        import os
+        from tempfile import TemporaryDirectory
+        import daily_refresh
+
+        with TemporaryDirectory() as tmp, patch.dict(os.environ):
+            for key in subprocess.check_output(['git', 'rev-parse', '--local-env-vars'], text=True).splitlines():
+                os.environ.pop(key, None)
+            root = Path(tmp)
+
+            def git(*args):
+                return subprocess.check_output(['git', *args], cwd=root, text=True).strip()
+
+            def commit(*paths):
+                for path in paths:
+                    target = root / path
+                    target.parent.mkdir(exist_ok=True, parents=True)
+                    target.write_text(path, encoding='utf8')
+                git('add', '-A')
+                git('commit', '-qm', 'test changes')
+                return git('rev-parse', 'HEAD')
+
+            git('init', '-q')
+            git('config', 'user.name', 'Ruleset test')
+            git('config', 'user.email', 'ruleset-test@example.invalid')
+            git('config', 'commit.gpgsign', 'false')
+            published = commit('Mihomo/China.mrs')
+            bound = commit('.ruleset/last-full-check.json')
+            marker = dict(self.marker, published_sha=published)
+            run = dict(id=49150274373, run_attempt=1, event='schedule', head_branch='main',
+                       path='.github/workflows/build-and-publish.yml', conclusion='success')
+            with patch.object(daily_refresh, 'ROOT', root):
+                daily_refresh.check_published(self.now, marker, run)
+                commit('Profiles/scratch.js')
+                commit('Profiles/nested/scratch.lcf')
+                (root / 'Profiles/scratch.js').unlink()
+                commit()
+                daily_refresh.check_published(self.now, marker, run)
+                self.assertFalse(icons_only('push', bound))
+                mixed = commit('Profiles/example', 'Loon/Ads.lsr')
+                commit('Profiles/another')
+                self.assertFalse(icons_only('push', bound))
+                with self.assertRaisesRegex(ValueError, 'not bound'):
+                    daily_refresh.check_published(self.now, marker, run)
+                commit('Profiles/temp.yaml', 'icons/example.png')
+                self.assertTrue(icons_only('push', mixed))
 
     def test_icon_only_push_preserves_raw_paths_and_both_sides_of_moves(self):
         before = 'a' * 40
