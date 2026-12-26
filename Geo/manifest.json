@@ -221,21 +221,21 @@
     "GeoSite.dat": {
       "source": "repository rules with native attributes and selected Loyalsoldier groups",
       "source_url": "https://github.com/elianokk/ruleset",
-      "version": "13d1fd36644d5e16",
+      "version": "e2a93b5ec89cc7d1",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
-        "tag": "202612250714",
-        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612250714/geosite.dat",
-        "sha256": "6e1aba1934b5871b3279639f865c25cfbbb7948391620a43eccaa74130dbef99"
+        "tag": "202612252203",
+        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612252203/geosite.dat",
+        "sha256": "97d21e2974f5003e82a87371094a6c4250c17ea532e20037abfca982071b31b6"
       },
       "v2fly_commit": "2c22408bf551d648cad456c14499ca7a508e8952",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
-      "sha256": "13d1fd36644d5e16a3d37702c26ba6410ed40b80b66f0f0dd0c23fdd5eb15b3f",
-      "size": 4551137,
+      "sha256": "e2a93b5ec89cc7d12a0525fd849947a578c960b8a6064a152d4f2c049da72d49",
+      "size": 4551140,
       "validation": {
         "service_and_category_groups": 2004,
         "client_groups": 1999,
-        "domain_records": 233886,
+        "domain_records": 233888,
         "native_attributes": {
           "!cn": 121,
           "ads": 3505,
@@ -249,17 +249,17 @@
           "CATEGORY-AI-!CN": "AI-INTL"
         },
         "imports": {
-          "GFW": 4474,
-          "GEOLOCATION-!CN": 26905
+          "GFW": 4475,
+          "GEOLOCATION-!CN": 26906
         }
       },
-      "github_run_id": "51783807328",
+      "github_run_id": "51876167951",
       "github_run_attempt": "1",
       "build_inventory_sha256": "731e6e08c58b19f351ae9edfdb72327583563e4531009a80fd60ec86e46750fb",
       "client_artifacts_sha256": "e230a2e3aef8133f2b5f52035881d24f6c28a064df893400c9becb2b36b1be1b"
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
-  "run_id": "51783807328",
+  "run_id": "51876167951",
   "run_attempt": "1"
 }

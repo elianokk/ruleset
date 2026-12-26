@@ -2,22 +2,22 @@
   "schema_version": 1,
   "source": {
     "repository": "Loyalsoldier/v2ray-rules-dat",
-    "tag": "202612250714",
-    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612250714/geosite.dat",
-    "sha256": "6e1aba1934b5871b3279639f865c25cfbbb7948391620a43eccaa74130dbef99"
+    "tag": "202612252203",
+    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612252203/geosite.dat",
+    "sha256": "97d21e2974f5003e82a87371094a6c4250c17ea532e20037abfca982071b31b6"
   },
   "v2fly_commit": "2c22408bf551d648cad456c14499ca7a508e8952",
   "scope": "Every pinned Loyalsoldier GeoSite group receives an explicit audit disposition. This ledger never auto-imports a group.",
   "summary": {
-    "groups_total": 1571,
-    "groups_enumerated": 1571,
-    "groups_reviewed": 521,
-    "groups_with_disposition": 1571,
+    "groups_total": 1572,
+    "groups_enumerated": 1572,
+    "groups_reviewed": 522,
+    "groups_with_disposition": 1572,
     "decisions": {
       "audited-hold": 198,
       "covered-by-local-group": 970,
       "deferred-coverage-gap": 6,
-      "policy-or-category-scope": 271,
+      "policy-or-category-scope": 272,
       "published-detail": 75,
       "published-optional-route": 1,
       "published-region-selector": 16,
@@ -26,16 +26,16 @@
     },
     "official_evidence_not_recorded_for_holds": 0,
     "review_status_counts": {
-      "complete": 521,
+      "complete": 522,
       "incomplete": 1050
     },
     "evidence_status_counts": {
-      "not-required-for-scope": 304,
+      "not-required-for-scope": 305,
       "not-yet-recorded": 1032,
       "present-in-reviewed-evidence": 235
     },
     "audit_status_counts": {
-      "audited": 317,
+      "audited": 318,
       "audited-hold": 204,
       "review-check-pending": 1049,
       "source-trace-pending": 1
@@ -5048,7 +5048,7 @@
       "source_tag": null,
       "source_repository": "Loyalsoldier/v2ray-rules-dat",
       "source_commit": null,
-      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612250714/geosite.dat",
+      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612252203/geosite.dat",
       "source_line_ranges": [],
       "included_sources": [],
       "original_match_types": {},
@@ -11573,7 +11573,7 @@
       "coverage": {
         "status": "partial",
         "covered": 452,
-        "total": 218448
+        "total": 217884
       },
       "official_evidence": [],
       "catalog_names": [],
@@ -11592,6 +11592,27 @@
           "value": "ad-1258444056.cos.accelerate.myqcloud.com",
           "shared_roots": [
             "myqcloud.com"
+          ]
+        },
+        {
+          "kind": "domain",
+          "value": "ad-host-backup-america.oss-us-west-1.aliyuncs.com",
+          "shared_roots": [
+            "aliyuncs.com"
+          ]
+        },
+        {
+          "kind": "domain",
+          "value": "ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com",
+          "shared_roots": [
+            "aliyuncs.com"
+          ]
+        },
+        {
+          "kind": "domain",
+          "value": "ad-host-backup-europe.oss-eu-central-1.aliyuncs.com",
+          "shared_roots": [
+            "aliyuncs.com"
           ]
         },
         {
@@ -13088,6 +13109,95 @@
       "region_scope": "international-named",
       "shared_cloud_boundary": "no-known-shared-namespace-match",
       "shared_cloud_evidence": [],
+      "shared_cloud_screen": "known-shared-root-scan-plus-provider-label-screen",
+      "audit_status": "audited",
+      "review_status": "complete",
+      "evidence_status": "not-required-for-scope",
+      "next_action": "monitor-next-pinned-release",
+      "review_checks": {
+        "upstream_version_pinned": true,
+        "source_lines_recorded": true,
+        "matching_scope_compared": true,
+        "original_attributes_recorded": true,
+        "region_markers_extracted": true,
+        "shared_cloud_screen_completed": true,
+        "official_use_evidence_recorded": false,
+        "publication_disposition_recorded": true
+      },
+      "decision": "policy-or-category-scope",
+      "candidate_disposition": "policy-or-category-scope",
+      "reason": "该分组属于上游政策分类的 include 链、导入组或拦截/用途容器；按原用途保留在分类/拦截范围，不自动生成宽泛普通品牌订阅。",
+      "publication_action": "keep-policy-scope"
+    },
+    {
+      "group": "CATEGORY-CAPTCHA",
+      "source_tag": "category-captcha",
+      "source_repository": "v2fly/domain-list-community",
+      "source_commit": "2c22408bf551d648cad456c14499ca7a508e8952",
+      "source_url": "https://github.com/v2fly/domain-list-community/blob/2c22408bf551d648cad456c14499ca7a508e8952/data/category-captcha",
+      "source_line_ranges": [
+        "10-11",
+        "14-15",
+        "18-19",
+        "22-23",
+        "26-27",
+        "30-32",
+        "35-38",
+        "41-42",
+        "45-48",
+        "51-52",
+        "55-58",
+        "61-62",
+        "65-79"
+      ],
+      "included_sources": [
+        "category-captcha",
+        "geetest",
+        "hcaptcha",
+        "vaptcha"
+      ],
+      "original_match_types": {
+        "domain": 50,
+        "full": 5
+      },
+      "original_attributes": {
+        "cn": 3
+      },
+      "local_group": null,
+      "coverage": {
+        "status": "partial",
+        "covered": 22,
+        "total": 55,
+        "routed": 22,
+        "blocker_only": 0
+      },
+      "official_evidence": [],
+      "catalog_names": [],
+      "region_scope": "mainland-marked",
+      "shared_cloud_boundary": "namespace-present-review-required",
+      "shared_cloud_evidence": [
+        {
+          "kind": "domain",
+          "value": "captcha-open-southeast.aliyuncs.com",
+          "shared_roots": [
+            "aliyuncs.com"
+          ]
+        },
+        {
+          "kind": "domain",
+          "value": "captcha-open.aliyuncs.com",
+          "shared_roots": [
+            "aliyuncs.com"
+          ]
+        },
+        {
+          "kind": "domain",
+          "value": "captcha.qcloud.com",
+          "shared_roots": [
+            "qcloud.com"
+          ]
+        }
+      ],
       "shared_cloud_screen": "known-shared-root-scan-plus-provider-label-screen",
       "audit_status": "audited",
       "review_status": "complete",
@@ -21910,7 +22020,7 @@
       "source_tag": null,
       "source_repository": "Loyalsoldier/v2ray-rules-dat",
       "source_commit": null,
-      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612250714/geosite.dat",
+      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612252203/geosite.dat",
       "source_line_ranges": [],
       "included_sources": [],
       "original_match_types": {},
@@ -35459,8 +35569,8 @@
       "local_group": "geetest",
       "coverage": {
         "status": "full",
-        "covered": 2,
-        "total": 2
+        "covered": 4,
+        "total": 4
       },
       "official_evidence": [],
       "catalog_names": [],
@@ -37514,9 +37624,9 @@
       "local_group": null,
       "coverage": {
         "status": "partial",
-        "covered": 8513,
-        "total": 8600,
-        "routed": 8440,
+        "covered": 8515,
+        "total": 8602,
+        "routed": 8442,
         "blocker_only": 73
       },
       "official_evidence": [],
@@ -38360,7 +38470,7 @@
       "source_tag": null,
       "source_repository": "Loyalsoldier/v2ray-rules-dat",
       "source_commit": null,
-      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612250714/geosite.dat",
+      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612252203/geosite.dat",
       "source_line_ranges": [],
       "included_sources": [],
       "original_match_types": {},
@@ -39654,7 +39764,7 @@
       "source_tag": null,
       "source_repository": "Loyalsoldier/v2ray-rules-dat",
       "source_commit": null,
-      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612250714/geosite.dat",
+      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612252203/geosite.dat",
       "source_line_ranges": [],
       "included_sources": [],
       "original_match_types": {},
@@ -40455,7 +40565,7 @@
       "source_tag": null,
       "source_repository": "Loyalsoldier/v2ray-rules-dat",
       "source_commit": null,
-      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612250714/geosite.dat",
+      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612252203/geosite.dat",
       "source_line_ranges": [],
       "included_sources": [],
       "original_match_types": {},
@@ -82883,7 +82993,7 @@
       "source_tag": null,
       "source_repository": "Loyalsoldier/v2ray-rules-dat",
       "source_commit": null,
-      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612250714/geosite.dat",
+      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612252203/geosite.dat",
       "source_line_ranges": [],
       "included_sources": [],
       "original_match_types": {},
@@ -82926,7 +83036,7 @@
       "source_tag": null,
       "source_repository": "Loyalsoldier/v2ray-rules-dat",
       "source_commit": null,
-      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612250714/geosite.dat",
+      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612252203/geosite.dat",
       "source_line_ranges": [],
       "included_sources": [],
       "original_match_types": {},
@@ -82969,7 +83079,7 @@
       "source_tag": null,
       "source_repository": "Loyalsoldier/v2ray-rules-dat",
       "source_commit": null,
-      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612250714/geosite.dat",
+      "source_url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612252203/geosite.dat",
       "source_line_ranges": [],
       "included_sources": [],
       "original_match_types": {},

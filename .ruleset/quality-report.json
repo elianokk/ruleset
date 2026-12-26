@@ -4,31 +4,31 @@
   "brands": 65,
   "products": 148,
   "v2fly": "2c22408bf551d648cad456c14499ca7a508e8952",
-  "loyalsoldier": "202612250714",
+  "loyalsoldier": "202612252203",
   "provenance": {
-    "github_run_id": "51783807328",
+    "github_run_id": "51876167951",
     "github_run_attempt": "1",
     "source_sha256": "91f4d4a931984a736bbad88034ebff78ad8ff6e8cde83a4e69a494c67bdc32de",
     "v2fly_commit": "2c22408bf551d648cad456c14499ca7a508e8952",
-    "loyalsoldier_tag": "202612250714",
-    "geosite_sha256": "6e1aba1934b5871b3279639f865c25cfbbb7948391620a43eccaa74130dbef99",
+    "loyalsoldier_tag": "202612252203",
+    "geosite_sha256": "97d21e2974f5003e82a87371094a6c4250c17ea532e20037abfca982071b31b6",
     "build_inventory_sha256": "731e6e08c58b19f351ae9edfdb72327583563e4531009a80fd60ec86e46750fb",
     "client_artifacts_sha256": "e230a2e3aef8133f2b5f52035881d24f6c28a064df893400c9becb2b36b1be1b",
-    "build_base_sha": "641d2523dda6143f585c5e6e9fa0b80a9d671356",
+    "build_base_sha": "9bc48f347aeeea0c266c9d95d4e72edd74262cfc",
     "compiler_sha256": {
       "mihomo": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
       "sing-box": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886"
     }
   },
   "risk_gate": {
-    "baseline_commit": "4c5b5c7eace0411fee00e8198440219cc31bd04e",
-    "previous": 268,
+    "baseline_commit": "3efbf06aa2e5780076f1914db5cf34b95f2c7b2e",
+    "previous": 85,
     "current": 85,
     "new": [],
     "status": "passed"
   },
   "lifecycle": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "temporary_records": 49688,
     "dead_records": 0,
     "backlog": 0
@@ -32748,7 +32748,7 @@
       "none": 298,
       "full": 159,
       "narrower": 22,
-      "partial": 108,
+      "partial": 109,
       "policy_only": 12
     },
     "groups": {
@@ -33380,6 +33380,13 @@
         "covered": 37,
         "total": 37,
         "routed": 37,
+        "blocker_only": 0
+      },
+      "CATEGORY-CAPTCHA": {
+        "status": "partial",
+        "covered": 22,
+        "total": 55,
+        "routed": 22,
         "blocker_only": 0
       },
       "CATEGORY-CAS": {
@@ -34574,9 +34581,9 @@
       },
       "GEOLOCATION-CN": {
         "status": "partial",
-        "covered": 8513,
-        "total": 8600,
-        "routed": 8440,
+        "covered": 8515,
+        "total": 8602,
+        "routed": 8442,
         "blocker_only": 73
       },
       "GETTYIMAGES": {
@@ -42452,8 +42459,8 @@
       },
       "GEETEST": {
         "status": "full",
-        "covered": 2,
-        "total": 2
+        "covered": 4,
+        "total": 4
       },
       "GEMFURY": {
         "status": "full",
@@ -45618,15 +45625,15 @@
     },
     "blocker_only": 1696,
     "review": {
-      "groups_total": 1571,
-      "groups_enumerated": 1571,
-      "groups_reviewed": 521,
-      "groups_with_disposition": 1571,
+      "groups_total": 1572,
+      "groups_enumerated": 1572,
+      "groups_reviewed": 522,
+      "groups_with_disposition": 1572,
       "decisions": {
         "audited-hold": 198,
         "covered-by-local-group": 970,
         "deferred-coverage-gap": 6,
-        "policy-or-category-scope": 271,
+        "policy-or-category-scope": 272,
         "published-detail": 75,
         "published-optional-route": 1,
         "published-region-selector": 16,
@@ -45635,16 +45642,16 @@
       },
       "official_evidence_not_recorded_for_holds": 0,
       "review_status_counts": {
-        "complete": 521,
+        "complete": 522,
         "incomplete": 1050
       },
       "evidence_status_counts": {
-        "not-required-for-scope": 304,
+        "not-required-for-scope": 305,
         "not-yet-recorded": 1032,
         "present-in-reviewed-evidence": 235
       },
       "audit_status_counts": {
-        "audited": 317,
+        "audited": 318,
         "audited-hold": 204,
         "review-check-pending": 1049,
         "source-trace-pending": 1
@@ -45666,9 +45673,9 @@
   "blocking_review": {
     "policy": "category-ads-all is a discovery/category source; company roots are not blocked without an @ads fact or reviewed exact host",
     "ads_all": {
-      "upstream_records": 218448,
+      "upstream_records": 217884,
       "covered_by_ads": 452,
-      "not_in_ads": 217996,
+      "not_in_ads": 217432,
       "missing_preview": [
         {
           "kind": "domain",
@@ -45685,10 +45692,6 @@
         {
           "kind": "domain",
           "value": "0.myikas.com"
-        },
-        {
-          "kind": "domain",
-          "value": "0.net.easyjet.com"
         },
         {
           "kind": "domain",
@@ -46069,6 +46072,10 @@
         {
           "kind": "domain",
           "value": "078pwrxpbg.com"
+        },
+        {
+          "kind": "domain",
+          "value": "079301eaff0975107716716fd1cb0dcd.com"
         }
       ]
     },
