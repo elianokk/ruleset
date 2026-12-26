@@ -15,3 +15,20 @@ licenses/pt-depiler-MIT.txt text eol=lf
 .ruleset/cache/loyalsoldier-geosite/*.dat binary
 .ruleset/registry/upstream-evidence.json whitespace=cr-at-eol
 "Profiles/mihomo config.js" whitespace=cr-at-eol
+
+# Preserve the published byte hashes on Windows checkouts.
+DNS/*.txt text eol=lf
+DNS/*.json text eol=lf
+DNS/*.conf text eol=lf
+Egern/*.yaml text eol=lf
+Loon/*.lsr text eol=lf
+Mihomo/*.yaml text eol=lf
+Quantumult-X/*.list text eol=lf
+Shadowrocket/*.list text eol=lf
+Stash/*.yaml text eol=lf
+Surge/*.list text eol=lf
+sing-box/*.json text eol=lf
+
+# Keep reports rewritten by local validation stable.
+.ruleset/lan-report.json text eol=lf
+.ruleset/policy-check.json text eol=lf
