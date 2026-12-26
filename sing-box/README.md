@@ -147,7 +147,7 @@ LAN、PrivateTracker 和 STUN 可分别指定线路，均不在 Privacy 中。
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
 | LAN | 142 | 局域网、私网和保留地址，按域名及 IP/CIDR 匹配 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LAN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LAN.json) | 2026/12/21 |
-| PrivateTracker | 323 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PrivateTracker.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PrivateTracker.json) | 2026/12/22 |
+| PrivateTracker | 322 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PrivateTracker.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PrivateTracker.json) | 2026/12/27 |
 | STUN | 359 | 帮助语音、视频和联机应用检查连接，按域名匹配 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/STUN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/STUN.json) | 2026/12/13 |
 
 ## 🛡️ 放行与拦截

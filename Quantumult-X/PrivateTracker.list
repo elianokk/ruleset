@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/22
-# Rule Count: 323
+# Updated: 2026/12/27
+# Rule Count: 322
 
 host-suffix,0dayfiles.net,direct
 host-suffix,13city.org,direct
@@ -90,7 +90,6 @@ host-suffix,hd-torrents.net,direct
 host-suffix,hd-torrents.org,direct
 host-suffix,hd-united.vn,direct
 host-suffix,hdarea.club,direct
-host-suffix,hdbao.cc,direct
 host-suffix,hdbits.org,direct
 host-suffix,hdcity.city,direct
 host-suffix,hdcity.leniter.org,direct

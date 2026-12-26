@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/22
-# Rule Count: 323
+# Updated: 2026/12/27
+# Rule Count: 322
 
 DOMAIN-SUFFIX,0dayfiles.net
 DOMAIN-SUFFIX,13city.org
@@ -90,7 +90,6 @@ DOMAIN-SUFFIX,hd-torrents.net
 DOMAIN-SUFFIX,hd-torrents.org
 DOMAIN-SUFFIX,hd-united.vn
 DOMAIN-SUFFIX,hdarea.club
-DOMAIN-SUFFIX,hdbao.cc
 DOMAIN-SUFFIX,hdbits.org
 DOMAIN-SUFFIX,hdcity.city
 DOMAIN-SUFFIX,hdcity.leniter.org

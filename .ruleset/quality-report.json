@@ -4,31 +4,31 @@
   "brands": 65,
   "products": 148,
   "v2fly": "2c22408bf551d648cad456c14499ca7a508e8952",
-  "loyalsoldier": "202612252203",
+  "loyalsoldier": "202612262203",
   "provenance": {
-    "github_run_id": "51927950876",
+    "github_run_id": "52021052818",
     "github_run_attempt": "1",
     "source_sha256": "402f7b41144bf200d2787910b7077ef7d0fa42a1ed131ed4c37c96d6544a519f",
     "v2fly_commit": "2c22408bf551d648cad456c14499ca7a508e8952",
-    "loyalsoldier_tag": "202612252203",
-    "geosite_sha256": "97d21e2974f5003e82a87371094a6c4250c17ea532e20037abfca982071b31b6",
-    "build_inventory_sha256": "731e6e08c58b19f351ae9edfdb72327583563e4531009a80fd60ec86e46750fb",
-    "client_artifacts_sha256": "e230a2e3aef8133f2b5f52035881d24f6c28a064df893400c9becb2b36b1be1b",
-    "build_base_sha": "58df04441c554d8aee39c6f35d25803d07868204",
+    "loyalsoldier_tag": "202612262203",
+    "geosite_sha256": "93eaac495191bcde81800f0de78d5f48615fb40f5c3aa4a7b1e7d27a26e9f6c2",
+    "build_inventory_sha256": "1258026ca90c1df072403351320c1621735937576e10f05275ef1600e0546a37",
+    "client_artifacts_sha256": "e0be73e6ad64586dddb922d4091d6a143fa347e1206a6ec6487577ba67c97871",
+    "build_base_sha": "0e2508a18af74917d3b7b60d09dfd0f9a95c5ed5",
     "compiler_sha256": {
       "mihomo": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
       "sing-box": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886"
     }
   },
   "risk_gate": {
-    "baseline_commit": "1194189afc122e4732be2c9e22ed13f7b908b91e",
+    "baseline_commit": "0e2508a18af74917d3b7b60d09dfd0f9a95c5ed5",
     "previous": 85,
     "current": 85,
     "new": [],
     "status": "passed"
   },
   "lifecycle": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "temporary_records": 49688,
     "dead_records": 0,
     "backlog": 0
@@ -45673,9 +45673,9 @@
   "blocking_review": {
     "policy": "category-ads-all is a discovery/category source; company roots are not blocked without an @ads fact or reviewed exact host",
     "ads_all": {
-      "upstream_records": 217884,
+      "upstream_records": 218275,
       "covered_by_ads": 452,
-      "not_in_ads": 217432,
+      "not_in_ads": 217823,
       "missing_preview": [
         {
           "kind": "domain",

@@ -1,17 +1,17 @@
 {
   "repository": "Loyalsoldier/v2ray-rules-dat",
-  "tag": "202612252203",
-  "published_at": "2026-12-25T22:04:36Z",
-  "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612252203/geosite.dat",
-  "sha256": "97d21e2974f5003e82a87371094a6c4250c17ea532e20037abfca982071b31b6",
-  "size": 12633891,
+  "tag": "202612262203",
+  "published_at": "2026-12-26T22:04:55Z",
+  "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612262203/geosite.dat",
+  "sha256": "93eaac495191bcde81800f0de78d5f48615fb40f5c3aa4a7b1e7d27a26e9f6c2",
+  "size": 12644966,
   "metrics": {
     "groups": 1572,
-    "unique_records_by_group": 586936,
+    "unique_records_by_group": 587403,
     "CN": 108059,
-    "CATEGORY-ADS-ALL": 217884,
-    "GFW": 4475,
-    "GEOLOCATION-!CN": 26906,
+    "CATEGORY-ADS-ALL": 218275,
+    "GFW": 4515,
+    "GEOLOCATION-!CN": 26942,
     "CATEGORY-AI-!CN": 254,
     "@cn": 3274,
     "@!cn": 1083,
@@ -19,10 +19,8 @@
     "@telemetry": 1356
   },
   "changes": {
-    "baseline": "202612250714",
-    "added": [
-      "CATEGORY-CAPTCHA"
-    ],
+    "baseline": "202612252203",
+    "added": [],
     "removed": []
   },
   "inventory": {
@@ -237,7 +235,7 @@
     "CATCHPLAY": 2,
     "CATEGORY-ACG": 9,
     "CATEGORY-ADS": 857,
-    "CATEGORY-ADS-ALL": 217884,
+    "CATEGORY-ADS-ALL": 218275,
     "CATEGORY-ADS-AND-TELEMETRY": 900,
     "CATEGORY-ADS-IR": 7,
     "CATEGORY-AI-!CN": 254,
@@ -626,11 +624,11 @@
     "GEETEST": 4,
     "GEMFURY": 6,
     "GENOTEK-RU": 9,
-    "GEOLOCATION-!CN": 26906,
+    "GEOLOCATION-!CN": 26942,
     "GEOLOCATION-CN": 8602,
     "GETTYIMAGES": 25,
     "GETUI": 7,
-    "GFW": 4475,
+    "GFW": 4515,
     "GFYCAT": 1,
     "GGSEL": 2,
     "GIFFGAFF": 2,

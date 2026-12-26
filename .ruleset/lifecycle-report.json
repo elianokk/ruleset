@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "timezone": "Asia/Singapore",
-  "event": "workflow_dispatch",
-  "run_id": "51927950876",
+  "event": "schedule",
+  "run_id": "52021052818",
   "run_attempt": "1",
   "tracked_domains": 5015,
   "managed_by_fastoo": 44611,
@@ -20,13 +20,13 @@
     }
   },
   "probe_skipped_for_resolver_failure": false,
-  "due": 0,
-  "probed": 0,
+  "due": 264,
+  "probed": 264,
   "backlog": 0,
   "outcomes": {
     "success": 0,
-    "fail": 0,
-    "inconclusive": 0,
+    "fail": 144,
+    "inconclusive": 120,
     "delegated": 0
   },
   "temporary_records": 49688,
@@ -34,7 +34,11 @@
   "newly_dead": 0,
   "recovered": 0,
   "probe_policy": "Two recursive resolvers must agree on NXDOMAIN; NODATA, timeouts, SERVFAIL and fake-IP answers never count as domain failures. IPs require declared service endpoints. Suffix retirement requires review. Registered storage is monitored only. No ICMP ping.",
-  "observations": {},
+  "observations": {
+    "absent": 144,
+    "uncertain": 100,
+    "no_address": 20
+  },
   "rescheduled": 0,
   "retirement_hold": false,
   "reclassified": 0,
@@ -157,128 +161,185 @@
     "tjqonline.cn"
   ],
   "auxiliary_resolver": "223.5.5.5",
-  "auxiliary_health": null,
+  "auxiliary_health": {
+    "healthy": true,
+    "positive": "active",
+    "negative": "nxdomain"
+  },
   "review_queue": {
     "91yunxiao.com": {
       "policy": "priority",
       "finding": "仅一家返回地址",
-      "result": null,
-      "next_check_at": "2026-12-27",
+      "result": "inconclusive",
+      "next_check_at": "2026-12-28",
       "last_issue": null
     },
     "aldwx.com": {
       "policy": "priority",
       "finding": "否定答复不稳定",
-      "result": null,
-      "next_check_at": "2026-12-27",
+      "result": "fail",
+      "next_check_at": "2026-12-28",
       "last_issue": null
     },
     "bigfunapp.cn": {
       "policy": "priority",
       "finding": "否定答复不稳定",
-      "result": null,
-      "next_check_at": "2026-12-27",
-      "last_issue": null
+      "result": "inconclusive",
+      "next_check_at": "2026-12-28",
+      "last_issue": "refused"
     },
     "cn.bing.net": {
       "policy": "manual",
       "finding": "四类记录无数据",
-      "result": null,
-      "next_check_at": "2026-12-27",
+      "result": "inconclusive",
+      "next_check_at": "2027-01-03",
       "last_issue": null
     },
     "cn.mm.bing.net": {
       "policy": "manual",
       "finding": "四类记录无数据",
-      "result": null,
-      "next_check_at": "2026-12-27",
+      "result": "inconclusive",
+      "next_check_at": "2027-01-03",
       "last_issue": null
     },
     "dgjy.net": {
       "policy": "priority",
       "finding": "仅一家返回地址",
-      "result": null,
-      "next_check_at": "2026-12-27",
+      "result": "inconclusive",
+      "next_check_at": "2026-12-28",
       "last_issue": null
     },
     "ditu.live.com": {
       "policy": "manual",
       "finding": "四类记录无数据",
-      "result": null,
-      "next_check_at": "2026-12-27",
+      "result": "inconclusive",
+      "next_check_at": "2027-01-03",
       "last_issue": null
     },
     "eeyy.com": {
       "policy": "priority",
       "finding": "DNSSEC 验证失败",
-      "result": null,
-      "next_check_at": "2026-12-27",
-      "last_issue": null
+      "result": "inconclusive",
+      "next_check_at": "2027-01-03",
+      "last_issue": "dnssec"
     },
     "gucheng.com": {
       "policy": "priority",
       "finding": "DNSSEC 验证失败",
-      "result": null,
-      "next_check_at": "2026-12-27",
-      "last_issue": null
+      "result": "inconclusive",
+      "next_check_at": "2027-01-03",
+      "last_issue": "dnssec"
     },
     "javadoc.applinzi.com": {
       "policy": "manual",
       "finding": "权威无响应或超时",
-      "result": null,
-      "next_check_at": "2026-12-27",
+      "result": "inconclusive",
+      "next_check_at": "2027-01-03",
       "last_issue": null
     },
     "kkzj.com": {
       "policy": "priority",
       "finding": "DNSSEC 验证失败",
-      "result": null,
-      "next_check_at": "2026-12-27",
-      "last_issue": null
+      "result": "inconclusive",
+      "next_check_at": "2027-01-03",
+      "last_issue": "dnssec"
     },
     "ozonabc.com": {
       "policy": "priority",
       "finding": "别名链返回 NXDOMAIN",
-      "result": null,
-      "next_check_at": "2026-12-27",
-      "last_issue": null
+      "result": "inconclusive",
+      "next_check_at": "2026-12-28",
+      "last_issue": "alias_negative"
     },
     "skyworthbox.com": {
       "policy": "priority",
       "finding": "别名链返回 NXDOMAIN",
-      "result": null,
-      "next_check_at": "2026-12-27",
-      "last_issue": null
+      "result": "inconclusive",
+      "next_check_at": "2026-12-28",
+      "last_issue": "alias_negative"
     },
     "win8.net": {
       "policy": "priority",
       "finding": "DNSSEC 验证失败",
-      "result": null,
-      "next_check_at": "2026-12-27",
-      "last_issue": null
+      "result": "inconclusive",
+      "next_check_at": "2027-01-03",
+      "last_issue": "dnssec"
     },
     "zhaodanji.com": {
       "policy": "priority",
       "finding": "DNSSEC 验证失败",
-      "result": null,
-      "next_check_at": "2026-12-27",
-      "last_issue": null
+      "result": "inconclusive",
+      "next_check_at": "2027-01-03",
+      "last_issue": "dnssec"
     }
   },
-  "dns_issues": {},
+  "dns_issues": {
+    "alias_negative": 14,
+    "dnssec": 5,
+    "refused": 55,
+    "special_address": 6
+  },
   "ipv6_fallbacks": [],
-  "representatives": {},
-  "auxiliary_queries": 0,
-  "auxiliary_addresses": [],
+  "representatives": {
+    "gcable.com.cn": {
+      "host": "www.gcable.com.cn",
+      "result": "success"
+    },
+    "homekoo.com": {
+      "host": "www.homekoo.com",
+      "result": "success"
+    },
+    "iachina.cn": {
+      "host": "www.iachina.cn",
+      "result": "success"
+    },
+    "qizuang.com": {
+      "host": "www.qizuang.com",
+      "result": "success"
+    }
+  },
+  "auxiliary_queries": 111,
+  "auxiliary_addresses": [
+    "gucheng.com",
+    "kkzj.com"
+  ],
   "sample_groups": {
     "first": {},
     "routine": {},
-    "recheck": {}
+    "recheck": {
+      "fail": 144,
+      "inconclusive": 120
+    }
   },
-  "observation_changes": {},
-  "retry_count": 0,
-  "retry_outcomes": {},
-  "storage_monitored": [],
+  "observation_changes": {
+    "uncertain->absent": 1,
+    "absent->uncertain": 3
+  },
+  "retry_count": 75,
+  "retry_outcomes": {
+    "inconclusive": 74,
+    "fail": 1
+  },
+  "storage_monitored": [
+    "cn-bj.ufileos.com",
+    "cn-gd.ufileos.com",
+    "cn-guiyang1.ufileos.com",
+    "cn-sh2.ufileos.com",
+    "cn-wlcb.ufileos.com",
+    "internal-cn-bj.ufileos.com",
+    "internal-cn-gd-02.ufileos.com",
+    "internal-cn-guiyang1.ufileos.com",
+    "internal-cn-sh2-01.ufileos.com",
+    "internal-cn-wlcb.ufileos.com",
+    "ks3-cn-beijing-internal.ksyuncs.com",
+    "ks3-cn-guangzhou-internal.ksyuncs.com",
+    "ks3-cn-ningxia-internal.ksyuncs.com",
+    "ks3-cn-qinghai-internal.ksyuncs.com",
+    "ks3-cn-qingyang-internal.ksyuncs.com",
+    "ks3-cn-shanghai-internal.ksyuncs.com",
+    "oss-cn-north-2.unicloudsrv.com",
+    "ufile.cn-north-02.ucloud.cn"
+  ],
   "manual_review": {},
   "warnings": []
 }

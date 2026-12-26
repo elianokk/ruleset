@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/22
-# Rule Count: 323
+# Updated: 2026/12/27
+# Rule Count: 322
 
 domain_suffix_set:
   - 0dayfiles.net
@@ -91,7 +91,6 @@ domain_suffix_set:
   - hd-torrents.org
   - hd-united.vn
   - hdarea.club
-  - hdbao.cc
   - hdbits.org
   - hdcity.city
   - hdcity.leniter.org

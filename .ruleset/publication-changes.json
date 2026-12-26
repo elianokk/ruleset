@@ -1,20 +1,41 @@
 {
-  "baseline": "1194189afc122e4732be2c9e22ed13f7b908b91e",
-  "build_base_sha": "58df04441c554d8aee39c6f35d25803d07868204",
-  "run_id": "51927950876",
+  "baseline": "0e2508a18af74917d3b7b60d09dfd0f9a95c5ed5",
+  "build_base_sha": "0e2508a18af74917d3b7b60d09dfd0f9a95c5ed5",
+  "run_id": "52021052818",
   "run_attempt": "1",
   "provenance": {
     "status": "passed",
-    "github_run_id": "51927950876",
+    "github_run_id": "52021052818",
     "github_run_attempt": "1",
     "v2fly_commit": "2c22408bf551d648cad456c14499ca7a508e8952",
-    "loyalsoldier_tag": "202612252203",
+    "loyalsoldier_tag": "202612262203",
     "source_sha256": "402f7b41144bf200d2787910b7077ef7d0fa42a1ed131ed4c37c96d6544a519f",
-    "build_base_sha": "58df04441c554d8aee39c6f35d25803d07868204"
+    "build_base_sha": "0e2508a18af74917d3b7b60d09dfd0f9a95c5ed5"
   },
   "added": [],
   "removed": [],
-  "rules": {},
+  "rules": {
+    "PrivateTracker": {
+      "added": {
+        "count": 0,
+        "ip": 0,
+        "domains": 0,
+        "examples": []
+      },
+      "removed": {
+        "count": 1,
+        "ip": 0,
+        "domains": 1,
+        "examples": [
+          [
+            "domain_suffix",
+            "hdbao.cc"
+          ]
+        ]
+      },
+      "large_change": false
+    }
+  },
   "large_changes": [],
   "before": {
     "brands": 65,
@@ -47,7 +68,7 @@
     "brands": 65,
     "products": 148,
     "v2fly": "2c22408bf551d648cad456c14499ca7a508e8952",
-    "loyalsoldier": "202612252203",
+    "loyalsoldier": "202612262203",
     "national": {
       "ipv4_count": 4111,
       "ipv6_count": 1293,
@@ -72,7 +93,7 @@
   },
   "upstream_groups": {
     "baseline": "202612252203",
-    "current": "202612252203",
+    "current": "202612262203",
     "added": [],
     "removed": []
   },

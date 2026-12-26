@@ -4013,8 +4013,8 @@
     }
   ],
   "rejected": [],
-  "event": "workflow_dispatch",
-  "run_id": "51927950876",
+  "event": "schedule",
+  "run_id": "52021052818",
   "run_attempt": "1",
   "category_ip_counts": {
     "AI Intl": 3,

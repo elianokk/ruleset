@@ -523,17 +523,17 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "f31645b88c33f3bb5f64922bda5bfb74a36dbd39",
+      "commit": "37a00fd01a147751382fc65eb510105c252bb35f",
       "counts": {
         "ads": 3571,
         "trackers": 1314,
-        "sites": 262,
-        "site_hosts": 334
+        "sites": 261,
+        "site_hosts": 333
       },
       "sha256": {
         "peter-lowe.hosts": "2474378733b729f381f33b9d13843b84eebba9b1a967ea1f22dc64d9fa6be252",
         "peter-lowe-tracking.hosts": "6fc82594d88787045350c4cd89517f7ba41a09fb167f0137f7476d5c63715935",
-        "pt-sites.json": "500ca4f1ac1d08fe0e49a4704babb16ce566f26fe7cb0b6fabf25b7939bf1747"
+        "pt-sites.json": "b038e2b4211dd6532c16f6ea96b1fbcf88cc72b7ee2c96aed335c0ff23d257d8"
       },
       "private_tracker_held": [
         "vultu.org"
@@ -552,10 +552,10 @@
         "starplus"
       ]
     },
-    "classification": "rebuilt",
+    "classification": "reused-unchanged",
     "manual_review_decisions": 135,
-    "event": "workflow_dispatch",
-    "run_id": "51927950876",
+    "event": "schedule",
+    "run_id": "52021052818",
     "run_attempt": "1",
     "new_category_tags": [
       "category-captcha"
@@ -571,12 +571,65 @@
     },
     "sukka": {
       "repository": "SukkaW/Surge",
-      "commit": "3bc445468a464fa053597723f87e7747972a81dd",
+      "commit": "f65116241954013f67975cd347f4fd9082cc5317",
       "previous_commit": "3bc445468a464fa053597723f87e7747972a81dd",
-      "changed": false,
+      "changed": true,
       "role": "discovery-and-conflict-signal",
       "traceable": true,
-      "lineage_group": "sukka_editorial"
+      "lineage_group": "sukka_editorial",
+      "changed_files": [
+        {
+          "path": "Build/build-domestic-cdn-download.ts",
+          "status": "modified",
+          "changes": 12
+        },
+        {
+          "path": "Source/domainset/cdn.conf",
+          "status": "modified",
+          "changes": 3
+        },
+        {
+          "path": "Source/domainset/domestic_cdn_download.conf",
+          "status": "modified",
+          "changes": 8
+        },
+        {
+          "path": "Source/domainset/download.conf",
+          "status": "modified",
+          "changes": 1
+        },
+        {
+          "path": "Source/non_ip/domestic.conf",
+          "status": "modified",
+          "changes": 2
+        },
+        {
+          "path": "Source/non_ip/domestic.ts",
+          "status": "modified",
+          "changes": 88
+        },
+        {
+          "path": "Source/non_ip/domestic_cdn.conf",
+          "status": "modified",
+          "changes": 3
+        },
+        {
+          "path": "package.json",
+          "status": "modified",
+          "changes": 4
+        },
+        {
+          "path": "packages/split-tunnel/package.json",
+          "status": "modified",
+          "changes": 2
+        },
+        {
+          "path": "pnpm-lock.yaml",
+          "status": "modified",
+          "changes": 270
+        }
+      ],
+      "compare_url": "https://github.com/SukkaW/Surge/compare/3bc445468a464fa053597723f87e7747972a81dd...f65116241954013f67975cd347f4fd9082cc5317"
     },
     "metacube": {
       "repository": "MetaCubeX/meta-rules-dat",
@@ -629,17 +682,17 @@
         "peter-lowe-tracking.hosts": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&onlytrackers=1"
       },
       "pt": "pt-plugins/PT-depiler",
-      "commit": "f31645b88c33f3bb5f64922bda5bfb74a36dbd39",
+      "commit": "37a00fd01a147751382fc65eb510105c252bb35f",
       "counts": {
         "ads": 3571,
         "trackers": 1314,
-        "sites": 262,
-        "site_hosts": 334
+        "sites": 261,
+        "site_hosts": 333
       },
       "sha256": {
         "peter-lowe.hosts": "2474378733b729f381f33b9d13843b84eebba9b1a967ea1f22dc64d9fa6be252",
         "peter-lowe-tracking.hosts": "6fc82594d88787045350c4cd89517f7ba41a09fb167f0137f7476d5c63715935",
-        "pt-sites.json": "500ca4f1ac1d08fe0e49a4704babb16ce566f26fe7cb0b6fabf25b7939bf1747"
+        "pt-sites.json": "b038e2b4211dd6532c16f6ea96b1fbcf88cc72b7ee2c96aed335c0ff23d257d8"
       },
       "private_tracker_held": [
         "vultu.org"
