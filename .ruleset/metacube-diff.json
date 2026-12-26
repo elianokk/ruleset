@@ -1,7 +1,7 @@
 {
   "repository": "MetaCubeX/meta-rules-dat",
   "branch": "meta",
-  "commit": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
+  "commit": "e3cc6f2a78092bb9cd4edbdd86555443951fd714",
   "mode": "fresh",
   "role": "geosite-cross-check-and-omission-probe",
   "lineage_group": "metacubex_aggregate",
@@ -9,10 +9,8 @@
   "v2fly_named_files": 1438,
   "metacube_named_files": 1825,
   "v2fly_category_files": 123,
-  "metacube_category_files": 227,
-  "only_in_v2fly_categories": [
-    "category-captcha"
-  ],
+  "metacube_category_files": 229,
+  "only_in_v2fly_categories": [],
   "only_in_metacube_categories": [
     "category-ads-all@!cn",
     "category-ads-all@ads",
@@ -33,6 +31,7 @@
     "category-antivirus@cn",
     "category-bank-ru@ads",
     "category-bank-ru@telemetry",
+    "category-captcha@cn",
     "category-cas@cn",
     "category-cdn-!cn@cn",
     "category-cdn-!cn@telemetry",
@@ -121,7 +120,7 @@
     "category-telemetry@telemetry"
   ],
   "common_named_files": 1438,
-  "common_category_files": 122,
+  "common_category_files": 123,
   "only_in_v2fly_count": 0,
   "only_in_metacube_count": 387,
   "only_in_v2fly": [],
@@ -514,7 +513,7 @@
     "zhihu@telemetry",
     "zuoyebang@ads"
   ],
-  "content_mismatch_count": 86,
+  "content_mismatch_count": 85,
   "content_mismatches": [
     {
       "kind": "service",
@@ -943,26 +942,6 @@
         [
           "regexp",
           "^epicgames-download\\d\\.akamaized\\.net$"
-        ]
-      ],
-      "metacube_only_preview": [],
-      "unsupported_records": []
-    },
-    {
-      "kind": "service",
-      "name": "geetest",
-      "v2fly_rules": 4,
-      "metacube_rules": 2,
-      "missing_in_metacube": 2,
-      "only_in_metacube": 0,
-      "missing_preview": [
-        [
-          "domain",
-          "geevisit.com"
-        ],
-        [
-          "domain",
-          "gsensebot.com"
         ]
       ],
       "metacube_only_preview": [],
@@ -2713,6 +2692,6 @@
       "unsupported_records": []
     }
   ],
-  "candidate_count": 492,
+  "candidate_count": 493,
   "candidate_file": ".ruleset/metacube-candidates.jsonl"
 }

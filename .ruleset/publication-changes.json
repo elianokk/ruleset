@@ -1,16 +1,16 @@
 {
-  "baseline": "3efbf06aa2e5780076f1914db5cf34b95f2c7b2e",
-  "build_base_sha": "9bc48f347aeeea0c266c9d95d4e72edd74262cfc",
-  "run_id": "51876167951",
+  "baseline": "0e603a1e466bbaa283c13ea20fe0265d2ea3971d",
+  "build_base_sha": "c559fa85d6868a134f10c8d337741d7ddd215ad8",
+  "run_id": "51885013418",
   "run_attempt": "1",
   "provenance": {
     "status": "passed",
-    "github_run_id": "51876167951",
+    "github_run_id": "51885013418",
     "github_run_attempt": "1",
     "v2fly_commit": "2c22408bf551d648cad456c14499ca7a508e8952",
     "loyalsoldier_tag": "202612252203",
     "source_sha256": "91f4d4a931984a736bbad88034ebff78ad8ff6e8cde83a4e69a494c67bdc32de",
-    "build_base_sha": "9bc48f347aeeea0c266c9d95d4e72edd74262cfc"
+    "build_base_sha": "c559fa85d6868a134f10c8d337741d7ddd215ad8"
   },
   "added": [],
   "removed": [],
@@ -20,7 +20,7 @@
     "brands": 65,
     "products": 148,
     "v2fly": "2c22408bf551d648cad456c14499ca7a508e8952",
-    "loyalsoldier": "202612250714",
+    "loyalsoldier": "202612252203",
     "national": {
       "ipv4_count": 4111,
       "ipv6_count": 1293,
@@ -34,7 +34,7 @@
       "none": 298,
       "full": 159,
       "narrower": 22,
-      "partial": 108,
+      "partial": 109,
       "policy_only": 12
     },
     "pending": 85,
@@ -71,11 +71,9 @@
     "shared_ips": 66
   },
   "upstream_groups": {
-    "baseline": "202612250714",
+    "baseline": "202612252203",
     "current": "202612252203",
-    "added": [
-      "CATEGORY-CAPTCHA"
-    ],
+    "added": [],
     "removed": []
   },
   "pending_changes": {

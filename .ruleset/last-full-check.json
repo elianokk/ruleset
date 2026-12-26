@@ -1,10 +1,10 @@
 {
   "status": "verified",
-  "started_at": "2026-12-26T09:16:07.196975+08:00",
-  "sources_ready_at": "2026-12-26T01:17:00Z",
-  "verified_at": "2026-12-26T09:18:43.663449+08:00",
+  "started_at": "2026-12-26T10:37:52.826147+08:00",
+  "sources_ready_at": "2026-12-26T02:38:50Z",
+  "verified_at": "2026-12-26T10:40:24.836257+08:00",
   "event": "push",
-  "run_id": "51876167951",
+  "run_id": "51885013418",
   "attempt": "1",
-  "published_sha": "f403baa1aaf0213b68977cff41b56d37c21395f9"
+  "published_sha": null
 }
