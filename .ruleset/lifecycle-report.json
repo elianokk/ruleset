@@ -2,9 +2,9 @@
   "date": "2026-12-26",
   "timezone": "Asia/Singapore",
   "event": "push",
-  "run_id": "51885013418",
+  "run_id": "51892268199",
   "run_attempt": "1",
-  "tracked_domains": 5019,
+  "tracked_domains": 5015,
   "managed_by_fastoo": 44611,
   "tracked_ips": 0,
   "resolver_health": {
@@ -140,6 +140,136 @@
   "exempt_domains": [
     "cn-hangzhou.aliyuncs.com"
   ],
+  "preserved_services": [
+    "ebank.95559.com.cn",
+    "fes.qyerstatic.com",
+    "gcable.com.cn",
+    "homekoo.com",
+    "iachina.cn",
+    "notify.windows.com",
+    "qizuang.com",
+    "wsdownload.hdslb.net"
+  ],
+  "block_only": [
+    "ad.intl.xiaomi.com",
+    "adash.man.aliyuncs.com",
+    "qtmojo.com",
+    "tjqonline.cn"
+  ],
+  "auxiliary_resolver": "223.5.5.5",
+  "auxiliary_health": null,
+  "review_queue": {
+    "91yunxiao.com": {
+      "policy": "priority",
+      "finding": "仅一家返回地址",
+      "result": null,
+      "next_check_at": "2026-12-27",
+      "last_issue": null
+    },
+    "aldwx.com": {
+      "policy": "priority",
+      "finding": "否定答复不稳定",
+      "result": null,
+      "next_check_at": "2026-12-27",
+      "last_issue": null
+    },
+    "bigfunapp.cn": {
+      "policy": "priority",
+      "finding": "否定答复不稳定",
+      "result": null,
+      "next_check_at": "2026-12-27",
+      "last_issue": null
+    },
+    "cn.bing.net": {
+      "policy": "manual",
+      "finding": "四类记录无数据",
+      "result": null,
+      "next_check_at": "2026-12-27",
+      "last_issue": null
+    },
+    "cn.mm.bing.net": {
+      "policy": "manual",
+      "finding": "四类记录无数据",
+      "result": null,
+      "next_check_at": "2026-12-27",
+      "last_issue": null
+    },
+    "dgjy.net": {
+      "policy": "priority",
+      "finding": "仅一家返回地址",
+      "result": null,
+      "next_check_at": "2026-12-27",
+      "last_issue": null
+    },
+    "ditu.live.com": {
+      "policy": "manual",
+      "finding": "四类记录无数据",
+      "result": null,
+      "next_check_at": "2026-12-27",
+      "last_issue": null
+    },
+    "eeyy.com": {
+      "policy": "priority",
+      "finding": "DNSSEC 验证失败",
+      "result": null,
+      "next_check_at": "2026-12-27",
+      "last_issue": null
+    },
+    "gucheng.com": {
+      "policy": "priority",
+      "finding": "DNSSEC 验证失败",
+      "result": null,
+      "next_check_at": "2026-12-27",
+      "last_issue": null
+    },
+    "javadoc.applinzi.com": {
+      "policy": "manual",
+      "finding": "权威无响应或超时",
+      "result": null,
+      "next_check_at": "2026-12-27",
+      "last_issue": null
+    },
+    "kkzj.com": {
+      "policy": "priority",
+      "finding": "DNSSEC 验证失败",
+      "result": null,
+      "next_check_at": "2026-12-27",
+      "last_issue": null
+    },
+    "ozonabc.com": {
+      "policy": "priority",
+      "finding": "别名链返回 NXDOMAIN",
+      "result": null,
+      "next_check_at": "2026-12-27",
+      "last_issue": null
+    },
+    "skyworthbox.com": {
+      "policy": "priority",
+      "finding": "别名链返回 NXDOMAIN",
+      "result": null,
+      "next_check_at": "2026-12-27",
+      "last_issue": null
+    },
+    "win8.net": {
+      "policy": "priority",
+      "finding": "DNSSEC 验证失败",
+      "result": null,
+      "next_check_at": "2026-12-27",
+      "last_issue": null
+    },
+    "zhaodanji.com": {
+      "policy": "priority",
+      "finding": "DNSSEC 验证失败",
+      "result": null,
+      "next_check_at": "2026-12-27",
+      "last_issue": null
+    }
+  },
+  "dns_issues": {},
+  "ipv6_fallbacks": [],
+  "representatives": {},
+  "auxiliary_queries": 0,
+  "auxiliary_addresses": [],
   "sample_groups": {
     "first": {},
     "routine": {},

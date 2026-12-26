@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-26T02:39:22.564495+00:00",
+  "built_at_utc": "2026-12-26T03:56:03.016736+00:00",
   "repository": "elianokk/ruleset",
   "source": {
     "declared_lines": 44611,
@@ -9,14 +9,14 @@
     "invalid_preview": [],
     "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.txt",
     "sha256": "91f4d4a931984a736bbad88034ebff78ad8ff6e8cde83a4e69a494c67bdc32de",
-    "fetched_at": "2026-12-26T02:37:56.253856+00:00",
+    "fetched_at": "2026-12-26T03:45:58.683878+00:00",
     "mode": "cached"
   },
   "source_valid_domain_count": 44611,
   "event": "push",
-  "github_run_id": "51885013418",
+  "github_run_id": "51892268199",
   "github_run_attempt": "1",
-  "build_base_sha": "c559fa85d6868a134f10c8d337741d7ddd215ad8",
+  "build_base_sha": "62ebfd3a02aac1245ce12189f5cc7dec66934975",
   "compiler_sha256": {
     "mihomo": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
     "sing-box": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886"
@@ -2027,7 +2027,7 @@
     "source_url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/59a496cc9dccc27246a0642106218d0defd6a7fe/text/cn.txt",
     "repository": "https://github.com/Loyalsoldier/geoip",
     "commit": "59a496cc9dccc27246a0642106218d0defd6a7fe",
-    "fetched_at_utc": "2026-12-26T02:37:56.886644+00:00",
+    "fetched_at_utc": "2026-12-26T03:45:59.297997+00:00",
     "mode": "cached",
     "reviewed_gaps": [
       "103.60.32.0/22",
@@ -2058,7 +2058,7 @@
       "upstream_sha256": {
         "https://support.apple.com/en-us/101555": "34ea741872f727feea375a732820e1e942c1303282e8dcf655bfed8b0a07117a"
       },
-      "fetched_at_utc": "2026-12-26T02:37:59.105459+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:04.679388+00:00",
       "mode": "cached"
     },
     {
@@ -2071,7 +2071,7 @@
       "upstream_sha256": {
         "https://support.apple.com/en-us/102266": "3cab0cff4eb0f717a804ff7ed6d560c89144a177cab9e499dba67b047e7e44c3"
       },
-      "fetched_at_utc": "2026-12-26T02:37:59.134891+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:04.730463+00:00",
       "mode": "cached"
     },
     {
@@ -2084,7 +2084,7 @@
       "upstream_sha256": {
         "https://developer.apple.com/documentation/applepayontheweb/setting-up-your-server.md": "7a0f0d473498a61e3c8cf942947e6d187b85c98e7cce0f46c035b21a6bcda15b"
       },
-      "fetched_at_utc": "2026-12-26T02:37:59.223899+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:04.857216+00:00",
       "mode": "cached"
     },
     {
@@ -2098,7 +2098,7 @@
         "https://www.gstatic.com/ipranges/goog.json": "c9c30155539a0ca782e444545539fe01f01d6c73fcd3d6e20f4bdd52b3050c30",
         "https://www.gstatic.com/ipranges/cloud.json": "8fcfae35403ed4de5624db108d1c7f1edc91ef1838d280010b4ffdfbaaca11cf"
       },
-      "fetched_at_utc": "2026-12-26T02:37:59.411044+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:05.030255+00:00",
       "mode": "cached"
     },
     {
@@ -2109,9 +2109,9 @@
       "count": 6,
       "sha256": "ef063dbeb2ad5579bf469a0bd96fc9844e256a871c2d8e30e7e22b4027813e00",
       "upstream_sha256": {
-        "https://support.google.com/a/answer/1279090?hl=en": "adb4a2adf4a36f2c16d6119e58ddcadd4c9d86068525ed1c94c207a41536b1bd"
+        "https://support.google.com/a/answer/1279090?hl=en": "5b982fe40777fac8568710779f803142038b02c02728f710ae16c4b79d8963d5"
       },
-      "fetched_at_utc": "2026-12-26T02:37:59.835749+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:05.775846+00:00",
       "mode": "cached"
     },
     {
@@ -2122,9 +2122,9 @@
       "count": 2,
       "sha256": "b379324df27ca9e46580d31ae625b8a728e98cee1629d89ec07da050b2856525",
       "upstream_sha256": {
-        "https://ip-ranges.amazonaws.com/ip-ranges.json": "e2cdbc289add7ed4a275dafd525c3ed0f515385975e7549ffe67b8c6e4595f72"
+        "https://ip-ranges.amazonaws.com/ip-ranges.json": "a3365b72c44f54641411e4a5d08246bb9d2bc52e0d50424c6d6617fdde566c19"
       },
-      "fetched_at_utc": "2026-12-26T02:37:59.989121+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:05.903566+00:00",
       "mode": "cached"
     },
     {
@@ -2137,7 +2137,7 @@
       "upstream_sha256": {
         "https://api.github.com/meta": "35909e234003dc1dbcc693dc54403ddb36c44cfe37034eca4bc2f59ae171379e"
       },
-      "fetched_at_utc": "2026-12-26T02:38:00.233620+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:06.114360+00:00",
       "mode": "cached"
     },
     {
@@ -2150,7 +2150,7 @@
       "upstream_sha256": {
         "https://endpoints.office.com/endpoints/worldwide?clientrequestid=8b2058b0-d2e6-4544-a586-3ad2c108284c": "d63de88775d1f5556ea36e8891beef8cd79b27500600849e7d6888f9fb62bf1c"
       },
-      "fetched_at_utc": "2026-12-26T02:38:00.311203+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:06.280867+00:00",
       "mode": "cached"
     },
     {
@@ -2163,7 +2163,7 @@
       "upstream_sha256": {
         "https://ip-ranges.atlassian.com/": "b58801cffcd438d5d51a451888d66df1bc90b340ba59f23d7d31bb752eeb5fd0"
       },
-      "fetched_at_utc": "2026-12-26T02:38:00.422075+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:06.464214+00:00",
       "mode": "cached"
     },
     {
@@ -2174,9 +2174,9 @@
       "count": 37,
       "sha256": "ac9b1d875756f260f539e494f19ff57278c80996a8e5e37462e98aa60a655609",
       "upstream_sha256": {
-        "https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services": "38d7c65781a3f0330c7186020b6c992923a5ac270781c6bc40667cf592625189"
+        "https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services": "8ae834a02cdcbf26352b30fee7069db5ac92afa419c8f0cf5c9103bdd00a2337"
       },
-      "fetched_at_utc": "2026-12-26T02:38:01.207880+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:06.956028+00:00",
       "mode": "cached"
     },
     {
@@ -2189,7 +2189,7 @@
       "upstream_sha256": {
         "https://assets.zoom.us/docs/ipranges/ZoomMeetings.txt": "2aac4c5fff85d6f91a3b9de14205c1e18e70f2dcf57761a2f4feaf0d7b6c81d7"
       },
-      "fetched_at_utc": "2026-12-26T02:38:01.295477+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:07.101118+00:00",
       "mode": "cached"
     },
     {
@@ -2202,7 +2202,7 @@
       "upstream_sha256": {
         "https://assets.zoom.us/docs/ipranges/ZoomMeetings-IPv6.txt": "c262a1a2c13eec27294f44f9e2b7f2c0ae1c76cb1ffb856cec241d2e28103b98"
       },
-      "fetched_at_utc": "2026-12-26T02:38:01.354841+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:07.186102+00:00",
       "mode": "cached"
     },
     {
@@ -2213,9 +2213,9 @@
       "count": 3,
       "sha256": "cef62db765c56086d514e7d6029c438bf60bac8d4b41300eea93a4c1f6db3bd6",
       "upstream_sha256": {
-        "https://platform.claude.com/docs/en/api/ip-addresses": "25ee85bdad3992693eae218e84349fda7c43937abb690088e993f1d7b090446c"
+        "https://platform.claude.com/docs/en/api/ip-addresses": "05d44bbe0bb46b88b3b87d2aa16681e1aec655aa7883dd40d48cc648e4b3c5d9"
       },
-      "fetched_at_utc": "2026-12-26T02:38:01.532221+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:07.415035+00:00",
       "mode": "cached"
     },
     {
@@ -2228,7 +2228,7 @@
       "upstream_sha256": {
         "https://core.telegram.org/resources/cidr.txt": "3ecd072cedf72eceee6961b18a51e37f905d5ce4a656a5d24cf5fea63e6ec651"
       },
-      "fetched_at_utc": "2026-12-26T02:38:01.808284+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:07.726272+00:00",
       "mode": "cached"
     },
     {
@@ -2241,7 +2241,7 @@
       "upstream_sha256": {
         "https://docs.adyen.com/ip-ranges.json": "e089a3df38304d75cff58013f94aa1cca0a2b861c87ac55267931e38f2df24d6"
       },
-      "fetched_at_utc": "2026-12-26T02:38:02.198485+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:07.791831+00:00",
       "mode": "cached"
     },
     {
@@ -2254,7 +2254,7 @@
       "upstream_sha256": {
         "https://stripe.com/files/ips/ips_api.json": "fc3ebadcacdcd175d12e2e7cc204b6fe129fb40ddbaed854c68404171eb1beb3"
       },
-      "fetched_at_utc": "2026-12-26T02:38:02.258440+00:00",
+      "fetched_at_utc": "2026-12-26T03:55:07.844985+00:00",
       "mode": "cached"
     }
   ],

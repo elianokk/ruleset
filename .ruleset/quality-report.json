@@ -6,7 +6,7 @@
   "v2fly": "2c22408bf551d648cad456c14499ca7a508e8952",
   "loyalsoldier": "202612252203",
   "provenance": {
-    "github_run_id": "51885013418",
+    "github_run_id": "51892268199",
     "github_run_attempt": "1",
     "source_sha256": "91f4d4a931984a736bbad88034ebff78ad8ff6e8cde83a4e69a494c67bdc32de",
     "v2fly_commit": "2c22408bf551d648cad456c14499ca7a508e8952",
@@ -14,14 +14,14 @@
     "geosite_sha256": "97d21e2974f5003e82a87371094a6c4250c17ea532e20037abfca982071b31b6",
     "build_inventory_sha256": "731e6e08c58b19f351ae9edfdb72327583563e4531009a80fd60ec86e46750fb",
     "client_artifacts_sha256": "e230a2e3aef8133f2b5f52035881d24f6c28a064df893400c9becb2b36b1be1b",
-    "build_base_sha": "c559fa85d6868a134f10c8d337741d7ddd215ad8",
+    "build_base_sha": "62ebfd3a02aac1245ce12189f5cc7dec66934975",
     "compiler_sha256": {
       "mihomo": "0a68807c7c93963bb66d07717fe0f3ac3945b422b525f8a1e19438d278d7ae11",
       "sing-box": "0d4feff6b2cc2e2d7ccde41cb942062b2d135a3bad00ceec45f897b0fca6c886"
     }
   },
   "risk_gate": {
-    "baseline_commit": "0e603a1e466bbaa283c13ea20fe0265d2ea3971d",
+    "baseline_commit": "592155d7a9d88d02b3076ffd33e3a5ecddb814f0",
     "previous": 85,
     "current": 85,
     "new": [],
