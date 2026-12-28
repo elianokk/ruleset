@@ -1,9 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 177
+# Updated: 2026/12/28
+# Rule Count: 179
 
 domain_set:
+  - youtube.com.cy
+  - youtube.com.kh
   - yt3.googleusercontent.com
 
 domain_suffix_set:

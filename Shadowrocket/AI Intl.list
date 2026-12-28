@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
-# Rule Count: 434
+# Updated: 2026/12/28
+# Rule Count: 436
 
 DOMAIN,africa-south1-aiplatform.googleapis.com
 DOMAIN,ai.byteplus.com
@@ -179,6 +179,8 @@ DOMAIN,southamerica-west1-aiplatform.googleapis.com
 DOMAIN,ssl.gstatic.com
 DOMAIN,stability.ai
 DOMAIN,static.doubleclick.net
+DOMAIN,stitch.google.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,streetviewpixels-pa.googleapis.com
 DOMAIN,studio.stepfun.ai
 DOMAIN,support.character.ai

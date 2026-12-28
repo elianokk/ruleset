@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
-# Rule Count: 1012
+# Updated: 2026/12/28
+# Rule Count: 1014
 
 domain_set:
   - abematv.akamaized.net
@@ -134,6 +134,8 @@ domain_set:
   - www.himalaya.com
   - www.pandora.com
   - www.tunein.com
+  - youtube.com.cy
+  - youtube.com.kh
   - yt3.googleusercontent.com
 
 domain_suffix_set:

@@ -10,10 +10,10 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 434 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl-IP.mrs) | 2026/12/25 |
+| AI Intl | 436 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl-IP.mrs) | 2026/12/28 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Games%20Intl.mrs) | 2026/12/23 |
 | News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/News-Intl.mrs) | 2026/12/14 |
-| Media Intl | 1,012 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Media%20Intl.mrs) | 2026/12/25 |
+| Media Intl | 1,014 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Media%20Intl.mrs) | 2026/12/28 |
 | Social Intl | 869 | 国际社交、即时通信与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl-IP.mrs) | 2026/12/25 |
 | Payments Intl | 895 | 国际支付、收单、电子钱包与汇款服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl-IP.mrs) | 2026/12/25 |
 | Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Crypto.mrs) | 2026/12/25 |
@@ -25,7 +25,7 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Google | 1,228 | Android、Blogspot、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Registry、Google Scholar、Google Search、Google Trust Services、Kaggle、Open Source Insights、Polymer、V8、YouTube、YouTube Music | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google-IP.mrs) | 2026/12/25 |
+| Google | 1,230 | Android、Blogspot、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Registry、Google Scholar、Google Search、Google Trust Services、Kaggle、Open Source Insights、Polymer、V8、YouTube、YouTube Music | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google-IP.mrs) | 2026/12/28 |
 | Apple | 1,467 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、Game Center、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple-IP.mrs) | 2026/12/19 |
 | Amazon | 243 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch、Whole Foods Market | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Amazon.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Amazon-IP.mrs) | 2026/12/20 |
 | Microsoft | 834 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Push Notifications、Windows Update CN、Xbox | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft-IP.mrs) | 2026/12/20 |
@@ -873,7 +873,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Goldman Sachs US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Goldman%20Sachs%20US.mrs) | 2026/12/14 |
 | Goodreads | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Goodreads.mrs) | 2026/12/11 |
 | Google Account | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Account.mrs) | 2026/12/19 |
-| Google AI | 148 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20AI.mrs) | 2026/12/25 |
+| Google AI | 150 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20AI.mrs) | 2026/12/28 |
 | Google CN | 21 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20CN.mrs) | 2026/12/13 |
 | Google Docs | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Docs.mrs) | 2026/12/13 |
 | Google Drive | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Drive.mrs) | 2026/12/13 |
@@ -2008,7 +2008,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Youku Intl | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Youku%20Intl.mrs) | 2026/12/11 |
 | YouMind | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/YouMind.mrs) | 2026/12/11 |
 | youquan | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/youquan.mrs) | 2026/12/11 |
-| YouTube | 177 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/YouTube.mrs) | 2026/12/15 |
+| YouTube | 179 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/YouTube.mrs) | 2026/12/28 |
 | YouTube Music | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/YouTube%20Music.mrs) | 2026/12/13 |
 | Youxiake | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Youxiake.mrs) | 2026/12/23 |
 | Youxiniao | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Youxiniao.mrs) | 2026/12/23 |

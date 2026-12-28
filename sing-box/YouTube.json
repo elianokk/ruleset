@@ -3,6 +3,8 @@
   "rules": [
     {
       "domain": [
+        "youtube.com.cy",
+        "youtube.com.kh",
         "yt3.googleusercontent.com"
       ],
       "domain_suffix": [

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
-# Rule Count: 434
+# Updated: 2026/12/28
+# Rule Count: 436
 
 domain_set:
   - africa-south1-aiplatform.googleapis.com
@@ -180,6 +180,8 @@ domain_set:
   - ssl.gstatic.com
   - stability.ai
   - static.doubleclick.net
+  - stitch.google.com
+  - stitch.googleapis.com
   - streetviewpixels-pa.googleapis.com
   - studio.stepfun.ai
   - support.character.ai

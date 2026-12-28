@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
-# Rule Count: 1228
+# Updated: 2026/12/28
+# Rule Count: 1230
 
 host,accounts.google.com,proxy
 host,accounts.youtube.com,proxy
@@ -37,6 +37,8 @@ host,www.pxcc.com,proxy
 host,www.recaptcha-cn.net,proxy
 host,www.recaptcha.net,proxy
 host,www.youtube.com,proxy
+host,youtube.com.cy,proxy
+host,youtube.com.kh,proxy
 host,yt3.ggpht.com,proxy
 host-suffix,0emm.com,proxy
 host-suffix,1e100.net,proxy

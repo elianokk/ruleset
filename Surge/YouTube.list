@@ -1,8 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 177
+# Updated: 2026/12/28
+# Rule Count: 179
 
+DOMAIN,youtube.com.cy
+DOMAIN,youtube.com.kh
 DOMAIN,yt3.googleusercontent.com
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,googlevideo.com

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
-# Rule Count: 1012
+# Updated: 2026/12/28
+# Rule Count: 1014
 
 host,abematv.akamaized.net,proxy
 host,agb9r0ad.qllfkl.com,proxy
@@ -133,6 +133,8 @@ host,ws.audioscrobbler.com,proxy
 host,www.himalaya.com,proxy
 host,www.pandora.com,proxy
 host,www.tunein.com,proxy
+host,youtube.com.cy,proxy
+host,youtube.com.kh,proxy
 host,yt3.googleusercontent.com,proxy
 host-suffix,112263.com,proxy
 host-suffix,12diasdepresentesdeitunes.com,proxy

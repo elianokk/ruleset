@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
-# Rule Count: 148
+# Updated: 2026/12/28
+# Rule Count: 150
 
 DOMAIN,africa-south1-aiplatform.googleapis.com
 DOMAIN,ai.google
@@ -88,6 +88,8 @@ DOMAIN,southamerica-east1-aiplatform.googleapis.com
 DOMAIN,southamerica-west1-aiplatform.googleapis.com
 DOMAIN,ssl.gstatic.com
 DOMAIN,static.doubleclick.net
+DOMAIN,stitch.google.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,streetviewpixels-pa.googleapis.com
 DOMAIN,td.doubleclick.net
 DOMAIN,us-aiplatform.googleapis.com

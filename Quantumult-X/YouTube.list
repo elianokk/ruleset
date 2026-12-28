@@ -1,8 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 177
+# Updated: 2026/12/28
+# Rule Count: 179
 
+host,youtube.com.cy,proxy
+host,youtube.com.kh,proxy
 host,yt3.googleusercontent.com,proxy
 host-suffix,ggpht.com,proxy
 host-suffix,googlevideo.com,proxy

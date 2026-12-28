@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
-# Rule Count: 434
+# Updated: 2026/12/28
+# Rule Count: 436
 
 host,africa-south1-aiplatform.googleapis.com,proxy
 host,ai.byteplus.com,proxy
@@ -179,6 +179,8 @@ host,southamerica-west1-aiplatform.googleapis.com,proxy
 host,ssl.gstatic.com,proxy
 host,stability.ai,proxy
 host,static.doubleclick.net,proxy
+host,stitch.google.com,proxy
+host,stitch.googleapis.com,proxy
 host,streetviewpixels-pa.googleapis.com,proxy
 host,studio.stepfun.ai,proxy
 host,support.character.ai,proxy

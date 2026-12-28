@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
-# Rule Count: 1228
+# Updated: 2026/12/28
+# Rule Count: 1230
 
 DOMAIN,accounts.google.com
 DOMAIN,accounts.youtube.com
@@ -37,6 +37,8 @@ DOMAIN,www.pxcc.com
 DOMAIN,www.recaptcha-cn.net
 DOMAIN,www.recaptcha.net
 DOMAIN,www.youtube.com
+DOMAIN,youtube.com.cy
+DOMAIN,youtube.com.kh
 DOMAIN,yt3.ggpht.com
 DOMAIN-SUFFIX,0emm.com
 DOMAIN-SUFFIX,1e100.net
