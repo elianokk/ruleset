@@ -1,2 +1,0 @@
-DOMAIN,hellobike.com
-DOMAIN,www.hello-inc.com

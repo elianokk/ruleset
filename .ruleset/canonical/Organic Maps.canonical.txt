@@ -1,2 +1,0 @@
-DOMAIN,omaps.app
-DOMAIN,organicmaps.app

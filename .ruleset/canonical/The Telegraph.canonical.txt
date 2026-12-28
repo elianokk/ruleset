@@ -1,2 +1,0 @@
-DOMAIN,telegraph.co.uk
-DOMAIN,www.telegraph.co.uk

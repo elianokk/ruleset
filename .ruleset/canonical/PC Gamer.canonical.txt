@@ -1,2 +1,0 @@
-DOMAIN,pcgamer.com
-DOMAIN,www.pcgamer.com

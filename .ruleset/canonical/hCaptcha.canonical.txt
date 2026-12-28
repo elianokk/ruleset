@@ -1,2 +1,0 @@
-DOMAIN,www.hcaptchastatus.com
-DOMAIN-SUFFIX,hcaptcha.com

@@ -1,2 +1,0 @@
-DOMAIN,hangseng.com
-DOMAIN,www.hangseng.com

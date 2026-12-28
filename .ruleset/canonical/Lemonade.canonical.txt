@@ -1,2 +1,0 @@
-DOMAIN,lemonadefi.app.link
-DOMAIN-SUFFIX,lemonade.finance

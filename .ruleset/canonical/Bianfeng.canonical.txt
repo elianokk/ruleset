@@ -1,4 +1,0 @@
-DOMAIN,gameabc.com
-DOMAIN,home.bianfeng.com
-DOMAIN,www.bianfeng.com
-DOMAIN,www.sweetystory.com

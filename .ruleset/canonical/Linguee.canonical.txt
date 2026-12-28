@@ -1,2 +1,0 @@
-DOMAIN,www.linguee.de
-DOMAIN-SUFFIX,linguee.com

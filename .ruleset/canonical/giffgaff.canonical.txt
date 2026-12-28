@@ -1,5 +1,0 @@
-DOMAIN,community.giffgaff.com
-DOMAIN,help.giffgaff.com
-DOMAIN,publicapi.giffgaff.com
-DOMAIN,static.giffgaff.com
-DOMAIN,www.giffgaff.com

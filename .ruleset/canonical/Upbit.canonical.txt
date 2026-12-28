@@ -1,2 +1,0 @@
-DOMAIN,upbit.com
-DOMAIN,www.upbit.com

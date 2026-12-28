@@ -1,3 +1,0 @@
-DOMAIN,bmo.com
-DOMAIN,m.bmo.com
-DOMAIN,www.bmo.com

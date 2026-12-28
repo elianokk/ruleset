@@ -1,3 +1,0 @@
-DOMAIN,www.peiwanlu.com
-DOMAIN-SUFFIX,huya.com
-DOMAIN-SUFFIX,msstatic.com

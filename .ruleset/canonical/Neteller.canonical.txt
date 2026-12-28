@@ -1,2 +1,0 @@
-DOMAIN,neteller.com
-DOMAIN,www.neteller.com

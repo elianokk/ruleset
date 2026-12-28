@@ -1,3 +1,0 @@
-DOMAIN,ebank.whccb.com
-DOMAIN,scfp.whccb.com
-DOMAIN,www.whccb.com

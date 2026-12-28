@@ -1,5 +1,0 @@
-DOMAIN,ai.byteplus.com
-DOMAIN,ark.ap-southeast.bytepluses.com
-DOMAIN,ark.eu-west.bytepluses.com
-DOMAIN,arkbff-ap-southeast1.console.byteplus.com
-DOMAIN,modelark-api.console.byteplus.com

@@ -1,2 +1,0 @@
-DOMAIN,beastgames.com
-DOMAIN,www.beastgames.com

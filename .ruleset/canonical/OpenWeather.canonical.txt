@@ -1,2 +1,0 @@
-DOMAIN,openweather.co.uk
-DOMAIN-SUFFIX,openweathermap.org

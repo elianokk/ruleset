@@ -1,2 +1,0 @@
-DOMAIN,france24.com
-DOMAIN,www.france24.com

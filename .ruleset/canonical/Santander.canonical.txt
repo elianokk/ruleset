@@ -1,2 +1,0 @@
-DOMAIN,santander.co.uk
-DOMAIN,www.santander.co.uk

@@ -1,4 +1,0 @@
-DOMAIN,docs.alipay.hk
-DOMAIN,render.alipay.hk
-DOMAIN,www.alipay.hk
-DOMAIN,www.alipayhk.com

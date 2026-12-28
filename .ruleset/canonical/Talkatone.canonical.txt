@@ -1,3 +1,0 @@
-DOMAIN-SUFFIX,talkatone.com
-DOMAIN-SUFFIX,tktn.at
-DOMAIN-SUFFIX,tktn.be

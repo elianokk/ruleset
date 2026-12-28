@@ -1,2 +1,0 @@
-DOMAIN,geforcenow.com
-DOMAIN,play.geforcenow.com

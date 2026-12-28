@@ -1,2 +1,0 @@
-DOMAIN,facetime.apple.com
-DOMAIN-SUFFIX,facetime.net

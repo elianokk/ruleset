@@ -1,2 +1,0 @@
-DOMAIN,truist.com
-DOMAIN,www.truist.com

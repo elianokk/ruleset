@@ -1,3 +1,0 @@
-DOMAIN,app.tuta.com
-DOMAIN,status.tuta.com
-DOMAIN,tuta.com

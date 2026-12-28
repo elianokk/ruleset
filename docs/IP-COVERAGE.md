@@ -199,5 +199,5 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 - HomeKit 仅覆盖可见的 `_hap._tcp.local` 发现名称。FaceTime 和 iMessage 的共享推送、身份服务和媒体流无法仅凭域名完全拆开。
 - Google 的 IP 清单排除 Google Cloud 客户网段。Amazon 目前仅收录 AWS Chime 会议地址，Cloudflare 仅收录公共解析器地址。
 - Kakao 使用[官方服务地址表](https://developers.kakao.com/docs/en/reference/firewall)中的单个 IPv4 地址。KakaoTalk 和 Social Intl 只收录其中用于聊天通用链接的地址。回调来源网段不参与分流。
-- 上游正则单独记录在 [品牌审计](../.ruleset/brand-coverage.json)。两条 Google Play 规则已有品牌后缀覆盖。AWS DNS 的三条模式无法在所有客户端无损表达，未扩大为推测的根域名。
-- [品牌与产品核对](../.ruleset/catalog-audit.json) 检查每份已登记的细则是否包含在对应品牌内。未公开地址、动态分配和第三方托管服务可能无法按 IP 识别。
+- 上游正则单独记录在 品牌审计。两条 Google Play 规则已有品牌后缀覆盖。AWS DNS 的三条模式无法在所有客户端无损表达，未扩大为推测的根域名。
+- 品牌与产品核对 检查每份已登记的细则是否包含在对应品牌内。未公开地址、动态分配和第三方托管服务可能无法按 IP 识别。

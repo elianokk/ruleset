@@ -31,7 +31,7 @@
 
 ### 中国大陆 IPv4 和 IPv6 网段
 
-`China-Native` 和 `China` 都包含 `text/cn.txt` 中的全国网段。当前条数、来源提交和 SHA-256 见[网段快照](../.ruleset/cache/loyalsoldier-cn-cidrs.json)。
+`China-Native` 和 `China` 都包含 `text/cn.txt` 中的全国网段。当前条数、来源提交和 SHA-256 见网段快照。
 
 构建工具逐行检查 CIDR 格式，去重后按 IP 版本、网络地址和前缀长度排序。清单必须同时包含 IPv4 和 IPv6，条数须达到最低要求。若网段数比上次成功快照减少超过 10%，工具会拒绝新快照并重试。重试仍失败时，只能沿用 14 天内且通过校验的缓存。离线构建只读取带有来源提交和 SHA-256 的缓存。
 
@@ -60,7 +60,7 @@
 | [Kakao API](https://developers.kakao.com/docs/en/reference/firewall) | 只收录访问官方接口的 IPv4 地址。排除服务器回调来源网段 | Kakao 收录全部目标地址。KakaoTalk 和 Social Intl 只收录聊天通用链接的地址 |
 | [Telegram](https://core.telegram.org/resources/cidr.txt) | 官方双栈列表 | Telegram、Social Intl、Communication |
 | [Stripe](https://stripe.com/files/ips/ips_api.json) | API 目标，不含 Webhook | Stripe、Payments Intl、Finance |
-| [公共 DNS](../tools/dns_policy.py) | 国内解析器及 Google、Cloudflare、Quad9、Yandex 的固定地址 | 国内地址归 DNS CN，国际地址归 DNS Intl。除 Yandex 的 9 个备用地址外，国际地址也归 DoH 和 DoT。Google 和 Cloudflare 各自收录自家地址 |
+| 公共 DNS | 国内解析器及 Google、Cloudflare、Quad9、Yandex 的固定地址 | 国内地址归 DNS CN，国际地址归 DNS Intl。除 Yandex 的 9 个备用地址外，国际地址也归 DoH 和 DoT。Google 和 Cloudflare 各自收录自家地址 |
 
 ### 地址如何归类
 
@@ -70,13 +70,13 @@
 
 ### 如何复核候选地址
 
-[上游 IP 候选清单](../.ruleset/ai-ip-candidates.json) 保留来源、提交、类别、原始规则和状态。社区清单提供线索。确认官方用途、服务端点和有效性后，才能将候选地址写入 OpenAI、Anthropic 等平台的规则。
+上游 IP 候选清单 保留来源、提交、类别、原始规则和状态。社区清单提供线索。确认官方用途、服务端点和有效性后，才能将候选地址写入 OpenAI、Anthropic 等平台的规则。
 
 单次 DNS 解析结果只代表当时的观测。`ping` 失败不足以判断 IP 或域名已失效。没有可靠的端口信息和授权时，不做端口扫描。
 
 ### 来源暂时不可用时怎么办
 
-[平台地址快照](../.ruleset/cache/platform-ips/) 保存整理后的地址、来源 URL、时间以及原文和快照各自的 SHA-256。若拉取失败，或某项服务的 IPv4 或 IPv6 条数减少超过 20%，最多沿用 14 天内校验通过的快照。缓存缺损或过期时停止发布。
+平台地址快照 保存整理后的地址、来源 URL、时间以及原文和快照各自的 SHA-256。若拉取失败，或某项服务的 IPv4 或 IPv6 条数减少超过 20%，最多沿用 14 天内校验通过的快照。缓存缺损或过期时停止发布。
 
 ## 4. 从来源到客户端文件
 

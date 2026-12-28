@@ -1,3 +1,0 @@
-DOMAIN-SUFFIX,chatterfly.cn
-DOMAIN-SUFFIX,chatterfly.tencent.com
-DOMAIN-SUFFIX,chatterflycdn.com

@@ -1,2 +1,0 @@
-DOMAIN-SUFFIX,notify.windows.com
-DOMAIN-SUFFIX,wns.windows.com

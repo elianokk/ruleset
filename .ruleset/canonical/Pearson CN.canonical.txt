@@ -1,2 +1,0 @@
-DOMAIN,www.pearsonpte.com.cn
-DOMAIN-SUFFIX,pearson.com.cn

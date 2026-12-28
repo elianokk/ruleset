@@ -1,2 +1,0 @@
-DOMAIN,kyfw.12306.cn
-DOMAIN,www.12306.cn

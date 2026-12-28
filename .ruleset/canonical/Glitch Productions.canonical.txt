@@ -1,2 +1,0 @@
-DOMAIN-SUFFIX,glitchprod.com
-DOMAIN-SUFFIX,glitchproductions.store

@@ -1,2 +1,0 @@
-DOMAIN-SUFFIX,keeperwallet.com
-DOMAIN-SUFFIX,tonkeeper.com

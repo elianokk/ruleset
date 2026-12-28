@@ -1,4 +1,0 @@
-DOMAIN,controlplane.tailscale.com
-DOMAIN,login.tailscale.com
-DOMAIN,status.tailscale.com
-DOMAIN,tailscale.com

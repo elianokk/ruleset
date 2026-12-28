@@ -1,2 +1,0 @@
-DOMAIN-SUFFIX,antafu.com
-DOMAIN-SUFFIX,antaq.com

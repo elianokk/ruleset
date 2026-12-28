@@ -1,2 +1,0 @@
-DOMAIN,www.fbank.com
-DOMAIN,wwwp.fbank.com

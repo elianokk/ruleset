@@ -1,2 +1,0 @@
-DOMAIN,ankr.com
-DOMAIN,www.ankr.com

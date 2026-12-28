@@ -1,2 +1,0 @@
-DOMAIN,easylist.to
-DOMAIN,forums.lanik.us

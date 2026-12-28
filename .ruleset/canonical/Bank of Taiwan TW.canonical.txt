@@ -1,2 +1,0 @@
-DOMAIN,bot.com.tw
-DOMAIN,www.bot.com.tw

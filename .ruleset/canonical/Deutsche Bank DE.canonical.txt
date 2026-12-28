@@ -1,2 +1,0 @@
-DOMAIN,meine.deutsche-bank.de
-DOMAIN,www.deutsche-bank.de

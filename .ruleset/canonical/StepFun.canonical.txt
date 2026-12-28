@@ -1,2 +1,0 @@
-DOMAIN,api.stepfun.com
-DOMAIN,platform.stepfun.com

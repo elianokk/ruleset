@@ -1,2 +1,0 @@
-DOMAIN,accounts.youtube.com
-DOMAIN-SUFFIX,accounts.google.com

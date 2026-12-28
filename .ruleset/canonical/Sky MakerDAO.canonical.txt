@@ -1,2 +1,0 @@
-DOMAIN,makerdao.com
-DOMAIN,sky.money

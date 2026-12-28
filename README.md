@@ -512,7 +512,7 @@ GitHub Actions 计划在北京时间每天 **03:30** 检查更新。完整构建
 
 </details>
 
-[构建记录](https://github.com/elianokk/ruleset/actions/workflows/build-and-publish.yml)　·　[自动更新与缓存](docs/PIPELINE.md)　·　[规则来源](docs/SOURCES.md)　·　[授权与署名](NOTICE.md)
+[最近发布](publication.json)　·　[自动更新与缓存](docs/PIPELINE.md)　·　[规则来源](docs/SOURCES.md)　·　[授权与署名](NOTICE.md)
 
 ## 🤝 特别鸣谢
 

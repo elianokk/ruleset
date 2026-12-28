@@ -1,2 +1,0 @@
-DOMAIN-SUFFIX,logitech.com.cn
-DOMAIN-SUFFIX,logitechg.com.cn

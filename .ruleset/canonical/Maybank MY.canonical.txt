@@ -1,4 +1,0 @@
-DOMAIN,maybank.com
-DOMAIN,maybank2u.com.my
-DOMAIN,www.maybank.com
-DOMAIN,www.maybank2u.com.my

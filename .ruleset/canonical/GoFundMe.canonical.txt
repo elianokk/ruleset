@@ -1,3 +1,0 @@
-DOMAIN,cdn.gofundme.com
-DOMAIN,support.gofundme.com
-DOMAIN,www.gofundme.com

@@ -1,2 +1,0 @@
-DOMAIN,ing.nl
-DOMAIN,www.ing.nl

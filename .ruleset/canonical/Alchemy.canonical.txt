@@ -1,2 +1,0 @@
-DOMAIN,alchemyapi.io
-DOMAIN-SUFFIX,alchemy.com

@@ -1,2 +1,0 @@
-DOMAIN,japantimes.co.jp
-DOMAIN,www.japantimes.co.jp

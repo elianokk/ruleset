@@ -1,3 +1,0 @@
-DOMAIN,merchant.tmall.hk
-DOMAIN,rule.tmall.hk
-DOMAIN,www.tmall.hk

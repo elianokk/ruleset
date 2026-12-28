@@ -1,3 +1,0 @@
-DOMAIN,wetv.qq.com
-DOMAIN-SUFFIX,wetv.vip
-DOMAIN-SUFFIX,wetvinfo.com

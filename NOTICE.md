@@ -13,13 +13,13 @@
 | 国内 DNS 加速覆盖 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 生成独立 DNS 加速与异常应答配置，见 [Felix Yan 授权原文](licenses/dnsmasq-china-list.txt) |
 | Country.mmdb / GeoIP.dat | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip)，上游数据与组件许可按其仓库说明执行 | 使用 Country-without-asn.mmdb 和增强版 geoip.dat。提交和校验值见 [Geo 构建记录](Geo/manifest.json) |
 | ASN.mmdb | [DB-IP Lite ASN](https://db-ip.com/db/download/ip-to-asn-lite)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 官方月度 ASN Lite 文件。IP Geolocation and ASN data by DB-IP |
-| China IPv4/IPv6 CIDR | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) 的锁定提交 `text/cn.txt` | 全国网段的来源提交与文件 SHA-256 见[快照记录](.ruleset/cache/loyalsoldier-cn-cidrs.json)。China-Native 和 China 订阅另补入[审核通过的大陆网段](.ruleset/registry/china-cidr-additions.json)中尚未覆盖的部分。Country.mmdb 和 GeoIP.dat 保留上游原件。 |
-| 服务目标 IP 与产品入口 | [厂商来源与范围](docs/IP-SOURCES.md) · [产品依据](.ruleset/registry/business-catalog.json) | 仅整理服务目标地址及归属依据，第三方资料权利归各自权利人。 |
+| China IPv4/IPv6 CIDR | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) 的锁定提交 `text/cn.txt` | 全国网段的来源提交与文件 SHA-256 见快照记录。China-Native 和 China 订阅另补入审核通过的大陆网段中尚未覆盖的部分。Country.mmdb 和 GeoIP.dat 保留上游原件。 |
+| 服务目标 IP 与产品入口 | [厂商来源与范围](docs/IP-SOURCES.md) · 产品依据 | 仅整理服务目标地址及归属依据，第三方资料权利归各自权利人。 |
 | GeoSite | [GeoSite 使用说明](Geo/README.md) | 主分类与八款客户端共用域名规则，另附兼容分组和原生属性。各组件沿用原授权。 |
-| GeoSite 补充与差异审计 | [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) · [GPL v3 许可原文](https://github.com/Loyalsoldier/v2ray-rules-dat/blob/master/LICENSE) · [GFWList](https://github.com/gfwlist/gfwlist) · [domain-list-custom](https://github.com/Loyalsoldier/domain-list-custom) | 缓存[上游原件及校验信息](.ruleset/cache/loyalsoldier-geosite/lock.json)。本仓库独立编译，取 GFW、GEOLOCATION-!CN 和匹配的原生属性，其余差异仅供复核。各组件沿用上游授权。 |
+| GeoSite 补充与差异审计 | [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) · [GPL v3 许可原文](https://github.com/Loyalsoldier/v2ray-rules-dat/blob/master/LICENSE) · [GFWList](https://github.com/gfwlist/gfwlist) · [domain-list-custom](https://github.com/Loyalsoldier/domain-list-custom) | 缓存上游原件及校验信息。本仓库独立编译，取 GFW、GEOLOCATION-!CN 和匹配的原生属性，其余差异仅供复核。各组件沿用上游授权。 |
 | PCDN | [组件授权与必要署名](licenses/pcdn/NOTICE.md) | 组件许可证与必要署名单独保留。支持注释的文本订阅另列作者、仓库、更新日期和规则条数 |
 | 图标 | [图标索引](icons/icons.json) | 各图标的权利归各自权利人。用途说明见下文。 |
 
 图标仅供分享与学习交流，切勿用于商业用途。
 
-来源版本、字段和引用关系见 [source-lock.json](.ruleset/source-lock.json) 和 [all-facts.json](.ruleset/all-facts.json)。同一来源的转载只计一次。DNS 解析状态、IP 所在地、备案和业务区域分别核对。
+来源版本、字段和引用关系见 source-lock.json 和 all-facts.json。同一来源的转载只计一次。DNS 解析状态、IP 所在地、备案和业务区域分别核对。

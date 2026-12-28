@@ -1,2 +1,0 @@
-DOMAIN-SUFFIX,threema.ch
-DOMAIN-SUFFIX,threema.com

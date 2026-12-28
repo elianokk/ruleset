@@ -1,2 +1,0 @@
-DOMAIN,rbcroyalbank.com
-DOMAIN,www.rbcroyalbank.com

@@ -1,2 +1,0 @@
-DOMAIN,compound.finance
-DOMAIN,www.compound.xyz

@@ -1,6 +1,0 @@
-DOMAIN-SUFFIX,csgo.com.cn
-DOMAIN-SUFFIX,csgo.wmsj.cn
-DOMAIN-SUFFIX,dota2.com.cn
-DOMAIN-SUFFIX,dota2.wmsj.cn
-DOMAIN-SUFFIX,steamchina.com
-DOMAIN-SUFFIX,wmsjsteam.com

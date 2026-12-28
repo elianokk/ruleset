@@ -1,2 +1,0 @@
-DOMAIN,bangkokbank.com
-DOMAIN,www.bangkokbank.com

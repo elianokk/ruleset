@@ -121,7 +121,7 @@ AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI
 
 ## 各客户端订阅中略过的原式
 
-下列原式来自 [pcdn](../.ruleset/pcdn.txt) 和 [Ads](../.ruleset/Ads.txt)。本仓库在对应客户端的订阅中略过这些规则，避免用更宽的关键词误拦其他域名。
+下列原式来自 pcdn 和 Ads。本仓库在对应客户端的订阅中略过这些规则，避免用更宽的关键词误拦其他域名。
 
 <details>
 <summary>pcdn · Quantumult X：1 条</summary>
@@ -191,4 +191,4 @@ DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$
 
 DNS CN 和 DNS Intl 分别匹配国内和国际解析器。DoH 和 DoT 匹配已知的加密解析服务，HTTPDNS 用于拦截应用内置的解析服务。详见 [DNS 设置](../DNS/README.md)。
 
-[PCDN 报告](../.ruleset/pcdn-report.json) · [Ads 报告](../.ruleset/ads-report.json) · [Telemetry 报告](../.ruleset/telemetry-report.json)
+PCDN 报告 · Ads 报告 · Telemetry 报告

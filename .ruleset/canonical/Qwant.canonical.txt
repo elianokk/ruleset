@@ -1,3 +1,0 @@
-DOMAIN,api.qwant.com
-DOMAIN,help.qwant.com
-DOMAIN,www.qwant.com

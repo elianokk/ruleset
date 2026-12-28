@@ -1,2 +1,0 @@
-DOMAIN,docs.gravatar.com
-DOMAIN,gravatar.com

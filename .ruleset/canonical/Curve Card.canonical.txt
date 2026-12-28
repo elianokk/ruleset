@@ -1,2 +1,0 @@
-DOMAIN-SUFFIX,curve.app
-DOMAIN-SUFFIX,curve.com

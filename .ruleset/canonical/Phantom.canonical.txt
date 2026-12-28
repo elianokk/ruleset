@@ -1,2 +1,0 @@
-DOMAIN-SUFFIX,phantom.app
-DOMAIN-SUFFIX,phantom.com

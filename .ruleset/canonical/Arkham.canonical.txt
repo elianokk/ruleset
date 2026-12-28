@@ -1,4 +1,0 @@
-DOMAIN,arkhamintelligence.com
-DOMAIN,arkm.com
-DOMAIN,www.arkhamintelligence.com
-DOMAIN,www.arkm.com

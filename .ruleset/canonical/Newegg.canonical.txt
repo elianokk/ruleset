@@ -1,4 +1,0 @@
-DOMAIN,developer.newegg.com
-DOMAIN,kb.newegg.com
-DOMAIN,sellerportal.newegg.com
-DOMAIN,www.newegg.com

@@ -1,2 +1,0 @@
-DOMAIN,dinersclub.com
-DOMAIN,www.dinersclub.com

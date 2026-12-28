@@ -1,3 +1,0 @@
-DOMAIN,community.fly.io
-DOMAIN,docs.fly.io
-DOMAIN,fly.io

@@ -1,5 +1,0 @@
-DOMAIN,direct.z-bank.com
-DOMAIN,entlink.z-bank.com
-DOMAIN,scf.z-bank.com
-DOMAIN,www.z-bank.com
-DOMAIN,yqdz.z-bank.com

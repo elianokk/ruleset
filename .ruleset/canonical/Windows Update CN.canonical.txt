@@ -1,3 +1,0 @@
-DOMAIN,ctldl.windowsupdate.com
-DOMAIN,dl.delivery.mp.microsoft.com
-DOMAIN,download.windowsupdate.com

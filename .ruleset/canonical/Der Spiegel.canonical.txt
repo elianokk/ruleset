@@ -1,2 +1,0 @@
-DOMAIN,spiegel.de
-DOMAIN,www.spiegel.de

@@ -1,2 +1,0 @@
-DOMAIN-SUFFIX,gmail.com
-DOMAIN-SUFFIX,mail.google.com

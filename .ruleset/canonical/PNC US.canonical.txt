@@ -1,3 +1,0 @@
-DOMAIN,onlinebanking.pnc.com
-DOMAIN,pnc.com
-DOMAIN,www.pnc.com

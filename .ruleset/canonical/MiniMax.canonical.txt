@@ -1,3 +1,0 @@
-DOMAIN-SUFFIX,hailuoai.com
-DOMAIN-SUFFIX,minimaxi.com
-DOMAIN-SUFFIX,xingyeai.com

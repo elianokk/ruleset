@@ -1,3 +1,0 @@
-DOMAIN,pay.google.com
-DOMAIN,payments.google.com
-DOMAIN,wallet.google

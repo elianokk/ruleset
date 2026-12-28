@@ -1,2 +1,0 @@
-DOMAIN,gxs.com.sg
-DOMAIN,www.gxs.com.sg

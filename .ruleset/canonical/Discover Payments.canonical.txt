@@ -1,2 +1,0 @@
-DOMAIN,discoverglobalnetwork.com
-DOMAIN,www.discoverglobalnetwork.com

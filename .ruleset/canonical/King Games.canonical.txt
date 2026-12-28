@@ -1,2 +1,0 @@
-DOMAIN-SUFFIX,candycrush.com
-DOMAIN-SUFFIX,king.com

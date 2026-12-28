@@ -1,2 +1,0 @@
-DOMAIN,cdn.oreillystatic.com
-DOMAIN-SUFFIX,oreilly.com

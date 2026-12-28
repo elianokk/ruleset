@@ -20,7 +20,7 @@
 
 ## V2Fly 的文件标签与属性
 
-当前固定提交 [`2c22408bf551`](https://github.com/v2fly/domain-list-community/tree/2c22408bf551d648cad456c14499ca7a508e8952/data) 解析出 1,564 个文件或关联标签、123 个 category-* 分类，以及 41,677 条原始记录。构建工具把已接入的分类展开为平台细则和汇总。各文件的处理结果见[上游去向清单](../.ruleset/source-dispositions.json)。
+当前固定提交 [`ce67f997118a`](https://github.com/v2fly/domain-list-community/tree/ce67f997118a090e63031b422fc69960e640ab33/data) 解析出 1,564 个文件或关联标签、123 个 category-* 分类，以及 41,678 条原始记录。构建工具把已接入的分类展开为平台细则和汇总。各文件的处理结果见上游去向清单。
 
 | 标记 | 含义与本仓库用法 | 原始记录数 |
 | :---: | :---: | :---: |
@@ -34,11 +34,11 @@
 
 Ads 收录带 `@ads` 的条目、筛选后的 `category-ads` 记录和补充规则。公司主站即使列在 `category-ads-all` 中，也不会仅凭所属行业被拦截。
 
-B 站的两条上报规则从 [pcdn](../.ruleset/pcdn.txt) 移入 [Ads 补充清单](../.ruleset/registry/ads-extra.txt)。[查看匹配示例与订阅迁移](COMPATIBILITY.md#订阅迁移)。
+B 站的两条上报规则从 pcdn 移入 Ads 补充清单。[查看匹配示例与订阅迁移](COMPATIBILITY.md#订阅迁移)。
 
 ## 国内补充与业务边界
 
-[fastoo](https://www.nodeseek.com/space/6028) 维护的[域名清单](https://static-file-global.353355.xyz/rules/cn-additional-list.txt) 用于核对 China-Native。本次快照包含 44,611 个不同的域名。构建工具会将清单与已有规则、国际业务例外比对，暂缓收录[存在冲突的域名](../region-conflicts.json)，保留外企直连归属，其余域名经过拦截规则过滤后补入 China-Native。当前快照中的域名[暂停 DNS 复查和失效剔除](PIPELINE.md#如何判定直连域名失效)。平台细则沿用原有分类。
+[fastoo](https://www.nodeseek.com/space/6028) 维护的[域名清单](https://static-file-global.353355.xyz/rules/cn-additional-list.txt) 用于核对 China-Native。本次快照包含 44,611 个不同的域名。构建工具会将清单与已有规则、国际业务例外比对，暂缓收录存在冲突的域名，保留外企直连归属，其余域名经过拦截规则过滤后补入 China-Native。当前快照中的域名[暂停 DNS 复查和失效剔除](PIPELINE.md#如何判定直连域名失效)。平台细则沿用原有分类。
 
 例如 `z.ai` 的国际业务与 `zchat.z.ai` 的大陆业务分别处理。域名注册主体、备案、IP 所在地和实际业务区域分别记录，不能用其中一项替代全部判断。
 
@@ -46,7 +46,7 @@ B 站的两条上报规则从 [pcdn](../.ruleset/pcdn.txt) 移入 [Ads 补充清
 
 同步时读取 [SukkaW/Surge](https://github.com/SukkaW/Surge) 的提交和文件变更记录。构建工具根据 [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) 单独生成解析策略，并记录覆盖范围的差异。
 
-上游提交、校验值和来源关系见 [.ruleset/source-lock.json](../.ruleset/source-lock.json)。复核域名归属时，还要看官方说明、技术关联和实测结果。社区分类本身无法证明域名归属。
+上游提交、校验值和来源关系见 .ruleset/source-lock.json。复核域名归属时，还要看官方说明、技术关联和实测结果。社区分类本身无法证明域名归属。
 
 构建工具展开 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 `include` 后，与 V2Fly 逐文件比对。独有文件和域名差异只进入候选清单。同源转载只算一份证据。
 

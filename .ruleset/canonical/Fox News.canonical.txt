@@ -1,2 +1,0 @@
-DOMAIN-SUFFIX,foxbusiness.com
-DOMAIN-SUFFIX,foxnews.com
