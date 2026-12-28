@@ -1,14 +1,14 @@
 // Mihomo Profile
 // Author: elianokk
 // Repo: https://github.com/elianokk/ruleset
-// Updated: 2026/12/25
+// Updated: 2026/12/28 11:32:38 +08:00
 // 如客户端能接管 DNS 设置，请关闭接管 DNS 设置
 
-// 💡添加自定义域名规则
+// 添加自定义域名规则
 // 以下只是备忘，不会生效。实际添加位置：搜索 routing() 内的 const rules = [
 // 将紧接着的 'IP-CIDR6,::/0,REJECT,no-resolve', ...domains, ...addresses, 拆成下面的写法：
 //   'IP-CIDR6,::/0,REJECT,no-resolve',
-//   'DOMAIN-SUFFIX,qq.com,DIRECT',         // qq.com 及子域直连
+//   'DOMAIN-SUFFIX,qq.com,DIRECT',            // qq.com 及子域直连
 //   'DOMAIN-SUFFIX,example.com,香港节点',     // example.com 及子域走「香港节点」组
 //   'DOMAIN-SUFFIX,example.com,REJECT',       // 上一条所选节点不支持 UDP 时，拒绝该次 UDP
 //   ...domains, ...addresses,
@@ -29,7 +29,7 @@ const OVERSEAS = '8.8.8.8';     // 境外 DoH，经兜底。可换 1.1.1.1
 const LOCAL_DNS = 'https://223.5.5.5/dns-query'; // 国内 DoH；默认用于启动解析、节点解析和直连解析
 const SYSTEM_EXCEPTIONS = true;  // 仅 15 项走系统 DNS，可能明文
 const LOG = 'info';              // 显示命中规则和出口，分享日志前请隐去域名与 IP
-const STACK = 'mips';
+const STACK = 'mips';            // Windows 使用此栈，Apple 由客户端管理
 const SNIFF = true;              // 嗅探并用识别出的域名覆盖目标
 const MIXED_PORT = 7890;
 const UPDATE = 86400;            // 订阅和规则共用更新周期，单位为秒
@@ -208,8 +208,8 @@ function keepDependencies(source, profile, renameMap = new Map()) {
 function makeProfile(nodes, providerNames = []) {
   const { rules, providers } = routing();
   return {
-    // 关闭内核 IPv6 和下方的 AAAA 解析。Windows 网卡仍可能独立走 IPv6
-    mode: 'rule', ipv6: false, 'log-level': LOG,
+    // 允许 TUN 接管 IPv6，首条规则拒绝 IPv6 目标。DNS 仍不返回 AAAA 记录
+    mode: 'rule', ipv6: true, 'log-level': LOG,
     'mixed-port': MIXED_PORT, 'allow-lan': false, 'bind-address': '127.0.0.1',
     'find-process-mode': 'always', // 尝试查找每条连接所属的进程
     'unified-delay': true,        // 统一不同协议的延迟测试方式
@@ -218,12 +218,14 @@ function makeProfile(nodes, providerNames = []) {
     profile: { 'store-selected': true, 'store-fake-ip': true },
     tun: {
       enable: true, stack: STACK, 'auto-route': true, 'auto-detect-interface': true,
+      'inet6-address': ['fdfe:dcba:9876::1/126'],
       'strict-route': true, 'disable-icmp-forwarding': true,
       'dns-mode': 'hijack',
       'dns-hijack': ['any:53', 'tcp://any:53']  // 仅接管进入隧道的普通 DNS
     },
     sniffer: {
       enable: SNIFF, 'parse-pure-ip': true, 'override-destination': SNIFF,
+      'skip-dst-address': ['::/0'], // 保留原始 IPv6 目标，避免嗅探将其改写为域名
       'skip-domain': ['Mijia Cloud'], // 跳过米家云服务的嗅探
       sniff: {
         HTTP: { ports: [80, 8080] }, TLS: { ports: [443, 8443] }, QUIC: { ports: [443] }
@@ -272,7 +274,7 @@ function routing() {
     }
   }
   const rules = [
-    // 仅能拒绝已进入内核、且目标仍为 IPv6 地址的连接
+    // 先拒绝 IPv6 目标，包括局域网 IPv6，再匹配域名和其他地址
     'IP-CIDR6,::/0,REJECT,no-resolve', ...domains, ...addresses,
     // 未命中上方规则的 TCP 和 UDP 连接都走「兜底策略」
     `NETWORK,TCP,${OTHER}`, `NETWORK,UDP,${OTHER}`,
