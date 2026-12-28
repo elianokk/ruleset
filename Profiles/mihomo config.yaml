@@ -1,7 +1,7 @@
 # Mihomo Profile
 # Author: elianokk
 # Repo: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
+# Updated: 2026/12/28 11:32:38 +08:00
 # 如客户端能接管 DNS 设置，请关闭接管 DNS 设置
 proxy-providers:
   订阅:
@@ -18,7 +18,7 @@ proxy-providers:
 
 mode: rule
 log-level: info                   # 显示命中规则和出口，分享日志前请隐去域名与 IP
-ipv6: false                       # 关闭内核 IPv6。系统网卡仍可能经隧道外的 IPv6 路由联网
+ipv6: true                        # 允许 TUN 接管 IPv6，首条规则拒绝 IPv6 目标
 mixed-port: 7890                  # 仅供本机 HTTP / SOCKS 使用
 bind-address: 127.0.0.1
 allow-lan: false
@@ -40,6 +40,7 @@ tun:
   stack: mips                     # Windows 使用此栈，Apple 由客户端管理
   auto-route: true
   auto-detect-interface: true
+  inet6-address: ["fdfe:dcba:9876::1/126"]
   strict-route: true              # 减少 Windows 多网卡 DNS 绕行
   disable-icmp-forwarding: true
   dns-mode: hijack                # Apple 按平台处理，仍保留 dns-hijack
@@ -49,6 +50,7 @@ sniffer:
   enable: true
   parse-pure-ip: true
   override-destination: true      # 用识别到的域名覆盖目标
+  skip-dst-address: ["::/0"]      # 保留原始 IPv6 目标，避免嗅探将其改写为域名
   skip-domain: ["Mijia Cloud"]    # 跳过米家云服务的嗅探
   sniff:
     HTTP: { ports: [80, 8080] }
@@ -59,7 +61,7 @@ sniffer:
 
 dns:
   enable: true
-  ipv6: false
+  ipv6: false                     # DNS 不返回 AAAA 记录
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
   use-hosts: false
@@ -297,6 +299,7 @@ proxy-groups:
 # 分流规则
 
 rules:
+  # 先拒绝 IPv6 目标，包括局域网 IPv6，再匹配域名和其他地址
   - IP-CIDR6,::/0,REJECT,no-resolve
 
   # 局域网、私网和保留地址固定直连
