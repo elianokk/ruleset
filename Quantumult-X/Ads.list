@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
-# Rule Count: 4490
+# Updated: 2026/12/29
+# Rule Count: 4491
 
 host,1-1ads.com,reject
 host,101com.com,reject
@@ -2373,6 +2373,7 @@ host,nzaza.com,reject
 host,o2.mouseflow.com,reject
 host,o207216.ingest.sentry.io,reject
 host,o207216.ingest.us.sentry.io,reject
+host,o30969.ingest.us.sentry.io,reject
 host,o33249.ingest.sentry.io,reject
 host,o33249.ingest.us.sentry.io,reject
 host,o333o.com,reject

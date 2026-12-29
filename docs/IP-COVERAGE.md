@@ -86,7 +86,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Games Intl](../sing-box/Games%20Intl.json) | 946 | 0 | 0 | 0 | 0 |
 | [News-Intl](../sing-box/News-Intl.json) | 1,297 | 0 | 0 | 0 | 0 |
 | [Media Intl](../sing-box/Media%20Intl.json) | 1,014 | 0 | 0 | 0 | 0 |
-| [Social Intl](../sing-box/Social%20Intl.json) | 853 | 11 | 5 | 16 | 13 |
+| [Social Intl](../sing-box/Social%20Intl.json) | 854 | 11 | 5 | 16 | 13 |
 | [Payments Intl](../sing-box/Payments%20Intl.json) | 704 | 191 | 0 | 191 | 159 |
 | [Crypto](../sing-box/Crypto.json) | 316 | 0 | 0 | 0 | 0 |
 | [Banks](../sing-box/Banks.json) | 707 | 0 | 0 | 0 | 0 |
@@ -99,13 +99,13 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [E-commerce](../sing-box/E-commerce.json) | 1,308 | 0 | 0 | 0 | 0 |
 | [Academic](../sing-box/Academic.json) | 482 | 0 | 0 | 0 | 0 |
 | [Cloud Storage](../sing-box/Cloud%20Storage.json) | 59 | 0 | 0 | 0 | 0 |
-| [Communication](../sing-box/Communication.json) | 186 | 98 | 21 | 119 | 116 |
+| [Communication](../sing-box/Communication.json) | 187 | 98 | 21 | 119 | 116 |
 | [Password Managers](../sing-box/Password%20Managers.json) | 32 | 0 | 0 | 0 | 0 |
 | [Speedtest](../sing-box/Speedtest.json) | 308 | 0 | 0 | 0 | 0 |
 | [IP Check](../sing-box/IP%20Check.json) | 1,650 | 0 | 0 | 0 | 0 |
 | [Remote Control](../sing-box/Remote%20Control.json) | 7 | 0 | 0 | 0 | 0 |
 | [Browsers](../sing-box/Browsers.json) | 37 | 0 | 0 | 0 | 0 |
-| [Forums](../sing-box/Forums.json) | 115 | 0 | 0 | 0 | 0 |
+| [Forums](../sing-box/Forums.json) | 116 | 0 | 0 | 0 | 0 |
 | [Game Downloads](../sing-box/Game%20Downloads.json) | 467 | 0 | 0 | 0 | 0 |
 | [Android Downloads](../sing-box/Android%20Downloads.json) | 12 | 0 | 0 | 0 | 0 |
 | [Web Archive](../sing-box/Web%20Archive.json) | 18 | 0 | 0 | 0 | 0 |
@@ -128,14 +128,14 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Business Allow](../sing-box/Business%20Allow.json) | 28 | 0 | 0 | 0 | 0 |
 | [pcdn](../sing-box/pcdn.json) | 182 | 0 | 0 | 0 | 0 |
-| [Ads](../sing-box/Ads.json) | 4,486 | 0 | 0 | 0 | 0 |
+| [Ads](../sing-box/Ads.json) | 4,487 | 0 | 0 | 0 | 0 |
 | [Trackers](../sing-box/Trackers.json) | 1,359 | 0 | 0 | 0 | 0 |
 | [Analytics](../sing-box/Analytics.json) | 55 | 0 | 0 | 0 | 0 |
-| [Telemetry](../sing-box/Telemetry.json) | 245 | 0 | 0 | 0 | 0 |
+| [Telemetry](../sing-box/Telemetry.json) | 248 | 0 | 0 | 0 | 0 |
 | [WinSpy](../sing-box/WinSpy.json) | 7 | 0 | 0 | 0 | 0 |
 | [HTTPDNS](../sing-box/HTTPDNS.json) | 47 | 0 | 0 | 0 | 0 |
 | [Hijacking](../sing-box/Hijacking.json) | 2 | 0 | 0 | 0 | 0 |
-| [Privacy](../sing-box/Privacy.json) | 1,612 | 0 | 0 | 0 | 0 |
+| [Privacy](../sing-box/Privacy.json) | 1,613 | 0 | 0 | 0 | 0 |
 
 ## 直连（3/3 含 IP）
 
@@ -173,7 +173,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [KakaoTalk](../sing-box/KakaoTalk.json) | 2 | 2 | 0 | 2 | 2 |
 | [Microsoft Teams](../sing-box/Microsoft%20Teams.json) | 2 | 2 | 7 | 9 | 9 |
 | [Stripe](../sing-box/Stripe.json) | 8 | 162 | 0 | 162 | 130 |
-| [Telegram](../sing-box/Telegram.json) | 19 | 9 | 5 | 14 | 11 |
+| [Telegram](../sing-box/Telegram.json) | 20 | 9 | 5 | 14 | 11 |
 | [Tencent](../sing-box/Tencent.json) | 624 | 42 | 11 | 53 | 50 |
 | [WeChat](../sing-box/WeChat.json) | 48 | 42 | 11 | 53 | 50 |
 | [Webex](../sing-box/Webex.json) | 15 | 34 | 3 | 37 | 37 |

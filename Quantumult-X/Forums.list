@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
-# Rule Count: 115
+# Updated: 2026/12/29
+# Rule Count: 116
 
 host,4pda.to,proxy
 host,bbs.boingboing.net,proxy
@@ -113,6 +113,7 @@ host-suffix,soyjak.st,proxy
 host-suffix,spacebattles.com,proxy
 host-suffix,v2ex.co,proxy
 host-suffix,v2ex.com,proxy
+host-suffix,v2ex.pro,proxy
 host-suffix,xda-cdn.com,proxy
 host-suffix,xda-developers.com,proxy
 host-suffix,xdaforums.com,proxy

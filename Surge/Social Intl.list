@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
-# Rule Count: 869
+# Updated: 2026/12/29
+# Rule Count: 870
 
 DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
 DOMAIN,e122475.dscg.akamaiedge.net
@@ -733,6 +733,7 @@ DOMAIN-SUFFIX,stackoverflowjobs.com
 DOMAIN-SUFFIX,stackoverflowsolutions.com
 DOMAIN-SUFFIX,stackoverflowteams.com
 DOMAIN-SUFFIX,stacksnippets.net
+DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,submarin.online
 DOMAIN-SUFFIX,substack.com
 DOMAIN-SUFFIX,superuser.com

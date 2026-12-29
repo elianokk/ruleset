@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
-# Rule Count: 4491
+# Updated: 2026/12/29
+# Rule Count: 4492
 
 payload:
   - "DOMAIN,1-1ads.com"
@@ -2374,6 +2374,7 @@ payload:
   - "DOMAIN,o2.mouseflow.com"
   - "DOMAIN,o207216.ingest.sentry.io"
   - "DOMAIN,o207216.ingest.us.sentry.io"
+  - "DOMAIN,o30969.ingest.us.sentry.io"
   - "DOMAIN,o33249.ingest.sentry.io"
   - "DOMAIN,o33249.ingest.us.sentry.io"
   - "DOMAIN,o333o.com"

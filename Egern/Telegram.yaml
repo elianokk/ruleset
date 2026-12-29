@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/12
-# Rule Count: 33
+# Updated: 2026/12/29
+# Rule Count: 34
 
 domain_suffix_set:
   - cdn-telegram.org
@@ -10,6 +10,7 @@ domain_suffix_set:
   - fragment.com
   - graph.org
   - quiz.directory
+  - stel.com
   - t.me
   - tdesktop.com
   - telega.one

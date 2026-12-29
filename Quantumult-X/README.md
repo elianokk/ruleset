@@ -18,7 +18,7 @@ AI Intl 默认使用 `proxy`。如需直连混元国内入口或文心一言，�
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Games%20Intl.list) | 2026/12/23 |
 | News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/News-Intl.list) | 2026/12/14 |
 | Media Intl | 1,014 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Media%20Intl.list) | 2026/12/28 |
-| Social Intl | 869 | 国际社交、即时通信与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Social%20Intl.list) | 2026/12/25 |
+| Social Intl | 870 | 国际社交、即时通信与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Social%20Intl.list) | 2026/12/29 |
 | Payments Intl | 895 | 国际支付、收单、电子钱包与汇款服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Payments%20Intl.list) | 2026/12/25 |
 | Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Crypto.list) | 2026/12/25 |
 | Banks | 707 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Banks.list) | 2026/12/20 |
@@ -111,13 +111,13 @@ AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 
 | E-commerce | 1,308 | 国际电商、零售与购物平台 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/E-commerce.list) | 2026/12/25 |
 | Academic | 482 | 学术出版、论文检索与研究服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Academic.list) | 2026/12/23 |
 | Cloud Storage | 59 | 网盘、文件同步与云端存储服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Cloud%20Storage.list) | 2026/12/23 |
-| Communication | 305 | 即时通信、协作与社区消息服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Communication.list) | 2026/12/23 |
+| Communication | 306 | 即时通信、协作与社区消息服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Communication.list) | 2026/12/29 |
 | Password Managers | 32 | 密码管理服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Password%20Managers.list) | 2026/12/13 |
 | Speedtest | 308 | 网络测速与测速节点 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Speedtest.list) | 2026/12/13 |
 | IP Check | 1,650 | 公网 IP、地理位置与 IPv6 检测 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/IP%20Check.list) | 2026/12/20 |
 | Remote Control | 7 | 远程桌面、协助与设备控制 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Remote%20Control.list) | 2026/12/13 |
 | Browsers | 37 | 浏览器与浏览器项目服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Browsers.list) | 2026/12/13 |
-| Forums | 115 | 论坛、问答与社区讨论 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Forums.list) | 2026/12/25 |
+| Forums | 116 | 论坛、问答与社区讨论 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Forums.list) | 2026/12/29 |
 | Game Downloads | 467 | 游戏安装包、补丁及客户端更新 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Game%20Downloads.list) | 2026/12/13 |
 | Android Downloads | 12 | Android 应用商店与安装包下载 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Android%20Downloads.list) | 2026/12/23 |
 | Web Archive | 18 | 网页存档与历史快照 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Web%20Archive.list) | 2026/12/20 |
@@ -168,14 +168,14 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | :---: | :---: | :---: | :---: |
 | Business Allow | 28 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Business%20Allow.list) | 2026/12/12 |
 | pcdn | 272 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/pcdn.list) | 2026/12/25 |
-| Ads | 4,490 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ads.list) | 2026/12/25 |
+| Ads | 4,491 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ads.list) | 2026/12/29 |
 | Trackers | 1,359 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Trackers.list) | 2026/12/25 |
 | Analytics | 55 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Analytics.list) | 2026/12/19 |
-| Telemetry | 245 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Telemetry.list) | 2026/12/15 |
+| Telemetry | 248 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Telemetry.list) | 2026/12/29 |
 | WinSpy | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/WinSpy.list) | 2026/12/13 |
 | HTTPDNS | 47 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/HTTPDNS.list) | 2026/12/13 |
 | Hijacking | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Hijacking.list) | 2026/12/13 |
-| Privacy | 1,612 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Privacy.list) | 2026/12/25 |
+| Privacy | 1,613 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Privacy.list) | 2026/12/29 |
 
 [DNS 加速清单与异常应答过滤](../DNS/README.md) 仅用于解析设置。
 
@@ -1740,7 +1740,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Technogym | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Technogym.list) | 2026/12/13 |
 | TechPowerUp | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TechPowerUp.list) | 2026/12/15 |
 | TED | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TED.list) | 2026/12/15 |
-| Telegram | 33 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Telegram.list) | 2026/12/12 |
+| Telegram | 34 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Telegram.list) | 2026/12/29 |
 | Telekom | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Telekom.list) | 2026/12/13 |
 | Temp Mail | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Temp%20Mail.list) | 2026/12/13 |
 | Temu | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Temu.list) | 2026/12/21 |
@@ -1865,6 +1865,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | USA Today | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/USA%20Today.list) | 2026/12/11 |
 | Usersdrive | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Usersdrive.list) | 2026/12/13 |
 | UUU9 | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/UUU9.list) | 2026/12/23 |
+| V2Ex | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/V2Ex.list) | 2026/12/29 |
 | V8 | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/V8.list) | 2026/12/13 |
 | vancl | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/vancl.list) | 2026/12/11 |
 | vaptcha | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/vaptcha.list) | 2026/12/11 |

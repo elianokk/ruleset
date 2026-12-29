@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 245
+# Updated: 2026/12/29
+# Rule Count: 248
 
 DOMAIN,analytics-stage.wildberries.ru
 DOMAIN,analytics.mobile.yandex.net
@@ -37,6 +37,7 @@ DOMAIN,metrika.kontur.ru
 DOMAIN,o1158394.ingest.us.sentry.io
 DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io
@@ -230,6 +231,7 @@ DOMAIN-SUFFIX,stat.youku.com
 DOMAIN-SUFFIX,statis.api.3g.youku.com
 DOMAIN-SUFFIX,stats.music.xiaomi.com
 DOMAIN-SUFFIX,telemetry.microsoft.com
+DOMAIN-SUFFIX,tns-counter.ru
 DOMAIN-SUFFIX,tpstelemetry.tencent.com
 DOMAIN-SUFFIX,trace.qq.com
 DOMAIN-SUFFIX,tracking.mcdonalds.com.cn
@@ -245,6 +247,7 @@ DOMAIN-SUFFIX,v6-adashx.ut.youku.com
 DOMAIN-SUFFIX,volceapplog.com
 DOMAIN-SUFFIX,webvisor.com
 DOMAIN-SUFFIX,webvisor.org
+DOMAIN-SUFFIX,yadro.ru
 DOMAIN-SUFFIX,yandex-metrica.ru
 DOMAIN-SUFFIX,yandexmetrica.com
 DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com

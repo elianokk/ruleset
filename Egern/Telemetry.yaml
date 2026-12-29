@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 245
+# Updated: 2026/12/29
+# Rule Count: 248
 
 domain_set:
   - analytics-stage.wildberries.ru
@@ -38,6 +38,7 @@ domain_set:
   - o1158394.ingest.us.sentry.io
   - o207216.ingest.sentry.io
   - o207216.ingest.us.sentry.io
+  - o30969.ingest.us.sentry.io
   - o33249.ingest.sentry.io
   - o33249.ingest.us.sentry.io
   - o4504926511693824.ingest.sentry.io
@@ -233,6 +234,7 @@ domain_suffix_set:
   - statis.api.3g.youku.com
   - stats.music.xiaomi.com
   - telemetry.microsoft.com
+  - tns-counter.ru
   - tpstelemetry.tencent.com
   - trace.qq.com
   - tracking.mcdonalds.com.cn
@@ -248,6 +250,7 @@ domain_suffix_set:
   - volceapplog.com
   - webvisor.com
   - webvisor.org
+  - yadro.ru
   - yandex-metrica.ru
   - yandexmetrica.com
   - zhihu-web-analytics.zhihu.com

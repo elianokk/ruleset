@@ -221,26 +221,26 @@
     "GeoSite.dat": {
       "source": "repository rules with native attributes and selected Loyalsoldier groups",
       "source_url": "https://github.com/elianokk/ruleset",
-      "version": "e5ef480afe05281c",
+      "version": "b9456e04ad2d2348",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
-        "tag": "202612272203",
-        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612272203/geosite.dat",
-        "sha256": "e67c75a7b9679e34f46bc0818d2549c573a9ce5a3190982f61590b2957f559ad"
+        "tag": "202612290344",
+        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612290344/geosite.dat",
+        "sha256": "ec84273c9e8512618f0d0afd3b582034b35748b64d903990ba48eb7e9af694dd"
       },
-      "v2fly_commit": "a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6",
+      "v2fly_commit": "3a53715eba601416e75ec5b656bf8ca2f7d08dcb",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
-      "sha256": "e5ef480afe05281c6b60b3c4d6e0802afe3bf4b7f7b33fc503d7f838bd925e86",
-      "size": 4552918,
+      "sha256": "b9456e04ad2d234838ae40f881f16f7665abf071232c40a004fd5d987e4eb13e",
+      "size": 4564258,
       "validation": {
-        "service_and_category_groups": 2004,
-        "client_groups": 1999,
-        "domain_records": 233975,
+        "service_and_category_groups": 2005,
+        "client_groups": 2000,
+        "domain_records": 234247,
         "native_attributes": {
-          "!cn": 121,
-          "ads": 3505,
+          "!cn": 188,
+          "ads": 3808,
           "cn": 1314,
-          "telemetry": 1183
+          "telemetry": 1275
         },
         "tagged_children_restored": 2265,
         "aliases": {
@@ -250,16 +250,16 @@
         },
         "imports": {
           "GFW": 4515,
-          "GEOLOCATION-!CN": 26942
+          "GEOLOCATION-!CN": 27201
         }
       },
-      "github_run_id": "52266452965",
+      "github_run_id": "52444367357",
       "github_run_attempt": "1",
-      "build_inventory_sha256": "d1d98b195ddf9efe87ce120e5fdaa8feab3b3ef88f1890c299d328861dcb5d05",
-      "client_artifacts_sha256": "d514cb4bd0f94066a0e5dd7f9224311089e40a66f8051716043a70a83d61cec8"
+      "build_inventory_sha256": "63aa83e0e0c93f29817e923331a377d566f5e4f13676eb20bdd5565c0a1f5492",
+      "client_artifacts_sha256": "30725964a89b606d8a4d4585cf5674044ec1bae2d0096cec39e4002d3bddcb17"
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
-  "run_id": "52266452965",
+  "run_id": "52444367357",
   "run_attempt": "1"
 }

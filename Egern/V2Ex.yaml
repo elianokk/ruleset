@@ -1,0 +1,9 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/29
+# Rule Count: 3
+
+domain_suffix_set:
+  - v2ex.co
+  - v2ex.com
+  - v2ex.pro

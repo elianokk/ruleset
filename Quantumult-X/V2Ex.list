@@ -1,0 +1,8 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/29
+# Rule Count: 3
+
+host-suffix,v2ex.co,proxy
+host-suffix,v2ex.com,proxy
+host-suffix,v2ex.pro,proxy

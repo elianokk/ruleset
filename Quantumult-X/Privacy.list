@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
-# Rule Count: 1612
+# Updated: 2026/12/29
+# Rule Count: 1613
 
 host,24log.com,reject
 host,24pm-affiliation.com,reject
@@ -387,7 +387,6 @@ host,counter.mojgorod.ru,reject
 host,counter.rambler.ru,reject
 host,counter.search.bg,reject
 host,counter.snackly.co,reject
-host,counter.yadro.ru,reject
 host,counting.kmindex.ru,reject
 host,cozyhillside.com,reject
 host,cqcounter.com,reject
@@ -832,6 +831,7 @@ host,o1158394.ingest.us.sentry.io,reject
 host,o2.mouseflow.com,reject
 host,o207216.ingest.sentry.io,reject
 host,o207216.ingest.us.sentry.io,reject
+host,o30969.ingest.us.sentry.io,reject
 host,o33249.ingest.sentry.io,reject
 host,o33249.ingest.us.sentry.io,reject
 host,o4504926511693824.ingest.sentry.io,reject
@@ -1248,7 +1248,6 @@ host,tinybluewhale.com,reject
 host,tinytendency.com,reject
 host,tiresomethunder.com,reject
 host,tm.br.de,reject
-host,tns-counter.ru,reject
 host,toolforthought.com,reject
 host,topicspin.com,reject
 host,topsolutions.ttrk.io,reject
@@ -1591,6 +1590,7 @@ host-suffix,stat.youku.com,reject
 host-suffix,statis.api.3g.youku.com,reject
 host-suffix,stats.music.xiaomi.com,reject
 host-suffix,telemetry.microsoft.com,reject
+host-suffix,tns-counter.ru,reject
 host-suffix,tpstelemetry.tencent.com,reject
 host-suffix,trace.qq.com,reject
 host-suffix,track.lc.quark.cn,reject
@@ -1612,6 +1612,7 @@ host-suffix,v6-adashx.ut.youku.com,reject
 host-suffix,volceapplog.com,reject
 host-suffix,webvisor.com,reject
 host-suffix,webvisor.org,reject
+host-suffix,yadro.ru,reject
 host-suffix,yandex-metrica.ru,reject
 host-suffix,yandexmetrica.com,reject
 host-suffix,zhihu-web-analytics.zhihu.com,reject

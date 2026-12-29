@@ -54,14 +54,14 @@ AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI
 | pcdn | Egern | 182 | 272 | 0 |
 | pcdn | Shadowrocket | 182 | 272 | 1 |
 | pcdn | sing-box | 182 | 272 | 0 |
-| Ads | Mihomo | 4,486 | 4,491 | 0 |
-| Ads | Stash | 4,486 | 4,491 | 0 |
-| Ads | Surge | 4,486 | 4,490 | 1 |
-| Ads | Loon | 4,486 | 4,490 | 1 |
-| Ads | Quantumult X | 4,486 | 4,490 | 1 |
-| Ads | Egern | 4,486 | 4,491 | 0 |
-| Ads | Shadowrocket | 4,486 | 4,490 | 1 |
-| Ads | sing-box | 4,486 | 4,491 | 0 |
+| Ads | Mihomo | 4,487 | 4,492 | 0 |
+| Ads | Stash | 4,487 | 4,492 | 0 |
+| Ads | Surge | 4,487 | 4,491 | 1 |
+| Ads | Loon | 4,487 | 4,491 | 1 |
+| Ads | Quantumult X | 4,487 | 4,491 | 1 |
+| Ads | Egern | 4,487 | 4,492 | 0 |
+| Ads | Shadowrocket | 4,487 | 4,491 | 1 |
+| Ads | sing-box | 4,487 | 4,492 | 0 |
 | Trackers | Mihomo | 1,359 | 1,359 | 0 |
 | Trackers | Stash | 1,359 | 1,359 | 0 |
 | Trackers | Surge | 1,359 | 1,359 | 0 |
@@ -78,14 +78,14 @@ AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI
 | Analytics | Egern | 55 | 55 | 0 |
 | Analytics | Shadowrocket | 55 | 55 | 0 |
 | Analytics | sing-box | 55 | 55 | 0 |
-| Telemetry | Mihomo | 245 | 245 | 0 |
-| Telemetry | Stash | 245 | 245 | 0 |
-| Telemetry | Surge | 245 | 245 | 0 |
-| Telemetry | Loon | 245 | 245 | 0 |
-| Telemetry | Quantumult X | 245 | 245 | 0 |
-| Telemetry | Egern | 245 | 245 | 0 |
-| Telemetry | Shadowrocket | 245 | 245 | 0 |
-| Telemetry | sing-box | 245 | 245 | 0 |
+| Telemetry | Mihomo | 248 | 248 | 0 |
+| Telemetry | Stash | 248 | 248 | 0 |
+| Telemetry | Surge | 248 | 248 | 0 |
+| Telemetry | Loon | 248 | 248 | 0 |
+| Telemetry | Quantumult X | 248 | 248 | 0 |
+| Telemetry | Egern | 248 | 248 | 0 |
+| Telemetry | Shadowrocket | 248 | 248 | 0 |
+| Telemetry | sing-box | 248 | 248 | 0 |
 | WinSpy | Mihomo | 7 | 7 | 0 |
 | WinSpy | Stash | 7 | 7 | 0 |
 | WinSpy | Surge | 7 | 7 | 0 |
@@ -110,14 +110,14 @@ AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI
 | Hijacking | Egern | 2 | 2 | 0 |
 | Hijacking | Shadowrocket | 2 | 2 | 0 |
 | Hijacking | sing-box | 2 | 2 | 0 |
-| Privacy | Mihomo | 1,612 | 1,612 | 0 |
-| Privacy | Stash | 1,612 | 1,612 | 0 |
-| Privacy | Surge | 1,612 | 1,612 | 0 |
-| Privacy | Loon | 1,612 | 1,612 | 0 |
-| Privacy | Quantumult X | 1,612 | 1,612 | 0 |
-| Privacy | Egern | 1,612 | 1,612 | 0 |
-| Privacy | Shadowrocket | 1,612 | 1,612 | 0 |
-| Privacy | sing-box | 1,612 | 1,612 | 0 |
+| Privacy | Mihomo | 1,613 | 1,613 | 0 |
+| Privacy | Stash | 1,613 | 1,613 | 0 |
+| Privacy | Surge | 1,613 | 1,613 | 0 |
+| Privacy | Loon | 1,613 | 1,613 | 0 |
+| Privacy | Quantumult X | 1,613 | 1,613 | 0 |
+| Privacy | Egern | 1,613 | 1,613 | 0 |
+| Privacy | Shadowrocket | 1,613 | 1,613 | 0 |
+| Privacy | sing-box | 1,613 | 1,613 | 0 |
 
 ## 各客户端订阅中略过的原式
 

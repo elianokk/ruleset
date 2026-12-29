@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/15
-# Rule Count: 245
+# Updated: 2026/12/29
+# Rule Count: 248
 
 host,analytics-stage.wildberries.ru,reject
 host,analytics.mobile.yandex.net,reject
@@ -37,6 +37,7 @@ host,metrika.kontur.ru,reject
 host,o1158394.ingest.us.sentry.io,reject
 host,o207216.ingest.sentry.io,reject
 host,o207216.ingest.us.sentry.io,reject
+host,o30969.ingest.us.sentry.io,reject
 host,o33249.ingest.sentry.io,reject
 host,o33249.ingest.us.sentry.io,reject
 host,o4504926511693824.ingest.sentry.io,reject
@@ -230,6 +231,7 @@ host-suffix,stat.youku.com,reject
 host-suffix,statis.api.3g.youku.com,reject
 host-suffix,stats.music.xiaomi.com,reject
 host-suffix,telemetry.microsoft.com,reject
+host-suffix,tns-counter.ru,reject
 host-suffix,tpstelemetry.tencent.com,reject
 host-suffix,trace.qq.com,reject
 host-suffix,tracking.mcdonalds.com.cn,reject
@@ -245,6 +247,7 @@ host-suffix,v6-adashx.ut.youku.com,reject
 host-suffix,volceapplog.com,reject
 host-suffix,webvisor.com,reject
 host-suffix,webvisor.org,reject
+host-suffix,yadro.ru,reject
 host-suffix,yandex-metrica.ru,reject
 host-suffix,yandexmetrica.com,reject
 host-suffix,zhihu-web-analytics.zhihu.com,reject

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
-# Rule Count: 1612
+# Updated: 2026/12/29
+# Rule Count: 1613
 
 DOMAIN,24log.com
 DOMAIN,24pm-affiliation.com
@@ -387,7 +387,6 @@ DOMAIN,counter.mojgorod.ru
 DOMAIN,counter.rambler.ru
 DOMAIN,counter.search.bg
 DOMAIN,counter.snackly.co
-DOMAIN,counter.yadro.ru
 DOMAIN,counting.kmindex.ru
 DOMAIN,cozyhillside.com
 DOMAIN,cqcounter.com
@@ -832,6 +831,7 @@ DOMAIN,o1158394.ingest.us.sentry.io
 DOMAIN,o2.mouseflow.com
 DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io
@@ -1248,7 +1248,6 @@ DOMAIN,tinybluewhale.com
 DOMAIN,tinytendency.com
 DOMAIN,tiresomethunder.com
 DOMAIN,tm.br.de
-DOMAIN,tns-counter.ru
 DOMAIN,toolforthought.com
 DOMAIN,topicspin.com
 DOMAIN,topsolutions.ttrk.io
@@ -1591,6 +1590,7 @@ DOMAIN-SUFFIX,stat.youku.com
 DOMAIN-SUFFIX,statis.api.3g.youku.com
 DOMAIN-SUFFIX,stats.music.xiaomi.com
 DOMAIN-SUFFIX,telemetry.microsoft.com
+DOMAIN-SUFFIX,tns-counter.ru
 DOMAIN-SUFFIX,tpstelemetry.tencent.com
 DOMAIN-SUFFIX,trace.qq.com
 DOMAIN-SUFFIX,track.lc.quark.cn
@@ -1612,6 +1612,7 @@ DOMAIN-SUFFIX,v6-adashx.ut.youku.com
 DOMAIN-SUFFIX,volceapplog.com
 DOMAIN-SUFFIX,webvisor.com
 DOMAIN-SUFFIX,webvisor.org
+DOMAIN-SUFFIX,yadro.ru
 DOMAIN-SUFFIX,yandex-metrica.ru
 DOMAIN-SUFFIX,yandexmetrica.com
 DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 305
+# Updated: 2026/12/29
+# Rule Count: 306
 
 host,discord-attachments-uploads-prd.storage.googleapis.com,proxy
 host,facetime.apple.com,proxy
@@ -131,6 +131,7 @@ host-suffix,slackb.com,proxy
 host-suffix,slackcertified.com,proxy
 host-suffix,slackdemo.com,proxy
 host-suffix,slackhq.com,proxy
+host-suffix,stel.com,proxy
 host-suffix,t.me,proxy
 host-suffix,tdesktop.com,proxy
 host-suffix,teams.cloud.microsoft,proxy

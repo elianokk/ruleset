@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/25
-# Rule Count: 1612
+# Updated: 2026/12/29
+# Rule Count: 1613
 
 domain_set:
   - 24log.com
@@ -388,7 +388,6 @@ domain_set:
   - counter.rambler.ru
   - counter.search.bg
   - counter.snackly.co
-  - counter.yadro.ru
   - counting.kmindex.ru
   - cozyhillside.com
   - cqcounter.com
@@ -833,6 +832,7 @@ domain_set:
   - o2.mouseflow.com
   - o207216.ingest.sentry.io
   - o207216.ingest.us.sentry.io
+  - o30969.ingest.us.sentry.io
   - o33249.ingest.sentry.io
   - o33249.ingest.us.sentry.io
   - o4504926511693824.ingest.sentry.io
@@ -1249,7 +1249,6 @@ domain_set:
   - tinytendency.com
   - tiresomethunder.com
   - tm.br.de
-  - tns-counter.ru
   - toolforthought.com
   - topicspin.com
   - topsolutions.ttrk.io
@@ -1594,6 +1593,7 @@ domain_suffix_set:
   - statis.api.3g.youku.com
   - stats.music.xiaomi.com
   - telemetry.microsoft.com
+  - tns-counter.ru
   - tpstelemetry.tencent.com
   - trace.qq.com
   - track.lc.quark.cn
@@ -1615,6 +1615,7 @@ domain_suffix_set:
   - volceapplog.com
   - webvisor.com
   - webvisor.org
+  - yadro.ru
   - yandex-metrica.ru
   - yandexmetrica.com
   - zhihu-web-analytics.zhihu.com

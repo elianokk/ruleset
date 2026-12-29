@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/12
-# Rule Count: 33
+# Updated: 2026/12/29
+# Rule Count: 34
 
 host-suffix,cdn-telegram.org,proxy
 host-suffix,comments.app,proxy
@@ -9,6 +9,7 @@ host-suffix,contest.com,proxy
 host-suffix,fragment.com,proxy
 host-suffix,graph.org,proxy
 host-suffix,quiz.directory,proxy
+host-suffix,stel.com,proxy
 host-suffix,t.me,proxy
 host-suffix,tdesktop.com,proxy
 host-suffix,telega.one,proxy
