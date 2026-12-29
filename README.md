@@ -515,7 +515,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 
 <p align="center"><img src="icons/Google.png" width="38" height="38" alt="Google">　<img src="icons/Apple.png" width="38" height="38" alt="Apple">　<img src="icons/Microsoft.png" width="38" height="38" alt="Microsoft">　<img src="icons/Amazon.png" width="38" height="38" alt="Amazon">　<img src="icons/YouTube.png" width="38" height="38" alt="YouTube">　<img src="icons/ChatGPT.png" width="38" height="38" alt="ChatGPT">　<img src="icons/Telegram.png" width="38" height="38" alt="Telegram">　<img src="icons/Netflix.png" width="38" height="38" alt="Netflix"></p>
 
-<p align="center"><strong><a href="https://raw.githubusercontent.com/elianokk/ruleset/main/icons/icons.json">订阅图标库 ↗</a></strong>　·　<a href="docs/ICONS.md">使用说明</a><br><sub>586 枚图标　·　多数为 1024 × 1024　·　仅供学习交流，请勿用于商业用途</sub></p>
+<p align="center"><strong><a href="https://raw.githubusercontent.com/elianokk/ruleset/main/icons/icons.json">订阅图标库 ↗</a></strong>　·　<a href="docs/ICONS.md">使用说明</a><br><sub>587 枚图标　·　多数为 1024 × 1024　·　仅供学习交流，请勿用于商业用途</sub></p>
 
 ## 🧰 维护与构建
 
