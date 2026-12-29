@@ -34,4 +34,6 @@ domain_suffix_set:
 ip_cidr_set:
   - 153.61.224.0/22
   - 160.79.104.0/23
+
+ip_cidr6_set:
   - 2607:6bc0::/48

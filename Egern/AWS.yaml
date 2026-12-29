@@ -57,4 +57,6 @@ domain_suffix_set:
 
 ip_cidr_set:
   - 99.77.128.0/18
+
+ip_cidr6_set:
   - 2600:f0f0:4100::/40

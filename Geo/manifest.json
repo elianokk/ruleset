@@ -256,7 +256,7 @@
       "github_run_id": "52466041922",
       "github_run_attempt": "1",
       "build_inventory_sha256": "2cf8a85699199f960a4f25c88bb1e012249d16a8963e161ac2b886f62dee0d44",
-      "client_artifacts_sha256": "b9391acc4812d5a386fcd7517340a4d353ae66389df6c6a2df5d15bfd96d8209"
+      "client_artifacts_sha256": "3a528e64467b27adce1ae5d3d390e39b7a8f56f1aca0a601586e390a0160af82"
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
