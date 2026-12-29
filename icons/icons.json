@@ -326,6 +326,11 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/BiliBili.png"
     },
     {
+      "name": "Binance",
+      "file": "Binance.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Binance.png"
+    },
+    {
       "name": "Bing",
       "file": "Bing.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Bing.png"
@@ -364,6 +369,11 @@
       "name": "BlockSite",
       "file": "BlockSite.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/BlockSite.png"
+    },
+    {
+      "name": "BoC Pay",
+      "file": "BoC Pay.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/BoC%20Pay.png"
     },
     {
       "name": "Bodian Music",
@@ -1049,6 +1059,11 @@
       "name": "Home Assistant",
       "file": "Home Assistant.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Home%20Assistant.png"
+    },
+    {
+      "name": "HSBC HK",
+      "file": "HSBC HK.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/HSBC%20HK.png"
     },
     {
       "name": "HTX",
@@ -1786,6 +1801,11 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Paul.png"
     },
     {
+      "name": "PayMe",
+      "file": "PayMe.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/PayMe.png"
+    },
+    {
       "name": "PayPal (2)",
       "file": "PayPal (2).png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/PayPal%20%282%29.png"
@@ -2246,6 +2266,11 @@
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/StreamMusic.png"
     },
     {
+      "name": "Stripe",
+      "file": "Stripe.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Stripe.png"
+    },
+    {
       "name": "Substack",
       "file": "Substack.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Substack.png"
@@ -2689,6 +2714,11 @@
       "name": "Windows",
       "file": "Windows.png",
       "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Windows.png"
+    },
+    {
+      "name": "Wise",
+      "file": "Wise.png",
+      "url": "https://raw.githubusercontent.com/elianokk/ruleset/main/icons/Wise.png"
     },
     {
       "name": "Wish",

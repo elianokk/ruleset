@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/20
-# Rule Count: 707
+# Updated: 2026/12/29
+# Rule Count: 851
 
 domain_set:
   - abnamro.com
@@ -9,9 +9,12 @@ domain_set:
   - ally.com
   - antbank.hk
   - anz.com.au
+  - auth.usbank.com
   - bangkokbank.com
+  - bank.truist.com
   - bank.za.group
   - banking.lloydsbank.com
+  - banking.us.barclays
   - bankofamerica.com
   - barclays.co.uk
   - bmo.com
@@ -20,26 +23,58 @@ domain_set:
   - business.bankofamerica.com
   - capitalone.com
   - cathaybk.com.tw
+  - cbs.bocmacau.com
   - chase.com
+  - cib.cybhk.com
+  - cib.icicibank.hk
   - cibc.com
   - cimb.com.my
   - citi.com
   - citibank.com.hk
+  - cno.cnb.com
   - commbank.com.au
+  - commercialadvantage.firstcitizens.com
+  - connect.secure.wellsfargo.com
   - corponline.hkbea.com
   - ctbcbank.com
+  - ctbcusa.onlinebank.com
   - dbs.com.hk
   - dbs.com.sg
+  - dias.bank.truist.com
+  - digital.cathaybank.com
+  - digitalbanking.ctbcbankusa.com
+  - digitalbanking.firstcitizens.com
+  - digitalexpress.tdbank.com
+  - ebank.mcb.com.mo
+  - ebank.yuantabank.com.hk
+  - ebanking.bocusa.com
+  - ebhk.dongguanbank.cn
+  - ebhks.bodintl.com
+  - ec.bankcomm.com.hk
+  - ecbs.wlbank.com.mo
+  - ent.lusobank.com.mo
   - eqbank.ca
   - esunbank.com.tw
+  - fhhks-s.bodintl.com
   - fusionbank.com
   - group.bnpparibas
   - gxs.com.sg
   - hangseng.com
+  - hk.ccb.com
+  - hk.cmbc.com.cn
+  - hk.cmbchina.com
+  - hk.dongguanbank.cn
   - hkbea.com
+  - hkcib.cmbc.com.cn
+  - hkpbib.cmbc.com.cn
+  - hkper.cmbc.com.cn
   - img.linebank.com.tw
+  - infinity.icicibank.hk
   - info.bankofamerica.com
   - ing.nl
+  - internet-banking.hk.dbs.com
+  - iobhongkong.com
+  - its.bocmacau.com
   - kasikornbank.com
   - kbstar.com
   - linebank.com.tw
@@ -47,21 +82,34 @@ domain_set:
   - lloydsbank.com
   - m.bmo.com
   - mabanque.bnpparibas
+  - macaubranch.icbc.com.cn
   - macquarie.com.au
   - marcus.com
   - maybank.com
   - maybank2u.com.my
   - meine.deutsche-bank.de
+  - mo.hkbea-cyberbanking.com
   - monzo.com
   - mox.com
   - my.taishinbank.com.tw
   - natwest.com
+  - nyis.bocusa.com
+  - oam.wellsfargo.com
   - ocbc.com
+  - offers.bocmacau.com
   - online.cashpro.bankofamerica.com
+  - online.eastwestbank.com
   - online.hkbea.com
   - online.lloydsbank.co.uk
+  - online.schwabbank.com
+  - online.us.cibc.com
+  - onlinebanking.axosbank.com
   - onlinebanking.pnc.com
+  - onlinebanking.tdbank.com
+  - onlinebanking.usbank.com
   - onlinebusiness.lloydsbank.co.uk
+  - per.lusobank.com.mo
+  - pib.cybhk.com
   - pnc.com
   - posb.com.sg
   - rbcroyalbank.com
@@ -71,6 +119,8 @@ domain_set:
   - secure.ally.com
   - secure.bankofamerica.com
   - secure.chase.com
+  - securebanking.umb.com
+  - securelogin.synchronybank.com
   - shinhan.com
   - societegenerale.com
   - starlingbank.com
@@ -79,69 +129,162 @@ domain_set:
   - tossbank.com
   - truist.com
   - trustbank.sg
+  - ucobankhongkong.com
   - uob.com.sg
+  - us-cibc.ebanking-services.com
+  - us.cibc.com
   - usbank.com
+  - verified.capitalone.com
   - welab.bank
   - wellsfargo.com
   - westpac.com.au
+  - wlbank.com.mo
+  - www.53.com
   - www.abnamro.com
+  - www.about.us.hsbc.com
   - www.airstarbank.com
   - www.ally.com
   - www.antbank.hk
+  - www.antbank.mo
   - www.anz.com.au
+  - www.axosbank.com
   - www.bangkokbank.com
+  - www.bankcomm.com.hk
+  - www.bankcomm.com.mo
+  - www.bankmandirihk.com
   - www.bankofamerica.com
+  - www.bankofindia.com.hk
   - www.barclays.co.uk
+  - www.barclaysus.com
+  - www.bcm.com.mo
+  - www.biz-application.hangseng.com
   - www.bmo.com
+  - www.bmo.com.hk
+  - www.bnpparibas.com.hk
+  - www.bnu.com.mo
+  - www.bocusa.com
+  - www.bodintl.com
+  - www.bokfinancial.com
+  - www.bosc-hk.com
   - www.bot.com.tw
+  - www.business.us.hsbc.com
   - www.capitalone.com
   - www.cathay-cube.com.tw
   - www.cathaybk.com.tw
+  - www.cgbchina.hk.cn
   - www.chase.com
+  - www.chbank.com
+  - www.chbank.com.mo
+  - www.chiyubank.com
   - www.cibc.com
   - www.cimb.bizchannel.com.my
   - www.cimb.com.my
   - www.cimbclicks.com.my
   - www.citi.com
+  - www.citibank.com
   - www.citibank.com.hk
+  - www.citizensbank.com
+  - www.cnb.com
+  - www.columbiabank.com
   - www.commbank.com.au
   - www.ctbcbank.com
+  - www.ctbcbankusa.com
+  - www.dahsing.com
   - www.dbs.com.hk
   - www.dbs.com.sg
+  - www.delta-asia.com.mo
   - www.deutsche-bank.de
+  - www.eastwestbank.com
+  - www.eastwestbank.com.hk
+  - www.ebank.fubonbank.com.hk
   - www.elebank.com
   - www.eqbank.ca
   - www.esunbank.com
   - www.esunbank.com.tw
+  - www.firstcitizens.com
+  - www.firsthorizon.com
+  - www.flagstar.com
+  - www.fnb-online.com
+  - www.frostbank.com
+  - www.fubonbank.com.hk
   - www.fusionbank.com
   - www.gxs.com.sg
   - www.hangseng.com
+  - www.hdfcbankhongkong.com
+  - www.hk.abchina.com
+  - www.hk.bankcomm.com
+  - www.hkbea-cyberbanking.com
   - www.hkbea.com
+  - www.hkbea.com.mo
+  - www.hkg.cebbank.com
+  - www.hncb.com.hk
+  - www.huntington.com
+  - www.ibanking.chbank.com
+  - www.icicibank.hk
   - www.ing.nl
+  - www.iobhongkong.com
+  - www.jsafrasarasin.hk
   - www.kasikornbank.com
+  - www.kbc.com.hk
+  - www.key.com
   - www.linebank.com.tw
   - www.livibank.com
   - www.lloydsbank.com
+  - www.lusobank.com.mo
   - www.macquarie.com.au
   - www.marcus.com
   - www.maybank.com
+  - www.maybank.com.hk
   - www.maybank2u.com.my
+  - www.mcb.com.mo
+  - www.mdb.com.mo
+  - www.mo.abchina.com
+  - www.mtb.com
   - www.natwest.com
+  - www.ncb.com.hk
   - www.ocbc.com
+  - www.ocbc.com.hk
+  - www.ocbc.com.mo
+  - www.oldnational.com
+  - www.paob.com.hk
+  - www.pingandb.com
   - www.pnc.com
+  - www.pnfp.com
   - www.posb.com.sg
+  - www.prosperitybankusa.com
+  - www.publicbank.com.hk
+  - www.rbcbank.com
   - www.rbcroyalbank.com
+  - www.regions.com
   - www.revolut.com
   - www.santander.co.uk
+  - www.sbihongkong.com
+  - www.schwabbank.com
+  - www.scsb.com.hk
+  - www.shacombank.com.hk
   - www.societegenerale.com
+  - www.southstatebank.com
   - www.starlingbank.com
+  - www.synchronybank.com
+  - www.taifungbank.com
+  - www.taisangbank.com.hk
   - www.taishinbank.com.tw
+  - www.tcb-bank.com.hk
   - www.truist.com
+  - www.ucobankhongkong.com
+  - www.umb.com
+  - www.uob.com.hk
   - www.uob.com.sg
+  - www.us.hsbc.com
   - www.usbank.com
+  - www.valley.com
   - www.welab.bank
   - www.wellsfargo.com
   - www.westpac.com.au
+  - www.wlbank.com.mo
+  - www1.citibank.com.hk
+  - www1.rbcbank.com
+  - www2.shacombank.com.hk
 
 domain_suffix_set:
   - 114bank.co.jp
@@ -321,6 +464,7 @@ domain_suffix_set:
   - homecredit.ru
   - hsbc.co.uk
   - hsbc.com.hk
+  - hsbc.com.mo
   - hsbc.uk
   - hva.im
   - hyakugo.co.jp

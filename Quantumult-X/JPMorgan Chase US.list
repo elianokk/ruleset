@@ -1,8 +1,0 @@
-# Author: elianokk
-# Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 3
-
-host,chase.com,proxy
-host,secure.chase.com,proxy
-host,www.chase.com,proxy

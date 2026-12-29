@@ -31,6 +31,9 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 
 | 原订阅 | 新订阅 | 新 GeoSite 分组 | 覆盖范围 |
 | :---: | :---: | :---: | :---: |
+| 香港单家银行（含 CITIC Bank International 与 CMB Wing Lung） | Banks HK | `BANKS-HK` | 已核实的香港银行入口，含跨地区银行的香港业务 |
+| 美国单家银行（含 Varo Bank） | Banks US | `BANKS-US` | 原 12 份订阅及核实过的美国业务入口 |
+| BNU MO | Banks MO | `BANKS-MO` | 已核实的澳门银行入口，含跨地区银行的澳门业务 |
 | Facebook Messenger | Facebook | `FACEBOOK` | Facebook 主站和 Messenger。Communication 仍只收录其中的 Messenger 域名 |
 | Baidu Wenxin | Baidu AI | `BAIDU-AI` | 文心一言、ERNIE 和千帆国际接口 |
 | Qwen Intl | Alibaba AI Intl | `ALIBABA-AI-INTL` | 通义千问与阿里云 Model Studio 的国际入口 |

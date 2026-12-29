@@ -12,14 +12,18 @@
 | :---: | :---: | :---: | :---: | :---: |
 | AI Intl | 436 | 国际 AI 平台与开发者服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/AI%20Intl.json) | 2026/12/28 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Games%20Intl.json) | 2026/12/23 |
-| News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.json) | 2026/12/14 |
+| News-Intl | 1,488 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/News-Intl.json) | 2026/12/29 |
 | Media Intl | 1,014 | 国际影视、音乐、播客与非新闻直播 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Media%20Intl.json) | 2026/12/28 |
 | Social Intl | 870 | 国际社交、即时通信与社区 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Social%20Intl.json) | 2026/12/29 |
 | Payments Intl | 895 | 国际支付、收单、电子钱包与汇款服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Payments%20Intl.json) | 2026/12/25 |
 | Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Crypto.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Crypto.json) | 2026/12/25 |
-| Banks | 707 | 各国和地区的知名银行服务，排除中国大陆 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks.json) | 2026/12/20 |
+| Banks | 851 | 各国和地区的知名银行服务，排除中国大陆 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks.json) | 2026/12/29 |
 
 AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 重叠时，排在前面的规则生效。
+
+原单家银行订阅已合并。香港改用 **Banks HK**，澳门改用 **Banks MO**，美国改用 **Banks US**。单独选线路时，把地区规则放在 Banks、银行品牌和 China 等直连规则之前。**Banks** 总表包含以上三个地区和其他地区的银行。
+
+**Apple News** 和 **Google News** 含阅读入口、发布后台和厂商共享 IP。Apple News 也匹配 News Publisher 所用的 `www.icloud.com`，其他 iCloud 网页也可能命中。Google News 包含来源标记 `news.url.google.com`，规则只匹配目标主机，无法读取请求来源。共享 IP 也可能匹配 Apple Pay、推送、Google Meet 或 DNS。建议把专用规则放在前面。仅需新闻域名可用 **News-Intl**，其中不含上述共享 IP 和 iCloud 网页入口。
 
 ## 🏷️ 品牌订阅
 
@@ -281,7 +285,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Aliyun | 112 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Aliyun.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Aliyun.json) | 2026/12/23 |
 | aliyun-drive | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/aliyun-drive.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/aliyun-drive.json) | 2026/12/15 |
 | Allegro | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Allegro.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Allegro.json) | 2026/12/21 |
-| Ally Bank US | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ally%20Bank%20US.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ally%20Bank%20US.json) | 2026/12/14 |
 | Alma | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Alma.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Alma.json) | 2026/12/13 |
 | amap | 11 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/amap.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/amap.json) | 2026/12/11 |
 | Amazon CN | 51 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Amazon%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Amazon%20CN.json) | 2026/12/13 |
@@ -300,7 +303,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Anker Intl | 10 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Anker%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Anker%20Intl.json) | 2026/12/15 |
 | Ankr | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ankr.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ankr.json) | 2026/12/11 |
 | Ant Afu | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ant%20Afu.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ant%20Afu.json) | 2026/12/11 |
-| Ant Bank HK | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ant%20Bank%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ant%20Bank%20HK.json) | 2026/12/14 |
 | Anthropic | 27 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Anthropic.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Anthropic.json) | 2026/12/13 |
 | Antiy | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Antiy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Antiy.json) | 2026/12/23 |
 | ANZ AU | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ANZ%20AU.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ANZ%20AU.json) | 2026/12/11 |
@@ -324,7 +326,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Apple Intelligence | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Intelligence.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Intelligence.json) | 2026/12/11 |
 | Apple Maps | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Maps.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Maps.json) | 2026/12/13 |
 | Apple Music | 11 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Music.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Music.json) | 2026/12/11 |
-| Apple News | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20News.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20News.json) | 2026/12/11 |
+| Apple News | 8 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20News.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20News.json) | 2026/12/29 |
 | Apple Pay | 48 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Pay.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Pay.json) | 2026/12/13 |
 | Apple Pay Intl | 41 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Pay%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Pay%20Intl.json) | 2026/12/14 |
 | Apple Podcasts | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Podcasts.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Apple%20Podcasts.json) | 2026/12/11 |
@@ -373,11 +375,12 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Bandcamp | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bandcamp.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bandcamp.json) | 2026/12/11 |
 | Bangkok Bank TH | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bangkok%20Bank%20TH.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bangkok%20Bank%20TH.json) | 2026/12/14 |
 | Bangumi | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bangumi.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bangumi.json) | 2026/12/11 |
-| Bank of America US | 7 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bank%20of%20America%20US.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bank%20of%20America%20US.json) | 2026/12/14 |
 | Bank of China | 19 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bank%20of%20China.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bank%20of%20China.json) | 2026/12/11 |
 | Bank of Communications | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bank%20of%20Communications.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bank%20of%20Communications.json) | 2026/12/23 |
-| Bank of East Asia HK | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bank%20of%20East%20Asia%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bank%20of%20East%20Asia%20HK.json) | 2026/12/14 |
 | Bank of Taiwan TW | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bank%20of%20Taiwan%20TW.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bank%20of%20Taiwan%20TW.json) | 2026/12/14 |
+| Banks HK | 87 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks%20HK.json) | 2026/12/29 |
+| Banks MO | 27 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks%20MO.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks%20MO.json) | 2026/12/29 |
+| Banks US | 91 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks%20US.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Banks%20US.json) | 2026/12/29 |
 | Barclays GB | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Barclays%20GB.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Barclays%20GB.json) | 2026/12/11 |
 | Barrons | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Barrons.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Barrons.json) | 2026/12/11 |
 | Base Network | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Base%20Network.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Base%20Network.json) | 2026/12/11 |
@@ -430,9 +433,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | BMO CA | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BMO%20CA.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BMO%20CA.json) | 2026/12/14 |
 | BMW CN | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BMW%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BMW%20CN.json) | 2026/12/15 |
 | BNP Paribas FR | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BNP%20Paribas%20FR.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BNP%20Paribas%20FR.json) | 2026/12/14 |
-| BNU MO | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BNU%20MO.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BNU%20MO.json) | 2026/12/11 |
 | BOB BNS Fund | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BOB%20BNS%20Fund.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BOB%20BNS%20Fund.json) | 2026/12/23 |
-| BOCHK HK | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BOCHK%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BOCHK%20HK.json) | 2026/12/11 |
 | Bohemia Interactive | 9 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bohemia%20Interactive.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bohemia%20Interactive.json) | 2026/12/11 |
 | BokeCC | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BokeCC.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/BokeCC.json) | 2026/12/23 |
 | Bolt | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bolt.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Bolt.json) | 2026/12/20 |
@@ -469,7 +470,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Canon CN | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Canon%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Canon%20CN.json) | 2026/12/11 |
 | Canonical | 12 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Canonical.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Canonical.json) | 2026/12/13 |
 | Capcom | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Capcom.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Capcom.json) | 2026/12/11 |
-| Capital One US | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Capital%20One%20US.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Capital%20One%20US.json) | 2026/12/11 |
 | capitalonline | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/capitalonline.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/capitalonline.json) | 2026/12/11 |
 | cas | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/cas.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/cas.json) | 2026/12/23 |
 | Castbox | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Castbox.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Castbox.json) | 2026/12/11 |
@@ -538,11 +538,8 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | CICC Wealth | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CICC%20Wealth.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CICC%20Wealth.json) | 2026/12/23 |
 | CIMB MY | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CIMB%20MY.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CIMB%20MY.json) | 2026/12/14 |
 | Cisco CN | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cisco%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cisco%20CN.json) | 2026/12/13 |
-| Citi HK | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Citi%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Citi%20HK.json) | 2026/12/11 |
 | Citibank CN | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Citibank%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Citibank%20CN.json) | 2026/12/11 |
-| Citibank US | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Citibank%20US.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Citibank%20US.json) | 2026/12/11 |
 | CITIC Bank | 14 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CITIC%20Bank.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CITIC%20Bank.json) | 2026/12/11 |
-| CITIC Bank International | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CITIC%20Bank%20International.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CITIC%20Bank%20International.json) | 2026/12/11 |
 | CITIC Securities Intl | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CITIC%20Securities%20Intl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CITIC%20Securities%20Intl.json) | 2026/12/20 |
 | Cityu Hk | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cityu%20Hk.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cityu%20Hk.json) | 2026/12/13 |
 | Civitai | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Civitai.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Civitai.json) | 2026/12/11 |
@@ -558,7 +555,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Cloudns | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cloudns.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cloudns.json) | 2026/12/13 |
 | Clubhouse | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Clubhouse.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Clubhouse.json) | 2026/12/11 |
 | CMB International | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CMB%20International.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CMB%20International.json) | 2026/12/20 |
-| CMB Wing Lung | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CMB%20Wing%20Lung.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CMB%20Wing%20Lung.json) | 2026/12/11 |
 | CNA TW | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CNA%20TW.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CNA%20TW.json) | 2026/12/11 |
 | cnb | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/cnb.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/cnb.json) | 2026/12/11 |
 | CNBC | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CNBC.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/CNBC.json) | 2026/12/11 |
@@ -636,7 +632,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Dazhihui | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Dazhihui.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Dazhihui.json) | 2026/12/23 |
 | Dazhong News | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Dazhong%20News.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Dazhong%20News.json) | 2026/12/23 |
 | DAZN | 8 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DAZN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DAZN.json) | 2026/12/11 |
-| DBS HK | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DBS%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DBS%20HK.json) | 2026/12/11 |
 | DBS SG | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DBS%20SG.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DBS%20SG.json) | 2026/12/11 |
 | Dcard | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Dcard.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Dcard.json) | 2026/12/13 |
 | DD373 | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DD373.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/DD373.json) | 2026/12/23 |
@@ -736,7 +731,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Ebuyer | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ebuyer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ebuyer.json) | 2026/12/13 |
 | Eduhk | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Eduhk.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Eduhk.json) | 2026/12/13 |
 | Egghead | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Egghead.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Egghead.json) | 2026/12/15 |
-| EleBank HK | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/EleBank%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/EleBank%20HK.json) | 2026/12/14 |
 | Elecfans | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Elecfans.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Elecfans.json) | 2026/12/23 |
 | Electron | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Electron.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Electron.json) | 2026/12/13 |
 | Eleme | 9 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Eleme.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Eleme.json) | 2026/12/11 |
@@ -827,7 +821,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Fuanda Fund | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Fuanda%20Fund.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Fuanda%20Fund.json) | 2026/12/23 |
 | Funko | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Funko.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Funko.json) | 2026/12/21 |
 | Funpay | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Funpay.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Funpay.json) | 2026/12/13 |
-| Fusion Bank HK | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Fusion%20Bank%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Fusion%20Bank%20HK.json) | 2026/12/11 |
 | Futu | 20 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Futu.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Futu.json) | 2026/12/13 |
 | Gaijin | 13 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gaijin.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gaijin.json) | 2026/12/11 |
 | Game Center | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Game%20Center.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Game%20Center.json) | 2026/12/21 |
@@ -870,7 +863,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | GoFundMe | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GoFundMe.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GoFundMe.json) | 2026/12/15 |
 | GOG | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GOG.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GOG.json) | 2026/12/11 |
 | Golang | 8 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Golang.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Golang.json) | 2026/12/13 |
-| Goldman Sachs US | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Goldman%20Sachs%20US.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Goldman%20Sachs%20US.json) | 2026/12/14 |
 | Goodreads | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Goodreads.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Goodreads.json) | 2026/12/11 |
 | Google Account | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Account.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Account.json) | 2026/12/19 |
 | Google AI | 150 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20AI.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20AI.json) | 2026/12/28 |
@@ -879,7 +871,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Google Drive | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Drive.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Drive.json) | 2026/12/13 |
 | Google FCM | 12 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20FCM.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20FCM.json) | 2026/12/13 |
 | Google Meet | 9 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Meet.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Meet.json) | 2026/12/13 |
-| Google News | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20News.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20News.json) | 2026/12/11 |
+| Google News | 587 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20News.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20News.json) | 2026/12/29 |
 | Google Pay Wallet | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Pay%20Wallet.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Pay%20Wallet.json) | 2026/12/14 |
 | Google Play | 7 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Play.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Play.json) | 2026/12/13 |
 | Google Registry | 13 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Registry.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Google%20Registry.json) | 2026/12/20 |
@@ -915,7 +907,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | haier | 7 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/haier.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/haier.json) | 2026/12/11 |
 | hainanairlines | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/hainanairlines.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/hainanairlines.json) | 2026/12/11 |
 | Hami Video | 19 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hami%20Video.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hami%20Video.json) | 2026/12/11 |
-| Hang Seng HK | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hang%20Seng%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hang%20Seng%20HK.json) | 2026/12/11 |
 | hanyi | 7 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/hanyi.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/hanyi.json) | 2026/12/11 |
 | HaoFenShu | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HaoFenShu.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HaoFenShu.json) | 2026/12/23 |
 | Haoyisheng | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Haoyisheng.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Haoyisheng.json) | 2026/12/23 |
@@ -959,7 +950,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | HSBC | 45 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HSBC.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HSBC.json) | 2026/12/13 |
 | HSBC CN | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HSBC%20CN.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HSBC%20CN.json) | 2026/12/11 |
 | HSBC GB | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HSBC%20GB.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HSBC%20GB.json) | 2026/12/11 |
-| HSBC HK | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HSBC%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HSBC%20HK.json) | 2026/12/11 |
 | HTX | 10 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HTX.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HTX.json) | 2026/12/11 |
 | Huanqiu | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Huanqiu.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Huanqiu.json) | 2026/12/23 |
 | Huashang Fund | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Huashang%20Fund.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Huashang%20Fund.json) | 2026/12/23 |
@@ -1070,7 +1060,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Job910 | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Job910.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Job910.json) | 2026/12/23 |
 | JOOX | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/JOOX.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/JOOX.json) | 2026/12/11 |
 | JoyBuy | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/JoyBuy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/JoyBuy.json) | 2026/12/25 |
-| JPMorgan Chase US | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/JPMorgan%20Chase%20US.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/JPMorgan%20Chase%20US.json) | 2026/12/14 |
 | Jquery | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Jquery.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Jquery.json) | 2026/12/13 |
 | jsDelivr | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/jsDelivr.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/jsDelivr.json) | 2026/12/13 |
 | jtexpress | 22 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/jtexpress.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/jtexpress.json) | 2026/12/11 |
@@ -1185,7 +1174,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Live800 | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Live800.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Live800.json) | 2026/12/23 |
 | Livejournal | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Livejournal.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Livejournal.json) | 2026/12/13 |
 | LivePerson | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LivePerson.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/LivePerson.json) | 2026/12/11 |
-| Livi Bank HK | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Livi%20Bank%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Livi%20Bank%20HK.json) | 2026/12/11 |
 | Lixinger | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Lixinger.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Lixinger.json) | 2026/12/23 |
 | lizhi | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/lizhi.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/lizhi.json) | 2026/12/11 |
 | lkcoffee | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/lkcoffee.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/lkcoffee.json) | 2026/12/23 |
@@ -1290,7 +1278,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Monzo GB | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Monzo%20GB.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Monzo%20GB.json) | 2026/12/13 |
 | moonvy | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/moonvy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/moonvy.json) | 2026/12/11 |
 | Motorola | 42 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Motorola.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Motorola.json) | 2026/12/15 |
-| Mox Bank HK | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Mox%20Bank%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Mox%20Bank%20HK.json) | 2026/12/11 |
 | MrBeast | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/MrBeast.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/MrBeast.json) | 2026/12/25 |
 | MrBeast Burger | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/MrBeast%20Burger.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/MrBeast%20Burger.json) | 2026/12/25 |
 | MrBeast Jobs | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/MrBeast%20Jobs.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/MrBeast%20Jobs.json) | 2026/12/25 |
@@ -1442,7 +1429,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Plex | 7 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Plex.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Plex.json) | 2026/12/15 |
 | Plum | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Plum.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Plum.json) | 2026/12/13 |
 | Pluto TV | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Pluto%20TV.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Pluto%20TV.json) | 2026/12/11 |
-| PNC US | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PNC%20US.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/PNC%20US.json) | 2026/12/14 |
 | Pocket Casts | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Pocket%20Casts.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Pocket%20Casts.json) | 2026/12/11 |
 | Poe | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Poe.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Poe.json) | 2026/12/11 |
 | Politico | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Politico.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Politico.json) | 2026/12/11 |
@@ -1636,7 +1622,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | SNK | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/SNK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/SNK.json) | 2026/12/11 |
 | snodehome | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/snodehome.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/snodehome.json) | 2026/12/11 |
 | Societe Generale FR | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Societe%20Generale%20FR.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Societe%20Generale%20FR.json) | 2026/12/14 |
-| SoFi US | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/SoFi%20US.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/SoFi%20US.json) | 2026/12/13 |
 | Sofreight | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sofreight.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Sofreight.json) | 2026/12/23 |
 | SoftBank | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/SoftBank.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/SoftBank.json) | 2026/12/15 |
 | SoftBank Finance | 20 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/SoftBank%20Finance.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/SoftBank%20Finance.json) | 2026/12/20 |
@@ -1814,7 +1799,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | TronLink | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TronLink.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TronLink.json) | 2026/12/13 |
 | TronScan | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TronScan.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TronScan.json) | 2026/12/13 |
 | TrueNAS | 6 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TrueNAS.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/TrueNAS.json) | 2026/12/15 |
-| Truist US | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Truist%20US.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Truist%20US.json) | 2026/12/11 |
 | Trust Bank SG | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Trust%20Bank%20SG.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Trust%20Bank%20SG.json) | 2026/12/11 |
 | Trust Wallet | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Trust%20Wallet.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Trust%20Wallet.json) | 2026/12/11 |
 | trustasia | 11 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/trustasia.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/trustasia.json) | 2026/12/11 |
@@ -1835,7 +1819,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Twitch | 35 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Twitch.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Twitch.json) | 2026/12/20 |
 | Typekit | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Typekit.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Typekit.json) | 2026/12/13 |
 | U-NEXT | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/U-NEXT.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/U-NEXT.json) | 2026/12/11 |
-| U.S. Bank US | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/U.S.%20Bank%20US.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/U.S.%20Bank%20US.json) | 2026/12/11 |
 | Uber Eats | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Uber%20Eats.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Uber%20Eats.json) | 2026/12/15 |
 | Ubisoft | 31 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ubisoft.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Ubisoft.json) | 2026/12/11 |
 | UBS CH | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/UBS%20CH.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/UBS%20CH.json) | 2026/12/11 |
@@ -1865,7 +1848,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | V8 | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/V8.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/V8.json) | 2026/12/13 |
 | vancl | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/vancl.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/vancl.json) | 2026/12/11 |
 | vaptcha | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/vaptcha.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/vaptcha.json) | 2026/12/11 |
-| Varo Bank | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Varo%20Bank.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Varo%20Bank.json) | 2026/12/13 |
 | Venmo | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Venmo.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Venmo.json) | 2026/12/11 |
 | Vercel v0 | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Vercel%20v0.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Vercel%20v0.json) | 2026/12/20 |
 | Verifone | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Verifone.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Verifone.json) | 2026/12/11 |
@@ -1923,8 +1905,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Weihai Bank | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Weihai%20Bank.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Weihai%20Bank.json) | 2026/12/23 |
 | weiphone | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/weiphone.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/weiphone.json) | 2026/12/11 |
 | WeiyangX | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WeiyangX.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WeiyangX.json) | 2026/12/23 |
-| WeLab Bank HK | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WeLab%20Bank%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WeLab%20Bank%20HK.json) | 2026/12/11 |
-| Wells Fargo US | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wells%20Fargo%20US.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wells%20Fargo%20US.json) | 2026/12/11 |
 | Wenjuan | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wenjuan.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wenjuan.json) | 2026/12/23 |
 | wenshushu | 12 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/wenshushu.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/wenshushu.json) | 2026/12/11 |
 | Wenzhou News | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wenzhou%20News.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Wenzhou%20News.json) | 2026/12/23 |
@@ -2030,7 +2010,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | yy | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/yy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/yy.json) | 2026/12/11 |
 | Z Library | 48 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Z%20Library.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Z%20Library.json) | 2026/12/13 |
 | Z.ai | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Z.ai.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Z.ai.json) | 2026/12/14 |
-| ZA Bank HK | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ZA%20Bank%20HK.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ZA%20Bank%20HK.json) | 2026/12/11 |
 | ZAKER | 1 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ZAKER.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/ZAKER.json) | 2026/12/23 |
 | Zalando | 28 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zalando.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zalando.json) | 2026/12/21 |
 | Zaobao | 3 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zaobao.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Zaobao.json) | 2026/12/11 |

@@ -1,0 +1,32 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/29
+# Rule Count: 27
+
+host,bnu.com.mo,proxy
+host,cbs.bocmacau.com,proxy
+host,ebank.mcb.com.mo,proxy
+host,ecbs.wlbank.com.mo,proxy
+host,ent.lusobank.com.mo,proxy
+host,its.bocmacau.com,proxy
+host,macaubranch.icbc.com.cn,proxy
+host,mo.hkbea-cyberbanking.com,proxy
+host,offers.bocmacau.com,proxy
+host,per.lusobank.com.mo,proxy
+host,wlbank.com.mo,proxy
+host,www.antbank.mo,proxy
+host,www.bankcomm.com.mo,proxy
+host,www.bcm.com.mo,proxy
+host,www.bnu.com.mo,proxy
+host,www.chbank.com.mo,proxy
+host,www.delta-asia.com.mo,proxy
+host,www.hkbea.com.mo,proxy
+host,www.lusobank.com.mo,proxy
+host,www.mcb.com.mo,proxy
+host,www.mdb.com.mo,proxy
+host,www.mo.abchina.com,proxy
+host,www.ocbc.com.mo,proxy
+host,www.taifungbank.com,proxy
+host,www.wlbank.com.mo,proxy
+host-suffix,hsbc.com.mo,proxy
+host-suffix,icbc.com.mo,proxy

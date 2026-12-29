@@ -12,14 +12,18 @@
 | :---: | :---: | :---: | :---: | :---: |
 | AI Intl | 436 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/AI%20Intl.list) | 2026/12/28 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Games%20Intl.list) | 2026/12/23 |
-| News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/News-Intl.list) | 2026/12/14 |
+| News-Intl | 1,488 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/News-Intl.list) | 2026/12/29 |
 | Media Intl | 1,014 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Media%20Intl.list) | 2026/12/28 |
 | Social Intl | 870 | 国际社交、即时通信与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Social%20Intl.list) | 2026/12/29 |
 | Payments Intl | 895 | 国际支付、收单、电子钱包与汇款服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Payments%20Intl.list) | 2026/12/25 |
 | Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Crypto.list) | 2026/12/25 |
-| Banks | 707 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Banks.list) | 2026/12/20 |
+| Banks | 851 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Banks.list) | 2026/12/29 |
 
 AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 重叠时，排在前面的规则生效。
+
+原单家银行订阅已合并。香港改用 **Banks HK**，澳门改用 **Banks MO**，美国改用 **Banks US**。单独选线路时，把地区规则放在 Banks、银行品牌和 China 等直连规则之前。**Banks** 总表包含以上三个地区和其他地区的银行。
+
+**Apple News** 和 **Google News** 含阅读入口、发布后台和厂商共享 IP。Apple News 也匹配 News Publisher 所用的 `www.icloud.com`，其他 iCloud 网页也可能命中。Google News 包含来源标记 `news.url.google.com`，规则只匹配目标主机，无法读取请求来源。共享 IP 也可能匹配 Apple Pay、推送、Google Meet 或 DNS。建议把专用规则放在前面。仅需新闻域名可用 **News-Intl**，其中不含上述共享 IP 和 iCloud 网页入口。
 
 ## 🏷️ 品牌订阅
 
@@ -281,7 +285,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Aliyun | 112 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Aliyun.list) | 2026/12/23 |
 | aliyun-drive | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/aliyun-drive.list) | 2026/12/15 |
 | Allegro | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Allegro.list) | 2026/12/21 |
-| Ally Bank US | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ally%20Bank%20US.list) | 2026/12/14 |
 | Alma | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Alma.list) | 2026/12/13 |
 | amap | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/amap.list) | 2026/12/11 |
 | Amazon CN | 51 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Amazon%20CN.list) | 2026/12/13 |
@@ -300,7 +303,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Anker Intl | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Anker%20Intl.list) | 2026/12/15 |
 | Ankr | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ankr.list) | 2026/12/11 |
 | Ant Afu | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ant%20Afu.list) | 2026/12/11 |
-| Ant Bank HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ant%20Bank%20HK.list) | 2026/12/14 |
 | Anthropic | 27 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Anthropic.list) | 2026/12/13 |
 | Antiy | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Antiy.list) | 2026/12/23 |
 | ANZ AU | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ANZ%20AU.list) | 2026/12/11 |
@@ -324,7 +326,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Apple Intelligence | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Apple%20Intelligence.list) | 2026/12/11 |
 | Apple Maps | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Apple%20Maps.list) | 2026/12/13 |
 | Apple Music | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Apple%20Music.list) | 2026/12/11 |
-| Apple News | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Apple%20News.list) | 2026/12/11 |
+| Apple News | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Apple%20News.list) | 2026/12/29 |
 | Apple Pay | 48 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Apple%20Pay.list) | 2026/12/13 |
 | Apple Pay Intl | 41 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Apple%20Pay%20Intl.list) | 2026/12/14 |
 | Apple Podcasts | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Apple%20Podcasts.list) | 2026/12/11 |
@@ -373,11 +375,12 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Bandcamp | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bandcamp.list) | 2026/12/11 |
 | Bangkok Bank TH | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bangkok%20Bank%20TH.list) | 2026/12/14 |
 | Bangumi | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bangumi.list) | 2026/12/11 |
-| Bank of America US | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bank%20of%20America%20US.list) | 2026/12/14 |
 | Bank of China | 19 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bank%20of%20China.list) | 2026/12/11 |
 | Bank of Communications | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bank%20of%20Communications.list) | 2026/12/23 |
-| Bank of East Asia HK | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bank%20of%20East%20Asia%20HK.list) | 2026/12/14 |
 | Bank of Taiwan TW | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bank%20of%20Taiwan%20TW.list) | 2026/12/14 |
+| Banks HK | 87 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Banks%20HK.list) | 2026/12/29 |
+| Banks MO | 27 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Banks%20MO.list) | 2026/12/29 |
+| Banks US | 91 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Banks%20US.list) | 2026/12/29 |
 | Barclays GB | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Barclays%20GB.list) | 2026/12/11 |
 | Barrons | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Barrons.list) | 2026/12/11 |
 | Base Network | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Base%20Network.list) | 2026/12/11 |
@@ -430,9 +433,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | BMO CA | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BMO%20CA.list) | 2026/12/14 |
 | BMW CN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BMW%20CN.list) | 2026/12/15 |
 | BNP Paribas FR | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BNP%20Paribas%20FR.list) | 2026/12/14 |
-| BNU MO | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BNU%20MO.list) | 2026/12/11 |
 | BOB BNS Fund | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BOB%20BNS%20Fund.list) | 2026/12/23 |
-| BOCHK HK | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BOCHK%20HK.list) | 2026/12/11 |
 | Bohemia Interactive | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bohemia%20Interactive.list) | 2026/12/11 |
 | BokeCC | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/BokeCC.list) | 2026/12/23 |
 | Bolt | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Bolt.list) | 2026/12/20 |
@@ -469,7 +470,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Canon CN | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Canon%20CN.list) | 2026/12/11 |
 | Canonical | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Canonical.list) | 2026/12/13 |
 | Capcom | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Capcom.list) | 2026/12/11 |
-| Capital One US | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Capital%20One%20US.list) | 2026/12/11 |
 | capitalonline | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/capitalonline.list) | 2026/12/11 |
 | cas | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/cas.list) | 2026/12/23 |
 | Castbox | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Castbox.list) | 2026/12/11 |
@@ -538,11 +538,8 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | CICC Wealth | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CICC%20Wealth.list) | 2026/12/23 |
 | CIMB MY | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CIMB%20MY.list) | 2026/12/14 |
 | Cisco CN | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Cisco%20CN.list) | 2026/12/13 |
-| Citi HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Citi%20HK.list) | 2026/12/11 |
 | Citibank CN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Citibank%20CN.list) | 2026/12/11 |
-| Citibank US | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Citibank%20US.list) | 2026/12/11 |
 | CITIC Bank | 14 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CITIC%20Bank.list) | 2026/12/11 |
-| CITIC Bank International | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CITIC%20Bank%20International.list) | 2026/12/11 |
 | CITIC Securities Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CITIC%20Securities%20Intl.list) | 2026/12/20 |
 | Cityu Hk | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Cityu%20Hk.list) | 2026/12/13 |
 | Civitai | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Civitai.list) | 2026/12/11 |
@@ -558,7 +555,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Cloudns | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Cloudns.list) | 2026/12/13 |
 | Clubhouse | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Clubhouse.list) | 2026/12/11 |
 | CMB International | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CMB%20International.list) | 2026/12/20 |
-| CMB Wing Lung | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CMB%20Wing%20Lung.list) | 2026/12/11 |
 | CNA TW | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CNA%20TW.list) | 2026/12/11 |
 | cnb | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/cnb.list) | 2026/12/11 |
 | CNBC | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/CNBC.list) | 2026/12/11 |
@@ -636,7 +632,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Dazhihui | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Dazhihui.list) | 2026/12/23 |
 | Dazhong News | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Dazhong%20News.list) | 2026/12/23 |
 | DAZN | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/DAZN.list) | 2026/12/11 |
-| DBS HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/DBS%20HK.list) | 2026/12/11 |
 | DBS SG | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/DBS%20SG.list) | 2026/12/11 |
 | Dcard | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Dcard.list) | 2026/12/13 |
 | DD373 | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/DD373.list) | 2026/12/23 |
@@ -736,7 +731,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Ebuyer | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ebuyer.list) | 2026/12/13 |
 | Eduhk | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Eduhk.list) | 2026/12/13 |
 | Egghead | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Egghead.list) | 2026/12/15 |
-| EleBank HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/EleBank%20HK.list) | 2026/12/14 |
 | Elecfans | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Elecfans.list) | 2026/12/23 |
 | Electron | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Electron.list) | 2026/12/13 |
 | Eleme | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Eleme.list) | 2026/12/11 |
@@ -827,7 +821,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Fuanda Fund | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Fuanda%20Fund.list) | 2026/12/23 |
 | Funko | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Funko.list) | 2026/12/21 |
 | Funpay | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Funpay.list) | 2026/12/13 |
-| Fusion Bank HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Fusion%20Bank%20HK.list) | 2026/12/11 |
 | Futu | 20 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Futu.list) | 2026/12/13 |
 | Gaijin | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Gaijin.list) | 2026/12/11 |
 | Game Center | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Game%20Center.list) | 2026/12/21 |
@@ -870,7 +863,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | GoFundMe | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/GoFundMe.list) | 2026/12/15 |
 | GOG | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/GOG.list) | 2026/12/11 |
 | Golang | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Golang.list) | 2026/12/13 |
-| Goldman Sachs US | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Goldman%20Sachs%20US.list) | 2026/12/14 |
 | Goodreads | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Goodreads.list) | 2026/12/11 |
 | Google Account | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20Account.list) | 2026/12/19 |
 | Google AI | 150 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20AI.list) | 2026/12/28 |
@@ -879,7 +871,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Google Drive | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20Drive.list) | 2026/12/13 |
 | Google FCM | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20FCM.list) | 2026/12/13 |
 | Google Meet | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20Meet.list) | 2026/12/13 |
-| Google News | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20News.list) | 2026/12/11 |
+| Google News | 587 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20News.list) | 2026/12/29 |
 | Google Pay Wallet | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20Pay%20Wallet.list) | 2026/12/14 |
 | Google Play | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20Play.list) | 2026/12/13 |
 | Google Registry | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Google%20Registry.list) | 2026/12/20 |
@@ -915,7 +907,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | haier | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/haier.list) | 2026/12/11 |
 | hainanairlines | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/hainanairlines.list) | 2026/12/11 |
 | Hami Video | 19 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Hami%20Video.list) | 2026/12/11 |
-| Hang Seng HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Hang%20Seng%20HK.list) | 2026/12/11 |
 | hanyi | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/hanyi.list) | 2026/12/11 |
 | HaoFenShu | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/HaoFenShu.list) | 2026/12/23 |
 | Haoyisheng | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Haoyisheng.list) | 2026/12/23 |
@@ -959,7 +950,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | HSBC | 45 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/HSBC.list) | 2026/12/13 |
 | HSBC CN | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/HSBC%20CN.list) | 2026/12/11 |
 | HSBC GB | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/HSBC%20GB.list) | 2026/12/11 |
-| HSBC HK | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/HSBC%20HK.list) | 2026/12/11 |
 | HTX | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/HTX.list) | 2026/12/11 |
 | Huanqiu | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Huanqiu.list) | 2026/12/23 |
 | Huashang Fund | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Huashang%20Fund.list) | 2026/12/23 |
@@ -1070,7 +1060,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Job910 | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Job910.list) | 2026/12/23 |
 | JOOX | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/JOOX.list) | 2026/12/11 |
 | JoyBuy | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/JoyBuy.list) | 2026/12/25 |
-| JPMorgan Chase US | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/JPMorgan%20Chase%20US.list) | 2026/12/14 |
 | Jquery | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Jquery.list) | 2026/12/13 |
 | jsDelivr | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/jsDelivr.list) | 2026/12/13 |
 | jtexpress | 22 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/jtexpress.list) | 2026/12/11 |
@@ -1185,7 +1174,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Live800 | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Live800.list) | 2026/12/23 |
 | Livejournal | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Livejournal.list) | 2026/12/13 |
 | LivePerson | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/LivePerson.list) | 2026/12/11 |
-| Livi Bank HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Livi%20Bank%20HK.list) | 2026/12/11 |
 | Lixinger | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Lixinger.list) | 2026/12/23 |
 | lizhi | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/lizhi.list) | 2026/12/11 |
 | lkcoffee | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/lkcoffee.list) | 2026/12/23 |
@@ -1290,7 +1278,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Monzo GB | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Monzo%20GB.list) | 2026/12/13 |
 | moonvy | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/moonvy.list) | 2026/12/11 |
 | Motorola | 42 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Motorola.list) | 2026/12/15 |
-| Mox Bank HK | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Mox%20Bank%20HK.list) | 2026/12/11 |
 | MrBeast | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/MrBeast.list) | 2026/12/25 |
 | MrBeast Burger | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/MrBeast%20Burger.list) | 2026/12/25 |
 | MrBeast Jobs | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/MrBeast%20Jobs.list) | 2026/12/25 |
@@ -1442,7 +1429,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Plex | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Plex.list) | 2026/12/15 |
 | Plum | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Plum.list) | 2026/12/13 |
 | Pluto TV | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Pluto%20TV.list) | 2026/12/11 |
-| PNC US | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/PNC%20US.list) | 2026/12/14 |
 | Pocket Casts | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Pocket%20Casts.list) | 2026/12/11 |
 | Poe | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Poe.list) | 2026/12/11 |
 | Politico | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Politico.list) | 2026/12/11 |
@@ -1636,7 +1622,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | SNK | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SNK.list) | 2026/12/11 |
 | snodehome | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/snodehome.list) | 2026/12/11 |
 | Societe Generale FR | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Societe%20Generale%20FR.list) | 2026/12/14 |
-| SoFi US | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SoFi%20US.list) | 2026/12/13 |
 | Sofreight | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Sofreight.list) | 2026/12/23 |
 | SoftBank | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SoftBank.list) | 2026/12/15 |
 | SoftBank Finance | 20 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/SoftBank%20Finance.list) | 2026/12/20 |
@@ -1814,7 +1799,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | TronLink | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TronLink.list) | 2026/12/13 |
 | TronScan | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TronScan.list) | 2026/12/13 |
 | TrueNAS | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/TrueNAS.list) | 2026/12/15 |
-| Truist US | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Truist%20US.list) | 2026/12/11 |
 | Trust Bank SG | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Trust%20Bank%20SG.list) | 2026/12/11 |
 | Trust Wallet | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Trust%20Wallet.list) | 2026/12/11 |
 | trustasia | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/trustasia.list) | 2026/12/11 |
@@ -1835,7 +1819,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Twitch | 35 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Twitch.list) | 2026/12/20 |
 | Typekit | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Typekit.list) | 2026/12/13 |
 | U-NEXT | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/U-NEXT.list) | 2026/12/11 |
-| U.S. Bank US | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/U.S.%20Bank%20US.list) | 2026/12/11 |
 | Uber Eats | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Uber%20Eats.list) | 2026/12/15 |
 | Ubisoft | 31 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Ubisoft.list) | 2026/12/11 |
 | UBS CH | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/UBS%20CH.list) | 2026/12/11 |
@@ -1865,7 +1848,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | V8 | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/V8.list) | 2026/12/13 |
 | vancl | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/vancl.list) | 2026/12/11 |
 | vaptcha | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/vaptcha.list) | 2026/12/11 |
-| Varo Bank | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Varo%20Bank.list) | 2026/12/13 |
 | Venmo | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Venmo.list) | 2026/12/11 |
 | Vercel v0 | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Vercel%20v0.list) | 2026/12/20 |
 | Verifone | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Verifone.list) | 2026/12/11 |
@@ -1923,8 +1905,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Weihai Bank | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Weihai%20Bank.list) | 2026/12/23 |
 | weiphone | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/weiphone.list) | 2026/12/11 |
 | WeiyangX | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/WeiyangX.list) | 2026/12/23 |
-| WeLab Bank HK | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/WeLab%20Bank%20HK.list) | 2026/12/11 |
-| Wells Fargo US | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Wells%20Fargo%20US.list) | 2026/12/11 |
 | Wenjuan | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Wenjuan.list) | 2026/12/23 |
 | wenshushu | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/wenshushu.list) | 2026/12/11 |
 | Wenzhou News | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Wenzhou%20News.list) | 2026/12/23 |
@@ -2030,7 +2010,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | yy | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/yy.list) | 2026/12/11 |
 | Z Library | 48 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Z%20Library.list) | 2026/12/13 |
 | Z.ai | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Z.ai.list) | 2026/12/14 |
-| ZA Bank HK | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ZA%20Bank%20HK.list) | 2026/12/11 |
 | ZAKER | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/ZAKER.list) | 2026/12/23 |
 | Zalando | 28 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zalando.list) | 2026/12/21 |
 | Zaobao | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Zaobao.list) | 2026/12/11 |

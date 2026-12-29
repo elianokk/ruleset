@@ -84,12 +84,12 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [AI Intl](../sing-box/AI%20Intl.json) | 433 | 2 | 1 | 3 | 3 |
 | [Games Intl](../sing-box/Games%20Intl.json) | 946 | 0 | 0 | 0 | 0 |
-| [News-Intl](../sing-box/News-Intl.json) | 1,297 | 0 | 0 | 0 | 0 |
+| [News-Intl](../sing-box/News-Intl.json) | 1,488 | 0 | 0 | 0 | 0 |
 | [Media Intl](../sing-box/Media%20Intl.json) | 1,014 | 0 | 0 | 0 | 0 |
 | [Social Intl](../sing-box/Social%20Intl.json) | 854 | 11 | 5 | 16 | 13 |
 | [Payments Intl](../sing-box/Payments%20Intl.json) | 704 | 191 | 0 | 191 | 159 |
 | [Crypto](../sing-box/Crypto.json) | 316 | 0 | 0 | 0 | 0 |
-| [Banks](../sing-box/Banks.json) | 707 | 0 | 0 | 0 | 0 |
+| [Banks](../sing-box/Banks.json) | 851 | 0 | 0 | 0 | 0 |
 
 ## 业务用途（4/26 含 IP）
 
@@ -158,7 +158,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [DoH](../sing-box/DoH.json) | 118 | 9 | 6 | 15 | 15 |
 | [DoT](../sing-box/DoT.json) | 6 | 9 | 6 | 15 | 15 |
 
-## 其他含 IP 的服务细则（15/15 含 IP）
+## 其他含 IP 的服务细则（17/17 含 IP）
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -166,10 +166,12 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Adyen](../sing-box/Adyen.json) | 8 | 11 | 0 | 11 | 11 |
 | [Anthropic](../sing-box/Anthropic.json) | 24 | 2 | 1 | 3 | 3 |
 | [Apple CN](../sing-box/Apple%20CN.json) | 128 | 6 | 0 | 6 | 6 |
+| [Apple News](../sing-box/Apple%20News.json) | 4 | 1 | 3 | 4 | 4 |
 | [Apple Pay](../sing-box/Apple%20Pay.json) | 24 | 24 | 0 | 24 | 24 |
 | [Apple Pay Intl](../sing-box/Apple%20Pay%20Intl.json) | 23 | 18 | 0 | 18 | 18 |
 | [GitHub](../sing-box/GitHub.json) | 60 | 104 | 1 | 105 | 74 |
 | [Google Meet](../sing-box/Google%20Meet.json) | 3 | 3 | 3 | 6 | 6 |
+| [Google News](../sing-box/Google%20News.json) | 190 | 299 | 98 | 397 | 397 |
 | [KakaoTalk](../sing-box/KakaoTalk.json) | 2 | 2 | 0 | 2 | 2 |
 | [Microsoft Teams](../sing-box/Microsoft%20Teams.json) | 2 | 2 | 7 | 9 | 9 |
 | [Stripe](../sing-box/Stripe.json) | 8 | 162 | 0 | 162 | 130 |

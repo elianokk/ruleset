@@ -12,14 +12,18 @@
 | :---: | :---: | :---: | :---: | :---: |
 | AI Intl | 436 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl-IP.mrs) | 2026/12/28 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Games%20Intl.mrs) | 2026/12/23 |
-| News-Intl | 1,297 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/News-Intl.mrs) | 2026/12/14 |
+| News-Intl | 1,488 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/News-Intl.mrs) | 2026/12/29 |
 | Media Intl | 1,014 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Media%20Intl.mrs) | 2026/12/28 |
 | Social Intl | 870 | 国际社交、即时通信与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Social%20Intl-IP.mrs) | 2026/12/29 |
 | Payments Intl | 895 | 国际支付、收单、电子钱包与汇款服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Payments%20Intl-IP.mrs) | 2026/12/25 |
 | Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Crypto.mrs) | 2026/12/25 |
-| Banks | 707 | 各国和地区的知名银行服务，排除中国大陆 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Banks.mrs) | 2026/12/20 |
+| Banks | 851 | 各国和地区的知名银行服务，排除中国大陆 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Banks.mrs) | 2026/12/29 |
 
 AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 重叠时，排在前面的规则生效。
+
+原单家银行订阅已合并。香港改用 **Banks HK**，澳门改用 **Banks MO**，美国改用 **Banks US**。单独选线路时，把地区规则放在 Banks、银行品牌和 China 等直连规则之前。**Banks** 总表包含以上三个地区和其他地区的银行。
+
+**Apple News** 和 **Google News** 含阅读入口、发布后台和厂商共享 IP。Apple News 也匹配 News Publisher 所用的 `www.icloud.com`，其他 iCloud 网页也可能命中。Google News 包含来源标记 `news.url.google.com`，规则只匹配目标主机，无法读取请求来源。共享 IP 也可能匹配 Apple Pay、推送、Google Meet 或 DNS。建议把专用规则放在前面。仅需新闻域名可用 **News-Intl**，其中不含上述共享 IP 和 iCloud 网页入口。
 
 ## 🏷️ 品牌订阅
 
@@ -281,7 +285,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Aliyun | 112 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Aliyun.mrs) | 2026/12/23 |
 | aliyun-drive | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/aliyun-drive.mrs) | 2026/12/15 |
 | Allegro | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Allegro.mrs) | 2026/12/21 |
-| Ally Bank US | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ally%20Bank%20US.mrs) | 2026/12/14 |
 | Alma | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Alma.mrs) | 2026/12/13 |
 | amap | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/amap.mrs) | 2026/12/11 |
 | Amazon CN | 51 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Amazon%20CN.mrs) | 2026/12/13 |
@@ -300,7 +303,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Anker Intl | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Anker%20Intl.mrs) | 2026/12/15 |
 | Ankr | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ankr.mrs) | 2026/12/11 |
 | Ant Afu | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ant%20Afu.mrs) | 2026/12/11 |
-| Ant Bank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ant%20Bank%20HK.mrs) | 2026/12/14 |
 | Anthropic | 27 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Anthropic.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Anthropic-IP.mrs) | 2026/12/13 |
 | Antiy | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Antiy.mrs) | 2026/12/23 |
 | ANZ AU | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ANZ%20AU.mrs) | 2026/12/11 |
@@ -324,7 +326,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Apple Intelligence | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Intelligence.mrs) | 2026/12/11 |
 | Apple Maps | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Maps.mrs) | 2026/12/13 |
 | Apple Music | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Music.mrs) | 2026/12/11 |
-| Apple News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20News.mrs) | 2026/12/11 |
+| Apple News | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20News.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20News-IP.mrs) | 2026/12/29 |
 | Apple Pay | 48 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Pay.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Pay-IP.mrs) | 2026/12/13 |
 | Apple Pay Intl | 41 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Pay%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Pay%20Intl-IP.mrs) | 2026/12/14 |
 | Apple Podcasts | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple%20Podcasts.mrs) | 2026/12/11 |
@@ -373,11 +375,12 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Bandcamp | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bandcamp.mrs) | 2026/12/11 |
 | Bangkok Bank TH | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bangkok%20Bank%20TH.mrs) | 2026/12/14 |
 | Bangumi | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bangumi.mrs) | 2026/12/11 |
-| Bank of America US | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bank%20of%20America%20US.mrs) | 2026/12/14 |
 | Bank of China | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bank%20of%20China.mrs) | 2026/12/11 |
 | Bank of Communications | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bank%20of%20Communications.mrs) | 2026/12/23 |
-| Bank of East Asia HK | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bank%20of%20East%20Asia%20HK.mrs) | 2026/12/14 |
 | Bank of Taiwan TW | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bank%20of%20Taiwan%20TW.mrs) | 2026/12/14 |
+| Banks HK | 87 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Banks%20HK.mrs) | 2026/12/29 |
+| Banks MO | 27 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Banks%20MO.mrs) | 2026/12/29 |
+| Banks US | 91 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Banks%20US.mrs) | 2026/12/29 |
 | Barclays GB | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Barclays%20GB.mrs) | 2026/12/11 |
 | Barrons | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Barrons.mrs) | 2026/12/11 |
 | Base Network | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Base%20Network.mrs) | 2026/12/11 |
@@ -430,9 +433,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | BMO CA | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BMO%20CA.mrs) | 2026/12/14 |
 | BMW CN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BMW%20CN.mrs) | 2026/12/15 |
 | BNP Paribas FR | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BNP%20Paribas%20FR.mrs) | 2026/12/14 |
-| BNU MO | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BNU%20MO.mrs) | 2026/12/11 |
 | BOB BNS Fund | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BOB%20BNS%20Fund.mrs) | 2026/12/23 |
-| BOCHK HK | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BOCHK%20HK.mrs) | 2026/12/11 |
 | Bohemia Interactive | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bohemia%20Interactive.mrs) | 2026/12/11 |
 | BokeCC | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/BokeCC.mrs) | 2026/12/23 |
 | Bolt | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bolt.mrs) | 2026/12/20 |
@@ -469,7 +470,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Canon CN | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Canon%20CN.mrs) | 2026/12/11 |
 | Canonical | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Canonical.mrs) | 2026/12/13 |
 | Capcom | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Capcom.mrs) | 2026/12/11 |
-| Capital One US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Capital%20One%20US.mrs) | 2026/12/11 |
 | capitalonline | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/capitalonline.mrs) | 2026/12/11 |
 | cas | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/cas.mrs) | 2026/12/23 |
 | Castbox | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Castbox.mrs) | 2026/12/11 |
@@ -538,11 +538,8 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | CICC Wealth | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CICC%20Wealth.mrs) | 2026/12/23 |
 | CIMB MY | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CIMB%20MY.mrs) | 2026/12/14 |
 | Cisco CN | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cisco%20CN.mrs) | 2026/12/13 |
-| Citi HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Citi%20HK.mrs) | 2026/12/11 |
 | Citibank CN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Citibank%20CN.mrs) | 2026/12/11 |
-| Citibank US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Citibank%20US.mrs) | 2026/12/11 |
 | CITIC Bank | 14 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CITIC%20Bank.mrs) | 2026/12/11 |
-| CITIC Bank International | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CITIC%20Bank%20International.mrs) | 2026/12/11 |
 | CITIC Securities Intl | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CITIC%20Securities%20Intl.mrs) | 2026/12/20 |
 | Cityu Hk | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cityu%20Hk.mrs) | 2026/12/13 |
 | Civitai | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Civitai.mrs) | 2026/12/11 |
@@ -558,7 +555,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Cloudns | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Cloudns.mrs) | 2026/12/13 |
 | Clubhouse | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Clubhouse.mrs) | 2026/12/11 |
 | CMB International | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CMB%20International.mrs) | 2026/12/20 |
-| CMB Wing Lung | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CMB%20Wing%20Lung.mrs) | 2026/12/11 |
 | CNA TW | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CNA%20TW.mrs) | 2026/12/11 |
 | cnb | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/cnb.mrs) | 2026/12/11 |
 | CNBC | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/CNBC.mrs) | 2026/12/11 |
@@ -636,7 +632,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Dazhihui | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Dazhihui.mrs) | 2026/12/23 |
 | Dazhong News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Dazhong%20News.mrs) | 2026/12/23 |
 | DAZN | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DAZN.mrs) | 2026/12/11 |
-| DBS HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DBS%20HK.mrs) | 2026/12/11 |
 | DBS SG | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DBS%20SG.mrs) | 2026/12/11 |
 | Dcard | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Dcard.mrs) | 2026/12/13 |
 | DD373 | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/DD373.mrs) | 2026/12/23 |
@@ -736,7 +731,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Ebuyer | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ebuyer.mrs) | 2026/12/13 |
 | Eduhk | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Eduhk.mrs) | 2026/12/13 |
 | Egghead | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Egghead.mrs) | 2026/12/15 |
-| EleBank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/EleBank%20HK.mrs) | 2026/12/14 |
 | Elecfans | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Elecfans.mrs) | 2026/12/23 |
 | Electron | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Electron.mrs) | 2026/12/13 |
 | Eleme | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Eleme.mrs) | 2026/12/11 |
@@ -827,7 +821,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Fuanda Fund | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Fuanda%20Fund.mrs) | 2026/12/23 |
 | Funko | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Funko.mrs) | 2026/12/21 |
 | Funpay | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Funpay.mrs) | 2026/12/13 |
-| Fusion Bank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Fusion%20Bank%20HK.mrs) | 2026/12/11 |
 | Futu | 20 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Futu.mrs) | 2026/12/13 |
 | Gaijin | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Gaijin.mrs) | 2026/12/11 |
 | Game Center | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Game%20Center.mrs) | 2026/12/21 |
@@ -870,7 +863,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | GoFundMe | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/GoFundMe.mrs) | 2026/12/15 |
 | GOG | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/GOG.mrs) | 2026/12/11 |
 | Golang | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Golang.mrs) | 2026/12/13 |
-| Goldman Sachs US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Goldman%20Sachs%20US.mrs) | 2026/12/14 |
 | Goodreads | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Goodreads.mrs) | 2026/12/11 |
 | Google Account | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Account.mrs) | 2026/12/19 |
 | Google AI | 150 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20AI.mrs) | 2026/12/28 |
@@ -879,7 +871,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Google Drive | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Drive.mrs) | 2026/12/13 |
 | Google FCM | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20FCM.mrs) | 2026/12/13 |
 | Google Meet | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Meet.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Meet-IP.mrs) | 2026/12/13 |
-| Google News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20News.mrs) | 2026/12/11 |
+| Google News | 587 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20News.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20News-IP.mrs) | 2026/12/29 |
 | Google Pay Wallet | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Pay%20Wallet.mrs) | 2026/12/14 |
 | Google Play | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Play.mrs) | 2026/12/13 |
 | Google Registry | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Registry.mrs) | 2026/12/20 |
@@ -915,7 +907,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | haier | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/haier.mrs) | 2026/12/11 |
 | hainanairlines | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/hainanairlines.mrs) | 2026/12/11 |
 | Hami Video | 19 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Hami%20Video.mrs) | 2026/12/11 |
-| Hang Seng HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Hang%20Seng%20HK.mrs) | 2026/12/11 |
 | hanyi | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/hanyi.mrs) | 2026/12/11 |
 | HaoFenShu | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/HaoFenShu.mrs) | 2026/12/23 |
 | Haoyisheng | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Haoyisheng.mrs) | 2026/12/23 |
@@ -959,7 +950,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | HSBC | 45 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/HSBC.mrs) | 2026/12/13 |
 | HSBC CN | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/HSBC%20CN.mrs) | 2026/12/11 |
 | HSBC GB | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/HSBC%20GB.mrs) | 2026/12/11 |
-| HSBC HK | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/HSBC%20HK.mrs) | 2026/12/11 |
 | HTX | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/HTX.mrs) | 2026/12/11 |
 | Huanqiu | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Huanqiu.mrs) | 2026/12/23 |
 | Huashang Fund | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Huashang%20Fund.mrs) | 2026/12/23 |
@@ -1070,7 +1060,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Job910 | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Job910.mrs) | 2026/12/23 |
 | JOOX | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/JOOX.mrs) | 2026/12/11 |
 | JoyBuy | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/JoyBuy.mrs) | 2026/12/25 |
-| JPMorgan Chase US | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/JPMorgan%20Chase%20US.mrs) | 2026/12/14 |
 | Jquery | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Jquery.mrs) | 2026/12/13 |
 | jsDelivr | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/jsDelivr.mrs) | 2026/12/13 |
 | jtexpress | 22 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/jtexpress.mrs) | 2026/12/11 |
@@ -1185,7 +1174,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Live800 | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Live800.mrs) | 2026/12/23 |
 | Livejournal | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Livejournal.mrs) | 2026/12/13 |
 | LivePerson | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LivePerson.mrs) | 2026/12/11 |
-| Livi Bank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Livi%20Bank%20HK.mrs) | 2026/12/11 |
 | Lixinger | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Lixinger.mrs) | 2026/12/23 |
 | lizhi | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/lizhi.mrs) | 2026/12/11 |
 | lkcoffee | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/lkcoffee.mrs) | 2026/12/23 |
@@ -1290,7 +1278,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Monzo GB | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Monzo%20GB.mrs) | 2026/12/13 |
 | moonvy | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/moonvy.mrs) | 2026/12/11 |
 | Motorola | 42 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Motorola.mrs) | 2026/12/15 |
-| Mox Bank HK | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Mox%20Bank%20HK.mrs) | 2026/12/11 |
 | MrBeast | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/MrBeast.mrs) | 2026/12/25 |
 | MrBeast Burger | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/MrBeast%20Burger.mrs) | 2026/12/25 |
 | MrBeast Jobs | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/MrBeast%20Jobs.mrs) | 2026/12/25 |
@@ -1442,7 +1429,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Plex | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Plex.mrs) | 2026/12/15 |
 | Plum | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Plum.mrs) | 2026/12/13 |
 | Pluto TV | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Pluto%20TV.mrs) | 2026/12/11 |
-| PNC US | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/PNC%20US.mrs) | 2026/12/14 |
 | Pocket Casts | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Pocket%20Casts.mrs) | 2026/12/11 |
 | Poe | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Poe.mrs) | 2026/12/11 |
 | Politico | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Politico.mrs) | 2026/12/11 |
@@ -1636,7 +1622,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | SNK | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SNK.mrs) | 2026/12/11 |
 | snodehome | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/snodehome.mrs) | 2026/12/11 |
 | Societe Generale FR | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Societe%20Generale%20FR.mrs) | 2026/12/14 |
-| SoFi US | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SoFi%20US.mrs) | 2026/12/13 |
 | Sofreight | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Sofreight.mrs) | 2026/12/23 |
 | SoftBank | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SoftBank.mrs) | 2026/12/15 |
 | SoftBank Finance | 20 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/SoftBank%20Finance.mrs) | 2026/12/20 |
@@ -1814,7 +1799,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | TronLink | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TronLink.mrs) | 2026/12/13 |
 | TronScan | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TronScan.mrs) | 2026/12/13 |
 | TrueNAS | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/TrueNAS.mrs) | 2026/12/15 |
-| Truist US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Truist%20US.mrs) | 2026/12/11 |
 | Trust Bank SG | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Trust%20Bank%20SG.mrs) | 2026/12/11 |
 | Trust Wallet | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Trust%20Wallet.mrs) | 2026/12/11 |
 | trustasia | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/trustasia.mrs) | 2026/12/11 |
@@ -1835,7 +1819,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Twitch | 35 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Twitch.mrs) | 2026/12/20 |
 | Typekit | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Typekit.mrs) | 2026/12/13 |
 | U-NEXT | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/U-NEXT.mrs) | 2026/12/11 |
-| U.S. Bank US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/U.S.%20Bank%20US.mrs) | 2026/12/11 |
 | Uber Eats | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Uber%20Eats.mrs) | 2026/12/15 |
 | Ubisoft | 31 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ubisoft.mrs) | 2026/12/11 |
 | UBS CH | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/UBS%20CH.mrs) | 2026/12/11 |
@@ -1865,7 +1848,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | V8 | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/V8.mrs) | 2026/12/13 |
 | vancl | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/vancl.mrs) | 2026/12/11 |
 | vaptcha | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/vaptcha.mrs) | 2026/12/11 |
-| Varo Bank | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Varo%20Bank.mrs) | 2026/12/13 |
 | Venmo | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Venmo.mrs) | 2026/12/11 |
 | Vercel v0 | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Vercel%20v0.mrs) | 2026/12/20 |
 | Verifone | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Verifone.mrs) | 2026/12/11 |
@@ -1923,8 +1905,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Weihai Bank | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Weihai%20Bank.mrs) | 2026/12/23 |
 | weiphone | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/weiphone.mrs) | 2026/12/11 |
 | WeiyangX | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WeiyangX.mrs) | 2026/12/23 |
-| WeLab Bank HK | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WeLab%20Bank%20HK.mrs) | 2026/12/11 |
-| Wells Fargo US | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Wells%20Fargo%20US.mrs) | 2026/12/11 |
 | Wenjuan | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Wenjuan.mrs) | 2026/12/23 |
 | wenshushu | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/wenshushu.mrs) | 2026/12/11 |
 | Wenzhou News | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Wenzhou%20News.mrs) | 2026/12/23 |
@@ -2030,7 +2010,6 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | yy | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/yy.mrs) | 2026/12/11 |
 | Z Library | 48 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Z%20Library.mrs) | 2026/12/13 |
 | Z.ai | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Z.ai.mrs) | 2026/12/14 |
-| ZA Bank HK | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ZA%20Bank%20HK.mrs) | 2026/12/11 |
 | ZAKER | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/ZAKER.mrs) | 2026/12/23 |
 | Zalando | 28 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zalando.mrs) | 2026/12/21 |
 | Zaobao | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Zaobao.mrs) | 2026/12/11 |

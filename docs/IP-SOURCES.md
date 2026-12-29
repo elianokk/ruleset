@@ -45,10 +45,10 @@
 
 | 来源 | 采用的范围 | 汇总去向 |
 | --- | --- | --- |
-| [Apple 企业网络](https://support.apple.com/en-us/101555) | Apple 品牌地址，包括 `17.0.0.0/8` 和三段 IPv6，范围扩大须复核 | Apple |
+| [Apple 企业网络](https://support.apple.com/en-us/101555) | Apple 品牌地址，包括 `17.0.0.0/8` 和三段 IPv6，范围扩大须复核 | Apple、Apple News |
 | [APNs](https://support.apple.com/en-us/102266) | 与仓库推送清单逐条核对 | APNs、Apple |
 | [Apple Pay](https://developer.apple.com/documentation/applepayontheweb/setting-up-your-server) | 网站服务器访问的生产支付网关，不含测试与商户验证出口 | Apple Pay 和 Apple 收录全球及中国区网关。Payments Intl 只收录全球网关，中国区网关另归 Apple CN 和 Foreign Direct |
-| [Google 默认服务地址](https://support.google.com/a/answer/10026322?hl=en) | 同一版本的 [Google 地址](https://www.gstatic.com/ipranges/goog.json) 扣除 [Cloud 租户地址](https://www.gstatic.com/ipranges/cloud.json) | Google |
+| [Google 默认服务地址](https://support.google.com/a/answer/10026322?hl=en) | 同一版本的 [Google 地址](https://www.gstatic.com/ipranges/goog.json) 扣除 [Cloud 租户地址](https://www.gstatic.com/ipranges/cloud.json) | Google、Google News |
 | [Google Meet](https://support.google.com/a/answer/1279090?hl=en) | Workspace 和个人用户的媒体服务 | Google Meet、Google、Communication |
 | [AWS](https://ip-ranges.amazonaws.com/ip-ranges.json) | 只用 `CHIME_MEETINGS` 服务，排除 EC2 等租户地址 | AWS、Amazon |
 | [GitHub](https://api.github.com/meta) | web、api、git、packages，剔除和 Pages 及共享入口重叠的范围 | GitHub、Microsoft、Developer |
@@ -114,3 +114,9 @@
 手动和定时构建都要通过上述检查才能发布。
 
 这些检查能发现文件损坏、意外清空和输入输出不一致。判断大陆网络能否直连，仍需在当地网络实测。
+
+## 新闻订阅的共享地址
+
+Apple News 使用苹果企业网络清单，Google News 使用 Google 默认服务地址并排除 Google Cloud 租户网段。两份清单每天与品牌规则使用同一批快照。厂商没有把这些地址限定给新闻服务，登录、支付、推送、会议、DNS 等流量也可能命中。请将需要单独选路的服务放在新闻订阅之前。
+
+Mihomo 和 Stash 分别提供域名和 IP 文件。其余客户端的新闻订阅同时包含域名与 IP。News-Intl 和 GeoSite 不包含这两份共享网段。

@@ -15,19 +15,22 @@
 | [zfdang/clash-ruleset-ai-providers](https://github.com/zfdang/clash-ruleset-ai-providers) | AI 平台域名差异与 IP 候选发现 | 收录已确认属于 OpenAI、Anthropic、Antigravity 的专属域名，IP 另列为候选 |
 | [dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) | 独立 DNS 策略 | 通用、Apple、Google 加速及异常应答过滤 |
 | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) | Country.mmdb、GeoIP.dat、China CIDR | Country-without-asn.mmdb、增强版 geoip.dat 和 text/cn.txt 取自同一提交 |
+| [香港金融管理局](https://www.hkma.gov.hk/eng/smart-consumers/account-opening/contact-details-of-banks/) / [澳门银行公会](https://www.abm.org.mo/home) | 港澳银行 | 结合银行官网核对地区与网银入口，共用全球网站的路径不单独分流 |
+| [美国 FDIC](https://banks.data.fdic.gov/bankfind-suite/bankfind) | 美国银行 | 按机构证书和银行官网核对美国专用主机，保留原有订阅的匹配范围 |
+| [Apple News API](https://developer.apple.com/documentation/applenews/getting-ready-to-publish-and-manage-your-articles) / [Google 新闻来源](https://support.google.com/news/publisher-center/answer/9603442?hl=en) | 新闻服务 | 核对阅读、发布和来源标记。共享 IP 取自[厂商地址清单](IP-SOURCES.md) |
 | [DB-IP Lite ASN](https://db-ip.com/db/download/ip-to-asn-lite) | ASN.mmdb | 官方月度 ASN Lite 文件，保留原文件与校验摘要 |
 | [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo) / [SagerNet/sing-box](https://github.com/SagerNet/sing-box) | 二进制格式编译器 | MRS / SRS，参与格式转换 |
 
 ## V2Fly 的文件标签与属性
 
-当前固定提交 [`3a53715eba60`](https://github.com/v2fly/domain-list-community/tree/3a53715eba601416e75ec5b656bf8ca2f7d08dcb/data) 解析出 1,567 个文件或关联标签、123 个 category-* 分类，以及 41,710 条原始记录。构建工具把已接入的分类展开为平台细则和汇总。
+当前固定提交 [`1562aa1665db`](https://github.com/v2fly/domain-list-community/tree/1562aa1665db6f69a959bbe9b737bc3999f4fea0/data) 解析出 1,569 个文件或关联标签、123 个 category-* 分类，以及 41,734 条原始记录。构建工具把已接入的分类展开为平台细则和汇总。
 
 | 标记 | 含义与本仓库用法 | 原始记录数 |
 | :---: | :---: | :---: |
 | `@ads` | 广告属性，生成 Ads | 846 |
 | `@telemetry` | 遥测属性，独立生成 Telemetry，同时纳入 Privacy | 246 |
-| `@cn` | 条目的大陆区域属性，配合业务边界分类 | 1240 |
-| `@!cn` | 标记海外区域的属性 | 406 |
+| `@cn` | 条目的大陆区域属性，配合业务边界分类 | 1243 |
+| `@!cn` | 标记海外区域的属性 | 408 |
 | `@-!cn` | 展开 `include` 时排除带 `!cn` 属性的记录 | — |
 
 `category-*` 文件列出分类成员，服务文件提供平台规则，`@...` 标记单条记录的属性。已命名的服务生成独立细则，未命名的域名保留在汇总中。无法归类的记录会注明处理状态。

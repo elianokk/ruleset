@@ -1,0 +1,32 @@
+# Author: elianokk
+# Repository: https://github.com/elianokk/ruleset
+# Updated: 2026/12/29
+# Rule Count: 27
+
+DOMAIN,bnu.com.mo
+DOMAIN,cbs.bocmacau.com
+DOMAIN,ebank.mcb.com.mo
+DOMAIN,ecbs.wlbank.com.mo
+DOMAIN,ent.lusobank.com.mo
+DOMAIN,its.bocmacau.com
+DOMAIN,macaubranch.icbc.com.cn
+DOMAIN,mo.hkbea-cyberbanking.com
+DOMAIN,offers.bocmacau.com
+DOMAIN,per.lusobank.com.mo
+DOMAIN,wlbank.com.mo
+DOMAIN,www.antbank.mo
+DOMAIN,www.bankcomm.com.mo
+DOMAIN,www.bcm.com.mo
+DOMAIN,www.bnu.com.mo
+DOMAIN,www.chbank.com.mo
+DOMAIN,www.delta-asia.com.mo
+DOMAIN,www.hkbea.com.mo
+DOMAIN,www.lusobank.com.mo
+DOMAIN,www.mcb.com.mo
+DOMAIN,www.mdb.com.mo
+DOMAIN,www.mo.abchina.com
+DOMAIN,www.ocbc.com.mo
+DOMAIN,www.taifungbank.com
+DOMAIN,www.wlbank.com.mo
+DOMAIN-SUFFIX,hsbc.com.mo
+DOMAIN-SUFFIX,icbc.com.mo

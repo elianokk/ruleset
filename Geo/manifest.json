@@ -221,28 +221,28 @@
     "GeoSite.dat": {
       "source": "repository rules with native attributes and selected Loyalsoldier groups",
       "source_url": "https://github.com/elianokk/ruleset",
-      "version": "b9456e04ad2d2348",
+      "version": "f5279a831e674b82",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
         "tag": "202612290344",
         "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612290344/geosite.dat",
         "sha256": "ec84273c9e8512618f0d0afd3b582034b35748b64d903990ba48eb7e9af694dd"
       },
-      "v2fly_commit": "3a53715eba601416e75ec5b656bf8ca2f7d08dcb",
+      "v2fly_commit": "1562aa1665db6f69a959bbe9b737bc3999f4fea0",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
-      "sha256": "b9456e04ad2d234838ae40f881f16f7665abf071232c40a004fd5d987e4eb13e",
-      "size": 4564258,
+      "sha256": "f5279a831e674b82726420ea35377c11d8bd7afe6c6faafcf5c723590e09dddd",
+      "size": 4579357,
       "validation": {
-        "service_and_category_groups": 2005,
-        "client_groups": 2000,
-        "domain_records": 234247,
+        "service_and_category_groups": 1980,
+        "client_groups": 1975,
+        "domain_records": 234923,
         "native_attributes": {
           "!cn": 188,
           "ads": 3808,
-          "cn": 1314,
+          "cn": 1315,
           "telemetry": 1275
         },
-        "tagged_children_restored": 2265,
+        "tagged_children_restored": 2266,
         "aliases": {
           "CN": "CHINA",
           "CATEGORY-ADS-ALL": "ADS",
@@ -253,13 +253,13 @@
           "GEOLOCATION-!CN": 27201
         }
       },
-      "github_run_id": "52444367357",
+      "github_run_id": "52466041922",
       "github_run_attempt": "1",
-      "build_inventory_sha256": "63aa83e0e0c93f29817e923331a377d566f5e4f13676eb20bdd5565c0a1f5492",
-      "client_artifacts_sha256": "30725964a89b606d8a4d4585cf5674044ec1bae2d0096cec39e4002d3bddcb17"
+      "build_inventory_sha256": "2cf8a85699199f960a4f25c88bb1e012249d16a8963e161ac2b886f62dee0d44",
+      "client_artifacts_sha256": "b9391acc4812d5a386fcd7517340a4d353ae66389df6c6a2df5d15bfd96d8209"
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
-  "run_id": "52444367357",
+  "run_id": "52466041922",
   "run_attempt": "1"
 }

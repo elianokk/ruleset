@@ -1,7 +1,18 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 1
+# Updated: 2026/12/29
+# Rule Count: 8
+
+domain_set:
+  - news-api.apple.com
+  - news.apple.com
+  - www.icloud.com
 
 domain_suffix_set:
   - apple.news
+
+ip_cidr_set:
+  - 17.0.0.0/8
+  - 2403:300::/32
+  - 2620:149::/32
+  - 2a01:b740::/32

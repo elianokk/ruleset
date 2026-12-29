@@ -2,8 +2,19 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "news-api.apple.com",
+        "news.apple.com",
+        "www.icloud.com"
+      ],
       "domain_suffix": [
         "apple.news"
+      ],
+      "ip_cidr": [
+        "17.0.0.0/8",
+        "2403:300::/32",
+        "2620:149::/32",
+        "2a01:b740::/32"
       ]
     }
   ]

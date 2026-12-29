@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "bnu.com.mo",
+        "cbs.bocmacau.com",
+        "ebank.mcb.com.mo",
+        "ecbs.wlbank.com.mo",
+        "ent.lusobank.com.mo",
+        "its.bocmacau.com",
+        "macaubranch.icbc.com.cn",
+        "mo.hkbea-cyberbanking.com",
+        "offers.bocmacau.com",
+        "per.lusobank.com.mo",
+        "wlbank.com.mo",
+        "www.antbank.mo",
+        "www.bankcomm.com.mo",
+        "www.bcm.com.mo",
+        "www.bnu.com.mo",
+        "www.chbank.com.mo",
+        "www.delta-asia.com.mo",
+        "www.hkbea.com.mo",
+        "www.lusobank.com.mo",
+        "www.mcb.com.mo",
+        "www.mdb.com.mo",
+        "www.mo.abchina.com",
+        "www.ocbc.com.mo",
+        "www.taifungbank.com",
+        "www.wlbank.com.mo"
+      ],
+      "domain_suffix": [
+        "hsbc.com.mo",
+        "icbc.com.mo"
+      ]
+    }
+  ]
+}

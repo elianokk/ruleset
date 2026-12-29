@@ -1,6 +1,13 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 1
+# Updated: 2026/12/29
+# Rule Count: 8
 
+DOMAIN,news-api.apple.com
+DOMAIN,news.apple.com
+DOMAIN,www.icloud.com
 DOMAIN-SUFFIX,apple.news
+IP-CIDR,17.0.0.0/8,no-resolve
+IP-CIDR6,2403:300::/32,no-resolve
+IP-CIDR6,2620:149::/32,no-resolve
+IP-CIDR6,2a01:b740::/32,no-resolve
