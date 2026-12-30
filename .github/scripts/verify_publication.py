@@ -117,6 +117,12 @@ def verify_egern(path, data, reference):
             f'{path}: expected a map of rule lists')
     header = re.findall(rb'^# Rule Count: (\d+)\r?$', data, re.MULTILINE)
     require(len(header) == 1 and int(header[0]) == sum(map(len, rules.values())), f'{path}: wrong Rule Count')
+    for key, field in (('domain_set', 'domain'), ('domain_suffix_set', 'domain_suffix')):
+        values = rules.get(key, [])
+        expected = [v for group in reference['rules'] for v in group.get(field, [])]
+        require(all(isinstance(v, str) and v for v in values + expected), f'{path}: invalid {key}')
+        require(len(set(values)) == len(values), f'{path}: duplicate {key}')
+        require(Counter(values) == Counter(expected), f'{path}: {key} differs from sing-box')
     actual = []
     for key, version in (('ip_cidr_set', 4), ('ip_cidr6_set', 6)):
         for value in rules.get(key, []):
@@ -124,6 +130,7 @@ def verify_egern(path, data, reference):
                     f'{path}: wrong IP family in {key} for {value}')
             actual.append(value)
     expected = [v for group in reference['rules'] for v in group.get('ip_cidr', [])]
+    require(len(set(actual)) == len(actual), f'{path}: duplicate CIDRs')
     require(Counter(actual) == Counter(expected), f'{path}: CIDRs differ from sing-box')
     return len(rules.get('ip_cidr_set', [])), len(rules.get('ip_cidr6_set', []))
 
@@ -157,14 +164,25 @@ def verify_publication(root, tracked, *, now, daily=False, allow_local=False):
     require({Path(n).stem for n in subscriptions} ==
             {Path(n).stem for n in artifacts if n.startswith('sing-box/') and n.endswith('.json')},
             'Different Egern and sing-box subscription names')
+    # IP sets for Mihomo and Stash have a separate -IP stem. All clients
+    # must expose the same logical subscriptions, even if file counts agree.
+    expected_names = {Path(n).stem for n in subscriptions}
+    separate_ip = set()
     v4 = v6 = with_v6 = 0
     for name in subscriptions:
         path = root / name
         reference = read_json(root / 'sing-box' / (path.stem + '.json'))
         a, b = verify_egern(name, path.read_bytes(), reference)
+        if a or b:
+            separate_ip.add(path.stem + '-IP')
         v4 += a
         v6 += b
         with_v6 += bool(b)
+    for client in CLIENTS:
+        stems = {Path(n).stem for n in artifacts if n.startswith(client + '/')}
+        if client in ('Mihomo', 'Stash'):
+            stems -= separate_ip - expected_names
+        require(stems == expected_names, f'{client}: subscription names differ from Egern')
     if patch := receipt.get('egern_hotfix'):
         require((with_v6, v6) == (patch['subscription_count'], patch['ipv6_cidr_count']),
                 'Egern IPv6 counts differ from the hotfix receipt')

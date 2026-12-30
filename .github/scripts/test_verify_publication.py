@@ -171,6 +171,18 @@ class PublicationCLI(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertIn('Egern IPv6 counts differ from the hotfix receipt', result.stderr)
 
+    def test_domain_type_drift_and_duplicate_rules_fail_even_after_recount(self):
+        from verify_publication import verify_egern
+        reference = {'rules': [{'domain': ['cdn.example.org'], 'domain_suffix': ['service.test']}]}
+        good = b'# Rule Count: 2\ndomain_set: [cdn.example.org]\ndomain_suffix_set: [service.test]\n'
+        self.assertEqual(verify_egern('Example', good, reference), (0, 0))
+        wrong = good.replace(b'domain_set:', b'domain_suffix_set:').replace(b'domain_suffix_set: [service', b'domain_set: [service')
+        with self.assertRaisesRegex(ValueError, 'domain_set differs'):
+            verify_egern('Example', wrong, reference)
+        duplicate = good.replace(b'Count: 2', b'Count: 3').replace(b'[service.test]', b'[service.test, service.test]')
+        with self.assertRaisesRegex(ValueError, 'duplicate'):
+            verify_egern('Example', duplicate, reference)
+
     def test_egern_ipv6_in_ipv4_column_fails_even_with_valid_digests(self):
         replacement = b'# Rule Count: 2\nip_cidr_set: [192.0.2.4/32, 2001:db8::/32]\n'
         self.files['Egern/APNs.yaml'] = replacement
@@ -184,6 +196,20 @@ class PublicationCLI(unittest.TestCase):
         result = self.candidate()
         self.assertNotEqual(result.returncode, 0)
         self.assertIn('wrong IP family in ip_cidr_set for 2001:db8::/32', result.stderr)
+
+    def test_equal_file_counts_cannot_hide_a_renamed_subscription(self):
+        self.files['Loon/Unexpected.lsr'] = self.files.pop('Loon/APNs.lsr')
+        rows = [{'path': name, 'sha256': sha(data)} for name, data in sorted(self.files.items())
+                if name.split('/')[0] in {Path(path).parts[0] for path in CLIENT_FILES}]
+        adjusted = sha(json.dumps(rows, separators=(',', ':'), sort_keys=True).encode())
+        self.receipt['client_artifacts_sha256'] = adjusted
+        geo = json.loads(self.files['Geo/manifest.json'])
+        geo['resources']['GeoSite.dat']['client_artifacts_sha256'] = adjusted
+        self.files['Geo/manifest.json'] = json.dumps(geo).encode()
+        self.snapshot()
+        result = self.candidate()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('Loon: subscription names differ', result.stderr)
 
     def test_candidate_rejects_unexpected_public_ci_files(self):
         self.snapshot(CURRENT_CI + ('.github/scripts/unknown.py',))
