@@ -97,7 +97,7 @@ DoH 的 IP 覆盖见[网络服务与 DNS](#network)。
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Developer](../sing-box/Developer.json) | 694 | 104 | 1 | 105 | 74 |
+| [Developer](../sing-box/Developer.json) | 814 | 104 | 1 | 105 | 74 |
 | [E-commerce](../sing-box/E-commerce.json) | 1,308 | 0 | 0 | 0 | 0 |
 | [Academic](../sing-box/Academic.json) | 482 | 0 | 0 | 0 | 0 |
 | [Cloud Storage](../sing-box/Cloud%20Storage.json) | 59 | 0 | 0 | 0 | 0 |
@@ -172,7 +172,7 @@ DoH 的 IP 覆盖见[网络服务与 DNS](#network)。
 | [Apple News](../sing-box/Apple%20News.json) | 4 | 1 | 3 | 4 | 4 |
 | [Apple Pay](../sing-box/Apple%20Pay.json) | 24 | 24 | 0 | 24 | 24 |
 | [Apple Pay Intl](../sing-box/Apple%20Pay%20Intl.json) | 23 | 18 | 0 | 18 | 18 |
-| [GitHub](../sing-box/GitHub.json) | 60 | 104 | 1 | 105 | 74 |
+| [GitHub](../sing-box/GitHub.json) | 180 | 104 | 1 | 105 | 74 |
 | [Google Meet](../sing-box/Google%20Meet.json) | 3 | 3 | 3 | 6 | 6 |
 | [Google News](../sing-box/Google%20News.json) | 190 | 299 | 98 | 397 | 397 |
 | [KakaoTalk](../sing-box/KakaoTalk.json) | 2 | 2 | 0 | 2 | 2 |

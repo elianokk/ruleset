@@ -107,7 +107,7 @@ AI Intl 保留混元境外接口。混元大陆地区专用的腾讯云 API 由 
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Developer | 799 | 开发者平台、代码托管、构建和软件开发服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Developer.list) | 2026/12/25 |
+| Developer | 919 | 开发者平台、代码托管、构建和软件开发服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Developer.list) | 2026/12/31 |
 | E-commerce | 1,308 | 国际电商、零售与购物平台 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/E-commerce.list) | 2026/12/25 |
 | Academic | 482 | 学术出版、论文检索与研究服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Academic.list) | 2026/12/23 |
 | Cloud Storage | 59 | 网盘、文件同步与云端存储服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Cloud%20Storage.list) | 2026/12/23 |
@@ -848,7 +848,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Gimy | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Gimy.list) | 2026/12/11 |
 | Gitbook | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Gitbook.list) | 2026/12/13 |
 | gitee | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/gitee.list) | 2026/12/20 |
-| GitHub | 165 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/GitHub.list) | 2026/12/13 |
+| GitHub | 285 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/GitHub.list) | 2026/12/31 |
 | GitHub Copilot | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/GitHub%20Copilot.list) | 2026/12/11 |
 | Github1S | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Github1S.list) | 2026/12/13 |
 | Gitlab | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Surge/Gitlab.list) | 2026/12/13 |

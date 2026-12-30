@@ -107,7 +107,7 @@ AI Intl 保留混元境外接口。混元大陆地区专用的腾讯云 API 由 
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Developer | 799 | 开发者平台、代码托管、构建和软件开发服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Developer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Developer.json) | 2026/12/25 |
+| Developer | 919 | 开发者平台、代码托管、构建和软件开发服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Developer.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Developer.json) | 2026/12/31 |
 | E-commerce | 1,308 | 国际电商、零售与购物平台 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/E-commerce.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/E-commerce.json) | 2026/12/25 |
 | Academic | 482 | 学术出版、论文检索与研究服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Academic.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Academic.json) | 2026/12/23 |
 | Cloud Storage | 59 | 网盘、文件同步与云端存储服务 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cloud%20Storage.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Cloud%20Storage.json) | 2026/12/23 |
@@ -848,7 +848,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Gimy | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gimy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gimy.json) | 2026/12/11 |
 | Gitbook | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gitbook.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gitbook.json) | 2026/12/13 |
 | gitee | 4 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/gitee.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/gitee.json) | 2026/12/20 |
-| GitHub | 165 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GitHub.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GitHub.json) | 2026/12/13 |
+| GitHub | 285 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GitHub.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GitHub.json) | 2026/12/31 |
 | GitHub Copilot | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GitHub%20Copilot.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/GitHub%20Copilot.json) | 2026/12/11 |
 | Github1S | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Github1S.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Github1S.json) | 2026/12/13 |
 | Gitlab | 5 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gitlab.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Gitlab.json) | 2026/12/13 |
