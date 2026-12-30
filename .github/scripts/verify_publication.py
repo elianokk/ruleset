@@ -1,6 +1,6 @@
 """Read-only checks over the public Git snapshot. No access to the builder is needed."""
 import argparse
-from collections import Counter
+from collections import Counter, deque
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from functools import cache
@@ -10,7 +10,9 @@ import ipaddress
 import json
 import os
 import re
+import struct
 import subprocess
+import zlib
 
 CLIENTS = {
     'Egern': {'.yaml'}, 'Loon': {'.lsr'}, 'Mihomo': {'.mrs', '.yaml'}, 'Quantumult-X': {'.list'},
@@ -22,6 +24,28 @@ CHECK_FILES = LEGACY_CHECK_FILES | {'.github/scripts/test_verify_publication.py'
 GEO = {'Country.mmdb', 'ASN.mmdb', 'GeoIP.dat', 'GeoSite.dat'}
 BEIJING = timezone(timedelta(hours=8))
 CONTRACT_VERSION = 1
+
+# GitHub Meta, domains.actions and domains.actions_inbound.full_domains.
+# These are two complete inventories. Do not fill gaps between account numbers.
+BLOB_ROOT = 'blob.core.windows.net'
+LEGACY_ACTIONS = {f'productionresultssa{i}.{BLOB_ROOT}' for i in range(20)}
+REVIEWED_ACTIONS = LEGACY_ACTIONS | {
+    f'productionresultssa{i}.{BLOB_ROOT}' for i in (*range(30, 50), *range(100, 200))
+}
+TENANT_ROOTS = {
+    'bitbucket.io', 'fly.dev', 'herokuapp.com', 'now.sh', 'pages.dev', 'r2.dev', 'toolforge.org',
+    'trycloudflare.com', 'ts.net', 'vercel.app', 'wmcloud.org', 'wmflabs.org', 'workers.dev',
+}
+TENANT_PARENTS = {root.partition('.')[2] for root in TENANT_ROOTS}
+TENANT_CHILDREN = tuple('.' + root for root in TENANT_ROOTS)
+TAILSCALE_CONTROLS = {'controlplane.tailscale.com', 'login.tailscale.com', 'status.tailscale.com', 'tailscale.com'}
+IP_PROJECT = 'ipgeo.vercel.app'
+CLOUD_SUBSCRIPTIONS = {
+    'GitHub', 'Developer', 'Gitlab', 'Atlassian', 'Bitbucket', 'Tailscale', 'LAN', 'IP Check',
+    'Cloudflare', 'Cloudflare CN', 'Vercel', 'Heroku', 'FlyIO', 'Wikimedia',
+    'Microsoft', 'Azure', 'Cloudflare IPFS', 'Vercel v0', 'Cloudflare AI Gateway',
+    'DoH', 'Game Downloads', 'Games Intl',
+}
 
 
 def require(condition, message):
@@ -115,6 +139,9 @@ def verify_egern(path, data, reference):
     rules = yaml.load(data, Loader=loader)
     require(isinstance(rules, dict) and all(isinstance(v, list) for v in rules.values()),
             f'{path}: expected a map of rule lists')
+    if Path(path).stem in CLOUD_SUBSCRIPTIONS:
+        require(rules.keys() <= {'domain_set', 'domain_suffix_set', 'ip_cidr_set', 'ip_cidr6_set'},
+                f'{path}: unexpected cloud rule type')
     header = re.findall(rb'^# Rule Count: (\d+)\r?$', data, re.MULTILINE)
     require(len(header) == 1 and int(header[0]) == sum(map(len, rules.values())), f'{path}: wrong Rule Count')
     for key, field in (('domain_set', 'domain'), ('domain_suffix_set', 'domain_suffix')):
@@ -135,6 +162,172 @@ def verify_egern(path, data, reference):
     return len(rules.get('ip_cidr_set', [])), len(rules.get('ip_cidr6_set', []))
 
 
+def within(host, root):
+    return host == root or host.endswith('.' + root)
+
+
+def verify_tenant_scope(name, exact, suffix):
+    if name == 'LAN':
+        require('ts.net' in suffix, 'LAN: missing ts.net suffix')
+    if name == 'Tailscale':
+        require(exact == TAILSCALE_CONTROLS and not suffix, 'Tailscale: expected exact control hosts only')
+    if name == 'IP Check':
+        require(IP_PROJECT in exact, 'IP Check: missing exact ipgeo.vercel.app')
+    if name in ('Cloudflare', 'Cloudflare CN'):
+        require('cloudflareinsights-cn.com' not in exact | suffix, f'{name}: unexpected Insights route')
+    for rule in suffix:
+        if name == 'LAN' and rule == 'ts.net':
+            continue
+        host = rule.lower().strip('.')
+        require(host not in TENANT_ROOTS and host not in TENANT_PARENTS and not host.endswith(TENANT_CHILDREN),
+                f'{name}: forbidden shared suffix {host}')
+    for rule in exact:
+        host = rule.lower().rstrip('.')
+        if host in TENANT_ROOTS or host.endswith(TENANT_CHILDREN):
+            # A named tracking endpoint in a blocker is independent of brand routing.
+            require((name == 'IP Check' and rule == IP_PROJECT) or
+                    (name in ('Ads', 'Privacy', 'Trackers', 'Telemetry', 'Analytics', 'pcdn')
+                     and host not in TENANT_ROOTS and host != IP_PROJECT),
+                    f'{name}: unexpected exact tenant host {host}')
+
+
+def verify_cloud_boundaries(subscriptions):
+    """Check shared hosting policy on the published (exact, suffix) domain sets."""
+    for name, (exact, suffix) in subscriptions.items():
+        verify_tenant_scope(name, exact, suffix)
+    snapshots = {}
+    for name in ('GitHub', 'Developer'):
+        require(name in subscriptions, f'Missing GitHub Actions subscription: {name}')
+        exact, suffix = subscriptions[name]
+        actions = {host for host in exact if host.startswith('productionresultssa')}
+        require(actions in (LEGACY_ACTIONS, REVIEWED_ACTIONS),
+                f'{name}: incomplete or unexpected GitHub Actions account list')
+        # Independent Copilot and VS Code endpoints share this service.
+        allowed = actions | {'copilotprodattachments.blob.core.windows.net'}
+        if name == 'Developer':
+            allowed.add('vscode.blob.core.windows.net')
+        require(all(host in allowed for host in exact if within(host.lower().rstrip('.'), BLOB_ROOT)),
+                f'{name}: unreviewed Blob account')
+        for value in suffix:
+            host = value.lower().strip('.')
+            require(not (within(host, BLOB_ROOT) or within(BLOB_ROOT, host)), f'{name}: broad Blob suffix')
+        snapshots[name] = actions
+    require(snapshots['GitHub'] == snapshots['Developer'], 'GitHub Actions differ between GitHub and Developer')
+    return len(snapshots['GitHub'])
+
+
+def verify_cloud_clients(root, name, exact, suffix):
+    expected = Counter(('domain', host) for host in exact)
+    expected.update(('domain_suffix', host) for host in suffix)
+    for client, ext in (('Loon', 'lsr'), ('Quantumult-X', 'list'), ('Shadowrocket', 'list'), ('Surge', 'list')):
+        path = f'{client}/{name}.{ext}'
+        quantumult = client == 'Quantumult-X'
+        prefix = 'host' if quantumult else 'DOMAIN'
+        kinds = {prefix: 'domain', prefix + ('-suffix' if quantumult else '-SUFFIX'): 'domain_suffix'}
+        actual = Counter()
+        for line in (root / path).read_text(encoding='utf-8').splitlines():
+            if not line or line.startswith('#'):
+                continue
+            fields = line.split(',')
+            kind = fields[0]
+            if kind in ('IP-CIDR', 'IP-CIDR6', 'ip-cidr', 'ip6-cidr'):
+                continue
+            require(kind in kinds and len(fields) == (3 if quantumult else 2),
+                    f'{path}: unexpected shared cloud rule')
+            actual[kinds[kind], fields[1]] += 1
+        require(actual == expected, f'{path}: domains differ from sing-box')
+
+
+def domain_index(keys, length):
+    """Expected breadth-first index of reversed domain names, without compression."""
+    tree = {}
+    for key in keys:
+        node = tree
+        for label in reversed(key.encode('ascii')):
+            node = node.setdefault(label, {})
+        node[None] = True
+
+    def mark(words, offset):
+        while len(words) <= offset // 64:
+            words.append(0)
+        words[offset // 64] |= 1 << (offset % 64)
+
+    terminals, edges, labels = [], [], bytearray()
+    queue = deque([tree])
+    index = 0
+    while queue:
+        node = queue.popleft()
+        if node.pop(None, False):
+            mark(terminals, index)
+        for label in sorted(node):
+            labels.append(label)
+            queue.append(node[label])
+        # One zero bit per child edge and a one bit at the end of each node.
+        mark(edges, len(labels) + index)
+        index += 1
+    data = bytearray()
+    for words in (terminals, edges):
+        data.extend(length(len(words)))
+        data.extend(struct.pack(f'>{len(words)}Q', *words))
+    return data + length(len(labels)) + labels
+
+
+def verify_mrs(root, name, exact, suffix):
+    try:
+        from compression import zstd
+    except ImportError:  # Python 3.12 CI
+        from backports import zstd
+
+    # Mihomo MRS v1 stores a suffix as the bare host and its +. wildcard.
+    keys = exact | suffix | {'+.' + host for host in suffix}
+    expected = b'MRS\x01\x00' + struct.pack('>QQB', len(exact) + len(suffix), 0, 1)
+    expected += domain_index(keys, lambda n: n.to_bytes(8, 'big'))
+    for client in ('Mihomo', 'Stash'):
+        path = f'{client}/{name}.mrs'
+        decoder = zstd.ZstdDecompressor()
+        try:
+            data = decoder.decompress((root / path).read_bytes(), len(expected) + 1)
+        except zstd.ZstdError as error:
+            raise ValueError(f'{path}: invalid MRS compression') from error
+        require(decoder.eof and not decoder.unused_data and data == expected,
+                f'{path}: MRS domains differ from sing-box')
+
+
+def uvarint(n):
+    encoded = bytearray()
+    while n >= 128:
+        encoded.append((n & 127) | 128)
+        n >>= 7
+    encoded.append(n)
+    return encoded
+
+
+def verify_srs(root, name, exact, suffix, cidrs):
+    # SRS v2: one default rule, domain matcher, optional IP ranges, end and invert flag.
+    path = f'sing-box/{name}.srs'
+    keys = exact | {'\n' + host for host in suffix}
+    expected = b'\x01\x00\x02\x00' + domain_index(keys, uvarint)
+    if cidrs:
+        ranges = []
+        for net in sorted(map(ipaddress.ip_network, cidrs), key=lambda n: (n.version, n.network_address)):
+            start, end = net.network_address, net.broadcast_address
+            if ranges and ranges[-1][1].version == start.version and int(ranges[-1][1]) + 1 >= int(start):
+                ranges[-1][1] = max(end, ranges[-1][1])
+            else:
+                ranges.append([start, end])
+        expected += b'\x06\x01' + len(ranges).to_bytes(8, 'big')
+        expected += b''.join(bytes([len(ip.packed)]) + ip.packed for pair in ranges for ip in pair)
+    expected += b'\xff\x00'
+    data = (root / path).read_bytes()
+    require(data.startswith(b'SRS\x02'), f'{path}: expected SRS v2')
+    decoder = zlib.decompressobj()
+    try:
+        actual = decoder.decompress(data[4:], len(expected) + 1)
+    except zlib.error as error:
+        raise ValueError(f'{path}: invalid SRS compression') from error
+    require(decoder.eof and not decoder.unused_data and actual == expected, f'{path}: SRS differs from JSON')
+
+
 @dataclass(frozen=True)
 class Verification:
     managed_files: int
@@ -143,6 +336,7 @@ class Verification:
     egern_ipv4: int
     egern_ipv6: int
     egern_with_ipv6: int
+    github_actions_hosts: int = 0
 
 
 def verify_publication(root, tracked, *, now, daily=False, allow_local=False):
@@ -168,16 +362,39 @@ def verify_publication(root, tracked, *, now, daily=False, allow_local=False):
     # must expose the same logical subscriptions, even if file counts agree.
     expected_names = {Path(n).stem for n in subscriptions}
     separate_ip = set()
+    cloud, cloud_ips = {}, {}
     v4 = v6 = with_v6 = 0
     for name in subscriptions:
         path = root / name
         reference = read_json(root / 'sing-box' / (path.stem + '.json'))
         a, b = verify_egern(name, path.read_bytes(), reference)
+        if path.stem in CLOUD_SUBSCRIPTIONS:
+            for client in ('Mihomo', 'Stash'):
+                alternate = f'{client}/{path.stem}.yaml'
+                require(alternate not in files, f'{alternate}: unexpected parallel cloud rules')
+            groups = reference['rules']
+            require(len(groups) == 1 and groups[0].keys() <= {'domain', 'domain_suffix', 'ip_cidr'},
+                    f'sing-box/{path.stem}.json: unexpected cloud rule type')
+            cloud[path.stem] = set(groups[0].get('domain', [])), set(groups[0].get('domain_suffix', []))
+            cloud_ips[path.stem] = groups[0].get('ip_cidr', [])
+            verify_cloud_clients(root, path.stem, *cloud[path.stem])
+        else:
+            # Egern has already proved equality of both fields with the JSON.
+            for group in reference['rules']:
+                verify_tenant_scope(path.stem, group.get('domain', []), group.get('domain_suffix', []))
         if a or b:
             separate_ip.add(path.stem + '-IP')
         v4 += a
         v6 += b
         with_v6 += bool(b)
+    actions = 0
+    if len(expected_names) > 1:
+        missing = CLOUD_SUBSCRIPTIONS - cloud.keys()
+        require(not missing, f'Missing shared cloud subscriptions: {sorted(missing)}')
+        actions = verify_cloud_boundaries(cloud)
+        for name, (exact, suffix) in cloud.items():
+            verify_mrs(root, name, exact, suffix)
+            verify_srs(root, name, exact, suffix, cloud_ips[name])
     for client in CLIENTS:
         stems = {Path(n).stem for n in artifacts if n.startswith(client + '/')}
         if client in ('Mihomo', 'Stash'):
@@ -186,7 +403,7 @@ def verify_publication(root, tracked, *, now, daily=False, allow_local=False):
     if patch := receipt.get('egern_hotfix'):
         require((with_v6, v6) == (patch['subscription_count'], patch['ipv6_cidr_count']),
                 'Egern IPv6 counts differ from the hotfix receipt')
-    return Verification(len(files), len(artifacts), len(subscriptions), v4, v6, with_v6)
+    return Verification(len(files), len(artifacts), len(subscriptions), v4, v6, with_v6, actions)
 
 
 def git(repo, *args):
@@ -263,6 +480,9 @@ def main():
           'across 8 clients, DNS and Geo.')
     print(f'Egern: {result.egern_subscriptions} subscriptions, {result.egern_ipv4} IPv4 entries and '
           f'{result.egern_ipv6} IPv6 entries in {result.egern_with_ipv6} subscriptions.')
+    if result.github_actions_hosts:
+        print(f'Shared cloud: {len(CLOUD_SUBSCRIPTIONS)} subscriptions across 8 clients, '
+              f'{result.github_actions_hosts} exact GitHub Actions accounts in both GitHub and Developer.')
 
 
 if __name__ == '__main__':

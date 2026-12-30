@@ -1,4 +1,6 @@
 """Exercise both CLI modes against small, complete publication snapshots."""
+from collections import Counter
+from datetime import datetime, timezone
 import hashlib
 import io
 import json
@@ -23,7 +25,7 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
-class PublicationCLI(unittest.TestCase):
+class PublicationFixture(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
@@ -55,6 +57,197 @@ class PublicationCLI(unittest.TestCase):
             client_artifacts_sha256=self.artifact_digest,
             egern_hotfix={'subscription_count': 1, 'ipv6_cidr_count': 1},
         )
+
+
+class SharedCloudPolicy(unittest.TestCase):
+    def test_only_lan_gets_tailnets_and_only_ip_check_gets_the_exact_project(self):
+        from verify_publication import verify_cloud_boundaries
+        actions = {f'productionresultssa{i}.blob.core.windows.net' for i in range(20)}
+        controls = {'controlplane.tailscale.com', 'login.tailscale.com', 'status.tailscale.com', 'tailscale.com'}
+        project = 'ipgeo.vercel.app'
+        scopes = {
+            'GitHub': (actions, set()), 'Developer': (actions, set()),
+            'LAN': (set(), {'ts.net'}), 'Tailscale': (controls, set()),
+            'IP Check': ({project}, {'ipnow.sh'}), 'Vercel': ({'vercel.com'}, set()),
+            'Privacy': ({'plausibleio.workers.dev'}, {'cloudflareinsights-cn.com'}),
+        }
+        self.assertEqual(verify_cloud_boundaries(scopes), 20)
+        for name, exact, suffix in (
+            ('Tailscale', controls, {'ts.net'}), ('Tailscale', controls, {'tailscale.com'}),
+            ('Tailscale', controls - {'status.tailscale.com'}, set()), ('LAN', {'ts.net'}, set()),
+            ('Other', {'device.example.ts.net'}, set()), ('IP Check', set(), {project}),
+            ('IP Check', {project, 'other.vercel.app'}, set()),
+            ('IP Check', {project}, {'sub.' + project}), ('Vercel', {project}, set()),
+            ('Cloudflare', set(), {'playcover.workers.dev'}), ('Other', set(), {'dev'}),
+        ):
+            with self.subTest(name=name, suffix=suffix), self.assertRaisesRegex(ValueError, name):
+                verify_cloud_boundaries(scopes | {name: (exact, suffix)})
+
+    def test_tenant_namespaces_are_not_brand_or_developer_rules(self):
+        from verify_publication import verify_cloud_boundaries
+        hosts = {f'productionresultssa{i}.blob.core.windows.net' for i in range(20)}
+        scopes = {'GitHub': (hosts, set()), 'Developer': (hosts, set())}
+        for name, roots in {
+            'Cloudflare': ('pages.dev', 'workers.dev', 'r2.dev', 'trycloudflare.com'),
+            'Cloudflare CN': ('workers.dev', 'cloudflareinsights-cn.com'),
+            'Atlassian': ('bitbucket.io',), 'FlyIO': ('fly.dev',), 'Heroku': ('herokuapp.com',),
+            'Wikimedia': ('toolforge.org', 'wmcloud.org', 'wmflabs.org'),
+            'Developer': ('vercel.app', 'now.sh', 'bitbucket.io', 'ts.net'),
+            'Vercel': ('vercel.app', 'now.sh'), 'Other': ('pages.dev',),
+        }.items():
+            for root in roots:
+                with self.subTest(name=name, root=root), self.assertRaisesRegex(ValueError, name):
+                    verify_cloud_boundaries(scopes | {name: (scopes.get(name, (set(),))[0], {root})})
+
+    def test_only_existing_product_accounts_can_share_actions_blob_storage(self):
+        from verify_publication import verify_cloud_boundaries
+        actions = {f'productionresultssa{i}.blob.core.windows.net' for i in range(20)}
+        github = actions | {'copilotprodattachments.blob.core.windows.net'}
+        developer = github | {'vscode.blob.core.windows.net'}
+        scopes = {'GitHub': (github, set()), 'Developer': (developer, set())}
+        self.assertEqual(verify_cloud_boundaries(scopes), 20)
+        for name, host, suffix in (
+            ('GitHub', 'vscode.blob.core.windows.net', False),
+            ('Developer', 'other.blob.core.windows.net', False),
+            ('GitHub', 'sub.productionresultssa3.blob.core.windows.net', False),
+            ('Developer', 'productionresultssa19.blob.core.windows.net', True),
+            ('GitHub', 'blob.core.windows.net', True), ('Developer', 'core.windows.net', True),
+            ('Developer', 'windows.net', True), ('GitHub', 'Blob.Core.Windows.Net.', True),
+        ):
+            exact = scopes[name][0]
+            bad = (exact, {host}) if suffix else (exact | {host}, set())
+            with self.subTest(host=host), self.assertRaisesRegex(ValueError, 'Blob'):
+                verify_cloud_boundaries(scopes | {name: bad})
+
+    def test_both_subscriptions_must_publish_the_same_complete_actions_snapshot(self):
+        from verify_publication import verify_cloud_boundaries
+        accounts = [f'productionresultssa{i}.blob.core.windows.net' for i in range(200)]
+        legacy = set(accounts[:20])
+        reviewed = legacy.union(accounts[30:50], accounts[100:])
+        # SHA-256 of the 140 sorted GitHub Meta hostnames, one per line, including final LF.
+        self.assertEqual(sha(''.join(h + '\n' for h in sorted(reviewed)).encode()),
+                         '590ef99b9239103591677f4a809ace566e7995e7b0187957463217b2704721e3')
+        for hosts in (legacy, reviewed):
+            verify_cloud_boundaries({'GitHub': (hosts, set()), 'Developer': (hosts, set())})
+        with self.assertRaisesRegex(ValueError, 'GitHub Actions'):
+            verify_cloud_boundaries({'GitHub': (reviewed, set()), 'Developer': (legacy, set())})
+
+
+class SharedCloudPublication(PublicationFixture):
+    """Change real client files in isolation, including all receipt digests."""
+
+    def setUp(self):
+        super().setUp()
+        del self.receipt['egern_hotfix']
+        names = ('GitHub', 'Developer', 'Tailscale', 'LAN', 'IP Check', 'Cloudflare', 'Cloudflare CN',
+                 'Vercel', 'Heroku', 'FlyIO', 'Wikimedia', 'Atlassian', 'Bitbucket', 'Gitlab',
+                 'Microsoft', 'Azure', 'Cloudflare IPFS', 'Vercel v0', 'Cloudflare AI Gateway',
+                 'DoH', 'Game Downloads', 'Games Intl')
+        for client in (Path(name).parent for name in CLIENT_FILES):
+            directory = SCRIPT.parents[2] / client
+            for name in names:
+                for path in directory.glob(name + '.*'):
+                    self.files[(client / path.name).as_posix()] = path.read_bytes()
+
+    def verify(self):
+        from verify_publication import verify_publication
+        clients = {}
+        rows = []
+        for client in sorted(Path(name).parts[0] for name in CLIENT_FILES):
+            paths = sorted(n for n in self.files if n.startswith(client + '/'))
+            clients[client] = dict(files=len(paths), rule_sets=len({Path(n).stem for n in paths}),
+                                   formats=Counter(Path(n).suffix for n in paths))
+            rows.extend(dict(path=n, sha256=sha(self.files[n])) for n in paths)
+        self.files['.ruleset/rule-file-counts.json'] = json.dumps(dict(
+            clients=clients, rule_sets=clients['Quantumult-X']['rule_sets'], rule_files=len(rows))).encode()
+        digest = sha(json.dumps(rows, separators=(',', ':'), sort_keys=True).encode())
+        self.receipt['client_artifacts_sha256'] = digest
+        geo = json.loads(self.files['Geo/manifest.json'])
+        geo['resources']['GeoSite.dat']['client_artifacts_sha256'] = digest
+        self.files['Geo/manifest.json'] = json.dumps(geo).encode()
+        self.receipt['files'] = {name: sha(data) for name, data in self.files.items()}
+        for name, data in self.files.items():
+            path = self.repo / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(data)
+        (self.repo / 'publication.json').write_bytes(json.dumps(self.receipt).encode())
+        return verify_publication(self.repo, set(self.files) | set(CURRENT_CI) | {'publication.json'},
+                                  now=datetime.now(timezone.utc))
+
+    def test_recounted_client_cannot_substitute_an_unlisted_bucket(self):
+        self.verify()
+        path = 'Quantumult-X/GitHub.list'
+        self.files[path] = self.files[path].replace(b'productionresultssa19.', b'productionresultssa20.')
+        with self.assertRaisesRegex(ValueError, path):
+            self.verify()
+
+    def test_domain_and_suffix_drift_in_real_client_files(self):
+        for path, old, new in (
+            ('Surge/Tailscale.list', b'DOMAIN,status.tailscale.com', b'DOMAIN-SUFFIX,ts.net'),
+            ('Loon/LAN.lsr', b'DOMAIN-SUFFIX,ts.net', b'DOMAIN,ts.net'),
+            ('Shadowrocket/IP Check.list', b'DOMAIN,ipgeo.vercel.app', b'DOMAIN-SUFFIX,ipgeo.vercel.app'),
+            ('Quantumult-X/Cloudflare.list', b'host-suffix,cloudflare.com,', b'host-suffix,workers.dev,'),
+        ):
+            original = self.files[path]
+            self.assertIn(old, original)
+            self.files[path] = original.replace(old, new)
+            with self.subTest(path=path), self.assertRaisesRegex(ValueError, path):
+                self.verify()
+            self.files[path] = original
+
+    def test_agreement_does_not_authorize_a_gap_in_the_actions_inventory(self):
+        for path, data in self.files.items():
+            if Path(path).stem in ('GitHub', 'Developer') and not path.endswith(('.mrs', '.srs')):
+                self.files[path] = data.replace(b'productionresultssa7.', b'productionresultssa29.')
+        with self.assertRaisesRegex(ValueError, 'GitHub Actions'):
+            self.verify()
+
+    def test_identical_but_wrong_mrs_files_do_not_prove_agreement(self):
+        for client in ('Mihomo', 'Stash'):
+            self.files[f'{client}/GitHub.mrs'] = self.files[f'{client}/Developer.mrs']
+        with self.assertRaisesRegex(ValueError, 'Mihomo/GitHub.mrs'):
+            self.verify()
+
+    def test_additional_patterns_cannot_reopen_the_actions_namespace(self):
+        path = 'sing-box/GitHub.json'
+        rules = json.loads(self.files[path])
+        rules['rules'][0]['domain_regex'] = [r'^productionresultssa\d+\.blob\.core\.windows\.net$']
+        self.files[path] = json.dumps(rules).encode()
+        with self.assertRaisesRegex(ValueError, path):
+            self.verify()
+
+    def test_removing_a_whole_subscription_from_all_clients_is_not_a_bypass(self):
+        self.files = {p: data for p, data in self.files.items() if Path(p).stem != 'LAN'}
+        with self.assertRaisesRegex(ValueError, 'Missing.*LAN'):
+            self.verify()
+
+    def test_unrelated_brand_cannot_import_a_tenant_suffix(self):
+        for path, data in list(self.files.items()):
+            if Path(path).stem == 'Bitbucket':
+                self.files[path.replace('Bitbucket', 'Another Brand')] = data.replace(b'bitbucket.org', b'pages.dev')
+        with self.assertRaisesRegex(ValueError, 'Another Brand.*pages.dev'):
+            self.verify()
+
+    def test_sing_box_binary_must_carry_its_json_domains(self):
+        self.files['sing-box/Developer.srs'] = self.files['sing-box/GitHub.srs']
+        with self.assertRaisesRegex(ValueError, 'sing-box/Developer.srs'):
+            self.verify()
+
+    def test_an_extra_stash_yaml_cannot_add_a_parallel_route(self):
+        self.files['Stash/GitHub.yaml'] = b'payload:\n  - DOMAIN-SUFFIX,blob.core.windows.net\n'
+        with self.assertRaisesRegex(ValueError, 'Stash/GitHub.yaml'):
+            self.verify()
+
+    def test_platform_aggregates_cannot_diverge_from_the_reference(self):
+        path = 'Stash/Microsoft.mrs'
+        self.files[path] = self.files['Stash/Azure.mrs']
+        with self.assertRaisesRegex(ValueError, path):
+            self.verify()
+
+
+class PublicationCLI(PublicationFixture):
+    def setUp(self):
+        super().setUp()
         self.git('init', '--quiet')
 
     def git(self, *args):
