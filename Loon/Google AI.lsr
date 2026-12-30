@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/28
-# Rule Count: 150
+# Updated: 2026/12/30
+# Rule Count: 149
 
 DOMAIN,africa-south1-aiplatform.googleapis.com
 DOMAIN,ai.google
@@ -108,7 +108,6 @@ DOMAIN,us-west8-aiplatform.googleapis.com
 DOMAIN,waa-pa.clients6.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
-DOMAIN,www.google-analytics.com
 DOMAIN,www.google.com
 DOMAIN,www.googleapis.com
 DOMAIN,www.googletagmanager.com

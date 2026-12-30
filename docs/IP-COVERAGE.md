@@ -12,7 +12,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Google](../sing-box/Google.json) | 823 | 304 | 103 | 407 | 397 |
+| [Google](../sing-box/Google.json) | 822 | 304 | 103 | 407 | 397 |
 | [Apple](../sing-box/Apple.json) | 1,430 | 30 | 7 | 37 | 10 |
 | [Amazon](../sing-box/Amazon.json) | 241 | 1 | 1 | 2 | 2 |
 | [Microsoft](../sing-box/Microsoft.json) | 644 | 132 | 58 | 190 | 151 |
@@ -82,7 +82,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [AI Intl](../sing-box/AI%20Intl.json) | 425 | 2 | 1 | 3 | 3 |
+| [AI Intl](../sing-box/AI%20Intl.json) | 424 | 2 | 1 | 3 | 3 |
 | [Games Intl](../sing-box/Games%20Intl.json) | 946 | 0 | 0 | 0 | 0 |
 | [News-Intl](../sing-box/News-Intl.json) | 1,488 | 0 | 0 | 0 | 0 |
 | [Media Intl](../sing-box/Media%20Intl.json) | 1,014 | 0 | 0 | 0 | 0 |
@@ -132,11 +132,11 @@ DoH 的 IP 覆盖见[网络服务与 DNS](#network)。
 | [Ads](../sing-box/Ads.json) | 4,488 | 0 | 0 | 0 | 0 |
 | [Trackers](../sing-box/Trackers.json) | 1,360 | 0 | 0 | 0 | 0 |
 | [Analytics](../sing-box/Analytics.json) | 55 | 0 | 0 | 0 | 0 |
-| [Telemetry](../sing-box/Telemetry.json) | 248 | 0 | 0 | 0 | 0 |
+| [Telemetry](../sing-box/Telemetry.json) | 246 | 0 | 0 | 0 | 0 |
 | [WinSpy](../sing-box/WinSpy.json) | 7 | 0 | 0 | 0 | 0 |
 | [HTTPDNS](../sing-box/HTTPDNS.json) | 47 | 0 | 0 | 0 | 0 |
 | [Hijacking](../sing-box/Hijacking.json) | 2 | 0 | 0 | 0 | 0 |
-| [Privacy](../sing-box/Privacy.json) | 1,614 | 0 | 0 | 0 | 0 |
+| [Privacy](../sing-box/Privacy.json) | 1,611 | 0 | 0 | 0 | 0 |
 
 ## 直连（3/3 含 IP）
 

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/28
-# Rule Count: 1230
+# Updated: 2026/12/30
+# Rule Count: 1229
 
 host,accounts.google.com,proxy
 host,accounts.youtube.com,proxy
@@ -28,7 +28,6 @@ host,static.doubleclick.net,proxy
 host,td.doubleclick.net,proxy
 host,waa-pa.clients6.google.com,proxy
 host,www.destinationurl.com,proxy
-host,www.google-analytics.com,proxy
 host,www.google.com,proxy
 host,www.google.com.hk,proxy
 host,www.googleplus.com,proxy

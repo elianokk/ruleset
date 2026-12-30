@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/30
-# Rule Count: 1614
+# Rule Count: 1611
 
 DOMAIN,24log.com
 DOMAIN,24pm-affiliation.com
@@ -421,7 +421,6 @@ DOMAIN,datenow.link
 DOMAIN,daybreaklights.com
 DOMAIN,dc-storm.com
 DOMAIN,dc.ads.linkedin.com
-DOMAIN,dc.applicationinsights.azure.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,de.tynt.com
 DOMAIN,de17a.com
@@ -577,7 +576,6 @@ DOMAIN,go.xlirdr.com
 DOMAIN,go2cloud.org
 DOMAIN,goldstats.com
 DOMAIN,gondolagnome.com
-DOMAIN,google-analytics.com
 DOMAIN,googleanalytics.com
 DOMAIN,gostats.com
 DOMAIN,grammarbaby.com
@@ -701,7 +699,6 @@ DOMAIN,links.zoopla.co.uk
 DOMAIN,linksoutside.com
 DOMAIN,linkstable.com
 DOMAIN,linksynergy.com
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN,livelylaugh.com
 DOMAIN,livetrafficfeed.com
 DOMAIN,livingsleet.com
@@ -1121,7 +1118,6 @@ DOMAIN,srch-telemeter10.g.smailru.net
 DOMAIN,srv.sayyac.com
 DOMAIN,srvtrck.com
 DOMAIN,ssl-google-analytics.l.google.com
-DOMAIN,ssl.google-analytics.com
 DOMAIN,sstrk.printemps.com
 DOMAIN,stakingsmile.com
 DOMAIN,stalesummer.com
@@ -1462,6 +1458,7 @@ DOMAIN-SUFFIX,api.amplitude.com
 DOMAIN-SUFFIX,api.eu.amplitude.com
 DOMAIN-SUFFIX,api2.amplitude.com
 DOMAIN-SUFFIX,app-measurement.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,applicationinsights.io
 DOMAIN-SUFFIX,applicationinsights.net
 DOMAIN-SUFFIX,applogcdn.com
@@ -1519,6 +1516,7 @@ DOMAIN-SUFFIX,fclog.baidu.com
 DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
 DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
 DOMAIN-SUFFIX,flurry.com
+DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,gs.amplitude.com
 DOMAIN-SUFFIX,gs.eu.amplitude.com
 DOMAIN-SUFFIX,h-adashx.ut.ele.me
@@ -1527,7 +1525,6 @@ DOMAIN-SUFFIX,h-adashx.ut.youku.com
 DOMAIN-SUFFIX,h-adashx4yt.ut.taobao.com
 DOMAIN-SUFFIX,htrace.wetvinfo.com
 DOMAIN-SUFFIX,ifacelog.iqiyi.com
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
 DOMAIN-SUFFIX,insights-collector.gog.com
 DOMAIN-SUFFIX,lab.amplitude.com
 DOMAIN-SUFFIX,lab.eu.amplitude.com

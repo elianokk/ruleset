@@ -81,14 +81,14 @@ AI Intl 汇总国际 AI 服务。混元大陆地区专用的腾讯云 API 须订
 | Analytics | Egern | 55 | 55 | 0 |
 | Analytics | Shadowrocket | 55 | 55 | 0 |
 | Analytics | sing-box | 55 | 55 | 0 |
-| Telemetry | Mihomo | 248 | 248 | 0 |
-| Telemetry | Stash | 248 | 248 | 0 |
-| Telemetry | Surge | 248 | 248 | 0 |
-| Telemetry | Loon | 248 | 248 | 0 |
-| Telemetry | Quantumult X | 248 | 248 | 0 |
-| Telemetry | Egern | 248 | 248 | 0 |
-| Telemetry | Shadowrocket | 248 | 248 | 0 |
-| Telemetry | sing-box | 248 | 248 | 0 |
+| Telemetry | Mihomo | 246 | 246 | 0 |
+| Telemetry | Stash | 246 | 246 | 0 |
+| Telemetry | Surge | 246 | 246 | 0 |
+| Telemetry | Loon | 246 | 246 | 0 |
+| Telemetry | Quantumult X | 246 | 246 | 0 |
+| Telemetry | Egern | 246 | 246 | 0 |
+| Telemetry | Shadowrocket | 246 | 246 | 0 |
+| Telemetry | sing-box | 246 | 246 | 0 |
 | WinSpy | Mihomo | 7 | 7 | 0 |
 | WinSpy | Stash | 7 | 7 | 0 |
 | WinSpy | Surge | 7 | 7 | 0 |
@@ -113,14 +113,14 @@ AI Intl 汇总国际 AI 服务。混元大陆地区专用的腾讯云 API 须订
 | Hijacking | Egern | 2 | 2 | 0 |
 | Hijacking | Shadowrocket | 2 | 2 | 0 |
 | Hijacking | sing-box | 2 | 2 | 0 |
-| Privacy | Mihomo | 1,614 | 1,614 | 0 |
-| Privacy | Stash | 1,614 | 1,614 | 0 |
-| Privacy | Surge | 1,614 | 1,614 | 0 |
-| Privacy | Loon | 1,614 | 1,614 | 0 |
-| Privacy | Quantumult X | 1,614 | 1,614 | 0 |
-| Privacy | Egern | 1,614 | 1,614 | 0 |
-| Privacy | Shadowrocket | 1,614 | 1,614 | 0 |
-| Privacy | sing-box | 1,614 | 1,614 | 0 |
+| Privacy | Mihomo | 1,611 | 1,611 | 0 |
+| Privacy | Stash | 1,611 | 1,611 | 0 |
+| Privacy | Surge | 1,611 | 1,611 | 0 |
+| Privacy | Loon | 1,611 | 1,611 | 0 |
+| Privacy | Quantumult X | 1,611 | 1,611 | 0 |
+| Privacy | Egern | 1,611 | 1,611 | 0 |
+| Privacy | Shadowrocket | 1,611 | 1,611 | 0 |
+| Privacy | sing-box | 1,611 | 1,611 | 0 |
 
 ## 各客户端订阅中略过的原式
 

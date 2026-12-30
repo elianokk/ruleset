@@ -1783,7 +1783,6 @@ host,goldstats.com,reject
 host,gondolagnome.com,reject
 host,goodcontentservice.top,reject
 host,google-analytics-suite.ozon.ru,reject
-host,google-analytics.com,reject
 host,goqon.com,reject
 host,gostats.com,reject
 host,gothamads.com,reject
@@ -3984,6 +3983,7 @@ host-suffix,giocdn.com,reject
 host-suffix,gmossp-sp.jp,reject
 host-suffix,go2.global,reject
 host-suffix,google-analytics-cn.com,reject
+host-suffix,google-analytics.com,reject
 host-suffix,googleadapis.com,reject
 host-suffix,googleadapis.l.google.com,reject
 host-suffix,googleads-cn.com,reject

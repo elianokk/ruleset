@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/30
-# Rule Count: 1614
+# Rule Count: 1611
 
 host,24log.com,reject
 host,24pm-affiliation.com,reject
@@ -421,7 +421,6 @@ host,datenow.link,reject
 host,daybreaklights.com,reject
 host,dc-storm.com,reject
 host,dc.ads.linkedin.com,reject
-host,dc.applicationinsights.azure.com,reject
 host,dc.services.visualstudio.com,reject
 host,de.tynt.com,reject
 host,de17a.com,reject
@@ -577,7 +576,6 @@ host,go.xlirdr.com,reject
 host,go2cloud.org,reject
 host,goldstats.com,reject
 host,gondolagnome.com,reject
-host,google-analytics.com,reject
 host,googleanalytics.com,reject
 host,gostats.com,reject
 host,grammarbaby.com,reject
@@ -701,7 +699,6 @@ host,links.zoopla.co.uk,reject
 host,linksoutside.com,reject
 host,linkstable.com,reject
 host,linksynergy.com,reject
-host,live.applicationinsights.azure.com,reject
 host,livelylaugh.com,reject
 host,livetrafficfeed.com,reject
 host,livingsleet.com,reject
@@ -1121,7 +1118,6 @@ host,srch-telemeter10.g.smailru.net,reject
 host,srv.sayyac.com,reject
 host,srvtrck.com,reject
 host,ssl-google-analytics.l.google.com,reject
-host,ssl.google-analytics.com,reject
 host,sstrk.printemps.com,reject
 host,stakingsmile.com,reject
 host,stalesummer.com,reject
@@ -1462,6 +1458,7 @@ host-suffix,api.amplitude.com,reject
 host-suffix,api.eu.amplitude.com,reject
 host-suffix,api2.amplitude.com,reject
 host-suffix,app-measurement.com,reject
+host-suffix,applicationinsights.azure.com,reject
 host-suffix,applicationinsights.io,reject
 host-suffix,applicationinsights.net,reject
 host-suffix,applogcdn.com,reject
@@ -1519,6 +1516,7 @@ host-suffix,fclog.baidu.com,reject
 host-suffix,ffbbbdc6d3c353211fe2ba39c9f744cd.com,reject
 host-suffix,ffe390afd658c19dcbf707e0597b846d.de,reject
 host-suffix,flurry.com,reject
+host-suffix,google-analytics.com,reject
 host-suffix,gs.amplitude.com,reject
 host-suffix,gs.eu.amplitude.com,reject
 host-suffix,h-adashx.ut.ele.me,reject
@@ -1527,7 +1525,6 @@ host-suffix,h-adashx.ut.youku.com,reject
 host-suffix,h-adashx4yt.ut.taobao.com,reject
 host-suffix,htrace.wetvinfo.com,reject
 host-suffix,ifacelog.iqiyi.com,reject
-host-suffix,in.applicationinsights.azure.com,reject
 host-suffix,insights-collector.gog.com,reject
 host-suffix,lab.amplitude.com,reject
 host-suffix,lab.eu.amplitude.com,reject

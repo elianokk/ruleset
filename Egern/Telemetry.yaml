@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/29
-# Rule Count: 248
+# Updated: 2026/12/30
+# Rule Count: 246
 
 domain_set:
   - analytics-stage.wildberries.ru
@@ -12,7 +12,6 @@ domain_set:
   - copilot-telemetry-service.githubusercontent.com
   - copilot-telemetry.githubusercontent.com
   - crashlyticsreports-pa.googleapis.com
-  - dc.applicationinsights.azure.com
   - dc.services.visualstudio.com
   - disney.my.sentry.io
   - error-tracking.megamarket.tech
@@ -22,7 +21,6 @@ domain_set:
   - http-intake.logs.us5.datadoghq.com
   - incoming-telemetry.thunderbird.net
   - incoming.telemetry.mozilla.org
-  - live.applicationinsights.azure.com
   - log-sdk.gifshow.com
   - log.strm.yandex.ru
   - log3-applog-hl.fqnovel.com
@@ -107,6 +105,7 @@ domain_suffix_set:
   - api.amplitude.com
   - api.eu.amplitude.com
   - api2.amplitude.com
+  - applicationinsights.azure.com
   - applicationinsights.io
   - applicationinsights.net
   - applogcdn.com
@@ -171,7 +170,6 @@ domain_suffix_set:
   - h-adashx4yt.ut.taobao.com
   - htrace.wetvinfo.com
   - ifacelog.iqiyi.com
-  - in.applicationinsights.azure.com
   - insights-collector.gog.com
   - lab.amplitude.com
   - lab.eu.amplitude.com

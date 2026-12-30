@@ -10,7 +10,7 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 428 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl-IP.mrs) | 2026/12/30 |
+| AI Intl | 427 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl-IP.mrs) | 2026/12/30 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Games%20Intl.mrs) | 2026/12/23 |
 | News-Intl | 1,488 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/News-Intl.mrs) | 2026/12/29 |
 | Media Intl | 1,014 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Media%20Intl.mrs) | 2026/12/28 |
@@ -29,7 +29,7 @@ AI Intl 保留混元境外接口。混元大陆地区专用的腾讯云 API 由 
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Google | 1,230 | Android、Blogspot、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Registry、Google Scholar、Google Search、Google Trust Services、Kaggle、Open Source Insights、Polymer、V8、YouTube、YouTube Music | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google-IP.mrs) | 2026/12/28 |
+| Google | 1,229 | Android、Blogspot、Dart、Fastlane、Firebase、Flutter、Gmail、Golang、Google AI、Google Account、Google CN、Google Docs、Google Drive、Google FCM、Google Meet、Google News、Google Pay Wallet、Google Play、Google Registry、Google Scholar、Google Search、Google Trust Services、Kaggle、Open Source Insights、Polymer、V8、YouTube、YouTube Music | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google-IP.mrs) | 2026/12/30 |
 | Apple | 1,467 | APNs、App Store、Apple Account、Apple CDN CN、Apple CN、Apple Developer、Apple Intelligence、Apple Maps、Apple Music、Apple News、Apple Pay、Apple Podcasts、Apple TV Plus、AppleUpdate、FaceTime、Game Center、HomeKit、Itunes、Shazam、Siri、Swift、TestFlight、iCloud、iCloud Private Relay、iMessage | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Apple-IP.mrs) | 2026/12/19 |
 | Amazon | 243 | AWS、AWS CN、Amazon CN、Amazon Luna、Amazon Music、Amazon Pay、Amazon Trust、Audible、Imdb、Kindle、Prime Video、Twitch、Whole Foods Market | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Amazon.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Amazon-IP.mrs) | 2026/12/20 |
 | Microsoft | 834 | Azure、Azure CN、Bethesda、Bing、Bing CN、Forza、GitHub、GitHub Copilot、LinkedIn、Microsoft CN、Microsoft Copilot、Microsoft Developer Services、Microsoft PKI、Microsoft Teams、Mojang、Npmjs、OneDrive、Windows Push Notifications、Windows Update CN、Xbox | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Microsoft-IP.mrs) | 2026/12/20 |
@@ -170,12 +170,12 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | pcdn | 272 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/pcdn.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/pcdn.mrs) | 2026/12/25 |
 | Ads | 4,493 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ads.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Ads.mrs) | 2026/12/30 |
 | Trackers | 1,360 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Trackers.mrs) | 2026/12/30 |
-| Analytics | 55 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Analytics.mrs) | 2026/12/19 |
-| Telemetry | 248 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Telemetry.mrs) | 2026/12/29 |
+| Analytics | 55 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Analytics.mrs) | 2026/12/30 |
+| Telemetry | 246 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Telemetry.mrs) | 2026/12/30 |
 | WinSpy | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/WinSpy.mrs) | 2026/12/13 |
 | HTTPDNS | 47 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/HTTPDNS.mrs) | 2026/12/13 |
 | Hijacking | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Hijacking.mrs) | 2026/12/13 |
-| Privacy | 1,614 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Privacy.mrs) | 2026/12/30 |
+| Privacy | 1,611 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Privacy.mrs) | 2026/12/30 |
 
 [DNS 加速清单与异常应答过滤](../DNS/README.md) 仅用于解析设置。
 
@@ -865,7 +865,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Golang | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Golang.mrs) | 2026/12/13 |
 | Goodreads | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Goodreads.mrs) | 2026/12/11 |
 | Google Account | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Account.mrs) | 2026/12/19 |
-| Google AI | 150 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20AI.mrs) | 2026/12/28 |
+| Google AI | 149 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20AI.mrs) | 2026/12/30 |
 | Google CN | 21 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20CN.mrs) | 2026/12/13 |
 | Google Docs | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Docs.mrs) | 2026/12/13 |
 | Google Drive | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Drive.mrs) | 2026/12/13 |

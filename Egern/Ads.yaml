@@ -1784,7 +1784,6 @@ domain_set:
   - gondolagnome.com
   - goodcontentservice.top
   - google-analytics-suite.ozon.ru
-  - google-analytics.com
   - goqon.com
   - gostats.com
   - gothamads.com
@@ -3987,6 +3986,7 @@ domain_suffix_set:
   - gmossp-sp.jp
   - go2.global
   - google-analytics-cn.com
+  - google-analytics.com
   - googleadapis.com
   - googleadapis.l.google.com
   - googleads-cn.com

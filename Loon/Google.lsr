@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/28
-# Rule Count: 1230
+# Updated: 2026/12/30
+# Rule Count: 1229
 
 DOMAIN,accounts.google.com
 DOMAIN,accounts.youtube.com
@@ -28,7 +28,6 @@ DOMAIN,static.doubleclick.net
 DOMAIN,td.doubleclick.net
 DOMAIN,waa-pa.clients6.google.com
 DOMAIN,www.destinationurl.com
-DOMAIN,www.google-analytics.com
 DOMAIN,www.google.com
 DOMAIN,www.google.com.hk
 DOMAIN,www.googleplus.com

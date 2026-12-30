@@ -23,13 +23,13 @@
 
 ## V2Fly 的文件标签与属性
 
-当前固定提交 [`1562aa1665db`](https://github.com/v2fly/domain-list-community/tree/1562aa1665db6f69a959bbe9b737bc3999f4fea0/data) 解析出 1,569 个文件或关联标签、123 个 category-* 分类，以及 41,734 条原始记录。构建工具把已接入的分类展开为平台细则和汇总。
+当前固定提交 [`37a5d6a1fe1f`](https://github.com/v2fly/domain-list-community/tree/37a5d6a1fe1febf4ca253f976683826b96756f0a/data) 解析出 1,569 个文件或关联标签、123 个 category-* 分类，以及 41,743 条原始记录。构建工具把已接入的分类展开为平台细则和汇总。
 
 | 标记 | 含义与本仓库用法 | 原始记录数 |
 | :---: | :---: | :---: |
 | `@ads` | 广告属性，生成 Ads | 846 |
-| `@telemetry` | 遥测属性，独立生成 Telemetry，同时纳入 Privacy | 246 |
-| `@cn` | 条目的大陆区域属性，配合业务边界分类 | 1243 |
+| `@telemetry` | 遥测属性，独立生成 Telemetry，同时纳入 Privacy | 244 |
+| `@cn` | 条目的大陆区域属性，配合业务边界分类 | 1244 |
 | `@!cn` | 标记海外区域的属性 | 408 |
 | `@-!cn` | 展开 `include` 时排除带 `!cn` 属性的记录 | — |
 

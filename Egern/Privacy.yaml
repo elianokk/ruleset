@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/30
-# Rule Count: 1614
+# Rule Count: 1611
 
 domain_set:
   - 24log.com
@@ -422,7 +422,6 @@ domain_set:
   - daybreaklights.com
   - dc-storm.com
   - dc.ads.linkedin.com
-  - dc.applicationinsights.azure.com
   - dc.services.visualstudio.com
   - de.tynt.com
   - de17a.com
@@ -578,7 +577,6 @@ domain_set:
   - go2cloud.org
   - goldstats.com
   - gondolagnome.com
-  - google-analytics.com
   - googleanalytics.com
   - gostats.com
   - grammarbaby.com
@@ -702,7 +700,6 @@ domain_set:
   - linksoutside.com
   - linkstable.com
   - linksynergy.com
-  - live.applicationinsights.azure.com
   - livelylaugh.com
   - livetrafficfeed.com
   - livingsleet.com
@@ -1122,7 +1119,6 @@ domain_set:
   - srv.sayyac.com
   - srvtrck.com
   - ssl-google-analytics.l.google.com
-  - ssl.google-analytics.com
   - sstrk.printemps.com
   - stakingsmile.com
   - stalesummer.com
@@ -1465,6 +1461,7 @@ domain_suffix_set:
   - api.eu.amplitude.com
   - api2.amplitude.com
   - app-measurement.com
+  - applicationinsights.azure.com
   - applicationinsights.io
   - applicationinsights.net
   - applogcdn.com
@@ -1522,6 +1519,7 @@ domain_suffix_set:
   - ffbbbdc6d3c353211fe2ba39c9f744cd.com
   - ffe390afd658c19dcbf707e0597b846d.de
   - flurry.com
+  - google-analytics.com
   - gs.amplitude.com
   - gs.eu.amplitude.com
   - h-adashx.ut.ele.me
@@ -1530,7 +1528,6 @@ domain_suffix_set:
   - h-adashx4yt.ut.taobao.com
   - htrace.wetvinfo.com
   - ifacelog.iqiyi.com
-  - in.applicationinsights.azure.com
   - insights-collector.gog.com
   - lab.amplitude.com
   - lab.eu.amplitude.com
