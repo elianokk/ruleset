@@ -25,5 +25,7 @@ jobs:
       - name: Install the YAML parser
         run: |
           python -m pip install --only-binary=:all: PyYAML==6.0.3
+      - name: Test the publication verifier
+        run: python -B -m unittest discover -s .github/scripts -v
       - name: Verify the published snapshot, all eight clients and Egern IP families
         run: python -P -B .github/scripts/verify_publication.py
