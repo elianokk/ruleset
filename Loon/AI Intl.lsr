@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/28
-# Rule Count: 436
+# Updated: 2026/12/30
+# Rule Count: 428
 
 DOMAIN,africa-south1-aiplatform.googleapis.com
 DOMAIN,ai.byteplus.com
@@ -107,17 +107,9 @@ DOMAIN,gspe1-ssl.ls.apple.com
 DOMAIN,hatch.ecto1.ai
 DOMAIN,hunyuan.ai.intl.tencentcloudapi.com
 DOMAIN,hunyuan.ap-bangkok.tencentcloudapi.com
-DOMAIN,hunyuan.ap-beijing.tencentcloudapi.com
-DOMAIN,hunyuan.ap-chengdu.tencentcloudapi.com
-DOMAIN,hunyuan.ap-chongqing.tencentcloudapi.com
-DOMAIN,hunyuan.ap-guangzhou.tencentcloudapi.com
 DOMAIN,hunyuan.ap-hongkong.tencentcloudapi.com
 DOMAIN,hunyuan.ap-jakarta.tencentcloudapi.com
-DOMAIN,hunyuan.ap-nanjing.tencentcloudapi.com
 DOMAIN,hunyuan.ap-seoul.tencentcloudapi.com
-DOMAIN,hunyuan.ap-shanghai-fsi.tencentcloudapi.com
-DOMAIN,hunyuan.ap-shanghai.tencentcloudapi.com
-DOMAIN,hunyuan.ap-shenzhen-fsi.tencentcloudapi.com
 DOMAIN,hunyuan.ap-singapore.tencentcloudapi.com
 DOMAIN,hunyuan.ap-tokyo.tencentcloudapi.com
 DOMAIN,hunyuan.eu-frankfurt.tencentcloudapi.com

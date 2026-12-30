@@ -82,7 +82,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [AI Intl](../sing-box/AI%20Intl.json) | 433 | 2 | 1 | 3 | 3 |
+| [AI Intl](../sing-box/AI%20Intl.json) | 425 | 2 | 1 | 3 | 3 |
 | [Games Intl](../sing-box/Games%20Intl.json) | 946 | 0 | 0 | 0 | 0 |
 | [News-Intl](../sing-box/News-Intl.json) | 1,488 | 0 | 0 | 0 | 0 |
 | [Media Intl](../sing-box/Media%20Intl.json) | 1,014 | 0 | 0 | 0 | 0 |
@@ -91,7 +91,9 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Crypto](../sing-box/Crypto.json) | 316 | 0 | 0 | 0 | 0 |
 | [Banks](../sing-box/Banks.json) | 851 | 0 | 0 | 0 | 0 |
 
-## 业务用途（4/26 含 IP）
+## 业务用途（3/25 含 IP）
+
+DoH 的 IP 覆盖见[网络服务与 DNS](#network)。
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -118,7 +120,6 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Emby](../sing-box/Emby.json) | 83 | 0 | 0 | 0 | 0 |
 | [Certificates](../sing-box/Certificates.json) | 227 | 0 | 0 | 0 | 0 |
 | [CDN](../sing-box/CDN.json) | 159 | 0 | 0 | 0 | 0 |
-| [DoH](../sing-box/DoH.json) | 118 | 9 | 6 | 15 | 15 |
 | [NTP](../sing-box/NTP.json) | 90 | 0 | 0 | 0 | 0 |
 | [Organizations](../sing-box/Organizations.json) | 137 | 0 | 0 | 0 | 0 |
 
@@ -128,14 +129,14 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Business Allow](../sing-box/Business%20Allow.json) | 28 | 0 | 0 | 0 | 0 |
 | [pcdn](../sing-box/pcdn.json) | 182 | 0 | 0 | 0 | 0 |
-| [Ads](../sing-box/Ads.json) | 4,487 | 0 | 0 | 0 | 0 |
-| [Trackers](../sing-box/Trackers.json) | 1,359 | 0 | 0 | 0 | 0 |
+| [Ads](../sing-box/Ads.json) | 4,488 | 0 | 0 | 0 | 0 |
+| [Trackers](../sing-box/Trackers.json) | 1,360 | 0 | 0 | 0 | 0 |
 | [Analytics](../sing-box/Analytics.json) | 55 | 0 | 0 | 0 | 0 |
 | [Telemetry](../sing-box/Telemetry.json) | 248 | 0 | 0 | 0 | 0 |
 | [WinSpy](../sing-box/WinSpy.json) | 7 | 0 | 0 | 0 | 0 |
 | [HTTPDNS](../sing-box/HTTPDNS.json) | 47 | 0 | 0 | 0 | 0 |
 | [Hijacking](../sing-box/Hijacking.json) | 2 | 0 | 0 | 0 | 0 |
-| [Privacy](../sing-box/Privacy.json) | 1,613 | 0 | 0 | 0 | 0 |
+| [Privacy](../sing-box/Privacy.json) | 1,614 | 0 | 0 | 0 | 0 |
 
 ## 直连（3/3 含 IP）
 
@@ -144,6 +145,8 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [China](../sing-box/China.json) | 48,611 | 4,166 | 1,308 | 5,474 | 5,408 |
 | [China-Native](../sing-box/China-Native.json) | 48,135 | 4,160 | 1,308 | 5,468 | 5,408 |
 | [Foreign Direct](../sing-box/Foreign%20Direct.json) | 478 | 6 | 0 | 6 | 6 |
+
+<a name="network"></a>
 
 ## 网络服务与 DNS（6/8 含 IP）
 
@@ -196,7 +199,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 - 只直连大陆本土业务和全国 IPv4、IPv6 网段时，选 **China-Native**。还要直连外企中国区业务和国外厂商要求直连的服务时，选 **China**。**Foreign Direct** 可单独订阅。
 - Apple 的品牌网段覆盖部分 APNs 和支付网关地址。单独分流时先放 APNs、Apple CN、Apple Pay，再放 Apple。Apple Pay 地址用于网站服务端访问生产网关。
 - Payments Intl 排除 Apple Pay 中国区网关及其专用 IP。Apple Pay 保留全球和中国区网关。Adyen 网段来自官方服务清单。
-- AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI 和 Kling AI，包括这些订阅中的国内和共享入口。
+- AI Intl 保留混元境外接口。混元大陆地区专用的腾讯云 API 由 Tencent Hunyuan 和大陆直连规则覆盖。混元共用接口和 ERNIE 博客云存储主机仍保留在 AI Intl。
 - 如果 AI Intl 和 China 或 China-Native 都能匹配同一域名，排在前面的规则生效。要给某个平台单独选线路，请把该平台的细则放在汇总前。模型共用同一接口时，域名规则无法区分具体模型。
 - HomeKit 仅覆盖可见的 `_hap._tcp.local` 发现名称。FaceTime 和 iMessage 的共享推送、身份服务和媒体流无法仅凭域名完全拆开。
 - Google 的 IP 清单排除 Google Cloud 客户网段。Amazon 目前仅收录 AWS Chime 会议地址，Cloudflare 仅收录公共解析器地址。

@@ -8,13 +8,13 @@
 
 [Quantumult X 订阅示例](订阅示例.conf)
 
-AI Intl 默认使用 `proxy`。如需直连混元国内入口或文心一言，请将 Tencent Hunyuan 或 Baidu AI 放在 AI Intl 前，保留订阅内的策略，不设置 `force-policy`。
+AI Intl 默认使用 `proxy`。订阅 Tencent Hunyuan 可按订阅内策略区分大陆和境外接口。文心一言如需直连，将 Baidu AI 放在 AI Intl 前。两份细则均应保留订阅内策略。
 
 ## 🌐 八类汇总
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 436 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AI%20Intl.list) | 2026/12/28 |
+| AI Intl | 428 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AI%20Intl.list) | 2026/12/30 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Games%20Intl.list) | 2026/12/23 |
 | News-Intl | 1,488 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/News-Intl.list) | 2026/12/29 |
 | Media Intl | 1,014 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Media%20Intl.list) | 2026/12/28 |
@@ -23,7 +23,7 @@ AI Intl 默认使用 `proxy`。如需直连混元国内入口或文心一言，�
 | Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Crypto.list) | 2026/12/25 |
 | Banks | 851 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Banks.list) | 2026/12/29 |
 
-AI Intl 也匹配混元国内接口和文心一言。与 China 或 China-Native 重叠时，排在前面的规则生效。
+AI Intl 保留混元境外接口。混元大陆地区专用的腾讯云 API 由 Tencent Hunyuan 细则覆盖，也保留在 China-Native 和 China。文心一言与直连订阅重叠时，排在前面的规则生效。
 
 原单家银行订阅已合并。香港改用 **Banks HK**，澳门改用 **Banks MO**，美国改用 **Banks US**。单独选线路时，把地区规则放在 Banks、银行品牌和 China 等直连规则之前。**Banks** 总表包含以上三个地区和其他地区的银行。
 
@@ -172,14 +172,14 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | :---: | :---: | :---: | :---: |
 | Business Allow | 28 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Business%20Allow.list) | 2026/12/12 |
 | pcdn | 272 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/pcdn.list) | 2026/12/25 |
-| Ads | 4,491 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ads.list) | 2026/12/29 |
-| Trackers | 1,359 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Trackers.list) | 2026/12/25 |
+| Ads | 4,492 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ads.list) | 2026/12/30 |
+| Trackers | 1,360 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Trackers.list) | 2026/12/30 |
 | Analytics | 55 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Analytics.list) | 2026/12/19 |
 | Telemetry | 248 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Telemetry.list) | 2026/12/29 |
 | WinSpy | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/WinSpy.list) | 2026/12/13 |
 | HTTPDNS | 47 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/HTTPDNS.list) | 2026/12/13 |
 | Hijacking | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Hijacking.list) | 2026/12/13 |
-| Privacy | 1,613 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Privacy.list) | 2026/12/29 |
+| Privacy | 1,614 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Privacy.list) | 2026/12/30 |
 
 [DNS 加速清单与异常应答过滤](../DNS/README.md) 仅用于解析设置。
 

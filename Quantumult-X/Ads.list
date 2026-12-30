@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/29
-# Rule Count: 4491
+# Updated: 2026/12/30
+# Rule Count: 4492
 
 host,1-1ads.com,reject
 host,101com.com,reject
@@ -2900,6 +2900,7 @@ host,shxtrk.com,reject
 host,sicksmash.com,reject
 host,signalayer.com,reject
 host,signalszone.com,reject
+host,sillyconfusion.com,reject
 host,sillyscrew.com,reject
 host,silvermob.com,reject
 host,simpleanalytics.io,reject

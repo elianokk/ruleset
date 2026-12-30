@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/28
-# Rule Count: 436
+# Updated: 2026/12/30
+# Rule Count: 428
 
 host,africa-south1-aiplatform.googleapis.com,proxy
 host,ai.byteplus.com,proxy
@@ -107,17 +107,9 @@ host,gspe1-ssl.ls.apple.com,proxy
 host,hatch.ecto1.ai,proxy
 host,hunyuan.ai.intl.tencentcloudapi.com,proxy
 host,hunyuan.ap-bangkok.tencentcloudapi.com,proxy
-host,hunyuan.ap-beijing.tencentcloudapi.com,proxy
-host,hunyuan.ap-chengdu.tencentcloudapi.com,proxy
-host,hunyuan.ap-chongqing.tencentcloudapi.com,proxy
-host,hunyuan.ap-guangzhou.tencentcloudapi.com,proxy
 host,hunyuan.ap-hongkong.tencentcloudapi.com,proxy
 host,hunyuan.ap-jakarta.tencentcloudapi.com,proxy
-host,hunyuan.ap-nanjing.tencentcloudapi.com,proxy
 host,hunyuan.ap-seoul.tencentcloudapi.com,proxy
-host,hunyuan.ap-shanghai-fsi.tencentcloudapi.com,proxy
-host,hunyuan.ap-shanghai.tencentcloudapi.com,proxy
-host,hunyuan.ap-shenzhen-fsi.tencentcloudapi.com,proxy
 host,hunyuan.ap-singapore.tencentcloudapi.com,proxy
 host,hunyuan.ap-tokyo.tencentcloudapi.com,proxy
 host,hunyuan.eu-frankfurt.tencentcloudapi.com,proxy

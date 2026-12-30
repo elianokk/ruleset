@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/29
-# Rule Count: 4491
+# Updated: 2026/12/30
+# Rule Count: 4492
 
 DOMAIN,1-1ads.com
 DOMAIN,101com.com
@@ -2900,6 +2900,7 @@ DOMAIN,shxtrk.com
 DOMAIN,sicksmash.com
 DOMAIN,signalayer.com
 DOMAIN,signalszone.com
+DOMAIN,sillyconfusion.com
 DOMAIN,sillyscrew.com
 DOMAIN,silvermob.com
 DOMAIN,simpleanalytics.io

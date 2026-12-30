@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/29
-# Rule Count: 1613
+# Updated: 2026/12/30
+# Rule Count: 1614
 
 DOMAIN,24log.com
 DOMAIN,24pm-affiliation.com
@@ -1072,6 +1072,7 @@ DOMAIN,shxtrk.com
 DOMAIN,sicksmash.com
 DOMAIN,signalayer.com
 DOMAIN,signalszone.com
+DOMAIN,sillyconfusion.com
 DOMAIN,sillyscrew.com
 DOMAIN,simpleanalytics.io
 DOMAIN,simplesafari.com

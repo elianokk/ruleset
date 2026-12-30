@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/29
-# Rule Count: 4492
+# Updated: 2026/12/30
+# Rule Count: 4493
 
 payload:
   - "DOMAIN,1-1ads.com"
@@ -2901,6 +2901,7 @@ payload:
   - "DOMAIN,sicksmash.com"
   - "DOMAIN,signalayer.com"
   - "DOMAIN,signalszone.com"
+  - "DOMAIN,sillyconfusion.com"
   - "DOMAIN,sillyscrew.com"
   - "DOMAIN,silvermob.com"
   - "DOMAIN,simpleanalytics.io"

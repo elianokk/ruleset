@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/28
-# Rule Count: 436
+# Updated: 2026/12/30
+# Rule Count: 428
 
 domain_set:
   - africa-south1-aiplatform.googleapis.com
@@ -108,17 +108,9 @@ domain_set:
   - hatch.ecto1.ai
   - hunyuan.ai.intl.tencentcloudapi.com
   - hunyuan.ap-bangkok.tencentcloudapi.com
-  - hunyuan.ap-beijing.tencentcloudapi.com
-  - hunyuan.ap-chengdu.tencentcloudapi.com
-  - hunyuan.ap-chongqing.tencentcloudapi.com
-  - hunyuan.ap-guangzhou.tencentcloudapi.com
   - hunyuan.ap-hongkong.tencentcloudapi.com
   - hunyuan.ap-jakarta.tencentcloudapi.com
-  - hunyuan.ap-nanjing.tencentcloudapi.com
   - hunyuan.ap-seoul.tencentcloudapi.com
-  - hunyuan.ap-shanghai-fsi.tencentcloudapi.com
-  - hunyuan.ap-shanghai.tencentcloudapi.com
-  - hunyuan.ap-shenzhen-fsi.tencentcloudapi.com
   - hunyuan.ap-singapore.tencentcloudapi.com
   - hunyuan.ap-tokyo.tencentcloudapi.com
   - hunyuan.eu-frankfurt.tencentcloudapi.com

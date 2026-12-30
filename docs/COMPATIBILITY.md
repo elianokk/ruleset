@@ -41,9 +41,9 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 
 Tencent Hunyuan 和 Kling AI 沿用原链接，匹配范围有所扩大。混元新增国际和共享接口，可灵新增 `kling.ai`。Baidu AI 收录文心和千帆国际服务的入口。
 
-AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI 和 Kling AI。如果这五个平台和其他 AI 服务使用同一条线路，订阅 AI Intl 即可。它也会匹配混元国内接口、Seed、文心和可灵的共享入口。
+AI Intl 汇总国际 AI 服务。混元大陆地区专用的腾讯云 API 须订阅 Tencent Hunyuan 或大陆直连规则。AI Intl 保留混元境外与共用接口、ERNIE 博客的云存储主机，以及符合既有范围的 Seed、文心和可灵入口。
 
-在 Quantumult X 中，AI Intl 默认使用 `proxy`。要让混元国内接口或文心一言直连，请将 Tencent Hunyuan 或 Baidu AI 放在 AI Intl 前，不设置 `force-policy`。Baidu AI 仅对 `wenxin.baidu.com` 及其子域使用 `direct`。
+在 Quantumult X 中，AI Intl 默认使用 `proxy`。保留 Tencent Hunyuan 和 Baidu AI 自带的策略。Baidu AI 放在 AI Intl 前时，`wenxin.baidu.com` 及其子域按细则直连。
 
 ## 各客户端收录了多少条规则
 
@@ -57,22 +57,22 @@ AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI
 | pcdn | Egern | 182 | 272 | 0 |
 | pcdn | Shadowrocket | 182 | 272 | 1 |
 | pcdn | sing-box | 182 | 272 | 0 |
-| Ads | Mihomo | 4,487 | 4,492 | 0 |
-| Ads | Stash | 4,487 | 4,492 | 0 |
-| Ads | Surge | 4,487 | 4,491 | 1 |
-| Ads | Loon | 4,487 | 4,491 | 1 |
-| Ads | Quantumult X | 4,487 | 4,491 | 1 |
-| Ads | Egern | 4,487 | 4,492 | 0 |
-| Ads | Shadowrocket | 4,487 | 4,491 | 1 |
-| Ads | sing-box | 4,487 | 4,492 | 0 |
-| Trackers | Mihomo | 1,359 | 1,359 | 0 |
-| Trackers | Stash | 1,359 | 1,359 | 0 |
-| Trackers | Surge | 1,359 | 1,359 | 0 |
-| Trackers | Loon | 1,359 | 1,359 | 0 |
-| Trackers | Quantumult X | 1,359 | 1,359 | 0 |
-| Trackers | Egern | 1,359 | 1,359 | 0 |
-| Trackers | Shadowrocket | 1,359 | 1,359 | 0 |
-| Trackers | sing-box | 1,359 | 1,359 | 0 |
+| Ads | Mihomo | 4,488 | 4,493 | 0 |
+| Ads | Stash | 4,488 | 4,493 | 0 |
+| Ads | Surge | 4,488 | 4,492 | 1 |
+| Ads | Loon | 4,488 | 4,492 | 1 |
+| Ads | Quantumult X | 4,488 | 4,492 | 1 |
+| Ads | Egern | 4,488 | 4,493 | 0 |
+| Ads | Shadowrocket | 4,488 | 4,492 | 1 |
+| Ads | sing-box | 4,488 | 4,493 | 0 |
+| Trackers | Mihomo | 1,360 | 1,360 | 0 |
+| Trackers | Stash | 1,360 | 1,360 | 0 |
+| Trackers | Surge | 1,360 | 1,360 | 0 |
+| Trackers | Loon | 1,360 | 1,360 | 0 |
+| Trackers | Quantumult X | 1,360 | 1,360 | 0 |
+| Trackers | Egern | 1,360 | 1,360 | 0 |
+| Trackers | Shadowrocket | 1,360 | 1,360 | 0 |
+| Trackers | sing-box | 1,360 | 1,360 | 0 |
 | Analytics | Mihomo | 55 | 55 | 0 |
 | Analytics | Stash | 55 | 55 | 0 |
 | Analytics | Surge | 55 | 55 | 0 |
@@ -113,14 +113,14 @@ AI Intl 完整收录 Alibaba AI Intl、Tencent Hunyuan、ByteDance AI、Baidu AI
 | Hijacking | Egern | 2 | 2 | 0 |
 | Hijacking | Shadowrocket | 2 | 2 | 0 |
 | Hijacking | sing-box | 2 | 2 | 0 |
-| Privacy | Mihomo | 1,613 | 1,613 | 0 |
-| Privacy | Stash | 1,613 | 1,613 | 0 |
-| Privacy | Surge | 1,613 | 1,613 | 0 |
-| Privacy | Loon | 1,613 | 1,613 | 0 |
-| Privacy | Quantumult X | 1,613 | 1,613 | 0 |
-| Privacy | Egern | 1,613 | 1,613 | 0 |
-| Privacy | Shadowrocket | 1,613 | 1,613 | 0 |
-| Privacy | sing-box | 1,613 | 1,613 | 0 |
+| Privacy | Mihomo | 1,614 | 1,614 | 0 |
+| Privacy | Stash | 1,614 | 1,614 | 0 |
+| Privacy | Surge | 1,614 | 1,614 | 0 |
+| Privacy | Loon | 1,614 | 1,614 | 0 |
+| Privacy | Quantumult X | 1,614 | 1,614 | 0 |
+| Privacy | Egern | 1,614 | 1,614 | 0 |
+| Privacy | Shadowrocket | 1,614 | 1,614 | 0 |
+| Privacy | sing-box | 1,614 | 1,614 | 0 |
 
 ## 各客户端订阅中略过的原式
 
