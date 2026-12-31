@@ -82,10 +82,10 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [AI Intl](../sing-box/AI%20Intl.json) | 424 | 2 | 1 | 3 | 3 |
+| [AI Intl](../sing-box/AI%20Intl.json) | 425 | 2 | 1 | 3 | 3 |
 | [Games Intl](../sing-box/Games%20Intl.json) | 946 | 0 | 0 | 0 | 0 |
 | [News-Intl](../sing-box/News-Intl.json) | 1,488 | 0 | 0 | 0 | 0 |
-| [Media Intl](../sing-box/Media%20Intl.json) | 1,014 | 0 | 0 | 0 | 0 |
+| [Media Intl](../sing-box/Media%20Intl.json) | 1,015 | 0 | 0 | 0 | 0 |
 | [Social Intl](../sing-box/Social%20Intl.json) | 854 | 11 | 5 | 16 | 13 |
 | [Payments Intl](../sing-box/Payments%20Intl.json) | 704 | 191 | 0 | 191 | 159 |
 | [Crypto](../sing-box/Crypto.json) | 316 | 0 | 0 | 0 | 0 |
@@ -97,7 +97,7 @@ DoH 的 IP 覆盖见[网络服务与 DNS](#network)。
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Developer](../sing-box/Developer.json) | 814 | 104 | 1 | 105 | 74 |
+| [Developer](../sing-box/Developer.json) | 815 | 104 | 1 | 105 | 74 |
 | [E-commerce](../sing-box/E-commerce.json) | 1,308 | 0 | 0 | 0 | 0 |
 | [Academic](../sing-box/Academic.json) | 482 | 0 | 0 | 0 | 0 |
 | [Cloud Storage](../sing-box/Cloud%20Storage.json) | 59 | 0 | 0 | 0 | 0 |
@@ -131,8 +131,8 @@ DoH 的 IP 覆盖见[网络服务与 DNS](#network)。
 | [pcdn](../sing-box/pcdn.json) | 182 | 0 | 0 | 0 | 0 |
 | [Ads](../sing-box/Ads.json) | 4,488 | 0 | 0 | 0 | 0 |
 | [Trackers](../sing-box/Trackers.json) | 1,360 | 0 | 0 | 0 | 0 |
-| [Analytics](../sing-box/Analytics.json) | 55 | 0 | 0 | 0 | 0 |
-| [Telemetry](../sing-box/Telemetry.json) | 246 | 0 | 0 | 0 | 0 |
+| [Analytics](../sing-box/Analytics.json) | 56 | 0 | 0 | 0 | 0 |
+| [Telemetry](../sing-box/Telemetry.json) | 247 | 0 | 0 | 0 | 0 |
 | [WinSpy](../sing-box/WinSpy.json) | 7 | 0 | 0 | 0 | 0 |
 | [HTTPDNS](../sing-box/HTTPDNS.json) | 47 | 0 | 0 | 0 | 0 |
 | [Hijacking](../sing-box/Hijacking.json) | 2 | 0 | 0 | 0 | 0 |
@@ -142,8 +142,8 @@ DoH 的 IP 覆盖见[网络服务与 DNS](#network)。
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [China](../sing-box/China.json) | 48,611 | 4,166 | 1,308 | 5,474 | 5,408 |
-| [China-Native](../sing-box/China-Native.json) | 48,135 | 4,160 | 1,308 | 5,468 | 5,408 |
+| [China](../sing-box/China.json) | 48,611 | 4,157 | 1,320 | 5,477 | 5,411 |
+| [China-Native](../sing-box/China-Native.json) | 48,135 | 4,151 | 1,320 | 5,471 | 5,411 |
 | [Foreign Direct](../sing-box/Foreign%20Direct.json) | 478 | 6 | 0 | 6 | 6 |
 
 <a name="network"></a>

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/31
-# Rule Count: 919
+# Rule Count: 920
 
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
@@ -622,6 +622,7 @@ DOMAIN-SUFFIX,polymerproject.org
 DOMAIN-SUFFIX,poshtestgallery.com
 DOMAIN-SUFFIX,postgresql.org
 DOMAIN-SUFFIX,postman.com
+DOMAIN-SUFFIX,protobuf.dev
 DOMAIN-SUFFIX,pub.dev
 DOMAIN-SUFFIX,putty.org
 DOMAIN-SUFFIX,pwabuilder.com

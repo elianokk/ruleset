@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/30
-# Rule Count: 55
+# Updated: 2026/12/31
+# Rule Count: 56
 
 domain_set:
   - analytics-adv.ozon.ru
@@ -42,6 +42,7 @@ domain_set:
   - stats.rustore.ru
   - stats.telega.info
   - stats.vk-portal.net
+  - stats.wp.com
   - www-google-analytics.l.google.com
 
 domain_suffix_set:

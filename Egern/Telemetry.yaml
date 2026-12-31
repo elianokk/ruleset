@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/30
-# Rule Count: 246
+# Updated: 2026/12/31
+# Rule Count: 247
 
 domain_set:
   - analytics-stage.wildberries.ru
@@ -67,6 +67,7 @@ domain_set:
   - stats.rustore.ru
   - stats.telega.info
   - stats.vk-portal.net
+  - stats.wp.com
   - tracing-http.megamarket.tech
   - update.crashlytics.com
   - web-analytics.wildberries.ru

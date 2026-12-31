@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 65
+# Updated: 2026/12/31
+# Rule Count: 66
 
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN-SUFFIX,beforeigners.com
 DOMAIN-SUFFIX,brightline.tv
 DOMAIN-SUFFIX,cinemax.com

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/31
-# Rule Count: 919
+# Rule Count: 920
 
 host,amp.akamaized.net,proxy
 host,android.googlesource.com,proxy
@@ -622,6 +622,7 @@ host-suffix,polymerproject.org,proxy
 host-suffix,poshtestgallery.com,proxy
 host-suffix,postgresql.org,proxy
 host-suffix,postman.com,proxy
+host-suffix,protobuf.dev,proxy
 host-suffix,pub.dev,proxy
 host-suffix,putty.org,proxy
 host-suffix,pwabuilder.com,proxy

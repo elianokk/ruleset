@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/30
-# Rule Count: 55
+# Updated: 2026/12/31
+# Rule Count: 56
 
 host,analytics-adv.ozon.ru,reject
 host,analytics-attribution-va.tiktok.com.edgekey.net,reject
@@ -41,6 +41,7 @@ host,stats.g.doubleclick.net,reject
 host,stats.rustore.ru,reject
 host,stats.telega.info,reject
 host,stats.vk-portal.net,reject
+host,stats.wp.com,reject
 host,www-google-analytics.l.google.com,reject
 host-suffix,adobestats.io,reject
 host-suffix,analytics-alv.google.com,reject

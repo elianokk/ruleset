@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/30
-# Rule Count: 55
+# Updated: 2026/12/31
+# Rule Count: 56
 
 DOMAIN,analytics-adv.ozon.ru
 DOMAIN,analytics-attribution-va.tiktok.com.edgekey.net
@@ -41,6 +41,7 @@ DOMAIN,stats.g.doubleclick.net
 DOMAIN,stats.rustore.ru
 DOMAIN,stats.telega.info
 DOMAIN,stats.vk-portal.net
+DOMAIN,stats.wp.com
 DOMAIN,www-google-analytics.l.google.com
 DOMAIN-SUFFIX,adobestats.io
 DOMAIN-SUFFIX,analytics-alv.google.com

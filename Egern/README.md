@@ -10,10 +10,10 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 427 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AI%20Intl.yaml) | 2026/12/30 |
+| AI Intl | 428 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/AI%20Intl.yaml) | 2026/12/31 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Games%20Intl.yaml) | 2026/12/23 |
 | News-Intl | 1,488 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/News-Intl.yaml) | 2026/12/29 |
-| Media Intl | 1,014 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Media%20Intl.yaml) | 2026/12/28 |
+| Media Intl | 1,015 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Media%20Intl.yaml) | 2026/12/31 |
 | Social Intl | 870 | 国际社交、即时通信与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Social%20Intl.yaml) | 2026/12/29 |
 | Payments Intl | 895 | 国际支付、收单、电子钱包与汇款服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Payments%20Intl.yaml) | 2026/12/25 |
 | Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Crypto.yaml) | 2026/12/25 |
@@ -107,7 +107,7 @@ AI Intl 保留混元境外接口。混元大陆地区专用的腾讯云 API 由 
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| Developer | 919 | 开发者平台、代码托管、构建和软件开发服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Developer.yaml) | 2026/12/31 |
+| Developer | 920 | 开发者平台、代码托管、构建和软件开发服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Developer.yaml) | 2026/12/31 |
 | E-commerce | 1,308 | 国际电商、零售与购物平台 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/E-commerce.yaml) | 2026/12/25 |
 | Academic | 482 | 学术出版、论文检索与研究服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Academic.yaml) | 2026/12/23 |
 | Cloud Storage | 59 | 网盘、文件同步与云端存储服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Cloud%20Storage.yaml) | 2026/12/23 |
@@ -140,8 +140,8 @@ AI Intl 保留混元境外接口。混元大陆地区专用的腾讯云 API 由 
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 54,085 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China.yaml) | 2026/12/25 |
-| China-Native | 53,603 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China-Native.yaml) | 2026/12/25 |
+| China | 54,088 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China.yaml) | 2026/12/31 |
+| China-Native | 53,606 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/China-Native.yaml) | 2026/12/31 |
 | Foreign Direct | 484 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Foreign%20Direct.yaml) | 2026/12/25 |
 
 ## 可选网络分流
@@ -170,8 +170,8 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | pcdn | 272 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/pcdn.yaml) | 2026/12/25 |
 | Ads | 4,493 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Ads.yaml) | 2026/12/30 |
 | Trackers | 1,360 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Trackers.yaml) | 2026/12/30 |
-| Analytics | 55 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Analytics.yaml) | 2026/12/30 |
-| Telemetry | 246 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Telemetry.yaml) | 2026/12/30 |
+| Analytics | 56 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Analytics.yaml) | 2026/12/31 |
+| Telemetry | 247 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Telemetry.yaml) | 2026/12/31 |
 | WinSpy | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/WinSpy.yaml) | 2026/12/13 |
 | HTTPDNS | 47 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/HTTPDNS.yaml) | 2026/12/13 |
 | Hijacking | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Hijacking.yaml) | 2026/12/13 |
@@ -1213,7 +1213,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Matrix | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Matrix.yaml) | 2026/12/13 |
 | Matrix Element | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Matrix%20Element.yaml) | 2026/12/11 |
 | Matters | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Matters.yaml) | 2026/12/11 |
-| Max HBO | 65 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Max%20HBO.yaml) | 2026/12/11 |
+| Max HBO | 66 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Max%20HBO.yaml) | 2026/12/31 |
 | Maybank MY | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Maybank%20MY.yaml) | 2026/12/14 |
 | Mayi HR | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/Mayi%20HR.yaml) | 2026/12/23 |
 | MBAlib | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Egern/MBAlib.yaml) | 2026/12/23 |

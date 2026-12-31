@@ -73,22 +73,22 @@ AI Intl 汇总国际 AI 服务。混元大陆地区专用的腾讯云 API 须订
 | Trackers | Egern | 1,360 | 1,360 | 0 |
 | Trackers | Shadowrocket | 1,360 | 1,360 | 0 |
 | Trackers | sing-box | 1,360 | 1,360 | 0 |
-| Analytics | Mihomo | 55 | 55 | 0 |
-| Analytics | Stash | 55 | 55 | 0 |
-| Analytics | Surge | 55 | 55 | 0 |
-| Analytics | Loon | 55 | 55 | 0 |
-| Analytics | Quantumult X | 55 | 55 | 0 |
-| Analytics | Egern | 55 | 55 | 0 |
-| Analytics | Shadowrocket | 55 | 55 | 0 |
-| Analytics | sing-box | 55 | 55 | 0 |
-| Telemetry | Mihomo | 246 | 246 | 0 |
-| Telemetry | Stash | 246 | 246 | 0 |
-| Telemetry | Surge | 246 | 246 | 0 |
-| Telemetry | Loon | 246 | 246 | 0 |
-| Telemetry | Quantumult X | 246 | 246 | 0 |
-| Telemetry | Egern | 246 | 246 | 0 |
-| Telemetry | Shadowrocket | 246 | 246 | 0 |
-| Telemetry | sing-box | 246 | 246 | 0 |
+| Analytics | Mihomo | 56 | 56 | 0 |
+| Analytics | Stash | 56 | 56 | 0 |
+| Analytics | Surge | 56 | 56 | 0 |
+| Analytics | Loon | 56 | 56 | 0 |
+| Analytics | Quantumult X | 56 | 56 | 0 |
+| Analytics | Egern | 56 | 56 | 0 |
+| Analytics | Shadowrocket | 56 | 56 | 0 |
+| Analytics | sing-box | 56 | 56 | 0 |
+| Telemetry | Mihomo | 247 | 247 | 0 |
+| Telemetry | Stash | 247 | 247 | 0 |
+| Telemetry | Surge | 247 | 247 | 0 |
+| Telemetry | Loon | 247 | 247 | 0 |
+| Telemetry | Quantumult X | 247 | 247 | 0 |
+| Telemetry | Egern | 247 | 247 | 0 |
+| Telemetry | Shadowrocket | 247 | 247 | 0 |
+| Telemetry | sing-box | 247 | 247 | 0 |
 | WinSpy | Mihomo | 7 | 7 | 0 |
 | WinSpy | Stash | 7 | 7 | 0 |
 | WinSpy | Surge | 7 | 7 | 0 |

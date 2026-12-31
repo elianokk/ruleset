@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2026/12/31
-# Rule Count: 919
+# Rule Count: 920
 
 domain_set:
   - amp.akamaized.net
@@ -625,6 +625,7 @@ domain_suffix_set:
   - poshtestgallery.com
   - postgresql.org
   - postman.com
+  - protobuf.dev
   - pub.dev
   - putty.org
   - pwabuilder.com

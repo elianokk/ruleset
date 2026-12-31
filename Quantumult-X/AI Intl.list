@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/30
-# Rule Count: 427
+# Updated: 2026/12/31
+# Rule Count: 428
 
 host,africa-south1-aiplatform.googleapis.com,proxy
 host,ai.byteplus.com,proxy
@@ -423,6 +423,7 @@ host-suffix,vibes.ai,proxy
 host-suffix,wenxin.baidu.com,proxy
 host-suffix,windsurf.build,proxy
 host-suffix,windsurf.com,proxy
+host-suffix,workbuddy.ai,proxy
 host-suffix,x.ai,proxy
 host-suffix,youmind.ai,proxy
 host-suffix,youmind.com,proxy
