@@ -228,7 +228,7 @@
         "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612302203/geosite.dat",
         "sha256": "e54bde4aa4815a0c31c1ce3d56b2c7a4d92bc91fe11156c61d99b644db9f6322"
       },
-      "v2fly_commit": "eb1a975c2602c0a031879c6754dd9b9fcaf99106",
+      "v2fly_commit": "a54b319844636541ebe75d7b0d35cf390cd631a6",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
       "sha256": "e05d029b301b230b40d04bb6f977bfbadf45e7a15b0995e150e205f0f219cb33",
       "size": 4591329,
@@ -253,13 +253,13 @@
           "GEOLOCATION-!CN": 27220
         }
       },
-      "github_run_id": "52922701515",
+      "github_run_id": "52933176171",
       "github_run_attempt": "1",
       "build_inventory_sha256": "d1874ae5e7ed6f0afff652ca19a25ac2c6dcaeb39837e5ca8c5d50b7c6a4d21a",
       "client_artifacts_sha256": "9e000640b798cead24eaf555a7cd1dea1b4bf6547e3392e5381227f8c3cd3e2c"
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
-  "run_id": "52922701515",
+  "run_id": "52933176171",
   "run_attempt": "1"
 }

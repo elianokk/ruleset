@@ -2001,7 +2001,7 @@
     "Geo/GeoIP.dat": "3886f20a9b8bc0f3e0eddac56b400f6d2a8ea1b31a2537d59e9872ae7826070d",
     "Geo/GeoSite.dat": "e05d029b301b230b40d04bb6f977bfbadf45e7a15b0995e150e205f0f219cb33",
     "Geo/README.md": "c70f7f1904b97ebabd947b39ff05030dcd5006ab89ecdd2e7c17982ae18d411b",
-    "Geo/manifest.json": "25e1ab31f1b6caed8a6ecf661ec4191b6bc9194c9830da0507ff593f1607b6aa",
+    "Geo/manifest.json": "f36f0cb004cfa862a800857550c487e3e195d2a4cd61a683d6d6fa9018edd0f3",
     "LICENSE": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b",
     "Loon/100BT.lsr": "a17df81c80b704763bd88757ba6439c95483e26ff77c7587426d9bd42347bc42",
     "Loon/114 Piaowu.lsr": "a3aa812130dd2117679f9125fa7a63c1d94421bb24eb6b637796047cdea38010",
@@ -13952,7 +13952,7 @@
     "docs/ICONS.md": "d537f550acd7419b69c67f659efa4b90de3cd75462a50d58f4619f4a37efd885",
     "docs/IP-COVERAGE.md": "007162c7bea6b5459a29ae33691968e226b19539c4c388d5c6e351320f096c57",
     "docs/IP-SOURCES.md": "2a7f31887c567f06b786eab724672d4b3914550942c6e6598e5bcc1b53dcd0c5",
-    "docs/SOURCES.md": "771dfd3bf969a506f458eaa4a93cda1550b619d95e0172b092ca8c16e1e8b714",
+    "docs/SOURCES.md": "c25f4a9f6c72c9b7cee5a096e2cb887cdddf5af89f356f4d0dc67eca943e6916",
     "docs/assets/categories/ai-intl.svg": "14958e62d5399fd84f2723619128212f13705b1300229fd1070a83b355e2b3a1",
     "docs/assets/categories/banks.svg": "48fe95f31997b5dea443e42ab1f95884c357d1897c54c729af28aae4f29d277d",
     "docs/assets/categories/crypto.svg": "92d285ebc2620a2e18c9c1e5a4f2b7673aff1d7cbbd9e06b5ca4dd9859306322",
@@ -17925,10 +17925,10 @@
     "sing-box/zuoyebang.srs": "2ef8bbc10f2b68e3114eee6a9f915da8c766fec830f2832a9aa140aa8e061416"
   },
   "repository": "elianokk/ruleset",
-  "run_id": "52922701515",
+  "run_id": "52933176171",
   "schema_version": 1,
-  "sources_ready_at": "2026-12-31T07:22:45Z",
-  "started_at": "2026-12-31T07:21:42Z",
+  "sources_ready_at": "2026-12-31T08:42:21Z",
+  "started_at": "2026-12-31T08:41:27Z",
   "status": "verified",
-  "verified_at": "2026-12-31T15:24:18.304963+08:00"
+  "verified_at": "2026-12-31T16:43:49.812683+08:00"
 }
