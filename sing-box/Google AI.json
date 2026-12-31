@@ -66,7 +66,6 @@
         "geminiweb-pa.clients.google.com",
         "geminiweb-pa.clients6.google.com",
         "googleads.g.doubleclick.net",
-        "i.ytimg.com",
         "jnn-pa.googleapis.com",
         "lh3.google.com",
         "lh3.googleusercontent.com",
@@ -111,9 +110,7 @@
         "www.google.com",
         "www.googleapis.com",
         "www.googletagmanager.com",
-        "www.gstatic.com",
-        "www.youtube.com",
-        "yt3.ggpht.com"
+        "www.gstatic.com"
       ],
       "domain_suffix": [
         "ai.dev",

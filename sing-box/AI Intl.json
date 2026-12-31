@@ -79,7 +79,6 @@
         "encrypted-tbn2.gstatic.com",
         "encrypted-tbn3.gstatic.com",
         "ernie-blog.cdn.bcebos.com",
-        "ernie.baidu.com",
         "eu-aiplatform.googleapis.com",
         "europe-central2-aiplatform.googleapis.com",
         "europe-north1-aiplatform.googleapis.com",
@@ -120,7 +119,6 @@
         "hunyuan.tencentcloudapi.com",
         "hunyuan3d.ai",
         "hy3d.tencent.ai",
-        "i.ytimg.com",
         "ideogram.ai",
         "imagine.meta.com",
         "inflection.ai",
@@ -206,8 +204,6 @@
         "www.pinecone.io",
         "www.together.ai",
         "www.udio.com",
-        "www.youtube.com",
-        "yt3.ggpht.com",
         "z.ai"
       ],
       "domain_suffix": [
@@ -422,7 +418,6 @@
         "v0.app",
         "v0.dev",
         "vibes.ai",
-        "wenxin.baidu.com",
         "windsurf.build",
         "windsurf.com",
         "workbuddy.ai",

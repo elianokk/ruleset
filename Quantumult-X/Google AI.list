@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/30
-# Rule Count: 149
+# Updated: 2027/01/01
+# Rule Count: 146
 
 host,africa-south1-aiplatform.googleapis.com,proxy
 host,ai.google,proxy
@@ -66,7 +66,6 @@ host,gemini.app.google,proxy
 host,geminiweb-pa.clients.google.com,proxy
 host,geminiweb-pa.clients6.google.com,proxy
 host,googleads.g.doubleclick.net,proxy
-host,i.ytimg.com,proxy
 host,jnn-pa.googleapis.com,proxy
 host,lh3.google.com,proxy
 host,lh3.googleusercontent.com,proxy
@@ -112,8 +111,6 @@ host,www.google.com,proxy
 host,www.googleapis.com,proxy
 host,www.googletagmanager.com,proxy
 host,www.gstatic.com,proxy
-host,www.youtube.com,proxy
-host,yt3.ggpht.com,proxy
 host-suffix,ai.dev,proxy
 host-suffix,ai.google.dev,proxy
 host-suffix,ai.studio,proxy

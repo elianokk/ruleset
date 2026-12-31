@@ -8,13 +8,13 @@
 
 [Quantumult X 订阅示例](订阅示例.conf)
 
-AI Intl 默认使用 `proxy`。订阅 Tencent Hunyuan 可按订阅内策略区分大陆和境外接口。文心一言如需直连，将 Baidu AI 放在 AI Intl 前。两份细则均应保留订阅内策略。
+AI Intl 默认使用 `proxy`。订阅 Tencent Hunyuan 可按订阅内策略区分大陆和境外接口。Baidu AI 内的文心助手入口直连，ERNIE 官网和千帆国际接口使用 proxy。保留订阅内策略，或只订阅 AI Intl 和 China 让 ERNIE 官网跟随 China。
 
 ## 🌐 八类汇总
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 428 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AI%20Intl.list) | 2026/12/31 |
+| AI Intl | 423 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AI%20Intl.list) | 2027/01/01 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Games%20Intl.list) | 2026/12/23 |
 | News-Intl | 1,488 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/News-Intl.list) | 2026/12/29 |
 | Media Intl | 1,015 | 国际影视、音乐、播客与非新闻直播 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Media%20Intl.list) | 2026/12/31 |
@@ -23,7 +23,9 @@ AI Intl 默认使用 `proxy`。订阅 Tencent Hunyuan 可按订阅内策略区�
 | Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Crypto.list) | 2026/12/25 |
 | Banks | 851 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Banks.list) | 2026/12/29 |
 
-AI Intl 保留混元境外接口。混元大陆地区专用的腾讯云 API 由 Tencent Hunyuan 细则覆盖，也保留在 China-Native 和 China。文心一言与直连订阅重叠时，排在前面的规则生效。
+**AI 与视频分流**　Gemini 访问 YouTube 的网页、缩略图和头像时，`www.youtube.com`、`i.ytimg.com` 和 `yt3.ggpht.com` 跟随 YouTube、Google 或 Media Intl。独立分流时请把 YouTube 放在 Google 和 Media Intl 前。希望文心助手和 ERNIE 官网走国内服务、千帆国际 API 走 AI 线路时，使用 AI Intl → China 即可。如另订 Baidu 或 Baidu AI，请留意整份指定策略会同时影响国内和国际入口。
+
+AI Intl 保留混元境外接口。混元大陆地区专用的腾讯云 API 由 Tencent Hunyuan 细则覆盖，也保留在 China-Native 和 China。将 Baidu AI 或 Baidu 整份指定直连时，请把 AI Intl 放在它们前面，以便千帆国际 API 走 AI 线路。
 
 原单家银行订阅已合并。香港改用 **Banks HK**，澳门改用 **Banks MO**，美国改用 **Banks US**。单独选线路时，把地区规则放在 Banks、银行品牌和 China 等直连规则之前。**Banks** 总表包含以上三个地区和其他地区的银行。
 
@@ -365,8 +367,8 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Backpack Wallet | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Backpack%20Wallet.list) | 2026/12/13 |
 | Bahamut | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bahamut.list) | 2026/12/11 |
 | Baichuan | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baichuan.list) | 2026/12/11 |
-| Baidu | 111 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu.list) | 2026/12/23 |
-| Baidu AI | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20AI.list) | 2026/12/21 |
+| Baidu | 114 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu.list) | 2027/01/01 |
+| Baidu AI | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20AI.list) | 2027/01/01 |
 | Baidu DuMate | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20DuMate.list) | 2026/12/11 |
 | Baidu Faxingbao | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20Faxingbao.list) | 2026/12/11 |
 | Baidu Miaoda | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20Miaoda.list) | 2026/12/11 |
@@ -869,7 +871,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Golang | 8 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Golang.list) | 2026/12/13 |
 | Goodreads | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Goodreads.list) | 2026/12/11 |
 | Google Account | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Google%20Account.list) | 2026/12/19 |
-| Google AI | 149 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Google%20AI.list) | 2026/12/30 |
+| Google AI | 146 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Google%20AI.list) | 2027/01/01 |
 | Google CN | 21 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Google%20CN.list) | 2026/12/13 |
 | Google Docs | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Google%20Docs.list) | 2026/12/13 |
 | Google Drive | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Google%20Drive.list) | 2026/12/13 |

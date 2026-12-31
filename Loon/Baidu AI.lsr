@@ -1,9 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/21
-# Rule Count: 4
+# Updated: 2027/01/01
+# Rule Count: 7
 
 DOMAIN,api.baiduqianfan.ai
+DOMAIN,chat.baidu.com
 DOMAIN,ernie-blog.cdn.bcebos.com
 DOMAIN,ernie.baidu.com
+DOMAIN,yiyan.baidu.com
+DOMAIN,yiyanstatic.cdn.bcebos.com
 DOMAIN-SUFFIX,wenxin.baidu.com

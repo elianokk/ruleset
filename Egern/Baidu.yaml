@@ -1,9 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 111
+# Updated: 2027/01/01
+# Rule Count: 114
 
 domain_set:
+  - api.baiduqianfan.ai
   - bce-doc-on.cdn.bcebos.com
   - dumall.com
   - m.suike.cn
@@ -11,10 +12,12 @@ domain_set:
   - paddlepaddle.org.cn
   - ppstream.com
   - psstatic.cdn.bcebos.com
+  - qianfan.baidubce.com
   - sts.bj.baidubce.com
   - suike.cn
   - www.dumall.com
   - www.paddlepaddle.org.cn
+  - yiyanstatic.cdn.bcebos.com
 
 domain_suffix_set:
   - 71.am

@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 111
+# Updated: 2027/01/01
+# Rule Count: 114
 
+DOMAIN,api.baiduqianfan.ai
 DOMAIN,bce-doc-on.cdn.bcebos.com
 DOMAIN,dumall.com
 DOMAIN,m.suike.cn
@@ -10,10 +11,12 @@ DOMAIN,ndstatic.cdn.bcebos.com
 DOMAIN,paddlepaddle.org.cn
 DOMAIN,ppstream.com
 DOMAIN,psstatic.cdn.bcebos.com
+DOMAIN,qianfan.baidubce.com
 DOMAIN,sts.bj.baidubce.com
 DOMAIN,suike.cn
 DOMAIN,www.dumall.com
 DOMAIN,www.paddlepaddle.org.cn
+DOMAIN,yiyanstatic.cdn.bcebos.com
 DOMAIN-SUFFIX,71.am
 DOMAIN-SUFFIX,71edge.com
 DOMAIN-SUFFIX,91.com

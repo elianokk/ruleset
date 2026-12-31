@@ -10,7 +10,7 @@
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
-| AI Intl | 428 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl-IP.mrs) | 2026/12/31 |
+| AI Intl | 423 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/AI%20Intl-IP.mrs) | 2027/01/01 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Games%20Intl.mrs) | 2026/12/23 |
 | News-Intl | 1,488 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/News-Intl.mrs) | 2026/12/29 |
 | Media Intl | 1,015 | 国际影视、音乐、播客与非新闻直播 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Media%20Intl.mrs) | 2026/12/31 |
@@ -19,7 +19,9 @@
 | Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Crypto.mrs) | 2026/12/25 |
 | Banks | 851 | 各国和地区的知名银行服务，排除中国大陆 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Banks.mrs) | 2026/12/29 |
 
-AI Intl 保留混元境外接口。混元大陆地区专用的腾讯云 API 由 Tencent Hunyuan 细则覆盖，也保留在 China-Native 和 China。文心一言与直连订阅重叠时，排在前面的规则生效。
+**AI 与视频分流**　Gemini 访问 YouTube 的网页、缩略图和头像时，`www.youtube.com`、`i.ytimg.com` 和 `yt3.ggpht.com` 跟随 YouTube、Google 或 Media Intl。独立分流时请把 YouTube 放在 Google 和 Media Intl 前。希望文心助手和 ERNIE 官网走国内服务、千帆国际 API 走 AI 线路时，使用 AI Intl → China 即可。如另订 Baidu 或 Baidu AI，请留意整份指定策略会同时影响国内和国际入口。
+
+AI Intl 保留混元境外接口。混元大陆地区专用的腾讯云 API 由 Tencent Hunyuan 细则覆盖，也保留在 China-Native 和 China。将 Baidu AI 或 Baidu 整份指定直连时，请把 AI Intl 放在它们前面，以便千帆国际 API 走 AI 线路。
 
 原单家银行订阅已合并。香港改用 **Banks HK**，澳门改用 **Banks MO**，美国改用 **Banks US**。单独选线路时，把地区规则放在 Banks、银行品牌和 China 等直连规则之前。**Banks** 总表包含以上三个地区和其他地区的银行。
 
@@ -361,8 +363,8 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Backpack Wallet | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Backpack%20Wallet.mrs) | 2026/12/13 |
 | Bahamut | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Bahamut.mrs) | 2026/12/11 |
 | Baichuan | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baichuan.mrs) | 2026/12/11 |
-| Baidu | 111 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baidu.mrs) | 2026/12/23 |
-| Baidu AI | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baidu%20AI.mrs) | 2026/12/21 |
+| Baidu | 114 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baidu.mrs) | 2027/01/01 |
+| Baidu AI | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baidu%20AI.mrs) | 2027/01/01 |
 | Baidu DuMate | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baidu%20DuMate.mrs) | 2026/12/11 |
 | Baidu Faxingbao | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baidu%20Faxingbao.mrs) | 2026/12/11 |
 | Baidu Miaoda | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Baidu%20Miaoda.mrs) | 2026/12/11 |
@@ -865,7 +867,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Golang | 8 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Golang.mrs) | 2026/12/13 |
 | Goodreads | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Goodreads.mrs) | 2026/12/11 |
 | Google Account | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Account.mrs) | 2026/12/19 |
-| Google AI | 149 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20AI.mrs) | 2026/12/30 |
+| Google AI | 146 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20AI.mrs) | 2027/01/01 |
 | Google CN | 21 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20CN.mrs) | 2026/12/13 |
 | Google Docs | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Docs.mrs) | 2026/12/13 |
 | Google Drive | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Google%20Drive.mrs) | 2026/12/13 |

@@ -41,9 +41,9 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 
 Tencent Hunyuan 和 Kling AI 沿用原链接，匹配范围有所扩大。混元新增国际和共享接口，可灵新增 `kling.ai`。Baidu AI 收录文心和千帆国际服务的入口。
 
-AI Intl 汇总国际 AI 服务。混元大陆地区专用的腾讯云 API 须订阅 Tencent Hunyuan 或大陆直连规则。AI Intl 保留混元境外与共用接口、ERNIE 博客的云存储主机，以及符合既有范围的 Seed、文心和可灵入口。
+AI Intl 汇总国际 AI 服务。混元大陆地区专用的腾讯云 API 须订阅 Tencent Hunyuan 或大陆直连规则。AI Intl 保留混元境外与共用接口、Seed、可灵及历史 ERNIE 博客主机。文心助手和 ERNIE 官网由 Baidu AI、Baidu 和国内规则覆盖。千帆国际 API 在 AI Intl、Baidu AI 和 Baidu 中均有精确规则。
 
-在 Quantumult X 中，AI Intl 默认使用 `proxy`。保留 Tencent Hunyuan 和 Baidu AI 自带的策略。Baidu AI 放在 AI Intl 前时，`wenxin.baidu.com` 及其子域按细则直连。
+在 Quantumult X 中，AI Intl 默认使用 `proxy`。保留 Tencent Hunyuan 和 Baidu AI 自带的策略。Baidu AI 中的文心助手三个入口直连，ERNIE 官网和千帆国际 API 使用 proxy。
 
 ## 各客户端收录了多少条规则
 

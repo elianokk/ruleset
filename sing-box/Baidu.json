@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "api.baiduqianfan.ai",
         "bce-doc-on.cdn.bcebos.com",
         "dumall.com",
         "m.suike.cn",
@@ -10,10 +11,12 @@
         "paddlepaddle.org.cn",
         "ppstream.com",
         "psstatic.cdn.bcebos.com",
+        "qianfan.baidubce.com",
         "sts.bj.baidubce.com",
         "suike.cn",
         "www.dumall.com",
-        "www.paddlepaddle.org.cn"
+        "www.paddlepaddle.org.cn",
+        "yiyanstatic.cdn.bcebos.com"
       ],
       "domain_suffix": [
         "71.am",

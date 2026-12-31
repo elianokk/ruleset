@@ -1,8 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 111
+# Updated: 2027/01/01
+# Rule Count: 114
 
+host,api.baiduqianfan.ai,proxy
 host,bce-doc-on.cdn.bcebos.com,direct
 host,dumall.com,direct
 host,m.suike.cn,direct
@@ -10,10 +11,12 @@ host,ndstatic.cdn.bcebos.com,direct
 host,paddlepaddle.org.cn,direct
 host,ppstream.com,direct
 host,psstatic.cdn.bcebos.com,direct
+host,qianfan.baidubce.com,direct
 host,sts.bj.baidubce.com,direct
 host,suike.cn,direct
 host,www.dumall.com,direct
 host,www.paddlepaddle.org.cn,direct
+host,yiyanstatic.cdn.bcebos.com,direct
 host-suffix,71.am,direct
 host-suffix,71edge.com,direct
 host-suffix,91.com,direct

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/31
-# Rule Count: 428
+# Updated: 2027/01/01
+# Rule Count: 423
 
 domain_set:
   - africa-south1-aiplatform.googleapis.com
@@ -80,7 +80,6 @@ domain_set:
   - encrypted-tbn2.gstatic.com
   - encrypted-tbn3.gstatic.com
   - ernie-blog.cdn.bcebos.com
-  - ernie.baidu.com
   - eu-aiplatform.googleapis.com
   - europe-central2-aiplatform.googleapis.com
   - europe-north1-aiplatform.googleapis.com
@@ -121,7 +120,6 @@ domain_set:
   - hunyuan.tencentcloudapi.com
   - hunyuan3d.ai
   - hy3d.tencent.ai
-  - i.ytimg.com
   - ideogram.ai
   - imagine.meta.com
   - inflection.ai
@@ -207,8 +205,6 @@ domain_set:
   - www.pinecone.io
   - www.together.ai
   - www.udio.com
-  - www.youtube.com
-  - yt3.ggpht.com
   - z.ai
 
 domain_suffix_set:
@@ -423,7 +419,6 @@ domain_suffix_set:
   - v0.app
   - v0.dev
   - vibes.ai
-  - wenxin.baidu.com
   - windsurf.build
   - windsurf.com
   - workbuddy.ai

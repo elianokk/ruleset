@@ -4,8 +4,11 @@
     {
       "domain": [
         "api.baiduqianfan.ai",
+        "chat.baidu.com",
         "ernie-blog.cdn.bcebos.com",
-        "ernie.baidu.com"
+        "ernie.baidu.com",
+        "yiyan.baidu.com",
+        "yiyanstatic.cdn.bcebos.com"
       ],
       "domain_suffix": [
         "wenxin.baidu.com"

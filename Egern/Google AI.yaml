@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/30
-# Rule Count: 149
+# Updated: 2027/01/01
+# Rule Count: 146
 
 domain_set:
   - africa-south1-aiplatform.googleapis.com
@@ -67,7 +67,6 @@ domain_set:
   - geminiweb-pa.clients.google.com
   - geminiweb-pa.clients6.google.com
   - googleads.g.doubleclick.net
-  - i.ytimg.com
   - jnn-pa.googleapis.com
   - lh3.google.com
   - lh3.googleusercontent.com
@@ -113,8 +112,6 @@ domain_set:
   - www.googleapis.com
   - www.googletagmanager.com
   - www.gstatic.com
-  - www.youtube.com
-  - yt3.ggpht.com
 
 domain_suffix_set:
   - ai.dev

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/31
-# Rule Count: 428
+# Updated: 2027/01/01
+# Rule Count: 423
 
 host,africa-south1-aiplatform.googleapis.com,proxy
 host,ai.byteplus.com,proxy
@@ -79,7 +79,6 @@ host,encrypted-tbn1.gstatic.com,proxy
 host,encrypted-tbn2.gstatic.com,proxy
 host,encrypted-tbn3.gstatic.com,proxy
 host,ernie-blog.cdn.bcebos.com,proxy
-host,ernie.baidu.com,proxy
 host,eu-aiplatform.googleapis.com,proxy
 host,europe-central2-aiplatform.googleapis.com,proxy
 host,europe-north1-aiplatform.googleapis.com,proxy
@@ -120,7 +119,6 @@ host,hunyuan.sa-saopaulo.tencentcloudapi.com,proxy
 host,hunyuan.tencentcloudapi.com,proxy
 host,hunyuan3d.ai,proxy
 host,hy3d.tencent.ai,proxy
-host,i.ytimg.com,proxy
 host,ideogram.ai,proxy
 host,imagine.meta.com,proxy
 host,inflection.ai,proxy
@@ -206,8 +204,6 @@ host,www.gstatic.com,proxy
 host,www.pinecone.io,proxy
 host,www.together.ai,proxy
 host,www.udio.com,proxy
-host,www.youtube.com,proxy
-host,yt3.ggpht.com,proxy
 host,z.ai,proxy
 host-suffix,agentclientprotocol.com,proxy
 host-suffix,ai.dev,proxy
@@ -420,7 +416,6 @@ host-suffix,us-east-1.maas.aliyuncs.com,proxy
 host-suffix,v0.app,proxy
 host-suffix,v0.dev,proxy
 host-suffix,vibes.ai,proxy
-host-suffix,wenxin.baidu.com,proxy
 host-suffix,windsurf.build,proxy
 host-suffix,windsurf.com,proxy
 host-suffix,workbuddy.ai,proxy

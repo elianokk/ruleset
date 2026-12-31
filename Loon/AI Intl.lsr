@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/31
-# Rule Count: 428
+# Updated: 2027/01/01
+# Rule Count: 423
 
 DOMAIN,africa-south1-aiplatform.googleapis.com
 DOMAIN,ai.byteplus.com
@@ -79,7 +79,6 @@ DOMAIN,encrypted-tbn1.gstatic.com
 DOMAIN,encrypted-tbn2.gstatic.com
 DOMAIN,encrypted-tbn3.gstatic.com
 DOMAIN,ernie-blog.cdn.bcebos.com
-DOMAIN,ernie.baidu.com
 DOMAIN,eu-aiplatform.googleapis.com
 DOMAIN,europe-central2-aiplatform.googleapis.com
 DOMAIN,europe-north1-aiplatform.googleapis.com
@@ -120,7 +119,6 @@ DOMAIN,hunyuan.sa-saopaulo.tencentcloudapi.com
 DOMAIN,hunyuan.tencentcloudapi.com
 DOMAIN,hunyuan3d.ai
 DOMAIN,hy3d.tencent.ai
-DOMAIN,i.ytimg.com
 DOMAIN,ideogram.ai
 DOMAIN,imagine.meta.com
 DOMAIN,inflection.ai
@@ -206,8 +204,6 @@ DOMAIN,www.gstatic.com
 DOMAIN,www.pinecone.io
 DOMAIN,www.together.ai
 DOMAIN,www.udio.com
-DOMAIN,www.youtube.com
-DOMAIN,yt3.ggpht.com
 DOMAIN,z.ai
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.dev
@@ -420,7 +416,6 @@ DOMAIN-SUFFIX,us-east-1.maas.aliyuncs.com
 DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
-DOMAIN-SUFFIX,wenxin.baidu.com
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
 DOMAIN-SUFFIX,workbuddy.ai
