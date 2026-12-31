@@ -35,15 +35,32 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | 美国单家银行（含 Varo Bank） | Banks US | `BANKS-US` | 原 12 份订阅及核实过的美国业务入口 |
 | BNU MO | Banks MO | `BANKS-MO` | 已核实的澳门银行入口，含跨地区银行的澳门业务 |
 | Facebook Messenger | Facebook | `FACEBOOK` | Facebook 主站和 Messenger。Communication 仍只收录其中的 Messenger 域名 |
-| Baidu Wenxin | Baidu AI | `BAIDU-AI` | 文心一言、ERNIE 和千帆国际接口 |
+| Baidu Wenxin | Baidu AI | `BAIDU-AI` | 文心助手、ERNIE 和千帆国际接口 |
 | Qwen Intl | Alibaba AI Intl | `ALIBABA-AI-INTL` | 通义千问与阿里云 Model Studio 的国际入口 |
 | ByteDance AI Intl | ByteDance AI | `BYTEDANCE-AI` | 原国际服务、BytePlus ModelArk 和 Seed 共享入口 |
 
-Tencent Hunyuan 和 Kling AI 沿用原链接，匹配范围有所扩大。混元新增国际和共享接口，可灵新增 `kling.ai`。Baidu AI 收录文心和千帆国际服务的入口。
+Tencent Hunyuan 和 Kling AI 沿用原链接。混元新增国际和共享接口，可灵新增 `kling.ai`。
 
-AI Intl 汇总国际 AI 服务。混元大陆地区专用的腾讯云 API 须订阅 Tencent Hunyuan 或大陆直连规则。AI Intl 保留混元境外与共用接口、Seed、可灵及历史 ERNIE 博客主机。文心助手和 ERNIE 官网由 Baidu AI、Baidu 和国内规则覆盖。千帆国际 API 在 AI Intl、Baidu AI 和 Baidu 中均有精确规则。
+### YouTube 和百度 AI 怎么分流
 
-在 Quantumult X 中，AI Intl 默认使用 `proxy`。保留 Tencent Hunyuan 和 Baidu AI 自带的策略。Baidu AI 中的文心助手三个入口直连，ERNIE 官网和千帆国际 API 使用 proxy。
+要把 YouTube 和国际 AI 分开，同时让文心助手走国内线路，可按 **YouTube → AI Intl → China** 排列这三份订阅。同时订阅 Google 或 Media Intl 时，把它们放在 YouTube 后面。
+
+按这个顺序，文心助手和 ERNIE 官网匹配 China，千帆国际接口 `api.baiduqianfan.ai` 匹配 AI Intl。无需另订 Baidu AI 或 Baidu。两者都包含国内和国际入口，若排在前面并指定同一策略，这些入口就会走同一条线路。
+
+Google 的 [Gemini 应用防火墙设置](https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings?hl=zh-cn) 要求放行 `www.youtube.com`、`i.ytimg.com` 和 `yt3.ggpht.com`，未要求它们与 Gemini 使用同一出口。这三个主机已从 Google AI 和 AI Intl 移除。只订阅 AI 规则时，请确认其他规则仍允许访问它们。
+
+| 主机 | 可匹配的订阅 |
+| :---: | :---: |
+| 上述三个 YouTube 主机 | YouTube、Google、Media Intl |
+| `wenxin.baidu.com` 及其子域、`chat.baidu.com`、`yiyan.baidu.com`、`ernie.baidu.com` | Baidu AI、Baidu、China-Native、China |
+| `qianfan.baidubce.com`（千帆国内 API） | Baidu Qianfan、Baidu、China-Native、China |
+| `api.baiduqianfan.ai`（千帆国际 API） | AI Intl、Baidu AI、Baidu |
+| `yiyanstatic.cdn.bcebos.com`（ERNIE 静态资源） | Baidu AI、Baidu |
+| `ernie-blog.cdn.bcebos.com`（旧博客资源，保留原规则） | AI Intl、Baidu AI |
+
+AI Intl 仍收录混元的境外和共用接口，以及 Seed、可灵的部分域名。混元大陆专用接口可用 Tencent Hunyuan 或 China 匹配。
+
+Quantumult X 默认用 `proxy` 处理 AI Intl。按示例订阅时，文心助手和 ERNIE 官网随 China 直连。如果先匹配 Baidu AI 并保留订阅内策略，文心助手仍直连，ERNIE 官网和千帆国际 API 则走 `proxy`。Tencent Hunyuan 也可按订阅内策略区分大陆和境外接口。
 
 ## 各客户端收录了多少条规则
 

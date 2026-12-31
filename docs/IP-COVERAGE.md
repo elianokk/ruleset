@@ -199,7 +199,7 @@ DoH 的 IP 覆盖见[网络服务与 DNS](#network)。
 - 只直连大陆本土业务和全国 IPv4、IPv6 网段时，选 **China-Native**。还要直连外企中国区业务和国外厂商要求直连的服务时，选 **China**。**Foreign Direct** 可单独订阅。
 - Apple 的品牌网段覆盖部分 APNs 和支付网关地址。单独分流时先放 APNs、Apple CN、Apple Pay，再放 Apple。Apple Pay 地址用于网站服务端访问生产网关。
 - Payments Intl 排除 Apple Pay 中国区网关及其专用 IP。Apple Pay 保留全球和中国区网关。Adyen 网段来自官方服务清单。
-- AI Intl 保留混元境外接口。混元大陆地区专用的腾讯云 API 由 Tencent Hunyuan 和大陆直连规则覆盖。混元共用接口和 ERNIE 历史博客主机按逐条审核结果保留。产品合并不自动赋予国内或共享成员国际分流资格。
+- AI Intl 只从标为国际服务的 AI 规则中合并 IP 网段。即使国内和国际接口共用一份产品订阅，国内接口的网段也不会随之加入 AI Intl。
 - 如果 AI Intl 和 China 或 China-Native 都能匹配同一域名，排在前面的规则生效。要给某个平台单独选线路，请把该平台的细则放在汇总前。模型共用同一接口时，域名规则无法区分具体模型。
 - HomeKit 仅覆盖可见的 `_hap._tcp.local` 发现名称。FaceTime 和 iMessage 的共享推送、身份服务和媒体流无法仅凭域名完全拆开。
 - Google 的 IP 清单排除 Google Cloud 客户网段。Amazon 目前仅收录 AWS Chime 会议地址，Cloudflare 仅收录公共解析器地址。

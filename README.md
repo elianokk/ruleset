@@ -45,7 +45,9 @@
 
 要给某个产品单独选线路，把它的细则放在汇总规则前。例如先匹配 **Google AI**，再匹配 **AI Intl**。
 
-**AI 与视频分流**　Gemini 访问 YouTube 的网页、缩略图和头像时，`www.youtube.com`、`i.ytimg.com` 和 `yt3.ggpht.com` 跟随 YouTube、Google 或 Media Intl。独立分流时请把 YouTube 放在 Google 和 Media Intl 前。希望文心助手和 ERNIE 官网走国内服务、千帆国际 API 走 AI 线路时，使用 AI Intl → China 即可。如另订 Baidu 或 Baidu AI，请留意整份指定策略会同时影响国内和国际入口。
+要把 YouTube 和国际 AI 分开，同时让文心助手走国内线路，可按 **YouTube → AI Intl → China** 排列这三份订阅。同时订阅 Google 或 Media Intl 时，把它们放在 YouTube 后面。
+
+按这个顺序，文心助手和 ERNIE 官网匹配 China，千帆国际接口 `api.baiduqianfan.ai` 匹配 AI Intl。无需另订 Baidu AI 或 Baidu。两者都包含国内和国际入口，若排在前面并指定同一策略，这些入口就会走同一条线路。
 
 | 规则 | 条数 | <img src="icons/Mihomo.png" width="22" height="22" alt=""><br><sub>Mihomo</sub> | <img src="icons/Stash.png" width="22" height="22" alt=""><br><sub>Stash</sub> | <img src="icons/Surge%205.png" width="22" height="22" alt=""><br><sub>Surge</sub> | <img src="icons/Loon.png" width="22" height="22" alt=""><br><sub>Loon</sub> | <img src="icons/Quantumult%20X.png" width="22" height="22" alt=""><br><sub>Quantumult X</sub> | <img src="icons/Egern.png" width="22" height="22" alt=""><br><sub>Egern</sub> | <img src="icons/Shadowrocket.png" width="22" height="22" alt=""><br><sub>Shadowrocket</sub> | <img src="icons/sing-box%20MT.png" width="22" height="22" alt=""><br><sub>sing-box</sub> |
 | :--- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
