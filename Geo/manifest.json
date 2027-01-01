@@ -222,21 +222,21 @@
     "GeoSite.dat": {
       "source": "repository rules with native attributes and selected Loyalsoldier groups",
       "source_url": "https://github.com/elianokk/ruleset",
-      "version": "ea93e4bf5c301ef5",
+      "version": "911ae9547b2b3922",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
         "tag": "202612312203",
         "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612312203/geosite.dat",
         "sha256": "908330c5c5a0febb2049a21e38399638171241d2f8ddd8b8b71f42acad227243"
       },
-      "v2fly_commit": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+      "v2fly_commit": "0630bc5add4855e5565b08ecc986ff6903164420",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
-      "sha256": "ea93e4bf5c301ef5d44ae06660704ffaafc391e347ec345a71b5d5990a2b9fce",
-      "size": 4613687,
+      "sha256": "911ae9547b2b39229db0f37aa08ce57ef2da9662bb193086d204b7f38dee7fa1",
+      "size": 4613762,
       "validation": {
         "service_and_category_groups": 1981,
         "client_groups": 1976,
-        "domain_records": 235873,
+        "domain_records": 235876,
         "native_attributes": {
           "!cn": 200,
           "ads": 3819,
@@ -254,13 +254,13 @@
           "GEOLOCATION-!CN": 27221
         }
       },
-      "github_run_id": "53067723084",
+      "github_run_id": "53084979436",
       "github_run_attempt": "1",
-      "build_inventory_sha256": "7dd27ceb4383b7f4ff2d523a81c18d9384e738b2673bf43c3f52e75edf90d14a",
-      "client_artifacts_sha256": "da358c49a985f287770bde4a1ae9a55da581fa4a19f086f0b9a56e8ffe34b524"
+      "build_inventory_sha256": "c134b683ac12fc51c31ca8f7b1a2c8068f8cbf545bfbfb099e7bc597c56beb52",
+      "client_artifacts_sha256": "32fbbf34177d0a2020a45b2d7044c626f4d69f1dccd69b1b75a512e1331e4a87"
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
-  "run_id": "53067723084",
+  "run_id": "53084979436",
   "run_attempt": "1"
 }

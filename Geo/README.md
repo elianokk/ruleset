@@ -23,9 +23,12 @@ GeoSite 分组名使用大写字母，空格换成连字符。例如，Google AI
 | :---: | :---: |
 | `geosite:cn` | 与 `CHINA` 一致，含本土和外企中国区直连域名 |
 | `geosite:category-ads-all` | 与 `ADS` 一致，排除业务必需清单覆盖的域名及其子域 |
-| `geosite:category-ai-!cn` | 与 `AI-INTL` 一致，含千帆国际 API。文心助手和 ERNIE 官网可用 `CHINA` 匹配，混元大陆专用接口可用 `TENCENT-HUNYUAN` 匹配 |
+| `geosite:ai` | 国内 AI，只匹配清单中的完整域名。要单独选线路，把它放在 `CHINA` 或 `CHINA-NATIVE` 前面 |
+| `geosite:ai-intl`、`geosite:category-ai-!cn` | 国际 AI，含千帆国际接口。两种写法都对应 `AI-INTL`，任选一种即可 |
 | `geosite:gfw`、`geosite:geolocation-!cn` | 两个独立的上游分组，按需启用。品牌中国区和直连例外应放在它们之前 |
 | `geosite:google@cn`、`geosite:apple@cn` | 在对应品牌范围内只选带 `cn` 属性的记录。需要本仓库中国区细则时使用 `GOOGLE-CN`、`APPLE-CN` |
+
+按 `AI` → `AI-INTL` → `CHINA` 排列时，文心助手 `wenxin.baidu.com` 匹配 `AI`，千帆国际接口 `api.baiduqianfan.ai` 匹配 `AI-INTL`，ERNIE 官网 `ernie.baidu.com` 匹配 `CHINA`。要单独分流混元，把 `TENCENT-HUNYUAN` 放在这三组前面。
 
 选用 `ADS` 时，将它设为拒绝，放在品牌和直连汇总之前。即使不启用 `BUSINESS-ALLOW`，`ADS` 也不会拦截名单覆盖的域名及其子域。如需单独分流，可启用 `BUSINESS-ALLOW`，按业务选择直连或代理。同一组的两个名称选一个即可。
 

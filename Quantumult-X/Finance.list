@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 1387
+# Updated: 2027/01/01
+# Rule Count: 1389
 
 host,lemonadefi.app.link,proxy
 host,standchartbank.sc.omtrdc.net,proxy
@@ -34,6 +34,7 @@ host-suffix,akibank.ru,proxy
 host-suffix,akita-bank.co.jp,proxy
 host-suffix,albank.ru,proxy
 host-suffix,alefbank.com,proxy
+host-suffix,alfa.fp.f6.security,proxy
 host-suffix,alfa.me,proxy
 host-suffix,alfabank.ru,proxy
 host-suffix,alfabank.sale,proxy
@@ -1179,6 +1180,7 @@ host-suffix,vlbb.ru,proxy
 host-suffix,vtb-direct.com,proxy
 host-suffix,vtb-grants.fut.ru,proxy
 host-suffix,vtb.com,proxy
+host-suffix,vtb.fp.f6.security,proxy
 host-suffix,vtb.ru,proxy
 host-suffix,vtbbo.ru,proxy
 host-suffix,vtbglobalperspectives.com,proxy

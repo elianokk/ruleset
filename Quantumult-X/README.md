@@ -8,8 +8,6 @@
 
 [Quantumult X 订阅示例](订阅示例.conf)
 
-Quantumult X 默认用 `proxy` 处理 AI Intl。按示例订阅时，文心助手和 ERNIE 官网随 China 直连。如果先匹配 Baidu AI 并保留订阅内策略，文心助手仍直连，ERNIE 官网和千帆国际 API 则走 `proxy`。Tencent Hunyuan 也可按订阅内策略区分大陆和境外接口。
-
 ## 🌐 分类汇总
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
@@ -22,19 +20,26 @@ Quantumult X 默认用 `proxy` 处理 AI Intl。按示例订阅时，文心助�
 | Social Intl | 870 | 国际社交、即时通信与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Social%20Intl.list) | 2026/12/29 |
 | Payments Intl | 895 | 国际支付、收单、电子钱包与汇款服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Payments%20Intl.list) | 2026/12/25 |
 | Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Crypto.list) | 2026/12/25 |
-| Banks | 851 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Banks.list) | 2026/12/29 |
+| Banks | 853 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Banks.list) | 2027/01/01 |
 
-如果已用 **China-Native** 或 **China** 直连国内服务，无需再订阅 **AI**。想给国内 AI 单独选线路时，把 **AI** 放在品牌和直连汇总之前。Quantumult X 的 AI 规则默认使用 `direct`。
+已经用 **China** 或 **China-Native** 直连国内服务，就不用再订阅 **AI**。这两份规则都覆盖 **AI** 里的全部域名。想给国内 AI 单独选线路，把 **AI** 放在品牌和直连规则前面。
+
+| 国内 AI 怎么走 | 订阅顺序（从上到下） | 文心助手 `wenxin.baidu.com` | ERNIE 官网 `ernie.baidu.com` |
+| :---: | :---: | :---: | :---: |
+| 统一直连 | YouTube → AI Intl → China | China | China |
+| 单独选线路 | YouTube → AI → AI Intl → China | AI | China |
+
+如果还订阅了 Google 或 Media Intl，把 YouTube 放在它们前面。
+
+两种排法都不用另订 Baidu AI 或 Baidu。如果先匹配 Baidu AI 或 Baidu，并给整份订阅指定同一策略，文心助手和千帆国际接口就会走同一条线路。
 
 千帆国内接口 `qianfan.baidubce.com` 和百度搭子接口 `api.dumate.cn` 匹配 AI，千帆国际接口 `api.baiduqianfan.ai` 匹配 AI Intl。文心下载页 `yiyanapp.baidu.com` 同时匹配 AI 和 Baidu AI。
 
-AI 只匹配已核实的完整域名。智能体访问第三方网站时，仍按该网站的分流规则处理。
+AI 只匹配清单里的完整域名。比如 `open.workbuddy.cn` 匹配 AI。WorkBuddy 访问第三方网站时，按该网站的规则分流。
 
-要把 YouTube 和国际 AI 分开，同时让文心助手走国内线路，可按 **YouTube → AI Intl → China** 排列这三份订阅。同时订阅 Google 或 Media Intl 时，把它们放在 YouTube 后面。
+Quantumult X 示例默认用 China 直连国内服务，用 AI Intl 代理国际 AI 请求。YouTube 和 AI 两行默认关闭。取消注释后，YouTube 用 `proxy`，AI 用 `direct`。要换线路，把 `force-policy` 改成本机的策略名。
 
-按这个顺序，文心助手和 ERNIE 官网匹配 China，千帆国际接口 `api.baiduqianfan.ai` 匹配 AI Intl。无需另订 Baidu AI 或 Baidu。两者都包含国内和国际入口，若排在前面并指定同一策略，这些入口就会走同一条线路。
-
-混元境外接口和共用接口收录在 AI Intl。大陆专用接口由 AI、Tencent Hunyuan、China-Native 和 China 覆盖。
+示例把 Baidu AI 和 Tencent Hunyuan 放在 AI 前面。启用 Baidu AI 后，文心助手直连，ERNIE 官网和千帆国际接口走代理。启用 Tencent Hunyuan 后，混元大陆专用接口直连，境外和共用接口走代理。
 
 原单家银行订阅已合并。香港改用 **Banks HK**，澳门改用 **Banks MO**，美国改用 **Banks US**。单独选线路时，把地区规则放在 Banks、银行品牌和 China 等直连规则之前。**Banks** 总表包含以上三个地区和其他地区的银行。
 
@@ -138,7 +143,7 @@ AI 只匹配已核实的完整域名。智能体访问第三方网站时，仍�
 | Web Archive | 18 | 网页存档与历史快照 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Web%20Archive.list) | 2026/12/20 |
 | Containers | 9 | 容器镜像仓库 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Containers.list) | 2026/12/13 |
 | Tech Media | 31 | 科技媒体与开发者资讯 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tech%20Media.list) | 2026/12/15 |
-| Finance | 1,387 | 券商、金融平台及部分银行与支付服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Finance.list) | 2026/12/23 |
+| Finance | 1,389 | 券商、金融平台及部分银行与支付服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Finance.list) | 2027/01/01 |
 | Antivirus | 69 | 安全软件与病毒库服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Antivirus.list) | 2026/12/23 |
 | DDNS | 111 | 动态域名服务，可能包含用户自建站点 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/DDNS.list) | 2026/12/13 |
 | VoIP | 3 | 网络电话服务，目前仅含 Talkatone | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/VoIP.list) | 2026/12/15 |
@@ -166,7 +171,7 @@ LAN、PrivateTracker 和 STUN 可分别指定线路，均不在 Privacy 中。�
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
 | LAN | 142 | 局域网、私网和保留地址，按域名及 IP/CIDR 匹配 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/LAN.list) | 2026/12/21 |
-| PrivateTracker | 322 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/PrivateTracker.list) | 2026/12/27 |
+| PrivateTracker | 321 | 私有 BT 站点和已登记的 Tracker，不涵盖所有下载连接 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/PrivateTracker.list) | 2027/01/01 |
 | STUN | 359 | 帮助语音、视频和联机应用检查连接，按域名匹配 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/STUN.list) | 2026/12/13 |
 
 ## 🛡️ 放行与拦截

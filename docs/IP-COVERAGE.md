@@ -78,10 +78,11 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [McDonalds](../sing-box/McDonalds.json) | 43 | 0 | 0 | 0 | 0 |
 | [Starbucks](../sing-box/Starbucks.json) | 67 | 0 | 0 | 0 | 0 |
 
-## 八类汇总（3/8 含 IP）
+## 分类汇总（3/9 含 IP）
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
+| [AI](../sing-box/AI.json) | 291 | 0 | 0 | 0 | 0 |
 | [AI Intl](../sing-box/AI%20Intl.json) | 420 | 2 | 1 | 3 | 3 |
 | [Games Intl](../sing-box/Games%20Intl.json) | 946 | 0 | 0 | 0 | 0 |
 | [News-Intl](../sing-box/News-Intl.json) | 1,488 | 0 | 0 | 0 | 0 |
@@ -89,7 +90,7 @@ IP 合计为 0 时，订阅仍可按域名等条件匹配。统计排除共享 C
 | [Social Intl](../sing-box/Social%20Intl.json) | 854 | 11 | 5 | 16 | 13 |
 | [Payments Intl](../sing-box/Payments%20Intl.json) | 704 | 191 | 0 | 191 | 159 |
 | [Crypto](../sing-box/Crypto.json) | 316 | 0 | 0 | 0 | 0 |
-| [Banks](../sing-box/Banks.json) | 851 | 0 | 0 | 0 | 0 |
+| [Banks](../sing-box/Banks.json) | 853 | 0 | 0 | 0 | 0 |
 
 ## 业务用途（3/25 含 IP）
 
@@ -113,7 +114,7 @@ DoH 的 IP 覆盖见[网络服务与 DNS](#network)。
 | [Web Archive](../sing-box/Web%20Archive.json) | 18 | 0 | 0 | 0 | 0 |
 | [Containers](../sing-box/Containers.json) | 9 | 0 | 0 | 0 | 0 |
 | [Tech Media](../sing-box/Tech%20Media.json) | 31 | 0 | 0 | 0 | 0 |
-| [Finance](../sing-box/Finance.json) | 1,225 | 162 | 0 | 162 | 130 |
+| [Finance](../sing-box/Finance.json) | 1,227 | 162 | 0 | 162 | 130 |
 | [Antivirus](../sing-box/Antivirus.json) | 69 | 0 | 0 | 0 | 0 |
 | [DDNS](../sing-box/DDNS.json) | 111 | 0 | 0 | 0 | 0 |
 | [VoIP](../sing-box/VoIP.json) | 3 | 0 | 0 | 0 | 0 |
@@ -154,7 +155,7 @@ DoH 的 IP 覆盖见[网络服务与 DNS](#network)。
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [APNs](../sing-box/APNs.json) | 4 | 5 | 4 | 9 | 9 |
 | [LAN](../sing-box/LAN.json) | 124 | 14 | 4 | 18 | 18 |
-| [PrivateTracker](../sing-box/PrivateTracker.json) | 322 | 0 | 0 | 0 | 0 |
+| [PrivateTracker](../sing-box/PrivateTracker.json) | 321 | 0 | 0 | 0 | 0 |
 | [STUN](../sing-box/STUN.json) | 359 | 0 | 0 | 0 | 0 |
 | [DNS CN](../sing-box/DNS%20CN.json) | 10 | 5 | 4 | 9 | 9 |
 | [DNS Intl](../sing-box/DNS%20Intl.json) | 118 | 12 | 12 | 24 | 23 |
@@ -199,7 +200,7 @@ DoH 的 IP 覆盖见[网络服务与 DNS](#network)。
 - 只直连大陆本土业务和全国 IPv4、IPv6 网段时，选 **China-Native**。还要直连外企中国区业务和国外厂商要求直连的服务时，选 **China**。**Foreign Direct** 可单独订阅。
 - Apple 的品牌网段覆盖部分 APNs 和支付网关地址。单独分流时先放 APNs、Apple CN、Apple Pay，再放 Apple。Apple Pay 地址用于网站服务端访问生产网关。
 - Payments Intl 排除 Apple Pay 中国区网关及其专用 IP。Apple Pay 保留全球和中国区网关。Adyen 网段来自官方服务清单。
-- AI Intl 只从标为国际服务的 AI 规则中合并 IP 网段。即使国内和国际接口共用一份产品订阅，国内接口的网段也不会随之加入 AI Intl。
+- AI 只匹配完整域名，不含 IP 网段。同一份产品订阅包含国内和国际接口时，AI Intl 只收录国际接口的网段。
 - 如果 AI Intl 和 China 或 China-Native 都能匹配同一域名，排在前面的规则生效。要给某个平台单独选线路，请把该平台的细则放在汇总前。模型共用同一接口时，域名规则无法区分具体模型。
 - HomeKit 仅覆盖可见的 `_hap._tcp.local` 发现名称。FaceTime 和 iMessage 的共享推送、身份服务和媒体流无法仅凭域名完全拆开。
 - Google 的 IP 清单排除 Google Cloud 客户网段。Amazon 目前仅收录 AWS Chime 会议地址，Cloudflare 仅收录公共解析器地址。

@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/27
-# Rule Count: 322
+# Updated: 2027/01/01
+# Rule Count: 321
 
 domain_suffix_set:
   - 0dayfiles.net
@@ -166,6 +166,7 @@ domain_suffix_set:
   - pt.1ctrl.cn
   - pt.521.best
   - pt.525968.xyz
+  - pt.599780.xyz
   - pt.agsvpt.cn
   - pt.btschool.club
   - pt.daxiangjiao.org
@@ -174,8 +175,6 @@ domain_suffix_set:
   - pt.gtkpw.xyz
   - pt.hdclone.top
   - pt.hdupt.com
-  - pt.hellohk.me
-  - pt.ibukifuko.tech
   - pt.itzmx.com
   - pt.keepfrds.com
   - pt.lajidui.top

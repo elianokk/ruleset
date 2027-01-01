@@ -23,7 +23,7 @@
 
 ## V2Fly 的文件标签与属性
 
-当前固定提交 [`a54b31984463`](https://github.com/v2fly/domain-list-community/tree/a54b319844636541ebe75d7b0d35cf390cd631a6/data) 解析出 1,572 个文件或关联标签、123 个 category-* 分类，以及 41,918 条原始记录。构建工具把已接入的分类展开为平台细则和汇总。
+当前固定提交 [`0630bc5add48`](https://github.com/v2fly/domain-list-community/tree/0630bc5add4855e5565b08ecc986ff6903164420/data) 解析出 1,572 个文件或关联标签、123 个 category-* 分类，以及 41,922 条原始记录。构建工具把已接入的分类展开为平台细则和汇总。
 
 | 标记 | 含义与本仓库用法 | 原始记录数 |
 | :---: | :---: | :---: |

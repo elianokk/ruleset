@@ -41,30 +41,42 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 
 Tencent Hunyuan 和 Kling AI 沿用原链接。混元新增国际和共享接口，可灵新增 `kling.ai`。
 
-### YouTube 和百度 AI 怎么分流
+## YouTube 和百度 AI 怎么分流
 
-要把 YouTube 和国际 AI 分开，同时让文心助手走国内线路，可按 **YouTube → AI Intl → China** 排列这三份订阅。同时订阅 Google 或 Media Intl 时，把它们放在 YouTube 后面。
+已经用 **China** 或 **China-Native** 直连国内服务，就不用再订阅 **AI**。这两份规则都覆盖 **AI** 里的全部域名。想给国内 AI 单独选线路，把 **AI** 放在品牌和直连规则前面。
 
-按这个顺序，文心助手和 ERNIE 官网匹配 China，千帆国际接口 `api.baiduqianfan.ai` 匹配 AI Intl。无需另订 Baidu AI 或 Baidu。两者都包含国内和国际入口，若排在前面并指定同一策略，这些入口就会走同一条线路。
+| 国内 AI 怎么走 | 订阅顺序（从上到下） | 文心助手 `wenxin.baidu.com` | ERNIE 官网 `ernie.baidu.com` |
+| :---: | :---: | :---: | :---: |
+| 统一直连 | YouTube → AI Intl → China | China | China |
+| 单独选线路 | YouTube → AI → AI Intl → China | AI | China |
 
-Google 的 [Gemini 应用防火墙设置](https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings?hl=zh-cn) 要求放行 `www.youtube.com`、`i.ytimg.com` 和 `yt3.ggpht.com`，未要求它们与 Gemini 使用同一出口。这三个主机已从 Google AI 和 AI Intl 移除。只订阅 AI 规则时，请确认其他规则仍允许访问它们。
+如果还订阅了 Google 或 Media Intl，把 YouTube 放在它们前面。
 
-| 主机 | 可匹配的订阅 |
+两种排法都不用另订 Baidu AI 或 Baidu。如果先匹配 Baidu AI 或 Baidu，并给整份订阅指定同一策略，文心助手和千帆国际接口就会走同一条线路。
+
+Gemini 加载 YouTube 资源时，防火墙需要放行下表中的三个 YouTube 域名，详见 Google 的[Gemini 应用防火墙设置](https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings?hl=zh-cn)。这些请求可以走 YouTube 的线路，无需和 Gemini 共用出口。
+
+AI 只匹配清单里的完整域名。比如 `wenxin.baidu.com` 匹配 AI，它的子域则可由 Baidu AI 的后缀规则匹配。
+
+| 域名或用途 | 可匹配的订阅 |
 | :---: | :---: |
-| 上述三个 YouTube 主机 | YouTube、Google、Media Intl |
+| `www.youtube.com`、`i.ytimg.com`、`yt3.ggpht.com`（YouTube 资源） | YouTube、Google、Media Intl |
 | `wenxin.baidu.com`、`chat.baidu.com`、`yiyan.baidu.com` | AI、Baidu AI、Baidu、China-Native、China |
 | `wenxiaoyan.com`、`www.wenxiaoyan.com`、`xiaoyan.baidu.com`、`yiyanapp.baidu.com`、`prompt.baidu.com`、`agi.baidu.com` | AI、Baidu AI、Baidu、China-Native、China |
 | `wenxin.baidu.com` 的子域、`ernie.baidu.com` | Baidu AI、Baidu、China-Native、China |
 | `qianfan.baidubce.com`（千帆国内 API） | AI、Baidu Qianfan、Baidu、China-Native、China |
+| `qianfan.cloud.baidu.com`、`appbuilder.cloud.baidu.com`、`qianfanmarket.baidu.com` | AI、Baidu Qianfan、Baidu、China-Native、China |
 | `api.dumate.cn`（百度搭子 API） | AI、Baidu DuMate、Baidu、China-Native、China |
 | `unit.bj.baidubce.com`、`unit.su.baidubce.com`、`unit.gz.baidubce.com`（UNIT 区域接口） | AI、Baidu、China-Native、China |
 | `api.baiduqianfan.ai`（千帆国际 API） | AI Intl、Baidu AI、Baidu |
 | `yiyanstatic.cdn.bcebos.com`（文心创作者平台与 ERNIE 共用的静态资源） | Baidu AI、Baidu |
-| `ernie-blog.cdn.bcebos.com`（旧博客资源，保留原规则） | AI Intl、Baidu AI |
+| `ernie-blog.cdn.bcebos.com`（ERNIE 博客资源） | AI Intl、Baidu AI |
 
-AI Intl 仍收录混元的境外和共用接口，以及 Seed、可灵的部分域名。混元大陆专用接口可用 AI、Tencent Hunyuan 或 China 匹配。
+混元大陆专用接口可用 AI、Tencent Hunyuan、China-Native 或 China 匹配。AI Intl 收录混元的境外和共用接口，以及 Seed、可灵的部分域名。
 
-Quantumult X 默认用 `proxy` 处理 AI Intl。按示例订阅时，文心助手和 ERNIE 官网随 China 直连。如果先匹配 Baidu AI 并保留订阅内策略，文心助手仍直连，ERNIE 官网和千帆国际 API 则走 `proxy`。Tencent Hunyuan 也可按订阅内策略区分大陆和境外接口。
+Quantumult X 示例默认用 China 直连国内服务，用 AI Intl 代理国际 AI 请求。YouTube 和 AI 两行默认关闭。取消注释后，YouTube 用 `proxy`，AI 用 `direct`。要换线路，把 `force-policy` 改成本机的策略名。
+
+示例把 Baidu AI 和 Tencent Hunyuan 放在 AI 前面。启用 Baidu AI 后，文心助手直连，ERNIE 官网和千帆国际接口走代理。启用 Tencent Hunyuan 后，混元大陆专用接口直连，境外和共用接口走代理。
 
 ## 各客户端收录了多少条规则
 

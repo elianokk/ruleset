@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/27
-# Rule Count: 322
+# Updated: 2027/01/01
+# Rule Count: 321
 
 host-suffix,0dayfiles.net,direct
 host-suffix,13city.org,direct
@@ -165,6 +165,7 @@ host-suffix,pt.0ff.cc,direct
 host-suffix,pt.1ctrl.cn,direct
 host-suffix,pt.521.best,direct
 host-suffix,pt.525968.xyz,direct
+host-suffix,pt.599780.xyz,direct
 host-suffix,pt.agsvpt.cn,direct
 host-suffix,pt.btschool.club,direct
 host-suffix,pt.daxiangjiao.org,direct
@@ -173,8 +174,6 @@ host-suffix,pt.gtk.pw,direct
 host-suffix,pt.gtkpw.xyz,direct
 host-suffix,pt.hdclone.top,direct
 host-suffix,pt.hdupt.com,direct
-host-suffix,pt.hellohk.me,direct
-host-suffix,pt.ibukifuko.tech,direct
 host-suffix,pt.itzmx.com,direct
 host-suffix,pt.keepfrds.com,direct
 host-suffix,pt.lajidui.top,direct
