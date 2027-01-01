@@ -1,7 +1,7 @@
 # Mihomo Profile
 # Author: elianokk
 # Repo: https://github.com/elianokk/ruleset
-# Updated: 2026/12/28 11:32:38 +08:00
+# Updated: 2026/12/29 14:13:41 +08:00
 # 如客户端能接管 DNS 设置，请关闭接管 DNS 设置
 proxy-providers:
   订阅:
@@ -309,6 +309,7 @@ rules:
   # 三项拦截优先。China 包括大陆本土和外企中国区，固定直连
   - RULE-SET,pcdn,pcdn
   - RULE-SET,Privacy,Privacy
+  - RULE-SET,HTTPDNS,Privacy
   - RULE-SET,Ads,Ads
   - RULE-SET,China,DIRECT
 
@@ -365,6 +366,7 @@ rule-providers:
   LAN-IP:            { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/LAN-IP.mrs }
   pcdn:              { <<: *classical, url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/pcdn.yaml }
   Privacy:           { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/Privacy.mrs }
+  HTTPDNS:           { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/HTTPDNS.mrs }
   Ads:               { <<: *domain,    url: https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules-mihomo.mrs }
   China:             { <<: *domain,    url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China.mrs }
   China-IP:          { <<: *ip,        url: https://raw.githubusercontent.com/elianokk/ruleset/main/Mihomo/China-IP.mrs }
