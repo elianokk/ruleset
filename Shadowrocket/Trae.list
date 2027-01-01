@@ -1,8 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 12
+# Updated: 2027/01/01
+# Rule Count: 15
 
+DOMAIN,ide-copilot-online.tos-cn-beijing.volces.com
+DOMAIN,lf-lite-trae.toscdn.com
+DOMAIN,lf-trae.toscdn.com
 DOMAIN-SUFFIX,doudou.com
 DOMAIN-SUFFIX,marscode.cn
 DOMAIN-SUFFIX,marscode.com.cn

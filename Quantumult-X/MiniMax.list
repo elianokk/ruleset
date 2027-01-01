@@ -1,8 +1,16 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 3
+# Updated: 2027/01/01
+# Rule Count: 11
 
+host,agent.minimax.cn,direct
+host,api.minimax.cn,direct
+host,code.minimax.cn,direct
+host,design.minimax.cn,direct
+host,minimax.cn,direct
+host,platform.minimax.cn,direct
+host,status.minimax.cn,direct
+host,www.minimax.cn,direct
 host-suffix,hailuoai.com,direct
 host-suffix,minimaxi.com,direct
 host-suffix,xingyeai.com,direct

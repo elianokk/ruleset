@@ -9,6 +9,8 @@
 | [GeoIP.dat](GeoIP.dat) | 国家、地区与上游 IP 集合 | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) 的增强版 geoip.dat，和 China CIDR 共用锁定提交 |
 | [GeoSite.dat](GeoSite.dat) | 本仓库分类、原生属性与兼容分组 | 八客户端共用的规则范围，另附 [Loyalsoldier](https://github.com/Loyalsoldier/v2ray-rules-dat) 的两个独立分组 |
 
+月初如果 DB-IP 下载页仍列出上月版，构建会重新下载并校验该版本。[版本与来源](manifest.json) 记录实际发布的月份。
+
 Country.mmdb 和 GeoIP.dat 沿用 Loyalsoldier、GeoLite2 及其组件的许可和署名。ASN.mmdb 采用 DB-IP Lite 的 CC BY 4.0。详见[授权与署名](../NOTICE.md)。
 
 ## GeoSite 使用方法

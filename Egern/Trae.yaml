@@ -1,7 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 12
+# Updated: 2027/01/01
+# Rule Count: 15
+
+domain_set:
+  - ide-copilot-online.tos-cn-beijing.volces.com
+  - lf-lite-trae.toscdn.com
+  - lf-trae.toscdn.com
 
 domain_suffix_set:
   - doudou.com

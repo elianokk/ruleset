@@ -2,6 +2,11 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "spark-api-open.xf-yun.com",
+        "spark-api.xf-yun.com",
+        "spark-openapi-n.cn-huabei-1.xf-yun.com"
+      ],
       "domain_suffix": [
         "xinghuo.xfyun.cn"
       ]

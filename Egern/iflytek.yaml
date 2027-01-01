@@ -1,10 +1,13 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 15
+# Updated: 2027/01/01
+# Rule Count: 18
 
 domain_set:
   - iflynote.com
+  - spark-api-open.xf-yun.com
+  - spark-api.xf-yun.com
+  - spark-openapi-n.cn-huabei-1.xf-yun.com
   - www.ciqujia.cn
   - www.iflydocs.com
   - www.xfyousheng.com

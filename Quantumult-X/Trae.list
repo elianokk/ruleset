@@ -1,8 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 12
+# Updated: 2027/01/01
+# Rule Count: 15
 
+host,ide-copilot-online.tos-cn-beijing.volces.com,direct
+host,lf-lite-trae.toscdn.com,direct
+host,lf-trae.toscdn.com,direct
 host-suffix,doudou.com,direct
 host-suffix,marscode.cn,direct
 host-suffix,marscode.com.cn,direct

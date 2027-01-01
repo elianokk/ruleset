@@ -6,10 +6,11 @@
 
 按 `Ctrl+F`（Mac 用 `⌘F`）搜索规则名，按 `Enter` 跳到下一处匹配。
 
-## 🌐 八类汇总
+## 🌐 分类汇总
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
+| AI | 291 | 国内 AI 助手、智能体、编程工具和模型接口 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/AI.list) | 2027/01/01 |
 | AI Intl | 423 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/AI%20Intl.list) | 2027/01/01 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Games%20Intl.list) | 2026/12/23 |
 | News-Intl | 1,488 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/News-Intl.list) | 2026/12/29 |
@@ -19,11 +20,17 @@
 | Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Crypto.list) | 2026/12/25 |
 | Banks | 851 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Banks.list) | 2026/12/29 |
 
+如果已用 **China-Native** 或 **China** 直连国内服务，无需再订阅 **AI**。想给国内 AI 单独选线路时，把 **AI** 放在品牌和直连汇总之前。
+
+千帆国内接口 `qianfan.baidubce.com` 和百度搭子接口 `api.dumate.cn` 匹配 AI，千帆国际接口 `api.baiduqianfan.ai` 匹配 AI Intl。文心下载页 `yiyanapp.baidu.com` 同时匹配 AI 和 Baidu AI。
+
+AI 只匹配已核实的完整域名。智能体访问第三方网站时，仍按该网站的分流规则处理。
+
 要把 YouTube 和国际 AI 分开，同时让文心助手走国内线路，可按 **YouTube → AI Intl → China** 排列这三份订阅。同时订阅 Google 或 Media Intl 时，把它们放在 YouTube 后面。
 
 按这个顺序，文心助手和 ERNIE 官网匹配 China，千帆国际接口 `api.baiduqianfan.ai` 匹配 AI Intl。无需另订 Baidu AI 或 Baidu。两者都包含国内和国际入口，若排在前面并指定同一策略，这些入口就会走同一条线路。
 
-混元境外接口和共用接口收录在 AI Intl。大陆专用接口由 Tencent Hunyuan、China-Native 和 China 覆盖。
+混元境外接口和共用接口收录在 AI Intl。大陆专用接口由 AI、Tencent Hunyuan、China-Native 和 China 覆盖。
 
 原单家银行订阅已合并。香港改用 **Banks HK**，澳门改用 **Banks MO**，美国改用 **Banks US**。单独选线路时，把地区规则放在 Banks、银行品牌和 China 等直连规则之前。**Banks** 总表包含以上三个地区和其他地区的银行。
 
@@ -144,8 +151,8 @@
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 54,088 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/China.list) | 2026/12/31 |
-| China-Native | 53,606 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/China-Native.list) | 2026/12/31 |
+| China | 54,156 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/China.list) | 2027/01/01 |
+| China-Native | 53,674 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/China-Native.list) | 2027/01/01 |
 | Foreign Direct | 484 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Foreign%20Direct.list) | 2026/12/25 |
 
 ## 可选网络分流
@@ -276,9 +283,9 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Al Jazeera | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Al%20Jazeera.list) | 2026/12/11 |
 | Alchemy | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alchemy.list) | 2026/12/13 |
 | Ali213 | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ali213.list) | 2026/12/23 |
-| Alibaba | 387 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alibaba.list) | 2026/12/23 |
+| Alibaba | 412 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alibaba.list) | 2027/01/01 |
 | Alibaba AI Intl | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alibaba%20AI%20Intl.list) | 2026/12/14 |
-| Alibaba Cloud | 61 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alibaba%20Cloud.list) | 2026/12/23 |
+| Alibaba Cloud | 70 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alibaba%20Cloud.list) | 2027/01/01 |
 | Alibaba Cloud Intl | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alibaba%20Cloud%20Intl.list) | 2026/12/23 |
 | AliExpress | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/AliExpress.list) | 2026/12/19 |
 | aligames | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/aligames.list) | 2026/12/11 |
@@ -286,7 +293,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Alipay HK | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alipay%20HK.list) | 2026/12/23 |
 | Alipay Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alipay%20Intl.list) | 2026/12/11 |
 | Alipay MO | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alipay%20MO.list) | 2026/12/11 |
-| Aliyun | 112 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Aliyun.list) | 2026/12/23 |
+| Aliyun | 119 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Aliyun.list) | 2027/01/01 |
 | aliyun-drive | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/aliyun-drive.list) | 2026/12/15 |
 | Allegro | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Allegro.list) | 2026/12/21 |
 | Alma | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Alma.list) | 2026/12/13 |
@@ -365,12 +372,12 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Backpack Wallet | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Backpack%20Wallet.list) | 2026/12/13 |
 | Bahamut | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Bahamut.list) | 2026/12/11 |
 | Baichuan | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baichuan.list) | 2026/12/11 |
-| Baidu | 114 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu.list) | 2027/01/01 |
-| Baidu AI | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu%20AI.list) | 2027/01/01 |
+| Baidu | 132 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu.list) | 2027/01/01 |
+| Baidu AI | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu%20AI.list) | 2027/01/01 |
 | Baidu DuMate | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu%20DuMate.list) | 2026/12/11 |
 | Baidu Faxingbao | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu%20Faxingbao.list) | 2026/12/11 |
 | Baidu Miaoda | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu%20Miaoda.list) | 2026/12/11 |
-| Baidu Qianfan | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu%20Qianfan.list) | 2026/12/14 |
+| Baidu Qianfan | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baidu%20Qianfan.list) | 2027/01/01 |
 | Baihe | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Baihe.list) | 2026/12/23 |
 | baishancloud | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/baishancloud.list) | 2026/12/20 |
 | baltamatica | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/baltamatica.list) | 2026/12/11 |
@@ -988,8 +995,8 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | ifanr | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/ifanr.list) | 2026/12/11 |
 | Ifast | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ifast.list) | 2026/12/13 |
 | iFAST Global Bank | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/iFAST%20Global%20Bank.list) | 2026/12/11 |
-| iflytek | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/iflytek.list) | 2026/12/23 |
-| iFlytek Spark | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/iFlytek%20Spark.list) | 2026/12/11 |
+| iflytek | 18 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/iflytek.list) | 2027/01/01 |
+| iFlytek Spark | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/iFlytek%20Spark.list) | 2027/01/01 |
 | iGao7 | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/iGao7.list) | 2026/12/23 |
 | IGN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/IGN.list) | 2026/12/11 |
 | iHeima | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/iHeima.list) | 2026/12/23 |
@@ -1153,7 +1160,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | lianjia | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/lianjia.list) | 2026/12/11 |
 | Libaclub | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Libaclub.list) | 2026/12/23 |
 | Liberty Times | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Liberty%20Times.list) | 2026/12/11 |
-| LibLib AI | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/LibLib%20AI.list) | 2026/12/11 |
+| LibLib AI | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/LibLib%20AI.list) | 2027/01/01 |
 | LibreWolf | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/LibreWolf.list) | 2026/12/13 |
 | LibVideo | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/LibVideo.list) | 2026/12/23 |
 | Lido | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Lido.list) | 2026/12/11 |
@@ -1222,7 +1229,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Mayi HR | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Mayi%20HR.list) | 2026/12/23 |
 | MBAlib | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/MBAlib.list) | 2026/12/23 |
 | McDonalds CN | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/McDonalds%20CN.list) | 2026/12/11 |
-| MCP World | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/MCP%20World.list) | 2026/12/11 |
+| MCP World | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/MCP%20World.list) | 2027/01/01 |
 | MDN | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/MDN.list) | 2026/12/13 |
 | Mediachinesegroup | 21 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Mediachinesegroup.list) | 2026/12/11 |
 | Medium | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Medium.list) | 2026/12/11 |
@@ -1256,7 +1263,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | MikeCRM | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/MikeCRM.list) | 2026/12/23 |
 | Ming Yuan Cloud | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Ming%20Yuan%20Cloud.list) | 2026/12/23 |
 | MINI | 18 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/MINI.list) | 2026/12/15 |
-| MiniMax | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/MiniMax.list) | 2026/12/11 |
+| MiniMax | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/MiniMax.list) | 2027/01/01 |
 | MiniMax Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/MiniMax%20Intl.list) | 2026/12/11 |
 | Miniso | 32 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Miniso.list) | 2026/12/13 |
 | Misskey | 34 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Misskey.list) | 2026/12/11 |
@@ -1484,7 +1491,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Quora | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Quora.list) | 2026/12/11 |
 | Qwant | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Qwant.list) | 2026/12/15 |
 | qweather | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/qweather.list) | 2026/12/11 |
-| Qwen | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Qwen.list) | 2026/12/11 |
+| Qwen | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Qwen.list) | 2027/01/01 |
 | Qyer | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Qyer.list) | 2026/12/23 |
 | Rabby | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Rabby.list) | 2026/12/13 |
 | Radiko | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Radiko.list) | 2026/12/11 |
@@ -1673,7 +1680,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Steam Inventory Helper | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Steam%20Inventory%20Helper.list) | 2026/12/11 |
 | SteamDB | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/SteamDB.list) | 2026/12/11 |
 | Steamunlocked | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Steamunlocked.list) | 2026/12/11 |
-| StepFun | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/StepFun.list) | 2026/12/14 |
+| StepFun | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/StepFun.list) | 2027/01/01 |
 | StepFun Intl | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/StepFun%20Intl.list) | 2026/12/14 |
 | sto-express | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/sto-express.list) | 2026/12/11 |
 | Stockstar | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Stockstar.list) | 2026/12/23 |
@@ -1729,8 +1736,8 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Telekom | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Telekom.list) | 2026/12/13 |
 | Temp Mail | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Temp%20Mail.list) | 2026/12/13 |
 | Temu | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Temu.list) | 2026/12/21 |
-| Tencent | 677 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tencent.list) | 2026/12/23 |
-| Tencent Cloud | 306 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tencent%20Cloud.list) | 2026/12/23 |
+| Tencent | 730 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tencent.list) | 2027/01/01 |
+| Tencent Cloud | 352 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tencent%20Cloud.list) | 2027/01/01 |
 | Tencent Cloud Intl | 67 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tencent%20Cloud%20Intl.list) | 2026/12/23 |
 | Tencent Games | 88 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tencent%20Games.list) | 2026/12/23 |
 | Tencent Games Intl | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Tencent%20Games%20Intl.list) | 2026/12/11 |
@@ -1792,7 +1799,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Toss Bank KR | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Toss%20Bank%20KR.list) | 2026/12/11 |
 | Trade Republic | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Trade%20Republic.list) | 2026/12/13 |
 | Trading 212 | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Trading%20212.list) | 2026/12/13 |
-| Trae | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Trae.list) | 2026/12/11 |
+| Trae | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Trae.list) | 2027/01/01 |
 | Trae Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Trae%20Intl.list) | 2026/12/11 |
 | TransferGo | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/TransferGo.list) | 2026/12/13 |
 | TransferMate | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/TransferMate.list) | 2026/12/13 |
@@ -1936,7 +1943,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Womai | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Womai.list) | 2026/12/23 |
 | WonderCV | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/WonderCV.list) | 2026/12/23 |
 | Wordpress | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Wordpress.list) | 2026/12/13 |
-| WorkBuddy | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/WorkBuddy.list) | 2026/12/23 |
+| WorkBuddy | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/WorkBuddy.list) | 2027/01/01 |
 | Worktile | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Worktile.list) | 2026/12/23 |
 | Worldpay | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/Worldpay.list) | 2026/12/11 |
 | WorldRemit | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Shadowrocket/WorldRemit.list) | 2026/12/13 |

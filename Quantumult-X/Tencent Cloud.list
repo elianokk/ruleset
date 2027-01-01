@@ -1,8 +1,18 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 306
+# Updated: 2027/01/01
+# Rule Count: 352
 
+host,adp.ap-beijing.tencentcloudapi.com,direct
+host,adp.ap-chengdu.tencentcloudapi.com,direct
+host,adp.ap-chongqing.tencentcloudapi.com,direct
+host,adp.ap-guangzhou.tencentcloudapi.com,direct
+host,adp.ap-nanjing.tencentcloudapi.com,direct
+host,adp.ap-shanghai-fsi.tencentcloudapi.com,direct
+host,adp.ap-shanghai.tencentcloudapi.com,direct
+host,adp.ap-shenzhen-fsi.tencentcloudapi.com,direct
+host,adp.tencent.com,direct
+host,capi.adp.tencent.com,direct
 host,chuhai.group,direct
 host,cloudcache.tencentcloudcore.cn,direct
 host,cloudcache.tencentcloudcore.com,direct
@@ -10,6 +20,42 @@ host,cloudpages.cn,direct
 host,codebuddy.net,direct
 host,essbasic.tencentcloudapi.com,direct
 host,help-assets.codehub.cn,direct
+host,hunyuan.ap-beijing.tencentcloudapi.com,direct
+host,hunyuan.ap-chengdu.tencentcloudapi.com,direct
+host,hunyuan.ap-chongqing.tencentcloudapi.com,direct
+host,hunyuan.ap-guangzhou.tencentcloudapi.com,direct
+host,hunyuan.ap-nanjing.tencentcloudapi.com,direct
+host,hunyuan.ap-shanghai-fsi.tencentcloudapi.com,direct
+host,hunyuan.ap-shanghai.tencentcloudapi.com,direct
+host,hunyuan.ap-shenzhen-fsi.tencentcloudapi.com,direct
+host,lke.ap-beijing.tencentcloudapi.com,direct
+host,lke.ap-chengdu.tencentcloudapi.com,direct
+host,lke.ap-chongqing.tencentcloudapi.com,direct
+host,lke.ap-guangzhou.tencentcloudapi.com,direct
+host,lke.ap-nanjing.tencentcloudapi.com,direct
+host,lke.ap-shanghai-fsi.tencentcloudapi.com,direct
+host,lke.ap-shanghai.tencentcloudapi.com,direct
+host,lke.ap-shenzhen-fsi.tencentcloudapi.com,direct
+host,lke.cloud.tencent.com,direct
+host,tokenhub.ap-beijing.tencentcloudapi.com,direct
+host,tokenhub.ap-chengdu.tencentcloudapi.com,direct
+host,tokenhub.ap-chongqing.tencentcloudapi.com,direct
+host,tokenhub.ap-guangzhou.tencentcloudapi.com,direct
+host,tokenhub.ap-nanjing.tencentcloudapi.com,direct
+host,tokenhub.ap-shanghai-fsi.tencentcloudapi.com,direct
+host,tokenhub.ap-shanghai.tencentcloudapi.com,direct
+host,tokenhub.ap-shenzhen-fsi.tencentcloudapi.com,direct
+host,tokenhub.tencentmaas.cn,direct
+host,tokenhub.tencentmaas.com,direct
+host,workbuddyenterprise.ap-beijing.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-chengdu.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-chongqing.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-guangzhou.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-nanjing.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-shanghai-fsi.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-shanghai.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-shenzhen-fsi.tencentcloudapi.com,direct
+host,wss.lke.cloud.tencent.com,direct
 host-suffix,acctdns.com,direct
 host-suffix,acctdns.net,direct
 host-suffix,aegis.qq.com,direct

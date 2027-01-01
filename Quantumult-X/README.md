@@ -10,10 +10,11 @@
 
 Quantumult X 默认用 `proxy` 处理 AI Intl。按示例订阅时，文心助手和 ERNIE 官网随 China 直连。如果先匹配 Baidu AI 并保留订阅内策略，文心助手仍直连，ERNIE 官网和千帆国际 API 则走 `proxy`。Tencent Hunyuan 也可按订阅内策略区分大陆和境外接口。
 
-## 🌐 八类汇总
+## 🌐 分类汇总
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
+| AI | 291 | 国内 AI 助手、智能体、编程工具和模型接口 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AI.list) | 2027/01/01 |
 | AI Intl | 423 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AI%20Intl.list) | 2027/01/01 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Games%20Intl.list) | 2026/12/23 |
 | News-Intl | 1,488 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/News-Intl.list) | 2026/12/29 |
@@ -23,11 +24,17 @@ Quantumult X 默认用 `proxy` 处理 AI Intl。按示例订阅时，文心助�
 | Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Crypto.list) | 2026/12/25 |
 | Banks | 851 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Banks.list) | 2026/12/29 |
 
+如果已用 **China-Native** 或 **China** 直连国内服务，无需再订阅 **AI**。想给国内 AI 单独选线路时，把 **AI** 放在品牌和直连汇总之前。Quantumult X 的 AI 规则默认使用 `direct`。
+
+千帆国内接口 `qianfan.baidubce.com` 和百度搭子接口 `api.dumate.cn` 匹配 AI，千帆国际接口 `api.baiduqianfan.ai` 匹配 AI Intl。文心下载页 `yiyanapp.baidu.com` 同时匹配 AI 和 Baidu AI。
+
+AI 只匹配已核实的完整域名。智能体访问第三方网站时，仍按该网站的分流规则处理。
+
 要把 YouTube 和国际 AI 分开，同时让文心助手走国内线路，可按 **YouTube → AI Intl → China** 排列这三份订阅。同时订阅 Google 或 Media Intl 时，把它们放在 YouTube 后面。
 
 按这个顺序，文心助手和 ERNIE 官网匹配 China，千帆国际接口 `api.baiduqianfan.ai` 匹配 AI Intl。无需另订 Baidu AI 或 Baidu。两者都包含国内和国际入口，若排在前面并指定同一策略，这些入口就会走同一条线路。
 
-混元境外接口和共用接口收录在 AI Intl。大陆专用接口由 Tencent Hunyuan、China-Native 和 China 覆盖。
+混元境外接口和共用接口收录在 AI Intl。大陆专用接口由 AI、Tencent Hunyuan、China-Native 和 China 覆盖。
 
 原单家银行订阅已合并。香港改用 **Banks HK**，澳门改用 **Banks MO**，美国改用 **Banks US**。单独选线路时，把地区规则放在 Banks、银行品牌和 China 等直连规则之前。**Banks** 总表包含以上三个地区和其他地区的银行。
 
@@ -148,8 +155,8 @@ Quantumult X 默认用 `proxy` 处理 AI Intl。按示例订阅时，文心助�
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 54,088 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China.list) | 2026/12/31 |
-| China-Native | 53,606 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China-Native.list) | 2026/12/31 |
+| China | 54,156 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China.list) | 2027/01/01 |
+| China-Native | 53,674 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/China-Native.list) | 2027/01/01 |
 | Foreign Direct | 484 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Foreign%20Direct.list) | 2026/12/25 |
 
 ## 可选网络分流
@@ -280,9 +287,9 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Al Jazeera | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Al%20Jazeera.list) | 2026/12/11 |
 | Alchemy | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alchemy.list) | 2026/12/13 |
 | Ali213 | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ali213.list) | 2026/12/23 |
-| Alibaba | 387 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alibaba.list) | 2026/12/23 |
+| Alibaba | 412 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alibaba.list) | 2027/01/01 |
 | Alibaba AI Intl | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alibaba%20AI%20Intl.list) | 2026/12/14 |
-| Alibaba Cloud | 61 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alibaba%20Cloud.list) | 2026/12/23 |
+| Alibaba Cloud | 70 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alibaba%20Cloud.list) | 2027/01/01 |
 | Alibaba Cloud Intl | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alibaba%20Cloud%20Intl.list) | 2026/12/23 |
 | AliExpress | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/AliExpress.list) | 2026/12/19 |
 | aligames | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/aligames.list) | 2026/12/11 |
@@ -290,7 +297,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Alipay HK | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alipay%20HK.list) | 2026/12/23 |
 | Alipay Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alipay%20Intl.list) | 2026/12/11 |
 | Alipay MO | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alipay%20MO.list) | 2026/12/11 |
-| Aliyun | 112 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Aliyun.list) | 2026/12/23 |
+| Aliyun | 119 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Aliyun.list) | 2027/01/01 |
 | aliyun-drive | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/aliyun-drive.list) | 2026/12/15 |
 | Allegro | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Allegro.list) | 2026/12/21 |
 | Alma | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Alma.list) | 2026/12/13 |
@@ -369,12 +376,12 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Backpack Wallet | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Backpack%20Wallet.list) | 2026/12/13 |
 | Bahamut | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Bahamut.list) | 2026/12/11 |
 | Baichuan | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baichuan.list) | 2026/12/11 |
-| Baidu | 114 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu.list) | 2027/01/01 |
-| Baidu AI | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20AI.list) | 2027/01/01 |
+| Baidu | 132 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu.list) | 2027/01/01 |
+| Baidu AI | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20AI.list) | 2027/01/01 |
 | Baidu DuMate | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20DuMate.list) | 2026/12/11 |
 | Baidu Faxingbao | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20Faxingbao.list) | 2026/12/11 |
 | Baidu Miaoda | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20Miaoda.list) | 2026/12/11 |
-| Baidu Qianfan | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20Qianfan.list) | 2026/12/14 |
+| Baidu Qianfan | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baidu%20Qianfan.list) | 2027/01/01 |
 | Baihe | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Baihe.list) | 2026/12/23 |
 | baishancloud | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/baishancloud.list) | 2026/12/20 |
 | baltamatica | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/baltamatica.list) | 2026/12/11 |
@@ -992,8 +999,8 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | ifanr | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/ifanr.list) | 2026/12/11 |
 | Ifast | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ifast.list) | 2026/12/13 |
 | iFAST Global Bank | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/iFAST%20Global%20Bank.list) | 2026/12/11 |
-| iflytek | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/iflytek.list) | 2026/12/23 |
-| iFlytek Spark | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/iFlytek%20Spark.list) | 2026/12/11 |
+| iflytek | 18 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/iflytek.list) | 2027/01/01 |
+| iFlytek Spark | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/iFlytek%20Spark.list) | 2027/01/01 |
 | iGao7 | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/iGao7.list) | 2026/12/23 |
 | IGN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/IGN.list) | 2026/12/11 |
 | iHeima | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/iHeima.list) | 2026/12/23 |
@@ -1157,7 +1164,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | lianjia | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/lianjia.list) | 2026/12/11 |
 | Libaclub | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Libaclub.list) | 2026/12/23 |
 | Liberty Times | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Liberty%20Times.list) | 2026/12/11 |
-| LibLib AI | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/LibLib%20AI.list) | 2026/12/11 |
+| LibLib AI | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/LibLib%20AI.list) | 2027/01/01 |
 | LibreWolf | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/LibreWolf.list) | 2026/12/13 |
 | LibVideo | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/LibVideo.list) | 2026/12/23 |
 | Lido | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Lido.list) | 2026/12/11 |
@@ -1226,7 +1233,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Mayi HR | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Mayi%20HR.list) | 2026/12/23 |
 | MBAlib | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/MBAlib.list) | 2026/12/23 |
 | McDonalds CN | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/McDonalds%20CN.list) | 2026/12/11 |
-| MCP World | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/MCP%20World.list) | 2026/12/11 |
+| MCP World | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/MCP%20World.list) | 2027/01/01 |
 | MDN | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/MDN.list) | 2026/12/13 |
 | Mediachinesegroup | 21 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Mediachinesegroup.list) | 2026/12/11 |
 | Medium | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Medium.list) | 2026/12/11 |
@@ -1260,7 +1267,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | MikeCRM | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/MikeCRM.list) | 2026/12/23 |
 | Ming Yuan Cloud | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Ming%20Yuan%20Cloud.list) | 2026/12/23 |
 | MINI | 18 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/MINI.list) | 2026/12/15 |
-| MiniMax | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/MiniMax.list) | 2026/12/11 |
+| MiniMax | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/MiniMax.list) | 2027/01/01 |
 | MiniMax Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/MiniMax%20Intl.list) | 2026/12/11 |
 | Miniso | 32 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Miniso.list) | 2026/12/13 |
 | Misskey | 34 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Misskey.list) | 2026/12/11 |
@@ -1488,7 +1495,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Quora | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Quora.list) | 2026/12/11 |
 | Qwant | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Qwant.list) | 2026/12/15 |
 | qweather | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/qweather.list) | 2026/12/11 |
-| Qwen | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Qwen.list) | 2026/12/11 |
+| Qwen | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Qwen.list) | 2027/01/01 |
 | Qyer | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Qyer.list) | 2026/12/23 |
 | Rabby | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Rabby.list) | 2026/12/13 |
 | Radiko | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Radiko.list) | 2026/12/11 |
@@ -1677,7 +1684,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Steam Inventory Helper | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Steam%20Inventory%20Helper.list) | 2026/12/11 |
 | SteamDB | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/SteamDB.list) | 2026/12/11 |
 | Steamunlocked | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Steamunlocked.list) | 2026/12/11 |
-| StepFun | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/StepFun.list) | 2026/12/14 |
+| StepFun | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/StepFun.list) | 2027/01/01 |
 | StepFun Intl | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/StepFun%20Intl.list) | 2026/12/14 |
 | sto-express | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/sto-express.list) | 2026/12/11 |
 | Stockstar | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Stockstar.list) | 2026/12/23 |
@@ -1733,8 +1740,8 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Telekom | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Telekom.list) | 2026/12/13 |
 | Temp Mail | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Temp%20Mail.list) | 2026/12/13 |
 | Temu | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Temu.list) | 2026/12/21 |
-| Tencent | 677 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent.list) | 2026/12/23 |
-| Tencent Cloud | 306 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent%20Cloud.list) | 2026/12/23 |
+| Tencent | 730 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent.list) | 2027/01/01 |
+| Tencent Cloud | 352 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent%20Cloud.list) | 2027/01/01 |
 | Tencent Cloud Intl | 67 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent%20Cloud%20Intl.list) | 2026/12/23 |
 | Tencent Games | 88 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent%20Games.list) | 2026/12/23 |
 | Tencent Games Intl | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Tencent%20Games%20Intl.list) | 2026/12/11 |
@@ -1796,7 +1803,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Toss Bank KR | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Toss%20Bank%20KR.list) | 2026/12/11 |
 | Trade Republic | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Trade%20Republic.list) | 2026/12/13 |
 | Trading 212 | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Trading%20212.list) | 2026/12/13 |
-| Trae | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Trae.list) | 2026/12/11 |
+| Trae | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Trae.list) | 2027/01/01 |
 | Trae Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Trae%20Intl.list) | 2026/12/11 |
 | TransferGo | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TransferGo.list) | 2026/12/13 |
 | TransferMate | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/TransferMate.list) | 2026/12/13 |
@@ -1940,7 +1947,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Womai | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Womai.list) | 2026/12/23 |
 | WonderCV | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/WonderCV.list) | 2026/12/23 |
 | Wordpress | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Wordpress.list) | 2026/12/13 |
-| WorkBuddy | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/WorkBuddy.list) | 2026/12/23 |
+| WorkBuddy | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/WorkBuddy.list) | 2027/01/01 |
 | Worktile | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Worktile.list) | 2026/12/23 |
 | Worldpay | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Worldpay.list) | 2026/12/11 |
 | WorldRemit | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/WorldRemit.list) | 2026/12/13 |

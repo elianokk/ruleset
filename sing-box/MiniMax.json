@@ -2,6 +2,16 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "agent.minimax.cn",
+        "api.minimax.cn",
+        "code.minimax.cn",
+        "design.minimax.cn",
+        "minimax.cn",
+        "platform.minimax.cn",
+        "status.minimax.cn",
+        "www.minimax.cn"
+      ],
       "domain_suffix": [
         "hailuoai.com",
         "minimaxi.com",

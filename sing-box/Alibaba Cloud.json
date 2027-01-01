@@ -5,8 +5,17 @@
       "domain": [
         "account-cn.alibabacloud.com",
         "api.alibabacloud.com",
+        "bailian.console.aliyun.com",
+        "batch.dashscope.aliyuncs.com",
+        "cn-beijing.maas.qianwenaiapi.com",
         "cn.alibabacloud.com",
-        "status.alibabacloud.com"
+        "coding.dashscope.aliyuncs.com",
+        "dashscope.aliyuncs.com",
+        "status.alibabacloud.com",
+        "token-plan.cn-beijing.maas.aliyuncs.com",
+        "token-plan.maas.qianwenaiapi.com",
+        "trial.cn-beijing.maas.aliyuncs.com",
+        "wuyingai.cn-shanghai.aliyuncs.com"
       ],
       "domain_suffix": [
         "cn-beijing.oss.aliyuncs.com",

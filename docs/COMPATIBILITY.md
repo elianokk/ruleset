@@ -52,13 +52,17 @@ Google 的 [Gemini 应用防火墙设置](https://knowledge.workspace.google.com
 | 主机 | 可匹配的订阅 |
 | :---: | :---: |
 | 上述三个 YouTube 主机 | YouTube、Google、Media Intl |
-| `wenxin.baidu.com` 及其子域、`chat.baidu.com`、`yiyan.baidu.com`、`ernie.baidu.com` | Baidu AI、Baidu、China-Native、China |
-| `qianfan.baidubce.com`（千帆国内 API） | Baidu Qianfan、Baidu、China-Native、China |
+| `wenxin.baidu.com`、`chat.baidu.com`、`yiyan.baidu.com` | AI、Baidu AI、Baidu、China-Native、China |
+| `wenxiaoyan.com`、`www.wenxiaoyan.com`、`xiaoyan.baidu.com`、`yiyanapp.baidu.com`、`prompt.baidu.com`、`agi.baidu.com` | AI、Baidu AI、Baidu、China-Native、China |
+| `wenxin.baidu.com` 的子域、`ernie.baidu.com` | Baidu AI、Baidu、China-Native、China |
+| `qianfan.baidubce.com`（千帆国内 API） | AI、Baidu Qianfan、Baidu、China-Native、China |
+| `api.dumate.cn`（百度搭子 API） | AI、Baidu DuMate、Baidu、China-Native、China |
+| `unit.bj.baidubce.com`、`unit.su.baidubce.com`、`unit.gz.baidubce.com`（UNIT 区域接口） | AI、Baidu、China-Native、China |
 | `api.baiduqianfan.ai`（千帆国际 API） | AI Intl、Baidu AI、Baidu |
-| `yiyanstatic.cdn.bcebos.com`（ERNIE 静态资源） | Baidu AI、Baidu |
+| `yiyanstatic.cdn.bcebos.com`（文心创作者平台与 ERNIE 共用的静态资源） | Baidu AI、Baidu |
 | `ernie-blog.cdn.bcebos.com`（旧博客资源，保留原规则） | AI Intl、Baidu AI |
 
-AI Intl 仍收录混元的境外和共用接口，以及 Seed、可灵的部分域名。混元大陆专用接口可用 Tencent Hunyuan 或 China 匹配。
+AI Intl 仍收录混元的境外和共用接口，以及 Seed、可灵的部分域名。混元大陆专用接口可用 AI、Tencent Hunyuan 或 China 匹配。
 
 Quantumult X 默认用 `proxy` 处理 AI Intl。按示例订阅时，文心助手和 ERNIE 官网随 China 直连。如果先匹配 Baidu AI 并保留订阅内策略，文心助手仍直连，ERNIE 官网和千帆国际 API 则走 `proxy`。Tencent Hunyuan 也可按订阅内策略区分大陆和境外接口。
 

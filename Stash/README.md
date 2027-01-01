@@ -6,10 +6,11 @@
 
 按 `Ctrl+F`（Mac 用 `⌘F`）搜索规则名，按 `Enter` 跳到下一处匹配。
 
-## 🌐 八类汇总
+## 🌐 分类汇总
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
+| AI | 291 | 国内 AI 助手、智能体、编程工具和模型接口 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI.mrs) | 2027/01/01 |
 | AI Intl | 423 | 国际 AI 平台与开发者服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AI%20Intl-IP.mrs) | 2027/01/01 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Games%20Intl.mrs) | 2026/12/23 |
 | News-Intl | 1,488 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/News-Intl.mrs) | 2026/12/29 |
@@ -19,11 +20,17 @@
 | Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Crypto.mrs) | 2026/12/25 |
 | Banks | 851 | 各国和地区的知名银行服务，排除中国大陆 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Banks.mrs) | 2026/12/29 |
 
+如果已用 **China-Native** 或 **China** 直连国内服务，无需再订阅 **AI**。想给国内 AI 单独选线路时，把 **AI** 放在品牌和直连汇总之前。
+
+千帆国内接口 `qianfan.baidubce.com` 和百度搭子接口 `api.dumate.cn` 匹配 AI，千帆国际接口 `api.baiduqianfan.ai` 匹配 AI Intl。文心下载页 `yiyanapp.baidu.com` 同时匹配 AI 和 Baidu AI。
+
+AI 只匹配已核实的完整域名。智能体访问第三方网站时，仍按该网站的分流规则处理。
+
 要把 YouTube 和国际 AI 分开，同时让文心助手走国内线路，可按 **YouTube → AI Intl → China** 排列这三份订阅。同时订阅 Google 或 Media Intl 时，把它们放在 YouTube 后面。
 
 按这个顺序，文心助手和 ERNIE 官网匹配 China，千帆国际接口 `api.baiduqianfan.ai` 匹配 AI Intl。无需另订 Baidu AI 或 Baidu。两者都包含国内和国际入口，若排在前面并指定同一策略，这些入口就会走同一条线路。
 
-混元境外接口和共用接口收录在 AI Intl。大陆专用接口由 Tencent Hunyuan、China-Native 和 China 覆盖。
+混元境外接口和共用接口收录在 AI Intl。大陆专用接口由 AI、Tencent Hunyuan、China-Native 和 China 覆盖。
 
 原单家银行订阅已合并。香港改用 **Banks HK**，澳门改用 **Banks MO**，美国改用 **Banks US**。单独选线路时，把地区规则放在 Banks、银行品牌和 China 等直连规则之前。**Banks** 总表包含以上三个地区和其他地区的银行。
 
@@ -144,8 +151,8 @@
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 54,088 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-IP.mrs) | 2026/12/31 |
-| China-Native | 53,606 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native-IP.mrs) | 2026/12/31 |
+| China | 54,156 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-IP.mrs) | 2027/01/01 |
+| China-Native | 53,674 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/China-Native-IP.mrs) | 2027/01/01 |
 | Foreign Direct | 484 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Foreign%20Direct.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Foreign%20Direct-IP.mrs) | 2026/12/25 |
 
 ## 可选网络分流
@@ -276,9 +283,9 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Al Jazeera | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Al%20Jazeera.mrs) | 2026/12/11 |
 | Alchemy | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alchemy.mrs) | 2026/12/13 |
 | Ali213 | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ali213.mrs) | 2026/12/23 |
-| Alibaba | 387 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alibaba.mrs) | 2026/12/23 |
+| Alibaba | 412 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alibaba.mrs) | 2027/01/01 |
 | Alibaba AI Intl | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alibaba%20AI%20Intl.mrs) | 2026/12/14 |
-| Alibaba Cloud | 61 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alibaba%20Cloud.mrs) | 2026/12/23 |
+| Alibaba Cloud | 70 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alibaba%20Cloud.mrs) | 2027/01/01 |
 | Alibaba Cloud Intl | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alibaba%20Cloud%20Intl.mrs) | 2026/12/23 |
 | AliExpress | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/AliExpress.mrs) | 2026/12/19 |
 | aligames | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/aligames.mrs) | 2026/12/11 |
@@ -286,7 +293,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Alipay HK | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alipay%20HK.mrs) | 2026/12/23 |
 | Alipay Intl | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alipay%20Intl.mrs) | 2026/12/11 |
 | Alipay MO | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alipay%20MO.mrs) | 2026/12/11 |
-| Aliyun | 112 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Aliyun.mrs) | 2026/12/23 |
+| Aliyun | 119 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Aliyun.mrs) | 2027/01/01 |
 | aliyun-drive | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/aliyun-drive.mrs) | 2026/12/15 |
 | Allegro | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Allegro.mrs) | 2026/12/21 |
 | Alma | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Alma.mrs) | 2026/12/13 |
@@ -365,12 +372,12 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Backpack Wallet | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Backpack%20Wallet.mrs) | 2026/12/13 |
 | Bahamut | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Bahamut.mrs) | 2026/12/11 |
 | Baichuan | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baichuan.mrs) | 2026/12/11 |
-| Baidu | 114 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu.mrs) | 2027/01/01 |
-| Baidu AI | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu%20AI.mrs) | 2027/01/01 |
+| Baidu | 132 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu.mrs) | 2027/01/01 |
+| Baidu AI | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu%20AI.mrs) | 2027/01/01 |
 | Baidu DuMate | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu%20DuMate.mrs) | 2026/12/11 |
 | Baidu Faxingbao | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu%20Faxingbao.mrs) | 2026/12/11 |
 | Baidu Miaoda | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu%20Miaoda.mrs) | 2026/12/11 |
-| Baidu Qianfan | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu%20Qianfan.mrs) | 2026/12/14 |
+| Baidu Qianfan | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baidu%20Qianfan.mrs) | 2027/01/01 |
 | Baihe | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Baihe.mrs) | 2026/12/23 |
 | baishancloud | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/baishancloud.mrs) | 2026/12/20 |
 | baltamatica | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/baltamatica.mrs) | 2026/12/11 |
@@ -988,8 +995,8 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | ifanr | 7 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/ifanr.mrs) | 2026/12/11 |
 | Ifast | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ifast.mrs) | 2026/12/13 |
 | iFAST Global Bank | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/iFAST%20Global%20Bank.mrs) | 2026/12/11 |
-| iflytek | 15 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/iflytek.mrs) | 2026/12/23 |
-| iFlytek Spark | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/iFlytek%20Spark.mrs) | 2026/12/11 |
+| iflytek | 18 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/iflytek.mrs) | 2027/01/01 |
+| iFlytek Spark | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/iFlytek%20Spark.mrs) | 2027/01/01 |
 | iGao7 | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/iGao7.mrs) | 2026/12/23 |
 | IGN | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/IGN.mrs) | 2026/12/11 |
 | iHeima | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/iHeima.mrs) | 2026/12/23 |
@@ -1153,7 +1160,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | lianjia | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/lianjia.mrs) | 2026/12/11 |
 | Libaclub | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Libaclub.mrs) | 2026/12/23 |
 | Liberty Times | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Liberty%20Times.mrs) | 2026/12/11 |
-| LibLib AI | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LibLib%20AI.mrs) | 2026/12/11 |
+| LibLib AI | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LibLib%20AI.mrs) | 2027/01/01 |
 | LibreWolf | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LibreWolf.mrs) | 2026/12/13 |
 | LibVideo | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/LibVideo.mrs) | 2026/12/23 |
 | Lido | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Lido.mrs) | 2026/12/11 |
@@ -1222,7 +1229,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Mayi HR | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mayi%20HR.mrs) | 2026/12/23 |
 | MBAlib | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MBAlib.mrs) | 2026/12/23 |
 | McDonalds CN | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/McDonalds%20CN.mrs) | 2026/12/11 |
-| MCP World | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MCP%20World.mrs) | 2026/12/11 |
+| MCP World | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MCP%20World.mrs) | 2027/01/01 |
 | MDN | 9 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MDN.mrs) | 2026/12/13 |
 | Mediachinesegroup | 21 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Mediachinesegroup.mrs) | 2026/12/11 |
 | Medium | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Medium.mrs) | 2026/12/11 |
@@ -1256,7 +1263,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | MikeCRM | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MikeCRM.mrs) | 2026/12/23 |
 | Ming Yuan Cloud | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ming%20Yuan%20Cloud.mrs) | 2026/12/23 |
 | MINI | 18 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MINI.mrs) | 2026/12/15 |
-| MiniMax | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MiniMax.mrs) | 2026/12/11 |
+| MiniMax | 11 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MiniMax.mrs) | 2027/01/01 |
 | MiniMax Intl | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/MiniMax%20Intl.mrs) | 2026/12/11 |
 | Miniso | 32 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Miniso.mrs) | 2026/12/13 |
 | Misskey | 34 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Misskey.mrs) | 2026/12/11 |
@@ -1484,7 +1491,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Quora | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Quora.mrs) | 2026/12/11 |
 | Qwant | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Qwant.mrs) | 2026/12/15 |
 | qweather | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/qweather.mrs) | 2026/12/11 |
-| Qwen | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Qwen.mrs) | 2026/12/11 |
+| Qwen | 13 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Qwen.mrs) | 2027/01/01 |
 | Qyer | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Qyer.mrs) | 2026/12/23 |
 | Rabby | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Rabby.mrs) | 2026/12/13 |
 | Radiko | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Radiko.mrs) | 2026/12/11 |
@@ -1673,7 +1680,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Steam Inventory Helper | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Steam%20Inventory%20Helper.mrs) | 2026/12/11 |
 | SteamDB | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/SteamDB.mrs) | 2026/12/11 |
 | Steamunlocked | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Steamunlocked.mrs) | 2026/12/11 |
-| StepFun | 2 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/StepFun.mrs) | 2026/12/14 |
+| StepFun | 5 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/StepFun.mrs) | 2027/01/01 |
 | StepFun Intl | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/StepFun%20Intl.mrs) | 2026/12/14 |
 | sto-express | 6 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/sto-express.mrs) | 2026/12/11 |
 | Stockstar | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Stockstar.mrs) | 2026/12/23 |
@@ -1729,8 +1736,8 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Telekom | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Telekom.mrs) | 2026/12/13 |
 | Temp Mail | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Temp%20Mail.mrs) | 2026/12/13 |
 | Temu | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Temu.mrs) | 2026/12/21 |
-| Tencent | 677 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent-IP.mrs) | 2026/12/23 |
-| Tencent Cloud | 306 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Cloud.mrs) | 2026/12/23 |
+| Tencent | 730 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent.mrs) \| [IP-CIDR](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent-IP.mrs) | 2027/01/01 |
+| Tencent Cloud | 352 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Cloud.mrs) | 2027/01/01 |
 | Tencent Cloud Intl | 67 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Cloud%20Intl.mrs) | 2026/12/23 |
 | Tencent Games | 88 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Games.mrs) | 2026/12/23 |
 | Tencent Games Intl | 3 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Tencent%20Games%20Intl.mrs) | 2026/12/11 |
@@ -1792,7 +1799,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Toss Bank KR | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Toss%20Bank%20KR.mrs) | 2026/12/11 |
 | Trade Republic | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trade%20Republic.mrs) | 2026/12/13 |
 | Trading 212 | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trading%20212.mrs) | 2026/12/13 |
-| Trae | 12 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trae.mrs) | 2026/12/11 |
+| Trae | 15 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trae.mrs) | 2027/01/01 |
 | Trae Intl | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trae%20Intl.mrs) | 2026/12/11 |
 | TransferGo | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TransferGo.mrs) | 2026/12/13 |
 | TransferMate | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/TransferMate.mrs) | 2026/12/13 |
@@ -1936,7 +1943,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Womai | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Womai.mrs) | 2026/12/23 |
 | WonderCV | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/WonderCV.mrs) | 2026/12/23 |
 | Wordpress | 10 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Wordpress.mrs) | 2026/12/13 |
-| WorkBuddy | 4 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/WorkBuddy.mrs) | 2026/12/23 |
+| WorkBuddy | 15 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/WorkBuddy.mrs) | 2027/01/01 |
 | Worktile | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Worktile.mrs) | 2026/12/23 |
 | Worldpay | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Worldpay.mrs) | 2026/12/11 |
 | WorldRemit | 1 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/WorldRemit.mrs) | 2026/12/13 |

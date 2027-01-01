@@ -1,66 +1,66 @@
 {
-  "rule_sets": 1975,
-  "rule_files": 17861,
+  "rule_sets": 1976,
+  "rule_files": 17870,
   "count_source": "Quantumult-X actual subscription files",
   "clients": {
     "Mihomo": {
-      "files": 2018,
+      "files": 2019,
       "formats": {
-        ".mrs": 2016,
+        ".mrs": 2017,
         ".yaml": 2
       },
-      "rule_sets": 2016
+      "rule_sets": 2017
     },
     "Stash": {
-      "files": 2018,
+      "files": 2019,
       "formats": {
-        ".mrs": 2016,
+        ".mrs": 2017,
         ".yaml": 2
       },
-      "rule_sets": 2016
+      "rule_sets": 2017
     },
     "Surge": {
-      "files": 1975,
+      "files": 1976,
       "formats": {
-        ".list": 1975
+        ".list": 1976
       },
-      "rule_sets": 1975
+      "rule_sets": 1976
     },
     "Loon": {
-      "files": 1975,
+      "files": 1976,
       "formats": {
-        ".lsr": 1975
+        ".lsr": 1976
       },
-      "rule_sets": 1975
+      "rule_sets": 1976
     },
     "Quantumult-X": {
-      "files": 1975,
+      "files": 1976,
       "formats": {
-        ".list": 1975
+        ".list": 1976
       },
-      "rule_sets": 1975
+      "rule_sets": 1976
     },
     "Egern": {
-      "files": 1975,
+      "files": 1976,
       "formats": {
-        ".yaml": 1975
+        ".yaml": 1976
       },
-      "rule_sets": 1975
+      "rule_sets": 1976
     },
     "Shadowrocket": {
-      "files": 1975,
+      "files": 1976,
       "formats": {
-        ".list": 1975
+        ".list": 1976
       },
-      "rule_sets": 1975
+      "rule_sets": 1976
     },
     "sing-box": {
-      "files": 3950,
+      "files": 3952,
       "formats": {
-        ".json": 1975,
-        ".srs": 1975
+        ".json": 1976,
+        ".srs": 1976
       },
-      "rule_sets": 1975
+      "rule_sets": 1976
     }
   },
   "scope": "rule subscription files in eight client directories; excludes README, examples, icons and Geo data"

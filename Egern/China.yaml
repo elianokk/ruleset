@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/31
-# Rule Count: 54088
+# Updated: 2027/01/01
+# Rule Count: 54156
 
 domain_set:
   - 21vbc.com
@@ -14,14 +14,27 @@ domain_set:
   - a5.mzstatic.com
   - account-cn.alibabacloud.com
   - acstatic-dun.126.net
+  - adp.ap-beijing.tencentcloudapi.com
+  - adp.ap-chengdu.tencentcloudapi.com
+  - adp.ap-chongqing.tencentcloudapi.com
+  - adp.ap-guangzhou.tencentcloudapi.com
+  - adp.ap-nanjing.tencentcloudapi.com
+  - adp.ap-shanghai-fsi.tencentcloudapi.com
+  - adp.ap-shanghai.tencentcloudapi.com
+  - adp.ap-shenzhen-fsi.tencentcloudapi.com
+  - agent.minimax.cn
   - aiot-coap.aqara.cn
   - antiy.cn
   - antiy.com
   - api.alibabacloud.com
   - api.blipsandchitz.me
+  - api.minimax.cn
+  - api5.qoder.cn
   - appldnld.apple.com
   - apps.mzstatic.com
+  - ark.cn-beijing.volces.com
   - bag.itunes.apple.com
+  - batch.dashscope.aliyuncs.com
   - bj1.api.bing.com
   - captive.apple.com
   - cdn-cn.apple-mapkit.com
@@ -35,6 +48,7 @@ domain_set:
   - cmc.stu.126.net
   - cms-bucket.ws.126.net
   - cn-apple-pay-gateway.apple.com
+  - cn-beijing.maas.qianwenaiapi.com
   - cn.alibabacloud.com
   - cn.bing.com
   - cn.bing.net
@@ -42,6 +56,8 @@ domain_set:
   - cn.mm.bing.net
   - cn.razerzone.com
   - cn.windowssearch.com
+  - code.minimax.cn
+  - coding.dashscope.aliyuncs.com
   - console.ctyun.cn
   - console.cucloud.cn
   - console.ucloud.cn
@@ -53,12 +69,16 @@ domain_set:
   - ctdsb.clouddiffuse.xyz
   - ctldl.windowsupdate.com
   - cz88.net
+  - dashscope.aliyuncs.com
+  - design.minimax.cn
   - developer.ucloud.cn
   - discussionschinese.apple.com
   - ditu.live.com
   - dl.delivery.mp.microsoft.com
   - dl.google.com
   - dl.l.google.com
+  - docs.qoder.cn
+  - docs.qwenwork.cn
   - docs.ucloud.cn
   - docschina.org
   - doh.18bit.cn
@@ -66,9 +86,11 @@ domain_set:
   - download.windowsupdate.com
   - end-api.shallow.ink
   - end.shallow.ink
+  - fe-static.ima.myqcloud.com
   - fonts.googleapis.com
   - fonts.gstatic.com
   - fpinit.itunes.apple.com
+  - gateway.qoder.cn
   - googleapis-cn.com
   - googleapps-cn.com
   - gs-loc-cn.apple.com
@@ -100,6 +122,7 @@ domain_set:
   - hunyuan.ap-shanghai.tencentcloudapi.com
   - hunyuan.ap-shenzhen-fsi.tencentcloudapi.com
   - hunyuan.tencentcloudapi.com
+  - ide.qoder.cn
   - images-cn-8.ssl-images-amazon.com
   - images-cn.ssl-images-amazon.com
   - img1.cache.netease.com
@@ -125,11 +148,21 @@ domain_set:
   - izattime.qcomgeo2.com
   - kefu.upyun.com
   - l.lswld.com
+  - lingguang.com
+  - lke.ap-beijing.tencentcloudapi.com
+  - lke.ap-chengdu.tencentcloudapi.com
+  - lke.ap-chongqing.tencentcloudapi.com
+  - lke.ap-guangzhou.tencentcloudapi.com
+  - lke.ap-nanjing.tencentcloudapi.com
+  - lke.ap-shanghai-fsi.tencentcloudapi.com
+  - lke.ap-shanghai.tencentcloudapi.com
+  - lke.ap-shenzhen-fsi.tencentcloudapi.com
   - maps.apple.com
   - market.ctyun.cn
   - market.cucloud.cn
   - mc.stu.126.net
   - mesu.apple.com
+  - minimax.cn
   - nimg.ws.126.net
   - o365cn.com
   - objects.paypal.cn
@@ -139,6 +172,7 @@ domain_set:
   - officecdn.microsoft.com
   - open-cn.aqara.com
   - open-image.ws.126.net
+  - open.qwenwork.cn
   - opentalk.upyun.com
   - oscdn.apple.com
   - osxapps.itunes.apple.com
@@ -148,10 +182,15 @@ domain_set:
   - p6.music.126.net
   - passport.ucloud.cn
   - pki-goog.l.google.com
+  - platform.minimax.cn
   - play.itunes.apple.com
   - plus-cms-bucket.ws.126.net
   - qianfan.baidubce.com
+  - qoder.cn
+  - qts.qoder.cn
   - qualcomm.cn.cdn.cloudflare.net
+  - qwenwork.cn
+  - repo.qoder.cn
   - s.mzstatic.com
   - s.stu.126.net
   - s1.music.126.net
@@ -171,15 +210,40 @@ domain_set:
   - static.ucloud.cn
   - static.ws.126.net
   - status.alibabacloud.com
+  - status.minimax.cn
   - support.cucloud.cn
   - swcdn.apple.com
   - swscan.apple.com
   - tech.upyun.com
   - time.izatcloud.net
   - time.xtracloud.net
+  - token-plan.cn-beijing.maas.aliyuncs.com
+  - token-plan.maas.qianwenaiapi.com
+  - tokenhub.ap-beijing.tencentcloudapi.com
+  - tokenhub.ap-chengdu.tencentcloudapi.com
+  - tokenhub.ap-chongqing.tencentcloudapi.com
+  - tokenhub.ap-guangzhou.tencentcloudapi.com
+  - tokenhub.ap-nanjing.tencentcloudapi.com
+  - tokenhub.ap-shanghai-fsi.tencentcloudapi.com
+  - tokenhub.ap-shanghai.tencentcloudapi.com
+  - tokenhub.ap-shenzhen-fsi.tencentcloudapi.com
   - tophub.today
+  - trial.cn-beijing.maas.aliyuncs.com
+  - unit.bj.baidubce.com
+  - unit.gz.baidubce.com
+  - unit.su.baidubce.com
   - updates.cdn-apple.com
   - valid.apple.com
+  - vpc.qwenwork.cn
+  - workbuddyenterprise.ap-beijing.tencentcloudapi.com
+  - workbuddyenterprise.ap-chengdu.tencentcloudapi.com
+  - workbuddyenterprise.ap-chongqing.tencentcloudapi.com
+  - workbuddyenterprise.ap-guangzhou.tencentcloudapi.com
+  - workbuddyenterprise.ap-nanjing.tencentcloudapi.com
+  - workbuddyenterprise.ap-shanghai-fsi.tencentcloudapi.com
+  - workbuddyenterprise.ap-shanghai.tencentcloudapi.com
+  - workbuddyenterprise.ap-shenzhen-fsi.tencentcloudapi.com
+  - wuyingai.cn-shanghai.aliyuncs.com
   - www-s.ucloud.cn
   - www.antiy.com
   - www.bianfeng.com
@@ -188,10 +252,14 @@ domain_set:
   - www.ctyun.cn
   - www.cucloud.cn
   - www.hostbuf.com
+  - www.libtv.com
+  - www.lingguang.com
+  - www.minimax.cn
   - www.netease.com
   - www.nike.com.cn
   - www.paypal.cn
   - www.pearsonpte.com.cn
+  - www.qwenwork.cn
   - www.shouyou.com
   - www.sweetystory.com
   - www.ucloud.cn

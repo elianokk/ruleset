@@ -4,7 +4,10 @@
     {
       "domain": [
         "api.stepfun.com",
-        "platform.stepfun.com"
+        "chat.stepfun.com",
+        "platform.stepfun.com",
+        "static.stepfun.com",
+        "www.stepfun.com"
       ]
     }
   ]

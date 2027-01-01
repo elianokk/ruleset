@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/31
-# Rule Count: 54088
+# Updated: 2027/01/01
+# Rule Count: 54156
 
 host,21vbc.com,direct
 host,21vbluecloud.com,direct
@@ -13,14 +13,27 @@ host,a4.mzstatic.com,direct
 host,a5.mzstatic.com,direct
 host,account-cn.alibabacloud.com,direct
 host,acstatic-dun.126.net,direct
+host,adp.ap-beijing.tencentcloudapi.com,direct
+host,adp.ap-chengdu.tencentcloudapi.com,direct
+host,adp.ap-chongqing.tencentcloudapi.com,direct
+host,adp.ap-guangzhou.tencentcloudapi.com,direct
+host,adp.ap-nanjing.tencentcloudapi.com,direct
+host,adp.ap-shanghai-fsi.tencentcloudapi.com,direct
+host,adp.ap-shanghai.tencentcloudapi.com,direct
+host,adp.ap-shenzhen-fsi.tencentcloudapi.com,direct
+host,agent.minimax.cn,direct
 host,aiot-coap.aqara.cn,direct
 host,antiy.cn,direct
 host,antiy.com,direct
 host,api.alibabacloud.com,direct
 host,api.blipsandchitz.me,direct
+host,api.minimax.cn,direct
+host,api5.qoder.cn,direct
 host,appldnld.apple.com,direct
 host,apps.mzstatic.com,direct
+host,ark.cn-beijing.volces.com,direct
 host,bag.itunes.apple.com,direct
+host,batch.dashscope.aliyuncs.com,direct
 host,bj1.api.bing.com,direct
 host,captive.apple.com,direct
 host,cdn-cn.apple-mapkit.com,direct
@@ -34,6 +47,7 @@ host,cl4-cn.apple.com,direct
 host,cmc.stu.126.net,direct
 host,cms-bucket.ws.126.net,direct
 host,cn-apple-pay-gateway.apple.com,direct
+host,cn-beijing.maas.qianwenaiapi.com,direct
 host,cn.alibabacloud.com,direct
 host,cn.bing.com,direct
 host,cn.bing.net,direct
@@ -41,6 +55,8 @@ host,cn.download.nvidia.com,direct
 host,cn.mm.bing.net,direct
 host,cn.razerzone.com,direct
 host,cn.windowssearch.com,direct
+host,code.minimax.cn,direct
+host,coding.dashscope.aliyuncs.com,direct
 host,console.ctyun.cn,direct
 host,console.cucloud.cn,direct
 host,console.ucloud.cn,direct
@@ -52,12 +68,16 @@ host,crls.pki.goog,direct
 host,ctdsb.clouddiffuse.xyz,direct
 host,ctldl.windowsupdate.com,direct
 host,cz88.net,direct
+host,dashscope.aliyuncs.com,direct
+host,design.minimax.cn,direct
 host,developer.ucloud.cn,direct
 host,discussionschinese.apple.com,direct
 host,ditu.live.com,direct
 host,dl.delivery.mp.microsoft.com,direct
 host,dl.google.com,direct
 host,dl.l.google.com,direct
+host,docs.qoder.cn,direct
+host,docs.qwenwork.cn,direct
 host,docs.ucloud.cn,direct
 host,docschina.org,direct
 host,doh.18bit.cn,direct
@@ -65,9 +85,11 @@ host,download.developer.apple.com,direct
 host,download.windowsupdate.com,direct
 host,end-api.shallow.ink,direct
 host,end.shallow.ink,direct
+host,fe-static.ima.myqcloud.com,direct
 host,fonts.googleapis.com,direct
 host,fonts.gstatic.com,direct
 host,fpinit.itunes.apple.com,direct
+host,gateway.qoder.cn,direct
 host,googleapis-cn.com,direct
 host,googleapps-cn.com,direct
 host,gs-loc-cn.apple.com,direct
@@ -99,6 +121,7 @@ host,hunyuan.ap-shanghai-fsi.tencentcloudapi.com,direct
 host,hunyuan.ap-shanghai.tencentcloudapi.com,direct
 host,hunyuan.ap-shenzhen-fsi.tencentcloudapi.com,direct
 host,hunyuan.tencentcloudapi.com,direct
+host,ide.qoder.cn,direct
 host,images-cn-8.ssl-images-amazon.com,direct
 host,images-cn.ssl-images-amazon.com,direct
 host,img1.cache.netease.com,direct
@@ -124,11 +147,21 @@ host,iyingdi.com,direct
 host,izattime.qcomgeo2.com,direct
 host,kefu.upyun.com,direct
 host,l.lswld.com,direct
+host,lingguang.com,direct
+host,lke.ap-beijing.tencentcloudapi.com,direct
+host,lke.ap-chengdu.tencentcloudapi.com,direct
+host,lke.ap-chongqing.tencentcloudapi.com,direct
+host,lke.ap-guangzhou.tencentcloudapi.com,direct
+host,lke.ap-nanjing.tencentcloudapi.com,direct
+host,lke.ap-shanghai-fsi.tencentcloudapi.com,direct
+host,lke.ap-shanghai.tencentcloudapi.com,direct
+host,lke.ap-shenzhen-fsi.tencentcloudapi.com,direct
 host,maps.apple.com,direct
 host,market.ctyun.cn,direct
 host,market.cucloud.cn,direct
 host,mc.stu.126.net,direct
 host,mesu.apple.com,direct
+host,minimax.cn,direct
 host,nimg.ws.126.net,direct
 host,o365cn.com,direct
 host,objects.paypal.cn,direct
@@ -138,6 +171,7 @@ host,ocsp2.apple.com,direct
 host,officecdn.microsoft.com,direct
 host,open-cn.aqara.com,direct
 host,open-image.ws.126.net,direct
+host,open.qwenwork.cn,direct
 host,opentalk.upyun.com,direct
 host,oscdn.apple.com,direct
 host,osxapps.itunes.apple.com,direct
@@ -147,10 +181,15 @@ host,p5.music.126.net,direct
 host,p6.music.126.net,direct
 host,passport.ucloud.cn,direct
 host,pki-goog.l.google.com,direct
+host,platform.minimax.cn,direct
 host,play.itunes.apple.com,direct
 host,plus-cms-bucket.ws.126.net,direct
 host,qianfan.baidubce.com,direct
+host,qoder.cn,direct
+host,qts.qoder.cn,direct
 host,qualcomm.cn.cdn.cloudflare.net,direct
+host,qwenwork.cn,direct
+host,repo.qoder.cn,direct
 host,s.mzstatic.com,direct
 host,s.stu.126.net,direct
 host,s1.music.126.net,direct
@@ -170,15 +209,40 @@ host,static.ctyun.cn,direct
 host,static.ucloud.cn,direct
 host,static.ws.126.net,direct
 host,status.alibabacloud.com,direct
+host,status.minimax.cn,direct
 host,support.cucloud.cn,direct
 host,swcdn.apple.com,direct
 host,swscan.apple.com,direct
 host,tech.upyun.com,direct
 host,time.izatcloud.net,direct
 host,time.xtracloud.net,direct
+host,token-plan.cn-beijing.maas.aliyuncs.com,direct
+host,token-plan.maas.qianwenaiapi.com,direct
+host,tokenhub.ap-beijing.tencentcloudapi.com,direct
+host,tokenhub.ap-chengdu.tencentcloudapi.com,direct
+host,tokenhub.ap-chongqing.tencentcloudapi.com,direct
+host,tokenhub.ap-guangzhou.tencentcloudapi.com,direct
+host,tokenhub.ap-nanjing.tencentcloudapi.com,direct
+host,tokenhub.ap-shanghai-fsi.tencentcloudapi.com,direct
+host,tokenhub.ap-shanghai.tencentcloudapi.com,direct
+host,tokenhub.ap-shenzhen-fsi.tencentcloudapi.com,direct
 host,tophub.today,direct
+host,trial.cn-beijing.maas.aliyuncs.com,direct
+host,unit.bj.baidubce.com,direct
+host,unit.gz.baidubce.com,direct
+host,unit.su.baidubce.com,direct
 host,updates.cdn-apple.com,direct
 host,valid.apple.com,direct
+host,vpc.qwenwork.cn,direct
+host,workbuddyenterprise.ap-beijing.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-chengdu.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-chongqing.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-guangzhou.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-nanjing.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-shanghai-fsi.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-shanghai.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-shenzhen-fsi.tencentcloudapi.com,direct
+host,wuyingai.cn-shanghai.aliyuncs.com,direct
 host,www-s.ucloud.cn,direct
 host,www.antiy.com,direct
 host,www.bianfeng.com,direct
@@ -187,10 +251,14 @@ host,www.ckjr001.com,direct
 host,www.ctyun.cn,direct
 host,www.cucloud.cn,direct
 host,www.hostbuf.com,direct
+host,www.libtv.com,direct
+host,www.lingguang.com,direct
+host,www.minimax.cn,direct
 host,www.netease.com,direct
 host,www.nike.com.cn,direct
 host,www.paypal.cn,direct
 host,www.pearsonpte.com.cn,direct
+host,www.qwenwork.cn,direct
 host,www.shouyou.com,direct
 host,www.sweetystory.com,direct
 host,www.ucloud.cn,direct

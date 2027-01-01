@@ -1,7 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/31
-# Rule Count: 54088
+# Updated: 2027/01/01
+# Rule Count: 54156
 
 DOMAIN,21vbc.com
 DOMAIN,21vbluecloud.com
@@ -13,14 +13,27 @@ DOMAIN,a4.mzstatic.com
 DOMAIN,a5.mzstatic.com
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,acstatic-dun.126.net
+DOMAIN,adp.ap-beijing.tencentcloudapi.com
+DOMAIN,adp.ap-chengdu.tencentcloudapi.com
+DOMAIN,adp.ap-chongqing.tencentcloudapi.com
+DOMAIN,adp.ap-guangzhou.tencentcloudapi.com
+DOMAIN,adp.ap-nanjing.tencentcloudapi.com
+DOMAIN,adp.ap-shanghai-fsi.tencentcloudapi.com
+DOMAIN,adp.ap-shanghai.tencentcloudapi.com
+DOMAIN,adp.ap-shenzhen-fsi.tencentcloudapi.com
+DOMAIN,agent.minimax.cn
 DOMAIN,aiot-coap.aqara.cn
 DOMAIN,antiy.cn
 DOMAIN,antiy.com
 DOMAIN,api.alibabacloud.com
 DOMAIN,api.blipsandchitz.me
+DOMAIN,api.minimax.cn
+DOMAIN,api5.qoder.cn
 DOMAIN,appldnld.apple.com
 DOMAIN,apps.mzstatic.com
+DOMAIN,ark.cn-beijing.volces.com
 DOMAIN,bag.itunes.apple.com
+DOMAIN,batch.dashscope.aliyuncs.com
 DOMAIN,bj1.api.bing.com
 DOMAIN,captive.apple.com
 DOMAIN,cdn-cn.apple-mapkit.com
@@ -34,6 +47,7 @@ DOMAIN,cl4-cn.apple.com
 DOMAIN,cmc.stu.126.net
 DOMAIN,cms-bucket.ws.126.net
 DOMAIN,cn-apple-pay-gateway.apple.com
+DOMAIN,cn-beijing.maas.qianwenaiapi.com
 DOMAIN,cn.alibabacloud.com
 DOMAIN,cn.bing.com
 DOMAIN,cn.bing.net
@@ -41,6 +55,8 @@ DOMAIN,cn.download.nvidia.com
 DOMAIN,cn.mm.bing.net
 DOMAIN,cn.razerzone.com
 DOMAIN,cn.windowssearch.com
+DOMAIN,code.minimax.cn
+DOMAIN,coding.dashscope.aliyuncs.com
 DOMAIN,console.ctyun.cn
 DOMAIN,console.cucloud.cn
 DOMAIN,console.ucloud.cn
@@ -52,12 +68,16 @@ DOMAIN,crls.pki.goog
 DOMAIN,ctdsb.clouddiffuse.xyz
 DOMAIN,ctldl.windowsupdate.com
 DOMAIN,cz88.net
+DOMAIN,dashscope.aliyuncs.com
+DOMAIN,design.minimax.cn
 DOMAIN,developer.ucloud.cn
 DOMAIN,discussionschinese.apple.com
 DOMAIN,ditu.live.com
 DOMAIN,dl.delivery.mp.microsoft.com
 DOMAIN,dl.google.com
 DOMAIN,dl.l.google.com
+DOMAIN,docs.qoder.cn
+DOMAIN,docs.qwenwork.cn
 DOMAIN,docs.ucloud.cn
 DOMAIN,docschina.org
 DOMAIN,doh.18bit.cn
@@ -65,9 +85,11 @@ DOMAIN,download.developer.apple.com
 DOMAIN,download.windowsupdate.com
 DOMAIN,end-api.shallow.ink
 DOMAIN,end.shallow.ink
+DOMAIN,fe-static.ima.myqcloud.com
 DOMAIN,fonts.googleapis.com
 DOMAIN,fonts.gstatic.com
 DOMAIN,fpinit.itunes.apple.com
+DOMAIN,gateway.qoder.cn
 DOMAIN,googleapis-cn.com
 DOMAIN,googleapps-cn.com
 DOMAIN,gs-loc-cn.apple.com
@@ -99,6 +121,7 @@ DOMAIN,hunyuan.ap-shanghai-fsi.tencentcloudapi.com
 DOMAIN,hunyuan.ap-shanghai.tencentcloudapi.com
 DOMAIN,hunyuan.ap-shenzhen-fsi.tencentcloudapi.com
 DOMAIN,hunyuan.tencentcloudapi.com
+DOMAIN,ide.qoder.cn
 DOMAIN,images-cn-8.ssl-images-amazon.com
 DOMAIN,images-cn.ssl-images-amazon.com
 DOMAIN,img1.cache.netease.com
@@ -124,11 +147,21 @@ DOMAIN,iyingdi.com
 DOMAIN,izattime.qcomgeo2.com
 DOMAIN,kefu.upyun.com
 DOMAIN,l.lswld.com
+DOMAIN,lingguang.com
+DOMAIN,lke.ap-beijing.tencentcloudapi.com
+DOMAIN,lke.ap-chengdu.tencentcloudapi.com
+DOMAIN,lke.ap-chongqing.tencentcloudapi.com
+DOMAIN,lke.ap-guangzhou.tencentcloudapi.com
+DOMAIN,lke.ap-nanjing.tencentcloudapi.com
+DOMAIN,lke.ap-shanghai-fsi.tencentcloudapi.com
+DOMAIN,lke.ap-shanghai.tencentcloudapi.com
+DOMAIN,lke.ap-shenzhen-fsi.tencentcloudapi.com
 DOMAIN,maps.apple.com
 DOMAIN,market.ctyun.cn
 DOMAIN,market.cucloud.cn
 DOMAIN,mc.stu.126.net
 DOMAIN,mesu.apple.com
+DOMAIN,minimax.cn
 DOMAIN,nimg.ws.126.net
 DOMAIN,o365cn.com
 DOMAIN,objects.paypal.cn
@@ -138,6 +171,7 @@ DOMAIN,ocsp2.apple.com
 DOMAIN,officecdn.microsoft.com
 DOMAIN,open-cn.aqara.com
 DOMAIN,open-image.ws.126.net
+DOMAIN,open.qwenwork.cn
 DOMAIN,opentalk.upyun.com
 DOMAIN,oscdn.apple.com
 DOMAIN,osxapps.itunes.apple.com
@@ -147,10 +181,15 @@ DOMAIN,p5.music.126.net
 DOMAIN,p6.music.126.net
 DOMAIN,passport.ucloud.cn
 DOMAIN,pki-goog.l.google.com
+DOMAIN,platform.minimax.cn
 DOMAIN,play.itunes.apple.com
 DOMAIN,plus-cms-bucket.ws.126.net
 DOMAIN,qianfan.baidubce.com
+DOMAIN,qoder.cn
+DOMAIN,qts.qoder.cn
 DOMAIN,qualcomm.cn.cdn.cloudflare.net
+DOMAIN,qwenwork.cn
+DOMAIN,repo.qoder.cn
 DOMAIN,s.mzstatic.com
 DOMAIN,s.stu.126.net
 DOMAIN,s1.music.126.net
@@ -170,15 +209,40 @@ DOMAIN,static.ctyun.cn
 DOMAIN,static.ucloud.cn
 DOMAIN,static.ws.126.net
 DOMAIN,status.alibabacloud.com
+DOMAIN,status.minimax.cn
 DOMAIN,support.cucloud.cn
 DOMAIN,swcdn.apple.com
 DOMAIN,swscan.apple.com
 DOMAIN,tech.upyun.com
 DOMAIN,time.izatcloud.net
 DOMAIN,time.xtracloud.net
+DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com
+DOMAIN,token-plan.maas.qianwenaiapi.com
+DOMAIN,tokenhub.ap-beijing.tencentcloudapi.com
+DOMAIN,tokenhub.ap-chengdu.tencentcloudapi.com
+DOMAIN,tokenhub.ap-chongqing.tencentcloudapi.com
+DOMAIN,tokenhub.ap-guangzhou.tencentcloudapi.com
+DOMAIN,tokenhub.ap-nanjing.tencentcloudapi.com
+DOMAIN,tokenhub.ap-shanghai-fsi.tencentcloudapi.com
+DOMAIN,tokenhub.ap-shanghai.tencentcloudapi.com
+DOMAIN,tokenhub.ap-shenzhen-fsi.tencentcloudapi.com
 DOMAIN,tophub.today
+DOMAIN,trial.cn-beijing.maas.aliyuncs.com
+DOMAIN,unit.bj.baidubce.com
+DOMAIN,unit.gz.baidubce.com
+DOMAIN,unit.su.baidubce.com
 DOMAIN,updates.cdn-apple.com
 DOMAIN,valid.apple.com
+DOMAIN,vpc.qwenwork.cn
+DOMAIN,workbuddyenterprise.ap-beijing.tencentcloudapi.com
+DOMAIN,workbuddyenterprise.ap-chengdu.tencentcloudapi.com
+DOMAIN,workbuddyenterprise.ap-chongqing.tencentcloudapi.com
+DOMAIN,workbuddyenterprise.ap-guangzhou.tencentcloudapi.com
+DOMAIN,workbuddyenterprise.ap-nanjing.tencentcloudapi.com
+DOMAIN,workbuddyenterprise.ap-shanghai-fsi.tencentcloudapi.com
+DOMAIN,workbuddyenterprise.ap-shanghai.tencentcloudapi.com
+DOMAIN,workbuddyenterprise.ap-shenzhen-fsi.tencentcloudapi.com
+DOMAIN,wuyingai.cn-shanghai.aliyuncs.com
 DOMAIN,www-s.ucloud.cn
 DOMAIN,www.antiy.com
 DOMAIN,www.bianfeng.com
@@ -187,10 +251,14 @@ DOMAIN,www.ckjr001.com
 DOMAIN,www.ctyun.cn
 DOMAIN,www.cucloud.cn
 DOMAIN,www.hostbuf.com
+DOMAIN,www.libtv.com
+DOMAIN,www.lingguang.com
+DOMAIN,www.minimax.cn
 DOMAIN,www.netease.com
 DOMAIN,www.nike.com.cn
 DOMAIN,www.paypal.cn
 DOMAIN,www.pearsonpte.com.cn
+DOMAIN,www.qwenwork.cn
 DOMAIN,www.shouyou.com
 DOMAIN,www.sweetystory.com
 DOMAIN,www.ucloud.cn

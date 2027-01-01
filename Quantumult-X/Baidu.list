@@ -1,12 +1,19 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2027/01/01
-# Rule Count: 114
+# Rule Count: 132
 
+host,agent.famou.com,direct
 host,api.baiduqianfan.ai,proxy
+host,api.dumate.cn,direct
 host,bce-doc-on.cdn.bcebos.com,direct
 host,dumall.com,direct
+host,dumate.cn,direct
+host,famou.com,direct
+host,faxingbao.com,direct
 host,m.suike.cn,direct
+host,mcpworld.com,direct
+host,miaoda.cn,direct
 host,ndstatic.cdn.bcebos.com,direct
 host,paddlepaddle.org.cn,direct
 host,ppstream.com,direct
@@ -14,8 +21,19 @@ host,psstatic.cdn.bcebos.com,direct
 host,qianfan.baidubce.com,direct
 host,sts.bj.baidubce.com,direct
 host,suike.cn,direct
+host,unit.bj.baidubce.com,direct
+host,unit.gz.baidubce.com,direct
+host,unit.su.baidubce.com,direct
+host,wenxiaoyan.com,direct
+host,workspace.famou.com,direct
 host,www.dumall.com,direct
+host,www.dumate.cn,direct
+host,www.famou.com,direct
+host,www.faxingbao.com,direct
+host,www.mcpworld.com,direct
+host,www.miaoda.cn,direct
 host,www.paddlepaddle.org.cn,direct
+host,www.wenxiaoyan.com,direct
 host,yiyanstatic.cdn.bcebos.com,direct
 host-suffix,71.am,direct
 host-suffix,71edge.com,direct

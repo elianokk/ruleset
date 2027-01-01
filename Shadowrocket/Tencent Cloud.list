@@ -1,8 +1,18 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 306
+# Updated: 2027/01/01
+# Rule Count: 352
 
+DOMAIN,adp.ap-beijing.tencentcloudapi.com
+DOMAIN,adp.ap-chengdu.tencentcloudapi.com
+DOMAIN,adp.ap-chongqing.tencentcloudapi.com
+DOMAIN,adp.ap-guangzhou.tencentcloudapi.com
+DOMAIN,adp.ap-nanjing.tencentcloudapi.com
+DOMAIN,adp.ap-shanghai-fsi.tencentcloudapi.com
+DOMAIN,adp.ap-shanghai.tencentcloudapi.com
+DOMAIN,adp.ap-shenzhen-fsi.tencentcloudapi.com
+DOMAIN,adp.tencent.com
+DOMAIN,capi.adp.tencent.com
 DOMAIN,chuhai.group
 DOMAIN,cloudcache.tencentcloudcore.cn
 DOMAIN,cloudcache.tencentcloudcore.com
@@ -10,6 +20,42 @@ DOMAIN,cloudpages.cn
 DOMAIN,codebuddy.net
 DOMAIN,essbasic.tencentcloudapi.com
 DOMAIN,help-assets.codehub.cn
+DOMAIN,hunyuan.ap-beijing.tencentcloudapi.com
+DOMAIN,hunyuan.ap-chengdu.tencentcloudapi.com
+DOMAIN,hunyuan.ap-chongqing.tencentcloudapi.com
+DOMAIN,hunyuan.ap-guangzhou.tencentcloudapi.com
+DOMAIN,hunyuan.ap-nanjing.tencentcloudapi.com
+DOMAIN,hunyuan.ap-shanghai-fsi.tencentcloudapi.com
+DOMAIN,hunyuan.ap-shanghai.tencentcloudapi.com
+DOMAIN,hunyuan.ap-shenzhen-fsi.tencentcloudapi.com
+DOMAIN,lke.ap-beijing.tencentcloudapi.com
+DOMAIN,lke.ap-chengdu.tencentcloudapi.com
+DOMAIN,lke.ap-chongqing.tencentcloudapi.com
+DOMAIN,lke.ap-guangzhou.tencentcloudapi.com
+DOMAIN,lke.ap-nanjing.tencentcloudapi.com
+DOMAIN,lke.ap-shanghai-fsi.tencentcloudapi.com
+DOMAIN,lke.ap-shanghai.tencentcloudapi.com
+DOMAIN,lke.ap-shenzhen-fsi.tencentcloudapi.com
+DOMAIN,lke.cloud.tencent.com
+DOMAIN,tokenhub.ap-beijing.tencentcloudapi.com
+DOMAIN,tokenhub.ap-chengdu.tencentcloudapi.com
+DOMAIN,tokenhub.ap-chongqing.tencentcloudapi.com
+DOMAIN,tokenhub.ap-guangzhou.tencentcloudapi.com
+DOMAIN,tokenhub.ap-nanjing.tencentcloudapi.com
+DOMAIN,tokenhub.ap-shanghai-fsi.tencentcloudapi.com
+DOMAIN,tokenhub.ap-shanghai.tencentcloudapi.com
+DOMAIN,tokenhub.ap-shenzhen-fsi.tencentcloudapi.com
+DOMAIN,tokenhub.tencentmaas.cn
+DOMAIN,tokenhub.tencentmaas.com
+DOMAIN,workbuddyenterprise.ap-beijing.tencentcloudapi.com
+DOMAIN,workbuddyenterprise.ap-chengdu.tencentcloudapi.com
+DOMAIN,workbuddyenterprise.ap-chongqing.tencentcloudapi.com
+DOMAIN,workbuddyenterprise.ap-guangzhou.tencentcloudapi.com
+DOMAIN,workbuddyenterprise.ap-nanjing.tencentcloudapi.com
+DOMAIN,workbuddyenterprise.ap-shanghai-fsi.tencentcloudapi.com
+DOMAIN,workbuddyenterprise.ap-shanghai.tencentcloudapi.com
+DOMAIN,workbuddyenterprise.ap-shenzhen-fsi.tencentcloudapi.com
+DOMAIN,wss.lke.cloud.tencent.com
 DOMAIN-SUFFIX,acctdns.com
 DOMAIN-SUFFIX,acctdns.net
 DOMAIN-SUFFIX,aegis.qq.com

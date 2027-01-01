@@ -2,6 +2,11 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "ide-copilot-online.tos-cn-beijing.volces.com",
+        "lf-lite-trae.toscdn.com",
+        "lf-trae.toscdn.com"
+      ],
       "domain_suffix": [
         "doudou.com",
         "marscode.cn",

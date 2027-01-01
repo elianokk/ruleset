@@ -1,12 +1,21 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 61
+# Updated: 2027/01/01
+# Rule Count: 70
 
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,api.alibabacloud.com
+DOMAIN,bailian.console.aliyun.com
+DOMAIN,batch.dashscope.aliyuncs.com
+DOMAIN,cn-beijing.maas.qianwenaiapi.com
 DOMAIN,cn.alibabacloud.com
+DOMAIN,coding.dashscope.aliyuncs.com
+DOMAIN,dashscope.aliyuncs.com
 DOMAIN,status.alibabacloud.com
+DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com
+DOMAIN,token-plan.maas.qianwenaiapi.com
+DOMAIN,trial.cn-beijing.maas.aliyuncs.com
+DOMAIN,wuyingai.cn-shanghai.aliyuncs.com
 DOMAIN-SUFFIX,cn-beijing.oss.aliyuncs.com
 DOMAIN-SUFFIX,cn-chengdu.oss.aliyuncs.com
 DOMAIN-SUFFIX,cn-guangzhou.oss.aliyuncs.com

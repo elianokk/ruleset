@@ -3,8 +3,10 @@
   "rules": [
     {
       "domain": [
+        "appbuilder.cloud.baidu.com",
         "qianfan.baidubce.com",
-        "qianfan.cloud.baidu.com"
+        "qianfan.cloud.baidu.com",
+        "qianfanmarket.baidu.com"
       ]
     }
   ]

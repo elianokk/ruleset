@@ -1,8 +1,16 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 5
+# Updated: 2027/01/01
+# Rule Count: 13
 
+host,batch.dashscope.aliyuncs.com,direct
+host,cn-beijing.maas.qianwenaiapi.com,direct
+host,docs.qwenwork.cn,direct
+host,open.qwenwork.cn,direct
+host,qwenwork.cn,direct
+host,token-plan.maas.qianwenaiapi.com,direct
+host,vpc.qwenwork.cn,direct
+host,www.qwenwork.cn,direct
 host-suffix,qianwen.aliyun.com,direct
 host-suffix,qianwen.com,direct
 host-suffix,qianwenai.com,direct

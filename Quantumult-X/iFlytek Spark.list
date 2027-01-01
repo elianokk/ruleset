@@ -1,6 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 1
+# Updated: 2027/01/01
+# Rule Count: 4
 
+host,spark-api-open.xf-yun.com,direct
+host,spark-api.xf-yun.com,direct
+host,spark-openapi-n.cn-huabei-1.xf-yun.com,direct
 host-suffix,xinghuo.xfyun.cn,direct

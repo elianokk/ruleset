@@ -1,9 +1,20 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 4
+# Updated: 2027/01/01
+# Rule Count: 15
 
+host,api.copilot.tencent.com,direct
 host,codebuddy.net,direct
+host,copilot-invite.tencent.com,direct
+host,copilot.tencent.com,direct
+host,workbuddyenterprise.ap-beijing.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-chengdu.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-chongqing.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-guangzhou.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-nanjing.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-shanghai-fsi.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-shanghai.tencentcloudapi.com,direct
+host,workbuddyenterprise.ap-shenzhen-fsi.tencentcloudapi.com,direct
 host-suffix,codebuddy.cn,direct
 host-suffix,workbuddy.cn,direct
 host-suffix,workbuddy.host,direct

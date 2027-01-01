@@ -167,6 +167,7 @@
       "source_url": "https://download.db-ip.com/free/dbip-asn-lite-2026-12.mmdb.gz",
       "version": "2026-12",
       "license": "CC BY 4.0",
+      "release_page": "https://db-ip.com/db/download/ip-to-asn-lite",
       "attribution": "IP Geolocation and ASN data by DB-IP (https://db-ip.com/)",
       "sha256": "c9d3c3f57a9dc394e754094f5ff8d596857066efd4a5a862afe817bc97b98f66",
       "compressed_sha256": "40a9148609ed5ac359333ef25ded3c15d96ec81f5a54379e2b656c35f56fb83f",
@@ -221,21 +222,21 @@
     "GeoSite.dat": {
       "source": "repository rules with native attributes and selected Loyalsoldier groups",
       "source_url": "https://github.com/elianokk/ruleset",
-      "version": "f36d91b9556f1b2a",
+      "version": "ea93e4bf5c301ef5",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
-        "tag": "202612302203",
-        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612302203/geosite.dat",
-        "sha256": "e54bde4aa4815a0c31c1ce3d56b2c7a4d92bc91fe11156c61d99b644db9f6322"
+        "tag": "202612312203",
+        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612312203/geosite.dat",
+        "sha256": "908330c5c5a0febb2049a21e38399638171241d2f8ddd8b8b71f42acad227243"
       },
       "v2fly_commit": "a54b319844636541ebe75d7b0d35cf390cd631a6",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
-      "sha256": "f36d91b9556f1b2afd045b656864877ada2763027bc2780a8af8a41809c60d1f",
-      "size": 4591229,
+      "sha256": "ea93e4bf5c301ef5d44ae06660704ffaafc391e347ec345a71b5d5990a2b9fce",
+      "size": 4613687,
       "validation": {
-        "service_and_category_groups": 1980,
-        "client_groups": 1975,
-        "domain_records": 235170,
+        "service_and_category_groups": 1981,
+        "client_groups": 1976,
+        "domain_records": 235873,
         "native_attributes": {
           "!cn": 200,
           "ads": 3819,
@@ -250,16 +251,16 @@
         },
         "imports": {
           "GFW": 4515,
-          "GEOLOCATION-!CN": 27220
+          "GEOLOCATION-!CN": 27221
         }
       },
-      "github_run_id": "53010683854",
+      "github_run_id": "53067723084",
       "github_run_attempt": "1",
-      "build_inventory_sha256": "9b7bbb94991065d9a3d17ab83592a3bfaa699cb40f32da123b591a761a14bdc7",
-      "client_artifacts_sha256": "625ca74bc0bb05c7ad37268f3c2f78b3979752a436a65254debd091cad416df0"
+      "build_inventory_sha256": "7dd27ceb4383b7f4ff2d523a81c18d9384e738b2673bf43c3f52e75edf90d14a",
+      "client_artifacts_sha256": "da358c49a985f287770bde4a1ae9a55da581fa4a19f086f0b9a56e8ffe34b524"
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
-  "run_id": "53010683854",
+  "run_id": "53067723084",
   "run_attempt": "1"
 }

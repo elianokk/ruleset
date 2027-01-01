@@ -1,8 +1,15 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 112
+# Updated: 2027/01/01
+# Rule Count: 119
 
+host,batch.dashscope.aliyuncs.com,direct
+host,cn-beijing.maas.qianwenaiapi.com,direct
+host,coding.dashscope.aliyuncs.com,direct
+host,dashscope.aliyuncs.com,direct
+host,token-plan.cn-beijing.maas.aliyuncs.com,direct
+host,token-plan.maas.qianwenaiapi.com,direct
+host,trial.cn-beijing.maas.aliyuncs.com,direct
 host,wanwang.com,direct
 host,www.net.cn,direct
 host-suffix,alibabadns.com,direct

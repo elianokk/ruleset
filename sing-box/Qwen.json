@@ -2,6 +2,16 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "batch.dashscope.aliyuncs.com",
+        "cn-beijing.maas.qianwenaiapi.com",
+        "docs.qwenwork.cn",
+        "open.qwenwork.cn",
+        "qwenwork.cn",
+        "token-plan.maas.qianwenaiapi.com",
+        "vpc.qwenwork.cn",
+        "www.qwenwork.cn"
+      ],
       "domain_suffix": [
         "qianwen.aliyun.com",
         "qianwen.com",

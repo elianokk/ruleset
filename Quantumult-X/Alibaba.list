@@ -1,18 +1,43 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 387
+# Updated: 2027/01/01
+# Rule Count: 412
 
 host,account-cn.alibabacloud.com,direct
 host,api.alibabacloud.com,direct
+host,api.qoder.com.cn,direct
+host,api5.qoder.cn,direct
+host,batch.dashscope.aliyuncs.com,direct
+host,cn-beijing.maas.qianwenaiapi.com,direct
 host,cn.alibabacloud.com,direct
+host,coding.dashscope.aliyuncs.com,direct
+host,dashscope.aliyuncs.com,direct
+host,docs.qoder.cn,direct
+host,docs.qwenwork.cn,direct
 host,fusion.design,direct
+host,gateway.qoder.cn,direct
+host,ide.qoder.cn,direct
+host,open.qwenwork.cn,direct
 host,openapi.alipaydev.com,direct
+host,openapi.qoder.com.cn,direct
 host,openplatform-portal.dg-work.cn,direct
+host,platform.qianwenai.com,direct
+host,qoder.cn,direct
+host,qoder.com.cn,direct
+host,qts.qoder.cn,direct
+host,qwenwork.cn,direct
+host,repo.qoder.cn,direct
 host,short.dg-work.cn,direct
 host,status.alibabacloud.com,direct
+host,token-plan.cn-beijing.maas.aliyuncs.com,direct
+host,token-plan.maas.qianwenaiapi.com,direct
+host,trial.cn-beijing.maas.aliyuncs.com,direct
+host,vpc.qwenwork.cn,direct
 host,wanwang.com,direct
 host,www.net.cn,direct
+host,www.qianwenai.com,direct
+host,www.qoder.com.cn,direct
+host,www.qwenwork.cn,direct
 host,www.yitao.com,direct
 host-suffix,11222.cn,direct
 host-suffix,1688.com,direct

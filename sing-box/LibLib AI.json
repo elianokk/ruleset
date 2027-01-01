@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "www.libtv.com"
+      ],
       "domain_suffix": [
         "liblib.art",
         "liblib.cloud",

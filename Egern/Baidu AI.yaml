@@ -1,14 +1,20 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2027/01/01
-# Rule Count: 7
+# Rule Count: 13
 
 domain_set:
+  - agi.baidu.com
   - api.baiduqianfan.ai
   - chat.baidu.com
   - ernie-blog.cdn.bcebos.com
   - ernie.baidu.com
+  - prompt.baidu.com
+  - wenxiaoyan.com
+  - www.wenxiaoyan.com
+  - xiaoyan.baidu.com
   - yiyan.baidu.com
+  - yiyanapp.baidu.com
   - yiyanstatic.cdn.bcebos.com
 
 domain_suffix_set:

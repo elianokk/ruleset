@@ -1,7 +1,17 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 5
+# Updated: 2027/01/01
+# Rule Count: 13
+
+domain_set:
+  - batch.dashscope.aliyuncs.com
+  - cn-beijing.maas.qianwenaiapi.com
+  - docs.qwenwork.cn
+  - open.qwenwork.cn
+  - qwenwork.cn
+  - token-plan.maas.qianwenaiapi.com
+  - vpc.qwenwork.cn
+  - www.qwenwork.cn
 
 domain_suffix_set:
   - qianwen.aliyun.com

@@ -1,8 +1,16 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 3
+# Updated: 2027/01/01
+# Rule Count: 11
 
+DOMAIN,agent.minimax.cn
+DOMAIN,api.minimax.cn
+DOMAIN,code.minimax.cn
+DOMAIN,design.minimax.cn
+DOMAIN,minimax.cn
+DOMAIN,platform.minimax.cn
+DOMAIN,status.minimax.cn
+DOMAIN,www.minimax.cn
 DOMAIN-SUFFIX,hailuoai.com
 DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,xingyeai.com

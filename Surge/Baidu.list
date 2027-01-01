@@ -1,12 +1,19 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
 # Updated: 2027/01/01
-# Rule Count: 114
+# Rule Count: 132
 
+DOMAIN,agent.famou.com
 DOMAIN,api.baiduqianfan.ai
+DOMAIN,api.dumate.cn
 DOMAIN,bce-doc-on.cdn.bcebos.com
 DOMAIN,dumall.com
+DOMAIN,dumate.cn
+DOMAIN,famou.com
+DOMAIN,faxingbao.com
 DOMAIN,m.suike.cn
+DOMAIN,mcpworld.com
+DOMAIN,miaoda.cn
 DOMAIN,ndstatic.cdn.bcebos.com
 DOMAIN,paddlepaddle.org.cn
 DOMAIN,ppstream.com
@@ -14,8 +21,19 @@ DOMAIN,psstatic.cdn.bcebos.com
 DOMAIN,qianfan.baidubce.com
 DOMAIN,sts.bj.baidubce.com
 DOMAIN,suike.cn
+DOMAIN,unit.bj.baidubce.com
+DOMAIN,unit.gz.baidubce.com
+DOMAIN,unit.su.baidubce.com
+DOMAIN,wenxiaoyan.com
+DOMAIN,workspace.famou.com
 DOMAIN,www.dumall.com
+DOMAIN,www.dumate.cn
+DOMAIN,www.famou.com
+DOMAIN,www.faxingbao.com
+DOMAIN,www.mcpworld.com
+DOMAIN,www.miaoda.cn
 DOMAIN,www.paddlepaddle.org.cn
+DOMAIN,www.wenxiaoyan.com
 DOMAIN,yiyanstatic.cdn.bcebos.com
 DOMAIN-SUFFIX,71.am
 DOMAIN-SUFFIX,71edge.com

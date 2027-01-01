@@ -1,18 +1,43 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 387
+# Updated: 2027/01/01
+# Rule Count: 412
 
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,api.alibabacloud.com
+DOMAIN,api.qoder.com.cn
+DOMAIN,api5.qoder.cn
+DOMAIN,batch.dashscope.aliyuncs.com
+DOMAIN,cn-beijing.maas.qianwenaiapi.com
 DOMAIN,cn.alibabacloud.com
+DOMAIN,coding.dashscope.aliyuncs.com
+DOMAIN,dashscope.aliyuncs.com
+DOMAIN,docs.qoder.cn
+DOMAIN,docs.qwenwork.cn
 DOMAIN,fusion.design
+DOMAIN,gateway.qoder.cn
+DOMAIN,ide.qoder.cn
+DOMAIN,open.qwenwork.cn
 DOMAIN,openapi.alipaydev.com
+DOMAIN,openapi.qoder.com.cn
 DOMAIN,openplatform-portal.dg-work.cn
+DOMAIN,platform.qianwenai.com
+DOMAIN,qoder.cn
+DOMAIN,qoder.com.cn
+DOMAIN,qts.qoder.cn
+DOMAIN,qwenwork.cn
+DOMAIN,repo.qoder.cn
 DOMAIN,short.dg-work.cn
 DOMAIN,status.alibabacloud.com
+DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com
+DOMAIN,token-plan.maas.qianwenaiapi.com
+DOMAIN,trial.cn-beijing.maas.aliyuncs.com
+DOMAIN,vpc.qwenwork.cn
 DOMAIN,wanwang.com
 DOMAIN,www.net.cn
+DOMAIN,www.qianwenai.com
+DOMAIN,www.qoder.com.cn
+DOMAIN,www.qwenwork.cn
 DOMAIN,www.yitao.com
 DOMAIN-SUFFIX,11222.cn
 DOMAIN-SUFFIX,1688.com

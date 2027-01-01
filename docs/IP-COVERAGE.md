@@ -142,8 +142,8 @@ DoH 的 IP 覆盖见[网络服务与 DNS](#network)。
 
 | 规则 | 域名 | IPv4 | IPv6 | IP 合计 | 合并后 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [China](../sing-box/China.json) | 48,611 | 4,157 | 1,320 | 5,477 | 5,411 |
-| [China-Native](../sing-box/China-Native.json) | 48,135 | 4,151 | 1,320 | 5,471 | 5,411 |
+| [China](../sing-box/China.json) | 48,679 | 4,157 | 1,320 | 5,477 | 5,411 |
+| [China-Native](../sing-box/China-Native.json) | 48,203 | 4,151 | 1,320 | 5,471 | 5,411 |
 | [Foreign Direct](../sing-box/Foreign%20Direct.json) | 478 | 6 | 0 | 6 | 6 |
 
 <a name="network"></a>
@@ -179,7 +179,7 @@ DoH 的 IP 覆盖见[网络服务与 DNS](#network)。
 | [Microsoft Teams](../sing-box/Microsoft%20Teams.json) | 2 | 2 | 7 | 9 | 9 |
 | [Stripe](../sing-box/Stripe.json) | 8 | 162 | 0 | 162 | 130 |
 | [Telegram](../sing-box/Telegram.json) | 20 | 9 | 5 | 14 | 11 |
-| [Tencent](../sing-box/Tencent.json) | 624 | 42 | 11 | 53 | 50 |
+| [Tencent](../sing-box/Tencent.json) | 677 | 42 | 11 | 53 | 50 |
 | [WeChat](../sing-box/WeChat.json) | 48 | 42 | 11 | 53 | 50 |
 | [Webex](../sing-box/Webex.json) | 15 | 34 | 3 | 37 | 37 |
 
@@ -189,7 +189,7 @@ DoH 的 IP 覆盖见[网络服务与 DNS](#network)。
 
 | 解析清单 | 条数 | 文件 |
 | :---: | :---: | :---: |
-| DNS Accelerate CN | 107,471 | [TXT](../DNS/DNS%20Accelerate%20CN.txt) · [JSON](../DNS/DNS%20Accelerate%20CN.json) · [MRS](../DNS/DNS%20Accelerate%20CN.mrs) · [SRS](../DNS/DNS%20Accelerate%20CN.srs) |
+| DNS Accelerate CN | 107,504 | [TXT](../DNS/DNS%20Accelerate%20CN.txt) · [JSON](../DNS/DNS%20Accelerate%20CN.json) · [MRS](../DNS/DNS%20Accelerate%20CN.mrs) · [SRS](../DNS/DNS%20Accelerate%20CN.srs) |
 | Apple DNS CN | 161 | [TXT](../DNS/Apple%20DNS%20CN.txt) · [JSON](../DNS/Apple%20DNS%20CN.json) · [MRS](../DNS/Apple%20DNS%20CN.mrs) · [SRS](../DNS/Apple%20DNS%20CN.srs) |
 | Google DNS CN | 70 | [TXT](../DNS/Google%20DNS%20CN.txt) · [JSON](../DNS/Google%20DNS%20CN.json) · [MRS](../DNS/Google%20DNS%20CN.mrs) · [SRS](../DNS/Google%20DNS%20CN.srs) |
 | DNS Hijacking | 165 | [CONF](../DNS/DNS%20Hijacking.conf) |

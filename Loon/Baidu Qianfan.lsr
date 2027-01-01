@@ -1,7 +1,9 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 2
+# Updated: 2027/01/01
+# Rule Count: 4
 
+DOMAIN,appbuilder.cloud.baidu.com
 DOMAIN,qianfan.baidubce.com
 DOMAIN,qianfan.cloud.baidu.com
+DOMAIN,qianfanmarket.baidu.com

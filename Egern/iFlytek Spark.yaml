@@ -1,7 +1,12 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 1
+# Updated: 2027/01/01
+# Rule Count: 4
+
+domain_set:
+  - spark-api-open.xf-yun.com
+  - spark-api.xf-yun.com
+  - spark-openapi-n.cn-huabei-1.xf-yun.com
 
 domain_suffix_set:
   - xinghuo.xfyun.cn

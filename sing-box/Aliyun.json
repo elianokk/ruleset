@@ -3,6 +3,13 @@
   "rules": [
     {
       "domain": [
+        "batch.dashscope.aliyuncs.com",
+        "cn-beijing.maas.qianwenaiapi.com",
+        "coding.dashscope.aliyuncs.com",
+        "dashscope.aliyuncs.com",
+        "token-plan.cn-beijing.maas.aliyuncs.com",
+        "token-plan.maas.qianwenaiapi.com",
+        "trial.cn-beijing.maas.aliyuncs.com",
         "wanwang.com",
         "www.net.cn"
       ],

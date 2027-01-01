@@ -1,8 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/14
-# Rule Count: 2
+# Updated: 2027/01/01
+# Rule Count: 5
 
 domain_set:
   - api.stepfun.com
+  - chat.stepfun.com
   - platform.stepfun.com
+  - static.stepfun.com
+  - www.stepfun.com

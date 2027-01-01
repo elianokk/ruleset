@@ -6,10 +6,11 @@
 
 按 `Ctrl+F`（Mac 用 `⌘F`）搜索规则名，按 `Enter` 跳到下一处匹配。
 
-## 🌐 八类汇总
+## 🌐 分类汇总
 
 | 规则 | 规则条数 | 说明 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: | :---: |
+| AI | 291 | 国内 AI 助手、智能体、编程工具和模型接口 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/AI.lsr) | 2027/01/01 |
 | AI Intl | 423 | 国际 AI 平台与开发者服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/AI%20Intl.lsr) | 2027/01/01 |
 | Games Intl | 946 | 国际游戏平台、游戏服务与社区 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Games%20Intl.lsr) | 2026/12/23 |
 | News-Intl | 1,488 | 国际新闻机构、通讯社与新闻服务，含新闻直播和新闻音频 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/News-Intl.lsr) | 2026/12/29 |
@@ -19,11 +20,17 @@
 | Crypto | 316 | 加密资产平台、钱包与相关网络服务 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Crypto.lsr) | 2026/12/25 |
 | Banks | 851 | 各国和地区的知名银行服务，排除中国大陆 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Banks.lsr) | 2026/12/29 |
 
+如果已用 **China-Native** 或 **China** 直连国内服务，无需再订阅 **AI**。想给国内 AI 单独选线路时，把 **AI** 放在品牌和直连汇总之前。
+
+千帆国内接口 `qianfan.baidubce.com` 和百度搭子接口 `api.dumate.cn` 匹配 AI，千帆国际接口 `api.baiduqianfan.ai` 匹配 AI Intl。文心下载页 `yiyanapp.baidu.com` 同时匹配 AI 和 Baidu AI。
+
+AI 只匹配已核实的完整域名。智能体访问第三方网站时，仍按该网站的分流规则处理。
+
 要把 YouTube 和国际 AI 分开，同时让文心助手走国内线路，可按 **YouTube → AI Intl → China** 排列这三份订阅。同时订阅 Google 或 Media Intl 时，把它们放在 YouTube 后面。
 
 按这个顺序，文心助手和 ERNIE 官网匹配 China，千帆国际接口 `api.baiduqianfan.ai` 匹配 AI Intl。无需另订 Baidu AI 或 Baidu。两者都包含国内和国际入口，若排在前面并指定同一策略，这些入口就会走同一条线路。
 
-混元境外接口和共用接口收录在 AI Intl。大陆专用接口由 Tencent Hunyuan、China-Native 和 China 覆盖。
+混元境外接口和共用接口收录在 AI Intl。大陆专用接口由 AI、Tencent Hunyuan、China-Native 和 China 覆盖。
 
 原单家银行订阅已合并。香港改用 **Banks HK**，澳门改用 **Banks MO**，美国改用 **Banks US**。单独选线路时，把地区规则放在 Banks、银行品牌和 China 等直连规则之前。**Banks** 总表包含以上三个地区和其他地区的银行。
 
@@ -144,8 +151,8 @@
 
 | 规则 | 规则条数 | 订阅 | 更新时间 |
 | :---: | :---: | :---: | :---: |
-| China | 54,088 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China.lsr) | 2026/12/31 |
-| China-Native | 53,606 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China-Native.lsr) | 2026/12/31 |
+| China | 54,156 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China.lsr) | 2027/01/01 |
+| China-Native | 53,674 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/China-Native.lsr) | 2027/01/01 |
 | Foreign Direct | 484 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Foreign%20Direct.lsr) | 2026/12/25 |
 
 ## 可选网络分流
@@ -276,9 +283,9 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Al Jazeera | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Al%20Jazeera.lsr) | 2026/12/11 |
 | Alchemy | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alchemy.lsr) | 2026/12/13 |
 | Ali213 | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ali213.lsr) | 2026/12/23 |
-| Alibaba | 387 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alibaba.lsr) | 2026/12/23 |
+| Alibaba | 412 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alibaba.lsr) | 2027/01/01 |
 | Alibaba AI Intl | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alibaba%20AI%20Intl.lsr) | 2026/12/14 |
-| Alibaba Cloud | 61 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alibaba%20Cloud.lsr) | 2026/12/23 |
+| Alibaba Cloud | 70 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alibaba%20Cloud.lsr) | 2027/01/01 |
 | Alibaba Cloud Intl | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alibaba%20Cloud%20Intl.lsr) | 2026/12/23 |
 | AliExpress | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/AliExpress.lsr) | 2026/12/19 |
 | aligames | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/aligames.lsr) | 2026/12/11 |
@@ -286,7 +293,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Alipay HK | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alipay%20HK.lsr) | 2026/12/23 |
 | Alipay Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alipay%20Intl.lsr) | 2026/12/11 |
 | Alipay MO | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alipay%20MO.lsr) | 2026/12/11 |
-| Aliyun | 112 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Aliyun.lsr) | 2026/12/23 |
+| Aliyun | 119 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Aliyun.lsr) | 2027/01/01 |
 | aliyun-drive | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/aliyun-drive.lsr) | 2026/12/15 |
 | Allegro | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Allegro.lsr) | 2026/12/21 |
 | Alma | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Alma.lsr) | 2026/12/13 |
@@ -365,12 +372,12 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Backpack Wallet | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Backpack%20Wallet.lsr) | 2026/12/13 |
 | Bahamut | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Bahamut.lsr) | 2026/12/11 |
 | Baichuan | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Baichuan.lsr) | 2026/12/11 |
-| Baidu | 114 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Baidu.lsr) | 2027/01/01 |
-| Baidu AI | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Baidu%20AI.lsr) | 2027/01/01 |
+| Baidu | 132 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Baidu.lsr) | 2027/01/01 |
+| Baidu AI | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Baidu%20AI.lsr) | 2027/01/01 |
 | Baidu DuMate | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Baidu%20DuMate.lsr) | 2026/12/11 |
 | Baidu Faxingbao | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Baidu%20Faxingbao.lsr) | 2026/12/11 |
 | Baidu Miaoda | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Baidu%20Miaoda.lsr) | 2026/12/11 |
-| Baidu Qianfan | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Baidu%20Qianfan.lsr) | 2026/12/14 |
+| Baidu Qianfan | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Baidu%20Qianfan.lsr) | 2027/01/01 |
 | Baihe | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Baihe.lsr) | 2026/12/23 |
 | baishancloud | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/baishancloud.lsr) | 2026/12/20 |
 | baltamatica | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/baltamatica.lsr) | 2026/12/11 |
@@ -988,8 +995,8 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | ifanr | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/ifanr.lsr) | 2026/12/11 |
 | Ifast | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ifast.lsr) | 2026/12/13 |
 | iFAST Global Bank | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/iFAST%20Global%20Bank.lsr) | 2026/12/11 |
-| iflytek | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/iflytek.lsr) | 2026/12/23 |
-| iFlytek Spark | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/iFlytek%20Spark.lsr) | 2026/12/11 |
+| iflytek | 18 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/iflytek.lsr) | 2027/01/01 |
+| iFlytek Spark | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/iFlytek%20Spark.lsr) | 2027/01/01 |
 | iGao7 | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/iGao7.lsr) | 2026/12/23 |
 | IGN | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/IGN.lsr) | 2026/12/11 |
 | iHeima | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/iHeima.lsr) | 2026/12/23 |
@@ -1153,7 +1160,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | lianjia | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/lianjia.lsr) | 2026/12/11 |
 | Libaclub | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Libaclub.lsr) | 2026/12/23 |
 | Liberty Times | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Liberty%20Times.lsr) | 2026/12/11 |
-| LibLib AI | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/LibLib%20AI.lsr) | 2026/12/11 |
+| LibLib AI | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/LibLib%20AI.lsr) | 2027/01/01 |
 | LibreWolf | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/LibreWolf.lsr) | 2026/12/13 |
 | LibVideo | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/LibVideo.lsr) | 2026/12/23 |
 | Lido | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Lido.lsr) | 2026/12/11 |
@@ -1222,7 +1229,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Mayi HR | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Mayi%20HR.lsr) | 2026/12/23 |
 | MBAlib | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MBAlib.lsr) | 2026/12/23 |
 | McDonalds CN | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/McDonalds%20CN.lsr) | 2026/12/11 |
-| MCP World | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MCP%20World.lsr) | 2026/12/11 |
+| MCP World | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MCP%20World.lsr) | 2027/01/01 |
 | MDN | 9 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MDN.lsr) | 2026/12/13 |
 | Mediachinesegroup | 21 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Mediachinesegroup.lsr) | 2026/12/11 |
 | Medium | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Medium.lsr) | 2026/12/11 |
@@ -1256,7 +1263,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | MikeCRM | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MikeCRM.lsr) | 2026/12/23 |
 | Ming Yuan Cloud | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Ming%20Yuan%20Cloud.lsr) | 2026/12/23 |
 | MINI | 18 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MINI.lsr) | 2026/12/15 |
-| MiniMax | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MiniMax.lsr) | 2026/12/11 |
+| MiniMax | 11 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MiniMax.lsr) | 2027/01/01 |
 | MiniMax Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/MiniMax%20Intl.lsr) | 2026/12/11 |
 | Miniso | 32 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Miniso.lsr) | 2026/12/13 |
 | Misskey | 34 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Misskey.lsr) | 2026/12/11 |
@@ -1484,7 +1491,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Quora | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Quora.lsr) | 2026/12/11 |
 | Qwant | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Qwant.lsr) | 2026/12/15 |
 | qweather | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/qweather.lsr) | 2026/12/11 |
-| Qwen | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Qwen.lsr) | 2026/12/11 |
+| Qwen | 13 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Qwen.lsr) | 2027/01/01 |
 | Qyer | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Qyer.lsr) | 2026/12/23 |
 | Rabby | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Rabby.lsr) | 2026/12/13 |
 | Radiko | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Radiko.lsr) | 2026/12/11 |
@@ -1673,7 +1680,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Steam Inventory Helper | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Steam%20Inventory%20Helper.lsr) | 2026/12/11 |
 | SteamDB | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/SteamDB.lsr) | 2026/12/11 |
 | Steamunlocked | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Steamunlocked.lsr) | 2026/12/11 |
-| StepFun | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/StepFun.lsr) | 2026/12/14 |
+| StepFun | 5 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/StepFun.lsr) | 2027/01/01 |
 | StepFun Intl | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/StepFun%20Intl.lsr) | 2026/12/14 |
 | sto-express | 6 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/sto-express.lsr) | 2026/12/11 |
 | Stockstar | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Stockstar.lsr) | 2026/12/23 |
@@ -1729,8 +1736,8 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Telekom | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Telekom.lsr) | 2026/12/13 |
 | Temp Mail | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Temp%20Mail.lsr) | 2026/12/13 |
 | Temu | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Temu.lsr) | 2026/12/21 |
-| Tencent | 677 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent.lsr) | 2026/12/23 |
-| Tencent Cloud | 306 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent%20Cloud.lsr) | 2026/12/23 |
+| Tencent | 730 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent.lsr) | 2027/01/01 |
+| Tencent Cloud | 352 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent%20Cloud.lsr) | 2027/01/01 |
 | Tencent Cloud Intl | 67 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent%20Cloud%20Intl.lsr) | 2026/12/23 |
 | Tencent Games | 88 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent%20Games.lsr) | 2026/12/23 |
 | Tencent Games Intl | 3 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Tencent%20Games%20Intl.lsr) | 2026/12/11 |
@@ -1792,7 +1799,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Toss Bank KR | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Toss%20Bank%20KR.lsr) | 2026/12/11 |
 | Trade Republic | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trade%20Republic.lsr) | 2026/12/13 |
 | Trading 212 | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trading%20212.lsr) | 2026/12/13 |
-| Trae | 12 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trae.lsr) | 2026/12/11 |
+| Trae | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trae.lsr) | 2027/01/01 |
 | Trae Intl | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Trae%20Intl.lsr) | 2026/12/11 |
 | TransferGo | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TransferGo.lsr) | 2026/12/13 |
 | TransferMate | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/TransferMate.lsr) | 2026/12/13 |
@@ -1936,7 +1943,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Womai | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Womai.lsr) | 2026/12/23 |
 | WonderCV | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/WonderCV.lsr) | 2026/12/23 |
 | Wordpress | 10 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Wordpress.lsr) | 2026/12/13 |
-| WorkBuddy | 4 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/WorkBuddy.lsr) | 2026/12/23 |
+| WorkBuddy | 15 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/WorkBuddy.lsr) | 2027/01/01 |
 | Worktile | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Worktile.lsr) | 2026/12/23 |
 | Worldpay | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Worldpay.lsr) | 2026/12/11 |
 | WorldRemit | 1 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/WorldRemit.lsr) | 2026/12/13 |

@@ -1,8 +1,15 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/23
-# Rule Count: 112
+# Updated: 2027/01/01
+# Rule Count: 119
 
+DOMAIN,batch.dashscope.aliyuncs.com
+DOMAIN,cn-beijing.maas.qianwenaiapi.com
+DOMAIN,coding.dashscope.aliyuncs.com
+DOMAIN,dashscope.aliyuncs.com
+DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com
+DOMAIN,token-plan.maas.qianwenaiapi.com
+DOMAIN,trial.cn-beijing.maas.aliyuncs.com
 DOMAIN,wanwang.com
 DOMAIN,www.net.cn
 DOMAIN-SUFFIX,alibabadns.com

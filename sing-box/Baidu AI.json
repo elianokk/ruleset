@@ -3,11 +3,17 @@
   "rules": [
     {
       "domain": [
+        "agi.baidu.com",
         "api.baiduqianfan.ai",
         "chat.baidu.com",
         "ernie-blog.cdn.bcebos.com",
         "ernie.baidu.com",
+        "prompt.baidu.com",
+        "wenxiaoyan.com",
+        "www.wenxiaoyan.com",
+        "xiaoyan.baidu.com",
         "yiyan.baidu.com",
+        "yiyanapp.baidu.com",
         "yiyanstatic.cdn.bcebos.com"
       ],
       "domain_suffix": [

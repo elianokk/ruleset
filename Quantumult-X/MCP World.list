@@ -1,6 +1,7 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/11
-# Rule Count: 1
+# Updated: 2027/01/01
+# Rule Count: 2
 
+host,mcpworld.bdstatic.com,direct
 host-suffix,mcpworld.com,direct

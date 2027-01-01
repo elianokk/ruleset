@@ -3,7 +3,18 @@
   "rules": [
     {
       "domain": [
-        "codebuddy.net"
+        "api.copilot.tencent.com",
+        "codebuddy.net",
+        "copilot-invite.tencent.com",
+        "copilot.tencent.com",
+        "workbuddyenterprise.ap-beijing.tencentcloudapi.com",
+        "workbuddyenterprise.ap-chengdu.tencentcloudapi.com",
+        "workbuddyenterprise.ap-chongqing.tencentcloudapi.com",
+        "workbuddyenterprise.ap-guangzhou.tencentcloudapi.com",
+        "workbuddyenterprise.ap-nanjing.tencentcloudapi.com",
+        "workbuddyenterprise.ap-shanghai-fsi.tencentcloudapi.com",
+        "workbuddyenterprise.ap-shanghai.tencentcloudapi.com",
+        "workbuddyenterprise.ap-shenzhen-fsi.tencentcloudapi.com"
       ],
       "domain_suffix": [
         "codebuddy.cn",

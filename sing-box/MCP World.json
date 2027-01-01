@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "mcpworld.bdstatic.com"
+      ],
       "domain_suffix": [
         "mcpworld.com"
       ]
