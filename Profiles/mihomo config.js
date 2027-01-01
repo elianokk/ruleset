@@ -1,7 +1,7 @@
 // Mihomo Profile
 // Author: elianokk
 // Repo: https://github.com/elianokk/ruleset
-// Updated: 2026/12/28 11:32:38 +08:00
+// Updated: 2026/12/29 14:13:41 +08:00
 // 如客户端能接管 DNS 设置，请关闭接管 DNS 设置
 
 // 添加自定义域名规则
@@ -59,7 +59,7 @@ const ruleFormat = id => id === 'pcdn' ? 'yaml' : 'mrs';
 const ruleURL = id => id === 'Ads' ? ADS_URL : ROOT + 'Mihomo/' + encodeURIComponent(id) + '.' + ruleFormat(id);
 
 // 策略组与分流顺序
-// SERVICES 决定策略组面板顺序。每行依次为组名、图标、域名名单、可选的 IP 名单
+// SERVICES 决定策略组面板顺序。每行依次为组名、图标、一个或多个规则集（-IP 结尾的是 IP 名单）
 const SERVICES = [
   ["国际AI",     "ChatGPT",        "AI Intl",        "AI Intl-IP"],
   ["Apple",      "Apple",          "Apple",          "Apple-IP"],
@@ -72,7 +72,7 @@ const SERVICES = [
   ["加密货币",   "Bitcoin",        "Crypto"],
   ["国际银行",   "Google Wallet",  "Banks"],
   ["Ads",        "Ad Blocker",     "Ads"],
-  ["Privacy",    "Privacy",        "Privacy"],
+  ["Privacy",    "Privacy",        "Privacy",        "HTTPDNS"],
   ["pcdn",       "Total Adblock",  "pcdn"]
 ];
 
